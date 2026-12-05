@@ -1,5 +1,70 @@
 # Maps workstream report (Harrisburg test region)
 
+## Round 5: wider Blue Book coverage, AAA 1917/1919, RM 1924 west, and the start of the national build (2026-12-05)
+
+**What ran (shards 92–198).** 107 shards, 3 or 4 per agent:
+- Blue Book sections around Harrisburg for 1916 and 1920 (59 shards): Philadelphia, Lancaster, Reading, Easton, Williamsport, Bedford, Altoona, Gettysburg, Hagerstown and Baltimore.
+- AAA main-traveled-routes maps, 1917 and 1919: 16 tiles each.
+- Rand McNally 1924, PA Western Section: 16 rail tiles.
+
+All 198 manifest rows are done except 3 deferred pilot rows (5, 12, 15).
+
+**Totals.**
+- `data/maps/edges_observed.csv`: 23,436 observations.
+- `data/maps/towns.csv`: 3,062 towns.
+- `data/maps/panel_edges.csv.gz`: 119,626 panel rows.
+- `data/maps/edges_consensus.csv` (confirmed / probable / weak):
+
+| Mode | Confirmed | Probable | Weak |
+|---|---|---|---|
+| Road | 2,185 | 898 | 496 |
+| Steam rail | 849 | 1,954 | 164 |
+| Electric | 70 | 100 | 172 |
+
+**Geocoding fixes.**
+- Geocoding now uses a mid-Atlantic GNIS gazetteer (PA, NJ, MD, DE, NY, VA, WV, OH, DC), so Blue Book routes into Baltimore, NJ and NY resolve.
+- Each Blue Book route is geocoded from every same-name candidate for its first place. At each step the candidate whose crow-fly distance best fits the printed mileage wins, and a backward pass resolves places the forward pass missed.
+- Continuations printed after an odometer reset are now shifted onto the route's running mileage. Route 772 Baltimore–Bedford had been interleaved.
+- Both endpoints geocoded: 83–91% of Blue Book edges, depending on edition. Detour ratio median 1.06–1.08, with 5–9% outside [0.8, 1.6].
+
+**Accuracy.**
+
+| Check | Result |
+|---|---|
+| AAA 1917 vs Blue Book 1917 (166 pairs) | direct recall 66%; connected within 20% 82% |
+| AAA 1919 vs Blue Book 1920 | direct recall 71%; connected 81% |
+| AAA 1924 vs Blue Book 1920 / 1923 | direct 73% / 68%; connected 85% / 82%; improved-binary agreement 0.82 / 0.85 |
+| Clason 1926 vs Blue Book 1920 / 1923 | direct 74% / 71%; improved-binary agreement 0.88 / 0.92 |
+| AAA 1916–1919 line class vs Blue Book surface | 92% of "main artery" spans are macadam or better in the Blue Book. These maps have no surface legend, so the improved-binary metric does not apply to them. |
+| RM 1924 West steam rail vs Atack 1911 (330 scorable edges) | precision 0.87, recall 0.58 |
+| Roads, AAA 1916 vs AAA 1919 (1,022 common towns) | 1,101 pairs in both; 134 only in 1916; 116 only in 1919 |
+
+**Measured usage (shards 92–198).**
+
+| Source | Shards | Tokens | Edges | Tokens per edge |
+|---|---|---|---|---|
+| Blue Book 1916 | 23 | 1.57M | 1,698 | 925 |
+| Blue Book 1920 | 36 | 2.41M | 3,218 | 748 |
+| AAA 1917/1919 tiles | 32 | 1.46M | 3,050 | 479 |
+| RM 1924 West rail | 16 | 0.61M | 799 | 765 |
+
+The workstream total is now 12.5M tokens over 195 shards.
+
+**National build (toward a year-by-year US network for market access).**
+- National GNIS gazetteer: `data/national/gazetteer_gnis_us.csv.gz`, 188,561 places.
+- National rail node-link edges from Atack for 1898, 1903 and 1911: 126k, 132k and 148k station pairs.
+- The Donaldson–Hornbeck (2015) and Hornbeck–Rotemberg (2024) network databases are archived on HF. Their 1911 and 1920 rail layers are identical in the two releases.
+  - The 1920 layer was hand-traced separately from 1911.
+  - Of its line, 7,837 miles lies more than 1.5 km from any 1911 line. That length is concentrated in TX, FL, MT, CA, OK and OR, with only 72 miles in PA, consistent with a mature eastern network.
+  - These pieces form the 1920 national rail benchmark (`data/national/rail_atack_1920_*`).
+- Clason's Touring Atlas 1926: all 44 sheets (every state plus Ontario/Quebec) are on HF.
+  - Automatic georeferencing works on them unchanged. Ohio: 78 control points, leave-one-out median 1.3 km. New York: 27 points, 0.85 km.
+  - Each sheet is tiled only where it covers its own state(s), so borders are read once (about 25 tiles per sheet).
+- **Market access for every newspaper place:** `scripts/maps/26_market_access.py`, method in `notes/market_access.md`.
+  - Covers the 1,220 Chronicling America places active 1900–1925, for every year 1900–1925.
+  - Uses Donaldson–Hornbeck freight costs on the multimodal network and county populations from the NBER/Forstall census file.
+  - Roads vary by year only in the Harrisburg region until national road reading is done.
+
 ## Round 4: AAA 1916 roads and RM 1912 rail/interurbans on the same core grid (2026-12-05)
 
 **What ran.** Fresh subagents ran 32 more shards, at 4 tiles per agent:
