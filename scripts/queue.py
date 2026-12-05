@@ -21,7 +21,7 @@ Usage (from the repo root on main):
   python3 scripts/queue.py release --who "Jane Doe" --id T000123 [--notes "why"]
   python3 scripts/queue.py status
 """
-import argparse, csv, datetime as dt, json, os, random, re, shutil, subprocess, sys, urllib.request
+import argparse, csv, datetime as dt, json, os, random, re, shutil, subprocess, sys, urllib.error, urllib.request
 from pathlib import Path
 
 REPO_URL = "https://github.com/captgouda24/Newspaper-scans.git"
@@ -145,13 +145,20 @@ def write_status():
 def cmd_check(a):
     ensure_worktree()
     ok = True
-    for host in ["https://www.loc.gov/", "https://tile.loc.gov/", "https://huggingface.co/"]:
+    # Probe real resources. Any HTTP response from the server means the host is reachable (tile.loc.gov's bare
+    # root answers 403 although images work); only connection-level errors, including a proxy refusing the tunnel, fail.
+    probes = ["https://www.loc.gov/",
+              "https://tile.loc.gov/image-services/iiif/service:stb:stbdandb:jan1910v167p1:0300/info.json",
+              "https://huggingface.co/"]
+    for url in probes:
         try:
-            urllib.request.urlopen(urllib.request.Request(host, headers={"User-Agent": "newspaper-scans-queue"}), timeout=30)
-            print(f"ok      network {host}")
+            urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "newspaper-scans-queue"}), timeout=60)
+            print(f"ok      network {url}")
+        except urllib.error.HTTPError as e:
+            print(f"ok      network {url} (server answered HTTP {e.code}; host reachable)")
         except Exception as e:
             ok = False
-            print(f"FAILED  network {host}: {e}")
+            print(f"FAILED  network {url}: {e}")
     rec = {"who": a.who, "checked_at": now().isoformat(), "session": session_id(), "main_commit": main_commit()}
     d = WT / "collaborators"
     d.mkdir(exist_ok=True)
