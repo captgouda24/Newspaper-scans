@@ -1,0 +1,256 @@
+{
+ "tile_id": "rm1924e_r0c0",
+ "map_id": "rm1924_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Rebersburg",
+  "Smullton",
+  "Madisonburg",
+  "Snuffton",
+  "Millheim",
+  "Aaronsburg",
+  "Wolfs Store",
+  "Woodward",
+  "Pennhall",
+  "Spring Mills",
+  "Rising Spring",
+  "Beech",
+  "Zerby",
+  "Coburn",
+  "Ingleby",
+  "Paddy Mountain",
+  "Cherry Run",
+  "Lindale",
+  "Weikert",
+  "Pardee",
+  "Laurelton",
+  "Troxelville",
+  "Middlecreek",
+  "Crossgrove",
+  "Siglerville",
+  "Milroy",
+  "Naginey",
+  "Honey Creek",
+  "Verne",
+  "Burnham Park",
+  "Reedsville",
+  "Vira",
+  "Yeagertown",
+  "Burnham",
+  "Maitland",
+  "Lewistown",
+  "Dormantown",
+  "Decatur",
+  "Bannerville",
+  "Snook",
+  "Alfarata",
+  "Paintersville",
+  "Shindle",
+  "Wagner",
+  "Ragers Summit",
+  "McClure",
+  "Raubs",
+  "Lowell",
+  "Bunkertown",
+  "McAlisterville",
+  "Oakland Mills",
+  "Denholm",
+  "Mifflintown"
+ ],
+ "edges": [
+  {
+   "a": "Rising Spring",
+   "b": "Zerby",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "Spring Mills town circle sits just north of the line between them; may be the station in between"
+  },
+  {
+   "a": "Zerby",
+   "b": "Coburn",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Coburn",
+   "b": "Ingleby",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Ingleby",
+   "b": "Paddy Mountain",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "station circle beside 'Paddy Mountain' label; may be a ridge name"
+  },
+  {
+   "a": "Paddy Mountain",
+   "b": "Cherry Run",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Cherry Run",
+   "b": "Lindale",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Lindale",
+   "b": "Weikert",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Weikert",
+   "b": "Pardee",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Milroy",
+   "b": "Naginey",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Naginey",
+   "b": "Honey Creek",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Honey Creek",
+   "b": "Reedsville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Reedsville",
+   "b": "Yeagertown",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Yeagertown",
+   "b": "Burnham",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Burnham",
+   "b": "Lewistown",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lewistown",
+   "b": "Maitland",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Maitland",
+   "b": "Paintersville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Paintersville",
+   "b": "Alfarata",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "Alfarata circle next to the line; possibly off-line"
+  },
+  {
+   "a": "Alfarata",
+   "b": "Shindle",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Shindle",
+   "b": "Wagner",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Wagner",
+   "b": "Ragers Summit",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Ragers Summit",
+   "b": "McClure",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "McClure",
+   "b": "Raubs",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Lewistown",
+   "b": "Denholm",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "Juniata main line at tile bottom edge; Lewistown connection unclear"
+  },
+  {
+   "a": "Reedsville",
+   "b": "Yeagertown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Yeagertown",
+   "b": "Burnham",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Burnham",
+   "b": "Lewistown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Burnham Park",
+   "b": "Burnham",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red branch from Burnham Park passes Maitland label and joins main red line near Burnham"
+  }
+ ]
+}
