@@ -1,0 +1,1145 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1920_vol_3",
+  "year": 1920,
+  "volume": "Official Automobile Blue Book 1920, vol. 3",
+  "pages": [
+   331,
+   332,
+   333,
+   334,
+   335,
+   336,
+   337,
+   338,
+   339,
+   340,
+   341,
+   342,
+   343,
+   344,
+   345,
+   346
+  ],
+  "leaf_offset": 23,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5"
+ },
+ "routes": [
+  {
+   "route": 280,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "continuation": true,
+   "places": [
+    {
+     "name": "Ibervale",
+     "cum_mi": 67.4,
+     "kind": "step",
+     "page": 331
+    },
+    {
+     "name": "Jeddo",
+     "cum_mi": 69.6,
+     "kind": "step",
+     "page": 331
+    },
+    {
+     "name": "Freeland",
+     "cum_mi": 71.5,
+     "kind": "step",
+     "page": 331
+    },
+    {
+     "name": "Pond Creek",
+     "cum_mi": 75.4,
+     "kind": "step",
+     "page": 331
+    },
+    {
+     "name": "White Haven",
+     "cum_mi": 79.7,
+     "kind": "step",
+     "page": 331
+    },
+    {
+     "name": "Rita",
+     "cum_mi": 89.2,
+     "kind": "thru",
+     "page": 331
+    },
+    {
+     "name": "Gracedale",
+     "cum_mi": 92.8,
+     "kind": "thru",
+     "page": 331
+    },
+    {
+     "name": "Mountain Top",
+     "cum_mi": 93.8,
+     "kind": "thru",
+     "page": 331
+    },
+    {
+     "name": "Fairview",
+     "cum_mi": 94.3,
+     "kind": "thru",
+     "page": 331
+    },
+    {
+     "name": "Wilkes Barre",
+     "cum_mi": 100.2,
+     "kind": "step",
+     "page": 331
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": null,
+    "segments_tile_total": null,
+    "notes": "Continuation of Route 280 (Reading Section; header on earlier pages). Ends at Wilkes Barre 100.2 on p331. Glen Summit Sta. 90.4 omitted."
+   }
+  },
+  {
+   "route": 281,
+   "origin": "Easton",
+   "destination": "New York City",
+   "total_mi": 81.4,
+   "reverse_route": 26,
+   "surface_text": "Via Washington, Clinton, White House, Somerville, Brook, Plainfield, Westfield and Elizabeth. Macadam all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     81.4,
+     "Macadam all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 333,
+     "state": "PA"
+    },
+    {
+     "name": "Phillipsburg",
+     "cum_mi": 0.3,
+     "kind": "step",
+     "page": 333,
+     "note": "printed 'Phillipsburg, Pa.' (Phillipsburg is in N.J.)"
+    },
+    {
+     "name": "New Village",
+     "cum_mi": 7.0,
+     "kind": "thru",
+     "page": 333
+    },
+    {
+     "name": "Broadway",
+     "cum_mi": 8.7,
+     "kind": "thru",
+     "page": 333
+    },
+    {
+     "name": "Washington",
+     "cum_mi": 12.9,
+     "kind": "step",
+     "page": 333,
+     "state": "NJ"
+    },
+    {
+     "name": "Hampton",
+     "cum_mi": 17.4,
+     "kind": "thru",
+     "page": 334
+    },
+    {
+     "name": "Glen Gardner",
+     "cum_mi": 18.2,
+     "kind": "thru",
+     "page": 334
+    },
+    {
+     "name": "Clinton",
+     "cum_mi": 23.3,
+     "kind": "step",
+     "page": 334
+    },
+    {
+     "name": "Annandale",
+     "cum_mi": 24.9,
+     "kind": "thru",
+     "page": 334
+    },
+    {
+     "name": "Lebanon",
+     "cum_mi": 27.2,
+     "kind": "thru",
+     "page": 334
+    },
+    {
+     "name": "White House",
+     "cum_mi": 31.5,
+     "kind": "step",
+     "page": 334
+    },
+    {
+     "name": "Somerville",
+     "cum_mi": 40.4,
+     "kind": "step",
+     "page": 334
+    },
+    {
+     "name": "Bound Brook",
+     "cum_mi": 45.1,
+     "kind": "step",
+     "page": 334
+    },
+    {
+     "name": "Dunnellen",
+     "cum_mi": 50.1,
+     "kind": "step",
+     "page": 334
+    },
+    {
+     "name": "Plainfield",
+     "cum_mi": 51.8,
+     "kind": "step",
+     "page": 334
+    },
+    {
+     "name": "Westfield",
+     "cum_mi": 56.6,
+     "kind": "step",
+     "page": 335
+    },
+    {
+     "name": "Garwood",
+     "cum_mi": 57.9,
+     "kind": "step",
+     "page": 335
+    },
+    {
+     "name": "Cranford",
+     "cum_mi": 59.0,
+     "kind": "step",
+     "page": 335
+    },
+    {
+     "name": "Roselle",
+     "cum_mi": 61.2,
+     "kind": "step",
+     "page": 335
+    },
+    {
+     "name": "Elizabeth",
+     "cum_mi": 63.8,
+     "kind": "step",
+     "page": 335
+    },
+    {
+     "name": "New York City",
+     "cum_mi": 81.4,
+     "kind": "step",
+     "page": 335,
+     "via_other_route": true
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Fanwood Sta. 54.5 omitted. Elizabeth to New York follows Route 135 (mileage 51.2-68.8). Leading digits of p335 mileages cut off in scan (e.g. '6.6' read as 56.6 from 56.5+0.1)."
+   }
+  },
+  {
+   "route": 282,
+   "origin": "Easton",
+   "destination": "New York City",
+   "total_mi": 77.4,
+   "reverse_route": 30,
+   "surface_text": "Via Washington, Schooleys, Chester, Morristown, Madison, Springfield, Newark and Weehawken. Macadam all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     77.4,
+     "Macadam all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 335,
+     "state": "PA"
+    },
+    {
+     "name": "Phillipsburg",
+     "cum_mi": 0.3,
+     "kind": "step",
+     "page": 335,
+     "note": "printed 'Phillipsburg, Pa.'"
+    },
+    {
+     "name": "New Village",
+     "cum_mi": 7.0,
+     "kind": "thru",
+     "page": 335
+    },
+    {
+     "name": "Broadway",
+     "cum_mi": 8.7,
+     "kind": "thru",
+     "page": 335
+    },
+    {
+     "name": "Washington",
+     "cum_mi": 12.9,
+     "kind": "step",
+     "page": 335
+    },
+    {
+     "name": "Anderson",
+     "cum_mi": 16.0,
+     "kind": "thru",
+     "page": 335
+    },
+    {
+     "name": "Beatyestown",
+     "cum_mi": 22.7,
+     "kind": "thru",
+     "page": 335
+    },
+    {
+     "name": "Schooleys",
+     "cum_mi": 26.0,
+     "kind": "step",
+     "page": 335,
+     "state": "NJ"
+    },
+    {
+     "name": "New York City",
+     "cum_mi": 77.4,
+     "kind": "step",
+     "page": 335,
+     "via_other_route": true
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Schooleys to New York follows Route 304 (mileage 30.7-82.1); Chester, Morristown etc. not printed here."
+   }
+  },
+  {
+   "route": 283,
+   "origin": "Somerville",
+   "destination": "Long Branch",
+   "total_mi": 49.3,
+   "reverse_route": 86,
+   "surface_text": "Via Bound Brook, New Brunswick, South River, Old Bridge and Matawan. Macadam to South River; gravel to Matawan; balance macadam and gravel.",
+   "surface_segments": [
+    [
+     0.0,
+     18.6,
+     "macadam"
+    ],
+    [
+     18.6,
+     27.8,
+     "gravel"
+    ],
+    [
+     27.8,
+     49.3,
+     "macadam and gravel"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Somerville",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 336
+    },
+    {
+     "name": "Bound Brook",
+     "cum_mi": 4.7,
+     "kind": "step",
+     "page": 336
+    },
+    {
+     "name": "New Brunswick",
+     "cum_mi": 12.8,
+     "kind": "step",
+     "page": 336
+    },
+    {
+     "name": "South River",
+     "cum_mi": 18.6,
+     "kind": "step",
+     "page": 336,
+     "note": "outskirts"
+    },
+    {
+     "name": "Old Bridge",
+     "cum_mi": 20.8,
+     "kind": "step",
+     "page": 336
+    },
+    {
+     "name": "Browntown",
+     "cum_mi": 24.1,
+     "kind": "step",
+     "page": 336
+    },
+    {
+     "name": "Matawan",
+     "cum_mi": 27.8,
+     "kind": "step",
+     "page": 336
+    },
+    {
+     "name": "Morganville",
+     "cum_mi": 30.0,
+     "kind": "thru",
+     "page": 336
+    },
+    {
+     "name": "Wickatunk",
+     "cum_mi": 31.9,
+     "kind": "thru",
+     "page": 336
+    },
+    {
+     "name": "Holmdel",
+     "cum_mi": 36.4,
+     "kind": "step",
+     "page": 336
+    },
+    {
+     "name": "Lincroft",
+     "cum_mi": 39.9,
+     "kind": "step",
+     "page": 336
+    },
+    {
+     "name": "Tinton Falls",
+     "cum_mi": 42.2,
+     "kind": "step",
+     "page": 336
+    },
+    {
+     "name": "Eatontown",
+     "cum_mi": 44.7,
+     "kind": "step",
+     "page": 336
+    },
+    {
+     "name": "Long Branch",
+     "cum_mi": 49.3,
+     "kind": "step",
+     "page": 337
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Matawan Sta. 27.9 omitted. No Route 284 in these pages."
+   }
+  },
+  {
+   "route": 285,
+   "origin": "Easton",
+   "destination": "Trenton",
+   "total_mi": 59.5,
+   "reverse_route": 154,
+   "surface_text": "Via Riegelsville, Frenchtown, Flemington, Ringoes and Lambertville. First 11.8 miles macadam, then 4.5 miles gravel and shale, balance (43.2 miles) macadam. Summary: 55 miles macadam; 4.5 miles gravel and shale.",
+   "surface_segments": [
+    [
+     0.0,
+     11.8,
+     "macadam"
+    ],
+    [
+     11.8,
+     16.3,
+     "gravel and shale"
+    ],
+    [
+     16.3,
+     59.5,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 337
+    },
+    {
+     "name": "Raubsville",
+     "cum_mi": 5.9,
+     "kind": "step",
+     "page": 337
+    },
+    {
+     "name": "Riegelsville",
+     "cum_mi": 9.0,
+     "kind": "step",
+     "page": 337
+    },
+    {
+     "name": "Monroe",
+     "cum_mi": 10.6,
+     "kind": "thru",
+     "page": 337,
+     "state": "PA"
+    },
+    {
+     "name": "Milford",
+     "cum_mi": 16.4,
+     "kind": "step",
+     "page": 337,
+     "state": "NJ"
+    },
+    {
+     "name": "Frenchtown",
+     "cum_mi": 20.1,
+     "kind": "step",
+     "page": 337
+    },
+    {
+     "name": "Corton",
+     "cum_mi": 27.8,
+     "kind": "thru",
+     "page": 337
+    },
+    {
+     "name": "Flemington",
+     "cum_mi": 32.5,
+     "kind": "step",
+     "page": 337
+    },
+    {
+     "name": "Larson's Corners",
+     "cum_mi": 37.3,
+     "kind": "step",
+     "page": 337
+    },
+    {
+     "name": "Ringoes",
+     "cum_mi": 38.5,
+     "kind": "step",
+     "page": 337
+    },
+    {
+     "name": "Mount Airy",
+     "cum_mi": 41.4,
+     "kind": "thru",
+     "page": 337
+    },
+    {
+     "name": "Lambertville",
+     "cum_mi": 44.5,
+     "kind": "step",
+     "page": 338
+    },
+    {
+     "name": "Titusville",
+     "cum_mi": 50.2,
+     "kind": "thru",
+     "page": 338
+    },
+    {
+     "name": "Washington Crossing",
+     "cum_mi": 51.1,
+     "kind": "thru",
+     "page": 338
+    },
+    {
+     "name": "Trenton",
+     "cum_mi": 59.5,
+     "kind": "step",
+     "page": 338
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": ""
+   }
+  },
+  {
+   "route": 286,
+   "origin": "Easton",
+   "destination": "Philadelphia",
+   "total_mi": 56.7,
+   "reverse_route": 221,
+   "surface_text": "Via Riegelsville, Pipersville, Doylestown and Willow Grove. Macadam and gravel roads.",
+   "surface_segments": [
+    [
+     0.0,
+     56.7,
+     "Macadam and gravel roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 338
+    },
+    {
+     "name": "Raubsville",
+     "cum_mi": 5.4,
+     "kind": "step",
+     "page": 338
+    },
+    {
+     "name": "Riegelsville",
+     "cum_mi": 8.8,
+     "kind": "step",
+     "page": 338
+    },
+    {
+     "name": "Monroe",
+     "cum_mi": 10.4,
+     "kind": "step",
+     "page": 338
+    },
+    {
+     "name": "Kintnersville",
+     "cum_mi": 11.9,
+     "kind": "step",
+     "page": 338
+    },
+    {
+     "name": "Ferndale",
+     "cum_mi": 13.6,
+     "kind": "step",
+     "page": 338
+    },
+    {
+     "name": "Revere",
+     "cum_mi": 15.1,
+     "kind": "step",
+     "page": 338
+    },
+    {
+     "name": "Ottsville",
+     "cum_mi": 18.7,
+     "kind": "thru",
+     "page": 338
+    },
+    {
+     "name": "Pipersville",
+     "cum_mi": 22.2,
+     "kind": "step",
+     "page": 338
+    },
+    {
+     "name": "Plumsteadville",
+     "cum_mi": 25.1,
+     "kind": "step",
+     "page": 338
+    },
+    {
+     "name": "Danboro",
+     "cum_mi": 27.5,
+     "kind": "step",
+     "page": 338
+    },
+    {
+     "name": "Doylestown",
+     "cum_mi": 30.6,
+     "kind": "step",
+     "page": 338
+    },
+    {
+     "name": "Neshaminy",
+     "cum_mi": 36.4,
+     "kind": "step",
+     "page": 339
+    },
+    {
+     "name": "Hallowell",
+     "cum_mi": 38.6,
+     "kind": "step",
+     "page": 339
+    },
+    {
+     "name": "Horsham",
+     "cum_mi": 39.6,
+     "kind": "step",
+     "page": 339
+    },
+    {
+     "name": "Willow Grove",
+     "cum_mi": 42.6,
+     "kind": "step",
+     "page": 339
+    },
+    {
+     "name": "Abington",
+     "cum_mi": 44.6,
+     "kind": "step",
+     "page": 339
+    },
+    {
+     "name": "Jenkintown",
+     "cum_mi": 46.3,
+     "kind": "step",
+     "page": 339
+    },
+    {
+     "name": "Ogontz",
+     "cum_mi": 47.6,
+     "kind": "step",
+     "page": 339
+    },
+    {
+     "name": "Oak Lane",
+     "cum_mi": 49.2,
+     "kind": "thru",
+     "page": 339
+    },
+    {
+     "name": "Branchtown",
+     "cum_mi": 50.0,
+     "kind": "thru",
+     "page": 339
+    },
+    {
+     "name": "Philadelphia",
+     "cum_mi": 56.7,
+     "kind": "step",
+     "page": 339
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Noble Sta. 45.5 omitted."
+   }
+  },
+  {
+   "route": 286,
+   "origin": "Pipersville",
+   "destination": "Buckingham",
+   "total_mi": 8.4,
+   "reverse_route": null,
+   "variant": "a",
+   "places": [
+    {
+     "name": "Pipersville",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 339
+    },
+    {
+     "name": "Gardenville",
+     "cum_mi": 4.1,
+     "kind": "step",
+     "page": 339
+    },
+    {
+     "name": "Mechanicsville",
+     "cum_mi": 6.8,
+     "kind": "step",
+     "page": 339
+    },
+    {
+     "name": "Buckingham",
+     "cum_mi": 8.4,
+     "kind": "step",
+     "page": 339
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": null,
+    "notes": "Note (a) Route 286; reverse is Note (a) on Route 223. No surface text printed."
+   }
+  },
+  {
+   "route": 289,
+   "origin": "Easton",
+   "destination": "Reading",
+   "total_mi": 50.9,
+   "reverse_route": 271,
+   "surface_text": "Via Bethlehem, Allentown, and Kutztown. Concrete to Allentown; balance macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     15.9,
+     "concrete"
+    ],
+    [
+     15.9,
+     50.9,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 342
+    },
+    {
+     "name": "Butztown",
+     "cum_mi": 7.4,
+     "kind": "step",
+     "page": 342
+    },
+    {
+     "name": "Bethlehem",
+     "cum_mi": 10.9,
+     "kind": "step",
+     "page": 342
+    },
+    {
+     "name": "Allentown",
+     "cum_mi": 15.9,
+     "kind": "step",
+     "page": 344
+    },
+    {
+     "name": "Wescosville",
+     "cum_mi": 20.9,
+     "kind": "step",
+     "page": 344
+    },
+    {
+     "name": "Trexlertown",
+     "cum_mi": 23.9,
+     "kind": "step",
+     "page": 344
+    },
+    {
+     "name": "Greinigsville",
+     "cum_mi": 25.5,
+     "kind": "step",
+     "page": 344
+    },
+    {
+     "name": "Maxatawny",
+     "cum_mi": 29.1,
+     "kind": "thru",
+     "page": 344
+    },
+    {
+     "name": "Monterey",
+     "cum_mi": 31.0,
+     "kind": "thru",
+     "page": 344
+    },
+    {
+     "name": "Kutztown",
+     "cum_mi": 34.3,
+     "kind": "step",
+     "page": 344
+    },
+    {
+     "name": "Moselem Springs",
+     "cum_mi": 38.2,
+     "kind": "thru",
+     "page": 344
+    },
+    {
+     "name": "Kirbyville",
+     "cum_mi": 39.7,
+     "kind": "thru",
+     "page": 344
+    },
+    {
+     "name": "Malden Creek",
+     "cum_mi": 42.2,
+     "kind": "thru",
+     "page": 344
+    },
+    {
+     "name": "Temple",
+     "cum_mi": 45.3,
+     "kind": "step",
+     "page": 345
+    },
+    {
+     "name": "Center Square",
+     "cum_mi": 46.8,
+     "kind": "thru",
+     "page": 345
+    },
+    {
+     "name": "Reading",
+     "cum_mi": 50.9,
+     "kind": "step",
+     "page": 345
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "No routes 287-288 in these pages."
+   }
+  },
+  {
+   "route": 289,
+   "origin": "Bethlehem",
+   "destination": "Center Valley",
+   "total_mi": 6.9,
+   "reverse_route": null,
+   "surface_text": "Via Seidersville, Wydnor and Friedensville. Macadam roads.",
+   "surface_segments": [
+    [
+     0.0,
+     6.9,
+     "Macadam roads"
+    ]
+   ],
+   "variant": "a",
+   "places": [
+    {
+     "name": "Bethlehem",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 345
+    },
+    {
+     "name": "So. Bethlehem",
+     "cum_mi": 1.1,
+     "kind": "step",
+     "page": 345
+    },
+    {
+     "name": "Seidersville",
+     "cum_mi": 2.5,
+     "kind": "step",
+     "page": 345
+    },
+    {
+     "name": "Wydnor",
+     "cum_mi": 3.1,
+     "kind": "step",
+     "page": 345
+    },
+    {
+     "name": "Friedensville",
+     "cum_mi": 4.7,
+     "kind": "step",
+     "page": 345
+    },
+    {
+     "name": "Center Valley",
+     "cum_mi": 6.9,
+     "kind": "step",
+     "page": 345
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Note (a) Route 289; reverse is Note (a) on Route 217. Header total '6.9' has a handwritten pen mark over it; step mileage 6.9 agrees."
+   }
+  },
+  {
+   "route": 290,
+   "origin": "Allentown",
+   "destination": "Philadelphia",
+   "total_mi": 54.0,
+   "reverse_route": 217,
+   "surface_text": "Via Chestnut Hill, Springhouse, Sellersville and Quakertown. Macadam and stone road all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     54.0,
+     "Macadam and stone road all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Allentown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 345
+    },
+    {
+     "name": "Reinship",
+     "cum_mi": 2.4,
+     "kind": "thru",
+     "page": 345
+    },
+    {
+     "name": "Lanark",
+     "cum_mi": 5.5,
+     "kind": "thru",
+     "page": 345
+    },
+    {
+     "name": "Center Valley",
+     "cum_mi": 7.7,
+     "kind": "step",
+     "page": 345
+    },
+    {
+     "name": "Coopersburg",
+     "cum_mi": 8.9,
+     "kind": "step",
+     "page": 345
+    },
+    {
+     "name": "Zion Hill",
+     "cum_mi": 10.8,
+     "kind": "thru",
+     "page": 345
+    },
+    {
+     "name": "Quakertown",
+     "cum_mi": 14.8,
+     "kind": "step",
+     "page": 345
+    },
+    {
+     "name": "Sellersville",
+     "cum_mi": 21.1,
+     "kind": "step",
+     "page": 345
+    },
+    {
+     "name": "Montgomeryville",
+     "cum_mi": 30.3,
+     "kind": "step",
+     "page": 346
+    },
+    {
+     "name": "Springhouse",
+     "cum_mi": 34.9,
+     "kind": "step",
+     "page": 346
+    },
+    {
+     "name": "Ambler",
+     "cum_mi": 37.2,
+     "kind": "thru",
+     "page": 346,
+     "note": "outskirts"
+    },
+    {
+     "name": "Whitmarsh",
+     "cum_mi": 39.6,
+     "kind": "thru",
+     "page": 346
+    },
+    {
+     "name": "Flourtown",
+     "cum_mi": 40.6,
+     "kind": "thru",
+     "page": 346
+    },
+    {
+     "name": "Chestnut Hill",
+     "cum_mi": 42.5,
+     "kind": "step",
+     "page": 346
+    },
+    {
+     "name": "Philadelphia",
+     "cum_mi": 54.0,
+     "kind": "step",
+     "page": 346
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "p346 running header reads 'Route 291' but its top lines continue Route 290."
+   }
+  },
+  {
+   "route": 291,
+   "origin": "Allentown",
+   "destination": "Chester",
+   "total_mi": 68.7,
+   "reverse_route": 784,
+   "surface_text": "Via Emaus, E. Greenville, Pennsburg, Red Hill, Schwenkville, Collegeville, Jeffersonville, Valley Forge, Paoli, Newton Square and Media. First 13.9 miles macadam; then 9.5 miles stone; 10.7 miles macadam; 1 mile stone; 11 miles macadam; 1.5 miles stone; 4.3 miles macadam; 4.2 miles gravel; balance (12.6 miles) macadam. Summary: all macadam and stone road, except 4 miles of gravel.",
+   "surface_segments": [
+    [
+     0.0,
+     13.9,
+     "macadam"
+    ],
+    [
+     13.9,
+     23.4,
+     "stone"
+    ],
+    [
+     23.4,
+     34.1,
+     "macadam"
+    ],
+    [
+     34.1,
+     35.1,
+     "stone"
+    ],
+    [
+     35.1,
+     46.1,
+     "macadam"
+    ],
+    [
+     46.1,
+     47.6,
+     "stone"
+    ],
+    [
+     47.6,
+     51.9,
+     "macadam"
+    ],
+    [
+     51.9,
+     56.1,
+     "gravel"
+    ],
+    [
+     56.1,
+     68.7,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Allentown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 346
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": false,
+    "segments_tile_total": true,
+    "notes": "Route begins on p346 (last page); continues past this shard."
+   }
+  }
+ ]
+}

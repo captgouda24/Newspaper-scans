@@ -1,0 +1,215 @@
+{
+ "source": {
+  "ia_id": "baskes_gv1024_a92_1916_v_3",
+  "year": 1916,
+  "volume": "Official Automobile Blue Book 1916, vol. 3 (Altoona-Bedford Section)",
+  "pages": [
+   698,
+   699,
+   700
+  ],
+  "leaves": [
+   741,
+   742,
+   743
+  ],
+  "leaf_offset": 43,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5",
+  "skipped_pages": "700 (Pittsburgh Section index map)"
+ },
+ "routes": [
+  {
+   "route": 531,
+   "origin": "Bedford",
+   "destination": "Harrisburg",
+   "total_mi": 106.0,
+   "reverse_route": 453,
+   "surface_text": "Via McConnellsburg, Chambersburg, Shippensburg and Carlisle. Almost all good pike.",
+   "surface_segments": [
+    [
+     0.0,
+     106.0,
+     "Almost all good pike"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bedford",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 698
+    },
+    {
+     "name": "Everett",
+     "cum_mi": 7.9,
+     "kind": "step",
+     "page": 698
+    },
+    {
+     "name": "Breezewood",
+     "cum_mi": 16.1,
+     "kind": "thru",
+     "page": 698,
+     "note": "printed 'Breezewood P. O.'"
+    },
+    {
+     "name": "McConnellsburg",
+     "cum_mi": 33.8,
+     "kind": "step",
+     "page": 698
+    },
+    {
+     "name": "Fort Loudon",
+     "cum_mi": 41.8,
+     "kind": "thru",
+     "page": 698
+    },
+    {
+     "name": "St. Thomas",
+     "cum_mi": 48.0,
+     "kind": "step",
+     "page": 698
+    },
+    {
+     "name": "Chambersburg",
+     "cum_mi": 55.3,
+     "kind": "step",
+     "page": 698
+    },
+    {
+     "name": "Green Village",
+     "cum_mi": 60.2,
+     "kind": "thru",
+     "page": 698
+    },
+    {
+     "name": "Shippensburg",
+     "cum_mi": 66.3,
+     "kind": "step",
+     "page": 698
+    },
+    {
+     "name": "Walnut Bottom",
+     "cum_mi": 73.3,
+     "kind": "thru",
+     "page": 698
+    },
+    {
+     "name": "Centerville",
+     "cum_mi": 78.7,
+     "kind": "thru",
+     "page": 698
+    },
+    {
+     "name": "Carlisle",
+     "cum_mi": 87.8,
+     "kind": "step",
+     "page": 698
+    },
+    {
+     "name": "Balfour",
+     "cum_mi": 91.2,
+     "kind": "thru",
+     "page": 698
+    },
+    {
+     "name": "New Kingston",
+     "cum_mi": 94.7,
+     "kind": "thru",
+     "page": 698
+    },
+    {
+     "name": "Hogestown",
+     "cum_mi": 97.1,
+     "kind": "thru",
+     "page": 699,
+     "note": "name hyphenated across pages 698-699 ('Hoges-/town 97.1')"
+    },
+    {
+     "name": "Lemoyne",
+     "cum_mi": 104.7,
+     "kind": "thru",
+     "page": 699
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 106.0,
+     "kind": "step",
+     "page": 699
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Mt. Dallas Sta. (6.6) omitted as station; Mechanicsburg option only referenced (Route 611 Note a)"
+   }
+  },
+  {
+   "route": 535,
+   "origin": "Bedford",
+   "destination": "Altoona",
+   "total_mi": 38.6,
+   "reverse_route": 511,
+   "surface_text": "Via Hollidaysburg; 19 miles macadam, balance fair-to-poor dirt road.",
+   "surface_segments": [
+    [
+     0.0,
+     38.6,
+     "19 miles macadam, balance fair-to-poor dirt road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bedford",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 699
+    },
+    {
+     "name": "St. Clairsville",
+     "cum_mi": 10.1,
+     "kind": "thru",
+     "page": 699
+    },
+    {
+     "name": "Osterburg",
+     "cum_mi": 11.3,
+     "kind": "step",
+     "page": 699
+    },
+    {
+     "name": "Claysburg",
+     "cum_mi": 20.8,
+     "kind": "step",
+     "page": 699
+    },
+    {
+     "name": "East Freedom",
+     "cum_mi": 25.3,
+     "kind": "step",
+     "page": 699
+    },
+    {
+     "name": "Hollidaysburg",
+     "cum_mi": 31.9,
+     "kind": "step",
+     "page": 699
+    },
+    {
+     "name": "Altoona",
+     "cum_mi": 38.6,
+     "kind": "step",
+     "page": 699
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Cessna Sta. (6.2) omitted as station; surface kept as one route-level segment because the summary does not say where the 19 macadam miles lie (directions put macadam from 20.1 onward, i.e. at the Altoona end)"
+   }
+  }
+ ]
+}

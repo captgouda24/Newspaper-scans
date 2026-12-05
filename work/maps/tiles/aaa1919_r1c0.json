@@ -1,0 +1,855 @@
+{
+ "tile_id": "aaa1919_r1c0",
+ "map_id": "aaa1919",
+ "model": "claude-opus-5-5",
+ "reading": "Read legend (note: heavy lines = main arteries) and all four quadrants at full size; cropped/enlarged 2x four crowded areas (Phillipsburg/Osceola Mills, Bellefonte/Lemont/State College, Bald Eagle/Warriors Mark/Franklinville, Birmingham/Spruce Creek/Water Street) into work/maps/shard_inputs/171/. Heavy line = main_artery, thin line = other_road; middle-weight lines marked main_artery low. The map prints no mileages and no route numbers, so miles/route_marker are null. Railroads (thin double lines along Moshannon/Juniata), rivers and ridges ignored. Edges joining at unnamed junctions are reported between the named places; pairs whose junction or endpoint could not be resolved were left out. Places cut off at the tile border (Smithmill, Madisonburg area east of Zion, etc.) only used when the name is legible.",
+ "places": [
+  "Phillipsburg",
+  "Osceola Mills",
+  "Houtzdale",
+  "Ramey",
+  "Sandy Ridge",
+  "Port Matilda",
+  "Martha",
+  "Julian",
+  "Hannah",
+  "Bald Eagle",
+  "Vail",
+  "Tyrone",
+  "Tipton",
+  "Warriors Mark",
+  "Birmingham",
+  "Franklinville",
+  "Colerain",
+  "Graysville",
+  "Pennsylvania Furnace",
+  "Stormstown",
+  "Buffalo Run",
+  "Waddle",
+  "Briarly",
+  "Fillmore",
+  "Fleming",
+  "Zion",
+  "Bellefonte",
+  "Axemann",
+  "Pleasant Gap",
+  "Peru",
+  "Center Hall",
+  "Lemont",
+  "State College",
+  "Oak Hall",
+  "Boalsburg",
+  "Pine Grove Mills",
+  "Potters Mills",
+  "Penns Cave",
+  "Spring Mill",
+  "Penn Hall",
+  "Madisonburg",
+  "Milroy",
+  "Barr",
+  "Cedar Hills",
+  "Reedsville",
+  "Yeager",
+  "Burnham",
+  "Lewistown",
+  "McAlevys Fort",
+  "Ennisville",
+  "Neffs Mills",
+  "Donalton",
+  "Belleville",
+  "Menno",
+  "Allensville",
+  "Airydale",
+  "Mill Creek",
+  "McVeytown",
+  "Union Furnace",
+  "Arch Spring",
+  "Spruce Creek",
+  "Water Street",
+  "Shaversville",
+  "Alexandria",
+  "Ribot",
+  "Petersburg",
+  "Huntingdon",
+  "Ardenheim",
+  "McConnellstown",
+  "Mapleton",
+  "Yellow Springs",
+  "Williamsburg",
+  "Canoe Creek",
+  "Ganister",
+  "Frankstown",
+  "Hollidaysburg",
+  "Royer",
+  "Barbara",
+  "Bellwood",
+  "Juniata",
+  "Altoona"
+ ],
+ "edges": [
+  {
+   "a": "Phillipsburg",
+   "b": "Osceola Mills",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Phillipsburg",
+   "b": "Sandy Ridge",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Osceola Mills",
+   "b": "Sandy Ridge",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Osceola Mills",
+   "b": "Houtzdale",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin wiggly line running beside the railroad; could be confused with rail"
+  },
+  {
+   "a": "Houtzdale",
+   "b": "Ramey",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Sandy Ridge",
+   "b": "Bald Eagle",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Phillipsburg",
+   "b": "Port Matilda",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Port Matilda",
+   "b": "Martha",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Martha",
+   "b": "Julian",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Julian",
+   "b": "Fleming",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Port Matilda",
+   "b": "Hannah",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hannah",
+   "b": "Bald Eagle",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bald Eagle",
+   "b": "Vail",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Vail",
+   "b": "Tyrone",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bald Eagle",
+   "b": "Warriors Mark",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight / double-stroke line"
+  },
+  {
+   "a": "Tyrone",
+   "b": "Warriors Mark",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tyrone",
+   "b": "Tipton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tyrone",
+   "b": "Birmingham",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Warriors Mark",
+   "b": "Franklinville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "via unnamed triangle junction north-west of Colerain"
+  },
+  {
+   "a": "Warriors Mark",
+   "b": "Colerain",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "via unnamed triangle junction"
+  },
+  {
+   "a": "Franklinville",
+   "b": "Colerain",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Franklinville",
+   "b": "Graysville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Graysville",
+   "b": "Pennsylvania Furnace",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pennsylvania Furnace",
+   "b": "Stormstown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pennsylvania Furnace",
+   "b": "Pine Grove Mills",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stormstown",
+   "b": "Buffalo Run",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Buffalo Run",
+   "b": "Waddle",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Waddle",
+   "b": "Briarly",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Briarly",
+   "b": "Fillmore",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fillmore",
+   "b": "Bellefonte",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bellefonte",
+   "b": "Zion",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bellefonte",
+   "b": "Axemann",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Axemann",
+   "b": "Pleasant Gap",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pleasant Gap",
+   "b": "Center Hall",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Axemann",
+   "b": "Lemont",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin line joins the Peru-Lemont heavy road for its last stretch"
+  },
+  {
+   "a": "Pleasant Gap",
+   "b": "Peru",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Peru",
+   "b": "Lemont",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lemont",
+   "b": "State College",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lemont",
+   "b": "Oak Hall",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Center Hall",
+   "b": "Oak Hall",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Oak Hall",
+   "b": "Boalsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "State College",
+   "b": "Pine Grove Mills",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Boalsburg",
+   "b": "Pine Grove Mills",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Oak Hall",
+   "b": "Potters Mills",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Center Hall",
+   "b": "Potters Mills",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Potters Mills",
+   "b": "Milroy",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Center Hall",
+   "b": "Spring Mill",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Spring Mill",
+   "b": "Penn Hall",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Center Hall",
+   "b": "Penns Cave",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin road toward Madisonburg passes just above Penns Cave; exact split unclear"
+  },
+  {
+   "a": "Penns Cave",
+   "b": "Spring Mill",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Milroy",
+   "b": "Reedsville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Reedsville",
+   "b": "Yeager",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Yeager",
+   "b": "Burnham",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Burnham",
+   "b": "Lewistown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Reedsville",
+   "b": "Cedar Hills",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cedar Hills",
+   "b": "Belleville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Belleville",
+   "b": "Menno",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Menno",
+   "b": "Allensville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Allensville",
+   "b": "Airydale",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Airydale",
+   "b": "Mill Creek",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mill Creek",
+   "b": "Ardenheim",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ardenheim",
+   "b": "Huntingdon",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lewistown",
+   "b": "McVeytown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Milroy",
+   "b": "Barr",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Barr",
+   "b": "McAlevys Fort",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McAlevys Fort",
+   "b": "Ennisville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ennisville",
+   "b": "Neffs Mills",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ennisville",
+   "b": "Pine Grove Mills",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ennisville",
+   "b": "Donalton",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Donalton",
+   "b": "Huntingdon",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Neffs Mills",
+   "b": "Ribot",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ribot",
+   "b": "Petersburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Birmingham",
+   "b": "Union Furnace",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Union Furnace",
+   "b": "Water Street",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Birmingham",
+   "b": "Arch Spring",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Union Furnace",
+   "b": "Arch Spring",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-thin line"
+  },
+  {
+   "a": "Union Furnace",
+   "b": "Spruce Creek",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Colerain",
+   "b": "Spruce Creek",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Spruce Creek",
+   "b": "Water Street",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Water Street",
+   "b": "Shaversville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Water Street",
+   "b": "Alexandria",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Alexandria",
+   "b": "Huntingdon",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shaversville",
+   "b": "Yellow Springs",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "Yellow Springs",
+   "b": "Williamsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "Canoe Creek",
+   "b": "Yellow Springs",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "via unnamed junction north of Ganister"
+  },
+  {
+   "a": "Canoe Creek",
+   "b": "Ganister",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "via unnamed junction"
+  },
+  {
+   "a": "Ganister",
+   "b": "Williamsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Canoe Creek",
+   "b": "Frankstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line"
+  },
+  {
+   "a": "Frankstown",
+   "b": "Hollidaysburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Williamsburg",
+   "b": "Royer",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Huntingdon",
+   "b": "McConnellstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tipton",
+   "b": "Bellwood",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bellwood",
+   "b": "Juniata",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Juniata",
+   "b": "Altoona",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  }
+ ]
+}

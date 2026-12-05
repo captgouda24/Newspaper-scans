@@ -1,0 +1,750 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1920_vol_3",
+  "year": 1920,
+  "volume": "Official Automobile Blue Book 1920, vol. 3 (Baltimore Section)",
+  "leaf_offset": 61,
+  "pages": [
+   731,
+   732,
+   733,
+   734,
+   735,
+   736,
+   737,
+   738,
+   739,
+   740,
+   741,
+   742,
+   743,
+   744,
+   745,
+   746
+  ],
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5 (subagent, prompt v2), read from page images",
+  "notes": "Leaf offset 61. Page 731 is the end of the Hagerstown Section (tail of a route to Charlottesville, number not printed, 759 assumed; and Route 760). Pages 732-735 and 739, 742 are city maps / points of interest. Route 772 continues past p.746."
+ },
+ "routes": [
+  {
+   "route": 759,
+   "continuation": true,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "places": [
+    {
+     "name": "Flint Hill",
+     "cum_mi": 34.1,
+     "kind": "step",
+     "page": 731
+    },
+    {
+     "name": "Ben Venue",
+     "cum_mi": 40.0,
+     "kind": "step",
+     "page": 731
+    },
+    {
+     "name": "Amissville",
+     "cum_mi": 45.4,
+     "kind": "step",
+     "page": 731
+    },
+    {
+     "name": "Charlottesville",
+     "cum_mi": 112.0,
+     "kind": "step",
+     "page": 731,
+     "via_other_route": true
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "note": "End of a Hagerstown Section route; route number not printed on this page (running header names Route 760, the next route). 759 assumed."
+   }
+  },
+  {
+   "route": 760,
+   "origin": "Winchester",
+   "destination": "New Market, Va.",
+   "total_mi": 62.9,
+   "reverse_route": 882,
+   "surface_text": "Via Front Royal, Compton and Luray. Some macadam and stone road to Front Royal; balance dirt and clay.",
+   "surface_segments": [
+    [
+     0.0,
+     20.7,
+     "Some macadam and stone road"
+    ],
+    [
+     20.7,
+     62.9,
+     "dirt and clay"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Winchester",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 731
+    },
+    {
+     "name": "Front Royal",
+     "cum_mi": 20.7,
+     "kind": "step",
+     "page": 731,
+     "via_other_route": true,
+     "printed_mi": 0.0,
+     "note": "follow Route 758 to Front Royal (20.7 miles), set odometer to 0.0"
+    },
+    {
+     "name": "Limeton",
+     "cum_mi": 29.6,
+     "kind": "thru",
+     "page": 731,
+     "printed_mi": 8.9
+    },
+    {
+     "name": "Bentonville",
+     "cum_mi": 32.3,
+     "kind": "step",
+     "page": 731,
+     "printed_mi": 11.6
+    },
+    {
+     "name": "Overall",
+     "cum_mi": 35.1,
+     "kind": "thru",
+     "page": 731,
+     "printed_mi": 14.4
+    },
+    {
+     "name": "Compton",
+     "cum_mi": 37.2,
+     "kind": "thru",
+     "page": 731,
+     "printed_mi": 16.5
+    },
+    {
+     "name": "Rileyville",
+     "cum_mi": 39.4,
+     "kind": "thru",
+     "page": 731,
+     "printed_mi": 18.7
+    },
+    {
+     "name": "Luray",
+     "cum_mi": 48.4,
+     "kind": "step",
+     "page": 731,
+     "printed_mi": 27.7
+    },
+    {
+     "name": "Hamburg",
+     "cum_mi": 51.2,
+     "kind": "step",
+     "page": 731,
+     "printed_mi": 30.5
+    },
+    {
+     "name": "New Market",
+     "cum_mi": 62.9,
+     "kind": "step",
+     "page": 731,
+     "printed_mi": 42.2
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 761,
+   "origin": "Baltimore, Md.",
+   "destination": "Washington, D. C.",
+   "total_mi": 39.7,
+   "reverse_route": 791,
+   "surface_text": "Via Elkridge, Laurel, Hyattsville and Bladensburg. Macadam and concrete all the way. Summary: 5.8 miles concrete; 33.9 miles macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     39.7,
+     "Via Elkridge, Laurel, Hyattsville and Bladensburg. Macadam and concrete all the way. Summary: 5.8 miles concrete; 33.9 miles macadam."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Baltimore",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 736
+    },
+    {
+     "name": "Elkridge",
+     "cum_mi": 9.6,
+     "kind": "step",
+     "page": 737
+    },
+    {
+     "name": "Laurel",
+     "cum_mi": 20.1,
+     "kind": "step",
+     "page": 737
+    },
+    {
+     "name": "Beltsville",
+     "cum_mi": 26.0,
+     "kind": "step",
+     "page": 737
+    },
+    {
+     "name": "Hyattsville",
+     "cum_mi": 32.3,
+     "kind": "step",
+     "page": 737
+    },
+    {
+     "name": "Bladensburg",
+     "cum_mi": 33.2,
+     "kind": "step",
+     "page": 737,
+     "state": "MD"
+    },
+    {
+     "name": "Washington",
+     "cum_mi": 39.7,
+     "kind": "step",
+     "page": 738
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 763,
+   "origin": "Baltimore",
+   "destination": "Annapolis, Md.",
+   "total_mi": 27.0,
+   "reverse_route": 793,
+   "surface_text": "Via Brooklyn and Glenburnie. All tar macadam and concrete.",
+   "surface_segments": [
+    [
+     0.0,
+     27.0,
+     "Via Brooklyn and Glenburnie. All tar macadam and concrete."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Baltimore",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 738
+    },
+    {
+     "name": "Brooklyn",
+     "cum_mi": 4.4,
+     "kind": "step",
+     "page": 738
+    },
+    {
+     "name": "Glenburnie",
+     "cum_mi": 9.6,
+     "kind": "step",
+     "page": 738
+    },
+    {
+     "name": "Boone",
+     "cum_mi": 17.9,
+     "kind": "thru",
+     "page": 738
+    },
+    {
+     "name": "Revell",
+     "cum_mi": 20.4,
+     "kind": "thru",
+     "page": 738
+    },
+    {
+     "name": "Annapolis",
+     "cum_mi": 27.0,
+     "kind": "step",
+     "page": 740
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 764,
+   "origin": "Annapolis, Md.",
+   "destination": "Washington, D. C.",
+   "total_mi": 42.7,
+   "reverse_route": 792,
+   "surface_text": "Via Parole, Mt. Zion and Upper Marlboro. First 0.6 miles brick; then 4.1 miles concrete to South river; state gravel to Patuxent river; then 3.5 miles concrete; 3.5 miles macadam; 7 miles concrete; balance (7.8 miles) macadam. Summary: 14.6 miles concrete; 11.3 miles macadam; 15.2 miles gravel; 0.6 miles brick.",
+   "surface_segments": [
+    [
+     0.0,
+     0.6,
+     "brick"
+    ],
+    [
+     0.6,
+     4.7,
+     "concrete"
+    ],
+    [
+     4.7,
+     21.0,
+     "state gravel"
+    ],
+    [
+     21.0,
+     24.5,
+     "concrete"
+    ],
+    [
+     24.5,
+     28.0,
+     "macadam"
+    ],
+    [
+     28.0,
+     35.0,
+     "concrete"
+    ],
+    [
+     35.0,
+     42.7,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Annapolis",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 740
+    },
+    {
+     "name": "Parole",
+     "cum_mi": 2.4,
+     "kind": "step",
+     "page": 740
+    },
+    {
+     "name": "Harwood",
+     "cum_mi": 12.0,
+     "kind": "step",
+     "page": 740
+    },
+    {
+     "name": "Mt. Zion",
+     "cum_mi": 15.1,
+     "kind": "step",
+     "page": 740,
+     "note": "printed 'Mt. Zion (Lothian P. O.)'; distance-between 2.1 inconsistent with 12.0 -> 15.1"
+    },
+    {
+     "name": "Drury",
+     "cum_mi": 19.8,
+     "kind": "thru",
+     "page": 740
+    },
+    {
+     "name": "Upper Marlboro",
+     "cum_mi": 23.9,
+     "kind": "step",
+     "page": 740
+    },
+    {
+     "name": "Meadows",
+     "cum_mi": 30.1,
+     "kind": "step",
+     "page": 740,
+     "state": "MD"
+    },
+    {
+     "name": "Washington",
+     "cum_mi": 42.7,
+     "kind": "step",
+     "page": 741
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "gravel segment end taken from Patuxent river bridge (21.0); implied gravel 16.3 mi vs 15.2 in summary. Mt. Zion printed 15.1 total with 2.1 between from Harwood 12.0 (12.0+2.1=14.1); total kept as printed"
+   }
+  },
+  {
+   "route": 767,
+   "origin": "Baltimore",
+   "destination": "Hagerstown, Md.",
+   "total_mi": 71.2,
+   "reverse_route": 748,
+   "surface_text": "Via Catonsville, Elliott City, New Market, Frederick, Middletown and Boonsboro. Macadam all the way, except cobblestone road thru Elliott City.",
+   "surface_segments": [
+    [
+     0.0,
+     71.2,
+     "Via Catonsville, Elliott City, New Market, Frederick, Middletown and Boonsboro. Macadam all the way, except cobblestone road thru Elliott City."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Baltimore",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 741,
+     "state": "MD"
+    },
+    {
+     "name": "Catonsville",
+     "cum_mi": 7.0,
+     "kind": "step",
+     "page": 741
+    },
+    {
+     "name": "Ellicott City",
+     "cum_mi": 10.9,
+     "kind": "step",
+     "page": 741
+    },
+    {
+     "name": "W. Friendship",
+     "cum_mi": 19.7,
+     "kind": "step",
+     "page": 741
+    },
+    {
+     "name": "Cooksville",
+     "cum_mi": 23.5,
+     "kind": "step",
+     "page": 743
+    },
+    {
+     "name": "Lisbon",
+     "cum_mi": 26.4,
+     "kind": "step",
+     "page": 743
+    },
+    {
+     "name": "Ridgeville",
+     "cum_mi": 31.9,
+     "kind": "step",
+     "page": 743
+    },
+    {
+     "name": "New Market",
+     "cum_mi": 37.8,
+     "kind": "step",
+     "page": 743
+    },
+    {
+     "name": "Frederick",
+     "cum_mi": 45.7,
+     "kind": "step",
+     "page": 743
+    },
+    {
+     "name": "Braddock Heights",
+     "cum_mi": 50.7,
+     "kind": "step",
+     "page": 743
+    },
+    {
+     "name": "Middletown",
+     "cum_mi": 53.5,
+     "kind": "step",
+     "page": 743
+    },
+    {
+     "name": "Boonsboro",
+     "cum_mi": 60.9,
+     "kind": "step",
+     "page": 743
+    },
+    {
+     "name": "Benevola",
+     "cum_mi": 63.9,
+     "kind": "step",
+     "page": 743
+    },
+    {
+     "name": "Funkstown",
+     "cum_mi": 68.9,
+     "kind": "step",
+     "page": 743
+    },
+    {
+     "name": "Hagerstown",
+     "cum_mi": 71.2,
+     "kind": "step",
+     "page": 743
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 769,
+   "origin": "Frederick, Md.",
+   "destination": "Winchester, Va.",
+   "total_mi": 50.6,
+   "reverse_route": 887,
+   "surface_text": "Via Knoxville, Harpers Ferry, Halltown, Charles Town, Rippon and Berryville. Macadam and stone road. Toll, $1.00.",
+   "surface_segments": [
+    [
+     0.0,
+     50.6,
+     "Via Knoxville, Harpers Ferry, Halltown, Charles Town, Rippon and Berryville. Macadam and stone road. Toll, $1.00."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Frederick",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 744
+    },
+    {
+     "name": "Jefferson",
+     "cum_mi": 7.7,
+     "kind": "step",
+     "page": 744
+    },
+    {
+     "name": "Knoxville",
+     "cum_mi": 15.5,
+     "kind": "step",
+     "page": 744
+    },
+    {
+     "name": "Weberton",
+     "cum_mi": 16.4,
+     "kind": "step",
+     "page": 744,
+     "state": "MD"
+    },
+    {
+     "name": "Harpers Ferry",
+     "cum_mi": 19.3,
+     "kind": "step",
+     "page": 744,
+     "state": "WV"
+    },
+    {
+     "name": "Bolivar",
+     "cum_mi": 20.4,
+     "kind": "thru",
+     "page": 745,
+     "note": "printed 'Pass Bolivar P. O. on right 20.4'"
+    },
+    {
+     "name": "Halltown",
+     "cum_mi": 23.3,
+     "kind": "step",
+     "page": 745
+    },
+    {
+     "name": "Charles Town",
+     "cum_mi": 27.0,
+     "kind": "step",
+     "page": 745
+    },
+    {
+     "name": "Rippon",
+     "cum_mi": 32.8,
+     "kind": "step",
+     "page": 745,
+     "state": "WV"
+    },
+    {
+     "name": "Gaylord",
+     "cum_mi": 35.7,
+     "kind": "step",
+     "page": 745,
+     "state": "VA"
+    },
+    {
+     "name": "Berryville",
+     "cum_mi": 39.8,
+     "kind": "step",
+     "page": 745
+    },
+    {
+     "name": "Winchester",
+     "cum_mi": 50.6,
+     "kind": "step",
+     "page": 745
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 772,
+   "origin": "Baltimore, Md.",
+   "destination": "Bedford, Pa.",
+   "total_mi": 128.4,
+   "reverse_route": 512,
+   "surface_text": "Via Westminster, Emmitsburg, Blue Ridge Summit, Waynesboro, Greencastle, Mercersburg, McConnellsburg and Everett. Macadam and concrete to Westminster; then 9.8 miles concrete; 2.3 miles macadam; 8 miles concrete to Emmitsburg; next 13 miles gravel and some stone over mountains to Rouzerville; then 25.2 miles stone to Foltz; 13.5 miles gravel, some stony, to Harrisonville; 2 miles concrete; balance (25.4 miles) macadam. Summary: 20.4 miles concrete; 48 miles macadam; 26 miles stone; 25 miles gravel (some stony).",
+   "surface_segments": [
+    [
+     0.0,
+     29.1,
+     "Macadam and concrete"
+    ],
+    [
+     29.1,
+     38.9,
+     "concrete"
+    ],
+    [
+     38.9,
+     41.2,
+     "macadam"
+    ],
+    [
+     41.2,
+     49.2,
+     "concrete"
+    ],
+    [
+     49.2,
+     62.2,
+     "gravel and some stone over mountains"
+    ],
+    [
+     62.2,
+     87.4,
+     "stone"
+    ],
+    [
+     87.4,
+     100.9,
+     "gravel, some stony"
+    ],
+    [
+     100.9,
+     102.9,
+     "concrete"
+    ],
+    [
+     102.9,
+     128.4,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Baltimore",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 746
+    },
+    {
+     "name": "Westminster",
+     "cum_mi": 29.1,
+     "kind": "step",
+     "page": 746,
+     "via_other_route": true,
+     "printed_mi": 0.0
+    },
+    {
+     "name": "Frizzleburg",
+     "cum_mi": 33.8,
+     "kind": "step",
+     "page": 746,
+     "printed_mi": 4.7
+    },
+    {
+     "name": "Tyrone",
+     "cum_mi": 35.6,
+     "kind": "step",
+     "page": 746,
+     "printed_mi": 6.5
+    },
+    {
+     "name": "Taneytown",
+     "cum_mi": 40.9,
+     "kind": "step",
+     "page": 746,
+     "printed_mi": 11.8
+    },
+    {
+     "name": "Emmitsburg",
+     "cum_mi": 49.5,
+     "kind": "step",
+     "page": 746,
+     "state": "MD",
+     "printed_mi": 20.4
+    },
+    {
+     "name": "Fountain Dale",
+     "cum_mi": 56.3,
+     "kind": "thru",
+     "page": 746,
+     "state": "PA",
+     "printed_mi": 27.2
+    },
+    {
+     "name": "Charmian",
+     "cum_mi": 58.5,
+     "kind": "thru",
+     "page": 746,
+     "note": "printed 'Charmian P. O.'",
+     "printed_mi": 29.4
+    },
+    {
+     "name": "Blue Ridge Summit",
+     "cum_mi": 59.1,
+     "kind": "step",
+     "page": 746,
+     "printed_mi": 30.0
+    },
+    {
+     "name": "Rouzerville",
+     "cum_mi": 62.2,
+     "kind": "step",
+     "page": 746,
+     "printed_mi": 33.1
+    },
+    {
+     "name": "Waynesboro",
+     "cum_mi": 65.4,
+     "kind": "step",
+     "page": 746,
+     "printed_mi": 36.3
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "segments_tile": true,
+    "note": "Westminster reached via Route 774 (29.1 mi) with odometer reset; cum_mi = printed + 29.1. Itemized surface sums to 128.3; route continues past the last page of this shard (p.746)."
+   }
+  }
+ ]
+}

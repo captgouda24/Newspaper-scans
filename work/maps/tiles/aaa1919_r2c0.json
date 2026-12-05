@@ -1,0 +1,729 @@
+{
+ "tile_id": "aaa1919_r2c0",
+ "map_id": "aaa1919",
+ "model": "claude-opus-5-5",
+ "prompt": "prompts/maps/map_tile_roads_v2.md",
+ "reading": "Read the legend crop (heavy lines = main arteries of travel, thin = other roads; no mileage printed, so all miles null) and the 4 quadrants, then enlarged crops z_a1-z_a5, z_b1-z_b3, z_c1-z_c3, z_d1 in work/maps/shard_inputs/175/. Heavy = main_artery, hairline = other_road; middle-weight lines classed main_artery with low confidence. Edges through unnamed junctions are noted. Places cut off at the tile edge (Woodbury, Everett, Shippensburg, Fayetteville, Honey Grove, Mill Creek) are named from the visible fragment and kept low. Names written as printed (Satillo, Cassville print looks like 'Cessville').",
+ "places": [
+  "Hollidaysburg",
+  "Royer",
+  "Barbara",
+  "Drab",
+  "James Creek",
+  "Roaring Spring",
+  "Martinsburg",
+  "Clover Creek",
+  "Curryville",
+  "Russellville",
+  "Saxton",
+  "Loysburg",
+  "Hopewell",
+  "Mapleton",
+  "Mill Creek",
+  "Mt. Union",
+  "Colfax",
+  "Calvin",
+  "Cassville",
+  "Satillo",
+  "Three Springs",
+  "Orbisonia",
+  "Shirleysburg",
+  "Shade Valley",
+  "Shade Gap",
+  "Peru Mills",
+  "Rose Farm",
+  "E. Waterford",
+  "Blain",
+  "New Germantown",
+  "Blairs Mills",
+  "Concord",
+  "Doylesburg",
+  "Dry Run",
+  "Spring Run",
+  "Tatesville",
+  "Breezewood",
+  "Juniata Crossings",
+  "Clearville",
+  "Emmaville",
+  "Hubelsville",
+  "Gracey",
+  "Hustontown",
+  "Saluvia",
+  "Harrisonville",
+  "McConnellsburg",
+  "Pleasant Ridge",
+  "Burnt Cabins",
+  "Mentzer",
+  "Fannettsburg",
+  "Richmond Furnace",
+  "Strasburg",
+  "Pleasant Hall",
+  "Culbertson",
+  "Green Village",
+  "Newburg",
+  "Roxbury",
+  "Scotland",
+  "Chambersburg",
+  "Stonehenge",
+  "Ft. Loudon",
+  "St. Thomas"
+ ],
+ "edges": [
+  {
+   "a": "Royer",
+   "b": "Barbara",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-heavy line"
+  },
+  {
+   "a": "Barbara",
+   "b": "Martinsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Roaring Spring",
+   "b": "Martinsburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Roaring Spring dot off tile to the west; only label visible"
+  },
+  {
+   "a": "Drab",
+   "b": "Clover Creek",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Martinsburg",
+   "b": "Clover Creek",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Martinsburg",
+   "b": "Curryville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Curryville",
+   "b": "Woodbury",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Woodbury cut off at west edge (only 'y' visible)"
+  },
+  {
+   "a": "Woodbury",
+   "b": "Loysburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Woodbury name cut off at west edge"
+  },
+  {
+   "a": "James Creek",
+   "b": "Russellville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Russellville",
+   "b": "Saxton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy road passes a junction west of Saxton; Saxton on a short spur"
+  },
+  {
+   "a": "Saxton",
+   "b": "Hopewell",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via junction west of Saxton, spur to Saxton"
+  },
+  {
+   "a": "Hopewell",
+   "b": "Tatesville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Loysburg",
+   "b": "Tatesville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin line with side branches"
+  },
+  {
+   "a": "Loysburg",
+   "b": "Hopewell",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin line from Loysburg joins the Hopewell-Tatesville heavy road at an unnamed junction"
+  },
+  {
+   "a": "Tatesville",
+   "b": "Everett",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Everett cut off at west edge (only 'tt' visible)"
+  },
+  {
+   "a": "Everett",
+   "b": "Breezewood",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Everett name cut off; heavy road passes Juniata Crossings label (no dot)"
+  },
+  {
+   "a": "Everett",
+   "b": "Clearville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Everett name cut off"
+  },
+  {
+   "a": "Breezewood",
+   "b": "Emmaville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Breezewood",
+   "b": "Saluvia",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Saluvia",
+   "b": "Harrisonville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Harrisonville",
+   "b": "McConnellsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Harrisonville",
+   "b": "Pleasant Ridge",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin line from Harrisonville passes west of McConnellsburg label to Pleasant Ridge"
+  },
+  {
+   "a": "Hustontown",
+   "b": "Harrisonville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "dashed thin line"
+  },
+  {
+   "a": "Hustontown",
+   "b": "Saluvia",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin line meets the heavy road at an unnamed junction just west of Saluvia"
+  },
+  {
+   "a": "Gracey",
+   "b": "Hustontown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hubelsville",
+   "b": "Gracey",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Three Springs",
+   "b": "Hubelsville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Satillo",
+   "b": "Three Springs",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cassville",
+   "b": "Satillo",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Calvin",
+   "b": "Cassville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Colfax",
+   "b": "Calvin",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mapleton",
+   "b": "Colfax",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mapleton",
+   "b": "Mt. Union",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mill Creek",
+   "b": "Mapleton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy road runs from Mill Creek to just beside the Mapleton dot then east to Mt. Union"
+  },
+  {
+   "a": "Mt. Union",
+   "b": "Shirleysburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shirleysburg",
+   "b": "Orbisonia",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Orbisonia",
+   "b": "Shade Gap",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shade Gap",
+   "b": "Shade Valley",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "Shade Gap",
+   "b": "Spring Run",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shade Gap",
+   "b": "Mentzer",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mentzer",
+   "b": "Burnt Cabins",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shade Valley",
+   "b": "Blairs Mills",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "Peru Mills",
+   "b": "Blairs Mills",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Blairs Mills",
+   "b": "Rose Farm",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "Rose Farm",
+   "b": "E. Waterford",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "E. Waterford",
+   "b": "Honey Grove",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight; Honey Grove cut off at east edge ('Hon')"
+  },
+  {
+   "a": "Blairs Mills",
+   "b": "Concord",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "Concord",
+   "b": "New Germantown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line; New Germantown cut off ('New Germ')"
+  },
+  {
+   "a": "New Germantown",
+   "b": "Blain",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "dashed segment over steep mountain"
+  },
+  {
+   "a": "Concord",
+   "b": "Doylesburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "Doylesburg",
+   "b": "Dry Run",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "Dry Run",
+   "b": "Spring Run",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "Spring Run",
+   "b": "Fannettsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "Spring Run",
+   "b": "Roxbury",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "long looping thin line north then south to Roxbury"
+  },
+  {
+   "a": "Burnt Cabins",
+   "b": "Fannettsburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Burnt Cabins",
+   "b": "McConnellsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy road west from Burnt Cabins to unnamed junction, then south to McConnellsburg"
+  },
+  {
+   "a": "Burnt Cabins",
+   "b": "Hustontown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy to unnamed junction east of Hustontown, thin beyond; class mixed"
+  },
+  {
+   "a": "Hustontown",
+   "b": "McConnellsburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin line SE to the Burnt Cabins-McConnellsburg road at unnamed junction"
+  },
+  {
+   "a": "McConnellsburg",
+   "b": "Ft. Loudon",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fannettsburg",
+   "b": "Richmond Furnace",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Richmond Furnace",
+   "b": "Ft. Loudon",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ft. Loudon",
+   "b": "St. Thomas",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "St. Thomas",
+   "b": "Chambersburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Chambersburg",
+   "b": "Stonehenge",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stonehenge",
+   "b": "Fayetteville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Fayetteville cut off at east edge"
+  },
+  {
+   "a": "Chambersburg",
+   "b": "Green Village",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Green Village",
+   "b": "Shippensburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Shippensburg cut off at east edge ('Shi')"
+  },
+  {
+   "a": "Fannettsburg",
+   "b": "Strasburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Strasburg",
+   "b": "Pleasant Hall",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pleasant Hall",
+   "b": "Shippensburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Shippensburg name cut off"
+  },
+  {
+   "a": "Roxbury",
+   "b": "Newburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Roxbury",
+   "b": "Shippensburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Shippensburg name cut off"
+  },
+  {
+   "a": "Newburg",
+   "b": "Shippensburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Shippensburg name cut off"
+  },
+  {
+   "a": "Green Village",
+   "b": "Scotland",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Scotland has no dot; label at junction"
+  },
+  {
+   "a": "Scotland",
+   "b": "Shippensburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Scotland no dot; Shippensburg cut off"
+  },
+  {
+   "a": "Scotland",
+   "b": "Fayetteville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Scotland no dot; Fayetteville cut off"
+  },
+  {
+   "a": "Green Village",
+   "b": "Culbertson",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin line"
+  }
+ ]
+}

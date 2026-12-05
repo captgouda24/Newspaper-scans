@@ -32,6 +32,12 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 | `output/maps/handcheck/clason1926_all/` | 5.3M | n/a | Random 60-edge hand-check sample across all 9 tiles (Rumsey-derived crops, CC BY-NC-SA, attribution in README) | claude/maps |
 
 | `data/national/gazetteer_gnis_us.csv.gz` | 3.9M | `b7d0d87c06aeed89` | USGS GNIS populated places, contiguous US + DC (188,561), archive 2021-08-25 AllStates.zip (https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/Archive/MainDomestic/AllStates.zip); `scripts/maps/21_national_gazetteer.py` | claude/maps |
+| `data/national/rail_atack_1898_edges.csv.gz` | 0.9M | `2a638afd3190beca` | Atack railroad GIS (InOpBy<=1898) snapped to GNIS towns (1.2 km), station-to-station adjacency by Dijkstra on the line network; `scripts/maps/22_national_atack_edges.py` | claude/maps |
+| `data/national/rail_atack_1898_nodes.csv.gz` | 1.2M | `7660e1ce4fd4c37e` | Atack railroad GIS (InOpBy<=1898) snapped to GNIS towns (1.2 km), station-to-station adjacency by Dijkstra on the line network; `scripts/maps/22_national_atack_edges.py` | claude/maps |
+| `data/national/rail_atack_1903_edges.csv.gz` | 0.9M | `da02196ea1711d67` | Atack railroad GIS (InOpBy<=1903) snapped to GNIS towns (1.2 km), station-to-station adjacency by Dijkstra on the line network; `scripts/maps/22_national_atack_edges.py` | claude/maps |
+| `data/national/rail_atack_1903_nodes.csv.gz` | 1.3M | `d3b4362ee12b0850` | Atack railroad GIS (InOpBy<=1903) snapped to GNIS towns (1.2 km), station-to-station adjacency by Dijkstra on the line network; `scripts/maps/22_national_atack_edges.py` | claude/maps |
+| `data/national/rail_atack_1911_edges.csv.gz` | 1.0M | `93af49e0aba75927` | Atack railroad GIS (InOpBy<=1911) snapped to GNIS towns (1.2 km), station-to-station adjacency by Dijkstra on the line network; `scripts/maps/22_national_atack_edges.py` | claude/maps |
+| `data/national/rail_atack_1911_nodes.csv.gz` | 1.4M | `be700596af849613` | Atack railroad GIS (InOpBy<=1911) snapped to GNIS towns (1.2 km), station-to-station adjacency by Dijkstra on the line network; `scripts/maps/22_national_atack_edges.py` | claude/maps |
 | `data/maps/edges_consensus.csv` | 0.4M | `ed113dd2838a31ca` | One row per town pair and mode with support grade across sources; `scripts/maps/20_consensus.py` | claude/maps |
 
 ### Maps workstream files on Hugging Face (https://huggingface.co/datasets/captgouda24/newspaper-ads-data, private)

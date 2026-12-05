@@ -1,0 +1,685 @@
+{
+ "tile_id": "aaa1919_r3c2",
+ "map_id": "aaa1919",
+ "model": "claude-opus-5-5",
+ "reading": "Read legend and all four quadrants; cropped/enlarged NE and SE of a and W/E halves of b into shard_inputs/181. No mileages printed. Middle-weight lines classed main_artery low. Edges to names truncated at the east edge (Newa.., Kenne.., Chesapea.., C.. at Conowingo bridge) omitted.",
+ "places": [
+  "Dallastown",
+  "Red Lion",
+  "New Bridgeville",
+  "Brogueville",
+  "Chanceford",
+  "Airville",
+  "Sunnyburn",
+  "W. Bangor",
+  "Hametown",
+  "Shrewsbury",
+  "Safe Harbor",
+  "Marticville",
+  "Pequa Creek",
+  "Rawlinsville",
+  "York Furnace",
+  "Bethesda",
+  "McCalls Ferry",
+  "Furniss",
+  "Greene",
+  "Peach Bottom",
+  "Pleasant Grove",
+  "Castleton",
+  "Dublin",
+  "Parkton",
+  "Shawsville",
+  "Jarrettsville",
+  "Hereford",
+  "Hickory",
+  "Belair",
+  "Churchville",
+  "Record",
+  "Fork",
+  "Benson",
+  "Cockeysville",
+  "Aberdeen",
+  "Abingdon",
+  "Havre de Grace",
+  "Perryville",
+  "Aikin",
+  "Charlestown",
+  "North East",
+  "Elkton",
+  "Woodlawn",
+  "Bayview",
+  "Childs",
+  "Cherry Hill",
+  "Andover",
+  "Fairhill",
+  "Blue Ball",
+  "Calvert",
+  "Rising Sun",
+  "Conowingo",
+  "Chrome",
+  "Barnsley",
+  "Oxford",
+  "Lincoln University",
+  "Jennersville",
+  "West Grove",
+  "Russellville",
+  "Chatham",
+  "Cochranville",
+  "Pine Grove",
+  "Little Britain",
+  "Wakefield",
+  "Lyles",
+  "Fairmount",
+  "Unicorn",
+  "Mechanic Grove",
+  "Quarryville",
+  "Providence",
+  "Greentree"
+ ],
+ "edges": [
+  {
+   "a": "Dallastown",
+   "b": "Red Lion",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Red Lion",
+   "b": "Brogueville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Brogueville",
+   "b": "Chanceford",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Chanceford",
+   "b": "Airville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Airville",
+   "b": "Sunnyburn",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Sunnyburn",
+   "b": "W. Bangor",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "W. Bangor",
+   "b": "Dublin",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Bridgeville",
+   "b": "York Furnace",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Marticville",
+   "b": "Pequa Creek",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bethesda",
+   "b": "McCalls Ferry",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rawlinsville",
+   "b": "McCalls Ferry",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "joins Bethesda road just E of McCalls Ferry"
+  },
+  {
+   "a": "Rawlinsville",
+   "b": "Providence",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Furniss",
+   "b": "Greene",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Greene",
+   "b": "Peach Bottom",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Peach Bottom spur meets Greene-Pleasant Grove road"
+  },
+  {
+   "a": "Peach Bottom",
+   "b": "Pleasant Grove",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Furniss",
+   "b": "Mechanic Grove",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pleasant Grove",
+   "b": "Conowingo",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Quarryville",
+   "b": "Providence",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Quarryville",
+   "b": "Greentree",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "Quarryville",
+   "b": "Mechanic Grove",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "Mechanic Grove",
+   "b": "Unicorn",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "Unicorn",
+   "b": "Fairmount",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fairmount",
+   "b": "Little Britain",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Little Britain",
+   "b": "Rising Sun",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Unicorn",
+   "b": "Wakefield",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wakefield",
+   "b": "Lyles",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Little Britain",
+   "b": "Conowingo",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "diagonal thin line SW past Lyles toward Conowingo"
+  },
+  {
+   "a": "Fairmount",
+   "b": "Pine Grove",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "branches just S of Fairmount"
+  },
+  {
+   "a": "Pine Grove",
+   "b": "Oxford",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Conowingo",
+   "b": "Rising Sun",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rising Sun",
+   "b": "Barnsley",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Barnsley",
+   "b": "Oxford",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Oxford",
+   "b": "Jennersville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Jennersville",
+   "b": "West Grove",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Calvert",
+   "b": "Chrome",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Chrome",
+   "b": "Barnsley",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Calvert",
+   "b": "Blue Ball",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Blue Ball",
+   "b": "Fairhill",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Calvert",
+   "b": "Woodlawn",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Oxford",
+   "b": "Blue Ball",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Blue Ball",
+   "b": "Childs",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Childs",
+   "b": "Elkton",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Oxford",
+   "b": "Russellville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Russellville",
+   "b": "Cochranville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cochranville",
+   "b": "Chatham",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fairhill",
+   "b": "Andover",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Andover",
+   "b": "Cherry Hill",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cherry Hill",
+   "b": "Elkton",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Woodlawn",
+   "b": "Bayview",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bayview",
+   "b": "North East",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rising Sun",
+   "b": "Woodlawn",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Woodlawn",
+   "b": "Aikin",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Aikin",
+   "b": "Perryville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Perryville",
+   "b": "Charlestown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "Charlestown",
+   "b": "North East",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "North East",
+   "b": "Elkton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Havre de Grace",
+   "b": "Perryville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Havre de Grace",
+   "b": "Aberdeen",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Aberdeen",
+   "b": "Abingdon",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Havre de Grace",
+   "b": "Churchville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Belair",
+   "b": "Churchville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dublin",
+   "b": "Hickory",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hickory",
+   "b": "Belair",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Belair",
+   "b": "Benson",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dublin",
+   "b": "Conowingo",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dublin",
+   "b": "Castleton",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Jarrettsville",
+   "b": "Shawsville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shawsville",
+   "b": "Parkton",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Jarrettsville",
+   "b": "Belair",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line, joins heavy road just N of Belair"
+  },
+  {
+   "a": "Parkton",
+   "b": "Hereford",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hereford",
+   "b": "Cockeysville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shrewsbury",
+   "b": "Parkton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Shrewsbury circle at W edge"
+  },
+  {
+   "a": "Record",
+   "b": "Fork",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Record",
+   "b": "Benson",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "short spur E to heavy road near Benson"
+  }
+ ]
+}

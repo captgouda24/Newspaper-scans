@@ -1,0 +1,525 @@
+{
+ "tile_id": "rm1924w_r2c0",
+ "map_id": "rm1924_pa_west",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Alverton",
+  "Bear Run",
+  "Bluestone",
+  "Brinkerton",
+  "Broad Ford",
+  "Bruner Run",
+  "Calumet",
+  "Champion",
+  "Claircrest",
+  "Connellsville",
+  "Davistown",
+  "Dunbar",
+  "Everson",
+  "Ferguson",
+  "Hammondsville",
+  "Hecla",
+  "Hunker",
+  "Indian Creek",
+  "Indian Head",
+  "Iron Bridge",
+  "Jones Mills",
+  "Killarney Park",
+  "Kimmel",
+  "Kingwood",
+  "Kregar",
+  "Mammoth",
+  "McClure",
+  "McSpadden",
+  "Mill Run",
+  "Morewood",
+  "Moyer",
+  "Mt. Braddock",
+  "Mt. Pleasant",
+  "Murdock",
+  "New Stanton",
+  "Ohiopyle",
+  "Pechin",
+  "Pennsville",
+  "Percy",
+  "Pershing",
+  "Rockwood",
+  "Rodgers",
+  "Ruffsdale",
+  "S. Connellsville",
+  "Scottdale",
+  "Stauffer",
+  "Stewarton",
+  "Tarr",
+  "Trauger",
+  "Trotter",
+  "Upper Dam",
+  "Waltz",
+  "White Bridge",
+  "Wilson",
+  "Youngstown Jc.",
+  "Yukon"
+ ],
+ "edges": [
+  {
+   "a": "Yukon",
+   "b": "Waltz",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "along Sewickley Cr."
+  },
+  {
+   "a": "Waltz",
+   "b": "Hunker",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hunker",
+   "b": "New Stanton",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Hunker",
+   "b": "Ruffsdale",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Ruffsdale",
+   "b": "Tarr",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Tarr",
+   "b": "Alverton",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Alverton",
+   "b": "Scottdale",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Brinkerton",
+   "b": "Wilson",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Wilson",
+   "b": "Calumet",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Calumet",
+   "b": "Mammoth",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Brinkerton",
+   "b": "Hecla",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "Hecla (Southwest P.O.)"
+  },
+  {
+   "a": "Mt. Pleasant",
+   "b": "Pershing",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Pershing",
+   "b": "Stauffer",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Stauffer",
+   "b": "Hammondsville",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Hammondsville",
+   "b": "Iron Bridge",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Iron Bridge",
+   "b": "Scottdale",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Hammondsville",
+   "b": "McClure",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "McClure",
+   "b": "Everson",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Scottdale",
+   "b": "Everson",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Everson",
+   "b": "Pennsville",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Pennsville",
+   "b": "Moyer",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Broad Ford",
+   "b": "Connellsville",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Connellsville",
+   "b": "S. Connellsville",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "S. Connellsville",
+   "b": "Bluestone",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Dunbar",
+   "b": "Pechin",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Pechin",
+   "b": "Mt. Braddock",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Mt. Braddock",
+   "b": "Percy",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Percy",
+   "b": "Youngstown Jc.",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Dunbar",
+   "b": "Upper Dam",
+   "mode": "steam",
+   "rr_number": "102",
+   "confidence": "high",
+   "note": "N.H. & D."
+  },
+  {
+   "a": "Indian Creek",
+   "b": "Bruner Run",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Bruner Run",
+   "b": "Stewarton",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Stewarton",
+   "b": "Bear Run",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Bear Run",
+   "b": "Ohiopyle",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Kregar",
+   "b": "Jones Mills",
+   "mode": "steam",
+   "rr_number": "68",
+   "confidence": "high"
+  },
+  {
+   "a": "Jones Mills",
+   "b": "Champion",
+   "mode": "steam",
+   "rr_number": "68",
+   "confidence": "high"
+  },
+  {
+   "a": "Champion",
+   "b": "Davistown",
+   "mode": "steam",
+   "rr_number": "68",
+   "confidence": "low"
+  },
+  {
+   "a": "Davistown",
+   "b": "Indian Head",
+   "mode": "steam",
+   "rr_number": "68",
+   "confidence": "high"
+  },
+  {
+   "a": "Indian Head",
+   "b": "Claircrest",
+   "mode": "steam",
+   "rr_number": "68",
+   "confidence": "low"
+  },
+  {
+   "a": "Claircrest",
+   "b": "Rodgers",
+   "mode": "steam",
+   "rr_number": "68",
+   "confidence": "low"
+  },
+  {
+   "a": "Rodgers",
+   "b": "White Bridge",
+   "mode": "steam",
+   "rr_number": "68",
+   "confidence": "high"
+  },
+  {
+   "a": "White Bridge",
+   "b": "Killarney Park",
+   "mode": "steam",
+   "rr_number": "68",
+   "confidence": "low"
+  },
+  {
+   "a": "Killarney Park",
+   "b": "Indian Creek",
+   "mode": "steam",
+   "rr_number": "68",
+   "confidence": "low"
+  },
+  {
+   "a": "Killarney Park",
+   "b": "Mill Run",
+   "mode": "steam",
+   "rr_number": "68",
+   "confidence": "low"
+  },
+  {
+   "a": "Rockwood",
+   "b": "Murdock",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Rockwood",
+   "b": "McSpadden",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low",
+   "note": "label truncated McSpad.."
+  },
+  {
+   "a": "Kimmel",
+   "b": "Kingwood",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "New Stanton",
+   "b": "Hunker",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hunker",
+   "b": "Ruffsdale",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ruffsdale",
+   "b": "Tarr",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tarr",
+   "b": "Morewood",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Morewood",
+   "b": "Mt. Pleasant",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tarr",
+   "b": "Alverton",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Alverton",
+   "b": "Scottdale",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Mt. Pleasant",
+   "b": "Scottdale",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Pleasant",
+   "b": "Brinkerton",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Mt. Pleasant",
+   "b": "Trauger",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "via junction near Hecla"
+  },
+  {
+   "a": "Scottdale",
+   "b": "Everson",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Everson",
+   "b": "Pennsville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Pennsville",
+   "b": "Moyer",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Moyer",
+   "b": "Connellsville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Connellsville",
+   "b": "S. Connellsville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Connellsville",
+   "b": "Dunbar",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Dunbar",
+   "b": "Ferguson",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Ferguson",
+   "b": "Percy",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Connellsville",
+   "b": "Trotter",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  }
+ ]
+}

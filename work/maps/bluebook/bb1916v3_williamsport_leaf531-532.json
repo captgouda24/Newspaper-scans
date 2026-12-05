@@ -1,0 +1,196 @@
+{
+ "source": {
+  "ia_id": "baskes_gv1024_a92_1916_v_3",
+  "year": 1916,
+  "volume": "Official Automobile Blue Book 1916, vol. 3 (Williamsport Section)",
+  "pages": [
+   494,
+   495
+  ],
+  "leaves": [
+   531,
+   532
+  ],
+  "leaf_offset": 37,
+  "extracted_by": "claude-opus-5-5 (subagent shard 127), read from page images",
+  "prompt": "prompts/maps/bluebook_route_v2.md"
+ },
+ "routes": [
+  {
+   "route": 447,
+   "continuation": true,
+   "origin": null,
+   "destination": null,
+   "total_mi": 103.3,
+   "reverse_route": null,
+   "surface_text": "",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Fleming",
+     "cum_mi": 62.0,
+     "kind": "thru",
+     "page": 494
+    },
+    {
+     "name": "Juliana",
+     "cum_mi": 66.3,
+     "kind": "thru",
+     "page": 494
+    },
+    {
+     "name": "Port Matilda",
+     "cum_mi": 73.9,
+     "kind": "step",
+     "page": 494
+    },
+    {
+     "name": "Bald Eagle",
+     "cum_mi": 82.6,
+     "kind": "step",
+     "page": 494
+    },
+    {
+     "name": "Tyrone",
+     "cum_mi": 87.6,
+     "kind": "step",
+     "page": 494
+    },
+    {
+     "name": "Juniata",
+     "cum_mi": 101.4,
+     "kind": "thru",
+     "page": 494
+    },
+    {
+     "name": "Altoona",
+     "cum_mi": 103.3,
+     "kind": "step",
+     "page": 494
+    }
+   ],
+   "note": "Continuation of Route 447 (Williamsport to Altoona, Pa.--103.3 m.; header on page 492, previous shard). Running page header on p494 reads 'Route 448' (the route that starts lower on the page); route number 447 taken from the Altoona 103.3 terminus matching the 447 header.",
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": null
+   }
+  },
+  {
+   "route": 448,
+   "origin": "Bellefonte",
+   "destination": "Lewistown",
+   "total_mi": 31.8,
+   "reverse_route": 477,
+   "surface_text": "Over the \"Seven-Mountain Road.\" All good stone and shale. There are long climbs over the mountains, but none of them are steep. With connection to Penn's Cave in Note (a).",
+   "surface_segments": [
+    [
+     0.0,
+     31.8,
+     "All good stone and shale"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bellefonte",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 494
+    },
+    {
+     "name": "Axemann",
+     "cum_mi": 2.2,
+     "kind": "thru",
+     "page": 494
+    },
+    {
+     "name": "Pleasant Gap",
+     "cum_mi": 5.2,
+     "kind": "thru",
+     "page": 494
+    },
+    {
+     "name": "Center Hall",
+     "cum_mi": 8.7,
+     "kind": "step",
+     "page": 495
+    },
+    {
+     "name": "Potter's Mills",
+     "cum_mi": 13.8,
+     "kind": "thru",
+     "page": 495
+    },
+    {
+     "name": "Milroy",
+     "cum_mi": 22.2,
+     "kind": "thru",
+     "page": 495
+    },
+    {
+     "name": "Reedsville",
+     "cum_mi": 26.0,
+     "kind": "step",
+     "page": 495
+    },
+    {
+     "name": "Yeagertown",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 495,
+     "note": "printed 'Yeagertown P. O.'; no mileage, between 27.2 and 29.7"
+    },
+    {
+     "name": "Lewistown",
+     "cum_mi": 31.8,
+     "kind": "step",
+     "page": 495
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 448,
+   "variant": "a",
+   "origin": "Center Hall",
+   "destination": "Penn's Cave",
+   "total_mi": 5.6,
+   "reverse_route": null,
+   "surface_text": "For Penn's Cave.",
+   "surface_segments": [
+    [
+     0.0,
+     5.6,
+     "stone road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Center Hall",
+     "cum_mi": 0.0,
+     "printed_mi": 8.7,
+     "kind": "step",
+     "page": 495
+    },
+    {
+     "name": "Penn's Cave",
+     "cum_mi": 5.6,
+     "printed_mi": 14.3,
+     "kind": "step",
+     "page": 495,
+     "note": "attraction (cave), not a town"
+    }
+   ],
+   "note": "Note (a) of Route 448; mileages printed on main-route odometer (Center Hall 8.7, Penn's Cave 14.3); cum_mi re-based to 0.0 at Center Hall. Penn's Cave is a cave attraction, kept as the note's destination.",
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  }
+ ]
+}

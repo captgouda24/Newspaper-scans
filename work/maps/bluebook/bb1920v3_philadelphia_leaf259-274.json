@@ -1,0 +1,611 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1920_vol_3",
+  "year": 1920,
+  "volume": "Official Automobile Blue Book 1920, vol. 3",
+  "pages": [
+   240,
+   241,
+   242,
+   243,
+   244,
+   245,
+   246,
+   247,
+   248,
+   249,
+   250,
+   251
+  ],
+  "leaf_offset": 19,
+  "leaf_offset_note": "leaves 259-265 = pp. 240-246 (offset 19); leaves 266-269 are an unnumbered United Hotels insert (ads/map); leaves 270-274 = pp. 247-251 (offset 23). Pages 241-245 are points of interest and city maps (no routes).",
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5"
+ },
+ "routes": [
+  {
+   "route": 158,
+   "continuation": true,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "places": [
+    {
+     "name": "Kingston",
+     "cum_mi": 13.7,
+     "kind": "step",
+     "page": 240
+    },
+    {
+     "name": "Rocky Hill",
+     "cum_mi": 15.7,
+     "kind": "step",
+     "page": 240
+    },
+    {
+     "name": "Harlingen",
+     "cum_mi": 19.9,
+     "kind": "step",
+     "page": 240
+    },
+    {
+     "name": "Bellemead",
+     "cum_mi": 21.5,
+     "kind": "thru",
+     "page": 240,
+     "note": "printed 'Cross RR at Bellemead* Sta.'; kept because the footnote describes Bellemead, N. J. as a place"
+    },
+    {
+     "name": "Somerville",
+     "cum_mi": 29.3,
+     "kind": "step",
+     "page": 240
+    },
+    {
+     "name": "Pluckemin",
+     "cum_mi": 35.4,
+     "kind": "step",
+     "page": 240
+    },
+    {
+     "name": "Bedminster",
+     "cum_mi": 37.8,
+     "kind": "step",
+     "page": 240
+    },
+    {
+     "name": "Far Hills",
+     "cum_mi": 38.3,
+     "kind": "step",
+     "page": 240
+    },
+    {
+     "name": "Bernardsville",
+     "cum_mi": 42.8,
+     "kind": "step",
+     "page": 240
+    },
+    {
+     "name": "Blaziers Corners",
+     "cum_mi": 43.4,
+     "kind": "step",
+     "page": 240
+    },
+    {
+     "name": "Morristown",
+     "cum_mi": 50.2,
+     "kind": "step",
+     "page": 240
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": null,
+    "segments_tile_total": null,
+    "notes": "Continuation of Route 158 (Trenton Section; header in previous shard), ends at Morristown 50.2. S. Somerville Sta. omitted. Text 'Avoid left-hand street at bank 13.4' after Far Hills is a misprint (likely 39.4); not a place."
+   }
+  },
+  {
+   "route": 161,
+   "origin": "Philadelphia",
+   "destination": "Trenton",
+   "total_mi": 31.9,
+   "reverse_route": 150,
+   "surface_text": "Via Bustleton and Langhorne. Macadam road all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     31.9,
+     "Macadam road all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Philadelphia",
+     "state": "PA",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 246
+    },
+    {
+     "name": "Bustleton",
+     "cum_mi": 12.8,
+     "kind": "step",
+     "page": 246
+    },
+    {
+     "name": "Trappe",
+     "cum_mi": 18.0,
+     "kind": "step",
+     "page": 246
+    },
+    {
+     "name": "Oakford",
+     "cum_mi": 19.3,
+     "kind": "thru",
+     "page": 246
+    },
+    {
+     "name": "Langhorne",
+     "cum_mi": 22.5,
+     "kind": "step",
+     "page": 246
+    },
+    {
+     "name": "Oxford",
+     "state": "Pa.",
+     "cum_mi": 25.4,
+     "kind": "thru",
+     "page": 246
+    },
+    {
+     "name": "Morrisville",
+     "cum_mi": 30.7,
+     "kind": "thru",
+     "page": 246,
+     "note": "'Join trolley at Morrisville 30.7'"
+    },
+    {
+     "name": "Trenton",
+     "state": "N. J.",
+     "cum_mi": 31.9,
+     "kind": "step",
+     "page": 246
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Glenlake Sta. omitted; U. S. Aero Mail sta. not a place."
+   }
+  },
+  {
+   "route": 163,
+   "origin": "Philadelphia",
+   "destination": "Trenton",
+   "total_mi": 36.4,
+   "reverse_route": 149,
+   "surface_text": "Via Bustleton, Bristol and Falsington. Macadam road all the way with a short stretch of concrete.",
+   "surface_segments": [
+    [
+     0.0,
+     36.4,
+     "Macadam road all the way with a short stretch of concrete"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Philadelphia",
+     "state": "PA",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 247
+    },
+    {
+     "name": "Bustleton",
+     "cum_mi": 12.8,
+     "kind": "step",
+     "page": 247
+    },
+    {
+     "name": "Cornwells Heights",
+     "cum_mi": 18.6,
+     "kind": "step",
+     "page": 247
+    },
+    {
+     "name": "Eddington",
+     "cum_mi": 20.1,
+     "kind": "thru",
+     "page": 247
+    },
+    {
+     "name": "Corydon",
+     "cum_mi": 21.7,
+     "kind": "thru",
+     "page": 247
+    },
+    {
+     "name": "Bristol",
+     "cum_mi": 24.3,
+     "kind": "step",
+     "page": 247
+    },
+    {
+     "name": "Emilie",
+     "cum_mi": 29.1,
+     "kind": "step",
+     "page": 247
+    },
+    {
+     "name": "Falsington",
+     "state": "Pa.",
+     "cum_mi": 32.0,
+     "kind": "step",
+     "page": 247
+    },
+    {
+     "name": "Trenton",
+     "state": "N. J.",
+     "cum_mi": 36.4,
+     "kind": "step",
+     "page": 247
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true
+   }
+  },
+  {
+   "route": 165,
+   "origin": "Philadelphia",
+   "destination": "Trenton",
+   "total_mi": 38.7,
+   "reverse_route": 148,
+   "surface_text": "Via the Camden ferry, Bridgeboro, Burlington, and Bordentown, on the Jersey side of the Delaware river.",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Philadelphia",
+     "state": "PA.",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 247
+    },
+    {
+     "name": "Camden",
+     "state": "N. J.",
+     "cum_mi": 1.3,
+     "kind": "step",
+     "page": 248
+    },
+    {
+     "name": "Fairview",
+     "cum_mi": 12.5,
+     "kind": "step",
+     "page": 248
+    },
+    {
+     "name": "Bridgeboro",
+     "cum_mi": 13.5,
+     "kind": "thru",
+     "page": 248
+    },
+    {
+     "name": "Burlington",
+     "cum_mi": 18.9,
+     "kind": "step",
+     "page": 248
+    },
+    {
+     "name": "Columbus",
+     "cum_mi": 26.2,
+     "kind": "step",
+     "page": 248
+    },
+    {
+     "name": "Trenton",
+     "cum_mi": 38.7,
+     "kind": "step",
+     "page": 248,
+     "via_other_route": true,
+     "note": "follow Route 118 (from mileage 66.9 to 79.4) balance of way"
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": null,
+    "notes": "No road-surface description printed. Bordentown (in 'Via') is on the Route 118 portion, not named in the steps."
+   }
+  },
+  {
+   "route": 168,
+   "origin": "Philadelphia",
+   "destination": "Asbury Park",
+   "total_mi": 77.4,
+   "reverse_route": 92,
+   "surface_text": "Via Camden, Mt. Holly, Pemberton, New Egypt, Lakewood, Point Pleasant, Manasquan and Belmar. Gravel and macadam roads, with some pavement.",
+   "surface_segments": [
+    [
+     0.0,
+     77.4,
+     "Gravel and macadam roads, with some pavement"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Philadelphia",
+     "state": "PA.",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 248
+    },
+    {
+     "name": "Camden",
+     "state": "N. J.",
+     "cum_mi": 1.3,
+     "kind": "step",
+     "page": 248
+    },
+    {
+     "name": "Morrisville",
+     "cum_mi": 6.6,
+     "kind": "step",
+     "page": 248
+    },
+    {
+     "name": "Parry",
+     "cum_mi": 8.5,
+     "kind": "step",
+     "page": 248
+    },
+    {
+     "name": "Moorestown",
+     "cum_mi": 12.1,
+     "kind": "step",
+     "page": 248
+    },
+    {
+     "name": "Hartford",
+     "cum_mi": 15.2,
+     "kind": "thru",
+     "page": 248
+    },
+    {
+     "name": "Masonville",
+     "cum_mi": 16.4,
+     "kind": "step",
+     "page": 248
+    },
+    {
+     "name": "Mt. Holly",
+     "cum_mi": 21.0,
+     "kind": "step",
+     "page": 248
+    },
+    {
+     "name": "So. Pemberton",
+     "cum_mi": 27.1,
+     "kind": "step",
+     "page": 249
+    },
+    {
+     "name": "Pemberton",
+     "cum_mi": 27.5,
+     "kind": "step",
+     "page": 249
+    },
+    {
+     "name": "Wrightstown",
+     "cum_mi": 33.4,
+     "kind": "step",
+     "page": 249
+    },
+    {
+     "name": "Cookstown",
+     "cum_mi": 36.3,
+     "kind": "thru",
+     "page": 249
+    },
+    {
+     "name": "New Egypt",
+     "cum_mi": 38.8,
+     "kind": "step",
+     "page": 249
+    },
+    {
+     "name": "Cassville",
+     "cum_mi": 46.7,
+     "kind": "step",
+     "page": 249
+    },
+    {
+     "name": "Lakewood",
+     "cum_mi": 57.3,
+     "kind": "step",
+     "page": 250
+    },
+    {
+     "name": "Laurelton",
+     "cum_mi": 62.5,
+     "kind": "step",
+     "page": 250
+    },
+    {
+     "name": "West Point Pleasant",
+     "cum_mi": 66.1,
+     "kind": "step",
+     "page": 250
+    },
+    {
+     "name": "Point Pleasant",
+     "cum_mi": 67.3,
+     "kind": "step",
+     "page": 250
+    },
+    {
+     "name": "Brielle",
+     "cum_mi": 68.4,
+     "kind": "step",
+     "page": 250
+    },
+    {
+     "name": "Manasquan",
+     "cum_mi": 69.8,
+     "kind": "step",
+     "page": 250
+    },
+    {
+     "name": "Sea Girt",
+     "cum_mi": 70.6,
+     "kind": "step",
+     "page": 250
+    },
+    {
+     "name": "Spring Lake Beach",
+     "cum_mi": 72.9,
+     "kind": "step",
+     "page": 250
+    },
+    {
+     "name": "Belmar",
+     "cum_mi": 75.1,
+     "kind": "step",
+     "page": 251
+    },
+    {
+     "name": "Avon",
+     "cum_mi": 75.7,
+     "kind": "step",
+     "page": 251
+    },
+    {
+     "name": "Neptune City",
+     "cum_mi": 74.4,
+     "kind": "step",
+     "page": 251,
+     "note": "printed 74.4; misprint for 76.4 (75.7 + 0.7)"
+    },
+    {
+     "name": "Ocean Grove",
+     "cum_mi": 77.2,
+     "kind": "thru",
+     "page": 251,
+     "note": "'Pass entrance to Ocean Grove on right 77.2'"
+    },
+    {
+     "name": "Asbury Park",
+     "cum_mi": 77.4,
+     "kind": "step",
+     "page": 251
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": false,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Neptune City total printed 74.4 breaks the increasing order (should be 76.4); kept as printed per rule 10. Lewistown Sta. omitted."
+   }
+  },
+  {
+   "route": 170,
+   "origin": "Philadelphia",
+   "destination": "Lakewood",
+   "total_mi": 59.0,
+   "reverse_route": 95,
+   "surface_text": "Via Mt. Holly, Pemberton, Browns Mills, and Lakehurst. All gravel and macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     59.0,
+     "All gravel and macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Philadelphia",
+     "state": "PA",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 251
+    },
+    {
+     "name": "Pemberton",
+     "cum_mi": 27.5,
+     "kind": "step",
+     "page": 251,
+     "printed_mi": 0.0,
+     "via_other_route": true,
+     "note": "via Route 168 (27.5 mi), odometer reset to 0.0"
+    },
+    {
+     "name": "Browns Mills in the Pines",
+     "cum_mi": 32.8,
+     "kind": "step",
+     "page": 251,
+     "printed_mi": 5.3
+    },
+    {
+     "name": "Lakehurst",
+     "cum_mi": 49.6,
+     "kind": "step",
+     "page": 251,
+     "printed_mi": 22.1
+    },
+    {
+     "name": "Lakewood",
+     "cum_mi": 59.0,
+     "kind": "step",
+     "page": 251,
+     "printed_mi": 31.5
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Odometer reset at Pemberton (27.5 via Route 168); cum_mi = printed + 27.5; Lakewood 31.5+27.5 = 59.0."
+   }
+  },
+  {
+   "route": 171,
+   "origin": "Lakehurst",
+   "destination": "Asbury Park",
+   "total_mi": 35.2,
+   "reverse_route": 96,
+   "surface_text": "Via Toms River, Seaside Heights and Bayhead. Gravel roads all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     35.2,
+     "Gravel roads all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Lakehurst",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 251
+    },
+    {
+     "name": "Toms River",
+     "cum_mi": 7.5,
+     "kind": "step",
+     "page": 251
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": false,
+    "segments_tile_total": true,
+    "notes": "Route continues past p251 (last page of shard)."
+   }
+  }
+ ]
+}
