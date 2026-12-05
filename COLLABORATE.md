@@ -11,6 +11,7 @@ This guide is for collaborators who give some of their weekly Claude usage to th
 1. Clone `captgouda24/Newspaper-scans` (branch `main`) and read this file.
 2. Run `python3 scripts/queue.py check --who "<collaborator name>"`. If it doesn't print `SETUP OK`, tell the human which lines failed and stop.
 3. Run `python3 scripts/queue.py claim --who "<collaborator name>"`.
+   - If it prints `CALIBRATION NEEDED` for a task type, calibrate first (see "Testing" below), then claim again.
    - If it prints `NO WORK OPEN`, tell the human and stop. That is normal: bulk work opens only after the pilot has been validated.
    - Otherwise it prints JSON with the task id, its parameters, the instruction file to follow (`work/types/<type>.md`) and the results folder name.
 4. Follow that instruction file exactly. Don't change prompts, schemas or models, because everyone's output must be comparable. Write outputs to a local folder.
@@ -18,6 +19,23 @@ This guide is for collaborators who give some of their weekly Claude usage to th
    This pushes the results to the `queue-state` branch.
 6. Go back to step 3. Keep going until there is no work, the human says stop, or usage is running low.
 7. If you have to stop partway through a task, run `python3 scripts/queue.py release --who "<name>" --id <task_id> --notes "<why>"` so someone else can pick it up. Never leave a task claimed and abandoned. A claim older than 48 hours is reopened automatically, but releasing is faster.
+
+## Testing: transcribe known items first, then compare
+Each task type gets a calibration set: a small batch whose correct answers were checked by hand, kept in `work/gold/<type>/`.
+1. Run `python3 scripts/queue.py calibrate --who "<name>" --type <type>`. It prints a work folder and a parameter file, just like a claim.
+2. Do the calibration batch exactly as you would a real task, following `work/types/<type>.md`.
+   - Don't look at the answers in `work/gold/<type>/answers/`. Looking defeats the test.
+3. Run `python3 scripts/queue.py calibrate-score --who "<name>" --type <type> --results <your output folder>`.
+   - It compares your output with the known answers field by field and prints the accuracy.
+   - It records pass or fail on the queue branch.
+4. **If it passes,** claim real tasks.
+   - The queue won't give real tasks of that type to anyone who hasn't passed, unless the type has no calibration set yet.
+5. **If it fails,** stop. Tell the human which fields were wrong. Don't retry until the owner has looked: a failure usually means the instructions are unclear, which is worth fixing for everyone.
+
+After calibration, quality is checked in three ways:
+- **Hidden duplicates.** A few tasks are done by two different people, without either knowing which. Disagreements are flagged for review.
+- **Owner spot checks.** The owner hand-checks a sample of finished tasks of each type against the page images.
+- **Recalibration.** When the instructions for a type change version, calibration is repeated.
 
 ## Rules
 - The repository is public. Everything pushed (code, notes, results) can be seen by anyone. Don't push anything whose terms of use forbid redistribution, and never push secrets.

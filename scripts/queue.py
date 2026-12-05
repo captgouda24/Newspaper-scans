@@ -20,11 +20,17 @@ Usage (from the repo root on main):
   python3 scripts/queue.py done   --who "Jane Doe" --id T000123 --results path/to/outdir [--items N] [--notes "..."]
   python3 scripts/queue.py release --who "Jane Doe" --id T000123 [--notes "why"]
   python3 scripts/queue.py status
+  python3 scripts/queue.py calibrate       --who "Jane Doe" --type ads_transcribe
+  python3 scripts/queue.py calibrate-score --who "Jane Doe" --type ads_transcribe --results path/to/outdir
+
+Calibration: a task type with a gold set in work/gold/<type>/ (params.json, answers/, score_cmd.txt) requires each
+collaborator to transcribe that set and pass its scorer before claiming open tasks of that type. Results are recorded in
+calibration/<who>__<type>.json on the queue branch.
 """
 import argparse, csv, datetime as dt, json, os, random, re, shutil, subprocess, sys, urllib.error, urllib.request
 from pathlib import Path
 
-REPO_URL = "https://github.com/captgouda24/Newspaper-scans.git"
+REPO_URL = os.environ.get("QUEUE_REPO_URL", "https://github.com/captgouda24/Newspaper-scans.git")
 BRANCH = "queue-state"
 STALE_HOURS = 48
 ROOT = Path(__file__).resolve().parent.parent
@@ -179,6 +185,13 @@ def cmd_claim(a):
         tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
         want = ("pilot",) if a.pilot else ("ready",)
         open_ = [t for t in tasks if t["status"] in want and task_state(t) in (t["status"], "stale")]
+        if not a.pilot:
+            blocked = sorted({t["type"] for t in open_ if not calibrated(a.who, t["type"])})
+            open_ = [t for t in open_ if t["type"] not in blocked]
+            if blocked and not open_:
+                print("CALIBRATION NEEDED before claiming: " + ", ".join(blocked) +
+                      '. Run: python3 scripts/queue.py calibrate --who "<name>" --type <type>')
+                sys.exit(5)
         if not open_:
             held = sum(1 for t in tasks if t["status"] == "held")
             print("NO WORK OPEN" + (f" ({held} tasks are held until the pilot is validated)" if held else ""))
@@ -262,6 +275,58 @@ def cmd_release(a):
         sys.exit("Release push failed; retry in a minute.")
 
 
+def gold_dir(tp):
+    d = ROOT / "work" / "gold" / tp
+    return d if (d / "params.json").exists() and (d / "score_cmd.txt").exists() else None
+
+
+def calibrated(who, tp):
+    if not gold_dir(tp):
+        return True  # no gold set yet for this type: nothing to pass
+    r = read_json(WT / "calibration" / f"{slug(who)}__{tp}.json")
+    return bool(r and r.get("pass"))
+
+
+def cmd_calibrate(a):
+    ensure_worktree()
+    g = gold_dir(a.type)
+    if not g:
+        print(f"NO CALIBRATION SET for {a.type} yet; you may claim tasks of this type directly.")
+        return
+    local = Path.home() / "queue-tasks" / f"CAL_{a.type}"
+    if local.exists():
+        shutil.rmtree(local)
+    local.mkdir(parents=True)
+    shutil.copy(g / "params.json", local / "params.json")
+    print(json.dumps({"calibration_for": a.type, "params": {"params_file": str(local / "params.json"), "workdir": str(local)},
+                      "instructions": str(ROOT / "work" / "types" / f"{a.type}.md"),
+                      "then": f'python3 scripts/queue.py calibrate-score --who "{a.who}" --type {a.type} --results <your output folder>'}, indent=1))
+
+
+def cmd_calibrate_score(a):
+    ensure_worktree()
+    g = gold_dir(a.type)
+    if not g:
+        sys.exit(f"No calibration set for {a.type}.")
+    cmd = (g / "score_cmd.txt").read_text().strip().format(gold=str(g), results=str(Path(a.results).resolve()))
+    r = subprocess.run(cmd, shell=True, cwd=ROOT, text=True, capture_output=True)
+    print(r.stdout)
+    if r.returncode not in (0, 1):
+        sys.exit(f"Scorer failed:\n{r.stderr}")
+    try:
+        res = json.loads(r.stdout.strip().splitlines()[-1])
+    except Exception:
+        sys.exit("Scorer did not end with a JSON line.")
+    rec = {"who": a.who, "type": a.type, "scored_at": now().isoformat(), "session": session_id(),
+           "main_commit": main_commit(), "pass": bool(res.get("pass")), "summary": res}
+    (WT / "calibration").mkdir(exist_ok=True)
+    (WT / "calibration" / f"{slug(a.who)}__{a.type}.json").write_text(json.dumps(rec, indent=1))
+    if not push_change(["calibration"], f"queue: calibration {a.type} for {a.who}: {'pass' if rec['pass'] else 'fail'}"):
+        sys.exit("Could not record the calibration result; retry in a minute.")
+    print("CALIBRATION PASSED: you can now claim tasks of this type." if rec["pass"] else
+          "CALIBRATION NOT PASSED: do not claim tasks of this type. Tell the person running this session, and include the summary above.")
+
+
 def cmd_status(a):
     ensure_worktree()
     print(write_status())
@@ -270,10 +335,14 @@ def cmd_status(a):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = p.add_subparsers(dest="cmd", required=True)
-    for name in ("check", "claim", "done", "release", "status"):
+    for name in ("check", "claim", "done", "release", "status", "calibrate", "calibrate-score"):
         q = sp.add_parser(name)
         if name != "status":
             q.add_argument("--who", required=True)
+        if name in ("calibrate", "calibrate-score"):
+            q.add_argument("--type", required=True)
+        if name == "calibrate-score":
+            q.add_argument("--results", required=True)
         if name == "claim":
             q.add_argument("--type")
             q.add_argument("--pilot", action="store_true", help="claim owner-run pilot tasks instead of open ones")
@@ -284,4 +353,5 @@ if __name__ == "__main__":
             q.add_argument("--results", required=True)
             q.add_argument("--items", type=int, default=0)
     a = p.parse_args()
-    {"check": cmd_check, "claim": cmd_claim, "done": cmd_done, "release": cmd_release, "status": cmd_status}[a.cmd](a)
+    {"check": cmd_check, "claim": cmd_claim, "done": cmd_done, "release": cmd_release, "status": cmd_status,
+     "calibrate": cmd_calibrate, "calibrate-score": cmd_calibrate_score}[a.cmd](a)
