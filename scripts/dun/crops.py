@@ -13,7 +13,11 @@ ident, img, out = sys.argv[1], int(sys.argv[2]), Path(sys.argv[3]); out.mkdir(pa
 base = f"https://tile.loc.gov/image-services/iiif/service:stb:stbdandb:{ident}:{img:04d}"
 im = Image.open(io.BytesIO(urllib.request.urlopen(urllib.request.Request(base + "/full/pct:50/0/default.jpg", headers={"User-Agent": "newspaper-scans-dun/0.1"}), timeout=120).read())).convert("L")
 a = np.asarray(im).astype(float); H, W = a.shape
-ink = (a < 110)
+# adaptive ink threshold: reels differ in paper brightness and ink density (e.g. 1905 paper ~230, 1910 ~200)
+_mid = a[int(H * .15):int(H * .85), int(W * .05):int(W * .95)]
+_paper = np.percentile(_mid, 50); _dark = np.percentile(_mid, 2)
+INK = _paper - 0.45 * (_paper - _dark)
+ink = (a < INK)
 def span(mask_1d, thr):
     idx = np.where(mask_1d > thr)[0]; return (int(idx[0]), int(idx[-1])) if len(idx) else None
 meta = []
@@ -21,7 +25,7 @@ for side, (x0, x1) in (("L", (0, W // 2)), ("R", (W // 2, W))):
     # restrict to paper: smooth brightness, paper is light; the film border is near-black
     from PIL import ImageFilter
     blur = np.asarray(im.crop((x0, 0, x1, H)).filter(ImageFilter.BoxBlur(40))).astype(float)
-    paper = blur > 150
+    paper = blur > 0.6 * _paper   # adaptive: film border is near-black, paper is bright relative to this reel
     pr = span(paper.mean(1), 0.5); pc = span(paper.mean(0), 0.5)
     if not pr or not pc: continue
     sub = ink[:, x0:x1].copy(); sub[~paper] = False
@@ -42,7 +46,7 @@ for side, (x0, x1) in (("L", (0, W // 2)), ("R", (W // 2, W))):
     xs = (runs[0][0], runs[-1][1]) if runs else None
     if not ys or not xs: continue
     top, bot = ys; left, right = xs[0] + x0, xs[1] + x0
-    print(side, "text box (50% px):", left, top, right, bot)
+    print(side, "text box (50% px):", left, top, right, bot, "ink<", int(INK))
     if (right - left) < 0.25 * W or (bot - top) < 0.4 * H: continue   # map, blank, or title page: skip
     cw = (right - left) / 5; sh = (bot - top) / 3
     for c in range(5):
