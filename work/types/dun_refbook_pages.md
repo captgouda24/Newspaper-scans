@@ -38,13 +38,14 @@ Everything in a session's conversation is sent to the model again on every turn.
 4. **Dispatch 5 workers at a time** (several Agent calls in one message), then the next 5. Workers write to different files, so they never collide.
 5. **Never read the `.txt` files back into the main session.** `build_rows.py` checks them and prints a 3-line summary plus only the errors.
 6. **Keep shell output short.** Every script here prints a line or two. Don't `cat` files or print CSVs; use `head -3` or a count if you must look.
-7. **Fix errors with a worker, too.** For each hard error, dispatch a worker with just that crop's file name, the error line, and the full-resolution URL from `crops.json`. Ask it to correct the file and return one line. The 10-row spot check is also one worker, returning `spot-check n/10`.
-8. **Start fresh often.** After 3–4 tasks, or when the session warns that its context is long, end the session and paste the collaborator prompt into a new one. Claims and results live on `queue-state`, so nothing is lost.
-9. **No subagent tool?** Then work crop by crop in the main session: write each file right after viewing its crop, never view a crop twice, and start a new session after every task.
+7. **Bank lists, maps and collection laws are not transcribed.** Workers stop at the end of the firm listing and write an `X|` line. If a worker transcribed them anyway, delete those lines (and any town headings from the bank list) before building.
+8. **Fix errors with a worker, too.** For each hard error, dispatch a worker with just that crop's file name, the error line, and the full-resolution URL from `crops.json`. Ask it to correct the file and return one line. The 10-row spot check is also one worker, returning `spot-check n/10`.
+9. **Start fresh often.** After 3–4 tasks, or when the session warns that its context is long, end the session and paste the collaborator prompt into a new one. Claims and results live on `queue-state`, so nothing is lost.
+10. **No subagent tool?** Then work crop by crop in the main session: write each file right after viewing its crop, never view a crop twice, and start a new session after every task.
 
 Worker brief (fill in the angle brackets; send exactly this):
 
-> Transcribe 3 crops of one column from a Dun Reference Book scan. Work in `<repo root>`. First read `scripts/dun/dun_prompt.md` and follow it exactly. Then, in order, view `<W>/crops/<loc_id>_<img>_<side>_c<n>_s1.jpg`, `..._s2.jpg` and `..._s3.jpg`, and after viewing each one write its transcription to `<W>/<same name>.txt`. If you can't see which town the first crop starts in, use `T|?|||||cont`. If a line is unreadable at this size, open its full-resolution URL from `<W>/crops/<loc_id>_<img>_crops.json`. Don't read any other files. Reply with one line only: `<side>_c<n>: <files written>, <total lines>, <number of X notes>`.
+> Transcribe 3 crops of one column from a Dun Reference Book scan. Work in `<repo root>`. First read `scripts/dun/dun_prompt.md` and follow it exactly. Then, in order, view `<W>/crops/<loc_id>_<img>_<side>_c<n>_s1.jpg`, `..._s2.jpg` and `..._s3.jpg`, and after viewing each one write its transcription to `<W>/<same name>.txt`. If you can't see which town the first crop starts in, use `T|?|||||cont`. If a line is unreadable at this size, open its full-resolution URL from `<W>/crops/<loc_id>_<img>_crops.json`, saving downloads only in `<W>/fr_<img>_<side>_c<n>/` (your own folder; other workers run at the same time). Don't read any other files. Reply with one line only: `<side>_c<n>: <files written>, <total lines>, <number of X notes>`.
 
 ## Steps
 
