@@ -1,0 +1,47 @@
+#!/usr/bin/env python3
+"""Make transcription crops for one LoC Dun Reference Book image (a two-page microfilm spread, 1900-1924).
+Usage: python3 scripts/dun/crops.py <loc_id e.g. jan1910v167p1> <image number e.g. 300> <outdir>
+Fetches the spread at 50% via IIIF, finds the two printed pages, splits each into 5 equal columns
+(Dun's 1900s layout) and each column into 3 overlapping vertical segments. Writes
+<outdir>/<id>_<img>_{L,R}_c{1..5}_s{1..3}.jpg and crops.json with the full-resolution IIIF region of each crop.
+No paid services; only tile.loc.gov."""
+import io, json, sys, urllib.request
+from pathlib import Path
+import numpy as np
+from PIL import Image
+ident, img, out = sys.argv[1], int(sys.argv[2]), Path(sys.argv[3]); out.mkdir(parents=True, exist_ok=True)
+base = f"https://tile.loc.gov/image-services/iiif/service:stb:stbdandb:{ident}:{img:04d}"
+im = Image.open(io.BytesIO(urllib.request.urlopen(urllib.request.Request(base + "/full/pct:50/0/default.jpg", headers={"User-Agent": "newspaper-scans-dun/0.1"}), timeout=120).read())).convert("L")
+a = np.asarray(im).astype(float); H, W = a.shape
+ink = (a < 110)
+def span(mask_1d, thr):
+    idx = np.where(mask_1d > thr)[0]; return (int(idx[0]), int(idx[-1])) if len(idx) else None
+meta = []
+for side, (x0, x1) in (("L", (0, W // 2)), ("R", (W // 2, W))):
+    # restrict to paper: smooth brightness, paper is light; the film border is near-black
+    from PIL import ImageFilter
+    blur = np.asarray(im.crop((x0, 0, x1, H)).filter(ImageFilter.BoxBlur(40))).astype(float)
+    paper = blur > 150
+    pr = span(paper.mean(1), 0.5); pc = span(paper.mean(0), 0.5)
+    if not pr or not pc: continue
+    sub = ink[:, x0:x1].copy(); sub[~paper] = False
+    m = 30; sub[:pr[0] + m] = False; sub[pr[1] - m:] = False; sub[:, :pc[0] + m] = False; sub[:, pc[1] - m:] = False
+    # text rows/cols: dense small print gives ink fraction well above the background speckle
+    rows = np.convolve(sub.mean(1), np.ones(25) / 25, "same"); cols = np.convolve(sub.mean(0), np.ones(25) / 25, "same")
+    ys = span(rows, 0.04); xs = span(cols, 0.04)
+    if not ys or not xs: continue
+    top, bot = ys; left, right = xs[0] + x0, xs[1] + x0
+    print(side, "text box (50% px):", left, top, right, bot)
+    if (right - left) < 0.25 * W or (bot - top) < 0.4 * H: continue   # map, blank, or title page: skip
+    cw = (right - left) / 5; sh = (bot - top) / 3
+    for c in range(5):
+        cx0 = int(left + c * cw - 0.03 * cw); cx1 = int(left + (c + 1) * cw + 0.06 * cw)
+        for s in range(3):
+            sy0 = int(top + s * sh - 0.04 * sh); sy1 = int(top + (s + 1) * sh + 0.04 * sh)
+            cx0c, cx1c, sy0c, sy1c = max(cx0, 0), min(cx1, W), max(sy0, 0), min(sy1, H)
+            name = f"{ident}_{img:04d}_{side}_c{c+1}_s{s+1}.jpg"
+            im.crop((cx0c, sy0c, cx1c, sy1c)).save(out / name, quality=90)
+            meta.append(dict(file=name, side=side, column=c + 1, segment=s + 1,
+                             iiif_full_res=f"{base}/{2*cx0c},{2*sy0c},{2*(cx1c-cx0c)},{2*(sy1c-sy0c)}/full/0/default.jpg"))
+json.dump(meta, open(out / f"{ident}_{img:04d}_crops.json", "w"), indent=1)
+print(len(meta), "crops ->", out)
