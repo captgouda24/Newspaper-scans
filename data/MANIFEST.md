@@ -22,3 +22,8 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 |---|---|---|---|
 | `ads/nn_candidates/{1900,1905,1910,1915,1920,1922}_candidates.jsonl.gz` | 1.15 GB total (145–233 MB each; SHA256SUMS in folder) | Newspaper Navigator ad boxes (LoC, Lee et al. 2020) via https://huggingface.co/datasets/davanstrien/newspaper_navigator, filtered to the 340 candidate-region papers by `scripts/ads/01_filter_nn.py`; 2.26M ads | 2026-12-05 |
 | `models/american_stories/layout_model_new.onnx` | 104 MB (sha256 `045b2e5588e53c700490730244bdc3e8ff21e903aff1c2af9b169dcdb1d9155e`) | American Stories YOLOv8 layout model (Dell et al.), from the AS Dropbox https://www.dropbox.com/sh/sfaf1nmuji9yhu6/AAAj1UGrPmCWFJUiTSP41ihpa (file `layout_model_new.onnx`); used by `scripts/ads/recall/04_run_as_layout.py` | 2026-12-05 |
+
+## Git backups (private)
+| File | Location | Size | SHA256 | Contents |
+|---|---|---|---|---|
+| newspaper-scans-20261205.bundle | HF dataset captgouda24/newspaper-ads-data (private), `git_backups/` | 85.5 MB | cf91dd0d7c0b2100d708d646854f725e04006446ac8319eec463f409b0e8f9ec | `git bundle --all` of captgouda24/Newspaper-scans on 2026-12-05 22:05 UTC: main, queue-state, claude/dun, claude/freight-rates, claude/maps, claude/sanborn. Restore: `git clone newspaper-scans-20261205.bundle restored && cd restored && git branch -a`. |
