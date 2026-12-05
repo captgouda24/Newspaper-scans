@@ -208,6 +208,24 @@ def person_units(done, tasks):
     return {w: {**u, "issues_touched": len(u["issues_touched"]), "pages": len(u["pages"])} for w, u in out.items()}
 
 
+def dun_progress(tasks, states):
+    """Dun Reference Book scan images (each a two-page spread, 1900-1924) in the queue and finished."""
+    allimg, doneimg, eds = set(), set(), set()
+    for t in tasks:
+        if t["type"] != "dun_refbook_pages":
+            continue
+        try:
+            p = json.loads(t.get("params") or "{}")
+        except Exception:
+            continue
+        eds.add(p.get("loc_id"))
+        for i in p.get("images") or []:
+            allimg.add((p.get("loc_id"), i))
+            if states.get(t["task_id"]) == "done":
+                doneimg.add((p.get("loc_id"), i))
+    return {"images_total": len(allimg), "images_done": len(doneimg), "editions": len(eds), "printed_pages_per_image": 2}
+
+
 # Task types that cover whole newspaper pages; only these count toward issues done.
 WHOLE_PAGE_TYPES = {"ads_page", "market_tables"}
 
@@ -292,7 +310,7 @@ def write_status():
     rel = WT / "released" / "log.csv"
     rel_rows = [r for r in csv.reader(open(rel)) if len(r) >= 3][-10:] if rel.exists() else []
     units = person_units(done, tasks)
-    J = {"generated": now().isoformat(), "by_type": by_type, "issues": issues_done(done),
+    J = {"generated": now().isoformat(), "by_type": by_type, "issues": issues_done(done), "dun": dun_progress(tasks, states),
          "people": [dict(who=w, units=units.get(w, {}), **{k: v for k, v in q.items()}) for w, q in people.items()],
          "in_progress": [dict(task_id=c.get("task_id"), type=ttype.get(c.get("task_id"), ""), who=c.get("who"),
                               claimed_at=c.get("claimed_at"), stale=states.get(c.get("task_id")) == "stale") for c in openc],
