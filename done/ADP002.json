@@ -1,0 +1,11 @@
+{
+ "task_id": "ADP002",
+ "type": "ads_transcribe",
+ "who": "Claude pilot L",
+ "claimed_at": "2026-12-05T18:26:55.162309+00:00",
+ "done_at": "2026-12-05T18:38:50.565515+00:00",
+ "session": "a9f684a2-a7d3-5f12-973a-c626433ac8e8",
+ "main_commit": "8abce35a8ff0d8761c699d257e6b626efefb6931",
+ "items": 25,
+ "notes": "25 ads, 428 items (344 priced), 0 rates, no fetch failures (fetch_crops exited 1 despite 25/25 ok; no fetch_notes). Interpretations: 'at cost'/'below manufacturers cost'/'cut prices'/'way-down prices' -> unpriced with discount_text (H, not G); prices with no visible decimal point ('$1 25', worth '$1 00', '$3 50') -> null (K/J); damaged digits -> '?' null (Eckstein list 4 cases, Slaymaker '|?5c', Mimnaugh '8 1 3c'); shared prices split per product (D: vests/pants, shirts/drawers, dress goods); 'X, Y to Z' price lists -> discrete items + range item (C); former-price lists -> regular = low end (D); competitor's price (Abercorn 35c) not recorded (I, E differs); relative price 'only 1c each more than Mason's Jar' -> priced, null; headline 'A $3 SHOE FOR 80 CENTS - We cannot sell' not itemized; quantity limits ('one to each customer') in discount_text; subdivision name in brand; 'Washington' town from 'Washington Sales Office'; Savannah town from body text. Multi-ad boxes: ADP002 p996_002 (4 ads), p336_002 (attorney cards + Dan E. Good, 5), p218_000 (2), p641_000 (retail + bank). Mostly news: p161_005 not_an_ad; p43_001 Danderine reading notice + news. Mayes' Drug Store ad names no product (0 items). Mimnaugh box also includes news/other ad tops, cut_off true."
+}

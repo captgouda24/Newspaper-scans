@@ -1,0 +1,47 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn84026912_19220208_e1_p43_001",
+ "lccn": "sn84026912",
+ "pub_date": "1922-02-08",
+ "page_seq": 43,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "patent_medicine",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": null,
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "\"Danderine\" costs only 35 cents a bottle",
+   "product": "hair tonic",
+   "brand": "Danderine",
+   "branded": true,
+   "priced": true,
+   "price_text": "35 cents a bottle",
+   "price_cents": 35,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "bottle",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Reading-notice ad (marked '-adv.') for Danderine hair tonic; no maker or seller named, advertiser null. Lower half of the box is a news item ('To Start Serving Life Sentence', Atlanta, Ga.), not transcribed; box cut through that news story.",
+ "transcriber": {
+  "who": "Claude pilot L",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

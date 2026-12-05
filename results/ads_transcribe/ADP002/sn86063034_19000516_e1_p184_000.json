@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn86063034_19000516_e1_p184_000",
+ "lccn": "sn86063034",
+ "pub_date": "1900-05-16",
+ "page_seq": 184,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Leopold Adler",
+  "address_text": "Broughton & Bull Sts.",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": "To-day",
+ "items": [
+  {
+   "text": "Sheer White India Lawn ... at 10c yard. It is fine material and intrinsically worth 15c.",
+   "product": "india lawn, white",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "10c yard. ... intrinsically worth 15c.",
+   "price_cents": 10,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "yd",
+   "size_text": null,
+   "regular_price_cents": 15,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "White Corded Nainsook, worth 10c, for 5c yard TO-DAY.",
+   "product": "nainsook, white corded",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "worth 10c, for 5c yard TO-DAY.",
+   "price_cents": 5,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "yd",
+   "size_text": null,
+   "regular_price_cents": 10,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "'Worth' prices in regular_price_cents.",
+ "transcriber": {
+  "who": "Claude pilot L",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}
