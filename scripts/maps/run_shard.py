@@ -9,6 +9,14 @@ from PIL import Image
 Image.MAX_IMAGE_PIXELS = None
 M = pd.read_csv("work/map_shards.csv", dtype=str); cmd, sid = sys.argv[1], sys.argv[2]
 row = M[M.shard_id == sid].iloc[0]; d = f"work/maps/shard_inputs/{sid}"
+def fetch(url, fn, tries=6):
+    import time
+    for k in range(tries):
+        try:
+            urllib.request.urlretrieve(url, fn + ".part"); os.replace(fn + ".part", fn); return
+        except Exception as e:
+            if k == tries - 1: raise
+            time.sleep(5 * 2 ** k)
 def hf_file(path):
     from huggingface_hub import hf_hub_download
     return hf_hub_download("captgouda24/newspaper-ads-data", path, repo_type="dataset", token="dummy")
@@ -23,12 +31,19 @@ if cmd == "prepare":
         for k, b in qs.items():
             q = c.crop(b); q = q.resize((int(q.width * 1.6), int(q.height * 1.6)), Image.LANCZOS)
             fn = f"{d}/{row.unit}_{k}.jpg"; q.save(fn, quality=92); files.append(fn)
+    elif "archive.org leaves" in spec:
+        l0, l1 = map(int, re.search(r"leaves (\d+)-(\d+)", spec).groups())
+        for l in range(l0, l1 + 1):
+            fn = f"{d}/leaf{l:04d}.jpg"
+            if not os.path.exists(fn):
+                fetch(f"https://archive.org/download/{row.source_id}/page/n{l}_w1300.jpg", fn)
+            files.append(fn)
     elif "archive.org page images" in spec:
         p0, p1 = map(int, re.search(r"printed pages (\d+)-(\d+)", spec).groups()); off = int(re.search(r"page \+ (\d+)", spec).group(1))
         for p in range(p0, p1 + 1):
             fn = f"{d}/p{p}.jpg"
             if not os.path.exists(fn):
-                urllib.request.urlretrieve(f"https://archive.org/download/{row.source_id}/page/n{p + off}_w1300.jpg", fn)
+                fetch(f"https://archive.org/download/{row.source_id}/page/n{p + off}_w1300.jpg", fn)
             files.append(fn)
     print(f"SHARD {sid} ({row.kind}, {row.unit})\nRead the prompt: {row.prompt}\nSchema: {row.schema}\nImages (read each with the Read tool):")
     print("\n".join("  " + f for f in files)); print(f"Write the output JSON to: {row.output}\nThen: python scripts/maps/run_shard.py finish {sid} <your name>")
