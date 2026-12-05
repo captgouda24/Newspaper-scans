@@ -30,11 +30,15 @@ CK = "data/raw/_ckpt/batch_manifests"; os.makedirs(CK, exist_ok=True)
 RATE_PM = float(os.environ.get("RATE_PM", "40"))
 S = requests.Session(); S.headers["User-Agent"] = "research-coverage-survey/0.2"
 _last = [0.0]
+import threading
+from concurrent.futures import ThreadPoolExecutor
+_lock = threading.Lock()
 
 def throttle():
-    w = _last[0] + 60.0 / RATE_PM - time.time()
-    if w > 0: time.sleep(w)
-    _last[0] = time.time()
+    with _lock:
+        w = _last[0] + 60.0 / RATE_PM - time.time()
+        if w > 0: time.sleep(w)
+        _last[0] = time.time()
 
 def get(url, stream=False):
     for k in range(12):
@@ -71,8 +75,8 @@ PAT = re.compile(r"data/([^/]+)/([^/]+)/(\d{10})/[^/]+\.jp2$")
 def manifests():
     bl = batch_list(); todo = [b for b in bl if not os.path.exists(f"{CK}/{b}.tsv.gz")]
     print(f"{len(bl)-len(todo)} done, {len(todo)} todo", file=sys.stderr, flush=True)
-    t0 = time.time()
-    for i, b in enumerate(todo, 1):
+    t0 = time.time(); cnt_done = [0]
+    def one(b):
         st = b.split("_")[0]
         txt = get(TILE.format(st=st, b=b, f="manifest-md5.txt"))
         if txt is None:  # fall back to the redirecting CA URL
@@ -84,9 +88,11 @@ def manifests():
         with gzip.open(f"{CK}/{b}.tsv.gz.tmp", "wt") as fh:
             for (l, reel, iss), n in sorted(cnt.items()): fh.write(f"{l}\t{reel}\t{iss}\t{n}\n")
         os.replace(f"{CK}/{b}.tsv.gz.tmp", f"{CK}/{b}.tsv.gz")
+        with _lock: cnt_done[0] += 1; i = cnt_done[0]
         if i % 50 == 0:
             el = time.time() - t0
             print(f"{i}/{len(todo)} {el/60:.1f} min, eta {(len(todo)-i)*el/i/60:.0f} min", file=sys.stderr, flush=True)
+    with ThreadPoolExecutor(int(os.environ.get("WORKERS", "3"))) as ex: list(ex.map(one, todo))
 
 def baginfo(n=None):
     bl = batch_list(); p = f"{CK}/_bag_info.jsonl"
