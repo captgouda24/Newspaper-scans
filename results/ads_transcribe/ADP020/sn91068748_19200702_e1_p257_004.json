@@ -1,0 +1,81 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn91068748_19200702_e1_p257_004",
+ "lccn": "sn91068748",
+ "pub_date": "1920-07-02",
+ "page_seq": 257,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "other",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Roanoke Rapids Power Company",
+  "address_text": null,
+  "town": "Roanoke Rapids",
+  "state": "N. C.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "Buying a Building Lot on EASY PAYMENTS",
+   "product": "building lots"
+  },
+  {
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "Electrical Power for all Purposes at Low Rates",
+   "product": "electric power"
+  },
+  {
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$15.00 per HORSE POWER per YEAR",
+   "price_cents": 1500,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "year",
+   "size_text": "per horse power",
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "WE RENT DIRECT WATER POWER AT $15.00 per HORSE POWER per YEAR",
+   "product": "water power rental"
+  }
+ ],
+ "rates": [],
+ "notes": "Utility/land company; ad_kind 'other' (sells lots, power, water power). Water power rate is per horsepower per year: unit year, 'per horse power' in size_text.",
+ "transcriber": {
+  "who": "Claude pilot E",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

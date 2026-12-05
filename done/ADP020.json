@@ -1,0 +1,11 @@
+{
+ "task_id": "ADP020",
+ "type": "ads_transcribe",
+ "who": "Claude pilot E",
+ "claimed_at": "2026-12-05T18:05:18.055701+00:00",
+ "done_at": "2026-12-05T18:12:09.372145+00:00",
+ "session": "a9f684a2-a7d3-5f12-973a-c626433ac8e8",
+ "main_commit": "dd6a23cf98c46c7f7a58d9e39dda470305d7db4c",
+ "items": 25,
+ "notes": "25 ads, 109 items (72 priced), 1 rate. Fetch failed (HTTP 404 all batch versions): sn94060041_19050318_e1_p403_009 (OCR hint suggests a railroad timetable; recorded legible=no). No-item warnings are bank condition statements (legal_notice). Multi-ad boxes: p190_004 (Edlavitch + Lowenthal's), p99_005 (Carry's ice cream + Enquirer subscription line), p130_006 (W. M. Powell + Burroughs-Pittman-Wheeler), p127_003 (Geo. A. Rose slogan + Clarksville Whiskey House mail-order price list). Interpretations: cord of wood -> unit other + size_text; 'per horse power per year' -> unit year + size_text; whiskey lots -> qty_for_price = gallons (4.5, 0.5 allowed); '100 proof' heading applied to the right-column jug lines (uncertain which lines it covers); steamer fare '$1 65' read as $1.65 per_trip, stateroom/meals as items; 'Less than $25.00' -> price_cents null; 'Values up to $25.00' -> regular 2500; group price '5, 10, 15 and 20c' for laces/embroideries -> 4 priced items with combined product plus unpriced product items; graduate salaries in a business-college ad not recorded; 'paid $10 monthly' tuition -> unit month; fur buyer (buys raw furs) -> ad_kind other; free hat trimming with purchase -> unpriced with discount_text; illustration-caption brands (Wooltex Knockabout) recorded as brand."
+}

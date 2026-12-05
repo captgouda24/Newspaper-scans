@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn92073908_19220512_e1_p189_003",
+ "lccn": "sn92073908",
+ "pub_date": "1922-05-12",
+ "page_seq": 189,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Roanoke Rapids Merchants",
+  "address_text": null,
+  "town": "Roanoke Rapids",
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": "FRIDAY and SATURDAY, MAY 19th and 20th.",
+ "items": [
+  {
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "There Will Be Bargains Offered in Every Line of Merchandise.",
+   "product": "general merchandise"
+  },
+  {
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "FREE",
+   "price_cents": 0,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "FREE: \"Quo Vadis,\" ... motion picture ... shown at two matinees, Friday afternoon, May 19th, in the People's Theatre ... without cost",
+   "product": "motion picture admission"
+  }
+ ],
+ "rates": [],
+ "notes": "Cooperative 'Dollar Days' announcement by the merchants of Roanoke Rapids (no individual store named). Town from body text ('merchants and business men of Roanoke Rapids'). Free movie tickets are free outright, so priced with price_cents 0.",
+ "transcriber": {
+  "who": "Claude pilot E",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

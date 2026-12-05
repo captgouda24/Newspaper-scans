@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn88065731_19221213_e1_p171_015",
+ "lccn": "sn88065731",
+ "pub_date": "1922-12-13",
+ "page_seq": 171,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "GRANVILLE HOOPER",
+  "address_text": "Successor to L. S. Dail & Co.",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": "PHONE 155"
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$5.00 Cord",
+   "price_cents": 500,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "other",
+   "size_text": "cord",
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "Stick Gum Wood $5.00 Cord",
+   "product": "firewood, gum"
+  },
+  {
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$13.00 Ton",
+   "price_cents": 1300,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "ton",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "Pea-Coal $13.00 Ton",
+   "product": "coal, pea"
+  }
+ ],
+ "rates": [],
+ "notes": "'cord' is not an allowed unit: unit other, size_text 'cord'.",
+ "transcriber": {
+  "who": "Claude pilot E",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

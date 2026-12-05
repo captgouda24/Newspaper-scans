@@ -1,0 +1,78 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn88065731_19221228_e1_p227_000",
+ "lccn": "sn88065731",
+ "pub_date": "1922-12-28",
+ "page_seq": 227,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "transport_travel",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Baltimore, Chesapeake & Atlantic Ry. Co.",
+  "address_text": "G. W. Adams, Agent; R. H. Soulsby, General Passenger Agent",
+  "town": "Cambridge",
+  "state": "Md.",
+  "branch_or_chain": false,
+  "phone_text": "Phone No. 5"
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$1.25 each",
+   "price_cents": 125,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "Stateroom (one way) $1.25 each (Staterooms accomodate two (2) persons)",
+   "product": "steamer stateroom"
+  },
+  {
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$1.00",
+   "price_cents": 100,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "Meals $1.00 each",
+   "product": "meals on steamer"
+  }
+ ],
+ "rates": [
+  {
+   "origin": "Cambridge",
+   "destination": "Baltimore",
+   "commodity": null,
+   "round_trip": false,
+   "valid_text": "one way; service in both directions Baltimore-Cambridge",
+   "text": "Baltimore and Cambridge ... STEAMER TALBOT ... Fare (one way) $1 65 per capita.",
+   "mode": "steamboat",
+   "kind": "passenger",
+   "rate_text": "$1 65 per capita",
+   "rate_cents": 165,
+   "unit": "per_trip"
+  }
+ ],
+ "notes": "Fare printed '$1 65' with a space for the decimal point; read as $1.65 (one way, either direction). One rate recorded for the route (origin/destination listed as Cambridge->Baltimore; the same fare applies both ways). Stateroom and meal charges recorded as items, not rates. Meals '$1.00 \"' ditto read as 'each'.",
+ "transcriber": {
+  "who": "Claude pilot E",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}
