@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T21:53:21.683024+00:00",
+ "generated": "2026-12-05T22:02:57.407587+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -13,9 +13,9 @@
    "ready": 16493,
    "held": 0,
    "pilot": 0,
-   "claimed": 2,
+   "claimed": 1,
    "stale": 0,
-   "done": 8
+   "done": 9
   }
  },
  "people": [
@@ -56,10 +56,10 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 1,
-   "items": 2967,
-   "last": "2026-12-05T21:53:21.352653+00:00",
-   "open": 1
+   "done": 2,
+   "items": 5921,
+   "last": "2026-12-05T22:02:57.053164+00:00",
+   "open": 0
   },
   {
    "who": "Claude worker A",
@@ -179,16 +179,19 @@
    "who": "Jack Whitcomb",
    "claimed_at": "2026-12-05T19:15:39.554974+00:00",
    "stale": false
-  },
+  }
+ ],
+ "recent_done": [
   {
    "task_id": "Djan1910v167p1_0305",
    "type": "dun_refbook_pages",
    "who": "Ame",
    "claimed_at": "2026-12-05T21:53:21.352653+00:00",
-   "stale": false
-  }
- ],
- "recent_done": [
+   "done_at": "2026-12-05T22:02:57.053164+00:00",
+   "items": 2954,
+   "usage": "",
+   "notes": "model claude-opus-5-5 (coordinator + 20 column subagents). spot-check 10/10. 0 hard errors after fix: 0306_R_c4_s1 Harrison & Soener K 2.5 -> K 3.5 (verified at full res). 1 line had an extra empty pipe field (Cushing Telephone Co credit-only 4 shifted into notes), fixed mechanically. No S| lines (all Iowa). 162 X notes, mostly margin symbols not in the list. Usage meter not visible from this sess"
+  },
   {
    "task_id": "Djan1905v147p1_0151",
    "type": "dun_refbook_pages",
