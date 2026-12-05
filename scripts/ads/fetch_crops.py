@@ -33,7 +33,49 @@ def region_url(base_url, sub=None):
     if sub:
         x0, y0, x1, y1 = sub
         x, y, w, h = x + w * x0, y + h * y0, w * (x1 - x0), h * (y1 - y0)
-    return f"{svc}/pct:{x:.4f},{y:.4f},{w:.4f},{h:.4f}/!{MAX_PX},{MAX_PX}/0/default.jpg"
+    # Never ask the server to enlarge: with !w,h larger than the region's native size, the LoC server upscales
+    # and returns a blurred image. Ask for native size ("full") when the region is small enough.
+    dims = info(svc)
+    if dims:
+        native = max(dims[0] * w / 100, dims[1] * h / 100)
+        size = f"!{MAX_PX},{MAX_PX}" if native > MAX_PX else "full"
+    else:
+        size = f"!{MAX_PX},{MAX_PX}"
+    return f"{svc}/pct:{x:.4f},{y:.4f},{w:.4f},{h:.4f}/{size}/0/default.jpg"
+
+
+_INFO = {}
+
+
+def info(svc):
+    """(width, height) of the full page image, or None if info.json can't be read."""
+    if svc not in _INFO:
+        _INFO[svc] = None
+        for k in range(3):
+            try:
+                req = urllib.request.Request(svc + "/info.json", headers=UA)
+                with urllib.request.urlopen(req, timeout=90) as r:
+                    d = json.load(r)
+                _INFO[svc] = (d["width"], d["height"])
+                break
+            except Exception as e:
+                print(f"  info.json retry {k+1}: {e}", file=sys.stderr)
+                time.sleep(5 * (2 ** k))
+        time.sleep(1.0)
+    return _INFO[svc]
+
+
+def enlarge(path, min_long=1200):
+    """Enlarge a small zoom locally (adds no detail, but makes small type easier to view). Needs Pillow."""
+    try:
+        from PIL import Image
+    except ImportError:
+        return
+    im = Image.open(path)
+    long = max(im.size)
+    if long < min_long:
+        f = min_long / long
+        im.resize((round(im.size[0] * f), round(im.size[1] * f)), Image.LANCZOS).save(path, quality=92)
 
 
 def main():
@@ -51,6 +93,8 @@ def main():
         n = len([f for f in os.listdir(out) if f.startswith(aid + "_zoom")]) + 1
         path = os.path.join(out, f"{aid}_zoom{n}.jpg")
         ok = get(region_url(ads[aid]["iiif_region_url"], sub), path)
+        if ok:
+            enlarge(path)
         print(path if ok else "FAILED")
         return
     idx = {}

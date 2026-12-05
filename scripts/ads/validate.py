@@ -3,7 +3,7 @@ python3 -I scripts/ads/validate.py PARAMS.json OUTDIR
 """
 import json, os, sys, re
 KINDS = set("retail_store mail_order manufacturer_brand patent_medicine services real_estate transport_travel bank_finance entertainment auction_or_public_sale legal_notice classified other not_an_ad".split())
-UNITS = set("lb oz doz each pair yd gal qt pt bu bbl sack can pkg box bar bottle loaf ton cwt set suit pc other".split())
+UNITS = set("lb oz doz each pair yd gal qt pt bu bbl sack can pkg box bar bottle loaf ton cwt set suit pc week month year other".split())
 params, out = sys.argv[1:3]
 P = json.load(open(params))
 errs, warns = [], []

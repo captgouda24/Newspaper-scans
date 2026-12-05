@@ -31,15 +31,20 @@ A task is a list of about 25 ad regions. Each region was detected on a Chronicli
   - `price_text` is verbatim as printed, e.g. "3 for 25c", "$1.19", "10c lb", "two for 5 cents".
   - `price_cents` is the number of cents in that price as a number: "$1.19" → 119; "3 for 25c" → 25; "2 1/2c" → 2.5.
   - `qty_for_price` is how many units that price buys: "3 for 25c" → 3; "10c lb" → 1; "$1.19" → 1.
-  - `unit` is the unit the quantity is in, normalized to: lb, oz, doz, each, pair, yd, gal, qt, pt, bu, bbl, sack, can, pkg, box, bar, bottle, loaf, ton, cwt, set, suit, pc, other. If the unit isn't stated, use "each" for countable goods; otherwise use null.
+  - `unit` is the unit the quantity is in, normalized to: lb, oz, doz, each, pair, yd, gal, qt, pt, bu, bbl, sack, can, pkg, box, bar, bottle, loaf, ton, cwt, set, suit, pc, week, month, year, other. Use week, month or year for prices per period (rent, board, subscriptions, wages). If the unit isn't stated, use "each" for countable goods; otherwise use null.
   - `size_text` holds pack size or weight if printed separately, e.g. "24-lb sack", "No. 2 can".
   - `regular_price_cents` holds a crossed-out, "regular" or "was" price when printed.
   - For a range ("$10 to $25"), set `price_cents` to the low end, `price_high_cents` to the high end, and `is_range: true`.
   - For a discount rather than a price ("1/4 off", "20% discount"), add the item with `price_cents: null` and `discount_text` set.
+  - Several prices on one line (sizes, grades): one item per price, each with its own `text`.
+  - "Worth", "value" or "regular" prices go in `regular_price_cents` (low end if a range), never in `price_cents`. If only a "worth" price is printed, `priced` is true, `price_cents` is null and `price_text` is the printed phrase.
+  - "FREE": `priced: true`, `price_text: "FREE"`, `price_cents: 0`. A gift that comes with a purchase is an unpriced item, with the condition in `discount_text` ("free with $5 purchase").
+  - Interest rates and percentages that are not discounts ("4% on savings"): `priced: true`, `price_text` verbatim, `price_cents: null`, `unit: "other"`.
 - **Brands:**
   - `brand` is any brand or trade name attached to the product ("Arbuckle's", "Gold Medal", "Coca-Cola", "Uneeda").
   - `branded: true` if there is a brand; `false` for generic goods ("granulated sugar", "No. 1 potatoes", "men's shoes").
-- **Advertiser:** the business placing the ad. `town` and `state` are filled only if printed in the ad; don't infer them from the paper's town. Put street addresses verbatim in `address_text`.
+- **Advertiser:** the business placing the ad. `town` and `state` are filled only if printed in the ad; don't infer them from the paper's town. Put street addresses verbatim in `address_text`. Write `town` and `state` exactly as printed ("S. C.", "O."); don't expand abbreviations.
+- **A box holding two or more separate ads** (not a classified column): one record for the box. Set `advertiser` to the first ad's advertiser, give each item an extra field `"advertiser": "name as printed"`, and say in `notes` how many ads the box holds.
 - **`ad_kind` (choose one):**
   - `retail_store`: a local store selling goods
   - `mail_order`: catalog or order-by-mail
@@ -60,7 +65,8 @@ A task is a list of about 25 ad regions. Each region was detected on a Chronicli
   - `kind`: freight, express or passenger.
   - `commodity`: for freight and express; null for passengers.
   - `rate_cents` and `unit`: unit is one of per_100lb, per_ton, per_car, per_bbl, per_bu, per_head, per_trip, other.
-  - `round_trip`, and `valid_text` (dates or limits).
+  - `round_trip`: true when the fare covers the return journey ("round trip", "returning next day", "good to return until"). `valid_text`: dates or limits.
+  - If no mode is printed, use `rail` only when the advertiser's printed name is a railroad or railway; otherwise `other`.
   Set `has_prices` true exactly when at least one item has `priced: true`. Rates don't count. An ad can have rates and no items.
 - **Market reports:** a local market-price table in the box (prices paid for wheat, eggs and so on) is `not_an_ad`. Set `contains_market_table: true` and don't transcribe it here; it's a separate task type.
 - **Overall flags:** `legible` is "yes", "partly" or "no". `cut_off: true` if the box clearly cuts through the ad.
