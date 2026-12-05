@@ -31,7 +31,7 @@ def run(ident, n):
     f = OUT / f"{ident}.csv"
     if f.exists(): return
     idx = list(range(1, n + 1, STEP)) + ([n] if (n - 1) % STEP else [])
-    with ThreadPoolExecutor(4) as ex:
+    with ThreadPoolExecutor(10) as ex:
         res = list(ex.map(lambda i: (i,) + classify(get(ident, i)), idx))
     with open(f, "w", newline="") as fh:
         w = csv.writer(fh); w.writerow(["image", "state", "method"]); w.writerows(res)

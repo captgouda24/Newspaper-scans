@@ -42,6 +42,7 @@ def target(ident):
         return None, None
     m = re.match(r"([A-Za-z]+)\s*,\s*(\d{4})", t)
     return f"{m.group(2)}-{MON[m.group(1)]}", None
+SETUP = "git fetch -q origin claude/dun && git checkout origin/claude/dun -- scripts/dun data/dun/keys_ratings.csv data/dun/key_ratings_1910.csv work/types/dun_refbook_pages.md"
 rows = []; tid = 0; reps = []
 order = sorted(items, key=lambda x: (target(x[0])[0], x[0]))
 for ident, n in order:
@@ -58,9 +59,10 @@ for ident, n in order:
         c = best[1]; raw = raw[:c] if half == "first" else raw[c:]
     samp = [(i, s) for i, s, m in lnds(raw)[0]]
     if not samp: continue
-    lo, hi = samp[0][0], samp[-1][0]
-    # extend to the true ends of the listing run within the sampled window (+-2 images of slack)
-    lo, hi = max(1, lo - 2), min(n, hi + 2)
+    lo_m = 0 if half == "second" else 3; hi_m = 0 if half == "first" else 3
+    span_lo, span_hi = max(1, raw[0][0] - (3 if half != "second" else 0)), min(n, raw[-1][0] + (3 if half != "first" else 0))
+    lo, hi = span_lo - (1 - span_lo % 2), span_hi   # pairs always start on odd image numbers -> stable task ids
+    lo = max(1, lo)
     def state_at(i):
         return min(samp, key=lambda x: abs(x[0] - i))[1]
     i = lo
@@ -76,14 +78,13 @@ for ident, n in order:
         elif pil: pr = 3
         elif year in BENCH: pr = 4
         else: pr = 5
-        tid += 1
-        p = {"loc_id": ident, "images": imgs, "edition_date": ed, "state_hint": "/".join(sts), "replicate_of": None}
-        rows.append(dict(task_id=f"DUN{tid:06d}", type="dun_refbook_pages", status="ready", priority=pr, est_minutes=120, params=json.dumps(p, ensure_ascii=False)))
-k = 0
+        tid = f"D{ident}_{imgs[0]:04d}"
+        p = {"loc_id": ident, "images": imgs, "edition_date": ed, "state_hint": "/".join(sts), "replicate_of": None, "setup": SETUP}
+        rows.append(dict(task_id=tid, type="dun_refbook_pages", status="ready", priority=pr, est_minutes=120, params=json.dumps(p, ensure_ascii=False)))
+import zlib
 for r in list(rows):
     every = 10 if r["priority"] == 1 else 30
-    k += 1
-    if k % every == 0:
+    if zlib.crc32(r["task_id"].encode()) % every == 0:
         p = json.loads(r["params"]); p["replicate_of"] = r["task_id"]
         reps.append(dict(task_id=r["task_id"] + "R", type=r["type"], status="ready", priority=r["priority"], est_minutes=120, params=json.dumps(p, ensure_ascii=False)))
 allr = rows + reps
