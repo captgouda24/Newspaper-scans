@@ -20,7 +20,7 @@ for r in json.load(open(q)):
     base = "https://www.davidrumsey.com/luna/servlet/iiif/" + r["id"]
     f = f"{out}/clason1926_{slug}.jpg"
     if not os.path.exists(f):
-        subprocess.run([sys.executable, "-I", "scripts/maps/03_fetch_iiif.py", base, f, "2048"], check=True)
+        subprocess.run([sys.executable, "-I", "scripts/maps/03_fetch_iiif.py", base, f], check=True)
     sha = hashlib.sha256(open(f, "rb").read()).hexdigest()[:16]
     hf = f"maps/scans/clason1926/clason1926_{slug}.jpg"
     api.upload_file(path_or_fileobj=f, path_in_repo=hf, repo_id="captgouda24/newspaper-ads-data", repo_type="dataset")

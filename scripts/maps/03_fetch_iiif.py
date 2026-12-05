@@ -8,6 +8,9 @@ Image.MAX_IMAGE_PIXELS = None
 base, out = sys.argv[1], sys.argv[2]; T = int(sys.argv[3]) if len(sys.argv) > 3 else 1536
 info = json.load(get(base + "/info.json", 60))
 W, H = info["width"], info["height"]; im = Image.new("RGB", (W, H))
+# never request tiles larger than the server's tile size: some servers (e.g. Rumsey/LUNA, 1536 px) silently
+# return a downscaled image for larger regions, which leaves black strips and distorts the stitch
+T = min(T, *[t.get("width", T) for t in info.get("tiles", [])]) if info.get("tiles") else T
 for y in range(0, H, T):
     for x in range(0, W, T):
         w, h = min(T, W - x), min(T, H - y)
@@ -15,5 +18,7 @@ for y in range(0, H, T):
             try:
                 b = get(f"{base}/{x},{y},{w},{h}/full/0/default.jpg", 120).read(); break
             except Exception as e: time.sleep(5 * (k + 1))
-        im.paste(Image.open(io.BytesIO(b)).convert("RGB"), (x, y))
+        t = Image.open(io.BytesIO(b)).convert("RGB")
+        if t.size != (w, h): raise SystemExit(f"tile {x},{y} returned {t.size}, expected {(w, h)}")
+        im.paste(t, (x, y))
 im.save(out, quality=92); print(W, H, out)

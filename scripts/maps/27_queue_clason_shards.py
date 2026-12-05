@@ -14,7 +14,7 @@ def legend_box(slug):
     if a.empty: return None
     c = a.iloc[0]; near = W[(abs(W.x0 - c.x0) < 900) & (abs(W.y0 - c.y0) < 500)]
     near = near[near.text.str.contains("Paved|PAVED|Hard|HARD|Gravel|GRAVEL|Improved|IMPROVED|Thorough|THOROUGH|LEGEND|Legend|Concrete|CONCRETE|Dirt|Earth", regex=True)]
-    return (int(near.x0.min()) - 150, int(near.y0.min()) - 150, int(near.x1.max()) + 750, int(near.y1.max()) + 150)
+    return (int(near.x0.min()) - 450, int(near.y0.min()) - 150, int(near.x1.max()) + 750, int(near.y1.max()) + 150)
 M = pd.read_csv("work/map_shards.csv", dtype=str)
 S = pd.read_csv("work/maps/clason1926_sheets.csv").set_index("slug")
 pilot = pd.read_csv("work/maps/georef/clason1926_tiles.csv")
