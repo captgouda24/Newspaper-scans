@@ -1,0 +1,315 @@
+{
+ "tile_id": "c26_newjersey_easternpennsylvania_r6c3",
+ "map_id": "c26_newjersey_easternpennsylvania",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Batsto",
+  "Green Bank",
+  "Wading River",
+  "Lower Bank",
+  "New Gretna",
+  "Tuckerton",
+  "Parkertown",
+  "West Creek",
+  "Egg Harbor City",
+  "Port Republic",
+  "Cologne",
+  "Pomerania",
+  "Leeds Point",
+  "Oceanville",
+  "Absecon Heights",
+  "Absecon",
+  "McKee City",
+  "Idlewood",
+  "Pleasantville",
+  "Bargaintown",
+  "Northfield",
+  "Linwood",
+  "Steelmonville",
+  "Atlantic City",
+  "Chelsea Sta",
+  "Ventnor",
+  "Brigantine",
+  "Surf",
+  "Ship Bottom",
+  "Brant Beach",
+  "Beach Haven Crest",
+  "Beach Haven Terrace",
+  "Beachhaven"
+ ],
+ "edges": [
+  {
+   "a": "Batsto",
+   "b": "Green Bank",
+   "miles": 5,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Green Bank",
+   "b": "Wading River",
+   "miles": 5,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wading River",
+   "b": "New Gretna",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Gretna",
+   "b": "Tuckerton",
+   "miles": 7,
+   "surface": "hard_surfaced",
+   "route_marker": "4",
+   "confidence": "high"
+  },
+  {
+   "a": "Tuckerton",
+   "b": "Parkertown",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Parkertown",
+   "b": "West Creek",
+   "miles": 1,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Green Bank",
+   "b": "Egg Harbor City",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via junctions with road from west (6) and Lower Bank road; segment mileages 2 and 4 printed, no total"
+  },
+  {
+   "a": "Lower Bank",
+   "b": "Egg Harbor City",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "other thoroughfare from Lower Bank SW to junction, then hard surfaced (4) to Egg Harbor City"
+  },
+  {
+   "a": "New Gretna",
+   "b": "Port Republic",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "5 printed south of New Gretna; Port Republic reached by short branch off the N-S road"
+  },
+  {
+   "a": "New Gretna",
+   "b": "Oceanville",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "N-S road passing east of Port Republic dot"
+  },
+  {
+   "a": "Port Republic",
+   "b": "Oceanville",
+   "miles": 4,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Cologne",
+   "b": "Port Republic",
+   "miles": 8,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Egg Harbor City",
+   "b": "Cologne",
+   "miles": 3,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cologne",
+   "b": "Pomerania",
+   "miles": 3,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "labelled PIKE"
+  },
+  {
+   "a": "Pomerania",
+   "b": "Absecon",
+   "miles": 5,
+   "surface": "concrete",
+   "route_marker": "3",
+   "confidence": "high"
+  },
+  {
+   "a": "Leeds Point",
+   "b": "Oceanville",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Oceanville",
+   "b": "Absecon Heights",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": "4",
+   "confidence": "high"
+  },
+  {
+   "a": "Absecon Heights",
+   "b": "Absecon",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McKee City",
+   "b": "Idlewood",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Idlewood",
+   "b": "Pleasantville",
+   "miles": 4,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pleasantville",
+   "b": "Absecon",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pleasantville",
+   "b": "Northfield",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Northfield",
+   "b": "Linwood",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Absecon",
+   "b": "Atlantic City",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "line partly obscured by marsh hatching"
+  },
+  {
+   "a": "Pleasantville",
+   "b": "Chelsea Sta",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": "18",
+   "confidence": "low",
+   "note": "route 18 joins beach road between Ventnor and Chelsea Sta"
+  },
+  {
+   "a": "Pleasantville",
+   "b": "Ventnor",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": "18",
+   "confidence": "low",
+   "note": "route 18 joins beach road between Ventnor and Chelsea Sta"
+  },
+  {
+   "a": "Ventnor",
+   "b": "Chelsea Sta",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Chelsea Sta",
+   "b": "Atlantic City",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Surf",
+   "b": "Ship Bottom",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Ship Bottom",
+   "b": "Brant Beach",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Brant Beach",
+   "b": "Beach Haven Crest",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "dots very close together"
+  },
+  {
+   "a": "Beach Haven Crest",
+   "b": "Beach Haven Terrace",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Beach Haven Terrace",
+   "b": "Beachhaven",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  }
+ ]
+}

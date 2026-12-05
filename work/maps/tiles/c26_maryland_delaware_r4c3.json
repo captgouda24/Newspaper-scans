@@ -1,0 +1,334 @@
+{
+ "tile_id": "c26_maryland_delaware_r4c3",
+ "map_id": "c26_maryland_delaware",
+ "model": "claude-opus-5-5",
+ "reading": "Legend crop shows a 3-class legend (Paved Roads = solid heavy line; Macadam & Gravel = checkered line; Other Thoroughfares = double line), not the 6 Clason classes; mapped solid->paved, checkered->graveled, double->other_thoroughfare. Read legend and quadrants a-d; enlarged Indian Head/Indian Sprs, Quantico/Doncaster, Bel Alton, La Plata/Waldorf, Newburg/Wayside and Charlotte Hall areas. Where mileages straddle an undotted junction, miles=null with note. Off-tile endpoints (Accokeek road, Waldorf north, Fredericksburg west, Catlett north) omitted.",
+ "places": [
+  "Nokesville",
+  "Catlett",
+  "Calverton",
+  "Occoquan",
+  "Dumfries",
+  "Quantico",
+  "Widewater",
+  "Stafford",
+  "Falmouth",
+  "Fredericksburg",
+  "Spotsylvania",
+  "Doncaster",
+  "Rison",
+  "Marbury",
+  "Indian Head",
+  "Indian Sprs",
+  "Pomonkey",
+  "Pisgah",
+  "Port Tobacco",
+  "La Plata",
+  "Waldorf",
+  "Bryantown",
+  "Dentsville",
+  "Charlotte Hall",
+  "Bel Alton",
+  "Cross Roads",
+  "Nanjemoy",
+  "Newport",
+  "Newburg",
+  "Wayside",
+  "Morgantown",
+  "Tomkinsville",
+  "Issue",
+  "Rock Point",
+  "King George",
+  "Oak Grove",
+  "Port Royal"
+ ],
+ "edges": [
+  {
+   "a": "Occoquan",
+   "b": "Dumfries",
+   "miles": 11,
+   "surface": "graveled",
+   "route_marker": "HY 1",
+   "confidence": "high"
+  },
+  {
+   "a": "Dumfries",
+   "b": "Widewater",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Solid paved '9' south from Dumfries to an undotted junction, then checkered '2' to Widewater; total not printed as one figure."
+  },
+  {
+   "a": "Dumfries",
+   "b": "Stafford",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "31",
+   "confidence": "low",
+   "note": "Solid paved '9' to undotted junction, then checkered '5' (route 31) to Stafford."
+  },
+  {
+   "a": "Dumfries",
+   "b": "Quantico",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": "HY 1",
+   "confidence": "low",
+   "note": "Double-line spur from main road below Dumfries to the Quantico circles; two adjacent circles, attribution uncertain."
+  },
+  {
+   "a": "Stafford",
+   "b": "Falmouth",
+   "miles": 10,
+   "surface": "graveled",
+   "route_marker": "31",
+   "confidence": "high",
+   "note": "Labeled Bankhead / Atlantic highway."
+  },
+  {
+   "a": "Falmouth",
+   "b": "Fredericksburg",
+   "miles": 2,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Short link, class hard to read at junction."
+  },
+  {
+   "a": "Fredericksburg",
+   "b": "Spotsylvania",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": "31",
+   "confidence": "low",
+   "note": "Solid '3' south from Fredericksburg to undotted junction, then '8' SW on route 31 to Spotsylvania (label clipped 'ylvania')."
+  },
+  {
+   "a": "Fredericksburg",
+   "b": "King George",
+   "miles": 20,
+   "surface": "graveled",
+   "route_marker": "37",
+   "confidence": "low",
+   "note": "Route 37 exits quadrant c at right edge and re-enters d at left edge; continuity assumed across the overlap."
+  },
+  {
+   "a": "King George",
+   "b": "Oak Grove",
+   "miles": 12,
+   "surface": "graveled",
+   "route_marker": "37",
+   "confidence": "high"
+  },
+  {
+   "a": "Fredericksburg",
+   "b": "Port Royal",
+   "miles": 20,
+   "surface": "graveled",
+   "route_marker": "38",
+   "confidence": "low",
+   "note": "Route 38 SE from Fredericksburg leaves c at bottom; reaches Port Royal circle at d bottom-left; middle passes along tile edge."
+  },
+  {
+   "a": "Indian Sprs",
+   "b": "Indian Head",
+   "miles": 3,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Indian Sprs",
+   "b": "Pomonkey",
+   "miles": 4,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Indian Sprs",
+   "b": "Marbury",
+   "miles": 3,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Indian Sprs",
+   "b": "Pisgah",
+   "miles": 3,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Indian Sprs",
+   "b": "La Plata",
+   "miles": 10,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Marbury",
+   "b": "Rison",
+   "miles": 3,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Doncaster",
+   "b": "Cross Roads",
+   "miles": 3,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cross Roads",
+   "b": "Nanjemoy",
+   "miles": 3,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Doncaster",
+   "b": "Port Tobacco",
+   "miles": 12,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Passes Bel Alton label at a bend with no circle."
+  },
+  {
+   "a": "Port Tobacco",
+   "b": "La Plata",
+   "miles": 3,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "La Plata",
+   "b": "Waldorf",
+   "miles": 8,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "La Plata",
+   "b": "Bel Alton",
+   "miles": 5,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Waldorf",
+   "b": "Bryantown",
+   "miles": 7,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bryantown",
+   "b": "Hughesville",
+   "miles": 3,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Hughesville circle at right edge, label clipped to 'H'."
+  },
+  {
+   "a": "Hughesville",
+   "b": "Charlotte Hall",
+   "miles": 4,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "At right tile edge; names partly clipped."
+  },
+  {
+   "a": "Dentsville",
+   "b": "Charlotte Hall",
+   "miles": 6,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bel Alton",
+   "b": "Newburg",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "'5' south of Bel Alton to an undotted junction (Newport branch), then '2' to Newburg."
+  },
+  {
+   "a": "Newport",
+   "b": "Newburg",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Zigzag from Newport west to the undotted junction, then '2' south to Newburg."
+  },
+  {
+   "a": "Newport",
+   "b": "Chaptico",
+   "miles": 9,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Chaptico circle at/just beyond right edge."
+  },
+  {
+   "a": "Newburg",
+   "b": "Wayside",
+   "miles": 2,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wayside",
+   "b": "Morgantown",
+   "miles": 2,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wayside",
+   "b": "Tomkinsville",
+   "miles": 4,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tomkinsville",
+   "b": "Issue",
+   "miles": 2,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Issue",
+   "b": "Rock Point",
+   "miles": 3,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Line looks solid on this stretch; mileage '3' faint."
+  }
+ ]
+}
