@@ -7,13 +7,13 @@ Generated 2026-12-05 21:42 UTC, after the latest queue action. It updates whenev
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
-| dun_refbook_pages | 16495 | 0 | 0 | 1 | 0 | 7 |
+| dun_refbook_pages | 16494 | 0 | 0 | 2 | 0 | 7 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Ame | 2026-12-05 21:39 | dun_refbook_pages: pass | 0 | 0 | 0 | 3 min ago |
+| Ame | 2026-12-05 21:39 | dun_refbook_pages: pass | 1 | 0 | 0 | 0 min ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 47 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 61 min ago |
 | Jack Whitcomb | 2026-12-05 19:15 | dun_refbook_pages: pass | 1 | 4 | 5754 | 2.5 h ago |
@@ -34,6 +34,7 @@ Generated 2026-12-05 21:42 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| Djan1905v147p1_0151 | dun_refbook_pages | Ame | 2026-12-05 21:42 | 0 min |
 | Djan1910v167p1_0311 | dun_refbook_pages | Jack Whitcomb | 2026-12-05 19:15 | 2.5 h |
 
 ## Recently finished (latest 25)
