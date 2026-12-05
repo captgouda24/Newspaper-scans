@@ -1,0 +1,11 @@
+{
+ "task_id": "Djan1910v167p1_0299",
+ "type": "dun_refbook_pages",
+ "who": "Patrick Zhao",
+ "claimed_at": "2026-12-05T22:54:20.921203+00:00",
+ "done_at": "2026-12-05T23:05:23.864902+00:00",
+ "session": "8402833d-4d74-4b7e-b2a5-f66eafc5dce0",
+ "main_commit": "a88dbf1bf266852ad7020c1b0fe5de525e68d637",
+ "items": 2857,
+ "notes": "Model: Claude Opus 5.5 (coordinator + column subagents). 0 hard errors; spot-check 10/10. Image 300 L c1-c2 reused verbatim from my calibration run (byte-identical crops; that transcription scored 99.6%). TOWN ATTRIBUTION FIX: column workers wrote T|?|cont at column tops and missed full-width headings, so build_rows' ? heuristics mislabeled ~600 rows (e.g. Davenport firms as DARBYVILLE, top of 299L c2 as COUNCIL BLUFFS). Fixed by one subagent per printed page that viewed the overview and set explicit T|NAME|cont lines (T lines only; F lines verified unchanged). Layouts: 299L col-flow + full-width COUNCIL BLUFFS at bottom; 299R COUNCIL BLUFFS band then flow; 300L flow + full-width DAVENPORT; 300R DAVENPORT band then flow. 299L c1 top continues unnamed town from prior page (likely COLFAX). Suggest prompt guidance for band/full-width layouts. Recurring X note: short thick vertical bar margin symbol not in symbol list (~9 rows). Usage meter not visible to session."
+}

@@ -1,47 +1,47 @@
 # Queue status
 
-Generated 2026-12-05 23:00 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-05 23:05 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
-| dun_refbook_pages | 16490 | 0 | 0 | 2 | 0 | 11 |
+| dun_refbook_pages | 16490 | 0 | 0 | 1 | 0 | 12 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 0 min ago |
-| Patrick Zhao | 2026-12-05 22:51 | dun_refbook_pages: pass | 1 | 0 | 0 | 6 min ago |
-| Ame | 2026-12-05 21:39 | dun_refbook_pages: pass | 1 | 2 | 5921 | 58 min ago |
-| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 2.1 h ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 2.3 h ago |
+| Patrick Zhao | 2026-12-05 22:51 | dun_refbook_pages: pass | 0 | 1 | 2857 | 0 min ago |
+| Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 5 min ago |
+| Ame | 2026-12-05 21:39 | dun_refbook_pages: pass | 1 | 2 | 5921 | 62 min ago |
+| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 2.2 h ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 2.4 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 4.4 h ago |
-| Claude pilot K |  |  | 0 | 1 | 25 | 4.6 h ago |
-| Claude pilot E |  |  | 0 | 4 | 100 | 4.7 h ago |
-| Claude pilot H |  |  | 0 | 2 | 50 | 4.7 h ago |
-| Claude pilot G |  |  | 0 | 2 | 50 | 4.7 h ago |
-| Claude pilot J |  |  | 0 | 1 | 25 | 4.7 h ago |
-| Claude pilot I |  |  | 0 | 1 | 25 | 4.7 h ago |
-| Claude pilot C |  |  | 0 | 2 | 50 | 4.8 h ago |
+| Claude pilot K |  |  | 0 | 1 | 25 | 4.7 h ago |
+| Claude pilot E |  |  | 0 | 4 | 100 | 4.8 h ago |
+| Claude pilot H |  |  | 0 | 2 | 50 | 4.8 h ago |
+| Claude pilot G |  |  | 0 | 2 | 50 | 4.8 h ago |
+| Claude pilot J |  |  | 0 | 1 | 25 | 4.8 h ago |
+| Claude pilot I |  |  | 0 | 1 | 25 | 4.8 h ago |
+| Claude pilot C |  |  | 0 | 2 | 50 | 4.9 h ago |
 | Claude pilot F |  |  | 0 | 2 | 50 | 5.0 h ago |
 | Claude pilot D |  |  | 0 | 2 | 50 | 5.0 h ago |
-| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 5.3 h ago |
-| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 5.6 h ago |
+| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 5.4 h ago |
+| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 5.7 h ago |
 
 ## In progress
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| Djan1910v167p1_0299 | dun_refbook_pages | Patrick Zhao | 2026-12-05 22:54 | 6 min |
-| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-05 22:03 | 58 min |
+| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-05 22:03 | 62 min |
 
 ## Recently finished (latest 25)
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| Djan1910v167p1_0299 | dun_refbook_pages | Patrick Zhao | 2026-12-05 23:05 | 11 min |  | Model: Claude Opus 5.5 (coordinator + column subagents). 0 hard errors; spot-check 10/10. Image 300 L c1-c2 reused verbatim from my calib... |
 | Djan1910v167p1_0303 | dun_refbook_pages | Jack Whitcomb | 2026-12-05 23:00 | 12 min |  | model claude-opus-5-5 (session effort setting: medium); coordinator + 20 column subagents. Calibration re-run this session: pass (recall ... |
 | Djan1910v167p1_0311 | dun_refbook_pages | Jack Whitcomb | 2026-12-05 22:40 | 205 min |  | Images 311+312, 60 crops, 136 towns, 3004 rows, 0 hard errors after fix. Read at full resolution. 43 X notes: odd/unexpected margin marks... |
 | Djan1910v167p1_0305 | dun_refbook_pages | Ame | 2026-12-05 22:02 | 10 min |  | model claude-opus-5-5 (coordinator + 20 column subagents). spot-check 10/10. 0 hard errors after fix: 0306_R_c4_s1 Harrison & Soener K 2.... |
@@ -66,7 +66,6 @@ Generated 2026-12-05 23:00 UTC, after the latest queue action. It updates whenev
 | ADP001 | ads_transcribe | Claude pilot E | 2026-12-05 18:05 | 10 min |  | 25 ads, 259 items (213 priced), 0 rates, no fetch failures. Validator >$1,000 warnings are real estate and Dort car prices, all re-checke... |
 | ADP013 | ads_transcribe | Claude pilot F | 2026-12-05 18:02 | 7 min |  | 25 ads, 252 items (163 priced), 0 rates. fetch_notes: 3 Clarksburg daily telegram crops came from reissued batch wvu_farmer_ver02; all 3 ... |
 | ADP017 | ads_transcribe | Claude pilot D | 2026-12-05 18:02 | 9 min |  | 25 ads, 249 items (193 priced), 8 rates, no fetch failures. C&O excursion ad has rates only, no items (validator warning expected). Multi... |
-| ADP003 | ads_transcribe | Claude pilot F | 2026-12-05 17:55 | 9 min |  | 25 ads, 395 items (257 priced), 2 rates; all crops fetched. Interpretations: (1) Rexall one-cent sale (p140) and similar '30c X, 2 for 31... |
 
 ## Recently released (latest 10)
 

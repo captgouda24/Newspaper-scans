@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T23:00:35.792022+00:00",
+ "generated": "2026-12-05T23:05:24.093931+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -13,12 +13,29 @@
    "ready": 16490,
    "held": 0,
    "pilot": 0,
-   "claimed": 2,
+   "claimed": 1,
    "stale": 0,
-   "done": 11
+   "done": 12
   }
  },
  "people": [
+  {
+   "who": "Ame",
+   "checked": "2026-12-05T21:39:32.387332+00:00",
+   "calib": [
+    "dun_refbook_pages: pass"
+   ],
+   "done": 2,
+   "items": 5921,
+   "last": "2026-12-05T22:03:04.445175+00:00",
+   "open": 1,
+   "by_type": {
+    "dun_refbook_pages": {
+     "tasks": 2,
+     "items": 5921
+    }
+   }
+  },
   {
    "who": "Jack Whitcomb",
    "checked": "2026-12-05T22:48:36.972645+00:00",
@@ -52,6 +69,38 @@
    }
   },
   {
+   "who": "Claude pilot A",
+   "checked": "2026-12-05T17:10:22.544331+00:00",
+   "calib": [],
+   "done": 1,
+   "items": 25,
+   "last": "2026-12-05T17:25:45.057022+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 1,
+     "items": 25
+    }
+   }
+  },
+  {
+   "who": "Patrick Zhao",
+   "checked": "2026-12-05T22:51:55.947788+00:00",
+   "calib": [
+    "dun_refbook_pages: pass"
+   ],
+   "done": 1,
+   "items": 2857,
+   "last": "2026-12-05T23:05:23.864902+00:00",
+   "open": 0,
+   "by_type": {
+    "dun_refbook_pages": {
+     "tasks": 1,
+     "items": 2857
+    }
+   }
+  },
+  {
    "who": "Claude (owner session)",
    "checked": "2026-12-05T20:34:15.408125+00:00",
    "calib": [
@@ -65,23 +114,6 @@
     "dun_refbook_pages": {
      "tasks": 2,
      "items": 4761
-    }
-   }
-  },
-  {
-   "who": "Ame",
-   "checked": "2026-12-05T21:39:32.387332+00:00",
-   "calib": [
-    "dun_refbook_pages: pass"
-   ],
-   "done": 2,
-   "items": 5921,
-   "last": "2026-12-05T22:03:04.445175+00:00",
-   "open": 1,
-   "by_type": {
-    "dun_refbook_pages": {
-     "tasks": 2,
-     "items": 5921
     }
    }
   },
@@ -103,54 +135,12 @@
    }
   },
   {
-   "who": "Patrick Zhao",
-   "checked": "2026-12-05T22:51:55.947788+00:00",
-   "calib": [
-    "dun_refbook_pages: pass"
-   ],
-   "done": 0,
-   "items": 0,
-   "last": "2026-12-05T22:54:20.921203+00:00",
-   "open": 1,
-   "by_type": {}
-  },
-  {
-   "who": "Claude pilot A",
-   "checked": "2026-12-05T17:10:22.544331+00:00",
-   "calib": [],
-   "done": 1,
-   "items": 25,
-   "last": "2026-12-05T17:25:45.057022+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_transcribe": {
-     "tasks": 1,
-     "items": 25
-    }
-   }
-  },
-  {
-   "who": "Claude pilot D",
-   "checked": "",
-   "calib": [],
-   "done": 2,
-   "items": 50,
-   "last": "2026-12-05T18:02:34.377855+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_transcribe": {
-     "tasks": 2,
-     "items": 50
-    }
-   }
-  },
-  {
-   "who": "Claude pilot I",
+   "who": "Claude pilot J",
    "checked": "",
    "calib": [],
    "done": 1,
    "items": 25,
-   "last": "2026-12-05T18:18:47.115161+00:00",
+   "last": "2026-12-05T18:18:55.195944+00:00",
    "open": 0,
    "by_type": {
     "ads_transcribe": {
@@ -190,12 +180,12 @@
    }
   },
   {
-   "who": "Claude pilot J",
+   "who": "Claude pilot L",
    "checked": "",
    "calib": [],
    "done": 1,
    "items": 25,
-   "last": "2026-12-05T18:18:55.195944+00:00",
+   "last": "2026-12-05T18:38:50.565515+00:00",
    "open": 0,
    "by_type": {
     "ads_transcribe": {
@@ -235,6 +225,21 @@
    }
   },
   {
+   "who": "Claude pilot I",
+   "checked": "",
+   "calib": [],
+   "done": 1,
+   "items": 25,
+   "last": "2026-12-05T18:18:47.115161+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 1,
+     "items": 25
+    }
+   }
+  },
+  {
    "who": "Claude pilot C",
    "checked": "",
    "calib": [],
@@ -265,17 +270,17 @@
    }
   },
   {
-   "who": "Claude pilot L",
+   "who": "Claude pilot D",
    "checked": "",
    "calib": [],
-   "done": 1,
-   "items": 25,
-   "last": "2026-12-05T18:38:50.565515+00:00",
+   "done": 2,
+   "items": 50,
+   "last": "2026-12-05T18:02:34.377855+00:00",
    "open": 0,
    "by_type": {
     "ads_transcribe": {
-     "tasks": 1,
-     "items": 25
+     "tasks": 2,
+     "items": 50
     }
    }
   }
@@ -287,16 +292,19 @@
    "who": "Ame",
    "claimed_at": "2026-12-05T22:03:04.445175+00:00",
    "stale": false
-  },
+  }
+ ],
+ "recent_done": [
   {
    "task_id": "Djan1910v167p1_0299",
    "type": "dun_refbook_pages",
    "who": "Patrick Zhao",
    "claimed_at": "2026-12-05T22:54:20.921203+00:00",
-   "stale": false
-  }
- ],
- "recent_done": [
+   "done_at": "2026-12-05T23:05:23.864902+00:00",
+   "items": 2857,
+   "usage": "",
+   "notes": "Model: Claude Opus 5.5 (coordinator + column subagents). 0 hard errors; spot-check 10/10. Image 300 L c1-c2 reused verbatim from my calibration run (byte-identical crops; that transcription scored 99.6%). TOWN ATTRIBUTION FIX: column workers wrote T|?|cont at column tops and missed full-width headings, so build_rows' ? heuristics mislabeled ~600 rows (e.g. Davenport firms as DARBYVILLE, top of 299"
+  },
   {
    "task_id": "Djan1910v167p1_0303",
    "type": "dun_refbook_pages",
