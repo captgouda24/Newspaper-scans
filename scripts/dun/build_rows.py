@@ -47,6 +47,7 @@ for f in files:
         if p[0] == "T":
             p += [""] * 7
             if p[6].strip().lower() == "cont":          # continuation: town heading is above this crop
+                if p[1].strip() in ("?", ""): saw_t = True; continue   # unknown: keep the town carried from the previous crop
                 town = p[1].strip(); county, pop, bank = towninfo.get((state, town), ("", "", "")); saw_t = True; continue
             town, county, pop, bank = p[1].strip(), p[2].strip(), p[4].strip().replace(",", ""), p[5].strip()
             towninfo[(state, town)] = (county, pop, bank); saw_t = True

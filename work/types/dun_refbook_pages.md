@@ -28,6 +28,24 @@ The gold set lives in `work/gold/dun_refbook_pages/`. It is the hand-checked Jan
   - at least 95% credit codes exact.
 - Do not look at `output/dun/handcheck/` or the gold answers before calibrating.
 
+## Working efficiently (read this first)
+
+Everything in a session's conversation is sent to the model again on every turn. A task that views 60 crop images in one conversation pays for those images again on each later turn, which roughly squares the cost. The work itself needs none of that: each crop is read once and its text is written to a file. So:
+
+1. **Read the images in subagents, never in the main session.** The main session only coordinates: it claims the task, runs the scripts, dispatches workers, runs the checks and submits. It never opens a crop or page image itself.
+2. **One subagent per column: the 3 crops of one column (s1–s3).** That is 10 workers per image, 20 per task. Each worker starts with an empty context, reads `scripts/dun/dun_prompt.md` (about 650 words) and its 3 crops, writes 3 `.txt` files, and returns one line. When it finishes, its images are gone and never re-sent.
+3. **Workers return one line, not the transcription.** For example `L_c3: 3 files, 142 lines, 1 X note`. The transcription lives only in the files.
+4. **Dispatch 5 workers at a time** (several Agent calls in one message), then the next 5. Workers write to different files, so they never collide.
+5. **Never read the `.txt` files back into the main session.** `build_rows.py` checks them and prints a 3-line summary plus only the errors.
+6. **Keep shell output short.** Every script here prints a line or two. Don't `cat` files or print CSVs; use `head -3` or a count if you must look.
+7. **Fix errors with a worker, too.** For each hard error, dispatch a worker with just that crop's file name, the error line, and the full-resolution URL from `crops.json`. Ask it to correct the file and return one line. The 10-row spot check is also one worker, returning `spot-check n/10`.
+8. **Start fresh often.** After 3–4 tasks, or when the session warns that its context is long, end the session and paste the collaborator prompt into a new one. Claims and results live on `queue-state`, so nothing is lost.
+9. **No subagent tool?** Then work crop by crop in the main session: write each file right after viewing its crop, never view a crop twice, and start a new session after every task.
+
+Worker brief (fill in the angle brackets; send exactly this):
+
+> Transcribe 3 crops of one column from a Dun Reference Book scan. Work in `<repo root>`. First read `scripts/dun/dun_prompt.md` and follow it exactly. Then, in order, view `<W>/crops/<loc_id>_<img>_<side>_c<n>_s1.jpg`, `..._s2.jpg` and `..._s3.jpg`, and after viewing each one write its transcription to `<W>/<same name>.txt`. If you can't see which town the first crop starts in, use `T|?|||||cont`. If a line is unreadable at this size, open its full-resolution URL from `<W>/crops/<loc_id>_<img>_crops.json`. Don't read any other files. Reply with one line only: `<side>_c<n>: <files written>, <total lines>, <number of X notes>`.
+
 ## Steps
 
 1. Set up, from the repo root. The Dun files live on branch `claude/dun`; copy them into your checkout once per session (this does not change `main`, and you never push it):
@@ -38,11 +56,10 @@ The gold set lives in `work/gold/dun_refbook_pages/`. It is the hand-checked Jan
    for i in <images>; do python3 scripts/dun/crops.py <loc_id> $i $W/crops; done
    ```
    `crops.py` writes ~30 crops per image (50% resolution) named `<loc_id>_<img>_{L,R}_c{1..5}_s{1..3}.jpg` (L/R = printed left/right page, c = column, s = vertical segment) and `<loc_id>_<img>_crops.json` with each crop's full-resolution IIIF URL. A spread with no columns (map, title page, bank list in a different layout) gives fewer or no crops; note it with an `X|` line in a file named `<loc_id>_<img>_L_c1_s1.txt` containing `T|(no listings)|||||cont` and the X line, or just record it in `--notes`.
-2. First look at each image's overview, so you know where town and city headings fall:
-   `https://tile.loc.gov/image-services/iiif/service:stb:stbdandb:<loc_id>:<img 4 digits>/full/pct:12.5/0/default.jpg`
-3. Go through the crops in this order: image, then L before R, then c1 to c5, then s1 to s3. View each crop with the Read tool and write its transcription to `$W/<same name>.txt`, following the PROMPT below.
-   - If a crop is hard to read, open its full-resolution URL from `crops.json` (save it to `$W/` and view it).
-   - Don't skip lines. If you can't read something, write your best reading and add an `X|` line describing the problem.
+2. (Optional) Each image's overview is at `https://tile.loc.gov/image-services/iiif/service:stb:stbdandb:<loc_id>:<img 4 digits>/full/pct:12.5/0/default.jpg`. Don't open it in the main session; workers don't need it either.
+3. Dispatch one worker per column with the brief above: for each image, side L then R, columns c1 to c5, 5 workers at a time. Each worker follows `scripts/dun/dun_prompt.md`, which is the same text as the PROMPT section below.
+   - Workers must not skip lines. If a line can't be read, they write their best reading plus an `X|` line describing the problem.
+   - Check that 30 `.txt` files exist per image (`ls $W/*.txt | wc -l`). Re-dispatch any column that is missing files.
 4. Run the checks:
    ```bash
    python3 scripts/dun/build_rows.py $W --edition <edition_date> --loc-id <loc_id> --state <state_hint>
@@ -114,5 +131,7 @@ The gold set lives in `work/gold/dun_refbook_pages/`. It is the hand-checked Jan
 
 These figures were measured on one page; the pilot will refine them.
 
-- **Per printed page:** about 700 lines, 15 crops, about 9.5k image tokens and about 10k output tokens, plus tool-call overhead. Roughly 25–40k tokens of session usage per printed page.
-- **Per task:** about 100–160k tokens.
+- **Per printed page:** about 700 lines, 15 crops, about 9.5k image tokens and about 10k output tokens.
+- **Per task, done the old way:** the first real task was done in one conversation, with every crop viewed in the main session. Its context grew to roughly half a million tokens, and that context is re-sent on every turn, so the billed total was many times larger.
+- **Per task, with workers:** each worker's own context stays small, roughly the prompt file, 3 images and 3 written files. The main session grows by about one short line per worker. Expected cost is close to the bare reading and writing above, but this hasn't been measured yet.
+- **Please measure it.** Note your usage meter (Settings → Usage, or `/usage`) before and after a task, and put both figures in `--notes`, e.g. `usage 12%→15% weekly`.

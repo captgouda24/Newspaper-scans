@@ -262,3 +262,12 @@ Roughly **25–40k tokens per printed page, or 50–80k per LoC image**. I could
   - The test found and fixed two bugs: crop detection on right-hand pages with a binding shadow, and duplicate rows at crop joins.
   - Measured cost: 60 crops, about 3,000 rows. Roughly half a million tokens of session context for one task, which is more than the earlier estimate.
 - **Known blocker.** `scripts/queue.py check` on `main` probes the bare `https://tile.loc.gov/`, which returns 403. So every collaborator sees "SETUP INCOMPLETE", although IIIF works. This was reported to the parent session; it needs a fix on `main`, which this branch may not push.
+
+## Update: subagent workflow (cost control)
+
+- **Workflow.** The task instructions now tell the main session to coordinate only. One subagent per column (3 crops) reads `scripts/dun/dun_prompt.md` and the images, writes the files, and returns one line. Images are therefore never re-sent in a long conversation.
+- **Test.** Two workers transcribed the calibration crops (Jan 1910 Iowa p.16, left page, columns 1–2) and passed the gold scorer.
+  - Recall 1.00, firm name 0.993, trade 0.996, capital 0.996, credit 1.00; 0 hard errors.
+- **Measured cost.** About 78k and 88k subagent tokens per column (3 crops, about 150 lines), so roughly 1.7M per 2-image task. The main session grows by about 20 short lines per task.
+- **Comparison.** The first task, done entirely in one conversation, had about 0.5M of context re-sent on every turn.
+- **Unknown.** How the subagent tokens map to plan usage is still unmeasured; the instructions ask collaborators to record their usage meter before and after each task.
