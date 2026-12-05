@@ -3,7 +3,7 @@
 This guide is for collaborators who give some of their weekly Claude usage to the project. Each person runs tasks in **their own** Claude Code session, on their own account. A shared queue makes sure two people never work on the same task.
 
 ## One-time setup (for the human)
-1. Ask the project owner to add your GitHub account as a collaborator on `captgouda24/Newspaper-scans`, then accept the invitation.
+1. The repository is public, so anyone can read it. To claim and push work you need write access: send the project owner your GitHub username, then accept the invitation to `captgouda24/Newspaper-scans`.
 2. In Claude, connect GitHub (claude.ai Settings → Connectors) so your cloud sessions can push to the repo.
 3. Your cloud environment needs network access to `www.loc.gov`, `tile.loc.gov` and `huggingface.co`. The setup check below tests this. If it fails, add those hosts to your environment's allowed hosts.
 
@@ -20,6 +20,7 @@ This guide is for collaborators who give some of their weekly Claude usage to th
 7. If you have to stop partway through a task, run `python3 scripts/queue.py release --who "<name>" --id <task_id> --notes "<why>"` so someone else can pick it up. Never leave a task claimed and abandoned. A claim older than 48 hours is reopened automatically, but releasing is faster.
 
 ## Rules
+- The repository is public. Everything pushed (code, notes, results) can be seen by anyone. Don't push anything whose terms of use forbid redistribution, and never push secrets.
 - No paid APIs. All model work happens inside your own Claude session.
 - Never push to `main` or to anyone else's results. `queue.py` handles all writes, and it writes only to the `queue-state` branch.
 - Results are small text files (JSON or CSV). Never commit page images; re-download them from the Library of Congress when needed.
