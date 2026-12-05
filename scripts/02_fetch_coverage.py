@@ -96,7 +96,7 @@ def run(tasks, fn, ckpath, workers=int(os.environ.get("WORKERS", "3"))):
 
 def titles_in_window():
     import pandas as pd
-    d = pd.read_csv("data/raw/ca_titles.csv")
+    d = pd.read_csv("data/raw/ca_titles.csv", dtype={"lccn": str})
     fy = pd.to_datetime(d.first_issue, errors="coerce").dt.year
     ly = pd.to_datetime(d.last_issue, errors="coerce").dt.year
     d = d[(fy <= 1930) & (ly >= 1895)].copy()
@@ -140,7 +140,7 @@ def yearly(lccn_file):
     lccns = [x.strip() for x in open(lccn_file) if x.strip()]
     scr = load_done(f"{CK}/screen.jsonl")
     import pandas as pd
-    md = pd.read_csv("data/raw/ca_titles.csv").drop_duplicates("lccn").set_index("lccn")
+    md = pd.read_csv("data/raw/ca_titles.csv", dtype={"lccn": str}).drop_duplicates("lccn").set_index("lccn")
     fy = pd.to_datetime(md.first_issue, errors="coerce").dt.year.fillna(1895)
     ly = pd.to_datetime(md.last_issue, errors="coerce").dt.year.fillna(1930)
     tasks = []
@@ -159,7 +159,7 @@ def yearly(lccn_file):
         plist = lccns
     for l in plist:
         tasks.append((f"{l}|1895|page5", (l, 1895, 1930, "page")))
-    done = run(tasks, dates_facet, f"{CK}/yearly.jsonl")
+    done = load_done(f"{CK}/yearly.jsonl") if os.environ.get("NOFETCH") else run(tasks, dates_facet, f"{CK}/yearly.jsonl")
     iss, ppi = {}, {}
     for key, j in done.items():
         l, a, dl = key.split("|"); a = int(a)

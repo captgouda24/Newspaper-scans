@@ -12,7 +12,7 @@ YEARS = list(range(Y0, Y1 + 1))
 t = load_titles(); c = load_cities()
 
 # ---------- state x 5-year bucket (all titles in window) ----------
-b = pd.read_csv("data/raw/ca_title_5yr_issues.csv")
+b = pd.read_csv("data/raw/ca_title_5yr_issues.csv", dtype={"lccn": str})
 b = b[b.bucket_start != "total_1895_1930"].astype({"bucket_start": int})
 b = b.merge(t[["lccn", "state", "english"]], on="lccn")
 sb = b.groupby(["state", "bucket_start"]).agg(n_issues=("n_issues", "sum"),
@@ -33,7 +33,7 @@ for yr in range(1895, 1931):
 sm = pd.DataFrame(rows); sm.to_csv(f"{OUT}/state_year_metadata_est.csv", index=False)
 
 # ---------- per-year table ----------
-y = pd.read_csv("data/raw/ca_title_year_issues.csv")
+y = pd.read_csv("data/raw/ca_title_year_issues.csv", dtype={"lccn": str})
 fetched = set(y.lccn)
 y = y.merge(t[["lccn", "state", "city", "english", "lat", "lon", "title"]], on="lccn")
 full = len(fetched) >= 0.95 * b.lccn.nunique()
@@ -66,9 +66,9 @@ iss = y.pivot_table(index="lccn", columns="year", values="n_issues", aggfunc="su
 pg = y.pivot_table(index="lccn", columns="year", values="n_pages_est", aggfunc="sum").reindex(columns=YEARS).fillna(0)
 tt = t.set_index("lccn").loc[iss.index]
 dense = iss >= MIN_ISS
-# 5-yr screen: titles with any issues 1900-1924 must have been fetched for a center to be complete
-anyw = set(b[(b.bucket_start >= 1900) & (b.bucket_start <= 1925) & (b.n_issues > 0)].lccn)
-tw = t[t.lccn.isin(anyw)]
+# A center is 'complete' if every title within 150 mi whose run overlaps 1900-1925 with >= 26
+# digitized issues (metadata) was fetched per year.
+tw = t[(t.fy <= Y1) & (t.ly >= Y0) & (t.issue_count >= MIN_ISS)]
 
 def best_window(mask, minlen=15):
     """Longest window with max continuous titles; returns dict for L=26,20,15 best start & count."""

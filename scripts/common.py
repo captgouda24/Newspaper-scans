@@ -6,7 +6,7 @@ def haversine_mi(lat1, lon1, lat2, lon2):
     return 3958.8 * 2 * np.arcsin(np.sqrt(a))
 
 def load_titles():
-    d = pd.read_csv("data/raw/ca_titles.csv").drop_duplicates("lccn")
+    d = pd.read_csv("data/raw/ca_titles.csv", dtype={"lccn": str}).drop_duplicates("lccn")
     d["english"] = d.language.fillna("").str.contains("English")
     d["fy"] = pd.to_datetime(d.first_issue, errors="coerce").dt.year
     d["ly"] = pd.to_datetime(d.last_issue, errors="coerce").dt.year

@@ -31,7 +31,7 @@ def pages_in_issue(lccn, date):
 
 if __name__ == "__main__":
     os.makedirs("output/coverage", exist_ok=True)
-    y = pd.read_csv("data/raw/ca_title_year_issues.csv")
+    y = pd.read_csv("data/raw/ca_title_year_issues.csv", dtype={"lccn": str})
     rng = random.Random(7)
     sample = [("sn84026749", 1910)]  # Washington Times (daily); first manual check
     cand = y[(y.year >= 1900) & (y.year <= 1925)]
