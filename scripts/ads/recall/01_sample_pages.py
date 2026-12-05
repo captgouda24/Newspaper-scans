@@ -6,6 +6,7 @@ NN_CANDIDATES_DIR holds {year}_candidates.jsonl.gz from HF captgouda24/newspaper
 Per year (1900,1905,1910,1915,1920,1922): 8 pages with >=1 NN ad box, one each from 8 different papers drawn
 uniformly over papers; plus 2 pages with ZERO NN boxes, taken from the reel-sequence gaps inside an issue of
 the next papers in the random order that have such a gap (a seq number between the issue's min and max NN-page seq that has no NN box).
+Also draws 3+3 reserve pages per year (seed 20261207; reserve=1) to replace pages whose IIIF image 404s.
 Writes sample_pages.csv (one row per page) and nn_boxes.csv (every NN box on the sampled pages, any score).
 """
 import gzip, json, sys, os, random, csv, collections
@@ -13,6 +14,8 @@ src, out = sys.argv[1], sys.argv[2]
 YEARS = [1900, 1905, 1910, 1915, 1920, 1922]
 N_POS, N_ZERO = 8, 2
 rng = random.Random(20261206)
+rng2 = random.Random(20261207)   # reserve draws only (does not disturb the main sample)
+N_RES = 3
 os.makedirs(out, exist_ok=True)
 
 
@@ -46,9 +49,17 @@ for y in YEARS:
             break
         if any(len(issues[ik]) < int(max(issues[ik])) - int(min(issues[ik])) + 1 for ik in {k[:4] for k in by_paper[lccn]}):
             chosen.append(lccn)
-    for i, lccn in enumerate(chosen):
-        if i < N_POS:
-            key = rng.choice(sorted(by_paper[lccn]))
+    # reserves: replacements for sampled pages whose IIIF image is unavailable (404); same year and kind
+    rest = [l for l in papers if l not in chosen]
+    rng2.shuffle(rest)
+    res_pos = rest[:N_RES]
+    res_zero = [l for l in rest[N_RES:] if any(len(issues[ik]) < int(max(issues[ik])) - int(min(issues[ik])) + 1
+                                               for ik in {k[:4] for k in by_paper[l]})][:N_RES]
+    for i, lccn in enumerate(chosen + res_pos + res_zero):
+        reserve = i >= len(chosen)
+        r_ = rng2 if reserve else rng
+        if (not reserve and i < N_POS) or (reserve and lccn in res_pos):
+            key = r_.choice(sorted(by_paper[lccn]))
             kind = "nn_pos"
         else:  # zero-NN page: gap in an issue of this paper
             cands = []
@@ -58,11 +69,11 @@ for y in YEARS:
                 cands += [ik + (f"{g:04d}",) for g in gaps]
             if not cands:
                 raise SystemExit(f"no gap pages for {lccn}")
-            key = rng.choice(cands)
+            key = r_.choice(cands)
             kind = "nn_zero"
         batch, lc, reel, dateed, seq = key
         page_id = f"{lc}_{dateed}_{seq}"
-        pages_rows.append(dict(page_id=page_id, year=y, kind=kind, lccn=lc, paper=meta[lc][0], place=meta[lc][1],
+        pages_rows.append(dict(page_id=page_id, year=y, kind=kind, reserve=int(reserve), lccn=lc, paper=meta[lc][0], place=meta[lc][1],
                                batch=batch, reel=reel, dateed=dateed, seq=seq, n_nn_boxes=len(pages.get(key, [])),
                                iiif_base=iiif_base(*key)))
         for j, (b, sc, fp) in enumerate(pages.get(key, [])):
