@@ -8,7 +8,7 @@ import sys, glob, json, re, subprocess, numpy as np, pandas as pd
 sys.path.insert(0, "scripts/maps"); sys.path.insert(0, "scripts")
 from geo import Gazetteer
 from common import haversine_mi
-GZ = "data/maps/gazetteer_gnis_harrisburg.csv"; gz = pd.read_csv(GZ).set_index("gnis_id"); py = sys.executable
+GZ = "data/maps/gazetteer_gnis_midatlantic.csv.gz"; gz = pd.read_csv(GZ).set_index("gnis_id"); py = sys.executable
 MAPS = {"clason1926": dict(year=1926, tiles="work/maps/georef/clason1926_tiles.csv", tf="work/maps/georef/clason1926_pa_transform.json",
         label="Clason Touring Atlas 1926, Mileage map of the best roads of Pennsylvania (Rumsey 13359.019)", surface_map=None),
         "aaa1924": dict(year=1924, tiles="work/maps/georef/aaa1924_tiles.csv", tf="work/maps/georef/aaa_pa_sheet4_transform.json",

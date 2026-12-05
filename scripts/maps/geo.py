@@ -30,13 +30,18 @@ class Gazetteer:
             c = self.g[self.g.key.isin(m)]; how = "fuzzy"
         if state is not None and not c.empty and (c.state == state).any(): c = c[c.state == state]
         return c, how
-    def resolve(self, name, state=None, near=None, max_mi=None):
-        """Pick the candidate nearest to `near` (lat, lon); None if nothing within max_mi."""
+    def resolve(self, name, state=None, near=None, max_mi=None, target_mi=None):
+        """Pick the candidate nearest to `near` (lat, lon); None if nothing within max_mi.
+        With target_mi (printed road miles from `near`), pick the candidate within max_mi whose
+        crow-fly distance x 1.12 (typical detour) is closest to the printed miles."""
         c, how = self.candidates(name, state)
         if c.empty: return None
         if near is not None:
             d = haversine_mi(near[0], near[1], c.lat.values, c.lon.values); c = c.assign(d=d).sort_values("d")
             if max_mi is not None and c.d.iloc[0] > max_mi: return None
+            if target_mi is not None:
+                c = c[c.d <= (max_mi if max_mi is not None else 1e9)]
+                c = c.assign(err=(c.d * 1.12 - target_mi).abs()).sort_values("err")
         else:
             c = c.sort_values("dist_center_mi")
         r = c.iloc[0].to_dict(); r["match"] = how; r["n_cand"] = len(c); return r

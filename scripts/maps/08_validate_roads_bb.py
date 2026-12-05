@@ -24,7 +24,7 @@ for r, g in BP.dropna(subset=["gnis_id"]).groupby("route", sort=False):
         span = seg[(seg.town_a.isin(g.name)) | True]
         # BB surface on the span: road-mile weighted class from bb edges between cum_mi a..b
         bbe = BE[BE.source_ref.str.startswith(f"Route {r},")].copy()
-        cum = BP[BP.route == r].set_index("name").cum_mi
+        cum = BP[BP.route == r].drop_duplicates("name").set_index("name").cum_mi
         bbe["c0"] = bbe.town_a.map(cum); bbe["c1"] = bbe.town_b.map(cum)
         sp = bbe[(bbe.c0 >= a.cum_mi - 1e-6) & (bbe.c1 <= b.cum_mi + 1e-6)]
         ss = sp.dropna(subset=["surface"]).groupby("surface").road_mi.sum(); bbsurf = ss.idxmax() if len(ss) else None

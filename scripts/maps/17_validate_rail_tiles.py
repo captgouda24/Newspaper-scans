@@ -11,7 +11,9 @@ for f in sorted(glob.glob(f"work/maps/rail/{mid}_r*c*.json")):
     subprocess.run([sys.executable, "scripts/maps/11_validate_rail_atack.py", f, "data/maps/atack_rr_harrisburg.gpkg",
                     "data/maps/gazetteer_gnis_harrisburg.csv", year, bb, o], check=True, capture_output=True)
     s = json.load(open(o + "_summary.json")); s["tile"] = tid; summ.append(s)
-    p = pd.read_csv(o + "_pairs.csv"); p["tile"] = tid; pairs.append(p)
+    try: p = pd.read_csv(o + "_pairs.csv")
+    except pd.errors.EmptyDataError: continue   # tile with no scorable pairs (sheet margin)
+    p["tile"] = tid; pairs.append(p)
 P = pd.concat(pairs).drop_duplicates(["a", "b"]); S = pd.DataFrame(summ)
 tp = int((P.extracted & P.atack_adjacent).sum()); ex = int(P.extracted.sum()); tr = int(P.atack_adjacent.sum())
 res = dict(map=mid, atack_year=int(year), tiles=len(S), extracted_scored=ex, atack_pairs=tr, true_pos=tp,

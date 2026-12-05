@@ -52,7 +52,7 @@ route,name,cum_mi,kind,page,via_other_route,gnis_id,gnis_name,state,lat,lon,matc
 451a,Carlisle,17.4,step,473,False,1171211.0,Carlisle,PA,40.2014771,-77.1888704,exact
 453,Harrisburg,0.0,step,474,False,1213649.0,Harrisburg,PA,40.2737002,-76.8844179,exact
 453,Lemoyne,1.3,step,474,False,1179193.0,Lemoyne,PA,40.2412008,-76.8941403,exact
-453,New Kingston,11.3,step,474,False,1182341.0,New Kingstown,PA,40.2331442,-77.0797005,fuzzy
+453,New Kingston,11.3,step,474,False,,,,,,none
 453,Balfour,14.8,step,474,False,,,,,,none
 453,Carlisle,18.2,step,474,False,1171211.0,Carlisle,PA,40.2014771,-77.1888704,exact
 453,Centerville,27.3,step,474,False,,,,,,none
@@ -107,7 +107,7 @@ route,name,cum_mi,kind,page,via_other_route,gnis_id,gnis_name,state,lat,lon,matc
 460A,New Providence,11.4,step,478,False,1182358.0,New Providence,PA,39.9253792,-76.1980113,exact
 460A,Quarryville,14.7,step,479,False,1184533.0,Quarryville,PA,39.897047,-76.1635655,exact
 460A,Mechanics Grove,18.4,step,479,False,1180841.0,Mechanic Grove,PA,39.8487149,-76.1585648,fuzzy
-460A,Peach Bottom,21.7,step,479,False,,,,,,none
+460A,Peach Bottom,21.7,step,479,False,1183417.0,Peach Bottom,PA,39.7509382,-76.2257884,exact_backward
 460A,Eldora,23.4,step,479,False,1203502.0,Eldora,PA,39.7912158,-76.1841205,exact
 460A,Wakefield,24.9,step,479,False,1190487.0,Wakefield,PA,39.7737163,-76.1791201,exact
 460A,Pleasant Grove,27.8,step,479,False,1184008.0,Pleasant Grove,PA,39.7309391,-76.1938428,exact
@@ -226,10 +226,10 @@ route,name,cum_mi,kind,page,via_other_route,gnis_id,gnis_name,state,lat,lon,matc
 472R,Harrisburg,105.5,step,489,True,1213649.0,Harrisburg,PA,40.2737002,-76.8844179,exact
 473,Eagles Mere,0.0,step,489,False,1213962.0,Eagles Mere,PA,41.4109113,-76.5818943,exact
 473,La Porte,5.9,step,489,False,1198996.0,Laporte,PA,41.4239666,-76.494113,exact
-473,Waverly,56.6,step,489,True,968940.0,Waverly,NY,42.0103519,-76.527166,exact
-473R,Waverly,0.0,step,490,False,598226.0,Waverly,MD,39.3284402,-76.6060785,exact
-473R,La Porte,50.7,step,490,False,,,,,,none
-473R,Eagles Mere,56.6,step,490,False,,,,,,none
+473,Waverly,56.6,step,489,True,1190707.0,Waverly,PA,41.5264669,-75.7054688,exact
+473R,Waverly,0.0,step,490,False,1190707.0,Waverly,PA,41.5264669,-75.7054688,exact
+473R,La Porte,50.7,step,490,False,1198996.0,Laporte,PA,41.4239666,-76.494113,exact
+473R,Eagles Mere,56.6,step,490,False,1213962.0,Eagles Mere,PA,41.4109113,-76.5818943,exact
 476,Harrisburg,0.0,step,490,False,1213649.0,Harrisburg,PA,40.2737002,-76.8844179,exact
 476,Coxestown,3.5,thru,490,False,,,,,,none
 476,Dauphin,8.0,step,490,False,1198208.0,Dauphin,PA,40.3673093,-76.931086,exact
@@ -265,7 +265,7 @@ route,name,cum_mi,kind,page,via_other_route,gnis_id,gnis_name,state,lat,lon,matc
 476b,Alexandria,8.3,step,493,False,1168146.0,Alexandria,PA,40.5564586,-78.0977847,exact
 476b,Water Street,11.1,step,493,False,1200128.0,Water Street,PA,40.5714575,-78.138064,exact
 476b,Canoe Creek,21.4,step,493,False,1171166.0,Canoe Creek,PA,40.4784051,-78.2714006,exact
-476b,Franktown,26.6,thru,493,False,1213966.0,Frankstown,PA,40.4439613,-78.3547351,fuzzy
+476b,Franktown,26.6,thru,493,False,,,,,,none
 476b,Hollidaysburg,29.0,step,493,False,1177213.0,Hollidaysburg,PA,40.4272949,-78.3889024,exact
 476b,Lakemont,31.3,thru,493,False,1178794.0,Lakemont,PA,40.4728492,-78.3883466,exact
 476b,Altoona,35.7,step,493,False,1192069.0,Altoona,PA,40.5186809,-78.3947359,exact
