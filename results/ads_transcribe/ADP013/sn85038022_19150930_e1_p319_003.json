@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn85038022_19150930_e1_p319_003",
+ "lccn": "sn85038022",
+ "pub_date": "1915-09-30",
+ "page_seq": 319,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "MERZ BROS.",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "The Shoe Hospital - Goodyear Welt repairing",
+   "product": "shoe repairing",
+   "brand": "Goodyear Welt",
+   "branded": true,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Queen Quality Shoes $3.50 to $5",
+   "product": "shoes, women's",
+   "brand": "Queen Quality",
+   "branded": true,
+   "priced": true,
+   "price_text": "$3.50 to $5",
+   "price_cents": 350,
+   "price_high_cents": 500,
+   "is_range": true,
+   "qty_for_price": 1,
+   "unit": "pair",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Box shows two panels under one MERZ BROS. signature: 'The Shoe Hospital' (Goodyear Welt repairing, treated as the store's repair service) and Queen Quality women's shoes. 'Goodyear Welt' is a welt-construction trade name, put in brand. Top strip shows a line of the ad above (cut text), ignored.",
+ "transcriber": {
+  "who": "Claude pilot F",
+  "model_note": "Claude Opus 5.5 (claude-opus-5-5)",
+  "zoom_used": false
+ }
+}

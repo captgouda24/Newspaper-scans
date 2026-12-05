@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn84037844_19101103_e1_p946_001",
+ "lccn": "sn84037844",
+ "pub_date": "1910-11-03",
+ "page_seq": 946,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "THE GLOBE",
+  "address_text": "Pike St. OPPOSITE POST OFFICE",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "men's and young men's suits ... ranging from $10 to $20 Values",
+   "product": "suits, men's and young men's",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$10 to $20 Values",
+   "price_cents": 1000,
+   "price_high_cents": 2000,
+   "is_range": true,
+   "qty_for_price": 1,
+   "unit": "suit",
+   "size_text": null,
+   "regular_price_cents": 1250,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "men's and young men's ... overcoats ... ranging from $10 to $20 Values",
+   "product": "overcoats, men's and young men's",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$10 to $20 Values",
+   "price_cents": 1000,
+   "price_high_cents": 2000,
+   "is_range": true,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": 1250,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Will Evnitz, Prop. Interpretation: 'ranging from $10 to $20 Values for which you will pay elsewhere from $12.50 to $25.00' - read '$10 to $20' as the Globe's selling price range (price_cents/price_high_cents) despite the word 'Values', and the elsewhere price as the comparison/regular price (regular_price_cents = low end 1250). The one range covers both suits and overcoats -> two items with the same range.",
+ "transcriber": {
+  "who": "Claude pilot F",
+  "model_note": "Claude Opus 5.5 (claude-opus-5-5)",
+  "zoom_used": false
+ }
+}

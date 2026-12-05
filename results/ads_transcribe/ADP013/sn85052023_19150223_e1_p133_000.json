@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn85052023_19150223_e1_p133_000",
+ "lccn": "sn85052023",
+ "pub_date": "1915-02-23",
+ "page_seq": 133,
+ "legible": "yes",
+ "cut_off": true,
+ "ad_kind": "auction_or_public_sale",
+ "contains_market_table": true,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Danville Tobacco Warehouse Co.",
+  "address_text": "WALNUT STREET",
+  "town": "DANVILLE",
+  "state": "KY.",
+  "branch_or_chain": false,
+  "phone_text": "No. 223"
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "tobacco sold over our floor (auction warehouse)",
+   "product": "tobacco auction warehouse service",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "PLENTY OF PURE TESTED WHITE BURLEY SEED FREE TO YOU FOR THE ASKING",
+   "product": "tobacco seed, white burley",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "FREE",
+   "price_cents": 0,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Loose-leaf tobacco warehouse ad quoting prices realized ($42.00 and $40.00 per hundred pounds for top baskets; nine sellers' lots with pounds, totals and averages, e.g. Scott & Scott 6030 lbs $1,421.22 average $23.57). Treated as a market-price table (prices paid at the warehouse) -> contains_market_table true, not itemized. Bottom line (officers H. C. Bright, President; Allen Hieatt, Secretary; 'WALNUT STREET-DANVILLE, KY.') is cut through by the box -> cut_off true. ad_kind chosen auction_or_public_sale (tobacco auction warehouse); 'services' was the alternative.",
+ "transcriber": {
+  "who": "Claude pilot F",
+  "model_note": "Claude Opus 5.5 (claude-opus-5-5)",
+  "zoom_used": false
+ }
+}

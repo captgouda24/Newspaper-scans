@@ -1,0 +1,11 @@
+{
+ "task_id": "ADP013",
+ "type": "ads_transcribe",
+ "who": "Claude pilot F",
+ "claimed_at": "2026-12-05T17:55:32.594362+00:00",
+ "done_at": "2026-12-05T18:02:52.938815+00:00",
+ "session": "a9f684a2-a7d3-5f12-973a-c626433ac8e8",
+ "main_commit": "aab8c25d0021098fb8aaef6a5a19045e3aa7af92",
+ "items": 25,
+ "notes": "25 ads, 252 items (163 priced), 0 rates. fetch_notes: 3 Clarksburg daily telegram crops came from reissued batch wvu_farmer_ver02; all 3 checked against ocr_hint and show the correct ad (recorded normally, noted in each record). Interpretations: (1) 'FOR 10c YOU CAN BUY a, b, c...' group prices (Stone Bros.) -> one priced item per named part. (2) 'X and Y Suits at $2.50 or $5' style -> one item per price. (3) The Globe '$10 to $20 Values ... pay elsewhere $12.50 to $25' read as own selling range with elsewhere low end as regular_price. (4) Newspaper premium/subscription ads (Clinch Valley News, News-Herald, Westliche Blaetter) -> ad_kind other; free paper with subscription = gift with purchase (unpriced, condition in discount_text); free sample copies = FREE 0. (5) Tobacco warehouse sales-results table (Danville) -> contains_market_table true, not itemized; ad_kind auction_or_public_sale. (6) Help-wanted single box -> classified. (7) Two German-language ads: item text kept in German, product in English. (8) Successive discount '33 1-3 and 10 percent off' kept as discount_text. (9) Faded digits kept with '?' and price_cents null (Clinch Valley News). Multi-ad box: Mrs. L. V. Davis millinery + cut-off funeral directors ad above (advertiser set to the complete ad). Cut-off: Westliche Blaetter bottom, Danville bottom line, Baker's signature."
+}

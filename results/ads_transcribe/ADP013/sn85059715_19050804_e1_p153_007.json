@@ -1,0 +1,81 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn85059715_19050804_e1_p153_007",
+ "lccn": "sn85059715",
+ "pub_date": "1905-08-04",
+ "page_seq": 153,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "bank_finance",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "The Merchants National Bank of West Virginia",
+  "address_text": null,
+  "town": "CLARKSBURG",
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Transacts a General Banking Business",
+   "product": "banking, general",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Pays 4 Per Cent Interest on Certificates of Deposit",
+   "product": "certificates of deposit, interest",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "4 Per Cent",
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Safe Deposit Boxes For Rent",
+   "product": "safe deposit box rental",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Crop came from reissued batch (wvu_farmer_ver02) per fetch note; checked against OCR hint - it shows the correct ad. 'Capital and Surplus, $150,000' and 'United States Depository' not items. Officers and directors listed (R. T. Lowndes, President, etc.). State printed only as part of the name ('of West Virginia at Clarksburg'), so state left null.",
+ "transcriber": {
+  "who": "Claude pilot F",
+  "model_note": "Claude Opus 5.5 (claude-opus-5-5)",
+  "zoom_used": false
+ }
+}

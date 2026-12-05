@@ -1,0 +1,66 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn86069117_19000213_e1_p166_012",
+ "lccn": "sn86069117",
+ "pub_date": "1900-02-13",
+ "page_seq": 166,
+ "legible": "yes",
+ "cut_off": true,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": "Mrs. L. V. Davis",
+  "address_text": null,
+  "town": "Maysville",
+  "state": "Ky.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Millinery.",
+   "product": "millinery",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "advertiser": "Mrs. L. V. Davis"
+  },
+  {
+   "text": "FUNERAL DIRECTORS.",
+   "product": "funeral directing",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "partly",
+   "advertiser": "P?nter & Cummings (top cut)"
+  }
+ ],
+ "rates": [],
+ "notes": "Box holds 2 ads: the main one is Mrs. L. V. Davis, Millinery, Maysville, Ky.; above it the bottom of a funeral directors' ad whose name line is cut by the box top (reads like '...NTER & CUMMINGS'), at '17 E. Second street. MAYSVILLE, KY'. Chose advertiser = Mrs. L. V. Davis (the complete ad that the box was centered on) rather than the cut-off first ad; second advertiser's name uncertain.",
+ "transcriber": {
+  "who": "Claude pilot F",
+  "model_note": "Claude Opus 5.5 (claude-opus-5-5)",
+  "zoom_used": false
+ }
+}

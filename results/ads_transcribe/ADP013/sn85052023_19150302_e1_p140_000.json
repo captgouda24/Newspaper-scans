@@ -1,0 +1,81 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn85052023_19150302_e1_p140_000",
+ "lccn": "sn85052023",
+ "pub_date": "1915-03-02",
+ "page_seq": 140,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Severance & Son.",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": "You must come by Monday, March 8th. These Sensational Prices withdrawn after the above date.",
+ "items": [
+  {
+   "text": "Tailored Suits at $2.50",
+   "product": "suits, ladies' tailored",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$2.50",
+   "price_cents": 250,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "suit",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Tailored Suits at ... $5",
+   "product": "suits, ladies' tailored",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$5",
+   "price_cents": 500,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "suit",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "a Dress at $2.50",
+   "product": "dresses",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$2.50",
+   "price_cents": 250,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Suits not stated as ladies' explicitly; product guessed generic 'ladies' tailored' from context of suits and dresses - reviewer may prefer 'suits, tailored'.",
+ "transcriber": {
+  "who": "Claude pilot F",
+  "model_note": "Claude Opus 5.5 (claude-opus-5-5)",
+  "zoom_used": false
+ }
+}
