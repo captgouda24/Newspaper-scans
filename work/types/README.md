@@ -8,4 +8,4 @@ Each task type has a pinned instruction file here: `<type>.md`. The file gives t
 | `market_tables` | Extract local-markets price tables from one paper-year | Held: waiting for the pilot |
 | `map_edges` | Extract town-to-town edges from one georeferenced map sheet | Held: being designed on branch `claude/maps` |
 | `freight_tables` | Transcribe one rate table (state × rate period) | Held: being designed on branch `claude/freight-rates` |
-| `dun_refbook_pages` | Transcribe all firm lines from 2 LoC images (4 printed pages) of one Dun Reference Book edition | Held: draft on branch `claude/dun`, waiting for the owner's hand-check and the Iowa 1910 pilot |
+| `dun_refbook_pages` | Transcribe all firm lines from 2 LoC images (4 printed pages) of one Dun Reference Book edition | **Open** (files on branch `claude/dun`; each task's `setup` param fetches them) |

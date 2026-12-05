@@ -235,3 +235,30 @@ Roughly **25–40k tokens per printed page, or 50–80k per LoC image**. I could
 - `data/dun/state_ranges_jan1910v167p{1,2}.csv`: sampled running heads giving state image ranges.
 - `data/dun/loc_ocr_jan1910v167p1_0300.json`: LoC OCR of the sample image.
 - `output/dun/handcheck/`: crops, raw transcription and `jan1910_iowa_p16_rows.csv`.
+
+## Update 2026-12-05 (later): task type opened
+
+- **Queue.** `dun_refbook_pages` is **open**. Tasks are appended to `queue-state:tasks/tasks.csv` by `scripts/dun/08_publish_tasks.py`, which never rewrites or removes existing rows.
+  - Task ids are stable: `D<loc_id>_<first image>`.
+  - Each task's params carry a `setup` command that copies the Dun scripts and instructions from `claude/dun`, so collaborators can keep cloning `main`.
+- **Coverage.** One edition per year, 1900–1924: January where it exists, March 1900, July 1918. US pages only; Canadian pages are skipped.
+  - State ranges come from a running-head scan of every 3rd image (`scripts/dun/06_edition_state_map.py`, output in `data/dun/state_map/`), smoothed so states run alphabetically.
+  - Combined LoC items (e.g. "September/January 1921/1922") are split at the restart of the alphabet.
+- **Priorities.**
+  1. Pilot: January 1910, Iowa (18 tasks).
+  2. Illinois, Indiana, Iowa and Ohio in benchmark years 1900, 1905, 1910, 1915, 1920 and 1924.
+  3. The four pilot states, other years.
+  4. Other states, benchmark years.
+  5. Other states, other years.
+- **Replicates.** About 1 task in 30, and 1 in 10 in the pilot, has an `R` duplicate, to measure agreement between transcribers.
+- **Rating keys.** `data/dun/keys_ratings.csv` holds the January keys for 1900 (used for 1900–1904), 1905 (1905–1909) and 1910 (1910–1924).
+  - The 1900 key differs from 1910: A+ is $750k–1M rather than over $750k; L is under $1,000; credit-only 1½ is High.
+  - The 1924 key is partly hidden by a bookplate; its visible Limited column matches 1910.
+  - All keys come from the Canadian edition on Internet Archive. The LoC microfilm of the US edition omits the key page.
+- **First real task, end to end.** `Djan1910v167p1_0309R` was claimed from a fresh clone of `main`, transcribed, validated and submitted. Its results are on `queue-state`.
+  - Output: 3,035 rows, 145 towns, 0 hard errors.
+  - Spot check: 7 of 7 visible rows matched.
+  - The key check caught one misread ("M 3" was really a credit-only "3").
+  - The test found and fixed two bugs: crop detection on right-hand pages with a binding shadow, and duplicate rows at crop joins.
+  - Measured cost: 60 crops, about 3,000 rows. Roughly half a million tokens of session context for one task, which is more than the earlier estimate.
+- **Known blocker.** `scripts/queue.py check` on `main` probes the bare `https://tile.loc.gov/`, which returns 403. So every collaborator sees "SETUP INCOMPLETE", although IIIF works. This was reported to the parent session; it needs a fix on `main`, which this branch may not push.
