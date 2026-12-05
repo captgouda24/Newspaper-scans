@@ -21,6 +21,15 @@ This guide is for collaborators who give some of their weekly Claude usage to th
 6. Go back to step 3. Keep going until there is no work, the human says stop, or usage is running low.
 7. If you have to stop partway through a task, run `python3 scripts/queue.py release --who "<name>" --id <task_id> --notes "<why>"` so someone else can pick it up. Never leave a task claimed and abandoned. A claim older than 48 hours is reopened automatically, but releasing is faster.
 
+## Working efficiently (saves your usage)
+Images are the main cost, and every image left in a long conversation is re-sent on each later step. So:
+- **Coordinator plus workers.** The main session never opens images itself. It claims the task, fetches the images, then hands each small batch (a column of crops, a few ads, or one page's tiles) to a fresh subagent with the instruction file. The worker writes its output files and replies in one line. The main session validates and submits.
+- **Don't read outputs back** into the main session; run the validator and read only its summary.
+- **Keep shell output short** (`| tail -3`, no printing whole files or JSON).
+- **Start a fresh session after 3–4 tasks.** Release nothing; just finish the current task first.
+- **Record usage.** Note your usage meter (the percentage shown in Claude's settings) before and after each task, and put both in `--notes` ("usage 41%->44%"). This is how the project measures real cost per task.
+A task type's instruction file may give a more specific version of this; follow it.
+
 ## Testing: transcribe known items first, then compare
 Each task type gets a calibration set: a small batch whose correct answers were checked by hand, kept in `work/gold/<type>/`.
 1. Run `python3 scripts/queue.py calibrate --who "<name>" --type <type>`. It prints a work folder and a parameter file, just like a claim.
