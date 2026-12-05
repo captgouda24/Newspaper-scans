@@ -158,10 +158,11 @@ def person_units(done, tasks):
         who, tid = d.get("who") or "?", d.get("task_id") or ""
         typ = d.get("type") or ""
         u = out.setdefault(who, {"issues_touched": set(), "pages": set(), "ads": 0, "items": 0, "priced_items": 0,
-                                 "dun_pages": 0, "dun_lines": 0, "issues_complete": 0})
+                                 "dun_pages": 0, "dun_lines": 0, "issues_complete": 0,
+                                 "market_reports": 0, "quotes": 0})
         rdir = WT / "results" / typ / tid
         if typ.startswith("ads_"):
-            for f in rdir.glob("*.json"):
+            for f in list(rdir.glob("*.json")) + list(rdir.glob("*/a[0-9]*.json")):
                 r = read_json(f) or {}
                 recs = r.get("records") if isinstance(r.get("records"), list) else [r]
                 for x in recs:
@@ -176,6 +177,20 @@ def person_units(done, tasks):
                     u["items"] += len(its); u["priced_items"] += sum(1 for i in its if isinstance(i, dict) and i.get("priced"))
                 if r.get("issue_n_pages") and r.get("lccn"):
                     issue_pages[(r["lccn"], r.get("pub_date"), str(r.get("edition") or 1))] = int(r["issue_n_pages"])
+        elif typ == "market_tables":
+            # One task is one whole issue: every page checked, so the issue is complete.
+            prm = read_json(WT / "tasks" / "params" / f"{tid}.json") or {}
+            pgs = prm.get("pages") or []
+            if pgs:
+                p0 = pgs[0]
+                iss = (p0.get("lccn"), p0.get("pub_date"), str(p0.get("edition") or 1))
+                u["issues_touched"].add(iss); u["issues_complete"] += 1
+                for x in pgs:
+                    u["pages"].add(iss + (str(x.get("page_seq")),))
+            for f in rdir.glob("*/m*.json"):
+                r = read_json(f) or {}
+                u["quotes"] = u.get("quotes", 0) + len(r.get("rows") or [])
+                u["market_reports"] = u.get("market_reports", 0) + 1
         elif typ == "dun_refbook_pages":
             try:
                 u["dun_pages"] += len(json.loads(params.get(tid, "{}")).get("images") or [])

@@ -2,6 +2,8 @@
 
 python3 -I scripts/ads/fetch_page_tiles.py PARAMS.json OUTDIR [--grid COLSxROWS] [--min-scale 0.8]
 python3 -I scripts/ads/fetch_page_tiles.py --zoom PAGE_ID X0 Y0 X1 Y1 PARAMS.json OUTDIR   (fractions of the PAGE)
+  --overview-only     fetch only overview.jpg for each page (one request per page; used by market_tables to find the reports)
+  --only ID1,ID2      fetch tiles only for these page_ids
 
 PARAMS.json: {"task_id": ..., "pages": [{"page_id": ..., "iiif_base": "https://tile.loc.gov/image-services/iiif/service:...",
               "lccn": ..., "pub_date": "YYYY-MM-DD", "page_seq": N, ...}, ...]}
@@ -192,6 +194,12 @@ def main():
         i = args.index("--grid"); grid = tuple(map(int, args[i + 1].lower().split("x"))); del args[i:i + 2]
     if "--min-scale" in args:
         i = args.index("--min-scale"); min_scale = float(args[i + 1]); del args[i:i + 2]
+    ov_only = "--overview-only" in args
+    if ov_only:
+        args.remove("--overview-only")
+    only = None
+    if "--only" in args:
+        i = args.index("--only"); only = set(args[i + 1].split(",")); del args[i:i + 2]
     params, out = args
     P = json.load(open(params))
     if zoom:
@@ -222,8 +230,22 @@ def main():
     index = {}
     for p in P["pages"]:
         pid = p["page_id"]
+        if only and pid not in only:
+            continue
         pdir = os.path.join(out, pid)
         os.makedirs(pdir, exist_ok=True)
+        if ov_only:
+            ovp = os.path.join(pdir, "overview.jpg")
+            if os.path.exists(ovp):
+                index[pid] = "ok"; print(f"{pid}: overview already fetched"); continue
+            svc, dims, note = resolve_service(p["iiif_base"])
+            ok = bool(svc) and overview(svc, ovp)
+            if svc:
+                json.dump({"page_id": pid, "service": svc, "native_size": list(dims), "note": note, "complete": False,
+                           "overview_only": True}, open(os.path.join(pdir, "tiles.json"), "w"), indent=1)
+            index[pid] = "ok" if ok else "fetch_failed"
+            print(f"{pid}: overview {'ok' if ok else 'FAILED'} {note or ''}")
+            continue
         meta_path = os.path.join(pdir, "tiles.json")
         if os.path.exists(meta_path) and json.load(open(meta_path)).get("complete"):
             index[pid] = "ok"; print(f"{pid}: already fetched"); continue
@@ -251,7 +273,10 @@ def main():
         json.dump(meta, open(meta_path, "w"), indent=1)
         index[pid] = "ok" if ok else "partial"
         print(f"{pid}: {W}x{H} grid {nc}x{nr}, tile scale {min(t['scale'] or 1 for t in tiles):.2f} {'ok' if ok else 'SOME FAILED'} {note}")
-    json.dump(index, open(os.path.join(out, "index.json"), "w"), indent=1)
+    ip = os.path.join(out, "index.json")
+    old = json.load(open(ip)) if os.path.exists(ip) else {}
+    old.update(index)
+    json.dump(old, open(ip, "w"), indent=1)
 
 
 main()

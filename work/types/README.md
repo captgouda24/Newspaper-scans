@@ -5,7 +5,7 @@ Each task type has a pinned instruction file here: `<type>.md`. The file gives t
 | Type | What a task is | Status |
 |---|---|---|
 | `ads_transcribe` | Transcribe price-bearing ad crops from one paper-month into line items | Held: waiting for the 500-ad pilot validation |
-| `market_tables` | Extract local-markets price tables from one paper-year | Held: waiting for the pilot |
+| `market_tables` | Transcribe every market report (grain, live stock, produce, cotton, gold, securities) in one newspaper issue | Instructions v1 written; pilot next |
 | `map_edges` | Extract town-to-town edges from one georeferenced map sheet | Held: being designed on branch `claude/maps` |
 | `freight_tables` | Transcribe one rate table (state × rate period) | Held: being designed on branch `claude/freight-rates` |
 | `dun_refbook_pages` | Transcribe a block of 10–20 pages of one Dun Reference Book edition | Held: being designed on branch `claude/dun` |
