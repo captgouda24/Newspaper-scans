@@ -1,0 +1,81 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn83045433_19200225_e1_p17_003",
+ "lccn": "sn83045433",
+ "pub_date": "1920-02-25",
+ "page_seq": 17,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "real_estate",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Frank A. O'Neil",
+  "address_text": "1332 Wisconsin ave. nw.",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": "West. 1536"
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "MINTWOOD PLACE N. W. NEAR 18TH—house, 10 rooms and bath",
+   "product": "house",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "PRICE, $12,000.",
+   "price_cents": 1200000,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Q ST. NEAR 30TH ST.—Three-story brick, 9 rooms and bath",
+   "product": "house, brick",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "PRICE, $6,500.",
+   "price_cents": 650000,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": "$1,000 cash",
+   "legible": "yes"
+  },
+  {
+   "text": "41ST ST., NEAR KEOKUK—home with eight rooms and bath",
+   "product": "house",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "PRICE, $11,000.",
+   "price_cents": 1100000,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Real estate listings; '$1,000 cash' (down payment) kept in discount_text. Prices checked at full size.",
+ "transcriber": {
+  "who": "Claude pilot C",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

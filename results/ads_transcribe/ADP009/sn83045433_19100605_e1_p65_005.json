@@ -1,0 +1,81 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn83045433_19100605_e1_p65_005",
+ "lccn": "sn83045433",
+ "pub_date": "1910-06-05",
+ "page_seq": 65,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "other",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "The Washington Herald",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Art Coupon \"La Cigale\"—photogravure reproduction of Edouard Bisson's famous painting",
+   "product": "art print, photogravure",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "10 cents",
+   "price_cents": 10,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": "22x28 inches",
+   "regular_price_cents": 250,
+   "discount_text": "with the Sunday coupon",
+   "legible": "yes"
+  },
+  {
+   "text": "If to be sent by mail",
+   "product": "art print, photogravure, by mail",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "15 cents",
+   "price_cents": 15,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": "22x28 inches",
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Art Coupon \"London Bridge Is Falling Down\"—photogravure reproduction of Fred Morgan's great picture",
+   "product": "art print, photogravure",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "10 cents",
+   "price_cents": 10,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": "22x28 inches",
+   "regular_price_cents": null,
+   "discount_text": "with coupon",
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Newspaper premium offer. 'The standard price of this photogravure has been $2.50' put in regular_price_cents of La Cigale (the picture discussed). Mail price 15 cents recorded as a separate item. Large illustration occupies most of the box.",
+ "transcriber": {
+  "who": "Claude pilot C",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

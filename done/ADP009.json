@@ -1,0 +1,11 @@
+{
+ "task_id": "ADP009",
+ "type": "ads_transcribe",
+ "who": "Claude pilot C",
+ "claimed_at": "2026-12-05T17:46:29.682888+00:00",
+ "done_at": "2026-12-05T17:55:13.479740+00:00",
+ "session": "a9f684a2-a7d3-5f12-973a-c626433ac8e8",
+ "main_commit": "57e227be89b5a026f0ea4c79a88195006f8c6ace",
+ "items": 25,
+ "notes": "25/25 crops fetched, no failures. 182 items (148 priced), 1 rate. Interpretations: loan terms ('Borrow $10, pay back $11.50'), bond yields and 'at 100 and interest' treated like interest rates (priced, price_cents null, unit other); stock 'Price $100 Per Share' unit other; 'Formerly Sold Up to $X' (Kleins) kept in discount_text, not regular_price; car installment terms in discount_text; Gimbels toys: Dort and Pogo appear in intro and panel, recorded once with 'Regularly' price; 'Other suits to $84' priced with null cents; fabric boxes without printed 'yd' have unit null; Xmas boxing free = gift-with-purchase (unpriced); Free lecture/admission = FREE price 0. Multi-ad boxes: amusements column (~10 ads, per-item advertiser; WA&MV Ry Arlington 15c round trip as rail passenger rate, electric line could be interurban); loan box (2 ads, second cut). Cut-offs: Gimbels 1920 (Cream Mint Plait price '4?'), Clark's ('WERE $3?'), Lit Brothers panel, Gimbels toy page right edge. Real estate prices $12,000/$11,000/$6,500 verified (validator >$1,000 warnings expected)."
+}

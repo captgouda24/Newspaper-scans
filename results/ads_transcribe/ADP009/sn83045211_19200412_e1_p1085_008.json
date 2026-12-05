@@ -1,0 +1,47 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn83045211_19200412_e1_p1085_008",
+ "lccn": "sn83045211",
+ "pub_date": "1920-04-12",
+ "page_seq": 1085,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "bank_finance",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Edward Lowber Stokes",
+  "address_text": "20 S. 15th Street",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "New York Central Equipment Trust 7s, due 1928",
+   "product": "bond, equipment trust",
+   "brand": "New York Central",
+   "branded": true,
+   "priced": true,
+   "price_text": "at 100 and interest",
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Bond offering at 100 (percent of par) and interest; treated like a percentage price: priced true, price_cents null, unit other.",
+ "transcriber": {
+  "who": "Claude pilot C",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

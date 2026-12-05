@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn83045433_19201216_e1_p671_003",
+ "lccn": "sn83045433",
+ "pub_date": "1920-12-16",
+ "page_seq": 671,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "D. J. Kaufman's Man's Stores",
+  "address_text": "616 17th St. South of Pa. Ave.; 1005-1007 Penna. Avenue",
+  "town": null,
+  "state": null,
+  "branch_or_chain": true,
+  "phone_text": null
+ },
+ "sale_dates_text": "A Big Xmas Purchase and Sale!",
+ "items": [
+  {
+   "text": "Emery Highest Grade Silk Shirts, $13.50 to $18.00 Qualities",
+   "product": "men's shirts, silk",
+   "brand": "Emery",
+   "branded": true,
+   "priced": true,
+   "price_text": "$8.90 EACH",
+   "price_cents": 890,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": "sizes 13 1/2 to 17",
+   "regular_price_cents": 1350,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "XMAS BOXING FREE",
+   "product": "gift boxing",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": "free with purchase",
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Two store addresses printed (branch_or_chain true). '$13.50 to $18.00 Qualities' -> regular_price_cents low end 1350. Embedded letter from W. M. Steppacher & Bro., Inc., Philadelphia, names fabric makers (Schwarzenbach-Huber & Co., Empire Silk Co., Eagle's, Carl Schoen) and wholesale prices '$120.00 a dozen to $144.00 a dozen' formerly; not recorded as items since not offered for sale. 'Xmas boxing free' treated as a gift with purchase (unpriced).",
+ "transcriber": {
+  "who": "Claude pilot C",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

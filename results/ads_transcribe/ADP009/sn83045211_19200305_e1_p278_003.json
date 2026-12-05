@@ -1,0 +1,47 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn83045211_19200305_e1_p278_003",
+ "lccn": "sn83045211",
+ "pub_date": "1920-03-05",
+ "page_seq": 278,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Lexington Motor Company of Pennsylvania",
+  "address_text": "851-853 North Broad Street",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "MAXWELL SEDAN 5-passenger; newly refinished",
+   "product": "automobile, used sedan",
+   "brand": "Maxwell",
+   "branded": true,
+   "priced": true,
+   "price_text": "$750",
+   "price_cents": 75000,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": "first payment, $270; 12 monthly payments, $40 each",
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Used car. Installment terms ($270 down, 12 monthly payments of $40 each) recorded in discount_text of the single item rather than as separate items; price_cents is the $750 cash price.",
+ "transcriber": {
+  "who": "Claude pilot C",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn83045433_19150220_e1_p59_007",
+ "lccn": "sn83045433",
+ "pub_date": "1915-02-20",
+ "page_seq": 59,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "services",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "The New Ebbitt",
+  "address_text": "F at Fourteenth",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": "Celebrate Washington's Birthday ... Monday",
+ "items": [
+  {
+   "text": "Washington's Birthday dinner in the Crystal Room—Monday, 5:30 to 8",
+   "product": "dinner, holiday",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$1.50 per plate",
+   "price_cents": 150,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Every Sunday evening Table d'Hote Dinner",
+   "product": "dinner, table d'hote",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$1 per plate",
+   "price_cents": 100,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Rakemann Orchestra",
+   "product": "orchestra music",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Hotel dining room; proprietor G. P. Schutt. 'per plate' mapped to unit other.",
+ "transcriber": {
+  "who": "Claude pilot C",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

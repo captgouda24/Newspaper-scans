@@ -1,0 +1,47 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn83045211_19200422_e1_p190_001",
+ "lccn": "sn83045211",
+ "pub_date": "1920-04-22",
+ "page_seq": 190,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "bank_finance",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "H. H. Franklin Manufacturing Company",
+  "address_text": null,
+  "town": "Syracuse",
+  "state": "N. Y.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "7% Cumulative Preferred Stock",
+   "product": "preferred stock",
+   "brand": "H. H. Franklin Manufacturing Company",
+   "branded": true,
+   "priced": true,
+   "price_text": "Price $100 Per Share",
+   "price_cents": 10000,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "other",
+   "size_text": "per share",
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Stock offering. Also printed: retirable at $110 and accrued dividends; issue sizes $1,000,000 / $5,000,000 / $3,500,000; net assets $404 and net quick assets $231 per share. Not recorded as items. Unit 'other' (per share). (Franklin Automobile Company).",
+ "transcriber": {
+  "who": "Claude pilot C",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}
