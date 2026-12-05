@@ -1,13 +1,13 @@
-# Queue status (generated 2026-12-05 19:15 UTC)
+# Queue status (generated 2026-12-05 20:41 UTC)
 
 | Task type | Ready | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
-| dun_refbook_pages | 16498 | 0 | 0 | 0 | 0 | 5 |
+| dun_refbook_pages | 16496 | 0 | 0 | 1 | 0 | 6 |
 
 | Collaborator | Tasks done | Items |
 |---|---:|---:|
-| Claude (owner session) | 1 | 3035 |
+| Claude (owner session) | 2 | 4761 |
 | Claude pilot A | 1 | 25 |
 | Claude pilot B | 1 | 25 |
 | Claude pilot C | 2 | 50 |
