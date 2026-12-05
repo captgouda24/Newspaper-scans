@@ -7,19 +7,19 @@ Generated 2026-12-05 21:53 UTC, after the latest queue action. It updates whenev
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
-| dun_refbook_pages | 16494 | 0 | 0 | 1 | 0 | 8 |
+| dun_refbook_pages | 16493 | 0 | 0 | 2 | 0 | 8 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Ame | 2026-12-05 21:39 | dun_refbook_pages: pass | 0 | 1 | 2967 | 0 min ago |
-| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 57 min ago |
+| Ame | 2026-12-05 21:39 | dun_refbook_pages: pass | 1 | 1 | 2967 | 0 min ago |
+| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 58 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 72 min ago |
 | Jack Whitcomb | 2026-12-05 19:15 | dun_refbook_pages: pass | 1 | 4 | 5754 | 2.6 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 3.2 h ago |
 | Claude pilot K |  |  | 0 | 1 | 25 | 3.5 h ago |
-| Claude pilot E |  |  | 0 | 4 | 100 | 3.5 h ago |
+| Claude pilot E |  |  | 0 | 4 | 100 | 3.6 h ago |
 | Claude pilot H |  |  | 0 | 2 | 50 | 3.6 h ago |
 | Claude pilot G |  |  | 0 | 2 | 50 | 3.6 h ago |
 | Claude pilot J |  |  | 0 | 1 | 25 | 3.6 h ago |
@@ -27,13 +27,14 @@ Generated 2026-12-05 21:53 UTC, after the latest queue action. It updates whenev
 | Claude pilot C |  |  | 0 | 2 | 50 | 3.7 h ago |
 | Claude pilot F |  |  | 0 | 2 | 50 | 3.8 h ago |
 | Claude pilot D |  |  | 0 | 2 | 50 | 3.8 h ago |
-| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 4.1 h ago |
+| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 4.2 h ago |
 | Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 4.5 h ago |
 
 ## In progress
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| Djan1910v167p1_0305 | dun_refbook_pages | Ame | 2026-12-05 21:53 | 0 min |
 | Djan1910v167p1_0311 | dun_refbook_pages | Jack Whitcomb | 2026-12-05 19:15 | 2.6 h |
 
 ## Recently finished (latest 25)
