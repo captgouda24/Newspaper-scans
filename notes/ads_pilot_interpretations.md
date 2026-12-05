@@ -60,3 +60,16 @@ Several prices on one line, worth/value prices, FREE, gifts with purchase, inter
 - "Three months for $5.00": qty 3, unit month.
 - Free admission for contest winners: unpriced, condition in discount_text.
 - Store in two towns: branch_or_chain true, town null, both addresses in address_text.
+
+## From worker G (ADP014, ADP006)
+- Prize money (contests): not priced; the event is one unpriced item.
+- Units per day, per term, tube: other. (OPEN: add day, term.)
+- Discounts with no figure ("sacrifice prices", "at your price"): unpriced, phrase in discount_text.
+- "At cost": priced, price_cents null.
+- Overlapping ranges: one range item low to high, text verbatim.
+- Conditional price ("if you subscribe"): priced, condition in discount_text.
+- Price worded as a question: priced.
+- Printed headline total that sums listed prices: recorded as its own item too. (OPEN: risks double counting; v3 should flag totals.)
+- Old/new prices, "cheap at 39c", "$1 Purses, 50c": old or implied price in regular_price_cents; for multi-unit offers, the single-unit price. (Differs from worker I on different-quantity regular prices. OPEN.)
+- Newspaper's own want-ad rates (1c a word): priced, unit other.
+- Another paper sold by mail: mail_order; the host paper's own offers: other.
