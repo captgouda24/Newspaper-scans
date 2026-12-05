@@ -1,0 +1,998 @@
+{
+ "source": {
+  "ia_id": "baskes_gv1024_a92_1916_v_3",
+  "year": 1916,
+  "volume": "Official Automobile Blue Book 1916, vol. 3 (Gettysburg / Altoona-Bedford Sections)",
+  "pages": [
+   666,
+   667,
+   668,
+   669,
+   670,
+   671,
+   672,
+   673,
+   674,
+   675,
+   676,
+   677,
+   678,
+   679,
+   680,
+   681
+  ],
+  "leaves": [
+   709,
+   710,
+   711,
+   712,
+   713,
+   714,
+   715,
+   716,
+   717,
+   718,
+   719,
+   720,
+   721,
+   722,
+   723,
+   724
+  ],
+  "leaf_offset": 43,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5",
+  "skipped_pages": "667 (Altoona-Bedford section route list, city description, Altoona city map), 668-669 (index map)"
+ },
+ "routes": [
+  {
+   "route": 498,
+   "origin": "Gettysburg",
+   "destination": "Harrisburg",
+   "total_mi": 37.1,
+   "reverse_route": 457,
+   "surface_text": "This is now the best and shortest way to Harrisburg. Good gravel and dirt road, greatly improved during the last few years.",
+   "surface_segments": [
+    [
+     0.0,
+     37.1,
+     "Good gravel and dirt road, greatly improved during the last few years"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Gettysburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 666
+    },
+    {
+     "name": "Heidlersburg",
+     "cum_mi": 9.3,
+     "kind": "thru",
+     "page": 666
+    },
+    {
+     "name": "York Springs",
+     "cum_mi": 13.5,
+     "kind": "thru",
+     "page": 666,
+     "note": "'thru outskirts of York Springs'"
+    },
+    {
+     "name": "Clear Spring",
+     "cum_mi": 18.2,
+     "kind": "step",
+     "page": 666
+    },
+    {
+     "name": "Dillsburg",
+     "cum_mi": 22.2,
+     "kind": "step",
+     "page": 666
+    },
+    {
+     "name": "Shepherdstown",
+     "cum_mi": 27.3,
+     "kind": "thru",
+     "page": 666,
+     "note": "printed 'Shepherdstown P. O.'"
+    },
+    {
+     "name": "Shiremanstown",
+     "cum_mi": 31.6,
+     "kind": "step",
+     "page": 666
+    },
+    {
+     "name": "Camp Hill",
+     "cum_mi": 34.4,
+     "kind": "thru",
+     "page": 666
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 37.1,
+     "kind": "step",
+     "page": 666
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "also extracted in bb1916v3_gettysburg_leaf707-710.json (overlapping leaves 709-710)"
+   }
+  },
+  {
+   "route": 501,
+   "origin": "Altoona",
+   "destination": "Meadville",
+   "total_mi": 173.6,
+   "reverse_route": 588,
+   "surface_text": "Via Tyrone, Philipsburg, Clearfield, outskirts of Dubois, Clarion, Oil City and Franklin. Alternating stretches of macadam and good dirt to Clarion; fair dirt and gravel roads next 20 miles. Balance, macadam and good cinder roads, with some dirt and gravel.",
+   "surface_segments": [
+    [
+     0.0,
+     111.9,
+     "Alternating stretches of macadam and good dirt"
+    ],
+    [
+     111.9,
+     131.9,
+     "fair dirt and gravel roads"
+    ],
+    [
+     131.9,
+     173.6,
+     "macadam and good cinder roads, with some dirt and gravel"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Altoona",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 670
+    },
+    {
+     "name": "Juniata",
+     "cum_mi": 2.0,
+     "kind": "step",
+     "page": 670
+    },
+    {
+     "name": "Tyrone",
+     "cum_mi": 15.8,
+     "kind": "step",
+     "page": 670
+    },
+    {
+     "name": "Bald Eagle",
+     "cum_mi": 20.8,
+     "kind": "step",
+     "page": 670
+    },
+    {
+     "name": "Philipsburg",
+     "cum_mi": 35.2,
+     "kind": "step",
+     "page": 671
+    },
+    {
+     "name": "Blue Ball",
+     "cum_mi": 38.9,
+     "kind": "step",
+     "page": 671
+    },
+    {
+     "name": "Wallaceton",
+     "cum_mi": 41.3,
+     "kind": "thru",
+     "page": 671
+    },
+    {
+     "name": "Bigler",
+     "cum_mi": 43.7,
+     "kind": "thru",
+     "page": 671,
+     "note": "'crossing RR. at Bigler 43.7'"
+    },
+    {
+     "name": "Clearfield",
+     "cum_mi": 52.4,
+     "kind": "step",
+     "page": 671
+    },
+    {
+     "name": "Curwensville",
+     "cum_mi": 58.7,
+     "kind": "step",
+     "page": 671
+    },
+    {
+     "name": "Luthersburg",
+     "cum_mi": 71.2,
+     "kind": "step",
+     "page": 671
+    },
+    {
+     "name": "Rathmel",
+     "cum_mi": 80.0,
+     "kind": "thru",
+     "page": 671
+    },
+    {
+     "name": "Reynoldsville",
+     "cum_mi": 83.0,
+     "kind": "step",
+     "page": 671
+    },
+    {
+     "name": "Brookville",
+     "cum_mi": 94.8,
+     "kind": "step",
+     "page": 672
+    },
+    {
+     "name": "Corsica",
+     "cum_mi": 101.8,
+     "kind": "thru",
+     "page": 672
+    },
+    {
+     "name": "Strattonville",
+     "cum_mi": 108.5,
+     "kind": "step",
+     "page": 672
+    },
+    {
+     "name": "Clarion",
+     "cum_mi": 111.9,
+     "kind": "step",
+     "page": 672
+    },
+    {
+     "name": "Shippensville",
+     "cum_mi": 117.2,
+     "kind": "thru",
+     "page": 672
+    },
+    {
+     "name": "E. Sandy",
+     "cum_mi": 128.8,
+     "kind": "step",
+     "page": 672
+    },
+    {
+     "name": "Mapleshade",
+     "cum_mi": 130.9,
+     "kind": "thru",
+     "page": 672
+    },
+    {
+     "name": "Salina",
+     "cum_mi": 132.6,
+     "kind": "step",
+     "page": 672
+    },
+    {
+     "name": "Salem",
+     "cum_mi": 135.1,
+     "kind": "thru",
+     "page": 672
+    },
+    {
+     "name": "Oil City",
+     "cum_mi": 138.9,
+     "kind": "step",
+     "page": 672
+    },
+    {
+     "name": "Franklin",
+     "cum_mi": 146.8,
+     "kind": "step",
+     "page": 672
+    },
+    {
+     "name": "Sugar Creek",
+     "cum_mi": 150.8,
+     "kind": "thru",
+     "page": 673
+    },
+    {
+     "name": "Cochranton",
+     "cum_mi": 161.7,
+     "kind": "thru",
+     "page": 673
+    },
+    {
+     "name": "Shaws",
+     "cum_mi": 167.3,
+     "kind": "thru",
+     "page": 673
+    },
+    {
+     "name": "Meadville",
+     "cum_mi": 173.6,
+     "kind": "step",
+     "page": 673
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Woodlawn Sta. (46.0) omitted as station; Dubois only reached by side road (not passed); surface breakpoint 131.9 = Clarion + 'next 20 miles'"
+   }
+  },
+  {
+   "route": 502,
+   "origin": "Oil City",
+   "destination": "Cleveland",
+   "total_mi": 126.8,
+   "reverse_route": 582,
+   "surface_text": "Via Franklin, Conneaut Lake, Pierpont and Madison. Fair-to-good dirt roads to Madison; balance good stone and gravel.",
+   "surface_segments": [
+    [
+     0.0,
+     86.7,
+     "Fair-to-good dirt roads"
+    ],
+    [
+     86.7,
+     126.8,
+     "good stone and gravel"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Oil City",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 673,
+     "state": "PA"
+    },
+    {
+     "name": "Franklin",
+     "cum_mi": 7.9,
+     "kind": "step",
+     "page": 673
+    },
+    {
+     "name": "Cochranton",
+     "cum_mi": 23.9,
+     "kind": "step",
+     "page": 673
+    },
+    {
+     "name": "Custards",
+     "cum_mi": 30.4,
+     "kind": "step",
+     "page": 674
+    },
+    {
+     "name": "Geneva",
+     "cum_mi": 34.6,
+     "kind": "step",
+     "page": 674
+    },
+    {
+     "name": "Conneaut Lake",
+     "cum_mi": 40.3,
+     "kind": "step",
+     "page": 674
+    },
+    {
+     "name": "Shermansville",
+     "cum_mi": 44.3,
+     "kind": "step",
+     "page": 674
+    },
+    {
+     "name": "Linesville",
+     "cum_mi": 48.0,
+     "kind": "step",
+     "page": 674,
+     "state": "PA"
+    },
+    {
+     "name": "Penn Line",
+     "cum_mi": 54.3,
+     "kind": "step",
+     "page": 674
+    },
+    {
+     "name": "Pierpont",
+     "cum_mi": 58.9,
+     "kind": "step",
+     "page": 674,
+     "state": "OH"
+    },
+    {
+     "name": "Denmark Center",
+     "cum_mi": 64.1,
+     "kind": "step",
+     "page": 674
+    },
+    {
+     "name": "Jefferson",
+     "cum_mi": 70.1,
+     "kind": "step",
+     "page": 674
+    },
+    {
+     "name": "Austinburg",
+     "cum_mi": 75.6,
+     "kind": "step",
+     "page": 674
+    },
+    {
+     "name": "Madison",
+     "cum_mi": 86.7,
+     "kind": "step",
+     "page": 674
+    },
+    {
+     "name": "Cleveland",
+     "cum_mi": 126.8,
+     "kind": "step",
+     "page": 674,
+     "via_other_route": true,
+     "note": "'Reset odometer at 61.9 and follow Route 581 to' Cleveland; printed total 126.8 already from origin"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Sugar Creek Sta. (11.9) omitted as station"
+   }
+  },
+  {
+   "route": 507,
+   "origin": "Altoona",
+   "destination": "Pittsburgh",
+   "total_mi": 107.1,
+   "reverse_route": 577,
+   "surface_text": "Via Indiana. Fair dirt roads, with some macadam for the first 75 miles. Balance macadam and brick. The best connection between these two cities.",
+   "surface_segments": [
+    [
+     0.0,
+     75.0,
+     "Fair dirt roads, with some macadam"
+    ],
+    [
+     75.0,
+     107.1,
+     "macadam and brick"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Altoona",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 675
+    },
+    {
+     "name": "Ashville",
+     "cum_mi": 10.2,
+     "kind": "thru",
+     "page": 675
+    },
+    {
+     "name": "Chest Springs",
+     "cum_mi": 13.8,
+     "kind": "thru",
+     "page": 675
+    },
+    {
+     "name": "Carrolltown",
+     "cum_mi": 20.6,
+     "kind": "step",
+     "page": 675
+    },
+    {
+     "name": "Spangler",
+     "cum_mi": 25.8,
+     "kind": "thru",
+     "page": 675
+    },
+    {
+     "name": "Barnesboro",
+     "cum_mi": 27.3,
+     "kind": "step",
+     "page": 675
+    },
+    {
+     "name": "N. Barnesboro",
+     "cum_mi": 27.8,
+     "kind": "thru",
+     "page": 675
+    },
+    {
+     "name": "Garman's Mills",
+     "cum_mi": 29.5,
+     "kind": "step",
+     "page": 675
+    },
+    {
+     "name": "Pine Flats",
+     "cum_mi": 36.3,
+     "kind": "step",
+     "page": 675
+    },
+    {
+     "name": "Kenwood",
+     "cum_mi": 37.8,
+     "kind": "thru",
+     "page": 675
+    },
+    {
+     "name": "Penn Run",
+     "cum_mi": 41.8,
+     "kind": "thru",
+     "page": 675
+    },
+    {
+     "name": "Indiana",
+     "cum_mi": 50.5,
+     "kind": "step",
+     "page": 676
+    },
+    {
+     "name": "Saltsburg",
+     "cum_mi": 71.6,
+     "kind": "step",
+     "page": 676
+    },
+    {
+     "name": "Mamont",
+     "cum_mi": 80.1,
+     "kind": "step",
+     "page": 676
+    },
+    {
+     "name": "Sardis",
+     "cum_mi": 86.4,
+     "kind": "thru",
+     "page": 676
+    },
+    {
+     "name": "Pittsburgh",
+     "cum_mi": 107.1,
+     "kind": "step",
+     "page": 677
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 508,
+   "origin": "Indiana",
+   "destination": "Butler",
+   "total_mi": 50.1,
+   "reverse_route": 586,
+   "surface_text": "Via Kittanning. Over good dirt and shale when dry, but bad in very wet weather.",
+   "surface_segments": [
+    [
+     0.0,
+     50.1,
+     "Over good dirt and shale when dry, but bad in very wet weather"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Indiana",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 677
+    },
+    {
+     "name": "Shelocta",
+     "cum_mi": 9.1,
+     "kind": "thru",
+     "page": 677
+    },
+    {
+     "name": "Elderton",
+     "cum_mi": 13.0,
+     "kind": "thru",
+     "page": 677
+    },
+    {
+     "name": "Whitesburg",
+     "cum_mi": 18.0,
+     "kind": "step",
+     "page": 677
+    },
+    {
+     "name": "Kittanning",
+     "cum_mi": 27.8,
+     "kind": "step",
+     "page": 677
+    },
+    {
+     "name": "Worthington",
+     "cum_mi": 34.6,
+     "kind": "thru",
+     "page": 677
+    },
+    {
+     "name": "Butler",
+     "cum_mi": 50.1,
+     "kind": "step",
+     "page": 678
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Shelocta Sta. (8.0) omitted as station; Shelocta town kept at 9.1"
+   }
+  },
+  {
+   "route": 511,
+   "origin": "Altoona",
+   "destination": "Bedford",
+   "total_mi": 38.6,
+   "reverse_route": 535,
+   "surface_text": "Via Hollidaysburg. 19 miles macadam. Balance fair-to-good dirt road.",
+   "surface_segments": [
+    [
+     0.0,
+     19.0,
+     "macadam"
+    ],
+    [
+     19.0,
+     38.6,
+     "fair-to-good dirt road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Altoona",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 678
+    },
+    {
+     "name": "Hollidaysburg",
+     "cum_mi": 6.7,
+     "kind": "step",
+     "page": 678
+    },
+    {
+     "name": "East Freedom",
+     "cum_mi": 13.3,
+     "kind": "thru",
+     "page": 678
+    },
+    {
+     "name": "Claysburg",
+     "cum_mi": 17.8,
+     "kind": "thru",
+     "page": 678
+    },
+    {
+     "name": "Osterburg",
+     "cum_mi": 27.3,
+     "kind": "step",
+     "page": 678
+    },
+    {
+     "name": "St. Clairsville",
+     "cum_mi": 28.5,
+     "kind": "thru",
+     "page": 678
+    },
+    {
+     "name": "Bedford",
+     "cum_mi": 38.6,
+     "kind": "step",
+     "page": 678
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Cessna Sta. (32.4) omitted as station"
+   }
+  },
+  {
+   "route": 514,
+   "origin": "Altoona",
+   "destination": "Harrisburg",
+   "total_mi": 139.3,
+   "reverse_route": 476,
+   "surface_text": "Via Hollidaysburg, Huntingdon, Lewistown and Liverpool. Following the general line of the Juniata River through the beautiful Lewistown Narrows. All but 5 miles good macadam or stone road. With variants (1) to Huntingdon via Tyrone and (2) from Millerstown to Harrisburg direct—see Note A and (b). Descriptive outline in Route 476.",
+   "surface_segments": [
+    [
+     0.0,
+     139.3,
+     "All but 5 miles good macadam or stone road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Altoona",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 679
+    },
+    {
+     "name": "Lakemont",
+     "cum_mi": 4.4,
+     "kind": "thru",
+     "page": 679,
+     "note": "printed 'Lakemont P. O.'"
+    },
+    {
+     "name": "Hollidaysburg",
+     "cum_mi": 6.7,
+     "kind": "step",
+     "page": 679
+    },
+    {
+     "name": "Frankstown",
+     "cum_mi": 9.1,
+     "kind": "thru",
+     "page": 679
+    },
+    {
+     "name": "Canoe Creek",
+     "cum_mi": 14.3,
+     "kind": "step",
+     "page": 679
+    },
+    {
+     "name": "Yellow Springs",
+     "cum_mi": 19.7,
+     "kind": "thru",
+     "page": 679
+    },
+    {
+     "name": "Water Street",
+     "cum_mi": 24.6,
+     "kind": "step",
+     "page": 679
+    },
+    {
+     "name": "Alexandria",
+     "cum_mi": 27.4,
+     "kind": "step",
+     "page": 679
+    },
+    {
+     "name": "Huntingdon",
+     "cum_mi": 35.7,
+     "kind": "step",
+     "page": 679
+    },
+    {
+     "name": "Mill Creek",
+     "cum_mi": 41.4,
+     "kind": "step",
+     "page": 680
+    },
+    {
+     "name": "Allensville",
+     "cum_mi": 51.3,
+     "kind": "thru",
+     "page": 680
+    },
+    {
+     "name": "Belleville",
+     "cum_mi": 58.1,
+     "kind": "thru",
+     "page": 680
+    },
+    {
+     "name": "Reedsville",
+     "cum_mi": 66.7,
+     "kind": "thru",
+     "page": 680
+    },
+    {
+     "name": "Yeagertown",
+     "cum_mi": 68.8,
+     "kind": "thru",
+     "page": 680,
+     "note": "printed 'Yeagertown P. O.'"
+    },
+    {
+     "name": "Lewistown",
+     "cum_mi": 72.5,
+     "kind": "step",
+     "page": 680
+    },
+    {
+     "name": "Mifflintown",
+     "cum_mi": 84.6,
+     "kind": "step",
+     "page": 680
+    },
+    {
+     "name": "Mexico",
+     "cum_mi": 88.0,
+     "kind": "step",
+     "page": 680,
+     "note": "'Fork in small hamlet of Mexico'"
+    },
+    {
+     "name": "Thompsontown",
+     "cum_mi": 94.3,
+     "kind": "thru",
+     "page": 680
+    },
+    {
+     "name": "Millerstown",
+     "cum_mi": 99.3,
+     "kind": "step",
+     "page": 680
+    },
+    {
+     "name": "Liverpool",
+     "cum_mi": 110.0,
+     "kind": "step",
+     "page": 680
+    },
+    {
+     "name": "New Buffalo",
+     "cum_mi": 119.5,
+     "kind": "thru",
+     "page": 680
+    },
+    {
+     "name": "Dauphin",
+     "cum_mi": 130.9,
+     "kind": "thru",
+     "page": 681
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 139.3,
+     "kind": "step",
+     "page": 681
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Alfrata Sta. (26.0) omitted as station; Williamsburg only named as destination of an avoided road"
+   }
+  },
+  {
+   "route": 514,
+   "variant": "a",
+   "origin": "Altoona",
+   "destination": "Huntingdon",
+   "total_mi": 42.6,
+   "reverse_route": null,
+   "surface_text": "Note A. Option to Huntingdon via Tyrone.",
+   "surface_segments": [
+    [
+     0.0,
+     42.6,
+     "Option to Huntingdon via Tyrone"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Altoona",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 681
+    },
+    {
+     "name": "Juniata",
+     "cum_mi": 1.9,
+     "kind": "thru",
+     "page": 681,
+     "note": "named in the 0.1 entry ('becoming 4th Ave., Juniata'); placed at the 1.9 turn in Juniata"
+    },
+    {
+     "name": "Tyrone",
+     "cum_mi": 15.7,
+     "kind": "step",
+     "page": 681
+    },
+    {
+     "name": "Birmingham",
+     "cum_mi": 21.2,
+     "kind": "step",
+     "page": 681
+    },
+    {
+     "name": "Water St.",
+     "cum_mi": 32.0,
+     "kind": "step",
+     "page": 681,
+     "note": "'3-corners in small hamlet of Water St.'"
+    },
+    {
+     "name": "Alexandria",
+     "cum_mi": 34.4,
+     "kind": "step",
+     "page": 681
+    },
+    {
+     "name": "Huntingdon",
+     "cum_mi": 42.6,
+     "kind": "step",
+     "page": 681
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "no surface summary printed; total_mi = last printed mileage (no header total); Alfrata Sta. omitted"
+   }
+  },
+  {
+   "route": 514,
+   "variant": "b",
+   "origin": "Millerstown",
+   "destination": "Harrisburg",
+   "total_mi": 31.9,
+   "reverse_route": null,
+   "surface_text": "Note (b)—Millerstown to Harrisburg via Newport and Clarks Ferry. ... coming on macadam 3.7 ...",
+   "surface_segments": [
+    [
+     0.0,
+     31.9,
+     "Millerstown to Harrisburg via Newport and Clarks Ferry (no surface summary printed)"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Millerstown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 681,
+     "note": "'reset odometer at 0.0' at 4-corners in Millerstown (main route 99.3)"
+    },
+    {
+     "name": "Newport",
+     "cum_mi": 5.5,
+     "kind": "thru",
+     "page": 681
+    },
+    {
+     "name": "Clarks Ferry",
+     "cum_mi": 17.4,
+     "kind": "thru",
+     "page": 681
+    },
+    {
+     "name": "Dauphin",
+     "cum_mi": 23.5,
+     "kind": "thru",
+     "page": 681
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 31.9,
+     "kind": "step",
+     "page": 681
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "run-in paragraph note, all places 'thru'-style; total_mi = last printed mileage (no header total)"
+   }
+  }
+ ]
+}

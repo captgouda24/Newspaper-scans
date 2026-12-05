@@ -17,7 +17,11 @@ MAPS = {"clason1926": dict(year=1926, tiles="work/maps/georef/clason1926_tiles.c
                      "minor_fair_weather": "other", "mixed": "unclear", "unclear": "unclear"}),
         "aaa1916": dict(year=1916, tiles="work/maps/georef/aaa1916_tiles.csv", tf="work/maps/georef/aaa_pa_sheet1_transform.json",
         label="AAA, Main traveled routes through Pennsylvania, 1916 (LoC 73693017, sheet cs000001r)",
-        surface_map={"main_artery": None, "other_road": None})}  # legend: heavy = main artery, not surface
+        surface_map={"main_artery": None, "other_road": None}),
+        "aaa1917": dict(year=1917, tiles="work/maps/georef/aaa1917_tiles.csv", tf="work/maps/georef/aaa_pa_sheet2_transform.json",
+        label="AAA, Main traveled routes through Pennsylvania, 1917 (LoC 73693017, sheet cs000002r)", surface_map={"main_artery": None, "other_road": None}),
+        "aaa1919": dict(year=1919, tiles="work/maps/georef/aaa1919_tiles.csv", tf="work/maps/georef/aaa_pa_sheet3_transform.json",
+        label="AAA, Main traveled routes through Pennsylvania, 1919 (LoC 73693017, sheet cs000003r)", surface_map={"main_artery": None, "other_road": None})}  # legend: heavy = main artery, not surface
 cols = ["year", "town_a", "town_b", "gnis_a", "gnis_b", "mode", "surface", "surface_raw", "distance_mi", "distance_kind", "crow_mi",
         "source", "source_ref", "confidence", "check_flag"]
 parts = []
@@ -45,6 +49,8 @@ for ed, fs in eds.items():
     parts.append(b[cols])
 RAIL_MAPS = {"rm1924e": dict(year=1924, tiles="work/maps/georef/rm1924e_tiles.csv", tf="work/maps/georef/rm1924_pa_east_transform.json",
              label="Rand McNally Commercial Atlas 1924, Pennsylvania Eastern Section (Rumsey 5028.036)"),
+             "rm1924w": dict(year=1924, tiles="work/maps/georef/rm1924w_tiles.csv", tf="work/maps/georef/rm1924_pa_west_transform.json",
+             label="Rand McNally Commercial Atlas 1924, Pennsylvania Western Section (Rumsey 5028.038)"),
              "rm1912e": dict(year=1912, tiles="work/maps/georef/rm1912e_tiles.csv", tf="work/maps/georef/rm1912_pa_east_transform.json",
              label="Rand McNally Library Atlas 1912, Pennsylvania Eastern Section (Rumsey 2790.061)")}
 for mid, m in RAIL_MAPS.items():
