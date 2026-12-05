@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn86072054_19200604_e1_p349_005",
+ "lccn": "sn86072054",
+ "pub_date": "1920-06-04",
+ "page_seq": 349,
+ "legible": "yes",
+ "cut_off": true,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": null,
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": "Today and Saturday",
+ "items": [
+  {
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$19.75",
+   "price_cents": 1975,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": 3500,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "Exclusive Dresses Specially Priced at $19.75 ... Silk Dresses ... Made of Taffeta, Georgette, Foulard, Crepe de Chene, and Valued Up To $35.00",
+   "product": "dresses, silk"
+  },
+  {
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$29.75",
+   "price_cents": 2975,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": 4950,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "Another Assortment of EXCLUSIVE SPRING SUITS $29.75 Values up to $49.50",
+   "product": "suits, women's spring"
+  }
+ ],
+ "rates": [],
+ "notes": "Crop is cut off at the bottom (suit description continues; store name/signature not in the box) and the left edge clips the illustration; advertiser unknown. 'Valued up to' values recorded as regular_price_cents (only value given).",
+ "transcriber": {
+  "who": "Claude pilot E",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}
