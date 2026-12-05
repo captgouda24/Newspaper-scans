@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newspaper-scans: who is working</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: control room, plain and calm
+   IDEA: a dispatch board: who is on shift, what each has in hand
+   PICTURE: the live "on shift now" board is the picture
+   COLOUR and TYPE: steel panel, black ink, one alarm red for stale claims; Inter Tight + Inter
+   LAYOUT: board first, then counts strip, then people, finished, released */
+:root{color-scheme:light dark;--bg:light-dark(#e4e8eb,#16191c);--panel:light-dark(#f6f7f8,#1f2327);--ink:light-dark(#111,#eceff1);--mute:light-dark(#5b6670,#9aa5ae);--rule:light-dark(#c9d0d5,#2f353a);--red:#e8251a;--go:light-dark(#0b5d63,#4fc1c8)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px);max-width:1240px;margin:0 auto}
+h1{font:600 clamp(28px,4vw,40px)/1.05 "Inter Tight",Inter,sans-serif;margin:0 0 6px;text-wrap:balance}
+h2{font:600 20px/1.2 "Inter Tight",Inter,sans-serif;margin:28px 0 10px}
+.sub{color:var(--mute);margin:0}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:18px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:14px 16px}
+.card .who{font:600 19px/1.2 "Inter Tight",Inter,sans-serif}
+.card .task{font-size:14px;margin-top:6px;overflow-wrap:anywhere}
+.card .meta{color:var(--mute);font-size:13px;margin-top:4px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--go);margin-right:8px;vertical-align:1px}
+.stale .dot{background:var(--red)}.stale .meta b{color:var(--red)}
+.empty{color:var(--mute);background:var(--panel);border:1px dashed var(--rule);border-radius:10px;padding:18px}
+.strip{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.stat{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:12px 16px;flex:1 1 220px}
+.stat .k{color:var(--mute);font-size:13px}.stat .v{font:600 26px/1.1 "Inter Tight",Inter,sans-serif}
+.bar{height:8px;background:var(--rule);border-radius:4px;margin-top:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--go)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--panel);border:1px solid var(--rule);border-radius:10px;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{color:var(--mute);font-weight:500;font-size:13px}
+td.n{text-align:right;white-space:nowrap}td.t{white-space:nowrap}
+td.note{max-width:520px;color:var(--mute)}
+.err{color:var(--red)}
+a{color:var(--go)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px}.stack td{display:flow-root;border:0;padding:2px 10px;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+</head>
+<body>
+<div class="band">
+  <h1 id="title">Who is working now</h1>
+  <p class="sub" id="sub">Loading the shared work queue&hellip;</p>
+  <div class="board" id="board"></div>
+  <div class="strip" id="strip"></div>
+
+  <h2>People</h2>
+  <div class="scroll"><table class="stack" id="people"><thead><tr><th>Who</th><th>Calibration</th><th>In progress</th><th>Tasks done</th><th>Items</th><th>Last active</th></tr></thead><tbody></tbody></table></div>
+
+  <h2>Recently finished</h2>
+  <div class="scroll"><table class="stack" id="done"><thead><tr><th>Finished</th><th>Who</th><th>Task</th><th>Took</th><th>Usage</th><th>Notes</th></tr></thead><tbody></tbody></table></div>
+
+  <h2>Recently released</h2>
+  <div class="scroll"><table class="stack" id="rel"><thead><tr><th>When</th><th>Who</th><th>Task</th><th>Why</th></tr></thead><tbody></tbody></table></div>
+
+  <p class="sub" style="margin-top:24px">Data: <a href="https://github.com/captgouda24/Newspaper-scans/blob/queue-state/status.json">status.json</a> on the repository's queue-state branch, rewritten whenever anyone claims, finishes or releases a task. This page reloads it every two minutes. Instructions for collaborators: <a href="https://claude.ai/artifact/WkBatB1c1x2dhuR6RpQ9yL">work queue page</a>.</p>
+</div>
+<script>
+{
+const API = "https://api.github.com/repos/captgouda24/Newspaper-scans/contents/status.json?ref=queue-state";
+const RAW = "https://raw.githubusercontent.com/captgouda24/Newspaper-scans/queue-state/status.json";
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ago = ts => { if (!ts) return ""; const m = (Date.now() - Date.parse(ts)) / 60000;
+  return m < 1 ? "just now" : m < 120 ? Math.round(m) + " min ago" : m < 2880 ? (m/60).toFixed(1) + " h ago" : (m/1440).toFixed(1) + " d ago"; };
+const dur = (a, b) => { const m = (Date.parse(b) - Date.parse(a)) / 60000; return isFinite(m) ? (m < 120 ? Math.round(m) + " min" : (m/60).toFixed(1) + " h") : ""; };
+const local = ts => ts ? new Date(ts).toLocaleString([], {month:"short", day:"numeric", hour:"2-digit", minute:"2-digit"}) : "";
+const label = t => ({dun_refbook_pages:"Dun pages", ads_transcribe:"Ads (crops)", ads_page:"Ads (pages)", market_tables:"Market tables", map_edges:"Map edges", freight_tables:"Freight tables", sanborn_sheets:"Sanborn sheets"}[t] || t);
+const isBot = w => /^Claude (pilot|worker)/.test(w || "");
+
+async function load() {
+  let d;
+  try {
+    const r = await fetch(API, {headers: {Accept: "application/vnd.github.raw"}, cache: "no-store"});
+    if (!r.ok) throw new Error(r.status);
+    d = await r.json();
+  } catch (e) {
+    try { d = await (await fetch(RAW + "?t=" + Date.now())).json(); }
+    catch (e2) { document.getElementById("sub").innerHTML = '<span class="err">Could not load the queue status. Check your connection and reload.</span>'; return; }
+  }
+  render(d);
+}
+
+function render(d) {
+  const ip = d.in_progress || [];
+  const humans = new Set(ip.map(c => c.who));
+  document.getElementById("title").textContent = ip.length ? `${humans.size} ${humans.size === 1 ? "person" : "people"} working on ${ip.length} ${ip.length === 1 ? "task" : "tasks"}` : "Nobody is working right now";
+  document.getElementById("sub").textContent = `Queue last changed ${ago(d.generated)} (${local(d.generated)}). Showing people and their open claims; a claim over 48 hours old reopens for others.`;
+
+  document.getElementById("board").innerHTML = ip.length ? ip.sort((a, b) => (a.claimed_at || "").localeCompare(b.claimed_at || "")).map(c =>
+    `<div class="card${c.stale ? " stale" : ""}"><div class="who"><span class="dot"></span>${esc(c.who)}</div>
+     <div class="task">${esc(label(c.type))} &middot; ${esc(c.task_id)}</div>
+     <div class="meta">claimed ${esc(ago(c.claimed_at))}${c.stale ? " &middot; <b>stale, reopened</b>" : ""}</div></div>`).join("")
+    : '<div class="empty">No task is claimed at the moment.</div>';
+
+  document.getElementById("strip").innerHTML = Object.entries(d.by_type || {}).map(([t, c]) => {
+    const total = (c.ready||0) + (c.held||0) + (c.pilot||0) + (c.claimed||0) + (c.stale||0) + (c.done||0);
+    const pct = total ? (100 * (c.done||0) / total) : 0;
+    return `<div class="stat"><div class="k">${esc(label(t))}</div><div class="v">${(c.done||0).toLocaleString()} / ${total.toLocaleString()}</div>
+      <div class="k">done &middot; ${(c.ready||0).toLocaleString()} open &middot; ${(c.claimed||0)} in progress</div>
+      <div class="bar"><i style="width:${pct.toFixed(2)}%"></i></div></div>`; }).join("");
+
+  const ppl = (d.people || []).filter(p => !(isBot(p.who) && !p.open)).sort((a, b) => ((b.last||b.checked||"")).localeCompare(a.last||a.checked||""));
+  document.querySelector("#people tbody").innerHTML = ppl.map(p =>
+    `<tr><td>${esc(p.who)}</td><td>${esc((p.calib||[]).join("; ") || (p.checked ? "not yet" : ""))}</td><td class="n">${p.open||0}</td>
+     <td class="n">${p.done||0}</td><td class="n">${(p.items||0).toLocaleString()}</td><td class="t">${esc(ago(p.last || p.checked))}</td></tr>`).join("")
+    || '<tr><td colspan="6">Nobody yet.</td></tr>';
+
+  document.querySelector("#done tbody").innerHTML = (d.recent_done || []).slice(0, 25).map(x =>
+    `<tr><td class="t">${esc(local(x.done_at))}</td><td>${esc(x.who)}</td><td>${esc(label(x.type))} &middot; ${esc(x.task_id)}</td>
+     <td class="n">${esc(dur(x.claimed_at, x.done_at))}</td><td class="t">${esc(x.usage)}</td><td class="note">${esc((x.notes||"").slice(0, 220))}</td></tr>`).join("")
+    || '<tr><td colspan="6">Nothing finished yet.</td></tr>';
+
+  document.querySelector("#rel tbody").innerHTML = (d.released || []).map(x =>
+    `<tr><td class="t">${esc(local(x.at))}</td><td>${esc(x.who)}</td><td>${esc(x.task_id)}</td><td class="note">${esc((x.why||"").slice(0, 220))}</td></tr>`).join("")
+    || '<tr><td colspan="4">None.</td></tr>';
+}
+
+new MutationObserver(() => { for (const c of document.querySelectorAll(".stack td:not([data-l])")) { let i = 0, p = c; while (p = p.previousElementSibling) i += p.colSpan; c.dataset.l = c.closest("table").rows[0].cells[i]?.textContent || ""; } }).observe(document.body, {childList: true, subtree: true});
+load();
+setInterval(load, 120000);
+}
+</script>
+</body>
+</html>
