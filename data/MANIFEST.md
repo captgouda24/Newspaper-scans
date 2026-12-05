@@ -43,6 +43,8 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 | `data/national/rail_atack_1903_nodes.csv.gz` | 1.3M | `d3b4362ee12b0850` | Atack railroad GIS (InOpBy<=1903) snapped to GNIS towns (1.2 km), station-to-station adjacency by Dijkstra on the line network; `scripts/maps/22_national_atack_edges.py` | claude/maps |
 | `data/national/rail_atack_1911_edges.csv.gz` | 1.0M | `93af49e0aba75927` | Atack railroad GIS (InOpBy<=1911) snapped to GNIS towns (1.2 km), station-to-station adjacency by Dijkstra on the line network; `scripts/maps/22_national_atack_edges.py` | claude/maps |
 | `data/national/rail_atack_1911_nodes.csv.gz` | 1.4M | `be700596af849613` | Atack railroad GIS (InOpBy<=1911) snapped to GNIS towns (1.2 km), station-to-station adjacency by Dijkstra on the line network; `scripts/maps/22_national_atack_edges.py` | claude/maps |
+| `data/national/rail_atack_1920_edges.csv.gz` | 1.1M | `169571e2970a88d2` | Atack InOpBy<=1911 lines + Donaldson-Hornbeck 1920 additions (`dh1920_new_vs_1911.gpkg`), snapped to GNIS towns; `scripts/maps/22_national_atack_edges.py ... 1920` | claude/maps |
+| `data/national/rail_atack_1920_nodes.csv.gz` | 1.4M | `82daf08e58686ee9` | Atack InOpBy<=1911 lines + Donaldson-Hornbeck 1920 additions (`dh1920_new_vs_1911.gpkg`), snapped to GNIS towns; `scripts/maps/22_national_atack_edges.py ... 1920` | claude/maps |
 | `data/maps/edges_consensus.csv` | 0.4M | `ed113dd2838a31ca` | One row per town pair and mode with support grade across sources; `scripts/maps/20_consensus.py` | claude/maps |
 
 ### Maps workstream files on Hugging Face (https://huggingface.co/datasets/captgouda24/newspaper-ads-data, private)
