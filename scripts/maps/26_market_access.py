@@ -10,8 +10,10 @@ Network for year t (multimodal graph, two layers per town: rail and road):
          regional panel's steam edges that exist in year t (map-read additions after 1911). Cost 0.63 c/ton-mile.
   road   regional panel road edges that exist in year t (Harrisburg region), cost by surface:
          unimproved/unknown 23.1 c, macadam_gravel or "improved" 15 c, hard_surfaced/concrete 12 c per ton-mile.
-         Everywhere (both inside and outside the panel region) a wagon fallback links each town to its 6 nearest
-         towns within 30 miles at crow-fly x 1.25 x 23.1 c, so every town is reachable by dirt road.
+         Everywhere a fallback links each town to its 6 nearest towns within 30 miles at crow-fly x 1.25. Its cost is
+         the county-expected cost: share_improved x 15 c + (1 - share_improved) x 23.1 c, with share_improved from the
+         OPR county tables (data/national/opr_county_{1904,1909}.csv; 1904 value up to 1904, linear to 1909, then held).
+         Set OPR=0 for pure dirt (23.1 c).
   water  Donaldson-Hornbeck time-invariant waterway components (0 navigable rivers, 1 canals, 4 sea/lake routes),
          0.49 c/ton-mile; a town within 3 km of a waterway vertex gets a water-layer link. Set WATER=0 to omit.
   transshipment between the rail, road and water layers of a town: 50 c.
@@ -109,11 +111,7 @@ def base_edges():
     r, c, w = [], [], []
     # transshipment
     r += list(range(n)); c += list(range(n, 2 * n)); w += [TRANS] * n
-    # wagon fallback, road layer
-    dd, ii = tree.query(T[["x", "y"]].values, k=7, distance_upper_bound=30 * MI)
-    for k in range(1, 7):
-        m = np.isfinite(dd[:, k])
-        r += list(n + np.where(m)[0]); c += list(n + ii[m, k]); w += list(dd[m, k] / MI * 1.25 * WAGON)
+    # wagon fallback (road layer) is added per year in graph(): its cost depends on county road improvement
     # counties to 3 nearest towns (road layer)
     dc, ic = tree.query(C[["x", "y"]].values, k=3)
     for k in range(3):
@@ -126,8 +124,33 @@ def base_edges():
     return r, c, w
 B = base_edges()
 
+# fallback road links and their county improved-road shares (OPR 1904/1909 county tables, if present)
+dd, ii = tree.query(T[["x", "y"]].values, k=7, distance_upper_bound=30 * MI)
+FA, FB, FD = [], [], []
+for k in range(1, 7):
+    m = np.isfinite(dd[:, k]); FA += list(np.where(m)[0]); FB += list(ii[m, k]); FD += list(dd[m, k] / MI * 1.25)
+FA, FB, FD = np.array(FA), np.array(FB), np.array(FD)
+OPR = {}
+for y in (1904, 1909):
+    f = f"data/national/opr_county_{y}.csv"
+    if os.path.exists(f) and os.environ.get("OPR", "1") == "1":
+        o = pd.read_csv(f, dtype={"fips": str}).dropna(subset=["fips", "share_improved"])
+        OPR[y] = o.groupby("fips").share_improved.mean()
+tf = T.county_fips5.astype(str).str.zfill(5).values if "county_fips5" in T else np.array([""] * n)
+def share(t):
+    """County improved-road share in year t: 1904 value up to 1904, linear to 1909, 1909 value after.
+    With only one survey available it is used for all years."""
+    if not OPR: return np.zeros(n)
+    s04 = pd.Series(tf).map(OPR.get(1904, OPR.get(1909))).values.astype(float)
+    s09 = pd.Series(tf).map(OPR.get(1909, OPR.get(1904))).values.astype(float)
+    s04 = np.where(np.isnan(s04), s09, s04); s09 = np.where(np.isnan(s09), s04, s09)
+    a = min(max((t - 1904) / 5, 0), 1); v = (1 - a) * s04 + a * s09
+    return np.nan_to_num(v, nan=0.0)
+IMPC = 0.15
 def graph(t):
     r, c, w = list(B[0]), list(B[1]), list(B[2])
+    sh = share(t); se = (sh[FA] + sh[FB]) / 2
+    r += list(n + FA); c += list(n + FB); w += list(FD * (WAGON * (1 - se) + IMPC * se))
     by = 1898 if t < 1903 else 1903 if t < 1911 else 1911 if t < 1920 else 1920
     R = rail[by]
     a = idx.reindex(R.gnis_a.values).values; b = idx.reindex(R.gnis_b.values).values; ok = ~(np.isnan(a) | np.isnan(b))

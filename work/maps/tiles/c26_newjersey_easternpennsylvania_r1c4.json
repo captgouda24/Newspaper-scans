@@ -1,0 +1,388 @@
+{
+ "tile_id": "c26_newjersey_easternpennsylvania_r1c4",
+ "map_id": "c26_newjersey_easternpennsylvania",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Suffern",
+  "Spring Valley",
+  "Nyack",
+  "Ossining",
+  "Pearl River",
+  "Montvale",
+  "Saddle River",
+  "Park Ridge",
+  "Woodcliff L",
+  "Hillsdale",
+  "Tappan",
+  "Sparksville",
+  "Westwood",
+  "Norwood",
+  "Northvale",
+  "Waldwick",
+  "Hohokus",
+  "Ridgewood",
+  "Oradell",
+  "Haworth",
+  "New Milford",
+  "River Edge",
+  "Dumont",
+  "Closter",
+  "Alpine",
+  "Cresskill",
+  "Tenafly",
+  "Highwood",
+  "Englewood",
+  "Yonkers",
+  "E Paterson",
+  "Rochelle Park",
+  "Hackensack",
+  "Garfield",
+  "Bogota",
+  "Ridgefield Pk.",
+  "Leonia",
+  "Fort Lee",
+  "Woodbridge",
+  "Carlstadt",
+  "Pleasantville",
+  "Scarboro",
+  "Tarrytown",
+  "White Plains",
+  "Harts Corners",
+  "Port Chester",
+  "Rye",
+  "Mamaroneck",
+  "Mt Vernon",
+  "New Rochelle"
+ ],
+ "edges": [
+  {
+   "a": "Suffern",
+   "b": "Spring Valley",
+   "miles": 6,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Spring Valley",
+   "b": "Nyack",
+   "miles": 7,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "hard surfaced from Spring Valley, solid concrete-looking near Nyack"
+  },
+  {
+   "a": "Spring Valley",
+   "b": "Pearl River",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "runs via junction on Spring Valley-Nyack road; mileage may cover only junction to Pearl River"
+  },
+  {
+   "a": "Nyack",
+   "b": "Sparksville",
+   "miles": 6,
+   "surface": "hard_surfaced",
+   "route_marker": "10",
+   "confidence": "high"
+  },
+  {
+   "a": "Pearl River",
+   "b": "Montvale",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Montvale",
+   "b": "Park Ridge",
+   "miles": 1,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "circle assignment to Park Ridge uncertain"
+  },
+  {
+   "a": "Park Ridge",
+   "b": "Woodcliff L",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Woodcliff L",
+   "b": "Hillsdale",
+   "miles": null,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Hillsdale",
+   "b": "Westwood",
+   "miles": null,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Sparksville",
+   "b": "Tappan",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Tappan",
+   "b": "Norwood",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Waldwick",
+   "b": "Hohokus",
+   "miles": null,
+   "surface": "concrete",
+   "route_marker": "17",
+   "confidence": "low"
+  },
+  {
+   "a": "Hohokus",
+   "b": "Ridgewood",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": "17",
+   "confidence": "low"
+  },
+  {
+   "a": "Ridgewood",
+   "b": "Oradell",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Oradell",
+   "b": "New Milford",
+   "miles": null,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "New Milford",
+   "b": "River Edge",
+   "miles": null,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "New Milford",
+   "b": "Haworth",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Dumont",
+   "b": "Cresskill",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Closter",
+   "b": "Cresskill",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Closter",
+   "b": "Alpine",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Cresskill",
+   "b": "Alpine",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Northvale",
+   "b": "Closter",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Cresskill",
+   "b": "Tenafly",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Tenafly",
+   "b": "Highwood",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Highwood",
+   "b": "Englewood",
+   "miles": 1,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Englewood",
+   "b": "Leonia",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Leonia",
+   "b": "Fort Lee",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Hackensack",
+   "b": "Bogota",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Ossining",
+   "b": "Scarboro",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "route_marker": "6",
+   "confidence": "high"
+  },
+  {
+   "a": "Scarboro",
+   "b": "Tarrytown",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "route_marker": "6",
+   "confidence": "high"
+  },
+  {
+   "a": "Tarrytown",
+   "b": "Yonkers",
+   "miles": 10,
+   "surface": "hard_surfaced",
+   "route_marker": "6",
+   "confidence": "low",
+   "note": "mileage placement and continuity along river uncertain"
+  },
+  {
+   "a": "Tarrytown",
+   "b": "White Plains",
+   "miles": 7,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "route partly hidden under large letter K"
+  },
+  {
+   "a": "Harts Corners",
+   "b": "White Plains",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "White Plains",
+   "b": "Port Chester",
+   "miles": 6,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pleasantville",
+   "b": "Port Chester",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via unnamed junctions; 6 and 8 printed on intermediate pieces"
+  },
+  {
+   "a": "White Plains",
+   "b": "Mt Vernon",
+   "miles": 10,
+   "surface": "mixed",
+   "route_marker": "22",
+   "confidence": "low",
+   "note": "solid concrete near White Plains, hard surfaced toward Mt Vernon"
+  },
+  {
+   "a": "Mamaroneck",
+   "b": "Rye",
+   "miles": 4,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rye",
+   "b": "Port Chester",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mamaroneck",
+   "b": "New Rochelle",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "blank route shield on segment"
+  },
+  {
+   "a": "Port Chester",
+   "b": "Greenwich",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "printed 'To Greenwich 3 Mi.'"
+  }
+ ]
+}

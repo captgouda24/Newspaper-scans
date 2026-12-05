@@ -1,0 +1,144 @@
+{
+ "tile_id": "c26_newjersey_easternpennsylvania_r0c2",
+ "map_id": "c26_newjersey_easternpennsylvania",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Notch",
+  "Porters Lake",
+  "Canadensis",
+  "Mountainhome",
+  "Milford",
+  "Conneshaug",
+  "Dingmans Ferry",
+  "Delaware",
+  "Wallpack Center",
+  "Egypt Mills",
+  "Bevans",
+  "Layton",
+  "Hainesville",
+  "Normanock",
+  "Culvers Lake",
+  "Branchville",
+  "Beemerville",
+  "Colesville"
+ ],
+ "edges": [
+  {
+   "a": "Notch",
+   "b": "Porters Lake",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "220",
+   "confidence": "low",
+   "note": "double-line other thoroughfare near Notch; short dashed (improved-looking) stretch just north of Porters Lake"
+  },
+  {
+   "a": "Canadensis",
+   "b": "Mountainhome",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Mountainhome dot at/just past left tile edge; name partly cut"
+  },
+  {
+   "a": "Milford",
+   "b": "Conneshaug",
+   "miles": 4,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Conneshaug",
+   "b": "Dingmans Ferry",
+   "miles": 4,
+   "surface": "hard_surfaced",
+   "route_marker": "167",
+   "confidence": "high"
+  },
+  {
+   "a": "Dingmans Ferry",
+   "b": "Delaware",
+   "miles": 4,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Delaware",
+   "b": "Egypt Mills",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dingmans Ferry",
+   "b": "Layton",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wallpack Center",
+   "b": "Bevans",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "no mileage legible"
+  },
+  {
+   "a": "Bevans",
+   "b": "Layton",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hainesville",
+   "b": "Layton",
+   "miles": 4,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Layton",
+   "b": "Normanock",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Normanock",
+   "b": "Culvers Lake",
+   "miles": 5,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Culvers Lake",
+   "b": "Branchville",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Branchville label partly hidden ('...chville') at bottom edge"
+  },
+  {
+   "a": "Beemerville",
+   "b": "Branchville",
+   "miles": 6,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "line passes behind Normanock label; Branchville label partly cut; a parallel other-thoroughfare branch from Beemerville joins it"
+  }
+ ]
+}
