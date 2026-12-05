@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-05 22:50 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-05 22:51 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -13,17 +13,18 @@ Generated 2026-12-05 22:50 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 1 | 5 | 8758 | 2 min ago |
-| Ame | 2026-12-05 21:39 | dun_refbook_pages: pass | 1 | 2 | 5921 | 48 min ago |
-| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 115 min ago |
+| Patrick Zhao | 2026-12-05 22:51 |  | 0 | 0 | 0 | 0 min ago |
+| Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 1 | 5 | 8758 | 3 min ago |
+| Ame | 2026-12-05 21:39 | dun_refbook_pages: pass | 1 | 2 | 5921 | 49 min ago |
+| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 116 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 2.2 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 4.2 h ago |
 | Claude pilot K |  |  | 0 | 1 | 25 | 4.4 h ago |
 | Claude pilot E |  |  | 0 | 4 | 100 | 4.5 h ago |
 | Claude pilot H |  |  | 0 | 2 | 50 | 4.5 h ago |
 | Claude pilot G |  |  | 0 | 2 | 50 | 4.5 h ago |
-| Claude pilot J |  |  | 0 | 1 | 25 | 4.5 h ago |
-| Claude pilot I |  |  | 0 | 1 | 25 | 4.5 h ago |
+| Claude pilot J |  |  | 0 | 1 | 25 | 4.6 h ago |
+| Claude pilot I |  |  | 0 | 1 | 25 | 4.6 h ago |
 | Claude pilot C |  |  | 0 | 2 | 50 | 4.7 h ago |
 | Claude pilot F |  |  | 0 | 2 | 50 | 4.8 h ago |
 | Claude pilot D |  |  | 0 | 2 | 50 | 4.8 h ago |
@@ -34,8 +35,8 @@ Generated 2026-12-05 22:50 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| Djan1910v167p1_0303 | dun_refbook_pages | Jack Whitcomb | 2026-12-05 22:48 | 2 min |
-| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-05 22:03 | 48 min |
+| Djan1910v167p1_0303 | dun_refbook_pages | Jack Whitcomb | 2026-12-05 22:48 | 3 min |
+| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-05 22:03 | 49 min |
 
 ## Recently finished (latest 25)
 
