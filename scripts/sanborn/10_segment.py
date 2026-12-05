@@ -9,6 +9,7 @@ import sys, json, argparse, cv2, numpy as np
 ap = argparse.ArgumentParser(); ap.add_argument("image"); ap.add_argument("ppf", type=float); ap.add_argument("out")
 ap.add_argument("--x0", type=int, default=0); ap.add_argument("--y0", type=int, default=0)
 ap.add_argument("--min_sqft", type=float, default=12.0)
+ap.add_argument("--absorb_gray", type=int, default=1, help="grow frame/brick fills into adjacent grey (iron-clad borders)")
 a = ap.parse_args()
 import os; os.makedirs(a.out, exist_ok=True)
 im = cv2.imread(a.image); hsv = cv2.cvtColor(im, cv2.COLOR_BGR2HSV)
@@ -28,8 +29,13 @@ classes = {
 }
 k3 = np.ones((3, 3), np.uint8); k5 = np.ones((5, 5), np.uint8)
 feats = []; ppf2 = a.ppf ** 2
+gray = (S < paper_s + 12) & (V > 0.55 * paper_v) & (V < 0.88 * paper_v) & ~ink
 for mat, m in classes.items():
     m = m.astype(np.uint8)
+    if a.absorb_gray and mat in ("frame", "brick"):
+        # iron/tin-clad buildings are drawn as a coloured fill inside a grey border (~2-4 ft wide)
+        near = cv2.dilate(m, np.ones((int(5 * a.ppf), int(5 * a.ppf)), np.uint8)).astype(bool)
+        m = (m.astype(bool) | (gray & near)).astype(np.uint8)
     m = cv2.morphologyEx(m, cv2.MORPH_OPEN, k3)          # drop speckle
     m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, k3)         # bridge pinholes only; thin party walls must survive
     cnts, _ = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
