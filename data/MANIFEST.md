@@ -20,13 +20,16 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 | `data/maps/gazetteer_gnis_harrisburg.csv` | 1.5M | `cde29d3a3695327e` | USGS GNIS populated places (archive 2021-08-25, includes historical names), PA MD NJ DE NY WV VA DC, within 150 mi of Harrisburg; raw state files at https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/Archive/MainDomestic/{ST}_Features_20210825.txt (PA sha `655d40d6ff545ecb`, not committed, re-downloadable); `scripts/maps/01_gazetteer.py` | claude/maps |
 | `data/raw/maps/bluebook/baskes_gv1024_a92_1910_vol_3_djvu.txt` | 2.0M | `64d25e2e5e86d61e` | Automobile Official Blue Book 1910 vol. 3 (PA, NJ, MD, DE, VA...), Internet Archive OCR text, https://archive.org/details/baskes_gv1024_a92_1910_vol_3 , retrieved 2026-12-05 | claude/maps |
 
-| `data/maps/edges_pilot.csv` | 40K | `2c2fa4d6550f59ca` | Pilot town-to-town edges (Blue Book 1920 routes 481-485, Clason 1926 tile r1c1, RM 1912 rail crop); `scripts/maps/12_assemble.py` | claude/maps |
-| `data/maps/towns_pilot.csv` | 8.0K | `20e39c26c8a79996` | GNIS towns used by the pilot edges | claude/maps |
 | `work/maps/` (extraction JSON, georef GCPs/transform, intermediate edge CSVs) | <1M | n/a | pilot shard outputs; see `work/map_shards.csv` | claude/maps |
 | `output/maps/handcheck/clason1926_r1c1/` | 5.5M | n/a | 65 edge crops (derived from Rumsey scan, CC BY-NC-SA) + review sheet; `scripts/maps/09_handcheck.py` | claude/maps |
 
 | `data/raw/maps/opr/opr_bulletin41_1909_layout.txt` | 832K | `9591895d09272fc3` | pdftotext -layout of OPR Bulletin 41 (1912), https://archive.org/download/mileagecostofpub41penn/mileagecostofpub41penn.pdf (PDF sha `d7e9058e016e4c0b`), retrieved 2026-12-05 | claude/maps |
 | `data/maps/opr1909_pa_county.csv` | 8K | `5440a781c1eca434` | PA county total and improved road miles 1909 (Table 69), parsed by `scripts/maps/13_opr_b41_pa.py` with documented OCR fixes; sums 87,386.79 total / 3,364.16 improved vs printed 87,386.79 / 3,364.76 | claude/maps |
+
+| `data/maps/edges_observed.csv` | 500K | `35ea2fe7020424c6` | Every town-pair observation by source: Clason 1926 (9 tiles), Blue Book 1910 & 1920 vol. 3 Harrisburg sections, RM 1912 rail crop, Atack benchmarks 1898/1903/1911; `scripts/maps/12_assemble.py` (supersedes edges_pilot.csv) | claude/maps |
+| `data/maps/panel_edges.csv` | 4.3M | `05c79ddcab8cc7a9` | Yearly 1900-1925 town-pair panel with fill flags (`basis`); `scripts/maps/15_panel.py` | claude/maps |
+| `data/maps/towns.csv` | 40K | `0fe69ac494f9a079` | Town gazetteer (GNIS ids, coordinates, printed names) for all edges (supersedes towns_pilot.csv) | claude/maps |
+| `output/maps/handcheck/clason1926_all/` | 5.3M | n/a | Random 60-edge hand-check sample across all 9 tiles (Rumsey-derived crops, CC BY-NC-SA, attribution in README) | claude/maps |
 
 ### Maps workstream files on Hugging Face (https://huggingface.co/datasets/captgouda24/newspaper-ads-data, private)
 | Path | Size | SHA-256 (prefix) | Source | Date |

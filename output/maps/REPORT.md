@@ -1,4 +1,63 @@
-# Maps workstream: first milestone (worked example, Harrisburg test region)
+# Maps workstream report (Harrisburg test region)
+
+## Round 2: scale-up (2026-12-05, after "press on")
+
+**What ran.** Fresh subagents ran 16 more shards, each with only the repo runbook (`work/README_shards.md`) and no context from the coordinating session. All 19 rows of `work/map_shards.csv` are now done:
+- all 9 tiles of the Clason 1926 map: 545 road edges, 136 of them high confidence;
+- Blue Book 1920 vol. 3, Harrisburg section: routes 471–488 in 6 shards, 218 edges;
+- Blue Book 1910 vol. 3, Harrisburg section: routes 351–373 in 4 shards, 128 edges.
+
+**Outputs.**
+- `data/maps/edges_observed.csv`: 2,967 source observations.
+- `data/maps/towns.csv`: 572 towns.
+- `data/maps/panel_edges.csv`: the yearly 1900–1925 panel, 36,478 rows. It covers 682 road pairs, 712 steam-rail pairs and 9 interurban pairs. Every filled cell is flagged in the `basis` column.
+
+**Accuracy (all 9 tiles).**
+
+| Check | Result |
+|---|---|
+| Map vs Blue Book 1920, 104 shared town pairs | direct-edge recall 74%; connected within 20% of BB miles 80%; printed mileage within 1 mi/15% on 51 of 57 (89.5%); 1926 surface ≥ 1920 surface on 96% |
+| Map vs Blue Book 1910, 59 pairs | recall 73%; mileage agreement 92% |
+| Blue Book 1910 vs 1920, 44 pairs read by different agents from different editions | all 44 within 1 mi/15%; median difference 0.13 mi |
+| Detour ratio, 353 map edges with miles | 13% outside [0.8, 1.6]: 7% of high-confidence edges, 17% of low |
+| County check, BB 1920 improved share vs OPR 1909 % improved (21 PA counties) | Spearman 0.02: uninformative |
+
+The county check is uninformative for two reasons. By 1920 nearly all touring routes are macadam or stone in every county. And 1909 is too early for a 1920 source. A useful version needs OPR Bulletin 386 (1914) against the 1915 Blue Book. `data/maps/opr1909_pa_county.csv` is parsed and checked: its county sums equal the printed state totals.
+
+**Measured usage (harness token counts for each subagent, so the figures include all session overhead).**
+
+| Shard kind | Shards | Tokens per shard (min–max) | Mean | Tokens per edge |
+|---|---|---|---|---|
+| Map tile, Clason 1926 (4 quadrant crops plus self-made zooms) | 8 | 100k–153k | 122k | about 2,050 |
+| Blue Book page range (5–6 pages) | 8 | 86k–96k | 92k | about 2,600 |
+
+An empty Blue Book shard, with no routes on its pages, still cost 86k tokens. So **roughly 80k of every shard is fixed overhead** for a fresh session, and the marginal cost of a Blue Book page is about 2–4k tokens. Shards should therefore be larger: 15–20 pages per Blue Book shard, or 2–3 map tiles per session. A person running shards back to back in one session pays the overhead once.
+
+**Sizing for one region.** Rough, from these numbers:
+- One map edition is 9–12 tiles, about 1.1–1.5M tokens.
+- One Blue Book edition section is 10–14 routes. At 15–20 pages per shard that is about 2 shards, roughly 0.2–0.3M tokens.
+- A full region with about 6 Blue Book editions and 2–3 map editions comes to roughly **4–6M tokens**.
+
+**Issues found and fixed during scale-up.**
+- *Page boundaries:* routes spanning two shards were cut off. Prompt v2 adds continuation records, and the edge builder merges them.
+- *Mileage resets* and "Note (a)" variants: handled by prompt v2.
+- *A book misprint* (Route 487 "White Hall 53.6" after 55.9): the non-monotone place is dropped and flagged.
+- *Renamed towns:* alias table in `scripts/maps/geo.py` (Mauch Chunk is now Jim Thorpe).
+- *Place names geocoded far from the route start:* the first place is now searched region-wide.
+- *Subagents sharing a scratch folder* collided once; the runbook now says to use the per-shard folder.
+
+**Remaining weak points.**
+- Map surface class. Agents reported, and the self-check confirmed, that hard-surfaced and macadam symbols are easy to confuse without the legend crop. Supplying the legend crop in `prepare` is the next fix.
+- Crowded urban clusters (Philadelphia, Wilkes-Barre, the anthracite towns, inner Harrisburg). They are left out, or marked low. Smaller tiles there would help.
+- Road coverage before 1920 rests on the 1910 Blue Book, Harrisburg section only (76 road pairs). The 1915–1917 Blue Books and other section cities are the next shards.
+
+**Hand check.** A random sample of 60 edges across all tiles is in `output/maps/handcheck/clason1926_all/`; the first-round tile is in `output/maps/handcheck/clason1926_r1c1/`. Neither has had an owner review yet.
+
+**Citations:** see `notes/maps_citations.md`. The Atack data is cited as its author asks (`data/raw/maps/atack/README.md`).
+
+---
+
+# Round 1: worked example
 
 Branch `claude/maps`, 2026-12-05. The plan is in `notes/maps_plan.md`; sources are in `notes/maps_sources_inventory.md`.
 

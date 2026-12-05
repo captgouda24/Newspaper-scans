@@ -6,6 +6,8 @@ Rules (every filled cell is flagged in `basis`):
 - Road surface for year y = surface of the latest observation <= y (carried forward); if the only
   observations are later than y, surface is NA. Observations after 1925 (Clason 1926) are used only for
   existence of roads seen in an earlier source, and are kept in a separate column `surface_1926`.
+- A map dated 1926 is used as the 1925 observation (maps lag the ground by about a year); such cells say
+  'from 1926 map' in `basis`.
 - distance_mi = median of printed/network distances over all observations of the pair and mode.
 Usage: python scripts/maps/15_panel.py data/maps/edges_observed.csv data/maps/panel_edges.csv"""
 import sys, numpy as np, pandas as pd
@@ -15,12 +17,13 @@ E[["gnis_a", "gnis_b"]] = E[["gnis_a", "gnis_b"]].astype(int)
 sw = E.gnis_a > E.gnis_b
 E.loc[sw, ["gnis_a", "gnis_b", "town_a", "town_b"]] = E.loc[sw, ["gnis_b", "gnis_a", "town_b", "town_a"]].values
 E = E[E.gnis_a != E.gnis_b]
+E["obs_year"] = E.year; E.loc[E.year == 1926, "year"] = 1925
 YEARS = range(1900, 1926); rows = []
 bench = sorted(E[E.source.str.startswith("Atack")].year.unique())
 for (a, b, mode), g in E.groupby(["gnis_a", "gnis_b", "mode"]):
     g = g.sort_values("year"); obs_years = sorted(g.year.unique())
     dist = g.distance_mi.median(); ta, tb = g.town_a.iloc[0], g.town_b.iloc[0]
-    s1926 = g[g.year > 1925].surface.dropna()
+    s1926 = g[g.obs_year > 1925].surface.dropna()
     for y in YEARS:
         prior = g[g.year <= y]
         if mode == "steam_railroad":
@@ -33,7 +36,7 @@ for (a, b, mode), g in E.groupby(["gnis_a", "gnis_b", "mode"]):
         else:
             if len(prior):
                 exists = 1; last = prior.iloc[-1]
-                basis = "observed" if last.year == y else f"carried forward from {int(last.year)}"
+                basis = ("observed" if last.year == y else f"carried forward from {int(last.year)}") + (" (from 1926 map)" if last.obs_year == 1926 else "")
                 sp = prior.surface.dropna(); surf = sp.iloc[-1] if len(sp) else None
             elif mode == "road" and len(g[g.year > 1925]) and len(g[g.year <= 1925]) == 0:
                 exists, basis, surf = np.nan, "unobserved (only post-1925 map)", None
