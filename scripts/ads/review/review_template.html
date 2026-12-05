@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ads pilot: hand check</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.4 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #222; background: #f4f4f2; }
+  header { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 6px 12px; background: #fff; border-bottom: 1px solid #ccc; height: 48px; }
+  header h1 { font-size: 15px; margin: 0 8px 0 0; }
+  header .grow { flex: 1; }
+  button, select, input { font: inherit; }
+  button { cursor: pointer; padding: 3px 9px; border: 1px solid #aaa; border-radius: 4px; background: #fafafa; }
+  button:hover { background: #eee; }
+  #progress { color: #555; }
+  main { display: grid; grid-template-columns: minmax(0, 55fr) minmax(0, 45fr); height: calc(100vh - 48px); }
+  #imgpane { overflow: auto; background: #555; position: relative; }
+  #imgpane img { display: block; margin: 0 auto; background: #fff; cursor: zoom-in; }
+  #imgpane img.fit { max-width: 100%; height: auto; }
+  #imgpane img.native { max-width: none; cursor: zoom-out; }
+  #imgmsg { color: #fff; padding: 20px; }
+  #imgbar { position: sticky; top: 0; z-index: 2; background: rgba(0,0,0,.65); color: #eee; font-size: 12px; padding: 4px 8px; }
+  #imgbar a { color: #9cf; }
+  #recpane { overflow: auto; padding: 10px 14px 60px; background: #fff; border-left: 1px solid #ccc; }
+  h2 { font-size: 16px; margin: 4px 0 6px; }
+  .meta { color: #555; font-size: 12px; margin-bottom: 8px; }
+  .meta b { color: #222; }
+  .notes { background: #fbf8ec; border: 1px solid #e6dfbf; padding: 6px 8px; font-size: 12px; margin: 6px 0 10px; white-space: pre-wrap; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { border-bottom: 1px solid #e3e3e3; padding: 3px 4px; text-align: left; vertical-align: top; }
+  th { background: #f0f0ee; font-weight: 600; position: sticky; top: -10px; z-index: 1; }
+  td.num { text-align: right; white-space: nowrap; }
+  .muted { color: #999; }
+  .chk { white-space: nowrap; }
+  .tg { display: inline-block; min-width: 26px; padding: 1px 5px; margin: 0 1px; border: 1px solid #bbb; border-radius: 3px; background: #fff; color: #888; font-size: 12px; cursor: pointer; user-select: none; text-align: center; }
+  .tg.ok.on { background: #2e7d32; border-color: #2e7d32; color: #fff; }
+  .tg.bad.on { background: #c62828; border-color: #c62828; color: #fff; }
+  .field { display: flex; align-items: center; gap: 8px; margin: 4px 0; }
+  .field label.l { width: 150px; color: #333; }
+  .field input[type=number] { width: 64px; padding: 2px 4px; }
+  textarea { width: 100%; height: 48px; font: inherit; font-size: 13px; }
+  .section { margin: 12px 0 4px; font-weight: 600; border-top: 2px solid #ddd; padding-top: 8px; display: flex; gap: 10px; align-items: center; }
+  .status { display: inline-block; padding: 1px 7px; border-radius: 10px; font-size: 12px; }
+  .status.done { background: #e3f2e5; color: #2e7d32; }
+  .status.part { background: #fff3d6; color: #8a6100; }
+  .status.none { background: #eee; color: #666; }
+  .keys { font-size: 12px; color: #666; margin-top: 16px; border-top: 1px solid #eee; padding-top: 8px; }
+  kbd { border: 1px solid #bbb; border-bottom-width: 2px; border-radius: 3px; padding: 0 4px; font-size: 11px; background: #fafafa; }
+  tr.cur td { background: #f3f8ff; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Ads pilot: hand check</h1>
+  <button id="prev" title="Previous ad (left arrow or k)">&larr; Prev</button>
+  <select id="jump" title="Jump to an ad"></select>
+  <button id="next" title="Next ad (right arrow or j)">Next &rarr;</button>
+  <button id="nextopen" title="Next ad not finished (n)">Next unfinished</button>
+  <span id="progress"></span>
+  <span class="grow"></span>
+  <button id="export" title="Download all answers as CSV">Export CSV</button>
+  <label><button id="importbtn" title="Load answers from an exported CSV">Import CSV</button><input type="file" id="importfile" accept=".csv" hidden></label>
+</header>
+<main>
+  <div id="imgpane"><div id="imgbar"></div><img id="img" class="fit" alt="ad image"><div id="imgmsg"></div></div>
+  <div id="recpane"></div>
+</main>
+<script>
+"use strict";
+const DATA = /*__DATA__*/null;
+const ADS = DATA.ads;
+const KEY = "adsPilotReview_" + DATA.sample_id;
+let A = {};          // answers: ad_id -> {adv, kind, items_missed, rates_missed, comment, it: {i: {product, price, qty}}, rt: {i: {rate}}}
+try { A = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { A = {}; }
+let cur = Math.max(0, Math.min(ADS.length - 1, parseInt(localStorage.getItem(KEY + "_cur") || "0", 10) || 0));
+
+const $ = (s) => document.querySelector(s);
+const esc = (v) => v === null || v === undefined ? "" : String(v).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const show = (v) => v === null || v === undefined || v === "" ? '<span class="muted">&ndash;</span>' : esc(v);
+function save() { localStorage.setItem(KEY, JSON.stringify(A)); localStorage.setItem(KEY + "_cur", String(cur)); }
+function ans(id) { return A[id] || (A[id] = {it: {}, rt: {}}); }
+
+// fields to check for one ad: [key path, label]
+const ITEM_FIELDS = [["product", "product"], ["price", "price"], ["qty", "qty/unit"]];
+function fieldList(ad) {
+  const r = ad.record, out = [["adv", null, null], ["kind", null, null]];
+  (r.items || []).forEach((_, i) => ITEM_FIELDS.forEach(f => out.push(["it", i, f[0]])));
+  (r.rates || []).forEach((_, i) => out.push(["rt", i, "rate"]));
+  return out;
+}
+function getv(a, f) { if (f[0] === "it" || f[0] === "rt") return ((a[f[0]] || {})[f[1]] || {})[f[2]] || ""; return a[f[0]] || ""; }
+function setv(a, f, v) {
+  if (f[0] === "it" || f[0] === "rt") { a[f[0]] = a[f[0]] || {}; const o = a[f[0]][f[1]] = a[f[0]][f[1]] || {}; if (v) o[f[2]] = v; else delete o[f[2]]; }
+  else { if (v) a[f[0]] = v; else delete a[f[0]]; }
+}
+function status(ad) {
+  const a = A[ad.ad_id];
+  if (!a) return "none";
+  const fl = fieldList(ad), n = fl.filter(f => getv(a, f)).length;
+  const missOk = a.items_missed !== undefined && a.items_missed !== "";
+  if (n === fl.length && missOk) return "done";
+  return n > 0 || missOk || a.comment ? "part" : "none";
+}
+
+function tg(path) {   // OK / Wrong toggle pair for one field; path encoded in data attributes
+  const a = A[ADS[cur].ad_id] || {it: {}, rt: {}};
+  const v = getv(a, path), p = esc(JSON.stringify(path));
+  return `<span class="chk"><span class="tg ok${v === "ok" ? " on" : ""}" data-f="${p}" data-v="ok" title="correct">OK</span>` +
+         `<span class="tg bad${v === "wrong" ? " on" : ""}" data-f="${p}" data-v="wrong" title="wrong">Wrong</span></span>`;
+}
+
+function priceCell(it) {
+  if (!it.priced) return '<span class="muted">(no price)</span>';
+  let s = esc(it.price_text);
+  if (it.discount_text) s += (s ? "<br>" : "") + "<i>" + esc(it.discount_text) + "</i>";
+  return s;
+}
+function centsCell(it) {
+  if (!it.priced) return "";
+  let s = it.price_cents === null || it.price_cents === undefined ? '<span class="muted">null</span>' : esc(it.price_cents);
+  if (it.is_range && it.price_high_cents !== null) s += "&ndash;" + esc(it.price_high_cents);
+  if (it.regular_price_cents !== null && it.regular_price_cents !== undefined) s += `<br><span class="muted">reg ${esc(it.regular_price_cents)}</span>`;
+  return s;
+}
+
+function renderImage(ad) {
+  const img = $("#img");
+  img.className = "fit";
+  img.dataset.mode = "fit";
+  $("#imgmsg").textContent = "";
+  img.onerror = () => { $("#imgmsg").textContent = "Image failed to load from tile.loc.gov. Try the links above, or reload."; img.dataset.err = "1"; };
+  img.onload = () => { delete img.dataset.err; };
+  img.src = ad.img;
+  const dims = ad.native_w ? `${ad.native_w} &times; ${ad.native_h} px native` : "native size unknown";
+  const capped = ad.native_w && Math.max(ad.native_w, ad.native_h) > 2000;
+  $("#imgbar").innerHTML = `${dims}${capped ? " (shown at 2000 px; <kbd>z</kbd> loads full size)" : ""} &middot; click image or <kbd>z</kbd> to zoom &middot; ` +
+    `<a href="${esc(ad.img_full)}" target="_blank" rel="noopener">crop in new tab</a> &middot; ` +
+    `<a href="${esc(ad.loc_page)}" target="_blank" rel="noopener">page JP2</a>`;
+  $("#imgpane").scrollTop = 0; $("#imgpane").scrollLeft = 0;
+}
+function toggleZoom() {
+  const ad = ADS[cur], img = $("#img");
+  if (img.dataset.mode === "fit") {
+    img.dataset.mode = "native"; img.className = "native";
+    if (ad.img_full !== ad.img && ad.native_w && Math.max(ad.native_w, ad.native_h) > 2000) img.src = ad.img_full;
+  } else {
+    img.dataset.mode = "fit"; img.className = "fit";
+  }
+}
+
+function render() {
+  const ad = ADS[cur], r = ad.record, a = A[ad.ad_id] || {it: {}, rt: {}}, adv = r.advertiser || {};
+  renderImage(ad);
+  const items = r.items || [], rates = r.rates || [];
+  let h = `<h2>#${ad.review_no} of ${ADS.length} &nbsp; <span class="status ${status(ad)}" id="st">${{done: "finished", part: "in progress", none: "not started"}[status(ad)]}</span></h2>`;
+  h += `<div class="meta"><b>${esc(ad.paper)}</b> ${esc(ad.place)} &middot; ${esc(ad.date)} &middot; ${esc(ad.ad_id)} &middot; task ${esc(ad.task)} &middot; stratum ${esc(ad.stratum)}<br>` +
+       `ad_kind <b>${esc(r.ad_kind)}</b> &middot; legible <b>${esc(r.legible)}</b>${r.cut_off ? " &middot; <b>cut off</b>" : ""}` +
+       `${r.contains_market_table ? " &middot; market table" : ""} &middot; ${items.length} items (${items.filter(x => x.priced).length} priced)` +
+       `${rates.length ? ` &middot; ${rates.length} rates` : ""}</div>`;
+  h += `<table><tr><th style="width:150px">Advertiser</th><td>${show(adv.name)}` +
+       `${adv.address_text ? "<br>" + esc(adv.address_text) : ""}${adv.town || adv.state ? "<br>" + esc([adv.town, adv.state].filter(Boolean).join(", ")) : ""}` +
+       `${adv.phone_text ? "<br>phone " + esc(adv.phone_text) : ""}</td></tr>` +
+       (r.sale_dates_text ? `<tr><th>Sale dates</th><td>${esc(r.sale_dates_text)}</td></tr>` : "") + `</table>`;
+  if (r.notes) h += `<div class="notes"><b>Transcriber notes:</b> ${esc(r.notes)}</div>`;
+
+  h += `<div class="section">Ad-level checks</div>`;
+  h += `<div class="field"><label class="l">Advertiser correct</label>${tg(["adv", null, null])}</div>`;
+  h += `<div class="field"><label class="l">ad_kind correct</label>${tg(["kind", null, null])}</div>`;
+  h += `<div class="field"><label class="l" for="missed">Items missed</label><input type="number" min="0" id="missed" value="${esc(a.items_missed ?? "")}"> <span class="muted">products/prices in the image with no item (0 if none); <kbd>+</kbd>/<kbd>-</kbd></span></div>`;
+  h += `<div class="field"><label class="l" for="rmissed">Rates missed</label><input type="number" min="0" id="rmissed" value="${esc(a.rates_missed ?? "")}"> <span class="muted">transport rates not recorded (blank = none)</span></div>`;
+  h += `<div class="field"><label class="l" for="comment">Comment</label></div><textarea id="comment" placeholder="anything worth noting">${esc(a.comment || "")}</textarea>`;
+
+  h += `<div class="section">Items (${items.length}) <button id="allok" title="Mark every unmarked field of this ad OK (a)">Mark unmarked OK</button></div>`;
+  if (items.length) {
+    h += `<table><tr><th>#</th><th>Text as printed</th><th>Product / brand</th><th>Price text</th><th>Cents</th><th>Qty / unit</th><th>Product</th><th>Price</th><th>Qty/unit</th></tr>`;
+    items.forEach((it, i) => {
+      h += `<tr><td class="num">${i + 1}</td><td>${show(it.text)}${it.advertiser ? `<br><span class="muted">adv: ${esc(it.advertiser)}</span>` : ""}${it.legible === "partly" ? ' <span class="muted">(partly legible)</span>' : ""}</td>` +
+           `<td>${show(it.product)}${it.brand ? `<br><i>${esc(it.brand)}</i>` : ""}</td><td>${priceCell(it)}</td><td class="num">${centsCell(it)}</td>` +
+           `<td>${it.qty_for_price !== null && it.qty_for_price !== undefined ? esc(it.qty_for_price) : '<span class="muted">&ndash;</span>'} ${show(it.unit)}${it.size_text ? `<br><span class="muted">${esc(it.size_text)}</span>` : ""}</td>` +
+           `<td>${tg(["it", i, "product"])}</td><td>${tg(["it", i, "price"])}</td><td>${tg(["it", i, "qty"])}</td></tr>`;
+    });
+    h += `</table>`;
+  } else h += `<div class="muted">No items recorded.</div>`;
+  if (rates.length) {
+    h += `<div class="section">Transport rates (${rates.length})</div><table><tr><th>#</th><th>Text</th><th>Mode / kind</th><th>From &rarr; to</th><th>Rate</th><th>Cents / unit</th><th>Correct</th></tr>`;
+    rates.forEach((rt, i) => {
+      h += `<tr><td class="num">${i + 1}</td><td>${show(rt.text)}${rt.valid_text ? `<br><span class="muted">${esc(rt.valid_text)}</span>` : ""}</td>` +
+           `<td>${esc(rt.mode)} / ${esc(rt.kind)}${rt.commodity ? "<br>" + esc(rt.commodity) : ""}${rt.round_trip ? "<br>round trip" : ""}</td>` +
+           `<td>${show(rt.origin)} &rarr; ${show(rt.destination)}</td><td>${show(rt.rate_text)}</td><td class="num">${show(rt.rate_cents)} ${show(rt.unit)}</td><td>${tg(["rt", i, "rate"])}</td></tr>`;
+    });
+    h += `</table>`;
+  }
+  h += `<div class="keys"><b>Keys:</b> <kbd>&rarr;</kbd>/<kbd>j</kbd> next &middot; <kbd>&larr;</kbd>/<kbd>k</kbd> previous &middot; <kbd>n</kbd> next unfinished &middot; ` +
+       `<kbd>a</kbd> mark unmarked fields OK (sets items missed to 0 if blank) &middot; <kbd>+</kbd>/<kbd>-</kbd> items missed &middot; <kbd>z</kbd> zoom image.<br>` +
+       `Click OK or Wrong on each field; click again to clear. A field is "price" correct when price_text, cents, regular price and discount all match the image ` +
+       `(for an item marked "(no price)", when the image really prints no price). Answers save in this browser automatically; use Export CSV to keep them.</div>`;
+  $("#recpane").innerHTML = h;
+  $("#recpane").scrollTop = 0;
+  updateNav();
+}
+
+function updateNav() {
+  const sts = ADS.map(status);
+  $("#progress").textContent = `${sts.filter(s => s === "done").length} finished, ${sts.filter(s => s === "part").length} in progress, of ${ADS.length}`;
+  const sel = $("#jump");
+  sel.innerHTML = ADS.map((ad, i) => `<option value="${i}">${ad.review_no}. ${{done: "[x]", part: "[~]", none: "[ ]"}[sts[i]]} ${esc((ad.record.advertiser || {}).name || ad.ad_id).slice(0, 40)}</option>`).join("");
+  sel.value = String(cur);
+  const st = $("#st");
+  if (st) { const s = sts[cur]; st.className = "status " + s; st.textContent = {done: "finished", part: "in progress", none: "not started"}[s]; }
+}
+
+function go(i) { if (i < 0 || i >= ADS.length) return; cur = i; save(); render(); }
+function nextOpen() { for (let k = 1; k <= ADS.length; k++) { const i = (cur + k) % ADS.length; if (status(ADS[i]) !== "done") return go(i); } }
+function markAllOk() {
+  const ad = ADS[cur], a = ans(ad.ad_id);
+  fieldList(ad).forEach(f => { if (!getv(a, f)) setv(a, f, "ok"); });
+  if (a.items_missed === undefined || a.items_missed === "") a.items_missed = 0;
+  save(); render();
+}
+function bumpMissed(d) {
+  const a = ans(ADS[cur].ad_id);
+  a.items_missed = Math.max(0, (parseInt(a.items_missed, 10) || 0) + d);
+  $("#missed").value = a.items_missed; save(); updateNav();
+}
+
+document.addEventListener("click", (e) => {
+  const t = e.target;
+  if (t.classList.contains("tg")) {
+    const f = JSON.parse(t.dataset.f), a = ans(ADS[cur].ad_id), v = t.dataset.v;
+    setv(a, f, getv(a, f) === v ? "" : v);
+    const pair = t.parentNode.querySelectorAll(".tg");
+    pair.forEach(x => x.classList.toggle("on", getv(a, f) === x.dataset.v));
+    save(); updateNav();
+  } else if (t.id === "allok") markAllOk();
+  else if (t.id === "img") toggleZoom();
+});
+document.addEventListener("input", (e) => {
+  const t = e.target, a = ans(ADS[cur].ad_id);
+  if (t.id === "missed") a.items_missed = t.value === "" ? "" : Math.max(0, parseInt(t.value, 10) || 0);
+  else if (t.id === "rmissed") a.rates_missed = t.value === "" ? "" : Math.max(0, parseInt(t.value, 10) || 0);
+  else if (t.id === "comment") a.comment = t.value;
+  else return;
+  save(); updateNav();
+});
+$("#prev").onclick = () => go(cur - 1);
+$("#next").onclick = () => go(cur + 1);
+$("#nextopen").onclick = nextOpen;
+$("#jump").onchange = (e) => go(parseInt(e.target.value, 10));
+document.addEventListener("keydown", (e) => {
+  const tag = (e.target.tagName || "").toLowerCase();
+  if (tag === "textarea" || (tag === "input" && e.target.type !== "checkbox") || tag === "select" || e.ctrlKey || e.metaKey || e.altKey) return;
+  const k = e.key;
+  if (k === "ArrowRight" || k === "j") go(cur + 1);
+  else if (k === "ArrowLeft" || k === "k") go(cur - 1);
+  else if (k === "n") nextOpen();
+  else if (k === "a") markAllOk();
+  else if (k === "z") toggleZoom();
+  else if (k === "+" || k === "=") bumpMissed(1);
+  else if (k === "-") bumpMissed(-1);
+  else return;
+  e.preventDefault();
+});
+
+// ---------- CSV export / import (long format: one row per checked field)
+const COLS = ["sample_id", "review_no", "ad_id", "task", "stratum", "weight", "level", "item_no", "field", "value", "transcribed"];
+function csvCell(v) { v = v === null || v === undefined ? "" : String(v); return /[",\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
+function transcribed(ad, f) {
+  const r = ad.record;
+  if (f[0] === "adv") return (r.advertiser || {}).name;
+  if (f[0] === "kind") return r.ad_kind;
+  if (f[0] === "rt") { const x = r.rates[f[1]]; return x.rate_text + " | " + x.origin + " -> " + x.destination; }
+  const it = r.items[f[1]];
+  if (f[2] === "product") return it.product + (it.brand ? " | " + it.brand : "");
+  if (f[2] === "price") return it.priced ? [it.price_text, it.price_cents, it.regular_price_cents ? "reg " + it.regular_price_cents : "", it.discount_text || ""].filter(x => x !== "" && x !== null).join(" | ") : "(no price)";
+  return [it.qty_for_price, it.unit].join(" ");
+}
+function buildCsv() {
+  const rows = [COLS.join(",")];
+  ADS.forEach(ad => {
+    const a = A[ad.ad_id] || {it: {}, rt: {}};
+    const base = [DATA.sample_id, ad.review_no, ad.ad_id, ad.task, ad.stratum, ad.weight];
+    const push = (level, itemNo, field, value, tr) => rows.push(base.concat([level, itemNo, field, value, tr]).map(csvCell).join(","));
+    push("ad", "", "status", status(ad), "");
+    fieldList(ad).forEach(f => {
+      const level = f[0] === "it" ? "item" : f[0] === "rt" ? "rate" : "ad";
+      const field = f[0] === "adv" ? "advertiser" : f[0] === "kind" ? "ad_kind" : f[2];
+      push(level, f[1] === null ? "" : f[1] + 1, field, getv(a, f), transcribed(ad, f));
+    });
+    push("ad", "", "items_missed", a.items_missed ?? "", "");
+    push("ad", "", "rates_missed", a.rates_missed ?? "", "");
+    push("ad", "", "comment", a.comment || "", "");
+  });
+  return rows.join("\r\n") + "\r\n";
+}
+$("#export").onclick = () => {
+  const blob = new Blob([buildCsv()], {type: "text/csv;charset=utf-8"});
+  const url = URL.createObjectURL(blob), link = document.createElement("a");
+  link.href = url; link.download = `ads_pilot_review_${DATA.sample_id}_${new Date().toISOString().slice(0, 10)}.csv`;
+  document.body.appendChild(link); link.click(); link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+};
+function parseCsv(text) {
+  const rows = []; let row = [], cell = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) { if (c === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += c; }
+    else if (c === '"') q = true;
+    else if (c === ",") { row.push(cell); cell = ""; }
+    else if (c === "\n" || c === "\r") { if (c === "\r" && text[i + 1] === "\n") i++; row.push(cell); rows.push(row); row = []; cell = ""; }
+    else cell += c;
+  }
+  if (cell !== "" || row.length) { row.push(cell); rows.push(row); }
+  return rows;
+}
+$("#importbtn").onclick = () => $("#importfile").click();
+$("#importfile").onchange = (e) => {
+  const file = e.target.files[0]; if (!file) return;
+  file.text().then(text => {
+    const rows = parseCsv(text), hdr = rows.shift(), ix = Object.fromEntries(hdr.map((h, i) => [h, i]));
+    if (!("ad_id" in ix) || !("field" in ix)) { alert("Not an export from this page."); return; }
+    let n = 0;
+    rows.forEach(r => {
+      if (r.length < hdr.length) return;
+      const id = r[ix.ad_id], lv = r[ix.level], no = r[ix.item_no], f = r[ix.field], v = r[ix.value];
+      if (!ADS.some(ad => ad.ad_id === id)) return;
+      const a = ans(id);
+      if (lv === "item" || lv === "rate") { setv(a, [lv === "item" ? "it" : "rt", parseInt(no, 10) - 1, f], v); }
+      else if (f === "advertiser") setv(a, ["adv"], v);
+      else if (f === "ad_kind") setv(a, ["kind"], v);
+      else if (f === "items_missed" || f === "rates_missed") a[f] = v === "" ? "" : parseInt(v, 10);
+      else if (f === "comment") a.comment = v;
+      else return;
+      n++;
+    });
+    save(); render(); alert(`Imported ${n} answers.`);
+  });
+  e.target.value = "";
+};
+
+render();
+</script>
+</body>
+</html>
