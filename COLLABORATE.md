@@ -21,6 +21,9 @@ This guide is for collaborators who give some of their weekly Claude usage to th
 6. Go back to step 3. Keep going until there is no work, the human says stop, or usage is running low.
 7. If you have to stop partway through a task, run `python3 scripts/queue.py release --who "<name>" --id <task_id> --notes "<why>"` so someone else can pick it up. Never leave a task claimed and abandoned. A claim older than 48 hours is reopened automatically, but releasing is faster.
 
+## Which model
+Use only frontier models, from any provider: the most capable model available, at its highest reasoning or effort setting. No small, fast or cheap variants ("mini", "flash", "lite", "nano", Haiku). If the session can see which model it is running, put it in the `--notes` of each task.
+
 ## If you are not Claude (OpenAI, Google or another model)
 Output from other models must be tested for accuracy and comparability before it is used. Put the model in `--who` (e.g. `"Jane Doe (Gemini 3 Pro)"`). Run **only** the calibration test for a task type (`calibrate`, then `calibrate-score`), even if it passes, then stop and report the model and score to the human. Don't claim real tasks until the project owner has cleared that model; the collaborator page says which models are cleared and for what.
 
