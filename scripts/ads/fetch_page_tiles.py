@@ -1,0 +1,257 @@
+"""Fetch whole newspaper pages as an overview plus overlapping tiles, for an ads_page task (rate-limited, ~1 request/s).
+
+python3 -I scripts/ads/fetch_page_tiles.py PARAMS.json OUTDIR [--grid COLSxROWS] [--min-scale 0.8]
+python3 -I scripts/ads/fetch_page_tiles.py --zoom PAGE_ID X0 Y0 X1 Y1 PARAMS.json OUTDIR   (fractions of the PAGE)
+
+PARAMS.json: {"task_id": ..., "pages": [{"page_id": ..., "iiif_base": "https://tile.loc.gov/image-services/iiif/service:...",
+              "lccn": ..., "pub_date": "YYYY-MM-DD", "page_seq": N, ...}, ...]}
+
+For each page writes OUTDIR/<page_id>/:
+  overview.jpg      whole page, long side 1600 px, page-fraction grid every 0.05 (labels every 0.1)
+  tile_r<R>c<C>.jpg one tile per grid cell (R, C from 1), overlapping by ~8%; page-fraction ticks on every edge
+                    (every 0.01, labelled every 0.05) and the tile's extent printed in the top-left corner
+  tiles.json        native page size, grid, and each tile's page-fraction box, "core" box and scale
+  zoom<N>.jpg       made by --zoom; same edge ticks
+The grid is the smallest one whose tiles are at most 2000/min_scale native px on the long side, so tiles are
+shown at native resolution or downscaled by at most min_scale (default 0.8). The server is never asked to upscale:
+a region smaller than 2000 px is requested at native size ("full") and enlarged locally only for viewing.
+If the batch id 404s (LoC reissued it as _ver02, _ver03, ...), later versions are tried, as in fetch_crops.py.
+"""
+import json, math, os, re, sys, time, urllib.error, urllib.request
+
+UA = {"User-Agent": "newspaper-scans-research (github.com/captgouda24/Newspaper-scans)"}
+MAX_PX = 2000      # long side of a saved tile or zoom
+OVERLAP = 0.08     # overlap between neighbouring tiles, as a fraction of tile size
+OVERVIEW_PX = 1600
+_last = [0.0]
+
+
+def throttle():
+    dt = time.time() - _last[0]
+    if dt < 1.0:
+        time.sleep(1.0 - dt)
+    _last[0] = time.time()
+
+
+def get(url, tries=5, as_json=False):
+    for k in range(tries):
+        throttle()
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=120) as r:
+                b = r.read()
+            return json.loads(b) if as_json else b
+        except urllib.error.HTTPError as e:
+            if 400 <= e.code < 500 and e.code not in (408, 429):
+                print(f"  HTTP {e.code}, not retrying: {url}", file=sys.stderr)
+                return None
+            wait = 5 * (2 ** k)
+            print(f"  retry {k+1} in {wait}s: {e}", file=sys.stderr)
+            time.sleep(wait)
+        except Exception as e:
+            wait = 5 * (2 ** k)
+            print(f"  retry {k+1} in {wait}s: {e}", file=sys.stderr)
+            time.sleep(wait)
+    return None
+
+
+def resolve_service(base):
+    """Return (service_url, (W, H), note). Tries reissued batch versions if the given one is gone."""
+    d = get(base + "/info.json", as_json=True)
+    if d:
+        return base, (d["width"], d["height"]), ""
+    m = re.search(r"(batch_[a-z0-9_]+?_ver)(\d\d)", base)
+    if m:
+        for v in range(int(m.group(2)) + 1, int(m.group(2)) + 4):
+            alt = base.replace(m.group(0), f"{m.group(1)}{v:02d}")
+            d = get(alt + "/info.json", tries=2, as_json=True)
+            if d:
+                return alt, (d["width"], d["height"]), (f"batch reissued as {m.group(1)}{v:02d}: check the page is the right one "
+                                                         "(paper, date, page number)")
+    return None, None, "fetch failed"
+
+
+def n_tiles(native, limit):
+    n = 1
+    while native / (n - (n - 1) * OVERLAP) > limit:
+        n += 1
+    return n
+
+
+def spans(n):
+    """n overlapping [a, b] intervals covering [0, 1]; plus non-overlapping 'core' intervals (split at overlap midpoints)."""
+    w = 1 / (n - (n - 1) * OVERLAP)
+    step = w * (1 - OVERLAP)
+    iv = [(min(i * step, 1 - w), min(i * step + w, 1.0)) for i in range(n)]
+    iv[-1] = (1 - w, 1.0)
+    core = []
+    for i, (a, b) in enumerate(iv):
+        lo = 0.0 if i == 0 else (iv[i - 1][1] + a) / 2
+        hi = 1.0 if i == n - 1 else (b + iv[i + 1][0]) / 2
+        core.append((lo, hi))
+    return iv, core
+
+
+def fetch_region(svc, dims, box, path, label=True):
+    """Fetch page-fraction box (x0, y0, x1, y1) at native resolution (downscaled only if > MAX_PX). Returns scale or None."""
+    x0, y0, x1, y1 = box
+    W, H = dims
+    nw, nh = (x1 - x0) * W, (y1 - y0) * H
+    native = max(nw, nh)
+    size = f"!{MAX_PX},{MAX_PX}" if native > MAX_PX else "full"
+    scale = min(1.0, MAX_PX / native)
+    url = f"{svc}/pct:{100*x0:.4f},{100*y0:.4f},{100*(x1-x0):.4f},{100*(y1-y0):.4f}/{size}/0/default.jpg"
+    b = get(url)
+    if b is None:
+        return None
+    with open(path + ".part", "wb") as f:
+        f.write(b)
+    os.replace(path + ".part", path)
+    if label:
+        annotate(path, box)
+    return round(scale, 3)
+
+
+def annotate(path, box, min_long=1200):
+    """Enlarge small images locally for viewing, then draw page-fraction ticks on all edges. Needs Pillow (skipped if absent)."""
+    try:
+        from PIL import Image, ImageDraw, ImageFont
+    except ImportError:
+        return
+    im = Image.open(path).convert("RGB")
+    if max(im.size) < min_long:
+        f = min_long / max(im.size)
+        im = im.resize((round(im.size[0] * f), round(im.size[1] * f)), Image.LANCZOS)
+    w, h = im.size
+    x0, y0, x1, y1 = box
+    d = ImageDraw.Draw(im)
+    F = ImageFont.load_default(size=max(14, w // 90))
+    col, lab = (255, 0, 160), (200, 0, 120)
+    for k in range(math.ceil(x0 * 100), math.floor(x1 * 100) + 1):
+        px = (k / 100 - x0) / (x1 - x0) * w
+        L = 22 if k % 5 == 0 else 9
+        d.line([(px, 0), (px, L)], fill=col, width=2)
+        d.line([(px, h - L), (px, h)], fill=col, width=2)
+        if k % 5 == 0:
+            d.text((px + 3, L - 4), f"{k/100:.2f}", fill=lab, font=F)
+            d.text((px + 3, h - L - F.size - 2), f"{k/100:.2f}", fill=lab, font=F)
+    for k in range(math.ceil(y0 * 100), math.floor(y1 * 100) + 1):
+        py = (k / 100 - y0) / (y1 - y0) * h
+        L = 22 if k % 5 == 0 else 9
+        d.line([(0, py), (L, py)], fill=col, width=2)
+        d.line([(w - L, py), (w, py)], fill=col, width=2)
+        if k % 5 == 0:
+            d.text((L + 2, py + 2), f"{k/100:.2f}", fill=lab, font=F)
+            d.text((w - L - 3 * F.size, py + 2), f"{k/100:.2f}", fill=lab, font=F)
+    txt = f"x {x0:.3f}-{x1:.3f}  y {y0:.3f}-{y1:.3f}"
+    d.rectangle([30, 30, 40 + len(txt) * F.size * 0.6, 36 + F.size + 6], fill=(255, 255, 255))
+    d.text((35, 33), txt, fill=lab, font=F)
+    im.save(path, quality=90)
+
+
+def overview(svc, path):
+    b = get(f"{svc}/full/!{OVERVIEW_PX},{OVERVIEW_PX}/0/default.jpg")
+    if b is None:
+        return False
+    with open(path, "wb") as f:
+        f.write(b)
+    try:
+        from PIL import Image, ImageDraw, ImageFont
+    except ImportError:
+        return True
+    im = Image.open(path).convert("RGB")
+    w, h = im.size
+    d = ImageDraw.Draw(im)
+    F = ImageFont.load_default(size=20)
+    for k in range(21):
+        v = k / 20
+        c = (0, 120, 255) if k % 2 == 0 else (160, 205, 255)
+        d.line([(v * w, 0), (v * w, h)], fill=c, width=1)
+        d.line([(0, v * h), (w, v * h)], fill=c, width=1)
+        if k % 2 == 0 and k < 20:
+            d.text((v * w + 2, 2), f"{v:.1f}", fill=(255, 0, 255), font=F)
+            d.text((2, v * h + 2), f"{v:.1f}", fill=(255, 0, 255), font=F)
+    im.save(path, quality=88)
+    return True
+
+
+def page_by_id(P, pid):
+    for p in P["pages"]:
+        if p["page_id"] == pid:
+            return p
+    sys.exit(f"page {pid} not in params")
+
+
+def main():
+    args = sys.argv[1:]
+    zoom, grid, min_scale = None, None, 0.8
+    if args and args[0] == "--zoom":
+        zoom = (args[1], tuple(map(float, args[2:6])))
+        args = args[6:]
+    if "--grid" in args:
+        i = args.index("--grid"); grid = tuple(map(int, args[i + 1].lower().split("x"))); del args[i:i + 2]
+    if "--min-scale" in args:
+        i = args.index("--min-scale"); min_scale = float(args[i + 1]); del args[i:i + 2]
+    params, out = args
+    P = json.load(open(params))
+    if zoom:
+        pid, box = zoom
+        x0, y0, x1, y1 = box
+        if not (0 <= x0 < x1 <= 1 and 0 <= y0 < y1 <= 1):
+            sys.exit("zoom box must be page fractions with x0 < x1, y0 < y1")
+        pdir = os.path.join(out, pid)
+        os.makedirs(pdir, exist_ok=True)
+        meta_path = os.path.join(pdir, "tiles.json")
+        if os.path.exists(meta_path):
+            m = json.load(open(meta_path)); svc, dims = m["service"], tuple(m["native_size"])
+        else:
+            svc, dims, note = resolve_service(page_by_id(P, pid)["iiif_base"])
+            if not svc:
+                print("FAILED"); return
+        n = len([f for f in os.listdir(pdir) if f.startswith("zoom")]) + 1
+        path = os.path.join(pdir, f"zoom{n}.jpg")
+        sc = fetch_region(svc, dims, box, path)
+        if sc is not None:
+            log = os.path.join(pdir, "zooms.json")
+            z = json.load(open(log)) if os.path.exists(log) else []
+            z.append({"file": f"zoom{n}.jpg", "box": list(box), "scale": sc})
+            json.dump(z, open(log, "w"), indent=1)
+        print(f"{path}  (scale {sc})" if sc is not None else "FAILED")
+        return
+    os.makedirs(out, exist_ok=True)
+    index = {}
+    for p in P["pages"]:
+        pid = p["page_id"]
+        pdir = os.path.join(out, pid)
+        os.makedirs(pdir, exist_ok=True)
+        meta_path = os.path.join(pdir, "tiles.json")
+        if os.path.exists(meta_path) and json.load(open(meta_path)).get("complete"):
+            index[pid] = "ok"; print(f"{pid}: already fetched"); continue
+        svc, dims, note = resolve_service(p["iiif_base"])
+        if not svc:
+            index[pid] = "fetch_failed"; print(f"{pid}: FAILED (info.json)"); continue
+        W, H = dims
+        limit = MAX_PX / min_scale
+        nc, nr = grid if grid else (n_tiles(W, limit), n_tiles(H, limit))
+        xs, xcore = spans(nc)
+        ys, ycore = spans(nr)
+        ok = overview(svc, os.path.join(pdir, "overview.jpg"))
+        tiles = []
+        for r in range(nr):
+            for c in range(nc):
+                box = (xs[c][0], ys[r][0], xs[c][1], ys[r][1])
+                name = f"tile_r{r+1}c{c+1}.jpg"
+                sc = fetch_region(svc, dims, box, os.path.join(pdir, name))
+                ok = ok and sc is not None
+                tiles.append({"file": name, "row": r + 1, "col": c + 1, "box": [round(v, 4) for v in box],
+                              "core": [round(xcore[c][0], 4), round(ycore[r][0], 4), round(xcore[c][1], 4), round(ycore[r][1], 4)],
+                              "scale": sc, "fetched": sc is not None})
+        meta = {"page_id": pid, "service": svc, "native_size": [W, H], "grid": [nc, nr], "overlap": OVERLAP,
+                "tiles": tiles, "note": note, "complete": ok}
+        json.dump(meta, open(meta_path, "w"), indent=1)
+        index[pid] = "ok" if ok else "partial"
+        print(f"{pid}: {W}x{H} grid {nc}x{nr}, tile scale {min(t['scale'] or 1 for t in tiles):.2f} {'ok' if ok else 'SOME FAILED'} {note}")
+    json.dump(index, open(os.path.join(out, "index.json"), "w"), indent=1)
+
+
+main()
