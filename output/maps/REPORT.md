@@ -1,5 +1,54 @@
 # Maps workstream report (Harrisburg test region)
 
+## Round 4: AAA 1916 roads and RM 1912 rail/interurbans on the same core grid (2026-12-05)
+
+**What ran.** Fresh subagents ran 32 more shards, at 4 tiles per agent:
+- AAA "Main traveled routes through Pennsylvania" 1916 (LoC 73693017, sheet 1): 16 tiles, 1,703 road edges, about 80% high confidence.
+- Rand McNally Library Atlas 1912, PA Eastern Section: 16 tiles, 856 steam and 183 electric edges.
+
+All 91 manifest rows are now done.
+
+**Totals now.**
+- `data/maps/edges_observed.csv`: 12,103 observations.
+- `data/maps/towns.csv`: 1,993 towns.
+- `data/maps/panel_edges.csv.gz`: the yearly panel.
+- Road observations exist for 1910, 1915, 1916 (Blue Book and AAA map), 1917, 1920, 1923, 1924 and 1926.
+- Steam-rail observations: Atack 1898, 1903 and 1911, plus maps for 1912 and 1924.
+- Interurban observations: 1912 and 1924.
+
+**Accuracy.**
+
+| Check | Result |
+|---|---|
+| RM 1912 steam rail vs Atack 1911 (477 scorable edges) | precision 0.93, recall 0.59 |
+| RM 1924 steam rail vs Atack 1911 | precision 0.90, recall 0.56 |
+| AAA 1916 vs Blue Book 1916 (140 pairs) | direct recall 65%; connected within 20% 84% |
+| Steam rail, RM 1912 vs RM 1924 (507 common towns) | 388 pairs in both; 45 only in 1912; 37 only in 1924 |
+| Interurbans, 1912 vs 1924 (132 common towns) | 70 in both; 31 only in 1912; 19 only in 1924 |
+| Roads, AAA 1916 vs AAA 1924 (774 common towns) | 637 in both; 212 only in 1916; 158 only in 1924 |
+
+**Reading the comparison rows.**
+- Pairs found on only one map combine real openings and closings with reading misses. Recall is about 60–75% per map, and adjacency changes when a newer map names an intermediate town.
+- These pairs are listed in `output/maps/cmp_*.csv` as leads to check, not as findings.
+- Repeat agreement between two independent readings of maps 8–12 years apart is about 85–90% for rail. That is an upper bound on how much true change these maps can detect.
+
+**Measured usage.** 88 shards with harness token counts.
+- At 4 tiles per agent, a map tile costs 44k–61k tokens, against 100k–153k for 1 tile per agent.
+- Per edge: AAA 1916 about 470 tokens; RM 1912 rail about 950.
+
+**Process issues.**
+- Agents running in parallel overwrote each other's helper scripts in the shared scratchpad. No outputs were lost.
+- The coordinating session's interim commits picked up some outputs before their agent had finished. Each agent confirmed that the committed content matched its final file.
+- One agent's attempt to edit a neighbouring tile was blocked by the permission check. The runbook (`work/README_shards.md`) already says to keep temporary files in the shard's own folder and to edit only the shard's own output.
+
+**Not done yet.**
+- Owner hand checks (samples in `output/maps/handcheck/`).
+- The RM western sheet (west of Harrisburg).
+- AAA 1917/1919.
+- A reconciliation step that uses map-to-map disagreement to build a "consensus" edge set.
+
+---
+
 ## Round 3: more years, AAA 1924 surface map, 1924 rail and interurbans (2026-12-05)
 
 **What ran.** Fresh subagents ran 40 more shards (all 59 manifest rows are now done):
