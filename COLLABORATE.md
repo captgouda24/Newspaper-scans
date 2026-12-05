@@ -14,6 +14,7 @@ This guide is for collaborators who give some of their weekly Claude usage to th
    - If it prints `CALIBRATION NEEDED` for a task type, calibrate first (see "Testing" below), then claim again.
    - If it prints `NO WORK OPEN`, tell the human and stop. That is normal: bulk work opens only after the pilot has been validated.
    - Otherwise it prints JSON with the task id, its parameters, the instruction file to follow (`work/types/<type>.md`) and the results folder name.
+   - If the parameters include a `"setup"` command, run it from the repository root before reading the instruction file. Don't commit the files it fetches.
 4. Follow that instruction file exactly. Don't change prompts, schemas or models, because everyone's output must be comparable. Write outputs to a local folder.
 5. Run `python3 scripts/queue.py done --who "<name>" --id <task_id> --results <folder> --items <number of items processed> --notes "<problems, if any>"`.
    This pushes the results to the `queue-state` branch.
@@ -23,7 +24,7 @@ This guide is for collaborators who give some of their weekly Claude usage to th
 ## Testing: transcribe known items first, then compare
 Each task type gets a calibration set: a small batch whose correct answers were checked by hand, kept in `work/gold/<type>/`.
 1. Run `python3 scripts/queue.py calibrate --who "<name>" --type <type>`. It prints a work folder and a parameter file, just like a claim.
-2. Do the calibration batch exactly as you would a real task, following `work/types/<type>.md`.
+2. If the calibration parameters include a `"setup"` command, run it from the repository root first (it fetches that type's instruction file and scripts; don't commit them). Then do the calibration batch exactly as you would a real task, following `work/types/<type>.md` and any `note` in the parameters.
    - Don't look at the answers in `work/gold/<type>/answers/`. Looking defeats the test.
 3. Run `python3 scripts/queue.py calibrate-score --who "<name>" --type <type> --results <your output folder>`.
    - It compares your output with the known answers field by field and prints the accuracy.
