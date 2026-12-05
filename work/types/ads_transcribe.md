@@ -1,0 +1,87 @@
+# Task type `ads_transcribe`: transcribe newspaper ads into structured records
+
+Version: v1 (2026-12-05). The version string goes into every output record. Don't edit this file in a collaborator session: everyone's output must be comparable.
+
+## What a task is
+A task is a list of about 25 ad regions. Each region was detected on a Chronicling America page by the Library of Congress's Newspaper Navigator. Your session reads each ad image and writes one JSON record per ad, following the schema below. A pilot task takes roughly 30–60 minutes.
+
+## Steps
+1. Save the `params` JSON printed by `queue.py claim` to a file, e.g. `/tmp/task/params.json`.
+2. Fetch the crops (rate-limited; at most about 1 request per second to tile.loc.gov):
+   `python3 -I scripts/ads/fetch_crops.py /tmp/task/params.json /tmp/task/crops`
+   This writes `crops/<ad_id>.jpg` plus `crops/index.json`. If some crops fail after retries, they are listed as `"fetch_failed"`. Record those ads with `legible: "no"` and the note `fetch failed`.
+3. Look at each crop image, one at a time, and write its record to `/tmp/task/out/<ad_id>.json`.
+   - If the type is too small to read with confidence, fetch a zoomed piece of the ad:
+     `python3 -I scripts/ads/fetch_crops.py --zoom <ad_id> <x0> <y0> <x1> <y1> /tmp/task/params.json /tmp/task/crops`
+     The coordinates are fractions (0–1) of the crop. Use zooms freely for price columns and small print.
+   - The `ocr_hint` field in params is the Library of Congress's existing OCR. It's noisy and has no punctuation. Use it only to find words; never copy a price from it without seeing it in the image.
+4. Validate, and fix anything reported:
+   `python3 -I scripts/ads/validate.py /tmp/task/params.json /tmp/task/out`
+5. Finish:
+   `python3 scripts/queue.py done --who "<name>" --id <task_id> --results /tmp/task/out --items <number of ads> --notes "<problems>"`
+   Put in the notes anything a reviewer should know: ads cut off by the detector, recurring abbreviations you weren't sure about, ads that span two boxes.
+
+## Transcription rules
+- **Transcribe what is printed; never infer.** If a price, name or town is not legible, use `null` and say so in `notes`. A wrong value is worse than a missing one.
+- **Never guess a missing digit.** "1?c" is `price_text: "1?c"` with `price_cents: null`.
+- **One item per priced product line.** Unpriced product mentions are not items; leave them out.
+- **Prices:**
+  - `price_text` is verbatim as printed, e.g. "3 for 25c", "$1.19", "10c lb", "two for 5 cents".
+  - `price_cents` is the number of cents in that price as a number: "$1.19" → 119; "3 for 25c" → 25; "2 1/2c" → 2.5.
+  - `qty_for_price` is how many units that price buys: "3 for 25c" → 3; "10c lb" → 1; "$1.19" → 1.
+  - `unit` is the unit the quantity is in, normalized to: lb, oz, doz, each, pair, yd, gal, qt, pt, bu, bbl, sack, can, pkg, box, bar, bottle, loaf, ton, cwt, set, suit, pc, other. If the unit isn't stated, use "each" for countable goods; otherwise use null.
+  - `size_text` holds pack size or weight if printed separately, e.g. "24-lb sack", "No. 2 can".
+  - `regular_price_cents` holds a crossed-out, "regular" or "was" price when printed.
+  - For a range ("$10 to $25"), set `price_cents` to the low end, `price_high_cents` to the high end, and `is_range: true`.
+  - For a discount rather than a price ("1/4 off", "20% discount"), add the item with `price_cents: null` and `discount_text` set.
+- **Brands:**
+  - `brand` is any brand or trade name attached to the product ("Arbuckle's", "Gold Medal", "Coca-Cola", "Uneeda").
+  - `branded: true` if there is a brand; `false` for generic goods ("granulated sugar", "No. 1 potatoes", "men's shoes").
+- **Advertiser:** the business placing the ad. `town` and `state` are filled only if printed in the ad; don't infer them from the paper's town. Put street addresses verbatim in `address_text`.
+- **`ad_kind` (choose one):**
+  - `retail_store`: a local store selling goods
+  - `mail_order`: catalog or order-by-mail
+  - `manufacturer_brand`: national brand advertising with no local seller named
+  - `patent_medicine`
+  - `services`: professional, repair, undertaker, hotel, restaurant
+  - `real_estate`
+  - `transport_travel`
+  - `bank_finance`
+  - `entertainment`
+  - `auction_or_public_sale`
+  - `legal_notice`
+  - `classified`: small want ads
+  - `other`
+  - `not_an_ad`: the box is news, a table or a picture
+- **Market reports:** a local market-price table in the box (prices paid for wheat, eggs and so on) is `not_an_ad`. Set `contains_market_table: true` and don't transcribe it here; it's a separate task type.
+- **Overall flags:** `legible` is "yes", "partly" or "no". `cut_off: true` if the box clearly cuts through the ad.
+
+## Output schema (one JSON object per ad; `validate.py` enforces it)
+```json
+{
+  "schema": "ads_transcribe/v1",
+  "ad_id": "string (from params)",
+  "lccn": "string", "pub_date": "YYYY-MM-DD", "page_seq": 0,
+  "legible": "yes|partly|no", "cut_off": false,
+  "ad_kind": "retail_store|...|not_an_ad",
+  "contains_market_table": false,
+  "has_prices": true,
+  "advertiser": {"name": "string|null", "address_text": "string|null", "town": "string|null", "state": "string|null",
+                 "branch_or_chain": false, "phone_text": "string|null"},
+  "sale_dates_text": "string|null",
+  "items": [
+    {"text": "the item's line as printed (short)", "product": "generic product, lower case (e.g. 'sugar, granulated')",
+     "brand": "string|null", "branded": false,
+     "price_text": "string", "price_cents": 0, "price_high_cents": null, "is_range": false,
+     "qty_for_price": 1, "unit": "lb", "size_text": "string|null",
+     "regular_price_cents": null, "discount_text": null, "legible": "yes|partly"}
+  ],
+  "notes": "string",
+  "transcriber": {"who": "collaborator name", "model_note": "model shown in your session, if visible", "zoom_used": false}
+}
+```
+
+## Self-checks before `done`
+- Every ad in params has exactly one output file, including illegible ads and ads whose fetch failed.
+- `has_prices` is true exactly when `items` is non-empty.
+- Re-read the 3 items with the largest `price_cents` in the task against the image at zoom. Decimal-point errors ($1.25 read as $125, or 12½c read as 125c) are the most damaging mistake.

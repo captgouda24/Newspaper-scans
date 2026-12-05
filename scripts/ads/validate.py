@@ -1,0 +1,50 @@
+"""Validate ads_transcribe outputs against the task params. Exit 1 if any error.
+python3 -I scripts/ads/validate.py PARAMS.json OUTDIR
+"""
+import json, os, sys, re
+KINDS = set("retail_store mail_order manufacturer_brand patent_medicine services real_estate transport_travel bank_finance entertainment auction_or_public_sale legal_notice classified other not_an_ad".split())
+UNITS = set("lb oz doz each pair yd gal qt pt bu bbl sack can pkg box bar bottle loaf ton cwt set suit pc other".split())
+params, out = sys.argv[1:3]
+P = json.load(open(params))
+errs, warns = [], []
+ids = [a["ad_id"] for a in P["ads"]]
+files = {f[:-5] for f in os.listdir(out) if f.endswith(".json")}
+for m in sorted(set(ids) - files): errs.append(f"{m}: missing output file")
+for x in sorted(files - set(ids)): errs.append(f"{x}: output file not in params")
+for aid in sorted(set(ids) & files):
+    try:
+        d = json.load(open(os.path.join(out, aid + ".json")))
+    except Exception as e:
+        errs.append(f"{aid}: invalid JSON ({e})"); continue
+    e = lambda s: errs.append(f"{aid}: {s}")
+    if d.get("schema") != "ads_transcribe/v1": e("schema must be 'ads_transcribe/v1'")
+    if d.get("ad_id") != aid: e("ad_id mismatch")
+    if d.get("legible") not in ("yes", "partly", "no"): e("legible must be yes|partly|no")
+    if d.get("ad_kind") not in KINDS: e(f"bad ad_kind {d.get('ad_kind')!r}")
+    items = d.get("items")
+    if not isinstance(items, list): e("items must be a list"); continue
+    if bool(d.get("has_prices")) != (len(items) > 0): e("has_prices must equal (items non-empty)")
+    if not isinstance(d.get("advertiser"), dict): e("advertiser must be an object")
+    if not isinstance(d.get("transcriber"), dict) or not d["transcriber"].get("who"): e("transcriber.who missing")
+    for j, it in enumerate(items):
+        w = lambda s: e(f"item {j}: {s}")
+        if not it.get("price_text") and not it.get("discount_text"): w("price_text or discount_text required")
+        pc = it.get("price_cents")
+        if pc is not None:
+            if not isinstance(pc, (int, float)) or pc < 0: w("price_cents must be a non-negative number or null")
+            elif pc > 100000: warns.append(f"{aid} item {j}: price_cents={pc} (> $1,000) - check decimal point")
+            pt = (it.get("price_text") or "").replace(",", "")
+            digits = re.findall(r"\d+(?:\.\d+)?", pt)
+            if digits and "?" not in pt:
+                vals = {float(x) for x in digits} | {float(x) * 100 for x in digits}
+                if not any(abs(v - pc) < 0.51 for v in vals) and not re.search(r"[½¼¾/]", pt):
+                    warns.append(f"{aid} item {j}: price_cents={pc} not obviously derived from price_text {pt!r}")
+        q = it.get("qty_for_price")
+        if q is not None and (not isinstance(q, (int, float)) or q <= 0): w("qty_for_price must be > 0 or null")
+        if it.get("unit") is not None and it.get("unit") not in UNITS: w(f"unit {it.get('unit')!r} not in vocabulary")
+        if not isinstance(it.get("branded"), bool): w("branded must be true/false")
+        if it.get("branded") and not it.get("brand"): w("branded=true but brand is empty")
+print(f"{len(files & set(ids))}/{len(ids)} ads present; {len(errs)} errors; {len(warns)} warnings")
+for x in errs: print("ERROR  ", x)
+for x in warns: print("WARN   ", x)
+sys.exit(1 if errs else 0)

@@ -2,7 +2,8 @@
 """Shared work queue for collaborators on Newspaper-scans.
 
 State lives on the orphan branch `queue-state` (small, separate from main):
-  tasks/tasks.csv          task_id,type,status,priority,est_minutes,params   (status: ready | held)
+  tasks/tasks.csv          task_id,type,status,priority,est_minutes,params   (status: ready | held | pilot)
+                           pilot tasks are claimed only with --pilot (the owner's own validation runs)
   claims/<task_id>.json    who claimed it, when, from which session
   done/<task_id>.json      completion record (who, when, item counts, main commit used)
   results/<type>/<task_id>/  task outputs (small JSON/CSV only; never images)
@@ -123,7 +124,7 @@ def write_status():
     by_type = {}
     for t in tasks:
         s = task_state(t)
-        d = by_type.setdefault(t["type"], {"ready": 0, "held": 0, "claimed": 0, "stale": 0, "done": 0})
+        d = by_type.setdefault(t["type"], {"ready": 0, "held": 0, "pilot": 0, "claimed": 0, "stale": 0, "done": 0})
         d[s] = d.get(s, 0) + 1
     who = {}
     for p in (WT / "done").glob("*.json"):
@@ -131,9 +132,9 @@ def write_status():
         who.setdefault(d.get("who", "?"), [0, 0])[0] += 1
         who[d.get("who", "?")][1] += int(d.get("items") or 0)
     lines = [f"# Queue status (generated {now():%Y-%m-%d %H:%M} UTC)", "",
-             "| Task type | Ready | Held | In progress | Stale claims | Done |", "|---|---:|---:|---:|---:|---:|"]
+             "| Task type | Ready | Held | Pilot (owner only) | In progress | Stale claims | Done |", "|---|---:|---:|---:|---:|---:|---:|"]
     for k, d in sorted(by_type.items()):
-        lines.append(f"| {k} | {d['ready']} | {d['held']} | {d['claimed']} | {d['stale']} | {d['done']} |")
+        lines.append(f"| {k} | {d['ready']} | {d['held']} | {d['pilot']} | {d['claimed']} | {d['stale']} | {d['done']} |")
     lines += ["", "| Collaborator | Tasks done | Items |", "|---|---:|---:|"]
     for k, (n, i) in sorted(who.items()):
         lines.append(f"| {k} | {n} | {i} |")
@@ -169,7 +170,8 @@ def cmd_claim(a):
     ensure_worktree()
     for attempt in range(8):
         tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
-        open_ = [t for t in tasks if task_state(t) in ("ready", "stale")]
+        want = ("pilot",) if a.pilot else ("ready",)
+        open_ = [t for t in tasks if t["status"] in want and task_state(t) in (t["status"], "stale")]
         if not open_:
             held = sum(1 for t in tasks if t["status"] == "held")
             print("NO WORK OPEN" + (f" ({held} tasks are held until the pilot is validated)" if held else ""))
@@ -261,6 +263,7 @@ if __name__ == "__main__":
             q.add_argument("--who", required=True)
         if name == "claim":
             q.add_argument("--type")
+            q.add_argument("--pilot", action="store_true", help="claim owner-run pilot tasks instead of open ones")
         if name in ("done", "release"):
             q.add_argument("--id", required=True)
             q.add_argument("--notes", default="")
