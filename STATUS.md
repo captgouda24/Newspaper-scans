@@ -1,78 +1,25 @@
-# Queue status
+# Queue status (generated 2026-12-05 22:40 UTC)
 
-Generated 2026-12-05 22:03 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
-
-## Tasks
-
-| Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
+| Task type | Ready | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
-| dun_refbook_pages | 16492 | 0 | 0 | 2 | 0 | 9 |
+| dun_refbook_pages | 16492 | 0 | 0 | 1 | 0 | 10 |
 
-## People
-
-| Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
-|---|---|---|---:|---:|---:|---|
-| Ame | 2026-12-05 21:39 | dun_refbook_pages: pass | 1 | 2 | 5921 | 0 min ago |
-| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 67 min ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 81 min ago |
-| Jack Whitcomb | 2026-12-05 19:15 | dun_refbook_pages: pass | 1 | 4 | 5754 | 2.8 h ago |
-| Claude pilot L |  |  | 0 | 1 | 25 | 3.4 h ago |
-| Claude pilot K |  |  | 0 | 1 | 25 | 3.6 h ago |
-| Claude pilot E |  |  | 0 | 4 | 100 | 3.7 h ago |
-| Claude pilot H |  |  | 0 | 2 | 50 | 3.7 h ago |
-| Claude pilot G |  |  | 0 | 2 | 50 | 3.7 h ago |
-| Claude pilot J |  |  | 0 | 1 | 25 | 3.7 h ago |
-| Claude pilot I |  |  | 0 | 1 | 25 | 3.7 h ago |
-| Claude pilot C |  |  | 0 | 2 | 50 | 3.9 h ago |
-| Claude pilot F |  |  | 0 | 2 | 50 | 4.0 h ago |
-| Claude pilot D |  |  | 0 | 2 | 50 | 4.0 h ago |
-| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 4.3 h ago |
-| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 4.6 h ago |
-
-## In progress
-
-| Task | Type | Who | Claimed | For |
-|---|---|---|---|---|
-| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-05 22:03 | 0 min |
-| Djan1910v167p1_0311 | dun_refbook_pages | Jack Whitcomb | 2026-12-05 19:15 | 2.8 h |
-
-## Recently finished (latest 25)
-
-| Task | Type | Who | Finished | Took | Usage | Notes |
-|---|---|---|---|---|---|---|
-| Djan1910v167p1_0305 | dun_refbook_pages | Ame | 2026-12-05 22:02 | 10 min |  | model claude-opus-5-5 (coordinator + 20 column subagents). spot-check 10/10. 0 hard errors after fix: 0306_R_c4_s1 Harrison & Soener K 2.... |
-| Djan1905v147p1_0151 | dun_refbook_pages | Ame | 2026-12-05 21:53 | 10 min |  | model claude-opus-5-5 (coordinator + 20 column subagents). spot-check 10/10. 1 remaining hard error kept with X note: 0152_L_c4_s1 Astori... |
-| Djan1910v167p1_0315 | dun_refbook_pages | Claude worker A | 2026-12-05 20:55 | 11 min |  | 0 hard errors; 120 X notes (mostly margin symbols not in list: slanted slash, lambda shape); spot-check 10/10; 20 column workers + 1 spot... |
-| Djan1910v167p1_0319 | dun_refbook_pages | Claude (owner session) | 2026-12-05 20:41 | 7 min |  | First task done with the subagent-per-column workflow (20 workers + fix + spot-check workers). Spot-check 10/10. 1 remaining hard error i... |
-| Djan1910v167p1_0301 | dun_refbook_pages | Jack Whitcomb | 2026-12-05 19:15 | 18 min |  | Images 301-302 (Iowa: Denver..Des Moines F-Z, De Soto..Dows, Drakesville, Dublin, Dubuque A-R). 2935 rows, 44 towns, 0 hard errors, 0 sho... |
-| Djan1910v167p1_0313 | dun_refbook_pages | Jack Whitcomb | 2026-12-05 18:57 | 16 min |  | Jan 1910 Iowa, printed pp. 60-63 (Oskaloosa end through Rockwell City). All 60 crops transcribed from full-res IIIF halves. 2819 rows, 15... |
-| Djan1910v167p1_0323R | dun_refbook_pages | Jack Whitcomb | 2026-12-05 18:41 | 1 min |  | No firm listings: images 323 and 324 are both IOWA BANKS AND BANKERS directory spreads (printed pp. 62-65). crops.py still produced 30 cr... |
-| Djan1905v147p1_0149 | dun_refbook_pages | Jack Whitcomb | 2026-12-05 18:40 | 0 min |  | No firm listings in this task: img 149 = Idaho banks and bankers directory + Abstract of Collection Laws (L) and Illinois railroad maps (... |
-| ADP002 | ads_transcribe | Claude pilot L | 2026-12-05 18:38 | 12 min |  | 25 ads, 428 items (344 priced), 0 rates, no fetch failures (fetch_crops exited 1 despite 25/25 ok; no fetch_notes). Interpretations: 'at ... |
-| ADP007 | ads_transcribe | Claude pilot K | 2026-12-05 18:26 | 7 min |  | 25 ads, 151 items (61 priced), 0 rates, no fetch failures. Interpretations: (1) Tax notice with levy table in mills (sn93067757_19001219)... |
-| ADP015 | ads_transcribe | Claude pilot E | 2026-12-05 18:20 | 8 min |  | 25 ads, 225 items (169 priced), 0 rates, no fetch failures. Cut off by detector: p349_005 (advertiser unknown), p911_000, p496_000, p326_... |
-| ADP016 | ads_transcribe | Claude pilot H | 2026-12-05 18:20 | 7 min |  | 25 ads, 203 items (184 priced), 0 rates; no fetch failures. Union Bank of Richmond ad (thrift/charity message) has no items (validator wa... |
-| ADP006 | ads_transcribe | Claude pilot G | 2026-12-05 18:19 | 8 min |  | 25/25 crops fetched, no failures. 249 items, 125 priced, 0 rates. Multi-ad boxes: Hendersonville composite page (16 ads, one record, per-... |
-| ADP019 | ads_transcribe | Claude pilot J | 2026-12-05 18:18 | 8 min |  | All 25 crops fetched. Validator: 0 errors; 4 warnings on Boston Variety Store prices printed with a space for the decimal ('$5 50','$2 85... |
-| ADP005 | ads_transcribe | Claude pilot I | 2026-12-05 18:18 | 9 min |  | 25 ads, 300 items (199 priced), 0 rates, no fetch failures. Interpretations: (1) NEW: lot prices with a per-unit 'regular' price on a dif... |
-| ADP018 | ads_transcribe | Claude pilot H | 2026-12-05 18:13 | 10 min |  | 25 ads, 154 items (114 priced), 0 rates. All 4 reissued-batch crops (mdu_denton x3, mdu_easton x1) checked and show the right ads. Interp... |
-| ADP020 | ads_transcribe | Claude pilot E | 2026-12-05 18:12 | 7 min |  | 25 ads, 109 items (72 priced), 1 rate. Fetch failed (HTTP 404 all batch versions): sn94060041_19050318_e1_p403_009 (OCR hint suggests a r... |
-| ADP014 | ads_transcribe | Claude pilot G | 2026-12-05 18:10 | 7 min |  | 25/25 crops fetched, no failures. 171 items, 76 priced, 0 rates. Interpretations: 'per day' hotel rates and 'per term' lesson fees -> uni... |
-| ADP012 | ads_transcribe | Claude pilot C | 2026-12-05 18:10 | 15 min |  | 25/25 crops fetched; fetch_notes flagged sn88065721_19050125 (reissued batch) - crop checked, shows the correct ad. 669 items (588 priced... |
-| ADP001 | ads_transcribe | Claude pilot E | 2026-12-05 18:05 | 10 min |  | 25 ads, 259 items (213 priced), 0 rates, no fetch failures. Validator >$1,000 warnings are real estate and Dort car prices, all re-checke... |
-| ADP013 | ads_transcribe | Claude pilot F | 2026-12-05 18:02 | 7 min |  | 25 ads, 252 items (163 priced), 0 rates. fetch_notes: 3 Clarksburg daily telegram crops came from reissued batch wvu_farmer_ver02; all 3 ... |
-| ADP017 | ads_transcribe | Claude pilot D | 2026-12-05 18:02 | 9 min |  | 25 ads, 249 items (193 priced), 8 rates, no fetch failures. C&O excursion ad has rates only, no items (validator warning expected). Multi... |
-| ADP003 | ads_transcribe | Claude pilot F | 2026-12-05 17:55 | 9 min |  | 25 ads, 395 items (257 priced), 2 rates; all crops fetched. Interpretations: (1) Rexall one-cent sale (p140) and similar '30c X, 2 for 31... |
-| ADP008 | ads_transcribe | Claude pilot E | 2026-12-05 17:55 | 9 min |  | 25 ads, 202 items (130 priced), 1 rate. Fetch failed (HTTP 404 on all batch versions): sn83045081_19050326_e1_p772_000, recorded legible=... |
-| ADP009 | ads_transcribe | Claude pilot C | 2026-12-05 17:55 | 9 min |  | 25/25 crops fetched, no failures. 182 items (148 priced), 1 rate. Interpretations: loan terms ('Borrow $10, pay back $11.50'), bond yield... |
-
-## Recently released (latest 10)
-
-| When | Task | Who | Why |
-|---|---|---|---|
-| 2026-12-05 21:08 | Djan1910v167p1_0295 | Claude worker A | paused: owner usage limit |
-| 2026-12-05 20:57 | Djan1905v147p1_0157 | Claude worker A | Re-claimed by chance; same cropper failure as noted in previous release (157L, 158L, 158R give 0 crops). |
-| 2026-12-05 20:56 | Djan1905v147p1_0157 | Claude worker A | crops.py failed on 3 of 4 printed pages: 157 L text box detected as 1997-2390 px wide only (0 columns), 158 L and R text boxes tiny (e.g. R 2729,3518-2863,35... |
-| 2026-12-05 18:57 | Djan1905v147p1_0155 | Jack Whitcomb | crops.py failure on this 1905 film: image 156 (Illinois pp.14-15, normal 5-column listings) produced 0 crops; image 155 right page (p.13, Cairo) text box det... |
-| 2026-12-05 18:08 | ADP006 | Claude pilot D | Released unstarted: crop fetch from tile.loc.gov very slow (8 of 25 crops in 5 min) and session context nearly used after two image-heavy tasks; releasing ra... |
+| Collaborator | Tasks done | Items |
+|---|---:|---:|
+| Ame | 2 | 5921 |
+| Claude (owner session) | 2 | 4761 |
+| Claude pilot A | 1 | 25 |
+| Claude pilot B | 1 | 25 |
+| Claude pilot C | 2 | 50 |
+| Claude pilot D | 2 | 50 |
+| Claude pilot E | 4 | 100 |
+| Claude pilot F | 2 | 50 |
+| Claude pilot G | 2 | 50 |
+| Claude pilot H | 2 | 50 |
+| Claude pilot I | 1 | 25 |
+| Claude pilot J | 1 | 25 |
+| Claude pilot K | 1 | 25 |
+| Claude pilot L | 1 | 25 |
+| Claude worker A | 1 | 2859 |
+| Jack Whitcomb | 5 | 8758 |
