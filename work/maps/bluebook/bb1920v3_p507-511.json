@@ -1,0 +1,411 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1920_vol_3",
+  "year": 1920,
+  "volume": "Official Automobile Blue Book 1920, vol. 3",
+  "pages": [
+   507,
+   508,
+   509,
+   510,
+   511
+  ],
+  "leaf_offset": 47,
+  "prompt": "prompts/maps/bluebook_route_v1.md",
+  "extracted_by": "claude-opus-5-5",
+  "notes": "Note (a) Route 485 (Cearfoss to Williamsport, Md., 7.4 m., p. 507) not extracted here: belongs to Route 485 from the preceding shard. Route 487 (a) is included as a separate entry with variant 'a'."
+ },
+ "routes": [
+  {
+   "route": 487,
+   "origin": "Harrisburg",
+   "destination": "Altoona",
+   "total_mi": 137.4,
+   "reverse_route": 536,
+   "surface_text": "Via Clarks Ferry, Liverpool, Montgomerys Ferry, Mifflintown, Lewistown, Reidsville, Mill Creek, Huntingdon and Hollidaysburg. First 7.8 miles macadam; then a short stretch of stone thru Dauphin; shale and gravel to Liverpool; gravel to Mifflintown; balance macadam. Summary: 91.1 miles macadam; 24.9 miles gravel; 8 miles stone; 20.7 miles shale and gravel.",
+   "surface_segments": [
+    [
+     0.0,
+     7.8,
+     "macadam"
+    ],
+    [
+     7.8,
+     29.1,
+     "short stretch of stone thru Dauphin; shale and gravel to Liverpool"
+    ],
+    [
+     29.1,
+     54.1,
+     "gravel to Mifflintown"
+    ],
+    [
+     54.1,
+     137.4,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 507,
+     "state": "PA"
+    },
+    {
+     "name": "Montgomerys Ferry",
+     "cum_mi": 24.3,
+     "kind": "step",
+     "page": 507,
+     "via_other_route": true,
+     "note": "reached via Route 471 (24.3 mi, intermediate towns e.g. Dauphin, Clarks Ferry not listed here); odometer reset to 0.0 here; all later cum_mi = printed + 24.3"
+    },
+    {
+     "name": "Liverpool",
+     "cum_mi": 29.1,
+     "kind": "thru",
+     "page": 507,
+     "printed_mi": 4.8,
+     "note": "printed as 'Fork (outskirts of Liverpool)'"
+    },
+    {
+     "name": "Millerstown",
+     "cum_mi": 39.5,
+     "kind": "step",
+     "page": 508,
+     "printed_mi": 15.2
+    },
+    {
+     "name": "Thompsontown",
+     "cum_mi": 44.3,
+     "kind": "step",
+     "page": 508,
+     "printed_mi": 20.0
+    },
+    {
+     "name": "Van Dyke",
+     "cum_mi": 48.4,
+     "kind": "thru",
+     "page": 508,
+     "printed_mi": 24.1
+    },
+    {
+     "name": "Mexico",
+     "cum_mi": 50.7,
+     "kind": "step",
+     "page": 508,
+     "printed_mi": 26.4
+    },
+    {
+     "name": "Mifflintown",
+     "cum_mi": 54.1,
+     "kind": "step",
+     "page": 508,
+     "printed_mi": 29.8
+    },
+    {
+     "name": "Lewistown",
+     "cum_mi": 66.0,
+     "kind": "step",
+     "page": 508,
+     "printed_mi": 41.7
+    },
+    {
+     "name": "Burnham",
+     "cum_mi": 68.7,
+     "kind": "step",
+     "page": 508,
+     "printed_mi": 44.4
+    },
+    {
+     "name": "Yeagertown",
+     "cum_mi": 69.6,
+     "kind": "step",
+     "page": 508,
+     "printed_mi": 45.3
+    },
+    {
+     "name": "Reedsville",
+     "cum_mi": 71.7,
+     "kind": "step",
+     "page": 508,
+     "printed_mi": 47.4,
+     "note": "summary spells 'Reidsville'"
+    },
+    {
+     "name": "Belleville",
+     "cum_mi": 80.2,
+     "kind": "step",
+     "page": 508,
+     "printed_mi": 55.9
+    },
+    {
+     "name": "White Hall",
+     "cum_mi": 77.9,
+     "kind": "thru",
+     "page": 508,
+     "printed_mi": 53.6,
+     "note": "printed 'Thru White Hall 53.6' after Belleville 55.9 (clearly legible); out of order, probably a misprint for 58.6"
+    },
+    {
+     "name": "Allensville",
+     "cum_mi": 86.9,
+     "kind": "thru",
+     "page": 508,
+     "printed_mi": 62.6
+    },
+    {
+     "name": "Mill Creek",
+     "cum_mi": 96.6,
+     "kind": "step",
+     "page": 509,
+     "printed_mi": 72.3
+    },
+    {
+     "name": "Huntingdon",
+     "cum_mi": 102.1,
+     "kind": "step",
+     "page": 509,
+     "printed_mi": 77.8
+    },
+    {
+     "name": "Smithfield",
+     "cum_mi": 103.1,
+     "kind": "step",
+     "page": 509,
+     "printed_mi": 78.8
+    },
+    {
+     "name": "Alexandria",
+     "cum_mi": 110.3,
+     "kind": "step",
+     "page": 509,
+     "printed_mi": 86.0
+    },
+    {
+     "name": "Alfarata",
+     "cum_mi": 111.5,
+     "kind": "step",
+     "page": 509,
+     "printed_mi": 87.2
+    },
+    {
+     "name": "Water Street",
+     "cum_mi": 112.6,
+     "kind": "step",
+     "page": 509,
+     "printed_mi": 88.3
+    },
+    {
+     "name": "Yellow Spring",
+     "cum_mi": 117.9,
+     "kind": "step",
+     "page": 509,
+     "printed_mi": 93.6
+    },
+    {
+     "name": "Canoe Creek",
+     "cum_mi": 123.3,
+     "kind": "step",
+     "page": 509,
+     "printed_mi": 99.0
+    },
+    {
+     "name": "Frankstown",
+     "cum_mi": 128.4,
+     "kind": "step",
+     "page": 509,
+     "printed_mi": 104.1
+    },
+    {
+     "name": "Hollidaysburg",
+     "cum_mi": 130.8,
+     "kind": "step",
+     "page": 509,
+     "printed_mi": 106.5
+    },
+    {
+     "name": "Altoona",
+     "cum_mi": 137.4,
+     "kind": "step",
+     "page": 510,
+     "printed_mi": 113.1,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_increasing": false,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Mileage printed from Montgomerys Ferry (reset 0.0, 24.3 mi from Harrisburg via Route 471); converted to Harrisburg basis (113.1+24.3=137.4 = header). cum_increasing fails only because White Hall 53.6 (printed) < Belleville 55.9. Surface breakpoints Liverpool/Mifflintown taken from step mileages; stone stretch length not given so merged with shale/gravel. Printed summary (91.1 macadam + 24.9 gravel + 8 stone + 20.7 shale/gravel = 144.7) does not sum to 137.4; implied: 91.1 macadam, 25.0 gravel, 21.3 stone+shale/gravel."
+   }
+  },
+  {
+   "route": 487,
+   "variant": "a",
+   "origin": "Water Street",
+   "destination": "Altoona",
+   "total_mi": 24.9,
+   "reverse_route": 536,
+   "reverse_note": "Reverse Note (a) Route 536",
+   "surface_text": "Via Tyrone. Macadam and stone road.",
+   "surface_segments": [
+    [
+     0.0,
+     24.9,
+     "Macadam and stone road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Water Street",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 510,
+     "printed_mi": 83.4
+    },
+    {
+     "name": "Union Furnace Sta.",
+     "cum_mi": 3.3,
+     "kind": "thru",
+     "page": 510,
+     "printed_mi": 86.7,
+     "note": "railroad station crossed ('across RR at Union Furnace Sta.')"
+    },
+    {
+     "name": "Schoenberger",
+     "cum_mi": 5.6,
+     "kind": "step",
+     "page": 510,
+     "printed_mi": 89.0
+    },
+    {
+     "name": "Birmingham",
+     "cum_mi": 8.5,
+     "kind": "step",
+     "page": 510,
+     "printed_mi": 91.9
+    },
+    {
+     "name": "Tyrone",
+     "cum_mi": 9.9,
+     "kind": "step",
+     "page": 510,
+     "printed_mi": 93.3
+    },
+    {
+     "name": "Bellwood",
+     "cum_mi": 17.6,
+     "kind": "step",
+     "page": 510,
+     "printed_mi": 101.0
+    },
+    {
+     "name": "Juniata",
+     "cum_mi": 22.9,
+     "kind": "step",
+     "page": 510,
+     "printed_mi": 106.3
+    },
+    {
+     "name": "Altoona",
+     "cum_mi": 24.9,
+     "kind": "step",
+     "page": 510,
+     "printed_mi": 108.3
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Note (a) alternate of Route 487 ('Route 487 (a)'); printed mileages start at 83.4 at Water Street (main route has Water Street at 88.3 from Montgomerys Ferry); cum_mi rebased to 0 at Water Street; printed 108.3-83.4 = 24.9 = header."
+   }
+  },
+  {
+   "route": 488,
+   "origin": "Lewistown",
+   "destination": "Bellefonte",
+   "total_mi": 31.8,
+   "reverse_route": 533,
+   "surface_text": "Over the \"Seven-Mountain road\" via Yeagertown, Readsville, Potter's Mills, Center Hall and Pleasant Gap. Stone and shale road practically all the way. There are long climbs over the mountains, none of which is steep. Attractive scenery. Toll 21-30c.",
+   "surface_segments": [
+    [
+     0.0,
+     31.8,
+     "Stone and shale road practically all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Lewistown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 510
+    },
+    {
+     "name": "Burnham",
+     "cum_mi": 2.7,
+     "kind": "thru",
+     "page": 511
+    },
+    {
+     "name": "Yeagertown",
+     "cum_mi": 3.6,
+     "kind": "step",
+     "page": 511
+    },
+    {
+     "name": "Reedsville",
+     "cum_mi": 5.8,
+     "kind": "step",
+     "page": 511
+    },
+    {
+     "name": "Milroy",
+     "cum_mi": 9.6,
+     "kind": "step",
+     "page": 511
+    },
+    {
+     "name": "Potter's Mills",
+     "cum_mi": 18.0,
+     "kind": "step",
+     "page": 511
+    },
+    {
+     "name": "Center Hall",
+     "cum_mi": 23.1,
+     "kind": "step",
+     "page": 511
+    },
+    {
+     "name": "Pleasant Gap",
+     "cum_mi": 26.6,
+     "kind": "step",
+     "page": 511
+    },
+    {
+     "name": "Axemann",
+     "cum_mi": 29.6,
+     "kind": "thru",
+     "page": 511,
+     "note": "'Curve left at Axemann 29.6'"
+    },
+    {
+     "name": "Bellefonte",
+     "cum_mi": 31.8,
+     "kind": "step",
+     "page": 511,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  }
+ ]
+}

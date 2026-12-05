@@ -25,6 +25,9 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 | `work/maps/` (extraction JSON, georef GCPs/transform, intermediate edge CSVs) | <1M | n/a | pilot shard outputs; see `work/map_shards.csv` | claude/maps |
 | `output/maps/handcheck/clason1926_r1c1/` | 5.5M | n/a | 65 edge crops (derived from Rumsey scan, CC BY-NC-SA) + review sheet; `scripts/maps/09_handcheck.py` | claude/maps |
 
+| `data/raw/maps/opr/opr_bulletin41_1909_layout.txt` | 832K | `9591895d09272fc3` | pdftotext -layout of OPR Bulletin 41 (1912), https://archive.org/download/mileagecostofpub41penn/mileagecostofpub41penn.pdf (PDF sha `d7e9058e016e4c0b`), retrieved 2026-12-05 | claude/maps |
+| `data/maps/opr1909_pa_county.csv` | 8K | `5440a781c1eca434` | PA county total and improved road miles 1909 (Table 69), parsed by `scripts/maps/13_opr_b41_pa.py` with documented OCR fixes; sums 87,386.79 total / 3,364.16 improved vs printed 87,386.79 / 3,364.76 | claude/maps |
+
 ### Maps workstream files on Hugging Face (https://huggingface.co/datasets/captgouda24/newspaper-ads-data, private)
 | Path | Size | SHA-256 (prefix) | Source | Date |
 |---|---|---|---|---|
