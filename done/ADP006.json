@@ -1,0 +1,11 @@
+{
+ "task_id": "ADP006",
+ "type": "ads_transcribe",
+ "who": "Claude pilot G",
+ "claimed_at": "2026-12-05T18:10:47.470942+00:00",
+ "done_at": "2026-12-05T18:19:14.209922+00:00",
+ "session": "a9f684a2-a7d3-5f12-973a-c626433ac8e8",
+ "main_commit": "34d3c03238e2cff9360a4c0ac123798fb7ca25d8",
+ "items": 25,
+ "notes": "25/25 crops fetched, no failures. 249 items, 125 priced, 0 rates. Multi-ad boxes: Hendersonville composite page (16 ads, one record, per-item advertiser); Raleigh column (3 ads + 2 cut fragments). Classified WANT ADS column: 32 small ads + the paper's 1c/2c/3c-a-word rate header recorded as priced items (unit other). Interpretations: prize money at fiddlers' conventions not priced; '$X and up' -> price_cents X; one range covering many jewelry items -> priced once + members unpriced (F rule); overlapping range strings ($19.50-$24.95 $24.95 to $49.50) -> one range item low..high, verbatim text; old/new car prices -> regular_price_cents; hypothetical 'If we sold you 100 pounds of salt for 60 cents?' recorded as priced; conditional price '4 magazines for 18c if you subscribe' -> priced with condition in discount_text; discounts without figures ('great reduction', 'sacrifice prices', 'at your price') -> unpriced with discount_text; tube/term/day units -> other; newspaper subscription/rate boxes -> other (F). BUGGIES box has no advertiser (likely a section of a larger ad). Car prices >$1,000 verified at zoom."
+}

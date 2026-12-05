@@ -1,0 +1,81 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn91068415_19201223_e1_p408_009",
+ "lccn": "sn91068415",
+ "pub_date": "1920-12-23",
+ "page_seq": 408,
+ "legible": "partly",
+ "cut_off": false,
+ "ad_kind": "patent_medicine",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "The Crudol Company, Inc.",
+  "address_text": "1777 Broadway",
+  "town": "New York",
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "CRUDOL \"Nature's Hair Tonic\" ... At Drug Stores in 60c ... Tubes",
+   "product": "hair tonic",
+   "brand": "Crudol",
+   "branded": true,
+   "priced": true,
+   "price_text": "60c",
+   "price_cents": 60,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "other",
+   "size_text": "60c tube",
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "CRUDOL ... 30c Tubes",
+   "product": "hair tonic",
+   "brand": "Crudol",
+   "branded": true,
+   "priced": true,
+   "price_text": "30c",
+   "price_cents": 30,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "other",
+   "size_text": "30c tube",
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "CRUDOL ANTISEPTIC SHAMPOO ... 50c the Tube",
+   "product": "shampoo, antiseptic",
+   "brand": "Crudol",
+   "branded": true,
+   "priced": true,
+   "price_text": "50c the Tube",
+   "price_cents": 50,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Tube not in unit vocabulary -> other. Address faint ('1777 Broadway' read at zoom, partly legible).",
+ "transcriber": {
+  "who": "Claude pilot G",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": true
+ }
+}
