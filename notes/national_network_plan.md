@@ -26,8 +26,8 @@ That is enough to compute shortest-path transport costs between counties or town
 | Years | Source | Status / cost |
 |---|---|---|
 | 1826–1911 | Atack GIS (`InOpBy` benchmark years 1898, 1903, 1911) | Downloaded. Already a national line GIS, no cost. |
-| 1912–1920 | Donaldson–Hornbeck network database ("1830–1920, decadal"), NBER | Downloading to check whether its 1920 layer adds post-1911 lines beyond Atack. |
-| | Hornbeck–Rotemberg 2024 network database, NBER | Downloading to check its years. |
+| 1920 | Donaldson–Hornbeck network database (2015) / Hornbeck–Rotemberg (2024); identical rail layers | **Done.** The 1920 layer was hand-traced separately. 7,837 miles lie more than 1.5 km from any 1911 line, mostly TX, FL, MT, CA, OK and OR (only 72 mi in PA). They were added to Atack 1911 to form `data/national/rail_atack_1920_*`. Archives are on HF under `maps/nber/`. |
+| 1912–1919 timing | not in DH/HR (decadal) | Open. Time the 1920 additions with ICC state mileage by year, or RM 1912/1924 readings in the states concerned. |
 | 1912–1925, if DH/HR lack it | Rand McNally state maps 1912 (Library Atlas) and 1924 (Commercial Atlas), all states on Rumsey | Vision reading at about 55k tokens per tile. A 1:540k state sheet is about 40 tiles, so roughly 100M tokens per edition nationally. |
 | | Cheaper: read only tiles where ICC state mileage changed | ICC *Statistics of Railways* gives miles by state and year; reading would be restricted to states and areas with net change. |
 
@@ -70,7 +70,13 @@ That is enough to compute shortest-path transport costs between counties or town
 
 That is about 80–120M tokens for the first national version. Split as shards across co-authors, at 1–2M tokens per person per week, this needs a team effort spread over several weeks. Exact figures will be recalibrated from the manifest's measured usage.
 
-## Immediate next steps (this session)
+## Status (round 5)
+- **National rail benchmarks:** node-link networks for 1898, 1903, 1911 and 1920 (`data/national/`).
+- **Clason 1926:** all 44 sheets fetched, with automatic georeferencing and tiling per sheet (`scripts/maps/24`, `25`, `27`). The first batch was refetched after a stitching bug (the server caps tiles at 1536 px).
+- **OPR 1909 county road tables:** 16 shards queued for the whole US (`prompts/national/opr_county_v1.md`). They give county improved-road shares, used to set road costs before 1926.
+- **Market access:** for all 1,220 newspaper places, 1900–1925 (`scripts/maps/26_market_access.py`, `notes/market_access.md`). It uses rail, the dirt-road fallback, DH waterways and regional roads.
+
+## Immediate next steps (earlier list)
 1. Inspect the DH 2015 and HR 2024 network databases: years, coverage and post-1911 lines.
 2. Build a national GNIS gazetteer (all states) and national Atack node-link edges for 1898, 1903 and 1911. This is compute only.
 3. Queue national Clason 1926 state shards in the manifest (all 49 maps), then run the pilot states first.
