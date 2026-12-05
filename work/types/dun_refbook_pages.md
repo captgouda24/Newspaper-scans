@@ -1,4 +1,4 @@
-# Task type `dun_refbook_pages` (status: HELD, draft; not open)
+# Task type `dun_refbook_pages` (status: OPEN)
 
 Transcribe every firm line from a block of Dun Reference Book pages (Library of Congress scans, 1900–1924) into rows.
 
@@ -13,20 +13,20 @@ That is smaller than the "10–20 pages" first proposed. One printed page holds 
 Task params (in `queue-state:tasks/tasks.csv`, column `params`, JSON):
 
 ```json
-{"loc_id": "jan1910v167p1", "images": [300, 301], "edition_date": "1910-01", "state_hint": "IOWA"}
+{"loc_id": "jan1910v167p1", "images": [300, 301], "edition_date": "1910-01", "state_hint": "IOWA", "replicate_of": null}
 ```
+`state_hint` comes from an automatic scan of running heads and can be wrong near state boundaries: always record the state you actually see (`S|` lines). `replicate_of` is set on a few deliberate duplicate tasks used to measure agreement between transcribers; do them exactly like any other task and do not look at the other result.
 
 ## Steps
 
-1. Set up, from the repo root, with branch `claude/dun` checked out (or `main` once merged):
+1. Set up, from the repo root. The Dun files live on branch `claude/dun`; copy them into your checkout once per session (this does not change `main`, and you never push it):
    ```bash
+   git fetch -q origin claude/dun && git checkout origin/claude/dun -- scripts/dun data/dun/keys_ratings.csv data/dun/key_ratings_1910.csv work/types/dun_refbook_pages.md
    pip install -q numpy pillow
    W=work_dun/<task_id>; mkdir -p $W/crops
    for i in <images>; do python3 scripts/dun/crops.py <loc_id> $i $W/crops; done
    ```
-   - `crops.py` writes about 30 crops per image, at 50% resolution: `<loc_id>_<img>_{L,R}_c{1..5}_s{1..3}.jpg`. L and R are the printed left and right page, c is the column, s is the vertical segment.
-   - It also writes `<loc_id>_<img>_crops.json`, which gives each crop's full-resolution IIIF URL.
-   - A spread with no columns (a map, a title page, a bank list in a different layout) gives fewer or no crops. Note that with an `X|` line; it is not an error.
+   `crops.py` writes ~30 crops per image (50% resolution) named `<loc_id>_<img>_{L,R}_c{1..5}_s{1..3}.jpg` (L/R = printed left/right page, c = column, s = vertical segment) and `<loc_id>_<img>_crops.json` with each crop's full-resolution IIIF URL. A spread with no columns (map, title page, bank list in a different layout) gives fewer or no crops; note it with an `X|` line in a file named `<loc_id>_<img>_L_c1_s1.txt` containing `T|(no listings)|||||cont` and the X line, or just record it in `--notes`.
 2. First look at each image's overview, so you know where town and city headings fall:
    `https://tile.loc.gov/image-services/iiif/service:stb:stbdandb:<loc_id>:<img 4 digits>/full/pct:12.5/0/default.jpg`
 3. Go through the crops in this order: image, then L before R, then c1 to c5, then s1 to s3. View each crop with the Read tool and write its transcription to `$W/<same name>.txt`, following the PROMPT below.
@@ -96,7 +96,7 @@ Task params (in `queue-state:tasks/tasks.csv`, column `params`, JSON):
 
 `edition_date, loc_id, image, side, column, segment, line, state, town, county, town_population_if_given, banking_note, margin_trade_symbol, firm_name, line_of_trade, capital_rating_code, credit_rating_code, divided_liability_d, worth_low_usd, worth_high_usd, credit_grade, notes, check_flag`
 
-- `worth_low_usd`, `worth_high_usd` and `credit_grade` (high, good, fair or limited) are decoded from `data/dun/key_ratings_1910.csv`. That key was read from the January 1910 edition; editions with a different key need a new key file before they open.
+- `worth_low_usd`, `worth_high_usd`, `credit_grade` (high, good, fair or limited) and `key_id` are decoded from `data/dun/keys_ratings.csv` according to the edition year. The keys were read from the 1900, 1905 and 1910 editions. The codes you type are what matter; decoding can be redone later.
 - `page` (the printed page number) is not in the schema, because the microfilm images are numbered, not paged. The page is recoverable from `image` and `side`.
 
 ## Expected effort

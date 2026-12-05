@@ -13,7 +13,11 @@ R = Path(__file__).resolve().parents[2]
 ap = argparse.ArgumentParser(); ap.add_argument("task_dir"); ap.add_argument("--edition", required=True); ap.add_argument("--loc-id", required=True)
 ap.add_argument("--state", default=""); a = ap.parse_args()
 D = Path(a.task_dir)
-key = {r["capital_code"]: r for r in csv.DictReader(open(R / "data/dun/key_ratings_1910.csv"))}
+ALLK = list(csv.DictReader(open(R / "data/dun/keys_ratings.csv")))
+_e = a.edition[:7]
+_ks = [r for r in ALLK if r["editions_from"] <= _e <= r["editions_to"]] or [r for r in ALLK if r["key_id"] == "k1910"]
+KEY_ID = _ks[0]["key_id"]
+key = {r["capital_code"]: r for r in _ks}
 GR = ["high", "good", "fair", "limited"]
 def decode(cap, cred):
     if cap:
@@ -23,7 +27,8 @@ def decode(cap, cred):
         return k["worth_low_usd"], k["worth_high_usd"], (g[0] if g else ""), ("" if (not cred or g) else "credit_not_allowed_for_capital")
     if cred:
         k = key["(credit only)"]; g = [x for x in GR if k["credit_" + x] == cred]
-        return "", "", (g[0] if g else ""), ("" if g else "credit_only_not_1_to_4")
+        if not g and cred in ("1", "1½", "2", "3", "4"): g = [{"1": "high", "1½": "high", "2": "good", "3": "fair", "4": "limited"}[cred]]
+        return "", "", (g[0] if g else ""), ("" if g else "credit_only_not_valid")
     return "", "", "", ""
 pat = re.compile(r"_(\d{4})_([LR])_c(\d)_s(\d)\.txt$")
 files = sorted([f for f in D.glob("*.txt") if pat.search(f.name)], key=lambda f: (int(pat.search(f.name).group(1)), pat.search(f.name).group(2), int(pat.search(f.name).group(3)), int(pat.search(f.name).group(4))))
@@ -61,7 +66,7 @@ for f in files:
                          state=state, town=town or "(continued from previous task)", county=county, town_population_if_given=pop, banking_note=bank,
                          margin_trade_symbol=sym, firm_name=firm, line_of_trade=trade, capital_rating_code=cap, credit_rating_code=cred,
                          divided_liability_d=int("(d)" in note), worth_low_usd=lo, worth_high_usd=hi, credit_grade=grade,
-                         notes=note.replace("(d)", "").strip(" ;"), check_flag=flag))
+                         notes=note.replace("(d)", "").strip(" ;"), check_flag=flag, key_id=KEY_ID))
     if not first_f and False: pass
 seg_counts = {}
 for r in rows: seg_counts[(r["image"], r["side"], r["column"], r["segment"])] = seg_counts.get((r["image"], r["side"], r["column"], r["segment"]), 0) + 1
