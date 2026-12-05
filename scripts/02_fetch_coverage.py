@@ -94,13 +94,22 @@ def titles_in_window():
     d = pd.read_csv("data/raw/ca_titles.csv")
     fy = pd.to_datetime(d.first_issue, errors="coerce").dt.year
     ly = pd.to_datetime(d.last_issue, errors="coerce").dt.year
-    return d[(fy <= 1930) & (ly >= 1895)].lccn.tolist()
+    d = d[(fy <= 1930) & (ly >= 1895)].copy()
+    if os.environ.get("ALL_TITLES"):
+        return d.lccn.tolist()
+    # Titles with < 26 digitized issues in total can never reach 26 issues in a year: skip them
+    # (rate limit on the search API is ~20-30 requests/min). Fetch 1900-1925 overlappers first.
+    d = d[d.issue_count >= 26]
+    d["pri"] = ~((pd.to_datetime(d.first_issue, errors="coerce").dt.year <= 1925) &
+                 (pd.to_datetime(d.last_issue, errors="coerce").dt.year >= 1900))
+    return d.sort_values("pri", kind="stable").lccn.tolist()
 
 def screen():
     lccns = titles_in_window()
     done = run([(l, (l, 1895, 1930, "issue")) for l in lccns], dates_facet, f"{CK}/screen.jsonl")
     rows = []
     for l in lccns:
+        if l not in done: continue
         res = done[l]["res"] or {}
         for k, v in res.items():
             if " to " in k:
