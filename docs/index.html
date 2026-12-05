@@ -32,6 +32,11 @@ h2{font:600 20px/1.2 "Inter Tight",Inter,sans-serif;margin:28px 0 10px}
 .stat .k{color:var(--mute);font-size:13px}.stat .v{font:600 26px/1.1 "Inter Tight",Inter,sans-serif}
 .bar{height:8px;background:var(--rule);border-radius:4px;margin-top:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--go)}
 .scroll{overflow-x:auto}
+.goal{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:16px 18px;margin-top:18px}
+.goal .v{font:600 clamp(22px,3vw,30px)/1.15 "Inter Tight",Inter,sans-serif}
+.goal .k{color:var(--mute);font-size:14px}
+.goal .bar{height:14px;border-radius:7px;margin:10px 0 6px}
+.goal .bar i{min-width:3px}
 table{border-collapse:collapse;width:100%;background:var(--panel);border:1px solid var(--rule);border-radius:10px;font-size:14px}
 th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
 th{color:var(--mute);font-weight:500;font-size:13px}
@@ -46,6 +51,7 @@ a{color:var(--go)}
 <div class="band">
   <h1 id="title">Who is working now</h1>
   <p class="sub" id="sub">Loading the shared work queue&hellip;</p>
+  <div class="goal" id="goal"><div class="k">Loading progress&hellip;</div></div>
   <div class="board" id="board"></div>
   <div class="strip" id="strip"></div>
 
@@ -65,6 +71,26 @@ a{color:var(--go)}
 {
 const API = "https://api.github.com/repos/captgouda24/Newspaper-scans/contents/status.json?ref=queue-state";
 const RAW = "https://raw.githubusercontent.com/captgouda24/Newspaper-scans/queue-state/status.json";
+const TGT_API = "https://api.github.com/repos/captgouda24/Newspaper-scans/contents/docs/issue_target.json?ref=main";
+const TGT_RAW = "https://raw.githubusercontent.com/captgouda24/Newspaper-scans/main/docs/issue_target.json";
+let target = null;
+async function loadTarget() {
+  try { const r = await fetch(TGT_API, {headers: {Accept: "application/vnd.github.raw"}, cache: "no-store"}); if (!r.ok) throw 0; target = await r.json(); }
+  catch (e) { try { target = await (await fetch(TGT_RAW + "?t=" + Date.now())).json(); } catch (e2) { target = null; } }
+}
+function goal(d) {
+  const el = document.getElementById("goal");
+  if (!target || !target.core) { el.innerHTML = '<div class="k">The target number of issues has not loaded.</div>'; return; }
+  const T = target.core.issues, n = (d.issues && d.issues.issues) || 0, pg = (d.issues && d.issues.pages) || 0;
+  const pct = T ? 100 * n / T : 0;
+  const round = x => x >= 1e6 ? (x / 1e6).toFixed(2) + " million" : x.toLocaleString();
+  el.innerHTML = `<div class="k">Progress through the core period, ${target.core.from}&ndash;${target.core.to}</div>
+    <div class="v">About ${esc(round(Math.max(T - n, 0)))} newspaper issues to go</div>
+    <div class="bar"><i style="width:${Math.min(pct, 100).toFixed(3)}%"></i></div>
+    <div class="k">${n.toLocaleString()} issues started (${pg.toLocaleString()} pages) of roughly ${esc(round(T))} &middot; ${pct < 0.01 && n ? "&lt;0.01" : pct.toFixed(2)}% &middot;
+    ${target.provisional ? "the total is a provisional estimate, to be replaced by the coverage survey" : "total from the coverage survey, " + esc((target.generated || "").slice(0, 10))}.
+    Counts whole-page work only; the 500-ad pilot sample is not included.</div>`;
+}
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const ago = ts => { if (!ts) return ""; const m = (Date.now() - Date.parse(ts)) / 60000;
   return m < 1 ? "just now" : m < 120 ? Math.round(m) + " min ago" : m < 2880 ? (m/60).toFixed(1) + " h ago" : (m/1440).toFixed(1) + " d ago"; };
@@ -86,10 +112,12 @@ async function load() {
     try { d = await (await fetch(RAW + "?t=" + Date.now())).json(); }
     catch (e2) { document.getElementById("sub").innerHTML = '<span class="err">Could not load the queue status. Check your connection and reload.</span>'; return; }
   }
+  if (!target) await loadTarget();
   render(d);
 }
 
 var render = function (d) {
+  goal(d);
   const ip = d.in_progress || [];
   const humans = new Set(ip.map(c => c.who));
   document.getElementById("title").textContent = ip.length ? `${humans.size} ${humans.size === 1 ? "person" : "people"} working on ${ip.length} ${ip.length === 1 ? "task" : "tasks"}` : "Nobody is working right now";

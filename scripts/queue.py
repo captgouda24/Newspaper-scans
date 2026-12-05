@@ -149,6 +149,26 @@ def _cell(x):
     return str(x).replace("|", "/").replace("\n", " ")
 
 
+# Task types that cover whole newspaper pages; only these count toward issues done.
+WHOLE_PAGE_TYPES = {"ads_page", "market_tables"}
+
+
+def issues_done(done):
+    """Distinct newspaper issues (lccn, date, edition) and pages covered by finished whole-page tasks."""
+    issues, pages = set(), set()
+    for d in done:
+        tid = d.get("task_id") or ""
+        prm = read_json(WT / "tasks" / "params" / f"{tid}.json") or {}
+        if (d.get("type") or prm.get("type")) not in WHOLE_PAGE_TYPES:
+            continue
+        for x in prm.get("pages") or [prm]:
+            lccn, date = x.get("lccn"), x.get("pub_date") or x.get("date")
+            if lccn and date:
+                issues.add((lccn, date, str(x.get("edition") or 1)))
+                pages.add((lccn, date, str(x.get("edition") or 1), str(x.get("page_seq") or "")))
+    return {"issues": len(issues), "pages": len(pages), "counted_types": sorted(WHOLE_PAGE_TYPES)}
+
+
 def write_status():
     """STATUS.md on queue-state: counts, people, work in progress, recent finishes. Rewritten on every queue action."""
     tasks = load_tasks()
@@ -212,7 +232,7 @@ def write_status():
                  f"{d.get('done_at', '')[:16].replace('T', ' ')} | {took} | {_usage(d.get('notes'))} | {_cell(n)} |")
     rel = WT / "released" / "log.csv"
     rel_rows = [r for r in csv.reader(open(rel)) if len(r) >= 3][-10:] if rel.exists() else []
-    J = {"generated": now().isoformat(), "by_type": by_type,
+    J = {"generated": now().isoformat(), "by_type": by_type, "issues": issues_done(done),
          "people": [dict(who=w, **{k: v for k, v in q.items()}) for w, q in people.items()],
          "in_progress": [dict(task_id=c.get("task_id"), type=ttype.get(c.get("task_id"), ""), who=c.get("who"),
                               claimed_at=c.get("claimed_at"), stale=states.get(c.get("task_id")) == "stale") for c in openc],
