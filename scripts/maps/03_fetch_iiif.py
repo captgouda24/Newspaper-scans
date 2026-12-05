@@ -14,11 +14,14 @@ T = min(T, *[t.get("width", T) for t in info.get("tiles", [])]) if info.get("til
 for y in range(0, H, T):
     for x in range(0, W, T):
         w, h = min(T, W - x), min(T, H - y)
-        for k in range(4):
+        for k in range(8):
             try:
-                b = get(f"{base}/{x},{y},{w},{h}/full/0/default.jpg", 120).read(); break
-            except Exception as e: time.sleep(5 * (k + 1))
-        t = Image.open(io.BytesIO(b)).convert("RGB")
-        if t.size != (w, h): raise SystemExit(f"tile {x},{y} returned {t.size}, expected {(w, h)}")
+                b = get(f"{base}/{x},{y},{w},{h}/full/0/default.jpg", 120).read()
+                t = Image.open(io.BytesIO(b)).convert("RGB")
+                if t.size != (w, h): raise ValueError(f"tile {x},{y} returned {t.size}, expected {(w, h)}")
+                break
+            except Exception as e:
+                if k == 7: raise
+                time.sleep(5 * (k + 1))
         im.paste(t, (x, y))
 im.save(out, quality=92); print(W, H, out)
