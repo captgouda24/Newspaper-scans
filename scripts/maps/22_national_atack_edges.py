@@ -2,7 +2,7 @@
 Nodes: GNIS populated places within SNAP m of an Atack line in operation by year Y. Edges: station pairs
 connected along the network without passing another station; length = network miles (Atack geometry).
 Usage: python scripts/maps/22_national_atack_edges.py <atack zip> <gazetteer.csv.gz> <out_dir> [years=1898,1903,1911]
-Writes <out_dir>/rail_atack_<Y>_edges.csv.gz and rail_atack_<Y>_nodes.csv.gz"""
+Writes <out_dir>/rail_atack_<Y> (1920 = Atack 1911 + DH 1920 additions)_edges.csv.gz and rail_<atack|atackdh>_<Y>_nodes.csv.gz"""
 import sys, os, zipfile, tempfile, heapq, numpy as np, pandas as pd, geopandas as gpd
 from scipy.spatial import cKDTree
 zp, gz, out = sys.argv[1:4]; years = [int(y) for y in (sys.argv[4] if len(sys.argv) > 4 else "1898,1903,1911").split(",")]
@@ -12,7 +12,14 @@ A0 = gpd.read_file(f"{tmp}/RR1826-1911Modified103123.shp").to_crs(5070)
 T = pd.read_csv(gz); P = gpd.GeoSeries(gpd.points_from_xy(T.lon, T.lat), crs=4326).to_crs(5070)
 TX, TY = P.x.values, P.y.values
 for Y in years:
-    A = A0[A0.InOpBy <= Y]
+    if Y == 1920:
+        # 1920: Atack lines in operation by 1911 plus the Donaldson-Hornbeck 1920 pieces that lie > 1.5 km from
+        # any 1911 line (scripts/maps/23_dh1920_additions.py); their loose ends are joined to the nearest
+        # existing vertex within 2 km below.
+        NEW = gpd.read_file("data/national/dh1920_new_vs_1911.gpkg").to_crs(5070)
+        A = pd.concat([A0[A0.InOpBy <= 1911][["geometry"]], NEW[["geometry"]]], ignore_index=True)
+    else:
+        A = A0[A0.InOpBy <= Y]
     # vertices -> integer node keys (30 m grid); adjacency lists
     key = {}; adj = []
     def k(c):
@@ -27,6 +34,13 @@ for Y in years:
                 if u == v: continue
                 w = float(np.hypot(x2 - x1, y2 - y1)); adj[u].append((v, w)); adj[v].append((u, w))
     NX = np.array(list(key.keys()), float) * 30.0; tree = cKDTree(NX)
+    if Y == 1920:   # join dangling line ends to the nearest non-adjacent vertex within 2 km
+        ends = [u for u in range(len(adj)) if len(adj[u]) == 1]
+        for u in ends:
+            nb = {v for v, _ in adj[u]} | {u}
+            for dd, v in zip(*tree.query(NX[u], k=6, distance_upper_bound=2000)):
+                if np.isfinite(dd) and v not in nb and v < len(adj):
+                    adj[u].append((v, float(dd))); adj[v].append((u, float(dd))); break
     # attach towns to all graph nodes within SNAP
     near = tree.query_ball_point(np.c_[TX, TY], SNAP)
     owner = {}; town_nodes = {}

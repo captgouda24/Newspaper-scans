@@ -11,7 +11,7 @@ from PIL import Image
 sys.path.insert(0, "scripts/maps"); from georef_apply import Georef
 Image.MAX_IMAGE_PIXELS = None
 D, SHP, OCR = sys.argv[1:4]; slugs = sys.argv[4:]
-ST = {"newyork": ["NY"], "massachusetts_connecticut_rhodeisland": ["MA", "CT", "RI"], "maine": ["ME"],
+ST = {"newyork": ["NY"], "massachusettsconnecticutrhodeisland": ["MA", "CT", "RI"], "maine": ["ME"],
       "newhampshire_vermont": ["NH", "VT"], "newjersey_easternpennsylvania": ["NJ"], "maryland_delaware": ["MD", "DE", "DC"],
       "virginia": ["VA"], "westvirginia": ["WV"], "northcarolina": ["NC"], "southcarolina": ["SC"], "georgia": ["GA"],
       "florida": ["FL"], "pa": ["PA"], "ohio": ["OH"], "michigan": ["MI"], "indiana": ["IN"], "illinois": ["IL"],
