@@ -1,0 +1,11 @@
+{
+ "task_id": "ADP011",
+ "type": "ads_transcribe",
+ "who": "Claude pilot B",
+ "claimed_at": "2026-12-05T17:39:29.062013+00:00",
+ "done_at": "2026-12-05T17:44:15.720955+00:00",
+ "session": "a9f684a2-a7d3-5f12-973a-c626433ac8e8",
+ "main_commit": "618bba53ce70da16f9b50c6360ecf19eb557b113",
+ "items": 25,
+ "notes": "Schema v2. 0 fetch failures. 2 validator warnings left: Overland car prices $1525/$1575 (price_cents 152500/157500), confirmed at zoom. Levy's shoe ad 19000713: one box headed '30c' but line says 'All go at 90c' (print inconsistency, confirmed at zoom) - price_cents null. Box 19051011 holds 2 ads; first (left) is cut off so the record's advertiser is a partial name per the two-ad rule. 4 transport_oversample ads contain no freight/fare rates (Bush Line steamer schedule only). Multi-brand single-price lines split per brand. '35c Grade' socks treated as regular price. 'without freight charges' delivery is not a rate. Units not printed -> each per method, even for shoes/hose."
+}

@@ -1,0 +1,47 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn84026749_19101116_e1_p54_005",
+ "lccn": "sn84026749",
+ "pub_date": "1910-11-16",
+ "page_seq": 54,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "services",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "I. Haas & Co.",
+  "address_text": "1211 Pa. Ave. N. W.",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "priced": true,
+   "text": "Special $18 Suit or Overcoat",
+   "product": "suit or overcoat, men's tailor-made",
+   "brand": null,
+   "branded": false,
+   "price_text": "$18",
+   "price_cents": 1800,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Merchant tailor. Single price covers suit or overcoat. ad_kind services (tailor) - could also be retail_store. 'Washington' mentioned in text only, not as address, so town null.",
+ "transcriber": {
+  "who": "Claude pilot B",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn85035720_19100308_e2_p637_011",
+ "lccn": "sn85035720",
+ "pub_date": "1910-03-08",
+ "page_seq": 637,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "bank_finance",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": "New Bru[n]swick Loan Co.",
+  "address_text": "46 Patterson Street, Room 10, Morrison Bldg.",
+  "town": "New Brunswick",
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": "Phone 11."
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "We will gladly loan you the money you need any where from $10 to $100.",
+   "product": "loans, personal",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": "$10 to $100",
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Loan broker. '$10 to $100' is the loan amount, not a price, so the item is unpriced (amount in size_text). The 'N' in BRUNSWICK in the name is missing in the print; filled in brackets from the town line.",
+ "transcriber": {
+  "who": "Claude pilot B",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

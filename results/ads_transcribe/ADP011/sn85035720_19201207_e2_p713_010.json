@@ -1,0 +1,81 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn85035720_19201207_e2_p713_010",
+ "lccn": "sn85035720",
+ "pub_date": "1920-12-07",
+ "page_seq": 713,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Melbourn & Ritter, Auto Supplies",
+  "address_text": "77 Smith Street",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "priced": true,
+   "text": "GOODRICH N. S. SHOES 30 x 3½, $16.80",
+   "product": "tire casing, non-skid (auto 'shoe')",
+   "brand": "Goodrich",
+   "branded": true,
+   "price_text": "$16.80",
+   "price_cents": 1680,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": "30 x 3½",
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "priced": true,
+   "text": "AJAX N. S. SHOES 30 x 3½, $16.80",
+   "product": "tire casing, non-skid (auto 'shoe')",
+   "brand": "Ajax",
+   "branded": true,
+   "price_text": "$16.80",
+   "price_cents": 1680,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": "30 x 3½",
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "AUTO SUPPLIES \"The Line Complete\"",
+   "product": "auto supplies",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "'N. S. SHOES' = non-skid tire casings (auto supply store), product named accordingly.",
+ "transcriber": {
+  "who": "Claude pilot B",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

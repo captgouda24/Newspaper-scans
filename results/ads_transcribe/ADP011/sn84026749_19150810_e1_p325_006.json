@@ -1,0 +1,47 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn84026749_19150810_e1_p325_006",
+ "lccn": "sn84026749",
+ "pub_date": "1915-08-10",
+ "page_seq": 325,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Castelberg's",
+  "address_text": "935 Penna. Ave.",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": "August Vacation Sale",
+ "items": [
+  {
+   "priced": true,
+   "text": "50 CENTS A WEEK ... payments of only 50c a week on any purchases amounting to $25 or less",
+   "product": "jewelry, credit installment payment",
+   "brand": null,
+   "branded": false,
+   "price_text": "50 CENTS A WEEK",
+   "price_cents": 50,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "week",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Credit jeweler; the only price is the weekly installment. The purchase ceiling reads '$25' but the '5' is faint ('$2?'-like), so not recorded as a number.",
+ "transcriber": {
+  "who": "Claude pilot B",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}
