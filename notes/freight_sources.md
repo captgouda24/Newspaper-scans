@@ -52,3 +52,11 @@ Compiled Dec 2026. "HT rec N" = https://catalog.hathitrust.org/Record/N (full vi
 
 ## Searched, not found
 Standalone Iowa Classification/Schedule or 1888 distance-tariff pamphlet; standalone GA/NC/SC tariff pamphlets; SC reports on a free-text site; VA digital-library copy of SCC reports; NC reports on DigitalNC; railroad-issued Southern/N&W/C&O/PRR tariffs 1900–25; Senate Doc. 257 by title; any Delaware commission; distance tariffs for PA, MD, NJ, NY, WV; confirmation of SC, TN, KS, Dakota schedules.
+
+## Rates printed in newspapers (probe, Dec 2026)
+Full-text search of American Stories (article-level OCR of Chronicling America) through the Hugging Face datasets-server search API, e.g. `https://datasets-server.huggingface.co/search?dataset=biglam/AmericanStories-parquet&config=1910&split=train&query=%22freight%20rate%22`. The search ranks by words and is not a strict phrase match, so hit counts (56,141 articles for "freight rate" in 1910) overstate relevant items. loc.gov search was rate-limited at the time.
+- Town-specific rate notices occur but are sporadic. Example: Milford (Del.) Chronicle, 1910-11-25: Pennsylvania RR reduced tariff rates from Milford, effective Dec 10, listing old and new class rates to New York (first and second class).
+- Trunk-line grain rates appear in city dailies' market news. Example: New-York Tribune, 1910-06-02: wheat Buffalo to tidewater would return to 11¢/100 lb, Minneapolis to the seaboard 23½¢.
+- Commission rate orders reported as news (e.g., Oklahoma Corporation Commission proposed 19–50% cuts, San Francisco Call 1910-04-05).
+- Railroad advertisements in the sample were for passenger and steamer schedules, not freight tariffs.
+Verdict: useful to date local rate changes and to fill gaps for specific towns, not a systematic rate source. Not yet tested on the candidate states.
