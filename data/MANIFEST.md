@@ -11,3 +11,10 @@ GitHub: https://github.com/captgouda24/newspaper-scans (private). Large files: h
 ## Stored on Hugging Face
 | File | Size | Source | Date |
 |---|---|---|---|
+
+## Maps workstream (branch `claude/maps`)
+| File | Size | SHA-256 (prefix) | Source / how produced | Branch |
+|---|---|---|---|---|
+| `data/raw/maps/atack/RR1826-1911Modified103123.zip` | 16M | `884c56054b798073` | Atack, US railroad GIS 1826–1911 (version modified 2023-10-31), https://my.vanderbilt.edu/jeremyatack/data-downloads/ , retrieved 2026-12-05 | claude/maps |
+| `data/maps/atack_rr_harrisburg.gpkg` | 2.8M | `5d145e6724b207d5` | Atack segments within 150 mi of Harrisburg PA, WGS84; `scripts/maps/02_atack_region.py` | claude/maps |
+| `data/maps/gazetteer_gnis_harrisburg.csv` | 1.5M | `cde29d3a3695327e` | USGS GNIS populated places (archive 2021-08-25, includes historical names), PA MD NJ DE NY WV VA DC, within 150 mi of Harrisburg; raw state files at https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/Archive/MainDomestic/{ST}_Features_20210825.txt (PA sha `655d40d6ff545ecb`, not committed, re-downloadable); `scripts/maps/01_gazetteer.py` | claude/maps |
