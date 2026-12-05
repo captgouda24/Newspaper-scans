@@ -25,6 +25,11 @@ if cmd == "prepare":
     if spec.startswith("hf:"):
         path, crop = re.match(r"hf:(\S+) crop (\S+)", spec).groups(); x0, y0, x1, y1 = map(int, crop.split(","))
         im = Image.open(hf_file(path)); c = im.crop((x0, y0, x1, y1))
+        m = re.search(r"legend (\d+),(\d+),(\d+),(\d+)", spec)
+        if m:
+            fn = f"{d}/legend.jpg"; im.crop(tuple(map(int, m.groups()))).save(fn, quality=92); files.append(fn)
+        m = re.search(r"classes=(\S+)", spec)
+        if m: print("Surface/line classes for this map:", m.group(1).replace(",", ", "))
         # quadrants, upscaled 1.6x (the pilot read tiles this way)
         w, h = c.size; qs = {"a": (0, 0, w * 7 // 13, h * 56 // 100), "b": (w * 6 // 13, 0, w, h * 56 // 100),
                              "c": (0, h * 46 // 100, w * 7 // 13, h), "d": (w * 6 // 13, h * 46 // 100, w, h)}
