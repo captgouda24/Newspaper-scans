@@ -29,7 +29,8 @@ Each town has two layers, rail and road, plus county-centroid nodes.
 | Steam rail | Atack GIS node-link edges (`data/national/rail_atack_{1898,1903,1911}_edges.csv.gz`). Benchmark 1898 for 1900–02, 1903 for 1903–10, 1911 for 1911–19. From 1920: Atack 1911 plus the Donaldson–Hornbeck 1920 additions (`rail_atack_1920_*`, 7,837 new miles, mostly TX, FL, MT, CA, OK, OR). Unioned with steam edges from the regional map panel for year t. | 0.63¢ (DH) |
 | Road, observed | Regional panel road edges (Harrisburg region; Blue Books, AAA, Clason) that exist in year t, with surface class | dirt/unknown 23.1¢ (DH wagon). Macadam/gravel/"improved" 15¢ and hard-surfaced/concrete 12¢ are **assumptions** (see below). |
 | Road, fallback | Everywhere: each town is linked to its 6 nearest towns within 30 miles, at crow-fly × 1.25 | 23.1¢ |
-| Transshipment, rail ↔ road | at every town | 50¢ per ton (DH) |
+| Water | DH Components 0, 1, 4 (rivers, canals, sea/lake routes) | 0.49¢ (DH) |
+| Transshipment between rail, road and water | at every town (water: within 3 km of a waterway) | 50¢ per ton (DH) |
 | County centroid | linked to its 3 nearest towns, at crow-fly × 1.25 | 23.1¢ |
 
 **Improved-road costs.** Contemporary Office of Public Roads estimates put hauling on good macadam at roughly half the cost of hauling on dirt. The 15¢ and 12¢ figures are placeholders until those sources are cited and parameterized. Sensitivity runs should vary them.
@@ -46,4 +47,4 @@ The current output is therefore a first version. Rail market access is right at 
 - County populations are on historical county definitions as reported in each census, keyed to modern FIPS; centroids are modern internal points. Counties that were split are approximated.
 - Dirt-road fallback distances are crow-fly × 1.25, not real roads.
 - Interurbans are excluded from the freight network; a passenger-access variant is planned.
-- No waterways or coastal shipping yet. The DH network has them (Components 0–4); adding them is planned.
+- Waterways: DH Components 0 (navigable rivers), 1 (canals) and 4 (sea/lake routes), time-invariant, at 0.49¢ per ton-mile; towns within 3 km of a waterway get a 50¢ transshipment link. Canals abandoned before 1900 are still included (DH defines the network as of 1890), which overstates water access in a few canal corridors.

@@ -12,13 +12,16 @@ Network for year t (multimodal graph, two layers per town: rail and road):
          unimproved/unknown 23.1 c, macadam_gravel or "improved" 15 c, hard_surfaced/concrete 12 c per ton-mile.
          Everywhere (both inside and outside the panel region) a wagon fallback links each town to its 6 nearest
          towns within 30 miles at crow-fly x 1.25 x 23.1 c, so every town is reachable by dirt road.
-  transshipment between the rail and road layers of a town: 50 c.
+  water  Donaldson-Hornbeck time-invariant waterway components (0 navigable rivers, 1 canals, 4 sea/lake routes),
+         0.49 c/ton-mile; a town within 3 km of a waterway vertex gets a water-layer link. Set WATER=0 to omit.
+  transshipment between the rail, road and water layers of a town: 50 c.
   Rail and wagon costs and the transshipment charge are Donaldson & Hornbeck (2016, QJE) baseline values;
   improved-road costs are an assumption (about 35-50% below dirt; see notes/market_access.md).
 Origins are snapped to the nearest graph town within 5 km (otherwise added with wagon links).
 Destinations: county centroids (2020 Census gazetteer internal points, keyed by FIPS) linked by wagon to the
 3 nearest towns. Counties absent from a census year have population 0 in that year.
 
+DH waterways are read from $DH_ALLYEARS (folder holding Component_{0,1,4}_allyears.shp; archive maps/nber/HR2024.rar on HF).
 Usage: python scripts/maps/26_market_access.py CA_TITLES.csv OUT.csv [years=1900-1925] [states=all|PA,MD,...]
 """
 import sys, numpy as np, pandas as pd
@@ -33,6 +36,9 @@ STATES = None if len(sys.argv) <= 4 or sys.argv[4] == "all" else sys.argv[4].spl
 RAIL, WAGON, TRANS = 0.0063, 0.231, 0.50
 ROADC = {"concrete": 0.12, "hard_surfaced": 0.12, "macadam_gravel": 0.15, "improved": 0.15}
 THETAS = [1.0, 3.8, 8.22]
+import os
+WATERC = 0.0049; WATER = os.environ.get("WATER", "1") == "1"
+DHW = os.environ.get("DH_ALLYEARS", "/tmp/claude-0/s/458128740077/scratchpad/dl/nber/hr/NetworkDatabase_HR_2021/All Years")
 fwd = Transformer.from_crs(4326, 5070, always_xy=True)
 MI = 1609.344
 
@@ -79,8 +85,26 @@ own = T.county_fips5.reindex(O.node.values).values
 cfi = pd.Series(np.arange(len(C)), index=C.fips.values)
 O["own_county"] = [f if isinstance(f, str) and f in cfi.index else None for f in own]
 
-# node layout: [0,n) rail layer, [n,2n) road layer, [2n, 2n+len(C)) county centroids
-NC = len(C); N = 2 * n + NC
+# water network (time-invariant): vertices on a 300 m grid
+WE = ([], [], []); NW = 0
+if WATER:
+    import geopandas as gpd, shapely
+    wkey = {}
+    def wk(x, y):
+        kk = (int(round(x / 300)), int(round(y / 300)))
+        if kk not in wkey: wkey[kk] = len(wkey)
+        return wkey[kk]
+    for comp in (0, 1, 4):
+        for g in gpd.read_file(f"{DHW}/Component_{comp}_allyears.shp").to_crs(5070).geometry:
+            for part in getattr(g, "geoms", [g]):
+                cs = shapely.get_coordinates(part)
+                for (x1, y1), (x2, y2) in zip(cs[:-1], cs[1:]):
+                    u, v = wk(x1, y1), wk(x2, y2)
+                    if u != v: WE[0].append(u); WE[1].append(v); WE[2].append(np.hypot(x2 - x1, y2 - y1) / MI * WATERC)
+    NW = len(wkey); WXY = np.array(list(wkey.keys()), float) * 300
+    print("water vertices", NW, "edges", len(WE[0]), flush=True)
+# node layout: [0,n) rail layer, [n,2n) road layer, [2n, 2n+NC) county centroids, [2n+NC, 2n+NC+NW) water
+NC = len(C); N = 2 * n + NC + NW; W0 = 2 * n + NC
 def base_edges():
     r, c, w = [], [], []
     # transshipment
@@ -94,6 +118,11 @@ def base_edges():
     dc, ic = tree.query(C[["x", "y"]].values, k=3)
     for k in range(3):
         r += list(2 * n + np.arange(NC)); c += list(n + ic[:, k]); w += list(dc[:, k] / MI * 1.25 * WAGON + 1e-6)
+    if WATER:
+        r += list(W0 + np.array(WE[0])); c += list(W0 + np.array(WE[1])); w += list(WE[2])
+        dw, iw = cKDTree(WXY).query(T[["x", "y"]].values, distance_upper_bound=3000)
+        m = np.isfinite(dw)
+        r += list(n + np.where(m)[0]); c += list(W0 + iw[m]); w += [TRANS] * int(m.sum())
     return r, c, w
 B = base_edges()
 
@@ -121,7 +150,7 @@ rows = []
 src = np.unique(n + O.node.values)
 for t in range(Y0, Y1 + 1):
     G = graph(t)
-    D = dijkstra(G, directed=False, indices=src)[:, 2 * n:]
+    D = dijkstra(G, directed=False, indices=src)[:, 2 * n:2 * n + NC]
     Dm = pd.DataFrame(D, index=src)
     p = pop(t)
     for _, o in O.iterrows():
