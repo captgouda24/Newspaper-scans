@@ -109,6 +109,9 @@ for _, r in c.iterrows():
     rows.append(dict(center=r.center, state=r.state, pop1910_k=r.pop1910_k,
         complete=len(missing) == 0, n_missing_titles=len(missing),
         ring_continuous_1900_1925=int(cont.sum()),
+        ring_continuous_1900_1922=int((ring & dm[:, :23].all(axis=1)).sum()),
+        own_daily_years_1900_1922=int(((iss.values[own][:, :23] >= DAILY).any(axis=0)).sum()) if own.any() else 0,
+        pages_all_english_in_radius_1900_1922=int(pg.values[inr & tt.english.values][:, :23].sum()),
         best20_n=bw[20][0], best20_start=bw[20][1], best15_n=bw[15][0], best15_start=bw[15][1],
         ring_min_per_year=int(per.min()), ring_mean_per_year=round(float(per.mean()), 1), ring_max_per_year=int(per.max()),
         ring_nonenglish_continuous=int((ringx & dm.all(axis=1)).sum()),
@@ -131,6 +134,7 @@ print(S.head(15).drop(columns=["own_daily_titles", "states_continuous"]).to_stri
 
 # ---------- per-region title lists for top centers ----------
 top = [x for x in S[S.complete & (S.own_daily_years > 0)].center][:5]
+top += [x for x in ["Wilmington, Delaware", "Richmond, Virginia", "Charlotte, North Carolina", "Harrisburg, Pennsylvania"] if x not in top]
 for name in top:
     r = c[c.center == name].iloc[0]
     d = haversine_mi(r.lat, r.lon, tt.lat.values, tt.lon.values)

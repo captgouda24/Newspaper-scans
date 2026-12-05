@@ -53,6 +53,13 @@ A task is a list of about 25 ad regions. Each region was detected on a Chronicli
   - `classified`: small want ads
   - `other`
   - `not_an_ad`: the box is news, a table or a picture
+- **Transport rates (freight, express, passenger fares):** railroad, steamboat, express and interurban ads often print rates between named places, e.g. "Round trip to Atlanta $3.50" or "Freight rates on cotton to Savannah 45c per 100 lbs". Record each in `rates`, not `items`. Freight and express rates matter most; transcribe every one you see, whatever the `ad_kind`.
+  - `mode`: rail, steamboat, express, interurban or other.
+  - `kind`: freight, express or passenger.
+  - `commodity`: for freight and express; null for passengers.
+  - `rate_cents` and `unit`: unit is one of per_100lb, per_ton, per_car, per_bbl, per_bu, per_head, per_trip, other.
+  - `round_trip`, and `valid_text` (dates or limits).
+  Set `has_prices` from `items` only. An ad can have rates and no items.
 - **Market reports:** a local market-price table in the box (prices paid for wheat, eggs and so on) is `not_an_ad`. Set `contains_market_table: true` and don't transcribe it here; it's a separate task type.
 - **Overall flags:** `legible` is "yes", "partly" or "no". `cut_off: true` if the box clearly cuts through the ad.
 
@@ -75,6 +82,12 @@ A task is a list of about 25 ad regions. Each region was detected on a Chronicli
      "price_text": "string", "price_cents": 0, "price_high_cents": null, "is_range": false,
      "qty_for_price": 1, "unit": "lb", "size_text": "string|null",
      "regular_price_cents": null, "discount_text": null, "legible": "yes|partly"}
+  ],
+  "rates": [
+    {"text": "as printed (short)", "mode": "rail|steamboat|express|interurban|other", "kind": "freight|express|passenger",
+     "origin": "string|null", "destination": "string|null", "commodity": "string|null",
+     "rate_text": "string", "rate_cents": 0, "unit": "per_100lb|per_ton|per_car|per_bbl|per_bu|per_head|per_trip|other",
+     "round_trip": false, "valid_text": "string|null"}
   ],
   "notes": "string",
   "transcriber": {"who": "collaborator name", "model_note": "model shown in your session, if visible", "zoom_used": false}
