@@ -5,7 +5,8 @@ MA_o,t = sum_{d != own county} P_d,t * c_od,t^(-theta),  for theta in {1, 3.8, 8
   P_d,t  = county population, linearly interpolated between the 1900/1910/1920/1930 censuses
            (NBER cencounts, Forstall 1900-90 file).
 Network for year t (multimodal graph, two layers per town: rail and road):
-  rail   Atack national node-link edges (benchmark 1898 for t<1903, 1903 for t<1911, 1911 after), unioned with the
+  rail   Atack national node-link edges (benchmark 1898 for t<1903, 1903 for t<1911, 1911 for t<1920; from 1920 Atack 1911
+         plus the Donaldson-Hornbeck 1920 additions, data/national/rail_atack_1920_*), unioned with the
          regional panel's steam edges that exist in year t (map-read additions after 1911). Cost 0.63 c/ton-mile.
   road   regional panel road edges that exist in year t (Harrisburg region), cost by surface:
          unimproved/unknown 23.1 c, macadam_gravel or "improved" 15 c, hard_surfaced/concrete 12 c per ton-mile.
@@ -37,10 +38,10 @@ MI = 1609.344
 
 # ---- towns: national gazetteer restricted to rail towns + panel towns (+ origins added below)
 gaz = pd.read_csv("data/national/gazetteer_gnis_us.csv.gz", dtype={"county_fips5": str})
-rail = {y: pd.read_csv(f"data/national/rail_atack_{y}_edges.csv.gz") for y in (1898, 1903, 1911)}
+rail = {y: pd.read_csv(f"data/national/rail_atack_{y}_edges.csv.gz") for y in (1898, 1903, 1911, 1920)}
 panel = pd.read_csv("data/maps/panel_edges.csv.gz")
 panel = panel[panel.exists == 1].dropna(subset=["gnis_a", "gnis_b"])
-keep = set(pd.concat([rail[1911].gnis_a, rail[1911].gnis_b, panel.gnis_a, panel.gnis_b]).astype(int))
+keep = set(pd.concat([rail[1920].gnis_a, rail[1920].gnis_b, panel.gnis_a, panel.gnis_b]).astype(int))
 T = gaz[gaz.gnis_id.isin(keep)].drop_duplicates("gnis_id").reset_index(drop=True)
 
 # ---- origins: newspaper places with any issue 1900-1925
@@ -98,7 +99,7 @@ B = base_edges()
 
 def graph(t):
     r, c, w = list(B[0]), list(B[1]), list(B[2])
-    by = 1898 if t < 1903 else 1903 if t < 1911 else 1911
+    by = 1898 if t < 1903 else 1903 if t < 1911 else 1911 if t < 1920 else 1920
     R = rail[by]
     a = idx.reindex(R.gnis_a.values).values; b = idx.reindex(R.gnis_b.values).values; ok = ~(np.isnan(a) | np.isnan(b))
     r += list(a[ok].astype(int)); c += list(b[ok].astype(int)); w += list(np.maximum(R.network_mi.values[ok], 0.1) * RAIL)
