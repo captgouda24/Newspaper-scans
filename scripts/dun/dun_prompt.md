@@ -7,7 +7,8 @@ You are transcribing one crop of a column from R. G. Dun & Co.'s *Mercantile Age
 Write one line per printed entry, top to bottom, in this exact pipe format. No header, no commentary.
 
 **Every crop file starts with a `T|` line** for the town in effect at the top of the crop:
-- If the crop starts in the middle of a town's list, write `T|TOWN NAME|||||cont`, using the town whose heading is above this crop. If you cannot see which town that is (the heading is in an earlier column you were not given), write `T|?|||||cont`; the build script fills it in from the previous crop. For a column below a full-width city heading, like `DAVENPORT, SCOTT CO., IOWA`, that city is the town for all five columns under it.
+- If the crop starts in the middle of a town's list, write `T|TOWN NAME|||||cont`, using the town whose heading is above this crop. If you cannot see which town that is (the heading is in an earlier column you were not given), write `T|?|||||cont`; the build script fills it in from the previous crop.
+- **Continuation band:** a page that continues a city from the previous page starts with a band of that city's entries across all five columns, ended by a horizontal rule. Below that rule each column resumes the town the previous column ended on. If you see such a rule and no heading below it, write a second `T|?|||||cont` right after the rule. For a column below a full-width city heading, like `DAVENPORT, SCOTT CO., IOWA`, that city is the town for all five columns under it.
 - At the very top of the first crop of a task, if the heading is on an earlier page, write `T|(continued from previous page)|||||cont`.
 
 When the state changes (a new state's first page, or a running head showing a new state), write `S|STATE NAME` before the next `T|` line.

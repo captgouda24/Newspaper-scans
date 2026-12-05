@@ -32,11 +32,18 @@ def decode(cap, cred):
     return "", "", "", ""
 pat = re.compile(r"_(\d{4})_([LR])_c(\d)_s(\d)\.txt$")
 files = sorted([f for f in D.glob("*.txt") if pat.search(f.name)], key=lambda f: (int(pat.search(f.name).group(1)), pat.search(f.name).group(2), int(pat.search(f.name).group(3)), int(pat.search(f.name).group(4))))
-rows, problems, errors = [], [], []; towninfo = {}
+rows, problems, errors = [], [], []; towninfo = {}; band_town = None; prev_col_last = None; has_band = False; qn = 0
 town = county = pop = bank = ""; state = a.state; last_key_in_col = None; prev_col = None
 for f in files:
     img, side, col, seg = pat.search(f.name).groups(); colid = (img, side, col)
-    if colid != prev_col: line = 0; last_key_in_col = None; prev_col = colid
+    if colid != prev_col:
+        if prev_col is not None:
+            prev_col_last = town
+            if prev_col[:2] != colid[:2]: band_town = None   # new printed page
+        line = 0; last_key_in_col = None; prev_col = colid; qn = 0
+        s1 = [l for l in open(f, encoding="utf-8") if l.startswith("T|")]
+        qs = [l for l in s1 if l.split("|")[1].strip() in ("?", "") and l.rstrip("\n").split("|")[-1].strip().lower() == "cont"]
+        has_band = bool(s1) and s1[0] in qs and len(qs) >= 2
     first_f = True; saw_t = False
     for n, raw in enumerate(open(f, encoding="utf-8"), 1):
         raw = raw.rstrip("\n")
@@ -47,7 +54,16 @@ for f in files:
         if p[0] == "T":
             p += [""] * 7
             if p[6].strip().lower() == "cont":          # continuation: town heading is above this crop
-                if p[1].strip() in ("?", ""): saw_t = True; continue   # unknown: keep the town carried from the previous crop
+                if p[1].strip() in ("?", ""):
+                    # unknown town. Pages that continue a city from the previous page start with a band across all
+                    # five columns, separated by a rule; below it each column resumes the previous column's town.
+                    qn += 1
+                    if has_band and qn == 1:
+                        if band_town is None: band_town = town   # column 1: the band continues the previous page
+                        town = band_town; county, pop, bank = towninfo.get((state, town), ("", "", ""))
+                    elif has_band and qn == 2:
+                        town = prev_col_last or town; county, pop, bank = towninfo.get((state, town), ("", "", ""))
+                    saw_t = True; continue
                 town = p[1].strip(); county, pop, bank = towninfo.get((state, town), ("", "", "")); saw_t = True; continue
             town, county, pop, bank = p[1].strip(), p[2].strip(), p[4].strip().replace(",", ""), p[5].strip()
             towninfo[(state, town)] = (county, pop, bank); saw_t = True
