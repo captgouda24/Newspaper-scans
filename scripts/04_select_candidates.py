@@ -7,7 +7,7 @@ import pandas as pd, numpy as np
 from common import *
 
 t = load_titles(); c = load_cities()
-b = pd.read_csv("data/raw/ca_title_5yr_issues.csv")
+b = pd.read_csv("data/raw/ca_title_5yr_issues.csv", dtype={"lccn": str})
 b = b[b.bucket_start != "total_1895_1930"].astype({"bucket_start": int})
 w = b.pivot_table(index="lccn", columns="bucket_start", values="n_issues", aggfunc="sum").reindex(columns=range(1895, 1931, 5)).fillna(0)
 t = t.merge(w, left_on="lccn", right_index=True, how="inner")

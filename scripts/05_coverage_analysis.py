@@ -12,7 +12,7 @@ YEARS = list(range(Y0, Y1 + 1))
 t = load_titles(); c = load_cities()
 
 # ---------- state x 5-year bucket (all titles in window) ----------
-b = pd.read_csv("data/raw/ca_title_5yr_issues.csv")
+b = pd.read_csv("data/raw/ca_title_5yr_issues.csv", dtype={"lccn": str})
 b = b[b.bucket_start != "total_1895_1930"].astype({"bucket_start": int})
 b = b.merge(t[["lccn", "state", "english"]], on="lccn")
 sb = b.groupby(["state", "bucket_start"]).agg(n_issues=("n_issues", "sum"),
@@ -20,8 +20,20 @@ sb = b.groupby(["state", "bucket_start"]).agg(n_issues=("n_issues", "sum"),
         n_titles_dense=("n_issues", lambda s: int((s >= 5 * MIN_ISS).sum()))).reset_index()
 sb.to_csv(f"{OUT}/state_5yr_issues_titles.csv", index=False)
 
+# ---------- state x year from title metadata (all titles; estimate) ----------
+# Active years = first_issue..last_issue year; issues spread evenly over the span (issue_count / span).
+m = t.dropna(subset=["fy", "ly"]).copy()
+m["span"] = (m.ly - m.fy + 1).clip(lower=1); m["ipy"] = m.issue_count / m.span
+rows = []
+for yr in range(1895, 1931):
+    a = m[(m.fy <= yr) & (m.ly >= yr)]
+    for st, g in a.groupby("state"):
+        rows.append(dict(state=st, year=yr, titles_active=len(g), titles_active_english=int(g.english.sum()),
+                         titles_est_ge26=int((g.ipy >= MIN_ISS).sum()), issues_est=int(g.ipy.sum())))
+sm = pd.DataFrame(rows); sm.to_csv(f"{OUT}/state_year_metadata_est.csv", index=False)
+
 # ---------- per-year table ----------
-y = pd.read_csv("data/raw/ca_title_year_issues.csv")
+y = pd.read_csv("data/raw/ca_title_year_issues.csv", dtype={"lccn": str})
 fetched = set(y.lccn)
 y = y.merge(t[["lccn", "state", "city", "english", "lat", "lon", "title"]], on="lccn")
 full = len(fetched) >= 0.95 * b.lccn.nunique()
@@ -41,8 +53,9 @@ def heat(df, col, xcol, fname, title):
     cb = fig.colorbar(im, ax=ax); cb.set_label(f"log10({col} + 1)")
     ax.set_title(title, fontsize=9); fig.tight_layout(); fig.savefig(f"{OUT}/{fname}", dpi=130); plt.close(fig)
 
-heat(sb, "n_issues", "bucket_start", "heatmap_state_5yr_issues.png", "CA digitized issues by state and 5-year bucket (all titles, 1895-1930)")
-heat(sb, "n_titles_dense", "bucket_start", "heatmap_state_5yr_dense_titles.png", "Titles with >=130 issues in 5-year bucket (avg >=26/yr), by state")
+heat(sm, "issues_est", "year", "heatmap_state_year_issues_est.png", "CA digitized issues by state and year (all titles; estimated from first/last issue and issue_count)")
+heat(sm, "titles_est_ge26", "year", "heatmap_state_year_titles_est.png", "CA titles active with >=26 issues/yr on average over their run, by state and year (metadata estimate)")
+heat(sb, "n_titles_dense", "bucket_start", "heatmap_state_5yr_dense_titles_screened.png", "Titles with >=130 issues in 5-year bucket (screened subset of titles, exact facet counts)")
 heat(sy, "n_issues", "year", "heatmap_state_year_issues.png",
      "CA digitized issues by state and year" + ("" if full else " (fetched candidate-region titles only)"))
 heat(sy, "n_titles_ge26", "year", "heatmap_state_year_titles_ge26.png",
@@ -53,9 +66,9 @@ iss = y.pivot_table(index="lccn", columns="year", values="n_issues", aggfunc="su
 pg = y.pivot_table(index="lccn", columns="year", values="n_pages_est", aggfunc="sum").reindex(columns=YEARS).fillna(0)
 tt = t.set_index("lccn").loc[iss.index]
 dense = iss >= MIN_ISS
-# 5-yr screen: titles with any issues 1900-1924 must have been fetched for a center to be complete
-anyw = set(b[(b.bucket_start >= 1900) & (b.bucket_start <= 1925) & (b.n_issues > 0)].lccn)
-tw = t[t.lccn.isin(anyw)]
+# A center is 'complete' if every title within 150 mi whose run overlaps 1900-1925 with >= 26
+# digitized issues (metadata) was fetched per year.
+tw = t[(t.fy <= Y1) & (t.ly >= Y0) & (t.issue_count >= MIN_ISS)]
 
 def best_window(mask, minlen=15):
     """Longest window with max continuous titles; returns dict for L=26,20,15 best start & count."""
