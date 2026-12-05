@@ -1,0 +1,46 @@
+{
+ "schema": "ads_transcribe/v1",
+ "ad_id": "sn86092536_19201201_e1_p425_001",
+ "lccn": "sn86092536",
+ "pub_date": "1920-12-01",
+ "page_seq": 425,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "C. H. Griest & Co.",
+  "address_text": "1125 Market St.",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "brand": null,
+   "branded": false,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": 100,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "Weather House Prophet ... Advertised for $1.00 - Our Price ... With the Coupon 69c",
+   "product": "weather house (barometer novelty)",
+   "price_text": "69c",
+   "price_cents": 69
+  }
+ ],
+ "rates": [],
+ "notes": "Price requires coupon. 'Mail Orders 8c Extra for Packing and Postage' (not an item).",
+ "transcriber": {
+  "who": "Claude pilot A",
+  "model_note": "Claude Opus 5.5 (claude-opus-5-5)",
+  "zoom_used": false
+ }
+}

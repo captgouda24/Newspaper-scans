@@ -1,0 +1,62 @@
+{
+ "schema": "ads_transcribe/v1",
+ "ad_id": "sn86092557_19050211_e1_p310_000",
+ "lccn": "sn86092557",
+ "pub_date": "1905-02-11",
+ "page_seq": 310,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Jolliffe's",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": "Monday and Tuesday, February 13 and 14",
+ "items": [
+  {
+   "brand": null,
+   "branded": false,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 10,
+   "unit": "yd",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "This coupon and 35 cents will get 10 yards of Calico",
+   "product": "calico",
+   "price_text": "35 cents",
+   "price_cents": 35
+  },
+  {
+   "brand": null,
+   "branded": false,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "pair",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": "25 per cent Under Price",
+   "legible": "yes",
+   "text": "Lace Curtains ... at 25 per cent Under Price. Over 500 Pairs",
+   "product": "lace curtains",
+   "price_text": null,
+   "price_cents": null
+  }
+ ],
+ "rates": [],
+ "notes": "Calico price requires coupon.",
+ "transcriber": {
+  "who": "Claude pilot A",
+  "model_note": "Claude Opus 5.5 (claude-opus-5-5)",
+  "zoom_used": false
+ }
+}

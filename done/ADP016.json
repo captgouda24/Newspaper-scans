@@ -1,0 +1,11 @@
+{
+ "task_id": "ADP016",
+ "type": "ads_transcribe",
+ "who": "Claude pilot A",
+ "claimed_at": "2026-12-05T17:10:49.980557+00:00",
+ "done_at": "2026-12-05T17:20:16.021486+00:00",
+ "session": "a9f684a2-a7d3-5f12-973a-c626433ac8e8",
+ "main_commit": "c86be15ac4113bce24a99e69ada7c2785ad75743",
+ "items": 25,
+ "notes": "METHOD BUG: fetch_crops.py requests !2000,2000 for every region; when the region is smaller than 2000px native, tile.loc.gov upscales from a low-res level and returns an unreadably blurred image (16/25 crops affected; e.g. 1934px region: 106KB blurred vs 358KB sharp). Zooms are always affected. Crops were re-fetched with a local patched copy that requests 'full' when native size <= 2000px (same URLs/rate limit); zooms on small regions were done as local enlargements. Other notes: multi-price lines split into one item per price; theater/subscription ads recorded as items with unit other; real-estate prices >$1000 are correct (validator warns); state abbreviation 'O.' recorded as 'Ohio'; one box (Goodhue & Evans) also contains the head of a German National Bank ad; one box (handkerchiefs) cut off at right, advertiser not in box. Ambiguous digits/fractions left null (Percales 9?c, Lawns 8?c, '5c' theater price, '2 c' jardinieres)."
+}

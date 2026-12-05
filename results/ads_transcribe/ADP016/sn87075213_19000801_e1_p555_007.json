@@ -1,0 +1,46 @@
+{
+ "schema": "ads_transcribe/v1",
+ "ad_id": "sn87075213_19000801_e1_p555_007",
+ "lccn": "sn87075213",
+ "pub_date": "1900-08-01",
+ "page_seq": 555,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "The Nye Hardware Company",
+  "address_text": "170 Front St., Marietta, O.",
+  "town": "Marietta",
+  "state": "Ohio",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "brand": null,
+   "branded": false,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "ton",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": "10 per cent reduction for spot cash",
+   "legible": "yes",
+   "text": "Good Fertilizer for less than $13.00 per ton! ... reduction of 10 per cent for Spot Cash",
+   "product": "fertilizer",
+   "price_text": "less than $13.00 per ton",
+   "price_cents": null
+  }
+ ],
+ "rates": [],
+ "notes": "Fertilizer offered 'for less than $13.00 per ton' - an upper bound, not an exact price, so price_cents null. 10 per cent reduction for spot cash on delivery. State printed as 'O.'.",
+ "transcriber": {
+  "who": "Claude pilot A",
+  "model_note": "Claude Opus 5.5 (claude-opus-5-5)",
+  "zoom_used": false
+ }
+}
