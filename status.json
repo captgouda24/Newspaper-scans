@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T22:02:57.407587+00:00",
+ "generated": "2026-12-05T22:03:04.780724+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -10,10 +10,10 @@
    "done": 20
   },
   "dun_refbook_pages": {
-   "ready": 16493,
+   "ready": 16492,
    "held": 0,
    "pilot": 0,
-   "claimed": 1,
+   "claimed": 2,
    "stale": 0,
    "done": 9
   }
@@ -58,8 +58,8 @@
    ],
    "done": 2,
    "items": 5921,
-   "last": "2026-12-05T22:02:57.053164+00:00",
-   "open": 0
+   "last": "2026-12-05T22:03:04.445175+00:00",
+   "open": 1
   },
   {
    "who": "Claude worker A",
@@ -173,6 +173,13 @@
   }
  ],
  "in_progress": [
+  {
+   "task_id": "Djan1905v147p1_0155",
+   "type": "dun_refbook_pages",
+   "who": "Ame",
+   "claimed_at": "2026-12-05T22:03:04.445175+00:00",
+   "stale": false
+  },
   {
    "task_id": "Djan1910v167p1_0311",
    "type": "dun_refbook_pages",

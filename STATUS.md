@@ -1,19 +1,19 @@
 # Queue status
 
-Generated 2026-12-05 22:02 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-05 22:03 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
-| dun_refbook_pages | 16493 | 0 | 0 | 1 | 0 | 9 |
+| dun_refbook_pages | 16492 | 0 | 0 | 2 | 0 | 9 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Ame | 2026-12-05 21:39 | dun_refbook_pages: pass | 0 | 2 | 5921 | 0 min ago |
+| Ame | 2026-12-05 21:39 | dun_refbook_pages: pass | 1 | 2 | 5921 | 0 min ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 67 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 81 min ago |
 | Jack Whitcomb | 2026-12-05 19:15 | dun_refbook_pages: pass | 1 | 4 | 5754 | 2.8 h ago |
@@ -34,6 +34,7 @@ Generated 2026-12-05 22:02 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-05 22:03 | 0 min |
 | Djan1910v167p1_0311 | dun_refbook_pages | Jack Whitcomb | 2026-12-05 19:15 | 2.8 h |
 
 ## Recently finished (latest 25)
