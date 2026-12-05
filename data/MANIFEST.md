@@ -24,3 +24,4 @@ GitHub: https://github.com/captgouda24/newspaper-scans (private). Large files: h
 | Path | Size | SHA-256 (prefix) | Source | Date |
 |---|---|---|---|---|
 | `maps/scans/rumsey_2790061_rm1912_pa_east.jpg` | 26M | `acc5c27175eaeab5` | Rand McNally, "Pennsylvania (Eastern Section)", Library Atlas of the World 1912, David Rumsey List No. 2790.061, https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~308343~90078505 ; 8141x12276 stitched from IIIF tiles by `scripts/maps/03_fetch_iiif.py` | 2026-12-05 |
+| `maps/scans/rumsey_13359019_clason1926_pa.jpg` | 17M | `4ce4b0a2a5b44677` | Clason, "Mileage map of the best roads of Pennsylvania", Clason's Touring Atlas 1926, David Rumsey List No. 13359.019, https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~368041~90135300 ; 8672x6398 stitched from IIIF tiles | 2026-12-05 |
