@@ -56,9 +56,7 @@ for f in files:
         if p[0] != "F": errors.append(f"{f.name}:{n}: line does not start with T|, F|, S| or X|"); continue
         p += [""] * 7; sym, firm, trade, cap, cred, note = [x.strip() for x in p[1:7]]
         k = (firm, cap, cred)
-        if first_f and seg != "1" and k == last_key_in_col:   # overlap duplicate from previous segment
-            first_f = False; continue
-        first_f = False; last_key_in_col = k; line += 1
+        first_f = False; line += 1
         if not firm: errors.append(f"{f.name}:{n}: empty firm name")
         lo, hi, grade, flag = decode(cap, cred)
         if flag: errors.append(f"{f.name}:{n}: {flag}: {firm} | {cap} {cred}")
@@ -66,8 +64,32 @@ for f in files:
                          state=state, town=town or "(continued from previous task)", county=county, town_population_if_given=pop, banking_note=bank,
                          margin_trade_symbol=sym, firm_name=firm, line_of_trade=trade, capital_rating_code=cap, credit_rating_code=cred,
                          divided_liability_d=int("(d)" in note), worth_low_usd=lo, worth_high_usd=hi, credit_grade=grade,
-                         notes=note.replace("(d)", "").strip(" ;"), check_flag=flag, key_id=KEY_ID))
+                         notes=note.replace("(d)", "").strip(" ;"), check_flag=flag, key_id=KEY_ID, _seg=(img, side, col, seg)))
     if not first_f and False: pass
+# remove overlap: the longest run at the top of a segment that repeats the end of the previous segment in the same column
+def kk(r): return (r["firm_name"].lower().replace(" ", ""), r["capital_rating_code"], r["credit_rating_code"])
+out, dropped = [], 0
+for r in rows:
+    seg = r["_seg"]
+    out.append(r)
+segs = {}
+for r in out: segs.setdefault(r["_seg"], []).append(r)
+order_ = list(segs)
+for a_, b_ in zip(order_, order_[1:]):
+    if a_[:3] != b_[:3]: continue
+    A, B = segs[a_], segs[b_]
+    best = 0
+    for k in range(1, min(len(A), len(B), 12) + 1):
+        if [kk(x) for x in A[-k:]] == [kk(x) for x in B[:k]]: best = k
+    for x, y in zip(A[-best:] if best else [], B[:best]):
+        if y["notes"] and not x["notes"]: x["notes"] = y["notes"]
+        if y["divided_liability_d"] and not x["divided_liability_d"]: x["divided_liability_d"] = 1
+    segs[b_] = B[best:]; dropped += best
+rows = [r for s_ in order_ for r in segs[s_]]
+line_by_col = {}
+for r in rows:
+    c = r["_seg"][:3]; line_by_col[c] = line_by_col.get(c, 0) + 1; r["line"] = line_by_col[c]
+for r in rows: del r["_seg"]
 seg_counts = {}
 for r in rows: seg_counts[(r["image"], r["side"], r["column"], r["segment"])] = seg_counts.get((r["image"], r["side"], r["column"], r["segment"]), 0) + 1
 thin = [f"{k}: {v} rows" for k, v in seg_counts.items() if v < 20]
@@ -75,7 +97,7 @@ missing = [f.name.replace(".txt", ".jpg") for f in []]
 with open(D / "rows.csv", "w", newline="") as fh:
     if rows:
         w = csv.DictWriter(fh, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
-rep = [f"files: {len(files)}  rows: {len(rows)}  towns: {len(set((r['state'], r['town']) for r in rows))}",
+rep = [f"files: {len(files)}  rows: {len(rows)}  (overlap duplicates removed: {dropped})  towns: {len(set((r['state'], r['town']) for r in rows))}",
        f"rated (capital code): {sum(1 for r in rows if r['capital_rating_code'])}  credit-only: {sum(1 for r in rows if r['credit_rating_code'] and not r['capital_rating_code'])}  unrated: {sum(1 for r in rows if not r['capital_rating_code'] and not r['credit_rating_code'])}",
        f"HARD ERRORS ({len(errors)}):"] + errors + [f"segments with <20 rows (check they are really short, e.g. page end) ({len(thin)}):"] + thin + [f"X problem notes ({len(problems)}):"] + problems
 open(D / "check_report.txt", "w").write("\n".join(rep) + "\n"); print("\n".join(rep[:3 + min(len(errors), 30)]))

@@ -75,7 +75,7 @@ Task params (in `queue-state:tasks/tasks.csv`, column `params`, JSON):
 >
 > **Margins and overlap**
 > - Ignore partial text cut off at the left or right edge; it belongs to the neighbouring column.
-> - Crops overlap a little at the top and bottom. Transcribe every whole line you see; the build script removes the duplicated line at segment joins.
+> - Crops overlap by a few lines at the top and bottom. Transcribe every whole line you see, exactly the same way each time; the build script removes the repeated lines at segment joins (and keeps a note such as "(Also Beaman.)" that only appears in the lower crop).
 > - Do not transcribe running heads ("Cum—IOWA", "Dar"), letter dividers ("B", "C"), page numbers, or rules.
 >
 > **Problems:** write `X|<what and where>` for anything you could not read or that looks odd. Never guess silently.
