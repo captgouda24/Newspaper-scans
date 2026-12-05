@@ -28,6 +28,19 @@ The gold set lives in `work/gold/dun_refbook_pages/`. It is the hand-checked Jan
   - at least 95% credit codes exact.
 - Do not look at `output/dun/handcheck/` or the gold answers before calibrating.
 
+## Model and effort (required)
+
+Use **Claude Opus 5.5 at low effort** for all transcription work: the main session and every worker.
+- When you dispatch a worker with the Agent tool, set `model: "opus"` and `effort: "low"`. These are the project's instructions for this task type.
+- Choose Opus for the main session too. If your session lets you set an effort level, set it to low.
+- **Why:** a held-out test on pages never seen in any prompt (Ohio 1905, 232 hand-adjudicated entries) compared the models. All runs cost about the same, roughly 80–130k tokens per 6 crops:
+  - **Opus low:** 100% on firm name, trade, capital code, credit code and town.
+  - **Sonnet** (3 runs): capital codes 94.0–99.1%, credit codes 93.1–98.7%.
+  - **Haiku** (3 runs): capital codes 96–100%, towns as low as 84%. Two of its three runs also broke the file-naming rule.
+
+  Higher Opus effort levels cost 25–70% more on the gold page and gained at most one rating out of 280.
+- Don't substitute another model or a higher effort without asking the project owner. Outputs must stay comparable.
+
 ## Working efficiently (read this first)
 
 Everything in a session's conversation is sent to the model again on every turn. A task that views 60 crop images in one conversation pays for those images again on each later turn, which roughly squares the cost. The work itself needs none of that: each crop is read once and its text is written to a file. So:
@@ -43,9 +56,9 @@ Everything in a session's conversation is sent to the model again on every turn.
 9. **Start fresh often.** After 3–4 tasks, or when the session warns that its context is long, end the session and paste the collaborator prompt into a new one. Claims and results live on `queue-state`, so nothing is lost.
 10. **No subagent tool?** Then work crop by crop in the main session: write each file right after viewing its crop, never view a crop twice, and start a new session after every task.
 
-Worker brief (fill in the angle brackets; send exactly this):
+Worker brief (dispatch with `model: "opus"`, `effort: "low"`; fill in the angle brackets and send exactly this):
 
-> Transcribe 3 crops of one column from a Dun Reference Book scan. Work in `<repo root>`. First read `scripts/dun/dun_prompt.md` and follow it exactly. Then, in order, view `<W>/crops/<loc_id>_<img>_<side>_c<n>_s1.jpg`, `..._s2.jpg` and `..._s3.jpg`, and after viewing each one write its transcription to `<W>/<same name>.txt`. If you can't see which town the first crop starts in, use `T|?|||||cont`. If a line is unreadable at this size, open its full-resolution URL from `<W>/crops/<loc_id>_<img>_crops.json`, saving downloads only in `<W>/fr_<img>_<side>_c<n>/` (your own folder; other workers run at the same time). Don't read any other files. Reply with one line only: `<side>_c<n>: <files written>, <total lines>, <number of X notes>`.
+> Transcribe 3 crops of one column from a Dun Reference Book scan. Work in `<repo root>`. First read `scripts/dun/dun_prompt.md` and follow it exactly. Then, in order, view `<W>/crops/<loc_id>_<img>_<side>_c<n>_s1.jpg`, `..._s2.jpg` and `..._s3.jpg`, and after viewing each one write its transcription to `<W>/<same name>.txt` (the image's file name with `.jpg` replaced by `.txt`). If you can't see which town the first crop starts in, use `T|?|||||cont`. If a line is unreadable at this size, open its full-resolution URL from `<W>/crops/<loc_id>_<img>_crops.json`, saving downloads only in `<W>/fr_<img>_<side>_c<n>/` (your own folder; other workers run at the same time). Don't read any other files. Reply with one line only: `<side>_c<n>: <files written>, <total lines>, <number of X notes>`.
 
 ## Steps
 
