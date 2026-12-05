@@ -1,0 +1,968 @@
+{
+ "source": {
+  "ia_id": "baskes_gv1024_a92_1916_v_3",
+  "year": 1916,
+  "volume": "Official Automobile Blue Book 1916, vol. 3 (Harrisburg Section)",
+  "pages": [
+   496,
+   497,
+   498,
+   499,
+   500,
+   501,
+   502,
+   503,
+   504,
+   505,
+   506,
+   507,
+   508,
+   509
+  ],
+  "leaves": [
+   533,
+   534,
+   535,
+   536,
+   537,
+   538,
+   539,
+   540,
+   541,
+   542,
+   543,
+   544,
+   545,
+   546
+  ],
+  "leaf_offset": 37,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5",
+  "skipped_pages": "496 (index map), 497 (city map and ads); 498 is the route list + Route 451 header"
+ },
+ "routes": [
+  {
+   "route": 451,
+   "origin": "Harrisburg",
+   "destination": "Hagerstown",
+   "total_mi": 73.6,
+   "reverse_route": 611,
+   "surface_text": "Via Carlisle, Shippensburg, Chambersburg and Greencastle. Almost all good pike. With variant to Carlisle in Note (a).",
+   "surface_segments": [
+    [
+     0.0,
+     73.6,
+     "Almost all good pike"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 499
+    },
+    {
+     "name": "Lemoyne",
+     "cum_mi": 1.3,
+     "kind": "thru",
+     "page": 499
+    },
+    {
+     "name": "New Kingston",
+     "cum_mi": 11.3,
+     "kind": "thru",
+     "page": 499
+    },
+    {
+     "name": "Balfour",
+     "cum_mi": 14.8,
+     "kind": "thru",
+     "page": 499
+    },
+    {
+     "name": "Carlisle",
+     "cum_mi": 18.2,
+     "kind": "step",
+     "page": 499
+    },
+    {
+     "name": "Centerville",
+     "cum_mi": 27.3,
+     "kind": "thru",
+     "page": 499
+    },
+    {
+     "name": "Walnut Bottom",
+     "cum_mi": 32.7,
+     "kind": "thru",
+     "page": 499
+    },
+    {
+     "name": "Shippensburg",
+     "cum_mi": 39.7,
+     "kind": "step",
+     "page": 499
+    },
+    {
+     "name": "Green Village",
+     "cum_mi": 45.8,
+     "kind": "thru",
+     "page": 499
+    },
+    {
+     "name": "Chambersburg",
+     "cum_mi": 50.7,
+     "kind": "step",
+     "page": 499
+    },
+    {
+     "name": "Marion",
+     "cum_mi": 56.5,
+     "kind": "thru",
+     "page": 499
+    },
+    {
+     "name": "Greencastle",
+     "cum_mi": 61.6,
+     "kind": "step",
+     "page": 500,
+     "state": "PA"
+    },
+    {
+     "name": "Hagerstown",
+     "cum_mi": 73.6,
+     "kind": "step",
+     "page": 500,
+     "state": "MD"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 451,
+   "variant": "a",
+   "origin": "Harrisburg",
+   "destination": "Carlisle",
+   "total_mi": 17.4,
+   "reverse_route": null,
+   "surface_text": "Note (a)—Harrisburg to Carlisle via Mechanicsburg.",
+   "surface_segments": [
+    [
+     0.0,
+     17.4,
+     "Harrisburg to Carlisle via Mechanicsburg (no surface stated)"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 500
+    },
+    {
+     "name": "Lemoyne",
+     "cum_mi": 1.3,
+     "kind": "thru",
+     "page": 500
+    },
+    {
+     "name": "Mechanicsburg",
+     "cum_mi": 7.7,
+     "kind": "thru",
+     "page": 500
+    },
+    {
+     "name": "Trindle Springs",
+     "cum_mi": 8.9,
+     "kind": "thru",
+     "page": 500
+    },
+    {
+     "name": "Carlisle",
+     "cum_mi": 17.4,
+     "kind": "step",
+     "page": 500,
+     "note": "joins regular route (Carlisle is 18.2 on main route)"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 453,
+   "origin": "Harrisburg",
+   "destination": "Bedford",
+   "total_mi": 106.0,
+   "reverse_route": 531,
+   "surface_text": "Via Carlisle, Shippensburg, Chambersburg and McConnellsburg. Almost all good pike.",
+   "surface_segments": [
+    [
+     0.0,
+     106.0,
+     "Almost all good pike"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 500
+    },
+    {
+     "name": "Lemoyne",
+     "cum_mi": 1.3,
+     "kind": "thru",
+     "page": 500
+    },
+    {
+     "name": "New Kingston",
+     "cum_mi": 11.3,
+     "kind": "thru",
+     "page": 500
+    },
+    {
+     "name": "Balfour",
+     "cum_mi": 14.8,
+     "kind": "thru",
+     "page": 500
+    },
+    {
+     "name": "Carlisle",
+     "cum_mi": 18.2,
+     "kind": "step",
+     "page": 500
+    },
+    {
+     "name": "Centerville",
+     "cum_mi": 27.3,
+     "kind": "thru",
+     "page": 501
+    },
+    {
+     "name": "Walnut Bottom",
+     "cum_mi": 32.7,
+     "kind": "thru",
+     "page": 501
+    },
+    {
+     "name": "Shippensburg",
+     "cum_mi": 39.7,
+     "kind": "step",
+     "page": 501
+    },
+    {
+     "name": "Green Village",
+     "cum_mi": 45.8,
+     "kind": "thru",
+     "page": 501
+    },
+    {
+     "name": "Chambersburg",
+     "cum_mi": 50.7,
+     "kind": "step",
+     "page": 501
+    },
+    {
+     "name": "St. Thomas",
+     "cum_mi": 58.0,
+     "kind": "step",
+     "page": 501
+    },
+    {
+     "name": "Fort Loudon",
+     "cum_mi": 64.2,
+     "kind": "step",
+     "page": 501
+    },
+    {
+     "name": "McConnellsburg",
+     "cum_mi": 72.2,
+     "kind": "step",
+     "page": 501
+    },
+    {
+     "name": "Breezewood",
+     "cum_mi": 89.9,
+     "kind": "thru",
+     "page": 501,
+     "note": "printed 'Breezewood P. O.'"
+    },
+    {
+     "name": "Everett",
+     "cum_mi": 98.1,
+     "kind": "step",
+     "page": 501
+    },
+    {
+     "name": "Bedford",
+     "cum_mi": 106.0,
+     "kind": "step",
+     "page": 501
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 457,
+   "origin": "Harrisburg",
+   "destination": "Gettysburg",
+   "total_mi": 37.1,
+   "reverse_route": 498,
+   "surface_text": "This is now the best and shortest way to Gettysburg. Good gravel and dirt road, greatly improved during last few years.",
+   "surface_segments": [
+    [
+     0.0,
+     37.1,
+     "Good gravel and dirt road, greatly improved during last few years"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 502
+    },
+    {
+     "name": "Camp Hill",
+     "cum_mi": 2.7,
+     "kind": "thru",
+     "page": 502
+    },
+    {
+     "name": "Shiremanstown",
+     "cum_mi": 5.5,
+     "kind": "step",
+     "page": 502
+    },
+    {
+     "name": "Shepherdstown",
+     "cum_mi": 9.8,
+     "kind": "thru",
+     "page": 502
+    },
+    {
+     "name": "Dillsburg",
+     "cum_mi": 14.9,
+     "kind": "step",
+     "page": 502
+    },
+    {
+     "name": "Clear Spring",
+     "cum_mi": 19.0,
+     "kind": "thru",
+     "page": 502
+    },
+    {
+     "name": "York Springs",
+     "cum_mi": 23.6,
+     "kind": "thru",
+     "page": 502,
+     "note": "'thru outskirts of'"
+    },
+    {
+     "name": "Heidlersburg",
+     "cum_mi": 27.8,
+     "kind": "thru",
+     "page": 502
+    },
+    {
+     "name": "Gettysburg",
+     "cum_mi": 37.1,
+     "kind": "step",
+     "page": 502
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 458,
+   "origin": "Harrisburg",
+   "destination": "York",
+   "total_mi": 27.1,
+   "reverse_route": null,
+   "surface_text": "Direct route thru the hills. First 3½ and last 7 miles macadam; balance fair-to-poor dirt—stony—to be improved. This, in connection with the York Turnpike, will give a splendid connection when finished between Harrisburg and Baltimore.",
+   "surface_segments": [
+    [
+     0.0,
+     3.5,
+     "macadam"
+    ],
+    [
+     3.5,
+     20.1,
+     "fair-to-poor dirt—stony—to be improved"
+    ],
+    [
+     20.1,
+     27.1,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 502
+    },
+    {
+     "name": "New Cumberland",
+     "cum_mi": 3.2,
+     "kind": "step",
+     "page": 503
+    },
+    {
+     "name": "Newberrytown",
+     "cum_mi": 12.0,
+     "kind": "step",
+     "page": 503
+    },
+    {
+     "name": "York Haven",
+     "cum_mi": 16.6,
+     "kind": "step",
+     "page": 503
+    },
+    {
+     "name": "Manchester",
+     "cum_mi": 20.2,
+     "kind": "step",
+     "page": 503
+    },
+    {
+     "name": "Emigsville",
+     "cum_mi": 23.0,
+     "kind": "thru",
+     "page": 503
+    },
+    {
+     "name": "York",
+     "cum_mi": 27.1,
+     "kind": "step",
+     "page": 503
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Reverse route printed '648A' (non-integer), so reverse_route is null"
+   }
+  },
+  {
+   "route": 459,
+   "origin": "York",
+   "destination": "Baltimore",
+   "total_mi": 49.5,
+   "reverse_route": 648,
+   "surface_text": "Direct route. Via Towson. First 14 miles fair pike, 17 miles rough, stony pike, balance fine macadam. These 17 miles were designated for improvement in 1915. Descriptive outline in Route 648.",
+   "surface_segments": [
+    [
+     0.0,
+     14.0,
+     "fair pike"
+    ],
+    [
+     14.0,
+     31.0,
+     "rough, stony pike"
+    ],
+    [
+     31.0,
+     49.5,
+     "fine macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "York",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 503
+    },
+    {
+     "name": "Loganville",
+     "cum_mi": 8.3,
+     "kind": "thru",
+     "page": 503
+    },
+    {
+     "name": "Shrewsbury",
+     "cum_mi": 14.3,
+     "kind": "step",
+     "page": 503,
+     "state": "PA"
+    },
+    {
+     "name": "Maryland Line",
+     "cum_mi": 18.4,
+     "kind": "thru",
+     "page": 503,
+     "note": "printed 'Maryland Line P. O.'"
+    },
+    {
+     "name": "Parkton",
+     "cum_mi": 23.8,
+     "kind": "step",
+     "page": 503,
+     "state": "MD"
+    },
+    {
+     "name": "Hereford",
+     "cum_mi": 27.6,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "Cockeysville",
+     "cum_mi": 35.4,
+     "kind": "thru",
+     "page": 504,
+     "note": "printed 'Cockeysville Sta.'; kept because Cockeysville is a town on the route"
+    },
+    {
+     "name": "Towson",
+     "cum_mi": 41.6,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "Govans",
+     "cum_mi": 44.9,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "Baltimore",
+     "cum_mi": 49.5,
+     "kind": "step",
+     "page": 504
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 460,
+   "origin": "Harrisburg",
+   "destination": "Philadelphia",
+   "total_mi": 101.5,
+   "reverse_route": 270,
+   "surface_text": "Via Lancaster. All macadam and good pike, recently improved. Descriptive Outline in Route 270. Toll for entire distance, $1.04-$1.13.",
+   "surface_segments": [
+    [
+     0.0,
+     101.5,
+     "All macadam and good pike, recently improved"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "Steelton",
+     "cum_mi": 3.2,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "Middletown",
+     "cum_mi": 9.9,
+     "kind": "thru",
+     "page": 504
+    },
+    {
+     "name": "Elizabethtown",
+     "cum_mi": 17.8,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "Rheems",
+     "cum_mi": 20.2,
+     "kind": "thru",
+     "page": 504
+    },
+    {
+     "name": "Florin",
+     "cum_mi": 23.1,
+     "kind": "thru",
+     "page": 504
+    },
+    {
+     "name": "Mt. Joy",
+     "cum_mi": 24.2,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "Landisville",
+     "cum_mi": 29.4,
+     "kind": "thru",
+     "page": 504
+    },
+    {
+     "name": "Lancaster",
+     "cum_mi": 36.2,
+     "kind": "step",
+     "page": 505
+    },
+    {
+     "name": "Philadelphia",
+     "cum_mi": 101.5,
+     "kind": "step",
+     "page": 505,
+     "via_other_route": true,
+     "printed_mi": 101.5,
+     "note": "'Reset odometer at 52.9 and follow Route 491'; printed total column already cumulative from Harrisburg (36.2+65.3)"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 460,
+   "variant": "A",
+   "origin": "Lancaster",
+   "destination": "Elkton",
+   "total_mi": 57.7,
+   "reverse_route": 281,
+   "surface_text": "A through route from Central Pennsylvania to the Eastern Shore of Maryland, avoiding all large towns. Via Conowingo. Good gravel and macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     57.7,
+     "Good gravel and macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Lancaster",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 505
+    },
+    {
+     "name": "Refton",
+     "cum_mi": 8.6,
+     "kind": "thru",
+     "page": 505
+    },
+    {
+     "name": "New Providence",
+     "cum_mi": 11.4,
+     "kind": "step",
+     "page": 505
+    },
+    {
+     "name": "Quarryville",
+     "cum_mi": 14.7,
+     "kind": "step",
+     "page": 505
+    },
+    {
+     "name": "Mechanics Grove",
+     "cum_mi": 18.4,
+     "kind": "step",
+     "page": 505
+    },
+    {
+     "name": "Peach Bottom",
+     "cum_mi": 21.7,
+     "kind": "step",
+     "page": 505
+    },
+    {
+     "name": "Wakefield",
+     "cum_mi": 24.9,
+     "kind": "thru",
+     "page": 505,
+     "note": "printed 'past Wakefield, P. O.'"
+    },
+    {
+     "name": "Pleasant Grove",
+     "cum_mi": 27.8,
+     "kind": "thru",
+     "page": 505,
+     "state": "PA"
+    },
+    {
+     "name": "Pilot",
+     "cum_mi": 29.6,
+     "kind": "step",
+     "page": 505,
+     "state": "MD"
+    },
+    {
+     "name": "Conowingo",
+     "cum_mi": 31.5,
+     "kind": "step",
+     "page": 505
+    },
+    {
+     "name": "Rising Sun",
+     "cum_mi": 39.7,
+     "kind": "step",
+     "page": 506
+    },
+    {
+     "name": "Calvert",
+     "cum_mi": 44.1,
+     "kind": "step",
+     "page": 506
+    },
+    {
+     "name": "Fair Hill",
+     "cum_mi": 50.3,
+     "kind": "step",
+     "page": 506
+    },
+    {
+     "name": "Elkton",
+     "cum_mi": 57.7,
+     "kind": "step",
+     "page": 506
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Printed as a separate route 'Route 460A' (own header, reverse route 281), not a Note; encoded as route 460 with variant 'A'"
+   }
+  },
+  {
+   "route": 461,
+   "origin": "Harrisburg",
+   "destination": "Delaware Water Gap",
+   "total_mi": 126.8,
+   "reverse_route": 340,
+   "surface_text": "Via Pottsville and Mauch Chunk. A few bad stretches between Harrisburg and Pottsville, then fair-to-good dirt roads, with stretches of macadam. Descriptive outline in Route 340.",
+   "surface_segments": [
+    [
+     0.0,
+     126.8,
+     "A few bad stretches between Harrisburg and Pottsville, then fair-to-good dirt roads, with stretches of macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 506
+    },
+    {
+     "name": "Progress",
+     "cum_mi": 3.3,
+     "kind": "thru",
+     "page": 506,
+     "note": "printed 'Progress P. O.'"
+    },
+    {
+     "name": "Linglestown",
+     "cum_mi": 7.8,
+     "kind": "step",
+     "page": 506
+    },
+    {
+     "name": "Greenpoint",
+     "cum_mi": 25.5,
+     "kind": "step",
+     "page": 507
+    },
+    {
+     "name": "Pine Grove",
+     "cum_mi": 36.9,
+     "kind": "thru",
+     "page": 507
+    },
+    {
+     "name": "Llewellyn",
+     "cum_mi": 51.0,
+     "kind": "thru",
+     "page": 507
+    },
+    {
+     "name": "Pottsville",
+     "cum_mi": 55.9,
+     "kind": "step",
+     "page": 507
+    },
+    {
+     "name": "Port Carbon",
+     "cum_mi": 58.2,
+     "kind": "step",
+     "page": 507
+    },
+    {
+     "name": "Silver Creek",
+     "cum_mi": 62.1,
+     "kind": "thru",
+     "page": 508,
+     "note": "printed 'Silver Creek P. O.'"
+    },
+    {
+     "name": "Middleport",
+     "cum_mi": 64.1,
+     "kind": "thru",
+     "page": 508
+    },
+    {
+     "name": "Tuscarora",
+     "cum_mi": 68.1,
+     "kind": "step",
+     "page": 508
+    },
+    {
+     "name": "Tamaqua",
+     "cum_mi": 72.4,
+     "kind": "step",
+     "page": 508
+    },
+    {
+     "name": "Mauch Chunk",
+     "cum_mi": 86.3,
+     "kind": "step",
+     "page": 508
+    },
+    {
+     "name": "Lehighton",
+     "cum_mi": 90.3,
+     "kind": "step",
+     "page": 508
+    },
+    {
+     "name": "Weissport",
+     "cum_mi": 90.5,
+     "kind": "step",
+     "page": 508
+    },
+    {
+     "name": "Harrity",
+     "cum_mi": 91.6,
+     "kind": "thru",
+     "page": 508
+    },
+    {
+     "name": "Steinersville",
+     "cum_mi": 96.4,
+     "kind": "step",
+     "page": 508
+    },
+    {
+     "name": "Carbon",
+     "cum_mi": 101.3,
+     "kind": "step",
+     "page": 508
+    },
+    {
+     "name": "Kresgeville",
+     "cum_mi": 103.6,
+     "kind": "thru",
+     "page": 508
+    },
+    {
+     "name": "Gilbert",
+     "cum_mi": 107.3,
+     "kind": "thru",
+     "page": 508
+    },
+    {
+     "name": "Brodheadsville",
+     "cum_mi": 109.9,
+     "kind": "thru",
+     "page": 508
+    },
+    {
+     "name": "Stroudsburg",
+     "cum_mi": 123.2,
+     "kind": "step",
+     "page": 509
+    },
+    {
+     "name": "Delaware Water Gap",
+     "cum_mi": 126.8,
+     "kind": "step",
+     "page": 509
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 463,
+   "origin": "Harrisburg",
+   "destination": "Reading",
+   "total_mi": 53.5,
+   "reverse_route": 401,
+   "surface_text": "Via Lebanon. In connection with Route 406 this forms the best thru route to Philadelphia. Good pike practically all the way. Toll for trip 68c-$1.02.",
+   "surface_segments": [
+    [
+     0.0,
+     53.5,
+     "Good pike practically all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 509
+    },
+    {
+     "name": "Hummelstown",
+     "cum_mi": 9.5,
+     "kind": "step",
+     "page": 509
+    },
+    {
+     "name": "Hershey",
+     "cum_mi": 12.8,
+     "kind": "thru",
+     "page": 509,
+     "note": "'village of Hershey'"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "segments_tile": true,
+    "note": "Route continues past last page (leaf 546 = p509); remainder in next shard"
+   }
+  }
+ ]
+}

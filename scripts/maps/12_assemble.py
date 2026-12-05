@@ -23,7 +23,7 @@ for mid, m in MAPS.items():
                  check_flag=np.where(e.detour.notna() & ((e.detour < .8) | (e.detour > 1.6)), "detour_out_of_range", ""))
     parts.append(e[cols])
 eds = {}
-for f in sorted(glob.glob("work/maps/bluebook/bb*v*_p*.json")):
+for f in sorted(glob.glob("work/maps/bluebook/bb*v*_*.json")):
     eds.setdefault(re.match(r".*/(bb\d{4}v\d+)_", f).group(1), []).append(f)
 for ed, fs in eds.items():
     out = f"work/maps/bluebook/{ed}_edges.csv"

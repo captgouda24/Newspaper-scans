@@ -1,0 +1,1124 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1917_v_3",
+  "year": 1917,
+  "volume": "Official Automobile Blue Book 1917, vol. 3",
+  "pages": [
+   468,
+   469,
+   470,
+   471,
+   472,
+   473,
+   474,
+   475,
+   476,
+   477,
+   478,
+   479,
+   480
+  ],
+  "leaf_offset": 21,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5 (shard 24 subagent), read from page images",
+  "page_notes": "leaves 489-501 = printed pages 468-480. p471 is Harrisburg ads + city map only. p468-469 continuation of Route 447 (Williamsport area to Altoona)."
+ },
+ "routes": [
+  {
+   "route": 447,
+   "continuation": true,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Linden",
+     "cum_mi": 7.6,
+     "kind": "step",
+     "page": 468
+    },
+    {
+     "name": "Jersey Shore",
+     "cum_mi": 15.1,
+     "kind": "step",
+     "page": 468
+    },
+    {
+     "name": "Avis",
+     "cum_mi": 19.2,
+     "kind": "step",
+     "page": 468
+    },
+    {
+     "name": "Lock Haven",
+     "cum_mi": 27.4,
+     "kind": "step",
+     "page": 468
+    },
+    {
+     "name": "Flemington",
+     "cum_mi": 29.0,
+     "kind": "step",
+     "page": 468
+    },
+    {
+     "name": "Mill Hall",
+     "cum_mi": 30.7,
+     "kind": "step",
+     "page": 468
+    },
+    {
+     "name": "Cedar Springs",
+     "cum_mi": 32.8,
+     "kind": "step",
+     "page": 469
+    },
+    {
+     "name": "Lamar",
+     "cum_mi": 38.2,
+     "kind": "step",
+     "page": 469
+    },
+    {
+     "name": "Nittany",
+     "cum_mi": 40.0,
+     "kind": "step",
+     "page": 469
+    },
+    {
+     "name": "Hublersburg",
+     "cum_mi": 44.0,
+     "kind": "step",
+     "page": 469
+    },
+    {
+     "name": "Zion",
+     "cum_mi": 48.8,
+     "kind": "step",
+     "page": 469
+    },
+    {
+     "name": "Bellefonte",
+     "cum_mi": 53.9,
+     "kind": "step",
+     "page": 469
+    },
+    {
+     "name": "Milesburg",
+     "cum_mi": 56.5,
+     "kind": "step",
+     "page": 469
+    },
+    {
+     "name": "Unionville",
+     "cum_mi": 62.0,
+     "kind": "step",
+     "page": 469
+    },
+    {
+     "name": "Julian",
+     "cum_mi": 66.4,
+     "kind": "step",
+     "page": 469
+    },
+    {
+     "name": "Martha",
+     "cum_mi": 70.5,
+     "kind": "step",
+     "page": 469
+    },
+    {
+     "name": "Port Matilda",
+     "cum_mi": 74.0,
+     "kind": "step",
+     "page": 469
+    },
+    {
+     "name": "Hannah",
+     "cum_mi": 77.2,
+     "kind": "step",
+     "page": 469
+    },
+    {
+     "name": "Bald Eagle",
+     "cum_mi": 82.4,
+     "kind": "step",
+     "page": 469
+    },
+    {
+     "name": "Tyrone",
+     "cum_mi": 87.4,
+     "kind": "step",
+     "page": 469
+    },
+    {
+     "name": "Bellwood",
+     "cum_mi": 94.9,
+     "kind": "step",
+     "page": 469
+    },
+    {
+     "name": "Juniata",
+     "cum_mi": 100.4,
+     "kind": "step",
+     "page": 469
+    },
+    {
+     "name": "Altoona",
+     "cum_mi": 102.4,
+     "kind": "step",
+     "page": 469
+    }
+   ],
+   "notes": "Header is before p468 (not in shard). Ends at ALTOONA 102.4 on p469. First lines of p468 print totals 1.8 then 1.3 (misprint, likely 2.3; non-place lines).",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "segments_tile": false
+   }
+  },
+  {
+   "route": 448,
+   "origin": "Bellefonte",
+   "destination": "Lewistown",
+   "total_mi": 31.8,
+   "reverse_route": 477,
+   "surface_text": "Over the \"Seven-Mountain Road\" via Center Hall, Reedsville and Yeagertown. With connection to Penn's Cave in Note (a). Stone and shale road all the way. There are long climbs over the mountains, but none of them is steep. Attractive scenery.",
+   "surface_segments": [
+    [
+     0.0,
+     31.8,
+     "Stone and shale road all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bellefonte",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 470
+    },
+    {
+     "name": "Axemann",
+     "cum_mi": 2.2,
+     "kind": "step",
+     "page": 470
+    },
+    {
+     "name": "Pleasant Gap",
+     "cum_mi": 5.2,
+     "kind": "step",
+     "page": 470
+    },
+    {
+     "name": "Center Hall",
+     "cum_mi": 8.7,
+     "kind": "step",
+     "page": 470
+    },
+    {
+     "name": "Potter's Mills",
+     "cum_mi": 13.8,
+     "kind": "step",
+     "page": 470
+    },
+    {
+     "name": "Milroy",
+     "cum_mi": 22.2,
+     "kind": "step",
+     "page": 470
+    },
+    {
+     "name": "Reedsville",
+     "cum_mi": 26.0,
+     "kind": "step",
+     "page": 470
+    },
+    {
+     "name": "Yeagertown",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 470,
+     "note": "'past Yeagertown P. O.' after RR. 27.2, before fork 29.7; no mileage printed"
+    },
+    {
+     "name": "Lewistown",
+     "cum_mi": 31.8,
+     "kind": "step",
+     "page": 470,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "null-mileage places ignored in increasing check"
+   }
+  },
+  {
+   "route": 448,
+   "variant": "a",
+   "origin": "Center Hall",
+   "destination": "Penn's Cave",
+   "total_mi": 5.6,
+   "reverse_route": 477,
+   "surface_text": "",
+   "surface_segments": [
+    [
+     0.0,
+     5.6,
+     ""
+    ]
+   ],
+   "places": [
+    {
+     "name": "Center Hall",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 470,
+     "printed_mi": 8.7
+    },
+    {
+     "name": "Penn's Cave",
+     "cum_mi": 5.6,
+     "kind": "step",
+     "page": 470,
+     "state": "PA",
+     "printed_mi": 14.3
+    }
+   ],
+   "notes": "Note (a) Route 448—Center Hall to Penn's Cave, Pa.—5.6 m.; Reverse Note on Route 477. Printed mileage continues main-route totals (8.7-14.3); cum_mi rebased to 0.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 451,
+   "origin": "Harrisburg",
+   "destination": "Hagerstown",
+   "total_mi": 73.6,
+   "reverse_route": 611,
+   "surface_text": "Via Carlisle, Shippensburg, Chambersburg and Greencastle. With variant to Carlisle via Mechanicsburg in Note (a). Practically all pike.",
+   "surface_segments": [
+    [
+     0.0,
+     73.6,
+     "Practically all pike"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 472,
+     "state": "PA"
+    },
+    {
+     "name": "Lemoyne",
+     "cum_mi": 1.3,
+     "kind": "step",
+     "page": 472
+    },
+    {
+     "name": "New Kingstown",
+     "cum_mi": 11.3,
+     "kind": "step",
+     "page": 472
+    },
+    {
+     "name": "Balfour",
+     "cum_mi": 14.8,
+     "kind": "step",
+     "page": 472
+    },
+    {
+     "name": "Carlisle",
+     "cum_mi": 18.2,
+     "kind": "step",
+     "page": 472
+    },
+    {
+     "name": "Centerville",
+     "cum_mi": 27.3,
+     "kind": "step",
+     "page": 472
+    },
+    {
+     "name": "Walnut Bottom",
+     "cum_mi": 32.7,
+     "kind": "step",
+     "page": 473
+    },
+    {
+     "name": "Shippensburg",
+     "cum_mi": 39.7,
+     "kind": "step",
+     "page": 473
+    },
+    {
+     "name": "Green Village",
+     "cum_mi": 45.8,
+     "kind": "step",
+     "page": 473
+    },
+    {
+     "name": "Chambersburg",
+     "cum_mi": 50.7,
+     "kind": "step",
+     "page": 473
+    },
+    {
+     "name": "Marion",
+     "cum_mi": 56.5,
+     "kind": "step",
+     "page": 473
+    },
+    {
+     "name": "Greencastle",
+     "cum_mi": 61.6,
+     "kind": "step",
+     "page": 473,
+     "state": "PA"
+    },
+    {
+     "name": "Hagerstown",
+     "cum_mi": 73.6,
+     "kind": "step",
+     "page": 473,
+     "state": "MD"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 451,
+   "variant": "a",
+   "origin": "Harrisburg",
+   "destination": "Carlisle",
+   "total_mi": 17.4,
+   "reverse_route": 611,
+   "surface_text": "",
+   "surface_segments": [
+    [
+     0.0,
+     17.4,
+     ""
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 473,
+     "state": "PA"
+    },
+    {
+     "name": "Lemoyne",
+     "cum_mi": 1.3,
+     "kind": "step",
+     "page": 473
+    },
+    {
+     "name": "Mechanicsburg",
+     "cum_mi": 7.7,
+     "kind": "step",
+     "page": 473
+    },
+    {
+     "name": "Trindle Springs",
+     "cum_mi": 8.9,
+     "kind": "step",
+     "page": 473
+    },
+    {
+     "name": "Carlisle",
+     "cum_mi": 17.4,
+     "kind": "step",
+     "page": 473
+    }
+   ],
+   "notes": "Note (a) Route 451—Harrisburg to Carlisle, Pa.—17.4 m.; Reverse Note on Route 611. Says 'Reset odometer at 18.2, and follow regular route' at Carlisle.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 453,
+   "origin": "Harrisburg",
+   "destination": "Bedford",
+   "total_mi": 106.0,
+   "reverse_route": 531,
+   "surface_text": "Via Lemoyne, Carlisle, Centerville, Walnut Bottom, Shippensburg, Chambersburg, McConnellsburg and Everett. Practically all good pike.",
+   "surface_segments": [
+    [
+     0.0,
+     106.0,
+     "Practically all good pike"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 474,
+     "state": "PA"
+    },
+    {
+     "name": "Lemoyne",
+     "cum_mi": 1.3,
+     "kind": "step",
+     "page": 474
+    },
+    {
+     "name": "New Kingston",
+     "cum_mi": 11.3,
+     "kind": "step",
+     "page": 474
+    },
+    {
+     "name": "Balfour",
+     "cum_mi": 14.8,
+     "kind": "step",
+     "page": 474
+    },
+    {
+     "name": "Carlisle",
+     "cum_mi": 18.2,
+     "kind": "step",
+     "page": 474
+    },
+    {
+     "name": "Centerville",
+     "cum_mi": 27.3,
+     "kind": "step",
+     "page": 474
+    },
+    {
+     "name": "Walnut Bottom",
+     "cum_mi": 32.7,
+     "kind": "step",
+     "page": 474
+    },
+    {
+     "name": "Shippensburg",
+     "cum_mi": 39.7,
+     "kind": "step",
+     "page": 474
+    },
+    {
+     "name": "Green Village",
+     "cum_mi": 45.8,
+     "kind": "step",
+     "page": 474
+    },
+    {
+     "name": "Chambersburg",
+     "cum_mi": 50.7,
+     "kind": "step",
+     "page": 474
+    },
+    {
+     "name": "St. Thomas",
+     "cum_mi": 58.0,
+     "kind": "step",
+     "page": 474
+    },
+    {
+     "name": "Fort Loudon",
+     "cum_mi": 64.2,
+     "kind": "step",
+     "page": 474
+    },
+    {
+     "name": "McConnellsburg",
+     "cum_mi": 72.2,
+     "kind": "step",
+     "page": 475
+    },
+    {
+     "name": "Breezewood",
+     "cum_mi": 89.9,
+     "kind": "step",
+     "page": 475
+    },
+    {
+     "name": "Everett",
+     "cum_mi": 98.1,
+     "kind": "step",
+     "page": 475
+    },
+    {
+     "name": "Mt. Dallas",
+     "cum_mi": 99.4,
+     "kind": "step",
+     "page": 475
+    },
+    {
+     "name": "Bedford",
+     "cum_mi": 106.0,
+     "kind": "step",
+     "page": 475
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 457,
+   "origin": "Harrisburg",
+   "destination": "Gettysburg",
+   "total_mi": 36.2,
+   "reverse_route": 498,
+   "surface_text": "Via Dillsburg, Clear Spring and Heidlersburg. This is the best connection between the two points. Mostly gravel and clay, with some short stretches of State macadam. Rolling country, with some attractive scenery.",
+   "surface_segments": [
+    [
+     0.0,
+     36.2,
+     "Mostly gravel and clay, with some short stretches of State macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 475,
+     "state": "PA"
+    },
+    {
+     "name": "Shepherdstown",
+     "cum_mi": 8.7,
+     "kind": "step",
+     "page": 475
+    },
+    {
+     "name": "Dillsburg",
+     "cum_mi": 13.9,
+     "kind": "step",
+     "page": 475
+    },
+    {
+     "name": "Clear Spring",
+     "cum_mi": 18.0,
+     "kind": "step",
+     "page": 475
+    },
+    {
+     "name": "York Spring",
+     "cum_mi": 22.5,
+     "kind": "step",
+     "page": 475
+    },
+    {
+     "name": "Heidlersburg",
+     "cum_mi": 26.7,
+     "kind": "step",
+     "page": 475
+    },
+    {
+     "name": "Gettysburg",
+     "cum_mi": 36.2,
+     "kind": "step",
+     "page": 476
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 458,
+   "origin": "Harrisburg",
+   "destination": "York",
+   "total_mi": 31.2,
+   "reverse_route": null,
+   "reverse_route_printed": "648A",
+   "surface_text": "Via New Cumberland, Lewisberry and Yorkhaven. The best connection between the two points. Toll, about 20c. This road will soon be taken over and improved by the state. Rock, clay and gravel. Some hills and several sharp turns. The road is well sign-posted by the State Highway Department. In connection with Route 459, this makes the most direct route between the Pennsylvania Capital and Baltimore.",
+   "surface_segments": [
+    [
+     0.0,
+     31.2,
+     "Rock, clay and gravel"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 476,
+     "state": "PA"
+    },
+    {
+     "name": "New Cumberland",
+     "cum_mi": 3.3,
+     "kind": "step",
+     "page": 476
+    },
+    {
+     "name": "Lewisberry",
+     "cum_mi": 12.1,
+     "kind": "step",
+     "page": 476
+    },
+    {
+     "name": "Newberrytown",
+     "cum_mi": 16.1,
+     "kind": "step",
+     "page": 476
+    },
+    {
+     "name": "Yorkhaven",
+     "cum_mi": 20.7,
+     "kind": "step",
+     "page": 476
+    },
+    {
+     "name": "Manchester",
+     "cum_mi": 24.3,
+     "kind": "step",
+     "page": 476
+    },
+    {
+     "name": "Emigsville",
+     "cum_mi": 27.2,
+     "kind": "step",
+     "page": 476
+    },
+    {
+     "name": "York",
+     "cum_mi": 31.2,
+     "kind": "step",
+     "page": 476
+    }
+   ],
+   "notes": "Reverse route printed '648A' (non-integer). Non-place line printed '1.2 0.1' after 0.8 (misprint).",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 459,
+   "origin": "York",
+   "destination": "Baltimore",
+   "total_mi": 49.5,
+   "reverse_route": 648,
+   "surface_text": "Via Loganville, Shrewsbury, Parkton, Hereford and Towson. Special Caution: This route should under no consideration be taken as a direct connection between York and Baltimore. As a matter of fact, it is only inserted for the benefit of people using the road between Hereford and Baltimore, which is all macadam, and in good condition. From York to Hereford, however, the road is extremely poor and is not recommended. At present the road, besides being extremely hilly, is full of deep ruts and ravines, rocks and boulders, water-bars and ditches. Until the authorities have seen fit to remedy this state of affairs, through traffic from Harrisburg or York to Baltimore, should go via Gettysburg or Lancaster. Both of these ways are considerably longer, but in spite of this fact much better time can be made over them.",
+   "surface_segments": [
+    [
+     0.0,
+     27.6,
+     "From York to Hereford, however, the road is extremely poor"
+    ],
+    [
+     27.6,
+     49.5,
+     "between Hereford and Baltimore, which is all macadam, and in good condition"
+    ]
+   ],
+   "places": [
+    {
+     "name": "York",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 477,
+     "state": "PA"
+    },
+    {
+     "name": "Loganville",
+     "cum_mi": 8.3,
+     "kind": "step",
+     "page": 477
+    },
+    {
+     "name": "Shrewsbury",
+     "cum_mi": 14.3,
+     "kind": "step",
+     "page": 477,
+     "state": "PA"
+    },
+    {
+     "name": "Maryland Line",
+     "cum_mi": 18.4,
+     "kind": "step",
+     "page": 477,
+     "state": "MD"
+    },
+    {
+     "name": "Parkton",
+     "cum_mi": 23.8,
+     "kind": "step",
+     "page": 477
+    },
+    {
+     "name": "Hereford",
+     "cum_mi": 27.6,
+     "kind": "step",
+     "page": 477
+    },
+    {
+     "name": "Cockeysville",
+     "cum_mi": 35.4,
+     "kind": "step",
+     "page": 477
+    },
+    {
+     "name": "Towson",
+     "cum_mi": 41.6,
+     "kind": "step",
+     "page": 477
+    },
+    {
+     "name": "Govans",
+     "cum_mi": 44.9,
+     "kind": "step",
+     "page": 477
+    },
+    {
+     "name": "Baltimore",
+     "cum_mi": 49.5,
+     "kind": "step",
+     "page": 477
+    }
+   ],
+   "notes": "Surface segments split at Hereford (27.6, a place mileage) per the named endpoints; text says 'coming on macadam 31.0'.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 460,
+   "origin": "Harrisburg",
+   "destination": "Lancaster",
+   "total_mi": 36.6,
+   "reverse_route": 269,
+   "surface_text": "Via Steelton, Elizabethtown and Mt. Joy. Turnpike nearly all the way. The road is rather rolling in places, and the trip on the whole is not uninteresting. Toll, 34c.",
+   "surface_segments": [
+    [
+     0.0,
+     36.6,
+     "Turnpike nearly all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 477,
+     "state": "PA"
+    },
+    {
+     "name": "Steelton",
+     "cum_mi": 3.2,
+     "kind": "step",
+     "page": 477
+    },
+    {
+     "name": "Middletown",
+     "cum_mi": 9.9,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Elizabethtown",
+     "cum_mi": 17.8,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Rheems",
+     "cum_mi": 20.2,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Florin",
+     "cum_mi": 23.0,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Mt. Joy",
+     "cum_mi": 24.3,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Salunga",
+     "cum_mi": 28.5,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Landisville",
+     "cum_mi": 29.5,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Lancaster",
+     "cum_mi": 36.6,
+     "kind": "step",
+     "page": 478
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 460,
+   "route_suffix": "A",
+   "origin": "Lancaster",
+   "destination": "Elkton",
+   "total_mi": 57.7,
+   "reverse_route": 281,
+   "surface_text": "A thru route from Central Pennsylvania to the Eastern Shore of Maryland, avoiding all large towns. Via Refton, Quarryville, Peach Bottom, Conowingo and Fair Hill. Macadam and gravel all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     57.7,
+     "Macadam and gravel all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Lancaster",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 478,
+     "state": "PA"
+    },
+    {
+     "name": "Refton",
+     "cum_mi": 8.6,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "New Providence",
+     "cum_mi": 11.4,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Quarryville",
+     "cum_mi": 14.7,
+     "kind": "step",
+     "page": 479
+    },
+    {
+     "name": "Mechanics Grove",
+     "cum_mi": 18.4,
+     "kind": "step",
+     "page": 479
+    },
+    {
+     "name": "Peach Bottom",
+     "cum_mi": 21.7,
+     "kind": "step",
+     "page": 479
+    },
+    {
+     "name": "Eldora",
+     "cum_mi": 23.4,
+     "kind": "step",
+     "page": 479
+    },
+    {
+     "name": "Wakefield",
+     "cum_mi": 24.9,
+     "kind": "step",
+     "page": 479
+    },
+    {
+     "name": "Pleasant Grove",
+     "cum_mi": 27.8,
+     "kind": "step",
+     "page": 479,
+     "state": "PA"
+    },
+    {
+     "name": "Pilot",
+     "cum_mi": 29.6,
+     "kind": "step",
+     "page": 479,
+     "state": "MD"
+    },
+    {
+     "name": "Conowingo",
+     "cum_mi": 31.5,
+     "kind": "step",
+     "page": 479
+    },
+    {
+     "name": "Rising Sun",
+     "cum_mi": 39.7,
+     "kind": "step",
+     "page": 479
+    },
+    {
+     "name": "Calvert",
+     "cum_mi": 44.1,
+     "kind": "step",
+     "page": 479
+    },
+    {
+     "name": "Fair Hill",
+     "cum_mi": 50.3,
+     "kind": "step",
+     "page": 479
+    },
+    {
+     "name": "Elkton",
+     "cum_mi": 57.7,
+     "kind": "step",
+     "page": 479,
+     "state": "MD"
+    }
+   ],
+   "notes": "Printed as 'Route 460 A' (a separate numbered route, not a Note variant); stored as route 460 with route_suffix 'A'. Running header of p479 reads 'Route 461'.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 461,
+   "origin": "Harrisburg",
+   "destination": "Delaware Water Gap",
+   "total_mi": 129.7,
+   "reverse_route": 340,
+   "surface_text": "Via Linglestown, Ono, Pottsville, Port Carbon, Tuscarora, Tamaqua, Mauch Chunk and Lehighton. Hilly and winding; clay, gravel and Sproul road most of the way, with some macadam. This route leads thru the anthracite coal region. With option, Linglestown to Pine Grove via Greenpoint in Note A. This note is several miles shorter than the regular route, but road conditions on the latter are somewhat better.",
+   "surface_segments": [
+    [
+     0.0,
+     129.7,
+     "Hilly and winding; clay, gravel and Sproul road most of the way, with some macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 479,
+     "state": "PA"
+    },
+    {
+     "name": "Progress",
+     "cum_mi": 3.3,
+     "kind": "step",
+     "page": 480
+    },
+    {
+     "name": "Linglestown",
+     "cum_mi": 8.7,
+     "kind": "step",
+     "page": 480
+    },
+    {
+     "name": "Shellsville",
+     "cum_mi": 15.4,
+     "kind": "step",
+     "page": 480
+    },
+    {
+     "name": "Grantville",
+     "cum_mi": 17.1,
+     "kind": "step",
+     "page": 480
+    },
+    {
+     "name": "E. Hanover",
+     "cum_mi": 20.4,
+     "kind": "step",
+     "page": 480
+    },
+    {
+     "name": "Harper's Tavern",
+     "cum_mi": 21.3,
+     "kind": "step",
+     "page": 480
+    },
+    {
+     "name": "Ono",
+     "cum_mi": 23.6,
+     "kind": "step",
+     "page": 480
+    },
+    {
+     "name": "Bordnersville",
+     "cum_mi": 27.9,
+     "kind": "step",
+     "page": 480
+    },
+    {
+     "name": "Inwood",
+     "cum_mi": 30.9,
+     "kind": "step",
+     "page": 480,
+     "note": "printed 'Inwood (or Onset P. O.)'"
+    },
+    {
+     "name": "Suedberg",
+     "cum_mi": 37.8,
+     "kind": "step",
+     "page": 480
+    },
+    {
+     "name": "Pine Grove",
+     "cum_mi": 43.0,
+     "kind": "step",
+     "page": 480
+    },
+    {
+     "name": "Friedensburg",
+     "cum_mi": 51.7,
+     "kind": "step",
+     "page": 480
+    },
+    {
+     "name": "Schuylkill Haven",
+     "cum_mi": 55.9,
+     "kind": "step",
+     "page": 480
+    }
+   ],
+   "notes": "Continues past p480 (last line 56.6); Note A (Linglestown-Pine Grove via Greenpoint) not on these pages.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "segments_tile": true
+   }
+  }
+ ]
+}

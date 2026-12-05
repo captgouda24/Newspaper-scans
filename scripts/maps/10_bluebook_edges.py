@@ -11,9 +11,13 @@ todo = []
 for f in sys.argv[3:]:
     J = json.load(open(f)); todo += [(J["source"], r) for r in J["routes"]]
 # merge page-boundary continuations into the route object with the same number (and variant)
+def suffix(r):
+    lab = str(r.get("route_label") or "")
+    sfx = r.get("route_suffix") or (lab[len(str(r["route"])):] if lab.startswith(str(r["route"])) else "") or r.get("variant") or ""
+    return str(sfx).strip()
 main = {}
 for src, r in todo:
-    k = (src.get("ia_id"), r["route"], r.get("variant", ""))
+    k = (src.get("ia_id"), r["route"], suffix(r))
     if k in main and (r.get("continuation") or main[k][1].get("continuation")):
         base = main[k][1] if not main[k][1].get("continuation") else r
         other = r if base is main[k][1] else main[k][1]
@@ -23,7 +27,7 @@ for src, r in todo:
     elif k not in main: main[k] = (src, r)
 todo = list(main.values())
 for src, r in todo:
-    rid = f"{r['route']}{r.get('variant', '')}"; dropped = []
+    rid = f"{r['route']}{suffix(r)}"; dropped = []
     keep = []
     for p in r["places"]:
         if p["cum_mi"] is None or (keep and p["cum_mi"] <= keep[-1]["cum_mi"]): dropped.append(p["name"]); continue

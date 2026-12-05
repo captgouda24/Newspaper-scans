@@ -1,0 +1,2877 @@
+{
+ "source": {
+  "ia_id": "automobilebluebo1923unse",
+  "year": 1923,
+  "volume": "Official Automobile Blue Book 1923, vol. 3",
+  "pages": [
+   193,
+   194,
+   195,
+   196,
+   197,
+   198,
+   199,
+   200,
+   201,
+   202,
+   203,
+   204,
+   205,
+   206,
+   207
+  ],
+  "leaves": [
+   212,
+   213,
+   214,
+   215,
+   216,
+   217,
+   218,
+   219,
+   220,
+   221,
+   222,
+   223,
+   224,
+   225,
+   226
+  ],
+  "leaf_offset": 19,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5 (subagent shard 26), read from page images"
+ },
+ "routes": [
+  {
+   "route": 240,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Red House",
+     "cum_mi": 25.6,
+     "kind": "step",
+     "page": 193
+    },
+    {
+     "name": "Steamburg",
+     "cum_mi": 31.1,
+     "kind": "thru",
+     "page": 193
+    },
+    {
+     "name": "E. Randolph",
+     "cum_mi": 36.9,
+     "kind": "thru",
+     "page": 193
+    },
+    {
+     "name": "Randolph",
+     "cum_mi": 38.6,
+     "kind": "step",
+     "page": 193
+    },
+    {
+     "name": "Kennedy",
+     "cum_mi": 45.9,
+     "kind": "step",
+     "page": 193
+    },
+    {
+     "name": "Falconer",
+     "cum_mi": 52.3,
+     "kind": "step",
+     "page": 193
+    },
+    {
+     "name": "Jamestown",
+     "cum_mi": 55.2,
+     "kind": "step",
+     "page": 193
+    }
+   ],
+   "continuation": true,
+   "note": "Continuation from a page before leaf 212. Running header on p193 reads 'Route 241' (right column); route number 240 taken from cross-references (p194 'Route 240 to Jamestown'; 'Ahead 20.7 is Route 241 to Buffalo'). Total not shown on these pages.",
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": null
+   }
+  },
+  {
+   "route": 241,
+   "origin": "Salamanca",
+   "destination": "Buffalo",
+   "total_mi": 66.3,
+   "reverse_route": 242,
+   "surface_text": "Via Little Valley, Cattaraugus and Dayton. Nearly all hard surfaced road.",
+   "surface_segments": [
+    [
+     0.0,
+     66.3,
+     "Via Little Valley, Cattaraugus and Dayton. Nearly all hard surfaced road."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Salamanca",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 193,
+     "state": "NY"
+    },
+    {
+     "name": "Little Valley Center",
+     "cum_mi": 5.6,
+     "kind": "thru",
+     "page": 193
+    },
+    {
+     "name": "Little Valley",
+     "cum_mi": 9.0,
+     "kind": "step",
+     "page": 193
+    },
+    {
+     "name": "New Albion",
+     "cum_mi": 14.7,
+     "kind": "step",
+     "page": 193
+    },
+    {
+     "name": "Cattaraugus",
+     "cum_mi": 17.9,
+     "kind": "thru",
+     "page": 193
+    },
+    {
+     "name": "Wesley",
+     "cum_mi": 23.6,
+     "kind": "step",
+     "page": 193
+    },
+    {
+     "name": "Dayton",
+     "cum_mi": 27.5,
+     "kind": "step",
+     "page": 193
+    },
+    {
+     "name": "Gowanda",
+     "cum_mi": 32.0,
+     "kind": "step",
+     "page": 193
+    },
+    {
+     "name": "Lawtons",
+     "cum_mi": 37.9,
+     "kind": "thru",
+     "page": 193
+    },
+    {
+     "name": "North Collins",
+     "cum_mi": 41.8,
+     "kind": "step",
+     "page": 194
+    },
+    {
+     "name": "Eden Center",
+     "cum_mi": 46.6,
+     "kind": "thru",
+     "page": 194
+    },
+    {
+     "name": "Hamburg",
+     "cum_mi": 52.5,
+     "kind": "step",
+     "page": 194
+    },
+    {
+     "name": "Lackawanna",
+     "cum_mi": 60.3,
+     "kind": "step",
+     "page": 194
+    },
+    {
+     "name": "Buffalo",
+     "cum_mi": 66.3,
+     "kind": "step",
+     "page": 194,
+     "state": "NY"
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 242,
+   "origin": "Buffalo",
+   "destination": "Salamanca",
+   "total_mi": 66.3,
+   "reverse_route": 241,
+   "surface_text": "Via Dayton, Cattaraugus and Little Valley. Nearly all hard surfaced road.",
+   "surface_segments": [
+    [
+     0.0,
+     66.3,
+     "Via Dayton, Cattaraugus and Little Valley. Nearly all hard surfaced road."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Buffalo",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 194,
+     "state": "NY"
+    },
+    {
+     "name": "Lackawanna",
+     "cum_mi": 6.0,
+     "kind": "step",
+     "page": 194
+    },
+    {
+     "name": "Hamburg",
+     "cum_mi": 13.8,
+     "kind": "step",
+     "page": 194
+    },
+    {
+     "name": "Eden Center",
+     "cum_mi": 19.7,
+     "kind": "thru",
+     "page": 194
+    },
+    {
+     "name": "North Collins",
+     "cum_mi": 24.5,
+     "kind": "step",
+     "page": 194
+    },
+    {
+     "name": "Lawtons",
+     "cum_mi": 28.4,
+     "kind": "thru",
+     "page": 194
+    },
+    {
+     "name": "Gowanda",
+     "cum_mi": 34.3,
+     "kind": "step",
+     "page": 194
+    },
+    {
+     "name": "Dayton",
+     "cum_mi": 38.8,
+     "kind": "step",
+     "page": 194
+    },
+    {
+     "name": "Wesley",
+     "cum_mi": 42.7,
+     "kind": "step",
+     "page": 194
+    },
+    {
+     "name": "Cattaraugus",
+     "cum_mi": 48.4,
+     "kind": "step",
+     "page": 194
+    },
+    {
+     "name": "New Albion",
+     "cum_mi": 51.6,
+     "kind": "step",
+     "page": 194
+    },
+    {
+     "name": "Little Valley",
+     "cum_mi": 57.3,
+     "kind": "step",
+     "page": 194
+    },
+    {
+     "name": "Little Valley Center",
+     "cum_mi": 59.7,
+     "kind": "thru",
+     "page": 194
+    },
+    {
+     "name": "Salamanca",
+     "cum_mi": 66.3,
+     "kind": "step",
+     "page": 194,
+     "state": "NY"
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 243,
+   "origin": "Wellsville",
+   "destination": "Coudersport",
+   "total_mi": 32.9,
+   "reverse_route": 349,
+   "surface_text": "Via Genesee and Colesburg. Macadam and gravel roads; thru rolling, winding country.",
+   "surface_segments": [
+    [
+     0.0,
+     32.9,
+     "Macadam and gravel roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Wellsville",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 194,
+     "state": "NY"
+    },
+    {
+     "name": "Shongo",
+     "cum_mi": 8.0,
+     "kind": "step",
+     "page": 194,
+     "state": "NY"
+    },
+    {
+     "name": "Genesee",
+     "cum_mi": 10.4,
+     "kind": "step",
+     "page": 194,
+     "state": "PA"
+    },
+    {
+     "name": "Gold",
+     "cum_mi": 19.1,
+     "kind": "step",
+     "page": 194
+    },
+    {
+     "name": "Raymond",
+     "cum_mi": 20.6,
+     "kind": "step",
+     "page": 194
+    },
+    {
+     "name": "Seven Bridges",
+     "cum_mi": 24.0,
+     "kind": "step",
+     "page": 194
+    },
+    {
+     "name": "Colesburg",
+     "cum_mi": 25.7,
+     "kind": "step",
+     "page": 194
+    },
+    {
+     "name": "Coudersport",
+     "cum_mi": 32.9,
+     "kind": "step",
+     "page": 194,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 244,
+   "origin": "Elmira",
+   "destination": "Mansfield",
+   "total_mi": 30.8,
+   "reverse_route": 245,
+   "surface_text": "Via Jobs Corners and Roseville. First 15 miles hard surfaced road; balance dirt.",
+   "surface_segments": [
+    [
+     0.0,
+     15.0,
+     "hard surfaced road"
+    ],
+    [
+     15.0,
+     30.8,
+     "dirt"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Elmira",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 194,
+     "state": "NY"
+    },
+    {
+     "name": "Pine City",
+     "cum_mi": 6.4,
+     "kind": "thru",
+     "page": 194
+    },
+    {
+     "name": "Mosherville",
+     "cum_mi": 11.3,
+     "kind": "step",
+     "page": 194,
+     "state": "NY"
+    },
+    {
+     "name": "Daggett",
+     "cum_mi": 13.7,
+     "kind": "thru",
+     "page": 194,
+     "state": "PA"
+    },
+    {
+     "name": "Jobs Corners",
+     "cum_mi": 15.2,
+     "kind": "step",
+     "page": 194
+    },
+    {
+     "name": "Roseville",
+     "cum_mi": 21.3,
+     "kind": "thru",
+     "page": 194
+    },
+    {
+     "name": "Mansfield",
+     "cum_mi": 30.8,
+     "kind": "step",
+     "page": 195,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 245,
+   "origin": "Mansfield",
+   "destination": "Elmira",
+   "total_mi": 30.8,
+   "reverse_route": 244,
+   "surface_text": "Via Roseville and Jobs Corners. First 15 miles dirt road; balance hard surfaced.",
+   "surface_segments": [
+    [
+     0.0,
+     15.0,
+     "dirt road"
+    ],
+    [
+     15.0,
+     30.8,
+     "hard surfaced"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Mansfield",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 195,
+     "state": "PA"
+    },
+    {
+     "name": "Roseville",
+     "cum_mi": 9.5,
+     "kind": "thru",
+     "page": 195
+    },
+    {
+     "name": "Jobs Corners",
+     "cum_mi": 15.6,
+     "kind": "step",
+     "page": 195
+    },
+    {
+     "name": "Daggett",
+     "cum_mi": 17.1,
+     "kind": "thru",
+     "page": 195,
+     "state": "PA"
+    },
+    {
+     "name": "Mosherville",
+     "cum_mi": 19.5,
+     "kind": "thru",
+     "page": 195,
+     "state": "NY"
+    },
+    {
+     "name": "Pine City",
+     "cum_mi": 24.4,
+     "kind": "thru",
+     "page": 195
+    },
+    {
+     "name": "Elmira",
+     "cum_mi": 30.8,
+     "kind": "step",
+     "page": 195,
+     "state": "NY"
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 246,
+   "origin": "Smethport",
+   "destination": "Warren",
+   "total_mi": 54.1,
+   "reverse_route": 354,
+   "surface_text": "Via Bradford and Kinzua. Hard surfaced road to Custer City; balance mostly dirt—some macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     21.4,
+     "Hard surfaced road"
+    ],
+    [
+     21.4,
+     54.1,
+     "mostly dirt—some macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Smethport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 195
+    },
+    {
+     "name": "Farmers Valley",
+     "cum_mi": 4.4,
+     "kind": "step",
+     "page": 195
+    },
+    {
+     "name": "Rew",
+     "cum_mi": 10.7,
+     "kind": "thru",
+     "page": 195
+    },
+    {
+     "name": "Bradford",
+     "cum_mi": 17.9,
+     "kind": "step",
+     "page": 195
+    },
+    {
+     "name": "Custer City",
+     "cum_mi": 21.4,
+     "kind": "step",
+     "page": 196
+    },
+    {
+     "name": "Sugar Run",
+     "cum_mi": 38.9,
+     "kind": "step",
+     "page": 196
+    },
+    {
+     "name": "Kinzua",
+     "cum_mi": 41.5,
+     "kind": "step",
+     "page": 196
+    },
+    {
+     "name": "Warren",
+     "cum_mi": 54.1,
+     "kind": "step",
+     "page": 196
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 248,
+   "origin": "Williamsport",
+   "destination": "Elmira",
+   "total_mi": 75.6,
+   "reverse_route": 235,
+   "surface_text": "Via Trout Run, Canton and Troy. 35 miles hard surfaced road; balance dirt.",
+   "surface_segments": [
+    [
+     0.0,
+     35.0,
+     "hard surfaced road"
+    ],
+    [
+     35.0,
+     75.6,
+     "dirt"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 196,
+     "state": "PA"
+    },
+    {
+     "name": "Hepburnville",
+     "cum_mi": 7.6,
+     "kind": "thru",
+     "page": 196
+    },
+    {
+     "name": "Cogan Valley",
+     "cum_mi": 8.9,
+     "kind": "thru",
+     "page": 196
+    },
+    {
+     "name": "Powys",
+     "cum_mi": 11.3,
+     "kind": "thru",
+     "page": 196
+    },
+    {
+     "name": "Trout Run",
+     "cum_mi": 14.9,
+     "kind": "step",
+     "page": 196
+    },
+    {
+     "name": "Bodine",
+     "cum_mi": 21.2,
+     "kind": "thru",
+     "page": 196
+    },
+    {
+     "name": "Ralston",
+     "cum_mi": 25.9,
+     "kind": "thru",
+     "page": 196
+    },
+    {
+     "name": "Roaring Branch",
+     "cum_mi": 30.1,
+     "kind": "step",
+     "page": 196
+    },
+    {
+     "name": "Grover",
+     "cum_mi": 37.0,
+     "kind": "step",
+     "page": 196
+    },
+    {
+     "name": "Canton",
+     "cum_mi": 40.2,
+     "kind": "step",
+     "page": 196
+    },
+    {
+     "name": "Troy",
+     "cum_mi": 50.7,
+     "kind": "step",
+     "page": 196
+    },
+    {
+     "name": "Columbia Cross Roads",
+     "cum_mi": 56.4,
+     "kind": "thru",
+     "page": 196
+    },
+    {
+     "name": "Gillett",
+     "cum_mi": 63.6,
+     "kind": "thru",
+     "page": 196
+    },
+    {
+     "name": "Fassett",
+     "cum_mi": 67.0,
+     "kind": "thru",
+     "page": 196,
+     "state": "PA"
+    },
+    {
+     "name": "Elmira",
+     "cum_mi": 75.6,
+     "kind": "step",
+     "page": 196,
+     "state": "NY"
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 249,
+   "origin": "Williamsport",
+   "destination": "Painted Post",
+   "total_mi": 79.4,
+   "reverse_route": 236,
+   "surface_text": "Via Trout Run, Blossburg and Mansfield. All hard surfaced road.",
+   "surface_segments": [
+    [
+     0.0,
+     79.4,
+     "Via Trout Run, Blossburg and Mansfield. All hard surfaced road."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 196,
+     "state": "PA"
+    },
+    {
+     "name": "Hepburnville",
+     "cum_mi": 7.6,
+     "kind": "thru",
+     "page": 196
+    },
+    {
+     "name": "Cogan Valley",
+     "cum_mi": 8.9,
+     "kind": "thru",
+     "page": 196
+    },
+    {
+     "name": "Powys",
+     "cum_mi": 11.3,
+     "kind": "thru",
+     "page": 196
+    },
+    {
+     "name": "Trout Run",
+     "cum_mi": 14.9,
+     "kind": "step",
+     "page": 196
+    },
+    {
+     "name": "Buttonwood",
+     "cum_mi": 25.8,
+     "kind": "thru",
+     "page": 196
+    },
+    {
+     "name": "Liberty",
+     "cum_mi": 30.6,
+     "kind": "step",
+     "page": 196
+    },
+    {
+     "name": "Sebring",
+     "cum_mi": 31.4,
+     "kind": "thru",
+     "page": 196
+    },
+    {
+     "name": "Blossburg",
+     "cum_mi": 41.2,
+     "kind": "step",
+     "page": 196
+    },
+    {
+     "name": "Covington",
+     "cum_mi": 46.2,
+     "kind": "step",
+     "page": 197
+    },
+    {
+     "name": "Canoe Camp",
+     "cum_mi": 49.0,
+     "kind": "thru",
+     "page": 197
+    },
+    {
+     "name": "Mansfield",
+     "cum_mi": 50.8,
+     "kind": "step",
+     "page": 197
+    },
+    {
+     "name": "Tioga",
+     "cum_mi": 59.3,
+     "kind": "step",
+     "page": 197
+    },
+    {
+     "name": "Lawrenceville",
+     "cum_mi": 66.6,
+     "kind": "step",
+     "page": 197,
+     "state": "PA"
+    },
+    {
+     "name": "Lindley",
+     "cum_mi": 68.9,
+     "kind": "thru",
+     "page": 197,
+     "state": "NY"
+    },
+    {
+     "name": "Preshno",
+     "cum_mi": 73.2,
+     "kind": "thru",
+     "page": 197
+    },
+    {
+     "name": "Painted Post",
+     "cum_mi": 79.4,
+     "kind": "step",
+     "page": 197,
+     "state": "NY"
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 250,
+   "origin": "Williamsport",
+   "destination": "Eagles Mere",
+   "total_mi": 34.8,
+   "reverse_route": 233,
+   "surface_text": "Via Montoursville, Picture Rocks and Muncy Valley. Hard surfaced to Picture Rocks except short stretch of gravel out of Halls; balance dirt.",
+   "surface_segments": [
+    [
+     0.0,
+     17.9,
+     "Hard surfaced (except short stretch of gravel out of Halls)"
+    ],
+    [
+     17.9,
+     34.8,
+     "dirt"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 197
+    },
+    {
+     "name": "Montoursville",
+     "cum_mi": 4.4,
+     "kind": "step",
+     "page": 197
+    },
+    {
+     "name": "Halls",
+     "cum_mi": 9.9,
+     "kind": "step",
+     "page": 197
+    },
+    {
+     "name": "Pennsville",
+     "cum_mi": 11.4,
+     "kind": "thru",
+     "page": 197
+    },
+    {
+     "name": "Hughesville",
+     "cum_mi": 15.4,
+     "kind": "step",
+     "page": 197
+    },
+    {
+     "name": "Picture Rocks",
+     "cum_mi": 17.9,
+     "kind": "step",
+     "page": 197
+    },
+    {
+     "name": "Tivoli",
+     "cum_mi": 20.1,
+     "kind": "step",
+     "page": 197
+    },
+    {
+     "name": "Glen Mawr",
+     "cum_mi": 22.5,
+     "kind": "step",
+     "page": 197
+    },
+    {
+     "name": "Strawbridge",
+     "cum_mi": 26.0,
+     "kind": "thru",
+     "page": 197
+    },
+    {
+     "name": "Muncy Valley",
+     "cum_mi": 29.0,
+     "kind": "step",
+     "page": 197
+    },
+    {
+     "name": "Eagles Mere",
+     "cum_mi": 34.8,
+     "kind": "step",
+     "page": 197
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 251,
+   "origin": "Eagles Mere",
+   "destination": "Towanda",
+   "total_mi": 36.4,
+   "reverse_route": 232,
+   "surface_text": "Via Satterfield Sta. and New Albany. Dirt roads most of the way, hilly and narrow in places.",
+   "surface_segments": [
+    [
+     0.0,
+     36.4,
+     "Dirt roads most of the way, hilly and narrow in places"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Eagles Mere",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 197
+    },
+    {
+     "name": "Laporte",
+     "cum_mi": 5.9,
+     "kind": "step",
+     "page": 197
+    },
+    {
+     "name": "Dushore",
+     "cum_mi": 15.0,
+     "kind": "step",
+     "page": 197
+    },
+    {
+     "name": "Laddsburg",
+     "cum_mi": 20.7,
+     "kind": "thru",
+     "page": 197
+    },
+    {
+     "name": "New Albany",
+     "cum_mi": 23.4,
+     "kind": "step",
+     "page": 197
+    },
+    {
+     "name": "Monroeton",
+     "cum_mi": 32.3,
+     "kind": "step",
+     "page": 197
+    },
+    {
+     "name": "Towanda",
+     "cum_mi": 36.4,
+     "kind": "step",
+     "page": 197
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 253,
+   "origin": "Williamsport",
+   "destination": "Harrisburg",
+   "total_mi": 93.8,
+   "reverse_route": 261,
+   "surface_text": "Via Muncy, Milton, Northumberland, Sunbury, Selinsgrove, Liverpool and Clark's Ferry. All hard surfaced road. There may be some short stretches under construction.",
+   "surface_segments": [
+    [
+     0.0,
+     93.8,
+     "All hard surfaced road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "Montoursville",
+     "cum_mi": 4.5,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "Halls",
+     "cum_mi": 10.0,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "Muncy",
+     "cum_mi": 13.2,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "McEwensville",
+     "cum_mi": 22.8,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "Milton",
+     "cum_mi": 27.3,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "Lewisburg",
+     "cum_mi": 31.2,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "Northumberland",
+     "cum_mi": 38.4,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "Sunbury",
+     "cum_mi": 40.9,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "Shamokin Dam",
+     "cum_mi": 41.4,
+     "kind": "thru",
+     "page": 198
+    },
+    {
+     "name": "Rolling Green",
+     "cum_mi": 43.0,
+     "kind": "thru",
+     "page": 198
+    },
+    {
+     "name": "Selinsgrove",
+     "cum_mi": 45.7,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "Port Treverton",
+     "cum_mi": 52.2,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "Chapman",
+     "cum_mi": 54.1,
+     "kind": "thru",
+     "page": 198
+    },
+    {
+     "name": "Independence",
+     "cum_mi": 54.7,
+     "kind": "thru",
+     "page": 198
+    },
+    {
+     "name": "McKee Half Falls",
+     "cum_mi": 56.5,
+     "kind": "thru",
+     "page": 198
+    },
+    {
+     "name": "Liverpool",
+     "cum_mi": 64.4,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "Montgomery's Ferry",
+     "cum_mi": 69.5,
+     "kind": "thru",
+     "page": 198
+    },
+    {
+     "name": "New Buffalo",
+     "cum_mi": 74.1,
+     "kind": "thru",
+     "page": 198
+    },
+    {
+     "name": "Clark's Ferry",
+     "cum_mi": 78.9,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "Dauphin",
+     "cum_mi": 85.5,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "Fort Hunter",
+     "cum_mi": 88.1,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "Coxestown",
+     "cum_mi": 89.6,
+     "kind": "thru",
+     "page": 198
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 93.8,
+     "kind": "step",
+     "page": 198
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 254,
+   "origin": "Selinsgrove",
+   "destination": "Lewistown",
+   "total_mi": 44.0,
+   "reverse_route": 309,
+   "surface_text": "Via Middleburg and Beaver Springs. Mostly graded dirt road; some short stretches of stone and macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     44.0,
+     "Mostly graded dirt road; some short stretches of stone and macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Selinsgrove",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "Salem",
+     "cum_mi": 2.4,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "Kreamer",
+     "cum_mi": 6.0,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "Middleburg",
+     "cum_mi": 11.0,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "Beavertown",
+     "cum_mi": 18.4,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "Beaver Springs",
+     "cum_mi": 20.7,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "McClure",
+     "cum_mi": 27.1,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "Shindle",
+     "cum_mi": 33.2,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "Alfarata",
+     "cum_mi": 36.1,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "Lewistown",
+     "cum_mi": 44.0,
+     "kind": "step",
+     "page": 198
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 255,
+   "origin": "Williamsport",
+   "destination": "Altoona",
+   "total_mi": 111.2,
+   "reverse_route": 304,
+   "surface_text": "Via Jersey Shore, Lock Haven, Mill Hall, Bellefonte, Pleasant Gap, State College, Warriors Mark and Tyrone. All hard surfaced road except 4 miles of shale.",
+   "surface_segments": [
+    [
+     0.0,
+     111.2,
+     "All hard surfaced road except 4 miles of shale"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 198
+    },
+    {
+     "name": "Linden",
+     "cum_mi": 7.8,
+     "kind": "thru",
+     "page": 199
+    },
+    {
+     "name": "Jersey Shore",
+     "cum_mi": 15.2,
+     "kind": "step",
+     "page": 199
+    },
+    {
+     "name": "Avis",
+     "cum_mi": 19.4,
+     "kind": "step",
+     "page": 199
+    },
+    {
+     "name": "Lock Haven",
+     "cum_mi": 27.4,
+     "kind": "step",
+     "page": 199
+    },
+    {
+     "name": "Flemington",
+     "cum_mi": 29.2,
+     "kind": "step",
+     "page": 199
+    },
+    {
+     "name": "Mill Hall",
+     "cum_mi": 30.7,
+     "kind": "step",
+     "page": 199
+    },
+    {
+     "name": "Cedar Springs",
+     "cum_mi": 33.2,
+     "kind": "step",
+     "page": 199
+    },
+    {
+     "name": "Clintondale",
+     "cum_mi": 38.4,
+     "kind": "step",
+     "page": 199
+    },
+    {
+     "name": "Lamar",
+     "cum_mi": 39.3,
+     "kind": "step",
+     "page": 199
+    },
+    {
+     "name": "Nittany",
+     "cum_mi": 41.2,
+     "kind": "thru",
+     "page": 199
+    },
+    {
+     "name": "Hublersburg",
+     "cum_mi": 45.0,
+     "kind": "thru",
+     "page": 199
+    },
+    {
+     "name": "Zion",
+     "cum_mi": 50.1,
+     "kind": "thru",
+     "page": 199
+    },
+    {
+     "name": "Bellefonte",
+     "cum_mi": 55.1,
+     "kind": "step",
+     "page": 199
+    },
+    {
+     "name": "Axemann",
+     "cum_mi": 57.3,
+     "kind": "thru",
+     "page": 199
+    },
+    {
+     "name": "Pleasant Gap",
+     "cum_mi": 59.6,
+     "kind": "step",
+     "page": 199
+    },
+    {
+     "name": "Lemont",
+     "cum_mi": 64.5,
+     "kind": "step",
+     "page": 199
+    },
+    {
+     "name": "State College",
+     "cum_mi": 67.1,
+     "kind": "step",
+     "page": 199
+    },
+    {
+     "name": "Pine Grove Mills",
+     "cum_mi": 72.7,
+     "kind": "step",
+     "page": 199
+    },
+    {
+     "name": "Graysville",
+     "cum_mi": 80.7,
+     "kind": "thru",
+     "page": 199
+    },
+    {
+     "name": "Warriors Mark",
+     "cum_mi": 89.2,
+     "kind": "step",
+     "page": 199
+    },
+    {
+     "name": "Tyrone",
+     "cum_mi": 95.8,
+     "kind": "step",
+     "page": 199
+    },
+    {
+     "name": "Bellwood",
+     "cum_mi": 103.4,
+     "kind": "step",
+     "page": 199
+    },
+    {
+     "name": "Juniata",
+     "cum_mi": 109.1,
+     "kind": "step",
+     "page": 199
+    },
+    {
+     "name": "Altoona",
+     "cum_mi": 111.2,
+     "kind": "step",
+     "page": 199
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 255,
+   "origin": "Graysville",
+   "destination": "Water Street",
+   "total_mi": 12.1,
+   "reverse_route": null,
+   "surface_text": "Via Spruce Creek. Macadam road.",
+   "surface_segments": [
+    [
+     0.0,
+     12.1,
+     "Via Spruce Creek. Macadam road."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Graysville",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 200
+    },
+    {
+     "name": "Franklinville",
+     "cum_mi": 4.7,
+     "kind": "step",
+     "page": 200
+    },
+    {
+     "name": "Spruce Creek",
+     "cum_mi": 8.8,
+     "kind": "step",
+     "page": 200
+    },
+    {
+     "name": "Water Street",
+     "cum_mi": 12.1,
+     "kind": "step",
+     "page": 200
+    }
+   ],
+   "variant": "a",
+   "note": "Printed reverse: 'Reverse Note (a) Route 308'.",
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 256,
+   "origin": "Williamsport",
+   "destination": "Coudersport",
+   "total_mi": 87.7,
+   "reverse_route": 334,
+   "surface_text": "Via Jersey Shore and Waterville. Hard surfaced road to Jersey Shore; balance dirt, except last 4 miles of macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     15.2,
+     "Hard surfaced road"
+    ],
+    [
+     15.2,
+     83.7,
+     "dirt"
+    ],
+    [
+     83.7,
+     87.7,
+     "macadam (last 4 miles)"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 200
+    },
+    {
+     "name": "Jersey Shore",
+     "cum_mi": 15.2,
+     "kind": "step",
+     "page": 200,
+     "via_other_route": true,
+     "note": "'See Route 255 for directions to' Jersey Shore; intermediate places not listed here"
+    },
+    {
+     "name": "Waterville",
+     "cum_mi": 27.6,
+     "kind": "thru",
+     "page": 200
+    },
+    {
+     "name": "Carter Camp",
+     "cum_mi": 65.1,
+     "kind": "thru",
+     "page": 200
+    },
+    {
+     "name": "Sweden Valley",
+     "cum_mi": 83.7,
+     "kind": "step",
+     "page": 200
+    },
+    {
+     "name": "Coudersport",
+     "cum_mi": 87.7,
+     "kind": "step",
+     "page": 200
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 257,
+   "origin": "Bellefonte",
+   "destination": "Philipsburg",
+   "total_mi": 41.0,
+   "reverse_route": 324,
+   "surface_text": "Via Snow Shoe. 14 miles hard surfaced road; balance dirt.",
+   "surface_segments": [
+    [
+     0.0,
+     14.0,
+     "hard surfaced road"
+    ],
+    [
+     14.0,
+     41.0,
+     "dirt"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bellefonte",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 200
+    },
+    {
+     "name": "Milesburg",
+     "cum_mi": 2.6,
+     "kind": "step",
+     "page": 200
+    },
+    {
+     "name": "Runville",
+     "cum_mi": 6.4,
+     "kind": "thru",
+     "page": 200
+    },
+    {
+     "name": "Snow Shoe",
+     "cum_mi": 16.2,
+     "kind": "step",
+     "page": 200
+    },
+    {
+     "name": "Moshannon",
+     "cum_mi": 19.3,
+     "kind": "step",
+     "page": 200
+    },
+    {
+     "name": "Driftwood",
+     "cum_mi": 26.2,
+     "kind": "thru",
+     "page": 200
+    },
+    {
+     "name": "Kylertown",
+     "cum_mi": 30.7,
+     "kind": "step",
+     "page": 200
+    },
+    {
+     "name": "Allport",
+     "cum_mi": 34.6,
+     "kind": "thru",
+     "page": 200
+    },
+    {
+     "name": "Morrisdale",
+     "cum_mi": 36.5,
+     "kind": "thru",
+     "page": 200
+    },
+    {
+     "name": "Philipsburg",
+     "cum_mi": 41.0,
+     "kind": "step",
+     "page": 200
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 258,
+   "origin": "Bellefonte",
+   "destination": "Tyrone",
+   "total_mi": 33.9,
+   "reverse_route": 306,
+   "surface_text": "Via Milesburg and Port Matilda. First 3 miles and last 5 miles hard surfaced road; balance dirt.",
+   "surface_segments": [
+    [
+     0.0,
+     3.0,
+     "hard surfaced road"
+    ],
+    [
+     3.0,
+     28.9,
+     "dirt"
+    ],
+    [
+     28.9,
+     33.9,
+     "hard surfaced road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bellefonte",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 200
+    },
+    {
+     "name": "Milesburg",
+     "cum_mi": 2.6,
+     "kind": "step",
+     "page": 200
+    },
+    {
+     "name": "Unionville",
+     "cum_mi": 8.2,
+     "kind": "thru",
+     "page": 200
+    },
+    {
+     "name": "Julian",
+     "cum_mi": 12.6,
+     "kind": "thru",
+     "page": 200
+    },
+    {
+     "name": "Port Matilda",
+     "cum_mi": 20.3,
+     "kind": "step",
+     "page": 200
+    },
+    {
+     "name": "Bald Eagle",
+     "cum_mi": 28.9,
+     "kind": "step",
+     "page": 200
+    },
+    {
+     "name": "Tyrone",
+     "cum_mi": 33.9,
+     "kind": "step",
+     "page": 200
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 261,
+   "origin": "Harrisburg",
+   "destination": "Williamsport",
+   "total_mi": 93.8,
+   "reverse_route": 253,
+   "surface_text": "Via Clarks Ferry, Liverpool, Selinsgrove, Sunbury, Northumberland, Milton and Muncy. All hard surfaced road. There may be a few short stretches under construction.",
+   "surface_segments": [
+    [
+     0.0,
+     93.8,
+     "All hard surfaced road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 200
+    },
+    {
+     "name": "Coxestown",
+     "cum_mi": 4.2,
+     "kind": "thru",
+     "page": 200
+    },
+    {
+     "name": "Fort Hunter",
+     "cum_mi": 5.7,
+     "kind": "thru",
+     "page": 200
+    },
+    {
+     "name": "Dauphin",
+     "cum_mi": 8.3,
+     "kind": "step",
+     "page": 200
+    },
+    {
+     "name": "Clarks Ferry",
+     "cum_mi": 14.9,
+     "kind": "step",
+     "page": 201
+    },
+    {
+     "name": "New Buffalo",
+     "cum_mi": 19.7,
+     "kind": "thru",
+     "page": 201
+    },
+    {
+     "name": "Montgomerys Ferry",
+     "cum_mi": 24.3,
+     "kind": "thru",
+     "page": 201
+    },
+    {
+     "name": "Liverpool",
+     "cum_mi": 29.4,
+     "kind": "step",
+     "page": 201
+    },
+    {
+     "name": "McKees Half Falls",
+     "cum_mi": 37.3,
+     "kind": "step",
+     "page": 201
+    },
+    {
+     "name": "Independence",
+     "cum_mi": 39.1,
+     "kind": "thru",
+     "page": 201
+    },
+    {
+     "name": "Chapman",
+     "cum_mi": 39.7,
+     "kind": "thru",
+     "page": 201
+    },
+    {
+     "name": "Port Treverton",
+     "cum_mi": 41.6,
+     "kind": "thru",
+     "page": 201
+    },
+    {
+     "name": "Selinsgrove",
+     "cum_mi": 48.1,
+     "kind": "step",
+     "page": 201
+    },
+    {
+     "name": "Rolling Green",
+     "cum_mi": 50.8,
+     "kind": "thru",
+     "page": 201
+    },
+    {
+     "name": "Shamokin Dam",
+     "cum_mi": 52.4,
+     "kind": "thru",
+     "page": 201
+    },
+    {
+     "name": "Sunbury",
+     "cum_mi": 52.9,
+     "kind": "step",
+     "page": 201
+    },
+    {
+     "name": "Northumberland",
+     "cum_mi": 55.4,
+     "kind": "step",
+     "page": 201
+    },
+    {
+     "name": "Lewisburg",
+     "cum_mi": 62.6,
+     "kind": "step",
+     "page": 201
+    },
+    {
+     "name": "Milton",
+     "cum_mi": 66.6,
+     "kind": "step",
+     "page": 201
+    },
+    {
+     "name": "McEwensville",
+     "cum_mi": 71.0,
+     "kind": "step",
+     "page": 201
+    },
+    {
+     "name": "Muncy",
+     "cum_mi": 80.6,
+     "kind": "step",
+     "page": 201
+    },
+    {
+     "name": "Halls",
+     "cum_mi": 83.6,
+     "kind": "step",
+     "page": 203
+    },
+    {
+     "name": "Montoursville",
+     "cum_mi": 89.3,
+     "kind": "step",
+     "page": 203
+    },
+    {
+     "name": "Williamsport",
+     "cum_mi": 93.8,
+     "kind": "step",
+     "page": 203
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 261,
+   "origin": "Muncy",
+   "destination": "Picture Rocks",
+   "total_mi": 7.4,
+   "reverse_route": null,
+   "surface_text": "Via Hughesville. Concrete practically all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     7.4,
+     "Via Hughesville. Concrete practically all the way."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Muncy",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 203
+    },
+    {
+     "name": "Hughesville",
+     "cum_mi": 4.6,
+     "kind": "step",
+     "page": 203
+    },
+    {
+     "name": "Picture Rocks",
+     "cum_mi": 7.4,
+     "kind": "step",
+     "page": 203
+    }
+   ],
+   "variant": "a",
+   "note": "Printed reverse: 'Reverse Note (a) Route 233'.",
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 262,
+   "origin": "Northumberland",
+   "destination": "Wilkes-Barre",
+   "total_mi": 61.2,
+   "reverse_route": 218,
+   "surface_text": "Via Danville, Bloomsburg, Berwick, Shickshinny and Nanticoke. All hard surfaced road except 11 miles gravelly dirt.",
+   "surface_segments": [
+    [
+     0.0,
+     61.2,
+     "All hard surfaced road except 11 miles gravelly dirt"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Northumberland",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 203
+    },
+    {
+     "name": "Danville",
+     "cum_mi": 11.3,
+     "kind": "step",
+     "page": 203
+    },
+    {
+     "name": "Grovania",
+     "cum_mi": 15.9,
+     "kind": "thru",
+     "page": 203
+    },
+    {
+     "name": "Bloomsburg",
+     "cum_mi": 20.4,
+     "kind": "step",
+     "page": 203
+    },
+    {
+     "name": "Espy",
+     "cum_mi": 23.3,
+     "kind": "thru",
+     "page": 203
+    },
+    {
+     "name": "Almedia",
+     "cum_mi": 24.5,
+     "kind": "thru",
+     "page": 203
+    },
+    {
+     "name": "Briar Creek",
+     "cum_mi": 30.6,
+     "kind": "thru",
+     "page": 203
+    },
+    {
+     "name": "Berwick",
+     "cum_mi": 33.1,
+     "kind": "step",
+     "page": 203
+    },
+    {
+     "name": "Beach Haven",
+     "cum_mi": 36.3,
+     "kind": "thru",
+     "page": 203
+    },
+    {
+     "name": "Shickshinny",
+     "cum_mi": 43.7,
+     "kind": "step",
+     "page": 203
+    },
+    {
+     "name": "Hunlock Creek",
+     "cum_mi": 49.4,
+     "kind": "thru",
+     "page": 203
+    },
+    {
+     "name": "West Nanticoke",
+     "cum_mi": 52.4,
+     "kind": "thru",
+     "page": 203
+    },
+    {
+     "name": "Nanticoke",
+     "cum_mi": 53.9,
+     "kind": "step",
+     "page": 203
+    },
+    {
+     "name": "Wilkes-Barre",
+     "cum_mi": 61.2,
+     "kind": "step",
+     "page": 203
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 263,
+   "origin": "Harrisburg",
+   "destination": "Pottsville",
+   "total_mi": 59.0,
+   "reverse_route": 159,
+   "surface_text": "Via Lickdale, Pine Grove and Schuylkill Haven. 20 miles hard surfaced road; balance shale and dirt.",
+   "surface_segments": [
+    [
+     0.0,
+     20.0,
+     "hard surfaced road"
+    ],
+    [
+     20.0,
+     59.0,
+     "shale and dirt"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 204
+    },
+    {
+     "name": "Progress",
+     "cum_mi": 3.1,
+     "kind": "thru",
+     "page": 204
+    },
+    {
+     "name": "Linglestown",
+     "cum_mi": 8.7,
+     "kind": "step",
+     "page": 204
+    },
+    {
+     "name": "West Hanover",
+     "cum_mi": 15.4,
+     "kind": "thru",
+     "page": 204
+    },
+    {
+     "name": "Grantville",
+     "cum_mi": 17.1,
+     "kind": "thru",
+     "page": 204
+    },
+    {
+     "name": "Harpers Tavern",
+     "cum_mi": 21.3,
+     "kind": "step",
+     "page": 204
+    },
+    {
+     "name": "Lickdale",
+     "cum_mi": 26.9,
+     "kind": "step",
+     "page": 204
+    },
+    {
+     "name": "Suedburg",
+     "cum_mi": 35.6,
+     "kind": "thru",
+     "page": 204
+    },
+    {
+     "name": "Pine Grove",
+     "cum_mi": 41.0,
+     "kind": "step",
+     "page": 204
+    },
+    {
+     "name": "Friedensburg",
+     "cum_mi": 49.8,
+     "kind": "step",
+     "page": 204
+    },
+    {
+     "name": "Schuylkill Haven",
+     "cum_mi": 54.8,
+     "kind": "step",
+     "page": 204
+    },
+    {
+     "name": "Pottsville",
+     "cum_mi": 59.0,
+     "kind": "step",
+     "page": 204
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 264,
+   "origin": "Harrisburg",
+   "destination": "Pottsville",
+   "total_mi": 73.0,
+   "reverse_route": 160,
+   "surface_text": "Via Clark's Ferry, Millersburg, Williamstown and Tower City. 31 miles hard surfaced road; balance dirt with some stone road.",
+   "surface_segments": [
+    [
+     0.0,
+     31.0,
+     "hard surfaced road"
+    ],
+    [
+     31.0,
+     73.0,
+     "dirt with some stone road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 204
+    },
+    {
+     "name": "Coxestown",
+     "cum_mi": 4.2,
+     "kind": "thru",
+     "page": 204
+    },
+    {
+     "name": "Fort Hunter",
+     "cum_mi": 5.7,
+     "kind": "thru",
+     "page": 204
+    },
+    {
+     "name": "Dauphin",
+     "cum_mi": 8.3,
+     "kind": "step",
+     "page": 204
+    },
+    {
+     "name": "Clarks Ferry",
+     "cum_mi": 14.6,
+     "kind": "step",
+     "page": 204
+    },
+    {
+     "name": "Halifax",
+     "cum_mi": 22.0,
+     "kind": "step",
+     "page": 204
+    },
+    {
+     "name": "Millersburg",
+     "cum_mi": 28.1,
+     "kind": "step",
+     "page": 204
+    },
+    {
+     "name": "Rife",
+     "cum_mi": 34.1,
+     "kind": "step",
+     "page": 204
+    },
+    {
+     "name": "Elizabethville",
+     "cum_mi": 37.2,
+     "kind": "step",
+     "page": 204
+    },
+    {
+     "name": "Loyalton",
+     "cum_mi": 40.3,
+     "kind": "thru",
+     "page": 204
+    },
+    {
+     "name": "Lykens",
+     "cum_mi": 43.7,
+     "kind": "step",
+     "page": 204
+    },
+    {
+     "name": "Wiconisco",
+     "cum_mi": 44.3,
+     "kind": "step",
+     "page": 204
+    },
+    {
+     "name": "Williamstown",
+     "cum_mi": 48.3,
+     "kind": "step",
+     "page": 204
+    },
+    {
+     "name": "Tower City",
+     "cum_mi": 52.0,
+     "kind": "step",
+     "page": 204
+    },
+    {
+     "name": "Keffers",
+     "cum_mi": 56.6,
+     "kind": "thru",
+     "page": 204
+    },
+    {
+     "name": "Joliet",
+     "cum_mi": 57.3,
+     "kind": "step",
+     "page": 204
+    },
+    {
+     "name": "Tremont",
+     "cum_mi": 61.1,
+     "kind": "step",
+     "page": 204
+    },
+    {
+     "name": "Newtown",
+     "cum_mi": 63.8,
+     "kind": "step",
+     "page": 204
+    },
+    {
+     "name": "Llewellyn",
+     "cum_mi": 68.2,
+     "kind": "thru",
+     "page": 204
+    },
+    {
+     "name": "Pottsville",
+     "cum_mi": 73.0,
+     "kind": "step",
+     "page": 204
+    }
+   ],
+   "note": "At Joliet 57.3 the book prints 'Caution for RR 53.8' (below current mileage; likely misprint, not a place).",
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 265,
+   "origin": "Harrisburg",
+   "destination": "Reading",
+   "total_mi": 53.7,
+   "reverse_route": 154,
+   "surface_text": "Via Lebanon. Macadam road.",
+   "surface_segments": [
+    [
+     0.0,
+     53.7,
+     "Via Lebanon. Macadam road."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 204
+    },
+    {
+     "name": "Paxtang",
+     "cum_mi": 2.8,
+     "kind": "thru",
+     "page": 205
+    },
+    {
+     "name": "Hummelstown",
+     "cum_mi": 9.7,
+     "kind": "step",
+     "page": 205
+    },
+    {
+     "name": "Hershey",
+     "cum_mi": 13.1,
+     "kind": "step",
+     "page": 205
+    },
+    {
+     "name": "Palmyra",
+     "cum_mi": 16.4,
+     "kind": "step",
+     "page": 205
+    },
+    {
+     "name": "Annville",
+     "cum_mi": 21.0,
+     "kind": "step",
+     "page": 205
+    },
+    {
+     "name": "Cleona",
+     "cum_mi": 23.4,
+     "kind": "thru",
+     "page": 205
+    },
+    {
+     "name": "Lebanon",
+     "cum_mi": 25.9,
+     "kind": "step",
+     "page": 205
+    },
+    {
+     "name": "Avon",
+     "cum_mi": 27.9,
+     "kind": "step",
+     "page": 205
+    },
+    {
+     "name": "Myerstown",
+     "cum_mi": 32.8,
+     "kind": "step",
+     "page": 205
+    },
+    {
+     "name": "Stouchsburg",
+     "cum_mi": 36.7,
+     "kind": "thru",
+     "page": 205
+    },
+    {
+     "name": "Womelsdorf",
+     "cum_mi": 39.6,
+     "kind": "thru",
+     "page": 205
+    },
+    {
+     "name": "Robesonia",
+     "cum_mi": 42.1,
+     "kind": "step",
+     "page": 205
+    },
+    {
+     "name": "Wernersville",
+     "cum_mi": 45.7,
+     "kind": "step",
+     "page": 205
+    },
+    {
+     "name": "Sinking Spring",
+     "cum_mi": 48.9,
+     "kind": "step",
+     "page": 205
+    },
+    {
+     "name": "Reading",
+     "cum_mi": 53.7,
+     "kind": "step",
+     "page": 205
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 266,
+   "origin": "Harrisburg",
+   "destination": "Lancaster",
+   "total_mi": 36.2,
+   "reverse_route": 147,
+   "surface_text": "Via Steelton, Middletown, Mt. Joy and Landisville. Hard surfaced road all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     36.2,
+     "Via Steelton, Middletown, Mt. Joy and Landisville. Hard surfaced road all the way."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 205
+    },
+    {
+     "name": "Steelton",
+     "cum_mi": 3.2,
+     "kind": "step",
+     "page": 205
+    },
+    {
+     "name": "Highspire",
+     "cum_mi": 6.4,
+     "kind": "thru",
+     "page": 205
+    },
+    {
+     "name": "Middletown",
+     "cum_mi": 9.7,
+     "kind": "step",
+     "page": 205
+    },
+    {
+     "name": "Elizabethtown",
+     "cum_mi": 17.6,
+     "kind": "step",
+     "page": 205
+    },
+    {
+     "name": "Rheems",
+     "cum_mi": 19.7,
+     "kind": "step",
+     "page": 205
+    },
+    {
+     "name": "Florin",
+     "cum_mi": 22.8,
+     "kind": "thru",
+     "page": 205
+    },
+    {
+     "name": "Mt. Joy",
+     "cum_mi": 23.9,
+     "kind": "step",
+     "page": 205
+    },
+    {
+     "name": "Salunga",
+     "cum_mi": 27.9,
+     "kind": "step",
+     "page": 205
+    },
+    {
+     "name": "Landisville",
+     "cum_mi": 29.1,
+     "kind": "step",
+     "page": 205
+    },
+    {
+     "name": "Lancaster",
+     "cum_mi": 36.2,
+     "kind": "step",
+     "page": 206
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 267,
+   "origin": "York",
+   "destination": "Baltimore",
+   "total_mi": 49.6,
+   "reverse_route": 454,
+   "surface_text": "Via Parkton. First 32 miles macadam; then 10 miles gravel and shale; balance macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     32.0,
+     "macadam"
+    ],
+    [
+     32.0,
+     42.0,
+     "gravel and shale"
+    ],
+    [
+     42.0,
+     49.6,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "York",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 206,
+     "state": "PA"
+    },
+    {
+     "name": "Jacobus",
+     "cum_mi": 5.6,
+     "kind": "thru",
+     "page": 206
+    },
+    {
+     "name": "Loganville",
+     "cum_mi": 7.7,
+     "kind": "thru",
+     "page": 206
+    },
+    {
+     "name": "Shrewsbury",
+     "cum_mi": 14.2,
+     "kind": "thru",
+     "page": 206,
+     "state": "PA"
+    },
+    {
+     "name": "Maryland Line",
+     "cum_mi": 18.2,
+     "kind": "thru",
+     "page": 206,
+     "state": "MD"
+    },
+    {
+     "name": "Parkton",
+     "cum_mi": 23.5,
+     "kind": "thru",
+     "page": 206
+    },
+    {
+     "name": "Hereford",
+     "cum_mi": 27.3,
+     "kind": "thru",
+     "page": 206
+    },
+    {
+     "name": "Cockeysville",
+     "cum_mi": 35.0,
+     "kind": "thru",
+     "page": 206
+    },
+    {
+     "name": "Timonium",
+     "cum_mi": 38.3,
+     "kind": "thru",
+     "page": 206
+    },
+    {
+     "name": "Towson",
+     "cum_mi": 41.1,
+     "kind": "thru",
+     "page": 206
+    },
+    {
+     "name": "Baltimore",
+     "cum_mi": 49.6,
+     "kind": "step",
+     "page": 206,
+     "state": "MD"
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 269,
+   "origin": "Harrisburg",
+   "destination": "Gettysburg",
+   "total_mi": 36.2,
+   "reverse_route": 277,
+   "surface_text": "Via Dillsburg. All hard surfaced road.",
+   "surface_segments": [
+    [
+     0.0,
+     36.2,
+     "Via Dillsburg. All hard surfaced road."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 206
+    },
+    {
+     "name": "Lemoyne",
+     "cum_mi": 1.3,
+     "kind": "step",
+     "page": 206
+    },
+    {
+     "name": "White Hill",
+     "cum_mi": 2.4,
+     "kind": "step",
+     "page": 206
+    },
+    {
+     "name": "Shepherdstown",
+     "cum_mi": 8.7,
+     "kind": "step",
+     "page": 206
+    },
+    {
+     "name": "Dillsburg",
+     "cum_mi": 13.9,
+     "kind": "step",
+     "page": 206
+    },
+    {
+     "name": "Clear Spring",
+     "cum_mi": 18.0,
+     "kind": "thru",
+     "page": 206
+    },
+    {
+     "name": "York Spring",
+     "cum_mi": 22.5,
+     "kind": "thru",
+     "page": 206
+    },
+    {
+     "name": "Heidlersburg",
+     "cum_mi": 26.7,
+     "kind": "step",
+     "page": 206
+    },
+    {
+     "name": "Gettysburg",
+     "cum_mi": 36.2,
+     "kind": "step",
+     "page": 206
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 270,
+   "origin": "Harrisburg",
+   "destination": "Hagerstown",
+   "total_mi": 73.2,
+   "reverse_route": 435,
+   "surface_text": "Via Carlisle, Shippensburg, Chambersburg and Greencastle. All hard surfaced roads.",
+   "surface_segments": [
+    [
+     0.0,
+     73.2,
+     "Via Carlisle, Shippensburg, Chambersburg and Greencastle. All hard surfaced roads."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 206,
+     "state": "PA"
+    },
+    {
+     "name": "Lemoyne",
+     "cum_mi": 1.3,
+     "kind": "step",
+     "page": 206
+    },
+    {
+     "name": "Camp Hill",
+     "cum_mi": 3.3,
+     "kind": "step",
+     "page": 206
+    },
+    {
+     "name": "Hogestown",
+     "cum_mi": 8.7,
+     "kind": "thru",
+     "page": 206
+    },
+    {
+     "name": "New Kingston",
+     "cum_mi": 11.2,
+     "kind": "thru",
+     "page": 206
+    },
+    {
+     "name": "Balfour",
+     "cum_mi": 14.4,
+     "kind": "thru",
+     "page": 206
+    },
+    {
+     "name": "Carlisle",
+     "cum_mi": 17.9,
+     "kind": "step",
+     "page": 207
+    },
+    {
+     "name": "Centerville",
+     "cum_mi": 28.3,
+     "kind": "thru",
+     "page": 207
+    },
+    {
+     "name": "Walnut Bottom",
+     "cum_mi": 32.1,
+     "kind": "thru",
+     "page": 207
+    },
+    {
+     "name": "Lees Cross Roads",
+     "cum_mi": 34.6,
+     "kind": "thru",
+     "page": 207
+    },
+    {
+     "name": "Shippensburg",
+     "cum_mi": 39.2,
+     "kind": "step",
+     "page": 207
+    },
+    {
+     "name": "Green Village",
+     "cum_mi": 45.1,
+     "kind": "thru",
+     "page": 207
+    },
+    {
+     "name": "Chambersburg",
+     "cum_mi": 50.0,
+     "kind": "step",
+     "page": 207
+    },
+    {
+     "name": "Marion",
+     "cum_mi": 55.7,
+     "kind": "thru",
+     "page": 207
+    },
+    {
+     "name": "Greencastle",
+     "cum_mi": 61.1,
+     "kind": "step",
+     "page": 207,
+     "state": "PA"
+    },
+    {
+     "name": "Cearfoss",
+     "cum_mi": 68.0,
+     "kind": "step",
+     "page": 207,
+     "state": "MD"
+    },
+    {
+     "name": "Hagerstown",
+     "cum_mi": 73.2,
+     "kind": "step",
+     "page": 207,
+     "state": "MD"
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 270,
+   "origin": "Cearfoss",
+   "destination": "Williamsport",
+   "total_mi": 7.4,
+   "reverse_route": null,
+   "surface_text": "Via Huyetts Cross-roads. Stone and macadam roads.",
+   "surface_segments": [
+    [
+     0.0,
+     7.4,
+     "Via Huyetts Cross-roads. Stone and macadam roads."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Cearfoss",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 207
+    },
+    {
+     "name": "Huyetts Cross-roads",
+     "cum_mi": 3.6,
+     "kind": "thru",
+     "page": 207
+    },
+    {
+     "name": "Williamsport",
+     "cum_mi": 7.4,
+     "kind": "step",
+     "page": 207,
+     "state": "MD"
+    }
+   ],
+   "variant": "a",
+   "note": "Printed reverse: 'Reverse Note (a) Route 515'. Kemps Sta. 6.4 omitted (station).",
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 271,
+   "origin": "Harrisburg",
+   "destination": "Altoona",
+   "total_mi": 142.1,
+   "reverse_route": 308,
+   "surface_text": "Via Liverpool, Millerstown, Mifflintown, Lewistown, Reedsville, Huntingdon and Hollidaysburg. All hard surfaced road.",
+   "surface_segments": [
+    [
+     0.0,
+     142.1,
+     "Via Liverpool, Millerstown, Mifflintown, Lewistown, Reedsville, Huntingdon and Hollidaysburg. All hard surfaced road."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 207
+    },
+    {
+     "name": "Coxestown",
+     "cum_mi": 4.2,
+     "kind": "thru",
+     "page": 207
+    },
+    {
+     "name": "Fort Hunter",
+     "cum_mi": 5.7,
+     "kind": "thru",
+     "page": 207
+    }
+   ],
+   "note": "Route continues past p207 (last page of this shard).",
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": false,
+    "segments_tile": true
+   }
+  }
+ ]
+}
