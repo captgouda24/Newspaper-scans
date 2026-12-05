@@ -56,8 +56,9 @@ a{color:var(--go)}
   <div class="strip" id="strip"></div>
 
   <h2>People</h2>
+  <p class="sub">Whole issues counts issues with every page finished. Issues touched counts issues where at least one page or ad is done. Dun pages are reference-book scan pages, and Dun lines are business entries.</p>
   <p class="sub"><label><input type="checkbox" id="bots"> Include the owner's pilot test workers</label></p>
-  <div class="scroll"><table class="stack" id="people"><thead><tr><th>Who</th><th>Calibration</th><th>In progress</th><th>Tasks done</th><th>Added, by type</th><th>Last active</th></tr></thead><tbody></tbody></table></div>
+  <div class="scroll"><table class="stack" id="people"><thead><tr><th>Who</th><th>Calibration</th><th>In progress</th><th>Tasks done</th><th title="Every page of the issue finished">Whole issues</th><th title="Issues with at least one page or ad done">Issues touched</th><th>Newspaper pages</th><th>Ads</th><th>Items (priced)</th><th>Dun pages</th><th>Dun lines</th><th>Last active</th></tr></thead><tbody></tbody></table></div>
 
   <h2>Recently finished</h2>
   <div class="scroll"><table class="stack" id="done"><thead><tr><th>Finished</th><th>Who</th><th>Task</th><th>Took</th><th>Usage</th><th>Notes</th></tr></thead><tbody></tbody></table></div>
@@ -99,6 +100,11 @@ const local = ts => ts ? new Date(ts).toLocaleString([], {month:"short", day:"nu
 const label = t => ({dun_refbook_pages:"Dun pages", ads_transcribe:"Ads (crops)", ads_page:"Ads (pages)", market_tables:"Market tables", map_edges:"Map edges", freight_tables:"Freight tables", sanborn_sheets:"Sanborn sheets"}[t] || t);
 const UNIT = {dun_refbook_pages:"business lines", ads_transcribe:"ads", ads_page:"pages", market_tables:"tables"};
 const added = p => Object.entries(p.by_type || {}).map(([t, b]) => `${label(t)}: ${b.items.toLocaleString()} ${UNIT[t] || "items"} (${b.tasks} ${b.tasks === 1 ? "task" : "tasks"})`).join("; ") || (p.items ? p.items.toLocaleString() + " items" : "");
+const fmt = n => n ? n.toLocaleString() : "";
+const unitCells = p => { const u = p.units || {};
+  return [u.issues_complete, u.issues_touched, u.pages, u.ads].map(n => `<td class="n">${fmt(n)}</td>`).join("")
+    + `<td class="n">${u.items ? fmt(u.items) + " (" + fmt(u.priced_items || 0) + ")" : ""}</td>`
+    + [u.dun_pages, u.dun_lines].map(n => `<td class="n">${fmt(n)}</td>`).join(""); };
 let showBots = false;
 const isBot = w => /^Claude (pilot|worker)/.test(w || "");
 
@@ -139,8 +145,8 @@ var render = function (d) {
   const ppl = (d.people || []).filter(p => showBots || !(isBot(p.who) && !p.open)).sort((a, b) => ((b.last||b.checked||"")).localeCompare(a.last||a.checked||""));
   document.querySelector("#people tbody").innerHTML = ppl.map(p =>
     `<tr><td>${esc(p.who)}</td><td>${esc((p.calib||[]).join("; ") || (p.checked ? "not yet" : ""))}</td><td class="n">${p.open||0}</td>
-     <td class="n">${p.done||0}</td><td>${esc(added(p))}</td><td class="t">${esc(ago(p.last || p.checked))}</td></tr>`).join("")
-    || '<tr><td colspan="6">Nobody yet.</td></tr>';
+     <td class="n">${p.done||0}</td>${unitCells(p)}<td class="t">${esc(ago(p.last || p.checked))}</td></tr>`).join("")
+    || '<tr><td colspan="12">Nobody yet.</td></tr>';
 
   document.querySelector("#done tbody").innerHTML = (d.recent_done || []).slice(0, 25).map(x =>
     `<tr><td class="t">${esc(local(x.done_at))}</td><td>${esc(x.who)}</td><td>${esc(label(x.type))} &middot; ${esc(x.task_id)}</td>

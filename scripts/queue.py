@@ -149,6 +149,50 @@ def _cell(x):
     return str(x).replace("|", "/").replace("\n", " ")
 
 
+def person_units(done, tasks):
+    """Per-person output in several units, read from the results files: newspaper issues, pages, ads, items; Dun pages and lines."""
+    params = {t["task_id"]: t.get("params") or "{}" for t in tasks}
+    out = {}
+    issue_pages, pages_done = {}, {}   # issue -> pages in the issue (when params give it); issue -> pages finished
+    for d in done:
+        who, tid = d.get("who") or "?", d.get("task_id") or ""
+        typ = d.get("type") or ""
+        u = out.setdefault(who, {"issues_touched": set(), "pages": set(), "ads": 0, "items": 0, "priced_items": 0,
+                                 "dun_pages": 0, "dun_lines": 0, "issues_complete": 0})
+        rdir = WT / "results" / typ / tid
+        if typ.startswith("ads_"):
+            for f in rdir.glob("*.json"):
+                r = read_json(f) or {}
+                recs = r.get("records") if isinstance(r.get("records"), list) else [r]
+                for x in recs:
+                    lccn = x.get("lccn") or r.get("lccn"); date = x.get("pub_date") or r.get("pub_date")
+                    seq = x.get("page_seq") or r.get("page_seq"); ed = str(x.get("edition") or r.get("edition") or 1)
+                    if lccn and date:
+                        u["issues_touched"].add((lccn, date, ed)); u["pages"].add((lccn, date, ed, str(seq)))
+                        pages_done.setdefault((lccn, date, ed), set()).add((who, str(seq)))
+                    if x.get("ad_id") or x.get("full_text") is not None:
+                        u["ads"] += 1
+                    its = x.get("items") or []
+                    u["items"] += len(its); u["priced_items"] += sum(1 for i in its if isinstance(i, dict) and i.get("priced"))
+                if r.get("issue_n_pages") and r.get("lccn"):
+                    issue_pages[(r["lccn"], r.get("pub_date"), str(r.get("edition") or 1))] = int(r["issue_n_pages"])
+        elif typ == "dun_refbook_pages":
+            try:
+                u["dun_pages"] += len(json.loads(params.get(tid, "{}")).get("images") or [])
+            except Exception:
+                pass
+            rows = rdir / "rows.csv"
+            if rows.exists():
+                u["dun_lines"] += max(sum(1 for _ in open(rows, errors="ignore")) - 1, 0)
+    # An issue is complete when every one of its pages is finished; credit goes to whoever did most of its pages.
+    for iss, n in issue_pages.items():
+        got = pages_done.get(iss, set())
+        if len({s for _, s in got}) >= n:
+            top = max({w for w, _ in got}, key=lambda w: sum(1 for x, _ in got if x == w))
+            out[top]["issues_complete"] += 1
+    return {w: {**u, "issues_touched": len(u["issues_touched"]), "pages": len(u["pages"])} for w, u in out.items()}
+
+
 # Task types that cover whole newspaper pages; only these count toward issues done.
 WHOLE_PAGE_TYPES = {"ads_page", "market_tables"}
 
@@ -232,8 +276,9 @@ def write_status():
                  f"{d.get('done_at', '')[:16].replace('T', ' ')} | {took} | {_usage(d.get('notes'))} | {_cell(n)} |")
     rel = WT / "released" / "log.csv"
     rel_rows = [r for r in csv.reader(open(rel)) if len(r) >= 3][-10:] if rel.exists() else []
+    units = person_units(done, tasks)
     J = {"generated": now().isoformat(), "by_type": by_type, "issues": issues_done(done),
-         "people": [dict(who=w, **{k: v for k, v in q.items()}) for w, q in people.items()],
+         "people": [dict(who=w, units=units.get(w, {}), **{k: v for k, v in q.items()}) for w, q in people.items()],
          "in_progress": [dict(task_id=c.get("task_id"), type=ttype.get(c.get("task_id"), ""), who=c.get("who"),
                               claimed_at=c.get("claimed_at"), stale=states.get(c.get("task_id")) == "stale") for c in openc],
          "recent_done": [dict(task_id=d.get("task_id"), type=d.get("type", ttype.get(d.get("task_id"), "")), who=d.get("who"),
