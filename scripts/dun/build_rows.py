@@ -7,7 +7,7 @@ Line formats (fields separated by |):
   F|margin symbol|firm name|line of trade|capital code|credit code|notes   firm line ("(d)" in notes = divided liability)
   X|free-text problem note                                         anything unreadable / odd
 Writes <task_dir>/rows.csv and <task_dir>/check_report.txt; exit code 1 if hard errors."""
-import argparse, csv, re, sys
+import argparse, csv, re, sys, difflib
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]
 ap = argparse.ArgumentParser(); ap.add_argument("task_dir"); ap.add_argument("--edition", required=True); ap.add_argument("--loc-id", required=True)
@@ -113,7 +113,7 @@ for a_, b_ in zip(order_, order_[1:]):
     A, B = segs[a_], segs[b_]
     best = 0
     for k in range(1, min(len(A), len(B), 15) + 1):   # longest suffix of A equal (by firm name) to a prefix of B
-        if [kn(x) for x in A[-k:]] == [kn(x) for x in B[:k]]: best = k
+        if all(difflib.SequenceMatcher(None, kn(x), kn(y)).ratio() >= 0.85 for x, y in zip(A[-k:], B[:k])): best = k
     for x, y in zip(A[len(A) - best:], B[:best]): merge_into(x, y)
     segs[b_] = B[best:]; dropped += best
 rows = [r for s_ in order_ for r in segs[s_]]
