@@ -62,6 +62,9 @@ RANK = {"concrete": 4, "hard_surfaced": 3, "macadam_gravel": 2, "improved": 2, "
 
 # Map-specific legend classes -> harmonized classes (used by validation and assembly)
 HARMONIZE = {"improved_primary": "improved", "improved_secondary": "improved", "authorized_unimproved": "other",
-             "minor_fair_weather": "other", "mixed": "unclear"}
+             "minor_fair_weather": "other", "mixed": "unclear",
+             # national Clason 1926 sheets (v2 prompt classes): legends say Paved / Hard surfaced / Graveled /
+             # Improved / Other thoroughfares; "paved" (concrete, brick, asphalt) ranks with hard_surfaced
+             "paved": "hard_surfaced", "graveled": "macadam_gravel", "other_thoroughfare": "other"}
 def harmonize(v):
     return HARMONIZE.get(v, v) if isinstance(v, str) else v
