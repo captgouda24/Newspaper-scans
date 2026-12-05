@@ -1,0 +1,87 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn85042354_19150929_e1_p196_008",
+ "lccn": "sn85042354",
+ "pub_date": "1915-09-29",
+ "page_seq": 196,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "transport_travel",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": "Merchants' & Miners' Trans. Co.",
+  "address_text": "Ticket Office, 105 S. 9th St.",
+  "town": "Phila.",
+  "state": "Pa.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Vacation Trips By Sea—Including meals and stateroom accommodations",
+   "product": "sea voyage, passenger",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [
+  {
+   "text": "Boston and Return, $21.00.",
+   "mode": "steamboat",
+   "kind": "passenger",
+   "origin": "Philadelphia",
+   "destination": "Boston",
+   "commodity": null,
+   "rate_text": "$21.00",
+   "rate_cents": 2100,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": null
+  },
+  {
+   "text": "Savannah and Return, $30.20.",
+   "mode": "steamboat",
+   "kind": "passenger",
+   "origin": "Philadelphia",
+   "destination": "Savannah",
+   "commodity": null,
+   "rate_text": "$30.20",
+   "rate_cents": 3020,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": null
+  },
+  {
+   "text": "Jacksonville and Return, $39.00.",
+   "mode": "steamboat",
+   "kind": "passenger",
+   "origin": "Philadelphia",
+   "destination": "Jacksonville",
+   "commodity": null,
+   "rate_text": "$39.00",
+   "rate_cents": 3900,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": null
+  }
+ ],
+ "notes": "Fares include meals and stateroom. Mode steamboat ('Fine steamers'). The service is also listed as one unpriced item; fares only in rates. Automobiles carried (no rate printed).",
+ "transcriber": {
+  "who": "Claude pilot C",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": true
+ }
+}

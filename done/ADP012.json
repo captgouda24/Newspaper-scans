@@ -1,0 +1,11 @@
+{
+ "task_id": "ADP012",
+ "type": "ads_transcribe",
+ "who": "Claude pilot C",
+ "claimed_at": "2026-12-05T17:55:18.206826+00:00",
+ "done_at": "2026-12-05T18:10:26.655447+00:00",
+ "session": "a9f684a2-a7d3-5f12-973a-c626433ac8e8",
+ "main_commit": "1625fca441648c2ec0cb67487759975cba2dc1aa",
+ "items": 25,
+ "notes": "25/25 crops fetched; fetch_notes flagged sn88065721_19050125 (reissued batch) - crop checked, shows the correct ad. 669 items (588 priced), 3 steamboat passenger rates. Megary full-page furniture ad alone = 356 items: lines listing several prices ('$18, $20, ... $35 to $115') give one item per price plus a final range item. Interpretations: 'half dozen' prices -> qty 6 unit each size_text 'half dozen'; potatoes per peck/bushel -> qty in printed lbs; meat prices with no printed unit -> unit null; German 'die Elle'/'Quadratelle' -> unit other; 'Worth up to'/'Formerly up to'/'made to sell at $25 and $32.50' (two prices, unclear pairing) kept in discount_text not regular_price; half-price wallpaper (Rosin) -> regular_price only, price_cents null; 'to $125' upper-bound-only -> priced, cents null; 'at same price' (root beer) -> cents null; Alterations Free -> FREE 0; issuer names of securities as brand. Multi-ad box: Freeland column (5 business cards). Cut-offs: meat market at 34 Market Space (name cut, advertiser null), Wanamaker (top), German ad (right edge), Freeland column. Uncertain reads: Turner 'Large Flat Almonds 6?c'; ASCO peas 'Reg. 19c' (vs 10c); butter brand 'Louella'. Velie $1385/$1885 and Wanamaker $534 verified at zoom."
+}

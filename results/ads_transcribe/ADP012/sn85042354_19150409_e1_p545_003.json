@@ -1,0 +1,47 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn85042354_19150409_e1_p545_003",
+ "lccn": "sn85042354",
+ "pub_date": "1915-04-09",
+ "page_seq": 545,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "United Hat Stores, Inc.",
+  "address_text": "808 Market St.",
+  "town": "Wilmington",
+  "state": "Del.",
+  "branch_or_chain": true,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "UNITED HATS All Styles One Price—$5.00 Styles $3.00 Values",
+   "product": "men's hats",
+   "brand": "United",
+   "branded": true,
+   "priced": true,
+   "price_text": "$1.50",
+   "price_cents": 150,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": 300,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Chain ('Stores in principal cities'; 'Factory to you'). '$5.00 Styles $3.00 Values' -> regular_price_cents 300 (the stated 'value'); '$5.00 Styles' not used. Mail orders prepaid.",
+ "transcriber": {
+  "who": "Claude pilot C",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

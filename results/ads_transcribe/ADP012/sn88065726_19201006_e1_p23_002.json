@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn88065726_19201006_e1_p23_002",
+ "lccn": "sn88065726",
+ "pub_date": "1920-10-06",
+ "page_seq": 23,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "C. R. Winterson",
+  "address_text": null,
+  "town": "Annapolis",
+  "state": "Md.",
+  "branch_or_chain": false,
+  "phone_text": "PHONE 810"
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "VELIE SIX—Model 34, new price (F. O. B.)",
+   "product": "automobile",
+   "brand": "Velie",
+   "branded": true,
+   "priced": true,
+   "price_text": "$1385.00",
+   "price_cents": 138500,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "VELIE SIX—Model 48, new price (F. O. B.)",
+   "product": "automobile",
+   "brand": "Velie",
+   "branded": true,
+   "priced": true,
+   "price_text": "$1885.00",
+   "price_cents": 188500,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Car dealer; 'Prices Reduced to Bed Rock Figures'. Prices F.O.B., verified at zoom (validator >$1,000 warning expected).",
+ "transcriber": {
+  "who": "Claude pilot C",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": true
+ }
+}
