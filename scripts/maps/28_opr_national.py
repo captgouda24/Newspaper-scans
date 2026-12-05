@@ -25,7 +25,7 @@ for year in sys.argv[1:]:
         for r in J["rows"]:
             stn = r["state"].strip().title().replace("Of", "of")
             st = ST.get(stn)
-            imp = {k.lower(): v for k, v in (r.get("improved") or {}).items() if v is not None}
+            imp = {k.lower(): v for k, v in (r.get("improved") or {}).items() if v is not None and not any(w in k.lower() for w in ("toll", "dragged"))}
             tot_imp = r.get("improved_total_mi")
             if tot_imp is None and imp: tot_imp = sum(imp.values())
             rows.append(dict(year=int(year), state=stn, st=st, county=r["county"], total_mi=r.get("total_mi"),
