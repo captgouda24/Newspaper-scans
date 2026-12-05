@@ -27,7 +27,7 @@ for r, g in BP.dropna(subset=["gnis_id"]).groupby("route", sort=False):
         cum = BP[BP.route == r].set_index("name").cum_mi
         bbe["c0"] = bbe.town_a.map(cum); bbe["c1"] = bbe.town_b.map(cum)
         sp = bbe[(bbe.c0 >= a.cum_mi - 1e-6) & (bbe.c1 <= b.cum_mi + 1e-6)]
-        bbsurf = sp.groupby("surface").road_mi.sum().idxmax() if len(sp) else None
+        ss = sp.dropna(subset=["surface"]).groupby("surface").road_mi.sum(); bbsurf = ss.idxmax() if len(ss) else None
         direct = Gm.has_edge(A, B)
         try:
             path = nx.shortest_path(Gm, A, B, weight="w"); plen = nx.path_weight(Gm, path, "w")
