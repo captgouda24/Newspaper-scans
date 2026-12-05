@@ -29,3 +29,17 @@ Several prices on one line, worth/value prices, FREE, gifts with purchase, inter
 - Schools, utilities, hauling: services. Insurance agent: bank_finance.
 - Box of several ads of different kinds: first ad's ad_kind.
 - Region label: params' `region` is the nearest candidate centre within 150 miles, so Washington, D.C. papers are labelled Harrisburg (about 95 mi, just nearer than Richmond). Not a bug. One title (sn85025007) has place "Alexandria, D.C." in NN but title coordinates near Edgefield, S.C.; check.
+
+## From worker C (ADP009, ADP012)
+- Securities and loans (stock, bond yields, loan terms): like interest rates (priced, price_cents null, unit other).
+- Former prices that are not one clear regular price ("formerly sold up to $X", "worth up to $1.50", "made to sell at $25 and $32.50"): discount_text, regular_price null. (Conflicts with D, who put "worth up to" in regular_price_cents. OPEN.)
+- Half price: regular price only, price_cents null (not computed).
+- Upper bound only ("to $84"): priced, price_cents null.
+- "At same price" as another item: price_cents null.
+- Half-dozen prices: qty 6, unit each. Potatoes per peck/bushel: qty in printed pounds. Meat with no printed unit: null. German "die Elle": other.
+- "Several prices, X to Y": one item per listed price plus one range item.
+- Free lecture, admission, alterations: price 0. Free gift boxing: gift with purchase.
+- Columns of display ads (amusements column, business-card column): multi-ad box with per-item advertiser, not classified.
+- Electric railway fare: mode rail. (Instructions have `interurban`; v3 should say electric/street railways are interurban.)
+- Advertiser name cut off: null.
+- Size note: one full-page furniture ad had 356 items; full-page ads exhaust a worker's context. Bulk tasks should be sized by ad area, not ad count.
