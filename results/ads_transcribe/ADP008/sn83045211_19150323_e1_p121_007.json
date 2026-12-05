@@ -1,0 +1,61 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn83045211_19150323_e1_p121_007",
+ "lccn": "sn83045211",
+ "pub_date": "1915-03-23",
+ "page_seq": 121,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "transport_travel",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": "Great Northern and Northern Pacific Rys.",
+  "address_text": "M. M. Hubbert, 836 Chestnut St., or P. W. Pummill, 711 Chestnut St., Philadelphia",
+  "town": "Philadelphia",
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": "SAILING MARCH 25th",
+ "items": [
+  {
+   "text": "16 Day trip to California through the Panama Canal ... on the magnificent new steamship \"Northern Pacific\"",
+   "product": "steamship passage",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [
+  {
+   "origin": null,
+   "destination": "California (calling at Panama, San Diego and Los Angeles (San Pedro))",
+   "commodity": null,
+   "round_trip": false,
+   "valid_text": "SAILING MARCH 25th; 16 Day trip",
+   "text": "Take this 16 Day trip to California through the Panama Canal ... steamship \"Northern Pacific\" ... Fare $125 and up",
+   "mode": "steamboat",
+   "kind": "passenger",
+   "rate_text": "Fare $125 and up",
+   "rate_cents": 12500,
+   "unit": "per_trip"
+  }
+ ],
+ "notes": "Steamship passage on the 'Northern Pacific'; origin port not printed. Fare is 'and up' (minimum), rate_cents 12500. Recorded as a rate only, no items. Agents' addresses printed: M. M. Hubbert, 836 [or 886] Chestnut St.; P. W. Pummill, 711 Chestnut St., Philadelphia; small print blurry. Also mentions California excursion tickets may be routed by these ships without additional charge (no rate). The passage service is also listed as an unpriced item so the record has an item; its fare is in rates only (rates do not count toward has_prices).",
+ "transcriber": {
+  "who": "Claude pilot E",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": true
+ }
+}

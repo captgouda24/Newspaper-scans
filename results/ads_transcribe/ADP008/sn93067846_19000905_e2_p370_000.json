@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn93067846_19000905_e2_p370_000",
+ "lccn": "sn93067846",
+ "pub_date": "1900-09-05",
+ "page_seq": 370,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "other",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": null,
+  "address_text": "this office",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "brand": "Atlanta Twice-a-Week Journal",
+   "branded": true,
+   "priced": true,
+   "price_text": "$2.00",
+   "price_cents": 200,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "This paper and the Atlanta Twice-a-Week Journal for $2.00",
+   "product": "newspaper subscription, combination"
+  },
+  {
+   "brand": "Atlanta Twice-a-Week Journal",
+   "branded": true,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "sample copy of either paper here on application",
+   "product": "newspaper sample copy"
+  }
+ ],
+ "rates": [],
+ "notes": "Newspaper's own clubbing offer; advertiser name not printed ('this paper', 'this office'), so name null. Subscription period not printed, so unit null. 'Either paper is well worth $?.00' - the first digit is damaged (looks like 1 or 2), not recorded as regular_price_cents.",
+ "transcriber": {
+  "who": "Claude pilot E",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": true
+ }
+}

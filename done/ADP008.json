@@ -1,0 +1,11 @@
+{
+ "task_id": "ADP008",
+ "type": "ads_transcribe",
+ "who": "Claude pilot E",
+ "claimed_at": "2026-12-05T17:46:29.788817+00:00",
+ "done_at": "2026-12-05T17:55:21.573000+00:00",
+ "session": "a9f684a2-a7d3-5f12-973a-c626433ac8e8",
+ "main_commit": "57e227be89b5a026f0ea4c79a88195006f8c6ace",
+ "items": 25,
+ "notes": "25 ads, 202 items (130 priced), 1 rate. Fetch failed (HTTP 404 on all batch versions): sn83045081_19050326_e1_p772_000, recorded legible=no. Multi-ad boxes: p244_000 (Kingstree cooperative sale page, ~9 ads, right side cut by damaged page edge, bottom cut), p67_006 (3 ads, bank ad cut at bottom), p543_002 (most of a page: 11 ads plus fiction columns, 69 items). Interpretations: unit 'each' when unit not printed even for suits/land; 'day'/'session' periods -> unit other + size_text; 'others ask', 'quality you pay Xc for', 'sell for', leading 'Nc' before item -> regular_price_cents; 'some ask as high as 35' (no unit) left null; 'at actual cost' and '.00 starts an account' -> priced true, price_cents null; prize money in a sports ad not recorded as items; bank condition report -> legal_notice with no items; 'The FREE Sewing Machine' treated as brand Free, not a free offer; lines naming several products at one price split one item per product; damaged digits left out ('well worth $?.00'); Keep Clean Hair Brushes 39c second digit partly broken (legible partly); Weekly Herald '50s. per year' price_cents null; steamship fare recorded in rates with an unpriced passage item; Nadinola advertiser = manufacturer, local druggist in notes."
+}

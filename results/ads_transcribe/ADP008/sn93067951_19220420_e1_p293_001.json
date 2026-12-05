@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn93067951_19220420_e1_p293_001",
+ "lccn": "sn93067951",
+ "pub_date": "1922-04-20",
+ "page_seq": 293,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "bank_finance",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Bank of Chesterfield",
+  "address_text": null,
+  "town": "Chesterfield",
+  "state": "S. C.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "4 Per Cent.",
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "4 Per Cent. Paid on Savings Deposits",
+   "product": "savings deposits, interest"
+  },
+  {
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$1.00 Starts An Account",
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "$1.00 Starts An Account",
+   "product": "savings account, minimum opening deposit"
+  }
+ ],
+ "rates": [],
+ "notes": "Interest rate recorded per the percentage rule. '$1.00 Starts An Account' is a minimum opening deposit, not a price paid for something; recorded priced with price_text only and price_cents null. Town/state from 'Bank in Chesterf[i]eld, S. C.' (the 'i' is broken in print).",
+ "transcriber": {
+  "who": "Claude pilot E",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

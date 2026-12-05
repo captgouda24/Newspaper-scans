@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn93067841_19200122_e1_p465_002",
+ "lccn": "sn93067841",
+ "pub_date": "1920-01-22",
+ "page_seq": 465,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "real_estate",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "D. F. CHUPP",
+  "address_text": null,
+  "town": "TRIO",
+  "state": "S. C.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": "116 3-10 acres",
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "farming tract of 116 3-10 acres, with house 16x24, one tobacco barn 12x12",
+   "product": "farm land"
+  },
+  {
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$800",
+   "price_cents": 80000,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": "109 acres",
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "Lot No. 2 has 109 acres of timber land for $800",
+   "product": "timber land"
+  }
+ ],
+ "rates": [],
+ "notes": "'containing $1,500 worth of timber' describes the timber on Lot No. 2, not a regular price of the land; not put in regular_price_cents. Tracts are 2 1-2 miles from Trio, S. C. Unit for land tract set to 'each' (unit not stated).",
+ "transcriber": {
+  "who": "Claude pilot E",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn93067846_19051206_e1_p354_010",
+ "lccn": "sn93067846",
+ "pub_date": "1905-12-06",
+ "page_seq": 354,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "patent_medicine",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "National Toilet Co.",
+  "address_text": null,
+  "town": "Paris",
+  "state": "Tenn.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "brand": "Nadinola",
+   "branded": true,
+   "priced": true,
+   "price_text": "50 cents",
+   "price_cents": 50,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "NADINOLA THE COMPLEXION BEAUTIFIER ... Price 50 cents",
+   "product": "complexion cream"
+  },
+  {
+   "brand": "Nadinola",
+   "branded": true,
+   "priced": true,
+   "price_text": "$1.00",
+   "price_cents": 100,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "NADINOLA ... Price ... $1.00",
+   "product": "complexion cream"
+  }
+ ],
+ "rates": [],
+ "notes": "Two sizes implied by 'Price 50 cents and $1.00' (sizes not printed). Formerly sold as Satinola. Local seller printed: 'Sold in Sumter by China's Drug Store and leading druggists'; advertiser set to the manufacturer National Toilet Co. Trailing 'Mon-Thurs-Sat-Wkly' is a printer's insertion code.",
+ "transcriber": {
+  "who": "Claude pilot E",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}
