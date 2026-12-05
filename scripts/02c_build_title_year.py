@@ -37,10 +37,16 @@ def tot(a, b):
     x = ty[(ty.year >= a) & (ty.year <= b)]
     return int(x.n_issues.sum()), int(x.n_pages.sum())
 ci, cp = tot(1870, 1922); ei, ep = tot(1850, 1922)
-json.dump({"generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+complete = len(files) == len(batches)
+out = {"generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
            "core": {"from": 1870, "to": 1922, "issues": ci, "pages": cp},
            "extended": {"from": 1850, "to": 1922, "issues": ei, "pages": ep},
            "source": f"Chronicling America NDNP batch manifests (manifest-md5.txt, {len(files)} batches), chroniclingamerica.loc.gov/data/batches/, retrieved {datetime.date.today()}",
-           "method": "Count unique (lccn, date, edition) issues and their .jp2 pages per year; scripts/02b_fetch_batch_manifests.py + 02c_build_title_year.py"},
-          open("docs/issue_target.json", "w"), indent=1)
+           "method": "Count unique (lccn, date, edition) issues and their .jp2 pages per year; scripts/02b_fetch_batch_manifests.py + 02c_build_title_year.py"}
+# docs/issue_target.json feeds the live dashboard: write it only when every batch is counted.
+if complete:
+    json.dump(out, open("docs/issue_target.json", "w"), indent=1)
+else:
+    out.update(batches_done=len(files), batches_total=len(batches))
+    json.dump(out, open("docs/issue_target_partial.json", "w"), indent=1)
 print(json.dumps({"core": [ci, cp], "extended": [ei, ep]}), file=sys.stderr)
