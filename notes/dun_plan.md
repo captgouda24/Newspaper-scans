@@ -30,6 +30,8 @@
 
 **Bulk image download: not permitted in practice.** HBS offers no reproduction service. Photography is allowed only by users in the reading room, and publication requires case-by-case permission with possible D&B review.
 
+**Repository is public (noted 2026-12-05).** Nothing from the ledgers (no transcriptions, images or quotations) is in git or on HF, and none should be added unless HBS confirms that public redistribution is allowed. Everything committed for this workstream comes from the printed Reference Book (LoC 1900–1924 and the Internet Archive key page, 1910), which is public domain.
+
 **Conclusion.** The ledgers are not openly available. A national ledger panel would need on-site photography at Baker plus a negotiated permission. I did not try to get around any of this. Effort goes to the Reference Books.
 
 ### Dun's Reference Book (printed ratings)
