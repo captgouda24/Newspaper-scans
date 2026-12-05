@@ -1,0 +1,225 @@
+{
+ "source": {
+  "ia_id": "baskes_gv1024_a92_1910_vol_3",
+  "year": 1910,
+  "volume": "Official Automobile Blue Book 1910, vol. 3",
+  "pages": [
+   475,
+   476,
+   477,
+   478,
+   479,
+   480
+  ],
+  "leaf_offset": 7,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5"
+ },
+ "routes": [
+  {
+   "route": 351,
+   "origin": "Harrisburg",
+   "destination": "Reading",
+   "total_mi": 53.5,
+   "reverse_route": 326,
+   "surface_text": "Practically a direct toll road, crossing the Mulberry St. viaduct into Derry St., which runs into the main pike, thence through Hummelstown, Palmyra, LEBANON, Wernersville and West Reading, crossing the Schuylkill River into Penn St., Reading. Good, heavily-traveled road throughout, with scarcely noticeable grades.",
+   "surface_segments": [
+    [
+     0.0,
+     53.5,
+     "Good, heavily-traveled road throughout, with scarcely noticeable grades"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 477,
+     "state": "PA"
+    },
+    {
+     "name": "Hummelstown",
+     "cum_mi": 9.5,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Hershey",
+     "cum_mi": 12.8,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Palmyra",
+     "cum_mi": 16.1,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Annville",
+     "cum_mi": 20.6,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Lebanon",
+     "cum_mi": 25.4,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Avon",
+     "cum_mi": 27.5,
+     "kind": "thru",
+     "page": 478
+    },
+    {
+     "name": "Myerstown",
+     "cum_mi": 32.4,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Waterloo",
+     "cum_mi": 36.3,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Womelsdorf",
+     "cum_mi": 39.1,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Robesonia",
+     "cum_mi": 42.0,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Wernersville",
+     "cum_mi": 45.3,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Sinking Spring",
+     "cum_mi": 48.6,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "West Reading",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 478,
+     "note": "Passed between 50.6 m (RR bridge) and 53.0 m (Schuylkill River bridge); no mileage printed"
+    },
+    {
+     "name": "Reading",
+     "cum_mi": 53.5,
+     "kind": "step",
+     "page": 478
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Pages 475 (Harrisburg section index map) and 476 (advertisements) carry no route text. Swatara station (12.0) omitted per station rule."
+   }
+  },
+  {
+   "route": 354,
+   "origin": "Harrisburg",
+   "destination": "Bedford",
+   "total_mi": 105.0,
+   "reverse_route": 438,
+   "surface_text": "Crossing the Susquehanna River into the Chambersburg Pike, which is followed in a southwesterly direction through Mechanicsburg, CARLISLE and Shippensburg to CHAMBERSBURG, where a right turn is made—nearly direct west over the mountains, through Ft. Loudon, McCONNELSBURG, Breezewood and EVERETT, entering Bedford by Pitt St. Mostly level (though somewhat rough) pike to Chambersburg; balance of way typical Pennsylvania mountain country, with long climbs and steep descents, plentifully supplied with water-bars.",
+   "surface_segments": [
+    [
+     0.0,
+     49.4,
+     "Mostly level (though somewhat rough) pike"
+    ],
+    [
+     49.4,
+     105.0,
+     "typical Pennsylvania mountain country, with long climbs and steep descents, plentifully supplied with water-bars"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 479,
+     "state": "PA"
+    },
+    {
+     "name": "Camp Hill",
+     "cum_mi": 2.9,
+     "kind": "thru",
+     "page": 479
+    },
+    {
+     "name": "Mechanicsburg",
+     "cum_mi": 7.7,
+     "kind": "step",
+     "page": 480
+    },
+    {
+     "name": "Trindle Springs",
+     "cum_mi": 8.8,
+     "kind": "step",
+     "page": 480,
+     "note": "'Cross RRs. at Trindle Springs'"
+    },
+    {
+     "name": "Carlisle",
+     "cum_mi": 17.5,
+     "kind": "step",
+     "page": 480
+    },
+    {
+     "name": "Shippensburg",
+     "cum_mi": 38.4,
+     "kind": "step",
+     "page": 480
+    },
+    {
+     "name": "Green Village",
+     "cum_mi": 44.5,
+     "kind": "thru",
+     "page": 480
+    },
+    {
+     "name": "Chambersburg",
+     "cum_mi": 49.4,
+     "kind": "step",
+     "page": 480
+    },
+    {
+     "name": "St. Thomas",
+     "cum_mi": 56.8,
+     "kind": "step",
+     "page": 480
+    },
+    {
+     "name": "Ft. Loudon",
+     "cum_mi": 62.9,
+     "kind": "step",
+     "page": 480
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": false,
+    "segments_tile_total": true,
+    "notes": "Route continues past page 480 (last mileage on page: 67.4 at top of mountain). Surface segment break at Chambersburg (49.4) inferred from 'to Chambersburg' in the summary; no mileages printed in the summary."
+   }
+  }
+ ]
+}

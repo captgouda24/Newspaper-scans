@@ -15,3 +15,8 @@ Tell Claude Code: **"run map shard N"** (in this repo, branch `claude/maps` unti
 
 Post-processing (geocoding, checks, edge list) is deterministic and is run centrally:
 `scripts/maps/07_tile_edges.py`, `10_bluebook_edges.py`, `08_validate_roads_bb.py`, `12_assemble.py`.
+
+Notes from the first 16 shards (run by fresh subagents, 2026-12-05):
+- Measured cost: about 86–96k tokens per Blue Book shard (an empty shard still cost 86k) and 100–140k per map tile.
+  Most of a shard's cost is fixed session overhead, so a session that runs several shards in a row costs much less per shard than a fresh session per shard.
+- If you make temporary crops, put them in `work/maps/shard_inputs/N/` (unique per shard), not in a shared scratch folder.

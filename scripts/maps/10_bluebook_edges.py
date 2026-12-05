@@ -10,6 +10,18 @@ G = Gazetteer(sys.argv[1]); rows = []; places = []; out = sys.argv[2]
 todo = []
 for f in sys.argv[3:]:
     J = json.load(open(f)); todo += [(J["source"], r) for r in J["routes"]]
+# merge page-boundary continuations into the route object with the same number (and variant)
+main = {}
+for src, r in todo:
+    k = (src.get("ia_id"), r["route"], r.get("variant", ""))
+    if k in main and (r.get("continuation") or main[k][1].get("continuation")):
+        base = main[k][1] if not main[k][1].get("continuation") else r
+        other = r if base is main[k][1] else main[k][1]
+        merged = dict(base, places=sorted(base["places"] + other["places"], key=lambda p: (p["cum_mi"] is None, p["cum_mi"] or 0)),
+                      continuation=False)
+        main[k] = (main[k][0], merged)
+    elif k not in main: main[k] = (src, r)
+todo = list(main.values())
 for src, r in todo:
     rid = f"{r['route']}{r.get('variant', '')}"; dropped = []
     keep = []
@@ -29,9 +41,9 @@ for src, r in todo:
         pts.append(q); places.append(q)
         if g: prev = q
     cum_ok = all(b["cum_mi"] > a["cum_mi"] for a, b in zip(pts, pts[1:]))
-    total_ok = abs(pts[-1]["cum_mi"] - r["total_mi"]) < 0.05
+    total_ok = r.get("total_mi") is not None and abs(pts[-1]["cum_mi"] - r["total_mi"]) < 0.05
     for a, b in zip(pts, pts[1:]):
-        segs = [(max(s0, a["cum_mi"]), min(s1, b["cum_mi"]), t) for s0, s1, t in r["surface_segments"]]
+        segs = [(max(s0, a["cum_mi"]), min(s1, b["cum_mi"]), t) for s0, s1, t in (r.get("surface_segments") or [])]
         segs = [(x0, x1, t) for x0, x1, t in segs if x1 > x0]
         cls = {}
         for x0, x1, t in segs: cls[surface_class(t)] = cls.get(surface_class(t), 0) + (x1 - x0)
@@ -40,7 +52,7 @@ for src, r in todo:
         road = round(b["cum_mi"] - a["cum_mi"], 1)
         rows.append(dict(year=src["year"], town_a=a["name"], town_b=b["name"], gnis_a=a.get("gnis_id"), gnis_b=b.get("gnis_id"),
             mode="road", surface=main, surface_detail="; ".join(f"{t} ({x1-x0:.1f} mi)" for x0, x1, t in segs),
-            surface_route_level=len(r["surface_segments"]) == 1, road_mi=road,
+            surface_route_level=len(r.get("surface_segments") or []) == 1, road_mi=road,
             crow_mi=round(crow, 2) if crow is not None else None, detour=round(road / crow, 2) if crow else None,
             adjacent=not b["via_other_route"], source=f"Automobile Blue Book {src['year']} {src['volume'].split(',')[-1].strip()} (archive.org {src['ia_id']})",
             source_ref=f"Route {rid}, p. {a['page']}" + (f"-{b['page']}" if b['page'] != a['page'] else ""),

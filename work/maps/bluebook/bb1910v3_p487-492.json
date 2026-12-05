@@ -1,0 +1,392 @@
+{
+ "source": {
+  "ia_id": "baskes_gv1024_a92_1910_vol_3",
+  "year": 1910,
+  "volume": "Official Automobile Blue Book 1910, vol. 3",
+  "pages": [
+   487,
+   488,
+   489,
+   490,
+   491,
+   492
+  ],
+  "leaf_offset": 7,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5"
+ },
+ "routes": [
+  {
+   "route": 362,
+   "origin": "Harrisburg",
+   "destination": "Eaglesmere",
+   "total_mi": 106.6,
+   "reverse_route": 363,
+   "surface_text": "Identical with the Harrisburg-Williamsport line for 81.2 miles (to just below the center of Muncy), thence through Hughesville, Picture Rocks (village), Tivoli and Muncy Valley. A picturesque and interesting route, with many curves, several steep ascents and descents, and frequent dangerous RR. crossings—isolated stretches of macadam. With the corresponding return trip, Eaglesmere to Harrisburg.",
+   "surface_segments": [
+    [
+     0.0,
+     106.6,
+     "isolated stretches of macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 487,
+     "state": "PA"
+    },
+    {
+     "name": "Dauphin",
+     "cum_mi": 8.4,
+     "kind": "thru",
+     "page": 487,
+     "via_other_route": true
+    },
+    {
+     "name": "Clarks Ferry",
+     "cum_mi": 14.6,
+     "kind": "thru",
+     "page": 487,
+     "via_other_route": true
+    },
+    {
+     "name": "Port Trevorton",
+     "cum_mi": 42.0,
+     "kind": "thru",
+     "page": 487,
+     "via_other_route": true
+    },
+    {
+     "name": "Selinsgrove",
+     "cum_mi": 48.5,
+     "kind": "thru",
+     "page": 487,
+     "via_other_route": true
+    },
+    {
+     "name": "Shamokin Dam",
+     "cum_mi": 52.8,
+     "kind": "thru",
+     "page": 487,
+     "via_other_route": true
+    },
+    {
+     "name": "Northumberland",
+     "cum_mi": 55.8,
+     "kind": "thru",
+     "page": 487,
+     "via_other_route": true
+    },
+    {
+     "name": "Milton",
+     "cum_mi": 67.1,
+     "kind": "thru",
+     "page": 487,
+     "via_other_route": true
+    },
+    {
+     "name": "Muncy",
+     "cum_mi": 81.2,
+     "kind": "step",
+     "page": 487,
+     "via_other_route": true,
+     "note": "Reached via Route 360 (Harrisburg-Williamsport line); intermediate mileages as printed in parentheses."
+    },
+    {
+     "name": "Hughesville",
+     "cum_mi": 85.7,
+     "kind": "step",
+     "page": 487
+    },
+    {
+     "name": "Picture Rocks",
+     "cum_mi": 88.4,
+     "kind": "step",
+     "page": 487
+    },
+    {
+     "name": "Tivoli",
+     "cum_mi": 90.6,
+     "kind": "step",
+     "page": 487
+    },
+    {
+     "name": "Muncy Valley",
+     "cum_mi": 99.9,
+     "kind": "step",
+     "page": 488
+    },
+    {
+     "name": "Eaglesmere",
+     "cum_mi": 106.6,
+     "kind": "step",
+     "page": 488
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 363,
+   "origin": "Eaglesmere",
+   "destination": "Harrisburg",
+   "total_mi": 106.6,
+   "reverse_route": null,
+   "surface_text": "",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Eaglesmere",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 488
+    },
+    {
+     "name": "Muncy Valley",
+     "cum_mi": 6.7,
+     "kind": "thru",
+     "page": 488
+    },
+    {
+     "name": "Tivoli",
+     "cum_mi": 16.0,
+     "kind": "step",
+     "page": 489
+    },
+    {
+     "name": "Picture Rocks",
+     "cum_mi": 18.2,
+     "kind": "step",
+     "page": 489
+    },
+    {
+     "name": "Hugesville",
+     "cum_mi": 20.9,
+     "kind": "step",
+     "page": 489,
+     "note": "Spelled 'HUGESVILLE' as printed (Hughesville)."
+    },
+    {
+     "name": "Muncy",
+     "cum_mi": 25.4,
+     "kind": "step",
+     "page": 489
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 106.6,
+     "kind": "step",
+     "page": 489,
+     "via_other_route": true,
+     "note": "Route merges at Muncy with the Williamsport-Harrisburg route; book says set odometer at 13.5 to conform and see pages 500-501 for balance (not on these pages). Total 106.6 as printed; intermediate places on the merged route not listed here."
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": false,
+    "note": "No surface summary printed for Route 363; surface_segments left empty."
+   }
+  },
+  {
+   "route": 365,
+   "origin": "Harrisburg",
+   "destination": "Lancaster",
+   "total_mi": 36.7,
+   "reverse_route": 366,
+   "surface_text": "Out Market and 4th Sts. onto the Mulberry St. viaduct, turning right from the viaduct into South Cameron St., through STEELTON, Middletown, Elizabethtown, Mt. Joy and Landisville, entering Lancaster by Harrisburg Ave., Prince and King Sts.",
+   "surface_segments": [
+    [
+     0.0,
+     36.7,
+     "Out Market and 4th Sts. onto the Mulberry St. viaduct, turning right from the viaduct into South Cameron St., through STEELTON, Middletown, Elizabethtown, Mt. Joy and Landisville, entering Lancaster by Harrisburg Ave., Prince and King Sts."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 489
+    },
+    {
+     "name": "Steelton",
+     "cum_mi": 3.3,
+     "kind": "step",
+     "page": 489
+    },
+    {
+     "name": "Middletown",
+     "cum_mi": 9.9,
+     "kind": "step",
+     "page": 489
+    },
+    {
+     "name": "Elizabethtown",
+     "cum_mi": 17.9,
+     "kind": "step",
+     "page": 490
+    },
+    {
+     "name": "Florin",
+     "cum_mi": 23.2,
+     "kind": "step",
+     "page": 490
+    },
+    {
+     "name": "Mt. Joy",
+     "cum_mi": 24.3,
+     "kind": "step",
+     "page": 490
+    },
+    {
+     "name": "Landisville",
+     "cum_mi": 29.3,
+     "kind": "step",
+     "page": 490
+    },
+    {
+     "name": "Lancaster",
+     "cum_mi": 36.7,
+     "kind": "step",
+     "page": 490
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 366,
+   "origin": "Lancaster",
+   "destination": "Harrisburg",
+   "total_mi": 36.7,
+   "reverse_route": 365,
+   "surface_text": "Out King and Prince Sts. and Harrisburg Ave. into the toll-road, through Landisville, MT. JOY, Elizabethtown, Middletown and STEELTON, entering Harrisburg by Cameron St. and the Mulberry St. viaduct. Mostly good pike, with occasional bad stretches.",
+   "surface_segments": [
+    [
+     0.0,
+     36.7,
+     "Mostly good pike, with occasional bad stretches"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Lancaster",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 490
+    },
+    {
+     "name": "Landisville",
+     "cum_mi": 7.4,
+     "kind": "step",
+     "page": 490
+    },
+    {
+     "name": "Mt. Joy",
+     "cum_mi": 12.4,
+     "kind": "step",
+     "page": 491
+    },
+    {
+     "name": "Florin",
+     "cum_mi": 13.5,
+     "kind": "step",
+     "page": 491
+    },
+    {
+     "name": "Elizabethtown",
+     "cum_mi": 18.8,
+     "kind": "step",
+     "page": 491
+    },
+    {
+     "name": "Middletown",
+     "cum_mi": 26.8,
+     "kind": "step",
+     "page": 491
+    },
+    {
+     "name": "Steelton",
+     "cum_mi": 33.4,
+     "kind": "step",
+     "page": 491
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 36.7,
+     "kind": "step",
+     "page": 491
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 368,
+   "origin": "Harrisburg",
+   "destination": "Newport",
+   "total_mi": 26.5,
+   "reverse_route": null,
+   "surface_text": "This is part of the alternate route from Harrisburg to Huntington, Altoona and Pittsburgh; full details not yet compiled throughout. With the corresponding return trip, Newport to Harrisburg. A contributed route—not covered by the Blue Book car.",
+   "surface_segments": [
+    [
+     0.0,
+     26.5,
+     "This is part of the alternate route from Harrisburg to Huntington, Altoona and Pittsburgh; full details not yet compiled throughout. With the corresponding return trip, Newport to Harrisburg. A contributed route—not covered by the Blue Book car."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 492
+    },
+    {
+     "name": "Coxestown",
+     "cum_mi": 4.2,
+     "kind": "step",
+     "page": 492
+    },
+    {
+     "name": "Dauphin",
+     "cum_mi": 8.4,
+     "kind": "thru",
+     "page": 492
+    },
+    {
+     "name": "Clarks Ferry",
+     "cum_mi": 14.6,
+     "kind": "thru",
+     "page": 492,
+     "note": "Printed only as '(Clarks ferry)' naming the covered bridge."
+    },
+    {
+     "name": "Newport",
+     "cum_mi": 26.5,
+     "kind": "step",
+     "page": 492,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  }
+ ]
+}

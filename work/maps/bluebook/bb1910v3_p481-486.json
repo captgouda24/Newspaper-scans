@@ -1,0 +1,380 @@
+{
+ "source": {
+  "ia_id": "baskes_gv1024_a92_1910_vol_3",
+  "year": 1910,
+  "volume": "Official Automobile Blue Book 1910, vol. 3",
+  "pages": [
+   481,
+   482,
+   483,
+   484,
+   485,
+   486
+  ],
+  "leaf_offset": 7,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5"
+ },
+ "routes": [
+  {
+   "route": 354,
+   "continuation": true,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "places": [
+    {
+     "name": "McConnellsburg",
+     "cum_mi": 70.9,
+     "kind": "step",
+     "page": 481
+    },
+    {
+     "name": "Harrisonville",
+     "cum_mi": 77.3,
+     "kind": "step",
+     "page": 481,
+     "note": "printed as 'hamlet of Harrisonville' in a step entry"
+    },
+    {
+     "name": "Breezewood",
+     "cum_mi": 88.8,
+     "kind": "step",
+     "page": 481
+    },
+    {
+     "name": "Everett",
+     "cum_mi": 97.2,
+     "kind": "step",
+     "page": 481
+    },
+    {
+     "name": "Bedford",
+     "cum_mi": 105.0,
+     "kind": "step",
+     "page": 482
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "segments_tile": null,
+    "note": "Continuation of Route 354 (Harrisburg-Carlisle-Chambersburg-Bedford) from before p.481; header not on these pages, so total and surface unknown. Route ends at Bedford 105.0 on p.482. Mt. Dallas station (98.3) omitted per station rule."
+   }
+  },
+  {
+   "route": 356,
+   "origin": "Harrisburg",
+   "destination": "Hagerstown",
+   "total_mi": 72.2,
+   "reverse_route": 550,
+   "surface_text": "Crossing the Susquehanna River into the Chambersburg Pike, which is followed in a southwesterly direction through Mechanicsburg, CARLISLE and Shippensburg to Chambersburg; thence nearly direct south through GREENCASTLE. Almost all pike, and by far the best and shortest route between the two cities.",
+   "surface_segments": [
+    [
+     0.0,
+     72.2,
+     "Almost all pike"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 482,
+     "state": "PA"
+    },
+    {
+     "name": "Mechanicsburg",
+     "cum_mi": 7.7,
+     "kind": "thru",
+     "page": 482,
+     "via_other_route": true
+    },
+    {
+     "name": "Carlisle",
+     "cum_mi": 17.5,
+     "kind": "thru",
+     "page": 482,
+     "via_other_route": true
+    },
+    {
+     "name": "Shippensburg",
+     "cum_mi": 38.4,
+     "kind": "thru",
+     "page": 482,
+     "via_other_route": true
+    },
+    {
+     "name": "Chambersburg",
+     "cum_mi": 49.4,
+     "kind": "step",
+     "page": 482,
+     "via_other_route": true
+    },
+    {
+     "name": "Marion",
+     "cum_mi": 55.0,
+     "kind": "step",
+     "page": 482
+    },
+    {
+     "name": "Greencastle",
+     "cum_mi": 60.1,
+     "kind": "step",
+     "page": 482
+    },
+    {
+     "name": "Cearfoss",
+     "cum_mi": 66.9,
+     "kind": "step",
+     "page": 482,
+     "note": "printed as 'Cearfoss tollgate (3c)'; village name kept, drop if tollgates excluded"
+    },
+    {
+     "name": "Hagerstown",
+     "cum_mi": 72.2,
+     "kind": "step",
+     "page": 482,
+     "state": "Md."
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Harrisburg to Chambersburg follows Route 354 (mileages for Mechanicsburg, Carlisle, Shippensburg as printed in the reference)."
+   }
+  },
+  {
+   "route": 358,
+   "origin": "Harrisburg",
+   "destination": "Gettysburg",
+   "total_mi": 38.0,
+   "reverse_route": 423,
+   "surface_text": "Crossing the Susquehanna River into the Chambersburg Pike, which is followed through the suburban village of Camp Hill; thence in a southwesterly direction through Shepperdstown, DILLSBURG, York Springs and Heidlersburg, entering Gettysburg via the Harrisburg Road and Carlisle St. Variable road, with some poor stretches.",
+   "surface_segments": [
+    [
+     0.0,
+     38.0,
+     "Variable road, with some poor stretches"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 483,
+     "state": "PA"
+    },
+    {
+     "name": "Camp Hill",
+     "cum_mi": 2.9,
+     "kind": "thru",
+     "page": 483
+    },
+    {
+     "name": "Shepperdstown",
+     "cum_mi": 9.1,
+     "kind": "step",
+     "page": 483
+    },
+    {
+     "name": "Dillsburg",
+     "cum_mi": 14.6,
+     "kind": "step",
+     "page": 483
+    },
+    {
+     "name": "York Springs",
+     "cum_mi": 23.3,
+     "kind": "thru",
+     "page": 484,
+     "note": "'passing through the outskirts of York Springs' in the 23.3 step"
+    },
+    {
+     "name": "Heidlersburg",
+     "cum_mi": 28.0,
+     "kind": "step",
+     "page": 484
+    },
+    {
+     "name": "Gettysburg",
+     "cum_mi": 38.0,
+     "kind": "step",
+     "page": 484,
+     "state": "Pa."
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 360,
+   "origin": "Harrisburg",
+   "destination": "Williamsport",
+   "total_mi": 94.7,
+   "reverse_route": 376,
+   "surface_text": "Out 2nd, Maclay and Front Sts., through Dauphin, Clarks Ferry, Port Trevorton, Selinsgrove, Shamokin Dam, NORTHUMBERLAND, MILTON, MUNCY and Montoursville, entering Williamsport by East 3rd St. With connection (at Shamokin Dam) by toll-bridge across the river to Sunbury. ... Roads good for the first 12 miles, also mostly good from Selinsgrove to Williamsport (the last 46.2 miles); the intervening 36.5 miles, however, are somewhat unsatisfactory—principally on account of a few narrow stretches (close to the river), where it is difficult to pass any other vehicle.",
+   "surface_segments": [
+    [
+     0.0,
+     12.0,
+     "Roads good"
+    ],
+    [
+     12.0,
+     48.5,
+     "somewhat unsatisfactory"
+    ],
+    [
+     48.5,
+     94.7,
+     "mostly good"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 484,
+     "state": "PA"
+    },
+    {
+     "name": "Coxtown",
+     "cum_mi": 4.1,
+     "kind": "thru",
+     "page": 484
+    },
+    {
+     "name": "Ft. Hunter",
+     "cum_mi": 5.7,
+     "kind": "thru",
+     "page": 484
+    },
+    {
+     "name": "Dauphin",
+     "cum_mi": 8.4,
+     "kind": "step",
+     "page": 485
+    },
+    {
+     "name": "Clarks Ferry",
+     "cum_mi": 14.6,
+     "kind": "thru",
+     "page": 485,
+     "note": "covered toll bridge 'Clarks Ferry'; summary names Clarks Ferry (14.6 m) as a place"
+    },
+    {
+     "name": "New Buffalo",
+     "cum_mi": 19.7,
+     "kind": "step",
+     "page": 485
+    },
+    {
+     "name": "Montgomery's Ferry",
+     "cum_mi": 24.4,
+     "kind": "step",
+     "page": 485
+    },
+    {
+     "name": "Mt. Patrick",
+     "cum_mi": 26.1,
+     "kind": "thru",
+     "page": 485
+    },
+    {
+     "name": "Liverpool",
+     "cum_mi": 29.7,
+     "kind": "step",
+     "page": 485
+    },
+    {
+     "name": "McKee's Half Falls",
+     "cum_mi": 37.2,
+     "kind": "thru",
+     "page": 485
+    },
+    {
+     "name": "Independence",
+     "cum_mi": 39.3,
+     "kind": "step",
+     "page": 485
+    },
+    {
+     "name": "Chapman",
+     "cum_mi": 40.6,
+     "kind": "thru",
+     "page": 485
+    },
+    {
+     "name": "Port Trevorton",
+     "cum_mi": 42.0,
+     "kind": "step",
+     "page": 485
+    },
+    {
+     "name": "Selinsgrove",
+     "cum_mi": 48.5,
+     "kind": "step",
+     "page": 485
+    },
+    {
+     "name": "Shamokin Dam",
+     "cum_mi": 52.8,
+     "kind": "step",
+     "page": 485
+    },
+    {
+     "name": "Northumberland",
+     "cum_mi": 55.8,
+     "kind": "step",
+     "page": 486
+    },
+    {
+     "name": "Milton",
+     "cum_mi": 67.1,
+     "kind": "step",
+     "page": 486
+    },
+    {
+     "name": "McEwensville",
+     "cum_mi": 71.5,
+     "kind": "step",
+     "page": 486
+    },
+    {
+     "name": "Muncy",
+     "cum_mi": 81.4,
+     "kind": "step",
+     "page": 486
+    },
+    {
+     "name": "Montoursville",
+     "cum_mi": 90.1,
+     "kind": "step",
+     "page": 486
+    },
+    {
+     "name": "Williamsport",
+     "cum_mi": 94.7,
+     "kind": "step",
+     "page": 486,
+     "state": "Pa."
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Surface breakpoints: 12.0 printed; 48.5 = Selinsgrove step (94.7-46.2=48.5, consistent). Sunbury (side trip across toll bridge) and Halls station omitted."
+   }
+  }
+ ]
+}

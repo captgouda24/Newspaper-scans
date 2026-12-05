@@ -1,40 +1,60 @@
-"""Assemble pilot outputs into the project's edge-list and town-gazetteer formats.
-Writes data/maps/edges_pilot.csv and data/maps/towns_pilot.csv."""
-import sys, json, pandas as pd, numpy as np
+"""Assemble all shard outputs into the edge list and town gazetteer.
+- map tiles: every work/maps/tiles/<map>_r*c*.json -> scripts/maps/07_tile_edges.py (per map id)
+- Blue Book: every work/maps/bluebook/bb<YEAR>v*_*.json grouped by edition -> 10_bluebook_edges.py
+- rail/electric map crops: work/maps/rail/*.json
+- Atack benchmark-year rail edges on the assembled town set: 14_atack_edges.py
+Writes data/maps/edges_observed.csv (one row per source observation) and data/maps/towns.csv."""
+import sys, glob, json, re, subprocess, numpy as np, pandas as pd
 sys.path.insert(0, "scripts/maps"); sys.path.insert(0, "scripts")
 from geo import Gazetteer
 from common import haversine_mi
-gz = pd.read_csv("data/maps/gazetteer_gnis_harrisburg.csv").set_index("gnis_id")
-cols = ["year", "town_a", "town_b", "gnis_a", "gnis_b", "mode", "surface", "distance_mi", "distance_kind",
-        "crow_mi", "source", "source_ref", "confidence", "check_flag"]
-bb = pd.read_csv("work/maps/bluebook/bb1920v3_routes481-485_edges.csv")
-bb = bb.assign(distance_mi=bb.road_mi, distance_kind="printed road miles (Blue Book cumulative difference)",
-               confidence="high", check_flag=np.where(bb.detour.notna() & ((bb.detour < .8) | (bb.detour > 1.6)) & (bb.road_mi > 3), "detour_out_of_range", ""))
-bb.loc[~bb.adjacent, "check_flag"] = "not_adjacent_via_other_route"
-cl = pd.read_csv("work/maps/tiles/clason1926_r1c1_edges.csv")
-cl = cl.assign(distance_mi=cl.road_mi, distance_kind="printed road miles (map)",
-               check_flag=np.where(cl.detour.notna() & ((cl.detour < .8) | (cl.detour > 1.6)), "detour_out_of_range", ""))
-rj = json.load(open("work/maps/rail/rm1912_hbg_crop.json")); G = Gazetteer("data/maps/gazetteer_gnis_harrisburg.csv")
-rp = pd.read_csv("output/maps/val_rm1912_rail_vs_atack1911_pairs.csv")
-rows = []
-for e in rj["edges"]:
-    a = G.resolve(e["a"], near=(40.27, -76.88), max_mi=40); b = G.resolve(e["b"], near=(40.27, -76.88), max_mi=40)
-    m = rp[((rp.a == e["a"]) & (rp.b == e["b"])) | ((rp.a == e["b"]) & (rp.b == e["a"]))]
-    net = m.atack_net_mi.iloc[0] if len(m) and e["mode"] == "steam" else np.nan
-    crow = float(haversine_mi(a["lat"], a["lon"], b["lat"], b["lon"])) if a and b else np.nan
-    rows.append(dict(year=1912, town_a=e["a"], town_b=e["b"], gnis_a=a and a["gnis_id"], gnis_b=b and b["gnis_id"],
-        mode="steam_railroad" if e["mode"] == "steam" else "electric_interurban", surface=None,
-        distance_mi=net if pd.notna(net) else round(crow, 2), distance_kind="Atack network miles" if pd.notna(net) else "great-circle miles",
-        crow_mi=round(crow, 2), source="Rand McNally Library Atlas 1912, Pennsylvania (Eastern Section) (Rumsey 2790.061)",
-        source_ref="crop px 1800,7900-3200,9000", confidence=e["confidence"],
-        check_flag="" if e["mode"] != "steam" else ("atack_confirmed" if len(m) and m.atack_adjacent.iloc[0] else "not_in_atack_or_unscored")))
-rl = pd.DataFrame(rows)
-E = pd.concat([bb[cols], cl[cols], rl[cols]], ignore_index=True)
-E.to_csv("data/maps/edges_pilot.csv", index=False)
+GZ = "data/maps/gazetteer_gnis_harrisburg.csv"; gz = pd.read_csv(GZ).set_index("gnis_id"); py = sys.executable
+MAPS = {"clason1926": dict(year=1926, tiles="work/maps/georef/clason1926_tiles.csv", tf="work/maps/georef/clason1926_pa_transform.json",
+        label="Clason Touring Atlas 1926, Mileage map of the best roads of Pennsylvania (Rumsey 13359.019)")}
+cols = ["year", "town_a", "town_b", "gnis_a", "gnis_b", "mode", "surface", "distance_mi", "distance_kind", "crow_mi",
+        "source", "source_ref", "confidence", "check_flag"]
+parts = []
+for mid, m in MAPS.items():
+    fs = sorted(glob.glob(f"work/maps/tiles/{mid}_r*c*.json"))
+    out = f"work/maps/tiles/{mid}_all_edges.csv"
+    subprocess.run([py, "scripts/maps/07_tile_edges.py", m["tiles"], m["tf"], GZ, str(m["year"]), m["label"], out] + fs, check=True)
+    e = pd.read_csv(out)
+    e = e.assign(distance_mi=e.road_mi, distance_kind="printed road miles (map)",
+                 check_flag=np.where(e.detour.notna() & ((e.detour < .8) | (e.detour > 1.6)), "detour_out_of_range", ""))
+    parts.append(e[cols])
+eds = {}
+for f in sorted(glob.glob("work/maps/bluebook/bb*v*_p*.json")):
+    eds.setdefault(re.match(r".*/(bb\d{4}v\d+)_", f).group(1), []).append(f)
+for ed, fs in eds.items():
+    out = f"work/maps/bluebook/{ed}_edges.csv"
+    subprocess.run([py, "scripts/maps/10_bluebook_edges.py", GZ, out] + fs, check=True)
+    b = pd.read_csv(out)
+    b = b.assign(distance_mi=b.road_mi, distance_kind="printed road miles (Blue Book cumulative difference)", confidence="high",
+                 check_flag=np.where(b.detour.notna() & ((b.detour < .8) | (b.detour > 1.6)) & (b.road_mi > 3), "detour_out_of_range", ""))
+    b.loc[~b.adjacent, "check_flag"] = "not_adjacent_via_other_route"
+    parts.append(b[cols])
+G = Gazetteer(GZ)
+for f in glob.glob("work/maps/rail/*.json"):
+    rj = json.load(open(f)); rows = []
+    for e in rj["edges"]:
+        a = G.resolve(e["a"], near=(40.27, -76.88), max_mi=40); b = G.resolve(e["b"], near=(40.27, -76.88), max_mi=40)
+        crow = float(haversine_mi(a["lat"], a["lon"], b["lat"], b["lon"])) if a and b else np.nan
+        rows.append(dict(year=1912, town_a=e["a"], town_b=e["b"], gnis_a=a and a["gnis_id"], gnis_b=b and b["gnis_id"],
+            mode="steam_railroad" if e["mode"] == "steam" else "electric_interurban", surface=None, distance_mi=round(crow, 2),
+            distance_kind="great-circle miles", crow_mi=round(crow, 2),
+            source="Rand McNally Library Atlas 1912, Pennsylvania (Eastern Section) (Rumsey 2790.061)",
+            source_ref=f"{rj['map_id']} crop {rj.get('crop_px')}", confidence=e["confidence"], check_flag=""))
+    parts.append(pd.DataFrame(rows)[cols])
+E = pd.concat(parts, ignore_index=True)
 ids = pd.unique(pd.concat([E.gnis_a, E.gnis_b]).dropna().astype(int))
 names = pd.concat([E[["gnis_a", "town_a"]].set_axis(["gnis_id", "printed"], axis=1), E[["gnis_b", "town_b"]].set_axis(["gnis_id", "printed"], axis=1)]).dropna()
 names = names.groupby(names.gnis_id.astype(int)).printed.agg(lambda s: "; ".join(sorted(set(s))))
-T = gz.loc[ids, ["name", "state", "county", "lat", "lon", "dist_center_mi"]].assign(printed_names=names.reindex(ids).values)
-T.reset_index().to_csv("data/maps/towns_pilot.csv", index=False)
-un = sorted(set(E.town_a[E.gnis_a.isna()]) | set(E.town_b[E.gnis_b.isna()]))
-print(len(E), "edges;", E.groupby(["mode", "year"]).size().to_dict(), ";", len(T), "towns; unresolved:", un)
+T = gz.loc[ids, ["name", "state", "county", "lat", "lon", "dist_center_mi"]].assign(printed_names=names.reindex(ids).values).reset_index()
+T.to_csv("data/maps/towns.csv", index=False)
+subprocess.run([py, "scripts/maps/14_atack_edges.py", "data/maps/towns.csv", "data/maps/atack_rr_harrisburg.gpkg", "work/maps/atack_edges.csv"], check=True)
+A = pd.read_csv("work/maps/atack_edges.csv"); A = A[A.direct]
+A = A.assign(surface=None, distance_kind="Atack network miles", source="Atack railroad GIS (InOpBy <= year)",
+             source_ref=A.year.map(lambda y: f"InOpBy<={y}"), confidence="high", check_flag="")
+E = pd.concat([E, A[cols]], ignore_index=True)
+E.to_csv("data/maps/edges_observed.csv", index=False)
+print(len(E), "observations;", E.groupby(["mode", "year"]).size().to_dict(), ";", len(T), "towns")
