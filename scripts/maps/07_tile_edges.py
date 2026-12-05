@@ -29,7 +29,7 @@ for f in sys.argv[7:]:
         for x in ca:
             for y in cb:
                 d = float(haversine_mi(x["lat"], x["lon"], y["lat"], y["lon"]))
-                cost = abs(d * 1.1 - e["miles"]) if e["miles"] else d
+                cost = abs(d * 1.1 - e["miles"]) if e.get("miles") else d
                 if d == 0: cost = 1e9
                 if best is None or cost < best[0]: best = (cost, x, y)
         if best:
@@ -44,8 +44,9 @@ for f in sys.argv[7:]:
         a, b = pick.get(e["a"]), pick.get(e["b"])
         crow = haversine_mi(a["lat"], a["lon"], b["lat"], b["lon"]) if a and b else None
         rows.append(dict(year=year, town_a=e["a"], town_b=e["b"], gnis_a=a and a["gnis_id"], gnis_b=b and b["gnis_id"],
-            mode="road", surface=e["surface"], road_mi=e["miles"], crow_mi=None if crow is None else round(float(crow), 2),
-            detour=None if (not crow or e["miles"] is None) else round(e["miles"] / float(crow), 2),
+            mode={"steam": "steam_railroad", "electric": "electric_interurban"}.get(e.get("mode"), "road"),
+            surface=e.get("surface"), road_mi=e.get("miles"), crow_mi=None if crow is None else round(float(crow), 2),
+            detour=None if (not crow or e.get("miles") is None) else round(e["miles"] / float(crow), 2), rr_number=e.get("rr_number"),
             confidence=e["confidence"], route_marker=e.get("route_marker"), note=e.get("note"),
             px_a=a and a["px"], py_a=a and a["py"], px_b=b and b["px"], py_b=b and b["py"],
             source=label, source_ref=f"{J['map_id']} tile {J['tile_id']}", model=J.get("model")))

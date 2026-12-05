@@ -40,8 +40,19 @@ for ed, fs in eds.items():
                  check_flag=np.where(b.detour.notna() & ((b.detour < .8) | (b.detour > 1.6)) & (b.road_mi > 3), "detour_out_of_range", ""))
     b.loc[~b.adjacent, "check_flag"] = "not_adjacent_via_other_route"
     parts.append(b[cols])
+RAIL_MAPS = {"rm1924e": dict(year=1924, tiles="work/maps/georef/rm1924e_tiles.csv", tf="work/maps/georef/rm1924_pa_east_transform.json",
+             label="Rand McNally Commercial Atlas 1924, Pennsylvania Eastern Section (Rumsey 5028.036)")}
+for mid, m in RAIL_MAPS.items():
+    fs = sorted(glob.glob(f"work/maps/rail/{mid}_r*c*.json"))
+    if not fs: continue
+    out = f"work/maps/rail/{mid}_all_edges.csv"
+    subprocess.run([py, "scripts/maps/07_tile_edges.py", m["tiles"], m["tf"], GZ, str(m["year"]), m["label"], out] + fs, check=True)
+    e = pd.read_csv(out)
+    e = e.assign(surface=None, surface_raw=e.rr_number.astype(str).radd("RR key ").where(e.rr_number.notna(), None),
+                 distance_mi=e.crow_mi, distance_kind="great-circle miles", check_flag="")
+    parts.append(e[cols])
 G = Gazetteer(GZ)
-for f in glob.glob("work/maps/rail/*.json"):
+for f in glob.glob("work/maps/rail/rm1912*.json"):
     rj = json.load(open(f)); rows = []
     for e in rj["edges"]:
         a = G.resolve(e["a"], near=(40.27, -76.88), max_mi=40); b = G.resolve(e["b"], near=(40.27, -76.88), max_mi=40)

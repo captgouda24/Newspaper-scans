@@ -1,0 +1,759 @@
+{
+ "tile_id": "aaa1924_r1c1",
+ "map_id": "aaa1924",
+ "model": "claude-opus-5-5",
+ "reading": "Read legend (same as shard 32) and all four quadrants at full size, then cropped/enlarged 2x every quadrant (crop_*.jpg in work/maps/shard_inputs/33/). Thick solid = improved_primary, thinner solid = improved_secondary, checkered/dashed = authorized_unimproved, double line = minor_fair_weather. No mileages printed, so miles are null. Primary vs secondary weight judged by eye. Railroads, rivers and coal-field hatching ignored. Left out: Newport to New Buffalo (Penn Highway authorized line meets 195 between places), New Bloomfield to Duncannon (an unlabeled circle in between), and roads that leave the tile toward names that can't be read.",
+ "places": [
+  "Penns Creek",
+  "Middleburg",
+  "Beavertown",
+  "Beaver Springs",
+  "McClure",
+  "Wagner",
+  "Shindle",
+  "Alfarata",
+  "Summit",
+  "Freemont",
+  "Richfield",
+  "Bunkertown",
+  "McAllisterville",
+  "Cocolamus",
+  "Oakland Mills",
+  "E. Salem",
+  "Dimmsville",
+  "Kratzerville",
+  "Kreamer",
+  "Kantz",
+  "Selinsgrove",
+  "Freeburg",
+  "Mt. Pleasant Mills",
+  "Port Trevorton",
+  "McKees Half Falls",
+  "Chapman",
+  "Meiserville",
+  "Mahantango",
+  "Fishers Ferry",
+  "Herndon",
+  "Dornsife",
+  "Trevorton",
+  "Stonington",
+  "Urban",
+  "Klingerstown",
+  "Pillow",
+  "Dalmatia",
+  "Fearnot",
+  "Berrysburg",
+  "Gratz",
+  "Paxton",
+  "Curtin",
+  "Killinger",
+  "Loyalton",
+  "Williamstown",
+  "Lykens",
+  "Elizabethville",
+  "Dietrich",
+  "Liverpool",
+  "Millersburg",
+  "Montgomerys Ferry",
+  "Fisherville",
+  "New Buffalo",
+  "Halifax",
+  "Powls Valley",
+  "Clarks Ferry",
+  "Mifflintown",
+  "Mexico",
+  "Port Royal",
+  "Thompsontown",
+  "Millerstown",
+  "Okeson",
+  "Spruce Hill",
+  "Donnally Mills",
+  "Marsh Run",
+  "Ickesburg",
+  "Newport",
+  "New Bloomfield",
+  "Green Park",
+  "Elliottsburg",
+  "Duncannon"
+ ],
+ "edges": [
+  {
+   "a": "Lewistown",
+   "b": "Alfarata",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "28",
+   "confidence": "high"
+  },
+  {
+   "a": "Alfarata",
+   "b": "Shindle",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "28",
+   "confidence": "low",
+   "note": "circle-to-label assignment of Shindle/Alfarata uncertain"
+  },
+  {
+   "a": "Shindle",
+   "b": "Wagner",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "28",
+   "confidence": "low",
+   "note": "circle-to-label assignment of Shindle uncertain"
+  },
+  {
+   "a": "Wagner",
+   "b": "McClure",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "28",
+   "confidence": "high"
+  },
+  {
+   "a": "McClure",
+   "b": "Beaver Springs",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "28",
+   "confidence": "high"
+  },
+  {
+   "a": "Beaver Springs",
+   "b": "Beavertown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "28",
+   "confidence": "high"
+  },
+  {
+   "a": "Beavertown",
+   "b": "Middleburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "28",
+   "confidence": "high",
+   "note": "line breaks at the 28 label"
+  },
+  {
+   "a": "Penns Creek",
+   "b": "Middleburg",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "26",
+   "confidence": "high",
+   "note": "short hollow/double section south of Penns Creek, then checkered authorized"
+  },
+  {
+   "a": "Middleburg",
+   "b": "Kreamer",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "25",
+   "confidence": "high"
+  },
+  {
+   "a": "Kreamer",
+   "b": "Selinsgrove",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "25",
+   "confidence": "high",
+   "note": "line breaks at the 25 label"
+  },
+  {
+   "a": "Selinsgrove",
+   "b": "Sunbury",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "25",
+   "confidence": "low",
+   "note": "Sunbury name cut at tile top"
+  },
+  {
+   "a": "Kratzerville",
+   "b": "Selinsgrove",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kantz",
+   "b": "Selinsgrove",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "joins road 229 just south of Selinsgrove"
+  },
+  {
+   "a": "Kantz",
+   "b": "Freeburg",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Freeburg",
+   "b": "Freemont",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "194",
+   "confidence": "low",
+   "note": "reaches 194/195 junction between Freemont and Mt. Pleasant Mills"
+  },
+  {
+   "a": "Middleburg",
+   "b": "Summit",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "195",
+   "confidence": "high",
+   "note": "solid near Middleburg, checkered toward Summit"
+  },
+  {
+   "a": "Summit",
+   "b": "Mt. Pleasant Mills",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "195",
+   "confidence": "low",
+   "note": "via the 194/195 junction"
+  },
+  {
+   "a": "Freemont",
+   "b": "Richfield",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Richfield",
+   "b": "Bunkertown",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "194",
+   "confidence": "low",
+   "note": "passes the junction of the 275 spur to Cocolamus"
+  },
+  {
+   "a": "Bunkertown",
+   "b": "McAllisterville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McAllisterville",
+   "b": "Oakland Mills",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Oakland Mills",
+   "b": "Mifflintown",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Pleasant Mills",
+   "b": "Meiserville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "195",
+   "confidence": "high"
+  },
+  {
+   "a": "Meiserville",
+   "b": "McKees Half Falls",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "195",
+   "confidence": "high"
+  },
+  {
+   "a": "Selinsgrove",
+   "b": "Port Trevorton",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "229",
+   "confidence": "high"
+  },
+  {
+   "a": "Port Trevorton",
+   "b": "Chapman",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Chapman",
+   "b": "McKees Half Falls",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McKees Half Falls",
+   "b": "Mahantango",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mahantango",
+   "b": "Liverpool",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "195",
+   "confidence": "high"
+  },
+  {
+   "a": "Mahantango",
+   "b": "Dimmsville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line meets road 195 just south of the Mahantango circle"
+  },
+  {
+   "a": "Thompsontown",
+   "b": "Dimmsville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line leaves road 275 just north of Thompsontown"
+  },
+  {
+   "a": "Cocolamus",
+   "b": "E. Salem",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "275",
+   "confidence": "high"
+  },
+  {
+   "a": "E. Salem",
+   "b": "Thompsontown",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "275",
+   "confidence": "high",
+   "note": "checkered with solid sections"
+  },
+  {
+   "a": "Sunbury",
+   "b": "Fishers Ferry",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "1",
+   "confidence": "low",
+   "note": "Sunbury name cut at tile top"
+  },
+  {
+   "a": "Fishers Ferry",
+   "b": "Herndon",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "1",
+   "confidence": "high"
+  },
+  {
+   "a": "Herndon",
+   "b": "Dalmatia",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "1",
+   "confidence": "high"
+  },
+  {
+   "a": "Dalmatia",
+   "b": "Paxton",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "1",
+   "confidence": "high"
+  },
+  {
+   "a": "Paxton",
+   "b": "Millersburg",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "1",
+   "confidence": "high"
+  },
+  {
+   "a": "Millersburg",
+   "b": "Halifax",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "1",
+   "confidence": "high",
+   "note": "checkered south of Millersburg, solid primary toward Halifax"
+  },
+  {
+   "a": "Halifax",
+   "b": "Powls Valley",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "1",
+   "confidence": "high"
+  },
+  {
+   "a": "Powls Valley",
+   "b": "Clarks Ferry",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "1",
+   "confidence": "high"
+  },
+  {
+   "a": "Sunbury",
+   "b": "Stonington",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "161",
+   "confidence": "low",
+   "note": "Sunbury name cut at tile top"
+  },
+  {
+   "a": "Trevorton",
+   "b": "Stonington",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "winding double line north from Trevorton; a branch also reaches 161 west of Stonington"
+  },
+  {
+   "a": "Dornsife",
+   "b": "Trevorton",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dornsife",
+   "b": "Urban",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "336",
+   "confidence": "high",
+   "note": "checkered, short solid section near Urban"
+  },
+  {
+   "a": "Urban",
+   "b": "Pillow",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "336",
+   "confidence": "high",
+   "note": "checkered and solid sections"
+  },
+  {
+   "a": "Pillow",
+   "b": "Berrysburg",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "checkered and solid sections"
+  },
+  {
+   "a": "Berrysburg",
+   "b": "Gratz",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "339",
+   "confidence": "high"
+  },
+  {
+   "a": "Gratz",
+   "b": "Fearnot",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "339",
+   "confidence": "high"
+  },
+  {
+   "a": "Klingerstown",
+   "b": "Gratz",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gratz",
+   "b": "Loyalton",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Berrysburg",
+   "b": "Curtin",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Curtin",
+   "b": "Killinger",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Killinger",
+   "b": "Millersburg",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "339",
+   "confidence": "low",
+   "note": "joins near Millersburg"
+  },
+  {
+   "a": "Berrysburg",
+   "b": "Elizabethville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Elizabethville",
+   "b": "Dietrich",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dietrich",
+   "b": "Fisherville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fisherville",
+   "b": "Halifax",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Millersburg",
+   "b": "Elizabethville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "199",
+   "confidence": "high"
+  },
+  {
+   "a": "Elizabethville",
+   "b": "Loyalton",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "199",
+   "confidence": "high"
+  },
+  {
+   "a": "Loyalton",
+   "b": "Lykens",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "199",
+   "confidence": "high"
+  },
+  {
+   "a": "Lykens",
+   "b": "Williamstown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "199",
+   "confidence": "low",
+   "note": "line passes below the Williamstown label at tile edge"
+  },
+  {
+   "a": "Liverpool",
+   "b": "Montgomerys Ferry",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "195",
+   "confidence": "high"
+  },
+  {
+   "a": "Montgomerys Ferry",
+   "b": "New Buffalo",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "195",
+   "confidence": "high",
+   "note": "line breaks at the 195 label"
+  },
+  {
+   "a": "New Buffalo",
+   "b": "Clarks Ferry",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "195",
+   "confidence": "high"
+  },
+  {
+   "a": "Liverpool",
+   "b": "Millerstown",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "293",
+   "confidence": "low",
+   "note": "thick primary near Liverpool, thinner solid toward Millerstown"
+  },
+  {
+   "a": "Lewistown",
+   "b": "Mifflintown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mifflintown",
+   "b": "Mexico",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "31",
+   "confidence": "high"
+  },
+  {
+   "a": "Mexico",
+   "b": "Thompsontown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "31",
+   "confidence": "high"
+  },
+  {
+   "a": "Thompsontown",
+   "b": "Millerstown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "31",
+   "confidence": "high"
+  },
+  {
+   "a": "Millerstown",
+   "b": "Newport",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "31",
+   "confidence": "high",
+   "note": "primary, with checkered authorized section south of Millerstown"
+  },
+  {
+   "a": "Port Royal",
+   "b": "Mexico",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "45",
+   "confidence": "low",
+   "note": "short link across the river; exact junctions crowded"
+  },
+  {
+   "a": "Port Royal",
+   "b": "Spruce Hill",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "45",
+   "confidence": "high"
+  },
+  {
+   "a": "Okeson",
+   "b": "Mifflintown",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "193",
+   "confidence": "low",
+   "note": "reaches the river bank opposite Mifflintown; crowded junction"
+  },
+  {
+   "a": "Millerstown",
+   "b": "Donnally Mills",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "191",
+   "confidence": "high"
+  },
+  {
+   "a": "Donnally Mills",
+   "b": "Marsh Run",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "191",
+   "confidence": "high"
+  },
+  {
+   "a": "Marsh Run",
+   "b": "Ickesburg",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "191",
+   "confidence": "high"
+  },
+  {
+   "a": "Ickesburg",
+   "b": "Elliottsburg",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "191",
+   "confidence": "high",
+   "note": "solid and checkered sections"
+  },
+  {
+   "a": "Elliottsburg",
+   "b": "New Bloomfield",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "122",
+   "confidence": "high"
+  },
+  {
+   "a": "Newport",
+   "b": "New Bloomfield",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Duncannon",
+   "b": "Clarks Ferry",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "30",
+   "confidence": "low",
+   "note": "checkered from Duncannon, joins primary at Clarks Ferry crossing"
+  }
+ ]
+}
