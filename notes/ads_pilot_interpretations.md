@@ -83,3 +83,13 @@ Several prices on one line, worth/value prices, FREE, gifts with purchase, inter
 - Out-of-town paper selling subscriptions by mail: mail_order.
 - 5-and-10c store list numbers without "c": read as cents.
 - Apparent dropped digit ("5c, 50c, 35c and 25c"): price_cents null.
+
+## From worker E (ADP008, ADP001, ADP020, ADP015)
+- Units: day, session, acre, cord, spool, jar -> other with size_text; paper of pins -> pkg; per horsepower per year -> year; want-ad insertions: qty = insertions.
+- Comparison prices ("others ask", "marked $40 in ordinary stores", "$X kind"): regular_price_cents, low end. (Differs from worker I, who did not record competitors' prices. OPEN.)
+- Group price over several products: one priced combined item plus unpriced items per product. (Third variant; D priced each product. OPEN.)
+- Not prices: salaries, prize money, bank capital, loan amounts. Bank condition statements: legal_notice, no items.
+- Null price: "at actual cost", war tax, misprinted "$100 per annum".
+- Box with several ads: first or main advertiser. No store name printed: slogan as advertiser. (OPEN: should be null.)
+- Ink-blob digit "?2c": null. Drawing ticket: FREE. Bottle refunds: notes only.
+- Two 404 crops not fixed by the reissued-batch fallback: ADP008 p772_000, ADP020 p403_009. Check how these pages are now addressed.
