@@ -1,0 +1,11 @@
+{
+ "task_id": "ADP001",
+ "type": "ads_transcribe",
+ "who": "Claude pilot E",
+ "claimed_at": "2026-12-05T17:55:28.154803+00:00",
+ "done_at": "2026-12-05T18:05:09.499397+00:00",
+ "session": "a9f684a2-a7d3-5f12-973a-c626433ac8e8",
+ "main_commit": "057d93b922cbcc3b287553a5ee0136435f6713ff",
+ "items": 25,
+ "notes": "25 ads, 259 items (213 priced), 0 rates, no fetch failures. Validator >$1,000 warnings are real estate and Dort car prices, all re-checked at zoom. Cut off: p229_000 (Corner Store, only lower half of ad in box), p301_000 (dealer strip torn: '...ds & Bro., Johnston, S. C.'). Multi-ad box: p153_004 (Rosenberg reader ad + 'Creating a Demand' filler + Glenn's lines + notice fragment). Not ads: p354_004 (masthead/editorial). p472_005 and p488_003 are the same ad. Interpretations: '$100 per annum' Dispatch subscription printed with no decimal (likely $1.00) -> price_cents null; 'worth $25 and $20' / 'former $20 and $22.50' -> regular = lowest; lists '$3.50, $5, $7.50' -> one item per price; 'X up'/'and up' -> price_cents = X, no high; per-acre land -> unit other + size_text; want-ad rates by insertion count -> qty_for_price=insertions, unit other; 'Undershirts and Drawers' split into two items; multiple suit brands joined with ';' in brand; 6% loan interest -> priced, price_cents null; '10 per cent war tax' -> same; 'A Liberal Discount' on accounts -> discount item; newspaper's own notices -> ad_kind other."
+}

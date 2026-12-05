@@ -1,0 +1,81 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn84026907_19100713_e1_p527_013",
+ "lccn": "sn84026907",
+ "pub_date": "1910-07-13",
+ "page_seq": 527,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "other",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "The Dispatch",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "brand": "The Dispatch",
+   "branded": true,
+   "priced": true,
+   "price_text": "$100 per annum",
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "year",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "subscribe now to The Dispatch. $100 per annum",
+   "product": "newspaper subscription"
+  },
+  {
+   "brand": "The Dispatch",
+   "branded": true,
+   "priced": true,
+   "price_text": "50c 6 months",
+   "price_cents": 50,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 6,
+   "unit": "month",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "50c 6 months",
+   "product": "newspaper subscription"
+  },
+  {
+   "brand": "The Dispatch",
+   "branded": true,
+   "priced": true,
+   "price_text": "25c for 3 months",
+   "price_cents": 25,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 3,
+   "unit": "month",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "25c for 3 months-in advance.",
+   "product": "newspaper subscription"
+  }
+ ],
+ "rates": [],
+ "notes": "Newspaper's own subscription notice (The Lexington Dispatch). Annual price printed '$100' with no decimal point visible at zoom; almost certainly a misprint for $1.00 (given 50c for 6 months), but not inferred: price_cents left null, price_text verbatim.",
+ "transcriber": {
+  "who": "Claude pilot E",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": true
+ }
+}

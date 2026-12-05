@@ -1,0 +1,81 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "2010218505_19150622_e1_p324_001",
+ "lccn": "2010218505",
+ "pub_date": "1915-06-22",
+ "page_seq": 324,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Thompson's",
+  "address_text": "The One Price Shoe Store",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$4.15 The Pair",
+   "price_cents": 415,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "pair",
+   "size_text": null,
+   "regular_price_cents": 500,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "One lot Ladies $5.00 fine Patent Colt Colonial Pumps, at $4.15 The Pair",
+   "product": "shoes, ladies' patent colt colonial pumps"
+  },
+  {
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$2.45 The Pair",
+   "price_cents": 245,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "pair",
+   "size_text": null,
+   "regular_price_cents": 350,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "One lot $3.50 Patent Colt Cloth Top Pumps, at $2.45 The Pair",
+   "product": "shoes, patent colt cloth top pumps"
+  },
+  {
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$1.39 The Pair",
+   "price_cents": 139,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "pair",
+   "size_text": null,
+   "regular_price_cents": 200,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "Ladies' $2.00 White Canvas Pumps, at $1.39 The Pair",
+   "product": "shoes, ladies' white canvas pumps"
+  }
+ ],
+ "rates": [],
+ "notes": "'Colonial' printed with a broken letter ('Colon!,l'). No town printed.",
+ "transcriber": {
+  "who": "Claude pilot E",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

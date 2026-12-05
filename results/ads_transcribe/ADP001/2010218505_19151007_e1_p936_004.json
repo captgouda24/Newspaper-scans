@@ -1,0 +1,81 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "2010218505_19151007_e1_p936_004",
+ "lccn": "2010218505",
+ "pub_date": "1915-10-07",
+ "page_seq": 936,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "other",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": null,
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": "321"
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "25 cents",
+   "price_cents": 25,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "other",
+   "size_text": "Twenty-five words or less, One Time",
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "Twenty-five words or less, One Time 25 cents",
+   "product": "classified advertisement"
+  },
+  {
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "50 cents",
+   "price_cents": 50,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 3,
+   "unit": "other",
+   "size_text": "Twenty-five words or less, Three Times",
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "Three Times 50 cents",
+   "product": "classified advertisement"
+  },
+  {
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$1.00",
+   "price_cents": 100,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 6,
+   "unit": "other",
+   "size_text": "Twenty-five words or less, Six Times",
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "Six Times $1.00",
+   "product": "classified advertisement"
+  }
+ ],
+ "rates": [],
+ "notes": "Header box of the newspaper's Classified Column giving its own want-ad rates; contains no want ads, so ad_kind 'other' and advertiser name null (the newspaper). qty_for_price = number of insertions, unit 'other'. Also: over 25 words prorated per additional word; minimum 25 cents cash in advance; 1,000-word monthly rates on application (no price).",
+ "transcriber": {
+  "who": "Claude pilot E",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

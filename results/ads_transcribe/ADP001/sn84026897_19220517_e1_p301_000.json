@@ -1,0 +1,47 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn84026897_19220517_e1_p301_000",
+ "lccn": "sn84026897",
+ "pub_date": "1922-05-17",
+ "page_seq": 301,
+ "legible": "partly",
+ "cut_off": true,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "[...]ds & Bro.",
+  "address_text": null,
+  "town": "Johnston",
+  "state": "S. C.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "brand": "Usco",
+   "branded": true,
+   "priced": true,
+   "price_text": "$10.90",
+   "price_cents": 1090,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": "30 x 3 1/2",
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "text": "a 30 x 3 1/2 Usco for $10.90",
+   "product": "automobile tire"
+  }
+ ],
+ "rates": [],
+ "notes": "United States Rubber Company national copy with local dealer strip; the dealer line is partly torn/missing: '[FOR S]ALE BY [...]ds & Bro., Johnston, S. C.' - advertiser name incomplete. Classed retail_store since a local seller is named.",
+ "transcriber": {
+  "who": "Claude pilot E",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}
