@@ -1,0 +1,14 @@
+{
+  "tile_id": "c26_maryland_delaware_r1c0",
+  "map_id": "c26_maryland_delaware",
+  "model": "claude-opus-5-5",
+  "reading": "The supplied legend crop is not the six-class Clason legend. It shows only Paved Roads (solid), Macadam & Gravel (checkered dark/white blocks) and Other Thoroughfares (hollow double line). I mapped solid to paved, checkered to graveled and hollow double to other_thoroughfare. The left half of the tile (quadrants a and c) is the Delaware town index table, not map. The map part is the far western corner of Maryland (Garrett Co.) with the Pennsylvania line. Thin single lines are rivers and were left out. Roads that leave the tile with no legible endpoint (US 50 NE of Confluence, 19 mi; National Pike W of Addison 'To Uniontown 26 Mi.'; the road E of Keyser; the road S of Accident) are not reported.",
+  "places": ["Confluence", "Beachly", "Addison", "Selbysport", "Friendsville", "Accident", "Keyser"],
+  "edges": [
+    {"a": "Confluence", "b": "Beachly", "miles": 3, "surface": "mixed", "route_marker": null, "confidence": "low", "note": "short solid (paved) section at Confluence, then hollow double line (other_thoroughfare)"},
+    {"a": "Beachly", "b": "Addison", "miles": 2, "surface": "other_thoroughfare", "route_marker": null, "confidence": "high"},
+    {"a": "Addison", "b": "Keyser", "miles": 6, "surface": "mixed", "route_marker": null, "confidence": "low", "note": "solid (paved) from Addison, checkered (graveled) after crossing the state line; labelled 'TR. HY'. The Keyser label is cut off at the tile edge (probably Keysers Ridge)."},
+    {"a": "Friendsville", "b": "Accident", "miles": 7, "surface": "mixed", "route_marker": null, "confidence": "low", "note": "solid (paved) from Friendsville, then checkered (graveled); joins the Keyser-Accident road at an unnamed junction just north of Accident"},
+    {"a": "Accident", "b": "Keyser", "miles": 7, "surface": "graveled", "route_marker": null, "confidence": "low", "note": "checkered line; the 7 is printed near Keyser. Keyser label cut off at the tile edge."}
+  ]
+}

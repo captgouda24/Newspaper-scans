@@ -18,6 +18,10 @@ def norm(s):
     s = re.sub(r"\b(county|parish|co)\b", "", s); return re.sub(r"[^a-z]", "", s)
 cp = pd.read_csv("data/raw/census/cencounts.csv", dtype={"fips": str})
 cp = cp[~cp.fips.str.endswith("000")].copy(); cp["st"] = cp.name.str[:2]; cp["key"] = cp.name.str[3:].map(norm)
+# historical county names -> FIPS (renamed/merged counties); defunct counties (Swanson OK, Boreman/Meyer SD) stay unmatched
+ALIAS = {("PA", "center"): "42027", ("WA", "chehalis"): "53027", ("NV", "ormsby"): "32510", ("VA", "alexandria"): "51013",
+         ("SD", "washabaugh"): "46071", ("MT", "deerlodge"): "30023", ("VA", "princessanne"): "51810", ("VA", "norfolk"): "51550",
+         ("VA", "nansemond"): "51800", ("VA", "elizabethcity"): "51650", ("VA", "warwick"): "51700"}
 for year in sys.argv[1:]:
     rows = []
     for f in sorted(glob.glob(f"work/national/opr/opr{year}_leaf*.json")):
@@ -35,6 +39,7 @@ for year in sys.argv[1:]:
     fips, how = [], []
     for r in D.itertuples():
         c = cp[cp.st == r.st]; k = norm(r.county); m = c[c.key == k]
+        if (r.st, k) in ALIAS: fips.append(ALIAS[(r.st, k)]); how.append("alias"); continue
         if len(m) == 1: fips.append(m.fips.iat[0]); how.append("exact"); continue
         g = difflib.get_close_matches(k, list(c.key), n=1, cutoff=0.85)
         if g: fips.append(c[c.key == g[0]].fips.iat[0]); how.append("fuzzy")
