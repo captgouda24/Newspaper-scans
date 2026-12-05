@@ -52,4 +52,5 @@ def surface_class(txt):
     if "dirt" in t and not any(w in t for w in ("macadam", "stone road", "gravel and")): return "other"
     if any(w in t for w in ("macadam", "stone", "gravel", "shale", "pike")): return "macadam_gravel"
     return "other"
-RANK = {"concrete": 4, "hard_surfaced": 3, "macadam_gravel": 2, "under_construction": 1, "other": 1}
+RANK = {"concrete": 4, "hard_surfaced": 3, "macadam_gravel": 2, "improved": 2, "under_construction": 1, "other": 1}
+# "improved" = improved road of unknown grade (AAA c.1924 legend); ranks with macadam_gravel

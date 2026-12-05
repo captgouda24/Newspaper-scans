@@ -1,0 +1,1017 @@
+{
+ "tile_id": "aaa1924_r0c2",
+ "map_id": "aaa1924",
+ "model": "claude-opus-5-5",
+ "prompt": "prompts/maps/map_tile_roads_v2.md",
+ "reading": "Legend crop and 4 quadrant images read at native size, plus 2x enlargements of each quadrant split into 4 overlapping crops (z_*.jpg). Classes by symbol: very thick solid = improved_primary, medium solid = improved_secondary, black line with white dashes = authorized_unimproved (primary/secondary authorized not separated), open double line = minor_fair_weather. No mileage printed; miles null. Primary vs secondary weight is a judgement call; Wilkes-Barre/Kingston cluster and Espy/Alm/Willow Grove/Lime Ridge label assignment are uncertain.",
+ "places": [
+  "Strawbridge",
+  "North Mountain",
+  "Lungerville",
+  "Divide",
+  "Unityville",
+  "Landsville",
+  "Pine Summit",
+  "Iola",
+  "Millville",
+  "White Hall",
+  "Jerseytown",
+  "Eyers Grove",
+  "Rohrsburg",
+  "Emmons",
+  "Elk Grove",
+  "Central",
+  "Coles Ch.",
+  "Benton",
+  "Cambria",
+  "Stillwater",
+  "Forks",
+  "Orangeville",
+  "Fishing Creek",
+  "Waterton",
+  "Red Rock",
+  "Maple Run",
+  "Harveyville",
+  "Huntington Mills",
+  "Kyttle",
+  "Pikes Creek",
+  "Lehman",
+  "Shavertown",
+  "Trucksville",
+  "Luzerne",
+  "Dorranceton",
+  "Kingston",
+  "Wilkes-Barre",
+  "Plymouth",
+  "W. Nanticoke",
+  "Hemlock Creek",
+  "Nanticoke",
+  "Ashley",
+  "Fairview",
+  "Albert",
+  "Summit Springs",
+  "Shickshinny",
+  "Beach Haven",
+  "Berwick",
+  "Willow Grove",
+  "Lime Ridge",
+  "Alm",
+  "Espy",
+  "Bloomsburg",
+  "Washingtonville",
+  "Mausdale",
+  "Grovania",
+  "Danville",
+  "Catawissa",
+  "Mifflinville",
+  "Hetlerville",
+  "Mainville",
+  "Beaver Valley",
+  "Roaring Creek",
+  "Numidia",
+  "Ringtown",
+  "Elysburg",
+  "Paxinos",
+  "Stonington",
+  "Nescopeck",
+  "Briggsville",
+  "Tank",
+  "Turnback",
+  "Sybertsville",
+  "Conyngham",
+  "Drums",
+  "Zehner",
+  "Freeland",
+  "Drifton",
+  "Harleigh",
+  "Hazleton",
+  "Harwood Mines",
+  "Nuremberg",
+  "Weston",
+  "Zion Grove",
+  "Sheppton",
+  "Silver Brook",
+  "Beaver Meadow",
+  "Hudson",
+  "Audenried",
+  "McAdoo",
+  "Nesquehoning",
+  "Coaldale",
+  "Mahanoy"
+ ],
+ "edges": [
+  {
+   "a": "Strawbridge",
+   "b": "North Mountain",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "321",
+   "confidence": "low",
+   "note": "dashed line from Strawbridge bends SE; faint near the 321 label before reaching North Mountain"
+  },
+  {
+   "a": "North Mountain",
+   "b": "Lungerville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "321",
+   "confidence": "high"
+  },
+  {
+   "a": "Lungerville",
+   "b": "Divide",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "321",
+   "confidence": "high"
+  },
+  {
+   "a": "Divide",
+   "b": "Coles Ch.",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "321",
+   "confidence": "low",
+   "note": "321 joins Rt 16 at an unmarked junction between Coles Ch. and Benton, nearer Coles Ch."
+  },
+  {
+   "a": "North Mountain",
+   "b": "Unityville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Landsville",
+   "b": "Unityville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Unityville",
+   "b": "Pine Summit",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "239",
+   "confidence": "low",
+   "note": "239 passes the Pine Summit label; the Pine Summit circle sits on the westward road, junction unmarked"
+  },
+  {
+   "a": "Pine Summit",
+   "b": "Iola",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "303",
+   "confidence": "low",
+   "note": "303 joins 239 just north of Iola"
+  },
+  {
+   "a": "Iola",
+   "b": "Millville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "239",
+   "confidence": "high"
+  },
+  {
+   "a": "Millville",
+   "b": "Eyers Grove",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "239",
+   "confidence": "low",
+   "note": "mostly dashed, short solid piece south of Millville"
+  },
+  {
+   "a": "Eyers Grove",
+   "b": "Bloomsburg",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "239",
+   "confidence": "high"
+  },
+  {
+   "a": "Millville",
+   "b": "Jerseytown",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "249",
+   "confidence": "high"
+  },
+  {
+   "a": "Jerseytown",
+   "b": "White Hall",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "White Hall",
+   "b": "Pine Summit",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double minor line north from White Hall joins dashed road west of Pine Summit"
+  },
+  {
+   "a": "Millville",
+   "b": "Rohrsburg",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rohrsburg",
+   "b": "Benton",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "249",
+   "confidence": "high"
+  },
+  {
+   "a": "Rohrsburg",
+   "b": "Orangeville",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "minor line south from Rohrsburg joins dashed Rt 16 above Orangeville"
+  },
+  {
+   "a": "Emmons",
+   "b": "Elk Grove",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Elk Grove",
+   "b": "Central",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Central",
+   "b": "Coles Ch.",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "16",
+   "confidence": "low",
+   "note": "dashed, solid between the 16 label and Coles Ch."
+  },
+  {
+   "a": "Coles Ch.",
+   "b": "Benton",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "16",
+   "confidence": "low",
+   "note": "solid; weight between primary and secondary"
+  },
+  {
+   "a": "Benton",
+   "b": "Stillwater",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "16",
+   "confidence": "high"
+  },
+  {
+   "a": "Stillwater",
+   "b": "Forks",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "16",
+   "confidence": "low",
+   "note": "Rt 16 turns at junction just W of Forks; Forks linked by short minor stub"
+  },
+  {
+   "a": "Forks",
+   "b": "Orangeville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "16",
+   "confidence": "low",
+   "note": "from junction W of Forks, dashed to Orangeville"
+  },
+  {
+   "a": "Forks",
+   "b": "Fishing Creek",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fishing Creek",
+   "b": "Waterton",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Waterton",
+   "b": "Huntington Mills",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line NE from Waterton joins 235 east of Huntington Mills"
+  },
+  {
+   "a": "Coles Ch.",
+   "b": "Red Rock",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Coles Ch.",
+   "b": "Harveyville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Red Rock",
+   "b": "Maple Run",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Maple Run",
+   "b": "Harveyville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Benton",
+   "b": "Cambria",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "235",
+   "confidence": "high"
+  },
+  {
+   "a": "Cambria",
+   "b": "Harveyville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "235",
+   "confidence": "low",
+   "note": "joins the Maple Run road just N of Harveyville"
+  },
+  {
+   "a": "Harveyville",
+   "b": "Huntington Mills",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Huntington Mills",
+   "b": "Shickshinny",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "235",
+   "confidence": "high"
+  },
+  {
+   "a": "Harveyville",
+   "b": "Hemlock Creek",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kyttle",
+   "b": "Red Rock",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "177",
+   "confidence": "high"
+  },
+  {
+   "a": "Kyttle",
+   "b": "Pikes Creek",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "361",
+   "confidence": "high"
+  },
+  {
+   "a": "Pikes Creek",
+   "b": "Lehman",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "361",
+   "confidence": "high"
+  },
+  {
+   "a": "Pikes Creek",
+   "b": "Plymouth",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "369",
+   "confidence": "low",
+   "note": "dashed, break at the second 369 label"
+  },
+  {
+   "a": "Lehman",
+   "b": "Trucksville",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "361",
+   "confidence": "low",
+   "note": "dashed then solid near Trucksville"
+  },
+  {
+   "a": "Shavertown",
+   "b": "Trucksville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Trucksville",
+   "b": "Luzerne",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "11",
+   "confidence": "high"
+  },
+  {
+   "a": "Luzerne",
+   "b": "Dorranceton",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "crowded Wilkes-Barre area"
+  },
+  {
+   "a": "Kingston",
+   "b": "Dorranceton",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "crowded Wilkes-Barre area"
+  },
+  {
+   "a": "Kingston",
+   "b": "Wilkes-Barre",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "crowded; Wilkes-Barre name cut at tile edge (WILKE...)"
+  },
+  {
+   "a": "Kingston",
+   "b": "Plymouth",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "wide open (white-filled) line along the river"
+  },
+  {
+   "a": "Plymouth",
+   "b": "W. Nanticoke",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "W. Nanticoke",
+   "b": "Hemlock Creek",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "W. Nanticoke",
+   "b": "Nanticoke",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "crosses river"
+  },
+  {
+   "a": "Nanticoke",
+   "b": "Wilkes-Barre",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Wilkes-Barre",
+   "b": "Ashley",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Ashley",
+   "b": "Fairview",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "170",
+   "confidence": "low"
+  },
+  {
+   "a": "Fairview",
+   "b": "Albert",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Albert",
+   "b": "Drums",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "170",
+   "confidence": "high"
+  },
+  {
+   "a": "Fairview",
+   "b": "Summit Springs",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Summit Springs",
+   "b": "Zehner",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "line runs to the tile edge and turns back W to Zehner"
+  },
+  {
+   "a": "Hemlock Creek",
+   "b": "Shickshinny",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "4",
+   "confidence": "high"
+  },
+  {
+   "a": "Shickshinny",
+   "b": "Beach Haven",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "4",
+   "confidence": "high"
+  },
+  {
+   "a": "Beach Haven",
+   "b": "Berwick",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Berwick",
+   "b": "Lime Ridge",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lime Ridge",
+   "b": "Alm",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "one unlabeled circle between (possibly Willow Grove)"
+  },
+  {
+   "a": "Alm",
+   "b": "Espy",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "label-to-circle assignment uncertain"
+  },
+  {
+   "a": "Espy",
+   "b": "Bloomsburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Orangeville",
+   "b": "Bloomsburg",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "16",
+   "confidence": "low",
+   "note": "Rt 16 dashed reaches main road at Espy/Bloomsburg"
+  },
+  {
+   "a": "Bloomsburg",
+   "b": "Grovania",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "3",
+   "confidence": "high"
+  },
+  {
+   "a": "Grovania",
+   "b": "Danville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "3",
+   "confidence": "high"
+  },
+  {
+   "a": "Danville",
+   "b": "Mausdale",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mausdale",
+   "b": "Washingtonville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Danville",
+   "b": "Elysburg",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "182",
+   "confidence": "high"
+  },
+  {
+   "a": "Elysburg",
+   "b": "Paxinos",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stonington",
+   "b": "Paxinos",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "161",
+   "confidence": "low",
+   "note": "Stonington at tile edge"
+  },
+  {
+   "a": "Bloomsburg",
+   "b": "Catawissa",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Catawissa",
+   "b": "Roaring Creek",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Roaring Creek",
+   "b": "Numidia",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "183",
+   "confidence": "high"
+  },
+  {
+   "a": "Catawissa",
+   "b": "Elysburg",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "283",
+   "confidence": "low",
+   "note": "gap at the 283 label"
+  },
+  {
+   "a": "Lime Ridge",
+   "b": "Mifflinville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "short connector across river"
+  },
+  {
+   "a": "Mifflinville",
+   "b": "Hetlerville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mifflinville",
+   "b": "Mainville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mainville",
+   "b": "Beaver Valley",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hetlerville",
+   "b": "Nescopeck",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Berwick",
+   "b": "Nescopeck",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Beach Haven",
+   "b": "Tank",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Nescopeck",
+   "b": "Briggsville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "327",
+   "confidence": "low",
+   "note": "327 crosses the Beach Haven-Tank road at an unmarked junction"
+  },
+  {
+   "a": "Briggsville",
+   "b": "Sybertsville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "327",
+   "confidence": "high"
+  },
+  {
+   "a": "Sybertsville",
+   "b": "Conyngham",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tank",
+   "b": "Turnback",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Turnback",
+   "b": "Conyngham",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Conyngham",
+   "b": "Drums",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Conyngham",
+   "b": "Hazleton",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "184",
+   "confidence": "low",
+   "note": "solid then dashed 184"
+  },
+  {
+   "a": "Drums",
+   "b": "Harleigh",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Drums",
+   "b": "Freeland",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Freeland",
+   "b": "Zehner",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Freeland",
+   "b": "Drifton",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Drifton",
+   "b": "Harleigh",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "joins primary road just north of Harleigh"
+  },
+  {
+   "a": "Harleigh",
+   "b": "Hazleton",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hazleton",
+   "b": "Audenried",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "185",
+   "confidence": "high"
+  },
+  {
+   "a": "Audenried",
+   "b": "McAdoo",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McAdoo",
+   "b": "Silver Brook",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hazleton",
+   "b": "Harwood Mines",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hazleton",
+   "b": "Beaver Meadow",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Beaver Meadow",
+   "b": "Hudson",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "162",
+   "confidence": "low",
+   "note": "solid 179 stub then minor/162"
+  },
+  {
+   "a": "Hudson",
+   "b": "Nesquehoning",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "170",
+   "confidence": "low",
+   "note": "gap at 170 label"
+  },
+  {
+   "a": "Silver Brook",
+   "b": "Hudson",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Harwood Mines",
+   "b": "Weston",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Weston",
+   "b": "Nuremberg",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Harwood Mines",
+   "b": "Sheppton",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Beaver Valley",
+   "b": "Nuremberg",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Zion Grove",
+   "b": "Nuremberg",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "joins at junction W of Nuremberg"
+  },
+  {
+   "a": "Ringtown",
+   "b": "Sheppton",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  }
+ ]
+}

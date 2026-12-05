@@ -1,0 +1,698 @@
+{
+ "tile_id": "aaa1924_r0c1",
+ "map_id": "aaa1924",
+ "model": "claude-opus-5-5",
+ "reading": "Read legend and the four overlapping quadrants (a=NW, b=NE, c=SW, d=SE) with the Read tool at native resolution; no crops needed beyond that. No mileages printed on this map, so miles null throughout. Authorized primary/secondary both mapped to authorized_unimproved. Edge-truncated names (Haneyville, Flemington, Washingtonville, Stonington, Mawrglen, Madisonburg side) were not used as endpoints.",
+ "places": [
+  "Waterville",
+  "Ramseyville",
+  "Gallagher",
+  "Woolrich",
+  "Chatham Run",
+  "Lock Haven",
+  "Mill Hall",
+  "Salona",
+  "Rosecrans",
+  "Loganton",
+  "Salladasburg",
+  "Larryville",
+  "Larrys Creek",
+  "Jersey Shore",
+  "Antes Fort",
+  "Oval",
+  "Collomsville",
+  "Linden",
+  "Newberry",
+  "Hepburnville",
+  "Nisbet",
+  "Duboistown",
+  "Williamsport",
+  "S. Williamsport",
+  "Elimsport",
+  "Alvira",
+  "Allenwood",
+  "Dewart",
+  "Transeau",
+  "Montgomery",
+  "Watsontown",
+  "White Deer",
+  "McEwensville",
+  "Turbotville",
+  "Exchange",
+  "Loyalsock",
+  "Montoursville",
+  "Halls",
+  "Pennsdale",
+  "Muncy",
+  "Hughesville",
+  "Picture Rocks",
+  "Tivoli",
+  "Clarkstown",
+  "Opp",
+  "New Columbia",
+  "W. Milton",
+  "Lewisburg",
+  "Buffalo X Rd.",
+  "Montandon",
+  "Milton",
+  "Potts Grove",
+  "Mooresburg",
+  "Northumberland",
+  "Sunbury",
+  "Cowan",
+  "Vicksburg",
+  "Winfield",
+  "New Berlin",
+  "Kratzerville",
+  "Mifflinburg",
+  "Battletown",
+  "Penns Creek",
+  "Forest Hill",
+  "Livonia",
+  "Wolfs Store",
+  "Rebensburg",
+  "Aaronsburg",
+  "Millheim",
+  "Woodward",
+  "Hartleton",
+  "Snydertown"
+ ],
+ "edges": [
+  {
+   "a": "Waterville",
+   "b": "Ramseyville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "266",
+   "confidence": "high"
+  },
+  {
+   "a": "Ramseyville",
+   "b": "Jersey Shore",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "266",
+   "confidence": "low",
+   "note": "266 runs south along Larrys Creek and joins route 23 near Jersey Shore; junction not resolved."
+  },
+  {
+   "a": "Salladasburg",
+   "b": "Larryville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Line class unclear (dashes faint)."
+  },
+  {
+   "a": "Larryville",
+   "b": "Larrys Creek",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Line class unclear; Larrys Creek dot assumed to be the one on route 23."
+  },
+  {
+   "a": "Gallagher",
+   "b": "Woolrich",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Woolrich",
+   "b": "Chatham Run",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Solid single line, thickness between classes."
+  },
+  {
+   "a": "Gallagher",
+   "b": "Lock Haven",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "105",
+   "confidence": "high"
+  },
+  {
+   "a": "Lock Haven",
+   "b": "Chatham Run",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "23",
+   "confidence": "high"
+  },
+  {
+   "a": "Chatham Run",
+   "b": "Jersey Shore",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "23",
+   "confidence": "high"
+  },
+  {
+   "a": "Jersey Shore",
+   "b": "Larrys Creek",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "23",
+   "confidence": "low",
+   "note": "Dot-to-label assignment for Jersey Shore/Larrys Creek uncertain."
+  },
+  {
+   "a": "Larrys Creek",
+   "b": "Linden",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "23",
+   "confidence": "low",
+   "note": "Same dot assignment uncertainty."
+  },
+  {
+   "a": "Linden",
+   "b": "Newberry",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "23",
+   "confidence": "high"
+  },
+  {
+   "a": "Newberry",
+   "b": "Williamsport",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "23",
+   "confidence": "high"
+  },
+  {
+   "a": "Newberry",
+   "b": "Hepburnville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "20",
+   "confidence": "high"
+  },
+  {
+   "a": "Jersey Shore",
+   "b": "Antes Fort",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Name printed 'Antes Fort' (reads like 'Ames Fort')."
+  },
+  {
+   "a": "Antes Fort",
+   "b": "Oval",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "176",
+   "confidence": "low",
+   "note": "Name of Antes Fort partly illegible."
+  },
+  {
+   "a": "Oval",
+   "b": "Collomsville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "176",
+   "confidence": "high"
+  },
+  {
+   "a": "Collomsville",
+   "b": "Elimsport",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "176",
+   "confidence": "low",
+   "note": "Mostly authorized dashed, solid near ends."
+  },
+  {
+   "a": "Nisbet",
+   "b": "Collomsville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "331",
+   "confidence": "low",
+   "note": "331 runs south from Nisbet to junction just west of Collomsville."
+  },
+  {
+   "a": "Nisbet",
+   "b": "Duboistown",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "331",
+   "confidence": "high"
+  },
+  {
+   "a": "Duboistown",
+   "b": "S. Williamsport",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "S. Williamsport",
+   "b": "Williamsport",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Short connector across river."
+  },
+  {
+   "a": "S. Williamsport",
+   "b": "Elimsport",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "289",
+   "confidence": "low",
+   "note": "Mostly dashed with solid stretches."
+  },
+  {
+   "a": "Elimsport",
+   "b": "Alvira",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "176",
+   "confidence": "high"
+  },
+  {
+   "a": "Alvira",
+   "b": "Allenwood",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "176",
+   "confidence": "high"
+  },
+  {
+   "a": "Allenwood",
+   "b": "Dewart",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Dewart",
+   "b": "Transeau",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "240",
+   "confidence": "low"
+  },
+  {
+   "a": "Transeau",
+   "b": "Montgomery",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "240",
+   "confidence": "low",
+   "note": "Solid, dashed near Montgomery."
+  },
+  {
+   "a": "Montgomery",
+   "b": "Muncy",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "240",
+   "confidence": "low",
+   "note": "Dashed NE from Montgomery to route 18 near Muncy; junction not clearly at Muncy."
+  },
+  {
+   "a": "Dewart",
+   "b": "Watsontown",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "240",
+   "confidence": "high"
+  },
+  {
+   "a": "Watsontown",
+   "b": "McEwensville",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "18",
+   "confidence": "low",
+   "note": "Dashed and solid segments."
+  },
+  {
+   "a": "Muncy",
+   "b": "McEwensville",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "18",
+   "confidence": "high",
+   "note": "Authorized dashed most of the way, solid near McEwensville."
+  },
+  {
+   "a": "McEwensville",
+   "b": "Milton",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "18",
+   "confidence": "high"
+  },
+  {
+   "a": "Milton",
+   "b": "Montandon",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "18",
+   "confidence": "high",
+   "note": "Solid south of Milton, then dashed."
+  },
+  {
+   "a": "Montandon",
+   "b": "Northumberland",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "18",
+   "confidence": "high",
+   "note": "Dashed then solid into Northumberland."
+  },
+  {
+   "a": "Northumberland",
+   "b": "Sunbury",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Williamsport",
+   "b": "Montoursville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "18",
+   "confidence": "high"
+  },
+  {
+   "a": "Montoursville",
+   "b": "Halls",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "18",
+   "confidence": "high"
+  },
+  {
+   "a": "Halls",
+   "b": "Muncy",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "18",
+   "confidence": "high"
+  },
+  {
+   "a": "Halls",
+   "b": "Pennsdale",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Pennsdale",
+   "b": "Hughesville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "355",
+   "confidence": "high"
+  },
+  {
+   "a": "Muncy",
+   "b": "Hughesville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "19",
+   "confidence": "high"
+  },
+  {
+   "a": "Hughesville",
+   "b": "Picture Rocks",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Picture Rocks",
+   "b": "Tivoli",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Dot assignment to Tivoli uncertain."
+  },
+  {
+   "a": "Montoursville",
+   "b": "Loyalsock",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Muncy",
+   "b": "Clarkstown",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Clarkstown",
+   "b": "Opp",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "303",
+   "confidence": "high"
+  },
+  {
+   "a": "Muncy",
+   "b": "Turbotville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McEwensville",
+   "b": "Turbotville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "240",
+   "confidence": "low"
+  },
+  {
+   "a": "Turbotville",
+   "b": "Exchange",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "White Deer",
+   "b": "New Columbia",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "176",
+   "confidence": "high"
+  },
+  {
+   "a": "New Columbia",
+   "b": "W. Milton",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "W. Milton",
+   "b": "Lewisburg",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lewisburg",
+   "b": "Montandon",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Double thin line across the river."
+  },
+  {
+   "a": "Lewisburg",
+   "b": "Buffalo X Rd.",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Buffalo X Rd.",
+   "b": "Cowan",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Cowan",
+   "b": "Forest Hill",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "306",
+   "confidence": "high"
+  },
+  {
+   "a": "Lewisburg",
+   "b": "Vicksburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "26",
+   "confidence": "high"
+  },
+  {
+   "a": "Vicksburg",
+   "b": "Mifflinburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "26",
+   "confidence": "high"
+  },
+  {
+   "a": "Lewisburg",
+   "b": "Winfield",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "240",
+   "confidence": "low"
+  },
+  {
+   "a": "Winfield",
+   "b": "New Berlin",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "27",
+   "confidence": "low"
+  },
+  {
+   "a": "Mifflinburg",
+   "b": "Battletown",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "26",
+   "confidence": "low"
+  },
+  {
+   "a": "Milton",
+   "b": "Potts Grove",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "259",
+   "confidence": "high"
+  },
+  {
+   "a": "Potts Grove",
+   "b": "Mooresburg",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "259",
+   "confidence": "high"
+  },
+  {
+   "a": "Mill Hall",
+   "b": "Salona",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "58",
+   "confidence": "high"
+  },
+  {
+   "a": "Salona",
+   "b": "Rosecrans",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "58",
+   "confidence": "high",
+   "note": "Solid from Salona, authorized dashed to Rosecrans."
+  },
+  {
+   "a": "Rosecrans",
+   "b": "Loganton",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rebensburg",
+   "b": "Wolfs Store",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Solid then dashed; name printed 'Rebensburg' (Rebersburg)."
+  },
+  {
+   "a": "Wolfs Store",
+   "b": "Livonia",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Livonia",
+   "b": "Forest Hill",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "306",
+   "confidence": "high"
+  },
+  {
+   "a": "Millheim",
+   "b": "Aaronsburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "27",
+   "confidence": "high"
+  },
+  {
+   "a": "Aaronsburg",
+   "b": "Woodward",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "27",
+   "confidence": "high"
+  },
+  {
+   "a": "Woodward",
+   "b": "Hartleton",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "27",
+   "confidence": "high",
+   "note": "Solid then authorized dashed."
+  },
+  {
+   "a": "Hartleton",
+   "b": "Mifflinburg",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "27",
+   "confidence": "high",
+   "note": "Dashed then solid."
+  }
+ ]
+}

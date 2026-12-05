@@ -1,0 +1,735 @@
+{
+ "tile_id": "aaa1924_r3c2",
+ "map_id": "aaa_pa_1924",
+ "model": "claude-opus-5-5",
+ "prompt": "prompts/maps/map_tile_roads_v2.md",
+ "reading": "Read legend and 4 quadrant images (~1377x1050 px each); enlarged crops of the Susquehanna/Pequea area, Quarryville-Little Britain, Cochranville-Oxford, Rising Sun-Elkton and western York County to resolve line symbols. No mileage is printed on this map, so all miles are null. Primary vs secondary was judged by line width only.",
+ "places": [
+  "Spry",
+  "Dallastown",
+  "Red Lion",
+  "Keys",
+  "Brogueville",
+  "Chanceford",
+  "Airville",
+  "Sunnyburn",
+  "Muddy Creek Forks",
+  "Gatchellville",
+  "New Park",
+  "Delta",
+  "Whiteford",
+  "Wintersville",
+  "Rinley",
+  "Stewartstown",
+  "Hametown",
+  "Golden",
+  "Yorkana",
+  "Craley",
+  "Rock Hill",
+  "Safe Harbor",
+  "Bridgeville",
+  "York Furnace",
+  "Pequea",
+  "Marticville",
+  "Rawlinsville",
+  "McCalls Ferry",
+  "Buck",
+  "Furniss",
+  "Wakefield",
+  "Pleasant Grove",
+  "Oakwood",
+  "Refton",
+  "New Providence",
+  "Quarryville",
+  "Bart",
+  "Smyrna",
+  "Greentree",
+  "Atglen",
+  "Parkesburg",
+  "Cochranville",
+  "Russellville",
+  "Chatham",
+  "Mechanic Grove",
+  "Unicorn",
+  "Fairmount",
+  "Goshen",
+  "Little Britain",
+  "Kirks Mills",
+  "Pine Grove",
+  "Oxford",
+  "Barnsley",
+  "Chrome",
+  "Calvert",
+  "Strickersville",
+  "New London",
+  "Fair Hill",
+  "Rising Sun",
+  "Blue Ball",
+  "Maryland Line",
+  "Norrisville",
+  "Drybranch",
+  "Shawsville",
+  "Jarrettsville",
+  "Dublin",
+  "Conowingo",
+  "Liberty Grove",
+  "Port Deposit",
+  "Woodlawn",
+  "Bayview",
+  "Northeast",
+  "Childs",
+  "Elkton"
+ ],
+ "edges": [
+  {
+   "a": "Spry",
+   "b": "Dallastown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Dallastown name cut at tile edge ('..llas-town')"
+  },
+  {
+   "a": "Dallastown",
+   "b": "Red Lion",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Dallastown name cut at tile edge"
+  },
+  {
+   "a": "Red Lion",
+   "b": "Keys",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "216",
+   "confidence": "high"
+  },
+  {
+   "a": "Keys",
+   "b": "Brogueville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "216",
+   "confidence": "high"
+  },
+  {
+   "a": "Brogueville",
+   "b": "Chanceford",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "216",
+   "confidence": "high"
+  },
+  {
+   "a": "Chanceford",
+   "b": "Airville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "216",
+   "confidence": "high"
+  },
+  {
+   "a": "Airville",
+   "b": "Sunnyburn",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "216",
+   "confidence": "high"
+  },
+  {
+   "a": "Sunnyburn",
+   "b": "Delta",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "216",
+   "confidence": "low",
+   "note": "line interrupted by the 216 label south of Sunnyburn"
+  },
+  {
+   "a": "Delta",
+   "b": "Whiteford",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Red Lion",
+   "b": "Wintersville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "333",
+   "confidence": "high"
+  },
+  {
+   "a": "Wintersville",
+   "b": "Rinley",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "333",
+   "confidence": "high"
+  },
+  {
+   "a": "Rinley",
+   "b": "Stewartstown",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "solid line; primary vs secondary width unclear"
+  },
+  {
+   "a": "Stewartstown",
+   "b": "Norrisville",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "333",
+   "confidence": "low",
+   "note": "authorized (dashed) south of Stewartstown, then solid heavy line to Norrisville"
+  },
+  {
+   "a": "Muddy Creek Forks",
+   "b": "Gatchellville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "solid line; primary vs secondary width unclear"
+  },
+  {
+   "a": "Gatchellville",
+   "b": "New Park",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "solid line; primary vs secondary width unclear"
+  },
+  {
+   "a": "New Park",
+   "b": "Norrisville",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double (minor) line south of New Park, merging into the heavy 333 road just north of Norrisville"
+  },
+  {
+   "a": "Norrisville",
+   "b": "Drybranch",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Drybranch",
+   "b": "Shawsville",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line from Drybranch, solid near Shawsville"
+  },
+  {
+   "a": "Shawsville",
+   "b": "Jarrettsville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "solid line; primary vs secondary width unclear"
+  },
+  {
+   "a": "Whiteford",
+   "b": "Dublin",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dublin",
+   "b": "Conowingo",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "minor double line from Dublin to the heavy primary road, which crosses the Susquehanna bridge to Conowingo"
+  },
+  {
+   "a": "Craley",
+   "b": "Bridgeville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "332",
+   "confidence": "low",
+   "note": "line broken by 332 label; class uncertain"
+  },
+  {
+   "a": "Bridgeville",
+   "b": "York Furnace",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "332",
+   "confidence": "high"
+  },
+  {
+   "a": "York Furnace",
+   "b": "Pequea",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "332",
+   "confidence": "low",
+   "note": "crosses the river on a bridge"
+  },
+  {
+   "a": "Pequea",
+   "b": "Marticville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "332",
+   "confidence": "low",
+   "note": "line interrupted by 332 label"
+  },
+  {
+   "a": "Safe Harbor",
+   "b": "Rock Hill",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "two parallel minor roads"
+  },
+  {
+   "a": "Buck",
+   "b": "McCalls Ferry",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "344",
+   "confidence": "high"
+  },
+  {
+   "a": "Rawlinsville",
+   "b": "McCalls Ferry",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "minor double line from Rawlinsville joining the dashed 344 road near McCalls Ferry"
+  },
+  {
+   "a": "Rawlinsville",
+   "b": "New Providence",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Quarryville",
+   "b": "Buck",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "344",
+   "confidence": "high"
+  },
+  {
+   "a": "Refton",
+   "b": "New Providence",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Providence",
+   "b": "Quarryville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Quarryville",
+   "b": "Mechanic Grove",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "136",
+   "confidence": "high"
+  },
+  {
+   "a": "Mechanic Grove",
+   "b": "Unicorn",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "136",
+   "confidence": "high"
+  },
+  {
+   "a": "Unicorn",
+   "b": "Fairmount",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fairmount",
+   "b": "Little Britain",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "dashed, short heavy solid stretch at the Pine Grove junction, then dashed (345) to Little Britain"
+  },
+  {
+   "a": "Unicorn",
+   "b": "Goshen",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "136",
+   "confidence": "low",
+   "note": "heavy line broken by the 136 label; may be authorized"
+  },
+  {
+   "a": "Goshen",
+   "b": "Wakefield",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "short solid stretch"
+  },
+  {
+   "a": "Wakefield",
+   "b": "Oakwood",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "136",
+   "confidence": "low",
+   "note": "136 solid then dashed, joins the dashed 345 road south of Kirks Mills"
+  },
+  {
+   "a": "Little Britain",
+   "b": "Kirks Mills",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "345",
+   "confidence": "high"
+  },
+  {
+   "a": "Kirks Mills",
+   "b": "Oakwood",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "345",
+   "confidence": "high"
+  },
+  {
+   "a": "Little Britain",
+   "b": "Rising Sun",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line passes close to Kirks Mills without touching it"
+  },
+  {
+   "a": "Mechanic Grove",
+   "b": "Furniss",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wakefield",
+   "b": "Pleasant Grove",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pleasant Grove",
+   "b": "Oakwood",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fairmount",
+   "b": "Pine Grove",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line leaves the 136/345 road just south of Fairmount"
+  },
+  {
+   "a": "Pine Grove",
+   "b": "Oxford",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Quarryville",
+   "b": "Greentree",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "344",
+   "confidence": "high"
+  },
+  {
+   "a": "Greentree",
+   "b": "Bart",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bart",
+   "b": "Smyrna",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Smyrna",
+   "b": "Atglen",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Atglen",
+   "b": "Cochranville",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "215",
+   "confidence": "low",
+   "note": "solid near Atglen, then minor double line to Cochranville"
+  },
+  {
+   "a": "Parkesburg",
+   "b": "Cochranville",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "274",
+   "confidence": "low",
+   "note": "authorized dashed from Parkesburg, solid near Cochranville"
+  },
+  {
+   "a": "Cochranville",
+   "b": "Russellville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "274",
+   "confidence": "high"
+  },
+  {
+   "a": "Russellville",
+   "b": "Oxford",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "274",
+   "confidence": "low",
+   "note": "dashed south of Russellville, heavy solid near Oxford"
+  },
+  {
+   "a": "Cochranville",
+   "b": "Chatham",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "215",
+   "confidence": "low",
+   "note": "Chatham town circle at tile edge"
+  },
+  {
+   "a": "Cochranville",
+   "b": "New London",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "minor double line from Cochranville to a heavy road that runs south across route 131 to New London"
+  },
+  {
+   "a": "Oxford",
+   "b": "New London",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "131",
+   "confidence": "low",
+   "note": "via the 131 road east of Oxford and a diagonal heavy branch; 'New London' cut at tile edge"
+  },
+  {
+   "a": "Oxford",
+   "b": "Barnsley",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Barnsley",
+   "b": "Rising Sun",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Barnsley",
+   "b": "Chrome",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "360",
+   "confidence": "high"
+  },
+  {
+   "a": "Chrome",
+   "b": "Calvert",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "360",
+   "confidence": "low",
+   "note": "dashed to the state line, then minor double line to Calvert"
+  },
+  {
+   "a": "Oakwood",
+   "b": "Rising Sun",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rising Sun",
+   "b": "Calvert",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Oakwood",
+   "b": "Conowingo",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Calvert",
+   "b": "Blue Ball",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "solid from Calvert, minor double line near Blue Ball"
+  },
+  {
+   "a": "Blue Ball",
+   "b": "Fair Hill",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rising Sun",
+   "b": "Woodlawn",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid south of Rising Sun, thinner solid near Woodlawn"
+  },
+  {
+   "a": "Woodlawn",
+   "b": "Port Deposit",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Port Deposit",
+   "b": "Liberty Grove",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "solid from Liberty Grove, double near Port Deposit"
+  },
+  {
+   "a": "Liberty Grove",
+   "b": "Conowingo",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line disappears under the Conowingo label"
+  },
+  {
+   "a": "Woodlawn",
+   "b": "Bayview",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "through a junction south of Woodlawn"
+  },
+  {
+   "a": "Calvert",
+   "b": "Bayview",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bayview",
+   "b": "Northeast",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Northeast",
+   "b": "Elkton",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Northeast",
+   "b": "Childs",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Childs",
+   "b": "Elkton",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  }
+ ]
+}

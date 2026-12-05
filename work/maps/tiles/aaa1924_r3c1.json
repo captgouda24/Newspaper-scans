@@ -1,0 +1,555 @@
+{
+ "tile_id": "aaa1924_r3c1",
+ "map_id": "aaa1924",
+ "model": "claude-opus-5-5",
+ "reading": "Read legend and all four quadrants with the Read tool; cropped and enlarged four sub-areas (crop_*.jpg in shard_inputs/41). No mileages printed on this map, so miles are null. Barred lines = authorized_unimproved; primary vs secondary by line width, often ambiguous (low confidence). York hub at top-right edge left out because its label is outside the tile.",
+ "places": [
+  "Black Gap",
+  "Arendtsville",
+  "Biglerville",
+  "Heidlersburg",
+  "Plain View",
+  "Hampton",
+  "E. Berlin",
+  "Cashtown",
+  "McKnightstown",
+  "Seven Stars",
+  "Gettysburg",
+  "Guldens",
+  "New Oxford",
+  "Bonneauville",
+  "McSherrystown",
+  "Two Taverns",
+  "Littlestown",
+  "Fairfield",
+  "Fountaindale",
+  "Charmian",
+  "Blue Ridge Summit",
+  "Greenmount",
+  "Fairplay",
+  "Barlow",
+  "Harvey",
+  "Emmitsburg",
+  "Bridgeport",
+  "Taneytown",
+  "Tyrone",
+  "Thurmont",
+  "Abbottstown",
+  "Farmers",
+  "Thomasville",
+  "Nashville",
+  "Spring Grove",
+  "Hanover",
+  "Bandana",
+  "Jacobus",
+  "Loganville",
+  "Glen Rock",
+  "Seitzland",
+  "Shrewsbury",
+  "Spry",
+  "Dallastown",
+  "Melrose",
+  "Manchester",
+  "Union Mills",
+  "Parkton"
+ ],
+ "edges": [
+  {
+   "a": "Black Gap",
+   "b": "Cashtown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Lincoln Highway"
+  },
+  {
+   "a": "Cashtown",
+   "b": "McKnightstown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "McKnightstown/Seven Stars labels both sit near the two circles E of Cashtown; assignment by label proximity"
+  },
+  {
+   "a": "McKnightstown",
+   "b": "Seven Stars",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "McKnightstown/Seven Stars labels both sit near the two circles E of Cashtown; assignment by label proximity"
+  },
+  {
+   "a": "Seven Stars",
+   "b": "Gettysburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "43",
+   "confidence": "low",
+   "note": "McKnightstown/Seven Stars labels both sit near the two circles E of Cashtown; assignment by label proximity"
+  },
+  {
+   "a": "Black Gap",
+   "b": "Arendtsville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "342",
+   "confidence": "low",
+   "note": "342 barred line leaves Lincoln Hwy E of Black Gap, joins road from NW, then to Arendtsville; partly solid"
+  },
+  {
+   "a": "Arendtsville",
+   "b": "Biglerville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Biglerville",
+   "b": "Heidlersburg",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "342",
+   "confidence": "low",
+   "note": "solid black E of Biglerville, then double minor line to Heidlersburg; Heidlersburg label truncated at top"
+  },
+  {
+   "a": "Arendtsville",
+   "b": "Gettysburg",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line S from Arendtsville joins route 41 N of Gettysburg"
+  },
+  {
+   "a": "Biglerville",
+   "b": "Gettysburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "41",
+   "confidence": "high"
+  },
+  {
+   "a": "Heidlersburg",
+   "b": "Plain View",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "123",
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Plain View",
+   "b": "Gettysburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "123",
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Gettysburg",
+   "b": "Guldens",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "126",
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Guldens",
+   "b": "New Oxford",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "126",
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "New Oxford",
+   "b": "Abbottstown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "126",
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Abbottstown",
+   "b": "Farmers",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "126",
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Farmers",
+   "b": "Thomasville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "126",
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Gettysburg",
+   "b": "Bonneauville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bonneauville",
+   "b": "Hanover",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "231",
+   "confidence": "low",
+   "note": "passes an unlabeled circle W of Hanover; McSherrystown is a small dot just S of the road, not on it; primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Gettysburg",
+   "b": "Two Taverns",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "42",
+   "confidence": "high"
+  },
+  {
+   "a": "Two Taverns",
+   "b": "Littlestown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "42",
+   "confidence": "high"
+  },
+  {
+   "a": "Littlestown",
+   "b": "Union Mills",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "42",
+   "confidence": "high"
+  },
+  {
+   "a": "Littlestown",
+   "b": "Hanover",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "230",
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Gettysburg",
+   "b": "Fairfield",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fairfield",
+   "b": "Cashtown",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fairfield",
+   "b": "Fountaindale",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "solid black from Fairfield, barred authorized near Fountaindale"
+  },
+  {
+   "a": "Fountaindale",
+   "b": "Charmian",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Fountaindale",
+   "b": "Emmitsburg",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "44",
+   "confidence": "low",
+   "note": "barred near Fountaindale, solid toward Emmitsburg"
+  },
+  {
+   "a": "Fairfield",
+   "b": "Emmitsburg",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line S from Fairfield joins route 44 just N of state line"
+  },
+  {
+   "a": "Charmian",
+   "b": "Blue Ridge Summit",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Gettysburg",
+   "b": "Greenmount",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "298",
+   "confidence": "high"
+  },
+  {
+   "a": "Greenmount",
+   "b": "Fairplay",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fairplay",
+   "b": "Emmitsburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gettysburg",
+   "b": "Barlow",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "375",
+   "confidence": "high"
+  },
+  {
+   "a": "Barlow",
+   "b": "Harvey",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "375",
+   "confidence": "low",
+   "note": "barred to state line, then plain"
+  },
+  {
+   "a": "Harvey",
+   "b": "Emmitsburg",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Harvey",
+   "b": "Taneytown",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Littlestown",
+   "b": "Harvey",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "solid black SW from Littlestown, then double minor line W to Harvey"
+  },
+  {
+   "a": "Littlestown",
+   "b": "Taneytown",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "solid black SW from Littlestown, then double minor line to Taneytown"
+  },
+  {
+   "a": "Emmitsburg",
+   "b": "Bridgeport",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bridgeport",
+   "b": "Taneytown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Taneytown",
+   "b": "Tyrone",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Emmitsburg",
+   "b": "Thurmont",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Blue Ridge Summit",
+   "b": "Thurmont",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hanover",
+   "b": "Abbottstown",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "190",
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Abbottstown",
+   "b": "E. Berlin",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "190",
+   "confidence": "high"
+  },
+  {
+   "a": "E. Berlin",
+   "b": "Hampton",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hampton",
+   "b": "Hanover",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "342",
+   "confidence": "low",
+   "note": "barred line passes E of New Oxford/Abbottstown and crosses route 126 without a place"
+  },
+  {
+   "a": "Hanover",
+   "b": "Bandana",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "190",
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Bandana",
+   "b": "Melrose",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "190",
+   "confidence": "low",
+   "note": "solid black to state line, then double minor line to Melrose"
+  },
+  {
+   "a": "Melrose",
+   "b": "Manchester",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hanover",
+   "b": "Spring Grove",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "230",
+   "confidence": "low",
+   "note": "barred E of Hanover, gap at 230 label, then solid black to Spring Grove"
+  },
+  {
+   "a": "Spring Grove",
+   "b": "Nashville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "230",
+   "confidence": "high"
+  },
+  {
+   "a": "Nashville",
+   "b": "Thomasville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Jacobus",
+   "b": "Loganville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "127",
+   "confidence": "high"
+  },
+  {
+   "a": "Loganville",
+   "b": "Shrewsbury",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "127",
+   "confidence": "low",
+   "note": "passes an unlabeled/truncated ('Hameto..') circle"
+  },
+  {
+   "a": "Loganville",
+   "b": "Glen Rock",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "branch from junction S of Loganville; primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Glen Rock",
+   "b": "Seitzland",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Spry",
+   "b": "Dallastown",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "216",
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  }
+ ]
+}

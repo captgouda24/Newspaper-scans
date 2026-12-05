@@ -1,0 +1,939 @@
+{
+ "tile_id": "aaa1924_r1c2",
+ "map_id": "aaa1924",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Ashland",
+  "Auburn",
+  "Barnesville",
+  "Bernville",
+  "Bethel",
+  "Blackwood",
+  "Branch Dale",
+  "Centralia",
+  "Coaldale",
+  "Donaldson",
+  "Drehersville",
+  "E. Hanover",
+  "Elysburg",
+  "Fearnot",
+  "Fountain Spg",
+  "Frackville",
+  "Fredericksburg",
+  "Friedensburg",
+  "Girardville",
+  "Goodspring",
+  "Gordon",
+  "Gowen City",
+  "Greenpoint",
+  "Hamburg",
+  "Hammond",
+  "Heckshersville",
+  "Hecla",
+  "Hegins",
+  "Joliet",
+  "Jonestown",
+  "Kempton",
+  "Kirbyville",
+  "Klinesville",
+  "Kulpmont",
+  "Leesport",
+  "Lenhartsville",
+  "Lickdale",
+  "Llewellyn",
+  "Lynnport",
+  "Mabel",
+  "Mahanoy City",
+  "Maiden Creek",
+  "McKeansburg",
+  "Middleport",
+  "Minersville",
+  "Mohrsville",
+  "Mt. Carmel",
+  "Mt. Zion",
+  "Myerstown",
+  "New Philadelphia",
+  "New Ringold",
+  "Obold",
+  "Ono",
+  "Orwigsburg",
+  "Paxinos",
+  "Pine Grove",
+  "Port Carbon",
+  "Port Clinton",
+  "Pottsville",
+  "Reinerton",
+  "Reynoldsville",
+  "Ringtown",
+  "Sacramento",
+  "Schuylkill Haven",
+  "Shaeffertown",
+  "Shamokin",
+  "Shartlesville",
+  "Shenandoah",
+  "Shoemakersville",
+  "Snyders",
+  "St. Clair",
+  "Stonington",
+  "Stouchsburg",
+  "Strausstown",
+  "Suedberg",
+  "Summit Hill",
+  "Tamaqua",
+  "Taylorville",
+  "Temple",
+  "Tower City",
+  "Tremont",
+  "Tuscarora",
+  "Upper Bern",
+  "Valley View",
+  "Vershample",
+  "Wannamakers",
+  "Wehr",
+  "Zerbe"
+ ],
+ "edges": [
+  {
+   "a": "Stonington",
+   "b": "Paxinos",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "161",
+   "confidence": "high"
+  },
+  {
+   "a": "Paxinos",
+   "b": "Elysburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Paxinos",
+   "b": "Shamokin",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shamokin",
+   "b": "Kulpmont",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "161",
+   "confidence": "low",
+   "note": "solid heavy line broken by the 161 label and a short gap; a short authorized piece cannot be ruled out"
+  },
+  {
+   "a": "Kulpmont",
+   "b": "Mt. Carmel",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "161",
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Carmel",
+   "b": "Centralia",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "161",
+   "confidence": "high"
+  },
+  {
+   "a": "Shamokin",
+   "b": "Gowen City",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gowen City",
+   "b": "Taylorville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Carmel",
+   "b": "Ashland",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Carmel",
+   "b": "Taylorville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line from Mt. Carmel south-west then south to Taylorville; crosses coal-field hatching"
+  },
+  {
+   "a": "Ashland",
+   "b": "Girardville",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "heavy solid (improved primary) from Ashland, then authorized (barred) piece into Girardville"
+  },
+  {
+   "a": "Girardville",
+   "b": "Frackville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "290",
+   "confidence": "low",
+   "note": "heavy line east from Girardville to an unnamed junction with the Frackville road"
+  },
+  {
+   "a": "Girardville",
+   "b": "Mahanoy City",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "290",
+   "confidence": "low",
+   "note": "290 line broken at its label; rejoins Shenandoah-Mahanoy City road at an unnamed junction"
+  },
+  {
+   "a": "Shenandoah",
+   "b": "Mahanoy City",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mahanoy City",
+   "b": "Barnesville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "290",
+   "confidence": "high"
+  },
+  {
+   "a": "Barnesville",
+   "b": "Tamaqua",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ringtown",
+   "b": "Shenandoah",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line from Ringtown south to Shenandoah, faint"
+  },
+  {
+   "a": "Mahanoy City",
+   "b": "St. Clair",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "long double line south past Middleport (not through its dot) to St. Clair"
+  },
+  {
+   "a": "Mahanoy City",
+   "b": "Frackville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "branch off the Mahanoy City-St. Clair double line toward Frackville"
+  },
+  {
+   "a": "Tamaqua",
+   "b": "Coaldale",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Coaldale",
+   "b": "Summit Hill",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "162",
+   "confidence": "high"
+  },
+  {
+   "a": "Tamaqua",
+   "b": "Tuscarora",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tuscarora",
+   "b": "Middleport",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "162",
+   "confidence": "high"
+  },
+  {
+   "a": "Middleport",
+   "b": "New Philadelphia",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Philadelphia",
+   "b": "Port Carbon",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Port Carbon",
+   "b": "Pottsville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tamaqua",
+   "b": "Snyders",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "improved primary south from Tamaqua, then authorized (barred) to Snyders"
+  },
+  {
+   "a": "Tamaqua",
+   "b": "Wehr",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line from the road south of Tamaqua east-north-east through Wehr"
+  },
+  {
+   "a": "Snyders",
+   "b": "New Ringold",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Ringold",
+   "b": "McKeansburg",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McKeansburg",
+   "b": "Drehersville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Orwigsburg",
+   "b": "McKeansburg",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Reynoldsville",
+   "b": "Hecla",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hecla",
+   "b": "New Ringold",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Pottsville",
+   "b": "Schuylkill Haven",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "140",
+   "confidence": "high"
+  },
+  {
+   "a": "Schuylkill Haven",
+   "b": "Orwigsburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "141",
+   "confidence": "high",
+   "note": "via unnamed junction just north of Schuylkill Haven"
+  },
+  {
+   "a": "Orwigsburg",
+   "b": "Port Clinton",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "141",
+   "confidence": "high"
+  },
+  {
+   "a": "Port Clinton",
+   "b": "Hamburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hamburg",
+   "b": "Shoemakersville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "160",
+   "confidence": "high"
+  },
+  {
+   "a": "Shoemakersville",
+   "b": "Mohrsville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mohrsville",
+   "b": "Leesport",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kirbyville",
+   "b": "Maiden Creek",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "WM. PENN",
+   "confidence": "high"
+  },
+  {
+   "a": "Maiden Creek",
+   "b": "Temple",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "157",
+   "confidence": "high"
+  },
+  {
+   "a": "Hamburg",
+   "b": "Lenhartsville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lenhartsville",
+   "b": "Klinesville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "285",
+   "confidence": "low",
+   "note": "assigning the dot east of Lenhartsville to Klinesville is uncertain"
+  },
+  {
+   "a": "Lenhartsville",
+   "b": "Kempton",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "285",
+   "confidence": "low"
+  },
+  {
+   "a": "Wannamakers",
+   "b": "Lynnport",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Minersville",
+   "b": "Pottsville",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "199",
+   "confidence": "high",
+   "note": "authorized (barred) near Minersville, heavy solid near Pottsville"
+  },
+  {
+   "a": "Minersville",
+   "b": "Branch Dale",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Branch Dale",
+   "b": "Zerbe",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "dot identified as Zerbe though its label sits to the left"
+  },
+  {
+   "a": "Zerbe",
+   "b": "Tremont",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Tremont",
+   "b": "Joliet",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "199",
+   "confidence": "high"
+  },
+  {
+   "a": "Joliet",
+   "b": "Reinerton",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Reinerton",
+   "b": "Tower City",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "199",
+   "confidence": "high"
+  },
+  {
+   "a": "Tower City",
+   "b": "Williamstown",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "199",
+   "confidence": "low",
+   "note": "west label truncated (\"...nstown\"); heavy solid and barred pieces"
+  },
+  {
+   "a": "Goodspring",
+   "b": "Joliet",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Goodspring",
+   "b": "Donaldson",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "339",
+   "confidence": "high"
+  },
+  {
+   "a": "Fearnot",
+   "b": "Sacramento",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Sacramento",
+   "b": "Valley View",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "barred line approaches Sacramento but a gap near the dot"
+  },
+  {
+   "a": "Valley View",
+   "b": "Hegins",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "339",
+   "confidence": "high"
+  },
+  {
+   "a": "Hegins",
+   "b": "Goodspring",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "339",
+   "confidence": "low",
+   "note": "short barred piece below Hegins and the 339 label; continuity unclear"
+  },
+  {
+   "a": "Hegins",
+   "b": "Vershample",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Vershample",
+   "b": "Mabel",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mabel",
+   "b": "Taylorville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hegins",
+   "b": "Zerbe",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Mabel",
+   "b": "Heckshersville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Gordon",
+   "b": "Taylorville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gordon",
+   "b": "Heckshersville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ashland",
+   "b": "Gordon",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ashland",
+   "b": "Fountain Spg",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Fountain Spg",
+   "b": "Frackville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": "161",
+   "confidence": "high"
+  },
+  {
+   "a": "Frackville",
+   "b": "St. Clair",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "St. Clair",
+   "b": "Pottsville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Heckshersville",
+   "b": "St. Clair",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Branch Dale",
+   "b": "Llewellyn",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Zerbe",
+   "b": "Llewellyn",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Blackwood",
+   "b": "Llewellyn",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Tremont",
+   "b": "Donaldson",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Tremont",
+   "b": "Pine Grove",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pine Grove",
+   "b": "Suedberg",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "140",
+   "confidence": "high"
+  },
+  {
+   "a": "Suedberg",
+   "b": "Greenpoint",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "140",
+   "confidence": "low",
+   "note": "authorized from Suedberg, heavy solid into Greenpoint"
+  },
+  {
+   "a": "Pine Grove",
+   "b": "Fredericksburg",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pine Grove",
+   "b": "Friedensburg",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "140",
+   "confidence": "low",
+   "note": "authorized from Pine Grove, short heavy solid piece near Friedensburg"
+  },
+  {
+   "a": "Greenpoint",
+   "b": "Lickdale",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "140",
+   "confidence": "high"
+  },
+  {
+   "a": "Lickdale",
+   "b": "Fredericksburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "140",
+   "confidence": "low",
+   "note": "wiggly line, class uncertain"
+  },
+  {
+   "a": "Lickdale",
+   "b": "E. Hanover",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "141",
+   "confidence": "low"
+  },
+  {
+   "a": "Lickdale",
+   "b": "Ono",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "E. Hanover",
+   "b": "Ono",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "140",
+   "confidence": "low"
+  },
+  {
+   "a": "Ono",
+   "b": "Jonestown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "140",
+   "confidence": "low"
+  },
+  {
+   "a": "Jonestown",
+   "b": "Fredericksburg",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line from Jonestown, heavy solid into Fredericksburg"
+  },
+  {
+   "a": "Fredericksburg",
+   "b": "Bethel",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "141",
+   "confidence": "high"
+  },
+  {
+   "a": "Fredericksburg",
+   "b": "Mt. Zion",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy line south to an unnamed junction on the Mt. Zion road"
+  },
+  {
+   "a": "Bethel",
+   "b": "Strausstown",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "141",
+   "confidence": "high"
+  },
+  {
+   "a": "Schuylkill Haven",
+   "b": "Friedensburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "140",
+   "confidence": "high"
+  },
+  {
+   "a": "Friedensburg",
+   "b": "Hammond",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "310",
+   "confidence": "high"
+  },
+  {
+   "a": "Hammond",
+   "b": "Shaeffertown",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "310",
+   "confidence": "low",
+   "note": "via unnamed junction with the Bethel-Strausstown road and a corner"
+  },
+  {
+   "a": "Auburn",
+   "b": "Hammond",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Strausstown",
+   "b": "Shartlesville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "141",
+   "confidence": "high"
+  },
+  {
+   "a": "Shartlesville",
+   "b": "Upper Bern",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "141",
+   "confidence": "low",
+   "note": "solid; thinner than the Hamburg trunk road, so secondary"
+  },
+  {
+   "a": "Upper Bern",
+   "b": "Hamburg",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "141",
+   "confidence": "low"
+  },
+  {
+   "a": "Shaeffertown",
+   "b": "Bernville",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "310",
+   "confidence": "low",
+   "note": "barred from Shaeffertown, solid into Bernville"
+  },
+  {
+   "a": "Bernville",
+   "b": "Obold",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "310",
+   "confidence": "low"
+  }
+ ],
+ "reading": "Read legend and the four overlapping quadrants, plus 2x crops of every crowded part (Shamokin-Mt Carmel, Ashland-Gordon-Frackville, Hegins-Tremont, Mahanoy City-Tamaqua, Pottsville-Orwigsburg, Pine Grove-Fredericksburg, Hamburg-Lenhartsville). No mileages are printed on this map, so miles are null. Telling primary from secondary (solid lines, and barred authorized lines) by thickness alone was hard; barred lines are all reported as authorized_unimproved. Edges through unnamed junctions and the shakier class calls are marked low."
+}
