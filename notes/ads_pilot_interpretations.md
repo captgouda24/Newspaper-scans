@@ -43,3 +43,10 @@ Several prices on one line, worth/value prices, FREE, gifts with purchase, inter
 - Electric railway fare: mode rail. (Instructions have `interurban`; v3 should say electric/street railways are interurban.)
 - Advertiser name cut off: null.
 - Size note: one full-page furniture ad had 356 items; full-page ads exhaust a worker's context. Bulk tasks should be sized by ad area, not ad count.
+
+## From worker I (ADP005)
+- Lot price with a regular price for a different quantity ("3-50c Neckties $1", "10c cans 2 for 15c"): regular_price null; set it only when it covers the same quantity as the sale price. (OPEN: v3 could add regular_qty.)
+- Two sizes, two prices, pairing not stated ("quarts and half-gallon 75 and $1 a dozen"): one item per price, each naming both variants.
+- Comparison prices the advertiser is not offering (competitor's price, old cotton price): not items.
+- "Usually about $1.50": price_cents null.
+- Per acre, subscription to a fixed date: unit other. Price repeated on continuation lines: one item.
