@@ -293,6 +293,24 @@ For 1900–1925 the free state collections largely duplicate LoC. The black-and-
    - The panel thins exactly when cars spread. Penn State's 1924–25 scans fill part of the gap for Pennsylvania.
 7. **Session cost uncertainty.** The token figures are estimates from one pilot. Measure on the first collaborator task.
 
+## Rights of material in this (public) repository
+The repository is public. Everything committed for the Sanborn workstream comes from LoC, which is free to redistribute:
+
+| Repo path | Origin | Rights |
+|---|---|---|
+| `data/sanborn/loc_labs_metadata.csv.gz`, `loc_labs_README.md`, `loc_labs_summary_*.csv` | LoC Labs data package (https://data.labs.loc.gov/sanborn/) | LoC metadata. The data package page links its README to http://www.loc.gov/text-us-government-work, i.e. a US government work. |
+| `output/sanborn/handcheck/*.jpg` | crops of LoC Sanborn sheets: Avoca, Iowa, 1909 and 1920 | public domain per the LoC rights statement (section 1.3); credit line "Library of Congress, Geography and Map Division, Sanborn Maps Collection" |
+| `output/sanborn/avoca/*`, `output/sanborn/coverage/*` | derived by our scripts from the two rows above | ours, derived from public-domain material |
+
+**Nothing from licensed or restricted sources is in the repo.** Do not add any of the following:
+- ProQuest Digital Sanborn Maps or FIMo images (subscription databases)
+- Ohio Web Library (restricted to Ohio users)
+- State Library of Iowa (library card holders only)
+- Post-1930 sheets, unless LoC has put them online as public domain
+- EDR/LightBox reports (which claim reproduction rights)
+
+The free state and university scans in section 1.2 are stated or presumed public domain for pre-1923/1925 sheets. Check each institution's terms before committing any of their images; images are not committed in any case.
+
 ## Files
 - **Data.**
   - `data/sanborn/loc_labs_metadata.csv.gz` and the README and summary files; recorded in `data/MANIFEST.md`.
