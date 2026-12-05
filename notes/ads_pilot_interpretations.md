@@ -111,3 +111,7 @@ Several prices on one line, worth/value prices, FREE, gifts with purchase, inter
 - Town printed only in body text or an office name: filled in.
 - "Worth $1 00" with no visible point: regular price null.
 - "At cost"/"below cost": unpriced, discount_text (followed H, not G).
+
+
+## Settled by the owner (for the next revision)
+- 2026-12-05: **One record per ad, not per detector box.** A box holding several ads (e.g. Dinger Bros. + Public Ledger notice + Gerbrich's Grafonola + Traxel's candy, ADP014 sn86069117_19100214_e1_p164_004) must become one record per ad, each with its own advertiser. ads_page v2 already does this; ads_transcribe v3 must too. Pilot records made under v2's per-box rule are graded against the rule the worker had.

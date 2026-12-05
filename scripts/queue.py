@@ -263,8 +263,19 @@ def cmd_check(a):
     sys.exit(0 if ok else 1)
 
 
+def update_main():
+    """Bring the collaborator's checkout of main up to date before each claim, so revised instructions apply."""
+    before = main_commit()
+    if sh("git", "pull", "--ff-only", "--quiet", "origin", "main", cwd=ROOT, check=False).returncode != 0:
+        print("NOTE: could not update your checkout of main (local changes?). Run `git pull` in the repository and re-read the instruction file.")
+        return
+    if main_commit() != before:
+        print("INSTRUCTIONS UPDATED: main changed since your last claim. Re-read work/types/<type>.md (and COLLABORATE.md) before doing this task.")
+
+
 def cmd_claim(a):
     ensure_worktree()
+    update_main()
     for attempt in range(8):
         tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
         want = ("pilot",) if a.pilot else ("ready",)
