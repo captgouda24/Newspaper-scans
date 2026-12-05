@@ -66,7 +66,7 @@ def load_done(path):
             except Exception: pass
     return done
 
-def run(tasks, fn, ckpath, workers=8):
+def run(tasks, fn, ckpath, workers=int(os.environ.get("WORKERS", "3"))):
     done = load_done(ckpath)
     todo = [t for t in tasks if t[0] not in done]
     print(f"{len(done)} done, {len(todo)} todo", file=sys.stderr, flush=True)
