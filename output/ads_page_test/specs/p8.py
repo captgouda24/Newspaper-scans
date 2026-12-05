@@ -1,0 +1,31 @@
+from rec import *
+pid = "sn88061179_1922020801_0237"
+ads = [
+ ([0.030,0.022,0.340,0.318],[1,2],"display","retail_store",("Kelly Drug Co., The Rexall Store","","Big Stone Gap","Virginia"),
+  [I("Victrola and Brunswick Records, from 85c to 75c","phonograph records","75c",75,unit="each",reg=85,brand="Victrola and Brunswick"),
+   I("Records from $1.35 to $1.25","phonograph records","$1.25",125,unit="each",reg=135,brand="Victrola and Brunswick")],{"notes":"'Prices Reduced'."}),
+ ([0.030,0.535,0.180,0.595],[1,1],"reading_notice","real_estate",("Monte Vista Hotel",),
+  [I("FOR RENT.--4-room apartment with large hall and bath in Touraine","apartment for rent")],{"found":"sweep","notes":"Local item marked '--adv.'"}),
+ ([0.180,0.715,0.345,0.757],[2,2],"reading_notice","classified",("Mrs. J. H. Mathews",),
+  [I("FOR SALE.--One Domestic sewing machine in good condition with all attachments","sewing machine, used",brand="Domestic")],{"found":"sweep","notes":"'--adv.'"}),
+ ([0.180,0.950,0.345,0.990],[2,2],"reading_notice","real_estate",("Monte Vista Hotel",),
+  [I("FOR RENT.--One 3-room apartment with bath, unfurnished, in the Touraine","apartment for rent")],{"found":"sweep","notes":"'--adv.'"}),
+ ([0.345,0.180,0.505,0.258],[3,3],"legal","legal_notice",("J. S. Hamblen, Administrator",),
+  [I("Administrator's Notice: estate of J. M. Potter, deceased; claims to be filed","estate claims")]),
+ ([0.505,0.682,0.650,0.785],[4,4],"legal","legal_notice",("L. F. Lentz, Secretary",),
+  [I("Stockholders' Meeting, Virginia Coal and Iron Company, Rammel Hotel, Alexandria, Va., February 15, 1922","stockholders' meeting notice")],{"leg":"partly"}),
+ ([0.505,0.785,0.650,0.895],[4,4],"legal","legal_notice",("L. F. Lentz, Secretary",),
+  [I("Stockholders' Meeting, Interstate Railroad Company, Rammel Hotel, Alexandria, Va., February 15th, 1922","stockholders' meeting notice")],{"leg":"partly"}),
+ ([0.505,0.895,0.650,0.968],[4,4],"legal","legal_notice",("L. F. Lentz, Secretary",),
+  [I("Stockholders' Meeting, Wentz Corporation, Rammel Hotel, Alexandria, Va., February 15th, 1922","stockholders' meeting notice")],{"leg":"partly"}),
+ ([0.505,0.030,0.995,0.522],[4,6],"display","entertainment",("Amuzu Theatre, J. R. Taylor, Mgr.","","Big Stone Gap","Va."),
+  [I("Rose of Washington Square, Front rows $2.00","theatre admission","$2.00",200,unit="each"),
+   I("Back orchestra $1.50","theatre admission","$1.50",150,unit="each"),I("Balcony $1.00","theatre admission","$1.00",100,unit="each")],
+  {"dates":"Tuesday, February 14","notes":"Seats on sale at Kelly's Drug Store Saturday."}),
+ ([0.655,0.525,0.995,0.770],[5,6],"display","retail_store",("Hamblen Brothers",),
+  [I("Improved implements and machinery (farm)","farm implements")],{"notes":"'The Country Needs Production'; disc harrow cut."}),
+ ([0.655,0.770,0.995,0.990],[5,6],"display","retail_store",("Hisel's Meat Market",),
+  [I("Steaks","beef steaks"),I("Chops","chops"),I("Roasts","roasts"),I("Boils","boiling meat"),I("All other Meats","meat")],{"phone":"Phone 117","notes":"'The Best Only.'"}),
+]
+page(pid, 6, ads, [2,2,1,4,2,0], tiles=2, zooms=0,
+     notes="Inventory from overview: Kelly Drug, Amuzu, Hamblen, Hisel's, Administrator's Notice and three stockholders' meetings; the three '--adv.' locals found in the sweep of tiles r2c1 and r3c1. Church and club meeting notices not recorded. Stockholders' notices read from the overview only (small type, partly legible).")

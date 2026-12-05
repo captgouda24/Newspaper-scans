@@ -32,7 +32,7 @@ Take the entries in order. For each, open the tile that contains it (use the til
 - Use zooms freely for small type, price columns and any figure you aren't sure of.
 
 ### C. Sweep the tiles for anything the overview missed
-Go through the tiles in order (r1c1, r1c2, ... ). In each, read every block of text outside the ads you already recorded and ask whether it is paid: a classified paragraph, a card, a legal notice, or a reading notice in a news column. Add each new ad to the end of the inventory (`a0NN`, numbering continues; order doesn't matter for new finds) and transcribe it.
+Go through **every** tile in order (r1c1, r1c2, ... ), including tiles the overview shows as news or tables: reading notices and one-line wants hide in news columns. In each, read every block of text outside the ads you already recorded and ask whether it is paid: a classified paragraph, a card, a legal notice, or a reading notice in a news column. Add each new ad to the end of the inventory (`a0NN`, numbering continues; order doesn't matter for new finds) and transcribe it.
 **Avoiding double counting across tile overlaps.** Neighbouring tiles overlap by about 8%, so an ad near a tile edge appears in two tiles.
 - Before adding an ad, compare its box with the boxes already recorded. If it overlaps a recorded box, it is the same ad: don't add it, but correct the recorded box if the tile shows it better.
 - When sweeping a tile, add a new ad only if its **centre** lies inside that tile's `core` box (in `tiles.json`). The core boxes split the page without overlap, so each ad has exactly one tile responsible for it.
@@ -52,6 +52,7 @@ Record every paid notice on the page. Use `format` for the physical form and `ad
 - `legal`: paid legal notices (sheriff's, trustee's, executor's and administrator's notices, citations, summonses, ordinances, election notices, bank statements of condition, notices to creditors). **One record per notice** (each notice has its own heading or caption). `ad_kind: legal_notice`, except bank statements (`bank_finance`). Items: what the notice offers or concerns (the land, goods or estate for sale; "estate of John Smith"), unpriced unless a price, fee or amount is printed. Long bank statements: record the bank as advertiser and the totals (resources, deposits, capital) as items with `price_text` verbatim, `unit: "other"`.
 - `reading_notice`: paid advertising set as news text: patent-medicine testimonials as articles, locals that push a store or product ("Fresh oysters at Brown's", "See our new line of hats"), items marked "adv.", "advertisement" or "(Adv.)". One record per notice; a run of separate paid locals gives one record each. If you're unsure whether a local is paid, record it with `notes: "possible reading notice"`.
 - **Not ads:** the masthead and the paper's terms and rate box, news, editorials, serial fiction, poems, church and court calendars, market-price tables (set `contains_market_table` only when an ad contains one; a stand-alone market report is not recorded here), unpaid announcements of events. If you can't decide, record it with `notes` explaining the doubt rather than leaving it out.
+- Separately ruled ads stacked under a directory heading ("SUMMER RESORTS", "HOTELS") are separate `display` or `card` records, one per ruled ad; `classified` is for unruled runs of small paragraphs.
 - A ruled box holding two or more separate ads gives one record **per ad**, each with its own box. (This differs from `ads_transcribe`, where the detector's box was the unit.)
 
 ## Transcription rules (same as `ads_transcribe` v2)
@@ -90,7 +91,7 @@ Record every paid notice on the page. Use `format` for the physical form and `ad
 - **Overall flags:** `legible` is "yes", "partly" or "no". `cut_off: true` if part of the ad is missing from the scan (trimmed page edge, torn or blacked-out area, lost in the gutter).
 
 ## Boxes
-- `bbox` is `[x0, y0, x1, y1]` in fractions of the page (0-1, origin top left), read from the tile or zoom edge ticks, to about ±0.005. It should enclose the whole ad including its rule or border, and nothing of neighbouring ads.
+- `bbox` is `[x0, y0, x1, y1]` in fractions of the page (0-1, origin top left), read from the tile or zoom edge ticks, to about ±0.005. Read y from the nearest labelled tick on the tile edge, not by eye from the overview: in the pilot, short readers boxed from memory were off by 0.03-0.05. It should enclose the whole ad including its rule or border, and nothing of neighbouring ads.
 - `columns` is `[first, last]`: the text columns the ad occupies, numbered from the left as in step A.
 - For a classified block, the box covers the whole block in that column.
 

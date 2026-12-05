@@ -30,7 +30,7 @@ def check_items(d, e, warn):
         pc = it.get("price_cents")
         if pc is not None:
             if not isinstance(pc, (int, float)) or pc < 0: w("price_cents must be a non-negative number or null")
-            elif pc > 100000: warn(f"item {j}: price_cents={pc} (> $1,000) - check decimal point")
+            elif pc > 100000 and d.get("ad_kind") != "bank_finance": warn(f"item {j}: price_cents={pc} (> $1,000) - check decimal point")
             pt = (it.get("price_text") or "").replace(",", "")
             digits = re.findall(r"\d+(?:\.\d+)?", pt)
             if digits and "?" not in pt:
