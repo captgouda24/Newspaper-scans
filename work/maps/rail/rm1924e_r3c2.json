@@ -1,0 +1,493 @@
+{
+ "tile_id": "rm1924e_r3c2",
+ "map_id": "rm1924_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Ailston",
+  "Ben Roy",
+  "Benton or Drumore P.O.",
+  "Bittersville",
+  "Bridgeton",
+  "Brogueville",
+  "Brownton",
+  "Bruce",
+  "Camargo",
+  "Castle Fin Sta.",
+  "Dallastown",
+  "Dallastown Jc.",
+  "Delta",
+  "Face Rock",
+  "Fawn Grove",
+  "Felton",
+  "Fenmore",
+  "Fishing Creek",
+  "Gemmill",
+  "Haines",
+  "Hess",
+  "High Rock",
+  "Holtwood",
+  "Kisner",
+  "Laurel",
+  "Martic Forge",
+  "McCalls Ferry",
+  "Muddy Creek Forks",
+  "New Freedom",
+  "New Park",
+  "New Providence",
+  "Octoraro",
+  "Ore Valley",
+  "Orwig",
+  "Peach Bottom",
+  "Pequea",
+  "Quarryville",
+  "Red Lion",
+  "Refton",
+  "Relay",
+  "Safe Harbor",
+  "Sheffer",
+  "Shenks Ferry",
+  "Slatehill",
+  "Smithville",
+  "Southside",
+  "Springvale",
+  "Stewartstown",
+  "Tucquan",
+  "Turnpike",
+  "Whitaker",
+  "Windsor",
+  "Wissler",
+  "Woodbine",
+  "Yoe"
+ ],
+ "edges": [
+  {
+   "a": "Ben Roy",
+   "b": "Ore Valley",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Ore Valley",
+   "b": "Relay",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Relay",
+   "b": "Yoe",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Yoe",
+   "b": "Dallastown Jc.",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Dallastown Jc.",
+   "b": "Red Lion",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Red Lion",
+   "b": "Springvale",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Springvale",
+   "b": "Brownton",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Brownton",
+   "b": "Felton",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Felton",
+   "b": "Brogueville",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Brogueville",
+   "b": "Fenmore",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Fenmore",
+   "b": "Laurel",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Laurel",
+   "b": "High Rock",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "High Rock",
+   "b": "Muddy Creek Forks",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Muddy Creek Forks",
+   "b": "Bruce",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Bruce",
+   "b": "Bridgeton",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Bridgeton",
+   "b": "Woodbine",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Woodbine",
+   "b": "Southside",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Southside",
+   "b": "Castle Fin Sta.",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Castle Fin Sta.",
+   "b": "Ailston",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Ailston",
+   "b": "Delta",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Dallastown Jc.",
+   "b": "Dallastown",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high",
+   "note": "Dallastown branch"
+  },
+  {
+   "a": "Delta",
+   "b": "Slatehill",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "low",
+   "note": "short spur from Delta; West Bangor circle lies near it"
+  },
+  {
+   "a": "Safe Harbor",
+   "b": "Shenks Ferry",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Shenks Ferry",
+   "b": "Pequea",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Pequea",
+   "b": "Tucquan",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Tucquan",
+   "b": "McCalls Ferry",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "McCalls Ferry",
+   "b": "Holtwood",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Holtwood",
+   "b": "Face Rock",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Face Rock",
+   "b": "Wissler",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Wissler",
+   "b": "Fishing Creek",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Fishing Creek",
+   "b": "Benton or Drumore P.O.",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Benton or Drumore P.O.",
+   "b": "Whitaker",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Whitaker",
+   "b": "Peach Bottom",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Peach Bottom",
+   "b": "Haines",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Haines",
+   "b": "Octoraro",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "low",
+   "note": "label cut at tile edge ('Octo...')"
+  },
+  {
+   "a": "Safe Harbor",
+   "b": "Martic Forge",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "low",
+   "note": "branches off river line near Safe Harbor; exact junction unclear"
+  },
+  {
+   "a": "Martic Forge",
+   "b": "Smithville",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Smithville",
+   "b": "Quarryville",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Refton",
+   "b": "New Providence",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "low",
+   "note": "no Refton station circle seen in tile"
+  },
+  {
+   "a": "New Providence",
+   "b": "Hess",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Hess",
+   "b": "Camargo",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Camargo",
+   "b": "Quarryville",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "New Freedom",
+   "b": "Turnpike",
+   "mode": "steam",
+   "rr_number": 155,
+   "confidence": "low",
+   "note": "Turnpike label beside circle may be a road name"
+  },
+  {
+   "a": "Turnpike",
+   "b": "Sheffer",
+   "mode": "steam",
+   "rr_number": 155,
+   "confidence": "low",
+   "note": "station name partly hidden under red 155 (Sheffer/Sheller)"
+  },
+  {
+   "a": "Sheffer",
+   "b": "Orwig",
+   "mode": "steam",
+   "rr_number": 155,
+   "confidence": "low",
+   "note": "station name partly hidden under red 155 (Sheffer/Sheller)"
+  },
+  {
+   "a": "Orwig",
+   "b": "Stewartstown",
+   "mode": "steam",
+   "rr_number": 155,
+   "confidence": "high"
+  },
+  {
+   "a": "Stewartstown",
+   "b": "Gemmill",
+   "mode": "steam",
+   "rr_number": 103,
+   "confidence": "high"
+  },
+  {
+   "a": "Gemmill",
+   "b": "New Park",
+   "mode": "steam",
+   "rr_number": 103,
+   "confidence": "high"
+  },
+  {
+   "a": "New Park",
+   "b": "Kisner",
+   "mode": "steam",
+   "rr_number": 103,
+   "confidence": "high"
+  },
+  {
+   "a": "Kisner",
+   "b": "Fawn Grove",
+   "mode": "steam",
+   "rr_number": 103,
+   "confidence": "high"
+  },
+  {
+   "a": "Ben Roy",
+   "b": "Ore Valley",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Ore Valley",
+   "b": "Relay",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Relay",
+   "b": "Dallastown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dallastown",
+   "b": "Red Lion",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Red Lion",
+   "b": "Windsor",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Windsor",
+   "b": "Bittersville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Pequea",
+   "b": "Martic Forge",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Refton",
+   "b": "New Providence",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line leaves and re-enters tile top between them"
+  },
+  {
+   "a": "New Providence",
+   "b": "Camargo",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Camargo",
+   "b": "Quarryville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  }
+ ]
+}

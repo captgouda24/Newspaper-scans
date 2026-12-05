@@ -1,0 +1,554 @@
+{
+ "tile_id": "rm1924e_r0c2",
+ "map_id": "rm1924_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Adamsdale",
+  "Ashland",
+  "Atlas",
+  "Beaver Valley Sta.",
+  "Big Mine Run Jc.",
+  "Branchdale",
+  "Buckley",
+  "Centralia",
+  "Connerton",
+  "Cumbola",
+  "Deibler",
+  "Eagle Hill",
+  "East Brookside",
+  "Excelsior",
+  "Ferndale",
+  "Foot of Mtn.",
+  "Fountain Springs",
+  "Frackville",
+  "Gilberton",
+  "Girard Manor",
+  "Girardville",
+  "Glen Carbon",
+  "Goodspring",
+  "Greenback",
+  "Herndon Branch Jc.",
+  "Keiser",
+  "Krebs",
+  "Kulpmont",
+  "Kulps",
+  "Landingville",
+  "Llewellyn",
+  "Locust Dale",
+  "Lost Creek",
+  "Mahanoy City",
+  "Mahanoy Plane",
+  "Minersville",
+  "Mt. Carbon",
+  "Mt. Carmel",
+  "Mt. Laffee",
+  "New Philadelphia",
+  "Oneida",
+  "Orwigsburg",
+  "Palo Alto",
+  "Paxinos",
+  "Pine Knot",
+  "Port Carbon",
+  "Pottsville",
+  "Ranshaw",
+  "Raricks",
+  "Reed or Crowl P.O.",
+  "Ringtown",
+  "Schuylkill Haven",
+  "Shaft",
+  "Shamokin",
+  "Shamrock",
+  "Sheppton",
+  "Snydertown",
+  "Snydertown Sta.",
+  "Spring Garden",
+  "St. Clair",
+  "Tremont",
+  "Trevorton",
+  "Vastine",
+  "Wadesville",
+  "West Jc.",
+  "Williamstown"
+ ],
+ "edges": [
+  {
+   "a": "Snydertown",
+   "b": "Deibler",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "low",
+   "note": "circle under Snydertown label assumed Snydertown"
+  },
+  {
+   "a": "Deibler",
+   "b": "Reed or Crowl P.O.",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "low"
+  },
+  {
+   "a": "Reed or Crowl P.O.",
+   "b": "Shamrock",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Shamrock",
+   "b": "Paxinos",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Snydertown Sta.",
+   "b": "Vastine",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high",
+   "note": "unlabeled station between"
+  },
+  {
+   "a": "Vastine",
+   "b": "Paxinos",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low",
+   "note": "P.&R. branch west of PRR line"
+  },
+  {
+   "a": "Paxinos",
+   "b": "Herndon Branch Jc.",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Herndon Branch Jc.",
+   "b": "Shamokin",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Paxinos",
+   "b": "Shamokin",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "low",
+   "note": "parallel line east of P.&R."
+  },
+  {
+   "a": "Trevorton",
+   "b": "Kulps",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high"
+  },
+  {
+   "a": "Kulps",
+   "b": "Shamokin",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high"
+  },
+  {
+   "a": "Shamokin",
+   "b": "Ranshaw",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Shamokin",
+   "b": "Greenback",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Greenback",
+   "b": "Excelsior",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Keiser",
+   "b": "Atlas",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Atlas",
+   "b": "Mt. Carmel",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Mt. Carmel",
+   "b": "Centralia",
+   "mode": "steam",
+   "rr_number": 87,
+   "confidence": "low",
+   "note": "L.V. line looping north of Locust Dale"
+  },
+  {
+   "a": "Centralia",
+   "b": "Connerton",
+   "mode": "steam",
+   "rr_number": 87,
+   "confidence": "low"
+  },
+  {
+   "a": "Locust Dale",
+   "b": "Ashland",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Ashland",
+   "b": "Fountain Springs",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Ashland",
+   "b": "Big Mine Run Jc.",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Beaver Valley Sta.",
+   "b": "Raricks",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Raricks",
+   "b": "Ferndale",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high"
+  },
+  {
+   "a": "Ferndale",
+   "b": "Ringtown",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high"
+  },
+  {
+   "a": "Ringtown",
+   "b": "Krebs",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high"
+  },
+  {
+   "a": "Krebs",
+   "b": "Girard Manor",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low",
+   "note": "unlabeled station (Brandonville?) between"
+  },
+  {
+   "a": "Oneida",
+   "b": "Sheppton",
+   "mode": "steam",
+   "rr_number": 87,
+   "confidence": "high"
+  },
+  {
+   "a": "Minersville",
+   "b": "Pottsville",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Minersville",
+   "b": "Foot of Mtn.",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Foot of Mtn.",
+   "b": "Buckley",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Wadesville",
+   "b": "Pottsville",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Pottsville",
+   "b": "St. Clair",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high"
+  },
+  {
+   "a": "Branchdale",
+   "b": "Llewellyn",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Llewellyn",
+   "b": "West Jc.",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Pottsville",
+   "b": "Mt. Carbon",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Mt. Carbon",
+   "b": "Schuylkill Haven",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Schuylkill Haven",
+   "b": "Landingville",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Schuylkill Haven",
+   "b": "Spring Garden",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Cumbola",
+   "b": "New Philadelphia",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "low",
+   "note": "rr number partly hidden"
+  },
+  {
+   "a": "Goodspring",
+   "b": "Tremont",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Williamstown",
+   "b": "East Brookside",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "low"
+  },
+  {
+   "a": "Trevorton",
+   "b": "Shamokin",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shamokin",
+   "b": "Kulpmont",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kulpmont",
+   "b": "Mt. Carmel",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "passes Strong and Sagon Jc."
+  },
+  {
+   "a": "Mt. Carmel",
+   "b": "Locust Dale",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Locust Dale",
+   "b": "Girardville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Girardville",
+   "b": "Ashland",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Ashland",
+   "b": "Lost Creek",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Lost Creek",
+   "b": "Shaft",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Shaft",
+   "b": "Mahanoy City",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Ashland",
+   "b": "Mahanoy Plane",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Mahanoy Plane",
+   "b": "Gilberton",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Gilberton",
+   "b": "Mahanoy City",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Mahanoy Plane",
+   "b": "Frackville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Frackville",
+   "b": "St. Clair",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "passes Wetherill Jc."
+  },
+  {
+   "a": "St. Clair",
+   "b": "Pottsville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Glen Carbon",
+   "b": "Pine Knot",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Pine Knot",
+   "b": "Mt. Laffee",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Mt. Laffee",
+   "b": "Pottsville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Minersville",
+   "b": "Pottsville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pottsville",
+   "b": "Port Carbon",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Port Carbon",
+   "b": "Eagle Hill",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Eagle Hill",
+   "b": "New Philadelphia",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "name truncated at edge"
+  },
+  {
+   "a": "Pottsville",
+   "b": "Palo Alto",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Palo Alto",
+   "b": "Schuylkill Haven",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Schuylkill Haven",
+   "b": "Adamsdale",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Adamsdale",
+   "b": "Orwigsburg",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  }
+ ]
+}

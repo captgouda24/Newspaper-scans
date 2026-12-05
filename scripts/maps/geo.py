@@ -54,3 +54,9 @@ def surface_class(txt):
     return "other"
 RANK = {"concrete": 4, "hard_surfaced": 3, "macadam_gravel": 2, "improved": 2, "under_construction": 1, "other": 1}
 # "improved" = improved road of unknown grade (AAA c.1924 legend); ranks with macadam_gravel
+
+# Map-specific legend classes -> harmonized classes (used by validation and assembly)
+HARMONIZE = {"improved_primary": "improved", "improved_secondary": "improved", "authorized_unimproved": "other",
+             "minor_fair_weather": "other", "mixed": "unclear"}
+def harmonize(v):
+    return HARMONIZE.get(v, v) if isinstance(v, str) else v

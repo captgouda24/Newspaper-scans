@@ -1,0 +1,397 @@
+{
+ "tile_id": "rm1924e_r0c1",
+ "map_id": "rm1924_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Laurelton",
+  "Hartleton",
+  "Swengel",
+  "Rand",
+  "Millmont",
+  "Whitesprings",
+  "Gleniron",
+  "Rutherton",
+  "Barber",
+  "Mifflinburg",
+  "Dice",
+  "Vicksburg",
+  "Dry Valley Crossroads",
+  "New Berlin",
+  "Penns Creek",
+  "Middleswarth",
+  "Troxelville",
+  "Benfer",
+  "Ritter",
+  "Kissimee",
+  "Paxtonville",
+  "Middleburg",
+  "Globe Mills",
+  "Meiser",
+  "Kreamer",
+  "Pawling",
+  "Swineford",
+  "Freeburg",
+  "Beavertown",
+  "Beaver Springs",
+  "Raubs Mills",
+  "Mt. Pleasant Mills",
+  "Richfield",
+  "Evendale",
+  "Cocolamus",
+  "Biehl",
+  "Bucknell",
+  "Winfield",
+  "Northumberland",
+  "Kapp",
+  "Cameron",
+  "Wolverton",
+  "Klines Grove",
+  "Orphanage",
+  "Keefer",
+  "Blue Hill",
+  "Clement",
+  "Sunbury",
+  "East Sunbury",
+  "Kratzerville",
+  "Shreiner",
+  "Shamokin Dam",
+  "Hummels Wharf",
+  "Selinsgrove",
+  "Salem",
+  "Clifford",
+  "Selinsgrove Jc.",
+  "Harps",
+  "Augustaville",
+  "Mile Run",
+  "Asherton",
+  "Resler",
+  "Fishers Ferry",
+  "Verdilla",
+  "Dundore",
+  "Port Trevorton",
+  "Herndon",
+  "Kneass",
+  "Otto",
+  "Dornsife",
+  "Red Cross",
+  "Hunter",
+  "Dunkelbergers",
+  "Gottshalls",
+  "Trevorton",
+  "Mahanoy",
+  "Rebuck",
+  "Urban",
+  "Dalmatia",
+  "Hickory Corners",
+  "Malta",
+  "Countyline",
+  "Mahantango or Paxton P. O.",
+  "Pillow or Uniontown",
+  "Gratz",
+  "Arters",
+  "Snydertown Sta.",
+  "Stonington",
+  "Sevenpoints"
+ ],
+ "edges": [
+  {
+   "a": "Pardee",
+   "b": "Gleniron",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Gleniron",
+   "b": "Millmont",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Millmont",
+   "b": "Swengel",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "unlabelled station circle between Swengel and Whitesprings labels"
+  },
+  {
+   "a": "Swengel",
+   "b": "Barber",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Barber",
+   "b": "Mifflinburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Mifflinburg",
+   "b": "Vicksburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Raubs Mills",
+   "b": "Beaver Springs",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Beaver Springs",
+   "b": "Beavertown",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Beavertown",
+   "b": "Paxtonville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "station circle near end of Paxtonville label"
+  },
+  {
+   "a": "Paxtonville",
+   "b": "Middleburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Middleburg",
+   "b": "Meiser",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "Globe Mills label nearby but no station circle seen"
+  },
+  {
+   "a": "Meiser",
+   "b": "Kreamer",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Kreamer",
+   "b": "Pawling",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Pawling",
+   "b": "Clifford",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Clifford",
+   "b": "Selinsgrove",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Selinsgrove",
+   "b": "Selinsgrove Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Sunbury",
+   "b": "Selinsgrove Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Selinsgrove Jc.",
+   "b": "Fishers Ferry",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Fishers Ferry",
+   "b": "Herndon",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Herndon",
+   "b": "Dalmatia",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Dalmatia",
+   "b": "Mahantango or Paxton P. O.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Kapp",
+   "b": "Northumberland",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Northumberland",
+   "b": "Sunbury",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Sunbury",
+   "b": "Klines Grove",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Klines Grove",
+   "b": "Wolverton",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Sunbury",
+   "b": "Orphanage",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Orphanage",
+   "b": "Keefer",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Northumberland",
+   "b": "Cameron",
+   "mode": "steam",
+   "rr_number": "38",
+   "confidence": "low",
+   "note": "D. L. & W. line"
+  },
+  {
+   "a": "Winfield",
+   "b": "Blue Hill",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Blue Hill",
+   "b": "Clement",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Clement",
+   "b": "Sunbury",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Sunbury",
+   "b": "East Sunbury",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "East Sunbury",
+   "b": "Arters",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Herndon",
+   "b": "Kneass",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Kneass",
+   "b": "Otto",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Otto",
+   "b": "Dornsife",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Dornsife",
+   "b": "Hunter",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Hunter",
+   "b": "Trevorton",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "no station circle at Dunkelbergers"
+  },
+  {
+   "a": "Northumberland",
+   "b": "Sunbury",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Sunbury",
+   "b": "Shamokin Dam",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Shamokin Dam",
+   "b": "Hummels Wharf",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Hummels Wharf",
+   "b": "Selinsgrove",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  }
+ ]
+}

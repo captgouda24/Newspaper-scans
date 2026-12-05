@@ -1,0 +1,464 @@
+{
+ "tile_id": "rm1924e_r1c1",
+ "map_id": "rm1924_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Aqueduct",
+  "Bailey",
+  "Bloomfield Jc.",
+  "Clarks Ferry",
+  "Covallen",
+  "Cove",
+  "Dauphin",
+  "Duncannon",
+  "Durward",
+  "Elizabethville",
+  "Ellendale Forge",
+  "Elliottsburg",
+  "Fort Hunter",
+  "Halifax",
+  "Harrisburg",
+  "Hawk",
+  "Heckton",
+  "Hoffman",
+  "Hummelstown",
+  "Inglenook",
+  "Iroquois",
+  "Juniata Bridge",
+  "Lemoyne",
+  "Lenkers",
+  "Linglestown",
+  "Liverpool",
+  "Loshs Run",
+  "Loyalton",
+  "Lucknow",
+  "Lykens",
+  "Mahantango",
+  "Marysville",
+  "McClellan",
+  "Millersburg",
+  "Millerstown Sta.",
+  "New Bloomfield",
+  "Newport",
+  "Old Ferry",
+  "Paxtang",
+  "Perdix",
+  "Rockville",
+  "Roddy",
+  "Rutherford",
+  "Short Mountain",
+  "Speeceville",
+  "Stone Glen",
+  "Sulphur Spring",
+  "Thompsontown",
+  "Weaver",
+  "Woodside"
+ ],
+ "edges": [
+  {
+   "a": "Thompsontown",
+   "b": "Durward",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Durward",
+   "b": "Millerstown Sta.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "station labelled 'Sta.' opposite Millerstown"
+  },
+  {
+   "a": "Millerstown Sta.",
+   "b": "Old Ferry",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Old Ferry",
+   "b": "Newport",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Newport",
+   "b": "Bailey",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Bailey",
+   "b": "Iroquois",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Iroquois",
+   "b": "Loshs Run",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Loshs Run",
+   "b": "Aqueduct",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "label 'Aqueduct or Logania P.O.'"
+  },
+  {
+   "a": "Aqueduct",
+   "b": "Juniata Bridge",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "unlabelled-looking station at Juniata mouth; 'Juniata Bridge' label nearby is ambiguous"
+  },
+  {
+   "a": "Juniata Bridge",
+   "b": "Duncannon",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Duncannon",
+   "b": "Covallen",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Covallen",
+   "b": "Cove",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Cove",
+   "b": "Perdix",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Perdix",
+   "b": "Marysville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Marysville",
+   "b": "Rockville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "line crosses Susquehanna (Rockville bridge)"
+  },
+  {
+   "a": "Marysville",
+   "b": "Lemoyne",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "line down west bank past Enola/West Fairview; intermediate stations unresolved"
+  },
+  {
+   "a": "Mahantango",
+   "b": "Liverpool",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "station 'Mahantango or Paxton P.O.' on east bank"
+  },
+  {
+   "a": "Liverpool",
+   "b": "Millersburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "east-bank Liverpool station"
+  },
+  {
+   "a": "Millersburg",
+   "b": "McClellan",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "McClellan",
+   "b": "Halifax",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Halifax",
+   "b": "Inglenook",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Inglenook",
+   "b": "Clarks Ferry",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Clarks Ferry",
+   "b": "Speeceville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Speeceville",
+   "b": "Dauphin",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Dauphin",
+   "b": "Heckton",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "label partly hidden under red 131"
+  },
+  {
+   "a": "Heckton",
+   "b": "Fort Hunter",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Fort Hunter",
+   "b": "Rockville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Rockville",
+   "b": "Lucknow",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Lucknow",
+   "b": "Harrisburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Millersburg",
+   "b": "Woodside",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Woodside",
+   "b": "Lenkers",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Lenkers",
+   "b": "Hawk",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Hawk",
+   "b": "Elizabethville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Elizabethville",
+   "b": "Loyalton",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Loyalton",
+   "b": "Lykens",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Lykens",
+   "b": "Short Mountain",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "'Short Mountain (Wiconisco P.O.)'"
+  },
+  {
+   "a": "Lykens",
+   "b": "Short Mountain",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line leaves Lykens eastward close to Short Mountain station"
+  },
+  {
+   "a": "Dauphin",
+   "b": "Stone Glen",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high",
+   "note": "PH. (Phila. & Reading)"
+  },
+  {
+   "a": "Stone Glen",
+   "b": "Ellendale Forge",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Elliottsburg",
+   "b": "Bloomfield Jc.",
+   "mode": "steam",
+   "rr_number": "164",
+   "confidence": "low",
+   "note": "Elliottsburg off tile to west"
+  },
+  {
+   "a": "Bloomfield Jc.",
+   "b": "New Bloomfield",
+   "mode": "steam",
+   "rr_number": "164",
+   "confidence": "high"
+  },
+  {
+   "a": "New Bloomfield",
+   "b": "Hoffman",
+   "mode": "steam",
+   "rr_number": "164",
+   "confidence": "low",
+   "note": "one unlabelled station circle between"
+  },
+  {
+   "a": "Hoffman",
+   "b": "Roddy",
+   "mode": "steam",
+   "rr_number": "164",
+   "confidence": "high"
+  },
+  {
+   "a": "Roddy",
+   "b": "Weaver",
+   "mode": "steam",
+   "rr_number": "164",
+   "confidence": "high"
+  },
+  {
+   "a": "Weaver",
+   "b": "Sulphur Spring",
+   "mode": "steam",
+   "rr_number": "164",
+   "confidence": "high"
+  },
+  {
+   "a": "Sulphur Spring",
+   "b": "Duncannon",
+   "mode": "steam",
+   "rr_number": "164",
+   "confidence": "low",
+   "note": "one unlabelled station circle between"
+  },
+  {
+   "a": "Harrisburg",
+   "b": "Paxtang",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "crowded; black lines east of Harrisburg hard to separate"
+  },
+  {
+   "a": "Paxtang",
+   "b": "Rutherford",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "station near 'Boyd' label lies between"
+  },
+  {
+   "a": "Rutherford",
+   "b": "Hummelstown",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high",
+   "note": "R. line"
+  },
+  {
+   "a": "Harrisburg",
+   "b": "Rockville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Harrisburg",
+   "b": "Linglestown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Harrisburg",
+   "b": "Lemoyne",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "across Susquehanna"
+  },
+  {
+   "a": "Harrisburg",
+   "b": "Paxtang",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Paxtang",
+   "b": "Hummelstown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "runs alongside Reading line near Rutherford Heights"
+  },
+  {
+   "a": "Lemoyne",
+   "b": "Marysville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line up west bank via Enola/West Fairview; northern end near Marysville"
+  }
+ ]
+}

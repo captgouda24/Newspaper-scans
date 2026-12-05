@@ -1,0 +1,371 @@
+{
+ "tile_id": "rm1924e_r3c0",
+ "map_id": "rm1924_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Altenwald",
+  "Aqua",
+  "Aram",
+  "Arendtsville",
+  "Biglerville",
+  "Blackgap",
+  "Blue Ridge Summit",
+  "Brookside",
+  "Buena Vista Spring",
+  "Bullinger",
+  "Caledonia",
+  "Cashtown",
+  "Catoctin",
+  "Charmian",
+  "Currens",
+  "Duffield",
+  "East Fayetteville",
+  "Edgemont",
+  "Elbrook",
+  "Emmitsburg",
+  "Fairfield",
+  "Fairfield Sta.",
+  "Fairplay",
+  "Fayetteville",
+  "Five Forks",
+  "Fountain Dale",
+  "Gettysburg",
+  "Goldenville",
+  "Graeffenburg",
+  "Greenstone",
+  "Guilford",
+  "Highfield",
+  "Jacks Mountain",
+  "Ledy",
+  "Marie Furnace",
+  "McKnightstown",
+  "McKnightstown Sta.",
+  "Midvale",
+  "Mont Alto",
+  "Mont Alto Park",
+  "Mt. Union",
+  "Mummasburg",
+  "Nunnery",
+  "Orrtanna",
+  "Penmar",
+  "Pond Bank",
+  "Quincy",
+  "Quinsonia",
+  "Roadside",
+  "Rocky Ridge",
+  "Rouzerville",
+  "Seven Stars",
+  "South Mountain",
+  "Stonehedge",
+  "Table Rock",
+  "Thurmont",
+  "Tomstown",
+  "Virginia Mills",
+  "Waynesboro",
+  "Woodstock",
+  "Zora"
+ ],
+ "edges": [
+  {
+   "a": "Brookside",
+   "b": "Woodstock",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "unlabelled station circle between them (possibly Stonehedge)"
+  },
+  {
+   "a": "Woodstock",
+   "b": "Fayetteville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Fayetteville",
+   "b": "East Fayetteville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "East Fayetteville",
+   "b": "Pond Bank",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Pond Bank",
+   "b": "Ledy",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Ledy",
+   "b": "Mont Alto",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Ledy",
+   "b": "Mont Alto Park",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "short spur"
+  },
+  {
+   "a": "Mont Alto",
+   "b": "Quincy",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Quincy",
+   "b": "Waynesboro",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "station circle just N of Waynesboro sits beside 'Nunnery' label; may be Nunnery"
+  },
+  {
+   "a": "Guilford",
+   "b": "Altenwald",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Altenwald",
+   "b": "Quinsonia",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Quinsonia",
+   "b": "Elbrook",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Elbrook",
+   "b": "Five Forks",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Five Forks",
+   "b": "Waynesboro",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "low",
+   "note": "passes Nunnery label and joins at the Bullinger/Waynesboro circle"
+  },
+  {
+   "a": "Waynesboro",
+   "b": "Midvale",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "low",
+   "note": "junction south of Waynesboro is crowded"
+  },
+  {
+   "a": "Midvale",
+   "b": "Edgemont",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "line labelled PA."
+  },
+  {
+   "a": "Edgemont",
+   "b": "Penmar",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high",
+   "note": "labelled MARY."
+  },
+  {
+   "a": "Penmar",
+   "b": "Highfield",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Highfield",
+   "b": "Blue Ridge Summit",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Blue Ridge Summit",
+   "b": "Greenstone",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "low",
+   "note": "Charmian label also near this circle"
+  },
+  {
+   "a": "Greenstone",
+   "b": "Fountain Dale",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "low"
+  },
+  {
+   "a": "Fountain Dale",
+   "b": "Jacks Mountain",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "low"
+  },
+  {
+   "a": "Jacks Mountain",
+   "b": "Marie Furnace",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Marie Furnace",
+   "b": "Fairfield Sta.",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Fairfield Sta.",
+   "b": "Virginia Mills",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Virginia Mills",
+   "b": "Orrtanna",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Orrtanna",
+   "b": "McKnightstown Sta.",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "McKnightstown Sta.",
+   "b": "Seven Stars",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Seven Stars",
+   "b": "Gettysburg",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high",
+   "note": "labelled MARY."
+  },
+  {
+   "a": "Gettysburg",
+   "b": "Goldenville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high",
+   "note": "P. & R.; Goldenville label lies just east of tile edge"
+  },
+  {
+   "a": "Goldenville",
+   "b": "Table Rock",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Highfield",
+   "b": "Thurmont",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "labelled WEST."
+  },
+  {
+   "a": "Thurmont",
+   "b": "Rocky Ridge",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Thurmont",
+   "b": "Catoctin",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rocky Ridge",
+   "b": "Emmitsburg",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "labelled E. R. R."
+  },
+  {
+   "a": "Stonehedge",
+   "b": "Fayetteville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fayetteville",
+   "b": "Mt. Union",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Mt. Union",
+   "b": "Caledonia",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "terminus at Caledonia"
+  },
+  {
+   "a": "Waynesboro",
+   "b": "Rouzerville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rouzerville",
+   "b": "Buena Vista Spring",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Buena Vista Spring",
+   "b": "Penmar",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line ends between Penmar, Highfield and Blue Ridge Summit"
+  }
+ ]
+}

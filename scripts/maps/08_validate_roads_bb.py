@@ -5,9 +5,9 @@ Recall: map graph connects the pair (a) directly or (b) by a path whose printed 
 Mileage agreement on direct edges; surface cross-tab (map class vs Blue Book class on the same span).
 Usage: python scripts/maps/08_validate_roads_bb.py <map_edges.csv> <bb_edges.csv> <bb_places.csv> <out_prefix>"""
 import sys, json, numpy as np, pandas as pd, networkx as nx
-sys.path.insert(0, "scripts/maps"); from geo import RANK
+sys.path.insert(0, "scripts/maps"); from geo import RANK, harmonize
 ME = pd.read_csv(sys.argv[1]); BE = pd.read_csv(sys.argv[2]); BP = pd.read_csv(sys.argv[3]); out = sys.argv[4]
-ME = ME.dropna(subset=["gnis_a", "gnis_b"]); ME[["gnis_a", "gnis_b"]] = ME[["gnis_a", "gnis_b"]].astype(int)
+ME = ME.dropna(subset=["gnis_a", "gnis_b"]); ME["surface"] = ME.surface.map(harmonize); ME[["gnis_a", "gnis_b"]] = ME[["gnis_a", "gnis_b"]].astype(int)
 Gm = nx.Graph()
 for _, e in ME.iterrows():
     w = e.road_mi if pd.notna(e.road_mi) else e.crow_mi * 1.15
@@ -53,6 +53,9 @@ summ = dict(reference_pairs=len(R), recall_direct=round(R.map_direct.mean(), 3),
 s = R.dropna(subset=["bb_surface_1920", "map_surface_1926"])
 s = s[s.map_surface_1926 != "unclear"]
 summ["surface_pairs"] = len(s)
-summ["map1926_rank_ge_bb1920"] = round(float((s.map_surface_1926.map(RANK) >= s.bb_surface_1920.map(RANK)).mean()), 3) if len(s) else None
+summ["map_rank_ge_bb"] = round(float((s.map_surface_1926.map(RANK) >= s.bb_surface_1920.map(RANK)).mean()), 3) if len(s) else None
+imp = lambda v: v in ("concrete", "hard_surfaced", "macadam_gravel", "improved")
+sb = s[s.bb_surface_1920 != "under_construction"]
+summ["improved_binary_agreement"] = round(float((sb.bb_surface_1920.map(imp) == sb.map_surface_1926.map(imp)).mean()), 3) if len(sb) else None
 summ["surface_crosstab"] = pd.crosstab(s.bb_surface_1920, s.map_surface_1926).to_dict()
 json.dump(summ, open(out + "_summary.json", "w"), indent=1); print(json.dumps(summ, indent=1)); print(R.to_string())

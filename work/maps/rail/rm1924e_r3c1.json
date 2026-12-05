@@ -1,0 +1,582 @@
+{
+ "tile_id": "rm1924e_r3c1",
+ "map_id": "rm1924_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Abbottstown",
+  "Bair",
+  "Bandanna",
+  "Berlin Jc.",
+  "Biglerville",
+  "Bittinger",
+  "Black Rock",
+  "Bonnair",
+  "Botts",
+  "Brillhart",
+  "Brodbecks",
+  "Brush Run",
+  "Cedarridge",
+  "Centennial",
+  "Codorus",
+  "Cold Spring",
+  "East Berlin",
+  "Ebbvale",
+  "Edgegrove",
+  "Fiscal",
+  "Gettysburg",
+  "Gitts Run",
+  "Glatfelters",
+  "Glen Rock",
+  "Glenville",
+  "Goldenville",
+  "Granite",
+  "Graybill",
+  "Greenmount",
+  "Guldens",
+  "Hampton",
+  "Hanover",
+  "Hanover Jc.",
+  "Heidlersburg",
+  "Heller",
+  "Hobart",
+  "Hokes",
+  "Hunterstown",
+  "Intersection",
+  "Irishtown",
+  "Iron Ridge",
+  "Jacobs Mills",
+  "Jacobus",
+  "Keymar",
+  "Kingsdale",
+  "Labott",
+  "Larue",
+  "Lefevre",
+  "Lineboro",
+  "Littlestown",
+  "Marburg",
+  "Martin",
+  "McSherry",
+  "McSherrystown",
+  "Menges Mills",
+  "Mummasburg",
+  "Naces",
+  "Nashville",
+  "Neiman",
+  "New Freedom",
+  "New Oxford",
+  "New Salem",
+  "Newchester",
+  "Pentland",
+  "Plainview",
+  "Porters",
+  "Raubenstine",
+  "Redland",
+  "Round Top",
+  "Seitz",
+  "Sells Sta.",
+  "Shrewsbury",
+  "Sinsheim",
+  "Smiths Sta.",
+  "Smyser",
+  "Spring Grove",
+  "Stiltz",
+  "Strickhousers",
+  "Swam",
+  "Table Rock",
+  "Thomasville",
+  "Union Bridge",
+  "Valley Jc.",
+  "Westminster",
+  "Wiota",
+  "York",
+  "Ziegler"
+ ],
+ "edges": [
+  {
+   "a": "Gettysburg",
+   "b": "Goldenville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Goldenville",
+   "b": "Table Rock",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Table Rock",
+   "b": "Biglerville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Gettysburg",
+   "b": "Round Top",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "branch to Round Top; number not printed on it"
+  },
+  {
+   "a": "Gettysburg",
+   "b": "Granite",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Granite",
+   "b": "Guldens",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "low",
+   "note": "circle between Granite and Brush Run assumed to be Guldens"
+  },
+  {
+   "a": "Guldens",
+   "b": "Brush Run",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "low"
+  },
+  {
+   "a": "Brush Run",
+   "b": "New Oxford",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "New Oxford",
+   "b": "Berlin Jc.",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Berlin Jc.",
+   "b": "Hanover",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high",
+   "note": "unlabelled circle near 'Jc.' between them"
+  },
+  {
+   "a": "Hanover",
+   "b": "Smiths Sta.",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Smiths Sta.",
+   "b": "Porters",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Porters",
+   "b": "Valley Jc.",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Porters",
+   "b": "Spring Grove",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "low",
+   "note": "crowded crossing of lines north of Porters"
+  },
+  {
+   "a": "Spring Grove",
+   "b": "Nashville",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Nashville",
+   "b": "Thomasville",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Thomasville",
+   "b": "Botts",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "low"
+  },
+  {
+   "a": "Valley Jc.",
+   "b": "Codorus",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Codorus",
+   "b": "Cold Spring",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Cold Spring",
+   "b": "Strickhousers",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Strickhousers",
+   "b": "Hanover Jc.",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Valley Jc.",
+   "b": "Sinsheim",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Sinsheim",
+   "b": "Pentland",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Pentland",
+   "b": "Brodbecks",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Brodbecks",
+   "b": "Glenville",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Glenville",
+   "b": "Hokes",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Hokes",
+   "b": "Intersection",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Intersection",
+   "b": "Black Rock",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Black Rock",
+   "b": "Ebbvale",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high",
+   "note": "labelled W'N MD."
+  },
+  {
+   "a": "Intersection",
+   "b": "Lineboro",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "East Berlin",
+   "b": "Abbottstown",
+   "mode": "steam",
+   "rr_number": "45",
+   "confidence": "high"
+  },
+  {
+   "a": "Abbottstown",
+   "b": "Berlin Jc.",
+   "mode": "steam",
+   "rr_number": "45",
+   "confidence": "high"
+  },
+  {
+   "a": "Hanover",
+   "b": "McSherry",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "McSherry",
+   "b": "Sells Sta.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Sells Sta.",
+   "b": "Lefevre",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Lefevre",
+   "b": "Littlestown",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Littlestown",
+   "b": "Kingsdale",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Kingsdale",
+   "b": "Keymar",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "labelled PA."
+  },
+  {
+   "a": "Keymar",
+   "b": "Union Bridge",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "MARY. line at bottom edge"
+  },
+  {
+   "a": "Hanover",
+   "b": "Gitts Run",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Gitts Run",
+   "b": "Jacobs Mills",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Jacobs Mills",
+   "b": "Iron Ridge",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Iron Ridge",
+   "b": "Menges Mills",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Menges Mills",
+   "b": "Spring Grove",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Spring Grove",
+   "b": "Martin",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Martin",
+   "b": "Bair",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Bair",
+   "b": "Graybill",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Brillhart",
+   "b": "Glatfelters",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Glatfelters",
+   "b": "Smyser",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "Smyser or Seven Valleys P.O."
+  },
+  {
+   "a": "Smyser",
+   "b": "Hanover Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Hanover Jc.",
+   "b": "Larue",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Larue",
+   "b": "Glen Rock",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Glen Rock",
+   "b": "Seitz",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Seitz",
+   "b": "Shrewsbury",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "Shrewsbury or Railroad P.O."
+  },
+  {
+   "a": "Shrewsbury",
+   "b": "New Freedom",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Littlestown",
+   "b": "Lefevre",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lefevre",
+   "b": "Sells Sta.",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Sells Sta.",
+   "b": "McSherrystown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McSherrystown",
+   "b": "Hanover",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McSherrystown",
+   "b": "Bittinger",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "short red spur from an unlabelled circle E of McSherrystown, past Edgegrove"
+  },
+  {
+   "a": "Hanover",
+   "b": "Gitts Run",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gitts Run",
+   "b": "Jacobs Mills",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Jacobs Mills",
+   "b": "Iron Ridge",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Iron Ridge",
+   "b": "Menges Mills",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Menges Mills",
+   "b": "Spring Grove",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Spring Grove",
+   "b": "Martin",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Martin",
+   "b": "Bair",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bair",
+   "b": "Graybill",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  }
+ ]
+}
