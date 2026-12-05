@@ -1,0 +1,47 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn86063790_19151125_e1_p102_002",
+ "lccn": "sn86063790",
+ "pub_date": "1915-11-25",
+ "page_seq": 102,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": null,
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "brand": null,
+   "branded": false,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": 2000,
+   "discount_text": null,
+   "legible": "yes",
+   "priced": true,
+   "text": "$20.00 Chinchilla Overcoats ... Cotton Carnival price $13.75",
+   "product": "overcoats, chinchilla",
+   "price_text": "$13.75",
+   "price_cents": 1375
+  }
+ ],
+ "rates": [],
+ "notes": "Box holds one section of a larger 'Cotton Carnival' ad; advertiser name not in box.",
+ "transcriber": {
+  "who": "Claude pilot A",
+  "model_note": "Claude Opus 5.5 (claude-opus-5-5)",
+  "zoom_used": false
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn93067669_19150115_e1_p990_000",
+ "lccn": "sn93067669",
+ "pub_date": "1915-01-15",
+ "page_seq": 990,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "The Shur-Fit Optical Company",
+  "address_text": "310 South Main Street, Ground Floor. Three Doors Below Kress' Ten Cent Store.",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": "Begins Saturday, Jan. 16, and Ends Jan. 23",
+ "items": [
+  {
+   "brand": null,
+   "branded": false,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": 600,
+   "discount_text": null,
+   "legible": "yes",
+   "priced": true,
+   "text": "Solid Gold-Filled Spectacles ... $6.00, $6.50, $7.00, $7.50 and $8.00 Glasses ONLY $3.40",
+   "product": "spectacles, gold-filled",
+   "price_text": "$3.40",
+   "price_cents": 340
+  },
+  {
+   "brand": null,
+   "branded": false,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "priced": true,
+   "text": "we will examine your eyes absolutely FREE of charge",
+   "product": "eye examination",
+   "price_text": "FREE",
+   "price_cents": 0
+  }
+ ],
+ "rates": [],
+ "notes": "Former prices '$6.00, $6.50, $7.00, $7.50 and $8.00 Glasses' all sold at $3.40; regular_price_cents holds the lowest ($6.00). 'Save from $2.60 to $4.60'. Eye examination printed as FREE -> priced with price_cents 0. Dr. I. M. Israelson, Optometrist. Box bottom touches the next ad.",
+ "transcriber": {
+  "who": "Claude pilot A",
+  "model_note": "Claude Opus 5.5 (claude-opus-5-5)",
+  "zoom_used": false
+ }
+}

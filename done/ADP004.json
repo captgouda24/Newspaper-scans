@@ -1,0 +1,11 @@
+{
+ "task_id": "ADP004",
+ "type": "ads_transcribe",
+ "who": "Claude pilot A",
+ "claimed_at": "2026-12-05T17:20:20.280361+00:00",
+ "done_at": "2026-12-05T17:25:45.057022+00:00",
+ "session": "a9f684a2-a7d3-5f12-973a-c626433ac8e8",
+ "main_commit": "69412d688d770da20dd22a21f7beb6a4e872fd98",
+ "items": 25,
+ "notes": "Done under v2 (params instructions_version=v2). METHOD BUG (same as ADP016): fetch_crops.py '!2000,2000' makes tile.loc.gov upscale regions smaller than 2000px native into unreadable blur; crops fetched with a local patched copy requesting 'full' at native size; zooms done as local enlargements. Judgement calls: interest rates (4 per cent on deposits) treated as unpriced; 'FREE' items priced with price_cents 0; premiums with purchase recorded unpriced; Ford freight 'to Olar $40.33 on each style' in rates with mode 'other' (mode not printed); C.N.&L. excursion fares recorded as round_trip (return next day implied, not stated); 'Little Mountain 9:25, 9:33, 75c' possibly missing a station; mixed-brand lots brand null; one box (Palmetto Drug) contains a second ad (E. J. Dancy, Tailor) whose items are included with his name in text; Opening-sale column ad cut off with no advertiser name; Osborne & Pearson ad torn at right (one price null); Edwards & Darsey boys' shoes regular value too faint -> null; silk skirts printed both $3.98 and $3.95."
+}

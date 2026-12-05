@@ -1,0 +1,81 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn86063790_19200129_e1_p463_001",
+ "lccn": "sn86063790",
+ "pub_date": "1920-01-29",
+ "page_seq": 463,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "The Cotton Oil Company",
+  "address_text": null,
+  "town": "Bamberg",
+  "state": "S. C.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "brand": "Benthall",
+   "branded": true,
+   "price_high_cents": 52500,
+   "is_range": true,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": "f. o. b. Suffolk, Va.",
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "priced": true,
+   "text": "Price of Machine Complete, $475 to $525, f. o. b. Suffolk, Va.",
+   "product": "peanut picker",
+   "price_text": "$475 to $525",
+   "price_cents": 47500
+  },
+  {
+   "brand": null,
+   "branded": false,
+   "price_high_cents": 30850,
+   "is_range": true,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": "6 h. p. and 7 h. p.",
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "priced": true,
+   "text": "6 h. p. and 7 h. p. Kerosene and Gasoline Portable Engines at prices from $260 to $308.50",
+   "product": "engines, portable kerosene and gasoline",
+   "price_text": "from $260 to $308.50",
+   "price_cents": 26000
+  },
+  {
+   "brand": null,
+   "branded": false,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes",
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "text": "Hand Peanut Shellers",
+   "product": "peanut shellers, hand"
+  }
+ ],
+ "rates": [],
+ "notes": "Distributors of the Benthall peanut picker. Picker price f.o.b. Suffolk, Va. 'Ray-bestos' friction clutch pulley is a component, not a separate item.",
+ "transcriber": {
+  "who": "Claude pilot A",
+  "model_note": "Claude Opus 5.5 (claude-opus-5-5)",
+  "zoom_used": false
+ }
+}
