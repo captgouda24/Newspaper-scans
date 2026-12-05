@@ -50,3 +50,13 @@ Several prices on one line, worth/value prices, FREE, gifts with purchase, inter
 - Comparison prices the advertiser is not offering (competitor's price, old cotton price): not items.
 - "Usually about $1.50": price_cents null.
 - Per acre, subscription to a fixed date: unit other. Price repeated on continuation lines: one item.
+
+## From worker J (ADP019)
+- Rents with no printed period: unit null. Broken last digits "10.0?": price_cents null.
+- Former price missing its decimal point ("$750" for $7.50): regular price null; paired sale and former prices in printed order.
+- "Never sold for less than $X", "made to sell for $X", "sold everywhere for $X": regular prices. (Differs from worker B, who left "never sold under 15c" null. OPEN.)
+- Street-car fare: passenger, mode interurban.
+- "Saving of $25 to $50" with no price: priced, discount_text, price_cents null.
+- "Three months for $5.00": qty 3, unit month.
+- Free admission for contest winners: unpriced, condition in discount_text.
+- Store in two towns: branch_or_chain true, town null, both addresses in address_text.
