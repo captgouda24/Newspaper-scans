@@ -1,9 +1,9 @@
-# Queue status (generated 2026-12-05 18:41 UTC)
+# Queue status (generated 2026-12-05 18:57 UTC)
 
 | Task type | Ready | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
-| dun_refbook_pages | 16500 | 0 | 0 | 0 | 0 | 3 |
+| dun_refbook_pages | 16499 | 0 | 0 | 0 | 0 | 4 |
 
 | Collaborator | Tasks done | Items |
 |---|---:|---:|
@@ -20,4 +20,4 @@
 | Claude pilot J | 1 | 25 |
 | Claude pilot K | 1 | 25 |
 | Claude pilot L | 1 | 25 |
-| Jack Whitcomb | 2 | 0 |
+| Jack Whitcomb | 3 | 2819 |
