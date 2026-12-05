@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn84025841_19220128_e1_p26_009",
+ "lccn": "sn84025841",
+ "pub_date": "1922-01-28",
+ "page_seq": 26,
+ "legible": "yes",
+ "cut_off": true,
+ "ad_kind": "mail_order",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "The Star Hair Grower, Mfs.",
+  "address_text": "Box 812.",
+  "town": "Greensboro",
+  "state": "N. C.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "The Star Hair Grower ... Sells for 25cts. per Box ... Send 25cts for Full Size Box.",
+   "product": "hair dressing and grower",
+   "brand": "The Star Hair Grower",
+   "branded": true,
+   "priced": true,
+   "price_text": "25cts. per Box",
+   "price_cents": 25,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "box",
+   "size_text": "Full Size Box",
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "If you wish to be an Agent, send $1.00 and we will send you a Full Supply ... also Agent's Terms",
+   "product": "agent's supply of hair grower",
+   "brand": "The Star Hair Grower",
+   "branded": true,
+   "priced": true,
+   "price_text": "$1.00",
+   "price_cents": 100,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "set",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Detector box clips the top/left of the headline ('...he Star Hair Grower.'). Order by money order -> mail_order. Also recruits agents ('One thousand agents wanted'); the $1.00 agent's full supply recorded as a priced item.",
+ "transcriber": {
+  "who": "Claude pilot H",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

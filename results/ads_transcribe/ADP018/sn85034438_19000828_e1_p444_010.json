@@ -1,0 +1,47 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn85034438_19000828_e1_p444_010",
+ "lccn": "sn85034438",
+ "pub_date": "1900-08-28",
+ "page_seq": 444,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "bank_finance",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Scott & Stringfellow",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Virginia-Carolina Chemical 8 Per Cent. Preferred Stock at present market prices pays 7 1-2 per cent. net to the investor.",
+   "product": "preferred stock",
+   "brand": "Virginia-Carolina Chemical",
+   "branded": true,
+   "priced": true,
+   "price_text": "pays 7 1-2 per cent. net to the investor",
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Bankers and brokers, members New York Stock Exchange. Yield '7 1-2 per cent. net' recorded as a non-discount percentage (priced, price_cents null, unit other); '8 Per Cent.' is the stock's name/coupon. Issuer Virginia-Carolina Chemical recorded as brand.",
+ "transcriber": {
+  "who": "Claude pilot H",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

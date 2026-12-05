@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn83045830_19100720_e1_p111_008",
+ "lccn": "sn83045830",
+ "pub_date": "1910-07-20",
+ "page_seq": 111,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Kaufman's",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Foulard Silks ... 23 inches wide. These Silks are regular 85c value ....50c",
+   "product": "silk, foulard",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "50c",
+   "price_cents": 50,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": null,
+   "size_text": "23 inches wide",
+   "regular_price_cents": 85,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "27-inch Pongee Silks ... worth 75c per yard, 39c",
+   "product": "silk, pongee",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "39c",
+   "price_cents": 39,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "yd",
+   "size_text": "27-inch",
+   "regular_price_cents": 75,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Advertiser printed as KAUFMAN'S, Hampton's Best Store; signed Chas. S. Kaufman. Foulard 50c has no unit printed (left null). Pongee: 'per yard' is printed with the worth price; applied yd to the 39c sale price too.",
+ "transcriber": {
+  "who": "Claude pilot H",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

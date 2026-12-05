@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn83045830_19100406_e1_p966_012",
+ "lccn": "sn83045830",
+ "pub_date": "1910-04-06",
+ "page_seq": 966,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Capital Dry Goods House",
+  "address_text": "2910-2912 Washington Avenue",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "27 inch fancy lawns ... usually sells for 10c yard. Special 8c yard",
+   "product": "lawn, fancy figured",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "Special 8c yard",
+   "price_cents": 8,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "yd",
+   "size_text": "27 inch",
+   "regular_price_cents": 10,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Fine quality batiste lawn--30 inches wide ... 15c value. Special, 12 1/2c yard",
+   "product": "lawn, batiste",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "Special, 12 1/2c yard",
+   "price_cents": 12.5,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "yd",
+   "size_text": "30 inches wide",
+   "regular_price_cents": 15,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "",
+ "transcriber": {
+  "who": "Claude pilot H",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

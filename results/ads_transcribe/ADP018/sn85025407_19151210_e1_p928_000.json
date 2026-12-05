@@ -1,0 +1,47 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn85025407_19151210_e1_p928_000",
+ "lccn": "sn85025407",
+ "pub_date": "1915-12-10",
+ "page_seq": 928,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "mail_order",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": "Hochschild, Kohn & Co.",
+  "address_text": "Howard and Lexington Streets",
+  "town": "Baltimore",
+  "state": "Md.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "your purchases will be delivered to you by Parcel Post, without a cent of additional expense",
+   "product": "parcel post delivery",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": "free on purchases from 1c to $5.00 within the First and Second Zones; purchases of $5.00 or over sent anywhere within the United States",
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Reissued-batch crop checked: shows the Hochschild, Kohn & Co. ad matching the OCR (a fold/crease runs down the scan but text is readable). Department store promoting shop-by-mail -> mail_order. Free parcel-post delivery is conditional on purchase, so recorded as unpriced with the condition in discount_text (like a gift with purchase). No goods named.",
+ "transcriber": {
+  "who": "Claude pilot H",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

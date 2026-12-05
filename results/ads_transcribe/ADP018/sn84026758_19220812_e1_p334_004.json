@@ -1,0 +1,81 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn84026758_19220812_e1_p334_004",
+ "lccn": "sn84026758",
+ "pub_date": "1922-08-12",
+ "page_seq": 334,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "entertainment",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Reno Stock Company",
+  "address_text": null,
+  "town": "Stockton",
+  "state": "Md.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": "Six Nights Starts Mon. Aug. 14",
+ "items": [
+  {
+   "text": "Popular Plays ... Prices, 25c. ... Including the war tax.",
+   "product": "theatre admission",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "25c.",
+   "price_cents": 25,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Popular Plays ... Prices, ... 35c. Including the war tax.",
+   "product": "theatre admission",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "35c.",
+   "price_cents": 35,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Singing and Dancing Vaudeville Between the Acts of Every Play.",
+   "product": "vaudeville",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Reissued-batch crop checked: shows the Reno Stock Company ad matching the OCR. 'Prices, 25c. and 35c. Including the war tax.' -> two admission items (seat class not printed). First play 'a Dixie Rose' not itemized separately.",
+ "transcriber": {
+  "who": "Claude pilot H",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

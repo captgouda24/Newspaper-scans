@@ -1,0 +1,11 @@
+{
+ "task_id": "ADP018",
+ "type": "ads_transcribe",
+ "who": "Claude pilot H",
+ "claimed_at": "2026-12-05T18:03:48.611829+00:00",
+ "done_at": "2026-12-05T18:13:26.159214+00:00",
+ "session": "a9f684a2-a7d3-5f12-973a-c626433ac8e8",
+ "main_commit": "dd6a23cf98c46c7f7a58d9e39dda470305d7db4c",
+ "items": 25,
+ "notes": "25 ads, 154 items (114 priced), 0 rates. All 4 reissued-batch crops (mdu_denton x3, mdu_easton x1) checked and show the right ads. Interpretations: 'X and up'/'per day and up' -> price_cents=X, not range; 'Cost $X' on real estate (former cost) -> regular_price_cents; grist mill with only 'Cost $2,700.00' treated as worth-only (priced, cents null); vague 'at cost'/'bargain prices'/'greatly reduced' -> unpriced; 'half of former prices' and '20c. on the dollar' -> discount_text; 'gratis' fashion plates -> FREE; conditional free delivery (parcel post) and premiums -> unpriced with discount_text; hotel per day and per half cord -> unit other; one price covering two products (bags and rolls; tooth paste or powder) -> one priced item each. Blotted digits recorded with ? (Sears violin regular $?.00; dentist street number ?02). Advertiser of Jurgens ad has an unclear flourish before SON. Large real-estate prices re-checked at zoom."
+}

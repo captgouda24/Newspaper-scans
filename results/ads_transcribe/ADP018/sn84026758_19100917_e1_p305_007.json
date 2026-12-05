@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn84026758_19100917_e1_p305_007",
+ "lccn": "sn84026758",
+ "pub_date": "1910-09-17",
+ "page_seq": 305,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "services",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Windsor Hotel",
+  "address_text": "on Filbert Street, midway between Broad Street Station and Reading Terminal",
+  "town": "Philadelphia",
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "European, $1.00 per day and up",
+   "product": "hotel room, European plan",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$1.00 per day and up",
+   "price_cents": 100,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "American, $2.50 per day and up",
+   "product": "hotel room and board, American plan",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$2.50 per day and up",
+   "price_cents": 250,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Reissued-batch crop checked: it shows the Windsor Hotel ad matching the OCR. W. T. Brubaker, Manager. Rates are 'per day and up': unit 'other' (no 'day' unit in the list), price_cents = low end, not a range.",
+ "transcriber": {
+  "who": "Claude pilot H",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": true
+ }
+}

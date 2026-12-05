@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn85026941_19000629_e1_p111_008",
+ "lccn": "sn85026941",
+ "pub_date": "1900-06-29",
+ "page_seq": 111,
+ "legible": "partly",
+ "cut_off": false,
+ "ad_kind": "mail_order",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Sears, Roebuck & Co. (Inc.)",
+  "address_text": null,
+  "town": "Chicago",
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Violin Outfit ... Genuine Stradivarius Model ... pay the express agent $3.75",
+   "product": "violin outfit (violin, bow, strings, case, rosin, instruction book)",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$3.75",
+   "price_cents": 375,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "set",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "partly"
+  },
+  {
+   "text": "one lettered fingerboard chart",
+   "product": "fingerboard chart, violin",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": "free with every order accompanied by cash in full",
+   "legible": "partly"
+  }
+ ],
+ "rates": [],
+ "notes": "Heavily inked print. 'Send 50 cents ... pay the express agent $3.75 less the 50 cent deposit, or $?.25 and express charges' -> outfit price $3.75; the second figure's first digit is blotted. 'THIS IS A REGULAR $?.00 VIOLIN': first digit blotted, so regular_price_cents null. Outfit components (Tourte model bow, extra strings, case, rosin, instruction book) are part of the one priced outfit and not itemized separately. Label in the cut partly reads 'BOWERS ... VIOLIN' (illegible, no brand recorded). Fingerboard chart is a premium with cash-in-full orders.",
+ "transcriber": {
+  "who": "Claude pilot H",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": true
+ }
+}

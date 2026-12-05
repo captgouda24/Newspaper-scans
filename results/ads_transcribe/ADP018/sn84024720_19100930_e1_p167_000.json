@@ -1,0 +1,47 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn84024720_19100930_e1_p167_000",
+ "lccn": "sn84024720",
+ "pub_date": "1910-09-30",
+ "page_seq": 167,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "mail_order",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Tom Franey",
+  "address_text": null,
+  "town": "Harrisonburg",
+  "state": "VA.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Gibson's Celebrated Rye Whiskey ... 100 proof, at $4.00 per gallon delivered",
+   "product": "whiskey, rye",
+   "brand": "Gibson's",
+   "branded": true,
+   "priced": true,
+   "price_text": "$4.00 per gallon delivered",
+   "price_cents": 400,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "gal",
+   "size_text": "100 proof",
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "'Tom Franey, Sole Agent, for Harrisonburg, Va.' self-described as 'The Largest Mail Order Whiskey House in the Valley' -> mail_order (could also be retail_store). Price is 'delivered'.",
+ "transcriber": {
+  "who": "Claude pilot H",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

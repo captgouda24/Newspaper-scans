@@ -1,0 +1,81 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn85038615_19050713_e1_p165_008",
+ "lccn": "sn85038615",
+ "pub_date": "1905-07-13",
+ "page_seq": 165,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Sydnor & Hundley Inc",
+  "address_text": "709-711-713 East Broad Street; Office Furniture Annex: 212 N. Eighth St",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Exclusive Furniture. Latest productions in all woods",
+   "product": "furniture",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "BRIDAL SUITS from $20 to $1,200",
+   "product": "bridal (bedroom) furniture suits",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "from $20 to $1,200",
+   "price_cents": 2000,
+   "price_high_cents": 120000,
+   "is_range": true,
+   "qty_for_price": 1,
+   "unit": "set",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Office Furniture Annex",
+   "product": "office furniture",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Bridal suits are bedroom furniture suites; 'from $20 to $1,200' recorded as range, unit set. Office furniture named via the annex.",
+ "transcriber": {
+  "who": "Claude pilot H",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

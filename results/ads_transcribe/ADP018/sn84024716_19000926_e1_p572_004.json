@@ -1,0 +1,47 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn84024716_19000926_e1_p572_004",
+ "lccn": "sn84024716",
+ "pub_date": "1900-09-26",
+ "page_seq": 572,
+ "legible": "partly",
+ "cut_off": false,
+ "ad_kind": "patent_medicine",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Madison Medicine Co.",
+  "address_text": null,
+  "town": null,
+  "state": "Wis.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Rocky Mountain Tea ... Price, 35 cents.",
+   "product": "tea, medicinal",
+   "brand": "Rocky Mountain Tea",
+   "branded": true,
+   "priced": true,
+   "price_text": "Price, 35 cents.",
+   "price_cents": 35,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "pkg",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Print faded/blotted. Advertiser name 'Madison' partly faded but readable; the town after 'Co.,' is blotted (looks like Madison) so town left null. 'Ask your druggist'; no local seller.",
+ "transcriber": {
+  "who": "Claude pilot H",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": true
+ }
+}
