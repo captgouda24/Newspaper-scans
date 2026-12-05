@@ -55,7 +55,7 @@ Let `W=/tmp/sb/<item_id>`, `R=<results folder from claim>`.
       Then `python3 scripts/sanborn/12_tiles.py $W/seg{s}`.
       Use the default settings: `--absorb_gray 1`, `--min_sqft 12`.
    4. **Read every tile** in `$W/seg{s}/tiles/` with the READING PROMPT below. Append the rows to `R/readings_s{s}.csv`.
-      Zoom on the original image with `13_zoom.py` (3×) whenever a label is small, crossed by lines, or uncertain. In the pilot, tile-scale reading misread at least 2 of 9 small labels.
+      Zoom on the original image with `13_zoom.py` (3×) whenever a label is small, crossed by lines, or uncertain. In the pilot, 2 of 9 zoomed labels changed and 4 were unreadable at tile scale.
    5. List the street numbers printed along every street frontage of the sheet, one per line, in `R/frontage_s{s}.txt`.
    6. **Validate:**
       ```bash
