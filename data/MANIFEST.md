@@ -16,6 +16,12 @@ GitHub: https://github.com/captgouda24/newspaper-scans (private). Large files: h
 | `data/dun/loc_ocr_jan1910v167p1_0300.json` | 45K | `0f17fe163356a775` | LoC ALTO full text, image jan1910v167p1:0300 (word-coordinates-service), retrieved 2026-12-05 | claude/dun |
 | `output/dun/handcheck/jan1910_iowa_p16_rows.csv` | 119K | `d81061dc3588e1ad` | Claude vision transcription of Jan 1910 Iowa p.16 (695 rows), hand-check sample; `scripts/dun/03_build_handcheck.py`; crops in output/dun/handcheck/crops/ | claude/dun |
 
+| `data/dun/tasks_dun_refbook_pages.csv` | 6011K | `aeabfaef8a7a1c3e` | Queue task list (16,503 tasks incl. 498 replicates), annual editions 1900-1924, US pages; `scripts/dun/07_make_tasks.py`; published to queue-state:tasks/tasks.csv by `08_publish_tasks.py` | claude/dun |
+| `data/dun/state_map/*.csv` (53 files) | 217K | per file | State of every 3rd image from LoC OCR running heads; `scripts/dun/06_edition_state_map.py` | claude/dun |
+| `data/dun/keys_ratings.csv` | 3K | `c5a5cfd1e96087a7` | Rating keys 1900/1905/1910 from IA Canadian editions (mercantileagency1900dunr, 1905dunr, 1910dunr leaf n1) | claude/dun |
+| `work/gold/dun_refbook_pages/answers/gold_rows.csv` | 20K | `a6129f2cefe1ed4a` | Calibration gold: Jan 1910 Iowa p.16 cols 1-2, 280 rows (two-pass hand check) | claude/dun, main |
+| `queue-state:results/dun_refbook_pages/Djan1910v167p1_0309R/` | ~400K | — | First completed task: 3,035 rows, Jan 1910 Iowa images 309-310 | queue-state |
+
 ## Stored on Hugging Face
 | File | Size | Source | Date |
 |---|---|---|---|
