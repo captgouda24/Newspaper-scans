@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn86069117_19100311_e1_p287_011",
+ "lccn": "sn86069117",
+ "pub_date": "1910-03-11",
+ "page_seq": 287,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "services",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "The New St. Charles Hotel",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Rates, $2 and $2.50 Per Day",
+   "product": "hotel room and board",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$2",
+   "price_cents": 200,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Rates, $2 and $2.50 Per Day",
+   "product": "hotel room and board",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$2.50",
+   "price_cents": 250,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Proprietors Mrs. Clemmie Throckmorton & Sons. 'Per day' has no unit in the vocabulary: unit 'other'. Two prices -> two items.",
+ "transcriber": {
+  "who": "Claude pilot G",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

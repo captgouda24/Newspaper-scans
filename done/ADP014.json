@@ -1,0 +1,11 @@
+{
+ "task_id": "ADP014",
+ "type": "ads_transcribe",
+ "who": "Claude pilot G",
+ "claimed_at": "2026-12-05T18:03:48.390823+00:00",
+ "done_at": "2026-12-05T18:10:39.980093+00:00",
+ "session": "a9f684a2-a7d3-5f12-973a-c626433ac8e8",
+ "main_commit": "1625fca441648c2ec0cb67487759975cba2dc1aa",
+ "items": 25,
+ "notes": "25/25 crops fetched, no failures. 171 items, 76 priced, 0 rates. Interpretations: 'per day' hotel rates and 'per term' lesson fees -> unit other (no day/term unit); 'cheap at 39c' and '$1 Purses, 50c' -> regular_price_cents; '$40 and $45 ... now $22.50' -> regular = low end; 'At Cost' -> priced true, price_cents null (vague price); 'Now Reducing Prices' with no figure -> unpriced items with discount_text; prize money ($5-$12 fiddlers' contest prizes) not recorded as prices; laundry headline $2.90 (sum of three listed services) recorded as its own item; multi-unit offers keep single-unit former price in regular_price_cents; subscription offer for another paper sold by mail -> mail_order, host-paper club offer -> other; 'without cost' almanac, 'bath rooms free to guests', 'postage paid on parcels of $1+' -> gift with purchase (unpriced). One coat price blotted -> '$?.98'. Gold Bond ad: advertiser signature cut off by box (cut_off true). Dinger Bros box holds 4 ads + 1 news item."
+}

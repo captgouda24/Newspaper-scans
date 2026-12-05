@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn86069168_19200904_e1_p387_004",
+ "lccn": "sn86069168",
+ "pub_date": "1920-09-04",
+ "page_seq": 387,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "J. H. Oldham",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Keen Kutter Kord Casings 32 x 4 at $44.00",
+   "product": "automobile tire casings",
+   "brand": "Keen Kutter Kord",
+   "branded": true,
+   "priced": true,
+   "price_text": "$44.00",
+   "price_cents": 4400,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": "32 x 4",
+   "regular_price_cents": null,
+   "discount_text": "These prices are $10.00 below present prices",
+   "legible": "yes"
+  },
+  {
+   "text": "Keen Kutter Kord Casings 34 x 4 at 45.00",
+   "product": "automobile tire casings",
+   "brand": "Keen Kutter Kord",
+   "branded": true,
+   "priced": true,
+   "price_text": "45.00",
+   "price_cents": 4500,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": "34 x 4",
+   "regular_price_cents": null,
+   "discount_text": "These prices are $10.00 below present prices",
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "'The Keen Kutter Store'. '$10.00 below present prices' kept as discount_text; regular price not computed.",
+ "transcriber": {
+  "who": "Claude pilot G",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}
