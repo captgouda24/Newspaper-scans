@@ -8,7 +8,10 @@ Pinned model: the model in work/map_shards.csv. Output: JSON per `prompts/nation
 ## Instructions
 1. Read every page image listed by `run_shard.py prepare`. Pages without a county mileage table (text, recapitulation
    tables of expenditure, etc.) are recorded in `skipped_pages` with a one-line reason.
-2. For each state table "Mileage of public roads, 1909" (including "—Continued" pages), transcribe **every county row**:
+2. For each state county table, transcribe **every county row**. In Bulletin 41 (1909) the tables are titled
+   "Mileage of public roads, 1909". In Bulletin 32 (1904) they are "Public-road mileage and expenditures in <State>
+   in 1904". Take only the mileage columns there ("Total of all public roads", "Surfaced with gravel",
+   "Surfaced with stone", ...) and ignore the tax and expenditure columns. Include "—Continued" pages. Fields:
    - `state`: the state heading printed above the table (e.g. "ALABAMA" -> "Alabama").
    - `county`: as printed (fix only obvious OCR-looking breaks; keep "De Kalb", "St. Clair").
    - `total_mi`: "Total mileage of all public roads".
