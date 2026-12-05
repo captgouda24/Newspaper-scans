@@ -1,0 +1,1158 @@
+{
+ "tile_id": "aaa1919_r2c1",
+ "map_id": "aaa1919",
+ "model": "claude-opus-5-5",
+ "prompt": "prompts/maps/map_tile_roads_v2.md",
+ "reading": "Read the legend crop (heavy = main arteries of travel, thin = other roads; no mileage printed, so all miles null) and the 4 quadrants, then enlarged crops z_a1-z_a4, z_b1-z_b4, z_c1-z_c3, z_d1-z_d4 in work/maps/shard_inputs/176/. Heavy = main_artery, hairline = other_road; middle-weight lines classed main_artery with low confidence. Wiggly lines (Sherman Creek, Conodoguinet Creek) treated as streams and skipped. The illegible place east of Shermans Dale ('Green Point'?) and unnamed dots are left out. Places cut off at tile edges kept low. Edges through unnamed junctions are noted.",
+ "places": [
+  "Ickesburg",
+  "Honey Grove",
+  "Center",
+  "Greenpark",
+  "Elliottsburg",
+  "New Bloomfield",
+  "Landisburg",
+  "Dromgold",
+  "Shermans Dale",
+  "Lebo",
+  "Sterretts Gap",
+  "Carlisle Springs",
+  "Doubling Gap",
+  "McCrea",
+  "Balfour",
+  "Carlisle",
+  "Plainfield",
+  "Newville",
+  "Mount Rock",
+  "New Kingstown",
+  "Roseglen",
+  "Duncannon",
+  "Cove",
+  "Benvenue",
+  "Clarks Ferry",
+  "Dauphin",
+  "Marysville",
+  "Lucknow",
+  "Progress",
+  "Penbrook",
+  "Lingleston",
+  "Grantville",
+  "W. Hanover",
+  "Manada Hill",
+  "Union Depot",
+  "Hershey",
+  "Paxtang",
+  "Harrisburg",
+  "Steelton",
+  "Hummelstown",
+  "Wertzville",
+  "W. Fairview",
+  "Camp Hill",
+  "Hogestown",
+  "Mechanicsburg",
+  "Trindle Spring",
+  "Shepherdstown",
+  "New Cumberland",
+  "High Spire",
+  "Middletown",
+  "Alien",
+  "Boiling Springs",
+  "Rosegarden",
+  "Lewisberry",
+  "Newberrytown",
+  "Falmouth",
+  "Bainbridge",
+  "Stoughstown",
+  "Dickinson",
+  "Walnut Bottom",
+  "Shippensburg",
+  "Mt. Holly Springs",
+  "Hunters Run",
+  "Idaville",
+  "Bendersville",
+  "Heidlersburg",
+  "Biglerville",
+  "Bowkler",
+  "Plainview",
+  "York Springs",
+  "Caledonia Park",
+  "Black Gap",
+  "Cashtown",
+  "Dillsburg",
+  "Mt. Top",
+  "Wellsville",
+  "Rossville",
+  "Maytown",
+  "Mt. Royal",
+  "Hall",
+  "Harmony Grove",
+  "Dover",
+  "Strinestown",
+  "York Haven",
+  "Zion View",
+  "Manchester",
+  "Emigsville",
+  "Stonybrook",
+  "York",
+  "E. Berlin",
+  "Hampton",
+  "Thomasville",
+  "Dallastown"
+ ],
+ "edges": [
+  {
+   "a": "Blain",
+   "b": "Center",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Blain name cut off at west edge; line passes an unnamed dot"
+  },
+  {
+   "a": "Center",
+   "b": "Greenpark",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Greenpark",
+   "b": "Ickesburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Ickesburg partly cut off at top edge"
+  },
+  {
+   "a": "Greenpark",
+   "b": "Elliottsburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Elliottsburg",
+   "b": "New Bloomfield",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Greenpark",
+   "b": "Landisburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Landisburg",
+   "b": "Dromgold",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dromgold",
+   "b": "Shermans Dale",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Bloomfield",
+   "b": "Shermans Dale",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Bloomfield",
+   "b": "Roseglen",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "via unnamed junction"
+  },
+  {
+   "a": "Roseglen",
+   "b": "Duncannon",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Landisburg",
+   "b": "Lebo",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Landisburg",
+   "b": "Doubling Gap",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Doubling Gap",
+   "b": "McCrea",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McCrea",
+   "b": "Newville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-thin weight"
+  },
+  {
+   "a": "Shermans Dale",
+   "b": "Sterretts Gap",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Sterretts Gap",
+   "b": "Carlisle Springs",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Carlisle Springs",
+   "b": "Carlisle",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Carlisle",
+   "b": "Balfour",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Balfour",
+   "b": "New Kingstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Kingstown",
+   "b": "Hogestown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Sterretts Gap",
+   "b": "New Kingstown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin line meets the heavy road at an unnamed junction just east of New Kingstown"
+  },
+  {
+   "a": "Carlisle",
+   "b": "Plainfield",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight"
+  },
+  {
+   "a": "Plainfield",
+   "b": "Newville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-thin weight"
+  },
+  {
+   "a": "Carlisle",
+   "b": "Mount Rock",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Carlisle",
+   "b": "Dickinson",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dickinson",
+   "b": "Walnut Bottom",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Walnut Bottom",
+   "b": "Shippensburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mount Rock",
+   "b": "Dickinson",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stoughstown",
+   "b": "Mount Rock",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via junction just east of Stoughstown"
+  },
+  {
+   "a": "Newville",
+   "b": "Stoughstown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stoughstown",
+   "b": "Shippensburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "joins heavy road at unnamed junction NE of Shippensburg"
+  },
+  {
+   "a": "Newville",
+   "b": "Shippensburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "joins heavy road at unnamed junction NE of Shippensburg"
+  },
+  {
+   "a": "Newville",
+   "b": "Newburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Newburg cut off at west edge ('urg')"
+  },
+  {
+   "a": "Newburg",
+   "b": "Shippensburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Newburg name cut off"
+  },
+  {
+   "a": "Carlisle",
+   "b": "Mt. Holly Springs",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Holly Springs",
+   "b": "Hunters Run",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hunters Run",
+   "b": "Idaville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Idaville",
+   "b": "Bendersville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bendersville",
+   "b": "Biglerville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Holly Springs",
+   "b": "Boiling Springs",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Holly Springs",
+   "b": "York Springs",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dickinson",
+   "b": "Mt. Holly Springs",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin line meets the heavy road at an unnamed junction just north of Mt. Holly Springs"
+  },
+  {
+   "a": "Carlisle",
+   "b": "Boiling Springs",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Boiling Springs",
+   "b": "Alien",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Carlisle",
+   "b": "Alien",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy diagonal passes just beside the Alien dot"
+  },
+  {
+   "a": "Alien",
+   "b": "Dillsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy diagonal passes just beside the Alien dot"
+  },
+  {
+   "a": "Carlisle",
+   "b": "Trindle Spring",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Alien",
+   "b": "Trindle Spring",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Trindle Spring",
+   "b": "Mechanicsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hogestown",
+   "b": "Mechanicsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight"
+  },
+  {
+   "a": "Camp Hill",
+   "b": "Mechanicsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mechanicsburg",
+   "b": "Shepherdstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight"
+  },
+  {
+   "a": "Harrisburg",
+   "b": "Shepherdstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy road from west bridgehead near Camp Hill"
+  },
+  {
+   "a": "Shepherdstown",
+   "b": "Rosegarden",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rosegarden",
+   "b": "Dillsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dillsburg",
+   "b": "York Springs",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "York Springs",
+   "b": "Heidlersburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Heidlersburg",
+   "b": "Plainview",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Biglerville",
+   "b": "Heidlersburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Heidlersburg",
+   "b": "Bowkler",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "dashed thin line"
+  },
+  {
+   "a": "Biglerville",
+   "b": "Cashtown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Cashtown at bottom edge"
+  },
+  {
+   "a": "Black Gap",
+   "b": "Caledonia Park",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Black Gap partly cut off ('Black')"
+  },
+  {
+   "a": "Camp Hill",
+   "b": "Hogestown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Camp Hill",
+   "b": "Harrisburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "river bridge"
+  },
+  {
+   "a": "Wertzville",
+   "b": "W. Fairview",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Marysville",
+   "b": "W. Fairview",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "W. Fairview",
+   "b": "Harrisburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via bridgehead junction"
+  },
+  {
+   "a": "Cove",
+   "b": "Marysville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Duncannon",
+   "b": "Cove",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Duncannon",
+   "b": "Benvenue",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Benvenue",
+   "b": "Clarks Ferry",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Clarks Ferry",
+   "b": "Dauphin",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dauphin",
+   "b": "Lucknow",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lucknow",
+   "b": "Harrisburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lucknow",
+   "b": "Lingleston",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Harrisburg",
+   "b": "Penbrook",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Penbrook",
+   "b": "Progress",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Progress",
+   "b": "Lingleston",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via short heavy connector from an unnamed junction"
+  },
+  {
+   "a": "Progress",
+   "b": "Manada Hill",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin line from same unnamed junction"
+  },
+  {
+   "a": "Lingleston",
+   "b": "Manada Hill",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dauphin",
+   "b": "Manada Hill",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin line NE along mountain then SE via unnamed junction"
+  },
+  {
+   "a": "Manada Hill",
+   "b": "W. Hanover",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "W. Hanover",
+   "b": "Grantville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Grantville",
+   "b": "Hershey",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Manada Hill",
+   "b": "Union Depot",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Union Depot",
+   "b": "Hershey",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Harrisburg",
+   "b": "Paxtang",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Paxtang",
+   "b": "Hummelstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hummelstown",
+   "b": "Hershey",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hummelstown",
+   "b": "Middletown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Harrisburg",
+   "b": "Steelton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Steelton",
+   "b": "High Spire",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "High Spire",
+   "b": "Middletown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Middletown",
+   "b": "Falmouth",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Falmouth",
+   "b": "Bainbridge",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Harrisburg",
+   "b": "New Cumberland",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "west-bank road from bridgehead"
+  },
+  {
+   "a": "New Cumberland",
+   "b": "Newberrytown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "jagged heavy line"
+  },
+  {
+   "a": "Lewisberry",
+   "b": "Newberrytown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lewisberry",
+   "b": "Maytown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Maytown",
+   "b": "Rossville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Newberrytown",
+   "b": "York Haven",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "York Haven",
+   "b": "Manchester",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Manchester",
+   "b": "Emigsville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Emigsville",
+   "b": "York",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Newberrytown",
+   "b": "Strinestown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Strinestown",
+   "b": "Zion View",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Zion View",
+   "b": "Manchester",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Zion View",
+   "b": "York",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dillsburg",
+   "b": "Mt. Top",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight"
+  },
+  {
+   "a": "Mt. Top",
+   "b": "Wellsville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight"
+  },
+  {
+   "a": "Wellsville",
+   "b": "Rossville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight"
+  },
+  {
+   "a": "Rossville",
+   "b": "Mt. Royal",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight"
+  },
+  {
+   "a": "Mt. Royal",
+   "b": "Dover",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dover",
+   "b": "York",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wellsville",
+   "b": "Harmony Grove",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Harmony Grove",
+   "b": "Dover",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wellsville",
+   "b": "Hall",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight"
+  },
+  {
+   "a": "Hall",
+   "b": "E. Berlin",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "joins dashed line at unnamed junction north of E. Berlin"
+  },
+  {
+   "a": "Dillsburg",
+   "b": "E. Berlin",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin/dashed line"
+  },
+  {
+   "a": "York Springs",
+   "b": "Hampton",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bowkler",
+   "b": "Hampton",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "dashed line"
+  },
+  {
+   "a": "Hampton",
+   "b": "E. Berlin",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "dotted line"
+  },
+  {
+   "a": "E. Berlin",
+   "b": "Thomasville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "York",
+   "b": "Thomasville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "York",
+   "b": "Stonybrook",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "York",
+   "b": "Dallastown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight"
+  }
+ ]
+}

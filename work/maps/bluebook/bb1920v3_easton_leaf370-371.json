@@ -1,0 +1,260 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1920_vol_3",
+  "year": 1920,
+  "volume": "Official Automobile Blue Book 1920, vol. 3",
+  "pages": [
+   347,
+   348
+  ],
+  "leaf_offset": 23,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5"
+ },
+ "routes": [
+  {
+   "route": 291,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "continuation": true,
+   "places": [
+    {
+     "name": "Emaus",
+     "cum_mi": 5.5,
+     "kind": "step",
+     "page": 347
+    },
+    {
+     "name": "Vera Cruz",
+     "cum_mi": 8.0,
+     "kind": "step",
+     "page": 347
+    },
+    {
+     "name": "Shimerville",
+     "cum_mi": 9.8,
+     "kind": "step",
+     "page": 347
+    },
+    {
+     "name": "Zionsville",
+     "cum_mi": 10.6,
+     "kind": "step",
+     "page": 347
+    },
+    {
+     "name": "Hereford",
+     "cum_mi": 13.9,
+     "kind": "step",
+     "page": 347
+    },
+    {
+     "name": "Clapel",
+     "cum_mi": 15.2,
+     "kind": "step",
+     "page": 347
+    },
+    {
+     "name": "Palm",
+     "cum_mi": 16.0,
+     "kind": "thru",
+     "page": 347
+    },
+    {
+     "name": "E. Greenville",
+     "cum_mi": 18.2,
+     "kind": "step",
+     "page": 347
+    },
+    {
+     "name": "Pennsburg",
+     "cum_mi": 18.8,
+     "kind": "step",
+     "page": 347
+    },
+    {
+     "name": "Red Hill",
+     "cum_mi": 20.5,
+     "kind": "step",
+     "page": 347
+    },
+    {
+     "name": "Green Lane",
+     "cum_mi": 23.4,
+     "kind": "step",
+     "page": 347
+    },
+    {
+     "name": "Perkiomenville",
+     "cum_mi": 24.6,
+     "kind": "thru",
+     "page": 347
+    },
+    {
+     "name": "Zieglerville",
+     "cum_mi": 28.2,
+     "kind": "step",
+     "page": 347
+    },
+    {
+     "name": "Schwenkville",
+     "cum_mi": 29.8,
+     "kind": "step",
+     "page": 347
+    },
+    {
+     "name": "Graterford",
+     "cum_mi": 32.3,
+     "kind": "thru",
+     "page": 347
+    },
+    {
+     "name": "Iron Bridge",
+     "cum_mi": 33.5,
+     "kind": "thru",
+     "page": 347
+    },
+    {
+     "name": "Collegeville",
+     "cum_mi": 35.1,
+     "kind": "step",
+     "page": 347
+    },
+    {
+     "name": "Eagleville",
+     "cum_mi": 37.9,
+     "kind": "thru",
+     "page": 347
+    },
+    {
+     "name": "Jeffersonville",
+     "cum_mi": 40.3,
+     "kind": "step",
+     "page": 347
+    },
+    {
+     "name": "Port Kennedy",
+     "cum_mi": 43.8,
+     "kind": "step",
+     "page": 347
+    },
+    {
+     "name": "Valley Forge",
+     "cum_mi": 46.1,
+     "kind": "step",
+     "page": 348
+    },
+    {
+     "name": "New Centerville",
+     "cum_mi": 48.7,
+     "kind": "step",
+     "page": 348
+    },
+    {
+     "name": "Paoli",
+     "cum_mi": 51.9,
+     "kind": "step",
+     "page": 348,
+     "note": "at outskirts"
+    },
+    {
+     "name": "Leopard",
+     "cum_mi": 53.8,
+     "kind": "step",
+     "page": 348
+    },
+    {
+     "name": "Newtown Square",
+     "cum_mi": 57.7,
+     "kind": "step",
+     "page": 348
+    },
+    {
+     "name": "Media",
+     "cum_mi": 63.8,
+     "kind": "step",
+     "page": 348,
+     "note": "at outskirts"
+    },
+    {
+     "name": "Chester",
+     "cum_mi": 68.7,
+     "kind": "step",
+     "page": 348
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": null,
+    "segments_tile_total": null,
+    "notes": "Continuation of Route 291 (Allentown to Chester, 68.7 m.; header on p346, previous shard). Last place 68.7 equals that header total. 'Washington's headquarters 27.9' at 45.4 is a misprint/landmark (not a place), not recorded. Page header number on p348 cut off in scan."
+   }
+  },
+  {
+   "route": 293,
+   "origin": "Easton",
+   "destination": "Scranton",
+   "total_mi": 66.2,
+   "reverse_route": 398,
+   "surface_text": "Via Stockerton, Belfast, Windgap, Saylorsville, Sciota, Bartonsville, Swiftwater, Mt. Pocono, Moscow and Elmhurst. First 6.4 miles macadam; then 6 miles gravelly dirt (under construction—to be concrete); 4.4 miles gravel; 2.6 miles shale and dirt; 6.7 miles shale and gravel; 10 miles macadam; 4.4 miles under construction (to be concrete); balance (25.8 miles) macadam. Summary: 42.2 miles macadam; 10.4 miles under construction (to be concrete); 4.4 miles gravel; 9.3 miles shale and dirt.",
+   "surface_segments": [
+    [
+     0.0,
+     6.4,
+     "macadam"
+    ],
+    [
+     6.4,
+     12.4,
+     "gravelly dirt (under construction—to be concrete)"
+    ],
+    [
+     12.4,
+     16.8,
+     "gravel"
+    ],
+    [
+     16.8,
+     19.4,
+     "shale and dirt"
+    ],
+    [
+     19.4,
+     26.1,
+     "shale and gravel"
+    ],
+    [
+     26.1,
+     36.1,
+     "macadam"
+    ],
+    [
+     36.1,
+     40.5,
+     "under construction (to be concrete)"
+    ],
+    [
+     40.5,
+     66.2,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 348
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": false,
+    "segments_tile_total": true,
+    "notes": "Route begins on p348 (last page); continues past this shard. Printed segment lengths sum to 66.3 vs header 66.2; last segment ends at header total. No Route 292 in these pages."
+   }
+  }
+ ]
+}

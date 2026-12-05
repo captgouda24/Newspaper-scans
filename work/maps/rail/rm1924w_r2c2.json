@@ -1,0 +1,283 @@
+{
+ "tile_id": "rm1924w_r2c2",
+ "map_id": "rm1924_pa_west",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Alvan",
+  "Ashcom",
+  "Bedford",
+  "Brallier",
+  "Chalybeate",
+  "Clark",
+  "Cliffs",
+  "Coalmont",
+  "Cooks",
+  "Cypher",
+  "Defiance",
+  "Dudley",
+  "Dunnings Creek Jc.",
+  "Earlston",
+  "Everett",
+  "Hartley",
+  "Hickory Hill",
+  "Hopewell",
+  "Hughes",
+  "Jacob",
+  "Kearney",
+  "Kilcoin",
+  "Lutzville",
+  "Melrose",
+  "Mt. Dallas",
+  "Pogue",
+  "Reichley",
+  "Riddlesburg",
+  "Robertsdale",
+  "Rocky Ridge",
+  "Saltillo",
+  "Saxton",
+  "Tatesville",
+  "Three Springs",
+  "Woodvale",
+  "Younts"
+ ],
+ "edges": [
+  {
+   "a": "Saxton",
+   "b": "Clark",
+   "mode": "steam",
+   "rr_number": "65",
+   "confidence": "high"
+  },
+  {
+   "a": "Clark",
+   "b": "Riddlesburg",
+   "mode": "steam",
+   "rr_number": "65",
+   "confidence": "high"
+  },
+  {
+   "a": "Riddlesburg",
+   "b": "Hopewell",
+   "mode": "steam",
+   "rr_number": "65",
+   "confidence": "high"
+  },
+  {
+   "a": "Hopewell",
+   "b": "Cypher",
+   "mode": "steam",
+   "rr_number": "65",
+   "confidence": "high"
+  },
+  {
+   "a": "Cypher",
+   "b": "Brallier",
+   "mode": "steam",
+   "rr_number": "65",
+   "confidence": "high"
+  },
+  {
+   "a": "Brallier",
+   "b": "Tatesville",
+   "mode": "steam",
+   "rr_number": "65",
+   "confidence": "high"
+  },
+  {
+   "a": "Tatesville",
+   "b": "Everett",
+   "mode": "steam",
+   "rr_number": "65",
+   "confidence": "high"
+  },
+  {
+   "a": "Everett",
+   "b": "Mt. Dallas",
+   "mode": "steam",
+   "rr_number": "65",
+   "confidence": "low"
+  },
+  {
+   "a": "Riddlesburg",
+   "b": "Defiance",
+   "mode": "steam",
+   "rr_number": "65",
+   "confidence": "low"
+  },
+  {
+   "a": "Hopewell",
+   "b": "Kearney",
+   "mode": "steam",
+   "rr_number": "65",
+   "confidence": "low"
+  },
+  {
+   "a": "Kearney",
+   "b": "Reichley",
+   "mode": "steam",
+   "rr_number": "65",
+   "confidence": "low"
+  },
+  {
+   "a": "Saxton",
+   "b": "Coalmont",
+   "mode": "steam",
+   "rr_number": "65",
+   "confidence": "low"
+  },
+  {
+   "a": "Coalmont",
+   "b": "Melrose",
+   "mode": "steam",
+   "rr_number": "65",
+   "confidence": "low"
+  },
+  {
+   "a": "Melrose",
+   "b": "Dudley",
+   "mode": "steam",
+   "rr_number": "65",
+   "confidence": "low"
+  },
+  {
+   "a": "Saxton",
+   "b": "Hickory Hill",
+   "mode": "steam",
+   "rr_number": "65",
+   "confidence": "low"
+  },
+  {
+   "a": "Robertsdale",
+   "b": "Cooks",
+   "mode": "steam",
+   "rr_number": "49",
+   "confidence": "high"
+  },
+  {
+   "a": "Cooks",
+   "b": "Rocky Ridge",
+   "mode": "steam",
+   "rr_number": "49",
+   "confidence": "low"
+  },
+  {
+   "a": "Rocky Ridge",
+   "b": "Jacob",
+   "mode": "steam",
+   "rr_number": "49",
+   "confidence": "low"
+  },
+  {
+   "a": "Robertsdale",
+   "b": "Woodvale",
+   "mode": "steam",
+   "rr_number": "49",
+   "confidence": "high"
+  },
+  {
+   "a": "Woodvale",
+   "b": "Alvan",
+   "mode": "steam",
+   "rr_number": "49",
+   "confidence": "low"
+  },
+  {
+   "a": "Saltillo",
+   "b": "Three Springs",
+   "mode": "steam",
+   "rr_number": "49",
+   "confidence": "low"
+  },
+  {
+   "a": "Three Springs",
+   "b": "Pogue",
+   "mode": "steam",
+   "rr_number": "49",
+   "confidence": "low"
+  },
+  {
+   "a": "Hughes",
+   "b": "Younts",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Younts",
+   "b": "Chalybeate",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Chalybeate",
+   "b": "Dunnings Creek Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Dunnings Creek Jc.",
+   "b": "Bedford",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Bedford",
+   "b": "Cliffs",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Cliffs",
+   "b": "Kilcoin",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Kilcoin",
+   "b": "Hartley",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Hartley",
+   "b": "Lutzville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Lutzville",
+   "b": "Ashcom",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Ashcom",
+   "b": "Earlston",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Earlston",
+   "b": "Mt. Dallas",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Dallas",
+   "b": "Everett",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  }
+ ]
+}

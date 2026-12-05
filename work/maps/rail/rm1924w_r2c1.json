@@ -1,0 +1,477 @@
+{
+ "tile_id": "rm1924w_r2c1",
+ "map_id": "rm1924_pa_west",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Acosta",
+  "Arrow",
+  "Ashtola",
+  "Bard",
+  "Beachdale",
+  "Bedford",
+  "Berlin",
+  "Blough",
+  "Border Dam",
+  "Boswell",
+  "Buffalo Mills",
+  "Cairnbrook",
+  "Central City",
+  "Cessna",
+  "Cliffs",
+  "Coal Jc.",
+  "Coleman",
+  "Critchfield",
+  "Davidsville",
+  "Enoch",
+  "Ferrelton",
+  "Fishertown",
+  "Foustwell",
+  "Friedens",
+  "Geiger",
+  "Harrison",
+  "Hillsboro",
+  "Hollsopple",
+  "Hooversville",
+  "Huskins",
+  "Imler",
+  "Jerome",
+  "Jerome Jc.",
+  "Kimmelton",
+  "Landstreet",
+  "Listie",
+  "Macdonaldton",
+  "Madley",
+  "Manns Choice",
+  "Miller Run",
+  "Mostoller",
+  "Mukden",
+  "Napier",
+  "Niver Jc.",
+  "Osterburg",
+  "Pinehill",
+  "Ralphton",
+  "Reynoldsdale",
+  "Roberts",
+  "Rockingham",
+  "Rowena",
+  "Seanor",
+  "Sipesville",
+  "Somerset",
+  "Stoyestown",
+  "Sulphur Springs",
+  "Summit",
+  "Wells Creek",
+  "Windber",
+  "Wolfsburg",
+  "Zimmerman"
+ ],
+ "edges": [
+  {
+   "a": "Hooversville",
+   "b": "Blough",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Blough",
+   "b": "Landstreet",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Landstreet",
+   "b": "Jerome Jc.",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Jerome Jc.",
+   "b": "Hollsopple",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Hollsopple",
+   "b": "Jerome",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "Jerome branch"
+  },
+  {
+   "a": "Hollsopple",
+   "b": "Foustwell",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Hooversville",
+   "b": "Rowena",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Rowena",
+   "b": "Stoyestown",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Stoyestown",
+   "b": "Mostoller",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Mostoller",
+   "b": "Kimmelton",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Kimmelton",
+   "b": "Coleman",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Coleman",
+   "b": "Friedens",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Friedens",
+   "b": "Wells Creek",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Wells Creek",
+   "b": "Listie",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Listie",
+   "b": "Mukden",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Mukden",
+   "b": "Somerset",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Ralphton",
+   "b": "Friedens",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Critchfield",
+   "b": "Ralphton",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Coal Jc.",
+   "b": "Ferrelton",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Ferrelton",
+   "b": "Boswell",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Boswell",
+   "b": "Critchfield",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Coal Jc.",
+   "b": "Acosta",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Acosta",
+   "b": "Harrison",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Harrison",
+   "b": "Sipesville",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Sipesville",
+   "b": "Enoch",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Enoch",
+   "b": "Zimmerman",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Zimmerman",
+   "b": "Geiger",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Geiger",
+   "b": "Summit",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Summit",
+   "b": "Somerset",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Somerset",
+   "b": "Roberts",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Beachdale",
+   "b": "Pinehill",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Pinehill",
+   "b": "Niver Jc.",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Niver Jc.",
+   "b": "Berlin",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Niver Jc.",
+   "b": "Macdonaldton",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Seanor",
+   "b": "Border Dam",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Seanor",
+   "b": "Hillsboro",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Hillsboro",
+   "b": "Huskins",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Huskins",
+   "b": "Miller Run",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Miller Run",
+   "b": "Rockingham",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Rockingham",
+   "b": "Cairnbrook",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Cairnbrook",
+   "b": "Central City",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Windber",
+   "b": "Arrow",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Arrow",
+   "b": "Ashtola",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Imler",
+   "b": "Osterburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Osterburg",
+   "b": "Reynoldsdale",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Reynoldsdale",
+   "b": "Fishertown",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Fishertown",
+   "b": "Cessna",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Bedford",
+   "b": "Wolfsburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Wolfsburg",
+   "b": "Napier",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Napier",
+   "b": "Manns Choice",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Manns Choice",
+   "b": "Sulphur Springs",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Sulphur Springs",
+   "b": "Buffalo Mills",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Buffalo Mills",
+   "b": "Bard",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Bard",
+   "b": "Madley",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Bedford",
+   "b": "Cliffs",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Jerome",
+   "b": "Hollsopple",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hollsopple",
+   "b": "Foustwell",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Foustwell",
+   "b": "Davidsville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  }
+ ]
+}

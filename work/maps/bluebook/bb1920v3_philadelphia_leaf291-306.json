@@ -1,0 +1,1592 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1920_vol_3",
+  "year": 1920,
+  "volume": "Official Automobile Blue Book 1920, vol. 3",
+  "pages": [
+   268,
+   269,
+   270,
+   271,
+   272,
+   273,
+   274,
+   275,
+   276,
+   277,
+   278,
+   279,
+   280,
+   281,
+   282,
+   283
+  ],
+  "leaf_offset": 23,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5"
+ },
+ "routes": [
+  {
+   "route": 183,
+   "origin": null,
+   "destination": null,
+   "total_mi": 104.0,
+   "reverse_route": null,
+   "surface_text": "",
+   "places": [
+    {
+     "name": "Baltimore",
+     "cum_mi": 104.0,
+     "kind": "step",
+     "page": 268,
+     "state": "MD"
+    }
+   ],
+   "continuation": true,
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": null,
+    "note": "Route 183 Philadelphia-Baltimore continued from p267 (previous shard); total_mi from header on p260"
+   }
+  },
+  {
+   "route": 183,
+   "origin": "Newark",
+   "destination": "Rising Sun",
+   "total_mi": 17.0,
+   "reverse_route": 777,
+   "surface_text": "",
+   "places": [
+    {
+     "name": "Newark",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 268,
+     "state": "DE"
+    },
+    {
+     "name": "Fair Hill",
+     "cum_mi": 6.4,
+     "kind": "step",
+     "page": 268,
+     "state": "MD"
+    },
+    {
+     "name": "Calvert",
+     "cum_mi": 12.6,
+     "kind": "step",
+     "page": 268
+    },
+    {
+     "name": "Rising Sun",
+     "cum_mi": 17.0,
+     "kind": "step",
+     "page": 268
+    }
+   ],
+   "variant": "a",
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": null,
+    "note": "Note (a) Route 183; 'Reverse Note (a) on Route 777'; no surface summary printed"
+   }
+  },
+  {
+   "route": 184,
+   "origin": "Wilmington",
+   "destination": "Salisbury",
+   "total_mi": 106.5,
+   "reverse_route": 246,
+   "surface_text": "Via Odessa, Smyrna, Dover, Camden, Seaford and Laurel. Macadam roads all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     106.5,
+     "Macadam roads all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Wilmington",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 269,
+     "state": "DE"
+    },
+    {
+     "name": "Farnhurst",
+     "cum_mi": 3.8,
+     "kind": "thru",
+     "page": 269
+    },
+    {
+     "name": "State Road",
+     "cum_mi": 7.8,
+     "kind": "thru",
+     "page": 269,
+     "note": "printed 'State road' in bold"
+    },
+    {
+     "name": "St. George",
+     "cum_mi": 15.3,
+     "kind": "step",
+     "page": 269
+    },
+    {
+     "name": "Odessa",
+     "cum_mi": 22.2,
+     "kind": "step",
+     "page": 269
+    },
+    {
+     "name": "Blackbird",
+     "cum_mi": 30.0,
+     "kind": "thru",
+     "page": 269
+    },
+    {
+     "name": "Smyrna",
+     "cum_mi": 35.8,
+     "kind": "step",
+     "page": 269
+    },
+    {
+     "name": "Dover",
+     "cum_mi": 46.7,
+     "kind": "step",
+     "page": 269
+    },
+    {
+     "name": "Camden",
+     "cum_mi": 49.9,
+     "kind": "step",
+     "page": 270
+    },
+    {
+     "name": "Felton",
+     "cum_mi": 58.3,
+     "kind": "step",
+     "page": 270
+    },
+    {
+     "name": "Harrington",
+     "cum_mi": 64.8,
+     "kind": "step",
+     "page": 270
+    },
+    {
+     "name": "Farmington",
+     "cum_mi": 69.2,
+     "kind": "thru",
+     "page": 270
+    },
+    {
+     "name": "Greenwood",
+     "cum_mi": 73.4,
+     "kind": "thru",
+     "page": 270
+    },
+    {
+     "name": "Bridgeville",
+     "cum_mi": 78.4,
+     "kind": "step",
+     "page": 270
+    },
+    {
+     "name": "Seaford",
+     "cum_mi": 85.9,
+     "kind": "step",
+     "page": 270
+    },
+    {
+     "name": "Blades",
+     "cum_mi": 86.3,
+     "kind": "thru",
+     "page": 270
+    },
+    {
+     "name": "Laurel",
+     "cum_mi": 92.1,
+     "kind": "step",
+     "page": 270
+    },
+    {
+     "name": "Bacons",
+     "cum_mi": 95.9,
+     "kind": "step",
+     "page": 270
+    },
+    {
+     "name": "Delmar",
+     "cum_mi": 99.5,
+     "kind": "step",
+     "page": 270,
+     "state": "DE"
+    },
+    {
+     "name": "Salisbury",
+     "cum_mi": 106.5,
+     "kind": "step",
+     "page": 270,
+     "state": "MD"
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 185,
+   "origin": "Camden",
+   "destination": "Rehoboth Beach",
+   "total_mi": 47.7,
+   "reverse_route": 248,
+   "surface_text": "Via Magnolia, Frederica and Ellendale. Alternating stretches of macadam, gravel and graded dirt roads.",
+   "surface_segments": [
+    [
+     0.0,
+     47.7,
+     "Alternating stretches of macadam, gravel and graded dirt roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Camden",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 270
+    },
+    {
+     "name": "Rising Sun",
+     "cum_mi": 2.0,
+     "kind": "step",
+     "page": 270
+    },
+    {
+     "name": "Magnolia",
+     "cum_mi": 4.8,
+     "kind": "thru",
+     "page": 270
+    },
+    {
+     "name": "Frederica",
+     "cum_mi": 9.4,
+     "kind": "thru",
+     "page": 270
+    },
+    {
+     "name": "Milford",
+     "cum_mi": 17.1,
+     "kind": "step",
+     "page": 271
+    },
+    {
+     "name": "Lincoln",
+     "cum_mi": 20.1,
+     "kind": "thru",
+     "page": 271
+    },
+    {
+     "name": "Ellendale",
+     "cum_mi": 24.8,
+     "kind": "thru",
+     "page": 271
+    },
+    {
+     "name": "Milton",
+     "cum_mi": 31.5,
+     "kind": "step",
+     "page": 271
+    },
+    {
+     "name": "Nassau",
+     "cum_mi": 40.1,
+     "kind": "thru",
+     "page": 271
+    },
+    {
+     "name": "Midway",
+     "cum_mi": 44.4,
+     "kind": "step",
+     "page": 271
+    },
+    {
+     "name": "Rehoboth Beach",
+     "cum_mi": 47.7,
+     "kind": "step",
+     "page": 271
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 185,
+   "origin": "Ellendale",
+   "destination": "Rehoboth Beach",
+   "total_mi": 28.9,
+   "reverse_route": 248,
+   "surface_text": "Via Georgetown. Concrete, gravel and graded dirt roads. This note is an option to the regular route via Georgetown.",
+   "surface_segments": [
+    [
+     0.0,
+     28.9,
+     "Concrete, gravel and graded dirt roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Ellendale",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 271,
+     "printed_mi": 24.5
+    },
+    {
+     "name": "Georgetown",
+     "cum_mi": 10.1,
+     "kind": "step",
+     "page": 271,
+     "printed_mi": 34.6
+    },
+    {
+     "name": "Harbeson",
+     "cum_mi": 16.0,
+     "kind": "step",
+     "page": 271,
+     "printed_mi": 40.5
+    },
+    {
+     "name": "Cool Spring",
+     "cum_mi": 18.0,
+     "kind": "thru",
+     "page": 271,
+     "printed_mi": 42.5
+    },
+    {
+     "name": "Midway",
+     "cum_mi": 25.6,
+     "kind": "step",
+     "page": 271,
+     "printed_mi": 50.1
+    },
+    {
+     "name": "Rehoboth Beach",
+     "cum_mi": 28.9,
+     "kind": "step",
+     "page": 271,
+     "printed_mi": 53.4
+    }
+   ],
+   "variant": "a",
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Note (a) Route 185; 'Reverse Note (a) on Route 248'; printed mileage continues from Route 185 (starts at 24.5), cum_mi rebased to 0.0 at Ellendale"
+   }
+  },
+  {
+   "route": 186,
+   "origin": "Philadelphia",
+   "destination": "Baltimore",
+   "total_mi": 104.0,
+   "reverse_route": 777,
+   "surface_text": "Via Media, Chadds Ford, Oxford, Calvert, Conowingo and Bel Air. Macadam, concrete and stone road. This route offers the best connection between the above terminals.",
+   "surface_segments": [
+    [
+     0.0,
+     104.0,
+     "Macadam, concrete and stone road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 271,
+     "state": "PA"
+    },
+    {
+     "name": "Lansdowne",
+     "cum_mi": 7.0,
+     "kind": "step",
+     "page": 271
+    },
+    {
+     "name": "Clifton Heights",
+     "cum_mi": 8.4,
+     "kind": "step",
+     "page": 271
+    },
+    {
+     "name": "Media",
+     "cum_mi": 13.8,
+     "kind": "step",
+     "page": 271
+    },
+    {
+     "name": "Lima",
+     "cum_mi": 16.4,
+     "kind": "thru",
+     "page": 271
+    },
+    {
+     "name": "Concordsville",
+     "cum_mi": 21.3,
+     "kind": "step",
+     "page": 272
+    },
+    {
+     "name": "Chadds Ford",
+     "cum_mi": 25.1,
+     "kind": "step",
+     "page": 272
+    },
+    {
+     "name": "Hamorton",
+     "cum_mi": 28.8,
+     "kind": "thru",
+     "page": 272
+    },
+    {
+     "name": "Kennett Square",
+     "cum_mi": 32.2,
+     "kind": "step",
+     "page": 272
+    },
+    {
+     "name": "Toughkenamor",
+     "cum_mi": 34.9,
+     "kind": "thru",
+     "page": 272
+    },
+    {
+     "name": "Avondale",
+     "cum_mi": 36.5,
+     "kind": "step",
+     "page": 272
+    },
+    {
+     "name": "West Grove",
+     "cum_mi": 39.1,
+     "kind": "step",
+     "page": 272
+    },
+    {
+     "name": "Jennersville",
+     "cum_mi": 41.6,
+     "kind": "thru",
+     "page": 272
+    },
+    {
+     "name": "Oxford",
+     "cum_mi": 48.0,
+     "kind": "step",
+     "page": 272
+    },
+    {
+     "name": "Barnsley",
+     "cum_mi": 48.5,
+     "kind": "thru",
+     "page": 272,
+     "state": "PA"
+    },
+    {
+     "name": "Sylmar",
+     "cum_mi": 53.7,
+     "kind": "thru",
+     "page": 272,
+     "state": "MD"
+    },
+    {
+     "name": "Rising Sun",
+     "cum_mi": 57.0,
+     "kind": "step",
+     "page": 272
+    },
+    {
+     "name": "Conowingo",
+     "cum_mi": 65.3,
+     "kind": "step",
+     "page": 273
+    },
+    {
+     "name": "Berkley",
+     "cum_mi": 67.4,
+     "kind": "step",
+     "page": 273
+    },
+    {
+     "name": "Kalmia",
+     "cum_mi": 74.6,
+     "kind": "thru",
+     "page": 273
+    },
+    {
+     "name": "Bel Air",
+     "cum_mi": 81.5,
+     "kind": "step",
+     "page": 273
+    },
+    {
+     "name": "Baltimore",
+     "cum_mi": 104.0,
+     "kind": "step",
+     "page": 273,
+     "via_other_route": true,
+     "note": "follows Route 183 from mileage 81.5 to 104.0"
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 188,
+   "origin": "Wilmington",
+   "destination": "Easton",
+   "total_mi": 92.0,
+   "reverse_route": 244,
+   "surface_text": "Via Odessa, Cecilton, Chestertown, Church Hill and Centerville. Macadam and concrete roads.",
+   "surface_segments": [
+    [
+     0.0,
+     92.0,
+     "Macadam and concrete roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Wilmington",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 273,
+     "state": "DE"
+    },
+    {
+     "name": "Farnhurst",
+     "cum_mi": 3.8,
+     "kind": "thru",
+     "page": 273
+    },
+    {
+     "name": "State Road",
+     "cum_mi": 7.8,
+     "kind": "thru",
+     "page": 273
+    },
+    {
+     "name": "St. George",
+     "cum_mi": 15.3,
+     "kind": "step",
+     "page": 273
+    },
+    {
+     "name": "Odessa",
+     "cum_mi": 22.2,
+     "kind": "step",
+     "page": 273
+    },
+    {
+     "name": "Middletown",
+     "cum_mi": 25.2,
+     "kind": "step",
+     "page": 273,
+     "state": "DE"
+    },
+    {
+     "name": "Warwick",
+     "cum_mi": 29.1,
+     "kind": "thru",
+     "page": 273,
+     "state": "MD"
+    },
+    {
+     "name": "Cecilton",
+     "cum_mi": 34.7,
+     "kind": "step",
+     "page": 274
+    },
+    {
+     "name": "Fredericktown",
+     "cum_mi": 37.7,
+     "kind": "thru",
+     "page": 274
+    },
+    {
+     "name": "Georgetown",
+     "cum_mi": 37.8,
+     "kind": "thru",
+     "page": 274
+    },
+    {
+     "name": "Galena",
+     "cum_mi": 39.4,
+     "kind": "step",
+     "page": 274
+    },
+    {
+     "name": "Locust Grove",
+     "cum_mi": 43.4,
+     "kind": "step",
+     "page": 274
+    },
+    {
+     "name": "Kennedyville",
+     "cum_mi": 46.7,
+     "kind": "step",
+     "page": 274
+    },
+    {
+     "name": "Chestertown",
+     "cum_mi": 54.9,
+     "kind": "step",
+     "page": 274
+    },
+    {
+     "name": "Church Hill",
+     "cum_mi": 62.2,
+     "kind": "step",
+     "page": 274
+    },
+    {
+     "name": "Centerville",
+     "cum_mi": 70.8,
+     "kind": "step",
+     "page": 274
+    },
+    {
+     "name": "Wye Mills",
+     "cum_mi": 78.5,
+     "kind": "step",
+     "page": 274
+    },
+    {
+     "name": "Longwoods",
+     "cum_mi": 85.5,
+     "kind": "thru",
+     "page": 274
+    },
+    {
+     "name": "Easton",
+     "cum_mi": 92.0,
+     "kind": "step",
+     "page": 274
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 189,
+   "origin": "Easton",
+   "destination": "Denton",
+   "total_mi": 16.4,
+   "reverse_route": 196,
+   "surface_text": "Via Matthews and New Bridge. First 3.5 miles macadam, then 1.5 miles concrete, 7.7 miles dirt, balance (1.7 miles) shell.",
+   "surface_segments": [
+    [
+     0.0,
+     3.5,
+     "macadam"
+    ],
+    [
+     3.5,
+     5.0,
+     "concrete"
+    ],
+    [
+     5.0,
+     12.7,
+     "dirt"
+    ],
+    [
+     12.7,
+     16.4,
+     "shell"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 275
+    },
+    {
+     "name": "Matthews",
+     "cum_mi": 7.5,
+     "kind": "thru",
+     "page": 275
+    },
+    {
+     "name": "New Bridge",
+     "cum_mi": 10.0,
+     "kind": "step",
+     "page": 275
+    },
+    {
+     "name": "Denton",
+     "cum_mi": 16.4,
+     "kind": "step",
+     "page": 275
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "surface summary sums to 14.4 mi vs 16.4 total; last segment taken as balance to 16.4 (printed '1.7 miles')"
+   }
+  },
+  {
+   "route": 190,
+   "origin": "Easton",
+   "destination": "Salisbury",
+   "total_mi": 50.7,
+   "reverse_route": 241,
+   "surface_text": "Via Preston, Hurlock and Sharptown. Macadam and concrete all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     50.7,
+     "Macadam and concrete all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 275
+    },
+    {
+     "name": "Bethlehem",
+     "cum_mi": 7.8,
+     "kind": "thru",
+     "page": 275
+    },
+    {
+     "name": "Preston",
+     "cum_mi": 11.3,
+     "kind": "thru",
+     "page": 275
+    },
+    {
+     "name": "Ellwood",
+     "cum_mi": 13.5,
+     "kind": "step",
+     "page": 275
+    },
+    {
+     "name": "Hurlock",
+     "cum_mi": 18.9,
+     "kind": "step",
+     "page": 275
+    },
+    {
+     "name": "Rhodesdale",
+     "cum_mi": 24.3,
+     "kind": "thru",
+     "page": 275
+    },
+    {
+     "name": "Brookview",
+     "cum_mi": 26.8,
+     "kind": "thru",
+     "page": 275
+    },
+    {
+     "name": "Eldorado",
+     "cum_mi": 27.4,
+     "kind": "step",
+     "page": 275
+    },
+    {
+     "name": "Sharptown",
+     "cum_mi": 32.7,
+     "kind": "step",
+     "page": 275
+    },
+    {
+     "name": "Salisbury",
+     "cum_mi": 50.7,
+     "kind": "step",
+     "page": 275
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 191,
+   "origin": "Easton",
+   "destination": "Claiborne",
+   "total_mi": 16.1,
+   "reverse_route": 192,
+   "surface_text": "Via Royal Oak and St. Michaels. Shell and concrete road all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     16.1,
+     "Shell and concrete road all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 276
+    },
+    {
+     "name": "Royal Oak",
+     "cum_mi": 7.2,
+     "kind": "thru",
+     "page": 276
+    },
+    {
+     "name": "St. Michaels",
+     "cum_mi": 11.1,
+     "kind": "step",
+     "page": 276
+    },
+    {
+     "name": "Claiborne",
+     "cum_mi": 16.1,
+     "kind": "step",
+     "page": 276
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 192,
+   "origin": "Claiborne",
+   "destination": "Easton",
+   "total_mi": 16.1,
+   "reverse_route": 191,
+   "surface_text": "Via St. Michaels and Royal Oak. Shell and concrete road all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     16.1,
+     "Shell and concrete road all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Claiborne",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 276
+    },
+    {
+     "name": "St. Michaels",
+     "cum_mi": 5.0,
+     "kind": "step",
+     "page": 276
+    },
+    {
+     "name": "Royal Oak",
+     "cum_mi": 7.9,
+     "kind": "thru",
+     "page": 276
+    },
+    {
+     "name": "Easton",
+     "cum_mi": 16.1,
+     "kind": "step",
+     "page": 276
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 193,
+   "origin": "Easton",
+   "destination": "\"The Wilderness\"",
+   "total_mi": 13.6,
+   "reverse_route": null,
+   "surface_text": "Shell road all the way. A pretty trip to the home of J. Ramsay Spear of Pittsburgh, one of the finest examples of old colonial houses in the United States.",
+   "surface_segments": [
+    [
+     0.0,
+     13.6,
+     "Shell road all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 276,
+     "state": "MD"
+    },
+    {
+     "name": "Trappe",
+     "cum_mi": 9.0,
+     "kind": "step",
+     "page": 276
+    },
+    {
+     "name": "\"The Wilderness\"",
+     "cum_mi": 13.6,
+     "kind": "step",
+     "page": 277,
+     "note": "terminus is an estate (colonial house), not a town"
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 193,
+   "origin": null,
+   "destination": "Oxford",
+   "total_mi": 4.6,
+   "reverse_route": null,
+   "surface_text": "Shell and concrete road all the way. Make ferry connection at Oxford for Annapolis.",
+   "surface_segments": [
+    [
+     0.0,
+     4.6,
+     "Shell and concrete road all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Oxford",
+     "cum_mi": 4.6,
+     "kind": "step",
+     "page": 277,
+     "printed_mi": 10.5
+    }
+   ],
+   "variant": "a",
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Note (a) Route 193 'Connection to Oxford'; starts at junction at Route 193 mileage 5.9 (not a place); cum_mi rebased to 0.0 there; Trappe Sta. 6.5 omitted (station)"
+   }
+  },
+  {
+   "route": 195,
+   "origin": "Elkton",
+   "destination": "Salisbury",
+   "total_mi": 125.0,
+   "reverse_route": 242,
+   "surface_text": "Via Chesapeake City, Cecilton, Church Hill, Denton, Federalsburg, Hurlock and Sharptown. Macadam and concrete roads.",
+   "surface_segments": [
+    [
+     0.0,
+     125.0,
+     "Macadam and concrete roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Elkton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 277
+    },
+    {
+     "name": "Chesapeake City",
+     "cum_mi": 6.5,
+     "kind": "step",
+     "page": 277
+    },
+    {
+     "name": "Cayots",
+     "cum_mi": 9.9,
+     "kind": "step",
+     "page": 277
+    },
+    {
+     "name": "Cecilton",
+     "cum_mi": 16.5,
+     "kind": "step",
+     "page": 277
+    },
+    {
+     "name": "Fredericktown",
+     "cum_mi": 19.5,
+     "kind": "thru",
+     "page": 277
+    },
+    {
+     "name": "Georgetown",
+     "cum_mi": 19.6,
+     "kind": "thru",
+     "page": 277
+    },
+    {
+     "name": "Galena",
+     "cum_mi": 21.2,
+     "kind": "step",
+     "page": 277
+    },
+    {
+     "name": "Locust Grove",
+     "cum_mi": 25.2,
+     "kind": "step",
+     "page": 277
+    },
+    {
+     "name": "Kennedyville",
+     "cum_mi": 28.5,
+     "kind": "step",
+     "page": 277
+    },
+    {
+     "name": "Chestertown",
+     "cum_mi": 36.7,
+     "kind": "step",
+     "page": 277
+    },
+    {
+     "name": "Church Hill",
+     "cum_mi": 44.0,
+     "kind": "step",
+     "page": 278
+    },
+    {
+     "name": "Roberts",
+     "cum_mi": 48.2,
+     "kind": "thru",
+     "page": 278
+    },
+    {
+     "name": "Ingleside",
+     "cum_mi": 51.0,
+     "kind": "step",
+     "page": 278
+    },
+    {
+     "name": "Goldsboro",
+     "cum_mi": 58.2,
+     "kind": "thru",
+     "page": 278
+    },
+    {
+     "name": "Greensboro",
+     "cum_mi": 62.5,
+     "kind": "step",
+     "page": 278
+    },
+    {
+     "name": "Denton",
+     "cum_mi": 69.4,
+     "kind": "step",
+     "page": 278
+    },
+    {
+     "name": "American Corners",
+     "cum_mi": 80.0,
+     "kind": "step",
+     "page": 278
+    },
+    {
+     "name": "Federalsburg",
+     "cum_mi": 86.0,
+     "kind": "step",
+     "page": 278
+    },
+    {
+     "name": "Williamsburg",
+     "cum_mi": 90.7,
+     "kind": "step",
+     "page": 278
+    },
+    {
+     "name": "Hurlock",
+     "cum_mi": 93.2,
+     "kind": "step",
+     "page": 278
+    },
+    {
+     "name": "Salisbury",
+     "cum_mi": 125.0,
+     "kind": "step",
+     "page": 278,
+     "via_other_route": true,
+     "note": "follows Route 190 from mileage 18.9 to 50.7"
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 196,
+   "origin": "Denton",
+   "destination": "Easton",
+   "total_mi": 16.4,
+   "reverse_route": 189,
+   "surface_text": "Via New Bridge and Matthews. First 1.7 miles shell, then 7.7 miles dirt, 1.5 miles concrete, balance (3.5 miles) macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     1.7,
+     "shell"
+    ],
+    [
+     1.7,
+     9.4,
+     "dirt"
+    ],
+    [
+     9.4,
+     10.9,
+     "concrete"
+    ],
+    [
+     10.9,
+     16.4,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Denton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 278
+    },
+    {
+     "name": "New Bridge",
+     "cum_mi": 6.4,
+     "kind": "step",
+     "page": 278
+    },
+    {
+     "name": "Matthews",
+     "cum_mi": 8.9,
+     "kind": "thru",
+     "page": 278
+    },
+    {
+     "name": "Easton",
+     "cum_mi": 16.4,
+     "kind": "step",
+     "page": 279
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "surface summary sums to 14.4 mi vs 16.4 total; last segment taken as balance to 16.4 (printed '3.5 miles')"
+   }
+  },
+  {
+   "route": 205,
+   "origin": "Philadelphia",
+   "destination": "Lancaster",
+   "total_mi": 65.7,
+   "reverse_route": 251,
+   "surface_text": "Via Paoli, Downingtown, Coatesville, and Sadsburyville. Macadam roads all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     65.7,
+     "Macadam roads all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 279
+    },
+    {
+     "name": "Overbrook",
+     "cum_mi": 6.2,
+     "kind": "step",
+     "page": 279
+    },
+    {
+     "name": "Ardmore",
+     "cum_mi": 9.0,
+     "kind": "thru",
+     "page": 279
+    },
+    {
+     "name": "Haverford",
+     "cum_mi": 9.7,
+     "kind": "thru",
+     "page": 279
+    },
+    {
+     "name": "Bryn Mawr",
+     "cum_mi": 10.7,
+     "kind": "thru",
+     "page": 279
+    },
+    {
+     "name": "Villanova",
+     "cum_mi": 12.7,
+     "kind": "thru",
+     "page": 279
+    },
+    {
+     "name": "St. Davids",
+     "cum_mi": 14.2,
+     "kind": "thru",
+     "page": 279
+    },
+    {
+     "name": "Wayne",
+     "cum_mi": 15.0,
+     "kind": "step",
+     "page": 279
+    },
+    {
+     "name": "Strafford",
+     "cum_mi": 15.9,
+     "kind": "thru",
+     "page": 279
+    },
+    {
+     "name": "Devon",
+     "cum_mi": 16.4,
+     "kind": "step",
+     "page": 279
+    },
+    {
+     "name": "Berwyn",
+     "cum_mi": 18.0,
+     "kind": "thru",
+     "page": 280
+    },
+    {
+     "name": "Paoli",
+     "cum_mi": 20.5,
+     "kind": "step",
+     "page": 280
+    },
+    {
+     "name": "Exton",
+     "cum_mi": 27.8,
+     "kind": "thru",
+     "page": 280
+    },
+    {
+     "name": "Whitford",
+     "cum_mi": 29.3,
+     "kind": "step",
+     "page": 280
+    },
+    {
+     "name": "E. Downingtown",
+     "cum_mi": 32.7,
+     "kind": "step",
+     "page": 280
+    },
+    {
+     "name": "Downingtown",
+     "cum_mi": 33.2,
+     "kind": "step",
+     "page": 281
+    },
+    {
+     "name": "Thorndale",
+     "cum_mi": 35.5,
+     "kind": "thru",
+     "page": 281
+    },
+    {
+     "name": "Coatesville",
+     "cum_mi": 39.3,
+     "kind": "step",
+     "page": 281
+    },
+    {
+     "name": "Sadsburyville",
+     "cum_mi": 43.2,
+     "kind": "thru",
+     "page": 281
+    },
+    {
+     "name": "Gap",
+     "cum_mi": 50.3,
+     "kind": "thru",
+     "page": 281
+    },
+    {
+     "name": "Kinzer",
+     "cum_mi": 52.5,
+     "kind": "thru",
+     "page": 281
+    },
+    {
+     "name": "Vintage",
+     "cum_mi": 53.4,
+     "kind": "thru",
+     "page": 281
+    },
+    {
+     "name": "Leaman",
+     "cum_mi": 55.1,
+     "kind": "thru",
+     "page": 281
+    },
+    {
+     "name": "Paradise",
+     "cum_mi": 55.9,
+     "kind": "thru",
+     "page": 281
+    },
+    {
+     "name": "Soudersburg",
+     "cum_mi": 57.4,
+     "kind": "step",
+     "page": 282
+    },
+    {
+     "name": "Lancaster",
+     "cum_mi": 65.7,
+     "kind": "step",
+     "page": 282
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 208,
+   "origin": "Coatesville",
+   "destination": "Elkton",
+   "total_mi": 40.0,
+   "reverse_route": 243,
+   "surface_text": "Via Oxford and Calvert. First 4 miles macadam; next 13 miles dirt; balance (23 miles) macadam and concrete.",
+   "surface_segments": [
+    [
+     0.0,
+     4.0,
+     "macadam"
+    ],
+    [
+     4.0,
+     17.0,
+     "dirt"
+    ],
+    [
+     17.0,
+     40.0,
+     "macadam and concrete"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Coatesville",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 282,
+     "state": "PA"
+    },
+    {
+     "name": "Pomeroy",
+     "cum_mi": 3.5,
+     "kind": "thru",
+     "page": 282
+    },
+    {
+     "name": "Cochranville",
+     "cum_mi": 12.2,
+     "kind": "step",
+     "page": 282
+    },
+    {
+     "name": "Faggs Manor",
+     "cum_mi": 14.8,
+     "kind": "thru",
+     "page": 282
+    },
+    {
+     "name": "Russellville",
+     "cum_mi": 15.8,
+     "kind": "thru",
+     "page": 282
+    },
+    {
+     "name": "Oxford",
+     "cum_mi": 20.3,
+     "kind": "step",
+     "page": 282
+    },
+    {
+     "name": "Barnsley",
+     "cum_mi": 21.8,
+     "kind": "thru",
+     "page": 282,
+     "note": "printed 'Barnsley Sta.'; Barnsley is a town (see Route 186)"
+    },
+    {
+     "name": "Chrome",
+     "cum_mi": 24.7,
+     "kind": "thru",
+     "page": 282,
+     "state": "PA"
+    },
+    {
+     "name": "Calvert",
+     "cum_mi": 26.4,
+     "kind": "step",
+     "page": 282,
+     "state": "MD"
+    },
+    {
+     "name": "Fair Hill",
+     "cum_mi": 32.6,
+     "kind": "step",
+     "page": 282
+    },
+    {
+     "name": "Elkton",
+     "cum_mi": 40.0,
+     "kind": "step",
+     "page": 282
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 211,
+   "origin": "Philadelphia",
+   "destination": "Valley Forge and Return",
+   "total_mi": 49.5,
+   "reverse_route": 212,
+   "surface_text": "Via Lancaster Pike to Devon thru Overbrook, Ardmore, Bryn Mawr to Wayne, returning via Port Kennedy, Jeffersonville, Norristown and thru Fairmount Park. Macadam roads all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     49.5,
+     "Macadam roads all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 283,
+     "state": "PA"
+    },
+    {
+     "name": "Overbrook",
+     "cum_mi": 6.2,
+     "kind": "step",
+     "page": 283
+    },
+    {
+     "name": "Ardmore",
+     "cum_mi": 9.0,
+     "kind": "thru",
+     "page": 283
+    },
+    {
+     "name": "Haverford",
+     "cum_mi": 9.7,
+     "kind": "thru",
+     "page": 283
+    },
+    {
+     "name": "Bryn Mawr",
+     "cum_mi": 10.7,
+     "kind": "thru",
+     "page": 283
+    },
+    {
+     "name": "Villanova",
+     "cum_mi": 12.7,
+     "kind": "thru",
+     "page": 283
+    },
+    {
+     "name": "St. Davids",
+     "cum_mi": 14.2,
+     "kind": "thru",
+     "page": 283
+    },
+    {
+     "name": "Wayne",
+     "cum_mi": 15.0,
+     "kind": "step",
+     "page": 283
+    },
+    {
+     "name": "Strafford",
+     "cum_mi": 15.9,
+     "kind": "thru",
+     "page": 283
+    },
+    {
+     "name": "Devon",
+     "cum_mi": 16.4,
+     "kind": "step",
+     "page": 283
+    },
+    {
+     "name": "New Centerville",
+     "cum_mi": 18.9,
+     "kind": "step",
+     "page": 283
+    },
+    {
+     "name": "Valley Forge",
+     "cum_mi": 21.5,
+     "kind": "step",
+     "page": 283
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": false,
+    "segments_tile": true,
+    "note": "round trip ('Philadelphia to Valley Forge, Pa., and Return'); continues past the last page of this shard (p283)"
+   }
+  }
+ ]
+}

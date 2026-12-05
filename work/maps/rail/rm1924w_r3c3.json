@@ -1,0 +1,257 @@
+{
+ "tile_id": "rm1924w_r3c3",
+ "map_id": "rm1924_pa_west",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Fort Loudon",
+  "Creigh",
+  "Gap Road",
+  "Parnob",
+  "Cove Gap (Foltz)",
+  "Mercersburg Jc.",
+  "Cromer",
+  "Mercersburg",
+  "Lemasters",
+  "McCulloh",
+  "Wood Cove",
+  "Williamson",
+  "Stone Bridge",
+  "Hother",
+  "Greencastle Road",
+  "Marion",
+  "Chambersburg",
+  "Zumbro",
+  "New Franklin",
+  "Brandon",
+  "Kauffman",
+  "Greencastle",
+  "Milnor",
+  "Mason & Dixon",
+  "Hagerstown",
+  "Shadygrove",
+  "Waynecastle",
+  "Wingerton",
+  "Greendale",
+  "Clay Hill",
+  "State Line",
+  "Locust Hill",
+  "St. Thomas"
+ ],
+ "edges": [
+  {
+   "a": "Fort Loudon",
+   "b": "Creigh",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "PA. branch"
+  },
+  {
+   "a": "Creigh",
+   "b": "Gap Road",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Gap Road",
+   "b": "Parnob",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "name read as printed"
+  },
+  {
+   "a": "Parnob",
+   "b": "Mercersburg Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Cove Gap (Foltz)",
+   "b": "Gap Road",
+   "mode": "steam",
+   "rr_number": "125",
+   "confidence": "low",
+   "note": "line from Cove Gap NE to branch; red number read 125"
+  },
+  {
+   "a": "Mercersburg Jc.",
+   "b": "Cromer",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Cromer",
+   "b": "Mercersburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Mercersburg Jc.",
+   "b": "Lemasters",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "branch east to Marion"
+  },
+  {
+   "a": "Lemasters",
+   "b": "McCulloh",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "labels Wood Cove/McCulloh ambiguous; one intermediate circle"
+  },
+  {
+   "a": "McCulloh",
+   "b": "Williamson",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Williamson",
+   "b": "Stone Bridge",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Stone Bridge",
+   "b": "Hother",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Hother",
+   "b": "Greencastle Road",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Greencastle Road",
+   "b": "Marion",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Chambersburg",
+   "b": "Marion",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "PA. (Cumberland Valley) main line"
+  },
+  {
+   "a": "Marion",
+   "b": "Kauffman",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Kauffman",
+   "b": "Greencastle",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Greencastle",
+   "b": "Milnor",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Milnor",
+   "b": "Mason & Dixon",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Mason & Dixon",
+   "b": "Hagerstown",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Chambersburg",
+   "b": "Zumbro",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "SE branch past Stouffer/Brandon labels"
+  },
+  {
+   "a": "Zumbro",
+   "b": "New Franklin",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Greendale",
+   "b": "Hagerstown",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "low",
+   "note": "W. M. line south; unnamed circle near state line"
+  },
+  {
+   "a": "Chambersburg",
+   "b": "Marion",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "red electric line parallel to PA."
+  },
+  {
+   "a": "Marion",
+   "b": "Kauffman",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Kauffman",
+   "b": "Shadygrove",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line turns east at Shadygrove; does not reach Greencastle"
+  },
+  {
+   "a": "Shadygrove",
+   "b": "Waynecastle",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red branch south"
+  },
+  {
+   "a": "Waynecastle",
+   "b": "Wingerton",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Wingerton",
+   "b": "Hagerstown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line enters Hagerstown from NE"
+  }
+ ]
+}

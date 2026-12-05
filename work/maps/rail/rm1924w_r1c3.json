@@ -1,0 +1,176 @@
+{
+ "tile_id": "rm1924w_r1c3",
+ "map_id": "rm1924_pa_west",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Adams",
+  "Anderson",
+  "Aughwick",
+  "Belleville",
+  "Blairs Mills",
+  "Gibboney",
+  "Horningford",
+  "Inwood",
+  "Leonards Grove",
+  "Longfellow",
+  "Mapleton Depot",
+  "McVeytown",
+  "Mill Creek",
+  "Mt. Union",
+  "Newton Hamilton",
+  "Orbisonia",
+  "Perulack",
+  "Ross Farm",
+  "Ryde",
+  "Shirleysburg",
+  "Union Mills",
+  "Vineyard",
+  "Waterloo"
+ ],
+ "edges": [
+  {
+   "a": "Mill Creek",
+   "b": "Mapleton Depot",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Mapleton Depot",
+   "b": "Mt. Union",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Union",
+   "b": "Newton Hamilton",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Newton Hamilton",
+   "b": "Vineyard",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "along Juniata R."
+  },
+  {
+   "a": "Vineyard",
+   "b": "Ryde",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Ryde",
+   "b": "McVeytown",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "McVeytown",
+   "b": "Horningford",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "Mattawana dot beside line"
+  },
+  {
+   "a": "Horningford",
+   "b": "Longfellow",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Longfellow",
+   "b": "Anderson",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Belleville",
+   "b": "Union Mills",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "Kishacoquillas Valley line (K.)"
+  },
+  {
+   "a": "Union Mills",
+   "b": "Gibboney",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Gibboney",
+   "b": "Inwood",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Mt. Union",
+   "b": "Adams",
+   "mode": "steam",
+   "rr_number": "49",
+   "confidence": "high"
+  },
+  {
+   "a": "Adams",
+   "b": "Aughwick",
+   "mode": "steam",
+   "rr_number": "49",
+   "confidence": "high"
+  },
+  {
+   "a": "Aughwick",
+   "b": "Shirleysburg",
+   "mode": "steam",
+   "rr_number": "49",
+   "confidence": "high"
+  },
+  {
+   "a": "Shirleysburg",
+   "b": "Orbisonia",
+   "mode": "steam",
+   "rr_number": "49",
+   "confidence": "high"
+  },
+  {
+   "a": "Blairs Mills",
+   "b": "Waterloo",
+   "mode": "steam",
+   "rr_number": "173",
+   "confidence": "high"
+  },
+  {
+   "a": "Waterloo",
+   "b": "Leonards Grove",
+   "mode": "steam",
+   "rr_number": "173",
+   "confidence": "high"
+  },
+  {
+   "a": "Leonards Grove",
+   "b": "Ross Farm",
+   "mode": "steam",
+   "rr_number": "173",
+   "confidence": "low",
+   "note": "Pyleton nearby off line"
+  },
+  {
+   "a": "Ross Farm",
+   "b": "Perulack",
+   "mode": "steam",
+   "rr_number": "173",
+   "confidence": "high"
+  }
+ ]
+}

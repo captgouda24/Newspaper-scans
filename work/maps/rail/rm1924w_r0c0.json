@@ -1,0 +1,600 @@
+{
+ "tile_id": "rm1924w_r0c0",
+ "map_id": "rm1924_pa_west",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Nichola",
+  "Cowan",
+  "West Mosgrove",
+  "Mosgrove",
+  "Pine Furnace",
+  "Oscar",
+  "Echo",
+  "Dayton",
+  "Smicksburg",
+  "Loop",
+  "Northpoint",
+  "Worthington",
+  "Tipple",
+  "Yatesboro",
+  "Sagamore",
+  "Beyer",
+  "Plumville",
+  "Wells",
+  "McCormick",
+  "Trade City",
+  "Dickey",
+  "Tarrtown",
+  "Furnace Run",
+  "Manorville",
+  "West Ford City",
+  "Cadogan",
+  "McVill",
+  "Irwin",
+  "Knapps",
+  "Kittanning",
+  "McGrann",
+  "Ford City",
+  "Rosston",
+  "Logansport",
+  "Kelly",
+  "Johnetta",
+  "Godfrey",
+  "Aladdin",
+  "Schenley",
+  "Kiskiminetas Jc.",
+  "Mill Jc.",
+  "Leechburg",
+  "E. Vandergrift",
+  "W. Apollo",
+  "Edmon",
+  "Limestone Jc.",
+  "Ford Cliff",
+  "Lenape",
+  "Hyde Park",
+  "Vandergrift",
+  "Apollo",
+  "Home",
+  "Chambersville",
+  "Creekside",
+  "Thomas",
+  "Fisher",
+  "Shelocta",
+  "Parkwood",
+  "J.M.Jc.",
+  "West Lebanon",
+  "Cribbs",
+  "McIntyre",
+  "Ray",
+  "Kent",
+  "Aultman",
+  "Ernest",
+  "Indiana",
+  "Lucerne Jc.",
+  "Reed",
+  "Twolicks",
+  "Homer City",
+  "Tide",
+  "Sample"
+ ],
+ "edges": [
+  {
+   "a": "Nichola",
+   "b": "Cowan",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "low",
+   "note": "unlabeled station circle east of Nichola assumed to be Cowan"
+  },
+  {
+   "a": "Cowan",
+   "b": "West Mosgrove",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "low"
+  },
+  {
+   "a": "West Mosgrove",
+   "b": "Mosgrove",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "low",
+   "note": "crosses Allegheny River; west-bank junction circle unlabeled"
+  },
+  {
+   "a": "Mosgrove",
+   "b": "Pine Furnace",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "low",
+   "note": "passes Limestone Jc. area"
+  },
+  {
+   "a": "Pine Furnace",
+   "b": "Oscar",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "high"
+  },
+  {
+   "a": "Oscar",
+   "b": "Echo",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "high"
+  },
+  {
+   "a": "Echo",
+   "b": "Dayton",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "high"
+  },
+  {
+   "a": "Dayton",
+   "b": "Smicksburg",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "high"
+  },
+  {
+   "a": "Smicksburg",
+   "b": "Loop",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "high"
+  },
+  {
+   "a": "Loop",
+   "b": "Northpoint",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "low",
+   "note": "Northpoint name cut at tile edge"
+  },
+  {
+   "a": "Nichola",
+   "b": "Worthington",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "high",
+   "note": "line labeled B.R.&P."
+  },
+  {
+   "a": "Worthington",
+   "b": "Tipple",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "high"
+  },
+  {
+   "a": "Echo",
+   "b": "Yatesboro",
+   "mode": "steam",
+   "rr_number": "147",
+   "confidence": "low",
+   "note": "R.V. branch south from Echo; overlaps county lettering"
+  },
+  {
+   "a": "Sagamore",
+   "b": "Beyer",
+   "mode": "steam",
+   "rr_number": "23",
+   "confidence": "high"
+  },
+  {
+   "a": "Beyer",
+   "b": "Plumville",
+   "mode": "steam",
+   "rr_number": "23",
+   "confidence": "high"
+  },
+  {
+   "a": "Plumville",
+   "b": "Wells",
+   "mode": "steam",
+   "rr_number": "23",
+   "confidence": "high"
+  },
+  {
+   "a": "Wells",
+   "b": "McCormick",
+   "mode": "steam",
+   "rr_number": "23",
+   "confidence": "high"
+  },
+  {
+   "a": "McCormick",
+   "b": "Trade City",
+   "mode": "steam",
+   "rr_number": "23",
+   "confidence": "high"
+  },
+  {
+   "a": "Dickey",
+   "b": "Tarrtown",
+   "mode": "steam",
+   "rr_number": "132",
+   "confidence": "low",
+   "note": "west-bank line, river corridor crowded"
+  },
+  {
+   "a": "Tarrtown",
+   "b": "Furnace Run",
+   "mode": "steam",
+   "rr_number": "132",
+   "confidence": "low"
+  },
+  {
+   "a": "Furnace Run",
+   "b": "Manorville",
+   "mode": "steam",
+   "rr_number": "132",
+   "confidence": "low"
+  },
+  {
+   "a": "Manorville",
+   "b": "West Ford City",
+   "mode": "steam",
+   "rr_number": "132",
+   "confidence": "low"
+  },
+  {
+   "a": "West Ford City",
+   "b": "Cadogan",
+   "mode": "steam",
+   "rr_number": "132",
+   "confidence": "low"
+  },
+  {
+   "a": "Cadogan",
+   "b": "McVill",
+   "mode": "steam",
+   "rr_number": "132",
+   "confidence": "low"
+  },
+  {
+   "a": "McVill",
+   "b": "Irwin",
+   "mode": "steam",
+   "rr_number": "132",
+   "confidence": "low"
+  },
+  {
+   "a": "Irwin",
+   "b": "Knapps",
+   "mode": "steam",
+   "rr_number": "132",
+   "confidence": "low"
+  },
+  {
+   "a": "Mosgrove",
+   "b": "Kittanning",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "east-bank PA. line; intermediate unlabeled circles"
+  },
+  {
+   "a": "Kittanning",
+   "b": "McGrann",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "McGrann",
+   "b": "Ford City",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Ford City",
+   "b": "Rosston",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Rosston",
+   "b": "Logansport",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Logansport",
+   "b": "Kelly",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Kelly",
+   "b": "Johnetta",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Johnetta",
+   "b": "Godfrey",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Godfrey",
+   "b": "Aladdin",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Aladdin",
+   "b": "Schenley",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Schenley",
+   "b": "Kiskiminetas Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Kiskiminetas Jc.",
+   "b": "Mill Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "Kiski branch along river"
+  },
+  {
+   "a": "Mill Jc.",
+   "b": "Leechburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Leechburg",
+   "b": "E. Vandergrift",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "E. Vandergrift",
+   "b": "W. Apollo",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "W. Apollo",
+   "b": "Edmon",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Limestone Jc.",
+   "b": "Kittanning",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line from Limestone Jc. south past Wickboro"
+  },
+  {
+   "a": "Kittanning",
+   "b": "Ford City",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ford City",
+   "b": "Ford Cliff",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ford Cliff",
+   "b": "Lenape",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line passes Rosston and ends near Lenape"
+  },
+  {
+   "a": "Leechburg",
+   "b": "Hyde Park",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Hyde Park",
+   "b": "Vandergrift",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Vandergrift",
+   "b": "Apollo",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Home",
+   "b": "Chambersville",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "high"
+  },
+  {
+   "a": "Chambersville",
+   "b": "Creekside",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "low",
+   "note": "unlabeled circle between; Creekside name read from label along line"
+  },
+  {
+   "a": "Creekside",
+   "b": "Thomas",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "high"
+  },
+  {
+   "a": "Thomas",
+   "b": "Fisher",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "high"
+  },
+  {
+   "a": "Fisher",
+   "b": "Shelocta",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "high"
+  },
+  {
+   "a": "Shelocta",
+   "b": "Parkwood",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "high"
+  },
+  {
+   "a": "Parkwood",
+   "b": "J.M.Jc.",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "high"
+  },
+  {
+   "a": "J.M.Jc.",
+   "b": "West Lebanon",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "high"
+  },
+  {
+   "a": "West Lebanon",
+   "b": "Cribbs",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "high"
+  },
+  {
+   "a": "J.M.Jc.",
+   "b": "McIntyre",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "low"
+  },
+  {
+   "a": "McIntyre",
+   "b": "Ray",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "low"
+  },
+  {
+   "a": "Ray",
+   "b": "Kent",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "low"
+  },
+  {
+   "a": "Kent",
+   "b": "Aultman",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "high"
+  },
+  {
+   "a": "Creekside",
+   "b": "Ernest",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "low"
+  },
+  {
+   "a": "Ernest",
+   "b": "Indiana",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "low"
+  },
+  {
+   "a": "Indiana",
+   "b": "Lucerne Jc.",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "low"
+  },
+  {
+   "a": "Indiana",
+   "b": "Reed",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Reed",
+   "b": "Twolicks",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Twolicks",
+   "b": "Homer City",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Homer City",
+   "b": "Tide",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "Lucerne Mines branch"
+  },
+  {
+   "a": "Ernest",
+   "b": "Indiana",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Indiana",
+   "b": "Sample",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Indiana",
+   "b": "Homer City",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line passes beside Reed and Twolicks circles"
+  }
+ ]
+}
