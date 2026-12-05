@@ -36,4 +36,6 @@ When the state changes (a new state's first page, or a running head showing a ne
 - Crops overlap by a few lines at the top and bottom. Transcribe every whole line you see, exactly the same way each time; the build script removes the repeated lines at segment joins (and keeps a note such as "(Also Beaman.)" that only appears in the lower crop).
 - Do not transcribe running heads ("Cum—IOWA", "Dar"), letter dividers ("B", "C"), page numbers, or rules.
 
+**Not firm listings:** at the end of each state the book prints a list of banks and bankers ("BANKS AND BANKERS", "LIST OF BANKS"), collection laws, and maps. Do not transcribe these. Stop at the rule where the firm listing ends, and write one `X|bank list from here` (or `X|map`, `X|collection laws`). A crop that is entirely such material gets just `T|?|||||cont` and that X line.
+
 **Problems:** write `X|<what and where>` for anything you could not read or that looks odd. Never guess silently.
