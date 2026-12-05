@@ -1,5 +1,67 @@
 # Maps workstream report (Harrisburg test region)
 
+## Round 3: more years, AAA 1924 surface map, 1924 rail and interurbans (2026-12-05)
+
+**What ran.** Fresh subagents ran 40 more shards (all 59 manifest rows are now done):
+
+- **Blue Book Harrisburg sections for 1915, 1916, 1917 and 1923** (8 shards of 13–15 leaves).
+  - Leaf ranges were found with the archive.org search-inside API.
+  - Road observations now exist for 1910, 1915, 1916, 1917, 1920 and 1923.
+- **AAA "Official road map of Pennsylvania", c. 1924** (LoC 73693017, sheet 4; 16 tiles covering about 75 mi around Harrisburg).
+  - Its legend separates improved roads (primary and secondary state system), authorized-but-unimproved roads, and minor fair-weather roads.
+  - 1,454 edges, about 62% high confidence. No mileages are printed.
+- **Rand McNally Commercial Atlas 1924, PA Eastern Section** (16 tiles from Harrisburg east): 820 steam-rail and 230 electric-railway edges.
+- **AAA 1916 and RM 1912 sheets** are downloaded and georeferenced but not yet read.
+- **Georeferencing** was automatic for all three new maps:
+
+| Map | GCPs | Leave-one-out median error |
+|---|---|---|
+| AAA 1916 | 576 | 0.87 km |
+| AAA 1924 | 274 | 0.65 km |
+| RM 1924 | 513 | 0.67 km |
+| RM 1912 | 556 | 0.65 km |
+
+**Outputs.**
+- `data/maps/edges_observed.csv`: 8,957 observations.
+- `data/maps/towns.csv`: 1,733 towns.
+- `data/maps/panel_edges.csv.gz`: the yearly 1900–1925 panel. It has 1,843 road pairs, 1,622 steam-rail pairs and 199 interurban pairs, stored gzipped.
+
+**Accuracy.**
+
+| Check | Result |
+|---|---|
+| Blue Book edition vs edition (15 pairs of editions, 1910–1923; 44–148 shared town pairs each) | 97–100% agree within 1 mi or 15%; median difference 0.0–0.2 mi |
+| AAA 1924 vs Blue Book 1923 (254 pairs) | direct-edge recall 67%; connected within 20% 82%; improved/unimproved agreement 86% |
+| AAA 1924 vs Blue Book 1920 (148 pairs) | recall 73% / 85%; improved agreement 82% |
+| Clason 1926 vs Blue Book 1920 | improved agreement 88% |
+| Clason 1926 vs Blue Book 1910 | improved agreement 33% (the gap is real paving between 1910 and 1926) |
+| RM 1924 steam rail vs Atack 1911 (16 tiles, 477 scorable edges) | precision 0.90, recall 0.56 |
+
+On the rail score:
+- The 49 edges not in Atack are a mix of lines built after 1911, edges that skip a station Atack has, and reading errors. They are listed in `output/maps/val_rm1924_rail_vs_atack1911_pairs.csv` for review.
+- Recall is lowest in the anthracite region and around Harrisburg, Reading and Lancaster, where agents left crowded lines out.
+
+**Measured usage (harness token counts, 56 shards, 4.9M tokens in total).**
+
+| Shard kind | Shards | Tokens per shard | Tokens per edge |
+|---|---|---|---|
+| Blue Book, 6 pages, 1 per agent | 8 | 86k–96k | about 2,600 |
+| Blue Book, 13–15 leaves, 1 per agent | 8 | 121k–135k | about 530–1,900 (dense 1923 pages are cheapest) |
+| Map tile, 1 per agent (Clason) | 8 | 100k–153k | about 2,050 |
+| Map tile, 2 per agent (AAA 1924) | 16 | about 72k per tile | about 800 |
+| Rail tile, 2 per agent (RM 1924) | 16 | about 63k per tile | about 960 |
+
+Running two tiles per session halves the cost per tile. Co-authors should run 3–4 shards per session.
+
+**Process notes.**
+- Agents labelled routes "472R" and "460A" in three different ways. The edge builder now normalizes them.
+- Two rail agents edited a neighbouring tile's output to make place names match across the tile edge. They said so; the edits are reasonable, but the runbook says one shard per runner. Cross-tile name matching should move into central post-processing.
+
+**Not done.** Reading AAA 1916/1917/1919 (mid-1910s road connectivity) and RM 1912 interurbans for the whole region; the RM western sheet (west of Harrisburg); owner hand checks.
+- Hand-check samples: `output/maps/handcheck/clason1926_all/` (60 edges) and `output/maps/handcheck/aaa1924_sample/` (40 edges).
+
+---
+
 ## Round 2: scale-up (2026-12-05, after "press on")
 
 **What ran.** Fresh subagents ran 16 more shards, each with only the repo runbook (`work/README_shards.md`) and no context from the coordinating session. All 19 rows of `work/map_shards.csv` are now done:

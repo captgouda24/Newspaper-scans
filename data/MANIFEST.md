@@ -27,7 +27,7 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 | `data/maps/opr1909_pa_county.csv` | 8K | `5440a781c1eca434` | PA county total and improved road miles 1909 (Table 69), parsed by `scripts/maps/13_opr_b41_pa.py` with documented OCR fixes; sums 87,386.79 total / 3,364.16 improved vs printed 87,386.79 / 3,364.76 | claude/maps |
 
 | `data/maps/edges_observed.csv` | 500K | `35ea2fe7020424c6` | Every town-pair observation by source: Clason 1926 (9 tiles), Blue Book 1910 & 1920 vol. 3 Harrisburg sections, RM 1912 rail crop, Atack benchmarks 1898/1903/1911; `scripts/maps/12_assemble.py` (supersedes edges_pilot.csv) | claude/maps |
-| `data/maps/panel_edges.csv` | 4.3M | `05c79ddcab8cc7a9` | Yearly 1900-1925 town-pair panel with fill flags (`basis`); `scripts/maps/15_panel.py` | claude/maps |
+| `data/maps/panel_edges.csv.gz` | 0.5M (gz) | see git | Yearly 1900-1925 town-pair panel with fill flags (`basis`); `scripts/maps/15_panel.py` | claude/maps |
 | `data/maps/towns.csv` | 40K | `0fe69ac494f9a079` | Town gazetteer (GNIS ids, coordinates, printed names) for all edges (supersedes towns_pilot.csv) | claude/maps |
 | `output/maps/handcheck/clason1926_all/` | 5.3M | n/a | Random 60-edge hand-check sample across all 9 tiles (Rumsey-derived crops, CC BY-NC-SA, attribution in README) | claude/maps |
 

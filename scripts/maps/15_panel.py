@@ -46,6 +46,6 @@ for (a, b, mode), g in E.groupby(["gnis_a", "gnis_b", "mode"]):
                          distance_mi=round(dist, 2) if pd.notna(dist) else None, basis=basis,
                          n_sources=g.source.nunique(), surface_1926=s1926.iloc[-1] if len(s1926) else None,
                          sources="; ".join(sorted(set(g.source_ref.astype(str)))[:6])))
-P = pd.DataFrame(rows); P.to_csv(sys.argv[2], index=False)
+P = pd.DataFrame(rows); P.to_csv(sys.argv[2], index=False, compression="gzip" if sys.argv[2].endswith(".gz") else None)
 print(len(P), "rows;", P.groupby("mode")[["gnis_a"]].size().div(len(YEARS)).astype(int).to_dict(), "pairs per mode")
 print(P[P.year.isin([1900, 1910, 1915, 1920, 1925])].groupby(["year", "mode"]).exists.agg(lambda s: f"{int(np.nansum(s))} exist / {s.isna().sum()} NA").unstack())
