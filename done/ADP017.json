@@ -1,0 +1,11 @@
+{
+ "task_id": "ADP017",
+ "type": "ads_transcribe",
+ "who": "Claude pilot D",
+ "claimed_at": "2026-12-05T17:53:55.936965+00:00",
+ "done_at": "2026-12-05T18:02:34.377855+00:00",
+ "session": "a9f684a2-a7d3-5f12-973a-c626433ac8e8",
+ "main_commit": "aab8c25d0021098fb8aaef6a5a19045e3aa7af92",
+ "items": 25,
+ "notes": "25 ads, 249 items (193 priced), 8 rates, no fetch failures. C&O excursion ad has rates only, no items (validator warning expected). Multi-ad boxes: sn83045830_19050915_e1_p1229_006 holds 5 display ads (electric railway freight dept + 4 banks): per-item advertiser, ad_kind taken from the first ad (transport_travel) - rule does not say which kind to use. Pender's Stores grocery ad: right edge clipped; 24-lb flour '$1.1?' left null; small-print right column prices matched by dot leaders (legible partly). Spraker Bros badly inked: suite price '$3?' null. Interpretations: 'worth/values up to $X' -> regular_price_cents X; lists of former prices -> low end; one fare covering several destinations -> one rate per destination; installment terms ($1 cash / $1 weekly) as separate items; free with purchase (mattress, set-up, freight, storage) unpriced with discount_text; interest rates priced/null/other; piece-goods and tea unit null when per-yard/pound not printed; schools/utility/hauling -> services; insurance agent -> bank_finance; newspaper's own subscription/ad-rate box -> other. Ambiguous '$52.00 for these two pieces' regular price left null. Patent ad address '?37 Ninth' first digit unclear."
+}
