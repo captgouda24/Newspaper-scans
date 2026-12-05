@@ -13,7 +13,7 @@ jobs = [(x, y) for y in range(0, H, T - O) for x in range(0, W, T - O)]
 def run(xy):
     x, y = xy; fn = f"{tmp}/{x}_{y}.png"
     im.crop((x, y, min(W, x + T), min(H, y + T))).save(fn)
-    r = subprocess.run(["tesseract", fn, "-", "--psm", "11", "tsv"], capture_output=True, text=True)
+    r = subprocess.run(["tesseract", fn, "-", "--psm", "11", "tsv"], capture_output=True, text=True, env={**os.environ, "OMP_THREAD_LIMIT": "1"})
     d = pd.read_csv(io.StringIO(r.stdout), sep="\t", quoting=3, dtype={"text": str})
     d = d[(d.conf > 0) & d.text.notna()].copy(); d["text"] = d.text.str.strip(); d = d[d.text != ""]
     d["x0"] = d.left + x; d["y0"] = d.top + y; d["x1"] = d.x0 + d.width; d["y1"] = d.y0 + d.height

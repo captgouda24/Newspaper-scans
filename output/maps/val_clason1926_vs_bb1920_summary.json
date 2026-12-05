@@ -1,0 +1,24 @@
+{
+ "reference_pairs": 19,
+ "recall_direct": 0.737,
+ "recall_connected_within_20pct": 0.737,
+ "direct_with_printed_miles": 12,
+ "mileage_abs_err_median": 0.35,
+ "mileage_within_1mi_or_15pct": 0.917,
+ "surface_pairs": 16,
+ "map1926_rank_ge_bb1920": 1.0,
+ "surface_crosstab": {
+  "concrete": {
+   "macadam_gravel": 3,
+   "other": 2
+  },
+  "hard_surfaced": {
+   "macadam_gravel": 3,
+   "other": 0
+  },
+  "macadam_gravel": {
+   "macadam_gravel": 7,
+   "other": 1
+  }
+ }
+}
