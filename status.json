@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T23:14:54.447433+00:00",
+ "generated": "2026-12-05T23:18:35.858109+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -18,24 +18,15 @@
    "done": 13
   }
  },
+ "issues": {
+  "issues": 0,
+  "pages": 0,
+  "counted_types": [
+   "ads_page",
+   "market_tables"
+  ]
+ },
  "people": [
-  {
-   "who": "Ame",
-   "checked": "2026-12-05T21:39:32.387332+00:00",
-   "calib": [
-    "dun_refbook_pages: pass"
-   ],
-   "done": 2,
-   "items": 5921,
-   "last": "2026-12-05T22:03:04.445175+00:00",
-   "open": 1,
-   "by_type": {
-    "dun_refbook_pages": {
-     "tasks": 2,
-     "items": 5921
-    }
-   }
-  },
   {
    "who": "Jack Whitcomb",
    "checked": "2026-12-05T22:48:36.972645+00:00",
@@ -69,38 +60,6 @@
    }
   },
   {
-   "who": "Claude pilot A",
-   "checked": "2026-12-05T17:10:22.544331+00:00",
-   "calib": [],
-   "done": 1,
-   "items": 25,
-   "last": "2026-12-05T17:25:45.057022+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_transcribe": {
-     "tasks": 1,
-     "items": 25
-    }
-   }
-  },
-  {
-   "who": "Patrick Zhao",
-   "checked": "2026-12-05T22:51:55.947788+00:00",
-   "calib": [
-    "dun_refbook_pages: pass"
-   ],
-   "done": 2,
-   "items": 5933,
-   "last": "2026-12-05T23:14:54.259086+00:00",
-   "open": 0,
-   "by_type": {
-    "dun_refbook_pages": {
-     "tasks": 2,
-     "items": 5933
-    }
-   }
-  },
-  {
    "who": "Claude (owner session)",
    "checked": "2026-12-05T20:34:15.408125+00:00",
    "calib": [
@@ -114,6 +73,23 @@
     "dun_refbook_pages": {
      "tasks": 2,
      "items": 4761
+    }
+   }
+  },
+  {
+   "who": "Ame",
+   "checked": "2026-12-05T21:39:32.387332+00:00",
+   "calib": [
+    "dun_refbook_pages: pass"
+   ],
+   "done": 2,
+   "items": 5921,
+   "last": "2026-12-05T22:03:04.445175+00:00",
+   "open": 1,
+   "by_type": {
+    "dun_refbook_pages": {
+     "tasks": 2,
+     "items": 5921
     }
    }
   },
@@ -135,12 +111,59 @@
    }
   },
   {
-   "who": "Claude pilot J",
+   "who": "Patrick Zhao",
+   "checked": "2026-12-05T22:51:55.947788+00:00",
+   "calib": [
+    "dun_refbook_pages: pass"
+   ],
+   "done": 2,
+   "items": 5933,
+   "last": "2026-12-05T23:14:54.259086+00:00",
+   "open": 0,
+   "by_type": {
+    "dun_refbook_pages": {
+     "tasks": 2,
+     "items": 5933
+    }
+   }
+  },
+  {
+   "who": "Claude pilot A",
+   "checked": "2026-12-05T17:10:22.544331+00:00",
+   "calib": [],
+   "done": 1,
+   "items": 25,
+   "last": "2026-12-05T17:25:45.057022+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 1,
+     "items": 25
+    }
+   }
+  },
+  {
+   "who": "Claude pilot D",
+   "checked": "",
+   "calib": [],
+   "done": 2,
+   "items": 50,
+   "last": "2026-12-05T18:02:34.377855+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 2,
+     "items": 50
+    }
+   }
+  },
+  {
+   "who": "Claude pilot I",
    "checked": "",
    "calib": [],
    "done": 1,
    "items": 25,
-   "last": "2026-12-05T18:18:55.195944+00:00",
+   "last": "2026-12-05T18:18:47.115161+00:00",
    "open": 0,
    "by_type": {
     "ads_transcribe": {
@@ -180,12 +203,12 @@
    }
   },
   {
-   "who": "Claude pilot L",
+   "who": "Claude pilot J",
    "checked": "",
    "calib": [],
    "done": 1,
    "items": 25,
-   "last": "2026-12-05T18:38:50.565515+00:00",
+   "last": "2026-12-05T18:18:55.195944+00:00",
    "open": 0,
    "by_type": {
     "ads_transcribe": {
@@ -225,21 +248,6 @@
    }
   },
   {
-   "who": "Claude pilot I",
-   "checked": "",
-   "calib": [],
-   "done": 1,
-   "items": 25,
-   "last": "2026-12-05T18:18:47.115161+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_transcribe": {
-     "tasks": 1,
-     "items": 25
-    }
-   }
-  },
-  {
    "who": "Claude pilot C",
    "checked": "",
    "calib": [],
@@ -270,17 +278,17 @@
    }
   },
   {
-   "who": "Claude pilot D",
+   "who": "Claude pilot L",
    "checked": "",
    "calib": [],
-   "done": 2,
-   "items": 50,
-   "last": "2026-12-05T18:02:34.377855+00:00",
+   "done": 1,
+   "items": 25,
+   "last": "2026-12-05T18:38:50.565515+00:00",
    "open": 0,
    "by_type": {
     "ads_transcribe": {
-     "tasks": 2,
-     "items": 50
+     "tasks": 1,
+     "items": 25
     }
    }
   }
