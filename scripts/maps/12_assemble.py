@@ -14,7 +14,10 @@ MAPS = {"clason1926": dict(year=1926, tiles="work/maps/georef/clason1926_tiles.c
         "aaa1924": dict(year=1924, tiles="work/maps/georef/aaa1924_tiles.csv", tf="work/maps/georef/aaa_pa_sheet4_transform.json",
         label="AAA / Official road map of Pennsylvania, c.1924 (LoC 73693017, sheet cs000004r)",
         surface_map={"improved_primary": "improved", "improved_secondary": "improved", "authorized_unimproved": "other",
-                     "minor_fair_weather": "other", "mixed": "unclear", "unclear": "unclear"})}
+                     "minor_fair_weather": "other", "mixed": "unclear", "unclear": "unclear"}),
+        "aaa1916": dict(year=1916, tiles="work/maps/georef/aaa1916_tiles.csv", tf="work/maps/georef/aaa_pa_sheet1_transform.json",
+        label="AAA, Main traveled routes through Pennsylvania, 1916 (LoC 73693017, sheet cs000001r)",
+        surface_map={"main_artery": None, "other_road": None})}  # legend: heavy = main artery, not surface
 cols = ["year", "town_a", "town_b", "gnis_a", "gnis_b", "mode", "surface", "surface_raw", "distance_mi", "distance_kind", "crow_mi",
         "source", "source_ref", "confidence", "check_flag"]
 parts = []
@@ -25,7 +28,7 @@ for mid, m in MAPS.items():
     subprocess.run([py, "scripts/maps/07_tile_edges.py", m["tiles"], m["tf"], GZ, str(m["year"]), m["label"], out] + fs, check=True)
     e = pd.read_csv(out)
     e["surface_raw"] = e.surface
-    if m["surface_map"]: e["surface"] = e.surface.map(lambda v: m["surface_map"].get(v, "unclear"))
+    if m["surface_map"]: e["surface"] = e.surface.map(lambda v: m["surface_map"].get(v, None if None in m["surface_map"].values() else "unclear"))
     e = e.assign(distance_mi=e.road_mi, distance_kind="printed road miles (map)",
                  check_flag=np.where(e.detour.notna() & ((e.detour < .8) | (e.detour > 1.6)), "detour_out_of_range", ""))
     parts.append(e[cols])
@@ -41,7 +44,9 @@ for ed, fs in eds.items():
     b.loc[~b.adjacent, "check_flag"] = "not_adjacent_via_other_route"
     parts.append(b[cols])
 RAIL_MAPS = {"rm1924e": dict(year=1924, tiles="work/maps/georef/rm1924e_tiles.csv", tf="work/maps/georef/rm1924_pa_east_transform.json",
-             label="Rand McNally Commercial Atlas 1924, Pennsylvania Eastern Section (Rumsey 5028.036)")}
+             label="Rand McNally Commercial Atlas 1924, Pennsylvania Eastern Section (Rumsey 5028.036)"),
+             "rm1912e": dict(year=1912, tiles="work/maps/georef/rm1912e_tiles.csv", tf="work/maps/georef/rm1912_pa_east_transform.json",
+             label="Rand McNally Library Atlas 1912, Pennsylvania Eastern Section (Rumsey 2790.061)")}
 for mid, m in RAIL_MAPS.items():
     fs = sorted(glob.glob(f"work/maps/rail/{mid}_r*c*.json"))
     if not fs: continue
@@ -52,7 +57,7 @@ for mid, m in RAIL_MAPS.items():
                  distance_mi=e.crow_mi, distance_kind="great-circle miles", check_flag="")
     parts.append(e[cols])
 G = Gazetteer(GZ)
-for f in glob.glob("work/maps/rail/rm1912*.json"):
+for f in glob.glob("work/maps/rail/rm1912_hbg_crop.json"):
     rj = json.load(open(f)); rows = []
     for e in rj["edges"]:
         a = G.resolve(e["a"], near=(40.27, -76.88), max_mi=40); b = G.resolve(e["b"], near=(40.27, -76.88), max_mi=40)
