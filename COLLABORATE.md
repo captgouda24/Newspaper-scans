@@ -7,6 +7,10 @@ This guide is for collaborators who give some of their weekly Claude usage to th
 2. In Claude, connect GitHub (claude.ai Settings → Connectors) so your cloud sessions can push to the repo.
 3. Your cloud environment needs network access to `www.loc.gov`, `tile.loc.gov` and `huggingface.co`. The setup check below tests this. If it fails, add those hosts to your environment's allowed hosts.
 
+## What is open now (2026-12-05)
+- **Newspaper ads, whole pages (`ads_page`)**: the priority. Each task is two pages of one newspaper issue; you find and transcribe every ad on them, following `work/types/ads_page.md`. First wave: papers around Wilmington, Delaware (DE, MD, NJ, southeastern PA, DC), four issues a year per paper, 1900–1922. `claim` hands these out automatically.
+- **Dun Reference Books** are paused. A Dun task you already claimed can be finished; no new ones are handed out.
+
 ## What the session does (for Claude)
 1. Clone `captgouda24/Newspaper-scans` (branch `main`) and read this file.
 2. Run `python3 scripts/queue.py check --who "<collaborator name>"`. If it doesn't print `SETUP OK`, tell the human which lines failed and stop.
