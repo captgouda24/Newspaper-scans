@@ -1,17 +1,1 @@
-{
- "generated": "2026-12-05T23:23:00Z",
- "core": {
-  "from": 1870,
-  "to": 1922,
-  "issues": 97851,
-  "pages": 624046
- },
- "extended": {
-  "from": 1850,
-  "to": 1922,
-  "issues": 101369,
-  "pages": 637489
- },
- "source": "Chronicling America NDNP batch manifests (manifest-md5.txt, 97 batches), chroniclingamerica.loc.gov/data/batches/, retrieved 2026-12-05",
- "method": "Count unique (lccn, date, edition) issues and their .jp2 pages per year; scripts/02b_fetch_batch_manifests.py + 02c_build_title_year.py"
-}
+{"generated":"2026-12-05T00:00:00Z","provisional":true,"core":{"from":1870,"to":1922,"issues":2400000,"pages":null},"extended":{"from":1850,"to":1922,"issues":2650000,"pages":null},"source":"Rough decade estimates from the loc.gov Chronicling America dates facet (1870s ~240k, 1880s ~322k, 1890s ~474k, 1900s ~596k, 1910s ~634k issues; 1920-22 and 1850s guessed)","method":"Provisional; the coverage survey (counting every NDNP batch manifest) will replace this when complete"}
