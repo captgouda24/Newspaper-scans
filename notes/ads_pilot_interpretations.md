@@ -101,3 +101,13 @@ Several prices on one line, worth/value prices, FREE, gifts with purchase, inter
 - Model names without a maker (piano models): in brand.
 - "Prices on application": unpriced. "Less than seedsmen's prices": priced, null.
 - Loan amounts and bank resources: not itemized.
+
+## From worker L (ADP002)
+- Headline offer the ad retracts ("A $3 shoe for 80 cents - we cannot sell"): not itemized.
+- Price relative to another product ("1c each more than Mason's"): priced, null.
+- Quantity limits ("one to each customer"): discount_text.
+- Lot price conditional on a purchase: priced, condition in discount_text.
+- Real-estate subdivision name: brand.
+- Town printed only in body text or an office name: filled in.
+- "Worth $1 00" with no visible point: regular price null.
+- "At cost"/"below cost": unpriced, discount_text (followed H, not G).

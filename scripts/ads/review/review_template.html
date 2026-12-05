@@ -46,7 +46,7 @@
   .status.part { background: #fff3d6; color: #8a6100; }
   .status.none { background: #eee; color: #666; }
   .keys { font-size: 12px; color: #666; margin-top: 16px; border-top: 1px solid #eee; padding-top: 8px; }
-  kbd { border: 1px solid #bbb; border-bottom-width: 2px; border-radius: 3px; padding: 0 4px; font-size: 11px; background: #fafafa; }
+  kbd { border: 1px solid #bbb; border-bottom-width: 2px; border-radius: 3px; padding: 0 4px; font-size: 11px; background: #fafafa; color: #222; }
   tr.cur td { background: #f3f8ff; }
 </style>
 </head>
@@ -331,9 +331,9 @@ $("#importfile").onchange = (e) => {
       else if (f === "items_missed" || f === "rates_missed") a[f] = v === "" ? "" : parseInt(v, 10);
       else if (f === "comment") a.comment = v;
       else return;
-      n++;
+      if (v !== "") n++;
     });
-    save(); render(); alert(`Imported ${n} answers.`);
+    save(); render(); alert(`Imported ${n} non-blank answers.`);
   });
   e.target.value = "";
 };
