@@ -1,0 +1,90 @@
+{
+ "source": {
+  "ia_id": "baskes_gv1024_a92_1916_v_3",
+  "year": 1916,
+  "volume": "Official Automobile Blue Book 1916, vol. 3 (Easton Section)",
+  "pages": [
+   341,
+   342
+  ],
+  "leaves": [
+   378,
+   379
+  ],
+  "leaf_offset": 37,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5",
+  "skipped_pages": "342 (Delaware Water Gap Section index map)"
+ },
+ "routes": [
+  {
+   "route": 318,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Belfast",
+     "cum_mi": 8.1,
+     "kind": "thru",
+     "page": 341
+    },
+    {
+     "name": "Wind Gap",
+     "cum_mi": 12.7,
+     "kind": "step",
+     "page": 341
+    },
+    {
+     "name": "Ross Common",
+     "cum_mi": 14.6,
+     "kind": "thru",
+     "page": 341
+    },
+    {
+     "name": "Saylorsburg",
+     "cum_mi": 17.0,
+     "kind": "step",
+     "page": 341
+    },
+    {
+     "name": "Sciota",
+     "cum_mi": 20.7,
+     "kind": "step",
+     "page": 341
+    },
+    {
+     "name": "Snydersville",
+     "cum_mi": 23.6,
+     "kind": "step",
+     "page": 341
+    },
+    {
+     "name": "Tannersville",
+     "cum_mi": 29.4,
+     "kind": "thru",
+     "page": 341
+    },
+    {
+     "name": "Wilkes-Barre",
+     "cum_mi": 73.3,
+     "kind": "step",
+     "page": 341,
+     "via_other_route": true,
+     "printed_mi": 73.3,
+     "note": "At 30.0: 'Reset odometer at 12.6, turn right and follow Route 323 to Wilkes-Barre' (43.3 intermediate); printed 73.3 is already from the route origin (30.0 + 43.3), so no offset applied"
+    }
+   ],
+   "continuation": true,
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": null,
+    "segments_tile": null,
+    "note": "end of Route 318 (Easton to Wilkes-Barre, 73.3 m., header on page 340, previous shard); ends at Wilkes-Barre 73.3 = header total. Bartonsville Sta. (26.8) omitted as a station; places along Route 323 not printed here"
+   }
+  }
+ ]
+}

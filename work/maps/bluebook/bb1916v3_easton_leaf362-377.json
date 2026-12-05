@@ -1,0 +1,1204 @@
+{
+ "source": {
+  "ia_id": "baskes_gv1024_a92_1916_v_3",
+  "year": 1916,
+  "volume": "Official Automobile Blue Book 1916, vol. 3 (Easton Section)",
+  "pages": [
+   325,
+   326,
+   327,
+   328,
+   329,
+   330,
+   331,
+   332,
+   333,
+   334,
+   335,
+   336,
+   337,
+   338,
+   339,
+   340
+  ],
+  "leaves": [
+   362,
+   363,
+   364,
+   365,
+   366,
+   367,
+   368,
+   369,
+   370,
+   371,
+   372,
+   373,
+   374,
+   375,
+   376,
+   377
+  ],
+  "leaf_offset": 37,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5",
+  "skipped_pages": "325 (Easton Section index map), 326 (Easton city map + ads); 327 has the Easton route list and points of interest before Route 301",
+  "note": "Routes 309A, 314R are stored with route 309/314 and variant 'A'/'R' (printed alphanumeric route numbers); the Note (a) alternate of Route 301 has variant 'a'"
+ },
+ "routes": [
+  {
+   "route": 301,
+   "origin": "Easton",
+   "destination": "Reading",
+   "total_mi": 51.6,
+   "reverse_route": 410,
+   "surface_text": "Via Bethlehem and Allentown. First 18 miles alternating dirt and pike, followed by a 6-mile stretch of dirt road; balance state macadam. For wet weather option via Nazareth, see Note (a) to Bethlehem.",
+   "surface_segments": [
+    [
+     0.0,
+     18.0,
+     "alternating dirt and pike"
+    ],
+    [
+     18.0,
+     24.0,
+     "dirt road"
+    ],
+    [
+     24.0,
+     51.6,
+     "state macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 327,
+     "state": "PA"
+    },
+    {
+     "name": "Butztown",
+     "cum_mi": 7.4,
+     "kind": "thru",
+     "page": 327
+    },
+    {
+     "name": "Bethlehem",
+     "cum_mi": 11.1,
+     "kind": "step",
+     "page": 328
+    },
+    {
+     "name": "Allentown",
+     "cum_mi": 16.3,
+     "kind": "step",
+     "page": 328
+    },
+    {
+     "name": "Monterey",
+     "cum_mi": 31.5,
+     "kind": "thru",
+     "page": 329
+    },
+    {
+     "name": "Kutztown",
+     "cum_mi": 34.9,
+     "kind": "step",
+     "page": 329
+    },
+    {
+     "name": "Moselem Springs",
+     "cum_mi": 38.7,
+     "kind": "thru",
+     "page": 329
+    },
+    {
+     "name": "Kirbyville",
+     "cum_mi": 40.2,
+     "kind": "thru",
+     "page": 329
+    },
+    {
+     "name": "Maiden Creek",
+     "cum_mi": 42.8,
+     "kind": "thru",
+     "page": 329
+    },
+    {
+     "name": "Temple",
+     "cum_mi": 45.9,
+     "kind": "thru",
+     "page": 329
+    },
+    {
+     "name": "Center Square",
+     "cum_mi": 47.4,
+     "kind": "thru",
+     "page": 329
+    },
+    {
+     "name": "Reading",
+     "cum_mi": 51.6,
+     "kind": "step",
+     "page": 329
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 301,
+   "origin": "Easton",
+   "destination": "Allentown",
+   "total_mi": 20.8,
+   "reverse_route": null,
+   "surface_text": "Optional way to Allentown. Best in wet weather.",
+   "surface_segments": [
+    [
+     0.0,
+     20.8,
+     "Optional way to Allentown. Best in wet weather."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 329
+    },
+    {
+     "name": "Bethlehem",
+     "cum_mi": 15.6,
+     "kind": "step",
+     "page": 330
+    },
+    {
+     "name": "Allentown",
+     "cum_mi": 20.8,
+     "kind": "step",
+     "page": 330
+    }
+   ],
+   "variant": "a",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Note (a) to Route 301; header gives no total (20.8 = last printed mileage). At 6.6 '(Right leads to center of Nazareth.)' - Nazareth not passed, omitted"
+   }
+  },
+  {
+   "route": 303,
+   "origin": "Allentown",
+   "destination": "Philadelphia",
+   "total_mi": 54.1,
+   "reverse_route": 257,
+   "surface_text": "Longer but preferred route via Sellersville. Mostly good pike all the way. Toll for runabout, 51c. Descriptive outline in Route 257.",
+   "surface_segments": [
+    [
+     0.0,
+     54.1,
+     "Mostly good pike all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Allentown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 330
+    },
+    {
+     "name": "Center Valley",
+     "cum_mi": 7.4,
+     "kind": "thru",
+     "page": 330
+    },
+    {
+     "name": "Coopersburg",
+     "cum_mi": 8.7,
+     "kind": "thru",
+     "page": 330
+    },
+    {
+     "name": "Quakertown",
+     "cum_mi": 14.8,
+     "kind": "step",
+     "page": 330
+    },
+    {
+     "name": "Sellersville",
+     "cum_mi": 21.3,
+     "kind": "step",
+     "page": 330
+    },
+    {
+     "name": "Line Lexington",
+     "cum_mi": 27.5,
+     "kind": "step",
+     "page": 330,
+     "note": "named in parentheses on the step line 'Diagonal cross-roads; turn right (Line Lexington)'"
+    },
+    {
+     "name": "Montgomeryville",
+     "cum_mi": 30.5,
+     "kind": "step",
+     "page": 330
+    },
+    {
+     "name": "Springhouse",
+     "cum_mi": 35.1,
+     "kind": "step",
+     "page": 331
+    },
+    {
+     "name": "Ambler",
+     "cum_mi": 37.4,
+     "kind": "thru",
+     "page": 331
+    },
+    {
+     "name": "Philadelphia",
+     "cum_mi": 54.1,
+     "kind": "step",
+     "page": 331
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 304,
+   "origin": "Easton",
+   "destination": "Philadelphia",
+   "total_mi": 56.3,
+   "reverse_route": 258,
+   "surface_text": "Short but poorer route via Doylestown and Ogontz. One-half macadam, balance fair-to-good dirt and stone. Descriptive outline in Route 258.",
+   "surface_segments": [
+    [
+     0.0,
+     56.3,
+     "One-half macadam, balance fair-to-good dirt and stone"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 331
+    },
+    {
+     "name": "Raubsville",
+     "cum_mi": 5.5,
+     "kind": "step",
+     "page": 331
+    },
+    {
+     "name": "Riegelsville",
+     "cum_mi": 8.9,
+     "kind": "thru",
+     "page": 331
+    },
+    {
+     "name": "Monroe",
+     "cum_mi": 10.5,
+     "kind": "thru",
+     "page": 331
+    },
+    {
+     "name": "Kintnersville",
+     "cum_mi": 12.0,
+     "kind": "step",
+     "page": 332
+    },
+    {
+     "name": "Ottsville",
+     "cum_mi": 18.7,
+     "kind": "thru",
+     "page": 332
+    },
+    {
+     "name": "Pipersville",
+     "cum_mi": 22.3,
+     "kind": "step",
+     "page": 332
+    },
+    {
+     "name": "Plumsteadville",
+     "cum_mi": 25.1,
+     "kind": "thru",
+     "page": 332
+    },
+    {
+     "name": "Danboro",
+     "cum_mi": 27.6,
+     "kind": "thru",
+     "page": 332
+    },
+    {
+     "name": "Doylestown",
+     "cum_mi": 30.7,
+     "kind": "step",
+     "page": 332
+    },
+    {
+     "name": "Neshaminy",
+     "cum_mi": 36.5,
+     "kind": "step",
+     "page": 332
+    },
+    {
+     "name": "Horsham",
+     "cum_mi": 39.8,
+     "kind": "step",
+     "page": 332
+    },
+    {
+     "name": "Willow Grove",
+     "cum_mi": 42.6,
+     "kind": "step",
+     "page": 332
+    },
+    {
+     "name": "Abington",
+     "cum_mi": 44.6,
+     "kind": "thru",
+     "page": 332
+    },
+    {
+     "name": "Jenkintown",
+     "cum_mi": 46.2,
+     "kind": "step",
+     "page": 332
+    },
+    {
+     "name": "Ogontz",
+     "cum_mi": 47.6,
+     "kind": "thru",
+     "page": 332
+    },
+    {
+     "name": "Philadelphia",
+     "cum_mi": 56.3,
+     "kind": "step",
+     "page": 332
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "'One-half macadam' gives no breakpoint, so one segment. Page 332 running header says Route 306 but its top half finishes Route 304"
+   }
+  },
+  {
+   "route": 306,
+   "origin": "Easton",
+   "destination": "Trenton",
+   "total_mi": 51.6,
+   "reverse_route": 161,
+   "surface_text": "Via the Delaware River. Macadam first twelve and last nineteen miles; balance fair dirt, narrow between Monroe and Stockton. Descriptive outline in Route 161.",
+   "surface_segments": [
+    [
+     0.0,
+     12.0,
+     "Macadam"
+    ],
+    [
+     12.0,
+     32.6,
+     "fair dirt, narrow between Monroe and Stockton"
+    ],
+    [
+     32.6,
+     51.6,
+     "Macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 332,
+     "state": "PA"
+    },
+    {
+     "name": "Riegelsville",
+     "cum_mi": 9.0,
+     "kind": "thru",
+     "page": 332,
+     "note": "'Straight thru outskirts of Riegelsville'"
+    },
+    {
+     "name": "Monroe",
+     "cum_mi": 10.8,
+     "kind": "thru",
+     "page": 332
+    },
+    {
+     "name": "Point Pleasant",
+     "cum_mi": 27.3,
+     "kind": "step",
+     "page": 333,
+     "state": "PA"
+    },
+    {
+     "name": "Stockton",
+     "cum_mi": 33.0,
+     "kind": "step",
+     "page": 333,
+     "state": "NJ"
+    },
+    {
+     "name": "Lambertville",
+     "cum_mi": 36.5,
+     "kind": "step",
+     "page": 333
+    },
+    {
+     "name": "Titusville",
+     "cum_mi": 42.3,
+     "kind": "thru",
+     "page": 333
+    },
+    {
+     "name": "Washington Crossing",
+     "cum_mi": 43.5,
+     "kind": "step",
+     "page": 333
+    },
+    {
+     "name": "Trenton",
+     "cum_mi": 51.6,
+     "kind": "step",
+     "page": 333,
+     "state": "NJ"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Scudders Falls Sta. (45.9) omitted as a station"
+   }
+  },
+  {
+   "route": 309,
+   "origin": "Easton",
+   "destination": "New York City",
+   "total_mi": 81.7,
+   "reverse_route": 41,
+   "surface_text": "Via Washington, Clinton and Somerville. Macadam all the way. Descriptive Outline in Route 41.",
+   "surface_segments": [
+    [
+     0.0,
+     81.7,
+     "Macadam all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 333,
+     "state": "PA"
+    },
+    {
+     "name": "Phillipsburg",
+     "cum_mi": 0.3,
+     "kind": "step",
+     "page": 333
+    },
+    {
+     "name": "New Village",
+     "cum_mi": 7.0,
+     "kind": "thru",
+     "page": 333
+    },
+    {
+     "name": "Washington",
+     "cum_mi": 13.0,
+     "kind": "step",
+     "page": 333
+    },
+    {
+     "name": "New Hampton",
+     "cum_mi": 16.6,
+     "kind": "step",
+     "page": 333
+    },
+    {
+     "name": "Hampton",
+     "cum_mi": 17.9,
+     "kind": "step",
+     "page": 334
+    },
+    {
+     "name": "Glen Gardner",
+     "cum_mi": 19.0,
+     "kind": "thru",
+     "page": 334
+    },
+    {
+     "name": "Clinton",
+     "cum_mi": 23.8,
+     "kind": "step",
+     "page": 334
+    },
+    {
+     "name": "Annandale",
+     "cum_mi": 25.4,
+     "kind": "thru",
+     "page": 334
+    },
+    {
+     "name": "Lebanon",
+     "cum_mi": 27.8,
+     "kind": "thru",
+     "page": 334
+    },
+    {
+     "name": "Potterstown",
+     "cum_mi": 29.9,
+     "kind": "thru",
+     "page": 334
+    },
+    {
+     "name": "White House",
+     "cum_mi": 32.9,
+     "kind": "step",
+     "page": 334
+    },
+    {
+     "name": "North Branch",
+     "cum_mi": 37.2,
+     "kind": "thru",
+     "page": 334
+    },
+    {
+     "name": "Somerville",
+     "cum_mi": 41.2,
+     "kind": "step",
+     "page": 334
+    },
+    {
+     "name": "Bound Brook",
+     "cum_mi": 45.7,
+     "kind": "thru",
+     "page": 334,
+     "note": "'passing thru outskirts of Bound Brook'"
+    },
+    {
+     "name": "Dunellen",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 334,
+     "note": "'joining trolley 48.3 thru North Ave., Dunellen' - no mileage printed for Dunellen (between 48.3 and 52.7)"
+    },
+    {
+     "name": "Plainfield",
+     "cum_mi": 52.7,
+     "kind": "step",
+     "page": 334
+    },
+    {
+     "name": "Westfield",
+     "cum_mi": 57.6,
+     "kind": "step",
+     "page": 334
+    },
+    {
+     "name": "Elizabeth",
+     "cum_mi": 64.8,
+     "kind": "step",
+     "page": 334
+    },
+    {
+     "name": "Newark",
+     "cum_mi": 69.9,
+     "kind": "step",
+     "page": 334
+    },
+    {
+     "name": "Jersey City",
+     "cum_mi": 75.0,
+     "kind": "step",
+     "page": 335
+    },
+    {
+     "name": "Weehawken",
+     "cum_mi": 81.7,
+     "kind": "step",
+     "page": 335,
+     "note": "'Weehawken-West Forty-second St. Ferry' (ferry to New York City)"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Plainfield Sta., Fanwood Sta. (55.5), Cranford Sta. omitted as stations. Route ends at the Weehawken ferry; New York City is reached by ferry"
+   }
+  },
+  {
+   "route": 309,
+   "origin": "Easton",
+   "destination": "Clinton",
+   "total_mi": 17.3,
+   "reverse_route": null,
+   "surface_text": "Direct, but poor and very hilly route.",
+   "surface_segments": [
+    [
+     0.0,
+     17.3,
+     "Direct, but poor and very hilly route."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 335,
+     "state": "PA"
+    },
+    {
+     "name": "Phillipsburg",
+     "cum_mi": 0.3,
+     "kind": "step",
+     "page": 335,
+     "state": "NJ"
+    },
+    {
+     "name": "Bloomsbury",
+     "cum_mi": 7.2,
+     "kind": "step",
+     "page": 335
+    },
+    {
+     "name": "West Portal",
+     "cum_mi": 10.0,
+     "kind": "step",
+     "page": 336
+    },
+    {
+     "name": "Clinton",
+     "cum_mi": 17.3,
+     "kind": "step",
+     "page": 336
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Route 309 A (stored as route 309, variant 'A' per the printed number 309A; reverse route 41A). 'Lime Kiln in fork' (5.2) is a kiln, not a place; unnamed Sta. at 17.1; reverse route printed as 41A (schema needs an integer, set null)"
+   },
+   "variant": "A"
+  },
+  {
+   "route": 312,
+   "origin": "Easton",
+   "destination": "New York City",
+   "total_mi": 79.9,
+   "reverse_route": 40,
+   "surface_text": "Via Morristown and Montclair. A section of the most used and best trunk line from Central Pennsylvania to New York. Fine macadam practically all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     79.9,
+     "Fine macadam practically all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 336,
+     "state": "PA"
+    },
+    {
+     "name": "Phillipsburg",
+     "cum_mi": 0.3,
+     "kind": "step",
+     "page": 336,
+     "state": "NJ"
+    },
+    {
+     "name": "New Village",
+     "cum_mi": 7.0,
+     "kind": "thru",
+     "page": 336
+    },
+    {
+     "name": "Washington",
+     "cum_mi": 13.0,
+     "kind": "step",
+     "page": 336
+    },
+    {
+     "name": "Beatyestown",
+     "cum_mi": 21.6,
+     "kind": "thru",
+     "page": 336,
+     "note": "'Pass Beatyestown P. O.'"
+    },
+    {
+     "name": "Weehawken",
+     "cum_mi": 79.9,
+     "kind": "step",
+     "page": 336,
+     "via_other_route": true,
+     "printed_mi": 79.9,
+     "note": "'Set odometer at 28.5 and follow Route 332 to Weehawken—West 42nd St. Ferry' at 23.5; printed total 79.9 (=23.5+56.4) is already from the route origin"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "At 23.5: set odometer at 28.5 and follow Route 332 (offset -5.0 from Route 332 mileage); intermediate places on Route 332 (Morristown, Montclair) not printed here"
+   }
+  },
+  {
+   "route": 314,
+   "origin": "Easton",
+   "destination": "Warwick",
+   "total_mi": 73.2,
+   "reverse_route": null,
+   "surface_text": "Via Hackettstown and Newton. A cross country route avoiding large centers and considerably lessening the distance. Macadam and good dirt all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     73.2,
+     "Macadam and good dirt all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 336,
+     "state": "PA"
+    },
+    {
+     "name": "Phillipsburg",
+     "cum_mi": 0.3,
+     "kind": "step",
+     "page": 336,
+     "state": "NJ"
+    },
+    {
+     "name": "New Village",
+     "cum_mi": 7.0,
+     "kind": "thru",
+     "page": 336
+    },
+    {
+     "name": "Washington",
+     "cum_mi": 13.0,
+     "kind": "step",
+     "page": 336
+    },
+    {
+     "name": "Beatyestown",
+     "cum_mi": 21.6,
+     "kind": "thru",
+     "page": 337,
+     "note": "'Pass Beatyestown P. O.'"
+    },
+    {
+     "name": "Hackettstown",
+     "cum_mi": 24.9,
+     "kind": "step",
+     "page": 337
+    },
+    {
+     "name": "Allamuchy",
+     "cum_mi": 30.0,
+     "kind": "thru",
+     "page": 337
+    },
+    {
+     "name": "Newton",
+     "cum_mi": 40.9,
+     "kind": "step",
+     "page": 337
+    },
+    {
+     "name": "Papakating",
+     "cum_mi": 49.5,
+     "kind": "thru",
+     "page": 337,
+     "note": "'Papakating P. O.'"
+    },
+    {
+     "name": "Sussex",
+     "cum_mi": 54.7,
+     "kind": "step",
+     "page": 337
+    },
+    {
+     "name": "Hamburg",
+     "cum_mi": 59.2,
+     "kind": "step",
+     "page": 337
+    },
+    {
+     "name": "McAfee",
+     "cum_mi": 61.7,
+     "kind": "step",
+     "page": 337,
+     "state": "NJ"
+    },
+    {
+     "name": "New Milford",
+     "cum_mi": 70.0,
+     "kind": "step",
+     "page": 337,
+     "state": "NY"
+    },
+    {
+     "name": "Warwick",
+     "cum_mi": 73.2,
+     "kind": "step",
+     "page": 337
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Reverse route printed as 314R (set null). Tranquility mentioned only as 'straight on leads into village of Tranquility' (not passed), omitted"
+   }
+  },
+  {
+   "route": 314,
+   "origin": "Warwick",
+   "destination": "Easton",
+   "total_mi": 73.2,
+   "reverse_route": 314,
+   "surface_text": "Via Hamburg and Sussex. A cross-country road, avoiding large centers. Macadam and good gravel.",
+   "surface_segments": [
+    [
+     0.0,
+     73.2,
+     "Macadam and good gravel"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Warwick",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 337
+    },
+    {
+     "name": "New Milford",
+     "cum_mi": 3.2,
+     "kind": "step",
+     "page": 338,
+     "state": "NY"
+    },
+    {
+     "name": "Vernon",
+     "cum_mi": 7.9,
+     "kind": "step",
+     "page": 338,
+     "state": "NJ"
+    },
+    {
+     "name": "McAfee",
+     "cum_mi": 11.5,
+     "kind": "step",
+     "page": 338
+    },
+    {
+     "name": "Hamburg",
+     "cum_mi": 14.0,
+     "kind": "step",
+     "page": 338
+    },
+    {
+     "name": "Sussex",
+     "cum_mi": 18.5,
+     "kind": "step",
+     "page": 338
+    },
+    {
+     "name": "Papakating",
+     "cum_mi": 23.4,
+     "kind": "thru",
+     "page": 338
+    },
+    {
+     "name": "Newton",
+     "cum_mi": 32.3,
+     "kind": "step",
+     "page": 338
+    },
+    {
+     "name": "Allamuchy",
+     "cum_mi": 43.2,
+     "kind": "thru",
+     "page": 338
+    },
+    {
+     "name": "Hackettstown",
+     "cum_mi": 48.3,
+     "kind": "step",
+     "page": 338
+    },
+    {
+     "name": "Beatyestown",
+     "cum_mi": 51.6,
+     "kind": "thru",
+     "page": 338,
+     "note": "'Pass Beatyestown P. O.'"
+    },
+    {
+     "name": "Washington",
+     "cum_mi": 60.2,
+     "kind": "step",
+     "page": 338
+    },
+    {
+     "name": "New Village",
+     "cum_mi": 66.2,
+     "kind": "thru",
+     "page": 338
+    },
+    {
+     "name": "Phillipsburg",
+     "cum_mi": 72.9,
+     "kind": "step",
+     "page": 339,
+     "state": "NJ"
+    },
+    {
+     "name": "Easton",
+     "cum_mi": 73.2,
+     "kind": "step",
+     "page": 339,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Route 314 R (printed number 314R; stored as route 314 with variant 'R'). Tranquility not passed ('Right leads into village of Tranquility'), omitted"
+   },
+   "variant": "R"
+  },
+  {
+   "route": 315,
+   "origin": "Easton",
+   "destination": "Delaware Water Gap",
+   "total_mi": 26.8,
+   "reverse_route": 330,
+   "surface_text": "Best way, via Phillipsburg and Belvidere. Mostly good macadam; balance good dirt.",
+   "surface_segments": [
+    [
+     0.0,
+     26.8,
+     "Mostly good macadam; balance good dirt"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 339,
+     "state": "PA"
+    },
+    {
+     "name": "Phillipsburg",
+     "cum_mi": 0.3,
+     "kind": "step",
+     "page": 339,
+     "state": "NJ"
+    },
+    {
+     "name": "Harmony",
+     "cum_mi": 5.3,
+     "kind": "thru",
+     "page": 339
+    },
+    {
+     "name": "Belvidere",
+     "cum_mi": 13.1,
+     "kind": "step",
+     "page": 339,
+     "state": "NJ"
+    },
+    {
+     "name": "Delaware",
+     "cum_mi": 18.5,
+     "kind": "step",
+     "page": 339,
+     "state": "NJ"
+    },
+    {
+     "name": "Portland",
+     "cum_mi": 21.6,
+     "kind": "step",
+     "page": 339,
+     "state": "PA"
+    },
+    {
+     "name": "Delaware Water Gap",
+     "cum_mi": 26.8,
+     "kind": "step",
+     "page": 339
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 316,
+   "origin": "Easton",
+   "destination": "Delaware Water Gap",
+   "total_mi": 24.4,
+   "reverse_route": 329,
+   "surface_text": "Via Richmond and Portland. Macadam first 13 and last 3 miles; balance fair dirt roads.",
+   "surface_segments": [
+    [
+     0.0,
+     13.0,
+     "Macadam"
+    ],
+    [
+     13.0,
+     21.4,
+     "fair dirt roads"
+    ],
+    [
+     21.4,
+     24.4,
+     "Macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 340
+    },
+    {
+     "name": "Sandts Eddy",
+     "cum_mi": 1.7,
+     "kind": "thru",
+     "page": 340
+    },
+    {
+     "name": "Martins Creek",
+     "cum_mi": 7.9,
+     "kind": "step",
+     "page": 340
+    },
+    {
+     "name": "Richmond",
+     "cum_mi": 12.8,
+     "kind": "step",
+     "page": 340
+    },
+    {
+     "name": "Centerville",
+     "cum_mi": 14.9,
+     "kind": "thru",
+     "page": 340
+    },
+    {
+     "name": "Mt. Bethel",
+     "cum_mi": 17.2,
+     "kind": "thru",
+     "page": 340
+    },
+    {
+     "name": "Portland",
+     "cum_mi": 18.7,
+     "kind": "step",
+     "page": 340
+    },
+    {
+     "name": "Slateford",
+     "cum_mi": 20.8,
+     "kind": "thru",
+     "page": 340
+    },
+    {
+     "name": "Delaware Water Gap",
+     "cum_mi": 24.4,
+     "kind": "step",
+     "page": 340
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 318,
+   "origin": "Easton",
+   "destination": "Wilkes-Barre",
+   "total_mi": 73.3,
+   "reverse_route": 397,
+   "surface_text": "Fair-to-good dirt roads first 24 miles, balance macadam and good gravel, with steep climb over Pocono Mountains.",
+   "surface_segments": [
+    [
+     0.0,
+     24.0,
+     "Fair-to-good dirt roads"
+    ],
+    [
+     24.0,
+     73.3,
+     "macadam and good gravel, with steep climb over Pocono Mountains"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 340
+    },
+    {
+     "name": "Stockertown",
+     "cum_mi": 5.9,
+     "kind": "step",
+     "page": 340
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "segments_tile": true,
+    "note": "continues past the last page of this shard (page 340); Belfast Jct. (6.8) omitted as a railroad junction"
+   }
+  }
+ ]
+}

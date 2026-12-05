@@ -31,6 +31,9 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 | `data/maps/towns.csv` | 40K | `0fe69ac494f9a079` | Town gazetteer (GNIS ids, coordinates, printed names) for all edges (supersedes towns_pilot.csv) | claude/maps |
 | `output/maps/handcheck/clason1926_all/` | 5.3M | n/a | Random 60-edge hand-check sample across all 9 tiles (Rumsey-derived crops, CC BY-NC-SA, attribution in README) | claude/maps |
 
+| `data/national/gazetteer_gnis_us.csv.gz` | 3.9M | `b7d0d87c06aeed89` | USGS GNIS populated places, contiguous US + DC (188,561), archive 2021-08-25 AllStates.zip (https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/Archive/MainDomestic/AllStates.zip); `scripts/maps/21_national_gazetteer.py` | claude/maps |
+| `data/maps/edges_consensus.csv` | 0.4M | `ed113dd2838a31ca` | One row per town pair and mode with support grade across sources; `scripts/maps/20_consensus.py` | claude/maps |
+
 ### Maps workstream files on Hugging Face (https://huggingface.co/datasets/captgouda24/newspaper-ads-data, private)
 | Path | Size | SHA-256 (prefix) | Source | Date |
 |---|---|---|---|---|

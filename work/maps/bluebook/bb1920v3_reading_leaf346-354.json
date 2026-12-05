@@ -1,0 +1,778 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1920_vol_3",
+  "year": 1920,
+  "volume": "Official Automobile Blue Book 1920, vol. 3 (Reading Section)",
+  "leaf_offset": 23,
+  "pages": [
+   323,
+   324,
+   325,
+   326,
+   327,
+   328,
+   329,
+   330,
+   331
+  ],
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5 (subagent, prompt v2), read from page images",
+  "notes": "Leaf offset 23. Page 323 opens mid-route (a Reading-Philadelphia route ending at 56.5 mi); its header is on page 321/322, which no shard covers (Lancaster shard ends at leaf 343 = p.320, this one starts at leaf 346 = p.323). Its number 272 is assumed, not printed here. Route 271 (p.320) body also falls in that gap. Last route (280) ends on p.331."
+ },
+ "routes": [
+  {
+   "route": 272,
+   "continuation": true,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "places": [
+    {
+     "name": "Harmonville",
+     "cum_mi": 39.8,
+     "kind": "thru",
+     "page": 323
+    },
+    {
+     "name": "Barren Hill",
+     "cum_mi": 41.8,
+     "kind": "thru",
+     "page": 323
+    },
+    {
+     "name": "Chestnut Hill",
+     "cum_mi": 44.9,
+     "kind": "step",
+     "page": 323
+    },
+    {
+     "name": "Oak Lane",
+     "cum_mi": 49.4,
+     "kind": "step",
+     "page": 323
+    },
+    {
+     "name": "Branchtown",
+     "cum_mi": 50.1,
+     "kind": "thru",
+     "page": 323
+    },
+    {
+     "name": "Philadelphia",
+     "cum_mi": 56.5,
+     "kind": "step",
+     "page": 323
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "note": "Route number not printed on these pages (page 323 running header names Route 273, the next route); 272 assumed as the route between 271 (p.320) and 273. Header on page 321/322, outside this shard."
+   }
+  },
+  {
+   "route": 273,
+   "origin": "Reading, Pa.",
+   "destination": "Wilmington, Del.",
+   "total_mi": 56.3,
+   "reverse_route": 783,
+   "surface_text": "Via E. Downingtown, Whitford, and West Chester. Alternating stretches of gravel, macadam and stone pike. Summary: 29.7 miles gravel; 19.6 miles macadam; 7 miles stone pike.",
+   "surface_segments": [
+    [
+     0.0,
+     56.3,
+     "Via E. Downingtown, Whitford, and West Chester. Alternating stretches of gravel, macadam and stone pike. Summary: 29.7 miles gravel; 19.6 miles macadam; 7 miles stone pike."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Reading",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 323
+    },
+    {
+     "name": "Loag's Corners",
+     "cum_mi": 19.7,
+     "kind": "step",
+     "page": 324
+    },
+    {
+     "name": "Barneston",
+     "cum_mi": 21.4,
+     "kind": "thru",
+     "page": 324
+    },
+    {
+     "name": "Brandywine Manor",
+     "cum_mi": 24.3,
+     "kind": "step",
+     "page": 324
+    },
+    {
+     "name": "Guthriesville",
+     "cum_mi": 27.6,
+     "kind": "thru",
+     "page": 324
+    },
+    {
+     "name": "E. Downingtown",
+     "cum_mi": 31.5,
+     "kind": "step",
+     "page": 324
+    },
+    {
+     "name": "Whitford",
+     "cum_mi": 34.9,
+     "kind": "step",
+     "page": 324
+    },
+    {
+     "name": "West Chester",
+     "cum_mi": 40.1,
+     "kind": "step",
+     "page": 324
+    },
+    {
+     "name": "Brandywine Summit",
+     "cum_mi": 47.1,
+     "kind": "thru",
+     "page": 324,
+     "state": "PA"
+    },
+    {
+     "name": "Wilmington",
+     "cum_mi": 56.3,
+     "kind": "step",
+     "page": 324,
+     "state": "DE"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 274,
+   "origin": "Reading",
+   "destination": "Lancaster, Pa.",
+   "total_mi": 34.2,
+   "reverse_route": 267,
+   "surface_text": "Via Shillington, Adamstown, Reamstown, Ephrata, Akron, Brownstown and Mechanicsburg. First 3.2 miles macadam; next 14.3 miles stone; balance (16.7 miles) macadam. Summary: 19.9 miles macadam; 14.3 miles stone.",
+   "surface_segments": [
+    [
+     0.0,
+     3.2,
+     "macadam"
+    ],
+    [
+     3.2,
+     17.5,
+     "stone"
+    ],
+    [
+     17.5,
+     34.2,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Reading",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 324
+    },
+    {
+     "name": "Shillington",
+     "cum_mi": 3.2,
+     "kind": "step",
+     "page": 324
+    },
+    {
+     "name": "Gouglersville",
+     "cum_mi": 7.3,
+     "kind": "thru",
+     "page": 324
+    },
+    {
+     "name": "Adamstown",
+     "cum_mi": 10.7,
+     "kind": "step",
+     "page": 324
+    },
+    {
+     "name": "Swartzville",
+     "cum_mi": 11.8,
+     "kind": "thru",
+     "page": 324
+    },
+    {
+     "name": "Reamstown",
+     "cum_mi": 14.9,
+     "kind": "step",
+     "page": 325
+    },
+    {
+     "name": "Ephrata",
+     "cum_mi": 18.3,
+     "kind": "step",
+     "page": 325
+    },
+    {
+     "name": "Akron",
+     "cum_mi": 20.6,
+     "kind": "step",
+     "page": 325
+    },
+    {
+     "name": "Brownstown",
+     "cum_mi": 23.1,
+     "kind": "step",
+     "page": 325
+    },
+    {
+     "name": "Talmage",
+     "cum_mi": 23.9,
+     "kind": "thru",
+     "page": 325
+    },
+    {
+     "name": "Mechanicsburg",
+     "cum_mi": 26.1,
+     "kind": "step",
+     "page": 325,
+     "note": "printed 'Mechanicsburg (P. O. Leacock)'"
+    },
+    {
+     "name": "Lancaster",
+     "cum_mi": 34.2,
+     "kind": "step",
+     "page": 325
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 276,
+   "origin": "Reading",
+   "destination": "Harrisburg, Pa.",
+   "total_mi": 52.8,
+   "reverse_route": 478,
+   "surface_text": "Via Wernersville, Womelsdorf, Lebanon and Hummelstown. Macadam and stone roads all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     52.8,
+     "Via Wernersville, Womelsdorf, Lebanon and Hummelstown. Macadam and stone roads all the way."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Reading",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 325
+    },
+    {
+     "name": "Sinking Springs",
+     "cum_mi": 5.0,
+     "kind": "step",
+     "page": 325
+    },
+    {
+     "name": "Wernersville",
+     "cum_mi": 8.1,
+     "kind": "step",
+     "page": 325
+    },
+    {
+     "name": "Robesonia",
+     "cum_mi": 11.6,
+     "kind": "step",
+     "page": 325
+    },
+    {
+     "name": "Womelsdorf",
+     "cum_mi": 14.2,
+     "kind": "step",
+     "page": 325
+    },
+    {
+     "name": "Stouchsburg",
+     "cum_mi": 17.1,
+     "kind": "thru",
+     "page": 325
+    },
+    {
+     "name": "Myerstown",
+     "cum_mi": 20.8,
+     "kind": "thru",
+     "page": 325
+    },
+    {
+     "name": "Avon",
+     "cum_mi": 25.4,
+     "kind": "thru",
+     "page": 326
+    },
+    {
+     "name": "Lebanon",
+     "cum_mi": 27.5,
+     "kind": "step",
+     "page": 326
+    },
+    {
+     "name": "Annville",
+     "cum_mi": 32.1,
+     "kind": "step",
+     "page": 326
+    },
+    {
+     "name": "Palmyra",
+     "cum_mi": 36.7,
+     "kind": "step",
+     "page": 326
+    },
+    {
+     "name": "Hershey",
+     "cum_mi": 40.0,
+     "kind": "step",
+     "page": 326
+    },
+    {
+     "name": "Swatara",
+     "cum_mi": 41.0,
+     "kind": "thru",
+     "page": 326
+    },
+    {
+     "name": "Hummelstown",
+     "cum_mi": 43.4,
+     "kind": "step",
+     "page": 326
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 52.8,
+     "kind": "step",
+     "page": 327
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 278,
+   "origin": "Reading",
+   "destination": "Williamsport, Pa.",
+   "total_mi": 122.9,
+   "reverse_route": 459,
+   "surface_text": "Via Hamburg, Orwigsburg, Pottsville, Saint Clair, Ashland, Mt. Carmel, Shamokin, Sunbury, Northumberland, Milton and Muncy. First 13.2 miles macadam; next 2.2 miles under construction (to be concrete); 2 miles macadam; 9.6 miles under construction (to be concrete); 11 miles macadam; 15.1 miles gravel; 17.7 miles macadam; next 13.5 miles to Northumberland under construction (to be macadam); balance (38.4 miles) gravel and shale.",
+   "surface_segments": [
+    [
+     0.0,
+     13.2,
+     "macadam"
+    ],
+    [
+     13.2,
+     15.4,
+     "under construction (to be concrete)"
+    ],
+    [
+     15.4,
+     17.4,
+     "macadam"
+    ],
+    [
+     17.4,
+     27.0,
+     "under construction (to be concrete)"
+    ],
+    [
+     27.0,
+     38.0,
+     "macadam"
+    ],
+    [
+     38.0,
+     53.1,
+     "gravel"
+    ],
+    [
+     53.1,
+     70.8,
+     "macadam"
+    ],
+    [
+     70.8,
+     84.3,
+     "under construction (to be macadam)"
+    ],
+    [
+     84.3,
+     122.9,
+     "gravel and shale"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Reading",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 327
+    },
+    {
+     "name": "Muhlenburg",
+     "cum_mi": 3.4,
+     "kind": "thru",
+     "page": 327
+    },
+    {
+     "name": "Leesport",
+     "cum_mi": 8.7,
+     "kind": "step",
+     "page": 327
+    },
+    {
+     "name": "Mohrsville",
+     "cum_mi": 10.5,
+     "kind": "step",
+     "page": 327
+    },
+    {
+     "name": "Shoemakersville",
+     "cum_mi": 12.4,
+     "kind": "thru",
+     "page": 327
+    },
+    {
+     "name": "Hamburg",
+     "cum_mi": 16.5,
+     "kind": "step",
+     "page": 327
+    },
+    {
+     "name": "Port Clinton",
+     "cum_mi": 20.0,
+     "kind": "thru",
+     "page": 327
+    },
+    {
+     "name": "Pinedale",
+     "cum_mi": 24.1,
+     "kind": "thru",
+     "page": 328
+    },
+    {
+     "name": "Orwigsburg",
+     "cum_mi": 27.1,
+     "kind": "step",
+     "page": 328
+    },
+    {
+     "name": "Schuylkill Haven",
+     "cum_mi": 31.3,
+     "kind": "step",
+     "page": 328
+    },
+    {
+     "name": "Pottsville",
+     "cum_mi": 35.5,
+     "kind": "step",
+     "page": 328
+    },
+    {
+     "name": "Saint Clair",
+     "cum_mi": 38.3,
+     "kind": "step",
+     "page": 328
+    },
+    {
+     "name": "Frackville",
+     "cum_mi": 44.3,
+     "kind": "step",
+     "page": 329
+    },
+    {
+     "name": "Fountain Spring",
+     "cum_mi": 49.8,
+     "kind": "thru",
+     "page": 329
+    },
+    {
+     "name": "Ashland",
+     "cum_mi": 51.3,
+     "kind": "step",
+     "page": 329
+    },
+    {
+     "name": "Burrsville",
+     "cum_mi": 52.7,
+     "kind": "thru",
+     "page": 329
+    },
+    {
+     "name": "Centralia",
+     "cum_mi": 53.3,
+     "kind": "step",
+     "page": 329
+    },
+    {
+     "name": "Mt. Carmel",
+     "cum_mi": 57.3,
+     "kind": "step",
+     "page": 329
+    },
+    {
+     "name": "Kulpmont",
+     "cum_mi": 61.1,
+     "kind": "thru",
+     "page": 329
+    },
+    {
+     "name": "Brady",
+     "cum_mi": 63.7,
+     "kind": "thru",
+     "page": 329
+    },
+    {
+     "name": "Shamokin",
+     "cum_mi": 65.4,
+     "kind": "step",
+     "page": 329
+    },
+    {
+     "name": "Paxinos",
+     "cum_mi": 71.0,
+     "kind": "step",
+     "page": 329
+    },
+    {
+     "name": "Stonington",
+     "cum_mi": 75.4,
+     "kind": "thru",
+     "page": 329
+    },
+    {
+     "name": "Sunbury",
+     "cum_mi": 82.0,
+     "kind": "step",
+     "page": 329
+    },
+    {
+     "name": "Northumberland",
+     "cum_mi": 84.5,
+     "kind": "step",
+     "page": 329
+    },
+    {
+     "name": "Williamsport",
+     "cum_mi": 122.9,
+     "kind": "step",
+     "page": 329,
+     "via_other_route": true
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "surface pieces sum to 122.7 vs header 122.9; last segment stretched to total"
+   }
+  },
+  {
+   "route": 280,
+   "origin": "Reading",
+   "destination": "Wilkes Barre, Pa.",
+   "total_mi": 100.2,
+   "reverse_route": 406,
+   "surface_text": "Via Hamburg, Orwigsburg, Pottsville, Tamaqua, McAdoo, Hazleton, Harleigh, Freeland, and White Haven. First 13.2 miles macadam; 13.2 miles under construction (to be concrete); 1 mile gravel; 6.8 miles macadam; then 25.4 miles gravel; 39.8 miles macadam, with two short stretches of gravel. Summary: 59.8 miles macadam; 13.6 miles under construction (to be concrete); 26.8 miles gravel.",
+   "surface_segments": [
+    [
+     0.0,
+     13.2,
+     "macadam"
+    ],
+    [
+     13.2,
+     26.4,
+     "under construction (to be concrete)"
+    ],
+    [
+     26.4,
+     27.4,
+     "gravel"
+    ],
+    [
+     27.4,
+     34.2,
+     "macadam"
+    ],
+    [
+     34.2,
+     59.6,
+     "gravel"
+    ],
+    [
+     59.6,
+     99.4,
+     "macadam, with two short stretches of gravel"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Reading",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 330
+    },
+    {
+     "name": "Pottsville",
+     "cum_mi": 35.0,
+     "kind": "step",
+     "page": 330,
+     "via_other_route": true,
+     "note": "'See Route 278 for directions to' Pottsville"
+    },
+    {
+     "name": "Port Carbon",
+     "cum_mi": 36.8,
+     "kind": "step",
+     "page": 330
+    },
+    {
+     "name": "New Philadelphia",
+     "cum_mi": 40.6,
+     "kind": "step",
+     "page": 330
+    },
+    {
+     "name": "Middleport",
+     "cum_mi": 42.7,
+     "kind": "thru",
+     "page": 330
+    },
+    {
+     "name": "Tuscarora",
+     "cum_mi": 46.8,
+     "kind": "step",
+     "page": 330
+    },
+    {
+     "name": "Tamaqua",
+     "cum_mi": 51.0,
+     "kind": "step",
+     "page": 330
+    },
+    {
+     "name": "McAdoo",
+     "cum_mi": 59.6,
+     "kind": "thru",
+     "page": 330
+    },
+    {
+     "name": "Audenried",
+     "cum_mi": 60.4,
+     "kind": "step",
+     "page": 330
+    },
+    {
+     "name": "Yorktown",
+     "cum_mi": 60.8,
+     "kind": "step",
+     "page": 330
+    },
+    {
+     "name": "Hazleton",
+     "cum_mi": 63.9,
+     "kind": "step",
+     "page": 330
+    },
+    {
+     "name": "Harleigh",
+     "cum_mi": 65.8,
+     "kind": "step",
+     "page": 330
+    },
+    {
+     "name": "Ibervale",
+     "cum_mi": 67.4,
+     "kind": "step",
+     "page": 331
+    },
+    {
+     "name": "Jeddo",
+     "cum_mi": 69.6,
+     "kind": "step",
+     "page": 331
+    },
+    {
+     "name": "Freeland",
+     "cum_mi": 71.5,
+     "kind": "step",
+     "page": 331
+    },
+    {
+     "name": "Pond Creek",
+     "cum_mi": 75.4,
+     "kind": "step",
+     "page": 331
+    },
+    {
+     "name": "White Haven",
+     "cum_mi": 79.7,
+     "kind": "step",
+     "page": 331
+    },
+    {
+     "name": "Rita",
+     "cum_mi": 89.2,
+     "kind": "thru",
+     "page": 331
+    },
+    {
+     "name": "Gracedale",
+     "cum_mi": 92.8,
+     "kind": "thru",
+     "page": 331
+    },
+    {
+     "name": "Mountain Top",
+     "cum_mi": 93.8,
+     "kind": "thru",
+     "page": 331
+    },
+    {
+     "name": "Fairview",
+     "cum_mi": 94.3,
+     "kind": "thru",
+     "page": 331
+    },
+    {
+     "name": "Wilkes Barre",
+     "cum_mi": 100.2,
+     "kind": "step",
+     "page": 331
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": false,
+    "note": "itemized surface pieces sum to 99.4 vs header 100.2 (summary says 13.6 mi under construction vs 13.2 itemized); segments kept as printed"
+   }
+  }
+ ]
+}
