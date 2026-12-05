@@ -17,18 +17,28 @@ for aid in sorted(set(ids) & files):
     except Exception as e:
         errs.append(f"{aid}: invalid JSON ({e})"); continue
     e = lambda s: errs.append(f"{aid}: {s}")
-    if d.get("schema") != "ads_transcribe/v1": e("schema must be 'ads_transcribe/v1'")
+    ver = d.get("schema")
+    if ver not in ("ads_transcribe/v1", "ads_transcribe/v2"): e("schema must be 'ads_transcribe/v2'")
     if d.get("ad_id") != aid: e("ad_id mismatch")
     if d.get("legible") not in ("yes", "partly", "no"): e("legible must be yes|partly|no")
     if d.get("ad_kind") not in KINDS: e(f"bad ad_kind {d.get('ad_kind')!r}")
     items = d.get("items")
     if not isinstance(items, list): e("items must be a list"); continue
-    if bool(d.get("has_prices")) != (len(items) > 0): e("has_prices must equal (items non-empty)")
+    if ver == "ads_transcribe/v1":
+        if bool(d.get("has_prices")) != (len(items) > 0): e("has_prices must equal (items non-empty)")
+    else:
+        if bool(d.get("has_prices")) != any(it.get("priced") for it in items): e("has_prices must equal (some item has priced: true)")
+        if d.get("ad_kind") != "not_an_ad" and d.get("legible") != "no" and not items:
+            warns.append(f"{aid}: no items - does the ad really name no product or service?")
     if not isinstance(d.get("advertiser"), dict): e("advertiser must be an object")
     if not isinstance(d.get("transcriber"), dict) or not d["transcriber"].get("who"): e("transcriber.who missing")
     for j, it in enumerate(items):
         w = lambda s: e(f"item {j}: {s}")
-        if not it.get("price_text") and not it.get("discount_text"): w("price_text or discount_text required")
+        if ver == "ads_transcribe/v2" and not isinstance(it.get("priced"), bool): w("priced must be true/false")
+        if it.get("priced", True) and not it.get("price_text") and not it.get("discount_text"): w("priced item needs price_text or discount_text")
+        if it.get("priced") is False and any(it.get(k) is not None for k in ("price_cents", "price_high_cents", "regular_price_cents")):
+            w("unpriced item must have null price fields")
+        if not it.get("text") and not it.get("product"): w("item needs text or product")
         pc = it.get("price_cents")
         if pc is not None:
             if not isinstance(pc, (int, float)) or pc < 0: w("price_cents must be a non-negative number or null")

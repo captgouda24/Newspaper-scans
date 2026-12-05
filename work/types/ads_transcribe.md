@@ -1,6 +1,6 @@
 # Task type `ads_transcribe`: transcribe newspaper ads into structured records
 
-Version: v1 (2026-12-05). The version string goes into every output record. Don't edit this file in a collaborator session: everyone's output must be comparable.
+Version: v2 (2026-12-05). v2 records every product or service an ad names, priced or not; v1 recorded priced lines only. The version string goes into every output record. Don't edit this file in a collaborator session: everyone's output must be comparable.
 
 ## What a task is
 A task is a list of about 25 ad regions. Each region was detected on a Chronicling America page by the Library of Congress's Newspaper Navigator. Your session reads each ad image and writes one JSON record per ad, following the schema below. A pilot task takes roughly 30–60 minutes.
@@ -24,7 +24,9 @@ A task is a list of about 25 ad regions. Each region was detected on a Chronicli
 ## Transcription rules
 - **Transcribe what is printed; never infer.** If a price, name or town is not legible, use `null` and say so in `notes`. A wrong value is worse than a missing one.
 - **Never guess a missing digit.** "1?c" is `price_text: "1?c"` with `price_cents: null`.
-- **One item per priced product line.** Unpriced product mentions are not items; leave them out.
+- **One item per product or service the ad names, priced or not.** "Dry goods, notions, shoes" with no prices gives three items with `priced: false`. A price list gives one item per line. List the products in the order printed. For very long unpriced lists (a whole column of goods), still record every one.
+- **Every ad box gets a record,** whatever kind of ad it is. If the box is a column of many small ads, use `ad_kind: classified` and list each small ad as an item whose `text` is the ad's first line, with the advertiser's name in `brand` only if it's a trade name; otherwise in `text`.
+- **`priced`:** true if a price, or a discount from a price, is printed for that item; otherwise false, with all price fields null.
 - **Prices:**
   - `price_text` is verbatim as printed, e.g. "3 for 25c", "$1.19", "10c lb", "two for 5 cents".
   - `price_cents` is the number of cents in that price as a number: "$1.19" → 119; "3 for 25c" → 25; "2 1/2c" → 2.5.
@@ -59,14 +61,14 @@ A task is a list of about 25 ad regions. Each region was detected on a Chronicli
   - `commodity`: for freight and express; null for passengers.
   - `rate_cents` and `unit`: unit is one of per_100lb, per_ton, per_car, per_bbl, per_bu, per_head, per_trip, other.
   - `round_trip`, and `valid_text` (dates or limits).
-  Set `has_prices` from `items` only. An ad can have rates and no items.
+  Set `has_prices` true exactly when at least one item has `priced: true`. Rates don't count. An ad can have rates and no items.
 - **Market reports:** a local market-price table in the box (prices paid for wheat, eggs and so on) is `not_an_ad`. Set `contains_market_table: true` and don't transcribe it here; it's a separate task type.
 - **Overall flags:** `legible` is "yes", "partly" or "no". `cut_off: true` if the box clearly cuts through the ad.
 
 ## Output schema (one JSON object per ad; `validate.py` enforces it)
 ```json
 {
-  "schema": "ads_transcribe/v1",
+  "schema": "ads_transcribe/v2",
   "ad_id": "string (from params)",
   "lccn": "string", "pub_date": "YYYY-MM-DD", "page_seq": 0,
   "legible": "yes|partly|no", "cut_off": false,
@@ -78,8 +80,8 @@ A task is a list of about 25 ad regions. Each region was detected on a Chronicli
   "sale_dates_text": "string|null",
   "items": [
     {"text": "the item's line as printed (short)", "product": "generic product, lower case (e.g. 'sugar, granulated')",
-     "brand": "string|null", "branded": false,
-     "price_text": "string", "price_cents": 0, "price_high_cents": null, "is_range": false,
+     "brand": "string|null", "branded": false, "priced": true,
+     "price_text": "string|null", "price_cents": 0, "price_high_cents": null, "is_range": false,
      "qty_for_price": 1, "unit": "lb", "size_text": "string|null",
      "regular_price_cents": null, "discount_text": null, "legible": "yes|partly"}
   ],
@@ -96,5 +98,5 @@ A task is a list of about 25 ad regions. Each region was detected on a Chronicli
 
 ## Self-checks before `done`
 - Every ad in params has exactly one output file, including illegible ads and ads whose fetch failed.
-- `has_prices` is true exactly when `items` is non-empty.
+- `has_prices` is true exactly when some item has `priced: true`. Every product or service the ad names is an item, priced or not.
 - Re-read the 3 items with the largest `price_cents` in the task against the image at zoom. Decimal-point errors ($1.25 read as $125, or 12½c read as 125c) are the most damaging mistake.
