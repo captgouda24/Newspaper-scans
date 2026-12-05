@@ -37,7 +37,7 @@ def throttle():
 def dates_facet(lccn, d1, d2, dl, field="number_lccn"):
     from urllib.parse import quote_plus
     url = f"{BASE}?dl={dl}&dates={d1}/{d2}&fa={field}:{quote_plus(lccn)}&fo=json&c=1&at=facets,pagination"
-    for k in range(8):
+    for k in range(30):
         throttle()
         try:
             t1 = time.time(); r = S.get(url, timeout=(10, 30))
@@ -58,7 +58,8 @@ def dates_facet(lccn, d1, d2, dl, field="number_lccn"):
                 out["_total"] = d["pagination"]["total"]
             return out
         except Exception as e:
-            sl = min(120, 3 * 2 ** k) + random.random() * 3
+            # loc.gov blocks an IP for a while after repeated 429s: back off hard on 429
+            sl = (min(900, 120 * 2 ** min(k, 3)) if "429" in str(e) else min(120, 3 * 2 ** k)) + random.random() * 3
             print(f"retry {lccn} {d1}-{d2} {dl}: {e}; sleep {sl:.0f}", file=sys.stderr, flush=True)
             time.sleep(sl)
     raise RuntimeError(f"failed {url}")
@@ -78,7 +79,10 @@ def run(tasks, fn, ckpath, workers=int(os.environ.get("WORKERS", "3"))):
     f = open(ckpath, "a"); t0 = time.time(); n = [0]
     def work(t):
         key, args = t
-        res = fn(*args)
+        try:
+            res = fn(*args)
+        except Exception as e:
+            print("GAVE UP", key, e, file=sys.stderr, flush=True); return
         with lock:
             f.write(json.dumps({"key": key, "res": res}) + "\n"); f.flush()
             n[0] += 1
@@ -129,6 +133,10 @@ def yearly(lccn_file):
     n_issues(year) * pages/issue of the 5-year bucket containing the year."""
     lccns = [x.strip() for x in open(lccn_file) if x.strip()]
     scr = load_done(f"{CK}/screen.jsonl")
+    import pandas as pd
+    md = pd.read_csv("data/raw/ca_titles.csv").drop_duplicates("lccn").set_index("lccn")
+    fy = pd.to_datetime(md.first_issue, errors="coerce").dt.year.fillna(1895)
+    ly = pd.to_datetime(md.last_issue, errors="coerce").dt.year.fillna(1930)
     tasks = []
     for l in lccns:
         res = (scr.get(l) or {}).get("res") or {}
@@ -136,7 +144,14 @@ def yearly(lccn_file):
         for a, b in DECADES:
             if scr.get(l) and not any(v > 0 and a <= s + 4 and s <= b for s, v in buckets.items()):
                 continue
+            if l in md.index and (fy[l] > b or ly[l] < a):
+                continue
             tasks.append((f"{l}|{a}|issue", (l, a, b, "issue")))
+    if os.environ.get("PAGES_FOR"):  # page requests only for titles listed in this file
+        plist = [x.strip() for x in open(os.environ["PAGES_FOR"]) if x.strip()]
+    else:
+        plist = lccns
+    for l in plist:
         tasks.append((f"{l}|1895|page5", (l, 1895, 1930, "page")))
     done = run(tasks, dates_facet, f"{CK}/yearly.jsonl")
     iss, ppi = {}, {}
