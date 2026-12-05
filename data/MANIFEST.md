@@ -11,8 +11,8 @@ GitHub: https://github.com/captgouda24/newspaper-scans (private). Large files: h
 | `data/freight/ga_1903_standard_tariff_wide.txt` | 4K | `4ca98a417f67e147` | Second key of the same table from the 31st Report (1903) p.40, https://archive.org/details/reportrailroadc01unkngoog/page/n46 | claude/freight-rates |
 | `data/freight/ga_standard_tariff_1908_long.csv` | 464K | `d7238fc20e778f21` | Long format per `prompts/freight/freight_schema.csv`, 784 rows; `scripts/freight/build_ga_standard_tariff.py` | claude/freight-rates |
 | `data/freight/ga_class_map_1908.csv` | 4K | `d404fed652f4082a` | Commodity-to-class map (grain, flour, hay, livestock) from the 1908 classification, pp.341-350 | claude/freight-rates |
-| `data/freight/news/snippets_<year>.csv.gz` (1900–1925, 26 files) | ~9M total | per file, see git | Freight-rate text windows from American Stories (https://huggingface.co/datasets/biglam/AmericanStories-parquet), all papers; `scripts/freight/news_rates_scan.py` | claude/freight-rates |
-| `data/freight/news/classsnip_<year>.csv.gz` (1900–1925) | ~0.5M total | per file, see git | Class-rate windows, second pass (`--class`) | claude/freight-rates |
+| `data/freight/news/snippets_<year>.csv.gz` (1900–1925, 26 files) | 14M total | per file, see git | Freight-rate text windows from American Stories (https://huggingface.co/datasets/biglam/AmericanStories-parquet), all papers; `scripts/freight/news_rates_scan.py` | claude/freight-rates |
+| `data/freight/news/classsnip_<year>.csv.gz` (1900–1925) | 0.9M total | per file, see git | Class-rate windows, second pass (`--class`) | claude/freight-rates |
 | `data/freight/news/denoms_<year>.csv.gz` (1900–1925) | small | per file, see git | Articles per paper-year in American Stories | claude/freight-rates |
 | `data/freight/news/rate_statements.csv.gz` | 712K | `24bfb69ca44c7c93` | 7,646 extracted rate statements; `scripts/freight/news_rates_extract.py` | claude/freight-rates |
 | `data/freight/news/coded_sample80.csv` | 12K | `35b9c892faa49f96` | Hand-coded random sample of 80 usable statements | claude/freight-rates |
