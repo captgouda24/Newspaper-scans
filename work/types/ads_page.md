@@ -1,6 +1,6 @@
 # Task type `ads_page`: find and transcribe every ad on a newspaper page
 
-Version: v1 (2026-12-05). Output schema `ads_page/v1`. Don't edit this file in a collaborator session: everyone's output must be comparable.
+Version: v2 (2026-12-05). Output schema `ads_page/v2`. v2 records every individual ad, including each classified ad, as its own record, and keeps the full verbatim text of every ad (`full_text`); v1 grouped a classified column into one record and kept only item lines. Don't edit this file in a collaborator session: everyone's output must be comparable.
 
 ## Why pages, not detector crops
 A recall audit (`output/ads_recall/summary.md`) found that Newspaper Navigator boxes cover only 45% of hand-labelled ads, and NN plus the American Stories layout model 66%. Neither finds classified columns, legal notices or reading notices. So the unit of work here is a whole page: you find every ad yourself, record where it is, and transcribe it with the same record fields and rules as `ads_transcribe` v2.
@@ -48,7 +48,7 @@ Write `page.json` (schema below), with how many tiles and zooms you looked at.
 Record every paid notice on the page. Use `format` for the physical form and `ad_kind` for the business.
 - `display`: an ad set apart by rules, display type or a cut. Includes full-page ads, railroad timetables and schedules, theatre programmes, and the paper's own ads for job printing or subscriptions.
 - `card`: a small professional or business card (a few lines: lawyer, doctor, dentist, insurance, a one-line store notice), when set alone. Lodge and society meeting cards count as cards (`ad_kind: other`).
-- `classified`: a contiguous block of small want ads, business notices, candidate announcements or stacked cards in one column, under a common heading or none. **One record per contiguous block per column**; each small ad is an item (`text` = its first line, advertiser's name in `brand` only if it's a trade name, otherwise in `text`; put an item-level `"advertiser"` where printed). A block that continues into the next column is two records, one per column. A heading such as "WANTS" or "Business Locals" belongs to the block below it.
+- `classified`: small want ads, business notices, candidate announcements, lost-and-found, rooms, help wanted and the like. **One record per individual classified ad**, never one per column. Each gets its own box (the lines it occupies), its own advertiser (the name or address printed, often at the end: "Apply to J. Smith, 14 Main st."; null if only a box number), its own items and prices, and `section_heading` (the heading above it, verbatim: "WANTED", "FOR SALE", "Business Locals"; null if none). Choose `ad_kind` from what the ad is (a house for rent is `real_estate`, a cow for sale is `classified`, a dentist's card is `services`). A dense classified page can hold over a hundred records; that is expected.
 - `legal`: paid legal notices (sheriff's, trustee's, executor's and administrator's notices, citations, summonses, ordinances, election notices, bank statements of condition, notices to creditors). **One record per notice** (each notice has its own heading or caption). `ad_kind: legal_notice`, except bank statements (`bank_finance`). Items: what the notice offers or concerns (the land, goods or estate for sale; "estate of John Smith"), unpriced unless a price, fee or amount is printed. Long bank statements: record the bank as advertiser and the totals (resources, deposits, capital) as items with `price_text` verbatim, `unit: "other"`.
 - `reading_notice`: paid advertising set as news text: patent-medicine testimonials as articles, locals that push a store or product ("Fresh oysters at Brown's", "See our new line of hats"), items marked "adv.", "advertisement" or "(Adv.)". One record per notice; a run of separate paid locals gives one record each. If you're unsure whether a local is paid, record it with `notes: "possible reading notice"`.
 - **Not ads:** the masthead and the paper's terms and rate box, news, editorials, serial fiction, poems, church and court calendars, market-price tables (set `contains_market_table` only when an ad contains one; a stand-alone market report is not recorded here), unpaid announcements of events. If you can't decide, record it with `notes` explaining the doubt rather than leaving it out.
@@ -93,17 +93,22 @@ Record every paid notice on the page. Use `format` for the physical form and `ad
 ## Boxes
 - `bbox` is `[x0, y0, x1, y1]` in fractions of the page (0-1, origin top left), read from the tile or zoom edge ticks, to about ±0.005. Read y from the nearest labelled tick on the tile edge, not by eye from the overview: in the pilot, short readers boxed from memory were off by 0.03-0.05. It should enclose the whole ad including its rule or border, and nothing of neighbouring ads.
 - `columns` is `[first, last]`: the text columns the ad occupies, numbered from the left as in step A.
-- For a classified block, the box covers the whole block in that column.
+- For a classified ad, the box covers that ad's lines only.
+
+## Full text
+Every record carries `full_text`: the whole ad transcribed verbatim, every word, figure, name, address, slogan and price, in reading order, with original spelling, abbreviations and punctuation. Don't summarize or skip boilerplate; for a long legal notice transcribe it all. Mark an illegible word `[?]` and an illegible stretch `[illegible: about N words]`. Structured fields (advertiser, items, prices, rates) are extracted from `full_text` and must agree with it. Pictures and logos: describe in brackets, e.g. `[cut: a stove]`.
 
 ## Output schema
 One file per ad, `out/<page_id>/aNNN.json` (`validate_page.py` enforces it):
 ```json
 {
-  "schema": "ads_page/v1",
+  "schema": "ads_page/v2",
   "page_id": "string (from params)", "ad_id": "<page_id>_a001",
   "lccn": "string", "pub_date": "YYYY-MM-DD", "page_seq": 0,
   "bbox": [0.0, 0.0, 0.0, 0.0], "columns": [1, 1],
   "format": "display|card|classified|legal|reading_notice",
+  "section_heading": "string|null (heading above a classified or directory ad, verbatim)",
+  "full_text": "the ad's entire text, verbatim, in reading order; line breaks as \\n; illegible words as [?]",
   "found_in": "overview|sweep",
   "legible": "yes|partly|no", "cut_off": false,
   "ad_kind": "retail_store|...|other",
@@ -132,7 +137,7 @@ One file per ad, `out/<page_id>/aNNN.json` (`validate_page.py` enforces it):
 One page summary, `out/<page_id>/page.json`:
 ```json
 {
-  "schema": "ads_page/v1", "page_id": "string", "lccn": "string", "pub_date": "YYYY-MM-DD", "page_seq": 0,
+  "schema": "ads_page/v2", "page_id": "string", "lccn": "string", "pub_date": "YYYY-MM-DD", "page_seq": 0,
   "fetch_failed": false,
   "n_columns": 7,
   "n_ads": 0,
@@ -150,4 +155,5 @@ One page summary, `out/<page_id>/page.json`:
 - The per-column counts (step D) agree, or `page_notes` explains why not.
 - No two records cover the same ad (the validator warns about boxes that overlap heavily).
 - `has_prices` is true exactly when some item has `priced: true`. Every product or service the ad names is an item, priced or not.
+- Every record has a non-empty `full_text`, and every price in `items` and `rates` appears in it.
 - Re-read the 3 items with the largest `price_cents` on the page against the image at zoom. Decimal-point errors ($1.25 read as $125, or 12½c read as 125c) are the most damaging mistake.

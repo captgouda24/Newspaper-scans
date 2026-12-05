@@ -9,7 +9,8 @@ KINDS = set("retail_store mail_order manufacturer_brand patent_medicine services
             "entertainment auction_or_public_sale legal_notice classified other not_an_ad".split())
 FORMATS = {"display", "card", "classified", "legal", "reading_notice"}
 UNITS = set("lb oz doz each pair yd gal qt pt bu bbl sack can pkg box bar bottle loaf ton cwt set suit pc week month year other".split())
-SCHEMA = "ads_page/v1"
+SCHEMA = "ads_page/v2"
+SCHEMAS = ("ads_page/v1", "ads_page/v2")
 
 
 def check_items(d, e, warn):
@@ -78,7 +79,7 @@ def main():
             pg = json.load(open(os.path.join(pdir, "page.json")))
         except Exception as ex:
             E(f"page.json invalid JSON ({ex})"); continue
-        if pg.get("schema") != SCHEMA: E(f"page.json schema must be {SCHEMA!r}")
+        if pg.get("schema") not in SCHEMAS: E(f"page.json schema must be {SCHEMA!r}")
         if pg.get("page_id") != pid: E("page.json page_id mismatch")
         if not isinstance(pg.get("transcriber"), dict) or not pg["transcriber"].get("who"): E("page.json transcriber.who missing")
         files = sorted(f for f in os.listdir(pdir) if f != "page.json" and f.endswith(".json"))
@@ -100,7 +101,18 @@ def main():
                 d = json.load(open(os.path.join(pdir, f)))
             except Exception as ex:
                 e(f"invalid JSON ({ex})"); continue
-            if d.get("schema") != SCHEMA: e(f"schema must be {SCHEMA!r}")
+            if d.get("schema") not in SCHEMAS: e(f"schema must be {SCHEMA!r}")
+            if d.get("schema") == "ads_page/v2":
+                ft = d.get("full_text")
+                if d.get("legible") != "no" and not (isinstance(ft, str) and ft.strip()):
+                    e("full_text required (the whole ad, verbatim)")
+                elif isinstance(ft, str):
+                    norm = re.sub(r"\s+", "", ft)
+                    for it in d.get("items") or []:
+                        pt = it.get("price_text")
+                        if pt and re.sub(r"\s+", "", pt) not in norm:
+                            warn(f"price_text {pt!r} not found in full_text")
+                if "section_heading" not in d: e("section_heading missing (use null if none)")
             if d.get("ad_id") != aid: e(f"ad_id must be {aid!r}")
             if d.get("page_id") != pid: e("page_id mismatch")
             for k in ("lccn", "pub_date", "page_seq"):
