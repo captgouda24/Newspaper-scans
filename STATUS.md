@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-05 23:18 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-05 23:20 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -13,9 +13,9 @@ Generated 2026-12-05 23:18 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Patrick Zhao | 2026-12-05 22:51 | dun_refbook_pages: pass | 0 | 2 | 5933 | 4 min ago |
-| Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 18 min ago |
-| Ame | 2026-12-05 21:39 | dun_refbook_pages: pass | 1 | 2 | 5921 | 76 min ago |
+| Patrick Zhao | 2026-12-05 22:51 | dun_refbook_pages: pass | 0 | 2 | 5933 | 6 min ago |
+| Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 20 min ago |
+| Ame | 2026-12-05 21:39 | dun_refbook_pages: pass | 1 | 2 | 5921 | 77 min ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 2.4 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 2.6 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 4.7 h ago |
@@ -25,7 +25,7 @@ Generated 2026-12-05 23:18 UTC, after the latest queue action. It updates whenev
 | Claude pilot G |  |  | 0 | 2 | 50 | 5.0 h ago |
 | Claude pilot J |  |  | 0 | 1 | 25 | 5.0 h ago |
 | Claude pilot I |  |  | 0 | 1 | 25 | 5.0 h ago |
-| Claude pilot C |  |  | 0 | 2 | 50 | 5.1 h ago |
+| Claude pilot C |  |  | 0 | 2 | 50 | 5.2 h ago |
 | Claude pilot F |  |  | 0 | 2 | 50 | 5.3 h ago |
 | Claude pilot D |  |  | 0 | 2 | 50 | 5.3 h ago |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 5.6 h ago |
@@ -35,7 +35,7 @@ Generated 2026-12-05 23:18 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-05 22:03 | 76 min |
+| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-05 22:03 | 77 min |
 
 ## Recently finished (latest 25)
 
