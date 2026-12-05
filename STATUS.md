@@ -1,46 +1,46 @@
 # Queue status
 
-Generated 2026-12-05 21:42 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-05 21:53 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
-| dun_refbook_pages | 16494 | 0 | 0 | 2 | 0 | 7 |
+| dun_refbook_pages | 16494 | 0 | 0 | 1 | 0 | 8 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Ame | 2026-12-05 21:39 | dun_refbook_pages: pass | 1 | 0 | 0 | 0 min ago |
-| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 47 min ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 61 min ago |
-| Jack Whitcomb | 2026-12-05 19:15 | dun_refbook_pages: pass | 1 | 4 | 5754 | 2.5 h ago |
-| Claude pilot L |  |  | 0 | 1 | 25 | 3.1 h ago |
-| Claude pilot K |  |  | 0 | 1 | 25 | 3.3 h ago |
-| Claude pilot E |  |  | 0 | 4 | 100 | 3.4 h ago |
-| Claude pilot H |  |  | 0 | 2 | 50 | 3.4 h ago |
-| Claude pilot G |  |  | 0 | 2 | 50 | 3.4 h ago |
-| Claude pilot J |  |  | 0 | 1 | 25 | 3.4 h ago |
-| Claude pilot I |  |  | 0 | 1 | 25 | 3.4 h ago |
-| Claude pilot C |  |  | 0 | 2 | 50 | 3.5 h ago |
-| Claude pilot F |  |  | 0 | 2 | 50 | 3.7 h ago |
-| Claude pilot D |  |  | 0 | 2 | 50 | 3.7 h ago |
-| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 4.0 h ago |
-| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 4.3 h ago |
+| Ame | 2026-12-05 21:39 | dun_refbook_pages: pass | 0 | 1 | 2967 | 0 min ago |
+| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 57 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 72 min ago |
+| Jack Whitcomb | 2026-12-05 19:15 | dun_refbook_pages: pass | 1 | 4 | 5754 | 2.6 h ago |
+| Claude pilot L |  |  | 0 | 1 | 25 | 3.2 h ago |
+| Claude pilot K |  |  | 0 | 1 | 25 | 3.5 h ago |
+| Claude pilot E |  |  | 0 | 4 | 100 | 3.5 h ago |
+| Claude pilot H |  |  | 0 | 2 | 50 | 3.6 h ago |
+| Claude pilot G |  |  | 0 | 2 | 50 | 3.6 h ago |
+| Claude pilot J |  |  | 0 | 1 | 25 | 3.6 h ago |
+| Claude pilot I |  |  | 0 | 1 | 25 | 3.6 h ago |
+| Claude pilot C |  |  | 0 | 2 | 50 | 3.7 h ago |
+| Claude pilot F |  |  | 0 | 2 | 50 | 3.8 h ago |
+| Claude pilot D |  |  | 0 | 2 | 50 | 3.8 h ago |
+| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 4.1 h ago |
+| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 4.5 h ago |
 
 ## In progress
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| Djan1905v147p1_0151 | dun_refbook_pages | Ame | 2026-12-05 21:42 | 0 min |
-| Djan1910v167p1_0311 | dun_refbook_pages | Jack Whitcomb | 2026-12-05 19:15 | 2.5 h |
+| Djan1910v167p1_0311 | dun_refbook_pages | Jack Whitcomb | 2026-12-05 19:15 | 2.6 h |
 
 ## Recently finished (latest 25)
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| Djan1905v147p1_0151 | dun_refbook_pages | Ame | 2026-12-05 21:53 | 10 min |  | model claude-opus-5-5 (coordinator + 20 column subagents). spot-check 10/10. 1 remaining hard error kept with X note: 0152_L_c4_s1 Astori... |
 | Djan1910v167p1_0315 | dun_refbook_pages | Claude worker A | 2026-12-05 20:55 | 11 min |  | 0 hard errors; 120 X notes (mostly margin symbols not in list: slanted slash, lambda shape); spot-check 10/10; 20 column workers + 1 spot... |
 | Djan1910v167p1_0319 | dun_refbook_pages | Claude (owner session) | 2026-12-05 20:41 | 7 min |  | First task done with the subagent-per-column workflow (20 workers + fix + spot-check workers). Spot-check 10/10. 1 remaining hard error i... |
 | Djan1910v167p1_0301 | dun_refbook_pages | Jack Whitcomb | 2026-12-05 19:15 | 18 min |  | Images 301-302 (Iowa: Denver..Des Moines F-Z, De Soto..Dows, Drakesville, Dublin, Dubuque A-R). 2935 rows, 44 towns, 0 hard errors, 0 sho... |
@@ -65,7 +65,6 @@ Generated 2026-12-05 21:42 UTC, after the latest queue action. It updates whenev
 | ADP008 | ads_transcribe | Claude pilot E | 2026-12-05 17:55 | 9 min |  | 25 ads, 202 items (130 priced), 1 rate. Fetch failed (HTTP 404 on all batch versions): sn83045081_19050326_e1_p772_000, recorded legible=... |
 | ADP009 | ads_transcribe | Claude pilot C | 2026-12-05 17:55 | 9 min |  | 25/25 crops fetched, no failures. 182 items (148 priced), 1 rate. Interpretations: loan terms ('Borrow $10, pay back $11.50'), bond yield... |
 | ADP010 | ads_transcribe | Claude pilot D | 2026-12-05 17:53 | 7 min |  | 25 ads, 247 items (219 priced), 2 rates, no fetch failures. Cut-off boxes: Parker Bridget (right column sale prices cut; recorded only vi... |
-| ADP011 | ads_transcribe | Claude pilot B | 2026-12-05 17:44 | 5 min |  | Schema v2. 0 fetch failures. 2 validator warnings left: Overland car prices $1525/$1575 (price_cents 152500/157500), confirmed at zoom. L... |
 
 ## Recently released (latest 10)
 
