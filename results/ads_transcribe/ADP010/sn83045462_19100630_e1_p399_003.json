@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn83045462_19100630_e1_p399_003",
+ "lccn": "sn83045462",
+ "pub_date": "1910-06-30",
+ "page_seq": 399,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "manufacturer_brand",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "The Coca-Cola Co.",
+  "address_text": null,
+  "town": "Atlanta",
+  "state": "Ga.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Coca-Cola ... 5c Everywhere",
+   "product": "soft drink",
+   "brand": "Coca-Cola",
+   "branded": true,
+   "priced": true,
+   "price_text": "5c Everywhere",
+   "price_cents": 5,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "booklet \"The Truth About Coca-Cola\" and the Coca-Cola Base-ball Record Book for 1910",
+   "product": "promotional booklets",
+   "brand": "Coca-Cola",
+   "branded": true,
+   "priced": true,
+   "price_text": "Send 2c stamp",
+   "price_cents": 2,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "set",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Testimonial letter signed Hugh Jennings. One 2c stamp buys both booklets, so recorded as a single item (unit 'set'). Coca-Cola unit 'each' (single glass/serving; unit not printed).",
+ "transcriber": {
+  "who": "Claude pilot D",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

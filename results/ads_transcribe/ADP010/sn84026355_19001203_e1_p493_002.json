@@ -1,0 +1,81 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn84026355_19001203_e1_p493_002",
+ "lccn": "sn84026355",
+ "pub_date": "1900-12-03",
+ "page_seq": 493,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "patent_medicine",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Peal Medicine Co.",
+  "address_text": null,
+  "town": "Cleveland",
+  "state": "Ohio",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Sexine Pills $1.00 per box",
+   "product": "patent medicine pills",
+   "brand": "Sexine Pills",
+   "branded": true,
+   "priced": true,
+   "price_text": "$1.00 per box",
+   "price_cents": 100,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "box",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Sexine Pills 6 for $5.00",
+   "product": "patent medicine pills",
+   "brand": "Sexine Pills",
+   "branded": true,
+   "priced": true,
+   "price_text": "6 for $5.00",
+   "price_cents": 500,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 6,
+   "unit": "box",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Book free",
+   "product": "booklet",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "free",
+   "price_cents": 0,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Local seller printed below the box border: 'For sale by John H. Phelps, Pharmacist, corner Wyoming avenue and Spruce street' (advertiser recorded as the manufacturer Peal Medicine Co., Cleveland, Ohio, which the ad names as the mail address). Money-back guarantee if six boxes do not cure.",
+ "transcriber": {
+  "who": "Claude pilot D",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}
