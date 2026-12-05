@@ -208,7 +208,7 @@ def main():
             svc, dims, note = resolve_service(page_by_id(P, pid)["iiif_base"])
             if not svc:
                 print("FAILED"); return
-        n = len([f for f in os.listdir(pdir) if f.startswith("zoom")]) + 1
+        n = max([int(f[4:-4]) for f in os.listdir(pdir) if re.fullmatch(r"zoom\d+\.jpg", f)], default=0) + 1
         path = os.path.join(pdir, f"zoom{n}.jpg")
         sc = fetch_region(svc, dims, box, path)
         if sc is not None:

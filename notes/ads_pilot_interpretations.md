@@ -18,3 +18,14 @@ Several prices on one line, worth/value prices, FREE, gifts with purchase, inter
 - Jars: unit other. OPEN: add `jar`.
 - Blotted digits: "?" with price_cents null (per rules).
 - German-language ads: text in German, product in English. OPEN: add a `language` field.
+
+## From worker D (ADP010, ADP017)
+- "Worth / values / sold up to $X": regular_price_cents = X (low end of a list). Unclear per-piece vs per-pair: null.
+- Cash vs credit prices and installment terms ($1 down, $1 weekly): separate items; weekly payments unit week.
+- Free services with a purchase (delivery, set-up, storage): unpriced, condition in discount_text. Unconditional "free of charge": price 0.
+- One fare covering several destinations: one rate per destination.
+- Products sharing one price: one priced item per named product; a bundle price stays one item. (Differs from worker F, who priced the group once and listed variants unpriced. OPEN: pick one; D's rule is simpler for analysis.)
+- "Per yard"/"per pound" implied but not printed: unit null.
+- Schools, utilities, hauling: services. Insurance agent: bank_finance.
+- Box of several ads of different kinds: first ad's ad_kind.
+- Region label: params' `region` is the nearest candidate centre within 150 miles, so Washington, D.C. papers are labelled Harrisburg (about 95 mi, just nearer than Richmond). Not a bug. One title (sn85025007) has place "Alexandria, D.C." in NN but title coordinates near Edgefield, S.C.; check.
