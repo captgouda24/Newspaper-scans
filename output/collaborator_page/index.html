@@ -4,166 +4,63 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Newspaper-scans work queue</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-/* VOICE work: a calm instruction sheet handed to collaborators
-   IDEA a newspaper's wire-desk copy slip: masthead rule, one slip of copy to hand over
-   PICTURE the prompt itself, set as a large copy slip with a Copy button and the name filled in live
-   COLOUR pure white ground, newsprint black ink, press red #c8102e for the one action; night is black with warm white
-   TYPE Libre Franklin (headline gothic) + Source Serif 4 (body), Plex Mono for the slip
-   LAYOUT laptop: slip 60% left, setup and status column right; phone: title, slip, then the rest */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0e0f);--ink:light-dark(#141414,#efece6);--mute:light-dark(#5b5b5b,#a9a59d);--rule:light-dark(#141414,#efece6);--line:light-dark(#d9d6cf,#34332f);--slip:light-dark(#f6f5f1,#1a1a1b);--red:light-dark(#c8102e,#ff5a6e)}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:17px/1.55 "Source Serif 4",Georgia,serif;overflow-x:clip}
-.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
-header{border-bottom:4px double var(--rule);padding:28px 0 14px}
-header .mast{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px}
-h1{font:800 clamp(32px,5vw,50px)/1.05 "Libre Franklin",Arial,sans-serif;letter-spacing:-.02em;margin:0;text-wrap:balance}
-.dateline{font:500 14px/1.3 "Libre Franklin",Arial,sans-serif;color:var(--mute)}
-.lede{font-size:19px;max-width:62ch;margin:14px 0 0}
-main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:40px;padding:28px 0 56px}
-@media(max-width:860px){main{grid-template-columns:minmax(0,1fr);gap:28px}}
-h2{font:700 22px/1.2 "Libre Franklin",Arial,sans-serif;margin:0 0 10px;letter-spacing:-.01em}
-.slip{background:var(--slip);border:1px solid var(--line);border-top:3px solid var(--rule);padding:20px clamp(16px,2.4vw,28px) 22px;position:relative}
-.slipbar{display:flex;flex-wrap:wrap;gap:12px;align-items:end;justify-content:space-between;margin-bottom:14px}
-label{display:block;font:600 14px/1.3 "Libre Franklin",Arial,sans-serif;margin-bottom:6px}
-input{font:16px "Source Serif 4",Georgia,serif;padding:10px 12px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);width:min(320px,100%);min-height:44px}
-input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
-button{font:700 16px "Libre Franklin",Arial,sans-serif;background:var(--red);color:#fff;border:0;padding:0 22px;min-height:48px;cursor:pointer}
-button:hover{filter:brightness(1.08)}
-button:active{transform:translateY(1px)}
-pre{font:15px/1.6 "IBM Plex Mono",ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:16px;background:var(--bg);border:1px dashed var(--line)}
-pre mark{background:none;color:var(--red);font-weight:500}
-.note{font-size:14px;color:var(--mute);margin:12px 0 0}
-.ok{font:600 14px "Libre Franklin",Arial,sans-serif;color:var(--red);min-height:1.3em;margin-top:8px}
-ol{padding-left:1.3em;margin:0}
-ol li{margin:0 0 10px}
-aside section{border-top:1px solid var(--rule);padding-top:14px;margin-bottom:28px}
-table{border-collapse:collapse;width:100%;font-size:15px}
-th{font:600 13px "Libre Franklin",Arial,sans-serif;text-align:left;color:var(--mute);border-bottom:1px solid var(--rule);padding:6px 6px 6px 0}
-td{border-bottom:1px solid var(--line);padding:8px 6px 8px 0;vertical-align:top}
-td.s{white-space:nowrap;font:600 14px "Libre Franklin",Arial,sans-serif}
-.held{color:var(--mute)}
-.open{color:var(--red)}
-code{font:14px "IBM Plex Mono",ui-monospace,monospace;overflow-wrap:anywhere}
-.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:22px 0 0;border-top:1px solid var(--rule)}
-.flow div{padding:12px 14px 4px 0;border-right:1px solid var(--line);margin-right:14px}
-.flow div:last-child{border-right:0;margin-right:0}
-.flow b{display:block;font:700 15px "Libre Franklin",Arial,sans-serif}
-.flow span{font-size:15px;color:var(--mute)}
-@media(max-width:600px){.flow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.flow div:nth-child(2){border-right:0;margin-right:0}}
-footer{border-top:4px double var(--rule);padding:14px 0 30px;font-size:14px;color:var(--mute)}
-a{color:inherit;text-decoration-color:var(--red);text-underline-offset:3px}
-@media(prefers-reduced-motion:no-preference){.ok{transition:opacity .3s}}
+:root{color-scheme:light dark}
+body{margin:0 auto;max-width:720px;padding:24px 16px 48px;font:17px/1.55 Georgia,serif;background:Canvas;color:CanvasText}
+h1{font-size:26px;margin:0 0 4px}
+h2{font-size:19px;margin:28px 0 8px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 ui-monospace,Menlo,monospace;border:1px solid GrayText;padding:12px;margin:0}
+code{font:15px ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+li{margin-bottom:8px}
+button{font:inherit;font-size:15px;margin-top:8px;padding:6px 14px;cursor:pointer}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-  <div class="mast"><h1>Newspaper-scans work queue</h1><div class="dateline">Updated 5 December 2026</div></div>
-  <p class="lede">Copy the slip below into a new Claude Code session on your own account. The session claims an open task from the shared queue, does it, pushes the results, and moves on to the next. Two people never get the same task.</p>
-</div></header>
+<h1>Newspaper-scans work queue</h1>
+<p>Updated 5 December 2026.</p>
 
-<div class="wrap">
-<main>
-  <div>
-    <h2>The prompt</h2>
-    <div class="slip">
-      <div class="slipbar">
-        <div><label for="who">Your name</label><input id="who" autocomplete="name" placeholder="e.g. Maria Lopez"></div>
-        <button id="copy" type="button">Copy prompt</button>
-      </div>
-      <pre id="prompt"></pre>
-      <div class="ok" id="ok" aria-live="polite"></div>
-    </div>
-    <p class="note">The prompt stays the same over time; the open work changes. Paste it into a new session whenever you have spare usage. If nothing is open, the session says so and stops, and uses almost nothing.</p>
+<h2>What to do</h2>
+<ol>
+<li>Send the project owner your GitHub username, then accept the invitation to <a href="https://github.com/captgouda24/Newspaper-scans">captgouda24/Newspaper-scans</a>. It's a private repository, so you can't open it until you've accepted.</li>
+<li>In Claude, connect GitHub: <a href="https://claude.ai/settings/connectors">claude.ai/settings/connectors</a>.</li>
+<li>Open a new Claude Code session at <a href="https://claude.ai/code">claude.ai/code</a>. Its environment must be able to reach www.loc.gov, tile.loc.gov and huggingface.co. The session checks this first and tells you if one is blocked.</li>
+<li>Paste the prompt below into the session, with your name in place of YOUR NAME.</li>
+<li>Let it run. It claims one task at a time from the shared queue, does it, pushes the results, and takes the next. It stops when no work is open, when you tell it to, or when your usage runs low.</li>
+<li>To check progress, see <a href="https://github.com/captgouda24/Newspaper-scans/blob/queue-state/STATUS.md">STATUS.md</a>. The full rules are in <a href="https://github.com/captgouda24/Newspaper-scans/blob/main/COLLABORATE.md">COLLABORATE.md</a>.</li>
+</ol>
 
-    <div class="flow" aria-label="What a session does">
-      <div><b>Check</b><span>access to the repo, Library of Congress and Hugging Face</span></div>
-      <div><b>Claim</b><span>one open task, recorded on the shared queue branch</span></div>
-      <div><b>Work</b><span>follow the pinned instructions for that task type</span></div>
-      <div><b>Push</b><span>small result files, then claim the next task</span></div>
-    </div>
-  </div>
-
-  <aside>
-    <section>
-      <h2>Before your first session</h2>
-      <ol>
-        <li>Send the project owner your GitHub username and accept the invitation to <code>captgouda24/Newspaper-scans</code>.</li>
-        <li>In Claude, connect GitHub under Settings → Connectors.</li>
-        <li>Let your cloud environment reach <code>www.loc.gov</code>, <code>tile.loc.gov</code> and <code>huggingface.co</code>. The session's setup check tells you if one is blocked.</li>
-      </ol>
-    </section>
-    <section>
-      <h2>What is open now</h2>
-      <table>
-        <thead><tr><th>Task type</th><th>Status</th></tr></thead>
-        <tbody id="types"></tbody>
-      </table>
-      <p class="note">Bulk work opens one type at a time, after its pilot passes hand checks. Until then the queue answers "no work open". Live counts are in <code>STATUS.md</code> on the repo's <code>queue-state</code> branch.</p>
-    </section>
-    <section>
-      <h2>Ground rules</h2>
-      <ol>
-        <li>No paid APIs. Everything runs inside your own Claude session.</li>
-        <li>Your session writes only to the <code>queue-state</code> branch. It never writes to <code>main</code>.</li>
-        <li>If you must stop mid-task, ask the session to release it. Stalled claims reopen after 48 hours.</li>
-      </ol>
-    </section>
-  </aside>
-</main>
-</div>
-
-<footer><div class="wrap">Full guide: <code>COLLABORATE.md</code> in the repository. Queue script: <code>scripts/queue.py</code>.</div></footer>
-
-<script>
-{
-  const types = [
-    ["Ad transcription", "held", "Waiting for the 500-ad pilot to be checked"],
-    ["Local market price tables", "held", "Waiting for the pilot"],
-    ["Map edges (transport network)", "held", "Being designed"],
-    ["Freight rate tables", "held", "Being designed"]
-  ];
-  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  document.getElementById("types").innerHTML = types.map(([n, s, d]) =>
-    `<tr><td>${esc(n)}<br><span class="note" style="margin:0">${esc(d)}</span></td><td class="s ${s}">${s === "open" ? "Open" : "Held"}</td></tr>`).join("");
-
-  const tmpl = name => `I'm a collaborator on the Newspaper-scans research project. My name is ${name}.
+<h2>Prompt</h2>
+<pre id="p">I'm a collaborator on the Newspaper-scans research project. My name is YOUR NAME.
 
 Please:
 1. Attach and clone the GitHub repository captgouda24/Newspaper-scans (branch main).
 2. Read COLLABORATE.md in that repository and follow it exactly. It explains how to check setup, claim a task from the shared queue, do the task, and push the results. Use my name above as --who.
 3. Keep claiming and finishing tasks until the queue says NO WORK OPEN, I tell you to stop, or my usage is running low. If you have to stop partway through a task, release it so someone else can take it.
 
-Don't use paid APIs, and don't push to main.`;
+Don't use paid APIs, and don't push to main.</pre>
+<button id="c" type="button">Copy prompt</button> <span id="m" aria-live="polite"></span>
 
-  const who = document.getElementById("who");
-  const pre = document.getElementById("prompt");
-  const ok = document.getElementById("ok");
-  let saved = "";
-  try { saved = localStorage.getItem("nsq-name") || ""; } catch (e) {}
-  who.value = saved;
-  const render = () => {
-    const n = who.value.trim();
-    const shown = n ? esc(n) : "[your name]";
-    pre.innerHTML = esc(tmpl("\u0000")).replace("\u0000", `<mark>${shown}</mark>`);
-  };
-  who.addEventListener("input", () => { render(); try { localStorage.setItem("nsq-name", who.value); } catch (e) {} });
-  render();
+<h2>What is open now</h2>
+<p>Nothing yet. Each type of work opens after its pilot passes hand checks. Until then the session reports "no work open" and stops.</p>
+<ul>
+<li>Ad transcription: held</li>
+<li>Local market price tables: held</li>
+<li>Map edges (transport network): held</li>
+<li>Freight rate tables: held</li>
+<li>Dun Reference Book pages: held</li>
+<li>Sanborn map sheets: held</li>
+</ul>
 
-  document.getElementById("copy").addEventListener("click", async () => {
-    const n = who.value.trim();
-    if (!n) { ok.textContent = "Add your name first, so the queue records who did each task."; who.focus(); return; }
-    const text = tmpl(n);
-    try { await navigator.clipboard.writeText(text); ok.textContent = "Copied. Paste it into a new Claude Code session."; }
+<script>
+{
+  const m = document.getElementById("m");
+  document.getElementById("c").addEventListener("click", async () => {
+    const t = document.getElementById("p").textContent;
+    try { await navigator.clipboard.writeText(t); m.textContent = "Copied."; }
     catch (e) {
-      const r = document.createRange(); r.selectNodeContents(pre);
+      const r = document.createRange(); r.selectNodeContents(document.getElementById("p"));
       const s = getSelection(); s.removeAllRanges(); s.addRange(r);
-      ok.textContent = "Your browser blocked copying. The prompt is selected: press Ctrl+C or Cmd+C.";
+      m.textContent = "Selected. Press Ctrl+C or Cmd+C.";
     }
   });
 }
