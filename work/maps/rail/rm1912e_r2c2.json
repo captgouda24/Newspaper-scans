@@ -1,0 +1,1027 @@
+{
+ "tile_id": "rm1912e_r2c2",
+ "map_id": "rm1912_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Aberdeen",
+  "Akron",
+  "Bachmanville",
+  "Bainbridge",
+  "Bareville",
+  "Baumgardner",
+  "Bausman",
+  "Bellaire",
+  "Benroy",
+  "Beverly",
+  "Bird in Hand",
+  "Bittersville",
+  "Branch Inter.",
+  "Brickerville",
+  "Brownstown",
+  "Brubaker",
+  "Bruckarts or Silverspring P.O.",
+  "Brunnerville",
+  "Bull Valley",
+  "Cabeens",
+  "Camargo",
+  "Campbell",
+  "Campbelltown",
+  "Chickies",
+  "Cold Spring",
+  "Colebrook",
+  "Collins",
+  "Columbia",
+  "Conestoga",
+  "Conewago",
+  "Conoy",
+  "Cordelia",
+  "Cornwall",
+  "Craley",
+  "Creswell",
+  "Creswell Sta.",
+  "Delroy",
+  "Denver",
+  "Deodate",
+  "Diller",
+  "Dillerville",
+  "Disston",
+  "Durlach",
+  "East Prospect",
+  "Elizabethtown",
+  "Elm",
+  "Elstonville",
+  "Enterprise",
+  "Ephrata",
+  "Fairland",
+  "Falmouth",
+  "Farmersville",
+  "Fertility",
+  "Florin",
+  "Freysville",
+  "Girard",
+  "Golden",
+  "Gordonville",
+  "Greenfield",
+  "Greenland",
+  "Groffdale",
+  "Groffs Store",
+  "Hartman",
+  "Hellam",
+  "Hellers Church",
+  "Hempfield",
+  "Herrville",
+  "Hess",
+  "Hiestand",
+  "Highville",
+  "Hockersville",
+  "Hollinger",
+  "Holtz",
+  "Hopeland",
+  "Hummelstown",
+  "Hunsecker",
+  "Intercourse",
+  "Iva",
+  "Kisselhill",
+  "Lampeter",
+  "Lancaster",
+  "Lancaster Jc. or Junction P.O.",
+  "Landis Valley",
+  "Landisville",
+  "Lawn",
+  "Leacock",
+  "Leola",
+  "Letort",
+  "Levans Mill",
+  "Lexington",
+  "Lime Rock",
+  "Lime Valley",
+  "Lincoln",
+  "Lititz",
+  "Lobata",
+  "Longlevel",
+  "Manheim",
+  "Marietta",
+  "Marietta Jc.",
+  "Martic Forge",
+  "Marticville",
+  "Martinsville",
+  "Mascot",
+  "Mastersonville",
+  "Maytown",
+  "Mellinger",
+  "Millersville",
+  "Millway",
+  "Milton Grove",
+  "Miners Village",
+  "Mount Hope",
+  "Mount Joy",
+  "Mount Vernon",
+  "Mountville",
+  "Mt. Gretna",
+  "Neffsville",
+  "New Bridgeville",
+  "New Holland",
+  "New Providence",
+  "Old Line",
+  "Ore Valley",
+  "Oregon",
+  "Paper Mill",
+  "Penryn Park",
+  "Plankroad",
+  "Reamstown",
+  "Redlion",
+  "Refton",
+  "Reinholds Sta.",
+  "Relay",
+  "Rheems",
+  "Rockey",
+  "Rockhill",
+  "Rohrerstown",
+  "Ronks",
+  "Rothsville",
+  "Safe Harbor",
+  "Saginaw",
+  "Schoeneck",
+  "Shenks Ferry",
+  "Shocks Mills or Rowenna P.O.",
+  "Shreiners",
+  "Smithville",
+  "Soudersburg",
+  "Sporting Hill",
+  "Springet",
+  "Spry",
+  "Stevens",
+  "Stoner",
+  "Stonybrook",
+  "Strasburg",
+  "Strickler",
+  "Summit",
+  "Swatara Sta.",
+  "Talmage",
+  "Tilden",
+  "Vian",
+  "Waldeck",
+  "Waltonville",
+  "Washington Boro",
+  "Watts",
+  "Weidmanville",
+  "West Earl",
+  "West Willow",
+  "Wheatland Mills",
+  "Whiteoak",
+  "Willowstreet",
+  "Windom",
+  "Windsor",
+  "Witmer",
+  "Wrightsville",
+  "Yoe",
+  "York",
+  "Yorkana"
+ ],
+ "edges": [
+  {
+   "a": "Bull Valley",
+   "b": "Summit",
+   "mode": "steam",
+   "rr_number": "19",
+   "confidence": "high",
+   "note": "B. & M."
+  },
+  {
+   "a": "Summit",
+   "b": "Waltonville",
+   "mode": "steam",
+   "rr_number": "19",
+   "confidence": "low"
+  },
+  {
+   "a": "Hummelstown",
+   "b": "Swatara Sta.",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "unnamed junction circle between them where B. & M. leaves"
+  },
+  {
+   "a": "Hummelstown",
+   "b": "Hockersville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "Hummelstown label in adjacent tile"
+  },
+  {
+   "a": "Conewago",
+   "b": "Mount Vernon",
+   "mode": "steam",
+   "rr_number": "32",
+   "confidence": "high",
+   "note": "COR. & LEB."
+  },
+  {
+   "a": "Mount Vernon",
+   "b": "Aberdeen",
+   "mode": "steam",
+   "rr_number": "32",
+   "confidence": "high"
+  },
+  {
+   "a": "Aberdeen",
+   "b": "Beverly",
+   "mode": "steam",
+   "rr_number": "32",
+   "confidence": "high"
+  },
+  {
+   "a": "Beverly",
+   "b": "Bellaire",
+   "mode": "steam",
+   "rr_number": "32",
+   "confidence": "high"
+  },
+  {
+   "a": "Bellaire",
+   "b": "Lawn",
+   "mode": "steam",
+   "rr_number": "32",
+   "confidence": "high"
+  },
+  {
+   "a": "Lawn",
+   "b": "Colebrook",
+   "mode": "steam",
+   "rr_number": "32",
+   "confidence": "high"
+  },
+  {
+   "a": "Colebrook",
+   "b": "Mt. Gretna",
+   "mode": "steam",
+   "rr_number": "32",
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Gretna",
+   "b": "Cold Spring",
+   "mode": "steam",
+   "rr_number": "32",
+   "confidence": "low",
+   "note": "circle between Cold Spring and Overlook labels"
+  },
+  {
+   "a": "Cold Spring",
+   "b": "Cornwall",
+   "mode": "steam",
+   "rr_number": "32",
+   "confidence": "low"
+  },
+  {
+   "a": "Branch Inter.",
+   "b": "Conewago",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Conewago",
+   "b": "Elizabethtown",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Elizabethtown",
+   "b": "Rheems",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Rheems",
+   "b": "Florin",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Florin",
+   "b": "Mount Joy",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Mount Joy",
+   "b": "Landisville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "Salunga labelled but no station circle seen"
+  },
+  {
+   "a": "Landisville",
+   "b": "Dillerville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Dillerville",
+   "b": "Lancaster",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Elizabethtown",
+   "b": "Rheems",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red begins just east of Elizabethtown station"
+  },
+  {
+   "a": "Rheems",
+   "b": "Florin",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red drawn along PA main"
+  },
+  {
+   "a": "Florin",
+   "b": "Mount Joy",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Mount Joy",
+   "b": "Landisville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Landisville",
+   "b": "Rohrerstown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Falmouth",
+   "b": "Conoy",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Conoy",
+   "b": "Collins",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Collins",
+   "b": "Bainbridge",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Bainbridge",
+   "b": "Shocks Mills or Rowenna P.O.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "Billmeyer circle lies off the line"
+  },
+  {
+   "a": "Shocks Mills or Rowenna P.O.",
+   "b": "Marietta",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Marietta",
+   "b": "Watts",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Watts",
+   "b": "Chickies",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Chickies",
+   "b": "Columbia",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Shocks Mills or Rowenna P.O.",
+   "b": "Saginaw",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "low",
+   "note": "N. C. line across the river"
+  },
+  {
+   "a": "Marietta",
+   "b": "Chickies",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Chickies",
+   "b": "Columbia",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Columbia",
+   "b": "Mountville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Mountville",
+   "b": "Rohrerstown",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Rohrerstown",
+   "b": "Lancaster",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Columbia",
+   "b": "Mountville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mountville",
+   "b": "Lancaster",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Columbia",
+   "b": "Cordelia",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Cordelia",
+   "b": "Hempfield",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Hempfield",
+   "b": "Bruckarts or Silverspring P.O.",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Bruckarts or Silverspring P.O.",
+   "b": "Marietta Jc.",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Marietta Jc.",
+   "b": "Landisville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Landisville",
+   "b": "Lancaster Jc. or Junction P.O.",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Lancaster Jc. or Junction P.O.",
+   "b": "Fairland",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Fairland",
+   "b": "Manheim",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Lancaster Jc. or Junction P.O.",
+   "b": "Shreiners",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Shreiners",
+   "b": "Dillerville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Manheim",
+   "b": "Lime Rock",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high",
+   "note": "PH. & R."
+  },
+  {
+   "a": "Lime Rock",
+   "b": "Lititz",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Lititz",
+   "b": "Rothsville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Rothsville",
+   "b": "Millway",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Millway",
+   "b": "Akron",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Akron",
+   "b": "Ephrata",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Ephrata",
+   "b": "Stevens",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Stevens",
+   "b": "Denver",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Denver",
+   "b": "Reinholds Sta.",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "two parallel lines north of Ephrata"
+  },
+  {
+   "a": "Penryn Park",
+   "b": "Mount Hope",
+   "mode": "steam",
+   "rr_number": "31",
+   "confidence": "high"
+  },
+  {
+   "a": "Mount Hope",
+   "b": "Whiteoak",
+   "mode": "steam",
+   "rr_number": "31",
+   "confidence": "high"
+  },
+  {
+   "a": "Whiteoak",
+   "b": "Manheim",
+   "mode": "steam",
+   "rr_number": "31",
+   "confidence": "high"
+  },
+  {
+   "a": "Manheim",
+   "b": "Neffsville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Lititz",
+   "b": "Neffsville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "Kisselhill circle just beside the line"
+  },
+  {
+   "a": "Neffsville",
+   "b": "Lancaster",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Durlach",
+   "b": "Ephrata",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ephrata",
+   "b": "Reamstown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "name truncated 'Ra...'"
+  },
+  {
+   "a": "Lancaster",
+   "b": "Greenfield",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Greenfield",
+   "b": "Witmer",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Witmer",
+   "b": "Bird in Hand",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Bird in Hand",
+   "b": "Ronks",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Ronks",
+   "b": "Gordonville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "name truncated 'Go...'"
+  },
+  {
+   "a": "Greenfield",
+   "b": "Hartman",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "New Holland branch"
+  },
+  {
+   "a": "Hartman",
+   "b": "Hellers Church",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Hellers Church",
+   "b": "Leola",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Leola",
+   "b": "Bareville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Bareville",
+   "b": "Groffdale",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Lancaster",
+   "b": "Greenland",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Lancaster",
+   "b": "Levans Mill",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Levans Mill",
+   "b": "Mellinger",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Mellinger",
+   "b": "West Willow",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "West Willow",
+   "b": "Baumgardner",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Baumgardner",
+   "b": "Herrville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Herrville",
+   "b": "Refton",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Refton",
+   "b": "New Providence",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "New Providence",
+   "b": "Cabeens",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Lancaster",
+   "b": "Willowstreet",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Willowstreet",
+   "b": "Lampeter",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Willowstreet",
+   "b": "Martinsville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Martinsville",
+   "b": "New Providence",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Lancaster",
+   "b": "Millersville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Columbia",
+   "b": "Washington Boro",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Washington Boro",
+   "b": "Creswell Sta.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Creswell Sta.",
+   "b": "Safe Harbor",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Columbia",
+   "b": "Wrightsville",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high",
+   "note": "bridge"
+  },
+  {
+   "a": "Columbia",
+   "b": "Wrightsville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wrightsville",
+   "b": "Strickler",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "low"
+  },
+  {
+   "a": "Strickler",
+   "b": "Stoner",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "low"
+  },
+  {
+   "a": "Stoner",
+   "b": "Hellam",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "low"
+  },
+  {
+   "a": "Hellam",
+   "b": "Campbell",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "Campbell",
+   "b": "Stonybrook",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "Stonybrook",
+   "b": "Hiestand",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "low"
+  },
+  {
+   "a": "Hiestand",
+   "b": "York",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "low"
+  },
+  {
+   "a": "York",
+   "b": "Wrightsville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "no clear station circles on the red line"
+  },
+  {
+   "a": "York",
+   "b": "Girard",
+   "mode": "steam",
+   "rr_number": "92",
+   "confidence": "low"
+  },
+  {
+   "a": "Girard",
+   "b": "Plankroad",
+   "mode": "steam",
+   "rr_number": "92",
+   "confidence": "low"
+  },
+  {
+   "a": "Plankroad",
+   "b": "Paper Mill",
+   "mode": "steam",
+   "rr_number": "92",
+   "confidence": "high"
+  },
+  {
+   "a": "Paper Mill",
+   "b": "Enterprise",
+   "mode": "steam",
+   "rr_number": "92",
+   "confidence": "high"
+  },
+  {
+   "a": "Enterprise",
+   "b": "Benroy",
+   "mode": "steam",
+   "rr_number": "92",
+   "confidence": "high"
+  },
+  {
+   "a": "Benroy",
+   "b": "Ore Valley",
+   "mode": "steam",
+   "rr_number": "92",
+   "confidence": "high"
+  },
+  {
+   "a": "Ore Valley",
+   "b": "Relay",
+   "mode": "steam",
+   "rr_number": "92",
+   "confidence": "high"
+  },
+  {
+   "a": "Relay",
+   "b": "Yoe",
+   "mode": "steam",
+   "rr_number": "92",
+   "confidence": "high"
+  },
+  {
+   "a": "Yoe",
+   "b": "Redlion",
+   "mode": "steam",
+   "rr_number": "92",
+   "confidence": "high"
+  },
+  {
+   "a": "York",
+   "b": "Redlion",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Redlion",
+   "b": "Windsor",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Windsor",
+   "b": "Bittersville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  }
+ ]
+}
