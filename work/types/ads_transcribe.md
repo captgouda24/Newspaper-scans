@@ -31,7 +31,7 @@ A task is a list of about 25 ad regions. Each region was detected on a Chronicli
   - `price_text` is verbatim as printed, e.g. "3 for 25c", "$1.19", "10c lb", "two for 5 cents".
   - `price_cents` is the number of cents in that price as a number: "$1.19" → 119; "3 for 25c" → 25; "2 1/2c" → 2.5.
   - `qty_for_price` is how many units that price buys: "3 for 25c" → 3; "10c lb" → 1; "$1.19" → 1.
-  - `unit` is the unit the quantity is in, normalized to: lb, oz, doz, each, pair, yd, gal, qt, pt, bu, bbl, sack, can, pkg, box, bar, bottle, loaf, ton, cwt, set, suit, pc, week, month, year, other. Use week, month or year for prices per period (rent, board, subscriptions, wages). If the unit isn't stated, use "each" for countable goods; otherwise use null.
+  - `unit` is the unit the quantity is in, normalized to: lb, oz, doz, each, pair, yd, gal, qt, pt, bu, bbl, sack, can, pkg, box, bar, bottle, loaf, ton, cwt, set, suit, pc, week, month, year, other. Use week, month or year for prices per period (rent, board, subscriptions, wages). If the unit isn't stated, use "pair" for goods sold in pairs (shoes, hose, gloves), "each" for other countable goods, and null otherwise.
   - `size_text` holds pack size or weight if printed separately, e.g. "24-lb sack", "No. 2 can".
   - `regular_price_cents` holds a crossed-out, "regular" or "was" price when printed.
   - For a range ("$10 to $25"), set `price_cents` to the low end, `price_high_cents` to the high end, and `is_range: true`.
@@ -68,7 +68,8 @@ A task is a list of about 25 ad regions. Each region was detected on a Chronicli
   - `round_trip`: true when the fare covers the return journey ("round trip", "returning next day", "good to return until"). `valid_text`: dates or limits.
   - If no mode is printed, use `rail` only when the advertiser's printed name is a railroad or railway; otherwise `other`.
   Set `has_prices` true exactly when at least one item has `priced: true`. Rates don't count. An ad can have rates and no items.
-- **Market reports:** a local market-price table in the box (prices paid for wheat, eggs and so on) is `not_an_ad`. Set `contains_market_table: true` and don't transcribe it here; it's a separate task type.
+- **Market reports:** a local market-price table (prices paid for wheat, eggs and so on) is not transcribed here; it's a separate task type. Set `contains_market_table: true`. If the box is only the table, `ad_kind` is `not_an_ad`; if it is an ad that includes a table (a warehouse or dealer quoting prices it pays), use the ad's own kind and transcribe the rest of the ad.
+- **Conflicting or vague prices:** if the ad prints two different prices for one item (a misprint), put both in `price_text` and leave `price_cents` null. Don't compute prices from phrases like "worth double" or "never sold under 15c"; keep the words in `price_text` with `price_cents` null.
 - **Overall flags:** `legible` is "yes", "partly" or "no". `cut_off: true` if the box clearly cuts through the ad.
 
 ## Output schema (one JSON object per ad; `validate.py` enforces it)

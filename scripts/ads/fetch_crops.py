@@ -3,7 +3,7 @@
 python3 -I scripts/ads/fetch_crops.py PARAMS.json OUTDIR
 python3 -I scripts/ads/fetch_crops.py --zoom AD_ID X0 Y0 X1 Y1 PARAMS.json OUTDIR   (fractions of the ad crop)
 """
-import json, os, sys, time, urllib.request, re
+import json, os, sys, time, urllib.request, urllib.error, re
 
 UA = {"User-Agent": "newspaper-scans-research (github.com/captgouda24/Newspaper-scans)"}
 MAX_PX = 2000  # long side of saved image
@@ -17,6 +17,13 @@ def get(url, path, tries=5):
                 f.write(r.read())
             os.replace(path + ".part", path)
             return True
+        except urllib.error.HTTPError as e:
+            if 400 <= e.code < 500 and e.code not in (408, 429):
+                print(f"  HTTP {e.code}, not retrying: {url}", file=sys.stderr)
+                return False
+            wait = 5 * (2 ** k)
+            print(f"  retry {k+1} in {wait}s: {e}", file=sys.stderr)
+            time.sleep(wait)
         except Exception as e:
             wait = 5 * (2 ** k)
             print(f"  retry {k+1} in {wait}s: {e}", file=sys.stderr)
@@ -58,6 +65,11 @@ def info(svc):
                     d = json.load(r)
                 _INFO[svc] = (d["width"], d["height"])
                 break
+            except urllib.error.HTTPError as e:
+                if 400 <= e.code < 500 and e.code not in (408, 429):
+                    break
+                print(f"  info.json retry {k+1}: {e}", file=sys.stderr)
+                time.sleep(5 * (2 ** k))
             except Exception as e:
                 print(f"  info.json retry {k+1}: {e}", file=sys.stderr)
                 time.sleep(5 * (2 ** k))
@@ -78,6 +90,25 @@ def enlarge(path, min_long=1200):
         im.resize((round(im.size[0] * f), round(im.size[1] * f)), Image.LANCZOS).save(path, quality=92)
 
 
+def fetch_region(base_url, path, sub=None):
+    """Fetch a region; if the batch id 404s (LoC reissued the batch as _ver02, _ver03 ...), try later versions.
+    Returns (ok, note). A reissued batch may be rescanned or recropped, so the note asks the transcriber to check."""
+    url = region_url(base_url, sub)
+    if get(url, path):
+        return True, ""
+    m = re.search(r"(batch_[a-z0-9_]+?_ver)(\d\d)", base_url)
+    if m:
+        for v in range(int(m.group(2)) + 1, int(m.group(2)) + 4):
+            alt = base_url.replace(m.group(0), f"{m.group(1)}{v:02d}")
+            try:
+                ok = get(region_url(alt, sub), path, tries=2)
+            except ValueError:
+                ok = False
+            if ok:
+                return True, f"batch reissued as {m.group(1)}{v:02d}: check the crop shows the ad; if not, use legible 'no' with a note"
+    return False, ""
+
+
 def main():
     args = sys.argv[1:]
     zoom = None
@@ -92,22 +123,29 @@ def main():
         aid, sub = zoom
         n = len([f for f in os.listdir(out) if f.startswith(aid + "_zoom")]) + 1
         path = os.path.join(out, f"{aid}_zoom{n}.jpg")
-        ok = get(region_url(ads[aid]["iiif_region_url"], sub), path)
+        ok, note = fetch_region(ads[aid]["iiif_region_url"], path, sub)
+        if note:
+            print(note)
         if ok:
             enlarge(path)
         print(path if ok else "FAILED")
         return
-    idx = {}
+    idx, notes = {}, {}
     for i, (aid, a) in enumerate(ads.items()):
         path = os.path.join(out, f"{aid}.jpg")
         if os.path.exists(path):
             idx[aid] = path
             continue
-        ok = get(region_url(a["iiif_region_url"]), path)
+        ok, note = fetch_region(a["iiif_region_url"], path)
         idx[aid] = path if ok else "fetch_failed"
-        print(f"{i+1}/{len(ads)} {aid} {'ok' if ok else 'FAILED'}")
+        if note:
+            notes[aid] = note
+        print(f"{i+1}/{len(ads)} {aid} {'ok' if ok else 'FAILED'} {note}")
         time.sleep(1.0)
     json.dump(idx, open(os.path.join(out, "index.json"), "w"), indent=1)
+    if notes:
+        json.dump(notes, open(os.path.join(out, "fetch_notes.json"), "w"), indent=1)
+        print(f"{len(notes)} crops came from a reissued batch; see fetch_notes.json")
     print(f"done: {sum(v != 'fetch_failed' for v in idx.values())}/{len(idx)} crops")
 
 

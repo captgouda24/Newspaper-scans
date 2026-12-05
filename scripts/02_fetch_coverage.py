@@ -160,21 +160,26 @@ def yearly(lccn_file):
     for l in plist:
         tasks.append((f"{l}|1895|page5", (l, 1895, 1930, "page")))
     done = load_done(f"{CK}/yearly.jsonl") if os.environ.get("NOFETCH") else run(tasks, dates_facet, f"{CK}/yearly.jsonl")
-    iss, ppi = {}, {}
+    iss, ppi, pages5 = {}, {}, {}
     for key, j in done.items():
         l, a, dl = key.split("|"); a = int(a)
         res = j["res"] or {}
         if dl == "page5":
-            ib = {int(k[:4]): v for k, v in ((scr.get(l) or {}).get("res") or {}).items() if " to " in k}
-            for k, v in res.items():
-                if " to " in k and ib.get(int(k[:4])):
-                    ppi[(l, int(k[:4]))] = (v, v / ib[int(k[:4])])
+            pages5[l] = res
             continue
         for k, v in res.items():
             if len(k) == 4 and k.isdigit():
                 iss[(l, int(k))] = v
             elif k == f"{a}/{a}":  # single-year query -> total
                 iss[(l, a)] = v
+    # pages per issue by 5-year bucket = bucket pages / bucket issues (issues summed from the per-year counts)
+    ib = {}
+    for (l, y), v in iss.items():
+        ib[(l, y - (y - 1895) % 5)] = ib.get((l, y - (y - 1895) % 5), 0) + v
+    for l, res in pages5.items():
+        for k, v in res.items():
+            if " to " in k and ib.get((l, int(k[:4]))):
+                ppi[(l, int(k[:4]))] = (v, v / ib[(l, int(k[:4]))])
     with open("data/raw/ca_title_year_issues.csv", "w", newline="") as fh:
         w = csv.writer(fh); w.writerow(["lccn", "year", "n_issues", "n_pages_est", "pages_per_issue_5yr"])
         for (l, y), v in sorted(iss.items()):

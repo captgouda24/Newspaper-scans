@@ -211,7 +211,7 @@ def cmd_claim(a):
             instr = ROOT / "work" / "types" / f"{t['type']}.md"
             params = json.loads(t.get("params") or "{}")
             if "file" in params:  # large params live on the queue branch; copy them to a local working folder
-                local = Path.home() / "queue-tasks" / tid
+                local = Path(os.environ.get("QUEUE_TASKS_DIR", str(Path.home() / "queue-tasks"))) / tid
                 local.mkdir(parents=True, exist_ok=True)
                 shutil.copy(WT / params["file"], local / "params.json")
                 params = {"params_file": str(local / "params.json"), "workdir": str(local)}
@@ -293,7 +293,7 @@ def cmd_calibrate(a):
     if not g:
         print(f"NO CALIBRATION SET for {a.type} yet; you may claim tasks of this type directly.")
         return
-    local = Path.home() / "queue-tasks" / f"CAL_{a.type}"
+    local = Path(os.environ.get("QUEUE_TASKS_DIR", str(Path.home() / "queue-tasks"))) / f"CAL_{a.type}"
     if local.exists():
         shutil.rmtree(local)
     local.mkdir(parents=True)
