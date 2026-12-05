@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T22:40:59.907345+00:00",
+ "generated": "2026-12-05T22:43:26.673713+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -10,10 +10,10 @@
    "done": 20
   },
   "dun_refbook_pages": {
-   "ready": 16491,
+   "ready": 16492,
    "held": 0,
    "pilot": 0,
-   "claimed": 2,
+   "claimed": 1,
    "stale": 0,
    "done": 10
   }
@@ -21,14 +21,14 @@
  "people": [
   {
    "who": "Jack Whitcomb",
-   "checked": "2026-12-05T22:40:45.738183+00:00",
+   "checked": "2026-12-05T22:43:26.371746+00:00",
    "calib": [
     "dun_refbook_pages: pass"
    ],
    "done": 5,
    "items": 8758,
-   "last": "2026-12-05T22:40:50.186054+00:00",
-   "open": 1,
+   "last": "2026-12-05T22:40:33.631813+00:00",
+   "open": 0,
    "by_type": {
     "dun_refbook_pages": {
      "tasks": 5,
@@ -274,13 +274,6 @@
    "type": "dun_refbook_pages",
    "who": "Ame",
    "claimed_at": "2026-12-05T22:03:04.445175+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "Djan1905v147p1_0173",
-   "type": "dun_refbook_pages",
-   "who": "Jack Whitcomb",
-   "claimed_at": "2026-12-05T22:40:50.186054+00:00",
    "stale": false
   }
  ],
@@ -587,6 +580,12 @@
   }
  ],
  "released": [
+  {
+   "at": "2026-12-05T22:41:13.497019+00:00",
+   "task_id": "Djan1905v147p1_0173",
+   "who": "Jack Whitcomb",
+   "why": "Released unstarted: session hit the 3-4 task limit in dun_refbook_pages.md step 9; continuing in a fresh session."
+  },
   {
    "at": "2026-12-05T21:08:32.204423+00:00",
    "task_id": "Djan1910v167p1_0295",
