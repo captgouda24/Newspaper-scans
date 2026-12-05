@@ -54,7 +54,8 @@ LoC says most maps that entered the public domain from 2019 on (published 1923�
   - The JP2 master is about 9.7 MB per sheet (`.../00001_1907-0001.jp2`, HEAD request).
   - The `manifest.json` endpoint on www.loc.gov timed out for me. tile.loc.gov was fast.
 - **Sheet scale.** Avoca's bar measured 291 px per 50 ft (5.82 px/ft; `scripts/sanborn/11_scalebar.py`).
-- **Bulk downloads.** There is no zip of images. The options are the S3 data package, IIIF, or the JP2 storage URLs.
+- **LoC Labs bulk JPGs (checked 2026-12-05).** `https://loc-sanborn-maps.s3.amazonaws.com/maps-by-state/<State>/data/<item>_<sheet>.jpg`. The bucket's `manifest.txt` lists 607,807 JPGs totalling 205 GB. The sample is 1613×1913 px, a quarter of the IIIF full size: good enough to find business-district sheets and blocks, too coarse to read small labels.
+- **Bulk downloads.** There is no zip of full-resolution images. The options are the S3 data package, IIIF, or the JP2 storage URLs.
   - At about 10 MB per JP2, all 216k digitized 1900–1925 sheets would be about 2 TB.
   - Following the project rule, we store extracted text only and re-fetch images from LoC.
 
