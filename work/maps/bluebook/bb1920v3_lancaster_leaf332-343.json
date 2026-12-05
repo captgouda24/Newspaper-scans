@@ -1,0 +1,971 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1920_vol_3",
+  "year": 1920,
+  "volume": "Official Automobile Blue Book 1920, vol. 3 (Lancaster Section)",
+  "leaf_offset": 23,
+  "pages": [
+   309,
+   310,
+   311,
+   312,
+   313,
+   314,
+   315,
+   316,
+   317,
+   318,
+   319,
+   320
+  ],
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5 (subagent, prompt v2), read from page images",
+  "notes": "Page 309 is the end of the preceding section (Route 248 and Note (a)); page 310 is the Lancaster city map/ads. Route 271 (Reading Section, page 320) continues past the last leaf onto page 321, which is not in this shard. Leaf offset 23."
+ },
+ "routes": [
+  {
+   "route": 248,
+   "origin": "Rehoboth Beach",
+   "destination": "Camden, Del.",
+   "total_mi": 47.7,
+   "reverse_route": 185,
+   "surface_text": "Via Ellendale, Frederica and Magnolia. Alternating stretches of macadam, gravel and graded dirt roads.",
+   "surface_segments": [
+    [
+     0.0,
+     47.7,
+     "Via Ellendale, Frederica and Magnolia. Alternating stretches of macadam, gravel and graded dirt roads."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Rehoboth Beach",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 309
+    },
+    {
+     "name": "Midway",
+     "cum_mi": 3.3,
+     "kind": "step",
+     "page": 309
+    },
+    {
+     "name": "Nassau",
+     "cum_mi": 7.6,
+     "kind": "thru",
+     "page": 309
+    },
+    {
+     "name": "Milton",
+     "cum_mi": 16.2,
+     "kind": "step",
+     "page": 309
+    },
+    {
+     "name": "Ellendale",
+     "cum_mi": 22.9,
+     "kind": "thru",
+     "page": 309
+    },
+    {
+     "name": "Lincoln",
+     "cum_mi": 27.6,
+     "kind": "thru",
+     "page": 309
+    },
+    {
+     "name": "Milford",
+     "cum_mi": 30.6,
+     "kind": "step",
+     "page": 309
+    },
+    {
+     "name": "Frederica",
+     "cum_mi": 38.3,
+     "kind": "thru",
+     "page": 309
+    },
+    {
+     "name": "Magnolia",
+     "cum_mi": 42.9,
+     "kind": "thru",
+     "page": 309
+    },
+    {
+     "name": "Rising Sun",
+     "cum_mi": 45.7,
+     "kind": "step",
+     "page": 309
+    },
+    {
+     "name": "Camden",
+     "cum_mi": 47.7,
+     "kind": "step",
+     "page": 309
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 248,
+   "variant": "a",
+   "origin": "Rehoboth Beach",
+   "destination": "Ellendale, Del.",
+   "total_mi": 28.9,
+   "reverse_route": 185,
+   "surface_text": "Via Georgetown. Concrete, gravel and graded dirt roads.",
+   "surface_segments": [
+    [
+     0.0,
+     28.9,
+     "Via Georgetown. Concrete, gravel and graded dirt roads."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Rehoboth Beach",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 309
+    },
+    {
+     "name": "Midway",
+     "cum_mi": 3.3,
+     "kind": "step",
+     "page": 309
+    },
+    {
+     "name": "Cool Spring",
+     "cum_mi": 10.9,
+     "kind": "thru",
+     "page": 309
+    },
+    {
+     "name": "Harbeson",
+     "cum_mi": 12.9,
+     "kind": "step",
+     "page": 309
+    },
+    {
+     "name": "Georgetown",
+     "cum_mi": 18.8,
+     "kind": "step",
+     "page": 309
+    },
+    {
+     "name": "Ellendale",
+     "cum_mi": 28.9,
+     "kind": "step",
+     "page": 309
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 251,
+   "origin": "Lancaster",
+   "destination": "Philadelphia, Pa.",
+   "total_mi": 65.7,
+   "reverse_route": 205,
+   "surface_text": "Via Sadsburyville, Coatesville, Downingtown and Paoli. Macadam roads all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     65.7,
+     "Via Sadsburyville, Coatesville, Downingtown and Paoli. Macadam roads all the way."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Lancaster",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 311
+    },
+    {
+     "name": "Soudersburg",
+     "cum_mi": 8.3,
+     "kind": "step",
+     "page": 311
+    },
+    {
+     "name": "Paradise",
+     "cum_mi": 9.8,
+     "kind": "thru",
+     "page": 311
+    },
+    {
+     "name": "Leaman",
+     "cum_mi": 10.6,
+     "kind": "thru",
+     "page": 311
+    },
+    {
+     "name": "Vintage",
+     "cum_mi": 12.3,
+     "kind": "thru",
+     "page": 311
+    },
+    {
+     "name": "Kinzer",
+     "cum_mi": 13.2,
+     "kind": "thru",
+     "page": 311
+    },
+    {
+     "name": "Gap",
+     "cum_mi": 15.4,
+     "kind": "thru",
+     "page": 311
+    },
+    {
+     "name": "Sadsburyville",
+     "cum_mi": 22.5,
+     "kind": "thru",
+     "page": 311
+    },
+    {
+     "name": "Coatesville",
+     "cum_mi": 26.4,
+     "kind": "step",
+     "page": 311
+    },
+    {
+     "name": "Thorndale",
+     "cum_mi": 30.2,
+     "kind": "thru",
+     "page": 311
+    },
+    {
+     "name": "Downingtown",
+     "cum_mi": 32.5,
+     "kind": "step",
+     "page": 311
+    },
+    {
+     "name": "E. Downingtown",
+     "cum_mi": 33.0,
+     "kind": "step",
+     "page": 311
+    },
+    {
+     "name": "Whitford",
+     "cum_mi": 36.4,
+     "kind": "step",
+     "page": 312
+    },
+    {
+     "name": "Exton",
+     "cum_mi": 37.9,
+     "kind": "thru",
+     "page": 312
+    },
+    {
+     "name": "Paoli",
+     "cum_mi": 45.2,
+     "kind": "step",
+     "page": 312
+    },
+    {
+     "name": "Berwyn",
+     "cum_mi": 47.7,
+     "kind": "thru",
+     "page": 312
+    },
+    {
+     "name": "Devon",
+     "cum_mi": 49.3,
+     "kind": "step",
+     "page": 312
+    },
+    {
+     "name": "Strafford",
+     "cum_mi": 49.8,
+     "kind": "thru",
+     "page": 312
+    },
+    {
+     "name": "Wayne",
+     "cum_mi": 50.7,
+     "kind": "step",
+     "page": 312
+    },
+    {
+     "name": "St. Davids",
+     "cum_mi": 51.5,
+     "kind": "thru",
+     "page": 312
+    },
+    {
+     "name": "Villanova",
+     "cum_mi": 53.0,
+     "kind": "step",
+     "page": 312
+    },
+    {
+     "name": "Bryn Mawr",
+     "cum_mi": 55.0,
+     "kind": "thru",
+     "page": 312
+    },
+    {
+     "name": "Haverford",
+     "cum_mi": 56.0,
+     "kind": "thru",
+     "page": 312
+    },
+    {
+     "name": "Ardmore",
+     "cum_mi": 56.7,
+     "kind": "thru",
+     "page": 312
+    },
+    {
+     "name": "Overbrook",
+     "cum_mi": 59.5,
+     "kind": "step",
+     "page": 312
+    },
+    {
+     "name": "Philadelphia",
+     "cum_mi": 65.7,
+     "kind": "step",
+     "page": 313
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 252,
+   "origin": "Downingtown, Pa.",
+   "destination": "Trenton, N. J.",
+   "total_mi": 62.1,
+   "reverse_route": 151,
+   "surface_text": "Via Norristown, Hatboro and Trappe. Macadam and stone road all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     62.1,
+     "Via Norristown, Hatboro and Trappe. Macadam and stone road all the way."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Downingtown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 313
+    },
+    {
+     "name": "E. Downingtown",
+     "cum_mi": 0.4,
+     "kind": "step",
+     "page": 313
+    },
+    {
+     "name": "Whitford",
+     "cum_mi": 3.8,
+     "kind": "thru",
+     "page": 313
+    },
+    {
+     "name": "Glenloch",
+     "cum_mi": 7.2,
+     "kind": "thru",
+     "page": 313
+    },
+    {
+     "name": "New Centerville",
+     "cum_mi": 16.1,
+     "kind": "step",
+     "page": 313
+    },
+    {
+     "name": "King of Prussia",
+     "cum_mi": 19.0,
+     "kind": "step",
+     "page": 313
+    },
+    {
+     "name": "Norristown",
+     "cum_mi": 22.3,
+     "kind": "step",
+     "page": 313
+    },
+    {
+     "name": "Washington Square",
+     "cum_mi": 25.4,
+     "kind": "thru",
+     "page": 313
+    },
+    {
+     "name": "Center Square",
+     "cum_mi": 26.8,
+     "kind": "thru",
+     "page": 313
+    },
+    {
+     "name": "Gwynedd",
+     "cum_mi": 29.9,
+     "kind": "step",
+     "page": 313
+    },
+    {
+     "name": "Spring House",
+     "cum_mi": 31.7,
+     "kind": "thru",
+     "page": 313,
+     "note": "printed 'Thru irregular 4-corners at Spring House, leaving trolley 31.7'; mileage belongs to the trolley point"
+    },
+    {
+     "name": "Three Tuns",
+     "cum_mi": 33.7,
+     "kind": "thru",
+     "page": 313
+    },
+    {
+     "name": "Maple Glen",
+     "cum_mi": 34.1,
+     "kind": "thru",
+     "page": 313
+    },
+    {
+     "name": "Horsham",
+     "cum_mi": 37.1,
+     "kind": "step",
+     "page": 313
+    },
+    {
+     "name": "Hatboro",
+     "cum_mi": 38.9,
+     "kind": "step",
+     "page": 314
+    },
+    {
+     "name": "Johnsville",
+     "cum_mi": 41.5,
+     "kind": "thru",
+     "page": 314
+    },
+    {
+     "name": "Davisville",
+     "cum_mi": 42.6,
+     "kind": "thru",
+     "page": 314
+    },
+    {
+     "name": "Southampton",
+     "cum_mi": 43.5,
+     "kind": "thru",
+     "page": 314
+    },
+    {
+     "name": "Feasterville",
+     "cum_mi": 46.2,
+     "kind": "thru",
+     "page": 314
+    },
+    {
+     "name": "Trevose",
+     "cum_mi": 47.4,
+     "kind": "thru",
+     "page": 314
+    },
+    {
+     "name": "Trappe",
+     "cum_mi": 48.2,
+     "kind": "step",
+     "page": 314
+    },
+    {
+     "name": "Trenton",
+     "cum_mi": 62.1,
+     "kind": "step",
+     "page": 314,
+     "via_other_route": true
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 256,
+   "origin": "Lancaster, Pa.",
+   "destination": "Conowingo, Md.",
+   "total_mi": 31.0,
+   "reverse_route": 779,
+   "surface_text": "Via New Providence and Quarryville. Stone to Quarryville; tar macadam to Unicorn; balance dirt. Thru hilly farming country.",
+   "surface_segments": [
+    [
+     0.0,
+     14.7,
+     "Stone"
+    ],
+    [
+     14.7,
+     19.1,
+     "tar macadam"
+    ],
+    [
+     19.1,
+     31.0,
+     "dirt"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Lancaster",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 314
+    },
+    {
+     "name": "Refton",
+     "cum_mi": 8.4,
+     "kind": "step",
+     "page": 314
+    },
+    {
+     "name": "Hessdale",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 314,
+     "note": "no mileage printed; between 9.4 and 11.5"
+    },
+    {
+     "name": "New Providence",
+     "cum_mi": 11.5,
+     "kind": "step",
+     "page": 314
+    },
+    {
+     "name": "Quarryville",
+     "cum_mi": 14.7,
+     "kind": "step",
+     "page": 314
+    },
+    {
+     "name": "Mechanic",
+     "cum_mi": 18.3,
+     "kind": "step",
+     "page": 314
+    },
+    {
+     "name": "Unicorn",
+     "cum_mi": 19.1,
+     "kind": "thru",
+     "page": 314
+    },
+    {
+     "name": "Fulton House",
+     "cum_mi": 21.5,
+     "kind": "step",
+     "page": 314
+    },
+    {
+     "name": "Goshen",
+     "cum_mi": 23.0,
+     "kind": "step",
+     "page": 314
+    },
+    {
+     "name": "Wakefield",
+     "cum_mi": 24.4,
+     "kind": "step",
+     "page": 314
+    },
+    {
+     "name": "Pleasant Grove",
+     "cum_mi": 27.4,
+     "kind": "step",
+     "page": 314,
+     "state": "PA"
+    },
+    {
+     "name": "Conowingo",
+     "cum_mi": 31.0,
+     "kind": "step",
+     "page": 314,
+     "state": "MD"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 259,
+   "origin": "Lancaster",
+   "destination": "Gettysburg, Pa.",
+   "total_mi": 53.1,
+   "reverse_route": 492,
+   "surface_text": "Via Columbia, York and Abbottstown. Macadam all the way. This is a section of the Lincoln highway, thru excellent rolling farming country.",
+   "surface_segments": [
+    [
+     0.0,
+     53.1,
+     "Via Columbia, York and Abbottstown. Macadam all the way. This is a section of the Lincoln highway, thru excellent rolling farming country."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Lancaster",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 315
+    },
+    {
+     "name": "Mountville",
+     "cum_mi": 6.7,
+     "kind": "step",
+     "page": 315
+    },
+    {
+     "name": "Columbia",
+     "cum_mi": 10.8,
+     "kind": "step",
+     "page": 315
+    },
+    {
+     "name": "Wrightsville",
+     "cum_mi": 12.6,
+     "kind": "step",
+     "page": 315
+    },
+    {
+     "name": "Hallam",
+     "cum_mi": 16.8,
+     "kind": "step",
+     "page": 315
+    },
+    {
+     "name": "York",
+     "cum_mi": 24.1,
+     "kind": "step",
+     "page": 316
+    },
+    {
+     "name": "Thomasville",
+     "cum_mi": 31.3,
+     "kind": "step",
+     "page": 316
+    },
+    {
+     "name": "Abbottstown",
+     "cum_mi": 39.1,
+     "kind": "step",
+     "page": 316
+    },
+    {
+     "name": "New Oxford",
+     "cum_mi": 43.2,
+     "kind": "step",
+     "page": 316
+    },
+    {
+     "name": "Gettysburg",
+     "cum_mi": 53.1,
+     "kind": "step",
+     "page": 316
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 263,
+   "origin": "Lancaster",
+   "destination": "Harrisburg, Pa.",
+   "total_mi": 36.2,
+   "reverse_route": 481,
+   "surface_text": "Via Landisville, Mt. Joy, Middletown and Steelton. Macadam and concrete roads all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     36.2,
+     "Via Landisville, Mt. Joy, Middletown and Steelton. Macadam and concrete roads all the way."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Lancaster",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 316
+    },
+    {
+     "name": "Landisville",
+     "cum_mi": 7.1,
+     "kind": "step",
+     "page": 316
+    },
+    {
+     "name": "Salunga",
+     "cum_mi": 8.1,
+     "kind": "step",
+     "page": 316
+    },
+    {
+     "name": "Mt. Joy",
+     "cum_mi": 12.3,
+     "kind": "step",
+     "page": 317
+    },
+    {
+     "name": "Florin",
+     "cum_mi": 13.4,
+     "kind": "thru",
+     "page": 317
+    },
+    {
+     "name": "Rheems",
+     "cum_mi": 16.5,
+     "kind": "step",
+     "page": 317
+    },
+    {
+     "name": "Elizabethtown",
+     "cum_mi": 18.6,
+     "kind": "step",
+     "page": 317
+    },
+    {
+     "name": "Middletown",
+     "cum_mi": 26.5,
+     "kind": "step",
+     "page": 317
+    },
+    {
+     "name": "Highspire",
+     "cum_mi": 29.8,
+     "kind": "thru",
+     "page": 317
+    },
+    {
+     "name": "Steelton",
+     "cum_mi": 33.0,
+     "kind": "step",
+     "page": 317
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 36.2,
+     "kind": "step",
+     "page": 317
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 265,
+   "origin": "Lancaster",
+   "destination": "Lebanon, Pa.",
+   "total_mi": 24.4,
+   "reverse_route": 479,
+   "surface_text": "Via E. Petersburg, Manheim and Cornwall. Stone pike and dirt roads. Thru rolling and hilly farming country.",
+   "surface_segments": [
+    [
+     0.0,
+     24.4,
+     "Via E. Petersburg, Manheim and Cornwall. Stone pike and dirt roads. Thru rolling and hilly farming country."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Lancaster",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 317
+    },
+    {
+     "name": "E. Petersburg",
+     "cum_mi": 5.2,
+     "kind": "step",
+     "page": 317
+    },
+    {
+     "name": "Manheim",
+     "cum_mi": 10.7,
+     "kind": "step",
+     "page": 318
+    },
+    {
+     "name": "Cornwall",
+     "cum_mi": 19.3,
+     "kind": "step",
+     "page": 318
+    },
+    {
+     "name": "Lebanon",
+     "cum_mi": 24.4,
+     "kind": "step",
+     "page": 318
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 267,
+   "origin": "Lancaster",
+   "destination": "Reading, Pa.",
+   "total_mi": 34.2,
+   "reverse_route": 274,
+   "surface_text": "Via Mechanicsburg, Brownstown, Akron, Ephrata, Reamstown, Adamstown and Shillington. First 16.7 miles macadam; 14.3 miles stone road; 3.2 miles macadam. Summary: 19.9 miles macadam; 14.3 miles stone.",
+   "surface_segments": [
+    [
+     0.0,
+     16.7,
+     "macadam"
+    ],
+    [
+     16.7,
+     31.0,
+     "stone road"
+    ],
+    [
+     31.0,
+     34.2,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Lancaster",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 318
+    },
+    {
+     "name": "Mechanicsburg",
+     "cum_mi": 8.1,
+     "kind": "step",
+     "page": 318,
+     "note": "printed 'Mechanicsburg (P. O. Leacock)'"
+    },
+    {
+     "name": "Talmage",
+     "cum_mi": 10.3,
+     "kind": "thru",
+     "page": 318
+    },
+    {
+     "name": "Brownstown",
+     "cum_mi": 11.1,
+     "kind": "step",
+     "page": 319,
+     "note": "left margin cropped; total reconstructed as 8.1+3.0"
+    },
+    {
+     "name": "Akron",
+     "cum_mi": 13.6,
+     "kind": "step",
+     "page": 319
+    },
+    {
+     "name": "Ephrata",
+     "cum_mi": 15.9,
+     "kind": "step",
+     "page": 319
+    },
+    {
+     "name": "Reamstown",
+     "cum_mi": 19.3,
+     "kind": "step",
+     "page": 319
+    },
+    {
+     "name": "Swartzville",
+     "cum_mi": 22.4,
+     "kind": "thru",
+     "page": 319
+    },
+    {
+     "name": "Adamstown",
+     "cum_mi": 23.6,
+     "kind": "step",
+     "page": 319
+    },
+    {
+     "name": "Gouglersville",
+     "cum_mi": 26.9,
+     "kind": "step",
+     "page": 319
+    },
+    {
+     "name": "Shillington",
+     "cum_mi": 31.0,
+     "kind": "step",
+     "page": 319
+    },
+    {
+     "name": "Reading",
+     "cum_mi": 34.2,
+     "kind": "step",
+     "page": 319
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 271,
+   "origin": "Reading",
+   "destination": "Easton, Pa.",
+   "total_mi": 50.9,
+   "reverse_route": 289,
+   "surface_text": "Via Kutztown, Allentown and Bethlehem. Macadam to Allentown; balance concrete. Thru rolling farming country.",
+   "surface_segments": [
+    [
+     0.0,
+     50.9,
+     "Via Kutztown, Allentown and Bethlehem. Macadam to Allentown; balance concrete. Thru rolling farming country."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Reading",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 320
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "segments_tile": true
+   }
+  }
+ ]
+}
