@@ -1,0 +1,1004 @@
+{
+ "tile_id": "aaa1916_r1c2",
+ "map_id": "aaa1916",
+ "model": "claude-opus-5-5",
+ "reading": "Read the legend crop (heavy = main arteries, thin = other roads) and all four quadrants, then cropped/enlarged 2x the Shamokin/Mt. Carmel, Ashland/Pottsville, Tamaqua, Port Carbon/Orwigsburg, Tremont, Mauch Chunk and Jonestown areas (crop_*.jpg in work/maps/shard_inputs/66/). No mileages printed, so miles null. Railroads ignored. Very dense coal-region network: medium-weight lines and junction-ambiguous pairs marked low; unresolved pairs (Hegins-Weishample loop, Sacramento-Valley View, Pottsville-Orwigsburg thin road, Mt. Zion roads) left out.",
+ "places": [
+  "Numidia",
+  "Elysburg",
+  "Paxinos",
+  "Shamokin",
+  "Mt. Carmel",
+  "Centralia",
+  "Locust Gap",
+  "Gowen City",
+  "Taylorsville",
+  "Mabel",
+  "Weishample",
+  "Ashland",
+  "Girardville",
+  "Shenandoah",
+  "Zion Grove",
+  "Mahanoy Plane",
+  "Frackville",
+  "Fountain Springs",
+  "Gordon",
+  "Heckscherville",
+  "Minersville",
+  "Pottsville",
+  "St. Clair",
+  "Llewellyn",
+  "Schuylkill Haven",
+  "Fountain",
+  "Hegins",
+  "Valley View",
+  "Donaldson",
+  "Tremont",
+  "Goodspring",
+  "Keffers",
+  "Joliet",
+  "Tower City",
+  "Reinerton",
+  "Williamstown",
+  "Pine Grove",
+  "Suedberg",
+  "Friedensburg",
+  "Lickdale",
+  "Fredericksburg",
+  "Jonestown",
+  "E. Hanover",
+  "Mt. Zion",
+  "Millersburg",
+  "Strausstown",
+  "Shartlesville",
+  "Sheppton",
+  "Brandonville",
+  "Mahanoy City",
+  "Barnesville",
+  "Silver Brook",
+  "McAdoo",
+  "Tamaqua",
+  "Tuscarora",
+  "Middleport",
+  "Port Carbon",
+  "McKeansburg",
+  "New Ringold",
+  "Orwigsburg",
+  "Drehersville",
+  "Hudsondale",
+  "Nesquehoning",
+  "Mauch Chunk",
+  "Lansford",
+  "White Bear",
+  "New Mahoning",
+  "Wehr",
+  "Normal",
+  "N. Penn",
+  "Packerton",
+  "Lehighton",
+  "Sittler",
+  "Mantz",
+  "Snyders",
+  "Lynnport",
+  "Trexler",
+  "Kempton",
+  "Stony Run",
+  "Krumsville",
+  "Grimville",
+  "Lenhartsville",
+  "Klinesville",
+  "Monterey",
+  "Kutztown",
+  "Port Clinton",
+  "Hamburg",
+  "Shoemakersville",
+  "Mohrsville",
+  "Leesport",
+  "Moslem Springs",
+  "Kirbyville",
+  "Temple",
+  "Muhlenburg"
+ ],
+ "edges": [
+  {
+   "a": "Shamokin",
+   "b": "Mt. Carmel",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shamokin",
+   "b": "Locust Gap",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Locust Gap",
+   "b": "Mt. Carmel",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "joins the Shamokin-Mt. Carmel road just west of Mt. Carmel"
+  },
+  {
+   "a": "Locust Gap",
+   "b": "Ashland",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Carmel",
+   "b": "Ashland",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Carmel",
+   "b": "Centralia",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Centralia",
+   "b": "Ashland",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shamokin",
+   "b": "Paxinos",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Paxinos",
+   "b": "Elysburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Carmel",
+   "b": "Taylorsville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shamokin",
+   "b": "Gowen City",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Taylorsville",
+   "b": "Mabel",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Taylorsville",
+   "b": "Gordon",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin line from just south of Taylorsville NE to Gordon"
+  },
+  {
+   "a": "Mabel",
+   "b": "Weishample",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ashland",
+   "b": "Gordon",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ashland",
+   "b": "Girardville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Girardville",
+   "b": "Shenandoah",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Girardville",
+   "b": "Mahanoy Plane",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ashland",
+   "b": "Fountain Springs",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fountain Springs",
+   "b": "Frackville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shenandoah",
+   "b": "Frackville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Frackville",
+   "b": "St. Clair",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "St. Clair",
+   "b": "Pottsville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fountain Springs",
+   "b": "Pottsville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin line south-east from Fountain Springs reaching Pottsville"
+  },
+  {
+   "a": "Gordon",
+   "b": "Heckscherville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Heckscherville",
+   "b": "Minersville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Minersville",
+   "b": "Pottsville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "joins the Llewellyn-Pottsville road just south of Minersville"
+  },
+  {
+   "a": "Pottsville",
+   "b": "Llewellyn",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Llewellyn",
+   "b": "Tremont",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tremont",
+   "b": "Donaldson",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Donaldson",
+   "b": "Goodspring",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Goodspring",
+   "b": "Keffers",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Keffers",
+   "b": "Reinerton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Reinerton",
+   "b": "Tower City",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tower City",
+   "b": "Williamstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Keffers",
+   "b": "Joliet",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Joliet",
+   "b": "Tremont",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hegins",
+   "b": "Valley View",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hegins",
+   "b": "Fountain",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fountain",
+   "b": "Donaldson",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Tremont",
+   "b": "Pine Grove",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pine Grove",
+   "b": "Friedensburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Friedensburg",
+   "b": "Schuylkill Haven",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pine Grove",
+   "b": "Suedberg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Suedberg",
+   "b": "Lickdale",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lickdale",
+   "b": "Jonestown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Jonestown",
+   "b": "E. Hanover",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Jonestown",
+   "b": "Fredericksburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lickdale",
+   "b": "Fredericksburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pine Grove",
+   "b": "Fredericksburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fredericksburg",
+   "b": "Millersburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Millersburg",
+   "b": "Strausstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Strausstown seen at quadrant edges; road continuous"
+  },
+  {
+   "a": "Strausstown",
+   "b": "Shartlesville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shartlesville",
+   "b": "Hamburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pottsville",
+   "b": "Schuylkill Haven",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pottsville",
+   "b": "Port Carbon",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Port Carbon",
+   "b": "Middleport",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Middleport",
+   "b": "Tuscarora",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tuscarora",
+   "b": "Tamaqua",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shenandoah",
+   "b": "Brandonville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Brandonville",
+   "b": "Sheppton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shenandoah",
+   "b": "Zion Grove",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shenandoah",
+   "b": "Mahanoy City",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium weight"
+  },
+  {
+   "a": "Mahanoy City",
+   "b": "Silver Brook",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Silver Brook",
+   "b": "McAdoo",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Silver Brook",
+   "b": "Tamaqua",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mahanoy City",
+   "b": "Barnesville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Barnesville",
+   "b": "Tamaqua",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mahanoy City",
+   "b": "Tuscarora",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tamaqua",
+   "b": "McKeansburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McKeansburg",
+   "b": "Orwigsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Schuylkill Haven",
+   "b": "Orwigsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Orwigsburg",
+   "b": "Port Clinton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McKeansburg",
+   "b": "New Ringold",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McKeansburg",
+   "b": "Drehersville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Drehersville",
+   "b": "Port Clinton",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "New Ringold",
+   "b": "Snyders",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tamaqua",
+   "b": "N. Penn",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "N. Penn",
+   "b": "Snyders",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Snyders",
+   "b": "Mantz",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mantz",
+   "b": "Sittler",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tamaqua",
+   "b": "Lansford",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium/thin line"
+  },
+  {
+   "a": "Lansford",
+   "b": "Nesquehoning",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hudsondale",
+   "b": "Nesquehoning",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Nesquehoning",
+   "b": "Mauch Chunk",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lansford",
+   "b": "White Bear",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "short connector"
+  },
+  {
+   "a": "White Bear",
+   "b": "Mauch Chunk",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "White Bear",
+   "b": "New Mahoning",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Mahoning",
+   "b": "Normal",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Normal",
+   "b": "Wehr",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "dot assumed to be Wehr; label placement ambiguous"
+  },
+  {
+   "a": "Wehr",
+   "b": "N. Penn",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "dot assumed to be Wehr"
+  },
+  {
+   "a": "Mauch Chunk",
+   "b": "Packerton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Packerton",
+   "b": "Lehighton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Port Clinton",
+   "b": "Hamburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hamburg",
+   "b": "Shoemakersville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shoemakersville",
+   "b": "Mohrsville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mohrsville",
+   "b": "Leesport",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Leesport",
+   "b": "Muhlenburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Muhlenburg at bottom edge"
+  },
+  {
+   "a": "Kirbyville",
+   "b": "Temple",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Moslem Springs",
+   "b": "Kirbyville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kutztown",
+   "b": "Moslem Springs",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kutztown",
+   "b": "Monterey",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hamburg",
+   "b": "Lenhartsville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lenhartsville",
+   "b": "Klinesville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lenhartsville",
+   "b": "Kutztown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "wavy thin line south of Lenhartsville running east to Kutztown"
+  },
+  {
+   "a": "Klinesville",
+   "b": "Krumsville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Krumsville",
+   "b": "Grimville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Krumsville",
+   "b": "Stony Run",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stony Run",
+   "b": "Kempton",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kempton",
+   "b": "Trexler",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Trexler",
+   "b": "Lynnport",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  }
+ ]
+}

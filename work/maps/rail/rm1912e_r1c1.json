@@ -1,0 +1,527 @@
+{
+ "tile_id": "rm1912e_r1c1",
+ "map_id": "rm1912_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Aqueduct",
+  "Bailey",
+  "Bloomfield Jc.",
+  "Boyd",
+  "Clarks Ferry",
+  "Cove",
+  "Coveallen",
+  "Dauphin",
+  "Dietrich",
+  "Duncannon",
+  "Durward",
+  "Elizabethville",
+  "Ellendale Forge",
+  "Enola",
+  "Halifax",
+  "Harrisburg",
+  "Hecks",
+  "Hoffman",
+  "Hummelstown",
+  "Inglenook",
+  "Iroquois",
+  "Juniata Bridge",
+  "Juniata Fur.",
+  "Lemoyne",
+  "Linglestown",
+  "Liverpool",
+  "Loshs Run",
+  "Lucknow",
+  "Lykens",
+  "Mahantango",
+  "Marysville",
+  "McClellan",
+  "Millersburg",
+  "Millerstown Sta.",
+  "Mont Park",
+  "New Bloomfield",
+  "Newport",
+  "Oakdale",
+  "Old Ferry",
+  "Paxtang",
+  "Penbrook",
+  "Perdix",
+  "Progress",
+  "Rockville",
+  "Roddy",
+  "Royer",
+  "Rutherford",
+  "Speeceville",
+  "Stone Glen",
+  "Sulphur Spring",
+  "Sylvan",
+  "Thompsontown",
+  "Wahneta",
+  "Water Plug",
+  "West Fairview",
+  "White Spring",
+  "Wiconisco",
+  "Woodside"
+ ],
+ "edges": [
+  {
+   "a": "Thompsontown",
+   "b": "Durward",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "Thompsontown circle at west edge"
+  },
+  {
+   "a": "Durward",
+   "b": "Millerstown Sta.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Millerstown Sta.",
+   "b": "Old Ferry",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Old Ferry",
+   "b": "Newport",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Newport",
+   "b": "Bailey",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Bailey",
+   "b": "Iroquois",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Iroquois",
+   "b": "Loshs Run",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Loshs Run",
+   "b": "Aqueduct",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "Aqueduct or Logania P.O."
+  },
+  {
+   "a": "Aqueduct",
+   "b": "Juniata Bridge",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Juniata Bridge",
+   "b": "Duncannon",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Duncannon",
+   "b": "Coveallen",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Coveallen",
+   "b": "Cove",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Cove",
+   "b": "Perdix",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Perdix",
+   "b": "Marysville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Marysville",
+   "b": "Rockville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "Rockville bridge; Rockville or Fort Hunter P.O."
+  },
+  {
+   "a": "Marysville",
+   "b": "Enola",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "line south along west bank through Enola yards; crowded"
+  },
+  {
+   "a": "Enola",
+   "b": "Lemoyne",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "crowded west-bank area"
+  },
+  {
+   "a": "Harrisburg",
+   "b": "Lemoyne",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "bridge crossing; several lines converge"
+  },
+  {
+   "a": "Newport",
+   "b": "Juniata Fur.",
+   "mode": "steam",
+   "rr_number": "104",
+   "confidence": "high"
+  },
+  {
+   "a": "Juniata Fur.",
+   "b": "Wahneta",
+   "mode": "steam",
+   "rr_number": "104",
+   "confidence": "high"
+  },
+  {
+   "a": "Wahneta",
+   "b": "Water Plug",
+   "mode": "steam",
+   "rr_number": "104",
+   "confidence": "high"
+  },
+  {
+   "a": "Water Plug",
+   "b": "Sylvan",
+   "mode": "steam",
+   "rr_number": "104",
+   "confidence": "high"
+  },
+  {
+   "a": "Sylvan",
+   "b": "Bloomfield Jc.",
+   "mode": "steam",
+   "rr_number": "104",
+   "confidence": "high"
+  },
+  {
+   "a": "Bloomfield Jc.",
+   "b": "New Bloomfield",
+   "mode": "steam",
+   "rr_number": "164",
+   "confidence": "high",
+   "note": "Bloomfield or New Bloomfield P.O."
+  },
+  {
+   "a": "New Bloomfield",
+   "b": "Royer",
+   "mode": "steam",
+   "rr_number": "164",
+   "confidence": "low",
+   "note": "unlabeled station circle between"
+  },
+  {
+   "a": "Royer",
+   "b": "Hoffman",
+   "mode": "steam",
+   "rr_number": "164",
+   "confidence": "low",
+   "note": "Hoffman label placement ambiguous"
+  },
+  {
+   "a": "Hoffman",
+   "b": "Roddy",
+   "mode": "steam",
+   "rr_number": "164",
+   "confidence": "low"
+  },
+  {
+   "a": "Roddy",
+   "b": "Mont Park",
+   "mode": "steam",
+   "rr_number": "164",
+   "confidence": "high"
+  },
+  {
+   "a": "Mont Park",
+   "b": "Sulphur Spring",
+   "mode": "steam",
+   "rr_number": "164",
+   "confidence": "high"
+  },
+  {
+   "a": "Sulphur Spring",
+   "b": "Duncannon",
+   "mode": "steam",
+   "rr_number": "164",
+   "confidence": "high",
+   "note": "one unlabeled circle between"
+  },
+  {
+   "a": "Mahantango",
+   "b": "Liverpool",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high",
+   "note": "Mahantango or Paxton P.O.; east-bank Liverpool station"
+  },
+  {
+   "a": "Liverpool",
+   "b": "Millersburg",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "Millersburg",
+   "b": "McClellan",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "McClellan",
+   "b": "Halifax",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "Halifax",
+   "b": "Inglenook",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "Inglenook",
+   "b": "Clarks Ferry",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "Clarks Ferry",
+   "b": "Speeceville",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "Speeceville",
+   "b": "Dauphin",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "Dauphin",
+   "b": "Hecks",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high",
+   "note": "Heckton Mills label near, no separate circle"
+  },
+  {
+   "a": "Hecks",
+   "b": "Rockville",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "Rockville",
+   "b": "Lucknow",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "Lucknow",
+   "b": "Harrisburg",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "Millersburg",
+   "b": "Woodside",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "Woodside",
+   "b": "Dietrich",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "low",
+   "note": "circle labelled Dietrich/Lenker ambiguous"
+  },
+  {
+   "a": "Dietrich",
+   "b": "Elizabethville",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "low"
+  },
+  {
+   "a": "Elizabethville",
+   "b": "Oakdale",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "Oakdale",
+   "b": "Lykens",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "Lykens",
+   "b": "Wiconisco",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "red line NE from Lykens"
+  },
+  {
+   "a": "Dauphin",
+   "b": "Stone Glen",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Stone Glen",
+   "b": "Ellendale Forge",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Ellendale Forge",
+   "b": "White Spring",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "label slightly offset from circle"
+  },
+  {
+   "a": "Harrisburg",
+   "b": "Paxtang",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Paxtang",
+   "b": "Boyd",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Boyd",
+   "b": "Rutherford",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Rutherford",
+   "b": "Hummelstown",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Rockville",
+   "b": "Harrisburg",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "red line from Fort Hunter south to Harrisburg"
+  },
+  {
+   "a": "Harrisburg",
+   "b": "Penbrook",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Penbrook",
+   "b": "Progress",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Progress",
+   "b": "Linglestown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Harrisburg",
+   "b": "Hummelstown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line parallel to Reading; passes Paxtang area without circles"
+  },
+  {
+   "a": "Harrisburg",
+   "b": "Lemoyne",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "red line across river"
+  },
+  {
+   "a": "Marysville",
+   "b": "West Fairview",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line along west bank, crowded"
+  },
+  {
+   "a": "West Fairview",
+   "b": "Lemoyne",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,352 @@
+{
+ "tile_id": "rm1912e_r3c0",
+ "map_id": "rm1912_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Woodstock",
+  "Stonehenge",
+  "Aqua",
+  "Duffield",
+  "Guilford",
+  "Altenwald",
+  "Mont Alto",
+  "Quinsonia",
+  "Elbrook",
+  "Five Forks",
+  "Nunnery",
+  "Zullinger",
+  "Waynesboro",
+  "Rouzerville",
+  "Midvale",
+  "Fayetteville",
+  "West Fayetteville",
+  "East Fayetteville",
+  "Blackgap",
+  "Mt. Union",
+  "Caledonia",
+  "Graeffenburg",
+  "Ledy",
+  "Mont Alto Park",
+  "Knepper",
+  "Quincy",
+  "Tomstown",
+  "Roadside",
+  "Buena Vista Spring",
+  "Penmar",
+  "Highfield",
+  "Edgemont",
+  "Charmian",
+  "Blueridge Summit",
+  "Fountain Dale",
+  "Jacks Mountain",
+  "Iron Springs",
+  "Maria Furnace",
+  "Fairfield Sta.",
+  "Fairfield",
+  "Virginia Mills",
+  "Orrtanna",
+  "McKnightstown Sta.",
+  "McKnightstown",
+  "Seven Stars",
+  "Cashtown",
+  "Arendtsville",
+  "Mummasburg",
+  "Currens",
+  "Aram",
+  "Elbrook P.O.",
+  "Zora",
+  "Emmitsburg",
+  "Thurmont",
+  "Rocky Ridge",
+  "Catoctin",
+  "Fairplay"
+ ],
+ "edges": [
+  {
+   "a": "Guilford",
+   "b": "Altenwald",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "high"
+  },
+  {
+   "a": "Altenwald",
+   "b": "Quinsonia",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "low",
+   "note": "circle beside 'Quin' half of the split Quinsonia label"
+  },
+  {
+   "a": "Quinsonia",
+   "b": "Elbrook",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "low"
+  },
+  {
+   "a": "Elbrook",
+   "b": "Five Forks",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "high"
+  },
+  {
+   "a": "Five Forks",
+   "b": "Waynesboro",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "low",
+   "note": "station at Waynesboro west edge (Zullinger label nearby)"
+  },
+  {
+   "a": "West Fayetteville",
+   "b": "East Fayetteville",
+   "mode": "steam",
+   "rr_number": 35,
+   "confidence": "low"
+  },
+  {
+   "a": "East Fayetteville",
+   "b": "Ledy",
+   "mode": "steam",
+   "rr_number": 35,
+   "confidence": "high"
+  },
+  {
+   "a": "Ledy",
+   "b": "Mont Alto Park",
+   "mode": "steam",
+   "rr_number": 35,
+   "confidence": "high"
+  },
+  {
+   "a": "Ledy",
+   "b": "Mont Alto",
+   "mode": "steam",
+   "rr_number": 35,
+   "confidence": "high"
+  },
+  {
+   "a": "Mont Alto",
+   "b": "Knepper",
+   "mode": "steam",
+   "rr_number": 35,
+   "confidence": "high"
+  },
+  {
+   "a": "Knepper",
+   "b": "Quincy",
+   "mode": "steam",
+   "rr_number": 35,
+   "confidence": "high"
+  },
+  {
+   "a": "Quincy",
+   "b": "Nunnery",
+   "mode": "steam",
+   "rr_number": 35,
+   "confidence": "high"
+  },
+  {
+   "a": "Nunnery",
+   "b": "Waynesboro",
+   "mode": "steam",
+   "rr_number": 35,
+   "confidence": "high"
+  },
+  {
+   "a": "Waynesboro",
+   "b": "Midvale",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "low",
+   "note": "passes Rouzerville crossing without a station circle"
+  },
+  {
+   "a": "Midvale",
+   "b": "Edgemont",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "high"
+  },
+  {
+   "a": "Edgemont",
+   "b": "Penmar",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Penmar",
+   "b": "Highfield",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Highfield",
+   "b": "Blueridge Summit",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Highfield",
+   "b": "Charmian",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Charmian",
+   "b": "Jacks Mountain",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Jacks Mountain",
+   "b": "Iron Springs",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Iron Springs",
+   "b": "Maria Furnace",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Maria Furnace",
+   "b": "Fairfield Sta.",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fairfield Sta.",
+   "b": "Virginia Mills",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Virginia Mills",
+   "b": "Orrtanna",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Orrtanna",
+   "b": "McKnightstown Sta.",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McKnightstown Sta.",
+   "b": "Seven Stars",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "high"
+  },
+  {
+   "a": "Blueridge Summit",
+   "b": "Thurmont",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "WEST. line descends from Highfield/Blueridge Summit"
+  },
+  {
+   "a": "Thurmont",
+   "b": "Rocky Ridge",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Thurmont",
+   "b": "Catoctin",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Emmitsburg",
+   "b": "Rocky Ridge",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "Emmitsburg R.R."
+  },
+  {
+   "a": "Stonehenge",
+   "b": "West Fayetteville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "West Fayetteville",
+   "b": "Blackgap",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Blackgap",
+   "b": "Mt. Union",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Mt. Union",
+   "b": "Caledonia",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Caledonia",
+   "b": "Graeffenburg",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Waynesboro",
+   "b": "Rouzerville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rouzerville",
+   "b": "Buena Vista Spring",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Buena Vista Spring",
+   "b": "Penmar",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Penmar",
+   "b": "Highfield",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line continues past Highfield into Maryland"
+  }
+ ]
+}

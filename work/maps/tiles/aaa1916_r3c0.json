@@ -1,0 +1,546 @@
+{
+ "tile_id": "aaa1916_r3c0",
+ "map_id": "aaa1916",
+ "model": "claude-opus-5-5",
+ "reading": "Read legend (heavy = main_artery, thin = other_road) and quadrants a-d with the Read tool; cropped and enlarged McConnellsburg/Foltz, Ft. Loudon, Greencastle/Marion, Cearfoss, Waynesboro/Ringgold, Park Head/Clear Spring and Hagerstown into work/maps/shard_inputs/72/. No mileages printed, so miles null. The town circle at the top edge north of Marion/Stonehenge (Chambersburg) is unlabelled within the tile and was not used; Charmian (cut off) also not used. Medium-weight lines were marked low confidence.",
+ "places": [
+  "Clearville",
+  "Pine Creek",
+  "Piney Grove",
+  "Bellegrove",
+  "Hancock",
+  "Dickeys Mountain",
+  "Big Cove",
+  "Webster Mills",
+  "McConnellsburg",
+  "Foltz",
+  "Ft. Loudon",
+  "St. Thomas",
+  "Mercersburg",
+  "Upton",
+  "Welsh River",
+  "Marion",
+  "New Franklin",
+  "Greencastle",
+  "Shady Grove",
+  "Waynecastle Sta",
+  "Waynesboro",
+  "Middleburg",
+  "Mont Alto",
+  "Quincy",
+  "Rouzerville",
+  "Ringgold",
+  "Leitersburg",
+  "Smithsburg",
+  "Cearfoss",
+  "Millstone",
+  "Park Head Sta",
+  "Indian Spring",
+  "Clear Spring",
+  "St Pauls Church",
+  "Wilson",
+  "Huyett",
+  "Kemp",
+  "Williamsport",
+  "Hagerstown",
+  "Funkstown",
+  "Benevola",
+  "Boonsboro",
+  "Bolivar",
+  "Tilghmantown",
+  "Falling Waters",
+  "Berkeley Springs"
+ ],
+ "edges": [
+  {
+   "a": "Clearville",
+   "b": "Pine Creek",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pine Creek",
+   "b": "Bellegrove",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Piney Grove",
+   "b": "Bellegrove",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bellegrove",
+   "b": "Hancock",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hancock",
+   "b": "Dickeys Mountain",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "leaves the Hancock-Millstone road just east of Hancock"
+  },
+  {
+   "a": "Dickeys Mountain",
+   "b": "Big Cove",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Big Cove",
+   "b": "Webster Mills",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Webster Mills",
+   "b": "McConnellsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McConnellsburg",
+   "b": "Foltz",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McConnellsburg",
+   "b": "Ft. Loudon",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Foltz",
+   "b": "Mercersburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ft. Loudon",
+   "b": "Mercersburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "line looks thinner than the main arteries but heavier than the thinnest roads"
+  },
+  {
+   "a": "Ft. Loudon",
+   "b": "St. Thomas",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hancock",
+   "b": "Millstone",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Millstone",
+   "b": "Park Head Sta",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Park Head Sta",
+   "b": "Indian Spring",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Indian Spring",
+   "b": "Clear Spring",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "a second, thinner loop south of the main line also joins the two"
+  },
+  {
+   "a": "Hancock",
+   "b": "Berkeley Springs",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Clear Spring",
+   "b": "St Pauls Church",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "St Pauls Church",
+   "b": "Wilson",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wilson",
+   "b": "Huyett",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Huyett",
+   "b": "Hagerstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Huyett",
+   "b": "Kemp",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "weight between heavy and thin"
+  },
+  {
+   "a": "Kemp",
+   "b": "Williamsport",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "weight between heavy and thin"
+  },
+  {
+   "a": "Huyett",
+   "b": "Cearfoss",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cearfoss",
+   "b": "Hagerstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cearfoss",
+   "b": "Greencastle",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cearfoss",
+   "b": "Welsh River",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "place label reads 'Welsh River' (probably Welsh Run)"
+  },
+  {
+   "a": "Welsh River",
+   "b": "Mercersburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mercersburg",
+   "b": "Upton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Upton",
+   "b": "Greencastle",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Greencastle",
+   "b": "Middleburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Middleburg has a label at the state line but no clear circle on the line"
+  },
+  {
+   "a": "Middleburg",
+   "b": "Hagerstown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Middleburg has a label at the state line but no clear circle on the line"
+  },
+  {
+   "a": "Greencastle",
+   "b": "Marion",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Marion",
+   "b": "New Franklin",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Marion road east joins the New Franklin-Greencastle road at a junction"
+  },
+  {
+   "a": "New Franklin",
+   "b": "Greencastle",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "line weight uncertain"
+  },
+  {
+   "a": "Greencastle",
+   "b": "Shady Grove",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shady Grove",
+   "b": "Waynecastle Sta",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Waynecastle Sta",
+   "b": "Waynesboro",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stonehenge",
+   "b": "Fayetteville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "both names cut off at the top/right edge of the tile ('Stonehenge', 'Fayettev')"
+  },
+  {
+   "a": "Fayetteville",
+   "b": "Black Gap",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Fayetteville label cut off at the tile edge"
+  },
+  {
+   "a": "Stonehenge",
+   "b": "Mont Alto",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Stonehenge label cut off; road meets the Fayetteville branch at a junction before Mont Alto"
+  },
+  {
+   "a": "Fayetteville",
+   "b": "Mont Alto",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Fayetteville label cut off"
+  },
+  {
+   "a": "Mont Alto",
+   "b": "Quincy",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Quincy",
+   "b": "Waynesboro",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Waynesboro",
+   "b": "Rouzerville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Waynesboro",
+   "b": "Ringgold",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin line runs SE through the Rouzerville/Buena Vista Springs labels to Ringgold"
+  },
+  {
+   "a": "Waynesboro",
+   "b": "Leitersburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Leitersburg",
+   "b": "Ringgold",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "weight between heavy and thin"
+  },
+  {
+   "a": "Leitersburg",
+   "b": "Hagerstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ringgold",
+   "b": "Smithsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "weight between heavy and thin; Smithsburg circle unclear"
+  },
+  {
+   "a": "Smithsburg",
+   "b": "Hagerstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hagerstown",
+   "b": "Williamsport",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hagerstown",
+   "b": "Tilghmantown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "weight unclear"
+  },
+  {
+   "a": "Hagerstown",
+   "b": "Funkstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Funkstown",
+   "b": "Benevola",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Benevola",
+   "b": "Boonsboro",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Boonsboro",
+   "b": "Bolivar",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Williamsport",
+   "b": "Falling Waters",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  }
+ ]
+}

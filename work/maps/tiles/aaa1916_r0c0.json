@@ -1,0 +1,306 @@
+{
+ "tile_id": "aaa1916_r0c0",
+ "map_id": "aaa1916",
+ "model": "claude-opus-5-5",
+ "reading": "Read legend (note: heavy lines = main arteries) and all four quadrants (a=NW, b=NE, c=SW, d=SE) with the Read tool; cropped/enlarged Kylertown-Winburne-Phillipsburg (c), Milesburg-Bellefonte (d) and the east edge Flemington-Lamar (d). No mileages printed, so miles null. The scan shows three apparent weights (bold, medium, hairline); bold = main_artery high, hairline = other_road, medium lines given main_artery at low confidence. Unnamed/clipped circles east of Flemington and Lamar ('C...'), Rebersburg (clipped), and roads running off-tile were not used as endpoints. Junction-mediated connections reported only where noted.",
+ "places": [
+  "Benzette",
+  "Caledonia",
+  "Dent Run",
+  "Driftwood",
+  "Sinnamahoning",
+  "Westport",
+  "Renovo",
+  "North Bend",
+  "Hyner",
+  "Shawsville",
+  "Woodland",
+  "Bigler",
+  "Wallaceton",
+  "Blue Ball",
+  "Grahamton",
+  "Kylertown",
+  "Winburne",
+  "Drifting",
+  "Moshannon",
+  "Phillipsburg",
+  "Snowshoe",
+  "Fleming",
+  "Wingate",
+  "Runville",
+  "Milesburg",
+  "Howard",
+  "Bellefonte",
+  "Zion",
+  "Hublersville",
+  "Nittany",
+  "Lamar",
+  "Flemington",
+  "Madisonburg"
+ ],
+ "edges": [
+  {
+   "a": "Woodland",
+   "b": "Bigler",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bigler",
+   "b": "Wallaceton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wallaceton",
+   "b": "Blue Ball",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Blue Ball",
+   "b": "Phillipsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bigler",
+   "b": "Grahamton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-weight line: clearly heavier than hairline roads but lighter than the boldest lines; assigned main_artery; leaves the Bigler-Wallaceton road at a junction just east of Bigler"
+  },
+  {
+   "a": "Grahamton",
+   "b": "Kylertown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-weight line: clearly heavier than hairline roads but lighter than the boldest lines; assigned main_artery"
+  },
+  {
+   "a": "Kylertown",
+   "b": "Drifting",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-weight line: clearly heavier than hairline roads but lighter than the boldest lines; assigned main_artery; Kylertown road meets the Drifting-Winburne road at an unnamed junction"
+  },
+  {
+   "a": "Drifting",
+   "b": "Winburne",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-weight line: clearly heavier than hairline roads but lighter than the boldest lines; assigned main_artery"
+  },
+  {
+   "a": "Winburne",
+   "b": "Phillipsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-weight line: clearly heavier than hairline roads but lighter than the boldest lines; assigned main_artery"
+  },
+  {
+   "a": "Kylertown",
+   "b": "Winburne",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "hairline running south from Kylertown through the Winburne label to the Winburne-Phillipsburg road; exact endpoint uncertain"
+  },
+  {
+   "a": "Drifting",
+   "b": "Moshannon",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-weight line: clearly heavier than hairline roads but lighter than the boldest lines; assigned main_artery"
+  },
+  {
+   "a": "Moshannon",
+   "b": "Snowshoe",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-weight line: clearly heavier than hairline roads but lighter than the boldest lines; assigned main_artery"
+  },
+  {
+   "a": "Phillipsburg",
+   "b": "Snowshoe",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-weight line: clearly heavier than hairline roads but lighter than the boldest lines; assigned main_artery; long diagonal along the Moshannon valley; short spur north to Winburne at a junction"
+  },
+  {
+   "a": "Snowshoe",
+   "b": "Runville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-weight line: clearly heavier than hairline roads but lighter than the boldest lines; assigned main_artery"
+  },
+  {
+   "a": "Runville",
+   "b": "Milesburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-weight line: clearly heavier than hairline roads but lighter than the boldest lines; assigned main_artery"
+  },
+  {
+   "a": "Runville",
+   "b": "Wingate",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fleming",
+   "b": "Wingate",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wingate",
+   "b": "Milesburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Milesburg",
+   "b": "Howard",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "printed 'Howard -boro'"
+  },
+  {
+   "a": "Milesburg",
+   "b": "Bellefonte",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bellefonte",
+   "b": "Zion",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Zion",
+   "b": "Hublersville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hublersville",
+   "b": "Nittany",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Nittany",
+   "b": "Lamar",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dent Run",
+   "b": "Driftwood",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Benzette",
+   "b": "Dent Run",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Benzette label clipped at west edge ('enzette')"
+  },
+  {
+   "a": "Benzette",
+   "b": "Caledonia",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "both labels clipped at west edge ('enzette', 'ledonia')"
+  },
+  {
+   "a": "Driftwood",
+   "b": "Sinnamahoning",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "hairline beside Sinnamahoning Creek; join at Sinnamahoning circle not certain"
+  },
+  {
+   "a": "Westport",
+   "b": "Renovo",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Renovo",
+   "b": "North Bend",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "North Bend",
+   "b": "Hyner",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  }
+ ]
+}

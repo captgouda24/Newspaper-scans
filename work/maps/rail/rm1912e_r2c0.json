@@ -1,0 +1,22 @@
+{"tile_id": "rm1912e_r2c0", "map_id": "rm1912_pa_east", "model": "claude-opus-5-5",
+ "places": ["Mt. Tabor", "Newburg", "Mowersville", "Middlespring", "Orrstown", "Shippensburg", "Pinola", "Green Village", "Scotland", "Waynesboro Jc.", "Woodstock", "Stonehenge", "Fayetteville", "Doublinggap", "McCrea", "Bloserville", "Entlerville", "Accra", "Greider", "Plainfield", "Heberlig", "Tabor", "Greenspring", "Oakville", "Newville", "Mountrock", "Bigspring", "Alterton or Kerrsville P.O.", "Greason", "Elliottson", "Dickinson", "Mt Holly", "Montsera", "Moors Mill", "Huntsdale", "Longsdorf", "Hays Grove", "Walnut Bottom", "Greythorne", "38 Mile Siding", "Lees Crossroads", "Cleversburg Jc.", "Cleversburg", "Henry Clay", "Laurel", "Pine Grove Furnace", "Boyds", "Trust", "Brysonia", "Arendtsville", "Graeffenburg"],
+ "edges": [
+  {"a": "Shippensburg", "b": "38 Mile Siding", "mode": "steam", "rr_number": "35", "confidence": "high", "note": "Cumberland Valley"},
+  {"a": "38 Mile Siding", "b": "Oakville", "mode": "steam", "rr_number": "35", "confidence": "low", "note": "station circle on line just east of Oakville label"},
+  {"a": "Oakville", "b": "Newville", "mode": "steam", "rr_number": "35", "confidence": "low"},
+  {"a": "Newville", "b": "Alterton or Kerrsville P.O.", "mode": "steam", "rr_number": "35", "confidence": "high"},
+  {"a": "Alterton or Kerrsville P.O.", "b": "Greason", "mode": "steam", "rr_number": "35", "confidence": "low"},
+  {"a": "Greason", "b": "Elliottson", "mode": "steam", "rr_number": "35", "confidence": "low", "note": "east name truncated 'Ellio...'"},
+  {"a": "Newville", "b": "Plainfield", "mode": "electric", "rr_number": null, "confidence": "high"},
+  {"a": "Shippensburg", "b": "Scotland", "mode": "steam", "rr_number": "35", "confidence": "high", "note": "CUM. VAL.; passes Green Village without stop"},
+  {"a": "Scotland", "b": "Waynesboro Jc.", "mode": "steam", "rr_number": "35", "confidence": "high"},
+  {"a": "Shippensburg", "b": "Pinola", "mode": "steam", "rr_number": null, "confidence": "high", "note": "W.M."},
+  {"a": "Shippensburg", "b": "Cleversburg Jc.", "mode": "steam", "rr_number": "131", "confidence": "high", "note": "PH. & READ."},
+  {"a": "Cleversburg Jc.", "b": "Lees Crossroads", "mode": "steam", "rr_number": "131", "confidence": "high"},
+  {"a": "Lees Crossroads", "b": "Greythorne", "mode": "steam", "rr_number": "131", "confidence": "low", "note": "station at Greythorne/Walnut Bottom labels; name assignment uncertain"},
+  {"a": "Greythorne", "b": "Hays Grove", "mode": "steam", "rr_number": "131", "confidence": "low"},
+  {"a": "Hays Grove", "b": "Longsdorf", "mode": "steam", "rr_number": "131", "confidence": "high"},
+  {"a": "Longsdorf", "b": "Huntsdale", "mode": "steam", "rr_number": "131", "confidence": "high"},
+  {"a": "Huntsdale", "b": "Moors Mill", "mode": "steam", "rr_number": "131", "confidence": "high"},
+  {"a": "Pine Grove Furnace", "b": "Laurel", "mode": "steam", "rr_number": "131", "confidence": "high", "note": "G. & H."}
+ ]}

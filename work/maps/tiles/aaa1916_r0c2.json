@@ -1,0 +1,973 @@
+{
+ "tile_id": "aaa1916_r0c2",
+ "map_id": "aaa1916",
+ "model": "claude-opus-5-5",
+ "reading": "Read legend (note: heavy lines = main arteries) and all four quadrants (a=NW, b=NE, c=SW, d=SE) with the Read tool; cropped/enlarged 10 areas into work/maps/shard_inputs/62/ (Muncy Valley, Benton/Harveyville, Harveys Lake/Dallas, Wilkes-Barre core, Pittston, Wilkes-Barre south, Bloomsburg, Catawissa, Berwick/Nescopeck, Hazleton west and east). No mileages printed, so miles null. Bold = main_artery, hairline = other_road; medium-weight lines given main_artery at low confidence. Very dense Wyoming Valley: junction-mediated pairs reported only where noted. Clipped/unnamed circles (Moosic, Mausdale, Mauch Chunk, Sunbury area, west of Muncy Valley) and off-tile roads not used as endpoints.",
+ "places": [
+  "Eagles Mere",
+  "Laporte",
+  "Sonestown",
+  "Muncy Valley",
+  "N. Mountain",
+  "Lungerville",
+  "Unityville",
+  "Pine Summit",
+  "Moreland",
+  "Iola",
+  "Millville",
+  "Rohrsburg",
+  "Coles Creek",
+  "Benton",
+  "Ricketts",
+  "Red Rock",
+  "Maple Run",
+  "Harveyville",
+  "Hunlock Creek",
+  "Waterton",
+  "Fishing Creek",
+  "Forks",
+  "Shickshinny",
+  "Stull",
+  "Ruggles",
+  "Laketon",
+  "Harveys Lake",
+  "Beaumont",
+  "Kunkle",
+  "Idetown",
+  "Dallas",
+  "Luzerne",
+  "Dorranceton",
+  "Kingston",
+  "Wyoming",
+  "W. Pittston",
+  "Pittston",
+  "Old Forge",
+  "Taylor",
+  "Plymouth",
+  "W. Nanticoke",
+  "Avondale",
+  "Nanticoke",
+  "Ashley",
+  "Wilkes-Barre",
+  "Fairview",
+  "Glen Summit Springs",
+  "Bear Creek",
+  "Whitehall",
+  "Jerseytown",
+  "Eyers Grove",
+  "Bloomsburg",
+  "Grovania",
+  "Danville",
+  "Catawissa",
+  "Numidia",
+  "Espy",
+  "Almedia",
+  "Lime Ridge",
+  "Briar Creek",
+  "Berwick",
+  "Beach Haven",
+  "Nescopeck",
+  "Mifflinville",
+  "Hetlerville",
+  "Mainville",
+  "Beaver Valley",
+  "Nuremburg",
+  "Zion Grove",
+  "Tank",
+  "Turnback",
+  "Conyngham",
+  "Drums",
+  "Hazleton",
+  "Mt. Pleasant",
+  "Hopeville",
+  "Freeland",
+  "Drifton",
+  "Zehner",
+  "White Haven",
+  "Weatherly",
+  "Beaver Meadows",
+  "McAdoo",
+  "Hudsondale"
+ ],
+ "edges": [
+  {
+   "a": "Eagles Mere",
+   "b": "Muncy Valley",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Eagles Mere label clipped here ('\u2026ere'), full in neighbouring tile"
+  },
+  {
+   "a": "Eagles Mere",
+   "b": "Laporte",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Laporte label partly clipped at top edge"
+  },
+  {
+   "a": "Laporte",
+   "b": "Sonestown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-weight line, between bold and hairline; assigned main_artery; Laporte label partly clipped"
+  },
+  {
+   "a": "Sonestown",
+   "b": "Muncy Valley",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-weight line, between bold and hairline; assigned main_artery"
+  },
+  {
+   "a": "Muncy Valley",
+   "b": "N. Mountain",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "N. Mountain",
+   "b": "Unityville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Unityville",
+   "b": "Pine Summit",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pine Summit",
+   "b": "Iola",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Iola",
+   "b": "Millville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Millville",
+   "b": "Eyers Grove",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Eyers Grove",
+   "b": "Bloomsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "N. Mountain",
+   "b": "Lungerville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lungerville",
+   "b": "Coles Creek",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Moreland",
+   "b": "Pine Summit",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pine Summit",
+   "b": "Benton",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pine Summit",
+   "b": "Rohrsburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via junction east of Pine Summit on the Benton road"
+  },
+  {
+   "a": "Benton",
+   "b": "Rohrsburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via the same junction"
+  },
+  {
+   "a": "Coles Creek",
+   "b": "Benton",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Coles Creek",
+   "b": "Harveyville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Benton",
+   "b": "Harveyville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ricketts",
+   "b": "Red Rock",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Red Rock",
+   "b": "Maple Run",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Maple Run",
+   "b": "Harveyville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Harveyville",
+   "b": "Hunlock Creek",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Millville",
+   "b": "Rohrsburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rohrsburg",
+   "b": "Forks",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Forks",
+   "b": "Fishing Creek",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fishing Creek",
+   "b": "Waterton",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Waterton",
+   "b": "Shickshinny",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Whitehall",
+   "b": "Jerseytown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Jerseytown",
+   "b": "Eyers Grove",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stull",
+   "b": "Ruggles",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-thin line"
+  },
+  {
+   "a": "Ruggles",
+   "b": "Laketon",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Laketon",
+   "b": "Harveys Lake",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "along north shore of the lake"
+  },
+  {
+   "a": "Laketon",
+   "b": "Idetown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy line along west/south lake shore; may be shoreline drawing"
+  },
+  {
+   "a": "Harveys Lake",
+   "b": "Beaumont",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Harveys Lake",
+   "b": "Idetown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "along east shore"
+  },
+  {
+   "a": "Idetown",
+   "b": "Dallas",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Beaumont",
+   "b": "Kunkle",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-weight line, between bold and hairline; assigned main_artery"
+  },
+  {
+   "a": "Kunkle",
+   "b": "Dallas",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dallas",
+   "b": "Luzerne",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "a parallel hairline loop also links them"
+  },
+  {
+   "a": "Luzerne",
+   "b": "Dorranceton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Luzerne",
+   "b": "Kingston",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dorranceton",
+   "b": "Kingston",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kingston",
+   "b": "Wilkes-Barre",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "river bridge"
+  },
+  {
+   "a": "Kingston",
+   "b": "Plymouth",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Plymouth",
+   "b": "Avondale",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Avondale",
+   "b": "W. Nanticoke",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "W. Nanticoke",
+   "b": "Hunlock Creek",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "W. Nanticoke",
+   "b": "Nanticoke",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "river bridge"
+  },
+  {
+   "a": "Nanticoke",
+   "b": "Wilkes-Barre",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Plymouth",
+   "b": "Wilkes-Barre",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via bridge south of Plymouth joining the Nanticoke-Wilkes-Barre road"
+  },
+  {
+   "a": "Hunlock Creek",
+   "b": "Shickshinny",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dorranceton",
+   "b": "Wyoming",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wyoming",
+   "b": "W. Pittston",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "W. Pittston",
+   "b": "Pittston",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "river bridge"
+  },
+  {
+   "a": "Wilkes-Barre",
+   "b": "Pittston",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "east-bank road"
+  },
+  {
+   "a": "Pittston",
+   "b": "Old Forge",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Old Forge",
+   "b": "Taylor",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wilkes-Barre",
+   "b": "Ashley",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ashley",
+   "b": "Fairview",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fairview",
+   "b": "Glen Summit Springs",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fairview",
+   "b": "Drums",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wilkes-Barre",
+   "b": "Bear Creek",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "eastern loop road"
+  },
+  {
+   "a": "Glen Summit Springs",
+   "b": "Bear Creek",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "past Crystal Lake to a junction on the Wilkes-Barre-Bear Creek road"
+  },
+  {
+   "a": "Glen Summit Springs",
+   "b": "White Haven",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bear Creek",
+   "b": "White Haven",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bloomsburg",
+   "b": "Espy",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Espy",
+   "b": "Almedia",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Almedia",
+   "b": "Lime Ridge",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lime Ridge",
+   "b": "Briar Creek",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Briar Creek",
+   "b": "Berwick",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Berwick",
+   "b": "Beach Haven",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Beach Haven",
+   "b": "Shickshinny",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Berwick",
+   "b": "Nescopeck",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "river bridge"
+  },
+  {
+   "a": "Nescopeck",
+   "b": "Conyngham",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Beach Haven",
+   "b": "Tank",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "hairline across the river to a junction on the Nescopeck road, then south to Tank"
+  },
+  {
+   "a": "Tank",
+   "b": "Turnback",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Turnback",
+   "b": "Conyngham",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Nescopeck",
+   "b": "Hetlerville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hetlerville",
+   "b": "Mifflinville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mifflinville",
+   "b": "Mainville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mainville",
+   "b": "Beaver Valley",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Beaver Valley",
+   "b": "Nuremburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via junction east of Beaver Valley"
+  },
+  {
+   "a": "Beaver Valley",
+   "b": "Zion Grove",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via the same junction"
+  },
+  {
+   "a": "Nuremburg",
+   "b": "Hopeville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hopeville",
+   "b": "Mt. Pleasant",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bloomsburg",
+   "b": "Grovania",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "via junction south of Bloomsburg"
+  },
+  {
+   "a": "Grovania",
+   "b": "Danville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bloomsburg",
+   "b": "Catawissa",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "via junction south of Bloomsburg; crosses river"
+  },
+  {
+   "a": "Catawissa",
+   "b": "Numidia",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Riverside",
+   "b": "Danville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Riverside label clipped here ('\u2026side')"
+  },
+  {
+   "a": "Conyngham",
+   "b": "Hazleton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Conyngham",
+   "b": "Drums",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-weight line, between bold and hairline; assigned main_artery"
+  },
+  {
+   "a": "Drums",
+   "b": "Hazleton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Drifton",
+   "b": "Hazleton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "joins the Drums-Hazleton road just north of Hazleton"
+  },
+  {
+   "a": "Drifton",
+   "b": "Freeland",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Freeland",
+   "b": "Zehner",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Zehner",
+   "b": "White Haven",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "two parallel branches"
+  },
+  {
+   "a": "White Haven",
+   "b": "Weatherly",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Weatherly",
+   "b": "Hudsondale",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hazleton",
+   "b": "Beaver Meadows",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Beaver Meadows",
+   "b": "Hudsondale",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Beaver Meadows",
+   "b": "Weatherly",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Pleasant",
+   "b": "Hazleton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-weight line, between bold and hairline; assigned main_artery"
+  },
+  {
+   "a": "Hazleton",
+   "b": "McAdoo",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-weight line, between bold and hairline; assigned main_artery"
+  }
+ ]
+}

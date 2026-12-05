@@ -1,0 +1,277 @@
+{
+ "tile_id": "rm1912e_r1c0",
+ "map_id": "rm1912_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Andersonburg",
+  "Blain",
+  "Burnham",
+  "Center",
+  "Cisna Run",
+  "Denholm",
+  "East Waterford",
+  "Elliottsburg",
+  "Esh",
+  "Fort Bigham",
+  "Fort Robinson",
+  "Freedom",
+  "Grahams",
+  "Granville",
+  "Greenpark",
+  "Heckman",
+  "Honey Grove",
+  "Lewistown",
+  "Lewistown Jc.",
+  "Loysville",
+  "Maitland",
+  "Mexico",
+  "Mifflin",
+  "Narrows",
+  "New Germantown",
+  "Old Port",
+  "Pleasant View Sta.",
+  "Port Royal",
+  "Spruce Hill",
+  "Thompsontown",
+  "Tuscarora",
+  "Vandyke",
+  "Warble"
+ ],
+ "edges": [
+  {
+   "a": "Lewistown",
+   "b": "Burnham",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "red line north from Lewistown; branches toward Yeagertown/Maitland at tile top"
+  },
+  {
+   "a": "Lewistown",
+   "b": "Burnham",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "black line north along Kishacoquillas Cr.; red '12?' (partly obscured, 123/125) near Burnham"
+  },
+  {
+   "a": "Lewistown",
+   "b": "Maitland",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "black line NE from Lewistown; PA. 126 label"
+  },
+  {
+   "a": "Lewistown",
+   "b": "Lewistown Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "short connector across river"
+  },
+  {
+   "a": "Lewistown Jc.",
+   "b": "Granville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "PA main line SW to west edge"
+  },
+  {
+   "a": "Lewistown Jc.",
+   "b": "Narrows",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Narrows",
+   "b": "Denholm",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Denholm",
+   "b": "Mifflin",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Mifflin",
+   "b": "Port Royal",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Port Royal",
+   "b": "Mexico",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Mexico",
+   "b": "Tuscarora",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "Tuscarora or Kilmer P.O."
+  },
+  {
+   "a": "Tuscarora",
+   "b": "Vandyke",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Vandyke",
+   "b": "Thompsontown",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "no clear station circle at Thompsontown; line exits east edge"
+  },
+  {
+   "a": "Port Royal",
+   "b": "Old Port",
+   "mode": "steam",
+   "rr_number": "174",
+   "confidence": "high",
+   "note": "Tuscarora Valley RR"
+  },
+  {
+   "a": "Old Port",
+   "b": "Freedom",
+   "mode": "steam",
+   "rr_number": "174",
+   "confidence": "high",
+   "note": "one unlabeled station circle between (possibly Turbett)"
+  },
+  {
+   "a": "Freedom",
+   "b": "Grahams",
+   "mode": "steam",
+   "rr_number": "174",
+   "confidence": "high"
+  },
+  {
+   "a": "Grahams",
+   "b": "Spruce Hill",
+   "mode": "steam",
+   "rr_number": "174",
+   "confidence": "high"
+  },
+  {
+   "a": "Spruce Hill",
+   "b": "Esh",
+   "mode": "steam",
+   "rr_number": "174",
+   "confidence": "high"
+  },
+  {
+   "a": "Esh",
+   "b": "Pleasant View Sta.",
+   "mode": "steam",
+   "rr_number": "174",
+   "confidence": "high"
+  },
+  {
+   "a": "Pleasant View Sta.",
+   "b": "Warble",
+   "mode": "steam",
+   "rr_number": "174",
+   "confidence": "high"
+  },
+  {
+   "a": "Warble",
+   "b": "Fort Bigham",
+   "mode": "steam",
+   "rr_number": "174",
+   "confidence": "high"
+  },
+  {
+   "a": "Fort Bigham",
+   "b": "Honey Grove",
+   "mode": "steam",
+   "rr_number": "174",
+   "confidence": "high"
+  },
+  {
+   "a": "Honey Grove",
+   "b": "Heckman",
+   "mode": "steam",
+   "rr_number": "174",
+   "confidence": "high"
+  },
+  {
+   "a": "Heckman",
+   "b": "East Waterford",
+   "mode": "steam",
+   "rr_number": "174",
+   "confidence": "low",
+   "note": "line continues to East Waterford; no clear station circle"
+  },
+  {
+   "a": "New Germantown",
+   "b": "Blain",
+   "mode": "steam",
+   "rr_number": "104",
+   "confidence": "high",
+   "note": "Newport & Shermans Valley"
+  },
+  {
+   "a": "Blain",
+   "b": "Andersonburg",
+   "mode": "steam",
+   "rr_number": "104",
+   "confidence": "high"
+  },
+  {
+   "a": "Andersonburg",
+   "b": "Cisna Run",
+   "mode": "steam",
+   "rr_number": "104",
+   "confidence": "high"
+  },
+  {
+   "a": "Cisna Run",
+   "b": "Center",
+   "mode": "steam",
+   "rr_number": "104",
+   "confidence": "high"
+  },
+  {
+   "a": "Center",
+   "b": "Fort Robinson",
+   "mode": "steam",
+   "rr_number": "104",
+   "confidence": "high"
+  },
+  {
+   "a": "Fort Robinson",
+   "b": "Loysville",
+   "mode": "steam",
+   "rr_number": "104",
+   "confidence": "high"
+  },
+  {
+   "a": "Loysville",
+   "b": "Greenpark",
+   "mode": "steam",
+   "rr_number": "104",
+   "confidence": "high"
+  },
+  {
+   "a": "Greenpark",
+   "b": "Elliottsburg",
+   "mode": "steam",
+   "rr_number": "104",
+   "confidence": "high"
+  }
+ ]
+}
