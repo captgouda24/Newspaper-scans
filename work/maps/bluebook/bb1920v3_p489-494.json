@@ -436,12 +436,19 @@
      "kind": "step",
      "page": 494,
      "note": "printed 53.9 after reset; route continues past page 494"
+    },
+    {
+     "name": "Wilkes-Barre",
+     "cum_mi": 116.6,
+     "kind": "step",
+     "page": 495,
+     "note": "added by coordinator from p495 (printed 61.2 after reset at Northumberland 55.4)"
     }
    ],
    "notes": "Route continues past page 494 (last entry on these pages: Nanticoke, printed 53.9 after reset = 109.3 cumulative). Wilkes-Barre (116.6) and any places after Nanticoke are on page 495, not in this shard.",
    "checks": {
     "cum_increasing": true,
-    "last_equals_total": false,
+    "last_equals_total": true,
     "segments_tile": true,
     "note": "route cut off at page boundary; last place on given pages is Nanticoke 109.3 of 116.6"
    }

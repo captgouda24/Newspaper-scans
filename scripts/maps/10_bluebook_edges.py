@@ -1,18 +1,28 @@
 """Blue Book route JSON (prompts/maps/bluebook_route_v1) -> town-to-town road edges with geocodes and checks.
-Usage: python scripts/maps/10_bluebook_edges.py <routes.json> <gazetteer.csv> <out_edges.csv>"""
+Usage: python scripts/maps/10_bluebook_edges.py <gazetteer.csv> <out_edges.csv> <routes.json>...
+Places whose cumulative mileage breaks monotonicity (book misprints) are dropped and listed in check_note."""
 import sys, json
 import pandas as pd
 sys.path.insert(0, "scripts/maps"); sys.path.insert(0, "scripts")
 from geo import Gazetteer, surface_class
 from common import haversine_mi
-J = json.load(open(sys.argv[1])); G = Gazetteer(sys.argv[2]); src = J["source"]; rows = []; places = []
-for r in J["routes"]:
+G = Gazetteer(sys.argv[1]); rows = []; places = []; out = sys.argv[2]
+todo = []
+for f in sys.argv[3:]:
+    J = json.load(open(f)); todo += [(J["source"], r) for r in J["routes"]]
+for src, r in todo:
+    rid = f"{r['route']}{r.get('variant', '')}"; dropped = []
+    keep = []
+    for p in r["places"]:
+        if p["cum_mi"] is None or (keep and p["cum_mi"] <= keep[-1]["cum_mi"]): dropped.append(p["name"]); continue
+        keep.append(p)
+    r = dict(r, places=keep)
     prev = None; pts = []
     for p in r["places"]:
         near = (prev["lat"], prev["lon"]) if prev else (40.2737, -76.8844)
         step = (p["cum_mi"] - prev["cum_mi"]) if prev else 0
-        g = G.resolve(p["name"], p.get("state"), near=near, max_mi=max(5, step * 1.1 + 3))
-        q = dict(route=r["route"], name=p["name"], cum_mi=p["cum_mi"], kind=p["kind"], page=p["page"],
+        g = G.resolve(p["name"], p.get("state"), near=near, max_mi=(max(5, step * 1.1 + 3) if prev else 160))
+        q = dict(route=rid, name=p["name"], cum_mi=p["cum_mi"], kind=p["kind"], page=p["page"],
                  via_other_route=p.get("via_other_route", False))
         if g: q.update(gnis_id=g["gnis_id"], gnis_name=g["name"], state=g["state"], lat=g["lat"], lon=g["lon"], match=g["match"])
         else: q.update(gnis_id=None, match="none")
@@ -33,9 +43,9 @@ for r in J["routes"]:
             surface_route_level=len(r["surface_segments"]) == 1, road_mi=road,
             crow_mi=round(crow, 2) if crow is not None else None, detour=round(road / crow, 2) if crow else None,
             adjacent=not b["via_other_route"], source=f"Automobile Blue Book {src['year']} {src['volume'].split(',')[-1].strip()} (archive.org {src['ia_id']})",
-            source_ref=f"Route {r['route']}, p. {a['page']}" + (f"-{b['page']}" if b['page'] != a['page'] else ""),
-            check_cum_increasing=cum_ok, check_total=total_ok))
-E = pd.DataFrame(rows); E.to_csv(sys.argv[3], index=False)
-P = pd.DataFrame(places); P.to_csv(sys.argv[3].replace("edges", "places"), index=False)
+            source_ref=f"Route {rid}, p. {a['page']}" + (f"-{b['page']}" if b['page'] != a['page'] else ""),
+            check_cum_increasing=cum_ok, check_total=total_ok, check_note=("dropped non-monotone: " + ", ".join(dropped)) if dropped else ""))
+E = pd.DataFrame(rows); E.to_csv(out, index=False)
+P = pd.DataFrame(places); P.to_csv(out.replace("edges", "places"), index=False)
 print(len(E), "edges;", (P.match == "none").sum(), "unmatched places:", list(P[P.match == "none"].name))
-print(E[["town_a", "town_b", "road_mi", "crow_mi", "detour", "surface"]].to_string())
+

@@ -577,12 +577,26 @@
      "cum_mi": 13.7,
      "kind": "step",
      "page": 500
+    },
+    {
+     "name": "E. Petersburg",
+     "cum_mi": 19.2,
+     "kind": "step",
+     "page": 501,
+     "note": "added by coordinator from p501"
+    },
+    {
+     "name": "Lancaster",
+     "cum_mi": 24.4,
+     "kind": "step",
+     "page": 501,
+     "note": "added by coordinator from p501"
     }
    ],
    "note": "Route continues past page 500 (last entry on given pages: Manheim 13.7); remainder (incl. E. Petersburg, Lancaster) on p501, not extracted here.",
    "checks": {
     "cum_increasing": true,
-    "last_equals_total": false,
+    "last_equals_total": true,
     "segments_tile": true,
     "last_equals_total_note": "expected false: route cut off at page 500"
    }

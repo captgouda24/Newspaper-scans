@@ -13,13 +13,17 @@ def norm(s):
     s = re.sub(r"(borough|city|town|village)$", "", s) if len(s) > 10 else s
     return s
 
+# Historical names that GNIS files under a later name (extend as found; cite evidence in the comment)
+ALIASES = {"mauchchunk": "jimthorpe",   # renamed 1954 (merger of Mauch Chunk and East Mauch Chunk)
+           }
+
 class Gazetteer:
     def __init__(self, path):
         g = pd.read_csv(path); g["key"] = g.name.map(norm)
         g["key2"] = g.key.str.replace(r"s$", "", regex=True)  # York Spring ~ York Springs
         self.g = g; self.keys = sorted(set(g.key))
     def candidates(self, name, state=None):
-        k = norm(name); c = self.g[(self.g.key == k) | (self.g.key2 == k.rstrip("s"))]
+        k = norm(name); k = ALIASES.get(k, k); c = self.g[(self.g.key == k) | (self.g.key2 == k.rstrip("s"))]
         how = "exact"
         if c.empty:
             m = difflib.get_close_matches(k, self.keys, n=3, cutoff=0.8)
