@@ -75,3 +75,6 @@ item_no, field, value, transcribed`. `field` is `status`, `advertiser`, `ad_kind
 `wrong` or blank (not checked); for items_missed and rates_missed it's a number. `transcribed` repeats the value
 being checked. Field accuracy is then, for example, the weighted share of `ok` among non-blank `price`
 rows of priced items (rows whose `transcribed` is not "(no price)").
+
+## Standardized units (`pilot_items_std.csv`)
+`scripts/ads/normalize_units.py` converts printed quantities after transcription (transcribers record what is printed). Rules: `data/ref/units.csv` (half cord -> 0.5 cord, peck -> 0.25 bu, "24-lb sack" -> 24 lb, "293 Acres" -> 293 acres, mixed fractions such as "28 1/2") and `data/ref/bushel_weights.csv` (USDA Agricultural Handbook 697 standard weights; state legal weights could differ). Adds `std_unit`, `std_qty`, `cents_per_std_unit`, and `cents_per_lb` for bushel prices of known crops. In the pilot, 2,650 of 3,438 priced items (77%) convert; the rest are mostly unit-less goods where the unit isn't printed. Free item text is only read for units that follow "per", "a" or "by the", so "Cord Tires" is not a cord.

@@ -1,0 +1,14 @@
+commodity_pattern,lb_per_bu,source
+wheat,60,USDA Agricultural Handbook 697 (standard weight; state legal weights could differ)
+corn.*shell|shelled corn|\bcorn\b,56,USDA AH-697 (shelled corn)
+ear corn|corn.*ear,70,USDA AH-697 (ear corn; varied by state and season)
+oats,32,USDA AH-697
+rye,56,USDA AH-697
+barley,48,USDA AH-697
+buckwheat,48,USDA AH-697 (state legal weights varied 42-52)
+irish potato|\bpotato,60,USDA AH-697
+sweet potato,55,USDA AH-697 (varied by state)
+\bbeans?\b,60,USDA AH-697 (dry beans)
+peas,60,USDA AH-697 (dry peas)
+apples,48,USDA AH-697 (varied widely by state)
+onions,57,USDA AH-697 (varied by state)

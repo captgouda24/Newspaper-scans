@@ -1,0 +1,23 @@
+pattern,std_unit,factor,dimension,note
+\bhalf[- ]cords?\b,cord,0.5,wood volume,1 cord = 128 cubic feet
+\bquarter[- ]cords?\b,cord,0.25,wood volume,
+\bcords?\b,cord,1,wood volume,
+\bpecks?\b,bu,0.25,dry volume,1 peck = 1/4 bushel
+\bhalf[- ]bushels?\b,bu,0.5,dry volume,
+\bbushels?\b|\bbu\.?\b,bu,1,dry volume,
+\bbarrels?\b|\bbbls?\.?\b,bbl,1,count of barrels,flour barrel = 196 lb; other barrels vary
+\b(\d+(?:\.\d+)?)[- ]?(?:pound|lb)s?\.?\b,lb,{n},weight,size printed in pounds (sack, pail, tub, bucket)
+\b(\d+(?:\.\d+)?)[- ]?(?:ounce|oz)s?\.?\b,lb,{n}/16,weight,
+\bcwt\b|\bhundred ?(?:weight|pounds|lbs?)\b|\bper 100 ?lbs?\b,lb,100,weight,
+\btons?\b,lb,2000,weight,short ton
+\b(\d+)[- ]?quart\b|\b(\d+)[- ]?qt\.?\b,qt,{n},volume,
+\bgallons?\b|\bgal\.?\b,qt,4,volume,
+\bhalf[- ]gallons?\b,qt,2,volume,
+\bper acre\b|\ban acre\b,acre,1,land,
+\b(\d+(?:\.\d+)?)[- ]?acres?\b,acre,{n},land,a whole tract: price covers N acres
+\bper day\b|\ba day\b,day,1,time,
+\bper week\b|\ba week\b|\bweekly\b,week,1,time,
+\bper month\b|\ba month\b|\bmonthly\b,month,1,time,
+\bper (?:year|annum)\b|\ba year\b,year,1,time,
+\bsession\b|\bterm\b,term,1,time,school or course term
+\belle\b,yd,0.6834,length,German Elle (approximate; varied by place)
