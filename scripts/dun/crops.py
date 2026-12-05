@@ -28,14 +28,25 @@ for side, (x0, x1) in (("L", (0, W // 2)), ("R", (W // 2, W))):
     m = 30; sub[:pr[0] + m] = False; sub[pr[1] - m:] = False; sub[:, :pc[0] + m] = False; sub[:, pc[1] - m:] = False
     # text rows/cols: dense small print gives ink fraction well above the background speckle
     rows = np.convolve(sub.mean(1), np.ones(25) / 25, "same"); cols = np.convolve(sub.mean(0), np.ones(25) / 25, "same")
-    ys = span(rows, 0.04); xs = span(cols, 0.04)
+    ys = span(rows, 0.04)
+    # horizontal extent: ignore narrow ink runs (page-edge lines, binding shadow); text columns are ~400px wide at 50%
+    on = cols > 0.04; runs = []; st = None
+    for x, v in enumerate(list(on) + [False]):
+        if v and st is None: st = x
+        if not v and st is not None: runs.append((st, x - 1)); st = None
+    merged = []
+    for r in runs:   # the margin trade-symbol strip sits ~60px left of the names: merge runs closer than 70px
+        if merged and r[0] - merged[-1][1] < 70: merged[-1] = (merged[-1][0], r[1])
+        else: merged.append(r)
+    runs = [r for r in merged if r[1] - r[0] >= 80]
+    xs = (runs[0][0], runs[-1][1]) if runs else None
     if not ys or not xs: continue
     top, bot = ys; left, right = xs[0] + x0, xs[1] + x0
     print(side, "text box (50% px):", left, top, right, bot)
     if (right - left) < 0.25 * W or (bot - top) < 0.4 * H: continue   # map, blank, or title page: skip
     cw = (right - left) / 5; sh = (bot - top) / 3
     for c in range(5):
-        cx0 = int(left + c * cw - 0.03 * cw); cx1 = int(left + (c + 1) * cw + 0.06 * cw)
+        cx0 = int(left + c * cw - 0.06 * cw); cx1 = int(left + (c + 1) * cw + 0.06 * cw)
         for s in range(3):
             sy0 = int(top + s * sh - 0.04 * sh); sy1 = int(top + (s + 1) * sh + 0.04 * sh)
             cx0c, cx1c, sy0c, sy1c = max(cx0, 0), min(cx1, W), max(sy0, 0), min(sy1, H)
