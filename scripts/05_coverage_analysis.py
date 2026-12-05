@@ -25,7 +25,7 @@ y = pd.read_csv("data/raw/ca_title_year_issues.csv")
 fetched = set(y.lccn)
 y = y.merge(t[["lccn", "state", "city", "english", "lat", "lon", "title"]], on="lccn")
 full = len(fetched) >= 0.95 * b.lccn.nunique()
-sy = y.groupby(["state", "year"]).agg(n_issues=("n_issues", "sum"), n_pages=("n_pages", "sum"),
+sy = y.groupby(["state", "year"]).agg(n_issues=("n_issues", "sum"), n_pages=("n_pages_est", "sum"),
         n_titles_any=("n_issues", lambda s: int((s > 0).sum())),
         n_titles_ge26=("n_issues", lambda s: int((s >= MIN_ISS).sum()))).reset_index()
 sy.to_csv(f"{OUT}/state_year_issues_titles.csv", index=False)
@@ -50,7 +50,7 @@ heat(sy, "n_titles_ge26", "year", "heatmap_state_year_titles_ge26.png",
 
 # ---------- centers ----------
 iss = y.pivot_table(index="lccn", columns="year", values="n_issues", aggfunc="sum").reindex(columns=YEARS).fillna(0)
-pg = y.pivot_table(index="lccn", columns="year", values="n_pages", aggfunc="sum").reindex(columns=YEARS).fillna(0)
+pg = y.pivot_table(index="lccn", columns="year", values="n_pages_est", aggfunc="sum").reindex(columns=YEARS).fillna(0)
 tt = t.set_index("lccn").loc[iss.index]
 dense = iss >= MIN_ISS
 # 5-yr screen: titles with any issues 1900-1924 must have been fetched for a center to be complete

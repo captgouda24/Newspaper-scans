@@ -27,7 +27,7 @@ def pages_in_issue(lccn, date):
     if not d: return None
     return sum(len(r.get("files", [])) for r in d.get("resources", []))
 
-SAMPLE = [("sn84026749", 1910), ("sn84028490", 1905), ("sn83045462", 1915), ("sn85042462", 1910), ("sn84026824", 1912), ("sn86063034", 1898)]
+SAMPLE = [("sn84026749", 1910), ("sn84028490", 1905), ("sn83045462", 1915), ("sn86063381", 1910), ("sn84026824", 1912), ("sn86063034", 1898)]
 if __name__ == "__main__":
     os.makedirs("output/coverage", exist_ok=True)
     sample = SAMPLE + [tuple(x.split(",")) for x in sys.argv[1:]]

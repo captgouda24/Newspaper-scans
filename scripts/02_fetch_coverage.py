@@ -10,8 +10,9 @@ scripts/03_validate_calendar.py.
 Modes
   screen  : one request per title (dates=1895/1930, dl=issue) -> 5-year bucket issue counts
             -> data/raw/ca_title_5yr_issues.csv  (lccn, bucket_start, n_issues)
-  yearly  : for lccns in a file, per-decade requests for dl=issue and dl=page
-            -> data/raw/ca_title_year_issues.csv (lccn, year, n_issues, n_pages)
+  yearly  : for lccns in a file, per-decade dl=issue requests (per-year counts) and one dl=page
+            request per title (5-year buckets)
+            -> data/raw/ca_title_year_issues.csv (lccn, year, n_issues, n_pages_est, pages_per_issue_5yr)
 State-level queries (fa=location_state:X) were tried and time out (HTTP 503 after 45 s), so
 state totals are aggregated from title-level counts instead.
 Checkpoints are JSONL in data/raw/_ckpt/ so a restart resumes.
@@ -123,8 +124,10 @@ def screen():
 DECADES = [(1895, 1899), (1900, 1909), (1910, 1919), (1920, 1929), (1930, 1930)]
 
 def yearly(lccn_file):
+    """Per-year issue counts (one dl=issue request per decade with issues) plus one dl=page request
+    per title over 1895/1930 (5-year buckets). Pages per title-year are estimated as
+    n_issues(year) * pages/issue of the 5-year bucket containing the year."""
     lccns = [x.strip() for x in open(lccn_file) if x.strip()]
-    # skip decades with no issues according to the screen pass
     scr = load_done(f"{CK}/screen.jsonl")
     tasks = []
     for l in lccns:
@@ -133,23 +136,31 @@ def yearly(lccn_file):
         for a, b in DECADES:
             if scr.get(l) and not any(v > 0 and a <= s + 4 and s <= b for s, v in buckets.items()):
                 continue
-            for dl in ("issue", "page"):
-                tasks.append((f"{l}|{a}|{dl}", (l, a, b, dl)))
+            tasks.append((f"{l}|{a}|issue", (l, a, b, "issue")))
+        tasks.append((f"{l}|1895|page5", (l, 1895, 1930, "page")))
     done = run(tasks, dates_facet, f"{CK}/yearly.jsonl")
-    agg = {}
+    iss, ppi = {}, {}
     for key, j in done.items():
         l, a, dl = key.split("|"); a = int(a)
         res = j["res"] or {}
+        if dl == "page5":
+            ib = {int(k[:4]): v for k, v in ((scr.get(l) or {}).get("res") or {}).items() if " to " in k}
+            for k, v in res.items():
+                if " to " in k and ib.get(int(k[:4])):
+                    ppi[(l, int(k[:4]))] = (v, v / ib[int(k[:4])])
+            continue
         for k, v in res.items():
             if len(k) == 4 and k.isdigit():
-                agg.setdefault((l, int(k)), {})[dl] = v
+                iss[(l, int(k))] = v
             elif k == f"{a}/{a}":  # single-year query -> total
-                agg.setdefault((l, a), {})[dl] = v
+                iss[(l, a)] = v
     with open("data/raw/ca_title_year_issues.csv", "w", newline="") as fh:
-        w = csv.writer(fh); w.writerow(["lccn", "year", "n_issues", "n_pages"])
-        for (l, y), v in sorted(agg.items()):
-            w.writerow([l, y, v.get("issue", 0), v.get("page", 0)])
-    print("wrote", len(agg), file=sys.stderr)
+        w = csv.writer(fh); w.writerow(["lccn", "year", "n_issues", "n_pages_est", "pages_per_issue_5yr"])
+        for (l, y), v in sorted(iss.items()):
+            if v == 0: continue
+            r = ppi.get((l, y - (y - 1895) % 5), (0, 0))[1]
+            w.writerow([l, y, v, round(v * r), round(r, 2)])
+    print("wrote", len(iss), file=sys.stderr)
 
 if __name__ == "__main__":
     {"screen": screen, "yearly": yearly}[sys.argv[1]](*sys.argv[2:])
