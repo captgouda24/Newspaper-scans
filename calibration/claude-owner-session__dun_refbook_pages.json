@@ -1,0 +1,24 @@
+{
+ "who": "Claude (owner session)",
+ "type": "dun_refbook_pages",
+ "scored_at": "2026-12-05T20:34:27.985647+00:00",
+ "session": "4218bd03-a1db-5041-b13c-18d9e429feae",
+ "main_commit": "6c2b425a79213d7546eefc251e4ba99690d107aa",
+ "pass": true,
+ "summary": {
+  "pass": true,
+  "gold_rows": 280,
+  "row_recall": 1.0,
+  "firm_name": 0.9929,
+  "line_of_trade": 0.9964,
+  "capital_code": 0.9964,
+  "credit_code": 1.0,
+  "extra_rows_not_in_gold": 0,
+  "thresholds": {
+   "row_recall": 0.97,
+   "firm_name": 0.95,
+   "capital_code": 0.97,
+   "credit_code": 0.95
+  }
+ }
+}
