@@ -93,3 +93,11 @@ Several prices on one line, worth/value prices, FREE, gifts with purchase, inter
 - Box with several ads: first or main advertiser. No store name printed: slogan as advertiser. (OPEN: should be null.)
 - Ink-blob digit "?2c": null. Drawing ticket: FREE. Bottle refunds: notes only.
 - Two 404 crops not fixed by the reissued-batch fallback: ADP008 p772_000, ADP020 p403_009. Check how these pages are now addressed.
+
+## From worker K (ADP007)
+- Tax notice with a levy table in mills: levies not itemized; one item "collection of taxes". (OPEN: tax rates may be wanted as a separate record type.)
+- Sale price "$1 40" with no visible point: price_cents null. (Other workers read "$2 25" as 225 when raised cents are clear. v3: rule on raised/spaced cents.)
+- Warehouse "25c per bale per month": unit month, services.
+- Model names without a maker (piano models): in brand.
+- "Prices on application": unpriced. "Less than seedsmen's prices": priced, null.
+- Loan amounts and bank resources: not itemized.
