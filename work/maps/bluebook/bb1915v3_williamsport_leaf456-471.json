@@ -1,0 +1,1051 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1915_v_3",
+  "year": 1915,
+  "volume": "Official Automobile Blue Book 1915, vol. 3",
+  "pages": [
+   439,
+   440,
+   441,
+   442,
+   443,
+   444,
+   445,
+   446,
+   447,
+   448,
+   449,
+   450,
+   451,
+   452,
+   453,
+   454
+  ],
+  "leaf_offset": 17,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5 (shard 105 subagent), read from page images"
+ },
+ "routes": [
+  {
+   "route": 421,
+   "origin": "Williamsport",
+   "destination": "Harrisburg",
+   "total_mi": 93.8,
+   "reverse_route": 466,
+   "surface_text": "Via Northumberland, following the Susquehanna River all the way. Good gravel and dirt with some macadam, some dangerous RR. crossings. Considerably improved 1913.",
+   "surface_segments": [
+    [
+     0.0,
+     93.8,
+     "Good gravel and dirt with some macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 442
+    },
+    {
+     "name": "Montoursville",
+     "cum_mi": 4.5,
+     "kind": "thru",
+     "page": 442
+    },
+    {
+     "name": "Muncy",
+     "cum_mi": 13.2,
+     "kind": "step",
+     "page": 442
+    },
+    {
+     "name": "McEwensville",
+     "cum_mi": 22.8,
+     "kind": "thru",
+     "page": 442
+    },
+    {
+     "name": "Milton",
+     "cum_mi": 27.3,
+     "kind": "step",
+     "page": 442
+    },
+    {
+     "name": "Northumberland",
+     "cum_mi": 38.6,
+     "kind": "step",
+     "page": 442
+    },
+    {
+     "name": "Shamokin Dam",
+     "cum_mi": 41.6,
+     "kind": "step",
+     "page": 443
+    },
+    {
+     "name": "Selinsgrove",
+     "cum_mi": 45.9,
+     "kind": "step",
+     "page": 443
+    },
+    {
+     "name": "Port Trevorton",
+     "cum_mi": 52.4,
+     "kind": "step",
+     "page": 443
+    },
+    {
+     "name": "Chapman",
+     "cum_mi": 54.3,
+     "kind": "thru",
+     "page": 443
+    },
+    {
+     "name": "Independence",
+     "cum_mi": 54.7,
+     "kind": "thru",
+     "page": 443
+    },
+    {
+     "name": "McKee Half Falls",
+     "cum_mi": 56.7,
+     "kind": "thru",
+     "page": 443
+    },
+    {
+     "name": "Liverpool",
+     "cum_mi": 64.4,
+     "kind": "thru",
+     "page": 443
+    },
+    {
+     "name": "New Buffalo",
+     "cum_mi": 74.2,
+     "kind": "thru",
+     "page": 443
+    },
+    {
+     "name": "Dauphin",
+     "cum_mi": 85.5,
+     "kind": "thru",
+     "page": 443
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 93.8,
+     "kind": "step",
+     "page": 443
+    }
+   ],
+   "checks": {
+    "note": "Halls Sta. 10.0 omitted (station); Sunbury mentioned only as side road off Northumberland",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 424,
+   "origin": "Williamsport",
+   "destination": "Reading",
+   "total_mi": 123.7,
+   "reverse_route": 417,
+   "surface_text": "Via Northumberland, Shamokin and Pottsville. Good gravel and macadam roads to Sunbury; balance, in Anthracite District, more or less difficult in passing thru villages. No toll on this route. Descriptive outline in Route 417.",
+   "surface_segments": [
+    [
+     0.0,
+     41.1,
+     "Good gravel and macadam roads"
+    ],
+    [
+     41.1,
+     123.7,
+     "in Anthracite District, more or less difficult in passing thru villages"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 443
+    },
+    {
+     "name": "Northumberland",
+     "cum_mi": 38.6,
+     "kind": "step",
+     "page": 443,
+     "via_other_route": true
+    },
+    {
+     "name": "Sunbury",
+     "cum_mi": 41.1,
+     "kind": "step",
+     "page": 444
+    },
+    {
+     "name": "Stonington",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 444,
+     "note": "no mileage printed ('bear left with the travel thru Stonington', between 45.1 and 52.5)"
+    },
+    {
+     "name": "Shamokin",
+     "cum_mi": 58.1,
+     "kind": "step",
+     "page": 444
+    },
+    {
+     "name": "Locustdale",
+     "cum_mi": 69.8,
+     "kind": "thru",
+     "page": 444
+    },
+    {
+     "name": "Ashland",
+     "cum_mi": 71.6,
+     "kind": "step",
+     "page": 444
+    },
+    {
+     "name": "Fountain Springs",
+     "cum_mi": 73.1,
+     "kind": "step",
+     "page": 444
+    },
+    {
+     "name": "Frackville",
+     "cum_mi": 78.9,
+     "kind": "step",
+     "page": 444
+    },
+    {
+     "name": "St. Clair",
+     "cum_mi": 85.2,
+     "kind": "step",
+     "page": 444
+    },
+    {
+     "name": "Pottsville",
+     "cum_mi": 87.9,
+     "kind": "step",
+     "page": 445
+    },
+    {
+     "name": "Orwigsburg",
+     "cum_mi": 96.3,
+     "kind": "thru",
+     "page": 445
+    },
+    {
+     "name": "Port Clinton",
+     "cum_mi": 103.6,
+     "kind": "step",
+     "page": 445
+    },
+    {
+     "name": "Hamburg",
+     "cum_mi": 107.2,
+     "kind": "step",
+     "page": 445
+    },
+    {
+     "name": "Shoemakersville",
+     "cum_mi": 111.6,
+     "kind": "thru",
+     "page": 445
+    },
+    {
+     "name": "Mohrsville",
+     "cum_mi": 113.0,
+     "kind": "thru",
+     "page": 445
+    },
+    {
+     "name": "Leesport",
+     "cum_mi": 115.0,
+     "kind": "thru",
+     "page": 445
+    },
+    {
+     "name": "Reading",
+     "cum_mi": 123.7,
+     "kind": "step",
+     "page": 445
+    }
+   ],
+   "checks": {
+    "note": "segment break at Sunbury (41.1) from 'to Sunbury'. Stations omitted: Paxinos Sta. 52.5, Kulpmont Sta. 62.7, Locust Gap Sta. 65.8.",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 424,
+   "origin": null,
+   "destination": "Ashland",
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "Note (a)\u2014Option via Mt. Carmel and Centralia.",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Mt. Carmel",
+     "cum_mi": 66.5,
+     "kind": "thru",
+     "page": 445
+    },
+    {
+     "name": "Centralia",
+     "cum_mi": 70.4,
+     "kind": "thru",
+     "page": 445
+    },
+    {
+     "name": "Ashland",
+     "cum_mi": 72.1,
+     "kind": "thru",
+     "page": 445
+    }
+   ],
+   "variant": "a",
+   "checks": {
+    "note": "Note (a) leaves main route at 4-corners 62.9 and rejoins at Ashland ('reset odometer at 71.6'). Mileages printed on main-route scale, not restarted at 0.0; kept as printed. Mt. Carmel Sta. 66.0 omitted.",
+    "strictly_increasing": true,
+    "last_equals_total": false,
+    "segments_tile": false
+   }
+  },
+  {
+   "route": 427,
+   "origin": "Williamsport",
+   "destination": "Wilkes-Barre",
+   "total_mi": 86.5,
+   "reverse_route": 389,
+   "surface_text": "Via Muncy and Danville. Fair-to-good mountain and valley roads with some stretches of macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     86.5,
+     "Fair-to-good mountain and valley roads with some stretches of macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 445
+    },
+    {
+     "name": "Montoursville",
+     "cum_mi": 4.5,
+     "kind": "thru",
+     "page": 445
+    },
+    {
+     "name": "Muncy",
+     "cum_mi": 13.2,
+     "kind": "step",
+     "page": 445
+    },
+    {
+     "name": "Turbotville",
+     "cum_mi": 21.2,
+     "kind": "step",
+     "page": 446
+    },
+    {
+     "name": "Washingtonville",
+     "cum_mi": 28.9,
+     "kind": "thru",
+     "page": 446
+    },
+    {
+     "name": "Danville",
+     "cum_mi": 36.8,
+     "kind": "step",
+     "page": 446
+    },
+    {
+     "name": "Grovania",
+     "cum_mi": 41.3,
+     "kind": "thru",
+     "page": 446,
+     "note": "printed 'Grovania P. O.'"
+    },
+    {
+     "name": "Bloomsburg",
+     "cum_mi": 46.0,
+     "kind": "step",
+     "page": 446
+    },
+    {
+     "name": "Wilkes-Barre",
+     "cum_mi": 86.5,
+     "kind": "step",
+     "page": 446,
+     "via_other_route": true,
+     "note": "'Reset odometer at 76.2 and follow Route 469 to'; 86.5 printed"
+    }
+   ],
+   "checks": {
+    "note": "Halls Sta. 10.0 omitted",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 430,
+   "origin": "Williamsport",
+   "destination": "Eagles Mere",
+   "total_mi": 33.3,
+   "reverse_route": null,
+   "surface_text": "A picturesque route with many sharp curves, steep grades and RR. crossings. All good road; macadam, shale and dirt, excepting a few miles that are rough but by no means bad. Some water-bars in the mountains between Picture Rocks and Eagles Mere.",
+   "surface_segments": [
+    [
+     0.0,
+     33.3,
+     "All good road; macadam, shale and dirt"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 446
+    },
+    {
+     "name": "Montoursville",
+     "cum_mi": 4.6,
+     "kind": "step",
+     "page": 446
+    },
+    {
+     "name": "Hughesville",
+     "cum_mi": 15.7,
+     "kind": "step",
+     "page": 447
+    },
+    {
+     "name": "Picture Rocks",
+     "cum_mi": 18.1,
+     "kind": "thru",
+     "page": 447
+    },
+    {
+     "name": "Tivoli",
+     "cum_mi": 18.9,
+     "kind": "thru",
+     "page": 447
+    },
+    {
+     "name": "Eagles Mere",
+     "cum_mi": 33.3,
+     "kind": "step",
+     "page": 447
+    }
+   ],
+   "reverse_route_printed": "430R",
+   "checks": {
+    "note": "Halls Sta. 10.2 omitted. Reverse route printed '430R' (non-integer).",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 430,
+   "origin": "Eagles Mere",
+   "destination": "Williamsport",
+   "total_mi": 33.3,
+   "reverse_route": 430,
+   "surface_text": "All good road; macadam, shale and dirt, excepting a few miles that are rough but by no means bad. Some water-bars in the mountains between Eagles Mere and Picture Rocks. Descriptive Outline in Route 430.",
+   "surface_segments": [
+    [
+     0.0,
+     33.3,
+     "All good road; macadam, shale and dirt"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Eagles Mere",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 447
+    },
+    {
+     "name": "Tivoli",
+     "cum_mi": 12.8,
+     "kind": "step",
+     "page": 447
+    },
+    {
+     "name": "Picture Rocks",
+     "cum_mi": 15.1,
+     "kind": "step",
+     "page": 447
+    },
+    {
+     "name": "Hughesville",
+     "cum_mi": 17.7,
+     "kind": "step",
+     "page": 447
+    },
+    {
+     "name": "Montoursville",
+     "cum_mi": 28.7,
+     "kind": "thru",
+     "page": 448
+    },
+    {
+     "name": "Williamsport",
+     "cum_mi": 33.3,
+     "kind": "step",
+     "page": 448
+    }
+   ],
+   "variant": "R",
+   "checks": {
+    "note": "Route printed as '430R'; route=430, variant='R'. Halls Sta. 23.1 omitted.",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 434,
+   "origin": "Williamsport",
+   "destination": "Elmira",
+   "total_mi": 74.9,
+   "reverse_route": null,
+   "surface_text": "Via Canton and Troy. Fair roads, with some macadam, hilly and narrow places. Dangerous RR. crossings. An option to this route is furnished in Route 437 to Wellsboro and 435 to Elmira.",
+   "surface_segments": [
+    [
+     0.0,
+     74.9,
+     "Fair roads, with some macadam, hilly and narrow places"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 448,
+     "state": "PA"
+    },
+    {
+     "name": "Ralston",
+     "cum_mi": 25.8,
+     "kind": "step",
+     "page": 448
+    },
+    {
+     "name": "Roaring Branch",
+     "cum_mi": 30.0,
+     "kind": "thru",
+     "page": 448,
+     "note": "printed in parentheses at 30.0"
+    },
+    {
+     "name": "Canton",
+     "cum_mi": 40.1,
+     "kind": "step",
+     "page": 449
+    },
+    {
+     "name": "Troy",
+     "cum_mi": 50.6,
+     "kind": "step",
+     "page": 449
+    },
+    {
+     "name": "Columbia Cross Roads",
+     "cum_mi": 54.9,
+     "kind": "step",
+     "page": 449
+    },
+    {
+     "name": "Gillett",
+     "cum_mi": 63.5,
+     "kind": "thru",
+     "page": 449
+    },
+    {
+     "name": "Southport",
+     "cum_mi": 72.7,
+     "kind": "step",
+     "page": 449,
+     "state": "NY"
+    },
+    {
+     "name": "Elmira",
+     "cum_mi": 74.9,
+     "kind": "step",
+     "page": 449,
+     "state": "NY"
+    }
+   ],
+   "reverse_route_printed": "434R",
+   "checks": {
+    "note": "Stations omitted: Cogan Sta. 8.9, Powys Sta., Trout Run Sta. 14.9, Bodine Sta. 21.1, Grover Sta. 36.9, Fassett Sta. 66.9. Reverse route printed '434R'.",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 434,
+   "origin": "Elmira",
+   "destination": "Williamsport",
+   "total_mi": 74.9,
+   "reverse_route": 434,
+   "surface_text": "Fair roads, with some macadam, hilly and narrow in places. Dangerous RR. crossings. An agreeable option to this route is furnished in Route 435R to Wellsboro and Route 437R to Williamsport.",
+   "surface_segments": [
+    [
+     0.0,
+     74.9,
+     "Fair roads, with some macadam, hilly and narrow in places"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Elmira",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 449,
+     "state": "NY"
+    },
+    {
+     "name": "Southport",
+     "cum_mi": 2.2,
+     "kind": "step",
+     "page": 449,
+     "state": "NY"
+    },
+    {
+     "name": "Gillett",
+     "cum_mi": 11.4,
+     "kind": "thru",
+     "page": 449
+    },
+    {
+     "name": "Columbia Cross Roads",
+     "cum_mi": 20.0,
+     "kind": "step",
+     "page": 450
+    },
+    {
+     "name": "Troy",
+     "cum_mi": 24.3,
+     "kind": "step",
+     "page": 450
+    },
+    {
+     "name": "Canton",
+     "cum_mi": 34.7,
+     "kind": "step",
+     "page": 450
+    },
+    {
+     "name": "Roaring Branch",
+     "cum_mi": 44.8,
+     "kind": "thru",
+     "page": 450,
+     "note": "printed in parentheses at 44.8"
+    },
+    {
+     "name": "Ralston",
+     "cum_mi": 49.1,
+     "kind": "step",
+     "page": 450
+    },
+    {
+     "name": "Williamsport",
+     "cum_mi": 74.9,
+     "kind": "step",
+     "page": 450,
+     "state": "PA"
+    }
+   ],
+   "variant": "R",
+   "checks": {
+    "note": "Route printed as '434 R'; route=434, variant='R'. Stations omitted: Fassett Sta. 8.0, Canton Sta. 34.5, Grover Sta. 38.0, Bodine Sta., Trout Run Sta. 60.1.",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 435,
+   "origin": "Wellsboro",
+   "destination": "Elmira",
+   "total_mi": 44.0,
+   "reverse_route": null,
+   "surface_text": "Via Hammond and Tioga. Longest but best way at all seasons. Easy grades and good dirt roads.",
+   "surface_segments": [
+    [
+     0.0,
+     44.0,
+     "Easy grades and good dirt roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Wellsboro",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 451
+    },
+    {
+     "name": "Niles Valley",
+     "cum_mi": 6.1,
+     "kind": "thru",
+     "page": 451
+    },
+    {
+     "name": "Middlebury",
+     "cum_mi": 7.6,
+     "kind": "thru",
+     "page": 451
+    },
+    {
+     "name": "Hollidaytown",
+     "cum_mi": 9.7,
+     "kind": "thru",
+     "page": 451
+    },
+    {
+     "name": "Hammond",
+     "cum_mi": 12.7,
+     "kind": "step",
+     "page": 451
+    },
+    {
+     "name": "Tioga",
+     "cum_mi": 16.8,
+     "kind": "step",
+     "page": 451
+    },
+    {
+     "name": "Mitchell Creek",
+     "cum_mi": 19.3,
+     "kind": "thru",
+     "page": 451
+    },
+    {
+     "name": "Tioga Junction",
+     "cum_mi": 21.2,
+     "kind": "thru",
+     "page": 451
+    },
+    {
+     "name": "Somers Lane",
+     "cum_mi": 22.1,
+     "kind": "thru",
+     "page": 451,
+     "state": "PA"
+    },
+    {
+     "name": "Seely Creek",
+     "cum_mi": 36.5,
+     "kind": "step",
+     "page": 451,
+     "state": "NY"
+    },
+    {
+     "name": "Pine City",
+     "cum_mi": 38.5,
+     "kind": "thru",
+     "page": 451,
+     "state": "PA"
+    },
+    {
+     "name": "Southport",
+     "cum_mi": 41.4,
+     "kind": "thru",
+     "page": 451
+    },
+    {
+     "name": "Elmira",
+     "cum_mi": 44.0,
+     "kind": "step",
+     "page": 451,
+     "state": "NY"
+    }
+   ],
+   "reverse_route_printed": "435R",
+   "checks": {
+    "note": "Reverse route printed '435R'. Seely Creek printed 'N. Y.' here but 'PA.' in Route 435R.",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 435,
+   "origin": "Elmira",
+   "destination": "Binghamton",
+   "total_mi": 59.2,
+   "reverse_route": 363,
+   "surface_text": "Via Waverly and Owego. All new State road. Descriptive Outline in Route 363.",
+   "surface_segments": [
+    [
+     0.0,
+     59.2,
+     "All new State road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Elmira",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 452
+    },
+    {
+     "name": "Lowman",
+     "cum_mi": 6.7,
+     "kind": "step",
+     "page": 452
+    },
+    {
+     "name": "Chemung",
+     "cum_mi": 12.7,
+     "kind": "step",
+     "page": 452
+    },
+    {
+     "name": "Waverly",
+     "cum_mi": 17.5,
+     "kind": "step",
+     "page": 452
+    },
+    {
+     "name": "Barton",
+     "cum_mi": 24.3,
+     "kind": "step",
+     "page": 452
+    },
+    {
+     "name": "Smithboro",
+     "cum_mi": 26.9,
+     "kind": "step",
+     "page": 452
+    },
+    {
+     "name": "Tioga Center",
+     "cum_mi": 31.0,
+     "kind": "step",
+     "page": 452
+    },
+    {
+     "name": "Owego",
+     "cum_mi": 36.7,
+     "kind": "step",
+     "page": 452
+    },
+    {
+     "name": "Apalachin",
+     "cum_mi": 43.7,
+     "kind": "step",
+     "page": 452
+    },
+    {
+     "name": "Vestal",
+     "cum_mi": 50.0,
+     "kind": "step",
+     "page": 452
+    },
+    {
+     "name": "Union",
+     "cum_mi": 50.7,
+     "kind": "step",
+     "page": 452
+    },
+    {
+     "name": "Endicott",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 452,
+     "note": "'thru outskirts of Endicott'; no mileage printed (between 50.7 and 54.2)"
+    },
+    {
+     "name": "Lestershire",
+     "cum_mi": 58.4,
+     "kind": "thru",
+     "page": 453
+    },
+    {
+     "name": "Binghamton",
+     "cum_mi": 59.2,
+     "kind": "step",
+     "page": 453
+    }
+   ],
+   "variant": "A",
+   "checks": {
+    "note": "Route printed as '435 A'; route=435, variant='A'. Vestal Sta. 50.1 omitted.",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 435,
+   "origin": "Elmira",
+   "destination": "Wellsboro",
+   "total_mi": 44.0,
+   "reverse_route": 435,
+   "surface_text": "Via Tioga and Hammond. Longest but best way at all seasons. Easy grades and good dirt roads.",
+   "surface_segments": [
+    [
+     0.0,
+     44.0,
+     "Easy grades and good dirt roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Elmira",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 453,
+     "state": "NY"
+    },
+    {
+     "name": "Southport",
+     "cum_mi": 2.6,
+     "kind": "thru",
+     "page": 453,
+     "state": "NY"
+    },
+    {
+     "name": "Pine City",
+     "cum_mi": 5.6,
+     "kind": "thru",
+     "page": 453,
+     "state": "PA"
+    },
+    {
+     "name": "Seely Creek",
+     "cum_mi": 7.6,
+     "kind": "step",
+     "page": 453,
+     "state": "PA"
+    },
+    {
+     "name": "Sagetown",
+     "cum_mi": 11.1,
+     "kind": "thru",
+     "page": 453
+    },
+    {
+     "name": "Somers Lane",
+     "cum_mi": 21.8,
+     "kind": "thru",
+     "page": 453
+    },
+    {
+     "name": "Tioga Junction",
+     "cum_mi": 22.7,
+     "kind": "thru",
+     "page": 453
+    },
+    {
+     "name": "Mitchell Creek",
+     "cum_mi": 24.7,
+     "kind": "thru",
+     "page": 453
+    },
+    {
+     "name": "Tioga",
+     "cum_mi": 27.2,
+     "kind": "step",
+     "page": 453
+    },
+    {
+     "name": "Hammond",
+     "cum_mi": 31.3,
+     "kind": "thru",
+     "page": 453
+    },
+    {
+     "name": "Hollidaytown",
+     "cum_mi": 34.3,
+     "kind": "thru",
+     "page": 453
+    },
+    {
+     "name": "Middlebury",
+     "cum_mi": 36.4,
+     "kind": "thru",
+     "page": 453
+    },
+    {
+     "name": "Niles Valley",
+     "cum_mi": 37.9,
+     "kind": "thru",
+     "page": 453
+    },
+    {
+     "name": "Wellsboro",
+     "cum_mi": 44.0,
+     "kind": "step",
+     "page": 453
+    }
+   ],
+   "variant": "R",
+   "checks": {
+    "note": "Route printed as '435 R'; route=435, variant='R'. Seely Creek printed 'PA.' here, 'N. Y.' in Route 435.",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 437,
+   "origin": "Williamsport",
+   "destination": "Jamestown",
+   "total_mi": 201.7,
+   "reverse_route": null,
+   "surface_text": "Via Coudersport, Smethport and Warren. A thoroughly practicable route, encountering no great difficulties. Mainly poor-to-good dirt and gravel road, with some rough spots, counterbalanced by short stretches of macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     201.7,
+     "Mainly poor-to-good dirt and gravel road, with some rough spots, counterbalanced by short stretches of macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 454,
+     "state": "PA"
+    },
+    {
+     "name": "Trout Run",
+     "cum_mi": 14.8,
+     "kind": "step",
+     "page": 454
+    }
+   ],
+   "reverse_route_printed": "437R",
+   "checks": {
+    "note": "Route continues past last leaf (471 = p.454); only through 24.7 extracted (last step line, no place). Reverse route printed '437R'.",
+    "strictly_increasing": true,
+    "last_equals_total": false,
+    "segments_tile": true
+   }
+  }
+ ]
+}

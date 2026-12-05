@@ -1,0 +1,756 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1915_v_3",
+  "year": 1915,
+  "volume": "Official Automobile Blue Book 1915, vol. 3 (Harrisburg / Gettysburg Section)",
+  "pages": [
+   499,
+   500,
+   501,
+   502,
+   503,
+   504,
+   505,
+   506,
+   507,
+   508,
+   509,
+   510
+  ],
+  "leaves": [
+   516,
+   517,
+   518,
+   519,
+   520,
+   521,
+   522,
+   523,
+   524,
+   525,
+   526,
+   527,
+   528,
+   529,
+   530,
+   531
+  ],
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5, read from page images",
+  "notes": "p499-504 = leaves 516-521 (offset 17); leaves 522-525 are an unnumbered Gulf Refining color insert (ad, road map, ad); p505-510 = leaves 526-531 (offset 21). p500 route map, p501 Gettysburg city map, p502 ads + list of routes."
+ },
+ "routes": [
+  {
+   "route": 477,
+   "origin": "Lewistown",
+   "destination": "Bellefonte",
+   "total_mi": 31.8,
+   "reverse_route": 448,
+   "surface_text": "Over the \"Seven-Mountain Road.\" All good stone and shale. There are long climbs over the mountains, but none of them are steep. With connection to Penn's Cave in Note (a).",
+   "surface_segments": [
+    [
+     0.0,
+     31.8,
+     "All good stone and shale"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Lewistown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 499
+    },
+    {
+     "name": "Yeagertown P. O.",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 499,
+     "note": "passed between 2.1 and 4.6; no mileage printed"
+    },
+    {
+     "name": "Reedsville",
+     "cum_mi": 5.8,
+     "kind": "step",
+     "page": 499
+    },
+    {
+     "name": "Milroy",
+     "cum_mi": 9.6,
+     "kind": "step",
+     "page": 499
+    },
+    {
+     "name": "Potter's Mills",
+     "cum_mi": 18.0,
+     "kind": "step",
+     "page": 499
+    },
+    {
+     "name": "Center Hall",
+     "cum_mi": 23.1,
+     "kind": "step",
+     "page": 499
+    },
+    {
+     "name": "Pleasant Gap",
+     "cum_mi": 26.6,
+     "kind": "step",
+     "page": 499
+    },
+    {
+     "name": "Axemann",
+     "cum_mi": 29.6,
+     "kind": "thru",
+     "page": 499
+    },
+    {
+     "name": "Bellefonte",
+     "cum_mi": 31.8,
+     "kind": "step",
+     "page": 499,
+     "state": "PA"
+    }
+   ],
+   "notes": "Also extracted in shard 21 (leaf 516 overlap).",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 477,
+   "origin": "Center Hall",
+   "destination": "Penn's Cave",
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "Note (a)—For Penn's Cave.",
+   "surface_segments": [
+    [
+     0.0,
+     5.6,
+     "stone road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Center Hall",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 499,
+     "printed_mi": 23.1
+    },
+    {
+     "name": "Penn's Cave",
+     "cum_mi": 5.6,
+     "kind": "step",
+     "page": 499,
+     "printed_mi": 28.7,
+     "note": "'Penn's Cave & Hotel'; resort/cave"
+    }
+   ],
+   "variant": "a",
+   "notes": "Mileages printed continuing from Route 477; rebased to 0.0.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "note": "no total printed",
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 481,
+   "origin": "Gettysburg",
+   "destination": "Bedford",
+   "total_mi": 80.1,
+   "reverse_route": 529,
+   "surface_text": "Direct route, easily followed. Pike to Cashtown, macadam to Chambersburg, rest of the way rough mountain roads, some pike with splendid scenery.",
+   "surface_segments": [
+    [
+     0.0,
+     7.7,
+     "Pike"
+    ],
+    [
+     7.7,
+     24.5,
+     "macadam"
+    ],
+    [
+     24.5,
+     80.1,
+     "rough mountain roads, some pike"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Gettysburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 503
+    },
+    {
+     "name": "Seven Stars",
+     "cum_mi": 3.9,
+     "kind": "thru",
+     "page": 503
+    },
+    {
+     "name": "McKnightstown",
+     "cum_mi": 5.8,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "Cashtown",
+     "cum_mi": 7.7,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "Fayetteville",
+     "cum_mi": 19.0,
+     "kind": "thru",
+     "page": 504
+    },
+    {
+     "name": "Chambersburg",
+     "cum_mi": 24.5,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "St. Thomas",
+     "cum_mi": 31.9,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "Ft. Loudon",
+     "cum_mi": 37.9,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "McConnellsburg",
+     "cum_mi": 46.0,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "Harrisonville",
+     "cum_mi": 52.4,
+     "kind": "thru",
+     "page": 504
+    },
+    {
+     "name": "Breezewood",
+     "cum_mi": 63.9,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "Everett",
+     "cum_mi": 72.3,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "Bedford",
+     "cum_mi": 80.1,
+     "kind": "step",
+     "page": 505
+    }
+   ],
+   "notes": "Caledonia Park 14.5 (park) and Mt. Dallas Sta. 73.4 omitted. Surface segment breaks inferred from Cashtown/Chambersburg step mileages.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 484,
+   "origin": "Gettysburg",
+   "destination": "Hagerstown",
+   "total_mi": 34.2,
+   "reverse_route": 609,
+   "surface_text": "Via Waynesboro. Good dirt and stone road. Toll for entire trip 34-64c.",
+   "surface_segments": [
+    [
+     0.0,
+     34.2,
+     "Good dirt and stone road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Gettysburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 505
+    },
+    {
+     "name": "Fairfield",
+     "cum_mi": 8.2,
+     "kind": "thru",
+     "page": 505
+    },
+    {
+     "name": "Fountaindale P. O.",
+     "cum_mi": 13.0,
+     "kind": "thru",
+     "page": 505
+    },
+    {
+     "name": "Charmian P. O.",
+     "cum_mi": 15.3,
+     "kind": "thru",
+     "page": 505
+    },
+    {
+     "name": "Blue Ridge Summit",
+     "cum_mi": 15.8,
+     "kind": "step",
+     "page": 505
+    },
+    {
+     "name": "Rouzerville",
+     "cum_mi": 18.8,
+     "kind": "thru",
+     "page": 506
+    },
+    {
+     "name": "Waynesboro",
+     "cum_mi": 22.1,
+     "kind": "step",
+     "page": 506,
+     "state": "PA"
+    },
+    {
+     "name": "Leitersburg",
+     "cum_mi": 27.4,
+     "kind": "thru",
+     "page": 506,
+     "state": "MD"
+    },
+    {
+     "name": "Hagerstown",
+     "cum_mi": 34.2,
+     "kind": "step",
+     "page": 506
+    }
+   ],
+   "notes": "Header: Gettysburg, Pa., to Hagerstown, Md. Pen Mar Park side trip (19.4) omitted.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 486,
+   "origin": "Gettysburg",
+   "destination": "Washington",
+   "total_mi": 85.5,
+   "reverse_route": 676,
+   "surface_text": "Via Emmitsburg and Frederick. First 2 miles macadam, followed by short stretch of poor stony dirt to Maryland line; balance fine macadam. With optional short-cut, Frederick to Gaithersburg in Note (a). This saves 8 miles, but is greatly inferior to the regular route.",
+   "surface_segments": [
+    [
+     0.0,
+     2.0,
+     "macadam"
+    ],
+    [
+     2.0,
+     85.5,
+     "short stretch of poor stony dirt to Maryland line; balance fine macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Gettysburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 507,
+     "state": "PA"
+    },
+    {
+     "name": "Emmitsburg",
+     "cum_mi": 10.2,
+     "kind": "step",
+     "page": 507,
+     "state": "MD"
+    },
+    {
+     "name": "Thurmont",
+     "cum_mi": 17.9,
+     "kind": "step",
+     "page": 507
+    },
+    {
+     "name": "Lewistown",
+     "cum_mi": 24.6,
+     "kind": "thru",
+     "page": 507
+    },
+    {
+     "name": "Harmony Grove P. O.",
+     "cum_mi": 30.8,
+     "kind": "thru",
+     "page": 507
+    },
+    {
+     "name": "Frederick",
+     "cum_mi": 33.8,
+     "kind": "step",
+     "page": 507
+    },
+    {
+     "name": "New Market",
+     "cum_mi": 41.7,
+     "kind": "thru",
+     "page": 507
+    },
+    {
+     "name": "Ridgeville",
+     "cum_mi": 47.6,
+     "kind": "step",
+     "page": 507
+    },
+    {
+     "name": "Damascus",
+     "cum_mi": 53.7,
+     "kind": "step",
+     "page": 508
+    },
+    {
+     "name": "Gaithersburg",
+     "cum_mi": 65.9,
+     "kind": "step",
+     "page": 508
+    },
+    {
+     "name": "Rockville",
+     "cum_mi": 70.5,
+     "kind": "step",
+     "page": 508
+    },
+    {
+     "name": "Bethesda",
+     "cum_mi": 78.3,
+     "kind": "step",
+     "page": 508,
+     "state": "MD"
+    },
+    {
+     "name": "Washington",
+     "cum_mi": 85.5,
+     "kind": "step",
+     "page": 508,
+     "state": "D. C."
+    }
+   ],
+   "notes": "Maryland line mileage not printed; second surface segment lumps dirt stretch and macadam.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 486,
+   "origin": "Frederick",
+   "destination": "Gaithersburg",
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "Note (a)—Frederick to Gaithersburg via Hyattstown.",
+   "surface_segments": [
+    [
+     0.0,
+     23.5,
+     "Frederick to Gaithersburg via Hyattstown"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Frederick",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 508,
+     "printed_mi": 33.8
+    },
+    {
+     "name": "Hyattstown",
+     "cum_mi": 11.3,
+     "kind": "thru",
+     "page": 508,
+     "printed_mi": 45.1
+    },
+    {
+     "name": "Clarksburg",
+     "cum_mi": 15.2,
+     "kind": "thru",
+     "page": 508,
+     "printed_mi": 49.0
+    },
+    {
+     "name": "Gaithersburg",
+     "cum_mi": 23.5,
+     "kind": "thru",
+     "page": 508,
+     "printed_mi": 57.3,
+     "note": "RR crossing at Gaithersburg; reset odometer at 65.6 and follow regular route"
+    }
+   ],
+   "variant": "a",
+   "notes": "Printed mileages continue from Route 486; rebased to 0.0. No surface text in note.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "note": "no total printed",
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 487,
+   "origin": "Gettysburg",
+   "destination": "Washington",
+   "total_mi": 81.8,
+   "reverse_route": 677,
+   "surface_text": "Via Westminster, Cooksville and Olney. Almost all good pike and macadam. With dry weather variant from Westminster to Cooksville direct, a saving of about 7 miles, in Note (a).",
+   "surface_segments": [
+    [
+     0.0,
+     81.8,
+     "Almost all good pike and macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Gettysburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 509,
+     "state": "PA"
+    },
+    {
+     "name": "Littlestown",
+     "cum_mi": 10.2,
+     "kind": "step",
+     "page": 509,
+     "state": "PA"
+    },
+    {
+     "name": "Union Mills",
+     "cum_mi": 16.6,
+     "kind": "thru",
+     "page": 509,
+     "state": "MD"
+    },
+    {
+     "name": "Westminster",
+     "cum_mi": 24.3,
+     "kind": "step",
+     "page": 509,
+     "state": "MD"
+    },
+    {
+     "name": "Smallwood",
+     "cum_mi": 28.7,
+     "kind": "step",
+     "page": 509
+    },
+    {
+     "name": "Gamber",
+     "cum_mi": 33.1,
+     "kind": "thru",
+     "page": 509
+    },
+    {
+     "name": "Sykesville",
+     "cum_mi": 41.1,
+     "kind": "step",
+     "page": 509
+    },
+    {
+     "name": "West Friendship",
+     "cum_mi": 46.0,
+     "kind": "step",
+     "page": 509
+    },
+    {
+     "name": "Cooksville",
+     "cum_mi": 49.7,
+     "kind": "step",
+     "page": 509
+    },
+    {
+     "name": "Glenwood",
+     "cum_mi": 52.0,
+     "kind": "thru",
+     "page": 509
+    },
+    {
+     "name": "Brookville",
+     "cum_mi": 60.5,
+     "kind": "step",
+     "page": 509
+    },
+    {
+     "name": "Olney",
+     "cum_mi": 62.7,
+     "kind": "step",
+     "page": 509
+    },
+    {
+     "name": "Norbeck",
+     "cum_mi": 65.7,
+     "kind": "thru",
+     "page": 509
+    },
+    {
+     "name": "Wheaton",
+     "cum_mi": 71.1,
+     "kind": "thru",
+     "page": 509
+    },
+    {
+     "name": "Brightwood",
+     "cum_mi": 77.3,
+     "kind": "step",
+     "page": 509
+    },
+    {
+     "name": "Washington",
+     "cum_mi": 81.8,
+     "kind": "step",
+     "page": 510,
+     "state": "D. C."
+    }
+   ],
+   "notes": "At Sykesville the text says 'Cross RR. at station 31.4' (misprint, likely 41.4; not a place).",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 487,
+   "origin": "Westminster",
+   "destination": "Cooksville",
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "Note (a)—Westminster to Cooksville direct; a saving of seven miles, but over greatly inferior roads.",
+   "surface_segments": [
+    [
+     0.0,
+     18.2,
+     "greatly inferior roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Westminster",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 510,
+     "printed_mi": 24.3
+    },
+    {
+     "name": "Hoods Mills",
+     "cum_mi": 15.9,
+     "kind": "thru",
+     "page": 510,
+     "printed_mi": 40.2
+    },
+    {
+     "name": "Cooksville",
+     "cum_mi": 18.2,
+     "kind": "step",
+     "page": 510,
+     "printed_mi": 42.5,
+     "note": "reset odometer at 49.7 and follow regular route"
+    }
+   ],
+   "variant": "a",
+   "notes": "Printed mileages continue from Route 487; rebased to 0.0.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "note": "no total printed",
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 489,
+   "origin": "Gettysburg",
+   "destination": "Baltimore",
+   "total_mi": 54.4,
+   "reverse_route": 651,
+   "surface_text": "Via Littlestown and Westminster. Rough and stony to Littlestown, balance good pike and macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     10.2,
+     "Rough and stony"
+    ],
+    [
+     10.2,
+     54.4,
+     "good pike and macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Gettysburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 510
+    },
+    {
+     "name": "Littlestown",
+     "cum_mi": 10.2,
+     "kind": "step",
+     "page": 510,
+     "state": "PA"
+    },
+    {
+     "name": "Union Mills",
+     "cum_mi": 16.6,
+     "kind": "thru",
+     "page": 510,
+     "state": "MD"
+    },
+    {
+     "name": "Westminster",
+     "cum_mi": 24.3,
+     "kind": "step",
+     "page": 510,
+     "state": "MD"
+    },
+    {
+     "name": "Finksburg",
+     "cum_mi": 32.1,
+     "kind": "step",
+     "page": 510
+    },
+    {
+     "name": "Reisterstown",
+     "cum_mi": 34.9,
+     "kind": "step",
+     "page": 510
+    }
+   ],
+   "notes": "Route continues past the last page of this shard (p510 ends at 51.0, Druid Hill Park). Turnpike Sta. 41.8 and Chattolanee Sta. 42.8 omitted.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "note": "route continues past last page",
+    "segments_tile": true
+   }
+  }
+ ]
+}

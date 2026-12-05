@@ -1,0 +1,639 @@
+{
+ "source": {
+  "ia_id": "baskes_gv1024_a92_1916_v_3",
+  "year": 1916,
+  "volume": "Official Automobile Blue Book 1916, vol. 3",
+  "pages": [
+   874,
+   875,
+   876,
+   877,
+   878,
+   879,
+   880,
+   881,
+   882,
+   883,
+   884,
+   885,
+   886,
+   887,
+   888,
+   889
+  ],
+  "leaf_offset": 45,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5",
+  "notes": "pp874-875 city map, 876-877 list of routes / points of interest, 878 ads; routes start p879."
+ },
+ "routes": [
+  {
+   "route": 641,
+   "origin": "Baltimore, Md.",
+   "destination": "Washington, D. C.",
+   "total_mi": 37.9,
+   "reverse_route": 665,
+   "surface_text": "Via Elkridge, Laurel, Hyattsville and Bladensburg. Part of the trunk line from New York and Philadelphia to Washington and the South. All macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     37.9,
+     "All macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Baltimore",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 879,
+     "state": "MD"
+    },
+    {
+     "name": "Elkridge",
+     "cum_mi": 8.6,
+     "kind": "step",
+     "page": 880
+    },
+    {
+     "name": "Laurel",
+     "cum_mi": 19.2,
+     "kind": "step",
+     "page": 880
+    },
+    {
+     "name": "Muirkirk",
+     "cum_mi": 22.4,
+     "kind": "step",
+     "page": 880
+    },
+    {
+     "name": "Beltsville",
+     "cum_mi": 25.1,
+     "kind": "step",
+     "page": 880
+    },
+    {
+     "name": "Hyattsville",
+     "cum_mi": 31.3,
+     "kind": "step",
+     "page": 881
+    },
+    {
+     "name": "Bladensburg",
+     "cum_mi": 32.1,
+     "kind": "step",
+     "page": 881
+    },
+    {
+     "name": "Washington",
+     "cum_mi": 37.9,
+     "kind": "step",
+     "page": 883,
+     "state": "DC"
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true
+   }
+  },
+  {
+   "route": 641,
+   "variant": "a",
+   "origin": "Laurel",
+   "destination": "Rockville",
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "Note (a)\u2014Connection Laurel to Rockville. At 4-corners Laurel 19.2 reset odometer at zero ...",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Laurel",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 883,
+     "printed_mi": 19.2,
+     "note": "odometer reset to zero at Laurel 19.2 of Route 641"
+    },
+    {
+     "name": "Burtonville",
+     "cum_mi": 5.6,
+     "kind": "thru",
+     "page": 883
+    },
+    {
+     "name": "Ashton",
+     "cum_mi": 11.5,
+     "kind": "thru",
+     "page": 883
+    },
+    {
+     "name": "Olney",
+     "cum_mi": 14.7,
+     "kind": "thru",
+     "page": 883
+    },
+    {
+     "name": "Oakdale",
+     "cum_mi": 16.2,
+     "kind": "thru",
+     "page": 883
+    },
+    {
+     "name": "Norbeck",
+     "cum_mi": 17.7,
+     "kind": "thru",
+     "page": 883
+    },
+    {
+     "name": "Rockville",
+     "cum_mi": 22.6,
+     "kind": "thru",
+     "page": 883
+    },
+    {
+     "name": "Gaithersburg",
+     "cum_mi": 27.7,
+     "kind": "thru",
+     "page": 883
+    },
+    {
+     "name": "Glenallen",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 883,
+     "note": "named after Gaithersburg 27.7 with no mileage; text then says 'Reset odometer at 19.6 and follow Baltimore Route 679 to Winchester'"
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": null,
+    "segments_tile_total": null,
+    "notes": "Note (a) of Route 641; no total printed (titled 'Connection Laurel to Rockville' but continues to Gaithersburg/Glenallen, then Route 679 to Winchester)."
+   }
+  },
+  {
+   "route": 643,
+   "origin": "Baltimore",
+   "destination": "Annapolis, Md.",
+   "total_mi": 26.9,
+   "reverse_route": null,
+   "reverse_route_label": "643R",
+   "surface_text": "Via Brooklyn and Glenburnie. State road all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     26.9,
+     "State road all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Baltimore",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 884,
+     "state": "MD"
+    },
+    {
+     "name": "Brooklyn",
+     "cum_mi": 4.4,
+     "kind": "step",
+     "page": 884
+    },
+    {
+     "name": "Glenburnie",
+     "cum_mi": 9.6,
+     "kind": "step",
+     "page": 884
+    },
+    {
+     "name": "Boon",
+     "cum_mi": 17.9,
+     "kind": "step",
+     "page": 884
+    },
+    {
+     "name": "Revell",
+     "cum_mi": 20.3,
+     "kind": "step",
+     "page": 884
+    },
+    {
+     "name": "Annapolis",
+     "cum_mi": 26.9,
+     "kind": "step",
+     "page": 884,
+     "state": "MD"
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Reverse route printed as '643R' (not an integer)."
+   }
+  },
+  {
+   "route": 643,
+   "route_label": "643R",
+   "origin": "Annapolis",
+   "destination": "Baltimore, Md.",
+   "total_mi": 26.9,
+   "reverse_route": 643,
+   "surface_text": "Via Glenburnie and Brooklyn. All State macadam. Descriptive Outline in Route 643.",
+   "surface_segments": [
+    [
+     0.0,
+     26.9,
+     "All State macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Annapolis",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 885
+    },
+    {
+     "name": "Revell",
+     "cum_mi": 6.6,
+     "kind": "step",
+     "page": 885
+    },
+    {
+     "name": "Boon",
+     "cum_mi": 9.0,
+     "kind": "step",
+     "page": 885
+    },
+    {
+     "name": "Glenburnie",
+     "cum_mi": 17.3,
+     "kind": "step",
+     "page": 885
+    },
+    {
+     "name": "Brooklyn",
+     "cum_mi": 22.5,
+     "kind": "step",
+     "page": 885
+    },
+    {
+     "name": "Baltimore",
+     "cum_mi": 26.9,
+     "kind": "step",
+     "page": 885,
+     "state": "MD"
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Header total misprinted '269 m.' (decimal point missing); 26.9 per route table, list of routes and final step."
+   }
+  },
+  {
+   "route": 644,
+   "origin": "Wilmington, Del.",
+   "destination": "Trenton, N. J.",
+   "total_mi": 65.0,
+   "reverse_route": 168,
+   "surface_text": "Via Pennsgrove Ferry, Westville, Haddon Heights, Moorestown, Mt. Holly and Bordentown. A good connection from Washington, Baltimore and Wilmington into Central and Northeastern New Jersey. Many motorists prefer this route, inasmuch as it avoids the congested thoroughfares through Chester, Philadelphia and Camden. This route, connecting at Mt. Holly with Routes 288 and 288A, forms the most direct and best connection from Wilmington to Lakewood.",
+   "surface_segments": [
+    [
+     0.0,
+     65.0,
+     "Via Pennsgrove Ferry, Westville, Haddon Heights, Moorestown, Mt. Holly and Bordentown (no surface stated)"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Wilmington",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 885,
+     "state": "DE"
+    },
+    {
+     "name": "Pennsgrove",
+     "cum_mi": 2.0,
+     "kind": "step",
+     "page": 886,
+     "state": "NJ"
+    },
+    {
+     "name": "Pedricktown",
+     "cum_mi": 6.2,
+     "kind": "step",
+     "page": 886
+    },
+    {
+     "name": "Bridgeport",
+     "cum_mi": 11.2,
+     "kind": "thru",
+     "page": 886
+    },
+    {
+     "name": "Gibbstown",
+     "cum_mi": 15.1,
+     "kind": "thru",
+     "page": 886
+    },
+    {
+     "name": "Paulsboro",
+     "cum_mi": 18.0,
+     "kind": "thru",
+     "page": 886
+    },
+    {
+     "name": "Westville",
+     "cum_mi": 24.5,
+     "kind": "step",
+     "page": 886
+    },
+    {
+     "name": "Haddon Heights",
+     "cum_mi": 28.1,
+     "kind": "step",
+     "page": 886
+    },
+    {
+     "name": "Haddonfield",
+     "cum_mi": 29.6,
+     "kind": "step",
+     "page": 886
+    },
+    {
+     "name": "Ellisburg",
+     "cum_mi": 31.4,
+     "kind": "thru",
+     "page": 886
+    },
+    {
+     "name": "Moorestown",
+     "cum_mi": 36.0,
+     "kind": "step",
+     "page": 886
+    },
+    {
+     "name": "Mt. Holly",
+     "cum_mi": 44.9,
+     "kind": "step",
+     "page": 886
+    },
+    {
+     "name": "Columbus",
+     "cum_mi": 52.2,
+     "kind": "step",
+     "page": 886
+    },
+    {
+     "name": "Bordentown",
+     "cum_mi": 57.6,
+     "kind": "step",
+     "page": 886
+    },
+    {
+     "name": "Trenton",
+     "cum_mi": 65.0,
+     "kind": "step",
+     "page": 886
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Note on p885 suggests alternative via Route 272 to Woodstown and Route 249 to Westville (no mileage; not a separate route)."
+   }
+  },
+  {
+   "route": 645,
+   "origin": "Wilmington, Del.",
+   "destination": "Cape May City, N. J.",
+   "total_mi": 95.5,
+   "reverse_route": 248,
+   "surface_text": "Via Pennsgrove Ferry, Salem, Bridgeton and Millville. Improved roads practically all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     95.5,
+     "Improved roads practically all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Wilmington",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 887,
+     "state": "DE"
+    },
+    {
+     "name": "Pennsgrove",
+     "cum_mi": 2.0,
+     "kind": "step",
+     "page": 887,
+     "state": "NJ"
+    },
+    {
+     "name": "Pennsville",
+     "cum_mi": 8.3,
+     "kind": "step",
+     "page": 887
+    },
+    {
+     "name": "Salem",
+     "cum_mi": 15.1,
+     "kind": "step",
+     "page": 887
+    },
+    {
+     "name": "Quinton",
+     "cum_mi": 18.5,
+     "kind": "step",
+     "page": 887
+    },
+    {
+     "name": "Alloway",
+     "cum_mi": 21.4,
+     "kind": "thru",
+     "page": 887
+    },
+    {
+     "name": "Shirley",
+     "cum_mi": 28.2,
+     "kind": "step",
+     "page": 887
+    },
+    {
+     "name": "Deerfield Street",
+     "cum_mi": 31.4,
+     "kind": "thru",
+     "page": 887
+    },
+    {
+     "name": "Bridgeton",
+     "cum_mi": 38.9,
+     "kind": "step",
+     "page": 887
+    },
+    {
+     "name": "Millville",
+     "cum_mi": 49.5,
+     "kind": "step",
+     "page": 887,
+     "note": "right-hand road in outskirts of Millville; town is straight ahead"
+    },
+    {
+     "name": "Mauricetown",
+     "cum_mi": 57.8,
+     "kind": "step",
+     "page": 887,
+     "note": "reset odometer at 49.3 and follow Route 282"
+    },
+    {
+     "name": "Cape May City",
+     "cum_mi": 95.5,
+     "kind": "step",
+     "page": 887,
+     "via_other_route": true
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true
+   }
+  },
+  {
+   "route": 646,
+   "origin": "Baltimore, Md.",
+   "destination": "Philadelphia, Pa.",
+   "total_mi": 104.9,
+   "reverse_route": 274,
+   "surface_text": "New and improved short route. Via Bel Air, Havre de Grace, Elkton, Newark, Wilmington and Chester. All fine macadam to Wilmington, balance stone road and pavement. With variant, Bel Air to Newark, Del., via Conowingo in Note (a). Descriptive Outline in Route 274.",
+   "surface_segments": [
+    [
+     0.0,
+     76.6,
+     "fine macadam"
+    ],
+    [
+     76.6,
+     104.9,
+     "stone road and pavement"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Baltimore",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 887,
+     "state": "MD"
+    },
+    {
+     "name": "Kingsville",
+     "cum_mi": 15.6,
+     "kind": "step",
+     "page": 888
+    },
+    {
+     "name": "Bel Air",
+     "cum_mi": 23.0,
+     "kind": "step",
+     "page": 888
+    },
+    {
+     "name": "Churchville",
+     "cum_mi": 28.4,
+     "kind": "step",
+     "page": 888
+    },
+    {
+     "name": "Aberdeen",
+     "cum_mi": 34.7,
+     "kind": "step",
+     "page": 888
+    },
+    {
+     "name": "Havre de Grace",
+     "cum_mi": 40.0,
+     "kind": "step",
+     "page": 888
+    },
+    {
+     "name": "Perryville",
+     "cum_mi": 40.9,
+     "kind": "step",
+     "page": 888
+    },
+    {
+     "name": "Principio Furnace",
+     "cum_mi": 43.7,
+     "kind": "step",
+     "page": 888
+    },
+    {
+     "name": "Charlestown",
+     "cum_mi": 47.0,
+     "kind": "step",
+     "page": 888
+    },
+    {
+     "name": "North East",
+     "cum_mi": 50.1,
+     "kind": "step",
+     "page": 888
+    },
+    {
+     "name": "Elkton",
+     "cum_mi": 56.1,
+     "kind": "step",
+     "page": 888,
+     "state": "MD"
+    },
+    {
+     "name": "Newark",
+     "cum_mi": 62.8,
+     "kind": "step",
+     "page": 889,
+     "state": "DE"
+    },
+    {
+     "name": "Wilmington",
+     "cum_mi": 76.6,
+     "kind": "step",
+     "page": 889,
+     "state": "DE"
+    },
+    {
+     "name": "Naaman's-on-the-Delaware",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 889,
+     "note": "printed as a caption between the 83.7 and 84.1 mileages; no mileage of its own"
+    },
+    {
+     "name": "Marcus Hook",
+     "cum_mi": 85.5,
+     "kind": "step",
+     "page": 889,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": false,
+    "segments_tile_total": true,
+    "notes": "Route continues past p889 (last leaf of shard); Wilmington breakpoint for surface segments taken from the step at 76.6."
+   }
+  }
+ ]
+}

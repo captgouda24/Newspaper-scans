@@ -1,0 +1,111 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1915_v_3",
+  "year": 1915,
+  "volume": "Official Automobile Blue Book 1915, vol. 3 (Altoona-Bedford Section)",
+  "pages": [
+   550,
+   551,
+   552
+  ],
+  "leaf_offset": 21,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5 (shard 110 subagent), read from page images",
+  "notes": "Page 551 is an advertisement; page 552 is the Pittsburgh Section index map. Only page 550 has route text."
+ },
+ "routes": [
+  {
+   "route": 534,
+   "continuation": true,
+   "origin": null,
+   "destination": "Harrisburg",
+   "total_mi": null,
+   "reverse_route": null,
+   "notes": "Route number inferred (running header shows 'Route 535', the route whose header is on this page; the continued route is the preceding one, presumably 534, ending at Harrisburg 106.0). Text starts mid-word with '...town 97.1' (place name truncated on the previous page; not recorded).",
+   "places": [
+    {
+     "name": "Lemoyne",
+     "cum_mi": 104.7,
+     "kind": "thru",
+     "page": 550
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 106.0,
+     "kind": "step",
+     "page": 550
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": null,
+    "note": "header not in shard; route number inferred"
+   }
+  },
+  {
+   "route": 535,
+   "origin": "Bedford",
+   "destination": "Altoona",
+   "total_mi": 38.6,
+   "reverse_route": 511,
+   "surface_text": "Via Hollidaysburg. 19 miles macadam; balance fair-to-good dirt road.",
+   "surface_segments": [
+    [
+     0.0,
+     38.6,
+     "19 miles macadam; balance fair-to-good dirt road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bedford",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 550
+    },
+    {
+     "name": "St. Clairsville",
+     "cum_mi": 10.1,
+     "kind": "thru",
+     "page": 550
+    },
+    {
+     "name": "Osterburg",
+     "cum_mi": 11.3,
+     "kind": "step",
+     "page": 550
+    },
+    {
+     "name": "Claysburg",
+     "cum_mi": 20.8,
+     "kind": "step",
+     "page": 550
+    },
+    {
+     "name": "East Freedom",
+     "cum_mi": 25.3,
+     "kind": "step",
+     "page": 550
+    },
+    {
+     "name": "Hollidaysburg",
+     "cum_mi": 31.9,
+     "kind": "step",
+     "page": 550
+    },
+    {
+     "name": "Altoona",
+     "cum_mi": 38.6,
+     "kind": "step",
+     "page": 550
+    }
+   ],
+   "notes": "Cessna Sta. (6.2) omitted as a railroad station. Surface summary gives no order of segments, so one segment used.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  }
+ ]
+}

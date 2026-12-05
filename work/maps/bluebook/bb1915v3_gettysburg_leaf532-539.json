@@ -1,0 +1,440 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1915_v_3",
+  "year": 1915,
+  "volume": "Official Automobile Blue Book 1915, vol. 3 (Gettysburg Section)",
+  "pages": [
+   511,
+   512,
+   513,
+   514,
+   515,
+   516,
+   517,
+   518
+  ],
+  "leaves": [
+   532,
+   533,
+   534,
+   535,
+   536,
+   537,
+   538,
+   539
+  ],
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5, read from page images",
+  "leaf_offset": 21,
+  "notes": "p511-518 = leaves 532-539 (offset 21). p518 is the Altoona-Bedford Section index map (no routes)."
+ },
+ "routes": [
+  {
+   "route": 489,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Baltimore",
+     "cum_mi": 54.4,
+     "kind": "step",
+     "page": 511
+    }
+   ],
+   "continuation": true,
+   "notes": "Continuation of Route 489 (Gettysburg to Baltimore, 54.4 m., header on p510 in shard 95). Final place equals printed total 54.4.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": null,
+    "note": "header not in shard"
+   }
+  },
+  {
+   "route": 491,
+   "origin": "Gettysburg",
+   "destination": "Philadelphia",
+   "total_mi": 118.2,
+   "reverse_route": 271,
+   "surface_text": "Via the Lancaster Pike. Through York and Lancaster. All macadam or stone road, being improved.",
+   "surface_segments": [
+    [
+     0.0,
+     118.2,
+     "All macadam or stone road, being improved"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Gettysburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 511
+    },
+    {
+     "name": "New Oxford",
+     "cum_mi": 9.9,
+     "kind": "step",
+     "page": 511
+    },
+    {
+     "name": "Abbottstown",
+     "cum_mi": 14.1,
+     "kind": "step",
+     "page": 511
+    },
+    {
+     "name": "Thomasville",
+     "cum_mi": 21.8,
+     "kind": "thru",
+     "page": 511
+    },
+    {
+     "name": "York",
+     "cum_mi": 29.0,
+     "kind": "step",
+     "page": 511
+    },
+    {
+     "name": "Hellam",
+     "cum_mi": 36.8,
+     "kind": "thru",
+     "page": 512
+    },
+    {
+     "name": "Wrightsville",
+     "cum_mi": 40.4,
+     "kind": "thru",
+     "page": 512
+    },
+    {
+     "name": "Columbia",
+     "cum_mi": 42.5,
+     "kind": "step",
+     "page": 512
+    },
+    {
+     "name": "Montville",
+     "cum_mi": 46.2,
+     "kind": "thru",
+     "page": 512
+    },
+    {
+     "name": "Lancaster",
+     "cum_mi": 52.9,
+     "kind": "step",
+     "page": 513
+    },
+    {
+     "name": "Paradise",
+     "cum_mi": 62.6,
+     "kind": "thru",
+     "page": 513
+    },
+    {
+     "name": "Sadsburyville",
+     "cum_mi": 75.3,
+     "kind": "step",
+     "page": 513
+    },
+    {
+     "name": "Coatesville",
+     "cum_mi": 78.9,
+     "kind": "step",
+     "page": 513
+    },
+    {
+     "name": "Downingtown",
+     "cum_mi": 85.0,
+     "kind": "step",
+     "page": 513
+    },
+    {
+     "name": "Whitford P. O.",
+     "cum_mi": 88.1,
+     "kind": "thru",
+     "page": 513
+    },
+    {
+     "name": "Malvern",
+     "cum_mi": 95.5,
+     "kind": "step",
+     "page": 513
+    },
+    {
+     "name": "Paoli",
+     "cum_mi": 97.1,
+     "kind": "step",
+     "page": 513
+    },
+    {
+     "name": "Wayne",
+     "cum_mi": 102.6,
+     "kind": "thru",
+     "page": 513
+    },
+    {
+     "name": "Bryn Mawr",
+     "cum_mi": 106.7,
+     "kind": "step",
+     "page": 514
+    },
+    {
+     "name": "Ardmore",
+     "cum_mi": 109.1,
+     "kind": "step",
+     "page": 514
+    },
+    {
+     "name": "Philadelphia",
+     "cum_mi": 118.2,
+     "kind": "step",
+     "page": 514
+    }
+   ],
+   "notes": "Omitted stations: Exton Sta. 89.5, Greentree Sta. 96.1, Berwyn Sta., Bala Sta. 111.8.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 492,
+   "origin": "Gettysburg",
+   "destination": "Reading",
+   "total_mi": 88.5,
+   "reverse_route": 403,
+   "surface_text": "Via York, Lancaster and Ephrata. Mostly fair-to-good macadam and pike. Descriptive outline in Route 403.",
+   "surface_segments": [
+    [
+     0.0,
+     88.5,
+     "Mostly fair-to-good macadam and pike"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Gettysburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 515
+    },
+    {
+     "name": "Lancaster",
+     "cum_mi": 52.9,
+     "kind": "step",
+     "page": 515,
+     "via_other_route": true,
+     "note": "Follow Route 491 to Lancaster"
+    },
+    {
+     "name": "Mechanicsburg",
+     "cum_mi": 60.3,
+     "kind": "step",
+     "page": 515
+    },
+    {
+     "name": "Earlville",
+     "cum_mi": 63.4,
+     "kind": "thru",
+     "page": 515
+    },
+    {
+     "name": "Brownstown",
+     "cum_mi": 64.1,
+     "kind": "thru",
+     "page": 515
+    },
+    {
+     "name": "Akron",
+     "cum_mi": 66.5,
+     "kind": "thru",
+     "page": 515
+    },
+    {
+     "name": "Ephrata",
+     "cum_mi": 68.9,
+     "kind": "step",
+     "page": 515
+    },
+    {
+     "name": "Stevens",
+     "cum_mi": 72.0,
+     "kind": "thru",
+     "page": 515
+    },
+    {
+     "name": "Denver",
+     "cum_mi": 73.7,
+     "kind": "step",
+     "page": 515
+    },
+    {
+     "name": "Reinholds",
+     "cum_mi": 76.5,
+     "kind": "step",
+     "page": 515,
+     "note": "printed 'Reinholds, P. O.'"
+    },
+    {
+     "name": "Fritztown",
+     "cum_mi": 80.2,
+     "kind": "thru",
+     "page": 515
+    },
+    {
+     "name": "Reading",
+     "cum_mi": 88.5,
+     "kind": "step",
+     "page": 516
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 493,
+   "origin": "Downingtown",
+   "destination": "Philadelphia",
+   "total_mi": 31.5,
+   "reverse_route": null,
+   "surface_text": "Via West Chester. Following the West Chester Pike most of the way. A more direct connection between West Chester and Philadelphia, but not quite so good as Route 273R via Paoli.",
+   "surface_segments": [
+    [
+     0.0,
+     31.5,
+     "Following the West Chester Pike most of the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Downingtown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 516
+    },
+    {
+     "name": "West Chester",
+     "cum_mi": 7.4,
+     "kind": "step",
+     "page": 516
+    },
+    {
+     "name": "Edgemont",
+     "cum_mi": 15.8,
+     "kind": "thru",
+     "page": 516
+    },
+    {
+     "name": "Newtown Square",
+     "cum_mi": 18.7,
+     "kind": "step",
+     "page": 516
+    },
+    {
+     "name": "Llanerch",
+     "cum_mi": 24.4,
+     "kind": "thru",
+     "page": 516
+    },
+    {
+     "name": "Philadelphia",
+     "cum_mi": 31.5,
+     "kind": "step",
+     "page": 516
+    }
+   ],
+   "notes": "Reverse route printed as 'No. 270A' (non-integer; reverse_route set null).",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   },
+   "reverse_route_printed": "270A"
+  },
+  {
+   "route": 498,
+   "origin": "Gettysburg",
+   "destination": "Harrisburg",
+   "total_mi": 37.1,
+   "reverse_route": 457,
+   "surface_text": "This is now the best and shortest way to Harrisburg. Good gravel and dirt road, greatly improved during the last few years.",
+   "surface_segments": [
+    [
+     0.0,
+     37.1,
+     "Good gravel and dirt road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Gettysburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 516
+    },
+    {
+     "name": "Heidlersburg",
+     "cum_mi": 9.3,
+     "kind": "thru",
+     "page": 516
+    },
+    {
+     "name": "York Springs",
+     "cum_mi": 13.5,
+     "kind": "thru",
+     "page": 516,
+     "note": "'outskirts of York Springs'"
+    },
+    {
+     "name": "Clear Spring",
+     "cum_mi": 18.2,
+     "kind": "step",
+     "page": 517
+    },
+    {
+     "name": "Dillsburg",
+     "cum_mi": 22.2,
+     "kind": "step",
+     "page": 517
+    },
+    {
+     "name": "Shepherdstown P. O.",
+     "cum_mi": 27.3,
+     "kind": "thru",
+     "page": 517
+    },
+    {
+     "name": "Shiremanstown",
+     "cum_mi": 31.6,
+     "kind": "step",
+     "page": 517
+    },
+    {
+     "name": "Camp Hill",
+     "cum_mi": 34.4,
+     "kind": "thru",
+     "page": 517
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 37.1,
+     "kind": "step",
+     "page": 517
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  }
+ ]
+}

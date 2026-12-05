@@ -1,0 +1,390 @@
+{
+ "source": {
+  "ia_id": "baskes_gv1024_a92_1910_vol_3",
+  "year": 1910,
+  "volume": "Official Automobile Blue Book 1910, vol. 3",
+  "pages": [
+   510,
+   511,
+   512,
+   513,
+   514,
+   515
+  ],
+  "leaf_offset": 7,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5"
+ },
+ "routes": [
+  {
+   "route": 383,
+   "origin": "Elmira",
+   "destination": "Williamsport",
+   "total_mi": 75.0,
+   "reverse_route": null,
+   "surface_text": "Via Southport, N. Y., Gillett, Columbia Cross-roads, TROY, CANTON, Roaring Branch and Coogan Valley station, Pa. Variable roads\u2014a few stretches of macadam; frequent grades and occasionally a narrow stretch along foothills, where careful driving is required. Many dangerous RR. crossings.",
+   "surface_segments": [
+    [
+     0.0,
+     75.0,
+     "Variable roads\u2014a few stretches of macadam; frequent grades and occasionally a narrow stretch along foothills, where careful driving is required"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Elmira",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 510,
+     "state": "N. Y."
+    },
+    {
+     "name": "Southport",
+     "cum_mi": 2.2,
+     "kind": "step",
+     "page": 510
+    },
+    {
+     "name": "Gillett",
+     "cum_mi": 11.4,
+     "kind": "step",
+     "page": 510
+    },
+    {
+     "name": "Columbia Cross-Roads",
+     "cum_mi": 20.0,
+     "kind": "step",
+     "page": 510
+    },
+    {
+     "name": "Troy",
+     "cum_mi": 24.3,
+     "kind": "step",
+     "page": 510
+    },
+    {
+     "name": "Canton",
+     "cum_mi": 34.8,
+     "kind": "step",
+     "page": 510
+    },
+    {
+     "name": "Roaring Branch",
+     "cum_mi": 44.8,
+     "kind": "step",
+     "page": 510,
+     "note": "'End of road at Roaring Branch village'"
+    },
+    {
+     "name": "Ralston",
+     "cum_mi": 49.1,
+     "kind": "step",
+     "page": 511
+    },
+    {
+     "name": "Williamsport",
+     "cum_mi": 75.0,
+     "kind": "step",
+     "page": 511
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Header total printed as '75 m.'. Stations omitted: Fassett's, Canton station, Grover, Bodine, Trout Run, Powy's, Coogan Valley. Bodine village only reached by a side road (not passed)."
+   }
+  },
+  {
+   "route": 385,
+   "origin": "Williamsport",
+   "destination": "Eaglesmere",
+   "total_mi": 36.3,
+   "reverse_route": 386,
+   "surface_text": "Via MONTOURSVILLE to Halls Station, where left turn is made, thence through Picture Rocks (village), Tivoli and Muncy Valley. Macadam to Montoursville\u2014dirt beyond\u2014a picturesque and interesting route, with many curves, several steep ascents and descents, and frequent dangerous RR. crossings.",
+   "surface_segments": [
+    [
+     0.0,
+     4.6,
+     "Macadam"
+    ],
+    [
+     4.6,
+     36.3,
+     "dirt"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 512,
+     "state": "Penna."
+    },
+    {
+     "name": "Montoursville",
+     "cum_mi": 4.6,
+     "kind": "step",
+     "page": 512
+    },
+    {
+     "name": "Picture Rocks",
+     "cum_mi": 18.1,
+     "kind": "step",
+     "page": 512
+    },
+    {
+     "name": "Tivoli",
+     "cum_mi": 20.3,
+     "kind": "step",
+     "page": 512
+    },
+    {
+     "name": "Muncy Valley",
+     "cum_mi": 29.6,
+     "kind": "step",
+     "page": 512
+    },
+    {
+     "name": "Eaglesmere",
+     "cum_mi": 36.3,
+     "kind": "step",
+     "page": 513
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Halls station omitted. Hughesville not entered ('4-corners (just outside of Hughesville)' at 15.7), so omitted; Sonestown and Forksville only named as destinations of side roads."
+   }
+  },
+  {
+   "route": 386,
+   "origin": "Eaglesmere",
+   "destination": "Williamsport",
+   "total_mi": 36.3,
+   "reverse_route": 385,
+   "surface_text": "",
+   "places": [
+    {
+     "name": "Eaglesmere",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 513
+    },
+    {
+     "name": "Muncy Valley",
+     "cum_mi": 6.7,
+     "kind": "step",
+     "page": 513
+    },
+    {
+     "name": "Tivoli",
+     "cum_mi": 16.0,
+     "kind": "step",
+     "page": 513
+    },
+    {
+     "name": "Picture Rocks",
+     "cum_mi": 18.2,
+     "kind": "step",
+     "page": 513
+    },
+    {
+     "name": "Montoursville",
+     "cum_mi": 31.7,
+     "kind": "step",
+     "page": 514
+    },
+    {
+     "name": "Williamsport",
+     "cum_mi": 36.3,
+     "kind": "step",
+     "page": 514,
+     "state": "Pa."
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": null,
+    "notes": "No surface summary printed. Halls station omitted. 'now on the route which comes up from Harrisburg through Muncy' (pp.513-514) describes the joined route, Muncy not passed on this route; omitted."
+   }
+  },
+  {
+   "route": 388,
+   "origin": "Williamsport",
+   "destination": "Wellsboro",
+   "total_mi": 58.0,
+   "reverse_route": null,
+   "surface_text": "",
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 514
+    },
+    {
+     "name": "Buttonwood",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 514,
+     "note": "approximate directions, no mileage"
+    },
+    {
+     "name": "Liberty",
+     "cum_mi": 28.0,
+     "kind": "thru",
+     "page": 514,
+     "note": "approximate ('28 miles')"
+    },
+    {
+     "name": "Nauvoe",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 514,
+     "note": "approximate directions, no mileage"
+    },
+    {
+     "name": "Morris",
+     "cum_mi": 38.0,
+     "kind": "step",
+     "page": 515,
+     "note": "'38 miles from Williamsport' (approximate)"
+    },
+    {
+     "name": "Antrim",
+     "cum_mi": 42.0,
+     "kind": "thru",
+     "page": 515,
+     "note": "approximate"
+    },
+    {
+     "name": "Brownlee",
+     "cum_mi": 49.0,
+     "kind": "thru",
+     "page": 515,
+     "note": "approximate"
+    },
+    {
+     "name": "Round Top",
+     "cum_mi": 51.0,
+     "kind": "thru",
+     "page": 515,
+     "note": "approximate"
+    },
+    {
+     "name": "Wellsboro",
+     "cum_mi": 58.0,
+     "kind": "step",
+     "page": 515,
+     "note": "'58 miles from Williamsport' (approximate)"
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": null,
+    "notes": "Header total '58 m.'. Odometer mileage ends at 15.0 (Trout Run station); balance is 'very general directions and approximate distances'. No surface summary; header paragraph is not about surface. Coogan Valley, Powy's, Trout Run stations omitted."
+   }
+  },
+  {
+   "route": 390,
+   "origin": "Williamsport",
+   "destination": "Bellefonte",
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "",
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 515
+    },
+    {
+     "name": "Newberry",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 515
+    },
+    {
+     "name": "Linden",
+     "cum_mi": 7.0,
+     "kind": "thru",
+     "page": 515
+    },
+    {
+     "name": "Jersey Shore",
+     "cum_mi": 15.0,
+     "kind": "thru",
+     "page": 515
+    },
+    {
+     "name": "Charlton",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 515
+    },
+    {
+     "name": "Lock Haven",
+     "cum_mi": 28.0,
+     "kind": "thru",
+     "page": 515
+    },
+    {
+     "name": "Flemington",
+     "cum_mi": 30.0,
+     "kind": "thru",
+     "page": 515
+    },
+    {
+     "name": "Mill Hall",
+     "cum_mi": 32.0,
+     "kind": "thru",
+     "page": 515
+    },
+    {
+     "name": "Lamar",
+     "cum_mi": 40.0,
+     "kind": "thru",
+     "page": 515
+    },
+    {
+     "name": "Nittany",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 515
+    },
+    {
+     "name": "Hublersburg",
+     "cum_mi": 48.0,
+     "kind": "thru",
+     "page": 515
+    },
+    {
+     "name": "Zion",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 515
+    },
+    {
+     "name": "Bellefonte",
+     "cum_mi": null,
+     "kind": "step",
+     "page": 515,
+     "note": "no total mileage printed"
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": null,
+    "segments_tile_total": null,
+    "notes": "'Contributed notes. Not covered by the Blue Book car.' No header total, no step table; places from running prose with whole-mile figures; null where none printed."
+   }
+  }
+ ]
+}
