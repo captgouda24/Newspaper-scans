@@ -2,6 +2,41 @@
 
 Milestone 1 (research and plan). Written 2026-12-05 on branch `claude/census-manufactures`. Below, "checked" means I read the primary page or file. "Not checked" means I only saw a search snippet, or the page refused automated access.
 
+## 0. Update 2026-12-05: the Hornbeck data is the priority, and the newspapers may go back to 1865
+
+The owner confirmed that cmfdata.org (section 1A) is the release that matters, and said the newspaper window will be extended back to at least the end of the Civil War, depending on resources. That changes the assessment. **The 1870 and 1880 censuses fall inside the extended window, and 1860 would too if the newspapers go back further.** Section 2's conclusion that there is "no firm-level link in our window" applies only to 1900–1922.
+
+**Full release archived.** HF `census_manufactures/cmfdata/all_data.zip` holds 44 MB zipped, 455 MB unzipped, 16 CSVs (sha256 `d9b8bf85…`).
+
+**Counts for our candidate states** (establishments; flour-mill counts by `ind_detailed` in brackets):
+
+| | DE | MD | VA | PA | NJ |
+|---|---|---|---|---|---|
+| 1850 | 506 (58) | 3,911 (383) | 4,916 (1,155) | 22,172 (2,570) | 4,389 (403) |
+| 1860 | 519 (65) | 3,171 (409) | 5,406 (1,354) | 20,994 (1,974) | 4,226 (390) |
+| 1870 | 745 (97) | **0** (schedules lost) | 5,803 (1,504) | 32,534 (2,634) | 6,889 (522) |
+| 1880 general | 508 | 5,279 | 2,982 | 20,001 | 5,617 |
+| 1880 SS7 flour mills | 81 | 522 | 1,362 | 2,838 | 468 |
+
+The 1880 flour mills sit in special schedule SS7, not the general schedule.
+
+**What the extension makes possible:**
+1. **Mill-gate and input prices, county by county.** The 1850–1870 records list each material and product with quantity, unit and value. In a Kent County DE mill in 1870, for example, wheat costs about $1.40 a bushel and flour sells for about $8 a barrel. The 1880 SS7 schedule has barrels of flour and bushels of wheat with their values. Together these give producer prices at the origin to set against retail and market prices in the newspapers in the same year. That is the price-gap design, with directly observed origin prices, which is rare.
+2. **Firm-name links.** Matching on firm name plus county plus industry can connect the 1870 and 1880 establishments to newspaper advertisers of the 1865–1885 period (mills, lumber yards, foundries, carriage makers) and to Dun Reference Books from the same years. The Dun branch currently covers 1900–1924; the Reference Books go back to the 1860s, so that branch would need extending. The Hornbeck team already linked mills across census years by hand on name, industry and location, which shows such matches are feasible.
+   - Expected reliability: good for distinctive names in small counties; poor for common names and in cities.
+   - Names are transcribed as written ("Reed John", sometimes "James Evans"), so they need normalising.
+3. **Railroad-era trade costs.** 1865–1885 is the main period of railroad expansion. Combined with the transport maps (`claude/maps`) and freight rates (`claude/freight-rates`), we can ask how price gaps between producing and consuming counties changed as rail arrived. That suits Delaware and Virginia, which are complete in every census year.
+
+**Caveats:**
+- The transcriptions are noisy: "?" in value fields, products mislabelled (one flour mill lists "wool"), and units in free text. Unit prices need range checks and a hand-checked sample against the manuscript images, which the `file_name` field identifies.
+- Maryland 1870 is missing.
+- Each census covers a June-to-May reference year, so newspaper prices should be matched to that year (for example June 1869 to May 1870).
+
+**Recommended next step (not started; waiting for the owner).**
+1. Build county-by-product unit-value tables (flour, meal, lumber, and the matching inputs) for DE, MD, VA, PA and NJ for 1850–1880, with validation.
+2. Check how well Chronicling America covers 1865–1885 for the study regions; `data/raw/ca_title_5yr_issues.csv` currently starts in 1895.
+3. Run a 50-firm pilot matching 1870 DE establishments to newspaper ads.
+
 ## 1. What exists
 
 ### A. Historical Census of Manufactures microdata, 1850–1880 (cmfdata.org). Most likely what "recently digitized" means.
