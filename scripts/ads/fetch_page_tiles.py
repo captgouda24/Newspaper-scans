@@ -73,6 +73,37 @@ def resolve_service(base):
     return None, None, "fetch failed"
 
 
+def resolve_issue(page, out):
+    """Look up an issue on loc.gov (one request per issue, cached in OUTDIR/_issues.json) and return
+    (iiif service of page 1, number of pages in the issue). Pages of an issue are consecutive image files."""
+    key = f"{page['lccn']}/{page['pub_date']}/ed-{page.get('edition') or 1}"
+    cache_p = os.path.join(out, "_issues.json")
+    cache = json.load(open(cache_p)) if os.path.exists(cache_p) else {}
+    if key not in cache:
+        d = get(f"https://www.loc.gov/resource/{key}/?sp=1&fo=json", as_json=True)
+        res = (d or {}).get("resource") or {}
+        img = res.get("image") or ""
+        m = re.match(r"(https://tile\.loc\.gov/image-services/iiif/[^/]+)", img)
+        cache[key] = {"page1": m.group(1) if m else None, "n_pages": int(res.get("segment_count") or 0) or None}
+        json.dump(cache, open(cache_p, "w"), indent=1)
+    return cache[key]["page1"], cache[key]["n_pages"]
+
+
+def page_service(page, out):
+    """The page's IIIF service: from loc.gov's issue record when the params ask for it (resolve: true) or give none,
+    else the iiif_base in params. Returns (base, note); base None means the page does not exist or the lookup failed."""
+    if page.get("iiif_base") and not page.get("resolve"):
+        return page["iiif_base"], ""
+    first, n = resolve_issue(page, out)
+    seq = int(page["page_seq"])
+    if not first:
+        return page.get("iiif_base"), "issue lookup on loc.gov failed; using the estimated image address from params"
+    if n and seq > n:
+        return None, f"the issue has only {n} pages on loc.gov: page {seq} does not exist"
+    m = re.match(r"(.*:)(\d{4})$", first)
+    return f"{m.group(1)}{int(m.group(2)) + seq - 1:04d}", (f"issue has {n} pages on loc.gov" if n else "")
+
+
 def n_tiles(native, limit):
     n = 1
     while native / (n - (n - 1) * OVERLAP) > limit:
@@ -213,7 +244,8 @@ def main():
         if os.path.exists(meta_path):
             m = json.load(open(meta_path)); svc, dims = m["service"], tuple(m["native_size"])
         else:
-            svc, dims, note = resolve_service(page_by_id(P, pid)["iiif_base"])
+            base, _ = page_service(page_by_id(P, pid), out)
+            svc, dims, note = resolve_service(base) if base else (None, None, "")
             if not svc:
                 print("FAILED"); return
         n = max([int(f[4:-4]) for f in os.listdir(pdir) if re.fullmatch(r"zoom\d+\.jpg", f)], default=0) + 1
@@ -238,7 +270,9 @@ def main():
             ovp = os.path.join(pdir, "overview.jpg")
             if os.path.exists(ovp):
                 index[pid] = "ok"; print(f"{pid}: overview already fetched"); continue
-            svc, dims, note = resolve_service(p["iiif_base"])
+            base, inote = page_service(p, out)
+            svc, dims, note = resolve_service(base) if base else (None, None, inote)
+            note = "; ".join(x for x in (inote, note) if x) if base else inote
             ok = bool(svc) and overview(svc, ovp)
             if svc:
                 json.dump({"page_id": pid, "service": svc, "native_size": list(dims), "note": note, "complete": False,
@@ -249,9 +283,11 @@ def main():
         meta_path = os.path.join(pdir, "tiles.json")
         if os.path.exists(meta_path) and json.load(open(meta_path)).get("complete"):
             index[pid] = "ok"; print(f"{pid}: already fetched"); continue
-        svc, dims, note = resolve_service(p["iiif_base"])
+        base, inote = page_service(p, out)
+        svc, dims, note = resolve_service(base) if base else (None, None, inote)
+        note = "; ".join(x for x in (inote, note) if x) if base else inote
         if not svc:
-            index[pid] = "fetch_failed"; print(f"{pid}: FAILED (info.json)"); continue
+            index[pid] = "fetch_failed"; print(f"{pid}: FAILED ({note or 'info.json'})"); continue
         W, H = dims
         limit = MAX_PX / min_scale
         nc, nr = grid if grid else (n_tiles(W, limit), n_tiles(H, limit))

@@ -175,8 +175,12 @@ def person_units(done, tasks):
                         u["ads"] += 1
                     its = x.get("items") or []
                     u["items"] += len(its); u["priced_items"] += sum(1 for i in its if isinstance(i, dict) and i.get("priced"))
-                if r.get("issue_n_pages") and r.get("lccn"):
-                    issue_pages[(r["lccn"], r.get("pub_date"), str(r.get("edition") or 1))] = int(r["issue_n_pages"])
+            prm = read_json(WT / "tasks" / "params" / f"{tid}.json") or {}
+            for x in prm.get("pages") or []:          # whole-page tasks: every page in params counts once finished
+                if x.get("issue_n_pages"):
+                    iss = (x["lccn"], x["pub_date"], str(x.get("edition") or 1))
+                    issue_pages[iss] = int(x["issue_n_pages"])
+                    pages_done.setdefault(iss, set()).add((who, str(x["page_seq"])))
         elif typ == "market_tables":
             # One task is one whole issue: every page checked, so the issue is complete.
             prm = read_json(WT / "tasks" / "params" / f"{tid}.json") or {}
