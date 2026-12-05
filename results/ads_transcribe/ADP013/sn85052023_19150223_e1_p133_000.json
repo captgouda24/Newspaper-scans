@@ -1,0 +1,29 @@
+{
+ "schema": "ads_transcribe/v1",
+ "ad_id": "sn85052023_19150223_e1_p133_000",
+ "lccn": "sn85052023",
+ "pub_date": "1915-02-23",
+ "page_seq": 133,
+ "legible": "yes",
+ "cut_off": true,
+ "ad_kind": "services",
+ "contains_market_table": true,
+ "has_prices": false,
+ "advertiser": {
+  "name": "Danville Tobacco Warehouse Co. (Incorporated)",
+  "address_text": "Walnut Street",
+  "town": "Danville",
+  "state": "KY",
+  "branch_or_chain": false,
+  "phone_text": "No. 223"
+ },
+ "sale_dates_text": null,
+ "items": [],
+ "rates": [],
+ "notes": "Loose-leaf tobacco auction warehouse ad. It reports prices realized for growers' tobacco ('235 Pounds at $42.00 per Hundred', 'over $40.00 per hundred', and a table of 9 sellers with county, lbs, gross $ and average, e.g. Scott & Scott, Jessamine, 6030 lbs, $1,421.22, average $23.57). These are market/auction prices received by sellers, not goods offered for sale, so they are NOT itemized; contains_market_table=true so the market-table task can pick them up. Ambiguity: method pairs market tables with not_an_ad, but this box is clearly an ad, so ad_kind=services. Bottom line (officers, address) cut by box edge. Free white burley seed offered.",
+ "transcriber": {
+  "who": "Claude pilot B",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

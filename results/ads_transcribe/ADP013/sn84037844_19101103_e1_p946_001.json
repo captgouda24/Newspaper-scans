@@ -1,0 +1,46 @@
+{
+ "schema": "ads_transcribe/v1",
+ "ad_id": "sn84037844_19101103_e1_p946_001",
+ "lccn": "sn84037844",
+ "pub_date": "1910-11-03",
+ "page_seq": 946,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "The Globe (Will Evnitz, Prop.)",
+  "address_text": "Pike St. Opposite Post Office",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "men's and young men's suits and overcoats ... $10 to $20 Values",
+   "product": "suits and overcoats, men's",
+   "brand": null,
+   "branded": false,
+   "price_text": "$10 to $20",
+   "price_cents": 1000,
+   "price_high_cents": 2000,
+   "is_range": true,
+   "qty_for_price": 1,
+   "unit": "suit",
+   "size_text": null,
+   "regular_price_cents": 1250,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Single range for suits and overcoats together. 'for which you will pay elsewhere from $12.50 to $25.00' - regular_price_cents set to low end 1250 (schema has no regular-price high field; high end $25.00).",
+ "transcriber": {
+  "who": "Claude pilot B",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

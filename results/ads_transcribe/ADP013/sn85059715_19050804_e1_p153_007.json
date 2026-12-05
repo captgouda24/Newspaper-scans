@@ -1,0 +1,29 @@
+{
+ "schema": "ads_transcribe/v1",
+ "ad_id": "sn85059715_19050804_e1_p153_007",
+ "lccn": "sn85059715",
+ "pub_date": "1905-08-04",
+ "page_seq": 153,
+ "legible": "no",
+ "cut_off": false,
+ "ad_kind": "other",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": null,
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [],
+ "rates": [],
+ "notes": "fetch failed (HTTP 404 from tile.loc.gov for both info.json and the region; IIIF id uses batch_wvu_farmer_ver01, possibly a renamed batch). ad_kind unknown; 'other' used as placeholder.",
+ "transcriber": {
+  "who": "Claude pilot B",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

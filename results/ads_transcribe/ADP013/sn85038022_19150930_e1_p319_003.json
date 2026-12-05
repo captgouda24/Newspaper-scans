@@ -1,0 +1,46 @@
+{
+ "schema": "ads_transcribe/v1",
+ "ad_id": "sn85038022_19150930_e1_p319_003",
+ "lccn": "sn85038022",
+ "pub_date": "1915-09-30",
+ "page_seq": 319,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Merz Bros.",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Queen Quality Shoes ... $3.50 to $5",
+   "product": "shoes, women's",
+   "brand": "Queen Quality",
+   "branded": true,
+   "price_text": "$3.50 to $5",
+   "price_cents": 350,
+   "price_high_cents": 500,
+   "is_range": true,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Also advertises shoe repair ('The Shoe Hospital', Goodyear Welt repairing), unpriced. Unit not printed, so unit=each per method (price is per pair of shoes).",
+ "transcriber": {
+  "who": "Claude pilot B",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

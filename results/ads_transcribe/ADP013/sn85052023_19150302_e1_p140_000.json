@@ -1,0 +1,78 @@
+{
+ "schema": "ads_transcribe/v1",
+ "ad_id": "sn85052023_19150302_e1_p140_000",
+ "lccn": "sn85052023",
+ "pub_date": "1915-03-02",
+ "page_seq": 140,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Severance & Son",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": "You must come by Monday, March 8th",
+ "items": [
+  {
+   "text": "Tailored Suits at $2.50 or $5",
+   "product": "suit, tailored",
+   "brand": null,
+   "branded": false,
+   "price_text": "$2.50",
+   "price_cents": 250,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Tailored Suits at $2.50 or $5",
+   "product": "suit, tailored",
+   "brand": null,
+   "branded": false,
+   "price_text": "$5",
+   "price_cents": 500,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "or a Dress at $2.50",
+   "product": "dress",
+   "brand": null,
+   "branded": false,
+   "price_text": "$2.50",
+   "price_cents": 250,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Suits recorded as two price points ($2.50 or $5), not a range.",
+ "transcriber": {
+  "who": "Claude pilot B",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

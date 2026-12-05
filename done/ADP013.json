@@ -1,0 +1,11 @@
+{
+ "task_id": "ADP013",
+ "type": "ads_transcribe",
+ "who": "Claude pilot B",
+ "claimed_at": "2026-12-05T17:10:30.612838+00:00",
+ "done_at": "2026-12-05T17:39:23.744464+00:00",
+ "session": "a9f684a2-a7d3-5f12-973a-c626433ac8e8",
+ "main_commit": "86e938819c33768f6311b5a63d1064af2be69e1e",
+ "items": 25,
+ "notes": "Schema v1 (claimed before v2; finished under v1 per coordinator). 3 fetch failures: sn85059715_19050804/19051114/19101201 - HTTP 404 on IIIF ids with batch_wvu_farmer_ver01 (renamed batch?); recorded legible=no, ad_kind other. Re-fetched all crops after the fetch_crops upscaling fix; earlier blurred crops only affected small ads, which were transcribed from native-resolution crops. Stiers & Co: 4 shoe 'they were $?.xx' prices smeared even at native res - regular_price null. Danville Tobacco Warehouse ad (19150223) has a table of auction sale averages: not itemized, contains_market_table=true but ad_kind=services (method pairs market tables with not_an_ad; this is clearly an ad). Box 86069117_19000213 holds two ads (Davis millinery + cut-off funeral directors). Ohio Valley Exposition (German) admissions recorded as items. Shoes/hose unit 'each' since unit not printed. Params 'region' field disagrees with paper place for some ads (e.g. Newark NJ ad says region Harrisburg PA)."
+}
