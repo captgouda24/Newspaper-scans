@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn88065731_19200219_e1_p179_010",
+ "lccn": "sn88065731",
+ "pub_date": "1920-02-19",
+ "page_seq": 179,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "bank_finance",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Poe & Davies",
+  "address_text": "Equitable Building",
+  "town": "Baltimore",
+  "state": "Md.",
+  "branch_or_chain": false,
+  "phone_text": "St- Paul 6197, 6198, 6199, 9366, 9367"
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Central Teresa Sugar Company Eight Per Cent Convertible and Participating Preferred Stock",
+   "product": "preferred stock, central teresa sugar company",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "Eight Per Cent",
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Send for descriptive circular.",
+   "product": "descriptive circular",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Securities: 8% dividend recorded as a rate (priced, price_cents null, unit other) per interpretations note. Issuer name kept in product, brand null. Circular offered on request (no price stated) recorded unpriced.",
+ "transcriber": {
+  "who": "Claude pilot J",
+  "model_note": "Claude Opus 5.5 (claude-opus-5-5)",
+  "zoom_used": false
+ }
+}

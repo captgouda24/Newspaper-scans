@@ -1,0 +1,47 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn87060165_19050720_e1_p472_023",
+ "lccn": "sn87060165",
+ "pub_date": "1905-07-20",
+ "page_seq": 472,
+ "legible": "yes",
+ "cut_off": true,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "G. Frank Timberlake & Co.",
+  "address_text": null,
+  "town": "Fredericksburg",
+  "state": "Va.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Linen collars, all pure linen and four ply ... 49 Cents Per Dozen",
+   "product": "collars, linen, four ply",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "49 Cents Per Dozen",
+   "price_cents": 49,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "doz",
+   "size_text": null,
+   "regular_price_cents": 150,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "'Sold the world over at $1 50 per dozen' -> regular_price_cents 150. Top line of the upper-left corner slogan is clipped by the box (no prices affected).",
+ "transcriber": {
+  "who": "Claude pilot J",
+  "model_note": "Claude Opus 5.5 (claude-opus-5-5)",
+  "zoom_used": false
+ }
+}

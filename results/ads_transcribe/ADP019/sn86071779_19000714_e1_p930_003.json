@@ -1,0 +1,47 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn86071779_19000714_e1_p930_003",
+ "lccn": "sn86071779",
+ "pub_date": "1900-07-14",
+ "page_seq": 930,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Ames, Brownley & Hornthal",
+  "address_text": "The Monticello Corner.",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "25c. and 35c. Organdies 10c. per yard!",
+   "product": "organdies, french, flowered",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "10c. per yard",
+   "price_cents": 10,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "yd",
+   "size_text": null,
+   "regular_price_cents": 25,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Former qualities '25c. and 35c.' -> regular_price_cents 25 (low end).",
+ "transcriber": {
+  "who": "Claude pilot J",
+  "model_note": "Claude Opus 5.5 (claude-opus-5-5)",
+  "zoom_used": false
+ }
+}

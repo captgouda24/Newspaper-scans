@@ -1,0 +1,11 @@
+{
+ "task_id": "ADP019",
+ "type": "ads_transcribe",
+ "who": "Claude pilot J",
+ "claimed_at": "2026-12-05T18:11:11.651277+00:00",
+ "done_at": "2026-12-05T18:18:55.195944+00:00",
+ "session": "a9f684a2-a7d3-5f12-973a-c626433ac8e8",
+ "main_commit": "73e9d67e080d8f9211e27e989d7dd10d1a243088",
+ "items": 25,
+ "notes": "All 25 crops fetched. Validator: 0 errors; 4 warnings on Boston Variety Store prices printed with a space for the decimal ('$5 50','$2 85'), checked in image and kept as 550/285. Rental lists (W.H.H. Trice + Byrd, Baldwin; 2 ads in one box): rents have no printed period, so unit null; several final digits broken in print -> '?' with price_cents null; Va Beach cottage $425.00 (likely seasonal). Todd Furniture: '$750 and $8.00 rockers at $5.00 and $5.50' - first former price lacks its decimal point, so regular left null. 'Never sold for less than $1.25' and 'made to sell for $5.00' and 'sold up to $1.75' treated as regular prices (D rule). Shared prices across products split per product (D). Street car fare to the fair grounds recorded as a passenger rate, mode interurban. Stock ad: 8% dividend as priced item, price null, unit other. Typewriter 'saving $25 to $50' recorded as discount_text only. Rental 'three months for $5.00' -> qty 3, unit month. Conditional free admission (lucky button) -> unpriced, condition in discount_text. Largest prices re-checked at zoom."
+}

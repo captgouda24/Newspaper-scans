@@ -1,0 +1,78 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn86071779_19000930_e1_p361_005",
+ "lccn": "sn86071779",
+ "pub_date": "1900-09-30",
+ "page_seq": 361,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "entertainment",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "The Virginia State Fair",
+  "address_text": "W. E. Dillion, Secretary, 241 Holt street",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": "October 2, 3, 4 and 5, 1900.",
+ "items": [
+  {
+   "text": "General Admission to grounds, 50 cents.",
+   "product": "fair admission, general",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "50 cents",
+   "price_cents": 50,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Children, under 12 years old 25 cents.",
+   "product": "fair admission, children under 12",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "25 cents",
+   "price_cents": 25,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [
+  {
+   "text": "Street Cars run direct to the grounds ... at the small price of 5 cents.",
+   "mode": "interurban",
+   "kind": "passenger",
+   "origin": null,
+   "destination": "the grounds",
+   "commodity": null,
+   "rate_text": "5 cents",
+   "rate_cents": 5,
+   "unit": "per_trip",
+   "round_trip": false,
+   "valid_text": null
+  }
+ ],
+ "notes": "Street car fare to the fair grounds recorded as a passenger rate with mode interurban (street railway; no exact mode in list). Top shows tail of a heading above ('OTHER LOCAL ON PAGE 5'); bottom edge shows a fragment of the next item.",
+ "transcriber": {
+  "who": "Claude pilot J",
+  "model_note": "Claude Opus 5.5 (claude-opus-5-5)",
+  "zoom_used": false
+ }
+}

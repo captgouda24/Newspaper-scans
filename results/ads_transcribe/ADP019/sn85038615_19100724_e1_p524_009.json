@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn85038615_19100724_e1_p524_009",
+ "lccn": "sn85038615",
+ "pub_date": "1910-07-24",
+ "page_seq": 524,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "American Writing Machine Co.",
+  "address_text": "605 East Main Street",
+  "town": "Richmond",
+  "state": "Va.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "An \"American\" Rebuilt Typewriter",
+   "product": "typewriter, rebuilt",
+   "brand": "American",
+   "branded": true,
+   "priced": true,
+   "price_text": "Represents a $25.00 to $50.00 Saving; delivered at one-half to three-fourths of its original cost",
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": "$25.00 to $50.00 Saving; one-half to three-fourths of its original cost",
+   "legible": "yes"
+  },
+  {
+   "text": "We rent all makes of Typewriters three months for $5.00",
+   "product": "typewriter rental",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "three months for $5.00",
+   "price_cents": 500,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 3,
+   "unit": "month",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Typewriter: only a saving ($25-$50) and fraction of original cost printed; recorded as discount_text, price null. Rental: $5.00 for three months -> qty 3, unit month.",
+ "transcriber": {
+  "who": "Claude pilot J",
+  "model_note": "Claude Opus 5.5 (claude-opus-5-5)",
+  "zoom_used": false
+ }
+}
