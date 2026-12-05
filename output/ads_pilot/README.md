@@ -28,7 +28,7 @@ It only reads `queue-state`. The page template is `scripts/ads/review/review_tem
 
 - **Seed** 20261207, **100 ads**.
 - **Frame:** all finished pilot ads except those whose image could not be fetched (no image to check against).
-- **Certainty stratum:** every ad with transport rates (10 ads now), weight 1.
+- **Certainty stratum:** every ad with transport rates (10 ads), weight 1.
 - **Other ads:** priced ads (`has_prices`) are stratified by year x kind group (retail; services; bank_finance;
   patent medicine + manufacturer brand + mail order; everything else). Unpriced ads are stratified by year only.
   Priced cells are sampled at twice the rate of unpriced cells, every cell gets at least one ad, and the
@@ -36,9 +36,10 @@ It only reads `queue-state`. The page template is `scripts/ads/review/review_tem
   ad's inclusion probability is n/N of its cell. Weights sum to the frame size; use them to estimate
   population accuracy rates (unweighted rates over-represent priced ads and rate ads).
 - **Stability:** the sample is redrawn only when the set of finished tasks changes (or with `--resample`).
-  It was drawn from 19 of 20 tasks; when ADP002 lands and the script is re-run, it is redrawn once, and then
-  stays fixed. Start reviewing after that redraw: answers are saved under the sample's id, so answers given
-  on an older sample don't carry over to a new one.
+  The current sample (id `52eb07db36`) was drawn from all 20 pilot tasks, so it is now fixed. Answers are
+  saved in the browser under the sample id; if the sample were ever redrawn, old answers would not carry over.
+- **Current draw:** 10 rate ads, 78 priced and 12 unpriced ads from the cells above; 1,010 items (743 priced)
+  and 35 rates to check. Weights sum to 498 (500 pilot ads less 2 whose crop could not be fetched).
 
 ## Using the review page
 
