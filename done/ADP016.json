@@ -1,0 +1,11 @@
+{
+ "task_id": "ADP016",
+ "type": "ads_transcribe",
+ "who": "Claude pilot H",
+ "claimed_at": "2026-12-05T18:13:34.848222+00:00",
+ "done_at": "2026-12-05T18:20:07.447072+00:00",
+ "session": "a9f684a2-a7d3-5f12-973a-c626433ac8e8",
+ "main_commit": "6a13389aa455be893bb3f9e6962e773f4605cd2f",
+ "items": 25,
+ "notes": "25 ads, 203 items (184 priced), 0 rates; no fetch failures. Union Bank of Richmond ad (thrift/charity message) has no items (validator warning). Cut-off boxes: holiday handkerchiefs (right edge, no advertiser; '$2 25' read as 225), department-store fragment (no advertiser, starts mid-ad), Goodhue & Evans box also holds top of a German National Bank ad (2 ads, bank cut off). Interpretations: 'less than $13.00 per ton' and 'as high as $10.00' treated as vague bounds (price_cents null); prices in words ('Dollar') converted; bare numbers in a 5-and-10c store list read as cents; worn digits recorded with ?/null (jardinieres '2 c', vests '1-1/2', opera '5c' likely dropped digit, mail-order postage '?c'); out-of-town newspaper (The Sun, NY) mail subscriptions -> mail_order, host-paper self-promotion -> other; free dust pan with want ad -> gift with purchase; coupon prices recorded as price with discount_text 'with coupon'. Lawns '8 1/3c' recorded 8.33."
+}

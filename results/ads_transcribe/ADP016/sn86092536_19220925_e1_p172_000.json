@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn86092536_19220925_e1_p172_000",
+ "lccn": "sn86092536",
+ "pub_date": "1922-09-25",
+ "page_seq": 172,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "G. W. Greig",
+  "address_text": "1052-54 Main St.",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Fall Suits in the New Stripes ... $35.00",
+   "product": "suits, men's fall",
+   "brand": "Fashion Park",
+   "branded": true,
+   "priced": true,
+   "price_text": "$35.00",
+   "price_cents": 3500,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "suit",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Fall Suits in the New Stripes ... and $40.00",
+   "product": "suits, men's fall",
+   "brand": "Fashion Park",
+   "branded": true,
+   "priced": true,
+   "price_text": "$40.00",
+   "price_cents": 4000,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "suit",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Clothing Specialist. Illustration caption reads 'Tailored at Fashion Park' (recorded as brand). '$35.00 and $40.00' -> two items.",
+ "transcriber": {
+  "who": "Claude pilot H",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

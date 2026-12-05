@@ -1,0 +1,47 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn87075213_19000801_e1_p555_007",
+ "lccn": "sn87075213",
+ "pub_date": "1900-08-01",
+ "page_seq": 555,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "The Nye Hardware Company",
+  "address_text": "170 Front St.",
+  "town": "Marietta",
+  "state": "O.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "reduction of 10 per cent. on Fertilizers ... Good Fertilizer for less than $13.00 per ton!",
+   "product": "fertilizer",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "for less than $13.00 per ton",
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": "ton",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": "reduction of 10 per cent. for spot cash when goods are delivered",
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "'Good Fertilizer for less than $13.00 per ton' is an upper bound, not a price: kept in price_text with price_cents null (vague-price rule). 10 per cent reduction for spot cash on delivery in discount_text. Right edge of box clips a few letters but no content lost.",
+ "transcriber": {
+  "who": "Claude pilot H",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

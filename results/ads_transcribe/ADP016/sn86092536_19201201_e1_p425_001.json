@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn86092536_19201201_e1_p425_001",
+ "lccn": "sn86092536",
+ "pub_date": "1920-12-01",
+ "page_seq": 425,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "C. H. Griest & Co.",
+  "address_text": "1125 Market St.",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "This Coupon and 69c Good for One $1 Weather House Prophet ... Advertised for $1.00--Our Price ... With the Coupon 69c",
+   "product": "weather house (barometer novelty)",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "69c",
+   "price_cents": 69,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": 100,
+   "discount_text": "with the coupon",
+   "legible": "yes"
+  },
+  {
+   "text": "Mail Orders ?c Extra for Packing and Postage.",
+   "product": "mail order packing and postage",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "?c",
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "partly"
+  }
+ ],
+ "rates": [],
+ "notes": "Coupon price 69c; 'Advertised for $1.00' -> regular_price_cents 100. Mail-order packing/postage surcharge digit is smudged (looks like 8c, possibly 6c): recorded '?c' with price_cents null.",
+ "transcriber": {
+  "who": "Claude pilot H",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": true
+ }
+}
