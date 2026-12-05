@@ -9,7 +9,8 @@ word, a number with a money/weight unit, and a rail word. Writes per year
 then deletes the shard, and commits and pushes (unless --no-git).
 Resumable: years with both outputs present are skipped.
 
-Usage: python3 -I scripts/freight/news_rates_scan.py SCRATCH_DIR [years...] [--no-git]
+Usage: python3 -I scripts/freight/news_rates_scan.py SCRATCH_DIR [years...] [--no-git] [--class]
+  --class: second pass keeping windows with class-rate words and no commodity word -> classsnip_<year>.csv.gz
 """
 import csv, gzip, os, re, subprocess, sys
 import duckdb
@@ -20,6 +21,7 @@ OUT = os.path.join(ROOT, 'data/freight/news')
 args = [a for a in sys.argv[1:] if not a.startswith('--')]
 SCR, years = args[0], [int(y) for y in args[1:]] or list(range(1900, 1926))
 GIT = '--no-git' not in sys.argv
+CLASS = '--class' in sys.argv  # second pass: class-rate items (first class, second class...) with no commodity word
 REPO = 'biglam/AmericanStories-parquet'
 
 ANCHOR = re.compile(r"freight|tariff|\brates? (?:on|from|to|of|for)\b|per (?:100|hundred|cwt|car\b|carload|ton)|car ?load rate|\bhaul", re.I)
@@ -27,6 +29,8 @@ COMMOD = re.compile(r"\b(wheat|corn|oats|rye|barley|grain|flour|meal|hay|cattle|
 NUM = re.compile(r"(\d[\d,]*(?:\.\d+)?\s*(?:½|¼|¾|1/2|1/4|3/4)?\s*(?:c\b|c\.|cts?\b\.?|cents?\b|¢))|(\$\s?\d[\d,]*(?:\.\d\d)?)|(\d+(?:\.\d+)?\s*(?:cents?\s+)?(?:a|per)\s+(?:hundred|100|cwt|bushel|bu\b|ton|car))", re.I)
 RAIL = re.compile(r"freight|rail ?road|railway|r\.\s?r\.|tariff|car ?load|shipp|haul|interstate commerce|commission", re.I)
 W = 350
+
+CLASSW = re.compile(r"\b(first|second|third|fourth|fifth|sixth|1st|2d|2nd|3d|3rd|4th|5th|6th)[- ]class\b|class rates?|merchandise|less than car ?load|l\.\s?c\.\s?l", re.I)
 
 def windows(text):
     spans = []
@@ -38,6 +42,11 @@ def windows(text):
             spans.append([a, b])
     for a, b in spans:
         s = text[a:b]
+        if CLASS:
+            c = [m.group(0) for m in CLASSW.finditer(s)]
+            if c and not COMMOD.search(s) and NUM.search(s) and RAIL.search(s):
+                yield s, sorted({x.lower() for x in c})
+            continue
         c = COMMOD.findall(s)
         if c and NUM.search(s) and RAIL.search(s):
             yield s, sorted({x.lower() for x in c})
@@ -46,8 +55,9 @@ api = HfApi(token='dummy')
 files = sorted(f.path for f in api.list_repo_tree(REPO, repo_type='dataset', recursive=True)
                if getattr(f, 'path', '').endswith('.parquet'))
 for y in years:
-    sp, dp = os.path.join(OUT, f'snippets_{y}.csv.gz'), os.path.join(OUT, f'denoms_{y}.csv.gz')
-    if os.path.exists(sp) and os.path.exists(dp):
+    pre = 'classsnip' if CLASS else 'snippets'
+    sp, dp = os.path.join(OUT, f'{pre}_{y}.csv.gz'), os.path.join(OUT, f'denoms_{y}.csv.gz')
+    if os.path.exists(sp) and (CLASS or os.path.exists(dp)):
         print(y, 'done already'); continue
     shards = [f for f in files if f.startswith(f'{y}/')]
     den, nsn = {}, 0
@@ -74,14 +84,15 @@ for y in years:
             os.remove(p)
             print(y, sh, 'candidates', len(rows), 'snippets so far', nsn, flush=True)
     os.replace(tmp, sp)
-    with gzip.open(dp, 'wt', newline='') as fo:
-        w = csv.writer(fo); w.writerow(['lccn', 'year', 'articles', 'issue_days_max_shard'])
-        for l, (n, d) in sorted(den.items()):
-            w.writerow([l, y, n, d])
+    if not CLASS:
+        with gzip.open(dp, 'wt', newline='') as fo:
+            w = csv.writer(fo); w.writerow(['lccn', 'year', 'articles', 'issue_days_max_shard'])
+            for l, (n, d) in sorted(den.items()):
+                w.writerow([l, y, n, d])
     print(y, 'snippets', nsn, flush=True)
     if GIT:
-        subprocess.run(['git', '-C', ROOT, 'add', sp, dp], check=True)
-        subprocess.run(['git', '-C', ROOT, 'commit', '-q', '-m', f'Freight news scan: {y} snippets and denominators\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017NT9s5F7fzbXiiKzyxk8ik'], check=True)
+        subprocess.run(['git', '-C', ROOT, 'add', sp] + ([] if CLASS else [dp]), check=True)
+        subprocess.run(['git', '-C', ROOT, 'commit', '-q', '-m', f'Freight news scan{" (class pass)" if CLASS else ""}: {y} snippets\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017NT9s5F7fzbXiiKzyxk8ik'], check=True)
         for i in range(4):
             if subprocess.run(['git', '-C', ROOT, 'push', '-q', 'origin', 'claude/freight-rates']).returncode == 0:
                 break
