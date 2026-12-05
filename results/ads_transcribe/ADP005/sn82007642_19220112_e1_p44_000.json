@@ -1,0 +1,47 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn82007642_19220112_e1_p44_000",
+ "lccn": "sn82007642",
+ "pub_date": "1922-01-12",
+ "page_seq": 44,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "J. B. Taylor",
+  "address_text": null,
+  "town": "Boone",
+  "state": "N. C.",
+  "branch_or_chain": true,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "The Ford Sedan at $660",
+   "product": "automobile, sedan",
+   "brand": "Ford",
+   "branded": true,
+   "priced": true,
+   "price_text": "$660",
+   "price_cents": 66000,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Dealer lists two towns: Boone, N. C. and Valle Crucis, N. C. (recorded Boone; branch_or_chain true). Price '$660 F.O.B. Detroit' in roundel and '$660' in text; 'Terms if desired'.",
+ "transcriber": {
+  "who": "Claude pilot I",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

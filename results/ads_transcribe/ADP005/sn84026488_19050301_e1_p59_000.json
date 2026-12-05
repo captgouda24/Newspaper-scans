@@ -1,0 +1,47 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn84026488_19050301_e1_p59_000",
+ "lccn": "sn84026488",
+ "pub_date": "1905-03-01",
+ "page_seq": 59,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "other",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "The Carolina Watchman",
+  "address_text": null,
+  "town": "Salisbury",
+  "state": "N. C.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": "on or before March 31st, 1905",
+ "items": [
+  {
+   "text": "The Carolina Watchman from Now till April 1st, 1906, for only fifty cents",
+   "product": "newspaper subscription",
+   "brand": "The Carolina Watchman",
+   "branded": true,
+   "priced": true,
+   "price_text": "FIFTY CENTS",
+   "price_cents": 50,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "other",
+   "size_text": "now till April 1st, 1906 (about one year and three months)",
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Newspaper self-promotion (ad_kind other, per interpretations). Price also printed '50c'. Subscription term is a fixed end date, not a whole year, so unit 'other'. Town from the order coupon.",
+ "transcriber": {
+  "who": "Claude pilot I",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

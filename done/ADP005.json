@@ -1,0 +1,11 @@
+{
+ "task_id": "ADP005",
+ "type": "ads_transcribe",
+ "who": "Claude pilot I",
+ "claimed_at": "2026-12-05T18:09:23.007997+00:00",
+ "done_at": "2026-12-05T18:18:47.115161+00:00",
+ "session": "a9f684a2-a7d3-5f12-973a-c626433ac8e8",
+ "main_commit": "73e9d67e080d8f9211e27e989d7dd10d1a243088",
+ "items": 25,
+ "notes": "25 ads, 300 items (199 priced), 0 rates, no fetch failures. Interpretations: (1) NEW: lot prices with a per-unit 'regular' price on a different basis ('3 yards 50c Silk $1', '3-50c Neckties $1', '10c cans coffee 2 for 15c', hose 'values at 25c, 5 pr $1.00'): regular_price_cents left null; set only when the regular price is for the same quantity as the sale price. (2) NEW: 'X and Y at 75 and $1 a dozen' / 'pints and half-pints at 35 and 50 cents' / 'Belt Pins, Dutch Collar Pins 25, 50c' with no stated mapping: one item per price, product names both variants. (3) Shared price lists (For One Dollar: ...): one priced item per product (worker D). (4) Multi-line list entries with $1 repeated on each line = one item (bundles kept as one item, unit set). (5) Unprinted unit for piece goods -> null; countable goods -> each. (6) Comparison prices not offered by the advertiser (new typewriters $100, competitors' $1/doz mainsprings, 1914 cotton six cents) not itemized. (7) 'about $1.50' express charge -> price_cents null. (8) Per-acre land price unit other; subscription to a fixed end date unit other. (9) Partly-cut/blotted digits -> '?' and null: wardrobe low price (cut by box edge), Hamilton shirting '1? CTS.', two regular prices. Cut-off ads: sn83007465_19150413_e1_p209_000 (advertiser name missing), sn84026900_19000808_e1_p780_005, sn84026483_19101222_e1_p825_002, sn84026488_19050816_e1_p121_000, sn84026925_19000801_e1_p71_005. Several boxes hold 2-3 ads (see each record's notes). Validator warnings checked ($4,200.00 real estate confirmed at zoom; '6 for one dollar' correct)."
+}

@@ -1,0 +1,81 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn84026488_19050816_e1_p121_000",
+ "lccn": "sn84026488",
+ "pub_date": "1905-08-16",
+ "page_seq": 121,
+ "legible": "yes",
+ "cut_off": true,
+ "ad_kind": "patent_medicine",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "The R. Paxton Company",
+  "address_text": null,
+  "town": "Boston",
+  "state": "Mass.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Paxtine Toilet Antiseptic ... For sale at druggists, 50 cents a box",
+   "product": "antiseptic, toilet, powder",
+   "brand": "Paxtine",
+   "branded": true,
+   "priced": true,
+   "price_text": "50 cents a box",
+   "price_cents": 50,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "box",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Trial Box ... Free",
+   "product": "antiseptic, trial box",
+   "brand": "Paxtine",
+   "branded": true,
+   "priced": true,
+   "price_text": "Free",
+   "price_cents": 0,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "box",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Book of Instructions Free",
+   "product": "book of instructions",
+   "brand": "Paxtine",
+   "branded": true,
+   "priced": true,
+   "price_text": "Free",
+   "price_cents": 0,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Bottom line (advertiser 'The R. Paxton Company, Boston, Mass.') is half cut off by the box edge but readable.",
+ "transcriber": {
+  "who": "Claude pilot I",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

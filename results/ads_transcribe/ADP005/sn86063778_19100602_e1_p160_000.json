@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn86063778_19100602_e1_p160_000",
+ "lccn": "sn86063778",
+ "pub_date": "1910-06-02",
+ "page_seq": 160,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "bank_finance",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Pineville Loan and Savings Bank",
+  "address_text": null,
+  "town": "Pineville",
+  "state": "N. C.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": "open for business Wednesday, June 8",
+ "items": [
+  {
+   "text": "Safety deposit boxes for rent. Large size $2.00 per year",
+   "product": "safety deposit box rent, large",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$2.00 per year",
+   "price_cents": 200,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "year",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "4 per cent. interest allowed on savings accounts and time deposits",
+   "product": "savings accounts and time deposits interest",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "4 per cent.",
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Bank opening announcement. Capital stock / stockholders' liability / protection to depositors figures are balance-sheet amounts, not itemized. Officers and directors listed.",
+ "transcriber": {
+  "who": "Claude pilot I",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}
