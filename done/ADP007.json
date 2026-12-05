@@ -1,0 +1,11 @@
+{
+ "task_id": "ADP007",
+ "type": "ads_transcribe",
+ "who": "Claude pilot K",
+ "claimed_at": "2026-12-05T18:19:34.550898+00:00",
+ "done_at": "2026-12-05T18:26:04.946246+00:00",
+ "session": "a9f684a2-a7d3-5f12-973a-c626433ac8e8",
+ "main_commit": "050a63d0a5e6aaf63cf3034d6512d8a235ccb6d1",
+ "items": 25,
+ "notes": "25 ads, 151 items (61 priced), 0 rates, no fetch failures. Interpretations: (1) Tax notice with levy table in mills (sn93067757_19001219): levies NOT itemized (public tax rates, not goods/services); only 'collection of taxes' item. NEW case. (2) Progressive Farmer bundle printed '$1 40' with no visible decimal point: price_cents null. (3) Box p51_000 has a cut-off real estate ad on top (advertiser name above box -> null) plus the Progressive Farmer offer; multi-ad box. (4) Column of 4 display ads (p36_005, Columbia S.C.) handled as multi-ad box with per-item advertiser; Keeley Institute (first ad) as services; '$35 up' = 3500 not range. (5) Cotton warehouse storage '25c per bale per month' -> unit month, ad_kind services. (6) Piano models (White House/Country Seat/Suburban) printed without maker: model names as brand. (7) Vague 'at less than seedsmen's prices' priced true, cents null; 'Prices on Application' unpriced. (8) Store in two towns (Laurinburg/Monroe): chain true, town null. (9) Loan interest rates (6%, 3.5% installments) priced with null cents, unit other; loan max/min amounts not itemized. (10) Free patentability opinion and free sample copy priced 0; free notice/advertising for clients as gifts with purchase. (11) '$2.00' in Vick's ad has a very faint decimal point; recorded 200."
+}

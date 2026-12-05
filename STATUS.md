@@ -1,8 +1,8 @@
-# Queue status (generated 2026-12-05 18:20 UTC)
+# Queue status (generated 2026-12-05 18:26 UTC)
 
 | Task type | Ready | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_transcribe | 0 | 0 | 1 | 1 | 0 | 18 |
+| ads_transcribe | 0 | 0 | 1 | 0 | 0 | 19 |
 | dun_refbook_pages | 16502 | 0 | 0 | 0 | 0 | 1 |
 
 | Collaborator | Tasks done | Items |
@@ -18,3 +18,4 @@
 | Claude pilot H | 2 | 50 |
 | Claude pilot I | 1 | 25 |
 | Claude pilot J | 1 | 25 |
+| Claude pilot K | 1 | 25 |

@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn91068736_19220921_e1_p1159_001",
+ "lccn": "sn91068736",
+ "pub_date": "1922-09-21",
+ "page_seq": 1159,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "bank_finance",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "The Bank of Rockingham",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "All loans made at 6% interest",
+   "product": "farm loans, interest rate",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "6% interest",
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "payable in Semi-Annual installments of 3½%, which includes interest and payment on the principal",
+   "product": "farm loans, semi-annual installment",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "Semi-Annual installments of 3½%",
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Farm mortgage loans via Virginia-Carolina Joint Stock Land Bank ('Band' as printed). Rates recorded as priced, price_cents null, unit other. Loan limits (maximum $37,500.00, minimum $1000) and 'Four Million Dollars' total are amounts, not prices; not itemized. qty_for_price null for these rate items.",
+ "transcriber": {
+  "who": "Claude pilot K",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

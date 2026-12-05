@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn93067841_19050427_e1_p366_002",
+ "lccn": "sn93067841",
+ "pub_date": "1905-04-27",
+ "page_seq": 366,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "manufacturer_brand",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": "WOOLSON SPICE CO.",
+  "address_text": null,
+  "town": "Toledo",
+  "state": "Ohio",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "LION COFFEE ... Sold only in 1 lb. packages",
+   "product": "coffee, roasted, packaged",
+   "brand": "Lion Coffee",
+   "branded": true,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": "1 lb. packages",
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Save these Lion-heads for valuable premiums",
+   "product": "premiums for coupons",
+   "brand": "Lion Coffee",
+   "branded": true,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": "for saved Lion-heads from packages",
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "No price printed. Premiums for saved Lion-heads recorded as unpriced item with condition in discount_text.",
+ "transcriber": {
+  "who": "Claude pilot K",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

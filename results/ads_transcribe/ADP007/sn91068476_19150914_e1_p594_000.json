@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn91068476_19150914_e1_p594_000",
+ "lccn": "sn91068476",
+ "pub_date": "1915-09-14",
+ "page_seq": 594,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "services",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Monroe Insurance & Investment Company",
+  "address_text": "Office in Bank of Union Building. Warehouse on Crowell street, near the freight depot",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "cotton warehouse ... store some 500 bales of cotton; charges of 25c. per bale per month, or fraction, will cover insurance",
+   "product": "cotton storage and insurance",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "25c. per bale per month, or fraction",
+   "price_cents": 25,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "month",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Receipts ... used as security for loans",
+   "product": "loans on warehouse receipts",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Cotton warehouse storage ad by an insurance/investment company; ad_kind services (storage). Charge is per bale per month; recorded qty 1, unit month (per-bale basis in price_text).",
+ "transcriber": {
+  "who": "Claude pilot K",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

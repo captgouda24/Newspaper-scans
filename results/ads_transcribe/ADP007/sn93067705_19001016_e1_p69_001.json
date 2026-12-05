@@ -1,0 +1,81 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn93067705_19001016_e1_p69_001",
+ "lccn": "sn93067705",
+ "pub_date": "1900-10-16",
+ "page_seq": 69,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "patent_medicine",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": null,
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Dr. Bull's Cough Syrup",
+   "product": "patent medicine, cough syrup",
+   "brand": "Dr. Bull's Cough Syrup",
+   "branded": true,
+   "priced": true,
+   "price_text": "Price, 25c.",
+   "price_cents": 25,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Salvation Oil cures Rheumatism, Aches and Pains (15 cts.)",
+   "product": "patent medicine, liniment",
+   "brand": "Salvation Oil",
+   "branded": true,
+   "priced": true,
+   "price_text": "15 ... cts.",
+   "price_cents": 15,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Salvation Oil cures Rheumatism, Aches and Pains (25 cts.)",
+   "product": "patent medicine, liniment",
+   "brand": "Salvation Oil",
+   "branded": true,
+   "priced": true,
+   "price_text": "25 cts.",
+   "price_cents": 25,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "No advertiser/maker name printed (brand only); advertiser null. Salvation Oil '15 & 25 cts.': two sizes implied, one item per price.",
+ "transcriber": {
+  "who": "Claude pilot K",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}
