@@ -42,7 +42,7 @@ def target(ident):
         return None, None
     m = re.match(r"([A-Za-z]+)\s*,\s*(\d{4})", t)
     return f"{m.group(2)}-{MON[m.group(1)]}", None
-SETUP = "git fetch -q origin claude/dun && git checkout origin/claude/dun -- scripts/dun data/dun/keys_ratings.csv data/dun/key_ratings_1910.csv work/types/dun_refbook_pages.md"
+SETUP = "git fetch -q origin claude/dun && git checkout FETCH_HEAD -- scripts/dun data/dun/keys_ratings.csv data/dun/key_ratings_1910.csv work/types/dun_refbook_pages.md"
 rows = []; tid = 0; reps = []
 order = sorted(items, key=lambda x: (target(x[0])[0], x[0]))
 for ident, n in order:

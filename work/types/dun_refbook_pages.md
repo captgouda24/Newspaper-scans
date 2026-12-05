@@ -17,11 +17,22 @@ Task params (in `queue-state:tasks/tasks.csv`, column `params`, JSON):
 ```
 `state_hint` comes from an automatic scan of running heads and can be wrong near state boundaries: always record the state you actually see (`S|` lines). `replicate_of` is set on a few deliberate duplicate tasks used to measure agreement between transcribers; do them exactly like any other task and do not look at the other result.
 
+## Calibration (once per collaborator)
+
+The gold set lives in `work/gold/dun_refbook_pages/`. It is the hand-checked January 1910 Iowa page 16, left page, columns 1–2: 6 crops, 280 lines.
+- Its `params.json` has `only_crops`. In calibration, make the crops for image 300 as usual, but transcribe **only** the listed crops. Then run `build_rows.py` on that folder.
+- The scorer is `scripts/dun/score_gold.py`. It matches rows on firm name within each column. To pass you need:
+  - at least 97% of lines found;
+  - at least 95% firm names exact (ignoring case and punctuation);
+  - at least 97% capital codes exact;
+  - at least 95% credit codes exact.
+- Do not look at `output/dun/handcheck/` or the gold answers before calibrating.
+
 ## Steps
 
 1. Set up, from the repo root. The Dun files live on branch `claude/dun`; copy them into your checkout once per session (this does not change `main`, and you never push it):
    ```bash
-   git fetch -q origin claude/dun && git checkout origin/claude/dun -- scripts/dun data/dun/keys_ratings.csv data/dun/key_ratings_1910.csv work/types/dun_refbook_pages.md
+   git fetch -q origin claude/dun && git checkout FETCH_HEAD -- scripts/dun data/dun/keys_ratings.csv data/dun/key_ratings_1910.csv work/types/dun_refbook_pages.md
    pip install -q numpy pillow
    W=work_dun/<task_id>; mkdir -p $W/crops
    for i in <images>; do python3 scripts/dun/crops.py <loc_id> $i $W/crops; done
