@@ -109,9 +109,15 @@ def titles_in_window():
                  (pd.to_datetime(d.last_issue, errors="coerce").dt.year >= 1900))
     return d.sort_values("pri", kind="stable").lccn.tolist()
 
+def titles_in_window_all():
+    os.environ["ALL_TITLES"] = "1"; x = titles_in_window(); del os.environ["ALL_TITLES"]; return x
+
 def screen():
     lccns = titles_in_window()
-    done = run([(l, (l, 1895, 1930, "issue")) for l in lccns], dates_facet, f"{CK}/screen.jsonl")
+    if os.environ.get("NOFETCH"):  # just write the CSV from whatever the checkpoint holds
+        done = load_done(f"{CK}/screen.jsonl"); lccns = titles_in_window_all()
+    else:
+        done = run([(l, (l, 1895, 1930, "issue")) for l in lccns], dates_facet, f"{CK}/screen.jsonl")
     rows = []
     for l in lccns:
         if l not in done: continue
