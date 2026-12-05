@@ -36,9 +36,12 @@ u = f"https://huggingface.co/datasets/davanstrien/newspaper_navigator/resolve/ma
 os.makedirs(out_dir, exist_ok=True)
 outp = os.path.join(out_dir, f"{year}_candidates.jsonl.gz")
 n = k = 0
-with requests.get(u, stream=True, headers={"Authorization": "Bearer dummy"}, timeout=300) as r, gzip.open(outp + ".part", "wt") as out:
-    r.raise_for_status()
-    for line in gzip.GzipFile(fileobj=r.raw):
+# download with the resumable HF client (long streams through the proxy can be reset mid-transfer), then filter locally
+from huggingface_hub import hf_hub_download
+raw = hf_hub_download("davanstrien/newspaper_navigator", f"{year}_ads.jsonl.gz", repo_type="dataset",
+                      token="dummy", local_dir=os.path.join(out_dir, "_raw"))
+with gzip.open(raw, "rt") as src, gzip.open(outp + ".part", "wt") as out:
+    for line in src:
         n += 1
         d = json.loads(line)
         if d.get("lccn") not in keep:
@@ -49,4 +52,5 @@ with requests.get(u, stream=True, headers={"Authorization": "Bearer dummy"}, tim
         d["iiif_region_url"] = iiif(d["filepath"], d["box"])
         out.write(json.dumps(d) + "\n"); k += 1
 os.replace(outp + ".part", outp)
+os.remove(raw)
 print(f"{year}: scanned {n} ads, kept {k} from {len(keep)} lccns -> {outp}")

@@ -44,6 +44,12 @@ for aid in sorted(set(ids) & files):
         if it.get("unit") is not None and it.get("unit") not in UNITS: w(f"unit {it.get('unit')!r} not in vocabulary")
         if not isinstance(it.get("branded"), bool): w("branded must be true/false")
         if it.get("branded") and not it.get("brand"): w("branded=true but brand is empty")
+    for j, rt in enumerate(d.get("rates") or []):
+        if rt.get("kind") not in ("freight", "express", "passenger"): e(f"rate {j}: bad kind {rt.get('kind')!r}")
+        if rt.get("mode") not in ("rail", "steamboat", "express", "interurban", "other"): e(f"rate {j}: bad mode {rt.get('mode')!r}")
+        if not rt.get("rate_text"): e(f"rate {j}: rate_text required")
+        if rt.get("unit") not in ("per_100lb", "per_ton", "per_car", "per_bbl", "per_bu", "per_head", "per_trip", "other", None): e(f"rate {j}: bad unit")
+    if "rates" in d and not isinstance(d["rates"], list): e("rates must be a list")
 print(f"{len(files & set(ids))}/{len(ids)} ads present; {len(errs)} errors; {len(warns)} warnings")
 for x in errs: print("ERROR  ", x)
 for x in warns: print("WARN   ", x)

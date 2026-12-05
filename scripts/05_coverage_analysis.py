@@ -34,7 +34,10 @@ sm = pd.DataFrame(rows); sm.to_csv(f"{OUT}/state_year_metadata_est.csv", index=F
 
 # ---------- per-year table ----------
 y = pd.read_csv("data/raw/ca_title_year_issues.csv", dtype={"lccn": str})
-fetched = set(y.lccn)
+import json
+# titles covered by the per-year pass (candidate list; titles with no task had zero issues in the screen)
+fetched = {json.loads(l)["key"].split("|")[0] for l in open("data/raw/_ckpt/yearly.jsonl")}
+fetched |= set(open("data/raw/candidate_lccns.txt").read().split())
 y = y.merge(t[["lccn", "state", "city", "english", "lat", "lon", "title"]], on="lccn")
 full = len(fetched) >= 0.95 * b.lccn.nunique()
 sy = y.groupby(["state", "year"]).agg(n_issues=("n_issues", "sum"), n_pages=("n_pages_est", "sum"),
