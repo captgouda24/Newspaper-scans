@@ -1,0 +1,42 @@
+# Margin and handling-cost benchmarks; cooperative-elevator entry data (US 1900–1930)
+
+Compiled Dec 2026. "Opened" = text read; "snippet" = catalog or search result only.
+
+**Station-level data in print: none found.** All published margin and cost figures are aggregates. Station-level material: (1) the FTC's 1918 country-elevator questionnaires (unpublished; likely NARA RG 122); (2) station-by-station dealer directories (Iowa 1903); (3) town-dated items in grain trade journals.
+
+## A. Margins and handling costs
+
+| Source | Status | Numbers / content |
+|---|---|---|
+| FTC *Report on the Grain Trade* v.1 (1920) https://archive.org/details/reportoffederalt13unit | opened | 340 elevators ND/SD/MT/MN, 1912–17. Five-year average margin (terminal less freight minus country), cents/bu: No.1 Northern 5.95 (coop 6.39, line 5.39, independent 7.04, mill 7.15); No.3 Northern 9.88; No.3 white oats 3.44; No.2 rye 6.52. By year No.1 Nor.: 4.64, 3.24, 5.99, 5.50, 11.55. Example (Farmers Elevator Co., Barrett MN, 1913): 10¢ gross = 5¢ freight + 3.5¢ operating + 1.5¢ profit. Questionnaire to ~15,000 houses (9,906 returned; blank in App. 2) asked owner type, year built, bushels by grain 1912–17, and names of all other elevators and mills at the station (inquiry 12). Only state/type tabulations printed. |
+| FTC v.4 *Middlemen's Profits and Margins* (1923/24) https://mocat.library.unt.edu/catalog/356-ch246 | snippet | No digitized copy found; content level unverified. |
+| NARA RG 122 (FTC) Economic Division "Economic investigations files, 1915–38" https://www.archives.gov/research/guide-fed-records/groups/122.html ; RG 136 Grain Division "Field reports of grain investigations, 1906–25" https://www.archives.gov/research/guide-fed-records/groups/136.html | guide only | Probable homes of station-level schedules. Not confirmed; catalog.archives.gov not queryable from here. Next step: RG 122 preliminary inventory or a reference request. |
+| Livingston & Seeds, USDA Bull. 558 *Marketing Grain at Country Points* (1917) https://archive.org/details/marketinggrainat558livi | opened | Operating cost ¼–5¢/bu; general average ≈1.83¢ (1914, OCR garbled). Highest in East and South. |
+| Green & Ballow, Kansas AES Bull. 246 (1928) https://www.ksre.k-state.edu/historicpublications/pubs/SB246.pdf | opened | 60–85% of elevators targeted 4–6¢ margins; full cost (interest, shrink, terminal) 7–8¢. Cost at 77,233 bu (1921): mill line 3.6¢, commercial independent 3.87, coop line 4.42, coop independent 5.16, commercial line 5.19. Fixed costs 70–75%. ~1/3 of KC–local gap is elevator service. |
+| Weld, Minnesota AES Bull. 152 (1915) https://conservancy.umn.edu/server/api/core/bitstreams/a306dd0f-46ee-497c-a78f-8c648843ca74/content | opened | Handling cost 2.5¢ (50–100k bu) to 1.15¢ (300–400k bu); farmers'-elevator margins wheat 1.4¢, oats 1.6, rye 2.0, barley 2.1, corn 2.4, flax 3.6. MN counts: 1,199 line + 151 farmers' elevators (1906); 777 + 300 (1912). |
+| Black & Robotka, Minnesota Bull. 184 (1919) https://conservancy.umn.edu/server/api/core/bitstreams/0013d1ad-f8ca-4c24-9360-46a39ac88af4/content | skimmed | 241 companies 1917–18, average profit $3,941. |
+| Price & Arthur, Minnesota Bull. 224 (1925) https://conservancy.umn.edu/server/api/core/bitstreams/cc6ead0c-aef9-498b-ac20-e26ad5fd7c9b/content | opened | 109 elevators 1922–23: cost 1.7–13.0¢/bu, mean 4.7¢. Buyers per station, all 747 MN stations (1925). |
+| Illinois Bull. 315 (1928), 324 https://archive.org/details/seasonalfeatures00nort ; SD Bull. 282 https://openprairie.sdstate.edu/agexperimentsta_bulletins/282 ; Erdman, Ohio Bull. 331 (1918); Ohio series https://kb.osu.edu/items/fbfce5bc-fd87-5e8c-9bda-79f5bf47a89b | snippet | Marketing and cost studies. |
+| Livestock: Doty, USDA (1916) https://archive.org/details/CAT87202487 (empty OCR); Ashby, Illinois (1929) https://archive.org/details/practicesproblem00ashb | opened (Ashby) | Claims of reduced buyer margins; no clean numbers. |
+| Harvard Bureau of Business Research, retail grocery: Bull. 18 (1919) https://archive.org/details/operatingexpense00harvrich ; 1923 https://archive.org/details/operatingexpense0000unse_j1h3 | opened | Total expense 14.6% of sales (1919; 14% 1918). 1923: 471 firms (325 in cities <50,000), gross margin 19.1%, net profit 1.8%. No general-store bulletin found. |
+| Cotton: Cox, USDA Dept. Bull. 1444 (1926) https://ageconsearch.umn.edu/record/330854/files/DeptBulletin1444.pdf ; USDA Bull. 36 (1913) https://archive.org/details/studiesofprimary36sher ; Texas AES Bull. 383 (1928); USDA Tech. Bull. 493 https://ageconsearch.umn.edu/record/164667/files/tb493.pdf | snippet / opened (Bull. 36, via lit. agent) | Bull. 36 prints town-day local-minus-Galveston spreads for 103 Oklahoma towns. |
+| Bowen, BLS Bull. 130 *Wheat and Flour Prices from Farmer to Consumer* (1913) https://fraser.stlouisfed.org/title/3917 | snippet | May trace prices at named localities; PDF not retrieved. |
+
+## B. Cooperative-elevator entry by town
+
+- USDA Bull. 371 is Humphrey & Kerr, *Patronage Dividends in Cooperative Grain Companies* (1916) https://archive.org/details/patronagedividen371hump — not a directory; no towns or dates. No USDA bulletin titled "Cooperative grain elevators in the central West" found. Bulls. 860 https://archive.org/details/organizationofco860mehl , 937 https://archive.org/details/cooperativegrain937mehl , 236: no town lists.
+- Jesness & Kerr, USDA Bull. 547 (1917) https://archive.org/details/cooperativepurch547jesn : 5,424 organizations (1,637 grain), by state only; underlying mailing list (~12,300 names) unprinted.
+- Elsworth, USDA Bull. 1302 (1924) https://archive.org/details/developmentprese1302elsw_0 : associations by year organized (national, by commodity), dot maps. Circ. 121 (1930) https://archive.org/details/cooperativemarke121elsw : no town list.
+- 1920 Census vol. VI pt. 3 https://archive.org/details/fourteenthcensus63unse : cooperative sales by state only.
+- Kenkel (1922) https://archive.org/details/cooperativeeleva00kenkrich : companies by state 1903–21.
+- Refsell, JPE 1914 https://archive.org/details/jstor-1817811 , https://archive.org/details/jstor-1817403 (not opened).
+- Nourse, Iowa AES Bull. 211 *Fifty Years of Farmers' Elevators in Iowa* (1923) https://dr.lib.iastate.edu/entities/publication/7b2ef53c-3771-405d-977c-a3fde29891bb : 524 organized 1904–20; maps; town list built from Secretary of State incorporation records, not printed. → State incorporation records are the primary source for town + founding date.
+- **Iowa Grain Dealers' Association, *Official Directory of Regular Grain Dealers*, June 1903** https://archive.org/details/officialdirector1903unse : dealers by station and railroad (excludes CB&Q, farmers' companies, scoopers). Number of regular buyers per town.
+- Polk's Flour Mill, Grain and Bakers' Directory (1900) https://archive.org/details/polksflourmillgr00chic (not opened).
+- *American Elevator and Grain Trade* (370 issues 1900–30 on IA, e.g. https://archive.org/details/american-elevator-and-grain-trade_1916-09-15_35_3) and *Grain Dealers Journal* (720 issues 1900–30, e.g. https://archive.org/details/grain-feed-journals_1915-08-10_35_3): "Town, State.—" items on new farmers' elevator companies; usable to date entry by town.
+- *Farmers' Elevator Guide* v.16–17 (1921–22) https://archive.org/details/farmerselevatorg1619farm , https://archive.org/details/farmerselevatorg1719farm .
+- Minnesota RR & Warehouse Commission elevator lists by station: not digitized (MHS finding aid http://www.mnhs.org/library/findaids/gr00354.xml).
+- East/South: Nixon, USDA Bull. 216 *Cotton Warehouses* (1915) https://archive.org/details/cottonwarehouses216nixo (GA and NC survey; county counts; town list unprinted). Pennsylvania creamery lists (undated): https://archive.org/details/listofcreameries00hutc , https://archive.org/details/listofcreameries00scho , https://archive.org/details/creameriescheese00wibl .
+
+## Searched, not found
+"Cooperative grain elevators in the central West"; digitized FTC v.4; NARA series naming FTC country-elevator schedules; any printed station-level margin/cost table; 1920s ND/NE/IN elevator-cost bulletins; Harvard country-store bulletin; county-level 1919 co-op data; digitized MN/ND elevator lists; Farmers Grain Dealers Association member lists; American Cooperative Journal 1905–20; BLS Bull. 130 text; Southern Farmers' Union, Georgia cotton-warehouse and Pennsylvania Grange store lists; the lists behind Nourse, Jesness–Kerr and Nixon.
