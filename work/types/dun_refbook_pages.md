@@ -1,0 +1,107 @@
+# Task type `dun_refbook_pages` (status: HELD, draft; not open)
+
+Transcribe every firm line from a block of Dun Reference Book pages (Library of Congress scans, 1900–1924) into rows.
+
+Do not change the prompt, the line format, the crop script or the key. Everyone's output has to be comparable.
+
+## What one task is
+
+One task covers **2 consecutive LoC images of one edition**. Each 1900–1924 LoC image is a two-page microfilm spread, so a task is **4 printed pages**: about 2,000–2,800 firm lines and 60 crops.
+
+That is smaller than the "10–20 pages" first proposed. One printed page holds about 700 firm lines (measured on Jan 1910, Iowa, p.16), so 10–20 printed pages would be about 7,000–14,000 lines per task. That is too much for one session. The owner can change `images` in the task params after the pilot, if collaborators find 2 images too few.
+
+Task params (in `queue-state:tasks/tasks.csv`, column `params`, JSON):
+
+```json
+{"loc_id": "jan1910v167p1", "images": [300, 301], "edition_date": "1910-01", "state_hint": "IOWA"}
+```
+
+## Steps
+
+1. Set up, from the repo root, with branch `claude/dun` checked out (or `main` once merged):
+   ```bash
+   pip install -q numpy pillow
+   W=work_dun/<task_id>; mkdir -p $W/crops
+   for i in <images>; do python3 scripts/dun/crops.py <loc_id> $i $W/crops; done
+   ```
+   - `crops.py` writes about 30 crops per image, at 50% resolution: `<loc_id>_<img>_{L,R}_c{1..5}_s{1..3}.jpg`. L and R are the printed left and right page, c is the column, s is the vertical segment.
+   - It also writes `<loc_id>_<img>_crops.json`, which gives each crop's full-resolution IIIF URL.
+   - A spread with no columns (a map, a title page, a bank list in a different layout) gives fewer or no crops. Note that with an `X|` line; it is not an error.
+2. First look at each image's overview, so you know where town and city headings fall:
+   `https://tile.loc.gov/image-services/iiif/service:stb:stbdandb:<loc_id>:<img 4 digits>/full/pct:12.5/0/default.jpg`
+3. Go through the crops in this order: image, then L before R, then c1 to c5, then s1 to s3. View each crop with the Read tool and write its transcription to `$W/<same name>.txt`, following the PROMPT below.
+   - If a crop is hard to read, open its full-resolution URL from `crops.json` (save it to `$W/` and view it).
+   - Don't skip lines. If you can't read something, write your best reading and add an `X|` line describing the problem.
+4. Run the checks:
+   ```bash
+   python3 scripts/dun/build_rows.py $W --edition <edition_date> --loc-id <loc_id> --state <state_hint>
+   ```
+   Fix every HARD ERROR by looking at the crop again. Never edit a rating just to make the check pass: if the print really shows an odd pair, keep it and add an `X|` note. Then rerun until the check is clean, or until every remaining error has an `X|` note.
+5. Submit `rows.csv`, `check_report.txt` and all the `.txt` files. Don't submit any images.
+   ```bash
+   mkdir -p $W/out && cp $W/*.txt $W/rows.csv $W/check_report.txt $W/out/
+   python3 scripts/queue.py done --who "<name>" --id <task_id> --results $W/out --items <rows> --notes "<problems>"
+   ```
+
+## PROMPT (follow this for every crop)
+
+> You are transcribing one crop of a column from R. G. Dun & Co.'s *Mercantile Agency Reference Book*: a printed list of every rated business, by state and town.
+>
+> Write one line per printed entry, top to bottom, in this exact pipe format. No header, no commentary.
+>
+> **Every crop file starts with a `T|` line** for the town in effect at the top of the crop:
+> - If the crop starts in the middle of a town's list, write `T|TOWN NAME|||||cont`, using the town whose heading is above this crop. For a column below a full-width city heading, like `DAVENPORT, SCOTT CO., IOWA`, that city is the town for all five columns under it.
+> - At the very top of the first crop of a task, if the heading is on an earlier page, write `T|(continued from previous page)|||||cont`.
+>
+> When the state changes (a new state's first page, or a running head showing a new state), write `S|STATE NAME` before the next `T|` line.
+>
+> **Town heading**, e.g. "CUMBERLAND, Cass Co.—5 D / (R. D. to Briscoe) / Population 637—A Banking Town":
+> `T|CUMBERLAND|Cass|5 D|637|A Banking Town|R. D. to Briscoe`
+> - Fields: TOWN in capitals, as printed | county without "Co." | map grid | population as digits only (blank if not printed) | banking note as printed ("A Banking Town", or "Banking Town Ottumwa", meaning the nearest bank town) | anything else in the heading.
+> - "Pop. 357" is the same as "Population 357".
+> - Cross-references such as "DALKEITH, Sac Co. (See Wall Lake.)" get a `T|` line with the note in the last field, and no firm lines.
+>
+> **Firm line**, e.g. "■ Hopkins Geo.......Hardware G 3":
+> `F|■|Hopkins Geo.|Hardware|G|3|`
+> - Fields: margin symbol | firm name | line of trade | capital code | credit code | notes.
+> - **Margin symbol:** the small mark at the far left, or blank. Use the closest of `■ S T * Z C ‖ ¬ ⊐ ● ◆ ▲ + ─ ═ ✓ X O □ V U L >`. If none fits, describe it in an `X|` line.
+> - **Firm name:** exactly as printed, including "(not inc.)", "(Inc.)", "& Co.", "jr.", and "(Mrs. W. H.)". Keep the surname-first order. Fold continuation lines into the same entry.
+> - **Line of trade:** as printed ("G. S", "Gro., &c", "H'ware, Furn. & Implts"). Blank if none is printed.
+> - **Capital code:** one of AA A+ A B+ B C+ C D+ D E F G H J K L M, or blank.
+> - **Credit code:** one of A1 1 1½ 2 2½ 3 3½ 4, or blank. Always write the fraction as ½.
+>   - "AAA1" is capital AA with credit A1. "A+A1" is A+ with A1. "D+1½" is D+ with 1½. "C+1" is C+ with 1.
+>   - A lone number with no letter, e.g. "...(not inc.) 3", is a credit-only rating: leave the capital field blank.
+> - **Notes:** write `(d)` if an italic (d) precedes the rating. Then add any parenthetical line under the entry, without the parentheses: "Branch of Greenfield", "Also Branches", "See Henry Bremer".
+>
+> **Margins and overlap**
+> - Ignore partial text cut off at the left or right edge; it belongs to the neighbouring column.
+> - Crops overlap a little at the top and bottom. Transcribe every whole line you see; the build script removes the duplicated line at segment joins.
+> - Do not transcribe running heads ("Cum—IOWA", "Dar"), letter dividers ("B", "C"), page numbers, or rules.
+>
+> **Problems:** write `X|<what and where>` for anything you could not read or that looks odd. Never guess silently.
+
+## Self-checks before submitting
+
+- `build_rows.py` reports 0 hard errors. It checks:
+  - every crop starts with `T|`;
+  - populations are numeric;
+  - capital codes are valid;
+  - each credit code is one the 1910 key allows for that capital code (for example, `K 2` is impossible);
+  - no firm names are empty.
+- No segment has fewer than 20 rows unless it really is short (the end of a page or a state, or a map). The report lists such segments; look at each one again.
+- Spot-check 10 random rows against the full-resolution crop and record the result in `--notes`, e.g. "spot-check 10/10" or "9/10, fixed".
+- Town count is plausible: the number of `T|` headings roughly matches the headings visible on the overview images.
+
+## Output schema (`rows.csv`, written by `build_rows.py`)
+
+`edition_date, loc_id, image, side, column, segment, line, state, town, county, town_population_if_given, banking_note, margin_trade_symbol, firm_name, line_of_trade, capital_rating_code, credit_rating_code, divided_liability_d, worth_low_usd, worth_high_usd, credit_grade, notes, check_flag`
+
+- `worth_low_usd`, `worth_high_usd` and `credit_grade` (high, good, fair or limited) are decoded from `data/dun/key_ratings_1910.csv`. That key was read from the January 1910 edition; editions with a different key need a new key file before they open.
+- `page` (the printed page number) is not in the schema, because the microfilm images are numbered, not paged. The page is recoverable from `image` and `side`.
+
+## Expected effort
+
+These figures were measured on one page; the pilot will refine them.
+
+- **Per printed page:** about 700 lines, 15 crops, about 9.5k image tokens and about 10k output tokens, plus tool-call overhead. Roughly 25–40k tokens of session usage per printed page.
+- **Per task:** about 100–160k tokens.

@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+"""Turn pipe-format transcriptions of Dun Reference Book crops into rows.csv, decode ratings, run self-checks.
+Usage: python3 scripts/dun/build_rows.py <task_dir> --edition 1910-01 --loc-id jan1910v167p1
+<task_dir> holds one .txt per crop, named exactly like the crop image but .txt (e.g. jan1910v167p1_0300_L_c1_s1.txt).
+Line formats (fields separated by |):
+  T|TOWN|County|map grid|population|banking note|other note       town heading
+  F|margin symbol|firm name|line of trade|capital code|credit code|notes   firm line ("(d)" in notes = divided liability)
+  X|free-text problem note                                         anything unreadable / odd
+Writes <task_dir>/rows.csv and <task_dir>/check_report.txt; exit code 1 if hard errors."""
+import argparse, csv, re, sys
+from pathlib import Path
+R = Path(__file__).resolve().parents[2]
+ap = argparse.ArgumentParser(); ap.add_argument("task_dir"); ap.add_argument("--edition", required=True); ap.add_argument("--loc-id", required=True)
+ap.add_argument("--state", default=""); a = ap.parse_args()
+D = Path(a.task_dir)
+key = {r["capital_code"]: r for r in csv.DictReader(open(R / "data/dun/key_ratings_1910.csv"))}
+GR = ["high", "good", "fair", "limited"]
+def decode(cap, cred):
+    if cap:
+        k = key.get(cap)
+        if not k: return "", "", "", "unknown_capital_code"
+        g = [x for x in GR if cred and k["credit_" + x] == cred]
+        return k["worth_low_usd"], k["worth_high_usd"], (g[0] if g else ""), ("" if (not cred or g) else "credit_not_allowed_for_capital")
+    if cred:
+        k = key["(credit only)"]; g = [x for x in GR if k["credit_" + x] == cred]
+        return "", "", (g[0] if g else ""), ("" if g else "credit_only_not_1_to_4")
+    return "", "", "", ""
+pat = re.compile(r"_(\d{4})_([LR])_c(\d)_s(\d)\.txt$")
+files = sorted([f for f in D.glob("*.txt") if pat.search(f.name)], key=lambda f: (int(pat.search(f.name).group(1)), pat.search(f.name).group(2), int(pat.search(f.name).group(3)), int(pat.search(f.name).group(4))))
+rows, problems, errors = [], [], []; towninfo = {}
+town = county = pop = bank = ""; state = a.state; last_key_in_col = None; prev_col = None
+for f in files:
+    img, side, col, seg = pat.search(f.name).groups(); colid = (img, side, col)
+    if colid != prev_col: line = 0; last_key_in_col = None; prev_col = colid
+    first_f = True; saw_t = False
+    for n, raw in enumerate(open(f, encoding="utf-8"), 1):
+        raw = raw.rstrip("\n")
+        if not raw.strip() or raw.startswith("#"): continue
+        p = raw.split("|")
+        if p[0] == "X": problems.append(f"{f.name}:{n}: {raw[2:]}"); continue
+        if p[0] == "S": state = p[1].strip(); continue                     # state change: S|ILLINOIS
+        if p[0] == "T":
+            p += [""] * 7
+            if p[6].strip().lower() == "cont":          # continuation: town heading is above this crop
+                town = p[1].strip(); county, pop, bank = towninfo.get((state, town), ("", "", "")); saw_t = True; continue
+            town, county, pop, bank = p[1].strip(), p[2].strip(), p[4].strip().replace(",", ""), p[5].strip()
+            towninfo[(state, town)] = (county, pop, bank); saw_t = True
+            if pop and not pop.isdigit(): errors.append(f"{f.name}:{n}: population not numeric: {pop}")
+            continue
+        if p[0] == "F" and not saw_t: errors.append(f"{f.name}:{n}: crop must start with a T| line (use T|TOWN|||||cont when continued)"); saw_t = True
+        if p[0] != "F": errors.append(f"{f.name}:{n}: line does not start with T|, F|, S| or X|"); continue
+        p += [""] * 7; sym, firm, trade, cap, cred, note = [x.strip() for x in p[1:7]]
+        k = (firm, cap, cred)
+        if first_f and seg != "1" and k == last_key_in_col:   # overlap duplicate from previous segment
+            first_f = False; continue
+        first_f = False; last_key_in_col = k; line += 1
+        if not firm: errors.append(f"{f.name}:{n}: empty firm name")
+        lo, hi, grade, flag = decode(cap, cred)
+        if flag: errors.append(f"{f.name}:{n}: {flag}: {firm} | {cap} {cred}")
+        rows.append(dict(edition_date=a.edition, loc_id=a.loc_id, image=int(img), side=side, column=int(col), segment=int(seg), line=line,
+                         state=state, town=town or "(continued from previous task)", county=county, town_population_if_given=pop, banking_note=bank,
+                         margin_trade_symbol=sym, firm_name=firm, line_of_trade=trade, capital_rating_code=cap, credit_rating_code=cred,
+                         divided_liability_d=int("(d)" in note), worth_low_usd=lo, worth_high_usd=hi, credit_grade=grade,
+                         notes=note.replace("(d)", "").strip(" ;"), check_flag=flag))
+    if not first_f and False: pass
+seg_counts = {}
+for r in rows: seg_counts[(r["image"], r["side"], r["column"], r["segment"])] = seg_counts.get((r["image"], r["side"], r["column"], r["segment"]), 0) + 1
+thin = [f"{k}: {v} rows" for k, v in seg_counts.items() if v < 20]
+missing = [f.name.replace(".txt", ".jpg") for f in []]
+with open(D / "rows.csv", "w", newline="") as fh:
+    if rows:
+        w = csv.DictWriter(fh, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
+rep = [f"files: {len(files)}  rows: {len(rows)}  towns: {len(set((r['state'], r['town']) for r in rows))}",
+       f"rated (capital code): {sum(1 for r in rows if r['capital_rating_code'])}  credit-only: {sum(1 for r in rows if r['credit_rating_code'] and not r['capital_rating_code'])}  unrated: {sum(1 for r in rows if not r['capital_rating_code'] and not r['credit_rating_code'])}",
+       f"HARD ERRORS ({len(errors)}):"] + errors + [f"segments with <20 rows (check they are really short, e.g. page end) ({len(thin)}):"] + thin + [f"X problem notes ({len(problems)}):"] + problems
+open(D / "check_report.txt", "w").write("\n".join(rep) + "\n"); print("\n".join(rep[:3 + min(len(errors), 30)]))
+sys.exit(1 if errors else 0)
