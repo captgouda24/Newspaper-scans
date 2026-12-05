@@ -50,7 +50,8 @@ a{color:var(--go)}
   <div class="strip" id="strip"></div>
 
   <h2>People</h2>
-  <div class="scroll"><table class="stack" id="people"><thead><tr><th>Who</th><th>Calibration</th><th>In progress</th><th>Tasks done</th><th>Items</th><th>Last active</th></tr></thead><tbody></tbody></table></div>
+  <p class="sub"><label><input type="checkbox" id="bots"> Include the owner's pilot test workers</label></p>
+  <div class="scroll"><table class="stack" id="people"><thead><tr><th>Who</th><th>Calibration</th><th>In progress</th><th>Tasks done</th><th>Added, by type</th><th>Last active</th></tr></thead><tbody></tbody></table></div>
 
   <h2>Recently finished</h2>
   <div class="scroll"><table class="stack" id="done"><thead><tr><th>Finished</th><th>Who</th><th>Task</th><th>Took</th><th>Usage</th><th>Notes</th></tr></thead><tbody></tbody></table></div>
@@ -70,6 +71,9 @@ const ago = ts => { if (!ts) return ""; const m = (Date.now() - Date.parse(ts)) 
 const dur = (a, b) => { const m = (Date.parse(b) - Date.parse(a)) / 60000; return isFinite(m) ? (m < 120 ? Math.round(m) + " min" : (m/60).toFixed(1) + " h") : ""; };
 const local = ts => ts ? new Date(ts).toLocaleString([], {month:"short", day:"numeric", hour:"2-digit", minute:"2-digit"}) : "";
 const label = t => ({dun_refbook_pages:"Dun pages", ads_transcribe:"Ads (crops)", ads_page:"Ads (pages)", market_tables:"Market tables", map_edges:"Map edges", freight_tables:"Freight tables", sanborn_sheets:"Sanborn sheets"}[t] || t);
+const UNIT = {dun_refbook_pages:"business lines", ads_transcribe:"ads", ads_page:"pages", market_tables:"tables"};
+const added = p => Object.entries(p.by_type || {}).map(([t, b]) => `${label(t)}: ${b.items.toLocaleString()} ${UNIT[t] || "items"} (${b.tasks} ${b.tasks === 1 ? "task" : "tasks"})`).join("; ") || (p.items ? p.items.toLocaleString() + " items" : "");
+let showBots = false;
 const isBot = w => /^Claude (pilot|worker)/.test(w || "");
 
 async function load() {
@@ -85,7 +89,7 @@ async function load() {
   render(d);
 }
 
-function render(d) {
+var render = function (d) {
   const ip = d.in_progress || [];
   const humans = new Set(ip.map(c => c.who));
   document.getElementById("title").textContent = ip.length ? `${humans.size} ${humans.size === 1 ? "person" : "people"} working on ${ip.length} ${ip.length === 1 ? "task" : "tasks"}` : "Nobody is working right now";
@@ -104,10 +108,10 @@ function render(d) {
       <div class="k">done &middot; ${(c.ready||0).toLocaleString()} open &middot; ${(c.claimed||0)} in progress</div>
       <div class="bar"><i style="width:${pct.toFixed(2)}%"></i></div></div>`; }).join("");
 
-  const ppl = (d.people || []).filter(p => !(isBot(p.who) && !p.open)).sort((a, b) => ((b.last||b.checked||"")).localeCompare(a.last||a.checked||""));
+  const ppl = (d.people || []).filter(p => showBots || !(isBot(p.who) && !p.open)).sort((a, b) => ((b.last||b.checked||"")).localeCompare(a.last||a.checked||""));
   document.querySelector("#people tbody").innerHTML = ppl.map(p =>
     `<tr><td>${esc(p.who)}</td><td>${esc((p.calib||[]).join("; ") || (p.checked ? "not yet" : ""))}</td><td class="n">${p.open||0}</td>
-     <td class="n">${p.done||0}</td><td class="n">${(p.items||0).toLocaleString()}</td><td class="t">${esc(ago(p.last || p.checked))}</td></tr>`).join("")
+     <td class="n">${p.done||0}</td><td>${esc(added(p))}</td><td class="t">${esc(ago(p.last || p.checked))}</td></tr>`).join("")
     || '<tr><td colspan="6">Nobody yet.</td></tr>';
 
   document.querySelector("#done tbody").innerHTML = (d.recent_done || []).slice(0, 25).map(x =>
@@ -121,6 +125,10 @@ function render(d) {
 }
 
 new MutationObserver(() => { for (const c of document.querySelectorAll(".stack td:not([data-l])")) { let i = 0, p = c; while (p = p.previousElementSibling) i += p.colSpan; c.dataset.l = c.closest("table").rows[0].cells[i]?.textContent || ""; } }).observe(document.body, {childList: true, subtree: true});
+let last = null;
+const _render = render;
+render = d => { last = d; _render(d); };
+document.getElementById("bots").addEventListener("change", e => { showBots = e.target.checked; if (last) _render(last); });
 load();
 setInterval(load, 120000);
 }

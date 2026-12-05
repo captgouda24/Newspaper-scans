@@ -163,7 +163,7 @@ def write_status():
     claims = [read_json(p) or {} for p in (WT / "claims").glob("*.json")]
     people = {}
     def P(w):
-        return people.setdefault(w or "?", {"checked": "", "calib": [], "done": 0, "items": 0, "last": "", "open": 0})
+        return people.setdefault(w or "?", {"checked": "", "calib": [], "done": 0, "items": 0, "last": "", "open": 0, "by_type": {}})
     for p in (WT / "collaborators").glob("*.json"):
         d = read_json(p) or {}
         P(d.get("who"))["checked"] = d.get("checked_at", "")
@@ -172,6 +172,8 @@ def write_status():
         P(d.get("who"))["calib"].append(f"{d.get('type')}: {'pass' if d.get('pass') else 'FAIL'}")
     for d in done:
         q = P(d.get("who")); q["done"] += 1; q["items"] += int(d.get("items") or 0)
+        bt = q["by_type"].setdefault(d.get("type") or ttype.get(d.get("task_id"), "?"), {"tasks": 0, "items": 0})
+        bt["tasks"] += 1; bt["items"] += int(d.get("items") or 0)
         q["last"] = max(q["last"], d.get("done_at", ""))
     for c in claims:
         if states.get(c.get("task_id")) in ("claimed", "stale"):
