@@ -6,7 +6,7 @@ Version: v1 (2026-12-05). The version string goes into every output record. Don'
 A task is a list of about 25 ad regions. Each region was detected on a Chronicling America page by the Library of Congress's Newspaper Navigator. Your session reads each ad image and writes one JSON record per ad, following the schema below. A pilot task takes roughly 30–60 minutes.
 
 ## Steps
-1. Save the `params` JSON printed by `queue.py claim` to a file, e.g. `/tmp/task/params.json`.
+1. `queue.py claim` copies the task's parameter file to a local folder and prints its path as `params_file`, along with a `workdir`. Below, `/tmp/task` stands for that `workdir`, and `/tmp/task/params.json` for `params_file`.
 2. Fetch the crops (rate-limited; at most about 1 request per second to tile.loc.gov):
    `python3 -I scripts/ads/fetch_crops.py /tmp/task/params.json /tmp/task/crops`
    This writes `crops/<ad_id>.jpg` plus `crops/index.json`. If some crops fail after retries, they are listed as `"fetch_failed"`. Record those ads with `legible: "no"` and the note `fetch failed`.

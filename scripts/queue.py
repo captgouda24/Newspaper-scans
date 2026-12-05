@@ -189,7 +189,13 @@ def cmd_claim(a):
         (WT / "claims" / f"{tid}.json").write_text(json.dumps(rec, indent=1))
         if push_change(["claims"], f"queue: {a.who} claims {tid}"):
             instr = ROOT / "work" / "types" / f"{t['type']}.md"
-            print(json.dumps({"claimed": tid, "type": t["type"], "params": json.loads(t.get("params") or "{}"),
+            params = json.loads(t.get("params") or "{}")
+            if "file" in params:  # large params live on the queue branch; copy them to a local working folder
+                local = Path.home() / "queue-tasks" / tid
+                local.mkdir(parents=True, exist_ok=True)
+                shutil.copy(WT / params["file"], local / "params.json")
+                params = {"params_file": str(local / "params.json"), "workdir": str(local)}
+            print(json.dumps({"claimed": tid, "type": t["type"], "params": params,
                               "est_minutes": t.get("est_minutes"), "instructions": str(instr),
                               "results_dir": f"results/{t['type']}/{tid}"}, indent=1))
             return
