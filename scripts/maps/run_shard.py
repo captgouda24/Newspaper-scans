@@ -41,7 +41,8 @@ if cmd == "prepare":
         for l in range(l0, l1 + 1):
             fn = f"{d}/leaf{l:04d}.jpg"
             if not os.path.exists(fn):
-                fetch(f"https://archive.org/download/{row.source_id}/page/n{l}_w1300.jpg", fn)
+                wd = re.search(r"width=(\d+)", spec); wd = wd.group(1) if wd else "1300"
+                fetch(f"https://archive.org/download/{row.source_id}/page/n{l}_w{wd}.jpg", fn)
             files.append(fn)
     elif "archive.org page images" in spec:
         p0, p1 = map(int, re.search(r"printed pages (\d+)-(\d+)", spec).groups()); off = int(re.search(r"page \+ (\d+)", spec).group(1))
