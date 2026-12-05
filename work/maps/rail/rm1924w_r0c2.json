@@ -1,0 +1,522 @@
+{
+ "tile_id": "rm1924w_r0c2",
+ "map_id": "rm1924_pa_west",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Boardman",
+  "Potts Run",
+  "Faunce",
+  "Belsena",
+  "Madera",
+  "Banian Jc.",
+  "Ramey",
+  "Fernwood",
+  "Moshannon",
+  "Houtzdale",
+  "Goss Run Jc.",
+  "Osceola Mills",
+  "Sterling",
+  "Osceola Jc.",
+  "Retort",
+  "Sandy Ridge",
+  "Summit",
+  "Gardner",
+  "Vail",
+  "Boynton",
+  "Hudson",
+  "Steiners",
+  "Philipsburg",
+  "Columbia",
+  "Donegal",
+  "Blue Ball",
+  "Graham",
+  "Loch Lomond Jc.",
+  "Hawk Run",
+  "Utahville",
+  "Glasgow",
+  "Mountaindale",
+  "Figart",
+  "Fricks",
+  "Lloydville",
+  "Collier",
+  "Roots",
+  "Bellwood",
+  "Tyrone",
+  "Tipton",
+  "Sabbath Rest",
+  "Bald Eagle",
+  "Dix",
+  "Fowler",
+  "Hannah",
+  "Port Matilda",
+  "Martha Furnace",
+  "Julian",
+  "Stover",
+  "Pennington",
+  "Warriors Mark",
+  "Dungarvin",
+  "Furnace Road",
+  "Pennsylvania Furnace",
+  "Musser",
+  "Fairbrook",
+  "Graysville",
+  "Franklinville",
+  "Spruce Creek",
+  "Tyrone Forge",
+  "Birmingham",
+  "Union Furnace",
+  "East Tyrone"
+ ],
+ "edges": [
+  {
+   "a": "Boardman",
+   "b": "Potts Run",
+   "mode": "steam",
+   "rr_number": "106",
+   "confidence": "low",
+   "note": "N.Y.C.; unlabeled circle between"
+  },
+  {
+   "a": "Potts Run",
+   "b": "Faunce",
+   "mode": "steam",
+   "rr_number": "106",
+   "confidence": "low"
+  },
+  {
+   "a": "Potts Run",
+   "b": "Belsena",
+   "mode": "steam",
+   "rr_number": "106",
+   "confidence": "low",
+   "note": "parallel lines along Clearfield Cr."
+  },
+  {
+   "a": "Belsena",
+   "b": "Madera",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Madera",
+   "b": "Banian Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Ramey",
+   "b": "Fernwood",
+   "mode": "steam",
+   "rr_number": "133",
+   "confidence": "high"
+  },
+  {
+   "a": "Ramey",
+   "b": "Moshannon",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "station names along Ramey-Houtzdale line assigned from diagonal labels"
+  },
+  {
+   "a": "Moshannon",
+   "b": "Houtzdale",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Houtzdale",
+   "b": "Goss Run Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Goss Run Jc.",
+   "b": "Osceola Mills",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "parallel 133 line alongside"
+  },
+  {
+   "a": "Sterling",
+   "b": "Goss Run Jc.",
+   "mode": "steam",
+   "rr_number": "133",
+   "confidence": "low",
+   "note": "short spur"
+  },
+  {
+   "a": "Osceola Mills",
+   "b": "Osceola Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Osceola Jc.",
+   "b": "Retort",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Retort",
+   "b": "Sandy Ridge",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Sandy Ridge",
+   "b": "Summit",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Summit",
+   "b": "Gardner",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Gardner",
+   "b": "Vail",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Osceola Jc.",
+   "b": "Boynton",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "Moshannon Creek corridor, two parallel lines"
+  },
+  {
+   "a": "Boynton",
+   "b": "Hudson",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Hudson",
+   "b": "Steiners",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Steiners",
+   "b": "Philipsburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Columbia",
+   "b": "Donegal",
+   "mode": "steam",
+   "rr_number": "106",
+   "confidence": "low"
+  },
+  {
+   "a": "Blue Ball",
+   "b": "Graham",
+   "mode": "steam",
+   "rr_number": "133",
+   "confidence": "low"
+  },
+  {
+   "a": "Graham",
+   "b": "Philipsburg",
+   "mode": "steam",
+   "rr_number": "133",
+   "confidence": "low"
+  },
+  {
+   "a": "Loch Lomond Jc.",
+   "b": "Hawk Run",
+   "mode": "steam",
+   "rr_number": "106",
+   "confidence": "low"
+  },
+  {
+   "a": "Utahville",
+   "b": "Glasgow",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Glasgow",
+   "b": "Mountaindale",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Mountaindale",
+   "b": "Figart",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Figart",
+   "b": "Fricks",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Figart",
+   "b": "Lloydville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Lloydville",
+   "b": "Collier",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Collier",
+   "b": "Roots",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Roots",
+   "b": "Bellwood",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Tyrone",
+   "b": "Tipton",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Tipton",
+   "b": "Bellwood",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Bellwood",
+   "b": "Sabbath Rest",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Tyrone",
+   "b": "Vail",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Vail",
+   "b": "Bald Eagle",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Bald Eagle",
+   "b": "Dix",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Dix",
+   "b": "Fowler",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Fowler",
+   "b": "Hannah",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Hannah",
+   "b": "Port Matilda",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Port Matilda",
+   "b": "Martha Furnace",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Martha Furnace",
+   "b": "Julian",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Tyrone",
+   "b": "Stover",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Stover",
+   "b": "Pennington",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Pennington",
+   "b": "Warriors Mark",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "circle near Warriors Run, label south of line"
+  },
+  {
+   "a": "Warriors Mark",
+   "b": "Dungarvin",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Dungarvin",
+   "b": "Furnace Road",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Furnace Road",
+   "b": "Pennsylvania Furnace",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Pennsylvania Furnace",
+   "b": "Musser",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "Hostler/Rockspring circles crowded at junction"
+  },
+  {
+   "a": "Musser",
+   "b": "Fairbrook",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Pennsylvania Furnace",
+   "b": "Graysville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Graysville",
+   "b": "Franklinville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Franklinville",
+   "b": "Spruce Creek",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Tyrone",
+   "b": "Tyrone Forge",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Tyrone Forge",
+   "b": "Birmingham",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Birmingham",
+   "b": "Union Furnace",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Union Furnace",
+   "b": "Spruce Creek",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Tyrone",
+   "b": "Tipton",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line runs beside PA. main line"
+  },
+  {
+   "a": "Tipton",
+   "b": "Bellwood",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tyrone",
+   "b": "East Tyrone",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Tyrone",
+   "b": "Tyrone Forge",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  }
+ ]
+}

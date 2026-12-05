@@ -1,0 +1,363 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1920_vol_3",
+  "year": 1920,
+  "volume": "Official Automobile Blue Book 1920, vol. 3 (Hagerstown Section)",
+  "leaf_offset": 61,
+  "pages": [
+   726,
+   727,
+   728,
+   729,
+   730,
+   731,
+   732
+  ],
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5 (subagent, prompt v2), read from page images",
+  "notes": "Leaves 787-793 = printed pages 726-732 (offset 61). Opens mid Route 756. Page 728 is a Luray Caverns ad; page 732 is the Baltimore city map (start of Baltimore Section). Hagerstown Section ends with Route 760 on p.731."
+ },
+ "routes": [
+  {
+   "route": 756,
+   "continuation": true,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "places": [
+    {
+     "name": "Martinsburg",
+     "cum_mi": 20.0,
+     "kind": "step",
+     "page": 726,
+     "state": "WV"
+    },
+    {
+     "name": "Pikeside",
+     "cum_mi": 23.2,
+     "kind": "thru",
+     "page": 726
+    },
+    {
+     "name": "Darksville",
+     "cum_mi": 27.3,
+     "kind": "thru",
+     "page": 726
+    },
+    {
+     "name": "Bunker Hill",
+     "cum_mi": 30.3,
+     "kind": "step",
+     "page": 726,
+     "state": "WV"
+    },
+    {
+     "name": "Clear Brook",
+     "cum_mi": 36.1,
+     "kind": "thru",
+     "page": 726,
+     "state": "VA",
+     "note": "'Cross RR at Clear Brook, Va., 36.1'"
+    },
+    {
+     "name": "Winchester",
+     "cum_mi": 42.5,
+     "kind": "step",
+     "page": 727
+    },
+    {
+     "name": "Kernstown",
+     "cum_mi": 46.7,
+     "kind": "thru",
+     "page": 727,
+     "note": "'Cross RR at Kernstown 46.7'"
+    },
+    {
+     "name": "Stephens City",
+     "cum_mi": 50.5,
+     "kind": "step",
+     "page": 727
+    },
+    {
+     "name": "Middletown",
+     "cum_mi": 55.4,
+     "kind": "step",
+     "page": 727
+    },
+    {
+     "name": "Strasburg",
+     "cum_mi": 61.0,
+     "kind": "step",
+     "page": 727
+    },
+    {
+     "name": "Toms Brook",
+     "cum_mi": 66.7,
+     "kind": "step",
+     "page": 727
+    },
+    {
+     "name": "Mauretown",
+     "cum_mi": 68.5,
+     "kind": "thru",
+     "page": 727
+    },
+    {
+     "name": "Woodstock",
+     "cum_mi": 72.5,
+     "kind": "step",
+     "page": 727
+    },
+    {
+     "name": "Edinburg",
+     "cum_mi": 78.0,
+     "kind": "step",
+     "page": 727
+    },
+    {
+     "name": "Mount Jackson",
+     "cum_mi": 85.2,
+     "kind": "step",
+     "page": 729
+    },
+    {
+     "name": "New Market",
+     "cum_mi": 92.3,
+     "kind": "step",
+     "page": 729
+    },
+    {
+     "name": "Mauzy",
+     "cum_mi": 99.7,
+     "kind": "thru",
+     "page": 729
+    },
+    {
+     "name": "Lacey Spring",
+     "cum_mi": 101.5,
+     "kind": "thru",
+     "page": 729
+    },
+    {
+     "name": "Harrisonburg",
+     "cum_mi": 110.5,
+     "kind": "step",
+     "page": 729
+    },
+    {
+     "name": "Mount Crawford",
+     "cum_mi": 118.3,
+     "kind": "thru",
+     "page": 729
+    },
+    {
+     "name": "Burketown",
+     "cum_mi": 122.1,
+     "kind": "thru",
+     "page": 730
+    },
+    {
+     "name": "Mt. Sidney",
+     "cum_mi": 125.9,
+     "kind": "step",
+     "page": 730
+    },
+    {
+     "name": "Rolla",
+     "cum_mi": 130.5,
+     "kind": "step",
+     "page": 730
+    },
+    {
+     "name": "Staunton",
+     "cum_mi": 136.2,
+     "kind": "step",
+     "page": 730,
+     "state": "VA"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "note": "Continuation of Route 756 Hagerstown, Md., to Staunton, Va. (136.2 m., header p.723, previous shard). Last place equals header total. Grottoes (side trip 'about 6 miles' left at 123.2) not on route, omitted."
+   }
+  },
+  {
+   "route": 758,
+   "origin": "Winchester",
+   "destination": "Charlottesville",
+   "total_mi": 112.0,
+   "reverse_route": 909,
+   "surface_text": "Via Riverton, Front Royal, Amissville and Culpeper. Macadam, stone pike, graded dirt and shale. A preferable option is Route 756 to Staunton combined with Route 901 to Charlottesville.",
+   "surface_segments": [
+    [
+     0.0,
+     112.0,
+     "Macadam, stone pike, graded dirt and shale"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Winchester",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 730,
+     "state": "VA"
+    },
+    {
+     "name": "Cedarville",
+     "cum_mi": 16.0,
+     "kind": "step",
+     "page": 730
+    },
+    {
+     "name": "Riverton",
+     "cum_mi": 18.6,
+     "kind": "step",
+     "page": 730
+    },
+    {
+     "name": "Front Royal",
+     "cum_mi": 20.7,
+     "kind": "step",
+     "page": 730
+    },
+    {
+     "name": "Flint Hill",
+     "cum_mi": 34.1,
+     "kind": "step",
+     "page": 731
+    },
+    {
+     "name": "Ben Venue",
+     "cum_mi": 40.0,
+     "kind": "step",
+     "page": 731
+    },
+    {
+     "name": "Amissville",
+     "cum_mi": 45.4,
+     "kind": "step",
+     "page": 731
+    },
+    {
+     "name": "Charlottesville",
+     "cum_mi": 112.0,
+     "kind": "step",
+     "page": 731,
+     "via_other_route": true,
+     "state": "VA",
+     "note": "follow Route 804 (from mileage 78.7 to 145.3) balance of way; Culpeper passed on Route 804, mileage not printed here"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Riverton step 18.6 has distance-between 0.3 after 18.4 (should be 0.2); recorded as printed."
+   }
+  },
+  {
+   "route": 760,
+   "origin": "Winchester",
+   "destination": "New Market",
+   "total_mi": 62.9,
+   "reverse_route": 882,
+   "surface_text": "Via Front Royal, Compton and Luray. Some macadam and stone road to Front Royal; balance dirt and clay. Not as good as Route 756 to New Market, which is all macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     20.7,
+     "Some macadam and stone road"
+    ],
+    [
+     20.7,
+     62.9,
+     "dirt and clay"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Winchester",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 731,
+     "state": "VA"
+    },
+    {
+     "name": "Front Royal",
+     "cum_mi": 20.7,
+     "kind": "step",
+     "page": 731,
+     "via_other_route": true,
+     "printed_mi": 0.0,
+     "note": "See Route 758 for directions to Front Royal (20.7 miles), where set odometer to 0.0"
+    },
+    {
+     "name": "Limeton",
+     "cum_mi": 29.6,
+     "kind": "thru",
+     "page": 731,
+     "printed_mi": 8.9
+    },
+    {
+     "name": "Bentonville",
+     "cum_mi": 32.3,
+     "kind": "step",
+     "page": 731,
+     "printed_mi": 11.6
+    },
+    {
+     "name": "Overall",
+     "cum_mi": 35.1,
+     "kind": "thru",
+     "page": 731,
+     "printed_mi": 14.4
+    },
+    {
+     "name": "Compton",
+     "cum_mi": 37.2,
+     "kind": "thru",
+     "page": 731,
+     "printed_mi": 16.5
+    },
+    {
+     "name": "Rileyville",
+     "cum_mi": 39.4,
+     "kind": "thru",
+     "page": 731,
+     "printed_mi": 18.7
+    },
+    {
+     "name": "Luray",
+     "cum_mi": 48.4,
+     "kind": "step",
+     "page": 731,
+     "printed_mi": 27.7
+    },
+    {
+     "name": "Hamburg",
+     "cum_mi": 51.2,
+     "kind": "step",
+     "page": 731,
+     "printed_mi": 30.5
+    },
+    {
+     "name": "New Market",
+     "cum_mi": 62.9,
+     "kind": "step",
+     "page": 731,
+     "printed_mi": 42.2,
+     "state": "VA"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Surface segment break at Front Royal is approximate ('Some macadam and stone road to Front Royal')."
+   }
+  }
+ ]
+}
