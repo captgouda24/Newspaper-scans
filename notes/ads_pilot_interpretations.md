@@ -73,3 +73,13 @@ Several prices on one line, worth/value prices, FREE, gifts with purchase, inter
 - Old/new prices, "cheap at 39c", "$1 Purses, 50c": old or implied price in regular_price_cents; for multi-unit offers, the single-unit price. (Differs from worker I on different-quantity regular prices. OPEN.)
 - Newspaper's own want-ad rates (1c a word): priced, unit other.
 - Another paper sold by mail: mail_order; the host paper's own offers: other.
+
+## From worker H (ADP018, ADP016 redo)
+- "Cost $X" / "Was $X" on real estate: regular_price_cents; "Cost $X" alone: priced, price_cents null.
+- Upper bounds ("less than $13 per ton", "as high as $10"): price_cents null.
+- "At cost", "bargain prices", "greatly reduced": unpriced. (Conflicts with worker G, who made "at cost" priced with null cents. OPEN.) "Half of former prices", "20c on the dollar", "25 per cent under": discounts.
+- Per day (hotel), per half cord: unit other.
+- Free delivery and premiums with purchase: unpriced, condition in discount_text. Coupon prices: price kept, "with coupon" in discount_text.
+- Out-of-town paper selling subscriptions by mail: mail_order.
+- 5-and-10c store list numbers without "c": read as cents.
+- Apparent dropped digit ("5c, 50c, 35c and 25c"): price_cents null.
