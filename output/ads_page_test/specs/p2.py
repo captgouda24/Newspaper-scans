@@ -1,0 +1,35 @@
+from rec import *
+pid = "sn92065637_1900101901_0293"
+CS = ("Columbia", "S. C")
+ads = [
+ ([0.62,0.713,0.737,0.817],[6,6],"reading_notice","patent_medicine",("F. J. Cheney & Co.","","Toledo","O"),
+  [I("One Hundred Dollars Reward for any case of Catarrh that cannot be cured by Hall's Catarrh Cure","catarrh remedy",brand="Hall's Catarrh Cure"),
+   I("Hall's Catarrh Cure. Price 75c. per bottle","catarrh remedy","75c. per bottle",75,unit="bottle",brand="Hall's Catarrh Cure"),
+   I("Hall's Family Pills are the best","pills",brand="Hall's Family Pills")],
+  {"found":"sweep","notes":"'How's This?' set as news; endorsements by West & Truax and Walding, Kinnan & Marvin, wholesale druggists, Toledo."}),
+ ([0.737,0.81,0.858,0.995],[7,7],"display","patent_medicine",("The Murray Drug Co.","",)+CS,
+  [I("Murray's Aromatic Mouth Wash","mouth wash",brand="Murray's Aromatic Mouth Wash")]),
+ ([0.858,0.025,0.995,0.258],[8,8],"display","retail_store",("V. C. Badham","1326 Main St.")+("Columbia","S. C"),
+  [I("Saw Mills","saw mills"),I("Corn Mills","corn mills"),I("Cane Mills","cane mills"),I("Rice Hullers","rice hullers"),I("Pea Hullers","pea hullers"),
+   I("Engines","engines"),I("Boilers","boilers"),I("Planers and Matchers","planers and matchers"),I("Swing Saws","swing saws"),I("Rip Saws","rip saws"),
+   I("Sergeant Log Beam Saw mill","saw mill",brand="Sergeant"),I("H. B. Smith Machine Company wood working machinery","wood working machinery",brand="H. B. Smith"),
+   I("Engines, Atlas, Watertown, and Struthers and Wells","engines",brand="Atlas, Watertown, Struthers and Wells")]),
+ ([0.858,0.258,0.995,0.418],[8,8],"display","retail_store",("J. L. Shull","1219 Taylor Street","COLUMBIA","S C"),
+  [I("The New Ball Bearing Domestic Sewing Machine","sewing machine",brand="Domestic"),
+   I("Attachments, Needles and Parts for Sewing Machines of all makes","sewing machine parts"),
+   I("Needles, Price 27c per dozen, postpaid","sewing machine needles","27c per dozen",27,unit="doz")],{"notes":"'Agents wanted in unoccupied territory.'"}),
+ ([0.858,0.418,0.995,0.583],[8,8],"display","patent_medicine",("The Murray Drug Co.","",)+CS,
+  [I("Old North State Ointment","ointment",brand="Old North State Ointment")]),
+ ([0.858,0.583,0.995,0.70],[8,8],"display","services",("Ortman's Steam Dye Works","1810 Main Street","COLUMBIA","S. C"),
+  [I("Steam Dyeing of every description","dyeing"),I("Steam, Naptha, French Dry and chemical cleansing","dry cleaning")],
+  {"notes":"'Ortman Pays the Express'; A. L. Ortman, Proprietor."}),
+ ([0.858,0.70,0.995,0.902],[8,8],"display","retail_store",("W. H. Gibbes & Co.","804 Gervais Street","COLUMBIA","S. C"),
+  [I("Engines","engines"),I("Boilers","boilers"),I("Saw and Grist Mills","saw and grist mills"),I("Brick Machinery","brick machinery"),I("Rice Hullers","rice hullers"),
+   I("Wood Working Machinery","wood working machinery"),I("The Murray Cleaning and Distributing Ginning System","cotton ginning system",brand="Murray"),
+   I("Liddell High Speed Automatic and Plain Engines","engines",brand="Liddell"),I("Erie City Iron Works Boilers","boilers",brand="Erie City Iron Works"),
+   I("Wood Split Pulleys","pulleys")],{"notes":"'A Pointer.'"}),
+ ([0.858,0.902,0.995,0.985],[8,8],"display","patent_medicine",("Murry Drug Company","","COLUMBIA","S. C."),
+  [I("Pitts' Antiseptic Invigorator","patent medicine",brand="Pitts' Antiseptic Invigorator")],{"leg":"partly"}),
+]
+page(pid, 8, ads, [0,0,0,0,0,1,1,6], tiles=8, zooms=0,
+     notes="Inventory from overview: 7 display ads in columns 7-8 plus Hall's Catarrh reader seen as a candidate in col 6, confirmed in tile r4c3. Columns 1-3 (Talmage sermon, crop report) and the upper parts of columns 4-6 (news) were checked on the overview and in tile r5c2 only; tiles r1-r4 of c1-c2 and r1-r3 of c3 not opened.")
