@@ -1,0 +1,321 @@
+{
+ "tile_id": "c26_newjersey_easternpennsylvania_r2c1",
+ "map_id": "c26_newjersey_easternpennsylvania",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Lehighton",
+  "Stembersville",
+  "Parryville",
+  "Palmerton",
+  "Walnutport",
+  "Slatington",
+  "Treichlers",
+  "Coplay",
+  "Pleasant Cor.",
+  "Schnecksville",
+  "Orefield",
+  "Fogelsville",
+  "Walberts",
+  "Trexlertown",
+  "Breinigsville",
+  "Emaus",
+  "Allentown",
+  "Northampton",
+  "Catasauqua",
+  "Bethlehem",
+  "Butztown",
+  "Center Valley",
+  "Carpentersville",
+  "Riegelsville",
+  "Kintnersville",
+  "Windgap",
+  "Martins Creek",
+  "Stockertown",
+  "Nazareth",
+  "Bath",
+  "Easton",
+  "Alpha",
+  "Springtown",
+  "Holland"
+ ],
+ "edges": [
+  {
+   "a": "Lehighton",
+   "b": "Stembersville",
+   "miles": 6,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stembersville",
+   "b": "Palmerton",
+   "miles": 5,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lehighton",
+   "b": "Parryville",
+   "miles": 4,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "solid line with parallel double thin line near Lehighton"
+  },
+  {
+   "a": "Parryville",
+   "b": "Palmerton",
+   "miles": 4,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Palmerton",
+   "b": "Walnutport",
+   "miles": 4,
+   "surface": "concrete",
+   "route_marker": "163",
+   "confidence": "high"
+  },
+  {
+   "a": "Walnutport",
+   "b": "Slatington",
+   "miles": null,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Slatington",
+   "b": "Schnecksville",
+   "miles": 6,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Walnutport",
+   "b": "Coplay",
+   "miles": 11,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Coplay",
+   "b": "Northampton",
+   "miles": 2,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Northampton name cut on this quadrant, read from adjacent quadrant"
+  },
+  {
+   "a": "Pleasant Cor.",
+   "b": "Schnecksville",
+   "miles": 4,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Schnecksville",
+   "b": "Orefield",
+   "miles": 5,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Orefield",
+   "b": "Walberts",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Walberts",
+   "b": "Allentown",
+   "miles": 4,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Orefield",
+   "b": "Fogelsville",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fogelsville",
+   "b": "Trexlertown",
+   "miles": 3,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Trexlertown",
+   "b": "Allentown",
+   "miles": 9,
+   "surface": "hard_surfaced",
+   "route_marker": "3",
+   "confidence": "high"
+  },
+  {
+   "a": "Trexlertown",
+   "b": "Breinigsville",
+   "miles": 2,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Allentown",
+   "b": "Emaus",
+   "miles": 6,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Coplay",
+   "b": "Allentown",
+   "miles": 8,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Allentown",
+   "b": "Center Valley",
+   "miles": 8,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Allentown",
+   "b": "Bethlehem",
+   "miles": 5,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bethlehem",
+   "b": "Center Valley",
+   "miles": 7,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bethlehem",
+   "b": "Butztown",
+   "miles": 4,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Butztown",
+   "b": "Easton",
+   "miles": 8,
+   "surface": "concrete",
+   "route_marker": "3",
+   "confidence": "high",
+   "note": "labelled WM PENN HY"
+  },
+  {
+   "a": "Bethlehem",
+   "b": "Nazareth",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "numbers 4 and 6 both printed along this segment; no single mileage"
+  },
+  {
+   "a": "Northampton",
+   "b": "Bath",
+   "miles": 6,
+   "surface": "concrete",
+   "route_marker": "175",
+   "confidence": "high"
+  },
+  {
+   "a": "Bath",
+   "b": "Nazareth",
+   "miles": 4,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Nazareth",
+   "b": "Stockertown",
+   "miles": 3,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Nazareth",
+   "b": "Easton",
+   "miles": 5,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stockertown",
+   "b": "Windgap",
+   "miles": 7,
+   "surface": "concrete",
+   "route_marker": "166",
+   "confidence": "high"
+  },
+  {
+   "a": "Stockertown",
+   "b": "Easton",
+   "miles": null,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "a parallel hard surfaced road also links them"
+  },
+  {
+   "a": "Martins Creek",
+   "b": "Easton",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Easton",
+   "b": "Riegelsville",
+   "miles": 9,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "start of line near Alpha/Easton unclear"
+  },
+  {
+   "a": "Riegelsville",
+   "b": "Kintnersville",
+   "miles": null,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "low"
+  }
+ ]
+}

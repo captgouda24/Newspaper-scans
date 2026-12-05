@@ -1,0 +1,338 @@
+{
+ "tile_id": "c26_newjersey_easternpennsylvania_r4c3",
+ "map_id": "clason1926_newjersey_easternpennsylvania",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Windsor",
+  "Etra",
+  "Robbinsville",
+  "Hamilton Square",
+  "Yardville",
+  "Allentown",
+  "Groveville",
+  "Nelsonville",
+  "Imlaystown",
+  "Davis",
+  "Cream Ridge",
+  "Prospertown",
+  "Hornerstown",
+  "Cassville",
+  "Clarksburg",
+  "Holmeson",
+  "Crosswicks",
+  "Chesterfield",
+  "Georgetown",
+  "Jacobstown",
+  "New Egypt",
+  "Cookstown",
+  "Wrightstown",
+  "Pointville",
+  "Browns Mills",
+  "Pemberton",
+  "New Lisbon",
+  "Birmingham",
+  "Millhurst",
+  "Freehold",
+  "Howell",
+  "Adelphia",
+  "Farmingdale",
+  "Allenwood",
+  "Van Hiseville",
+  "Lakewood",
+  "Herbertsville",
+  "W. Point Pleasant",
+  "Whitesville",
+  "Laurelton",
+  "Osbornville",
+  "Silverton",
+  "Lakehurst",
+  "Whiting",
+  "Keswick Grove",
+  "Toms River",
+  "Island Heights",
+  "Pine Beach"
+ ],
+ "edges": [
+  {
+   "a": "Windsor",
+   "b": "Robbinsville",
+   "miles": 3,
+   "surface": "concrete",
+   "route_marker": "1",
+   "confidence": "high"
+  },
+  {
+   "a": "Robbinsville",
+   "b": "Yardville",
+   "miles": 4,
+   "surface": "mixed",
+   "route_marker": "1",
+   "confidence": "low",
+   "note": "solid near Robbinsville, dashed toward Yardville"
+  },
+  {
+   "a": "Robbinsville",
+   "b": "Hamilton Square",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Robbinsville",
+   "b": "Allentown",
+   "miles": 4,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Yardville",
+   "b": "Allentown",
+   "miles": 5,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Allentown",
+   "b": "Imlaystown",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "passes an unlabelled dot near Nelsonville label; numbers 3 and 1 nearby"
+  },
+  {
+   "a": "Allentown",
+   "b": "Davis",
+   "miles": 2,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Davis",
+   "b": "Cream Ridge",
+   "miles": null,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Allentown",
+   "b": "Clarksburg",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "passes junction with Imlaystown spur"
+  },
+  {
+   "a": "Millhurst",
+   "b": "Freehold",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Freehold",
+   "b": "Adelphia",
+   "miles": 3,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Adelphia",
+   "b": "Farmingdale",
+   "miles": null,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Freehold",
+   "b": "Howell",
+   "miles": 3,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Adelphia",
+   "b": "Lakewood",
+   "miles": 9,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "runs along Farmingdale label but not through Farmingdale dot"
+  },
+  {
+   "a": "Farmingdale",
+   "b": "Lakewood",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "2 and 6 printed either side of an unnamed junction"
+  },
+  {
+   "a": "Van Hiseville",
+   "b": "Lakewood",
+   "miles": 5,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Van Hiseville",
+   "b": "Lakewood",
+   "miles": 10,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "northern loop route"
+  },
+  {
+   "a": "Cassville",
+   "b": "Van Hiseville",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Jacobstown",
+   "b": "New Egypt",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Jacobstown",
+   "b": "Cookstown",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cookstown",
+   "b": "New Egypt",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Cookstown",
+   "b": "Wrightstown",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wrightstown",
+   "b": "Georgetown",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wrightstown",
+   "b": "Pointville",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pointville",
+   "b": "Browns Mills",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wrightstown",
+   "b": "Birmingham",
+   "miles": null,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Pemberton",
+   "b": "Browns Mills",
+   "miles": null,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Browns Mills",
+   "b": "Whiting",
+   "miles": 11,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Egypt",
+   "b": "Whiting",
+   "miles": 12,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "line starts near New Egypt/Cookstown labels; start point unclear"
+  },
+  {
+   "a": "Whiting",
+   "b": "Lakehurst",
+   "miles": 5,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "2 printed between Whiting and an unnamed junction, 5 beyond it"
+  },
+  {
+   "a": "Lakehurst",
+   "b": "Toms River",
+   "miles": 8,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lakewood",
+   "b": "Toms River",
+   "miles": null,
+   "surface": "concrete",
+   "route_marker": "4",
+   "confidence": "low",
+   "note": "5 printed near Whitesville; intermediate junctions"
+  },
+  {
+   "a": "Lakewood",
+   "b": "Laurelton",
+   "miles": null,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Toms River",
+   "b": "Island Heights",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  }
+ ]
+}

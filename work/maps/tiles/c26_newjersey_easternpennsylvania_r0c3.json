@@ -1,0 +1,115 @@
+{
+ "tile_id": "c26_newjersey_easternpennsylvania_r0c3",
+ "map_id": "c26_newjersey_easternpennsylvania",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Blue Mountain",
+  "High Point",
+  "Colesville",
+  "Unionville",
+  "Quarryville",
+  "Glenwood",
+  "Sussex",
+  "Vernon",
+  "McAfee Valley",
+  "Papakating",
+  "Hamburg",
+  "Kampe",
+  "L. Wawayanda",
+  "Lakeside",
+  "Moe",
+  "Sterling Forest",
+  "Awosting",
+  "Hewitt",
+  "Warwick",
+  "Harriman",
+  "Tuxedo Park"
+ ],
+ "edges": [
+  {
+   "a": "Blue Mountain",
+   "b": "Colesville",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Colesville",
+   "b": "Sussex",
+   "miles": 8,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Colesville",
+   "b": "Unionville",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "branches off the Colesville-Sussex road at an unnamed junction south of Colesville"
+  },
+  {
+   "a": "Sussex",
+   "b": "Unionville",
+   "miles": 8,
+   "surface": "concrete",
+   "route_marker": "8",
+   "confidence": "low",
+   "note": "Yellow route; Quarryville dot sits on a short spur off this road at the 8 shield"
+  },
+  {
+   "a": "Papakating",
+   "b": "Sussex",
+   "miles": 5,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "joins the road from the west just before Sussex"
+  },
+  {
+   "a": "Sussex",
+   "b": "Hamburg",
+   "miles": 5,
+   "surface": "hard_surfaced",
+   "route_marker": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Hamburg",
+   "b": "McAfee Valley",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McAfee Valley",
+   "b": "Vernon",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Awosting",
+   "b": "Hewitt",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "very short link at bottom edge"
+  },
+  {
+   "a": "Harriman",
+   "b": "Tuxedo Park",
+   "miles": 9,
+   "surface": "hard_surfaced",
+   "route_marker": "17",
+   "confidence": "high",
+   "note": "Harriman label cut at right edge; crosses an east-west road at unnamed junction"
+  }
+ ]
+}
