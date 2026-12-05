@@ -7,13 +7,13 @@ Generated 2026-12-05 23:05 UTC, after the latest queue action. It updates whenev
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
-| dun_refbook_pages | 16490 | 0 | 0 | 1 | 0 | 12 |
+| dun_refbook_pages | 16489 | 0 | 0 | 2 | 0 | 12 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Patrick Zhao | 2026-12-05 22:51 | dun_refbook_pages: pass | 0 | 1 | 2857 | 0 min ago |
+| Patrick Zhao | 2026-12-05 22:51 | dun_refbook_pages: pass | 1 | 1 | 2857 | 0 min ago |
 | Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 5 min ago |
 | Ame | 2026-12-05 21:39 | dun_refbook_pages: pass | 1 | 2 | 5921 | 62 min ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 2.2 h ago |
@@ -35,6 +35,7 @@ Generated 2026-12-05 23:05 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| Djan1905v147p1_0159 | dun_refbook_pages | Patrick Zhao | 2026-12-05 23:05 | 0 min |
 | Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-05 22:03 | 62 min |
 
 ## Recently finished (latest 25)
