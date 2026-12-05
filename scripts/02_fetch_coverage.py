@@ -12,6 +12,8 @@ Modes
             -> data/raw/ca_title_5yr_issues.csv  (lccn, bucket_start, n_issues)
   yearly  : for lccns in a file, per-decade requests for dl=issue and dl=page
             -> data/raw/ca_title_year_issues.csv (lccn, year, n_issues, n_pages)
+State-level queries (fa=location_state:X) were tried and time out (HTTP 503 after 45 s), so
+state totals are aggregated from title-level counts instead.
 Checkpoints are JSONL in data/raw/_ckpt/ so a restart resumes.
 """
 import sys, json, time, threading, os, csv, random
@@ -31,12 +33,14 @@ def throttle():
         if wait > 0: time.sleep(wait)
         _last[0] = time.time()
 
-def dates_facet(lccn, d1, d2, dl):
-    url = f"{BASE}?dl={dl}&dates={d1}/{d2}&fa=number_lccn:{lccn}&fo=json&c=1&at=facets,pagination"
+def dates_facet(lccn, d1, d2, dl, field="number_lccn"):
+    from urllib.parse import quote_plus
+    url = f"{BASE}?dl={dl}&dates={d1}/{d2}&fa={field}:{quote_plus(lccn)}&fo=json&c=1&at=facets,pagination"
     for k in range(8):
         throttle()
         try:
-            r = S.get(url, timeout=90)
+            t1 = time.time(); r = S.get(url, timeout=(10, 30))
+            if os.environ.get("TIMING"): print(f"{r.status_code} {time.time()-t1:.1f}s", file=sys.stderr, flush=True)
             if r.status_code == 429 or r.status_code >= 500:
                 raise RuntimeError(f"HTTP {r.status_code}")
             if r.status_code == 404:
@@ -53,7 +57,7 @@ def dates_facet(lccn, d1, d2, dl):
                 out["_total"] = d["pagination"]["total"]
             return out
         except Exception as e:
-            sl = min(300, 5 * 2 ** k) + random.random() * 3
+            sl = min(120, 3 * 2 ** k) + random.random() * 3
             print(f"retry {lccn} {d1}-{d2} {dl}: {e}; sleep {sl:.0f}", file=sys.stderr, flush=True)
             time.sleep(sl)
     raise RuntimeError(f"failed {url}")
