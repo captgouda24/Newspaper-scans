@@ -1,0 +1,64 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn86063758_19200302_e1_p136_002",
+ "lccn": "sn86063758",
+ "pub_date": "1920-03-02",
+ "page_seq": 136,
+ "legible": "yes",
+ "cut_off": true,
+ "ad_kind": "bank_finance",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "S. G. Holt",
+  "address_text": "Over J. H. Summer & Co.'s StSore.",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Stock now selling at $1.50 per share",
+   "product": "stock, oil company shares",
+   "brand": "Noco Petroleum",
+   "branded": true,
+   "priced": true,
+   "price_text": "$1.50 per share",
+   "price_cents": 150,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "First dividend of 5 per cent. will be paid April 40th",
+   "product": "stock dividend",
+   "brand": "Noco Petroleum",
+   "branded": true,
+   "priced": true,
+   "price_text": "5 per cent.",
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Stock-selling ad for Noco Petroleum Co. shares; box top cuts through the ad (starts mid-way through a preceding balance sheet of another/parent company ending 'Total $7,830,031.30'). Balance-sheet figures (Noco Petroleum Co. balance sheet as at December 31, 1919) not recorded as items. 'April 40th' and 'StSore' are misprints, transcribed verbatim. Share price unit 'per share' -> unit other. Chose ad_kind bank_finance (securities sale).",
+ "transcriber": {
+  "who": "Claude pilot F",
+  "model_note": "Claude Opus 5.5 (claude-opus-5-5)",
+  "zoom_used": false
+ }
+}

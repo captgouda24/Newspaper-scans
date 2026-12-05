@@ -1,0 +1,11 @@
+{
+ "task_id": "ADP003",
+ "type": "ads_transcribe",
+ "who": "Claude pilot F",
+ "claimed_at": "2026-12-05T17:46:30.009765+00:00",
+ "done_at": "2026-12-05T17:55:27.093338+00:00",
+ "session": "a9f684a2-a7d3-5f12-973a-c626433ac8e8",
+ "main_commit": "57e227be89b5a026f0ea4c79a88195006f8c6ace",
+ "items": 25,
+ "notes": "25 ads, 395 items (257 priced), 2 rates; all crops fetched. Interpretations: (1) Rexall one-cent sale (p140) and similar '30c X, 2 for 31c' lines -> two items each (single regular price qty 1, pair price qty 2). (2) One price covering a list of variants (whiskey keg prices for 15 liquors; shirt range for 4 fabrics) -> price recorded once, variants as unpriced items. (3) W. P. Derrick ad quotes prices it PAYS for produce in prose -> contains_market_table true, buying prices only in notes. (4) Bank statements: balance-sheet figures not itemized; only '4% on savings' as priced item unit other. (5) '$X and up' -> price_cents X, not a range. (6) Partly blotted/cut digits -> '?' and price_cents null (Par Plate teaspoons, Rexall chocolates, hair brushes, Goodyear 35x5 $41.0?, batiste 8?c regular). (7) Bamberg Herald masthead rate box -> ad_kind other. (8) Tobacco account-of-sale ad: advertiser not printed (null), grade prices treated as market table, sample charges itemized with item.advertiser. (9) Southern Railway 'one fare plus 25/50 cents' -> rate_cents null. Cut-off boxes: W. O. Wilson top, R. H. Anderson bottom, Pinkham bottom, Noco stock top, Dickson Drug top/right/bottom. Multi-ad boxes: Mower Co+Commercial Bank, Wilson+Southern Supply."
+}

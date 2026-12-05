@@ -1,0 +1,74 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn86063790_19051012_e1_p260_004",
+ "lccn": "sn86063790",
+ "pub_date": "1905-10-12",
+ "page_seq": 260,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "transport_travel",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Southern Railway",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "extension for an additional ten days on deposit of ticket and payment of fee of 50c",
+   "product": "ticket extension fee",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "fee of 50c",
+   "price_cents": 50,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [
+  {
+   "text": "To Washington D. C. and Return ... One fare plus 25 cents for the round trip",
+   "mode": "rail",
+   "kind": "passenger",
+   "origin": null,
+   "destination": "Washington D. C.",
+   "commodity": null,
+   "rate_text": "One fare plus 25 cents for the round trip",
+   "rate_cents": null,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": "Acc't American Bankers Association October 10th-13th 1905. Tickets on sale Otober 8th and 9th, final limit October 15th, with privilege of extension for an additional ten days on deposit of ticket and payment of fee of 50c"
+  },
+  {
+   "text": "To Chicago, Ill., and Return ... One fare plus 50 cents for the round trip",
+   "mode": "rail",
+   "kind": "passenger",
+   "origin": null,
+   "destination": "Chicago, Ill.",
+   "commodity": null,
+   "rate_text": "One fare plus 50 cents for the round trip",
+   "rate_cents": null,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": "Account National Baptist Convention, Colorado October 25th-31st, 1905. Tickets on sale October 23rd and 24th, limited to return leaving Chicago not later than November 5th, 1905."
+  }
+ ],
+ "notes": "Two round-trip passenger excursion rates, both 'One fare plus 25/50 cents' - rate_cents left null because the base fare is not printed (no origin printed either). The 50c ticket-extension fee recorded as a priced item (so has_prices true). Agents: R. W. Hunt, D. P. A., Charleston, S. C.; Brooks Morgan, A. G. P. A., Atlanta, Georgia - advertiser town/state left null (two agents' towns, not the advertiser's own address). 'Otober' misprint kept verbatim in valid_text.",
+ "transcriber": {
+  "who": "Claude pilot F",
+  "model_note": "Claude Opus 5.5 (claude-opus-5-5)",
+  "zoom_used": false
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "schema": "ads_transcribe/v2",
+ "ad_id": "sn86063761_19221122_e1_p244_012",
+ "lccn": "sn86063761",
+ "pub_date": "1922-11-22",
+ "page_seq": 244,
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "GREGORY CONDER MULE CO.",
+  "address_text": "11?9 Hampton St",
+  "town": "Columbia",
+  "state": "S. C.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Two-horse wagons standard make from $75 to $85.",
+   "product": "wagons, two-horse",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "from $75 to $85",
+   "price_cents": 7500,
+   "price_high_cents": 8500,
+   "is_range": true,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Good Buggies standard make from $50.00 up.",
+   "product": "buggies",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "from $50.00 up",
+   "price_cents": 5000,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Sets harness $15.00 up.",
+   "product": "harness",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$15.00 up",
+   "price_cents": 1500,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "set",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Poor print. Street number reads '11?9' (third digit blurred, 0 or 6), kept with '?'. 'standard make' read as descriptive, not a brand. '$50.00 up' recorded as price_cents 5000, not a range.",
+ "transcriber": {
+  "who": "Claude pilot F",
+  "model_note": "Claude Opus 5.5 (claude-opus-5-5)",
+  "zoom_used": true
+ }
+}
