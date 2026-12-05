@@ -1,0 +1,77 @@
+{
+ "schema": "ads_page/v1",
+ "page_id": "sn83045433_1915092601_0281",
+ "ad_id": "sn83045433_1915092601_0281_a006",
+ "lccn": "sn83045433",
+ "pub_date": "1915-09-26",
+ "page_seq": 281,
+ "bbox": [
+  0.84,
+  0.46,
+  0.993,
+  0.597
+ ],
+ "columns": [
+  8,
+  8
+ ],
+ "format": "display",
+ "found_in": "overview",
+ "legible": "partly",
+ "cut_off": false,
+ "ad_kind": "services",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Walton Hotel Co.",
+  "address_text": "Broad & Locust",
+  "town": "Philadelphia",
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Rooms, without bath $1.50",
+   "product": "hotel room",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$1.50",
+   "price_cents": 150,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "partly"
+  },
+  {
+   "text": "Rooms, with bath $2.00",
+   "product": "hotel room with bath",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$2.00",
+   "price_cents": 200,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "partly"
+  }
+ ],
+ "rates": [],
+ "notes": "Room prices in small dotted lines; read as $1.50 and $2.00 (per day not printed). Louis Lukes, President-Manager.",
+ "transcriber": {
+  "who": "Claude (ads_page test)",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}
