@@ -66,24 +66,28 @@ for f in files:
                          divided_liability_d=int("(d)" in note), worth_low_usd=lo, worth_high_usd=hi, credit_grade=grade,
                          notes=note.replace("(d)", "").strip(" ;"), check_flag=flag, key_id=KEY_ID, _seg=(img, side, col, seg)))
     if not first_f and False: pass
-# remove overlap: the longest run at the top of a segment that repeats the end of the previous segment in the same column
-def kk(r): return (r["firm_name"].lower().replace(" ", ""), r["capital_rating_code"], r["credit_rating_code"])
-out, dropped = [], 0
-for r in rows:
-    seg = r["_seg"]
-    out.append(r)
+# remove overlap between vertically adjacent crops of one column
+def kn(r): return r["firm_name"].lower().replace(" ", "").replace(".", "")
+def merge_into(x, y):
+    """x (upper crop) and y (lower crop) are the same printed line; keep the more complete reading in x."""
+    for f in ("line_of_trade", "capital_rating_code", "credit_rating_code", "notes", "margin_trade_symbol"):
+        if not x[f] and y[f]: x[f] = y[f]
+        elif x[f] and y[f] and x[f] != y[f]:
+            if f in ("line_of_trade", "notes") and len(y[f]) > len(x[f]): x[f] = y[f]
+            elif f in ("capital_rating_code", "credit_rating_code"): x["check_flag"] = (x["check_flag"] + ";overlap_disagree").strip(";")
+    if y["divided_liability_d"]: x["divided_liability_d"] = 1
+    lo, hi, grade, flag = decode(x["capital_rating_code"], x["credit_rating_code"])
+    x["worth_low_usd"], x["worth_high_usd"], x["credit_grade"] = lo, hi, grade
 segs = {}
-for r in out: segs.setdefault(r["_seg"], []).append(r)
-order_ = list(segs)
+for r in rows: segs.setdefault(r["_seg"], []).append(r)
+order_ = list(segs); dropped = 0
 for a_, b_ in zip(order_, order_[1:]):
     if a_[:3] != b_[:3]: continue
     A, B = segs[a_], segs[b_]
     best = 0
-    for k in range(1, min(len(A), len(B), 12) + 1):
-        if [kk(x) for x in A[-k:]] == [kk(x) for x in B[:k]]: best = k
-    for x, y in zip(A[-best:] if best else [], B[:best]):
-        if y["notes"] and not x["notes"]: x["notes"] = y["notes"]
-        if y["divided_liability_d"] and not x["divided_liability_d"]: x["divided_liability_d"] = 1
+    for k in range(1, min(len(A), len(B), 15) + 1):   # longest suffix of A equal (by firm name) to a prefix of B
+        if [kn(x) for x in A[-k:]] == [kn(x) for x in B[:k]]: best = k
+    for x, y in zip(A[len(A) - best:], B[:best]): merge_into(x, y)
     segs[b_] = B[best:]; dropped += best
 rows = [r for s_ in order_ for r in segs[s_]]
 line_by_col = {}
