@@ -18,14 +18,14 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Nathan Nguyen | 2026-12-06 18:33 |  | 0 | 100 | 4631 | 0 min ago | 81% | 24% | 2026-12-09 18:00 | 0 min ago |
-| Benjamin Bjerkan-Wade |  |  | 5 | 0 | 0 | 15 min ago |  |  |  |  |
+| Benjamin Bjerkan-Wade |  |  | 5 | 0 | 0 | 16 min ago |  |  |  |  |
 | Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 20 min ago | 21% | 46% | 2026-12-08 19:00 | 20 min ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 2.7 h ago | 43% | 16% | 2026-12-11 16:00 | 2.7 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 10.7 h ago |  | 99% | 2026-12-09 20:00 | 10.7 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 12.0 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 12.5 h ago |  |  |  |  |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 12.7 h ago |  |  |  |  |
-| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 14.3 h ago |  |  |  |  |
+| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 14.4 h ago |  |  |  |  |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 15.0 h ago |  |  |  |  |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 16.0 h ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 22.2 h ago |  |  |  |  |
@@ -47,7 +47,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| MT_sn84026837_18730305e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:52 | 15 min |
+| MT_sn84026837_18730305e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:52 | 16 min |
 | MT_sn84020594_18730118e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:49 | 18 min |
 | MT_sn84026837_18730127e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:47 | 20 min |
 | MT_sn84026837_18730403e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:38 | 29 min |
