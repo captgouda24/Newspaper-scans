@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:01:02.217812+00:00",
+ "generated": "2026-12-06T18:03:40.042606+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642222,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 71
+   "done": 72
   }
  },
  "issues": {
-  "issues": 91,
-  "pages": 406,
+  "issues": 92,
+  "pages": 410,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -103,7 +103,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -280,7 +280,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -490,7 +490,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 31,
+    "issues_complete": 29,
     "market_reports": 69,
     "quotes": 763
    },
@@ -518,40 +518,40 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 55,
-    "pages": 195,
+    "issues_touched": 56,
+    "pages": 199,
     "ads": 2222,
     "items": 6930,
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 55,
-    "market_reports": 115,
-    "quotes": 1317
+    "issues_complete": 57,
+    "market_reports": 120,
+    "quotes": 1398
    },
    "checked": "2026-12-06T17:33:40.885245+00:00",
    "calib": [],
-   "done": 62,
-   "items": 3539,
-   "last": "2026-12-06T18:01:01.584423+00:00",
-   "open": 1,
+   "done": 63,
+   "items": 3620,
+   "last": "2026-12-06T18:03:36.406404+00:00",
+   "open": 0,
    "by_type": {
     "market_tables": {
-     "tasks": 41,
-     "items": 1317
+     "tasks": 42,
+     "items": 1398
     },
     "ads_page": {
      "tasks": 21,
      "items": 2222
     }
    },
-   "done_24h": 62,
-   "done_7d": 62,
+   "done_24h": 63,
+   "done_7d": 63,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T18:00:56.897579+00:00",
+    "at": "2026-12-06T18:03:39.381650+00:00",
     "five_hour": {
-     "used_pct": 43.0,
+     "used_pct": 44.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
@@ -586,7 +586,7 @@
      "items": 50
     }
    },
-   "done_24h": 1,
+   "done_24h": 0,
    "done_7d": 2,
    "first": "2026-12-05T17:46:29.838354+00:00",
    "limits": null
@@ -679,7 +679,7 @@
      "items": 50
     }
    },
-   "done_24h": 1,
+   "done_24h": 0,
    "done_7d": 2,
    "first": "2026-12-05T17:46:30.009765+00:00",
    "limits": null
@@ -894,13 +894,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84020594_18721211e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:01:01.584423+00:00",
-   "stale": false
-  },
-  {
    "task_id": "Djan1910v167p1_0317",
    "type": "dun_refbook_pages",
    "who": "Ame",
@@ -972,6 +965,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84020594_18721211e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T18:01:01.584423+00:00",
+   "done_at": "2026-12-06T18:03:36.406404+00:00",
+   "items": 81,
+   "tokens": 126820,
+   "usage": "",
+   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 5 reports/81 quotations. s01 Philadelphia Markets Dec 11 (17 q; 'Lard $8@14' clearly printed, likely misprint, kept; Western red '$1 80@1.83'; unitless prices by convention). s02 gold close '112 1/?' null. s04 Stocks, Gold (14 q; 8 rows partly - blurred fractions; UP 88 1/4 suspicious vs ~38; '7-20s 1862' as p"
+  },
   {
    "task_id": "MT_sn84026822_18700609e1",
    "type": "market_tables",
@@ -1510,17 +1514,6 @@
    "tokens": 90590,
    "usage": "",
    "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable in unattended run. Reports only on p4 (m001 gold/govt bonds, m002 Wholesale Prices). Doubts: m001 10-40s price '113 1/?' denominator hidden, numbers null; 1868 5-20s 115 5/8 and US 6s 1881 118 1/4 marked partly legible; m002 market_place null (no town printed). Pages 1-3 no reports."
-  },
-  {
-   "task_id": "AP_sn84026836_18720109e1_p01",
-   "type": "ads_page",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T04:09:00.398311+00:00",
-   "done_at": "2026-12-06T15:18:12.112024+00:00",
-   "items": 109,
-   "tokens": 340812,
-   "usage": "33% \u2192 35%",
-   "notes": "usage 33%->35%. budget: until NO WORK OPEN/stop/usage low (last task of this session). Model: Claude Opus 5.5 (claude-opus-5-5), medium effort, 1 worker per page. Issue has 4 pages; task covered 1-2. s01: 52 ads; paper fold y~0.50-0.55 damages lines in 5 ads (legible partly); two Godey prices with unreadable digit ('7 ?0', '$?.50') left price_cents null. s02: 57 ads, 8 cols, ads in cols 5-8; 3 pos"
   }
  ],
  "released": [
