@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T23:31:59.653568+00:00",
+ "generated": "2026-12-06T23:32:05.264145+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 23262,
    "held": 0,
    "pilot": 0,
-   "claimed": 37,
+   "claimed": 34,
    "stale": 0,
-   "done": 18
+   "done": 21
   },
   "market_tables": {
    "ready": 10,
@@ -68,11 +68,11 @@
  "local_markets": {
   "issues_total": 23316,
   "issues_quarterly": 7773,
-  "issues_done": 18,
+  "issues_done": 20,
   "issues_with_local": 3,
   "price_rows": 100,
   "papers_total": 173,
-  "papers_seen": 15,
+  "papers_seen": 16,
   "papers_with_local": 3
  },
  "people": [
@@ -129,7 +129,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -205,13 +205,13 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 14,
+   "done": 17,
    "items": 4831,
-   "last": "2026-12-06T23:31:57.022035+00:00",
-   "open": 20,
+   "last": "2026-12-06T23:32:04.458570+00:00",
+   "open": 17,
    "by_type": {
     "market_local": {
-     "tasks": 12,
+     "tasks": 15,
      "items": 70
     },
     "dun_refbook_pages": {
@@ -219,11 +219,11 @@
      "items": 4761
     }
    },
-   "done_24h": 12,
-   "done_7d": 14,
+   "done_24h": 15,
+   "done_7d": 17,
    "first": "2026-12-05T17:12:52.104091+00:00",
    "limits": {
-    "at": "2026-12-06T23:31:58.964491+00:00",
+    "at": "2026-12-06T23:32:04.452933+00:00",
     "seven_day": {
      "used_pct": 86.0,
      "resets_at": "2026-12-11T14:00:00+00:00"
@@ -271,7 +271,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -347,7 +347,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -577,7 +577,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 29,
+    "issues_complete": 27,
     "market_reports": 69,
     "quotes": 763
    },
@@ -612,7 +612,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 92,
+    "issues_complete": 94,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1040,13 +1040,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn86079037_18700713e1",
-   "type": "market_local",
-   "who": "Claude (owner session)",
-   "claimed_at": "2026-12-06T23:30:51.122565+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84027183_18700714e1",
    "type": "market_local",
    "who": "Claude (owner session)",
@@ -1236,20 +1229,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn83035174_18700713e1",
-   "type": "market_local",
-   "who": "Claude (owner session)",
-   "claimed_at": "2026-12-06T23:30:51.119985+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85038115_18700712e1_R",
-   "type": "market_local",
-   "who": "Claude (owner session)",
-   "claimed_at": "2026-12-06T23:30:51.117160+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720312e1_p01",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -1321,6 +1300,39 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn86079037_18700713e1",
+   "type": "market_local",
+   "who": "Claude (owner session)",
+   "claimed_at": "2026-12-06T23:30:51.122565+00:00",
+   "done_at": "2026-12-06T23:32:04.458570+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions: nothing to read (feeder); owner live test of feeder"
+  },
+  {
+   "task_id": "ML_sn83035174_18700713e1",
+   "type": "market_local",
+   "who": "Claude (owner session)",
+   "claimed_at": "2026-12-06T23:30:51.119985+00:00",
+   "done_at": "2026-12-06T23:32:04.456258+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions: nothing to read (feeder); owner live test of feeder"
+  },
+  {
+   "task_id": "ML_sn85038115_18700712e1_R",
+   "type": "market_local",
+   "who": "Claude (owner session)",
+   "claimed_at": "2026-12-06T23:30:51.117160+00:00",
+   "done_at": "2026-12-06T23:32:04.453573+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions: nothing to read (feeder); owner live test of feeder"
+  },
   {
    "task_id": "ML_sn83035595_18700114e1",
    "type": "market_local",
@@ -1837,39 +1849,6 @@
    "tokens": 37668,
    "usage": "",
    "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 43 edges, 24 low confidence, schema ok. LEGEND MISMATCH (all Maine tiles): the Maine sheet legend shows only Concrete, Through Routes and Other Thoroughfares; Through Routes (heavy solid line) has no class in map_edges.md, so those edges have surface 'unclear', low confidence. Please add a class "
-  },
-  {
-   "task_id": "M00240",
-   "type": "map_edges",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-06T19:47:02.971360+00:00",
-   "done_at": "2026-12-06T20:00:50.185885+00:00",
-   "items": 17,
-   "tokens": 35880,
-   "usage": "",
-   "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 17 edges, 8 low confidence, schema ok. LEGEND MISMATCH (all Maine tiles): the Maine sheet legend shows only Concrete, Through Routes and Other Thoroughfares; Through Routes (heavy solid line) has no class in map_edges.md, so those edges have surface 'unclear', low confidence. Please add a class f"
-  },
-  {
-   "task_id": "Djan1910v167p1_0297",
-   "type": "dun_refbook_pages",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-06T19:22:08.970030+00:00",
-   "done_at": "2026-12-06T19:46:48.890651+00:00",
-   "items": 2994,
-   "tokens": 294258,
-   "usage": "",
-   "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus 5.5 low effort, scan-workers (tokens = 2 transcription + spot-check workers). 2994 rows, 0 hard errors, tesseract ok. TOWN INDEX LOOKS WRONG HERE, please rerun/review: worker town differs on 961 rows. The wide city headings for CEDAR RAPIDS and CLINTON were read as '?' and CARROLL's heading is missing from town_index.csv, so the "
-  },
-  {
-   "task_id": "Djan1910v167p1_0295",
-   "type": "dun_refbook_pages",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-06T19:22:05.038953+00:00",
-   "done_at": "2026-12-06T19:45:19.945558+00:00",
-   "items": 2806,
-   "tokens": 309138,
-   "usage": "",
-   "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus 5.5 low effort, scan-workers (tokens = 2 transcription + fix-up + spot-check workers). 2806 rows, tesseract ok. State hint INDIANA/IOWA, but Iowa starts on image 294 (ABBOTT), so the whole task is IOWA (passed --state IOWA). 1 hard error left with X note: Townsend W. J. W. rated H 2 1/2 (not in 1910 key); fix-up worker re-read it"
   }
  ],
  "released": [
