@@ -539,3 +539,83 @@ Scripts: `scripts/efficiency/gutter_tiles.py`. Outputs: `output/efficiency_test/
 1. Keep the overview and the full sweep.
 2. Switch tiles to gutter-aligned cuts with no overlap. That gives fewer, cleaner images and fewer split ads. Next step: one live task with the new tiles, comparing tokens and records.
 3. Use templates and OCR only to order and prioritise the work, never to skip.
+
+## 21. A cheap first pass with routing by size? (2026-12-06)
+
+Script: `scripts/efficiency/route_by_ocr.py`; results: `output/efficiency_test/routing_rules.txt`.
+
+**Data.**
+- The 17 effort-test ads with any disagreement between runs. The other 3 of the 20 agreed in every run, so they had no omissions.
+- The 6 pilot ads of section 15.
+- For each ad, the price-like words in the LoC ALTO OCR of its box.
+- Reference: the majority across the 7 runs, or the max-effort run on ties.
+
+**Where Opus low dropped items:**
+
+| Ad | Items dropped (of reference) | Price words in OCR | Share of page |
+|---|---|---|---|
+| p413 (long price list) | 23 of 93 | 43 | 0.35 |
+| p228 | 3 of 45 | 55 | 0.36 |
+| p790 (classified florist) | 17 of 26 | 2 | 0.07 |
+| p75 | 1 of 7 | — | — |
+| p502 | 1 of 5 | — | — |
+| p671 | 1 of 3 | — | — |
+
+- The p790 drops are partly a dispute over what counts as an item.
+- Opus medium got all four small or classified ads right.
+
+**Rules:**
+- **Before reading** (route by OCR price count ≥ 10, 20 or 30, or by box area ≥ 0.25 of the page):
+  - flags 14–27% of ads;
+  - catches the 2 large price-list omissions;
+  - catches none of the 4 small or classified ones.
+- **After reading** (flag when the transcribed price count is below the OCR count): fails. OCR undercounts prices on big ads (43 OCR prices on an ad that prints about 79), so low effort's 70 looked complete. It flagged 1 ad of 16.
+
+**Size distribution in the 47 finished `ads_page` tasks (1,316 ads).**
+- Writing work is approximated as characters written plus 60 per item.
+
+| Priced items | Share of ads | Share of writing work |
+|---|---|---|
+| none | 70% | 51% |
+| 1–4 | 24% | 24% |
+| 5–19 | 5% | 12% |
+| 20 or more | 1% | 14% |
+
+- The "small and simple" bucket (fewer than 20 priced items and under a quarter of the page) is **98% of ads and 84% of the writing work.**
+
+**Verdict.**
+- Routing by size would send 98% of ads to the cheap setting.
+- In this sample the cheap setting (Opus low) dropped an item in about 4 of 15 small ads. The 95% interval is roughly 8–55%, so the sample is small.
+- So a cheap first pass is **not safe on present evidence**.
+- The only clear win is the reverse: always give big price lists (≥ 20 OCR prices, or a quarter of the page) to medium or higher, split into bands (section 16).
+
+**Usage-meter cost per token by model on Claude plans.** What Anthropic publishes:
+- Usage depends on the model and the effort level chosen.
+- Max gives 5× Pro's usage per five-hour window and per week.
+- There is a weekly limit across all models, plus a separate weekly limit for the top model (Fable).
+- Support pages recommend Sonnet or Haiku as "lower token costs than Opus" ([usage limits](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work), [best practices](https://support.claude.com/en/articles/9797557-usage-limit-best-practices), [Max plan](https://support.claude.com/en/articles/11049741-what-is-the-max-plan)).
+- The Opus 4.5 announcement removed Opus-specific caps and said Max users would get about as many Opus tokens as they used to get Sonnet tokens ([announcement](https://www.anthropic.com/news/claude-opus-4-5)).
+
+What is not published:
+- the exact weight of an Opus token against a Sonnet token on the meter;
+- whether cached tokens count at a discount on plans.
+
+The ratio of API prices (Opus 5.5 at $4/$20 per million tokens in/out, Sonnet 5.5 at $2/$10) suggests about 2×, but that is an inference, not a published plan rule. One reading per model of the usage meter on the same task would settle it.
+
+**Plan for the stratified test (about 60 ads against hand gold):**
+- **Sample: 60 ads from finished `ads_page` records**, 20 in each stratum, spread over 1900–1922 and including classifieds and legal notices:
+  - small: 0–4 priced items;
+  - medium: 5–19;
+  - large: 20 or more, or a quarter of the page or more.
+- **Arms:**
+  - Opus low;
+  - Opus medium (current);
+  - Opus max as a gold candidate.
+- **Gold:**
+  - the max run, plus every field where any arm disagrees, adjudicated by the owner from the image;
+  - estimated 1–2 hours of owner time, mostly on the large stratum.
+- **Cost (est.):**
+  - about 60 × (6.5k + 9k + 17k) ≈ 2M reported tokens;
+  - about $45–90 at API list prices;
+  - very roughly 10–25% of one Max-20x week.
+- **Output:** omission and error rates per stratum and arm, and the size threshold below which low is within 2% of medium. If no such threshold exists, routing is dropped.

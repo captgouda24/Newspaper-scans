@@ -1,0 +1,27 @@
+effort-test ads with a low-effort omission (items dropped vs reference):
+   sn83045462_19100701_e1_p413_005: dropped 23 of 93 items; OCR prices 43; area 0.3536
+   sn87060165_19100217_e1_p790_015: dropped 17 of 26 items; OCR prices 2; area 0.0737
+   sn91064011_19100317_e1_p228_009: dropped 3 of 45 items; OCR prices 55; area 0.357
+   sn85025007_19100729_e1_p75_014: dropped 1 of 7 items; OCR prices 6; area 0.0147
+   sn84026907_19100622_e1_p502_001: dropped 1 of 5 items; OCR prices 2; area 0.0456
+   sn85042354_19101223_e1_p671_003: dropped 1 of 3 items; OCR prices 2; area 0.0945
+before reading, OCR price count >= 10: flags 6/22 ads (27%); catches 2/3 large omissions (>=3 items), 2/6 of all omissions
+before reading, OCR price count >= 20: flags 5/22 ads (23%); catches 2/3 large omissions (>=3 items), 2/6 of all omissions
+before reading, OCR price count >= 30: flags 3/22 ads (14%); catches 2/3 large omissions (>=3 items), 2/6 of all omissions
+before reading, box area >= 0.1 of page: flags 7/22; catches 2/3 large omissions
+before reading, box area >= 0.25 of page: flags 4/22; catches 2/3 large omissions
+after reading, low-effort priced items < 0.8 x OCR price count: flags 1/16; catches 1/3 large omissions
+after reading, low-effort priced items < 1.0 x OCR price count: flags 1/16; catches 1/3 large omissions
+note: OCR undercounts prices on big ads (p413: 43 OCR prices vs about 79 printed), which is why the after-reading check fails there
+done ads_page records: 1316; formats {'reading_notice': 131, 'display': 590, 'card': 138, 'classified': 389, 'legal': 68}
+  priced items 0-0: 70% of ads, 51% of writing work (chars + items)
+  priced items 1-4: 24% of ads, 24% of writing work (chars + items)
+  priced items 5-9: 3% of ads, 5% of writing work (chars + items)
+  priced items 10-19: 2% of ads, 7% of writing work (chars + items)
+  priced items 20-1000: 1% of ads, 14% of writing work (chars + items)
+  box area 0-0.01 of page: 60% of ads, 26% of writing work
+  box area 0.01-0.05 of page: 31% of ads, 40% of writing work
+  box area 0.05-0.1 of page: 5% of ads, 14% of writing work
+  box area 0.1-0.25 of page: 2% of ads, 10% of writing work
+  box area 0.25-2 of page: 1% of ads, 10% of writing work
+small-and-simple bucket (<20 priced items and <25% of page): 98% of ads, 84% of writing work
