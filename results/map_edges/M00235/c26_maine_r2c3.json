@@ -1,0 +1,153 @@
+{
+ "tile_id": "c26_maine_r2c3",
+ "map_id": "clason1926_maine",
+ "model": "claude-opus",
+ "reading": "Legend crop is complete but shows only Concrete Roads, Through Routes (heavy solid line), Other Thoroughfares (thin double line) and mileage. 'Through Routes' has no matching class in the given list, so heavy solid lines are reported as surface 'unclear' with low confidence. Single thin lines are streams and are not reported. Partially cut names at tile edges (Ho..., Ro..., C..., Car..., de Ch...) are not used as endpoints. Oakfield and Howe Brook have no visible road lines.",
+ "places": [
+  "Masardis",
+  "Oxbow",
+  "Westfield",
+  "Mars Hill",
+  "Blaine",
+  "Bridgwater",
+  "Howe Brook",
+  "Monticello",
+  "Littleton",
+  "Matagamon",
+  "Shin Pond",
+  "Patten",
+  "Smyrna Mills",
+  "Ludlow",
+  "New Limerick",
+  "Oakfield",
+  "Dyer Brook",
+  "Linneus",
+  "Island Falls"
+ ],
+ "edges": [
+  {
+   "a": "Oxbow",
+   "b": "Masardis",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Via unnamed junction on route 158 south of Masardis; printed 5 Oxbow-junction and 4 junction-Masardis, no dot at junction."
+  },
+  {
+   "a": "Oxbow",
+   "b": "Patten",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Via the same unnamed junction; printed 5 Oxbow-junction and 32 junction-Patten."
+  },
+  {
+   "a": "Masardis",
+   "b": "Patten",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": "158",
+   "confidence": "high",
+   "note": "Double line south from Masardis past 158 shield and junction; printed 4 then 32, no dot at junction."
+  },
+  {
+   "a": "Shin Pond",
+   "b": "Patten",
+   "miles": 10,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Patten",
+   "b": "Island Falls",
+   "miles": 11,
+   "surface": "other_thoroughfare",
+   "route_marker": "159",
+   "confidence": "high"
+  },
+  {
+   "a": "Island Falls",
+   "b": "Dyer Brook",
+   "miles": 7,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid line = legend 'Through Routes', no matching class."
+  },
+  {
+   "a": "Dyer Brook",
+   "b": "Smyrna Mills",
+   "miles": 4,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Through Route (heavy solid line)."
+  },
+  {
+   "a": "Smyrna Mills",
+   "b": "Ludlow",
+   "miles": 6,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Through Route (heavy solid line)."
+  },
+  {
+   "a": "Ludlow",
+   "b": "New Limerick",
+   "miles": 4,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Through Route (heavy solid line)."
+  },
+  {
+   "a": "Monticello",
+   "b": "Littleton",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Through Route (heavy solid line)."
+  },
+  {
+   "a": "Monticello",
+   "b": "Bridgwater",
+   "miles": 9,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Through Route labelled AROOSTOOK TRAIL. Label printed 'Bridgwater' with 'Center' on the line below; exact place name uncertain."
+  },
+  {
+   "a": "Bridgwater",
+   "b": "Blaine",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Through Route (heavy solid line). Bridgwater label may read 'Bridgwater Center'."
+  },
+  {
+   "a": "Blaine",
+   "b": "Mars Hill",
+   "miles": 1,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Through Route (heavy solid line)."
+  },
+  {
+   "a": "Mars Hill",
+   "b": "Westfield",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": "24",
+   "confidence": "low",
+   "note": "Through Route; Westfield circle sits against the 24 shield on the heavy line, no mileage printed."
+  }
+ ]
+}

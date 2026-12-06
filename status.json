@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T20:06:55.991312+00:00",
+ "generated": "2026-12-06T20:07:02.876116+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,9 +29,9 @@
    "ready": 177,
    "held": 0,
    "pilot": 0,
-   "claimed": 2,
+   "claimed": 1,
    "stale": 0,
-   "done": 13
+   "done": 14
   },
   "market_tables": {
    "ready": 2642187,
@@ -111,7 +111,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -212,7 +212,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -288,7 +288,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -319,7 +319,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -399,7 +399,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -475,25 +475,25 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 18,
-   "items": 12218,
-   "last": "2026-12-06T20:06:53.397038+00:00",
-   "open": 2,
+   "done": 19,
+   "items": 12232,
+   "last": "2026-12-06T20:07:00.137970+00:00",
+   "open": 1,
    "by_type": {
     "map_edges": {
-     "tasks": 13,
-     "items": 289
+     "tasks": 14,
+     "items": 303
     },
     "dun_refbook_pages": {
      "tasks": 5,
      "items": 11929
     }
    },
-   "done_24h": 18,
-   "done_7d": 18,
+   "done_24h": 19,
+   "done_7d": 19,
    "first": "2026-12-06T19:21:53.046870+00:00",
    "limits": {
-    "at": "2026-12-06T20:06:55.446424+00:00",
+    "at": "2026-12-06T20:07:02.320172+00:00",
     "five_hour": {
      "used_pct": 31.0,
      "resets_at": "2026-12-06T23:00:00+00:00"
@@ -545,7 +545,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 29,
+    "issues_complete": 31,
     "market_reports": 69,
     "quotes": 763
    },
@@ -580,7 +580,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 86,
+    "issues_complete": 94,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -963,13 +963,6 @@
    "stale": false
   },
   {
-   "task_id": "M00235",
-   "type": "map_edges",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-06T20:05:14.925908+00:00",
-   "stale": false
-  },
-  {
    "task_id": "M00251",
    "type": "map_edges",
    "who": "Lorenzo Ruffino",
@@ -1013,6 +1006,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "M00235",
+   "type": "map_edges",
+   "who": "Lorenzo Ruffino",
+   "claimed_at": "2026-12-06T20:05:14.925908+00:00",
+   "done_at": "2026-12-06T20:07:00.137970+00:00",
+   "items": 14,
+   "tokens": 31829,
+   "usage": "",
+   "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 14 edges, 9 low confidence, schema ok. LEGEND MISMATCH (all Maine tiles): the Maine sheet legend shows only Concrete, Through Routes and Other Thoroughfares; Through Routes (heavy solid line) has no class in map_edges.md, so those edges have surface 'unclear', low confidence. Please add a class f"
+  },
   {
    "task_id": "M00236",
    "type": "map_edges",
@@ -1551,17 +1555,6 @@
    "tokens": 99721,
    "usage": "",
    "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 3 reports/35 quotations. s01 borderline London 'Coal Going Up' news (48s->53s/ton) recorded as prose_report with note. s04 Financial and Commercial (15 q; 1868 5-20s 118 1/2 maybe 116, gold 113 5/8 partly; dateline printed Feb. 6) + The Markets local produce (18 q; 'oll' butter as printed). s02,s03 none. Usage"
-  },
-  {
-   "task_id": "MT_sn84026837_18730108e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:20:14.462061+00:00",
-   "done_at": "2026-12-06T18:21:52.342644+00:00",
-   "items": 35,
-   "tokens": 97765,
-   "usage": "",
-   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 2 reports/35 quotations on s04: Financial and Commercial gold/bonds (16 q; partly: 5-20s 1864, 10-40s, Currency 6s, Erie, US 6s year, UP first digit) + 'The Markets' local produce/meat paragraph (19 q; no money unit printed -> cents assumed, per_unit mostly null). s01-s03 none. Usage meter not visible."
   }
  ],
  "released": [
