@@ -9,7 +9,7 @@ Generated 2026-12-06 18:59 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16481 | 0 | 0 | 0 | 0 | 22 |
-| market_tables | 2642186 | 0 | 0 | 11 | 0 | 105 |
+| market_tables | 2642185 | 0 | 0 | 12 | 0 | 105 |
 
 ## People
 
@@ -17,8 +17,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nathan Nguyen | 2026-12-06 18:33 |  | 0 | 96 | 4485 | 0 min ago | 77% | 23% | 2026-12-09 18:00 | 0 min ago |
-| Benjamin Bjerkan-Wade |  |  | 5 | 0 | 0 | 7 min ago |  |  |  |  |
+| Nathan Nguyen | 2026-12-06 18:33 |  | 1 | 96 | 4485 | 0 min ago | 77% | 23% | 2026-12-09 18:00 | 0 min ago |
+| Benjamin Bjerkan-Wade |  |  | 5 | 0 | 0 | 8 min ago |  |  |  |  |
 | Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 12 min ago | 21% | 46% | 2026-12-08 19:00 | 12 min ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 2.6 h ago | 43% | 16% | 2026-12-11 16:00 | 2.6 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 10.5 h ago |  | 99% | 2026-12-09 20:00 | 10.5 h ago |
@@ -39,7 +39,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot I |  |  | 0 | 1 | 25 | 24.7 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 24.8 h ago |  |  |  |  |
 | Claude pilot F |  |  | 0 | 2 | 50 | 24.9 h ago |  |  |  |  |
-| Claude pilot D |  |  | 0 | 2 | 50 | 24.9 h ago |  |  |  |  |
+| Claude pilot D |  |  | 0 | 2 | 50 | 25.0 h ago |  |  |  |  |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 25.3 h ago |  |  |  |  |
 | Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 25.6 h ago |  |  |  |  |
 
@@ -47,7 +47,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| MT_sn84026837_18730305e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:52 | 7 min |
+| MT_sn84020594_18720826e1_R | market_tables | Nathan Nguyen | 2026-12-06 18:59 | 0 min |
+| MT_sn84026837_18730305e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:52 | 8 min |
 | MT_sn84020594_18730118e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:49 | 10 min |
 | MT_sn84026837_18730127e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:47 | 12 min |
 | MT_sn84026837_18730403e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:38 | 21 min |
