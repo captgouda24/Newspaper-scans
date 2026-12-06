@@ -1,0 +1,79 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn85042354_19100401_e1_s11",
+ "ad_id": "sn85042354_19100401_e1_s11_a008",
+ "lccn": "sn85042354",
+ "pub_date": "1910-04-01",
+ "page_seq": 11,
+ "bbox": [
+  0.3,
+  0.756,
+  0.56,
+  0.97
+ ],
+ "columns": [
+  3,
+  4
+ ],
+ "format": "display",
+ "section_heading": null,
+ "full_text": "SPECIAL SALE SATURDAY\n30c AFTER DINNER COFFEE 26c\nThis is a blend of Old Government Java and other good Coffees. You cannot buy any better Coffee. Try a pound and see if it is not the finest you ever drank.\nVery Best Teas (Any Kind) 37c lb.\nThey are the equal of any Tea sold in Wilmington at 80c the pound. Money back if you are not satisfied.\nHeroy's Coffee Roasters Tea Specialists\n717 Market Street",
+ "found_in": "overview",
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "retail_store",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Heroy's",
+  "address_text": "717 Market Street",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": "SPECIAL SALE SATURDAY",
+ "items": [
+  {
+   "text": "30c AFTER DINNER COFFEE 26c",
+   "product": "coffee",
+   "brand": "After Dinner",
+   "branded": true,
+   "priced": true,
+   "price_text": "26c",
+   "price_cents": 26,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": 30,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Very Best Teas (Any Kind) 37c lb.",
+   "product": "tea",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "37c lb.",
+   "price_cents": 37,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "lb",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "30c read as the regular price and 26c as the sale price (layout '30c AFTER DINNER COFFEE 26c' under SPECIAL SALE SATURDAY). Unit for coffee not printed beside the price ('Try a pound'). The 80c comparison for tea is a claim about other sellers, kept in full_text only. 'at' before 80c is partly broken ('a.t').",
+ "transcriber": {
+  "who": "David Gringras",
+  "model_note": "Claude Opus 5.5, medium effort",
+  "zoom_used": true
+ }
+}
