@@ -9,15 +9,15 @@ Generated 2026-12-06 06:47 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 5 | 0 | 109 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
-| market_tables | 2642293 | 0 | 0 | 1 | 0 | 4 |
+| market_tables | 2642292 | 0 | 0 | 2 | 0 | 4 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 1 | 52 | 3820 | 0 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 2 | 52 | 3820 | 0 min ago |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 11 min ago |
-| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 22 min ago |
+| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 23 min ago |
 | Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 99 min ago |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 2.0 h ago |
 | Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 2.1 h ago |
@@ -43,7 +43,8 @@ Generated 2026-12-06 06:47 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| MT_sn84020594_18720413e1 | market_tables | David Gringras | 2026-12-06 06:40 | 7 min |
+| MT_sn84026836_18711117e1 | market_tables | David Gringras | 2026-12-06 06:47 | 0 min |
+| MT_sn84020594_18720413e1 | market_tables | David Gringras | 2026-12-06 06:40 | 8 min |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.1 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.1 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.1 h |
