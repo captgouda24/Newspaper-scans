@@ -6,7 +6,7 @@ Generated 2026-12-06 06:10 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 9218380 | 0 | 0 | 12 | 0 | 94 |
+| ads_page | 9218379 | 0 | 0 | 13 | 0 | 94 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
 | market_tables | 0 | 2642298 | 0 | 0 | 0 | 0 |
@@ -15,16 +15,16 @@ Generated 2026-12-06 06:10 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 3 | 41 | 2892 | 0 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 4 | 41 | 2892 | 0 min ago |
 | Thadeus | 2026-12-06 05:46 |  | 3 | 1 | 188 | 9 min ago |
 | Krutarth | 2026-12-06 05:56 |  | 1 | 0 | 0 | 14 min ago |
-| Nathan Nguyen | 2026-12-06 05:33 |  | 0 | 20 | 2130 | 61 min ago |
+| Nathan Nguyen | 2026-12-06 05:33 |  | 0 | 20 | 2130 | 62 min ago |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 84 min ago |
 | Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 89 min ago |
 | Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 2.0 h ago |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 2.1 h ago |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 3.1 h ago |
-| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 9.2 h ago |
+| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 9.3 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 9.5 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 11.5 h ago |
 | Claude pilot K |  |  | 0 | 1 | 25 | 11.7 h ago |
@@ -43,12 +43,13 @@ Generated 2026-12-06 06:10 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| AP_sn84026836_18710908e1_p01 | ads_page | David Gringras | 2026-12-06 06:10 | 0 min |
 | AP_sn84026837_18720529e1_p01 | ads_page | David Gringras | 2026-12-06 06:10 | 0 min |
 | AP_sn84026836_18711215e1_p01 | ads_page | Thadeus | 2026-12-06 06:01 | 9 min |
 | AP_sn84020594_18720101e1_p01 | ads_page | Thadeus | 2026-12-06 06:01 | 9 min |
 | AP_sn84020594_18720423e1_p01 | ads_page | Thadeus | 2026-12-06 06:01 | 9 min |
 | AP_sn84020594_18720511e1_p03 | ads_page | Krutarth | 2026-12-06 05:56 | 14 min |
-| AP_sn84020594_18720521e1_p01 | ads_page | David Gringras | 2026-12-06 05:41 | 29 min |
+| AP_sn84020594_18720521e1_p01 | ads_page | David Gringras | 2026-12-06 05:41 | 30 min |
 | AP_sn84020594_18720423e1_p03 | ads_page | David Gringras | 2026-12-06 05:36 | 35 min |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 90 min |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 90 min |
