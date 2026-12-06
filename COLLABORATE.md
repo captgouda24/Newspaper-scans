@@ -29,7 +29,20 @@ This guide is for collaborators who give some of their weekly Claude usage to th
 Use only frontier models, from any provider: the most capable model available, at its highest reasoning or effort setting. No small, fast or cheap variants ("mini", "flash", "lite", "nano", Haiku). If the session can see which model it is running, put it in the `--notes` of each task.
 
 ## If you are not Claude (OpenAI, Google or another model)
-Output from other models must be tested for accuracy and comparability before it is used. Put the model in `--who` (e.g. `"Jane Doe (Gemini 3 Pro)"`). Run **only** the calibration test for a task type (`calibrate`, then `calibrate-score`), even if it passes, then stop and report the model and score to the human. Don't claim real tasks until the project owner has cleared that model; the collaborator page says which models are cleared and for what.
+Output from other models must be tested for accuracy and comparability before it is used. Put the exact model and setting in `--who` (e.g. `"Jane Doe (Gemini 3 Pro, high)"` or `"Jane Doe (GPT-5 Codex, high)"`). Use only a frontier model at its highest setting.
+
+**Check [`work/models_tested.md`](work/models_tested.md) first.** It lists every non-Claude model that has been tested or is being tested, and what it is cleared for.
+- **If your model is not listed, you are its first user, and your job is to test it.** Add a row for it with status `testing`, your name and today's date, and push that change to `main` in a one-line commit (this is the only change to `main` collaborators make). Then run the accuracy test below and nothing else. Report the printed results to the human and stop.
+- **If it is listed as `testing` by someone else**, don't test it again and don't claim tasks: tell the human and stop, unless the row is more than 7 days old.
+- **If it is listed as cleared** for a task type, you may claim that type like anyone else. If it is listed as `not cleared`, don't use it.
+
+**The accuracy test** (for the first user of a model; the same items a Claude session has done, so results can be compared):
+1. **Newspaper ads (`ads_page`).** Do the four test pages in `work/model_tests/ads_page/params.json` exactly as an ordinary `ads_page` task, following `work/types/ads_page.md`, with output in a local folder (e.g. `/tmp/modeltest/out`). Don't look at `output/ads_page_test/` or `output/ads_recall/` before you finish; those hold the answers. Validate with `python3 -I scripts/ads/validate_page.py work/model_tests/ads_page/params.json /tmp/modeltest/out`, then score with `python3 -I scripts/models/compare_ads_page.py /tmp/modeltest/out`. It prints recall of hand-labelled ads, the number of ad records, items and priced items against the reference, and the share of reference prices reproduced. (The reference was made under an earlier version that recorded fewer unpriced items, so a model may find more items than the reference; that is fine. Fewer ads, or missing prices, is not.)
+2. **Every other type that has a calibration set** (`python3 scripts/queue.py calibrate --who "<name (model)>" --type <type>`, then `calibrate-score`). This records the score on the queue branch.
+3. In your report to the human give: the model and setting, each score as printed, how long it took, and the usage it took (tokens or the usage meter before and after).
+4. Update your row in `work/models_tested.md` with the scores and status `tested, awaiting owner`, and push it. The project owner decides whether the model is cleared, cleared with checks (some of its tasks redone by Claude), or not cleared, and records that in the same file.
+
+Don't claim real tasks with a model until its row says it is cleared for that task type.
 
 ## Working efficiently (saves your usage)
 Images are the main cost, and every image left in a long conversation is re-sent on each later step. So:
