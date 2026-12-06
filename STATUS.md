@@ -6,7 +6,7 @@ Generated 2026-12-06 03:23 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 2927 | 0 | 0 | 1 | 0 | 16 |
+| ads_page | 2926 | 0 | 0 | 2 | 0 | 16 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 1 | 16489 | 0 | 0 | 0 | 13 |
 
@@ -14,18 +14,18 @@ Generated 2026-12-06 03:23 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 03:17 |  | 0 | 1 | 48 | 0 min ago |
+| David Gringras | 2026-12-06 03:17 |  | 1 | 1 | 48 | 0 min ago |
 | Ame | 2026-12-06 02:51 | dun_refbook_pages: pass | 1 | 5 | 6030 | 0 min ago |
 | Noah Collins | 2026-12-06 03:08 |  | 0 | 3 | 82 | 1 min ago |
 | Nathan Nguyen | 2026-12-06 03:15 |  | 0 | 1 | 38 | 4 min ago |
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 15 min ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 16 min ago |
 | Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 4.4 h ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 6.5 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 6.7 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 8.7 h ago |
-| Claude pilot K |  |  | 0 | 1 | 25 | 8.9 h ago |
+| Claude pilot K |  |  | 0 | 1 | 25 | 9.0 h ago |
 | Claude pilot E |  |  | 0 | 4 | 100 | 9.0 h ago |
-| Claude pilot H |  |  | 0 | 2 | 50 | 9.0 h ago |
+| Claude pilot H |  |  | 0 | 2 | 50 | 9.1 h ago |
 | Claude pilot G |  |  | 0 | 2 | 50 | 9.1 h ago |
 | Claude pilot J |  |  | 0 | 1 | 25 | 9.1 h ago |
 | Claude pilot I |  |  | 0 | 1 | 25 | 9.1 h ago |
@@ -39,6 +39,7 @@ Generated 2026-12-06 03:23 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| AP_sn85042354_19000702e1_p01 | ads_page | David Gringras | 2026-12-06 03:23 | 0 min |
 | AP_sn85042354_19050102e1_p05 | ads_page | Ame | 2026-12-06 03:23 | 0 min |
 
 ## Recently finished (latest 25)
