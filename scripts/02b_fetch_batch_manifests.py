@@ -19,6 +19,7 @@ run with `baginfo`.
 Usage:
   python scripts/02b_fetch_batch_manifests.py list          # batch list -> data/raw/ca_batches.txt
   python scripts/02b_fetch_batch_manifests.py manifests     # fetch all manifests (resumes)
+  python scripts/02b_fetch_batch_manifests.py fixup         # re-read batches whose md5 manifest lacks jp2s
   python scripts/02b_fetch_batch_manifests.py baginfo [N]   # bag-info for all (or N sampled) batches
 """
 import sys, os, re, time, gzip, json, random, collections
@@ -94,6 +95,33 @@ def manifests():
             print(f"{i}/{len(todo)} {el/60:.1f} min, eta {(len(todo)-i)*el/i/60:.0f} min", file=sys.stderr, flush=True)
     with ThreadPoolExecutor(int(os.environ.get("WORKERS", "3"))) as ex: list(ex.map(one, todo))
 
+def fixup():
+    """Some bags list only XML files in manifest-md5.txt (494 empty, a few partial); for every batch whose
+    jp2 count is below 95% of page_count in data/raw/ca_ocr_batches.json (or zero), re-read the jp2 list
+    from manifest-sha1.txt (else -sha256, -sha512) and keep whichever manifest lists more pages."""
+    oc = {x["batch"]: x.get("page_count") or 0 for x in json.load(open("data/raw/ca_ocr_batches.json"))}
+    todo = []
+    for b in batch_list():
+        f = f"{CK}/{b}.tsv.gz"
+        n = sum(int(r.split("\t")[3]) for r in gzip.open(f, "rt").read().splitlines()) if os.path.exists(f) else 0
+        if n == 0 or n < 0.95 * oc.get(b, 0): todo.append((b, n))
+    print(f"{len(todo)} batches to re-read from manifest-sha1.txt", file=sys.stderr, flush=True)
+    def one(bn):
+        b, n = bn
+        for mf in ("manifest-sha1.txt", "manifest-sha256.txt", "manifest-sha512.txt"):
+            txt = get(TILE.format(st=b.split("_")[0], b=b, f=mf)) or ""
+            cnt = collections.Counter()
+            for line in txt.splitlines():
+                m = PAT.search(line)
+                if m: cnt[m.groups()] += 1
+            if cnt: break
+        if sum(cnt.values()) > n:
+            with gzip.open(f"{CK}/{b}.tsv.gz.tmp", "wt") as fh:
+                for (l, reel, iss), k in sorted(cnt.items()): fh.write(f"{l}\t{reel}\t{iss}\t{k}\n")
+            os.replace(f"{CK}/{b}.tsv.gz.tmp", f"{CK}/{b}.tsv.gz")
+        print(b, n, sum(cnt.values()), file=sys.stderr, flush=True)
+    with ThreadPoolExecutor(int(os.environ.get("WORKERS", "3"))) as ex: list(ex.map(one, todo))
+
 def baginfo(n=None):
     bl = batch_list(); p = f"{CK}/_bag_info.jsonl"
     done = {json.loads(x)["batch"] for x in open(p)} if os.path.exists(p) else set()
@@ -106,4 +134,4 @@ def baginfo(n=None):
             fh.write(json.dumps({"batch": b, "bag_size": d.get("Bag-Size"), "oxum": d.get("Payload-Oxum")}) + "\n"); fh.flush()
 
 if __name__ == "__main__":
-    {"list": batch_list, "manifests": manifests, "baginfo": baginfo}[sys.argv[1]](*sys.argv[2:])
+    {"list": batch_list, "manifests": manifests, "fixup": fixup, "baginfo": baginfo}[sys.argv[1]](*sys.argv[2:])

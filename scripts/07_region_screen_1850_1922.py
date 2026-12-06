@@ -42,10 +42,11 @@ for _, r in c.iterrows():
     inr = d <= R
     ring = inr & ~own & tt.english.fillna(False).values.astype(bool)
     per = dm[ring].sum(axis=0); od = dly[own].sum(axis=0) if own.any() else np.zeros(len(YEARS))
+    oi = iss.values[own].sum(axis=0) if own.any() else np.zeros(len(YEARS))  # all own-city issues (catches title changes mid-year)
     for yr in YEARS:
         j = IX[yr]
         yrows.append(dict(center=r.center, year=yr, ring_titles_ge26=int(per[j]), own_titles_ge26=int(dm[own, j].sum()),
-                          own_daily=int(od[j]), ring_pages=int(pg.values[inr & ok, j].sum())))
+                          own_daily=int(od[j]), own_issues=int(oi[j]), ring_pages=int(pg.values[inr & ok, j].sum())))
     row = dict(center=r.center, state=r.state, pop1910_k=r.pop1910_k)
     for a in (1850, 1860, 1870, 1880):
         row[f"ring_continuous_{a}_1922"] = int((ring & dm[:, cols(a, 1922)].all(axis=1)).sum())
@@ -57,6 +58,8 @@ for _, r in c.iterrows():
     row["daily_years_1870_1922"] = int((od[cols(1870, 1922)] > 0).sum())
     row["daily_years_1850_1869"] = int((od[cols(1850, 1869)] > 0).sum())
     row["daily_from"] = earliest_run(od, 1)
+    row["own_issues_ge250_years_1870_1922"] = int((oi[cols(1870, 1922)] >= DAILY).sum())
+    row["own_issues_ge250_from"] = earliest_run(oi, DAILY)
     row["first_daily_year"] = next((yr for yr in YEARS if od[IX[yr]] > 0), None)
     row["ring_titles_1858_1866"] = "/".join(str(int(per[IX[yr]])) for yr in range(1858, 1867))
     row["own_daily_1858_1866"] = "/".join(str(int(od[IX[yr]])) for yr in range(1858, 1867))

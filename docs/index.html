@@ -32,6 +32,21 @@ h2{font:600 20px/1.2 "Inter Tight",Inter,sans-serif;margin:28px 0 10px}
 .stat .k{color:var(--mute);font-size:13px}.stat .v{font:600 26px/1.1 "Inter Tight",Inter,sans-serif}
 .bar{height:8px;background:var(--rule);border-radius:4px;margin-top:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--go)}
 .scroll{overflow-x:auto}
+.crew{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:12px}
+.mate{background:var(--panel);border:1px solid var(--rule);border-left:6px solid var(--rule);border-radius:10px;padding:10px 14px}
+.mate .nm{font:600 17px/1.2 "Inter Tight",Inter,sans-serif}
+.mate .st{font-size:13px;font-weight:500;margin-top:2px}
+.mate .meta{color:var(--mute);font-size:13px;margin-top:4px;overflow-wrap:anywhere}
+.mate .acts{margin-top:6px;font-size:13px}.mate .acts a{margin-right:10px}
+.s-active{border-left-color:var(--go)}.s-active .st{color:var(--go)}
+.s-week{border-left-color:light-dark(#7aa6a9,#3d8c91)}.s-week .st{color:light-dark(#3f7276,#7cc3c8)}
+.s-quiet{border-left-color:#e0a21a}.s-quiet .st{color:light-dark(#9a6a00,#f0b84a)}
+.s-never,.s-out{border-left-color:var(--red)}.s-never .st,.s-out .st{color:var(--red)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.chips span{background:var(--panel);border:1px solid var(--rule);border-radius:999px;padding:3px 10px;font-size:13px}
+details.contacts{margin-top:14px;background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:10px 14px}
+details.contacts summary{cursor:pointer;font-weight:500}
+details.contacts input[type=text]{width:100%;font:inherit;font-size:13px;padding:3px 5px;background:transparent;color:inherit;border:1px solid var(--rule);border-radius:4px}
+details.contacts button,details.contacts label.btn{font:inherit;font-size:13px;margin:8px 8px 0 0;padding:4px 10px;cursor:pointer}
 .goal{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:16px 18px;margin-top:18px}
 .goal .v{font:600 clamp(22px,3vw,30px)/1.15 "Inter Tight",Inter,sans-serif}
 .goal .k{color:var(--mute);font-size:14px}
@@ -51,6 +66,16 @@ a{color:var(--go)}
 <div class="band">
   <h1 id="title">Who is working now</h1>
   <p class="sub" id="sub">Loading the shared work queue&hellip;</p>
+  <h2>Collaborators</h2>
+  <p class="sub">Everyone in the queue, plus anyone in your contact list who hasn't started. Most inactive first, so you know whom to nudge. Contact details stay in this browser only (see below); they are never uploaded.</p>
+  <div class="chips" id="chips"></div>
+  <div class="crew" id="crew"></div>
+  <details class="contacts" id="cdet"><summary>Your contact list (private: saved only in this browser)</summary>
+    <p class="sub" style="font-size:13px">One row per collaborator. <b>Queue name</b> is the name they use with the queue (their <code>--who</code>); a person who uses several (for example with a model in brackets) can list them separated by semicolons. Rows are saved in this browser's local storage and never leave your computer. Use Export to keep a copy, and Import to load it on another computer.</p>
+    <div class="scroll"><table id="ctab"><thead><tr><th>Queue name(s)</th><th>GitHub</th><th>Email</th><th>Phone</th><th>Notes</th><th></th></tr></thead><tbody></tbody></table></div>
+    <button type="button" id="cadd">Add person</button><button type="button" id="cexp">Export CSV</button><label class="btn"><input type="file" id="cimp" accept=".csv,text/csv" hidden>Import CSV</label><span id="cmsg" class="sub" style="font-size:13px"></span>
+  </details>
+
   <div class="goal" id="goal"><div class="k">Loading progress&hellip;</div></div>
   <div class="board" id="board"></div>
   <div class="strip" id="strip"></div>
@@ -115,6 +140,56 @@ const unitCells = p => { const u = p.units || {};
     + `<td class="n">${fmt(u.quotes)}</td>`
     + [u.dun_pages, u.dun_lines].map(n => `<td class="n">${fmt(n)}</td>`).join(""); };
 let showBots = false;
+const CKEY = "newspaper-scans-contacts-v1";
+const loadC = () => { try { return JSON.parse(localStorage.getItem(CKEY) || "[]"); } catch (e) { return []; } };
+const saveC = c => localStorage.setItem(CKEY, JSON.stringify(c));
+const CF = ["names", "github", "email", "phone", "notes"];
+const nameList = c => (c.names || "").split(";").map(x => x.trim().toLowerCase()).filter(Boolean);
+const matchC = (who, cs) => { const w = (who || "").toLowerCase(); return cs.find(c => nameList(c).some(n => w === n || w.startsWith(n + " ") || w.startsWith(n + "("))); };
+function drawContacts() {
+  const cs = loadC();
+  document.querySelector("#ctab tbody").innerHTML = cs.map((c, i) => `<tr>${CF.map(f => `<td><input type="text" data-i="${i}" data-f="${f}" value="${esc(c[f])}" aria-label="${f}"></td>`).join("")}<td><button type="button" data-del="${i}">Remove</button></td></tr>`).join("") || '<tr><td colspan="6">No contacts yet. Add people, or import a CSV with columns names, github, email, phone, notes.</td></tr>';
+}
+function csvCell(v) { v = String(v ?? ""); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
+function parseCSV(t) { const rows = []; let row = [], cell = "", q = false;
+  for (let i = 0; i < t.length; i++) { const ch = t[i];
+    if (q) { if (ch === '"') { if (t[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += ch; }
+    else if (ch === '"') q = true; else if (ch === ",") { row.push(cell); cell = ""; }
+    else if (ch === "\n" || ch === "\r") { if (ch === "\r" && t[i + 1] === "\n") i++; row.push(cell); rows.push(row); row = []; cell = ""; }
+    else cell += ch; }
+  if (cell || row.length) { row.push(cell); rows.push(row); } return rows.filter(r => r.some(x => x.trim())); }
+document.addEventListener("input", e => { const el = e.target; if (el.dataset && el.dataset.f) { const cs = loadC(); cs[+el.dataset.i][el.dataset.f] = el.value; saveC(cs); if (last) crew(last); } });
+document.addEventListener("click", e => { const el = e.target; if (el.dataset && el.dataset.del !== undefined) { const cs = loadC(); cs.splice(+el.dataset.del, 1); saveC(cs); drawContacts(); if (last) crew(last); } });
+function crew(d) {
+  const cs = loadC(), now = Date.now(), open = ((d.by_type || {}).ads_page || {}).ready || 0;
+  const ppl = (d.people || []).filter(p => !isBot(p.who) && !/^Claude \(owner/.test(p.who || ""));
+  const rows = new Map();
+  for (const p of ppl) { const c = matchC(p.who, cs); const key = c ? "c" + cs.indexOf(c) : "w" + p.who;
+    const r = rows.get(key) || {c, whos: [], open: 0, done: 0, d24: 0, d7: 0, last: "", checked: "", first: "", calib: []};
+    r.whos.push(p.who); r.open += p.open || 0; r.done += p.done || 0; r.d24 += p.done_24h || 0; r.d7 += p.done_7d || 0;
+    r.last = [r.last, p.last || ""].sort().pop(); r.checked = [r.checked, p.checked || ""].sort().pop(); r.calib.push(...(p.calib || [])); rows.set(key, r); }
+  cs.forEach((c, i) => { if (!rows.has("c" + i)) rows.set("c" + i, {c, whos: [], open: 0, done: 0, d24: 0, d7: 0, last: "", checked: "", calib: []}); });
+  const H = ts => ts ? (now - Date.parse(ts)) / 3600000 : Infinity;
+  const out = [...rows.values()].map(r => { const h = H(r.last);
+    r.s = r.open > 0 ? ["active", `Working now (${r.open} task${r.open > 1 ? "s" : ""} claimed)`] : h <= 24 ? ["active", "Active in the last 24 hours"]
+      : h <= 168 ? ["week", "Active this week"]
+      : r.done > 0 ? ["quiet", `Gone quiet: last task ${ago(r.last)}`]
+      : r.whos.length ? ["never", "Joined, no tasks yet" + (r.checked ? ` (set up ${ago(r.checked)})` : "")]
+      : ["out", "Not started: never ran the queue"];
+    r.rank = {active: 4, week: 3, quiet: 1, never: 0, out: 2}[r.s[0]]; return r; })
+    .sort((a, b) => a.rank - b.rank || (a.last || "").localeCompare(b.last || ""));
+  const cnt = k => out.filter(r => r.s[0] === k).length;
+  document.getElementById("chips").innerHTML = [["active", "working or active today"], ["week", "active this week"], ["quiet", "gone quiet"], ["never", "joined, no tasks"], ["out", "not started"]].map(([k, l]) => `<span>${cnt(k)} ${l}</span>`).join("");
+  document.getElementById("crew").innerHTML = out.map(r => { const c = r.c || {}, nm = (c.names || "").split(";")[0].trim() || r.whos[0] || "?";
+    const first = nm.split(/[ (]/)[0];
+    const body = `Hi ${first}, the newspaper ads queue has ${open.toLocaleString()} open tasks. Could you run a session this week? Instructions and the prompt: https://claude.ai/artifact/WkBatB1c1x2dhuR6RpQ9yL . Thank you!`;
+    const acts = [c.email ? `<a href="mailto:${encodeURIComponent(c.email)}?subject=${encodeURIComponent("Newspaper-scans: could you run a session?")}&body=${encodeURIComponent(body)}">Email nudge</a>` : "",
+      c.phone ? `<a href="sms:${encodeURIComponent(c.phone)}?&body=${encodeURIComponent(body)}">Text nudge</a>` : "",
+      c.github ? `<a href="https://github.com/${encodeURIComponent(c.github)}" target="_blank" rel="noopener">GitHub</a>` : ""].join("");
+    return `<div class="mate s-${r.s[0]}"><div class="nm">${esc(nm)}</div><div class="st">${esc(r.s[1])}</div>
+      <div class="meta">${r.done} tasks done${r.done ? `, ${r.d7} this week, ${r.d24} today` : ""}${r.last ? ` &middot; last active ${esc(ago(r.last))}` : ""}${r.whos.some(w => w !== nm) ? `<br>as ${esc(r.whos.join("; "))}` : ""}${c.notes ? `<br>${esc(c.notes)}` : ""}</div>
+      ${acts ? `<div class="acts">${acts}</div>` : (r.c ? "" : '<div class="meta">Not in your contact list</div>')}</div>`; }).join("") || '<div class="empty">Nobody yet.</div>';
+}
 const isBot = w => /^Claude (pilot|worker)/.test(w || "");
 
 async function load() {
@@ -132,7 +207,7 @@ async function load() {
 }
 
 var render = function (d) {
-  goal(d);
+  goal(d); crew(d);
   const ip = d.in_progress || [];
   const humans = new Set(ip.map(c => c.who));
   document.getElementById("title").textContent = ip.length ? `${humans.size} ${humans.size === 1 ? "person" : "people"} working on ${ip.length} ${ip.length === 1 ? "task" : "tasks"}` : "Nobody is working right now";
@@ -172,6 +247,16 @@ let last = null;
 const _render = render;
 render = d => { last = d; _render(d); };
 document.getElementById("bots").addEventListener("change", e => { showBots = e.target.checked; if (last) _render(last); });
+drawContacts();
+document.getElementById("cadd").addEventListener("click", () => { const cs = loadC(); cs.push({names: "", github: "", email: "", phone: "", notes: ""}); saveC(cs); drawContacts(); document.getElementById("cdet").open = true; });
+document.getElementById("cexp").addEventListener("click", () => { const cs = loadC();
+  const t = [CF.join(","), ...cs.map(c => CF.map(f => csvCell(c[f])).join(","))].join("\n");
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([t], {type: "text/csv"})); a.download = "newspaper-scans-contacts.csv"; a.click(); });
+document.getElementById("cimp").addEventListener("change", async e => { const f = e.target.files[0]; if (!f) return;
+  const rows = parseCSV(await f.text()); const hdr = rows.shift().map(h => h.trim().toLowerCase());
+  const idx = f2 => hdr.indexOf(f2 === "names" ? (hdr.includes("names") ? "names" : "name") : f2);
+  const cs = rows.map(r => Object.fromEntries(CF.map(f2 => [f2, idx(f2) >= 0 ? (r[idx(f2)] || "").trim() : ""])));
+  saveC(cs); drawContacts(); if (last) crew(last); document.getElementById("cmsg").textContent = ` Imported ${cs.length} people.`; e.target.value = ""; });
 load();
 setInterval(load, 120000);
 }

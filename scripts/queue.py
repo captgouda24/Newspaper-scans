@@ -264,7 +264,8 @@ def write_status():
     claims = [read_json(p) or {} for p in (WT / "claims").glob("*.json")]
     people = {}
     def P(w):
-        return people.setdefault(w or "?", {"checked": "", "calib": [], "done": 0, "items": 0, "last": "", "open": 0, "by_type": {}})
+        return people.setdefault(w or "?", {"checked": "", "calib": [], "done": 0, "items": 0, "last": "", "open": 0, "by_type": {},
+                                          "done_24h": 0, "done_7d": 0, "first": ""})
     for p in (WT / "collaborators").glob("*.json"):
         d = read_json(p) or {}
         P(d.get("who"))["checked"] = d.get("checked_at", "")
@@ -273,6 +274,12 @@ def write_status():
         P(d.get("who"))["calib"].append(f"{d.get('type')}: {'pass' if d.get('pass') else 'FAIL'}")
     for d in done:
         q = P(d.get("who")); q["done"] += 1; q["items"] += int(d.get("items") or 0)
+        try:
+            age_h = (now() - dt.datetime.fromisoformat(d.get("done_at", ""))).total_seconds() / 3600
+            q["done_24h"] += age_h <= 24; q["done_7d"] += age_h <= 168
+        except Exception:
+            pass
+        q["first"] = min(x for x in (q["first"], d.get("claimed_at", "")) if x) if (q["first"] or d.get("claimed_at")) else ""
         bt = q["by_type"].setdefault(d.get("type") or ttype.get(d.get("task_id"), "?"), {"tasks": 0, "items": 0})
         bt["tasks"] += 1; bt["items"] += int(d.get("items") or 0)
         q["last"] = max(q["last"], d.get("done_at", ""))
