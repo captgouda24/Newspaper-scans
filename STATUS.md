@@ -15,8 +15,8 @@ Generated 2026-12-06 03:58 UTC, after the latest queue action. It updates whenev
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
 | David Gringras | 2026-12-06 03:17 |  | 1 | 14 | 268 | 0 min ago |
-| Ame | 2026-12-06 03:31 | dun_refbook_pages: pass | 0 | 9 | 6179 | 1 min ago |
-| Noah Collins | 2026-12-06 03:47 |  | 1 | 7 | 206 | 3 min ago |
+| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 0 | 9 | 6179 | 1 min ago |
+| Noah Collins | 2026-12-06 03:47 |  | 1 | 7 | 206 | 4 min ago |
 | Nathan Nguyen | 2026-12-06 03:34 |  | 0 | 5 | 164 | 6 min ago |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 51 min ago |
 | Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 5.0 h ago |
@@ -40,7 +40,7 @@ Generated 2026-12-06 03:58 UTC, after the latest queue action. It updates whenev
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
 | AP_sn85042354_19150101e1_p07 | ads_page | David Gringras | 2026-12-06 03:56 | 2 min |
-| AP_sn85042354_19100101e1_p03 | ads_page | Noah Collins | 2026-12-06 03:54 | 3 min |
+| AP_sn85042354_19100101e1_p03 | ads_page | Noah Collins | 2026-12-06 03:54 | 4 min |
 
 ## Recently finished (latest 25)
 
