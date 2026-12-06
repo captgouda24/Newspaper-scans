@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:46:06.088951+00:00",
+ "generated": "2026-12-06T18:46:17.579461+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642198,
    "held": 0,
    "pilot": 0,
-   "claimed": 9,
+   "claimed": 8,
    "stale": 0,
-   "done": 95
+   "done": 96
   }
  },
  "issues": {
-  "issues": 113,
-  "pages": 496,
+  "issues": 114,
+  "pages": 500,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -235,7 +235,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -311,7 +311,7 @@
     "priced_items": 457,
     "dun_pages": 14,
     "dun_lines": 21126,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -490,7 +490,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 30,
+    "issues_complete": 36,
     "market_reports": 69,
     "quotes": 763
    },
@@ -518,38 +518,38 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 78,
-    "pages": 287,
+    "issues_touched": 79,
+    "pages": 291,
     "ads": 2222,
     "items": 6930,
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 75,
-    "market_reports": 179,
-    "quotes": 1998
+    "issues_complete": 74,
+    "market_reports": 181,
+    "quotes": 2018
    },
    "checked": "2026-12-06T18:33:38.139470+00:00",
    "calib": [],
-   "done": 86,
-   "items": 4220,
-   "last": "2026-12-06T18:46:02.013716+00:00",
-   "open": 1,
+   "done": 87,
+   "items": 4240,
+   "last": "2026-12-06T18:46:14.378386+00:00",
+   "open": 0,
    "by_type": {
     "market_tables": {
-     "tasks": 65,
-     "items": 1998
+     "tasks": 66,
+     "items": 2018
     },
     "ads_page": {
      "tasks": 21,
      "items": 2222
     }
    },
-   "done_24h": 86,
-   "done_7d": 86,
+   "done_24h": 87,
+   "done_7d": 87,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T18:46:05.528258+00:00",
+    "at": "2026-12-06T18:46:17.028810+00:00",
     "five_hour": {
      "used_pct": 68.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
@@ -902,13 +902,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026837_18730510e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:43:47.897256+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84026822_18701124e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -987,6 +980,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026837_18730510e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T18:43:47.897256+00:00",
+   "done_at": "2026-12-06T18:46:14.378386+00:00",
+   "items": 20,
+   "tokens": 97041,
+   "usage": "",
+   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 2 reports/20 q on s04: McLear securities/gold (15 q; very smeared: 9 null, 2 partly) + Brandywine Mills flour/wheat/corn (5 q, clear, no units printed). s02 ice ad left to ads task. s01-s03 none. Usage meter not visible."
+  },
   {
    "task_id": "MT_sn84026837_18730422e1",
    "type": "market_tables",
@@ -1525,17 +1529,6 @@
    "tokens": 114074,
    "usage": "",
    "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p1 Philadelphia Markets 8 q: wheat printed '88@90' (probably 1.88@1.90, leading 1 dropped), kept as printed with note. p2 prose: gold '111 ?/8' null; cotton 23 1/2@24 1/4 no unit/place. p4 securities 24 q: smudged fractions on 5-20s 1862, 1864, 1865 (2nd), NY Central, Scrip, NY&Erie -> null"
-  },
-  {
-   "task_id": "MT_sn84026837_18720831e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T16:28:14.889649+00:00",
-   "done_at": "2026-12-06T16:31:57.144434+00:00",
-   "items": 21,
-   "tokens": 99168,
-   "usage": "",
-   "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p4 Financial and Commercial (16 q) very faded: 11 null numbers; prices printed ~half a line above labels, matched in order (check alignment); only New 5s 111 1/2 and Delaware State Bonds 100 clear; US 6s 116 partly. Wholesale Prices (5 q): Flour 7.75@10.50, Wheat 1.60, Corn Meal 72c, Corn 6"
   }
  ],
  "released": [
