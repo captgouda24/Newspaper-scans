@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T05:56:32.338619+00:00",
+ "generated": "2026-12-06T05:58:33.378703+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 9218384,
    "held": 0,
    "pilot": 0,
-   "claimed": 10,
+   "claimed": 9,
    "stale": 0,
-   "done": 92
+   "done": 93
   }
  },
  "issues": {
   "issues": 41,
-  "pages": 182,
+  "pages": 184,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -51,7 +51,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -193,7 +193,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -223,7 +223,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -291,7 +291,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -365,30 +365,30 @@
    "who": "David Gringras",
    "units": {
     "issues_touched": 24,
-    "pages": 70,
-    "ads": 2843,
-    "items": 8995,
-    "priced_items": 2206,
+    "pages": 72,
+    "ads": 2892,
+    "items": 9243,
+    "priced_items": 2283,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 11,
+    "issues_complete": 7,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T05:11:03.863368+00:00",
    "calib": [],
-   "done": 40,
-   "items": 2843,
-   "last": "2026-12-06T05:54:58.375128+00:00",
-   "open": 3,
+   "done": 41,
+   "items": 2892,
+   "last": "2026-12-06T05:58:32.865960+00:00",
+   "open": 2,
    "by_type": {
     "ads_page": {
-     "tasks": 40,
-     "items": 2843
+     "tasks": 41,
+     "items": 2892
     }
    },
-   "done_24h": 40,
-   "done_7d": 40,
+   "done_24h": 41,
+   "done_7d": 41,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -401,7 +401,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 10,
     "market_reports": 0,
     "quotes": 0
    },
@@ -787,13 +787,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84026837_18720412e1_p01",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T05:25:41.121956+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720213e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -802,6 +795,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84026837_18720412e1_p01",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T05:25:41.121956+00:00",
+   "done_at": "2026-12-06T05:58:32.865960+00:00",
+   "items": 49,
+   "tokens": 309874,
+   "usage": "",
+   "notes": "s01 (19 ads): front page, Fri Apr 12 1872, Vol. LXXXII No. 11; cols 1-2 no ads; two Butler book prices and tail of National Life capital figure too faint (null); Pusey & Rice ice notice possible reading notice. s02 (30 ads): no page number or date; col 5 ink blots and torn lower right corner, three advertiser names partly legible and C. I. Bush ad partly lost; two F. L. Frank prices null; Delaware"
+  },
   {
    "task_id": "AP_sn84020594_18720502e1_p03",
    "type": "ads_page",
@@ -1340,17 +1344,6 @@
    "tokens": 279370,
    "usage": "27% \u2192 28%",
    "notes": "usage 27%->28%. budget: until NO WORK OPEN/stop/usage low. Model: Claude Opus 5.5 (claude-opus-5-5), medium effort, 1 worker subagent per page. Issue has 10 pages on loc.gov (params said 12); task covered 3-4. s03: torn right edge y~0.44-0.52 with folded scrap, no ad text lost; doubtful: Smith-Zollinger pattern tie-in (possible reading notice) and paper's own pattern coupon. s04: a001-a002 are pap"
-  },
-  {
-   "task_id": "AP_sn85042354_19150101e1_p07",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T03:56:16.275799+00:00",
-   "done_at": "2026-12-06T04:01:20.345190+00:00",
-   "items": 17,
-   "tokens": 335933,
-   "usage": "",
-   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s07 (printed p7): 4 ads; Happy New Year calendar cut folded into Mullin's ad (no rule between; could be separate). s08 (printed p8): 13 ads; Dodge/Cahill write-up (no Adv. mark) as possible reading notice; Musterole article-style ad with logo as display."
   }
  ],
  "released": [

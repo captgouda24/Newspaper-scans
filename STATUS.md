@@ -1,12 +1,12 @@
 # Queue status
 
-Generated 2026-12-06 05:56 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 05:58 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 9218384 | 0 | 0 | 10 | 0 | 92 |
+| ads_page | 9218384 | 0 | 0 | 9 | 0 | 93 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 0 | 16489 | 0 | 1 | 0 | 13 |
 
@@ -14,24 +14,24 @@ Generated 2026-12-06 05:56 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Krutarth | 2026-12-06 05:56 |  | 1 | 0 | 0 | 0 min ago |
-| David Gringras | 2026-12-06 05:11 |  | 3 | 40 | 2843 | 2 min ago |
-| Thadeus | 2026-12-06 05:46 |  | 1 | 0 | 0 | 9 min ago |
-| Nathan Nguyen | 2026-12-06 05:33 |  | 0 | 20 | 2130 | 47 min ago |
-| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 70 min ago |
-| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 75 min ago |
-| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 108 min ago |
-| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 109 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 2 | 41 | 2892 | 0 min ago |
+| Krutarth | 2026-12-06 05:56 |  | 1 | 0 | 0 | 2 min ago |
+| Thadeus | 2026-12-06 05:46 |  | 1 | 0 | 0 | 11 min ago |
+| Nathan Nguyen | 2026-12-06 05:33 |  | 0 | 20 | 2130 | 49 min ago |
+| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 72 min ago |
+| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 77 min ago |
+| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 110 min ago |
+| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 111 min ago |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 2.8 h ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 9.0 h ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 9.2 h ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 9.3 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 11.3 h ago |
 | Claude pilot K |  |  | 0 | 1 | 25 | 11.5 h ago |
 | Claude pilot E |  |  | 0 | 4 | 100 | 11.6 h ago |
 | Claude pilot H |  |  | 0 | 2 | 50 | 11.6 h ago |
-| Claude pilot G |  |  | 0 | 2 | 50 | 11.6 h ago |
-| Claude pilot J |  |  | 0 | 1 | 25 | 11.6 h ago |
-| Claude pilot I |  |  | 0 | 1 | 25 | 11.6 h ago |
+| Claude pilot G |  |  | 0 | 2 | 50 | 11.7 h ago |
+| Claude pilot J |  |  | 0 | 1 | 25 | 11.7 h ago |
+| Claude pilot I |  |  | 0 | 1 | 25 | 11.7 h ago |
 | Claude pilot C |  |  | 0 | 2 | 50 | 11.8 h ago |
 | Claude pilot F |  |  | 0 | 2 | 50 | 11.9 h ago |
 | Claude pilot D |  |  | 0 | 2 | 50 | 11.9 h ago |
@@ -42,22 +42,22 @@ Generated 2026-12-06 05:56 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| AP_sn84020594_18720511e1_p03 | ads_page | Krutarth | 2026-12-06 05:56 | 0 min |
-| AP_sn84020594_18720216e1_p03 | ads_page | Thadeus | 2026-12-06 05:47 | 9 min |
-| AP_sn84020594_18720521e1_p01 | ads_page | David Gringras | 2026-12-06 05:41 | 15 min |
-| AP_sn84020594_18720423e1_p03 | ads_page | David Gringras | 2026-12-06 05:36 | 20 min |
-| AP_sn84026837_18720412e1_p01 | ads_page | David Gringras | 2026-12-06 05:25 | 31 min |
-| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 76 min |
-| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 76 min |
-| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 76 min |
-| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 79 min |
-| AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 108 min |
-| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 108 min |
+| AP_sn84020594_18720511e1_p03 | ads_page | Krutarth | 2026-12-06 05:56 | 2 min |
+| AP_sn84020594_18720216e1_p03 | ads_page | Thadeus | 2026-12-06 05:47 | 11 min |
+| AP_sn84020594_18720521e1_p01 | ads_page | David Gringras | 2026-12-06 05:41 | 17 min |
+| AP_sn84020594_18720423e1_p03 | ads_page | David Gringras | 2026-12-06 05:36 | 22 min |
+| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 78 min |
+| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 78 min |
+| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 78 min |
+| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 81 min |
+| AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 110 min |
+| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 110 min |
 
 ## Recently finished (latest 25)
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| AP_sn84026837_18720412e1_p01 | ads_page | David Gringras | 2026-12-06 05:58 | 33 min |  | s01 (19 ads): front page, Fri Apr 12 1872, Vol. LXXXII No. 11; cols 1-2 no ads; two Butler book prices and tail of National Life capital ... |
 | AP_sn84020594_18720502e1_p03 | ads_page | David Gringras | 2026-12-06 05:54 | 29 min |  | s03 (88 ads): no page number; some col 1-4 line ends clipped, completed from context; book-agent earnings recorded as priced items (a009,... |
 | AP_sn84020594_18720502e1_p01 | ads_page | David Gringras | 2026-12-06 05:46 | 26 min |  | s01 (42 ads): printed p1, Thu May 2 1872, Vol. VII No. 1729; M. M. Child mortgage range top $3,500 or $8,500, high left null; quilt and m... |
 | AP_sn84020594_18720226e1_p01 | ads_page | David Gringras | 2026-12-06 05:41 | 21 min |  | s01 (41 ads): printed p1, Mon Feb 26 1872, Vol. VII No. 1672; five col 1 locals and Good Words/Sunday Magazine notice recorded as possibl... |
@@ -82,7 +82,6 @@ Generated 2026-12-06 05:56 UTC, after the latest queue action. It updates whenev
 | AP_sn84026836_18720213e1_p01 | ads_page | Nathan Nguyen | 2026-12-06 04:52 | 16 min |  | budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers (left/right half at x=0.5 ... |
 | AP_sn84026836_18720109e1_p03 | ads_page | David Gringras | 2026-12-06 04:49 | 11 min |  | model: Claude Opus 5.5, medium effort (coordinator + 1 worker per page). budget: collaborator asked to slow to ~1-2 tasks at a time. usag... |
 | AP_sn84020594_18720306e1_p03 | ads_page | David Gringras | 2026-12-06 04:48 | 11 min |  | model: Claude Opus 5.5, medium effort (coordinator + 1 worker per page, batch mode). budget: until session limit. usage meter not read. N... |
-| AP_sn84026836_18711117e1_p03 | ads_page | David Gringras | 2026-12-06 04:48 | 10 min |  | model: Claude Opus 5.5, medium effort (coordinator + 1 worker per page, batch mode). budget: until session limit. usage meter not read. N... |
 
 ## Recently released (latest 10)
 
