@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 07:13 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 07:14 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,16 +9,16 @@ Generated 2026-12-06 07:13 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 5 | 0 | 109 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
-| market_tables | 2642273 | 0 | 0 | 6 | 0 | 19 |
+| market_tables | 2642272 | 0 | 0 | 7 | 0 | 19 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| davidgringras | 2026-12-06 07:13 |  | 0 | 0 | 0 | 0 min ago |
+| davidgringras | 2026-12-06 07:13 |  | 1 | 0 | 0 | 0 min ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 8 min ago |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 37 min ago |
-| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 48 min ago |
+| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 49 min ago |
 | Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 2.1 h ago |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 2.5 h ago |
 | Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 2.5 h ago |
@@ -44,6 +44,7 @@ Generated 2026-12-06 07:13 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| MT_sn84020594_18720608e1 | market_tables | davidgringras | 2026-12-06 07:14 | 0 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8 min |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8 min |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8 min |
