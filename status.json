@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:02:28.168296+00:00",
+ "generated": "2026-12-06T19:03:17.942620+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642184,
    "held": 0,
    "pilot": 0,
-   "claimed": 13,
+   "claimed": 12,
    "stale": 0,
-   "done": 105
+   "done": 106
   }
  },
  "issues": {
-  "issues": 123,
-  "pages": 538,
+  "issues": 124,
+  "pages": 542,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -235,7 +235,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -280,7 +280,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -311,7 +311,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -391,7 +391,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -490,7 +490,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 26,
+    "issues_complete": 35,
     "market_reports": 69,
     "quotes": 763
    },
@@ -518,40 +518,40 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 88,
-    "pages": 329,
+    "issues_touched": 89,
+    "pages": 333,
     "ads": 2222,
     "items": 6930,
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 82,
-    "market_reports": 204,
-    "quotes": 2263
+    "issues_complete": 77,
+    "market_reports": 206,
+    "quotes": 2283
    },
    "checked": "2026-12-06T18:33:38.139470+00:00",
    "calib": [],
-   "done": 96,
-   "items": 4485,
-   "last": "2026-12-06T18:59:41.685895+00:00",
-   "open": 2,
+   "done": 97,
+   "items": 4505,
+   "last": "2026-12-06T19:03:14.255706+00:00",
+   "open": 1,
    "by_type": {
     "market_tables": {
-     "tasks": 75,
-     "items": 2263
+     "tasks": 76,
+     "items": 2283
     },
     "ads_page": {
      "tasks": 21,
      "items": 2222
     }
    },
-   "done_24h": 96,
-   "done_7d": 96,
+   "done_24h": 97,
+   "done_7d": 97,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T18:59:29.677248+00:00",
+    "at": "2026-12-06T19:03:17.370374+00:00",
     "five_hour": {
-     "used_pct": 77.0,
+     "used_pct": 78.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
@@ -909,13 +909,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026837_18730617e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:59:41.685895+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84026822_18701124e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -1008,6 +1001,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026837_18730617e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T18:59:41.685895+00:00",
+   "done_at": "2026-12-06T19:03:14.255706+00:00",
+   "items": 20,
+   "tokens": 92157,
+   "usage": "",
+   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 2 reports/20 q on s04: McLear securities/gold (15 q; New Fives '115 1/?' null; gold 116 3/8) + Brandywine Mills (5 q; wheat '1.90@ 2.0' as printed; no units). s01-s03 none (ice/coal dealer ads to ads task). Usage meter not visible."
+  },
   {
    "task_id": "MT_sn84026837_18730607e1",
    "type": "market_tables",
@@ -1546,17 +1550,6 @@
    "tokens": 102933,
    "usage": "",
    "notes": "Unattended scheduled run; budget: daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 3 reports/28 quotations. s01 Philadelphia Markets prose (16 q): New Orleans cotton printed '20 3/4@20 1/2' (high first), stored low=20.5 high=20.75 with note; corn 'do.' left null; unitless prices assumed cents with notes. s02: gold 113 1/8 (place not printed). s03: none. s04: 'Stocks, Gold, &c.' table"
-  },
-  {
-   "task_id": "MT_sn84020594_18721220e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T16:57:24.186811+00:00",
-   "done_at": "2026-12-06T16:59:30.236693+00:00",
-   "items": 31,
-   "tokens": 110836,
-   "usage": "",
-   "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p1 Philadelphia Markets 16 q (cotton 20 1/4 smudged but legible); Board of Trade (no prices) and Greeley auction story in page_notes. p2 gold '111 ?/4' null (3/4 likely). p4 securities 13 q: 10-40s '109 1/?', Reading '58 ?/8', W&R 7s '97 1/?' null; W&Western 7-30s ink blot null; '?-20's' pr"
   }
  ],
  "released": [
