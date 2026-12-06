@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 07:02 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 07:03 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,15 +9,15 @@ Generated 2026-12-06 07:02 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 5 | 0 | 109 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
-| market_tables | 2642278 | 0 | 0 | 4 | 0 | 16 |
+| market_tables | 2642278 | 0 | 0 | 3 | 0 | 17 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 4 | 64 | 4360 | 0 min ago |
-| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 26 min ago |
-| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 37 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 3 | 65 | 4401 | 0 min ago |
+| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 27 min ago |
+| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 38 min ago |
 | Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 114 min ago |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 2.3 h ago |
 | Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 2.4 h ago |
@@ -43,10 +43,9 @@ Generated 2026-12-06 07:02 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 2 min |
-| MT_sn84026837_18720520e1 | market_tables | David Gringras | 2026-12-06 07:00 | 2 min |
-| MT_sn84020594_18720101e1 | market_tables | David Gringras | 2026-12-06 07:00 | 2 min |
-| MT_sn84020594_18720403e1 | market_tables | David Gringras | 2026-12-06 07:00 | 3 min |
+| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 3 min |
+| MT_sn84026837_18720520e1 | market_tables | David Gringras | 2026-12-06 07:00 | 3 min |
+| MT_sn84020594_18720101e1 | market_tables | David Gringras | 2026-12-06 07:00 | 3 min |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.4 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.4 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.4 h |
@@ -58,6 +57,7 @@ Generated 2026-12-06 07:02 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| MT_sn84020594_18720403e1 | market_tables | David Gringras | 2026-12-06 07:03 | 3 min |  | 5 reports; p3 none. Cotton '23 1/2@3/4' range and flour printed '$625' (recorded 6.25, noted) give validator warnings. p4 gold '109 ?/8' ... |
 | MT_sn84020594_18720521e1 | market_tables | David Gringras | 2026-12-06 07:02 | 3 min |  | 3 reports: p1 Philadelphia Markets (prose), p2 editorial paragraph quoting gold and cotton, p4 R. R. Robinson & Co. Stocks, Gold table; p... |
 | MT_sn84026836_18720213e1 | market_tables | David Gringras | 2026-12-06 07:00 | 7 min |  | 3 reports, all p3 col 1. Comma-decimal prices '1,25' and '6,25' kept as printed (validator warnings). Several securities fractions/digits... |
 | MT_sn84026837_18720510e1 | market_tables | David Gringras | 2026-12-06 07:00 | 7 min |  | 3 reports: p1 Philadelphia Commercial (8 rows), p1 John McLear & Son bond-exchange ad (6 rows, 'also an ad'), p4 Financial and Commercial... |
@@ -82,7 +82,6 @@ Generated 2026-12-06 07:02 UTC, after the latest queue action. It updates whenev
 | AP_sn84026837_18720501e1_p01 | ads_page | Thadeus | 2026-12-06 06:28 | 10 min | 65% → 74% | budget: until 5-hour limit (stopping before paid extra usage). Model: Claude Opus 5.5, medium effort, one worker per page. s01: 13 ads, c... |
 | AP_sn84020594_18720511e1_p01 | ads_page | Krutarth | 2026-12-06 06:25 | 8 min |  | budget: 2 tasks (this is 2 of 2). Model: Claude Opus 5.5 (claude-opus-5-5), medium effort, 1 worker per page, run in parallel with anothe... |
 | AP_sn84020594_18720521e1_p03 | ads_page | David Gringras | 2026-12-06 06:25 | 14 min |  | s03 (81 ads): no page number or dateline; castor-set price .90 or .96 left null; Inman steerage to Paris read as 38 ('fairly clear', coul... |
-| AP_sn84026837_18720607e1_p01 | ads_page | Krutarth | 2026-12-06 06:24 | 7 min |  | budget: 2 tasks (this is 1 of 2). Model: Claude Opus 5.5 (claude-opus-5-5), medium effort, 1 worker per page, run in parallel with anothe... |
 
 ## Recently released (latest 10)
 
