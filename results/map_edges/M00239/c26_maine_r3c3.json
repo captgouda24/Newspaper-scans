@@ -1,0 +1,252 @@
+{
+ "tile_id": "c26_maine_r3c3",
+ "map_id": "clason1926_maine",
+ "model": "claude-opus",
+ "reading": "Legend shows only Concrete Roads, Through Routes, Other Thoroughfares and mileage; it does not match the given classes (no paved/hard_surfaced/graveled/improved symbols; 'Through Routes' has no class). Double lines mapped to other_thoroughfare; heavy through-route lines given surface 'unclear'. No concrete symbol seen.",
+ "places": [
+  "Patten",
+  "Sherman Sta.",
+  "Stacyville",
+  "Davidson",
+  "Benedicta",
+  "Grindstone",
+  "Millinocket",
+  "Norcross",
+  "E. Millinocket",
+  "Medway",
+  "Mattawamkeag",
+  "Winn",
+  "Lincoln Center",
+  "Island Falls",
+  "Sherman Mills",
+  "Monarda",
+  "Haynesville",
+  "Glenwood",
+  "Weston",
+  "Orient",
+  "Macwahoc",
+  "Kingman",
+  "Prentiss",
+  "Wytopitlock",
+  "Danforth",
+  "Mt. Katahdin"
+ ],
+ "edges": [
+  {
+   "a": "Patten",
+   "b": "Sherman Sta.",
+   "miles": 7,
+   "surface": "other_thoroughfare",
+   "route_marker": "158",
+   "confidence": "high"
+  },
+  {
+   "a": "Patten",
+   "b": "Island Falls",
+   "miles": 11,
+   "surface": "other_thoroughfare",
+   "route_marker": "159",
+   "confidence": "high"
+  },
+  {
+   "a": "Sherman Sta.",
+   "b": "Benedicta",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "crosses Stacyville-Sherman Mills road at unnamed X; '2' and '4' printed on the two parts"
+  },
+  {
+   "a": "Stacyville",
+   "b": "Sherman Mills",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "crosses Sherman Sta.-Benedicta road at unnamed X; '3' printed near Sherman Mills end"
+  },
+  {
+   "a": "Island Falls",
+   "b": "Sherman Mills",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "15",
+   "confidence": "low",
+   "note": "heavy through-route line (route 15, '5') from Island Falls, then double line ('6') to Sherman Mills dot; heavy solid line = legend 'Through Routes', which has no matching class in classes="
+  },
+  {
+   "a": "Sherman Mills",
+   "b": "Monarda",
+   "miles": 11,
+   "surface": "unclear",
+   "route_marker": "15",
+   "confidence": "low",
+   "note": "heavy solid line = legend 'Through Routes', which has no matching class in classes="
+  },
+  {
+   "a": "Monarda",
+   "b": "Macwahoc",
+   "miles": 13,
+   "surface": "unclear",
+   "route_marker": "15",
+   "confidence": "low",
+   "note": "heavy solid line = legend 'Through Routes', which has no matching class in classes=; marked 'TR.'"
+  },
+  {
+   "a": "Macwahoc",
+   "b": "Mattawamkeag",
+   "miles": 10,
+   "surface": "unclear",
+   "route_marker": "166",
+   "confidence": "low",
+   "note": "heavy solid line = legend 'Through Routes', which has no matching class in classes="
+  },
+  {
+   "a": "Mattawamkeag",
+   "b": "Winn",
+   "miles": 2,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid line = legend 'Through Routes', which has no matching class in classes="
+  },
+  {
+   "a": "Winn",
+   "b": "Lincoln Center",
+   "miles": 10,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid line = legend 'Through Routes', which has no matching class in classes=; labelled Aroostook (trail)"
+  },
+  {
+   "a": "Macwahoc",
+   "b": "Kingman",
+   "miles": 7,
+   "surface": "other_thoroughfare",
+   "route_marker": "168",
+   "confidence": "high"
+  },
+  {
+   "a": "Macwahoc",
+   "b": "Haynesville",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via unnamed junction; '8' printed Macwahoc side, '19' Haynesville side"
+  },
+  {
+   "a": "Macwahoc",
+   "b": "Wytopitlock",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via unnamed junction; '8' and '7' printed on the two parts"
+  },
+  {
+   "a": "Haynesville",
+   "b": "Wytopitlock",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via unnamed junction; '19' and '7' printed on the two parts"
+  },
+  {
+   "a": "Haynesville",
+   "b": "Linneus",
+   "miles": 17,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Linneus label cut off at tile top"
+  },
+  {
+   "a": "Weston",
+   "b": "Danforth",
+   "miles": 4,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Orient",
+   "b": "Weston",
+   "miles": 8,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kingman",
+   "b": "Prentiss",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "'8' to unnamed junction with main road, then spur ('4') to Prentiss"
+  },
+  {
+   "a": "Wytopitlock",
+   "b": "Prentiss",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "'11' to unnamed junction, then spur to Prentiss"
+  },
+  {
+   "a": "Danforth",
+   "b": "Prentiss",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": "169",
+   "confidence": "low",
+   "note": "'17' along route 169 to unnamed junction, then spur to Prentiss"
+  },
+  {
+   "a": "Grindstone",
+   "b": "Medway",
+   "miles": 10,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "E. Millinocket",
+   "b": "Medway",
+   "miles": 3,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Millinocket",
+   "b": "E. Millinocket",
+   "miles": 10,
+   "surface": "other_thoroughfare",
+   "route_marker": "157",
+   "confidence": "high"
+  },
+  {
+   "a": "Medway",
+   "b": "Mattawamkeag",
+   "miles": 13,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Norcross",
+   "b": "Millinocket",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin single line, no legend match"
+  }
+ ]
+}
