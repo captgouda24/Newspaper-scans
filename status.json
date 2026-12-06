@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:31:32.283694+00:00",
+ "generated": "2026-12-06T03:31:51.395796+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 2921,
    "held": 0,
    "pilot": 0,
-   "claimed": 4,
+   "claimed": 3,
    "stale": 0,
-   "done": 19
+   "done": 20
   }
  },
  "issues": {
   "issues": 9,
-  "pages": 38,
+  "pages": 40,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -175,7 +175,7 @@
     "priced_items": 76,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -302,11 +302,11 @@
   {
    "who": "David Gringras",
    "units": {
-    "issues_touched": 2,
-    "pages": 4,
-    "ads": 64,
-    "items": 131,
-    "priced_items": 32,
+    "issues_touched": 3,
+    "pages": 5,
+    "ads": 69,
+    "items": 149,
+    "priced_items": 41,
     "dun_pages": 0,
     "dun_lines": 0,
     "issues_complete": 0,
@@ -315,18 +315,18 @@
    },
    "checked": "2026-12-06T03:17:51.648572+00:00",
    "calib": [],
-   "done": 3,
-   "items": 64,
-   "last": "2026-12-06T03:28:47.185992+00:00",
-   "open": 2,
+   "done": 4,
+   "items": 69,
+   "last": "2026-12-06T03:31:51.053279+00:00",
+   "open": 1,
    "by_type": {
     "ads_page": {
-     "tasks": 3,
-     "items": 64
+     "tasks": 4,
+     "items": 69
     }
    },
-   "done_24h": 3,
-   "done_7d": 3,
+   "done_24h": 4,
+   "done_7d": 4,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -339,7 +339,7 @@
     "priced_items": 46,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -662,13 +662,6 @@
  ],
  "in_progress": [
   {
-   "task_id": "AP_sn85042354_19100401e1_p13",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T03:28:47.185992+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn85042354_19100101e1_p07",
    "type": "ads_page",
    "who": "Noah Collins",
@@ -691,6 +684,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn85042354_19100401e1_p13",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T03:28:47.185992+00:00",
+   "done_at": "2026-12-06T03:31:51.053279+00:00",
+   "items": 5,
+   "tokens": 159800,
+   "usage": "",
+   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 1 worker). budget: until session limit. usage meter not read. s13: FETCH FAILED, tile.loc.gov info.json HTTP 404 twice (service ...1910040101:0550); issue has 16 pages on loc.gov, params said 18. s14: 5 ads (2 doubtful house fillers); image at seq 14 shows printed page 12, dated 1910-04-01 (sectioned issue?)."
+  },
   {
    "task_id": "AP_sn85042354_19050102e1_p05",
    "type": "ads_page",
@@ -1229,17 +1233,6 @@
    "tokens": null,
    "usage": "",
    "notes": "25 ads, 247 items (219 priced), 2 rates, no fetch failures. Cut-off boxes: Parker Bridget (right column sale prices cut; recorded only visible were/regular phrases with price_cents null), Palais Royal (top cut), Metropolitan Loan (name cut). One poem box = not_an_ad. Interpretations: 'sold up to/values up to/as high as $X' recorded as regular_price_cents X; cash vs credit prices split into separat"
-  },
-  {
-   "task_id": "ADP011",
-   "type": "ads_transcribe",
-   "who": "Claude pilot B",
-   "claimed_at": "2026-12-05T17:39:29.062013+00:00",
-   "done_at": "2026-12-05T17:44:15.720955+00:00",
-   "items": 25,
-   "tokens": null,
-   "usage": "",
-   "notes": "Schema v2. 0 fetch failures. 2 validator warnings left: Overland car prices $1525/$1575 (price_cents 152500/157500), confirmed at zoom. Levy's shoe ad 19000713: one box headed '30c' but line says 'All go at 90c' (print inconsistency, confirmed at zoom) - price_cents null. Box 19051011 holds 2 ads; first (left) is cut off so the record's advertiser is a partial name per the two-ad rule. 4 transport"
   }
  ],
  "released": [
