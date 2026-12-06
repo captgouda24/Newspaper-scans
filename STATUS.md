@@ -14,7 +14,7 @@ Generated 2026-12-06 04:05 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 03:17 |  | 2 | 16 | 301 | 1 min ago |
+| David Gringras | 2026-12-06 03:17 |  | 2 | 16 | 301 | 2 min ago |
 | Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 1 | 10 | 6195 | 4 min ago |
 | Noah Collins | 2026-12-06 03:47 |  | 1 | 8 | 220 | 6 min ago |
 | Nathan Nguyen | 2026-12-06 03:34 |  | 0 | 5 | 164 | 14 min ago |
@@ -31,7 +31,7 @@ Generated 2026-12-06 04:05 UTC, after the latest queue action. It updates whenev
 | Claude pilot I |  |  | 0 | 1 | 25 | 9.8 h ago |
 | Claude pilot C |  |  | 0 | 2 | 50 | 9.9 h ago |
 | Claude pilot F |  |  | 0 | 2 | 50 | 10.0 h ago |
-| Claude pilot D |  |  | 0 | 2 | 50 | 10.0 h ago |
+| Claude pilot D |  |  | 0 | 2 | 50 | 10.1 h ago |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 10.4 h ago |
 | Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 10.7 h ago |
 
@@ -39,7 +39,7 @@ Generated 2026-12-06 04:05 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| AP_sn85042354_19101001e1_p01 | ads_page | David Gringras | 2026-12-06 04:03 | 1 min |
+| AP_sn85042354_19101001e1_p01 | ads_page | David Gringras | 2026-12-06 04:03 | 2 min |
 | AP_sn85042354_19101001e1_p07 | ads_page | David Gringras | 2026-12-06 04:03 | 2 min |
 | AP_sn85042354_19150401e1_p01 | ads_page | Ame | 2026-12-06 04:01 | 4 min |
 | AP_sn85042354_19050401e1_p05 | ads_page | Noah Collins | 2026-12-06 03:59 | 6 min |
