@@ -791,3 +791,40 @@ Under full reading these are all read anyway. They show that anchors alone would
 **What remains worth testing:** cutting image reading itself, and nothing found here does that safely.
 - **Large, all-ad pages** (the 1872 pages are entirely ads) could skip the sweep, since the overview already finds 95% and the sweep finds little there. That breaks the full-sweep rule, so it is the owner's call.
 - **Fewer zooms.** The 1870 re-run used 32 API calls against 7 for B on the same page, which accounts for most of the cost difference.
+
+## 25. Dun cost variants (2026-12-06)
+
+**Setup.**
+- Gold: `work/gold/dun_refbook_pages` (Iowa, Jan 1910, image 300, left page, columns 1–2; 280 hand-checked lines).
+- Same crops for every variant. Every worker ran Opus at low effort, as `dun_refbook_pages.md` requires.
+- Scored with `scripts/dun/score_gold.py`, plus a town check (`scripts/efficiency/dun_score_town.py`), because score_gold ignores towns.
+- Usage summed over every API call in each worker's full transcript, shown as API-list-price dollars.
+- Files: `output/efficiency_dun_test/`.
+
+**Results:**
+
+| Variant | Runs | Cost per column | Lines found | Names | Trade | Capital | Credit | Towns |
+|---|---|---|---|---|---|---|---|---|
+| V0, current: one worker per column, crop by crop | 1 | **$0.28** | 99.6% | 98.2% | 99.6% | 99.6% | 99.6% | **62%** (101 Davenport rows under CUMMING) |
+| V1, one worker per column, 3 crops in one turn, one write | 1 | $0.27 | 99.6% | 98.2% | 99.3% | 99.3% | 99.3% | 97.8% |
+| V2, one worker for 2 columns, 6 crops in one turn | 1 | $0.20 | 100% | 99.3% | 100% | 100% | 98.9% | 100% |
+| V3, one worker for a whole page side (5 columns, 15 crops) | 3 | **$0.15–0.16** | 100% | 98.9% | 99.6–100% | 99.3% | 96.8–99.6% | 97.8–100% |
+
+- All variants pass the calibration thresholds (lines found ≥ 97%, names ≥ 95%, capital ≥ 97%, credit ≥ 95%).
+- **Where the cost goes.** A worker's fixed setup is about 300k cached tokens re-read and 20k written, whatever it reads. A one-column worker spends about 90k input-equivalents (write ×1.25, read ×0.1, output ×5), of which the transcription output is only about 27k.
+- **Fewer turns alone saves little** (V1: −4%), because a one-column worker already takes only about 5 turns.
+- **More columns per worker spreads the setup.** V3 costs about $0.75 per 5 columns, about 41k input-equivalents per column, which is **45% less than the current method**. Output (the transcription itself) is now most of the cost.
+- **Columns 3–5 (no gold):**
+  - the three V3 runs agree on 100% of capital codes and 97–100% of credit codes for the same firms;
+  - so no sign of the worker getting worse in later columns;
+  - towns disagree on about 14% of rows between one run and the other two, at a city heading.
+- **Towns are the weak field in every variant:**
+  - the current method put 101 Davenport rows under the town above them;
+  - V3 misassigned 6 rows at the CUMMING/DAVENPORT boundary in two of its three runs.
+  - score_gold doesn't check towns.
+- **Crop margins.** The crops are already tight: trimming whitespace would remove only 2–12% of a small image cost. Not run.
+
+**Recommendation:**
+- **Switch Dun workers to one per page side (5 columns, 15 crops):** read a column or more per turn, and write all files in one script call. Expected saving about 45% per task, with accuracy at least as good on the gold columns.
+- **Add a town check to `build_rows.py` or `score_gold.py`** (town continuity across columns and segments, and city headings). Use the town-aware scorer in calibration, so a misassigned city block fails.
+- Since Dun is now the first job in the queue, both changes are for the owner to approve before collaborators' instructions change.
