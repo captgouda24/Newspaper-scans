@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T15:44:16.245998+00:00",
+ "generated": "2026-12-06T15:44:46.500826+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642263,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 28
+   "done": 29
   }
  },
  "issues": {
-  "issues": 55,
-  "pages": 258,
+  "issues": 56,
+  "pages": 262,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -377,7 +377,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -476,7 +476,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 37,
+    "issues_complete": 38,
     "market_reports": 69,
     "quotes": 763
    },
@@ -504,44 +504,44 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 19,
-    "pages": 49,
+    "issues_touched": 20,
+    "pages": 53,
     "ads": 2130,
     "items": 6695,
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 9,
-    "market_reports": 8,
-    "quotes": 124
+    "issues_complete": 7,
+    "market_reports": 11,
+    "quotes": 163
    },
    "checked": "2026-12-06T15:33:38.318441+00:00",
    "calib": [],
-   "done": 23,
-   "items": 2254,
-   "last": "2026-12-06T15:42:26.669452+00:00",
-   "open": 1,
+   "done": 24,
+   "items": 2293,
+   "last": "2026-12-06T15:44:41.019790+00:00",
+   "open": 0,
    "by_type": {
     "ads_page": {
      "tasks": 20,
      "items": 2130
     },
     "market_tables": {
-     "tasks": 3,
-     "items": 124
+     "tasks": 4,
+     "items": 163
     }
    },
-   "done_24h": 23,
-   "done_7d": 23,
+   "done_24h": 24,
+   "done_7d": 24,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T15:42:21.736586+00:00",
+    "at": "2026-12-06T15:44:45.692019+00:00",
     "five_hour": {
-     "used_pct": 4.0,
+     "used_pct": 5.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
-     "used_pct": 13.0,
+     "used_pct": 14.0,
      "resets_at": "2026-12-09T18:00:00+00:00"
     }
    }
@@ -929,13 +929,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84020594_18720726e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T15:42:26.669452+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720312e1_p01",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -965,6 +958,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84020594_18720726e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T15:42:26.669452+00:00",
+   "done_at": "2026-12-06T15:44:41.019790+00:00",
+   "items": 39,
+   "tokens": 110577,
+   "usage": "",
+   "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p1 Philadelphia Markets (14 q, no units printed): flour '5 8/4@6 1/4' likely misprint, corn '79@60' descending range, both numbers null; wheat 80/65@70 and gold '14 5/8' apparently missing leading 1, recorded as printed with notes. p2 unheaded prose (gold 114 1/2, cotton 22 1/4@23c, place n"
+  },
   {
    "task_id": "Djan1905v147p1_0183",
    "type": "dun_refbook_pages",
@@ -1503,17 +1507,6 @@
    "tokens": 278563,
    "usage": "",
    "notes": "budget: until 5-hour limit (stopping before paid extra usage). Model: Claude Opus 5.5, medium effort, one worker per page. s01: 30 ads, column 1 differs by one (Rickey possible reading notice found in sweep, explained in page_notes). s02: 54 ads, counts match; masthead terms not recorded. Warnings are prices printed with space for decimal ('$1 25'), kept verbatim. Nulls: Divine Tragedy price 1.?0."
-  },
-  {
-   "task_id": "AP_sn84020594_18720216e1_p03",
-   "type": "ads_page",
-   "who": "Thadeus",
-   "claimed_at": "2026-12-06T05:47:41.433392+00:00",
-   "done_at": "2026-12-06T05:59:01.913646+00:00",
-   "items": 188,
-   "tokens": 320011,
-   "usage": "",
-   "notes": "budget: 1 task (trial). Model: Claude Opus 5.5, medium effort, one worker per page. s03: 83 ads; s04: 105 ads; column counts match on both. 26 validator warnings are prices printed with a space for the decimal ('$1 25'), checked. Nulls kept: Great Fires book '$250' (no decimal), one blurred chemise price, Morrow flour lb unreadable, one Hopkins price cut off. s04 read from 34 zooms (tiles_viewed 0"
   }
  ],
  "released": [

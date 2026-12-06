@@ -9,7 +9,7 @@ Generated 2026-12-06 15:44 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 4 | 0 | 110 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16481 | 0 | 0 | 4 | 0 | 18 |
-| market_tables | 2642263 | 0 | 0 | 7 | 0 | 28 |
+| market_tables | 2642263 | 0 | 0 | 6 | 0 | 29 |
 
 ## People
 
@@ -17,8 +17,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 4 | 14 | 12402 | 0 min ago | 71% | 40% | 2026-12-08 19:00 | 0 min ago |
-| Nathan Nguyen | 2026-12-06 15:33 |  | 1 | 23 | 2254 | 2 min ago | 4% | 13% | 2026-12-09 18:00 | 2 min ago |
+| Nathan Nguyen | 2026-12-06 15:33 |  | 0 | 24 | 2293 | 0 min ago | 5% | 14% | 2026-12-09 18:00 | 0 min ago |
+| Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 4 | 14 | 12402 | 1 min ago | 71% | 40% | 2026-12-08 19:00 | 1 min ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 7.3 h ago |  | 99% | 2026-12-09 20:00 | 7.3 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 8.6 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 9.1 h ago |  |  |  |  |
@@ -28,7 +28,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 11.6 h ago |  |  |  |  |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 12.6 h ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 18.8 h ago |  |  |  |  |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 19.0 h ago |  |  |  |  |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 19.1 h ago |  |  |  |  |
 | Claude pilot L |  |  | 0 | 1 | 25 | 21.1 h ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 21.3 h ago |  |  |  |  |
 | Claude pilot E |  |  | 0 | 4 | 100 | 21.4 h ago |  |  |  |  |
@@ -46,11 +46,10 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| MT_sn84020594_18720726e1 | market_tables | Nathan Nguyen | 2026-12-06 15:42 | 2 min |
 | Djan1905v147p1_0187 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 23 min |
 | Djan1910v167p1_0317 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 23 min |
-| Djan1905v147p1_0177 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 23 min |
-| Djan1905v147p1_0175 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 23 min |
+| Djan1905v147p1_0177 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 24 min |
+| Djan1905v147p1_0175 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 24 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.6 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.6 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.6 h |
@@ -66,6 +65,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| MT_sn84020594_18720726e1 | market_tables | Nathan Nguyen | 2026-12-06 15:44 | 2 min |  | unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p1 Philadelphia Markets (14 ... |
 | Djan1905v147p1_0183 | dun_refbook_pages | Ame | 2026-12-06 15:44 | 23 min | 36% → 40% | usage 36%->40% (reading includes part of next task's workers); budget: until usage 80%, fresh session after 3-4 tasks; model Opus 5.5 low... |
 | MT_sn84026837_18720706e1 | market_tables | Nathan Nguyen | 2026-12-06 15:42 | 2 min |  | unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. Reports only on p4 (m001 sec... |
 | MT_sn84026836_18720312e1 | market_tables | Nathan Nguyen | 2026-12-06 15:39 | 3 min |  | unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. Reports only on p3 (4 report... |
@@ -90,7 +90,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | MT_sn84026822_18700804e1 | market_tables | David Gringras | 2026-12-06 06:58 | 5 min |  | 3 reports, all p3 Financial and Commercial column (Domestic, Philadelphia, Baltimore markets); pp1, 2, 4 none. Philadelphia superfine flo... |
 | MT_sn84020594_18720216e1 | market_tables | David Gringras | 2026-12-06 06:58 | 5 min |  | 4 reports. White wheat '$1.70@1 80 1/2' (no decimal point), high recorded 1.805 with note; five p4 bond-table fractions illegible ('?/?',... |
 | MT_sn84020594_18720306e1 | market_tables | David Gringras | 2026-12-06 06:56 | 8 min |  | 5 reports. Reading R.R. printed '57-06', numbers null; whiskey '90c@$1' mixed units, numbers null; p4 financial dateline misprinted 'Marc... |
-| MT_sn84026837_18720403e1 | market_tables | David Gringras | 2026-12-06 06:55 | 2 min |  | 2 reports: p1 Philadelphia commercial telegraph (15 rows), p4 Financial and Commercial (gold, bonds, Reading stock; 12 rows); pp2-3 none.... |
 
 ## Recently released (latest 10)
 
