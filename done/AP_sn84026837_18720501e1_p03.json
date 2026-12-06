@@ -1,0 +1,23 @@
+{
+ "task_id": "AP_sn84026837_18720501e1_p03",
+ "type": "ads_page",
+ "who": "Nathan Nguyen",
+ "claimed_at": "2026-12-06T16:11:12.781216+00:00",
+ "done_at": "2026-12-06T16:16:25.172365+00:00",
+ "session": "0baa98a5-2db3-5791-9997-5cb2bd968dfb",
+ "main_commit": "cc6506a106de1622fb650d154592947f6e02fb71",
+ "items": 92,
+ "tokens": 255457,
+ "notes": "unattended scheduled run; Claude Opus 5.5, scan-worker subagents; each page split between two workers (ads with box centre x<0.5 / >=0.5), merged and renumbered by coordinator (reading order by column then y); column counts agree on both pages. Usage meter not readable. p3 32 ads (col 1 poem/story, no ads); Smyth/De Normandie recorded as two notices, right-edge letters lost; Medlin street number smudged; some timetable times [?]. p4 60 ads; Old Folk's Concert and Sylvan Springs pic-nic flagged as possible reading notices; McGeary ad partly legible; Wants rate line treated as paper's rate box. Validator 0 errors, 2 warnings (fifty cents=50 ok; a015 no items).",
+ "limits": {
+  "at": "2026-12-06T16:16:28.335541+00:00",
+  "five_hour": {
+   "used_pct": 17.0,
+   "resets_at": "2026-12-06T19:30:00+00:00"
+  },
+  "seven_day": {
+   "used_pct": 15.0,
+   "resets_at": "2026-12-09T18:00:00+00:00"
+  }
+ }
+}
