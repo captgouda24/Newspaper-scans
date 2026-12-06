@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T02:51:28.627726+00:00",
+ "generated": "2026-12-06T02:51:34.156387+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -18,10 +18,10 @@
    "done": 13
   },
   "ads_page": {
-   "ready": 2938,
+   "ready": 2937,
    "held": 0,
    "pilot": 0,
-   "claimed": 1,
+   "claimed": 2,
    "stale": 0,
    "done": 5
   }
@@ -155,8 +155,8 @@
    ],
    "done": 3,
    "items": 5943,
-   "last": "2026-12-06T02:26:10.090018+00:00",
-   "open": 0,
+   "last": "2026-12-06T02:51:33.810397+00:00",
+   "open": 1,
    "by_type": {
     "dun_refbook_pages": {
      "tasks": 2,
@@ -571,6 +571,13 @@
   }
  ],
  "in_progress": [
+  {
+   "task_id": "AP_sn85042354_19050102e1_p01",
+   "type": "ads_page",
+   "who": "Ame",
+   "claimed_at": "2026-12-06T02:51:33.810397+00:00",
+   "stale": false
+  },
   {
    "task_id": "AP_sn85042354_19050401e1_p03",
    "type": "ads_page",
