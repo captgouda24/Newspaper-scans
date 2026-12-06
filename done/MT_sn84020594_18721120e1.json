@@ -1,0 +1,23 @@
+{
+ "task_id": "MT_sn84020594_18721120e1",
+ "type": "market_tables",
+ "who": "Nathan Nguyen",
+ "claimed_at": "2026-12-06T18:25:22.358845+00:00",
+ "done_at": "2026-12-06T18:27:21.654388+00:00",
+ "session": "aa3e0d9a-3ec2-5bfc-be95-7c54e42014e3",
+ "main_commit": "9e7b17d8648a536c374e7140eb43ba7ca9471ead",
+ "items": 60,
+ "tokens": 138647,
+ "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 5 reports/60 quotations. s01 Daily Board of Trade (6 q) + Philadelphia Markets (14 q; shortened range highs '$4.50@75' etc. read as 4.75/1.70/1.85 -> 3 validator warnings). s02 money paragraph (4 q; gold 113 3/8; NOTE worker recorded two 'governments up/down 1/8@3/8' price CHANGES as rows, unlike other tasks which keep changes out of rows - owner may want to drop them). s04 Stocks, Gold (13 q; 6 blurred fractions null; '7-2s' as printed; Mutual Loan premiums included) + Wilmington Markets prose (23 q). s03 none. Usage meter not visible.",
+ "limits": {
+  "at": "2026-12-06T18:27:24.580299+00:00",
+  "five_hour": {
+   "used_pct": 57.0,
+   "resets_at": "2026-12-06T19:30:00+00:00"
+  },
+  "seven_day": {
+   "used_pct": 20.0,
+   "resets_at": "2026-12-09T18:00:00+00:00"
+  }
+ }
+}
