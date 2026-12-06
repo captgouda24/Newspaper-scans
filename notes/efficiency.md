@@ -828,3 +828,43 @@ Under full reading these are all read anyway. They show that anchors alone would
 - **Switch Dun workers to one per page side (5 columns, 15 crops):** read a column or more per turn, and write all files in one script call. Expected saving about 45% per task, with accuracy at least as good on the gold columns.
 - **Add a town check to `build_rows.py` or `score_gold.py`** (town continuity across columns and segments, and city headings). Use the town-aware scorer in calibration, so a misassigned city block fails.
 - Since Dun is now the first job in the queue, both changes are for the owner to approve before collaborators' instructions change.
+
+## 26. Dun: why ratings were misread, and full-resolution crops (2026-12-06)
+
+**The misreads were real.** The scan shows clean print on the entries most runs got wrong (crops in `output/efficiency_dun_test/checks/`):
+- "Bein Wm. L. … Meat H 3": five of six runs read 4;
+- "Lucas W. H. … Harness H 3½": all three page-side runs read K.
+
+The gold is right.
+
+**Cause.** `scripts/dun/crops.py` cuts crops at **50% of the scan's resolution** (450 px wide). At that size a "3" passes for a "4" and an "H" for a "K". Workers are told to open full resolution only for lines that look unreadable, and these don't look unreadable.
+
+**Full-resolution test.** The same page-side worker (V3: one worker for all 5 columns of a page side, Opus low), given the 15 crops at full resolution (900×2170). Two runs:
+
+| | Lines found | Names | Capital | Credit | Towns | Trade | Cost per page side | Cost per column |
+|---|---|---|---|---|---|---|---|---|
+| V3F run a | 100% | 100% | 100% | 100% | 100% | 99.3% | $1.23 | $0.25 |
+| V3F run b | 100% | 100% | 100% | 100% | 100% | 99.3% | $1.18 | $0.24 |
+| (V3 at 50% resolution, 3 runs) | 100% | 98.9% | 99.3% | 96.8–99.6% | 97.8–100% | 99.6–100% | $0.74–0.79 | $0.15–0.16 |
+| (current method, V0) | 99.6% | 98.2% | 99.6% | 99.6% | 62% | 99.6% | — | $0.28 |
+
+- **The two "trade" misses per run are one run error plus one gold error:**
+  - McBride G. P. is printed "G. S., Furn. & Implts"; both runs read "Impits" (a real one-character error).
+  - Funk D. L. is printed "Hotel & Res't"; the gold has "Rest't". **The gold should be corrected** (owner's call).
+- So each full-resolution run made exactly **one character error in 280 lines** (in a trade abbreviation), and none in names, ratings or towns.
+- Both runs agree with each other on every field of the gold columns.
+- The same 5 printed entries were read correctly by both runs: Bein H 3, Lucas H 3½, and Mundt with no capital code and credit 4.
+
+**Cost.**
+- Full-resolution images raise cache writes from about 46k to about 123k per worker, so a page side costs about $1.20 instead of $0.77.
+- That is still about **14% cheaper per column than the current one-worker-per-column method**, which used half-resolution crops and made rating and town errors.
+
+**Recommendation for Dun (owner to approve):**
+1. **One worker per page side** (5 columns, 15 crops), reading a column or more per turn and writing all files in one script call.
+2. **Full-resolution crops**: change `crops.py` to save at 100%, or have workers read the full-resolution URLs.
+3. **A town check** in `build_rows.py` and in calibration scoring.
+4. **Correct the gold row for Funk D. L.** ("Res't").
+
+This was measured on one gold page, with 2 runs at full resolution. Before the change goes to all collaborators, a second gold page (a different state and year, about 280 lines, hand-checked) would confirm it.
+
+A rating-column OCR as a second reader (proposed in chat) may not be needed if full resolution holds at 100% on a second page. It stays the fallback if residual rating errors appear.
