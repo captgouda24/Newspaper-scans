@@ -20,16 +20,16 @@ This guide is for collaborators who give some of their weekly Claude usage to th
    Also ask them to read off their usage meter (Claude settings, Usage) now, so you can note it. Repeat their choice back in one line, stick to it, and write it in the `--notes` of each task (e.g. "budget: 3 tasks"). If they don't answer, do one task and stop. Never spend more than they chose; if you're unsure whether another task fits, stop and ask.
 1. Clone `captgouda24/Newspaper-scans` (branch `main`) and read this file.
 2. Run `python3 scripts/queue.py check --who "<collaborator name>"`. If it doesn't print `SETUP OK`, tell the human which lines failed and stop.
-3. Run `python3 scripts/queue.py claim --who "<collaborator name>"`.
+3. Run `python3 scripts/queue.py claim --who "<collaborator name>" --batch 5`. **Work in parallel: claim 5 tasks at once** (10 newspaper pages) and work them all at the same time, as described in "Work in parallel" below. Use `--batch 1` only for a one-task trial or when fewer tasks are left in the human's budget.
    - If it prints `CALIBRATION NEEDED` for a task type, calibrate first (see "Testing" below), then claim again.
    - If it prints `NO WORK OPEN`, tell the human and stop. That is normal: bulk work opens only after the pilot has been validated.
-   - Otherwise it prints JSON with the task id, its parameters, the instruction file to follow (`work/types/<type>.md`) and the results folder name.
+   - Otherwise it prints JSON `{"tasks": [...]}`; each entry has the task id, its parameters, the instruction file to follow (`work/types/<type>.md`) and the results folder name.
    - If the parameters include a `"setup"` command, run it from the repository root before reading the instruction file. Don't commit the files it fetches.
 4. Follow that instruction file exactly. Don't change prompts, schemas or models, because everyone's output must be comparable. Write outputs to a local folder.
 5. Run `python3 scripts/queue.py done --who "<name>" --id <task_id> --results <folder> --items <number of items processed> --tokens <total> --notes "<problems, if any>"`.
    `--tokens` is the sum of the token counts your subagents reported when they finished (each subagent's result shows one). It is how the project measures cost per task.
    This pushes the results to the `queue-state` branch.
-6. Go back to step 3. Keep going until there is no work, the human says stop, or usage is running low.
+6. When every task of the batch is done, go back to step 3. Keep going until there is no work, the human says stop, or usage is running low.
 7. If you have to stop partway through a task, run `python3 scripts/queue.py release --who "<name>" --id <task_id> --notes "<why>"` so someone else can pick it up. Never leave a task claimed and abandoned. A claim older than 48 hours is reopened automatically, but releasing is faster.
 
 ## Keep it running while you're away (overnight, weekends)
@@ -42,7 +42,7 @@ A session stops when it hits the 5-hour usage limit, and nothing restarts it whe
 ```
 I'm a collaborator on the Newspaper-scans project. My name is YOUR NAME. This is an unattended scheduled run: nobody is watching, so don't ask questions; decide sensibly and note doubts in the task notes.
 1. Read COLLABORATE.md in this repository and follow it, with two differences:
-   - Claim with: python3 scripts/queue.py claim --who "YOUR NAME" --unattended --daily-limit TASKS_PER_DAY
+   - Claim with: python3 scripts/queue.py claim --who "YOUR NAME" --unattended --batch 5 --daily-limit TASKS_PER_DAY
      If it prints DAILY LIMIT REACHED, stop immediately: I've used the amount I set for today.
      If it prints BUSY, another run of mine is still working: stop immediately and do nothing else.
      If it prints "resumed", continue that task: files saved earlier are restored in its workdir/out; do only the pages that aren't finished.
@@ -78,13 +78,21 @@ Output from other models must be tested for accuracy and comparability before it
 
 Don't claim real tasks with a model until its row says it is cleared for that task type.
 
+## Work in parallel (the biggest speed-up)
+A finished two-page task has been taking 3–15 minutes of wall-clock time and only about 1% of a 5-hour usage allowance. Working one task at a time, a session runs out of hours long before it runs out of usage. So keep many workers busy at once:
+- **Claim a batch:** `claim --batch 5` (5 tasks, 10 pages). In unattended runs `--unattended --batch 5` first resumes all your unfinished tasks, then tops up with new ones.
+- **Fetch all the pages** of the batch, one task after another (`fetch_page_tiles.py` for each task's params; keep to one fetch at a time, so the Library of Congress servers see about one request a second from you). Start workers for a task as soon as its fetch finishes; don't wait for the whole batch.
+- **One worker subagent per page, all at once.** Start them with parallel Agent calls in a single turn: 10 pages means 10 workers running together. Each worker gets the instruction file, its page folder and its output folder, writes its files, and replies in one line. If a page is dense (many ads, classified columns), split it: one worker per group of columns.
+- **The coordinator only coordinates.** While workers run, it fetches the next task's pages. When a task's workers have all replied, it validates that task, runs `checkpoint`, and then `done`, with each task's own notes and token totals.
+- **Then claim the next batch.** Parallel work uses your allowance faster, not more per page: keep to the budget the human chose in step 0, and size the last batch to fit it.
+
 ## Working efficiently (saves your usage)
 Images are the main cost, and every image left in a long conversation is re-sent on each later step. So:
 - **Coordinator plus workers.** The main session never opens images itself. It claims the task, fetches the images, then hands each small batch (a column of crops, a few ads, or one page's tiles) to a fresh subagent with the instruction file. The worker writes its output files and replies in one line. The main session validates and submits.
 - **Don't read outputs back** into the main session; run the validator and read only its summary.
 - **Batch your tool calls.** Each tool call re-sends the whole conversation. Open several images in one turn (parallel reads), and write a page's records with one script call rather than one call per file.
 - **Keep shell output short** (`| tail -3`, no printing whole files or JSON).
-- **Start a fresh session after 3–4 tasks.** Release nothing; just finish the current task first.
+- **Start a fresh session after 3–4 batches.** Release nothing; just finish the current batch first.
 - **Record usage.** Note your usage meter (the percentage shown in Claude's settings) before and after each task, and put both in `--notes` ("usage 41%->44%"). This is how the project measures real cost per task.
 A task type's instruction file may give a more specific version of this; follow it.
 

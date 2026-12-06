@@ -481,24 +481,18 @@ def _task_params_out(t, tid):
     return params
 
 
-def resume_own(a):
-    """Unattended runs: if this person already holds an unfinished claim, continue it instead of claiming a new task.
-    Returns True if it printed a task (or BUSY), False if there is nothing to resume."""
+def own_open_claims(who):
     tasks = {t["task_id"]: t for t in load_tasks()}
-    mine = []
+    out = []
     for p in (WT / "claims").glob("*.json"):
         c = read_json(p) or {}
         t = tasks.get(c.get("task_id"))
-        if t and slug(c.get("who", "")) == slug(a.who) and task_state(t) == "claimed":
-            mine.append((c, t))
-    if not mine:
-        return False
-    c, t = max(mine, key=lambda ct: ct[0].get("heartbeat") or ct[0]["claimed_at"])
-    m = _hb_minutes(c)
-    if m < BUSY_MINUTES:
-        print(f"BUSY: another session of yours checkpointed {c['task_id']} {m:.0f} minutes ago and is probably still "
-              "working. Stop now without doing anything else; the next scheduled run will check again.")
-        sys.exit(6)
+        if t and slug(c.get("who", "")) == slug(who) and task_state(t) == "claimed":
+            out.append((c, t))
+    return out
+
+
+def resume_one(a, c, t):
     tid = t["task_id"]
     params = _task_params_out(t, tid)
     restored = 0
@@ -511,12 +505,25 @@ def resume_own(a):
     (WT / "claims" / f"{tid}.json").write_text(json.dumps(c, indent=1))
     write_status()
     push_change(["claims", "STATUS.md", "status.json"], f"queue: {a.who} resumes {tid}")
-    print(json.dumps({"resumed": tid, "type": t["type"], "params": params, "restored_files": restored,
-                      "note": ("RESUMING your unfinished task. Files you checkpointed earlier are restored in workdir/out; "
-                               "check which pages are already complete (their page.json exists and validates) and do only the rest."),
-                      "est_minutes": t.get("est_minutes"), "instructions": str(ROOT / "work" / "types" / f"{t['type']}.md"),
-                      "results_dir": f"results/{t['type']}/{tid}"}, indent=1))
-    return True
+    return {"resumed": tid, "type": t["type"], "params": params, "restored_files": restored,
+            "note": ("RESUMING your unfinished task. Files you checkpointed earlier are restored in workdir/out; "
+                     "check which pages are already complete (their page.json exists and validates) and do only the rest."),
+            "est_minutes": t.get("est_minutes"), "instructions": str(ROOT / "work" / "types" / f"{t['type']}.md"),
+            "results_dir": f"results/{t['type']}/{tid}"}
+
+
+def resume_own(a, n):
+    """Unattended runs: continue this person's unfinished claims (up to n) before claiming new ones.
+    Exits BUSY if another session of theirs checkpointed within BUSY_MINUTES (it is probably still working)."""
+    mine = own_open_claims(a.who)
+    for c, t in mine:
+        m = _hb_minutes(c)
+        if m < BUSY_MINUTES:
+            print(f"BUSY: another session of yours checkpointed {c['task_id']} {m:.0f} minutes ago and is probably still "
+                  "working. Stop now without doing anything else; the next scheduled run will check again.")
+            sys.exit(6)
+    mine.sort(key=lambda ct: ct[0].get("heartbeat") or ct[0]["claimed_at"])
+    return [resume_one(a, c, t) for c, t in mine[:n]]
 
 
 def cmd_checkpoint(a):
@@ -555,14 +562,32 @@ def done_last_24h(who):
 def cmd_claim(a):
     ensure_worktree()
     update_main()
-    if getattr(a, "unattended", False) and not a.pilot and resume_own(a):
-        return
+    n = max(1, int(getattr(a, "batch", 1) or 1))
+    got = []
+    if getattr(a, "unattended", False) and not a.pilot:
+        got = resume_own(a, n)
     if getattr(a, "daily_limit", None) is not None and not a.pilot:
-        n = done_last_24h(a.who)
-        if n >= a.daily_limit:
-            print(f"DAILY LIMIT REACHED: {a.who} finished {n} tasks in the last 24 hours (limit {a.daily_limit}). "
-                  "Stop now; the next scheduled run will check again.")
+        left = a.daily_limit - done_last_24h(a.who) - len(got)
+        if left <= 0 and not got:
+            print(f"DAILY LIMIT REACHED: {a.who} finished {a.daily_limit - left} tasks in the last 24 hours (limit "
+                  f"{a.daily_limit}). Stop now; the next scheduled run will check again.")
             sys.exit(7)
+        n = min(n, len(got) + max(left, 0))
+    while len(got) < n:
+        r = claim_one(a, quiet_empty=bool(got))
+        if r is None:
+            break
+        got.append(r)
+    if n == 1 and len(got) == 1 and not getattr(a, "batch", None):
+        print(json.dumps(got[0], indent=1))
+    else:
+        print(json.dumps({"tasks": got, "n": len(got),
+                          "note": "Work these tasks AT THE SAME TIME: fetch all their pages, then start one worker "
+                                  "subagent per page for every page at once (parallel Agent calls in one turn). "
+                                  "Finish each task with its own `done`."}, indent=1))
+
+
+def claim_one(a, quiet_empty=False):
     for attempt in range(8):
         tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
         want = ("pilot",) if a.pilot else ("ready",)
@@ -579,10 +604,14 @@ def cmd_claim(a):
             blocked = sorted({t["type"] for t in open_ if not calibrated(a.who, t["type"])})
             open_ = [t for t in open_ if t["type"] not in blocked]
             if blocked and not open_ and not cands:
+                if quiet_empty:
+                    return None
                 print("CALIBRATION NEEDED before claiming: " + ", ".join(blocked) +
                       '. Run: python3 scripts/queue.py calibrate --who "<name>" --type <type>')
                 sys.exit(5)
         if not open_ and not cands:
+            if quiet_empty:
+                return None
             held = sum(1 for t in tasks if t["status"] == "held")
             print("NO WORK OPEN" + (f" ({held} tasks are held until the pilot is validated)" if held else ""))
             sys.exit(3)
@@ -605,11 +634,12 @@ def cmd_claim(a):
         if push_change(["claims", "tasks", "STATUS.md", "status.json"], f"queue: {a.who} claims {tid}"):
             instr = ROOT / "work" / "types" / f"{t['type']}.md"
             params = _task_params_out(t, tid)
-            print(json.dumps({"claimed": tid, "type": t["type"], "params": params,
-                              "est_minutes": t.get("est_minutes"), "instructions": str(instr),
-                              "results_dir": f"results/{t['type']}/{tid}"}, indent=1))
-            return
+            return {"claimed": tid, "type": t["type"], "params": params,
+                    "est_minutes": t.get("est_minutes"), "instructions": str(instr),
+                    "results_dir": f"results/{t['type']}/{tid}"}
         print(f"(task {tid} was taken by someone else at the same moment; trying another)", file=sys.stderr)
+    if quiet_empty:
+        return None
     print("Could not claim after several attempts; wait a minute and retry.")
     sys.exit(4)
 
@@ -745,6 +775,8 @@ if __name__ == "__main__":
             q.add_argument("--pilot", action="store_true", help="claim owner-run pilot tasks instead of open ones")
             q.add_argument("--daily-limit", type=int, default=None,
                            help="refuse to claim a new task if this person finished this many in the last 24 hours")
+            q.add_argument("--batch", type=int, default=None,
+                           help="claim this many tasks at once (prints {\"tasks\": [...]}) so they can be worked in parallel")
             q.add_argument("--unattended", action="store_true",
                            help="scheduled run: resume your own unfinished claim first; stop (exit 6) if another session of yours is active")
         if name in ("done", "release"):

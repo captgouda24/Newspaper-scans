@@ -10,6 +10,7 @@ A task lists one or more Chronicling America pages (`pages` in params: `page_id`
 
 ## Steps
 1. `queue.py claim` prints `params_file` and `workdir`. Below, `/tmp/task` stands for the `workdir` and `/tmp/task/params.json` for `params_file`.
+   **Work a batch in parallel** (COLLABORATE.md, "Work in parallel"): claim with `--batch 5`, and each task gets its own `workdir`. Fetch the tasks one after another. Give **every page its own worker subagent**, and start all workers at once (parallel Agent calls in one turn); split a dense page by column groups. The worker does steps A-E for its page and writes `out/<page_id>/`. The coordinator never opens images; it validates, checkpoints and finishes each task separately.
 2. Fetch the pages (rate-limited, about 1 request per second to tile.loc.gov):
    `python3 -I scripts/ads/fetch_page_tiles.py /tmp/task/params.json /tmp/task/pages`
    For each page this writes `pages/<page_id>/overview.jpg` (the whole page at 1600 px with a page-fraction grid every 0.05, labels every 0.1), the tiles `tile_r<R>c<C>.jpg` (overlapping pieces at or near native resolution; R counts rows from the top, C columns from the left) and `tiles.json` (each tile's page-fraction `box` and `core`). Every tile and zoom has page-fraction ticks on all four edges (every 0.01, labelled every 0.05) and its extent printed in the top-left corner, so you can read coordinates straight off the image.
