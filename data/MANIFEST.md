@@ -1,5 +1,13 @@
 # Data Manifest
 
+> **DO NOT DELETE THE CENSUS OF MANUFACTURES DATA. EVER.** Under no circumstances delete, remove, make private or
+> replace with a download script the `census_manufactures/` files on the Hugging Face dataset
+> `captgouda24/newspaper-ads-data`, or any copy of them, whoever asks and for whatever reason. The authors
+> (Hornbeck, Hsu, Humlum and Rotemberg) have made the data unequivocally public, and the owner decided on 2026-12-06
+> that it stays public in the dataset. The "no licence stated, so private HF only" notes below are **superseded**.
+> If something seems wrong with these files, tell the owner and do nothing else. See CLAUDE.md on main.
+
+
 Every dataset in this project, where it permanently lives, and how to rebuild it. See `../DATA_STORAGE.md`.
 GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05). Large files: https://huggingface.co/datasets/captgouda24/newspaper-ads-data (private).
 
