@@ -1,0 +1,137 @@
+{
+ "tile_id": "c26_maine_r4c1",
+ "map_id": "clason1926_maine",
+ "model": "claude-opus",
+ "reading": "Legend crop shows only Concrete Roads (double dashed), Through Routes (heavy solid), Other Thoroughfares (thin double line) and Road Distances; there are no Paved, Hard surfaced, Graveled or Improved symbols, so those classes were not used. Thin double lines were mapped to other_thoroughfare. The heavy solid Through Route (Rangeley-Phillips) has no matching class and is marked unclear. No concrete roads seen in this tile. Single thin lines (mostly streams) were not reported.",
+ "places": [
+  "Round Mtn.",
+  "Kennebago Lake",
+  "Spencer",
+  "Eustis",
+  "Flagstaff",
+  "Stratton",
+  "Dead River",
+  "Pleasant Island",
+  "Oquossoc",
+  "Rangeley",
+  "Wilsons Mills",
+  "Upper Dam",
+  "Kingfield",
+  "Salem",
+  "New Portland",
+  "Phillips",
+  "Strong"
+ ],
+ "edges": [
+  {
+   "a": "Eustis",
+   "b": "Stratton",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Flagstaff",
+   "b": "Dead River",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Joins the Stratton-Dead River road just west of Dead River."
+  },
+  {
+   "a": "Stratton",
+   "b": "Dead River",
+   "miles": 13,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stratton",
+   "b": "Rangeley",
+   "miles": 20,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stratton",
+   "b": "Kingfield",
+   "miles": 23,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Oquossoc",
+   "b": "Rangeley",
+   "miles": 8,
+   "surface": "other_thoroughfare",
+   "route_marker": "107",
+   "confidence": "high"
+  },
+  {
+   "a": "Rangeley",
+   "b": "Phillips",
+   "miles": 22,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Drawn as heavy solid Through Route; no matching class in the given list."
+  },
+  {
+   "a": "Kingfield",
+   "b": "Strong",
+   "miles": 16,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kingfield",
+   "b": "New Portland",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kingfield",
+   "b": "N. P.",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Endpoint label cut off at tile edge ('N. P...', probably North New Portland)."
+  },
+  {
+   "a": "New Portland",
+   "b": "N. P.",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Endpoint label cut off at tile edge."
+  },
+  {
+   "a": "Dead River",
+   "b": "N. P.",
+   "miles": 21,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Endpoint label cut off at tile edge; line followed across quadrants b and d."
+  },
+  {
+   "a": "Phillips",
+   "b": "Strong",
+   "miles": 7,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Segment and mileage figure partly cut off at bottom edge of tile."
+  }
+ ]
+}
