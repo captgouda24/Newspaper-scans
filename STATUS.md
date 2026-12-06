@@ -9,7 +9,7 @@ Generated 2026-12-06 18:56 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16481 | 0 | 0 | 0 | 0 | 22 |
-| market_tables | 2642189 | 0 | 0 | 11 | 0 | 102 |
+| market_tables | 2642188 | 0 | 0 | 12 | 0 | 102 |
 
 ## People
 
@@ -17,7 +17,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nathan Nguyen | 2026-12-06 18:33 |  | 0 | 93 | 4419 | 0 min ago | 74% | 23% | 2026-12-09 18:00 | 0 min ago |
+| Nathan Nguyen | 2026-12-06 18:33 |  | 1 | 93 | 4419 | 0 min ago | 74% | 23% | 2026-12-09 18:00 | 0 min ago |
 | Benjamin Bjerkan-Wade |  |  | 5 | 0 | 0 | 4 min ago |  |  |  |  |
 | Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 9 min ago | 21% | 46% | 2026-12-08 19:00 | 9 min ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 2.5 h ago | 43% | 16% | 2026-12-11 16:00 | 2.5 h ago |
@@ -47,9 +47,10 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| MT_sn84026837_18730607e1 | market_tables | Nathan Nguyen | 2026-12-06 18:56 | 0 min |
 | MT_sn84026837_18730305e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:52 | 4 min |
 | MT_sn84020594_18730118e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:49 | 6 min |
-| MT_sn84026837_18730127e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:47 | 8 min |
+| MT_sn84026837_18730127e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:47 | 9 min |
 | MT_sn84026837_18730403e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:38 | 17 min |
 | MT_sn84026837_18730224e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:36 | 19 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.8 h |
