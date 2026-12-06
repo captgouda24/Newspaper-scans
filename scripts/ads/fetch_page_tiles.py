@@ -1,6 +1,6 @@
 """Fetch whole newspaper pages as an overview plus overlapping tiles, for an ads_page task (rate-limited, ~1 request/s).
 
-python3 -I scripts/ads/fetch_page_tiles.py PARAMS.json OUTDIR [--grid COLSxROWS] [--min-scale 0.8] [--crop (experimental, off by default)]
+python3 -I scripts/ads/fetch_page_tiles.py PARAMS.json OUTDIR [--grid COLSxROWS] [--min-scale 0.8] [--crop] [--gutter-tiles]   (both experimental, off by default)
 python3 -I scripts/ads/fetch_page_tiles.py --zoom PAGE_ID X0 Y0 X1 Y1 PARAMS.json OUTDIR   (fractions of the PAGE)
   --overview-only     fetch only overview.jpg for each page (one request per page; used by market_tables to find the reports)
   --only ID1,ID2      fetch tiles only for these page_ids
@@ -12,7 +12,9 @@ For each page writes OUTDIR/<page_id>/:
   overview.jpg      whole page, long side 1600 px, page-fraction grid every 0.05 (labels every 0.1)
   tile_r<R>c<C>.jpg one tile per grid cell (R, C from 1), overlapping by ~8%; page-fraction ticks on every edge
                     (every 0.01, labelled every 0.05) and the tile's extent printed in the top-left corner
-  tiles.json        native page size, grid, and each tile's page-fraction box, "core" box and scale
+  tiles.json        native page size, grid, tiling ("gutter" or "grid"), and each tile's page-fraction box, "core" box and scale
+                    With --gutter-tiles (experimental) tiles are cut along column gutters from LoC ALTO OCR, with no
+                    overlap; strips may hold different numbers of rows; falls back to the overlapping grid.
   zoom<N>.jpg       made by --zoom; same edge ticks
 The grid is the smallest one whose tiles are at most 2000/min_scale native px on the long side, so tiles are
 shown at native resolution or downscaled by at most min_scale (default 0.8). The server is never asked to upscale:
@@ -166,6 +168,115 @@ def content_box(path, pad=0.012):
     return tuple(round(v, 4) for v in box)
 
 
+def alto_blocks(svc):
+    """Text blocks (page fractions) from the page's LoC ALTO OCR, or None. One request to tile.loc.gov storage."""
+    import xml.etree.ElementTree as ET
+    m = re.search(r"service:(ndnp:.*)$", svc)
+    if not m:
+        return None
+    url = "https://tile.loc.gov/storage-services/service/" + m.group(1).replace(":", "/") + ".xml"
+    b = get(url, tries=3)
+    if not b:
+        return None
+    try:
+        root = ET.fromstring(b)
+    except ET.ParseError:
+        return None
+    ns = root.tag.split("}")[0].strip("{") if root.tag.startswith("{") else ""
+    q = (lambda t: f"{{{ns}}}{t}") if ns else (lambda t: t)
+    pg = root.find(f".//{q('Page')}")
+    if pg is None:
+        return None
+    PW, PH = float(pg.get("WIDTH")), float(pg.get("HEIGHT"))
+    out = []
+    for tb in root.iter(q("TextLine")):   # lines, not blocks: some ALTO files lump whole page sections into one block
+        x, y, w, h = (float(tb.get(k, 0)) for k in ("HPOS", "VPOS", "WIDTH", "HEIGHT"))
+        if w > 0 and h > 0:
+            out.append((x / PW, y / PH, (x + w) / PW, (y + h) / PH))
+    return out
+
+
+def _split(a, b, n):
+    """n overlapping pieces of [a, b] with cores split at overlap midpoints (as the grid does)."""
+    iv, core = spans(n)
+    iv = [(a + (b - a) * u, a + (b - a) * v) for u, v in iv]
+    core = [(a + (b - a) * u, a + (b - a) * v) for u, v in core]
+    return iv, core
+
+
+def gutter_layout(bl, W, H, limit):
+    """Tiles cut along column gutters and horizontal whitespace, from ALTO block boxes.
+
+    Returns a list of (row, col, box, core) in page fractions, or None if the layout looks unreliable.
+    Columns are x ranges where ALTO text lines cover at least 12% of the page's median coverage; cuts fall at gutter midpoints.
+    Adjacent columns are grouped while the tile stays <= limit native px wide; a column wider than that is split
+    with the grid's overlap. Each strip is cut at the lowest whitespace (no block crossing) in the lower half of
+    the allowed height; if there is none, it is cut with overlap. Non-forced cuts have no overlap and core = box.
+    """
+    if not bl or len(bl) < 8:
+        return None
+    N = 1000
+    cov = [0.0] * N
+    for x0, y0, x1, y1 in bl:
+        for i in range(max(0, int(x0 * N)), min(N, int(x1 * N) + 1)):
+            cov[i] += y1 - y0
+    nz = sorted(v for v in cov if v > 0)
+    if not nz:
+        return None
+    thr = 0.12 * nz[len(nz) // 2]          # a gutter has under 12% of the page's median column coverage
+    cols, start = [], None
+    for i in range(N):
+        g = cov[i] < thr
+        if not g and start is None:
+            start = i
+        if g and start is not None:
+            cols.append((start / N, i / N)); start = None
+    if start is not None:
+        cols.append((start / N, 1.0))
+    cols = [c for c in cols if c[1] - c[0] > 0.02]
+    if len(cols) < 2:
+        return None
+    edges = [0.0] + [(cols[i][1] + cols[i + 1][0]) / 2 for i in range(len(cols) - 1)] + [1.0]
+    strips, cur = [], [0.0, None]
+    for i in range(len(cols)):
+        b = edges[i + 1]
+        if cur[1] is None or (b - cur[0]) * W <= limit:
+            cur[1] = b
+        else:
+            strips.append((cur[0], cur[1])); cur = [edges[i], b]
+    strips.append((cur[0], cur[1]))
+    xs = []   # (box x0, x1, core x0, x1)
+    for a, b in strips:
+        if (b - a) * W <= limit:
+            xs.append((a, b, a, b))
+        else:
+            iv, core = _split(a, b, n_tiles(W * (b - a), limit))
+            xs += [(u, v, cu, cv) for (u, v), (cu, cv) in zip(iv, core)]
+    tiles = []
+    for c, (x0, x1, cx0, cx1) in enumerate(xs):
+        sb = [t for t in bl if t[2] > x0 and t[0] < x1]
+        y, cy, r = 0.0, 0.0, 0
+        while True:
+            r += 1
+            ymax = min(1.0, y + limit / H)
+            if ymax >= 1.0:
+                tiles.append((r, c + 1, (x0, y, x1, 1.0), (cx0, cy, cx1, 1.0))); break
+            cut = None
+            k = int(ymax * 1000)
+            while k > int((y + 0.5 * (ymax - y)) * 1000):
+                v = k / 1000
+                if not any(t[1] < v < t[3] for t in sb):
+                    cut = v; break
+                k -= 1
+            if cut is not None:
+                tiles.append((r, c + 1, (x0, y, x1, cut), (cx0, cy, cx1, cut))); y = cy = cut
+            else:
+                ny = ymax - OVERLAP * (ymax - y)
+                mid = (ny + ymax) / 2
+                tiles.append((r, c + 1, (x0, y, x1, ymax), (cx0, cy, cx1, mid))); y, cy = ny, mid
+    return tiles
+
+
 def fetch_region(svc, dims, box, path, label=True):
     """Fetch page-fraction box (x0, y0, x1, y1) at native resolution (downscaled only if > MAX_PX). Returns scale or None."""
     x0, y0, x1, y1 = box
@@ -269,6 +380,13 @@ def main():
     # Margin crop is off by default: on the 60 audit pages it saved 2.6% of tiles and cut 6 of 563 hand-labelled ads
     # (output/efficiency_test/crop_test.csv). --crop turns it on for experiments only.
     crop = "--crop" in args
+    # Tiling: the fixed overlapping grid is the default. --gutter-tiles (experimental) cuts tiles along column
+    # gutters found in the page's ALTO OCR, without overlap, falling back to the grid. On 90 Evening Journal pages it
+    # found columns on 56% of pages and gave 96% of the grid's pixels with slightly more ads split
+    # (notes/efficiency.md, section 23), so it is not used by default.
+    tiling = "gutter" if "--gutter-tiles" in args else "grid"
+    if "--gutter-tiles" in args:
+        args.remove("--gutter-tiles")
     if crop:
         args.remove("--crop")
     if args and args[0] == "--zoom":
@@ -357,18 +475,24 @@ def main():
             return iv, core
         xs, xcore = mapped(nc, cb[0], cb[2])
         ys, ycore = mapped(nr, cb[1], cb[3])
+        layout = None
+        if tiling == "gutter" and not grid:
+            layout = gutter_layout(alto_blocks(svc), W, H, limit)
+        used = "gutter" if layout else "grid"
+        if not layout:
+            layout = [(r + 1, c + 1, (xs[c][0], ys[r][0], xs[c][1], ys[r][1]),
+                       (xcore[c][0], ycore[r][0], xcore[c][1], ycore[r][1])) for r in range(nr) for c in range(nc)]
         tiles = []
-        for r in range(nr):
-            for c in range(nc):
-                box = (xs[c][0], ys[r][0], xs[c][1], ys[r][1])
-                name = f"tile_r{r+1}c{c+1}.jpg"
-                sc = fetch_region(svc, dims, box, os.path.join(pdir, name))
-                ok = ok and sc is not None
-                tiles.append({"file": name, "row": r + 1, "col": c + 1, "box": [round(v, 4) for v in box],
-                              "core": [round(xcore[c][0], 4), round(ycore[r][0], 4), round(xcore[c][1], 4), round(ycore[r][1], 4)],
-                              "scale": sc, "fetched": sc is not None})
+        for r, c, box, core in layout:
+            name = f"tile_r{r}c{c}.jpg"
+            sc = fetch_region(svc, dims, box, os.path.join(pdir, name))
+            ok = ok and sc is not None
+            tiles.append({"file": name, "row": r, "col": c, "box": [round(v, 4) for v in box],
+                          "core": [round(v, 4) for v in core], "scale": sc, "fetched": sc is not None})
+        if used == "gutter":
+            nc, nr = max(t["col"] for t in tiles), max(t["row"] for t in tiles)
         meta = {"page_id": pid, "service": svc, "native_size": [W, H], "grid": [nc, nr], "overlap": OVERLAP,
-                "content_box": list(cb),
+                "content_box": list(cb), "tiling": used,
                 "tiles": tiles, "note": note, "complete": ok}
         json.dump(meta, open(meta_path, "w"), indent=1)
         index[pid] = "ok" if ok else "partial"

@@ -694,3 +694,35 @@ Under full reading these are all read anyway. They show that anchors alone would
   3. carrying forward (6–11%);
   4. split transcription with a batched text pass (section 15, about 25% est.).
 - Together, roughly 35–45% below today's per-page cost (est.). Not tested in combination.
+
+## 23. Correction: gutter-aligned tiles do not pay (2026-12-06)
+
+**The section 20 numbers were wrong.**
+- The analysis script let a strip of grouped columns grow wider than the tile size limit.
+- So "6.2 tiles per page at 89% of the pixels" counted fewer but oversized tiles. Those would have been downscaled, losing resolution.
+
+**What changed.** Gutter tiling was built into `fetch_page_tiles.py` (`gutter_layout`) with the limit enforced. It uses ALTO text lines rather than blocks, because some ALTO files lump a whole page into a few blocks.
+
+**Corrected results:**
+
+| | Fixed grid | Gutter tiles |
+|---|---|---|
+| 90 Evening Journal pages (`output/efficiency_test/gutter_tiles_recheck.txt`) | | |
+| – pages where columns were found | — | 56% (the rest fall back to the grid) |
+| – tiles per page | 11.3 | 10.8 |
+| – pixels | 100% | 96% |
+| – agent-found ads wholly in one tile | 977 of 1,330 | 947 of 1,330 |
+| 8 test pages | | |
+| – pages where columns were found | — | 3 of 8 |
+| – pixels on those pages | 100% | 89–92% |
+| – ads wholly in one tile | about the same | about the same |
+
+**Why it fails.**
+- LoC's OCR often runs lines across tight gutters, so the gutters don't show in the coordinates.
+- Even perfect gutter cuts can only remove the grid's 8% overlap. They also split multi-column ads that the overlap used to catch whole.
+- Detecting column rules in the image might find more gutters. It still couldn't save more than about 10% of pixels.
+
+**Decision.**
+- The fixed grid stays the default.
+- Gutter tiling stays in the code behind `--gutter-tiles` (experimental, off).
+- The combined estimate in section 22 falls by the 10–20% credited to gutter tiles. It becomes roughly 30–40% below today, untested in combination.
