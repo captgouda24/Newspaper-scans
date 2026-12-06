@@ -1,0 +1,79 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn84026836_18720213_e1_s02",
+ "ad_id": "sn84026836_18720213_e1_s02_a060",
+ "lccn": "sn84026836",
+ "pub_date": "1872-02-13",
+ "page_seq": 2,
+ "bbox": [
+  0.837,
+  0.476,
+  0.946,
+  0.518
+ ],
+ "columns": [
+  8,
+  8
+ ],
+ "format": "display",
+ "section_heading": "FOR SALE AND TO RENT.",
+ "full_text": "FOR RENT,\nNEAR THE SUBURBS OF PETERSBURG, VA.\n[cut: a building] A farm of 66 acres, well adapted for trucking has also excellent apple and peach orchards, and all necessary out buildings besides a substantial dwelling house. A fine opportunity for any person wishing to try that section of the country for a year, with a view of settling or otherwise, as the place will be let for a very low rent, owing to unforseen circumstances, to a responsible party. The place can be bought for $[?],000\nmh27 J. A. BROWN.",
+ "found_in": "overview",
+ "legible": "partly",
+ "cut_off": false,
+ "ad_kind": "real_estate",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "J. A. Brown",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "A farm of 66 acres, for rent",
+   "product": "farm, for rent",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "The place can be bought for $[?],000",
+   "product": "farm, for sale",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$[?],000",
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "partly"
+  }
+ ],
+ "rates": [],
+ "notes": "Sale price thousands digit illegible; price_cents null.",
+ "transcriber": {
+  "who": "Nathan Nguyen",
+  "model_note": "claude-opus-5-5 (worker subagent)",
+  "zoom_used": true
+ }
+}
