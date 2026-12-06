@@ -1,0 +1,89 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn84020594_18720502_e1_s03",
+ "ad_id": "sn84020594_18720502_e1_s03_a083",
+ "lccn": "sn84020594",
+ "pub_date": "1872-05-02",
+ "page_seq": 3,
+ "bbox": [
+  0.8,
+  0.382,
+  0.93,
+  0.468
+ ],
+ "columns": [
+  7,
+  7
+ ],
+ "format": "display",
+ "section_heading": null,
+ "full_text": "FOR PHILADELPHIA,\nCommencing Tuesday, April 9th.\n[cut: steamboat]\nTHE STEAMER ARIEL\nWill resume her trips on TUESDAY, April 9th, leaving French Street Wharf at 7 A. M., and returning leave Chestnut Street wharf at 2.30, P. M., stopping at\nHook and Chester\neach way.\nFare to Philadelphia 30 cents. Return trip tickets 50 cents.\nFreight will be taken at usual rates. ap2-tf",
+ "found_in": "overview",
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "transport_travel",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": "Steamer Ariel",
+  "address_text": "French Street Wharf",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": "Commencing Tuesday, April 9th",
+ "items": [
+  {
+   "text": "Freight will be taken at usual rates",
+   "product": "steamboat freight",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [
+  {
+   "text": "Fare to Philadelphia 30 cents",
+   "mode": "steamboat",
+   "kind": "passenger",
+   "origin": "French Street Wharf (Wilmington)",
+   "destination": "Philadelphia",
+   "commodity": null,
+   "rate_text": "30 cents",
+   "rate_cents": 30,
+   "unit": "per_trip",
+   "round_trip": false,
+   "valid_text": null
+  },
+  {
+   "text": "Return trip tickets 50 cents",
+   "mode": "steamboat",
+   "kind": "passenger",
+   "origin": "French Street Wharf (Wilmington)",
+   "destination": "Philadelphia",
+   "commodity": null,
+   "rate_text": "50 cents",
+   "rate_cents": 50,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": null
+  }
+ ],
+ "notes": "Origin inferred as the Wilmington wharf from 'leaving French Street Wharf'; town not printed.",
+ "transcriber": {
+  "who": "David Gringras",
+  "model_note": "Claude Opus 5.5, medium effort",
+  "zoom_used": true
+ }
+}
