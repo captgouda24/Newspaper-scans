@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:16:02.853474+00:00",
+ "generated": "2026-12-06T06:16:43.408428+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,9 +21,9 @@
    "ready": 9218376,
    "held": 0,
    "pilot": 0,
-   "claimed": 13,
+   "claimed": 12,
    "stale": 0,
-   "done": 97
+   "done": 98
   },
   "market_tables": {
    "ready": 0,
@@ -36,7 +36,7 @@
  },
  "issues": {
   "issues": 44,
-  "pages": 192,
+  "pages": 194,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -158,7 +158,7 @@
     "priced_items": 299,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -188,7 +188,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -218,7 +218,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -248,7 +248,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -405,31 +405,31 @@
   {
    "who": "David Gringras",
    "units": {
-    "issues_touched": 25,
-    "pages": 74,
-    "ads": 2982,
-    "items": 9604,
-    "priced_items": 2361,
+    "issues_touched": 26,
+    "pages": 76,
+    "ads": 3184,
+    "items": 10051,
+    "priced_items": 2445,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 9,
+    "issues_complete": 12,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T05:11:03.863368+00:00",
    "calib": [],
-   "done": 42,
-   "items": 2982,
-   "last": "2026-12-06T06:16:02.239550+00:00",
-   "open": 6,
+   "done": 43,
+   "items": 3184,
+   "last": "2026-12-06T06:16:42.746257+00:00",
+   "open": 5,
    "by_type": {
     "ads_page": {
-     "tasks": 42,
-     "items": 2982
+     "tasks": 43,
+     "items": 3184
     }
    },
-   "done_24h": 42,
-   "done_7d": 42,
+   "done_24h": 43,
+   "done_7d": 43,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -442,7 +442,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 11,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -849,13 +849,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84020594_18720423e1_p03",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T05:36:08.036536+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720213e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -864,6 +857,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84020594_18720423e1_p03",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T05:36:08.036536+00:00",
+   "done_at": "2026-12-06T06:16:42.746257+00:00",
+   "items": 202,
+   "tokens": 389539,
+   "usage": "",
+   "notes": "s03 (96 ads): all-ad page, 7 cols, blank top margin so identification from params; Mason & Hamlin 'up to $1,500 each' confirmed at zoom (same ad as other 1872 Commercial p3s); Anchor Line steerage '$?8' null; three periodical ads flagged as possible reading notices. s04 (106 ads): printed p4 of 4, Apr 23 1872; Morrow flour '28 pounds' first digit blurred; Robinson quotation fraction decimals unrea"
+  },
   {
    "task_id": "AP_sn84020594_18720521e1_p01",
    "type": "ads_page",
@@ -1402,17 +1406,6 @@
    "tokens": 280327,
    "usage": "28% \u2192 29%",
    "notes": "usage 28%->29%. budget: until NO WORK OPEN/stop/usage low. Model: Claude Opus 5.5 (claude-opus-5-5), medium effort, 1 worker subagent per page. Issue has 12 pages; task covered 1-2. s01: front page all news, 0 ads. s02: 5 validator warnings on a011 (insurance assn annual statement prints totals with space for decimal, e.g. '$20643 10' -> 2064310; checked at zoom). DEATHS column not recorded as ads"
-  },
-  {
-   "task_id": "AP_sn85042354_19101001e1_p01",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T04:03:56.387246+00:00",
-   "done_at": "2026-12-06T04:08:31.330223+00:00",
-   "items": 18,
-   "tokens": 327126,
-   "usage": "",
-   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. Issue has 10 pages on loc.gov (params 12). s01 (front page): 1 doubtful ad (Belt temperature box); masthead ears, trustee-sale news brief and Millard Davis mention in news left out. s02 (printed p2): 17 ads; Wilson Line schedule, Eden Lodge, Ministerial Union and 2 death notices reco"
   }
  ],
  "released": [
