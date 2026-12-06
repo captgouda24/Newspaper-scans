@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:41:15.630745+00:00",
+ "generated": "2026-12-06T06:43:18.227913+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,9 +21,9 @@
    "ready": 9218372,
    "held": 0,
    "pilot": 0,
-   "claimed": 6,
+   "claimed": 5,
    "stale": 0,
-   "done": 108
+   "done": 109
   },
   "market_tables": {
    "ready": 2642293,
@@ -35,8 +35,8 @@
   }
  },
  "issues": {
-  "issues": 48,
-  "pages": 214,
+  "issues": 49,
+  "pages": 216,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -158,7 +158,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -218,7 +218,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -248,7 +248,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -405,31 +405,31 @@
   {
    "who": "David Gringras",
    "units": {
-    "issues_touched": 29,
-    "pages": 84,
-    "ads": 3639,
-    "items": 11616,
-    "priced_items": 2723,
+    "issues_touched": 30,
+    "pages": 86,
+    "ads": 3694,
+    "items": 11897,
+    "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 18,
+    "issues_complete": 17,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T05:11:03.863368+00:00",
    "calib": [],
-   "done": 47,
-   "items": 3639,
-   "last": "2026-12-06T06:40:29.797376+00:00",
-   "open": 6,
+   "done": 48,
+   "items": 3694,
+   "last": "2026-12-06T06:43:17.417182+00:00",
+   "open": 5,
    "by_type": {
     "ads_page": {
-     "tasks": 47,
-     "items": 3639
+     "tasks": 48,
+     "items": 3694
     }
    },
-   "done_24h": 47,
-   "done_7d": 47,
+   "done_24h": 48,
+   "done_7d": 48,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -442,7 +442,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -779,13 +779,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84026837_18720529e1_p01",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T06:10:39.045959+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720207e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -850,6 +843,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84026837_18720529e1_p01",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T06:10:39.045959+00:00",
+   "done_at": "2026-12-06T06:43:17.417182+00:00",
+   "items": 55,
+   "tokens": 317043,
+   "usage": "",
+   "notes": "s01 (16 ads): front page, Wed May 29 1872, Vol. LXXXII No. 51; Ogle & Miller 'Public Sales' heading card recorded separately from furniture sale; county treasurer 'To Sunday Schools' notice classed legal; show-through strip at left edge not recorded. s02 (39 ads): header strip dark/cropped; col 5 runs into dark edge strip, a037-a039 cut_off with [?] line ends, Lock Hospital words completed from co"
+  },
   {
    "task_id": "AP_sn84026837_18720520e1_p03",
    "type": "ads_page",
@@ -1388,17 +1392,6 @@
    "tokens": 340398,
    "usage": "",
    "notes": "budget: keep going until NO WORK OPEN, told to stop, or usage runs low (session allowance). Model claude-opus-5-5; one worker subagent per page at Opus medium effort; coordinator at max effort as configured (opened no images). Usage meter not visible to the session. Issue has 4 pages; task covered 1-2. p1: 44 ads (28 display, 14 card, 1 legal, 1 classified); a page fold near x=0.48 hides letters i"
-  },
-  {
-   "task_id": "AP_sn84020594_18720129e1_p01",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T04:26:41.380815+00:00",
-   "done_at": "2026-12-06T04:37:27.631311+00:00",
-   "items": 112,
-   "tokens": 442354,
-   "usage": "",
-   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s01 (front, Vol VII No 1648): 35 ads; 4 'Auction Sales' locals possible reading notices; 3 death/funeral notices kept (paper's ad index lists 'Funeral notices'); 2 sheriff candidate cards. s02 (no printed page no., 'Monday Afternoon, Jan. 29.'): 77 ads; damaged digits left '?' with n"
   }
  ],
  "released": [
