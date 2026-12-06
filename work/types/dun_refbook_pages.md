@@ -1,6 +1,7 @@
 # Task type `dun_refbook_pages` (status: OPEN)
 
 Version 2026-12-06: one worker per page side, full-resolution crops, and a town check in `build_rows.py`. Output format unchanged.
+Version 2026-12-06c: one worker per scan image (both page sides, 30 crops): about 12% cheaper than one per side, same accuracy.
 Version 2026-12-06b: key k1912 (1912–1924 editions allow `K 3`), and an unnamed new town heading is a hard error.
 
 Transcribe every firm line from a block of Dun Reference Book pages (Library of Congress scans, 1900–1924) into rows.
@@ -50,9 +51,9 @@ Use **Claude Opus 5.5 at low effort** for all transcription work: the main sessi
 Everything in a session's conversation is sent to the model again on every turn. A task that views 60 crop images in one conversation pays for those images again on each later turn, which roughly squares the cost. The work itself needs none of that: each crop is read once and its text is written to a file. So:
 
 1. **Read the images in subagents, never in the main session.** The main session only coordinates: it claims the task, runs the scripts, dispatches workers, runs the checks and submits. It never opens a crop or page image itself.
-2. **One subagent per printed page side: all 15 crops of one side (columns c1–c5, segments s1–s3).** That is 2 workers per image (L and R). Each worker starts with an empty context, reads `scripts/dun/dun_prompt.md` and its 15 crops (a column or more per turn), writes the 15 `.txt` files with one script call, and returns one line. Changed 2026-12-06 from one worker per column: each worker carries a large fixed setup cost, and a page-side worker spreads it over 5 columns. On the gold page this cost about 14% less per column than one worker per column and scored 100% on names, ratings and towns (`notes/efficiency.md` on branch `claude/efficiency`, sections 25–26). Seeing the columns in order also keeps towns right across columns.
+2. **One subagent per scan image: all 30 crops (left page L, then right page R; columns c1–c5, segments s1–s3).** Each worker starts with an empty context, reads `scripts/dun/dun_prompt.md` and its 30 crops (a column or more per turn), writes the `.txt` files with one script call per side, and returns one line. Changed 2026-12-06 (twice): from one worker per column to one per page side (14% cheaper per column), then to one per image. Each worker carries a large fixed setup cost, and a whole-image worker spreads it over 10 columns: on three images it cost $2.14–2.16 against $2.40–2.47 for two page-side workers, with the same rating accuracy (1 disagreement in 3,050 lines, and the page-side worker was the wrong one; 100% on the gold page). Details: `notes/efficiency.md` on branch `claude/efficiency`, sections 25–28. Seeing the columns in order also keeps towns right across columns.
 3. **Workers return one line, not the transcription.** For example `L: 15 files, 702 lines, 1 X note`. The transcription lives only in the files.
-4. **Dispatch up to 4 workers at a time** (both sides of two images, several Agent calls in one message). Workers write to different files, so they never collide.
+4. **Dispatch up to 4 workers at a time** (four images, several Agent calls in one message; start them together, since a worker started more than 5 minutes after the last one pays about $0.33 more to load its setup). Workers write to different files, so they never collide.
 5. **Never read the `.txt` files back into the main session.** `build_rows.py` checks them and prints a 3-line summary plus only the errors.
 6. **Keep shell output short.** Every script here prints a line or two. Don't `cat` files or print CSVs; use `head -3` or a count if you must look.
 7. **Bank lists, maps and collection laws are not transcribed.** Workers stop at the end of the firm listing and write an `X|` line. If a worker transcribed them anyway, delete those lines (and any town headings from the bank list) before building.
@@ -62,7 +63,7 @@ Everything in a session's conversation is sent to the model again on every turn.
 
 Worker brief (dispatch with `model: "opus"`, `effort: "low"`; fill in the angle brackets and send exactly this):
 
-> Transcribe all 15 crops of one printed page side from a Dun Reference Book scan. Work in `<repo root>`. First read `scripts/dun/dun_prompt.md` and follow it exactly for every crop. Then view `<W>/crops/<loc_id>_<img>_<side>_c<1..5>_s<1..3>.jpg` in order (column 1 segments 1–3, then column 2, and so on), one column or more per turn with parallel Read calls. The crops are at full resolution. Each column continues from the bottom of the previous one, and below a full-width city heading all five columns belong to that city. Write the 15 transcriptions with as few tool calls as possible (ideally one script) to `<W>/<image name with .jpg replaced by .txt>`. If you can't see which town a column starts in, use `T|?|||||cont`. Don't read any other files. Reply with one line only: `<side>: <files written>, <total lines>, <number of X notes>`.
+> Transcribe all 30 crops of one Dun Reference Book scan image (both printed page sides, left page L then right page R). Work in `<repo root>`. First read `scripts/dun/dun_prompt.md` and follow it exactly for every crop. Then view `<W>/crops/<loc_id>_<img>_<side>_c<1..5>_s<1..3>.jpg` in order (side L column 1 segments 1–3, then column 2, and so on to column 5; then side R the same way), one column or more per turn with parallel Read calls. The crops are at full resolution. Each column continues from the bottom of the previous one, and below a full-width city heading all five columns belong to that city. Write the 30 transcriptions with as few tool calls as possible (ideally one script per side) to `<W>/<image name with .jpg replaced by .txt>`. If you can't see which town a column starts in, use `T|?|||||cont`. Don't read any other files. Reply with one line only: `<files written>, <total lines>, <number of X notes>`.
 
 ## Steps
 
@@ -75,9 +76,9 @@ Worker brief (dispatch with `model: "opus"`, `effort: "low"`; fill in the angle 
    ```
    `crops.py` writes ~30 crops per image (full resolution, since 2026-12-06) named `<loc_id>_<img>_{L,R}_c{1..5}_s{1..3}.jpg` (L/R = printed left/right page, c = column, s = vertical segment) and `<loc_id>_<img>_crops.json` with each crop's full-resolution IIIF URL. A spread with no columns (map, title page, bank list in a different layout) gives fewer or no crops; note it with an `X|` line in a file named `<loc_id>_<img>_L_c1_s1.txt` containing `T|(no listings)|||||cont` and the X line, or just record it in `--notes`.
 2. (Optional) Each image's overview is at `https://tile.loc.gov/image-services/iiif/service:stb:stbdandb:<loc_id>:<img 4 digits>/full/pct:12.5/0/default.jpg`. Don't open it in the main session; workers don't need it either.
-3. Dispatch one worker per page side with the brief above: for each image, side L and side R, up to 4 workers at a time. Each worker follows `scripts/dun/dun_prompt.md`, which is the same text as the PROMPT section below.
+3. Dispatch one worker per scan image with the brief above, up to 4 workers at a time. Each worker follows `scripts/dun/dun_prompt.md`, which is the same text as the PROMPT section below.
    - Workers must not skip lines. If a line can't be read, they write their best reading plus an `X|` line describing the problem.
-   - Check that 30 crop `.txt` files exist per image (`ls $W/*_c?_s?.txt | wc -l`; `check_report.txt` is not one). Re-dispatch the page side that is missing files.
+   - Check that 30 crop `.txt` files exist per image (`ls $W/*_c?_s?.txt | wc -l`; `check_report.txt` is not one). Re-dispatch the image if files are missing (or a one-side worker with the same brief limited to that side).
 4. Run the checks:
    ```bash
    python3 scripts/dun/build_rows.py $W --edition <edition_date> --loc-id <loc_id> --state <state_hint>
@@ -152,5 +153,5 @@ These figures were measured on one page; the pilot will refine them.
 
 - **Per printed page:** about 700 lines, 15 crops, about 9.5k image tokens and about 10k output tokens.
 - **Per task, done the old way:** the first real task was done in one conversation, with every crop viewed in the main session. Its context grew to roughly half a million tokens, and that context is re-sent on every turn, so the billed total was many times larger.
-- **Per task, with workers (measured 2026-12-06):** one page-side worker (15 full-resolution crops, Opus low) cost about $1.20 at API list prices on the gold page: about 120k tokens written to the cache, 0.5M cache reads and 24k output. That is about $0.24 per column, against $0.28 for the old one-worker-per-column method.
+- **Per task, with workers (measured 2026-12-06):** one whole-image worker (30 full-resolution crops, Opus low) cost $2.14–2.16 at API list prices on three images: about 180k tokens written to the cache, 1.4M cache reads and 48k output. That is about $0.215 per column, against $0.24 for one worker per page side and $0.28 for one per column.
 - **Please measure it.** Note your usage meter (Settings → Usage, or `/usage`) before and after a task, and put both figures in `--notes`, e.g. `usage 12%→15% weekly`.
