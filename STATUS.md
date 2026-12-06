@@ -1,12 +1,12 @@
 # Queue status
 
-Generated 2026-12-06 02:40 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 02:45 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 2939 | 0 | 0 | 1 | 0 | 4 |
+| ads_page | 2939 | 0 | 0 | 0 | 0 | 5 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 1 | 16489 | 0 | 0 | 0 | 13 |
 
@@ -14,34 +14,35 @@ Generated 2026-12-06 02:40 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 1 | 5 | 6035 | 0 min ago |
-| Ame | 2026-12-05 21:39 | dun_refbook_pages: pass | 0 | 3 | 5943 | 14 min ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 6 | 6050 | 0 min ago |
+| Ame | 2026-12-05 21:39 | dun_refbook_pages: pass | 0 | 3 | 5943 | 19 min ago |
 | Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 3.7 h ago |
-| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 5.7 h ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 6.0 h ago |
-| Claude pilot L |  |  | 0 | 1 | 25 | 8.0 h ago |
-| Claude pilot K |  |  | 0 | 1 | 25 | 8.2 h ago |
-| Claude pilot E |  |  | 0 | 4 | 100 | 8.3 h ago |
-| Claude pilot H |  |  | 0 | 2 | 50 | 8.3 h ago |
+| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 5.8 h ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 6.1 h ago |
+| Claude pilot L |  |  | 0 | 1 | 25 | 8.1 h ago |
+| Claude pilot K |  |  | 0 | 1 | 25 | 8.3 h ago |
+| Claude pilot E |  |  | 0 | 4 | 100 | 8.4 h ago |
+| Claude pilot H |  |  | 0 | 2 | 50 | 8.4 h ago |
 | Claude pilot G |  |  | 0 | 2 | 50 | 8.4 h ago |
 | Claude pilot J |  |  | 0 | 1 | 25 | 8.4 h ago |
 | Claude pilot I |  |  | 0 | 1 | 25 | 8.4 h ago |
-| Claude pilot C |  |  | 0 | 2 | 50 | 8.5 h ago |
-| Claude pilot F |  |  | 0 | 2 | 50 | 8.6 h ago |
-| Claude pilot D |  |  | 0 | 2 | 50 | 8.6 h ago |
-| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 8.9 h ago |
-| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 9.2 h ago |
+| Claude pilot C |  |  | 0 | 2 | 50 | 8.6 h ago |
+| Claude pilot F |  |  | 0 | 2 | 50 | 8.7 h ago |
+| Claude pilot D |  |  | 0 | 2 | 50 | 8.7 h ago |
+| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 9.0 h ago |
+| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 9.3 h ago |
 
 ## In progress
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| AP_sn85042354_19051002e1_p03 | ads_page | Patrick Zhao | 2026-12-06 02:40 | 0 min |
+| none | | | | |
 
 ## Recently finished (latest 25)
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| AP_sn85042354_19051002e1_p03 | ads_page | Patrick Zhao | 2026-12-06 02:45 | 5 min |  | Model: Claude Opus 5.5 (one medium-effort subagent per page). IMAGE ADDRESS ONE PAGE TOO HIGH (4th sn85042354 task in a row; loc.gov issu... |
 | AP_sn85042354_19000101e1_p01 | ads_page | Patrick Zhao | 2026-12-06 02:40 | 4 min |  | Model: Claude Opus 5.5 (one medium-effort subagent per page). IMAGE ADDRESS ONE PAGE TOO HIGH (3rd task in a row for sn85042354; loc.gov ... |
 | AP_sn85042354_19050401e1_p01 | ads_page | Patrick Zhao | 2026-12-06 02:36 | 4 min |  | Model: Claude Opus 5.5 (one medium-effort subagent per page). IMAGE ADDRESS ONE PAGE TOO HIGH again (loc.gov issue lookup HTTP 403): para... |
 | AP_sn85042354_19000702e1_p03 | ads_page | Patrick Zhao | 2026-12-06 02:32 | 7 min |  | Model: Claude Opus 5.5 (one medium-effort subagent per page). IMAGE ADDRESS PROBLEM: loc.gov issue lookup returns HTTP 403 (resource ?fo=... |
@@ -66,7 +67,6 @@ Generated 2026-12-06 02:40 UTC, after the latest queue action. It updates whenev
 | ADP019 | ads_transcribe | Claude pilot J | 2026-12-05 18:18 | 8 min |  | All 25 crops fetched. Validator: 0 errors; 4 warnings on Boston Variety Store prices printed with a space for the decimal ('$5 50','$2 85... |
 | ADP005 | ads_transcribe | Claude pilot I | 2026-12-05 18:18 | 9 min |  | 25 ads, 300 items (199 priced), 0 rates, no fetch failures. Interpretations: (1) NEW: lot prices with a per-unit 'regular' price on a dif... |
 | ADP018 | ads_transcribe | Claude pilot H | 2026-12-05 18:13 | 10 min |  | 25 ads, 154 items (114 priced), 0 rates. All 4 reissued-batch crops (mdu_denton x3, mdu_easton x1) checked and show the right ads. Interp... |
-| ADP020 | ads_transcribe | Claude pilot E | 2026-12-05 18:12 | 7 min |  | 25 ads, 109 items (72 priced), 1 rate. Fetch failed (HTTP 404 all batch versions): sn94060041_19050318_e1_p403_009 (OCR hint suggests a r... |
 
 ## Recently released (latest 10)
 

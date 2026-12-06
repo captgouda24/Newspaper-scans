@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T02:40:33.884839+00:00",
+ "generated": "2026-12-06T02:45:27.601985+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 2939,
    "held": 0,
    "pilot": 0,
-   "claimed": 1,
+   "claimed": 0,
    "stale": 0,
-   "done": 4
+   "done": 5
   }
  },
  "issues": {
-  "issues": 4,
-  "pages": 8,
+  "issues": 5,
+  "pages": 10,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -172,11 +172,11 @@
   {
    "who": "Patrick Zhao",
    "units": {
-    "issues_touched": 3,
-    "pages": 6,
-    "ads": 102,
-    "items": 219,
-    "priced_items": 61,
+    "issues_touched": 4,
+    "pages": 8,
+    "ads": 117,
+    "items": 237,
+    "priced_items": 66,
     "dun_pages": 4,
     "dun_lines": 5933,
     "issues_complete": 0,
@@ -187,22 +187,22 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 5,
-   "items": 6035,
-   "last": "2026-12-06T02:40:33.601391+00:00",
-   "open": 1,
+   "done": 6,
+   "items": 6050,
+   "last": "2026-12-06T02:45:27.332868+00:00",
+   "open": 0,
    "by_type": {
     "ads_page": {
-     "tasks": 3,
-     "items": 102
+     "tasks": 4,
+     "items": 117
     },
     "dun_refbook_pages": {
      "tasks": 2,
      "items": 5933
     }
    },
-   "done_24h": 5,
-   "done_7d": 5,
+   "done_24h": 6,
+   "done_7d": 6,
    "first": "2026-12-05T22:54:20.921203+00:00"
   },
   {
@@ -570,16 +570,19 @@
    "first": "2026-12-05T17:46:29.838354+00:00"
   }
  ],
- "in_progress": [
+ "in_progress": [],
+ "recent_done": [
   {
    "task_id": "AP_sn85042354_19051002e1_p03",
    "type": "ads_page",
    "who": "Patrick Zhao",
    "claimed_at": "2026-12-06T02:40:33.601391+00:00",
-   "stale": false
-  }
- ],
- "recent_done": [
+   "done_at": "2026-12-06T02:45:27.332868+00:00",
+   "items": 15,
+   "tokens": 231934,
+   "usage": "",
+   "notes": "Model: Claude Opus 5.5 (one medium-effort subagent per page). IMAGE ADDRESS ONE PAGE TOO HIGH (4th sn85042354 task in a row; loc.gov issue lookup HTTP 403). Used s03=...:0337, s04=...:0338, verified by page header. s03: 14 ads, mostly railroad/steamboat timetables with rates; some timetable digits blurred; a009 telephone card names no product (validator warning). s04 editorial page: 1 ad. Column c"
+  },
   {
    "task_id": "AP_sn85042354_19000101e1_p01",
    "type": "ads_page",
