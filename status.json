@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:31:55.410823+00:00",
+ "generated": "2026-12-06T03:32:49.114808+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 2920,
    "held": 0,
    "pilot": 0,
-   "claimed": 4,
+   "claimed": 3,
    "stale": 0,
-   "done": 20
+   "done": 21
   }
  },
  "issues": {
-  "issues": 9,
-  "pages": 40,
+  "issues": 10,
+  "pages": 42,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -138,11 +138,11 @@
   {
    "who": "Noah Collins",
    "units": {
-    "issues_touched": 3,
-    "pages": 6,
-    "ads": 82,
-    "items": 228,
-    "priced_items": 114,
+    "issues_touched": 4,
+    "pages": 8,
+    "ads": 150,
+    "items": 395,
+    "priced_items": 140,
     "dun_pages": 0,
     "dun_lines": 0,
     "issues_complete": 0,
@@ -151,18 +151,18 @@
    },
    "checked": "2026-12-06T03:25:46.907652+00:00",
    "calib": [],
-   "done": 3,
-   "items": 82,
-   "last": "2026-12-06T03:25:52.309829+00:00",
-   "open": 1,
+   "done": 4,
+   "items": 150,
+   "last": "2026-12-06T03:32:48.720884+00:00",
+   "open": 0,
    "by_type": {
     "ads_page": {
-     "tasks": 3,
-     "items": 82
+     "tasks": 4,
+     "items": 150
     }
    },
-   "done_24h": 3,
-   "done_7d": 3,
+   "done_24h": 4,
+   "done_7d": 4,
    "first": "2026-12-06T03:08:56.281819+00:00"
   },
   {
@@ -662,13 +662,6 @@
  ],
  "in_progress": [
   {
-   "task_id": "AP_sn85042354_19100101e1_p07",
-   "type": "ads_page",
-   "who": "Noah Collins",
-   "claimed_at": "2026-12-06T03:25:52.309829+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn85042354_19100101e1_p01",
    "type": "ads_page",
    "who": "David Gringras",
@@ -691,6 +684,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn85042354_19100101e1_p07",
+   "type": "ads_page",
+   "who": "Noah Collins",
+   "claimed_at": "2026-12-06T03:25:52.309829+00:00",
+   "done_at": "2026-12-06T03:32:48.720884+00:00",
+   "items": 68,
+   "tokens": 333028,
+   "usage": "",
+   "notes": "budget: until 5-hour session limit; model Claude Opus 5.5 (claude-opus-5-5), workers medium effort, one per page; usage meter not reported by collaborator. Issue has 8 pages; task covered 7-8. s07: 54 ads; a050 FOR SALE real-estate ad partly covered by torn scrap from another page (cut_off, price '$20,...' null); a054 $12,500 saloon price checked at zoom. s08: 14 ads; a009 Mullin's 'closed to-day "
+  },
   {
    "task_id": "AP_sn85042354_19100401e1_p13",
    "type": "ads_page",
@@ -1229,17 +1233,6 @@
    "tokens": null,
    "usage": "",
    "notes": "25/25 crops fetched, no failures. 182 items (148 priced), 1 rate. Interpretations: loan terms ('Borrow $10, pay back $11.50'), bond yields and 'at 100 and interest' treated like interest rates (priced, price_cents null, unit other); stock 'Price $100 Per Share' unit other; 'Formerly Sold Up to $X' (Kleins) kept in discount_text, not regular_price; car installment terms in discount_text; Gimbels to"
-  },
-  {
-   "task_id": "ADP010",
-   "type": "ads_transcribe",
-   "who": "Claude pilot D",
-   "claimed_at": "2026-12-05T17:46:29.838354+00:00",
-   "done_at": "2026-12-05T17:53:49.668591+00:00",
-   "items": 25,
-   "tokens": null,
-   "usage": "",
-   "notes": "25 ads, 247 items (219 priced), 2 rates, no fetch failures. Cut-off boxes: Parker Bridget (right column sale prices cut; recorded only visible were/regular phrases with price_cents null), Palais Royal (top cut), Metropolitan Loan (name cut). One poem box = not_an_ad. Interpretations: 'sold up to/values up to/as high as $X' recorded as regular_price_cents X; cash vs credit prices split into separat"
   }
  ],
  "released": [

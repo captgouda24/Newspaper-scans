@@ -1,0 +1,76 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn85042354_19100101_e1_s07",
+ "ad_id": "sn85042354_19100101_e1_s07_a004",
+ "lccn": "sn85042354",
+ "pub_date": "1910-01-01",
+ "page_seq": 7,
+ "bbox": [
+  0.027,
+  0.262,
+  0.157,
+  0.322
+ ],
+ "columns": [
+  1,
+  1
+ ],
+ "format": "display",
+ "section_heading": "STEAMSHIPS.",
+ "full_text": "STEAMSHIPS.\nCRUISE of the \"ARABIC\" to the HOLY LAND and EGYPT\nSails Jan. 20, 1910, for 73 Days, costing $400 and up Including all necessary Expenses\nCruise Dept., White Sta. Phila., or John Craig, Agent, 1013 Market St.",
+ "found_in": "overview",
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "transport_travel",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": "White Star (Cruise Dept.)",
+  "address_text": "Phila.; John Craig, Agent, 1013 Market St.",
+  "town": "Phila.",
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": "Sails Jan. 20, 1910",
+ "items": [
+  {
+   "text": "Cruise of the \"Arabic\" to the Holy Land and Egypt",
+   "product": "cruise",
+   "brand": "Arabic",
+   "branded": true,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [
+  {
+   "text": "Cruise ... 73 Days, costing $400 and up",
+   "mode": "steamboat",
+   "kind": "passenger",
+   "origin": null,
+   "destination": "Holy Land and Egypt",
+   "commodity": null,
+   "rate_text": "$400 and up",
+   "rate_cents": 40000,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": "Sails Jan. 20, 1910, for 73 Days"
+  }
+ ],
+ "notes": "Cruise price recorded as a passenger rate (round trip cruise, low end $400). 'White Sta.' as printed (White Star). Price checked at zoom.",
+ "transcriber": {
+  "who": "Noah Collins",
+  "model_note": "Claude Opus 5.5 (claude-opus-5-5), medium effort",
+  "zoom_used": true
+ }
+}

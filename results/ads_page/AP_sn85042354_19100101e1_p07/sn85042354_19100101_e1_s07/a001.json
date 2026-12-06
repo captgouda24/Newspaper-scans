@@ -1,0 +1,115 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn85042354_19100101_e1_s07",
+ "ad_id": "sn85042354_19100101_e1_s07_a001",
+ "lccn": "sn85042354",
+ "pub_date": "1910-01-01",
+ "page_seq": 7,
+ "bbox": [
+  0.023,
+  0.028,
+  0.152,
+  0.093
+ ],
+ "columns": [
+  1,
+  1
+ ],
+ "format": "display",
+ "section_heading": "TRANSPORTATION.",
+ "full_text": "TRANSPORTATION.\nWILSON LINE TO PHILA.\nPASSENGERS AND FREIGHT.\nLeave Wilmington, Fourth Street Wharf, daily, at 7.30 and 10.30 a. m., 1.30 and 4.15 p. m. An additional trip Saturdays and Sundays only, 7.00 p. m.\nLeave Chestnut Street Wharf, Philadelphia, daily, at 10.30 a. m., 1.30, 4.15 and 7.00 p. m. An additional trip Sundays and Mondays only 7.30 a. m.\nFare, Philadelphia, excursion 25c; one way, 15c. Chester, excursion, 15c; one way, 10c.",
+ "found_in": "overview",
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "transport_travel",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": "Wilson Line",
+  "address_text": "Fourth Street Wharf; Chestnut Street Wharf, Philadelphia",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Passengers and freight to Phila.",
+   "product": "steamboat passenger and freight service",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [
+  {
+   "text": "Philadelphia, excursion 25c",
+   "mode": "steamboat",
+   "kind": "passenger",
+   "origin": "Wilmington",
+   "destination": "Philadelphia",
+   "commodity": null,
+   "rate_text": "25c",
+   "rate_cents": 25,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": null
+  },
+  {
+   "text": "Philadelphia ... one way, 15c",
+   "mode": "steamboat",
+   "kind": "passenger",
+   "origin": "Wilmington",
+   "destination": "Philadelphia",
+   "commodity": null,
+   "rate_text": "15c",
+   "rate_cents": 15,
+   "unit": "per_trip",
+   "round_trip": false,
+   "valid_text": null
+  },
+  {
+   "text": "Chester, excursion, 15c",
+   "mode": "steamboat",
+   "kind": "passenger",
+   "origin": "Wilmington",
+   "destination": "Chester",
+   "commodity": null,
+   "rate_text": "15c",
+   "rate_cents": 15,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": null
+  },
+  {
+   "text": "Chester ... one way, 10c",
+   "mode": "steamboat",
+   "kind": "passenger",
+   "origin": "Wilmington",
+   "destination": "Chester",
+   "commodity": null,
+   "rate_text": "10c",
+   "rate_cents": 10,
+   "unit": "per_trip",
+   "round_trip": false,
+   "valid_text": null
+  }
+ ],
+ "notes": "Excursion fares taken as round trip. Top edge of page torn near the ad but text complete.",
+ "transcriber": {
+  "who": "Noah Collins",
+  "model_note": "Claude Opus 5.5 (claude-opus-5-5), medium effort",
+  "zoom_used": false
+ }
+}
