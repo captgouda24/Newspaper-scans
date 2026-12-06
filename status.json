@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:38:05.176843+00:00",
+ "generated": "2026-12-06T03:40:05.826759+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 2915,
    "held": 0,
    "pilot": 0,
-   "claimed": 4,
+   "claimed": 3,
    "stale": 0,
-   "done": 25
+   "done": 26
   }
  },
  "issues": {
   "issues": 11,
-  "pages": 50,
+  "pages": 52,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -175,7 +175,7 @@
     "priced_items": 76,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -243,7 +243,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -309,7 +309,7 @@
     "priced_items": 108,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -332,31 +332,31 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 1,
-    "pages": 2,
-    "ads": 38,
-    "items": 122,
-    "priced_items": 46,
+    "issues_touched": 2,
+    "pages": 4,
+    "ads": 78,
+    "items": 186,
+    "priced_items": 73,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T03:34:57.308642+00:00",
    "calib": [],
-   "done": 1,
-   "items": 38,
-   "last": "2026-12-06T03:35:03.477946+00:00",
-   "open": 1,
+   "done": 2,
+   "items": 78,
+   "last": "2026-12-06T03:40:05.474146+00:00",
+   "open": 0,
    "by_type": {
     "ads_page": {
-     "tasks": 1,
-     "items": 38
+     "tasks": 2,
+     "items": 78
     }
    },
-   "done_24h": 1,
-   "done_7d": 1,
+   "done_24h": 2,
+   "done_7d": 2,
    "first": "2026-12-06T03:15:29.874433+00:00"
   },
   {
@@ -662,13 +662,6 @@
  ],
  "in_progress": [
   {
-   "task_id": "AP_sn85042354_19001001e1_p03",
-   "type": "ads_page",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T03:35:03.477946+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn85042354_19100701e1_p01_R",
    "type": "ads_page",
    "who": "David Gringras",
@@ -691,6 +684,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn85042354_19001001e1_p03",
+   "type": "ads_page",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T03:35:03.477946+00:00",
+   "done_at": "2026-12-06T03:40:05.474146+00:00",
+   "items": 40,
+   "tokens": 227550,
+   "usage": "",
+   "notes": "budget: unattended hourly run, daily limit 20; model claude-opus-5-5 medium (coordinator+2 workers); usage meter not visible in unattended run. Issue has 6 pages; task covered 3-4. s03: 35 ads, faded/low contrast esp. bottom-left and col 6 Educational cards; uncertain digits marked '?' (house numbers; New Academy prices 10/20/30/50c uncertain); 3 railroad excursion notices recorded as possible rea"
+  },
   {
    "task_id": "AP_sn85042354_19100701e1_p13",
    "type": "ads_page",
@@ -1229,17 +1233,6 @@
    "tokens": null,
    "usage": "",
    "notes": "25 ads, 259 items (213 priced), 0 rates, no fetch failures. Validator >$1,000 warnings are real estate and Dort car prices, all re-checked at zoom. Cut off: p229_000 (Corner Store, only lower half of ad in box), p301_000 (dealer strip torn: '...ds & Bro., Johnston, S. C.'). Multi-ad box: p153_004 (Rosenberg reader ad + 'Creating a Demand' filler + Glenn's lines + notice fragment). Not ads: p354_00"
-  },
-  {
-   "task_id": "ADP013",
-   "type": "ads_transcribe",
-   "who": "Claude pilot F",
-   "claimed_at": "2026-12-05T17:55:32.594362+00:00",
-   "done_at": "2026-12-05T18:02:52.938815+00:00",
-   "items": 25,
-   "tokens": null,
-   "usage": "",
-   "notes": "25 ads, 252 items (163 priced), 0 rates. fetch_notes: 3 Clarksburg daily telegram crops came from reissued batch wvu_farmer_ver02; all 3 checked against ocr_hint and show the correct ad (recorded normally, noted in each record). Interpretations: (1) 'FOR 10c YOU CAN BUY a, b, c...' group prices (Stone Bros.) -> one priced item per named part. (2) 'X and Y Suits at $2.50 or $5' style -> one item pe"
   }
  ],
  "released": [

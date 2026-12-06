@@ -1,0 +1,58 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn85042354_19001001_e1_s03",
+ "ad_id": "sn85042354_19001001_e1_s03_a003",
+ "lccn": "sn85042354",
+ "pub_date": "1900-10-01",
+ "page_seq": 3,
+ "bbox": [
+  0.28,
+  0.817,
+  0.408,
+  0.855
+ ],
+ "columns": [
+  3,
+  3
+ ],
+ "format": "reading_notice",
+ "section_heading": null,
+ "full_text": "$1.50 to Reading October 4, via Philadelphia and Reading Railway, Account Berks County Fair.\nTickets good on all trains in each direction that day only. Special train 7 a. m. For full particulars see P. & R. agents.",
+ "found_in": "sweep",
+ "legible": "partly",
+ "cut_off": false,
+ "ad_kind": "transport_travel",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": "Philadelphia and Reading Railway",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [],
+ "rates": [
+  {
+   "text": "$1.50 to Reading October 4",
+   "mode": "rail",
+   "kind": "passenger",
+   "origin": null,
+   "destination": "Reading",
+   "commodity": null,
+   "rate_text": "$1.50",
+   "rate_cents": 150,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": "October 4; good on all trains in each direction that day only"
+  }
+ ],
+ "notes": "Faint. Railroad excursion notice set as news; possible reading notice. round_trip inferred from 'in each direction'.",
+ "transcriber": {
+  "who": "Nathan Nguyen",
+  "model_note": "claude-opus-5-5, medium effort, unattended scheduled run",
+  "zoom_used": true
+ }
+}

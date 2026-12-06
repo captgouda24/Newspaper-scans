@@ -1,0 +1,58 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn85042354_19001001_e1_s03",
+ "ad_id": "sn85042354_19001001_e1_s03_a006",
+ "lccn": "sn85042354",
+ "pub_date": "1900-10-01",
+ "page_seq": 3,
+ "bbox": [
+  0.405,
+  0.562,
+  0.53,
+  0.598
+ ],
+ "columns": [
+  4,
+  4
+ ],
+ "format": "reading_notice",
+ "section_heading": null,
+ "full_text": "Special Train to Reading via Pennsylvania Railroad, Account Agricultural Fair\nLeaves Wilmington 7.30 a. m., October 4. Returning, leaves Reading 8 p. m. Round trip tickets only $1.50.",
+ "found_in": "sweep",
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "transport_travel",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": "Pennsylvania Railroad",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [],
+ "rates": [
+  {
+   "text": "Round trip tickets only $1.50",
+   "mode": "rail",
+   "kind": "passenger",
+   "origin": "Wilmington",
+   "destination": "Reading",
+   "commodity": null,
+   "rate_text": "$1.50",
+   "rate_cents": 150,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": "October 4"
+  }
+ ],
+ "notes": "Set as a news item among locals; possible reading notice.",
+ "transcriber": {
+  "who": "Nathan Nguyen",
+  "model_note": "claude-opus-5-5, medium effort, unattended scheduled run",
+  "zoom_used": false
+ }
+}

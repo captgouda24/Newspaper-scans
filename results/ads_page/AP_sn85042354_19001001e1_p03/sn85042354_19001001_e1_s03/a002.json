@@ -1,0 +1,58 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn85042354_19001001_e1_s03",
+ "ad_id": "sn85042354_19001001_e1_s03_a002",
+ "lccn": "sn85042354",
+ "pub_date": "1900-10-01",
+ "page_seq": 3,
+ "bbox": [
+  0.28,
+  0.74,
+  0.408,
+  0.812
+ ],
+ "columns": [
+  3,
+  3
+ ],
+ "format": "reading_notice",
+ "section_heading": null,
+ "full_text": "$2.00 to Harper's Ferry and Return\nSunday, October 7, via B. & O. R. R.\nOwing to the popularity of previous excursions to Harper's Ferry, the Baltimore and Ohio Railroad Company has decided to continue them during the month of October. Sunday, October 7, tickets will be sold at the low rate of $2 for the round trip, and will be good on regular train leaving Delaware avenue station at 8.40 a. m., and on special train leaving at 9.10 a. m. October is the most delightful month of the year to visit the mountains.",
+ "found_in": "sweep",
+ "legible": "partly",
+ "cut_off": false,
+ "ad_kind": "transport_travel",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": "Baltimore and Ohio Railroad Company",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [],
+ "rates": [
+  {
+   "text": "$2 for the round trip",
+   "mode": "rail",
+   "kind": "passenger",
+   "origin": "Delaware avenue station",
+   "destination": "Harper's Ferry",
+   "commodity": null,
+   "rate_text": "$2.00",
+   "rate_cents": 200,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": "Sunday, October 7"
+  }
+ ],
+ "notes": "Railroad excursion notice set as news; possible reading notice (paid).",
+ "transcriber": {
+  "who": "Nathan Nguyen",
+  "model_note": "claude-opus-5-5, medium effort, unattended scheduled run",
+  "zoom_used": true
+ }
+}
