@@ -6,7 +6,7 @@ Generated 2026-12-06 05:11 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 9218398 | 0 | 0 | 5 | 0 | 83 |
+| ads_page | 9218397 | 0 | 0 | 6 | 0 | 83 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 0 | 16489 | 0 | 1 | 0 | 13 |
 
@@ -14,9 +14,9 @@ Generated 2026-12-06 05:11 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 0 | 31 | 1707 | 0 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 1 | 31 | 1707 | 0 min ago |
 | Nathan Nguyen | 2026-12-06 04:33 |  | 0 | 20 | 2130 | 2 min ago |
-| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 24 min ago |
+| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 25 min ago |
 | Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 29 min ago |
 | Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 62 min ago |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 64 min ago |
@@ -24,9 +24,9 @@ Generated 2026-12-06 05:11 UTC, after the latest queue action. It updates whenev
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 8.3 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 8.5 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 10.5 h ago |
-| Claude pilot K |  |  | 0 | 1 | 25 | 10.7 h ago |
+| Claude pilot K |  |  | 0 | 1 | 25 | 10.8 h ago |
 | Claude pilot E |  |  | 0 | 4 | 100 | 10.8 h ago |
-| Claude pilot H |  |  | 0 | 2 | 50 | 10.8 h ago |
+| Claude pilot H |  |  | 0 | 2 | 50 | 10.9 h ago |
 | Claude pilot G |  |  | 0 | 2 | 50 | 10.9 h ago |
 | Claude pilot J |  |  | 0 | 1 | 25 | 10.9 h ago |
 | Claude pilot I |  |  | 0 | 1 | 25 | 10.9 h ago |
@@ -40,6 +40,7 @@ Generated 2026-12-06 05:11 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| AP_sn84026837_18720412e1_p03 | ads_page | David Gringras | 2026-12-06 05:11 | 0 min |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 31 min |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 31 min |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 31 min |
