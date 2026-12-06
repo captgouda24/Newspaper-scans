@@ -1,12 +1,12 @@
 # Queue status
 
-Generated 2026-12-06 03:22 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 03:23 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 2928 | 0 | 0 | 1 | 0 | 15 |
+| ads_page | 2927 | 0 | 0 | 2 | 0 | 15 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 1 | 16489 | 0 | 0 | 0 | 13 |
 
@@ -14,7 +14,7 @@ Generated 2026-12-06 03:22 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Ame | 2026-12-06 02:51 | dun_refbook_pages: pass | 0 | 5 | 6030 | 0 min ago |
+| Ame | 2026-12-06 02:51 | dun_refbook_pages: pass | 1 | 5 | 6030 | 0 min ago |
 | Noah Collins | 2026-12-06 03:08 |  | 0 | 3 | 82 | 1 min ago |
 | Nathan Nguyen | 2026-12-06 03:15 |  | 0 | 1 | 38 | 4 min ago |
 | David Gringras | 2026-12-06 03:17 |  | 1 | 0 | 0 | 5 min ago |
@@ -39,6 +39,7 @@ Generated 2026-12-06 03:22 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| AP_sn85042354_19050102e1_p05 | ads_page | Ame | 2026-12-06 03:23 | 0 min |
 | AP_sn85042354_19051002e1_p01 | ads_page | David Gringras | 2026-12-06 03:17 | 5 min |
 
 ## Recently finished (latest 25)
