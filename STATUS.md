@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 02:45 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 02:51 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -14,29 +14,29 @@ Generated 2026-12-06 02:45 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 1 | 6 | 6050 | 0 min ago |
-| Ame | 2026-12-05 21:39 | dun_refbook_pages: pass | 0 | 3 | 5943 | 19 min ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 1 | 6 | 6050 | 6 min ago |
+| Ame | 2026-12-06 02:51 | dun_refbook_pages: pass | 0 | 3 | 5943 | 25 min ago |
 | Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 3.8 h ago |
-| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 5.8 h ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 6.1 h ago |
-| Claude pilot L |  |  | 0 | 1 | 25 | 8.1 h ago |
-| Claude pilot K |  |  | 0 | 1 | 25 | 8.3 h ago |
-| Claude pilot E |  |  | 0 | 4 | 100 | 8.4 h ago |
-| Claude pilot H |  |  | 0 | 2 | 50 | 8.4 h ago |
-| Claude pilot G |  |  | 0 | 2 | 50 | 8.4 h ago |
-| Claude pilot J |  |  | 0 | 1 | 25 | 8.4 h ago |
-| Claude pilot I |  |  | 0 | 1 | 25 | 8.4 h ago |
-| Claude pilot C |  |  | 0 | 2 | 50 | 8.6 h ago |
-| Claude pilot F |  |  | 0 | 2 | 50 | 8.7 h ago |
-| Claude pilot D |  |  | 0 | 2 | 50 | 8.7 h ago |
-| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 9.0 h ago |
-| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 9.3 h ago |
+| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 5.9 h ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 6.2 h ago |
+| Claude pilot L |  |  | 0 | 1 | 25 | 8.2 h ago |
+| Claude pilot K |  |  | 0 | 1 | 25 | 8.4 h ago |
+| Claude pilot E |  |  | 0 | 4 | 100 | 8.5 h ago |
+| Claude pilot H |  |  | 0 | 2 | 50 | 8.5 h ago |
+| Claude pilot G |  |  | 0 | 2 | 50 | 8.5 h ago |
+| Claude pilot J |  |  | 0 | 1 | 25 | 8.5 h ago |
+| Claude pilot I |  |  | 0 | 1 | 25 | 8.5 h ago |
+| Claude pilot C |  |  | 0 | 2 | 50 | 8.7 h ago |
+| Claude pilot F |  |  | 0 | 2 | 50 | 8.8 h ago |
+| Claude pilot D |  |  | 0 | 2 | 50 | 8.8 h ago |
+| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 9.1 h ago |
+| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 9.4 h ago |
 
 ## In progress
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| AP_sn85042354_19050401e1_p03 | ads_page | Patrick Zhao | 2026-12-06 02:45 | 0 min |
+| AP_sn85042354_19050401e1_p03 | ads_page | Patrick Zhao | 2026-12-06 02:45 | 6 min |
 
 ## Recently finished (latest 25)
 
