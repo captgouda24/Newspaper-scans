@@ -1,0 +1,98 @@
+{
+ "schema": "market_tables/v1",
+ "page_id": "sn84020594_18720207_e1_s02",
+ "report_id": "sn84020594_18720207_e1_s02_m001",
+ "lccn": "sn84020594",
+ "pub_date": "1872-02-07",
+ "page_seq": 2,
+ "bbox": [
+  0.05,
+  0.257,
+  0.185,
+  0.29
+ ],
+ "continued_bbox": null,
+ "columns": [
+  1,
+  1
+ ],
+ "heading": null,
+ "report_type": "money_gold_exchange",
+ "also_types": [
+  "securities"
+ ],
+ "market_place": null,
+ "market_date_text": "yesterday",
+ "source_text": null,
+ "market_tone_text": "Government securities were slightly unsettled ... The Philadelphia stock market was unsettled, closing irregularly. Cotton was firm.",
+ "legible": "yes",
+ "cut_off": false,
+ "deferred": false,
+ "n_lines": 5,
+ "full_text": "Gold closed yesterday at 110. Government securities were slightly unsettled, the old five-twenties being 1/8@1/4 higher, and the new 1/8 lower. The Philadelphia stock market was unsettled, closing irregularly. Cotton was firm.",
+ "rows": [
+  {
+   "line_text": "Gold closed yesterday at 110.",
+   "section": null,
+   "commodity_text": "Gold",
+   "commodity": "gold",
+   "grade_text": null,
+   "column": null,
+   "delivery_text": null,
+   "price_text": "110",
+   "price_low": 110,
+   "price_high": 110,
+   "money_unit": "other",
+   "per_text": null,
+   "per_unit": null,
+   "side": "unspecified",
+   "quantity_text": null,
+   "legible": "yes",
+   "note": "premium, per 100; closing price yesterday"
+  },
+  {
+   "line_text": "the old five-twenties being 1/8@1/4 higher",
+   "section": null,
+   "commodity_text": "old five-twenties",
+   "commodity": "u.s. bonds, 5-20s",
+   "grade_text": "old",
+   "column": null,
+   "delivery_text": null,
+   "price_text": "1/8@1/4 higher",
+   "price_low": null,
+   "price_high": null,
+   "money_unit": "other",
+   "per_text": null,
+   "per_unit": null,
+   "side": "unspecified",
+   "quantity_text": null,
+   "legible": "yes",
+   "note": "change from previous quotation, not a price level; per 100 of par"
+  },
+  {
+   "line_text": "and the new 1/8 lower",
+   "section": null,
+   "commodity_text": "new [five-twenties]",
+   "commodity": "u.s. bonds, 5-20s",
+   "grade_text": "new",
+   "column": null,
+   "delivery_text": null,
+   "price_text": "1/8 lower",
+   "price_low": null,
+   "price_high": null,
+   "money_unit": "other",
+   "per_text": null,
+   "per_unit": null,
+   "side": "unspecified",
+   "quantity_text": null,
+   "legible": "yes",
+   "note": "change from previous quotation, not a price level; per 100 of par"
+  }
+ ],
+ "notes": "Untitled prose paragraph in the editorial column (col 1), set off by a rule. Bond quotations are changes only (1/8@1/4 higher, 1/8 lower), so numbers left null. Cotton 'firm' has no price. Market place not printed (gold presumably New York).",
+ "transcriber": {
+  "who": "Nathan Nguyen",
+  "model_note": "Claude Opus 5.5 (scan-worker)",
+  "zoom_used": true
+ }
+}
