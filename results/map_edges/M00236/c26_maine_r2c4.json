@@ -1,0 +1,200 @@
+{
+ "tile_id": "c26_maine_r2c4",
+ "map_id": "clason1926_maine",
+ "model": "claude-opus",
+ "reading": "Legend crop is complete but shows only Concrete Roads, Through Routes (heavy solid), Other Thoroughfares (double line). Through Routes has no class in classes=, so those edges are 'unclear' with a note. No concrete seen in this tile. Thin single lines (e.g. through Robinsons) are not in the legend and were not reported. Edges to places with cut-off names at the left edge (...ter, ...ello, ...on, ...ck) were left out.",
+ "places": [
+  "River de Chute",
+  "Bath",
+  "Bristol",
+  "Florenceville",
+  "Glassville",
+  "Juniper",
+  "Robinsons",
+  "Centerville",
+  "Hartland",
+  "Woodstock",
+  "Debec Junction",
+  "Meductic",
+  "Houlton",
+  "Hodgdon",
+  "Cary",
+  "Millville",
+  "Lower Southampton",
+  "Burtts Corner",
+  "Rockland"
+ ],
+ "edges": [
+  {
+   "a": "Bath",
+   "b": "Bristol",
+   "miles": 4,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "heavy solid line = 'Through Routes' in this legend; no matching class in classes= list"
+  },
+  {
+   "a": "Bristol",
+   "b": "Florenceville",
+   "miles": 2,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "heavy solid line = 'Through Routes' in this legend; no matching class in classes= list"
+  },
+  {
+   "a": "Bristol",
+   "b": "Glassville",
+   "miles": 7,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Glassville",
+   "b": "Juniper",
+   "miles": 11,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "River de Chute",
+   "b": "Florenceville",
+   "miles": 14,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line west of river meets Centerville road at an unnamed junction just west of Florenceville"
+  },
+  {
+   "a": "Centerville",
+   "b": "Florenceville",
+   "miles": 4,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Florenceville",
+   "b": "Hartland",
+   "miles": 12,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "heavy solid line = 'Through Routes' in this legend; no matching class in classes= list; east-bank road"
+  },
+  {
+   "a": "Florenceville",
+   "b": "Hartland",
+   "miles": 12,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "west-bank double line, also marked 12; parallel to the through route"
+  },
+  {
+   "a": "Centerville",
+   "b": "Woodstock",
+   "miles": 18,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line merges into the through route a little north of Woodstock"
+  },
+  {
+   "a": "Hartland",
+   "b": "Woodstock",
+   "miles": 12,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "heavy solid line = 'Through Routes' in this legend; no matching class in classes= list"
+  },
+  {
+   "a": "Woodstock",
+   "b": "Meductic",
+   "miles": 13,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "heavy solid line = 'Through Routes' in this legend; no matching class in classes= list"
+  },
+  {
+   "a": "Hartland",
+   "b": "Lower Southampton",
+   "miles": 40,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid line = 'Through Routes' in this legend; no matching class in classes= list; east-bank line traced across quadrants c and d, passes near but not through Meductic"
+  },
+  {
+   "a": "Houlton",
+   "b": "Woodstock",
+   "miles": 13,
+   "surface": "other_thoroughfare",
+   "route_marker": "15",
+   "confidence": "high"
+  },
+  {
+   "a": "Woodstock",
+   "b": "Debec Junction",
+   "miles": 4,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "branch leaves the Houlton-Woodstock road at an unnamed junction; 4 is printed on the branch"
+  },
+  {
+   "a": "Houlton",
+   "b": "Debec Junction",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via unnamed junction on the Houlton-Woodstock road"
+  },
+  {
+   "a": "Houlton",
+   "b": "Hodgdon",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": "24",
+   "confidence": "high"
+  },
+  {
+   "a": "Hodgdon",
+   "b": "Cary",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Millville",
+   "b": "Lower Southampton",
+   "miles": 9,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Millville",
+   "b": "Burtts Corner",
+   "miles": 18,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Burtts Corner",
+   "b": "Rockland",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  }
+ ]
+}
