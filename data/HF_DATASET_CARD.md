@@ -30,7 +30,7 @@ Each folder keeps the licence of its source. If you reuse a file, follow its sou
 | `maps/scans/rumsey_*` | Rand McNally and Clason maps, 1912–1926 | [David Rumsey Map Collection](https://www.davidrumsey.com/) | Images CC BY-NC-SA 3.0 (David Rumsey Map Collection): non-commercial use, attribution, share-alike |
 | `maps/nber/DH2015.rar` | Railroad network data 1830–1920 | Donaldson & Hornbeck (2016, QJE) replication data | Redistributed from the authors' public release; cite Donaldson and Hornbeck (2016). Check the original release's terms before reuse |
 | `maps/nber/HR2024.rar` | Transport network database, 1830–1920 | Hornbeck & Rotemberg (2024, JPE) | Redistributed from the authors' public release; cite Hornbeck and Rotemberg (2024). Check the original release's terms before reuse |
-| `census_manufactures/` | Historical Census of Manufactures microdata, 1850–1880, and a sample with documentation | Hornbeck, Hsu, Humlum and Rotemberg, public release | Redistributed from the authors' public release; cite their paper. Check the original release's terms before reuse |
+| `census_manufactures/` | Historical Census of Manufactures microdata, 1850–1880, and a sample with documentation | Hornbeck, Hsu, Humlum and Rotemberg, [cmfdata.org](https://cmfdata.org/) | Made public by its authors; redistributed here from their public release. Cite Hornbeck, Hsu, Humlum and Rotemberg. **Permanent: these files are never to be deleted from this dataset.** |
 | `git_backups/` | `git bundle` backups of the public GitHub repository | This project | Same as the repository |
 
 The licence for the project's own transcriptions (ads, market reports, credit ratings) has not been chosen yet.

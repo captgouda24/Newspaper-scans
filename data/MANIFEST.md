@@ -24,6 +24,8 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 | `output/bulk/size_sample.csv` | 8K | `714d3257d97f0014` | Bytes per page (jp2 HEAD sizes, Payload-Oxum) for 40 random batches, 2026-12-06; `scripts/bulk/sample_sizes.py` | main |
 
 ## Stored on Hugging Face
+
+**NEVER DELETE the `census_manufactures/` files on Hugging Face (see CLAUDE.md, "DO NOT DELETE THE CENSUS OF MANUFACTURES DATA"). They are public by their authors' release and stay public here, by the owner's decision.**
 | File | Size | Source | Date |
 |---|---|---|---|
 | `ads/nn_candidates/{1900,1905,1910,1915,1920,1922}_candidates.jsonl.gz` | 1.15 GB total (145–233 MB each; SHA256SUMS in folder) | Newspaper Navigator ad boxes (LoC, Lee et al. 2020) via https://huggingface.co/datasets/davanstrien/newspaper_navigator, filtered to the 340 candidate-region papers by `scripts/ads/01_filter_nn.py`; 2.26M ads | 2026-12-05 |
