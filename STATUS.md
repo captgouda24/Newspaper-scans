@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 07:06 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 07:13 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -15,46 +15,47 @@ Generated 2026-12-06 07:06 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 0 min ago |
-| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 30 min ago |
-| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 41 min ago |
-| Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 117 min ago |
-| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 2.3 h ago |
-| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 2.4 h ago |
-| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 3.0 h ago |
-| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 3.0 h ago |
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 4.0 h ago |
-| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 10.2 h ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 10.4 h ago |
-| Claude pilot L |  |  | 0 | 1 | 25 | 12.5 h ago |
-| Claude pilot K |  |  | 0 | 1 | 25 | 12.7 h ago |
-| Claude pilot E |  |  | 0 | 4 | 100 | 12.8 h ago |
-| Claude pilot H |  |  | 0 | 2 | 50 | 12.8 h ago |
-| Claude pilot G |  |  | 0 | 2 | 50 | 12.8 h ago |
-| Claude pilot J |  |  | 0 | 1 | 25 | 12.8 h ago |
-| Claude pilot I |  |  | 0 | 1 | 25 | 12.8 h ago |
-| Claude pilot C |  |  | 0 | 2 | 50 | 12.9 h ago |
-| Claude pilot F |  |  | 0 | 2 | 50 | 13.1 h ago |
-| Claude pilot D |  |  | 0 | 2 | 50 | 13.1 h ago |
-| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 13.4 h ago |
-| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 13.7 h ago |
+| davidgringras | 2026-12-06 07:13 |  | 0 | 0 | 0 | 0 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 8 min ago |
+| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 37 min ago |
+| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 48 min ago |
+| Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 2.1 h ago |
+| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 2.5 h ago |
+| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 2.5 h ago |
+| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 3.1 h ago |
+| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 3.1 h ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 4.1 h ago |
+| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 10.3 h ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 10.5 h ago |
+| Claude pilot L |  |  | 0 | 1 | 25 | 12.6 h ago |
+| Claude pilot K |  |  | 0 | 1 | 25 | 12.8 h ago |
+| Claude pilot E |  |  | 0 | 4 | 100 | 12.9 h ago |
+| Claude pilot H |  |  | 0 | 2 | 50 | 12.9 h ago |
+| Claude pilot G |  |  | 0 | 2 | 50 | 12.9 h ago |
+| Claude pilot J |  |  | 0 | 1 | 25 | 12.9 h ago |
+| Claude pilot I |  |  | 0 | 1 | 25 | 12.9 h ago |
+| Claude pilot C |  |  | 0 | 2 | 50 | 13.1 h ago |
+| Claude pilot F |  |  | 0 | 2 | 50 | 13.2 h ago |
+| Claude pilot D |  |  | 0 | 2 | 50 | 13.2 h ago |
+| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 13.5 h ago |
+| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 13.8 h ago |
 
 ## In progress
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 0 min |
-| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 0 min |
-| MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 0 min |
-| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 0 min |
-| MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 0 min |
-| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 6 min |
-| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.4 h |
-| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.4 h |
-| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.4 h |
-| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 2.5 h |
-| AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 3.0 h |
-| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 3.0 h |
+| MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8 min |
+| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8 min |
+| MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8 min |
+| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8 min |
+| MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8 min |
+| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 13 min |
+| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.6 h |
+| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.6 h |
+| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.6 h |
+| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 2.6 h |
+| AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 3.1 h |
+| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 3.1 h |
 
 ## Recently finished (latest 25)
 
