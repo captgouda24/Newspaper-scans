@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:17:33.778217+00:00",
+ "generated": "2026-12-06T19:18:41.668837+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -26,10 +26,10 @@
    "done": 111
   },
   "market_tables": {
-   "ready": 2642182,
+   "ready": 2642183,
    "held": 0,
    "pilot": 0,
-   "claimed": 11,
+   "claimed": 10,
    "stale": 0,
    "done": 109
   }
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -235,7 +235,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -280,7 +280,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -311,7 +311,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -391,7 +391,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -457,7 +457,7 @@
    "done": 0,
    "items": 0,
    "last": "2026-12-06T19:17:33.209981+00:00",
-   "open": 5,
+   "open": 4,
    "by_type": {},
    "done_24h": 0,
    "done_7d": 0,
@@ -505,7 +505,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 35,
+    "issues_complete": 26,
     "market_reports": 69,
     "quotes": 763
    },
@@ -540,7 +540,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 84,
+    "issues_complete": 86,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -906,13 +906,6 @@
    "type": "market_tables",
    "who": "Lorenzo Ruffino",
    "claimed_at": "2026-12-06T19:17:25.391941+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "MT_sn84020594_18720826e1_R",
-   "type": "market_tables",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-06T19:17:17.561427+00:00",
    "stale": false
   },
   {
@@ -1547,6 +1540,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-06T19:18:41.112308+00:00",
+   "task_id": "MT_sn84020594_18720826e1_R",
+   "who": "Lorenzo Ruffino",
+   "why": "Released unworked: claim skipped Dun (priority) for want of calibration; calibrating Dun first"
+  },
+  {
    "at": "2026-12-06T19:15:20.895042+00:00",
    "task_id": "MT_sn84026837_18730403e1",
    "who": "Benjamin Bjerkan-Wade",
@@ -1599,12 +1598,6 @@
    "task_id": "MT_sn84020594_18720826e1_R",
    "who": "Nathan Nguyen",
    "why": "Released unworked: original MT_sn84020594_18720826e1 was done by the same collaborator, so this would not be an independent check."
-  },
-  {
-   "at": "2026-12-06T17:53:37.566385+00:00",
-   "task_id": "MT_sn84026837_18721224e1_R",
-   "who": "Nathan Nguyen",
-   "why": "Released unworked: this replicate's original (MT_sn84026837_18721224e1) was done by the same collaborator in this run, so it would not be an independent check."
   }
  ]
 }
