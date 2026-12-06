@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:03:45.839260+00:00",
+ "generated": "2026-12-06T19:06:05.210149+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642182,
    "held": 0,
    "pilot": 0,
-   "claimed": 13,
+   "claimed": 12,
    "stale": 0,
-   "done": 107
+   "done": 108
   }
  },
  "issues": {
-  "issues": 125,
-  "pages": 546,
+  "issues": 126,
+  "pages": 550,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -103,7 +103,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -235,7 +235,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -280,7 +280,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -311,7 +311,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 4,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -391,7 +391,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -490,7 +490,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 26,
+    "issues_complete": 28,
     "market_reports": 69,
     "quotes": 763
    },
@@ -518,44 +518,44 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 90,
-    "pages": 337,
+    "issues_touched": 91,
+    "pages": 341,
     "ads": 2222,
     "items": 6930,
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 91,
-    "market_reports": 208,
-    "quotes": 2303
+    "issues_complete": 85,
+    "market_reports": 211,
+    "quotes": 2327
    },
    "checked": "2026-12-06T18:33:38.139470+00:00",
    "calib": [],
-   "done": 98,
-   "items": 4525,
-   "last": "2026-12-06T19:03:45.294552+00:00",
-   "open": 2,
+   "done": 99,
+   "items": 4549,
+   "last": "2026-12-06T19:06:01.848062+00:00",
+   "open": 1,
    "by_type": {
     "market_tables": {
-     "tasks": 77,
-     "items": 2303
+     "tasks": 78,
+     "items": 2327
     },
     "ads_page": {
      "tasks": 21,
      "items": 2222
     }
    },
-   "done_24h": 98,
-   "done_7d": 98,
+   "done_24h": 99,
+   "done_7d": 99,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T19:03:36.767056+00:00",
+    "at": "2026-12-06T19:06:04.643660+00:00",
     "five_hour": {
-     "used_pct": 79.0,
+     "used_pct": 81.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
-     "used_pct": 23.0,
+     "used_pct": 24.0,
      "resets_at": "2026-12-09T18:00:00+00:00"
     }
    }
@@ -895,13 +895,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84020594_18730315e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T19:03:41.679437+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84026822_18700407e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -1008,6 +1001,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84020594_18730315e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T19:03:41.679437+00:00",
+   "done_at": "2026-12-06T19:06:01.848062+00:00",
+   "items": 24,
+   "tokens": 108103,
+   "usage": "",
+   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 3 reports/24 q. s01 Philadelphia Markets (red wheat '95@97' and white '228' kept as printed in cents, probably $1.95-1.97/$2.28; gold 115 1/8) + Third Edition gold 114 7/8. s04 Robinson Stocks, Gold (11 q; 5 fractions null; '7-20s' as printed; 1865 twice). s02,s03 none. Usage meter not visible."
+  },
   {
    "task_id": "MT_sn84026837_18730707e1",
    "type": "market_tables",
@@ -1546,17 +1550,6 @@
    "tokens": 99828,
    "usage": "",
    "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 2 reports/21 quotations, all on s04: McLear & Son Financial and Commercial (16 rows) + Wholesale Prices (5). Smudged, left null/partly: N.Y. Central '93 ?/8', Reading '57 1/?', Union Pacifics '34 ?/4', Corn '6?c'. 'Leather and Wool Advancing' (percent only) in page_notes. s01-s03 none. Usage meter not visible."
-  },
-  {
-   "task_id": "MT_sn84026837_18721105e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T17:35:38.941732+00:00",
-   "done_at": "2026-12-06T17:37:53.491744+00:00",
-   "items": 23,
-   "tokens": 103587,
-   "usage": "",
-   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 3 reports/23 quotations. s01: borderline prose money item (Havana gold/greenback premiums printed in words; 3 validator warnings for word-numbers); McLear 'Investment Securities' bond ad excluded. s02,s03: none (overview only). s04: McLear & Son securities/gold (16 rows; two lines smeared, prices null, partly)"
   }
  ],
  "released": [
