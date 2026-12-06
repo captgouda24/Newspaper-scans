@@ -1,0 +1,113 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn84020594_18720110_e1_s04",
+ "ad_id": "sn84020594_18720110_e1_s04_a009",
+ "lccn": "sn84020594",
+ "pub_date": "1872-01-10",
+ "page_seq": 4,
+ "bbox": [
+  0.04,
+  0.382,
+  0.168,
+  0.41
+ ],
+ "columns": [
+  1,
+  1
+ ],
+ "format": "reading_notice",
+ "section_heading": "CITY ITEMS.",
+ "full_text": "[hand] Mason & Hamlin Organ Co.'s celebrated Organs.—This Company are the leading makers of the world, doing a large business in the principal cities of Europe, as well as at home. They make several times as many organs as any other maker. Prices reduced since Oct. 1870, $50 to $500 and upwards. Also, Geo. Steck & Co.'s Pianos, Haines Bro.'s and Bradbury's Pianos. For sale in Philadelphia only at Gould & Fischer's, 923 Chestnut and 1818 Arch St.",
+ "found_in": "sweep",
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "manufacturer_brand",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Gould & Fischer's",
+  "address_text": "923 Chestnut and 1818 Arch St.",
+  "town": "Philadelphia",
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Mason & Hamlin Organ Co.'s celebrated Organs",
+   "product": "organs",
+   "brand": "Mason & Hamlin",
+   "branded": true,
+   "priced": true,
+   "price_text": "$50 to $500 and upwards",
+   "price_cents": 5000,
+   "price_high_cents": 50000,
+   "is_range": true,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Geo. Steck & Co.'s Pianos",
+   "product": "pianos",
+   "brand": "Geo. Steck & Co.",
+   "branded": true,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Haines Bro.'s Pianos",
+   "product": "pianos",
+   "brand": "Haines Bro.",
+   "branded": true,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Bradbury's Pianos",
+   "product": "pianos",
+   "brand": "Bradbury's",
+   "branded": true,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Seller is Philadelphia dealer; ad_kind manufacturer_brand vs retail_store debatable.",
+ "transcriber": {
+  "who": "Nathan Nguyen",
+  "model_note": "claude-opus-5-5 (worker subagent)",
+  "zoom_used": false
+ }
+}
