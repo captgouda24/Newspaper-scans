@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T16:01:44.541280+00:00",
+ "generated": "2026-12-06T16:03:47.819245+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642256,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 35
+   "done": 36
   }
  },
  "issues": {
   "issues": 61,
-  "pages": 284,
+  "pages": 286,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -103,7 +103,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -235,7 +235,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -476,7 +476,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 27,
+    "issues_complete": 38,
     "market_reports": 69,
     "quotes": 763
    },
@@ -504,40 +504,40 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 26,
-    "pages": 77,
+    "issues_touched": 27,
+    "pages": 81,
     "ads": 2130,
     "items": 6695,
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 24,
-    "market_reports": 31,
-    "quotes": 401
+    "issues_complete": 12,
+    "market_reports": 35,
+    "quotes": 434
    },
    "checked": "2026-12-06T15:33:38.318441+00:00",
    "calib": [],
-   "done": 30,
-   "items": 2531,
-   "last": "2026-12-06T16:01:43.920867+00:00",
-   "open": 1,
+   "done": 31,
+   "items": 2564,
+   "last": "2026-12-06T16:03:43.913927+00:00",
+   "open": 0,
    "by_type": {
     "market_tables": {
-     "tasks": 10,
-     "items": 401
+     "tasks": 11,
+     "items": 434
     },
     "ads_page": {
      "tasks": 20,
      "items": 2130
     }
    },
-   "done_24h": 30,
-   "done_7d": 30,
+   "done_24h": 31,
+   "done_7d": 31,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T16:01:38.859330+00:00",
+    "at": "2026-12-06T16:03:47.172606+00:00",
     "five_hour": {
-     "used_pct": 11.0,
+     "used_pct": 12.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
@@ -880,13 +880,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84020594_18720325e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T16:01:43.920867+00:00",
-   "stale": false
-  },
-  {
    "task_id": "Djan1910v167p1_0317",
    "type": "dun_refbook_pages",
    "who": "Ame",
@@ -958,6 +951,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84020594_18720325e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T16:01:43.920867+00:00",
+   "done_at": "2026-12-06T16:03:43.913927+00:00",
+   "items": 33,
+   "tokens": 106714,
+   "usage": "",
+   "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p1 Philadelphia Markets prose 15 q, figures clear; no units printed, cents/dollars from $ signs and convention, noted. p2 gold paragraph 109 7/8 (enlarged) + P. Worrall hides ad-table (standing ad 'PRICES FOR NOVEMBER', also an ad; Fat 5 1/2 partly); 'Railroad Bonds offered at 90' single pr"
+  },
   {
    "task_id": "MT_sn84020594_18720627e1",
    "type": "market_tables",
@@ -1496,17 +1500,6 @@
    "tokens": 299472,
    "usage": "",
    "notes": "budget: 2 tasks (this is 2 of 2). Model: Claude Opus 5.5 (claude-opus-5-5), medium effort, 1 worker per page, run in parallel with another task. usage not recorded per task. FETCHER BUG again: loc.gov images for this issue are p1=0477, p2=0480 (not consecutive); fetched with iiif_base from loc.gov ?sp=N and resolve:false, so results are for the correct pages. 19 validator warnings left on purpose:"
-  },
-  {
-   "task_id": "AP_sn84020594_18720521e1_p03",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T06:10:56.129978+00:00",
-   "done_at": "2026-12-06T06:25:03.708853+00:00",
-   "items": 198,
-   "tokens": 388074,
-   "usage": "",
-   "notes": "s03 (81 ads): no page number or dateline; castor-set price .90 or .96 left null; Inman steerage to Paris read as 38 ('fairly clear', could be 33), noted. s04 (117 ads): p4 of 4, dateline May 21 1872; 9 Societies lodge listings (probably unpaid directory), 2 possible reading notices, R. R. Robinson quotation table with mostly illegible fractions; faint Kennard dress-goods digits null. Usage meter n"
   }
  ],
  "released": [
