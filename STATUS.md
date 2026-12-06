@@ -1,12 +1,12 @@
 # Queue status
 
-Generated 2026-12-06 04:08 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 04:09 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 0 | 0 | 0 | 1 | 0 | 50 |
+| ads_page | 9218433 | 0 | 0 | 3 | 0 | 50 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 0 | 16489 | 0 | 1 | 0 | 13 |
 
@@ -14,8 +14,8 @@ Generated 2026-12-06 04:08 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 1 | 11 | 6211 | 0 min ago |
-| David Gringras | 2026-12-06 03:17 |  | 0 | 19 | 328 | 0 min ago |
+| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 0 min ago |
+| David Gringras | 2026-12-06 03:17 |  | 1 | 19 | 328 | 0 min ago |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 2 min ago |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 1 | 6 | 11721 | 3 min ago |
 | Nathan Nguyen | 2026-12-06 03:34 |  | 0 | 5 | 164 | 17 min ago |
@@ -39,7 +39,9 @@ Generated 2026-12-06 04:08 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 0 min |
 | Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 0 min |
+| AP_sn84026822_18700609e1_p01 | ads_page | David Gringras | 2026-12-06 04:08 | 0 min |
 | AP_sn85042354_19150401e1_p09 | ads_page | Jack Whitcomb | 2026-12-06 04:05 | 3 min |
 
 ## Recently finished (latest 25)
