@@ -1,0 +1,262 @@
+{
+ "tile_id": "c26_maine_r1c3",
+ "map_id": "clason1926_maine",
+ "model": "claude-opus",
+ "reading": "Legend shows only Concrete Roads, Through Routes (solid heavy line), Other Thoroughfares (thin double line) and mileage. No concrete roads seen on this tile; double lines -> other_thoroughfare; heavy Through Route lines have no matching class and are marked unclear. Paved/hard_surfaced/graveled/improved are not distinguished in this legend.",
+ "places": [
+  "St. John",
+  "Soldier Pond",
+  "Plaisted",
+  "Eagle Lake",
+  "Winterville",
+  "Quimry",
+  "Ouellette",
+  "Guerette",
+  "Stockholm",
+  "Jemtland",
+  "New Sweden",
+  "Woodland",
+  "Perham",
+  "Keegan",
+  "Van Buren",
+  "Hamlin",
+  "Acadia",
+  "Limestone",
+  "Caribou",
+  "Portage",
+  "Sheridan",
+  "Ashland",
+  "Washburn",
+  "Crouseville",
+  "Mapleton",
+  "Presque Isle",
+  "Fort Fairfield",
+  "Easton",
+  "Phair",
+  "Westfield"
+ ],
+ "edges": [
+  {
+   "a": "Soldier Pond",
+   "b": "Plaisted",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Plaisted",
+   "b": "Eagle Lake",
+   "miles": 3,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Eagle Lake",
+   "b": "Portage",
+   "miles": 21,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Double line runs from Eagle Lake south past Winterville (circle sits beside the line, not clearly on it) to Portage; '21' printed near the south end. Unclear whether Winterville is a stop on this segment."
+  },
+  {
+   "a": "St. Francis",
+   "b": "St. John",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": "160",
+   "confidence": "low",
+   "note": "'St. Francis' cut off at tile edge ('rancis'); which circle belongs to St. John is ambiguous."
+  },
+  {
+   "a": "Ouellette",
+   "b": "Guerette",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Guerette",
+   "b": "Jemtland",
+   "miles": 12,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Southern endpoint is an unlabeled circle next to the 'Jemtland' label; assignment to Jemtland is inferred from label placement."
+  },
+  {
+   "a": "Jemtland",
+   "b": "New Sweden",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Jemtland endpoint assignment inferred from label placement."
+  },
+  {
+   "a": "New Sweden",
+   "b": "Caribou",
+   "miles": 8,
+   "surface": "other_thoroughfare",
+   "route_marker": "161",
+   "confidence": "high"
+  },
+  {
+   "a": "Woodland",
+   "b": "Caribou",
+   "miles": 7,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Perham",
+   "b": "Caribou",
+   "miles": 11,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Keegan",
+   "b": "Van Buren",
+   "miles": 2,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Short segment between Keegan and Van Buren along the heavy-outlined road; line style hard to read."
+  },
+  {
+   "a": "Van Buren",
+   "b": "Hamlin",
+   "miles": 8,
+   "surface": "other_thoroughfare",
+   "route_marker": "165",
+   "confidence": "low",
+   "note": "Northern end of the double line starts between the Van Buren and St. Leonard circles; endpoint taken as Van Buren."
+  },
+  {
+   "a": "Van Buren",
+   "b": "Caribou",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": "24",
+   "confidence": "low",
+   "note": "Solid heavy line = legend 'Through Routes', which has no matching class in classes=; surface set to unclear. Aroostook Trail; no mileage visible."
+  },
+  {
+   "a": "Hamlin",
+   "b": "Limestone",
+   "miles": 13,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Limestone",
+   "b": "Fort Fairfield",
+   "miles": 10,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Caribou",
+   "b": "Fort Fairfield",
+   "miles": 9,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Solid heavy line = legend 'Through Routes', which has no matching class in classes=; surface set to unclear."
+  },
+  {
+   "a": "Caribou",
+   "b": "Presque Isle",
+   "miles": 13,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Solid heavy line = legend 'Through Routes', which has no matching class in classes=; surface set to unclear. '13' printed between the heavy line and a parallel double line."
+  },
+  {
+   "a": "Washburn",
+   "b": "Crouseville",
+   "miles": 7,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Crouseville",
+   "b": "Presque Isle",
+   "miles": 7,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mapleton",
+   "b": "Presque Isle",
+   "miles": 7,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ashland",
+   "b": "Mapleton",
+   "miles": 13,
+   "surface": "other_thoroughfare",
+   "route_marker": "163",
+   "confidence": "high"
+  },
+  {
+   "a": "Portage",
+   "b": "Sheridan",
+   "miles": 10,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Double line ends at the Sheridan/Ashland pair of circles; which one it meets is ambiguous."
+  },
+  {
+   "a": "Presque Isle",
+   "b": "Maple Grove",
+   "miles": 7,
+   "surface": "other_thoroughfare",
+   "route_marker": "164",
+   "confidence": "low",
+   "note": "'Maple Grove' label cut at tile edge ('Map Gro')."
+  },
+  {
+   "a": "Fort Fairfield",
+   "b": "Maple Grove",
+   "miles": 4,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Solid heavy line = legend 'Through Routes', which has no matching class in classes=; surface set to unclear. Maple Grove label cut at tile edge."
+  },
+  {
+   "a": "Maple Grove",
+   "b": "Easton",
+   "miles": 6,
+   "surface": "unclear",
+   "route_marker": "165",
+   "confidence": "low",
+   "note": "Solid heavy line = legend 'Through Routes', which has no matching class in classes=; surface set to unclear. Maple Grove label cut at tile edge."
+  },
+  {
+   "a": "Presque Isle",
+   "b": "Easton",
+   "miles": 7,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Solid heavy line = legend 'Through Routes', which has no matching class in classes=; surface set to unclear."
+  }
+ ]
+}

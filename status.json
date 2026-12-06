@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T20:01:26.528244+00:00",
+ "generated": "2026-12-06T20:01:35.386255+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,9 +29,9 @@
    "ready": 187,
    "held": 0,
    "pilot": 0,
-   "claimed": 1,
+   "claimed": 0,
    "stale": 0,
-   "done": 4
+   "done": 5
   },
   "market_tables": {
    "ready": 2642187,
@@ -111,7 +111,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -212,7 +212,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -399,7 +399,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -475,25 +475,25 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 9,
-   "items": 12014,
-   "last": "2026-12-06T20:01:20.671212+00:00",
-   "open": 1,
+   "done": 10,
+   "items": 12040,
+   "last": "2026-12-06T20:01:32.685077+00:00",
+   "open": 0,
    "by_type": {
     "dun_refbook_pages": {
      "tasks": 5,
      "items": 11929
     },
     "map_edges": {
-     "tasks": 4,
-     "items": 85
+     "tasks": 5,
+     "items": 111
     }
    },
-   "done_24h": 9,
-   "done_7d": 9,
+   "done_24h": 10,
+   "done_7d": 10,
    "first": "2026-12-06T19:21:53.046870+00:00",
    "limits": {
-    "at": "2026-12-06T20:01:25.926176+00:00",
+    "at": "2026-12-06T20:01:34.796168+00:00",
     "five_hour": {
      "used_pct": 28.0,
      "resets_at": "2026-12-06T23:00:00+00:00"
@@ -545,7 +545,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 36,
+    "issues_complete": 38,
     "market_reports": 69,
     "quotes": 763
    },
@@ -580,7 +580,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 82,
+    "issues_complete": 88,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -970,13 +970,6 @@
    "stale": false
   },
   {
-   "task_id": "M00231",
-   "type": "map_edges",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-06T19:47:11.070868+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720312e1_p01",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -1006,6 +999,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "M00231",
+   "type": "map_edges",
+   "who": "Lorenzo Ruffino",
+   "claimed_at": "2026-12-06T19:47:11.070868+00:00",
+   "done_at": "2026-12-06T20:01:32.685077+00:00",
+   "items": 26,
+   "tokens": 38100,
+   "usage": "",
+   "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 26 edges, 14 low confidence, schema ok. LEGEND MISMATCH (all Maine tiles): the Maine sheet legend shows only Concrete, Through Routes and Other Thoroughfares; Through Routes (heavy solid line) has no class in map_edges.md, so those edges have surface 'unclear', low confidence. Please add a class "
+  },
   {
    "task_id": "M00229",
    "type": "map_edges",
@@ -1544,17 +1548,6 @@
    "tokens": 106904,
    "usage": "",
    "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 4 reports/25 quotations. s01: gold 113 7/8 (7 partly) + Philadelphia Markets (8 q, units not printed). s04: Franklin Loan premium sale (prose) + Robinson Stocks, Gold (very blurred: 11 of 16 prices null). Bond label blurred, worker wrote '5-20s' with note 'looks like 7-20' (other tasks of this paper kept '7-20"
-  },
-  {
-   "task_id": "MT_sn84020594_18721211e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:01:01.584423+00:00",
-   "done_at": "2026-12-06T18:03:36.406404+00:00",
-   "items": 81,
-   "tokens": 126820,
-   "usage": "",
-   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 5 reports/81 quotations. s01 Philadelphia Markets Dec 11 (17 q; 'Lard $8@14' clearly printed, likely misprint, kept; Western red '$1 80@1.83'; unitless prices by convention). s02 gold close '112 1/?' null. s04 Stocks, Gold (14 q; 8 rows partly - blurred fractions; UP 88 1/4 suspicious vs ~38; '7-20s 1862' as p"
   }
  ],
  "released": [
