@@ -1,0 +1,224 @@
+{
+ "tile_id": "c26_maryland_delaware_r1c3",
+ "map_id": "clason1926_maryland_delaware",
+ "model": "claude-opus",
+ "reading": "Legend crop shows only three road classes: Paved Roads (solid) -> paved, Macadam & Gravel (dashed) -> graveled, Other Thoroughfares (double thin) -> other_thoroughfare. Concrete, hard_surfaced and improved are not drawn on this map. Crowded areas around Emmitsburg/Thurmont/Motters/Graceham and Keymar were left out because the connections and mileages could not be resolved.",
+ "places": [
+  "Shippensburg",
+  "Bendersville",
+  "Gettysburg",
+  "York Sprs.",
+  "Dover",
+  "Abbottstown",
+  "Hanover",
+  "Waynesboro",
+  "Highfield",
+  "State Sanatorium",
+  "Sabillasville",
+  "Emmitsburg",
+  "Gettysburg Battlefield",
+  "Motters",
+  "Smithsburg",
+  "Cavetown",
+  "Thurmont",
+  "Graceham",
+  "Keymar",
+  "Middleburg",
+  "Littlestown",
+  "Silver Run",
+  "Union Mills",
+  "Taneytown",
+  "Uniontown",
+  "Manchester"
+ ],
+ "edges": [
+  {
+   "a": "Chambersburg",
+   "b": "Gettysburg",
+   "miles": 24,
+   "surface": "paved",
+   "route_marker": "43",
+   "confidence": "low",
+   "note": "Chambersburg name truncated at tile edge ('hambersburg'); its dot is outside the tile."
+  },
+  {
+   "a": "Bendersville",
+   "b": "Gettysburg",
+   "miles": 10,
+   "surface": "mixed",
+   "route_marker": "41",
+   "confidence": "low",
+   "note": "Short graveled (dashed) piece just south of Bendersville, then solid paved to Gettysburg."
+  },
+  {
+   "a": "Gettysburg",
+   "b": "York Sprs.",
+   "miles": 14,
+   "surface": "paved",
+   "route_marker": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "Gettysburg",
+   "b": "Abbottstown",
+   "miles": 12,
+   "surface": "graveled",
+   "route_marker": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "York Sprs.",
+   "b": "Abbottstown",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Line joins the Gettysburg-Abbottstown road at an unmarked junction just west of Abbottstown; '10' printed on the York Sprs. arm and '2' near the junction, so total mileage not stated."
+  },
+  {
+   "a": "Abbottstown",
+   "b": "Hanover",
+   "miles": 6,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gettysburg",
+   "b": "Littlestown",
+   "miles": 9,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gettysburg",
+   "b": "Gettysburg Battlefield",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Battlefield is on a short spur from a junction just south of Gettysburg; '1' printed on each piece."
+  },
+  {
+   "a": "Gettysburg",
+   "b": "Emmitsburg",
+   "miles": 11,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Short graveled piece from Gettysburg to the junction south of town, then paved to Emmitsburg."
+  },
+  {
+   "a": "Emmitsburg",
+   "b": "Taneytown",
+   "miles": 8,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Littlestown",
+   "b": "Hanover",
+   "miles": 6,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hanover",
+   "b": "Manchester",
+   "miles": 11,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Littlestown",
+   "b": "Silver Run",
+   "miles": 4,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Silver Run",
+   "b": "Union Mills",
+   "miles": 2,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Union Mills",
+   "b": "Westminster",
+   "miles": 7,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Westminster label cut at bottom edge."
+  },
+  {
+   "a": "Manchester",
+   "b": "Westminster",
+   "miles": 9,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Westminster label cut at bottom edge."
+  },
+  {
+   "a": "Taneytown",
+   "b": "Westminster",
+   "miles": 12,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Westminster label cut at bottom edge."
+  },
+  {
+   "a": "Manchester",
+   "b": "Lineboro",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Lineboro label truncated at tile edge."
+  },
+  {
+   "a": "Manchester",
+   "b": "Hampstead",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Hampstead label truncated; no mileage seen on this segment."
+  },
+  {
+   "a": "Waynesboro",
+   "b": "Smithsburg",
+   "miles": 8,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Waynesboro",
+   "b": "Highfield",
+   "miles": 6,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Graveled from Waynesboro, then double-line other thoroughfare near Highfield; Highfield's dot position uncertain."
+  },
+  {
+   "a": "Sabillasville",
+   "b": "Thurmont",
+   "miles": 7,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Graveled line meets a junction just north of Thurmont; short solid piece to Thurmont dot."
+  }
+ ]
+}

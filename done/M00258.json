@@ -1,0 +1,23 @@
+{
+ "task_id": "M00258",
+ "type": "map_edges",
+ "who": "Lorenzo Ruffino",
+ "claimed_at": "2026-12-06T20:34:20.824836+00:00",
+ "done_at": "2026-12-06T20:36:24.571586+00:00",
+ "session": "c5b326dd-5300-5632-845d-f050296ddcb3",
+ "main_commit": "c7ec743dc2bb0ae5814225dd3e46a3f33e2c7bc5",
+ "items": 22,
+ "tokens": 40515,
+ "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 22 edges, 12 low confidence, schema ok.  Did not run run_shard.py finish (it edits the manifest for pushing to claude/maps); submitted via queue.py only. Legend shows only Paved, Graveled, Other thoroughfares. Crowded Emmitsburg/Thurmont/Motters/Keymar area left out (connections not legible): recall gap there.",
+ "limits": {
+  "at": "2026-12-06T20:36:26.742621+00:00",
+  "five_hour": {
+   "used_pct": 33.0,
+   "resets_at": "2026-12-06T23:00:00+00:00"
+  },
+  "seven_day": {
+   "used_pct": 84.0,
+   "resets_at": "2026-12-07T11:00:00+00:00"
+  }
+ }
+}
