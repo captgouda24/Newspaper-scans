@@ -10,7 +10,7 @@ Generated 2026-12-06 22:55 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 23311 | 0 | 0 | 1 | 0 | 4 |
+| market_local | 23310 | 0 | 0 | 2 | 0 | 4 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 1 | 3 | 4761 | 0 min ago |  | 86% | 2026-12-11 14:00 | 16 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 2 | 3 | 4761 | 0 min ago |  | 86% | 2026-12-11 14:00 | 16 min ago |
 | Ame | 2026-12-06 22:41 | dun_refbook_pages: pass | 0 | 21 | 24541 | 9 min ago | 37% | 49% | 2026-12-08 19:00 | 9 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 104 min ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 107 min ago | 35% | 85% | 2026-12-07 11:00 | 107 min ago |
@@ -40,7 +40,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot G |  |  | 0 | 2 | 50 | 28.6 h ago |  |  |  |  |
 | Claude pilot J |  |  | 0 | 1 | 25 | 28.6 h ago |  |  |  |  |
 | Claude pilot I |  |  | 0 | 1 | 25 | 28.6 h ago |  |  |  |  |
-| Claude pilot C |  |  | 0 | 2 | 50 | 28.7 h ago |  |  |  |  |
+| Claude pilot C |  |  | 0 | 2 | 50 | 28.8 h ago |  |  |  |  |
 | Claude pilot F |  |  | 0 | 2 | 50 | 28.9 h ago |  |  |  |  |
 | Claude pilot D |  |  | 0 | 2 | 50 | 28.9 h ago |  |  |  |  |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 29.2 h ago |  |  |  |  |
@@ -50,6 +50,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| ML_sn84027239_18700112e1 | market_local | Claude (owner session) | 2026-12-06 22:55 | 0 min |
 | ML_sn85038145_18700113e1 | market_local | Claude (owner session) | 2026-12-06 22:55 | 0 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 15.8 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 15.8 h |
@@ -57,7 +58,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 15.8 h |
 | MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 15.8 h |
 | MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 15.9 h |
-| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 18.2 h |
+| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 18.3 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 18.3 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 18.3 h |
 | AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 18.3 h |
