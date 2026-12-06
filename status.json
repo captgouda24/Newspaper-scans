@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:48:16.457591+00:00",
+ "generated": "2026-12-06T06:49:28.612911+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,9 +29,9 @@
    "ready": 2642288,
    "held": 0,
    "pilot": 0,
-   "claimed": 6,
+   "claimed": 5,
    "stale": 0,
-   "done": 4
+   "done": 5
   }
  },
  "issues": {
@@ -60,7 +60,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -158,7 +158,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 3,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -188,7 +188,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -248,7 +248,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -316,7 +316,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -406,34 +406,34 @@
    "who": "David Gringras",
    "units": {
     "issues_touched": 30,
-    "pages": 92,
+    "pages": 95,
     "ads": 3694,
     "items": 11897,
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 20,
-    "market_reports": 15,
-    "quotes": 126
+    "issues_complete": 12,
+    "market_reports": 17,
+    "quotes": 158
    },
    "checked": "2026-12-06T05:11:03.863368+00:00",
    "calib": [],
-   "done": 52,
-   "items": 3820,
-   "last": "2026-12-06T06:48:15.691600+00:00",
-   "open": 6,
+   "done": 53,
+   "items": 3852,
+   "last": "2026-12-06T06:49:27.944685+00:00",
+   "open": 5,
    "by_type": {
     "ads_page": {
      "tasks": 48,
      "items": 3694
     },
     "market_tables": {
-     "tasks": 4,
-     "items": 126
+     "tasks": 5,
+     "items": 158
     }
    },
-   "done_24h": 52,
-   "done_7d": 52,
+   "done_24h": 53,
+   "done_7d": 53,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -446,7 +446,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 12,
     "market_reports": 0,
     "quotes": 0
    },
@@ -776,13 +776,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84020594_18720413e1",
-   "type": "market_tables",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T06:40:25.987287+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84026822_18700929e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -854,6 +847,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84020594_18720413e1",
+   "type": "market_tables",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T06:40:25.987287+00:00",
+   "done_at": "2026-12-06T06:49:27.944685+00:00",
+   "items": 32,
+   "tokens": 123594,
+   "usage": "",
+   "notes": "2 reports: p1 Philadelphia markets (prose), p4 Wilmington stocks/gold table. Several small-type p4 fractions marked partly; C&NW Com '80 ?/8' null; Union Pacific 91 kept as printed with note (looks high for the stock; may be bonds). Usage meter about 20% plan-wide (as read by the collaborator, other sessions running)."
+  },
   {
    "task_id": "MT_sn84020594_18720129e1",
    "type": "market_tables",
@@ -1392,17 +1396,6 @@
    "tokens": 423129,
    "usage": "",
    "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers (left/right half at x=0.5 by ad centre), merged/renumbered by coordinator; column counts match; coordinator checked middle-column coverage for gaps. Validator 0 errors, 6 warnings (3 no-item notices; insurance statement totals with space-separated digits, checked at zoom). p3 col1: 15 of "
-  },
-  {
-   "task_id": "AP_sn84026822_18700203e1_p01",
-   "type": "ads_page",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T04:36:27.149337+00:00",
-   "done_at": "2026-12-06T04:42:30.760787+00:00",
-   "items": 28,
-   "tokens": 320784,
-   "usage": "",
-   "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers (left/right half at x=0.5 by ad centre), merged/renumbered by coordinator; column counts match. Validator 0 errors 0 warnings. p1 almost all news: 1 reading notice (Central Iowa Bonds); doubtful items left out (quoted 'Advertise.' local, Phila boot & shoe trade item, W&R RR ticket office "
   }
  ],
  "released": [

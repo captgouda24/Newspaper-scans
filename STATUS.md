@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 06:48 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 06:49 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,16 +9,16 @@ Generated 2026-12-06 06:48 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 5 | 0 | 109 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
-| market_tables | 2642288 | 0 | 0 | 6 | 0 | 4 |
+| market_tables | 2642288 | 0 | 0 | 5 | 0 | 5 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 6 | 52 | 3820 | 0 min ago |
-| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 11 min ago |
-| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 23 min ago |
-| Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 99 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 5 | 53 | 3852 | 0 min ago |
+| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 13 min ago |
+| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 24 min ago |
+| Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 100 min ago |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 2.0 h ago |
 | Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 2.1 h ago |
 | Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 2.7 h ago |
@@ -33,7 +33,7 @@ Generated 2026-12-06 06:48 UTC, after the latest queue action. It updates whenev
 | Claude pilot G |  |  | 0 | 2 | 50 | 12.5 h ago |
 | Claude pilot J |  |  | 0 | 1 | 25 | 12.5 h ago |
 | Claude pilot I |  |  | 0 | 1 | 25 | 12.5 h ago |
-| Claude pilot C |  |  | 0 | 2 | 50 | 12.6 h ago |
+| Claude pilot C |  |  | 0 | 2 | 50 | 12.7 h ago |
 | Claude pilot F |  |  | 0 | 2 | 50 | 12.8 h ago |
 | Claude pilot D |  |  | 0 | 2 | 50 | 12.8 h ago |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 13.1 h ago |
@@ -43,15 +43,14 @@ Generated 2026-12-06 06:48 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| MT_sn84020594_18720306e1 | market_tables | David Gringras | 2026-12-06 06:48 | 0 min |
-| MT_sn84026837_18720412e1 | market_tables | David Gringras | 2026-12-06 06:48 | 0 min |
-| MT_sn84026822_18700929e1 | market_tables | David Gringras | 2026-12-06 06:48 | 0 min |
-| MT_sn84020594_18720315e1 | market_tables | David Gringras | 2026-12-06 06:48 | 0 min |
-| MT_sn84026836_18711117e1 | market_tables | David Gringras | 2026-12-06 06:47 | 0 min |
-| MT_sn84020594_18720413e1 | market_tables | David Gringras | 2026-12-06 06:40 | 8 min |
-| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.1 h |
-| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.1 h |
-| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.1 h |
+| MT_sn84020594_18720306e1 | market_tables | David Gringras | 2026-12-06 06:48 | 1 min |
+| MT_sn84026837_18720412e1 | market_tables | David Gringras | 2026-12-06 06:48 | 1 min |
+| MT_sn84026822_18700929e1 | market_tables | David Gringras | 2026-12-06 06:48 | 1 min |
+| MT_sn84020594_18720315e1 | market_tables | David Gringras | 2026-12-06 06:48 | 1 min |
+| MT_sn84026836_18711117e1 | market_tables | David Gringras | 2026-12-06 06:47 | 1 min |
+| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.2 h |
+| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.2 h |
+| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.2 h |
 | AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 2.2 h |
 | AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 2.7 h |
 | Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 2.7 h |
@@ -60,6 +59,7 @@ Generated 2026-12-06 06:48 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| MT_sn84020594_18720413e1 | market_tables | David Gringras | 2026-12-06 06:49 | 9 min |  | 2 reports: p1 Philadelphia markets (prose), p4 Wilmington stocks/gold table. Several small-type p4 fractions marked partly; C&NW Com '80 ... |
 | MT_sn84020594_18720129e1 | market_tables | David Gringras | 2026-12-06 06:47 | 8 min |  | 5 reports. Philadelphia hogs '$?.25@7' damaged digit, null; several p4 Wilmington securities fractions (gold, U.S. 81 6's, one 5-20s 1865... |
 | MT_sn84020594_18720226e1 | market_tables | David Gringras | 2026-12-06 06:47 | 8 min |  | 4 reports. p4: U.S. 81 6's '11? 1/4' and Reading R.R. '?7-' have unclear digits (numbers null); gold premium 110 3/4 and 5-20s 1868 112 1... |
 | MT_sn84020594_18720119e1 | market_tables | David Gringras | 2026-12-06 06:46 | 6 min |  | 4 reports. p4 R. R. Robinson & Co. Wilmington stocks/gold table blurry: 7 bond fractions '?' with null numbers; Union Pacifics line has n... |
@@ -84,7 +84,6 @@ Generated 2026-12-06 06:48 UTC, after the latest queue action. It updates whenev
 | AP_sn84020594_18720502e1_p03 | ads_page | David Gringras | 2026-12-06 05:54 | 29 min |  | s03 (88 ads): no page number; some col 1-4 line ends clipped, completed from context; book-agent earnings recorded as priced items (a009,... |
 | AP_sn84020594_18720502e1_p01 | ads_page | David Gringras | 2026-12-06 05:46 | 26 min |  | s01 (42 ads): printed p1, Thu May 2 1872, Vol. VII No. 1729; M. M. Child mortgage range top $3,500 or $8,500, high left null; quilt and m... |
 | AP_sn84020594_18720226e1_p01 | ads_page | David Gringras | 2026-12-06 05:41 | 21 min |  | s01 (41 ads): printed p1, Mon Feb 26 1872, Vol. VII No. 1672; five col 1 locals and Good Words/Sunday Magazine notice recorded as possibl... |
-| AP_sn84020594_18720325e1_p03 | ads_page | David Gringras | 2026-12-06 05:36 | 18 min |  | s03 (78 ads): all-ad page, 7 cols, no printed page number; damaged price digits left null (organs, corsets, chemise, Dr. Sage); Mason & H... |
 
 ## Recently released (latest 10)
 
