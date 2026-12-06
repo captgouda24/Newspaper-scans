@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T15:39:52.254058+00:00",
+ "generated": "2026-12-06T15:42:22.436757+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642264,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 27
+   "done": 28
   }
  },
  "issues": {
-  "issues": 54,
-  "pages": 254,
+  "issues": 55,
+  "pages": 258,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -103,7 +103,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -235,7 +235,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -266,7 +266,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -367,7 +367,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -466,7 +466,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 27,
+    "issues_complete": 38,
     "market_reports": 69,
     "quotes": 763
    },
@@ -494,40 +494,40 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 18,
-    "pages": 45,
+    "issues_touched": 19,
+    "pages": 49,
     "ads": 2130,
     "items": 6695,
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 15,
-    "market_reports": 6,
-    "quotes": 102
+    "issues_complete": 10,
+    "market_reports": 8,
+    "quotes": 124
    },
    "checked": "2026-12-06T15:33:38.318441+00:00",
    "calib": [],
-   "done": 22,
-   "items": 2232,
-   "last": "2026-12-06T15:39:51.627603+00:00",
-   "open": 1,
+   "done": 23,
+   "items": 2254,
+   "last": "2026-12-06T15:42:18.299325+00:00",
+   "open": 0,
    "by_type": {
     "ads_page": {
      "tasks": 20,
      "items": 2130
     },
     "market_tables": {
-     "tasks": 2,
-     "items": 102
+     "tasks": 3,
+     "items": 124
     }
    },
-   "done_24h": 22,
-   "done_7d": 22,
+   "done_24h": 23,
+   "done_7d": 23,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T15:39:46.302607+00:00",
+    "at": "2026-12-06T15:42:21.736586+00:00",
     "five_hour": {
-     "used_pct": 3.0,
+     "used_pct": 4.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
@@ -884,13 +884,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026837_18720706e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T15:39:51.627603+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720207e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -962,6 +955,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026837_18720706e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T15:39:51.627603+00:00",
+   "done_at": "2026-12-06T15:42:18.299325+00:00",
+   "items": 22,
+   "tokens": 92200,
+   "usage": "",
+   "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. Reports only on p4 (m001 securities, m002 wholesale prices). Blotted fractions: 5 prices with null numbers (US 6s '117 1/?', 5-20s 1864 '1?4 5/8', Currency 6s '1?4 ?/?', NY Central Scrip '97 1/?', Wheat '$2 1?'); 6 marked partly (5-20s 1865 115 5/8, 1867 115 1/4, NY Central 97 3/4, Reading "
+  },
   {
    "task_id": "MT_sn84026836_18720312e1",
    "type": "market_tables",
@@ -1500,17 +1504,6 @@
    "tokens": 309874,
    "usage": "",
    "notes": "s01 (19 ads): front page, Fri Apr 12 1872, Vol. LXXXII No. 11; cols 1-2 no ads; two Butler book prices and tail of National Life capital figure too faint (null); Pusey & Rice ice notice possible reading notice. s02 (30 ads): no page number or date; col 5 ink blots and torn lower right corner, three advertiser names partly legible and C. I. Bush ad partly lost; two F. L. Frank prices null; Delaware"
-  },
-  {
-   "task_id": "AP_sn84020594_18720502e1_p03",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T05:25:44.416156+00:00",
-   "done_at": "2026-12-06T05:54:58.375128+00:00",
-   "items": 207,
-   "tokens": 391325,
-   "usage": "",
-   "notes": "s03 (88 ads): no page number; some col 1-4 line ends clipped, completed from context; book-agent earnings recorded as priced items (a009, a011, a075); Anchor Line steerage '$28.9' and one agent rate '$?0' left null; a088 'Delaware Tribune' line doubtful; $1,500 organ price checked at zoom (same Mason & Hamlin ad as 1872-03-25 p3). s04 (119 ads): no page number, financial column dated May 2 1872; b"
   }
  ],
  "released": [

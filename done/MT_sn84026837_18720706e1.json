@@ -1,0 +1,23 @@
+{
+ "task_id": "MT_sn84026837_18720706e1",
+ "type": "market_tables",
+ "who": "Nathan Nguyen",
+ "claimed_at": "2026-12-06T15:39:51.627603+00:00",
+ "done_at": "2026-12-06T15:42:18.299325+00:00",
+ "session": "0baa98a5-2db3-5791-9997-5cb2bd968dfb",
+ "main_commit": "cc6506a106de1622fb650d154592947f6e02fb71",
+ "items": 22,
+ "tokens": 92200,
+ "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. Reports only on p4 (m001 securities, m002 wholesale prices). Blotted fractions: 5 prices with null numbers (US 6s '117 1/?', 5-20s 1864 '1?4 5/8', Currency 6s '1?4 ?/?', NY Central Scrip '97 1/?', Wheat '$2 1?'); 6 marked partly (5-20s 1865 115 5/8, 1867 115 1/4, NY Central 97 3/4, Reading 58 3/4, Corn 70c, US 6s year 188?). p1 banker's bond ad treated as ad. p1-p3 no reports.",
+ "limits": {
+  "at": "2026-12-06T15:42:21.736586+00:00",
+  "five_hour": {
+   "used_pct": 4.0,
+   "resets_at": "2026-12-06T19:30:00+00:00"
+  },
+  "seven_day": {
+   "used_pct": 13.0,
+   "resets_at": "2026-12-09T18:00:00+00:00"
+  }
+ }
+}
