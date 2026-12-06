@@ -30,7 +30,7 @@ Calibration: a task type with a gold set in work/gold/<type>/ (params.json, answ
 collaborator to transcribe that set and pass its scorer before claiming open tasks of that type. Results are recorded in
 calibration/<who>__<type>.json on the queue branch.
 """
-import argparse, csv, datetime as dt, json, os, random, re, shutil, subprocess, sys, urllib.error, urllib.request
+import argparse, collections, csv, datetime as dt, json, os, random, re, shutil, subprocess, sys, urllib.error, urllib.request
 from pathlib import Path
 
 REPO_URL = os.environ.get("QUEUE_REPO_URL", "https://github.com/captgouda24/Newspaper-scans.git")
@@ -151,11 +151,43 @@ def _source_tid(r, first, src=None):
     return base if int((src or {}).get("pages_per_task", 2)) == 0 else f"{base}_p{first:02d}"
 
 
+def _has_local(type_, tid):
+    d = read_json(WT / "results" / type_ / tid / "issue.json") or {}
+    return any(not r.get("distant") and r.get("rows") for r in d.get("reports", []))
+
+
+def era_status(src):
+    """For a source with "screen": true (market_local): each paper-era's sample issues (column screen=1) are read first.
+    Returns {era: "open" | "closed" | "pending"}: open as soon as one sample issue has a local market report;
+    closed once every sample issue is done without one; pending otherwise."""
+    pfx = src.get("id_prefix", "AP")
+    st, left = {}, collections.Counter()
+    for r in _source_rows(src):
+        if r.get("screen") != "1":
+            continue
+        e = r["era"]
+        tid = _source_tid(r, 1, src)
+        if st.get(e) == "open":
+            continue
+        if (WT / "done" / f"{tid}.json").exists():
+            if _has_local(src["type"], tid):
+                st[e] = "open"
+            else:
+                st.setdefault(e, "closed")
+        else:
+            left[e] += 1
+            st[e] = "pending"
+    return {e: ("open" if v == "open" else ("pending" if left[e] else "closed")) for e, v in st.items()}
+
+
 def source_candidates(src, taken, done_ids, k):
     """The first k tasks in the source's order that nobody has claimed or finished. A replicate (<id>_R, a second
     reading for accuracy checks) is offered for every Nth finished task."""
     out, n, every = [], int(src.get("pages_per_task", 2)), int(src.get("replicate_every", 0))
+    eras = era_status(src) if src.get("screen") else None
     for r in _source_rows(src):
+        if eras is not None and r.get("screen") == "0" and eras.get(r.get("era")) != "open":
+            continue   # this paper-era's sample has not shown a local market (yet, or ever): don't read the rest
         npg = int(r["n_pages"])
         step = n if n > 0 else max(npg, 1)   # pages_per_task 0 = the whole issue in one task
         for first in range(1, npg + 1, step):
@@ -376,7 +408,23 @@ def local_market_progress(done):
         if loc:
             with_local += 1; papers_local.add(tid.split("_")[1] if tid.count("_") >= 2 else tid)
         rows += k
-    return {"issues_total": int(src.get("n_tasks", 0)), "issues_quarterly": int(src.get("n_quarterly", 0)),
+    scr = {}
+    if src.get("screen"):
+        try:
+            eras = era_status(src)
+            st = collections.Counter(eras.values())
+            n_scr = n_scr_done = skipped = 0
+            for r in _source_rows(src):
+                if r.get("screen") == "1":
+                    n_scr += 1
+                    n_scr_done += (WT / "done" / f"{_source_tid(r, 1, src)}.json").exists()
+                elif eras.get(r.get("era")) == "closed":
+                    skipped += 1
+            scr = {"screen_total": n_scr, "screen_done": n_scr_done, "eras_total": len(eras), "eras_open": st["open"],
+                   "eras_closed": st["closed"], "issues_skipped": skipped}
+        except Exception as e:  # progress must never break claim/done
+            scr = {"screen_error": str(e)[:200]}
+    return {**scr, "issues_total": int(src.get("n_tasks", 0)), "issues_quarterly": int(src.get("n_quarterly", 0)),
             "issues_done": n_done, "issues_with_local": with_local, "price_rows": rows,
             "papers_total": int(src.get("n_papers", 0)), "papers_seen": len(papers), "papers_with_local": len(papers_local)}
 
