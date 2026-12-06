@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 23:55 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 23:56 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -10,7 +10,7 @@ Generated 2026-12-06 23:55 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2353879 | 0 | 0 | 32 | 0 | 42 |
+| market_local | 2353879 | 0 | 0 | 31 | 0 | 43 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,9 +19,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 20 | 41 | 25156 | 0 min ago | 0% | 52% | 2026-12-08 19:00 | 0 min ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 12 | 21 | 4954 | 1 min ago |  | 86% | 2026-12-11 14:00 | 22 min ago |
-| Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 2.7 h ago |  |  |  |  |
+| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 19 | 42 | 25156 | 0 min ago | 1% | 52% | 2026-12-08 19:00 | 0 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 12 | 21 | 4954 | 2 min ago |  | 86% | 2026-12-11 14:00 | 22 min ago |
+| Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 2.8 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 2.8 h ago | 35% | 85% | 2026-12-07 11:00 | 2.8 h ago |
 | Nathan Nguyen | 2026-12-06 23:33 |  | 0 | 100 | 4631 | 4.8 h ago | 81% | 24% | 2026-12-09 18:00 | 4.8 h ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 7.5 h ago | 43% | 16% | 2026-12-11 16:00 | 7.5 h ago |
@@ -29,7 +29,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 16.8 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 17.3 h ago |  |  |  |  |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 17.5 h ago |  |  |  |  |
-| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 19.1 h ago |  |  |  |  |
+| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 19.2 h ago |  |  |  |  |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 19.8 h ago |  |  |  |  |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 20.8 h ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 27.0 h ago |  |  |  |  |
@@ -50,38 +50,37 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn83035595_18701230e1 | market_local | Ame | 2026-12-06 23:55 | 0 min |
-| ML_sn85025947_18701124e1 | market_local | Ame | 2026-12-06 23:55 | 0 min |
-| ML_sn82015486_18701124e1 | market_local | Ame | 2026-12-06 23:55 | 0 min |
-| ML_sn84028490_18701021e1 | market_local | Ame | 2026-12-06 23:55 | 0 min |
-| ML_sn86079037_18700831e1 | market_local | Ame | 2026-12-06 23:55 | 0 min |
-| ML_sn84027183_18700830e1 | market_local | Ame | 2026-12-06 23:55 | 0 min |
-| ML_sn87075001_18700826e1 | market_local | Ame | 2026-12-06 23:55 | 0 min |
-| ML_sn83035595_18700826e1 | market_local | Ame | 2026-12-06 23:55 | 0 min |
-| ML_sn87058333_18700825e1 | market_local | Ame | 2026-12-06 23:55 | 0 min |
-| ML_sn85034457_18700526e1 | market_local | Ame | 2026-12-06 23:55 | 0 min |
-| ML_sn85025947_18700526e1 | market_local | Ame | 2026-12-06 23:55 | 0 min |
-| ML_sn84024207_18700526e1 | market_local | Ame | 2026-12-06 23:55 | 0 min |
-| ML_sn83035174_18700525e1 | market_local | Ame | 2026-12-06 23:55 | 0 min |
-| ML_sn85038229_18700715e1 | market_local | Ame | 2026-12-06 23:55 | 0 min |
-| ML_sn85038121_18700421e1 | market_local | Ame | 2026-12-06 23:55 | 0 min |
-| ML_sn84028490_18700420e1 | market_local | Ame | 2026-12-06 23:55 | 0 min |
-| ML_sn84028385_18700713e1 | market_local | Ame | 2026-12-06 23:55 | 0 min |
-| ML_sn84027329_18700414e1 | market_local | Ame | 2026-12-06 23:55 | 0 min |
-| ML_sn83035595_18700415e1 | market_local | Ame | 2026-12-06 23:55 | 0 min |
-| ML_sn82015486_18700113e1 | market_local | Ame | 2026-12-06 23:55 | 0 min |
-| ML_sn84027239_18700727e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
-| ML_sn84027239_18700720e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
-| ML_sn83035216_18700528e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
-| ML_sn84028385_18700525e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
-| ML_sn84027239_18700525e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
-| ML_sn84024207_18700224e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
-| ML_sn85038222_18700414e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
-| ML_sn85026309_18700525e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
-| ML_sn84028490_18700713e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
-| ML_sn84027352_18700818e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
-| ML_sn84024207_18700512e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
-| ML_sn83035174_18700119e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
+| ML_sn83035595_18701230e1 | market_local | Ame | 2026-12-06 23:55 | 1 min |
+| ML_sn85025947_18701124e1 | market_local | Ame | 2026-12-06 23:55 | 1 min |
+| ML_sn82015486_18701124e1 | market_local | Ame | 2026-12-06 23:55 | 1 min |
+| ML_sn84028490_18701021e1 | market_local | Ame | 2026-12-06 23:55 | 1 min |
+| ML_sn86079037_18700831e1 | market_local | Ame | 2026-12-06 23:55 | 1 min |
+| ML_sn84027183_18700830e1 | market_local | Ame | 2026-12-06 23:55 | 1 min |
+| ML_sn87075001_18700826e1 | market_local | Ame | 2026-12-06 23:55 | 1 min |
+| ML_sn83035595_18700826e1 | market_local | Ame | 2026-12-06 23:55 | 1 min |
+| ML_sn87058333_18700825e1 | market_local | Ame | 2026-12-06 23:55 | 1 min |
+| ML_sn85034457_18700526e1 | market_local | Ame | 2026-12-06 23:55 | 1 min |
+| ML_sn85025947_18700526e1 | market_local | Ame | 2026-12-06 23:55 | 1 min |
+| ML_sn84024207_18700526e1 | market_local | Ame | 2026-12-06 23:55 | 1 min |
+| ML_sn85038229_18700715e1 | market_local | Ame | 2026-12-06 23:55 | 1 min |
+| ML_sn85038121_18700421e1 | market_local | Ame | 2026-12-06 23:55 | 1 min |
+| ML_sn84028490_18700420e1 | market_local | Ame | 2026-12-06 23:55 | 1 min |
+| ML_sn84028385_18700713e1 | market_local | Ame | 2026-12-06 23:55 | 1 min |
+| ML_sn84027329_18700414e1 | market_local | Ame | 2026-12-06 23:55 | 1 min |
+| ML_sn83035595_18700415e1 | market_local | Ame | 2026-12-06 23:55 | 1 min |
+| ML_sn82015486_18700113e1 | market_local | Ame | 2026-12-06 23:55 | 1 min |
+| ML_sn84027239_18700727e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 2 min |
+| ML_sn84027239_18700720e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 2 min |
+| ML_sn83035216_18700528e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 2 min |
+| ML_sn84028385_18700525e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 2 min |
+| ML_sn84027239_18700525e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 2 min |
+| ML_sn84024207_18700224e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 2 min |
+| ML_sn85038222_18700414e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 2 min |
+| ML_sn85026309_18700525e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 2 min |
+| ML_sn84028490_18700713e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 2 min |
+| ML_sn84027352_18700818e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 2 min |
+| ML_sn84024207_18700512e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 2 min |
+| ML_sn83035174_18700119e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 2 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 16.8 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 16.8 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 16.8 h |
@@ -97,6 +96,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn83035174_18700525e1 | market_local | Ame | 2026-12-06 23:56 | 1 min | 53% → 53% | 0 regions: nothing to read (prelocate_batch); model Opus 5.5; budget: until queue empty/stop/usage low; usage 53%->53% (prelocate only, n... |
 | ML_sn84027329_18700113e1 | market_local | Ame | 2026-12-06 23:55 | 49 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local; 1 distant; usage 49%->53% (batch of 17 read issues) |
 | ML_sn87076794_18700114e1 | market_local | Ame | 2026-12-06 23:54 | 47 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 4 regions; 2 local; 6 distant; usage 49%->53% (batch of 17 read issues) |
 | ML_sn85026309_18700112e1 | market_local | Ame | 2026-12-06 23:54 | 48 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local (Urbana, corrected by S. L. P. Stone); unclear digits marked... |
@@ -121,7 +121,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83035174_18700713e1 | market_local | Claude (owner session) | 2026-12-06 23:32 | 1 min |  | 0 regions: nothing to read (feeder); owner live test of feeder |
 | ML_sn85038115_18700712e1_R | market_local | Claude (owner session) | 2026-12-06 23:32 | 1 min |  | 0 regions: nothing to read (feeder); owner live test of feeder |
 | ML_sn87076794_18700415e1 | market_local | Claude (owner session) | 2026-12-06 23:32 | 4 min |  | 3 regions; reader 3 min; width 8; feeder; owner live test of feeder |
-| ML_sn83035595_18700114e1 | market_local | Claude (owner session) | 2026-12-06 23:31 | 4 min |  | 4 regions; reader 3 min; width 8; feeder; owner live test of feeder |
 
 ## Recently released (latest 10)
 
