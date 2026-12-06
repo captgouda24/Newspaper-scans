@@ -1,0 +1,345 @@
+{
+ "tile_id": "c26_maine_r6c2",
+ "map_id": "clason1926_maine",
+ "model": "claude-opus",
+ "reading": "Legend crop is complete but shows only Concrete Roads, Through Routes, Other Thoroughfares, Road Distances; Paved/Hard surfaced/Graveled/Improved do not appear. Through Routes (heavy solid) has no matching class, so those edges are surface 'unclear' and low confidence.",
+ "places": [
+  "Hallowell",
+  "Monmouth",
+  "Gardiner",
+  "Randolph",
+  "S. Gardiner",
+  "E. Pittston",
+  "Nat'l Soldiers Home",
+  "Coopers Mills",
+  "N. Whitefield",
+  "Whitefield",
+  "Jefferson",
+  "Richmond Cor.",
+  "Richmond",
+  "W. Bowdoin",
+  "Bowdoinham",
+  "Topsham",
+  "Brunswick",
+  "Bath",
+  "Woolwich",
+  "Wicasset",
+  "Newcastle",
+  "Nobleboro",
+  "Damariscotta",
+  "Bristol",
+  "Boothbay",
+  "Boothbay Harbor",
+  "E. Boothbay",
+  "S. Bristol",
+  "New Harbor",
+  "Round Pond",
+  "Georgetown",
+  "Orrs Id.",
+  "Bailey",
+  "Appleton",
+  "Union",
+  "S. Union",
+  "Warren",
+  "Waldoboro",
+  "Thomaston",
+  "S. Thomaston",
+  "Rockland",
+  "Rockport",
+  "Camden",
+  "Lincolnville",
+  "Friendship",
+  "Tenants Hbr.",
+  "Port Clyde"
+ ],
+ "edges": [
+  {
+   "a": "Hallowell",
+   "b": "Gardiner",
+   "miles": 3,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "short segment beside river; concrete dash pattern visible but crowded"
+  },
+  {
+   "a": "Randolph",
+   "b": "Richmond Cor.",
+   "miles": 11,
+   "surface": "unclear",
+   "route_marker": "INT. TR.",
+   "confidence": "low",
+   "note": "drawn as legend 'Through Routes' (heavy solid line); this legend has no matching class in classes=; heavy line meets the lower circle (Randolph) of the Gardiner/Randolph pair"
+  },
+  {
+   "a": "Richmond Cor.",
+   "b": "Richmond",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "drawn as legend 'Through Routes' (heavy solid line); this legend has no matching class in classes="
+  },
+  {
+   "a": "Richmond Cor.",
+   "b": "Bowdoinham",
+   "miles": 7,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "drawn as legend 'Through Routes' (heavy solid line); this legend has no matching class in classes="
+  },
+  {
+   "a": "S. Gardiner",
+   "b": "Richmond",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "S. Gardiner",
+   "b": "Wicasset",
+   "miles": 14,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "W. Bowdoin",
+   "b": "Bowdoinham",
+   "miles": 8,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bowdoinham",
+   "b": "Topsham",
+   "miles": 8,
+   "surface": "unclear",
+   "route_marker": "20",
+   "confidence": "low",
+   "note": "drawn as legend 'Through Routes' (heavy solid line); this legend has no matching class in classes="
+  },
+  {
+   "a": "Brunswick",
+   "b": "Bath",
+   "miles": 9,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "drawn as legend 'Through Routes' (heavy solid line); this legend has no matching class in classes=; Brunswick label cut at tile edge ('nswick')"
+  },
+  {
+   "a": "Bath",
+   "b": "Woolwich",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "drawn as legend 'Through Routes' (heavy solid line); this legend has no matching class in classes="
+  },
+  {
+   "a": "Woolwich",
+   "b": "Wicasset",
+   "miles": 10,
+   "surface": "unclear",
+   "route_marker": "Atlantic Hy",
+   "confidence": "low",
+   "note": "drawn as legend 'Through Routes' (heavy solid line); this legend has no matching class in classes=; '10' printed between this line and a parallel double line, attribution uncertain"
+  },
+  {
+   "a": "Wicasset",
+   "b": "Newcastle",
+   "miles": 9,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "drawn as legend 'Through Routes' (heavy solid line); this legend has no matching class in classes="
+  },
+  {
+   "a": "Damariscotta",
+   "b": "Nobleboro",
+   "miles": 3,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "drawn as legend 'Through Routes' (heavy solid line); this legend has no matching class in classes="
+  },
+  {
+   "a": "Nobleboro",
+   "b": "Waldoboro",
+   "miles": 8,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "drawn as legend 'Through Routes' (heavy solid line); this legend has no matching class in classes="
+  },
+  {
+   "a": "Waldoboro",
+   "b": "Thomaston",
+   "miles": 12,
+   "surface": "unclear",
+   "route_marker": "Atlantic Hy",
+   "confidence": "low",
+   "note": "drawn as legend 'Through Routes' (heavy solid line); this legend has no matching class in classes=; 'HY' printed on line"
+  },
+  {
+   "a": "Warren",
+   "b": "Thomaston",
+   "miles": 4,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Thomaston",
+   "b": "Rockland",
+   "miles": 4,
+   "surface": "unclear",
+   "route_marker": "1",
+   "confidence": "low",
+   "note": "drawn as legend 'Through Routes' (heavy solid line); this legend has no matching class in classes="
+  },
+  {
+   "a": "Coopers Mills",
+   "b": "Union",
+   "miles": 17,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "drawn as legend 'Through Routes' (heavy solid line); this legend has no matching class in classes="
+  },
+  {
+   "a": "Union",
+   "b": "Rockland",
+   "miles": 15,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "drawn as legend 'Through Routes' (heavy solid line); this legend has no matching class in classes="
+  },
+  {
+   "a": "Union",
+   "b": "S. Union",
+   "miles": 2,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "very short segment"
+  },
+  {
+   "a": "Rockland",
+   "b": "Rockport",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "drawn as legend 'Through Routes' (heavy solid line); this legend has no matching class in classes="
+  },
+  {
+   "a": "Camden",
+   "b": "Lincolnville",
+   "miles": 6,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "drawn as legend 'Through Routes' (heavy solid line); this legend has no matching class in classes=; Lincolnville at tile top edge"
+  },
+  {
+   "a": "Thomaston",
+   "b": "Tenants Hbr.",
+   "miles": 9,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "drawn as legend 'Through Routes' (heavy solid line); this legend has no matching class in classes="
+  },
+  {
+   "a": "Tenants Hbr.",
+   "b": "Port Clyde",
+   "miles": 4,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "drawn as legend 'Through Routes' (heavy solid line); this legend has no matching class in classes="
+  },
+  {
+   "a": "Thomaston",
+   "b": "S. Thomaston",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "short segment, no mileage legible"
+  },
+  {
+   "a": "Waldoboro",
+   "b": "Friendship",
+   "miles": 10,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Jefferson",
+   "b": "Waldoboro",
+   "miles": 9,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wicasset",
+   "b": "Boothbay",
+   "miles": 12,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Boothbay",
+   "b": "Boothbay Harbor",
+   "miles": 2,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "short crowded segment"
+  },
+  {
+   "a": "Woolwich",
+   "b": "Georgetown",
+   "miles": 10,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Damariscotta",
+   "b": "Bristol",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "'4' and '3' printed along the line, apparently split at an unnamed junction; start circle (Newcastle vs Damariscotta) not fully certain"
+  },
+  {
+   "a": "Bristol",
+   "b": "New Harbor",
+   "miles": 8,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "N. Whitefield",
+   "b": "Coopers Mills",
+   "miles": 8,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin single line not in legend; '8' placement ambiguous"
+  }
+ ]
+}
