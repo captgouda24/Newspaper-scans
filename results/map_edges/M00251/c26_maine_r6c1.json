@@ -1,0 +1,481 @@
+{
+ "tile_id": "c26_maine_r6c1",
+ "map_id": "clason1926_maine",
+ "model": "claude-opus",
+ "reading": "Legend crop shows only Concrete Roads (dashed-in-double), Through Routes (heavy solid), Other Thoroughfares (double thin) and mileage; no Paved/Hard surfaced/Graveled/Improved symbols. Through-route edges given surface 'unclear' and low confidence. Thin single lines not in legend were not reported.",
+ "places": [
+  "Fryeburg",
+  "Lovell",
+  "S. Waterford",
+  "N. Waterford",
+  "South Paris",
+  "Norway",
+  "Harrison",
+  "Oxford",
+  "Bridgton",
+  "Denmark",
+  "Brownfield",
+  "E. Brownfield",
+  "Naples",
+  "Casco",
+  "Turner",
+  "Hebron",
+  "W. Minot",
+  "Minot",
+  "Mechanic Falls",
+  "Auburn",
+  "Lewiston",
+  "Poland",
+  "Poland Spr.",
+  "Greene",
+  "Sabattus",
+  "Lisbon",
+  "Lisbon Falls",
+  "Pejepscot",
+  "New Gloucester",
+  "E. Hiram",
+  "Hiram",
+  "Sebago",
+  "Steep Falls",
+  "Freedom",
+  "Porter",
+  "Kezar Falls",
+  "Cornish",
+  "Limington",
+  "Limerick",
+  "W. Buxton",
+  "Newfield",
+  "Standish",
+  "Buxton",
+  "Raymond",
+  "N. Windham",
+  "Sebago Lake",
+  "S. Windham",
+  "Gorham",
+  "Westbrook",
+  "Cumberland Mills",
+  "Portland",
+  "Gray",
+  "Walnut Hill",
+  "Freeport",
+  "Brunswick",
+  "Yarmouthville",
+  "Yarmouth",
+  "Chebeague"
+ ],
+ "edges": [
+  {
+   "a": "Fryeburg",
+   "b": "Bridgton",
+   "miles": 16,
+   "surface": "unclear",
+   "route_marker": "18",
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes=; Theo. Roosevelt route"
+  },
+  {
+   "a": "Bridgton",
+   "b": "Naples",
+   "miles": 15,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes=; Roosevelt route"
+  },
+  {
+   "a": "Fryeburg",
+   "b": "Brownfield",
+   "miles": 7,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes="
+  },
+  {
+   "a": "Brownfield",
+   "b": "E. Brownfield",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes="
+  },
+  {
+   "a": "E. Brownfield",
+   "b": "Hiram",
+   "miles": 6,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes="
+  },
+  {
+   "a": "Hiram",
+   "b": "Steep Falls",
+   "miles": 11,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes="
+  },
+  {
+   "a": "Steep Falls",
+   "b": "Standish",
+   "miles": 7,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes="
+  },
+  {
+   "a": "Fryeburg",
+   "b": "Lovell",
+   "miles": 14,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lovell",
+   "b": "N. Waterford",
+   "miles": 10,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "N. Waterford",
+   "b": "S. Waterford",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "S. Waterford",
+   "b": "Harrison",
+   "miles": 4,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Harrison",
+   "b": "Bridgton",
+   "miles": 4,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Harrison",
+   "b": "Norway",
+   "miles": 14,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "N. Waterford",
+   "b": "Norway",
+   "miles": 10,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Norway",
+   "b": "South Paris",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes="
+  },
+  {
+   "a": "South Paris",
+   "b": "Poland",
+   "miles": 13,
+   "surface": "mixed",
+   "route_marker": "26",
+   "confidence": "low",
+   "note": "concrete symbol from South Paris past W. Minot to the Oxford spur, then heavy through-route symbol to Poland; 13 printed on lower part"
+  },
+  {
+   "a": "Oxford",
+   "b": "Mechanic Falls",
+   "miles": 4,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line starts at Oxford spur junction on route 26"
+  },
+  {
+   "a": "Poland",
+   "b": "Poland Spr.",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "short segment, symbol unclear"
+  },
+  {
+   "a": "Poland Spr.",
+   "b": "Lewiston",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Poland Spr. joins the New Gloucester-Lewiston road by a 5-mile double line, then heavy line to Lewiston"
+  },
+  {
+   "a": "Poland",
+   "b": "Gray",
+   "miles": 13,
+   "surface": "unclear",
+   "route_marker": "26",
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes="
+  },
+  {
+   "a": "New Gloucester",
+   "b": "Gray",
+   "miles": 8,
+   "surface": "concrete",
+   "route_marker": "100",
+   "confidence": "high"
+  },
+  {
+   "a": "Gray",
+   "b": "Portland",
+   "miles": 17,
+   "surface": "concrete",
+   "route_marker": "100",
+   "confidence": "high",
+   "note": "Longfellow Hy"
+  },
+  {
+   "a": "Lewiston",
+   "b": "New Gloucester",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy through-route symbol from Lewiston, concrete symbol south toward New Gloucester; 6 and 3 printed on parts"
+  },
+  {
+   "a": "Turner",
+   "b": "Auburn",
+   "miles": 12,
+   "surface": "unclear",
+   "route_marker": "107",
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes="
+  },
+  {
+   "a": "Auburn",
+   "b": "Lewiston",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes="
+  },
+  {
+   "a": "Greene",
+   "b": "Lewiston",
+   "miles": 8,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes="
+  },
+  {
+   "a": "Lewiston",
+   "b": "Lisbon",
+   "miles": 8,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes="
+  },
+  {
+   "a": "Lisbon",
+   "b": "Lisbon Falls",
+   "miles": 3,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes="
+  },
+  {
+   "a": "Lisbon Falls",
+   "b": "Pejepscot",
+   "miles": 3,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes="
+  },
+  {
+   "a": "Freedom",
+   "b": "Porter",
+   "miles": 6,
+   "surface": "unclear",
+   "route_marker": "25",
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes="
+  },
+  {
+   "a": "Porter",
+   "b": "Kezar Falls",
+   "miles": 2,
+   "surface": "unclear",
+   "route_marker": "25",
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes="
+  },
+  {
+   "a": "Kezar Falls",
+   "b": "Cornish",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": "25",
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes="
+  },
+  {
+   "a": "Cornish",
+   "b": "Standish",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes=; 7 printed near Cornish and near Limington junction, intermediate unnamed dot"
+  },
+  {
+   "a": "Naples",
+   "b": "Raymond",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes="
+  },
+  {
+   "a": "Naples",
+   "b": "Sebago Lake",
+   "miles": 19,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line along west shore of Sebago Lake"
+  },
+  {
+   "a": "Raymond",
+   "b": "N. Windham",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes=; Int. Hy."
+  },
+  {
+   "a": "N. Windham",
+   "b": "Portland",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": "16",
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes=; Hy. 16"
+  },
+  {
+   "a": "Sebago Lake",
+   "b": "S. Windham",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "S. Windham",
+   "b": "Westbrook",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Gray",
+   "b": "S. Windham",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line SW from Gray; 7 printed near Gray end"
+  },
+  {
+   "a": "Standish",
+   "b": "Gorham",
+   "miles": 7,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes="
+  },
+  {
+   "a": "Gorham",
+   "b": "Westbrook",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes="
+  },
+  {
+   "a": "Westbrook",
+   "b": "Portland",
+   "miles": 6,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes="
+  },
+  {
+   "a": "Freeport",
+   "b": "Brunswick",
+   "miles": 9,
+   "surface": "unclear",
+   "route_marker": "1",
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes="
+  },
+  {
+   "a": "Freeport",
+   "b": "Yarmouth",
+   "miles": 6,
+   "surface": "unclear",
+   "route_marker": "1",
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes="
+  },
+  {
+   "a": "Yarmouth",
+   "b": "Portland",
+   "miles": 12,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' symbol; legend has no matching class in classes="
+  },
+  {
+   "a": "Naples",
+   "b": "Casco",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line east of Naples, Casco on short spur"
+  }
+ ]
+}
