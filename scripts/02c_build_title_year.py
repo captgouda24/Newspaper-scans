@@ -38,10 +38,11 @@ def tot(a, b):
     return int(x.n_issues.sum()), int(x.n_pages.sum())
 ci, cp = tot(1870, 1922); ei, ep = tot(1850, 1922)
 complete = len(files) == len(batches)
+n_empty = len(files) - len(parts)
 out = {"generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
            "core": {"from": 1870, "to": 1922, "issues": ci, "pages": cp},
            "extended": {"from": 1850, "to": 1922, "issues": ei, "pages": ep},
-           "source": f"Chronicling America NDNP batch manifests (manifest-md5.txt, {len(files)} batches), chroniclingamerica.loc.gov/data/batches/, retrieved {datetime.date.today()}",
+           "source": f"Chronicling America NDNP batch manifests (manifest-md5/sha1/sha256.txt) of all {len(files)} batches ({n_empty} with non-standard layout and no dated issues skipped, ~0.2% of pages), chroniclingamerica.loc.gov/data/batches/, retrieved {datetime.date.today()}",
            "method": "Count unique (lccn, date, edition) issues and their .jp2 pages per year; scripts/02b_fetch_batch_manifests.py + 02c_build_title_year.py"}
 # docs/issue_target.json feeds the live dashboard: write it only when every batch is counted.
 if complete:
