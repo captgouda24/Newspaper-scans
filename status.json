@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:43:15.159138+00:00",
+ "generated": "2026-12-06T03:44:35.995083+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 2911,
    "held": 0,
    "pilot": 0,
-   "claimed": 4,
+   "claimed": 3,
    "stale": 0,
-   "done": 29
+   "done": 30
   }
  },
  "issues": {
   "issues": 11,
-  "pages": 58,
+  "pages": 60,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -175,7 +175,7 @@
     "priced_items": 76,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 0,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -243,7 +243,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -302,31 +302,31 @@
   {
    "who": "David Gringras",
    "units": {
-    "issues_touched": 5,
-    "pages": 12,
-    "ads": 130,
-    "items": 416,
-    "priced_items": 242,
+    "issues_touched": 6,
+    "pages": 14,
+    "ads": 139,
+    "items": 433,
+    "priced_items": 244,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T03:17:51.648572+00:00",
    "calib": [],
-   "done": 8,
-   "items": 130,
-   "last": "2026-12-06T03:42:21.086223+00:00",
-   "open": 2,
+   "done": 9,
+   "items": 139,
+   "last": "2026-12-06T03:44:35.536769+00:00",
+   "open": 1,
    "by_type": {
     "ads_page": {
-     "tasks": 8,
-     "items": 130
+     "tasks": 9,
+     "items": 139
     }
    },
-   "done_24h": 8,
-   "done_7d": 8,
+   "done_24h": 9,
+   "done_7d": 9,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -662,13 +662,6 @@
  ],
  "in_progress": [
   {
-   "task_id": "AP_sn85042354_19050102e1_p03",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T03:41:04.423698+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn85042354_19100701e1_p09",
    "type": "ads_page",
    "who": "David Gringras",
@@ -691,6 +684,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn85042354_19050102e1_p03",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T03:41:04.423698+00:00",
+   "done_at": "2026-12-06T03:44:35.536769+00:00",
+   "items": 9,
+   "tokens": 305566,
+   "usage": "",
+   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s03: 1 ad (Singer, unpriced); rest is syndicated fashion feature; Philipsborn/McCreery credit line left out as editorial; printed page no. faint ('3', could read 8); bottom torn below y0.94. s04 (printed p4, 1905-01-02): 8 ads; strip from another page folded over top margin and col 6"
+  },
   {
    "task_id": "AP_sn85042354_19100701e1_p07",
    "type": "ads_page",
@@ -1229,17 +1233,6 @@
    "tokens": null,
    "usage": "",
    "notes": "25 ads, 154 items (114 priced), 0 rates. All 4 reissued-batch crops (mdu_denton x3, mdu_easton x1) checked and show the right ads. Interpretations: 'X and up'/'per day and up' -> price_cents=X, not range; 'Cost $X' on real estate (former cost) -> regular_price_cents; grist mill with only 'Cost $2,700.00' treated as worth-only (priced, cents null); vague 'at cost'/'bargain prices'/'greatly reduced'"
-  },
-  {
-   "task_id": "ADP020",
-   "type": "ads_transcribe",
-   "who": "Claude pilot E",
-   "claimed_at": "2026-12-05T18:05:18.055701+00:00",
-   "done_at": "2026-12-05T18:12:09.372145+00:00",
-   "items": 25,
-   "tokens": null,
-   "usage": "",
-   "notes": "25 ads, 109 items (72 priced), 1 rate. Fetch failed (HTTP 404 all batch versions): sn94060041_19050318_e1_p403_009 (OCR hint suggests a railroad timetable; recorded legible=no). No-item warnings are bank condition statements (legal_notice). Multi-ad boxes: p190_004 (Edlavitch + Lowenthal's), p99_005 (Carry's ice cream + Enquirer subscription line), p130_006 (W. M. Powell + Burroughs-Pittman-Wheele"
   }
  ],
  "released": [
