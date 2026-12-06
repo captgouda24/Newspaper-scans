@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:14:55.835004+00:00",
+ "generated": "2026-12-06T18:16:40.728388+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642216,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 77
+   "done": 78
   }
  },
  "issues": {
-  "issues": 97,
-  "pages": 430,
+  "issues": 98,
+  "pages": 434,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -280,7 +280,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -311,7 +311,7 @@
     "priced_items": 457,
     "dun_pages": 10,
     "dun_lines": 15125,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -518,38 +518,38 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 61,
-    "pages": 219,
+    "issues_touched": 62,
+    "pages": 223,
     "ads": 2222,
     "items": 6930,
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 50,
-    "market_reports": 136,
-    "quotes": 1537
+    "issues_complete": 51,
+    "market_reports": 137,
+    "quotes": 1553
    },
    "checked": "2026-12-06T17:33:40.885245+00:00",
    "calib": [],
-   "done": 68,
-   "items": 3759,
-   "last": "2026-12-06T18:14:55.291112+00:00",
-   "open": 1,
+   "done": 69,
+   "items": 3775,
+   "last": "2026-12-06T18:16:37.384899+00:00",
+   "open": 0,
    "by_type": {
     "market_tables": {
-     "tasks": 47,
-     "items": 1537
+     "tasks": 48,
+     "items": 1553
     },
     "ads_page": {
      "tasks": 21,
      "items": 2222
     }
    },
-   "done_24h": 68,
-   "done_7d": 68,
+   "done_24h": 69,
+   "done_7d": 69,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T18:14:50.452481+00:00",
+    "at": "2026-12-06T18:16:40.186800+00:00",
     "five_hour": {
      "used_pct": 50.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
@@ -908,13 +908,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026837_18721214e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:14:55.291112+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720207e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -972,6 +965,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026837_18721214e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T18:14:55.291112+00:00",
+   "done_at": "2026-12-06T18:16:37.384899+00:00",
+   "items": 16,
+   "tokens": 96435,
+   "usage": "",
+   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 1 report/16 quotations on s04: McLear & Son Financial and Commercial (gold 113 5/8, bonds, RR stocks). Delaware State Bonds 101 3/4 partly; 'U.S. 6s 188!' read as 1881; 1865 printed twice, both kept. Coal ad, whiskey salvage news, Board of Trade receipts (no prices) in page_notes. s01-s03 none. Usage meter not"
+  },
   {
    "task_id": "MT_sn84026837_18730214e1",
    "type": "market_tables",
@@ -1510,17 +1514,6 @@
    "tokens": 120030,
    "usage": "",
    "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p1 Philadelphia Markets prose 13 q (cotton/lard/corn/oats no unit sign, cents assumed; flour, whiskey rows with no price). p2 prose gold 110; 5-20s only price changes, numbers null. p3 P. Worrall & Co. hides/fat/skins buying-price table, also an ad; Fat 5 1/4 (or 1/2) partly. p4 Wilmington "
-  },
-  {
-   "task_id": "MT_sn84020594_18720708e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T15:44:51.343894+00:00",
-   "done_at": "2026-12-06T15:46:59.685581+00:00",
-   "items": 42,
-   "tokens": 102576,
-   "usage": "",
-   "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p1 2 reports 18 q, figures clear; sheep 5 1/2@6 and corn yellow 63 have no unit printed, recorded as cents from context. p4 Financial and Commercial (Robinson & Co.) 24 q, partly legible: Gold 113 3/8 (or 7/8), 1864 114 1/8 (or 1/2), 1865 115 1/2 (5/6, 1/2 or 1/8), 1867 115 1/8, Scrip 97 3/"
   }
  ],
  "released": [
