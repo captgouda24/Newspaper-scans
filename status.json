@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T15:33:46.666577+00:00",
+ "generated": "2026-12-06T15:36:14.236268+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642266,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 25
+   "done": 26
   }
  },
  "issues": {
-  "issues": 53,
-  "pages": 248,
+  "issues": 54,
+  "pages": 252,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -103,7 +103,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -297,7 +297,7 @@
     "priced_items": 457,
     "dun_pages": 6,
     "dun_lines": 8890,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -367,7 +367,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -494,33 +494,47 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 17,
-    "pages": 39,
+    "issues_touched": 18,
+    "pages": 43,
     "ads": 2130,
     "items": 6695,
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 8,
-    "market_reports": 0,
-    "quotes": 0
+    "issues_complete": 5,
+    "market_reports": 2,
+    "quotes": 21
    },
    "checked": "2026-12-06T15:33:38.318441+00:00",
    "calib": [],
-   "done": 20,
-   "items": 2130,
-   "last": "2026-12-06T15:33:45.838152+00:00",
-   "open": 1,
+   "done": 21,
+   "items": 2151,
+   "last": "2026-12-06T15:36:10.322000+00:00",
+   "open": 0,
    "by_type": {
     "ads_page": {
      "tasks": 20,
      "items": 2130
+    },
+    "market_tables": {
+     "tasks": 1,
+     "items": 21
     }
    },
-   "done_24h": 20,
-   "done_7d": 20,
+   "done_24h": 21,
+   "done_7d": 21,
    "first": "2026-12-06T03:15:29.874433+00:00",
-   "limits": null
+   "limits": {
+    "at": "2026-12-06T15:36:13.493751+00:00",
+    "five_hour": {
+     "used_pct": 1.0,
+     "resets_at": "2026-12-06T19:30:00+00:00"
+    },
+    "seven_day": {
+     "used_pct": 13.0,
+     "resets_at": "2026-12-09T18:00:00+00:00"
+    }
+   }
   },
   {
    "who": "Claude pilot D",
@@ -919,13 +933,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026837_18720803e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T15:33:45.838152+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84020594_18720511e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -948,6 +955,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026837_18720803e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T15:33:45.838152+00:00",
+   "done_at": "2026-12-06T15:36:10.322000+00:00",
+   "items": 21,
+   "tokens": 90590,
+   "usage": "",
+   "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable in unattended run. Reports only on p4 (m001 gold/govt bonds, m002 Wholesale Prices). Doubts: m001 10-40s price '113 1/?' denominator hidden, numbers null; 1868 5-20s 115 5/8 and US 6s 1881 118 1/4 marked partly legible; m002 market_place null (no town printed). Pages 1-3 no reports."
+  },
   {
    "task_id": "AP_sn84026836_18720109e1_p01",
    "type": "ads_page",
@@ -1486,17 +1504,6 @@
    "tokens": 350343,
    "usage": "",
    "notes": "s01 (42 ads): printed p1, Thu May 2 1872, Vol. VII No. 1729; M. M. Child mortgage range top $3,500 or $8,500, high left null; quilt and matting prices each have an unreadable digit (null); 3 death notices (possibly paid) and 3 possible reading notices. s02 (56 ads): no page number, 'Thursday Afternoon, May 2'; flour weights first digit unreadable ([?]8, probably 28 lbs); one flour price and castor"
-  },
-  {
-   "task_id": "AP_sn84020594_18720226e1_p01",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T05:20:10.454997+00:00",
-   "done_at": "2026-12-06T05:41:07.515752+00:00",
-   "items": 101,
-   "tokens": 356898,
-   "usage": "",
-   "notes": "s01 (41 ads): printed p1, Mon Feb 26 1872, Vol. VII No. 1672; five col 1 locals and Good Words/Sunday Magazine notice recorded as possible reading notices; J. C. Morrow '28 POUNDS' in damaged type, kept 28 with note; Rossini Quintette line partly overprinted. s02 (60 ads): editorial page, no page number; 5 candidate announcements without items; two Butler book prices blurred ('1.?0'), null; two li"
   }
  ],
  "released": [

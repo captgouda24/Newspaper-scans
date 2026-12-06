@@ -1,0 +1,23 @@
+{
+ "task_id": "MT_sn84026837_18720803e1",
+ "type": "market_tables",
+ "who": "Nathan Nguyen",
+ "claimed_at": "2026-12-06T15:33:45.838152+00:00",
+ "done_at": "2026-12-06T15:36:10.322000+00:00",
+ "session": "0baa98a5-2db3-5791-9997-5cb2bd968dfb",
+ "main_commit": "cc6506a106de1622fb650d154592947f6e02fb71",
+ "items": 21,
+ "tokens": 90590,
+ "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable in unattended run. Reports only on p4 (m001 gold/govt bonds, m002 Wholesale Prices). Doubts: m001 10-40s price '113 1/?' denominator hidden, numbers null; 1868 5-20s 115 5/8 and US 6s 1881 118 1/4 marked partly legible; m002 market_place null (no town printed). Pages 1-3 no reports.",
+ "limits": {
+  "at": "2026-12-06T15:36:13.493751+00:00",
+  "five_hour": {
+   "used_pct": 1.0,
+   "resets_at": "2026-12-06T19:30:00+00:00"
+  },
+  "seven_day": {
+   "used_pct": 13.0,
+   "resets_at": "2026-12-09T18:00:00+00:00"
+  }
+ }
+}
