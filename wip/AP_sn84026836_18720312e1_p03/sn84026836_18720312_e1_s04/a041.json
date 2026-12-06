@@ -1,0 +1,79 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn84026836_18720312_e1_s04",
+ "ad_id": "sn84026836_18720312_e1_s04_a041",
+ "lccn": "sn84026836",
+ "pub_date": "1872-03-12",
+ "page_seq": 4,
+ "bbox": [
+  0.618,
+  0.935,
+  0.727,
+  0.953
+ ],
+ "columns": [
+  6,
+  6
+ ],
+ "format": "classified",
+ "section_heading": null,
+ "full_text": "$10,000 OR $15,000 WANTED ON MORTGAGE — SECURED BY PRO[?]rty-worth [?]hirty or forty thousand dollars. Apply to\nWM. M'CAULLEY,\n[?] 306 Market St",
+ "found_in": "overview",
+ "legible": "partly",
+ "cut_off": false,
+ "ad_kind": "bank_finance",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "WM. M'CAULLEY",
+  "address_text": "306 Market St",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "$10,000 WANTED ON MORTGAGE",
+   "product": "mortgage loan wanted",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$10,000",
+   "price_cents": 1000000,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "OR $15,000 WANTED ON MORTGAGE",
+   "product": "mortgage loan wanted",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$15,000",
+   "price_cents": 1500000,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Amounts of a loan sought, not a sale price; verified on zoom. Some letters lost ('PRO[perty] worth thirty'); street number reads 306.",
+ "transcriber": {
+  "who": "Nathan Nguyen",
+  "model_note": "claude-opus-5-5 (worker subagent)",
+  "zoom_used": true
+ }
+}
