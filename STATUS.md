@@ -9,13 +9,13 @@ Generated 2026-12-06 07:16 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 5 | 0 | 109 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
-| market_tables | 2642270 | 0 | 0 | 8 | 0 | 20 |
+| market_tables | 2642269 | 0 | 0 | 9 | 0 | 20 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| davidgringras | 2026-12-06 07:13 |  | 2 | 1 | 45 | 0 min ago |
+| davidgringras | 2026-12-06 07:13 |  | 3 | 1 | 45 | 0 min ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 10 min ago |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 40 min ago |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 51 min ago |
@@ -44,10 +44,11 @@ Generated 2026-12-06 07:16 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| MT_sn84020594_18720530e1 | market_tables | davidgringras | 2026-12-06 07:16 | 0 min |
 | MT_sn84026837_18720626e1 | market_tables | davidgringras | 2026-12-06 07:16 | 0 min |
 | MT_sn84026837_18720617e1 | market_tables | davidgringras | 2026-12-06 07:16 | 0 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 10 min |
-| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 10 min |
+| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11 min |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11 min |
 | MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11 min |
 | MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11 min |
@@ -55,7 +56,7 @@ Generated 2026-12-06 07:16 UTC, after the latest queue action. It updates whenev
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.6 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.6 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.6 h |
-| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 2.6 h |
+| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 2.7 h |
 | AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 3.1 h |
 | Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 3.1 h |
 
