@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 06:39 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 06:40 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,13 +9,13 @@ Generated 2026-12-06 06:39 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 6 | 0 | 108 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
-| market_tables | 2642293 | 0 | 0 | 5 | 0 | 0 |
+| market_tables | 2642292 | 0 | 0 | 6 | 0 | 0 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 6 | 47 | 3639 | 0 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 7 | 47 | 3639 | 0 min ago |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 3 min ago |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 15 min ago |
 | Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 91 min ago |
@@ -43,12 +43,13 @@ Generated 2026-12-06 06:39 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 06:40 | 0 min |
 | MT_sn84020594_18720226e1 | market_tables | David Gringras | 2026-12-06 06:39 | 0 min |
 | MT_sn84020594_18720119e1 | market_tables | David Gringras | 2026-12-06 06:39 | 0 min |
 | MT_sn84026822_18700804e1 | market_tables | David Gringras | 2026-12-06 06:39 | 0 min |
 | MT_sn84020594_18720129e1 | market_tables | David Gringras | 2026-12-06 06:39 | 0 min |
-| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 06:39 | 0 min |
-| AP_sn84026837_18720529e1_p01 | ads_page | David Gringras | 2026-12-06 06:10 | 29 min |
+| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 06:39 | 1 min |
+| AP_sn84026837_18720529e1_p01 | ads_page | David Gringras | 2026-12-06 06:10 | 30 min |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 120 min |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 120 min |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 120 min |
