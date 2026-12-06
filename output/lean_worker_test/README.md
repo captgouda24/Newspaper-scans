@@ -68,3 +68,45 @@ repeats on columns 3–5. With n = 2 per arm the accuracy edge may be chance, bu
 dispatch Dun page-side workers with `subagent_type: scan-worker`.
 
 Raw outputs: `dun/<run>/` holds the 15 `.txt` files, `rows.csv`, `check_report.txt` and `score.json` for each run.
+
+## 3. Newspaper ads (`ads_page` v2.1), added at the parent session's request
+
+Two pages already finished by collaborators (records on `queue-state`, `results/ads_page/<task>/<page_id>/`):
+- **1872:** Wilmington Daily Commercial `sn84020594_18720110_e1_s02` (task `AP_sn84020594_18720110e1_p01`, 51 collaborator ads).
+- **1910:** Evening Journal `sn85042354_19100101_e1_s07` (task `AP_sn85042354_19100101e1_p07`, 54 ads).
+
+The current method on `main` (`work/types/ads_page.md`): one worker per page doing steps A–E, Opus at **medium** effort as the
+file says, tiles pre-fetched with `fetch_page_tiles.py`, `validate_page.py` run by the worker. The same brief went to each
+worker except for the folder names, and all 4 runs were launched in one turn. All four validated with 0 errors.
+Matching (`ads/compare.py`): an ad matches if its box centre falls in the other's box (either way), one-to-one. Prices are
+compared as the multiset of non-null `price_cents` within each matched pair.
+
+| page | worker type | setup tokens | turns | zooms | cache write | cache read | output | $ | ads matched / missing / extra | prices matched / missing / extra (in matched ads) |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---|---|
+| 1872 s02 | general-purpose | 63,577 | 18 | 9 | 151,602 | 1,821,450 | 35,269 | **1.83** | 51 / 0 / 2 | 52 / 7 / 1 (of 59) |
+| 1872 s02 | scan-worker | 6,842 | 26 | 20 | 121,385 | 1,679,488 | 46,317 | **1.87** | 51 / 0 / 0 | 59 / 0 / 2 (of 59) |
+| 1910 s07 | general-purpose | 63,577 | 18 | 7 | 199,910 | 2,241,977 | 54,510 | **2.54** | 53 / 1 / 0 | 10 / 0 / 0 (of 10) |
+| 1910 s07 | scan-worker | 6,842 | 22 | 7 | 118,564 | 1,534,218 | 35,336 | **1.61** | 52 / 2 / 2 | 9 / 1 / 1 (of 10) |
+
+Between the two worker types on the same page: 1872, 51 of 53/51 ads match, prices 53 matched + 8 extra in scan-worker
+(the prices general-purpose missed); 1910, 50 of 53/54 ads match.
+
+### Verdict (ads)
+
+With n = 1 per page and arm, behaviour varies more than the setup saving. The ~56.7k smaller setup is worth about $0.28 on
+the first call plus about $0.011 per later call: $0.47 at 18 turns, $0.57 at 26. On the 1910 page, scan-worker cost $1.61
+against $2.54 (−37%). On the 1872 page it cost about the same ($1.87 vs $1.83), because that worker chose to take 26 turns
+and 20 zooms against 18 and 9. Its records were also the most faithful: all 59 collaborator prices in matched ads,
+against 52. At equal turns it would have cost about $0.57 less than a general-purpose worker. Accuracy shows no
+systematic difference: scan-worker was better on 1872 prices and one ad worse on 1910. Recommendation: use `scan-worker`
+for ads workers too. The saving per call is certain; the total per page depends mostly on how many turns and zooms the
+worker takes.
+
+Raw outputs: `ads/<page_id>_<gp|sw>/` holds the `aNNN.json` records, `page.json` and `compare_vs_collaborator.json`.
+
+## Overall verdict
+
+The `scan-worker` type removes ~56–60k tokens of setup from every worker turn: 66.6k → 6.3k on the probe, 62–64k → 6.7–6.8k
+in real tasks. On the Dun page side, where turn counts are fixed by the method (8), it cut real cost by 31%
+($1.21 → $0.83) with equal or better accuracy (towns 100% vs 97.8% on the gold). On ads pages the saving holds per call,
+but turn and zoom counts vary from run to run and swamp it in a single comparison.

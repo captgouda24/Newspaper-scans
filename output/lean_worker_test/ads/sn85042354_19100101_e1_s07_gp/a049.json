@@ -1,0 +1,79 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn85042354_19100101_e1_s07",
+ "lccn": "sn85042354",
+ "pub_date": "1910-01-01",
+ "page_seq": 7,
+ "ad_id": "sn85042354_19100101_e1_s07_a049",
+ "bbox": [
+  0.83,
+  0.405,
+  0.962,
+  0.5
+ ],
+ "columns": [
+  7,
+  7
+ ],
+ "format": "display",
+ "section_heading": "REAL ESTATE FOR [illegible]",
+ "full_text": "FOR SA[illegible]\nCorner S[illegible] West S[illegible] good b[illegible] stock [illegible] valued [illegible] at $20,[illegible] Addres[illegible] Office.\n[a pasted-on fragment of another printed page (about grapes and spraying, Bordeaux mixture) covers most of this ad]",
+ "found_in": "overview",
+ "legible": "partly",
+ "cut_off": true,
+ "ad_kind": "real_estate",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": null,
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Corner S[?] property",
+   "product": "real estate",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "partly"
+  },
+  {
+   "text": "stock valued at $20,[?]",
+   "product": "stock (business)",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$20,[illegible]",
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "partly"
+  }
+ ],
+ "rates": [],
+ "notes": "Most of the ad is covered by a fragment of another page pasted over the scan; the value figure is incomplete, so price_cents is null. Advertiser address ('Address ... Office', probably a box at the Journal office) illegible.",
+ "transcriber": {
+  "who": "lean-worker test",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": true
+ }
+}
