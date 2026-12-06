@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newspaper-scans progress</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Public progress page. No names: reads only progress.json (names-free) and the issue target. */
+:root{color-scheme:light dark;--bg:light-dark(#e4e8eb,#16191c);--panel:light-dark(#f6f7f8,#1f2327);--ink:light-dark(#111,#eceff1);--mute:light-dark(#5b6670,#9aa5ae);--rule:light-dark(#c9d0d5,#2f353a);--go:light-dark(#0b5d63,#4fc1c8)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px);max-width:900px;margin:0 auto}
+h1{font:600 clamp(28px,4vw,40px)/1.05 "Inter Tight",Inter,sans-serif;margin:0 0 6px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:16px 18px;margin-top:16px}
+.k{color:var(--mute);font-size:14px}.v{font:600 clamp(22px,3.4vw,32px)/1.15 "Inter Tight",Inter,sans-serif;margin:4px 0 10px}
+.bar{height:14px;background:var(--rule);border-radius:7px;overflow:hidden}.bar i{display:block;height:100%;min-width:3px;background:var(--go)}
+.strip{display:flex;flex-wrap:wrap;gap:24px;margin-top:12px}.strip b{display:block;font:600 22px "Inter Tight",Inter,sans-serif}
+</style>
+</head>
+<body>
+<div class="band">
+<h1>Newspaper-scans: progress</h1>
+<p class="k" id="when">Loading&hellip;</p>
+<div class="card" id="goal"></div>
+<div class="card" id="dun"></div>
+<div class="card"><div class="k">Last 24 hours</div><div class="strip" id="day"></div></div>
+</div>
+<script>
+{
+const REPO = "https://api.github.com/repos/captgouda24/Newspaper-scans/contents/";
+const RAW = "https://raw.githubusercontent.com/captgouda24/Newspaper-scans/";
+async function get(path, ref) {
+  try { const r = await fetch(REPO + path + "?ref=" + ref, {headers: {Accept: "application/vnd.github.raw"}, cache: "no-store"}); if (!r.ok) throw 0; return await r.json(); }
+  catch (e) { try { return await (await fetch(RAW + ref + "/" + path + "?t=" + Date.now())).json(); } catch (e2) { return null; } }
+}
+const fmt = x => x >= 1e6 ? (x / 1e6).toFixed(2) + " million" : Number(x || 0).toLocaleString();
+const set = (id, html) => { document.getElementById(id).innerHTML = html; };
+async function load() {
+  const [p, t] = await Promise.all([get("progress.json", "queue-state"), get("docs/issue_target.json", "main")]);
+  if (!p || !t) { set("when", "Could not load the numbers. Try again in a minute."); return; }
+  const G = t.extended || t.core, n = p.issues.issues || 0, pg = p.issues.pages || 0;
+  const pct = 100 * n / G.issues;
+  document.getElementById("when").textContent = "Updated " + new Date(p.generated).toLocaleString() + " (after the latest queue action).";
+  set("goal", `<div class="k">Every issue of every newspaper in Chronicling America, ${G.from}&ndash;${G.to}</div>
+    <div class="v">About ${fmt(G.issues - n)} issues to go (${fmt(G.pages - pg)} pages)</div>
+    <div class="bar"><i style="width:${Math.min(pct, 100).toFixed(4)}%"></i></div>
+    <div class="k" style="margin-top:8px">${n.toLocaleString()} issues started, ${pg.toLocaleString()} pages done &middot; ${pct < 0.01 && n ? "&lt;0.01" : pct.toFixed(2)}%</div>`);
+  const d = p.dun || {}, dp = d.images_total ? 100 * d.images_done / d.images_total : 0;
+  set("dun", `<div class="k">Dun Reference Books (paused while the ads run)</div>
+    <div class="v">${Number(d.images_done || 0).toLocaleString()} of ${Number(d.images_total || 0).toLocaleString()} scan images</div>
+    <div class="bar"><i style="width:${Math.min(dp, 100).toFixed(3)}%"></i></div>`);
+  const a = (p.by_type || {}).ads_page || {};
+  set("day", `<div><b>${Number(p.tasks_done_24h || 0).toLocaleString()}</b><span class="k">tasks finished</span></div>
+    <div><b>${Number(p.people_active_24h || 0).toLocaleString()}</b><span class="k">people working</span></div>
+    <div><b>${Number(a.in_progress || 0).toLocaleString()}</b><span class="k">ad tasks in progress now</span></div>`);
+}
+load(); setInterval(load, 120000);
+}
+</script>
+</body>
+</html>
