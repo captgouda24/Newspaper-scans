@@ -1,0 +1,246 @@
+{
+ "tile_id": "c26_maryland_delaware_r1c2",
+ "map_id": "clason1926_maryland_delaware",
+ "model": "claude-opus",
+ "reading": "Legend crop shows only Paved Roads (solid), Macadam & Gravel (dashed black/white) -> graveled, Other Thoroughfares (double line) -> other_thoroughfare; no concrete, hard_surfaced or improved symbols in legend or tile. Partial names at tile edges (...ett, Wa..., O..., Far...) not used. Greencastle-Maugansville-Hagerstown dashed road skipped: line does not visibly touch the Maugansville circle.",
+ "places": [
+  "McConnellsburg",
+  "Mercersburg",
+  "Fannettsburg",
+  "Orrstown",
+  "Ft. Loudon",
+  "Chambersburg",
+  "Greencastle",
+  "Hancock",
+  "Bellegrove",
+  "Millstone",
+  "Big Pool",
+  "Clear Spr.",
+  "Berkeley Sprs.",
+  "Great Cacapon",
+  "Maugansville",
+  "Leitersburg",
+  "Hagerstown",
+  "Security",
+  "Funkstown",
+  "Williamsport"
+ ],
+ "edges": [
+  {
+   "a": "McConnellsburg",
+   "b": "Mercersburg",
+   "miles": 9,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McConnellsburg",
+   "b": "Ft. Loudon",
+   "miles": 8,
+   "surface": "graveled",
+   "route_marker": "37",
+   "confidence": "high"
+  },
+  {
+   "a": "Ft. Loudon",
+   "b": "Chambersburg",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": "37",
+   "confidence": "low",
+   "note": "'4' printed Ft. Loudon to unnamed junction, '10' junction to Chambersburg; 'HY.' label"
+  },
+  {
+   "a": "Mercersburg",
+   "b": "Ft. Loudon",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via unnamed junction; '7' printed Mercersburg to junction, '4' junction to Ft. Loudon"
+  },
+  {
+   "a": "Mercersburg",
+   "b": "Chambersburg",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via unnamed junction; '7' printed Mercersburg to junction, '10' junction to Chambersburg"
+  },
+  {
+   "a": "Fannettsburg",
+   "b": "Ft. Loudon",
+   "miles": 4,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "mileage digit faint; 45 shield near Ft. Loudon sits by a double line too, so route unclear"
+  },
+  {
+   "a": "Chambersburg",
+   "b": "Orrstown",
+   "miles": 7,
+   "surface": "graveled",
+   "route_marker": "35",
+   "confidence": "high"
+  },
+  {
+   "a": "Chambersburg",
+   "b": "Greencastle",
+   "miles": 11,
+   "surface": "graveled",
+   "route_marker": "36",
+   "confidence": "high"
+  },
+  {
+   "a": "Mercersburg",
+   "b": "Greencastle",
+   "miles": 10,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hancock",
+   "b": "Bellegrove",
+   "miles": 9,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "labelled 'OLD ... TR' and 'VICTORY'"
+  },
+  {
+   "a": "Hancock",
+   "b": "Millstone",
+   "miles": 6,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Millstone",
+   "b": "Big Pool",
+   "miles": 7,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Big Pool label partly blotted; '7' placement near 'Clear Spr.' label"
+  },
+  {
+   "a": "Big Pool",
+   "b": "Clear Spr.",
+   "miles": 3,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Big Pool label partly blotted"
+  },
+  {
+   "a": "Big Pool",
+   "b": "Williamsport",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line, no mileage seen; Big Pool label partly blotted"
+  },
+  {
+   "a": "Clear Spr.",
+   "b": "Hagerstown",
+   "miles": 8,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hagerstown",
+   "b": "Williamsport",
+   "miles": 6,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "'PIKE' label"
+  },
+  {
+   "a": "Hagerstown",
+   "b": "Funkstown",
+   "miles": 2,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "'NAT...' label"
+  },
+  {
+   "a": "Hagerstown",
+   "b": "Security",
+   "miles": 3,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hagerstown",
+   "b": "Leitersburg",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "no mileage clearly attached to this segment"
+  },
+  {
+   "a": "Greencastle",
+   "b": "Hagerstown",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line (other thoroughfare) in Pennsylvania, macadam & gravel in Maryland; '6' printed on each part"
+  },
+  {
+   "a": "Hancock",
+   "b": "Berkeley Sprs.",
+   "miles": 6,
+   "surface": "graveled",
+   "route_marker": "9",
+   "confidence": "high"
+  },
+  {
+   "a": "Berkeley Sprs.",
+   "b": "Great Cacapon",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "'5' sits between this line and the Hancock line; Great Cacapon label cut off ('Great Ca...')"
+  },
+  {
+   "a": "Hancock",
+   "b": "Great Cacapon",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Great Cacapon label cut off"
+  },
+  {
+   "a": "Hancock",
+   "b": "McConnellsburg",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": "323",
+   "confidence": "low",
+   "note": "double line; '4' and '3' printed on parts south of unnamed junctions"
+  },
+  {
+   "a": "Hancock",
+   "b": "McConnellsburg",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "38",
+   "confidence": "low",
+   "note": "double line north from Hancock, jagged double line marked '16' joining route 38 macadam & gravel into McConnellsburg"
+  }
+ ]
+}
