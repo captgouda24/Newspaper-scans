@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T21:07:06.074172+00:00",
+ "generated": "2026-12-06T21:07:14.996043+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,9 +29,9 @@
    "ready": 162,
    "held": 0,
    "pilot": 0,
-   "claimed": 6,
+   "claimed": 5,
    "stale": 0,
-   "done": 24
+   "done": 25
   },
   "market_tables": {
    "ready": 2642187,
@@ -111,7 +111,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -212,7 +212,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -243,7 +243,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -319,7 +319,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 1,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -399,7 +399,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -475,25 +475,25 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 26,
-   "items": 12415,
-   "last": "2026-12-06T21:07:03.287673+00:00",
-   "open": 4,
+   "done": 27,
+   "items": 12438,
+   "last": "2026-12-06T21:07:12.321400+00:00",
+   "open": 3,
    "by_type": {
     "map_edges": {
-     "tasks": 21,
-     "items": 486
+     "tasks": 22,
+     "items": 509
     },
     "dun_refbook_pages": {
      "tasks": 5,
      "items": 11929
     }
    },
-   "done_24h": 26,
-   "done_7d": 26,
+   "done_24h": 27,
+   "done_7d": 27,
    "first": "2026-12-06T19:21:53.046870+00:00",
    "limits": {
-    "at": "2026-12-06T21:07:05.428811+00:00",
+    "at": "2026-12-06T21:07:14.362871+00:00",
     "five_hour": {
      "used_pct": 34.0,
      "resets_at": "2026-12-06T23:00:00+00:00"
@@ -545,7 +545,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 37,
+    "issues_complete": 26,
     "market_reports": 69,
     "quotes": 763
    },
@@ -580,7 +580,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 84,
+    "issues_complete": 87,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1036,13 +1036,6 @@
    "stale": false
   },
   {
-   "task_id": "M00276",
-   "type": "map_edges",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-06T21:05:14.121075+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720312e1_p01",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -1072,6 +1065,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "M00276",
+   "type": "map_edges",
+   "who": "Lorenzo Ruffino",
+   "claimed_at": "2026-12-06T21:05:14.121075+00:00",
+   "done_at": "2026-12-06T21:07:12.321400+00:00",
+   "items": 23,
+   "tokens": 30874,
+   "usage": "",
+   "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 23 edges, 4 low confidence, schema ok.  Did not run run_shard.py finish (it edits the manifest for pushing to claude/maps); submitted via queue.py only. Legend shows only Paved, Macadam & gravel, Other thoroughfares. Upper Fairmount road left out (ends at a junction). Seven via-junction edges hav"
+  },
   {
    "task_id": "M00262",
    "type": "map_edges",
@@ -1610,17 +1614,6 @@
    "tokens": 108482,
    "usage": "",
    "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. Usage meter not visible. 2 reports/19 q. s01 Philadelphia Markets (8 q; wheat 'red 87@93' no dollar -> money_unit other, probably $1.87-1.93; '$4,50' comma -> 4.5, 1 warning; 'flour from'/'Provisions fine' kept as printed). s04 Robinson Stocks, Gold (11 q; 8 fractions unreadable -> null with best guess in note"
-  },
-  {
-   "task_id": "Djan1905v147p1_0177",
-   "type": "dun_refbook_pages",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T15:21:13.567972+00:00",
-   "done_at": "2026-12-06T18:41:47.829634+00:00",
-   "items": 3077,
-   "tokens": 322884,
-   "usage": "42% \u2192 44%",
-   "notes": "usage 42%->44% (reading includes part of next task's workers); budget: until usage 80%; model Opus 5.5 low effort, scan-worker per page side; spot-check 10/10; 4 F| lines had an extra empty field, removed (no readings changed); all 4 pages are CHICAGO (verified on overviews: running heads Ste-CHICAGO..CHICAGO-Way, only alphabet-letter dividers), so 31 crop first lines written as ? or (continued fr"
   }
  ],
  "released": [

@@ -1,0 +1,235 @@
+{
+ "tile_id": "c26_maryland_delaware_r5c5",
+ "map_id": "clason1926_maryland_delaware",
+ "model": "claude-opus",
+ "reading": "Legend crop shows only Paved Roads (solid), Macadam & Gravel (checkered -> graveled), Other Thoroughfares (double line). No concrete, hard_surfaced or improved symbols on this map. Skipped: Upper Fairmount double line ('5') ending at a junction on the Westover-Kingston road (ambiguous endpoint); roads leaving the tile (Westover north '6', Whiteburg '8', Pocomoke City north '5', Snow Hill east '2', Marion Sta southeast, Stockton south); Greenbackville-Franklin City (no visible line); Saxis (no visible road). Dashed line Beaverdam/New Church area treated as state boundary.",
+ "places": [
+  "Deal Island",
+  "Wenona",
+  "Dames Quarter",
+  "Upper Fairmount",
+  "Fairmount",
+  "Westover",
+  "Kingston",
+  "Marion Sta",
+  "Hopewell",
+  "Crisfield",
+  "Lawsginia",
+  "Saxis",
+  "Whiteburg",
+  "Snow Hill",
+  "Girdletree",
+  "Stockton",
+  "Pocomoke City",
+  "Beaverdam",
+  "New Church",
+  "Franklin City",
+  "Greenbackville",
+  "Chincoteague I",
+  "Temperanceville",
+  "Onancock",
+  "Onley",
+  "Accomac"
+ ],
+ "edges": [
+  {
+   "a": "Wenona",
+   "b": "Deal Island",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Deal Island",
+   "b": "Dames Quarter",
+   "miles": 2,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fairmount",
+   "b": "Upper Fairmount",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Westover",
+   "b": "Kingston",
+   "miles": 4,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "short paved (solid) stretch just south of Westover, then macadam & gravel (graveled) to Kingston"
+  },
+  {
+   "a": "Kingston",
+   "b": "Marion Sta",
+   "miles": 5,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "macadam & gravel (graveled) south of Kingston with a short paved stretch, then graveled again into Marion Sta"
+  },
+  {
+   "a": "Marion Sta",
+   "b": "Hopewell",
+   "miles": 4,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hopewell",
+   "b": "Lawsginia",
+   "miles": 2,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Crisfield",
+   "b": "Lawsginia",
+   "miles": 1,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "mileage '1' printed below the segment, partly overlapping the Lawsginia label"
+  },
+  {
+   "a": "Westover",
+   "b": "Pocomoke City",
+   "miles": 8,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "'8' printed in quadrants a and b on the same road"
+  },
+  {
+   "a": "Pocomoke City",
+   "b": "Snow Hill",
+   "miles": 13,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Snow Hill",
+   "b": "Girdletree",
+   "miles": 7,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Girdletree",
+   "b": "Stockton",
+   "miles": 4,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pocomoke City",
+   "b": "Stockton",
+   "miles": 8,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "short macadam & gravel (graveled) stretch leaving Pocomoke City, then paved to Stockton"
+  },
+  {
+   "a": "Pocomoke City",
+   "b": "Beaverdam",
+   "miles": 4,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "short graveled stretch at Pocomoke City, then paved"
+  },
+  {
+   "a": "Beaverdam",
+   "b": "New Church",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "paved, then short graveled stretch just north of New Church; no mileage printed"
+  },
+  {
+   "a": "New Church",
+   "b": "Greenbackville",
+   "miles": 8,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "road ends at the left of two adjoining circles; assigned to Greenbackville by label position (Franklin City label sits by the right circle)"
+  },
+  {
+   "a": "New Church",
+   "b": "Temperanceville",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "passes an unnamed junction (branch to Chincoteague); '3' printed New Church-junction and '4' junction-Temperanceville"
+  },
+  {
+   "a": "New Church",
+   "b": "Chincoteague I",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via unnamed junction: '3' New Church-junction, '12' junction-Chincoteague; place name cut off at tile edge"
+  },
+  {
+   "a": "Temperanceville",
+   "b": "Chincoteague I",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via unnamed junction: '4' Temperanceville-junction, '12' junction-Chincoteague; place name cut off at tile edge"
+  },
+  {
+   "a": "Temperanceville",
+   "b": "Accomac",
+   "miles": 14,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "other thoroughfare (double line) from Temperanceville, macadam & gravel (graveled) nearing Accomac"
+  },
+  {
+   "a": "Onancock",
+   "b": "Accomac",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "via unnamed junction: '2' Onancock-junction, '2' junction-Accomac"
+  },
+  {
+   "a": "Onancock",
+   "b": "Onley",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "via unnamed junction: '2' Onancock-junction, '2' junction-Onley"
+  },
+  {
+   "a": "Onley",
+   "b": "Accomac",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "via unnamed junction: '2' Onley-junction, '2' junction-Accomac"
+  }
+ ]
+}
