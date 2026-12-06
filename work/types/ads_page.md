@@ -1,6 +1,6 @@
 # Task type `ads_page`: find and transcribe every ad on a newspaper page
 
-Version: v2.1 (2026-12-06). Output schema `ads_page/v2` (unchanged from v2; v2.1 changes only how pages are fetched and how the work is batched, and adds `--tokens`). v2 records every individual ad, including each classified ad, as its own record, and keeps the full verbatim text of every ad (`full_text`); v1 grouped a classified column into one record and kept only item lines. Don't edit this file in a collaborator session: everyone's output must be comparable.
+Version: v2.1 (2026-12-06). Output schema `ads_page/v2` (unchanged from v2; v2.1 changes only how the work is batched and the effort setting, and adds `--tokens`). v2 records every individual ad, including each classified ad, as its own record, and keeps the full verbatim text of every ad (`full_text`); v1 grouped a classified column into one record and kept only item lines. Don't edit this file in a collaborator session: everyone's output must be comparable.
 
 ## Why pages, not detector crops
 A recall audit (`output/ads_recall/summary.md`) found that Newspaper Navigator boxes cover only 45% of hand-labelled ads, and NN plus the American Stories layout model 66%. Neither finds classified columns, legal notices or reading notices. So the unit of work here is a whole page: you find every ad yourself, record where it is, and transcribe it with the same record fields and rules as `ads_transcribe` v2.
@@ -46,7 +46,6 @@ Go back to the overview. For each column, count the ads whose box starts in that
 Write `page.json` (schema below), with how many tiles and zooms you looked at.
 
 ## Mechanics that save usage (v2.1; output unchanged)
-- **Pages are cropped.** The fetcher tiles only the printed area of the page, leaving out film borders and blank margins. The cores still cover the whole page, and tile and zoom ticks are still page fractions, so boxes and coordinates work exactly as before. `tiles.json` records the `content_box`. If you see print cut off at a tile edge that is also the edge of the crop, zoom on it and say so in `page_notes`.
 - **Open images in batches.** Open all tiles of one column, or one row, in a single turn with parallel reads, rather than one image per turn. Every turn re-sends the whole conversation.
 - **Write records in batches.** Write all records for a page (or for one column of a busy page) with one script call that creates the `aNNN.json` files. Don't make one tool call per ad. The file layout is unchanged.
 - **Effort:** Opus at medium effort (see COLLABORATE.md, "Which model").

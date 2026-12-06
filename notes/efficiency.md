@@ -333,3 +333,28 @@ Taking ads of a quarter of the page or more catches 9 of the 13 big ads while fl
 4. Re-read any band where the count of prices in the text and in the image differ.
 
 Banding doesn't need more usage per item. Each worker's context stays small, which also cuts cache reads. It does need the coordinator to plan for it, which the "big" flag in the inventory provides.
+
+## 17. What was adopted (2026-12-06, merged to main)
+
+The owner's rule was to adopt changes only where we are confident they save usage without adding errors.
+
+**Adopted** in `ads_page` v2.1, with the output schema unchanged (`ads_page/v2`):
+- **Batched tool calls.** Open several tiles per turn, and write a page's records with one script call.
+  - In the test this cut calls by 70% and cost by about 11% (section 15).
+  - The output format is unchanged.
+- **Opus at medium effort, not "highest".**
+  - On 20 ads, medium was as accurate as high and max at about 45% fewer tokens than max (section 3).
+  - It is still the frontier model; only the effort setting changes.
+  - Applies to the main session and to workers.
+- **`queue.py done --tokens`**, so each task records its cost.
+
+**Tested and dropped: margin cropping.**
+- On the 60 audit pages, CA images are already trimmed close to the page. The crop kept 97.5% of the area and saved 2.6% of tiles (649 to 632).
+- It cut off 6 of the 563 hand-labelled ads, because the automatic border detection sometimes takes a column for the margin. Results: `output/efficiency_test/crop_test.csv`.
+- The code stays in `fetch_page_tiles.py` behind `--crop`, off by default.
+- The cropping that does save usage is reading only the regions the OCR and layout pre-screen picks out (section 5). That needs the prelocation recall test first.
+
+**Not adopted yet** (the evidence doesn't meet the bar):
+- **Split transcription.** The image pass alone was 42% cheaper and lost no prices on 6 ads. But the total saving depends on batching the text pass (untested). It needs the one-price-many-goods rule settled, and it changes the schema. Proposed for v3.
+- **Banding very large ads.** Untested. The next test is the 356-item Megary ad, done in bands and compared with the pilot record.
+- **OCR prelocation, sampling design, cross-paper deduplication.** Untested; see sections 5–7 and 11.

@@ -1,6 +1,6 @@
 """Fetch whole newspaper pages as an overview plus overlapping tiles, for an ads_page task (rate-limited, ~1 request/s).
 
-python3 -I scripts/ads/fetch_page_tiles.py PARAMS.json OUTDIR [--grid COLSxROWS] [--min-scale 0.8] [--no-crop]
+python3 -I scripts/ads/fetch_page_tiles.py PARAMS.json OUTDIR [--grid COLSxROWS] [--min-scale 0.8] [--crop (experimental, off by default)]
 python3 -I scripts/ads/fetch_page_tiles.py --zoom PAGE_ID X0 Y0 X1 Y1 PARAMS.json OUTDIR   (fractions of the PAGE)
   --overview-only     fetch only overview.jpg for each page (one request per page; used by market_tables to find the reports)
   --only ID1,ID2      fetch tiles only for these page_ids
@@ -266,9 +266,11 @@ def page_by_id(P, pid):
 def main():
     args = sys.argv[1:]
     zoom, grid, min_scale = None, None, 0.8
-    crop = "--no-crop" not in args
-    if not crop:
-        args.remove("--no-crop")
+    # Margin crop is off by default: on the 60 audit pages it saved 2.6% of tiles and cut 6 of 563 hand-labelled ads
+    # (output/efficiency_test/crop_test.csv). --crop turns it on for experiments only.
+    crop = "--crop" in args
+    if crop:
+        args.remove("--crop")
     if args and args[0] == "--zoom":
         zoom = (args[1], tuple(map(float, args[2:6])))
         args = args[6:]
