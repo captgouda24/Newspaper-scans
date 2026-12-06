@@ -180,6 +180,20 @@ def era_status(src):
     return {e: ("open" if v == "open" else ("pending" if left[e] else "closed")) for e, v in st.items()}
 
 
+def screen_blocked():
+    """Task ids of screened sources (market_local) that the paper-decade screen holds back right now: non-sample
+    issues whose era is not open. Applies to tasks already materialized (e.g. released ones) as well as new ones."""
+    out = set()
+    for _, src in load_sources():
+        if not src.get("screen"):
+            continue
+        eras = era_status(src)
+        for r in _source_rows(src):
+            if r.get("screen") == "0" and eras.get(r.get("era")) != "open":
+                out.add(_source_tid(r, 1, src))
+    return out
+
+
 def source_candidates(src, taken, done_ids, k):
     """The first k tasks in the source's order that nobody has claimed or finished. A replicate (<id>_R, a second
     reading for accuracy checks) is offered for every Nth finished task."""
@@ -744,8 +758,9 @@ def claim_many(a, n):
     Returns the claimed task dicts, possibly fewer than n; [] when nothing is open."""
     for attempt in range(6):
         tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
+        blocked = screen_blocked()
         open_ = [t for t in tasks if t["status"] == "ready" and task_state(t) in ("ready", "stale")
-                 and calibrated(a.who, t["type"])]
+                 and calibrated(a.who, t["type"]) and t["task_id"].removesuffix("_R") not in blocked]
         taken = {p.stem for d in ("claims", "done") for p in (WT / d).glob("*.json")} | {t["task_id"] for t in tasks}
         done_ids = {p.stem for p in (WT / "done").glob("*.json")}
         cands = []
@@ -787,6 +802,9 @@ def claim_one(a, quiet_empty=False):
         tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
         want = ("pilot",) if a.pilot else ("ready",)
         open_ = [t for t in tasks if t["status"] in want and task_state(t) in (t["status"], "stale")]
+        if not a.pilot:
+            sb = screen_blocked()
+            open_ = [t for t in open_ if t["task_id"].removesuffix("_R") not in sb]
         cands = []  # (name, src, cand) from task sources, in source order
         if not a.pilot:
             taken = {p.stem for d in ("claims", "done") for p in (WT / d).glob("*.json")} | {t["task_id"] for t in tasks}
