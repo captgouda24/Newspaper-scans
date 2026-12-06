@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T05:07:52.587284+00:00",
+ "generated": "2026-12-06T05:08:56.201247+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 9218398,
    "held": 0,
    "pilot": 0,
-   "claimed": 8,
+   "claimed": 7,
    "stale": 0,
-   "done": 80
+   "done": 81
   }
  },
  "issues": {
-  "issues": 35,
-  "pages": 158,
+  "issues": 36,
+  "pages": 160,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -51,7 +51,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -179,7 +179,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -209,7 +209,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 3,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -343,7 +343,7 @@
     "priced_items": 1452,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 3,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -366,31 +366,31 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 15,
-    "pages": 35,
-    "ads": 1803,
-    "items": 5713,
-    "priced_items": 1418,
+    "issues_touched": 16,
+    "pages": 37,
+    "ads": 2012,
+    "items": 6210,
+    "priced_items": 1531,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T04:33:45.949424+00:00",
    "calib": [],
-   "done": 18,
-   "items": 1803,
-   "last": "2026-12-06T05:07:52.166968+00:00",
-   "open": 2,
+   "done": 19,
+   "items": 2012,
+   "last": "2026-12-06T05:08:55.800382+00:00",
+   "open": 1,
    "by_type": {
     "ads_page": {
-     "tasks": 18,
-     "items": 1803
+     "tasks": 19,
+     "items": 2012
     }
    },
-   "done_24h": 18,
-   "done_7d": 18,
+   "done_24h": 19,
+   "done_7d": 19,
    "first": "2026-12-06T03:15:29.874433+00:00"
   },
   {
@@ -703,13 +703,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84020594_18720403e1_p03",
-   "type": "ads_page",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T04:57:06.057844+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720207e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -760,6 +753,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84020594_18720403e1_p03",
+   "type": "ads_page",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T04:57:06.057844+00:00",
+   "done_at": "2026-12-06T05:08:55.800382+00:00",
+   "items": 209,
+   "tokens": 480164,
+   "usage": "",
+   "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers split by column number, merged/renumbered by coordinator. p3: L worker counted 8 columns, R worker 7, and both transcribed the same column (x 0.41-0.55, Marvin's Safes..Dreer, 6 ads); coordinator kept R's records and dropped L's duplicates; page has 7 columns; column counts then match. Va"
+  },
   {
    "task_id": "AP_sn84020594_18720226e1_p03",
    "type": "ads_page",
@@ -1298,17 +1302,6 @@
    "tokens": 252927,
    "usage": "23% \u2192 24%",
    "notes": "usage 23%->24%. budget: until queue empty/stop/low usage, fresh session after 3-4 tasks. Model: Claude Opus (claude-opus-5-5), medium effort, one worker subagent per page. s05: 28 ads (1 patent-medicine display + 27 Republican candidate cards under POLITICAL; each card given one unpriced item for the office sought; 5 cards have year digit '190[?]'). 'Pretty New Resort for Sussex County' treated as"
-  },
-  {
-   "task_id": "AP_sn85042354_19100701e1_p09",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T03:42:21.086223+00:00",
-   "done_at": "2026-12-06T03:45:18.557193+00:00",
-   "items": 6,
-   "tokens": 329294,
-   "usage": "",
-   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s09 (printed p9, sports page): 3 ads. s10 (printed p10): 3 ads incl. full-width Ogden-Howard furniture ad (30 items); short unattributed 'Linoleum For Kitchen' item in col 5 left out (no store/brand; possible reading notice, noted in page_notes)."
   }
  ],
  "released": [
