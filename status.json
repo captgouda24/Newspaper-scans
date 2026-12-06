@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:07:54.870928+00:00",
+ "generated": "2026-12-06T18:10:17.494812+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642219,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 74
+   "done": 75
   }
  },
  "issues": {
-  "issues": 94,
-  "pages": 418,
+  "issues": 95,
+  "pages": 422,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -103,7 +103,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -311,7 +311,7 @@
     "priced_items": 457,
     "dun_pages": 10,
     "dun_lines": 15125,
-    "issues_complete": 4,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -490,7 +490,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 36,
+    "issues_complete": 35,
     "market_reports": 69,
     "quotes": 763
    },
@@ -518,40 +518,40 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 58,
-    "pages": 207,
+    "issues_touched": 59,
+    "pages": 211,
     "ads": 2222,
     "items": 6930,
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 46,
-    "market_reports": 127,
-    "quotes": 1449
+    "issues_complete": 50,
+    "market_reports": 130,
+    "quotes": 1494
    },
    "checked": "2026-12-06T17:33:40.885245+00:00",
    "calib": [],
-   "done": 65,
-   "items": 3671,
-   "last": "2026-12-06T18:07:54.113613+00:00",
-   "open": 1,
+   "done": 66,
+   "items": 3716,
+   "last": "2026-12-06T18:10:13.838255+00:00",
+   "open": 0,
    "by_type": {
     "market_tables": {
-     "tasks": 44,
-     "items": 1449
+     "tasks": 45,
+     "items": 1494
     },
     "ads_page": {
      "tasks": 21,
      "items": 2222
     }
    },
-   "done_24h": 65,
-   "done_7d": 65,
+   "done_24h": 66,
+   "done_7d": 66,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T18:07:49.067796+00:00",
+    "at": "2026-12-06T18:10:16.950694+00:00",
     "five_hour": {
-     "used_pct": 47.0,
+     "used_pct": 48.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
@@ -957,13 +957,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026836_18730201e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:07:54.113613+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720213e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -972,6 +965,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026836_18730201e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T18:07:54.113613+00:00",
+   "done_at": "2026-12-06T18:10:13.838255+00:00",
+   "items": 45,
+   "tokens": 139651,
+   "usage": "",
+   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 3 reports/45 quotations, all s03 col 9: Wilmington farmers' market, Philadelphia Markets Jan 30, telegraphic Philadelphia with gold. 3 validator warnings from '$3 87\u00bd'-style and '90c@$1' (values correct). Doubts: telegraph rye '$1.87' vs local 87c (kept as printed, noted); potatoes '18c a half peck' low vs $1."
+  },
   {
    "task_id": "MT_sn84020594_18720826e1",
    "type": "market_tables",
@@ -1510,17 +1514,6 @@
    "tokens": 353527,
    "usage": "36% \u2192 40%",
    "notes": "usage 36%->40% (reading includes part of next task's workers); budget: until usage 80%, fresh session after 3-4 tasks; model Opus 5.5 low effort, scan-worker per page side; spot-check 10/10; 6 F|/T| lines had an extra empty field, removed (no readings changed); towns fixed by worker: 0184 L c5 s2-s3 and R c1 s1 -> EFFINGHAM, 0184 L ?-towns named (EAST ST. LOUIS/EBERLE/EDINBURG/EDWARDSVILLE), 0184 "
-  },
-  {
-   "task_id": "MT_sn84026837_18720706e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T15:39:51.627603+00:00",
-   "done_at": "2026-12-06T15:42:18.299325+00:00",
-   "items": 22,
-   "tokens": 92200,
-   "usage": "",
-   "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. Reports only on p4 (m001 securities, m002 wholesale prices). Blotted fractions: 5 prices with null numbers (US 6s '117 1/?', 5-20s 1864 '1?4 5/8', Currency 6s '1?4 ?/?', NY Central Scrip '97 1/?', Wheat '$2 1?'); 6 marked partly (5-20s 1865 115 5/8, 1867 115 1/4, NY Central 97 3/4, Reading "
   }
  ],
  "released": [
