@@ -1,0 +1,239 @@
+{
+ "tile_id": "c26_maine_r0c3",
+ "map_id": "clason1926_maine",
+ "model": "claude-opus",
+ "reading": "Legend crop shows only Concrete Roads, Through Routes (heavy solid), Other Thoroughfares (thin double) and mileage; no paved/hard_surfaced/graveled/improved symbols appear. Through Routes have no matching class, so those edges are surface 'unclear', low. Thin single lines treated as rivers/streams; dash-dot line is the international boundary. Unlabelled circles (e.g. between Fort Kent and St. John) omitted.",
+ "places": [
+  "St. Jacques",
+  "Edmunston",
+  "St Basile",
+  "Madawaska",
+  "St. David",
+  "Grand Isle",
+  "Lille",
+  "Seigas",
+  "St. Leonard",
+  "Keegan",
+  "Van Buren",
+  "Frenchville",
+  "Upper Frenchville",
+  "St. Agatha",
+  "Sinclair",
+  "Guerette",
+  "Ouellette",
+  "Daigle",
+  "Fort Kent",
+  "Fort Kent Mills",
+  "Soldier Pond",
+  "Clair",
+  "Baker Lake",
+  "Bradbury",
+  "St. John",
+  "St. Francis"
+ ],
+ "edges": [
+  {
+   "a": "St. Jacques",
+   "b": "Edmunston",
+   "miles": 6,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Drawn as heavy solid 'Through Routes' line; legend has no matching class in classes="
+  },
+  {
+   "a": "Edmunston",
+   "b": "St Basile",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Drawn as heavy solid 'Through Routes' line; legend has no matching class in classes="
+  },
+  {
+   "a": "St Basile",
+   "b": "Seigas",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Drawn as heavy solid 'Through Routes' line; legend has no matching class in classes="
+  },
+  {
+   "a": "Seigas",
+   "b": "St. Leonard",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Drawn as heavy solid 'Through Routes' line; legend has no matching class in classes=; St. Leonard name cut at tile edge"
+  },
+  {
+   "a": "Madawaska",
+   "b": "St. David",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Drawn as heavy solid 'Through Routes' line; legend has no matching class in classes=; Madawaska circle assignment in crowded area"
+  },
+  {
+   "a": "St. David",
+   "b": "Grand Isle",
+   "miles": 9,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Drawn as heavy solid 'Through Routes' line; legend has no matching class in classes=; Aroostook Tr.; circle-label assignment uncertain"
+  },
+  {
+   "a": "Grand Isle",
+   "b": "Lille",
+   "miles": 3,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Drawn as heavy solid 'Through Routes' line; legend has no matching class in classes=; Aroostook Tr.; circle-label assignment uncertain"
+  },
+  {
+   "a": "Lille",
+   "b": "Keegan",
+   "miles": 10,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Drawn as heavy solid 'Through Routes' line; legend has no matching class in classes=; Aroostook Tr."
+  },
+  {
+   "a": "Keegan",
+   "b": "Van Buren",
+   "miles": 2,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Drawn as heavy solid 'Through Routes' line; legend has no matching class in classes="
+  },
+  {
+   "a": "Fort Kent",
+   "b": "Upper Frenchville",
+   "miles": 10,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Drawn as heavy solid 'Through Routes' line; legend has no matching class in classes="
+  },
+  {
+   "a": "Upper Frenchville",
+   "b": "Frenchville",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Drawn as heavy solid 'Through Routes' line; legend has no matching class in classes=; a '2' printed nearby but may belong to the road south to St. Agatha"
+  },
+  {
+   "a": "Baker Lake",
+   "b": "Clair",
+   "miles": 3,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Clair",
+   "b": "Edmunston",
+   "miles": 19,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line curves past Madawaska label into Edmunston; endpoint crowded"
+  },
+  {
+   "a": "Clair",
+   "b": "Bradbury",
+   "miles": 15,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Bradbury circle assignment uncertain"
+  },
+  {
+   "a": "Bradbury",
+   "b": "St. Francis",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "St. Francis name cut at tile edge ('rancis')"
+  },
+  {
+   "a": "St. John",
+   "b": "St. Francis",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": "160",
+   "confidence": "low",
+   "note": "St. Francis name cut at tile edge"
+  },
+  {
+   "a": "Fort Kent",
+   "b": "Daigle",
+   "miles": 9,
+   "surface": "other_thoroughfare",
+   "route_marker": "161",
+   "confidence": "high"
+  },
+  {
+   "a": "Daigle",
+   "b": "Ouellette",
+   "miles": 4,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ouellette",
+   "b": "Guerette",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Guerette label partly cut at bottom edge"
+  },
+  {
+   "a": "Fort Kent",
+   "b": "Fort Kent Mills",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "very short segment between adjacent circles"
+  },
+  {
+   "a": "Fort Kent Mills",
+   "b": "Soldier Pond",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Frenchville",
+   "b": "St. Agatha",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": "162",
+   "confidence": "low",
+   "note": "starts near Frenchville/Upper Frenchville circles; exact start unclear; '2' printed at its start"
+  },
+  {
+   "a": "St. Agatha",
+   "b": "Sinclair",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line visible, no mileage"
+  }
+ ]
+}
