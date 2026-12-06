@@ -115,14 +115,16 @@ function dunBar(u) {
 function goal(d) {
   const el = document.getElementById("goal");
   if (!target || !target.core) { el.innerHTML = '<div class="k">The target number of issues has not loaded.</div>'; return; }
-  const T = target.core.issues, n = (d.issues && d.issues.issues) || 0, pg = (d.issues && d.issues.pages) || 0;
+  const G = target.extended || target.core;
+  const T = G.issues, TP = G.pages || 0, n = (d.issues && d.issues.issues) || 0, pg = (d.issues && d.issues.pages) || 0;
   const pct = T ? 100 * n / T : 0;
   const round = x => x >= 1e6 ? (x / 1e6).toFixed(2) + " million" : x.toLocaleString();
-  el.innerHTML = `<div class="k">Progress through the core period, ${target.core.from}&ndash;${target.core.to}</div>
-    <div class="v">About ${esc(round(Math.max(T - n, 0)))} newspaper issues to go</div>
+  el.innerHTML = `<div class="k">The whole job: every issue of every newspaper in Chronicling America, ${G.from}&ndash;${G.to}</div>
+    <div class="v">About ${esc(round(Math.max(T - n, 0)))} newspaper issues to go (${esc(round(Math.max(TP - pg, 0)))} pages)</div>
     <div class="bar"><i style="width:${Math.min(pct, 100).toFixed(3)}%"></i></div>
-    <div class="k">${n.toLocaleString()} issues started (${pg.toLocaleString()} pages) of roughly ${esc(round(T))} &middot; ${pct < 0.01 && n ? "&lt;0.01" : pct.toFixed(2)}% &middot;
-    ${target.provisional ? "the total is a provisional estimate, to be replaced by the coverage survey" : "total from the coverage survey, " + esc((target.generated || "").slice(0, 10))}.
+    <div class="k">${n.toLocaleString()} issues started (${pg.toLocaleString()} pages) of ${esc(round(T))} issues and ${esc(round(TP))} pages &middot; ${pct < 0.01 && n ? "&lt;0.01" : pct.toFixed(2)}% &middot;
+    ${target.provisional ? "the total is a provisional estimate" : "totals counted from every Chronicling America batch, " + esc((target.generated || "").slice(0, 10))}.
+    Of these, ${esc(round(target.core.issues))} issues fall in the core period ${target.core.from}&ndash;${target.core.to}. The queue starts with Wilmington papers and works outward to the whole country.
     Counts whole-page work only; the 500-ad pilot sample is not included.</div>` + dunBar(d.dun);
 }
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));

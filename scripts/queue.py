@@ -3,6 +3,9 @@
 
 State lives on the orphan branch `queue-state` (small, separate from main):
   tasks/tasks.csv          task_id,type,status,priority,est_minutes,params   (status: ready | held | pilot)
+  tasks/sources/<name>.json  a task SOURCE: an ordered index of every issue (e.g. all of Chronicling America), from
+                           which tasks are made one at a time as people claim them (too many to list in tasks.csv)
+  tasks/virtual/<id>.json  the row of a task made from a source, written when it is first claimed
                            pilot tasks are claimed only with --pilot (the owner's own validation runs)
   claims/<task_id>.json    who claimed it, when, from which session
   done/<task_id>.json      completion record (who, when, item counts, main commit used)
@@ -108,10 +111,82 @@ def push_change(paths, message, retries=6):
 
 def load_tasks():
     f = WT / "tasks" / "tasks.csv"
-    if not f.exists():
-        return []
-    with open(f, newline="") as fh:
-        return list(csv.DictReader(fh))
+    rows = []
+    if f.exists():
+        with open(f, newline="") as fh:
+            rows = list(csv.DictReader(fh))
+    for p in sorted((WT / "tasks" / "virtual").glob("*.json")):
+        r = read_json(p)
+        if r:
+            rows.append(r)
+    return rows
+
+
+# ---- task sources: every issue of every paper, made into tasks only when claimed ----
+_TITLES = {}
+
+
+def load_sources():
+    d = WT / "tasks" / "sources"
+    return [(p.stem, read_json(p)) for p in sorted(d.glob("*.json"))] if d.is_dir() else []
+
+
+def _source_rows(src):
+    import gzip
+    with gzip.open(WT / src["index"], "rt") as fh:
+        hdr = fh.readline().rstrip("\n").split("\t")
+        for line in fh:
+            yield dict(zip(hdr, line.rstrip("\n").split("\t")))
+
+
+def _source_tid(r, first):
+    return f"AP_{r['lccn']}_{r['dateed'][:8]}e{int(r['edition'])}_p{first:02d}"
+
+
+def source_candidates(src, taken, done_ids, k):
+    """The first k tasks in the source's order that nobody has claimed or finished. A replicate (<id>_R, a second
+    reading for accuracy checks) is offered for every Nth finished task."""
+    out, n, every = [], int(src.get("pages_per_task", 2)), int(src.get("replicate_every", 0))
+    for r in _source_rows(src):
+        npg = int(r["n_pages"])
+        for first in range(1, npg + 1, n):
+            tid = _source_tid(r, first)
+            cand = None
+            if tid not in taken:
+                cand = tid
+            elif every and tid in done_ids \
+                    and int(__import__("hashlib").md5(tid.encode()).hexdigest(), 16) % every == 0 \
+                    and tid + "_R" not in taken:
+                cand = tid + "_R"
+            if cand:
+                out.append((cand, r, list(range(first, min(first + n, npg + 1)))))
+                if len(out) >= k:
+                    return out
+    return out
+
+
+def materialize(name, src, cand):
+    """Write the task's params and its row (tasks/virtual/<id>.json) so the rest of the queue treats it like any task."""
+    tid, r, pages = cand
+    if not _TITLES and src.get("titles"):
+        _TITLES.update(read_json(WT / src["titles"]) or {})
+    ti = _TITLES.get(r["lccn"], {})
+    date = r["date"]
+    P = {"task_id": tid, "type": src["type"], "instructions_version": src.get("instructions_version", "v2"),
+         "replicate_of": tid[:-2] if tid.endswith("_R") else None, "source": name,
+         "pages": [{"page_id": f"{r['lccn']}_{r['dateed'][:8]}_e{int(r['edition'])}_s{k:02d}", "lccn": r["lccn"],
+                    "paper": ti.get("title", ""), "place": ti.get("city", ""), "state": ti.get("state", ""),
+                    "pub_date": date, "edition": int(r["edition"]), "page_seq": k, "issue_n_pages": int(r["n_pages"]),
+                    "batch": r.get("batch", ""), "reel": r.get("reel", ""), "resolve": True} for k in pages]}
+    (WT / "tasks" / "params").mkdir(parents=True, exist_ok=True)
+    (WT / "tasks" / "virtual").mkdir(parents=True, exist_ok=True)
+    pf = f"tasks/params/{tid}.json"
+    (WT / pf).write_text(json.dumps(P, indent=1))
+    row = {"task_id": tid, "type": src["type"], "status": "ready", "priority": str(src.get("priority", 5)),
+           "est_minutes": str(int(src.get("est_minutes_per_page", 45)) * len(pages)), "params": json.dumps({"file": pf}),
+           "source": name}
+    (WT / "tasks" / "virtual" / f"{tid}.json").write_text(json.dumps(row, indent=1))
+    return row
 
 
 def read_json(p):
@@ -259,6 +334,11 @@ def write_status():
         states[t["task_id"]] = s
         d = by_type.setdefault(t["type"], {"ready": 0, "held": 0, "pilot": 0, "claimed": 0, "stale": 0, "done": 0})
         d[s] = d.get(s, 0) + 1
+    for name, src in load_sources():
+        made = sum(1 for t in tasks if t["type"] == src["type"] and t["task_id"].startswith("AP_")
+                   and not t["task_id"].endswith("_R"))  # every AP_ task is one of the source's tasks
+        d = by_type.setdefault(src["type"], {"ready": 0, "held": 0, "pilot": 0, "claimed": 0, "stale": 0, "done": 0})
+        d[src.get("status", "ready")] = d.get(src.get("status", "ready"), 0) + max(0, int(src.get("n_tasks", 0)) - made)
     ttype = {t["task_id"]: t["type"] for t in tasks}
     done = [read_json(p) or {} for p in (WT / "done").glob("*.json")]
     claims = [read_json(p) or {} for p in (WT / "claims").glob("*.json")]
@@ -487,19 +567,31 @@ def cmd_claim(a):
         tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
         want = ("pilot",) if a.pilot else ("ready",)
         open_ = [t for t in tasks if t["status"] in want and task_state(t) in (t["status"], "stale")]
+        cands = []  # (name, src, cand) from task sources, in source order
+        if not a.pilot:
+            taken = {p.stem for d in ("claims", "done") for p in (WT / d).glob("*.json")} | {t["task_id"] for t in tasks}
+            done_ids = {p.stem for p in (WT / "done").glob("*.json")}
+            for name, src in load_sources():
+                if src.get("status", "ready") == "ready" and (not a.type or src["type"] == a.type) \
+                        and calibrated(a.who, src["type"]):
+                    cands += [(name, src, c) for c in source_candidates(src, taken, done_ids, 20)]
         if not a.pilot:
             blocked = sorted({t["type"] for t in open_ if not calibrated(a.who, t["type"])})
             open_ = [t for t in open_ if t["type"] not in blocked]
-            if blocked and not open_:
+            if blocked and not open_ and not cands:
                 print("CALIBRATION NEEDED before claiming: " + ", ".join(blocked) +
                       '. Run: python3 scripts/queue.py calibrate --who "<name>" --type <type>')
                 sys.exit(5)
-        if not open_:
+        if not open_ and not cands:
             held = sum(1 for t in tasks if t["status"] == "held")
             print("NO WORK OPEN" + (f" ({held} tasks are held until the pilot is validated)" if held else ""))
             sys.exit(3)
-        open_.sort(key=lambda t: (int(t.get("priority") or 9), t["task_id"]))
-        t = random.choice(open_[:20])  # spread simultaneous claimers over different tasks
+        pool = [((int(t.get("priority") or 9), 0, t["task_id"], 0), t, None) for t in open_]
+        pool += [((int(src.get("priority", 5)), 1, "", i), None, (name, src, c)) for i, (name, src, c) in enumerate(cands)]
+        pool.sort(key=lambda x: x[0])
+        _, t, cand = random.choice(pool[:20])  # spread simultaneous claimers over different tasks
+        if cand:
+            t = materialize(*cand)
         tid = t["task_id"]
         (WT / "claims").mkdir(exist_ok=True)
         stale = (WT / "claims" / f"{tid}.json").exists()
@@ -510,7 +602,7 @@ def cmd_claim(a):
                "session": session_id(), "main_commit": main_commit()}
         (WT / "claims" / f"{tid}.json").write_text(json.dumps(rec, indent=1))
         write_status()
-        if push_change(["claims", "STATUS.md", "status.json"], f"queue: {a.who} claims {tid}"):
+        if push_change(["claims", "tasks", "STATUS.md", "status.json"], f"queue: {a.who} claims {tid}"):
             instr = ROOT / "work" / "types" / f"{t['type']}.md"
             params = _task_params_out(t, tid)
             print(json.dumps({"claimed": tid, "type": t["type"], "params": params,
