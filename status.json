@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T16:08:33.796175+00:00",
+ "generated": "2026-12-06T16:11:08.168294+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642254,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 37
+   "done": 38
   }
  },
  "issues": {
-  "issues": 62,
-  "pages": 290,
+  "issues": 63,
+  "pages": 294,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -103,7 +103,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -235,7 +235,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -266,7 +266,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -297,7 +297,7 @@
     "priced_items": 457,
     "dun_pages": 10,
     "dun_lines": 15125,
-    "issues_complete": 4,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -377,7 +377,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -476,7 +476,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 27,
+    "issues_complete": 38,
     "market_reports": 69,
     "quotes": 763
    },
@@ -504,40 +504,40 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 28,
-    "pages": 85,
+    "issues_touched": 29,
+    "pages": 89,
     "ads": 2130,
     "items": 6695,
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 26,
-    "market_reports": 40,
-    "quotes": 462
+    "issues_complete": 16,
+    "market_reports": 42,
+    "quotes": 483
    },
    "checked": "2026-12-06T15:33:38.318441+00:00",
    "calib": [],
-   "done": 32,
-   "items": 2592,
-   "last": "2026-12-06T16:08:33.137482+00:00",
-   "open": 1,
+   "done": 33,
+   "items": 2613,
+   "last": "2026-12-06T16:11:04.475542+00:00",
+   "open": 0,
    "by_type": {
     "market_tables": {
-     "tasks": 12,
-     "items": 462
+     "tasks": 13,
+     "items": 483
     },
     "ads_page": {
      "tasks": 20,
      "items": 2130
     }
    },
-   "done_24h": 32,
-   "done_7d": 32,
+   "done_24h": 33,
+   "done_7d": 33,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T16:08:27.767277+00:00",
+    "at": "2026-12-06T16:11:07.526245+00:00",
     "five_hour": {
-     "used_pct": 13.0,
+     "used_pct": 14.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
@@ -894,13 +894,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026837_18720910e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T16:08:33.137482+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720207e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -958,6 +951,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026837_18720910e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T16:08:33.137482+00:00",
+   "done_at": "2026-12-06T16:11:04.475542+00:00",
+   "items": 21,
+   "tokens": 101470,
+   "usage": "",
+   "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p4 FINANCIAL AND COMMERCIAL + wholesale, 21 q; price column very faint: 11 partly, 9 with null numbers (gold, five 5-20s, NY Central, Erie, Reading, UP, wheat '$1 6?', corn meal '7?c'); bankers' name illegible. Peach Shipments car counts only, not recorded. p1-p3 no reports."
+  },
   {
    "task_id": "MT_sn84026836_18720914e1",
    "type": "market_tables",
@@ -1496,17 +1500,6 @@
    "tokens": 342685,
    "usage": "",
    "notes": "s01 (53 ads): printed p1, Vol. XXXIX No. 72, Fri Sep 8 1871; cols 1-3 miscellany; 'How to do business--Advertise' line cut off at foot of col 5; Lichtenstein gloves '$1 2?' null; Earth Closet fertiliser value left unpriced. s02 (57 ads): no page number, running head Sep 8 1871; cols 1-3 news; '$35 000' confirmed by spelled-out amount; Kentucky gift-concert prize list blurred and does not sum to pr"
-  },
-  {
-   "task_id": "AP_sn84026837_18720501e1_p01",
-   "type": "ads_page",
-   "who": "Thadeus",
-   "claimed_at": "2026-12-06T06:17:58.014802+00:00",
-   "done_at": "2026-12-06T06:28:20.916267+00:00",
-   "items": 45,
-   "tokens": 254731,
-   "usage": "65% \u2192 74%",
-   "notes": "budget: until 5-hour limit (stopping before paid extra usage). Model: Claude Opus 5.5, medium effort, one worker per page. s01: 13 ads, counts match; overview misaligned with tiles on right and page skewed, so boxes taken from tiles/zooms; McLear 1867 bond '1281.0' looks misprinted (null); a few [?] readings. s02: 32 ads, counts match; right edge trimmed and dark, so the 19 cloth-book prices in Bu"
   }
  ],
  "released": [
