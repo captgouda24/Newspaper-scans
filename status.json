@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T16:38:30.311483+00:00",
+ "generated": "2026-12-06T16:38:36.116460+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -26,10 +26,10 @@
    "done": 111
   },
   "market_tables": {
-   "ready": 2642241,
+   "ready": 2642240,
    "held": 0,
    "pilot": 0,
-   "claimed": 6,
+   "claimed": 7,
    "stale": 0,
    "done": 51
   }
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -235,7 +235,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -280,7 +280,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -311,7 +311,7 @@
     "priced_items": 457,
     "dun_pages": 10,
     "dun_lines": 15125,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -391,7 +391,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -490,7 +490,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 38,
+    "issues_complete": 27,
     "market_reports": 69,
     "quotes": 763
    },
@@ -525,7 +525,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 28,
+    "issues_complete": 34,
     "market_reports": 63,
     "quotes": 742
    },
@@ -533,8 +533,8 @@
    "calib": [],
    "done": 42,
    "items": 2964,
-   "last": "2026-12-06T16:38:25.934409+00:00",
-   "open": 0,
+   "last": "2026-12-06T16:38:35.296316+00:00",
+   "open": 1,
    "by_type": {
     "market_tables": {
      "tasks": 21,
@@ -872,6 +872,13 @@
   }
  ],
  "in_progress": [
+  {
+   "task_id": "MT_sn84026837_18721125e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T16:38:35.296316+00:00",
+   "stale": false
+  },
   {
    "task_id": "MT_sn84026822_18700203e1",
    "type": "market_tables",
