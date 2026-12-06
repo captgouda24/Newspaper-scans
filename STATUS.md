@@ -9,7 +9,7 @@ Generated 2026-12-06 21:05 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
-| map_edges | 166 | 0 | 0 | 3 | 0 | 23 |
+| map_edges | 165 | 0 | 0 | 4 | 0 | 23 |
 | market_tables | 2642187 | 0 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -18,7 +18,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 1 | 25 | 12398 | 0 min ago | 33% | 84% | 2026-12-07 11:00 | 0 min ago |
+| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 2 | 25 | 12398 | 0 min ago | 33% | 84% | 2026-12-07 11:00 | 0 min ago |
 | Benjamin Bjerkan-Wade |  |  | 2 | 3 | 87 | 3 min ago |  |  |  |  |
 | Nathan Nguyen | 2026-12-06 20:33 |  | 0 | 100 | 4631 | 118 min ago | 81% | 24% | 2026-12-09 18:00 | 118 min ago |
 | Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 2.3 h ago | 21% | 46% | 2026-12-08 19:00 | 2.3 h ago |
@@ -34,7 +34,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 24.4 h ago |  |  |  |  |
 | Claude pilot L |  |  | 0 | 1 | 25 | 26.4 h ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 26.7 h ago |  |  |  |  |
-| Claude pilot E |  |  | 0 | 4 | 100 | 26.7 h ago |  |  |  |  |
+| Claude pilot E |  |  | 0 | 4 | 100 | 26.8 h ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 26.8 h ago |  |  |  |  |
 | Claude pilot G |  |  | 0 | 2 | 50 | 26.8 h ago |  |  |  |  |
 | Claude pilot J |  |  | 0 | 1 | 25 | 26.8 h ago |  |  |  |  |
@@ -42,13 +42,14 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot C |  |  | 0 | 2 | 50 | 26.9 h ago |  |  |  |  |
 | Claude pilot F |  |  | 0 | 2 | 50 | 27.0 h ago |  |  |  |  |
 | Claude pilot D |  |  | 0 | 2 | 50 | 27.0 h ago |  |  |  |  |
-| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 27.3 h ago |  |  |  |  |
+| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 27.4 h ago |  |  |  |  |
 | Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 27.7 h ago |  |  |  |  |
 
 ## In progress
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| M00269 | map_edges | Lorenzo Ruffino | 2026-12-06 21:05 | 0 min |
 | M00276 | map_edges | Lorenzo Ruffino | 2026-12-06 21:05 | 0 min |
 | M00230 | map_edges | Benjamin Bjerkan-Wade | 2026-12-06 20:49 | 16 min |
 | M00254 | map_edges | Benjamin Bjerkan-Wade | 2026-12-06 20:46 | 18 min |
