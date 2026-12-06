@@ -1,0 +1,23 @@
+{
+ "task_id": "Djan1905v147p1_0183",
+ "type": "dun_refbook_pages",
+ "who": "Ame",
+ "claimed_at": "2026-12-06T15:21:04.015604+00:00",
+ "done_at": "2026-12-06T15:44:11.929004+00:00",
+ "session": "074fe5e6-ccc8-56cf-ae70-94eef3bca2c7",
+ "main_commit": "cc6506a106de1622fb650d154592947f6e02fb71",
+ "items": 3113,
+ "tokens": 353527,
+ "notes": "usage 36%->40% (reading includes part of next task's workers); budget: until usage 80%, fresh session after 3-4 tasks; model Opus 5.5 low effort, scan-worker per page side; spot-check 10/10; 6 F|/T| lines had an extra empty field, removed (no readings changed); towns fixed by worker: 0184 L c5 s2-s3 and R c1 s1 -> EFFINGHAM, 0184 L ?-towns named (EAST ST. LOUIS/EBERLE/EDINBURG/EDWARDSVILLE), 0184 L c1 s1 -> EAST ST. LOUIS; 12 remaining town-check hard errors are false positives (EAST ST. LOUIS and ELGIN printed as partial-column city blocks, verified on overview), each has an X| note; tokens = sum of reported subagent totals (4 page workers' totals recovered from transcripts after a container restart)",
+ "limits": {
+  "at": "2026-12-06T15:44:14.326302+00:00",
+  "five_hour": {
+   "used_pct": 71.0,
+   "resets_at": "2026-12-06T18:40:00+00:00"
+  },
+  "seven_day": {
+   "used_pct": 40.0,
+   "resets_at": "2026-12-08T19:00:00+00:00"
+  }
+ }
+}
