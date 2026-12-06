@@ -1,12 +1,12 @@
 # Queue status
 
-Generated 2026-12-06 03:32 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 03:33 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 2919 | 0 | 0 | 4 | 0 | 21 |
+| ads_page | 2919 | 0 | 0 | 3 | 0 | 22 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 1 | 16489 | 0 | 0 | 0 | 13 |
 
@@ -14,12 +14,12 @@ Generated 2026-12-06 03:32 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Noah Collins | 2026-12-06 03:25 |  | 1 | 4 | 150 | 0 min ago |
-| David Gringras | 2026-12-06 03:17 |  | 2 | 4 | 69 | 1 min ago |
-| Ame | 2026-12-06 03:31 | dun_refbook_pages: pass | 1 | 6 | 6060 | 1 min ago |
+| David Gringras | 2026-12-06 03:17 |  | 1 | 5 | 95 | 0 min ago |
+| Noah Collins | 2026-12-06 03:25 |  | 1 | 4 | 150 | 1 min ago |
+| Ame | 2026-12-06 03:31 | dun_refbook_pages: pass | 1 | 6 | 6060 | 2 min ago |
 | Nathan Nguyen | 2026-12-06 03:15 |  | 0 | 1 | 38 | 14 min ago |
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 25 min ago |
-| Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 4.5 h ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 26 min ago |
+| Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 4.6 h ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 6.6 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 6.9 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 8.9 h ago |
@@ -39,15 +39,15 @@ Generated 2026-12-06 03:32 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| AP_sn85042354_19100401e1_p09 | ads_page | Noah Collins | 2026-12-06 03:32 | 0 min |
-| AP_sn85042354_19100401e1_p07 | ads_page | David Gringras | 2026-12-06 03:31 | 1 min |
-| AP_sn85042354_19001001e1_p05 | ads_page | Ame | 2026-12-06 03:31 | 1 min |
-| AP_sn85042354_19100101e1_p01 | ads_page | David Gringras | 2026-12-06 03:27 | 5 min |
+| AP_sn85042354_19100401e1_p09 | ads_page | Noah Collins | 2026-12-06 03:32 | 1 min |
+| AP_sn85042354_19100401e1_p07 | ads_page | David Gringras | 2026-12-06 03:31 | 2 min |
+| AP_sn85042354_19001001e1_p05 | ads_page | Ame | 2026-12-06 03:31 | 2 min |
 
 ## Recently finished (latest 25)
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| AP_sn85042354_19100101e1_p01 | ads_page | David Gringras | 2026-12-06 03:33 | 6 min |  | model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s01: 2 doubtful ads (... |
 | AP_sn85042354_19100101e1_p07 | ads_page | Noah Collins | 2026-12-06 03:32 | 7 min |  | budget: until 5-hour session limit; model Claude Opus 5.5 (claude-opus-5-5), workers medium effort, one per page; usage meter not reporte... |
 | AP_sn85042354_19100401e1_p13 | ads_page | David Gringras | 2026-12-06 03:31 | 3 min |  | model: Claude Opus 5.5, medium effort (coordinator + 1 worker). budget: until session limit. usage meter not read. s13: FETCH FAILED, til... |
 | AP_sn85042354_19050102e1_p05 | ads_page | Ame | 2026-12-06 03:30 | 7 min | 22% → 23% | usage 22%->23%; budget: until queue empty/stop/usage low, fresh session after 3-4 tasks; model Claude Opus 5.5 medium effort (coordinator... |
@@ -72,7 +72,6 @@ Generated 2026-12-06 03:32 UTC, after the latest queue action. It updates whenev
 | Djan1905v147p1_0159 | dun_refbook_pages | Patrick Zhao | 2026-12-05 23:14 | 9 min |  | Model: Claude Opus 5.5 (coordinator + 20 column subagents). 0 hard errors, 0 short segments; spot-check 10/10. Whole task is within CHICA... |
 | Djan1910v167p1_0299 | dun_refbook_pages | Patrick Zhao | 2026-12-05 23:05 | 11 min |  | Model: Claude Opus 5.5 (coordinator + column subagents). 0 hard errors; spot-check 10/10. Image 300 L c1-c2 reused verbatim from my calib... |
 | Djan1910v167p1_0303 | dun_refbook_pages | Jack Whitcomb | 2026-12-05 23:00 | 12 min |  | model claude-opus-5-5 (session effort setting: medium); coordinator + 20 column subagents. Calibration re-run this session: pass (recall ... |
-| Djan1910v167p1_0311 | dun_refbook_pages | Jack Whitcomb | 2026-12-05 22:40 | 205 min |  | Images 311+312, 60 crops, 136 towns, 3004 rows, 0 hard errors after fix. Read at full resolution. 43 X notes: odd/unexpected margin marks... |
 
 ## Recently released (latest 10)
 

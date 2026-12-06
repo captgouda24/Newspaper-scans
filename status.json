@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:32:54.388942+00:00",
+ "generated": "2026-12-06T03:33:39.356618+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 2919,
    "held": 0,
    "pilot": 0,
-   "claimed": 4,
+   "claimed": 3,
    "stale": 0,
-   "done": 21
+   "done": 22
   }
  },
  "issues": {
   "issues": 10,
-  "pages": 42,
+  "pages": 44,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -243,7 +243,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -302,31 +302,31 @@
   {
    "who": "David Gringras",
    "units": {
-    "issues_touched": 3,
-    "pages": 5,
-    "ads": 69,
-    "items": 149,
-    "priced_items": 41,
+    "issues_touched": 4,
+    "pages": 7,
+    "ads": 95,
+    "items": 178,
+    "priced_items": 50,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T03:17:51.648572+00:00",
    "calib": [],
-   "done": 4,
-   "items": 69,
-   "last": "2026-12-06T03:31:55.003193+00:00",
-   "open": 2,
+   "done": 5,
+   "items": 95,
+   "last": "2026-12-06T03:33:38.909231+00:00",
+   "open": 1,
    "by_type": {
     "ads_page": {
-     "tasks": 4,
-     "items": 69
+     "tasks": 5,
+     "items": 95
     }
    },
-   "done_24h": 4,
-   "done_7d": 4,
+   "done_24h": 5,
+   "done_7d": 5,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -669,13 +669,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn85042354_19100101e1_p01",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T03:27:55.550716+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn85042354_19001001e1_p05",
    "type": "ads_page",
    "who": "Ame",
@@ -691,6 +684,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn85042354_19100101e1_p01",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T03:27:55.550716+00:00",
+   "done_at": "2026-12-06T03:33:38.909231+00:00",
+   "items": 26,
+   "tokens": 320527,
+   "usage": "",
+   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s01: 2 doubtful ads (masthead ear house ad; Belt temperature box), all news; large torn/black areas col 1 lower half and cols 6-7 y0.29-0.50 may hide ads. s02: 24 ads; tear removes most of cols 1-3 y0.29-0.50; right half of col 7 lost from y0.48 so 10 records cut_off/partly legible; "
+  },
   {
    "task_id": "AP_sn85042354_19100101e1_p07",
    "type": "ads_page",
@@ -1229,17 +1233,6 @@
    "tokens": null,
    "usage": "",
    "notes": "25 ads, 202 items (130 priced), 1 rate. Fetch failed (HTTP 404 on all batch versions): sn83045081_19050326_e1_p772_000, recorded legible=no. Multi-ad boxes: p244_000 (Kingstree cooperative sale page, ~9 ads, right side cut by damaged page edge, bottom cut), p67_006 (3 ads, bank ad cut at bottom), p543_002 (most of a page: 11 ads plus fiction columns, 69 items). Interpretations: unit 'each' when un"
-  },
-  {
-   "task_id": "ADP009",
-   "type": "ads_transcribe",
-   "who": "Claude pilot C",
-   "claimed_at": "2026-12-05T17:46:29.682888+00:00",
-   "done_at": "2026-12-05T17:55:13.479740+00:00",
-   "items": 25,
-   "tokens": null,
-   "usage": "",
-   "notes": "25/25 crops fetched, no failures. 182 items (148 priced), 1 rate. Interpretations: loan terms ('Borrow $10, pay back $11.50'), bond yields and 'at 100 and interest' treated like interest rates (priced, price_cents null, unit other); stock 'Price $100 Per Share' unit other; 'Formerly Sold Up to $X' (Kleins) kept in discount_text, not regular_price; car installment terms in discount_text; Gimbels to"
   }
  ],
  "released": [
