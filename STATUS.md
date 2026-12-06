@@ -6,7 +6,7 @@ Generated 2026-12-06 05:25 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 9218390 | 0 | 0 | 8 | 0 | 88 |
+| ads_page | 9218389 | 0 | 0 | 9 | 0 | 88 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 0 | 16489 | 0 | 1 | 0 | 13 |
 
@@ -14,8 +14,8 @@ Generated 2026-12-06 05:25 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 3 | 36 | 2221 | 0 min ago |
-| Nathan Nguyen | 2026-12-06 04:33 |  | 0 | 20 | 2130 | 16 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 4 | 36 | 2221 | 0 min ago |
+| Nathan Nguyen | 2026-12-06 04:33 |  | 0 | 20 | 2130 | 17 min ago |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 39 min ago |
 | Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 44 min ago |
 | Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 77 min ago |
@@ -40,8 +40,9 @@ Generated 2026-12-06 05:25 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| AP_sn84026837_18720412e1_p01 | ads_page | David Gringras | 2026-12-06 05:25 | 0 min |
 | AP_sn84020594_18720502e1_p01 | ads_page | David Gringras | 2026-12-06 05:20 | 5 min |
-| AP_sn84020594_18720226e1_p01 | ads_page | David Gringras | 2026-12-06 05:20 | 5 min |
+| AP_sn84020594_18720226e1_p01 | ads_page | David Gringras | 2026-12-06 05:20 | 6 min |
 | AP_sn84020594_18720325e1_p03 | ads_page | David Gringras | 2026-12-06 05:17 | 8 min |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 45 min |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 45 min |
