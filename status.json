@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:35:06.065984+00:00",
+ "generated": "2026-12-06T18:36:51.482515+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642207,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 87
+   "done": 88
   }
  },
  "issues": {
-  "issues": 107,
-  "pages": 470,
+  "issues": 108,
+  "pages": 474,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -103,7 +103,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -391,7 +391,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -518,40 +518,40 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 71,
-    "pages": 259,
+    "issues_touched": 72,
+    "pages": 263,
     "ads": 2222,
     "items": 6930,
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 58,
-    "market_reports": 162,
-    "quotes": 1816
+    "issues_complete": 63,
+    "market_reports": 164,
+    "quotes": 1845
    },
    "checked": "2026-12-06T18:33:38.139470+00:00",
    "calib": [],
-   "done": 78,
-   "items": 4038,
-   "last": "2026-12-06T18:35:05.454335+00:00",
-   "open": 1,
+   "done": 79,
+   "items": 4067,
+   "last": "2026-12-06T18:36:47.193627+00:00",
+   "open": 0,
    "by_type": {
     "market_tables": {
-     "tasks": 57,
-     "items": 1816
+     "tasks": 58,
+     "items": 1845
     },
     "ads_page": {
      "tasks": 21,
      "items": 2222
     }
    },
-   "done_24h": 78,
-   "done_7d": 78,
+   "done_24h": 79,
+   "done_7d": 79,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T18:35:00.508666+00:00",
+    "at": "2026-12-06T18:36:50.933833+00:00",
     "five_hour": {
-     "used_pct": 60.0,
+     "used_pct": 61.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
@@ -908,13 +908,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026837_18730314e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:35:05.454335+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720207e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -972,6 +965,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026837_18730314e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T18:35:05.454335+00:00",
+   "done_at": "2026-12-06T18:36:47.193627+00:00",
+   "items": 29,
+   "tokens": 99210,
+   "usage": "",
+   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 2 reports/29 quotations on s04: Financial and Commercial (4 fractions unreadable -> null: Del. State Bonds, NY Central, Erie, UP) + Christiana farm auction as prose live_stock report (first cow '$56' blurred, consistent with printed average). s01 McLear bond ad excluded. s02,s03 none. Usage meter not visible."
+  },
   {
    "task_id": "MT_sn84026822_18730306e1",
    "type": "market_tables",
@@ -1510,17 +1514,6 @@
    "tokens": 121789,
    "usage": "",
    "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p4 5 reports 75 q, worn print: bond fractions ? with null numbers (5-20s 1862/1865/1868, 10-40s, Erie); Wheat '$1 6?', Oats '5?c' partial; The Markets left edge faded (2nd line mostly illegible, 4 line-start figures lost); Sale of Cows 22 prices for 25 head, $56.30 uncertain. p1-p3 no repor"
-  },
-  {
-   "task_id": "AP_sn84026837_18720501e1_p03",
-   "type": "ads_page",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T16:11:12.781216+00:00",
-   "done_at": "2026-12-06T16:16:25.172365+00:00",
-   "items": 92,
-   "tokens": 255457,
-   "usage": "",
-   "notes": "unattended scheduled run; Claude Opus 5.5, scan-worker subagents; each page split between two workers (ads with box centre x<0.5 / >=0.5), merged and renumbered by coordinator (reading order by column then y); column counts agree on both pages. Usage meter not readable. p3 32 ads (col 1 poem/story, no ads); Smyth/De Normandie recorded as two notices, right-edge letters lost; Medlin street number s"
   }
  ],
  "released": [
