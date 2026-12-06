@@ -1,0 +1,23 @@
+pages 60, text blocks 2963
+rule: keyword OR embedding sim >= 0.3: flags 63% of all text area, 59% of text outside hand-labelled ads
+   card: 42/63 flagged (67%)
+   classified: 30/39 flagged (77%)
+   display: 231/355 flagged (65%)
+   legal: 26/37 flagged (70%)
+   reading_notice: 56/69 flagged (81%)
+   reading notices missed: sn92073908_1900101801_0167 Kodol Dyspepsia Cure reader; sn92073908_1900101801_0167 Roberts' Tasteless Chill Tonic reader; sn92073908_1900101801_0167 One Day Cold Cure reader; sn84026965_1900071101_1160 Louis F. Waibel testimonial reader; sn93067760_1900031401_0250 Electric Bitters reader (Brave Men Fall); sn93067760_1900031401_0250 Hood's readers (An Honest Tale; March and the Lion); sn93067760_1900031401_0250 King's New Discovery reader; sn86071779_1900030701_0714 Hood's reader A Single Fact; sn92065637_1900101901_0293 Hall's Catarrh Cure reader How's This; sn85052076_1910060901_0606 bank reader Not a Real Asset; sn88061179_1922020801_0237 For rent apartment adv. (local items); sn88061179_1922020801_0237 For sale sewing machine adv. (local items); sn88061179_1922020801_0237 For rent apartment adv. (local items 2)
+rule: keyword OR embedding sim >= 0.4: flags 62% of all text area, 58% of text outside hand-labelled ads
+   card: 41/63 flagged (65%)
+   classified: 29/39 flagged (74%)
+   display: 227/355 flagged (64%)
+   legal: 26/37 flagged (70%)
+   reading_notice: 56/69 flagged (81%)
+   reading notices missed: sn92073908_1900101801_0167 Kodol Dyspepsia Cure reader; sn92073908_1900101801_0167 Roberts' Tasteless Chill Tonic reader; sn92073908_1900101801_0167 One Day Cold Cure reader; sn84026965_1900071101_1160 Louis F. Waibel testimonial reader; sn93067760_1900031401_0250 Electric Bitters reader (Brave Men Fall); sn93067760_1900031401_0250 Hood's readers (An Honest Tale; March and the Lion); sn93067760_1900031401_0250 King's New Discovery reader; sn86071779_1900030701_0714 Hood's reader A Single Fact; sn92065637_1900101901_0293 Hall's Catarrh Cure reader How's This; sn85052076_1910060901_0606 bank reader Not a Real Asset; sn88061179_1922020801_0237 For rent apartment adv. (local items); sn88061179_1922020801_0237 For sale sewing machine adv. (local items); sn88061179_1922020801_0237 For rent apartment adv. (local items 2)
+rule: keyword OR embedding sim >= 0.5: flags 62% of all text area, 57% of text outside hand-labelled ads
+   card: 41/63 flagged (65%)
+   classified: 29/39 flagged (74%)
+   display: 226/355 flagged (64%)
+   legal: 26/37 flagged (70%)
+   reading_notice: 56/69 flagged (81%)
+   reading notices missed: sn92073908_1900101801_0167 Kodol Dyspepsia Cure reader; sn92073908_1900101801_0167 Roberts' Tasteless Chill Tonic reader; sn92073908_1900101801_0167 One Day Cold Cure reader; sn84026965_1900071101_1160 Louis F. Waibel testimonial reader; sn93067760_1900031401_0250 Electric Bitters reader (Brave Men Fall); sn93067760_1900031401_0250 Hood's readers (An Honest Tale; March and the Lion); sn93067760_1900031401_0250 King's New Discovery reader; sn86071779_1900030701_0714 Hood's reader A Single Fact; sn92065637_1900101901_0293 Hall's Catarrh Cure reader How's This; sn85052076_1910060901_0606 bank reader Not a Real Asset; sn88061179_1922020801_0237 For rent apartment adv. (local items); sn88061179_1922020801_0237 For sale sewing machine adv. (local items); sn88061179_1922020801_0237 For rent apartment adv. (local items 2)
+(keyword rule alone flags 24% of blocks)
