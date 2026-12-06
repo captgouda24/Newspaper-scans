@@ -308,12 +308,12 @@ def dun_progress(tasks, states):
             p = json.loads(t.get("params") or "{}")
         except Exception:
             continue
-        eds.add(p.get("loc_id"))
+        eds.add((p.get("edition_date") or "")[:4])   # one edition a year; an edition is bound in 2-3 LoC volumes
         for i in p.get("images") or []:
             allimg.add((p.get("loc_id"), i))
             if states.get(t["task_id"]) == "done":
                 doneimg.add((p.get("loc_id"), i))
-    return {"images_total": len(allimg), "images_done": len(doneimg), "editions": len(eds), "printed_pages_per_image": 2}
+    return {"images_total": len(allimg), "images_done": len(doneimg), "editions": len(eds), "volumes": len({v for v, _ in allimg}), "printed_pages_per_image": 2}
 
 
 # Task types that cover whole newspaper pages; only these count toward issues done.
