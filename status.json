@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:25:04.387206+00:00",
+ "generated": "2026-12-06T06:25:28.714213+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,9 +21,9 @@
    "ready": 9218373,
    "held": 0,
    "pilot": 0,
-   "claimed": 11,
+   "claimed": 10,
    "stale": 0,
-   "done": 102
+   "done": 103
   },
   "market_tables": {
    "ready": 0,
@@ -36,7 +36,7 @@
  },
  "issues": {
   "issues": 45,
-  "pages": 202,
+  "pages": 204,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -60,7 +60,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -158,7 +158,7 @@
     "priced_items": 491,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 3,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -218,7 +218,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -248,7 +248,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 4,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -346,30 +346,30 @@
    "who": "Krutarth",
    "units": {
     "issues_touched": 2,
-    "pages": 4,
-    "ads": 228,
-    "items": 672,
-    "priced_items": 104,
+    "pages": 6,
+    "ads": 328,
+    "items": 1133,
+    "priced_items": 232,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T05:56:19.842199+00:00",
    "calib": [],
-   "done": 2,
-   "items": 228,
-   "last": "2026-12-06T06:24:04.324494+00:00",
-   "open": 1,
+   "done": 3,
+   "items": 328,
+   "last": "2026-12-06T06:25:28.068210+00:00",
+   "open": 0,
    "by_type": {
     "ads_page": {
-     "tasks": 2,
-     "items": 228
+     "tasks": 3,
+     "items": 328
     }
    },
-   "done_24h": 2,
-   "done_7d": 2,
+   "done_24h": 3,
+   "done_7d": 3,
    "first": "2026-12-06T05:56:31.739092+00:00"
   },
   {
@@ -412,7 +412,7 @@
     "priced_items": 2599,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 14,
+    "issues_complete": 7,
     "market_reports": 0,
     "quotes": 0
    },
@@ -442,7 +442,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 12,
     "market_reports": 0,
     "quotes": 0
    },
@@ -828,13 +828,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84020594_18720511e1_p01",
-   "type": "ads_page",
-   "who": "Krutarth",
-   "claimed_at": "2026-12-06T06:17:12.549723+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720306e1_p01",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -850,6 +843,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84020594_18720511e1_p01",
+   "type": "ads_page",
+   "who": "Krutarth",
+   "claimed_at": "2026-12-06T06:17:12.549723+00:00",
+   "done_at": "2026-12-06T06:25:28.068210+00:00",
+   "items": 100,
+   "tokens": 299472,
+   "usage": "",
+   "notes": "budget: 2 tasks (this is 2 of 2). Model: Claude Opus 5.5 (claude-opus-5-5), medium effort, 1 worker per page, run in parallel with another task. usage not recorded per task. FETCHER BUG again: loc.gov images for this issue are p1=0477, p2=0480 (not consecutive); fetched with iiif_base from loc.gov ?sp=N and resolve:false, so results are for the correct pages. 19 validator warnings left on purpose:"
+  },
   {
    "task_id": "AP_sn84020594_18720521e1_p03",
    "type": "ads_page",
@@ -1388,17 +1392,6 @@
    "tokens": 402468,
    "usage": "",
    "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. No printed page no./date in running head. s03: 58 ads; prices printed with space for decimal ('14 95') recorded as dollars.cents (validator warns, checked); 12 'Publishers' Department' notices recorded, flagged as possibly paper's own terms; 4 doubtful reading notices; Trustee's Sale"
-  },
-  {
-   "task_id": "AP_sn85042354_19150401e1_p09",
-   "type": "ads_page",
-   "who": "Jack Whitcomb",
-   "claimed_at": "2026-12-06T04:05:54.504198+00:00",
-   "done_at": "2026-12-06T04:16:10.108314+00:00",
-   "items": 126,
-   "tokens": 340767,
-   "usage": "",
-   "notes": "budget: keep going until NO WORK OPEN, told to stop, or usage runs low (session allowance). Model claude-opus-5-5; one worker subagent per page at Opus medium effort; coordinator session at max effort as configured (opened no images). Usage meter not visible to the session. Issue has 12 pages; task covered 9-10. p9: sports page, 9 ads; Foss-Hughes show-room photo recorded as possible reading notic"
   }
  ],
  "released": [
