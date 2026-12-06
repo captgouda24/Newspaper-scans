@@ -69,15 +69,15 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 16.8 h |
 | MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 16.9 h |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 19.2 h |
-| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 19.2 h |
-| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 19.2 h |
+| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 19.3 h |
+| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 19.3 h |
 | AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 19.3 h |
 
 ## Recently finished (latest 25)
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
-| ML_sn84027329_18700113e1 | market_local | Ame | 2026-12-06 23:55 | 48 min |  | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; x; test |
+| ML_sn84027329_18700113e1 | market_local | Ame | 2026-12-06 23:55 | 49 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local; 1 distant; usage 49%->53% (batch of 17 read issues) |
 | ML_sn87076794_18700114e1 | market_local | Ame | 2026-12-06 23:54 | 47 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 4 regions; 2 local; 6 distant; usage 49%->53% (batch of 17 read issues) |
 | ML_sn85026309_18700112e1 | market_local | Ame | 2026-12-06 23:54 | 48 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local (Urbana, corrected by S. L. P. Stone); unclear digits marked... |
 | ML_sn84027239_18700112e1 | market_local | Ame | 2026-12-06 23:54 | 47 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; McGregor store ad, no prices; no market; usage 49%->53% (batch of 17... |
