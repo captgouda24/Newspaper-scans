@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T05:20:10.999667+00:00",
+ "generated": "2026-12-06T05:20:23.553213+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 9218391,
    "held": 0,
    "pilot": 0,
-   "claimed": 10,
+   "claimed": 9,
    "stale": 0,
-   "done": 85
+   "done": 86
   }
  },
  "issues": {
   "issues": 38,
-  "pages": 168,
+  "pages": 170,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -51,7 +51,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -179,7 +179,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,7 +277,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -337,30 +337,30 @@
    "who": "David Gringras",
    "units": {
     "issues_touched": 19,
-    "pages": 57,
-    "ads": 1827,
-    "items": 6250,
-    "priced_items": 1580,
+    "pages": 59,
+    "ads": 1914,
+    "items": 6539,
+    "priced_items": 1622,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 9,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T05:11:03.863368+00:00",
    "calib": [],
-   "done": 33,
-   "items": 1827,
-   "last": "2026-12-06T05:20:10.454997+00:00",
-   "open": 5,
+   "done": 34,
+   "items": 1914,
+   "last": "2026-12-06T05:20:22.951319+00:00",
+   "open": 4,
    "by_type": {
     "ads_page": {
-     "tasks": 33,
-     "items": 1827
+     "tasks": 34,
+     "items": 1914
     }
    },
-   "done_24h": 33,
-   "done_7d": 33,
+   "done_24h": 34,
+   "done_7d": 34,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -373,7 +373,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -710,13 +710,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84026837_18720422e1_p03",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T05:13:40.170133+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720325e1_p03",
    "type": "ads_page",
    "who": "David Gringras",
@@ -774,6 +767,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84026837_18720422e1_p03",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T05:13:40.170133+00:00",
+   "done_at": "2026-12-06T05:20:22.951319+00:00",
+   "items": 87,
+   "tokens": 327506,
+   "usage": "",
+   "notes": "s03 (30 ads): no legible page number; Anchor Line steerage fare and dentist gas-extraction price each have an illegible digit, left null. s04 (57 ads): blank header strip, date from Financial column; W&W RR instalment '$500 per share' probably $5.00, left null; harness advertiser name illegible; 13 Societies lodge listings included as cards (may be unpaid directory); McLear & Son quotation table w"
+  },
   {
    "task_id": "AP_sn84026837_18720422e1_p01",
    "type": "ads_page",
@@ -1312,17 +1316,6 @@
    "tokens": 313015,
    "usage": "24% \u2192 26%",
    "notes": "usage 24%->26%. budget: until queue empty/stop/low usage, fresh session after 3-4 tasks. Model: Claude Opus (claude-opus-5-5), medium effort, one worker subagent per page. Issue has 16 pages; task covered 15-16. s15: 63 ads, column counts match; Bermuda and Quebec sections in col 7 unruled, recorded as one Quebec S. S. Co. ad; Girofle-Girofla Springs Park item recorded as possible reading notice; "
-  },
-  {
-   "task_id": "AP_sn85042354_19100701e1_p05",
-   "type": "ads_page",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T03:48:19.551575+00:00",
-   "done_at": "2026-12-06T03:51:45.601589+00:00",
-   "items": 12,
-   "tokens": 258575,
-   "usage": "",
-   "notes": "budget: unattended hourly run, daily limit 20; model claude-opus-5-5 medium (coordinator+2 workers); usage meter not visible. Issue has 16 pages; task covered 5-6. s05: 7 ads; Miller Bros. Co. big ad cols 4-7 one record; Paris Patterns (paper's own pattern feature with order coupon) recorded as ad with doubt note; PRR $1.50 Baltimore and Barr's candy at Danforth's reading notices (asterisk-marked)"
   }
  ],
  "released": [
