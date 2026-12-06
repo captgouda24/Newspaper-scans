@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 05:55 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 05:56 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -14,12 +14,12 @@ Generated 2026-12-06 05:55 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Krutarth | 2026-12-06 05:55 |  | 0 | 0 | 0 | 0 min ago |
+| Krutarth | 2026-12-06 05:56 |  | 0 | 0 | 0 | 0 min ago |
 | David Gringras | 2026-12-06 05:11 |  | 3 | 40 | 2843 | 1 min ago |
-| Thadeus | 2026-12-06 05:46 |  | 1 | 0 | 0 | 8 min ago |
+| Thadeus | 2026-12-06 05:46 |  | 1 | 0 | 0 | 9 min ago |
 | Nathan Nguyen | 2026-12-06 05:33 |  | 0 | 20 | 2130 | 47 min ago |
-| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 69 min ago |
-| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 74 min ago |
+| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 70 min ago |
+| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 75 min ago |
 | Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 107 min ago |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 109 min ago |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 2.8 h ago |
@@ -42,16 +42,16 @@ Generated 2026-12-06 05:55 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| AP_sn84020594_18720216e1_p03 | ads_page | Thadeus | 2026-12-06 05:47 | 8 min |
+| AP_sn84020594_18720216e1_p03 | ads_page | Thadeus | 2026-12-06 05:47 | 9 min |
 | AP_sn84020594_18720521e1_p01 | ads_page | David Gringras | 2026-12-06 05:41 | 15 min |
 | AP_sn84020594_18720423e1_p03 | ads_page | David Gringras | 2026-12-06 05:36 | 20 min |
-| AP_sn84026837_18720412e1_p01 | ads_page | David Gringras | 2026-12-06 05:25 | 30 min |
-| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 75 min |
+| AP_sn84026837_18720412e1_p01 | ads_page | David Gringras | 2026-12-06 05:25 | 31 min |
+| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 76 min |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 76 min |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 76 min |
 | AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 78 min |
 | AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 107 min |
-| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 107 min |
+| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 108 min |
 
 ## Recently finished (latest 25)
 
