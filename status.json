@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T23:27:59.917500+00:00",
+ "generated": "2026-12-06T23:29:20.948230+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 23281,
    "held": 0,
    "pilot": 0,
-   "claimed": 27,
+   "claimed": 24,
    "stale": 0,
-   "done": 8
+   "done": 11
   },
   "market_tables": {
    "ready": 10,
@@ -68,11 +68,11 @@
  "local_markets": {
   "issues_total": 23316,
   "issues_quarterly": 7773,
-  "issues_done": 8,
+  "issues_done": 11,
   "issues_with_local": 1,
   "price_rows": 30,
   "papers_total": 173,
-  "papers_seen": 8,
+  "papers_seen": 10,
   "papers_with_local": 1
  },
  "people": [
@@ -129,7 +129,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -205,25 +205,25 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 4,
+   "done": 7,
    "items": 4761,
-   "last": "2026-12-06T23:27:56.842929+00:00",
-   "open": 10,
+   "last": "2026-12-06T23:29:20.179342+00:00",
+   "open": 7,
    "by_type": {
     "dun_refbook_pages": {
      "tasks": 2,
      "items": 4761
     },
     "market_local": {
-     "tasks": 2,
+     "tasks": 5,
      "items": 0
     }
    },
-   "done_24h": 2,
-   "done_7d": 4,
+   "done_24h": 5,
+   "done_7d": 7,
    "first": "2026-12-05T17:12:52.104091+00:00",
    "limits": {
-    "at": "2026-12-06T22:55:57.257110+00:00",
+    "at": "2026-12-06T23:29:20.172647+00:00",
     "seven_day": {
      "used_pct": 86.0,
      "resets_at": "2026-12-11T14:00:00+00:00"
@@ -347,7 +347,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -577,7 +577,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 33,
+    "issues_complete": 26,
     "market_reports": 69,
     "quotes": 763
    },
@@ -612,7 +612,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 83,
+    "issues_complete": 86,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1103,13 +1103,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84027352_18700414e1",
-   "type": "market_local",
-   "who": "Claude (owner session)",
-   "claimed_at": "2026-12-06T23:27:56.836545+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84024207_18700113e1",
    "type": "market_local",
    "who": "Ame",
@@ -1117,24 +1110,10 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn83035216_18700115e1",
-   "type": "market_local",
-   "who": "Claude (owner session)",
-   "claimed_at": "2026-12-06T23:27:56.832548+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84020594_18720502e1",
    "type": "market_tables",
    "who": "David Gringras",
    "claimed_at": "2026-12-06T07:06:18.009930+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84027398_18700414e1",
-   "type": "market_local",
-   "who": "Claude (owner session)",
-   "claimed_at": "2026-12-06T23:27:56.838941+00:00",
    "stale": false
   },
   {
@@ -1251,6 +1230,39 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn84027398_18700414e1",
+   "type": "market_local",
+   "who": "Claude (owner session)",
+   "claimed_at": "2026-12-06T23:27:56.838941+00:00",
+   "done_at": "2026-12-06T23:29:20.179342+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions: nothing to read (feeder); owner live test of feeder"
+  },
+  {
+   "task_id": "ML_sn84027352_18700414e1",
+   "type": "market_local",
+   "who": "Claude (owner session)",
+   "claimed_at": "2026-12-06T23:27:56.836545+00:00",
+   "done_at": "2026-12-06T23:29:20.177065+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions: nothing to read (feeder); owner live test of feeder"
+  },
+  {
+   "task_id": "ML_sn83035216_18700115e1",
+   "type": "market_local",
+   "who": "Claude (owner session)",
+   "claimed_at": "2026-12-06T23:27:56.832548+00:00",
+   "done_at": "2026-12-06T23:29:20.173701+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions: nothing to read (feeder); owner live test of feeder"
+  },
   {
    "task_id": "ML_sn85026309_18700413e1",
    "type": "market_local",
@@ -1767,39 +1779,6 @@
    "tokens": 92157,
    "usage": "",
    "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 2 reports/20 q on s04: McLear securities/gold (15 q; New Fives '115 1/?' null; gold 116 3/8) + Brandywine Mills (5 q; wheat '1.90@ 2.0' as printed; no units). s01-s03 none (ice/coal dealer ads to ads task). Usage meter not visible."
-  },
-  {
-   "task_id": "MT_sn84026837_18730607e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:56:07.376129+00:00",
-   "done_at": "2026-12-06T18:59:26.924548+00:00",
-   "items": 21,
-   "tokens": 101418,
-   "usage": "",
-   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 3 reports/21 q on s04: McLear securities/gold (5-20s 1867/1868, Del. State Bonds fractions null; Reading/UP smudged), Brandywine Mills (wheat '2.0' as printed), borderline strawberry news item with Smyrna price 'ten cents' (1 warning). s01-s03 none (ice/dry-goods ads to ads task). Usage meter not visible."
-  },
-  {
-   "task_id": "MT_sn84026837_18730626e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:56:11.065295+00:00",
-   "done_at": "2026-12-06T18:59:15.111193+00:00",
-   "items": 20,
-   "tokens": 103094,
-   "usage": "",
-   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 2 reports/20 q on s04: McLear securities/gold (15 q; 10 blurred fractions -> null) + Brandywine Mills (5 q; wheat '1.90@ 2.0' as printed; no units). s01-s03 none (freight rates, stock shipments, colt sale in news; coal/ice ads to ads task). Usage meter not visible."
-  },
-  {
-   "task_id": "MT_sn84020594_18730607e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:56:14.742640+00:00",
-   "done_at": "2026-12-06T18:58:59.705290+00:00",
-   "items": 25,
-   "tokens": 105603,
-   "usage": "",
-   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 3 reports/25 q. s01 Philadelphia Markets (two flour prices spelled out in words -> null with likely readings; shortened highs '1.55@78','1.50@65' read 1.78/1.65 -> 2 warnings; gold 17 7/8 premium) + Brandywine Mills (corn no price). s04 Robinson Stocks, Gold (11 q; US 81 6s '12? ?/4' null; gold 117 5/8 partly;"
   }
  ],
  "released": [
