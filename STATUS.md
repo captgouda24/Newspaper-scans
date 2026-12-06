@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Nathan Nguyen | 2026-12-06 18:33 |  | 0 | 100 | 4631 | 0 min ago | 81% | 24% | 2026-12-09 18:00 | 0 min ago |
 | Benjamin Bjerkan-Wade |  |  | 5 | 0 | 0 | 16 min ago |  |  |  |  |
-| Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 20 min ago | 21% | 46% | 2026-12-08 19:00 | 20 min ago |
+| Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 21 min ago | 21% | 46% | 2026-12-08 19:00 | 21 min ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 2.7 h ago | 43% | 16% | 2026-12-11 16:00 | 2.7 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 10.7 h ago |  | 99% | 2026-12-09 20:00 | 10.7 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 12.0 h ago |  |  |  |  |
