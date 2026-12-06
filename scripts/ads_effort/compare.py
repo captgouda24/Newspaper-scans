@@ -8,7 +8,7 @@ Prints per-level agreement with the reference, and a list of contested cells for
 import json, re, sys, collections
 from pathlib import Path
 D = Path(sys.argv[1]); ADJ = json.load(open(sys.argv[2])) if len(sys.argv) > 2 else {}
-LEVELS = ["low", "medium", "high", "xhigh", "max"]
+LEVELS = ["low", "medium", "high", "xhigh", "max", "sonnet", "haiku"]
 def norm(s): return re.sub(r"[^a-z0-9]", "", (s or "").lower())
 def feats(r):
     items = r.get("items") or []

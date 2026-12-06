@@ -56,13 +56,16 @@ elif cmd == "score":
     P = Path(sys.argv[2]); G = bycol(list(csv.DictReader(open(P / "gold.csv"))))
     res = {}
     for run in sys.argv[3:]:
-        R = bycol(rows(P / run)); c = {f: 0 for f in FIELDS}; n = 0; matched = 0
+        R = bycol(rows(P / run)); c = {f: 0 for f in FIELDS}; n = 0; matched = 0; excl = {f: 0 for f in FIELDS}
         for col, Gc in G.items():
             Rc = R.get(col, []); n += len(Gc)
             for i, j in align(Gc, Rc):
                 matched += 1
-                for f in FIELDS: c[f] += eq(f, Gc[i][f], Rc[j][f])
-        res[run] = {"gold_rows": n, "found": matched, **c}
+                for f in FIELDS:
+                    if Gc[i][f] == "<?>": excl[f] += 1; continue   # unreadable even at full resolution: not scored
+                    c[f] += eq(f, Gc[i][f], Rc[j][f])
+        for f in FIELDS: excl[f] += sum(1 for Gc in G.values() for g in Gc if g[f] == "<?>") - excl[f]   # count exclusions on unmatched rows too
+        res[run] = {"gold_rows": n, "found": matched, **c, "excluded": excl}
         print(run, json.dumps(res[run]))
     json.dump(res, open(P / "scores.json", "w"), indent=1)
 elif cmd == "summary":
@@ -74,7 +77,9 @@ elif cmd == "summary":
         for run, s in json.load(open(Path(P) / "scores.json")).items():
             fam = re.sub(r"\d+$", "", run); t = tot.setdefault(fam, {"gold_rows": 0, "found": 0, **{f: 0 for f in FIELDS}})
             for k in t: t[k] += s[k]
+            for f, e in s.get("excluded", {}).items(): t.setdefault("ex_" + f, 0); t["ex_" + f] += e
     print(f"{'model':10} {'rows':>6} " + " ".join(f"{f[:12]:>22}" for f in ["found"] + FIELDS))
     for fam, t in tot.items():
         n = t["gold_rows"]
-        print(f"{fam:10} {n:>6} " + " ".join(f"{t[f]/n:>8.2%} (lo {wilson_lo(t[f], n):.1%})" for f in ["found"] + FIELDS))
+        def d(f): return n - t.get("ex_" + f, 0) if f != "found" else n
+        print(f"{fam:10} {n:>6} " + " ".join(f"{t[f]/d(f):>8.2%} (lo {wilson_lo(t[f], d(f)):.1%})" for f in ["found"] + FIELDS))

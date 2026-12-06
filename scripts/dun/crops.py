@@ -21,6 +21,7 @@ ink = (a < INK)
 def span(mask_1d, thr):
     idx = np.where(mask_1d > thr)[0]; return (int(idx[0]), int(idx[-1])) if len(idx) else None
 meta = []
+MIN_COL_PX = 360   # at 50%: below this column width (1918-24 reels ~310px; 1900-17 ~400px), crops are written at full resolution
 for side, (x0, x1) in (("L", (0, W // 2)), ("R", (W // 2, W))):
     # restrict to paper: smooth brightness, paper is light; the film border is near-black
     from PIL import ImageFilter
@@ -55,7 +56,18 @@ for side, (x0, x1) in (("L", (0, W // 2)), ("R", (W // 2, W))):
             sy0 = int(top + s * sh - 0.04 * sh); sy1 = int(top + (s + 1) * sh + 0.04 * sh)
             cx0c, cx1c, sy0c, sy1c = max(cx0, 0), min(cx1, W), max(sy0, 0), min(sy1, H)
             name = f"{ident}_{img:04d}_{side}_c{c+1}_s{s+1}.jpg"
-            im.crop((cx0c, sy0c, cx1c, sy1c)).save(out / name, quality=90)
+            if cw >= MIN_COL_PX:
+                im.crop((cx0c, sy0c, cx1c, sy1c)).save(out / name, quality=90)
+            else:
+                # small-scale reel (e.g. 1918-1924): half-resolution columns are too small to read ratings reliably
+                # (held-out test: 85-93% vs 99-100% at full resolution), so fetch this crop at full resolution
+                u = f"{base}/{2*cx0c},{2*sy0c},{2*(cx1c-cx0c)},{2*(sy1c-sy0c)}/full/0/default.jpg"
+                for _a in range(4):
+                    try:
+                        Image.open(io.BytesIO(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "newspaper-scans-dun/0.1"}), timeout=120).read())).convert("L").save(out / name, quality=90); break
+                    except Exception:
+                        if _a == 3: raise
+                        import time; time.sleep(3 * (_a + 1))
             meta.append(dict(file=name, side=side, column=c + 1, segment=s + 1,
                              iiif_full_res=f"{base}/{2*cx0c},{2*sy0c},{2*(cx1c-cx0c)},{2*(sy1c-sy0c)}/full/0/default.jpg"))
 json.dump(meta, open(out / f"{ident}_{img:04d}_crops.json", "w"), indent=1)
