@@ -6,7 +6,7 @@ Generated 2026-12-06 03:52 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 2904 | 0 | 0 | 3 | 0 | 37 |
+| ads_page | 2903 | 0 | 0 | 4 | 0 | 37 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 1 | 16489 | 0 | 0 | 0 | 13 |
 
@@ -14,8 +14,8 @@ Generated 2026-12-06 03:52 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Ame | 2026-12-06 03:31 | dun_refbook_pages: pass | 0 | 8 | 6176 | 0 min ago |
-| Nathan Nguyen | 2026-12-06 03:34 |  | 0 | 5 | 164 | 0 min ago |
+| Ame | 2026-12-06 03:31 | dun_refbook_pages: pass | 1 | 8 | 6176 | 0 min ago |
+| Nathan Nguyen | 2026-12-06 03:34 |  | 0 | 5 | 164 | 1 min ago |
 | David Gringras | 2026-12-06 03:17 |  | 2 | 12 | 180 | 1 min ago |
 | Noah Collins | 2026-12-06 03:47 |  | 1 | 6 | 172 | 4 min ago |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 45 min ago |
@@ -26,7 +26,7 @@ Generated 2026-12-06 03:52 UTC, after the latest queue action. It updates whenev
 | Claude pilot K |  |  | 0 | 1 | 25 | 9.4 h ago |
 | Claude pilot E |  |  | 0 | 4 | 100 | 9.5 h ago |
 | Claude pilot H |  |  | 0 | 2 | 50 | 9.5 h ago |
-| Claude pilot G |  |  | 0 | 2 | 50 | 9.5 h ago |
+| Claude pilot G |  |  | 0 | 2 | 50 | 9.6 h ago |
 | Claude pilot J |  |  | 0 | 1 | 25 | 9.6 h ago |
 | Claude pilot I |  |  | 0 | 1 | 25 | 9.6 h ago |
 | Claude pilot C |  |  | 0 | 2 | 50 | 9.7 h ago |
@@ -39,6 +39,7 @@ Generated 2026-12-06 03:52 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| AP_sn85042354_19100701e1_p03 | ads_page | Ame | 2026-12-06 03:52 | 0 min |
 | AP_sn85042354_19100701e1_p11 | ads_page | David Gringras | 2026-12-06 03:50 | 1 min |
 | AP_sn85042354_19150101e1_p09 | ads_page | David Gringras | 2026-12-06 03:49 | 3 min |
 | AP_sn85042354_19050401e1_p07 | ads_page | Noah Collins | 2026-12-06 03:48 | 4 min |
