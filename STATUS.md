@@ -9,7 +9,7 @@ Generated 2026-12-06 20:34 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
-| map_edges | 175 | 0 | 0 | 2 | 0 | 15 |
+| map_edges | 174 | 0 | 0 | 3 | 0 | 15 |
 | market_tables | 2642187 | 0 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -18,7 +18,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 2 | 20 | 12279 | 0 min ago | 31% | 84% | 2026-12-07 11:00 | 2 min ago |
+| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 3 | 20 | 12279 | 0 min ago | 31% | 84% | 2026-12-07 11:00 | 2 min ago |
 | Nathan Nguyen | 2026-12-06 20:33 |  | 0 | 100 | 4631 | 87 min ago | 81% | 24% | 2026-12-09 18:00 | 87 min ago |
 | Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 107 min ago | 21% | 46% | 2026-12-08 19:00 | 107 min ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 4.1 h ago | 43% | 16% | 2026-12-11 16:00 | 4.1 h ago |
@@ -48,6 +48,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| M00258 | map_edges | Lorenzo Ruffino | 2026-12-06 20:34 | 0 min |
 | M00228 | map_edges | Lorenzo Ruffino | 2026-12-06 20:34 | 0 min |
 | M00266 | map_edges | Lorenzo Ruffino | 2026-12-06 20:34 | 0 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 13.5 h |
