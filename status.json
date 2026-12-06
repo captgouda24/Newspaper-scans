@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T15:59:24.818368+00:00",
+ "generated": "2026-12-06T16:01:39.496392+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642257,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 34
+   "done": 35
   }
  },
  "issues": {
-  "issues": 60,
-  "pages": 280,
+  "issues": 61,
+  "pages": 284,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -103,7 +103,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -235,7 +235,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -266,7 +266,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -297,7 +297,7 @@
     "priced_items": 457,
     "dun_pages": 10,
     "dun_lines": 15125,
-    "issues_complete": 4,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -377,7 +377,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -476,7 +476,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 27,
+    "issues_complete": 37,
     "market_reports": 69,
     "quotes": 763
    },
@@ -504,40 +504,40 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 25,
-    "pages": 73,
+    "issues_touched": 26,
+    "pages": 77,
     "ads": 2130,
     "items": 6695,
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 19,
-    "market_reports": 27,
-    "quotes": 364
+    "issues_complete": 14,
+    "market_reports": 31,
+    "quotes": 401
    },
    "checked": "2026-12-06T15:33:38.318441+00:00",
    "calib": [],
-   "done": 29,
-   "items": 2494,
-   "last": "2026-12-06T15:59:24.199974+00:00",
-   "open": 1,
+   "done": 30,
+   "items": 2531,
+   "last": "2026-12-06T16:01:35.924933+00:00",
+   "open": 0,
    "by_type": {
     "market_tables": {
-     "tasks": 9,
-     "items": 364
+     "tasks": 10,
+     "items": 401
     },
     "ads_page": {
      "tasks": 20,
      "items": 2130
     }
    },
-   "done_24h": 29,
-   "done_7d": 29,
+   "done_24h": 30,
+   "done_7d": 30,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T15:59:18.792608+00:00",
+    "at": "2026-12-06T16:01:38.859330+00:00",
     "five_hour": {
-     "used_pct": 10.0,
+     "used_pct": 11.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
@@ -880,13 +880,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84020594_18720627e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T15:59:24.199974+00:00",
-   "stale": false
-  },
-  {
    "task_id": "Djan1910v167p1_0317",
    "type": "dun_refbook_pages",
    "who": "Ame",
@@ -958,6 +951,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84020594_18720627e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T15:59:24.199974+00:00",
+   "done_at": "2026-12-06T16:01:35.924933+00:00",
+   "items": 37,
+   "tokens": 113474,
+   "usage": "",
+   "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p1 Philadelphia Markets 9 q: gold printed '13 5/8' (premium only), kept as printed with note; whiskey and corn no unit, cents. p2 prose gold close 113 3/8; securities/cotton advances (changes only) in notes. p4 2 reports 27 q: ink blot over 5-20s 1865/1865/1868 fractions and whole 1867 figu"
+  },
   {
    "task_id": "MT_sn84026837_18720607e1",
    "type": "market_tables",
@@ -1496,17 +1500,6 @@
    "tokens": 388074,
    "usage": "",
    "notes": "s03 (81 ads): no page number or dateline; castor-set price .90 or .96 left null; Inman steerage to Paris read as 38 ('fairly clear', could be 33), noted. s04 (117 ads): p4 of 4, dateline May 21 1872; 9 Societies lodge listings (probably unpaid directory), 2 possible reading notices, R. R. Robinson quotation table with mostly illegible fractions; faint Kennard dress-goods digits null. Usage meter n"
-  },
-  {
-   "task_id": "AP_sn84026837_18720607e1_p01",
-   "type": "ads_page",
-   "who": "Krutarth",
-   "claimed_at": "2026-12-06T06:17:09.255990+00:00",
-   "done_at": "2026-12-06T06:24:04.324494+00:00",
-   "items": 62,
-   "tokens": 271365,
-   "usage": "",
-   "notes": "budget: 2 tasks (this is 1 of 2). Model: Claude Opus 5.5 (claude-opus-5-5), medium effort, 1 worker per page, run in parallel with another task. usage not recorded per task (2 tasks ran at once). Image addresses taken from loc.gov per page (?sp=N) because fetch_page_tiles.py assumes consecutive image numbers (wrong for another issue, see AP_sn84020594_18720511e1_p03); here they were consecutive (0"
   }
  ],
  "released": [
