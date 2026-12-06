@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T05:41:12.523789+00:00",
+ "generated": "2026-12-06T05:46:24.331860+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 9218386,
    "held": 0,
    "pilot": 0,
-   "claimed": 10,
+   "claimed": 9,
    "stale": 0,
-   "done": 90
+   "done": 91
   }
  },
  "issues": {
-  "issues": 40,
-  "pages": 178,
+  "issues": 41,
+  "pages": 180,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -51,7 +51,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,7 +277,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -336,31 +336,31 @@
   {
    "who": "David Gringras",
    "units": {
-    "issues_touched": 23,
-    "pages": 66,
-    "ads": 2538,
-    "items": 8126,
-    "priced_items": 1977,
+    "issues_touched": 24,
+    "pages": 68,
+    "ads": 2636,
+    "items": 8546,
+    "priced_items": 2104,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 8,
+    "issues_complete": 9,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T05:11:03.863368+00:00",
    "calib": [],
-   "done": 38,
-   "items": 2538,
-   "last": "2026-12-06T05:41:11.936277+00:00",
-   "open": 5,
+   "done": 39,
+   "items": 2636,
+   "last": "2026-12-06T05:46:23.707046+00:00",
+   "open": 4,
    "by_type": {
     "ads_page": {
-     "tasks": 38,
-     "items": 2538
+     "tasks": 39,
+     "items": 2636
     }
    },
-   "done_24h": 38,
-   "done_7d": 38,
+   "done_24h": 39,
+   "done_7d": 39,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -373,7 +373,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -724,13 +724,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84020594_18720502e1_p01",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T05:20:27.213931+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720312e1_p01",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -774,6 +767,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84020594_18720502e1_p01",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T05:20:27.213931+00:00",
+   "done_at": "2026-12-06T05:46:23.707046+00:00",
+   "items": 98,
+   "tokens": 350343,
+   "usage": "",
+   "notes": "s01 (42 ads): printed p1, Thu May 2 1872, Vol. VII No. 1729; M. M. Child mortgage range top $3,500 or $8,500, high left null; quilt and matting prices each have an unreadable digit (null); 3 death notices (possibly paid) and 3 possible reading notices. s02 (56 ads): no page number, 'Thursday Afternoon, May 2'; flour weights first digit unreadable ([?]8, probably 28 lbs); one flour price and castor"
+  },
   {
    "task_id": "AP_sn84020594_18720226e1_p01",
    "type": "ads_page",
@@ -1312,17 +1316,6 @@
    "tokens": 267740,
    "usage": "",
    "notes": "budget: until 5-hour limit; model Claude Opus 5.5 medium effort (worker subagents per page); usage meter not reported. s03: church page, 3 ads; Paris Patterns recorded as paper's own mail-order ad but may be unpaid feature; pattern sizes/yardage fractions blurred. s04: editorial page, 11 ads; 2 col-1 records are the paper's circulation certificates (may not be paid); Hudson Supply local appears tw"
-  },
-  {
-   "task_id": "AP_sn85042354_19150101e1_p09",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T03:49:24.653196+00:00",
-   "done_at": "2026-12-06T03:58:07.970141+00:00",
-   "items": 80,
-   "tokens": 377467,
-   "usage": "",
-   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s09 (printed p9, sports): 5 ads; Castoria left edge cut at margin, Dr Theel last line truncated. s10 (printed p10, classified page): 75 ads, column counts agree; 'Information for Travelers' timetable recorded as display (probably paper-compiled service, noted); birthday horoscope lef"
   }
  ],
  "released": [
