@@ -9,7 +9,7 @@ Generated 2026-12-06 15:44 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 4 | 0 | 110 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16481 | 0 | 0 | 4 | 0 | 18 |
-| market_tables | 2642263 | 0 | 0 | 6 | 0 | 29 |
+| market_tables | 2642262 | 0 | 0 | 7 | 0 | 29 |
 
 ## People
 
@@ -17,14 +17,14 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nathan Nguyen | 2026-12-06 15:33 |  | 0 | 24 | 2293 | 0 min ago | 5% | 14% | 2026-12-09 18:00 | 0 min ago |
+| Nathan Nguyen | 2026-12-06 15:33 |  | 1 | 24 | 2293 | 0 min ago | 5% | 14% | 2026-12-09 18:00 | 0 min ago |
 | Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 4 | 14 | 12402 | 1 min ago | 71% | 40% | 2026-12-08 19:00 | 1 min ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 7.3 h ago |  | 99% | 2026-12-09 20:00 | 7.3 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 8.6 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 9.1 h ago |  |  |  |  |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 9.3 h ago |  |  |  |  |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 11.0 h ago |  |  |  |  |
-| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 11.0 h ago |  |  |  |  |
+| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 11.1 h ago |  |  |  |  |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 11.6 h ago |  |  |  |  |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 12.6 h ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 18.8 h ago |  |  |  |  |
@@ -46,8 +46,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| MT_sn84020594_18720708e1 | market_tables | Nathan Nguyen | 2026-12-06 15:44 | 0 min |
 | Djan1905v147p1_0187 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 23 min |
-| Djan1910v167p1_0317 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 23 min |
+| Djan1910v167p1_0317 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 24 min |
 | Djan1905v147p1_0177 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 24 min |
 | Djan1905v147p1_0175 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 24 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.6 h |
