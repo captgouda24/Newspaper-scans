@@ -1,0 +1,23 @@
+{
+ "task_id": "Djan1910v167p1_0317",
+ "type": "dun_refbook_pages",
+ "who": "Ame",
+ "claimed_at": "2026-12-06T15:21:18.450079+00:00",
+ "done_at": "2026-12-06T18:44:57.317402+00:00",
+ "session": "074fe5e6-ccc8-56cf-ae70-94eef3bca2c7",
+ "main_commit": "9e7b17d8648a536c374e7140eb43ba7ca9471ead",
+ "items": 2924,
+ "tokens": 323462,
+ "notes": "usage 44%->46% (reading includes part of next task's workers; the 5-hour limit was hit mid-task and reset); budget: until usage 80%; model Opus 5.5 low effort, scan-worker per page side; the 4 page workers were cut off by the 5-hour limit after writing all 60 files (spot-check confirmed last file complete); their token counts were lost in a container restart, so tokens are estimated at 69k each (+ actual fix and spot-check workers); spot-check 10/10; 2 lines had an extra empty field, removed (no readings changed); towns fixed: task start = SPENCER (heading at bottom of image 0316), 0318 L c1 s1 = TRUESDALE, 0318 R c1 s1 = WALL LAKE; 1 hard error kept: Griffith Bros. printed J 2-1/2 (smudged, 3-1/2 not fully ruled out), has X| note",
+ "limits": {
+  "at": "2026-12-06T18:44:59.519395+00:00",
+  "five_hour": {
+   "used_pct": 14.0,
+   "resets_at": "2026-12-06T23:40:00+00:00"
+  },
+  "seven_day": {
+   "used_pct": 45.0,
+   "resets_at": "2026-12-08T19:00:00+00:00"
+  }
+ }
+}
