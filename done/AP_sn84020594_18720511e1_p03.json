@@ -1,0 +1,12 @@
+{
+ "task_id": "AP_sn84020594_18720511e1_p03",
+ "type": "ads_page",
+ "who": "Krutarth",
+ "claimed_at": "2026-12-06T05:56:31.739092+00:00",
+ "done_at": "2026-12-06T06:15:22.909971+00:00",
+ "session": "8b69d8b0-e7ba-55e7-85d4-a9a2ca3a9308",
+ "main_commit": "6c3a5e004a1f459555282228ba25d4e4387b41f1",
+ "items": 166,
+ "tokens": 341041,
+ "notes": "budget: 1 task (trial). Model: Claude Opus 5.5 (claude-opus-5-5), medium effort, 1 worker per page. usage 5h 2%->26%, weekly 14%->17% (NOT accurate: the collaborator ran other work at the same time). FETCHER BUG: fetch_page_tiles.py assumes consecutive image numbers per issue; here loc.gov has p1=0477, p2=0480, p3=0481, p4=0482. With resolve:true, p3 failed (0479 404) and p4 silently fetched 0480, which is PAGE 2. I fetched with a local params copy giving iiif_base 0481/0482 and resolve:false; results are for the correct pages 3 and 4. Other tasks may have silently transcribed wrong pages. s03: 64 ads, all advertising; read mainly from 26 native zooms, only 2 of 6 tiles opened; Anchor Line steerage fare reads $28.9 (rate_cents null); timetable digits partly legible. s04: 102 ads; silk prices printed with raised cents and no point were written as $1.25 etc. in price_text (not strictly verbatim; noted in records); one Kennard silk price illegible; doubtful reading notices kept with notes (Thomas Wilson coal, Nye's free lunch, John Maris grocery, C.R.I. Co. lot sale, Foster's drug store, Wilmington Institute book list)."
+}
