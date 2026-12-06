@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:53:55.990588+00:00",
+ "generated": "2026-12-06T06:54:05.184515+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,9 +29,9 @@
    "ready": 2642283,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 8
+   "done": 9
   }
  },
  "issues": {
@@ -60,7 +60,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -158,7 +158,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -188,7 +188,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -248,7 +248,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 2,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -316,7 +316,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -412,28 +412,28 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 18,
-    "market_reports": 27,
-    "quotes": 293
+    "issues_complete": 26,
+    "market_reports": 33,
+    "quotes": 401
    },
    "checked": "2026-12-06T05:11:03.863368+00:00",
    "calib": [],
-   "done": 56,
-   "items": 3987,
-   "last": "2026-12-06T06:53:55.337545+00:00",
-   "open": 7,
+   "done": 57,
+   "items": 4095,
+   "last": "2026-12-06T06:54:04.530562+00:00",
+   "open": 6,
    "by_type": {
     "ads_page": {
      "tasks": 48,
      "items": 3694
     },
     "market_tables": {
-     "tasks": 8,
-     "items": 293
+     "tasks": 9,
+     "items": 401
     }
    },
-   "done_24h": 56,
-   "done_7d": 56,
+   "done_24h": 57,
+   "done_7d": 57,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -446,7 +446,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 11,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -776,13 +776,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026822_18700929e1",
-   "type": "market_tables",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T06:48:07.482673+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84026836_18720213e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -861,6 +854,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026822_18700929e1",
+   "type": "market_tables",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T06:48:07.482673+00:00",
+   "done_at": "2026-12-06T06:54:04.530562+00:00",
+   "items": 108,
+   "tokens": 128479,
+   "usage": "",
+   "notes": "6 reports, all p3 'Financial and Commercial' column: Wilmington securities/gold, Domestic Markets, Philadelphia, Baltimore, Philadelphia by telegraph, Philadelphia cattle; pp1, 2, 4 none. '$6 12 1/2' and '$6 75@6 87 1/2' do not parse (noted); corn '98c@$1' recorded 98-100 cents; Baltimore corn '$1@1 5' recorded 1.00-1.05. Usage meter about 20% plan-wide (as read by the collaborator, other sessions"
+  },
   {
    "task_id": "MT_sn84026837_18720412e1",
    "type": "market_tables",
@@ -1399,17 +1403,6 @@
    "tokens": 384353,
    "usage": "",
    "notes": "model: Claude Opus 5.5, medium effort (coordinator + 1 worker per page, batch mode). budget: until session limit. usage meter not read. No printed page numbers. s03: 80 ads; read via 28 native column zooms (tiles_viewed 0); large insurance assets, $290 piano, $130 fare checked. s04 (back page): 117 ads, column counts agree; 'nineteen hundred dollars' (a055) may be per house or for all five; 'Socie"
-  },
-  {
-   "task_id": "AP_sn84026836_18711117e1_p03",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T04:37:59.343486+00:00",
-   "done_at": "2026-12-06T04:48:19.920004+00:00",
-   "items": 112,
-   "tokens": 411603,
-   "usage": "",
-   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 1 worker per page, batch mode). budget: until session limit. usage meter not read. No printed page numbers. s03: 51 ads; Smith & Breen market table (a002) has contains_market_table but no items (prices kept in full_text); Delaware Rail Road timetable badly worn, many [?]; two McInall cards cut off; some Hopkins/Littell's prices illegible (null)."
   }
  ],
  "released": [
