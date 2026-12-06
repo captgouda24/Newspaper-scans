@@ -1,12 +1,12 @@
 # Queue status
 
-Generated 2026-12-06 04:56 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 04:57 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 9218403 | 0 | 0 | 9 | 0 | 74 |
+| ads_page | 9218402 | 0 | 0 | 10 | 0 | 74 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 0 | 16489 | 0 | 1 | 0 | 13 |
 
@@ -14,7 +14,7 @@ Generated 2026-12-06 04:56 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Nathan Nguyen | 2026-12-06 04:33 |  | 2 | 13 | 1040 | 0 min ago |
+| Nathan Nguyen | 2026-12-06 04:33 |  | 3 | 13 | 1040 | 0 min ago |
 | David Gringras | 2026-12-06 03:17 |  | 2 | 29 | 1346 | 8 min ago |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 10 min ago |
 | Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 15 min ago |
@@ -40,10 +40,11 @@ Generated 2026-12-06 04:56 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| AP_sn84026822_18700609e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 04:57 | 0 min |
 | AP_sn84026822_18700929e1_p03 | ads_page | David Gringras | 2026-12-06 04:48 | 8 min |
-| AP_sn84026822_18701124e1_p01 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 10 min |
+| AP_sn84026822_18701124e1_p01 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 11 min |
 | AP_sn84020594_18720119e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 11 min |
-| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 16 min |
+| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 17 min |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 17 min |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 17 min |
 | AP_sn84020594_18720129e1_p03 | ads_page | David Gringras | 2026-12-06 04:38 | 19 min |
