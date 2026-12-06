@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T05:01:15.248643+00:00",
+ "generated": "2026-12-06T05:02:03.963413+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 9218398,
    "held": 0,
    "pilot": 0,
-   "claimed": 12,
+   "claimed": 11,
    "stale": 0,
-   "done": 76
+   "done": 77
   }
  },
  "issues": {
   "issues": 32,
-  "pages": 150,
+  "pages": 152,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -149,7 +149,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -209,7 +209,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,7 +277,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -337,30 +337,30 @@
    "who": "David Gringras",
    "units": {
     "issues_touched": 17,
-    "pages": 49,
-    "ads": 1346,
-    "items": 4657,
-    "priced_items": 1352,
+    "pages": 51,
+    "ads": 1549,
+    "items": 5188,
+    "priced_items": 1452,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T03:17:51.648572+00:00",
    "calib": [],
-   "done": 29,
-   "items": 1346,
-   "last": "2026-12-06T04:49:05.669427+00:00",
-   "open": 2,
+   "done": 30,
+   "items": 1549,
+   "last": "2026-12-06T05:02:02.252975+00:00",
+   "open": 1,
    "by_type": {
     "ads_page": {
-     "tasks": 29,
-     "items": 1346
+     "tasks": 30,
+     "items": 1549
     }
    },
-   "done_24h": 29,
-   "done_7d": 29,
+   "done_24h": 30,
+   "done_7d": 30,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -703,13 +703,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84020594_18720129e1_p03",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T04:38:05.395860+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720403e1_p03",
    "type": "ads_page",
    "who": "Nathan Nguyen",
@@ -788,6 +781,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84020594_18720129e1_p03",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T04:38:05.395860+00:00",
+   "done_at": "2026-12-06T05:02:02.252975+00:00",
+   "items": 203,
+   "tokens": 402023,
+   "usage": "",
+   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 1 worker per page). budget: collaborator asked to slow to ~1 task at a time. usage meter not read. No printed page numbers. s03: 79 ads, all-ads page read via 28 native column zooms (tiles_viewed 0); some clipped right-edge letters in cols 2-3 filled from context (noted per record). s04 (back page): 124 ads, column counts agree; Robinson & Co. s"
+  },
   {
    "task_id": "AP_sn84020594_18720119e1_p03",
    "type": "ads_page",
@@ -1326,17 +1330,6 @@
    "tokens": 174983,
    "usage": "",
    "notes": "model: Claude Opus 5.5, medium effort (coordinator + 1 worker). budget: until session limit. usage meter not read. s11 (printed p11): 10 ads; Yerkes illustrated rug-room/art-sale piece left out as news (possible reading notice, owner may want to check); pattern coupon + Crosby & Hill notice one record, doubtful. s12: FETCH FAILED, HTTP 404 (image 0549). FOR OWNER: this 1910-04-01 issue's loc.gov p"
-  },
-  {
-   "task_id": "AP_sn85042354_19100701e1_p01_R",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T03:33:46.836799+00:00",
-   "done_at": "2026-12-06T03:41:00.335197+00:00",
-   "items": 16,
-   "tokens": 342869,
-   "usage": "",
-   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s01: 3 ads, front page; ear ad mostly hidden by folded torn flap (advertiser unknown, cut_off); printed number '3' seen top right (edition number?). s02: 13 ads; top-left torn, Crosby & Hill a001 cut_off (name from coupon); 4 death notices recorded as probably-paid classifieds; Kenna"
   }
  ],
  "released": [
