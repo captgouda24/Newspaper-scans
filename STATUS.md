@@ -6,7 +6,7 @@ Generated 2026-12-06 16:11 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 9218372 | 0 | 0 | 4 | 0 | 110 |
+| ads_page | 9218371 | 0 | 0 | 5 | 0 | 110 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16481 | 0 | 0 | 3 | 0 | 19 |
 | market_tables | 2642254 | 0 | 0 | 6 | 0 | 38 |
@@ -17,7 +17,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nathan Nguyen | 2026-12-06 15:33 |  | 0 | 33 | 2613 | 0 min ago | 14% | 15% | 2026-12-09 18:00 | 0 min ago |
+| Nathan Nguyen | 2026-12-06 15:33 |  | 1 | 33 | 2613 | 0 min ago | 14% | 15% | 2026-12-09 18:00 | 0 min ago |
 | Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 3 | 15 | 15524 | 19 min ago | 87% | 42% | 2026-12-08 19:00 | 19 min ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 7.7 h ago |  | 99% | 2026-12-09 20:00 | 7.7 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 9.1 h ago |  |  |  |  |
@@ -46,6 +46,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| AP_sn84026837_18720501e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 16:11 | 0 min |
 | Djan1905v147p1_0187 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 50 min |
 | Djan1910v167p1_0317 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 50 min |
 | Djan1905v147p1_0177 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 50 min |
