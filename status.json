@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T05:33:41.751955+00:00",
+ "generated": "2026-12-06T05:36:04.186943+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 9218388,
    "held": 0,
    "pilot": 0,
-   "claimed": 10,
+   "claimed": 9,
    "stale": 0,
-   "done": 88
+   "done": 89
   }
  },
  "issues": {
-  "issues": 39,
-  "pages": 174,
+  "issues": 40,
+  "pages": 176,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -51,7 +51,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -179,7 +179,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -209,7 +209,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -336,31 +336,31 @@
   {
    "who": "David Gringras",
    "units": {
-    "issues_touched": 21,
-    "pages": 62,
-    "ads": 2221,
-    "items": 7279,
-    "priced_items": 1791,
+    "issues_touched": 22,
+    "pages": 64,
+    "ads": 2437,
+    "items": 7750,
+    "priced_items": 1923,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 6,
+    "issues_complete": 11,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T05:11:03.863368+00:00",
    "calib": [],
-   "done": 36,
-   "items": 2221,
-   "last": "2026-12-06T05:25:44.416156+00:00",
-   "open": 5,
+   "done": 37,
+   "items": 2437,
+   "last": "2026-12-06T05:36:03.648990+00:00",
+   "open": 4,
    "by_type": {
     "ads_page": {
-     "tasks": 36,
-     "items": 2221
+     "tasks": 37,
+     "items": 2437
     }
    },
-   "done_24h": 36,
-   "done_7d": 36,
+   "done_24h": 37,
+   "done_7d": 37,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -373,7 +373,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 6,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -717,13 +717,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84020594_18720325e1_p03",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T05:17:47.331039+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720207e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -774,6 +767,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84020594_18720325e1_p03",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T05:17:47.331039+00:00",
+   "done_at": "2026-12-06T05:36:03.648990+00:00",
+   "items": 216,
+   "tokens": 403734,
+   "usage": "",
+   "notes": "s03 (78 ads): all-ad page, 7 cols, no printed page number; damaged price digits left null (organs, corsets, chemise, Dr. Sage); Mason & Hamlin organs recorded at $1500 after zoom check, which is high next to $110-$290 organ prices on other Commercial pages and worth a second look. s04 (138 ads): no folio, p4 by sequence; page slightly skewed; several col 2-3 locals and 13 Societies lodge lines fla"
+  },
   {
    "task_id": "AP_sn84020594_18720413e1_p03",
    "type": "ads_page",
@@ -1312,17 +1316,6 @@
    "tokens": 283340,
    "usage": "26% \u2192 27%",
    "notes": "usage 26%->27%. budget: until queue empty/stop/low usage, fresh session after 3-4 tasks. Model: Claude Opus (claude-opus-5-5), medium effort, one worker subagent per page. Issue has 16 pages; task covered 3-4. s03: whole page is one Lippincott & Co. 'All-Over Sale' display ad (20 ruled department sections, one advertiser) recorded as a single record with 204 items; n_columns=3 counts the ad's layo"
-  },
-  {
-   "task_id": "AP_sn85042354_19100701e1_p11",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T03:50:54.086240+00:00",
-   "done_at": "2026-12-06T03:56:09.717436+00:00",
-   "items": 8,
-   "tokens": 327042,
-   "usage": "",
-   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s11: 0 ads, pure feature page ('Sidelights on the World's News'); folio smeared, page no. unreadable. s12 (printed p12): 8 ads; Poslam larger-size price blurred, left null; Poslam write-up and PRR 'Delaware Division' item (ends '*') as reading notices."
   }
  ],
  "released": [
