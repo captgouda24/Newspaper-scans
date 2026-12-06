@@ -1,0 +1,176 @@
+{
+ "tile_id": "c26_maine_r3c4",
+ "map_id": "clason1926_maine",
+ "model": "claude-opus",
+ "reading": "The legend crop is complete. It shows only Concrete Roads (a double line with a dashed fill), Through Routes (a heavy solid line), Other Thoroughfares (a thin double line) and Road Distances. There is no Paved, Hard surfaced, Graveled or Improved symbol, and no concrete appears on this tile. Through-route edges are marked unclear and low because that class is not among classes=. Several connections were left out on purpose. Canterbury's 5-mile spur and the 22 road from Thomaston each end at an unnamed junction on the Meductic-Pokiok-Barden through route. The 18 road from St. Croix meets the through route just south of Lawrence, not at the Lawrence dot. The thin single line from Brookton toward Lambert Lake is not a legend symbol. Edges whose other endpoint has a cut-off name were also left out: ...on (south of Orient, 8 and 4), ...rth (to Eaton, 7), ...Junction (to Meductic), T... (south of Brookton, 9, and of Lambert Lake, 13), and the Rockland-Burtts Corner and Barden-Fredericton roads that run off the tile.",
+ "places": [
+  "Cary",
+  "N.Amity",
+  "Orient",
+  "Meductic",
+  "Canterbury",
+  "Forest City",
+  "Forest Station",
+  "Eaton",
+  "Brookton",
+  "Vanceboro",
+  "Lambert Lake",
+  "St. Croix",
+  "McAdam Jct",
+  "Lower Southampton",
+  "Burtts Corner",
+  "Rockland",
+  "Pokiok",
+  "Barden",
+  "Harvey",
+  "Thomaston",
+  "Brockway",
+  "Lawrence"
+ ],
+ "edges": [
+  {
+   "a": "Cary",
+   "b": "N.Amity",
+   "miles": 3,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "N.Amity",
+   "b": "Orient",
+   "miles": 8,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Canterbury",
+   "b": "Forest City",
+   "miles": 27,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Meductic",
+   "b": "Pokiok",
+   "miles": 14,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Drawn as a heavy solid 'Through Routes' line; this map's legend has no surface class for it among classes=, so surface is unclear. The 14 is printed in the river band between this road and the parallel road to the north; assigned to this road because the northern road carries its own 40."
+  },
+  {
+   "a": "Lower Southampton",
+   "b": "Rockland",
+   "miles": 29,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Drawn as a heavy solid 'Through Routes' line; this map's legend has no surface class for it among classes=, so surface is unclear."
+  },
+  {
+   "a": "Pokiok",
+   "b": "Barden",
+   "miles": 18,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Drawn as a heavy solid 'Through Routes' line; this map's legend has no surface class for it among classes=, so surface is unclear."
+  },
+  {
+   "a": "Barden",
+   "b": "Harvey",
+   "miles": 12,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Drawn as a heavy solid 'Through Routes' line; this map's legend has no surface class for it among classes=, so surface is unclear."
+  },
+  {
+   "a": "Harvey",
+   "b": "Thomaston",
+   "miles": 7,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Drawn as a heavy solid 'Through Routes' line; this map's legend has no surface class for it among classes=, so surface is unclear."
+  },
+  {
+   "a": "Thomaston",
+   "b": "Brockway",
+   "miles": 11,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Drawn as a heavy solid 'Through Routes' line; this map's legend has no surface class for it among classes=, so surface is unclear. The mileage is printed rotated."
+  },
+  {
+   "a": "Brockway",
+   "b": "Lawrence",
+   "miles": 9,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Drawn as a heavy solid 'Through Routes' line; this map's legend has no surface class for it among classes=, so surface is unclear."
+  },
+  {
+   "a": "McAdam Jct",
+   "b": "Thomaston",
+   "miles": 10,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "St. Croix",
+   "b": "McAdam Jct",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Vanceboro",
+   "b": "St. Croix",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "A very short link across the river between two adjacent dots, with no mileage printed. The double line is hard to make out."
+  },
+  {
+   "a": "Lambert Lake",
+   "b": "Vanceboro",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Forest City",
+   "b": "Forest Station",
+   "miles": 8,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Forest Station",
+   "b": "Brookton",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Eaton",
+   "b": "Brookton",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  }
+ ]
+}
