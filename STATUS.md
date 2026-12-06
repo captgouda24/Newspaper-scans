@@ -6,7 +6,7 @@ Generated 2026-12-06 03:23 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 2927 | 0 | 0 | 2 | 0 | 15 |
+| ads_page | 2927 | 0 | 0 | 1 | 0 | 16 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 1 | 16489 | 0 | 0 | 0 | 13 |
 
@@ -14,10 +14,10 @@ Generated 2026-12-06 03:23 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
+| David Gringras | 2026-12-06 03:17 |  | 0 | 1 | 48 | 0 min ago |
 | Ame | 2026-12-06 02:51 | dun_refbook_pages: pass | 1 | 5 | 6030 | 0 min ago |
 | Noah Collins | 2026-12-06 03:08 |  | 0 | 3 | 82 | 1 min ago |
 | Nathan Nguyen | 2026-12-06 03:15 |  | 0 | 1 | 38 | 4 min ago |
-| David Gringras | 2026-12-06 03:17 |  | 1 | 0 | 0 | 5 min ago |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 15 min ago |
 | Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 4.4 h ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 6.5 h ago |
@@ -40,12 +40,12 @@ Generated 2026-12-06 03:23 UTC, after the latest queue action. It updates whenev
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
 | AP_sn85042354_19050102e1_p05 | ads_page | Ame | 2026-12-06 03:23 | 0 min |
-| AP_sn85042354_19051002e1_p01 | ads_page | David Gringras | 2026-12-06 03:17 | 5 min |
 
 ## Recently finished (latest 25)
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| AP_sn85042354_19051002e1_p01 | ads_page | David Gringras | 2026-12-06 03:23 | 5 min |  | model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read by collaborator. p1: 9... |
 | AP_sn85042354_19000702e1_p05 | ads_page | Ame | 2026-12-06 03:22 | 6 min | 21% → 22% | usage 21%->22%; budget: until queue empty/stop/usage low, fresh session after 3-4 tasks; model Claude Opus 5.5 medium effort (coordinator... |
 | AP_sn85042354_19001001e1_p01 | ads_page | Noah Collins | 2026-12-06 03:21 | 4 min |  | budget: until 5-hour session limit. Model: Claude Opus 5.5, medium effort (subagents). Usage meter not reported. Issue has 6 pages on loc... |
 | AP_sn85042354_19000101e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 03:19 | 4 min |  | budget: 1 task. Model: Claude Opus 5.5, medium effort subagents. s03: Big G 3-bottle price last digit illegible ($2.7?, price_cents null)... |
@@ -70,7 +70,6 @@ Generated 2026-12-06 03:23 UTC, after the latest queue action. It updates whenev
 | Djan1910v167p1_0315 | dun_refbook_pages | Claude worker A | 2026-12-05 20:55 | 11 min |  | 0 hard errors; 120 X notes (mostly margin symbols not in list: slanted slash, lambda shape); spot-check 10/10; 20 column workers + 1 spot... |
 | Djan1910v167p1_0319 | dun_refbook_pages | Claude (owner session) | 2026-12-05 20:41 | 7 min |  | First task done with the subagent-per-column workflow (20 workers + fix + spot-check workers). Spot-check 10/10. 1 remaining hard error i... |
 | Djan1910v167p1_0301 | dun_refbook_pages | Jack Whitcomb | 2026-12-05 19:15 | 18 min |  | Images 301-302 (Iowa: Denver..Des Moines F-Z, De Soto..Dows, Drakesville, Dublin, Dubuque A-R). 2935 rows, 44 towns, 0 hard errors, 0 sho... |
-| Djan1910v167p1_0313 | dun_refbook_pages | Jack Whitcomb | 2026-12-05 18:57 | 16 min |  | Jan 1910 Iowa, printed pp. 60-63 (Oskaloosa end through Rockwell City). All 60 crops transcribed from full-res IIIF halves. 2819 rows, 15... |
 
 ## Recently released (latest 10)
 
