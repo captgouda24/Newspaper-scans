@@ -10,7 +10,7 @@ Generated 2026-12-06 23:07 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 23298 | 0 | 0 | 13 | 0 | 5 |
+| market_local | 23297 | 0 | 0 | 14 | 0 | 5 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 13 | 21 | 24541 | 0 min ago | 37% | 49% | 2026-12-08 19:00 | 20 min ago |
+| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 14 | 21 | 24541 | 0 min ago | 37% | 49% | 2026-12-08 19:00 | 20 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 4 | 4761 | 11 min ago |  | 86% | 2026-12-11 14:00 | 11 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 116 min ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 119 min ago | 35% | 85% | 2026-12-07 11:00 | 119 min ago |
@@ -50,6 +50,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| ML_sn85038115_18700412e1 | market_local | Ame | 2026-12-06 23:07 | 0 min |
 | ML_sn84028490_18700112e1 | market_local | Ame | 2026-12-06 23:07 | 0 min |
 | ML_sn83025161_18700114e1 | market_local | Ame | 2026-12-06 23:07 | 0 min |
 | ML_sn82015486_18700414e1 | market_local | Ame | 2026-12-06 23:06 | 0 min |
