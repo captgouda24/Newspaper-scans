@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 16:23 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 16:24 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,7 +9,7 @@ Generated 2026-12-06 16:23 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16481 | 0 | 0 | 3 | 0 | 19 |
-| market_tables | 2642246 | 0 | 0 | 12 | 0 | 40 |
+| market_tables | 2642246 | 0 | 0 | 11 | 0 | 41 |
 
 ## People
 
@@ -17,9 +17,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nathan Nguyen | 2026-12-06 15:33 |  | 1 | 36 | 2815 | 0 min ago | 19% | 16% | 2026-12-09 18:00 | 0 min ago |
-| Tyler Brainard | 2026-12-06 16:20 |  | 5 | 2 | 225 | 2 min ago |  |  |  |  |
-| Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 3 | 15 | 15524 | 31 min ago | 87% | 42% | 2026-12-08 19:00 | 31 min ago |
+| Tyler Brainard | 2026-12-06 16:20 |  | 4 | 3 | 259 | 0 min ago | 42% | 16% | 2026-12-11 16:00 | 0 min ago |
+| Nathan Nguyen | 2026-12-06 15:33 |  | 1 | 36 | 2815 | 1 min ago | 19% | 16% | 2026-12-09 18:00 | 1 min ago |
+| Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 3 | 15 | 15524 | 32 min ago | 87% | 42% | 2026-12-08 19:00 | 32 min ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 7.9 h ago |  | 99% | 2026-12-09 20:00 | 7.9 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 9.3 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 9.8 h ago |  |  |  |  |
@@ -29,7 +29,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 13.3 h ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 19.5 h ago |  |  |  |  |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 19.7 h ago |  |  |  |  |
-| Claude pilot L |  |  | 0 | 1 | 25 | 21.7 h ago |  |  |  |  |
+| Claude pilot L |  |  | 0 | 1 | 25 | 21.8 h ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 22.0 h ago |  |  |  |  |
 | Claude pilot E |  |  | 0 | 4 | 100 | 22.1 h ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 22.1 h ago |  |  |  |  |
@@ -37,7 +37,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot J |  |  | 0 | 1 | 25 | 22.1 h ago |  |  |  |  |
 | Claude pilot I |  |  | 0 | 1 | 25 | 22.1 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 22.2 h ago |  |  |  |  |
-| Claude pilot F |  |  | 0 | 2 | 50 | 22.3 h ago |  |  |  |  |
+| Claude pilot F |  |  | 0 | 2 | 50 | 22.4 h ago |  |  |  |  |
 | Claude pilot D |  |  | 0 | 2 | 50 | 22.4 h ago |  |  |  |  |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 22.7 h ago |  |  |  |  |
 | Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 23.0 h ago |  |  |  |  |
@@ -46,15 +46,14 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| MT_sn84026836_18720713e1 | market_tables | Nathan Nguyen | 2026-12-06 16:23 | 0 min |
-| MT_sn84026837_18720716e1 | market_tables | Tyler Brainard | 2026-12-06 16:21 | 2 min |
-| MT_sn84026837_18720725e1 | market_tables | Tyler Brainard | 2026-12-06 16:21 | 3 min |
-| MT_sn84020594_18720914e1 | market_tables | Tyler Brainard | 2026-12-06 16:20 | 3 min |
-| MT_sn84020594_18720815e1 | market_tables | Tyler Brainard | 2026-12-06 16:20 | 3 min |
-| MT_sn84026837_18720919e1 | market_tables | Tyler Brainard | 2026-12-06 16:20 | 3 min |
-| Djan1905v147p1_0187 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 62 min |
-| Djan1910v167p1_0317 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 62 min |
-| Djan1905v147p1_0177 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 62 min |
+| MT_sn84026836_18720713e1 | market_tables | Nathan Nguyen | 2026-12-06 16:23 | 1 min |
+| MT_sn84026837_18720716e1 | market_tables | Tyler Brainard | 2026-12-06 16:21 | 4 min |
+| MT_sn84026837_18720725e1 | market_tables | Tyler Brainard | 2026-12-06 16:21 | 4 min |
+| MT_sn84020594_18720914e1 | market_tables | Tyler Brainard | 2026-12-06 16:20 | 4 min |
+| MT_sn84026837_18720919e1 | market_tables | Tyler Brainard | 2026-12-06 16:20 | 4 min |
+| Djan1905v147p1_0187 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 63 min |
+| Djan1910v167p1_0317 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 63 min |
+| Djan1905v147p1_0177 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 63 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 9.3 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 9.3 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 9.3 h |
@@ -70,6 +69,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| MT_sn84020594_18720815e1 | market_tables | Tyler Brainard | 2026-12-06 16:24 | 4 min |  | budget: 5 tasks; model claude-opus-5-5 medium; general-purpose workers (scan-worker type not loaded at start); p2 gold close fraction ill... |
 | MT_sn84026837_18720422e1 | market_tables | Nathan Nguyen | 2026-12-06 16:23 | 3 min |  | unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p1 Commercial Philadelphia A... |
 | MT_sn84026837_18720822e1 | market_tables | Nathan Nguyen | 2026-12-06 16:20 | 4 min |  | unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p4 5 reports 75 q, worn prin... |
 | AP_sn84026837_18720501e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 16:16 | 5 min |  | unattended scheduled run; Claude Opus 5.5, scan-worker subagents; each page split between two workers (ads with box centre x<0.5 / >=0.5)... |
@@ -94,7 +94,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Djan1905v147p1_0165 | dun_refbook_pages | davidgringras | 2026-12-06 08:23 | 8 min |  | model: Claude Opus 5.5 low, 4 page-side workers + 1 spot-check worker. spot-check 10/10 (trailing periods on some trades kept as printed,... |
 | Djan1905v147p1_0173 | dun_refbook_pages | davidgringras | 2026-12-06 07:42 | 7 min |  | model: Claude Opus 5.5 low, 4 page-side workers + 1 spot-check worker. spot-check 10/10. Fixed 3 hard errors: 0174_L_c1 s1-s3 first line ... |
 | MT_sn84020594_18720110e1 | market_tables | davidgringras | 2026-12-06 07:25 | 8 min |  | budget: 5 tasks. model: Claude Opus 5.5, one worker per issue. usage meter not recorded. p4 gold 109 3/4 and 1864 5-20s 110 3/8 numerator... |
-| MT_sn84020594_18720530e1 | market_tables | davidgringras | 2026-12-06 07:24 | 8 min |  | budget: 5 tasks. model: Claude Opus 5.5, one worker per issue. usage meter not recorded. p4 stocks/gold table: 15 of 24 fractions illegib... |
 
 ## Recently released (latest 10)
 
