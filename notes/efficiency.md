@@ -195,3 +195,31 @@ Coordination costs few tokens: the git queue, and ~10k tokens per session to rea
 | 8 | One week of near-duplicates across titles | CPU only | section 6 |
 
 Items 1, 3, 4, 6 and 8 cost no Claude usage beyond writing the scripts. Items 2 and 5 cost about one task's worth together.
+
+## 12. How much does one subscription supply? (very rough, added 2026-12-06)
+
+Anthropic doesn't publish weekly token allowances for Pro or Max. Everything below is an **estimate** built from API list prices, and it can easily be off by 2–3×.
+
+**What a page costs at API list prices.** Opus 5.5 lists at $4 per million input tokens, $20 per million output, and $0.20 per million cache reads; writing to the cache costs about 1.25× input.
+- I read the Agent tool's per-run total (e.g. 184k for 20 ads) as roughly the final context size, not the sum over all turns. On that reading, each token is written to the cache once and then re-read on every later turn.
+- For 20 ads at Opus medium:
+  - cache writes: ~180k tokens, about $0.90;
+  - output: ~20k tokens, about $0.40;
+  - cache reads: ~40 turns × ~90k average context, about 3.6M tokens, about $0.70.
+- That is about **$2 per 20 ads**, so **about $1–2 per page** in today's design.
+
+**What a plan is worth per week (est.).** This assumes a heavy user gets a few times the plan's price back in API-equivalent usage.
+
+| Plan | API-equivalent per week (est.) | Pages per week now (est.) | Pages per week, lean design 3–5× cheaper (est.) |
+|---|---|---|---|
+| Pro ($20/mo) | $10–30 | 5–20 | 20–100 |
+| Max 5x ($100/mo) | $50–150 | 30–100 | 100–500 |
+| Max 20x ($200/mo) | $200–600 | 100–400 | 400–2,000 |
+
+In tokens, a Max 20x week is very roughly 5–15M fresh tokens, or 50–150M counting cache reads.
+
+**What it implies.**
+- The open Wilmington wave (5,888 pages) would take **15–60 Max-20x collaborator-weeks** at today's cost. With the lean design it would take 3–15.
+- A quarterly market-report sample (~96k issues, at about $0.15–0.30 an issue once reports are prelocated) needs on the order of $15–30k of API-equivalent usage. That is 25–150 Max-20x weeks: large but possible with a group of collaborators.
+
+**Measurement that replaces all of this.** Have one collaborator note the usage meter (%) before and after one `ads_page` task on a known plan. One reading turns this table into a measured pages-per-week figure.
