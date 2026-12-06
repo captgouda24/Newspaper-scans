@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 01:38 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 02:21 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -8,35 +8,35 @@ Generated 2026-12-06 01:38 UTC, after the latest queue action. It updates whenev
 |---|---:|---:|---:|---:|---:|---:|
 | ads_page | 2944 | 0 | 0 | 0 | 0 | 0 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
-| dun_refbook_pages | 0 | 16489 | 0 | 1 | 0 | 13 |
+| dun_refbook_pages | 1 | 16489 | 0 | 0 | 0 | 13 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Patrick Zhao | 2026-12-05 22:51 | dun_refbook_pages: pass | 0 | 2 | 5933 | 2.4 h ago |
-| Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 2.6 h ago |
-| Ame | 2026-12-05 21:39 | dun_refbook_pages: pass | 1 | 2 | 5921 | 3.6 h ago |
-| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 4.7 h ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 4.9 h ago |
-| Claude pilot L |  |  | 0 | 1 | 25 | 7.0 h ago |
-| Claude pilot K |  |  | 0 | 1 | 25 | 7.2 h ago |
-| Claude pilot E |  |  | 0 | 4 | 100 | 7.3 h ago |
-| Claude pilot H |  |  | 0 | 2 | 50 | 7.3 h ago |
-| Claude pilot G |  |  | 0 | 2 | 50 | 7.3 h ago |
-| Claude pilot J |  |  | 0 | 1 | 25 | 7.3 h ago |
-| Claude pilot I |  |  | 0 | 1 | 25 | 7.3 h ago |
-| Claude pilot C |  |  | 0 | 2 | 50 | 7.5 h ago |
-| Claude pilot F |  |  | 0 | 2 | 50 | 7.6 h ago |
-| Claude pilot D |  |  | 0 | 2 | 50 | 7.6 h ago |
-| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 7.9 h ago |
-| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 8.2 h ago |
+| Patrick Zhao | 2026-12-05 22:51 | dun_refbook_pages: pass | 0 | 2 | 5933 | 3.1 h ago |
+| Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 3.4 h ago |
+| Ame | 2026-12-05 21:39 | dun_refbook_pages: pass | 0 | 2 | 5921 | 4.3 h ago |
+| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 5.4 h ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 5.7 h ago |
+| Claude pilot L |  |  | 0 | 1 | 25 | 7.7 h ago |
+| Claude pilot K |  |  | 0 | 1 | 25 | 7.9 h ago |
+| Claude pilot E |  |  | 0 | 4 | 100 | 8.0 h ago |
+| Claude pilot H |  |  | 0 | 2 | 50 | 8.0 h ago |
+| Claude pilot G |  |  | 0 | 2 | 50 | 8.0 h ago |
+| Claude pilot J |  |  | 0 | 1 | 25 | 8.0 h ago |
+| Claude pilot I |  |  | 0 | 1 | 25 | 8.1 h ago |
+| Claude pilot C |  |  | 0 | 2 | 50 | 8.2 h ago |
+| Claude pilot F |  |  | 0 | 2 | 50 | 8.3 h ago |
+| Claude pilot D |  |  | 0 | 2 | 50 | 8.3 h ago |
+| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 8.6 h ago |
+| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 8.9 h ago |
 
 ## In progress
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-05 22:03 | 3.6 h |
+| none | | | | |
 
 ## Recently finished (latest 25)
 
@@ -72,6 +72,7 @@ Generated 2026-12-06 01:38 UTC, after the latest queue action. It updates whenev
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-06 02:21 | Djan1905v147p1_0155 | Ame | Released unstarted: collaborator hit the 5-hour usage limit. For the record, Ame's earlier tasks Djan1905v147p1_0151 and Djan1910v167p1_0305 together took we... |
 | 2026-12-05 22:41 | Djan1905v147p1_0173 | Jack Whitcomb | Released unstarted: session hit the 3-4 task limit in dun_refbook_pages.md step 9; continuing in a fresh session. |
 | 2026-12-05 21:08 | Djan1910v167p1_0295 | Claude worker A | paused: owner usage limit |
 | 2026-12-05 20:57 | Djan1905v147p1_0157 | Claude worker A | Re-claimed by chance; same cropper failure as noted in previous release (157L, 158L, 158R give 0 crops). |

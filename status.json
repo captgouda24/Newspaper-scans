@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T01:38:26.953104+00:00",
+ "generated": "2026-12-06T02:21:48.057947+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -10,10 +10,10 @@
    "done": 20
   },
   "dun_refbook_pages": {
-   "ready": 0,
+   "ready": 1,
    "held": 16489,
    "pilot": 0,
-   "claimed": 1,
+   "claimed": 0,
    "stale": 0,
    "done": 13
   },
@@ -26,35 +26,9 @@
    "done": 0
   }
  },
- "issues": {
-  "issues": 0,
-  "pages": 0,
-  "counted_types": [
-   "ads_page",
-   "market_tables"
-  ]
- },
- "dun": {
-  "images_total": 31993,
-  "images_done": 26,
-  "editions": 53,
-  "printed_pages_per_image": 2
- },
  "people": [
   {
    "who": "Jack Whitcomb",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 12,
-    "dun_lines": 11721,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
    "checked": "2026-12-05T22:48:36.972645+00:00",
    "calib": [
     "dun_refbook_pages: pass"
@@ -62,61 +36,19 @@
    "done": 6,
    "items": 11721,
    "last": "2026-12-05T23:00:35.500330+00:00",
-   "open": 0,
-   "by_type": {
-    "dun_refbook_pages": {
-     "tasks": 6,
-     "items": 11721
-    }
-   },
-   "done_24h": 6,
-   "done_7d": 6,
-   "first": "2026-12-05T18:39:55.516039+00:00"
+   "open": 0
   },
   {
    "who": "Claude pilot B",
-   "units": {
-    "issues_touched": 25,
-    "pages": 25,
-    "ads": 25,
-    "items": 195,
-    "priced_items": 155,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
    "checked": "2026-12-05T17:10:22.965838+00:00",
    "calib": [],
    "done": 1,
    "items": 25,
    "last": "2026-12-05T17:44:15.720955+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_transcribe": {
-     "tasks": 1,
-     "items": 25
-    }
-   },
-   "done_24h": 1,
-   "done_7d": 1,
-   "first": "2026-12-05T17:39:29.062013+00:00"
+   "open": 0
   },
   {
    "who": "Claude (owner session)",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 4,
-    "dun_lines": 4761,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
    "checked": "2026-12-05T20:34:15.408125+00:00",
    "calib": [
     "dun_refbook_pages: pass"
@@ -124,63 +56,21 @@
    "done": 2,
    "items": 4761,
    "last": "2026-12-05T20:41:38.116523+00:00",
-   "open": 0,
-   "by_type": {
-    "dun_refbook_pages": {
-     "tasks": 2,
-     "items": 4761
-    }
-   },
-   "done_24h": 2,
-   "done_7d": 2,
-   "first": "2026-12-05T17:12:52.104091+00:00"
+   "open": 0
   },
   {
    "who": "Ame",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 4,
-    "dun_lines": 5921,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
    "checked": "2026-12-05T21:39:32.387332+00:00",
    "calib": [
     "dun_refbook_pages: pass"
    ],
    "done": 2,
    "items": 5921,
-   "last": "2026-12-05T22:03:04.445175+00:00",
-   "open": 1,
-   "by_type": {
-    "dun_refbook_pages": {
-     "tasks": 2,
-     "items": 5921
-    }
-   },
-   "done_24h": 2,
-   "done_7d": 2,
-   "first": "2026-12-05T21:42:58.801741+00:00"
+   "last": "2026-12-05T22:02:57.053164+00:00",
+   "open": 0
   },
   {
    "who": "Claude worker A",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 2,
-    "dun_lines": 2859,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
    "checked": "2026-12-05T20:42:19.983446+00:00",
    "calib": [
     "dun_refbook_pages: pass"
@@ -188,31 +78,10 @@
    "done": 1,
    "items": 2859,
    "last": "2026-12-05T20:55:44.275138+00:00",
-   "open": 0,
-   "by_type": {
-    "dun_refbook_pages": {
-     "tasks": 1,
-     "items": 2859
-    }
-   },
-   "done_24h": 1,
-   "done_7d": 1,
-   "first": "2026-12-05T20:45:10.077866+00:00"
+   "open": 0
   },
   {
    "who": "Patrick Zhao",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 4,
-    "dun_lines": 5933,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
    "checked": "2026-12-05T22:51:55.947788+00:00",
    "calib": [
     "dun_refbook_pages: pass"
@@ -220,357 +89,109 @@
    "done": 2,
    "items": 5933,
    "last": "2026-12-05T23:14:54.259086+00:00",
-   "open": 0,
-   "by_type": {
-    "dun_refbook_pages": {
-     "tasks": 2,
-     "items": 5933
-    }
-   },
-   "done_24h": 2,
-   "done_7d": 2,
-   "first": "2026-12-05T22:54:20.921203+00:00"
+   "open": 0
   },
   {
    "who": "Claude pilot A",
-   "units": {
-    "issues_touched": 25,
-    "pages": 25,
-    "ads": 25,
-    "items": 166,
-    "priced_items": 77,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
    "checked": "2026-12-05T17:10:22.544331+00:00",
    "calib": [],
    "done": 1,
    "items": 25,
    "last": "2026-12-05T17:25:45.057022+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_transcribe": {
-     "tasks": 1,
-     "items": 25
-    }
-   },
-   "done_24h": 1,
-   "done_7d": 1,
-   "first": "2026-12-05T17:20:20.280361+00:00"
+   "open": 0
   },
   {
    "who": "Claude pilot D",
-   "units": {
-    "issues_touched": 50,
-    "pages": 50,
-    "ads": 50,
-    "items": 496,
-    "priced_items": 412,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
    "checked": "",
    "calib": [],
    "done": 2,
    "items": 50,
    "last": "2026-12-05T18:02:34.377855+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_transcribe": {
-     "tasks": 2,
-     "items": 50
-    }
-   },
-   "done_24h": 2,
-   "done_7d": 2,
-   "first": "2026-12-05T17:46:29.838354+00:00"
+   "open": 0
   },
   {
    "who": "Claude pilot I",
-   "units": {
-    "issues_touched": 24,
-    "pages": 25,
-    "ads": 25,
-    "items": 300,
-    "priced_items": 199,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
    "checked": "",
    "calib": [],
    "done": 1,
    "items": 25,
    "last": "2026-12-05T18:18:47.115161+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_transcribe": {
-     "tasks": 1,
-     "items": 25
-    }
-   },
-   "done_24h": 1,
-   "done_7d": 1,
-   "first": "2026-12-05T18:09:23.007997+00:00"
+   "open": 0
   },
   {
    "who": "Claude pilot E",
-   "units": {
-    "issues_touched": 99,
-    "pages": 100,
-    "ads": 100,
-    "items": 795,
-    "priced_items": 584,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
    "checked": "",
    "calib": [],
    "done": 4,
    "items": 100,
    "last": "2026-12-05T18:20:18.162786+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_transcribe": {
-     "tasks": 4,
-     "items": 100
-    }
-   },
-   "done_24h": 4,
-   "done_7d": 4,
-   "first": "2026-12-05T17:46:29.788817+00:00"
+   "open": 0
   },
   {
    "who": "Claude pilot F",
-   "units": {
-    "issues_touched": 50,
-    "pages": 50,
-    "ads": 50,
-    "items": 647,
-    "priced_items": 420,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
    "checked": "",
    "calib": [],
    "done": 2,
    "items": 50,
    "last": "2026-12-05T18:02:52.938815+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_transcribe": {
-     "tasks": 2,
-     "items": 50
-    }
-   },
-   "done_24h": 2,
-   "done_7d": 2,
-   "first": "2026-12-05T17:46:30.009765+00:00"
+   "open": 0
   },
   {
    "who": "Claude pilot J",
-   "units": {
-    "issues_touched": 25,
-    "pages": 25,
-    "ads": 25,
-    "items": 202,
-    "priced_items": 156,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
    "checked": "",
    "calib": [],
    "done": 1,
    "items": 25,
    "last": "2026-12-05T18:18:55.195944+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_transcribe": {
-     "tasks": 1,
-     "items": 25
-    }
-   },
-   "done_24h": 1,
-   "done_7d": 1,
-   "first": "2026-12-05T18:11:11.651277+00:00"
+   "open": 0
   },
   {
    "who": "Claude pilot G",
-   "units": {
-    "issues_touched": 48,
-    "pages": 50,
-    "ads": 50,
-    "items": 420,
-    "priced_items": 201,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
    "checked": "",
    "calib": [],
    "done": 2,
    "items": 50,
    "last": "2026-12-05T18:19:14.209922+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_transcribe": {
-     "tasks": 2,
-     "items": 50
-    }
-   },
-   "done_24h": 2,
-   "done_7d": 2,
-   "first": "2026-12-05T18:03:48.390823+00:00"
+   "open": 0
   },
   {
    "who": "Claude pilot H",
-   "units": {
-    "issues_touched": 49,
-    "pages": 50,
-    "ads": 50,
-    "items": 357,
-    "priced_items": 298,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
    "checked": "",
    "calib": [],
    "done": 2,
    "items": 50,
    "last": "2026-12-05T18:20:07.447072+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_transcribe": {
-     "tasks": 2,
-     "items": 50
-    }
-   },
-   "done_24h": 2,
-   "done_7d": 2,
-   "first": "2026-12-05T18:03:48.611829+00:00"
+   "open": 0
   },
   {
    "who": "Claude pilot C",
-   "units": {
-    "issues_touched": 50,
-    "pages": 50,
-    "ads": 50,
-    "items": 851,
-    "priced_items": 736,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
    "checked": "",
    "calib": [],
    "done": 2,
    "items": 50,
    "last": "2026-12-05T18:10:26.655447+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_transcribe": {
-     "tasks": 2,
-     "items": 50
-    }
-   },
-   "done_24h": 2,
-   "done_7d": 2,
-   "first": "2026-12-05T17:46:29.682888+00:00"
+   "open": 0
   },
   {
    "who": "Claude pilot K",
-   "units": {
-    "issues_touched": 25,
-    "pages": 25,
-    "ads": 25,
-    "items": 151,
-    "priced_items": 61,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
    "checked": "",
    "calib": [],
    "done": 1,
    "items": 25,
    "last": "2026-12-05T18:26:04.946246+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_transcribe": {
-     "tasks": 1,
-     "items": 25
-    }
-   },
-   "done_24h": 1,
-   "done_7d": 1,
-   "first": "2026-12-05T18:19:34.550898+00:00"
+   "open": 0
   },
   {
    "who": "Claude pilot L",
-   "units": {
-    "issues_touched": 25,
-    "pages": 25,
-    "ads": 25,
-    "items": 428,
-    "priced_items": 344,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
    "checked": "",
    "calib": [],
    "done": 1,
    "items": 25,
    "last": "2026-12-05T18:38:50.565515+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_transcribe": {
-     "tasks": 1,
-     "items": 25
-    }
-   },
-   "done_24h": 1,
-   "done_7d": 1,
-   "first": "2026-12-05T18:26:55.162309+00:00"
+   "open": 0
   }
  ],
- "in_progress": [
-  {
-   "task_id": "Djan1905v147p1_0155",
-   "type": "dun_refbook_pages",
-   "who": "Ame",
-   "claimed_at": "2026-12-05T22:03:04.445175+00:00",
-   "stale": false
-  }
- ],
+ "in_progress": [],
  "recent_done": [
   {
    "task_id": "Djan1905v147p1_0159",
@@ -904,6 +525,12 @@
   }
  ],
  "released": [
+  {
+   "at": "2026-12-06T02:21:47.568070+00:00",
+   "task_id": "Djan1905v147p1_0155",
+   "who": "Ame",
+   "why": "Released unstarted: collaborator hit the 5-hour usage limit. For the record, Ame's earlier tasks Djan1905v147p1_0151 and Djan1910v167p1_0305 together took weekly usage 4%->17% (about 6.5% per task, including calibration)."
+  },
   {
    "at": "2026-12-05T22:41:13.497019+00:00",
    "task_id": "Djan1905v147p1_0173",
