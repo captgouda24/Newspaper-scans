@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 18:32 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 18:33 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -17,18 +17,18 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nathan Nguyen | 2026-12-06 17:33 |  | 1 | 77 | 4006 | 0 min ago | 59% | 21% | 2026-12-09 18:00 | 0 min ago |
+| Nathan Nguyen | 2026-12-06 18:33 |  | 1 | 77 | 4006 | 1 min ago | 59% | 21% | 2026-12-09 18:00 | 2 min ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 2.1 h ago | 43% | 16% | 2026-12-11 16:00 | 2.1 h ago |
 | Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 3 | 15 | 15524 | 2.7 h ago | 87% | 42% | 2026-12-08 19:00 | 2.7 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 10.1 h ago |  | 99% | 2026-12-09 20:00 | 10.1 h ago |
-| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 11.4 h ago |  |  |  |  |
+| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 11.5 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 11.9 h ago |  |  |  |  |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 12.1 h ago |  |  |  |  |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 13.8 h ago |  |  |  |  |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 14.4 h ago |  |  |  |  |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 15.4 h ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 21.6 h ago |  |  |  |  |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 21.8 h ago |  |  |  |  |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 21.9 h ago |  |  |  |  |
 | Claude pilot L |  |  | 0 | 1 | 25 | 23.9 h ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 24.1 h ago |  |  |  |  |
 | Claude pilot E |  |  | 0 | 4 | 100 | 24.2 h ago |  |  |  |  |
@@ -46,16 +46,16 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| MT_sn84026822_18730306e1 | market_tables | Nathan Nguyen | 2026-12-06 18:32 | 0 min |
+| MT_sn84026822_18730306e1 | market_tables | Nathan Nguyen | 2026-12-06 18:32 | 1 min |
 | Djan1905v147p1_0187 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 3.2 h |
 | Djan1910v167p1_0317 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 3.2 h |
 | Djan1905v147p1_0177 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 3.2 h |
-| MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.4 h |
-| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.4 h |
-| MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.4 h |
-| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.4 h |
-| MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.4 h |
-| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 11.5 h |
+| MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.5 h |
+| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.5 h |
+| MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.5 h |
+| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.5 h |
+| MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.5 h |
+| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 11.6 h |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 13.9 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 13.9 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 13.9 h |
