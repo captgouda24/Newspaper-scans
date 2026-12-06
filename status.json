@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:49:20.060841+00:00",
+ "generated": "2026-12-06T04:52:30.899267+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 9218403,
    "held": 0,
    "pilot": 0,
-   "claimed": 13,
+   "claimed": 12,
    "stale": 0,
-   "done": 70
+   "done": 71
   }
  },
  "issues": {
-  "issues": 28,
-  "pages": 138,
+  "issues": 29,
+  "pages": 140,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -51,7 +51,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -149,7 +149,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -209,7 +209,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,7 +277,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -343,7 +343,7 @@
     "priced_items": 1352,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 3,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -366,31 +366,31 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 7,
-    "pages": 17,
-    "ads": 636,
-    "items": 2201,
-    "priced_items": 592,
+    "issues_touched": 8,
+    "pages": 19,
+    "ads": 756,
+    "items": 2559,
+    "priced_items": 699,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T04:33:45.949424+00:00",
    "calib": [],
-   "done": 9,
-   "items": 636,
-   "last": "2026-12-06T04:46:29.097319+00:00",
-   "open": 6,
+   "done": 10,
+   "items": 756,
+   "last": "2026-12-06T04:52:30.507164+00:00",
+   "open": 5,
    "by_type": {
     "ads_page": {
-     "tasks": 9,
-     "items": 636
+     "tasks": 10,
+     "items": 756
     }
    },
-   "done_24h": 9,
-   "done_7d": 9,
+   "done_24h": 10,
+   "done_7d": 10,
    "first": "2026-12-06T03:15:29.874433+00:00"
   },
   {
@@ -745,13 +745,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84026836_18720213e1_p01",
-   "type": "ads_page",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T04:36:18.774161+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720312e1_p01",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -795,6 +788,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84026836_18720213e1_p01",
+   "type": "ads_page",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T04:36:18.774161+00:00",
+   "done_at": "2026-12-06T04:52:30.507164+00:00",
+   "items": 120,
+   "tokens": 498941,
+   "usage": "",
+   "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers (left/right half at x=0.5 by ad centre), merged/renumbered by coordinator; column counts match; middle columns checked for gaps. Validator 0 errors; warnings are book prices in '1 50' ditto style and meeting/election notices with no items. p2 col 4: State Finances statement, Water Departm"
+  },
   {
    "task_id": "AP_sn84026836_18720109e1_p03",
    "type": "ads_page",
@@ -1333,17 +1337,6 @@
    "tokens": 320527,
    "usage": "",
    "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s01: 2 doubtful ads (masthead ear house ad; Belt temperature box), all news; large torn/black areas col 1 lower half and cols 6-7 y0.29-0.50 may hide ads. s02: 24 ads; tear removes most of cols 1-3 y0.29-0.50; right half of col 7 lost from y0.48 so 10 records cut_off/partly legible; "
-  },
-  {
-   "task_id": "AP_sn85042354_19100101e1_p07",
-   "type": "ads_page",
-   "who": "Noah Collins",
-   "claimed_at": "2026-12-06T03:25:52.309829+00:00",
-   "done_at": "2026-12-06T03:32:48.720884+00:00",
-   "items": 68,
-   "tokens": 333028,
-   "usage": "",
-   "notes": "budget: until 5-hour session limit; model Claude Opus 5.5 (claude-opus-5-5), workers medium effort, one per page; usage meter not reported by collaborator. Issue has 8 pages; task covered 7-8. s07: 54 ads; a050 FOR SALE real-estate ad partly covered by torn scrap from another page (cut_off, price '$20,...' null); a054 $12,500 saloon price checked at zoom. s08: 14 ads; a009 Mullin's 'closed to-day "
   }
  ],
  "released": [

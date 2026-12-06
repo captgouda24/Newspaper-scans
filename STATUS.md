@@ -1,12 +1,12 @@
 # Queue status
 
-Generated 2026-12-06 04:49 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 04:52 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 9218403 | 0 | 0 | 13 | 0 | 70 |
+| ads_page | 9218403 | 0 | 0 | 12 | 0 | 71 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 0 | 16489 | 0 | 1 | 0 | 13 |
 
@@ -14,23 +14,23 @@ Generated 2026-12-06 04:49 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 03:17 |  | 2 | 29 | 1346 | 0 min ago |
-| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 3 min ago |
-| Nathan Nguyen | 2026-12-06 04:33 |  | 6 | 9 | 636 | 3 min ago |
-| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 8 min ago |
-| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 40 min ago |
-| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 42 min ago |
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 102 min ago |
+| Nathan Nguyen | 2026-12-06 04:33 |  | 5 | 10 | 756 | 0 min ago |
+| David Gringras | 2026-12-06 03:17 |  | 2 | 29 | 1346 | 3 min ago |
+| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 6 min ago |
+| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 11 min ago |
+| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 44 min ago |
+| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 45 min ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 105 min ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 7.9 h ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 8.1 h ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 8.2 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 10.2 h ago |
 | Claude pilot K |  |  | 0 | 1 | 25 | 10.4 h ago |
 | Claude pilot E |  |  | 0 | 4 | 100 | 10.5 h ago |
 | Claude pilot H |  |  | 0 | 2 | 50 | 10.5 h ago |
-| Claude pilot G |  |  | 0 | 2 | 50 | 10.5 h ago |
-| Claude pilot J |  |  | 0 | 1 | 25 | 10.5 h ago |
-| Claude pilot I |  |  | 0 | 1 | 25 | 10.5 h ago |
-| Claude pilot C |  |  | 0 | 2 | 50 | 10.6 h ago |
+| Claude pilot G |  |  | 0 | 2 | 50 | 10.6 h ago |
+| Claude pilot J |  |  | 0 | 1 | 25 | 10.6 h ago |
+| Claude pilot I |  |  | 0 | 1 | 25 | 10.6 h ago |
+| Claude pilot C |  |  | 0 | 2 | 50 | 10.7 h ago |
 | Claude pilot F |  |  | 0 | 2 | 50 | 10.8 h ago |
 | Claude pilot D |  |  | 0 | 2 | 50 | 10.8 h ago |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 11.1 h ago |
@@ -40,25 +40,25 @@ Generated 2026-12-06 04:49 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| AP_sn84026822_18700929e1_p03 | ads_page | David Gringras | 2026-12-06 04:48 | 1 min |
-| AP_sn84026822_18701124e1_p01 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 3 min |
-| AP_sn84026837_18720403e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 3 min |
-| AP_sn84020594_18720119e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 3 min |
-| AP_sn84026836_18720312e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 3 min |
-| AP_sn84020594_18720216e1_p01 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 3 min |
-| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 9 min |
-| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 9 min |
-| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 9 min |
-| AP_sn84020594_18720129e1_p03 | ads_page | David Gringras | 2026-12-06 04:38 | 11 min |
-| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 11 min |
-| AP_sn84026836_18720213e1_p01 | ads_page | Nathan Nguyen | 2026-12-06 04:36 | 13 min |
-| AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 40 min |
-| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 41 min |
+| AP_sn84026822_18700929e1_p03 | ads_page | David Gringras | 2026-12-06 04:48 | 4 min |
+| AP_sn84026822_18701124e1_p01 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 6 min |
+| AP_sn84026837_18720403e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 6 min |
+| AP_sn84020594_18720119e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 6 min |
+| AP_sn84026836_18720312e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 6 min |
+| AP_sn84020594_18720216e1_p01 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 6 min |
+| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 12 min |
+| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 12 min |
+| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 12 min |
+| AP_sn84020594_18720129e1_p03 | ads_page | David Gringras | 2026-12-06 04:38 | 14 min |
+| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 15 min |
+| AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 44 min |
+| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 44 min |
 
 ## Recently finished (latest 25)
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| AP_sn84026836_18720213e1_p01 | ads_page | Nathan Nguyen | 2026-12-06 04:52 | 16 min |  | budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers (left/right half at x=0.5 ... |
 | AP_sn84026836_18720109e1_p03 | ads_page | David Gringras | 2026-12-06 04:49 | 11 min |  | model: Claude Opus 5.5, medium effort (coordinator + 1 worker per page). budget: collaborator asked to slow to ~1-2 tasks at a time. usag... |
 | AP_sn84020594_18720306e1_p03 | ads_page | David Gringras | 2026-12-06 04:48 | 11 min |  | model: Claude Opus 5.5, medium effort (coordinator + 1 worker per page, batch mode). budget: until session limit. usage meter not read. N... |
 | AP_sn84026836_18711117e1_p03 | ads_page | David Gringras | 2026-12-06 04:48 | 10 min |  | model: Claude Opus 5.5, medium effort (coordinator + 1 worker per page, batch mode). budget: until session limit. usage meter not read. N... |
@@ -83,7 +83,6 @@ Generated 2026-12-06 04:49 UTC, after the latest queue action. It updates whenev
 | AP_sn85042354_19150401e1_p01 | ads_page | Ame | 2026-12-06 04:08 | 7 min | 28% → 29% | usage 28%->29%. budget: until NO WORK OPEN/stop/usage low. Model: Claude Opus 5.5 (claude-opus-5-5), medium effort, 1 worker subagent per... |
 | AP_sn85042354_19101001e1_p01 | ads_page | David Gringras | 2026-12-06 04:08 | 5 min |  | model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. Issue has 10 pages on... |
 | AP_sn85042354_19101001e1_p07 | ads_page | David Gringras | 2026-12-06 04:08 | 4 min |  | model: Claude Opus 5.5, medium effort (coordinator + 1 worker). budget: until session limit. usage meter not read. Issue has 10 pages on ... |
-| AP_sn85042354_19050401e1_p05 | ads_page | Noah Collins | 2026-12-06 04:07 | 8 min |  | budget: until 5-hour limit; model Claude Opus 5.5 medium effort (worker subagents per page); usage meter not reported. s05: 14 ads; two p... |
 
 ## Recently released (latest 10)
 
