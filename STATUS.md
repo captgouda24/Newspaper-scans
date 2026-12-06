@@ -10,7 +10,7 @@ Generated 2026-12-06 23:53 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2353911 | 0 | 0 | 8 | 0 | 34 |
+| market_local | 2353911 | 0 | 0 | 7 | 0 | 35 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 8 | 33 | 24771 | 0 min ago | 0% | 52% | 2026-12-08 19:00 | 0 min ago |
+| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 7 | 34 | 24789 | 0 min ago | 0% | 52% | 2026-12-08 19:00 | 0 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 20 min ago |  | 86% | 2026-12-11 14:00 | 20 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 2.7 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 2.8 h ago | 35% | 85% | 2026-12-07 11:00 | 2.8 h ago |
@@ -33,7 +33,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 19.8 h ago |  |  |  |  |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 20.8 h ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 27.0 h ago |  |  |  |  |
-| Claude pilot L |  |  | 0 | 1 | 25 | 29.2 h ago |  |  |  |  |
+| Claude pilot L |  |  | 0 | 1 | 25 | 29.3 h ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 29.5 h ago |  |  |  |  |
 | Claude pilot E |  |  | 0 | 4 | 100 | 29.6 h ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 29.6 h ago |  |  |  |  |
@@ -41,7 +41,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot J |  |  | 0 | 1 | 25 | 29.6 h ago |  |  |  |  |
 | Claude pilot I |  |  | 0 | 1 | 25 | 29.6 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 29.7 h ago |  |  |  |  |
-| Claude pilot F |  |  | 0 | 2 | 50 | 29.8 h ago |  |  |  |  |
+| Claude pilot F |  |  | 0 | 2 | 50 | 29.9 h ago |  |  |  |  |
 | Claude pilot D |  |  | 0 | 2 | 50 | 29.9 h ago |  |  |  |  |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 30.2 h ago |  |  |  |  |
 | Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 30.5 h ago |  |  |  |  |
@@ -51,8 +51,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
 | ML_sn87076794_18700114e1 | market_local | Ame | 2026-12-06 23:07 | 46 min |
-| ML_sn84027239_18700112e1 | market_local | Ame | 2026-12-06 23:07 | 46 min |
-| ML_sn84024207_18700113e1 | market_local | Ame | 2026-12-06 23:06 | 47 min |
+| ML_sn84027239_18700112e1 | market_local | Ame | 2026-12-06 23:07 | 47 min |
 | ML_sn84027329_18700113e1 | market_local | Ame | 2026-12-06 23:06 | 47 min |
 | ML_sn84028385_18700112e1 | market_local | Ame | 2026-12-06 23:06 | 47 min |
 | ML_sn85026309_18700112e1 | market_local | Ame | 2026-12-06 23:06 | 48 min |
@@ -73,6 +72,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn84024207_18700113e1 | market_local | Ame | 2026-12-06 23:53 | 47 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 4 regions; 1 local (Lancaster Markets); 3 distant; uncertain: wheat 95@1 ?0 (no... |
 | ML_sn83035174_18700413e1 | market_local | Ame | 2026-12-06 23:53 | 47 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 3 regions; 1 local (Ashland Prices Current, Stofer & Kagey); 4 distant; uncerta... |
 | ML_sn85038229_18700114e1 | market_local | Ame | 2026-12-06 23:53 | 47 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local report; usage 49%->53% (batch of 17 read issues) |
 | ML_sn85038115_18700412e1 | market_local | Ame | 2026-12-06 23:53 | 46 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local; 2 distant (Cincinnati, Chicago); usage 49%->53% (batch of 1... |
@@ -97,7 +97,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038115_18700712e1 | market_local | Claude (owner session) | 2026-12-06 23:30 | 1 min |  | 0 regions: nothing to read (feeder); owner live test of feeder |
 | ML_sn87058333_18700414e1 | market_local | Claude (owner session) | 2026-12-06 23:30 | 1 min |  | 0 regions: nothing to read (feeder); owner live test of feeder |
 | ML_sn84027398_18700414e1 | market_local | Claude (owner session) | 2026-12-06 23:29 | 1 min |  | 0 regions: nothing to read (feeder); owner live test of feeder |
-| ML_sn84027352_18700414e1 | market_local | Claude (owner session) | 2026-12-06 23:29 | 1 min |  | 0 regions: nothing to read (feeder); owner live test of feeder |
 
 ## Recently released (latest 10)
 
