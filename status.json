@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T22:56:29.068781+00:00",
+ "generated": "2026-12-06T22:56:32.889459+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 23309,
+   "ready": 23310,
    "held": 0,
    "pilot": 0,
-   "claimed": 2,
+   "claimed": 1,
    "stale": 0,
    "done": 5
   },
@@ -129,7 +129,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -208,7 +208,7 @@
    "done": 4,
    "items": 4761,
    "last": "2026-12-06T22:55:55.113973+00:00",
-   "open": 2,
+   "open": 1,
    "by_type": {
     "dun_refbook_pages": {
      "tasks": 2,
@@ -240,7 +240,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -347,7 +347,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 1,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -431,7 +431,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -577,7 +577,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 28,
+    "issues_complete": 33,
     "market_reports": 69,
     "quotes": 763
    },
@@ -612,7 +612,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 94,
+    "issues_complete": 80,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1002,13 +1002,6 @@
    "type": "market_tables",
    "who": "David Gringras",
    "claimed_at": "2026-12-06T07:06:09.435823+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84028385_18700112e1",
-   "type": "market_local",
-   "who": "Claude (owner session)",
-   "claimed_at": "2026-12-06T22:55:33.441457+00:00",
    "stale": false
   },
   {
@@ -1629,6 +1622,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-06T22:56:32.094309+00:00",
+   "task_id": "ML_sn84028385_18700112e1",
+   "who": "Claude (owner session)",
+   "why": "owner test of prelocate_batch; left for a collaborator"
+  },
+  {
    "at": "2026-12-06T22:56:28.234829+00:00",
    "task_id": "ML_sn84027239_18700112e1",
    "who": "Claude (owner session)",
@@ -1679,12 +1678,6 @@
   {
    "at": "2026-12-06T19:14:20.529836+00:00",
    "task_id": "MT_sn84026837_18730305e1",
-   "who": "Benjamin Bjerkan-Wade",
-   "why": "www.loc.gov item JSON returns 403 Cloudflare challenge from this network; no pages fetched"
-  },
-  {
-   "at": "2026-12-06T19:13:20.825737+00:00",
-   "task_id": "MT_sn84026837_18730224e1",
    "who": "Benjamin Bjerkan-Wade",
    "why": "www.loc.gov item JSON returns 403 Cloudflare challenge from this network; no pages fetched"
   }
