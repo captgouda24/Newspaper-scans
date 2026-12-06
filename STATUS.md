@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 18:36 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 18:37 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,7 +9,7 @@ Generated 2026-12-06 18:36 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16481 | 0 | 0 | 3 | 0 | 19 |
-| market_tables | 2642206 | 0 | 0 | 7 | 0 | 88 |
+| market_tables | 2642207 | 0 | 0 | 6 | 0 | 88 |
 
 ## People
 
@@ -17,10 +17,10 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nathan Nguyen | 2026-12-06 18:33 |  | 1 | 79 | 4067 | 0 min ago | 61% | 21% | 2026-12-09 18:00 | 0 min ago |
+| Nathan Nguyen | 2026-12-06 18:33 |  | 0 | 79 | 4067 | 0 min ago | 61% | 21% | 2026-12-09 18:00 | 0 min ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 2.2 h ago | 43% | 16% | 2026-12-11 16:00 | 2.2 h ago |
-| Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 3 | 15 | 15524 | 2.7 h ago | 87% | 42% | 2026-12-08 19:00 | 2.7 h ago |
-| davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 10.1 h ago |  | 99% | 2026-12-09 20:00 | 10.1 h ago |
+| Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 3 | 15 | 15524 | 2.8 h ago | 87% | 42% | 2026-12-08 19:00 | 2.7 h ago |
+| davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 10.2 h ago |  | 99% | 2026-12-09 20:00 | 10.2 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 11.5 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 12.0 h ago |  |  |  |  |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 12.2 h ago |  |  |  |  |
@@ -46,7 +46,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| MT_sn84026837_18721224e1_R | market_tables | Nathan Nguyen | 2026-12-06 18:36 | 0 min |
 | Djan1905v147p1_0187 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 3.3 h |
 | Djan1910v167p1_0317 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 3.3 h |
 | Djan1905v147p1_0177 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 3.3 h |
@@ -95,6 +94,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-06 18:37 | MT_sn84026837_18721224e1_R | Nathan Nguyen | Released again unworked: original done by same collaborator (Nathan Nguyen); queue offers own replicates back - not independent. |
 | 2026-12-06 18:32 | MT_sn84020594_18720826e1_R | Nathan Nguyen | Released unworked: original MT_sn84020594_18720826e1 was done by the same collaborator, so this would not be an independent check. |
 | 2026-12-06 17:53 | MT_sn84026837_18721224e1_R | Nathan Nguyen | Released unworked: this replicate's original (MT_sn84026837_18721224e1) was done by the same collaborator in this run, so it would not be an independent check. |
 | 2026-12-06 06:41 | MT_sn84020594_18720207e1 | David Gringras |  |
@@ -104,4 +104,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-06 06:40 | MT_sn84026822_18700203e1 | David Gringras |  |
 | 2026-12-06 06:29 | MT_sn84026836_18711215e1 | Thadeus | released unstarted: new task type, not enough usage left this session to calibrate and finish |
 | 2026-12-06 06:07 | AP_sn84026837_18720501e1_p03 | Thadeus | released unstarted: sizing batch to fit usage budget |
-| 2026-12-06 06:06 | AP_sn84026836_18710908e1_p01 | Thadeus | released unstarted: sizing batch to fit usage budget |
