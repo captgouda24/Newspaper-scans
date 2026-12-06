@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T15:52:13.962116+00:00",
+ "generated": "2026-12-06T15:52:19.583414+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -13,9 +13,9 @@
    "ready": 16481,
    "held": 0,
    "pilot": 0,
-   "claimed": 4,
+   "claimed": 3,
    "stale": 0,
-   "done": 18
+   "done": 19
   },
   "ads_page": {
    "ready": 9218372,
@@ -44,7 +44,7 @@
  },
  "dun": {
   "images_total": 31993,
-  "images_done": 36,
+  "images_done": 38,
   "editions": 25,
   "volumes": 53,
   "printed_pages_per_image": 2
@@ -103,7 +103,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 3,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -235,7 +235,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -295,8 +295,8 @@
     "ads": 399,
     "items": 1108,
     "priced_items": 457,
-    "dun_pages": 8,
-    "dun_lines": 12003,
+    "dun_pages": 10,
+    "dun_lines": 15125,
     "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
@@ -305,31 +305,31 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 14,
-   "items": 12402,
-   "last": "2026-12-06T15:44:11.929004+00:00",
-   "open": 4,
+   "done": 15,
+   "items": 15524,
+   "last": "2026-12-06T15:52:10.914798+00:00",
+   "open": 3,
    "by_type": {
     "dun_refbook_pages": {
-     "tasks": 4,
-     "items": 12003
+     "tasks": 5,
+     "items": 15125
     },
     "ads_page": {
      "tasks": 10,
      "items": 399
     }
    },
-   "done_24h": 14,
-   "done_7d": 14,
+   "done_24h": 15,
+   "done_7d": 15,
    "first": "2026-12-05T21:42:58.801741+00:00",
    "limits": {
-    "at": "2026-12-06T15:44:14.326302+00:00",
+    "at": "2026-12-06T15:52:13.390688+00:00",
     "five_hour": {
-     "used_pct": 71.0,
+     "used_pct": 87.0,
      "resets_at": "2026-12-06T18:40:00+00:00"
     },
     "seven_day": {
-     "used_pct": 40.0,
+     "used_pct": 42.0,
      "resets_at": "2026-12-08T19:00:00+00:00"
     }
    }
@@ -377,7 +377,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -476,7 +476,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 38,
+    "issues_complete": 31,
     "market_reports": 69,
     "quotes": 763
    },
@@ -511,7 +511,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 8,
+    "issues_complete": 19,
     "market_reports": 22,
     "quotes": 295
    },
@@ -922,13 +922,6 @@
    "stale": false
   },
   {
-   "task_id": "Djan1905v147p1_0175",
-   "type": "dun_refbook_pages",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T15:21:08.823543+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720312e1_p01",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -965,6 +958,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "Djan1905v147p1_0175",
+   "type": "dun_refbook_pages",
+   "who": "Ame",
+   "claimed_at": "2026-12-06T15:21:08.823543+00:00",
+   "done_at": "2026-12-06T15:52:10.914798+00:00",
+   "items": 3122,
+   "tokens": 324335,
+   "usage": "40% \u2192 42%",
+   "notes": "usage 40%->42% (reading includes part of next task's workers); budget: until usage 80%; model Opus 5.5 low effort, scan-worker per page side; spot-check 10/10; 3 F| lines had an extra empty field, removed (no readings changed); all 4 pages are CHICAGO (verified on overviews: running heads Sam-CHICAGO..CHICAGO-Ste, no other headings), so 31 crop first lines written as ? or (continued from previous "
+  },
   {
    "task_id": "MT_sn84020594_18720806e1",
    "type": "market_tables",
@@ -1503,17 +1507,6 @@
    "tokens": 389539,
    "usage": "",
    "notes": "s03 (96 ads): all-ad page, 7 cols, blank top margin so identification from params; Mason & Hamlin 'up to $1,500 each' confirmed at zoom (same ad as other 1872 Commercial p3s); Anchor Line steerage '$?8' null; three periodical ads flagged as possible reading notices. s04 (106 ads): printed p4 of 4, Apr 23 1872; Morrow flour '28 pounds' first digit blurred; Robinson quotation fraction decimals unrea"
-  },
-  {
-   "task_id": "AP_sn84020594_18720101e1_p01",
-   "type": "ads_page",
-   "who": "Thadeus",
-   "claimed_at": "2026-12-06T06:01:48.184194+00:00",
-   "done_at": "2026-12-06T06:16:40.540062+00:00",
-   "items": 94,
-   "tokens": 326355,
-   "usage": "",
-   "notes": "budget: until 5-hour limit (stopping before paid extra usage). Model: Claude Opus 5.5, medium effort, one worker per page. s01: 45 ads, counts match; bond quotes as % of par with price_cents null; 2 possible reading notices (a001 paper's calendar local, a006 Tribune puff). s02: 49 ads, counts match; 25 warnings are '$1 25' space-for-decimal prices (correct). Nulls: Inman Line steerage fares cut of"
   }
  ],
  "released": [
