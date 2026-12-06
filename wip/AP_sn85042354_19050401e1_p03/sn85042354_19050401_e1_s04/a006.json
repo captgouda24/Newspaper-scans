@@ -1,0 +1,106 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn85042354_19050401_e1_s04",
+ "ad_id": "sn85042354_19050401_e1_s04_a006",
+ "lccn": "sn85042354",
+ "pub_date": "1905-04-01",
+ "page_seq": 4,
+ "bbox": [
+  0.7,
+  0.318,
+  0.828,
+  0.449
+ ],
+ "columns": [
+  6,
+  6
+ ],
+ "format": "display",
+ "section_heading": null,
+ "full_text": "WASHINGTON.\nLow-rate Tour via Pennsylvania R. R.\nMarch 23 is the date on which will be run the next personally conducted tour of the Pennsylvania railroad to Washington. This tour will cover a period of three days, affording ample time to visit all the principal points of interest at the National Capital, including the Congressional Library and the new Corcoran Art Gallery. Rate, covering railroad transportation for the round trip and hotel accommodations, $13 or $10.50 from Trenton, and proportionate rates from other points, according to hotel selected. Rates cover accommodations at hotel for two days. Special side trip to Mount Vernon.\nAll tickets good for ten days, with special hotel rates after expiration of hotel coupon.\nSimilar tours will be run on April 6 and 24, and May 18.\nFor itineraries and full information apply to ticket agents; or address Geo. W. Boyd, General Passenger Agent, Broad Street Station, Philadelphia.",
+ "found_in": "overview",
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "transport_travel",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": "Pennsylvania Railroad (Geo. W. Boyd, General Passenger Agent)",
+  "address_text": "Broad Street Station",
+  "town": "Philadelphia",
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "personally conducted tour to Washington",
+   "product": "tour, personally conducted",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Special side trip to Mount Vernon",
+   "product": "side trip",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [
+  {
+   "text": "Rate, covering railroad transportation for the round trip and hotel accommodations, $13",
+   "mode": "rail",
+   "kind": "passenger",
+   "origin": null,
+   "destination": "Washington",
+   "commodity": null,
+   "rate_text": "$13",
+   "rate_cents": 1300,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": "All tickets good for ten days; tours March 23, April 6 and 24, May 18"
+  },
+  {
+   "text": "$10.50 from Trenton",
+   "mode": "rail",
+   "kind": "passenger",
+   "origin": "Trenton",
+   "destination": "Washington",
+   "commodity": null,
+   "rate_text": "$10.50",
+   "rate_cents": 1050,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": "All tickets good for ten days"
+  }
+ ],
+ "notes": "Rates include hotel accommodations for two days. Origin of the $13 rate not printed (presumably New York).",
+ "transcriber": {
+  "who": "Patrick Zhao",
+  "model_note": "Claude Opus 5.5 (subagent)",
+  "zoom_used": false
+ }
+}
