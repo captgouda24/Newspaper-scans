@@ -9,21 +9,21 @@ Generated 2026-12-06 06:58 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 5 | 0 | 109 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
-| market_tables | 2642283 | 0 | 0 | 3 | 0 | 12 |
+| market_tables | 2642283 | 0 | 0 | 2 | 0 | 13 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 3 | 60 | 4189 | 0 min ago |
-| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 21 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 2 | 61 | 4246 | 0 min ago |
+| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 22 min ago |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 33 min ago |
-| Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 109 min ago |
+| Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 110 min ago |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 2.2 h ago |
 | Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 2.3 h ago |
 | Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 2.8 h ago |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 2.9 h ago |
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 3.8 h ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 3.9 h ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 10.0 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 10.3 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 12.3 h ago |
@@ -43,9 +43,8 @@ Generated 2026-12-06 06:58 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| MT_sn84026837_18720510e1 | market_tables | David Gringras | 2026-12-06 06:53 | 4 min |
-| MT_sn84026836_18720213e1 | market_tables | David Gringras | 2026-12-06 06:53 | 4 min |
-| MT_sn84026822_18700804e1 | market_tables | David Gringras | 2026-12-06 06:53 | 5 min |
+| MT_sn84026837_18720510e1 | market_tables | David Gringras | 2026-12-06 06:53 | 5 min |
+| MT_sn84026836_18720213e1 | market_tables | David Gringras | 2026-12-06 06:53 | 5 min |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.3 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.3 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.3 h |
@@ -57,6 +56,7 @@ Generated 2026-12-06 06:58 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| MT_sn84026822_18700804e1 | market_tables | David Gringras | 2026-12-06 06:58 | 5 min |  | 3 reports, all p3 Financial and Commercial column (Domestic, Philadelphia, Baltimore markets); pp1, 2, 4 none. Philadelphia superfine flo... |
 | MT_sn84020594_18720216e1 | market_tables | David Gringras | 2026-12-06 06:58 | 5 min |  | 4 reports. White wheat '$1.70@1 80 1/2' (no decimal point), high recorded 1.805 with note; five p4 bond-table fractions illegible ('?/?',... |
 | MT_sn84020594_18720306e1 | market_tables | David Gringras | 2026-12-06 06:56 | 8 min |  | 5 reports. Reading R.R. printed '57-06', numbers null; whiskey '90c@$1' mixed units, numbers null; p4 financial dateline misprinted 'Marc... |
 | MT_sn84026837_18720403e1 | market_tables | David Gringras | 2026-12-06 06:55 | 2 min |  | 2 reports: p1 Philadelphia commercial telegraph (15 rows), p4 Financial and Commercial (gold, bonds, Reading stock; 12 rows); pp2-3 none.... |
@@ -81,7 +81,6 @@ Generated 2026-12-06 06:58 UTC, after the latest queue action. It updates whenev
 | AP_sn84026836_18711215e1_p01 | ads_page | Thadeus | 2026-12-06 06:17 | 16 min |  | budget: until 5-hour limit (stopping before paid extra usage). Model: Claude Opus 5.5, medium effort, one worker per page. s01: 55 ads, c... |
 | AP_sn84020594_18720423e1_p03 | ads_page | David Gringras | 2026-12-06 06:16 | 41 min |  | s03 (96 ads): all-ad page, 7 cols, blank top margin so identification from params; Mason & Hamlin 'up to $1,500 each' confirmed at zoom (... |
 | AP_sn84020594_18720101e1_p01 | ads_page | Thadeus | 2026-12-06 06:16 | 15 min |  | budget: until 5-hour limit (stopping before paid extra usage). Model: Claude Opus 5.5, medium effort, one worker per page. s01: 45 ads, c... |
-| AP_sn84020594_18720521e1_p01 | ads_page | David Gringras | 2026-12-06 06:16 | 35 min |  | s01 (39 ads): front page, Tue May 21 1872, Vol. VII No. 1745; worn digits in Archambault price list null; overview x labels drift, boxes ... |
 
 ## Recently released (latest 10)
 
