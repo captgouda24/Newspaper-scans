@@ -6,7 +6,7 @@ Generated 2026-12-06 03:41 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 2914 | 0 | 0 | 3 | 0 | 27 |
+| ads_page | 2913 | 0 | 0 | 4 | 0 | 27 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 1 | 16489 | 0 | 0 | 0 | 13 |
 
@@ -14,10 +14,10 @@ Generated 2026-12-06 03:41 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 03:17 |  | 1 | 7 | 120 | 0 min ago |
+| David Gringras | 2026-12-06 03:17 |  | 2 | 7 | 120 | 0 min ago |
 | Nathan Nguyen | 2026-12-06 03:34 |  | 1 | 2 | 78 | 1 min ago |
 | Noah Collins | 2026-12-06 03:25 |  | 0 | 6 | 172 | 3 min ago |
-| Ame | 2026-12-06 03:31 | dun_refbook_pages: pass | 1 | 6 | 6060 | 9 min ago |
+| Ame | 2026-12-06 03:31 | dun_refbook_pages: pass | 1 | 6 | 6060 | 10 min ago |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 33 min ago |
 | Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 4.7 h ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 6.8 h ago |
@@ -39,9 +39,10 @@ Generated 2026-12-06 03:41 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| AP_sn85042354_19050102e1_p03 | ads_page | David Gringras | 2026-12-06 03:41 | 0 min |
 | AP_sn85042354_19100701e1_p07 | ads_page | Nathan Nguyen | 2026-12-06 03:40 | 1 min |
 | AP_sn85042354_19100401e1_p11 | ads_page | David Gringras | 2026-12-06 03:36 | 4 min |
-| AP_sn85042354_19001001e1_p05 | ads_page | Ame | 2026-12-06 03:31 | 9 min |
+| AP_sn85042354_19001001e1_p05 | ads_page | Ame | 2026-12-06 03:31 | 10 min |
 
 ## Recently finished (latest 25)
 
