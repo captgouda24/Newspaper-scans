@@ -2,6 +2,7 @@
 
 Version 2026-12-06: one worker per page side, full-resolution crops, and a town check in `build_rows.py`. Output format unchanged.
 Version 2026-12-06c: one worker per scan image (both page sides, 30 crops): about 12% cheaper than one per side, same accuracy.
+Version 2026-12-06d: towns come from the page's own town-heading index (`scripts/dun/town_index.py`, no model), not from the workers: 100% of towns right on the gold page against 64% for the workers' reading, and town-check errors no longer need a fix-up worker. New step 4b; `rows.csv` gains `town_worker`, `county_worker`, `town_source` and related columns.
 Version 2026-12-06b: key k1912 (1912–1924 editions allow `K 3`), and an unnamed new town heading is a hard error.
 
 Transcribe every firm line from a block of Dun Reference Book pages (Library of Congress scans, 1900–1924) into rows.
@@ -24,7 +25,7 @@ Task params (in `queue-state:tasks/tasks.csv`, column `params`, JSON):
 ## Calibration (once per collaborator)
 
 The gold set lives in `work/gold/dun_refbook_pages/`. It is the hand-checked January 1910 Iowa page 16, left page, columns 1–2: 6 crops, 280 lines.
-- Its `params.json` has `only_crops`. In calibration, make the crops for image 300 as usual, but transcribe **only** the 6 listed crops, with one worker (the page-side brief, limited to those 6 crops). Then run `build_rows.py` on that folder.
+- Its `params.json` has `only_crops`. In calibration, make the crops for image 300 as usual, but transcribe **only** the 6 listed crops, with one worker (the page-side brief, limited to those 6 crops). Then run `build_rows.py` (with `--towns-from-index`) and step 4b (`town_index.py jan1910v167p1 299 300`) on that folder.
 - The scorer is `scripts/dun/score_gold.py`. It matches rows on firm name within each column. To pass you need:
   - at least 97% of lines found;
   - at least 95% firm names exact (ignoring case and punctuation);
@@ -71,6 +72,7 @@ Worker brief (dispatch with `model: "opus"`, `effort: "low"`; fill in the angle 
    ```bash
    git fetch -q origin claude/dun && git checkout FETCH_HEAD -- scripts/dun data/dun/keys_ratings.csv data/dun/key_ratings_1910.csv work/types/dun_refbook_pages.md
    pip install -q numpy pillow
+   command -v tesseract >/dev/null || apt-get install -y -q tesseract-ocr || sudo apt-get install -y -q tesseract-ocr || brew install tesseract || echo "no tesseract"   # free; for the town index (step 4b)
    W=work_dun/<task_id>; mkdir -p $W/crops
    for i in <images>; do python3 scripts/dun/crops.py <loc_id> $i $W/crops; done
    ```
@@ -83,10 +85,16 @@ Worker brief (dispatch with `model: "opus"`, `effort: "low"`; fill in the angle 
    ```bash
    python3 scripts/dun/build_rows.py $W --edition <edition_date> --loc-id <loc_id> --state <state_hint>
    ```
-   Fix every HARD ERROR by having a worker look at the crop again (see Working efficiently, item 8; same model and effort as the transcription workers). Never edit a rating just to make the check pass: if the print really shows an odd pair, keep it and add an `X|` note. Then rerun until the check is clean, or until every remaining error has an `X|` note.
+   Add `--towns-from-index` (step 4b sets the towns, so town-check errors become warnings and need no worker). Fix every other HARD ERROR by having a worker look at the crop again (see Working efficiently, item 8; same model and effort as the transcription workers). Never edit a rating just to make the check pass: if the print really shows an odd pair, keep it and add an `X|` note. Then rerun until the check is clean, or until every remaining error has an `X|` note.
+4b. Set the towns from the page (no model; about 2 minutes of CPU):
+   ```bash
+   python3 scripts/dun/town_index.py <loc_id> <first image - 1> <last image> --crops $W/crops --cache $W/ocr --out $W/town_index.csv
+   python3 scripts/dun/assign_towns.py $W/rows.csv $W/town_index.csv --crops $W/crops --cache $W/ocr --replace --out $W/rows.csv
+   ```
+   The image before the task gives the town carried in at the top. `town_index.py` finds every town and city heading in the Library of Congress OCR and in tesseract's reading of each column, checks they run in alphabetical order, and `assign_towns.py` gives each firm the last heading above it. The workers' towns stay in `town_worker`. If tesseract could not be installed, it warns and uses the LoC OCR only (95% of towns on the gold page instead of 100%): say `no tesseract` in `--notes`, and the owner reruns the index. Rerun 4b after any re-run of `build_rows.py`.
 5. Submit `rows.csv`, `check_report.txt` and all the `.txt` files. Don't submit any images.
    ```bash
-   mkdir -p $W/out && cp $W/*_c?_s?.txt $W/rows.csv $W/check_report.txt $W/out/
+   mkdir -p $W/out && cp $W/*_c?_s?.txt $W/rows.csv $W/check_report.txt $W/town_index.csv $W/out/
    python3 scripts/queue.py done --who "<name>" --id <task_id> --results $W/out --items <rows> --notes "<problems>"
    ```
 
@@ -142,7 +150,9 @@ Worker brief (dispatch with `model: "opus"`, `effort: "low"`; fill in the angle 
 
 ## Output schema (`rows.csv`, written by `build_rows.py`)
 
-`edition_date, loc_id, image, side, column, segment, line, state, town, county, town_population_if_given, banking_note, margin_trade_symbol, firm_name, line_of_trade, capital_rating_code, credit_rating_code, divided_liability_d, worth_low_usd, worth_high_usd, credit_grade, notes, check_flag`
+`edition_date, loc_id, image, side, column, segment, line, state, town, county, town_population_if_given, banking_note, margin_trade_symbol, firm_name, line_of_trade, capital_rating_code, credit_rating_code, divided_liability_d, worth_low_usd, worth_high_usd, credit_grade, notes, check_flag, key_id, town_index, county_index, town_source, town_pos, town_disagree, town_worker, county_worker`
+
+- `town`, `county`: from the town index (step 4b). `town_source`: `index`, `index_worker_spelling` (same town, the worker's spelling kept), `worker_name` (the OCR could not read the heading's name; the worker's name fits the alphabetical order) or `none` (the worker's town kept). `town_pos`: `found` if the firm name was found in the OCR, `carried` if placed after the row before it. `town_disagree` = 1 where the worker read a different town.
 
 - `worth_low_usd`, `worth_high_usd`, `credit_grade` (high, good, fair or limited) and `key_id` are decoded from `data/dun/keys_ratings.csv` according to the edition year. The keys were read from the 1900, 1905, 1910 and 1912–1920 editions (k1912 differs from k1910 only in allowing `K 3`; the 1911 and 1915 keys are hidden by bookplates, and 1921–24 were not seen, so in those years an off-key credit code is a warning, not an error). The codes you type are what matter; decoding can be redone later.
 - `page` (the printed page number) is not in the schema, because the microfilm images are numbered, not paged. The page is recoverable from `image` and `side`.

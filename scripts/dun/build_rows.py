@@ -11,7 +11,9 @@ import argparse, csv, re, sys, difflib
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]
 ap = argparse.ArgumentParser(); ap.add_argument("task_dir"); ap.add_argument("--edition", required=True); ap.add_argument("--loc-id", required=True)
-ap.add_argument("--state", default=""); a = ap.parse_args()
+ap.add_argument("--state", default="")
+ap.add_argument("--towns-from-index", action="store_true", help="town checks become warnings: assign_towns.py sets the towns")
+a = ap.parse_args()
 D = Path(a.task_dir)
 ALLK = list(csv.DictReader(open(R / "data/dun/keys_ratings.csv")))
 _e = a.edition[:7]
@@ -162,6 +164,9 @@ line_by_col = {}
 for r in rows:
     c = r["_seg"][:3]; line_by_col[c] = line_by_col.get(c, 0) + 1; r["line"] = line_by_col[c]
 for r in rows: del r["_seg"]
+if a.towns_from_index:
+    problems += ["(town set by the town index) " + e for e in errors if "town check:" in e]
+    errors = [e for e in errors if "town check:" not in e]
 seg_counts = {}
 for r in rows: seg_counts[(r["image"], r["side"], r["column"], r["segment"])] = seg_counts.get((r["image"], r["side"], r["column"], r["segment"]), 0) + 1
 thin = [f"{k}: {v} rows" for k, v in seg_counts.items() if v < 20]
