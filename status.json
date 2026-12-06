@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T23:07:29.337260+00:00",
+ "generated": "2026-12-06T23:16:58.415262+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 23291,
    "held": 0,
    "pilot": 0,
-   "claimed": 20,
+   "claimed": 19,
    "stale": 0,
-   "done": 5
+   "done": 6
   },
   "market_tables": {
    "ready": 10,
@@ -68,11 +68,11 @@
  "local_markets": {
   "issues_total": 23316,
   "issues_quarterly": 7773,
-  "issues_done": 5,
+  "issues_done": 6,
   "issues_with_local": 1,
   "price_rows": 30,
   "papers_total": 173,
-  "papers_seen": 5,
+  "papers_seen": 6,
   "papers_with_local": 1
  },
  "people": [
@@ -129,7 +129,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -240,7 +240,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -271,7 +271,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -316,7 +316,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -347,7 +347,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -355,10 +355,10 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 21,
+   "done": 22,
    "items": 24541,
-   "last": "2026-12-06T23:07:28.593284+00:00",
-   "open": 20,
+   "last": "2026-12-06T23:16:55.021086+00:00",
+   "open": 19,
    "by_type": {
     "dun_refbook_pages": {
      "tasks": 8,
@@ -369,21 +369,21 @@
      "items": 399
     },
     "market_local": {
-     "tasks": 3,
+     "tasks": 4,
      "items": 30
     }
    },
-   "done_24h": 19,
-   "done_7d": 21,
+   "done_24h": 20,
+   "done_7d": 22,
    "first": "2026-12-05T21:42:58.801741+00:00",
    "limits": {
-    "at": "2026-12-06T22:46:54.738572+00:00",
+    "at": "2026-12-06T23:16:57.632459+00:00",
     "five_hour": {
-     "used_pct": 37.0,
+     "used_pct": 46.0,
      "resets_at": "2026-12-06T23:40:00+00:00"
     },
     "seven_day": {
-     "used_pct": 49.0,
+     "used_pct": 50.0,
      "resets_at": "2026-12-08T19:00:00+00:00"
     }
    }
@@ -431,7 +431,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -453,7 +453,7 @@
      "items": 5933
     }
    },
-   "done_24h": 9,
+   "done_24h": 8,
    "done_7d": 10,
    "first": "2026-12-05T22:54:20.921203+00:00",
    "limits": null
@@ -577,7 +577,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 38,
+    "issues_complete": 26,
     "market_reports": 69,
     "quotes": 763
    },
@@ -612,7 +612,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 82,
+    "issues_complete": 86,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1103,13 +1103,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84027398_18700113e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T23:07:14.826744+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84027329_18700113e1",
    "type": "market_local",
    "who": "Ame",
@@ -1202,6 +1195,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn84027398_18700113e1",
+   "type": "market_local",
+   "who": "Ame",
+   "claimed_at": "2026-12-06T23:07:14.826744+00:00",
+   "done_at": "2026-12-06T23:16:55.021086+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "49% \u2192 49%",
+   "notes": "0 regions: nothing to read (prelocate_batch); budget: until queue empty/stop/usage low; usage 49%->49% (prelocate only, no model cost)"
+  },
   {
    "task_id": "ML_sn85038145_18700113e1",
    "type": "market_local",
@@ -1740,17 +1744,6 @@
    "tokens": 160060,
    "usage": "",
    "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 6-page issue. 3 reports/22 q. s01 Philadelphia Markets (6 q; gold '18' premium) + Brandywine Mills Quotations (5 q; units not printed). s04 Robinson Stocks, Gold (11 q; 5-20s 1864 '115 ?/4' null; '7-20s' as printed). s03: worker recorded 3 dealers' retail ice/coal price-list ads as reports; coordinator REMOVED"
-  },
-  {
-   "task_id": "MT_sn84026836_18721109e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:50:27.356295+00:00",
-   "done_at": "2026-12-06T18:54:02.275598+00:00",
-   "items": 19,
-   "tokens": 116280,
-   "usage": "",
-   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 2 reports/19 q on s02 (Philadelphia markets incl. wheat 'amber $1.75@$1.85@$1.95' split into 1.75-1.85 + unlabelled 1.85-1.95, grade label apparently dropped; gold 112 5/8 numerator blurred). Wine merchant price list and R. R. Robinson 7-30 bond ad left as ads. s01,s03,s04 none. Usage meter not visible."
   }
  ],
  "released": [
