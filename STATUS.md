@@ -6,7 +6,7 @@ Generated 2026-12-06 04:49 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 9218402 | 0 | 0 | 14 | 0 | 70 |
+| ads_page | 9218403 | 0 | 0 | 13 | 0 | 70 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 0 | 16489 | 0 | 1 | 0 | 13 |
 
@@ -14,10 +14,10 @@ Generated 2026-12-06 04:49 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 03:17 |  | 3 | 29 | 1346 | 0 min ago |
-| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 2 min ago |
+| David Gringras | 2026-12-06 03:17 |  | 2 | 29 | 1346 | 0 min ago |
+| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 3 min ago |
 | Nathan Nguyen | 2026-12-06 04:33 |  | 6 | 9 | 636 | 3 min ago |
-| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 7 min ago |
+| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 8 min ago |
 | Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 40 min ago |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 42 min ago |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 102 min ago |
@@ -40,7 +40,6 @@ Generated 2026-12-06 04:49 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| AP_sn84020594_18720216e1_p03 | ads_page | David Gringras | 2026-12-06 04:48 | 0 min |
 | AP_sn84026822_18700929e1_p03 | ads_page | David Gringras | 2026-12-06 04:48 | 1 min |
 | AP_sn84026822_18701124e1_p01 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 3 min |
 | AP_sn84026837_18720403e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 3 min |
@@ -54,7 +53,7 @@ Generated 2026-12-06 04:49 UTC, after the latest queue action. It updates whenev
 | AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 11 min |
 | AP_sn84026836_18720213e1_p01 | ads_page | Nathan Nguyen | 2026-12-06 04:36 | 13 min |
 | AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 40 min |
-| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 40 min |
+| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 41 min |
 
 ## Recently finished (latest 25)
 
@@ -90,6 +89,7 @@ Generated 2026-12-06 04:49 UTC, after the latest queue action. It updates whenev
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-06 04:49 | AP_sn84020594_18720216e1_p03 | David Gringras | Released unstarted: collaborator asked to slow down and keep most usage for themselves. |
 | 2026-12-06 04:49 | AP_sn84026836_18711215e1_p01 | David Gringras | Released unstarted: collaborator asked to slow down and keep most usage for themselves. |
 | 2026-12-06 04:03 | AP_sn85042354_19100701e1_p01 | David Gringras | Released unstarted: David Gringras already did the replicate AP_sn85042354_19100701e1_p01_R, so doing this one too would defeat the hidden-duplicate check. P... |
 | 2026-12-06 02:21 | Djan1905v147p1_0155 | Ame | Released unstarted: collaborator hit the 5-hour usage limit. For the record, Ame's earlier tasks Djan1905v147p1_0151 and Djan1910v167p1_0305 together took we... |
