@@ -9,7 +9,7 @@ Generated 2026-12-06 17:44 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16481 | 0 | 0 | 3 | 0 | 19 |
-| market_tables | 2642229 | 0 | 0 | 6 | 0 | 64 |
+| market_tables | 2642228 | 0 | 0 | 7 | 0 | 64 |
 
 ## People
 
@@ -17,9 +17,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nathan Nguyen | 2026-12-06 17:33 |  | 0 | 55 | 3350 | 0 min ago | 38% | 18% | 2026-12-09 18:00 | 0 min ago |
+| Nathan Nguyen | 2026-12-06 17:33 |  | 1 | 55 | 3350 | 0 min ago | 38% | 18% | 2026-12-09 18:00 | 0 min ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 79 min ago | 43% | 16% | 2026-12-11 16:00 | 79 min ago |
-| Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 3 | 15 | 15524 | 112 min ago | 87% | 42% | 2026-12-08 19:00 | 112 min ago |
+| Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 3 | 15 | 15524 | 113 min ago | 87% | 42% | 2026-12-08 19:00 | 112 min ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 9.3 h ago |  | 99% | 2026-12-09 20:00 | 9.3 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 10.6 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 11.1 h ago |  |  |  |  |
@@ -28,7 +28,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 13.6 h ago |  |  |  |  |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 14.6 h ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 20.8 h ago |  |  |  |  |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 21.0 h ago |  |  |  |  |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 21.1 h ago |  |  |  |  |
 | Claude pilot L |  |  | 0 | 1 | 25 | 23.1 h ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 23.3 h ago |  |  |  |  |
 | Claude pilot E |  |  | 0 | 4 | 100 | 23.4 h ago |  |  |  |  |
@@ -46,6 +46,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| MT_sn84026837_18721026e1 | market_tables | Nathan Nguyen | 2026-12-06 17:44 | 0 min |
 | Djan1905v147p1_0187 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 2.4 h |
 | Djan1910v167p1_0317 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 2.4 h |
 | Djan1905v147p1_0177 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 2.4 h |
