@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T07:34:45.052574+00:00",
+ "generated": "2026-12-06T07:42:11.564858+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -13,9 +13,9 @@
    "ready": 16488,
    "held": 0,
    "pilot": 0,
-   "claimed": 2,
+   "claimed": 1,
    "stale": 0,
-   "done": 13
+   "done": 14
   },
   "ads_page": {
    "ready": 9218372,
@@ -44,7 +44,7 @@
  },
  "dun": {
   "images_total": 31993,
-  "images_done": 26,
+  "images_done": 28,
   "editions": 25,
   "volumes": 53,
   "printed_pages_per_image": 2
@@ -60,7 +60,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -160,8 +160,8 @@
     "ads": 0,
     "items": 0,
     "priced_items": 0,
-    "dun_pages": 0,
-    "dun_lines": 0,
+    "dun_pages": 2,
+    "dun_lines": 3122,
     "issues_complete": 6,
     "market_reports": 21,
     "quotes": 239
@@ -170,18 +170,22 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 6,
-   "items": 239,
-   "last": "2026-12-06T07:34:42.006162+00:00",
-   "open": 1,
+   "done": 7,
+   "items": 3361,
+   "last": "2026-12-06T07:42:08.720444+00:00",
+   "open": 0,
    "by_type": {
     "market_tables": {
      "tasks": 6,
      "items": 239
+    },
+    "dun_refbook_pages": {
+     "tasks": 1,
+     "items": 3122
     }
    },
-   "done_24h": 6,
-   "done_7d": 6,
+   "done_24h": 7,
+   "done_7d": 7,
    "first": "2026-12-06T07:14:00.623289+00:00"
   },
   {
@@ -254,7 +258,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 33,
+    "issues_complete": 35,
     "market_reports": 69,
     "quotes": 763
    },
@@ -288,7 +292,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -418,7 +422,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -448,7 +452,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -850,13 +854,6 @@
    "stale": false
   },
   {
-   "task_id": "Djan1905v147p1_0173",
-   "type": "dun_refbook_pages",
-   "who": "davidgringras",
-   "claimed_at": "2026-12-06T07:34:42.006162+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84026822_18700203e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -893,6 +890,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "Djan1905v147p1_0173",
+   "type": "dun_refbook_pages",
+   "who": "davidgringras",
+   "claimed_at": "2026-12-06T07:34:42.006162+00:00",
+   "done_at": "2026-12-06T07:42:08.720444+00:00",
+   "items": 3122,
+   "tokens": 778172,
+   "usage": "",
+   "notes": "model: Claude Opus 5.5 low, 4 page-side workers + 1 spot-check worker. spot-check 10/10. Fixed 3 hard errors: 0174_L_c1 s1-s3 first line was '(continued from previous page)', set to T|CHICAGO|||||cont per build check (whole spread is Chicago). 51 X notes, mostly unlisted margin marks (single vertical bar, inverted V) and a few partly illegible surnames. usage meter not recorded. First done attempt"
+  },
   {
    "task_id": "MT_sn84020594_18720110e1",
    "type": "market_tables",
@@ -1431,17 +1439,6 @@
    "tokens": 327506,
    "usage": "",
    "notes": "s03 (30 ads): no legible page number; Anchor Line steerage fare and dentist gas-extraction price each have an illegible digit, left null. s04 (57 ads): blank header strip, date from Financial column; W&W RR instalment '$500 per share' probably $5.00, left null; harness advertiser name illegible; 13 Societies lodge listings included as cards (may be unpaid directory); McLear & Son quotation table w"
-  },
-  {
-   "task_id": "AP_sn84026837_18720422e1_p01",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T05:13:36.787266+00:00",
-   "done_at": "2026-12-06T05:20:06.319970+00:00",
-   "items": 51,
-   "tokens": 296481,
-   "usage": "",
-   "notes": "s01 (13 ads): front page, Vol. LXXXII No. 19, Mon Apr 22 1872; cols 1-2 news only; R. R. Robinson bond ad blotted by show-through; two digits marked [?]. s02 (38 ads): editorial page, no page number; Melchoir gun price low end $8 or $6, left null; Delaware Gazette weekly promo ($2/yr) doubtful, may be terms box; swept by 23 native zooms (page.json says 22). Usage meter not read."
   }
  ],
  "released": [

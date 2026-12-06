@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 07:34 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 07:42 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -8,60 +8,60 @@ Generated 2026-12-06 07:34 UTC, after the latest queue action. It updates whenev
 |---|---:|---:|---:|---:|---:|---:|
 | ads_page | 9218372 | 0 | 0 | 5 | 0 | 109 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
-| dun_refbook_pages | 16488 | 0 | 0 | 2 | 0 | 13 |
+| dun_refbook_pages | 16488 | 0 | 0 | 1 | 0 | 14 |
 | market_tables | 2642267 | 0 | 0 | 6 | 0 | 25 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 1 | 6 | 239 | 0 min ago |
-| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 28 min ago |
-| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 58 min ago |
-| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 69 min ago |
-| Nathan Nguyen | 2026-12-06 07:33 |  | 0 | 20 | 2130 | 2.4 h ago |
-| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 2.8 h ago |
-| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 2.9 h ago |
-| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 3.4 h ago |
-| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 3.5 h ago |
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 4.5 h ago |
-| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 10.6 h ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 10.9 h ago |
-| Claude pilot L |  |  | 0 | 1 | 25 | 12.9 h ago |
-| Claude pilot K |  |  | 0 | 1 | 25 | 13.1 h ago |
-| Claude pilot E |  |  | 0 | 4 | 100 | 13.2 h ago |
-| Claude pilot H |  |  | 0 | 2 | 50 | 13.2 h ago |
-| Claude pilot G |  |  | 0 | 2 | 50 | 13.3 h ago |
-| Claude pilot J |  |  | 0 | 1 | 25 | 13.3 h ago |
-| Claude pilot I |  |  | 0 | 1 | 25 | 13.3 h ago |
-| Claude pilot C |  |  | 0 | 2 | 50 | 13.4 h ago |
-| Claude pilot F |  |  | 0 | 2 | 50 | 13.5 h ago |
-| Claude pilot D |  |  | 0 | 2 | 50 | 13.5 h ago |
-| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 13.8 h ago |
-| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 14.1 h ago |
+| davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 7 | 3361 | 0 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 36 min ago |
+| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 65 min ago |
+| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 77 min ago |
+| Nathan Nguyen | 2026-12-06 07:33 |  | 0 | 20 | 2130 | 2.5 h ago |
+| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 2.9 h ago |
+| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 3.0 h ago |
+| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 3.6 h ago |
+| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 3.6 h ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 4.6 h ago |
+| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 10.8 h ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 11.0 h ago |
+| Claude pilot L |  |  | 0 | 1 | 25 | 13.1 h ago |
+| Claude pilot K |  |  | 0 | 1 | 25 | 13.3 h ago |
+| Claude pilot E |  |  | 0 | 4 | 100 | 13.4 h ago |
+| Claude pilot H |  |  | 0 | 2 | 50 | 13.4 h ago |
+| Claude pilot G |  |  | 0 | 2 | 50 | 13.4 h ago |
+| Claude pilot J |  |  | 0 | 1 | 25 | 13.4 h ago |
+| Claude pilot I |  |  | 0 | 1 | 25 | 13.4 h ago |
+| Claude pilot C |  |  | 0 | 2 | 50 | 13.5 h ago |
+| Claude pilot F |  |  | 0 | 2 | 50 | 13.7 h ago |
+| Claude pilot D |  |  | 0 | 2 | 50 | 13.7 h ago |
+| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 14.0 h ago |
+| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 14.3 h ago |
 
 ## In progress
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| Djan1905v147p1_0173 | dun_refbook_pages | davidgringras | 2026-12-06 07:34 | 0 min |
-| MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 28 min |
-| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 28 min |
-| MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 28 min |
-| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 28 min |
-| MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 29 min |
-| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 34 min |
-| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.9 h |
-| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.9 h |
-| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.9 h |
-| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 2.9 h |
-| AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 3.4 h |
-| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 3.4 h |
+| MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 36 min |
+| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 36 min |
+| MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 36 min |
+| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 36 min |
+| MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 36 min |
+| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 42 min |
+| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 3.0 h |
+| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 3.0 h |
+| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 3.0 h |
+| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 3.1 h |
+| AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 3.6 h |
+| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 3.6 h |
 
 ## Recently finished (latest 25)
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| Djan1905v147p1_0173 | dun_refbook_pages | davidgringras | 2026-12-06 07:42 | 7 min |  | model: Claude Opus 5.5 low, 4 page-side workers + 1 spot-check worker. spot-check 10/10. Fixed 3 hard errors: 0174_L_c1 s1-s3 first line ... |
 | MT_sn84020594_18720110e1 | market_tables | davidgringras | 2026-12-06 07:25 | 8 min |  | budget: 5 tasks. model: Claude Opus 5.5, one worker per issue. usage meter not recorded. p4 gold 109 3/4 and 1864 5-20s 110 3/8 numerator... |
 | MT_sn84020594_18720530e1 | market_tables | davidgringras | 2026-12-06 07:24 | 8 min |  | budget: 5 tasks. model: Claude Opus 5.5, one worker per issue. usage meter not recorded. p4 stocks/gold table: 15 of 24 fractions illegib... |
 | MT_sn84026837_18720617e1 | market_tables | davidgringras | 2026-12-06 07:24 | 8 min |  | budget: 5 tasks. model: Claude Opus 5.5, one worker per issue. usage meter not recorded. p1 cotton '24?' and gold '13?' illegible (null);... |
@@ -86,7 +86,6 @@ Generated 2026-12-06 07:34 UTC, after the latest queue action. It updates whenev
 | MT_sn84020594_18720129e1 | market_tables | David Gringras | 2026-12-06 06:47 | 8 min |  | 5 reports. Philadelphia hogs '$?.25@7' damaged digit, null; several p4 Wilmington securities fractions (gold, U.S. 81 6's, one 5-20s 1865... |
 | MT_sn84020594_18720226e1 | market_tables | David Gringras | 2026-12-06 06:47 | 8 min |  | 4 reports. p4: U.S. 81 6's '11? 1/4' and Reading R.R. '?7-' have unclear digits (numbers null); gold premium 110 3/4 and 5-20s 1868 112 1... |
 | MT_sn84020594_18720119e1 | market_tables | David Gringras | 2026-12-06 06:46 | 6 min |  | 4 reports. p4 R. R. Robinson & Co. Wilmington stocks/gold table blurry: 7 bond fractions '?' with null numbers; Union Pacifics line has n... |
-| MT_sn84026836_18710908e1 | market_tables | David Gringras | 2026-12-06 06:45 | 5 min |  | 2 reports, both top of col 1 on p3: Financial and Commercial (gold/securities, John McLear & Son, 24 rows) and Wilmington Markets (Smith ... |
 
 ## Recently released (latest 10)
 

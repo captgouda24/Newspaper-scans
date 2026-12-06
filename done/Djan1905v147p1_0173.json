@@ -1,0 +1,12 @@
+{
+ "task_id": "Djan1905v147p1_0173",
+ "type": "dun_refbook_pages",
+ "who": "davidgringras",
+ "claimed_at": "2026-12-06T07:34:42.006162+00:00",
+ "done_at": "2026-12-06T07:42:08.720444+00:00",
+ "session": "756bf6d5-28f2-4c8c-b5de-c91e70761277",
+ "main_commit": "6debbc90f6c1264ec0c021457197ea14d4a92486",
+ "items": 3122,
+ "tokens": 778172,
+ "notes": "model: Claude Opus 5.5 low, 4 page-side workers + 1 spot-check worker. spot-check 10/10. Fixed 3 hard errors: 0174_L_c1 s1-s3 first line was '(continued from previous page)', set to T|CHICAGO|||||cont per build check (whole spread is Chicago). 51 X notes, mostly unlisted margin marks (single vertical bar, inverted V) and a few partly illegible surnames. usage meter not recorded. First done attempt failed: queue.py git add pathspec 'wip' missing when no checkpoint was run."
+}
