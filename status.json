@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:27:12.501172+00:00",
+ "generated": "2026-12-06T06:27:41.490058+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -26,10 +26,10 @@
    "done": 103
   },
   "market_tables": {
-   "ready": 2642298,
+   "ready": 2642297,
    "held": 0,
    "pilot": 0,
-   "claimed": 0,
+   "claimed": 1,
    "stale": 0,
    "done": 0
   }
@@ -51,70 +51,40 @@
  },
  "people": [
   {
-   "who": "Jack Whitcomb",
+   "who": "Ame",
    "units": {
-    "issues_touched": 4,
-    "pages": 8,
-    "ads": 343,
-    "items": 1151,
-    "priced_items": 317,
-    "dun_pages": 12,
-    "dun_lines": 11721,
+    "issues_touched": 7,
+    "pages": 15,
+    "ads": 290,
+    "items": 858,
+    "priced_items": 411,
+    "dun_pages": 4,
+    "dun_lines": 5921,
     "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
-   "checked": "2026-12-06T04:05:46.386523+00:00",
+   "checked": "2026-12-06T03:58:07.953454+00:00",
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 10,
-   "items": 12064,
-   "last": "2026-12-06T04:46:44.776568+00:00",
-   "open": 4,
+   "done": 11,
+   "items": 6211,
+   "last": "2026-12-06T04:09:00.398311+00:00",
+   "open": 2,
    "by_type": {
-    "dun_refbook_pages": {
-     "tasks": 6,
-     "items": 11721
-    },
     "ads_page": {
-     "tasks": 4,
-     "items": 343
+     "tasks": 9,
+     "items": 290
+    },
+    "dun_refbook_pages": {
+     "tasks": 2,
+     "items": 5921
     }
    },
-   "done_24h": 10,
-   "done_7d": 10,
-   "first": "2026-12-05T18:39:55.516039+00:00"
-  },
-  {
-   "who": "Claude pilot B",
-   "units": {
-    "issues_touched": 25,
-    "pages": 25,
-    "ads": 25,
-    "items": 195,
-    "priced_items": 155,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-05T17:10:22.965838+00:00",
-   "calib": [],
-   "done": 1,
-   "items": 25,
-   "last": "2026-12-05T17:44:15.720955+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_transcribe": {
-     "tasks": 1,
-     "items": 25
-    }
-   },
-   "done_24h": 1,
-   "done_7d": 1,
-   "first": "2026-12-05T17:39:29.062013+00:00"
+   "done_24h": 11,
+   "done_7d": 11,
+   "first": "2026-12-05T21:42:58.801741+00:00"
   },
   {
    "who": "Claude (owner session)",
@@ -149,6 +119,290 @@
    "first": "2026-12-05T17:12:52.104091+00:00"
   },
   {
+   "who": "Claude pilot A",
+   "units": {
+    "issues_touched": 25,
+    "pages": 25,
+    "ads": 25,
+    "items": 166,
+    "priced_items": 77,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-05T17:10:22.544331+00:00",
+   "calib": [],
+   "done": 1,
+   "items": 25,
+   "last": "2026-12-05T17:25:45.057022+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 1,
+     "items": 25
+    }
+   },
+   "done_24h": 1,
+   "done_7d": 1,
+   "first": "2026-12-05T17:20:20.280361+00:00"
+  },
+  {
+   "who": "Claude pilot B",
+   "units": {
+    "issues_touched": 25,
+    "pages": 25,
+    "ads": 25,
+    "items": 195,
+    "priced_items": 155,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-05T17:10:22.965838+00:00",
+   "calib": [],
+   "done": 1,
+   "items": 25,
+   "last": "2026-12-05T17:44:15.720955+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 1,
+     "items": 25
+    }
+   },
+   "done_24h": 1,
+   "done_7d": 1,
+   "first": "2026-12-05T17:39:29.062013+00:00"
+  },
+  {
+   "who": "Claude worker A",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 2,
+    "dun_lines": 2859,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-05T20:42:19.983446+00:00",
+   "calib": [
+    "dun_refbook_pages: pass"
+   ],
+   "done": 1,
+   "items": 2859,
+   "last": "2026-12-05T20:55:44.275138+00:00",
+   "open": 0,
+   "by_type": {
+    "dun_refbook_pages": {
+     "tasks": 1,
+     "items": 2859
+    }
+   },
+   "done_24h": 1,
+   "done_7d": 1,
+   "first": "2026-12-05T20:45:10.077866+00:00"
+  },
+  {
+   "who": "David Gringras",
+   "units": {
+    "issues_touched": 26,
+    "pages": 78,
+    "ads": 3379,
+    "items": 10587,
+    "priced_items": 2599,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 7,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-06T05:11:03.863368+00:00",
+   "calib": [],
+   "done": 44,
+   "items": 3382,
+   "last": "2026-12-06T06:25:03.708853+00:00",
+   "open": 4,
+   "by_type": {
+    "ads_page": {
+     "tasks": 44,
+     "items": 3382
+    }
+   },
+   "done_24h": 44,
+   "done_7d": 44,
+   "first": "2026-12-06T03:17:58.553819+00:00"
+  },
+  {
+   "who": "Jack Whitcomb",
+   "units": {
+    "issues_touched": 4,
+    "pages": 8,
+    "ads": 342,
+    "items": 1150,
+    "priced_items": 316,
+    "dun_pages": 12,
+    "dun_lines": 11721,
+    "issues_complete": 1,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-06T04:05:46.386523+00:00",
+   "calib": [
+    "dun_refbook_pages: pass"
+   ],
+   "done": 10,
+   "items": 12064,
+   "last": "2026-12-06T04:46:44.776568+00:00",
+   "open": 4,
+   "by_type": {
+    "ads_page": {
+     "tasks": 4,
+     "items": 343
+    },
+    "dun_refbook_pages": {
+     "tasks": 6,
+     "items": 11721
+    }
+   },
+   "done_24h": 10,
+   "done_7d": 10,
+   "first": "2026-12-05T18:39:55.516039+00:00"
+  },
+  {
+   "who": "Krutarth",
+   "units": {
+    "issues_touched": 2,
+    "pages": 6,
+    "ads": 328,
+    "items": 1133,
+    "priced_items": 232,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 1,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-06T05:56:19.842199+00:00",
+   "calib": [],
+   "done": 3,
+   "items": 328,
+   "last": "2026-12-06T06:25:28.068210+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_page": {
+     "tasks": 3,
+     "items": 328
+    }
+   },
+   "done_24h": 3,
+   "done_7d": 3,
+   "first": "2026-12-06T05:56:31.739092+00:00"
+  },
+  {
+   "who": "Nathan Nguyen",
+   "units": {
+    "issues_touched": 17,
+    "pages": 39,
+    "ads": 2130,
+    "items": 6695,
+    "priced_items": 1665,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 12,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-06T05:33:41.001488+00:00",
+   "calib": [],
+   "done": 20,
+   "items": 2130,
+   "last": "2026-12-06T05:09:10.778958+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_page": {
+     "tasks": 20,
+     "items": 2130
+    }
+   },
+   "done_24h": 20,
+   "done_7d": 20,
+   "first": "2026-12-06T03:15:29.874433+00:00"
+  },
+  {
+   "who": "Noah Collins",
+   "units": {
+    "issues_touched": 6,
+    "pages": 17,
+    "ads": 300,
+    "items": 772,
+    "priced_items": 294,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 1,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-06T03:47:42.318020+00:00",
+   "calib": [],
+   "done": 9,
+   "items": 300,
+   "last": "2026-12-06T04:07:15.405738+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_page": {
+     "tasks": 9,
+     "items": 300
+    }
+   },
+   "done_24h": 9,
+   "done_7d": 9,
+   "first": "2026-12-06T03:08:56.281819+00:00"
+  },
+  {
+   "who": "Patrick Zhao",
+   "units": {
+    "issues_touched": 6,
+    "pages": 16,
+    "ads": 233,
+    "items": 640,
+    "priced_items": 292,
+    "dun_pages": 4,
+    "dun_lines": 5933,
+    "issues_complete": 1,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-06T02:29:05.571877+00:00",
+   "calib": [
+    "dun_refbook_pages: pass"
+   ],
+   "done": 10,
+   "items": 6167,
+   "last": "2026-12-06T03:07:34.988865+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_page": {
+     "tasks": 8,
+     "items": 234
+    },
+    "dun_refbook_pages": {
+     "tasks": 2,
+     "items": 5933
+    }
+   },
+   "done_24h": 10,
+   "done_7d": 10,
+   "first": "2026-12-05T22:54:20.921203+00:00"
+  },
+  {
    "who": "Thadeus",
    "units": {
     "issues_touched": 4,
@@ -158,7 +412,7 @@
     "priced_items": 491,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -166,8 +420,8 @@
    "calib": [],
    "done": 4,
    "items": 476,
-   "last": "2026-12-06T06:17:58.014802+00:00",
-   "open": 1,
+   "last": "2026-12-06T06:27:36.475031+00:00",
+   "open": 2,
    "by_type": {
     "ads_page": {
      "tasks": 4,
@@ -209,320 +463,6 @@
    "first": "2026-12-06T04:15:20.622409+00:00"
   },
   {
-   "who": "Noah Collins",
-   "units": {
-    "issues_touched": 6,
-    "pages": 17,
-    "ads": 300,
-    "items": 772,
-    "priced_items": 294,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-06T03:47:42.318020+00:00",
-   "calib": [],
-   "done": 9,
-   "items": 300,
-   "last": "2026-12-06T04:07:15.405738+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_page": {
-     "tasks": 9,
-     "items": 300
-    }
-   },
-   "done_24h": 9,
-   "done_7d": 9,
-   "first": "2026-12-06T03:08:56.281819+00:00"
-  },
-  {
-   "who": "Ame",
-   "units": {
-    "issues_touched": 7,
-    "pages": 15,
-    "ads": 290,
-    "items": 858,
-    "priced_items": 411,
-    "dun_pages": 4,
-    "dun_lines": 5921,
-    "issues_complete": 2,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-06T03:58:07.953454+00:00",
-   "calib": [
-    "dun_refbook_pages: pass"
-   ],
-   "done": 11,
-   "items": 6211,
-   "last": "2026-12-06T04:09:00.398311+00:00",
-   "open": 2,
-   "by_type": {
-    "dun_refbook_pages": {
-     "tasks": 2,
-     "items": 5921
-    },
-    "ads_page": {
-     "tasks": 9,
-     "items": 290
-    }
-   },
-   "done_24h": 11,
-   "done_7d": 11,
-   "first": "2026-12-05T21:42:58.801741+00:00"
-  },
-  {
-   "who": "Claude worker A",
-   "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
-    "dun_pages": 2,
-    "dun_lines": 2859,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-05T20:42:19.983446+00:00",
-   "calib": [
-    "dun_refbook_pages: pass"
-   ],
-   "done": 1,
-   "items": 2859,
-   "last": "2026-12-05T20:55:44.275138+00:00",
-   "open": 0,
-   "by_type": {
-    "dun_refbook_pages": {
-     "tasks": 1,
-     "items": 2859
-    }
-   },
-   "done_24h": 1,
-   "done_7d": 1,
-   "first": "2026-12-05T20:45:10.077866+00:00"
-  },
-  {
-   "who": "Patrick Zhao",
-   "units": {
-    "issues_touched": 6,
-    "pages": 16,
-    "ads": 234,
-    "items": 641,
-    "priced_items": 292,
-    "dun_pages": 4,
-    "dun_lines": 5933,
-    "issues_complete": 5,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-06T02:29:05.571877+00:00",
-   "calib": [
-    "dun_refbook_pages: pass"
-   ],
-   "done": 10,
-   "items": 6167,
-   "last": "2026-12-06T03:07:34.988865+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_page": {
-     "tasks": 8,
-     "items": 234
-    },
-    "dun_refbook_pages": {
-     "tasks": 2,
-     "items": 5933
-    }
-   },
-   "done_24h": 10,
-   "done_7d": 10,
-   "first": "2026-12-05T22:54:20.921203+00:00"
-  },
-  {
-   "who": "Krutarth",
-   "units": {
-    "issues_touched": 2,
-    "pages": 6,
-    "ads": 328,
-    "items": 1133,
-    "priced_items": 232,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 1,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-06T05:56:19.842199+00:00",
-   "calib": [],
-   "done": 3,
-   "items": 328,
-   "last": "2026-12-06T06:25:28.068210+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_page": {
-     "tasks": 3,
-     "items": 328
-    }
-   },
-   "done_24h": 3,
-   "done_7d": 3,
-   "first": "2026-12-06T05:56:31.739092+00:00"
-  },
-  {
-   "who": "Claude pilot A",
-   "units": {
-    "issues_touched": 25,
-    "pages": 25,
-    "ads": 25,
-    "items": 166,
-    "priced_items": 77,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-05T17:10:22.544331+00:00",
-   "calib": [],
-   "done": 1,
-   "items": 25,
-   "last": "2026-12-05T17:25:45.057022+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_transcribe": {
-     "tasks": 1,
-     "items": 25
-    }
-   },
-   "done_24h": 1,
-   "done_7d": 1,
-   "first": "2026-12-05T17:20:20.280361+00:00"
-  },
-  {
-   "who": "David Gringras",
-   "units": {
-    "issues_touched": 26,
-    "pages": 78,
-    "ads": 3382,
-    "items": 10595,
-    "priced_items": 2599,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 8,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-06T05:11:03.863368+00:00",
-   "calib": [],
-   "done": 44,
-   "items": 3382,
-   "last": "2026-12-06T06:25:03.708853+00:00",
-   "open": 4,
-   "by_type": {
-    "ads_page": {
-     "tasks": 44,
-     "items": 3382
-    }
-   },
-   "done_24h": 44,
-   "done_7d": 44,
-   "first": "2026-12-06T03:17:58.553819+00:00"
-  },
-  {
-   "who": "Nathan Nguyen",
-   "units": {
-    "issues_touched": 17,
-    "pages": 39,
-    "ads": 2130,
-    "items": 6695,
-    "priced_items": 1665,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 8,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "2026-12-06T05:33:41.001488+00:00",
-   "calib": [],
-   "done": 20,
-   "items": 2130,
-   "last": "2026-12-06T05:09:10.778958+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_page": {
-     "tasks": 20,
-     "items": 2130
-    }
-   },
-   "done_24h": 20,
-   "done_7d": 20,
-   "first": "2026-12-06T03:15:29.874433+00:00"
-  },
-  {
-   "who": "Claude pilot D",
-   "units": {
-    "issues_touched": 50,
-    "pages": 50,
-    "ads": 50,
-    "items": 496,
-    "priced_items": 412,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "",
-   "calib": [],
-   "done": 2,
-   "items": 50,
-   "last": "2026-12-05T18:02:34.377855+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_transcribe": {
-     "tasks": 2,
-     "items": 50
-    }
-   },
-   "done_24h": 2,
-   "done_7d": 2,
-   "first": "2026-12-05T17:46:29.838354+00:00"
-  },
-  {
-   "who": "Claude pilot I",
-   "units": {
-    "issues_touched": 24,
-    "pages": 25,
-    "ads": 25,
-    "items": 300,
-    "priced_items": 199,
-    "dun_pages": 0,
-    "dun_lines": 0,
-    "issues_complete": 0,
-    "market_reports": 0,
-    "quotes": 0
-   },
-   "checked": "",
-   "calib": [],
-   "done": 1,
-   "items": 25,
-   "last": "2026-12-05T18:18:47.115161+00:00",
-   "open": 0,
-   "by_type": {
-    "ads_transcribe": {
-     "tasks": 1,
-     "items": 25
-    }
-   },
-   "done_24h": 1,
-   "done_7d": 1,
-   "first": "2026-12-05T18:09:23.007997+00:00"
-  },
-  {
    "who": "Claude pilot E",
    "units": {
     "issues_touched": 99,
@@ -551,6 +491,36 @@
    "done_24h": 4,
    "done_7d": 4,
    "first": "2026-12-05T17:46:29.788817+00:00"
+  },
+  {
+   "who": "Claude pilot L",
+   "units": {
+    "issues_touched": 25,
+    "pages": 25,
+    "ads": 25,
+    "items": 428,
+    "priced_items": 344,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "",
+   "calib": [],
+   "done": 1,
+   "items": 25,
+   "last": "2026-12-05T18:38:50.565515+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 1,
+     "items": 25
+    }
+   },
+   "done_24h": 1,
+   "done_7d": 1,
+   "first": "2026-12-05T18:26:55.162309+00:00"
   },
   {
    "who": "Claude pilot F",
@@ -583,13 +553,13 @@
    "first": "2026-12-05T17:46:30.009765+00:00"
   },
   {
-   "who": "Claude pilot J",
+   "who": "Claude pilot I",
    "units": {
-    "issues_touched": 25,
+    "issues_touched": 24,
     "pages": 25,
     "ads": 25,
-    "items": 202,
-    "priced_items": 156,
+    "items": 300,
+    "priced_items": 199,
     "dun_pages": 0,
     "dun_lines": 0,
     "issues_complete": 0,
@@ -600,7 +570,7 @@
    "calib": [],
    "done": 1,
    "items": 25,
-   "last": "2026-12-05T18:18:55.195944+00:00",
+   "last": "2026-12-05T18:18:47.115161+00:00",
    "open": 0,
    "by_type": {
     "ads_transcribe": {
@@ -610,7 +580,7 @@
    },
    "done_24h": 1,
    "done_7d": 1,
-   "first": "2026-12-05T18:11:11.651277+00:00"
+   "first": "2026-12-05T18:09:23.007997+00:00"
   },
   {
    "who": "Claude pilot G",
@@ -643,13 +613,13 @@
    "first": "2026-12-05T18:03:48.390823+00:00"
   },
   {
-   "who": "Claude pilot H",
+   "who": "Claude pilot K",
    "units": {
-    "issues_touched": 49,
-    "pages": 50,
-    "ads": 50,
-    "items": 357,
-    "priced_items": 298,
+    "issues_touched": 25,
+    "pages": 25,
+    "ads": 25,
+    "items": 151,
+    "priced_items": 61,
     "dun_pages": 0,
     "dun_lines": 0,
     "issues_complete": 0,
@@ -658,19 +628,19 @@
    },
    "checked": "",
    "calib": [],
-   "done": 2,
-   "items": 50,
-   "last": "2026-12-05T18:20:07.447072+00:00",
+   "done": 1,
+   "items": 25,
+   "last": "2026-12-05T18:26:04.946246+00:00",
    "open": 0,
    "by_type": {
     "ads_transcribe": {
-     "tasks": 2,
-     "items": 50
+     "tasks": 1,
+     "items": 25
     }
    },
-   "done_24h": 2,
-   "done_7d": 2,
-   "first": "2026-12-05T18:03:48.611829+00:00"
+   "done_24h": 1,
+   "done_7d": 1,
+   "first": "2026-12-05T18:19:34.550898+00:00"
   },
   {
    "who": "Claude pilot C",
@@ -703,13 +673,13 @@
    "first": "2026-12-05T17:46:29.682888+00:00"
   },
   {
-   "who": "Claude pilot K",
+   "who": "Claude pilot D",
    "units": {
-    "issues_touched": 25,
-    "pages": 25,
-    "ads": 25,
-    "items": 151,
-    "priced_items": 61,
+    "issues_touched": 50,
+    "pages": 50,
+    "ads": 50,
+    "items": 496,
+    "priced_items": 412,
     "dun_pages": 0,
     "dun_lines": 0,
     "issues_complete": 0,
@@ -718,28 +688,58 @@
    },
    "checked": "",
    "calib": [],
-   "done": 1,
-   "items": 25,
-   "last": "2026-12-05T18:26:04.946246+00:00",
+   "done": 2,
+   "items": 50,
+   "last": "2026-12-05T18:02:34.377855+00:00",
    "open": 0,
    "by_type": {
     "ads_transcribe": {
-     "tasks": 1,
-     "items": 25
+     "tasks": 2,
+     "items": 50
     }
    },
-   "done_24h": 1,
-   "done_7d": 1,
-   "first": "2026-12-05T18:19:34.550898+00:00"
+   "done_24h": 2,
+   "done_7d": 2,
+   "first": "2026-12-05T17:46:29.838354+00:00"
   },
   {
-   "who": "Claude pilot L",
+   "who": "Claude pilot H",
+   "units": {
+    "issues_touched": 49,
+    "pages": 50,
+    "ads": 50,
+    "items": 357,
+    "priced_items": 298,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "",
+   "calib": [],
+   "done": 2,
+   "items": 50,
+   "last": "2026-12-05T18:20:07.447072+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 2,
+     "items": 50
+    }
+   },
+   "done_24h": 2,
+   "done_7d": 2,
+   "first": "2026-12-05T18:03:48.611829+00:00"
+  },
+  {
+   "who": "Claude pilot J",
    "units": {
     "issues_touched": 25,
     "pages": 25,
     "ads": 25,
-    "items": 428,
-    "priced_items": 344,
+    "items": 202,
+    "priced_items": 156,
     "dun_pages": 0,
     "dun_lines": 0,
     "issues_complete": 0,
@@ -750,7 +750,7 @@
    "calib": [],
    "done": 1,
    "items": 25,
-   "last": "2026-12-05T18:38:50.565515+00:00",
+   "last": "2026-12-05T18:18:55.195944+00:00",
    "open": 0,
    "by_type": {
     "ads_transcribe": {
@@ -760,71 +760,15 @@
    },
    "done_24h": 1,
    "done_7d": 1,
-   "first": "2026-12-05T18:26:55.162309+00:00"
+   "first": "2026-12-05T18:11:11.651277+00:00"
   }
  ],
  "in_progress": [
-  {
-   "task_id": "Djan1905v147p1_0155",
-   "type": "dun_refbook_pages",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T04:08:47.198615+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "AP_sn84026837_18720520e1_p03",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T06:10:51.877082+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "AP_sn84026836_18710908e1_p01",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T06:10:44.092060+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "AP_sn84026837_18720529e1_p01",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T06:10:39.045959+00:00",
-   "stale": false
-  },
   {
    "task_id": "AP_sn84020594_18720207e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
    "claimed_at": "2026-12-06T04:37:52.162492+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "AP_sn84026837_18720501e1_p01",
-   "type": "ads_page",
-   "who": "Thadeus",
-   "claimed_at": "2026-12-06T06:17:58.014802+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "AP_sn84026837_18720403e1_p01",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T06:10:47.923647+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "AP_sn84026836_18720312e1_p01",
-   "type": "ads_page",
-   "who": "Jack Whitcomb",
-   "claimed_at": "2026-12-06T04:40:21.350299+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "AP_sn84026836_18720109e1_p01",
-   "type": "ads_page",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T04:09:00.398311+00:00",
    "stale": false
   },
   {
@@ -835,10 +779,73 @@
    "stale": false
   },
   {
+   "task_id": "AP_sn84026836_18710908e1_p01",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T06:10:44.092060+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "AP_sn84026836_18720109e1_p01",
+   "type": "ads_page",
+   "who": "Ame",
+   "claimed_at": "2026-12-06T04:09:00.398311+00:00",
+   "stale": false
+  },
+  {
    "task_id": "AP_sn84026836_18720213e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
    "claimed_at": "2026-12-06T04:40:27.257684+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "AP_sn84026836_18720312e1_p01",
+   "type": "ads_page",
+   "who": "Jack Whitcomb",
+   "claimed_at": "2026-12-06T04:40:21.350299+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "AP_sn84026837_18720403e1_p01",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T06:10:47.923647+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "AP_sn84026837_18720501e1_p01",
+   "type": "ads_page",
+   "who": "Thadeus",
+   "claimed_at": "2026-12-06T06:17:58.014802+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "AP_sn84026837_18720520e1_p03",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T06:10:51.877082+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "AP_sn84026837_18720529e1_p01",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T06:10:39.045959+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "Djan1905v147p1_0155",
+   "type": "dun_refbook_pages",
+   "who": "Ame",
+   "claimed_at": "2026-12-06T04:08:47.198615+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "MT_sn84026836_18711215e1",
+   "type": "market_tables",
+   "who": "Thadeus",
+   "claimed_at": "2026-12-06T06:27:36.475031+00:00",
    "stale": false
   }
  ],
