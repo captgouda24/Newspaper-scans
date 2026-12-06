@@ -1,0 +1,23 @@
+{
+ "task_id": "MT_sn84026822_18730306e1",
+ "type": "market_tables",
+ "who": "Nathan Nguyen",
+ "claimed_at": "2026-12-06T18:32:23.179712+00:00",
+ "done_at": "2026-12-06T18:34:57.603256+00:00",
+ "session": "aa3e0d9a-3ec2-5bfc-be95-7c54e42014e3",
+ "main_commit": "9e7b17d8648a536c374e7140eb43ba7ca9471ead",
+ "items": 32,
+ "tokens": 115376,
+ "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 3 reports/32 quotations, all s03: McLear Financial Quotations Mar 6 (13 q; many numerators unreadable -> null; '64','57','157' for 5-20s look like misprints, kept; banker name partly worn, completed from firm's ad on page - inference), Philadelphia Markets Mar 5 (16 q; cotton/pork/lard fractions null), Philadelphia Cattle (3 q). 12 of 32 partly. VALIDATOR BUG: validate_markets.py raises TypeError when only one of price_low/price_high is set; worker set both null. s01,s02,s04 none. Usage meter not visible.",
+ "limits": {
+  "at": "2026-12-06T18:35:00.508666+00:00",
+  "five_hour": {
+   "used_pct": 60.0,
+   "resets_at": "2026-12-06T19:30:00+00:00"
+  },
+  "seven_day": {
+   "used_pct": 21.0,
+   "resets_at": "2026-12-09T18:00:00+00:00"
+  }
+ }
+}

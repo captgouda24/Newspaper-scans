@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:33:38.967623+00:00",
+ "generated": "2026-12-06T18:35:01.090679+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642208,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 86
+   "done": 87
   }
  },
  "issues": {
-  "issues": 106,
-  "pages": 466,
+  "issues": 107,
+  "pages": 470,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -235,7 +235,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -311,7 +311,7 @@
     "priced_items": 457,
     "dun_pages": 10,
     "dun_lines": 15125,
-    "issues_complete": 5,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -391,7 +391,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -490,7 +490,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 29,
+    "issues_complete": 27,
     "market_reports": 69,
     "quotes": 763
    },
@@ -518,40 +518,40 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 70,
-    "pages": 255,
+    "issues_touched": 71,
+    "pages": 259,
     "ads": 2222,
     "items": 6930,
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 66,
-    "market_reports": 159,
-    "quotes": 1784
+    "issues_complete": 72,
+    "market_reports": 162,
+    "quotes": 1816
    },
    "checked": "2026-12-06T18:33:38.139470+00:00",
    "calib": [],
-   "done": 77,
-   "items": 4006,
-   "last": "2026-12-06T18:32:23.179712+00:00",
-   "open": 1,
+   "done": 78,
+   "items": 4038,
+   "last": "2026-12-06T18:34:57.603256+00:00",
+   "open": 0,
    "by_type": {
     "market_tables": {
-     "tasks": 56,
-     "items": 1784
+     "tasks": 57,
+     "items": 1816
     },
     "ads_page": {
      "tasks": 21,
      "items": 2222
     }
    },
-   "done_24h": 77,
-   "done_7d": 77,
+   "done_24h": 78,
+   "done_7d": 78,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T18:32:07.468029+00:00",
+    "at": "2026-12-06T18:35:00.508666+00:00",
     "five_hour": {
-     "used_pct": 59.0,
+     "used_pct": 60.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
@@ -908,13 +908,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026822_18730306e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:32:23.179712+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720207e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -972,6 +965,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026822_18730306e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T18:32:23.179712+00:00",
+   "done_at": "2026-12-06T18:34:57.603256+00:00",
+   "items": 32,
+   "tokens": 115376,
+   "usage": "",
+   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 3 reports/32 quotations, all s03: McLear Financial Quotations Mar 6 (13 q; many numerators unreadable -> null; '64','57','157' for 5-20s look like misprints, kept; banker name partly worn, completed from firm's ad on page - inference), Philadelphia Markets Mar 5 (16 q; cotton/pork/lard fractions null), Philade"
+  },
   {
    "task_id": "MT_sn87062253_18730203e1",
    "type": "market_tables",
@@ -1510,17 +1514,6 @@
    "tokens": 255457,
    "usage": "",
    "notes": "unattended scheduled run; Claude Opus 5.5, scan-worker subagents; each page split between two workers (ads with box centre x<0.5 / >=0.5), merged and renumbered by coordinator (reading order by column then y); column counts agree on both pages. Usage meter not readable. p3 32 ads (col 1 poem/story, no ads); Smyth/De Normandie recorded as two notices, right-edge letters lost; Medlin street number s"
-  },
-  {
-   "task_id": "MT_sn84026837_18720910e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T16:08:33.137482+00:00",
-   "done_at": "2026-12-06T16:11:04.475542+00:00",
-   "items": 21,
-   "tokens": 101470,
-   "usage": "",
-   "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p4 FINANCIAL AND COMMERCIAL + wholesale, 21 q; price column very faint: 11 partly, 9 with null numbers (gold, five 5-20s, NY Central, Erie, Reading, UP, wheat '$1 6?', corn meal '7?c'); bankers' name illegible. Peach Shipments car counts only, not recorded. p1-p3 no reports."
   }
  ],
  "released": [
