@@ -480,3 +480,62 @@ For a rerun handled by verify-and-copy:
 - **Moved or resized reruns.** The embedding match doesn't depend on page or position, so moved ads still match. Resized ads fail the size test unless their cosine is ≥ 0.9; then they are treated as new, which is safe.
 - **Rubber-stamping.** A worker may approve copied text without reading it. Hidden duplicates on rerun ads, transcribed fresh by another worker, would measure this.
 - **Verdict.** Worth doing only alongside denser sampling. Under the current 4-issues-a-year design it saves about 1–3% of a page and adds a dependency to the queue.
+
+## 20. Cutting page images by layout, in code (2026-12-06)
+
+**Data.** The 47 finished `ads_page` tasks on `queue-state` (100 pages, all Wilmington *Evening Journal*, 1900–1922, 1,316 records). Their ALTO OCR was fetched from `tile.loc.gov` for 88–90 pages.
+
+Scripts: `scripts/efficiency/gutter_tiles.py`. Outputs: `output/efficiency_test/gutter_tiles.csv`, `template_and_readers.txt`.
+
+**What tasks cost now.**
+- Workers open 10.3 tiles and 3.1 zooms per page on average. The grid has 11.3 tiles, so nearly all are opened.
+- The tokens reported per two-page task are 160k–330k.
+- One collaborator logged a task as about 2% of their weekly usage ("usage 24%->26%").
+- 95% of records were found on the overview; the tile sweep added 5% (65 of 1,316).
+
+**1. Gutter-aligned tiles (no model).**
+- Method:
+  - column gutters are taken from ALTO block coordinates;
+  - columns are grouped into strips no wider than the current tile limit;
+  - each strip is cut at horizontal whitespace;
+  - there is no overlap.
+- On 90 pages:
+
+  | | Current grid | Gutter tiles |
+  |---|---|---|
+  | Tiles per page | 11.3 | 6.2 |
+  | Total pixels | 100% | 89% |
+  | Agent-found ads wholly inside one tile | 73% (977 of 1,330) | 82% (1,092 of 1,330) |
+
+- Expected saving (estimate):
+  - about 11% fewer image tokens;
+  - about 45% fewer image turns, so less re-sent context;
+  - fewer zooms for split ads.
+- That is perhaps **10–20% per page** in total.
+- Not yet tested in a real task. It needs `fetch_page_tiles.py` to cut along gutters and a check that the model reads the tiles as well as before.
+
+**2. Per-paper zone templates.**
+- Zones were taken from ads on the same page number in earlier finished issues of the same paper.
+- They cover 70% of the page but hold only **84% of ads** (979 of 1,170). By format:
+  - display 83%;
+  - classified 90%;
+  - legal 78%;
+  - reading notices 81%;
+  - cards 74%.
+- Layouts change a lot. Page counts vary from 2 to 16 between issues, and the finished issues are three months apart.
+- **Verdict: no.** A template can't decide what to skip, because recall must be complete. With a fallback to the full sweep it saves nothing. A template built from consecutive issues might do better, but it would still have to fall back to the full sweep, so it gains nothing for skipping. It is useful only for ordering work.
+
+**3. OCR check of news zones for reading notices.**
+- On these pages, the keyword rule flags only **67% of the reading notices the agents found** (80 of 119) while flagging 53% of the text.
+- It missed patent-medicine readers, excursion notices, a store "reader" and the paper's own circulation notice.
+- On the audit pages it was 81% (section 18).
+- **Verdict: no.** Recall is far from 100%, so the image sweep stays.
+
+**4. Image comparison of standing ads.**
+- Tested in section 18 (`output/embeddings/rerun/image_diff.csv`). After alignment, only 6 of 25 hand-checked identical pairs come out clean, and the changed pairs don't stand out.
+- Not reliable yet. The cheap visual check by the model works instead (section 21).
+
+**Recommended pipeline (from this test):**
+1. Keep the overview and the full sweep.
+2. Switch tiles to gutter-aligned cuts with no overlap. That gives fewer, cleaner images and fewer split ads. Next step: one live task with the new tiles, comparing tokens and records.
+3. Use templates and OCR only to order and prioritise the work, never to skip.
