@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:08:37.916288+00:00",
+ "generated": "2026-12-06T04:08:41.919250+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -18,17 +18,17 @@
    "done": 13
   },
   "ads_page": {
-   "ready": 9218435,
+   "ready": 0,
    "held": 0,
    "pilot": 0,
-   "claimed": 2,
+   "claimed": 1,
    "stale": 0,
-   "done": 49
+   "done": 50
   }
  },
  "issues": {
-  "issues": 13,
-  "pages": 96,
+  "issues": 14,
+  "pages": 98,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -168,14 +168,14 @@
   {
    "who": "Ame",
    "units": {
-    "issues_touched": 6,
-    "pages": 14,
-    "ads": 274,
-    "items": 804,
-    "priced_items": 400,
+    "issues_touched": 7,
+    "pages": 15,
+    "ads": 290,
+    "items": 858,
+    "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 3,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -183,22 +183,22 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 10,
-   "items": 6195,
-   "last": "2026-12-06T04:01:35.948093+00:00",
-   "open": 1,
+   "done": 11,
+   "items": 6211,
+   "last": "2026-12-06T04:08:35.822304+00:00",
+   "open": 0,
    "by_type": {
     "dun_refbook_pages": {
      "tasks": 2,
      "items": 5921
     },
     "ads_page": {
-     "tasks": 8,
-     "items": 274
+     "tasks": 9,
+     "items": 290
     }
    },
-   "done_24h": 10,
-   "done_7d": 10,
+   "done_24h": 11,
+   "done_7d": 11,
    "first": "2026-12-05T21:42:58.801741+00:00"
   },
   {
@@ -309,7 +309,7 @@
     "priced_items": 571,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -662,13 +662,6 @@
  ],
  "in_progress": [
   {
-   "task_id": "AP_sn85042354_19150401e1_p01",
-   "type": "ads_page",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T04:01:35.948093+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn85042354_19150401e1_p09",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -687,6 +680,17 @@
    "tokens": 0,
    "usage": "",
    "notes": "pages 11-12 do not exist: issue has only 10 pages on loc.gov (params estimated 12). No transcription done. Claude Opus 5.5."
+  },
+  {
+   "task_id": "AP_sn85042354_19150401e1_p01",
+   "type": "ads_page",
+   "who": "Ame",
+   "claimed_at": "2026-12-06T04:01:35.948093+00:00",
+   "done_at": "2026-12-06T04:08:35.822304+00:00",
+   "items": 16,
+   "tokens": 280327,
+   "usage": "28% \u2192 29%",
+   "notes": "usage 28%->29%. budget: until NO WORK OPEN/stop/usage low. Model: Claude Opus 5.5 (claude-opus-5-5), medium effort, 1 worker subagent per page. Issue has 12 pages; task covered 1-2. s01: front page all news, 0 ads. s02: 5 validator warnings on a011 (insurance assn annual statement prints totals with space for decimal, e.g. '$20643 10' -> 2064310; checked at zoom). DEATHS column not recorded as ads"
   },
   {
    "task_id": "AP_sn85042354_19101001e1_p01",
@@ -1215,17 +1219,6 @@
    "tokens": null,
    "usage": "",
    "notes": "model claude-opus-5-5; one subagent per page. ads_page has no calibration set yet, so none was done. s01: 11 ads, column counts agree, a003 (store opening day) flagged as possible reading notice; Easter tour fares recorded as rates, re-checked at zoom. s02: 11 ads, column counts agree, left page edge trimmed (col 1 filler cut_off). Validator: 0 errors, 0 warnings. Usage: user reports weekly 4%->17"
-  },
-  {
-   "task_id": "Djan1905v147p1_0159",
-   "type": "dun_refbook_pages",
-   "who": "Patrick Zhao",
-   "claimed_at": "2026-12-05T23:05:32.226851+00:00",
-   "done_at": "2026-12-05T23:14:54.259086+00:00",
-   "items": 3076,
-   "tokens": null,
-   "usage": "",
-   "notes": "Model: Claude Opus 5.5 (coordinator + 20 column subagents). 0 hard errors, 0 short segments; spot-check 10/10. Whole task is within CHICAGO (all 20 columns), so town attribution is consistent. 209 X notes, mostly margin symbols not in the list (checkered square, single heavy vertical bar, slanted stroke, starburst) mapped to nearest symbol. Usage meter not visible to session."
   }
  ],
  "released": [
