@@ -358,3 +358,75 @@ The owner's rule was to adopt changes only where we are confident they save usag
 - **Split transcription.** The image pass alone was 42% cheaper and lost no prices on 6 ads. But the total saving depends on batching the text pass (untested). It needs the one-price-many-goods rule settled, and it changes the schema. Proposed for v3.
 - **Banding very large ads.** Untested. The next test is the 356-item Megary ad, done in bands and compared with the pilot record.
 - **OCR prelocation, sampling design, cross-paper deduplication.** Untested; see sections 5–7 and 11.
+
+## 18. Embedding tests (2026-12-06; free local models on CPU, no LLM except for labelling)
+
+Scripts are in `scripts/embeddings/`; outputs in `output/embeddings/`. The model is sentence-transformers `all-MiniLM-L6-v2` on CPU. Ad text is the Newspaper Navigator OCR; page text is LoC ALTO from `tile.loc.gov`.
+
+### Test 1: repeated ads
+
+**Sample.** Three Wilmington-area papers, 12 weekly issues each (Mar–May 1910; the issue nearest each Wednesday), 1,874 NN ad boxes:
+- the Evening Journal (Wilmington, daily);
+- the Cecil Whig (Elkton, weekly);
+- the Democratic Advocate (Westminster, weekly).
+
+**Rerun rule.** A rerun is the best match in the same paper with cosine ≥ 0.9, or ≥ 0.7 with the same box size (within 5%).
+- On a 32-pair hand check of the rule's matches (checked from the images, `rerun/hand_check_judgments.csv`), 31 were the same ad.
+- In the bands below 0.9, 15 of 16 were the same ad. The one miss was a Scott's Emulsion ad with the same footer but different copy.
+- Recall (reruns the rule misses) was not measured, so these shares are lower bounds.
+- Blank-OCR ads (36 of 1,874) don't change the numbers.
+
+| Window | Ads that rerun one from the window | Ad area | Daily (Evening Journal) | Weeklies |
+|---|---|---|---|---|
+| previous 1 week | 38% | 34% | 27% | 44% |
+| previous 4 weeks | 49% | 45% | 36% | 53–58% |
+| previous 8 weeks | 50% | 43% | 41% | 48–59% |
+| **13 weeks earlier (quarterly sample)** | **14%** | **10%** | 4–9% | 9–26% |
+
+- **Across papers in the same week**, only 2% of ads matched, mostly one syndicated poultry-remedy ad, and with only 3 papers.
+- **What reruns are.** Of 31 hand-checked reruns, 19 print no price (cards, services, banks, notices) and 25 are identical. Three changed figures: two theatre programmes (dates and plays) and a bank statement. Three changed wording only.
+- **OCR can't tell "identical" from "price changed".** Most pairs whose OCR numbers differ are OCR noise.
+- **An image check** (align the two scans, look for clusters of changed pixels) is not reliable yet: 6 of 25 identical pairs come out clean, and the changed ones don't stand out. See `rerun/image_diff.csv`.
+- **Saving.** With dense sampling (weekly), linking reruns could skip roughly 35–45% of ad area. A light check would still cover reruns with prices: show the earlier transcription beside the new crop and ask only "any figure changed?".
+  - Under the current design of 4 issues a year, reruns are only 10–14%. With the check, the saving is about **5–10% (est.)**.
+  - So rerun linking matters only if we move to denser sampling. For trade costs, same-date sampling across towns matters more than density.
+
+### Test 2: finding market reports in OCR
+
+**Sample.** 295 pages (the same 36 issues), 4,438 ALTO text blocks.
+- A loose screen (≥ 2 commodity words, or embedding similarity ≥ 0.45 to six market-report prototypes) picked 580 blocks.
+- These, plus 150 random others, were labelled from their text by a subagent using the `market_tables` definition.
+- **23 market blocks were found, on 21 pages (7% of pages). None of the 150 random others was a market block** (95% upper bound about 2%).
+- A check for one-line blocks with a commodity word and a figure found none, so no table hid in tiny blocks.
+
+**What the papers print:**
+- The two **weeklies print no current local market report** in these 24 issues.
+- The Cecil Whig's only "markets" are its weekly **"Fifty Years Ago" column, reprinting the Elkton market of 1860**. That is an unexpected source for the extension period.
+- The Evening Journal prints New York stock-market letters, a broker's quotation table (F. D. Lackey & Co., with wheat and corn futures), and prose reports on the Wilmington produce market ("Prime ribs of beef went from 16 to 18 cents").
+
+**Screens:**
+
+| Screen | Pages flagged | Pages with a report caught |
+|---|---|---|
+| Headings ("THE MARKETS", "Stock Markets", "Financial and Commercial", "quotations from", "Stock Exchange", ...) | 18 of 295 (6%) | 17 of 21 |
+| ≥ 3 commodity words | 64% | 18 of 21 |
+| Zero-shot embedding, any threshold | 5–14% | 3–5 of 21 |
+
+- The heading rule missed 4 Evening Journal pages, all prose produce reports or market commentary inside news columns.
+- Embeddings did badly. Market-report vocabulary also fills farm sales, seed ads and grocery ads.
+- **Saving.** A market_tables worker could open the 6% of pages the heading rule flags plus the city daily's news pages, instead of an overview of every page. For weeklies that cuts page viewing by roughly 90%.
+- The unknown: prose market reports with no heading. A small trained classifier, on a few hundred labelled blocks across years and papers, is the next step.
+
+### Test 3: can OCR flag reading notices, so workers skip the full-page sweep?
+
+On the 60 audit pages (69 hand-labelled reading notices), a keyword rule (ad words, prices, patent-medicine words) plus embeddings:
+- flagged 59% of all non-ad text;
+- caught only 56 of 69 reading notices (81%).
+
+The misses are mostly patent-medicine testimonials written as news (Hood's, Electric Bitters, Kodol, Hall's Catarrh), plus three short "adv." locals. The embedding added nothing over the keywords. **Verdict: no.** The OCR screen saves little reading and loses about one reading notice in five, so the full tile sweep stays.
+
+### Other places embeddings could help (not tested)
+- **Product to commodity.** After transcription, map `product` strings to a fixed commodity list by nearest neighbour, with a person or the model checking only low-similarity cases. This removes the generic-product field from the image pass.
+- **`ad_kind` after transcription.** Classify from `full_text` with a small classifier trained on the pilot's labelled ads. This removes another judgement field from the image pass.
+- **Page priority.** Rank pages by ad density (NN or AS boxes) and market headings, so workers read the most productive pages first. This orders the work and never discards anything.
+- **Wire-report deduplication across papers** (section 6). Embeddings plus number checks would link the same Chicago or New York quotation printed in many papers on the same day.
