@@ -22,6 +22,7 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 | `data/raw/ca_ocr_batches.json` | 2.0M | `e064ec17df978d58` | LoC bulk-OCR index (https://chroniclingamerica.loc.gov/data/ocr/ocr.json): per batch, tarball URL, size, sha256, lccns, issue_count, page_count; 3,013 batches, 2026-12-05 | main |
 | `docs/issue_target.json`, `output/coverage/*_1850_1922.csv`, `output/coverage/REPORT_1850_1922.md` | <1 MB | `8f91d35df123ffc5` (issue_target) | National issue totals and 150-mile region screen 1850–1922; `scripts/02c`, `07`, `08` | main |
 | `output/bulk/size_sample.csv` | 8K | `714d3257d97f0014` | Bytes per page (jp2 HEAD sizes, Payload-Oxum) for 40 random batches, 2026-12-06; `scripts/bulk/sample_sizes.py` | main |
+| `output/lean_worker_test/` | <1 MB | n/a (small test outputs) | Lean-worker cost test, 2026-12-06: Dun page-side runs (Jan 1910 `jan1910v167p1` img 300 side L; LoC IIIF crops via `scripts/dun/crops.py` from `claude/dun`, crops not stored) by `general-purpose` vs `scan-worker` subagents: worker `.txt`, `rows.csv`, scores, usage; ads_page runs on two CA pages compared to collaborator records on `queue-state`. README.md has the tables | claude/lean-worker |
 
 ## Stored on Hugging Face
 
