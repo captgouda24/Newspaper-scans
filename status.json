@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:27:08.912466+00:00",
+ "generated": "2026-12-06T04:27:42.831580+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 9218427,
    "held": 0,
    "pilot": 0,
-   "claimed": 4,
+   "claimed": 3,
    "stale": 0,
-   "done": 55
+   "done": 56
   }
  },
  "issues": {
-  "issues": 17,
-  "pages": 108,
+  "issues": 18,
+  "pages": 110,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -209,7 +209,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 3,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,7 +277,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -336,11 +336,11 @@
   {
    "who": "David Gringras",
    "units": {
-    "issues_touched": 10,
-    "pages": 35,
-    "ads": 522,
-    "items": 1622,
-    "priced_items": 706,
+    "issues_touched": 11,
+    "pages": 37,
+    "ads": 663,
+    "items": 2290,
+    "priced_items": 861,
     "dun_pages": 0,
     "dun_lines": 0,
     "issues_complete": 3,
@@ -349,18 +349,18 @@
    },
    "checked": "2026-12-06T03:17:51.648572+00:00",
    "calib": [],
-   "done": 22,
-   "items": 522,
-   "last": "2026-12-06T04:26:41.380815+00:00",
-   "open": 2,
+   "done": 23,
+   "items": 663,
+   "last": "2026-12-06T04:27:42.405702+00:00",
+   "open": 1,
    "by_type": {
     "ads_page": {
-     "tasks": 22,
-     "items": 522
+     "tasks": 23,
+     "items": 663
     }
    },
-   "done_24h": 22,
-   "done_7d": 22,
+   "done_24h": 23,
+   "done_7d": 23,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -373,7 +373,7 @@
     "priced_items": 368,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -710,13 +710,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84026822_18700407e1_p03",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T04:16:07.363864+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026822_18700203e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -732,6 +725,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84026822_18700407e1_p03",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T04:16:07.363864+00:00",
+   "done_at": "2026-12-06T04:27:42.405702+00:00",
+   "items": 141,
+   "tokens": 476466,
+   "usage": "",
+   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. No printed page no./date in running head. s03: 59 ads; a007 Kent Co. farm sales: first farm reads $16,000 but printed total $94,300 only works with $10,000, left null with note; foot of cols 4-8 smeared (several partly legible); I.O.O.F. notice and Ziba Ferris jewelry puff recorded a"
+  },
   {
    "task_id": "AP_sn84026836_18711117e1_p01",
    "type": "ads_page",
@@ -1270,17 +1274,6 @@
    "tokens": 247792,
    "usage": "",
    "notes": "Model: Claude Opus 5.5 (one medium-effort subagent per page). IMAGE ADDRESS ONE PAGE TOO HIGH (loc.gov issue lookup HTTP 403). Used s03=...:1036, s04=...:1037; no page numerals legible, confirmed by image order (1034 front page, 1035 p.2) and 1038 does not exist (4-page issue). s03: 11 ads (6 liquor licence applications, paper's own want-ad notice x4). s04: 24 ads incl. millinery displays; one pos"
-  },
-  {
-   "task_id": "AP_sn85042354_19050401e1_p03",
-   "type": "ads_page",
-   "who": "Patrick Zhao",
-   "claimed_at": "2026-12-06T02:45:38.270283+00:00",
-   "done_at": "2026-12-06T02:52:06.031723+00:00",
-   "items": 38,
-   "tokens": 253824,
-   "usage": "",
-   "notes": "Model: Claude Opus 5.5 (one medium-effort subagent per page). IMAGE ADDRESS ONE PAGE TOO HIGH (loc.gov issue lookup HTTP 403; consistent with task AP_sn85042354_19050401e1_p01, same issue). Used s03=...:0374, s04=...:0375, verified by page header. s03: 6 display ads. s04: 32 ads (25 Real Estate Bulletin, 2 legal, 2 Doan's readers, PRR tours, Equitable); Mullins house ad printed twice, recorded twi"
   }
  ],
  "released": [
