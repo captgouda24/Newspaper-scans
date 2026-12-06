@@ -1,0 +1,12 @@
+{
+ "task_id": "AP_sn85042354_19050401e1_p01",
+ "type": "ads_page",
+ "who": "Patrick Zhao",
+ "claimed_at": "2026-12-06T02:32:27.133612+00:00",
+ "done_at": "2026-12-06T02:36:31.437647+00:00",
+ "session": "8402833d-4d74-4b7e-b2a5-f66eafc5dce0",
+ "main_commit": "212f7dac785296deb33164e4c6bc323473f1ab37",
+ "items": 10,
+ "tokens": 344420,
+ "notes": "Model: Claude Opus 5.5 (one medium-effort subagent per page). IMAGE ADDRESS ONE PAGE TOO HIGH again (loc.gov issue lookup HTTP 403): params 0373 = printed p.2, 0374 = p.3. Refetched s01=...:0372, s02=...:0373, verified by masthead/page number. s01 front page: 3 ads (col 7 count 2 vs 3 records, sweep found reading notice; explained in page_notes). s02: 7 ads, counts agree, top prices rechecked. Validator clean. Tokens include 2 wasted first-pass workers (~106k). Same off-by-one seen on AP_sn85042354_19000702e1_p03: likely systematic for this paper's iiif_base estimates. Usage meter not visible."
+}
