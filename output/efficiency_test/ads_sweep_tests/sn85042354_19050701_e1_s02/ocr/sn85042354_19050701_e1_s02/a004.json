@@ -1,0 +1,84 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn85042354_19050701_e1_s02",
+ "ad_id": "sn85042354_19050701_e1_s02_a004",
+ "lccn": "sn85042354",
+ "pub_date": "1905-07-01",
+ "page_seq": 2,
+ "bbox": [
+  0.32,
+  0.308,
+  0.446,
+  0.499
+ ],
+ "columns": [
+  3,
+  3
+ ],
+ "format": "display",
+ "ad_kind": "transport_travel",
+ "section_heading": null,
+ "full_text": "BALTIMORE & OHIO RAILROAD\nPopular Excursions to\nNIAGARA FALLS,\nOnly $10.00 Round Trip. June 30, July 14 and 28, August 4 and 18, September 1 and 15, 1905.\nExcursion tickets will be sold on above dates at the very low rate named good going only on Train No. 504, leaving Wilmington, Del., at 9.40 a. m., arriving Niagara Falls at 11.00 p. m.\nTickets valid for return ten (10) days, including date of sale, on all regular trains except \"Black Diamond Express,\" of Lehigh Valley R. R.\nHolders of Niagara Falls tickets have the privilege of making a delightful side trip from Niagara Falls to Toronto and return, going and returning same day for $1.25, (except for excursion of September 1); and on return journey can make the charming side trip from Rochester to Thousand Islands and return for $5.75.\nStop-overs permitted on return trip at Buffalo, Rochester Junction (for Rochester), Geneva, Watkins Glen, Glen Summit Springs and Mauch Chunk.\nThese popular excursions are run through the most beautiful section of the East, giving daylight views of the beautiful Susquehanna river, the Lehigh and Wyoming Valleys.\nCall on Baltimore & Ohio ticket agents for full particulars. City ticket office, 804 Market street, and Delaware avenue station.",
+ "found_in": "overview",
+ "legible": "yes",
+ "cut_off": false,
+ "contains_market_table": false,
+ "advertiser": {
+  "name": "Baltimore & Ohio Railroad",
+  "address_text": "City ticket office, 804 Market street, and Delaware avenue station",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [],
+ "rates": [
+  {
+   "text": "Only $10.00 Round Trip",
+   "mode": "rail",
+   "kind": "passenger",
+   "origin": "Wilmington, Del.",
+   "destination": "Niagara Falls",
+   "commodity": null,
+   "rate_text": "$10.00",
+   "rate_cents": 1000,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": "June 30, July 14 and 28, August 4 and 18, September 1 and 15, 1905; return ten (10) days"
+  },
+  {
+   "text": "side trip from Niagara Falls to Toronto and return ... $1.25",
+   "mode": "rail",
+   "kind": "passenger",
+   "origin": "Niagara Falls",
+   "destination": "Toronto",
+   "commodity": null,
+   "rate_text": "$1.25",
+   "rate_cents": 125,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": "going and returning same day (except for excursion of September 1)"
+  },
+  {
+   "text": "side trip from Rochester to Thousand Islands and return for $5.75",
+   "mode": "rail",
+   "kind": "passenger",
+   "origin": "Rochester",
+   "destination": "Thousand Islands",
+   "commodity": null,
+   "rate_text": "$5.75",
+   "rate_cents": 575,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": null
+  }
+ ],
+ "notes": "Starts at the bottom of tile row 1 and continues into row 2.",
+ "transcriber": {
+  "who": "test ocr",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ },
+ "has_prices": false
+}

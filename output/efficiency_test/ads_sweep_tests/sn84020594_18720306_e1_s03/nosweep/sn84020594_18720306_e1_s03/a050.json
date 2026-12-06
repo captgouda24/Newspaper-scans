@@ -1,0 +1,79 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn84020594_18720306_e1_s03",
+ "ad_id": "sn84020594_18720306_e1_s03_a050",
+ "lccn": "sn84020594",
+ "pub_date": "1872-03-06",
+ "page_seq": 3,
+ "bbox": [
+  0.548,
+  0.278,
+  0.686,
+  0.352
+ ],
+ "columns": [
+  5,
+  5
+ ],
+ "format": "legal",
+ "section_heading": "Financial.",
+ "full_text": "FIRST NATIONAL BANK,\nOF WILMINGTON,\nDepository of the Public Monies,\nAND\nFINANCIAL AGENT OF THE UNITED STATES.\nEDWARD BETTS, PRESIDENT.\nGEO. D. ARMSTRONG, CASHIER.\nPaid Up Capital,........................$500,000\n[hand] Philadelphia and New York Exchange furnished to regular depositors without charge.\nDiscount days, Mondays and Thursdays, at 8½ A. M.\nDIRECTORS:\nCLEMENT B. SMYTH, GEORGE W. BUSH,\nISRAEL PUSEY, ELI GARRETT,\nHENRY S. McCOMB, JOSHUA T. HEALD,\nDANIEL JAMES, WILLIAM TATNALL,\nEDWARD BETTS. oct1,1y",
+ "found_in": "overview",
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "bank_finance",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "First National Bank of Wilmington",
+  "address_text": null,
+  "town": "WILMINGTON",
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Paid Up Capital",
+   "product": "capital/assets figure",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$500,000",
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Philadelphia and New York Exchange furnished to regular depositors",
+   "product": "exchange service",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "without charge",
+   "price_cents": 0,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Bank card; recorded as legal/bank_finance per rule for bank statements; could also be a display card. Capital figure given price_cents null.",
+ "transcriber": {
+  "who": "test nosweep",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": true
+ }
+}

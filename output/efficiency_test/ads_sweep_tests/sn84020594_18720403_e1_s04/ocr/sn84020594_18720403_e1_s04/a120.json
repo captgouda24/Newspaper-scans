@@ -1,0 +1,58 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn84020594_18720403_e1_s04",
+ "ad_id": "sn84020594_18720403_e1_s04_a120",
+ "lccn": "sn84020594",
+ "pub_date": "1872-04-03",
+ "page_seq": 4,
+ "bbox": [
+  0.205,
+  0.392,
+  0.335,
+  0.422
+ ],
+ "columns": [
+  2,
+  2
+ ],
+ "format": "reading_notice",
+ "section_heading": "Local Intelligence",
+ "full_text": "THE ARIEL.—The steamer Ariel, of the line between this city and Philadelphia, will commence running on Tuesday next, April 9th. She will leave French street wharf at 7 a. m., and returning, will leave Chestnut street wharf at 2.30 p. m., stopping at Hook and Chester each way. The fare each way will be thirty cents.",
+ "found_in": "sweep",
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "transport_travel",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": "Steamer Ariel",
+  "address_text": "French street wharf",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [],
+ "rates": [
+  {
+   "text": "The fare each way will be thirty cents",
+   "mode": "steamboat",
+   "kind": "passenger",
+   "origin": "Wilmington",
+   "destination": "Philadelphia",
+   "commodity": null,
+   "rate_text": "thirty cents",
+   "rate_cents": 30,
+   "unit": "per_trip",
+   "round_trip": false,
+   "valid_text": "each way"
+  }
+ ],
+ "notes": "Possible reading notice: news-style item announcing a steamboat line, with fare.",
+ "transcriber": {
+  "who": "test ocr",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": true
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn85042354_19050701_e1_s02",
+ "ad_id": "sn85042354_19050701_e1_s02_a039",
+ "lccn": "sn85042354",
+ "pub_date": "1905-07-01",
+ "page_seq": 2,
+ "bbox": [
+  0.705,
+  0.864,
+  0.845,
+  0.937
+ ],
+ "columns": [
+  6,
+  6
+ ],
+ "format": "display",
+ "ad_kind": "transport_travel",
+ "section_heading": null,
+ "full_text": "$42.75 TO DENVER, COL., AND R[?]TURN.\nAccount of the Epworth League Co[?]vention. Via. Baltimore & O[?] Railroad.\nTickets sold to Denver, Colora[?] Springs or Pueblo June 29th to [?]y 3d inclusive, good to return until [?]y 17. Payment of fifty cents at desti[?]tion extends this limit to August [?].\nApply at city ticket office, 804 Ma[?]ket street, Wilmington, Del., or [?]ny B. & O. ticket office for tickets and [?]ull information.",
+ "found_in": "overview",
+ "legible": "partly",
+ "cut_off": false,
+ "contains_market_table": false,
+ "advertiser": {
+  "name": "Baltimore & Ohio Railroad",
+  "address_text": "city ticket office, 804 Ma[r]ket street",
+  "town": "Wilmington",
+  "state": "Del.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [],
+ "rates": [
+  {
+   "text": "$42.75 TO DENVER, COL., AND R[E]TURN",
+   "mode": "rail",
+   "kind": "passenger",
+   "origin": null,
+   "destination": "Denver, Col.",
+   "commodity": null,
+   "rate_text": "$42.75",
+   "rate_cents": 4275,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": "sold June 29th to [Jul]y 3d inclusive, good to return until [Jul]y 17; extension for fifty cents at destination"
+  },
+  {
+   "text": "Tickets sold to ... Colora[do] Springs or Pueblo",
+   "mode": "rail",
+   "kind": "passenger",
+   "origin": null,
+   "destination": "Colorado Springs or Pueblo",
+   "commodity": null,
+   "rate_text": "$42.75",
+   "rate_cents": 4275,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": null
+  }
+ ],
+ "notes": "Right edge torn; letters lost marked [?]. The $42.75 fare is assumed to cover Colorado Springs and Pueblo as the heading names only Denver; origin not printed. Fifty-cent payment extends return limit (not a fare).",
+ "transcriber": {
+  "who": "test ocr",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": true
+ },
+ "has_prices": false
+}

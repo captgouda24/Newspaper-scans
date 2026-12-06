@@ -1,0 +1,76 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn85042354_19050701_e1_s02",
+ "ad_id": "sn85042354_19050701_e1_s02_a053",
+ "lccn": "sn85042354",
+ "pub_date": "1905-07-01",
+ "page_seq": 2,
+ "bbox": [
+  0.825,
+  0.598,
+  0.957,
+  0.762
+ ],
+ "columns": [
+  7,
+  7
+ ],
+ "format": "reading_notice",
+ "section_heading": null,
+ "full_text": "NIAGARA FALLS EXCURSION\nVia P. & R. Ry—Lehigh Valley Route.\nOn Saturday, July 1, a special fast express train of Pullman Parlor cars and vestibuled coaches will leave Reading Terminal, Philadelphia, at 8.30 a. m. and run through to Niagara Falls without change. A dining car will be run through on this train and meals will be served table de'hote [?] 75 cents per capita.\nSpecial tickets will be sold good going on train leaving Wilmington at 2.20 p. m. June 30, changing to the 9.25 a. m. train July 1 at Reading, connecting at Allentown with special train leaving Philadelphia at 8.30 a. m., returning on any regular train (except Black Diamond Express) within ten days, including day of sale. Stop-overs will be permitted on the return during life of the ticket at Buffalo, Rochester Junction (tickets include side trip to Rochester and return,) Geneva, Burdette (for Watkins Glen), Glen Summit Springs and Mauch Chunk.\nThe Pullman fare Philadelphia to Niagara Falls is $2.00.\nFor further information as to the rates and time of trains from other points, consult any P. & R. ticket agent. Other excursions will be run July 13, August 3 and 19, September [?] and 14, October 5.",
+ "found_in": "overview",
+ "legible": "partly",
+ "cut_off": false,
+ "ad_kind": "transport_travel",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "P. & R. Ry",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "meals will be served table de'hote [?] 75 cents per capita",
+   "product": "meals, dining car",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "75 cents per capita",
+   "price_cents": 75,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [
+  {
+   "text": "The Pullman fare Philadelphia to Niagara Falls is $2.00",
+   "mode": "rail",
+   "kind": "passenger",
+   "origin": "Philadelphia",
+   "destination": "Niagara Falls",
+   "commodity": null,
+   "rate_text": "$2.00",
+   "rate_cents": 200,
+   "unit": "per_trip",
+   "round_trip": false,
+   "valid_text": null
+  }
+ ],
+ "notes": "Railroad notice set under a heading in the classified column. The excursion fare itself is not printed; $2.00 is the Pullman (parlor car) fare.",
+ "transcriber": {
+  "who": "test base",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

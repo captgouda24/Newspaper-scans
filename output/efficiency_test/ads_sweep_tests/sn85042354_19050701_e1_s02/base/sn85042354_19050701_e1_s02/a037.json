@@ -1,0 +1,58 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn85042354_19050701_e1_s02",
+ "ad_id": "sn85042354_19050701_e1_s02_a037",
+ "lccn": "sn85042354",
+ "pub_date": "1905-07-01",
+ "page_seq": 2,
+ "bbox": [
+  0.705,
+  0.835,
+  0.825,
+  0.935
+ ],
+ "columns": [
+  6,
+  6
+ ],
+ "format": "reading_notice",
+ "section_heading": null,
+ "full_text": "$42.75 TO DENVER, COL., AND RETURN.\nAccount of the Epworth League Convention. Via. Baltimore & Ohio Railroad.\nTickets sold to Denver, Colorado Springs or Pueblo June 29th to [?] 3d inclusive, good to return until [?] 17. Payment of fifty cents at destination extends this limit to August [?].\nApply at city ticket office, 804 Market street, Wilmington, Del., or any B. & O. ticket office for tickets and full information.",
+ "found_in": "overview",
+ "legible": "partly",
+ "cut_off": true,
+ "ad_kind": "transport_travel",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": "Baltimore & Ohio Railroad",
+  "address_text": "city ticket office, 804 Market street, Wilmington, Del.",
+  "town": "Wilmington",
+  "state": "Del.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [],
+ "rates": [
+  {
+   "text": "$42.75 TO DENVER, COL., AND RETURN",
+   "mode": "rail",
+   "kind": "passenger",
+   "origin": "Wilmington, Del.",
+   "destination": "Denver, Colorado Springs or Pueblo",
+   "commodity": null,
+   "rate_text": "$42.75",
+   "rate_cents": 4275,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": "sold June 29th to [?] 3d inclusive, good to return until [?] 17"
+  }
+ ],
+ "notes": "Right edge torn: a word lost at the end of several lines (month names, last word of RETURN and Railroad partly). Origin taken from the ticket office line; the fifty-cent payment extends the return limit and is not recorded as a fare.",
+ "transcriber": {
+  "who": "test base",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": true
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn85042354_19050701_e1_s02",
+ "ad_id": "sn85042354_19050701_e1_s02_a006",
+ "lccn": "sn85042354",
+ "pub_date": "1905-07-01",
+ "page_seq": 2,
+ "bbox": [
+  0.322,
+  0.587,
+  0.445,
+  0.685
+ ],
+ "columns": [
+  3,
+  3
+ ],
+ "format": "reading_notice",
+ "section_heading": null,
+ "full_text": "PENNSYLVANIA CHAUTAUQUA.\nReduced Rates to Mt Gretna via Pennsylvania Railroad.\nFor the Pennsylvania Chautauqua, to be held at Mt. Gretna, Pa., July 1 to August 5, 1905, the Pennsylvania railroad will sell special excursion tickets from New York, Philadelphia, Chestnut Hill, Phoenixville, Wilmington, Perryville, Frederick, Md., Washington, D. C., East Liberty, Butler, Indiana, Connellsville, Bedford, Clearfield, Martinsburg, Bellefonte, Waterford, Canandaigua, Wilkesbarre, Tomhicken, Mt. Carmel, Lykens and principal intermediate points, to Mt. Gretna and return, at reduced rates. Tickets will be sold June 25 to August 5, inclusive, and will be good to return until August 16 inclusive. For specific rates consult ticket agents.",
+ "found_in": "overview",
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "transport_travel",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": "Pennsylvania railroad",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [],
+ "rates": [
+  {
+   "text": "special excursion tickets ... to Mt. Gretna and return, at reduced rates",
+   "mode": "rail",
+   "kind": "passenger",
+   "origin": "New York, Philadelphia, Wilmington and other points",
+   "destination": "Mt. Gretna",
+   "commodity": null,
+   "rate_text": "reduced rates",
+   "rate_cents": null,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": "sold June 25 to August 5, inclusive, good to return until August 16 inclusive"
+  }
+ ],
+ "notes": "Railroad notice set as news text; no fare figures printed.",
+ "transcriber": {
+  "who": "test base",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": false
+ }
+}

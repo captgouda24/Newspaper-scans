@@ -1,0 +1,71 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn84026836_18711117_e1_s03",
+ "ad_id": "sn84026836_18711117_e1_s03_a039",
+ "lccn": "sn84026836",
+ "pub_date": "1871-11-17",
+ "page_seq": 3,
+ "bbox": [
+  0.842,
+  0.055,
+  0.975,
+  0.302
+ ],
+ "columns": [
+  8,
+  8
+ ],
+ "format": "display",
+ "section_heading": null,
+ "full_text": "TRAVELER'S GUIDE.\nCHANGE OF HOURS\nOF THE\nWilmington Steamboat Line.\nON AND AFTER\nMONDAY, NOV. 6,\nTHE\n[cut: a steamboat]\nSteamer Ariel,\nWILL LEAVE\nWILMINGTON,\nFrom Market Street Wharf, (south side of the Bridge)\nAT 7 15 A. M.\nLeave Marcus Hook at 8,05 A. M\nLeave Chester at 8 20 A. M\nRETURNING LEAVE\nPHILADELPHIA,\nFrom Chestnut Street Wharf,\nAT 2 P. M.\nFare between Wilmington and Philade[lphia] is,\n30 CENTS.\nCHESTER OR HOOK 20 CEN[TS]\nFREIGHT taken at usual rates and received at Philadelphia until 2 15 P. M., and delivered the same afternoon if required.\n[hand] All persons are forbid trusting any one on account of this boat, without a written order from the Captain.\nN. B.—No spirituous liquors sold on the boat.\nSept. 15 1871.",
+ "found_in": "overview",
+ "legible": "partly",
+ "cut_off": true,
+ "ad_kind": "transport_travel",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": "Wilmington Steamboat Line",
+  "address_text": "Market Street Wharf",
+  "town": "WILMINGTON",
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [],
+ "rates": [
+  {
+   "text": "Fare between Wilmington and Philadelphia is, 30 CENTS.",
+   "mode": "steamboat",
+   "kind": "passenger",
+   "origin": "Wilmington",
+   "destination": "Philadelphia",
+   "commodity": null,
+   "rate_text": "30 CENTS",
+   "rate_cents": 30,
+   "unit": "per_trip",
+   "round_trip": false,
+   "valid_text": "On and after Monday, Nov. 6"
+  },
+  {
+   "text": "CHESTER OR HOOK 20 CEN[TS]",
+   "mode": "steamboat",
+   "kind": "passenger",
+   "origin": "Wilmington",
+   "destination": "Chester or Marcus Hook",
+   "commodity": null,
+   "rate_text": "20 CEN[TS]",
+   "rate_cents": 20,
+   "unit": "per_trip",
+   "round_trip": false,
+   "valid_text": "On and after Monday, Nov. 6"
+  }
+ ],
+ "notes": "Right edge of the page is trimmed/stained: 'Bridge', 'Philadelphia' and 'CENTS' partly lost. Freight 'at usual rates' (no figure). Heading 'TRAVELER'S GUIDE' is the column heading.",
+ "transcriber": {
+  "who": "test ocr",
+  "model_note": "claude-opus-5-5",
+  "zoom_used": true
+ }
+}

@@ -935,3 +935,43 @@ Outputs: `output/efficiency_test/dun_spread_replicates/`.
 - **Towns.** Both arms make town errors under city bands on image 299 (A: 2, B: 3, all caught by build_rows's town check). Towns are
   better taken from the main session's town index in any case.
 - **Verdict: adopt.** About 12% cheaper with the same accuracy. The cost spread is tight (A: $2.14–2.16 over three runs).
+
+## 29. Ads: no sweep on all-ad pages, and an OCR-text sweep (2026-12-06; owner's request via the main session)
+
+Baseline = current `ads_page` v2.1 (Opus, medium). Reference = collaborators' finished records on `queue-state`. Cost = API-equivalent
+from transcripts. Baselines were shared between the two tests. Outputs: `output/efficiency_test/ads_sweep_tests/` (`table.txt`).
+
+**Test 1, skip step C on all-ad pages** (5 pages with ≥80% of their area in ad boxes; such pages exist only in 1870–72: the 1900–15
+pages with that coverage are single full-page ads):
+
+| Page | Base cost | No-sweep cost | Ads found (base / no-sweep, of records) | Prices matched (base / no-sweep) |
+|---|---|---|---|---|
+| 1872-03-06 p3 | $2.70 | $2.49 | 80 / 80 of 80 | 32 / 31 |
+| 1872-03-15 p3 | $3.61 | $3.00 | 89 / 89 of 89 | 73 / 75 |
+| 1872-01-01 p3 | $2.79 | $2.78 | 89 / 90 of 90 | 45 / 48 |
+| 1870-09-29 p4 | $3.17 | $3.08 | 84 / 83 of 84 | 44 / **26** |
+| 1872-04-03 p3 | $2.92 | $2.54 | 81 / 81 of 81 | 79 / **60** |
+| **Total** | **$15.19** | **$13.89 (−9%)** | | 273 / 240 |
+
+Verdict: **not adopted.** The saving is 9%, not the 24% of the single-page test (whose page folder already held 21 column zooms),
+and on two pages the no-sweep worker recorded far fewer prices. Rule if ever wanted: ≥80% ad area by the records is only knowable after
+reading; from the overview, "no news column at all".
+
+**Test 2, replace step C with the page's LoC OCR text** (one printed line per row with position; the worker opens a tile or zoom only
+where the text points to paid matter not yet recorded; transcription stays from images):
+
+| Page | Base cost | OCR-sweep cost | Missing / extra vs records (base) | (OCR sweep) |
+|---|---|---|---|---|
+| 1872-04-03 p3 (all ads) | $2.92 | $2.60 | 0 / 0 | 0 / 0 |
+| 1870-09-29 p4 (all ads) | $3.17 | $3.13 | 0 / 0 | 1 / 1 |
+| 1871-11-17 p3 (26 reading notices) | $1.76 | $2.09 | 11 / 2 | 11 / 2 |
+| 1872-04-03 p4 (128 ads, 25 RN, 72 classified) | $2.45 | $2.95 | 5 / 2 | 2 / 0 |
+| 1910-04-01 p15 | $0.94 | $0.79 | 0 / 0 | 0 / 0 |
+| 1905-07-01 p2 (27 classified) | $1.66 | $2.07 | 3 / 1 | 0 / 0 |
+| **Total** | **$12.90** | **$13.63 (+6%)** | 19 / 5 | 14 / 3 |
+
+By format, over these pages: reading notices are the hard part in both arms (most of the misses on 1871-11-17 are notices both arms
+judged unpaid). Verdict: **not a cost lever**; slightly more complete (5 fewer missed ads of 393) at +6%. Why: v2.1 workers already read
+every column at native resolution through zooms they need for transcription, so step C adds few image tokens, while the OCR text adds
+~20k tokens. Side finding: for 1910-04-01 the queue's page_seq (15) is not the Chronicling America sequence of that image (0552 is seq 13
+there); fetch OCR by the image file number from `iiif_base`, not by seq.
