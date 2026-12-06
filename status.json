@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:35:28.061982+00:00",
+ "generated": "2026-12-06T03:36:50.466444+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 2916,
    "held": 0,
    "pilot": 0,
-   "claimed": 5,
+   "claimed": 4,
    "stale": 0,
-   "done": 23
+   "done": 24
   }
  },
  "issues": {
   "issues": 10,
-  "pages": 46,
+  "pages": 48,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -175,7 +175,7 @@
     "priced_items": 76,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -303,30 +303,30 @@
    "who": "David Gringras",
    "units": {
     "issues_touched": 4,
-    "pages": 7,
-    "ads": 95,
-    "items": 178,
-    "priced_items": 50,
+    "pages": 9,
+    "ads": 104,
+    "items": 249,
+    "priced_items": 108,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T03:17:51.648572+00:00",
    "calib": [],
-   "done": 5,
-   "items": 95,
-   "last": "2026-12-06T03:33:46.836799+00:00",
-   "open": 2,
+   "done": 6,
+   "items": 104,
+   "last": "2026-12-06T03:36:49.964839+00:00",
+   "open": 1,
    "by_type": {
     "ads_page": {
-     "tasks": 5,
-     "items": 95
+     "tasks": 6,
+     "items": 104
     }
    },
-   "done_24h": 5,
-   "done_7d": 5,
+   "done_24h": 6,
+   "done_7d": 6,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -688,16 +688,20 @@
    "who": "Ame",
    "claimed_at": "2026-12-06T03:31:31.779311+00:00",
    "stale": false
-  },
+  }
+ ],
+ "recent_done": [
   {
    "task_id": "AP_sn85042354_19100401e1_p07",
    "type": "ads_page",
    "who": "David Gringras",
    "claimed_at": "2026-12-06T03:31:55.003193+00:00",
-   "stale": false
-  }
- ],
- "recent_done": [
+   "done_at": "2026-12-06T03:36:49.964839+00:00",
+   "items": 9,
+   "tokens": 330599,
+   "usage": "",
+   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. Issue has 16 pages on loc.gov (params 18). s07 (printed p7): 6 ads; misprinted Mayer prices '$11 98'/'$12-98' read as 11.98/12.98; Mayer six departments in one border recorded as one ad; col 7 count mismatch from sweep-found house plug. s08 (printed p8): 3 ads; Stidham prices lack $ "
+  },
   {
    "task_id": "AP_sn85042354_19100401e1_p09",
    "type": "ads_page",
@@ -1236,17 +1240,6 @@
    "tokens": null,
    "usage": "",
    "notes": "25 ads, 249 items (193 priced), 8 rates, no fetch failures. C&O excursion ad has rates only, no items (validator warning expected). Multi-ad boxes: sn83045830_19050915_e1_p1229_006 holds 5 display ads (electric railway freight dept + 4 banks): per-item advertiser, ad_kind taken from the first ad (transport_travel) - rule does not say which kind to use. Pender's Stores grocery ad: right edge clippe"
-  },
-  {
-   "task_id": "ADP003",
-   "type": "ads_transcribe",
-   "who": "Claude pilot F",
-   "claimed_at": "2026-12-05T17:46:30.009765+00:00",
-   "done_at": "2026-12-05T17:55:27.093338+00:00",
-   "items": 25,
-   "tokens": null,
-   "usage": "",
-   "notes": "25 ads, 395 items (257 priced), 2 rates; all crops fetched. Interpretations: (1) Rexall one-cent sale (p140) and similar '30c X, 2 for 31c' lines -> two items each (single regular price qty 1, pair price qty 2). (2) One price covering a list of variants (whiskey keg prices for 15 liquors; shirt range for 4 fabrics) -> price recorded once, variants as unpriced items. (3) W. P. Derrick ad quotes pri"
   }
  ],
  "released": [
