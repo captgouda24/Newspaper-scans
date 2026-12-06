@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T16:21:07.112577+00:00",
+ "generated": "2026-12-06T16:23:29.971732+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,9 +29,9 @@
    "ready": 2642247,
    "held": 0,
    "pilot": 0,
-   "claimed": 12,
+   "claimed": 11,
    "stale": 0,
-   "done": 39
+   "done": 40
   }
  },
  "issues": {
@@ -103,7 +103,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -235,7 +235,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -297,7 +297,7 @@
     "priced_items": 457,
     "dun_pages": 10,
     "dun_lines": 15125,
-    "issues_complete": 5,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -377,7 +377,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -476,7 +476,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 35,
+    "issues_complete": 28,
     "market_reports": 69,
     "quotes": 763
    },
@@ -504,44 +504,44 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 31,
-    "pages": 95,
+    "issues_touched": 32,
+    "pages": 99,
     "ads": 2222,
     "items": 6930,
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 19,
-    "market_reports": 47,
-    "quotes": 558
+    "issues_complete": 28,
+    "market_reports": 50,
+    "quotes": 593
    },
    "checked": "2026-12-06T15:33:38.318441+00:00",
    "calib": [],
-   "done": 35,
-   "items": 2780,
-   "last": "2026-12-06T16:20:48.156467+00:00",
-   "open": 1,
+   "done": 36,
+   "items": 2815,
+   "last": "2026-12-06T16:23:26.212078+00:00",
+   "open": 0,
    "by_type": {
     "market_tables": {
-     "tasks": 14,
-     "items": 558
+     "tasks": 15,
+     "items": 593
     },
     "ads_page": {
      "tasks": 21,
      "items": 2222
     }
    },
-   "done_24h": 35,
-   "done_7d": 35,
+   "done_24h": 36,
+   "done_7d": 36,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T16:20:39.369352+00:00",
+    "at": "2026-12-06T16:23:29.323627+00:00",
     "five_hour": {
-     "used_pct": 18.0,
+     "used_pct": 19.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
-     "used_pct": 15.0,
+     "used_pct": 16.0,
      "resets_at": "2026-12-09T18:00:00+00:00"
     }
    }
@@ -957,13 +957,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026837_18720422e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T16:20:48.156467+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84020594_18720511e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -993,6 +986,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026837_18720422e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T16:20:48.156467+00:00",
+   "done_at": "2026-12-06T16:23:26.212078+00:00",
+   "items": 35,
+   "tokens": 105691,
+   "usage": "",
+   "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p1 Commercial Philadelphia Apr 20 (12 q) + Cattle Market Philadelphia (6 q): red wheat printed '88a90' with no dollar figure, money_unit other, note probably 1.88-1.90; superfine flour '$6a6 1/4' denominator blurred, partly. p4 securities 17 q: 1868 5-20s 3/8 vs 5/8, Reading 59 1/2, UP 39 1"
+  },
   {
    "task_id": "MT_sn84026837_18720822e1",
    "type": "market_tables",
@@ -1531,17 +1535,6 @@
    "tokens": 346736,
    "usage": "",
    "notes": "s03 (40 ads): running head too faint for page number; col 1 reading matter; four Butler book prices and low end of Melchoir single-barrel gun range illegible (null). s04 (54 ads): p4 of 4, date line reads May 18 1872 in the May 20 issue; 13 Societies lodge lines recorded as cards (may be unpaid directory); 'Fine Houses' McCloskey & McMenamin item credited '--ADVERTISER' kept as doubtful reading no"
-  },
-  {
-   "task_id": "AP_sn84026837_18720617e1_p01",
-   "type": "ads_page",
-   "who": "Thadeus",
-   "claimed_at": "2026-12-06T06:29:31.291690+00:00",
-   "done_at": "2026-12-06T06:36:52.275936+00:00",
-   "items": 56,
-   "tokens": 265243,
-   "usage": "74% \u2192 85%",
-   "notes": "budget: until 5-hour limit (stopping before paid extra usage). Model: Claude Opus 5.5, medium effort, one worker per page. s01: 17 ads, counts match; Grimshaw a001 names no product (no items); unreadable digits left null (children's ticket, Royal Yeddo seat, Gavazzi admission); stand-alone Cattle Market and Commercial reports not recorded. s02: 39 ads, counts match; 4 smudged Butler book prices nu"
   }
  ],
  "released": [
