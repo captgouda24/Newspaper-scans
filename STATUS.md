@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 07:24 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 07:25 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,16 +9,16 @@ Generated 2026-12-06 07:24 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 5 | 0 | 109 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
-| market_tables | 2642267 | 0 | 0 | 7 | 0 | 24 |
+| market_tables | 2642267 | 0 | 0 | 6 | 0 | 25 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| davidgringras | 2026-12-06 07:13 |  | 1 | 5 | 200 | 0 min ago |
-| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 18 min ago |
+| davidgringras | 2026-12-06 07:13 |  | 0 | 6 | 239 | 0 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 19 min ago |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 48 min ago |
-| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 59 min ago |
+| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 60 min ago |
 | Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 2.3 h ago |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 2.6 h ago |
 | Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 2.7 h ago |
@@ -44,13 +44,12 @@ Generated 2026-12-06 07:24 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| MT_sn84020594_18720110e1 | market_tables | davidgringras | 2026-12-06 07:16 | 8 min |
-| MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 18 min |
-| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 18 min |
-| MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 18 min |
-| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 18 min |
+| MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 19 min |
+| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 19 min |
+| MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 19 min |
+| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 19 min |
 | MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 19 min |
-| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 24 min |
+| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 25 min |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.7 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.7 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.7 h |
@@ -62,6 +61,7 @@ Generated 2026-12-06 07:24 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| MT_sn84020594_18720110e1 | market_tables | davidgringras | 2026-12-06 07:25 | 8 min |  | budget: 5 tasks. model: Claude Opus 5.5, one worker per issue. usage meter not recorded. p4 gold 109 3/4 and 1864 5-20s 110 3/8 numerator... |
 | MT_sn84020594_18720530e1 | market_tables | davidgringras | 2026-12-06 07:24 | 8 min |  | budget: 5 tasks. model: Claude Opus 5.5, one worker per issue. usage meter not recorded. p4 stocks/gold table: 15 of 24 fractions illegib... |
 | MT_sn84026837_18720617e1 | market_tables | davidgringras | 2026-12-06 07:24 | 8 min |  | budget: 5 tasks. model: Claude Opus 5.5, one worker per issue. usage meter not recorded. p1 cotton '24?' and gold '13?' illegible (null);... |
 | MT_sn84026837_18720501e1 | market_tables | davidgringras | 2026-12-06 07:24 | 8 min |  | budget: 5 tasks. model: Claude Opus 5.5, one worker per issue. usage meter not recorded. p4 five securities figures illegible (? with nul... |
@@ -86,7 +86,6 @@ Generated 2026-12-06 07:24 UTC, after the latest queue action. It updates whenev
 | MT_sn84020594_18720226e1 | market_tables | David Gringras | 2026-12-06 06:47 | 8 min |  | 4 reports. p4: U.S. 81 6's '11? 1/4' and Reading R.R. '?7-' have unclear digits (numbers null); gold premium 110 3/4 and 5-20s 1868 112 1... |
 | MT_sn84020594_18720119e1 | market_tables | David Gringras | 2026-12-06 06:46 | 6 min |  | 4 reports. p4 R. R. Robinson & Co. Wilmington stocks/gold table blurry: 7 bond fractions '?' with null numbers; Union Pacifics line has n... |
 | MT_sn84026836_18710908e1 | market_tables | David Gringras | 2026-12-06 06:45 | 5 min |  | 2 reports, both top of col 1 on p3: Financial and Commercial (gold/securities, John McLear & Son, 24 rows) and Wilmington Markets (Smith ... |
-| AP_sn84026837_18720529e1_p01 | ads_page | David Gringras | 2026-12-06 06:43 | 33 min |  | s01 (16 ads): front page, Wed May 29 1872, Vol. LXXXII No. 51; Ogle & Miller 'Public Sales' heading card recorded separately from furnitu... |
 
 ## Recently released (latest 10)
 

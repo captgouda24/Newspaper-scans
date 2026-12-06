@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T07:24:40.670450+00:00",
+ "generated": "2026-12-06T07:25:18.730961+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,9 +29,9 @@
    "ready": 2642267,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 24
+   "done": 25
   }
  },
  "issues": {
@@ -60,7 +60,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -96,7 +96,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -155,31 +155,31 @@
   {
    "who": "davidgringras",
    "units": {
-    "issues_touched": 5,
-    "pages": 20,
+    "issues_touched": 6,
+    "pages": 24,
     "ads": 0,
     "items": 0,
     "priced_items": 0,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
-    "market_reports": 14,
-    "quotes": 200
+    "issues_complete": 6,
+    "market_reports": 21,
+    "quotes": 239
    },
    "checked": "2026-12-06T07:13:56.317340+00:00",
    "calib": [],
-   "done": 5,
-   "items": 200,
-   "last": "2026-12-06T07:24:40.112307+00:00",
-   "open": 1,
+   "done": 6,
+   "items": 239,
+   "last": "2026-12-06T07:25:17.157575+00:00",
+   "open": 0,
    "by_type": {
     "market_tables": {
-     "tasks": 5,
-     "items": 200
+     "tasks": 6,
+     "items": 239
     }
    },
-   "done_24h": 5,
-   "done_7d": 5,
+   "done_24h": 6,
+   "done_7d": 6,
    "first": "2026-12-06T07:14:00.623289+00:00"
   },
   {
@@ -286,7 +286,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -354,7 +354,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -446,7 +446,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -476,7 +476,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -869,13 +869,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84020594_18720110e1",
-   "type": "market_tables",
-   "who": "davidgringras",
-   "claimed_at": "2026-12-06T07:16:55.433301+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720306e1_p01",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -891,6 +884,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84020594_18720110e1",
+   "type": "market_tables",
+   "who": "davidgringras",
+   "claimed_at": "2026-12-06T07:16:55.433301+00:00",
+   "done_at": "2026-12-06T07:25:17.157575+00:00",
+   "items": 39,
+   "tokens": 135080,
+   "usage": "",
+   "notes": "budget: 5 tasks. model: Claude Opus 5.5, one worker per issue. usage meter not recorded. p4 gold 109 3/4 and 1864 5-20s 110 3/8 numerators blurred (partly); Mechanics Loan 4 1/2 and Phila mixed oats 52c partly; Reading R.R. printed '56-87' (null); Union Pacifics no price, no row; Worrall hides list and Fisk & Hatch C&O bond table recorded with 'also an ad'; p2 cotton unit assumed cents."
+  },
   {
    "task_id": "MT_sn84020594_18720530e1",
    "type": "market_tables",
@@ -1429,17 +1433,6 @@
    "tokens": 296481,
    "usage": "",
    "notes": "s01 (13 ads): front page, Vol. LXXXII No. 19, Mon Apr 22 1872; cols 1-2 news only; R. R. Robinson bond ad blotted by show-through; two digits marked [?]. s02 (38 ads): editorial page, no page number; Melchoir gun price low end $8 or $6, left null; Delaware Gazette weekly promo ($2/yr) doubtful, may be terms box; swept by 23 native zooms (page.json says 22). Usage meter not read."
-  },
-  {
-   "task_id": "AP_sn84026837_18720412e1_p03",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T05:11:15.179959+00:00",
-   "done_at": "2026-12-06T05:15:47.893838+00:00",
-   "items": 69,
-   "tokens": 310293,
-   "usage": "",
-   "notes": "s03 (27 ads): no printed page number or date; Baltimore Lock Hospital ad very faint, partly reconstructed (legible partly); Grimshaw ad has no items. s04 (42 ads): right edge trimmed, col 5 line ends completed from visible parts; stain on one advertiser name; Railroad Times headline partly lost; W&W RR instalment '$500 per share' vs 'ten per cent' ambiguous, price null; overview inventory made aft"
   }
  ],
  "released": [
