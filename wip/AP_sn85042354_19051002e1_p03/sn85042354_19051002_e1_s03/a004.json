@@ -1,0 +1,58 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn85042354_19051002_e1_s03",
+ "ad_id": "sn85042354_19051002_e1_s03_a004",
+ "lccn": "sn85042354",
+ "pub_date": "1905-10-02",
+ "page_seq": 3,
+ "bbox": [
+  0.535,
+  0.178,
+  0.665,
+  0.236
+ ],
+ "columns": [
+  5,
+  5
+ ],
+ "format": "reading_notice",
+ "section_heading": null,
+ "full_text": "Sunday, October 8th, Via Baltimore and Ohio Railroad.\nTwo stations in Baltimore. A special train in waiting at Delaware Avenue Station. Train will leave at 9.10 a. m., returning leave Baltimore (Camden Station) at 6.30 p. m.; Mount Royal Station at 6.35 p. m. Only one dollar.\nTrolley cars to all parks and river resorts.",
+ "found_in": "overview",
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "transport_travel",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": "Baltimore and Ohio Railroad",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": "Sunday, October 8th",
+ "items": [],
+ "rates": [
+  {
+   "text": "Only one dollar",
+   "mode": "rail",
+   "kind": "passenger",
+   "origin": "Wilmington (Delaware Avenue Station)",
+   "destination": "Baltimore",
+   "commodity": null,
+   "rate_text": "Only one dollar",
+   "rate_cents": 100,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": "Sunday, October 8th; train leaves 9.10 a. m., returning leave Baltimore 6.30 p. m. (Camden Station), 6.35 p. m. (Mount Royal Station)"
+  }
+ ],
+ "notes": "Excursion notice set as a news paragraph with headline; return time '6.30' could be '6.80' in the print (blurred) - read as 6.30.",
+ "transcriber": {
+  "who": "Patrick Zhao",
+  "model_note": "Claude Opus 5.5 (subagent)",
+  "zoom_used": false
+ }
+}
