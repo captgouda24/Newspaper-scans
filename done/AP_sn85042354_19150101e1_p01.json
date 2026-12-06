@@ -1,0 +1,12 @@
+{
+ "task_id": "AP_sn85042354_19150101e1_p01",
+ "type": "ads_page",
+ "who": "David Gringras",
+ "claimed_at": "2026-12-06T03:58:15.629149+00:00",
+ "done_at": "2026-12-06T04:03:05.125606+00:00",
+ "session": "73bf7fd9-fa0d-5932-ba8d-1b0fa443e0dc",
+ "main_commit": "038fb43709405530a66f9eab8c05c9108e5ddcb1",
+ "items": 16,
+ "tokens": 323082,
+ "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s01 (front page): 0 ads; borderline items judged unpaid (Melchior obituary, City Club furnishers credit, union meeting notice, Red Cross donations); OWNER may want to check the union meeting notice against the lodge/society-card rule. s02 (no printed page no.): 16 ads; paper patch hides 2 regular waist prices in Crosby & Hill (marked [?]); 10 death notices, In Memoriam, Resolutions of Respect recorded as possibly paid (12 no-items warnings). BUG FOR OWNER: queue.py done/release fail ('pathspec wip did not match') when no wip/ entries remain on queue-state; worked around by checkpointing first."
+}
