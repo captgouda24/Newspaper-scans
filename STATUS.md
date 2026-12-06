@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 06:43 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 06:45 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,23 +9,23 @@ Generated 2026-12-06 06:43 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 5 | 0 | 109 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
-| market_tables | 2642293 | 0 | 0 | 5 | 0 | 0 |
+| market_tables | 2642293 | 0 | 0 | 4 | 0 | 1 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 5 | 48 | 3694 | 0 min ago |
-| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 6 min ago |
-| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 18 min ago |
-| Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 94 min ago |
-| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 117 min ago |
-| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 2.0 h ago |
+| David Gringras | 2026-12-06 05:11 |  | 4 | 49 | 3733 | 0 min ago |
+| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 9 min ago |
+| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 20 min ago |
+| Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 96 min ago |
+| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 119 min ago |
+| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 2.1 h ago |
 | Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 2.6 h ago |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 2.6 h ago |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 3.6 h ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 9.8 h ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 10.0 h ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 10.1 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 12.1 h ago |
 | Claude pilot K |  |  | 0 | 1 | 25 | 12.3 h ago |
 | Claude pilot E |  |  | 0 | 4 | 100 | 12.4 h ago |
@@ -33,7 +33,7 @@ Generated 2026-12-06 06:43 UTC, after the latest queue action. It updates whenev
 | Claude pilot G |  |  | 0 | 2 | 50 | 12.4 h ago |
 | Claude pilot J |  |  | 0 | 1 | 25 | 12.4 h ago |
 | Claude pilot I |  |  | 0 | 1 | 25 | 12.4 h ago |
-| Claude pilot C |  |  | 0 | 2 | 50 | 12.5 h ago |
+| Claude pilot C |  |  | 0 | 2 | 50 | 12.6 h ago |
 | Claude pilot F |  |  | 0 | 2 | 50 | 12.7 h ago |
 | Claude pilot D |  |  | 0 | 2 | 50 | 12.7 h ago |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 13.0 h ago |
@@ -43,14 +43,13 @@ Generated 2026-12-06 06:43 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| MT_sn84026836_18710908e1 | market_tables | David Gringras | 2026-12-06 06:40 | 3 min |
-| MT_sn84020594_18720413e1 | market_tables | David Gringras | 2026-12-06 06:40 | 3 min |
-| MT_sn84020594_18720226e1 | market_tables | David Gringras | 2026-12-06 06:39 | 3 min |
-| MT_sn84020594_18720119e1 | market_tables | David Gringras | 2026-12-06 06:39 | 3 min |
-| MT_sn84020594_18720129e1 | market_tables | David Gringras | 2026-12-06 06:39 | 4 min |
-| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.0 h |
-| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.0 h |
-| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.0 h |
+| MT_sn84020594_18720413e1 | market_tables | David Gringras | 2026-12-06 06:40 | 5 min |
+| MT_sn84020594_18720226e1 | market_tables | David Gringras | 2026-12-06 06:39 | 6 min |
+| MT_sn84020594_18720119e1 | market_tables | David Gringras | 2026-12-06 06:39 | 6 min |
+| MT_sn84020594_18720129e1 | market_tables | David Gringras | 2026-12-06 06:39 | 6 min |
+| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.1 h |
+| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.1 h |
+| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.1 h |
 | AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 2.1 h |
 | AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 2.6 h |
 | Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 2.6 h |
@@ -59,6 +58,7 @@ Generated 2026-12-06 06:43 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| MT_sn84026836_18710908e1 | market_tables | David Gringras | 2026-12-06 06:45 | 5 min |  | 2 reports, both top of col 1 on p3: Financial and Commercial (gold/securities, John McLear & Son, 24 rows) and Wilmington Markets (Smith ... |
 | AP_sn84026837_18720529e1_p01 | ads_page | David Gringras | 2026-12-06 06:43 | 33 min |  | s01 (16 ads): front page, Wed May 29 1872, Vol. LXXXII No. 51; Ogle & Miller 'Public Sales' heading card recorded separately from furnitu... |
 | AP_sn84026837_18720520e1_p03 | ads_page | David Gringras | 2026-12-06 06:38 | 27 min |  | s03 (40 ads): running head too faint for page number; col 1 reading matter; four Butler book prices and low end of Melchoir single-barrel... |
 | AP_sn84026837_18720617e1_p01 | ads_page | Thadeus | 2026-12-06 06:36 | 7 min | 74% → 85% | budget: until 5-hour limit (stopping before paid extra usage). Model: Claude Opus 5.5, medium effort, one worker per page. s01: 17 ads, c... |
@@ -83,7 +83,6 @@ Generated 2026-12-06 06:43 UTC, after the latest queue action. It updates whenev
 | AP_sn84020594_18720413e1_p03 | ads_page | David Gringras | 2026-12-06 05:25 | 12 min |  | s03 (91 ads): all-ad page, 7 cols, no printed page number/date; large insurance/bank capital figures recorded unit other per bank-stateme... |
 | AP_sn84020594_18720315e1_p03 | ads_page | David Gringras | 2026-12-06 05:25 | 12 min |  | s03 (89 ads): no printed page number/date; first Mason & Hamlin organ $140 possibly $110 (noted); Wells' Carbolic Tablets price illegible... |
 | AP_sn84026837_18720422e1_p03 | ads_page | David Gringras | 2026-12-06 05:20 | 7 min |  | s03 (30 ads): no legible page number; Anchor Line steerage fare and dentist gas-extraction price each have an illegible digit, left null.... |
-| AP_sn84026837_18720422e1_p01 | ads_page | David Gringras | 2026-12-06 05:20 | 6 min |  | s01 (13 ads): front page, Vol. LXXXII No. 19, Mon Apr 22 1872; cols 1-2 news only; R. R. Robinson bond ad blotted by show-through; two di... |
 
 ## Recently released (latest 10)
 
