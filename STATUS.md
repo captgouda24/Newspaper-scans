@@ -9,13 +9,13 @@ Generated 2026-12-06 06:53 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 5 | 0 | 109 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
-| market_tables | 2642286 | 0 | 0 | 4 | 0 | 8 |
+| market_tables | 2642285 | 0 | 0 | 5 | 0 | 8 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 4 | 56 | 3987 | 0 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 5 | 56 | 3987 | 0 min ago |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 17 min ago |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 28 min ago |
 | Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 105 min ago |
@@ -43,16 +43,17 @@ Generated 2026-12-06 06:53 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| MT_sn84026822_18700804e1 | market_tables | David Gringras | 2026-12-06 06:53 | 0 min |
 | MT_sn84020594_18720216e1 | market_tables | David Gringras | 2026-12-06 06:53 | 0 min |
 | MT_sn84026837_18720403e1 | market_tables | David Gringras | 2026-12-06 06:53 | 0 min |
-| MT_sn84020594_18720306e1 | market_tables | David Gringras | 2026-12-06 06:48 | 5 min |
+| MT_sn84020594_18720306e1 | market_tables | David Gringras | 2026-12-06 06:48 | 6 min |
 | MT_sn84026822_18700929e1 | market_tables | David Gringras | 2026-12-06 06:48 | 6 min |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.2 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.2 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.2 h |
 | AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 2.3 h |
 | AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 2.7 h |
-| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 2.7 h |
+| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 2.8 h |
 
 ## Recently finished (latest 25)
 
