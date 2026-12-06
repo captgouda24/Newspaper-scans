@@ -425,8 +425,8 @@ def write_status():
     for k, d in sorted(by_type.items()):
         L.append(f"| {k} | {d['ready']} | {d['held']} | {d['pilot']} | {d['claimed']} | {d['stale']} | {d['done']} |")
     L += ["", "## People", "", "Usage limits are each account's plan limits (5-hour and weekly, percent used), read automatically when "
-          "a task finishes. Claude only reports a window once it passes about 75%, so a blank 5-h or weekly cell usually means "
-          "under 75%; all blank means no task finished since this column was added (2026-12-06).", "",
+          "a task finishes. A blank 5-h or weekly cell means Claude did not report that window at that moment; all blank means no "
+          "task finished since this column was added (2026-12-06).", "",
           "| Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |",
           "|---|---|---|---:|---:|---:|---|---:|---:|---|---|"]
     for w, q in sorted(people.items(), key=lambda kv: kv[1]["last"] or kv[1]["checked"], reverse=True):
