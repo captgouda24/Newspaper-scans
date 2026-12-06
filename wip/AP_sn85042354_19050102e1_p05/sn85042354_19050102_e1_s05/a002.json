@@ -1,0 +1,84 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn85042354_19050102_e1_s05",
+ "ad_id": "sn85042354_19050102_e1_s05_a002",
+ "lccn": "sn85042354",
+ "pub_date": "1905-01-02",
+ "page_seq": 5,
+ "bbox": [
+  0.035,
+  0.487,
+  0.137,
+  0.614
+ ],
+ "columns": [
+  1,
+  1
+ ],
+ "format": "display",
+ "section_heading": "STEAMBOATS.",
+ "full_text": "WINTER SCHEDULE,\nWILMINGTON STEAMBOAT CO.,\nPhiladelphia Passenger and Freight Iron Steamer.\n[cut: a steamboat]\nBrandywine\n\"The Ice King\"\nWill leave Wilmington, Fourth street wharf, week-days, 8.15 a. m., Sundays, 8.00 a. m. and 1.00 p. m. Leave Philadelphia, Pa., Pier 8 N. above Arch street, week-days, 4.00 p. m. Sundays, 10.30 a. m. and 4.00 p. m.\nFARE, 15c; EXCURSION, 25c.\nFreight promptly and carefully handled, delivered and securely protected from weather on express time at low freight rates. Shipments of merchandise from one to 125 pounds receipted for at our wharf in Philadelphia will be delivered to store or residence in Wilmington, Del., for twenty cents.",
+ "found_in": "overview",
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "transport_travel",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": "Wilmington Steamboat Co.",
+  "address_text": "Fourth street wharf; Pier 8 N. above Arch street, Philadelphia",
+  "town": "Wilmington",
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [],
+ "rates": [
+  {
+   "text": "FARE, 15c",
+   "mode": "steamboat",
+   "kind": "passenger",
+   "origin": "Wilmington",
+   "destination": "Philadelphia",
+   "commodity": null,
+   "rate_text": "15c",
+   "rate_cents": 15,
+   "unit": "per_trip",
+   "round_trip": false,
+   "valid_text": null
+  },
+  {
+   "text": "EXCURSION, 25c",
+   "mode": "steamboat",
+   "kind": "passenger",
+   "origin": "Wilmington",
+   "destination": "Philadelphia",
+   "commodity": null,
+   "rate_text": "25c",
+   "rate_cents": 25,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": null
+  },
+  {
+   "text": "Shipments of merchandise from one to 125 pounds ... delivered to store or residence in Wilmington, Del., for twenty cents",
+   "mode": "steamboat",
+   "kind": "freight",
+   "origin": "Philadelphia",
+   "destination": "Wilmington",
+   "commodity": "merchandise, 1 to 125 pounds",
+   "rate_text": "twenty cents",
+   "rate_cents": 20,
+   "unit": "other",
+   "round_trip": false,
+   "valid_text": null
+  }
+ ],
+ "notes": "Excursion assumed round trip only because 'excursion' fare; not stated explicitly. Directory heading STEAMBOATS. above at y~0.47.",
+ "transcriber": {
+  "who": "Ame",
+  "model_note": "Claude Opus 5.5 (claude-opus-5-5), medium effort",
+  "zoom_used": true
+ }
+}
