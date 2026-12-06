@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T05:02:03.963413+00:00",
+ "generated": "2026-12-06T05:05:59.388737+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 9218398,
    "held": 0,
    "pilot": 0,
-   "claimed": 11,
+   "claimed": 10,
    "stale": 0,
-   "done": 77
+   "done": 78
   }
  },
  "issues": {
-  "issues": 32,
-  "pages": 152,
+  "issues": 33,
+  "pages": 154,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -51,7 +51,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -149,7 +149,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -179,7 +179,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -209,7 +209,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 4,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -343,7 +343,7 @@
     "priced_items": 1452,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -366,31 +366,31 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 12,
-    "pages": 29,
-    "ads": 1293,
-    "items": 4266,
-    "priced_items": 1044,
+    "issues_touched": 13,
+    "pages": 31,
+    "ads": 1393,
+    "items": 4648,
+    "priced_items": 1162,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 3,
+    "issues_complete": 7,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T04:33:45.949424+00:00",
    "calib": [],
-   "done": 15,
-   "items": 1293,
-   "last": "2026-12-06T05:01:14.826372+00:00",
-   "open": 5,
+   "done": 16,
+   "items": 1393,
+   "last": "2026-12-06T05:05:58.978667+00:00",
+   "open": 4,
    "by_type": {
     "ads_page": {
-     "tasks": 15,
-     "items": 1293
+     "tasks": 16,
+     "items": 1393
     }
    },
-   "done_24h": 15,
-   "done_7d": 15,
+   "done_24h": 16,
+   "done_7d": 16,
    "first": "2026-12-06T03:15:29.874433+00:00"
   },
   {
@@ -731,13 +731,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84020594_18720413e1_p01",
-   "type": "ads_page",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T04:57:11.731206+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720312e1_p01",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -781,6 +774,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84020594_18720413e1_p01",
+   "type": "ads_page",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T04:57:11.731206+00:00",
+   "done_at": "2026-12-06T05:05:58.978667+00:00",
+   "items": 100,
+   "tokens": 403593,
+   "usage": "",
+   "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers split by column number (7 cols: L 1-3, R 4-7), merged/renumbered by coordinator; column counts match. Validator 0 errors. p1: cols 1-2 news; drama puffs and lecture/meeting notices judged unpaid except col 6 Free Lecture (insertion mark apr13-3t) kept; Healds' Hygeian Home split into 3 re"
+  },
   {
    "task_id": "AP_sn84020594_18720129e1_p03",
    "type": "ads_page",
@@ -1319,17 +1323,6 @@
    "tokens": 243821,
    "usage": "",
    "notes": "budget: unattended hourly run, daily limit 20; model claude-opus-5-5 medium (coordinator+2 workers); usage meter not visible. Issue has 16 pages; task covered 7-8. s07: 0 ads, women's feature page 'Feminine Facts and Fancies'; article prices (paper napery, foulard, alcohol stove) left out as unbranded syndicated features with no seller - possible doubt. s08: 4 ads; Smith-Zollinger Co. ad spans col"
-  },
-  {
-   "task_id": "AP_sn85042354_19100401e1_p11",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T03:36:56.622211+00:00",
-   "done_at": "2026-12-06T03:42:13.768264+00:00",
-   "items": 10,
-   "tokens": 174983,
-   "usage": "",
-   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 1 worker). budget: until session limit. usage meter not read. s11 (printed p11): 10 ads; Yerkes illustrated rug-room/art-sale piece left out as news (possible reading notice, owner may want to check); pattern coupon + Crosby & Hill notice one record, doubtful. s12: FETCH FAILED, HTTP 404 (image 0549). FOR OWNER: this 1910-04-01 issue's loc.gov p"
   }
  ],
  "released": [
