@@ -1,0 +1,80 @@
+{
+ "schema": "market_tables/v1",
+ "page_id": "sn84020594_18720521_e1_s02",
+ "report_id": "sn84020594_18720521_e1_s02_m001",
+ "lccn": "sn84020594",
+ "pub_date": "1872-05-21",
+ "page_seq": 2,
+ "continued_bbox": null,
+ "cut_off": false,
+ "deferred": false,
+ "bbox": [
+  0.07,
+  0.686,
+  0.2,
+  0.718
+ ],
+ "columns": [
+  1,
+  1
+ ],
+ "heading": null,
+ "report_type": "prose_report",
+ "also_types": [
+  "money_gold_exchange",
+  "cotton"
+ ],
+ "market_place": null,
+ "market_date_text": "Gold closed yesterday",
+ "source_text": null,
+ "market_tone_text": "Government securities were unsettled ... The Philadelphia stock market was steady.",
+ "legible": "partly",
+ "n_lines": 5,
+ "full_text": "Gold closed yesterday at 113 1/2. Government\nsecurities were unsettled, the old Five-twenties\nbeing a fraction lower and the new 1/8a1/4 higher.\nThe Philadelphia stock market was steady.\nCotton was quoted at 24 1/4a24 [?].",
+ "rows": [
+  {
+   "line_text": "Gold closed yesterday at 113 1/2",
+   "section": null,
+   "commodity_text": "Gold",
+   "commodity": "gold",
+   "grade_text": null,
+   "column": null,
+   "delivery_text": null,
+   "price_text": "113 1/2",
+   "price_low": 113.5,
+   "price_high": 113.5,
+   "money_unit": "other",
+   "per_text": null,
+   "per_unit": null,
+   "side": "unspecified",
+   "quantity_text": null,
+   "legible": "yes",
+   "note": "premium, per 100"
+  },
+  {
+   "line_text": "Cotton was quoted at 24 1/4a24 ?",
+   "section": null,
+   "commodity_text": "Cotton",
+   "commodity": "cotton",
+   "grade_text": null,
+   "column": null,
+   "delivery_text": null,
+   "price_text": "24 1/4a24 ?",
+   "price_low": null,
+   "price_high": null,
+   "money_unit": "cents",
+   "per_text": null,
+   "per_unit": null,
+   "side": "unspecified",
+   "quantity_text": null,
+   "legible": "partly",
+   "note": "fraction after second 24 is blurred (perhaps 3/4, as in p.1 Philadelphia report) so numbers left null; unit not printed, cents by convention"
+  }
+ ],
+ "notes": "Editorial paragraph in column 1. 'the new [Five-twenties] 1/8a1/4 higher' is a price change, not a quotation, so not recorded as a row.",
+ "transcriber": {
+  "who": "David Gringras",
+  "model_note": "Claude Opus 5.5, medium effort",
+  "zoom_used": true
+ }
+}
