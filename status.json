@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:08:50.300129+00:00",
+ "generated": "2026-12-06T03:08:56.730343+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -18,10 +18,10 @@
    "done": 13
   },
   "ads_page": {
-   "ready": 2934,
+   "ready": 2933,
    "held": 0,
    "pilot": 0,
-   "claimed": 1,
+   "claimed": 2,
    "stale": 0,
    "done": 9
   }
@@ -142,8 +142,8 @@
    "calib": [],
    "done": 0,
    "items": 0,
-   "last": "",
-   "open": 0,
+   "last": "2026-12-06T03:08:56.281819+00:00",
+   "open": 1,
    "by_type": {},
    "done_24h": 0,
    "done_7d": 0,
@@ -159,7 +159,7 @@
     "priced_items": 9,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -227,7 +227,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -585,6 +585,13 @@
   }
  ],
  "in_progress": [
+  {
+   "task_id": "AP_sn85042354_19100401e1_p03",
+   "type": "ads_page",
+   "who": "Noah Collins",
+   "claimed_at": "2026-12-06T03:08:56.281819+00:00",
+   "stale": false
+  },
   {
    "task_id": "AP_sn85042354_19050102e1_p01",
    "type": "ads_page",
