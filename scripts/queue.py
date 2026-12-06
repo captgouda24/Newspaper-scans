@@ -675,6 +675,8 @@ def cmd_claim(a):
                   f"{a.daily_limit}). Stop now; the next scheduled run will check again.")
             sys.exit(7)
         n = min(n, len(got) + max(left, 0))
+    if n - len(got) > 1 and not a.pilot:
+        got += claim_many(a, n - len(got))
     while len(got) < n:
         r = claim_one(a, quiet_empty=bool(got))
         if r is None:
@@ -687,6 +689,49 @@ def cmd_claim(a):
                           "note": "Work these tasks AT THE SAME TIME: fetch all their pages, then start one worker "
                                   "subagent per page for every page at once (parallel Agent calls in one turn). "
                                   "Finish each task with its own `done`."}, indent=1))
+
+
+def claim_many(a, n):
+    """Claim up to n tasks in ONE commit and push (claiming one at a time costs a push, about 5 s, per task).
+    Returns the claimed task dicts, possibly fewer than n; [] when nothing is open."""
+    for attempt in range(6):
+        tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
+        open_ = [t for t in tasks if t["status"] == "ready" and task_state(t) in ("ready", "stale")
+                 and calibrated(a.who, t["type"])]
+        taken = {p.stem for d in ("claims", "done") for p in (WT / d).glob("*.json")} | {t["task_id"] for t in tasks}
+        done_ids = {p.stem for p in (WT / "done").glob("*.json")}
+        cands = []
+        for name, src in load_sources():
+            if src.get("status", "ready") == "ready" and (not a.type or src["type"] == a.type) and calibrated(a.who, src["type"]):
+                cands += [(name, src, c) for c in source_candidates(src, taken, done_ids, n + 20)]
+        pool = [((int(t.get("priority") or 9), 0, t["task_id"], 0), t, None) for t in open_]
+        pool += [((int(src.get("priority", 5)), 1, "", i), None, (name, src, c)) for i, (name, src, c) in enumerate(cands)]
+        if not pool:
+            return []
+        pool.sort(key=lambda x: x[0])
+        window = pool[:n + 20]
+        pick = sorted(random.sample(window, min(n, len(window))), key=lambda x: x[0])  # spread simultaneous claimers
+        (WT / "claims").mkdir(exist_ok=True)
+        recs = []
+        for _, t, cand in pick:
+            if cand:
+                t = materialize(*cand)
+            tid = t["task_id"]
+            f = WT / "claims" / f"{tid}.json"
+            if f.exists():
+                f.unlink()
+            f.write_text(json.dumps({"task_id": tid, "type": t["type"], "who": a.who, "claimed_at": now().isoformat(),
+                                     "session": session_id(), "main_commit": main_commit()}, indent=1))
+            recs.append((t, tid))
+        write_status()
+        if push_change(["claims", "tasks", "STATUS.md", "status.json", "progress.json"],
+                       f"queue: {a.who} claims {len(recs)} tasks ({recs[0][1]} ...)"):
+            return [{"claimed": tid, "type": t["type"], "params": _task_params_out(t, tid), "est_minutes": t.get("est_minutes"),
+                     "instructions": str(ROOT / "work" / "types" / f"{t['type']}.md"),
+                     "results_dir": f"results/{t['type']}/{tid}"} for t, tid in recs]
+        print("(someone claimed at the same moment; retrying the batch)", file=sys.stderr)
+        ensure_worktree()
+    return []
 
 
 def claim_one(a, quiet_empty=False):
@@ -787,6 +832,35 @@ def cmd_done(a):
     update_main(); owner_notice()
 
 
+def cmd_done_many(a):
+    """Finish several of your tasks in ONE commit, with one usage reading. --file is a JSON list of
+    {"id", "results", "items", "tokens", "notes"}. Used by scripts/markets/feeder.py for issues with nothing to read."""
+    ensure_worktree()
+    entries = json.load(open(a.file))
+    lim = limits_probe()
+    done = []
+    for e in entries:
+        c = own_claim(e["id"], a.who)
+        src = Path(e["results"]).resolve()
+        dst = WT / "results" / c["type"] / e["id"]
+        if dst.exists():
+            shutil.rmtree(dst)
+        shutil.copytree(src, dst)
+        rec = {"task_id": e["id"], "type": c["type"], "who": a.who, "claimed_at": c["claimed_at"], "done_at": now().isoformat(),
+               "session": session_id(), "main_commit": main_commit(), "items": int(e.get("items", 0)),
+               "tokens": int(e.get("tokens", 0)), "notes": e.get("notes", ""), "limits": lim}
+        (WT / "done").mkdir(exist_ok=True)
+        (WT / "done" / f"{e['id']}.json").write_text(json.dumps(rec, indent=1))
+        if (WT / "wip" / e["id"]).exists():
+            shutil.rmtree(WT / "wip" / e["id"])
+        done.append(e["id"])
+    write_status()
+    if not push_change(["results", "done", "wip", "claims", "STATUS.md", "status.json", "progress.json"],
+                       f"queue: {a.who} finished {len(done)} tasks"):
+        sys.exit("Push failed; results are still in your local directories. Retry done-many in a minute.")
+    print(f"DONE {len(done)} tasks: " + " ".join(done))
+
+
 def cmd_release(a):
     ensure_worktree()
     own_claim(a.id, a.who)
@@ -865,7 +939,7 @@ def cmd_status(a):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = p.add_subparsers(dest="cmd", required=True)
-    for name in ("check", "claim", "done", "release", "status", "calibrate", "calibrate-score", "checkpoint"):
+    for name in ("check", "claim", "done", "release", "status", "calibrate", "calibrate-score", "checkpoint", "done-many"):
         q = sp.add_parser(name)
         if name != "status":
             q.add_argument("--who", required=True)
@@ -888,11 +962,13 @@ if __name__ == "__main__":
         if name == "checkpoint":
             q.add_argument("--id", required=True)
             q.add_argument("--results", required=True)
+        if name == "done-many":
+            q.add_argument("--file", required=True, help='JSON list of {"id","results","items","tokens","notes"}')
         if name == "done":
             q.add_argument("--results", required=True)
             q.add_argument("--items", type=int, default=0)
             q.add_argument("--tokens", type=int, default=0,
                            help="total tokens this task used: the sum of the token counts its subagents reported")
     a = p.parse_args()
-    {"check": cmd_check, "claim": cmd_claim, "done": cmd_done, "release": cmd_release, "status": cmd_status,
+    {"check": cmd_check, "claim": cmd_claim, "done": cmd_done, "done-many": cmd_done_many, "release": cmd_release, "status": cmd_status,
      "calibrate": cmd_calibrate, "calibrate-score": cmd_calibrate_score, "checkpoint": cmd_checkpoint}[a.cmd](a)
