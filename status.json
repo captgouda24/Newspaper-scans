@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:57:27.999799+00:00",
+ "generated": "2026-12-06T05:01:15.248643+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 9218398,
    "held": 0,
    "pilot": 0,
-   "claimed": 13,
+   "claimed": 12,
    "stale": 0,
-   "done": 75
+   "done": 76
   }
  },
  "issues": {
   "issues": 32,
-  "pages": 148,
+  "pages": 150,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -51,7 +51,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -209,7 +209,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 3,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,7 +277,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -366,31 +366,31 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 11,
-    "pages": 27,
-    "ads": 1103,
-    "items": 3786,
-    "priced_items": 927,
+    "issues_touched": 12,
+    "pages": 29,
+    "ads": 1293,
+    "items": 4266,
+    "priced_items": 1044,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 6,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T04:33:45.949424+00:00",
    "calib": [],
-   "done": 14,
-   "items": 1103,
-   "last": "2026-12-06T04:57:27.587405+00:00",
-   "open": 6,
+   "done": 15,
+   "items": 1293,
+   "last": "2026-12-06T05:01:14.826372+00:00",
+   "open": 5,
    "by_type": {
     "ads_page": {
-     "tasks": 14,
-     "items": 1103
+     "tasks": 15,
+     "items": 1293
     }
    },
-   "done_24h": 14,
-   "done_7d": 14,
+   "done_24h": 15,
+   "done_7d": 15,
    "first": "2026-12-06T03:15:29.874433+00:00"
   },
   {
@@ -738,13 +738,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84020594_18720119e1_p03",
-   "type": "ads_page",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T04:46:23.330524+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720413e1_p01",
    "type": "ads_page",
    "who": "Nathan Nguyen",
@@ -795,6 +788,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84020594_18720119e1_p03",
+   "type": "ads_page",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T04:46:23.330524+00:00",
+   "done_at": "2026-12-06T05:01:14.826372+00:00",
+   "items": 190,
+   "tokens": 432096,
+   "usage": "",
+   "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers split by column number (7 cols: L 1-3, R 4-7), merged/renumbered by coordinator; column counts match. Validator 0 errors; 13 warnings, all ditto-style prices ('1 50') or no-item notices. p3: all advertising; agents' earnings offers recorded as priced items (wages rule); steamship rates in"
+  },
   {
    "task_id": "AP_sn84026822_18701124e1_p01",
    "type": "ads_page",
@@ -1333,17 +1337,6 @@
    "tokens": 342869,
    "usage": "",
    "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s01: 3 ads, front page; ear ad mostly hidden by folded torn flap (advertiser unknown, cut_off); printed number '3' seen top right (edition number?). s02: 13 ads; top-left torn, Crosby & Hill a001 cut_off (name from coupon); 4 death notices recorded as probably-paid classifieds; Kenna"
-  },
-  {
-   "task_id": "AP_sn85042354_19001001e1_p03",
-   "type": "ads_page",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T03:35:03.477946+00:00",
-   "done_at": "2026-12-06T03:40:05.474146+00:00",
-   "items": 40,
-   "tokens": 227550,
-   "usage": "",
-   "notes": "budget: unattended hourly run, daily limit 20; model claude-opus-5-5 medium (coordinator+2 workers); usage meter not visible in unattended run. Issue has 6 pages; task covered 3-4. s03: 35 ads, faded/low contrast esp. bottom-left and col 6 Educational cards; uncertain digits marked '?' (house numbers; New Academy prices 10/20/30/50c uncertain); 3 railroad excursion notices recorded as possible rea"
   }
  ],
  "released": [
