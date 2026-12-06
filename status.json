@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:15:30.250748+00:00",
+ "generated": "2026-12-06T03:16:54.198897+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 2931,
    "held": 0,
    "pilot": 0,
-   "claimed": 3,
+   "claimed": 2,
    "stale": 0,
-   "done": 10
+   "done": 11
   }
  },
  "issues": {
-  "issues": 6,
-  "pages": 20,
+  "issues": 7,
+  "pages": 22,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -168,14 +168,14 @@
   {
    "who": "Ame",
    "units": {
-    "issues_touched": 1,
-    "pages": 2,
-    "ads": 22,
-    "items": 36,
-    "priced_items": 9,
+    "issues_touched": 2,
+    "pages": 3,
+    "ads": 90,
+    "items": 151,
+    "priced_items": 39,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -183,22 +183,22 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 3,
-   "items": 5943,
-   "last": "2026-12-06T02:51:33.810397+00:00",
-   "open": 1,
+   "done": 4,
+   "items": 6011,
+   "last": "2026-12-06T03:16:53.357624+00:00",
+   "open": 0,
    "by_type": {
     "dun_refbook_pages": {
      "tasks": 2,
      "items": 5921
     },
     "ads_page": {
-     "tasks": 1,
-     "items": 22
+     "tasks": 2,
+     "items": 90
     }
    },
-   "done_24h": 3,
-   "done_7d": 3,
+   "done_24h": 4,
+   "done_7d": 4,
    "first": "2026-12-05T21:42:58.801741+00:00"
   },
   {
@@ -243,7 +243,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -623,13 +623,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn85042354_19050102e1_p01",
-   "type": "ads_page",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T02:51:33.810397+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn85042354_19050701e1_p01",
    "type": "ads_page",
    "who": "Noah Collins",
@@ -638,6 +631,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn85042354_19050102e1_p01",
+   "type": "ads_page",
+   "who": "Ame",
+   "claimed_at": "2026-12-06T02:51:33.810397+00:00",
+   "done_at": "2026-12-06T03:16:53.357624+00:00",
+   "items": 68,
+   "tokens": 288387,
+   "usage": "19% \u2192 21%",
+   "notes": "usage 19%->21%; budget: until queue empty/stop/usage low, fresh session after 3-4 tasks; model Claude Opus 5.5 medium effort (coordinator+2 workers). p1 front page: 0 ads, all news; bottom ~0.90-1.00 blank/damaged, top-left and bottom edges torn; 'John Brothers' Stock Will be Sold' (col1 y0.87-0.90) judged news, not recorded. p2: 68 ads; col 6 and left half of col 7 very faded, many [?], signer na"
+  },
   {
    "task_id": "AP_sn85042354_19100401e1_p03",
    "type": "ads_page",
