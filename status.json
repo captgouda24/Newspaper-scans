@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T05:20:27.780775+00:00",
+ "generated": "2026-12-06T05:25:29.940050+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 9218390,
    "held": 0,
    "pilot": 0,
-   "claimed": 10,
+   "claimed": 9,
    "stale": 0,
-   "done": 86
+   "done": 87
   }
  },
  "issues": {
-  "issues": 38,
-  "pages": 170,
+  "issues": 39,
+  "pages": 172,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -51,7 +51,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -149,7 +149,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -209,7 +209,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -336,31 +336,31 @@
   {
    "who": "David Gringras",
    "units": {
-    "issues_touched": 19,
-    "pages": 59,
-    "ads": 1914,
-    "items": 6539,
-    "priced_items": 1622,
+    "issues_touched": 20,
+    "pages": 61,
+    "ads": 2130,
+    "items": 7046,
+    "priced_items": 1726,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 9,
+    "issues_complete": 10,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T05:11:03.863368+00:00",
    "calib": [],
-   "done": 34,
-   "items": 1914,
-   "last": "2026-12-06T05:20:27.213931+00:00",
-   "open": 5,
+   "done": 35,
+   "items": 2130,
+   "last": "2026-12-06T05:25:29.328666+00:00",
+   "open": 4,
    "by_type": {
     "ads_page": {
-     "tasks": 34,
-     "items": 1914
+     "tasks": 35,
+     "items": 2130
     }
    },
-   "done_24h": 34,
-   "done_7d": 34,
+   "done_24h": 35,
+   "done_7d": 35,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -373,7 +373,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -738,13 +738,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84020594_18720315e1_p03",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T05:13:43.383859+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720312e1_p01",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -774,6 +767,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84020594_18720315e1_p03",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T05:13:43.383859+00:00",
+   "done_at": "2026-12-06T05:25:29.328666+00:00",
+   "items": 216,
+   "tokens": 450197,
+   "usage": "",
+   "notes": "s03 (89 ads): no printed page number/date; first Mason & Hamlin organ $140 possibly $110 (noted); Wells' Carbolic Tablets price illegible (null); some right-edge text in col 7 Krause/Grimshaw ads unprinted (printing fault). s04 (127 ads): printed p4 of 4, Mar 15 1872; overview x-grid offset on left so boxes taken from zoom ticks; 9 Societies lodge lines, Robinson stock quotations, auction and plan"
+  },
   {
    "task_id": "AP_sn84026837_18720422e1_p03",
    "type": "ads_page",
@@ -1312,17 +1316,6 @@
    "tokens": 310078,
    "usage": "",
    "notes": "budget: until 5-hour limit; model Claude Opus 5.5 medium effort (worker subagents per page); usage meter not reported. s07: 14 ads, mostly rail/steamboat timetables; Pinehurst tour notice spans cols 2-4, boxed on col-3 part (explains column-count warning); some faint timetable times marked [?]; Fire Alarm Stations not counted. s08: 20 ads; Garrick theatre prices blurred (price_cents null); R. A. E"
-  },
-  {
-   "task_id": "AP_sn85042354_19100701e1_p15_R",
-   "type": "ads_page",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T03:47:01.512595+00:00",
-   "done_at": "2026-12-06T03:52:11.643729+00:00",
-   "items": 71,
-   "tokens": 313015,
-   "usage": "24% \u2192 26%",
-   "notes": "usage 24%->26%. budget: until queue empty/stop/low usage, fresh session after 3-4 tasks. Model: Claude Opus (claude-opus-5-5), medium effort, one worker subagent per page. Issue has 16 pages; task covered 15-16. s15: 63 ads, column counts match; Bermuda and Quebec sections in col 7 unruled, recorded as one Quebec S. S. Co. ad; Girofle-Girofla Springs Park item recorded as possible reading notice; "
   }
  ],
  "released": [
