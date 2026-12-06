@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:48:19.948500+00:00",
+ "generated": "2026-12-06T03:49:21.083101+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 2906,
    "held": 0,
    "pilot": 0,
-   "claimed": 5,
+   "claimed": 4,
    "stale": 0,
-   "done": 33
+   "done": 34
   }
  },
  "issues": {
   "issues": 11,
-  "pages": 66,
+  "pages": 68,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -145,7 +145,7 @@
     "priced_items": 184,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -175,7 +175,7 @@
     "priced_items": 90,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 4,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -303,10 +303,10 @@
    "who": "David Gringras",
    "units": {
     "issues_touched": 6,
-    "pages": 16,
-    "ads": 145,
-    "items": 501,
-    "priced_items": 298,
+    "pages": 18,
+    "ads": 162,
+    "items": 617,
+    "priced_items": 384,
     "dun_pages": 0,
     "dun_lines": 0,
     "issues_complete": 0,
@@ -315,18 +315,18 @@
    },
    "checked": "2026-12-06T03:17:51.648572+00:00",
    "calib": [],
-   "done": 10,
-   "items": 145,
-   "last": "2026-12-06T03:45:40.233713+00:00",
-   "open": 2,
+   "done": 11,
+   "items": 162,
+   "last": "2026-12-06T03:49:20.621632+00:00",
+   "open": 1,
    "by_type": {
     "ads_page": {
-     "tasks": 10,
-     "items": 145
+     "tasks": 11,
+     "items": 162
     }
    },
-   "done_24h": 10,
-   "done_7d": 10,
+   "done_24h": 11,
+   "done_7d": 11,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -676,13 +676,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn85042354_19100401e1_p15",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T03:44:42.435731+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn85042354_19100701e1_p05",
    "type": "ads_page",
    "who": "Nathan Nguyen",
@@ -698,6 +691,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn85042354_19100401e1_p15",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T03:44:42.435731+00:00",
+   "done_at": "2026-12-06T03:49:20.621632+00:00",
+   "items": 17,
+   "tokens": 354791,
+   "usage": "",
+   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s15 = printed p13 (6 ads; Augustine Beach local possible reading notice). s16 = printed p14 (11 ads; Opera House and Garrick write-ups possible reading notices; lone Trigg signature cut a007 doubtful). FOR OWNER: 1910-04-01 issue: loc.gov lists 16 pages (params 18); seq 11 = printed "
+  },
   {
    "task_id": "AP_sn85042354_19100701e1_p15",
    "type": "ads_page",
@@ -1236,17 +1240,6 @@
    "tokens": null,
    "usage": "",
    "notes": "25 ads, 203 items (184 priced), 0 rates; no fetch failures. Union Bank of Richmond ad (thrift/charity message) has no items (validator warning). Cut-off boxes: holiday handkerchiefs (right edge, no advertiser; '$2 25' read as 225), department-store fragment (no advertiser, starts mid-ad), Goodhue & Evans box also holds top of a German National Bank ad (2 ads, bank cut off). Interpretations: 'less "
-  },
-  {
-   "task_id": "ADP006",
-   "type": "ads_transcribe",
-   "who": "Claude pilot G",
-   "claimed_at": "2026-12-05T18:10:47.470942+00:00",
-   "done_at": "2026-12-05T18:19:14.209922+00:00",
-   "items": 25,
-   "tokens": null,
-   "usage": "",
-   "notes": "25/25 crops fetched, no failures. 249 items, 125 priced, 0 rates. Multi-ad boxes: Hendersonville composite page (16 ads, one record, per-item advertiser); Raleigh column (3 ads + 2 cut fragments). Classified WANT ADS column: 32 small ads + the paper's 1c/2c/3c-a-word rate header recorded as priced items (unit other). Interpretations: prize money at fiddlers' conventions not priced; '$X and up' -> "
   }
  ],
  "released": [
