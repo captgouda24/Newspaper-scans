@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:59:03.074174+00:00",
+ "generated": "2026-12-06T18:59:18.928648+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642186,
    "held": 0,
    "pilot": 0,
-   "claimed": 13,
+   "claimed": 12,
    "stale": 0,
-   "done": 103
+   "done": 104
   }
  },
  "issues": {
-  "issues": 121,
-  "pages": 530,
+  "issues": 122,
+  "pages": 534,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -103,7 +103,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -235,7 +235,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -391,7 +391,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -490,7 +490,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 27,
+    "issues_complete": 38,
     "market_reports": 69,
     "quotes": 763
    },
@@ -518,40 +518,40 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 86,
-    "pages": 321,
+    "issues_touched": 87,
+    "pages": 325,
     "ads": 2222,
     "items": 6930,
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 86,
-    "market_reports": 199,
-    "quotes": 2222
+    "issues_complete": 81,
+    "market_reports": 201,
+    "quotes": 2242
    },
    "checked": "2026-12-06T18:33:38.139470+00:00",
    "calib": [],
-   "done": 94,
-   "items": 4444,
-   "last": "2026-12-06T18:58:59.705290+00:00",
-   "open": 2,
+   "done": 95,
+   "items": 4464,
+   "last": "2026-12-06T18:59:15.111193+00:00",
+   "open": 1,
    "by_type": {
     "market_tables": {
-     "tasks": 73,
-     "items": 2222
+     "tasks": 74,
+     "items": 2242
     },
     "ads_page": {
      "tasks": 21,
      "items": 2222
     }
    },
-   "done_24h": 94,
-   "done_7d": 94,
+   "done_24h": 95,
+   "done_7d": 95,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T18:59:02.520327+00:00",
+    "at": "2026-12-06T18:59:18.378258+00:00",
     "five_hour": {
-     "used_pct": 76.0,
+     "used_pct": 77.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
@@ -902,13 +902,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026837_18730626e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:56:11.065295+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84026822_18701124e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -1008,6 +1001,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026837_18730626e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T18:56:11.065295+00:00",
+   "done_at": "2026-12-06T18:59:15.111193+00:00",
+   "items": 20,
+   "tokens": 103094,
+   "usage": "",
+   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 2 reports/20 q on s04: McLear securities/gold (15 q; 10 blurred fractions -> null) + Brandywine Mills (5 q; wheat '1.90@ 2.0' as printed; no units). s01-s03 none (freight rates, stock shipments, colt sale in news; coal/ice ads to ads task). Usage meter not visible."
+  },
   {
    "task_id": "MT_sn84020594_18730607e1",
    "type": "market_tables",
@@ -1546,17 +1550,6 @@
    "tokens": 96688,
    "usage": "",
    "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p4 bank quotations/gold (16 q) + wholesale prices (5 q): price column printed one line above labels, matched in order (16 labels/16 prices; check alignment). Wholesale values identical to 1872-08-31 issue (Flour 7.75@10.50, Wheat 1.60, Corn Meal 72c, Corn 67c) - probably standing type. Corn"
-  },
-  {
-   "task_id": "MT_sn84020594_18721202e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T16:51:15.727105+00:00",
-   "done_at": "2026-12-06T16:55:04.813624+00:00",
-   "items": 34,
-   "tokens": 116493,
-   "usage": "",
-   "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p1 Philadelphia Markets 16 q + Cattle Market 3 q (place from dateline): wheat 'Western red 72 to 83', 'amber 85 to 95' clear but likely misprints for 172-183/185-195, kept as printed; no units printed, by convention. p4 2 reports 15 q: 1865 113 1/?, 1865 2nd 115 1/?, 10-40s 108 ?/?, Reading"
   }
  ],
  "released": [
