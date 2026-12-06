@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 23:54 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 23:55 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -20,12 +20,12 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 0 | 41 | 25156 | 0 min ago | 0% | 52% | 2026-12-08 19:00 | 0 min ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 12 | 21 | 4954 | 0 min ago |  | 86% | 2026-12-11 14:00 | 21 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 12 | 21 | 4954 | 1 min ago |  | 86% | 2026-12-11 14:00 | 21 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 2.7 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 2.8 h ago | 35% | 85% | 2026-12-07 11:00 | 2.8 h ago |
 | Nathan Nguyen | 2026-12-06 23:33 |  | 0 | 100 | 4631 | 4.8 h ago | 81% | 24% | 2026-12-09 18:00 | 4.8 h ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 7.5 h ago | 43% | 16% | 2026-12-11 16:00 | 7.5 h ago |
-| davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 15.4 h ago |  | 99% | 2026-12-09 20:00 | 15.4 h ago |
+| davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 15.5 h ago |  | 99% | 2026-12-09 20:00 | 15.5 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 16.8 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 17.3 h ago |  |  |  |  |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 17.5 h ago |  |  |  |  |
@@ -50,18 +50,18 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn84027239_18700727e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 0 min |
-| ML_sn84027239_18700720e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 0 min |
-| ML_sn83035216_18700528e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 0 min |
-| ML_sn84028385_18700525e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 0 min |
-| ML_sn84027239_18700525e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 0 min |
-| ML_sn84024207_18700224e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 0 min |
-| ML_sn85038222_18700414e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 0 min |
-| ML_sn85026309_18700525e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 0 min |
-| ML_sn84028490_18700713e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 0 min |
-| ML_sn84027352_18700818e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 0 min |
-| ML_sn84024207_18700512e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 0 min |
-| ML_sn83035174_18700119e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 0 min |
+| ML_sn84027239_18700727e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
+| ML_sn84027239_18700720e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
+| ML_sn83035216_18700528e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
+| ML_sn84028385_18700525e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
+| ML_sn84027239_18700525e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
+| ML_sn84024207_18700224e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
+| ML_sn85038222_18700414e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
+| ML_sn85026309_18700525e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
+| ML_sn84028490_18700713e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
+| ML_sn84027352_18700818e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
+| ML_sn84024207_18700512e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
+| ML_sn83035174_18700119e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 1 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 16.8 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 16.8 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 16.8 h |
@@ -77,7 +77,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
-| ML_sn84027329_18700113e1 | market_local | Ame | 2026-12-06 23:54 | 48 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local; 1 distant; usage 49%->53% (batch of 17 read issues) |
+| ML_sn84027329_18700113e1 | market_local | Ame | 2026-12-06 23:55 | 48 min |  | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; x; test |
 | ML_sn87076794_18700114e1 | market_local | Ame | 2026-12-06 23:54 | 47 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 4 regions; 2 local; 6 distant; usage 49%->53% (batch of 17 read issues) |
 | ML_sn85026309_18700112e1 | market_local | Ame | 2026-12-06 23:54 | 48 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local (Urbana, corrected by S. L. P. Stone); unclear digits marked... |
 | ML_sn84027239_18700112e1 | market_local | Ame | 2026-12-06 23:54 | 47 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; McGregor store ad, no prices; no market; usage 49%->53% (batch of 17... |
