@@ -1,0 +1,76 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn85042354_19050701_e1_s02",
+ "ad_id": "sn85042354_19050701_e1_s02_a039",
+ "lccn": "sn85042354",
+ "pub_date": "1905-07-01",
+ "page_seq": 2,
+ "bbox": [
+  0.708,
+  0.865,
+  0.84,
+  0.936
+ ],
+ "columns": [
+  6,
+  6
+ ],
+ "format": "reading_notice",
+ "section_heading": null,
+ "full_text": "$42.75 TO DENVER, COL., AND RETURN.\nAccount of the Epworth League Convention. Via. Baltimore & Ohio Railroad.\nTickets sold to Denver, Colorado Springs or Pueblo June 29th to [?] 3d inclusive, good to return until [?] 17. Payment of fifty cents at destination extends this limit to August [?].\nApply at city ticket office, 804 Market street, Wilmington, Del., or any B. & O. ticket office for tickets and full information.",
+ "found_in": "overview",
+ "legible": "partly",
+ "cut_off": false,
+ "ad_kind": "transport_travel",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Baltimore & Ohio Railroad",
+  "address_text": "city ticket office, 804 Market street, Wilmington, Del.",
+  "town": "Wilmington",
+  "state": "Del.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Payment of fifty cents at destination extends this limit",
+   "product": "ticket extension fee",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "fifty cents",
+   "price_cents": 50,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [
+  {
+   "text": "$42.75 TO DENVER, COL., AND RETURN",
+   "mode": "rail",
+   "kind": "passenger",
+   "origin": "Wilmington, Del.",
+   "destination": "Denver, Colorado Springs or Pueblo",
+   "commodity": null,
+   "rate_text": "$42.75",
+   "rate_cents": 4275,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": "sold June 29th to [?] 3d inclusive, good to return until [?] 17"
+  }
+ ],
+ "notes": "Right edge of the column torn: month names and part of 'RETURN' lost ([?]). Origin assumed from the Wilmington ticket office.",
+ "transcriber": {
+  "who": "Noah Collins",
+  "model_note": "Claude Opus 5.5, medium effort",
+  "zoom_used": true
+ }
+}

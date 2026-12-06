@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:16:59.300442+00:00",
+ "generated": "2026-12-06T03:17:39.323107+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 2930,
    "held": 0,
    "pilot": 0,
-   "claimed": 3,
+   "claimed": 2,
    "stale": 0,
-   "done": 11
+   "done": 12
   }
  },
  "issues": {
-  "issues": 7,
-  "pages": 22,
+  "issues": 8,
+  "pages": 24,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -138,11 +138,11 @@
   {
    "who": "Noah Collins",
    "units": {
-    "issues_touched": 1,
-    "pages": 2,
-    "ads": 5,
-    "items": 89,
-    "priced_items": 79,
+    "issues_touched": 2,
+    "pages": 4,
+    "ads": 66,
+    "items": 178,
+    "priced_items": 100,
     "dun_pages": 0,
     "dun_lines": 0,
     "issues_complete": 0,
@@ -151,18 +151,18 @@
    },
    "checked": "2026-12-06T03:08:49.807969+00:00",
    "calib": [],
-   "done": 1,
-   "items": 5,
-   "last": "2026-12-06T03:11:40.859823+00:00",
-   "open": 1,
+   "done": 2,
+   "items": 66,
+   "last": "2026-12-06T03:17:38.664323+00:00",
+   "open": 0,
    "by_type": {
     "ads_page": {
-     "tasks": 1,
-     "items": 5
+     "tasks": 2,
+     "items": 66
     }
    },
-   "done_24h": 1,
-   "done_7d": 1,
+   "done_24h": 2,
+   "done_7d": 2,
    "first": "2026-12-06T03:08:56.281819+00:00"
   },
   {
@@ -175,7 +175,7 @@
     "priced_items": 39,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -243,7 +243,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -628,16 +628,20 @@
    "who": "Ame",
    "claimed_at": "2026-12-06T03:16:58.898176+00:00",
    "stale": false
-  },
+  }
+ ],
+ "recent_done": [
   {
    "task_id": "AP_sn85042354_19050701e1_p01",
    "type": "ads_page",
    "who": "Noah Collins",
    "claimed_at": "2026-12-06T03:11:40.859823+00:00",
-   "stale": false
-  }
- ],
- "recent_done": [
+   "done_at": "2026-12-06T03:17:38.664323+00:00",
+   "items": 61,
+   "tokens": 280292,
+   "usage": "",
+   "notes": "budget: until 5-hour session limit. Model: Claude Opus 5.5, medium effort (subagents). Usage meter not reported. Issue has 6 pages on loc.gov; task covered 1-2. Fetcher resolved image IDs one lower than params (s01 used :1024 not :1025, s02 :1025 not :1026); s02 content checked as an inside page. Both pages torn: s01 corners torn (classifieds below col 7 likely lost, Herald supplement notice flagg"
+  },
   {
    "task_id": "AP_sn85042354_19050102e1_p01",
    "type": "ads_page",
