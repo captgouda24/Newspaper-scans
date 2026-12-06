@@ -1,0 +1,18 @@
+{
+ "type": "market_local",
+ "description": "Local market prices (top priority, owner 2026-12-06): small-town papers in Kansas, Nebraska, Iowa, Ohio and Michigan (output/region_rail_check), the issue nearest the 15th of each month, 1870-1922. First pass Jan/Apr/Jul/Oct across all papers in date order, then the other months. OCR pre-location first; most issues need no image reading.",
+ "index": "tasks/sources/index_markets_local.tsv.gz",
+ "titles": "tasks/sources/titles/ca_titles.json",
+ "id_prefix": "ML",
+ "pages_per_task": 0,
+ "est_minutes_per_page": 1,
+ "priority": -1,
+ "status": "ready",
+ "replicate_every": 20,
+ "instructions_version": "v1",
+ "n_tasks": 23316,
+ "n_issues": 23316,
+ "n_pages": 164597,
+ "n_quarterly": 7773,
+ "n_papers": 173
+}
