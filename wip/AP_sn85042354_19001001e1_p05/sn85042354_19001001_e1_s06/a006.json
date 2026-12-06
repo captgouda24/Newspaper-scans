@@ -1,0 +1,58 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn85042354_19001001_e1_s06",
+ "ad_id": "sn85042354_19001001_e1_s06_a006",
+ "lccn": "sn85042354",
+ "pub_date": "1900-10-01",
+ "page_seq": 6,
+ "bbox": [
+  0.555,
+  0.473,
+  0.678,
+  0.527
+ ],
+ "columns": [
+  5,
+  5
+ ],
+ "format": "reading_notice",
+ "section_heading": null,
+ "full_text": "$1.50 to Reading, Account Berks County Fair, Thursday, October 5, via Philadelphia and Reading Railway\nTickets good on all trains in each direction that day only. Special train 7 a. m.\nFor rates, etc., from Pennsgrove and Pennsville, see agents.",
+ "found_in": "overview",
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "transport_travel",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": "Philadelphia and Reading Railway",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [],
+ "rates": [
+  {
+   "text": "$1.50 to Reading, Account Berks County Fair",
+   "mode": "rail",
+   "kind": "passenger",
+   "origin": null,
+   "destination": "Reading",
+   "commodity": null,
+   "rate_text": "$1.50",
+   "rate_cents": 150,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": "Thursday, October 5; tickets good on all trains in each direction that day only"
+  }
+ ],
+ "notes": "Railway excursion notice set as a news item among locals; origin not printed (presumably Wilmington). round_trip inferred from 'good on all trains in each direction that day only'. Possible reading notice.",
+ "transcriber": {
+  "who": "Ame",
+  "model_note": "Claude Opus (claude-opus-5-5), medium effort",
+  "zoom_used": true
+ }
+}
