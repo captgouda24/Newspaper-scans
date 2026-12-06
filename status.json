@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T16:20:38.931271+00:00",
+ "generated": "2026-12-06T16:20:43.825506+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642253,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 38
+   "done": 39
   }
  },
  "issues": {
-  "issues": 63,
-  "pages": 294,
+  "issues": 64,
+  "pages": 298,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -103,7 +103,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -235,7 +235,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -266,7 +266,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -297,7 +297,7 @@
     "priced_items": 457,
     "dun_pages": 10,
     "dun_lines": 15125,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -377,7 +377,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -476,7 +476,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 37,
+    "issues_complete": 26,
     "market_reports": 69,
     "quotes": 763
    },
@@ -504,40 +504,40 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 30,
-    "pages": 91,
+    "issues_touched": 31,
+    "pages": 95,
     "ads": 2222,
     "items": 6930,
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 14,
-    "market_reports": 42,
-    "quotes": 483
+    "issues_complete": 21,
+    "market_reports": 47,
+    "quotes": 558
    },
    "checked": "2026-12-06T15:33:38.318441+00:00",
    "calib": [],
-   "done": 34,
-   "items": 2705,
-   "last": "2026-12-06T16:16:33.476757+00:00",
-   "open": 1,
+   "done": 35,
+   "items": 2780,
+   "last": "2026-12-06T16:20:36.282647+00:00",
+   "open": 0,
    "by_type": {
     "market_tables": {
-     "tasks": 13,
-     "items": 483
+     "tasks": 14,
+     "items": 558
     },
     "ads_page": {
      "tasks": 21,
      "items": 2222
     }
    },
-   "done_24h": 34,
-   "done_7d": 34,
+   "done_24h": 35,
+   "done_7d": 35,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T16:16:28.335541+00:00",
+    "at": "2026-12-06T16:20:39.369352+00:00",
     "five_hour": {
-     "used_pct": 17.0,
+     "used_pct": 18.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
@@ -901,13 +901,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026837_18720822e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T16:16:33.476757+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84020594_18720502e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -958,6 +951,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026837_18720822e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T16:16:33.476757+00:00",
+   "done_at": "2026-12-06T16:20:36.282647+00:00",
+   "items": 75,
+   "tokens": 121789,
+   "usage": "",
+   "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p4 5 reports 75 q, worn print: bond fractions ? with null numbers (5-20s 1862/1865/1868, 10-40s, Erie); Wheat '$1 6?', Oats '5?c' partial; The Markets left edge faded (2nd line mostly illegible, 4 line-start figures lost); Sale of Cows 22 prices for 25 head, $56.30 uncertain. p1-p3 no repor"
+  },
   {
    "task_id": "AP_sn84026837_18720501e1_p03",
    "type": "ads_page",
@@ -1496,17 +1500,6 @@
    "tokens": 265243,
    "usage": "74% \u2192 85%",
    "notes": "budget: until 5-hour limit (stopping before paid extra usage). Model: Claude Opus 5.5, medium effort, one worker per page. s01: 17 ads, counts match; Grimshaw a001 names no product (no items); unreadable digits left null (children's ticket, Royal Yeddo seat, Gavazzi admission); stand-alone Cattle Market and Commercial reports not recorded. s02: 39 ads, counts match; 4 smudged Butler book prices nu"
-  },
-  {
-   "task_id": "AP_sn84026837_18720403e1_p01",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T06:10:47.923647+00:00",
-   "done_at": "2026-12-06T06:32:39.481293+00:00",
-   "items": 53,
-   "tokens": 304252,
-   "usage": "",
-   "notes": "s01 (21 ads): front page, Wed Apr 3 1872, Vol. LXXXII No. 3; Dougherty age digit doubtful; Leffingwell balcony price '?0 cents' null; harness firm read as Wiel & Kingwalt (uncertain). s02 (32 ads): p2 by sequence; Lambson lumber list partly legible (heavy ink); weekly Delaware Gazette notice in masthead terms box left out (noted). Usage meter not read."
   }
  ],
  "released": [

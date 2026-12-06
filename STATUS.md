@@ -9,7 +9,7 @@ Generated 2026-12-06 16:20 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16481 | 0 | 0 | 3 | 0 | 19 |
-| market_tables | 2642253 | 0 | 0 | 7 | 0 | 38 |
+| market_tables | 2642253 | 0 | 0 | 6 | 0 | 39 |
 
 ## People
 
@@ -17,8 +17,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nathan Nguyen | 2026-12-06 15:33 |  | 1 | 34 | 2705 | 4 min ago | 17% | 15% | 2026-12-09 18:00 | 4 min ago |
-| Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 3 | 15 | 15524 | 28 min ago | 87% | 42% | 2026-12-08 19:00 | 28 min ago |
+| Nathan Nguyen | 2026-12-06 15:33 |  | 0 | 35 | 2780 | 0 min ago | 18% | 15% | 2026-12-09 18:00 | 0 min ago |
+| Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 3 | 15 | 15524 | 29 min ago | 87% | 42% | 2026-12-08 19:00 | 29 min ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 7.9 h ago |  | 99% | 2026-12-09 20:00 | 7.9 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 9.2 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 9.7 h ago |  |  |  |  |
@@ -46,7 +46,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| MT_sn84026837_18720822e1 | market_tables | Nathan Nguyen | 2026-12-06 16:16 | 4 min |
 | Djan1905v147p1_0187 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 59 min |
 | Djan1910v167p1_0317 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 59 min |
 | Djan1905v147p1_0177 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 59 min |
@@ -65,6 +64,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| MT_sn84026837_18720822e1 | market_tables | Nathan Nguyen | 2026-12-06 16:20 | 4 min |  | unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p4 5 reports 75 q, worn prin... |
 | AP_sn84026837_18720501e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 16:16 | 5 min |  | unattended scheduled run; Claude Opus 5.5, scan-worker subagents; each page split between two workers (ads with box centre x<0.5 / >=0.5)... |
 | MT_sn84026837_18720910e1 | market_tables | Nathan Nguyen | 2026-12-06 16:11 | 3 min |  | unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p4 FINANCIAL AND COMMERCIAL ... |
 | MT_sn84026836_18720914e1 | market_tables | Nathan Nguyen | 2026-12-06 16:08 | 5 min |  | unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p2 Philadelphia market (col ... |
@@ -89,7 +89,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | MT_sn84020594_18720110e1 | market_tables | davidgringras | 2026-12-06 07:25 | 8 min |  | budget: 5 tasks. model: Claude Opus 5.5, one worker per issue. usage meter not recorded. p4 gold 109 3/4 and 1864 5-20s 110 3/8 numerator... |
 | MT_sn84020594_18720530e1 | market_tables | davidgringras | 2026-12-06 07:24 | 8 min |  | budget: 5 tasks. model: Claude Opus 5.5, one worker per issue. usage meter not recorded. p4 stocks/gold table: 15 of 24 fractions illegib... |
 | MT_sn84026837_18720617e1 | market_tables | davidgringras | 2026-12-06 07:24 | 8 min |  | budget: 5 tasks. model: Claude Opus 5.5, one worker per issue. usage meter not recorded. p1 cotton '24?' and gold '13?' illegible (null);... |
-| MT_sn84026837_18720501e1 | market_tables | davidgringras | 2026-12-06 07:24 | 8 min |  | budget: 5 tasks. model: Claude Opus 5.5, one worker per issue. usage meter not recorded. p4 five securities figures illegible (? with nul... |
 
 ## Recently released (latest 10)
 
