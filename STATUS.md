@@ -9,13 +9,13 @@ Generated 2026-12-06 06:41 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 6 | 0 | 108 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
-| market_tables | 2642291 | 0 | 0 | 7 | 0 | 0 |
+| market_tables | 2642292 | 0 | 0 | 6 | 0 | 0 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 8 | 47 | 3639 | 1 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 7 | 47 | 3639 | 1 min ago |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 4 min ago |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 16 min ago |
 | Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 92 min ago |
@@ -27,9 +27,9 @@ Generated 2026-12-06 06:41 UTC, after the latest queue action. It updates whenev
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 9.8 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 10.0 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 12.0 h ago |
-| Claude pilot K |  |  | 0 | 1 | 25 | 12.2 h ago |
+| Claude pilot K |  |  | 0 | 1 | 25 | 12.3 h ago |
 | Claude pilot E |  |  | 0 | 4 | 100 | 12.3 h ago |
-| Claude pilot H |  |  | 0 | 2 | 50 | 12.3 h ago |
+| Claude pilot H |  |  | 0 | 2 | 50 | 12.4 h ago |
 | Claude pilot G |  |  | 0 | 2 | 50 | 12.4 h ago |
 | Claude pilot J |  |  | 0 | 1 | 25 | 12.4 h ago |
 | Claude pilot I |  |  | 0 | 1 | 25 | 12.4 h ago |
@@ -46,7 +46,6 @@ Generated 2026-12-06 06:41 UTC, after the latest queue action. It updates whenev
 | MT_sn84026836_18710908e1 | market_tables | David Gringras | 2026-12-06 06:40 | 1 min |
 | MT_sn84020594_18720413e1 | market_tables | David Gringras | 2026-12-06 06:40 | 1 min |
 | MT_sn84020594_18720207e1 | market_tables | David Gringras | 2026-12-06 06:40 | 1 min |
-| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 06:40 | 1 min |
 | MT_sn84020594_18720226e1 | market_tables | David Gringras | 2026-12-06 06:39 | 1 min |
 | MT_sn84020594_18720119e1 | market_tables | David Gringras | 2026-12-06 06:39 | 1 min |
 | MT_sn84020594_18720129e1 | market_tables | David Gringras | 2026-12-06 06:39 | 1 min |
@@ -92,6 +91,7 @@ Generated 2026-12-06 06:41 UTC, after the latest queue action. It updates whenev
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-06 06:41 | MT_sn84026836_18720109e1 | David Gringras |  |
 | 2026-12-06 06:41 | MT_sn84026836_18711117e1 | David Gringras |  |
 | 2026-12-06 06:40 | MT_sn84026822_18700804e1 | David Gringras |  |
 | 2026-12-06 06:40 | MT_sn84026822_18700203e1 | David Gringras |  |
@@ -101,4 +101,3 @@ Generated 2026-12-06 06:41 UTC, after the latest queue action. It updates whenev
 | 2026-12-06 05:17 | AP_sn84020594_18720423e1_p01 | David Gringras |  |
 | 2026-12-06 04:49 | AP_sn84020594_18720216e1_p03 | David Gringras | Released unstarted: collaborator asked to slow down and keep most usage for themselves. |
 | 2026-12-06 04:49 | AP_sn84026836_18711215e1_p01 | David Gringras | Released unstarted: collaborator asked to slow down and keep most usage for themselves. |
-| 2026-12-06 04:03 | AP_sn85042354_19100701e1_p01 | David Gringras | Released unstarted: David Gringras already did the replicate AP_sn85042354_19100701e1_p01_R, so doing this one too would defeat the hidden-duplicate check. P... |
