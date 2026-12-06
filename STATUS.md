@@ -9,7 +9,7 @@ Generated 2026-12-06 19:03 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16481 | 0 | 0 | 0 | 0 | 22 |
-| market_tables | 2642183 | 0 | 0 | 12 | 0 | 107 |
+| market_tables | 2642182 | 0 | 0 | 13 | 0 | 107 |
 
 ## People
 
@@ -17,7 +17,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nathan Nguyen | 2026-12-06 18:33 |  | 1 | 98 | 4525 | 0 min ago | 79% | 23% | 2026-12-09 18:00 | 0 min ago |
+| Nathan Nguyen | 2026-12-06 18:33 |  | 2 | 98 | 4525 | 0 min ago | 79% | 23% | 2026-12-09 18:00 | 0 min ago |
 | Benjamin Bjerkan-Wade |  |  | 5 | 0 | 0 | 12 min ago |  |  |  |  |
 | Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 16 min ago | 21% | 46% | 2026-12-08 19:00 | 16 min ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 2.6 h ago | 43% | 16% | 2026-12-11 16:00 | 2.6 h ago |
@@ -47,6 +47,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| MT_sn84026836_18730405e1 | market_tables | Nathan Nguyen | 2026-12-06 19:03 | 0 min |
 | MT_sn84020594_18730315e1 | market_tables | Nathan Nguyen | 2026-12-06 19:03 | 0 min |
 | MT_sn84026837_18730305e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:52 | 12 min |
 | MT_sn84020594_18730118e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:49 | 14 min |
