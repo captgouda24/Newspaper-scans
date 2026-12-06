@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:59:42.341100+00:00",
+ "generated": "2026-12-06T19:02:28.168296+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -26,10 +26,10 @@
    "done": 111
   },
   "market_tables": {
-   "ready": 2642183,
+   "ready": 2642184,
    "held": 0,
    "pilot": 0,
-   "claimed": 14,
+   "claimed": 13,
    "stale": 0,
    "done": 105
   }
@@ -103,7 +103,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -235,7 +235,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -280,7 +280,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -311,7 +311,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -391,7 +391,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -490,7 +490,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 36,
+    "issues_complete": 26,
     "market_reports": 69,
     "quotes": 763
    },
@@ -525,7 +525,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 84,
+    "issues_complete": 82,
     "market_reports": 204,
     "quotes": 2263
    },
@@ -534,7 +534,7 @@
    "done": 96,
    "items": 4485,
    "last": "2026-12-06T18:59:41.685895+00:00",
-   "open": 3,
+   "open": 2,
    "by_type": {
     "market_tables": {
      "tasks": 75,
@@ -913,13 +913,6 @@
    "type": "market_tables",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-06T18:59:41.685895+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "MT_sn84020594_18720826e1_R",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:59:34.635636+00:00",
    "stale": false
   },
   {
@@ -1568,6 +1561,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-06T19:02:27.587945+00:00",
+   "task_id": "MT_sn84020594_18720826e1_R",
+   "who": "Nathan Nguyen",
+   "why": "Released unworked: original done by same collaborator; not independent."
+  },
+  {
    "at": "2026-12-06T18:44:00.078417+00:00",
    "task_id": "MT_sn84026837_18721224e1_R",
    "who": "Nathan Nguyen",
@@ -1620,12 +1619,6 @@
    "task_id": "MT_sn84026822_18700203e1",
    "who": "David Gringras",
    "why": ""
-  },
-  {
-   "at": "2026-12-06T06:29:17.047357+00:00",
-   "task_id": "MT_sn84026836_18711215e1",
-   "who": "Thadeus",
-   "why": "released unstarted: new task type, not enough usage left this session to calibrate and finish"
   }
  ]
 }
