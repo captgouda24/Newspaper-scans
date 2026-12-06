@@ -6,7 +6,7 @@ Generated 2026-12-06 04:16 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 9218430 | 0 | 0 | 4 | 0 | 52 |
+| ads_page | 9218429 | 0 | 0 | 5 | 0 | 52 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 0 | 16489 | 0 | 1 | 0 | 13 |
 
@@ -14,13 +14,13 @@ Generated 2026-12-06 04:16 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 03:17 |  | 1 | 21 | 406 | 0 min ago |
+| David Gringras | 2026-12-06 03:17 |  | 2 | 21 | 406 | 0 min ago |
 | Tyler Brainard | 2026-12-06 04:15 |  | 1 | 0 | 0 | 1 min ago |
 | Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 7 min ago |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 9 min ago |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 1 | 6 | 11721 | 10 min ago |
 | Nathan Nguyen | 2026-12-06 03:34 |  | 0 | 5 | 164 | 24 min ago |
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 68 min ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 69 min ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 7.3 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 7.6 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 9.6 h ago |
@@ -40,6 +40,7 @@ Generated 2026-12-06 04:16 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| AP_sn84026822_18700407e1_p03 | ads_page | David Gringras | 2026-12-06 04:16 | 0 min |
 | AP_sn84026836_18711117e1_p01 | ads_page | Tyler Brainard | 2026-12-06 04:15 | 1 min |
 | AP_sn84026822_18700804e1_p03 | ads_page | David Gringras | 2026-12-06 04:14 | 1 min |
 | AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 7 min |
