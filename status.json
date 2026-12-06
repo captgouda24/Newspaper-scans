@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:40:11.904113+00:00",
+ "generated": "2026-12-06T03:41:00.789861+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 2914,
    "held": 0,
    "pilot": 0,
-   "claimed": 4,
+   "claimed": 3,
    "stale": 0,
-   "done": 26
+   "done": 27
   }
  },
  "issues": {
   "issues": 11,
-  "pages": 52,
+  "pages": 54,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -175,7 +175,7 @@
     "priced_items": 76,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -302,31 +302,31 @@
   {
    "who": "David Gringras",
    "units": {
-    "issues_touched": 4,
-    "pages": 9,
-    "ads": 104,
-    "items": 249,
-    "priced_items": 108,
+    "issues_touched": 5,
+    "pages": 11,
+    "ads": 120,
+    "items": 362,
+    "priced_items": 196,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T03:17:51.648572+00:00",
    "calib": [],
-   "done": 6,
-   "items": 104,
-   "last": "2026-12-06T03:36:56.622211+00:00",
-   "open": 2,
+   "done": 7,
+   "items": 120,
+   "last": "2026-12-06T03:41:00.335197+00:00",
+   "open": 1,
    "by_type": {
     "ads_page": {
-     "tasks": 6,
-     "items": 104
+     "tasks": 7,
+     "items": 120
     }
    },
-   "done_24h": 6,
-   "done_7d": 6,
+   "done_24h": 7,
+   "done_7d": 7,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -662,13 +662,6 @@
  ],
  "in_progress": [
   {
-   "task_id": "AP_sn85042354_19100701e1_p01_R",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T03:33:46.836799+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn85042354_19100701e1_p07",
    "type": "ads_page",
    "who": "Nathan Nguyen",
@@ -691,6 +684,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn85042354_19100701e1_p01_R",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T03:33:46.836799+00:00",
+   "done_at": "2026-12-06T03:41:00.335197+00:00",
+   "items": 16,
+   "tokens": 342869,
+   "usage": "",
+   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s01: 3 ads, front page; ear ad mostly hidden by folded torn flap (advertiser unknown, cut_off); printed number '3' seen top right (edition number?). s02: 13 ads; top-left torn, Crosby & Hill a001 cut_off (name from coupon); 4 death notices recorded as probably-paid classifieds; Kenna"
+  },
   {
    "task_id": "AP_sn85042354_19001001e1_p03",
    "type": "ads_page",
@@ -1229,17 +1233,6 @@
    "tokens": null,
    "usage": "",
    "notes": "25/25 crops fetched; fetch_notes flagged sn88065721_19050125 (reissued batch) - crop checked, shows the correct ad. 669 items (588 priced), 3 steamboat passenger rates. Megary full-page furniture ad alone = 356 items: lines listing several prices ('$18, $20, ... $35 to $115') give one item per price plus a final range item. Interpretations: 'half dozen' prices -> qty 6 unit each size_text 'half do"
-  },
-  {
-   "task_id": "ADP001",
-   "type": "ads_transcribe",
-   "who": "Claude pilot E",
-   "claimed_at": "2026-12-05T17:55:28.154803+00:00",
-   "done_at": "2026-12-05T18:05:09.499397+00:00",
-   "items": 25,
-   "tokens": null,
-   "usage": "",
-   "notes": "25 ads, 259 items (213 priced), 0 rates, no fetch failures. Validator >$1,000 warnings are real estate and Dort car prices, all re-checked at zoom. Cut off: p229_000 (Corner Store, only lower half of ad in box), p301_000 (dealer strip torn: '...ds & Bro., Johnston, S. C.'). Multi-ad box: p153_004 (Rosenberg reader ad + 'Creating a Demand' filler + Glenn's lines + notice fragment). Not ads: p354_00"
   }
  ],
  "released": [
