@@ -6,7 +6,7 @@ Generated 2026-12-06 03:27 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 2924 | 0 | 0 | 3 | 0 | 17 |
+| ads_page | 2924 | 0 | 0 | 2 | 0 | 18 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 1 | 16489 | 0 | 0 | 0 | 13 |
 
@@ -14,10 +14,10 @@ Generated 2026-12-06 03:27 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 03:17 |  | 1 | 2 | 64 | 0 min ago |
+| David Gringras | 2026-12-06 03:17 |  | 0 | 3 | 64 | 0 min ago |
 | Noah Collins | 2026-12-06 03:25 |  | 1 | 3 | 82 | 2 min ago |
 | Ame | 2026-12-06 02:51 | dun_refbook_pages: pass | 1 | 5 | 6030 | 5 min ago |
-| Nathan Nguyen | 2026-12-06 03:15 |  | 0 | 1 | 38 | 8 min ago |
+| Nathan Nguyen | 2026-12-06 03:15 |  | 0 | 1 | 38 | 9 min ago |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 20 min ago |
 | Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 4.5 h ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 6.5 h ago |
@@ -28,7 +28,7 @@ Generated 2026-12-06 03:27 UTC, after the latest queue action. It updates whenev
 | Claude pilot H |  |  | 0 | 2 | 50 | 9.1 h ago |
 | Claude pilot G |  |  | 0 | 2 | 50 | 9.1 h ago |
 | Claude pilot J |  |  | 0 | 1 | 25 | 9.1 h ago |
-| Claude pilot I |  |  | 0 | 1 | 25 | 9.1 h ago |
+| Claude pilot I |  |  | 0 | 1 | 25 | 9.2 h ago |
 | Claude pilot C |  |  | 0 | 2 | 50 | 9.3 h ago |
 | Claude pilot F |  |  | 0 | 2 | 50 | 9.4 h ago |
 | Claude pilot D |  |  | 0 | 2 | 50 | 9.4 h ago |
@@ -39,7 +39,6 @@ Generated 2026-12-06 03:27 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| AP_sn85042354_19100401e1_p17 | ads_page | David Gringras | 2026-12-06 03:27 | 0 min |
 | AP_sn85042354_19100101e1_p07 | ads_page | Noah Collins | 2026-12-06 03:25 | 2 min |
 | AP_sn85042354_19050102e1_p05 | ads_page | Ame | 2026-12-06 03:23 | 5 min |
 
@@ -47,6 +46,7 @@ Generated 2026-12-06 03:27 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| AP_sn85042354_19100401e1_p17 | ads_page | David Gringras | 2026-12-06 03:27 | 0 min |  | pages 17-18 do not exist: issue has only 16 pages on loc.gov (params estimated 18). No transcription done. Claude Opus 5.5. |
 | AP_sn85042354_19000702e1_p01 | ads_page | David Gringras | 2026-12-06 03:27 | 4 min |  | model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. p1: 3 ads, nearly all... |
 | AP_sn85042354_19051002e1_p01 | ads_page | David Gringras | 2026-12-06 03:23 | 5 min |  | model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read by collaborator. p1: 9... |
 | AP_sn85042354_19000702e1_p05 | ads_page | Ame | 2026-12-06 03:22 | 6 min | 21% → 22% | usage 21%->22%; budget: until queue empty/stop/usage low, fresh session after 3-4 tasks; model Claude Opus 5.5 medium effort (coordinator... |
@@ -71,7 +71,6 @@ Generated 2026-12-06 03:27 UTC, after the latest queue action. It updates whenev
 | Djan1910v167p1_0305 | dun_refbook_pages | Ame | 2026-12-05 22:02 | 10 min |  | model claude-opus-5-5 (coordinator + 20 column subagents). spot-check 10/10. 0 hard errors after fix: 0306_R_c4_s1 Harrison & Soener K 2.... |
 | Djan1905v147p1_0151 | dun_refbook_pages | Ame | 2026-12-05 21:53 | 10 min |  | model claude-opus-5-5 (coordinator + 20 column subagents). spot-check 10/10. 1 remaining hard error kept with X note: 0152_L_c4_s1 Astori... |
 | Djan1910v167p1_0315 | dun_refbook_pages | Claude worker A | 2026-12-05 20:55 | 11 min |  | 0 hard errors; 120 X notes (mostly margin symbols not in list: slanted slash, lambda shape); spot-check 10/10; 20 column workers + 1 spot... |
-| Djan1910v167p1_0319 | dun_refbook_pages | Claude (owner session) | 2026-12-05 20:41 | 7 min |  | First task done with the subagent-per-column workflow (20 workers + fix + spot-check workers). Spot-check 10/10. 1 remaining hard error i... |
 
 ## Recently released (latest 10)
 
