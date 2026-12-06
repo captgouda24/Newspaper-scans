@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:46:03.511629+00:00",
+ "generated": "2026-12-06T06:47:47.790037+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,9 +29,9 @@
    "ready": 2642293,
    "held": 0,
    "pilot": 0,
-   "claimed": 3,
+   "claimed": 2,
    "stale": 0,
-   "done": 2
+   "done": 3
   }
  },
  "issues": {
@@ -60,7 +60,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -158,7 +158,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -188,7 +188,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -218,7 +218,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -316,7 +316,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -406,34 +406,34 @@
    "who": "David Gringras",
    "units": {
     "issues_touched": 30,
-    "pages": 90,
+    "pages": 92,
     "ads": 3694,
     "items": 11897,
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 20,
-    "market_reports": 6,
-    "quotes": 68
+    "issues_complete": 16,
+    "market_reports": 10,
+    "quotes": 93
    },
    "checked": "2026-12-06T05:11:03.863368+00:00",
    "calib": [],
-   "done": 50,
-   "items": 3762,
-   "last": "2026-12-06T06:46:02.785645+00:00",
-   "open": 3,
+   "done": 51,
+   "items": 3787,
+   "last": "2026-12-06T06:47:47.097095+00:00",
+   "open": 2,
    "by_type": {
     "ads_page": {
      "tasks": 48,
      "items": 3694
     },
     "market_tables": {
-     "tasks": 2,
-     "items": 68
+     "tasks": 3,
+     "items": 93
     }
    },
-   "done_24h": 50,
-   "done_7d": 50,
+   "done_24h": 51,
+   "done_7d": 51,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -446,7 +446,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -790,13 +790,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84020594_18720226e1",
-   "type": "market_tables",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T06:39:58.887152+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720312e1_p01",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -833,6 +826,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84020594_18720226e1",
+   "type": "market_tables",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T06:39:58.887152+00:00",
+   "done_at": "2026-12-06T06:47:47.097095+00:00",
+   "items": 25,
+   "tokens": 128805,
+   "usage": "",
+   "notes": "4 reports. p4: U.S. 81 6's '11? 1/4' and Reading R.R. '?7-' have unclear digits (numbers null); gold premium 110 3/4 and 5-20s 1868 112 1/2 marked partly legible. p3 hides ad recorded with note 'also an ad'. Usage meter not read."
+  },
   {
    "task_id": "MT_sn84020594_18720119e1",
    "type": "market_tables",
@@ -1371,17 +1375,6 @@
    "tokens": 414807,
    "usage": "",
    "notes": "budget: 1 more task (2nd of session). Claude Opus 5.5, medium effort workers. s03 59 ads, s04 51 ads. Doubtful: s03 a025 State License Law letter as legal, a024 Chadwick museum as possible reading notice; excluded 'To the Public' letter, Democrats meeting call, McLear bond list, market prices. Illegible digits left null (books a041/a042, Bellak organ range top, some timetable times; s04 Hopkins co"
-  },
-  {
-   "task_id": "AP_sn84026822_18700929e1_p01",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T04:36:42.497911+00:00",
-   "done_at": "2026-12-06T04:41:16.633624+00:00",
-   "items": 24,
-   "tokens": 287422,
-   "usage": "",
-   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s01 (front, Vol IV No 196): 4 magazine notices with subscription terms as possible reading notices; Harper's line naming Boughman, Thomas & Co. left out, noted in page_notes. s02 (editorial page): 20 ads (job-office notice, 8 Special Notices, 11 New Advertisements); a few faint words"
   }
  ],
  "released": [
