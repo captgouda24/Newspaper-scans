@@ -1,0 +1,150 @@
+{
+ "tile_id": "c26_maine_r5c4",
+ "map_id": "clason1926_maine",
+ "model": "claude-opus",
+ "reading": "Legend is not cut off, but it does not match the given classes: it shows only Concrete Roads (dashed-cased line), Through Routes (heavy solid line), Other Thoroughfares (thin double line) and Road Distances in Miles. There is no Paved, Hard surfaced, Graveled or Improved symbol. No concrete roads are visible on this tile. Double-line roads are mapped to other_thoroughfare. Heavy solid Through Route lines have no matching class, so they are given surface 'unclear' and low confidence, with a note. Harrington's label is cut at the tile's left edge ('rrington'). The unlabelled dot at the far left of quadrant a (Millbridge 6 / Harrington) and roads leaving the tile (Northfield north, Jacksonville north 15, Whiting north 10, Millbridge south 5) are left out because their far endpoint is not legible. A possible short link between W. Jonesport and Jonesport, and a thin line SE from Whitneyville, are left out because they could not be resolved.",
+ "places": [
+  "Northfield",
+  "Jacksonville",
+  "Machias",
+  "Whitneyville",
+  "E. Machias",
+  "Machiasport",
+  "Jonesboro",
+  "Columbia Falls",
+  "Harrington",
+  "Addison",
+  "Indian River",
+  "Jonesport",
+  "W. Jonesport",
+  "Millbridge",
+  "Whiting",
+  "Cutler",
+  "Lubec"
+ ],
+ "edges": [
+  {
+   "a": "Northfield",
+   "b": "Machias",
+   "miles": 11,
+   "surface": "other_thoroughfare",
+   "route_marker": "192",
+   "confidence": "high"
+  },
+  {
+   "a": "Whitneyville",
+   "b": "Machias",
+   "miles": 4,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid Through Route line; no matching class in classes="
+  },
+  {
+   "a": "Machias",
+   "b": "E. Machias",
+   "miles": 4,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid Through Route line; no matching class in classes="
+  },
+  {
+   "a": "Jonesboro",
+   "b": "Whitneyville",
+   "miles": 4,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid Through Route line; no matching class in classes="
+  },
+  {
+   "a": "Columbia Falls",
+   "b": "Jonesboro",
+   "miles": 8,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid Through Route line labelled 'ATLANTIC' (highway name); no matching class in classes="
+  },
+  {
+   "a": "Harrington",
+   "b": "Columbia Falls",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": "1",
+   "confidence": "low",
+   "note": "Heavy solid Through Route line; no matching class. Harrington label is cut at the tile edge ('rrington'). No mileage visible"
+  },
+  {
+   "a": "Columbia Falls",
+   "b": "Addison",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Columbia Falls",
+   "b": "Indian River",
+   "miles": 8,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid Through Route line; no matching class in classes="
+  },
+  {
+   "a": "Indian River",
+   "b": "Jonesport",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid Through Route line; no matching class in classes="
+  },
+  {
+   "a": "Jacksonville",
+   "b": "E. Machias",
+   "miles": 2,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "E. Machias",
+   "b": "Machiasport",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Dot is assumed to be Machiasport because it sits just above the end of the label. No mileage visible"
+  },
+  {
+   "a": "E. Machias",
+   "b": "Whiting",
+   "miles": 10,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid Through Route line; no matching class in classes="
+  },
+  {
+   "a": "Whiting",
+   "b": "Lubec",
+   "miles": 12,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid Through Route line; no matching class in classes="
+  },
+  {
+   "a": "E. Machias",
+   "b": "Cutler",
+   "miles": 13,
+   "surface": "other_thoroughfare",
+   "route_marker": "188",
+   "confidence": "low",
+   "note": "The '1' of the mileage 13 is faint"
+  }
+ ]
+}
