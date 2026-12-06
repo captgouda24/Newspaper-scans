@@ -6,7 +6,7 @@ Generated 2026-12-06 03:58 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 2901 | 0 | 0 | 2 | 0 | 41 |
+| ads_page | 2900 | 0 | 0 | 3 | 0 | 41 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 1 | 16489 | 0 | 0 | 0 | 13 |
 
@@ -14,10 +14,10 @@ Generated 2026-12-06 03:58 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 03:17 |  | 1 | 14 | 268 | 0 min ago |
-| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 0 | 9 | 6179 | 1 min ago |
+| David Gringras | 2026-12-06 03:17 |  | 2 | 14 | 268 | 0 min ago |
+| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 0 | 9 | 6179 | 2 min ago |
 | Noah Collins | 2026-12-06 03:47 |  | 1 | 7 | 206 | 4 min ago |
-| Nathan Nguyen | 2026-12-06 03:34 |  | 0 | 5 | 164 | 6 min ago |
+| Nathan Nguyen | 2026-12-06 03:34 |  | 0 | 5 | 164 | 7 min ago |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 51 min ago |
 | Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 5.0 h ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 7.0 h ago |
@@ -26,7 +26,7 @@ Generated 2026-12-06 03:58 UTC, after the latest queue action. It updates whenev
 | Claude pilot K |  |  | 0 | 1 | 25 | 9.5 h ago |
 | Claude pilot E |  |  | 0 | 4 | 100 | 9.6 h ago |
 | Claude pilot H |  |  | 0 | 2 | 50 | 9.6 h ago |
-| Claude pilot G |  |  | 0 | 2 | 50 | 9.6 h ago |
+| Claude pilot G |  |  | 0 | 2 | 50 | 9.7 h ago |
 | Claude pilot J |  |  | 0 | 1 | 25 | 9.7 h ago |
 | Claude pilot I |  |  | 0 | 1 | 25 | 9.7 h ago |
 | Claude pilot C |  |  | 0 | 2 | 50 | 9.8 h ago |
@@ -39,6 +39,7 @@ Generated 2026-12-06 03:58 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| AP_sn85042354_19150101e1_p01 | ads_page | David Gringras | 2026-12-06 03:58 | 0 min |
 | AP_sn85042354_19150101e1_p07 | ads_page | David Gringras | 2026-12-06 03:56 | 2 min |
 | AP_sn85042354_19100101e1_p03 | ads_page | Noah Collins | 2026-12-06 03:54 | 4 min |
 
