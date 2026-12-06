@@ -6,7 +6,7 @@ Generated 2026-12-06 05:17 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 9218393 | 0 | 0 | 9 | 0 | 84 |
+| ads_page | 9218392 | 0 | 0 | 10 | 0 | 84 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 0 | 16489 | 0 | 1 | 0 | 13 |
 
@@ -14,12 +14,12 @@ Generated 2026-12-06 05:17 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 4 | 32 | 1776 | 2 min ago |
-| Nathan Nguyen | 2026-12-06 04:33 |  | 0 | 20 | 2130 | 8 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 5 | 32 | 1776 | 0 min ago |
+| Nathan Nguyen | 2026-12-06 04:33 |  | 0 | 20 | 2130 | 9 min ago |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 31 min ago |
 | Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 36 min ago |
-| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 68 min ago |
-| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 70 min ago |
+| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 69 min ago |
+| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 71 min ago |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 2.2 h ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 8.4 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 8.6 h ago |
@@ -32,7 +32,7 @@ Generated 2026-12-06 05:17 UTC, after the latest queue action. It updates whenev
 | Claude pilot I |  |  | 0 | 1 | 25 | 11.0 h ago |
 | Claude pilot C |  |  | 0 | 2 | 50 | 11.1 h ago |
 | Claude pilot F |  |  | 0 | 2 | 50 | 11.2 h ago |
-| Claude pilot D |  |  | 0 | 2 | 50 | 11.2 h ago |
+| Claude pilot D |  |  | 0 | 2 | 50 | 11.3 h ago |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 11.6 h ago |
 | Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 11.9 h ago |
 
@@ -40,6 +40,7 @@ Generated 2026-12-06 05:17 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| AP_sn84020594_18720325e1_p03 | ads_page | David Gringras | 2026-12-06 05:17 | 0 min |
 | AP_sn84020594_18720315e1_p03 | ads_page | David Gringras | 2026-12-06 05:13 | 4 min |
 | AP_sn84026837_18720422e1_p03 | ads_page | David Gringras | 2026-12-06 05:13 | 4 min |
 | AP_sn84026837_18720422e1_p01 | ads_page | David Gringras | 2026-12-06 05:13 | 4 min |
@@ -48,7 +49,7 @@ Generated 2026-12-06 05:17 UTC, after the latest queue action. It updates whenev
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 37 min |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 37 min |
 | AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 40 min |
-| AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 68 min |
+| AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 69 min |
 | Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 69 min |
 
 ## Recently finished (latest 25)
