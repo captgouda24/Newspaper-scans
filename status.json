@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T02:21:58.297946+00:00",
+ "generated": "2026-12-06T02:25:18.780406+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -18,15 +18,32 @@
    "done": 13
   },
   "ads_page": {
-   "ready": 2943,
+   "ready": 2942,
    "held": 0,
    "pilot": 0,
-   "claimed": 1,
+   "claimed": 2,
    "stale": 0,
    "done": 0
   }
  },
  "people": [
+  {
+   "who": "Ame",
+   "checked": "2026-12-05T21:39:32.387332+00:00",
+   "calib": [
+    "dun_refbook_pages: pass"
+   ],
+   "done": 2,
+   "items": 5921,
+   "last": "2026-12-06T02:21:57.785773+00:00",
+   "open": 1,
+   "by_type": {
+    "dun_refbook_pages": {
+     "tasks": 2,
+     "items": 5921
+    }
+   }
+  },
   {
    "who": "Jack Whitcomb",
    "checked": "2026-12-05T22:48:36.972645+00:00",
@@ -36,7 +53,13 @@
    "done": 6,
    "items": 11721,
    "last": "2026-12-05T23:00:35.500330+00:00",
-   "open": 0
+   "open": 0,
+   "by_type": {
+    "dun_refbook_pages": {
+     "tasks": 6,
+     "items": 11721
+    }
+   }
   },
   {
    "who": "Claude pilot B",
@@ -45,7 +68,45 @@
    "done": 1,
    "items": 25,
    "last": "2026-12-05T17:44:15.720955+00:00",
-   "open": 0
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 1,
+     "items": 25
+    }
+   }
+  },
+  {
+   "who": "Claude pilot A",
+   "checked": "2026-12-05T17:10:22.544331+00:00",
+   "calib": [],
+   "done": 1,
+   "items": 25,
+   "last": "2026-12-05T17:25:45.057022+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 1,
+     "items": 25
+    }
+   }
+  },
+  {
+   "who": "Patrick Zhao",
+   "checked": "2026-12-05T22:51:55.947788+00:00",
+   "calib": [
+    "dun_refbook_pages: pass"
+   ],
+   "done": 2,
+   "items": 5933,
+   "last": "2026-12-06T02:25:18.516160+00:00",
+   "open": 1,
+   "by_type": {
+    "dun_refbook_pages": {
+     "tasks": 2,
+     "items": 5933
+    }
+   }
   },
   {
    "who": "Claude (owner session)",
@@ -56,18 +117,13 @@
    "done": 2,
    "items": 4761,
    "last": "2026-12-05T20:41:38.116523+00:00",
-   "open": 0
-  },
-  {
-   "who": "Ame",
-   "checked": "2026-12-05T21:39:32.387332+00:00",
-   "calib": [
-    "dun_refbook_pages: pass"
-   ],
-   "done": 2,
-   "items": 5921,
-   "last": "2026-12-06T02:21:57.785773+00:00",
-   "open": 1
+   "open": 0,
+   "by_type": {
+    "dun_refbook_pages": {
+     "tasks": 2,
+     "items": 4761
+    }
+   }
   },
   {
    "who": "Claude worker A",
@@ -78,63 +134,13 @@
    "done": 1,
    "items": 2859,
    "last": "2026-12-05T20:55:44.275138+00:00",
-   "open": 0
-  },
-  {
-   "who": "Patrick Zhao",
-   "checked": "2026-12-05T22:51:55.947788+00:00",
-   "calib": [
-    "dun_refbook_pages: pass"
-   ],
-   "done": 2,
-   "items": 5933,
-   "last": "2026-12-05T23:14:54.259086+00:00",
-   "open": 0
-  },
-  {
-   "who": "Claude pilot A",
-   "checked": "2026-12-05T17:10:22.544331+00:00",
-   "calib": [],
-   "done": 1,
-   "items": 25,
-   "last": "2026-12-05T17:25:45.057022+00:00",
-   "open": 0
-  },
-  {
-   "who": "Claude pilot D",
-   "checked": "",
-   "calib": [],
-   "done": 2,
-   "items": 50,
-   "last": "2026-12-05T18:02:34.377855+00:00",
-   "open": 0
-  },
-  {
-   "who": "Claude pilot I",
-   "checked": "",
-   "calib": [],
-   "done": 1,
-   "items": 25,
-   "last": "2026-12-05T18:18:47.115161+00:00",
-   "open": 0
-  },
-  {
-   "who": "Claude pilot E",
-   "checked": "",
-   "calib": [],
-   "done": 4,
-   "items": 100,
-   "last": "2026-12-05T18:20:18.162786+00:00",
-   "open": 0
-  },
-  {
-   "who": "Claude pilot F",
-   "checked": "",
-   "calib": [],
-   "done": 2,
-   "items": 50,
-   "last": "2026-12-05T18:02:52.938815+00:00",
-   "open": 0
+   "open": 0,
+   "by_type": {
+    "dun_refbook_pages": {
+     "tasks": 1,
+     "items": 2859
+    }
+   }
   },
   {
    "who": "Claude pilot J",
@@ -143,43 +149,43 @@
    "done": 1,
    "items": 25,
    "last": "2026-12-05T18:18:55.195944+00:00",
-   "open": 0
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 1,
+     "items": 25
+    }
+   }
   },
   {
-   "who": "Claude pilot G",
+   "who": "Claude pilot E",
+   "checked": "",
+   "calib": [],
+   "done": 4,
+   "items": 100,
+   "last": "2026-12-05T18:20:18.162786+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 4,
+     "items": 100
+    }
+   }
+  },
+  {
+   "who": "Claude pilot F",
    "checked": "",
    "calib": [],
    "done": 2,
    "items": 50,
-   "last": "2026-12-05T18:19:14.209922+00:00",
-   "open": 0
-  },
-  {
-   "who": "Claude pilot H",
-   "checked": "",
-   "calib": [],
-   "done": 2,
-   "items": 50,
-   "last": "2026-12-05T18:20:07.447072+00:00",
-   "open": 0
-  },
-  {
-   "who": "Claude pilot C",
-   "checked": "",
-   "calib": [],
-   "done": 2,
-   "items": 50,
-   "last": "2026-12-05T18:10:26.655447+00:00",
-   "open": 0
-  },
-  {
-   "who": "Claude pilot K",
-   "checked": "",
-   "calib": [],
-   "done": 1,
-   "items": 25,
-   "last": "2026-12-05T18:26:04.946246+00:00",
-   "open": 0
+   "last": "2026-12-05T18:02:52.938815+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 2,
+     "items": 50
+    }
+   }
   },
   {
    "who": "Claude pilot L",
@@ -188,7 +194,103 @@
    "done": 1,
    "items": 25,
    "last": "2026-12-05T18:38:50.565515+00:00",
-   "open": 0
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 1,
+     "items": 25
+    }
+   }
+  },
+  {
+   "who": "Claude pilot G",
+   "checked": "",
+   "calib": [],
+   "done": 2,
+   "items": 50,
+   "last": "2026-12-05T18:19:14.209922+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 2,
+     "items": 50
+    }
+   }
+  },
+  {
+   "who": "Claude pilot H",
+   "checked": "",
+   "calib": [],
+   "done": 2,
+   "items": 50,
+   "last": "2026-12-05T18:20:07.447072+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 2,
+     "items": 50
+    }
+   }
+  },
+  {
+   "who": "Claude pilot I",
+   "checked": "",
+   "calib": [],
+   "done": 1,
+   "items": 25,
+   "last": "2026-12-05T18:18:47.115161+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 1,
+     "items": 25
+    }
+   }
+  },
+  {
+   "who": "Claude pilot C",
+   "checked": "",
+   "calib": [],
+   "done": 2,
+   "items": 50,
+   "last": "2026-12-05T18:10:26.655447+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 2,
+     "items": 50
+    }
+   }
+  },
+  {
+   "who": "Claude pilot K",
+   "checked": "",
+   "calib": [],
+   "done": 1,
+   "items": 25,
+   "last": "2026-12-05T18:26:04.946246+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 1,
+     "items": 25
+    }
+   }
+  },
+  {
+   "who": "Claude pilot D",
+   "checked": "",
+   "calib": [],
+   "done": 2,
+   "items": 50,
+   "last": "2026-12-05T18:02:34.377855+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 2,
+     "items": 50
+    }
+   }
   }
  ],
  "in_progress": [
@@ -197,6 +299,13 @@
    "type": "ads_page",
    "who": "Ame",
    "claimed_at": "2026-12-06T02:21:57.785773+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "AP_sn85042354_19000702e1_p03",
+   "type": "ads_page",
+   "who": "Patrick Zhao",
+   "claimed_at": "2026-12-06T02:25:18.516160+00:00",
    "stale": false
   }
  ],
