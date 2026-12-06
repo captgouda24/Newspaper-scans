@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:27:41.490058+00:00",
+ "generated": "2026-12-06T06:28:26.053619+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,9 +21,9 @@
    "ready": 9218373,
    "held": 0,
    "pilot": 0,
-   "claimed": 10,
+   "claimed": 9,
    "stale": 0,
-   "done": 103
+   "done": 104
   },
   "market_tables": {
    "ready": 2642297,
@@ -35,8 +35,8 @@
   }
  },
  "issues": {
-  "issues": 45,
-  "pages": 204,
+  "issues": 46,
+  "pages": 206,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -60,7 +60,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 3,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -215,12 +215,12 @@
    "units": {
     "issues_touched": 26,
     "pages": 78,
-    "ads": 3379,
-    "items": 10587,
+    "ads": 3382,
+    "items": 10595,
     "priced_items": 2599,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 14,
     "market_reports": 0,
     "quotes": 0
    },
@@ -245,12 +245,12 @@
    "units": {
     "issues_touched": 4,
     "pages": 8,
-    "ads": 342,
-    "items": 1150,
-    "priced_items": 316,
+    "ads": 343,
+    "items": 1151,
+    "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -316,7 +316,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 12,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -371,12 +371,12 @@
    "units": {
     "issues_touched": 6,
     "pages": 16,
-    "ads": 233,
-    "items": 640,
+    "ads": 234,
+    "items": 641,
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -405,31 +405,31 @@
   {
    "who": "Thadeus",
    "units": {
-    "issues_touched": 4,
-    "pages": 8,
-    "ads": 476,
-    "items": 1666,
-    "priced_items": 491,
+    "issues_touched": 5,
+    "pages": 10,
+    "ads": 519,
+    "items": 1858,
+    "priced_items": 514,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T05:46:05.568145+00:00",
    "calib": [],
-   "done": 4,
-   "items": 476,
-   "last": "2026-12-06T06:27:36.475031+00:00",
-   "open": 2,
+   "done": 5,
+   "items": 521,
+   "last": "2026-12-06T06:28:20.916267+00:00",
+   "open": 1,
    "by_type": {
     "ads_page": {
-     "tasks": 4,
-     "items": 476
+     "tasks": 5,
+     "items": 521
     }
    },
-   "done_24h": 4,
-   "done_7d": 4,
+   "done_24h": 5,
+   "done_7d": 5,
    "first": "2026-12-06T05:47:41.433392+00:00"
   },
   {
@@ -442,7 +442,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -814,13 +814,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84026837_18720501e1_p01",
-   "type": "ads_page",
-   "who": "Thadeus",
-   "claimed_at": "2026-12-06T06:17:58.014802+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026837_18720520e1_p03",
    "type": "ads_page",
    "who": "David Gringras",
@@ -850,6 +843,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84026837_18720501e1_p01",
+   "type": "ads_page",
+   "who": "Thadeus",
+   "claimed_at": "2026-12-06T06:17:58.014802+00:00",
+   "done_at": "2026-12-06T06:28:20.916267+00:00",
+   "items": 45,
+   "tokens": 254731,
+   "usage": "",
+   "notes": "x"
+  },
   {
    "task_id": "AP_sn84020594_18720511e1_p01",
    "type": "ads_page",
@@ -1388,17 +1392,6 @@
    "tokens": 397388,
    "usage": "",
    "notes": "budget: 1 task (trial). Model Claude Opus 5.5, medium effort workers. s01 56 ads, s02 59 ads. Fold/torn margin on s01: a few prices left null with [?]. s02: blurred digits null (Mystic Water, Bethesda Water, 2 book prices); Chicago fire relief appeal recorded as display/other (judgement call). Large real-estate prices verified at zoom. Usage meter not reported."
-  },
-  {
-   "task_id": "AP_sn84026822_18700804e1_p03",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T04:14:48.718981+00:00",
-   "done_at": "2026-12-06T04:26:34.154880+00:00",
-   "items": 116,
-   "tokens": 402468,
-   "usage": "",
-   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. No printed page no./date in running head. s03: 58 ads; prices printed with space for decimal ('14 95') recorded as dollars.cents (validator warns, checked); 12 'Publishers' Department' notices recorded, flagged as possibly paper's own terms; 4 doubtful reading notices; Trustee's Sale"
   }
  ],
  "released": [
