@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:40:53.673434+00:00",
+ "generated": "2026-12-06T06:41:01.124018+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -26,10 +26,10 @@
    "done": 108
   },
   "market_tables": {
-   "ready": 2642290,
+   "ready": 2642291,
    "held": 0,
    "pilot": 0,
-   "claimed": 8,
+   "claimed": 7,
    "stale": 0,
    "done": 0
   }
@@ -60,7 +60,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -158,7 +158,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -218,7 +218,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -248,7 +248,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -412,7 +412,7 @@
     "priced_items": 2723,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 16,
+    "issues_complete": 11,
     "market_reports": 0,
     "quotes": 0
    },
@@ -421,7 +421,7 @@
    "done": 47,
    "items": 3639,
    "last": "2026-12-06T06:40:29.797376+00:00",
-   "open": 9,
+   "open": 8,
    "by_type": {
     "ads_page": {
      "tasks": 47,
@@ -442,7 +442,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 14,
     "market_reports": 0,
     "quotes": 0
    },
@@ -846,13 +846,6 @@
    "type": "market_tables",
    "who": "David Gringras",
    "claimed_at": "2026-12-06T06:40:29.797376+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "MT_sn84026836_18711117e1",
-   "type": "market_tables",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T06:40:18.023924+00:00",
    "stale": false
   },
   {
@@ -1424,6 +1417,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-06T06:41:00.475910+00:00",
+   "task_id": "MT_sn84026836_18711117e1",
+   "who": "David Gringras",
+   "why": ""
+  },
+  {
    "at": "2026-12-06T06:40:53.043353+00:00",
    "task_id": "MT_sn84026822_18700804e1",
    "who": "David Gringras",
@@ -1476,12 +1475,6 @@
    "task_id": "AP_sn85042354_19100701e1_p01",
    "who": "David Gringras",
    "why": "Released unstarted: David Gringras already did the replicate AP_sn85042354_19100701e1_p01_R, so doing this one too would defeat the hidden-duplicate check. Please hand to someone else."
-  },
-  {
-   "at": "2026-12-06T02:21:47.568070+00:00",
-   "task_id": "Djan1905v147p1_0155",
-   "who": "Ame",
-   "why": "Released unstarted: collaborator hit the 5-hour usage limit. For the record, Ame's earlier tasks Djan1905v147p1_0151 and Djan1910v167p1_0305 together took weekly usage 4%->17% (about 6.5% per task, including calibration)."
   }
  ]
 }
