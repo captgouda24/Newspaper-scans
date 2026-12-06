@@ -9,7 +9,7 @@ Generated 2026-12-06 16:45 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16481 | 0 | 0 | 3 | 0 | 19 |
-| market_tables | 2642238 | 0 | 0 | 6 | 0 | 54 |
+| market_tables | 2642237 | 0 | 0 | 7 | 0 | 54 |
 
 ## People
 
@@ -17,11 +17,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nathan Nguyen | 2026-12-06 16:33 |  | 0 | 45 | 3068 | 0 min ago | 28% | 17% | 2026-12-09 18:00 | 0 min ago |
+| Nathan Nguyen | 2026-12-06 16:33 |  | 1 | 45 | 3068 | 0 min ago | 28% | 17% | 2026-12-09 18:00 | 0 min ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 20 min ago | 43% | 16% | 2026-12-11 16:00 | 20 min ago |
 | Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 3 | 15 | 15524 | 53 min ago | 87% | 42% | 2026-12-08 19:00 | 53 min ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 8.3 h ago |  | 99% | 2026-12-09 20:00 | 8.3 h ago |
-| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 9.6 h ago |  |  |  |  |
+| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 9.7 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 10.1 h ago |  |  |  |  |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 10.3 h ago |  |  |  |  |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 12.0 h ago |  |  |  |  |
@@ -46,10 +46,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| MT_sn84026837_18720928e1 | market_tables | Nathan Nguyen | 2026-12-06 16:45 | 0 min |
 | Djan1905v147p1_0187 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 84 min |
 | Djan1910v167p1_0317 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 84 min |
 | Djan1905v147p1_0177 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 84 min |
-| MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 9.6 h |
+| MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 9.7 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 9.7 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 9.7 h |
 | MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 9.7 h |
