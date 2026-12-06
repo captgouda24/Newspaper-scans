@@ -19,7 +19,8 @@ def fetch(url, fn, tries=6):
             time.sleep(5 * 2 ** k)
 def hf_file(path):
     from huggingface_hub import hf_hub_download
-    return hf_hub_download("captgouda24/newspaper-ads-data", path, repo_type="dataset", token="dummy")
+    # the dataset is public: download anonymously (a dummy token would be rejected outside the owner's proxy)
+    return hf_hub_download("captgouda24/newspaper-ads-data", path, repo_type="dataset", token=False)
 if cmd == "prepare":
     os.makedirs(d, exist_ok=True); spec = row.input_spec; files = []
     if spec.startswith("hf:"):
