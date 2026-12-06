@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T16:28:15.495505+00:00",
+ "generated": "2026-12-06T16:32:01.338565+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642244,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 47
+   "done": 48
   }
  },
  "issues": {
-  "issues": 71,
-  "pages": 326,
+  "issues": 72,
+  "pages": 330,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -103,7 +103,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -235,7 +235,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -391,7 +391,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -490,7 +490,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 29,
+    "issues_complete": 37,
     "market_reports": 69,
     "quotes": 763
    },
@@ -518,40 +518,40 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 34,
-    "pages": 107,
+    "issues_touched": 35,
+    "pages": 111,
     "ads": 2222,
     "items": 6930,
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 27,
-    "market_reports": 53,
-    "quotes": 634
+    "issues_complete": 19,
+    "market_reports": 55,
+    "quotes": 655
    },
    "checked": "2026-12-06T15:33:38.318441+00:00",
    "calib": [],
-   "done": 38,
-   "items": 2856,
-   "last": "2026-12-06T16:28:14.889649+00:00",
-   "open": 1,
+   "done": 39,
+   "items": 2877,
+   "last": "2026-12-06T16:31:57.144434+00:00",
+   "open": 0,
    "by_type": {
     "market_tables": {
-     "tasks": 17,
-     "items": 634
+     "tasks": 18,
+     "items": 655
     },
     "ads_page": {
      "tasks": 21,
      "items": 2222
     }
    },
-   "done_24h": 38,
-   "done_7d": 38,
+   "done_24h": 39,
+   "done_7d": 39,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T16:28:09.417456+00:00",
+    "at": "2026-12-06T16:32:00.493375+00:00",
     "five_hour": {
-     "used_pct": 21.0,
+     "used_pct": 22.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
@@ -894,13 +894,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026837_18720831e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T16:28:14.889649+00:00",
-   "stale": false
-  },
-  {
    "task_id": "Djan1910v167p1_0317",
    "type": "dun_refbook_pages",
    "who": "Ame",
@@ -972,6 +965,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026837_18720831e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T16:28:14.889649+00:00",
+   "done_at": "2026-12-06T16:31:57.144434+00:00",
+   "items": 21,
+   "tokens": 99168,
+   "usage": "",
+   "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p4 Financial and Commercial (16 q) very faded: 11 null numbers; prices printed ~half a line above labels, matched in order (check alignment); only New 5s 111 1/2 and Delaware State Bonds 100 clear; US 6s 116 partly. Wholesale Prices (5 q): Flour 7.75@10.50, Wheat 1.60, Corn Meal 72c, Corn 6"
+  },
   {
    "task_id": "MT_sn84026837_18720813e1",
    "type": "market_tables",
@@ -1510,17 +1514,6 @@
    "tokens": 139363,
    "usage": "",
    "notes": "4 reports: p2 City Markets (prose, 34 rows), p2 Wood and Oysters (doubtful news item, 3 rows), p3 Financial and Commercial (securities/gold, 24), p3 Wilmington Markets (15); pp1, 4 none. Chickens '75c to $1.75' recorded as 75-175 cents so both ends share a unit (validator warning). Damaged figures null: two bank-stock first digits, 10-40s fraction numerator, flour low '$6 5?'. Units not printed fo"
-  },
-  {
-   "task_id": "MT_sn84020594_18720315e1",
-   "type": "market_tables",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T06:48:03.510342+00:00",
-   "done_at": "2026-12-06T06:51:16.194652+00:00",
-   "items": 31,
-   "tokens": 125843,
-   "usage": "",
-   "notes": "4 reports. p4 P. Worrall hides ad (standing 'Prices for November', out of date for March) recorded 'also an ad'; fat price reads 5 1/4, could be 5 1/2 (partly). p1 pork '13 @13 1/4' no unit printed. Usage meter about 20% plan-wide (as read by the collaborator, other sessions running)."
   }
  ],
  "released": [
