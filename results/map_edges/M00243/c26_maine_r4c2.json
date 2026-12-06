@@ -1,0 +1,424 @@
+{
+ "tile_id": "c26_maine_r4c2",
+ "map_id": "clason1926_maine",
+ "model": "claude-opus",
+ "reading": "Legend shows only Concrete Roads, Through Routes (heavy solid), Other Thoroughfares (double line), and mileage. No concrete seen on tile. Through Routes has no matching class in the given list, so those edges are surface 'unclear' and low confidence. Double lines -> other_thoroughfare. Single thin lines treated as rivers/streams and excluded.",
+ "places": [
+  "The Forks",
+  "Lake Moxie",
+  "Troutdale",
+  "Carritunk",
+  "Deadwater",
+  "Shirley Mills",
+  "Greenville",
+  "Monson",
+  "Onawa",
+  "Sebec Lake",
+  "Bowerbank",
+  "Brownville Jct.",
+  "Brownville",
+  "Sebec",
+  "Milo",
+  "Abbot Village",
+  "Guilford",
+  "Sangerville",
+  "Dover-Foxcroft",
+  "Charleston",
+  "Mayfield",
+  "Parkman",
+  "Bingham",
+  "Solon",
+  "N. New Portland",
+  "N. Anson",
+  "Brighton",
+  "Cambridge",
+  "Harmony",
+  "Athens",
+  "E Madison",
+  "St. Albans",
+  "Hartland",
+  "Silvers Mills",
+  "Garland",
+  "Dexter",
+  "Ripley",
+  "E. Corinth",
+  "Corinna",
+  "Palmyra",
+  "Newport",
+  "Stetson",
+  "Kenduskeag",
+  "Levant",
+  "Etna"
+ ],
+ "edges": [
+  {
+   "a": "The Forks",
+   "b": "Carritunk",
+   "miles": 8,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' line; legend class not among given classes"
+  },
+  {
+   "a": "Carritunk",
+   "b": "Bingham",
+   "miles": 15,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' line; legend class not among given classes"
+  },
+  {
+   "a": "Bingham",
+   "b": "Solon",
+   "miles": 8,
+   "surface": "unclear",
+   "route_marker": "20",
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' line; legend class not among given classes"
+  },
+  {
+   "a": "Solon",
+   "b": "N. Anson",
+   "miles": 8,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' line; legend class not among given classes"
+  },
+  {
+   "a": "Greenville",
+   "b": "Shirley Mills",
+   "miles": 6,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' line; legend class not among given classes; Shirley Mills dot on short spur off the trail"
+  },
+  {
+   "a": "Shirley Mills",
+   "b": "Monson",
+   "miles": 8,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' line; legend class not among given classes; Moosehead Trail"
+  },
+  {
+   "a": "Monson",
+   "b": "Abbot Village",
+   "miles": 8,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' line; legend class not among given classes; Moosehead Trail"
+  },
+  {
+   "a": "Abbot Village",
+   "b": "Guilford",
+   "miles": 4,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' line; legend class not among given classes"
+  },
+  {
+   "a": "Guilford",
+   "b": "Sangerville",
+   "miles": 1,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' line; legend class not among given classes"
+  },
+  {
+   "a": "Sangerville",
+   "b": "Dover-Foxcroft",
+   "miles": 8,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' line; legend class not among given classes"
+  },
+  {
+   "a": "Dover-Foxcroft",
+   "b": "Charleston",
+   "miles": 11,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' line; legend class not among given classes"
+  },
+  {
+   "a": "Dover-Foxcroft",
+   "b": "Silvers Mills",
+   "miles": 10,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' line; legend class not among given classes"
+  },
+  {
+   "a": "Silvers Mills",
+   "b": "Dexter",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' line; legend class not among given classes; '5' read from '5TR.' label, uncertain"
+  },
+  {
+   "a": "Dexter",
+   "b": "Corinna",
+   "miles": 8,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' line; legend class not among given classes; Moosehead Trail"
+  },
+  {
+   "a": "Corinna",
+   "b": "Newport",
+   "miles": 7,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' line; legend class not among given classes; Moosehead Trail"
+  },
+  {
+   "a": "Charleston",
+   "b": "E. Corinth",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' line; legend class not among given classes"
+  },
+  {
+   "a": "E. Corinth",
+   "b": "Kenduskeag",
+   "miles": 8,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' line; legend class not among given classes"
+  },
+  {
+   "a": "Newport",
+   "b": "Etna",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": "15",
+   "confidence": "low",
+   "note": "heavy solid 'Through Routes' line; legend class not among given classes; numbers 3 and 5 along segment, unclear which span; Etna at tile edge"
+  },
+  {
+   "a": "Newport",
+   "b": "Stetson",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy line from Newport ~3 to unnamed junction, then double line 6 to Stetson; total not printed"
+  },
+  {
+   "a": "The Forks",
+   "b": "Lake Moxie",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bingham",
+   "b": "Mayfield",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "10 printed west of an unnamed junction, 3 east of it; total not printed"
+  },
+  {
+   "a": "Mayfield",
+   "b": "Brighton",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via unnamed junction; 3 and 4 printed on parts"
+  },
+  {
+   "a": "Brighton",
+   "b": "Athens",
+   "miles": 9,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Athens",
+   "b": "Harmony",
+   "miles": 9,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Harmony",
+   "b": "Cambridge",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cambridge",
+   "b": "Parkman",
+   "miles": 8,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cambridge",
+   "b": "St. Albans",
+   "miles": 10,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "N. New Portland",
+   "b": "N. Anson",
+   "miles": 12,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "St. Albans",
+   "b": "Hartland",
+   "miles": 3,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ripley",
+   "b": "St. Albans",
+   "miles": 7,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ripley",
+   "b": "Dexter",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dexter",
+   "b": "Garland",
+   "miles": 8,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Palmyra",
+   "b": "Newport",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kenduskeag",
+   "b": "Levant",
+   "miles": 4,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Parkman",
+   "b": "Guilford",
+   "miles": 3,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mayfield",
+   "b": "Abbot Village",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "12 on line from Mayfield to tangled junctions west of Abbot Village; path and total uncertain"
+  },
+  {
+   "a": "Monson",
+   "b": "Sebec Lake",
+   "miles": 9,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dover-Foxcroft",
+   "b": "Milo",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": "154",
+   "confidence": "high",
+   "note": "two '7' labels on parts either side of unnamed junction with Sebec road; total not printed"
+  },
+  {
+   "a": "Sebec",
+   "b": "Dover-Foxcroft",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "5 from Sebec to unnamed junction, then joins route 154 road"
+  },
+  {
+   "a": "Milo",
+   "b": "Brownville",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Brownville",
+   "b": "Brownville Jct.",
+   "miles": 4,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Iron Works",
+   "b": "Brownville",
+   "miles": 13,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Iron Works name cut off at top edge; outer double line bypasses Brownville Jct."
+  },
+  {
+   "a": "Sangerville",
+   "b": "Silvers Mills",
+   "miles": 8,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  }
+ ]
+}
