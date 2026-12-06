@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T16:45:29.350195+00:00",
+ "generated": "2026-12-06T16:47:58.244843+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642237,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 54
+   "done": 55
   }
  },
  "issues": {
-  "issues": 77,
-  "pages": 350,
+  "issues": 78,
+  "pages": 354,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -280,7 +280,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -311,7 +311,7 @@
     "priced_items": 457,
     "dun_pages": 10,
     "dun_lines": 15125,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -391,7 +391,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -490,7 +490,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 34,
+    "issues_complete": 26,
     "market_reports": 69,
     "quotes": 763
    },
@@ -518,40 +518,40 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 41,
-    "pages": 135,
+    "issues_touched": 42,
+    "pages": 139,
     "ads": 2222,
     "items": 6930,
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 26,
-    "market_reports": 74,
-    "quotes": 846
+    "issues_complete": 33,
+    "market_reports": 75,
+    "quotes": 867
    },
    "checked": "2026-12-06T16:33:44.529169+00:00",
    "calib": [],
-   "done": 45,
-   "items": 3068,
-   "last": "2026-12-06T16:45:28.669826+00:00",
-   "open": 1,
+   "done": 46,
+   "items": 3089,
+   "last": "2026-12-06T16:47:54.367580+00:00",
+   "open": 0,
    "by_type": {
     "market_tables": {
-     "tasks": 24,
-     "items": 846
+     "tasks": 25,
+     "items": 867
     },
     "ads_page": {
      "tasks": 21,
      "items": 2222
     }
    },
-   "done_24h": 45,
-   "done_7d": 45,
+   "done_24h": 46,
+   "done_7d": 46,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T16:45:23.354843+00:00",
+    "at": "2026-12-06T16:47:57.594593+00:00",
     "five_hour": {
-     "used_pct": 28.0,
+     "used_pct": 29.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
@@ -915,13 +915,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026837_18720928e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T16:45:28.669826+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84020594_18720502e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -972,6 +965,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026837_18720928e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T16:45:28.669826+00:00",
+   "done_at": "2026-12-06T16:47:54.367580+00:00",
+   "items": 21,
+   "tokens": 102437,
+   "usage": "",
+   "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p4 securities + wholesale 21 q: left margin blotched, 8 rows commodity 'unknown' (probable labels in notes only); 113 ?/4, 56 ?/4, 36 ?/8 null; several fractions partly. p1-p3 no reports."
+  },
   {
    "task_id": "MT_sn84020594_18721003e1",
    "type": "market_tables",
@@ -1510,17 +1514,6 @@
    "tokens": 116584,
    "usage": "",
    "notes": "3 reports: p1 Philadelphia Commercial (8 rows), p1 John McLear & Son bond-exchange ad (6 rows, 'also an ad'), p4 Financial and Commercial bank quotations (17 rows); pp2-3 none. Null: ad's 1867 figure printed '1281.0' (misplaced decimal); p4 5-20s 1864 and U.S. Currency 6's each have a broken middle digit. Usage meter about 20% plan-wide (as read by the collaborator, other sessions running)."
-  },
-  {
-   "task_id": "MT_sn84026822_18700804e1",
-   "type": "market_tables",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T06:53:47.047149+00:00",
-   "done_at": "2026-12-06T06:58:41.863218+00:00",
-   "items": 57,
-   "tokens": 128482,
-   "usage": "",
-   "notes": "3 reports, all p3 Financial and Commercial column (Domestic, Philadelphia, Baltimore markets); pp1, 2, 4 none. Philadelphia superfine flour '$ 50@5 75' with lower dollar figure missing: both null, partly legible. p4 bank ad bond offer 'at 85 and interest' noted in page_notes, not recorded. Usage meter about 20% plan-wide (as read by the collaborator, other sessions running)."
   }
  ],
  "released": [
