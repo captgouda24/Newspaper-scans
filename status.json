@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:20:15.034752+00:00",
+ "generated": "2026-12-06T18:21:55.610952+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642213,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 80
+   "done": 81
   }
  },
  "issues": {
-  "issues": 100,
-  "pages": 442,
+  "issues": 101,
+  "pages": 446,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -103,7 +103,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -235,7 +235,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -280,7 +280,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -391,7 +391,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -490,7 +490,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 37,
+    "issues_complete": 27,
     "market_reports": 69,
     "quotes": 763
    },
@@ -518,40 +518,40 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 64,
-    "pages": 231,
+    "issues_touched": 65,
+    "pages": 235,
     "ads": 2222,
     "items": 6930,
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 51,
-    "market_reports": 142,
-    "quotes": 1600
+    "issues_complete": 63,
+    "market_reports": 144,
+    "quotes": 1635
    },
    "checked": "2026-12-06T17:33:40.885245+00:00",
    "calib": [],
-   "done": 71,
-   "items": 3822,
-   "last": "2026-12-06T18:20:14.462061+00:00",
-   "open": 1,
+   "done": 72,
+   "items": 3857,
+   "last": "2026-12-06T18:21:52.342644+00:00",
+   "open": 0,
    "by_type": {
     "market_tables": {
-     "tasks": 50,
-     "items": 1600
+     "tasks": 51,
+     "items": 1635
     },
     "ads_page": {
      "tasks": 21,
      "items": 2222
     }
    },
-   "done_24h": 71,
-   "done_7d": 71,
+   "done_24h": 72,
+   "done_7d": 72,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T18:20:09.470604+00:00",
+    "at": "2026-12-06T18:21:55.077843+00:00",
     "five_hour": {
-     "used_pct": 52.0,
+     "used_pct": 53.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
@@ -648,7 +648,7 @@
      "items": 100
     }
    },
-   "done_24h": 1,
+   "done_24h": 0,
    "done_7d": 4,
    "first": "2026-12-05T17:46:29.788817+00:00",
    "limits": null
@@ -908,13 +908,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026837_18730108e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:20:14.462061+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720207e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -972,6 +965,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026837_18730108e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T18:20:14.462061+00:00",
+   "done_at": "2026-12-06T18:21:52.342644+00:00",
+   "items": 35,
+   "tokens": 97765,
+   "usage": "",
+   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 2 reports/35 quotations on s04: Financial and Commercial gold/bonds (16 q; partly: 5-20s 1864, 10-40s, Currency 6s, Erie, US 6s year, UP first digit) + 'The Markets' local produce/meat paragraph (19 q; no money unit printed -> cents assumed, per_unit mostly null). s01-s03 none. Usage meter not visible."
+  },
   {
    "task_id": "MT_sn84020594_18730306e1",
    "type": "market_tables",
@@ -1510,17 +1514,6 @@
    "tokens": 106296,
    "usage": "",
    "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p1 Philadelphia Markets 9 q: paper prints commas as decimal points ('$14@14,25'); price_text kept as printed, numbers decimal; causes the 6 validator warnings (noted per row). 'Gold 14' recorded as printed; whiskey 92 cents assumed. p4 Stocks, Gold &c (Robinson & Co.) 24 q: gold line printe"
-  },
-  {
-   "task_id": "Djan1905v147p1_0175",
-   "type": "dun_refbook_pages",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T15:21:08.823543+00:00",
-   "done_at": "2026-12-06T15:52:10.914798+00:00",
-   "items": 3122,
-   "tokens": 324335,
-   "usage": "40% \u2192 42%",
-   "notes": "usage 40%->42% (reading includes part of next task's workers); budget: until usage 80%; model Opus 5.5 low effort, scan-worker per page side; spot-check 10/10; 3 F| lines had an extra empty field, removed (no readings changed); all 4 pages are CHICAGO (verified on overviews: running heads Sam-CHICAGO..CHICAGO-Ste, no other headings), so 31 crop first lines written as ? or (continued from previous "
   }
  ],
  "released": [
