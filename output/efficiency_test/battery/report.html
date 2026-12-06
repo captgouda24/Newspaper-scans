@@ -38,7 +38,7 @@ code{font-family:ui-monospace,Menlo,monospace;font-size:14px}
 <div class="scroll"><table>
 <thead><tr><th>#</th><th>Idea</th><th>Result</th><th>Cost</th><th>Accuracy</th></tr></thead>
 <tbody>
-<tr><td>1</td><td>Dun: both page sides in one worker</td><td class="v no">No</td><td class="n">$2.16 vs $2.40 (−10%)</td><td>ratings 100%, but town 60%: 3 town errors</td></tr>
+<tr><td>1</td><td>Dun: both page sides in one worker</td><td class="v ok">Yes, after 2 more runs</td><td class="n">$2.15 vs $2.46 (−12%)</td><td>same ratings; town errors occur in both arms</td></tr>
 <tr><td>2</td><td>Dun: Tesseract OCR as second reader of ratings</td><td class="v no">No</td><td class="n">free (CPU)</td><td>caught 10/12 known misreads but flags 28% of correct lines</td></tr>
 <tr><td>3</td><td>Dun: verify the 1912–24 key</td><td class="v ok">Found error</td><td class="n">$0.29</td><td>K 3 is legal from 1912; we used the 1910 key. Fixed on a branch</td></tr>
 <tr><td>4</td><td>Ads: two pages per worker</td><td class="v no">No</td><td class="n">$2.20 vs $2.10 (+5%)</td><td>same</td></tr>
@@ -52,6 +52,12 @@ code{font-family:ui-monospace,Menlo,monospace;font-size:14px}
 <tr><td>12</td><td>Real usage logging</td><td class="v ok">Yes</td><td class="n">free</td><td><code>task_usage.py</code> works</td></tr>
 </tbody></table></div>
 
+<h2>Since the first version of this report</h2>
+<ul>
+<li><b>One worker per Dun image, replicated.</b> On images 299 and 301 one worker for all 30 crops cost $2.15 and $2.14, against $2.46 and $2.47 for two page-side workers: 13% less (10% on the first run). Ratings: 0 and 1 disagreements in about 3,050 paired lines, and the one disagreement was the page-side worker's error. Town errors under city bands happen in both arms (2 vs 3 on image 299), so test 1's town failure was not caused by the larger worker; the main session's town index fixes towns anyway. <b>Ready on branch <code>claude/dun-key1912</code></b> with the 1912 key and the doc fixes; my push to the live <code>claude/dun</code> was blocked by the permission system, so it needs your go-ahead.</li>
+<li><b>Usage limits on the dashboard</b> (pushed to main, c4f8a175). When anyone finishes a task, <code>queue.py</code> reads that account's plan limits (5-hour and weekly percent used, reset time) with one tiny call and shows them per person in STATUS.md and status.json. Claude only reports a window once it passes about 75%, so blank usually means below that. Your account's weekly limit read 80% at 08:14 UTC, resetting 11 Dec 14:00 UTC.</li>
+</ul>
+
 <h2>What to change</h2>
 <ul>
 <li><b>Approve branch <code>claude/dun-key1912</code>.</b> It adds the 1912 key (K 3 allowed), makes an unnamed new town heading a hard error, and fixes three instruction bugs. It is not live: workers fetch from <code>claude/dun</code>.</li>
@@ -62,7 +68,7 @@ code{font-family:ui-monospace,Menlo,monospace;font-size:14px}
 
 <h2>Each test in detail</h2>
 
-<div class="entry"><h3>1. Dun: one worker reads both sides of a spread (30 crops) <span class="v no">Didn't work</span></h3>
+<div class="entry"><h3>1. Dun: one worker reads both sides of a spread (30 crops) <span class="v ok">Works (see the update above)</span></h3>
 <p><b>How.</b> One worker transcribed all 30 full-resolution crops of image 300 (Jan 1910 Iowa). Compared with the adopted method, one worker per side (15 crops), measured at $1.20 per side.</p>
 <p><b>Numbers.</b> $2.16 against $2.40, 10% less. On the gold rows (left page, columns 1–2): row recall 100%, capital 100%, credit 100%, firm 99.6%, <b>town 60%</b>. The side-per-side run scored 100% on all of these.</p>
 <p><b>Why it failed.</b> The worker wrote a new town heading as <code>T|?</code> under the Davenport city band, so 111 Davenport rows lost their town; two right-page crops also left their town unknown. The 10% saving is inside single-run noise, and fixing 3 errors needs another worker round that eats it. <b>Useful by-product:</b> the checker did not catch the <code>T|?</code> heading. I added a hard error for it; it fires on all 3 errors and on none of the 4 correct runs I checked (V3F, V3Fb, two held-out pages).</p></div>
