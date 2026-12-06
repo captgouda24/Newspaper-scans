@@ -6,7 +6,7 @@ Generated 2026-12-06 04:57 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 9218402 | 0 | 0 | 10 | 0 | 74 |
+| ads_page | 9218401 | 0 | 0 | 11 | 0 | 74 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 0 | 16489 | 0 | 1 | 0 | 13 |
 
@@ -14,13 +14,13 @@ Generated 2026-12-06 04:57 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Nathan Nguyen | 2026-12-06 04:33 |  | 3 | 13 | 1040 | 0 min ago |
+| Nathan Nguyen | 2026-12-06 04:33 |  | 4 | 13 | 1040 | 0 min ago |
 | David Gringras | 2026-12-06 03:17 |  | 2 | 29 | 1346 | 8 min ago |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 10 min ago |
 | Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 15 min ago |
 | Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 48 min ago |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 50 min ago |
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 109 min ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 110 min ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 8.0 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 8.3 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 10.3 h ago |
@@ -40,6 +40,7 @@ Generated 2026-12-06 04:57 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| AP_sn84020594_18720403e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 04:57 | 0 min |
 | AP_sn84026822_18700609e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 04:57 | 0 min |
 | AP_sn84026822_18700929e1_p03 | ads_page | David Gringras | 2026-12-06 04:48 | 8 min |
 | AP_sn84026822_18701124e1_p01 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 11 min |
