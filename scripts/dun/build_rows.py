@@ -106,6 +106,10 @@ for f in files:
                         town = prev_col_last or town; county, pop, bank = towninfo.get((state, town), ("", "", ""))
                     saw_t = True; continue
                 town = p[1].strip(); county, pop, bank = towninfo.get((state, town), ("", "", "")); saw_t = True; continue
+            if p[1].strip() in ("?", ""):
+                # a new town heading with no name would silently mislabel every row below it (2026-12-06 whole-spread test)
+                errors.append(f"{f.name}:{n}: town check: new town heading with no town name; read the heading (if a full-width "
+                              f"city heading is cut off in this crop, take the name from the neighbouring columns' crops)")
             town, county, pop, bank = p[1].strip(), p[2].strip(), p[4].strip().replace(",", ""), p[5].strip()
             towninfo[(state, town)] = (county, pop, bank); saw_t = True
             if pop and not pop.isdigit(): errors.append(f"{f.name}:{n}: population not numeric: {pop}")
@@ -117,10 +121,11 @@ for f in files:
         first_f = False; line += 1
         if not firm: errors.append(f"{f.name}:{n}: empty firm name")
         lo, hi, grade, flag = decode(cap, cred)
-        # The key file's k1910 rows are verified on the 1910 edition only (1924: limited column). The hand-checked 1920
-        # held-out page prints "K 3", which k1910 forbids, so for editions after 1912 a credit code outside the key is a
-        # warning (kept in check_flag and the report), not a hard error that would push workers to "correct" it.
-        if flag and flag == "credit_not_allowed_for_capital" and a.edition[:4] > "1912":
+        # Keys are verified (IA "mercantileagency<year>dunr" leaf n1) for 1910 and 1912-14, 1916-20; the 1911 and 1915 keys are
+        # hidden by bookplates and 1921-24 were not seen (1924: limited column only). In unverified years a credit code outside
+        # the key is a warning (kept in check_flag and the report), not a hard error that would push workers to "correct" it.
+        # (Until 2026-12-06 k1910 was applied to 1912-24 too; it forbids K 3, which the 1912+ keys allow.)
+        if flag and flag == "credit_not_allowed_for_capital" and a.edition[:4] in ("1911", "1915", "1921", "1922", "1923", "1924"):
             problems.append(f"{f.name}:{n}: WARNING {flag} (key not verified for {a.edition[:4]}): {firm} | {cap} {cred}")
         elif flag: errors.append(f"{f.name}:{n}: {flag}: {firm} | {cap} {cred}")
         rows.append(dict(edition_date=a.edition, loc_id=a.loc_id, image=int(img), side=side, column=int(col), segment=int(seg), line=line,

@@ -1,6 +1,7 @@
 # Task type `dun_refbook_pages` (status: OPEN)
 
 Version 2026-12-06: one worker per page side, full-resolution crops, and a town check in `build_rows.py`. Output format unchanged.
+Version 2026-12-06b: key k1912 (1912–1924 editions allow `K 3`), and an unnamed new town heading is a hard error.
 
 Transcribe every firm line from a block of Dun Reference Book pages (Library of Congress scans, 1900–1924) into rows.
 
@@ -131,7 +132,8 @@ Worker brief (dispatch with `model: "opus"`, `effort: "low"`; fill in the angle 
   - every crop starts with `T|`;
   - populations are numeric;
   - capital codes are valid;
-  - each credit code is one the 1910 key allows for that capital code (for example, `K 2` is impossible);
+  - each credit code is one the edition's key allows for that capital code (for example, `K 2` is impossible; `K 3` is allowed from 1912 on but not in 1910);
+  - no new town heading is left without a name (`T|?|...` without `cont` is an error);
   - no firm names are empty.
 - No segment has fewer than 20 rows unless it really is short (the end of a page or a state, or a map). The report lists such segments; look at each one again.
 - Spot-check 10 random rows against the full-resolution crop and record the result in `--notes`, e.g. "spot-check 10/10" or "9/10, fixed".
@@ -141,7 +143,7 @@ Worker brief (dispatch with `model: "opus"`, `effort: "low"`; fill in the angle 
 
 `edition_date, loc_id, image, side, column, segment, line, state, town, county, town_population_if_given, banking_note, margin_trade_symbol, firm_name, line_of_trade, capital_rating_code, credit_rating_code, divided_liability_d, worth_low_usd, worth_high_usd, credit_grade, notes, check_flag`
 
-- `worth_low_usd`, `worth_high_usd`, `credit_grade` (high, good, fair or limited) and `key_id` are decoded from `data/dun/keys_ratings.csv` according to the edition year. The keys were read from the 1900, 1905 and 1910 editions. The codes you type are what matter; decoding can be redone later.
+- `worth_low_usd`, `worth_high_usd`, `credit_grade` (high, good, fair or limited) and `key_id` are decoded from `data/dun/keys_ratings.csv` according to the edition year. The keys were read from the 1900, 1905, 1910 and 1912–1920 editions (k1912 differs from k1910 only in allowing `K 3`; the 1911 and 1915 keys are hidden by bookplates, and 1921–24 were not seen, so in those years an off-key credit code is a warning, not an error). The codes you type are what matter; decoding can be redone later.
 - `page` (the printed page number) is not in the schema, because the microfilm images are numbered, not paged. The page is recoverable from `image` and `side`.
 
 ## Expected effort
