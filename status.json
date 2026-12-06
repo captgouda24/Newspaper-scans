@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T23:34:26.494313+00:00",
+ "generated": "2026-12-06T23:34:30.274530+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 23260,
+   "ready": 23261,
    "held": 0,
    "pilot": 0,
-   "claimed": 32,
+   "claimed": 31,
    "stale": 0,
    "done": 25
   },
@@ -208,7 +208,7 @@
    "done": 21,
    "items": 4954,
    "last": "2026-12-06T23:33:55.037285+00:00",
-   "open": 15,
+   "open": 14,
    "by_type": {
     "market_local": {
      "tasks": 19,
@@ -240,7 +240,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -271,7 +271,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 6,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -316,7 +316,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -347,7 +347,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -431,7 +431,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -577,7 +577,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 29,
+    "issues_complete": 38,
     "market_reports": 69,
     "quotes": 763
    },
@@ -612,7 +612,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 94,
+    "issues_complete": 83,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1156,13 +1156,6 @@
    "type": "market_local",
    "who": "Claude (owner session)",
    "claimed_at": "2026-12-06T23:30:51.107221+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84028385_18700413e1",
-   "type": "market_local",
-   "who": "Claude (owner session)",
-   "claimed_at": "2026-12-06T23:30:51.103788+00:00",
    "stale": false
   },
   {
@@ -1839,6 +1832,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-06T23:34:29.383820+00:00",
+   "task_id": "ML_sn84028385_18700413e1",
+   "who": "Claude (owner session)",
+   "why": "feeder stopped before reading"
+  },
+  {
    "at": "2026-12-06T23:34:25.728662+00:00",
    "task_id": "ML_sn84028490_18700713e1",
    "who": "Claude (owner session)",
@@ -1889,12 +1888,6 @@
   {
    "at": "2026-12-06T22:56:35.890681+00:00",
    "task_id": "ML_sn82016419_18700114e1",
-   "who": "Claude (owner session)",
-   "why": "owner test of prelocate_batch; left for a collaborator"
-  },
-  {
-   "at": "2026-12-06T22:56:32.094309+00:00",
-   "task_id": "ML_sn84028385_18700112e1",
    "who": "Claude (owner session)",
    "why": "owner test of prelocate_batch; left for a collaborator"
   }
