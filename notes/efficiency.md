@@ -269,3 +269,67 @@ It will be built on this branch first and tested against the 8-page `ads_page` t
 
 **Measurement.** Redo this table against hand gold, not the max run, on about 60 ads stratified by length (short, medium, long price lists) and year. This costs about 3 runs × 60 ads, roughly 1.5M tokens at low and medium, plus about an hour of owner checking.
 The question it answers: at what ad length does the Opus-low omission rate pass, say, 2%? That threshold becomes the routing rule.
+
+## 15. Test results: split transcription and mechanical fixes (2026-12-06)
+
+**Setup.** Six pilot ads from 1900–1922, holding 151 items and 133 prices. They range from a 77-item Hecht's price list to a 5-item real-estate notice. The reference is the pilot's own records (Opus, run by a different session). It is not hand gold.
+
+Every arm ran as one subagent at the default effort on the same crops. Usage was summed over every API call in each transcript (`scripts/efficiency/agent_usage.py`). All files are in `output/efficiency_test/`.
+
+| Arm | What it does | API calls | Cache writes | Cache reads | Output | API-list-price equivalent |
+|---|---|---|---|---|---|---|
+| A | Current method: one crop per turn, one file per ad, full v2 schema | 24 | 135k | 2.37M | 16.8k | **$1.49** |
+| A2 | A plus mechanical fixes: all crops opened in one turn, one output file | 7 | 128k | 0.55M | 29.2k | **$1.33** (−11%) |
+| B | Lean image pass: full_text and flags only | 6 | 115k | 0.42M | 10.6k | **$0.87** (−42%) |
+| C | Text-only pass on B's text (no images) | 7 | 36k | 0.51M | 11.9k | **$0.52** |
+| B + C | Split transcription | | | | | **$1.39** (−7%) |
+
+**What it shows:**
+- **The subagent's reported "tokens" is its final context size, not its usage.** A reported 135k, but it read 2.4M cached tokens over 24 calls. Section 12's reading was right.
+- **Most of the cost is content entering the context** (images and the instruction file, at cache-write rates), then output. Re-reading the cache is cheap per token.
+  - So the mechanical fixes cut calls by 70% and cache reads by 77%, but saved only 11%. A2 also wrote nearly twice as much output: it laid its single file out over several lines, then rewrote it as one record per line.
+  - Section 3's guess of 2–3× from mechanical fixes was **too optimistic**. Expect 10–20%.
+- **The lean image pass is 42% cheaper than the full-schema pass.** The text pass adds a large fixed overhead: the subagent's context before any ad, plus the 10 KB instruction file. Its output is only about $0.24 for 6 ads.
+  - Unbatched, the split saves only 7%.
+  - Batched, with one text-pass session over ~100 ads, the overhead spreads out. The split would then cost roughly $1.10–1.15 per 6 ads, about **25% below today (est.)**.
+  - Its main advantage stands either way: the rules can be re-run without the images.
+- **Accuracy.**
+  - On five of the six ads, every arm got every price the reference has.
+  - On the 77-item ad:
+    - A had 3 extra and 2 missing against the reference (reading differences);
+    - A2 missed 3;
+    - C missed 13.
+  - All 13 of C's misses are a rule difference, not lost text. The lean pass's `full_text` holds every one of those lines. One shared price covers several named goods ("Cuff Buttons, Stick Pins, ... go at 19c"). The reference gave each product its own priced item; C recorded the price once. This is the OPEN rule in `ads_pilot_interpretations.md` (worker D against worker F).
+  - So the lean pass loses no prices here, and the text pass follows whichever rule it is given. That rule must be settled in v3.
+  - The reading differences on the long ad (A and A2 against the reference) were not checked against the image.
+- **Caveats.** One run per arm. Differences under about 15% are within run-to-run noise, and 6 ads is a small sample.
+
+**Done on this branch:**
+- `queue.py done --tokens`;
+- a draft "mechanics" section and a "very large ads" procedure in `work/types/ads_page.md` (not on main);
+- the two scripts.
+
+## 16. Very large ads
+
+**The case.** The 356-item ad is M. Megary & Son Co., a full-page furniture ad in the *Evening Journal* (Wilmington), 20 Dec 1915. The pilot worker needed about 30 zooms in a single context to read it.
+
+**Detecting them.** The truncated OCR hint in the params is useless here (correlation 0.22 with item count). Ad area works better (correlation 0.47).
+
+| Ad area (share of page) | Ads | Mean priced items | Ads with 40+ priced items |
+|---|---|---|---|
+| under 0.10 | 341 | 3.7 | 1 |
+| 0.10–0.25 | 117 | 8.4 | 3 |
+| 0.25 or more | 42 | 33.4 | 9 |
+
+Taking ads of a quarter of the page or more catches 9 of the 13 big ads while flagging 8% of all ads.
+- The model can also flag them in the inventory, because size is obvious on the overview. Spotting them isn't the hard part.
+- The real risk is that one context reading 300 lines starts dropping items, which is the omission pattern in section 14.
+- A count of prices in the full ALTO OCR of the box would probably detect them better. Not yet measured.
+
+**Proposed handling** (draft in `ads_page.md`):
+1. Split the ad into horizontal bands of about 20–40 price lines, one zoom each.
+2. Give each band to its own fresh worker. A line belongs to the band that contains its centre.
+3. Join the bands into one record.
+4. Re-read any band where the count of prices in the text and in the image differ.
+
+Banding doesn't need more usage per item. Each worker's context stays small, which also cuts cache reads. It does need the coordinator to plan for it, which the "big" flag in the inventory provides.

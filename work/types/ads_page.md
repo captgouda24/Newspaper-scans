@@ -45,6 +45,20 @@ Go back to the overview. For each column, count the ads whose box starts in that
 ### E. Page summary
 Write `page.json` (schema below), with how many tiles and zooms you looked at.
 
+## Mechanics that save usage (v2.1 draft on branch claude/efficiency; output unchanged)
+- **Open images in batches.** Open all tiles of one column, or one row, in a single turn with parallel reads, rather than one image per turn. Every turn re-sends the whole conversation.
+- **Write records in batches.** Write all records for a page (or for one column of a busy page) with one script call that creates the `aNNN.json` files. Don't make one tool call per ad. The file layout stays the same, so the validator is unchanged.
+- **Record cost.** Pass `--tokens <sum of the token counts your subagents reported>` to `queue.py done`.
+- **Very large ads.** A single ad taking more than about a quarter of the page, or showing more than about 40 prices, is handled in chunks; see "Very large ads" below.
+
+## Very large ads (draft)
+Full-page price lists are where items get dropped: omissions rise with ad length (`notes/efficiency.md`, section 14). For such an ad:
+1. In the inventory, mark it `big` with a rough count of its price lines.
+2. Split its box into horizontal bands, each up to about 2000 native px tall and holding roughly 20-40 price lines. Use one zoom per band.
+3. Transcribe each band as its own unit, using a fresh subagent for each band if the page uses subagents. A price line belongs to the band that contains the centre of that line, which is the same rule as tile cores.
+4. Join the bands' text in reading order into the ad's single record (`full_text` and items), and say in `notes` how many bands there were.
+5. Check: count the price-like strings in the joined `full_text` and in the image's price columns. Re-read any band where the counts differ.
+
 ## What counts as an ad (one record each)
 Record every paid notice on the page. Use `format` for the physical form and `ad_kind` for the business.
 - `display`: an ad set apart by rules, display type or a cut. Includes full-page ads, railroad timetables and schedules, theatre programmes, and the paper's own ads for job printing or subscriptions.
