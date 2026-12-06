@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T15:56:26.677552+00:00",
+ "generated": "2026-12-06T15:56:32.054194+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -26,10 +26,10 @@
    "done": 110
   },
   "market_tables": {
-   "ready": 2642259,
+   "ready": 2642258,
    "held": 0,
    "pilot": 0,
-   "claimed": 6,
+   "claimed": 7,
    "stale": 0,
    "done": 33
   }
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -297,7 +297,7 @@
     "priced_items": 457,
     "dun_pages": 10,
     "dun_lines": 15125,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -377,7 +377,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -511,7 +511,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 22,
+    "issues_complete": 21,
     "market_reports": 24,
     "quotes": 328
    },
@@ -519,8 +519,8 @@
    "calib": [],
    "done": 28,
    "items": 2458,
-   "last": "2026-12-06T15:56:22.981667+00:00",
-   "open": 0,
+   "last": "2026-12-06T15:56:31.300298+00:00",
+   "open": 1,
    "by_type": {
     "ads_page": {
      "tasks": 20,
@@ -858,6 +858,13 @@
   }
  ],
  "in_progress": [
+  {
+   "task_id": "MT_sn84026837_18720607e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T15:56:31.300298+00:00",
+   "stale": false
+  },
   {
    "task_id": "MT_sn84026822_18700203e1",
    "type": "market_tables",
