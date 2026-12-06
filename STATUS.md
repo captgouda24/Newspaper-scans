@@ -1,12 +1,12 @@
 # Queue status
 
-Generated 2026-12-06 03:34 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 03:35 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 2918 | 0 | 0 | 4 | 0 | 22 |
+| ads_page | 2917 | 0 | 0 | 5 | 0 | 22 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 1 | 16489 | 0 | 0 | 0 | 13 |
 
@@ -14,10 +14,10 @@ Generated 2026-12-06 03:34 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
+| Nathan Nguyen | 2026-12-06 03:34 |  | 1 | 1 | 38 | 0 min ago |
 | David Gringras | 2026-12-06 03:17 |  | 2 | 5 | 95 | 1 min ago |
 | Noah Collins | 2026-12-06 03:25 |  | 1 | 4 | 150 | 2 min ago |
-| Ame | 2026-12-06 03:31 | dun_refbook_pages: pass | 1 | 6 | 6060 | 3 min ago |
-| Nathan Nguyen | 2026-12-06 03:34 |  | 0 | 1 | 38 | 16 min ago |
+| Ame | 2026-12-06 03:31 | dun_refbook_pages: pass | 1 | 6 | 6060 | 4 min ago |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 27 min ago |
 | Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 4.6 h ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 6.7 h ago |
@@ -39,10 +39,11 @@ Generated 2026-12-06 03:34 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| AP_sn85042354_19001001e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 03:35 | 0 min |
 | AP_sn85042354_19100701e1_p01_R | ads_page | David Gringras | 2026-12-06 03:33 | 1 min |
 | AP_sn85042354_19100401e1_p09 | ads_page | Noah Collins | 2026-12-06 03:32 | 2 min |
 | AP_sn85042354_19100401e1_p07 | ads_page | David Gringras | 2026-12-06 03:31 | 3 min |
-| AP_sn85042354_19001001e1_p05 | ads_page | Ame | 2026-12-06 03:31 | 3 min |
+| AP_sn85042354_19001001e1_p05 | ads_page | Ame | 2026-12-06 03:31 | 4 min |
 
 ## Recently finished (latest 25)
 
