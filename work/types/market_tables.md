@@ -33,6 +33,7 @@ Not market reports: crop condition reports with no prices, retail ads, prices in
    `python3 -I scripts/ads/fetch_page_tiles.py --zoom <page_id> <x0> <y0> <x1> <y1> /tmp/task/params.json /tmp/task/pages`
    Use zooms freely on price columns. Fractions (1/2, 1/4, 3/8, 5/8) are small and easy to misread; zoom until every one is clear.
 4. **Transcribe** each report into `/tmp/task/out/<page_id>/m001.json`, `m002.json`, ... (one file per report, numbered in reading order: column 1 top to bottom, then column 2), under the rules below. Every page in params gets `/tmp/task/out/<page_id>/page.json`, including pages with no reports.
+   **Save progress after each finished page:** `python3 scripts/queue.py checkpoint --who "<name>" --id <task_id> --results /tmp/task/out`. If the session is cut off (for example by the usage limit), the next session resumes from there. If `claim` printed `"resumed"`, the pages already checkpointed are restored in `/tmp/task/out`: check them with the validator and do only the remaining pages.
 5. Validate and fix anything reported:
    `python3 -I scripts/markets/validate_markets.py /tmp/task/params.json /tmp/task/out`
 6. Finish:

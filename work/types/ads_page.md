@@ -16,6 +16,7 @@ A task lists one or more Chronicling America pages (`pages` in params: `page_id`
    The fetcher looks up each issue on loc.gov (one request per issue) to find the right page images. Page counts in params are estimates: if it prints that a page does not exist ("the issue has only N pages"), write only that page's summary with `fetch_failed: true` and `page_notes: "page does not exist; issue has N pages"`. If an issue has **more** pages than the task covers, say so in `--notes` when you finish (e.g. "issue has 10 pages; task covered 7-8").
    If a page fails after retries (`index.json` says `fetch_failed`), write only its page summary with `fetch_failed: true` and say so in the notes. If `tiles.json` has a `note` that the batch was reissued, check that the paper, date and page match params.
 3. For each page, do steps A-E below. Write records to `/tmp/task/out/<page_id>/a001.json`, `a002.json`, ... and the summary to `/tmp/task/out/<page_id>/page.json`.
+   **Save progress after each finished page:** `python3 scripts/queue.py checkpoint --who "<name>" --id <task_id> --results /tmp/task/out`. If the session is cut off (for example by the usage limit), the next session resumes from there. If `claim` printed `"resumed"`, the pages already checkpointed are restored in `/tmp/task/out`: check them with the validator and do only the remaining pages.
 4. Validate and fix anything reported:
    `python3 -I scripts/ads/validate_page.py /tmp/task/params.json /tmp/task/out`
 5. Finish:

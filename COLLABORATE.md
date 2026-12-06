@@ -26,6 +26,30 @@ This guide is for collaborators who give some of their weekly Claude usage to th
 6. Go back to step 3. Keep going until there is no work, the human says stop, or usage is running low.
 7. If you have to stop partway through a task, run `python3 scripts/queue.py release --who "<name>" --id <task_id> --notes "<why>"` so someone else can pick it up. Never leave a task claimed and abandoned. A claim older than 48 hours is reopened automatically, but releasing is faster.
 
+## Keep it running while you're away (overnight, weekends)
+A session stops when it hits the 5-hour usage limit, and nothing restarts it when the limit resets. To use your usage while you sleep, set up an **hourly scheduled run** (Claude calls it a routine). Each run starts a fresh session, picks up your unfinished task where the last one stopped, and keeps going. A run that fires while you're still over the limit is simply rejected, and the next hour's run goes ahead, so at most about an hour is lost after each reset.
+
+**Set it up once (for the human), at [claude.ai/code/routines](https://claude.ai/code/routines):**
+1. New routine. Repository: `captgouda24/Newspaper-scans`. Model: the one the collaborator page says to use. Use the same environment as your normal sessions (network access to www.loc.gov, tile.loc.gov and huggingface.co).
+2. Trigger: schedule, **every hour**.
+3. Prompt (put your name in place of YOUR NAME):
+```
+I'm a collaborator on the Newspaper-scans project. My name is YOUR NAME. This is an unattended scheduled run: nobody is watching, so don't ask questions; decide sensibly and note doubts in the task notes.
+1. Read COLLABORATE.md in this repository and follow it, with two differences:
+   - Claim with: python3 scripts/queue.py claim --who "YOUR NAME" --unattended
+     If it prints BUSY, another run of mine is still working: stop immediately and do nothing else.
+     If it prints "resumed", continue that task: files saved earlier are restored in its workdir/out; do only the pages that aren't finished.
+   - After finishing each page (or each batch of crops), save progress with:
+     python3 scripts/queue.py checkpoint --who "YOUR NAME" --id <task id> --results <your output folder>
+2. Keep claiming and finishing tasks until the queue says NO WORK OPEN or usage runs out.
+Push only to the queue-state branch through scripts/queue.py; never push to main. Don't use paid APIs.
+```
+4. Save it. To stop, pause or delete the routine on the same page. Turn it off if you want your usage for something else.
+
+**Notes.** Runs push to the `queue-state` branch only because the prompt and the queue script tell them to. If your runs report that a push to `queue-state` was refused, tell the project owner. If you'd rather work in a terminal on your own computer, an interactive `claude` session left open waits for the limit to reset and then carries on by itself (the "auto-continue at usage limit" setting, on by default for subscriptions). It stops if the terminal is closed or a permission prompt comes up, so use a permission mode that doesn't ask.
+
+**For Claude (every session, scheduled or not):** run `queue.py checkpoint` after each finished page or batch. It saves your partial output to the queue branch and refreshes your claim. If the session is cut off, the next run resumes from that point instead of starting the task over. A claim with no checkpoint or finish for 48 hours reopens for others.
+
 ## Which model
 Use only frontier models, from any provider: the most capable model available. No small, fast or cheap variants ("mini", "flash", "lite", "nano", Haiku). If the session can see which model it is running, put it in the `--notes` of each task.
 

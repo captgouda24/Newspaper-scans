@@ -127,7 +127,7 @@ def task_state(t):
         return "done"
     c = read_json(WT / "claims" / f"{tid}.json")
     if c:
-        age = (now() - dt.datetime.fromisoformat(c["claimed_at"])).total_seconds() / 3600
+        age = (now() - dt.datetime.fromisoformat(c.get("heartbeat") or c["claimed_at"])).total_seconds() / 3600
         return "claimed" if age < STALE_HOURS else "stale"
     return t["status"]  # ready | held
 
@@ -384,9 +384,87 @@ def update_main():
         print("INSTRUCTIONS UPDATED: main changed since your last claim. Re-read work/types/<type>.md (and COLLABORATE.md) before doing this task.")
 
 
+BUSY_MINUTES = 25   # an unattended run defers to another session of the same person that checkpointed this recently
+
+
+def _hb_minutes(c):
+    return (now() - dt.datetime.fromisoformat(c.get("heartbeat") or c["claimed_at"])).total_seconds() / 60
+
+
+def _task_params_out(t, tid):
+    params = json.loads(t.get("params") or "{}")
+    if "file" in params:  # large params live on the queue branch; copy them to a local working folder
+        local = Path(os.environ.get("QUEUE_TASKS_DIR", str(Path.home() / "queue-tasks"))) / tid
+        local.mkdir(parents=True, exist_ok=True)
+        shutil.copy(WT / params["file"], local / "params.json")
+        params = {"params_file": str(local / "params.json"), "workdir": str(local)}
+    return params
+
+
+def resume_own(a):
+    """Unattended runs: if this person already holds an unfinished claim, continue it instead of claiming a new task.
+    Returns True if it printed a task (or BUSY), False if there is nothing to resume."""
+    tasks = {t["task_id"]: t for t in load_tasks()}
+    mine = []
+    for p in (WT / "claims").glob("*.json"):
+        c = read_json(p) or {}
+        t = tasks.get(c.get("task_id"))
+        if t and slug(c.get("who", "")) == slug(a.who) and task_state(t) == "claimed":
+            mine.append((c, t))
+    if not mine:
+        return False
+    c, t = max(mine, key=lambda ct: ct[0].get("heartbeat") or ct[0]["claimed_at"])
+    m = _hb_minutes(c)
+    if m < BUSY_MINUTES:
+        print(f"BUSY: another session of yours checkpointed {c['task_id']} {m:.0f} minutes ago and is probably still "
+              "working. Stop now without doing anything else; the next scheduled run will check again.")
+        sys.exit(6)
+    tid = t["task_id"]
+    params = _task_params_out(t, tid)
+    restored = 0
+    wip = WT / "wip" / tid
+    if wip.is_dir() and "workdir" in params:
+        out = Path(params["workdir"]) / "out"
+        shutil.copytree(wip, out, dirs_exist_ok=True)
+        restored = sum(1 for f in out.rglob("*") if f.is_file())
+    c["heartbeat"] = now().isoformat(); c["resumed"] = int(c.get("resumed", 0)) + 1
+    (WT / "claims" / f"{tid}.json").write_text(json.dumps(c, indent=1))
+    write_status()
+    push_change(["claims", "STATUS.md", "status.json"], f"queue: {a.who} resumes {tid}")
+    print(json.dumps({"resumed": tid, "type": t["type"], "params": params, "restored_files": restored,
+                      "note": ("RESUMING your unfinished task. Files you checkpointed earlier are restored in workdir/out; "
+                               "check which pages are already complete (their page.json exists and validates) and do only the rest."),
+                      "est_minutes": t.get("est_minutes"), "instructions": str(ROOT / "work" / "types" / f"{t['type']}.md"),
+                      "results_dir": f"results/{t['type']}/{tid}"}, indent=1))
+    return True
+
+
+def cmd_checkpoint(a):
+    """Save partial results of a claimed task to the queue branch and refresh the claim's heartbeat."""
+    ensure_worktree()
+    c = own_claim(a.id, a.who)
+    src = Path(a.results).resolve()
+    if not src.is_dir():
+        sys.exit(f"results directory not found: {src}")
+    if any(p.is_file() and p.stat().st_size > 20 * 1024 * 1024 for p in src.rglob("*")):
+        sys.exit("Refusing files over 20 MB (keep images out of results).")
+    dst = WT / "wip" / a.id
+    if dst.exists():
+        shutil.rmtree(dst)
+    shutil.copytree(src, dst)
+    c["heartbeat"] = now().isoformat()
+    (WT / "claims" / f"{a.id}.json").write_text(json.dumps(c, indent=1))
+    if push_change(["wip", "claims"], f"queue: {a.who} checkpoints {a.id}"):
+        print(f"CHECKPOINT {a.id}: {sum(1 for f in src.rglob('*') if f.is_file())} files saved")
+    else:
+        print("Checkpoint push failed; carry on and try again after the next page.")
+
+
 def cmd_claim(a):
     ensure_worktree()
     update_main()
+    if getattr(a, "unattended", False) and not a.pilot and resume_own(a):
+        return
     for attempt in range(8):
         tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
         want = ("pilot",) if a.pilot else ("ready",)
@@ -416,12 +494,7 @@ def cmd_claim(a):
         write_status()
         if push_change(["claims", "STATUS.md", "status.json"], f"queue: {a.who} claims {tid}"):
             instr = ROOT / "work" / "types" / f"{t['type']}.md"
-            params = json.loads(t.get("params") or "{}")
-            if "file" in params:  # large params live on the queue branch; copy them to a local working folder
-                local = Path(os.environ.get("QUEUE_TASKS_DIR", str(Path.home() / "queue-tasks"))) / tid
-                local.mkdir(parents=True, exist_ok=True)
-                shutil.copy(WT / params["file"], local / "params.json")
-                params = {"params_file": str(local / "params.json"), "workdir": str(local)}
+            params = _task_params_out(t, tid)
             print(json.dumps({"claimed": tid, "type": t["type"], "params": params,
                               "est_minutes": t.get("est_minutes"), "instructions": str(instr),
                               "results_dir": f"results/{t['type']}/{tid}"}, indent=1))
@@ -457,14 +530,16 @@ def cmd_done(a):
            "session": session_id(), "main_commit": main_commit(), "items": a.items, "tokens": a.tokens, "notes": a.notes}
     (WT / "done").mkdir(exist_ok=True)
     (WT / "done" / f"{a.id}.json").write_text(json.dumps(rec, indent=1))
+    if (WT / "wip" / a.id).exists():
+        shutil.rmtree(WT / "wip" / a.id)
     write_status()
-    if not push_change(["results", "done", "STATUS.md", "status.json"], f"queue: {a.who} finished {a.id}"):
+    if not push_change(["results", "done", "wip", "STATUS.md", "status.json"], f"queue: {a.who} finished {a.id}"):
         # conflicts can only come from STATUS.md; regenerate and retry once
         ensure_worktree()
         shutil.copytree(src, dst, dirs_exist_ok=True)
         (WT / "done" / f"{a.id}.json").write_text(json.dumps(rec, indent=1))
         write_status()
-        if not push_change(["results", "done", "STATUS.md", "status.json"], f"queue: {a.who} finished {a.id}"):
+        if not push_change(["results", "done", "wip", "STATUS.md", "status.json"], f"queue: {a.who} finished {a.id}"):
             sys.exit("Push failed twice; results are still in your local directory. Retry `done` in a minute.")
     print(f"DONE {a.id}: results pushed to branch {BRANCH} at results/{c['type']}/{a.id}")
 
@@ -473,11 +548,13 @@ def cmd_release(a):
     ensure_worktree()
     own_claim(a.id, a.who)
     (WT / "claims" / f"{a.id}.json").unlink()
+    if (WT / "wip" / a.id).exists():
+        shutil.rmtree(WT / "wip" / a.id)
     (WT / "released").mkdir(exist_ok=True)
     with open(WT / "released" / "log.csv", "a", newline="") as fh:
         csv.writer(fh).writerow([now().isoformat(), a.id, a.who, a.notes or ""])
     write_status()
-    if push_change(["claims", "released", "STATUS.md", "status.json"], f"queue: {a.who} releases {a.id}"):
+    if push_change(["claims", "released", "wip", "STATUS.md", "status.json"], f"queue: {a.who} releases {a.id}"):
         print(f"RELEASED {a.id}; it is open for others again.")
     else:
         sys.exit("Release push failed; retry in a minute.")
@@ -545,7 +622,7 @@ def cmd_status(a):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = p.add_subparsers(dest="cmd", required=True)
-    for name in ("check", "claim", "done", "release", "status", "calibrate", "calibrate-score"):
+    for name in ("check", "claim", "done", "release", "status", "calibrate", "calibrate-score", "checkpoint"):
         q = sp.add_parser(name)
         if name != "status":
             q.add_argument("--who", required=True)
@@ -556,9 +633,14 @@ if __name__ == "__main__":
         if name == "claim":
             q.add_argument("--type")
             q.add_argument("--pilot", action="store_true", help="claim owner-run pilot tasks instead of open ones")
+            q.add_argument("--unattended", action="store_true",
+                           help="scheduled run: resume your own unfinished claim first; stop (exit 6) if another session of yours is active")
         if name in ("done", "release"):
             q.add_argument("--id", required=True)
             q.add_argument("--notes", default="")
+        if name == "checkpoint":
+            q.add_argument("--id", required=True)
+            q.add_argument("--results", required=True)
         if name == "done":
             q.add_argument("--results", required=True)
             q.add_argument("--items", type=int, default=0)
@@ -566,4 +648,4 @@ if __name__ == "__main__":
                            help="total tokens this task used: the sum of the token counts its subagents reported")
     a = p.parse_args()
     {"check": cmd_check, "claim": cmd_claim, "done": cmd_done, "release": cmd_release, "status": cmd_status,
-     "calibrate": cmd_calibrate, "calibrate-score": cmd_calibrate_score}[a.cmd](a)
+     "calibrate": cmd_calibrate, "calibrate-score": cmd_calibrate_score, "checkpoint": cmd_checkpoint}[a.cmd](a)
