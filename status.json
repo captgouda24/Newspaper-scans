@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:40:21.376825+00:00",
+ "generated": "2026-12-06T18:40:28.148562+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642202,
    "held": 0,
    "pilot": 0,
-   "claimed": 9,
+   "claimed": 8,
    "stale": 0,
-   "done": 90
+   "done": 91
   }
  },
  "issues": {
-  "issues": 110,
-  "pages": 482,
+  "issues": 111,
+  "pages": 486,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -125,7 +125,7 @@
      "items": 343
     }
    },
-   "done_24h": 10,
+   "done_24h": 9,
    "done_7d": 10,
    "first": "2026-12-05T18:39:55.516039+00:00",
    "limits": null
@@ -235,7 +235,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -311,7 +311,7 @@
     "priced_items": 457,
     "dun_pages": 10,
     "dun_lines": 15125,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -391,7 +391,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -518,38 +518,38 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 74,
-    "pages": 271,
+    "issues_touched": 75,
+    "pages": 275,
     "ads": 2222,
     "items": 6930,
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 64,
-    "market_reports": 168,
-    "quotes": 1887
+    "issues_complete": 70,
+    "market_reports": 170,
+    "quotes": 1903
    },
    "checked": "2026-12-06T18:33:38.139470+00:00",
    "calib": [],
-   "done": 81,
-   "items": 4109,
-   "last": "2026-12-06T18:40:17.887180+00:00",
-   "open": 1,
+   "done": 82,
+   "items": 4125,
+   "last": "2026-12-06T18:40:24.755981+00:00",
+   "open": 0,
    "by_type": {
     "market_tables": {
-     "tasks": 60,
-     "items": 1887
+     "tasks": 61,
+     "items": 1903
     },
     "ads_page": {
      "tasks": 21,
      "items": 2222
     }
    },
-   "done_24h": 81,
-   "done_7d": 81,
+   "done_24h": 82,
+   "done_7d": 82,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T18:40:20.803181+00:00",
+    "at": "2026-12-06T18:40:27.584396+00:00",
     "five_hour": {
      "used_pct": 64.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
@@ -909,13 +909,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026837_18730117e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:37:25.032218+00:00",
-   "stale": false
-  },
-  {
    "task_id": "Djan1910v167p1_0317",
    "type": "dun_refbook_pages",
    "who": "Ame",
@@ -1001,6 +994,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026837_18730117e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T18:37:25.032218+00:00",
+   "done_at": "2026-12-06T18:40:24.755981+00:00",
+   "items": 16,
+   "tokens": 102733,
+   "usage": "",
+   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. Usage meter not visible. 2 reports/16 q on s04: McLear Financial and Commercial (5 blurred prices null; 5-20s 1867/1868 fraction placement ambiguous, partly) + 'Sale of Money' Penn Loan premium (borderline, noted). s02 coal prices in a news story excluded (noted). s01,s03 none."
+  },
   {
    "task_id": "MT_sn84020594_18730325e1",
    "type": "market_tables",
@@ -1539,17 +1543,6 @@
    "tokens": 295675,
    "usage": "",
    "notes": "budget: 5 tasks; model claude-opus-5-5 medium; general-purpose workers (scan-worker type not loaded at start); p4 securities: 7 lines blurred fractions marked partly, 2 null prices; usage meter not reported"
-  },
-  {
-   "task_id": "MT_sn84020594_18720815e1",
-   "type": "market_tables",
-   "who": "Tyler Brainard",
-   "claimed_at": "2026-12-06T16:20:51.691277+00:00",
-   "done_at": "2026-12-06T16:24:36.090060+00:00",
-   "items": 34,
-   "tokens": 304154,
-   "usage": "",
-   "notes": "budget: 5 tasks; model claude-opus-5-5 medium; general-purpose workers (scan-worker type not loaded at start); p2 gold close fraction illegible (114 ?/4), nulls; usage meter not reported"
   }
  ],
  "released": [
