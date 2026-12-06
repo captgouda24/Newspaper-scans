@@ -9,7 +9,7 @@ Generated 2026-12-06 15:49 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 4 | 0 | 110 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16481 | 0 | 0 | 4 | 0 | 18 |
-| market_tables | 2642261 | 0 | 0 | 6 | 0 | 31 |
+| market_tables | 2642260 | 0 | 0 | 7 | 0 | 31 |
 
 ## People
 
@@ -17,13 +17,13 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nathan Nguyen | 2026-12-06 15:33 |  | 0 | 26 | 2393 | 0 min ago | 7% | 14% | 2026-12-09 18:00 | 0 min ago |
-| Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 4 | 14 | 12402 | 5 min ago | 71% | 40% | 2026-12-08 19:00 | 5 min ago |
+| Nathan Nguyen | 2026-12-06 15:33 |  | 1 | 26 | 2393 | 0 min ago | 7% | 14% | 2026-12-09 18:00 | 0 min ago |
+| Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 4 | 14 | 12402 | 6 min ago | 71% | 40% | 2026-12-08 19:00 | 6 min ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 7.4 h ago |  | 99% | 2026-12-09 20:00 | 7.4 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 8.7 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 9.2 h ago |  |  |  |  |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 9.4 h ago |  |  |  |  |
-| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 11.0 h ago |  |  |  |  |
+| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 11.1 h ago |  |  |  |  |
 | Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 11.1 h ago |  |  |  |  |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 11.7 h ago |  |  |  |  |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 12.7 h ago |  |  |  |  |
@@ -46,9 +46,10 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| MT_sn84020594_18720806e1 | market_tables | Nathan Nguyen | 2026-12-06 15:49 | 0 min |
 | Djan1905v147p1_0187 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 28 min |
 | Djan1910v167p1_0317 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 28 min |
-| Djan1905v147p1_0177 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 28 min |
+| Djan1905v147p1_0177 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 29 min |
 | Djan1905v147p1_0175 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 29 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.7 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.7 h |
