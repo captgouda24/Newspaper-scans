@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 06:51 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 06:52 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,47 +9,46 @@ Generated 2026-12-06 06:51 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 5 | 0 | 109 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
-| market_tables | 2642288 | 0 | 0 | 3 | 0 | 7 |
+| market_tables | 2642288 | 0 | 0 | 2 | 0 | 8 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 3 | 55 | 3959 | 0 min ago |
-| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 15 min ago |
-| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 26 min ago |
-| Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 102 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 2 | 56 | 3987 | 0 min ago |
+| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 16 min ago |
+| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 27 min ago |
+| Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 104 min ago |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 2.1 h ago |
 | Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 2.2 h ago |
 | Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 2.7 h ago |
-| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 2.7 h ago |
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 3.7 h ago |
-| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 9.9 h ago |
+| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 2.8 h ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 3.8 h ago |
+| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 10.0 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 10.2 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 12.2 h ago |
 | Claude pilot K |  |  | 0 | 1 | 25 | 12.4 h ago |
 | Claude pilot E |  |  | 0 | 4 | 100 | 12.5 h ago |
 | Claude pilot H |  |  | 0 | 2 | 50 | 12.5 h ago |
-| Claude pilot G |  |  | 0 | 2 | 50 | 12.5 h ago |
-| Claude pilot J |  |  | 0 | 1 | 25 | 12.5 h ago |
-| Claude pilot I |  |  | 0 | 1 | 25 | 12.5 h ago |
+| Claude pilot G |  |  | 0 | 2 | 50 | 12.6 h ago |
+| Claude pilot J |  |  | 0 | 1 | 25 | 12.6 h ago |
+| Claude pilot I |  |  | 0 | 1 | 25 | 12.6 h ago |
 | Claude pilot C |  |  | 0 | 2 | 50 | 12.7 h ago |
 | Claude pilot F |  |  | 0 | 2 | 50 | 12.8 h ago |
 | Claude pilot D |  |  | 0 | 2 | 50 | 12.8 h ago |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 13.1 h ago |
-| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 13.4 h ago |
+| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 13.5 h ago |
 
 ## In progress
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| MT_sn84020594_18720306e1 | market_tables | David Gringras | 2026-12-06 06:48 | 3 min |
-| MT_sn84026837_18720412e1 | market_tables | David Gringras | 2026-12-06 06:48 | 3 min |
-| MT_sn84026822_18700929e1 | market_tables | David Gringras | 2026-12-06 06:48 | 3 min |
+| MT_sn84020594_18720306e1 | market_tables | David Gringras | 2026-12-06 06:48 | 5 min |
+| MT_sn84026822_18700929e1 | market_tables | David Gringras | 2026-12-06 06:48 | 5 min |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.2 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.2 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.2 h |
-| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 2.2 h |
+| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 2.3 h |
 | AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 2.7 h |
 | Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 2.7 h |
 
@@ -57,6 +56,7 @@ Generated 2026-12-06 06:51 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| MT_sn84026837_18720412e1 | market_tables | David Gringras | 2026-12-06 06:52 | 5 min |  | 2 reports: s01 Philadelphia 'Commercial' telegraph report, s04 Wilmington 'Financial and Commercial' gold and bonds. Lard '8 3/?a9' denom... |
 | MT_sn84026836_18711117e1 | market_tables | David Gringras | 2026-12-06 06:51 | 3 min |  | 4 reports: p2 City Markets (prose, 34 rows), p2 Wood and Oysters (doubtful news item, 3 rows), p3 Financial and Commercial (securities/go... |
 | MT_sn84020594_18720315e1 | market_tables | David Gringras | 2026-12-06 06:51 | 3 min |  | 4 reports. p4 P. Worrall hides ad (standing 'Prices for November', out of date for March) recorded 'also an ad'; fat price reads 5 1/4, c... |
 | MT_sn84020594_18720413e1 | market_tables | David Gringras | 2026-12-06 06:49 | 9 min |  | 2 reports: p1 Philadelphia markets (prose), p4 Wilmington stocks/gold table. Several small-type p4 fractions marked partly; C&NW Com '80 ... |
@@ -81,7 +81,6 @@ Generated 2026-12-06 06:51 UTC, after the latest queue action. It updates whenev
 | AP_sn84020594_18720423e1_p01 | ads_page | Thadeus | 2026-12-06 06:13 | 12 min |  | budget: until 5-hour limit (stopping before paid extra usage). Model: Claude Opus 5.5, medium effort, one worker per page. s01: 30 ads, c... |
 | AP_sn84020594_18720216e1_p03 | ads_page | Thadeus | 2026-12-06 05:59 | 11 min |  | budget: 1 task (trial). Model: Claude Opus 5.5, medium effort, one worker per page. s03: 83 ads; s04: 105 ads; column counts match on bot... |
 | AP_sn84026837_18720412e1_p01 | ads_page | David Gringras | 2026-12-06 05:58 | 33 min |  | s01 (19 ads): front page, Fri Apr 12 1872, Vol. LXXXII No. 11; cols 1-2 no ads; two Butler book prices and tail of National Life capital ... |
-| AP_sn84020594_18720502e1_p03 | ads_page | David Gringras | 2026-12-06 05:54 | 29 min |  | s03 (88 ads): no page number; some col 1-4 line ends clipped, completed from context; book-agent earnings recorded as priced items (a009,... |
 
 ## Recently released (latest 10)
 
