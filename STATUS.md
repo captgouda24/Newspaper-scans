@@ -1,12 +1,12 @@
 # Queue status
 
-Generated 2026-12-06 03:45 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 03:46 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 2909 | 0 | 0 | 4 | 0 | 31 |
+| ads_page | 2909 | 0 | 0 | 3 | 0 | 32 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 1 | 16489 | 0 | 0 | 0 | 13 |
 
@@ -14,40 +14,40 @@ Generated 2026-12-06 03:45 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 03:17 |  | 2 | 10 | 145 | 0 min ago |
-| Nathan Nguyen | 2026-12-06 03:34 |  | 1 | 3 | 82 | 2 min ago |
-| Noah Collins | 2026-12-06 03:25 |  | 0 | 6 | 172 | 8 min ago |
-| Ame | 2026-12-06 03:31 | dun_refbook_pages: pass | 1 | 6 | 6060 | 14 min ago |
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 38 min ago |
+| Ame | 2026-12-06 03:31 | dun_refbook_pages: pass | 0 | 7 | 6105 | 0 min ago |
+| David Gringras | 2026-12-06 03:17 |  | 2 | 10 | 145 | 1 min ago |
+| Nathan Nguyen | 2026-12-06 03:34 |  | 1 | 3 | 82 | 4 min ago |
+| Noah Collins | 2026-12-06 03:25 |  | 0 | 6 | 172 | 9 min ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 39 min ago |
 | Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 4.8 h ago |
-| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 6.8 h ago |
+| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 6.9 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 7.1 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 9.1 h ago |
 | Claude pilot K |  |  | 0 | 1 | 25 | 9.3 h ago |
 | Claude pilot E |  |  | 0 | 4 | 100 | 9.4 h ago |
 | Claude pilot H |  |  | 0 | 2 | 50 | 9.4 h ago |
-| Claude pilot G |  |  | 0 | 2 | 50 | 9.4 h ago |
-| Claude pilot J |  |  | 0 | 1 | 25 | 9.4 h ago |
-| Claude pilot I |  |  | 0 | 1 | 25 | 9.4 h ago |
+| Claude pilot G |  |  | 0 | 2 | 50 | 9.5 h ago |
+| Claude pilot J |  |  | 0 | 1 | 25 | 9.5 h ago |
+| Claude pilot I |  |  | 0 | 1 | 25 | 9.5 h ago |
 | Claude pilot C |  |  | 0 | 2 | 50 | 9.6 h ago |
 | Claude pilot F |  |  | 0 | 2 | 50 | 9.7 h ago |
 | Claude pilot D |  |  | 0 | 2 | 50 | 9.7 h ago |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 10.0 h ago |
-| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 10.3 h ago |
+| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 10.4 h ago |
 
 ## In progress
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| AP_sn85042354_19101001e1_p05 | ads_page | David Gringras | 2026-12-06 03:45 | 0 min |
-| AP_sn85042354_19100401e1_p15 | ads_page | David Gringras | 2026-12-06 03:44 | 1 min |
-| AP_sn85042354_19100701e1_p15 | ads_page | Nathan Nguyen | 2026-12-06 03:43 | 2 min |
-| AP_sn85042354_19001001e1_p05 | ads_page | Ame | 2026-12-06 03:31 | 14 min |
+| AP_sn85042354_19101001e1_p05 | ads_page | David Gringras | 2026-12-06 03:45 | 1 min |
+| AP_sn85042354_19100401e1_p15 | ads_page | David Gringras | 2026-12-06 03:44 | 2 min |
+| AP_sn85042354_19100701e1_p15 | ads_page | Nathan Nguyen | 2026-12-06 03:43 | 4 min |
 
 ## Recently finished (latest 25)
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| AP_sn85042354_19001001e1_p05 | ads_page | Ame | 2026-12-06 03:46 | 15 min | 23% → 24% | usage 23%->24%. budget: until queue empty/stop/low usage, fresh session after 3-4 tasks. Model: Claude Opus (claude-opus-5-5), medium eff... |
 | AP_sn85042354_19100701e1_p09 | ads_page | David Gringras | 2026-12-06 03:45 | 3 min |  | model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s09 (printed p9, spor... |
 | AP_sn85042354_19050102e1_p03 | ads_page | David Gringras | 2026-12-06 03:44 | 4 min |  | model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s03: 1 ad (Singer, un... |
 | AP_sn85042354_19100701e1_p07 | ads_page | Nathan Nguyen | 2026-12-06 03:43 | 3 min |  | budget: unattended hourly run, daily limit 20; model claude-opus-5-5 medium (coordinator+2 workers); usage meter not visible. Issue has 1... |
@@ -72,7 +72,6 @@ Generated 2026-12-06 03:45 UTC, after the latest queue action. It updates whenev
 | AP_sn85042354_19100401e1_p03 | ads_page | Noah Collins | 2026-12-06 03:11 | 3 min |  | budget: until 5-hour session limit. Model: Claude Opus 5.5, medium effort (subagents). Usage meter not reported by collaborator. Issue ha... |
 | AP_sn85042354_19051002e1_p05 | ads_page | Patrick Zhao | 2026-12-06 03:07 | 4 min |  | Model: Claude Opus 5.5 (one medium-effort subagent per page). IMAGE ADDRESS ONE PAGE TOO HIGH (loc.gov issue lookup HTTP 403; consistent ... |
 | AP_sn85042354_19100401e1_p01 | ads_page | Patrick Zhao | 2026-12-06 03:03 | 6 min |  | Model: Claude Opus 5.5 (one medium-effort subagent per page). loc.gov issue lookup HTTP 403, but for this 1910 issue the params' estimate... |
-| AP_sn85042354_19000402e1_p03 | ads_page | Patrick Zhao | 2026-12-06 02:57 | 5 min |  | Model: Claude Opus 5.5 (one medium-effort subagent per page). IMAGE ADDRESS ONE PAGE TOO HIGH (loc.gov issue lookup HTTP 403). Used s03=.... |
 
 ## Recently released (latest 10)
 

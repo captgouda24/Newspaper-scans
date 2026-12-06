@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:45:40.586817+00:00",
+ "generated": "2026-12-06T03:46:55.810326+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 2909,
    "held": 0,
    "pilot": 0,
-   "claimed": 4,
+   "claimed": 3,
    "stale": 0,
-   "done": 31
+   "done": 32
   }
  },
  "issues": {
   "issues": 11,
-  "pages": 62,
+  "pages": 64,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -168,14 +168,14 @@
   {
    "who": "Ame",
    "units": {
-    "issues_touched": 3,
-    "pages": 6,
-    "ads": 139,
-    "items": 281,
-    "priced_items": 76,
+    "issues_touched": 4,
+    "pages": 8,
+    "ads": 184,
+    "items": 353,
+    "priced_items": 90,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -183,22 +183,22 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 6,
-   "items": 6060,
-   "last": "2026-12-06T03:31:31.779311+00:00",
-   "open": 1,
+   "done": 7,
+   "items": 6105,
+   "last": "2026-12-06T03:46:54.979995+00:00",
+   "open": 0,
    "by_type": {
     "dun_refbook_pages": {
      "tasks": 2,
      "items": 5921
     },
     "ads_page": {
-     "tasks": 4,
-     "items": 139
+     "tasks": 5,
+     "items": 184
     }
    },
-   "done_24h": 6,
-   "done_7d": 6,
+   "done_24h": 7,
+   "done_7d": 7,
    "first": "2026-12-05T21:42:58.801741+00:00"
   },
   {
@@ -243,7 +243,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -339,7 +339,7 @@
     "priced_items": 163,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -676,13 +676,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn85042354_19001001e1_p05",
-   "type": "ads_page",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T03:31:31.779311+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn85042354_19100701e1_p15",
    "type": "ads_page",
    "who": "Nathan Nguyen",
@@ -691,6 +684,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn85042354_19001001e1_p05",
+   "type": "ads_page",
+   "who": "Ame",
+   "claimed_at": "2026-12-06T03:31:31.779311+00:00",
+   "done_at": "2026-12-06T03:46:54.979995+00:00",
+   "items": 45,
+   "tokens": 252927,
+   "usage": "23% \u2192 24%",
+   "notes": "usage 23%->24%. budget: until queue empty/stop/low usage, fresh session after 3-4 tasks. Model: Claude Opus (claude-opus-5-5), medium effort, one worker subagent per page. s05: 28 ads (1 patent-medicine display + 27 Republican candidate cards under POLITICAL; each card given one unpriced item for the office sought; 5 cards have year digit '190[?]'). 'Pretty New Resort for Sussex County' treated as"
+  },
   {
    "task_id": "AP_sn85042354_19100701e1_p09",
    "type": "ads_page",
@@ -1229,17 +1233,6 @@
    "tokens": null,
    "usage": "",
    "notes": "All 25 crops fetched. Validator: 0 errors; 4 warnings on Boston Variety Store prices printed with a space for the decimal ('$5 50','$2 85'), checked in image and kept as 550/285. Rental lists (W.H.H. Trice + Byrd, Baldwin; 2 ads in one box): rents have no printed period, so unit null; several final digits broken in print -> '?' with price_cents null; Va Beach cottage $425.00 (likely seasonal). Tod"
-  },
-  {
-   "task_id": "ADP005",
-   "type": "ads_transcribe",
-   "who": "Claude pilot I",
-   "claimed_at": "2026-12-05T18:09:23.007997+00:00",
-   "done_at": "2026-12-05T18:18:47.115161+00:00",
-   "items": 25,
-   "tokens": null,
-   "usage": "",
-   "notes": "25 ads, 300 items (199 priced), 0 rates, no fetch failures. Interpretations: (1) NEW: lot prices with a per-unit 'regular' price on a different basis ('3 yards 50c Silk $1', '3-50c Neckties $1', '10c cans coffee 2 for 15c', hose 'values at 25c, 5 pr $1.00'): regular_price_cents left null; set only when the regular price is for the same quantity as the sale price. (2) NEW: 'X and Y at 75 and $1 a d"
   }
  ],
  "released": [
