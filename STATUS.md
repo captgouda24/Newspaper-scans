@@ -6,7 +6,7 @@ Generated 2026-12-06 06:17 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 9218374 | 0 | 0 | 13 | 0 | 99 |
+| ads_page | 9218374 | 0 | 0 | 12 | 0 | 100 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
 | market_tables | 0 | 2642298 | 0 | 0 | 0 | 0 |
@@ -15,12 +15,12 @@ Generated 2026-12-06 06:17 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
+| Thadeus | 2026-12-06 05:46 |  | 0 | 4 | 476 | 0 min ago |
 | Krutarth | 2026-12-06 05:56 |  | 2 | 1 | 166 | 0 min ago |
 | David Gringras | 2026-12-06 05:11 |  | 5 | 43 | 3184 | 1 min ago |
-| Thadeus | 2026-12-06 05:46 |  | 1 | 3 | 366 | 1 min ago |
 | Nathan Nguyen | 2026-12-06 05:33 |  | 0 | 20 | 2130 | 68 min ago |
-| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 90 min ago |
-| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 95 min ago |
+| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 91 min ago |
+| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 96 min ago |
 | Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 2.1 h ago |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 2.2 h ago |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 3.2 h ago |
@@ -28,15 +28,15 @@ Generated 2026-12-06 06:17 UTC, after the latest queue action. It updates whenev
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 9.6 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 11.6 h ago |
 | Claude pilot K |  |  | 0 | 1 | 25 | 11.9 h ago |
-| Claude pilot E |  |  | 0 | 4 | 100 | 11.9 h ago |
+| Claude pilot E |  |  | 0 | 4 | 100 | 12.0 h ago |
 | Claude pilot H |  |  | 0 | 2 | 50 | 12.0 h ago |
 | Claude pilot G |  |  | 0 | 2 | 50 | 12.0 h ago |
 | Claude pilot J |  |  | 0 | 1 | 25 | 12.0 h ago |
 | Claude pilot I |  |  | 0 | 1 | 25 | 12.0 h ago |
 | Claude pilot C |  |  | 0 | 2 | 50 | 12.1 h ago |
 | Claude pilot F |  |  | 0 | 2 | 50 | 12.2 h ago |
-| Claude pilot D |  |  | 0 | 2 | 50 | 12.2 h ago |
-| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 12.5 h ago |
+| Claude pilot D |  |  | 0 | 2 | 50 | 12.3 h ago |
+| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 12.6 h ago |
 | Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 12.9 h ago |
 
 ## In progress
@@ -45,16 +45,15 @@ Generated 2026-12-06 06:17 UTC, after the latest queue action. It updates whenev
 |---|---|---|---|---|
 | AP_sn84020594_18720511e1_p01 | ads_page | Krutarth | 2026-12-06 06:17 | 0 min |
 | AP_sn84026837_18720607e1_p01 | ads_page | Krutarth | 2026-12-06 06:17 | 0 min |
-| AP_sn84020594_18720521e1_p03 | ads_page | David Gringras | 2026-12-06 06:10 | 6 min |
-| AP_sn84026837_18720520e1_p03 | ads_page | David Gringras | 2026-12-06 06:10 | 6 min |
-| AP_sn84026837_18720403e1_p01 | ads_page | David Gringras | 2026-12-06 06:10 | 6 min |
-| AP_sn84026836_18710908e1_p01 | ads_page | David Gringras | 2026-12-06 06:10 | 6 min |
+| AP_sn84020594_18720521e1_p03 | ads_page | David Gringras | 2026-12-06 06:10 | 7 min |
+| AP_sn84026837_18720520e1_p03 | ads_page | David Gringras | 2026-12-06 06:10 | 7 min |
+| AP_sn84026837_18720403e1_p01 | ads_page | David Gringras | 2026-12-06 06:10 | 7 min |
+| AP_sn84026836_18710908e1_p01 | ads_page | David Gringras | 2026-12-06 06:10 | 7 min |
 | AP_sn84026837_18720529e1_p01 | ads_page | David Gringras | 2026-12-06 06:10 | 7 min |
-| AP_sn84026836_18711215e1_p01 | ads_page | Thadeus | 2026-12-06 06:01 | 15 min |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 97 min |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 97 min |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 97 min |
-| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 99 min |
+| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 100 min |
 | AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 2.1 h |
 | Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 2.1 h |
 
@@ -62,6 +61,7 @@ Generated 2026-12-06 06:17 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| AP_sn84026836_18711215e1_p01 | ads_page | Thadeus | 2026-12-06 06:17 | 16 min |  | budget: until 5-hour limit (stopping before paid extra usage). Model: Claude Opus 5.5, medium effort, one worker per page. s01: 55 ads, c... |
 | AP_sn84020594_18720423e1_p03 | ads_page | David Gringras | 2026-12-06 06:16 | 41 min |  | s03 (96 ads): all-ad page, 7 cols, blank top margin so identification from params; Mason & Hamlin 'up to $1,500 each' confirmed at zoom (... |
 | AP_sn84020594_18720101e1_p01 | ads_page | Thadeus | 2026-12-06 06:16 | 15 min |  | budget: until 5-hour limit (stopping before paid extra usage). Model: Claude Opus 5.5, medium effort, one worker per page. s01: 45 ads, c... |
 | AP_sn84020594_18720521e1_p01 | ads_page | David Gringras | 2026-12-06 06:16 | 35 min |  | s01 (39 ads): front page, Tue May 21 1872, Vol. VII No. 1745; worn digits in Archambault price list null; overview x labels drift, boxes ... |
@@ -86,7 +86,6 @@ Generated 2026-12-06 06:17 UTC, after the latest queue action. It updates whenev
 | AP_sn84020594_18720413e1_p01 | ads_page | Nathan Nguyen | 2026-12-06 05:05 | 9 min |  | budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers split by column number (7 ... |
 | AP_sn84020594_18720129e1_p03 | ads_page | David Gringras | 2026-12-06 05:02 | 24 min |  | model: Claude Opus 5.5, medium effort (coordinator + 1 worker per page). budget: collaborator asked to slow to ~1 task at a time. usage m... |
 | AP_sn84020594_18720119e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 05:01 | 15 min |  | budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers split by column number (7 ... |
-| AP_sn84026822_18701124e1_p01 | ads_page | Nathan Nguyen | 2026-12-06 04:57 | 11 min |  | budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers split by column number (8 ... |
 
 ## Recently released (latest 10)
 
