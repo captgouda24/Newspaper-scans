@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:47:47.790037+00:00",
+ "generated": "2026-12-06T06:47:55.101793+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,9 +29,9 @@
    "ready": 2642293,
    "held": 0,
    "pilot": 0,
-   "claimed": 2,
+   "claimed": 1,
    "stale": 0,
-   "done": 3
+   "done": 4
   }
  },
  "issues": {
@@ -60,7 +60,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -158,7 +158,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -188,7 +188,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -218,7 +218,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -248,7 +248,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -316,7 +316,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -412,28 +412,28 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 16,
-    "market_reports": 10,
-    "quotes": 93
+    "issues_complete": 21,
+    "market_reports": 15,
+    "quotes": 126
    },
    "checked": "2026-12-06T05:11:03.863368+00:00",
    "calib": [],
-   "done": 51,
-   "items": 3787,
-   "last": "2026-12-06T06:47:47.097095+00:00",
-   "open": 2,
+   "done": 52,
+   "items": 3820,
+   "last": "2026-12-06T06:47:54.430832+00:00",
+   "open": 1,
    "by_type": {
     "ads_page": {
      "tasks": 48,
      "items": 3694
     },
     "market_tables": {
-     "tasks": 3,
-     "items": 93
+     "tasks": 4,
+     "items": 126
     }
    },
-   "done_24h": 51,
-   "done_7d": 51,
+   "done_24h": 52,
+   "done_7d": 52,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -446,7 +446,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 8,
     "market_reports": 0,
     "quotes": 0
    },
@@ -816,16 +816,20 @@
    "who": "Jack Whitcomb",
    "claimed_at": "2026-12-06T04:40:27.257684+00:00",
    "stale": false
-  },
+  }
+ ],
+ "recent_done": [
   {
    "task_id": "MT_sn84020594_18720129e1",
    "type": "market_tables",
    "who": "David Gringras",
    "claimed_at": "2026-12-06T06:39:46.030835+00:00",
-   "stale": false
-  }
- ],
- "recent_done": [
+   "done_at": "2026-12-06T06:47:54.430832+00:00",
+   "items": 33,
+   "tokens": 132356,
+   "usage": "",
+   "notes": "5 reports. Philadelphia hogs '$?.25@7' damaged digit, null; several p4 Wilmington securities fractions (gold, U.S. 81 6's, one 5-20s 1865, 10-40s) '?' and null; P. Worrall fat price '5 ?/?'; Philadelphia wheat '53@57' kept as printed, flagged as probably missing a leading figure; p3 Worrall hides ad recorded 'also an ad'. Usage meter not read."
+  },
   {
    "task_id": "MT_sn84020594_18720226e1",
    "type": "market_tables",
@@ -1364,17 +1368,6 @@
    "tokens": 320784,
    "usage": "",
    "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers (left/right half at x=0.5 by ad centre), merged/renumbered by coordinator; column counts match. Validator 0 errors 0 warnings. p1 almost all news: 1 reading notice (Central Iowa Bonds); doubtful items left out (quoted 'Advertise.' local, Phila boot & shoe trade item, W&R RR ticket office "
-  },
-  {
-   "task_id": "AP_sn84026836_18710908e1_p03",
-   "type": "ads_page",
-   "who": "Tyler Brainard",
-   "claimed_at": "2026-12-06T04:32:00.317800+00:00",
-   "done_at": "2026-12-06T04:41:48.345027+00:00",
-   "items": 110,
-   "tokens": 414807,
-   "usage": "",
-   "notes": "budget: 1 more task (2nd of session). Claude Opus 5.5, medium effort workers. s03 59 ads, s04 51 ads. Doubtful: s03 a025 State License Law letter as legal, a024 Chadwick museum as possible reading notice; excluded 'To the Public' letter, Democrats meeting call, McLear bond list, market prices. Illegible digits left null (books a041/a042, Bellak organ range top, some timetable times; s04 Hopkins co"
   }
  ],
  "released": [
