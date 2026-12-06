@@ -1,0 +1,397 @@
+{
+ "tile_id": "c26_massachusettsconnecticutrhodeisland_r1c2",
+ "map_id": "clason1926_massachusettsconnecticutrhodeisland",
+ "model": "claude-opus",
+ "reading": "Legend shows only three line styles: 'Paved & Hard Surfaced Roads' (solid heavy, reported as paved; concrete/hard_surfaced/improved not distinguished on this map), 'Macadam & Gravel' (heavy with white dashes -> graveled), 'Other Thoroughfares' (double thin line -> other_thoroughfare). Edges through unnamed junctions (e.g. Jacksonville-Heath/Colerain, Hawley-Plainfield, Savoy) omitted; names cut at tile edge (Jacksonville, Hinsdale, Richmond, Windsor) omitted except Orange.",
+ "places": [
+  "Stamford",
+  "Readsboro",
+  "Monroe Bridge",
+  "Heath",
+  "Colerain",
+  "Charlemont",
+  "Buckland",
+  "Hawley",
+  "Shelburne Falls",
+  "Savoy",
+  "W. Halifax",
+  "Halifax",
+  "Green River",
+  "Vernon",
+  "E. Northfield",
+  "Northfield",
+  "Bernardston",
+  "Winchester",
+  "Ashuelot",
+  "Warwick",
+  "Turners Falls",
+  "Greenfield",
+  "Millers Falls",
+  "Montague",
+  "Wendell",
+  "Conway",
+  "Deerfield",
+  "Sunderland",
+  "Shutesbury",
+  "N. Dana",
+  "N. Amherst",
+  "Pelham",
+  "Hatfield",
+  "Amherst",
+  "Greenwich",
+  "Plainfield",
+  "Ashfield",
+  "Cummington",
+  "Goshen",
+  "Williamsburg",
+  "Haydenville",
+  "Worthington",
+  "Peru",
+  "S. Deerfield"
+ ],
+ "edges": [
+  {
+   "a": "Readsboro",
+   "b": "Monroe Bridge",
+   "miles": 4,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Heath",
+   "b": "Charlemont",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Charlemont",
+   "b": "Hawley",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "circle south of Charlemont assigned to Hawley (label below it); Buckland label sits between"
+  },
+  {
+   "a": "Charlemont",
+   "b": "Shelburne Falls",
+   "miles": 8,
+   "surface": "paved",
+   "route_marker": "7",
+   "confidence": "high",
+   "note": "Mohawk Trail"
+  },
+  {
+   "a": "Shelburne Falls",
+   "b": "Greenfield",
+   "miles": 9,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Mohawk Trail"
+  },
+  {
+   "a": "Buckland",
+   "b": "Shelburne Falls",
+   "miles": 4,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Buckland label assigned to circle on graveled road east of the label"
+  },
+  {
+   "a": "Buckland",
+   "b": "Ashfield",
+   "miles": 5,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Buckland label assigned to circle on graveled road east of the label"
+  },
+  {
+   "a": "Colerain",
+   "b": "Shelburne Falls",
+   "miles": 7,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Colerain",
+   "b": "Greenfield",
+   "miles": 9,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "other thoroughfare, merges into paved Mohawk Trail just west of Greenfield"
+  },
+  {
+   "a": "Halifax",
+   "b": "Green River",
+   "miles": 4,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "W. Halifax",
+   "b": "Halifax",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Greenfield",
+   "b": "Bernardston",
+   "miles": 7,
+   "surface": "paved",
+   "route_marker": "2",
+   "confidence": "high"
+  },
+  {
+   "a": "Greenfield",
+   "b": "Turners Falls",
+   "miles": 3,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bernardston",
+   "b": "Northfield",
+   "miles": 6,
+   "surface": "paved",
+   "route_marker": "10",
+   "confidence": "high"
+  },
+  {
+   "a": "Turners Falls",
+   "b": "Millers Falls",
+   "miles": 4,
+   "surface": "paved",
+   "route_marker": "7",
+   "confidence": "high"
+  },
+  {
+   "a": "Northfield",
+   "b": "Millers Falls",
+   "miles": 9,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Northfield",
+   "b": "Warwick",
+   "miles": 7,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Northfield",
+   "b": "E. Northfield",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "short crowded segment"
+  },
+  {
+   "a": "Vernon",
+   "b": "E. Northfield",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "crowded area, no mileage visible"
+  },
+  {
+   "a": "Winchester",
+   "b": "Warwick",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ashuelot",
+   "b": "Winchester",
+   "miles": 3,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Millers Falls",
+   "b": "Orange",
+   "miles": 9,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Orange label cut off at tile edge ('Ora...')"
+  },
+  {
+   "a": "Warwick",
+   "b": "Orange",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "graveled from Warwick joins paved Mohawk Trail just west of Orange; '7' and '3' printed on the parts; Orange label cut off"
+  },
+  {
+   "a": "Turners Falls",
+   "b": "Montague",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Millers Falls",
+   "b": "Montague",
+   "miles": 4,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Montague circle attached to the Millers Falls-Sunderland road by a short spur"
+  },
+  {
+   "a": "Montague",
+   "b": "Sunderland",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Montague circle attached to the Millers Falls-Sunderland road by a short spur"
+  },
+  {
+   "a": "Greenfield",
+   "b": "Deerfield",
+   "miles": 9,
+   "surface": "paved",
+   "route_marker": "10",
+   "confidence": "high"
+  },
+  {
+   "a": "Deerfield",
+   "b": "Sunderland",
+   "miles": 2,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Deerfield",
+   "b": "Conway",
+   "miles": 6,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Sunderland",
+   "b": "N. Amherst",
+   "miles": 5,
+   "surface": "paved",
+   "route_marker": "116",
+   "confidence": "high"
+  },
+  {
+   "a": "N. Amherst",
+   "b": "Amherst",
+   "miles": 3,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Sunderland",
+   "b": "Shutesbury",
+   "miles": 7,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shutesbury",
+   "b": "Wendell",
+   "miles": 7,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shutesbury",
+   "b": "Pelham",
+   "miles": 4,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pelham",
+   "b": "Amherst",
+   "miles": 7,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ashfield",
+   "b": "Conway",
+   "miles": 6,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "two '6' figures near Ashfield; assignment uncertain"
+  },
+  {
+   "a": "Ashfield",
+   "b": "Goshen",
+   "miles": 6,
+   "surface": "mixed",
+   "route_marker": "112",
+   "confidence": "low",
+   "note": "graveled route 112 joins paved route 109 just before Goshen"
+  },
+  {
+   "a": "Cummington",
+   "b": "Goshen",
+   "miles": 7,
+   "surface": "paved",
+   "route_marker": "109",
+   "confidence": "high"
+  },
+  {
+   "a": "Goshen",
+   "b": "Williamsburg",
+   "miles": 5,
+   "surface": "paved",
+   "route_marker": "109",
+   "confidence": "high"
+  },
+  {
+   "a": "Williamsburg",
+   "b": "Haydenville",
+   "miles": 2,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Peru",
+   "b": "Worthington",
+   "miles": 7,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "line style partly unclear near Worthington"
+  }
+ ]
+}
