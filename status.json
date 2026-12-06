@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T02:57:39.477762+00:00",
+ "generated": "2026-12-06T03:03:53.953206+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 2935,
    "held": 0,
    "pilot": 0,
-   "claimed": 2,
+   "claimed": 1,
    "stale": 0,
-   "done": 7
+   "done": 8
   }
  },
  "issues": {
-  "issues": 5,
-  "pages": 14,
+  "issues": 6,
+  "pages": 16,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -51,7 +51,7 @@
     "priced_items": 9,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -172,14 +172,14 @@
   {
    "who": "Patrick Zhao",
    "units": {
-    "issues_touched": 5,
-    "pages": 12,
-    "ads": 190,
-    "items": 406,
-    "priced_items": 138,
+    "issues_touched": 6,
+    "pages": 14,
+    "ads": 209,
+    "items": 576,
+    "priced_items": 263,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -187,22 +187,22 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 8,
-   "items": 6123,
-   "last": "2026-12-06T02:57:39.206858+00:00",
-   "open": 1,
+   "done": 9,
+   "items": 6142,
+   "last": "2026-12-06T03:03:53.680385+00:00",
+   "open": 0,
    "by_type": {
     "ads_page": {
-     "tasks": 6,
-     "items": 190
+     "tasks": 7,
+     "items": 209
     },
     "dun_refbook_pages": {
      "tasks": 2,
      "items": 5933
     }
    },
-   "done_24h": 8,
-   "done_7d": 8,
+   "done_24h": 9,
+   "done_7d": 9,
    "first": "2026-12-05T22:54:20.921203+00:00"
   },
   {
@@ -572,13 +572,6 @@
  ],
  "in_progress": [
   {
-   "task_id": "AP_sn85042354_19100401e1_p01",
-   "type": "ads_page",
-   "who": "Patrick Zhao",
-   "claimed_at": "2026-12-06T02:57:39.206858+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn85042354_19050102e1_p01",
    "type": "ads_page",
    "who": "Ame",
@@ -587,6 +580,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn85042354_19100401e1_p01",
+   "type": "ads_page",
+   "who": "Patrick Zhao",
+   "claimed_at": "2026-12-06T02:57:39.206858+00:00",
+   "done_at": "2026-12-06T03:03:53.680385+00:00",
+   "items": 19,
+   "tokens": 247635,
+   "usage": "",
+   "notes": "Model: Claude Opus 5.5 (one medium-effort subagent per page). loc.gov issue lookup HTTP 403, but for this 1910 issue the params' estimated iiif_base was CORRECT (0538=p.1, 0539=p.2; 0537 does not exist), unlike the 1900/1905 sn85042354 tasks which were one too high. Issue has 18 pages; task covered 1-2. s01 front page: 3 ads (masthead ear and temperature box doubtful; sweep-found possible reading "
+  },
   {
    "task_id": "AP_sn85042354_19000402e1_p03",
    "type": "ads_page",
