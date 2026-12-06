@@ -1,6 +1,6 @@
 # Task type `ads_page`: find and transcribe every ad on a newspaper page
 
-Version: v2 (2026-12-05). Output schema `ads_page/v2`. v2 records every individual ad, including each classified ad, as its own record, and keeps the full verbatim text of every ad (`full_text`); v1 grouped a classified column into one record and kept only item lines. Don't edit this file in a collaborator session: everyone's output must be comparable.
+Version: v2.1 (2026-12-06). Output schema `ads_page/v2` (unchanged from v2; v2.1 changes only how pages are fetched and how the work is batched, and adds `--tokens`). v2 records every individual ad, including each classified ad, as its own record, and keeps the full verbatim text of every ad (`full_text`); v1 grouped a classified column into one record and kept only item lines. Don't edit this file in a collaborator session: everyone's output must be comparable.
 
 ## Why pages, not detector crops
 A recall audit (`output/ads_recall/summary.md`) found that Newspaper Navigator boxes cover only 45% of hand-labelled ads, and NN plus the American Stories layout model 66%. Neither finds classified columns, legal notices or reading notices. So the unit of work here is a whole page: you find every ad yourself, record where it is, and transcribe it with the same record fields and rules as `ads_transcribe` v2.
@@ -19,7 +19,7 @@ A task lists one or more Chronicling America pages (`pages` in params: `page_id`
 4. Validate and fix anything reported:
    `python3 -I scripts/ads/validate_page.py /tmp/task/params.json /tmp/task/out`
 5. Finish:
-   `python3 scripts/queue.py done --who "<name>" --id <task_id> --results /tmp/task/out --items <number of ads> --notes "<problems>"`
+   `python3 scripts/queue.py done --who "<name>" --id <task_id> --results /tmp/task/out --items <number of ads> --tokens <sum of subagent token counts> --notes "<problems>"`
 
 ### A. Inventory from the overview (before reading any tile)
 Open `overview.jpg`. Count the page's text columns and number them 1, 2, ... from the left. Then go **column by column, top to bottom**, and list every block that is or may be an ad, with a rough box in page fractions read off the grid. Write the list down (in your notes or a scratch file) as the inventory: `a001 col 1 0.02-0.16 x 0.05-0.30 display "Ayer's"`. Number ads in this reading order: column 1 top to bottom, then column 2, and so on. An ad spanning several columns gets its number when you reach it in its leftmost column.
@@ -45,19 +45,11 @@ Go back to the overview. For each column, count the ads whose box starts in that
 ### E. Page summary
 Write `page.json` (schema below), with how many tiles and zooms you looked at.
 
-## Mechanics that save usage (v2.1 draft on branch claude/efficiency; output unchanged)
+## Mechanics that save usage (v2.1; output unchanged)
+- **Pages are cropped.** The fetcher tiles only the printed area of the page, leaving out film borders and blank margins. The cores still cover the whole page, and tile and zoom ticks are still page fractions, so boxes and coordinates work exactly as before. `tiles.json` records the `content_box`. If you see print cut off at a tile edge that is also the edge of the crop, zoom on it and say so in `page_notes`.
 - **Open images in batches.** Open all tiles of one column, or one row, in a single turn with parallel reads, rather than one image per turn. Every turn re-sends the whole conversation.
-- **Write records in batches.** Write all records for a page (or for one column of a busy page) with one script call that creates the `aNNN.json` files. Don't make one tool call per ad. The file layout stays the same, so the validator is unchanged.
-- **Record cost.** Pass `--tokens <sum of the token counts your subagents reported>` to `queue.py done`.
-- **Very large ads.** A single ad taking more than about a quarter of the page, or showing more than about 40 prices, is handled in chunks; see "Very large ads" below.
-
-## Very large ads (draft)
-Full-page price lists are where items get dropped: omissions rise with ad length (`notes/efficiency.md`, section 14). For such an ad:
-1. In the inventory, mark it `big` with a rough count of its price lines.
-2. Split its box into horizontal bands, each up to about 2000 native px tall and holding roughly 20-40 price lines. Use one zoom per band.
-3. Transcribe each band as its own unit, using a fresh subagent for each band if the page uses subagents. A price line belongs to the band that contains the centre of that line, which is the same rule as tile cores.
-4. Join the bands' text in reading order into the ad's single record (`full_text` and items), and say in `notes` how many bands there were.
-5. Check: count the price-like strings in the joined `full_text` and in the image's price columns. Re-read any band where the counts differ.
+- **Write records in batches.** Write all records for a page (or for one column of a busy page) with one script call that creates the `aNNN.json` files. Don't make one tool call per ad. The file layout is unchanged.
+- **Effort:** Opus at medium effort (see COLLABORATE.md, "Which model").
 
 ## What counts as an ad (one record each)
 Record every paid notice on the page. Use `format` for the physical form and `ad_kind` for the business.

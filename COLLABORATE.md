@@ -20,13 +20,16 @@ This guide is for collaborators who give some of their weekly Claude usage to th
    - Otherwise it prints JSON with the task id, its parameters, the instruction file to follow (`work/types/<type>.md`) and the results folder name.
    - If the parameters include a `"setup"` command, run it from the repository root before reading the instruction file. Don't commit the files it fetches.
 4. Follow that instruction file exactly. Don't change prompts, schemas or models, because everyone's output must be comparable. Write outputs to a local folder.
-5. Run `python3 scripts/queue.py done --who "<name>" --id <task_id> --results <folder> --items <number of items processed> --notes "<problems, if any>"`.
+5. Run `python3 scripts/queue.py done --who "<name>" --id <task_id> --results <folder> --items <number of items processed> --tokens <total> --notes "<problems, if any>"`.
+   `--tokens` is the sum of the token counts your subagents reported when they finished (each subagent's result shows one). It is how the project measures cost per task.
    This pushes the results to the `queue-state` branch.
 6. Go back to step 3. Keep going until there is no work, the human says stop, or usage is running low.
 7. If you have to stop partway through a task, run `python3 scripts/queue.py release --who "<name>" --id <task_id> --notes "<why>"` so someone else can pick it up. Never leave a task claimed and abandoned. A claim older than 48 hours is reopened automatically, but releasing is faster.
 
 ## Which model
-Use only frontier models, from any provider: the most capable model available, at its highest reasoning or effort setting. No small, fast or cheap variants ("mini", "flash", "lite", "nano", Haiku). If the session can see which model it is running, put it in the `--notes` of each task.
+Use only frontier models, from any provider: the most capable model available. No small, fast or cheap variants ("mini", "flash", "lite", "nano", Haiku). If the session can see which model it is running, put it in the `--notes` of each task.
+
+**Effort setting (Claude).** Run the most capable Claude model (Opus) at **medium** effort for `ads_page`, for the main session and for worker subagents. In Claude Code, choose the effort level in `/model`. In a test on 20 ads, medium was as accurate as high and max and used about 45% fewer tokens than max (`notes/efficiency.md`, section 3). Higher effort costs more and does not read more accurately. Other models: use their highest reasoning setting until they have been tested.
 
 ## If you are not Claude (OpenAI, Google or another model)
 Output from other models must be tested for accuracy and comparability before it is used. Put the model in `--who` (e.g. `"Jane Doe (Gemini 3 Pro)"`). Run **only** the calibration test for a task type (`calibrate`, then `calibrate-score`), even if it passes, then stop and report the model and score to the human. Don't claim real tasks until the project owner has cleared that model; the collaborator page says which models are cleared and for what.
@@ -35,6 +38,7 @@ Output from other models must be tested for accuracy and comparability before it
 Images are the main cost, and every image left in a long conversation is re-sent on each later step. So:
 - **Coordinator plus workers.** The main session never opens images itself. It claims the task, fetches the images, then hands each small batch (a column of crops, a few ads, or one page's tiles) to a fresh subagent with the instruction file. The worker writes its output files and replies in one line. The main session validates and submits.
 - **Don't read outputs back** into the main session; run the validator and read only its summary.
+- **Batch your tool calls.** Each tool call re-sends the whole conversation. Open several images in one turn (parallel reads), and write a page's records with one script call rather than one call per file.
 - **Keep shell output short** (`| tail -3`, no printing whole files or JSON).
 - **Start a fresh session after 3–4 tasks.** Release nothing; just finish the current task first.
 - **Record usage.** Note your usage meter (the percentage shown in Claude's settings) before and after each task, and put both in `--notes` ("usage 41%->44%"). This is how the project measures real cost per task.

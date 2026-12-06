@@ -1,6 +1,6 @@
 """Fetch whole newspaper pages as an overview plus overlapping tiles, for an ads_page task (rate-limited, ~1 request/s).
 
-python3 -I scripts/ads/fetch_page_tiles.py PARAMS.json OUTDIR [--grid COLSxROWS] [--min-scale 0.8]
+python3 -I scripts/ads/fetch_page_tiles.py PARAMS.json OUTDIR [--grid COLSxROWS] [--min-scale 0.8] [--no-crop]
 python3 -I scripts/ads/fetch_page_tiles.py --zoom PAGE_ID X0 Y0 X1 Y1 PARAMS.json OUTDIR   (fractions of the PAGE)
   --overview-only     fetch only overview.jpg for each page (one request per page; used by market_tables to find the reports)
   --only ID1,ID2      fetch tiles only for these page_ids
@@ -125,6 +125,47 @@ def spans(n):
     return iv, core
 
 
+def content_box(path, pad=0.012):
+    """Page-fraction box (x0, y0, x1, y1) of the printed area of an un-annotated page image.
+
+    Strips solid dark film borders, then blank margins, and adds `pad` on each side. Returns (0, 0, 1, 1) if Pillow
+    is missing or the result looks implausible (under 40% of the page in either direction)."""
+    try:
+        from PIL import Image
+    except ImportError:
+        return (0.0, 0.0, 1.0, 1.0)
+    im = Image.open(path).convert("L")
+    w, h = im.size
+    px = im.load()
+    dark = [[px[x, y] < 110 for x in range(w)] for y in range(h)]
+    rows = [sum(r) / w for r in dark]
+    cols = [sum(dark[y][x] for y in range(h)) / h for x in range(w)]
+
+    def smooth(v, k=4):
+        return [sum(v[max(0, i - k):i + k + 1]) / len(v[max(0, i - k):i + k + 1]) for i in range(len(v))]
+
+    def bounds(v):
+        v = smooth(v)
+        n = len(v)
+        a, b = 0, n - 1
+        while a < n // 3 and v[a] > 0.5:          # film border (mostly dark)
+            a += 1
+        while b > 2 * n // 3 and v[b] > 0.5:
+            b -= 1
+        while a < n // 3 and v[a] < 0.006:        # blank margin
+            a += 1
+        while b > 2 * n // 3 and v[b] < 0.006:
+            b -= 1
+        return a / n, (b + 1) / n
+
+    x0, x1 = bounds(cols)
+    y0, y1 = bounds(rows)
+    box = (max(0.0, x0 - pad), max(0.0, y0 - pad), min(1.0, x1 + pad), min(1.0, y1 + pad))
+    if box[2] - box[0] < 0.4 or box[3] - box[1] < 0.4:
+        return (0.0, 0.0, 1.0, 1.0)
+    return tuple(round(v, 4) for v in box)
+
+
 def fetch_region(svc, dims, box, path, label=True):
     """Fetch page-fraction box (x0, y0, x1, y1) at native resolution (downscaled only if > MAX_PX). Returns scale or None."""
     x0, y0, x1, y1 = box
@@ -182,6 +223,9 @@ def annotate(path, box, min_long=1200):
     im.save(path, quality=90)
 
 
+CONTENT = {}  # overview path -> content box of the page (page fractions), filled by overview()
+
+
 def overview(svc, path):
     b = get(f"{svc}/full/!{OVERVIEW_PX},{OVERVIEW_PX}/0/default.jpg")
     if b is None:
@@ -192,6 +236,10 @@ def overview(svc, path):
         from PIL import Image, ImageDraw, ImageFont
     except ImportError:
         return True
+    try:
+        CONTENT[path] = content_box(path)
+    except Exception:
+        CONTENT[path] = (0.0, 0.0, 1.0, 1.0)
     im = Image.open(path).convert("RGB")
     w, h = im.size
     d = ImageDraw.Draw(im)
@@ -218,6 +266,9 @@ def page_by_id(P, pid):
 def main():
     args = sys.argv[1:]
     zoom, grid, min_scale = None, None, 0.8
+    crop = "--no-crop" not in args
+    if not crop:
+        args.remove("--no-crop")
     if args and args[0] == "--zoom":
         zoom = (args[1], tuple(map(float, args[2:6])))
         args = args[6:]
@@ -289,11 +340,21 @@ def main():
         if not svc:
             index[pid] = "fetch_failed"; print(f"{pid}: FAILED ({note or 'info.json'})"); continue
         W, H = dims
+        ovp = os.path.join(pdir, "overview.jpg")
+        ok = overview(svc, ovp)
+        # Crop: tile only the printed area (film borders and blank margins removed). Cores still reach the page edges.
+        cb = CONTENT.get(ovp, (0.0, 0.0, 1.0, 1.0)) if crop else (0.0, 0.0, 1.0, 1.0)
         limit = MAX_PX / min_scale
-        nc, nr = grid if grid else (n_tiles(W, limit), n_tiles(H, limit))
-        xs, xcore = spans(nc)
-        ys, ycore = spans(nr)
-        ok = overview(svc, os.path.join(pdir, "overview.jpg"))
+        nc, nr = grid if grid else (n_tiles(W * (cb[2] - cb[0]), limit), n_tiles(H * (cb[3] - cb[1]), limit))
+
+        def mapped(n, a, b):
+            iv, core = spans(n)
+            iv = [(a + (b - a) * u, a + (b - a) * v) for u, v in iv]
+            core = [(a + (b - a) * u, a + (b - a) * v) for u, v in core]
+            core[0] = (0.0, core[0][1]); core[-1] = (core[-1][0], 1.0)
+            return iv, core
+        xs, xcore = mapped(nc, cb[0], cb[2])
+        ys, ycore = mapped(nr, cb[1], cb[3])
         tiles = []
         for r in range(nr):
             for c in range(nc):
@@ -305,6 +366,7 @@ def main():
                               "core": [round(xcore[c][0], 4), round(ycore[r][0], 4), round(xcore[c][1], 4), round(ycore[r][1], 4)],
                               "scale": sc, "fetched": sc is not None})
         meta = {"page_id": pid, "service": svc, "native_size": [W, H], "grid": [nc, nr], "overlap": OVERLAP,
+                "content_box": list(cb),
                 "tiles": tiles, "note": note, "complete": ok}
         json.dump(meta, open(meta_path, "w"), indent=1)
         index[pid] = "ok" if ok else "partial"
@@ -315,4 +377,5 @@ def main():
     json.dump(old, open(ip, "w"), indent=1)
 
 
-main()
+if __name__ == "__main__":
+    main()
