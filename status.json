@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:34:19.259221+00:00",
+ "generated": "2026-12-06T19:39:51.829305+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -13,9 +13,9 @@
    "ready": 16476,
    "held": 0,
    "pilot": 0,
-   "claimed": 4,
+   "claimed": 3,
    "stale": 0,
-   "done": 23
+   "done": 24
   },
   "ads_page": {
    "ready": 9218371,
@@ -52,7 +52,7 @@
  },
  "dun": {
   "images_total": 31993,
-  "images_done": 46,
+  "images_done": 48,
   "editions": 25,
   "volumes": 53,
   "printed_pages_per_image": 2
@@ -111,7 +111,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -288,7 +288,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -399,7 +399,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -465,8 +465,8 @@
     "ads": 0,
     "items": 0,
     "priced_items": 0,
-    "dun_pages": 2,
-    "dun_lines": 0,
+    "dun_pages": 4,
+    "dun_lines": 3110,
     "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
@@ -475,27 +475,27 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 1,
-   "items": 0,
-   "last": "2026-12-06T19:34:16.276267+00:00",
-   "open": 4,
+   "done": 2,
+   "items": 3110,
+   "last": "2026-12-06T19:39:49.149576+00:00",
+   "open": 3,
    "by_type": {
     "dun_refbook_pages": {
-     "tasks": 1,
-     "items": 0
+     "tasks": 2,
+     "items": 3110
     }
    },
-   "done_24h": 1,
-   "done_7d": 1,
+   "done_24h": 2,
+   "done_7d": 2,
    "first": "2026-12-06T19:21:53.046870+00:00",
    "limits": {
-    "at": "2026-12-06T19:34:18.660379+00:00",
+    "at": "2026-12-06T19:39:51.259663+00:00",
     "five_hour": {
-     "used_pct": 9.0,
+     "used_pct": 14.0,
      "resets_at": "2026-12-06T23:00:00+00:00"
     },
     "seven_day": {
-     "used_pct": 81.0,
+     "used_pct": 82.0,
      "resets_at": "2026-12-07T11:00:00+00:00"
     }
    }
@@ -576,7 +576,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 94,
+    "issues_complete": 87,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -973,13 +973,6 @@
    "stale": false
   },
   {
-   "task_id": "Djan1905v147p1_0171",
-   "type": "dun_refbook_pages",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-06T19:21:57.101326+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84026836_18720109e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -1023,6 +1016,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "Djan1905v147p1_0171",
+   "type": "dun_refbook_pages",
+   "who": "Lorenzo Ruffino",
+   "claimed_at": "2026-12-06T19:21:57.101326+00:00",
+   "done_at": "2026-12-06T19:39:49.149576+00:00",
+   "items": 3110,
+   "tokens": 258634,
+   "usage": "",
+   "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus 5.5 low effort, scan-workers (tokens = 2 transcription workers; spot-check worker not counted). 3110 rows, 0 hard errors, tesseract ok. All Chicago: town index found 0 headings (city listing), so towns are the workers' (town_source none); 218 rows at the top carry '(continued from previous page)' and are Chicago too (image 170 al"
+  },
   {
    "task_id": "Djan1910v167p1_0321",
    "type": "dun_refbook_pages",
@@ -1561,17 +1565,6 @@
    "tokens": 107821,
    "usage": "",
    "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 1 report/21 quotations on s04: Financial and Commercial (McLear & Son gold/bonds/stocks + Wholesale Prices section). Union Pacific '?9 1/2' null; partly: 5-20s 1865 114 5/8, Currency 6s 113 1/2, NY Central 97 5/8, Reading 58 1/4, corn 67c. s01 passing coal prices in news excluded (noted). s02,s03 none. Usage m"
-  },
-  {
-   "task_id": "MT_sn84026837_18721017e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T17:42:36.907641+00:00",
-   "done_at": "2026-12-06T17:44:33.585084+00:00",
-   "items": 22,
-   "tokens": 103586,
-   "usage": "",
-   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 2 reports/22 quotations, all s04: Financial and Commercial gold/securities (17 q; 6 faint prices null: 5-20s 1868, 10-40s, Currency 6s, New 5s, NY Central, NY Central Script; 3 partly: US 6s 1881, Erie, Reading) + Wholesale Prices (5 q). s01-s03 none (McLear bond ad excluded). Usage meter not visible."
   }
  ],
  "released": [
