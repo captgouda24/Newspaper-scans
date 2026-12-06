@@ -1,0 +1,41 @@
+{
+ "tile_id": "c26_maine_r3c2",
+ "map_id": "clason1926_maine",
+ "model": "claude-opus",
+ "reading": "Legend crop shows only Concrete Roads (dashed-in-double line), Through Routes (heavy solid line), Other Thoroughfares (thin double line) and mileage numbers; no paved/hard surfaced/graveled/improved symbols appear. Most lines in this tile are rivers/lake shores. Only two road edges have both endpoints named and visible; roads leaving the tile (heavy line south from Greenville marked 6, double line SE from Katahdin Iron Works marked 13, through route marked 34 in SW corner) have no legible far endpoint and are omitted.",
+ "places": [
+  "Seboomook",
+  "North East Carry",
+  "Kineo",
+  "Rockwood",
+  "West Outlet",
+  "Long Pond",
+  "Tarratine",
+  "Capens",
+  "Sugar Island",
+  "Greenville Junction",
+  "Greenville",
+  "Kokadjo",
+  "Katahdin Iron Works"
+ ],
+ "edges": [
+  {
+   "a": "Greenville",
+   "b": "Kokadjo",
+   "miles": 19,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Thin double line; '19' printed along the segment."
+  },
+  {
+   "a": "Greenville Junction",
+   "b": "Greenville",
+   "miles": 1,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Very short double-line segment; italic '1' below it read as mileage, but its style differs from other mileage figures."
+  }
+ ]
+}

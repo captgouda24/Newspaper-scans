@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T20:01:07.098867+00:00",
+ "generated": "2026-12-06T20:01:16.677399+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,9 +29,9 @@
    "ready": 187,
    "held": 0,
    "pilot": 0,
-   "claimed": 3,
+   "claimed": 2,
    "stale": 0,
-   "done": 2
+   "done": 3
   },
   "market_tables": {
    "ready": 2642187,
@@ -243,7 +243,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -288,7 +288,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -319,7 +319,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 3,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -475,25 +475,25 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 7,
-   "items": 11989,
-   "last": "2026-12-06T20:01:01.146106+00:00",
-   "open": 3,
+   "done": 8,
+   "items": 11991,
+   "last": "2026-12-06T20:01:11.008798+00:00",
+   "open": 2,
    "by_type": {
     "dun_refbook_pages": {
      "tasks": 5,
      "items": 11929
     },
     "map_edges": {
-     "tasks": 2,
-     "items": 60
+     "tasks": 3,
+     "items": 62
     }
    },
-   "done_24h": 7,
-   "done_7d": 7,
+   "done_24h": 8,
+   "done_7d": 8,
    "first": "2026-12-06T19:21:53.046870+00:00",
    "limits": {
-    "at": "2026-12-06T20:01:06.210517+00:00",
+    "at": "2026-12-06T20:01:16.117070+00:00",
     "five_hour": {
      "used_pct": 28.0,
      "resets_at": "2026-12-06T23:00:00+00:00"
@@ -545,7 +545,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 28,
+    "issues_complete": 30,
     "market_reports": 69,
     "quotes": 763
    },
@@ -580,7 +580,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 87,
+    "issues_complete": 88,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1005,13 +1005,6 @@
    "stale": false
   },
   {
-   "task_id": "M00238",
-   "type": "map_edges",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-06T19:47:15.266498+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720213e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -1020,6 +1013,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "M00238",
+   "type": "map_edges",
+   "who": "Lorenzo Ruffino",
+   "claimed_at": "2026-12-06T19:47:15.266498+00:00",
+   "done_at": "2026-12-06T20:01:11.008798+00:00",
+   "items": 2,
+   "tokens": 26065,
+   "usage": "",
+   "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 2 edges, 1 low confidence, schema ok. LEGEND MISMATCH (all Maine tiles): the Maine sheet legend shows only Concrete, Through Routes and Other Thoroughfares; Through Routes (heavy solid line) has no class in map_edges.md, so those edges have surface 'unclear', low confidence. Please add a class fo"
+  },
   {
    "task_id": "M00243",
    "type": "map_edges",
@@ -1558,17 +1562,6 @@
    "tokens": 122802,
    "usage": "",
    "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 5 reports/70 quotations, all s03 col 4 Financial and Commercial: McLear Financial Quotations (Wilmington June 8), Philadelphia Markets June 7, Baltimore Markets June 7, Philadelphia by Telegraph June 8, Philadelphia Cattle June 6. 4 validator warnings from '$5 25' space-cents and '$1,10' comma prices (recorded"
-  },
-  {
-   "task_id": "MT_sn84026837_18721008e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T17:55:32.672566+00:00",
-   "done_at": "2026-12-06T17:57:40.311506+00:00",
-   "items": 21,
-   "tokens": 99168,
-   "usage": "",
-   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 2 reports/21 quotations on s04: Financial and Commercial (securities/gold) + Wholesale Prices. Blurred fractions null: Gold '112 ?/8', 5-20s 1865 '115 3/?', NY Central '93 1/?', Reading '56 1/?', UP '38 ?/4'; 5-20s 1868 114 1/2 partly. s01-s03 none (McLear bond ad excluded). Usage meter not visible."
   }
  ],
  "released": [
