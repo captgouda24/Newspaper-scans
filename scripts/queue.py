@@ -139,8 +139,11 @@ def _source_rows(src):
             yield dict(zip(hdr, line.rstrip("\n").split("\t")))
 
 
-def _source_tid(r, first):
-    return f"AP_{r['lccn']}_{r['dateed'][:8]}e{int(r['edition'])}_p{first:02d}"
+def _source_tid(r, first, src=None):
+    """Task ids: ads pages AP_<lccn>_<date>e<ed>_p<NN>; whole-issue sources (pages_per_task 0) <PREFIX>_<lccn>_<date>e<ed>."""
+    prefix = (src or {}).get("id_prefix", "AP")
+    base = f"{prefix}_{r['lccn']}_{r['dateed'][:8]}e{int(r['edition'])}"
+    return base if int((src or {}).get("pages_per_task", 2)) == 0 else f"{base}_p{first:02d}"
 
 
 def source_candidates(src, taken, done_ids, k):
@@ -149,8 +152,9 @@ def source_candidates(src, taken, done_ids, k):
     out, n, every = [], int(src.get("pages_per_task", 2)), int(src.get("replicate_every", 0))
     for r in _source_rows(src):
         npg = int(r["n_pages"])
-        for first in range(1, npg + 1, n):
-            tid = _source_tid(r, first)
+        step = n if n > 0 else max(npg, 1)   # pages_per_task 0 = the whole issue in one task
+        for first in range(1, npg + 1, step):
+            tid = _source_tid(r, first, src)
             cand = None
             if tid not in taken:
                 cand = tid
@@ -159,7 +163,7 @@ def source_candidates(src, taken, done_ids, k):
                     and tid + "_R" not in taken:
                 cand = tid + "_R"
             if cand:
-                out.append((cand, r, list(range(first, min(first + n, npg + 1)))))
+                out.append((cand, r, list(range(first, min(first + step, npg + 1)))))
                 if len(out) >= k:
                     return out
     return out
@@ -342,8 +346,9 @@ def write_status():
         d = by_type.setdefault(t["type"], {"ready": 0, "held": 0, "pilot": 0, "claimed": 0, "stale": 0, "done": 0})
         d[s] = d.get(s, 0) + 1
     for name, src in load_sources():
-        made = sum(1 for t in tasks if t["type"] == src["type"] and t["task_id"].startswith("AP_")
-                   and not t["task_id"].endswith("_R"))  # every AP_ task is one of the source's tasks
+        pre = src.get("id_prefix", "AP") + "_"
+        made = sum(1 for t in tasks if t["type"] == src["type"] and t["task_id"].startswith(pre)
+                   and not t["task_id"].endswith("_R"))  # every task with the source's prefix is one of its tasks
         d = by_type.setdefault(src["type"], {"ready": 0, "held": 0, "pilot": 0, "claimed": 0, "stale": 0, "done": 0})
         d[src.get("status", "ready")] = d.get(src.get("status", "ready"), 0) + max(0, int(src.get("n_tasks", 0)) - made)
     ttype = {t["task_id"]: t["type"] for t in tasks}
