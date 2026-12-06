@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T21:02:03.969997+00:00",
+ "generated": "2026-12-06T21:03:42.814601+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,9 +29,9 @@
    "ready": 167,
    "held": 0,
    "pilot": 0,
-   "claimed": 4,
+   "claimed": 3,
    "stale": 0,
-   "done": 21
+   "done": 22
   },
   "market_tables": {
    "ready": 2642187,
@@ -68,7 +68,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -243,7 +243,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 38,
+    "issues_complete": 36,
     "market_reports": 69,
     "quotes": 763
    },
@@ -321,7 +321,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -436,7 +436,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 84,
+    "issues_complete": 80,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -512,7 +512,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -549,7 +549,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -941,18 +941,18 @@
    },
    "checked": "",
    "calib": [],
-   "done": 2,
-   "items": 51,
-   "last": "2026-12-06T21:00:44.331083+00:00",
-   "open": 3,
+   "done": 3,
+   "items": 87,
+   "last": "2026-12-06T21:02:22.707004+00:00",
+   "open": 2,
    "by_type": {
     "map_edges": {
-     "tasks": 2,
-     "items": 51
+     "tasks": 3,
+     "items": 87
     }
    },
-   "done_24h": 2,
-   "done_7d": 2,
+   "done_24h": 3,
+   "done_7d": 3,
    "first": "2026-12-06T20:40:49.474248+00:00",
    "limits": null
   }
@@ -1008,13 +1008,6 @@
    "stale": false
   },
   {
-   "task_id": "M00272",
-   "type": "map_edges",
-   "who": "Benjamin Bjerkan-Wade",
-   "claimed_at": "2026-12-06T20:44:43.661572+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84020594_18720502e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -1058,6 +1051,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "M00272",
+   "type": "map_edges",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-06T20:44:43.661572+00:00",
+   "done_at": "2026-12-06T21:02:22.707004+00:00",
+   "items": 36,
+   "tokens": 66967,
+   "usage": "",
+   "notes": "budget: one batch of 5; model claude-opus-5-5 default effort; general-purpose worker (scan-worker type not loaded in this session)"
+  },
   {
    "task_id": "M00232",
    "type": "map_edges",
@@ -1596,17 +1600,6 @@
    "tokens": 112817,
    "usage": "",
    "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. Usage meter not visible. 2 reports/22 q. s01 Philadelphia Markets Mar 25 (10 q; gold premium 15\u00bd). s04 Financial and Commercial (12 q; Franklin Loan '16 1/?' null; several fractions partly; 1865 printed twice; '7-20s' as printed). s02,s03 none."
-  },
-  {
-   "task_id": "MT_sn84020594_18730206e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:37:17.516722+00:00",
-   "done_at": "2026-12-06T18:40:11.206560+00:00",
-   "items": 20,
-   "tokens": 103390,
-   "usage": "",
-   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. Usage meter not visible. 2 reports/20 q. s01 Philadelphia Markets (9 q; red wheat '90@93' probably $1.90-1.93 abbreviated, kept as printed; 'not spring, 75' maybe misprint). s04 Robinson Stocks, Gold (11 q; gold 113 5/8 maybe 118; 6 bond/UP fractions null; '7-20s' as printed). s02,s03 none."
   }
  ],
  "released": [

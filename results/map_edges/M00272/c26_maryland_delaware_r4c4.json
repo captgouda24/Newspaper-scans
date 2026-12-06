@@ -1,0 +1,362 @@
+{
+ "tile_id": "c26_maryland_delaware_r4c4",
+ "map_id": "c26_maryland_delaware",
+ "model": "claude-opus-5-5",
+ "reading": "Legend crop shows Paved, Macadam & Gravel, Other Thoroughfares (dirt or unimproved); mapped to paved, graveled, other_thoroughfare.",
+ "places": [
+  "Baden",
+  "Aquasco",
+  "Lower Marlboro",
+  "Huntingtown",
+  "Chesapeake Beach",
+  "Hughesville",
+  "Benedict",
+  "Charlotte Hall",
+  "Mechanicsville",
+  "Prince Frederick",
+  "Mutual",
+  "Broomes Isld.",
+  "Laurel Grove",
+  "St. Leonard",
+  "Lusbys",
+  "Sollers",
+  "Hollywood",
+  "Chaptico",
+  "Morganza",
+  "Milestown",
+  "River Springs",
+  "Leonardtown",
+  "Solomons",
+  "Great Mills",
+  "Park Hall",
+  "Valley Lee",
+  "St Inigoes",
+  "Hudson",
+  "James",
+  "Cornersville",
+  "Cambridge",
+  "E. New Market",
+  "Trappe",
+  "Church Cr.",
+  "Taylors Isld",
+  "Shorters Landing",
+  "Lakesville",
+  "Crapo",
+  "Toddville",
+  "Wingate",
+  "Bishops",
+  "Fishing Cr.",
+  "Hoopersville",
+  "Bloodsworth Island"
+ ],
+ "edges": [
+  {
+   "a": "Baden",
+   "b": "Aquasco",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hughesville",
+   "b": "Benedict",
+   "miles": 6,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hughesville",
+   "b": "Charlotte Hall",
+   "miles": 4,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Charlotte Hall name cut at tile edge ('e Hall'); line partly solid near Charlotte Hall"
+  },
+  {
+   "a": "Charlotte Hall",
+   "b": "Mechanicsville",
+   "miles": 3,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "names partly cut at tile edge"
+  },
+  {
+   "a": "Mechanicsville",
+   "b": "Laurel Grove",
+   "miles": 2,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "solid then macadam-gravel pattern; two '2' labels near the segment, one may belong to a side road"
+  },
+  {
+   "a": "Laurel Grove",
+   "b": "Hollywood",
+   "miles": 8,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "other thoroughfare near Laurel Grove, macadam-gravel toward Hollywood"
+  },
+  {
+   "a": "Benedict",
+   "b": "Prince Frederick",
+   "miles": 8,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "crosses Patuxent at Benedict"
+  },
+  {
+   "a": "Huntingtown",
+   "b": "Prince Frederick",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Prince Frederick",
+   "b": "St. Leonard",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "printed 3 to an unnamed junction then 4 to St. Leonard"
+  },
+  {
+   "a": "Prince Frederick",
+   "b": "Mutual",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "printed 3 to an unnamed junction then 2 to Mutual"
+  },
+  {
+   "a": "Mutual",
+   "b": "Broomes Isld.",
+   "miles": 4,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "St. Leonard",
+   "b": "Lusbys",
+   "miles": 5,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lusbys",
+   "b": "Solomons",
+   "miles": 8,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Solomons",
+   "b": "Great Mills",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "other thoroughfare south from Solomons across the Patuxent mouth (possibly ferry), then macadam-gravel 5 to Great Mills"
+  },
+  {
+   "a": "Chaptico",
+   "b": "Morganza",
+   "miles": 4,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Morganza",
+   "b": "Laurel Grove",
+   "miles": 1,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin line, faint"
+  },
+  {
+   "a": "Morganza",
+   "b": "Milestown",
+   "miles": 8,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Milestown",
+   "b": "River Springs",
+   "miles": 4,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Morganza",
+   "b": "Leonardtown",
+   "miles": 7,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Leonardtown",
+   "b": "Great Mills",
+   "miles": 7,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Great Mills",
+   "b": "Park Hall",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Park Hall",
+   "b": "St Inigoes",
+   "miles": 6,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "St Inigoes dot not visible in tile"
+  },
+  {
+   "a": "Great Mills",
+   "b": "Valley Lee",
+   "miles": 3,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "James",
+   "b": "Hudson",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "a '2' printed between James-Hudson and Hudson-Cornersville, attribution unclear"
+  },
+  {
+   "a": "Hudson",
+   "b": "Cornersville",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "a '2' printed nearby, attribution unclear"
+  },
+  {
+   "a": "Cornersville",
+   "b": "Cambridge",
+   "miles": 8,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "other thoroughfare from Cornersville, paved into Cambridge"
+  },
+  {
+   "a": "Cambridge",
+   "b": "Church Cr.",
+   "miles": 6,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Church Cr.",
+   "b": "Taylors Isld",
+   "miles": 9,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cambridge",
+   "b": "Shorters Landing",
+   "miles": 13,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "other thoroughfare from Cambridge, then macadam-gravel to Shorters Landing"
+  },
+  {
+   "a": "Church Cr.",
+   "b": "Lakesville",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "macadam-gravel south of Church Cr., paved further; 11 printed on the Church Cr. side before an unnamed junction"
+  },
+  {
+   "a": "Church Cr.",
+   "b": "Fishing Cr.",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via unnamed junction; last part other thoroughfare"
+  },
+  {
+   "a": "Fishing Cr.",
+   "b": "Hoopersville",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line along shore, hard to separate from shoreline"
+  },
+  {
+   "a": "Lakesville",
+   "b": "Crapo",
+   "miles": 1,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "mileage '1' faint"
+  },
+  {
+   "a": "Crapo",
+   "b": "Wingate",
+   "miles": 2,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wingate",
+   "b": "Toddville",
+   "miles": 2,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "'2' placement ambiguous"
+  },
+  {
+   "a": "Toddville",
+   "b": "Bishops",
+   "miles": 2,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Bishops name cut at tile edge"
+  }
+ ]
+}
