@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:32:26.014551+00:00",
+ "generated": "2026-12-06T06:32:40.388031+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,9 +21,9 @@
    "ready": 9218372,
    "held": 0,
    "pilot": 0,
-   "claimed": 9,
+   "claimed": 8,
    "stale": 0,
-   "done": 105
+   "done": 106
   },
   "market_tables": {
    "ready": 2642298,
@@ -36,7 +36,7 @@
  },
  "issues": {
   "issues": 46,
-  "pages": 208,
+  "pages": 210,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -218,7 +218,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -248,7 +248,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -316,7 +316,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -405,31 +405,31 @@
   {
    "who": "David Gringras",
    "units": {
-    "issues_touched": 27,
-    "pages": 80,
-    "ads": 3492,
-    "items": 10953,
-    "priced_items": 2655,
+    "issues_touched": 28,
+    "pages": 82,
+    "ads": 3545,
+    "items": 11178,
+    "priced_items": 2672,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 13,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T05:11:03.863368+00:00",
    "calib": [],
-   "done": 45,
-   "items": 3492,
-   "last": "2026-12-06T06:32:25.365794+00:00",
-   "open": 3,
+   "done": 46,
+   "items": 3545,
+   "last": "2026-12-06T06:32:39.481293+00:00",
+   "open": 2,
    "by_type": {
     "ads_page": {
-     "tasks": 45,
-     "items": 3492
+     "tasks": 46,
+     "items": 3545
     }
    },
-   "done_24h": 45,
-   "done_7d": 45,
+   "done_24h": 46,
+   "done_7d": 46,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -442,7 +442,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -800,13 +800,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84026837_18720403e1_p01",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T06:10:47.923647+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720312e1_p01",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -836,6 +829,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84026837_18720403e1_p01",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T06:10:47.923647+00:00",
+   "done_at": "2026-12-06T06:32:39.481293+00:00",
+   "items": 53,
+   "tokens": 304252,
+   "usage": "",
+   "notes": "s01 (21 ads): front page, Wed Apr 3 1872, Vol. LXXXII No. 3; Dougherty age digit doubtful; Leffingwell balcony price '?0 cents' null; harness firm read as Wiel & Kingwalt (uncertain). s02 (32 ads): p2 by sequence; Lambson lumber list partly legible (heavy ink); weekly Delaware Gazette notice in masthead terms box left out (noted). Usage meter not read."
+  },
   {
    "task_id": "AP_sn84026836_18710908e1_p01",
    "type": "ads_page",
@@ -1374,17 +1378,6 @@
    "tokens": 359541,
    "usage": "",
    "notes": "budget: keep going until NO WORK OPEN, told to stop, or usage runs low (session allowance). Model claude-opus-5-5; one worker subagent per page at Opus medium effort; coordinator at max effort as configured (opened no images). Usage meter not visible to the session. Issue has 4 pages; task covered 3-4. p3: 52 ads (22 display, 14 card, 8 classified, 2 legal, 6 reading notices); column-3 overview/re"
-  },
-  {
-   "task_id": "AP_sn84026822_18700407e1_p03",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T04:16:07.363864+00:00",
-   "done_at": "2026-12-06T04:27:42.405702+00:00",
-   "items": 141,
-   "tokens": 476466,
-   "usage": "",
-   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. No printed page no./date in running head. s03: 59 ads; a007 Kent Co. farm sales: first farm reads $16,000 but printed total $94,300 only works with $10,000, left null with note; foot of cols 4-8 smeared (several partly legible); I.O.O.F. notice and Ziba Ferris jewelry puff recorded a"
   }
  ],
  "released": [
