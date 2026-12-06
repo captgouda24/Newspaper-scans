@@ -9,13 +9,13 @@ Generated 2026-12-06 06:48 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 5 | 0 | 109 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
-| market_tables | 2642290 | 0 | 0 | 4 | 0 | 4 |
+| market_tables | 2642289 | 0 | 0 | 5 | 0 | 4 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 4 | 52 | 3820 | 0 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 5 | 52 | 3820 | 0 min ago |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 11 min ago |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 23 min ago |
 | Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 99 min ago |
@@ -43,6 +43,7 @@ Generated 2026-12-06 06:48 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| MT_sn84026837_18720412e1 | market_tables | David Gringras | 2026-12-06 06:48 | 0 min |
 | MT_sn84026822_18700929e1 | market_tables | David Gringras | 2026-12-06 06:48 | 0 min |
 | MT_sn84020594_18720315e1 | market_tables | David Gringras | 2026-12-06 06:48 | 0 min |
 | MT_sn84026836_18711117e1 | market_tables | David Gringras | 2026-12-06 06:47 | 0 min |
