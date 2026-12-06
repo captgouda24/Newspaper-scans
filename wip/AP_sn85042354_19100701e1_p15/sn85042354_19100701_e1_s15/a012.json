@@ -1,0 +1,96 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn85042354_19100701_e1_s15",
+ "ad_id": "sn85042354_19100701_e1_s15_a012",
+ "lccn": "sn85042354",
+ "pub_date": "1910-07-01",
+ "page_seq": 15,
+ "bbox": [
+  0.036,
+  0.348,
+  0.167,
+  0.368
+ ],
+ "columns": [
+  1,
+  1
+ ],
+ "format": "classified",
+ "section_heading": "WANTED",
+ "full_text": "WANTED—1000 CARPETS TO CLEAN; storage rooms for rent, $1.50 and $2 per month. Both phones.\nGEO. F. LANG CO., 1205 Orange St.\nFeb24-tf.",
+ "found_in": "overview",
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "services",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "GEO. F. LANG CO.",
+  "address_text": "1205 Orange St.",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": "Both phones"
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Carpets to clean",
+   "product": "carpet cleaning",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "storage rooms for rent, $1.50",
+   "product": "storage room rental",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$1.50",
+   "price_cents": 150,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "month",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "storage rooms for rent, $2 per month",
+   "product": "storage room rental",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "$2 per month",
+   "price_cents": 200,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "month",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "",
+ "transcriber": {
+  "who": "Nathan Nguyen",
+  "model_note": "claude-opus-5-5, medium effort, unattended scheduled run",
+  "zoom_used": false
+ }
+}
