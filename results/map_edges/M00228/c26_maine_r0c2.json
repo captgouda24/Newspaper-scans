@@ -1,0 +1,32 @@
+{
+ "tile_id": "c26_maine_r0c2",
+ "map_id": "clason1926_maine",
+ "model": "claude-opus",
+ "reading": "Legend crop is legible but shows only three line styles: Concrete Roads (hollow dashed), Through Routes (heavy solid), Other Thoroughfares (thin double). 'Through Routes' has no matching class in the given list (no Paved/Hard surfaced/Graveled/Improved entries on this legend), so heavy solid lines are reported as surface 'unclear' with low confidence. Tile is mostly empty: Quebec area near the St. Lawrence plus the northern tip of Maine (boundary dash-dot line, rivers). 'To R. Du Loup 39 Mi' road leaving Riviere Quelle to the north ends at a label, not a place, so no edge. Road from St. Damase (6 mi) leaves the tile to the west with no legible endpoint; a partial name '...n / ...oli' at the left edge is cut off. 'Bradb...' at the right edge is truncated.",
+ "places": [
+  "Mont Carmel",
+  "Riviere Quelle",
+  "St. Roch",
+  "St. Damase",
+  "St. Francis"
+ ],
+ "edges": [
+  {
+   "a": "Riviere Quelle",
+   "b": "Mont Carmel",
+   "miles": 13,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Riviere Quelle",
+   "b": "St. Roch",
+   "miles": 14,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid line = 'Through Routes' in this legend, which has no matching class in the given list."
+  }
+ ]
+}
