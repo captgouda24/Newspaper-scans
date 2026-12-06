@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 07:05 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 07:06 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,19 +9,19 @@ Generated 2026-12-06 07:05 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 5 | 0 | 109 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
-| market_tables | 2642278 | 0 | 0 | 2 | 0 | 18 |
+| market_tables | 2642278 | 0 | 0 | 1 | 0 | 19 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 2 | 66 | 4437 | 0 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 1 | 67 | 4457 | 0 min ago |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 29 min ago |
-| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 40 min ago |
+| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 41 min ago |
 | Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 117 min ago |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 2.3 h ago |
 | Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 2.4 h ago |
-| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 2.9 h ago |
+| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 3.0 h ago |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 3.0 h ago |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 4.0 h ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 10.2 h ago |
@@ -44,18 +44,18 @@ Generated 2026-12-06 07:05 UTC, after the latest queue action. It updates whenev
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
 | MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 5 min |
-| MT_sn84020594_18720101e1 | market_tables | David Gringras | 2026-12-06 07:00 | 5 min |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.4 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.4 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.4 h |
 | AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 2.5 h |
-| AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 2.9 h |
+| AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 3.0 h |
 | Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 3.0 h |
 
 ## Recently finished (latest 25)
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| MT_sn84020594_18720101e1 | market_tables | David Gringras | 2026-12-06 07:06 | 6 min |  | 4 reports: p1 Philadelphia cattle market, p1 Fisk & Hatch bond price lists ('also an ad'), p2 gold 109 1/8, p3 Worrall hide/skin buying l... |
 | MT_sn84026837_18720520e1 | market_tables | David Gringras | 2026-12-06 07:05 | 5 min |  | 4 reports; pp2-3 none. Philadelphia cotton fractions '24?a24?' unreadable (null); one 5-20s 1864 price '1?3 1/4' illegible middle digit (... |
 | MT_sn84020594_18720403e1 | market_tables | David Gringras | 2026-12-06 07:03 | 3 min |  | 5 reports; p3 none. Cotton '23 1/2@3/4' range and flour printed '$625' (recorded 6.25, noted) give validator warnings. p4 gold '109 ?/8' ... |
 | MT_sn84020594_18720521e1 | market_tables | David Gringras | 2026-12-06 07:02 | 3 min |  | 3 reports: p1 Philadelphia Markets (prose), p2 editorial paragraph quoting gold and cotton, p4 R. R. Robinson & Co. Stocks, Gold table; p... |
@@ -80,7 +80,6 @@ Generated 2026-12-06 07:05 UTC, after the latest queue action. It updates whenev
 | AP_sn84026837_18720403e1_p01 | ads_page | David Gringras | 2026-12-06 06:32 | 22 min |  | s01 (21 ads): front page, Wed Apr 3 1872, Vol. LXXXII No. 3; Dougherty age digit doubtful; Leffingwell balcony price '?0 cents' null; har... |
 | AP_sn84026836_18710908e1_p01 | ads_page | David Gringras | 2026-12-06 06:32 | 22 min |  | s01 (53 ads): printed p1, Vol. XXXIX No. 72, Fri Sep 8 1871; cols 1-3 miscellany; 'How to do business--Advertise' line cut off at foot of... |
 | AP_sn84026837_18720501e1_p01 | ads_page | Thadeus | 2026-12-06 06:28 | 10 min | 65% → 74% | budget: until 5-hour limit (stopping before paid extra usage). Model: Claude Opus 5.5, medium effort, one worker per page. s01: 13 ads, c... |
-| AP_sn84020594_18720511e1_p01 | ads_page | Krutarth | 2026-12-06 06:25 | 8 min |  | budget: 2 tasks (this is 2 of 2). Model: Claude Opus 5.5 (claude-opus-5-5), medium effort, 1 worker per page, run in parallel with anothe... |
 
 ## Recently released (latest 10)
 

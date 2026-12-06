@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T07:05:56.982402+00:00",
+ "generated": "2026-12-06T07:06:05.084298+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,9 +29,9 @@
    "ready": 2642278,
    "held": 0,
    "pilot": 0,
-   "claimed": 2,
+   "claimed": 1,
    "stale": 0,
-   "done": 18
+   "done": 19
   }
  },
  "issues": {
@@ -158,7 +158,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -188,7 +188,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -218,7 +218,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -248,7 +248,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -316,7 +316,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -405,35 +405,35 @@
   {
    "who": "David Gringras",
    "units": {
-    "issues_touched": 34,
-    "pages": 121,
+    "issues_touched": 35,
+    "pages": 125,
     "ads": 3694,
     "items": 11897,
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 25,
-    "market_reports": 65,
-    "quotes": 743
+    "issues_complete": 35,
+    "market_reports": 69,
+    "quotes": 763
    },
    "checked": "2026-12-06T05:11:03.863368+00:00",
    "calib": [],
-   "done": 66,
-   "items": 4437,
-   "last": "2026-12-06T07:05:56.241219+00:00",
-   "open": 2,
+   "done": 67,
+   "items": 4457,
+   "last": "2026-12-06T07:06:04.509127+00:00",
+   "open": 1,
    "by_type": {
     "ads_page": {
      "tasks": 48,
      "items": 3694
     },
     "market_tables": {
-     "tasks": 18,
-     "items": 743
+     "tasks": 19,
+     "items": 763
     }
    },
-   "done_24h": 66,
-   "done_7d": 66,
+   "done_24h": 67,
+   "done_7d": 67,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -446,7 +446,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 12,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -790,13 +790,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84020594_18720101e1",
-   "type": "market_tables",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T07:00:28.634243+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720312e1_p01",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -826,6 +819,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84020594_18720101e1",
+   "type": "market_tables",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T07:00:28.634243+00:00",
+   "done_at": "2026-12-06T07:06:04.509127+00:00",
+   "items": 20,
+   "tokens": 134913,
+   "usage": "",
+   "notes": "4 reports: p1 Philadelphia cattle market, p1 Fisk & Hatch bond price lists ('also an ad'), p2 gold 109 1/8, p3 Worrall hide/skin buying list ('also an ad'); p4 none. '$6 25@6 87 1/2' recorded 6.25-6.875. Fat price fraction '5 ?/?' null. C&O bond denomination costs don't tally with each other, recorded as printed with note. Usage meter about 20% plan-wide (as read by the collaborator, other session"
+  },
   {
    "task_id": "MT_sn84026837_18720520e1",
    "type": "market_tables",
@@ -1364,17 +1368,6 @@
    "tokens": 432900,
    "usage": "",
    "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers split by column number (7 cols: L 1-3, R 4-7), merged/renumbered by coordinator; column counts match. Validator 0 errors. p3 all ads: section headings not counted; Dr. Sage $500 reward not a price; 4 railroad timetables read from tiles, legible partly; Worrall fat price '5? Cts.' null; Gr"
-  },
-  {
-   "task_id": "AP_sn84020594_18720413e1_p01",
-   "type": "ads_page",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T04:57:11.731206+00:00",
-   "done_at": "2026-12-06T05:05:58.978667+00:00",
-   "items": 100,
-   "tokens": 403593,
-   "usage": "",
-   "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers split by column number (7 cols: L 1-3, R 4-7), merged/renumbered by coordinator; column counts match. Validator 0 errors. p1: cols 1-2 news; drama puffs and lecture/meeting notices judged unpaid except col 6 Free Lecture (insertion mark apr13-3t) kept; Healds' Hygeian Home split into 3 re"
   }
  ],
  "released": [
