@@ -9,7 +9,7 @@ Generated 2026-12-06 20:36 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
-| map_edges | 172 | 0 | 0 | 2 | 0 | 18 |
+| map_edges | 172 | 0 | 0 | 1 | 0 | 19 |
 | market_tables | 2642187 | 0 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -18,7 +18,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 2 | 23 | 12308 | 0 min ago | 33% | 84% | 2026-12-07 11:00 | 0 min ago |
+| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 1 | 24 | 12342 | 0 min ago | 33% | 84% | 2026-12-07 11:00 | 0 min ago |
 | Nathan Nguyen | 2026-12-06 20:33 |  | 0 | 100 | 4631 | 89 min ago | 81% | 24% | 2026-12-09 18:00 | 89 min ago |
 | Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 109 min ago | 21% | 46% | 2026-12-08 19:00 | 109 min ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 4.2 h ago | 43% | 16% | 2026-12-11 16:00 | 4.2 h ago |
@@ -49,7 +49,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
 | M00248 | map_edges | Lorenzo Ruffino | 2026-12-06 20:34 | 2 min |
-| M00266 | map_edges | Lorenzo Ruffino | 2026-12-06 20:34 | 2 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 13.5 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 13.5 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 13.5 h |
@@ -65,6 +64,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| M00266 | map_edges | Lorenzo Ruffino | 2026-12-06 20:36 | 2 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 34 edges, 15 low confidence, schem... |
 | M00258 | map_edges | Lorenzo Ruffino | 2026-12-06 20:36 | 2 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 22 edges, 12 low confidence, schem... |
 | M00270 | map_edges | Lorenzo Ruffino | 2026-12-06 20:35 | 1 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 5 edges, 2 low confidence, schema ... |
 | M00228 | map_edges | Lorenzo Ruffino | 2026-12-06 20:35 | 1 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 2 edges, 1 low confidence, schema ... |
@@ -89,7 +89,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Djan1905v147p1_0171 | dun_refbook_pages | Lorenzo Ruffino | 2026-12-06 19:39 | 18 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus 5.5 low effort, scan-workers (tokens = 2 transcription workers; spot... |
 | Djan1910v167p1_0321 | dun_refbook_pages | Lorenzo Ruffino | 2026-12-06 19:34 | 12 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus 5.5 low effort, scan-workers. Both images (321-322) are the Iowa 'Ba... |
 | MT_sn84026836_18730405e1 | market_tables | Nathan Nguyen | 2026-12-06 19:07 | 4 min |  | Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 5 reports/82 q. s02 Money and Stock Market (15 q... |
-| MT_sn84020594_18730315e1 | market_tables | Nathan Nguyen | 2026-12-06 19:06 | 2 min |  | Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 3 reports/24 q. s01 Philadelphia Markets (red wh... |
 
 ## Recently released (latest 10)
 

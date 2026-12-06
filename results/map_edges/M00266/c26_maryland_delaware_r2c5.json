@@ -1,0 +1,341 @@
+{
+ "tile_id": "c26_maryland_delaware_r2c5",
+ "map_id": "clason1926_maryland_delaware",
+ "model": "claude-opus",
+ "reading": "Legend shows only Paved, Macadam & Gravel (-> graveled), Other thoroughfares; concrete/hard_surfaced/improved not drawn on this map.",
+ "places": [
+  "Charlestown",
+  "Principio Furnace",
+  "Chesapeake City",
+  "St Augustine",
+  "Glasgow",
+  "Mt. Pleasant",
+  "St. Georges",
+  "Port Penn",
+  "Middletown",
+  "Odessa",
+  "Warwick",
+  "Townsend",
+  "Blackbird",
+  "Sassafras",
+  "Earleville",
+  "Cecilton",
+  "Galena",
+  "Massey",
+  "Kennedyville",
+  "Crumpton",
+  "Millington",
+  "Sudlersville",
+  "Barclay",
+  "Kenton",
+  "Clayton",
+  "Smyrna",
+  "Hartly",
+  "Marydel",
+  "Dover",
+  "Wyoming",
+  "Camden",
+  "Leipsic",
+  "Cheswold",
+  "Little Creek",
+  "Newport",
+  "Taylors Bridge",
+  "Salem",
+  "Delaware City",
+  "Shiloh",
+  "Greenwich",
+  "Fairton",
+  "Deerfield",
+  "Bridgeton",
+  "Redlion"
+ ],
+ "edges": [
+  {
+   "a": "Earleville",
+   "b": "Cecilton",
+   "miles": 3,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cecilton",
+   "b": "Warwick",
+   "miles": 6,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Warwick",
+   "b": "Middletown",
+   "miles": 4,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Chesapeake City",
+   "b": "St Augustine",
+   "miles": 3,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "St Augustine",
+   "b": "Mt. Pleasant",
+   "miles": 6,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Pleasant",
+   "b": "Middletown",
+   "miles": 4,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "the 4 sits between this road and St Augustine; attribution uncertain"
+  },
+  {
+   "a": "Mt. Pleasant",
+   "b": "Glasgow",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "a 4 is printed near the line but may belong to another road"
+  },
+  {
+   "a": "Middletown",
+   "b": "Odessa",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Middletown",
+   "b": "Townsend",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "numbers 3 and 2 printed near the line with a slash; unclear which segment"
+  },
+  {
+   "a": "Townsend",
+   "b": "Blackbird",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "continuation of the Middletown dashed road; mileage unclear"
+  },
+  {
+   "a": "Odessa",
+   "b": "Blackbird",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "5 and 3 printed on the two parts either side of an unnamed junction"
+  },
+  {
+   "a": "Cecilton",
+   "b": "Galena",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "2 and 2 printed on two parts either side of a river crossing/junction"
+  },
+  {
+   "a": "Blackbird",
+   "b": "Smyrna",
+   "miles": 4,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "segment crosses the a/c quadrant boundary; one 4 visible"
+  },
+  {
+   "a": "Galena",
+   "b": "Massey",
+   "miles": 4,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Massey",
+   "b": "Millington",
+   "miles": 4,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Millington",
+   "b": "Sudlersville",
+   "miles": 4,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Sudlersville",
+   "b": "Barclay",
+   "miles": 4,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kenton",
+   "b": "Clayton",
+   "miles": 5,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Clayton",
+   "b": "Smyrna",
+   "miles": 2,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kenton",
+   "b": "Cheswold",
+   "miles": 5,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Smyrna",
+   "b": "Cheswold",
+   "miles": 3,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "3 printed to the left of the line"
+  },
+  {
+   "a": "Smyrna",
+   "b": "Leipsic",
+   "miles": 5,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cheswold",
+   "b": "Leipsic",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cheswold",
+   "b": "Dover",
+   "miles": 5,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dover",
+   "b": "Little Creek",
+   "miles": 5,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kenton",
+   "b": "Sudlersville",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "graveled near Kenton (6), other thoroughfare near Sudlersville (6)"
+  },
+  {
+   "a": "Hartly",
+   "b": "Dover",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "3 and 6 printed on parts either side of a junction with the Marydel road"
+  },
+  {
+   "a": "Marydel",
+   "b": "Dover",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "5 printed before the junction with the Hartly road, then 6"
+  },
+  {
+   "a": "Kennedyville",
+   "b": "Galena",
+   "miles": 8,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "graveled near Kennedyville, solid near Galena"
+  },
+  {
+   "a": "Salem",
+   "b": "Shiloh",
+   "miles": 12,
+   "surface": "paved",
+   "route_marker": "6",
+   "confidence": "high"
+  },
+  {
+   "a": "Shiloh",
+   "b": "Bridgeton",
+   "miles": 4,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Bridgeton label truncated at tile edge ('Brid')"
+  },
+  {
+   "a": "Salem",
+   "b": "Greenwich",
+   "miles": 17,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Greenwich",
+   "b": "Bridgeton",
+   "miles": 8,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Bridgeton label truncated"
+  },
+  {
+   "a": "Bridgeton",
+   "b": "Fairton",
+   "miles": 4,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Bridgeton label truncated"
+  }
+ ]
+}
