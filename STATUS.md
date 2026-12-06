@@ -6,7 +6,7 @@ Generated 2026-12-06 03:49 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 2906 | 0 | 0 | 4 | 0 | 34 |
+| ads_page | 2905 | 0 | 0 | 5 | 0 | 34 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 1 | 16489 | 0 | 0 | 0 | 13 |
 
@@ -14,7 +14,7 @@ Generated 2026-12-06 03:49 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 03:17 |  | 1 | 11 | 162 | 0 min ago |
+| David Gringras | 2026-12-06 03:17 |  | 2 | 11 | 162 | 0 min ago |
 | Nathan Nguyen | 2026-12-06 03:34 |  | 1 | 4 | 152 | 1 min ago |
 | Noah Collins | 2026-12-06 03:47 |  | 1 | 6 | 172 | 1 min ago |
 | Ame | 2026-12-06 03:31 | dun_refbook_pages: pass | 1 | 7 | 6105 | 2 min ago |
@@ -39,6 +39,7 @@ Generated 2026-12-06 03:49 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| AP_sn85042354_19150101e1_p09 | ads_page | David Gringras | 2026-12-06 03:49 | 0 min |
 | AP_sn85042354_19100701e1_p05 | ads_page | Nathan Nguyen | 2026-12-06 03:48 | 1 min |
 | AP_sn85042354_19050401e1_p07 | ads_page | Noah Collins | 2026-12-06 03:48 | 1 min |
 | AP_sn85042354_19100701e1_p15_R | ads_page | Ame | 2026-12-06 03:47 | 2 min |
