@@ -1,0 +1,58 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn85042354_19001001_e1_s04",
+ "ad_id": "sn85042354_19001001_e1_s04_a004",
+ "lccn": "sn85042354",
+ "pub_date": "1900-10-01",
+ "page_seq": 4,
+ "bbox": [
+  0.855,
+  0.768,
+  0.97,
+  0.832
+ ],
+ "columns": [
+  7,
+  7
+ ],
+ "format": "reading_notice",
+ "section_heading": null,
+ "full_text": "Berks County Fair at Reading---Special Cheap Excursion Thursday, October 4, via Philadelphia and Reading Railway\nExcursion tickets will be sold from Wilmington to Reading (upper depot), at special rate of $1.50 for round trip. Tickets good on all trains in either direction that day. Special train leaves Wilmington (French street) at 7 a. m. Returning, leaves Reading (upper depot) at 6.30 p. m.",
+ "found_in": "overview",
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "transport_travel",
+ "has_prices": false,
+ "advertiser": {
+  "name": "Philadelphia and Reading Railway",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": "Thursday, October 4",
+ "items": [],
+ "rates": [
+  {
+   "text": "Wilmington to Reading (upper depot), $1.50 for round trip",
+   "mode": "rail",
+   "kind": "passenger",
+   "origin": "Wilmington",
+   "destination": "Reading",
+   "commodity": null,
+   "rate_text": "$1.50",
+   "rate_cents": 150,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": "Thursday, October 4; good on all trains in either direction that day"
+  }
+ ],
+ "notes": "Railroad excursion notice set as a news item; possible reading notice.",
+ "contains_market_table": false,
+ "transcriber": {
+  "who": "Nathan Nguyen",
+  "model_note": "claude-opus-5-5, medium effort, unattended scheduled run",
+  "zoom_used": false
+ }
+}

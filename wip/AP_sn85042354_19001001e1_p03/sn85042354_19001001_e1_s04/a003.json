@@ -1,0 +1,58 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn85042354_19001001_e1_s04",
+ "ad_id": "sn85042354_19001001_e1_s04_a003",
+ "lccn": "sn85042354",
+ "pub_date": "1900-10-01",
+ "page_seq": 4,
+ "bbox": [
+  0.855,
+  0.695,
+  0.97,
+  0.763
+ ],
+ "columns": [
+  7,
+  7
+ ],
+ "format": "reading_notice",
+ "section_heading": null,
+ "full_text": "$1.00 to Baltimore and Return Su[?]day, October 7, via B. & O. R. R[?]\nNext Sunday, October 7, the B[?]more and Ohio Railroad Company [?] run its usual popular excursion to [?]timore. Tickets will be sold at ra[?] $1 for the round trip, and will be [?] going on regular express train, lea[?] Delaware avenue station at 8.40 a. [?] and on special train leaving at 9.1[?] m. Returning, leave Baltimore at [?] p. m. Ample accommodations will [?] provided for all patrons.",
+ "found_in": "overview",
+ "legible": "partly",
+ "cut_off": true,
+ "ad_kind": "transport_travel",
+ "has_prices": false,
+ "advertiser": {
+  "name": "Baltimore and Ohio Railroad Company",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": "Sunday, October 7",
+ "items": [],
+ "rates": [
+  {
+   "text": "$1.00 to Baltimore and Return",
+   "mode": "rail",
+   "kind": "passenger",
+   "origin": null,
+   "destination": "Baltimore",
+   "commodity": null,
+   "rate_text": "$1.00",
+   "rate_cents": 100,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": "Sunday, October 7"
+  }
+ ],
+ "notes": "Railroad excursion notice set as a news item; possible reading notice. Right ends of lines lost in the dark page edge.",
+ "contains_market_table": false,
+ "transcriber": {
+  "who": "Nathan Nguyen",
+  "model_note": "claude-opus-5-5, medium effort, unattended scheduled run",
+  "zoom_used": false
+ }
+}
