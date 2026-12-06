@@ -8,7 +8,7 @@ read first: every season, different years, and, for a paper printed on several w
   * opens the rest of the era as soon as any sample issue has a local market report;
   * skips the rest of the era for good once every sample issue is read and none has one.
 
-Usage: python3 scripts/markets/build_local_index.py IN.tsv.gz OUT.tsv.gz
+Usage: python3 scripts/markets/build_local_index.py IN.tsv.gz OUT.tsv.gz [--titles data/raw/ca_titles.csv --states-first "Kansas,..."]
 Adds columns `era` (<lccn>:<decade>) and `screen` (1 = sample issue). Sample issues come first (early decades first,
 papers interleaved), then the other issues in their previous order.
 """
@@ -39,30 +39,61 @@ def pick(rows):
 
 
 def main():
-    src, dst = sys.argv[1], sys.argv[2]
-    with gzip.open(src, "rt") as fh:
+    """IN may be the full Chronicling America index; --states-first "A,B,..." puts those states' papers first
+    (their samples, then their other issues), then everything else the same way. Writes OUT (all issues, in claim
+    order) and OUT with .screen.tsv.gz (the sample issues only, with era_rest = the era's other issues), which the
+    queue reads to decide which decades are open."""
+    import argparse, csv, json
+    ap = argparse.ArgumentParser()
+    ap.add_argument("inp"); ap.add_argument("out")
+    ap.add_argument("--years", default="1870-1922")
+    ap.add_argument("--titles", default=None, help="ca_titles.csv (lccn,state,...) for --states-first")
+    ap.add_argument("--states-first", default="")
+    a = ap.parse_args()
+    y0, y1 = map(int, a.years.split("-"))
+    first = {x.strip() for x in a.states_first.split(",") if x.strip()}
+    state = {r["lccn"]: r["state"] for r in csv.DictReader(open(a.titles))} if a.titles else {}
+    with gzip.open(a.inp, "rt") as fh:
         hdr = fh.readline().rstrip("\n").split("\t")
-        rows = [dict(zip(hdr, l.rstrip("\n").split("\t"))) for l in fh]
-    hdr = [h for h in hdr if h not in ("era", "screen")]
+        rows = []
+        for l in fh:
+            r = dict(zip(hdr, l.rstrip("\n").split("\t")))
+            if y0 <= int(r["date"][:4]) <= y1:
+                rows.append(r)
+    hdr = [h for h in hdr if h not in ("era", "screen", "era_rest")]
     eras = collections.defaultdict(list)
     for r in rows:
         r["era"] = f"{r['lccn']}:{int(r['date'][:4]) // 10 * 10}"
         eras[r["era"]].append(r)
-    screen_ids = set()
     for e, rs in eras.items():
-        for r in pick(rs):
-            screen_ids.add(id(r))
-    for r in rows:
-        r["screen"] = "1" if id(r) in screen_ids else "0"
-    scr = sorted((r for r in rows if r["screen"] == "1"), key=lambda r: (r["era"].split(":")[1], r["date"], r["lccn"]))
-    rest = [r for r in rows if r["screen"] == "0"]
-    with gzip.open(dst, "wt") as fh:
-        fh.write("\t".join(hdr + ["era", "screen"]) + "\n")
-        for r in scr + rest:
-            fh.write("\t".join(r[h] for h in hdr + ["era", "screen"]) + "\n")
-    n_pap = len({r["lccn"] for r in rows})
-    print(f"{len(rows)} issues, {n_pap} papers, {len(eras)} paper-eras; screen sample {len(scr)} issues "
-          f"({100 * len(scr) / len(rows):.1f}%), {len(rest)} gated behind it")
+        sel = {id(x) for x in pick(rs)}
+        for r in rs:
+            r["screen"] = "1" if id(r) in sel else "0"
+        n_rest = len(rs) - len(sel)
+        for r in rs:
+            r["era_rest"] = str(n_rest)
+    grp = lambda r: 0 if (not first or state.get(r["lccn"]) in first) else 1
+    key_s = lambda r: (grp(r), 0, r["era"].split(":")[1], r["date"], r["lccn"])
+    key_r = lambda r: (grp(r), 1, r["date"], r["lccn"], r["edition"])
+    order = sorted(rows, key=lambda r: key_s(r) if r["screen"] == "1" else key_r(r))
+    cols = hdr + ["era", "screen", "era_rest"]
+    with gzip.open(a.out, "wt") as fh:
+        fh.write("\t".join(cols) + "\n")
+        for r in order:
+            fh.write("\t".join(r[h] for h in cols) + "\n")
+    sout = a.out.replace(".tsv.gz", ".screen.tsv.gz")
+    with gzip.open(sout, "wt") as fh:
+        fh.write("\t".join(cols) + "\n")
+        for r in order:
+            if r["screen"] == "1":
+                fh.write("\t".join(r[h] for h in cols) + "\n")
+    n_scr = sum(r["screen"] == "1" for r in rows)
+    g0 = [r for r in rows if grp(r) == 0]
+    summary = {"n_tasks": len(rows), "n_issues": len(rows), "n_pages": sum(int(r["n_pages"]) for r in rows),
+               "n_papers": len({r["lccn"] for r in rows}), "n_eras": len(eras), "n_screen": n_scr,
+               "first_group": {"states": sorted(first), "issues": len(g0), "papers": len({r["lccn"] for r in g0}),
+                               "screen": sum(r["screen"] == "1" for r in g0)}}
+    print(json.dumps(summary))
 
 
 if __name__ == "__main__":

@@ -156,27 +156,39 @@ def _has_local(type_, tid):
     return any(not r.get("distant") and r.get("rows") for r in d.get("reports", []))
 
 
+def _screen_rows(src):
+    """The sample issues of a screened source: its small screen index if it has one, else the screen=1 rows."""
+    if src.get("screen_index"):
+        return list(_source_rows({**src, "index": src["screen_index"]}))
+    return [r for r in _source_rows(src) if r.get("screen") == "1"]
+
+
+_ERA_CACHE = {}
+
+
 def era_status(src):
-    """For a source with "screen": true (market_local): each paper-era's sample issues (column screen=1) are read first.
+    """For a source with "screen": true (market_local): each paper-era's sample issues are read first.
     Returns {era: "open" | "closed" | "pending"}: open as soon as one sample issue has a local market report;
     closed once every sample issue is done without one; pending otherwise."""
-    pfx = src.get("id_prefix", "AP")
     st, left = {}, collections.Counter()
-    for r in _source_rows(src):
-        if r.get("screen") != "1":
-            continue
+    for r in _screen_rows(src):
         e = r["era"]
         tid = _source_tid(r, 1, src)
         if st.get(e) == "open":
             continue
         if (WT / "done" / f"{tid}.json").exists():
-            if _has_local(src["type"], tid):
-                st[e] = "open"
-            else:
-                st.setdefault(e, "closed")
+            st[e] = "open" if _has_local(src["type"], tid) else st.get(e, "closed")
         else:
             left[e] += 1
             st[e] = "pending"
+    # any finished issue of the source (sample or not) with a local market report also opens its era
+    pfx = src.get("id_prefix", "AP") + "_"
+    for f in (WT / "done").glob(pfx + "*.json"):
+        parts = f.stem.removesuffix("_R").split("_")
+        if len(parts) >= 3 and parts[2][:4].isdigit():
+            e = f"{parts[1]}:{int(parts[2][:4]) // 10 * 10}"
+            if st.get(e) != "open" and _has_local(src["type"], f.stem):
+                st[e] = "open"
     return {e: ("open" if v == "open" else ("pending" if left[e] else "closed")) for e, v in st.items()}
 
 
@@ -195,18 +207,27 @@ def _gated(r, eras, tid):
     return st != "open" and not (st == "closed" and screen_audit(tid))
 
 
-def screen_blocked():
-    """Task ids of screened sources (market_local) that the paper-decade screen holds back right now: non-sample
-    issues whose era is not open. Applies to tasks already materialized (e.g. released ones) as well as new ones."""
+def screen_blocked(tids):
+    """Of the given task ids, those the paper-decade screen holds back now (non-sample issues of eras not open;
+    closed eras let 1 in AUDIT_EVERY through). Works from the ids alone: <PREFIX>_<lccn>_<YYYYMMDD>e<ed>."""
     out = set()
     for _, src in load_sources():
         if not src.get("screen"):
             continue
+        pfx = src.get("id_prefix", "AP") + "_"
+        mine = [t for t in tids if t.startswith(pfx)]
+        if not mine:
+            continue
         eras = era_status(src)
-        for r in _source_rows(src):
-            tid = _source_tid(r, 1, src)
-            if _gated(r, eras, tid):
-                out.add(tid)
+        sample = {_source_tid(r, 1, src) for r in _screen_rows(src)}
+        for t in mine:
+            base = t.removesuffix("_R")
+            parts = base.split("_")
+            if base in sample or len(parts) < 3:
+                continue
+            era = f"{parts[1]}:{int(parts[2][:4]) // 10 * 10}"
+            if _gated({"screen": "0", "era": era}, eras, base):
+                out.add(t)
     return out
 
 
@@ -444,12 +465,12 @@ def local_market_progress(done):
             eras = era_status(src)
             st = collections.Counter(eras.values())
             n_scr = n_scr_done = skipped = 0
-            for r in _source_rows(src):
-                if r.get("screen") == "1":
-                    n_scr += 1
-                    n_scr_done += (WT / "done" / f"{_source_tid(r, 1, src)}.json").exists()
-                elif eras.get(r.get("era")) == "closed" and not screen_audit(_source_tid(r, 1, src)):
-                    skipped += 1
+            rest = {}
+            for r in _screen_rows(src):
+                n_scr += 1
+                n_scr_done += (WT / "done" / f"{_source_tid(r, 1, src)}.json").exists()
+                rest[r["era"]] = int(r.get("era_rest") or 0)
+            skipped = round(sum(n for e, n in rest.items() if eras.get(e) == "closed") * (1 - 1 / AUDIT_EVERY))
             scr = {"screen_total": n_scr, "screen_done": n_scr_done, "eras_total": len(eras), "eras_open": st["open"],
                    "eras_closed": st["closed"], "issues_skipped": skipped}
         except Exception as e:  # progress must never break claim/done
@@ -774,9 +795,10 @@ def claim_many(a, n):
     Returns the claimed task dicts, possibly fewer than n; [] when nothing is open."""
     for attempt in range(6):
         tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
-        blocked = screen_blocked()
         open_ = [t for t in tasks if t["status"] == "ready" and task_state(t) in ("ready", "stale")
-                 and calibrated(a.who, t["type"]) and t["task_id"].removesuffix("_R") not in blocked]
+                 and calibrated(a.who, t["type"])]
+        blocked = screen_blocked([t["task_id"] for t in open_])
+        open_ = [t for t in open_ if t["task_id"] not in blocked]
         taken = {p.stem for d in ("claims", "done") for p in (WT / d).glob("*.json")} | {t["task_id"] for t in tasks}
         done_ids = {p.stem for p in (WT / "done").glob("*.json")}
         cands = []
@@ -819,8 +841,8 @@ def claim_one(a, quiet_empty=False):
         want = ("pilot",) if a.pilot else ("ready",)
         open_ = [t for t in tasks if t["status"] in want and task_state(t) in (t["status"], "stale")]
         if not a.pilot:
-            sb = screen_blocked()
-            open_ = [t for t in open_ if t["task_id"].removesuffix("_R") not in sb]
+            sb = screen_blocked([t["task_id"] for t in open_])
+            open_ = [t for t in open_ if t["task_id"] not in sb]
         cands = []  # (name, src, cand) from task sources, in source order
         if not a.pilot:
             taken = {p.stem for d in ("claims", "done") for p in (WT / d).glob("*.json")} | {t["task_id"] for t in tasks}
