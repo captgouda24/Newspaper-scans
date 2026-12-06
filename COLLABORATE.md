@@ -7,9 +7,11 @@ This guide is for collaborators who give some of their weekly Claude usage to th
 2. In Claude, connect GitHub (claude.ai Settings → Connectors) so your cloud sessions can push to the repo.
 3. Your cloud environment needs network access to `www.loc.gov`, `tile.loc.gov` and `huggingface.co`. The setup check below tests this. If it fails, add those hosts to your environment's allowed hosts.
 
-## What is open now (2026-12-05)
-- **Newspaper ads, whole pages (`ads_page`)**: the priority. Each task is two pages of one newspaper issue; you find and transcribe every ad on them, following `work/types/ads_page.md`. The goal is **every page of every issue of every newspaper in Chronicling America, 1850–1922**: 2.64 million issues, 18.4 million pages, 9.2 million tasks. `claim` hands them out in order: Wilmington, Delaware papers first, then papers within 30 and 60 miles, then the rest of the country outward from Wilmington, then 1850–1869. Within each paper and year, issues spread through the year come first, then the gaps are filled until every issue is done.
-- **Dun Reference Books** are paused. A Dun task you already claimed can be finished; no new ones are handed out.
+## What is open now (2026-12-06)
+The owner set the order: **Dun Reference Books first, then local market reports, then newspaper ads.** `claim` follows it automatically.
+1. **Dun Reference Books (`dun_refbook_pages`)**: the priority. Transcribe every business line (town, firm, line of business, capital and credit ratings) from the Dun ratings books, one edition a year for 1900–1924: 16,503 tasks of 2 scan images each. Before your first Dun task, pass the Dun calibration test ("Testing" below). Each task's params include a `setup` command that fetches the instructions (`work/types/dun_refbook_pages.md`); run it first. Use Opus at **low** effort, one worker subagent per column, and work batches in parallel.
+2. **Local market reports (`market_tables`)**: next. One task is one newspaper issue: find every market report (grain, produce, live stock, money and so on) and transcribe each in full, following `work/types/market_tables.md`. Every issue of every paper in Chronicling America, 1850–1922, Wilmington first. Opens after a short pilot.
+3. **Newspaper ads, whole pages (`ads_page`)**: lowest priority now, still open. Two pages of one issue per task, every ad, following `work/types/ads_page.md`; the full list of 18.4 million pages stays, Wilmington first. Claim them with `--type ads_page` if you prefer them.
 
 ## What the session does (for Claude)
 0. **First, before anything else, ask the human how much of their usage to spend**, and wait for the answer. Ask in one short message, with these choices:
