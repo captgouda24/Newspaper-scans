@@ -43,7 +43,38 @@ for f in files:
         first_q, nq = _qcount(f)
         if first_q and nq >= 2: BAND_PAGES.add((img, side))
 page_top_town = ""; band_page = False
-rows, problems, errors = [], [], []; towninfo = {}; band_town = None; prev_col_last = None; has_band = False; qn = 0
+# town consistency under full-width city headings: below such a heading all five columns belong to that city, so if
+# 3+ columns of one printed page start the same vertical segment by continuing the same town, a column starting that
+# segment with a different continued town is flagged (the Davenport-under-CUMMING error of the 2026-12-06 test).
+_cont_start = {}
+for f in files:
+    img_, side_, col_, seg_ = pat.search(f.name).groups()
+    for l_ in open(f, encoding="utf-8"):
+        if l_.startswith("T|"):
+            q_ = (l_.rstrip("\n").split("|") + [""] * 7)
+            if q_[6].strip().lower() == "cont":
+                _cont_start[(img_, side_, seg_, col_)] = (q_[1].strip().upper() or "?", f.name)
+            break
+_town_errors = []
+for (img_, side_, seg_) in {k[:3] for k in _cont_start}:
+    starts = {k[3]: v for k, v in _cont_start.items() if k[:3] == (img_, side_, seg_)}
+    cnt = {}
+    for t_, _ in starts.values():
+        if t_ != "?": cnt[t_] = cnt.get(t_, 0) + 1
+    if seg_ != "1" and cnt:
+        # below the top segment, an unknown continued town next to a column that names its continued town is suspect:
+        # build_rows would silently carry the previous town forward (how Davenport rows ended up under CUMMING)
+        for c_, (t_, fn_) in sorted(starts.items()):
+            if t_ == "?":
+                _town_errors.append(f"{fn_}:1: town check: this crop continues an unknown town ('?') but another column at segment {seg_} "
+                                    f"continues {max(cnt, key=cnt.get)}; look for a full-width city heading above and name the town")
+    band = [t_ for t_, n_ in cnt.items() if n_ >= 3]
+    if band:
+        for c_, (t_, fn_) in sorted(starts.items()):
+            if t_ not in (band[0], "?"):
+                _town_errors.append(f"{fn_}:1: town check: {sum(cnt.values())} columns of this page continue {band[0]} at segment {seg_}, "
+                                    f"but this crop continues {t_}; check for a full-width city heading above it")
+rows, problems, errors = [], [], _town_errors; towninfo = {}; band_town = None; prev_col_last = None; has_band = False; qn = 0
 town = county = pop = bank = ""; state = a.state; last_key_in_col = None; prev_col = None
 for f in files:
     img, side, col, seg = pat.search(f.name).groups(); colid = (img, side, col)
@@ -86,7 +117,12 @@ for f in files:
         first_f = False; line += 1
         if not firm: errors.append(f"{f.name}:{n}: empty firm name")
         lo, hi, grade, flag = decode(cap, cred)
-        if flag: errors.append(f"{f.name}:{n}: {flag}: {firm} | {cap} {cred}")
+        # The key file's k1910 rows are verified on the 1910 edition only (1924: limited column). The hand-checked 1920
+        # held-out page prints "K 3", which k1910 forbids, so for editions after 1912 a credit code outside the key is a
+        # warning (kept in check_flag and the report), not a hard error that would push workers to "correct" it.
+        if flag and flag == "credit_not_allowed_for_capital" and a.edition[:4] > "1912":
+            problems.append(f"{f.name}:{n}: WARNING {flag} (key not verified for {a.edition[:4]}): {firm} | {cap} {cred}")
+        elif flag: errors.append(f"{f.name}:{n}: {flag}: {firm} | {cap} {cred}")
         rows.append(dict(edition_date=a.edition, loc_id=a.loc_id, image=int(img), side=side, column=int(col), segment=int(seg), line=line,
                          state=state, town=town or "(continued from previous task)", county=county, town_population_if_given=pop, banking_note=bank,
                          margin_trade_symbol=sym, firm_name=firm, line_of_trade=trade, capital_rating_code=cap, credit_rating_code=cred,

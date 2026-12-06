@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Make transcription crops for one LoC Dun Reference Book image (a two-page microfilm spread, 1900-1924).
 Usage: python3 scripts/dun/crops.py <loc_id e.g. jan1910v167p1> <image number e.g. 300> <outdir>
-Fetches the spread at 50% via IIIF, finds the two printed pages, splits each into 5 equal columns
+Fetches the spread at 50% via IIIF to find the two printed pages and columns, then fetches every crop at full resolution;
+splits splits each into 5 equal columns
 (Dun's 1900s layout) and each column into 3 overlapping vertical segments. Writes
 <outdir>/<id>_<img>_{L,R}_c{1..5}_s{1..3}.jpg and crops.json with the full-resolution IIIF region of each crop.
 No paid services; only tile.loc.gov."""
@@ -56,11 +57,11 @@ for side, (x0, x1) in (("L", (0, W // 2)), ("R", (W // 2, W))):
             sy0 = int(top + s * sh - 0.04 * sh); sy1 = int(top + (s + 1) * sh + 0.04 * sh)
             cx0c, cx1c, sy0c, sy1c = max(cx0, 0), min(cx1, W), max(sy0, 0), min(sy1, H)
             name = f"{ident}_{img:04d}_{side}_c{c+1}_s{s+1}.jpg"
-            if cw >= MIN_COL_PX:
-                im.crop((cx0c, sy0c, cx1c, sy1c)).save(out / name, quality=90)
-            else:
-                # small-scale reel (e.g. 1918-1924): half-resolution columns are too small to read ratings reliably
-                # (held-out test: 85-93% vs 99-100% at full resolution), so fetch this crop at full resolution
+            if True:
+                # always full resolution (2026-12-06): at 50% the model misread clean ratings ("H 3" as "H 4", "H" as
+                # "K") on the 1910 gold page; full-resolution crops scored 100% on names, ratings and towns
+                # (notes/efficiency.md sections 25-26). Earlier, only narrow (1918-24) columns were fetched in full.
+                import time; time.sleep(0.4)   # tile.loc.gov allows about 150 requests/min
                 u = f"{base}/{2*cx0c},{2*sy0c},{2*(cx1c-cx0c)},{2*(sy1c-sy0c)}/full/0/default.jpg"
                 for _a in range(4):
                     try:
