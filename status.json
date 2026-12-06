@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:03:45.211165+00:00",
+ "generated": "2026-12-06T18:05:46.260741+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642221,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 72
+   "done": 73
   }
  },
  "issues": {
-  "issues": 92,
-  "pages": 410,
+  "issues": 93,
+  "pages": 414,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -235,7 +235,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -280,7 +280,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -311,7 +311,7 @@
     "priced_items": 457,
     "dun_pages": 10,
     "dun_lines": 15125,
-    "issues_complete": 4,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -391,7 +391,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -490,7 +490,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 26,
+    "issues_complete": 29,
     "market_reports": 69,
     "quotes": 763
    },
@@ -518,40 +518,40 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 56,
-    "pages": 199,
+    "issues_touched": 57,
+    "pages": 203,
     "ads": 2222,
     "items": 6930,
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 57,
-    "market_reports": 120,
-    "quotes": 1398
+    "issues_complete": 52,
+    "market_reports": 124,
+    "quotes": 1423
    },
    "checked": "2026-12-06T17:33:40.885245+00:00",
    "calib": [],
-   "done": 63,
-   "items": 3620,
-   "last": "2026-12-06T18:03:44.414588+00:00",
-   "open": 1,
+   "done": 64,
+   "items": 3645,
+   "last": "2026-12-06T18:05:42.703822+00:00",
+   "open": 0,
    "by_type": {
     "market_tables": {
-     "tasks": 42,
-     "items": 1398
+     "tasks": 43,
+     "items": 1423
     },
     "ads_page": {
      "tasks": 21,
      "items": 2222
     }
    },
-   "done_24h": 63,
-   "done_7d": 63,
+   "done_24h": 64,
+   "done_7d": 64,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T18:03:39.381650+00:00",
+    "at": "2026-12-06T18:05:45.708048+00:00",
     "five_hour": {
-     "used_pct": 44.0,
+     "used_pct": 45.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
@@ -648,7 +648,7 @@
      "items": 100
     }
    },
-   "done_24h": 3,
+   "done_24h": 2,
    "done_7d": 4,
    "first": "2026-12-05T17:46:29.788817+00:00",
    "limits": null
@@ -908,13 +908,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84020594_18730128e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:03:44.414588+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720207e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -972,6 +965,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84020594_18730128e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T18:03:44.414588+00:00",
+   "done_at": "2026-12-06T18:05:42.703822+00:00",
+   "items": 25,
+   "tokens": 106904,
+   "usage": "",
+   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 4 reports/25 quotations. s01: gold 113 7/8 (7 partly) + Philadelphia Markets (8 q, units not printed). s04: Franklin Loan premium sale (prose) + Robinson Stocks, Gold (very blurred: 11 of 16 prices null). Bond label blurred, worker wrote '5-20s' with note 'looks like 7-20' (other tasks of this paper kept '7-20"
+  },
   {
    "task_id": "MT_sn84020594_18721211e1",
    "type": "market_tables",
@@ -1510,17 +1514,6 @@
    "tokens": 119980,
    "usage": "",
    "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. Reports only on p3 (4 reports). Small worn type: several 5/6/8 and 3/8 digits uncertain, marked partly or nulled: 1862 5-20s '111 ?/8' null; 1868s 112 1/2 (maybe 1/8); Wil.&Reading 99 3/4; Union Natl Bank 33 1/2; PW&B stock 58 (or 68); retail Flaxseed '?.00' null; Rye Flour '80' per bbl loo"
-  },
-  {
-   "task_id": "MT_sn84026837_18720803e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T15:33:45.838152+00:00",
-   "done_at": "2026-12-06T15:36:10.322000+00:00",
-   "items": 21,
-   "tokens": 90590,
-   "usage": "",
-   "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable in unattended run. Reports only on p4 (m001 gold/govt bonds, m002 Wholesale Prices). Doubts: m001 10-40s price '113 1/?' denominator hidden, numbers null; 1868 5-20s 115 5/8 and US 6s 1881 118 1/4 marked partly legible; m002 market_place null (no town printed). Pages 1-3 no reports."
   }
  ],
  "released": [
