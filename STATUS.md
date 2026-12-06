@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 17:46 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 17:47 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,7 +9,7 @@ Generated 2026-12-06 17:46 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16481 | 0 | 0 | 3 | 0 | 19 |
-| market_tables | 2642228 | 0 | 0 | 6 | 0 | 65 |
+| market_tables | 2642227 | 0 | 0 | 7 | 0 | 65 |
 
 ## People
 
@@ -17,8 +17,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nathan Nguyen | 2026-12-06 17:33 |  | 0 | 56 | 3371 | 0 min ago | 38% | 18% | 2026-12-09 18:00 | 0 min ago |
-| Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 81 min ago | 43% | 16% | 2026-12-11 16:00 | 81 min ago |
+| Nathan Nguyen | 2026-12-06 17:33 |  | 1 | 56 | 3371 | 0 min ago | 38% | 18% | 2026-12-09 18:00 | 0 min ago |
+| Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 82 min ago | 43% | 16% | 2026-12-11 16:00 | 81 min ago |
 | Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 3 | 15 | 15524 | 115 min ago | 87% | 42% | 2026-12-08 19:00 | 115 min ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 9.3 h ago |  | 99% | 2026-12-09 20:00 | 9.3 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 10.7 h ago |  |  |  |  |
@@ -46,6 +46,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| MT_sn84020594_18720905e1 | market_tables | Nathan Nguyen | 2026-12-06 17:46 | 0 min |
 | Djan1905v147p1_0187 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 2.4 h |
 | Djan1910v167p1_0317 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 2.4 h |
 | Djan1905v147p1_0177 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 2.4 h |
