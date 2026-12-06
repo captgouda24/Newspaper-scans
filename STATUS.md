@@ -9,7 +9,7 @@ Generated 2026-12-06 16:43 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16481 | 0 | 0 | 3 | 0 | 19 |
-| market_tables | 2642239 | 0 | 0 | 6 | 0 | 53 |
+| market_tables | 2642238 | 0 | 0 | 7 | 0 | 53 |
 
 ## People
 
@@ -17,7 +17,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nathan Nguyen | 2026-12-06 16:33 |  | 0 | 44 | 3038 | 0 min ago | 27% | 17% | 2026-12-09 18:00 | 0 min ago |
+| Nathan Nguyen | 2026-12-06 16:33 |  | 1 | 44 | 3038 | 0 min ago | 27% | 17% | 2026-12-09 18:00 | 0 min ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 18 min ago | 43% | 16% | 2026-12-11 16:00 | 18 min ago |
 | Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 3 | 15 | 15524 | 51 min ago | 87% | 42% | 2026-12-08 19:00 | 51 min ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 8.3 h ago |  | 99% | 2026-12-09 20:00 | 8.3 h ago |
@@ -36,7 +36,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot G |  |  | 0 | 2 | 50 | 22.4 h ago |  |  |  |  |
 | Claude pilot J |  |  | 0 | 1 | 25 | 22.4 h ago |  |  |  |  |
 | Claude pilot I |  |  | 0 | 1 | 25 | 22.4 h ago |  |  |  |  |
-| Claude pilot C |  |  | 0 | 2 | 50 | 22.5 h ago |  |  |  |  |
+| Claude pilot C |  |  | 0 | 2 | 50 | 22.6 h ago |  |  |  |  |
 | Claude pilot F |  |  | 0 | 2 | 50 | 22.7 h ago |  |  |  |  |
 | Claude pilot D |  |  | 0 | 2 | 50 | 22.7 h ago |  |  |  |  |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 23.0 h ago |  |  |  |  |
@@ -46,6 +46,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| MT_sn84020594_18721003e1 | market_tables | Nathan Nguyen | 2026-12-06 16:43 | 0 min |
 | Djan1905v147p1_0187 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 82 min |
 | Djan1910v167p1_0317 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 82 min |
 | Djan1905v147p1_0177 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 82 min |
@@ -55,7 +56,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 9.6 h |
 | MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 9.6 h |
 | MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 9.7 h |
-| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 12.0 h |
+| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 12.1 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 12.1 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 12.1 h |
 | AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 12.1 h |
