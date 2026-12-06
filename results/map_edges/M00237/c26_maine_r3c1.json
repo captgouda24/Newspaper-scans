@@ -1,0 +1,113 @@
+{
+ "tile_id": "c26_maine_r3c1",
+ "map_id": "clason1926_maine",
+ "model": "claude-opus",
+ "reading": "Legend crop shows only Concrete Roads, Through Routes (heavy solid line), Other Thoroughfares (double line) and Road Distances; it does not show paved/hard_surfaced/graveled/improved. Double lines are classed other_thoroughfare. The heavy solid Through Route line has no matching class in classes=, so those edges are surface 'unclear' and low confidence. Thin single lines (rivers/minor features, not in legend) are not reported. Unnamed small dot near Jackman (mileage 9) omitted.",
+ "places": [
+  "St. Evariste",
+  "St. Honore",
+  "St. Vital",
+  "Stornaway",
+  "St. Come",
+  "Armstrong",
+  "Bald Mt.",
+  "St. Samuel",
+  "Ste. Cecile",
+  "Megantic",
+  "Moose River",
+  "Jackman",
+  "Jackman Sta.",
+  "Holeb",
+  "Skinner",
+  "Gerard",
+  "Long P..."
+ ],
+ "edges": [
+  {
+   "a": "St. Evariste",
+   "b": "St. Honore",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "St. Evariste",
+   "b": "St. Vital",
+   "miles": 14,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "St. Vital",
+   "b": "Stornaway",
+   "miles": 13,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "St. Vital",
+   "b": "St. Samuel",
+   "miles": 18,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "line crosses from quadrant a into quadrant c"
+  },
+  {
+   "a": "Stornaway",
+   "b": "Megantic",
+   "miles": 22,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "St. Come",
+   "b": "Armstrong",
+   "miles": 9,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy solid Through Route line; no matching class"
+  },
+  {
+   "a": "Armstrong",
+   "b": "Moose River",
+   "miles": 28,
+   "surface": "unclear",
+   "route_marker": "20",
+   "confidence": "low",
+   "note": "heavy solid Through Route line crossing from quadrant b into d; no matching class"
+  },
+  {
+   "a": "Moose River",
+   "b": "Jackman",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "very short heavy solid Through Route segment"
+  },
+  {
+   "a": "Jackman",
+   "b": "Jackman Sta.",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "very short heavy solid Through Route segment"
+  },
+  {
+   "a": "Jackman Sta.",
+   "b": "Long P...",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": "195",
+   "confidence": "low",
+   "note": "double line through boxed 195; east endpoint name cut off at tile edge (probably Long Pond); 195 may be a route marker or mileage"
+  }
+ ]
+}

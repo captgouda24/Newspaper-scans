@@ -1,0 +1,23 @@
+{
+ "task_id": "M00237",
+ "type": "map_edges",
+ "who": "Lorenzo Ruffino",
+ "claimed_at": "2026-12-06T20:01:46.087636+00:00",
+ "done_at": "2026-12-06T20:03:23.575760+00:00",
+ "session": "c5b326dd-5300-5632-845d-f050296ddcb3",
+ "main_commit": "c7ec743dc2bb0ae5814225dd3e46a3f33e2c7bc5",
+ "items": 10,
+ "tokens": 24140,
+ "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 10 edges, 5 low confidence, schema ok. LEGEND MISMATCH (all Maine tiles): the Maine sheet legend shows only Concrete, Through Routes and Other Thoroughfares; Through Routes (heavy solid line) has no class in map_edges.md, so those edges have surface 'unclear', low confidence. Please add a class for it and these can be re-read. map_id set to the task's map (clason1926_maine); worker had guessed c26_maine. Did not run run_shard.py finish (it edits the manifest for pushing to claude/maps); submitted via queue.py only. Endpoint 'Long P...' cut off at tile edge.",
+ "limits": {
+  "at": "2026-12-06T20:03:25.927178+00:00",
+  "five_hour": {
+   "used_pct": 29.0,
+   "resets_at": "2026-12-06T23:00:00+00:00"
+  },
+  "seven_day": {
+   "used_pct": 84.0,
+   "resets_at": "2026-12-07T11:00:00+00:00"
+  }
+ }
+}

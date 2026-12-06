@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 20:02 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 20:03 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,7 +9,7 @@ Generated 2026-12-06 20:02 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
-| map_edges | 182 | 0 | 0 | 5 | 0 | 5 |
+| map_edges | 182 | 0 | 0 | 4 | 0 | 6 |
 | market_tables | 2642187 | 0 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -18,9 +18,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 5 | 10 | 12040 | 0 min ago | 28% | 84% | 2026-12-07 11:00 | 0 min ago |
-| Nathan Nguyen | 2026-12-06 19:33 |  | 0 | 100 | 4631 | 55 min ago | 81% | 24% | 2026-12-09 18:00 | 55 min ago |
-| Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 75 min ago | 21% | 46% | 2026-12-08 19:00 | 75 min ago |
+| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 4 | 11 | 12050 | 0 min ago | 29% | 84% | 2026-12-07 11:00 | 0 min ago |
+| Nathan Nguyen | 2026-12-06 19:33 |  | 0 | 100 | 4631 | 56 min ago | 81% | 24% | 2026-12-09 18:00 | 56 min ago |
+| Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 76 min ago | 21% | 46% | 2026-12-08 19:00 | 76 min ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 3.6 h ago | 43% | 16% | 2026-12-11 16:00 | 3.6 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 11.6 h ago |  | 99% | 2026-12-09 20:00 | 11.6 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 12.9 h ago |  |  |  |  |
@@ -30,7 +30,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 15.9 h ago |  |  |  |  |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 16.9 h ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 23.1 h ago |  |  |  |  |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 23.3 h ago |  |  |  |  |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 23.4 h ago |  |  |  |  |
 | Claude pilot L |  |  | 0 | 1 | 25 | 25.4 h ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 25.6 h ago |  |  |  |  |
 | Claude pilot E |  |  | 0 | 4 | 100 | 25.7 h ago |  |  |  |  |
@@ -48,16 +48,15 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| M00242 | map_edges | Lorenzo Ruffino | 2026-12-06 20:02 | 0 min |
-| M00247 | map_edges | Lorenzo Ruffino | 2026-12-06 20:01 | 0 min |
-| M00239 | map_edges | Lorenzo Ruffino | 2026-12-06 20:01 | 0 min |
-| M00252 | map_edges | Lorenzo Ruffino | 2026-12-06 20:01 | 0 min |
-| M00237 | map_edges | Lorenzo Ruffino | 2026-12-06 20:01 | 0 min |
+| M00242 | map_edges | Lorenzo Ruffino | 2026-12-06 20:02 | 1 min |
+| M00247 | map_edges | Lorenzo Ruffino | 2026-12-06 20:01 | 1 min |
+| M00239 | map_edges | Lorenzo Ruffino | 2026-12-06 20:01 | 2 min |
+| M00252 | map_edges | Lorenzo Ruffino | 2026-12-06 20:01 | 2 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 12.9 h |
-| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 12.9 h |
-| MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 12.9 h |
-| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 12.9 h |
-| MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 12.9 h |
+| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 13.0 h |
+| MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 13.0 h |
+| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 13.0 h |
+| MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 13.0 h |
 | MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 13.0 h |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 15.4 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 15.4 h |
@@ -68,6 +67,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| M00237 | map_edges | Lorenzo Ruffino | 2026-12-06 20:03 | 2 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 10 edges, 5 low confidence, schema... |
 | M00231 | map_edges | Lorenzo Ruffino | 2026-12-06 20:01 | 14 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 26 edges, 14 low confidence, schem... |
 | M00229 | map_edges | Lorenzo Ruffino | 2026-12-06 20:01 | 14 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 23 edges, 19 low confidence, schem... |
 | M00238 | map_edges | Lorenzo Ruffino | 2026-12-06 20:01 | 14 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 2 edges, 1 low confidence, schema ... |
@@ -92,7 +92,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | MT_sn84020594_18721012e1 | market_tables | Nathan Nguyen | 2026-12-06 18:49 | 4 min |  | Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 3 reports/19 q. s01 Philadelphia Markets Oct 12 ... |
 | MT_sn87062253_18730303e1 | market_tables | Nathan Nguyen | 2026-12-06 18:49 | 3 min |  | Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. No market reports in this weekly. Excluded as de... |
 | Djan1905v147p1_0187 | dun_refbook_pages | Ame | 2026-12-06 18:47 | 206 min | 46% → 47% | usage 46%->47%; budget: until usage 80%, fresh session after this batch; model Opus 5.5 low effort, scan-worker per page side; spot-check... |
-| MT_sn84026837_18730510e1 | market_tables | Nathan Nguyen | 2026-12-06 18:46 | 2 min |  | Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 2 reports/20 q on s04: McLear securities/gold (1... |
 
 ## Recently released (latest 10)
 
