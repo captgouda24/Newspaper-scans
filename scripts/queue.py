@@ -180,6 +180,21 @@ def era_status(src):
     return {e: ("open" if v == "open" else ("pending" if left[e] else "closed")) for e, v in st.items()}
 
 
+AUDIT_EVERY = 50   # read 1 in 50 issues of skipped (closed) paper-decades anyway, to measure what the screen misses
+
+
+def screen_audit(tid):
+    return int(__import__("hashlib").md5(tid.encode()).hexdigest(), 16) % AUDIT_EVERY == 0
+
+
+def _gated(r, eras, tid):
+    """True if the screen holds this row back: a non-sample issue whose era is pending, or closed and not an audit."""
+    if r.get("screen") != "0":
+        return False
+    st = eras.get(r.get("era"))
+    return st != "open" and not (st == "closed" and screen_audit(tid))
+
+
 def screen_blocked():
     """Task ids of screened sources (market_local) that the paper-decade screen holds back right now: non-sample
     issues whose era is not open. Applies to tasks already materialized (e.g. released ones) as well as new ones."""
@@ -189,8 +204,9 @@ def screen_blocked():
             continue
         eras = era_status(src)
         for r in _source_rows(src):
-            if r.get("screen") == "0" and eras.get(r.get("era")) != "open":
-                out.add(_source_tid(r, 1, src))
+            tid = _source_tid(r, 1, src)
+            if _gated(r, eras, tid):
+                out.add(tid)
     return out
 
 
@@ -200,7 +216,7 @@ def source_candidates(src, taken, done_ids, k):
     out, n, every = [], int(src.get("pages_per_task", 2)), int(src.get("replicate_every", 0))
     eras = era_status(src) if src.get("screen") else None
     for r in _source_rows(src):
-        if eras is not None and r.get("screen") == "0" and eras.get(r.get("era")) != "open":
+        if eras is not None and _gated(r, eras, _source_tid(r, 1, src)):
             continue   # this paper-era's sample has not shown a local market (yet, or ever): don't read the rest
         npg = int(r["n_pages"])
         step = n if n > 0 else max(npg, 1)   # pages_per_task 0 = the whole issue in one task
@@ -432,7 +448,7 @@ def local_market_progress(done):
                 if r.get("screen") == "1":
                     n_scr += 1
                     n_scr_done += (WT / "done" / f"{_source_tid(r, 1, src)}.json").exists()
-                elif eras.get(r.get("era")) == "closed":
+                elif eras.get(r.get("era")) == "closed" and not screen_audit(_source_tid(r, 1, src)):
                     skipped += 1
             scr = {"screen_total": n_scr, "screen_done": n_scr_done, "eras_total": len(eras), "eras_open": st["open"],
                    "eras_closed": st["closed"], "issues_skipped": skipped}

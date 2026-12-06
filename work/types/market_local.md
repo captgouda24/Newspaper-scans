@@ -8,6 +8,9 @@ The project wants the prices farmers actually got or paid **in their own town**:
 ## What a task is
 One issue of one small-town paper (Kansas, Nebraska, Iowa, Ohio, Michigan; 1870–1922), the issue nearest the 15th of a month. Quarterly months come first. Many issues have no local market report at all; such an issue is finished in a minute, at almost no cost.
 
+## Which issues are read (the paper screen)
+A paper either prints a local market report regularly or not at all, and that can change over the years. So each paper's run is cut into decades, and a **sample** of each paper-decade is read first: every season, several years and, for a paper printed on several weekdays, different weekdays (4 issues for a weekly, up to 7 for a daily; 1,538 of 23,316 issues in all). The queue then offers the rest of a decade only once a sample issue has a local market report, and skips the rest for good when the whole sample has none. One in 50 skipped issues is still read, to measure what the screen misses. This is automatic: just claim (or run the feeder).
+
 ## Steps (the coordinating session never opens images)
 Use the **feeder**, which keeps the right number of readers running at once: as many as the person's usage budget and the clock allow, no more and no fewer.
 1. **Start the feeder in the background** (Bash `run_in_background`), with the budget the human chose:
