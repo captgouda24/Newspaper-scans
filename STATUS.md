@@ -9,13 +9,13 @@ Generated 2026-12-06 06:53 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 5 | 0 | 109 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
-| market_tables | 2642285 | 0 | 0 | 5 | 0 | 8 |
+| market_tables | 2642284 | 0 | 0 | 6 | 0 | 8 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 5 | 56 | 3987 | 0 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 6 | 56 | 3987 | 0 min ago |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 17 min ago |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 28 min ago |
 | Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 105 min ago |
@@ -26,7 +26,7 @@ Generated 2026-12-06 06:53 UTC, after the latest queue action. It updates whenev
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 3.8 h ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 10.0 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 10.2 h ago |
-| Claude pilot L |  |  | 0 | 1 | 25 | 12.2 h ago |
+| Claude pilot L |  |  | 0 | 1 | 25 | 12.3 h ago |
 | Claude pilot K |  |  | 0 | 1 | 25 | 12.5 h ago |
 | Claude pilot E |  |  | 0 | 4 | 100 | 12.6 h ago |
 | Claude pilot H |  |  | 0 | 2 | 50 | 12.6 h ago |
@@ -43,6 +43,7 @@ Generated 2026-12-06 06:53 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| MT_sn84026836_18720213e1 | market_tables | David Gringras | 2026-12-06 06:53 | 0 min |
 | MT_sn84026822_18700804e1 | market_tables | David Gringras | 2026-12-06 06:53 | 0 min |
 | MT_sn84020594_18720216e1 | market_tables | David Gringras | 2026-12-06 06:53 | 0 min |
 | MT_sn84026837_18720403e1 | market_tables | David Gringras | 2026-12-06 06:53 | 0 min |
