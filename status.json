@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:51:45.977761+00:00",
+ "generated": "2026-12-06T03:52:12.213461+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,9 +21,9 @@
    "ready": 2904,
    "held": 0,
    "pilot": 0,
-   "claimed": 4,
+   "claimed": 3,
    "stale": 0,
-   "done": 36
+   "done": 37
   }
  },
  "issues": {
@@ -145,7 +145,7 @@
     "priced_items": 184,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -168,14 +168,14 @@
   {
    "who": "Ame",
    "units": {
-    "issues_touched": 4,
-    "pages": 8,
-    "ads": 184,
-    "items": 353,
-    "priced_items": 90,
+    "issues_touched": 5,
+    "pages": 10,
+    "ads": 255,
+    "items": 559,
+    "priced_items": 182,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -183,22 +183,22 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 7,
-   "items": 6105,
-   "last": "2026-12-06T03:47:01.512595+00:00",
-   "open": 1,
+   "done": 8,
+   "items": 6176,
+   "last": "2026-12-06T03:52:11.643729+00:00",
+   "open": 0,
    "by_type": {
     "dun_refbook_pages": {
      "tasks": 2,
      "items": 5921
     },
     "ads_page": {
-     "tasks": 5,
-     "items": 184
+     "tasks": 6,
+     "items": 255
     }
    },
-   "done_24h": 7,
-   "done_7d": 7,
+   "done_24h": 8,
+   "done_7d": 8,
    "first": "2026-12-05T21:42:58.801741+00:00"
   },
   {
@@ -243,7 +243,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -339,7 +339,7 @@
     "priced_items": 368,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -662,13 +662,6 @@
  ],
  "in_progress": [
   {
-   "task_id": "AP_sn85042354_19100701e1_p15_R",
-   "type": "ads_page",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T03:47:01.512595+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn85042354_19150101e1_p09",
    "type": "ads_page",
    "who": "David Gringras",
@@ -691,6 +684,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn85042354_19100701e1_p15_R",
+   "type": "ads_page",
+   "who": "Ame",
+   "claimed_at": "2026-12-06T03:47:01.512595+00:00",
+   "done_at": "2026-12-06T03:52:11.643729+00:00",
+   "items": 71,
+   "tokens": 313015,
+   "usage": "24% \u2192 26%",
+   "notes": "usage 24%->26%. budget: until queue empty/stop/low usage, fresh session after 3-4 tasks. Model: Claude Opus (claude-opus-5-5), medium effort, one worker subagent per page. Issue has 16 pages; task covered 15-16. s15: 63 ads, column counts match; Bermuda and Quebec sections in col 7 unruled, recorded as one Quebec S. S. Co. ad; Girofle-Girofla Springs Park item recorded as possible reading notice; "
+  },
   {
    "task_id": "AP_sn85042354_19100701e1_p05",
    "type": "ads_page",
@@ -1229,17 +1233,6 @@
    "tokens": null,
    "usage": "",
    "notes": "25 ads, 428 items (344 priced), 0 rates, no fetch failures (fetch_crops exited 1 despite 25/25 ok; no fetch_notes). Interpretations: 'at cost'/'below manufacturers cost'/'cut prices'/'way-down prices' -> unpriced with discount_text (H, not G); prices with no visible decimal point ('$1 25', worth '$1 00', '$3 50') -> null (K/J); damaged digits -> '?' null (Eckstein list 4 cases, Slaymaker '|?5c', M"
-  },
-  {
-   "task_id": "ADP007",
-   "type": "ads_transcribe",
-   "who": "Claude pilot K",
-   "claimed_at": "2026-12-05T18:19:34.550898+00:00",
-   "done_at": "2026-12-05T18:26:04.946246+00:00",
-   "items": 25,
-   "tokens": null,
-   "usage": "",
-   "notes": "25 ads, 151 items (61 priced), 0 rates, no fetch failures. Interpretations: (1) Tax notice with levy table in mills (sn93067757_19001219): levies NOT itemized (public tax rates, not goods/services); only 'collection of taxes' item. NEW case. (2) Progressive Farmer bundle printed '$1 40' with no visible decimal point: price_cents null. (3) Box p51_000 has a cut-off real estate ad on top (advertiser"
   }
  ],
  "released": [
