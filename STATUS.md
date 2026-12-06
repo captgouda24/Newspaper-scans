@@ -9,7 +9,7 @@ Generated 2026-12-06 17:35 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16481 | 0 | 0 | 3 | 0 | 19 |
-| market_tables | 2642232 | 0 | 0 | 6 | 0 | 60 |
+| market_tables | 2642231 | 0 | 0 | 7 | 0 | 60 |
 
 ## People
 
@@ -17,7 +17,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nathan Nguyen | 2026-12-06 17:33 |  | 0 | 51 | 3250 | 0 min ago | 34% | 18% | 2026-12-09 18:00 | 0 min ago |
+| Nathan Nguyen | 2026-12-06 17:33 |  | 1 | 51 | 3250 | 0 min ago | 34% | 18% | 2026-12-09 18:00 | 0 min ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 70 min ago | 43% | 16% | 2026-12-11 16:00 | 70 min ago |
 | Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 3 | 15 | 15524 | 103 min ago | 87% | 42% | 2026-12-08 19:00 | 103 min ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 9.1 h ago |  | 99% | 2026-12-09 20:00 | 9.1 h ago |
@@ -38,7 +38,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot I |  |  | 0 | 1 | 25 | 23.3 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 23.4 h ago |  |  |  |  |
 | Claude pilot F |  |  | 0 | 2 | 50 | 23.5 h ago |  |  |  |  |
-| Claude pilot D |  |  | 0 | 2 | 50 | 23.5 h ago |  |  |  |  |
+| Claude pilot D |  |  | 0 | 2 | 50 | 23.6 h ago |  |  |  |  |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 23.9 h ago |  |  |  |  |
 | Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 24.2 h ago |  |  |  |  |
 
@@ -46,6 +46,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| MT_sn84026837_18721105e1 | market_tables | Nathan Nguyen | 2026-12-06 17:35 | 0 min |
 | Djan1905v147p1_0187 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 2.2 h |
 | Djan1910v167p1_0317 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 2.2 h |
 | Djan1905v147p1_0177 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 2.2 h |
