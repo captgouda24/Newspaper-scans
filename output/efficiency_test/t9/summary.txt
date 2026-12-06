@@ -1,0 +1,10 @@
+labels: screened Counter({'not': 248, 'market': 56, 'unsure': 8}), random rest Counter({'not': 141, 'market': 6, 'unsure': 3})
+market blocks found by the loose screen: 56; estimated in unscreened blocks: 213.9 (from 6/150 of a random sample of 5348)
+pages: 204; pages with a labelled market block: 8
+keyword: >=3 commodity words: blocks flagged 169, precision 17%, recall 50% of screened market blocks | pages flagged 83/204 (41%), page recall 8/8
+keyword: >=2 commodity words and digits >= 10%: blocks flagged 23, precision 83%, recall 34% of screened market blocks | pages flagged 10/204 (5%), page recall 7/8
+embedding sim >= 0.50: blocks flagged 42, precision 55%, recall 41% of screened market blocks | pages flagged 23/204 (11%), page recall 7/8
+embedding sim >= 0.55: blocks flagged 18, precision 89%, recall 29% of screened market blocks | pages flagged 9/204 (4%), page recall 7/8
+kw>=2 & digits>=10% OR emb>=0.55: blocks flagged 31, precision 81%, recall 45% of screened market blocks | pages flagged 11/204 (5%), page recall 7/8
+loose screen (all candidates): blocks flagged 312, precision 18%, recall 100% of screened market blocks | pages flagged 126/204 (62%), page recall 8/8
+heading rule: pages flagged 10/204 (5%), page recall 6/9; missed pages: ['sn83045211_1920062201_0534', 'sn83045211_1920062201_0535', 'sn87062237_1915040501_0477']

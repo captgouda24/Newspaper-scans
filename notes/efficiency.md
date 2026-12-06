@@ -885,7 +885,7 @@ worker transcript (`agent_usage.py`). Single runs: treat differences under ~15% 
 | 6 | Ads: no sweep on an all-ad page | yes (1 page) | $1.95 vs $2.58 | same or better |
 | 7 | Image downsampling probe | no downsampling | $0.48 | ~1,640 / 3,440 / 4,850 tokens at 1000 px / 1568 px / full |
 | 8 | Ads zoom resolution | already full | CPU | zooms 125/130 at scale 1.0; tiles median 0.93 of native |
-| 9 | Market heading rule on 15 other papers | see below | | |
+| 9 | Market heading rule on 12 other papers (24 issues) | no | $1.12 labelling | finds 6 of 9 market pages (67%; was 17/21) |
 | 10 | Coordinator cost | small | $0.19/image | ~8% of worker cost |
 | 11 | Cache warmth | matters | $0.34 cold vs $0.01 warm | cache lasts 5 min |
 | 12 | Real usage logging | works | | `scripts/efficiency/task_usage.py` |
@@ -908,3 +908,10 @@ Notes:
   simultaneous starts.
 - **T12.** Transcripts live at `~/.claude/projects/<slug>/<session>.jsonl` with workers in `<session>/subagents/` (local CLI and cloud).
   `task_usage.py --since <claimed_at>` sums coordinator plus workers and prints the token total for `queue.py done --tokens`.
+- **T9.** 24 issues of 12 new papers (204 pages, 11,266 blocks; `output/efficiency_test/t9/`). The heading rule (now `scripts/embeddings/heading_rule.py`)
+  missed "Philadelphia Markets", "PHILADELPHIA MARKET PRICES" and a garbled "STOCK MARKET"; 6 of 150 random unscreened blocks were stock-table
+  fragments. Use the rule to order pages, never to skip them. Three LoC batches (mdu_easton, vi_xubi, mdu_hagerstown) return 403 on the
+  storage path `fetch_alto.py` uses; `chroniclingamerica.loc.gov/lccn/<lccn>/<date>/ed-1/seq-<n>/ocr.xml` works (`t9/fetch_seq.py`).
+- **Towns (after the battery).** The main session's town index (main 1441b9d8: OCR headings, alphabetical check, each row gets the last
+  heading above it) gets 271/271 towns on the gold page. With it, workers' town errors stop mattering, and T1 (both sides per worker,
+  −10%, ratings 100%) deserves 2–3 more runs.

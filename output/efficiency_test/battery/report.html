@@ -32,7 +32,7 @@ code{font-family:ui-monospace,Menlo,monospace;font-size:14px}
 </style>
 <main>
 <h1>Efficiency tests: what worked and what didn't</h1>
-<p class="lede">Twelve ideas, each tested on real pages on 2026-12-06. Two cut cost without hurting accuracy (one is promising but small-sample). One found a real error in the Dun pipeline, now fixed on a branch. The rest either saved nothing or cost accuracy.</p>
+<p class="lede">Twelve ideas, each tested on real pages on 2026-12-06. Two cut cost without hurting accuracy (one only tested on a single page). One found a real error in the Dun pipeline, now fixed on a branch. The rest either saved nothing or cost accuracy.</p>
 <p class="k">Cost = API-list-price equivalent ($4/M input, $5/M cache write, $0.20/M cache read, $20/M output), summed over every API call in each worker's transcript. Each test is one run: treat differences under ~15% as noise.</p>
 
 <div class="scroll"><table>
@@ -46,7 +46,7 @@ code{font-family:ui-monospace,Menlo,monospace;font-size:14px}
 <tr><td>6</td><td>Ads: skip the sweep on an all-ad page</td><td class="v ok">Yes</td><td class="n">$1.95 vs $2.58 (−24%)</td><td>same or better</td></tr>
 <tr><td>7</td><td>Do images get downsampled? (tile-size probe)</td><td class="v ok">Answered</td><td class="n">$0.48</td><td>no: tokens scale with pixels</td></tr>
 <tr><td>8</td><td>Ads: are zooms at full resolution?</td><td class="v ok">Already</td><td class="n">free (CPU)</td><td>nothing to fix</td></tr>
-<tr><td>9</td><td>Market heading rule on other papers</td><td class="v mix" id="t9v">See below</td><td class="n">see below</td><td id="t9a">see below</td></tr>
+<tr><td>9</td><td>Market heading rule on other papers</td><td class="v no">No</td><td class="n">$1.12 labelling</td><td>finds 6 of 9 market pages on new papers</td></tr>
 <tr><td>10</td><td>What does the coordinator cost?</td><td class="v ok">Small</td><td class="n">$0.19 / image</td><td>~8% of worker cost; found 3 doc bugs</td></tr>
 <tr><td>11</td><td>Back-to-back cache warmth</td><td class="v ok">Yes</td><td class="n">$0.34 cold vs $0.01 warm</td><td>n/a</td></tr>
 <tr><td>12</td><td>Real usage logging</td><td class="v ok">Yes</td><td class="n">free</td><td><code>task_usage.py</code> works</td></tr>
@@ -101,8 +101,10 @@ code{font-family:ui-monospace,Menlo,monospace;font-size:14px}
 <p><b>How.</b> Read the scale of 130 zooms and 608 tiles from the zooms.json and tiles.json files of the test pages.</p>
 <p><b>Numbers.</b> 125 of 130 zooms at full scale (the other 5 limited by pixel size); tiles at a median of 0.93 of native resolution (minimum 0.80). Ads never had Dun's half-resolution problem.</p></div>
 
-<div class="entry" id="t9"><h3>9. Market heading rule on other papers <span class="v mix">Pending</span></h3>
-<p>Pending.</p></div>
+<div class="entry" id="t9"><h3>9. Does the market-heading rule hold on other papers? <span class="v no">No</span></h3>
+<p><b>How.</b> Same method as the first test (notes §18), on 24 issues of 12 papers that were not in it: 204 pages, 11,266 OCR text blocks, 1900–1922. 462 candidate blocks were labelled from their text by a subagent ($1.12).</p>
+<p><b>Numbers.</b> The heading rule flags 10 of 204 pages (5%) and finds <b>6 of the 9</b> pages with a market report (67%; it was 17 of 21 on the first sample). It missed headings like "Philadelphia Markets", "PHILADELPHIA MARKET PRICES" and an OCR-garbled "STOCK MARKET". Also, 6 of 150 random blocks outside the loose screen were market text (stock-table fragments), so even the loose screen misses pieces.</p>
+<p><b>Why it fails.</b> Headings vary by paper and the OCR garbles them. Adding the missed forms to the rule would just fit this sample. <b>Use it only to put likely pages first, never to skip pages.</b> Side finding: three LoC batches (mdu_easton, vi_xubi, mdu_hagerstown) refuse the storage path that <code>fetch_alto.py</code> uses; the <code>/lccn/.../ocr.xml</code> route works for them.</p></div>
 
 <div class="entry"><h3>10. What does the coordinator cost? <span class="v ok">Small</span></h3>
 <p><b>How.</b> A subagent can't start workers, so a coordinator can't be tested end to end as a subagent (the first attempt stopped for that reason). Instead, a subagent did everything a coordinator does for one image except dispatch: read the instructions, made the 30 crops, counted files, ran the checks, copied outputs.</p>
