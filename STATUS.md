@@ -1,12 +1,12 @@
 # Queue status
 
-Generated 2026-12-06 05:15 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 05:17 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 9218392 | 0 | 0 | 10 | 0 | 84 |
+| ads_page | 9218393 | 0 | 0 | 9 | 0 | 84 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 0 | 16489 | 0 | 1 | 0 | 13 |
 
@@ -14,43 +14,42 @@ Generated 2026-12-06 05:15 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 5 | 32 | 1776 | 0 min ago |
-| Nathan Nguyen | 2026-12-06 04:33 |  | 0 | 20 | 2130 | 7 min ago |
-| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 29 min ago |
-| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 34 min ago |
-| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 67 min ago |
-| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 69 min ago |
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 2.1 h ago |
-| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 8.3 h ago |
+| David Gringras | 2026-12-06 05:11 |  | 4 | 32 | 1776 | 2 min ago |
+| Nathan Nguyen | 2026-12-06 04:33 |  | 0 | 20 | 2130 | 8 min ago |
+| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 31 min ago |
+| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 36 min ago |
+| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 68 min ago |
+| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 70 min ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 2.2 h ago |
+| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 8.4 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 8.6 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 10.6 h ago |
-| Claude pilot K |  |  | 0 | 1 | 25 | 10.8 h ago |
-| Claude pilot E |  |  | 0 | 4 | 100 | 10.9 h ago |
-| Claude pilot H |  |  | 0 | 2 | 50 | 10.9 h ago |
-| Claude pilot G |  |  | 0 | 2 | 50 | 10.9 h ago |
-| Claude pilot J |  |  | 0 | 1 | 25 | 10.9 h ago |
+| Claude pilot K |  |  | 0 | 1 | 25 | 10.9 h ago |
+| Claude pilot E |  |  | 0 | 4 | 100 | 11.0 h ago |
+| Claude pilot H |  |  | 0 | 2 | 50 | 11.0 h ago |
+| Claude pilot G |  |  | 0 | 2 | 50 | 11.0 h ago |
+| Claude pilot J |  |  | 0 | 1 | 25 | 11.0 h ago |
 | Claude pilot I |  |  | 0 | 1 | 25 | 11.0 h ago |
 | Claude pilot C |  |  | 0 | 2 | 50 | 11.1 h ago |
 | Claude pilot F |  |  | 0 | 2 | 50 | 11.2 h ago |
 | Claude pilot D |  |  | 0 | 2 | 50 | 11.2 h ago |
-| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 11.5 h ago |
-| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 11.8 h ago |
+| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 11.6 h ago |
+| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 11.9 h ago |
 
 ## In progress
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| AP_sn84020594_18720423e1_p01 | ads_page | David Gringras | 2026-12-06 05:15 | 0 min |
-| AP_sn84020594_18720315e1_p03 | ads_page | David Gringras | 2026-12-06 05:13 | 2 min |
-| AP_sn84026837_18720422e1_p03 | ads_page | David Gringras | 2026-12-06 05:13 | 2 min |
-| AP_sn84026837_18720422e1_p01 | ads_page | David Gringras | 2026-12-06 05:13 | 2 min |
-| AP_sn84020594_18720413e1_p03 | ads_page | David Gringras | 2026-12-06 05:13 | 2 min |
-| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 35 min |
-| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 36 min |
-| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 36 min |
-| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 38 min |
-| AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 67 min |
-| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 67 min |
+| AP_sn84020594_18720315e1_p03 | ads_page | David Gringras | 2026-12-06 05:13 | 4 min |
+| AP_sn84026837_18720422e1_p03 | ads_page | David Gringras | 2026-12-06 05:13 | 4 min |
+| AP_sn84026837_18720422e1_p01 | ads_page | David Gringras | 2026-12-06 05:13 | 4 min |
+| AP_sn84020594_18720413e1_p03 | ads_page | David Gringras | 2026-12-06 05:13 | 4 min |
+| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 37 min |
+| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 37 min |
+| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 37 min |
+| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 40 min |
+| AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 68 min |
+| Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 69 min |
 
 ## Recently finished (latest 25)
 
@@ -86,6 +85,7 @@ Generated 2026-12-06 05:15 UTC, after the latest queue action. It updates whenev
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-06 05:17 | AP_sn84020594_18720423e1_p01 | David Gringras |  |
 | 2026-12-06 04:49 | AP_sn84020594_18720216e1_p03 | David Gringras | Released unstarted: collaborator asked to slow down and keep most usage for themselves. |
 | 2026-12-06 04:49 | AP_sn84026836_18711215e1_p01 | David Gringras | Released unstarted: collaborator asked to slow down and keep most usage for themselves. |
 | 2026-12-06 04:03 | AP_sn85042354_19100701e1_p01 | David Gringras | Released unstarted: David Gringras already did the replicate AP_sn85042354_19100701e1_p01_R, so doing this one too would defeat the hidden-duplicate check. P... |
@@ -95,4 +95,3 @@ Generated 2026-12-06 05:15 UTC, after the latest queue action. It updates whenev
 | 2026-12-05 20:57 | Djan1905v147p1_0157 | Claude worker A | Re-claimed by chance; same cropper failure as noted in previous release (157L, 158L, 158R give 0 crops). |
 | 2026-12-05 20:56 | Djan1905v147p1_0157 | Claude worker A | crops.py failed on 3 of 4 printed pages: 157 L text box detected as 1997-2390 px wide only (0 columns), 158 L and R text boxes tiny (e.g. R 2729,3518-2863,35... |
 | 2026-12-05 18:57 | Djan1905v147p1_0155 | Jack Whitcomb | crops.py failure on this 1905 film: image 156 (Illinois pp.14-15, normal 5-column listings) produced 0 crops; image 155 right page (p.13, Cairo) text box det... |
-| 2026-12-05 18:08 | ADP006 | Claude pilot D | Released unstarted: crop fetch from tile.loc.gov very slow (8 of 25 crops in 5 min) and session context nearly used after two image-heavy tasks; releasing ra... |

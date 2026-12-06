@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T05:15:53.096282+00:00",
+ "generated": "2026-12-06T05:17:29.129803+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -18,10 +18,10 @@
    "done": 13
   },
   "ads_page": {
-   "ready": 9218392,
+   "ready": 9218393,
    "held": 0,
    "pilot": 0,
-   "claimed": 10,
+   "claimed": 9,
    "stale": 0,
    "done": 84
   }
@@ -51,7 +51,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -149,7 +149,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -179,7 +179,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,7 +277,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -343,7 +343,7 @@
     "priced_items": 1558,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 8,
     "market_reports": 0,
     "quotes": 0
    },
@@ -351,8 +351,8 @@
    "calib": [],
    "done": 32,
    "items": 1776,
-   "last": "2026-12-06T05:15:52.502488+00:00",
-   "open": 5,
+   "last": "2026-12-06T05:15:47.893838+00:00",
+   "open": 4,
    "by_type": {
     "ads_page": {
      "tasks": 32,
@@ -373,7 +373,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 8,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -707,13 +707,6 @@
    "type": "ads_page",
    "who": "David Gringras",
    "claimed_at": "2026-12-06T05:13:40.170133+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "AP_sn84020594_18720423e1_p01",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T05:15:52.502488+00:00",
    "stale": false
   },
   {
@@ -1327,6 +1320,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-06T05:17:28.528944+00:00",
+   "task_id": "AP_sn84020594_18720423e1_p01",
+   "who": "David Gringras",
+   "why": ""
+  },
+  {
    "at": "2026-12-06T04:49:19.557540+00:00",
    "task_id": "AP_sn84020594_18720216e1_p03",
    "who": "David Gringras",
@@ -1379,12 +1378,6 @@
    "task_id": "Djan1905v147p1_0155",
    "who": "Jack Whitcomb",
    "why": "crops.py failure on this 1905 film: image 156 (Illinois pp.14-15, normal 5-column listings) produced 0 crops; image 155 right page (p.13, Cairo) text box detected as only 2755-4087 at 50% (too narrow), so column crops would be misaligned. Not transcribed; needs a crop-script fix for jan1905v147p1."
-  },
-  {
-   "at": "2026-12-05T18:08:21.059508+00:00",
-   "task_id": "ADP006",
-   "who": "Claude pilot D",
-   "why": "Released unstarted: crop fetch from tile.loc.gov very slow (8 of 25 crops in 5 min) and session context nearly used after two image-heavy tasks; releasing rather than risk abandoning mid-task."
   }
  ]
 }
