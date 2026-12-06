@@ -6,7 +6,7 @@ Generated 2026-12-06 04:38 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 9218414 | 0 | 0 | 12 | 0 | 60 |
+| ads_page | 9218413 | 0 | 0 | 13 | 0 | 60 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 0 | 16489 | 0 | 1 | 0 | 13 |
 
@@ -14,13 +14,13 @@ Generated 2026-12-06 04:38 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 03:17 |  | 4 | 25 | 881 | 0 min ago |
+| David Gringras | 2026-12-06 03:17 |  | 5 | 25 | 881 | 0 min ago |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 1 | 9 | 12041 | 0 min ago |
 | Nathan Nguyen | 2026-12-06 04:33 |  | 5 | 5 | 164 | 2 min ago |
 | Tyler Brainard | 2026-12-06 04:15 |  | 1 | 1 | 115 | 6 min ago |
 | Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 29 min ago |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 31 min ago |
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 90 min ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 91 min ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 7.7 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 7.9 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 10.0 h ago |
@@ -40,6 +40,7 @@ Generated 2026-12-06 04:38 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| AP_sn84020594_18720129e1_p03 | ads_page | David Gringras | 2026-12-06 04:38 | 0 min |
 | AP_sn84020594_18720306e1_p03 | ads_page | David Gringras | 2026-12-06 04:38 | 0 min |
 | AP_sn84026836_18711117e1_p03 | ads_page | David Gringras | 2026-12-06 04:37 | 0 min |
 | AP_sn84026836_18720109e1_p03 | ads_page | David Gringras | 2026-12-06 04:37 | 0 min |
