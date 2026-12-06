@@ -9,13 +9,13 @@ Generated 2026-12-06 06:40 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 6 | 0 | 108 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
-| market_tables | 2642289 | 0 | 0 | 9 | 0 | 0 |
+| market_tables | 2642290 | 0 | 0 | 8 | 0 | 0 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 10 | 47 | 3639 | 0 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 9 | 47 | 3639 | 0 min ago |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 4 min ago |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 15 min ago |
 | Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 92 min ago |
@@ -45,18 +45,17 @@ Generated 2026-12-06 06:40 UTC, after the latest queue action. It updates whenev
 |---|---|---|---|---|
 | MT_sn84026836_18710908e1 | market_tables | David Gringras | 2026-12-06 06:40 | 0 min |
 | MT_sn84020594_18720413e1 | market_tables | David Gringras | 2026-12-06 06:40 | 0 min |
-| MT_sn84020594_18720207e1 | market_tables | David Gringras | 2026-12-06 06:40 | 0 min |
-| MT_sn84026836_18711117e1 | market_tables | David Gringras | 2026-12-06 06:40 | 0 min |
+| MT_sn84020594_18720207e1 | market_tables | David Gringras | 2026-12-06 06:40 | 1 min |
+| MT_sn84026836_18711117e1 | market_tables | David Gringras | 2026-12-06 06:40 | 1 min |
 | MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 06:40 | 1 min |
 | MT_sn84020594_18720226e1 | market_tables | David Gringras | 2026-12-06 06:39 | 1 min |
 | MT_sn84020594_18720119e1 | market_tables | David Gringras | 2026-12-06 06:39 | 1 min |
-| MT_sn84026822_18700804e1 | market_tables | David Gringras | 2026-12-06 06:39 | 1 min |
 | MT_sn84020594_18720129e1 | market_tables | David Gringras | 2026-12-06 06:39 | 1 min |
 | AP_sn84026837_18720529e1_p01 | ads_page | David Gringras | 2026-12-06 06:10 | 30 min |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.0 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.0 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.0 h |
-| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 2.0 h |
+| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 2.1 h |
 | AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 2.5 h |
 | Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 2.5 h |
 
@@ -94,6 +93,7 @@ Generated 2026-12-06 06:40 UTC, after the latest queue action. It updates whenev
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-06 06:40 | MT_sn84026822_18700804e1 | David Gringras |  |
 | 2026-12-06 06:40 | MT_sn84026822_18700203e1 | David Gringras |  |
 | 2026-12-06 06:29 | MT_sn84026836_18711215e1 | Thadeus | released unstarted: new task type, not enough usage left this session to calibrate and finish |
 | 2026-12-06 06:07 | AP_sn84026837_18720501e1_p03 | Thadeus | released unstarted: sizing batch to fit usage budget |
@@ -103,4 +103,3 @@ Generated 2026-12-06 06:40 UTC, after the latest queue action. It updates whenev
 | 2026-12-06 04:49 | AP_sn84026836_18711215e1_p01 | David Gringras | Released unstarted: collaborator asked to slow down and keep most usage for themselves. |
 | 2026-12-06 04:03 | AP_sn85042354_19100701e1_p01 | David Gringras | Released unstarted: David Gringras already did the replicate AP_sn85042354_19100701e1_p01_R, so doing this one too would defeat the hidden-duplicate check. P... |
 | 2026-12-06 02:21 | Djan1905v147p1_0155 | Ame | Released unstarted: collaborator hit the 5-hour usage limit. For the record, Ame's earlier tasks Djan1905v147p1_0151 and Djan1910v167p1_0305 together took we... |
-| 2026-12-05 22:41 | Djan1905v147p1_0173 | Jack Whitcomb | Released unstarted: session hit the 3-4 task limit in dun_refbook_pages.md step 9; continuing in a fresh session. |
