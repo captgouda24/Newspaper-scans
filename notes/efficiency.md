@@ -1006,3 +1006,12 @@ rule detection, alignment) should cut false alarms several-fold, and then it is 
 - Several tesseract processes at once on 4 cores slow each one from 1.6 s to over 13 minutes per crop (thread oversubscription);
   `OMP_THREAD_LIMIT=1` fixes it.
 - With `OMP_THREAD_LIMIT=1` in the environment, torch with 4 threads practically hangs; `rating_train.py` clears it before importing torch.
+
+## 31. Deployed (2026-12-06, owner's approval)
+
+- `claude/dun` fast-forwarded to 749bd0d4 (from `claude/dun-key1912`): one worker per scan image (§28), dispatch as the lean
+  `scan-worker` type (main session's test: page side $1.21 → $0.83), key k1912 (K 3 allowed from 1912), unnamed new town heading
+  is a hard error, doc fixes from the coordinator dry run (§27 T10).
+- Usage limits on the dashboard (main c4f8a175, wording fixed in 40a92dbe): windows below 75% are reported too (e.g. 18% weekly),
+  so a blank cell means Claude did not report that window, not that it is under 75%.
+- Not deployed: the Dun rating reader (§30), no-sweep and OCR-text sweep for ads (§29).
