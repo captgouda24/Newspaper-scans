@@ -1,0 +1,557 @@
+{
+ "tile_id": "c26_maine_r5c2",
+ "map_id": "clason1926_maine",
+ "model": "claude-opus",
+ "reading": "Legend crop shows only Concrete Roads, Through Routes, Other Thoroughfares, Road Distances. No paved/hard_surfaced/graveled/improved symbols shown. Heavy solid 'Through Routes' lines have no matching class and are marked surface 'unclear'; double lines = other_thoroughfare. No concrete symbol seen on this tile.",
+ "places": [
+  "N. Anson",
+  "Anson",
+  "Madison",
+  "E Madison",
+  "Skowhegan",
+  "Canaan",
+  "Stark",
+  "Norridgewock",
+  "Mercer",
+  "New Sharon",
+  "Farmington Falls",
+  "Smithfield",
+  "Shawmut",
+  "Fairfield",
+  "Benton",
+  "Clinton",
+  "Oakland",
+  "Waterville",
+  "Winslow",
+  "Vienna",
+  "Belgrade Lakes",
+  "Mt. Vernon",
+  "Belgrade",
+  "Vassalboro",
+  "Sidney",
+  "Read field",
+  "Winthrop",
+  "Manchester",
+  "Hallowell",
+  "Augusta",
+  "Gardiner",
+  "Nat'l Soldiers Home",
+  "Weeks Mills",
+  "Coopers Mills",
+  "China",
+  "Palermo",
+  "Palmyra",
+  "Newport",
+  "Pittsfield",
+  "Plymouth",
+  "Etna",
+  "Carmel",
+  "Levant",
+  "Burnham",
+  "Dixmont",
+  "Unity",
+  "Thorndike",
+  "Monroe",
+  "Brooks",
+  "Albion",
+  "Freedom",
+  "Swanville",
+  "Stockton Springs",
+  "Searsport",
+  "Belfast",
+  "Montville",
+  "Liberty",
+  "Searsmont",
+  "Lincolnville",
+  "Appleton"
+ ],
+ "edges": [
+  {
+   "a": "N. Anson",
+   "b": "Anson",
+   "miles": 4,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Anson",
+   "b": "Norridgewock",
+   "miles": 9,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Skowhegan",
+   "b": "Norridgewock",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes=; a double line runs alongside the heavy line"
+  },
+  {
+   "a": "Norridgewock",
+   "b": "Mercer",
+   "miles": 8,
+   "surface": "unclear",
+   "route_marker": "15",
+   "confidence": "high",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Mercer",
+   "b": "New Sharon",
+   "miles": 6,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "New Sharon",
+   "b": "Farmington Falls",
+   "miles": 4,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes=; mileage placement uncertain"
+  },
+  {
+   "a": "New Sharon",
+   "b": "Belgrade Lakes",
+   "miles": 9,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes=; heavy line branches just east of New Sharon dot"
+  },
+  {
+   "a": "Farmington Falls",
+   "b": "Vienna",
+   "miles": 8,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Vienna",
+   "b": "Mt. Vernon",
+   "miles": 2,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Vernon",
+   "b": "Read field",
+   "miles": 9,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Skowhegan",
+   "b": "Canaan",
+   "miles": 9,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Canaan",
+   "b": "Pittsfield",
+   "miles": 9,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "line crosses quadrant edge; endpoint near Pittsfield/Newport junction"
+  },
+  {
+   "a": "E Madison",
+   "b": "Skowhegan",
+   "miles": 12,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Skowhegan",
+   "b": "Shawmut",
+   "miles": 14,
+   "surface": "unclear",
+   "route_marker": "20",
+   "confidence": "low",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes=; International Trail; '14' printed beside the line, attribution uncertain"
+  },
+  {
+   "a": "Shawmut",
+   "b": "Fairfield",
+   "miles": 2,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Fairfield",
+   "b": "Waterville",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Norridgewock",
+   "b": "Smithfield",
+   "miles": 8,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Smithfield",
+   "b": "Oakland",
+   "miles": 10,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Oakland",
+   "b": "Waterville",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Belgrade Lakes",
+   "b": "Oakland",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Belgrade Lakes",
+   "b": "Belgrade",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Belgrade",
+   "b": "Augusta",
+   "miles": 10,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Winslow",
+   "b": "Vassalboro",
+   "miles": 6,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Vassalboro",
+   "b": "Augusta",
+   "miles": 12,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Benton",
+   "b": "Clinton",
+   "miles": 7,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Clinton",
+   "b": "Burnham",
+   "miles": 6,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Burnham",
+   "b": "Pittsfield",
+   "miles": 6,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Pittsfield",
+   "b": "Newport",
+   "miles": 7,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Palmyra",
+   "b": "Newport",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Newport",
+   "b": "Plymouth",
+   "miles": 7,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes=; single thin line, not in legend"
+  },
+  {
+   "a": "Newport",
+   "b": "Etna",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": "15",
+   "confidence": "low",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes=; numbers 3 and 5 printed along the line, not attributable"
+  },
+  {
+   "a": "Etna",
+   "b": "Carmel",
+   "miles": 4,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Carmel",
+   "b": "Hermon",
+   "miles": 7,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "name partly cut off ('Hermo')"
+  },
+  {
+   "a": "Benton",
+   "b": "Unity",
+   "miles": 12,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dixmont",
+   "b": "Unity",
+   "miles": 11,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Unity",
+   "b": "Thorndike",
+   "miles": 3,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Thorndike",
+   "b": "Brooks",
+   "miles": 11,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Brooks",
+   "b": "Monroe",
+   "miles": 8,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Monroe",
+   "b": "Frankfort",
+   "miles": 8,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "name partly cut off"
+  },
+  {
+   "a": "Monroe",
+   "b": "Swanville",
+   "miles": 7,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Albion",
+   "b": "Freedom",
+   "miles": 8,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Freedom",
+   "b": "Thorndike",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via unnamed junction; 2 and 6 printed on parts"
+  },
+  {
+   "a": "Brooks",
+   "b": "Belfast",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "joins another road at an unnamed junction; 8 and 7 printed on parts"
+  },
+  {
+   "a": "Palermo",
+   "b": "Liberty",
+   "miles": 12,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Liberty",
+   "b": "Montville",
+   "miles": 3,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Liberty",
+   "b": "Searsmont",
+   "miles": 7,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Liberty",
+   "b": "Belfast",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes=; two '8's printed along the line around an unnamed junction"
+  },
+  {
+   "a": "Belfast",
+   "b": "Lincolnville",
+   "miles": 13,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Augusta",
+   "b": "Palermo",
+   "miles": 18,
+   "surface": "unclear",
+   "route_marker": "102",
+   "confidence": "high",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Winthrop",
+   "b": "Manchester",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": "100",
+   "confidence": "high",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Manchester",
+   "b": "Augusta",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Read field",
+   "b": "Manchester",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via unnamed crossing; 4 and 3 printed on parts"
+  },
+  {
+   "a": "Augusta",
+   "b": "Hallowell",
+   "miles": 3,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Hallowell",
+   "b": "Gardiner",
+   "miles": 3,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Augusta",
+   "b": "Nat'l Soldiers Home",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  },
+  {
+   "a": "Nat'l Soldiers Home",
+   "b": "Coopers Mills",
+   "miles": 8,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "legend class 'Through Routes' (heavy solid line) has no matching class in classes="
+  }
+ ]
+}
