@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:08:56.730343+00:00",
+ "generated": "2026-12-06T03:11:34.501685+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 2933,
    "held": 0,
    "pilot": 0,
-   "claimed": 2,
+   "claimed": 1,
    "stale": 0,
-   "done": 9
+   "done": 10
   }
  },
  "issues": {
   "issues": 6,
-  "pages": 18,
+  "pages": 20,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -137,17 +137,33 @@
   },
   {
    "who": "Noah Collins",
-   "units": {},
+   "units": {
+    "issues_touched": 1,
+    "pages": 2,
+    "ads": 5,
+    "items": 89,
+    "priced_items": 79,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
    "checked": "2026-12-06T03:08:49.807969+00:00",
    "calib": [],
-   "done": 0,
-   "items": 0,
-   "last": "2026-12-06T03:08:56.281819+00:00",
-   "open": 1,
-   "by_type": {},
-   "done_24h": 0,
-   "done_7d": 0,
-   "first": ""
+   "done": 1,
+   "items": 5,
+   "last": "2026-12-06T03:11:33.995688+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_page": {
+     "tasks": 1,
+     "items": 5
+    }
+   },
+   "done_24h": 1,
+   "done_7d": 1,
+   "first": "2026-12-06T03:08:56.281819+00:00"
   },
   {
    "who": "Ame",
@@ -586,13 +602,6 @@
  ],
  "in_progress": [
   {
-   "task_id": "AP_sn85042354_19100401e1_p03",
-   "type": "ads_page",
-   "who": "Noah Collins",
-   "claimed_at": "2026-12-06T03:08:56.281819+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn85042354_19050102e1_p01",
    "type": "ads_page",
    "who": "Ame",
@@ -601,6 +610,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn85042354_19100401e1_p03",
+   "type": "ads_page",
+   "who": "Noah Collins",
+   "claimed_at": "2026-12-06T03:08:56.281819+00:00",
+   "done_at": "2026-12-06T03:11:33.995688+00:00",
+   "items": 5,
+   "tokens": 281094,
+   "usage": "",
+   "notes": "budget: until 5-hour session limit. Model: Claude Opus 5.5, medium effort (subagents). Usage meter not reported by collaborator. Issue has 16 pages on loc.gov (params said 18); task covered 3-4. s03 is one full-page Lippincott display ad (n_columns 7 assumed). s04 a001 is a loose scrap of another paper's ad lying over col 1 in the scan, recorded as partly legible and cut off. Brennan linoleum pric"
+  },
   {
    "task_id": "AP_sn85042354_19051002e1_p05",
    "type": "ads_page",
