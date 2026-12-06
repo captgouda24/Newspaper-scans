@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T16:55:17.072263+00:00",
+ "generated": "2026-12-06T16:57:19.380732+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642234,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 57
+   "done": 58
   }
  },
  "issues": {
-  "issues": 79,
-  "pages": 358,
+  "issues": 80,
+  "pages": 362,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -235,7 +235,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -311,7 +311,7 @@
     "priced_items": 457,
     "dun_pages": 10,
     "dun_lines": 15125,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -391,7 +391,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -490,7 +490,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 28,
+    "issues_complete": 38,
     "market_reports": 69,
     "quotes": 763
    },
@@ -518,40 +518,40 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 43,
-    "pages": 145,
+    "issues_touched": 44,
+    "pages": 149,
     "ads": 2222,
     "items": 6930,
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 40,
-    "market_reports": 82,
-    "quotes": 948
+    "issues_complete": 35,
+    "market_reports": 84,
+    "quotes": 969
    },
    "checked": "2026-12-06T16:33:44.529169+00:00",
    "calib": [],
-   "done": 48,
-   "items": 3170,
-   "last": "2026-12-06T16:55:16.475917+00:00",
-   "open": 1,
+   "done": 49,
+   "items": 3191,
+   "last": "2026-12-06T16:57:15.369728+00:00",
+   "open": 0,
    "by_type": {
     "market_tables": {
-     "tasks": 27,
-     "items": 948
+     "tasks": 28,
+     "items": 969
     },
     "ads_page": {
      "tasks": 21,
      "items": 2222
     }
    },
-   "done_24h": 48,
-   "done_7d": 48,
+   "done_24h": 49,
+   "done_7d": 49,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T16:55:10.936391+00:00",
+    "at": "2026-12-06T16:57:18.658582+00:00",
     "five_hour": {
-     "used_pct": 31.0,
+     "used_pct": 32.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
@@ -908,13 +908,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026837_18721205e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T16:55:16.475917+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720207e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -972,6 +965,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026837_18721205e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T16:55:16.475917+00:00",
+   "done_at": "2026-12-06T16:57:15.369728+00:00",
+   "items": 21,
+   "tokens": 96688,
+   "usage": "",
+   "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p4 bank quotations/gold (16 q) + wholesale prices (5 q): price column printed one line above labels, matched in order (16 labels/16 prices; check alignment). Wholesale values identical to 1872-08-31 issue (Flour 7.75@10.50, Wheat 1.60, Corn Meal 72c, Corn 67c) - probably standing type. Corn"
+  },
   {
    "task_id": "MT_sn84020594_18721202e1",
    "type": "market_tables",
@@ -1510,17 +1514,6 @@
    "tokens": 136203,
    "usage": "",
    "notes": "5 reports; p3 none. Cotton '23 1/2@3/4' range and flour printed '$625' (recorded 6.25, noted) give validator warnings. p4 gold '109 ?/8' null; 10-40s 108 1/4 partly. p1 Philadelphia wheat '80@$1' (null) and '82' look abbreviated. M'Lear bond exchange (p1) and P. Worrall hides (p2) recorded 'also an ad'. Usage meter about 20% plan-wide (as read by the collaborator, other sessions running)."
-  },
-  {
-   "task_id": "MT_sn84020594_18720521e1",
-   "type": "market_tables",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T07:00:24.648124+00:00",
-   "done_at": "2026-12-06T07:02:57.213811+00:00",
-   "items": 34,
-   "tokens": 121100,
-   "usage": "",
-   "notes": "3 reports: p1 Philadelphia Markets (prose), p2 editorial paragraph quoting gold and cotton, p4 R. R. Robinson & Co. Stocks, Gold table; p3 none. 12 securities fractions on p4 too blurred even at 3x enlargement ('?', null); second cotton price on p2 blurred (null); Pennsylvania line has no price printed, no row. Usage meter about 20% plan-wide (as read by the collaborator, other sessions running)."
   }
  ],
  "released": [
