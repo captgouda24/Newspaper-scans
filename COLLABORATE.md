@@ -8,7 +8,7 @@ This guide is for collaborators who give some of their weekly Claude usage to th
 3. Your cloud environment needs network access to `www.loc.gov`, `tile.loc.gov` and `huggingface.co`. The setup check below tests this. If it fails, add those hosts to your environment's allowed hosts.
 
 ## What is open now (2026-12-05)
-- **Newspaper ads, whole pages (`ads_page`)**: the priority. Each task is two pages of one newspaper issue; you find and transcribe every ad on them, following `work/types/ads_page.md`. First wave: papers around Wilmington, Delaware (DE, MD, NJ, southeastern PA, DC), four issues a year per paper, 1900–1922. `claim` hands these out automatically.
+- **Newspaper ads, whole pages (`ads_page`)**: the priority. Each task is two pages of one newspaper issue; you find and transcribe every ad on them, following `work/types/ads_page.md`. The goal is **every page of every issue of every newspaper in Chronicling America, 1850–1922**: 2.64 million issues, 18.4 million pages, 9.2 million tasks. `claim` hands them out in order: Wilmington, Delaware papers first, then papers within 30 and 60 miles, then the rest of the country outward from Wilmington, then 1850–1869. Within each paper and year, issues spread through the year come first, then the gaps are filled until every issue is done.
 - **Dun Reference Books** are paused. A Dun task you already claimed can be finished; no new ones are handed out.
 
 ## What the session does (for Claude)
