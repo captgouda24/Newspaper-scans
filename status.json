@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T05:13:43.966831+00:00",
+ "generated": "2026-12-06T05:15:48.507661+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 9218393,
    "held": 0,
    "pilot": 0,
-   "claimed": 10,
+   "claimed": 9,
    "stale": 0,
-   "done": 83
+   "done": 84
   }
  },
  "issues": {
-  "issues": 36,
-  "pages": 164,
+  "issues": 37,
+  "pages": 166,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -51,7 +51,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -179,7 +179,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -209,7 +209,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,7 +277,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -336,31 +336,31 @@
   {
    "who": "David Gringras",
    "units": {
-    "issues_touched": 17,
-    "pages": 53,
-    "ads": 1707,
-    "items": 5646,
-    "priced_items": 1553,
+    "issues_touched": 18,
+    "pages": 55,
+    "ads": 1776,
+    "items": 5949,
+    "priced_items": 1558,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 8,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T05:11:03.863368+00:00",
    "calib": [],
-   "done": 31,
-   "items": 1707,
-   "last": "2026-12-06T05:13:43.383859+00:00",
-   "open": 5,
+   "done": 32,
+   "items": 1776,
+   "last": "2026-12-06T05:15:47.893838+00:00",
+   "open": 4,
    "by_type": {
     "ads_page": {
-     "tasks": 31,
-     "items": 1707
+     "tasks": 32,
+     "items": 1776
     }
    },
-   "done_24h": 31,
-   "done_7d": 31,
+   "done_24h": 32,
+   "done_7d": 32,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -373,7 +373,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 8,
     "market_reports": 0,
     "quotes": 0
    },
@@ -724,13 +724,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84026837_18720412e1_p03",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T05:11:15.179959+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720413e1_p03",
    "type": "ads_page",
    "who": "David Gringras",
@@ -774,6 +767,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84026837_18720412e1_p03",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T05:11:15.179959+00:00",
+   "done_at": "2026-12-06T05:15:47.893838+00:00",
+   "items": 69,
+   "tokens": 310293,
+   "usage": "",
+   "notes": "s03 (27 ads): no printed page number or date; Baltimore Lock Hospital ad very faint, partly reconstructed (legible partly); Grimshaw ad has no items. s04 (42 ads): right edge trimmed, col 5 line ends completed from visible parts; stain on one advertiser name; Railroad Times headline partly lost; W&W RR instalment '$500 per share' vs 'ten per cent' ambiguous, price null; overview inventory made aft"
+  },
   {
    "task_id": "AP_sn84026822_18700929e1_p03",
    "type": "ads_page",
@@ -1312,17 +1316,6 @@
    "tokens": 344132,
    "usage": "",
    "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. Issue has 10 pages on loc.gov (params 12). s05 (printed p5): 7 ads; one faint line of Foley's Kidney Pills marked [?]. s06 (printed p6): 11 ads; Brooklyn Tabernacle sermon (continues into col 2) and Walter Baker cocoa write-up recorded as possibly paid."
-  },
-  {
-   "task_id": "AP_sn85042354_19100401e1_p15",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T03:44:42.435731+00:00",
-   "done_at": "2026-12-06T03:49:20.621632+00:00",
-   "items": 17,
-   "tokens": 354791,
-   "usage": "",
-   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s15 = printed p13 (6 ads; Augustine Beach local possible reading notice). s16 = printed p14 (11 ads; Opera House and Garrick write-ups possible reading notices; lone Trigg signature cut a007 doubtful). FOR OWNER: 1910-04-01 issue: loc.gov lists 16 pages (params 18); seq 11 = printed "
   }
  ],
  "released": [
