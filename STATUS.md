@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 20:59 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 21:01 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,7 +9,7 @@ Generated 2026-12-06 20:59 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
-| map_edges | 167 | 0 | 0 | 5 | 0 | 20 |
+| map_edges | 167 | 0 | 0 | 4 | 0 | 21 |
 | market_tables | 2642187 | 0 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -18,9 +18,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Benjamin Bjerkan-Wade |  |  | 4 | 1 | 38 | 0 min ago |  |  |  |  |
-| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 1 | 24 | 12342 | 23 min ago | 33% | 84% | 2026-12-07 11:00 | 23 min ago |
-| Nathan Nguyen | 2026-12-06 20:33 |  | 0 | 100 | 4631 | 112 min ago | 81% | 24% | 2026-12-09 18:00 | 112 min ago |
+| Benjamin Bjerkan-Wade |  |  | 3 | 2 | 51 | 0 min ago |  |  |  |  |
+| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 1 | 24 | 12342 | 24 min ago | 33% | 84% | 2026-12-07 11:00 | 24 min ago |
+| Nathan Nguyen | 2026-12-06 20:33 |  | 0 | 100 | 4631 | 114 min ago | 81% | 24% | 2026-12-09 18:00 | 113 min ago |
 | Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 2.2 h ago | 21% | 46% | 2026-12-08 19:00 | 2.2 h ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 4.6 h ago | 43% | 16% | 2026-12-11 16:00 | 4.6 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 12.5 h ago |  | 99% | 2026-12-09 20:00 | 12.5 h ago |
@@ -32,28 +32,27 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 17.9 h ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 24.1 h ago |  |  |  |  |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 24.3 h ago |  |  |  |  |
-| Claude pilot L |  |  | 0 | 1 | 25 | 26.3 h ago |  |  |  |  |
+| Claude pilot L |  |  | 0 | 1 | 25 | 26.4 h ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 26.6 h ago |  |  |  |  |
-| Claude pilot E |  |  | 0 | 4 | 100 | 26.6 h ago |  |  |  |  |
+| Claude pilot E |  |  | 0 | 4 | 100 | 26.7 h ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 26.7 h ago |  |  |  |  |
 | Claude pilot G |  |  | 0 | 2 | 50 | 26.7 h ago |  |  |  |  |
 | Claude pilot J |  |  | 0 | 1 | 25 | 26.7 h ago |  |  |  |  |
 | Claude pilot I |  |  | 0 | 1 | 25 | 26.7 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 26.8 h ago |  |  |  |  |
-| Claude pilot F |  |  | 0 | 2 | 50 | 26.9 h ago |  |  |  |  |
-| Claude pilot D |  |  | 0 | 2 | 50 | 26.9 h ago |  |  |  |  |
-| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 27.2 h ago |  |  |  |  |
+| Claude pilot F |  |  | 0 | 2 | 50 | 27.0 h ago |  |  |  |  |
+| Claude pilot D |  |  | 0 | 2 | 50 | 27.0 h ago |  |  |  |  |
+| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 27.3 h ago |  |  |  |  |
 | Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 27.6 h ago |  |  |  |  |
 
 ## In progress
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| M00230 | map_edges | Benjamin Bjerkan-Wade | 2026-12-06 20:49 | 10 min |
-| M00254 | map_edges | Benjamin Bjerkan-Wade | 2026-12-06 20:46 | 12 min |
-| M00272 | map_edges | Benjamin Bjerkan-Wade | 2026-12-06 20:44 | 14 min |
-| M00232 | map_edges | Benjamin Bjerkan-Wade | 2026-12-06 20:42 | 17 min |
-| M00248 | map_edges | Lorenzo Ruffino | 2026-12-06 20:34 | 25 min |
+| M00230 | map_edges | Benjamin Bjerkan-Wade | 2026-12-06 20:49 | 12 min |
+| M00254 | map_edges | Benjamin Bjerkan-Wade | 2026-12-06 20:46 | 14 min |
+| M00272 | map_edges | Benjamin Bjerkan-Wade | 2026-12-06 20:44 | 16 min |
+| M00248 | map_edges | Lorenzo Ruffino | 2026-12-06 20:34 | 27 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 13.9 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 13.9 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 13.9 h |
@@ -69,6 +68,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| M00232 | map_edges | Benjamin Bjerkan-Wade | 2026-12-06 21:00 | 18 min |  | budget: one batch of 5; model claude-opus-5-5 default effort; general-purpose worker (scan-worker type not loaded in this session) |
 | M00267 | map_edges | Benjamin Bjerkan-Wade | 2026-12-06 20:58 | 18 min |  | budget: one batch of 5; model claude-opus-5-5 default effort; general-purpose worker (scan-worker type not loaded in this session) |
 | M00266 | map_edges | Lorenzo Ruffino | 2026-12-06 20:36 | 2 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 34 edges, 15 low confidence, schem... |
 | M00258 | map_edges | Lorenzo Ruffino | 2026-12-06 20:36 | 2 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 22 edges, 12 low confidence, schem... |
@@ -93,7 +93,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Djan1910v167p1_0295 | dun_refbook_pages | Lorenzo Ruffino | 2026-12-06 19:45 | 23 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus 5.5 low effort, scan-workers (tokens = 2 transcription + fix-up + sp... |
 | Djan1905v147p1_0197 | dun_refbook_pages | Lorenzo Ruffino | 2026-12-06 19:40 | 19 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus 5.5 low effort, scan-workers (tokens = 2 transcription workers + spo... |
 | Djan1905v147p1_0171 | dun_refbook_pages | Lorenzo Ruffino | 2026-12-06 19:39 | 18 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus 5.5 low effort, scan-workers (tokens = 2 transcription workers; spot... |
-| Djan1910v167p1_0321 | dun_refbook_pages | Lorenzo Ruffino | 2026-12-06 19:34 | 12 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus 5.5 low effort, scan-workers. Both images (321-322) are the Iowa 'Ba... |
 
 ## Recently released (latest 10)
 

@@ -1,0 +1,22 @@
+{
+  "tile_id": "c26_maine_r1c4",
+  "map_id": "clason1926_maine",
+  "model": "claude-opus-5-5",
+  "reading": "Legend crop legible: this sheet has only Concrete Roads (dashed-core heavy line), Through Routes (heavy solid line), Other Thoroughfares (thin double line). No concrete seen in tile. Through Routes carry no surface class, so they are reported as surface 'unclear' with a note. Heavy straight broken vertical line is the Maine-New Brunswick boundary; thin wavy double line between the two route-23 roads is the St John River; both excluded. Right half of tile is empty (lakes, border).",
+  "places": ["St. Leonard", "Hamlin", "Grand Falls", "New Denmark", "Plaster Rock", "Riley Brook", "Limestone", "Fort Fairfield", "Andover", "Maple Grove", "Perth", "Arthuret", "River de Chute"],
+  "edges": [
+    {"a": "Grand Falls", "b": "New Denmark", "miles": 8, "surface": "other_thoroughfare", "route_marker": null, "confidence": "high"},
+    {"a": "Grand Falls", "b": "Andover", "miles": 23, "surface": "unclear", "route_marker": null, "confidence": "high", "note": "Through Route (heavy solid line), west bank of St John River"},
+    {"a": "Grand Falls", "b": "Perth", "miles": 23, "surface": "unclear", "route_marker": null, "confidence": "high", "note": "Through Route (heavy solid line), east bank of St John River"},
+    {"a": "Grand Falls", "b": "St. Leonard", "miles": 13, "surface": "unclear", "route_marker": null, "confidence": "low", "note": "Through Route (heavy solid line); St. Leonard label truncated ('.Leonard') and its dot is outside the crop"},
+    {"a": "Plaster Rock", "b": "Riley Brook", "miles": 20, "surface": "other_thoroughfare", "route_marker": null, "confidence": "high"},
+    {"a": "Plaster Rock", "b": "Arthuret", "miles": null, "surface": "other_thoroughfare", "route_marker": null, "confidence": "low", "note": "line followed across quadrant boundary; no mileage seen"},
+    {"a": "Perth", "b": "Arthuret", "miles": 12, "surface": "other_thoroughfare", "route_marker": null, "confidence": "high"},
+    {"a": "Andover", "b": "River de Chute", "miles": 8, "surface": "other_thoroughfare", "route_marker": null, "confidence": "high"},
+    {"a": "Andover", "b": "Perth", "miles": null, "surface": "unclear", "route_marker": null, "confidence": "low", "note": "short river crossing between the two route-23 roads; link to Perth dot not clearly separable"},
+    {"a": "Fort Fairfield", "b": "Andover", "miles": 8, "surface": "other_thoroughfare", "route_marker": null, "confidence": "low", "note": "Fort Fairfield label truncated ('eld') at tile edge"},
+    {"a": "Limestone", "b": "Fort Fairfield", "miles": 10, "surface": "other_thoroughfare", "route_marker": null, "confidence": "low", "note": "both labels truncated at tile edge ('one', 'eld')"},
+    {"a": "Hamlin", "b": "Limestone", "miles": 13, "surface": "other_thoroughfare", "route_marker": null, "confidence": "low", "note": "labels truncated at tile edge ('nlin', 'one')"},
+    {"a": "Fort Fairfield", "b": "Maple Grove", "miles": null, "surface": "unclear", "route_marker": null, "confidence": "low", "note": "Through Route (heavy solid line); Fort Fairfield label truncated"}
+  ]
+}
