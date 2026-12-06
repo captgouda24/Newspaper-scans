@@ -77,15 +77,15 @@ Worker brief (dispatch with `model: "opus"`, `effort: "low"`; fill in the angle 
 2. (Optional) Each image's overview is at `https://tile.loc.gov/image-services/iiif/service:stb:stbdandb:<loc_id>:<img 4 digits>/full/pct:12.5/0/default.jpg`. Don't open it in the main session; workers don't need it either.
 3. Dispatch one worker per page side with the brief above: for each image, side L and side R, up to 4 workers at a time. Each worker follows `scripts/dun/dun_prompt.md`, which is the same text as the PROMPT section below.
    - Workers must not skip lines. If a line can't be read, they write their best reading plus an `X|` line describing the problem.
-   - Check that 30 `.txt` files exist per image (`ls $W/*.txt | wc -l`). Re-dispatch any column that is missing files.
+   - Check that 30 crop `.txt` files exist per image (`ls $W/*_c?_s?.txt | wc -l`; `check_report.txt` is not one). Re-dispatch the page side that is missing files.
 4. Run the checks:
    ```bash
    python3 scripts/dun/build_rows.py $W --edition <edition_date> --loc-id <loc_id> --state <state_hint>
    ```
-   Fix every HARD ERROR by looking at the crop again. Never edit a rating just to make the check pass: if the print really shows an odd pair, keep it and add an `X|` note. Then rerun until the check is clean, or until every remaining error has an `X|` note.
+   Fix every HARD ERROR by having a worker look at the crop again (see Working efficiently, item 8; same model and effort as the transcription workers). Never edit a rating just to make the check pass: if the print really shows an odd pair, keep it and add an `X|` note. Then rerun until the check is clean, or until every remaining error has an `X|` note.
 5. Submit `rows.csv`, `check_report.txt` and all the `.txt` files. Don't submit any images.
    ```bash
-   mkdir -p $W/out && cp $W/*.txt $W/rows.csv $W/check_report.txt $W/out/
+   mkdir -p $W/out && cp $W/*_c?_s?.txt $W/rows.csv $W/check_report.txt $W/out/
    python3 scripts/queue.py done --who "<name>" --id <task_id> --results $W/out --items <rows> --notes "<problems>"
    ```
 
