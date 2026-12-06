@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 06:49 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 06:51 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,23 +9,23 @@ Generated 2026-12-06 06:49 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 5 | 0 | 109 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
-| market_tables | 2642288 | 0 | 0 | 5 | 0 | 5 |
+| market_tables | 2642288 | 0 | 0 | 4 | 0 | 6 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 5 | 53 | 3852 | 0 min ago |
-| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 13 min ago |
-| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 24 min ago |
-| Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 100 min ago |
-| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 2.0 h ago |
-| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 2.1 h ago |
+| David Gringras | 2026-12-06 05:11 |  | 4 | 54 | 3883 | 0 min ago |
+| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 14 min ago |
+| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 26 min ago |
+| Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 102 min ago |
+| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 2.1 h ago |
+| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 2.2 h ago |
 | Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 2.7 h ago |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 2.7 h ago |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 3.7 h ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 9.9 h ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 10.1 h ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 10.2 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 12.2 h ago |
 | Claude pilot K |  |  | 0 | 1 | 25 | 12.4 h ago |
 | Claude pilot E |  |  | 0 | 4 | 100 | 12.5 h ago |
@@ -43,11 +43,10 @@ Generated 2026-12-06 06:49 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| MT_sn84020594_18720306e1 | market_tables | David Gringras | 2026-12-06 06:48 | 1 min |
-| MT_sn84026837_18720412e1 | market_tables | David Gringras | 2026-12-06 06:48 | 1 min |
-| MT_sn84026822_18700929e1 | market_tables | David Gringras | 2026-12-06 06:48 | 1 min |
-| MT_sn84020594_18720315e1 | market_tables | David Gringras | 2026-12-06 06:48 | 1 min |
-| MT_sn84026836_18711117e1 | market_tables | David Gringras | 2026-12-06 06:47 | 1 min |
+| MT_sn84020594_18720306e1 | market_tables | David Gringras | 2026-12-06 06:48 | 3 min |
+| MT_sn84026837_18720412e1 | market_tables | David Gringras | 2026-12-06 06:48 | 3 min |
+| MT_sn84026822_18700929e1 | market_tables | David Gringras | 2026-12-06 06:48 | 3 min |
+| MT_sn84026836_18711117e1 | market_tables | David Gringras | 2026-12-06 06:47 | 3 min |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.2 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.2 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.2 h |
@@ -59,6 +58,7 @@ Generated 2026-12-06 06:49 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| MT_sn84020594_18720315e1 | market_tables | David Gringras | 2026-12-06 06:51 | 3 min |  | 4 reports. p4 P. Worrall hides ad (standing 'Prices for November', out of date for March) recorded 'also an ad'; fat price reads 5 1/4, c... |
 | MT_sn84020594_18720413e1 | market_tables | David Gringras | 2026-12-06 06:49 | 9 min |  | 2 reports: p1 Philadelphia markets (prose), p4 Wilmington stocks/gold table. Several small-type p4 fractions marked partly; C&NW Com '80 ... |
 | MT_sn84020594_18720129e1 | market_tables | David Gringras | 2026-12-06 06:47 | 8 min |  | 5 reports. Philadelphia hogs '$?.25@7' damaged digit, null; several p4 Wilmington securities fractions (gold, U.S. 81 6's, one 5-20s 1865... |
 | MT_sn84020594_18720226e1 | market_tables | David Gringras | 2026-12-06 06:47 | 8 min |  | 4 reports. p4: U.S. 81 6's '11? 1/4' and Reading R.R. '?7-' have unclear digits (numbers null); gold premium 110 3/4 and 5-20s 1868 112 1... |
@@ -83,7 +83,6 @@ Generated 2026-12-06 06:49 UTC, after the latest queue action. It updates whenev
 | AP_sn84026837_18720412e1_p01 | ads_page | David Gringras | 2026-12-06 05:58 | 33 min |  | s01 (19 ads): front page, Fri Apr 12 1872, Vol. LXXXII No. 11; cols 1-2 no ads; two Butler book prices and tail of National Life capital ... |
 | AP_sn84020594_18720502e1_p03 | ads_page | David Gringras | 2026-12-06 05:54 | 29 min |  | s03 (88 ads): no page number; some col 1-4 line ends clipped, completed from context; book-agent earnings recorded as priced items (a009,... |
 | AP_sn84020594_18720502e1_p01 | ads_page | David Gringras | 2026-12-06 05:46 | 26 min |  | s01 (42 ads): printed p1, Thu May 2 1872, Vol. VII No. 1729; M. M. Child mortgage range top $3,500 or $8,500, high left null; quilt and m... |
-| AP_sn84020594_18720226e1_p01 | ads_page | David Gringras | 2026-12-06 05:41 | 21 min |  | s01 (41 ads): printed p1, Mon Feb 26 1872, Vol. VII No. 1672; five col 1 locals and Good Words/Sunday Magazine notice recorded as possibl... |
 
 ## Recently released (latest 10)
 
