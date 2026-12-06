@@ -9,7 +9,7 @@ Generated 2026-12-06 20:05 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
-| map_edges | 179 | 0 | 0 | 3 | 0 | 10 |
+| map_edges | 178 | 0 | 0 | 4 | 0 | 10 |
 | market_tables | 2642187 | 0 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -18,7 +18,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 3 | 15 | 12163 | 0 min ago | 29% | 84% | 2026-12-07 11:00 | 0 min ago |
+| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 4 | 15 | 12163 | 0 min ago | 29% | 84% | 2026-12-07 11:00 | 0 min ago |
 | Nathan Nguyen | 2026-12-06 19:33 |  | 0 | 100 | 4631 | 58 min ago | 81% | 24% | 2026-12-09 18:00 | 58 min ago |
 | Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 78 min ago | 21% | 46% | 2026-12-08 19:00 | 78 min ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 3.7 h ago | 43% | 16% | 2026-12-11 16:00 | 3.7 h ago |
@@ -34,7 +34,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot L |  |  | 0 | 1 | 25 | 25.4 h ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 25.7 h ago |  |  |  |  |
 | Claude pilot E |  |  | 0 | 4 | 100 | 25.7 h ago |  |  |  |  |
-| Claude pilot H |  |  | 0 | 2 | 50 | 25.7 h ago |  |  |  |  |
+| Claude pilot H |  |  | 0 | 2 | 50 | 25.8 h ago |  |  |  |  |
 | Claude pilot G |  |  | 0 | 2 | 50 | 25.8 h ago |  |  |  |  |
 | Claude pilot J |  |  | 0 | 1 | 25 | 25.8 h ago |  |  |  |  |
 | Claude pilot I |  |  | 0 | 1 | 25 | 25.8 h ago |  |  |  |  |
@@ -48,6 +48,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| M00250 | map_edges | Lorenzo Ruffino | 2026-12-06 20:05 | 0 min |
 | M00245 | map_edges | Lorenzo Ruffino | 2026-12-06 20:05 | 0 min |
 | M00236 | map_edges | Lorenzo Ruffino | 2026-12-06 20:05 | 0 min |
 | M00251 | map_edges | Lorenzo Ruffino | 2026-12-06 20:04 | 0 min |
