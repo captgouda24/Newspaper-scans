@@ -231,6 +231,44 @@ def _usage(notes):
     return f"{m.group(1)}% \u2192 {m.group(2)}%" if m else ""
 
 
+def limits_probe():
+    """The account's plan usage limits (5-hour and weekly: percent used, reset time), read from the rate_limit_event that
+    `claude -p --output-format stream-json` prints. One tiny call to the smallest model, run from a neutral folder so no
+    project hooks run. Returns None if the claude CLI is missing, the account has no plan limits, or anything fails.
+    Set QUEUE_NO_LIMITS=1 to skip it."""
+    if os.environ.get("QUEUE_NO_LIMITS"):
+        return None
+    try:
+        r = subprocess.run(["claude", "-p", "Reply with: ok", "--output-format", "stream-json", "--verbose", "--max-turns", "1",
+                            "--model", "haiku"], cwd="/tmp" if os.path.isdir("/tmp") else None, capture_output=True, text=True, timeout=120)
+    except Exception:
+        return None
+    win = {}
+    for line in r.stdout.splitlines():
+        try:
+            e = json.loads(line)
+        except ValueError:
+            continue
+        if e.get("type") != "rate_limit_event":
+            continue
+        info = e.get("rate_limit_info") or {}
+        ws = dict(info.get("unifiedWindows") or {})
+        if info.get("rateLimitType") and info.get("utilization") is not None:
+            ws.setdefault(info["rateLimitType"], {"utilization": info["utilization"], "resetsAt": info.get("resetsAt")})
+        for k, w in ws.items():
+            if w.get("utilization") is None:
+                continue
+            u = float(w["utilization"]); u = u * 100 if u <= 1.0 else u
+            win[k] = {"used_pct": round(u, 1),
+                      "resets_at": dt.datetime.fromtimestamp(w["resetsAt"], dt.timezone.utc).isoformat() if w.get("resetsAt") else None}
+    return {"at": now().isoformat(), **win} if win else None
+
+
+def _limit(lim, k):
+    w = (lim or {}).get(k) or {}
+    return f"{w['used_pct']:.0f}%" if w.get("used_pct") is not None else ""
+
+
 def _cell(x):
     return str(x).replace("|", "/").replace("\n", " ")
 
@@ -357,7 +395,7 @@ def write_status():
     people = {}
     def P(w):
         return people.setdefault(w or "?", {"checked": "", "calib": [], "done": 0, "items": 0, "last": "", "open": 0, "by_type": {},
-                                          "done_24h": 0, "done_7d": 0, "first": ""})
+                                          "done_24h": 0, "done_7d": 0, "first": "", "limits": None})
     for p in (WT / "collaborators").glob("*.json"):
         d = read_json(p) or {}
         P(d.get("who"))["checked"] = d.get("checked_at", "")
@@ -375,6 +413,8 @@ def write_status():
         bt = q["by_type"].setdefault(d.get("type") or ttype.get(d.get("task_id"), "?"), {"tasks": 0, "items": 0})
         bt["tasks"] += 1; bt["items"] += int(d.get("items") or 0)
         q["last"] = max(q["last"], d.get("done_at", ""))
+        if d.get("limits") and (not q["limits"] or d["limits"].get("at", "") > q["limits"].get("at", "")):
+            q["limits"] = d["limits"]
     for c in claims:
         if states.get(c.get("task_id")) in ("claimed", "stale"):
             q = P(c.get("who")); q["open"] += 1; q["last"] = max(q["last"], c.get("claimed_at", ""))
@@ -384,12 +424,17 @@ def write_status():
          "|---|---:|---:|---:|---:|---:|---:|"]
     for k, d in sorted(by_type.items()):
         L.append(f"| {k} | {d['ready']} | {d['held']} | {d['pilot']} | {d['claimed']} | {d['stale']} | {d['done']} |")
-    L += ["", "## People", "", "| Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |",
-          "|---|---|---|---:|---:|---:|---|"]
+    L += ["", "## People", "", "Usage limits are each account's plan limits (5-hour and weekly, percent used), read automatically when "
+          "a task finishes. Claude only reports a window once it passes about 75%, so a blank 5-h or weekly cell usually means "
+          "under 75%; all blank means no task finished since this column was added (2026-12-06).", "",
+          "| Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |",
+          "|---|---|---|---:|---:|---:|---|---:|---:|---|---|"]
     for w, q in sorted(people.items(), key=lambda kv: kv[1]["last"] or kv[1]["checked"], reverse=True):
-        last = q["last"] or q["checked"]
+        last = q["last"] or q["checked"]; lim = q.get("limits") or {}
+        wk = (lim.get("seven_day") or {}).get("resets_at") or ""
         L.append(f"| {_cell(w)} | {q['checked'][:16].replace('T', ' ')} | {_cell('; '.join(q['calib']))} | {q['open']} | "
-                 f"{q['done']} | {q['items']} | {(_age(last) + ' ago') if last else ''} |")
+                 f"{q['done']} | {q['items']} | {(_age(last) + ' ago') if last else ''} | {_limit(lim, 'five_hour')} | "
+                 f"{_limit(lim, 'seven_day')} | {wk[:16].replace('T', ' ')} | {(_age(lim['at']) + ' ago') if lim.get('at') else ''} |")
     L += ["", "## In progress", "", "| Task | Type | Who | Claimed | For |", "|---|---|---|---|---|"]
     openc = [c for c in claims if states.get(c.get("task_id")) in ("claimed", "stale")]
     for c in sorted(openc, key=lambda c: c.get("claimed_at", ""), reverse=True):
@@ -696,7 +741,7 @@ def cmd_done(a):
         shutil.rmtree(dst)
     shutil.copytree(src, dst)
     rec = {"task_id": a.id, "type": c["type"], "who": a.who, "claimed_at": c["claimed_at"], "done_at": now().isoformat(),
-           "session": session_id(), "main_commit": main_commit(), "items": a.items, "tokens": a.tokens, "notes": a.notes}
+           "session": session_id(), "main_commit": main_commit(), "items": a.items, "tokens": a.tokens, "notes": a.notes, "limits": limits_probe()}
     (WT / "done").mkdir(exist_ok=True)
     (WT / "done" / f"{a.id}.json").write_text(json.dumps(rec, indent=1))
     if (WT / "wip" / a.id).exists():
