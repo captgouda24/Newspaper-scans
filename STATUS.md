@@ -6,7 +6,7 @@ Generated 2026-12-06 03:11 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 2933 | 0 | 0 | 1 | 0 | 10 |
+| ads_page | 2932 | 0 | 0 | 2 | 0 | 10 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 1 | 16489 | 0 | 0 | 0 | 13 |
 
@@ -14,7 +14,7 @@ Generated 2026-12-06 03:11 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Noah Collins | 2026-12-06 03:08 |  | 0 | 1 | 5 | 0 min ago |
+| Noah Collins | 2026-12-06 03:08 |  | 1 | 1 | 5 | 0 min ago |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 4 min ago |
 | Ame | 2026-12-06 02:51 | dun_refbook_pages: pass | 1 | 3 | 5943 | 20 min ago |
 | Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 4.2 h ago |
@@ -37,6 +37,7 @@ Generated 2026-12-06 03:11 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| AP_sn85042354_19050701e1_p01 | ads_page | Noah Collins | 2026-12-06 03:11 | 0 min |
 | AP_sn85042354_19050102e1_p01 | ads_page | Ame | 2026-12-06 02:51 | 20 min |
 
 ## Recently finished (latest 25)
