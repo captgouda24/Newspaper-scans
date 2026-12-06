@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:42:21.526104+00:00",
+ "generated": "2026-12-06T03:43:11.479914+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 2912,
    "held": 0,
    "pilot": 0,
-   "claimed": 4,
+   "claimed": 3,
    "stale": 0,
-   "done": 28
+   "done": 29
   }
  },
  "issues": {
   "issues": 11,
-  "pages": 56,
+  "pages": 58,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -175,7 +175,7 @@
     "priced_items": 76,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -309,7 +309,7 @@
     "priced_items": 242,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -332,11 +332,11 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 2,
-    "pages": 4,
-    "ads": 78,
-    "items": 186,
-    "priced_items": 73,
+    "issues_touched": 3,
+    "pages": 5,
+    "ads": 82,
+    "items": 280,
+    "priced_items": 163,
     "dun_pages": 0,
     "dun_lines": 0,
     "issues_complete": 1,
@@ -345,18 +345,18 @@
    },
    "checked": "2026-12-06T03:34:57.308642+00:00",
    "calib": [],
-   "done": 2,
-   "items": 78,
-   "last": "2026-12-06T03:40:11.533158+00:00",
-   "open": 1,
+   "done": 3,
+   "items": 82,
+   "last": "2026-12-06T03:43:11.116307+00:00",
+   "open": 0,
    "by_type": {
     "ads_page": {
-     "tasks": 2,
-     "items": 78
+     "tasks": 3,
+     "items": 82
     }
    },
-   "done_24h": 2,
-   "done_7d": 2,
+   "done_24h": 3,
+   "done_7d": 3,
    "first": "2026-12-06T03:15:29.874433+00:00"
   },
   {
@@ -676,13 +676,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn85042354_19100701e1_p07",
-   "type": "ads_page",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T03:40:11.533158+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn85042354_19001001e1_p05",
    "type": "ads_page",
    "who": "Ame",
@@ -691,6 +684,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn85042354_19100701e1_p07",
+   "type": "ads_page",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T03:40:11.533158+00:00",
+   "done_at": "2026-12-06T03:43:11.116307+00:00",
+   "items": 4,
+   "tokens": 243821,
+   "usage": "",
+   "notes": "budget: unattended hourly run, daily limit 20; model claude-opus-5-5 medium (coordinator+2 workers); usage meter not visible. Issue has 16 pages; task covered 7-8. s07: 0 ads, women's feature page 'Feminine Facts and Fancies'; article prices (paper napery, foulard, alcohol stove) left out as unbranded syndicated features with no seller - possible doubt. s08: 4 ads; Smith-Zollinger Co. ad spans col"
+  },
   {
    "task_id": "AP_sn85042354_19100401e1_p11",
    "type": "ads_page",
@@ -1229,17 +1233,6 @@
    "tokens": null,
    "usage": "",
    "notes": "25 ads, 109 items (72 priced), 1 rate. Fetch failed (HTTP 404 all batch versions): sn94060041_19050318_e1_p403_009 (OCR hint suggests a railroad timetable; recorded legible=no). No-item warnings are bank condition statements (legal_notice). Multi-ad boxes: p190_004 (Edlavitch + Lowenthal's), p99_005 (Carry's ice cream + Enquirer subscription line), p130_006 (W. M. Powell + Burroughs-Pittman-Wheele"
-  },
-  {
-   "task_id": "ADP014",
-   "type": "ads_transcribe",
-   "who": "Claude pilot G",
-   "claimed_at": "2026-12-05T18:03:48.390823+00:00",
-   "done_at": "2026-12-05T18:10:39.980093+00:00",
-   "items": 25,
-   "tokens": null,
-   "usage": "",
-   "notes": "25/25 crops fetched, no failures. 171 items, 76 priced, 0 rates. Interpretations: 'per day' hotel rates and 'per term' lesson fees -> unit other (no day/term unit); 'cheap at 39c' and '$1 Purses, 50c' -> regular_price_cents; '$40 and $45 ... now $22.50' -> regular = low end; 'At Cost' -> priced true, price_cents null (vague price); 'Now Reducing Prices' with no figure -> unpriced items with discou"
   }
  ],
  "released": [
