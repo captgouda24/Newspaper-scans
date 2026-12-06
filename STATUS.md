@@ -6,7 +6,7 @@ Generated 2026-12-06 03:03 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 2935 | 0 | 0 | 1 | 0 | 8 |
+| ads_page | 2934 | 0 | 0 | 2 | 0 | 8 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 1 | 16489 | 0 | 0 | 0 | 13 |
 
@@ -14,7 +14,7 @@ Generated 2026-12-06 03:03 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 9 | 6142 | 0 min ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 1 | 9 | 6142 | 0 min ago |
 | Ame | 2026-12-06 02:51 | dun_refbook_pages: pass | 1 | 3 | 5943 | 12 min ago |
 | Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 4.1 h ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 6.1 h ago |
@@ -24,7 +24,7 @@ Generated 2026-12-06 03:03 UTC, after the latest queue action. It updates whenev
 | Claude pilot E |  |  | 0 | 4 | 100 | 8.7 h ago |
 | Claude pilot H |  |  | 0 | 2 | 50 | 8.7 h ago |
 | Claude pilot G |  |  | 0 | 2 | 50 | 8.7 h ago |
-| Claude pilot J |  |  | 0 | 1 | 25 | 8.7 h ago |
+| Claude pilot J |  |  | 0 | 1 | 25 | 8.8 h ago |
 | Claude pilot I |  |  | 0 | 1 | 25 | 8.8 h ago |
 | Claude pilot C |  |  | 0 | 2 | 50 | 8.9 h ago |
 | Claude pilot F |  |  | 0 | 2 | 50 | 9.0 h ago |
@@ -36,6 +36,7 @@ Generated 2026-12-06 03:03 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| AP_sn85042354_19051002e1_p05 | ads_page | Patrick Zhao | 2026-12-06 03:03 | 0 min |
 | AP_sn85042354_19050102e1_p01 | ads_page | Ame | 2026-12-06 02:51 | 12 min |
 
 ## Recently finished (latest 25)
