@@ -6,7 +6,7 @@ Generated 2026-12-06 03:56 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 2901 | 0 | 0 | 4 | 0 | 39 |
+| ads_page | 2901 | 0 | 0 | 3 | 0 | 40 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 1 | 16489 | 0 | 0 | 0 | 13 |
 
@@ -14,14 +14,14 @@ Generated 2026-12-06 03:56 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
+| Ame | 2026-12-06 03:31 | dun_refbook_pages: pass | 0 | 9 | 6179 | 0 min ago |
 | David Gringras | 2026-12-06 03:17 |  | 2 | 13 | 188 | 0 min ago |
 | Noah Collins | 2026-12-06 03:47 |  | 1 | 7 | 206 | 2 min ago |
-| Ame | 2026-12-06 03:31 | dun_refbook_pages: pass | 1 | 8 | 6176 | 4 min ago |
 | Nathan Nguyen | 2026-12-06 03:34 |  | 0 | 5 | 164 | 5 min ago |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 49 min ago |
 | Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 4.9 h ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 7.0 h ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 7.2 h ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 7.3 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 9.3 h ago |
 | Claude pilot K |  |  | 0 | 1 | 25 | 9.5 h ago |
 | Claude pilot E |  |  | 0 | 4 | 100 | 9.6 h ago |
@@ -41,13 +41,13 @@ Generated 2026-12-06 03:56 UTC, after the latest queue action. It updates whenev
 |---|---|---|---|---|
 | AP_sn85042354_19150101e1_p07 | ads_page | David Gringras | 2026-12-06 03:56 | 0 min |
 | AP_sn85042354_19100101e1_p03 | ads_page | Noah Collins | 2026-12-06 03:54 | 2 min |
-| AP_sn85042354_19100701e1_p03 | ads_page | Ame | 2026-12-06 03:52 | 4 min |
 | AP_sn85042354_19150101e1_p09 | ads_page | David Gringras | 2026-12-06 03:49 | 7 min |
 
 ## Recently finished (latest 25)
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| AP_sn85042354_19100701e1_p03 | ads_page | Ame | 2026-12-06 03:56 | 4 min | 26% → 27% | usage 26%->27%. budget: until queue empty/stop/low usage, fresh session after 3-4 tasks. Model: Claude Opus (claude-opus-5-5), medium eff... |
 | AP_sn85042354_19100701e1_p11 | ads_page | David Gringras | 2026-12-06 03:56 | 5 min |  | model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s11: 0 ads, pure feat... |
 | AP_sn85042354_19050401e1_p07 | ads_page | Noah Collins | 2026-12-06 03:54 | 6 min |  | budget: until 5-hour limit; model Claude Opus 5.5 medium effort (worker subagents per page); usage meter not reported. s07: 14 ads, mostl... |
 | AP_sn85042354_19100701e1_p15_R | ads_page | Ame | 2026-12-06 03:52 | 5 min | 24% → 26% | usage 24%->26%. budget: until queue empty/stop/low usage, fresh session after 3-4 tasks. Model: Claude Opus (claude-opus-5-5), medium eff... |
@@ -72,7 +72,6 @@ Generated 2026-12-06 03:56 UTC, after the latest queue action. It updates whenev
 | AP_sn85042354_19100401e1_p17 | ads_page | David Gringras | 2026-12-06 03:27 | 0 min |  | pages 17-18 do not exist: issue has only 16 pages on loc.gov (params estimated 18). No transcription done. Claude Opus 5.5. |
 | AP_sn85042354_19000702e1_p01 | ads_page | David Gringras | 2026-12-06 03:27 | 4 min |  | model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. p1: 3 ads, nearly all... |
 | AP_sn85042354_19051002e1_p01 | ads_page | David Gringras | 2026-12-06 03:23 | 5 min |  | model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read by collaborator. p1: 9... |
-| AP_sn85042354_19000702e1_p05 | ads_page | Ame | 2026-12-06 03:22 | 6 min | 21% → 22% | usage 21%->22%; budget: until queue empty/stop/usage low, fresh session after 3-4 tasks; model Claude Opus 5.5 medium effort (coordinator... |
 
 ## Recently released (latest 10)
 

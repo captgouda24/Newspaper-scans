@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:56:16.699668+00:00",
+ "generated": "2026-12-06T03:56:43.043945+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 2901,
    "held": 0,
    "pilot": 0,
-   "claimed": 4,
+   "claimed": 3,
    "stale": 0,
-   "done": 39
+   "done": 40
   }
  },
  "issues": {
   "issues": 12,
-  "pages": 76,
+  "pages": 78,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -169,13 +169,13 @@
    "who": "Ame",
    "units": {
     "issues_touched": 5,
-    "pages": 10,
-    "ads": 255,
-    "items": 559,
-    "priced_items": 182,
+    "pages": 12,
+    "ads": 258,
+    "items": 768,
+    "priced_items": 374,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -183,22 +183,22 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 8,
-   "items": 6176,
-   "last": "2026-12-06T03:52:16.083626+00:00",
-   "open": 1,
+   "done": 9,
+   "items": 6179,
+   "last": "2026-12-06T03:56:42.514593+00:00",
+   "open": 0,
    "by_type": {
     "dun_refbook_pages": {
      "tasks": 2,
      "items": 5921
     },
     "ads_page": {
-     "tasks": 6,
-     "items": 255
+     "tasks": 7,
+     "items": 258
     }
    },
-   "done_24h": 8,
-   "done_7d": 8,
+   "done_24h": 9,
+   "done_7d": 9,
    "first": "2026-12-05T21:42:58.801741+00:00"
   },
   {
@@ -243,7 +243,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -309,7 +309,7 @@
     "priced_items": 441,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -676,13 +676,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn85042354_19100701e1_p03",
-   "type": "ads_page",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T03:52:16.083626+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn85042354_19150101e1_p07",
    "type": "ads_page",
    "who": "David Gringras",
@@ -691,6 +684,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn85042354_19100701e1_p03",
+   "type": "ads_page",
+   "who": "Ame",
+   "claimed_at": "2026-12-06T03:52:16.083626+00:00",
+   "done_at": "2026-12-06T03:56:42.514593+00:00",
+   "items": 3,
+   "tokens": 283340,
+   "usage": "26% \u2192 27%",
+   "notes": "usage 26%->27%. budget: until queue empty/stop/low usage, fresh session after 3-4 tasks. Model: Claude Opus (claude-opus-5-5), medium effort, one worker subagent per page. Issue has 16 pages; task covered 3-4. s03: whole page is one Lippincott & Co. 'All-Over Sale' display ad (20 ruled department sections, one advertiser) recorded as a single record with 204 items; n_columns=3 counts the ad's layo"
+  },
   {
    "task_id": "AP_sn85042354_19100701e1_p11",
    "type": "ads_page",
@@ -1229,17 +1233,6 @@
    "tokens": null,
    "usage": "",
    "notes": "Jan 1910 Iowa, printed pp. 60-63 (Oskaloosa end through Rockwell City). All 60 crops transcribed from full-res IIIF halves. 2819 rows, 158 towns. 1 remaining hard error, documented with an X note: Tysver L. M. (Owlake) J 2\u00bd, credit figure blurred on film. 36 X notes, mostly unusual printed pairs (F 3\u00bd etc., kept as printed), faint names, and margin-symbol mapping: #-like double cross -> +, open in"
-  },
-  {
-   "task_id": "Djan1910v167p1_0323R",
-   "type": "dun_refbook_pages",
-   "who": "Jack Whitcomb",
-   "claimed_at": "2026-12-05T18:40:30.292275+00:00",
-   "done_at": "2026-12-05T18:41:04.389825+00:00",
-   "items": 0,
-   "tokens": null,
-   "usage": "",
-   "notes": "No firm listings: images 323 and 324 are both IOWA BANKS AND BANKERS directory spreads (printed pp. 62-65). crops.py still produced 30 crops per image, all bank-directory text. Checked on overview and first crop. Suggest excluding bank-directory images from dun task generation."
   }
  ],
  "released": [
