@@ -8,7 +8,7 @@ Generated 2026-12-06 15:21 UTC, after the latest queue action. It updates whenev
 |---|---:|---:|---:|---:|---:|---:|
 | ads_page | 9218372 | 0 | 0 | 4 | 0 | 110 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
-| dun_refbook_pages | 16484 | 0 | 0 | 2 | 0 | 17 |
+| dun_refbook_pages | 16483 | 0 | 0 | 3 | 0 | 17 |
 | market_tables | 2642267 | 0 | 0 | 6 | 0 | 25 |
 
 ## People
@@ -17,7 +17,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 2 | 13 | 9289 | 0 min ago |  |  |  |  |
+| Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 3 | 13 | 9289 | 0 min ago |  |  |  |  |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 6.9 h ago |  | 99% | 2026-12-09 20:00 | 6.9 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 8.2 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 8.7 h ago |  |  |  |  |
@@ -46,13 +46,14 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| Djan1905v147p1_0177 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 0 min |
 | Djan1905v147p1_0175 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 0 min |
 | Djan1905v147p1_0183 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 0 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.2 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.2 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.2 h |
-| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.2 h |
-| MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.2 h |
+| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.3 h |
+| MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.3 h |
 | MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 8.3 h |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 10.7 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 10.7 h |
