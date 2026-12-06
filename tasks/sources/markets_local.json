@@ -1,6 +1,6 @@
 {
  "type": "market_local",
- "description": "Local market prices (top priority, owner 2026-12-06): small-town papers in Kansas, Nebraska, Iowa, Ohio and Michigan (output/region_rail_check), the issue nearest the 15th of each month, 1870-1922. First pass Jan/Apr/Jul/Oct across all papers in date order, then the other months. OCR pre-location first; most issues need no image reading.",
+ "description": "Local market prices: every issue of every paper in Chronicling America, 1870-1922. Kansas, Nebraska, Iowa, Ohio and Michigan first (311 papers, 221,681 issues), then all other states. Paper-decade screen: sample first, rest only where the sample finds a local market.",
  "index": "tasks/sources/index_markets_local.tsv.gz",
  "titles": "tasks/sources/titles/ca_titles.json",
  "id_prefix": "ML",
@@ -10,12 +10,26 @@
  "status": "ready",
  "replicate_every": 20,
  "instructions_version": "v1",
- "n_tasks": 23316,
- "n_issues": 23316,
- "n_pages": 164597,
- "n_quarterly": 7773,
- "n_papers": 173,
+ "n_tasks": 2353952,
+ "n_issues": 2353952,
+ "n_pages": 17147649,
+ "n_quarterly": 0,
+ "n_papers": 3173,
  "screen": true,
- "n_screen": 1538,
- "screen_rule": "per paper-decade: sample (4 issues for a weekly, up to 7 for a daily; all seasons, several years and weekdays) read first; rest read only if a sample issue has a local market report"
+ "n_screen": 26723,
+ "screen_rule": "per paper-decade: sample (4 issues for a weekly, up to 7 for a daily; all seasons, several years and weekdays) read first; rest read only if a sample issue has a local market report",
+ "screen_index": "tasks/sources/index_markets_local.screen.tsv.gz",
+ "n_eras": 6265,
+ "first_group": {
+  "states": [
+   "Iowa",
+   "Kansas",
+   "Michigan",
+   "Nebraska",
+   "Ohio"
+  ],
+  "issues": 221681,
+  "papers": 311,
+  "screen": 2633
+ }
 }
