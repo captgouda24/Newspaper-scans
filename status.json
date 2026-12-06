@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T20:50:24.542618+00:00",
+ "generated": "2026-12-06T21:00:24.334050+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,9 +29,9 @@
    "ready": 167,
    "held": 0,
    "pilot": 0,
-   "claimed": 6,
+   "claimed": 5,
    "stale": 0,
-   "done": 19
+   "done": 20
   },
   "market_tables": {
    "ready": 2642187,
@@ -68,7 +68,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 3,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -228,7 +228,7 @@
      "items": 2859
     }
    },
-   "done_24h": 1,
+   "done_24h": 0,
    "done_7d": 1,
    "first": "2026-12-05T20:45:10.077866+00:00",
    "limits": null
@@ -243,7 +243,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 26,
+    "issues_complete": 29,
     "market_reports": 69,
     "quotes": 763
    },
@@ -436,7 +436,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 86,
+    "issues_complete": 87,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -481,7 +481,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -927,17 +927,33 @@
   },
   {
    "who": "Benjamin Bjerkan-Wade",
-   "units": {},
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
    "checked": "",
    "calib": [],
-   "done": 0,
-   "items": 0,
-   "last": "2026-12-06T20:49:00.896916+00:00",
-   "open": 5,
-   "by_type": {},
-   "done_24h": 0,
-   "done_7d": 0,
-   "first": "",
+   "done": 1,
+   "items": 38,
+   "last": "2026-12-06T20:58:54.111871+00:00",
+   "open": 4,
+   "by_type": {
+    "map_edges": {
+     "tasks": 1,
+     "items": 38
+    }
+   },
+   "done_24h": 1,
+   "done_7d": 1,
+   "first": "2026-12-06T20:40:49.474248+00:00",
    "limits": null
   }
  ],
@@ -999,13 +1015,6 @@
    "stale": false
   },
   {
-   "task_id": "M00267",
-   "type": "map_edges",
-   "who": "Benjamin Bjerkan-Wade",
-   "claimed_at": "2026-12-06T20:40:49.474248+00:00",
-   "stale": false
-  },
-  {
    "task_id": "M00272",
    "type": "map_edges",
    "who": "Benjamin Bjerkan-Wade",
@@ -1056,6 +1065,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "M00267",
+   "type": "map_edges",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-06T20:40:49.474248+00:00",
+   "done_at": "2026-12-06T20:58:54.111871+00:00",
+   "items": 38,
+   "tokens": 89605,
+   "usage": "",
+   "notes": "budget: one batch of 5; model claude-opus-5-5 default effort; general-purpose worker (scan-worker type not loaded in this session)"
+  },
   {
    "task_id": "M00266",
    "type": "map_edges",
@@ -1594,17 +1614,6 @@
    "tokens": 99210,
    "usage": "",
    "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 2 reports/29 quotations on s04: Financial and Commercial (4 fractions unreadable -> null: Del. State Bonds, NY Central, Erie, UP) + Christiana farm auction as prose live_stock report (first cow '$56' blurred, consistent with printed average). s01 McLear bond ad excluded. s02,s03 none. Usage meter not visible."
-  },
-  {
-   "task_id": "MT_sn84026822_18730306e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:32:23.179712+00:00",
-   "done_at": "2026-12-06T18:34:57.603256+00:00",
-   "items": 32,
-   "tokens": 115376,
-   "usage": "",
-   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 3 reports/32 quotations, all s03: McLear Financial Quotations Mar 6 (13 q; many numerators unreadable -> null; '64','57','157' for 5-20s look like misprints, kept; banker name partly worn, completed from firm's ad on page - inference), Philadelphia Markets Mar 5 (16 q; cotton/pork/lard fractions null), Philade"
   }
  ],
  "released": [

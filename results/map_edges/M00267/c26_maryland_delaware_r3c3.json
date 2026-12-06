@@ -1,0 +1,380 @@
+{
+ "tile_id": "c26_maryland_delaware_r3c3",
+ "map_id": "c26_maryland_delaware",
+ "model": "claude-opus-5-5",
+ "reading": "Legend: Paved Roads (solid) -> paved; Macadam & Gravel (dashed) -> graveled; Other Thoroughfares (double line) -> other_thoroughfare. Dense Washington core read conservatively.",
+ "places": [
+  "Leesburg",
+  "Aldie",
+  "Poolesville",
+  "Darnestown",
+  "Trevilah",
+  "Potomac",
+  "Herndon",
+  "Vienna",
+  "Fairfax",
+  "Falls Church",
+  "Manassas",
+  "Bristow",
+  "Nokesville",
+  "Lorton",
+  "Occoquan",
+  "Alexandria",
+  "Arlington",
+  "Rosslyn",
+  "Washington",
+  "Anacostia",
+  "Gaithersburg",
+  "Rockville",
+  "Garrett Park",
+  "Bethesda",
+  "Chevy Chase",
+  "Kensington",
+  "Silver Spring",
+  "Takoma Park",
+  "Brightwood",
+  "Brookland",
+  "Mt. Rainier",
+  "Bladensburg",
+  "Hyattsville",
+  "Berwyn",
+  "Beltsville",
+  "Laurel",
+  "Colesville",
+  "Sandy Spring",
+  "Ashton",
+  "Seabrook",
+  "Capitol Heights",
+  "Meadows",
+  "Clinton",
+  "Thrift",
+  "Piscataway",
+  "Ft. Washington",
+  "Mt Vernon",
+  "Brandywine",
+  "Waldorf"
+ ],
+ "edges": [
+  {
+   "a": "Leesburg",
+   "b": "Aldie",
+   "miles": 10,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Aldie",
+   "b": "Fairfax",
+   "miles": 20,
+   "surface": "graveled",
+   "route_marker": "36",
+   "confidence": "high"
+  },
+  {
+   "a": "Leesburg",
+   "b": "Herndon",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "15 to an undotted junction, then a 2-mile double-line spur to Herndon"
+  },
+  {
+   "a": "Leesburg",
+   "b": "Vienna",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "15 then 7 via undotted junctions; a 2 is printed near Vienna"
+  },
+  {
+   "a": "Vienna",
+   "b": "Fairfax",
+   "miles": 4,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fairfax",
+   "b": "Falls Church",
+   "miles": 8,
+   "surface": "graveled",
+   "route_marker": "21",
+   "confidence": "high",
+   "note": "HY lettering"
+  },
+  {
+   "a": "Fairfax",
+   "b": "Alexandria",
+   "miles": 14,
+   "surface": "paved",
+   "route_marker": "36",
+   "confidence": "high"
+  },
+  {
+   "a": "Fairfax",
+   "b": "Manassas",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Lee/Pacific Hy graveled 8 to junction, then double-line 7 to Manassas"
+  },
+  {
+   "a": "Manassas",
+   "b": "Bristow",
+   "miles": 5,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bristow",
+   "b": "Nokesville",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "graveled 2 to junction west of Bristow, then double-line 2 spur"
+  },
+  {
+   "a": "Lorton",
+   "b": "Occoquan",
+   "miles": 2,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Alexandria",
+   "b": "Lorton",
+   "miles": 16,
+   "surface": "paved",
+   "route_marker": "31",
+   "confidence": "low",
+   "note": "Atlantic Hy; line partly hidden by Ft. Washington label"
+  },
+  {
+   "a": "Falls Church",
+   "b": "Rosslyn",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "a 19 is printed near the line; unclear whether it is mileage"
+  },
+  {
+   "a": "Darnestown",
+   "b": "Gaithersburg",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "3 then 2 via undotted junction"
+  },
+  {
+   "a": "Gaithersburg",
+   "b": "Rockville",
+   "miles": 5,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Trevilah",
+   "b": "Rockville",
+   "miles": 6,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "graveled from Trevilah, paved near Rockville"
+  },
+  {
+   "a": "Rockville",
+   "b": "Garrett Park",
+   "miles": 4,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Garrett Park dot assignment uncertain"
+  },
+  {
+   "a": "Garrett Park",
+   "b": "Bethesda",
+   "miles": 3,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Rockville",
+   "b": "Potomac",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Potomac",
+   "b": "Bethesda",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Bethesda",
+   "b": "Chevy Chase",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Kensington",
+   "b": "Chevy Chase",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "paved near Kensington, graveled near Chevy Chase"
+  },
+  {
+   "a": "Silver Spring",
+   "b": "Takoma Park",
+   "miles": 1,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Takoma Park",
+   "b": "Brightwood",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Brightwood",
+   "b": "Washington",
+   "miles": 3,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Laurel",
+   "b": "Beltsville",
+   "miles": 6,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "paved near Laurel, graveled near Beltsville; Lee Hy"
+  },
+  {
+   "a": "Laurel",
+   "b": "Savage",
+   "miles": 3,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Savage name cut at tile edge; HY lettering"
+  },
+  {
+   "a": "Beltsville",
+   "b": "Berwyn",
+   "miles": 3,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Berwyn",
+   "b": "Hyattsville",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Hyattsville",
+   "b": "Bladensburg",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Bladensburg",
+   "b": "Seabrook",
+   "miles": 6,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Anacostia",
+   "b": "Clinton",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "paved 10 then graveled 3 via junction"
+  },
+  {
+   "a": "Piscataway",
+   "b": "Anacostia",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "3 then 12 via undotted junction"
+  },
+  {
+   "a": "Clinton",
+   "b": "Thrift",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Piscataway",
+   "b": "Thrift",
+   "miles": 1,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Piscataway",
+   "b": "Ft. Washington",
+   "miles": 2,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Clinton",
+   "b": "Brandywine",
+   "miles": 6,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "graveled then paved; Brandywine name cut"
+  },
+  {
+   "a": "Brandywine",
+   "b": "Waldorf",
+   "miles": 5,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Waldorf name cut at tile edge"
+  }
+ ]
+}
