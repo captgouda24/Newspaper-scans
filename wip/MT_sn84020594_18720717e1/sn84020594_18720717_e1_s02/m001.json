@@ -1,0 +1,60 @@
+{
+ "schema": "market_tables/v1",
+ "page_id": "sn84020594_18720717_e1_s02",
+ "lccn": "sn84020594",
+ "pub_date": "1872-07-17",
+ "page_seq": 2,
+ "report_id": "sn84020594_18720717_e1_s02_m001",
+ "bbox": [
+  0.065,
+  0.925,
+  0.195,
+  0.948
+ ],
+ "continued_bbox": null,
+ "columns": [
+  1,
+  1
+ ],
+ "heading": null,
+ "report_type": "prose_report",
+ "also_types": [
+  "money_gold_exchange"
+ ],
+ "market_place": null,
+ "market_date_text": "yesterday",
+ "source_text": null,
+ "market_tone_text": "Government securities mostly advanced 1/8 a 3/8. The Philadelphia stock market was inactive, but quoted firm at the close. Cotton declined 1/?.",
+ "legible": "partly",
+ "cut_off": false,
+ "deferred": false,
+ "n_lines": 4,
+ "full_text": "Gold closed yesterday at 114 1/?. Government securities mostly advanced 1/8 a 3/8. The Philadelphia stock market was inactive, but quoted firm at the close. Cotton declined 1/?.",
+ "rows": [
+  {
+   "line_text": "Gold closed yesterday at 114 1/?.",
+   "section": null,
+   "commodity_text": "Gold",
+   "commodity": "gold",
+   "grade_text": null,
+   "column": null,
+   "delivery_text": null,
+   "price_text": "114 1/?",
+   "price_low": null,
+   "price_high": null,
+   "money_unit": "other",
+   "per_text": null,
+   "per_unit": null,
+   "side": "unspecified",
+   "quantity_text": null,
+   "legible": "partly",
+   "note": "premium, per 100; closing price. Fraction denominator unclear at native resolution: 114 1/4 or 114 1/2"
+  }
+ ],
+ "notes": "Short financial paragraph in editorial column (col. 1 bottom). Only the gold close is a price; securities advance (1/8 a 3/8) and cotton decline (1/4 or 1/2, unclear) are changes, not quotations, kept in full_text. Following item 'To-day's shipment of specie from New York is estimated at $2,000,000.' is not a price, not included.",
+ "transcriber": {
+  "who": "Nathan Nguyen",
+  "model_note": "Claude Opus 5.5 (scan-worker)",
+  "zoom_used": true
+ }
+}
