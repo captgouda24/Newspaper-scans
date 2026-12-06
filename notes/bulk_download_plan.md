@@ -2,6 +2,26 @@
 
 Research and small tests only. Nothing has been bulk-downloaded.
 
+## Update 2026-12-06: the Hugging Face dataset is now public
+
+The owner made `captgouda24/newspaper-ads-data` public. That changes the storage limit, and with it point 5 of the
+recommendation:
+- **Public storage on a free account is best-effort, usually up to about 5 TB for useful work** (HF
+  [storage limits](https://huggingface.co/docs/hub/storage-limits)); larger grants are by email to
+  datasets@huggingface.co. Private storage stays at 100 GB.
+- **So a public mirror of reduced-size page images is now possible without paying:** the Wilmington ring at
+  quarter size (IIIF `pct:25`) is about 1.4 TB, both rings about 1.7 TB. Half size for the Wilmington ring alone is
+  roughly 3–4 TB (estimate: about 4x quarter size by pixels, less after JPEG compression), at the edge of the
+  usual allowance. Full-size archival images (14.5 TB for Wilmington, 96 TB for all of CA) still don't fit; all of CA
+  at quarter size (9.4 TB) would need a grant.
+- **Revised recommendation:** keep steps 1–4 below (stream for detection; full-resolution crops only for
+  transcription; extracted OCR text). Add a public mirror of the **Wilmington ring at quarter size**, uploaded as
+  WebDataset shards with `scripts/bulk/fetch_batch.py --fmt jpg:pct:25 --hf-repo captgouda24/newspaper-ads-data`.
+  It saves re-fetching pages from LoC, makes detection reruns cheap, and is useful to others. About 15 days at
+  120 requests/min. Not started: the owner decides when.
+- Everything uploaded must be redistributable. LoC scans and our outputs are; third-party files already in the
+  dataset are listed with their licences in the dataset card.
+
 ## Bottom line
 
 - **Route.** Get files straight from the NDNP batch store on `tile.loc.gov`. Batch manifests list every file. Page images come from `storage-services` (archival JP2) or `image-services/iiif` (JPEG at any size, or a crop). OCR comes from the bulk OCR tarballs, one per batch. The documented limit for each of these services is 150 requests/min. That is far more than the 20/min loc.gov JSON API, and the JSON API is not needed at all.
@@ -12,7 +32,7 @@ Research and small tests only. Nothing has been bulk-downloaded.
   - 96 TB for all of CA, 1870–1922 (17.15 M pages).
   
   Even quarter-resolution JPEG is 1.4 TB for Wilmington and about 9.4 TB for all of CA.
-- **Hugging Face cannot hold it.** The `captgouda24` account is a free account. Its private storage limit is **100 GB**. PRO gives 1 TB private plus $18/TB/month beyond that.
+- **Hugging Face cannot hold full-size images.** The account is free: 100 GB private, and (now that the dataset is public) best-effort public storage of usually up to about 5 TB. See the update above.
 - **Recommended plan:**
   1. Stream page images at reduced size (IIIF `pct:25`, about 0.5 MB) through ad detection and discard them. Skip detection where Newspaper Navigator already has ad boxes.
   2. Fetch full-resolution IIIF **crops** only for the ads we transcribe.

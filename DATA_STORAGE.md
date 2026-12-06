@@ -63,15 +63,20 @@ counts as saved.
 |---|---|---|
 | **< 50 MB** | The GitHub repo | Commit normally and push. |
 | **50–100 MB** | GitHub repo, compressed if possible | `gzip`/`zip` it first (CSVs usually shrink 5–10x). GitHub warns above 50 MB. |
-| **> 100 MB** (or the repo total gets past ~1 GB) | **Private Hugging Face dataset repo** | GitHub **rejects files over 100 MB**, so the push fails. Upload to HF instead (below) and commit a pointer in `data/MANIFEST.md`. |
+| **> 100 MB** (or the repo total gets past ~1 GB) | **Hugging Face dataset repo** (this project's, `captgouda24/newspaper-ads-data`, is **public**) | GitHub **rejects files over 100 MB**, so the push fails. Upload to HF instead (below) and commit a pointer in `data/MANIFEST.md`. |
 | Public data that's easy to re-download (e.g. SSA `names.zip`) | Don't need to store it | Commit the download script + checksum in `MANIFEST.md`. Optionally also upload to HF so a dead link can't break the project. |
 | Final outputs (tables, figures, write-ups) | GitHub repo | Always commit these. They're small and they're what matters. |
 
 ### Hugging Face (for large files)
 
 In these sessions, `huggingface.co` is already connected and authenticated
-(account: `captgouda24`). No API key is needed; the proxy adds it. Use
-**private** dataset repos.
+(account: `captgouda24`). No API key is needed; the proxy adds it.
+
+**This project's dataset `captgouda24/newspaper-ads-data` is public** (since 2026-12-06). Anything uploaded there
+can be downloaded by anyone. Upload only redistributable material and record its source and licence in the
+dataset card (`README.md` in the dataset) as well as in `data/MANIFEST.md`. Public storage on a free account is
+best-effort, usually up to about 5 TB for useful datasets ([storage limits](https://huggingface.co/docs/hub/storage-limits));
+private storage is only 100 GB. Never upload secrets or material whose terms forbid redistribution: ask the owner.
 
 ```bash
 pip install -q huggingface_hub
@@ -81,7 +86,7 @@ pip install -q huggingface_hub
 from huggingface_hub import HfApi
 api = HfApi(token="dummy")   # the proxy replaces the token
 repo = "captgouda24/newspaper-ads-data"
-api.create_repo(repo, repo_type="dataset", private=True, exist_ok=True)
+api.create_repo(repo, repo_type="dataset", exist_ok=True)   # already exists, public
 api.upload_folder(folder_path="data/raw", path_in_repo="raw",
                   repo_id=repo, repo_type="dataset")
 ```

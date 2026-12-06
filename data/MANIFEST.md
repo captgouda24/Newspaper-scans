@@ -1,7 +1,7 @@
 # Data Manifest
 
 Every dataset in this project, where it permanently lives, and how to rebuild it. See `../DATA_STORAGE.md`.
-GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05). Large files: https://huggingface.co/datasets/captgouda24/newspaper-ads-data (private).
+GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05). Large files: https://huggingface.co/datasets/captgouda24/newspaper-ads-data (**public since 2026-12-06**; sources and licences in its README.md).
 
 ## Stored in this Git repo
 | File | Size | SHA-256 (prefix) | Source / how produced | Branch |
@@ -30,8 +30,8 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 | `models/american_stories/layout_model_new.onnx` | 104 MB (sha256 `045b2e5588e53c700490730244bdc3e8ff21e903aff1c2af9b169dcdb1d9155e`) | American Stories YOLOv8 layout model (Dell et al.), from the AS Dropbox https://www.dropbox.com/sh/sfaf1nmuji9yhu6/AAAj1UGrPmCWFJUiTSP41ihpa (file `layout_model_new.onnx`); used by `scripts/ads/recall/04_run_as_layout.py` | 2026-12-05 |
 | `bulk_test/deu_arden_ver01/shard-00000.tar` + `pages.csv` | 29 MB | Test of `scripts/bulk/fetch_batch.py`: 5 pages (jp2 + ALTO XML) of the Wilmington *Evening Journal* (sn85042354, 1888-05-21) from batch deu_arden_ver01; can be deleted | 2026-12-06 |
 
-## Git backups (private)
+## Git backups (public, like the repo)
 | File | Location | Size | SHA256 | Contents |
 |---|---|---|---|---|
-| newspaper-scans-20261205.bundle | HF dataset captgouda24/newspaper-ads-data (private), `git_backups/` | 85.5 MB | cf91dd0d7c0b2100d708d646854f725e04006446ac8319eec463f409b0e8f9ec | `git bundle --all` of captgouda24/Newspaper-scans on 2026-12-05 22:05 UTC: main, queue-state, claude/dun, claude/freight-rates, claude/maps, claude/sanborn. Restore: `git clone newspaper-scans-20261205.bundle restored && cd restored && git branch -a`. |
+| newspaper-scans-20261205.bundle | HF dataset captgouda24/newspaper-ads-data (public), `git_backups/` | 85.5 MB | cf91dd0d7c0b2100d708d646854f725e04006446ac8319eec463f409b0e8f9ec | `git bundle --all` of captgouda24/Newspaper-scans on 2026-12-05 22:05 UTC: main, queue-state, claude/dun, claude/freight-rates, claude/maps, claude/sanborn. Restore: `git clone newspaper-scans-20261205.bundle restored && cd restored && git branch -a`. |
 | `data/ads/nn_issues/nn_issues_wil_{1900,1905,1910,1915,1920,1922}.csv` | 1.7M total | per file in git | Issue index (lccn, date, edition, batch, reel, first and last image with a detected ad, ad counts) for the 115 Wilmington-ring titles, built from the Newspaper Navigator candidate files above by `scripts/ads/tasks/index_nn_issues.py`; 21,350 issues; source of the ads_page tasks (`scripts/ads/tasks/make_page_tasks.py`). 2026-12-05 | main |
