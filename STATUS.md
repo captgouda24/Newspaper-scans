@@ -9,7 +9,7 @@ Generated 2026-12-06 18:46 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16481 | 0 | 0 | 1 | 0 | 21 |
-| market_tables | 2642196 | 0 | 0 | 10 | 0 | 96 |
+| market_tables | 2642195 | 0 | 0 | 11 | 0 | 96 |
 
 ## People
 
@@ -17,14 +17,14 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nathan Nguyen | 2026-12-06 18:33 |  | 2 | 87 | 4240 | 0 min ago | 68% | 22% | 2026-12-09 18:00 | 0 min ago |
-| Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 1 | 17 | 21525 | 1 min ago | 14% | 45% | 2026-12-08 19:00 | 1 min ago |
+| Nathan Nguyen | 2026-12-06 18:33 |  | 3 | 87 | 4240 | 0 min ago | 68% | 22% | 2026-12-09 18:00 | 0 min ago |
+| Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 1 | 17 | 21525 | 2 min ago | 14% | 45% | 2026-12-08 19:00 | 1 min ago |
 | Benjamin Bjerkan-Wade |  |  | 2 | 0 | 0 | 8 min ago |  |  |  |  |
-| Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 2.3 h ago | 43% | 16% | 2026-12-11 16:00 | 2.3 h ago |
+| Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 2.4 h ago | 43% | 16% | 2026-12-11 16:00 | 2.3 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 10.3 h ago |  | 99% | 2026-12-09 20:00 | 10.3 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 11.7 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 12.2 h ago |  |  |  |  |
-| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 12.3 h ago |  |  |  |  |
+| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 12.4 h ago |  |  |  |  |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 14.0 h ago |  |  |  |  |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 14.7 h ago |  |  |  |  |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 15.6 h ago |  |  |  |  |
@@ -47,6 +47,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| MT_sn87062253_18730303e1 | market_tables | Nathan Nguyen | 2026-12-06 18:46 | 0 min |
 | MT_sn84020594_18721012e1 | market_tables | Nathan Nguyen | 2026-12-06 18:46 | 0 min |
 | MT_sn84026837_18730501e1 | market_tables | Nathan Nguyen | 2026-12-06 18:46 | 0 min |
 | MT_sn84026837_18730403e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:38 | 8 min |
