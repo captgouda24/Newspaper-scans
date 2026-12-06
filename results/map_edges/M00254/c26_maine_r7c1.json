@@ -1,0 +1,419 @@
+{
+ "tile_id": "c26_maine_r7c1",
+ "map_id": "clason1926_maine",
+ "model": "claude-opus-5-5",
+ "reading": "Legend shows only Concrete Roads, Through Routes (heavy solid) and Other Thoroughfares (double thin line). Through Routes have no matching class in classes=, so they are surface 'unclear' with a note.",
+ "places": [
+  "Newfield",
+  "Limerick",
+  "W. Buxton",
+  "Hollis Center",
+  "E. Waterboro",
+  "Waterboro",
+  "Buxton",
+  "Gorham",
+  "Bar Mills",
+  "Westbrook",
+  "Cumberland Mills",
+  "Portland",
+  "S. Portland",
+  "W. Scarboro",
+  "Prouts Neck",
+  "Old Orchard",
+  "Saco",
+  "Biddeford",
+  "Biddeford Pool",
+  "Kennebunk",
+  "Cape Porpoise",
+  "Kennebunk Port",
+  "W. Kennebunk",
+  "Alfred",
+  "Springvale",
+  "Sanford",
+  "Lebanon",
+  "Milton",
+  "Rochester",
+  "Somersworth",
+  "Dover",
+  "Portsmouth",
+  "N. Berwick",
+  "Berwick",
+  "S. Berwick",
+  "Eliot",
+  "S. Eliot",
+  "Wells",
+  "Webhannet",
+  "Ogunquit",
+  "York Beach",
+  "York Village",
+  "York Harbor",
+  "Kittery",
+  "Kittery Point"
+ ],
+ "edges": [
+  {
+   "a": "Newfield",
+   "b": "Alfred",
+   "miles": 14,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Limerick",
+   "b": "E. Waterboro",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "printed 6 and 4 on the two parts either side of a junction with a road toward W. Buxton; no total printed"
+  },
+  {
+   "a": "E. Waterboro",
+   "b": "Waterboro",
+   "miles": 3,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Waterboro",
+   "b": "Alfred",
+   "miles": 4,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "E. Waterboro",
+   "b": "Hollis Center",
+   "miles": 7,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "mileage digit could be 1 or 7"
+  },
+  {
+   "a": "Hollis Center",
+   "b": "Bar Mills",
+   "miles": 2,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bar Mills",
+   "b": "Buxton",
+   "miles": 4,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "label attribution of the intermediate circle to Buxton uncertain"
+  },
+  {
+   "a": "Buxton",
+   "b": "Gorham",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "label attribution uncertain; double line meets the through route just east of Gorham"
+  },
+  {
+   "a": "Bar Mills",
+   "b": "Saco",
+   "miles": 10,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gorham",
+   "b": "Westbrook",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Through Routes symbol (heavy solid line); this legend has no surface class for it; passes a junction between the two"
+  },
+  {
+   "a": "Westbrook",
+   "b": "Cumberland Mills",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Through Routes symbol (heavy solid line); this legend has no surface class for it; circles almost touching"
+  },
+  {
+   "a": "Cumberland Mills",
+   "b": "Portland",
+   "miles": 6,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Through Routes symbol (heavy solid line); this legend has no surface class for it; the 6 may be the Westbrook-Portland distance"
+  },
+  {
+   "a": "Portland",
+   "b": "W. Scarboro",
+   "miles": 9,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "W. Scarboro",
+   "b": "Biddeford",
+   "miles": 7,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "concrete near W. Scarboro, then Through Routes heavy solid line to Biddeford"
+  },
+  {
+   "a": "Biddeford",
+   "b": "Old Orchard",
+   "miles": 4,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Old Orchard",
+   "b": "W. Scarboro",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line continues from near Old Orchard to W. Scarboro; Old Orchard circle sits just off the line"
+  },
+  {
+   "a": "Old Orchard",
+   "b": "Prouts Neck",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "short road toward Prouts Neck, crowded coastline"
+  },
+  {
+   "a": "Saco",
+   "b": "Biddeford",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Biddeford",
+   "b": "Biddeford Pool",
+   "miles": 8,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Alfred",
+   "b": "Biddeford",
+   "miles": 13,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Through Routes symbol (heavy solid line); this legend has no surface class for it"
+  },
+  {
+   "a": "Biddeford",
+   "b": "Kennebunk",
+   "miles": 9,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Through Routes symbol (heavy solid line); this legend has no surface class for it; labelled HY."
+  },
+  {
+   "a": "Kennebunk",
+   "b": "Kennebunk Port",
+   "miles": 4,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kennebunk",
+   "b": "W. Kennebunk",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin line, class not clear"
+  },
+  {
+   "a": "Kennebunk",
+   "b": "Wells",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Through Routes symbol (heavy solid line); this legend has no surface class for it"
+  },
+  {
+   "a": "Sanford",
+   "b": "Alfred",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Through Routes symbol (heavy solid line); this legend has no surface class for it; a nearby '3' may belong to this segment or to Springvale-Sanford"
+  },
+  {
+   "a": "Springvale",
+   "b": "Sanford",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "a nearby '3' may belong to this segment"
+  },
+  {
+   "a": "Sanford",
+   "b": "Lebanon",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Through Routes symbol (heavy solid line); this legend has no surface class for it"
+  },
+  {
+   "a": "Sanford",
+   "b": "Wells",
+   "miles": 14,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Through Routes symbol (heavy solid line); this legend has no surface class for it; joins the N. Berwick-Wells road just west of Wells"
+  },
+  {
+   "a": "Lebanon",
+   "b": "Rochester",
+   "miles": 10,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Through Routes symbol (heavy solid line); this legend has no surface class for it"
+  },
+  {
+   "a": "Milton",
+   "b": "Rochester",
+   "miles": 8,
+   "surface": "unclear",
+   "route_marker": "16",
+   "confidence": "high",
+   "note": "Through Routes symbol (heavy solid line); this legend has no surface class for it"
+  },
+  {
+   "a": "Rochester",
+   "b": "Somersworth",
+   "miles": 7,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Through Routes symbol (heavy solid line); this legend has no surface class for it"
+  },
+  {
+   "a": "Somersworth",
+   "b": "Dover",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": "11",
+   "confidence": "high",
+   "note": "Through Routes symbol (heavy solid line); this legend has no surface class for it"
+  },
+  {
+   "a": "Dover",
+   "b": "Portsmouth",
+   "miles": 12,
+   "surface": "unclear",
+   "route_marker": "16",
+   "confidence": "high",
+   "note": "Through Routes symbol (heavy solid line); this legend has no surface class for it"
+  },
+  {
+   "a": "Berwick",
+   "b": "N. Berwick",
+   "miles": 8,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "N. Berwick",
+   "b": "S. Berwick",
+   "miles": 7,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Berwick",
+   "b": "S. Berwick",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "N. Berwick",
+   "b": "Wells",
+   "miles": 10,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Through Routes symbol (heavy solid line); this legend has no surface class for it"
+  },
+  {
+   "a": "Wells",
+   "b": "Ogunquit",
+   "miles": 5,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Atlantic Highway; passes Webhannet, 5 printed beside Webhannet"
+  },
+  {
+   "a": "Ogunquit",
+   "b": "York Beach",
+   "miles": 6,
+   "surface": "mixed",
+   "route_marker": "Atlantic Hy",
+   "confidence": "low",
+   "note": "concrete from Ogunquit, heavy solid near York Beach"
+  },
+  {
+   "a": "York Beach",
+   "b": "York Village",
+   "miles": 4,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Through Routes symbol (heavy solid line); this legend has no surface class for it"
+  },
+  {
+   "a": "York Village",
+   "b": "York Harbor",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "York Village",
+   "b": "Kittery",
+   "miles": 8,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Through Routes symbol (heavy solid line); this legend has no surface class for it; route shield present but number illegible"
+  }
+ ]
+}

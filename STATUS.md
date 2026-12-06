@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 21:08 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 21:09 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,7 +9,7 @@ Generated 2026-12-06 21:08 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
-| map_edges | 162 | 0 | 0 | 2 | 0 | 28 |
+| map_edges | 162 | 0 | 0 | 1 | 0 | 29 |
 | market_tables | 2642187 | 0 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -18,20 +18,20 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 0 min ago | 35% | 85% | 2026-12-07 11:00 | 0 min ago |
-| Benjamin Bjerkan-Wade |  |  | 2 | 3 | 87 | 6 min ago |  |  |  |  |
+| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 2 min ago | 35% | 85% | 2026-12-07 11:00 | 1 min ago |
+| Benjamin Bjerkan-Wade |  |  | 1 | 4 | 129 | 6 min ago |  |  |  |  |
 | Nathan Nguyen | 2026-12-06 20:33 |  | 0 | 100 | 4631 | 2.0 h ago | 81% | 24% | 2026-12-09 18:00 | 2.0 h ago |
-| Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 2.3 h ago | 21% | 46% | 2026-12-08 19:00 | 2.3 h ago |
+| Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 2.4 h ago | 21% | 46% | 2026-12-08 19:00 | 2.4 h ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 4.7 h ago | 43% | 16% | 2026-12-11 16:00 | 4.7 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 12.7 h ago |  | 99% | 2026-12-09 20:00 | 12.7 h ago |
-| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 14.0 h ago |  |  |  |  |
+| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 14.1 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 14.5 h ago |  |  |  |  |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 14.7 h ago |  |  |  |  |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 16.4 h ago |  |  |  |  |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 17.0 h ago |  |  |  |  |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 18.0 h ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 24.2 h ago |  |  |  |  |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 24.4 h ago |  |  |  |  |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 24.5 h ago |  |  |  |  |
 | Claude pilot L |  |  | 0 | 1 | 25 | 26.5 h ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 26.7 h ago |  |  |  |  |
 | Claude pilot E |  |  | 0 | 4 | 100 | 26.8 h ago |  |  |  |  |
@@ -49,14 +49,13 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| M00230 | map_edges | Benjamin Bjerkan-Wade | 2026-12-06 20:49 | 19 min |
-| M00254 | map_edges | Benjamin Bjerkan-Wade | 2026-12-06 20:46 | 21 min |
-| MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 14.0 h |
-| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 14.0 h |
-| MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 14.0 h |
-| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 14.0 h |
-| MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 14.0 h |
-| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 14.1 h |
+| M00230 | map_edges | Benjamin Bjerkan-Wade | 2026-12-06 20:49 | 21 min |
+| MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 14.1 h |
+| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 14.1 h |
+| MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 14.1 h |
+| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 14.1 h |
+| MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 14.1 h |
+| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 14.2 h |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 16.5 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 16.5 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 16.5 h |
@@ -72,6 +71,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | M00276 | map_edges | Lorenzo Ruffino | 2026-12-06 21:07 | 2 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 23 edges, 4 low confidence, schema... |
 | M00262 | map_edges | Lorenzo Ruffino | 2026-12-06 21:07 | 2 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 17 edges, 2 low confidence, schema... |
 | M00248 | map_edges | Lorenzo Ruffino | 2026-12-06 21:05 | 31 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 56 edges, 22 low confidence, schem... |
+| M00254 | map_edges | Benjamin Bjerkan-Wade | 2026-12-06 21:04 | 17 min |  | budget: one batch of 5; model claude-opus-5-5 default effort; general-purpose worker (scan-worker type not loaded in this session) |
 | M00272 | map_edges | Benjamin Bjerkan-Wade | 2026-12-06 21:02 | 18 min |  | budget: one batch of 5; model claude-opus-5-5 default effort; general-purpose worker (scan-worker type not loaded in this session) |
 | M00232 | map_edges | Benjamin Bjerkan-Wade | 2026-12-06 21:00 | 18 min |  | budget: one batch of 5; model claude-opus-5-5 default effort; general-purpose worker (scan-worker type not loaded in this session) |
 | M00267 | map_edges | Benjamin Bjerkan-Wade | 2026-12-06 20:58 | 18 min |  | budget: one batch of 5; model claude-opus-5-5 default effort; general-purpose worker (scan-worker type not loaded in this session) |
@@ -90,7 +90,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | M00242 | map_edges | Lorenzo Ruffino | 2026-12-06 20:03 | 1 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 13 edges, 5 low confidence, schema... |
 | M00237 | map_edges | Lorenzo Ruffino | 2026-12-06 20:03 | 2 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 10 edges, 5 low confidence, schema... |
 | M00231 | map_edges | Lorenzo Ruffino | 2026-12-06 20:01 | 14 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 26 edges, 14 low confidence, schem... |
-| M00229 | map_edges | Lorenzo Ruffino | 2026-12-06 20:01 | 14 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 23 edges, 19 low confidence, schem... |
 
 ## Recently released (latest 10)
 
