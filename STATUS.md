@@ -6,7 +6,7 @@ Generated 2026-12-06 06:10 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 9218378 | 0 | 0 | 14 | 0 | 94 |
+| ads_page | 9218377 | 0 | 0 | 15 | 0 | 94 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
 | market_tables | 0 | 2642298 | 0 | 0 | 0 | 0 |
@@ -15,7 +15,7 @@ Generated 2026-12-06 06:10 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 5 | 41 | 2892 | 0 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 6 | 41 | 2892 | 0 min ago |
 | Thadeus | 2026-12-06 05:46 |  | 3 | 1 | 188 | 9 min ago |
 | Krutarth | 2026-12-06 05:56 |  | 1 | 0 | 0 | 14 min ago |
 | Nathan Nguyen | 2026-12-06 05:33 |  | 0 | 20 | 2130 | 62 min ago |
@@ -43,6 +43,7 @@ Generated 2026-12-06 06:10 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| AP_sn84026837_18720520e1_p03 | ads_page | David Gringras | 2026-12-06 06:10 | 0 min |
 | AP_sn84026837_18720403e1_p01 | ads_page | David Gringras | 2026-12-06 06:10 | 0 min |
 | AP_sn84026836_18710908e1_p01 | ads_page | David Gringras | 2026-12-06 06:10 | 0 min |
 | AP_sn84026837_18720529e1_p01 | ads_page | David Gringras | 2026-12-06 06:10 | 0 min |
@@ -53,8 +54,8 @@ Generated 2026-12-06 06:10 UTC, after the latest queue action. It updates whenev
 | AP_sn84020594_18720521e1_p01 | ads_page | David Gringras | 2026-12-06 05:41 | 30 min |
 | AP_sn84020594_18720423e1_p03 | ads_page | David Gringras | 2026-12-06 05:36 | 35 min |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 90 min |
-| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 90 min |
-| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 90 min |
+| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 91 min |
+| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 91 min |
 | AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 93 min |
 | AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 2.0 h |
 | Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 2.0 h |
