@@ -1,0 +1,12 @@
+{
+ "task_id": "AP_sn85042354_19000702e1_p03",
+ "type": "ads_page",
+ "who": "Patrick Zhao",
+ "claimed_at": "2026-12-06T02:25:18.516160+00:00",
+ "done_at": "2026-12-06T02:32:21.894765+00:00",
+ "session": "8402833d-4d74-4b7e-b2a5-f66eafc5dce0",
+ "main_commit": "212f7dac785296deb33164e4c6bc323473f1ab37",
+ "items": 79,
+ "tokens": 330819,
+ "notes": "Model: Claude Opus 5.5 (one medium-effort subagent per page). IMAGE ADDRESS PROBLEM: loc.gov issue lookup returns HTTP 403 (resource ?fo=json; home page is 200, so setup check passes), so fetcher used params' estimated iiif_base, which was ONE PAGE OFF: 0268 is printed p.4, 0269 is p.5. Refetched with corrected addresses (s03=...:0267, s04=...:0268), verified by masthead/page number. Results: s03 68 ads (47 resort hotel cards, classifieds, 3 sweep finds incl. 2 possible reading notices); s04 11 political candidate cards. Column counts agree, validator clean. Issue page count unverified (lookup 403). Tokens include the 2 wasted first-pass workers (~114k). queue.py done fails with 'pathspec wip did not match' when no checkpoint was made; worked around by checkpointing first. Usage meter not visible."
+}

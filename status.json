@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T02:29:05.924378+00:00",
+ "generated": "2026-12-06T02:32:22.162030+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 2942,
    "held": 0,
    "pilot": 0,
-   "claimed": 1,
+   "claimed": 0,
    "stale": 0,
-   "done": 1
+   "done": 2
   }
  },
  "issues": {
-  "issues": 1,
-  "pages": 2,
+  "issues": 2,
+  "pages": 4,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -172,11 +172,11 @@
   {
    "who": "Patrick Zhao",
    "units": {
-    "issues_touched": 0,
-    "pages": 0,
-    "ads": 0,
-    "items": 0,
-    "priced_items": 0,
+    "issues_touched": 1,
+    "pages": 2,
+    "ads": 79,
+    "items": 141,
+    "priced_items": 22,
     "dun_pages": 4,
     "dun_lines": 5933,
     "issues_complete": 0,
@@ -187,18 +187,22 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 2,
-   "items": 5933,
-   "last": "2026-12-06T02:25:18.516160+00:00",
-   "open": 1,
+   "done": 3,
+   "items": 6012,
+   "last": "2026-12-06T02:32:21.894765+00:00",
+   "open": 0,
    "by_type": {
     "dun_refbook_pages": {
      "tasks": 2,
      "items": 5933
+    },
+    "ads_page": {
+     "tasks": 1,
+     "items": 79
     }
    },
-   "done_24h": 2,
-   "done_7d": 2,
+   "done_24h": 3,
+   "done_7d": 3,
    "first": "2026-12-05T22:54:20.921203+00:00"
   },
   {
@@ -566,16 +570,19 @@
    "first": "2026-12-05T17:46:29.838354+00:00"
   }
  ],
- "in_progress": [
+ "in_progress": [],
+ "recent_done": [
   {
    "task_id": "AP_sn85042354_19000702e1_p03",
    "type": "ads_page",
    "who": "Patrick Zhao",
    "claimed_at": "2026-12-06T02:25:18.516160+00:00",
-   "stale": false
-  }
- ],
- "recent_done": [
+   "done_at": "2026-12-06T02:32:21.894765+00:00",
+   "items": 79,
+   "tokens": 330819,
+   "usage": "",
+   "notes": "Model: Claude Opus 5.5 (one medium-effort subagent per page). IMAGE ADDRESS PROBLEM: loc.gov issue lookup returns HTTP 403 (resource ?fo=json; home page is 200, so setup check passes), so fetcher used params' estimated iiif_base, which was ONE PAGE OFF: 0268 is printed p.4, 0269 is p.5. Refetched with corrected addresses (s03=...:0267, s04=...:0268), verified by masthead/page number. Results: s03 "
+  },
   {
    "task_id": "AP_sn85042354_19000402e1_p01",
    "type": "ads_page",
