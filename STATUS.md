@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 18:51 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 18:52 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,7 +9,7 @@ Generated 2026-12-06 18:51 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16481 | 0 | 0 | 0 | 0 | 22 |
-| market_tables | 2642190 | 0 | 0 | 13 | 0 | 99 |
+| market_tables | 2642189 | 0 | 0 | 14 | 0 | 99 |
 
 ## People
 
@@ -17,13 +17,13 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nathan Nguyen | 2026-12-06 18:33 |  | 3 | 90 | 4302 | 1 min ago | 71% | 22% | 2026-12-09 18:00 | 1 min ago |
-| Benjamin Bjerkan-Wade |  |  | 4 | 0 | 0 | 1 min ago |  |  |  |  |
-| Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 4 min ago | 21% | 46% | 2026-12-08 19:00 | 4 min ago |
+| Benjamin Bjerkan-Wade |  |  | 5 | 0 | 0 | 0 min ago |  |  |  |  |
+| Nathan Nguyen | 2026-12-06 18:33 |  | 3 | 90 | 4302 | 2 min ago | 71% | 22% | 2026-12-09 18:00 | 2 min ago |
+| Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 5 min ago | 21% | 46% | 2026-12-08 19:00 | 5 min ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 2.4 h ago | 43% | 16% | 2026-12-11 16:00 | 2.4 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 10.4 h ago |  | 99% | 2026-12-09 20:00 | 10.4 h ago |
-| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 11.7 h ago |  |  |  |  |
-| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 12.2 h ago |  |  |  |  |
+| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 11.8 h ago |  |  |  |  |
+| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 12.3 h ago |  |  |  |  |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 12.4 h ago |  |  |  |  |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 14.1 h ago |  |  |  |  |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 14.7 h ago |  |  |  |  |
@@ -34,9 +34,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot K |  |  | 0 | 1 | 25 | 24.4 h ago |  |  |  |  |
 | Claude pilot E |  |  | 0 | 4 | 100 | 24.5 h ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 24.5 h ago |  |  |  |  |
-| Claude pilot G |  |  | 0 | 2 | 50 | 24.5 h ago |  |  |  |  |
-| Claude pilot J |  |  | 0 | 1 | 25 | 24.5 h ago |  |  |  |  |
-| Claude pilot I |  |  | 0 | 1 | 25 | 24.5 h ago |  |  |  |  |
+| Claude pilot G |  |  | 0 | 2 | 50 | 24.6 h ago |  |  |  |  |
+| Claude pilot J |  |  | 0 | 1 | 25 | 24.6 h ago |  |  |  |  |
+| Claude pilot I |  |  | 0 | 1 | 25 | 24.6 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 24.7 h ago |  |  |  |  |
 | Claude pilot F |  |  | 0 | 2 | 50 | 24.8 h ago |  |  |  |  |
 | Claude pilot D |  |  | 0 | 2 | 50 | 24.8 h ago |  |  |  |  |
@@ -47,19 +47,20 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| MT_sn84026836_18721109e1 | market_tables | Nathan Nguyen | 2026-12-06 18:50 | 1 min |
-| MT_sn87062253_18730529e1 | market_tables | Nathan Nguyen | 2026-12-06 18:50 | 1 min |
-| MT_sn84020594_18730510e1 | market_tables | Nathan Nguyen | 2026-12-06 18:50 | 1 min |
-| MT_sn84020594_18730118e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:49 | 1 min |
-| MT_sn84026837_18730127e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:47 | 3 min |
-| MT_sn84026837_18730403e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:38 | 12 min |
-| MT_sn84026837_18730224e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:36 | 14 min |
-| MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.7 h |
-| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.7 h |
-| MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.7 h |
-| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.7 h |
-| MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.7 h |
-| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 11.8 h |
+| MT_sn84026837_18730305e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:52 | 0 min |
+| MT_sn84026836_18721109e1 | market_tables | Nathan Nguyen | 2026-12-06 18:50 | 2 min |
+| MT_sn87062253_18730529e1 | market_tables | Nathan Nguyen | 2026-12-06 18:50 | 2 min |
+| MT_sn84020594_18730510e1 | market_tables | Nathan Nguyen | 2026-12-06 18:50 | 2 min |
+| MT_sn84020594_18730118e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:49 | 2 min |
+| MT_sn84026837_18730127e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:47 | 5 min |
+| MT_sn84026837_18730403e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:38 | 13 min |
+| MT_sn84026837_18730224e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:36 | 16 min |
+| MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.8 h |
+| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.8 h |
+| MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.8 h |
+| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.8 h |
+| MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.8 h |
+| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 11.9 h |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 14.2 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 14.2 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 14.2 h |
