@@ -1,0 +1,217 @@
+{
+ "tile_id": "c26_maine_r4c4",
+ "map_id": "clason1926_maine",
+ "model": "claude-opus",
+ "reading": "Legend crop shows only Concrete Roads, Through Routes (heavy solid line), Other Thoroughfares (thin double line) and mileage. Paved/hard_surfaced/graveled/improved do not appear in this legend; Through Routes has no mapped class, so heavy-line edges are surface 'unclear' and low confidence. No concrete roads seen on this tile.",
+ "places": [
+  "Topsfield",
+  "Princeton",
+  "Grand Lake Stream",
+  "Woodland",
+  "Moore Mills",
+  "Lawrence",
+  "St. Stephen",
+  "Calais",
+  "Milltown",
+  "Baring",
+  "St. George",
+  "St. Andrews",
+  "Robbinston",
+  "Perry",
+  "Pembroke",
+  "Dennysville",
+  "Eastport",
+  "N. Lubec",
+  "Lubec",
+  "Wesley",
+  "Grove",
+  "Cooper",
+  "Northfield"
+ ],
+ "edges": [
+  {
+   "a": "Topsfield",
+   "b": "Princeton",
+   "miles": 16,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Princeton",
+   "b": "Grand Lake Stream",
+   "miles": 13,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Name cut at tile edge; reads '...and Lake Stream'"
+  },
+  {
+   "a": "Princeton",
+   "b": "Woodland",
+   "miles": 10,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Dot label assignment (Woodland vs nearby St. Stephen label) somewhat ambiguous"
+  },
+  {
+   "a": "Woodland",
+   "b": "Baring",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Crowded area near Milltown"
+  },
+  {
+   "a": "Lawrence",
+   "b": "Moore Mills",
+   "miles": 11,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Through Route (heavy solid line); no class mapping given"
+  },
+  {
+   "a": "Moore Mills",
+   "b": "St. Stephen",
+   "miles": 7,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Through Route (heavy solid line)"
+  },
+  {
+   "a": "Lawrence",
+   "b": "St. George",
+   "miles": 30,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "St. Stephen",
+   "b": "Calais",
+   "miles": 2,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Crowded"
+  },
+  {
+   "a": "Calais",
+   "b": "Milltown",
+   "miles": 2,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Crowded"
+  },
+  {
+   "a": "Milltown",
+   "b": "Baring",
+   "miles": 3,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Crowded"
+  },
+  {
+   "a": "Calais",
+   "b": "Robbinston",
+   "miles": 13,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Through Route (heavy solid line); start point at Calais/St. Stephen crowded"
+  },
+  {
+   "a": "Robbinston",
+   "b": "Perry",
+   "miles": 8,
+   "surface": "unclear",
+   "route_marker": "1",
+   "confidence": "low",
+   "note": "Through Route (heavy solid line), labelled HY 1"
+  },
+  {
+   "a": "Perry",
+   "b": "Pembroke",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Through Route (heavy solid line)"
+  },
+  {
+   "a": "Pembroke",
+   "b": "Dennysville",
+   "miles": 6,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Through Route (heavy solid line)"
+  },
+  {
+   "a": "Perry",
+   "b": "Eastport",
+   "miles": 9,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Through Route (heavy solid line)"
+  },
+  {
+   "a": "St. Stephen",
+   "b": "St. Andrews",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Through Route (heavy line) via two undotted junctions; printed legs 8, 8, 6"
+  },
+  {
+   "a": "St. George",
+   "b": "St. Andrews",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Through Route (heavy line) via undotted junction; printed legs 15, 6"
+  },
+  {
+   "a": "Wesley",
+   "b": "Grove",
+   "miles": 14,
+   "surface": "other_thoroughfare",
+   "route_marker": "192",
+   "confidence": "high"
+  },
+  {
+   "a": "Wesley",
+   "b": "Northfield",
+   "miles": 12,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Grove",
+   "b": "Cooper",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Via undotted junction on 192; '4' printed on Cooper leg"
+  },
+  {
+   "a": "Grove",
+   "b": "Baring",
+   "miles": 13,
+   "surface": "other_thoroughfare",
+   "route_marker": "191",
+   "confidence": "high"
+  }
+ ]
+}
