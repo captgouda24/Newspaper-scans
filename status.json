@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T05:05:59.388737+00:00",
+ "generated": "2026-12-06T05:07:14.473135+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 9218398,
    "held": 0,
    "pilot": 0,
-   "claimed": 10,
+   "claimed": 9,
    "stale": 0,
-   "done": 78
+   "done": 79
   }
  },
  "issues": {
-  "issues": 33,
-  "pages": 154,
+  "issues": 34,
+  "pages": 156,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -51,7 +51,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -149,7 +149,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -179,7 +179,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -209,7 +209,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,7 +277,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -343,7 +343,7 @@
     "priced_items": 1452,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 7,
     "market_reports": 0,
     "quotes": 0
    },
@@ -366,31 +366,31 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 13,
-    "pages": 31,
-    "ads": 1393,
-    "items": 4648,
-    "priced_items": 1162,
+    "issues_touched": 14,
+    "pages": 33,
+    "ads": 1598,
+    "items": 5181,
+    "priced_items": 1253,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T04:33:45.949424+00:00",
    "calib": [],
-   "done": 16,
-   "items": 1393,
-   "last": "2026-12-06T05:05:58.978667+00:00",
-   "open": 4,
+   "done": 17,
+   "items": 1598,
+   "last": "2026-12-06T05:07:14.071462+00:00",
+   "open": 3,
    "by_type": {
     "ads_page": {
-     "tasks": 16,
-     "items": 1393
+     "tasks": 17,
+     "items": 1598
     }
    },
-   "done_24h": 16,
-   "done_7d": 16,
+   "done_24h": 17,
+   "done_7d": 17,
    "first": "2026-12-06T03:15:29.874433+00:00"
   },
   {
@@ -752,13 +752,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84020594_18720101e1_p03",
-   "type": "ads_page",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T04:57:14.823051+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026822_18700929e1_p03",
    "type": "ads_page",
    "who": "David Gringras",
@@ -774,6 +767,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84020594_18720101e1_p03",
+   "type": "ads_page",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T04:57:14.823051+00:00",
+   "done_at": "2026-12-06T05:07:14.071462+00:00",
+   "items": 205,
+   "tokens": 432900,
+   "usage": "",
+   "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers split by column number (7 cols: L 1-3, R 4-7), merged/renumbered by coordinator; column counts match. Validator 0 errors. p3 all ads: section headings not counted; Dr. Sage $500 reward not a price; 4 railroad timetables read from tiles, legible partly; Worrall fat price '5? Cts.' null; Gr"
+  },
   {
    "task_id": "AP_sn84020594_18720413e1_p01",
    "type": "ads_page",
@@ -1312,17 +1316,6 @@
    "tokens": 305566,
    "usage": "",
    "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s03: 1 ad (Singer, unpriced); rest is syndicated fashion feature; Philipsborn/McCreery credit line left out as editorial; printed page no. faint ('3', could read 8); bottom torn below y0.94. s04 (printed p4, 1905-01-02): 8 ads; strip from another page folded over top margin and col 6"
-  },
-  {
-   "task_id": "AP_sn85042354_19100701e1_p07",
-   "type": "ads_page",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T03:40:11.533158+00:00",
-   "done_at": "2026-12-06T03:43:11.116307+00:00",
-   "items": 4,
-   "tokens": 243821,
-   "usage": "",
-   "notes": "budget: unattended hourly run, daily limit 20; model claude-opus-5-5 medium (coordinator+2 workers); usage meter not visible. Issue has 16 pages; task covered 7-8. s07: 0 ads, women's feature page 'Feminine Facts and Fancies'; article prices (paper napery, foulard, alcohol stove) left out as unbranded syndicated features with no seller - possible doubt. s08: 4 ads; Smith-Zollinger Co. ad spans col"
   }
  ],
  "released": [
