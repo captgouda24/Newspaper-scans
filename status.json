@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:51:16.870593+00:00",
+ "generated": "2026-12-06T06:51:24.475347+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,9 +29,9 @@
    "ready": 2642288,
    "held": 0,
    "pilot": 0,
-   "claimed": 4,
+   "claimed": 3,
    "stale": 0,
-   "done": 6
+   "done": 7
   }
  },
  "issues": {
@@ -60,7 +60,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -158,7 +158,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -218,7 +218,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -248,7 +248,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -406,34 +406,34 @@
    "who": "David Gringras",
    "units": {
     "issues_touched": 30,
-    "pages": 97,
+    "pages": 99,
     "ads": 3694,
     "items": 11897,
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 23,
-    "market_reports": 21,
-    "quotes": 189
+    "issues_complete": 25,
+    "market_reports": 25,
+    "quotes": 265
    },
    "checked": "2026-12-06T05:11:03.863368+00:00",
    "calib": [],
-   "done": 54,
-   "items": 3883,
-   "last": "2026-12-06T06:51:16.194652+00:00",
-   "open": 4,
+   "done": 55,
+   "items": 3959,
+   "last": "2026-12-06T06:51:23.806477+00:00",
+   "open": 3,
    "by_type": {
     "ads_page": {
      "tasks": 48,
      "items": 3694
     },
     "market_tables": {
-     "tasks": 6,
-     "items": 189
+     "tasks": 7,
+     "items": 265
     }
    },
-   "done_24h": 54,
-   "done_7d": 54,
+   "done_24h": 55,
+   "done_7d": 55,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -446,7 +446,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -825,13 +825,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026836_18711117e1",
-   "type": "market_tables",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T06:47:59.482717+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720213e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -840,6 +833,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026836_18711117e1",
+   "type": "market_tables",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T06:47:59.482717+00:00",
+   "done_at": "2026-12-06T06:51:23.806477+00:00",
+   "items": 76,
+   "tokens": 139363,
+   "usage": "",
+   "notes": "4 reports: p2 City Markets (prose, 34 rows), p2 Wood and Oysters (doubtful news item, 3 rows), p3 Financial and Commercial (securities/gold, 24), p3 Wilmington Markets (15); pp1, 4 none. Chickens '75c to $1.75' recorded as 75-175 cents so both ends share a unit (validator warning). Damaged figures null: two bank-stock first digits, 10-40s fraction numerator, flour low '$6 5?'. Units not printed fo"
+  },
   {
    "task_id": "MT_sn84020594_18720315e1",
    "type": "market_tables",
@@ -1378,17 +1382,6 @@
    "tokens": 243940,
    "usage": "",
    "notes": "budget: keep going until NO WORK OPEN, told to stop, or usage runs low (session allowance). Model claude-opus-5-5; one worker subagent per page at Opus medium effort; coordinator at max effort as configured (opened no images). Usage meter not visible to the session. Issue has 4 pages; task covered 1-2. p1: front page all news; 3 possible reading notices found in the tile sweep (the paper's own 'Oa"
-  },
-  {
-   "task_id": "AP_sn84020594_18720110e1_p03",
-   "type": "ads_page",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T04:36:21.536961+00:00",
-   "done_at": "2026-12-06T04:45:58.229489+00:00",
-   "items": 198,
-   "tokens": 504080,
-   "usage": "",
-   "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers (left/right half at x=0.5 by ad centre), merged/renumbered by coordinator. p4: page skew put column 4 centres at x~0.50 and both half-workers left lower col 4 (y>0.32) to the other; coordinator caught the gap and a third worker transcribed it (14 ads incl. Notices section and Bartholomew "
   }
  ],
  "released": [
