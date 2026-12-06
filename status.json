@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T05:17:48.134927+00:00",
+ "generated": "2026-12-06T05:20:06.874843+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 9218392,
    "held": 0,
    "pilot": 0,
-   "claimed": 10,
+   "claimed": 9,
    "stale": 0,
-   "done": 84
+   "done": 85
   }
  },
  "issues": {
-  "issues": 37,
-  "pages": 166,
+  "issues": 38,
+  "pages": 168,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -51,7 +51,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -149,7 +149,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -179,7 +179,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -209,7 +209,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 3,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,7 +277,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -336,31 +336,31 @@
   {
    "who": "David Gringras",
    "units": {
-    "issues_touched": 18,
-    "pages": 55,
-    "ads": 1776,
-    "items": 5949,
-    "priced_items": 1558,
+    "issues_touched": 19,
+    "pages": 57,
+    "ads": 1827,
+    "items": 6250,
+    "priced_items": 1580,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 3,
+    "issues_complete": 7,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T05:11:03.863368+00:00",
    "calib": [],
-   "done": 32,
-   "items": 1776,
-   "last": "2026-12-06T05:17:47.331039+00:00",
-   "open": 5,
+   "done": 33,
+   "items": 1827,
+   "last": "2026-12-06T05:20:06.319970+00:00",
+   "open": 4,
    "by_type": {
     "ads_page": {
-     "tasks": 32,
-     "items": 1776
+     "tasks": 33,
+     "items": 1827
     }
    },
-   "done_24h": 32,
-   "done_7d": 32,
+   "done_24h": 33,
+   "done_7d": 33,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -373,7 +373,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 8,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -717,13 +717,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84026837_18720422e1_p01",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T05:13:36.787266+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720207e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -774,6 +767,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84026837_18720422e1_p01",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T05:13:36.787266+00:00",
+   "done_at": "2026-12-06T05:20:06.319970+00:00",
+   "items": 51,
+   "tokens": 296481,
+   "usage": "",
+   "notes": "s01 (13 ads): front page, Vol. LXXXII No. 19, Mon Apr 22 1872; cols 1-2 news only; R. R. Robinson bond ad blotted by show-through; two digits marked [?]. s02 (38 ads): editorial page, no page number; Melchoir gun price low end $8 or $6, left null; Delaware Gazette weekly promo ($2/yr) doubtful, may be terms box; swept by 23 native zooms (page.json says 22). Usage meter not read."
+  },
   {
    "task_id": "AP_sn84026837_18720412e1_p03",
    "type": "ads_page",
@@ -1312,17 +1316,6 @@
    "tokens": 258575,
    "usage": "",
    "notes": "budget: unattended hourly run, daily limit 20; model claude-opus-5-5 medium (coordinator+2 workers); usage meter not visible. Issue has 16 pages; task covered 5-6. s05: 7 ads; Miller Bros. Co. big ad cols 4-7 one record; Paris Patterns (paper's own pattern feature with order coupon) recorded as ad with doubt note; PRR $1.50 Baltimore and Barr's candy at Danforth's reading notices (asterisk-marked)"
-  },
-  {
-   "task_id": "AP_sn85042354_19101001e1_p05",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T03:45:40.233713+00:00",
-   "done_at": "2026-12-06T03:50:46.797650+00:00",
-   "items": 18,
-   "tokens": 344132,
-   "usage": "",
-   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. Issue has 10 pages on loc.gov (params 12). s05 (printed p5): 7 ads; one faint line of Foley's Kidney Pills marked [?]. s06 (printed p6): 11 ads; Brooklyn Tabernacle sermon (continues into col 2) and Walter Baker cocoa write-up recorded as possibly paid."
   }
  ],
  "released": [
