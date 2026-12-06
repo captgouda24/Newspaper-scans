@@ -975,3 +975,34 @@ judged unpaid). Verdict: **not a cost lever**; slightly more complete (5 fewer m
 every column at native resolution through zooms they need for transcription, so step C adds few image tokens, while the OCR text adds
 ~20k tokens. Side finding: for 1910-04-01 the queue's page_seq (15) is not the Chronicling America sequence of that image (0552 is seq 13
 there); fetch OCR by the image file number from `iiif_base`, not by seq.
+
+## 30. A trained rating reader for Dun (2026-12-06): catches misreads, too many false alarms yet
+
+**Idea (owner's).** Each Dun edition is one typeface on a fixed grid, and ratings come from a closed set (capital AA…M, credit
+1…4, ½, A1), so a small image classifier trained on our own transcriptions could read them for free and act as a second reader.
+
+**Built.** Branch `claude/dun-rating-reader`: `scripts/dun/rating_check.py` (numpy, pillow, pytesseract; no torch; writes
+`<W>/rating_check.txt` with the lines where the reader confidently disagrees) and `scripts/dun/rating_train.py` (cuts labelled strips,
+trains a 3-layer CNN with two heads, saves `data/dun/rating_reader.npz`). Lines are found by an ink profile, matched to the transcribed
+firm names through tesseract's line text, and the strip right of the trade (up to the column rule) is classified.
+Training data: 26,481 strips from the 12 finished queue tasks (Jan 1905, Jan 1910; image 300 held out), on HF
+`dun/rating_reader/` (104 MB).
+
+**Results** (image 300, never seen in training):
+- Agreement with the gold-quality transcription of the held-out page: 85% of lines overall; at reader confidence ≥ 0.9 it
+  disagrees on 0.7% of lines.
+- **It catches real misreads.** On the half-resolution runs of the gold page it flags all 3 of V3's known misreads (Lucas "K 3½"
+  for H 3½, Bein "H 4" for H 3, Mundt "M 4" for 4) and Hebbeln "K 3" for K 4 in V3c, plus a run of credit-only codes V3c left out.
+- **False alarms:** on V3F (100% on gold) it still flags 5 of 603 checked lines (0.8%; about 12 per image). All 5 come from
+  finding the line, not from reading it: wrapped entries (rating printed on the continuation line), a column rule cut that clips the
+  credit, and off-by-one alignment between similar names. 16% of lines are not checked (placement not confident).
+- **Cost:** no model usage; about 1.6 s of CPU per crop (tesseract) plus milliseconds for the CNN.
+
+**Verdict: not adopted yet.** With full-resolution workers making about 1 rating error in 3,000 lines (§28), 12 false alarms per
+image would cost more in recheck workers than the errors they catch. Worth finishing: better line placement (wrapped entries,
+rule detection, alignment) should cut false alarms several-fold, and then it is a free safety net for every page.
+
+**Two traps found on the way** (both handled in the scripts):
+- Several tesseract processes at once on 4 cores slow each one from 1.6 s to over 13 minutes per crop (thread oversubscription);
+  `OMP_THREAD_LIMIT=1` fixes it.
+- With `OMP_THREAD_LIMIT=1` in the environment, torch with 4 threads practically hangs; `rating_train.py` clears it before importing torch.

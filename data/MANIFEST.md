@@ -22,6 +22,7 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 | `data/raw/ca_ocr_batches.json` | 2.0M | `e064ec17df978d58` | LoC bulk-OCR index (https://chroniclingamerica.loc.gov/data/ocr/ocr.json): per batch, tarball URL, size, sha256, lccns, issue_count, page_count; 3,013 batches, 2026-12-05 | main |
 | `docs/issue_target.json`, `output/coverage/*_1850_1922.csv`, `output/coverage/REPORT_1850_1922.md` | <1 MB | `8f91d35df123ffc5` (issue_target) | National issue totals and 150-mile region screen 1850–1922; `scripts/02c`, `07`, `08` | main |
 | `output/bulk/size_sample.csv` | 8K | `714d3257d97f0014` | Bytes per page (jp2 HEAD sizes, Payload-Oxum) for 40 random batches, 2026-12-06; `scripts/bulk/sample_sizes.py` | main |
+| `data/dun/rating_reader.npz` (branch `claude/dun-rating-reader`) | 3.8 MB | numpy weights of the experimental Dun rating reader (small CNN), trained 2026-12-06 on the strips above; `scripts/dun/rating_train.py fit` | claude/dun-rating-reader |
 
 ## Stored on Hugging Face
 | File | Size | Source | Date |
@@ -29,6 +30,7 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 | `ads/nn_candidates/{1900,1905,1910,1915,1920,1922}_candidates.jsonl.gz` | 1.15 GB total (145–233 MB each; SHA256SUMS in folder) | Newspaper Navigator ad boxes (LoC, Lee et al. 2020) via https://huggingface.co/datasets/davanstrien/newspaper_navigator, filtered to the 340 candidate-region papers by `scripts/ads/01_filter_nn.py`; 2.26M ads | 2026-12-05 |
 | `models/american_stories/layout_model_new.onnx` | 104 MB (sha256 `045b2e5588e53c700490730244bdc3e8ff21e903aff1c2af9b169dcdb1d9155e`) | American Stories YOLOv8 layout model (Dell et al.), from the AS Dropbox https://www.dropbox.com/sh/sfaf1nmuji9yhu6/AAAj1UGrPmCWFJUiTSP41ihpa (file `layout_model_new.onnx`); used by `scripts/ads/recall/04_run_as_layout.py` | 2026-12-05 |
 | `bulk_test/deu_arden_ver01/shard-00000.tar` + `pages.csv` | 29 MB | Test of `scripts/bulk/fetch_batch.py`: 5 pages (jp2 + ALTO XML) of the Wilmington *Evening Journal* (sn85042354, 1888-05-21) from batch deu_arden_ver01; can be deleted | 2026-12-06 |
+| `dun/rating_reader/dun_rating_strips_2026-12-06.tar` | 104 MB (sha256 `9c643bf4e22bf83993d5c213f5434c48074f27299df164cf5394a1537e8c9fac`) | 26,481 rating-strip PNGs (one per Dun firm line) cut from full-resolution crops of LoC public-domain Dun Reference Book scans (Jan 1905 v147 p1, Jan 1910 v167 p1; `scripts/dun/crops.py`), labelled with the capital/credit codes of finished queue tasks (`queue-state` results/dun_refbook_pages) and of the T1 test (image 300); `scripts/dun/rating_train.py extract` on branch `claude/dun-rating-reader`. Training data for the experimental rating reader (notes/efficiency.md §30). Public domain (LoC scans); labels are project transcriptions | 2026-12-06 |
 
 ## Git backups (public, like the repo)
 | File | Location | Size | SHA256 | Contents |
