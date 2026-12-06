@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:44:42.880342+00:00",
+ "generated": "2026-12-06T03:45:18.995763+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 2910,
    "held": 0,
    "pilot": 0,
-   "claimed": 4,
+   "claimed": 3,
    "stale": 0,
-   "done": 30
+   "done": 31
   }
  },
  "issues": {
   "issues": 11,
-  "pages": 60,
+  "pages": 62,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -175,7 +175,7 @@
     "priced_items": 76,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -243,7 +243,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -303,10 +303,10 @@
    "who": "David Gringras",
    "units": {
     "issues_touched": 6,
-    "pages": 14,
-    "ads": 139,
-    "items": 433,
-    "priced_items": 244,
+    "pages": 16,
+    "ads": 145,
+    "items": 501,
+    "priced_items": 298,
     "dun_pages": 0,
     "dun_lines": 0,
     "issues_complete": 0,
@@ -315,18 +315,18 @@
    },
    "checked": "2026-12-06T03:17:51.648572+00:00",
    "calib": [],
-   "done": 9,
-   "items": 139,
-   "last": "2026-12-06T03:44:42.435731+00:00",
-   "open": 2,
+   "done": 10,
+   "items": 145,
+   "last": "2026-12-06T03:45:18.557193+00:00",
+   "open": 1,
    "by_type": {
     "ads_page": {
-     "tasks": 9,
-     "items": 139
+     "tasks": 10,
+     "items": 145
     }
    },
-   "done_24h": 9,
-   "done_7d": 9,
+   "done_24h": 10,
+   "done_7d": 10,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -339,7 +339,7 @@
     "priced_items": 163,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -662,13 +662,6 @@
  ],
  "in_progress": [
   {
-   "task_id": "AP_sn85042354_19100701e1_p09",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T03:42:21.086223+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn85042354_19100401e1_p15",
    "type": "ads_page",
    "who": "David Gringras",
@@ -691,6 +684,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn85042354_19100701e1_p09",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T03:42:21.086223+00:00",
+   "done_at": "2026-12-06T03:45:18.557193+00:00",
+   "items": 6,
+   "tokens": 329294,
+   "usage": "",
+   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s09 (printed p9, sports page): 3 ads. s10 (printed p10): 3 ads incl. full-width Ogden-Howard furniture ad (30 items); short unattributed 'Linoleum For Kitchen' item in col 5 left out (no store/brand; possible reading notice, noted in page_notes)."
+  },
   {
    "task_id": "AP_sn85042354_19050102e1_p03",
    "type": "ads_page",
@@ -1229,17 +1233,6 @@
    "tokens": null,
    "usage": "",
    "notes": "25 ads, 300 items (199 priced), 0 rates, no fetch failures. Interpretations: (1) NEW: lot prices with a per-unit 'regular' price on a different basis ('3 yards 50c Silk $1', '3-50c Neckties $1', '10c cans coffee 2 for 15c', hose 'values at 25c, 5 pr $1.00'): regular_price_cents left null; set only when the regular price is for the same quantity as the sale price. (2) NEW: 'X and Y at 75 and $1 a d"
-  },
-  {
-   "task_id": "ADP018",
-   "type": "ads_transcribe",
-   "who": "Claude pilot H",
-   "claimed_at": "2026-12-05T18:03:48.611829+00:00",
-   "done_at": "2026-12-05T18:13:26.159214+00:00",
-   "items": 25,
-   "tokens": null,
-   "usage": "",
-   "notes": "25 ads, 154 items (114 priced), 0 rates. All 4 reissued-batch crops (mdu_denton x3, mdu_easton x1) checked and show the right ads. Interpretations: 'X and up'/'per day and up' -> price_cents=X, not range; 'Cost $X' on real estate (former cost) -> regular_price_cents; grist mill with only 'Cost $2,700.00' treated as worth-only (priced, cents null); vague 'at cost'/'bargain prices'/'greatly reduced'"
   }
  ],
  "released": [
