@@ -1,0 +1,96 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn84026822_18700929_e1_s03",
+ "ad_id": "sn84026822_18700929_e1_s03_a017",
+ "lccn": "sn84026822",
+ "pub_date": "1870-09-29",
+ "page_seq": 3,
+ "bbox": [
+  0.25,
+  0.127,
+  0.362,
+  0.152
+ ],
+ "columns": [
+  3,
+  3
+ ],
+ "format": "reading_notice",
+ "section_heading": null,
+ "full_text": "A GOOD INVESTMENT.--The Bonds of the Wilmington & Reading Railroad Company, now selling at 82 1/2. The First Mortgage Bonds have risen in the market from 85 to 94, at which they are now selling, and a similar advance is likely to take place in the Second Mortgage, of which only a limited amount is for sale.",
+ "found_in": "sweep",
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "bank_finance",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Wilmington & Reading Railroad Company",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Bonds of the Wilmington & Reading Railroad Company",
+   "product": "railroad bonds",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "82 1/2",
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "First Mortgage Bonds",
+   "product": "railroad bonds, first mortgage",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "94",
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Second Mortgage",
+   "product": "railroad bonds, second mortgage",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "possible reading notice; bond prices are quotations as percent of par, so price_cents null",
+ "transcriber": {
+  "who": "David Gringras",
+  "model_note": "Claude Opus 5.5, medium effort",
+  "zoom_used": false
+ }
+}
