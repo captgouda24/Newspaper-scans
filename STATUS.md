@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 18:47 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 18:48 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,7 +9,7 @@ Generated 2026-12-06 18:47 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16481 | 0 | 0 | 0 | 0 | 22 |
-| market_tables | 2642195 | 0 | 0 | 11 | 0 | 96 |
+| market_tables | 2642194 | 0 | 0 | 12 | 0 | 96 |
 
 ## People
 
@@ -17,9 +17,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 0 min ago | 21% | 46% | 2026-12-08 19:00 | 0 min ago |
-| Nathan Nguyen | 2026-12-06 18:33 |  | 3 | 87 | 4240 | 1 min ago | 68% | 22% | 2026-12-09 18:00 | 1 min ago |
-| Benjamin Bjerkan-Wade |  |  | 2 | 0 | 0 | 9 min ago |  |  |  |  |
+| Benjamin Bjerkan-Wade |  |  | 3 | 0 | 0 | 1 min ago |  |  |  |  |
+| Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 1 min ago | 21% | 46% | 2026-12-08 19:00 | 1 min ago |
+| Nathan Nguyen | 2026-12-06 18:33 |  | 3 | 87 | 4240 | 2 min ago | 68% | 22% | 2026-12-09 18:00 | 2 min ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 2.4 h ago | 43% | 16% | 2026-12-11 16:00 | 2.4 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 10.3 h ago |  | 99% | 2026-12-09 20:00 | 10.3 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 11.7 h ago |  |  |  |  |
@@ -30,7 +30,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 15.7 h ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 21.9 h ago |  |  |  |  |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 22.1 h ago |  |  |  |  |
-| Claude pilot L |  |  | 0 | 1 | 25 | 24.1 h ago |  |  |  |  |
+| Claude pilot L |  |  | 0 | 1 | 25 | 24.2 h ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 24.4 h ago |  |  |  |  |
 | Claude pilot E |  |  | 0 | 4 | 100 | 24.5 h ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 24.5 h ago |  |  |  |  |
@@ -38,8 +38,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot J |  |  | 0 | 1 | 25 | 24.5 h ago |  |  |  |  |
 | Claude pilot I |  |  | 0 | 1 | 25 | 24.5 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 24.6 h ago |  |  |  |  |
-| Claude pilot F |  |  | 0 | 2 | 50 | 24.7 h ago |  |  |  |  |
-| Claude pilot D |  |  | 0 | 2 | 50 | 24.7 h ago |  |  |  |  |
+| Claude pilot F |  |  | 0 | 2 | 50 | 24.8 h ago |  |  |  |  |
+| Claude pilot D |  |  | 0 | 2 | 50 | 24.8 h ago |  |  |  |  |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 25.1 h ago |  |  |  |  |
 | Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 25.4 h ago |  |  |  |  |
 
@@ -47,11 +47,12 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| MT_sn87062253_18730303e1 | market_tables | Nathan Nguyen | 2026-12-06 18:46 | 1 min |
-| MT_sn84020594_18721012e1 | market_tables | Nathan Nguyen | 2026-12-06 18:46 | 1 min |
-| MT_sn84026837_18730501e1 | market_tables | Nathan Nguyen | 2026-12-06 18:46 | 1 min |
-| MT_sn84026837_18730403e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:38 | 9 min |
-| MT_sn84026837_18730224e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:36 | 11 min |
+| MT_sn84026837_18730127e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:47 | 1 min |
+| MT_sn87062253_18730303e1 | market_tables | Nathan Nguyen | 2026-12-06 18:46 | 2 min |
+| MT_sn84020594_18721012e1 | market_tables | Nathan Nguyen | 2026-12-06 18:46 | 2 min |
+| MT_sn84026837_18730501e1 | market_tables | Nathan Nguyen | 2026-12-06 18:46 | 2 min |
+| MT_sn84026837_18730403e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:38 | 10 min |
+| MT_sn84026837_18730224e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:36 | 12 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.7 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.7 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 11.7 h |
