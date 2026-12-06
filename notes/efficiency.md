@@ -868,3 +868,43 @@ The gold is right.
 This was measured on one gold page, with 2 runs at full resolution. Before the change goes to all collaborators, a second gold page (a different state and year, about 280 lines, hand-checked) would confirm it.
 
 A rating-column OCR as a second reader (proposed in chat) may not be needed if full resolution holds at 100% on a second page. It stays the fallback if residual rating errors appear.
+
+## 27. Twelve-test battery (2026-12-06)
+
+Each idea from the brainstorm was tested once on real pages. Cost is API-list-price equivalent summed over every call in each
+worker transcript (`agent_usage.py`). Single runs: treat differences under ~15% as noise. Outputs: `output/efficiency_test/battery/`
+(`usage.csv` has every agent's usage; `report.html` is the plain-language report).
+
+| # | Idea | Result | Cost | Accuracy |
+|---|---|---|---|---|
+| 1 | Dun: both sides of a spread in one worker (30 crops) | no | $2.16 vs $2.40 | ratings 100%, town 60% (3 town errors) |
+| 2 | Dun: Tesseract second reader of ratings | no | CPU | agrees on 72% of lines; caught 10/12 known misreads |
+| 3 | Dun: verify the 1912–24 key | error found | $0.29 | from 1912, K may take credit 3; we applied the 1910 key |
+| 4 | Ads: two pages per worker | no | $2.20 vs $2.10 | same |
+| 5 | Ads: at most 4 zooms | mixed | $2.29 vs $3.27 | 4 figures of a dense table left null |
+| 6 | Ads: no sweep on an all-ad page | yes (1 page) | $1.95 vs $2.58 | same or better |
+| 7 | Image downsampling probe | no downsampling | $0.48 | ~1,640 / 3,440 / 4,850 tokens at 1000 px / 1568 px / full |
+| 8 | Ads zoom resolution | already full | CPU | zooms 125/130 at scale 1.0; tiles median 0.93 of native |
+| 9 | Market heading rule on 15 other papers | see below | | |
+| 10 | Coordinator cost | small | $0.19/image | ~8% of worker cost |
+| 11 | Cache warmth | matters | $0.34 cold vs $0.01 warm | cache lasts 5 min |
+| 12 | Real usage logging | works | | `scripts/efficiency/task_usage.py` |
+
+Notes:
+- **T1.** The worker wrote a new town heading as `T|?` under the Davenport band (111 gold rows lost their town), and the
+  checker let it through. `build_rows.py` now makes an unnamed new town heading a hard error (branch `claude/dun-key1912`); it fires on all
+  3 T1 errors and on none of V3F, V3Fb or the two held-out pages.
+- **T2.** Whole-crop OCR with the last tokens of each line parsed as ratings (`scripts/efficiency/dun_ocr_ratings.py`, `FULL=1`); a
+  narrow rating strip did worse (39%). Tesseract reads ½ as %, 4 or } and drops short lines.
+- **T3.** Keys read from IA `mercantileagency<year>dunr` leaf n1 for 1910, 1912–14 and 1916–20 (`battery/t3_keys/`). 1911 and 1915 are
+  hidden by bookplates. All cells except K/good are the same as k1910. Branch `claude/dun-key1912` adds k1912 (1912–24) and keeps off-key codes
+  as warnings only in 1911, 1915 and 1921–24. Not yet live: needs the owner's go-ahead.
+- **T4.** Page 2 rereads page 1's images from cache on every call (3.3M cache-read tokens vs ~1.5M for one page).
+- **T5.** The cap saves zooms on ads the tiles already show, but loses dense price tables. Untested refinement: zoom only price tables.
+- **T6.** 21 column zooms covered the page; the sweep re-reads the same print at lower resolution. Confirm on 3–5 pages before changing `ads_page.md`.
+- **T10.** A subagent has no Agent tool, so a coordinator can't be tested end to end as one. The dry run (all but dispatch) found three doc
+  bugs (file count included `check_report.txt`; duplicate copy; who fixes errors). Fixed on `claude/dun-key1912`.
+- **T11.** Identical no-image workers: one >5 min after any other wrote 66,831 tokens to cache; one right after read them. Not tested:
+  simultaneous starts.
+- **T12.** Transcripts live at `~/.claude/projects/<slug>/<session>.jsonl` with workers in `<session>/subagents/` (local CLI and cloud).
+  `task_usage.py --since <claimed_at>` sums coordinator plus workers and prints the token total for `queue.py done --tokens`.

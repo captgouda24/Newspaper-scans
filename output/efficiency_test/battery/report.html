@@ -1,0 +1,129 @@
+<title>Efficiency Test Results</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* VOICE work: a plain-text lab report
+   IDEA a typed test log: one entry per idea, verdict first
+   PICTURE the verdict table itself
+   COLOUR white / near-black ink, green for worked, red for didn't, amber for mixed
+   TYPE system monospace for figures, system sans for prose
+   LAYOUT one 760px column; table scrolls on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121314);--ink:light-dark(#16181b,#e7e8ea);--mute:light-dark(#5b6068,#a2a7ae);--rule:light-dark(#dcdfe3,#2c2f33);--ok:light-dark(#0f7a3a,#4cc47a);--no:light-dark(#b3261e,#ff6b62);--mix:light-dark(#9a6700,#e3b341)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;margin:0}
+main{max-width:780px;margin:0 auto;padding-block:40px 64px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1{font-size:34px;line-height:1.1;letter-spacing:-.02em;margin:0 0 10px}
+h2{font-size:21px;margin:40px 0 8px;line-height:1.25}
+h3{font-size:17px;margin:28px 0 4px}
+p,li{max-width:70ch}
+.lede{font-size:17px}
+.mono,td.n{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute)}
+td.n{white-space:nowrap}
+.v{font-weight:700;white-space:nowrap}
+.ok{color:var(--ok)}.no{color:var(--no)}.mix{color:var(--mix)}
+.entry{border-top:1px solid var(--rule);padding-top:4px}
+.k{color:var(--mute)}
+code{font-family:ui-monospace,Menlo,monospace;font-size:14px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}}
+</style>
+<main>
+<h1>Efficiency tests: what worked and what didn't</h1>
+<p class="lede">Twelve ideas, each tested on real pages on 2026-12-06. Two cut cost without hurting accuracy (one is promising but small-sample). One found a real error in the Dun pipeline, now fixed on a branch. The rest either saved nothing or cost accuracy.</p>
+<p class="k">Cost = API-list-price equivalent ($4/M input, $5/M cache write, $0.20/M cache read, $20/M output), summed over every API call in each worker's transcript. Each test is one run: treat differences under ~15% as noise.</p>
+
+<div class="scroll"><table>
+<thead><tr><th>#</th><th>Idea</th><th>Result</th><th>Cost</th><th>Accuracy</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Dun: both page sides in one worker</td><td class="v no">No</td><td class="n">$2.16 vs $2.40 (−10%)</td><td>ratings 100%, but town 60%: 3 town errors</td></tr>
+<tr><td>2</td><td>Dun: Tesseract OCR as second reader of ratings</td><td class="v no">No</td><td class="n">free (CPU)</td><td>caught 10/12 known misreads but flags 28% of correct lines</td></tr>
+<tr><td>3</td><td>Dun: verify the 1912–24 key</td><td class="v ok">Found error</td><td class="n">$0.29</td><td>K 3 is legal from 1912; we used the 1910 key. Fixed on a branch</td></tr>
+<tr><td>4</td><td>Ads: two pages per worker</td><td class="v no">No</td><td class="n">$2.20 vs $2.10 (+5%)</td><td>same</td></tr>
+<tr><td>5</td><td>Ads: zoom budget (4 zooms)</td><td class="v mix">Mixed</td><td class="n">$2.29 vs $3.27 (−30%)</td><td>4 figures in a dense table left blank</td></tr>
+<tr><td>6</td><td>Ads: skip the sweep on an all-ad page</td><td class="v ok">Yes</td><td class="n">$1.95 vs $2.58 (−24%)</td><td>same or better</td></tr>
+<tr><td>7</td><td>Do images get downsampled? (tile-size probe)</td><td class="v ok">Answered</td><td class="n">$0.48</td><td>no: tokens scale with pixels</td></tr>
+<tr><td>8</td><td>Ads: are zooms at full resolution?</td><td class="v ok">Already</td><td class="n">free (CPU)</td><td>nothing to fix</td></tr>
+<tr><td>9</td><td>Market heading rule on other papers</td><td class="v mix" id="t9v">See below</td><td class="n">see below</td><td id="t9a">see below</td></tr>
+<tr><td>10</td><td>What does the coordinator cost?</td><td class="v ok">Small</td><td class="n">$0.19 / image</td><td>~8% of worker cost; found 3 doc bugs</td></tr>
+<tr><td>11</td><td>Back-to-back cache warmth</td><td class="v ok">Yes</td><td class="n">$0.34 cold vs $0.01 warm</td><td>n/a</td></tr>
+<tr><td>12</td><td>Real usage logging</td><td class="v ok">Yes</td><td class="n">free</td><td><code>task_usage.py</code> works</td></tr>
+</tbody></table></div>
+
+<h2>What to change</h2>
+<ul>
+<li><b>Approve branch <code>claude/dun-key1912</code>.</b> It adds the 1912 key (K 3 allowed), makes an unnamed new town heading a hard error, and fixes three instruction bugs. It is not live: workers fetch from <code>claude/dun</code>.</li>
+<li><b>Ads: skip the sweep when the column zooms cover the whole page</b> (test 6). Confirm on 3–5 more pages first; this was one page.</li>
+<li><b>Dispatch workers back to back</b> (test 11): a worker started more than 5 minutes after the last one pays about $0.33 extra to load its setup.</li>
+<li><b>Log real usage per task</b> with <code>scripts/efficiency/task_usage.py --since &lt;claimed_at&gt;</code> and pass its token count to <code>queue.py done --tokens</code>.</li>
+</ul>
+
+<h2>Each test in detail</h2>
+
+<div class="entry"><h3>1. Dun: one worker reads both sides of a spread (30 crops) <span class="v no">Didn't work</span></h3>
+<p><b>How.</b> One worker transcribed all 30 full-resolution crops of image 300 (Jan 1910 Iowa). Compared with the adopted method, one worker per side (15 crops), measured at $1.20 per side.</p>
+<p><b>Numbers.</b> $2.16 against $2.40, 10% less. On the gold rows (left page, columns 1–2): row recall 100%, capital 100%, credit 100%, firm 99.6%, <b>town 60%</b>. The side-per-side run scored 100% on all of these.</p>
+<p><b>Why it failed.</b> The worker wrote a new town heading as <code>T|?</code> under the Davenport city band, so 111 Davenport rows lost their town; two right-page crops also left their town unknown. The 10% saving is inside single-run noise, and fixing 3 errors needs another worker round that eats it. <b>Useful by-product:</b> the checker did not catch the <code>T|?</code> heading. I added a hard error for it; it fires on all 3 errors and on none of the 4 correct runs I checked (V3F, V3Fb, two held-out pages).</p></div>
+
+<div class="entry"><h3>2. Dun: Tesseract as a cheap second reader of the rating column <span class="v no">Didn't work</span></h3>
+<p><b>How.</b> Tesseract 5.3.4 on the full-resolution crops of the gold page (644 rating lines). Each line's last tokens were parsed into capital and credit codes and aligned to the model's lines.</p>
+<p><b>Numbers.</b> OCR on a narrow rating strip agreed on only 39% of lines. OCR on the whole crop agreed on 72%, so it would flag 28% of correct lines for review. Against the 12 known misreads from the half-resolution runs (V3, V3b, V3c), it disagreed on 10.</p>
+<p><b>Why.</b> Tesseract reads ½ badly (as %, 4 or }) and drops short lines. It does catch real errors, but with a false-alarm rate of 28% the review costs more than it saves. Full-resolution crops already score 100% on gold, so there is little left for it to catch.</p></div>
+
+<div class="entry"><h3>3. Dun: verify the rating key for later editions <span class="v ok">Found a real error</span></h3>
+<p><b>How.</b> The 1920 LoC volume's key page was not in its first 15 images. Internet Archive has the Canada edition for most years (<code>mercantileagency&lt;year&gt;dunr</code>, leaf n1). I read the key for 1910–1920.</p>
+<p><b>Finding.</b> From 1912 on (seen 1912, 1913, 1914, 1916, 1917, 1918, 1919, 1920) the key lets capital K take credit 3 (good). The 1910 key does not. Every other cell matches. The 1911 and 1915 keys are hidden by bookplates; 1921–24 were not seen. We had applied the 1910 key to all 1910–24 editions, which is why the held-out 1920 page showed "K 3" as an error.</p>
+<p><b>Fix</b> (branch <code>claude/dun-key1912</code>): key k1912 for 1912–24; an off-key code is a hard error again in verified years and a warning only in 1911, 1915 and 1921–24.</p></div>
+
+<div class="entry"><h3>4. Ads: two pages in one worker <span class="v no">Didn't work</span></h3>
+<p><b>How.</b> Two Evening Journal pages (1910 p.16, 1915 p.9) in one worker, compared with the earlier one-page workers on the same pages.</p>
+<p><b>Numbers.</b> $2.20 against $1.02 + $1.08 = $2.10. Ads found 13/13 in both. One price difference each, both on "price 0" free items.</p>
+<p><b>Why.</b> Saving the fixed setup (~$0.30) is cancelled because every call on page 2 rereads page 1's images from cache: cache reads were 3.3M tokens, against about 1.5M for one page.</p></div>
+
+<div class="entry"><h3>5. Ads: cap the zooms at 4 per page <span class="v mix">Mixed</span></h3>
+<p><b>How.</b> 1870 Delaware page (59 ads), which the earlier rerun read with 32 calls for $3.27. The worker could use at most 4 zooms.</p>
+<p><b>Numbers.</b> $2.29, 30% less. Agreement with the original reading: 48 prices matched, 6 differed, against 49 and 7 for the uncapped rerun. But the zoom on a farm-sales list missed its price column, and the worker left 4 figures blank (it said so in the notes).</p>
+<p><b>Why mixed.</b> Most zooms are on ads the tiles already show well; the cap saves money there. Dense price tables genuinely need a zoom, and a hard cap loses them. Untested next step: no zooms for text-only ads, unlimited zooms for price tables.</p></div>
+
+<div class="entry"><h3>6. Ads: skip the full-page sweep on a page that is all ads <span class="v ok">Worked (one page)</span></h3>
+<p><b>How.</b> 1872 Delaware page (79 ads); 21 column zooms already covered the page, so the worker skipped the tile sweep.</p>
+<p><b>Numbers.</b> $1.95 against $2.58 for the rerun, 24% less. Ads matched 78/79 in both. Prices: 66 matched and 3 differed, against 63 and 5.</p>
+<p><b>Why it works.</b> When column zooms cover every inch of the page, the sweep re-reads the same print at lower resolution and finds nothing new. One page only: confirm on a few more before changing the instructions.</p></div>
+
+<div class="entry"><h3>7. Are images downsampled before the model sees them? <span class="v ok">Answered: no</span></h3>
+<p><b>How.</b> Workers viewed 5 tiles at 1000 px, 1568 px and full size (1801×1896), and a worker viewed none; compared final context sizes.</p>
+<p><b>Numbers.</b> About 1,640, 3,440 and 4,850 tokens per image. Tokens grow with pixels; there is no hidden cap.</p>
+<p><b>Meaning.</b> Resolution is a direct cost lever (half width = ¼ the tokens), but Dun showed half resolution causes misreads, so it must be tested per task.</p></div>
+
+<div class="entry"><h3>8. Ads: are zooms already at full resolution? <span class="v ok">Yes, nothing to fix</span></h3>
+<p><b>How.</b> Read the scale of 130 zooms and 608 tiles from the zooms.json and tiles.json files of the test pages.</p>
+<p><b>Numbers.</b> 125 of 130 zooms at full scale (the other 5 limited by pixel size); tiles at a median of 0.93 of native resolution (minimum 0.80). Ads never had Dun's half-resolution problem.</p></div>
+
+<div class="entry" id="t9"><h3>9. Market heading rule on other papers <span class="v mix">Pending</span></h3>
+<p>Pending.</p></div>
+
+<div class="entry"><h3>10. What does the coordinator cost? <span class="v ok">Small</span></h3>
+<p><b>How.</b> A subagent can't start workers, so a coordinator can't be tested end to end as a subagent (the first attempt stopped for that reason). Instead, a subagent did everything a coordinator does for one image except dispatch: read the instructions, made the 30 crops, counted files, ran the checks, copied outputs.</p>
+<p><b>Numbers.</b> $0.19 per image, about 8% of the $2.40 worker cost. Dispatch calls and fix workers add a little.</p>
+<p><b>By-product.</b> It found three instruction bugs: the file count also counted <code>check_report.txt</code>; the output copy listed it twice; and step 4 said the coordinator fixes errors while item 8 says a worker does. All three are fixed on the same branch.</p></div>
+
+<div class="entry"><h3>11. Does it matter how close together workers start? <span class="v ok">Yes</span></h3>
+<p><b>How.</b> Identical no-image workers: one started more than 5 minutes after any other, one started immediately after.</p>
+<p><b>Numbers.</b> Cold: the first call wrote 66,831 tokens to cache, $0.34. Warm: it read the same 66,831 from cache, $0.01. The cache lasts 5 minutes.</p>
+<p><b>Meaning.</b> Start workers in a steady stream, without gaps of more than 5 minutes. Not tested: whether several workers started at the same instant each pay the cold cost.</p></div>
+
+<div class="entry"><h3>12. Can each task log its real usage? <span class="v ok">Yes</span></h3>
+<p><b>How.</b> Claude Code keeps every transcript at <code>~/.claude/projects/&lt;project&gt;/&lt;session&gt;.jsonl</code>, with workers in <code>&lt;session&gt;/subagents/</code> (same layout locally and in the cloud). <code>scripts/efficiency/task_usage.py</code> sums all API calls since a given time.</p>
+<p><b>Check.</b> On this session since 07:20 it reported the coordinator at $3.82 and 13 workers at $10.03, matching the per-worker figures above.</p></div>
+
+<h2>How sure are we about the cost figures?</h2>
+<ul>
+<li><b>Token counts are exact.</b> They are the API's own counts per call, read from the transcripts, duplicates removed.</li>
+<li><b>Dollars are a conversion.</b> They use API list prices. A subscription may weigh cache reads (most of our tokens) differently, so rankings between variants with very different token mixes could shift.</li>
+<li><b>One run per test.</b> Treat differences under ~15% as noise.</li>
+<li><b>The coordinator's own cost</b> is only in test 10; the other figures are worker cost.</li>
+</ul>
+<p class="k">Outputs: <code>output/efficiency_test/battery/</code> on branch <code>claude/efficiency</code>; Dun fixes on branch <code>claude/dun-key1912</code>.</p>
+</main>
