@@ -6,7 +6,7 @@ Generated 2026-12-06 02:52 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 2937 | 0 | 0 | 1 | 0 | 6 |
+| ads_page | 2936 | 0 | 0 | 2 | 0 | 6 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 1 | 16489 | 0 | 0 | 0 | 13 |
 
@@ -14,7 +14,7 @@ Generated 2026-12-06 02:52 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 7 | 6088 | 0 min ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 1 | 7 | 6088 | 0 min ago |
 | Ame | 2026-12-06 02:51 | dun_refbook_pages: pass | 1 | 3 | 5943 | 1 min ago |
 | Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 3.9 h ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 5.9 h ago |
@@ -36,6 +36,7 @@ Generated 2026-12-06 02:52 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| AP_sn85042354_19000402e1_p03 | ads_page | Patrick Zhao | 2026-12-06 02:52 | 0 min |
 | AP_sn85042354_19050102e1_p01 | ads_page | Ame | 2026-12-06 02:51 | 1 min |
 
 ## Recently finished (latest 25)
