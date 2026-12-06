@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:01:24.844313+00:00",
+ "generated": "2026-12-06T04:01:30.619380+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 2897,
    "held": 0,
    "pilot": 0,
-   "claimed": 4,
+   "claimed": 3,
    "stale": 0,
-   "done": 43
+   "done": 44
   }
  },
  "issues": {
   "issues": 13,
-  "pages": 84,
+  "pages": 86,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -168,14 +168,14 @@
   {
    "who": "Ame",
    "units": {
-    "issues_touched": 5,
-    "pages": 12,
-    "ads": 258,
-    "items": 768,
-    "priced_items": 374,
+    "issues_touched": 6,
+    "pages": 14,
+    "ads": 274,
+    "items": 804,
+    "priced_items": 400,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -183,22 +183,22 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 9,
-   "items": 6179,
-   "last": "2026-12-06T03:58:17.868875+00:00",
-   "open": 1,
+   "done": 10,
+   "items": 6195,
+   "last": "2026-12-06T04:01:30.164376+00:00",
+   "open": 0,
    "by_type": {
     "dun_refbook_pages": {
      "tasks": 2,
      "items": 5921
     },
     "ads_page": {
-     "tasks": 7,
-     "items": 258
+     "tasks": 8,
+     "items": 274
     }
    },
-   "done_24h": 9,
-   "done_7d": 9,
+   "done_24h": 10,
+   "done_7d": 10,
    "first": "2026-12-05T21:42:58.801741+00:00"
   },
   {
@@ -243,7 +243,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -681,16 +681,20 @@
    "who": "Noah Collins",
    "claimed_at": "2026-12-06T03:59:21.688029+00:00",
    "stale": false
-  },
+  }
+ ],
+ "recent_done": [
   {
    "task_id": "AP_sn85042354_19101001e1_p03",
    "type": "ads_page",
    "who": "Ame",
    "claimed_at": "2026-12-06T03:58:17.868875+00:00",
-   "stale": false
-  }
- ],
- "recent_done": [
+   "done_at": "2026-12-06T04:01:30.164376+00:00",
+   "items": 16,
+   "tokens": 279370,
+   "usage": "27% \u2192 28%",
+   "notes": "usage 27%->28%. budget: until NO WORK OPEN/stop/usage low. Model: Claude Opus 5.5 (claude-opus-5-5), medium effort, 1 worker subagent per page. Issue has 10 pages on loc.gov (params said 12); task covered 3-4. s03: torn right edge y~0.44-0.52 with folded scrap, no ad text lost; doubtful: Smith-Zollinger pattern tie-in (possible reading notice) and paper's own pattern coupon. s04: a001-a002 are pap"
+  },
   {
    "task_id": "AP_sn85042354_19150101e1_p07",
    "type": "ads_page",
@@ -1229,17 +1233,6 @@
    "tokens": null,
    "usage": "",
    "notes": "model claude-opus-5-5 (coordinator + 20 column subagents). spot-check 10/10. 1 remaining hard error kept with X note: 0152_L_c4_s1 Astoria Telephone Exchange print shows K 3 (verified at full res). 16 lines had an extra empty pipe field, fixed mechanically (field shift only, no readings changed). Several X notes on margin symbols not in the list (L-like, stacked bars, tick bar, diagonal stroke). U"
-  },
-  {
-   "task_id": "Djan1910v167p1_0315",
-   "type": "dun_refbook_pages",
-   "who": "Claude worker A",
-   "claimed_at": "2026-12-05T20:45:10.077866+00:00",
-   "done_at": "2026-12-05T20:55:44.275138+00:00",
-   "items": 2859,
-   "tokens": null,
-   "usage": "",
-   "notes": "0 hard errors; 120 X notes (mostly margin symbols not in list: slanted slash, lambda shape); spot-check 10/10; 20 column workers + 1 spot-check worker; usage meter not visible from this session"
   }
  ],
  "released": [
