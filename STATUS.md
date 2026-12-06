@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 18:37 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 18:39 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,7 +9,7 @@ Generated 2026-12-06 18:37 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16481 | 0 | 0 | 3 | 0 | 19 |
-| market_tables | 2642203 | 0 | 0 | 10 | 0 | 88 |
+| market_tables | 2642202 | 0 | 0 | 11 | 0 | 88 |
 
 ## People
 
@@ -17,8 +17,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nathan Nguyen | 2026-12-06 18:33 |  | 3 | 79 | 4067 | 0 min ago | 61% | 21% | 2026-12-09 18:00 | 1 min ago |
-| Benjamin Bjerkan-Wade |  |  | 1 | 0 | 0 | 1 min ago |  |  |  |  |
+| Benjamin Bjerkan-Wade |  |  | 2 | 0 | 0 | 0 min ago |  |  |  |  |
+| Nathan Nguyen | 2026-12-06 18:33 |  | 3 | 79 | 4067 | 2 min ago | 61% | 21% | 2026-12-09 18:00 | 2 min ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 2.2 h ago | 43% | 16% | 2026-12-11 16:00 | 2.2 h ago |
 | Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 3 | 15 | 15524 | 2.8 h ago | 87% | 42% | 2026-12-08 19:00 | 2.8 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 10.2 h ago |  | 99% | 2026-12-09 20:00 | 10.2 h ago |
@@ -29,7 +29,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 14.5 h ago |  |  |  |  |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 15.5 h ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 21.7 h ago |  |  |  |  |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 21.9 h ago |  |  |  |  |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 22.0 h ago |  |  |  |  |
 | Claude pilot L |  |  | 0 | 1 | 25 | 24.0 h ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 24.2 h ago |  |  |  |  |
 | Claude pilot E |  |  | 0 | 4 | 100 | 24.3 h ago |  |  |  |  |
@@ -47,10 +47,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| MT_sn84026837_18730117e1 | market_tables | Nathan Nguyen | 2026-12-06 18:37 | 0 min |
-| MT_sn84020594_18730325e1 | market_tables | Nathan Nguyen | 2026-12-06 18:37 | 0 min |
-| MT_sn84020594_18730206e1 | market_tables | Nathan Nguyen | 2026-12-06 18:37 | 0 min |
-| MT_sn84026837_18730224e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:36 | 1 min |
+| MT_sn84026837_18730403e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:38 | 0 min |
+| MT_sn84026837_18730117e1 | market_tables | Nathan Nguyen | 2026-12-06 18:37 | 2 min |
+| MT_sn84020594_18730325e1 | market_tables | Nathan Nguyen | 2026-12-06 18:37 | 2 min |
+| MT_sn84020594_18730206e1 | market_tables | Nathan Nguyen | 2026-12-06 18:37 | 2 min |
+| MT_sn84026837_18730224e1 | market_tables | Benjamin Bjerkan-Wade | 2026-12-06 18:36 | 2 min |
 | Djan1905v147p1_0187 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 3.3 h |
 | Djan1910v167p1_0317 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 3.3 h |
 | Djan1905v147p1_0177 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 3.3 h |
