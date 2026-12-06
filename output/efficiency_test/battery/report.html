@@ -58,6 +58,14 @@ code{font-family:ui-monospace,Menlo,monospace;font-size:14px}
 <li><b>Usage limits on the dashboard</b> (pushed to main, c4f8a175). When anyone finishes a task, <code>queue.py</code> reads that account's plan limits (5-hour and weekly percent used, reset time) with one tiny call and shows them per person in STATUS.md and status.json. Claude only reports a window once it passes about 75%, so blank usually means below that. Your account's weekly limit read 80% at 08:14 UTC, resetting 11 Dec 14:00 UTC.</li>
 </ul>
 
+<h2>Overnight tests (after you went to bed)</h2>
+<ul>
+<li><b>Ads, no sweep on all-ad pages: not adopted.</b> On 5 more pages (all 1870–72; no 1900–15 page is ≥80% ads except single full-page ads) it saved 9% ($13.89 vs $15.19), not 24%, and on two pages it recorded far fewer prices (26 vs 44, 60 vs 79 matching the records). The first test's page already had 21 column zooms in its folder.</li>
+<li><b>Ads, read the page's free OCR text instead of sweeping tiles: not a saving.</b> On 6 pages it cost 6% more ($13.63 vs $12.90) and missed slightly fewer ads (14 vs 19 of 393). Workers already read every column at native resolution through the zooms they need anyway, so the sweep costs little; the OCR text adds about 20k tokens.</li>
+<li><b>Dun rating reader (your idea of training on each edition's typeface): promising, not adopted yet.</b> A small classifier trained on 26,481 rating lines from finished tasks reads ratings for free (no model usage, about 1.6 s of CPU per crop). It caught every known misread from the half-resolution runs (e.g. “K 3½” for H 3½, “H 4” for H 3). But on a correct transcription it still raises false alarms on 0.8% of lines, about 12 per image, all from finding the line (wrapped entries, the column rule, similar names), not from reading it. With full-resolution workers now at about 1 error in 3,000 lines, checking 12 false alarms per image would cost more than it saves. Code and model are on branch <code>claude/dun-rating-reader</code>; better line placement is the next step.</li>
+<li><b>The main session's lean worker type</b> (Read/Write/Bash only) cut a Dun page side from $1.21 to $0.83 with the same accuracy. Together with one worker per image, Dun cost per image should fall by roughly 40%. Both are on <code>claude/dun-key1912</code>, waiting for your go-ahead to go live.</li>
+</ul>
+
 <h2>What to change</h2>
 <ul>
 <li><b>Approve branch <code>claude/dun-key1912</code>.</b> It adds the 1912 key (K 3 allowed), makes an unnamed new town heading a hard error, and fixes three instruction bugs. It is not live: workers fetch from <code>claude/dun</code>.</li>
