@@ -1,0 +1,96 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn84026822_18700203_e1_s04",
+ "ad_id": "sn84026822_18700203_e1_s04_a030",
+ "lccn": "sn84026822",
+ "pub_date": "1870-02-03",
+ "page_seq": 4,
+ "bbox": [
+  0.726,
+  0.394,
+  0.842,
+  0.468
+ ],
+ "columns": [
+  7,
+  7
+ ],
+ "format": "display",
+ "section_heading": null,
+ "full_text": "DELAWARE,\nThe Garden State of the Union!\nMILD CLIMATE, ACCESSIBLE TO MARKET, EXCELLENT SOIL!\nOver 1000 Farms for Sale in Kent and Sussex Counties,\nFROM $15 TO $100 PER ACRE!\nAlso, a Valuable Hotel Property in Milford.\n[pointing hand] Send for a Free Catalogue. [pointing hand]\nGEN. LEVI HARRIS & CO.,\njan13,1yw Milford, Kent Co., Del.",
+ "found_in": "overview",
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "real_estate",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "Gen. Levi Harris & Co.",
+  "address_text": null,
+  "town": "Milford",
+  "state": "Del.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Over 1000 Farms for Sale in Kent and Sussex Counties, FROM $15 TO $100 PER ACRE",
+   "product": "farm land",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "FROM $15 TO $100 PER ACRE",
+   "price_cents": 1500,
+   "price_high_cents": 10000,
+   "is_range": true,
+   "qty_for_price": 1,
+   "unit": "other",
+   "size_text": "per acre",
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "a Valuable Hotel Property in Milford",
+   "product": "hotel property",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "Send for a Free Catalogue",
+   "product": "real estate catalogue",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "Free",
+   "price_cents": 0,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": 1,
+   "unit": "each",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Unit is per acre (unit 'other').",
+ "transcriber": {
+  "who": "Jack Whitcomb",
+  "model_note": "claude-opus-5-5, medium effort (worker subagent)",
+  "zoom_used": true
+ }
+}
