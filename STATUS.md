@@ -1,12 +1,12 @@
 # Queue status
 
-Generated 2026-12-06 03:17 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 03:19 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 2928 | 0 | 0 | 4 | 0 | 12 |
+| ads_page | 2928 | 0 | 0 | 3 | 0 | 13 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 1 | 16489 | 0 | 0 | 0 | 13 |
 
@@ -14,11 +14,11 @@ Generated 2026-12-06 03:17 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 03:17 |  | 1 | 0 | 0 | 0 min ago |
-| Noah Collins | 2026-12-06 03:08 |  | 1 | 2 | 66 | 0 min ago |
-| Ame | 2026-12-06 02:51 | dun_refbook_pages: pass | 1 | 4 | 6011 | 1 min ago |
-| Nathan Nguyen | 2026-12-06 03:15 |  | 1 | 0 | 0 | 2 min ago |
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 10 min ago |
+| Nathan Nguyen | 2026-12-06 03:15 |  | 0 | 1 | 38 | 0 min ago |
+| David Gringras | 2026-12-06 03:17 |  | 1 | 0 | 0 | 1 min ago |
+| Noah Collins | 2026-12-06 03:08 |  | 1 | 2 | 66 | 1 min ago |
+| Ame | 2026-12-06 02:51 | dun_refbook_pages: pass | 1 | 4 | 6011 | 2 min ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 12 min ago |
 | Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 4.3 h ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 6.4 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 6.6 h ago |
@@ -39,15 +39,15 @@ Generated 2026-12-06 03:17 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| AP_sn85042354_19051002e1_p01 | ads_page | David Gringras | 2026-12-06 03:17 | 0 min |
-| AP_sn85042354_19001001e1_p01 | ads_page | Noah Collins | 2026-12-06 03:17 | 0 min |
-| AP_sn85042354_19000702e1_p05 | ads_page | Ame | 2026-12-06 03:16 | 1 min |
-| AP_sn85042354_19000101e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 03:15 | 2 min |
+| AP_sn85042354_19051002e1_p01 | ads_page | David Gringras | 2026-12-06 03:17 | 1 min |
+| AP_sn85042354_19001001e1_p01 | ads_page | Noah Collins | 2026-12-06 03:17 | 1 min |
+| AP_sn85042354_19000702e1_p05 | ads_page | Ame | 2026-12-06 03:16 | 2 min |
 
 ## Recently finished (latest 25)
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| AP_sn85042354_19000101e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 03:19 | 4 min |  | budget: 1 task. Model: Claude Opus 5.5, medium effort subagents. s03: Big G 3-bottle price last digit illegible ($2.7?, price_cents null)... |
 | AP_sn85042354_19050701e1_p01 | ads_page | Noah Collins | 2026-12-06 03:17 | 6 min |  | budget: until 5-hour session limit. Model: Claude Opus 5.5, medium effort (subagents). Usage meter not reported. Issue has 6 pages on loc... |
 | AP_sn85042354_19050102e1_p01 | ads_page | Ame | 2026-12-06 03:16 | 25 min | 19% → 21% | usage 19%->21%; budget: until queue empty/stop/usage low, fresh session after 3-4 tasks; model Claude Opus 5.5 medium effort (coordinator... |
 | AP_sn85042354_19100401e1_p03 | ads_page | Noah Collins | 2026-12-06 03:11 | 3 min |  | budget: until 5-hour session limit. Model: Claude Opus 5.5, medium effort (subagents). Usage meter not reported by collaborator. Issue ha... |
@@ -72,7 +72,6 @@ Generated 2026-12-06 03:17 UTC, after the latest queue action. It updates whenev
 | Djan1910v167p1_0313 | dun_refbook_pages | Jack Whitcomb | 2026-12-05 18:57 | 16 min |  | Jan 1910 Iowa, printed pp. 60-63 (Oskaloosa end through Rockwell City). All 60 crops transcribed from full-res IIIF halves. 2819 rows, 15... |
 | Djan1910v167p1_0323R | dun_refbook_pages | Jack Whitcomb | 2026-12-05 18:41 | 1 min |  | No firm listings: images 323 and 324 are both IOWA BANKS AND BANKERS directory spreads (printed pp. 62-65). crops.py still produced 30 cr... |
 | Djan1905v147p1_0149 | dun_refbook_pages | Jack Whitcomb | 2026-12-05 18:40 | 0 min |  | No firm listings in this task: img 149 = Idaho banks and bankers directory + Abstract of Collection Laws (L) and Illinois railroad maps (... |
-| ADP002 | ads_transcribe | Claude pilot L | 2026-12-05 18:38 | 12 min |  | 25 ads, 428 items (344 priced), 0 rates, no fetch failures (fetch_crops exited 1 despite 25/25 ok; no fetch_notes). Interpretations: 'at ... |
 
 ## Recently released (latest 10)
 
