@@ -1,0 +1,12 @@
+{
+ "task_id": "AP_sn84020594_18720110e1_p03",
+ "type": "ads_page",
+ "who": "Nathan Nguyen",
+ "claimed_at": "2026-12-06T04:36:21.536961+00:00",
+ "done_at": "2026-12-06T04:45:58.229489+00:00",
+ "session": "3ceaf4d4-7f46-5479-8f85-b274c1fecd90",
+ "main_commit": "821d5dec4f9c155ca6115ee65062a4e960b88488",
+ "items": 198,
+ "tokens": 504080,
+ "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers (left/right half at x=0.5 by ad centre), merged/renumbered by coordinator. p4: page skew put column 4 centres at x~0.50 and both half-workers left lower col 4 (y>0.32) to the other; coordinator caught the gap and a third worker transcribed it (14 ads incl. Notices section and Bartholomew Fine Kid Gloves). Column counts match on both pages. Validator 0 errors, 4 warnings ($1 50=150; $2,000 house mortgage correct; 1 no-item notice; small box overlap a073/a074 of 0.004). Uncertain: p3 Goodspeed 'Price $250' (probably $2.50, cents null), fur 'Russian Sable 50.90' (cents null); p4 Larkin's/Chambers' blanket ad may be two ads, recorded as one; Churchman dissolution and successor notice share one insertion mark, recorded as one. Possible zoom-file name collision between workers sharing a pages folder. Usage meter not visible."
+}

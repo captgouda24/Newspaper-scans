@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:45:34.950215+00:00",
+ "generated": "2026-12-06T04:45:58.612952+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 9218409,
    "held": 0,
    "pilot": 0,
-   "claimed": 12,
+   "claimed": 11,
    "stale": 0,
-   "done": 65
+   "done": 66
   }
  },
  "issues": {
   "issues": 26,
-  "pages": 128,
+  "pages": 130,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -51,7 +51,7 @@
     "priced_items": 305,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -209,7 +209,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,7 +277,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -366,31 +366,31 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 6,
-    "pages": 15,
-    "ads": 438,
-    "items": 1721,
-    "priced_items": 529,
+    "issues_touched": 7,
+    "pages": 17,
+    "ads": 636,
+    "items": 2201,
+    "priced_items": 592,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T04:33:45.949424+00:00",
    "calib": [],
-   "done": 8,
-   "items": 438,
-   "last": "2026-12-06T04:45:34.577169+00:00",
-   "open": 2,
+   "done": 9,
+   "items": 636,
+   "last": "2026-12-06T04:45:58.229489+00:00",
+   "open": 1,
    "by_type": {
     "ads_page": {
-     "tasks": 8,
-     "items": 438
+     "tasks": 9,
+     "items": 636
     }
    },
-   "done_24h": 8,
-   "done_7d": 8,
+   "done_24h": 9,
+   "done_7d": 9,
    "first": "2026-12-06T03:15:29.874433+00:00"
   },
   {
@@ -710,13 +710,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84020594_18720110e1_p03",
-   "type": "ads_page",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T04:36:21.536961+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720207e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -788,6 +781,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84020594_18720110e1_p03",
+   "type": "ads_page",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T04:36:21.536961+00:00",
+   "done_at": "2026-12-06T04:45:58.229489+00:00",
+   "items": 198,
+   "tokens": 504080,
+   "usage": "",
+   "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers (left/right half at x=0.5 by ad centre), merged/renumbered by coordinator. p4: page skew put column 4 centres at x~0.50 and both half-workers left lower col 4 (y>0.32) to the other; coordinator caught the gap and a third worker transcribed it (14 ads incl. Notices section and Bartholomew "
+  },
   {
    "task_id": "AP_sn84026822_18701124e1_p03",
    "type": "ads_page",
@@ -1326,17 +1330,6 @@
    "tokens": 297440,
    "usage": "",
    "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. p1: 3 ads, nearly all news; two masthead ears recorded as the paper's own ads (judgement call), one possible reading notice (Perot & Bissell). p2: 13 ads; top margin torn so page number not visible, date in running head matches. Fetcher remapped image ids (0266 vs params 0267), as in"
-  },
-  {
-   "task_id": "AP_sn85042354_19051002e1_p01",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T03:17:58.553819+00:00",
-   "done_at": "2026-12-06T03:23:00.651147+00:00",
-   "items": 48,
-   "tokens": 326894,
-   "usage": "",
-   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read by collaborator. p1: 9 ads, 5 doubtful (stock table, want-ads pointer box, 3 possible puffs). p2: 39 ads; doubtful a007, a010/a011, a022 (see page_notes). Fetcher resolved image ids 0335/0336 vs params 0336/0337; printed page numbers confirmed correct."
   }
  ],
  "released": [
