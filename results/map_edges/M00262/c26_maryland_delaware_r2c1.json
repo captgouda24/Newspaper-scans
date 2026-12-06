@@ -1,0 +1,177 @@
+{
+ "tile_id": "c26_maryland_delaware_r2c1",
+ "map_id": "clason1926_maryland_delaware",
+ "model": "claude-opus",
+ "reading": "Legend shows only Paved Roads (solid heavy line -> paved), Macadam & Gravel (dashed/checkered line -> graveled) and Other Thoroughfares (double thin line -> other_thoroughfare); concrete, hard_surfaced and improved do not appear in this legend. Single thin lines (e.g. North Branch-Oldtown-Paw Paw, Vale Summit-Cresaptown) are not legend road classes and were omitted. Slanesville and Capon Sprs. roads end at unnamed junctions and were omitted.",
+ "places": [
+  "Vale Summit",
+  "Midland",
+  "Lonaconing",
+  "Barton",
+  "Cresaptown",
+  "Rawlings",
+  "Western Port",
+  "Bloomington",
+  "Piedmont",
+  "Keyser",
+  "Vindex",
+  "Kitzmillersville",
+  "Blaine",
+  "Elk Garden",
+  "Newcreek",
+  "North Branch",
+  "Oldtown",
+  "Paw Paw",
+  "Springfield",
+  "Slanesville",
+  "Romney",
+  "Junction",
+  "Hartmonsville",
+  "Mt. Storm",
+  "Maysville",
+  "Augusta",
+  "Capon Branch",
+  "Capon Sprs."
+ ],
+ "edges": [
+  {
+   "a": "Midland",
+   "b": "Lonaconing",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lonaconing",
+   "b": "Barton",
+   "miles": 3,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Barton",
+   "b": "Western Port",
+   "miles": 4,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Piedmont",
+   "b": "Keyser",
+   "miles": 5,
+   "surface": "graveled",
+   "route_marker": "46",
+   "confidence": "high"
+  },
+  {
+   "a": "Keyser",
+   "b": "Rawlings",
+   "miles": 10,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rawlings",
+   "b": "Cresaptown",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cresaptown",
+   "b": "Springfield",
+   "miles": 18,
+   "surface": "graveled",
+   "route_marker": "54",
+   "confidence": "high"
+  },
+  {
+   "a": "Springfield",
+   "b": "Romney",
+   "miles": 9,
+   "surface": "other_thoroughfare",
+   "route_marker": "54",
+   "confidence": "low",
+   "note": "Mileage '9' printed near Romney end; partly obscured by the 'R' of the state lettering."
+  },
+  {
+   "a": "Keyser",
+   "b": "Newcreek",
+   "miles": 6,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Newcreek",
+   "b": "Junction",
+   "miles": 11,
+   "surface": "graveled",
+   "route_marker": "1",
+   "confidence": "high"
+  },
+  {
+   "a": "Newcreek",
+   "b": "Hartmonsville",
+   "miles": 10,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Elk Garden",
+   "b": "Hartmonsville",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": "45",
+   "confidence": "low",
+   "note": "Kitzmillersville/Blaine/Elk Garden circles are clustered; assignment of the route 45 endpoint to Elk Garden is uncertain."
+  },
+  {
+   "a": "Hartmonsville",
+   "b": "Mt. Storm",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Storm",
+   "b": "Maysville",
+   "miles": 10,
+   "surface": "other_thoroughfare",
+   "route_marker": "44",
+   "confidence": "high"
+  },
+  {
+   "a": "Romney",
+   "b": "Junction",
+   "miles": 6,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Romney",
+   "b": "Augusta",
+   "miles": 9,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Augusta",
+   "b": "Capon Branch",
+   "miles": 14,
+   "surface": "mixed",
+   "route_marker": "1",
+   "confidence": "high",
+   "note": "Graveled (macadam & gravel) from Augusta for about half the segment, then other thoroughfare (double line) to Capon Branch."
+  }
+ ]
+}

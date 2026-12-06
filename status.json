@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T21:05:30.807792+00:00",
+ "generated": "2026-12-06T21:07:06.074172+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,9 +29,9 @@
    "ready": 162,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 23
+   "done": 24
   },
   "market_tables": {
    "ready": 2642187,
@@ -111,7 +111,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -243,7 +243,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -319,7 +319,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -399,7 +399,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -475,31 +475,31 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 25,
-   "items": 12398,
-   "last": "2026-12-06T21:05:30.256792+00:00",
-   "open": 5,
+   "done": 26,
+   "items": 12415,
+   "last": "2026-12-06T21:07:03.287673+00:00",
+   "open": 4,
    "by_type": {
     "map_edges": {
-     "tasks": 20,
-     "items": 469
+     "tasks": 21,
+     "items": 486
     },
     "dun_refbook_pages": {
      "tasks": 5,
      "items": 11929
     }
    },
-   "done_24h": 25,
-   "done_7d": 25,
+   "done_24h": 26,
+   "done_7d": 26,
    "first": "2026-12-06T19:21:53.046870+00:00",
    "limits": {
-    "at": "2026-12-06T21:05:07.172163+00:00",
+    "at": "2026-12-06T21:07:05.428811+00:00",
     "five_hour": {
-     "used_pct": 33.0,
+     "used_pct": 34.0,
      "resets_at": "2026-12-06T23:00:00+00:00"
     },
     "seven_day": {
-     "used_pct": 84.0,
+     "used_pct": 85.0,
      "resets_at": "2026-12-07T11:00:00+00:00"
     }
    }
@@ -545,7 +545,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 28,
+    "issues_complete": 37,
     "market_reports": 69,
     "quotes": 763
    },
@@ -580,7 +580,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 93,
+    "issues_complete": 84,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -994,13 +994,6 @@
    "stale": false
   },
   {
-   "task_id": "M00262",
-   "type": "map_edges",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-06T21:05:22.191433+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720207e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -1079,6 +1072,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "M00262",
+   "type": "map_edges",
+   "who": "Lorenzo Ruffino",
+   "claimed_at": "2026-12-06T21:05:22.191433+00:00",
+   "done_at": "2026-12-06T21:07:03.287673+00:00",
+   "items": 17,
+   "tokens": 29973,
+   "usage": "",
+   "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 17 edges, 2 low confidence, schema ok.  Did not run run_shard.py finish (it edits the manifest for pushing to claude/maps); submitted via queue.py only. Legend shows only Paved, Graveled, Other thoroughfares."
+  },
   {
    "task_id": "M00248",
    "type": "map_edges",
@@ -1617,17 +1621,6 @@
    "tokens": 322884,
    "usage": "42% \u2192 44%",
    "notes": "usage 42%->44% (reading includes part of next task's workers); budget: until usage 80%; model Opus 5.5 low effort, scan-worker per page side; spot-check 10/10; 4 F| lines had an extra empty field, removed (no readings changed); all 4 pages are CHICAGO (verified on overviews: running heads Ste-CHICAGO..CHICAGO-Way, only alphabet-letter dividers), so 31 crop first lines written as ? or (continued fr"
-  },
-  {
-   "task_id": "MT_sn84026837_18730117e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:37:25.032218+00:00",
-   "done_at": "2026-12-06T18:40:24.755981+00:00",
-   "items": 16,
-   "tokens": 102733,
-   "usage": "",
-   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. Usage meter not visible. 2 reports/16 q on s04: McLear Financial and Commercial (5 blurred prices null; 5-20s 1867/1868 fraction placement ambiguous, partly) + 'Sale of Money' Penn Loan premium (borderline, noted). s02 coal prices in a news story excluded (noted). s01,s03 none."
   }
  ],
  "released": [

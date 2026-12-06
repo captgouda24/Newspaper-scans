@@ -1,0 +1,23 @@
+{
+ "task_id": "M00262",
+ "type": "map_edges",
+ "who": "Lorenzo Ruffino",
+ "claimed_at": "2026-12-06T21:05:22.191433+00:00",
+ "done_at": "2026-12-06T21:07:03.287673+00:00",
+ "session": "c5b326dd-5300-5632-845d-f050296ddcb3",
+ "main_commit": "c7ec743dc2bb0ae5814225dd3e46a3f33e2c7bc5",
+ "items": 17,
+ "tokens": 29973,
+ "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 17 edges, 2 low confidence, schema ok.  Did not run run_shard.py finish (it edits the manifest for pushing to claude/maps); submitted via queue.py only. Legend shows only Paved, Graveled, Other thoroughfares.",
+ "limits": {
+  "at": "2026-12-06T21:07:05.428811+00:00",
+  "five_hour": {
+   "used_pct": 34.0,
+   "resets_at": "2026-12-06T23:00:00+00:00"
+  },
+  "seven_day": {
+   "used_pct": 85.0,
+   "resets_at": "2026-12-07T11:00:00+00:00"
+  }
+ }
+}
