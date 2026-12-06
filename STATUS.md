@@ -10,7 +10,7 @@ Generated 2026-12-06 23:53 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2353911 | 0 | 0 | 12 | 0 | 30 |
+| market_local | 2353911 | 0 | 0 | 11 | 0 | 31 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,8 +19,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 12 | 29 | 24595 | 0 min ago | 0% | 52% | 2026-12-08 19:00 | 0 min ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 19 min ago |  | 86% | 2026-12-11 14:00 | 19 min ago |
+| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 11 | 30 | 24633 | 0 min ago | 0% | 52% | 2026-12-08 19:00 | 0 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 20 min ago |  | 86% | 2026-12-11 14:00 | 20 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 2.7 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 2.8 h ago | 35% | 85% | 2026-12-07 11:00 | 2.8 h ago |
 | Nathan Nguyen | 2026-12-06 23:33 |  | 0 | 100 | 4631 | 4.8 h ago | 81% | 24% | 2026-12-09 18:00 | 4.8 h ago |
@@ -53,7 +53,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn87076794_18700114e1 | market_local | Ame | 2026-12-06 23:07 | 46 min |
 | ML_sn84027239_18700112e1 | market_local | Ame | 2026-12-06 23:07 | 46 min |
 | ML_sn85038115_18700412e1 | market_local | Ame | 2026-12-06 23:07 | 46 min |
-| ML_sn82015486_18700414e1 | market_local | Ame | 2026-12-06 23:06 | 46 min |
 | ML_sn83035174_18700413e1 | market_local | Ame | 2026-12-06 23:06 | 47 min |
 | ML_sn84024207_18700113e1 | market_local | Ame | 2026-12-06 23:06 | 47 min |
 | ML_sn84027329_18700113e1 | market_local | Ame | 2026-12-06 23:06 | 47 min |
@@ -77,6 +76,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn82015486_18700414e1 | market_local | Ame | 2026-12-06 23:53 | 46 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; 3-col MARKETS table: White Cloud local, St. Joseph recorded local (n... |
 | ML_sn84028490_18700112e1 | market_local | Ame | 2026-12-06 23:53 | 46 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local report; 3 distant (Cincinnati, Chicago, Cleveland); usage 49... |
 | ML_sn85038121_18700120e1 | market_local | Ame | 2026-12-06 23:53 | 47 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local report; usage 49%->53% (batch of 17 read issues) |
 | ML_sn84024207_18700414e1 | market_local | Ame | 2026-12-06 23:53 | 46 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 3 distant (Cincinnati, Baltimore, NY); usage 49%->53% (batch of 17 r... |
@@ -101,7 +101,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83035216_18700115e1 | market_local | Claude (owner session) | 2026-12-06 23:29 | 1 min |  | 0 regions: nothing to read (feeder); owner live test of feeder |
 | ML_sn85026309_18700413e1 | market_local | Ame | 2026-12-06 23:18 | 11 min | 49% → 49% | 0 regions: nothing to read (prelocate_batch); budget: until queue empty/stop/usage low; usage 49%->49% (prelocate only, no model cost) |
 | ML_sn85038238_18700114e1 | market_local | Ame | 2026-12-06 23:18 | 11 min | 49% → 49% | 0 regions: nothing to read (prelocate_batch); budget: until queue empty/stop/usage low; usage 49%->49% (prelocate only, no model cost) |
-| ML_sn84027398_18700113e1 | market_local | Ame | 2026-12-06 23:16 | 10 min | 49% → 49% | 0 regions: nothing to read (prelocate_batch); budget: until queue empty/stop/usage low; usage 49%->49% (prelocate only, no model cost) |
 
 ## Recently released (latest 10)
 
