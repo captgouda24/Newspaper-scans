@@ -1,0 +1,9 @@
+ads with ALTO lines: 1856 of 1874; ads with at least one price line: 851 (46%)
+all ads: copy lines are 91% of characters, 92% of line area
+ads with prices: copy lines are 85% of characters, 87% of line area
+hand-checked pairs with ALTO lines: 32
+  tau 0.6: on 25 identical pairs, copy lines falsely 'changed' 34%, price lines 45%; pairs coming out fully identical 5/25
+  tau 0.7: on 25 identical pairs, copy lines falsely 'changed' 42%, price lines 45%; pairs coming out fully identical 5/25
+  tau 0.8: on 25 identical pairs, copy lines falsely 'changed' 58%, price lines 55%; pairs coming out fully identical 3/25
+reruns within 1 week(s), tau 0.7: 652 pairs: copy changed (and prices, or no price lines) 452 (69%), only copy changed 95 (15%), identical 77 (12%), only price lines changed 28 (4%); unchanged copy is 75% of the rerun ads' characters
+reruns within 8 week(s), tau 0.7: 289 pairs: copy changed (and prices, or no price lines) 192 (66%), only copy changed 50 (17%), identical 35 (12%), only price lines changed 12 (4%); unchanged copy is 77% of the rerun ads' characters

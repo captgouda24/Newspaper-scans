@@ -430,3 +430,53 @@ The misses are mostly patent-medicine testimonials written as news (Hood's, Elec
 - **`ad_kind` after transcription.** Classify from `full_text` with a small classifier trained on the pilot's labelled ads. This removes another judgement field from the image pass.
 - **Page priority.** Rank pages by ad density (NN or AS boxes) and market headings, so workers read the most productive pages first. This orders the work and never discards anything.
 - **Wire-report deduplication across papers** (section 6). Embeddings plus number checks would link the same Chicago or New York quotation printed in many papers on the same day.
+
+## 19. Reruns: copy the unchanged copy, transcribe only the price block? (2026-12-06; no new downloads)
+
+The question was whether there is a saving beyond linking reruns. For a rerun, the worker would copy the earlier transcription of the unchanged copy, verify it against the image, and transcribe only the price lines afresh. Records would still keep their full text and all items.
+
+Script: `scripts/embeddings/rerun_parts.py`; output: `output/embeddings/rerun/parts_summary.txt`. The data is the same 36 issues and 1,874 NN ad boxes. ALTO lines are assigned to an ad when their centre falls in its box.
+
+**1. How much of an ad is copy rather than prices.**
+- A price line is one with a $ or cents figure, a number with a unit, a % or a number range.
+- 46% of ads have at least one price line.
+- Copy (non-price lines) is **91% of characters and 92% of line area over all ads, and 85% of characters (87% of area) in ads that print prices.**
+- NN boxes are mostly display ads, so "all ads" here means mostly display ads.
+- The price block is small: about 15% of a priced ad's text.
+
+**2. Which part changes in a rerun.**
+- Line-by-line OCR comparison can't measure this. On the 25 hand-checked pairs judged identical from the images, 42% of copy lines and 45% of price lines come out "changed" at a difflib ratio of 0.7 (34–58% at 0.6–0.8). Only 5 of 25 identical pairs come out identical.
+- The cause is OCR reading the same plate differently, plus detector boxes that clip edge lines differently. The automatic counts (e.g. "69% copy changed") therefore measure OCR noise and are not reported as results.
+- **The hand check is the evidence.** Of 31 reruns:
+  - 25 are identical;
+  - 3 changed wording only (one added full stop, one new address line, one rearranged layout);
+  - 3 changed figures. Two are theatre programmes where dates and play titles changed too, so copy and figures together. The third is a bank statement, the one case where only the figures changed.
+- So **"only the price block changed" is rare (about 1 in 31)**. Identical is the common case (about 80%); copy changes are about 16%.
+
+**3. Cost.** Today's cost splits roughly as follows:
+- **input** (images entering the conversation, re-reading the conversation, instructions) about 65–75%. In test arm A: cache writes $0.68 plus cache reads $0.47 of $1.49;
+- **output** (full_text, items, and the model's reasoning) about 25–35% ($0.34 of $1.49).
+
+For a rerun handled by verify-and-copy:
+
+| Side | Saving | Why |
+|---|---|---|
+| Input | about 0–10% | The worker must still look at the whole ad at reading resolution to verify the copied text. The image cost stays, apart from perhaps a few zooms on copy that matched. |
+| Output | about 50–80% of that ad's output | Copy is 85–91% of the text and is written as a reference ("lines 1–N as in record X, verified") that a script expands. Items for unchanged price lines are copied too. The reasoning needed to verify remains. |
+| Per rerun ad | **about 12–28%** | 25–35% output share × 50–80% |
+| Per page, quarterly sample (reruns about 10% of ad area) | **about 1–3%** | |
+| Per page, weekly sample (reruns 35–45% of ad area) | **about 4–12%** | |
+
+- **Most of the saving is on output.** Input barely moves, because the worker still has to look at every pixel of the ad to verify it.
+- **Splitting copy from the price block adds little.** The price block is small, and when something changes it is usually the copy or the whole ad, not just the prices. "Link the rerun, verify everything, rewrite only what changed" gives nearly the same saving.
+- **The bigger lever is avoiding the look.** Skipping the visual check for reruns judged identical would need a reliable automatic identity test. OCR and the pixel diff both failed (section 18).
+
+**4. Practical catches:**
+- **Finding the earlier transcription.**
+  - A rerun index (NN/AS boxes plus embedding matches) must be built before tasks are handed out.
+  - Each task must carry the matched earlier record. That means a paper's issues have to be done in date order, which conflicts with many collaborators working in parallel: the earlier issue may not be done yet.
+  - Fallback: transcribe in full whenever the earlier record doesn't exist.
+- **Coverage.** NN finds 45% of ads and NN plus AS 66%. Classifieds, legal notices and reading notices have no boxes, so no rerun link. The worker's own inventory would have to be matched to the boxes.
+- **Moved or resized reruns.** The embedding match doesn't depend on page or position, so moved ads still match. Resized ads fail the size test unless their cosine is ≥ 0.9; then they are treated as new, which is safe.
+- **Rubber-stamping.** A worker may approve copied text without reading it. Hidden duplicates on rerun ads, transcribed fresh by another worker, would measure this.
+- **Verdict.** Worth doing only alongside denser sampling. Under the current 4-issues-a-year design it saves about 1–3% of a page and adds a dependency to the queue.
