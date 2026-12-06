@@ -7,22 +7,23 @@ This guide is for collaborators who give some of their weekly Claude usage to th
 2. In Claude, connect GitHub (claude.ai Settings → Connectors) so your cloud sessions can push to the repo.
 3. Your cloud environment needs network access to `www.loc.gov`, `tile.loc.gov` and `huggingface.co`. The setup check below tests this. If it fails, add those hosts to your environment's allowed hosts.
 
-## What is open now (2026-12-06)
-The owner set the order: **Dun Reference Books first, then local market reports, then newspaper ads.** `claim` follows it automatically.
-1. **Dun Reference Books (`dun_refbook_pages`)**: the priority. Transcribe every business line (town, firm, line of business, capital and credit ratings) from the Dun ratings books, one edition a year for 1900–1924: 16,503 tasks of 2 scan images each. Before your first Dun task, pass the Dun calibration test ("Testing" below). Each task's params include a `setup` command that fetches the instructions (`work/types/dun_refbook_pages.md`); run it first. Use Opus at **low** effort, one worker subagent per column, and work batches in parallel.
-2. **Local market reports (`market_tables`)**: next. One task is one newspaper issue: find every market report (grain, produce, live stock, money and so on) and transcribe each in full, following `work/types/market_tables.md`. Every issue of every paper in Chronicling America, 1850–1922, Wilmington first. Opens after a short pilot.
-3. **Newspaper ads, whole pages (`ads_page`)**: lowest priority now, still open. Two pages of one issue per task, every ad, following `work/types/ads_page.md`; the full list of 18.4 million pages stays, Wilmington first. Claim them with `--type ads_page` if you prefer them.
+## What is open now (2026-12-06, evening)
+The owner set the order: **local market prices first, then Dun Reference Books, then newspaper ads.** `claim` follows it automatically.
+1. **Local market prices (`market_local`)**: the top priority. One task is one issue of a small-town paper (Kansas, Nebraska, Iowa, Ohio, Michigan; 1870–1922): find the local market report, if any ("Local Markets", "Corrected weekly by...") and transcribe its prices. Distant city markets (Chicago and the like) are noted, not transcribed. Follow `work/types/market_local.md`. No calibration test needed. These tasks are cheap and mostly need no images, so **claim 20 at a time** and run every worker at once.
+2. **Dun Reference Books (`dun_refbook_pages`)**: next. Transcribe every business line from the Dun ratings books, one edition a year for 1900–1924. Pass the Dun calibration test ("Testing" below) before your first Dun task; each task's params include a `setup` command to run first. Opus at **low** effort.
+3. **Newspaper ads, whole pages (`ads_page`)**: lowest priority, still open (`--type ads_page`), following `work/types/ads_page.md`.
+The old all-markets type (`market_tables`, wire-service markets included) is held.
 
 ## What the session does (for Claude)
 0. **First, before anything else, ask the human how much of their usage to spend**, and wait for the answer. Ask in one short message, with these choices:
    - **A little:** one task, then stop (good for a first try).
-   - **A set amount:** a number of tasks, or until a time they name.
+   - **A set amount:** a share of their usage meter (for example "10% of my allowance"), or until a time they name. Count budgets in usage, not tasks: task types differ in cost a hundredfold (a local-market issue often costs nothing; a Dun task costs much more), so "3 tasks" may use no measurable usage at all.
    - **This session's allowance:** keep going until the 5-hour usage limit is reached, then stop.
    - **As much as they can spare:** keep going until the limit, and also help them set up the hourly scheduled run (see "Keep it running while you're away") so work resumes after each reset. Ask whether to cap it at a number of tasks per day.
-   Also ask them to read off their usage meter (Claude settings, Usage) now, so you can note it. Repeat their choice back in one line, stick to it, and write it in the `--notes` of each task (e.g. "budget: 3 tasks"). If they don't answer, do one task and stop. Never spend more than they chose; if you're unsure whether another task fits, stop and ask.
+   Also ask them to read off their usage meter (Claude settings, Usage) now, so you can note it. Repeat their choice back in one line, stick to it, and write it in the `--notes` of each task (e.g. "budget: 10% of usage, meter 49% at start"). If they don't answer, do one task and stop. Never spend more than they chose; if you're unsure whether another task fits, stop and ask.
 1. Clone `captgouda24/Newspaper-scans` (branch `main`) and read this file.
 2. Run `python3 scripts/queue.py check --who "<collaborator name>"`. If it doesn't print `SETUP OK`, tell the human which lines failed and stop.
-3. Run `python3 scripts/queue.py claim --who "<collaborator name>" --batch 5`. **Work in parallel: claim 5 tasks at once** (10 newspaper pages) and work them all at the same time, as described in "Work in parallel" below. Use `--batch 1` only for a one-task trial or when fewer tasks are left in the human's budget.
+3. Run `python3 scripts/queue.py claim --who "<collaborator name>" --batch 20 > /tmp/claim.json` for local markets (the top priority; then follow `work/types/market_local.md`, which pre-locates the whole batch in one command), or `--batch 5` for Dun and ads tasks. **Work in parallel:** work every task of the batch at the same time, as described in "Work in parallel" below. Use `--batch 1` only for a one-task trial.
    - If it prints `CALIBRATION NEEDED` for a task type, calibrate first (see "Testing" below), then claim again.
    - If it prints `NO WORK OPEN`, tell the human and stop. That is normal: bulk work opens only after the pilot has been validated.
    - Otherwise it prints JSON `{"tasks": [...]}`; each entry has the task id, its parameters, the instruction file to follow (`work/types/<type>.md`) and the results folder name.
@@ -44,7 +45,7 @@ A session stops when it hits the 5-hour usage limit, and nothing restarts it whe
 ```
 I'm a collaborator on the Newspaper-scans project. My name is YOUR NAME. This is an unattended scheduled run: nobody is watching, so don't ask questions; decide sensibly and note doubts in the task notes.
 1. Read COLLABORATE.md in this repository and follow it, with two differences:
-   - Claim with: python3 scripts/queue.py claim --who "YOUR NAME" --unattended --batch 5 --daily-limit TASKS_PER_DAY
+   - Claim with: python3 scripts/queue.py claim --who "YOUR NAME" --unattended --batch 20 --daily-limit TASKS_PER_DAY
      If it prints DAILY LIMIT REACHED, stop immediately: I've used the amount I set for today.
      If it prints BUSY, another run of mine is still working: stop immediately and do nothing else.
      If it prints "resumed", continue that task: files saved earlier are restored in its workdir/out; do only the pages that aren't finished.
@@ -82,7 +83,7 @@ Don't claim real tasks with a model until its row says it is cleared for that ta
 
 ## Work in parallel (the biggest speed-up)
 A finished two-page task has been taking 3–15 minutes of wall-clock time and only about 1% of a 5-hour usage allowance. Working one task at a time, a session runs out of hours long before it runs out of usage. So keep many workers busy at once:
-- **Claim a batch:** `claim --batch 5` (5 tasks, 10 pages). In unattended runs `--unattended --batch 5` first resumes all your unfinished tasks, then tops up with new ones.
+- **Claim a batch:** `claim --batch 20` for local markets, `claim --batch 5` for Dun and ads. In unattended runs `--unattended --batch 5` first resumes all your unfinished tasks, then tops up with new ones.
 - **Fetch all the pages** of the batch, one task after another (`fetch_page_tiles.py` for each task's params; keep to one fetch at a time, so the Library of Congress servers see about one request a second from you). Start workers for a task as soon as its fetch finishes; don't wait for the whole batch.
 - **Start every worker as a `scan-worker`** (`subagent_type: "scan-worker"` in the Agent call). The type is defined in `.claude/agents/scan-worker.md` and carries only the Read, Write and Bash tools. A general-purpose worker carries about 60k tokens of tool definitions it never uses and re-reads them on every turn; a scan-worker carries about 7k. Tested 2026-12-06 (`output/lean_worker_test/` on branch `claude/lean-worker`): a Dun page side cost 31% less with the same accuracy, and on ads the saving is about $0.50 per page. If the Agent tool says the type is not found, your session started before the file existed or outside the repo: start a new session from the repo folder. Use `general-purpose` only if that is impossible, and say so in your task notes.
 - **One worker subagent per page, all at once.** Start them with parallel Agent calls in a single turn: 10 pages means 10 workers running together. Each worker gets the instruction file, its page folder and its output folder, writes its files, and replies in one line. If a page is dense (many ads, classified columns), split it: one worker per group of columns.
