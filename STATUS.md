@@ -10,7 +10,7 @@ Generated 2026-12-06 22:41 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 23314 | 0 | 0 | 1 | 0 | 1 |
+| market_local | 23313 | 0 | 0 | 2 | 0 | 1 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-06 22:41 | dun_refbook_pages: pass | 1 | 18 | 24511 | 0 min ago | 21% | 46% | 2026-12-08 19:00 | 3.9 h ago |
+| Ame | 2026-12-06 22:41 | dun_refbook_pages: pass | 2 | 18 | 24511 | 0 min ago | 21% | 46% | 2026-12-08 19:00 | 3.9 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 3 | 4761 | 1 min ago |  | 86% | 2026-12-11 14:00 | 1 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 90 min ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 93 min ago | 35% | 85% | 2026-12-07 11:00 | 93 min ago |
@@ -35,7 +35,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 25.8 h ago |  |  |  |  |
 | Claude pilot L |  |  | 0 | 1 | 25 | 28.0 h ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 28.3 h ago |  |  |  |  |
-| Claude pilot E |  |  | 0 | 4 | 100 | 28.3 h ago |  |  |  |  |
+| Claude pilot E |  |  | 0 | 4 | 100 | 28.4 h ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 28.4 h ago |  |  |  |  |
 | Claude pilot G |  |  | 0 | 2 | 50 | 28.4 h ago |  |  |  |  |
 | Claude pilot J |  |  | 0 | 1 | 25 | 28.4 h ago |  |  |  |  |
@@ -43,13 +43,14 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot C |  |  | 0 | 2 | 50 | 28.5 h ago |  |  |  |  |
 | Claude pilot F |  |  | 0 | 2 | 50 | 28.6 h ago |  |  |  |  |
 | Claude pilot D |  |  | 0 | 2 | 50 | 28.6 h ago |  |  |  |  |
-| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 28.9 h ago |  |  |  |  |
+| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 29.0 h ago |  |  |  |  |
 | Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 29.3 h ago |  |  |  |  |
 
 ## In progress
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| ML_sn84027183_18700113e1 | market_local | Ame | 2026-12-06 22:41 | 0 min |
 | ML_sn84027186_18700114e1 | market_local | Ame | 2026-12-06 22:41 | 0 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 15.6 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 15.6 h |
