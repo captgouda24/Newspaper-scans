@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T02:26:10.524115+00:00",
+ "generated": "2026-12-06T02:29:05.924378+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -26,40 +26,35 @@
    "done": 1
   }
  },
+ "issues": {
+  "issues": 1,
+  "pages": 2,
+  "counted_types": [
+   "ads_page",
+   "market_tables"
+  ]
+ },
+ "dun": {
+  "images_total": 31993,
+  "images_done": 26,
+  "editions": 53,
+  "printed_pages_per_image": 2
+ },
  "people": [
   {
-   "who": "Jack Whitcomb",
-   "checked": "2026-12-05T22:48:36.972645+00:00",
-   "calib": [
-    "dun_refbook_pages: pass"
-   ],
-   "done": 6,
-   "items": 11721,
-   "last": "2026-12-05T23:00:35.500330+00:00",
-   "open": 0
-  },
-  {
-   "who": "Claude pilot B",
-   "checked": "2026-12-05T17:10:22.965838+00:00",
-   "calib": [],
-   "done": 1,
-   "items": 25,
-   "last": "2026-12-05T17:44:15.720955+00:00",
-   "open": 0
-  },
-  {
-   "who": "Claude (owner session)",
-   "checked": "2026-12-05T20:34:15.408125+00:00",
-   "calib": [
-    "dun_refbook_pages: pass"
-   ],
-   "done": 2,
-   "items": 4761,
-   "last": "2026-12-05T20:41:38.116523+00:00",
-   "open": 0
-  },
-  {
    "who": "Ame",
+   "units": {
+    "issues_touched": 1,
+    "pages": 2,
+    "ads": 22,
+    "items": 36,
+    "priced_items": 9,
+    "dun_pages": 4,
+    "dun_lines": 5921,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
    "checked": "2026-12-05T21:39:32.387332+00:00",
    "calib": [
     "dun_refbook_pages: pass"
@@ -67,10 +62,191 @@
    "done": 3,
    "items": 5943,
    "last": "2026-12-06T02:26:10.090018+00:00",
-   "open": 0
+   "open": 0,
+   "by_type": {
+    "dun_refbook_pages": {
+     "tasks": 2,
+     "items": 5921
+    },
+    "ads_page": {
+     "tasks": 1,
+     "items": 22
+    }
+   },
+   "done_24h": 3,
+   "done_7d": 3,
+   "first": "2026-12-05T21:42:58.801741+00:00"
+  },
+  {
+   "who": "Jack Whitcomb",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 12,
+    "dun_lines": 11721,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-05T22:48:36.972645+00:00",
+   "calib": [
+    "dun_refbook_pages: pass"
+   ],
+   "done": 6,
+   "items": 11721,
+   "last": "2026-12-05T23:00:35.500330+00:00",
+   "open": 0,
+   "by_type": {
+    "dun_refbook_pages": {
+     "tasks": 6,
+     "items": 11721
+    }
+   },
+   "done_24h": 6,
+   "done_7d": 6,
+   "first": "2026-12-05T18:39:55.516039+00:00"
+  },
+  {
+   "who": "Claude pilot B",
+   "units": {
+    "issues_touched": 25,
+    "pages": 25,
+    "ads": 25,
+    "items": 195,
+    "priced_items": 155,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-05T17:10:22.965838+00:00",
+   "calib": [],
+   "done": 1,
+   "items": 25,
+   "last": "2026-12-05T17:44:15.720955+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 1,
+     "items": 25
+    }
+   },
+   "done_24h": 1,
+   "done_7d": 1,
+   "first": "2026-12-05T17:39:29.062013+00:00"
+  },
+  {
+   "who": "Claude pilot A",
+   "units": {
+    "issues_touched": 25,
+    "pages": 25,
+    "ads": 25,
+    "items": 166,
+    "priced_items": 77,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-05T17:10:22.544331+00:00",
+   "calib": [],
+   "done": 1,
+   "items": 25,
+   "last": "2026-12-05T17:25:45.057022+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 1,
+     "items": 25
+    }
+   },
+   "done_24h": 1,
+   "done_7d": 1,
+   "first": "2026-12-05T17:20:20.280361+00:00"
+  },
+  {
+   "who": "Patrick Zhao",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 4,
+    "dun_lines": 5933,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-06T02:29:05.571877+00:00",
+   "calib": [
+    "dun_refbook_pages: pass"
+   ],
+   "done": 2,
+   "items": 5933,
+   "last": "2026-12-06T02:25:18.516160+00:00",
+   "open": 1,
+   "by_type": {
+    "dun_refbook_pages": {
+     "tasks": 2,
+     "items": 5933
+    }
+   },
+   "done_24h": 2,
+   "done_7d": 2,
+   "first": "2026-12-05T22:54:20.921203+00:00"
+  },
+  {
+   "who": "Claude (owner session)",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 4,
+    "dun_lines": 4761,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "2026-12-05T20:34:15.408125+00:00",
+   "calib": [
+    "dun_refbook_pages: pass"
+   ],
+   "done": 2,
+   "items": 4761,
+   "last": "2026-12-05T20:41:38.116523+00:00",
+   "open": 0,
+   "by_type": {
+    "dun_refbook_pages": {
+     "tasks": 2,
+     "items": 4761
+    }
+   },
+   "done_24h": 2,
+   "done_7d": 2,
+   "first": "2026-12-05T17:12:52.104091+00:00"
   },
   {
    "who": "Claude worker A",
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 2,
+    "dun_lines": 2859,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
    "checked": "2026-12-05T20:42:19.983446+00:00",
    "calib": [
     "dun_refbook_pages: pass"
@@ -78,117 +254,316 @@
    "done": 1,
    "items": 2859,
    "last": "2026-12-05T20:55:44.275138+00:00",
-   "open": 0
-  },
-  {
-   "who": "Patrick Zhao",
-   "checked": "2026-12-05T22:51:55.947788+00:00",
-   "calib": [
-    "dun_refbook_pages: pass"
-   ],
-   "done": 2,
-   "items": 5933,
-   "last": "2026-12-06T02:25:18.516160+00:00",
-   "open": 1
-  },
-  {
-   "who": "Claude pilot A",
-   "checked": "2026-12-05T17:10:22.544331+00:00",
-   "calib": [],
-   "done": 1,
-   "items": 25,
-   "last": "2026-12-05T17:25:45.057022+00:00",
-   "open": 0
-  },
-  {
-   "who": "Claude pilot D",
-   "checked": "",
-   "calib": [],
-   "done": 2,
-   "items": 50,
-   "last": "2026-12-05T18:02:34.377855+00:00",
-   "open": 0
-  },
-  {
-   "who": "Claude pilot I",
-   "checked": "",
-   "calib": [],
-   "done": 1,
-   "items": 25,
-   "last": "2026-12-05T18:18:47.115161+00:00",
-   "open": 0
-  },
-  {
-   "who": "Claude pilot E",
-   "checked": "",
-   "calib": [],
-   "done": 4,
-   "items": 100,
-   "last": "2026-12-05T18:20:18.162786+00:00",
-   "open": 0
-  },
-  {
-   "who": "Claude pilot F",
-   "checked": "",
-   "calib": [],
-   "done": 2,
-   "items": 50,
-   "last": "2026-12-05T18:02:52.938815+00:00",
-   "open": 0
+   "open": 0,
+   "by_type": {
+    "dun_refbook_pages": {
+     "tasks": 1,
+     "items": 2859
+    }
+   },
+   "done_24h": 1,
+   "done_7d": 1,
+   "first": "2026-12-05T20:45:10.077866+00:00"
   },
   {
    "who": "Claude pilot J",
+   "units": {
+    "issues_touched": 25,
+    "pages": 25,
+    "ads": 25,
+    "items": 202,
+    "priced_items": 156,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
    "checked": "",
    "calib": [],
    "done": 1,
    "items": 25,
    "last": "2026-12-05T18:18:55.195944+00:00",
-   "open": 0
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 1,
+     "items": 25
+    }
+   },
+   "done_24h": 1,
+   "done_7d": 1,
+   "first": "2026-12-05T18:11:11.651277+00:00"
   },
   {
-   "who": "Claude pilot G",
+   "who": "Claude pilot E",
+   "units": {
+    "issues_touched": 99,
+    "pages": 100,
+    "ads": 100,
+    "items": 795,
+    "priced_items": 584,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "",
+   "calib": [],
+   "done": 4,
+   "items": 100,
+   "last": "2026-12-05T18:20:18.162786+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 4,
+     "items": 100
+    }
+   },
+   "done_24h": 4,
+   "done_7d": 4,
+   "first": "2026-12-05T17:46:29.788817+00:00"
+  },
+  {
+   "who": "Claude pilot F",
+   "units": {
+    "issues_touched": 50,
+    "pages": 50,
+    "ads": 50,
+    "items": 647,
+    "priced_items": 420,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
    "checked": "",
    "calib": [],
    "done": 2,
    "items": 50,
-   "last": "2026-12-05T18:19:14.209922+00:00",
-   "open": 0
-  },
-  {
-   "who": "Claude pilot H",
-   "checked": "",
-   "calib": [],
-   "done": 2,
-   "items": 50,
-   "last": "2026-12-05T18:20:07.447072+00:00",
-   "open": 0
-  },
-  {
-   "who": "Claude pilot C",
-   "checked": "",
-   "calib": [],
-   "done": 2,
-   "items": 50,
-   "last": "2026-12-05T18:10:26.655447+00:00",
-   "open": 0
-  },
-  {
-   "who": "Claude pilot K",
-   "checked": "",
-   "calib": [],
-   "done": 1,
-   "items": 25,
-   "last": "2026-12-05T18:26:04.946246+00:00",
-   "open": 0
+   "last": "2026-12-05T18:02:52.938815+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 2,
+     "items": 50
+    }
+   },
+   "done_24h": 2,
+   "done_7d": 2,
+   "first": "2026-12-05T17:46:30.009765+00:00"
   },
   {
    "who": "Claude pilot L",
+   "units": {
+    "issues_touched": 25,
+    "pages": 25,
+    "ads": 25,
+    "items": 428,
+    "priced_items": 344,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
    "checked": "",
    "calib": [],
    "done": 1,
    "items": 25,
    "last": "2026-12-05T18:38:50.565515+00:00",
-   "open": 0
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 1,
+     "items": 25
+    }
+   },
+   "done_24h": 1,
+   "done_7d": 1,
+   "first": "2026-12-05T18:26:55.162309+00:00"
+  },
+  {
+   "who": "Claude pilot G",
+   "units": {
+    "issues_touched": 48,
+    "pages": 50,
+    "ads": 50,
+    "items": 420,
+    "priced_items": 201,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "",
+   "calib": [],
+   "done": 2,
+   "items": 50,
+   "last": "2026-12-05T18:19:14.209922+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 2,
+     "items": 50
+    }
+   },
+   "done_24h": 2,
+   "done_7d": 2,
+   "first": "2026-12-05T18:03:48.390823+00:00"
+  },
+  {
+   "who": "Claude pilot H",
+   "units": {
+    "issues_touched": 49,
+    "pages": 50,
+    "ads": 50,
+    "items": 357,
+    "priced_items": 298,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "",
+   "calib": [],
+   "done": 2,
+   "items": 50,
+   "last": "2026-12-05T18:20:07.447072+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 2,
+     "items": 50
+    }
+   },
+   "done_24h": 2,
+   "done_7d": 2,
+   "first": "2026-12-05T18:03:48.611829+00:00"
+  },
+  {
+   "who": "Claude pilot I",
+   "units": {
+    "issues_touched": 24,
+    "pages": 25,
+    "ads": 25,
+    "items": 300,
+    "priced_items": 199,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "",
+   "calib": [],
+   "done": 1,
+   "items": 25,
+   "last": "2026-12-05T18:18:47.115161+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 1,
+     "items": 25
+    }
+   },
+   "done_24h": 1,
+   "done_7d": 1,
+   "first": "2026-12-05T18:09:23.007997+00:00"
+  },
+  {
+   "who": "Claude pilot C",
+   "units": {
+    "issues_touched": 50,
+    "pages": 50,
+    "ads": 50,
+    "items": 851,
+    "priced_items": 736,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "",
+   "calib": [],
+   "done": 2,
+   "items": 50,
+   "last": "2026-12-05T18:10:26.655447+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 2,
+     "items": 50
+    }
+   },
+   "done_24h": 2,
+   "done_7d": 2,
+   "first": "2026-12-05T17:46:29.682888+00:00"
+  },
+  {
+   "who": "Claude pilot K",
+   "units": {
+    "issues_touched": 25,
+    "pages": 25,
+    "ads": 25,
+    "items": 151,
+    "priced_items": 61,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "",
+   "calib": [],
+   "done": 1,
+   "items": 25,
+   "last": "2026-12-05T18:26:04.946246+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 1,
+     "items": 25
+    }
+   },
+   "done_24h": 1,
+   "done_7d": 1,
+   "first": "2026-12-05T18:19:34.550898+00:00"
+  },
+  {
+   "who": "Claude pilot D",
+   "units": {
+    "issues_touched": 50,
+    "pages": 50,
+    "ads": 50,
+    "items": 496,
+    "priced_items": 412,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
+   "checked": "",
+   "calib": [],
+   "done": 2,
+   "items": 50,
+   "last": "2026-12-05T18:02:34.377855+00:00",
+   "open": 0,
+   "by_type": {
+    "ads_transcribe": {
+     "tasks": 2,
+     "items": 50
+    }
+   },
+   "done_24h": 2,
+   "done_7d": 2,
+   "first": "2026-12-05T17:46:29.838354+00:00"
   }
  ],
  "in_progress": [
@@ -208,6 +583,7 @@
    "claimed_at": "2026-12-06T02:21:57.785773+00:00",
    "done_at": "2026-12-06T02:26:10.090018+00:00",
    "items": 22,
+   "tokens": null,
    "usage": "",
    "notes": "model claude-opus-5-5; one subagent per page. ads_page has no calibration set yet, so none was done. s01: 11 ads, column counts agree, a003 (store opening day) flagged as possible reading notice; Easter tour fares recorded as rates, re-checked at zoom. s02: 11 ads, column counts agree, left page edge trimmed (col 1 filler cut_off). Validator: 0 errors, 0 warnings. Usage: user reports weekly 4%->17"
   },
@@ -218,6 +594,7 @@
    "claimed_at": "2026-12-05T23:05:32.226851+00:00",
    "done_at": "2026-12-05T23:14:54.259086+00:00",
    "items": 3076,
+   "tokens": null,
    "usage": "",
    "notes": "Model: Claude Opus 5.5 (coordinator + 20 column subagents). 0 hard errors, 0 short segments; spot-check 10/10. Whole task is within CHICAGO (all 20 columns), so town attribution is consistent. 209 X notes, mostly margin symbols not in the list (checkered square, single heavy vertical bar, slanted stroke, starburst) mapped to nearest symbol. Usage meter not visible to session."
   },
@@ -228,6 +605,7 @@
    "claimed_at": "2026-12-05T22:54:20.921203+00:00",
    "done_at": "2026-12-05T23:05:23.864902+00:00",
    "items": 2857,
+   "tokens": null,
    "usage": "",
    "notes": "Model: Claude Opus 5.5 (coordinator + column subagents). 0 hard errors; spot-check 10/10. Image 300 L c1-c2 reused verbatim from my calibration run (byte-identical crops; that transcription scored 99.6%). TOWN ATTRIBUTION FIX: column workers wrote T|?|cont at column tops and missed full-width headings, so build_rows' ? heuristics mislabeled ~600 rows (e.g. Davenport firms as DARBYVILLE, top of 299"
   },
@@ -238,6 +616,7 @@
    "claimed_at": "2026-12-05T22:48:45.436680+00:00",
    "done_at": "2026-12-05T23:00:35.500330+00:00",
    "items": 2963,
+   "tokens": null,
    "usage": "",
    "notes": "model claude-opus-5-5 (session effort setting: medium); coordinator + 20 column subagents. Calibration re-run this session: pass (recall .993, firm .989, cap .989, credit .993). Crop grid misaligned with printed columns on both images (crops.py boxes shifted ~150-420px; columns split at rules on 303 R and 304 L/R); workers transcribed true printed columns from wider full-res IIIF regions; adjacent"
   },
@@ -248,6 +627,7 @@
    "claimed_at": "2026-12-05T19:15:39.554974+00:00",
    "done_at": "2026-12-05T22:40:33.631813+00:00",
    "items": 3004,
+   "tokens": null,
    "usage": "",
    "notes": "Images 311+312, 60 crops, 136 towns, 3004 rows, 0 hard errors after fix. Read at full resolution. 43 X notes: odd/unexpected margin marks transcribed as seen (e.g. \u25cf on harness/blacksmith, T on harness, C on jewelry, \u2713 on shoemaker, \u25b2 on G.S/clothing), open inverted-V 'varieties' marks written as \u25b2, blurred initials. Roberts M. T. (Northboro) capital letter illegible so rating left blank (credit 3"
   },
@@ -258,6 +638,7 @@
    "claimed_at": "2026-12-05T21:53:21.352653+00:00",
    "done_at": "2026-12-05T22:02:57.053164+00:00",
    "items": 2954,
+   "tokens": null,
    "usage": "",
    "notes": "model claude-opus-5-5 (coordinator + 20 column subagents). spot-check 10/10. 0 hard errors after fix: 0306_R_c4_s1 Harrison & Soener K 2.5 -> K 3.5 (verified at full res). 1 line had an extra empty pipe field (Cushing Telephone Co credit-only 4 shifted into notes), fixed mechanically. No S| lines (all Iowa). 162 X notes, mostly margin symbols not in the list. Usage meter not visible from this sess"
   },
@@ -268,6 +649,7 @@
    "claimed_at": "2026-12-05T21:42:58.801741+00:00",
    "done_at": "2026-12-05T21:53:13.079631+00:00",
    "items": 2967,
+   "tokens": null,
    "usage": "",
    "notes": "model claude-opus-5-5 (coordinator + 20 column subagents). spot-check 10/10. 1 remaining hard error kept with X note: 0152_L_c4_s1 Astoria Telephone Exchange print shows K 3 (verified at full res). 16 lines had an extra empty pipe field, fixed mechanically (field shift only, no readings changed). Several X notes on margin symbols not in the list (L-like, stacked bars, tick bar, diagonal stroke). U"
   },
@@ -278,6 +660,7 @@
    "claimed_at": "2026-12-05T20:45:10.077866+00:00",
    "done_at": "2026-12-05T20:55:44.275138+00:00",
    "items": 2859,
+   "tokens": null,
    "usage": "",
    "notes": "0 hard errors; 120 X notes (mostly margin symbols not in list: slanted slash, lambda shape); spot-check 10/10; 20 column workers + 1 spot-check worker; usage meter not visible from this session"
   },
@@ -288,6 +671,7 @@
    "claimed_at": "2026-12-05T20:34:38.952232+00:00",
    "done_at": "2026-12-05T20:41:38.116523+00:00",
    "items": 1726,
+   "tokens": null,
    "usage": "",
    "notes": "First task done with the subagent-per-column workflow (20 workers + fix + spot-check workers). Spot-check 10/10. 1 remaining hard error is genuine: Young & Sweet printed K 2\u00bd (confirmed at full res, X note). Image 320 R page and lower L page are the Iowa bank directory: not transcribed (bank lines from some workers removed by coordinator). Left page of 319 has a continuation band (Waterloo) resolv"
   },
@@ -298,6 +682,7 @@
    "claimed_at": "2026-12-05T18:57:50.444048+00:00",
    "done_at": "2026-12-05T19:15:21.376420+00:00",
    "items": 2935,
+   "tokens": null,
    "usage": "",
    "notes": "Images 301-302 (Iowa: Denver..Des Moines F-Z, De Soto..Dows, Drakesville, Dublin, Dubuque A-R). 2935 rows, 44 towns, 0 hard errors, 0 short segments. Full-res halves read for every crop. Spot-check 10/10. 20 X notes: #-like crockery mark mapped to +; a few odd margin marks transcribed as seen (Kerr-Melin, Redman, Capretz, Dubuque Boat & Boiler, Langdon); blotted credit figures read as best guess ("
   },
@@ -308,6 +693,7 @@
    "claimed_at": "2026-12-05T18:41:11.063418+00:00",
    "done_at": "2026-12-05T18:57:12.141765+00:00",
    "items": 2819,
+   "tokens": null,
    "usage": "",
    "notes": "Jan 1910 Iowa, printed pp. 60-63 (Oskaloosa end through Rockwell City). All 60 crops transcribed from full-res IIIF halves. 2819 rows, 158 towns. 1 remaining hard error, documented with an X note: Tysver L. M. (Owlake) J 2\u00bd, credit figure blurred on film. 36 X notes, mostly unusual printed pairs (F 3\u00bd etc., kept as printed), faint names, and margin-symbol mapping: #-like double cross -> +, open in"
   },
@@ -318,6 +704,7 @@
    "claimed_at": "2026-12-05T18:40:30.292275+00:00",
    "done_at": "2026-12-05T18:41:04.389825+00:00",
    "items": 0,
+   "tokens": null,
    "usage": "",
    "notes": "No firm listings: images 323 and 324 are both IOWA BANKS AND BANKERS directory spreads (printed pp. 62-65). crops.py still produced 30 crops per image, all bank-directory text. Checked on overview and first crop. Suggest excluding bank-directory images from dun task generation."
   },
@@ -328,6 +715,7 @@
    "claimed_at": "2026-12-05T18:39:55.516039+00:00",
    "done_at": "2026-12-05T18:40:24.446171+00:00",
    "items": 0,
+   "tokens": null,
    "usage": "",
    "notes": "No firm listings in this task: img 149 = Idaho banks and bankers directory + Abstract of Collection Laws (L) and Illinois railroad maps (R); img 150 = two-page Illinois state map. crops.py made 30 crops for 149 (all non-listing text/maps) and 0 for 150. Checked on overview images."
   },
@@ -338,6 +726,7 @@
    "claimed_at": "2026-12-05T18:26:55.162309+00:00",
    "done_at": "2026-12-05T18:38:50.565515+00:00",
    "items": 25,
+   "tokens": null,
    "usage": "",
    "notes": "25 ads, 428 items (344 priced), 0 rates, no fetch failures (fetch_crops exited 1 despite 25/25 ok; no fetch_notes). Interpretations: 'at cost'/'below manufacturers cost'/'cut prices'/'way-down prices' -> unpriced with discount_text (H, not G); prices with no visible decimal point ('$1 25', worth '$1 00', '$3 50') -> null (K/J); damaged digits -> '?' null (Eckstein list 4 cases, Slaymaker '|?5c', M"
   },
@@ -348,6 +737,7 @@
    "claimed_at": "2026-12-05T18:19:34.550898+00:00",
    "done_at": "2026-12-05T18:26:04.946246+00:00",
    "items": 25,
+   "tokens": null,
    "usage": "",
    "notes": "25 ads, 151 items (61 priced), 0 rates, no fetch failures. Interpretations: (1) Tax notice with levy table in mills (sn93067757_19001219): levies NOT itemized (public tax rates, not goods/services); only 'collection of taxes' item. NEW case. (2) Progressive Farmer bundle printed '$1 40' with no visible decimal point: price_cents null. (3) Box p51_000 has a cut-off real estate ad on top (advertiser"
   },
@@ -358,6 +748,7 @@
    "claimed_at": "2026-12-05T18:12:18.822181+00:00",
    "done_at": "2026-12-05T18:20:18.162786+00:00",
    "items": 25,
+   "tokens": null,
    "usage": "",
    "notes": "25 ads, 225 items (169 priced), 0 rates, no fetch failures. Cut off by detector: p349_005 (advertiser unknown), p911_000, p496_000, p326_002 (manager name line). Choices: lemons price first digit is an ink blob -> '?2c', price_cents null; loan amounts $5-$50 in size_text, not prices; Ford giveaway drawing ticket = FREE (0); brewery bottle refunds in notes only, keg rebate in discount_text; free ic"
   },
@@ -368,6 +759,7 @@
    "claimed_at": "2026-12-05T18:13:34.848222+00:00",
    "done_at": "2026-12-05T18:20:07.447072+00:00",
    "items": 25,
+   "tokens": null,
    "usage": "",
    "notes": "25 ads, 203 items (184 priced), 0 rates; no fetch failures. Union Bank of Richmond ad (thrift/charity message) has no items (validator warning). Cut-off boxes: holiday handkerchiefs (right edge, no advertiser; '$2 25' read as 225), department-store fragment (no advertiser, starts mid-ad), Goodhue & Evans box also holds top of a German National Bank ad (2 ads, bank cut off). Interpretations: 'less "
   },
@@ -378,6 +770,7 @@
    "claimed_at": "2026-12-05T18:10:47.470942+00:00",
    "done_at": "2026-12-05T18:19:14.209922+00:00",
    "items": 25,
+   "tokens": null,
    "usage": "",
    "notes": "25/25 crops fetched, no failures. 249 items, 125 priced, 0 rates. Multi-ad boxes: Hendersonville composite page (16 ads, one record, per-item advertiser); Raleigh column (3 ads + 2 cut fragments). Classified WANT ADS column: 32 small ads + the paper's 1c/2c/3c-a-word rate header recorded as priced items (unit other). Interpretations: prize money at fiddlers' conventions not priced; '$X and up' -> "
   },
@@ -388,6 +781,7 @@
    "claimed_at": "2026-12-05T18:11:11.651277+00:00",
    "done_at": "2026-12-05T18:18:55.195944+00:00",
    "items": 25,
+   "tokens": null,
    "usage": "",
    "notes": "All 25 crops fetched. Validator: 0 errors; 4 warnings on Boston Variety Store prices printed with a space for the decimal ('$5 50','$2 85'), checked in image and kept as 550/285. Rental lists (W.H.H. Trice + Byrd, Baldwin; 2 ads in one box): rents have no printed period, so unit null; several final digits broken in print -> '?' with price_cents null; Va Beach cottage $425.00 (likely seasonal). Tod"
   },
@@ -398,6 +792,7 @@
    "claimed_at": "2026-12-05T18:09:23.007997+00:00",
    "done_at": "2026-12-05T18:18:47.115161+00:00",
    "items": 25,
+   "tokens": null,
    "usage": "",
    "notes": "25 ads, 300 items (199 priced), 0 rates, no fetch failures. Interpretations: (1) NEW: lot prices with a per-unit 'regular' price on a different basis ('3 yards 50c Silk $1', '3-50c Neckties $1', '10c cans coffee 2 for 15c', hose 'values at 25c, 5 pr $1.00'): regular_price_cents left null; set only when the regular price is for the same quantity as the sale price. (2) NEW: 'X and Y at 75 and $1 a d"
   },
@@ -408,6 +803,7 @@
    "claimed_at": "2026-12-05T18:03:48.611829+00:00",
    "done_at": "2026-12-05T18:13:26.159214+00:00",
    "items": 25,
+   "tokens": null,
    "usage": "",
    "notes": "25 ads, 154 items (114 priced), 0 rates. All 4 reissued-batch crops (mdu_denton x3, mdu_easton x1) checked and show the right ads. Interpretations: 'X and up'/'per day and up' -> price_cents=X, not range; 'Cost $X' on real estate (former cost) -> regular_price_cents; grist mill with only 'Cost $2,700.00' treated as worth-only (priced, cents null); vague 'at cost'/'bargain prices'/'greatly reduced'"
   },
@@ -418,6 +814,7 @@
    "claimed_at": "2026-12-05T18:05:18.055701+00:00",
    "done_at": "2026-12-05T18:12:09.372145+00:00",
    "items": 25,
+   "tokens": null,
    "usage": "",
    "notes": "25 ads, 109 items (72 priced), 1 rate. Fetch failed (HTTP 404 all batch versions): sn94060041_19050318_e1_p403_009 (OCR hint suggests a railroad timetable; recorded legible=no). No-item warnings are bank condition statements (legal_notice). Multi-ad boxes: p190_004 (Edlavitch + Lowenthal's), p99_005 (Carry's ice cream + Enquirer subscription line), p130_006 (W. M. Powell + Burroughs-Pittman-Wheele"
   },
@@ -428,6 +825,7 @@
    "claimed_at": "2026-12-05T18:03:48.390823+00:00",
    "done_at": "2026-12-05T18:10:39.980093+00:00",
    "items": 25,
+   "tokens": null,
    "usage": "",
    "notes": "25/25 crops fetched, no failures. 171 items, 76 priced, 0 rates. Interpretations: 'per day' hotel rates and 'per term' lesson fees -> unit other (no day/term unit); 'cheap at 39c' and '$1 Purses, 50c' -> regular_price_cents; '$40 and $45 ... now $22.50' -> regular = low end; 'At Cost' -> priced true, price_cents null (vague price); 'Now Reducing Prices' with no figure -> unpriced items with discou"
   },
@@ -438,6 +836,7 @@
    "claimed_at": "2026-12-05T17:55:18.206826+00:00",
    "done_at": "2026-12-05T18:10:26.655447+00:00",
    "items": 25,
+   "tokens": null,
    "usage": "",
    "notes": "25/25 crops fetched; fetch_notes flagged sn88065721_19050125 (reissued batch) - crop checked, shows the correct ad. 669 items (588 priced), 3 steamboat passenger rates. Megary full-page furniture ad alone = 356 items: lines listing several prices ('$18, $20, ... $35 to $115') give one item per price plus a final range item. Interpretations: 'half dozen' prices -> qty 6 unit each size_text 'half do"
   },
@@ -448,6 +847,7 @@
    "claimed_at": "2026-12-05T17:55:28.154803+00:00",
    "done_at": "2026-12-05T18:05:09.499397+00:00",
    "items": 25,
+   "tokens": null,
    "usage": "",
    "notes": "25 ads, 259 items (213 priced), 0 rates, no fetch failures. Validator >$1,000 warnings are real estate and Dort car prices, all re-checked at zoom. Cut off: p229_000 (Corner Store, only lower half of ad in box), p301_000 (dealer strip torn: '...ds & Bro., Johnston, S. C.'). Multi-ad box: p153_004 (Rosenberg reader ad + 'Creating a Demand' filler + Glenn's lines + notice fragment). Not ads: p354_00"
   },
@@ -458,6 +858,7 @@
    "claimed_at": "2026-12-05T17:55:32.594362+00:00",
    "done_at": "2026-12-05T18:02:52.938815+00:00",
    "items": 25,
+   "tokens": null,
    "usage": "",
    "notes": "25 ads, 252 items (163 priced), 0 rates. fetch_notes: 3 Clarksburg daily telegram crops came from reissued batch wvu_farmer_ver02; all 3 checked against ocr_hint and show the correct ad (recorded normally, noted in each record). Interpretations: (1) 'FOR 10c YOU CAN BUY a, b, c...' group prices (Stone Bros.) -> one priced item per named part. (2) 'X and Y Suits at $2.50 or $5' style -> one item pe"
   },
@@ -468,6 +869,7 @@
    "claimed_at": "2026-12-05T17:53:55.936965+00:00",
    "done_at": "2026-12-05T18:02:34.377855+00:00",
    "items": 25,
+   "tokens": null,
    "usage": "",
    "notes": "25 ads, 249 items (193 priced), 8 rates, no fetch failures. C&O excursion ad has rates only, no items (validator warning expected). Multi-ad boxes: sn83045830_19050915_e1_p1229_006 holds 5 display ads (electric railway freight dept + 4 banks): per-item advertiser, ad_kind taken from the first ad (transport_travel) - rule does not say which kind to use. Pender's Stores grocery ad: right edge clippe"
   },
@@ -478,6 +880,7 @@
    "claimed_at": "2026-12-05T17:46:30.009765+00:00",
    "done_at": "2026-12-05T17:55:27.093338+00:00",
    "items": 25,
+   "tokens": null,
    "usage": "",
    "notes": "25 ads, 395 items (257 priced), 2 rates; all crops fetched. Interpretations: (1) Rexall one-cent sale (p140) and similar '30c X, 2 for 31c' lines -> two items each (single regular price qty 1, pair price qty 2). (2) One price covering a list of variants (whiskey keg prices for 15 liquors; shirt range for 4 fabrics) -> price recorded once, variants as unpriced items. (3) W. P. Derrick ad quotes pri"
   },
@@ -488,6 +891,7 @@
    "claimed_at": "2026-12-05T17:46:29.788817+00:00",
    "done_at": "2026-12-05T17:55:21.573000+00:00",
    "items": 25,
+   "tokens": null,
    "usage": "",
    "notes": "25 ads, 202 items (130 priced), 1 rate. Fetch failed (HTTP 404 on all batch versions): sn83045081_19050326_e1_p772_000, recorded legible=no. Multi-ad boxes: p244_000 (Kingstree cooperative sale page, ~9 ads, right side cut by damaged page edge, bottom cut), p67_006 (3 ads, bank ad cut at bottom), p543_002 (most of a page: 11 ads plus fiction columns, 69 items). Interpretations: unit 'each' when un"
   },
@@ -498,6 +902,7 @@
    "claimed_at": "2026-12-05T17:46:29.682888+00:00",
    "done_at": "2026-12-05T17:55:13.479740+00:00",
    "items": 25,
+   "tokens": null,
    "usage": "",
    "notes": "25/25 crops fetched, no failures. 182 items (148 priced), 1 rate. Interpretations: loan terms ('Borrow $10, pay back $11.50'), bond yields and 'at 100 and interest' treated like interest rates (priced, price_cents null, unit other); stock 'Price $100 Per Share' unit other; 'Formerly Sold Up to $X' (Kleins) kept in discount_text, not regular_price; car installment terms in discount_text; Gimbels to"
   },
@@ -508,6 +913,7 @@
    "claimed_at": "2026-12-05T17:46:29.838354+00:00",
    "done_at": "2026-12-05T17:53:49.668591+00:00",
    "items": 25,
+   "tokens": null,
    "usage": "",
    "notes": "25 ads, 247 items (219 priced), 2 rates, no fetch failures. Cut-off boxes: Parker Bridget (right column sale prices cut; recorded only visible were/regular phrases with price_cents null), Palais Royal (top cut), Metropolitan Loan (name cut). One poem box = not_an_ad. Interpretations: 'sold up to/values up to/as high as $X' recorded as regular_price_cents X; cash vs credit prices split into separat"
   },
@@ -518,6 +924,7 @@
    "claimed_at": "2026-12-05T17:39:29.062013+00:00",
    "done_at": "2026-12-05T17:44:15.720955+00:00",
    "items": 25,
+   "tokens": null,
    "usage": "",
    "notes": "Schema v2. 0 fetch failures. 2 validator warnings left: Overland car prices $1525/$1575 (price_cents 152500/157500), confirmed at zoom. Levy's shoe ad 19000713: one box headed '30c' but line says 'All go at 90c' (print inconsistency, confirmed at zoom) - price_cents null. Box 19051011 holds 2 ads; first (left) is cut off so the record's advertiser is a partial name per the two-ad rule. 4 transport"
   },
@@ -528,6 +935,7 @@
    "claimed_at": "2026-12-05T17:12:52.104091+00:00",
    "done_at": "2026-12-05T17:30:07.391145+00:00",
    "items": 3035,
+   "tokens": null,
    "usage": "",
    "notes": "First real dun task, done by the owner's session as an end-to-end test. 3,035 rows, 145 towns, 0 hard errors. Spot-check at full res: 7/7 matched (3 of 10 sampled strips were mislocated). One validator catch fixed (Whitehill H. W.: credit-only 3, not M 3). 23 X notes, mostly margin symbols that disagree with the trade. Crops regenerated mid-task after a crops.py fix for the right page."
   },
@@ -538,6 +946,7 @@
    "claimed_at": "2026-12-05T17:20:20.280361+00:00",
    "done_at": "2026-12-05T17:25:45.057022+00:00",
    "items": 25,
+   "tokens": null,
    "usage": "",
    "notes": "Done under v2 (params instructions_version=v2). METHOD BUG (same as ADP016): fetch_crops.py '!2000,2000' makes tile.loc.gov upscale regions smaller than 2000px native into unreadable blur; crops fetched with a local patched copy requesting 'full' at native size; zooms done as local enlargements. Judgement calls: interest rates (4 per cent on deposits) treated as unpriced; 'FREE' items priced with "
   }
