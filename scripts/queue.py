@@ -319,7 +319,7 @@ def write_status():
          "in_progress": [dict(task_id=c.get("task_id"), type=ttype.get(c.get("task_id"), ""), who=c.get("who"),
                               claimed_at=c.get("claimed_at"), stale=states.get(c.get("task_id")) == "stale") for c in openc],
          "recent_done": [dict(task_id=d.get("task_id"), type=d.get("type", ttype.get(d.get("task_id"), "")), who=d.get("who"),
-                              claimed_at=d.get("claimed_at"), done_at=d.get("done_at"), items=d.get("items"),
+                              claimed_at=d.get("claimed_at"), done_at=d.get("done_at"), items=d.get("items"), tokens=d.get("tokens"),
                               usage=_usage(d.get("notes")), notes=(d.get("notes") or "")[:400])
                          for d in sorted(done, key=lambda d: d.get("done_at", ""), reverse=True)[:50]],
          "released": [dict(at=r[0], task_id=r[1], who=r[2], why=(r[3] if len(r) > 3 else "")[:400]) for r in reversed(rel_rows)]}
@@ -447,7 +447,7 @@ def cmd_done(a):
         shutil.rmtree(dst)
     shutil.copytree(src, dst)
     rec = {"task_id": a.id, "type": c["type"], "who": a.who, "claimed_at": c["claimed_at"], "done_at": now().isoformat(),
-           "session": session_id(), "main_commit": main_commit(), "items": a.items, "notes": a.notes}
+           "session": session_id(), "main_commit": main_commit(), "items": a.items, "tokens": a.tokens, "notes": a.notes}
     (WT / "done").mkdir(exist_ok=True)
     (WT / "done" / f"{a.id}.json").write_text(json.dumps(rec, indent=1))
     write_status()
@@ -555,6 +555,8 @@ if __name__ == "__main__":
         if name == "done":
             q.add_argument("--results", required=True)
             q.add_argument("--items", type=int, default=0)
+            q.add_argument("--tokens", type=int, default=0,
+                           help="total tokens this task used: the sum of the token counts its subagents reported")
     a = p.parse_args()
     {"check": cmd_check, "claim": cmd_claim, "done": cmd_done, "release": cmd_release, "status": cmd_status,
      "calibrate": cmd_calibrate, "calibrate-score": cmd_calibrate_score}[a.cmd](a)
