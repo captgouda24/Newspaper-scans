@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T15:49:45.276043+00:00",
+ "generated": "2026-12-06T15:52:08.760238+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642260,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 31
+   "done": 32
   }
  },
  "issues": {
-  "issues": 58,
-  "pages": 270,
+  "issues": 59,
+  "pages": 274,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -266,7 +266,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -377,7 +377,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -476,7 +476,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 27,
+    "issues_complete": 28,
     "market_reports": 69,
     "quotes": 763
    },
@@ -504,40 +504,40 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 22,
-    "pages": 61,
+    "issues_touched": 23,
+    "pages": 65,
     "ads": 2130,
     "items": 6695,
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 15,
-    "market_reports": 19,
-    "quotes": 263
+    "issues_complete": 20,
+    "market_reports": 22,
+    "quotes": 295
    },
    "checked": "2026-12-06T15:33:38.318441+00:00",
    "calib": [],
-   "done": 26,
-   "items": 2393,
-   "last": "2026-12-06T15:49:44.579434+00:00",
-   "open": 1,
+   "done": 27,
+   "items": 2425,
+   "last": "2026-12-06T15:52:04.822056+00:00",
+   "open": 0,
    "by_type": {
     "ads_page": {
      "tasks": 20,
      "items": 2130
     },
     "market_tables": {
-     "tasks": 6,
-     "items": 263
+     "tasks": 7,
+     "items": 295
     }
    },
-   "done_24h": 26,
-   "done_7d": 26,
+   "done_24h": 27,
+   "done_7d": 27,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T15:49:39.287647+00:00",
+    "at": "2026-12-06T15:52:08.062566+00:00",
     "five_hour": {
-     "used_pct": 7.0,
+     "used_pct": 8.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
@@ -894,13 +894,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84020594_18720806e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T15:49:44.579434+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720207e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -965,6 +958,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84020594_18720806e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T15:49:44.579434+00:00",
+   "done_at": "2026-12-06T15:52:04.822056+00:00",
+   "items": 32,
+   "tokens": 116405,
+   "usage": "",
+   "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p1 Philadelphia Markets prose 10 q (no units printed; cotton cents by convention). p2 gold close 115 3/8 (or 5/8) partly. p4 Financial and Commercial (Robinson & Co.) 21 q: 1867 5-20s '115 3/?' null; Gold 115 1/4, 1865 115 1/4 (or 1/8), NY&Erie 48 1/4 partly; Peach Shipments car counts only"
+  },
   {
    "task_id": "MT_sn84020594_18720207e1",
    "type": "market_tables",
@@ -1503,17 +1507,6 @@
    "tokens": 326355,
    "usage": "",
    "notes": "budget: until 5-hour limit (stopping before paid extra usage). Model: Claude Opus 5.5, medium effort, one worker per page. s01: 45 ads, counts match; bond quotes as % of par with price_cents null; 2 possible reading notices (a001 paper's calendar local, a006 Tribune puff). s02: 49 ads, counts match; 25 warnings are '$1 25' space-for-decimal prices (correct). Nulls: Inman Line steerage fares cut of"
-  },
-  {
-   "task_id": "AP_sn84020594_18720521e1_p01",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T05:41:11.936277+00:00",
-   "done_at": "2026-12-06T06:16:02.239550+00:00",
-   "items": 90,
-   "tokens": 352002,
-   "usage": "",
-   "notes": "s01 (39 ads): front page, Tue May 21 1872, Vol. VII No. 1745; worn digits in Archambault price list null; overview x labels drift, boxes from tile/zoom ticks. s02 (51 ads): no page number, 'Tuesday Afternoon, May 21'; The Aldine notice kept as possible reading notice (no terms printed); paper's own job-printing and Delaware Tribune ads included; ink blot hides a few words of Rickey ad. Usage meter"
   }
  ],
  "released": [
