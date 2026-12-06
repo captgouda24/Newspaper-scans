@@ -88,6 +88,11 @@ def sync():
 
 def push_change(paths, message, retries=6):
     """Commit `paths` and push; on rejection rebase and retry. Returns False if our change conflicts."""
+    # a folder emptied by this change (e.g. the last wip/ claim) no longer exists and is not in the
+    # index, so git would reject the whole pathspec; pass only paths git can still match
+    tracked = set(subprocess.run(["git", "ls-files", "--", *paths], cwd=WT, capture_output=True,
+                                 text=True).stdout.split())
+    paths = [x for x in paths if (WT / x).exists() or any(t == x or t.startswith(x.rstrip("/") + "/") for t in tracked)]
     sh("git", "add", "-A", *paths)
     sh("git", "commit", "--quiet", "-m", message + TRAILER)
     for _ in range(retries):
