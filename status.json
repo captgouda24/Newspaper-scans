@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:41:52.263873+00:00",
+ "generated": "2026-12-06T18:43:09.196756+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642200,
    "held": 0,
    "pilot": 0,
-   "claimed": 11,
+   "claimed": 10,
    "stale": 0,
-   "done": 91
+   "done": 92
   }
  },
  "issues": {
-  "issues": 111,
-  "pages": 486,
+  "issues": 112,
+  "pages": 490,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -280,7 +280,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -311,7 +311,7 @@
     "priced_items": 457,
     "dun_pages": 12,
     "dun_lines": 18202,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -391,7 +391,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -490,7 +490,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 27,
+    "issues_complete": 26,
     "market_reports": 69,
     "quotes": 763
    },
@@ -518,44 +518,44 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 75,
-    "pages": 275,
+    "issues_touched": 76,
+    "pages": 279,
     "ads": 2222,
     "items": 6930,
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 72,
-    "market_reports": 170,
-    "quotes": 1903
+    "issues_complete": 73,
+    "market_reports": 172,
+    "quotes": 1922
    },
    "checked": "2026-12-06T18:33:38.139470+00:00",
    "calib": [],
-   "done": 82,
-   "items": 4125,
-   "last": "2026-12-06T18:40:42.640888+00:00",
-   "open": 3,
+   "done": 83,
+   "items": 4144,
+   "last": "2026-12-06T18:43:05.481233+00:00",
+   "open": 2,
    "by_type": {
     "market_tables": {
-     "tasks": 61,
-     "items": 1903
+     "tasks": 62,
+     "items": 1922
     },
     "ads_page": {
      "tasks": 21,
      "items": 2222
     }
    },
-   "done_24h": 82,
-   "done_7d": 82,
+   "done_24h": 83,
+   "done_7d": 83,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T18:40:27.584396+00:00",
+    "at": "2026-12-06T18:43:08.570846+00:00",
     "five_hour": {
-     "used_pct": 64.0,
+     "used_pct": 66.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
-     "used_pct": 21.0,
+     "used_pct": 22.0,
      "resets_at": "2026-12-09T18:00:00+00:00"
     }
    }
@@ -965,13 +965,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84020594_18730403e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:40:38.899743+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720312e1_p01",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -1008,6 +1001,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84020594_18730403e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T18:40:38.899743+00:00",
+   "done_at": "2026-12-06T18:43:05.481233+00:00",
+   "items": 19,
+   "tokens": 108482,
+   "usage": "",
+   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. Usage meter not visible. 2 reports/19 q. s01 Philadelphia Markets (8 q; wheat 'red 87@93' no dollar -> money_unit other, probably $1.87-1.93; '$4,50' comma -> 4.5, 1 warning; 'flour from'/'Provisions fine' kept as printed). s04 Robinson Stocks, Gold (11 q; 8 fractions unreadable -> null with best guess in note"
+  },
   {
    "task_id": "Djan1905v147p1_0177",
    "type": "dun_refbook_pages",
@@ -1546,17 +1550,6 @@
    "tokens": 302884,
    "usage": "",
    "notes": "budget: 5 tasks; model claude-opus-5-5 medium; general-purpose workers (scan-worker type not loaded at start); usage meter not reported; p4 securities fractions blurred, 1 null; 'Sale of Money' recorded as borderline money report"
-  },
-  {
-   "task_id": "MT_sn84020594_18720914e1",
-   "type": "market_tables",
-   "who": "Tyler Brainard",
-   "claimed_at": "2026-12-06T16:20:55.325839+00:00",
-   "done_at": "2026-12-06T16:25:07.047903+00:00",
-   "items": 46,
-   "tokens": 316663,
-   "usage": "",
-   "notes": "budget: 5 tasks; model claude-opus-5-5 medium; general-purpose workers (scan-worker type not loaded at start); usage meter not reported; p4 securities fractions blurred, several partly/null; m002 mixed c/$ ranges noted; p1 flour '$8.75@6' kept as printed, nulls"
   }
  ],
  "released": [

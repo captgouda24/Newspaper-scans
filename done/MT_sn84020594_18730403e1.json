@@ -1,0 +1,23 @@
+{
+ "task_id": "MT_sn84020594_18730403e1",
+ "type": "market_tables",
+ "who": "Nathan Nguyen",
+ "claimed_at": "2026-12-06T18:40:38.899743+00:00",
+ "done_at": "2026-12-06T18:43:05.481233+00:00",
+ "session": "aa3e0d9a-3ec2-5bfc-be95-7c54e42014e3",
+ "main_commit": "9e7b17d8648a536c374e7140eb43ba7ca9471ead",
+ "items": 19,
+ "tokens": 108482,
+ "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. Usage meter not visible. 2 reports/19 q. s01 Philadelphia Markets (8 q; wheat 'red 87@93' no dollar -> money_unit other, probably $1.87-1.93; '$4,50' comma -> 4.5, 1 warning; 'flour from'/'Provisions fine' kept as printed). s04 Robinson Stocks, Gold (11 q; 8 fractions unreadable -> null with best guess in notes; Reading 57 maybe 67; '7-20s' as printed). s02,s03 none.",
+ "limits": {
+  "at": "2026-12-06T18:43:08.570846+00:00",
+  "five_hour": {
+   "used_pct": 66.0,
+   "resets_at": "2026-12-06T19:30:00+00:00"
+  },
+  "seven_day": {
+   "used_pct": 22.0,
+   "resets_at": "2026-12-09T18:00:00+00:00"
+  }
+ }
+}
