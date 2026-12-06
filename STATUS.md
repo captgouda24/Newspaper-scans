@@ -9,7 +9,7 @@ Generated 2026-12-06 19:17 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16481 | 0 | 0 | 0 | 0 | 22 |
-| market_tables | 2642187 | 0 | 0 | 6 | 0 | 109 |
+| market_tables | 2642186 | 0 | 0 | 7 | 0 | 109 |
 
 ## People
 
@@ -17,7 +17,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Lorenzo Ruffino | 2026-12-06 19:17 |  | 0 | 0 | 0 | 0 min ago |  |  |  |  |
+| Lorenzo Ruffino | 2026-12-06 19:17 |  | 1 | 0 | 0 | 0 min ago |  |  |  |  |
 | Nathan Nguyen | 2026-12-06 18:33 |  | 0 | 100 | 4631 | 10 min ago | 81% | 24% | 2026-12-09 18:00 | 10 min ago |
 | Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 30 min ago | 21% | 46% | 2026-12-08 19:00 | 30 min ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 2.9 h ago | 43% | 16% | 2026-12-11 16:00 | 2.9 h ago |
@@ -33,20 +33,21 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot L |  |  | 0 | 1 | 25 | 24.6 h ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 24.9 h ago |  |  |  |  |
 | Claude pilot E |  |  | 0 | 4 | 100 | 24.9 h ago |  |  |  |  |
-| Claude pilot H |  |  | 0 | 2 | 50 | 24.9 h ago |  |  |  |  |
+| Claude pilot H |  |  | 0 | 2 | 50 | 25.0 h ago |  |  |  |  |
 | Claude pilot G |  |  | 0 | 2 | 50 | 25.0 h ago |  |  |  |  |
 | Claude pilot J |  |  | 0 | 1 | 25 | 25.0 h ago |  |  |  |  |
 | Claude pilot I |  |  | 0 | 1 | 25 | 25.0 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 25.1 h ago |  |  |  |  |
 | Claude pilot F |  |  | 0 | 2 | 50 | 25.2 h ago |  |  |  |  |
 | Claude pilot D |  |  | 0 | 2 | 50 | 25.2 h ago |  |  |  |  |
-| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 25.5 h ago |  |  |  |  |
+| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 25.6 h ago |  |  |  |  |
 | Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 25.9 h ago |  |  |  |  |
 
 ## In progress
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| MT_sn84020594_18720826e1_R | market_tables | Lorenzo Ruffino | 2026-12-06 19:17 | 0 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 12.2 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 12.2 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 12.2 h |
