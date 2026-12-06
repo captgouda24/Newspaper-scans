@@ -1,0 +1,58 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn85042354_19001001_e1_s02",
+ "ad_id": "sn85042354_19001001_e1_s02_a002",
+ "lccn": "sn85042354",
+ "pub_date": "1900-10-01",
+ "page_seq": 2,
+ "bbox": [
+  0.199,
+  0.893,
+  0.326,
+  0.937
+ ],
+ "columns": [
+  2,
+  2
+ ],
+ "format": "reading_notice",
+ "section_heading": null,
+ "full_text": "READING FAIR\n$1.50 Round Trip Via Pennsylvania Railroad\nOctober 4. Special train will leave Wilmington at 7.30 a. m. Returning, leave Reading at 8 p. m.",
+ "found_in": "overview",
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "transport_travel",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": "Pennsylvania Railroad",
+  "address_text": null,
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [],
+ "rates": [
+  {
+   "text": "$1.50 Round Trip Via Pennsylvania Railroad",
+   "mode": "rail",
+   "kind": "passenger",
+   "origin": "Wilmington",
+   "destination": "Reading",
+   "commodity": null,
+   "rate_text": "$1.50",
+   "rate_cents": 150,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": "October 4"
+  }
+ ],
+ "notes": "Excursion notice set as a news item under a headline at the foot of a news column; possible reading notice (railroad excursion advertisement).",
+ "transcriber": {
+  "who": "Noah Collins",
+  "model_note": "Claude Opus 5.5, medium effort",
+  "zoom_used": false
+ }
+}

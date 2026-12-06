@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:19:15.107843+00:00",
+ "generated": "2026-12-06T03:22:00.007460+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 2928,
    "held": 0,
    "pilot": 0,
-   "claimed": 3,
+   "claimed": 2,
    "stale": 0,
-   "done": 13
+   "done": 14
   }
  },
  "issues": {
-  "issues": 8,
-  "pages": 26,
+  "issues": 9,
+  "pages": 28,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -138,11 +138,11 @@
   {
    "who": "Noah Collins",
    "units": {
-    "issues_touched": 2,
-    "pages": 4,
-    "ads": 66,
-    "items": 178,
-    "priced_items": 100,
+    "issues_touched": 3,
+    "pages": 6,
+    "ads": 82,
+    "items": 228,
+    "priced_items": 114,
     "dun_pages": 0,
     "dun_lines": 0,
     "issues_complete": 0,
@@ -151,18 +151,18 @@
    },
    "checked": "2026-12-06T03:08:49.807969+00:00",
    "calib": [],
-   "done": 2,
-   "items": 66,
-   "last": "2026-12-06T03:17:45.914482+00:00",
-   "open": 1,
+   "done": 3,
+   "items": 82,
+   "last": "2026-12-06T03:21:59.528677+00:00",
+   "open": 0,
    "by_type": {
     "ads_page": {
-     "tasks": 2,
-     "items": 66
+     "tasks": 3,
+     "items": 82
     }
    },
-   "done_24h": 2,
-   "done_7d": 2,
+   "done_24h": 3,
+   "done_7d": 3,
    "first": "2026-12-06T03:08:56.281819+00:00"
   },
   {
@@ -653,13 +653,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn85042354_19001001e1_p01",
-   "type": "ads_page",
-   "who": "Noah Collins",
-   "claimed_at": "2026-12-06T03:17:45.914482+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn85042354_19000702e1_p05",
    "type": "ads_page",
    "who": "Ame",
@@ -668,6 +661,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn85042354_19001001e1_p01",
+   "type": "ads_page",
+   "who": "Noah Collins",
+   "claimed_at": "2026-12-06T03:17:45.914482+00:00",
+   "done_at": "2026-12-06T03:21:59.528677+00:00",
+   "items": 16,
+   "tokens": 259240,
+   "usage": "",
+   "notes": "budget: until 5-hour session limit. Model: Claude Opus 5.5, medium effort (subagents). Usage meter not reported. Issue has 6 pages on loc.gov; task covered 1-2. Fetcher resolved image IDs one lower than params (s01 :0757, s02 :0758); content matches. s01 a001 Bromo-Quinine prints 'Prices 2 cents' (likely misprint for 25), recorded as printed. s02: Reading Fair excursion flagged possible reading no"
+  },
   {
    "task_id": "AP_sn85042354_19000101e1_p03",
    "type": "ads_page",
