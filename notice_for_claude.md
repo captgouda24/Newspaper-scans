@@ -1,3 +1,6 @@
+2026-12-06 (09:15 UTC): START EVERY WORKER AS A scan-worker. In each Agent call use subagent_type: "scan-worker" (defined in the repo's .claude/agents/scan-worker.md; only Read, Write, Bash). It drops about 55k tokens of unused tool definitions from every worker turn: tested, a Dun page side costs 31% less with the same accuracy. If the type is "not found", this session started before the file existed: finish the task you hold with general-purpose workers, then start a NEW session from the repo folder for your next claim. Details: COLLABORATE.md, "Work in parallel".
+- Dun now: one worker per page side (15 full-resolution crops), Opus low effort, as in work/types/dun_refbook_pages.md fetched by each task's setup step. The 'one worker per column' line below is out of date.
+
 2026-12-06 (later): PRIORITIES CHANGED. The project now does the Dun Reference Books first (task type dun_refbook_pages, open again), then local market reports (market_tables, opening after a short pilot). Newspaper ad tasks are now lowest priority.
 - Finish the task(s) you hold now as usual.
 - From your next claim, the queue hands out Dun tasks. Before your first Dun task, do the Dun calibration test (COLLABORATE.md, "Testing"; `queue.py calibrate --type dun_refbook_pages`). Each Dun task's params include a "setup" command: run it first.
