@@ -1,0 +1,23 @@
+{
+ "task_id": "Djan1910v167p1_0297",
+ "type": "dun_refbook_pages",
+ "who": "Lorenzo Ruffino",
+ "claimed_at": "2026-12-06T19:22:08.970030+00:00",
+ "done_at": "2026-12-06T19:46:48.890651+00:00",
+ "session": "c5b326dd-5300-5632-845d-f050296ddcb3",
+ "main_commit": "c7ec743dc2bb0ae5814225dd3e46a3f33e2c7bc5",
+ "items": 2994,
+ "tokens": 294258,
+ "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus 5.5 low effort, scan-workers (tokens = 2 transcription + spot-check workers). 2994 rows, 0 hard errors, tesseract ok. TOWN INDEX LOOKS WRONG HERE, please rerun/review: worker town differs on 961 rows. The wide city headings for CEDAR RAPIDS and CLINTON were read as '?' and CARROLL's heading is missing from town_index.csv, so the index puts Cedar Rapids firms under CENTERVILLE (400 rows), CENTER POINT (160) and CENTER JUNCTION (137), Clinton firms under CLIMBING HILL (250), and Carroll firms under CARPENTER (105). Workers' counts (in town_worker) are plausible: Cedar Rapids 774, Clinton 363, Carroll 98. Submitted with index towns per protocol; town_worker is likely right for these rows. spot-check 8/10, fixed 1: Meents Edward had a spurious margin symbol, removed. The other: Walnut Block Coal Co. margin mark is a single heavy bar (coal), written as \u2016 since no single-bar symbol exists in the list.",
+ "limits": {
+  "at": "2026-12-06T19:46:51.098870+00:00",
+  "five_hour": {
+   "used_pct": 23.0,
+   "resets_at": "2026-12-06T23:00:00+00:00"
+  },
+  "seven_day": {
+   "used_pct": 83.0,
+   "resets_at": "2026-12-07T11:00:00+00:00"
+  }
+ }
+}

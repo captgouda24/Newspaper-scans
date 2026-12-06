@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:45:22.821870+00:00",
+ "generated": "2026-12-06T19:46:51.740269+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -13,9 +13,9 @@
    "ready": 16476,
    "held": 0,
    "pilot": 0,
-   "claimed": 1,
+   "claimed": 0,
    "stale": 0,
-   "done": 26
+   "done": 27
   },
   "ads_page": {
    "ready": 9218371,
@@ -52,7 +52,7 @@
  },
  "dun": {
   "images_total": 31993,
-  "images_done": 52,
+  "images_done": 54,
   "editions": 25,
   "volumes": 53,
   "printed_pages_per_image": 2
@@ -111,7 +111,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -212,7 +212,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -288,7 +288,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -465,8 +465,8 @@
     "ads": 0,
     "items": 0,
     "priced_items": 0,
-    "dun_pages": 8,
-    "dun_lines": 8935,
+    "dun_pages": 10,
+    "dun_lines": 11929,
     "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
@@ -475,21 +475,21 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 4,
-   "items": 8935,
-   "last": "2026-12-06T19:45:19.945558+00:00",
-   "open": 1,
+   "done": 5,
+   "items": 11929,
+   "last": "2026-12-06T19:46:48.890651+00:00",
+   "open": 0,
    "by_type": {
     "dun_refbook_pages": {
-     "tasks": 4,
-     "items": 8935
+     "tasks": 5,
+     "items": 11929
     }
    },
-   "done_24h": 4,
-   "done_7d": 4,
+   "done_24h": 5,
+   "done_7d": 5,
    "first": "2026-12-06T19:21:53.046870+00:00",
    "limits": {
-    "at": "2026-12-06T19:45:22.264526+00:00",
+    "at": "2026-12-06T19:46:51.098870+00:00",
     "five_hour": {
      "used_pct": 23.0,
      "resets_at": "2026-12-06T23:00:00+00:00"
@@ -541,7 +541,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 27,
+    "issues_complete": 34,
     "market_reports": 69,
     "quotes": 763
    },
@@ -576,7 +576,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 90,
+    "issues_complete": 84,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -973,13 +973,6 @@
    "stale": false
   },
   {
-   "task_id": "Djan1910v167p1_0297",
-   "type": "dun_refbook_pages",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-06T19:22:08.970030+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84020594_18720511e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -1002,6 +995,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "Djan1910v167p1_0297",
+   "type": "dun_refbook_pages",
+   "who": "Lorenzo Ruffino",
+   "claimed_at": "2026-12-06T19:22:08.970030+00:00",
+   "done_at": "2026-12-06T19:46:48.890651+00:00",
+   "items": 2994,
+   "tokens": 294258,
+   "usage": "",
+   "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus 5.5 low effort, scan-workers (tokens = 2 transcription + spot-check workers). 2994 rows, 0 hard errors, tesseract ok. TOWN INDEX LOOKS WRONG HERE, please rerun/review: worker town differs on 961 rows. The wide city headings for CEDAR RAPIDS and CLINTON were read as '?' and CARROLL's heading is missing from town_index.csv, so the "
+  },
   {
    "task_id": "Djan1910v167p1_0295",
    "type": "dun_refbook_pages",
@@ -1540,17 +1544,6 @@
    "tokens": 88680,
    "usage": "",
    "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. No market reports in this weekly issue. Borderline exclusions noted in page_notes: s02 McLear & Son bond ad with prices ('95 and interest'); s03 DuPont 'WOOD. prices paid for wood delivered at our mills' (poplar $7.50/cord etc.) - a dealer buying-price ad, left to ads task; may deserve recording as market tabl"
-  },
-  {
-   "task_id": "MT_sn84026837_18721224e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T17:49:28.246067+00:00",
-   "done_at": "2026-12-06T17:52:10.607422+00:00",
-   "items": 16,
-   "tokens": 105424,
-   "usage": "",
-   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 1 report/16 quotations on s04: McLear & Son Financial and Commercial. Row-price alignment follows sloping leaders, somewhat doubtful for NY Central/Erie/Reading/UP; null: US 6s 1881 '117 ?', 5-20s 1865 '115 ?', 10-40s '109 ?/4', Reading '?8'. Board of Trade receipts (no prices) in page_notes. s01 'Investment S"
   }
  ],
  "released": [
