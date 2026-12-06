@@ -22,6 +22,7 @@ h1{font:600 clamp(28px,4vw,40px)/1.05 "Inter Tight",Inter,sans-serif;margin:0 0 
 <div class="band">
 <h1>Newspaper-scans: progress</h1>
 <p class="k" id="when">Loading&hellip;</p>
+<div class="card" id="local"></div>
 <div class="card" id="goal"></div>
 <div class="card" id="dun"></div>
 <div class="card"><div class="k">Last 24 hours</div><div class="strip" id="day"></div></div>
@@ -46,6 +47,14 @@ async function load() {
     <div class="v">About ${fmt(G.issues - n)} issues to go (${fmt(G.pages - pg)} pages)</div>
     <div class="bar"><i style="width:${Math.min(pct, 100).toFixed(4)}%"></i></div>
     <div class="k" style="margin-top:8px">${n.toLocaleString()} issues started, ${pg.toLocaleString()} pages done &middot; ${pct < 0.01 && n ? "&lt;0.01" : pct.toFixed(2)}%</div>`);
+  const L = p.local_markets || {}, lt = L.issues_total || 0, ld = L.issues_done || 0, lp = lt ? 100 * ld / lt : 0;
+  const lq = L.issues_quarterly || 0, lqp = lq ? 100 * Math.min(ld, lq) / lq : 0;
+  set("local", `<div class="k">Local market prices (top priority): small-town papers in Kansas, Nebraska, Iowa, Ohio and Michigan, one issue a month, 1870&ndash;1922</div>
+    <div class="v">${ld.toLocaleString()} of ${lt.toLocaleString()} issues checked</div>
+    <div class="bar"><i style="width:${Math.min(lp, 100).toFixed(3)}%"></i></div>
+    <div class="k" style="margin-top:8px">First pass (Jan, Apr, Jul, Oct): ${Math.min(ld, lq).toLocaleString()} of ${lq.toLocaleString()} &middot; ${lqp.toFixed(1)}%</div>
+    <div class="bar" style="margin-top:4px"><i style="width:${Math.min(lqp, 100).toFixed(3)}%"></i></div>
+    <div class="k" style="margin-top:8px">${Number(L.issues_with_local || 0).toLocaleString()} issues with a local market report &middot; ${Number(L.price_rows || 0).toLocaleString()} local prices &middot; ${Number(L.papers_with_local || 0).toLocaleString()} of ${Number(L.papers_total || 0).toLocaleString()} papers print one</div>`);
   const d = p.dun || {}, dp = d.images_total ? 100 * d.images_done / d.images_total : 0;
   set("dun", `<div class="k">Dun Reference Books (paused while the ads run)</div>
     <div class="v">${Number(d.images_done || 0).toLocaleString()} of ${Number(d.images_total || 0).toLocaleString()} scan images</div>

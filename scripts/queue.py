@@ -354,6 +354,28 @@ def dun_progress(tasks, states):
     return {"images_total": len(allimg), "images_done": len(doneimg), "editions": len(eds), "volumes": len({v for v, _ in allimg}), "printed_pages_per_image": 2}
 
 
+def local_market_progress(done):
+    """market_local: issues read, issues and papers with a local market report, local price rows (for the progress page)."""
+    src = next((s for _, s in load_sources() if s.get("type") == "market_local"), {}) or {}
+    n_done = with_local = rows = 0
+    papers, papers_local = set(), set()
+    for d in done:
+        tid = d.get("task_id") or ""
+        if d.get("type") != "market_local" or tid.endswith("_R"):
+            continue
+        n_done += 1
+        papers.add(tid.split("_")[1] if tid.count("_") >= 2 else tid)
+        R = read_json(WT / "results" / "market_local" / tid / "issue.json") or {}
+        loc = [r for r in R.get("reports") or [] if not r.get("distant")]
+        k = sum(len(r.get("rows") or []) for r in loc)
+        if loc:
+            with_local += 1; papers_local.add(tid.split("_")[1] if tid.count("_") >= 2 else tid)
+        rows += k
+    return {"issues_total": int(src.get("n_tasks", 0)), "issues_quarterly": int(src.get("n_quarterly", 0)),
+            "issues_done": n_done, "issues_with_local": with_local, "price_rows": rows,
+            "papers_total": int(src.get("n_papers", 0)), "papers_seen": len(papers), "papers_with_local": len(papers_local)}
+
+
 # Task types that cover whole newspaper pages; only these count toward issues done.
 WHOLE_PAGE_TYPES = {"ads_page", "market_tables"}
 
@@ -459,6 +481,7 @@ def write_status():
     rel_rows = [r for r in csv.reader(open(rel)) if len(r) >= 3][-10:] if rel.exists() else []
     units = person_units(done, tasks)
     J = {"generated": now().isoformat(), "by_type": by_type, "issues": issues_done(done), "dun": dun_progress(tasks, states),
+         "local_markets": local_market_progress(done),
          "people": [dict(who=w, units=units.get(w, {}), **{k: v for k, v in q.items()}) for w, q in people.items()],
          "in_progress": [dict(task_id=c.get("task_id"), type=ttype.get(c.get("task_id"), ""), who=c.get("who"),
                               claimed_at=c.get("claimed_at"), stale=states.get(c.get("task_id")) == "stale") for c in openc],
@@ -469,7 +492,7 @@ def write_status():
          "released": [dict(at=r[0], task_id=r[1], who=r[2], why=(r[3] if len(r) > 3 else "")[:400]) for r in reversed(rel_rows)]}
     (WT / "status.json").write_text(json.dumps(J, indent=1))
     # names-free summary for public pages (volunteers' names stay out of it)
-    P = {"generated": J["generated"], "issues": J["issues"], "dun": J["dun"],
+    P = {"generated": J["generated"], "issues": J["issues"], "dun": J["dun"], "local_markets": J["local_markets"],
          "by_type": {k: {"open": v.get("ready", 0), "in_progress": v.get("claimed", 0), "done": v.get("done", 0)}
                      for k, v in by_type.items()},
          "tasks_done_24h": sum(1 for d in done if d.get("done_at") and _age_h(d["done_at"]) <= 24),
