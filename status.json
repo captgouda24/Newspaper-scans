@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:49:40.527895+00:00",
+ "generated": "2026-12-06T18:50:02.331083+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642194,
    "held": 0,
    "pilot": 0,
-   "claimed": 11,
+   "claimed": 10,
    "stale": 0,
-   "done": 97
+   "done": 98
   }
  },
  "issues": {
-  "issues": 115,
-  "pages": 504,
+  "issues": 116,
+  "pages": 508,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -103,7 +103,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -235,7 +235,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -311,7 +311,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -490,7 +490,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 29,
+    "issues_complete": 35,
     "market_reports": 69,
     "quotes": 763
    },
@@ -518,40 +518,40 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 80,
-    "pages": 295,
+    "issues_touched": 81,
+    "pages": 299,
     "ads": 2222,
     "items": 6930,
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 80,
-    "market_reports": 181,
-    "quotes": 2018
+    "issues_complete": 69,
+    "market_reports": 184,
+    "quotes": 2037
    },
    "checked": "2026-12-06T18:33:38.139470+00:00",
    "calib": [],
-   "done": 88,
-   "items": 4240,
-   "last": "2026-12-06T18:49:35.415570+00:00",
-   "open": 2,
+   "done": 89,
+   "items": 4259,
+   "last": "2026-12-06T18:49:59.152723+00:00",
+   "open": 1,
    "by_type": {
     "market_tables": {
-     "tasks": 67,
-     "items": 2018
+     "tasks": 68,
+     "items": 2037
     },
     "ads_page": {
      "tasks": 21,
      "items": 2222
     }
    },
-   "done_24h": 88,
-   "done_7d": 88,
+   "done_24h": 89,
+   "done_7d": 89,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T18:49:38.162792+00:00",
+    "at": "2026-12-06T18:50:01.766900+00:00",
     "five_hour": {
-     "used_pct": 70.0,
+     "used_pct": 71.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
@@ -937,13 +937,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84020594_18721012e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:46:25.473224+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84026836_18720109e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -994,6 +987,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84020594_18721012e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T18:46:25.473224+00:00",
+   "done_at": "2026-12-06T18:49:59.152723+00:00",
+   "items": 19,
+   "tokens": 106106,
+   "usage": "",
+   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 3 reports/19 q. s01 Philadelphia Markets Oct 12 (7 q; 'Rye corn dull' no rye price; '$1,80' comma -> 1 warning; cents assumed). s02 gold close 112 7/8. s04 Stocks, Gold (11 q; US 81 6s '116 ?/8' null; 2nd 1865 114 3/4 partly; '7-20s' as printed). s03 none. Usage meter not visible."
+  },
   {
    "task_id": "MT_sn87062253_18730303e1",
    "type": "market_tables",
@@ -1532,17 +1536,6 @@
    "tokens": 99162,
    "usage": "",
    "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p4 securities + wholesale 21 q: 10 security fractions blurred -> '?' with null numbers (Gold 112 3/?, 1881 6s, 5-20s 1862/1864/1865/1866/1867, Delaware, Erie, Reading), UP '35 ?/4' and corn '6?c' null; banker street no. unclear. Board of Trade item quantities only, not recorded. p1-p3 no re"
-  },
-  {
-   "task_id": "MT_sn84020594_18720717e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T16:36:28.827732+00:00",
-   "done_at": "2026-12-06T16:38:25.934409+00:00",
-   "items": 31,
-   "tokens": 106525,
-   "usage": "",
-   "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p1 Philadelphia Markets 17 q: white oats low '43?' blotted, null (maybe 43 1/2). p2 gold close '114 1/?' null (1/4 or 1/2). p4 Financial and Commercial 13 q (2 building-loan premiums + gold/securities): 5 fractions unreadable, null (Gold 114 ?/8, 1864 115 ?/8, 1865 116 1/?, 1865 2nd 114 ?/8"
   }
  ],
  "released": [
