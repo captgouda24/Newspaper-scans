@@ -6,7 +6,7 @@ Generated 2026-12-06 03:27 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 2924 | 0 | 0 | 2 | 0 | 18 |
+| ads_page | 2923 | 0 | 0 | 3 | 0 | 18 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 1 | 16489 | 0 | 0 | 0 | 13 |
 
@@ -14,7 +14,7 @@ Generated 2026-12-06 03:27 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 03:17 |  | 0 | 3 | 64 | 0 min ago |
+| David Gringras | 2026-12-06 03:17 |  | 1 | 3 | 64 | 0 min ago |
 | Noah Collins | 2026-12-06 03:25 |  | 1 | 3 | 82 | 2 min ago |
 | Ame | 2026-12-06 02:51 | dun_refbook_pages: pass | 1 | 5 | 6030 | 5 min ago |
 | Nathan Nguyen | 2026-12-06 03:15 |  | 0 | 1 | 38 | 9 min ago |
@@ -27,7 +27,7 @@ Generated 2026-12-06 03:27 UTC, after the latest queue action. It updates whenev
 | Claude pilot E |  |  | 0 | 4 | 100 | 9.1 h ago |
 | Claude pilot H |  |  | 0 | 2 | 50 | 9.1 h ago |
 | Claude pilot G |  |  | 0 | 2 | 50 | 9.1 h ago |
-| Claude pilot J |  |  | 0 | 1 | 25 | 9.1 h ago |
+| Claude pilot J |  |  | 0 | 1 | 25 | 9.2 h ago |
 | Claude pilot I |  |  | 0 | 1 | 25 | 9.2 h ago |
 | Claude pilot C |  |  | 0 | 2 | 50 | 9.3 h ago |
 | Claude pilot F |  |  | 0 | 2 | 50 | 9.4 h ago |
@@ -39,6 +39,7 @@ Generated 2026-12-06 03:27 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| AP_sn85042354_19100101e1_p01 | ads_page | David Gringras | 2026-12-06 03:27 | 0 min |
 | AP_sn85042354_19100101e1_p07 | ads_page | Noah Collins | 2026-12-06 03:25 | 2 min |
 | AP_sn85042354_19050102e1_p05 | ads_page | Ame | 2026-12-06 03:23 | 5 min |
 
