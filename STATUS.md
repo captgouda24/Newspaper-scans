@@ -1,12 +1,12 @@
 # Queue status
 
-Generated 2026-12-06 04:48 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 04:49 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 9218401 | 0 | 0 | 16 | 0 | 69 |
+| ads_page | 9218401 | 0 | 0 | 15 | 0 | 70 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 0 | 16489 | 0 | 1 | 0 | 13 |
 
@@ -14,13 +14,13 @@ Generated 2026-12-06 04:48 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 03:17 |  | 5 | 28 | 1214 | 0 min ago |
+| David Gringras | 2026-12-06 03:17 |  | 4 | 29 | 1346 | 0 min ago |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 2 min ago |
-| Nathan Nguyen | 2026-12-06 04:33 |  | 6 | 9 | 636 | 2 min ago |
+| Nathan Nguyen | 2026-12-06 04:33 |  | 6 | 9 | 636 | 3 min ago |
 | Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 7 min ago |
 | Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 40 min ago |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 42 min ago |
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 101 min ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 102 min ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 7.9 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 8.1 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 10.2 h ago |
@@ -43,18 +43,17 @@ Generated 2026-12-06 04:48 UTC, after the latest queue action. It updates whenev
 | AP_sn84020594_18720216e1_p03 | ads_page | David Gringras | 2026-12-06 04:48 | 0 min |
 | AP_sn84026836_18711215e1_p01 | ads_page | David Gringras | 2026-12-06 04:48 | 0 min |
 | AP_sn84026822_18700929e1_p03 | ads_page | David Gringras | 2026-12-06 04:48 | 0 min |
-| AP_sn84026822_18701124e1_p01 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 2 min |
-| AP_sn84026837_18720403e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 2 min |
-| AP_sn84020594_18720119e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 2 min |
-| AP_sn84026836_18720312e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 2 min |
+| AP_sn84026822_18701124e1_p01 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 3 min |
+| AP_sn84026837_18720403e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 3 min |
+| AP_sn84020594_18720119e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 3 min |
+| AP_sn84026836_18720312e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 3 min |
 | AP_sn84020594_18720216e1_p01 | ads_page | Nathan Nguyen | 2026-12-06 04:46 | 3 min |
-| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 8 min |
-| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 8 min |
+| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 9 min |
+| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 9 min |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 9 min |
 | AP_sn84020594_18720129e1_p03 | ads_page | David Gringras | 2026-12-06 04:38 | 11 min |
-| AP_sn84026836_18720109e1_p03 | ads_page | David Gringras | 2026-12-06 04:37 | 11 min |
 | AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 11 min |
-| AP_sn84026836_18720213e1_p01 | ads_page | Nathan Nguyen | 2026-12-06 04:36 | 12 min |
+| AP_sn84026836_18720213e1_p01 | ads_page | Nathan Nguyen | 2026-12-06 04:36 | 13 min |
 | AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 40 min |
 | Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 40 min |
 
@@ -62,6 +61,7 @@ Generated 2026-12-06 04:48 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| AP_sn84026836_18720109e1_p03 | ads_page | David Gringras | 2026-12-06 04:49 | 11 min |  | model: Claude Opus 5.5, medium effort (coordinator + 1 worker per page). budget: collaborator asked to slow to ~1-2 tasks at a time. usag... |
 | AP_sn84020594_18720306e1_p03 | ads_page | David Gringras | 2026-12-06 04:48 | 11 min |  | model: Claude Opus 5.5, medium effort (coordinator + 1 worker per page, batch mode). budget: until session limit. usage meter not read. N... |
 | AP_sn84026836_18711117e1_p03 | ads_page | David Gringras | 2026-12-06 04:48 | 10 min |  | model: Claude Opus 5.5, medium effort (coordinator + 1 worker per page, batch mode). budget: until session limit. usage meter not read. N... |
 | AP_sn84026822_18700407e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:46 | 6 min |  | budget: keep going until NO WORK OPEN, told to stop, or usage runs low (session allowance). Model claude-opus-5-5; one worker subagent pe... |
@@ -86,7 +86,6 @@ Generated 2026-12-06 04:48 UTC, after the latest queue action. It updates whenev
 | AP_sn85042354_19101001e1_p01 | ads_page | David Gringras | 2026-12-06 04:08 | 5 min |  | model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. Issue has 10 pages on... |
 | AP_sn85042354_19101001e1_p07 | ads_page | David Gringras | 2026-12-06 04:08 | 4 min |  | model: Claude Opus 5.5, medium effort (coordinator + 1 worker). budget: until session limit. usage meter not read. Issue has 10 pages on ... |
 | AP_sn85042354_19050401e1_p05 | ads_page | Noah Collins | 2026-12-06 04:07 | 8 min |  | budget: until 5-hour limit; model Claude Opus 5.5 medium effort (worker subagents per page); usage meter not reported. s05: 14 ads; two p... |
-| AP_sn85042354_19150101e1_p01 | ads_page | David Gringras | 2026-12-06 04:03 | 5 min |  | model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s01 (front page): 0 a... |
 
 ## Recently released (latest 10)
 
