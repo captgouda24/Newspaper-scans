@@ -10,7 +10,7 @@ Generated 2026-12-06 22:56 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 23310 | 0 | 0 | 1 | 0 | 5 |
+| market_local | 23311 | 0 | 0 | 0 | 0 | 5 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 1 | 4 | 4761 | 1 min ago |  | 86% | 2026-12-11 14:00 | 1 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 4 | 4761 | 1 min ago |  | 86% | 2026-12-11 14:00 | 1 min ago |
 | Ame | 2026-12-06 22:41 | dun_refbook_pages: pass | 0 | 21 | 24541 | 10 min ago | 37% | 49% | 2026-12-08 19:00 | 10 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 105 min ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 108 min ago | 35% | 85% | 2026-12-07 11:00 | 108 min ago |
@@ -50,7 +50,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn82016419_18700114e1 | market_local | Claude (owner session) | 2026-12-06 22:55 | 1 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 15.8 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 15.8 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 15.8 h |
@@ -96,6 +95,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-06 22:56 | ML_sn82016419_18700114e1 | Claude (owner session) | owner test of prelocate_batch; left for a collaborator |
 | 2026-12-06 22:56 | ML_sn84028385_18700112e1 | Claude (owner session) | owner test of prelocate_batch; left for a collaborator |
 | 2026-12-06 22:56 | ML_sn84027239_18700112e1 | Claude (owner session) | owner test of prelocate_batch; left for a collaborator |
 | 2026-12-06 19:24 | M00236 | claude-owner-session | owner test of map_edges setup; released |
@@ -105,4 +105,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-06 19:18 | MT_sn84020594_18730412e1 | Lorenzo Ruffino | Released unworked: claim skipped Dun (priority) for want of calibration; calibrating Dun first |
 | 2026-12-06 19:18 | MT_sn84020594_18720826e1_R | Lorenzo Ruffino | Released unworked: claim skipped Dun (priority) for want of calibration; calibrating Dun first |
 | 2026-12-06 19:15 | MT_sn84026837_18730403e1 | Benjamin Bjerkan-Wade | www.loc.gov item JSON returns 403 Cloudflare challenge from this network; no pages fetched |
-| 2026-12-06 19:14 | MT_sn84026837_18730305e1 | Benjamin Bjerkan-Wade | www.loc.gov item JSON returns 403 Cloudflare challenge from this network; no pages fetched |
