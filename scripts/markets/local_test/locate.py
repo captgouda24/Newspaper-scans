@@ -8,13 +8,15 @@ def norm(t): return t.replace('«','s').replace('»','$')
 def lines(path):
     x=open(path,encoding='utf-8',errors='replace').read()
     pg=re.search(r'<Page [^>]*>',x).group(0)
-    H=int(re.search(r'HEIGHT="(\d+)"',pg).group(1)); W=int(re.search(r'WIDTH="(\d+)"',pg).group(1))
+    H=float(re.search(r'HEIGHT="([\d.]+)"',pg).group(1)); W=float(re.search(r'WIDTH="([\d.]+)"',pg).group(1))
     out=[]
-    for blk in re.finditer(r'<TextBlock [^>]*HPOS="(\d+)" VPOS="(\d+)" WIDTH="(\d+)" HEIGHT="(\d+)"[^>]*>(.*?)</TextBlock>',x,re.S):
-        bx0=int(blk.group(1))/W; bx1=(int(blk.group(1))+int(blk.group(3)))/W
-        for ln in re.finditer(r'<TextLine [^>]*HPOS="(\d+)" VPOS="(\d+)" WIDTH="(\d+)" HEIGHT="(\d+)"[^>]*>(.*?)</TextLine>',blk.group(5),re.S):
-            h,v,w,hh=map(int,ln.groups()[:4])
-            t=norm(' '.join(html.unescape(s) for s in re.findall(r'CONTENT="([^"]*)"',ln.group(5))))
+    def att(tag,k):
+        m=re.search(r'\b'+k+r'="([\d.]+)"',tag); return float(m.group(1)) if m else 0.0
+    for blk in re.finditer(r'(<TextBlock\b[^>]*>)(.*?)</TextBlock>',x,re.S):
+        bt=blk.group(1); bx0=att(bt,'HPOS')/W; bx1=(att(bt,'HPOS')+att(bt,'WIDTH'))/W
+        for ln in re.finditer(r'(<TextLine\b[^>]*>)(.*?)</TextLine>',blk.group(2),re.S):
+            lt=ln.group(1); h,v,w,hh=att(lt,'HPOS'),att(lt,'VPOS'),att(lt,'WIDTH'),att(lt,'HEIGHT')
+            t=norm(' '.join(html.unescape(s) for s in re.findall(r'CONTENT="([^"]*)"',ln.group(2))))
             out.append(dict(x0=h/W,y0=v/H,x1=(h+w)/W,y1=(v+hh)/H,t=t,bx0=bx0,bx1=bx1))
     # merge fragments on the same printed row within one column: attach every line to the leftmost line it shares a row with
     out.sort(key=lambda l:l['x0'])
