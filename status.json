@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:08:19.007350+00:00",
+ "generated": "2026-12-06T04:08:31.739424+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 9218435,
    "held": 0,
    "pilot": 0,
-   "claimed": 4,
+   "claimed": 3,
    "stale": 0,
-   "done": 47
+   "done": 48
   }
  },
  "issues": {
   "issues": 13,
-  "pages": 92,
+  "pages": 94,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -145,7 +145,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -243,7 +243,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -303,10 +303,10 @@
    "who": "David Gringras",
    "units": {
     "issues_touched": 8,
-    "pages": 27,
-    "ads": 310,
-    "items": 992,
-    "priced_items": 555,
+    "pages": 29,
+    "ads": 328,
+    "items": 1044,
+    "priced_items": 571,
     "dun_pages": 0,
     "dun_lines": 0,
     "issues_complete": 0,
@@ -315,18 +315,18 @@
    },
    "checked": "2026-12-06T03:17:51.648572+00:00",
    "calib": [],
-   "done": 17,
-   "items": 310,
-   "last": "2026-12-06T04:08:10.725514+00:00",
-   "open": 2,
+   "done": 18,
+   "items": 328,
+   "last": "2026-12-06T04:08:31.330223+00:00",
+   "open": 1,
    "by_type": {
     "ads_page": {
-     "tasks": 17,
-     "items": 310
+     "tasks": 18,
+     "items": 328
     }
    },
-   "done_24h": 17,
-   "done_7d": 17,
+   "done_24h": 18,
+   "done_7d": 18,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -339,7 +339,7 @@
     "priced_items": 368,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -662,13 +662,6 @@
  ],
  "in_progress": [
   {
-   "task_id": "AP_sn85042354_19101001e1_p01",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T04:03:56.387246+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn85042354_19101001e1_p11_R",
    "type": "ads_page",
    "who": "David Gringras",
@@ -691,6 +684,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn85042354_19101001e1_p01",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T04:03:56.387246+00:00",
+   "done_at": "2026-12-06T04:08:31.330223+00:00",
+   "items": 18,
+   "tokens": 327126,
+   "usage": "",
+   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. Issue has 10 pages on loc.gov (params 12). s01 (front page): 1 doubtful ad (Belt temperature box); masthead ears, trustee-sale news brief and Millard Davis mention in news left out. s02 (printed p2): 17 ads; Wilson Line schedule, Eden Lodge, Ministerial Union and 2 death notices reco"
+  },
   {
    "task_id": "AP_sn85042354_19101001e1_p07",
    "type": "ads_page",
@@ -1229,17 +1233,6 @@
    "tokens": null,
    "usage": "",
    "notes": "Model: Claude Opus 5.5 (coordinator + column subagents). 0 hard errors; spot-check 10/10. Image 300 L c1-c2 reused verbatim from my calibration run (byte-identical crops; that transcription scored 99.6%). TOWN ATTRIBUTION FIX: column workers wrote T|?|cont at column tops and missed full-width headings, so build_rows' ? heuristics mislabeled ~600 rows (e.g. Davenport firms as DARBYVILLE, top of 299"
-  },
-  {
-   "task_id": "Djan1910v167p1_0303",
-   "type": "dun_refbook_pages",
-   "who": "Jack Whitcomb",
-   "claimed_at": "2026-12-05T22:48:45.436680+00:00",
-   "done_at": "2026-12-05T23:00:35.500330+00:00",
-   "items": 2963,
-   "tokens": null,
-   "usage": "",
-   "notes": "model claude-opus-5-5 (session effort setting: medium); coordinator + 20 column subagents. Calibration re-run this session: pass (recall .993, firm .989, cap .989, credit .993). Crop grid misaligned with printed columns on both images (crops.py boxes shifted ~150-420px; columns split at rules on 303 R and 304 L/R); workers transcribed true printed columns from wider full-res IIIF regions; adjacent"
   }
  ],
  "released": [
