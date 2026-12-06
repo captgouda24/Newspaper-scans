@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T07:00:50.314131+00:00",
+ "generated": "2026-12-06T07:00:57.822400+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642278,
    "held": 0,
    "pilot": 0,
-   "claimed": 6,
+   "claimed": 5,
    "stale": 0,
-   "done": 14
+   "done": 15
   }
  },
  "issues": {
   "issues": 50,
-  "pages": 224,
+  "pages": 226,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -60,7 +60,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -158,7 +158,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 3,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -188,7 +188,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -218,7 +218,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -316,7 +316,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -405,35 +405,35 @@
   {
    "who": "David Gringras",
    "units": {
-    "issues_touched": 32,
-    "pages": 111,
+    "issues_touched": 33,
+    "pages": 115,
     "ads": 3694,
     "items": 11897,
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 32,
-    "market_reports": 50,
-    "quotes": 583
+    "issues_complete": 22,
+    "market_reports": 53,
+    "quotes": 632
    },
    "checked": "2026-12-06T05:11:03.863368+00:00",
    "calib": [],
-   "done": 62,
-   "items": 4277,
-   "last": "2026-12-06T07:00:49.711585+00:00",
-   "open": 6,
+   "done": 63,
+   "items": 4326,
+   "last": "2026-12-06T07:00:57.153648+00:00",
+   "open": 5,
    "by_type": {
     "ads_page": {
      "tasks": 48,
      "items": 3694
     },
     "market_tables": {
-     "tasks": 14,
-     "items": 583
+     "tasks": 15,
+     "items": 632
     }
    },
-   "done_24h": 62,
-   "done_7d": 62,
+   "done_24h": 63,
+   "done_7d": 63,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -446,7 +446,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 7,
     "market_reports": 0,
     "quotes": 0
    },
@@ -790,13 +790,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026836_18720213e1",
-   "type": "market_tables",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T06:53:51.029964+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720207e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -854,6 +847,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026836_18720213e1",
+   "type": "market_tables",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T06:53:51.029964+00:00",
+   "done_at": "2026-12-06T07:00:57.153648+00:00",
+   "items": 49,
+   "tokens": 126434,
+   "usage": "",
+   "notes": "3 reports, all p3 col 1. Comma-decimal prices '1,25' and '6,25' kept as printed (validator warnings). Several securities fractions/digits and damaged Brandywine Mills low figures '?' with null numbers. Wilmington Markets retail prices skewed against their lines in the scan; matched in order 14 to 14 (noted). Usage meter about 20% plan-wide (as read by the collaborator, other sessions running)."
+  },
   {
    "task_id": "MT_sn84026837_18720510e1",
    "type": "market_tables",
@@ -1392,17 +1396,6 @@
    "tokens": 343218,
    "usage": "",
    "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers split by column number (8 cols: L 1-4, R 5-8), merged/renumbered by coordinator; column counts match. p1 is all news except 3 doubtful publisher puffs under 'Literature and Journalism' (Zell's Encyclopedia, Lady's Friend, Nursery) recorded as possible reading notices. Inconsistency: on p2"
-  },
-  {
-   "task_id": "AP_sn84020594_18720216e1_p01",
-   "type": "ads_page",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T04:46:17.570555+00:00",
-   "done_at": "2026-12-06T04:56:53.570801+00:00",
-   "items": 110,
-   "tokens": 382622,
-   "usage": "",
-   "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers split by column number (7 cols: L 1-3, R 4-7), merged/renumbered by coordinator; column counts match. Validator 0 errors, 1 warning ('1 50'=150). p1: Marriages/Deaths, event locals and Philadelphia market report not recorded; Ogle & Miller card and 3 auction notices under it are 4 records"
   }
  ],
  "released": [

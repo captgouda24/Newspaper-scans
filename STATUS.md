@@ -9,13 +9,13 @@ Generated 2026-12-06 07:00 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 5 | 0 | 109 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
-| market_tables | 2642278 | 0 | 0 | 6 | 0 | 14 |
+| market_tables | 2642278 | 0 | 0 | 5 | 0 | 15 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 6 | 62 | 4277 | 0 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 5 | 63 | 4326 | 0 min ago |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 24 min ago |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 35 min ago |
 | Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 112 min ago |
@@ -46,9 +46,8 @@ Generated 2026-12-06 07:00 UTC, after the latest queue action. It updates whenev
 | MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 0 min |
 | MT_sn84026837_18720520e1 | market_tables | David Gringras | 2026-12-06 07:00 | 0 min |
 | MT_sn84020594_18720101e1 | market_tables | David Gringras | 2026-12-06 07:00 | 0 min |
-| MT_sn84020594_18720521e1 | market_tables | David Gringras | 2026-12-06 07:00 | 0 min |
-| MT_sn84020594_18720403e1 | market_tables | David Gringras | 2026-12-06 07:00 | 0 min |
-| MT_sn84026836_18720213e1 | market_tables | David Gringras | 2026-12-06 06:53 | 7 min |
+| MT_sn84020594_18720521e1 | market_tables | David Gringras | 2026-12-06 07:00 | 1 min |
+| MT_sn84020594_18720403e1 | market_tables | David Gringras | 2026-12-06 07:00 | 1 min |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.3 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.3 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.3 h |
@@ -60,6 +59,7 @@ Generated 2026-12-06 07:00 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| MT_sn84026836_18720213e1 | market_tables | David Gringras | 2026-12-06 07:00 | 7 min |  | 3 reports, all p3 col 1. Comma-decimal prices '1,25' and '6,25' kept as printed (validator warnings). Several securities fractions/digits... |
 | MT_sn84026837_18720510e1 | market_tables | David Gringras | 2026-12-06 07:00 | 7 min |  | 3 reports: p1 Philadelphia Commercial (8 rows), p1 John McLear & Son bond-exchange ad (6 rows, 'also an ad'), p4 Financial and Commercial... |
 | MT_sn84026822_18700804e1 | market_tables | David Gringras | 2026-12-06 06:58 | 5 min |  | 3 reports, all p3 Financial and Commercial column (Domestic, Philadelphia, Baltimore markets); pp1, 2, 4 none. Philadelphia superfine flo... |
 | MT_sn84020594_18720216e1 | market_tables | David Gringras | 2026-12-06 06:58 | 5 min |  | 4 reports. White wheat '$1.70@1 80 1/2' (no decimal point), high recorded 1.805 with note; five p4 bond-table fractions illegible ('?/?',... |
@@ -84,7 +84,6 @@ Generated 2026-12-06 07:00 UTC, after the latest queue action. It updates whenev
 | AP_sn84020594_18720521e1_p03 | ads_page | David Gringras | 2026-12-06 06:25 | 14 min |  | s03 (81 ads): no page number or dateline; castor-set price .90 or .96 left null; Inman steerage to Paris read as 38 ('fairly clear', coul... |
 | AP_sn84026837_18720607e1_p01 | ads_page | Krutarth | 2026-12-06 06:24 | 7 min |  | budget: 2 tasks (this is 1 of 2). Model: Claude Opus 5.5 (claude-opus-5-5), medium effort, 1 worker per page, run in parallel with anothe... |
 | AP_sn84026836_18711215e1_p01 | ads_page | Thadeus | 2026-12-06 06:17 | 16 min |  | budget: until 5-hour limit (stopping before paid extra usage). Model: Claude Opus 5.5, medium effort, one worker per page. s01: 55 ads, c... |
-| AP_sn84020594_18720423e1_p03 | ads_page | David Gringras | 2026-12-06 06:16 | 41 min |  | s03 (96 ads): all-ad page, 7 cols, blank top margin so identification from params; Mason & Hamlin 'up to $1,500 each' confirmed at zoom (... |
 
 ## Recently released (latest 10)
 
