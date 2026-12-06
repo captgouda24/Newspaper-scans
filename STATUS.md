@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 03:11 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 03:13 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -14,21 +14,22 @@ Generated 2026-12-06 03:11 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Noah Collins | 2026-12-06 03:08 |  | 1 | 1 | 5 | 0 min ago |
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 4 min ago |
-| Ame | 2026-12-06 02:51 | dun_refbook_pages: pass | 1 | 3 | 5943 | 20 min ago |
+| Nathan Nguyen | 2026-12-06 03:13 |  | 0 | 0 | 0 | 0 min ago |
+| Noah Collins | 2026-12-06 03:08 |  | 1 | 1 | 5 | 2 min ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 6 min ago |
+| Ame | 2026-12-06 02:51 | dun_refbook_pages: pass | 1 | 3 | 5943 | 22 min ago |
 | Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 4.2 h ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 6.3 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 6.5 h ago |
-| Claude pilot L |  |  | 0 | 1 | 25 | 8.5 h ago |
+| Claude pilot L |  |  | 0 | 1 | 25 | 8.6 h ago |
 | Claude pilot K |  |  | 0 | 1 | 25 | 8.8 h ago |
 | Claude pilot E |  |  | 0 | 4 | 100 | 8.9 h ago |
 | Claude pilot H |  |  | 0 | 2 | 50 | 8.9 h ago |
 | Claude pilot G |  |  | 0 | 2 | 50 | 8.9 h ago |
 | Claude pilot J |  |  | 0 | 1 | 25 | 8.9 h ago |
 | Claude pilot I |  |  | 0 | 1 | 25 | 8.9 h ago |
-| Claude pilot C |  |  | 0 | 2 | 50 | 9.0 h ago |
-| Claude pilot F |  |  | 0 | 2 | 50 | 9.1 h ago |
+| Claude pilot C |  |  | 0 | 2 | 50 | 9.1 h ago |
+| Claude pilot F |  |  | 0 | 2 | 50 | 9.2 h ago |
 | Claude pilot D |  |  | 0 | 2 | 50 | 9.2 h ago |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 9.5 h ago |
 | Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 9.8 h ago |
@@ -37,8 +38,8 @@ Generated 2026-12-06 03:11 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| AP_sn85042354_19050701e1_p01 | ads_page | Noah Collins | 2026-12-06 03:11 | 0 min |
-| AP_sn85042354_19050102e1_p01 | ads_page | Ame | 2026-12-06 02:51 | 20 min |
+| AP_sn85042354_19050701e1_p01 | ads_page | Noah Collins | 2026-12-06 03:11 | 2 min |
+| AP_sn85042354_19050102e1_p01 | ads_page | Ame | 2026-12-06 02:51 | 22 min |
 
 ## Recently finished (latest 25)
 
