@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 06:54 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 06:55 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,17 +9,17 @@ Generated 2026-12-06 06:54 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 5 | 0 | 109 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
-| market_tables | 2642283 | 0 | 0 | 6 | 0 | 9 |
+| market_tables | 2642283 | 0 | 0 | 5 | 0 | 10 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 6 | 57 | 4095 | 0 min ago |
-| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 17 min ago |
-| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 29 min ago |
-| Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 105 min ago |
-| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 2.1 h ago |
+| David Gringras | 2026-12-06 05:11 |  | 5 | 58 | 4122 | 0 min ago |
+| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 19 min ago |
+| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 30 min ago |
+| Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 107 min ago |
+| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 2.2 h ago |
 | Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 2.2 h ago |
 | Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 2.8 h ago |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 2.8 h ago |
@@ -33,7 +33,7 @@ Generated 2026-12-06 06:54 UTC, after the latest queue action. It updates whenev
 | Claude pilot G |  |  | 0 | 2 | 50 | 12.6 h ago |
 | Claude pilot J |  |  | 0 | 1 | 25 | 12.6 h ago |
 | Claude pilot I |  |  | 0 | 1 | 25 | 12.6 h ago |
-| Claude pilot C |  |  | 0 | 2 | 50 | 12.7 h ago |
+| Claude pilot C |  |  | 0 | 2 | 50 | 12.8 h ago |
 | Claude pilot F |  |  | 0 | 2 | 50 | 12.9 h ago |
 | Claude pilot D |  |  | 0 | 2 | 50 | 12.9 h ago |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 13.2 h ago |
@@ -43,15 +43,14 @@ Generated 2026-12-06 06:54 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| MT_sn84026837_18720510e1 | market_tables | David Gringras | 2026-12-06 06:53 | 0 min |
-| MT_sn84026836_18720213e1 | market_tables | David Gringras | 2026-12-06 06:53 | 0 min |
-| MT_sn84026822_18700804e1 | market_tables | David Gringras | 2026-12-06 06:53 | 0 min |
-| MT_sn84020594_18720216e1 | market_tables | David Gringras | 2026-12-06 06:53 | 0 min |
-| MT_sn84026837_18720403e1 | market_tables | David Gringras | 2026-12-06 06:53 | 0 min |
-| MT_sn84020594_18720306e1 | market_tables | David Gringras | 2026-12-06 06:48 | 6 min |
-| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.2 h |
-| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.2 h |
-| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.2 h |
+| MT_sn84026837_18720510e1 | market_tables | David Gringras | 2026-12-06 06:53 | 2 min |
+| MT_sn84026836_18720213e1 | market_tables | David Gringras | 2026-12-06 06:53 | 2 min |
+| MT_sn84026822_18700804e1 | market_tables | David Gringras | 2026-12-06 06:53 | 2 min |
+| MT_sn84020594_18720216e1 | market_tables | David Gringras | 2026-12-06 06:53 | 2 min |
+| MT_sn84020594_18720306e1 | market_tables | David Gringras | 2026-12-06 06:48 | 8 min |
+| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.3 h |
+| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.3 h |
+| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.3 h |
 | AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 2.3 h |
 | AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 2.8 h |
 | Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 2.8 h |
@@ -60,6 +59,7 @@ Generated 2026-12-06 06:54 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| MT_sn84026837_18720403e1 | market_tables | David Gringras | 2026-12-06 06:55 | 2 min |  | 2 reports: p1 Philadelphia commercial telegraph (15 rows), p4 Financial and Commercial (gold, bonds, Reading stock; 12 rows); pp2-3 none.... |
 | MT_sn84026822_18700929e1 | market_tables | David Gringras | 2026-12-06 06:54 | 6 min |  | 6 reports, all p3 'Financial and Commercial' column: Wilmington securities/gold, Domestic Markets, Philadelphia, Baltimore, Philadelphia ... |
 | MT_sn84026837_18720412e1 | market_tables | David Gringras | 2026-12-06 06:52 | 5 min |  | 2 reports: s01 Philadelphia 'Commercial' telegraph report, s04 Wilmington 'Financial and Commercial' gold and bonds. Lard '8 3/?a9' denom... |
 | MT_sn84026836_18711117e1 | market_tables | David Gringras | 2026-12-06 06:51 | 3 min |  | 4 reports: p2 City Markets (prose, 34 rows), p2 Wood and Oysters (doubtful news item, 3 rows), p3 Financial and Commercial (securities/go... |
@@ -84,7 +84,6 @@ Generated 2026-12-06 06:54 UTC, after the latest queue action. It updates whenev
 | AP_sn84020594_18720521e1_p01 | ads_page | David Gringras | 2026-12-06 06:16 | 35 min |  | s01 (39 ads): front page, Tue May 21 1872, Vol. VII No. 1745; worn digits in Archambault price list null; overview x labels drift, boxes ... |
 | AP_sn84020594_18720511e1_p03 | ads_page | Krutarth | 2026-12-06 06:15 | 19 min |  | budget: 1 task (trial). Model: Claude Opus 5.5 (claude-opus-5-5), medium effort, 1 worker per page. usage 5h 2%->26%, weekly 14%->17% (NO... |
 | AP_sn84020594_18720423e1_p01 | ads_page | Thadeus | 2026-12-06 06:13 | 12 min |  | budget: until 5-hour limit (stopping before paid extra usage). Model: Claude Opus 5.5, medium effort, one worker per page. s01: 30 ads, c... |
-| AP_sn84020594_18720216e1_p03 | ads_page | Thadeus | 2026-12-06 05:59 | 11 min |  | budget: 1 task (trial). Model: Claude Opus 5.5, medium effort, one worker per page. s03: 83 ads; s04: 105 ads; column counts match on bot... |
 
 ## Recently released (latest 10)
 
