@@ -112,6 +112,17 @@ function dunBar(u) {
     <div class="bar"><i style="width:${Math.min(pct, 100).toFixed(3)}%"></i></div>
     <div class="k">${u.images_done.toLocaleString()} of ${u.images_total.toLocaleString()} scan images (each is a two-page spread) &middot; ${pct.toFixed(2)}%. Pages done twice for accuracy checks count once.</div>`;
 }
+function localBar(m) {
+  if (!m || !m.issues_total) return "";
+  const pct = 100 * m.issues_done / m.issues_total, q = m.issues_quarterly || 0, qd = Math.min(m.issues_done, q), qp = q ? 100 * qd / q : 0;
+  return `<div class="k">Top priority: local market prices (the prices paid in town), small-town papers in Kansas, Nebraska, Iowa, Ohio and Michigan, one issue a month, 1870&ndash;1922</div>
+    <div class="v">${m.issues_done.toLocaleString()} of ${m.issues_total.toLocaleString()} issues checked for a local market report</div>
+    <div class="bar"><i style="width:${Math.min(pct, 100).toFixed(3)}%"></i></div>
+    <div class="k">First pass (January, April, July and October issues): ${qd.toLocaleString()} of ${q.toLocaleString()} &middot; ${qp.toFixed(2)}%</div>
+    <div class="bar" style="height:6px"><i style="width:${Math.min(qp, 100).toFixed(3)}%"></i></div>
+    <div class="k">${(m.issues_with_local||0).toLocaleString()} issues with a local market report &middot; ${(m.price_rows||0).toLocaleString()} local prices transcribed &middot; ${(m.papers_with_local||0)} of ${m.papers_total} papers print one</div>
+    <div style="margin-bottom:18px"></div>`;
+}
 function goal(d) {
   const el = document.getElementById("goal");
   if (!target || !target.core) { el.innerHTML = '<div class="k">The target number of issues has not loaded.</div>'; return; }
@@ -119,7 +130,7 @@ function goal(d) {
   const T = G.issues, TP = G.pages || 0, n = (d.issues && d.issues.issues) || 0, pg = (d.issues && d.issues.pages) || 0;
   const pct = T ? 100 * n / T : 0;
   const round = x => x >= 1e6 ? (x / 1e6).toFixed(2) + " million" : x.toLocaleString();
-  el.innerHTML = `<div class="k">The whole job: every issue of every newspaper in Chronicling America, ${G.from}&ndash;${G.to}</div>
+  el.innerHTML = localBar(d.local_markets) + `<div class="k">The whole job: every issue of every newspaper in Chronicling America, ${G.from}&ndash;${G.to}</div>
     <div class="v">About ${esc(round(Math.max(T - n, 0)))} newspaper issues to go (${esc(round(Math.max(TP - pg, 0)))} pages)</div>
     <div class="bar"><i style="width:${Math.min(pct, 100).toFixed(3)}%"></i></div>
     <div class="k">${n.toLocaleString()} issues started (${pg.toLocaleString()} pages) of ${esc(round(T))} issues and ${esc(round(TP))} pages &middot; ${pct < 0.01 && n ? "&lt;0.01" : pct.toFixed(2)}% &middot;
@@ -132,7 +143,7 @@ const ago = ts => { if (!ts) return ""; const m = (Date.now() - Date.parse(ts)) 
   return m < 1 ? "just now" : m < 120 ? Math.round(m) + " min ago" : m < 2880 ? (m/60).toFixed(1) + " h ago" : (m/1440).toFixed(1) + " d ago"; };
 const dur = (a, b) => { const m = (Date.parse(b) - Date.parse(a)) / 60000; return isFinite(m) ? (m < 120 ? Math.round(m) + " min" : (m/60).toFixed(1) + " h") : ""; };
 const local = ts => ts ? new Date(ts).toLocaleString([], {month:"short", day:"numeric", hour:"2-digit", minute:"2-digit"}) : "";
-const label = t => ({dun_refbook_pages:"Dun pages", ads_transcribe:"Ads (crops)", ads_page:"Ads (pages)", market_tables:"Market tables", map_edges:"Map edges", freight_tables:"Freight tables", sanborn_sheets:"Sanborn sheets"}[t] || t);
+const label = t => ({dun_refbook_pages:"Dun pages", ads_transcribe:"Ads (crops)", ads_page:"Ads (pages)", market_tables:"Market tables", market_local:"Local markets", map_edges:"Map edges", freight_tables:"Freight tables", sanborn_sheets:"Sanborn sheets"}[t] || t);
 const UNIT = {dun_refbook_pages:"business lines", ads_transcribe:"ads", ads_page:"pages", market_tables:"issues"};
 const added = p => Object.entries(p.by_type || {}).map(([t, b]) => `${label(t)}: ${b.items.toLocaleString()} ${UNIT[t] || "items"} (${b.tasks} ${b.tasks === 1 ? "task" : "tasks"})`).join("; ") || (p.items ? p.items.toLocaleString() + " items" : "");
 const fmt = n => n ? n.toLocaleString() : "";
