@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:41:48.940673+00:00",
+ "generated": "2026-12-06T04:42:31.137813+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 9218409,
    "held": 0,
    "pilot": 0,
-   "claimed": 14,
+   "claimed": 13,
    "stale": 0,
-   "done": 63
+   "done": 64
   }
  },
  "issues": {
   "issues": 25,
-  "pages": 124,
+  "pages": 126,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -51,7 +51,7 @@
     "priced_items": 305,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -209,7 +209,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,7 +277,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -343,7 +343,7 @@
     "priced_items": 1080,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -366,31 +366,31 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 4,
-    "pages": 11,
-    "ads": 285,
-    "items": 1112,
-    "priced_items": 457,
+    "issues_touched": 5,
+    "pages": 13,
+    "ads": 313,
+    "items": 1249,
+    "priced_items": 471,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T04:33:45.949424+00:00",
    "calib": [],
-   "done": 6,
-   "items": 285,
-   "last": "2026-12-06T04:40:51.361941+00:00",
-   "open": 4,
+   "done": 7,
+   "items": 313,
+   "last": "2026-12-06T04:42:30.760787+00:00",
+   "open": 3,
    "by_type": {
     "ads_page": {
-     "tasks": 6,
-     "items": 285
+     "tasks": 7,
+     "items": 313
     }
    },
-   "done_24h": 6,
-   "done_7d": 6,
+   "done_24h": 7,
+   "done_7d": 7,
    "first": "2026-12-06T03:15:29.874433+00:00"
   },
   {
@@ -731,13 +731,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84026822_18700203e1_p01",
-   "type": "ads_page",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T04:36:27.149337+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720213e1_p01",
    "type": "ads_page",
    "who": "Nathan Nguyen",
@@ -802,6 +795,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84026822_18700203e1_p01",
+   "type": "ads_page",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T04:36:27.149337+00:00",
+   "done_at": "2026-12-06T04:42:30.760787+00:00",
+   "items": 28,
+   "tokens": 320784,
+   "usage": "",
+   "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers (left/right half at x=0.5 by ad centre), merged/renumbered by coordinator; column counts match. Validator 0 errors 0 warnings. p1 almost all news: 1 reading notice (Central Iowa Bonds); doubtful items left out (quoted 'Advertise.' local, Phila boot & shoe trade item, W&R RR ticket office "
+  },
   {
    "task_id": "AP_sn84026836_18710908e1_p03",
    "type": "ads_page",
@@ -1340,17 +1344,6 @@
    "tokens": 236148,
    "usage": "21% \u2192 22%",
    "notes": "usage 21%->22%; budget: until queue empty/stop/usage low, fresh session after 3-4 tasks; model Claude Opus 5.5 medium effort (coordinator+2 workers). p5: 0 ads, all county news (Stidham Hotel owner change, Hotel Atlantic guests judged news). p6: 19 ads; col 3 count overview 1 vs records 2: extra is PRR Mt. Gretna Chautauqua excursion notice found in sweep, marked possible reading notice (no fares)"
-  },
-  {
-   "task_id": "AP_sn85042354_19001001e1_p01",
-   "type": "ads_page",
-   "who": "Noah Collins",
-   "claimed_at": "2026-12-06T03:17:45.914482+00:00",
-   "done_at": "2026-12-06T03:21:59.528677+00:00",
-   "items": 16,
-   "tokens": 259240,
-   "usage": "",
-   "notes": "budget: until 5-hour session limit. Model: Claude Opus 5.5, medium effort (subagents). Usage meter not reported. Issue has 6 pages on loc.gov; task covered 1-2. Fetcher resolved image IDs one lower than params (s01 :0757, s02 :0758); content matches. s01 a001 Bromo-Quinine prints 'Prices 2 cents' (likely misprint for 25), recorded as printed. s02: Reading Fair excursion flagged possible reading no"
   }
  ],
  "released": [
