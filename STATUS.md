@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 03:07 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 03:08 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -14,8 +14,9 @@ Generated 2026-12-06 03:07 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 0 min ago |
-| Ame | 2026-12-06 02:51 | dun_refbook_pages: pass | 1 | 3 | 5943 | 16 min ago |
+| Noah Collins | 2026-12-06 03:08 |  | 0 | 0 | 0 | 0 min ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 1 min ago |
+| Ame | 2026-12-06 02:51 | dun_refbook_pages: pass | 1 | 3 | 5943 | 17 min ago |
 | Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 4.1 h ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 6.2 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 6.4 h ago |
@@ -36,7 +37,7 @@ Generated 2026-12-06 03:07 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| AP_sn85042354_19050102e1_p01 | ads_page | Ame | 2026-12-06 02:51 | 16 min |
+| AP_sn85042354_19050102e1_p01 | ads_page | Ame | 2026-12-06 02:51 | 17 min |
 
 ## Recently finished (latest 25)
 
