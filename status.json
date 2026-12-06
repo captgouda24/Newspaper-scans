@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:43:09.196756+00:00",
+ "generated": "2026-12-06T18:43:15.948498+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,9 +29,9 @@
    "ready": 2642200,
    "held": 0,
    "pilot": 0,
-   "claimed": 10,
+   "claimed": 9,
    "stale": 0,
-   "done": 92
+   "done": 93
   }
  },
  "issues": {
@@ -103,7 +103,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -235,7 +235,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -391,7 +391,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -490,7 +490,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 26,
+    "issues_complete": 31,
     "market_reports": 69,
     "quotes": 763
    },
@@ -525,31 +525,31 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 73,
-    "market_reports": 172,
-    "quotes": 1922
+    "issues_complete": 76,
+    "market_reports": 174,
+    "quotes": 1944
    },
    "checked": "2026-12-06T18:33:38.139470+00:00",
    "calib": [],
-   "done": 83,
-   "items": 4144,
-   "last": "2026-12-06T18:43:05.481233+00:00",
-   "open": 2,
+   "done": 84,
+   "items": 4166,
+   "last": "2026-12-06T18:43:12.464717+00:00",
+   "open": 1,
    "by_type": {
     "market_tables": {
-     "tasks": 62,
-     "items": 1922
+     "tasks": 63,
+     "items": 1944
     },
     "ads_page": {
      "tasks": 21,
      "items": 2222
     }
    },
-   "done_24h": 83,
-   "done_7d": 83,
+   "done_24h": 84,
+   "done_7d": 84,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T18:43:08.570846+00:00",
+    "at": "2026-12-06T18:43:15.346795+00:00",
     "five_hour": {
      "used_pct": 66.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
@@ -951,13 +951,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026837_18720706e1_R",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:40:35.196446+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84026836_18720109e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -1001,6 +994,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026837_18720706e1_R",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T18:40:35.196446+00:00",
+   "done_at": "2026-12-06T18:43:12.464717+00:00",
+   "items": 22,
+   "tokens": 102804,
+   "usage": "",
+   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. Usage meter not visible. Replicate. 2 reports/22 q on s04: McLear Financial and Commercial (17 q; null: 5-20s 1864 '1?4 5/8', Currency 6s; several digits partly) + Wholesale Prices (5 q; wheat '$2 1?' null; corn 70c partly). s01 McLear 'What Investments Pay Best?' bond ad excluded (noted). s02,s03 none."
+  },
   {
    "task_id": "MT_sn84020594_18730403e1",
    "type": "market_tables",
@@ -1539,17 +1543,6 @@
    "tokens": 305762,
    "usage": "",
    "notes": "budget: 5 tasks; model claude-opus-5-5 medium; general-purpose workers (scan-worker type not loaded at start); usage meter not reported; p4 securities 2 null, 8 partly; 'Sales of Money' borderline money report"
-  },
-  {
-   "task_id": "MT_sn84026837_18720725e1",
-   "type": "market_tables",
-   "who": "Tyler Brainard",
-   "claimed_at": "2026-12-06T16:21:02.975220+00:00",
-   "done_at": "2026-12-06T16:25:19.770481+00:00",
-   "items": 27,
-   "tokens": 302884,
-   "usage": "",
-   "notes": "budget: 5 tasks; model claude-opus-5-5 medium; general-purpose workers (scan-worker type not loaded at start); usage meter not reported; p4 securities fractions blurred, 1 null; 'Sale of Money' recorded as borderline money report"
   }
  ],
  "released": [
