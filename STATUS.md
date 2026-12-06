@@ -10,7 +10,7 @@ Generated 2026-12-06 23:18 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 23291 | 0 | 0 | 18 | 0 | 7 |
+| market_local | 23291 | 0 | 0 | 17 | 0 | 8 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,8 +19,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 18 | 23 | 24541 | 0 min ago | 49% | 51% | 2026-12-08 19:00 | 0 min ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 4 | 4761 | 22 min ago |  | 86% | 2026-12-11 14:00 | 22 min ago |
+| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 17 | 24 | 24541 | 0 min ago | 55% | 51% | 2026-12-08 19:00 | 0 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 4 | 4761 | 23 min ago |  | 86% | 2026-12-11 14:00 | 23 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 2.1 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 2.2 h ago | 35% | 85% | 2026-12-07 11:00 | 2.2 h ago |
 | Nathan Nguyen | 2026-12-06 21:33 |  | 0 | 100 | 4631 | 4.2 h ago | 81% | 24% | 2026-12-09 18:00 | 4.2 h ago |
@@ -51,23 +51,22 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
 | ML_sn87076794_18700114e1 | market_local | Ame | 2026-12-06 23:07 | 11 min |
-| ML_sn85026309_18700413e1 | market_local | Ame | 2026-12-06 23:07 | 11 min |
 | ML_sn84027239_18700112e1 | market_local | Ame | 2026-12-06 23:07 | 11 min |
-| ML_sn84024207_18700414e1 | market_local | Ame | 2026-12-06 23:07 | 11 min |
-| ML_sn85038115_18700412e1 | market_local | Ame | 2026-12-06 23:07 | 11 min |
-| ML_sn84028490_18700112e1 | market_local | Ame | 2026-12-06 23:07 | 11 min |
-| ML_sn83025161_18700114e1 | market_local | Ame | 2026-12-06 23:07 | 11 min |
-| ML_sn82015486_18700414e1 | market_local | Ame | 2026-12-06 23:06 | 11 min |
-| ML_sn84027239_18700413e1 | market_local | Ame | 2026-12-06 23:06 | 11 min |
+| ML_sn84024207_18700414e1 | market_local | Ame | 2026-12-06 23:07 | 12 min |
+| ML_sn85038115_18700412e1 | market_local | Ame | 2026-12-06 23:07 | 12 min |
+| ML_sn84028490_18700112e1 | market_local | Ame | 2026-12-06 23:07 | 12 min |
+| ML_sn83025161_18700114e1 | market_local | Ame | 2026-12-06 23:07 | 12 min |
+| ML_sn82015486_18700414e1 | market_local | Ame | 2026-12-06 23:06 | 12 min |
+| ML_sn84027239_18700413e1 | market_local | Ame | 2026-12-06 23:06 | 12 min |
 | ML_sn83035174_18700413e1 | market_local | Ame | 2026-12-06 23:06 | 12 min |
 | ML_sn84024207_18700113e1 | market_local | Ame | 2026-12-06 23:06 | 12 min |
 | ML_sn84027329_18700113e1 | market_local | Ame | 2026-12-06 23:06 | 12 min |
 | ML_sn84028385_18700112e1 | market_local | Ame | 2026-12-06 23:06 | 12 min |
 | ML_sn85038121_18700120e1 | market_local | Ame | 2026-12-06 23:06 | 12 min |
 | ML_sn85038229_18700114e1 | market_local | Ame | 2026-12-06 23:06 | 12 min |
-| ML_sn85026309_18700112e1 | market_local | Ame | 2026-12-06 23:06 | 12 min |
-| ML_sn84027352_18700113e1 | market_local | Ame | 2026-12-06 23:06 | 12 min |
-| ML_sn82016419_18700114e1 | market_local | Ame | 2026-12-06 23:06 | 12 min |
+| ML_sn85026309_18700112e1 | market_local | Ame | 2026-12-06 23:06 | 13 min |
+| ML_sn84027352_18700113e1 | market_local | Ame | 2026-12-06 23:06 | 13 min |
+| ML_sn82016419_18700114e1 | market_local | Ame | 2026-12-06 23:06 | 13 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 16.2 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 16.2 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 16.2 h |
@@ -83,6 +82,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn85026309_18700413e1 | market_local | Ame | 2026-12-06 23:18 | 11 min | 49% → 49% | 0 regions: nothing to read (prelocate_batch); budget: until queue empty/stop/usage low; usage 49%->49% (prelocate only, no model cost) |
 | ML_sn85038238_18700114e1 | market_local | Ame | 2026-12-06 23:18 | 11 min | 49% → 49% | 0 regions: nothing to read (prelocate_batch); budget: until queue empty/stop/usage low; usage 49%->49% (prelocate only, no model cost) |
 | ML_sn84027398_18700113e1 | market_local | Ame | 2026-12-06 23:16 | 10 min | 49% → 49% | 0 regions: nothing to read (prelocate_batch); budget: until queue empty/stop/usage low; usage 49%->49% (prelocate only, no model cost) |
 | ML_sn85038145_18700113e1 | market_local | Claude (owner session) | 2026-12-06 22:55 | 1 min |  | 0 regions: nothing to read (prelocate_batch); test of prelocate_batch |
@@ -107,7 +107,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | M00228 | map_edges | Lorenzo Ruffino | 2026-12-06 20:35 | 1 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 2 edges, 1 low confidence, schema ... |
 | M00251 | map_edges | Lorenzo Ruffino | 2026-12-06 20:32 | 28 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 47 edges, 37 low confidence, schem... |
 | M00235 | map_edges | Lorenzo Ruffino | 2026-12-06 20:07 | 2 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 14 edges, 9 low confidence, schema... |
-| M00236 | map_edges | Lorenzo Ruffino | 2026-12-06 20:06 | 2 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 20 edges, 6 low confidence, schema... |
 
 ## Recently released (latest 10)
 
