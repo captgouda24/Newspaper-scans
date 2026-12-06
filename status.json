@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T21:10:50.093612+00:00",
+ "generated": "2026-12-06T21:12:38.430950+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,9 +29,9 @@
    "ready": 162,
    "held": 0,
    "pilot": 0,
-   "claimed": 1,
+   "claimed": 0,
    "stale": 0,
-   "done": 29
+   "done": 30
   },
   "market_tables": {
    "ready": 2642187,
@@ -243,7 +243,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 27,
+    "issues_complete": 35,
     "market_reports": 69,
     "quotes": 763
    },
@@ -321,7 +321,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -436,7 +436,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 87,
+    "issues_complete": 81,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -512,7 +512,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -941,18 +941,18 @@
    },
    "checked": "",
    "calib": [],
-   "done": 4,
-   "items": 129,
-   "last": "2026-12-06T21:04:06.762877+00:00",
-   "open": 1,
+   "done": 5,
+   "items": 130,
+   "last": "2026-12-06T21:11:13.865760+00:00",
+   "open": 0,
    "by_type": {
     "map_edges": {
-     "tasks": 4,
-     "items": 129
+     "tasks": 5,
+     "items": 130
     }
    },
-   "done_24h": 4,
-   "done_7d": 4,
+   "done_24h": 5,
+   "done_7d": 5,
    "first": "2026-12-06T20:40:49.474248+00:00",
    "limits": null
   }
@@ -984,13 +984,6 @@
    "type": "ads_page",
    "who": "Jack Whitcomb",
    "claimed_at": "2026-12-06T04:40:21.350299+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "M00230",
-   "type": "map_edges",
-   "who": "Benjamin Bjerkan-Wade",
-   "claimed_at": "2026-12-06T20:49:00.896916+00:00",
    "stale": false
   },
   {
@@ -1037,6 +1030,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "M00230",
+   "type": "map_edges",
+   "who": "Benjamin Bjerkan-Wade",
+   "claimed_at": "2026-12-06T20:49:00.896916+00:00",
+   "done_at": "2026-12-06T21:11:13.865760+00:00",
+   "items": 1,
+   "tokens": 57206,
+   "usage": "",
+   "notes": "budget: one batch of 5; model claude-opus-5-5 default effort; general-purpose worker (scan-worker type not loaded in this session)"
+  },
   {
    "task_id": "M00280",
    "type": "map_edges",
@@ -1575,17 +1579,6 @@
    "tokens": 97041,
    "usage": "",
    "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 2 reports/20 q on s04: McLear securities/gold (15 q; very smeared: 9 null, 2 partly) + Brandywine Mills flour/wheat/corn (5 q, clear, no units printed). s02 ice ad left to ads task. s01-s03 none. Usage meter not visible."
-  },
-  {
-   "task_id": "MT_sn84026837_18730422e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:43:51.602889+00:00",
-   "done_at": "2026-12-06T18:46:02.013716+00:00",
-   "items": 15,
-   "tokens": 100416,
-   "usage": "",
-   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 1 report/15 q on s04: McLear Financial and Commercial 2 p.m. (null: New Fives, Del. State Bonds, gold 117 1/?, Lehigh Valley, Erie fractions; partly: Reading, NY Central, UP, 10-40s). s01 retail coal ads and s04 ice ad left to ads task. s02,s03 none. Usage meter not visible."
   }
  ],
  "released": [

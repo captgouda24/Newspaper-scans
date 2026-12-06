@@ -1,0 +1,10 @@
+{
+  "tile_id": "c26_maine_r1c2",
+  "map_id": "clason1926_maine",
+  "model": "claude-opus-5-5",
+  "reading": "Legend on this sheet shows only Concrete Roads, Through Routes, Other Thoroughfares and road distances; no paved/hard-surfaced/graveled/improved symbols. All roads in this tile are thin double lines = other_thoroughfare. Heavy dash-dot line is the Quebec-Maine boundary, not a road. Excluded: St. Pamphile road NW marked 28 to a cut-off name ending 'oli'; St. Adalbert road NW marked 38 to an off-tile place; a road from a cut-off 'Ste...' place at the bottom-left edge. No roads drawn at Allegash or St. Francis.",
+  "places": ["St. Pamphile", "St. Adalbert", "Seven Islands", "Allegash", "St. Francis"],
+  "edges": [
+    {"a": "St. Pamphile", "b": "Seven Islands", "miles": 20, "surface": "other_thoroughfare", "route_marker": null, "confidence": "high", "note": "Crosses the international boundary just east of St. Adalbert label; no town on the segment."}
+  ]
+}
