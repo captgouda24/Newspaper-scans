@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:56:30.715682+00:00",
+ "generated": "2026-12-06T06:58:17.944811+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,9 +29,9 @@
    "ready": 2642283,
    "held": 0,
    "pilot": 0,
-   "claimed": 4,
+   "claimed": 3,
    "stale": 0,
-   "done": 11
+   "done": 12
   }
  },
  "issues": {
@@ -60,7 +60,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -158,7 +158,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -248,7 +248,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 3,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -316,7 +316,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -405,35 +405,35 @@
   {
    "who": "David Gringras",
    "units": {
-    "issues_touched": 30,
-    "pages": 103,
+    "issues_touched": 31,
+    "pages": 107,
     "ads": 3694,
     "items": 11897,
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 21,
-    "market_reports": 40,
-    "quotes": 464
+    "issues_complete": 28,
+    "market_reports": 44,
+    "quotes": 495
    },
    "checked": "2026-12-06T05:11:03.863368+00:00",
    "calib": [],
-   "done": 59,
-   "items": 4158,
-   "last": "2026-12-06T06:56:30.067358+00:00",
-   "open": 4,
+   "done": 60,
+   "items": 4189,
+   "last": "2026-12-06T06:58:17.200940+00:00",
+   "open": 3,
    "by_type": {
     "ads_page": {
      "tasks": 48,
      "items": 3694
     },
     "market_tables": {
-     "tasks": 11,
-     "items": 464
+     "tasks": 12,
+     "items": 495
     }
    },
-   "done_24h": 59,
-   "done_7d": 59,
+   "done_24h": 60,
+   "done_7d": 60,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -446,7 +446,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 14,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -818,13 +818,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84020594_18720216e1",
-   "type": "market_tables",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T06:53:42.716135+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84026837_18720510e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -840,6 +833,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84020594_18720216e1",
+   "type": "market_tables",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T06:53:42.716135+00:00",
+   "done_at": "2026-12-06T06:58:17.200940+00:00",
+   "items": 31,
+   "tokens": 137644,
+   "usage": "",
+   "notes": "4 reports. White wheat '$1.70@1 80 1/2' (no decimal point), high recorded 1.805 with note; five p4 bond-table fractions illegible ('?/?', null), five more and p2 gold quote partly legible; hides ad Fat fraction illegible (null), recorded 'also an ad'. Usage meter about 20% plan-wide (as read by the collaborator, other sessions running)."
+  },
   {
    "task_id": "MT_sn84020594_18720306e1",
    "type": "market_tables",
@@ -1378,17 +1382,6 @@
    "tokens": 358334,
    "usage": "",
    "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers split by column number (5 columns: L cols 1-2, R cols 3-5), merged/renumbered by coordinator; column counts match. Validator 0 errors, 1 warning (no-item notice). p3: jewelry/carriage/hardware/hotel display ads, unpriced; faint small type in col 5 (Baxter, Hook, Smyth/De Normandie notice "
-  },
-  {
-   "task_id": "AP_sn84026836_18720213e1_p01",
-   "type": "ads_page",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T04:36:18.774161+00:00",
-   "done_at": "2026-12-06T04:52:30.507164+00:00",
-   "items": 120,
-   "tokens": 498941,
-   "usage": "",
-   "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers (left/right half at x=0.5 by ad centre), merged/renumbered by coordinator; column counts match; middle columns checked for gaps. Validator 0 errors; warnings are book prices in '1 50' ditto style and meeting/election notices with no items. p2 col 4: State Finances statement, Water Departm"
   }
  ],
  "released": [
