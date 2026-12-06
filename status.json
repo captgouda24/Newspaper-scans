@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T23:31:47.105047+00:00",
+ "generated": "2026-12-06T23:31:53.372637+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 23262,
    "held": 0,
    "pilot": 0,
-   "claimed": 39,
+   "claimed": 38,
    "stale": 0,
-   "done": 16
+   "done": 17
   },
   "market_tables": {
    "ready": 10,
@@ -68,7 +68,7 @@
  "local_markets": {
   "issues_total": 23316,
   "issues_quarterly": 7773,
-  "issues_done": 16,
+  "issues_done": 17,
   "issues_with_local": 2,
   "price_rows": 54,
   "papers_total": 173,
@@ -129,7 +129,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -205,13 +205,13 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 12,
+   "done": 13,
    "items": 4785,
-   "last": "2026-12-06T23:31:44.316151+00:00",
-   "open": 22,
+   "last": "2026-12-06T23:31:50.576263+00:00",
+   "open": 21,
    "by_type": {
     "market_local": {
-     "tasks": 10,
+     "tasks": 11,
      "items": 24
     },
     "dun_refbook_pages": {
@@ -219,11 +219,11 @@
      "items": 4761
     }
    },
-   "done_24h": 10,
-   "done_7d": 12,
+   "done_24h": 11,
+   "done_7d": 13,
    "first": "2026-12-05T17:12:52.104091+00:00",
    "limits": {
-    "at": "2026-12-06T23:31:46.391434+00:00",
+    "at": "2026-12-06T23:31:52.639606+00:00",
     "seven_day": {
      "used_pct": 86.0,
      "resets_at": "2026-12-11T14:00:00+00:00"
@@ -240,7 +240,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -271,7 +271,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -316,7 +316,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -347,7 +347,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 2,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -431,7 +431,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -577,7 +577,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 35,
+    "issues_complete": 28,
     "market_reports": 69,
     "quotes": 763
    },
@@ -612,7 +612,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 80,
+    "issues_complete": 91,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1250,13 +1250,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84027183_18700414e1",
-   "type": "market_local",
-   "who": "Claude (owner session)",
-   "claimed_at": "2026-12-06T23:27:56.834507+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn85038115_18700712e1_R",
    "type": "market_local",
    "who": "Claude (owner session)",
@@ -1335,6 +1328,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn84027183_18700414e1",
+   "type": "market_local",
+   "who": "Claude (owner session)",
+   "claimed_at": "2026-12-06T23:27:56.834507+00:00",
+   "done_at": "2026-12-06T23:31:50.576263+00:00",
+   "items": 0,
+   "tokens": 24442,
+   "usage": "",
+   "notes": "3 regions; reader 2 min; width 8; feeder; owner live test of feeder"
+  },
   {
    "task_id": "ML_sn83035083_18700113e1",
    "type": "market_local",
@@ -1873,17 +1877,6 @@
    "tokens": 288083,
    "usage": "",
    "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus 5.5 low effort, scan-workers (tokens = 2 transcription workers + spot-check worker). 3019 rows, 0 hard errors, 0 short segments, tesseract ok. Towns: 2494 from index, 524 from worker name; worker town differs on 428. 56 X notes, mostly a slash-shaped margin symbol not in the symbol list (worth adding one). spot-check 10/10."
-  },
-  {
-   "task_id": "Djan1905v147p1_0171",
-   "type": "dun_refbook_pages",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-06T19:21:57.101326+00:00",
-   "done_at": "2026-12-06T19:39:49.149576+00:00",
-   "items": 3110,
-   "tokens": 258634,
-   "usage": "",
-   "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus 5.5 low effort, scan-workers (tokens = 2 transcription workers; spot-check worker not counted). 3110 rows, 0 hard errors, tesseract ok. All Chicago: town index found 0 headings (city listing), so towns are the workers' (town_source none); 218 rows at the top carry '(continued from previous page)' and are Chicago too (image 170 al"
   }
  ],
  "released": [
