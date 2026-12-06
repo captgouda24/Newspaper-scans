@@ -1,0 +1,23 @@
+{
+ "task_id": "MT_sn84020594_18720207e1",
+ "type": "market_tables",
+ "who": "Nathan Nguyen",
+ "claimed_at": "2026-12-06T15:47:08.514945+00:00",
+ "done_at": "2026-12-06T15:49:36.146287+00:00",
+ "session": "0baa98a5-2db3-5791-9997-5cb2bd968dfb",
+ "main_commit": "cc6506a106de1622fb650d154592947f6e02fb71",
+ "items": 58,
+ "tokens": 120030,
+ "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p1 Philadelphia Markets prose 13 q (cotton/lard/corn/oats no unit sign, cents assumed; flour, whiskey rows with no price). p2 prose gold 110; 5-20s only price changes, numbers null. p3 P. Worrall & Co. hides/fat/skins buying-price table, also an ad; Fat 5 1/4 (or 1/2) partly. p4 Wilmington securities list 11 q (10-40s 110 1/4 or 3/4 null; 1867, 1868, UP, Reading partly) and Domestic Markets Wilmington prose 25 q (mostly no unit, cents assumed; 'X and Y' read as range).",
+ "limits": {
+  "at": "2026-12-06T15:49:39.287647+00:00",
+  "five_hour": {
+   "used_pct": 7.0,
+   "resets_at": "2026-12-06T19:30:00+00:00"
+  },
+  "seven_day": {
+   "used_pct": 14.0,
+   "resets_at": "2026-12-09T18:00:00+00:00"
+  }
+ }
+}
