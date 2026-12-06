@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T05:25:29.940050+00:00",
+ "generated": "2026-12-06T05:25:37.340349+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 9218390,
    "held": 0,
    "pilot": 0,
-   "claimed": 9,
+   "claimed": 8,
    "stale": 0,
-   "done": 87
+   "done": 88
   }
  },
  "issues": {
   "issues": 39,
-  "pages": 172,
+  "pages": 174,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -149,7 +149,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -209,7 +209,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,7 +277,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -336,31 +336,31 @@
   {
    "who": "David Gringras",
    "units": {
-    "issues_touched": 20,
-    "pages": 61,
-    "ads": 2130,
-    "items": 7046,
-    "priced_items": 1726,
+    "issues_touched": 21,
+    "pages": 62,
+    "ads": 2221,
+    "items": 7279,
+    "priced_items": 1791,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 10,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T05:11:03.863368+00:00",
    "calib": [],
-   "done": 35,
-   "items": 2130,
-   "last": "2026-12-06T05:25:29.328666+00:00",
-   "open": 4,
+   "done": 36,
+   "items": 2221,
+   "last": "2026-12-06T05:25:36.793275+00:00",
+   "open": 3,
    "by_type": {
     "ads_page": {
-     "tasks": 35,
-     "items": 2130
+     "tasks": 36,
+     "items": 2221
     }
    },
-   "done_24h": 35,
-   "done_7d": 35,
+   "done_24h": 36,
+   "done_7d": 36,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -373,7 +373,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 6,
     "market_reports": 0,
     "quotes": 0
    },
@@ -731,13 +731,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84020594_18720413e1_p03",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T05:13:33.367278+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720312e1_p01",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -767,6 +760,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84020594_18720413e1_p03",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T05:13:33.367278+00:00",
+   "done_at": "2026-12-06T05:25:36.793275+00:00",
+   "items": 91,
+   "tokens": 194918,
+   "usage": "",
+   "notes": "s03 (91 ads): all-ad page, 7 cols, no printed page number/date; large insurance/bank capital figures recorded unit other per bank-statement rule; Mason & Hamlin '$50 each' has partly broken 5. s04: fetch_failed, IIIF info.json 404 for batch_deu_jinx_ver01-04 (seq 0382) on two attempts though loc.gov lists 4 pages. Usage meter not read."
+  },
   {
    "task_id": "AP_sn84020594_18720315e1_p03",
    "type": "ads_page",
@@ -1305,17 +1309,6 @@
    "tokens": 327042,
    "usage": "",
    "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s11: 0 ads, pure feature page ('Sidelights on the World's News'); folio smeared, page no. unreadable. s12 (printed p12): 8 ads; Poslam larger-size price blurred, left null; Poslam write-up and PRR 'Delaware Division' item (ends '*') as reading notices."
-  },
-  {
-   "task_id": "AP_sn85042354_19050401e1_p07",
-   "type": "ads_page",
-   "who": "Noah Collins",
-   "claimed_at": "2026-12-06T03:48:04.831578+00:00",
-   "done_at": "2026-12-06T03:54:15.040604+00:00",
-   "items": 34,
-   "tokens": 310078,
-   "usage": "",
-   "notes": "budget: until 5-hour limit; model Claude Opus 5.5 medium effort (worker subagents per page); usage meter not reported. s07: 14 ads, mostly rail/steamboat timetables; Pinehurst tour notice spans cols 2-4, boxed on col-3 part (explains column-count warning); some faint timetable times marked [?]; Fire Alarm Stations not counted. s08: 20 ads; Garrick theatre prices blurred (price_cents null); R. A. E"
   }
  ],
  "released": [
