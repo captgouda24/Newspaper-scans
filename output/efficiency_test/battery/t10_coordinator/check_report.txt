@@ -1,0 +1,15 @@
+files: 30  rows: 1434  (overlap duplicates removed: 54)  towns: 37
+rated (capital code): 1259  credit-only: 50  unrated: 125
+HARD ERRORS (3):
+jan1910v167p1_0300_R_c3_s3.txt:1: town check: this crop continues an unknown town ('?') but another column at segment 3 continues DAVIS CITY; look for a full-width city heading above and name the town
+jan1910v167p1_0300_R_c4_s3.txt:1: town check: this crop continues an unknown town ('?') but another column at segment 3 continues DAVIS CITY; look for a full-width city heading above and name the town
+jan1910v167p1_0300_L_c1_s2.txt:1: town check: new town heading with no town name; read the heading (if a full-width city heading is cut off in this crop, take the name from the neighbouring columns' crops)
+segments with <20 rows (check they are really short, e.g. page end) (0):
+X problem notes (7):
+jan1910v167p1_0300_L_c1_s2.txt:2: full-width city heading name not visible in crop; only population line (39,797, State Census 1905) shows
+jan1910v167p1_0300_L_c1_s2.txt:6: margin symbol at Albrecht Otto Co is a slanted stroke (/)
+jan1910v167p1_0300_L_c2_s2.txt:2: city heading partly cut at right edge (DAVE...); name taken as DAVENPORT from firm names
+jan1910v167p1_0300_L_c3_s2.txt:42: margin symbol at Folwell Crockery Co is a hash-like mark
+jan1910v167p1_0300_L_c5_s2.txt:38: margin symbol at Koch A. F. Co is a hash-like mark
+jan1910v167p1_0300_L_c5_s3.txt:51: margin symbol at Lorenzen Jens Crockery Co is a hash-like mark
+jan1910v167p1_0300_R_c5_s1.txt:29: margin symbol at Western China Co is a hash-like mark
