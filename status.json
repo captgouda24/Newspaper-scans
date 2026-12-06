@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:56:43.043945+00:00",
+ "generated": "2026-12-06T03:58:08.442378+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 2901,
    "held": 0,
    "pilot": 0,
-   "claimed": 3,
+   "claimed": 2,
    "stale": 0,
-   "done": 40
+   "done": 41
   }
  },
  "issues": {
-  "issues": 12,
-  "pages": 78,
+  "issues": 13,
+  "pages": 80,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -175,7 +175,7 @@
     "priced_items": 374,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 4,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -302,31 +302,31 @@
   {
    "who": "David Gringras",
    "units": {
-    "issues_touched": 7,
-    "pages": 21,
-    "ads": 188,
-    "items": 713,
-    "priced_items": 441,
+    "issues_touched": 8,
+    "pages": 23,
+    "ads": 268,
+    "items": 875,
+    "priced_items": 468,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T03:17:51.648572+00:00",
    "calib": [],
-   "done": 13,
-   "items": 188,
-   "last": "2026-12-06T03:56:16.275799+00:00",
-   "open": 2,
+   "done": 14,
+   "items": 268,
+   "last": "2026-12-06T03:58:07.970141+00:00",
+   "open": 1,
    "by_type": {
     "ads_page": {
-     "tasks": 13,
-     "items": 188
+     "tasks": 14,
+     "items": 268
     }
    },
-   "done_24h": 13,
-   "done_7d": 13,
+   "done_24h": 14,
+   "done_7d": 14,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -339,7 +339,7 @@
     "priced_items": 368,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -669,13 +669,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn85042354_19150101e1_p09",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T03:49:24.653196+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn85042354_19150101e1_p07",
    "type": "ads_page",
    "who": "David Gringras",
@@ -684,6 +677,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn85042354_19150101e1_p09",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T03:49:24.653196+00:00",
+   "done_at": "2026-12-06T03:58:07.970141+00:00",
+   "items": 80,
+   "tokens": 377467,
+   "usage": "",
+   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s09 (printed p9, sports): 5 ads; Castoria left edge cut at margin, Dr Theel last line truncated. s10 (printed p10, classified page): 75 ads, column counts agree; 'Information for Travelers' timetable recorded as display (probably paper-compiled service, noted); birthday horoscope lef"
+  },
   {
    "task_id": "AP_sn85042354_19100701e1_p03",
    "type": "ads_page",
@@ -1222,17 +1226,6 @@
    "tokens": null,
    "usage": "",
    "notes": "Images 301-302 (Iowa: Denver..Des Moines F-Z, De Soto..Dows, Drakesville, Dublin, Dubuque A-R). 2935 rows, 44 towns, 0 hard errors, 0 short segments. Full-res halves read for every crop. Spot-check 10/10. 20 X notes: #-like crockery mark mapped to +; a few odd margin marks transcribed as seen (Kerr-Melin, Redman, Capretz, Dubuque Boat & Boiler, Langdon); blotted credit figures read as best guess ("
-  },
-  {
-   "task_id": "Djan1910v167p1_0313",
-   "type": "dun_refbook_pages",
-   "who": "Jack Whitcomb",
-   "claimed_at": "2026-12-05T18:41:11.063418+00:00",
-   "done_at": "2026-12-05T18:57:12.141765+00:00",
-   "items": 2819,
-   "tokens": null,
-   "usage": "",
-   "notes": "Jan 1910 Iowa, printed pp. 60-63 (Oskaloosa end through Rockwell City). All 60 crops transcribed from full-res IIIF halves. 2819 rows, 158 towns. 1 remaining hard error, documented with an X note: Tysver L. M. (Owlake) J 2\u00bd, credit figure blurred on film. 36 X notes, mostly unusual printed pairs (F 3\u00bd etc., kept as printed), faint names, and margin-symbol mapping: #-like double cross -> +, open in"
   }
  ],
  "released": [
