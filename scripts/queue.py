@@ -460,11 +460,29 @@ def cmd_checkpoint(a):
         print("Checkpoint push failed; carry on and try again after the next page.")
 
 
+def done_last_24h(who):
+    n = 0
+    for p in (WT / "done").glob("*.json"):
+        d = read_json(p) or {}
+        if slug(d.get("who", "")) == slug(who):
+            try:
+                n += (now() - dt.datetime.fromisoformat(d["done_at"])).total_seconds() <= 86400
+            except Exception:
+                pass
+    return n
+
+
 def cmd_claim(a):
     ensure_worktree()
     update_main()
     if getattr(a, "unattended", False) and not a.pilot and resume_own(a):
         return
+    if getattr(a, "daily_limit", None) is not None and not a.pilot:
+        n = done_last_24h(a.who)
+        if n >= a.daily_limit:
+            print(f"DAILY LIMIT REACHED: {a.who} finished {n} tasks in the last 24 hours (limit {a.daily_limit}). "
+                  "Stop now; the next scheduled run will check again.")
+            sys.exit(7)
     for attempt in range(8):
         tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
         want = ("pilot",) if a.pilot else ("ready",)
@@ -633,6 +651,8 @@ if __name__ == "__main__":
         if name == "claim":
             q.add_argument("--type")
             q.add_argument("--pilot", action="store_true", help="claim owner-run pilot tasks instead of open ones")
+            q.add_argument("--daily-limit", type=int, default=None,
+                           help="refuse to claim a new task if this person finished this many in the last 24 hours")
             q.add_argument("--unattended", action="store_true",
                            help="scheduled run: resume your own unfinished claim first; stop (exit 6) if another session of yours is active")
         if name in ("done", "release"):

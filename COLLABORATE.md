@@ -12,6 +12,12 @@ This guide is for collaborators who give some of their weekly Claude usage to th
 - **Dun Reference Books** are paused. A Dun task you already claimed can be finished; no new ones are handed out.
 
 ## What the session does (for Claude)
+0. **First, before anything else, ask the human how much of their usage to spend**, and wait for the answer. Ask in one short message, with these choices:
+   - **A little:** one task, then stop (good for a first try).
+   - **A set amount:** a number of tasks, or until a time they name.
+   - **This session's allowance:** keep going until the 5-hour usage limit is reached, then stop.
+   - **As much as they can spare:** keep going until the limit, and also help them set up the hourly scheduled run (see "Keep it running while you're away") so work resumes after each reset. Ask whether to cap it at a number of tasks per day.
+   Also ask them to read off their usage meter (Claude settings, Usage) now, so you can note it. Repeat their choice back in one line, stick to it, and write it in the `--notes` of each task (e.g. "budget: 3 tasks"). If they don't answer, do one task and stop. Never spend more than they chose; if you're unsure whether another task fits, stop and ask.
 1. Clone `captgouda24/Newspaper-scans` (branch `main`) and read this file.
 2. Run `python3 scripts/queue.py check --who "<collaborator name>"`. If it doesn't print `SETUP OK`, tell the human which lines failed and stop.
 3. Run `python3 scripts/queue.py claim --who "<collaborator name>"`.
@@ -32,11 +38,12 @@ A session stops when it hits the 5-hour usage limit, and nothing restarts it whe
 **Set it up once (for the human), at [claude.ai/code/routines](https://claude.ai/code/routines):**
 1. New routine. Repository: `captgouda24/Newspaper-scans`. Model: the one the collaborator page says to use. Use the same environment as your normal sessions (network access to www.loc.gov, tile.loc.gov and huggingface.co).
 2. Trigger: schedule, **every hour**.
-3. Prompt (put your name in place of YOUR NAME):
+3. Prompt (put your name in place of YOUR NAME, and the most tasks you want done per 24 hours in place of TASKS_PER_DAY; each ads task is two newspaper pages, and a task's usage is shown in your finished tasks' notes on the dashboard):
 ```
 I'm a collaborator on the Newspaper-scans project. My name is YOUR NAME. This is an unattended scheduled run: nobody is watching, so don't ask questions; decide sensibly and note doubts in the task notes.
 1. Read COLLABORATE.md in this repository and follow it, with two differences:
-   - Claim with: python3 scripts/queue.py claim --who "YOUR NAME" --unattended
+   - Claim with: python3 scripts/queue.py claim --who "YOUR NAME" --unattended --daily-limit TASKS_PER_DAY
+     If it prints DAILY LIMIT REACHED, stop immediately: I've used the amount I set for today.
      If it prints BUSY, another run of mine is still working: stop immediately and do nothing else.
      If it prints "resumed", continue that task: files saved earlier are restored in its workdir/out; do only the pages that aren't finished.
    - After finishing each page (or each batch of crops), save progress with:
