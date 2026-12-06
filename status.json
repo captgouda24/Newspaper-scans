@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:33:37.541576+00:00",
+ "generated": "2026-12-06T19:34:19.259221+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -13,9 +13,9 @@
    "ready": 16476,
    "held": 0,
    "pilot": 0,
-   "claimed": 5,
+   "claimed": 4,
    "stale": 0,
-   "done": 22
+   "done": 23
   },
   "ads_page": {
    "ready": 9218371,
@@ -52,7 +52,7 @@
  },
  "dun": {
   "images_total": 31993,
-  "images_done": 44,
+  "images_done": 46,
   "editions": 25,
   "volumes": 53,
   "printed_pages_per_image": 2
@@ -243,7 +243,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -288,7 +288,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -319,7 +319,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -399,7 +399,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -459,20 +459,46 @@
   },
   {
    "who": "Lorenzo Ruffino",
-   "units": {},
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 2,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
    "checked": "2026-12-06T19:17:06.619132+00:00",
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 0,
+   "done": 1,
    "items": 0,
-   "last": "2026-12-06T19:22:08.970030+00:00",
-   "open": 5,
-   "by_type": {},
-   "done_24h": 0,
-   "done_7d": 0,
-   "first": "",
-   "limits": null
+   "last": "2026-12-06T19:34:16.276267+00:00",
+   "open": 4,
+   "by_type": {
+    "dun_refbook_pages": {
+     "tasks": 1,
+     "items": 0
+    }
+   },
+   "done_24h": 1,
+   "done_7d": 1,
+   "first": "2026-12-06T19:21:53.046870+00:00",
+   "limits": {
+    "at": "2026-12-06T19:34:18.660379+00:00",
+    "five_hour": {
+     "used_pct": 9.0,
+     "resets_at": "2026-12-06T23:00:00+00:00"
+    },
+    "seven_day": {
+     "used_pct": 81.0,
+     "resets_at": "2026-12-07T11:00:00+00:00"
+    }
+   }
   },
   {
    "who": "Claude pilot A",
@@ -954,13 +980,6 @@
    "stale": false
   },
   {
-   "task_id": "Djan1910v167p1_0321",
-   "type": "dun_refbook_pages",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-06T19:21:53.046870+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84026836_18720109e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -1004,6 +1023,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "Djan1910v167p1_0321",
+   "type": "dun_refbook_pages",
+   "who": "Lorenzo Ruffino",
+   "claimed_at": "2026-12-06T19:21:53.046870+00:00",
+   "done_at": "2026-12-06T19:34:16.276267+00:00",
+   "items": 0,
+   "tokens": 46112,
+   "usage": "",
+   "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus 5.5 low effort, scan-workers. Both images (321-322) are the Iowa 'Banks and Bankers' list, no firm listings: 0 rows, each crop file T|?|||||cont + X|bank list. Workers viewed only 4-5 of 30 crops each; confirmed bank list for the whole spread from LoC ALTO (3 rating-like tokens per image vs ~185 on a firm page, 500-700 bank words"
+  },
   {
    "task_id": "MT_sn84026836_18730405e1",
    "type": "market_tables",
@@ -1542,17 +1572,6 @@
    "tokens": 103586,
    "usage": "",
    "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 2 reports/22 quotations, all s04: Financial and Commercial gold/securities (17 q; 6 faint prices null: 5-20s 1868, 10-40s, Currency 6s, New 5s, NY Central, NY Central Script; 3 partly: US 6s 1881, Erie, Reading) + Wholesale Prices (5 q). s01-s03 none (McLear bond ad excluded). Usage meter not visible."
-  },
-  {
-   "task_id": "MT_sn84020594_18721202e1_R",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T17:40:40.343117+00:00",
-   "done_at": "2026-12-06T17:42:29.291497+00:00",
-   "items": 34,
-   "tokens": 108981,
-   "usage": "",
-   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 4 reports/34 quotations. s01: Philadelphia Markets (16 q) - wheat 'Western red 72 to 83, amber 85 to 95' clear at zoom but likely misprint vs white 195-210, recorded as printed; units assumed by convention; Cattle Market (3 q). s04: Robinson & Co. Stocks, Gold (13 q; 10-40s '108 ?' null; Union Pacifics printed"
   }
  ],
  "released": [
