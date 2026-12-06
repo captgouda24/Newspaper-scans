@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:41:08.508084+00:00",
+ "generated": "2026-12-06T06:41:15.630745+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -26,10 +26,10 @@
    "done": 108
   },
   "market_tables": {
-   "ready": 2642292,
+   "ready": 2642293,
    "held": 0,
    "pilot": 0,
-   "claimed": 6,
+   "claimed": 5,
    "stale": 0,
    "done": 0
   }
@@ -60,7 +60,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -158,7 +158,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -188,7 +188,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -218,7 +218,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -248,7 +248,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 4,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -316,7 +316,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -412,7 +412,7 @@
     "priced_items": 2723,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 18,
     "market_reports": 0,
     "quotes": 0
    },
@@ -421,7 +421,7 @@
    "done": 47,
    "items": 3639,
    "last": "2026-12-06T06:40:29.797376+00:00",
-   "open": 7,
+   "open": 6,
    "by_type": {
     "ads_page": {
      "tasks": 47,
@@ -442,7 +442,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 11,
+    "issues_complete": 7,
     "market_reports": 0,
     "quotes": 0
    },
@@ -797,13 +797,6 @@
    "type": "market_tables",
    "who": "David Gringras",
    "claimed_at": "2026-12-06T06:39:58.887152+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "MT_sn84020594_18720207e1",
-   "type": "market_tables",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T06:40:22.065507+00:00",
    "stale": false
   },
   {
@@ -1410,6 +1403,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-06T06:41:14.899749+00:00",
+   "task_id": "MT_sn84020594_18720207e1",
+   "who": "David Gringras",
+   "why": ""
+  },
+  {
    "at": "2026-12-06T06:41:07.738391+00:00",
    "task_id": "MT_sn84026836_18720109e1",
    "who": "David Gringras",
@@ -1460,12 +1459,6 @@
   {
    "at": "2026-12-06T04:49:19.557540+00:00",
    "task_id": "AP_sn84020594_18720216e1_p03",
-   "who": "David Gringras",
-   "why": "Released unstarted: collaborator asked to slow down and keep most usage for themselves."
-  },
-  {
-   "at": "2026-12-06T04:49:12.695829+00:00",
-   "task_id": "AP_sn84026836_18711215e1_p01",
    "who": "David Gringras",
    "why": "Released unstarted: collaborator asked to slow down and keep most usage for themselves."
   }
