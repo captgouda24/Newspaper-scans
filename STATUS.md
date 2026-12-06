@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 20:04 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 20:05 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,7 +9,7 @@ Generated 2026-12-06 20:04 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
-| map_edges | 181 | 0 | 0 | 1 | 0 | 10 |
+| map_edges | 180 | 0 | 0 | 2 | 0 | 10 |
 | market_tables | 2642187 | 0 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -18,8 +18,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 1 | 15 | 12163 | 0 min ago | 29% | 84% | 2026-12-07 11:00 | 0 min ago |
-| Nathan Nguyen | 2026-12-06 19:33 |  | 0 | 100 | 4631 | 57 min ago | 81% | 24% | 2026-12-09 18:00 | 57 min ago |
+| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 2 | 15 | 12163 | 0 min ago | 29% | 84% | 2026-12-07 11:00 | 0 min ago |
+| Nathan Nguyen | 2026-12-06 19:33 |  | 0 | 100 | 4631 | 58 min ago | 81% | 24% | 2026-12-09 18:00 | 57 min ago |
 | Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 78 min ago | 21% | 46% | 2026-12-08 19:00 | 78 min ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 3.7 h ago | 43% | 16% | 2026-12-11 16:00 | 3.7 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 11.6 h ago |  | 99% | 2026-12-09 20:00 | 11.6 h ago |
@@ -48,6 +48,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| M00236 | map_edges | Lorenzo Ruffino | 2026-12-06 20:05 | 0 min |
 | M00251 | map_edges | Lorenzo Ruffino | 2026-12-06 20:04 | 0 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 13.0 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 13.0 h |
