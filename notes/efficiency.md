@@ -619,3 +619,78 @@ The ratio of API prices (Opus 5.5 at $4/$20 per million tokens in/out, Sonnet 5.
   - about $45–90 at API list prices;
   - very roughly 10–25% of one Max-20x week.
 - **Output:** omission and error rates per stratum and arm, and the size threshold below which low is within 2% of medium. If no such threshold exists, routing is dropped.
+
+## 22. Anchors and bisection when every issue is read (2026-12-06)
+
+**Scope.** Every page of every issue, 1850–1922. The anchor levels only set the order of work. The saving comes from marking carried-forward ads so they are checked, not re-transcribed.
+
+Data: Newspaper Navigator ad boxes and OCR, 1910, already downloaded; LoC ALTO for line structure. Scripts: `scripts/embeddings/ad_runs.py`, `ad_runs_issues.py`, `anchor_cost.py`. Outputs: `output/embeddings/anchor/`.
+
+**How much repeats, issue to issue.**
+- Every consecutive issue of 12 Wilmington-area papers for all of 1910: 1,589 issues and 70,631 NN ad printings (`every_issue_reruns.txt`).
+- A printing counts as a rerun if it matches an ad in one of the previous 3 issues of the same paper (rule of section 18, one-to-one).
+- Overall: **44% of printings and 30% of ad area are reruns**:
+  - weeklies and semiweeklies: 58% (29–67% by paper);
+  - dailies: 36% (29–44%; the Evening Journal 34%).
+- Dailies' big department-store ads change almost daily, which is why the dailies' share of ad *area* rerun is lower (14–29%).
+- NN boxes cover display ads; classifieds, legal notices and reading notices are not in these counts.
+
+**Runs (weekly issue of 3 papers, full year 1910; `runs_summary.txt`):**
+- 40% of printings (48% of area) are ads seen in one week only.
+- 15% of printings are in runs of 8–15 weeks; 16% in runs of 16 weeks or more.
+- The one-week ads are real, not linking failures. Only 3% of them have a near-identical neighbour (cosine ≥ 0.9) within 4 weeks. Another 33% are similar but not the same: mostly the same advertiser with new copy or prices, which must be transcribed anyway.
+
+**b) Reversions.**
+- 20 runs of priced ads with 6 or more printings were read printing by printing from the images (`run_versions.csv`). 17 had enough legible images to judge (176 images, 27 too blurred to read).
+- Reversions (A→B→A): **0** (95% upper bound about 15% of runs).
+- But **22% of consecutive printings within these "same ad" runs changed something**:
+  - excursion dates and fares (rail ads change every week);
+  - new weekly price lists from the same store;
+  - one mid-run price change on rubber boots, $3.75 → $3.25, confirmed at zoom.
+- So "matched as the same ad" does **not** mean unchanged, and every carried-forward printing of a priced ad needs a check.
+
+**c) Ads appearing only between anchors** (weekly issues, averaged over offsets). Runs with no printing in an anchor week:
+
+| Spacing | Runs | Printings | Ad area |
+|---|---|---|---|
+| 4 | 64% | 38% | 45% |
+| 8 | 79% | 53% | 60% |
+| 16 | 89% | 68% | 73% |
+
+Under full reading these are all read anyway. They show that anchors alone would miss most ads.
+
+**d) The cheap "same or different?" check.**
+- 32 hand-checked pairs at low resolution, no zoom. It caught all 3 figure changes and 2 of 3 wording changes; the miss was an added full stop. It also flagged one difference the careful check had missed.
+- Cost: $0.64 at API rates for 32 pairs, about **$0.02 a pair, against about $0.25 to transcribe an ad**, so roughly 0.08 of a transcription.
+- Untested: a single changed digit in small type, at low resolution. That is the dangerous case; the check needs a test set with planted single-digit changes.
+
+**e) Cost against full reading (all issues).** Per page, cost splits roughly into viewing (overview, tiles, sweep; about 60–70%) and transcription (writing full_text and items, plus the reasoning; about 30–40%).
+- Carrying forward skips transcription for reruns, but the worker still views the page, and each carried ad needs a check:
+  - carried share by area is 30% (44% by count);
+  - about 22% of carried priced ads turn out changed and are transcribed after all;
+  - the check costs about 10–20% of a transcription.
+- Estimated saving: **about 6–11% per page** (0.30 × 0.30–0.40 × 0.8–0.9, minus the changed ones). Up to about 15% on weeklies.
+- For contrast, in the earlier "sample" framing:
+  - weekly series via anchors cost 53–63% of reading every issue, about 7× today's 4 issues a year;
+  - the floor (each distinct ad transcribed once) is 52%;
+  - the spacing barely matters.
+- Under full reading the anchor order adds nothing to the saving. It only decides which issues are read first. Bisection is useful for ordering the checks: the issues between two identical anchors can be checked quickly, in one batch.
+
+**f) Seasonality.**
+- New runs are a steady 50% of each week's printings all year (January is inflated only because the data starts there).
+- With 3 papers and one year, fixed and staggered starts catch the same share of short runs (13–17% by anchors alone).
+- Too little data to say more. Settling it would need about 20 papers over 2–3 years of NN boxes: CPU only, about 400 MB of NN candidate files per year from Hugging Face.
+
+**Recommendation:**
+- Carrying forward is worth doing for weeklies (about 10–15% per page) and less for dailies (about 5–8%).
+- Prerequisites:
+  - a rerun index built from NN or AS boxes before tasks are handed out;
+  - tasks for a paper done in date order, or a fallback to full transcription when the earlier record is missing;
+  - the cheap check on every carried printing;
+  - "carried forward, checked, not re-transcribed" stored on the record.
+- Bigger levers, in order:
+  1. medium effort (already adopted);
+  2. gutter-aligned tiles (section 20, 10–20%);
+  3. carrying forward (6–11%);
+  4. split transcription with a batched text pass (section 15, about 25% est.).
+- Together, roughly 35–45% below today's per-page cost (est.). Not tested in combination.
