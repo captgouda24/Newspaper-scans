@@ -44,7 +44,7 @@ def get(url, tries=5, as_json=False):
                 b = r.read()
             return json.loads(b) if as_json else b
         except urllib.error.HTTPError as e:
-            if 400 <= e.code < 500 and e.code not in (408, 429):
+            if 400 <= e.code < 500 and e.code not in (408, 429) and not (e.code == 403 and "www.loc.gov" in url):
                 print(f"  HTTP {e.code}, not retrying: {url}", file=sys.stderr)
                 return None
             wait = 5 * (2 ** k)
@@ -74,19 +74,27 @@ def resolve_service(base):
 
 
 def resolve_issue(page, out):
-    """Look up an issue on loc.gov (one request per issue, cached in OUTDIR/_issues.json) and return
-    (iiif service of page 1, number of pages in the issue). Pages of an issue are consecutive image files."""
+    """Look up an issue on loc.gov (one request per issue, cached in OUTDIR/_issues.json) and return the IIIF service
+    of every page, in page order, from the item record's per-page file list.
+    Image file numbers are NOT always consecutive within an issue (e.g. Evening Journal 1910-04-01 skips 0549-0550),
+    so never compute a page's image from page 1's number."""
     key = f"{page['lccn']}/{page['pub_date']}/ed-{page.get('edition') or 1}"
     cache_p = os.path.join(out, "_issues.json")
     cache = json.load(open(cache_p)) if os.path.exists(cache_p) else {}
-    if key not in cache:
-        d = get(f"https://www.loc.gov/resource/{key}/?sp=1&fo=json", as_json=True)
-        res = (d or {}).get("resource") or {}
-        img = res.get("image") or ""
-        m = re.match(r"(https://tile\.loc\.gov/image-services/iiif/[^/]+)", img)
-        cache[key] = {"page1": m.group(1) if m else None, "n_pages": int(res.get("segment_count") or 0) or None}
+    if not (cache.get(key) or {}).get("pages"):
+        d = get(f"https://www.loc.gov/item/{key}/?fo=json", as_json=True)
+        pages = []
+        for res in (d or {}).get("resources") or []:
+            for pg in res.get("files") or []:
+                svc = None
+                for f in pg:
+                    m = re.match(r"(https://tile\.loc\.gov/image-services/iiif/[^/]+)/info\.json$", f.get("info") or "")
+                    if m:
+                        svc = m.group(1); break
+                pages.append(svc)
+        cache[key] = {"pages": pages or None, "n_pages": len(pages) or None}
         json.dump(cache, open(cache_p, "w"), indent=1)
-    return cache[key]["page1"], cache[key]["n_pages"]
+    return cache[key]["pages"], cache[key]["n_pages"]
 
 
 def page_service(page, out):
@@ -94,14 +102,16 @@ def page_service(page, out):
     else the iiif_base in params. Returns (base, note); base None means the page does not exist or the lookup failed."""
     if page.get("iiif_base") and not page.get("resolve"):
         return page["iiif_base"], ""
-    first, n = resolve_issue(page, out)
+    pages, n = resolve_issue(page, out)
     seq = int(page["page_seq"])
-    if not first:
-        return page.get("iiif_base"), "issue lookup on loc.gov failed; using the estimated image address from params"
-    if n and seq > n:
+    if not pages:
+        return None, ("issue lookup on loc.gov failed, so the page image could not be identified; wait a few minutes "
+                      "and fetch again (do not guess the image address)")
+    if seq > n:
         return None, f"the issue has only {n} pages on loc.gov: page {seq} does not exist"
-    m = re.match(r"(.*:)(\d{4})$", first)
-    return f"{m.group(1)}{int(m.group(2)) + seq - 1:04d}", (f"issue has {n} pages on loc.gov" if n else "")
+    if not pages[seq - 1]:
+        return None, f"loc.gov lists no image for page {seq}"
+    return pages[seq - 1], f"issue has {n} pages on loc.gov"
 
 
 def n_tiles(native, limit):
