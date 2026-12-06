@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T23:54:40.111454+00:00",
+ "generated": "2026-12-06T23:54:46.932577+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 2353899,
    "held": 0,
    "pilot": 0,
-   "claimed": 14,
+   "claimed": 13,
    "stale": 0,
-   "done": 40
+   "done": 41
   },
   "market_tables": {
    "ready": 10,
@@ -74,9 +74,9 @@
   "issues_skipped": 0,
   "issues_total": 2353952,
   "issues_quarterly": 0,
-  "issues_done": 39,
-  "issues_with_local": 16,
-  "price_rows": 726,
+  "issues_done": 40,
+  "issues_with_local": 17,
+  "price_rows": 781,
   "papers_total": 3173,
   "papers_seen": 27,
   "papers_with_local": 16
@@ -322,7 +322,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -353,7 +353,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 2,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -361,10 +361,10 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 39,
-   "items": 25044,
-   "last": "2026-12-06T23:54:32.106897+00:00",
-   "open": 2,
+   "done": 40,
+   "items": 25099,
+   "last": "2026-12-06T23:54:39.324076+00:00",
+   "open": 1,
    "by_type": {
     "dun_refbook_pages": {
      "tasks": 8,
@@ -375,15 +375,15 @@
      "items": 399
     },
     "market_local": {
-     "tasks": 21,
-     "items": 533
+     "tasks": 22,
+     "items": 588
     }
    },
-   "done_24h": 37,
-   "done_7d": 39,
+   "done_24h": 38,
+   "done_7d": 40,
    "first": "2026-12-05T21:42:58.801741+00:00",
    "limits": {
-    "at": "2026-12-06T23:54:34.281782+00:00",
+    "at": "2026-12-06T23:54:41.495773+00:00",
     "five_hour": {
      "used_pct": 0.0,
      "resets_at": "2026-12-07T04:50:00+00:00"
@@ -437,7 +437,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1053,13 +1053,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn87076794_18700114e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T23:07:28.593284+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84027239_18700720e1",
    "type": "market_local",
    "who": "Claude (owner session)",
@@ -1166,6 +1159,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn87076794_18700114e1",
+   "type": "market_local",
+   "who": "Ame",
+   "claimed_at": "2026-12-06T23:07:28.593284+00:00",
+   "done_at": "2026-12-06T23:54:39.324076+00:00",
+   "items": 55,
+   "tokens": 29635,
+   "usage": "49% \u2192 53%",
+   "notes": "model Opus 5.5; budget: until queue empty/stop/usage low; 4 regions; 2 local; 6 distant; usage 49%->53% (batch of 17 read issues)"
+  },
   {
    "task_id": "ML_sn85026309_18700112e1",
    "type": "market_local",
@@ -1702,17 +1706,6 @@
    "done_at": "2026-12-06T21:02:22.707004+00:00",
    "items": 36,
    "tokens": 66967,
-   "usage": "",
-   "notes": "budget: one batch of 5; model claude-opus-5-5 default effort; general-purpose worker (scan-worker type not loaded in this session)"
-  },
-  {
-   "task_id": "M00232",
-   "type": "map_edges",
-   "who": "Benjamin Bjerkan-Wade",
-   "claimed_at": "2026-12-06T20:42:42.734597+00:00",
-   "done_at": "2026-12-06T21:00:44.331083+00:00",
-   "items": 13,
-   "tokens": 61860,
    "usage": "",
    "notes": "budget: one batch of 5; model claude-opus-5-5 default effort; general-purpose worker (scan-worker type not loaded in this session)"
   }

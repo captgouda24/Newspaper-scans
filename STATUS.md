@@ -10,7 +10,7 @@ Generated 2026-12-06 23:54 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2353899 | 0 | 0 | 14 | 0 | 40 |
+| market_local | 2353899 | 0 | 0 | 13 | 0 | 41 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,8 +19,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 1 | 40 | 25099 | 0 min ago | 0% | 52% | 2026-12-08 19:00 | 0 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 12 | 21 | 4954 | 0 min ago |  | 86% | 2026-12-11 14:00 | 21 min ago |
-| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 2 | 39 | 25044 | 0 min ago | 0% | 52% | 2026-12-08 19:00 | 0 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 2.7 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 2.8 h ago | 35% | 85% | 2026-12-07 11:00 | 2.8 h ago |
 | Nathan Nguyen | 2026-12-06 23:33 |  | 0 | 100 | 4631 | 4.8 h ago | 81% | 24% | 2026-12-09 18:00 | 4.8 h ago |
@@ -62,7 +62,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027352_18700818e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 0 min |
 | ML_sn84024207_18700512e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 0 min |
 | ML_sn83035174_18700119e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 0 min |
-| ML_sn87076794_18700114e1 | market_local | Ame | 2026-12-06 23:07 | 47 min |
 | ML_sn84027329_18700113e1 | market_local | Ame | 2026-12-06 23:06 | 48 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 16.8 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 16.8 h |
@@ -79,6 +78,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn87076794_18700114e1 | market_local | Ame | 2026-12-06 23:54 | 47 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 4 regions; 2 local; 6 distant; usage 49%->53% (batch of 17 read issues) |
 | ML_sn85026309_18700112e1 | market_local | Ame | 2026-12-06 23:54 | 48 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local (Urbana, corrected by S. L. P. Stone); unclear digits marked... |
 | ML_sn84027239_18700112e1 | market_local | Ame | 2026-12-06 23:54 | 47 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; McGregor store ad, no prices; no market; usage 49%->53% (batch of 17... |
 | ML_sn84028385_18700112e1 | market_local | Ame | 2026-12-06 23:54 | 48 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 5 regions; 2 local; 5 distant; usage 49%->53% (batch of 17 read issues) |
@@ -103,7 +103,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn87076794_18700415e1 | market_local | Claude (owner session) | 2026-12-06 23:32 | 4 min |  | 3 regions; reader 3 min; width 8; feeder; owner live test of feeder |
 | ML_sn83035595_18700114e1 | market_local | Claude (owner session) | 2026-12-06 23:31 | 4 min |  | 4 regions; reader 3 min; width 8; feeder; owner live test of feeder |
 | ML_sn84027183_18700414e1 | market_local | Claude (owner session) | 2026-12-06 23:31 | 4 min |  | 3 regions; reader 2 min; width 8; feeder; owner live test of feeder |
-| ML_sn83035083_18700113e1 | market_local | Claude (owner session) | 2026-12-06 23:31 | 4 min |  | 2 regions; reader 2 min; width 8; feeder; owner live test of feeder |
 
 ## Recently released (latest 10)
 
