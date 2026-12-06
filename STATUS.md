@@ -10,7 +10,7 @@ Generated 2026-12-06 22:46 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 23312 | 0 | 0 | 1 | 0 | 3 |
+| market_local | 23312 | 0 | 0 | 0 | 0 | 4 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-06 22:41 | dun_refbook_pages: pass | 1 | 20 | 24511 | 0 min ago | 37% | 49% | 2026-12-08 19:00 | 0 min ago |
+| Ame | 2026-12-06 22:41 | dun_refbook_pages: pass | 0 | 21 | 24541 | 0 min ago | 37% | 49% | 2026-12-08 19:00 | 0 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 3 | 4761 | 7 min ago |  | 86% | 2026-12-11 14:00 | 7 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 96 min ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 99 min ago | 35% | 85% | 2026-12-07 11:00 | 99 min ago |
@@ -50,7 +50,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn85038222_18700113e1 | market_local | Ame | 2026-12-06 22:41 | 5 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 15.7 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 15.7 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 15.7 h |
@@ -60,12 +59,13 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 18.1 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 18.1 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 18.1 h |
-| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 18.1 h |
+| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 18.2 h |
 
 ## Recently finished (latest 25)
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn85038222_18700113e1 | market_local | Ame | 2026-12-06 22:46 | 6 min | 49% → 49% | 2 regions p2-3: McArthur Market p3 (30 rows); p2 store ad skipped; model: Opus 5.5 (claude-opus-5-5), scan-worker; budget: 3 tasks this s... |
 | ML_sn84027186_18700114e1 | market_local | Ame | 2026-12-06 22:46 | 6 min | 49% → 49% | 3 regions p1-2: retail/coal ads, tax valuation schedule, Poor Farm accounts; no market report; model: Opus 5.5 (claude-opus-5-5), scan-wo... |
 | ML_sn84027183_18700113e1 | market_local | Ame | 2026-12-06 22:46 | 5 min | 49% → 49% | 2 regions p2, both store ads, no market report; model: Opus 5.5 (claude-opus-5-5), scan-worker; budget: 3 tasks this session; batch of 3 ... |
 | ML_sn86079037_18700112e1 | market_local | Claude (owner session) | 2026-12-06 22:39 | 1 min |  | test of market_local: 0 regions (only a satirical 'Market Report'), nothing to read |
@@ -90,7 +90,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | M00245 | map_edges | Lorenzo Ruffino | 2026-12-06 20:06 | 2 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 21 edges, 16 low confidence, schem... |
 | M00250 | map_edges | Lorenzo Ruffino | 2026-12-06 20:06 | 1 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 14 edges, 11 low confidence, schem... |
 | M00247 | map_edges | Lorenzo Ruffino | 2026-12-06 20:04 | 3 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 42 edges, 29 low confidence, schem... |
-| M00252 | map_edges | Lorenzo Ruffino | 2026-12-06 20:04 | 3 min |  | budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 33 edges, 24 low confidence, schem... |
 
 ## Recently released (latest 10)
 

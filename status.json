@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T22:46:49.031666+00:00",
+ "generated": "2026-12-06T22:46:55.303931+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 23312,
    "held": 0,
    "pilot": 0,
-   "claimed": 1,
+   "claimed": 0,
    "stale": 0,
-   "done": 3
+   "done": 4
   },
   "market_tables": {
    "ready": 10,
@@ -68,12 +68,12 @@
  "local_markets": {
   "issues_total": 23316,
   "issues_quarterly": 7773,
-  "issues_done": 3,
-  "issues_with_local": 0,
-  "price_rows": 0,
+  "issues_done": 4,
+  "issues_with_local": 1,
+  "price_rows": 30,
   "papers_total": 173,
-  "papers_seen": 3,
-  "papers_with_local": 0
+  "papers_seen": 4,
+  "papers_with_local": 1
  },
  "people": [
   {
@@ -271,7 +271,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -347,7 +347,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 5,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -355,10 +355,10 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 20,
-   "items": 24511,
-   "last": "2026-12-06T22:46:46.463437+00:00",
-   "open": 1,
+   "done": 21,
+   "items": 24541,
+   "last": "2026-12-06T22:46:52.774364+00:00",
+   "open": 0,
    "by_type": {
     "dun_refbook_pages": {
      "tasks": 8,
@@ -369,15 +369,15 @@
      "items": 399
     },
     "market_local": {
-     "tasks": 2,
-     "items": 0
+     "tasks": 3,
+     "items": 30
     }
    },
-   "done_24h": 18,
-   "done_7d": 20,
+   "done_24h": 19,
+   "done_7d": 21,
    "first": "2026-12-05T21:42:58.801741+00:00",
    "limits": {
-    "at": "2026-12-06T22:46:48.434916+00:00",
+    "at": "2026-12-06T22:46:54.738572+00:00",
     "five_hour": {
      "used_pct": 37.0,
      "resets_at": "2026-12-06T23:40:00+00:00"
@@ -431,7 +431,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -577,7 +577,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 34,
+    "issues_complete": 32,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1012,13 +1012,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn85038222_18700113e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T22:41:22.380663+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720207e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -1069,6 +1062,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn85038222_18700113e1",
+   "type": "market_local",
+   "who": "Ame",
+   "claimed_at": "2026-12-06T22:41:22.380663+00:00",
+   "done_at": "2026-12-06T22:46:52.774364+00:00",
+   "items": 30,
+   "tokens": 21850,
+   "usage": "49% \u2192 49%",
+   "notes": "2 regions p2-3: McArthur Market p3 (30 rows); p2 store ad skipped; model: Opus 5.5 (claude-opus-5-5), scan-worker; budget: 3 tasks this session; batch of 3 run in parallel, usage 49%->49% for whole batch"
+  },
   {
    "task_id": "ML_sn84027186_18700114e1",
    "type": "market_local",
@@ -1607,17 +1611,6 @@
    "tokens": 102903,
    "usage": "",
    "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 4 reports/43 q, all s04 (financial table, Philadelphia markets, cattle market, etc.). Cattle 'fair to good ?\u00bda7\u00bd' low blotted -> null; spring wheat $1.68 partly; New Fives/NY Central fractions partly. s01 ice and coal price ads left to ads task; 'The Wheat Crop' no prices. s02,s03 none. Usage meter not visible"
-  },
-  {
-   "task_id": "MT_sn84020594_18721012e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:46:25.473224+00:00",
-   "done_at": "2026-12-06T18:49:59.152723+00:00",
-   "items": 19,
-   "tokens": 106106,
-   "usage": "",
-   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 3 reports/19 q. s01 Philadelphia Markets Oct 12 (7 q; 'Rye corn dull' no rye price; '$1,80' comma -> 1 warning; cents assumed). s02 gold close 112 7/8. s04 Stocks, Gold (11 q; US 81 6s '116 ?/8' null; 2nd 1865 114 3/4 partly; '7-20s' as printed). s03 none. Usage meter not visible."
   }
  ],
  "released": [
