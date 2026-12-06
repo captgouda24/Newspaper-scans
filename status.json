@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:22:00.007460+00:00",
+ "generated": "2026-12-06T03:22:56.423864+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 2928,
    "held": 0,
    "pilot": 0,
-   "claimed": 2,
+   "claimed": 1,
    "stale": 0,
-   "done": 14
+   "done": 15
   }
  },
  "issues": {
   "issues": 9,
-  "pages": 28,
+  "pages": 30,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -168,14 +168,14 @@
   {
    "who": "Ame",
    "units": {
-    "issues_touched": 2,
-    "pages": 3,
-    "ads": 90,
-    "items": 151,
-    "priced_items": 39,
+    "issues_touched": 3,
+    "pages": 4,
+    "ads": 109,
+    "items": 201,
+    "priced_items": 55,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -183,22 +183,22 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 4,
-   "items": 6011,
-   "last": "2026-12-06T03:16:58.898176+00:00",
-   "open": 1,
+   "done": 5,
+   "items": 6030,
+   "last": "2026-12-06T03:22:56.001482+00:00",
+   "open": 0,
    "by_type": {
     "dun_refbook_pages": {
      "tasks": 2,
      "items": 5921
     },
     "ads_page": {
-     "tasks": 2,
-     "items": 90
+     "tasks": 3,
+     "items": 109
     }
    },
-   "done_24h": 4,
-   "done_7d": 4,
+   "done_24h": 5,
+   "done_7d": 5,
    "first": "2026-12-05T21:42:58.801741+00:00"
   },
   {
@@ -323,7 +323,7 @@
     "priced_items": 46,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -651,16 +651,20 @@
    "who": "David Gringras",
    "claimed_at": "2026-12-06T03:17:58.553819+00:00",
    "stale": false
-  },
+  }
+ ],
+ "recent_done": [
   {
    "task_id": "AP_sn85042354_19000702e1_p05",
    "type": "ads_page",
    "who": "Ame",
    "claimed_at": "2026-12-06T03:16:58.898176+00:00",
-   "stale": false
-  }
- ],
- "recent_done": [
+   "done_at": "2026-12-06T03:22:56.001482+00:00",
+   "items": 19,
+   "tokens": 236148,
+   "usage": "21% \u2192 22%",
+   "notes": "usage 21%->22%; budget: until queue empty/stop/usage low, fresh session after 3-4 tasks; model Claude Opus 5.5 medium effort (coordinator+2 workers). p5: 0 ads, all county news (Stidham Hotel owner change, Hotel Atlantic guests judged news). p6: 19 ads; col 3 count overview 1 vs records 2: extra is PRR Mt. Gretna Chautauqua excursion notice found in sweep, marked possible reading notice (no fares)"
+  },
   {
    "task_id": "AP_sn85042354_19001001e1_p01",
    "type": "ads_page",
