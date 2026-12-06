@@ -10,7 +10,7 @@ Generated 2026-12-06 23:33 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 23252 | 0 | 0 | 40 | 0 | 25 |
+| market_local | 23253 | 0 | 0 | 39 | 0 | 25 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 23 | 21 | 4954 | 0 min ago |  | 86% | 2026-12-11 14:00 | 0 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 22 | 21 | 4954 | 0 min ago |  | 86% | 2026-12-11 14:00 | 0 min ago |
 | Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 17 | 24 | 24541 | 15 min ago | 55% | 51% | 2026-12-08 19:00 | 15 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 2.4 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 2.4 h ago | 35% | 85% | 2026-12-07 11:00 | 2.4 h ago |
@@ -72,8 +72,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027186_18700415e1 | market_local | Claude (owner session) | 2026-12-06 23:29 | 5 min |
 | ML_sn84027329_18700414e1 | market_local | Claude (owner session) | 2026-12-06 23:29 | 5 min |
 | ML_sn85038115_18700118e1 | market_local | Claude (owner session) | 2026-12-06 23:29 | 5 min |
-| ML_sn82015486_18700113e1 | market_local | Claude (owner session) | 2026-12-06 23:29 | 5 min |
-| ML_sn87076794_18700114e1 | market_local | Ame | 2026-12-06 23:07 | 26 min |
+| ML_sn87076794_18700114e1 | market_local | Ame | 2026-12-06 23:07 | 27 min |
 | ML_sn84027239_18700112e1 | market_local | Ame | 2026-12-06 23:07 | 27 min |
 | ML_sn84024207_18700414e1 | market_local | Ame | 2026-12-06 23:07 | 27 min |
 | ML_sn85038115_18700412e1 | market_local | Ame | 2026-12-06 23:07 | 27 min |
@@ -135,6 +134,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-06 23:33 | ML_sn82015486_18700113e1 | Claude (owner session) | feeder stopped before reading |
 | 2026-12-06 22:56 | ML_sn82016419_18700114e1 | Claude (owner session) | owner test of prelocate_batch; left for a collaborator |
 | 2026-12-06 22:56 | ML_sn84028385_18700112e1 | Claude (owner session) | owner test of prelocate_batch; left for a collaborator |
 | 2026-12-06 22:56 | ML_sn84027239_18700112e1 | Claude (owner session) | owner test of prelocate_batch; left for a collaborator |
@@ -144,4 +144,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-06 19:18 | MT_sn84020594_18730501e1 | Lorenzo Ruffino | Released unworked: claim skipped Dun (priority) for want of calibration; calibrating Dun first |
 | 2026-12-06 19:18 | MT_sn84020594_18730412e1 | Lorenzo Ruffino | Released unworked: claim skipped Dun (priority) for want of calibration; calibrating Dun first |
 | 2026-12-06 19:18 | MT_sn84020594_18720826e1_R | Lorenzo Ruffino | Released unworked: claim skipped Dun (priority) for want of calibration; calibrating Dun first |
-| 2026-12-06 19:15 | MT_sn84026837_18730403e1 | Benjamin Bjerkan-Wade | www.loc.gov item JSON returns 403 Cloudflare challenge from this network; no pages fetched |

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T23:33:55.864904+00:00",
+ "generated": "2026-12-06T23:33:59.775096+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 23252,
+   "ready": 23253,
    "held": 0,
    "pilot": 0,
-   "claimed": 40,
+   "claimed": 39,
    "stale": 0,
    "done": 25
   },
@@ -129,7 +129,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -208,7 +208,7 @@
    "done": 21,
    "items": 4954,
    "last": "2026-12-06T23:33:55.037285+00:00",
-   "open": 23,
+   "open": 22,
    "by_type": {
     "market_local": {
      "tasks": 19,
@@ -240,7 +240,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -316,7 +316,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -347,7 +347,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -431,7 +431,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -577,7 +577,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 37,
+    "issues_complete": 34,
     "market_reports": 69,
     "quotes": 763
    },
@@ -612,7 +612,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 83,
+    "issues_complete": 80,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1332,13 +1332,6 @@
    "who": "Jack Whitcomb",
    "claimed_at": "2026-12-06T04:40:27.257684+00:00",
    "stale": false
-  },
-  {
-   "task_id": "ML_sn82015486_18700113e1",
-   "type": "market_local",
-   "who": "Claude (owner session)",
-   "claimed_at": "2026-12-06T23:29:24.514369+00:00",
-   "stale": false
   }
  ],
  "recent_done": [
@@ -1895,6 +1888,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-06T23:33:58.976271+00:00",
+   "task_id": "ML_sn82015486_18700113e1",
+   "who": "Claude (owner session)",
+   "why": "feeder stopped before reading"
+  },
+  {
    "at": "2026-12-06T22:56:35.890681+00:00",
    "task_id": "ML_sn82016419_18700114e1",
    "who": "Claude (owner session)",
@@ -1947,12 +1946,6 @@
    "task_id": "MT_sn84020594_18720826e1_R",
    "who": "Lorenzo Ruffino",
    "why": "Released unworked: claim skipped Dun (priority) for want of calibration; calibrating Dun first"
-  },
-  {
-   "at": "2026-12-06T19:15:20.895042+00:00",
-   "task_id": "MT_sn84026837_18730403e1",
-   "who": "Benjamin Bjerkan-Wade",
-   "why": "www.loc.gov item JSON returns 403 Cloudflare challenge from this network; no pages fetched"
   }
  ]
 }
