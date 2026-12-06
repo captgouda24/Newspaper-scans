@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:43:52.144479+00:00",
+ "generated": "2026-12-06T18:44:00.665012+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -26,10 +26,10 @@
    "done": 111
   },
   "market_tables": {
-   "ready": 2642197,
+   "ready": 2642198,
    "held": 0,
    "pilot": 0,
-   "claimed": 11,
+   "claimed": 10,
    "stale": 0,
    "done": 94
   }
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -280,7 +280,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -311,7 +311,7 @@
     "priced_items": 457,
     "dun_pages": 12,
     "dun_lines": 18202,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -391,7 +391,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -490,7 +490,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 27,
+    "issues_complete": 29,
     "market_reports": 69,
     "quotes": 763
    },
@@ -525,7 +525,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 71,
+    "issues_complete": 75,
     "market_reports": 178,
     "quotes": 1983
    },
@@ -534,7 +534,7 @@
    "done": 85,
    "items": 4205,
    "last": "2026-12-06T18:43:51.602889+00:00",
-   "open": 3,
+   "open": 2,
    "by_type": {
     "market_tables": {
      "tasks": 64,
@@ -906,13 +906,6 @@
    "type": "dun_refbook_pages",
    "who": "Ame",
    "claimed_at": "2026-12-06T15:21:18.450079+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "MT_sn84026837_18721224e1_R",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:43:44.084475+00:00",
    "stale": false
   },
   {
@@ -1561,6 +1554,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-06T18:44:00.078417+00:00",
+   "task_id": "MT_sn84026837_18721224e1_R",
+   "who": "Nathan Nguyen",
+   "why": "Released unworked (3rd time): original done by the same collaborator; the queue keeps offering own replicates - owner may want claim() to skip replicates whose original is by the same person."
+  },
+  {
    "at": "2026-12-06T18:37:12.818746+00:00",
    "task_id": "MT_sn84026837_18721224e1_R",
    "who": "Nathan Nguyen",
@@ -1613,12 +1612,6 @@
    "task_id": "MT_sn84026836_18711215e1",
    "who": "Thadeus",
    "why": "released unstarted: new task type, not enough usage left this session to calibrate and finish"
-  },
-  {
-   "at": "2026-12-06T06:07:01.146449+00:00",
-   "task_id": "AP_sn84026837_18720501e1_p03",
-   "who": "Thadeus",
-   "why": "released unstarted: sizing batch to fit usage budget"
   }
  ]
 }
