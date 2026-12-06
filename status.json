@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:57:15.240494+00:00",
+ "generated": "2026-12-06T04:57:27.999799+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 9218398,
    "held": 0,
    "pilot": 0,
-   "claimed": 14,
+   "claimed": 13,
    "stale": 0,
-   "done": 74
+   "done": 75
   }
  },
  "issues": {
   "issues": 32,
-  "pages": 146,
+  "pages": 148,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -51,7 +51,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -149,7 +149,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -343,7 +343,7 @@
     "priced_items": 1352,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -367,30 +367,30 @@
    "who": "Nathan Nguyen",
    "units": {
     "issues_touched": 11,
-    "pages": 25,
-    "ads": 1040,
-    "items": 3660,
-    "priced_items": 869,
+    "pages": 27,
+    "ads": 1103,
+    "items": 3786,
+    "priced_items": 927,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 6,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T04:33:45.949424+00:00",
    "calib": [],
-   "done": 13,
-   "items": 1040,
-   "last": "2026-12-06T04:57:14.823051+00:00",
-   "open": 7,
+   "done": 14,
+   "items": 1103,
+   "last": "2026-12-06T04:57:27.587405+00:00",
+   "open": 6,
    "by_type": {
     "ads_page": {
-     "tasks": 13,
-     "items": 1040
+     "tasks": 14,
+     "items": 1103
     }
    },
-   "done_24h": 13,
-   "done_7d": 13,
+   "done_24h": 14,
+   "done_7d": 14,
    "first": "2026-12-06T03:15:29.874433+00:00"
   },
   {
@@ -724,13 +724,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84026822_18701124e1_p01",
-   "type": "ads_page",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T04:46:29.097319+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720207e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -802,6 +795,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84026822_18701124e1_p01",
+   "type": "ads_page",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T04:46:29.097319+00:00",
+   "done_at": "2026-12-06T04:57:27.587405+00:00",
+   "items": 63,
+   "tokens": 343218,
+   "usage": "",
+   "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers split by column number (8 cols: L 1-4, R 5-8), merged/renumbered by coordinator; column counts match. p1 is all news except 3 doubtful publisher puffs under 'Literature and Journalism' (Zell's Encyclopedia, Lady's Friend, Nursery) recorded as possible reading notices. Inconsistency: on p2"
+  },
   {
    "task_id": "AP_sn84020594_18720216e1_p01",
    "type": "ads_page",
@@ -1340,17 +1344,6 @@
    "tokens": 227550,
    "usage": "",
    "notes": "budget: unattended hourly run, daily limit 20; model claude-opus-5-5 medium (coordinator+2 workers); usage meter not visible in unattended run. Issue has 6 pages; task covered 3-4. s03: 35 ads, faded/low contrast esp. bottom-left and col 6 Educational cards; uncertain digits marked '?' (house numbers; New Academy prices 10/20/30/50c uncertain); 3 railroad excursion notices recorded as possible rea"
-  },
-  {
-   "task_id": "AP_sn85042354_19100701e1_p13",
-   "type": "ads_page",
-   "who": "Noah Collins",
-   "claimed_at": "2026-12-06T03:35:27.683566+00:00",
-   "done_at": "2026-12-06T03:38:04.823147+00:00",
-   "items": 12,
-   "tokens": 283246,
-   "usage": "",
-   "notes": "budget: until 5-hour session limit; model Claude Opus 5.5 (claude-opus-5-5), workers medium effort, one per page; usage meter not reported by collaborator. Issue has 16 pages; task covered 13-14. s13: 6 display ads; farm articles treated as news not reading notices; Woodbury's third size price damaged ('[?].00'), price_cents null. s14: 6 ads (5 display, 1 reading notice); the reading notice 'Jeffr"
   }
  ],
  "released": [
