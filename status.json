@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:48:20.442542+00:00",
+ "generated": "2026-12-06T04:48:38.779552+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 9218404,
    "held": 0,
    "pilot": 0,
-   "claimed": 14,
+   "claimed": 13,
    "stale": 0,
-   "done": 68
+   "done": 69
   }
  },
  "issues": {
-  "issues": 26,
-  "pages": 134,
+  "issues": 27,
+  "pages": 136,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -51,7 +51,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -179,7 +179,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,7 +277,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -336,11 +336,11 @@
   {
    "who": "David Gringras",
    "units": {
-    "issues_touched": 15,
-    "pages": 45,
-    "ads": 1017,
-    "items": 3682,
-    "priced_items": 1180,
+    "issues_touched": 16,
+    "pages": 47,
+    "ads": 1214,
+    "items": 4138,
+    "priced_items": 1261,
     "dun_pages": 0,
     "dun_lines": 0,
     "issues_complete": 5,
@@ -349,18 +349,18 @@
    },
    "checked": "2026-12-06T03:17:51.648572+00:00",
    "calib": [],
-   "done": 27,
-   "items": 1017,
-   "last": "2026-12-06T04:48:19.920004+00:00",
-   "open": 3,
+   "done": 28,
+   "items": 1214,
+   "last": "2026-12-06T04:48:38.288721+00:00",
+   "open": 2,
    "by_type": {
     "ads_page": {
-     "tasks": 27,
-     "items": 1017
+     "tasks": 28,
+     "items": 1214
     }
    },
-   "done_24h": 27,
-   "done_7d": 27,
+   "done_24h": 28,
+   "done_7d": 28,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -373,7 +373,7 @@
     "priced_items": 592,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -766,13 +766,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84020594_18720306e1_p03",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T04:38:02.364870+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720306e1_p01",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -802,6 +795,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84020594_18720306e1_p03",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T04:38:02.364870+00:00",
+   "done_at": "2026-12-06T04:48:38.288721+00:00",
+   "items": 197,
+   "tokens": 384353,
+   "usage": "",
+   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 1 worker per page, batch mode). budget: until session limit. usage meter not read. No printed page numbers. s03: 80 ads; read via 28 native column zooms (tiles_viewed 0); large insurance assets, $290 piano, $130 fare checked. s04 (back page): 117 ads, column counts agree; 'nineteen hundred dollars' (a055) may be per house or for all five; 'Socie"
+  },
   {
    "task_id": "AP_sn84026836_18711117e1_p03",
    "type": "ads_page",
@@ -1340,17 +1344,6 @@
    "tokens": 159800,
    "usage": "",
    "notes": "model: Claude Opus 5.5, medium effort (coordinator + 1 worker). budget: until session limit. usage meter not read. s13: FETCH FAILED, tile.loc.gov info.json HTTP 404 twice (service ...1910040101:0550); issue has 16 pages on loc.gov, params said 18. s14: 5 ads (2 doubtful house fillers); image at seq 14 shows printed page 12, dated 1910-04-01 (sectioned issue?)."
-  },
-  {
-   "task_id": "AP_sn85042354_19050102e1_p05",
-   "type": "ads_page",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T03:23:00.345720+00:00",
-   "done_at": "2026-12-06T03:30:13.474257+00:00",
-   "items": 30,
-   "tokens": 305176,
-   "usage": "22% \u2192 23%",
-   "notes": "usage 22%->23%; budget: until queue empty/stop/usage low, fresh session after 3-4 tasks; model Claude Opus 5.5 medium effort (coordinator+2 workers). p5: 16 ads; col 3 overview 0 vs records 1 (night-school reading notice found in sweep only); top torn, Dr. Miles heading partly lost; crease through H. E. Thom[?]s & Co. jewelry ad; DEATHS notices not recorded. Fetcher used IIIF ...:1027 vs params .."
   }
  ],
  "released": [
