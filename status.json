@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T23:53:36.195324+00:00",
+ "generated": "2026-12-06T23:53:43.549127+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 2353911,
    "held": 0,
    "pilot": 0,
-   "claimed": 10,
+   "claimed": 9,
    "stale": 0,
-   "done": 32
+   "done": 33
   },
   "market_tables": {
    "ready": 10,
@@ -69,17 +69,17 @@
   "screen_total": 26723,
   "screen_done": 0,
   "eras_total": 6265,
-  "eras_open": 9,
+  "eras_open": 10,
   "eras_closed": 0,
   "issues_skipped": 0,
   "issues_total": 2353952,
   "issues_quarterly": 0,
-  "issues_done": 31,
-  "issues_with_local": 9,
-  "price_rows": 356,
+  "issues_done": 32,
+  "issues_with_local": 10,
+  "price_rows": 427,
   "papers_total": 3173,
-  "papers_seen": 24,
-  "papers_with_local": 9
+  "papers_seen": 25,
+  "papers_with_local": 10
  },
  "people": [
   {
@@ -246,7 +246,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -353,7 +353,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -361,10 +361,10 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 31,
-   "items": 24674,
-   "last": "2026-12-06T23:53:33.175810+00:00",
-   "open": 10,
+   "done": 32,
+   "items": 24745,
+   "last": "2026-12-06T23:53:40.542821+00:00",
+   "open": 9,
    "by_type": {
     "dun_refbook_pages": {
      "tasks": 8,
@@ -375,15 +375,15 @@
      "items": 399
     },
     "market_local": {
-     "tasks": 13,
-     "items": 163
+     "tasks": 14,
+     "items": 234
     }
    },
-   "done_24h": 29,
-   "done_7d": 31,
+   "done_24h": 30,
+   "done_7d": 32,
    "first": "2026-12-05T21:42:58.801741+00:00",
    "limits": {
-    "at": "2026-12-06T23:53:35.279233+00:00",
+    "at": "2026-12-06T23:53:42.741553+00:00",
     "five_hour": {
      "used_pct": 0.0,
      "resets_at": "2026-12-07T04:50:00+00:00"
@@ -583,7 +583,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 34,
+    "issues_complete": 31,
     "market_reports": 69,
     "quotes": 763
    },
@@ -618,7 +618,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 80,
+    "issues_complete": 89,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1060,13 +1060,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn85038229_18700114e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T23:06:20.109874+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84020594_18720207e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -1138,6 +1131,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn85038229_18700114e1",
+   "type": "market_local",
+   "who": "Ame",
+   "claimed_at": "2026-12-06T23:06:20.109874+00:00",
+   "done_at": "2026-12-06T23:53:40.542821+00:00",
+   "items": 71,
+   "tokens": 26580,
+   "usage": "49% \u2192 53%",
+   "notes": "model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local report; usage 49%->53% (batch of 17 read issues)"
+  },
   {
    "task_id": "ML_sn85038115_18700412e1",
    "type": "market_local",
@@ -1676,17 +1680,6 @@
    "tokens": 31829,
    "usage": "",
    "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 14 edges, 9 low confidence, schema ok. LEGEND MISMATCH (all Maine tiles): the Maine sheet legend shows only Concrete, Through Routes and Other Thoroughfares; Through Routes (heavy solid line) has no class in map_edges.md, so those edges have surface 'unclear', low confidence. Please add a class f"
-  },
-  {
-   "task_id": "M00236",
-   "type": "map_edges",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-06T20:05:02.723687+00:00",
-   "done_at": "2026-12-06T20:06:53.397038+00:00",
-   "items": 20,
-   "tokens": 36057,
-   "usage": "",
-   "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 20 edges, 6 low confidence, schema ok. LEGEND MISMATCH (all Maine tiles): the Maine sheet legend shows only Concrete, Through Routes and Other Thoroughfares; Through Routes (heavy solid line) has no class in map_edges.md, so those edges have surface 'unclear', low confidence. Please add a class f"
   }
  ],
  "released": [

@@ -10,7 +10,7 @@ Generated 2026-12-06 23:53 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2353911 | 0 | 0 | 10 | 0 | 32 |
+| market_local | 2353911 | 0 | 0 | 9 | 0 | 33 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 10 | 31 | 24674 | 0 min ago | 0% | 52% | 2026-12-08 19:00 | 0 min ago |
+| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 9 | 32 | 24745 | 0 min ago | 0% | 52% | 2026-12-08 19:00 | 0 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 20 min ago |  | 86% | 2026-12-11 14:00 | 20 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 2.7 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 2.8 h ago | 35% | 85% | 2026-12-07 11:00 | 2.8 h ago |
@@ -56,9 +56,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84024207_18700113e1 | market_local | Ame | 2026-12-06 23:06 | 47 min |
 | ML_sn84027329_18700113e1 | market_local | Ame | 2026-12-06 23:06 | 47 min |
 | ML_sn84028385_18700112e1 | market_local | Ame | 2026-12-06 23:06 | 47 min |
-| ML_sn85038229_18700114e1 | market_local | Ame | 2026-12-06 23:06 | 47 min |
 | ML_sn85026309_18700112e1 | market_local | Ame | 2026-12-06 23:06 | 47 min |
-| ML_sn84027352_18700113e1 | market_local | Ame | 2026-12-06 23:06 | 47 min |
+| ML_sn84027352_18700113e1 | market_local | Ame | 2026-12-06 23:06 | 48 min |
 | ML_sn82016419_18700114e1 | market_local | Ame | 2026-12-06 23:06 | 48 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 16.8 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 16.8 h |
@@ -75,6 +74,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn85038229_18700114e1 | market_local | Ame | 2026-12-06 23:53 | 47 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local report; usage 49%->53% (batch of 17 read issues) |
 | ML_sn85038115_18700412e1 | market_local | Ame | 2026-12-06 23:53 | 46 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local; 2 distant (Cincinnati, Chicago); usage 49%->53% (batch of 1... |
 | ML_sn82015486_18700414e1 | market_local | Ame | 2026-12-06 23:53 | 46 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; 3-col MARKETS table: White Cloud local, St. Joseph recorded local (n... |
 | ML_sn84028490_18700112e1 | market_local | Ame | 2026-12-06 23:53 | 46 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local report; 3 distant (Cincinnati, Chicago, Cleveland); usage 49... |
@@ -99,7 +99,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027398_18700414e1 | market_local | Claude (owner session) | 2026-12-06 23:29 | 1 min |  | 0 regions: nothing to read (feeder); owner live test of feeder |
 | ML_sn84027352_18700414e1 | market_local | Claude (owner session) | 2026-12-06 23:29 | 1 min |  | 0 regions: nothing to read (feeder); owner live test of feeder |
 | ML_sn83035216_18700115e1 | market_local | Claude (owner session) | 2026-12-06 23:29 | 1 min |  | 0 regions: nothing to read (feeder); owner live test of feeder |
-| ML_sn85026309_18700413e1 | market_local | Ame | 2026-12-06 23:18 | 11 min | 49% → 49% | 0 regions: nothing to read (prelocate_batch); budget: until queue empty/stop/usage low; usage 49%->49% (prelocate only, no model cost) |
 
 ## Recently released (latest 10)
 
