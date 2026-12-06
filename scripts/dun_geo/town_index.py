@@ -25,7 +25,7 @@ town, county, grid, population, alpha_ok, src (tess / alto / both), alt (the oth
 `missing_name` = a population line with no readable heading above it. `rule` = a full-width rule (a band break).
 The functions here are also used by assign_towns.py.
 """
-import argparse, bisect, csv, difflib, json, os, re, subprocess, sys
+import argparse, bisect, csv, difflib, json, os, re, subprocess, sys, shutil
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 
@@ -195,7 +195,13 @@ def _strip(loc_id, img, side, c, rx, rw, H, cache):
     return out
 
 
+def have_tesseract():
+    return bool(shutil.which("tesseract")) and not os.environ.get("DUN_NO_TESSERACT")
+
+
 def tess_lines(loc_id, img, geo, H, cache, workers=4):
+    if not have_tesseract():
+        return []  # LoC OCR only (main() prints a warning)
     jobs = []
     for side in ("L", "R"):
         if side not in geo:
@@ -378,6 +384,9 @@ def main():
     ap.add_argument("--cache", default=os.environ.get("DUN_ALTO_CACHE", "/tmp/dun_alto"))
     a = ap.parse_args()
     os.makedirs(a.cache, exist_ok=True)
+    if not have_tesseract():
+        print("WARNING: tesseract not found; using the LoC OCR only (misses some headings). "
+              "Install it if you can: apt-get install tesseract-ocr / brew install tesseract", file=sys.stderr)
     rows = build(a.loc_id, a.first, a.last, a.cache, a.crops)
     out = open(a.out, "w", newline="") if a.out else sys.stdout
     w = csv.DictWriter(out, FIELDS, extrasaction="ignore")
