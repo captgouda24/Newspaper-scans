@@ -1,0 +1,396 @@
+{
+ "tile_id": "c26_maryland_delaware_r3c5",
+ "map_id": "clason1926_maryland_delaware",
+ "model": "claude-opus",
+ "reading": "Legend crop shows only Paved Roads (solid), Macadam & Gravel (dashed/checkered -> graveled) and Other Thoroughfares (double line); concrete, hard_surfaced and improved are not drawn on this map. Several segments carry two mileage numbers split at an unnamed junction or the state line; miles left null there.",
+ "places": [
+  "Ingleside",
+  "Centerville",
+  "Bridgetown",
+  "Marydel",
+  "Henderson",
+  "Goldsboro",
+  "Woodside",
+  "Viola",
+  "Greensboro",
+  "Ridgely",
+  "Hillsboro",
+  "Queen Anne",
+  "Cordova",
+  "Felton",
+  "Harrington",
+  "Farmington",
+  "Denton",
+  "Wyoming",
+  "Camden",
+  "Magnolia",
+  "Bowers",
+  "Frederica",
+  "Milford",
+  "Houston Sta.",
+  "Lincoln",
+  "Longswoods",
+  "Easton",
+  "Fowling Cr.",
+  "Bethlehem",
+  "Preston",
+  "Federalsburg",
+  "Williamsburg",
+  "Hurlock",
+  "Hickman",
+  "Greenwood",
+  "Cannon",
+  "Seaford",
+  "Bridgeville",
+  "Ellendale",
+  "Milton",
+  "Nassau",
+  "Harbeson",
+  "Cool Spring",
+  "Georgetown",
+  "Concord",
+  "Blades",
+  "Stockley"
+ ],
+ "edges": [
+  {
+   "a": "Ingleside",
+   "b": "Goldsboro",
+   "miles": 7,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Marydel",
+   "b": "Henderson",
+   "miles": 3,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Henderson",
+   "b": "Goldsboro",
+   "miles": 3,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Goldsboro",
+   "b": "Greensboro",
+   "miles": 4,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bridgetown",
+   "b": "Goldsboro",
+   "miles": 6,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Macadam & gravel near Bridgetown, then double-line other thoroughfare toward Goldsboro"
+  },
+  {
+   "a": "Greensboro",
+   "b": "Ridgely",
+   "miles": 4,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Greensboro",
+   "b": "Denton",
+   "miles": 7,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ridgely",
+   "b": "Denton",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hillsboro",
+   "b": "Denton",
+   "miles": 5,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "5 printed on the curve; Ridgely spur joins this road at an unnamed junction"
+  },
+  {
+   "a": "Ridgely",
+   "b": "Hillsboro",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "'2' printed between Ridgely and an unnamed junction on the Hillsboro-Denton road"
+  },
+  {
+   "a": "Greensboro",
+   "b": "Felton",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line (5) from Greensboro to state line, then paved (8) to Felton; no dot at the junction"
+  },
+  {
+   "a": "Denton",
+   "b": "Harrington",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "6 and 8 printed either side of the state line, no dot between"
+  },
+  {
+   "a": "Camden",
+   "b": "Woodside",
+   "miles": 3,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Felton",
+   "b": "Frederica",
+   "miles": 5,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Magnolia",
+   "b": "Frederica",
+   "miles": 4,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Bowers spur (2) joins at unnamed junction"
+  },
+  {
+   "a": "Frederica",
+   "b": "Milford",
+   "miles": 6,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Felton",
+   "b": "Harrington",
+   "miles": 7,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Harrington",
+   "b": "Milford",
+   "miles": 6,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Houston Sta. on a short spur off this road"
+  },
+  {
+   "a": "Milford",
+   "b": "Lincoln",
+   "miles": 3,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Lincoln on a short spur"
+  },
+  {
+   "a": "Lincoln",
+   "b": "Ellendale",
+   "miles": 4,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "both on short spurs off the road"
+  },
+  {
+   "a": "Ellendale",
+   "b": "Georgetown",
+   "miles": 9,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Ellendale on a short spur"
+  },
+  {
+   "a": "Milford",
+   "b": "Nassau",
+   "miles": 19,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "paved from Milford, then macadam & gravel past Ellendale label to Nassau"
+  },
+  {
+   "a": "Harbeson",
+   "b": "Georgetown",
+   "miles": 5,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Georgetown",
+   "b": "Bridgeville",
+   "miles": 12,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Milton",
+   "b": "Harbeson",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "both 3 and 2 printed on the segment, no dot between"
+  },
+  {
+   "a": "Harbeson",
+   "b": "Cool Spring",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "name truncated 'Cool Sp' at tile edge"
+  },
+  {
+   "a": "Georgetown",
+   "b": "Stockley",
+   "miles": 4,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Stockley on a short spur"
+  },
+  {
+   "a": "Bridgeville",
+   "b": "Seaford",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "3 and 5 printed either side of unnamed junction with Cannon road"
+  },
+  {
+   "a": "Concord",
+   "b": "Blades",
+   "miles": 3,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Bridgeville",
+   "b": "Greenwood",
+   "miles": 5,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Farmington",
+   "b": "Greenwood",
+   "miles": 4,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Harrington",
+   "b": "Farmington",
+   "miles": 4,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Federalsburg",
+   "b": "Williamsburg",
+   "miles": 4,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Williamsburg",
+   "b": "Hurlock",
+   "miles": 3,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fowling Cr.",
+   "b": "Preston",
+   "miles": 6,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Preston",
+   "b": "Bethlehem",
+   "miles": 4,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Federalsburg",
+   "b": "Cannon",
+   "miles": 11,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line from Federalsburg, then paved (11) to Cannon"
+  },
+  {
+   "a": "Easton",
+   "b": "Denton",
+   "miles": 20,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "paved (20) from Easton, then double line to Denton"
+  },
+  {
+   "a": "Denton",
+   "b": "Federalsburg",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "macadam & gravel (6) from Denton, unnamed junction, paved (7), gravel (2) near Federalsburg"
+  },
+  {
+   "a": "Denton",
+   "b": "Fowling Cr.",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "macadam & gravel from Denton, unnamed junction, then paved (3)"
+  }
+ ]
+}

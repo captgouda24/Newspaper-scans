@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T21:07:56.285203+00:00",
+ "generated": "2026-12-06T21:08:05.474176+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,9 +29,9 @@
    "ready": 162,
    "held": 0,
    "pilot": 0,
-   "claimed": 4,
+   "claimed": 3,
    "stale": 0,
-   "done": 26
+   "done": 27
   },
   "market_tables": {
    "ready": 2642187,
@@ -111,7 +111,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -212,7 +212,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -243,7 +243,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -319,7 +319,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 4,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -399,7 +399,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -475,25 +475,25 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 28,
-   "items": 12463,
-   "last": "2026-12-06T21:07:53.637523+00:00",
-   "open": 2,
+   "done": 29,
+   "items": 12503,
+   "last": "2026-12-06T21:08:02.532607+00:00",
+   "open": 1,
    "by_type": {
     "map_edges": {
-     "tasks": 23,
-     "items": 534
+     "tasks": 24,
+     "items": 574
     },
     "dun_refbook_pages": {
      "tasks": 5,
      "items": 11929
     }
    },
-   "done_24h": 28,
-   "done_7d": 28,
+   "done_24h": 29,
+   "done_7d": 29,
    "first": "2026-12-06T19:21:53.046870+00:00",
    "limits": {
-    "at": "2026-12-06T21:07:55.717055+00:00",
+    "at": "2026-12-06T21:08:04.862420+00:00",
     "five_hour": {
      "used_pct": 35.0,
      "resets_at": "2026-12-06T23:00:00+00:00"
@@ -545,7 +545,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 26,
+    "issues_complete": 38,
     "market_reports": 69,
     "quotes": 763
    },
@@ -580,7 +580,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 94,
+    "issues_complete": 80,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1001,13 +1001,6 @@
    "stale": false
   },
   {
-   "task_id": "M00269",
-   "type": "map_edges",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-06T21:05:18.066771+00:00",
-   "stale": false
-  },
-  {
    "task_id": "M00280",
    "type": "map_edges",
    "who": "Lorenzo Ruffino",
@@ -1058,6 +1051,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "M00269",
+   "type": "map_edges",
+   "who": "Lorenzo Ruffino",
+   "claimed_at": "2026-12-06T21:05:18.066771+00:00",
+   "done_at": "2026-12-06T21:08:02.532607+00:00",
+   "items": 40,
+   "tokens": 37267,
+   "usage": "",
+   "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 40 edges, 19 low confidence, schema ok.  Did not run run_shard.py finish (it edits the manifest for pushing to claude/maps); submitted via queue.py only. Legend shows only Paved, Macadam & gravel, Other thoroughfares. Several via-junction edges have null miles."
+  },
   {
    "task_id": "M00257",
    "type": "map_edges",
@@ -1596,17 +1600,6 @@
    "tokens": 110534,
    "usage": "",
    "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 4 reports/39 q. s01 Philadelphia 'Commercial.' telegram (12 q; 'Ripe, $2.10' kept as printed, maybe Rye; no units printed). s04 Financial and Commercial (17 q; 7 null smudged prices), Wholesale Prices (5 q), Sales of Money loan premiums (5 q; borderline scope). s02,s03 none. Usage meter not visible."
-  },
-  {
-   "task_id": "MT_sn84026837_18720706e1_R",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:40:35.196446+00:00",
-   "done_at": "2026-12-06T18:43:12.464717+00:00",
-   "items": 22,
-   "tokens": 102804,
-   "usage": "",
-   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. Usage meter not visible. Replicate. 2 reports/22 q on s04: McLear Financial and Commercial (17 q; null: 5-20s 1864 '1?4 5/8', Currency 6s; several digits partly) + Wholesale Prices (5 q; wheat '$2 1?' null; corn 70c partly). s01 McLear 'What Investments Pay Best?' bond ad excluded (noted). s02,s03 none."
   }
  ],
  "released": [
