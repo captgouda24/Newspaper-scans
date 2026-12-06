@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 15:18 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 15:20 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,36 +9,38 @@ Generated 2026-12-06 15:18 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 4 | 0 | 110 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16486 | 0 | 0 | 0 | 0 | 17 |
-| market_tables | 2642300 | 0 | 0 | 6 | 0 | 25 |
+| market_tables | 2642267 | 0 | 0 | 6 | 0 | 25 |
 
 ## People
 
-| Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
-|---|---|---|---:|---:|---:|---|
-| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 0 | 13 | 9289 | 0 min ago |
-| davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 6.8 h ago |
-| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 8.2 h ago |
-| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 8.7 h ago |
-| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 8.9 h ago |
-| Nathan Nguyen | 2026-12-06 14:33 |  | 0 | 20 | 2130 | 10.2 h ago |
-| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 10.5 h ago |
-| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 10.6 h ago |
-| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 11.2 h ago |
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 12.2 h ago |
-| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 18.4 h ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 18.6 h ago |
-| Claude pilot L |  |  | 0 | 1 | 25 | 20.7 h ago |
-| Claude pilot K |  |  | 0 | 1 | 25 | 20.9 h ago |
-| Claude pilot E |  |  | 0 | 4 | 100 | 21.0 h ago |
-| Claude pilot H |  |  | 0 | 2 | 50 | 21.0 h ago |
-| Claude pilot G |  |  | 0 | 2 | 50 | 21.0 h ago |
-| Claude pilot J |  |  | 0 | 1 | 25 | 21.0 h ago |
-| Claude pilot I |  |  | 0 | 1 | 25 | 21.0 h ago |
-| Claude pilot C |  |  | 0 | 2 | 50 | 21.1 h ago |
-| Claude pilot F |  |  | 0 | 2 | 50 | 21.3 h ago |
-| Claude pilot D |  |  | 0 | 2 | 50 | 21.3 h ago |
-| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 21.6 h ago |
-| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 21.9 h ago |
+Usage limits are each account's plan limits (5-hour and weekly, percent used), read automatically when a task finishes. Claude only reports a window once it passes about 75%, so a blank 5-h or weekly cell usually means under 75%; all blank means no task finished since this column was added (2026-12-06).
+
+| Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
+|---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 0 | 13 | 9289 | 3 min ago |  |  |  |  |
+| davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 6.9 h ago |  | 99% | 2026-12-09 20:00 | 6.9 h ago |
+| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 8.2 h ago |  |  |  |  |
+| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 8.7 h ago |  |  |  |  |
+| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 8.9 h ago |  |  |  |  |
+| Nathan Nguyen | 2026-12-06 14:33 |  | 0 | 20 | 2130 | 10.2 h ago |  |  |  |  |
+| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 10.6 h ago |  |  |  |  |
+| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 10.7 h ago |  |  |  |  |
+| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 11.2 h ago |  |  |  |  |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 12.2 h ago |  |  |  |  |
+| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 18.4 h ago |  |  |  |  |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 18.7 h ago |  |  |  |  |
+| Claude pilot L |  |  | 0 | 1 | 25 | 20.7 h ago |  |  |  |  |
+| Claude pilot K |  |  | 0 | 1 | 25 | 20.9 h ago |  |  |  |  |
+| Claude pilot E |  |  | 0 | 4 | 100 | 21.0 h ago |  |  |  |  |
+| Claude pilot H |  |  | 0 | 2 | 50 | 21.0 h ago |  |  |  |  |
+| Claude pilot G |  |  | 0 | 2 | 50 | 21.0 h ago |  |  |  |  |
+| Claude pilot J |  |  | 0 | 1 | 25 | 21.0 h ago |  |  |  |  |
+| Claude pilot I |  |  | 0 | 1 | 25 | 21.0 h ago |  |  |  |  |
+| Claude pilot C |  |  | 0 | 2 | 50 | 21.2 h ago |  |  |  |  |
+| Claude pilot F |  |  | 0 | 2 | 50 | 21.3 h ago |  |  |  |  |
+| Claude pilot D |  |  | 0 | 2 | 50 | 21.3 h ago |  |  |  |  |
+| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 21.6 h ago |  |  |  |  |
+| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 21.9 h ago |  |  |  |  |
 
 ## In progress
 
@@ -50,9 +52,9 @@ Generated 2026-12-06 15:18 UTC, after the latest queue action. It updates whenev
 | MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.2 h |
 | MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.2 h |
 | MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 8.3 h |
-| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 10.6 h |
-| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 10.6 h |
-| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 10.6 h |
+| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 10.7 h |
+| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 10.7 h |
+| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 10.7 h |
 | AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 10.7 h |
 
 ## Recently finished (latest 25)
