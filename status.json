@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:02:16.877635+00:00",
+ "generated": "2026-12-06T06:06:49.669943+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -18,10 +18,10 @@
    "done": 13
   },
   "ads_page": {
-   "ready": 9218379,
+   "ready": 9218380,
    "held": 0,
    "pilot": 0,
-   "claimed": 13,
+   "claimed": 12,
    "stale": 0,
    "done": 94
   }
@@ -51,7 +51,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -211,7 +211,7 @@
     "priced_items": 2283,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 12,
+    "issues_complete": 6,
     "market_reports": 0,
     "quotes": 0
    },
@@ -291,7 +291,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 9,
     "market_reports": 0,
     "quotes": 0
    },
@@ -321,7 +321,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -396,7 +396,7 @@
    "done": 1,
    "items": 188,
    "last": "2026-12-06T06:02:12.832892+00:00",
-   "open": 5,
+   "open": 4,
    "by_type": {
     "ads_page": {
      "tasks": 1,
@@ -786,13 +786,6 @@
    "type": "ads_page",
    "who": "David Gringras",
    "claimed_at": "2026-12-06T05:41:11.936277+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "AP_sn84026836_18710908e1_p01",
-   "type": "ads_page",
-   "who": "Thadeus",
-   "claimed_at": "2026-12-06T06:02:04.494337+00:00",
    "stale": false
   },
   {
@@ -1392,6 +1385,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-06T06:06:45.860185+00:00",
+   "task_id": "AP_sn84026836_18710908e1_p01",
+   "who": "Thadeus",
+   "why": "released unstarted: sizing batch to fit usage budget"
+  },
+  {
    "at": "2026-12-06T05:17:28.528944+00:00",
    "task_id": "AP_sn84020594_18720423e1_p01",
    "who": "David Gringras",
@@ -1444,12 +1443,6 @@
    "task_id": "Djan1905v147p1_0157",
    "who": "Claude worker A",
    "why": "crops.py failed on 3 of 4 printed pages: 157 L text box detected as 1997-2390 px wide only (0 columns), 158 L and R text boxes tiny (e.g. R 2729,3518-2863,3546) -> 0 crops. A worker viewed the overviews: all four pages are normal 5-column listings (157L Illinois Chana-Cherry Valley; 157R, 158L, 158R Chicago A-Ber). Only 157R cropped correctly. Released so the owner can fix the cropper for this ree"
-  },
-  {
-   "at": "2026-12-05T18:57:45.195481+00:00",
-   "task_id": "Djan1905v147p1_0155",
-   "who": "Jack Whitcomb",
-   "why": "crops.py failure on this 1905 film: image 156 (Illinois pp.14-15, normal 5-column listings) produced 0 crops; image 155 right page (p.13, Cairo) text box detected as only 2755-4087 at 50% (too narrow), so column crops would be misaligned. Not transcribed; needs a crop-script fix for jan1905v147p1."
   }
  ]
 }
