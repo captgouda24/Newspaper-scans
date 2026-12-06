@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:49:06.166277+00:00",
+ "generated": "2026-12-06T04:49:13.121429+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -18,10 +18,10 @@
    "done": 13
   },
   "ads_page": {
-   "ready": 9218401,
+   "ready": 9218402,
    "held": 0,
    "pilot": 0,
-   "claimed": 15,
+   "claimed": 14,
    "stale": 0,
    "done": 70
   }
@@ -51,7 +51,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,7 +277,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -343,7 +343,7 @@
     "priced_items": 1352,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -352,7 +352,7 @@
    "done": 29,
    "items": 1346,
    "last": "2026-12-06T04:49:05.669427+00:00",
-   "open": 4,
+   "open": 3,
    "by_type": {
     "ads_page": {
      "tasks": 29,
@@ -373,7 +373,7 @@
     "priced_items": 592,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -749,13 +749,6 @@
    "type": "ads_page",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-06T04:46:23.330524+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "AP_sn84026836_18711215e1_p01",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T04:48:45.143191+00:00",
    "stale": false
   },
   {
@@ -1361,6 +1354,12 @@
   }
  ],
  "released": [
+  {
+   "at": "2026-12-06T04:49:12.695829+00:00",
+   "task_id": "AP_sn84026836_18711215e1_p01",
+   "who": "David Gringras",
+   "why": "Released unstarted: collaborator asked to slow down and keep most usage for themselves."
+  },
   {
    "at": "2026-12-06T04:03:25.739974+00:00",
    "task_id": "AP_sn85042354_19100701e1_p01",
