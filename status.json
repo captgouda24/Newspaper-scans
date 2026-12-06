@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:17:17.956074+00:00",
+ "generated": "2026-12-06T04:26:34.579836+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 9218428,
    "held": 0,
    "pilot": 0,
-   "claimed": 5,
+   "claimed": 4,
    "stale": 0,
-   "done": 53
+   "done": 54
   }
  },
  "issues": {
   "issues": 16,
-  "pages": 104,
+  "pages": 106,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -163,7 +163,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -261,7 +261,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -321,30 +321,30 @@
    "who": "David Gringras",
    "units": {
     "issues_touched": 10,
-    "pages": 33,
-    "ads": 406,
-    "items": 1250,
-    "priced_items": 606,
+    "pages": 35,
+    "ads": 522,
+    "items": 1622,
+    "priced_items": 706,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T03:17:51.648572+00:00",
    "calib": [],
-   "done": 21,
-   "items": 406,
-   "last": "2026-12-06T04:16:07.363864+00:00",
-   "open": 2,
+   "done": 22,
+   "items": 522,
+   "last": "2026-12-06T04:26:34.154880+00:00",
+   "open": 1,
    "by_type": {
     "ads_page": {
-     "tasks": 21,
-     "items": 406
+     "tasks": 22,
+     "items": 522
     }
    },
-   "done_24h": 21,
-   "done_7d": 21,
+   "done_24h": 22,
+   "done_7d": 22,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -357,7 +357,7 @@
     "priced_items": 368,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -687,13 +687,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84026822_18700804e1_p03",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T04:14:48.718981+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026822_18700407e1_p03",
    "type": "ads_page",
    "who": "David Gringras",
@@ -723,6 +716,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84026822_18700804e1_p03",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T04:14:48.718981+00:00",
+   "done_at": "2026-12-06T04:26:34.154880+00:00",
+   "items": 116,
+   "tokens": 402468,
+   "usage": "",
+   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. No printed page no./date in running head. s03: 58 ads; prices printed with space for decimal ('14 95') recorded as dollars.cents (validator warns, checked); 12 'Publishers' Department' notices recorded, flagged as possibly paper's own terms; 4 doubtful reading notices; Trustee's Sale"
+  },
   {
    "task_id": "AP_sn85042354_19150401e1_p09",
    "type": "ads_page",
@@ -1261,17 +1265,6 @@
    "tokens": 231934,
    "usage": "",
    "notes": "Model: Claude Opus 5.5 (one medium-effort subagent per page). IMAGE ADDRESS ONE PAGE TOO HIGH (4th sn85042354 task in a row; loc.gov issue lookup HTTP 403). Used s03=...:0337, s04=...:0338, verified by page header. s03: 14 ads, mostly railroad/steamboat timetables with rates; some timetable digits blurred; a009 telephone card names no product (validator warning). s04 editorial page: 1 ad. Column c"
-  },
-  {
-   "task_id": "AP_sn85042354_19000101e1_p01",
-   "type": "ads_page",
-   "who": "Patrick Zhao",
-   "claimed_at": "2026-12-06T02:36:38.663780+00:00",
-   "done_at": "2026-12-06T02:40:27.617608+00:00",
-   "items": 13,
-   "tokens": 217134,
-   "usage": "",
-   "notes": "Model: Claude Opus 5.5 (one medium-effort subagent per page). IMAGE ADDRESS ONE PAGE TOO HIGH (3rd task in a row for sn85042354; loc.gov issue lookup HTTP 403). Used s01=...:0702, s02=...:0703, verified by header/masthead. s01 front page: 4 sweep-found readers. s02: 9 ads; col-3 count mismatch = sweep-found reading notice (explained in page_notes). Validator clean. Usage meter not visible."
   }
  ],
  "released": [
