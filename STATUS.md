@@ -9,7 +9,7 @@ Generated 2026-12-06 19:18 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16481 | 0 | 0 | 0 | 0 | 22 |
-| market_tables | 2642184 | 0 | 0 | 9 | 0 | 109 |
+| market_tables | 2642185 | 0 | 0 | 8 | 0 | 109 |
 
 ## People
 
@@ -17,9 +17,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Lorenzo Ruffino | 2026-12-06 19:17 |  | 3 | 0 | 0 | 1 min ago |  |  |  |  |
+| Lorenzo Ruffino | 2026-12-06 19:17 |  | 2 | 0 | 0 | 1 min ago |  |  |  |  |
 | Nathan Nguyen | 2026-12-06 18:33 |  | 0 | 100 | 4631 | 11 min ago | 81% | 24% | 2026-12-09 18:00 | 11 min ago |
-| Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 31 min ago | 21% | 46% | 2026-12-08 19:00 | 31 min ago |
+| Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 32 min ago | 21% | 46% | 2026-12-08 19:00 | 32 min ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 2.9 h ago | 43% | 16% | 2026-12-11 16:00 | 2.9 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 10.8 h ago |  | 99% | 2026-12-09 20:00 | 10.8 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 12.2 h ago |  |  |  |  |
@@ -49,7 +49,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 |---|---|---|---|---|
 | MT_sn84026837_18730224e1 | market_tables | Lorenzo Ruffino | 2026-12-06 19:17 | 1 min |
 | MT_sn84020594_18730618e1 | market_tables | Lorenzo Ruffino | 2026-12-06 19:17 | 1 min |
-| MT_sn84020594_18730501e1 | market_tables | Lorenzo Ruffino | 2026-12-06 19:17 | 1 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 12.2 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 12.2 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 12.2 h |
@@ -95,6 +94,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-06 19:18 | MT_sn84020594_18730501e1 | Lorenzo Ruffino | Released unworked: claim skipped Dun (priority) for want of calibration; calibrating Dun first |
 | 2026-12-06 19:18 | MT_sn84020594_18730412e1 | Lorenzo Ruffino | Released unworked: claim skipped Dun (priority) for want of calibration; calibrating Dun first |
 | 2026-12-06 19:18 | MT_sn84020594_18720826e1_R | Lorenzo Ruffino | Released unworked: claim skipped Dun (priority) for want of calibration; calibrating Dun first |
 | 2026-12-06 19:15 | MT_sn84026837_18730403e1 | Benjamin Bjerkan-Wade | www.loc.gov item JSON returns 403 Cloudflare challenge from this network; no pages fetched |
@@ -104,4 +104,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-06 19:05 | MT_sn84026837_18730127e1 | Benjamin Bjerkan-Wade | www.loc.gov item JSON returns 403 Cloudflare challenge from this network; no pages fetched; tile.loc.gov reachable |
 | 2026-12-06 19:02 | MT_sn84020594_18720826e1_R | Nathan Nguyen | Released unworked: original done by same collaborator; not independent. |
 | 2026-12-06 18:44 | MT_sn84026837_18721224e1_R | Nathan Nguyen | Released unworked (3rd time): original done by the same collaborator; the queue keeps offering own replicates - owner may want claim() to skip replicates who... |
-| 2026-12-06 18:37 | MT_sn84026837_18721224e1_R | Nathan Nguyen | Released again unworked: original done by same collaborator (Nathan Nguyen); queue offers own replicates back - not independent. |
