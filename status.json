@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T07:24:34.262104+00:00",
+ "generated": "2026-12-06T07:24:40.670450+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642267,
    "held": 0,
    "pilot": 0,
-   "claimed": 8,
+   "claimed": 7,
    "stale": 0,
-   "done": 23
+   "done": 24
   }
  },
  "issues": {
-  "issues": 52,
-  "pages": 242,
+  "issues": 53,
+  "pages": 246,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -60,7 +60,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 4,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -96,7 +96,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -155,31 +155,31 @@
   {
    "who": "davidgringras",
    "units": {
-    "issues_touched": 4,
-    "pages": 16,
+    "issues_touched": 5,
+    "pages": 20,
     "ads": 0,
     "items": 0,
     "priced_items": 0,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
-    "market_reports": 11,
-    "quotes": 169
+    "issues_complete": 5,
+    "market_reports": 14,
+    "quotes": 200
    },
    "checked": "2026-12-06T07:13:56.317340+00:00",
    "calib": [],
-   "done": 4,
-   "items": 169,
-   "last": "2026-12-06T07:24:33.721602+00:00",
-   "open": 2,
+   "done": 5,
+   "items": 200,
+   "last": "2026-12-06T07:24:40.112307+00:00",
+   "open": 1,
    "by_type": {
     "market_tables": {
-     "tasks": 4,
-     "items": 169
+     "tasks": 5,
+     "items": 200
     }
    },
-   "done_24h": 4,
-   "done_7d": 4,
+   "done_24h": 5,
+   "done_7d": 5,
    "first": "2026-12-06T07:14:00.623289+00:00"
   },
   {
@@ -252,7 +252,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 26,
+    "issues_complete": 34,
     "market_reports": 69,
     "quotes": 763
    },
@@ -286,7 +286,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -354,7 +354,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 3,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -446,7 +446,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 9,
+    "issues_complete": 7,
     "market_reports": 0,
     "quotes": 0
    },
@@ -834,13 +834,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84020594_18720530e1",
-   "type": "market_tables",
-   "who": "davidgringras",
-   "claimed_at": "2026-12-06T07:16:52.685704+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720312e1_p01",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -898,6 +891,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84020594_18720530e1",
+   "type": "market_tables",
+   "who": "davidgringras",
+   "claimed_at": "2026-12-06T07:16:52.685704+00:00",
+   "done_at": "2026-12-06T07:24:40.112307+00:00",
+   "items": 31,
+   "tokens": 126218,
+   "usage": "",
+   "notes": "budget: 5 tasks. model: Claude Opus 5.5, one worker per issue. usage meter not recorded. p4 stocks/gold table: 15 of 24 fractions illegible at 3x (? with null numbers), 1865 line printed twice; 3 validator warnings are decimal commas as printed ($7,25@7,75; 2,15)."
+  },
   {
    "task_id": "MT_sn84026837_18720617e1",
    "type": "market_tables",
@@ -1436,17 +1440,6 @@
    "tokens": 310293,
    "usage": "",
    "notes": "s03 (27 ads): no printed page number or date; Baltimore Lock Hospital ad very faint, partly reconstructed (legible partly); Grimshaw ad has no items. s04 (42 ads): right edge trimmed, col 5 line ends completed from visible parts; stain on one advertiser name; Railroad Times headline partly lost; W&W RR instalment '$500 per share' vs 'ten per cent' ambiguous, price null; overview inventory made aft"
-  },
-  {
-   "task_id": "AP_sn84026822_18700929e1_p03",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T04:48:42.301315+00:00",
-   "done_at": "2026-12-06T05:10:56.319470+00:00",
-   "items": 158,
-   "tokens": 382716,
-   "usage": "",
-   "notes": "s03 (74 ads): worn bottom edge, last cards in cols 6 and 8 cut_off; age-20 insurance rate '8 82' possibly 3.82 so left null; '$1r25' read as $1.25; Publishers' Department, marriage notices and firm-naming items recorded as possible reading notices; subscription-receipt terms omitted. s04 (84 ads): no printed page number or date; Franklin Fire Insurance ad faded, some figures null; Turner & Co. pil"
   }
  ],
  "released": [
