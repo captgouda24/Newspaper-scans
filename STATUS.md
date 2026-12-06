@@ -10,7 +10,7 @@ Generated 2026-12-06 23:39 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 23273 | 0 | 0 | 19 | 0 | 25 |
+| market_local | 23272 | 0 | 0 | 20 | 0 | 25 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,8 +19,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 2 | 21 | 4954 | 0 min ago |  | 86% | 2026-12-11 14:00 | 5 min ago |
-| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 17 | 24 | 24541 | 20 min ago | 55% | 51% | 2026-12-08 19:00 | 20 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 3 | 21 | 4954 | 0 min ago |  | 86% | 2026-12-11 14:00 | 5 min ago |
+| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 17 | 24 | 24541 | 21 min ago | 55% | 51% | 2026-12-08 19:00 | 20 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 2.5 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 2.5 h ago | 35% | 85% | 2026-12-07 11:00 | 2.5 h ago |
 | Nathan Nguyen | 2026-12-06 23:33 |  | 0 | 100 | 4631 | 4.5 h ago | 81% | 24% | 2026-12-09 18:00 | 4.5 h ago |
@@ -50,6 +50,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| ML_sn83025161_18700513e1 | market_local | Claude (owner session) | 2026-12-06 23:39 | 0 min |
 | ML_sn86079037_18700817e1 | market_local | Claude (owner session) | 2026-12-06 23:39 | 0 min |
 | ML_sn84027352_18700818e1 | market_local | Claude (owner session) | 2026-12-06 23:39 | 0 min |
 | ML_sn87076794_18700114e1 | market_local | Ame | 2026-12-06 23:07 | 32 min |
@@ -62,7 +63,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027239_18700413e1 | market_local | Ame | 2026-12-06 23:06 | 32 min |
 | ML_sn83035174_18700413e1 | market_local | Ame | 2026-12-06 23:06 | 32 min |
 | ML_sn84024207_18700113e1 | market_local | Ame | 2026-12-06 23:06 | 32 min |
-| ML_sn84027329_18700113e1 | market_local | Ame | 2026-12-06 23:06 | 32 min |
+| ML_sn84027329_18700113e1 | market_local | Ame | 2026-12-06 23:06 | 33 min |
 | ML_sn84028385_18700112e1 | market_local | Ame | 2026-12-06 23:06 | 33 min |
 | ML_sn85038121_18700120e1 | market_local | Ame | 2026-12-06 23:06 | 33 min |
 | ML_sn85038229_18700114e1 | market_local | Ame | 2026-12-06 23:06 | 33 min |
@@ -72,7 +73,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 16.5 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 16.5 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 16.5 h |
-| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 16.5 h |
+| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 16.6 h |
 | MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 16.6 h |
 | MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 16.6 h |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 19.0 h |
