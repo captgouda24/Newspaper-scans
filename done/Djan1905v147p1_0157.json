@@ -1,0 +1,19 @@
+{
+ "task_id": "Djan1905v147p1_0157",
+ "type": "dun_refbook_pages",
+ "who": "davidgringras",
+ "claimed_at": "2026-12-06T08:16:15.661430+00:00",
+ "done_at": "2026-12-06T08:28:00.251918+00:00",
+ "session": "756bf6d5-28f2-4c8c-b5de-c91e70761277",
+ "main_commit": "c4f8a175fea7fd003431b5e028b08747fa670f0e",
+ "items": 3039,
+ "tokens": 883486,
+ "notes": "model: Claude Opus 5.5 low, 4 page-side workers + 1 fix worker + 1 spot-check worker. spot-check 10/10. Fixed 3 hard errors: 0158_L_c1_s1 set to CHICAGO (running head 'And-CHICAGO'); 0157_L_c1_s2/s3 set to CHAMPAIGN by INFERENCE (no heading printed; list continues from previous page into col 2 just before CHANA; Urbana & Champaign Ry / Twin City firms) - X note added; checker had suggested CHANDLERVILLE/CHAPIN from other columns. 0157_L_c2_s1 still starts T|? (not flagged). usage meter not recorded.",
+ "limits": {
+  "at": "2026-12-06T08:28:04.335150+00:00",
+  "seven_day": {
+   "used_pct": 99.0,
+   "resets_at": "2026-12-09T20:00:00+00:00"
+  }
+ }
+}

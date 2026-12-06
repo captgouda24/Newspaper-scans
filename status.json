@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T08:24:05.391170+00:00",
+ "generated": "2026-12-06T08:28:05.813906+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -13,9 +13,9 @@
    "ready": 16486,
    "held": 0,
    "pilot": 0,
-   "claimed": 2,
+   "claimed": 1,
    "stale": 0,
-   "done": 15
+   "done": 16
   },
   "ads_page": {
    "ready": 9218372,
@@ -44,7 +44,7 @@
  },
  "dun": {
   "images_total": 31993,
-  "images_done": 30,
+  "images_done": 32,
   "editions": 25,
   "volumes": 53,
   "printed_pages_per_image": 2
@@ -97,7 +97,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -163,8 +163,8 @@
     "ads": 0,
     "items": 0,
     "priced_items": 0,
-    "dun_pages": 4,
-    "dun_lines": 6283,
+    "dun_pages": 6,
+    "dun_lines": 9322,
     "issues_complete": 6,
     "market_reports": 21,
     "quotes": 239
@@ -173,25 +173,25 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 8,
-   "items": 6522,
-   "last": "2026-12-06T08:23:58.576827+00:00",
-   "open": 1,
+   "done": 9,
+   "items": 9561,
+   "last": "2026-12-06T08:28:00.251918+00:00",
+   "open": 0,
    "by_type": {
     "market_tables": {
      "tasks": 6,
      "items": 239
     },
     "dun_refbook_pages": {
-     "tasks": 2,
-     "items": 6283
+     "tasks": 3,
+     "items": 9322
     }
    },
-   "done_24h": 8,
-   "done_7d": 8,
+   "done_24h": 9,
+   "done_7d": 9,
    "first": "2026-12-06T07:14:00.623289+00:00",
    "limits": {
-    "at": "2026-12-06T08:24:03.817305+00:00",
+    "at": "2026-12-06T08:28:04.335150+00:00",
     "seven_day": {
      "used_pct": 99.0,
      "resets_at": "2026-12-09T20:00:00+00:00"
@@ -270,7 +270,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 34,
+    "issues_complete": 35,
     "market_reports": 69,
     "quotes": 763
    },
@@ -439,7 +439,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -917,16 +917,20 @@
    "who": "Ame",
    "claimed_at": "2026-12-06T04:09:00.398311+00:00",
    "stale": false
-  },
+  }
+ ],
+ "recent_done": [
   {
    "task_id": "Djan1905v147p1_0157",
    "type": "dun_refbook_pages",
    "who": "davidgringras",
    "claimed_at": "2026-12-06T08:16:15.661430+00:00",
-   "stale": false
-  }
- ],
- "recent_done": [
+   "done_at": "2026-12-06T08:28:00.251918+00:00",
+   "items": 3039,
+   "tokens": 883486,
+   "usage": "",
+   "notes": "model: Claude Opus 5.5 low, 4 page-side workers + 1 fix worker + 1 spot-check worker. spot-check 10/10. Fixed 3 hard errors: 0158_L_c1_s1 set to CHICAGO (running head 'And-CHICAGO'); 0157_L_c1_s2/s3 set to CHAMPAIGN by INFERENCE (no heading printed; list continues from previous page into col 2 just before CHANA; Urbana & Champaign Ry / Twin City firms) - X note added; checker had suggested CHANDLE"
+  },
   {
    "task_id": "Djan1905v147p1_0165",
    "type": "dun_refbook_pages",
@@ -1465,17 +1469,6 @@
    "tokens": 194918,
    "usage": "",
    "notes": "s03 (91 ads): all-ad page, 7 cols, no printed page number/date; large insurance/bank capital figures recorded unit other per bank-statement rule; Mason & Hamlin '$50 each' has partly broken 5. s04: fetch_failed, IIIF info.json 404 for batch_deu_jinx_ver01-04 (seq 0382) on two attempts though loc.gov lists 4 pages. Usage meter not read."
-  },
-  {
-   "task_id": "AP_sn84020594_18720315e1_p03",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T05:13:43.383859+00:00",
-   "done_at": "2026-12-06T05:25:29.328666+00:00",
-   "items": 216,
-   "tokens": 450197,
-   "usage": "",
-   "notes": "s03 (89 ads): no printed page number/date; first Mason & Hamlin organ $140 possibly $110 (noted); Wells' Carbolic Tablets price illegible (null); some right-edge text in col 7 Krause/Grimshaw ads unprinted (printing fault). s04 (127 ads): printed p4 of 4, Mar 15 1872; overview x-grid offset on left so boxes taken from zoom ticks; 9 Societies lodge lines, Robinson stock quotations, auction and plan"
   }
  ],
  "released": [
