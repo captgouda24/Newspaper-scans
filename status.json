@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T07:24:23.711118+00:00",
+ "generated": "2026-12-06T07:24:31.238046+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642267,
    "held": 0,
    "pilot": 0,
-   "claimed": 10,
+   "claimed": 9,
    "stale": 0,
-   "done": 21
+   "done": 22
   }
  },
  "issues": {
   "issues": 52,
-  "pages": 238,
+  "pages": 240,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -60,7 +60,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 2,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -96,7 +96,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -155,31 +155,31 @@
   {
    "who": "davidgringras",
    "units": {
-    "issues_touched": 2,
-    "pages": 8,
+    "issues_touched": 3,
+    "pages": 12,
     "ads": 0,
     "items": 0,
     "priced_items": 0,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
-    "market_reports": 6,
-    "quotes": 95
+    "issues_complete": 3,
+    "market_reports": 8,
+    "quotes": 127
    },
    "checked": "2026-12-06T07:13:56.317340+00:00",
    "calib": [],
-   "done": 2,
-   "items": 95,
-   "last": "2026-12-06T07:24:22.296420+00:00",
-   "open": 4,
+   "done": 3,
+   "items": 127,
+   "last": "2026-12-06T07:24:30.665756+00:00",
+   "open": 3,
    "by_type": {
     "market_tables": {
-     "tasks": 2,
-     "items": 95
+     "tasks": 3,
+     "items": 127
     }
    },
-   "done_24h": 2,
-   "done_7d": 2,
+   "done_24h": 3,
+   "done_7d": 3,
    "first": "2026-12-06T07:14:00.623289+00:00"
   },
   {
@@ -286,7 +286,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -446,7 +446,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 9,
+    "issues_complete": 6,
     "market_reports": 0,
     "quotes": 0
    },
@@ -883,13 +883,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026837_18720501e1",
-   "type": "market_tables",
-   "who": "davidgringras",
-   "claimed_at": "2026-12-06T07:16:57.757823+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84020594_18720110e1",
    "type": "market_tables",
    "who": "davidgringras",
@@ -912,6 +905,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026837_18720501e1",
+   "type": "market_tables",
+   "who": "davidgringras",
+   "claimed_at": "2026-12-06T07:16:57.757823+00:00",
+   "done_at": "2026-12-06T07:24:30.665756+00:00",
+   "items": 32,
+   "tokens": 124511,
+   "usage": "",
+   "notes": "budget: 5 tasks. model: Claude Opus 5.5, one worker per issue. usage meter not recorded. p4 five securities figures illegible (? with null numbers); p1 faint flour 'extra $6 3/4' kept, marked partly."
+  },
   {
    "task_id": "MT_sn84026837_18720626e1",
    "type": "market_tables",
@@ -1450,17 +1454,6 @@
    "tokens": 457010,
    "usage": "",
    "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers split by column number (8 cols: L 1-4, R 5-8), merged/renumbered by coordinator; column counts match. Validator 0 errors; 42 warnings = ditto-style prices and large figures (Christiana Hundred road account, Levi Harris farm prices summing to printed total $94,300, insurance assets) checke"
-  },
-  {
-   "task_id": "AP_sn84020594_18720403e1_p03",
-   "type": "ads_page",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T04:57:06.057844+00:00",
-   "done_at": "2026-12-06T05:08:55.800382+00:00",
-   "items": 209,
-   "tokens": 480164,
-   "usage": "",
-   "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers split by column number, merged/renumbered by coordinator. p3: L worker counted 8 columns, R worker 7, and both transcribed the same column (x 0.41-0.55, Marvin's Safes..Dreer, 6 ads); coordinator kept R's records and dropped L's duplicates; page has 7 columns; column counts then match. Va"
   }
  ],
  "released": [
