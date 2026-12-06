@@ -1,12 +1,12 @@
 # Queue status
 
-Generated 2026-12-06 03:27 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 03:28 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 2923 | 0 | 0 | 3 | 0 | 18 |
+| ads_page | 2922 | 0 | 0 | 4 | 0 | 18 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 1 | 16489 | 0 | 0 | 0 | 13 |
 
@@ -14,34 +14,35 @@ Generated 2026-12-06 03:27 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 03:17 |  | 1 | 3 | 64 | 0 min ago |
-| Noah Collins | 2026-12-06 03:25 |  | 1 | 3 | 82 | 2 min ago |
-| Ame | 2026-12-06 02:51 | dun_refbook_pages: pass | 1 | 5 | 6030 | 5 min ago |
-| Nathan Nguyen | 2026-12-06 03:15 |  | 0 | 1 | 38 | 9 min ago |
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 20 min ago |
+| David Gringras | 2026-12-06 03:17 |  | 2 | 3 | 64 | 0 min ago |
+| Noah Collins | 2026-12-06 03:25 |  | 1 | 3 | 82 | 3 min ago |
+| Ame | 2026-12-06 02:51 | dun_refbook_pages: pass | 1 | 5 | 6030 | 6 min ago |
+| Nathan Nguyen | 2026-12-06 03:15 |  | 0 | 1 | 38 | 10 min ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 21 min ago |
 | Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 4.5 h ago |
-| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 6.5 h ago |
+| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 6.6 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 6.8 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 8.8 h ago |
 | Claude pilot K |  |  | 0 | 1 | 25 | 9.0 h ago |
 | Claude pilot E |  |  | 0 | 4 | 100 | 9.1 h ago |
 | Claude pilot H |  |  | 0 | 2 | 50 | 9.1 h ago |
-| Claude pilot G |  |  | 0 | 2 | 50 | 9.1 h ago |
+| Claude pilot G |  |  | 0 | 2 | 50 | 9.2 h ago |
 | Claude pilot J |  |  | 0 | 1 | 25 | 9.2 h ago |
 | Claude pilot I |  |  | 0 | 1 | 25 | 9.2 h ago |
 | Claude pilot C |  |  | 0 | 2 | 50 | 9.3 h ago |
 | Claude pilot F |  |  | 0 | 2 | 50 | 9.4 h ago |
 | Claude pilot D |  |  | 0 | 2 | 50 | 9.4 h ago |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 9.7 h ago |
-| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 10.0 h ago |
+| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 10.1 h ago |
 
 ## In progress
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| AP_sn85042354_19100101e1_p01 | ads_page | David Gringras | 2026-12-06 03:27 | 0 min |
-| AP_sn85042354_19100101e1_p07 | ads_page | Noah Collins | 2026-12-06 03:25 | 2 min |
-| AP_sn85042354_19050102e1_p05 | ads_page | Ame | 2026-12-06 03:23 | 5 min |
+| AP_sn85042354_19100401e1_p13 | ads_page | David Gringras | 2026-12-06 03:28 | 0 min |
+| AP_sn85042354_19100101e1_p01 | ads_page | David Gringras | 2026-12-06 03:27 | 1 min |
+| AP_sn85042354_19100101e1_p07 | ads_page | Noah Collins | 2026-12-06 03:25 | 3 min |
+| AP_sn85042354_19050102e1_p05 | ads_page | Ame | 2026-12-06 03:23 | 6 min |
 
 ## Recently finished (latest 25)
 
