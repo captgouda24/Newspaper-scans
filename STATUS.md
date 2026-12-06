@@ -14,6 +14,7 @@ Generated 2026-12-06 03:17 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
+| David Gringras | 2026-12-06 03:17 |  | 0 | 0 | 0 | 0 min ago |
 | Noah Collins | 2026-12-06 03:08 |  | 1 | 2 | 66 | 0 min ago |
 | Ame | 2026-12-06 02:51 | dun_refbook_pages: pass | 1 | 4 | 6011 | 1 min ago |
 | Nathan Nguyen | 2026-12-06 03:15 |  | 1 | 0 | 0 | 2 min ago |
@@ -21,7 +22,7 @@ Generated 2026-12-06 03:17 UTC, after the latest queue action. It updates whenev
 | Jack Whitcomb | 2026-12-05 22:48 | dun_refbook_pages: pass | 0 | 6 | 11721 | 4.3 h ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 6.4 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 6.6 h ago |
-| Claude pilot L |  |  | 0 | 1 | 25 | 8.6 h ago |
+| Claude pilot L |  |  | 0 | 1 | 25 | 8.7 h ago |
 | Claude pilot K |  |  | 0 | 1 | 25 | 8.9 h ago |
 | Claude pilot E |  |  | 0 | 4 | 100 | 9.0 h ago |
 | Claude pilot H |  |  | 0 | 2 | 50 | 9.0 h ago |
