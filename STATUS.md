@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 15:56 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 15:59 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,7 +9,7 @@ Generated 2026-12-06 15:56 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 4 | 0 | 110 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16481 | 0 | 0 | 3 | 0 | 19 |
-| market_tables | 2642258 | 0 | 0 | 7 | 0 | 33 |
+| market_tables | 2642258 | 0 | 0 | 6 | 0 | 34 |
 
 ## People
 
@@ -17,54 +17,54 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nathan Nguyen | 2026-12-06 15:33 |  | 1 | 28 | 2458 | 0 min ago | 9% | 14% | 2026-12-09 18:00 | 0 min ago |
-| Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 3 | 15 | 15524 | 4 min ago | 87% | 42% | 2026-12-08 19:00 | 4 min ago |
+| Nathan Nguyen | 2026-12-06 15:33 |  | 0 | 29 | 2494 | 0 min ago | 10% | 14% | 2026-12-09 18:00 | 0 min ago |
+| Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 3 | 15 | 15524 | 7 min ago | 87% | 42% | 2026-12-08 19:00 | 7 min ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 7.5 h ago |  | 99% | 2026-12-09 20:00 | 7.5 h ago |
-| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 8.8 h ago |  |  |  |  |
-| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 9.3 h ago |  |  |  |  |
-| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 9.5 h ago |  |  |  |  |
+| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 8.9 h ago |  |  |  |  |
+| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 9.4 h ago |  |  |  |  |
+| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 9.6 h ago |  |  |  |  |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 11.2 h ago |  |  |  |  |
-| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 11.2 h ago |  |  |  |  |
-| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 11.8 h ago |  |  |  |  |
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 12.8 h ago |  |  |  |  |
-| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 19.0 h ago |  |  |  |  |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 19.2 h ago |  |  |  |  |
+| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 11.3 h ago |  |  |  |  |
+| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 11.9 h ago |  |  |  |  |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 12.9 h ago |  |  |  |  |
+| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 19.1 h ago |  |  |  |  |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 19.3 h ago |  |  |  |  |
 | Claude pilot L |  |  | 0 | 1 | 25 | 21.3 h ago |  |  |  |  |
-| Claude pilot K |  |  | 0 | 1 | 25 | 21.5 h ago |  |  |  |  |
-| Claude pilot E |  |  | 0 | 4 | 100 | 21.6 h ago |  |  |  |  |
-| Claude pilot H |  |  | 0 | 2 | 50 | 21.6 h ago |  |  |  |  |
-| Claude pilot G |  |  | 0 | 2 | 50 | 21.6 h ago |  |  |  |  |
-| Claude pilot J |  |  | 0 | 1 | 25 | 21.6 h ago |  |  |  |  |
-| Claude pilot I |  |  | 0 | 1 | 25 | 21.6 h ago |  |  |  |  |
+| Claude pilot K |  |  | 0 | 1 | 25 | 21.6 h ago |  |  |  |  |
+| Claude pilot E |  |  | 0 | 4 | 100 | 21.7 h ago |  |  |  |  |
+| Claude pilot H |  |  | 0 | 2 | 50 | 21.7 h ago |  |  |  |  |
+| Claude pilot G |  |  | 0 | 2 | 50 | 21.7 h ago |  |  |  |  |
+| Claude pilot J |  |  | 0 | 1 | 25 | 21.7 h ago |  |  |  |  |
+| Claude pilot I |  |  | 0 | 1 | 25 | 21.7 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 21.8 h ago |  |  |  |  |
 | Claude pilot F |  |  | 0 | 2 | 50 | 21.9 h ago |  |  |  |  |
 | Claude pilot D |  |  | 0 | 2 | 50 | 21.9 h ago |  |  |  |  |
-| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 22.2 h ago |  |  |  |  |
-| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 22.5 h ago |  |  |  |  |
+| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 22.3 h ago |  |  |  |  |
+| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 22.6 h ago |  |  |  |  |
 
 ## In progress
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| MT_sn84026837_18720607e1 | market_tables | Nathan Nguyen | 2026-12-06 15:56 | 0 min |
-| Djan1905v147p1_0187 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 35 min |
-| Djan1910v167p1_0317 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 35 min |
-| Djan1905v147p1_0177 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 35 min |
-| MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.8 h |
-| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.8 h |
-| MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.8 h |
-| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.8 h |
-| MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.8 h |
-| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 8.9 h |
+| Djan1905v147p1_0187 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 38 min |
+| Djan1910v167p1_0317 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 38 min |
+| Djan1905v147p1_0177 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 38 min |
+| MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.9 h |
+| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.9 h |
+| MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.9 h |
+| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.9 h |
+| MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.9 h |
+| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 9.0 h |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 11.3 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 11.3 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 11.3 h |
-| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 11.3 h |
+| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 11.4 h |
 
 ## Recently finished (latest 25)
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| MT_sn84026837_18720607e1 | market_tables | Nathan Nguyen | 2026-12-06 15:59 | 3 min |  | unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p1 Philadelphia Commercial 1... |
 | MT_sn84020594_18720618e1 | market_tables | Nathan Nguyen | 2026-12-06 15:56 | 4 min |  | unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p1 Philadelphia Markets 9 q:... |
 | Djan1905v147p1_0175 | dun_refbook_pages | Ame | 2026-12-06 15:52 | 31 min | 40% → 42% | usage 40%->42% (reading includes part of next task's workers); budget: until usage 80%; model Opus 5.5 low effort, scan-worker per page s... |
 | MT_sn84020594_18720806e1 | market_tables | Nathan Nguyen | 2026-12-06 15:52 | 2 min |  | unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p1 Philadelphia Markets pros... |
@@ -89,7 +89,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | MT_sn84020594_18720101e1 | market_tables | David Gringras | 2026-12-06 07:06 | 6 min |  | 4 reports: p1 Philadelphia cattle market, p1 Fisk & Hatch bond price lists ('also an ad'), p2 gold 109 1/8, p3 Worrall hide/skin buying l... |
 | MT_sn84026837_18720520e1 | market_tables | David Gringras | 2026-12-06 07:05 | 5 min |  | 4 reports; pp2-3 none. Philadelphia cotton fractions '24?a24?' unreadable (null); one 5-20s 1864 price '1?3 1/4' illegible middle digit (... |
 | MT_sn84020594_18720403e1 | market_tables | David Gringras | 2026-12-06 07:03 | 3 min |  | 5 reports; p3 none. Cotton '23 1/2@3/4' range and flour printed '$625' (recorded 6.25, noted) give validator warnings. p4 gold '109 ?/8' ... |
-| MT_sn84020594_18720521e1 | market_tables | David Gringras | 2026-12-06 07:02 | 3 min |  | 3 reports: p1 Philadelphia Markets (prose), p2 editorial paragraph quoting gold and cotton, p4 R. R. Robinson & Co. Stocks, Gold table; p... |
 
 ## Recently released (latest 10)
 
