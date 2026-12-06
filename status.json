@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T16:36:29.516757+00:00",
+ "generated": "2026-12-06T16:38:30.311483+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642241,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 50
+   "done": 51
   }
  },
  "issues": {
-  "issues": 73,
-  "pages": 334,
+  "issues": 74,
+  "pages": 338,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -103,7 +103,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -280,7 +280,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -391,7 +391,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -490,7 +490,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 35,
+    "issues_complete": 38,
     "market_reports": 69,
     "quotes": 763
    },
@@ -518,40 +518,40 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 37,
-    "pages": 119,
+    "issues_touched": 38,
+    "pages": 123,
     "ads": 2222,
     "items": 6930,
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 29,
-    "market_reports": 60,
-    "quotes": 711
+    "issues_complete": 28,
+    "market_reports": 63,
+    "quotes": 742
    },
    "checked": "2026-12-06T16:33:44.529169+00:00",
    "calib": [],
-   "done": 41,
-   "items": 2933,
-   "last": "2026-12-06T16:36:28.827732+00:00",
-   "open": 1,
+   "done": 42,
+   "items": 2964,
+   "last": "2026-12-06T16:38:25.934409+00:00",
+   "open": 0,
    "by_type": {
     "market_tables": {
-     "tasks": 20,
-     "items": 711
+     "tasks": 21,
+     "items": 742
     },
     "ads_page": {
      "tasks": 21,
      "items": 2222
     }
    },
-   "done_24h": 41,
-   "done_7d": 41,
+   "done_24h": 42,
+   "done_7d": 42,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T16:36:23.620436+00:00",
+    "at": "2026-12-06T16:38:29.443291+00:00",
     "five_hour": {
-     "used_pct": 24.0,
+     "used_pct": 25.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
@@ -962,16 +962,20 @@
    "who": "Jack Whitcomb",
    "claimed_at": "2026-12-06T04:40:27.257684+00:00",
    "stale": false
-  },
+  }
+ ],
+ "recent_done": [
   {
    "task_id": "MT_sn84020594_18720717e1",
    "type": "market_tables",
    "who": "Nathan Nguyen",
    "claimed_at": "2026-12-06T16:36:28.827732+00:00",
-   "stale": false
-  }
- ],
- "recent_done": [
+   "done_at": "2026-12-06T16:38:25.934409+00:00",
+   "items": 31,
+   "tokens": 106525,
+   "usage": "",
+   "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p1 Philadelphia Markets 17 q: white oats low '43?' blotted, null (maybe 43 1/2). p2 gold close '114 1/?' null (1/4 or 1/2). p4 Financial and Commercial 13 q (2 building-loan premiums + gold/securities): 5 fractions unreadable, null (Gold 114 ?/8, 1864 115 ?/8, 1865 116 1/?, 1865 2nd 114 ?/8"
+  },
   {
    "task_id": "MT_sn84020594_18721101e1",
    "type": "market_tables",
@@ -1510,17 +1514,6 @@
    "tokens": 117053,
    "usage": "",
    "notes": "2 reports: p1 Philadelphia commercial telegraph (15 rows), p4 Financial and Commercial (gold, bonds, Reading stock; 12 rows); pp2-3 none. Reading R.R. '5?' (58 or 59) null; Philadelphia rye flour '75 to 87' probably misprint, unit unclear; mixed oats '52 to 63' kept as printed. Usage meter about 20% plan-wide (as read by the collaborator, other sessions running)."
-  },
-  {
-   "task_id": "MT_sn84026822_18700929e1",
-   "type": "market_tables",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T06:48:07.482673+00:00",
-   "done_at": "2026-12-06T06:54:04.530562+00:00",
-   "items": 108,
-   "tokens": 128479,
-   "usage": "",
-   "notes": "6 reports, all p3 'Financial and Commercial' column: Wilmington securities/gold, Domestic Markets, Philadelphia, Baltimore, Philadelphia by telegraph, Philadelphia cattle; pp1, 2, 4 none. '$6 12 1/2' and '$6 75@6 87 1/2' do not parse (noted); corn '98c@$1' recorded 98-100 cents; Baltimore corn '$1@1 5' recorded 1.00-1.05. Usage meter about 20% plan-wide (as read by the collaborator, other sessions"
   }
  ],
  "released": [
