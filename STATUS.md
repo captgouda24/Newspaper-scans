@@ -8,7 +8,7 @@ Generated 2026-12-06 19:21 UTC, after the latest queue action. It updates whenev
 |---|---:|---:|---:|---:|---:|---:|
 | ads_page | 9218371 | 0 | 0 | 4 | 0 | 111 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
-| dun_refbook_pages | 16480 | 0 | 0 | 1 | 0 | 22 |
+| dun_refbook_pages | 16479 | 0 | 0 | 2 | 0 | 22 |
 | market_tables | 2642187 | 0 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -17,7 +17,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 1 | 0 | 0 | 0 min ago |  |  |  |  |
+| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 2 | 0 | 0 | 0 min ago |  |  |  |  |
 | Nathan Nguyen | 2026-12-06 18:33 |  | 0 | 100 | 4631 | 14 min ago | 81% | 24% | 2026-12-09 18:00 | 14 min ago |
 | Ame | 2026-12-06 18:47 | dun_refbook_pages: pass | 0 | 18 | 24511 | 35 min ago | 21% | 46% | 2026-12-08 19:00 | 35 min ago |
 | Tyler Brainard | 2026-12-06 16:20 |  | 0 | 7 | 377 | 2.9 h ago | 43% | 16% | 2026-12-11 16:00 | 2.9 h ago |
@@ -35,7 +35,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot E |  |  | 0 | 4 | 100 | 25.0 h ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 25.0 h ago |  |  |  |  |
 | Claude pilot G |  |  | 0 | 2 | 50 | 25.0 h ago |  |  |  |  |
-| Claude pilot J |  |  | 0 | 1 | 25 | 25.0 h ago |  |  |  |  |
+| Claude pilot J |  |  | 0 | 1 | 25 | 25.1 h ago |  |  |  |  |
 | Claude pilot I |  |  | 0 | 1 | 25 | 25.1 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 25.2 h ago |  |  |  |  |
 | Claude pilot F |  |  | 0 | 2 | 50 | 25.3 h ago |  |  |  |  |
@@ -47,6 +47,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| Djan1905v147p1_0171 | dun_refbook_pages | Lorenzo Ruffino | 2026-12-06 19:21 | 0 min |
 | Djan1910v167p1_0321 | dun_refbook_pages | Lorenzo Ruffino | 2026-12-06 19:21 | 0 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 12.3 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 12.3 h |
