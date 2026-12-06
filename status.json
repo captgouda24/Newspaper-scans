@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:03:05.586511+00:00",
+ "generated": "2026-12-06T04:03:26.200771+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -18,10 +18,10 @@
    "done": 13
   },
   "ads_page": {
-   "ready": 2896,
+   "ready": 2897,
    "held": 0,
    "pilot": 0,
-   "claimed": 3,
+   "claimed": 2,
    "stale": 0,
    "done": 45
   }
@@ -145,7 +145,7 @@
     "priced_items": 257,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -175,7 +175,7 @@
     "priced_items": 400,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -243,7 +243,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -309,7 +309,7 @@
     "priced_items": 539,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -318,7 +318,7 @@
    "done": 16,
    "items": 301,
    "last": "2026-12-06T04:03:05.125606+00:00",
-   "open": 1,
+   "open": 0,
    "by_type": {
     "ads_page": {
      "tasks": 16,
@@ -339,7 +339,7 @@
     "priced_items": 368,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -661,13 +661,6 @@
   }
  ],
  "in_progress": [
-  {
-   "task_id": "AP_sn85042354_19100701e1_p01",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T04:01:24.377044+00:00",
-   "stale": false
-  },
   {
    "task_id": "AP_sn85042354_19050401e1_p05",
    "type": "ads_page",
@@ -1236,6 +1229,12 @@
   }
  ],
  "released": [
+  {
+   "at": "2026-12-06T04:03:25.739974+00:00",
+   "task_id": "AP_sn85042354_19100701e1_p01",
+   "who": "David Gringras",
+   "why": "Released unstarted: David Gringras already did the replicate AP_sn85042354_19100701e1_p01_R, so doing this one too would defeat the hidden-duplicate check. Please hand to someone else."
+  },
   {
    "at": "2026-12-06T02:21:47.568070+00:00",
    "task_id": "Djan1905v147p1_0155",
