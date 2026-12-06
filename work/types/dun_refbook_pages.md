@@ -36,7 +36,7 @@ The gold set lives in `work/gold/dun_refbook_pages/`. It is the hand-checked Jan
 ## Model and effort (required)
 
 Use **Claude Opus 5.5 at low effort** for all transcription work: the main session and every worker.
-- When you dispatch a worker with the Agent tool, set `model: "opus"` and `effort: "low"`. These are the project's instructions for this task type.
+- When you dispatch a worker with the Agent tool, set `subagent_type: "scan-worker"`, `model: "opus"` and `effort: "low"`. scan-worker (repo `.claude/agents/scan-worker.md`, only Read, Write, Bash) carries about 55k fewer setup tokens per turn than general-purpose: a page side cost 31% less with the same accuracy (`output/lean_worker_test/` on branch `claude/lean-worker`). If it is "not found", start a new session from the repo folder; use general-purpose only if that is impossible. These are the project's instructions for this task type.
 - Choose Opus for the main session too. If your session lets you set an effort level, set it to low.
 - **Why:** a held-out test on pages never seen in any prompt (Ohio 1905, 232 hand-adjudicated entries) compared the models. All runs cost about the same, roughly 80–130k tokens per 6 crops:
   - **Opus low:** 100% on firm name, trade, capital code, credit code and town.
