@@ -1,0 +1,22 @@
+{
+  "schema": "market_tables/v1",
+  "page_id": "sn84020594_18720815_e1_s02", "report_id": "sn84020594_18720815_e1_s02_m001",
+  "lccn": "sn84020594", "pub_date": "1872-08-15", "page_seq": 2,
+  "bbox": [0.045, 0.422, 0.2, 0.448], "continued_bbox": null, "columns": [1, 1],
+  "heading": null, "report_type": "prose_report", "also_types": ["money_gold_exchange", "securities", "cotton"],
+  "market_place": null, "market_date_text": "yesterday", "source_text": null,
+  "market_tone_text": "The Philadelphia stock market was moderately active and steady. Cotton recovered from Tuesday's decline of 1/4.",
+  "legible": "partly", "cut_off": false,
+  "deferred": false, "n_lines": 5,
+  "full_text": "Gold closed yesterday at 114 [?]/4. Government\nsecurities declined from 1/8 [?] to 3/8 [?]. The Philadel-\nphia stock market was moderately active and\nsteady. Cotton recovered from Tuesday's de-\ncline of 1/4.",
+  "rows": [
+    {"line_text": "Gold closed yesterday at 114 ?/4.", "section": null,
+     "commodity_text": "Gold", "commodity": "gold", "grade_text": null,
+     "column": null, "delivery_text": null,
+     "price_text": "114 ?/4", "price_low": null, "price_high": null, "money_unit": "other",
+     "per_text": null, "per_unit": null, "side": "sales",
+     "quantity_text": null, "legible": "partly", "note": "premium, per 100. Closing price. Whole number 114 fairly clear; numerator of fraction (over 4) illegible even at 3x enlargement, likely 1 or 3, so numbers left null."}
+  ],
+  "notes": "Editorial-column paragraph of market news. Only the gold close is a price; the government-securities decline (1/8 to 3/8, fractions faint) and cotton's Tuesday decline of 1/4 are changes, not quotations, so are only in full_text.",
+  "transcriber": {"who": "Tyler Brainard", "model_note": "claude-opus-5-5 (general-purpose worker, effort medium)", "zoom_used": true}
+}
