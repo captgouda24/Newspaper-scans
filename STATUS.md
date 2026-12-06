@@ -6,7 +6,7 @@ Generated 2026-12-06 04:08 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 2893 | 0 | 0 | 4 | 0 | 47 |
+| ads_page | 9218435 | 0 | 0 | 4 | 0 | 47 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 1 | 16489 | 0 | 0 | 0 | 13 |
 
@@ -18,7 +18,7 @@ Generated 2026-12-06 04:08 UTC, after the latest queue action. It updates whenev
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 1 min ago |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 1 | 6 | 11721 | 2 min ago |
 | Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 1 | 10 | 6195 | 7 min ago |
-| Nathan Nguyen | 2026-12-06 03:34 |  | 0 | 5 | 164 | 16 min ago |
+| Nathan Nguyen | 2026-12-06 03:34 |  | 0 | 5 | 164 | 17 min ago |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 61 min ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 7.2 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 7.4 h ago |
