@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:57:48.458973+00:00",
+ "generated": "2026-12-06T18:00:57.462910+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,9 +29,9 @@
    "ready": 2642223,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 70
+   "done": 71
   }
  },
  "issues": {
@@ -103,7 +103,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -280,7 +280,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -311,7 +311,7 @@
     "priced_items": 457,
     "dun_pages": 10,
     "dun_lines": 15125,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -391,7 +391,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -490,7 +490,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 29,
+    "issues_complete": 33,
     "market_reports": 69,
     "quotes": 763
    },
@@ -519,39 +519,39 @@
    "who": "Nathan Nguyen",
    "units": {
     "issues_touched": 55,
-    "pages": 193,
+    "pages": 195,
     "ads": 2222,
     "items": 6930,
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 52,
-    "market_reports": 110,
-    "quotes": 1247
+    "issues_complete": 42,
+    "market_reports": 115,
+    "quotes": 1317
    },
    "checked": "2026-12-06T17:33:40.885245+00:00",
    "calib": [],
-   "done": 61,
-   "items": 3469,
-   "last": "2026-12-06T17:57:47.932724+00:00",
-   "open": 1,
+   "done": 62,
+   "items": 3539,
+   "last": "2026-12-06T18:00:54.021899+00:00",
+   "open": 0,
    "by_type": {
     "market_tables": {
-     "tasks": 40,
-     "items": 1247
+     "tasks": 41,
+     "items": 1317
     },
     "ads_page": {
      "tasks": 21,
      "items": 2222
     }
    },
-   "done_24h": 61,
-   "done_7d": 61,
+   "done_24h": 62,
+   "done_7d": 62,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-06T17:57:43.108137+00:00",
+    "at": "2026-12-06T18:00:56.897579+00:00",
     "five_hour": {
-     "used_pct": 42.0,
+     "used_pct": 43.0,
      "resets_at": "2026-12-06T19:30:00+00:00"
     },
     "seven_day": {
@@ -915,13 +915,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026822_18700609e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T17:57:47.932724+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84020594_18720502e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -972,6 +965,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026822_18700609e1",
+   "type": "market_tables",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T17:57:47.932724+00:00",
+   "done_at": "2026-12-06T18:00:54.021899+00:00",
+   "items": 70,
+   "tokens": 122802,
+   "usage": "",
+   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 5 reports/70 quotations, all s03 col 4 Financial and Commercial: McLear Financial Quotations (Wilmington June 8), Philadelphia Markets June 7, Baltimore Markets June 7, Philadelphia by Telegraph June 8, Philadelphia Cattle June 6. 4 validator warnings from '$5 25' space-cents and '$1,10' comma prices (recorded"
+  },
   {
    "task_id": "MT_sn84026837_18721008e1",
    "type": "market_tables",
@@ -1510,17 +1514,6 @@
    "tokens": 340812,
    "usage": "33% \u2192 35%",
    "notes": "usage 33%->35%. budget: until NO WORK OPEN/stop/usage low (last task of this session). Model: Claude Opus 5.5 (claude-opus-5-5), medium effort, 1 worker per page. Issue has 4 pages; task covered 1-2. s01: 52 ads; paper fold y~0.50-0.55 damages lines in 5 ads (legible partly); two Godey prices with unreadable digit ('7 ?0', '$?.50') left price_cents null. s02: 57 ads, 8 cols, ads in cols 5-8; 3 pos"
-  },
-  {
-   "task_id": "Djan1905v147p1_0155",
-   "type": "dun_refbook_pages",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T04:08:47.198615+00:00",
-   "done_at": "2026-12-06T14:07:41.264040+00:00",
-   "items": 2969,
-   "tokens": 1491957,
-   "usage": "29% \u2192 33%",
-   "notes": "usage 29%->33%. budget: until NO WORK OPEN/stop/usage low. Model: Claude Opus 5.5 (claude-opus-5-5); workers opus low effort, 1 per column (20) + 1 fix + 1 spot-check. 2969 rows, 124 towns, 0 hard errors, 0 short segments, 50 X notes (mostly margin symbols not in list). Pre-build check: 23 F|/T| lines had an extra empty field (8 fields); removed the extra empty field only, no reading changed. Hard"
   }
  ],
  "released": [

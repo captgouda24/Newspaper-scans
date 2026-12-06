@@ -1,0 +1,23 @@
+{
+ "task_id": "MT_sn84026822_18700609e1",
+ "type": "market_tables",
+ "who": "Nathan Nguyen",
+ "claimed_at": "2026-12-06T17:57:47.932724+00:00",
+ "done_at": "2026-12-06T18:00:54.021899+00:00",
+ "session": "aa3e0d9a-3ec2-5bfc-be95-7c54e42014e3",
+ "main_commit": "40a92dbe37bb3b7a4a2a4c5a8b7d85c8dff9ac7e",
+ "items": 70,
+ "tokens": 122802,
+ "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 5 reports/70 quotations, all s03 col 4 Financial and Commercial: McLear Financial Quotations (Wilmington June 8), Philadelphia Markets June 7, Baltimore Markets June 7, Philadelphia by Telegraph June 8, Philadelphia Cattle June 6. 4 validator warnings from '$5 25' space-cents and '$1,10' comma prices (recorded per rules). Null: 5-20s 1865 July '113 1/?', Baltimore whisky upper fraction; hogs printed 'per pound' at $13@13.75 kept as printed (likely per 100 lb, noted); price-change rows null. s01,s02,s04 none. Usage meter not visible.",
+ "limits": {
+  "at": "2026-12-06T18:00:56.897579+00:00",
+  "five_hour": {
+   "used_pct": 43.0,
+   "resets_at": "2026-12-06T19:30:00+00:00"
+  },
+  "seven_day": {
+   "used_pct": 19.0,
+   "resets_at": "2026-12-09T18:00:00+00:00"
+  }
+ }
+}
