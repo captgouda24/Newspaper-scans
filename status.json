@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T14:33:45.955403+00:00",
+ "generated": "2026-12-06T15:18:13.955527+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,12 +21,12 @@
    "ready": 9218372,
    "held": 0,
    "pilot": 0,
-   "claimed": 5,
+   "claimed": 4,
    "stale": 0,
-   "done": 109
+   "done": 110
   },
   "market_tables": {
-   "ready": 2642267,
+   "ready": 2642300,
    "held": 0,
    "pilot": 0,
    "claimed": 6,
@@ -36,7 +36,7 @@
  },
  "issues": {
   "issues": 53,
-  "pages": 246,
+  "pages": 248,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -45,8 +45,7 @@
  "dun": {
   "images_total": 31993,
   "images_done": 34,
-  "editions": 25,
-  "volumes": 53,
+  "editions": 53,
   "printed_pages_per_image": 2
  },
  "people": [
@@ -84,14 +83,7 @@
    },
    "done_24h": 9,
    "done_7d": 9,
-   "first": "2026-12-06T07:14:00.623289+00:00",
-   "limits": {
-    "at": "2026-12-06T08:28:04.335150+00:00",
-    "seven_day": {
-     "used_pct": 99.0,
-     "resets_at": "2026-12-09T20:00:00+00:00"
-    }
-   }
+   "first": "2026-12-06T07:14:00.623289+00:00"
   },
   {
    "who": "Jack Whitcomb",
@@ -103,7 +95,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -127,8 +119,7 @@
    },
    "done_24h": 10,
    "done_7d": 10,
-   "first": "2026-12-05T18:39:55.516039+00:00",
-   "limits": null
+   "first": "2026-12-05T18:39:55.516039+00:00"
   },
   {
    "who": "Claude pilot B",
@@ -158,8 +149,7 @@
    },
    "done_24h": 1,
    "done_7d": 1,
-   "first": "2026-12-05T17:39:29.062013+00:00",
-   "limits": null
+   "first": "2026-12-05T17:39:29.062013+00:00"
   },
   {
    "who": "Claude (owner session)",
@@ -191,8 +181,7 @@
    },
    "done_24h": 2,
    "done_7d": 2,
-   "first": "2026-12-05T17:12:52.104091+00:00",
-   "limits": null
+   "first": "2026-12-05T17:12:52.104091+00:00"
   },
   {
    "who": "Thadeus",
@@ -204,7 +193,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 3,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -222,8 +211,7 @@
    },
    "done_24h": 6,
    "done_7d": 6,
-   "first": "2026-12-06T05:47:41.433392+00:00",
-   "limits": null
+   "first": "2026-12-06T05:47:41.433392+00:00"
   },
   {
    "who": "Tyler Brainard",
@@ -235,7 +223,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -253,8 +241,7 @@
    },
    "done_24h": 2,
    "done_7d": 2,
-   "first": "2026-12-06T04:15:20.622409+00:00",
-   "limits": null
+   "first": "2026-12-06T04:15:20.622409+00:00"
   },
   {
    "who": "Noah Collins",
@@ -266,7 +253,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -284,17 +271,16 @@
    },
    "done_24h": 9,
    "done_7d": 9,
-   "first": "2026-12-06T03:08:56.281819+00:00",
-   "limits": null
+   "first": "2026-12-06T03:08:56.281819+00:00"
   },
   {
    "who": "Ame",
    "units": {
-    "issues_touched": 7,
-    "pages": 15,
-    "ads": 290,
-    "items": 858,
-    "priced_items": 411,
+    "issues_touched": 8,
+    "pages": 17,
+    "ads": 399,
+    "items": 1108,
+    "priced_items": 457,
     "dun_pages": 6,
     "dun_lines": 8890,
     "issues_complete": 2,
@@ -305,24 +291,23 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 12,
-   "items": 9180,
-   "last": "2026-12-06T14:07:41.264040+00:00",
-   "open": 1,
+   "done": 13,
+   "items": 9289,
+   "last": "2026-12-06T15:18:12.112024+00:00",
+   "open": 0,
    "by_type": {
     "dun_refbook_pages": {
      "tasks": 3,
      "items": 8890
     },
     "ads_page": {
-     "tasks": 9,
-     "items": 290
+     "tasks": 10,
+     "items": 399
     }
    },
-   "done_24h": 12,
-   "done_7d": 12,
-   "first": "2026-12-05T21:42:58.801741+00:00",
-   "limits": null
+   "done_24h": 13,
+   "done_7d": 13,
+   "first": "2026-12-05T21:42:58.801741+00:00"
   },
   {
    "who": "Claude worker A",
@@ -354,8 +339,7 @@
    },
    "done_24h": 1,
    "done_7d": 1,
-   "first": "2026-12-05T20:45:10.077866+00:00",
-   "limits": null
+   "first": "2026-12-05T20:45:10.077866+00:00"
   },
   {
    "who": "Patrick Zhao",
@@ -367,7 +351,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -391,8 +375,7 @@
    },
    "done_24h": 10,
    "done_7d": 10,
-   "first": "2026-12-05T22:54:20.921203+00:00",
-   "limits": null
+   "first": "2026-12-05T22:54:20.921203+00:00"
   },
   {
    "who": "Krutarth",
@@ -422,8 +405,7 @@
    },
    "done_24h": 3,
    "done_7d": 3,
-   "first": "2026-12-06T05:56:31.739092+00:00",
-   "limits": null
+   "first": "2026-12-06T05:56:31.739092+00:00"
   },
   {
    "who": "Claude pilot A",
@@ -453,8 +435,7 @@
    },
    "done_24h": 1,
    "done_7d": 1,
-   "first": "2026-12-05T17:20:20.280361+00:00",
-   "limits": null
+   "first": "2026-12-05T17:20:20.280361+00:00"
   },
   {
    "who": "David Gringras",
@@ -466,7 +447,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 37,
+    "issues_complete": 27,
     "market_reports": 69,
     "quotes": 763
    },
@@ -488,8 +469,7 @@
    },
    "done_24h": 67,
    "done_7d": 67,
-   "first": "2026-12-06T03:17:58.553819+00:00",
-   "limits": null
+   "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
    "who": "Nathan Nguyen",
@@ -501,7 +481,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 14,
     "market_reports": 0,
     "quotes": 0
    },
@@ -519,8 +499,7 @@
    },
    "done_24h": 20,
    "done_7d": 20,
-   "first": "2026-12-06T03:15:29.874433+00:00",
-   "limits": null
+   "first": "2026-12-06T03:15:29.874433+00:00"
   },
   {
    "who": "Claude pilot D",
@@ -550,8 +529,7 @@
    },
    "done_24h": 2,
    "done_7d": 2,
-   "first": "2026-12-05T17:46:29.838354+00:00",
-   "limits": null
+   "first": "2026-12-05T17:46:29.838354+00:00"
   },
   {
    "who": "Claude pilot I",
@@ -581,8 +559,7 @@
    },
    "done_24h": 1,
    "done_7d": 1,
-   "first": "2026-12-05T18:09:23.007997+00:00",
-   "limits": null
+   "first": "2026-12-05T18:09:23.007997+00:00"
   },
   {
    "who": "Claude pilot E",
@@ -612,8 +589,7 @@
    },
    "done_24h": 4,
    "done_7d": 4,
-   "first": "2026-12-05T17:46:29.788817+00:00",
-   "limits": null
+   "first": "2026-12-05T17:46:29.788817+00:00"
   },
   {
    "who": "Claude pilot F",
@@ -643,8 +619,7 @@
    },
    "done_24h": 2,
    "done_7d": 2,
-   "first": "2026-12-05T17:46:30.009765+00:00",
-   "limits": null
+   "first": "2026-12-05T17:46:30.009765+00:00"
   },
   {
    "who": "Claude pilot J",
@@ -674,8 +649,7 @@
    },
    "done_24h": 1,
    "done_7d": 1,
-   "first": "2026-12-05T18:11:11.651277+00:00",
-   "limits": null
+   "first": "2026-12-05T18:11:11.651277+00:00"
   },
   {
    "who": "Claude pilot G",
@@ -705,8 +679,7 @@
    },
    "done_24h": 2,
    "done_7d": 2,
-   "first": "2026-12-05T18:03:48.390823+00:00",
-   "limits": null
+   "first": "2026-12-05T18:03:48.390823+00:00"
   },
   {
    "who": "Claude pilot H",
@@ -736,8 +709,7 @@
    },
    "done_24h": 2,
    "done_7d": 2,
-   "first": "2026-12-05T18:03:48.611829+00:00",
-   "limits": null
+   "first": "2026-12-05T18:03:48.611829+00:00"
   },
   {
    "who": "Claude pilot C",
@@ -767,8 +739,7 @@
    },
    "done_24h": 2,
    "done_7d": 2,
-   "first": "2026-12-05T17:46:29.682888+00:00",
-   "limits": null
+   "first": "2026-12-05T17:46:29.682888+00:00"
   },
   {
    "who": "Claude pilot K",
@@ -798,8 +769,7 @@
    },
    "done_24h": 1,
    "done_7d": 1,
-   "first": "2026-12-05T18:19:34.550898+00:00",
-   "limits": null
+   "first": "2026-12-05T18:19:34.550898+00:00"
   },
   {
    "who": "Claude pilot L",
@@ -829,8 +799,7 @@
    },
    "done_24h": 1,
    "done_7d": 1,
-   "first": "2026-12-05T18:26:55.162309+00:00",
-   "limits": null
+   "first": "2026-12-05T18:26:55.162309+00:00"
   }
  ],
  "in_progress": [
@@ -884,13 +853,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84026836_18720109e1_p01",
-   "type": "ads_page",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T04:09:00.398311+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84020594_18720511e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -913,6 +875,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84026836_18720109e1_p01",
+   "type": "ads_page",
+   "who": "Ame",
+   "claimed_at": "2026-12-06T04:09:00.398311+00:00",
+   "done_at": "2026-12-06T15:18:12.112024+00:00",
+   "items": 109,
+   "tokens": 340812,
+   "usage": "33% \u2192 35%",
+   "notes": "usage 33%->35%. budget: until NO WORK OPEN/stop/usage low (last task of this session). Model: Claude Opus 5.5 (claude-opus-5-5), medium effort, 1 worker per page. Issue has 4 pages; task covered 1-2. s01: 52 ads; paper fold y~0.50-0.55 damages lines in 5 ads (legible partly); two Godey prices with unreadable digit ('7 ?0', '$?.50') left price_cents null. s02: 57 ads, 8 cols, ads in cols 5-8; 3 pos"
+  },
   {
    "task_id": "Djan1905v147p1_0155",
    "type": "dun_refbook_pages",
@@ -1451,17 +1424,6 @@
    "tokens": 356898,
    "usage": "",
    "notes": "s01 (41 ads): printed p1, Mon Feb 26 1872, Vol. VII No. 1672; five col 1 locals and Good Words/Sunday Magazine notice recorded as possible reading notices; J. C. Morrow '28 POUNDS' in damaged type, kept 28 with note; Rossini Quintette line partly overprinted. s02 (60 ads): editorial page, no page number; 5 candidate announcements without items; two Butler book prices blurred ('1.?0'), null; two li"
-  },
-  {
-   "task_id": "AP_sn84020594_18720325e1_p03",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T05:17:47.331039+00:00",
-   "done_at": "2026-12-06T05:36:03.648990+00:00",
-   "items": 216,
-   "tokens": 403734,
-   "usage": "",
-   "notes": "s03 (78 ads): all-ad page, 7 cols, no printed page number; damaged price digits left null (organs, corsets, chemise, Dr. Sage); Mason & Hamlin organs recorded at $1500 after zoom check, which is high next to $110-$290 organ prices on other Commercial pages and worth a second look. s04 (138 ads): no folio, p4 by sequence; page slightly skewed; several col 2-3 locals and 13 Societies lodge lines fla"
   }
  ],
  "released": [
