@@ -1,0 +1,79 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn84020594_18720413_e1_s01",
+ "ad_id": "sn84020594_18720413_e1_s01_a016",
+ "lccn": "sn84020594",
+ "pub_date": "1872-04-13",
+ "page_seq": 1,
+ "bbox": [
+  0.548,
+  0.266,
+  0.68,
+  0.405
+ ],
+ "columns": [
+  5,
+  5
+ ],
+ "format": "display",
+ "section_heading": "New Advertisements",
+ "full_text": "THE NEW 7-30's\nFOR SALE.\nWe offer the Wilmington & Western R. R. Co. 1st Mortgage Bonds. They pay 7-30 Interest, and are Free of all Taxes. Denominations, $1,000, $500 and $100, Coupon and Registered Bonds, at .95 and Interest. Also,\n$2,000 Wilmington City Loan\nFor further information, apply to\nR. R. ROBINSON & CO.,\nFOURTH and MARKET Streets.\nWILMINGTON, DEL.",
+ "found_in": "overview",
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "bank_finance",
+ "contains_market_table": false,
+ "has_prices": true,
+ "advertiser": {
+  "name": "R. R. ROBINSON & CO.",
+  "address_text": "FOURTH and MARKET Streets.",
+  "town": "WILMINGTON",
+  "state": "DEL.",
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [
+  {
+   "text": "Wilmington & Western R. R. Co. 1st Mortgage Bonds ... at .95 and Interest",
+   "product": "railroad bonds, first mortgage",
+   "brand": null,
+   "branded": false,
+   "priced": true,
+   "price_text": "at .95 and Interest",
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": "other",
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  },
+  {
+   "text": "$2,000 Wilmington City Loan",
+   "product": "city loan bonds",
+   "brand": null,
+   "branded": false,
+   "priced": false,
+   "price_text": null,
+   "price_cents": null,
+   "price_high_cents": null,
+   "is_range": false,
+   "qty_for_price": null,
+   "unit": null,
+   "size_text": null,
+   "regular_price_cents": null,
+   "discount_text": null,
+   "legible": "yes"
+  }
+ ],
+ "rates": [],
+ "notes": "Bond price is a fraction of par (.95), so price_cents null; $1,000/$500/$100 are denominations, not prices.",
+ "transcriber": {
+  "who": "Nathan Nguyen",
+  "model_note": "claude-opus-5-5 (worker subagent)",
+  "zoom_used": true
+ }
+}
