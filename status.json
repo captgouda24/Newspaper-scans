@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T20:35:44.436515+00:00",
+ "generated": "2026-12-06T20:35:53.576340+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,9 +29,9 @@
    "ready": 172,
    "held": 0,
    "pilot": 0,
-   "claimed": 4,
+   "claimed": 3,
    "stale": 0,
-   "done": 16
+   "done": 17
   },
   "market_tables": {
    "ready": 2642187,
@@ -212,7 +212,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -288,7 +288,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -319,7 +319,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -399,7 +399,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -475,27 +475,27 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 21,
-   "items": 12281,
-   "last": "2026-12-06T20:35:41.453156+00:00",
-   "open": 4,
+   "done": 22,
+   "items": 12286,
+   "last": "2026-12-06T20:35:50.929922+00:00",
+   "open": 3,
    "by_type": {
     "map_edges": {
-     "tasks": 16,
-     "items": 352
+     "tasks": 17,
+     "items": 357
     },
     "dun_refbook_pages": {
      "tasks": 5,
      "items": 11929
     }
    },
-   "done_24h": 21,
-   "done_7d": 21,
+   "done_24h": 22,
+   "done_7d": 22,
    "first": "2026-12-06T19:21:53.046870+00:00",
    "limits": {
-    "at": "2026-12-06T20:35:43.842567+00:00",
+    "at": "2026-12-06T20:35:52.993070+00:00",
     "five_hour": {
-     "used_pct": 32.0,
+     "used_pct": 33.0,
      "resets_at": "2026-12-06T23:00:00+00:00"
     },
     "seven_day": {
@@ -545,7 +545,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 35,
+    "issues_complete": 26,
     "market_reports": 69,
     "quotes": 763
    },
@@ -580,7 +580,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 80,
+    "issues_complete": 92,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -977,13 +977,6 @@
    "stale": false
   },
   {
-   "task_id": "M00270",
-   "type": "map_edges",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-06T20:34:28.541122+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84026836_18720109e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -1027,6 +1020,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "M00270",
+   "type": "map_edges",
+   "who": "Lorenzo Ruffino",
+   "claimed_at": "2026-12-06T20:34:28.541122+00:00",
+   "done_at": "2026-12-06T20:35:50.929922+00:00",
+   "items": 5,
+   "tokens": 27122,
+   "usage": "",
+   "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 5 edges, 2 low confidence, schema ok.  Did not run run_shard.py finish (it edits the manifest for pushing to claude/maps); submitted via queue.py only. Quadrants b and d are the sheet's place-name index (no roads), so only 5 edges. Legend: Paved, Macadam & gravel, Other thoroughfares."
+  },
   {
    "task_id": "M00228",
    "type": "map_edges",
@@ -1565,17 +1569,6 @@
    "tokens": 113356,
    "usage": "",
    "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 2 reports/22 quotations. s01 Philadelphia Markets Jan 8 (11 q; gold '112 1/?' null; oats 'unchanged' no row). s04 Financial and Commercial (11 q; very blurred: gold, 1862/1864 bonds, Reading, UP whole numbers unreadable -> null; fractions uncertain, per-row notes; '7-20s' as printed). s02,s03 none. Usage meter"
-  },
-  {
-   "task_id": "MT_sn84020594_18721120e1",
-   "type": "market_tables",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T18:25:22.358845+00:00",
-   "done_at": "2026-12-06T18:27:21.654388+00:00",
-   "items": 60,
-   "tokens": 138647,
-   "usage": "",
-   "notes": "Unattended scheduled run; daily limit 100. Model: Claude Opus 5.5, scan-worker per page. 5 reports/60 quotations. s01 Daily Board of Trade (6 q) + Philadelphia Markets (14 q; shortened range highs '$4.50@75' etc. read as 4.75/1.70/1.85 -> 3 validator warnings). s02 money paragraph (4 q; gold 113 3/8; NOTE worker recorded two 'governments up/down 1/8@3/8' price CHANGES as rows, unlike other tasks w"
   }
  ],
  "released": [

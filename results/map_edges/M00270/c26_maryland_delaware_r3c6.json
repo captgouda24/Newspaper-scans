@@ -1,0 +1,61 @@
+{
+ "tile_id": "c26_maryland_delaware_r3c6",
+ "map_id": "clason1926_maryland_delaware",
+ "model": "claude-opus",
+ "reading": "Legend shows only Paved Roads (solid), Macadam & Gravel (checkered), Other Thoroughfares (double line); mapped to paved, graveled, other_thoroughfare. Quadrants b and d are the place-name index column, no roads. Quadrant a: Cape May peninsula (NJ); quadrant c: Lewes/Rehoboth (DE). Roads leaving the tile (Dias Creek north and northeast, paved road from Cape May northeast, Nassau northwest, Cool Spring west, road marked 8 at bottom-left) have no visible far endpoint and are omitted. Nassau's checkered road continues southeast past the Nassau dot to the Cool Spring-Rehoboth road; omitted because the junction is crowded.",
+ "places": [
+  "Dias Creek",
+  "Green Creek",
+  "Cape May",
+  "Nassau",
+  "Lewes",
+  "Cool Spring",
+  "Rehoboth"
+ ],
+ "edges": [
+  {
+   "a": "Dias Creek",
+   "b": "Green Creek",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "An unlabelled small circle lies beside the road between them."
+  },
+  {
+   "a": "Green Creek",
+   "b": "Cape May",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cool Spring",
+   "b": "Rehoboth",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Numbers 4 (west of the Nassau junction) and 4 (between the Lewes junction and Rehoboth) are printed on parts of the segment, between unnamed junctions, so no total is given."
+  },
+  {
+   "a": "Lewes",
+   "b": "Rehoboth",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Lewes spur (3) joins the Cool Spring-Rehoboth road at an unnamed junction, then 4 to Rehoboth."
+  },
+  {
+   "a": "Lewes",
+   "b": "Cool Spring",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Via the Lewes spur (3) and the unnamed junction on the Cool Spring-Rehoboth road."
+  }
+ ]
+}
