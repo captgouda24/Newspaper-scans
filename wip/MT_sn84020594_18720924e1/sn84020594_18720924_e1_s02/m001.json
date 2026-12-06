@@ -1,0 +1,79 @@
+{
+ "schema": "market_tables/v1",
+ "page_id": "sn84020594_18720924_e1_s02",
+ "report_id": "sn84020594_18720924_e1_s02_m001",
+ "lccn": "sn84020594",
+ "pub_date": "1872-09-24",
+ "page_seq": 2,
+ "bbox": [
+  0.05,
+  0.548,
+  0.205,
+  0.574
+ ],
+ "continued_bbox": null,
+ "columns": [
+  1,
+  1
+ ],
+ "heading": null,
+ "report_type": "money_gold_exchange",
+ "market_place": "Philadelphia",
+ "market_date_text": null,
+ "source_text": null,
+ "market_tone_text": "Government securities advanced 1/8@1/4. The Philadelphia stock market was active, closing weak and irregular.",
+ "legible": "yes",
+ "cut_off": false,
+ "deferred": false,
+ "n_lines": 4,
+ "full_text": "Gold closed yesterday at 114 1/8. Government\nsecurities advanced 1/8@1/4. The Philadelphia\nstock market was active, closing weak and irreg-\nular. Cotton was quoted at 19@19 1/2.",
+ "rows": [
+  {
+   "line_text": "Gold closed yesterday at 114 1/8",
+   "section": null,
+   "commodity_text": "Gold",
+   "commodity": "gold",
+   "grade_text": null,
+   "column": null,
+   "delivery_text": null,
+   "price_text": "114 1/8",
+   "price_low": 114.125,
+   "price_high": 114.125,
+   "money_unit": "other",
+   "per_text": null,
+   "per_unit": null,
+   "side": "unspecified",
+   "quantity_text": null,
+   "legible": "yes",
+   "note": "premium, per 100; fraction denominator faint, read as 8"
+  },
+  {
+   "line_text": "Cotton was quoted at 19@19 1/2",
+   "section": null,
+   "commodity_text": "Cotton",
+   "commodity": "cotton",
+   "grade_text": null,
+   "column": null,
+   "delivery_text": null,
+   "price_text": "19@19 1/2",
+   "price_low": 19,
+   "price_high": 19.5,
+   "money_unit": "cents",
+   "per_text": null,
+   "per_unit": null,
+   "side": "unspecified",
+   "quantity_text": null,
+   "legible": "yes",
+   "note": "unit not printed; cents per lb assumed for money_unit"
+  }
+ ],
+ "notes": "Untitled paragraph in editorial column. 'Government securities advanced 1/8@1/4' is a price change, not a quotation, so not in rows; the second fraction's denominator is faint (1/4 or 1/2). Market place inferred from the paragraph mentioning the Philadelphia stock market; gold and cotton market not explicitly named.",
+ "transcriber": {
+  "who": "Nathan Nguyen",
+  "model_note": "Claude Opus 5.5 (scan-worker)",
+  "zoom_used": true
+ },
+ "also_types": [
+  "cotton"
+ ]
+}
