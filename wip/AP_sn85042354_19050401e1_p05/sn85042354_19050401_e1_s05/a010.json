@@ -1,0 +1,71 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn85042354_19050401_e1_s05",
+ "ad_id": "sn85042354_19050401_e1_s05_a010",
+ "lccn": "sn85042354",
+ "pub_date": "1905-04-01",
+ "page_seq": 5,
+ "bbox": [
+  0.682,
+  0.346,
+  0.935,
+  0.589
+ ],
+ "columns": [
+  6,
+  7
+ ],
+ "format": "display",
+ "section_heading": null,
+ "full_text": "Steamer City of Chester\n--FOR--\nPhiladelphia\nFare 15c\nExcursion\n25c\nLeaves Fourth Street Wharf\n7.30 a. m. and 1.00 p. m.",
+ "found_in": "overview",
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "transport_travel",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": "Steamer City of Chester",
+  "address_text": "Fourth Street Wharf",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [],
+ "rates": [
+  {
+   "text": "Philadelphia Fare 15c",
+   "mode": "steamboat",
+   "kind": "passenger",
+   "origin": "Fourth Street Wharf",
+   "destination": "Philadelphia",
+   "commodity": null,
+   "rate_text": "Fare 15c",
+   "rate_cents": 15,
+   "unit": "per_trip",
+   "round_trip": false,
+   "valid_text": null
+  },
+  {
+   "text": "Excursion 25c",
+   "mode": "steamboat",
+   "kind": "passenger",
+   "origin": "Fourth Street Wharf",
+   "destination": "Philadelphia",
+   "commodity": null,
+   "rate_text": "Excursion 25c",
+   "rate_cents": 25,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": "Leaves 7.30 a. m. and 1.00 p. m."
+  }
+ ],
+ "notes": "Excursion fare taken as round trip (excursion); not stated explicitly.",
+ "transcriber": {
+  "who": "Noah Collins",
+  "model_note": "Claude Opus 5.5, medium effort (worker subagent)",
+  "zoom_used": false
+ }
+}
