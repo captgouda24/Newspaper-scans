@@ -1,0 +1,415 @@
+{
+ "tile_id": "c26_maine_r5c1",
+ "map_id": "clason1926_maine",
+ "model": "claude-opus",
+ "reading": "Legend crop is complete but shows only Concrete Roads (cased dashed), Through Routes (heavy solid), Other Thoroughfares (thin double line) and Road Distances; no Paved/Hard surfaced/Graveled/Improved symbols exist on this map. Double lines -> other_thoroughfare; heavy solid Through Routes have no matching surface class and are marked 'unclear' (low). No concrete symbol seen in this tile. Thin single lines treated as rivers and skipped. Edges to off-tile or illegible endpoints (Gorham, Errol-area circle, Leeds/Wayne/Livermore Falls eastward roads, N. Waterford westward) omitted.",
+ "places": [
+  "Middledam",
+  "Upton",
+  "Andover",
+  "Roxbury",
+  "Mexico",
+  "Hanover",
+  "Rumford Center",
+  "Bethel",
+  "Gilead",
+  "Bryant Pond",
+  "W. Paris",
+  "N. Waterford",
+  "South Paris",
+  "Phillips",
+  "Strong",
+  "New Vineyard",
+  "Temple",
+  "Farmington",
+  "New Sharon",
+  "Farmington Falls",
+  "Weld",
+  "Berry Mills",
+  "Ridlonville",
+  "Dixfield",
+  "Wilton",
+  "N. Jay",
+  "Vienna",
+  "Jay",
+  "Chisholm",
+  "Livermore Falls",
+  "Canton",
+  "Livermore",
+  "Hartford",
+  "E. Sumner",
+  "Buckfield",
+  "Turner",
+  "Wayne",
+  "Winthrop",
+  "Leeds"
+ ],
+ "edges": [
+  {
+   "a": "Middledam",
+   "b": "Andover",
+   "miles": 10,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Andover",
+   "b": "Rumford Center",
+   "miles": 9,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Roxbury",
+   "b": "Mexico",
+   "miles": 8,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mexico",
+   "b": "Ridlonville",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Short double line from Mexico down to the junction at Ridlonville; no mileage printed"
+  },
+  {
+   "a": "Upton",
+   "b": "Hanover",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid line = legend 'Through Routes', which is a route designation, not one of the given surface classes; Umbagog Tr. runs to an unnamed junction west of Hanover; '20' printed on the Upton leg, unclear which dot pair it belongs to"
+  },
+  {
+   "a": "Upton",
+   "b": "Bethel",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid line = legend 'Through Routes', which is a route designation, not one of the given surface classes; via the same unnamed junction as Upton-Hanover; '20' on Upton leg not assigned"
+  },
+  {
+   "a": "Hanover",
+   "b": "Rumford Center",
+   "miles": 6,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid line = legend 'Through Routes', which is a route designation, not one of the given surface classes; a parallel double line also runs alongside"
+  },
+  {
+   "a": "Bethel",
+   "b": "Hanover",
+   "miles": 6,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid line = legend 'Through Routes', which is a route designation, not one of the given surface classes; via junction, with a parallel double line; two '6' labels, one on each leg"
+  },
+  {
+   "a": "Gilead",
+   "b": "Bethel",
+   "miles": 10,
+   "surface": "unclear",
+   "route_marker": "15",
+   "confidence": "low",
+   "note": "Heavy solid line = legend 'Through Routes', which is a route designation, not one of the given surface classes (Longfellow Hy)"
+  },
+  {
+   "a": "Bethel",
+   "b": "Bryant Pond",
+   "miles": 9,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid line = legend 'Through Routes', which is a route designation, not one of the given surface classes"
+  },
+  {
+   "a": "Bryant Pond",
+   "b": "South Paris",
+   "miles": 15,
+   "surface": "unclear",
+   "route_marker": "26",
+   "confidence": "low",
+   "note": "Heavy solid line = legend 'Through Routes', which is a route designation, not one of the given surface classes; W. Paris circle lies beside, not on, the line"
+  },
+  {
+   "a": "Bryant Pond",
+   "b": "Rumford Center",
+   "miles": 15,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Double line north from Bryant Pond meets the Hanover road just west of Rumford Center"
+  },
+  {
+   "a": "Bethel",
+   "b": "N. Waterford",
+   "miles": 13,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "N. Waterford",
+   "b": "South Paris",
+   "miles": 10,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Line partly obscured by lettering; South Paris circle at tile edge"
+  },
+  {
+   "a": "Rumford Center",
+   "b": "Ridlonville",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid line = legend 'Through Routes', which is a route designation, not one of the given surface classes"
+  },
+  {
+   "a": "Ridlonville",
+   "b": "Dixfield",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid line = legend 'Through Routes', which is a route designation, not one of the given surface classes"
+  },
+  {
+   "a": "Berry Mills",
+   "b": "Dixfield",
+   "miles": 10,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Weld",
+   "b": "Berry Mills",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Weld",
+   "b": "Phillips",
+   "miles": 13,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Double line joins the heavy road at a junction just west of Phillips"
+  },
+  {
+   "a": "Weld",
+   "b": "Wilton",
+   "miles": 13,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dixfield",
+   "b": "Wilton",
+   "miles": 17,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "West end of the line near Dixfield is faint/overprinted by the Ridlonville label"
+  },
+  {
+   "a": "Phillips",
+   "b": "Strong",
+   "miles": 7,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "A heavy Through Route also runs parallel between the two"
+  },
+  {
+   "a": "Strong",
+   "b": "New Vineyard",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Vineyard",
+   "b": "Farmington",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Strong",
+   "b": "Farmington",
+   "miles": 11,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid line = legend 'Through Routes', which is a route designation, not one of the given surface classes"
+  },
+  {
+   "a": "Temple",
+   "b": "Farmington",
+   "miles": 4,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Farmington",
+   "b": "Farmington Falls",
+   "miles": 5,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid line = legend 'Through Routes', which is a route designation, not one of the given surface classes; 'Farmington Falls' label cut off at tile edge ('Farm.. Fa..')"
+  },
+  {
+   "a": "Farmington Falls",
+   "b": "New Sharon",
+   "miles": 4,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid line = legend 'Through Routes', which is a route designation, not one of the given surface classes; both labels at tile edge"
+  },
+  {
+   "a": "Farmington",
+   "b": "Wilton",
+   "miles": 8,
+   "surface": "unclear",
+   "route_marker": "107",
+   "confidence": "low",
+   "note": "Heavy solid line = legend 'Through Routes', which is a route designation, not one of the given surface classes"
+  },
+  {
+   "a": "Wilton",
+   "b": "N. Jay",
+   "miles": 3,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid line = legend 'Through Routes', which is a route designation, not one of the given surface classes"
+  },
+  {
+   "a": "N. Jay",
+   "b": "Jay",
+   "miles": 3,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid line = legend 'Through Routes', which is a route designation, not one of the given surface classes"
+  },
+  {
+   "a": "Jay",
+   "b": "Chisholm",
+   "miles": 2,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid line = legend 'Through Routes', which is a route designation, not one of the given surface classes"
+  },
+  {
+   "a": "Chisholm",
+   "b": "Livermore Falls",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid line = legend 'Through Routes', which is a route designation, not one of the given surface classes"
+  },
+  {
+   "a": "Livermore Falls",
+   "b": "Livermore",
+   "miles": 8,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid line = legend 'Through Routes', which is a route designation, not one of the given surface classes"
+  },
+  {
+   "a": "Canton",
+   "b": "Livermore",
+   "miles": 6,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid line = legend 'Through Routes', which is a route designation, not one of the given surface classes"
+  },
+  {
+   "a": "Dixfield",
+   "b": "Canton",
+   "miles": 11,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid line = legend 'Through Routes', which is a route designation, not one of the given surface classes; mileage '11' small and faint; parallel double line also present"
+  },
+  {
+   "a": "Livermore",
+   "b": "Turner",
+   "miles": 10,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Heavy solid line = legend 'Through Routes', which is a route designation, not one of the given surface classes"
+  },
+  {
+   "a": "Buckfield",
+   "b": "Turner",
+   "miles": 7,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Livermore Falls",
+   "b": "Wayne",
+   "miles": 11,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wilton",
+   "b": "Vienna",
+   "miles": 6,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "No circle printed at Vienna; line ends at the bend under the Vienna label"
+  },
+  {
+   "a": "Farmington Falls",
+   "b": "Vienna",
+   "miles": 8,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "No circle printed at Vienna; Farmington Falls label cut off"
+  },
+  {
+   "a": "Vienna",
+   "b": "Livermore Falls",
+   "miles": 7,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "No circle at Vienna; line joins the Livermore Falls road just east of the town"
+  }
+ ]
+}
