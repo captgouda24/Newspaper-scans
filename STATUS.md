@@ -6,7 +6,7 @@ Generated 2026-12-06 04:08 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 2894 | 0 | 0 | 3 | 0 | 47 |
+| ads_page | 2893 | 0 | 0 | 4 | 0 | 47 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 1 | 16489 | 0 | 0 | 0 | 13 |
 
@@ -14,12 +14,12 @@ Generated 2026-12-06 04:08 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 03:17 |  | 1 | 17 | 310 | 0 min ago |
+| David Gringras | 2026-12-06 03:17 |  | 2 | 17 | 310 | 0 min ago |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 1 min ago |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 1 | 6 | 11721 | 2 min ago |
-| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 1 | 10 | 6195 | 6 min ago |
+| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 1 | 10 | 6195 | 7 min ago |
 | Nathan Nguyen | 2026-12-06 03:34 |  | 0 | 5 | 164 | 16 min ago |
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 60 min ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 61 min ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 7.2 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 7.4 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 9.5 h ago |
@@ -39,9 +39,10 @@ Generated 2026-12-06 04:08 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| AP_sn85042354_19101001e1_p11_R | ads_page | David Gringras | 2026-12-06 04:08 | 0 min |
 | AP_sn85042354_19150401e1_p09 | ads_page | Jack Whitcomb | 2026-12-06 04:05 | 2 min |
 | AP_sn85042354_19101001e1_p01 | ads_page | David Gringras | 2026-12-06 04:03 | 4 min |
-| AP_sn85042354_19150401e1_p01 | ads_page | Ame | 2026-12-06 04:01 | 6 min |
+| AP_sn85042354_19150401e1_p01 | ads_page | Ame | 2026-12-06 04:01 | 7 min |
 
 ## Recently finished (latest 25)
 
