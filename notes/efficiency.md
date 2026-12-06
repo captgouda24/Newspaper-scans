@@ -1,0 +1,197 @@
+# Making the project cheaper and faster: options and measurements (2026-12-06)
+
+A discussion memo. Nothing here changes the queue or the instructions; each change needs the owner's go-ahead.
+Numbers marked **(est.)** are my estimates. Numbers without that mark come from files in the repo, which are linked.
+
+## 1. The scale problem in one paragraph
+
+Measured costs per subagent run are in `data/dun/model_test/usage_effort_tests.csv` (on branch `claude/dun`). These are total tokens reported by the Agent tool for the same 20-ad set:
+Opus low 131k, Opus medium 184k, Opus high 232k, Opus max 334k, Sonnet 147k, Haiku 179k.
+That works out to about 9k tokens per ad at medium and 17k at max.
+A page carries about 12.5 ads ([ads_page test](../output/ads_page_test/summary.md)), and the inventory and sweep come on top, so **100–200k tokens per page** is the right order.
+
+The open first wave is 2,944 tasks × 2 pages × ~150k, about **0.9 billion tokens (est.)**.
+The core corpus is about 15 million pages, which comes to about **2 trillion tokens (est.)** at today's rate.
+Even a 20-fold saving leaves the full corpus out of reach for volunteers.
+So the plan has to combine three things: a sample chosen for the research questions, heavy use of free OCR and layout data, and a much leaner LLM step.
+
+## 2. Where the tokens go on an `ads_page` page (est.)
+
+| Component | Rough share | Why |
+|---|---|---|
+| Fixed overhead per subagent | 15–30k each | Claude Code system prompt, tool schemas, and the 20 KB `ads_page.md` (~5k tokens). The Dun runs show a high floor: Sonnet and Opus low both use ~80k on a Dun unit whatever the effort ([usage_heldout.csv on claude/dun](https://github.com/captgouda24/Newspaper-scans/blob/claude/dun/data/dun/model_test/usage_heldout.csv)). |
+| Images | 30–80k on first read | One overview at 1600 px, 9–20 tiles at up to 2000 px (`MAX_PX` in `scripts/ads/fetch_page_tiles.py`), and some zooms. About 20 images at roughly 1.5–4k tokens each, depending on how the model downsamples. |
+| Re-sent context | multiplies the above | Every tool call (each `Read`, each `Write` of an `aNNN.json`) re-sends the whole conversation. Cached tokens are cheaper, but they still count. One file per ad means 12–100+ write turns per page. |
+| Output JSON | ~1.5k per ad | The pilot averaged 10 items per ad (5,008 items on 500 ads, [ads_pilot](../output/ads_pilot/summary.md)). Each item has 16 keys (~110 tokens), plus `full_text` and the header. That is about 19k output tokens per page, and the written files then sit in context. |
+| Reasoning | the gap between effort levels | Going from low to max adds about 200k on 20 ads. |
+
+The one figure I am least sure of is how many tokens a 2000 px tile costs this model, and whether it is downsampled before reading.
+**Measurement (≈30k tokens):** spawn one subagent that opens exactly 5 tiles and replies "ok", and a second that opens none. The difference in reported tokens, divided by 5, is the cost of one tile.
+
+## 3. Cheap wins inside the current design (no change to what is recorded)
+
+1. **Run at Opus medium, not "highest effort".** COLLABORATE.md asks for the highest effort setting. On the 20-ad test, medium matched high and max in accuracy at 184k against 334k for max. That saves **about 45%** against max, and it is already measured.
+   For Dun, Opus low scored 100% on a held-out page at ~80k, against 188k at max, a saving of **about 57%**.
+   - Caveat: the ads test covers 20 ads. **Measurement:** two more 20-ad gold sets at medium and max (~1M tokens) would settle it.
+   - This keeps the frontier-model rule. Only the effort setting changes.
+2. **One output file per page, written in one call.** Write a JSONL with one ad per line instead of one file per ad. This cuts write turns from N ads to 1–3 per page.
+   - **Est. saving:** 10–25% of a page's tokens, more on classified-heavy pages.
+   - The validator would need a small change.
+3. **Read several images per turn.** Open all of one column's tiles in a single turn with parallel `Read`s, instead of one tile per turn.
+4. **A trimmed worker card.** Give workers a ~5 KB "worker card" with only the rules and schema, and keep the steps for the coordinator. A custom agent definition with only `Read`/`Write`/`Bash` (`.claude/agents/transcriber.md`) also trims the tool schemas.
+   - **Est.:** 5–10k tokens saved per subagent spawn.
+5. **Fewer, larger subagents.** Given the fixed floor, one subagent per page beats one per column, unless the page is so dense that context runs out.
+   - **Measurement:** run the same page as 1 subagent and as 3, and compare reported tokens.
+6. **Log tokens automatically.** No finished task has a usage reading yet. The one Dun note says "usage meter not visible".
+   The coordinator does see each subagent's token total. `queue.py done` could take `--tokens` (the sum), so that every task measures its own cost at no extra spend.
+
+Items 1–5 together plausibly cut the per-page cost by **2–3× (est.)** without changing what is recorded.
+
+## 4. Slim what the image pass writes (the biggest lever that keeps every rule)
+
+The owner's rule is that transcribers never infer, and that conversions are done later by script.
+Yet the v2 schema asks the image-reading model to fill fields that are derived from the text:
+- `price_cents`, `qty_for_price`, the normalized `unit`, `regular_price_cents` and `price_high_cents`;
+- `product` (a generic name), `branded`, `ad_kind` and `has_prices`.
+
+Most of the "OPEN" questions in [ads_pilot_interpretations.md](ads_pilot_interpretations.md) concern exactly these derived fields.
+
+**Proposal: two passes.**
+- **Pass 1, with images.** Record per ad: `bbox`, `columns`, `format`, `section_heading`, `full_text` (verbatim, line breaks kept), `legible`, `cut_off` and `notes`. Nothing else.
+- **Pass 2, text only, no images.** Extract the advertiser, items, prices and rates from `full_text`. This can be done by script (prices like "3 for 25c" and "$1.19" parse with regexes), by a text-only Claude pass batched over hundreds of ads per session, or by both.
+  - Pass 2 can be re-run whenever the schema changes, for example to settle the OPEN questions in v3, without re-reading a single image.
+
+**Est. saving on pass 1:** output tokens per ad drop from ~1.5k to ~0.4–0.6k, and the reasoning about price rules disappears from the image pass. On a page that is perhaps **30–40% of the remaining tokens**.
+
+A text-only pass 2 costs maybe 1–2k tokens per ad when batched, with no images. It is also the right place for the frontier model to apply the price rules carefully.
+
+**Measurement:** take the 20 gold ads and run pass 1 lean, then pass 2 on the output. Compare field accuracy and total tokens with the existing medium run (~250k tokens).
+
+## 5. Let existing OCR and layout decide where the model looks
+
+**Free data available:**
+- LoC ALTO OCR with word coordinates for every page.
+- American Stories (AS) article boxes and text for all of CA. AS has no ad boxes in the release ([notes/american_stories.md](american_stories.md)).
+- The AS layout model, which runs on CPU in 3.1 s per page ([ads_recall](../output/ads_recall/summary.md)).
+
+**For ads.** The page sweep exists to catch what layout models miss: classifieds, legal notices and reading notices.
+- Those categories are exactly the ones that are easy to find in text: "WANTED", "FOR SALE", "NOTICE", "adv.", "Sheriff's Sale", "Statement of the condition", and lines dense with `$`/`c` prices.
+- Layout boxes (NN + AS, 87% of display ads) plus OCR keyword and price-density rules on the remaining text blocks could give a candidate map of the page. The model would then open only the tiles or zooms that hold candidates, and skip columns of plain news.
+
+**Est.:**
+- Ads and their candidates cover maybe 40–60% of a typical page's area (less on front and news pages). That saves **30–50% of image reads**.
+- The risk is lower recall on reading notices. The current sweep found 19 of 100 records ([ads_page test](../output/ads_page_test/summary.md)).
+
+**Measurement (CPU only, no LLM tokens):** on the 60 hand-labelled audit pages (`output/ads_recall/hand_boxes.csv`):
+- compute the recall of "NN ∪ AS ∪ OCR-keyword blocks";
+- compute the share of page area the model would then have to read.
+A useful bar would be recall ≥ 95% while reading ≤ 60% of the area.
+
+**Correcting OCR instead of reading pixels.** For a long legal notice, giving the model the ALTO text of its box plus one moderately sized crop, and asking it to correct the text, could save output effort. It would not save image tokens unless the crop is smaller. CA's OCR is weakest on exactly the figures that matter, so I'd treat this as a variant to test on legal notices and reading notices, not on price lists.
+
+**Measurement:** 10 legal notices, OCR+crop vs crop only, compared on character error rate and tokens.
+
+**For market reports the case is much stronger.**
+- Reports are compact and announce themselves in text: MARKETS, wheat, corn, oats, hogs, butter and eggs, near a cluster of numbers.
+- A text search over AS articles (or ALTO) can list, per issue, the page and box of each likely report. The worker then opens 1–3 zooms instead of the overview of every page plus tiles, as `market_tables` v1 now does.
+
+**Est.:**
+- Per issue today: 8–16 overviews plus tiles and zooms, about 60–120k tokens.
+- Prelocated: about **15–30k tokens**, so **3–5× cheaper**.
+
+**Measurement:**
+- Stream one AS year (1910, ~7 GB, processed and discarded, keeping only candidate rows) and flag candidate reports.
+- Hand-check 30 random issues for missed reports.
+- This is CPU work plus about 30 overview checks.
+
+## 6. Repeats across papers: transcribe once, link the rest
+
+- **Wire market reports.** Chicago, New York and Baltimore grain, live stock and cotton quotes are printed in hundreds of papers on the same day. Transcribing the Chicago close in every paper is repeated work.
+  - Proposal: transcribe each wire report in full from one or two reference papers per date. In the others, record its header, box and line count, marked `deferred` as v1 already allows for big securities tables, and fill it later only if needed.
+  - Local reports, the unique content, are always transcribed in full.
+  - This defers rather than drops. The duplicates also become a free accuracy check.
+- **Syndicated ads and ready-print pages.** Patent-medicine, manufacturer and mail-order ads were 11% of the pilot's ads. Many weeklies ran "patent inside" pages printed by a syndicate, identical across papers in the same week.
+  - Near-duplicate detection on AS or ALTO text, across papers on the same date, could flag these. Transcribe one copy, and link the others by a fingerprint plus their own box.
+  - **Est.:** 10–25% of ads on 1900s weeklies.
+  - **Measurement (CPU):** take one week of AS text and count pages and articles that are near-duplicates across titles.
+
+## 7. Sampling: which issues the questions actually need
+
+"Record everything, no filtering" can apply within each page that is read, while the set of pages is a designed sample. Each research use needs something different.
+
+- **Trade costs from price gaps** need the same commodity on the same date in many towns.
+  - What matters is the number of towns and the date alignment, not the frequency within a year.
+  - Use synchronized dates: every paper's issue nearest a fixed calendar day, such as the 15th of each month (monthly) or of Jan/Apr/Jul/Oct (quarterly). Then pairs line up without interpolation.
+  - The source is market reports, mostly the local ones. Retail ad prices are a weaker second source (mixed goods).
+- **Public map of local price series** (corn, hogs, wheat): the same market reports, monthly per town. A monthly synchronized sample serves both uses.
+- **Store catchments as cars and roads spread** need advertisers, their towns and addresses, and out-of-town advertisers. They do not need item prices.
+  - Catchments change slowly, so one or two issues a year per paper is probably enough.
+  - This might be done largely without an LLM: run town-name gazetteer matching on the OCR of ad regions, then use the model only to validate a sample.
+
+**Rough sizes (est.).** 2.4M issues over 53 years at ~100 issues per title-year gives about 24k title-years.
+
+| Design | Issues | Cost per unit (est.) | Total (est.) |
+|---|---|---|---|
+| Market reports, monthly synchronized, all papers | ~290k | 15–30k tokens, prelocated | 4–9B |
+| Market reports, quarterly | ~96k | 15–30k | 1.5–3B |
+| Market reports, monthly, ~10 regions of ~40 papers (~400 titles × 53 yrs × 12) | ~250k at most, fewer in practice because runs are short | same | |
+| Ads, lean schema, 4 issues/yr, ad pages only, Wilmington wave | 5,888 pages | 40–70k per page | ~0.3B (vs ~0.9B today) |
+
+Suggested order:
+1. Market reports in the chosen regions, monthly and synchronized.
+2. The ads wave with the lean pass 1.
+3. A catchment pass done largely from OCR.
+4. Widening the regions.
+
+What collaborators can actually supply per week is the missing number. Section 3.6 gets it at no cost.
+
+## 8. A cheaper first pass with escalation, within the frontier-only rule
+
+- **Downgrading the model saves little and costs accuracy.** Measured: Sonnet 147k and Haiku 179k against Opus medium 184k on the same 20 ads, and both less accurate. The token floor is images and context, not the model.
+- **Effort tiers within the frontier model are the useful version.**
+  - Run Opus low or medium for pass 1, then flag ads with automatic checks:
+    - fewer priced items than the price-like tokens in the ALTO text of the ad's box;
+    - a price that does not appear in `full_text`;
+    - a commodity price outside its range;
+    - wire quotes that disagree across papers.
+  - Re-read only the flagged ads at high effort.
+  - Opus low dropped about 15% of items. The question is whether the OCR price-count check catches those drops.
+  - **Measurement:** on the 20-ad set, check whether the OCR price-token count flags the ads where low dropped items. This needs no new LLM work, only ALTO for those ads.
+  - If the flag catches ≥ 90% of drops while flagging ≤ 25% of ads, low plus escalation would beat medium.
+- **Non-LLM tools for market tables.** Classical OCR (Tesseract, the CA OCR, EffOCR) is weak on small fractions and leaders, which are exactly what decide a price.
+  - These tools are best used for finding reports, segmenting lines, and checking numbers, not as the transcription itself.
+  - One possible exception: big securities tables in clean dailies, where a table OCR plus model spot-check might suffice. That is low priority for this project.
+
+## 9. Validation cost
+
+- **Calibration:** one gold set per person per type, about the cost of one task. Cheap.
+- **Hidden duplicates:** the overhead equals the share of tasks duplicated. 3–5% is enough to estimate agreement rates.
+- **Free checks, which should carry most of the load:**
+  - cross-paper agreement on wire quotes;
+  - commodity range checks;
+  - comparison against OCR price counts;
+  - prices that must appear in `full_text`.
+- **Owner spot checks:** human time is the binding cost. A page with the records drawn as overlay boxes makes a check take minutes; `compare_hand.py` already has most of the logic.
+
+## 10. Collaborators and coordination
+
+Coordination costs few tokens: the git queue, and ~10k tokens per session to read COLLABORATE.md and the instructions. The main costs are the following.
+- **Effort setting.** The "highest effort" instruction is the single largest avoidable cost (section 3.1).
+- **No cost logging.** Without it, throughput can't be planned (section 3.6).
+- **Session length.** The advice to start a fresh session after 3–4 tasks is right. A coordinator that never opens images can run longer.
+- **loc.gov rate limit.** At 20 requests a minute, fetching is not the bottleneck for LLM work. It would be for CPU-only passes (OCR or layout on hundreds of thousands of pages). Those should use the bulk BagIt batches or the AS release rather than the loc.gov API.
+
+## 11. Measurements in order of value per token
+
+| # | Measurement | Cost | Settles |
+|---|---|---|---|
+| 1 | Add `--tokens` to `done` | none | real cost per task |
+| 2 | Tokens per tile (5-image probe) | ~30k | the image share in section 2 |
+| 3 | Prelocation recall for ads on the 60 audit pages | CPU only | section 5 |
+| 4 | Market-report prelocation on one AS year, plus 30 issue checks | CPU + small | section 5 |
+| 5 | Lean pass 1 + text pass 2 on the 20 gold ads | ~250k | section 4 |
+| 6 | OCR price-count flag vs Opus-low drops | CPU only | section 8 |
+| 7 | Medium vs max on two more gold sets | ~1M | section 3.1 |
+| 8 | One week of near-duplicates across titles | CPU only | section 6 |
+
+Items 1, 3, 4, 6 and 8 cost no Claude usage beyond writing the scripts. Items 2 and 5 cost about one task's worth together.
