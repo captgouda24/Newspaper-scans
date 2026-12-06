@@ -9,13 +9,13 @@ Generated 2026-12-06 07:24 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 5 | 0 | 109 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
-| market_tables | 2642267 | 0 | 0 | 9 | 0 | 22 |
+| market_tables | 2642267 | 0 | 0 | 8 | 0 | 23 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| davidgringras | 2026-12-06 07:13 |  | 3 | 3 | 127 | 0 min ago |
+| davidgringras | 2026-12-06 07:13 |  | 2 | 4 | 169 | 0 min ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 18 min ago |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 48 min ago |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 59 min ago |
@@ -46,7 +46,6 @@ Generated 2026-12-06 07:24 UTC, after the latest queue action. It updates whenev
 |---|---|---|---|---|
 | MT_sn84020594_18720110e1 | market_tables | davidgringras | 2026-12-06 07:16 | 8 min |
 | MT_sn84020594_18720530e1 | market_tables | davidgringras | 2026-12-06 07:16 | 8 min |
-| MT_sn84026837_18720617e1 | market_tables | davidgringras | 2026-12-06 07:16 | 8 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 18 min |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 18 min |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 18 min |
@@ -64,6 +63,7 @@ Generated 2026-12-06 07:24 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| MT_sn84026837_18720617e1 | market_tables | davidgringras | 2026-12-06 07:24 | 8 min |  | budget: 5 tasks. model: Claude Opus 5.5, one worker per issue. usage meter not recorded. p1 cotton '24?' and gold '13?' illegible (null);... |
 | MT_sn84026837_18720501e1 | market_tables | davidgringras | 2026-12-06 07:24 | 8 min |  | budget: 5 tasks. model: Claude Opus 5.5, one worker per issue. usage meter not recorded. p4 five securities figures illegible (? with nul... |
 | MT_sn84026837_18720626e1 | market_tables | davidgringras | 2026-12-06 07:24 | 8 min |  | budget: 5 tasks. model: Claude Opus 5.5, one worker per issue. usage meter not recorded. p4 mutton '19 to 18' likely misprint, numbers nu... |
 | MT_sn84020594_18720608e1 | market_tables | davidgringras | 2026-12-06 07:15 | 2 min |  | budget: 1 task (no answer, default). model: Claude Opus 5.5, workers opus default effort. usage meter not recorded. 4 reports/45 quotes: ... |
@@ -88,7 +88,6 @@ Generated 2026-12-06 07:24 UTC, after the latest queue action. It updates whenev
 | MT_sn84026836_18710908e1 | market_tables | David Gringras | 2026-12-06 06:45 | 5 min |  | 2 reports, both top of col 1 on p3: Financial and Commercial (gold/securities, John McLear & Son, 24 rows) and Wilmington Markets (Smith ... |
 | AP_sn84026837_18720529e1_p01 | ads_page | David Gringras | 2026-12-06 06:43 | 33 min |  | s01 (16 ads): front page, Wed May 29 1872, Vol. LXXXII No. 51; Ogle & Miller 'Public Sales' heading card recorded separately from furnitu... |
 | AP_sn84026837_18720520e1_p03 | ads_page | David Gringras | 2026-12-06 06:38 | 27 min |  | s03 (40 ads): running head too faint for page number; col 1 reading matter; four Butler book prices and low end of Melchoir single-barrel... |
-| AP_sn84026837_18720617e1_p01 | ads_page | Thadeus | 2026-12-06 06:36 | 7 min | 74% → 85% | budget: until 5-hour limit (stopping before paid extra usage). Model: Claude Opus 5.5, medium effort, one worker per page. s01: 17 ads, c... |
 
 ## Recently released (latest 10)
 

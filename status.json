@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T07:24:31.238046+00:00",
+ "generated": "2026-12-06T07:24:34.262104+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642267,
    "held": 0,
    "pilot": 0,
-   "claimed": 9,
+   "claimed": 8,
    "stale": 0,
-   "done": 22
+   "done": 23
   }
  },
  "issues": {
   "issues": 52,
-  "pages": 240,
+  "pages": 242,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -155,31 +155,31 @@
   {
    "who": "davidgringras",
    "units": {
-    "issues_touched": 3,
-    "pages": 12,
+    "issues_touched": 4,
+    "pages": 16,
     "ads": 0,
     "items": 0,
     "priced_items": 0,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 3,
-    "market_reports": 8,
-    "quotes": 127
+    "issues_complete": 4,
+    "market_reports": 11,
+    "quotes": 169
    },
    "checked": "2026-12-06T07:13:56.317340+00:00",
    "calib": [],
-   "done": 3,
-   "items": 127,
-   "last": "2026-12-06T07:24:30.665756+00:00",
-   "open": 3,
+   "done": 4,
+   "items": 169,
+   "last": "2026-12-06T07:24:33.721602+00:00",
+   "open": 2,
    "by_type": {
     "market_tables": {
-     "tasks": 3,
-     "items": 127
+     "tasks": 4,
+     "items": 169
     }
    },
-   "done_24h": 3,
-   "done_7d": 3,
+   "done_24h": 4,
+   "done_7d": 4,
    "first": "2026-12-06T07:14:00.623289+00:00"
   },
   {
@@ -252,7 +252,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 27,
+    "issues_complete": 26,
     "market_reports": 69,
     "quotes": 763
    },
@@ -286,7 +286,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -354,7 +354,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -446,7 +446,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 6,
+    "issues_complete": 9,
     "market_reports": 0,
     "quotes": 0
    },
@@ -806,13 +806,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026837_18720617e1",
-   "type": "market_tables",
-   "who": "davidgringras",
-   "claimed_at": "2026-12-06T07:16:46.477514+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720213e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -905,6 +898,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026837_18720617e1",
+   "type": "market_tables",
+   "who": "davidgringras",
+   "claimed_at": "2026-12-06T07:16:46.477514+00:00",
+   "done_at": "2026-12-06T07:24:33.721602+00:00",
+   "items": 42,
+   "tokens": 124469,
+   "usage": "",
+   "notes": "budget: 5 tasks. model: Claude Opus 5.5, one worker per issue. usage meter not recorded. p1 cotton '24?' and gold '13?' illegible (null); p4 wholesale wheat/corn and ~10 bond fractions illegible (null); p1 cattle steer/sheep unit assumed cents (noted per row); p4 real-estate lot auction not recorded."
+  },
   {
    "task_id": "MT_sn84026837_18720501e1",
    "type": "market_tables",
@@ -1443,17 +1447,6 @@
    "tokens": 382716,
    "usage": "",
    "notes": "s03 (74 ads): worn bottom edge, last cards in cols 6 and 8 cut_off; age-20 insurance rate '8 82' possibly 3.82 so left null; '$1r25' read as $1.25; Publishers' Department, marriage notices and firm-naming items recorded as possible reading notices; subscription-receipt terms omitted. s04 (84 ads): no printed page number or date; Franklin Fire Insurance ad faded, some figures null; Turner & Co. pil"
-  },
-  {
-   "task_id": "AP_sn84026822_18700609e1_p03",
-   "type": "ads_page",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T04:57:03.108203+00:00",
-   "done_at": "2026-12-06T05:09:10.778958+00:00",
-   "items": 118,
-   "tokens": 457010,
-   "usage": "",
-   "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers split by column number (8 cols: L 1-4, R 5-8), merged/renumbered by coordinator; column counts match. Validator 0 errors; 42 warnings = ditto-style prices and large figures (Christiana Hundred road account, Levi Harris farm prices summing to printed total $94,300, insurance assets) checke"
   }
  ],
  "released": [
