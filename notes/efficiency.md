@@ -223,3 +223,49 @@ In tokens, a Max 20x week is very roughly 5–15M fresh tokens, or 50–150M cou
 - A quarterly market-report sample (~96k issues, at about $0.15–0.30 an issue once reports are prelocated) needs on the order of $15–30k of API-equivalent usage. That is 25–150 Max-20x weeks: large but possible with a group of collaborators.
 
 **Measurement that replaces all of this.** Have one collaborator note the usage meter (%) before and after one `ads_page` task on a known plan. One reading turns this table into a measured pages-per-week figure.
+
+## 13. Cropping (owner decision, 2026-12-06)
+
+The owner asked for cropping to be used. The model will be sent only the regions that matter: no page margins, no blank gutters, and no news columns that the OCR and layout pre-screen rules out.
+
+It will be built on this branch first and tested against the 8-page `ads_page` test, then adopted in a new version of the instructions. It will not be changed in the middle of the live wave, so that output in the wave stays comparable.
+
+## 14. What a cheaper setting gets right and wrong (from the existing 20-ad model test)
+
+**Source.** The data is in `data/dun/model_test/ads_effort_contested.json` on branch `claude/dun`. It lists every field where the 7 runs (Opus low, medium, high, xhigh and max, plus Sonnet and Haiku) disagreed on 20 ads from 1910. In the comparison below, the max run serves as the reference, because there is no hand gold for these 20 ads.
+
+**Wrong prices are rare. Missing prices are the problem.** Each ad's set of price values was compared with the max run.
+
+| Ad | Prices (max) | Opus low | Opus medium | Sonnet | Haiku |
+|---|---|---|---|---|---|
+| p413_005 (long price list) | 79 | 9 missing | 1 missing | 11 missing | 16 missing, 1 extra |
+| p228_009 (long price list) | 43 | 1 missing | 0 | 0 | 1 missing |
+| p671_003 | 3 | 1 missing | 0 | 1 missing | 1 missing |
+| p502_001 | 4 | 0 | 0 | 2 missing | 2 missing |
+| p460_005 | 7 | 2 extra | 2 extra | 2 extra | 0 |
+
+- Across all runs there is almost no case of a price read as a different value. That would show up as one extra paired with one missing.
+- The 2 "extra" prices on p460 are a classification question, not a misreading: the max run recorded those two values as rates rather than item prices.
+- 13 of the 20 ads have no price disagreement at all in any run.
+
+**Where errors concentrate:**
+1. **Long price lists.** Omissions grow with the length of the ad: 9 of 79 dropped at Opus low, against 1 of 43 and 1 of 3. The pilot's 356-item full-page ad is the extreme case.
+2. **Judgement fields.**
+   - `ad_kind`, where runs split between classified and retail_store;
+   - how much of the name to keep as the advertiser ("Wm. Hughes" vs "Wm. Hughes Big Whisky House");
+   - what counts as an item in a classified florist ad (9 against 26 items);
+   - whether a figure is a rate or an item price.
+   These are rule questions. They move to the text-only second pass proposed in section 4.
+3. **Small symbols and codes.** In Dun, Sonnet's errors are in the rating codes (216–230 correct of 232). Haiku's are in towns (194 of 232), a structural mistake. Opus low got everything right. (`scores_1905.json` on `claude/dun`.)
+
+**Can the risky cases be told apart before reading, or right after?** Yes, for the main error, and without asking the model to judge itself.
+- **Before reading:** route by ad size. The ad's area, or the number of price-like words in the OCR of its box, predicts the long-list risk. Short ads go to the cheap setting; long price lists go to a stronger setting or are split into chunks.
+- **After reading:** omissions show up as a count mismatch. Compare the number of transcribed prices with the number of price-like words in the OCR of the box. Ads that fall short get escalated.
+- A misread digit would not be caught by a count. In this sample such misreads barely occur, but that rests on n = 20, all from 1910.
+
+**Market reports (no data yet; expectations).**
+- Short local-market boxes, with about 10 lines of whole-cent prices, should be easy.
+- Futures and city tables with fractions should be hard, and the risk there is misreading (1/4 against 1/2), not omission. Count checks won't catch it. Cross-paper agreement on wire quotes and a second OCR reader (section on PaddleOCR) would.
+
+**Measurement.** Redo this table against hand gold, not the max run, on about 60 ads stratified by length (short, medium, long price lists) and year. This costs about 3 runs × 60 ads, roughly 1.5M tokens at low and medium, plus about an hour of owner checking.
+The question it answers: at what ad length does the Opus-low omission rate pass, say, 2%? That threshold becomes the routing rule.
