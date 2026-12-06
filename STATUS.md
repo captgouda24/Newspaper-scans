@@ -6,7 +6,7 @@ Generated 2026-12-06 04:36 UTC, after the latest queue action. It updates whenev
 
 | Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |
 |---|---:|---:|---:|---:|---:|---:|
-| ads_page | 9218419 | 0 | 0 | 10 | 0 | 57 |
+| ads_page | 9218419 | 0 | 0 | 9 | 0 | 58 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 0 | 16489 | 0 | 1 | 0 | 13 |
 
@@ -14,11 +14,11 @@ Generated 2026-12-06 04:36 UTC, after the latest queue action. It updates whenev
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
+| David Gringras | 2026-12-06 03:17 |  | 1 | 24 | 769 | 0 min ago |
 | Nathan Nguyen | 2026-12-06 04:33 |  | 5 | 5 | 164 | 0 min ago |
-| Tyler Brainard | 2026-12-06 04:15 |  | 1 | 1 | 115 | 4 min ago |
+| Tyler Brainard | 2026-12-06 04:15 |  | 1 | 1 | 115 | 5 min ago |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 1 | 8 | 11946 | 8 min ago |
-| David Gringras | 2026-12-06 03:17 |  | 2 | 23 | 663 | 9 min ago |
-| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 27 min ago |
+| Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 28 min ago |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 29 min ago |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 89 min ago |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 7.7 h ago |
@@ -45,17 +45,17 @@ Generated 2026-12-06 04:36 UTC, after the latest queue action. It updates whenev
 | AP_sn84020594_18720110e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 04:36 | 0 min |
 | AP_sn84026836_18720213e1_p01 | ads_page | Nathan Nguyen | 2026-12-06 04:36 | 0 min |
 | AP_sn84026836_18711215e1_p03 | ads_page | Nathan Nguyen | 2026-12-06 04:33 | 3 min |
-| AP_sn84026836_18710908e1_p03 | ads_page | Tyler Brainard | 2026-12-06 04:32 | 4 min |
+| AP_sn84026836_18710908e1_p03 | ads_page | Tyler Brainard | 2026-12-06 04:32 | 5 min |
 | AP_sn84020594_18720110e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:28 | 8 min |
-| AP_sn84020594_18720119e1_p01 | ads_page | David Gringras | 2026-12-06 04:27 | 9 min |
 | AP_sn84020594_18720129e1_p01 | ads_page | David Gringras | 2026-12-06 04:26 | 10 min |
-| AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 27 min |
+| AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 28 min |
 | Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 28 min |
 
 ## Recently finished (latest 25)
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| AP_sn84020594_18720119e1_p01 | ads_page | David Gringras | 2026-12-06 04:36 | 9 min |  | model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s01 (front, Vol VII N... |
 | AP_sn84026822_18700203e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:28 | 11 min |  | budget: keep going until NO WORK OPEN, told to stop, or usage runs low (session allowance). Model claude-opus-5-5; one worker subagent pe... |
 | AP_sn84026822_18700407e1_p03 | ads_page | David Gringras | 2026-12-06 04:27 | 12 min |  | model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. No printed page no./d... |
 | AP_sn84026836_18711117e1_p01 | ads_page | Tyler Brainard | 2026-12-06 04:27 | 12 min |  | budget: 1 task (trial). Model Claude Opus 5.5, medium effort workers. s01 56 ads, s02 59 ads. Fold/torn margin on s01: a few prices left ... |
@@ -80,7 +80,6 @@ Generated 2026-12-06 04:36 UTC, after the latest queue action. It updates whenev
 | AP_sn85042354_19100701e1_p05 | ads_page | Nathan Nguyen | 2026-12-06 03:51 | 3 min |  | budget: unattended hourly run, daily limit 20; model claude-opus-5-5 medium (coordinator+2 workers); usage meter not visible. Issue has 1... |
 | AP_sn85042354_19101001e1_p05 | ads_page | David Gringras | 2026-12-06 03:50 | 5 min |  | model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. Issue has 10 pages on... |
 | AP_sn85042354_19100401e1_p15 | ads_page | David Gringras | 2026-12-06 03:49 | 5 min |  | model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s15 = printed p13 (6 ... |
-| AP_sn85042354_19100701e1_p15 | ads_page | Nathan Nguyen | 2026-12-06 03:48 | 5 min |  | budget: unattended hourly run, daily limit 20; model claude-opus-5-5 medium (coordinator+2 workers); usage meter not visible. Issue has 1... |
 
 ## Recently released (latest 10)
 
