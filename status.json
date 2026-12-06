@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:36:42.947949+00:00",
+ "generated": "2026-12-06T04:37:28.119317+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 9218418,
    "held": 0,
    "pilot": 0,
-   "claimed": 10,
+   "claimed": 9,
    "stale": 0,
-   "done": 58
+   "done": 59
   }
  },
  "issues": {
-  "issues": 20,
-  "pages": 114,
+  "issues": 21,
+  "pages": 116,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -179,7 +179,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -209,7 +209,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 3,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,7 +277,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -336,31 +336,31 @@
   {
    "who": "David Gringras",
    "units": {
-    "issues_touched": 12,
-    "pages": 39,
-    "ads": 769,
-    "items": 2744,
-    "priced_items": 958,
+    "issues_touched": 13,
+    "pages": 41,
+    "ads": 881,
+    "items": 3136,
+    "priced_items": 1063,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T03:17:51.648572+00:00",
    "calib": [],
-   "done": 24,
-   "items": 769,
-   "last": "2026-12-06T04:36:42.497911+00:00",
-   "open": 2,
+   "done": 25,
+   "items": 881,
+   "last": "2026-12-06T04:37:27.631311+00:00",
+   "open": 1,
    "by_type": {
     "ads_page": {
-     "tasks": 24,
-     "items": 769
+     "tasks": 25,
+     "items": 881
     }
    },
-   "done_24h": 24,
-   "done_7d": 24,
+   "done_24h": 25,
+   "done_7d": 25,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -373,7 +373,7 @@
     "priced_items": 368,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -724,13 +724,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84020594_18720129e1_p01",
-   "type": "ads_page",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T04:26:41.380815+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026822_18701124e1_p03",
    "type": "ads_page",
    "who": "Nathan Nguyen",
@@ -774,6 +767,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84020594_18720129e1_p01",
+   "type": "ads_page",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T04:26:41.380815+00:00",
+   "done_at": "2026-12-06T04:37:27.631311+00:00",
+   "items": 112,
+   "tokens": 442354,
+   "usage": "",
+   "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. s01 (front, Vol VII No 1648): 35 ads; 4 'Auction Sales' locals possible reading notices; 3 death/funeral notices kept (paper's ad index lists 'Funeral notices'); 2 sheriff candidate cards. s02 (no printed page no., 'Monday Afternoon, Jan. 29.'): 77 ads; damaged digits left '?' with n"
+  },
   {
    "task_id": "AP_sn84020594_18720119e1_p01",
    "type": "ads_page",
@@ -1312,17 +1316,6 @@
    "tokens": 281094,
    "usage": "",
    "notes": "budget: until 5-hour session limit. Model: Claude Opus 5.5, medium effort (subagents). Usage meter not reported by collaborator. Issue has 16 pages on loc.gov (params said 18); task covered 3-4. s03 is one full-page Lippincott display ad (n_columns 7 assumed). s04 a001 is a loose scrap of another paper's ad lying over col 1 in the scan, recorded as partly legible and cut off. Brennan linoleum pric"
-  },
-  {
-   "task_id": "AP_sn85042354_19051002e1_p05",
-   "type": "ads_page",
-   "who": "Patrick Zhao",
-   "claimed_at": "2026-12-06T03:03:59.443470+00:00",
-   "done_at": "2026-12-06T03:07:34.988865+00:00",
-   "items": 25,
-   "tokens": 240030,
-   "usage": "",
-   "notes": "Model: Claude Opus 5.5 (one medium-effort subagent per page). IMAGE ADDRESS ONE PAGE TOO HIGH (loc.gov issue lookup HTTP 403; consistent with AP_sn85042354_19051002e1_p03, same issue). Used s05=...:0339, s06=...:0340 (0341 does not exist), verified by page header. s05: 15 ads INCLUDING 6 DEATHS notices recorded as classified/other (likely paid); my other tasks' workers EXCLUDED death notices, so t"
   }
  ],
  "released": [
