@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 15:44 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 15:47 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,7 +9,7 @@ Generated 2026-12-06 15:44 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 4 | 0 | 110 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16481 | 0 | 0 | 4 | 0 | 18 |
-| market_tables | 2642262 | 0 | 0 | 7 | 0 | 29 |
+| market_tables | 2642262 | 0 | 0 | 6 | 0 | 30 |
 
 ## People
 
@@ -17,55 +17,55 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nathan Nguyen | 2026-12-06 15:33 |  | 1 | 24 | 2293 | 0 min ago | 5% | 14% | 2026-12-09 18:00 | 0 min ago |
-| Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 4 | 14 | 12402 | 1 min ago | 71% | 40% | 2026-12-08 19:00 | 1 min ago |
+| Nathan Nguyen | 2026-12-06 15:33 |  | 0 | 25 | 2335 | 0 min ago | 6% | 14% | 2026-12-09 18:00 | 0 min ago |
+| Ame | 2026-12-06 15:20 | dun_refbook_pages: pass | 4 | 14 | 12402 | 3 min ago | 71% | 40% | 2026-12-08 19:00 | 3 min ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 7.3 h ago |  | 99% | 2026-12-09 20:00 | 7.3 h ago |
-| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 8.6 h ago |  |  |  |  |
-| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 9.1 h ago |  |  |  |  |
-| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 9.3 h ago |  |  |  |  |
+| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 8.7 h ago |  |  |  |  |
+| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 9.2 h ago |  |  |  |  |
+| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 9.4 h ago |  |  |  |  |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 11.0 h ago |  |  |  |  |
 | Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 11.1 h ago |  |  |  |  |
-| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 11.6 h ago |  |  |  |  |
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 12.6 h ago |  |  |  |  |
-| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 18.8 h ago |  |  |  |  |
+| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 11.7 h ago |  |  |  |  |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 12.7 h ago |  |  |  |  |
+| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 18.9 h ago |  |  |  |  |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 19.1 h ago |  |  |  |  |
 | Claude pilot L |  |  | 0 | 1 | 25 | 21.1 h ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 21.3 h ago |  |  |  |  |
 | Claude pilot E |  |  | 0 | 4 | 100 | 21.4 h ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 21.4 h ago |  |  |  |  |
-| Claude pilot G |  |  | 0 | 2 | 50 | 21.4 h ago |  |  |  |  |
-| Claude pilot J |  |  | 0 | 1 | 25 | 21.4 h ago |  |  |  |  |
-| Claude pilot I |  |  | 0 | 1 | 25 | 21.4 h ago |  |  |  |  |
+| Claude pilot G |  |  | 0 | 2 | 50 | 21.5 h ago |  |  |  |  |
+| Claude pilot J |  |  | 0 | 1 | 25 | 21.5 h ago |  |  |  |  |
+| Claude pilot I |  |  | 0 | 1 | 25 | 21.5 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 21.6 h ago |  |  |  |  |
 | Claude pilot F |  |  | 0 | 2 | 50 | 21.7 h ago |  |  |  |  |
 | Claude pilot D |  |  | 0 | 2 | 50 | 21.7 h ago |  |  |  |  |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 22.0 h ago |  |  |  |  |
-| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 22.3 h ago |  |  |  |  |
+| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 22.4 h ago |  |  |  |  |
 
 ## In progress
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| MT_sn84020594_18720708e1 | market_tables | Nathan Nguyen | 2026-12-06 15:44 | 0 min |
-| Djan1905v147p1_0187 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 23 min |
-| Djan1910v167p1_0317 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 24 min |
-| Djan1905v147p1_0177 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 24 min |
-| Djan1905v147p1_0175 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 24 min |
-| MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.6 h |
-| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.6 h |
-| MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.6 h |
-| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.6 h |
-| MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.6 h |
-| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 8.7 h |
+| Djan1905v147p1_0187 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 26 min |
+| Djan1910v167p1_0317 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 26 min |
+| Djan1905v147p1_0177 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 26 min |
+| Djan1905v147p1_0175 | dun_refbook_pages | Ame | 2026-12-06 15:21 | 26 min |
+| MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.7 h |
+| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.7 h |
+| MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.7 h |
+| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.7 h |
+| MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 8.7 h |
+| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 8.8 h |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 11.1 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 11.1 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 11.1 h |
-| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 11.1 h |
+| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 11.2 h |
 
 ## Recently finished (latest 25)
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| MT_sn84020594_18720708e1 | market_tables | Nathan Nguyen | 2026-12-06 15:46 | 2 min |  | unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p1 2 reports 18 q, figures c... |
 | MT_sn84020594_18720726e1 | market_tables | Nathan Nguyen | 2026-12-06 15:44 | 2 min |  | unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p1 Philadelphia Markets (14 ... |
 | Djan1905v147p1_0183 | dun_refbook_pages | Ame | 2026-12-06 15:44 | 23 min | 36% → 40% | usage 36%->40% (reading includes part of next task's workers); budget: until usage 80%, fresh session after 3-4 tasks; model Opus 5.5 low... |
 | MT_sn84026837_18720706e1 | market_tables | Nathan Nguyen | 2026-12-06 15:42 | 2 min |  | unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. Reports only on p4 (m001 sec... |
@@ -90,7 +90,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | MT_sn84026837_18720510e1 | market_tables | David Gringras | 2026-12-06 07:00 | 7 min |  | 3 reports: p1 Philadelphia Commercial (8 rows), p1 John McLear & Son bond-exchange ad (6 rows, 'also an ad'), p4 Financial and Commercial... |
 | MT_sn84026822_18700804e1 | market_tables | David Gringras | 2026-12-06 06:58 | 5 min |  | 3 reports, all p3 Financial and Commercial column (Domestic, Philadelphia, Baltimore markets); pp1, 2, 4 none. Philadelphia superfine flo... |
 | MT_sn84020594_18720216e1 | market_tables | David Gringras | 2026-12-06 06:58 | 5 min |  | 4 reports. White wheat '$1.70@1 80 1/2' (no decimal point), high recorded 1.805 with note; five p4 bond-table fractions illegible ('?/?',... |
-| MT_sn84020594_18720306e1 | market_tables | David Gringras | 2026-12-06 06:56 | 8 min |  | 5 reports. Reading R.R. printed '57-06', numbers null; whiskey '90c@$1' mixed units, numbers null; p4 financial dateline misprinted 'Marc... |
 
 ## Recently released (latest 10)
 
