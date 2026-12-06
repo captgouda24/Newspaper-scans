@@ -41,3 +41,28 @@ decided it stays public in this dataset. Earlier notes saying it should be "priv
 stated are **superseded**. If you think something is wrong with these files, tell the owner and do nothing else.
 
 
+
+## Sampling design for ads and market reports: anchors plus bisection (2026-12-06, proposed, being tested)
+
+The owner's plan to use the fact that ads rarely change, so weekly price series cost about as much as today's sampling.
+Being tested on branch `claude/efficiency`, using the 1910 Evening Journal, Cecil Whig and Democratic Advocate.
+- **Anchors 8 issues apart** (weeks 1, 9, 17, ...), read in full. Eight gaps halve cleanly, so at most 3 extra looks
+  find a change.
+- **Between anchors:** match each ad to its counterpart in the next anchor from OCR and box positions, without reading.
+  - If identical, the issues between are filled in and flagged **carried forward, not read**. Carried values are never
+    presented as read (transcribers still never infer).
+  - If changed, bisect (week 5, then 3 or 7, then the single week between) with a cheap "same or different?" check, and
+    transcribe only new versions.
+  - Ads that appear only between anchors are caught by a cheap scan of the in-between issues.
+- **Staggered starts:** one-eighth of papers start in each week, so every calendar week is an anchor somewhere and
+  seasonal ads aren't systematically missed. Each paper's start is fixed within a year and rotated yearly. Dailies
+  also rotate the weekday.
+- **Market reports on aligned dates** across a region's papers, ideally weekly, because trade costs need same-date
+  prices in different towns. In short, ads are staggered and markets aligned.
+- **Open measurements:**
+  - ad run lengths, weighted by area
+  - how often a change reverts within 4, 8 and 16 weeks
+  - ads that appear only between anchors
+  - the cost and accuracy of the "same or different?" check
+  - total cost and misses for spacings 4, 8 and 16, against today's 4 issues a year and against every issue
+  - fixed against staggered starts, for seasonal ads
