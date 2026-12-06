@@ -1,0 +1,23 @@
+{
+ "task_id": "MT_sn84020594_18720618e1",
+ "type": "market_tables",
+ "who": "Nathan Nguyen",
+ "claimed_at": "2026-12-06T15:52:13.264090+00:00",
+ "done_at": "2026-12-06T15:56:22.981667+00:00",
+ "session": "0baa98a5-2db3-5791-9997-5cb2bd968dfb",
+ "main_commit": "cc6506a106de1622fb650d154592947f6e02fb71",
+ "items": 33,
+ "tokens": 106296,
+ "notes": "unattended scheduled run; Claude Opus 5.5 via scan-worker subagents, one per page; usage meter not readable. p1 Philadelphia Markets 9 q: paper prints commas as decimal points ('$14@14,25'); price_text kept as printed, numbers decimal; causes the 6 validator warnings (noted per row). 'Gold 14' recorded as printed; whiskey 92 cents assumed. p4 Stocks, Gold &c (Robinson & Co.) 24 q: gold line printed 'old.' read 113 7/8; 9 partly (1868 117 1/4, 10-40s 111 7/8, Reading 61 5/8, Lake Shore 95 1/8, C&NW 70 1/4, Pacific Mail 67 1/4, WU 74 1/2, UP 36 5/8 (or 86)). Real Estate lot sale list not a report. p2,p3 no reports.",
+ "limits": {
+  "at": "2026-12-06T15:56:25.986030+00:00",
+  "five_hour": {
+   "used_pct": 9.0,
+   "resets_at": "2026-12-06T19:30:00+00:00"
+  },
+  "seven_day": {
+   "used_pct": 14.0,
+   "resets_at": "2026-12-09T18:00:00+00:00"
+  }
+ }
+}
