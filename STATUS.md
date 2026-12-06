@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-06 06:28 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-06 06:29 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -9,48 +9,47 @@ Generated 2026-12-06 06:28 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218373 | 0 | 0 | 9 | 0 | 104 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
-| market_tables | 2642297 | 0 | 0 | 1 | 0 | 0 |
+| market_tables | 2642298 | 0 | 0 | 0 | 0 | 0 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| Thadeus | 2026-12-06 05:46 |  | 1 | 5 | 521 | 0 min ago |
-| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 3 min ago |
-| David Gringras | 2026-12-06 05:11 |  | 4 | 44 | 3382 | 3 min ago |
-| Nathan Nguyen | 2026-12-06 05:33 |  | 0 | 20 | 2130 | 79 min ago |
-| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 102 min ago |
-| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 107 min ago |
+| Thadeus | 2026-12-06 05:46 |  | 0 | 5 | 521 | 1 min ago |
+| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 4 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 4 | 44 | 3382 | 4 min ago |
+| Nathan Nguyen | 2026-12-06 05:33 |  | 0 | 20 | 2130 | 80 min ago |
+| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 103 min ago |
+| Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 108 min ago |
 | Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 2.3 h ago |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 2.4 h ago |
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 3.3 h ago |
-| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 9.5 h ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 3.4 h ago |
+| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 9.6 h ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 2 | 4761 | 9.8 h ago |
 | Claude pilot L |  |  | 0 | 1 | 25 | 11.8 h ago |
-| Claude pilot K |  |  | 0 | 1 | 25 | 12.0 h ago |
-| Claude pilot E |  |  | 0 | 4 | 100 | 12.1 h ago |
-| Claude pilot H |  |  | 0 | 2 | 50 | 12.1 h ago |
+| Claude pilot K |  |  | 0 | 1 | 25 | 12.1 h ago |
+| Claude pilot E |  |  | 0 | 4 | 100 | 12.2 h ago |
+| Claude pilot H |  |  | 0 | 2 | 50 | 12.2 h ago |
 | Claude pilot G |  |  | 0 | 2 | 50 | 12.2 h ago |
 | Claude pilot J |  |  | 0 | 1 | 25 | 12.2 h ago |
 | Claude pilot I |  |  | 0 | 1 | 25 | 12.2 h ago |
 | Claude pilot C |  |  | 0 | 2 | 50 | 12.3 h ago |
 | Claude pilot F |  |  | 0 | 2 | 50 | 12.4 h ago |
 | Claude pilot D |  |  | 0 | 2 | 50 | 12.4 h ago |
-| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 12.7 h ago |
-| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 13.0 h ago |
+| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 12.8 h ago |
+| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 13.1 h ago |
 
 ## In progress
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| MT_sn84026836_18711215e1 | market_tables | Thadeus | 2026-12-06 06:27 | 1 min |
 | AP_sn84026837_18720520e1_p03 | ads_page | David Gringras | 2026-12-06 06:10 | 18 min |
-| AP_sn84026837_18720403e1_p01 | ads_page | David Gringras | 2026-12-06 06:10 | 18 min |
-| AP_sn84026836_18710908e1_p01 | ads_page | David Gringras | 2026-12-06 06:10 | 18 min |
-| AP_sn84026837_18720529e1_p01 | ads_page | David Gringras | 2026-12-06 06:10 | 18 min |
-| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 108 min |
-| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 108 min |
-| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 108 min |
+| AP_sn84026837_18720403e1_p01 | ads_page | David Gringras | 2026-12-06 06:10 | 19 min |
+| AP_sn84026836_18710908e1_p01 | ads_page | David Gringras | 2026-12-06 06:10 | 19 min |
+| AP_sn84026837_18720529e1_p01 | ads_page | David Gringras | 2026-12-06 06:10 | 19 min |
+| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 109 min |
+| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 109 min |
+| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 109 min |
 | AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 111 min |
 | AP_sn84026836_18720109e1_p01 | ads_page | Ame | 2026-12-06 04:09 | 2.3 h |
 | Djan1905v147p1_0155 | dun_refbook_pages | Ame | 2026-12-06 04:08 | 2.3 h |
@@ -59,7 +58,7 @@ Generated 2026-12-06 06:28 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
-| AP_sn84026837_18720501e1_p01 | ads_page | Thadeus | 2026-12-06 06:28 | 10 min |  | x |
+| AP_sn84026837_18720501e1_p01 | ads_page | Thadeus | 2026-12-06 06:28 | 10 min | 65% → 74% | budget: until 5-hour limit (stopping before paid extra usage). Model: Claude Opus 5.5, medium effort, one worker per page. s01: 13 ads, c... |
 | AP_sn84020594_18720511e1_p01 | ads_page | Krutarth | 2026-12-06 06:25 | 8 min |  | budget: 2 tasks (this is 2 of 2). Model: Claude Opus 5.5 (claude-opus-5-5), medium effort, 1 worker per page, run in parallel with anothe... |
 | AP_sn84020594_18720521e1_p03 | ads_page | David Gringras | 2026-12-06 06:25 | 14 min |  | s03 (81 ads): no page number or dateline; castor-set price .90 or .96 left null; Inman steerage to Paris read as 38 ('fairly clear', coul... |
 | AP_sn84026837_18720607e1_p01 | ads_page | Krutarth | 2026-12-06 06:24 | 7 min |  | budget: 2 tasks (this is 1 of 2). Model: Claude Opus 5.5 (claude-opus-5-5), medium effort, 1 worker per page, run in parallel with anothe... |
@@ -89,6 +88,7 @@ Generated 2026-12-06 06:28 UTC, after the latest queue action. It updates whenev
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-06 06:29 | MT_sn84026836_18711215e1 | Thadeus | released unstarted: new task type, not enough usage left this session to calibrate and finish |
 | 2026-12-06 06:07 | AP_sn84026837_18720501e1_p03 | Thadeus | released unstarted: sizing batch to fit usage budget |
 | 2026-12-06 06:06 | AP_sn84026836_18710908e1_p01 | Thadeus | released unstarted: sizing batch to fit usage budget |
 | 2026-12-06 05:17 | AP_sn84020594_18720423e1_p01 | David Gringras |  |
@@ -98,4 +98,3 @@ Generated 2026-12-06 06:28 UTC, after the latest queue action. It updates whenev
 | 2026-12-06 02:21 | Djan1905v147p1_0155 | Ame | Released unstarted: collaborator hit the 5-hour usage limit. For the record, Ame's earlier tasks Djan1905v147p1_0151 and Djan1910v167p1_0305 together took we... |
 | 2026-12-05 22:41 | Djan1905v147p1_0173 | Jack Whitcomb | Released unstarted: session hit the 3-4 task limit in dun_refbook_pages.md step 9; continuing in a fresh session. |
 | 2026-12-05 21:08 | Djan1910v167p1_0295 | Claude worker A | paused: owner usage limit |
-| 2026-12-05 20:57 | Djan1905v147p1_0157 | Claude worker A | Re-claimed by chance; same cropper failure as noted in previous release (157L, 158L, 158R give 0 crops). |

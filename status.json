@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:28:26.053619+00:00",
+ "generated": "2026-12-06T06:29:22.021721+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -26,10 +26,10 @@
    "done": 104
   },
   "market_tables": {
-   "ready": 2642297,
+   "ready": 2642298,
    "held": 0,
    "pilot": 0,
-   "claimed": 1,
+   "claimed": 0,
    "stale": 0,
    "done": 0
   }
@@ -60,7 +60,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 4,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -220,7 +220,7 @@
     "priced_items": 2599,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 14,
+    "issues_complete": 12,
     "market_reports": 0,
     "quotes": 0
    },
@@ -316,7 +316,7 @@
     "priced_items": 1665,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -346,7 +346,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -376,7 +376,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -421,7 +421,7 @@
    "done": 5,
    "items": 521,
    "last": "2026-12-06T06:28:20.916267+00:00",
-   "open": 1,
+   "open": 0,
    "by_type": {
     "ads_page": {
      "tasks": 5,
@@ -442,7 +442,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -833,13 +833,6 @@
    "who": "Ame",
    "claimed_at": "2026-12-06T04:08:47.198615+00:00",
    "stale": false
-  },
-  {
-   "task_id": "MT_sn84026836_18711215e1",
-   "type": "market_tables",
-   "who": "Thadeus",
-   "claimed_at": "2026-12-06T06:27:36.475031+00:00",
-   "stale": false
   }
  ],
  "recent_done": [
@@ -851,8 +844,8 @@
    "done_at": "2026-12-06T06:28:20.916267+00:00",
    "items": 45,
    "tokens": 254731,
-   "usage": "",
-   "notes": "x"
+   "usage": "65% \u2192 74%",
+   "notes": "budget: until 5-hour limit (stopping before paid extra usage). Model: Claude Opus 5.5, medium effort, one worker per page. s01: 13 ads, counts match; overview misaligned with tiles on right and page skewed, so boxes taken from tiles/zooms; McLear 1867 bond '1281.0' looks misprinted (null); a few [?] readings. s02: 32 ads, counts match; right edge trimmed and dark, so the 19 cloth-book prices in Bu"
   },
   {
    "task_id": "AP_sn84020594_18720511e1_p01",
@@ -1396,6 +1389,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-06T06:29:17.047357+00:00",
+   "task_id": "MT_sn84026836_18711215e1",
+   "who": "Thadeus",
+   "why": "released unstarted: new task type, not enough usage left this session to calibrate and finish"
+  },
+  {
    "at": "2026-12-06T06:07:01.146449+00:00",
    "task_id": "AP_sn84026837_18720501e1_p03",
    "who": "Thadeus",
@@ -1448,12 +1447,6 @@
    "task_id": "Djan1910v167p1_0295",
    "who": "Claude worker A",
    "why": "paused: owner usage limit"
-  },
-  {
-   "at": "2026-12-05T20:57:09.353866+00:00",
-   "task_id": "Djan1905v147p1_0157",
-   "who": "Claude worker A",
-   "why": "Re-claimed by chance; same cropper failure as noted in previous release (157L, 158L, 158R give 0 crops)."
   }
  ]
 }
