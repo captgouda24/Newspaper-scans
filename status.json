@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T07:00:37.386964+00:00",
+ "generated": "2026-12-06T07:00:50.314131+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642278,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 13
+   "done": 14
   }
  },
  "issues": {
-  "issues": 49,
-  "pages": 220,
+  "issues": 50,
+  "pages": 224,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -158,7 +158,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -188,7 +188,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -248,7 +248,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -405,35 +405,35 @@
   {
    "who": "David Gringras",
    "units": {
-    "issues_touched": 31,
-    "pages": 107,
+    "issues_touched": 32,
+    "pages": 111,
     "ads": 3694,
     "items": 11897,
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 27,
-    "market_reports": 47,
-    "quotes": 552
+    "issues_complete": 32,
+    "market_reports": 50,
+    "quotes": 583
    },
    "checked": "2026-12-06T05:11:03.863368+00:00",
    "calib": [],
-   "done": 61,
-   "items": 4246,
-   "last": "2026-12-06T07:00:36.785018+00:00",
-   "open": 7,
+   "done": 62,
+   "items": 4277,
+   "last": "2026-12-06T07:00:49.711585+00:00",
+   "open": 6,
    "by_type": {
     "ads_page": {
      "tasks": 48,
      "items": 3694
     },
     "market_tables": {
-     "tasks": 13,
-     "items": 552
+     "tasks": 14,
+     "items": 583
     }
    },
-   "done_24h": 61,
-   "done_7d": 61,
+   "done_24h": 62,
+   "done_7d": 62,
    "first": "2026-12-06T03:17:58.553819+00:00"
   },
   {
@@ -846,13 +846,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026837_18720510e1",
-   "type": "market_tables",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T06:53:55.337545+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720213e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -861,6 +854,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026837_18720510e1",
+   "type": "market_tables",
+   "who": "David Gringras",
+   "claimed_at": "2026-12-06T06:53:55.337545+00:00",
+   "done_at": "2026-12-06T07:00:49.711585+00:00",
+   "items": 31,
+   "tokens": 116584,
+   "usage": "",
+   "notes": "3 reports: p1 Philadelphia Commercial (8 rows), p1 John McLear & Son bond-exchange ad (6 rows, 'also an ad'), p4 Financial and Commercial bank quotations (17 rows); pp2-3 none. Null: ad's 1867 figure printed '1281.0' (misplaced decimal); p4 5-20s 1864 and U.S. Currency 6's each have a broken middle digit. Usage meter about 20% plan-wide (as read by the collaborator, other sessions running)."
+  },
   {
    "task_id": "MT_sn84026822_18700804e1",
    "type": "market_tables",
@@ -1399,17 +1403,6 @@
    "tokens": 382622,
    "usage": "",
    "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers split by column number (7 cols: L 1-3, R 4-7), merged/renumbered by coordinator; column counts match. Validator 0 errors, 1 warning ('1 50'=150). p1: Marriages/Deaths, event locals and Philadelphia market report not recorded; Ogle & Miller card and 3 auction notices under it are 4 records"
-  },
-  {
-   "task_id": "AP_sn84026836_18720312e1_p03",
-   "type": "ads_page",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T04:46:20.492422+00:00",
-   "done_at": "2026-12-06T04:56:38.789479+00:00",
-   "items": 98,
-   "tokens": 448093,
-   "usage": "",
-   "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers split by column number (8 cols: L 1-4, R 5-8), merged/renumbered by coordinator; column counts match. Validator 0 errors, 2 warnings ($12 80=1280; 1 no-item filler). p3: McLear & Son securities quote table recorded as possible sponsored notice; Smith & Breen and Price & Philips market rep"
   }
  ],
  "released": [

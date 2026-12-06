@@ -9,16 +9,16 @@ Generated 2026-12-06 07:00 UTC, after the latest queue action. It updates whenev
 | ads_page | 9218372 | 0 | 0 | 5 | 0 | 109 |
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16489 | 0 | 0 | 1 | 0 | 13 |
-| market_tables | 2642278 | 0 | 0 | 7 | 0 | 13 |
+| market_tables | 2642278 | 0 | 0 | 6 | 0 | 14 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
-| David Gringras | 2026-12-06 05:11 |  | 7 | 61 | 4246 | 0 min ago |
+| David Gringras | 2026-12-06 05:11 |  | 6 | 62 | 4277 | 0 min ago |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 24 min ago |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 35 min ago |
-| Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 111 min ago |
+| Nathan Nguyen | 2026-12-06 06:33 |  | 0 | 20 | 2130 | 112 min ago |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 2.2 h ago |
 | Tyler Brainard | 2026-12-06 04:15 |  | 0 | 2 | 225 | 2.3 h ago |
 | Ame | 2026-12-06 03:58 | dun_refbook_pages: pass | 2 | 11 | 6211 | 2.9 h ago |
@@ -48,7 +48,6 @@ Generated 2026-12-06 07:00 UTC, after the latest queue action. It updates whenev
 | MT_sn84020594_18720101e1 | market_tables | David Gringras | 2026-12-06 07:00 | 0 min |
 | MT_sn84020594_18720521e1 | market_tables | David Gringras | 2026-12-06 07:00 | 0 min |
 | MT_sn84020594_18720403e1 | market_tables | David Gringras | 2026-12-06 07:00 | 0 min |
-| MT_sn84026837_18720510e1 | market_tables | David Gringras | 2026-12-06 06:53 | 7 min |
 | MT_sn84026836_18720213e1 | market_tables | David Gringras | 2026-12-06 06:53 | 7 min |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.3 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 2.3 h |
@@ -61,6 +60,7 @@ Generated 2026-12-06 07:00 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| MT_sn84026837_18720510e1 | market_tables | David Gringras | 2026-12-06 07:00 | 7 min |  | 3 reports: p1 Philadelphia Commercial (8 rows), p1 John McLear & Son bond-exchange ad (6 rows, 'also an ad'), p4 Financial and Commercial... |
 | MT_sn84026822_18700804e1 | market_tables | David Gringras | 2026-12-06 06:58 | 5 min |  | 3 reports, all p3 Financial and Commercial column (Domestic, Philadelphia, Baltimore markets); pp1, 2, 4 none. Philadelphia superfine flo... |
 | MT_sn84020594_18720216e1 | market_tables | David Gringras | 2026-12-06 06:58 | 5 min |  | 4 reports. White wheat '$1.70@1 80 1/2' (no decimal point), high recorded 1.805 with note; five p4 bond-table fractions illegible ('?/?',... |
 | MT_sn84020594_18720306e1 | market_tables | David Gringras | 2026-12-06 06:56 | 8 min |  | 5 reports. Reading R.R. printed '57-06', numbers null; whiskey '90c@$1' mixed units, numbers null; p4 financial dateline misprinted 'Marc... |
@@ -85,7 +85,6 @@ Generated 2026-12-06 07:00 UTC, after the latest queue action. It updates whenev
 | AP_sn84026837_18720607e1_p01 | ads_page | Krutarth | 2026-12-06 06:24 | 7 min |  | budget: 2 tasks (this is 1 of 2). Model: Claude Opus 5.5 (claude-opus-5-5), medium effort, 1 worker per page, run in parallel with anothe... |
 | AP_sn84026836_18711215e1_p01 | ads_page | Thadeus | 2026-12-06 06:17 | 16 min |  | budget: until 5-hour limit (stopping before paid extra usage). Model: Claude Opus 5.5, medium effort, one worker per page. s01: 55 ads, c... |
 | AP_sn84020594_18720423e1_p03 | ads_page | David Gringras | 2026-12-06 06:16 | 41 min |  | s03 (96 ads): all-ad page, 7 cols, blank top margin so identification from params; Mason & Hamlin 'up to $1,500 each' confirmed at zoom (... |
-| AP_sn84020594_18720101e1_p01 | ads_page | Thadeus | 2026-12-06 06:16 | 15 min |  | budget: until 5-hour limit (stopping before paid extra usage). Model: Claude Opus 5.5, medium effort, one worker per page. s01: 45 ads, c... |
 
 ## Recently released (latest 10)
 
