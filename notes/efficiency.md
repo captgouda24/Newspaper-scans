@@ -726,3 +726,68 @@ Under full reading these are all read anyway. They show that anchors alone would
 - The fixed grid stays the default.
 - Gutter tiling stays in the code behind `--gutter-tiles` (experimental, off).
 - The combined estimate in section 22 falls by the 10–20% credited to gutter tiles. It becomes roughly 30–40% below today, untested in combination.
+
+## 24. Live test of the cheaper ads_page method (2026-12-06)
+
+**Setup.**
+- 12 pages that collaborators had already finished with the current method (`queue-state` results/ads_page), from David Gringras's and Nathan Nguyen's tasks:
+  - four consecutive issues of one 1872 paper (sn84020594, page 3);
+  - one 1870 page and one 1872 page from two other papers;
+  - six Evening Journal pages from 1900–1915, including the replicate pair AP_sn85042354_19100701e1_p15 / _p15_R.
+- **Arm A** is the collaborators' output. The current method was also re-run here on 4 of the pages (Opus medium, one worker per page, `ads_page.md`), so its usage is measured the same way as arm B's.
+- **Arm B** has three parts:
+  1. a lean image pass, one worker per page, current tiles: inventory, boxes and full verbatim text only; all images opened in one turn; one output file (`lean_page_card.md`);
+  2. a text-only pass, no images, batched about 155 ads per worker, that fills every v2 field from full_text (`text_pass_card.md`);
+  3. on the three later 1872 issues, repeated ads matched to the previous issue by text and checked by image (same/different). Ads judged SAME carry their structured fields forward, flagged in notes.
+- The parts were merged to `ads_page/v2`. **Validator: 0 errors.**
+- Usage is summed over every API call in each worker's full transcript (`scripts/efficiency/agent_usage.py`), and shown as API-list-price dollars.
+- All files are in `output/efficiency_live_test/`; every disagreement is in `disagreements.tsv` for the owner to adjudicate.
+
+**Results:**
+
+| | Ads matched to the collaborators' records | Missing / extra | Price values matched / mismatched | Price disagreement |
+|---|---|---|---|---|
+| Noise floor: two collaborators on the same 2 pages (A vs A_R) | 70 of 70 | 0 / 1 | 89 / 4 | about 4% |
+| Current method re-run here, 4 pages | 148 of 151 | 3 / 1 | 172 / 13 | about 7% |
+| **New method B, 12 pages** | 633 of 654 | 21 / 8 | 484 / 78 | **about 14%** |
+
+- **Ads:** 16 of the 21 ads B missed are on one 1872 page. There the B worker left out a securities price list, a market table, and Married/Died notices that the collaborator had recorded. That is a rule question, but it is a real difference.
+- **Prices:** about 14% of B's price values disagree, against 4–7% between careful runs of the current method.
+  - Some disagreements are B recording more: for example, 15 farm prices in an 1870 ad that the collaborator didn't record as priced, and bank-statement totals.
+  - Others are real differences ($50 against 60c on a carpet ad).
+  - 8 of the 29 ads with price mismatches were carried forward.
+  - None of this is adjudicated yet.
+
+**Usage, on the 4 pages measured the same way for both arms:**
+
+| Page | Current method (A) | New method (B) |
+|---|---|---|
+| EJ 1910-07-01 p16 | $1.02 | $1.15 |
+| 1872-01-29 p3 | $2.58 | $4.11 (incl. $1.20 of check) |
+| 1870-04-07 p3 | $3.27 | $1.73 |
+| EJ 1915-01-01 p9 | $1.08 | $0.75 |
+| **Total** | **$7.95** | **$7.74 (B/A = 0.97)** |
+
+- Across all 12 pages, B cost $27.13, about **$2.26 per page**.
+- By part:
+  - **text pass:** $0.011 per ad;
+  - **image check:** $0.021 per pair;
+  - **lean image pass:** $0.70–2.47 per page, almost the whole cost.
+- The image check was run twice. The first attempt (an extra $1.00) used crops the image server had blurred by enlarging small regions; the crops were re-fetched at native size.
+
+**What this shows.**
+1. **The image reading is the cost.** The lean pass isn't much cheaper than the full current pass, because the worker still opens every tile and zooms. Writing the structured fields is cheap once the text exists ($0.011 per ad in a batched text pass).
+2. **Carrying forward lost money here.** The image check ($0.021 per pair) costs more than the text pass it saves ($0.011 per ad). The image pass had already read the ad, so nothing was left to save. Carrying forward could only pay if it skipped image reading, which the owner's "read every page" rule and the sweep don't allow. Of 172 candidate repeats, 110 were judged SAME.
+   - The check failed safe: 48 pairs were marked different only because a crop cut a line.
+   - It also caught the real changes: Inman Line sailing dates (twice) and an ad picture.
+3. **Accuracy:** B disagrees with the collaborators about twice as often as the current method's own re-run does.
+
+**Verdict: don't adopt the split method for `ads_page`.**
+- It costs about the same per page (0.97× on 4 pages; the per-page spread is wide).
+- It agrees less with the existing work.
+- The earlier 6-ad estimate of 25% savings (section 15) does not hold at page level.
+- Medium effort and the current instructions stay.
+
+**What remains worth testing:** cutting image reading itself, and nothing found here does that safely.
+- **Large, all-ad pages** (the 1872 pages are entirely ads) could skip the sweep, since the overview already finds 95% and the sweep finds little there. That breaks the full-sweep rule, so it is the owner's call.
+- **Fewer zooms.** The 1870 re-run used 32 API calls against 7 for B on the same page, which accounts for most of the cost difference.
