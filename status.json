@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T02:40:27.893785+00:00",
+ "generated": "2026-12-06T02:40:33.884839+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -18,10 +18,10 @@
    "done": 13
   },
   "ads_page": {
-   "ready": 2940,
+   "ready": 2939,
    "held": 0,
    "pilot": 0,
-   "claimed": 0,
+   "claimed": 1,
    "stale": 0,
    "done": 4
   }
@@ -189,8 +189,8 @@
    ],
    "done": 5,
    "items": 6035,
-   "last": "2026-12-06T02:40:27.617608+00:00",
-   "open": 0,
+   "last": "2026-12-06T02:40:33.601391+00:00",
+   "open": 1,
    "by_type": {
     "ads_page": {
      "tasks": 3,
@@ -570,7 +570,15 @@
    "first": "2026-12-05T17:46:29.838354+00:00"
   }
  ],
- "in_progress": [],
+ "in_progress": [
+  {
+   "task_id": "AP_sn85042354_19051002e1_p03",
+   "type": "ads_page",
+   "who": "Patrick Zhao",
+   "claimed_at": "2026-12-06T02:40:33.601391+00:00",
+   "stale": false
+  }
+ ],
  "recent_done": [
   {
    "task_id": "AP_sn85042354_19000101e1_p01",
