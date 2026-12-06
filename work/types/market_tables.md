@@ -20,6 +20,9 @@ A block of text or a table that gives **prices at which a commodity traded, or w
 - **Market reports in prose:** "Wheat was firm at 98 cents; corn sold at 52." Record them as reports; each price is a quotation.
 - **Dealers' ads that quote buying prices** ("We pay 30c for eggs") are recorded by the ads task, not here, unless the ad is set as a market table; then record it here too and note "also an ad" in `notes`.
 Not market reports: crop condition reports with no prices, retail ads, prices in ordinary news stories (a stolen horse "worth $150"). If unsure, record it with a note.
+- **Commentary with no prices** (e.g. "NEW YORK STOCK MARKETS ... Governments unchanged; other bonds dull"): not a report. Mention it in that page's `page_notes`.
+- **A news item that prints a list of current prices** for a commodity (e.g. "Spring Coal Prices in Effect": pea $4.50 a ton ...): record it as a report with `report_type: retail_prices`. A single price mentioned in passing in a story is not a report.
+- **A table that mixes kinds** (e.g. the gold premium above a list of bonds and local stocks): pick the main kind for `report_type`, and list the others in `also_types` (e.g. `["money_gold_exchange"]`), so a filter by type still finds them.
 
 ## Steps
 1. `queue.py claim` prints `params_file` and `workdir`. Below, `/tmp/task` stands for the `workdir` and `/tmp/task/params.json` for `params_file`.
@@ -32,6 +35,8 @@ Not market reports: crop condition reports with no prices, retail ads, prices in
    gives that page's tiles at native resolution. For a report that spans tiles, or small type, fetch a zoom of its box (page fractions):
    `python3 -I scripts/ads/fetch_page_tiles.py --zoom <page_id> <x0> <y0> <x1> <y1> /tmp/task/params.json /tmp/task/pages`
    Use zooms freely on price columns. Fractions (1/2, 1/4, 3/8, 5/8) are small and easy to misread; zoom until every one is clear.
+   For a single report, a `--zoom` of its box is usually quicker than `--only` (fewer requests): fetch it directly.
+   Zooms come back at native resolution at most; in small 19th-century type a fraction can be only a few pixels. If a figure is still unclear, you may enlarge the zoom file locally (e.g. PIL `resize` by 2-3x with LANCZOS) to look again. If it is still not certain, never guess: give `price_text` with `?` for the unclear part and leave the numbers null, or mark the row `legible: partly` and say which digit is in doubt in `note`.
 4. **Transcribe** each report into `/tmp/task/out/<page_id>/m001.json`, `m002.json`, ... (one file per report, numbered in reading order: column 1 top to bottom, then column 2), under the rules below. Every page in params gets `/tmp/task/out/<page_id>/page.json`, including pages with no reports.
    **Save progress after each finished page:** `python3 scripts/queue.py checkpoint --who "<name>" --id <task_id> --results /tmp/task/out`. If the session is cut off (for example by the usage limit), the next session resumes from there. If `claim` printed `"resumed"`, the pages already checkpointed are restored in `/tmp/task/out`: check them with the validator and do only the remaining pages.
 5. Validate and fix anything reported:
@@ -54,7 +59,8 @@ A report is a block under one heading, or one market's paragraph. A "Markets" co
   - `delivery_text`: for futures, the delivery month as printed ("May", "Sept."); null for spot or cash prices.
   - `price_text`: the price exactly as printed, including fractions and symbols: "98 @ 99", "1.02 1/4", "$6.50 to $7.25", "12 1/2c", "nominal", "no sales".
   - `price_low` and `price_high`: the price as a number **in the units printed**, not converted. "98 @ 99" gives 98 and 99; "1.02 1/4" gives 1.0225 and 1.0225; "12 1/2" gives 12.5. "@" between two figures means a range. If only one price, low = high. If no number is printed ("nominal", "dull"), both null.
-  - `money_unit`: what the printed number is in: `cents`, `dollars`, `shillings`, `pence` or `other`. Decide from the printed sign or the column's convention: "98 @ 99" for wheat per bushel is cents; "$6.50" is dollars; "1.02 1/4" in a grain table is dollars. If the report doesn't make it clear, write your best reading in `money_unit` and explain in the quotation's `note`; never convert.
+  - `money_unit`: what the printed number is in: `cents`, `dollars`, `shillings`, `pence` or `other`. Decide from the printed sign or the column's convention: "98 @ 99" for wheat per bushel is cents; "$6.50" is dollars; "1.02 1/4" in a grain table is dollars. If the report doesn't make it clear, write your best reading in `money_unit` and explain in the quotation's `note`; never convert. Securities, bonds and gold quoted as a figure per 100 of par ("Reading 168 3/4", "Gold 121 1/4"): `money_unit: other`, `per_unit: null`, and `note: "per 100 of par"` (gold: "premium, per 100").
+  - Prices printed without a decimal point but with a space before the cents ("$28 50"): record `price_text` exactly as printed and the number as 28.5.
   - `per_text`: the quantity the price is for, as printed ("per bu", "per doz", "per 100 lbs", "per lb", "per ton", "per head", "per bale"), or as stated in the column heading. If no quantity is printed anywhere in the report, null. Don't fill in a customary unit.
   - `per_unit`: normalize `per_text` to one of: bu, lb, cwt (100 lb), ton, doz, bbl, head, bale, gal, sack, box, crate, each, pair, cord, other, or null if `per_text` is null.
   - `side`: `buying` (prices dealers pay: "we pay", "prices paid to farmers", "buying"), `selling` (dealers sell at: "selling", "retail"), `bid`, `asked`, `sales` (actual transactions: "sold at", "sales"), or `unspecified`. Use what the report says; default `unspecified`.

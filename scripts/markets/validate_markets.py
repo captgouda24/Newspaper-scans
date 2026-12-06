@@ -29,6 +29,8 @@ def numbers_in(text):
                 places = len(m.group(1).split(".")[1])
                 vals.add(round(base + FRAC[f] / 10 ** places, 6))
             vals.add(base + FRAC[f])
+    for m in re.finditer(r"(\d+) (\d{2})(?![\d/])", t):   # "$28 50": dollars and cents printed with a space
+        vals.add(float(m.group(1) + "." + m.group(2)))
     for f, v in FRAC.items():                  # a bare fraction: "1/2" or "½"
         if re.search(r"(?<![\d/])" + re.escape(f) + r"(?![\d/])", t):
             vals.add(v)
