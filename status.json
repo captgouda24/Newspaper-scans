@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T16:25:09.645752+00:00",
+ "generated": "2026-12-06T16:25:22.224172+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -29,14 +29,14 @@
    "ready": 2642246,
    "held": 0,
    "pilot": 0,
-   "claimed": 9,
+   "claimed": 8,
    "stale": 0,
-   "done": 43
+   "done": 44
   }
  },
  "issues": {
-  "issues": 67,
-  "pages": 310,
+  "issues": 68,
+  "pages": 314,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -103,7 +103,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -204,7 +204,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -228,38 +228,38 @@
   {
    "who": "Tyler Brainard",
    "units": {
-    "issues_touched": 5,
-    "pages": 16,
+    "issues_touched": 6,
+    "pages": 20,
     "ads": 225,
     "items": 820,
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 3,
-    "market_reports": 9,
-    "quotes": 102
+    "issues_complete": 5,
+    "market_reports": 13,
+    "quotes": 129
    },
    "checked": "2026-12-06T16:20:38.374330+00:00",
    "calib": [],
-   "done": 5,
-   "items": 327,
-   "last": "2026-12-06T16:25:07.047903+00:00",
-   "open": 2,
+   "done": 6,
+   "items": 354,
+   "last": "2026-12-06T16:25:19.770481+00:00",
+   "open": 1,
    "by_type": {
     "market_tables": {
-     "tasks": 3,
-     "items": 102
+     "tasks": 4,
+     "items": 129
     },
     "ads_page": {
      "tasks": 2,
      "items": 225
     }
    },
-   "done_24h": 5,
-   "done_7d": 5,
+   "done_24h": 6,
+   "done_7d": 6,
    "first": "2026-12-06T04:15:20.622409+00:00",
    "limits": {
-    "at": "2026-12-06T16:25:09.115785+00:00",
+    "at": "2026-12-06T16:25:21.700134+00:00",
     "five_hour": {
      "used_pct": 43.0,
      "resets_at": "2026-12-06T21:10:00+00:00"
@@ -311,7 +311,7 @@
     "priced_items": 457,
     "dun_pages": 10,
     "dun_lines": 15125,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -490,7 +490,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 38,
+    "issues_complete": 27,
     "market_reports": 69,
     "quotes": 763
    },
@@ -525,7 +525,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 16,
+    "issues_complete": 22,
     "market_reports": 50,
     "quotes": 593
    },
@@ -971,13 +971,6 @@
    "stale": false
   },
   {
-   "task_id": "MT_sn84026837_18720725e1",
-   "type": "market_tables",
-   "who": "Tyler Brainard",
-   "claimed_at": "2026-12-06T16:21:02.975220+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026836_18720213e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -986,6 +979,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "MT_sn84026837_18720725e1",
+   "type": "market_tables",
+   "who": "Tyler Brainard",
+   "claimed_at": "2026-12-06T16:21:02.975220+00:00",
+   "done_at": "2026-12-06T16:25:19.770481+00:00",
+   "items": 27,
+   "tokens": 302884,
+   "usage": "",
+   "notes": "budget: 5 tasks; model claude-opus-5-5 medium; general-purpose workers (scan-worker type not loaded at start); usage meter not reported; p4 securities fractions blurred, 1 null; 'Sale of Money' recorded as borderline money report"
+  },
   {
    "task_id": "MT_sn84020594_18720914e1",
    "type": "market_tables",
@@ -1524,17 +1528,6 @@
    "tokens": 128805,
    "usage": "",
    "notes": "4 reports. p4: U.S. 81 6's '11? 1/4' and Reading R.R. '?7-' have unclear digits (numbers null); gold premium 110 3/4 and 5-20s 1868 112 1/2 marked partly legible. p3 hides ad recorded with note 'also an ad'. Usage meter not read."
-  },
-  {
-   "task_id": "MT_sn84020594_18720119e1",
-   "type": "market_tables",
-   "who": "David Gringras",
-   "claimed_at": "2026-12-06T06:39:54.713167+00:00",
-   "done_at": "2026-12-06T06:46:02.785645+00:00",
-   "items": 29,
-   "tokens": 136975,
-   "usage": "",
-   "notes": "4 reports. p4 R. R. Robinson & Co. Wilmington stocks/gold table blurry: 7 bond fractions '?' with null numbers; Union Pacifics line has no price printed, so no row. p3 P. Worrall hides ad recorded as market table with note 'also an ad' (November prices); Fat price fraction unclear. p1 Philadelphia wheat 'amber 65 white 70@75' recorded as printed, money_unit other with note. p1 Business and Trade R"
   }
  ],
  "released": [
