@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:35:03.858080+00:00",
+ "generated": "2026-12-06T03:35:23.248363+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 2917,
    "held": 0,
    "pilot": 0,
-   "claimed": 5,
+   "claimed": 4,
    "stale": 0,
-   "done": 22
+   "done": 23
   }
  },
  "issues": {
   "issues": 10,
-  "pages": 44,
+  "pages": 46,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -139,10 +139,10 @@
    "who": "Noah Collins",
    "units": {
     "issues_touched": 4,
-    "pages": 8,
-    "ads": 150,
-    "items": 395,
-    "priced_items": 140,
+    "pages": 9,
+    "ads": 160,
+    "items": 414,
+    "priced_items": 149,
     "dun_pages": 0,
     "dun_lines": 0,
     "issues_complete": 0,
@@ -151,18 +151,18 @@
    },
    "checked": "2026-12-06T03:25:46.907652+00:00",
    "calib": [],
-   "done": 4,
-   "items": 150,
-   "last": "2026-12-06T03:32:54.034844+00:00",
-   "open": 1,
+   "done": 5,
+   "items": 160,
+   "last": "2026-12-06T03:35:22.902787+00:00",
+   "open": 0,
    "by_type": {
     "ads_page": {
-     "tasks": 4,
-     "items": 150
+     "tasks": 5,
+     "items": 160
     }
    },
-   "done_24h": 4,
-   "done_7d": 4,
+   "done_24h": 5,
+   "done_7d": 5,
    "first": "2026-12-06T03:08:56.281819+00:00"
   },
   {
@@ -669,13 +669,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn85042354_19100401e1_p09",
-   "type": "ads_page",
-   "who": "Noah Collins",
-   "claimed_at": "2026-12-06T03:32:54.034844+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn85042354_19100701e1_p01_R",
    "type": "ads_page",
    "who": "David Gringras",
@@ -698,6 +691,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn85042354_19100401e1_p09",
+   "type": "ads_page",
+   "who": "Noah Collins",
+   "claimed_at": "2026-12-06T03:32:54.034844+00:00",
+   "done_at": "2026-12-06T03:35:22.902787+00:00",
+   "items": 10,
+   "tokens": 272085,
+   "usage": "",
+   "notes": "budget: until 5-hour session limit; model Claude Opus 5.5 (claude-opus-5-5), workers medium effort, one per page; usage meter not reported by collaborator. Issue has 16 pages; task covered 9-10. s09: 0 ads - all-editorial women's feature page ('What Every Woman Should be Glad to Know'), all 12 tiles swept, no paid notices found; worth an owner spot check. s10: 10 ads (9 display, 1 card); a005 is t"
+  },
   {
    "task_id": "AP_sn85042354_19100101e1_p01",
    "type": "ads_page",
@@ -1236,17 +1240,6 @@
    "tokens": null,
    "usage": "",
    "notes": "25 ads, 395 items (257 priced), 2 rates; all crops fetched. Interpretations: (1) Rexall one-cent sale (p140) and similar '30c X, 2 for 31c' lines -> two items each (single regular price qty 1, pair price qty 2). (2) One price covering a list of variants (whiskey keg prices for 15 liquors; shirt range for 4 fabrics) -> price recorded once, variants as unpriced items. (3) W. P. Derrick ad quotes pri"
-  },
-  {
-   "task_id": "ADP008",
-   "type": "ads_transcribe",
-   "who": "Claude pilot E",
-   "claimed_at": "2026-12-05T17:46:29.788817+00:00",
-   "done_at": "2026-12-05T17:55:21.573000+00:00",
-   "items": 25,
-   "tokens": null,
-   "usage": "",
-   "notes": "25 ads, 202 items (130 priced), 1 rate. Fetch failed (HTTP 404 on all batch versions): sn83045081_19050326_e1_p772_000, recorded legible=no. Multi-ad boxes: p244_000 (Kingstree cooperative sale page, ~9 ads, right side cut by damaged page edge, bottom cut), p67_006 (3 ads, bank ad cut at bottom), p543_002 (most of a page: 11 ads plus fiction columns, 69 items). Interpretations: unit 'each' when un"
   }
  ],
  "released": [
