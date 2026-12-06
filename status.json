@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:55:27.606256+00:00",
+ "generated": "2026-12-06T04:56:39.211882+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -21,14 +21,14 @@
    "ready": 9218403,
    "held": 0,
    "pilot": 0,
-   "claimed": 11,
+   "claimed": 10,
    "stale": 0,
-   "done": 72
+   "done": 73
   }
  },
  "issues": {
-  "issues": 30,
-  "pages": 142,
+  "issues": 31,
+  "pages": 144,
   "counted_types": [
    "ads_page",
    "market_tables"
@@ -149,7 +149,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -179,7 +179,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -209,7 +209,7 @@
     "priced_items": 411,
     "dun_pages": 4,
     "dun_lines": 5921,
-    "issues_complete": 4,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,7 +277,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -343,7 +343,7 @@
     "priced_items": 1352,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -366,31 +366,31 @@
   {
    "who": "Nathan Nguyen",
    "units": {
-    "issues_touched": 9,
-    "pages": 21,
-    "ads": 832,
-    "items": 2889,
-    "priced_items": 718,
+    "issues_touched": 10,
+    "pages": 23,
+    "ads": 930,
+    "items": 3345,
+    "priced_items": 813,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
    "checked": "2026-12-06T04:33:45.949424+00:00",
    "calib": [],
-   "done": 11,
-   "items": 832,
-   "last": "2026-12-06T04:55:27.215629+00:00",
-   "open": 4,
+   "done": 12,
+   "items": 930,
+   "last": "2026-12-06T04:56:38.789479+00:00",
+   "open": 3,
    "by_type": {
     "ads_page": {
-     "tasks": 11,
-     "items": 832
+     "tasks": 12,
+     "items": 930
     }
    },
-   "done_24h": 11,
-   "done_7d": 11,
+   "done_24h": 12,
+   "done_7d": 12,
    "first": "2026-12-06T03:15:29.874433+00:00"
   },
   {
@@ -710,13 +710,6 @@
    "stale": false
   },
   {
-   "task_id": "AP_sn84026836_18720312e1_p03",
-   "type": "ads_page",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-06T04:46:20.492422+00:00",
-   "stale": false
-  },
-  {
    "task_id": "AP_sn84026822_18701124e1_p01",
    "type": "ads_page",
    "who": "Nathan Nguyen",
@@ -781,6 +774,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "AP_sn84026836_18720312e1_p03",
+   "type": "ads_page",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-06T04:46:20.492422+00:00",
+   "done_at": "2026-12-06T04:56:38.789479+00:00",
+   "items": 98,
+   "tokens": 448093,
+   "usage": "",
+   "notes": "budget: daily limit 20 (unattended scheduled run). Model claude-opus-5-5. Each page done by 2 parallel workers split by column number (8 cols: L 1-4, R 5-8), merged/renumbered by coordinator; column counts match. Validator 0 errors, 2 warnings ($12 80=1280; 1 no-item filler). p3: McLear & Son securities quote table recorded as possible sponsored notice; Smith & Breen and Price & Philips market rep"
+  },
   {
    "task_id": "AP_sn84026837_18720403e1_p03",
    "type": "ads_page",
@@ -1319,17 +1323,6 @@
    "tokens": 330599,
    "usage": "",
    "notes": "model: Claude Opus 5.5, medium effort (coordinator + 2 workers). budget: until session limit. usage meter not read. Issue has 16 pages on loc.gov (params 18). s07 (printed p7): 6 ads; misprinted Mayer prices '$11 98'/'$12-98' read as 11.98/12.98; Mayer six departments in one border recorded as one ad; col 7 count mismatch from sweep-found house plug. s08 (printed p8): 3 ads; Stidham prices lack $ "
-  },
-  {
-   "task_id": "AP_sn85042354_19100401e1_p09",
-   "type": "ads_page",
-   "who": "Noah Collins",
-   "claimed_at": "2026-12-06T03:32:54.034844+00:00",
-   "done_at": "2026-12-06T03:35:22.902787+00:00",
-   "items": 10,
-   "tokens": 272085,
-   "usage": "",
-   "notes": "budget: until 5-hour session limit; model Claude Opus 5.5 (claude-opus-5-5), workers medium effort, one per page; usage meter not reported by collaborator. Issue has 16 pages; task covered 9-10. s09: 0 ads - all-editorial women's feature page ('What Every Woman Should be Glad to Know'), all 12 tiles swept, no paid notices found; worth an owner spot check. s10: 10 ads (9 display, 1 card); a005 is t"
   }
  ],
  "released": [
