@@ -915,3 +915,23 @@ Notes:
 - **Towns (after the battery).** The main session's town index (main 1441b9d8: OCR headings, alphabetical check, each row gets the last
   heading above it) gets 271/271 towns on the gold page. With it, workers' town errors stop mattering, and T1 (both sides per worker,
   −10%, ratings 100%) deserves 2–3 more runs.
+
+## 28. Dun: one worker per spread, replicated (2026-12-06)
+
+The owner asked for more runs of T1 (both page sides in one worker). Images 299 and 301 (Jan 1910 Iowa) were each read by one worker
+for all 30 crops (arm A) and by two per-side workers (arm B), all launched together (warm cache), the queue's brief, Opus low effort.
+Outputs: `output/efficiency_test/dun_spread_replicates/`.
+
+| Image | A: one worker, 30 crops | B: two workers, 15 crops each | Saving |
+|---|---|---|---|
+| 300 (T1) | $2.16 | $2.40 | 10% |
+| 299 | $2.15 | $1.23 + $1.23 = $2.46 | 13% |
+| 301 | $2.14 | $1.21 + $1.26 = $2.47 | 13% |
+
+- **Ratings.** Firm lines aligned by name (`scripts/efficiency/dun_arm_compare.py`), with the finished queue transcription as a third
+  reading: image 299, 1,495 paired lines, 0 rating disagreements; image 301, 1,555 paired lines, 1 disagreement, where B was wrong
+  (a faint rating B read as credit 1; A and the queue read none). On the gold page (T1) A scored 100% on capital and credit.
+- **Lines.** Line counts match on all but three crops, and those differ only by an overlap line at a segment edge (removed by build_rows).
+- **Towns.** Both arms make town errors under city bands on image 299 (A: 2, B: 3, all caught by build_rows's town check). Towns are
+  better taken from the main session's town index in any case.
+- **Verdict: adopt.** About 12% cheaper with the same accuracy. The cost spread is tight (A: $2.14–2.16 over three runs).
