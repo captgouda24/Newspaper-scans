@@ -10,7 +10,7 @@ Generated 2026-12-06 23:52 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2353911 | 0 | 0 | 16 | 0 | 26 |
+| market_local | 2353911 | 0 | 0 | 15 | 0 | 27 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 16 | 25 | 24541 | 0 min ago | 0% | 52% | 2026-12-08 19:00 | 0 min ago |
+| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 15 | 26 | 24541 | 0 min ago | 0% | 52% | 2026-12-08 19:00 | 0 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 19 min ago |  | 86% | 2026-12-11 14:00 | 19 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 2.7 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 2.7 h ago | 35% | 85% | 2026-12-07 11:00 | 2.7 h ago |
@@ -50,19 +50,18 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn87076794_18700114e1 | market_local | Ame | 2026-12-06 23:07 | 45 min |
-| ML_sn84027239_18700112e1 | market_local | Ame | 2026-12-06 23:07 | 45 min |
+| ML_sn87076794_18700114e1 | market_local | Ame | 2026-12-06 23:07 | 46 min |
+| ML_sn84027239_18700112e1 | market_local | Ame | 2026-12-06 23:07 | 46 min |
 | ML_sn84024207_18700414e1 | market_local | Ame | 2026-12-06 23:07 | 46 min |
 | ML_sn85038115_18700412e1 | market_local | Ame | 2026-12-06 23:07 | 46 min |
 | ML_sn84028490_18700112e1 | market_local | Ame | 2026-12-06 23:07 | 46 min |
-| ML_sn83025161_18700114e1 | market_local | Ame | 2026-12-06 23:07 | 46 min |
 | ML_sn82015486_18700414e1 | market_local | Ame | 2026-12-06 23:06 | 46 min |
 | ML_sn83035174_18700413e1 | market_local | Ame | 2026-12-06 23:06 | 46 min |
 | ML_sn84024207_18700113e1 | market_local | Ame | 2026-12-06 23:06 | 46 min |
 | ML_sn84027329_18700113e1 | market_local | Ame | 2026-12-06 23:06 | 46 min |
 | ML_sn84028385_18700112e1 | market_local | Ame | 2026-12-06 23:06 | 46 min |
-| ML_sn85038121_18700120e1 | market_local | Ame | 2026-12-06 23:06 | 46 min |
-| ML_sn85038229_18700114e1 | market_local | Ame | 2026-12-06 23:06 | 46 min |
+| ML_sn85038121_18700120e1 | market_local | Ame | 2026-12-06 23:06 | 47 min |
+| ML_sn85038229_18700114e1 | market_local | Ame | 2026-12-06 23:06 | 47 min |
 | ML_sn85026309_18700112e1 | market_local | Ame | 2026-12-06 23:06 | 47 min |
 | ML_sn84027352_18700113e1 | market_local | Ame | 2026-12-06 23:06 | 47 min |
 | ML_sn82016419_18700114e1 | market_local | Ame | 2026-12-06 23:06 | 47 min |
@@ -75,12 +74,13 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 19.2 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 19.2 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 19.2 h |
-| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 19.2 h |
+| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 19.3 h |
 
 ## Recently finished (latest 25)
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn83025161_18700114e1 | market_local | Ame | 2026-12-06 23:52 | 46 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; dry goods ad only, no market; usage 49%->53% (batch of 17 read issues) |
 | ML_sn84027239_18700413e1 | market_local | Ame | 2026-12-06 23:52 | 46 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; store ad only, no market; usage 49%->53% (batch of 17 read issues) |
 | ML_sn84027398_18700714e1 | market_local | Claude (owner session) | 2026-12-06 23:33 | 2 min |  | 0 regions: nothing to read (feeder); owner live test of feeder |
 | ML_sn83035083_18700714e1 | market_local | Claude (owner session) | 2026-12-06 23:33 | 2 min |  | 0 regions: nothing to read (feeder); owner live test of feeder |
@@ -105,7 +105,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038145_18700113e1 | market_local | Claude (owner session) | 2026-12-06 22:55 | 1 min |  | 0 regions: nothing to read (prelocate_batch); test of prelocate_batch |
 | ML_sn85038222_18700113e1 | market_local | Ame | 2026-12-06 22:46 | 6 min | 49% → 49% | 2 regions p2-3: McArthur Market p3 (30 rows); p2 store ad skipped; model: Opus 5.5 (claude-opus-5-5), scan-worker; budget: 3 tasks this s... |
 | ML_sn84027186_18700114e1 | market_local | Ame | 2026-12-06 22:46 | 6 min | 49% → 49% | 3 regions p1-2: retail/coal ads, tax valuation schedule, Poor Farm accounts; no market report; model: Opus 5.5 (claude-opus-5-5), scan-wo... |
-| ML_sn84027183_18700113e1 | market_local | Ame | 2026-12-06 22:46 | 5 min | 49% → 49% | 2 regions p2, both store ads, no market report; model: Opus 5.5 (claude-opus-5-5), scan-worker; budget: 3 tasks this session; batch of 3 ... |
 
 ## Recently released (latest 10)
 
