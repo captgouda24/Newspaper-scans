@@ -1,0 +1,97 @@
+{
+ "schema": "ads_page/v2",
+ "page_id": "sn84026822_18700609_e1_s03",
+ "ad_id": "sn84026822_18700609_e1_s03_a026",
+ "lccn": "sn84026822",
+ "pub_date": "1870-06-09",
+ "page_seq": 3,
+ "bbox": [
+  0.59,
+  0.75,
+  0.703,
+  0.861
+ ],
+ "columns": [
+  6,
+  6
+ ],
+ "format": "display",
+ "section_heading": "Steamboat Lines.",
+ "full_text": "STEAMER SAMUEL M. FELTON,\n[cut: a steamboat]\nFOR PHILADELPHIA at 6.50 A. M., and 12.50 P. M.\nThe rates of fare by this splendid Steamer are as follows:—\nTO PHILADELPHIA—15 Cents.\nEXCURSION TICKETS—25 Cents.\nTO CHESTER OR HOOK—10 Cents.\nReturn tickets good on the P., W. & B. R. R. are sold on the Felton to Wilmington for 60 cents.\nThe Felton leaves Chestnut St. Wharf, Philadelphia, at 10 A. M., and 3.50 P. M. apstf",
+ "found_in": "overview",
+ "legible": "yes",
+ "cut_off": false,
+ "ad_kind": "transport_travel",
+ "contains_market_table": false,
+ "has_prices": false,
+ "advertiser": {
+  "name": "Steamer Samuel M. Felton",
+  "address_text": "Chestnut St. Wharf, Philadelphia",
+  "town": null,
+  "state": null,
+  "branch_or_chain": false,
+  "phone_text": null
+ },
+ "sale_dates_text": null,
+ "items": [],
+ "rates": [
+  {
+   "text": "TO PHILADELPHIA—15 Cents",
+   "mode": "steamboat",
+   "kind": "passenger",
+   "origin": "Wilmington",
+   "destination": "Philadelphia",
+   "commodity": null,
+   "rate_text": "15 Cents",
+   "rate_cents": 15,
+   "unit": "per_trip",
+   "round_trip": false,
+   "valid_text": null
+  },
+  {
+   "text": "EXCURSION TICKETS—25 Cents",
+   "mode": "steamboat",
+   "kind": "passenger",
+   "origin": "Wilmington",
+   "destination": "Philadelphia",
+   "commodity": null,
+   "rate_text": "25 Cents",
+   "rate_cents": 25,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": null
+  },
+  {
+   "text": "TO CHESTER OR HOOK—10 Cents",
+   "mode": "steamboat",
+   "kind": "passenger",
+   "origin": "Wilmington",
+   "destination": "Chester or Hook",
+   "commodity": null,
+   "rate_text": "10 Cents",
+   "rate_cents": 10,
+   "unit": "per_trip",
+   "round_trip": false,
+   "valid_text": null
+  },
+  {
+   "text": "Return tickets good on the P., W. & B. R. R. ... for 60 cents",
+   "mode": "steamboat",
+   "kind": "passenger",
+   "origin": "Philadelphia",
+   "destination": "Wilmington",
+   "commodity": null,
+   "rate_text": "60 cents",
+   "rate_cents": 60,
+   "unit": "per_trip",
+   "round_trip": true,
+   "valid_text": "Return tickets good on the P., W. & B. R. R."
+  }
+ ],
+ "notes": "Origin Wilmington inferred from context of paper only for rates; not printed explicitly.",
+ "transcriber": {
+  "who": "Nathan Nguyen",
+  "model_note": "claude-opus-5-5 (worker subagent)",
+  "zoom_used": true
+ }
+}
