@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn87076843_18710120e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18710120_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.48,
+    0.109,
+    0.608,
+    0.283
+   ],
+   "ocr_hint": "Cash paid for .Grain and Product\nAngnst 1. 1870.\nTONTOCANY MILL.\nTbll Mill It now completed, and ready to do\nWith Promptness, and in a Satisfactory Manner.\nrtHE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.595,
+     0.635,
+     0.731,
+     0.959
+    ],
+    "ocr_hint": "FLOUR Family $5 $5.75\nWHEAT Red I.W & 1.1\nhad\nCORN Now 51 , 54\n0AT8-N0. 8 40 .48\nor\nRYE No. 1.... 88 .m KLOUR-XX 4.90 . 5.00\nWHEAT No. BUed l l !.!\nCORN Mixed 4",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
