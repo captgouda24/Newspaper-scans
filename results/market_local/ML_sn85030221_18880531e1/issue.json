@@ -1,0 +1,16 @@
+{
+  "schema": "market_local/v1",
+  "issue": "ML_sn85030221_18880531e1",
+  "pages_checked": [],
+  "reports": [],
+  "screen": {
+    "regions": 0,
+    "pages_without_ocr": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "notes": "Unable to inspect any pages: regions.json reports issue lookup failure for all four pages. Attempted page 1 overview fetch; loc.gov returned HTTP 503 through five retries and fetch ended with overview FAILED because the issue image could not be identified. No pages checked; empty reports does not establish absence of market reports."
+}
