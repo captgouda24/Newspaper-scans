@@ -1,0 +1,51 @@
+{
+ "issue": "ML_sn84022835_18740423e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.446,
+     0.559,
+     0.589,
+     0.715
+    ],
+    "ocr_hint": "Beeves 0 (a) 13\nHooct Dreufod 7 fS\nFlour Snperiino Wcntcrii 5 50 S 15\nWheat No. 2 Chicago 1 S3 r.c,\nRte Western and State 1 00 (a) 03\nCorn New Mixetl Western 83",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
