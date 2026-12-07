@@ -10,7 +10,7 @@ Generated 2026-12-07 19:20 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 284211 | 0 | 0 | 126 | 0 | 4752 |
+| market_local | 284211 | 0 | 0 | 125 | 0 | 4753 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -20,13 +20,13 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 15 | 293 | 4133 | 0 min ago | 25% | 42% | 2026-12-09 17:00 | 0 min ago |
+| Nathan Nguyen | 2026-12-07 17:34 |  | 3 | 185 | 5580 | 0 min ago | 19% | 29% | 2026-12-09 18:00 | 0 min ago |
 | Krutarth | 2026-12-07 18:32 |  | 4 | 205 | 5211 | 0 min ago |  |  |  |  |
-| Nathan Nguyen | 2026-12-07 17:34 |  | 4 | 184 | 5580 | 1 min ago | 19% | 29% | 2026-12-09 18:00 | 1 min ago |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 8 | 16 | 335 | 14 min ago |  |  |  | 14 min ago |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 18:42 |  | 0 | 1 | 31 | 35 min ago |  |  |  |  |
 | term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 39 min ago |  |  |  |  |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 23 | 2938 | 38916 | 75 min ago |  | 15% | 2026-12-14 02:01 | 75 min ago |
-| Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 2.1 h ago |  |  |  |  |
+| Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 2.2 h ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 4.6 h ago |  | 20% | 2026-12-12 09:58 | 4.6 h ago |
 | Lea | 2026-12-07 08:16 |  | 12 | 344 | 2875 | 5.4 h ago | 5% | 1% | 2026-12-12 05:00 | 16.2 h ago |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 40 | 100 | 13256 | 6.4 h ago | 3% | 85% | 2026-12-07 11:00 | 12.9 h ago |
@@ -81,16 +81,15 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038180_18730925e1 | market_local | Alexander | 2026-12-07 19:16 | 4 min |
 | ML_sn85038238_18700715e1 | market_local | Alexander | 2026-12-07 19:16 | 4 min |
 | ML_sn85025948_18720926e1_R | market_local | Nathan Nguyen | 2026-12-07 19:16 | 5 min |
-| ML_sn86079037_18710322e1_R | market_local | Nathan Nguyen | 2026-12-07 19:16 | 5 min |
 | ML_sn84024207_18700310e1_R | market_local | Nathan Nguyen | 2026-12-07 19:16 | 5 min |
 | ML_sn87076843_18700617e1 | market_local | Nathan Nguyen | 2026-12-07 19:16 | 5 min |
-| ML_sn92056106_18730529e1_R | market_local | Alexander | 2026-12-07 19:14 | 6 min |
+| ML_sn92056106_18730529e1_R | market_local | Alexander | 2026-12-07 19:14 | 7 min |
 | ML_sn87076794_18730417e1_R | market_local | Alexander | 2026-12-07 19:12 | 9 min |
 | ML_sn83035083_18731120e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 19:01 | 20 min |
-| ML_sn84027691_18731023e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 29 min |
-| ML_sn85038222_18730911e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 29 min |
-| ML_sn85026421_18730522e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 29 min |
-| ML_sn85034457_18700728e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 29 min |
+| ML_sn84027691_18731023e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 30 min |
+| ML_sn85038222_18730911e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 30 min |
+| ML_sn85026421_18730522e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 30 min |
+| ML_sn85034457_18700728e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 30 min |
 | ML_sn85026241_18730925e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:31 | 50 min |
 | ML_sn84038485_18730828e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:31 | 50 min |
 | ML_sn85025948_18730814e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:31 | 50 min |
@@ -205,6 +204,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
 | ML_sn92056106_18730717e1_R | market_local | Alexander | 2026-12-07 19:20 | 6 min |  | 2 regions; reader 2 min; width 15; feeder |
+| ML_sn86079037_18710322e1_R | market_local | Nathan Nguyen | 2026-12-07 19:20 | 4 min |  | 0 regions: nothing to read (prelocate_batch); unattended scheduled run; hand claim per routine prompt; model claude-opus-5-5 |
 | ML_sn92056106_18730918e1 | market_local | Krutarth | 2026-12-07 19:20 | 3 min |  | 3 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn85038180_18731023e1 | market_local | Krutarth | 2026-12-07 19:20 | 3 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn85034457_18731016e1 | market_local | Krutarth | 2026-12-07 19:20 | 2 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
@@ -228,7 +228,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027239_18700420e1 | market_local | Alexander | 2026-12-07 19:18 | 2 min |  | 0 regions: nothing to read (feeder) |
 | ML_sn92056106_18721219e1_R | market_local | Krutarth | 2026-12-07 19:18 | 5 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn86079037_18700914e1_R | market_local | Nathan Nguyen | 2026-12-07 19:18 | 3 min |  | 0 regions: nothing to read (prelocate_batch); unattended scheduled run; hand claim per routine prompt; model claude-opus-5-5 |
-| ML_sn87076843_18721115e1_R | market_local | Krutarth | 2026-12-07 19:18 | 5 min |  | 3 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 
 ## Recently released (latest 10)
 
