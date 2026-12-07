@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T01:45:38.222857+00:00",
+ "generated": "2026-12-07T01:45:43.059312+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 2046038,
+   "ready": 2046039,
    "held": 0,
    "pilot": 0,
-   "claimed": 71,
+   "claimed": 70,
    "stale": 0,
    "done": 277
   },
@@ -84,15 +84,15 @@
   "papers_with_local": 46
  },
  "activity": {
-  "generated": "2026-12-07T01:45:38.968588+00:00",
+  "generated": "2026-12-07T01:45:43.782517+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "AJAYDAS DEVADAS",
     "status": "working",
-    "open": 4,
+    "open": 3,
     "open_by_type": {
-     "market_local": 4
+     "market_local": 3
     },
     "oldest_claim": "2026-12-07T01:28:42.635598+00:00",
     "last": "2026-12-07T01:44:26.018572+00:00",
@@ -683,7 +683,7 @@
    "done": 72,
    "items": 1550,
    "last": "2026-12-07T01:44:26.018572+00:00",
-   "open": 4,
+   "open": 3,
    "by_type": {
     "market_local": {
      "tasks": 72,
@@ -715,7 +715,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -906,7 +906,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1054,7 +1054,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1282,7 +1282,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 30,
+    "issues_complete": 38,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1317,7 +1317,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 91,
+    "issues_complete": 87,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1779,13 +1779,6 @@
    "type": "market_local",
    "who": "Ame",
    "claimed_at": "2026-12-07T01:23:10.658568+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn88078580_18741128e1",
-   "type": "market_local",
-   "who": "AJAYDAS DEVADAS",
-   "claimed_at": "2026-12-07T01:30:03.034670+00:00",
    "stale": false
   },
   {
@@ -2854,6 +2847,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-07T01:45:42.423096+00:00",
+   "task_id": "ML_sn88078580_18741128e1",
+   "who": "AJAYDAS DEVADAS",
+   "why": "unread at session end (feeder stop / lost release); releasing for others"
+  },
+  {
    "at": "2026-12-07T01:45:37.643566+00:00",
    "task_id": "ML_sn87076843_18790829e1",
    "who": "AJAYDAS DEVADAS",
@@ -2904,12 +2903,6 @@
   {
    "at": "2026-12-07T01:44:59.729247+00:00",
    "task_id": "ML_sn84029838_18780831e1",
-   "who": "AJAYDAS DEVADAS",
-   "why": "unread at session end (feeder stop / lost release); releasing for others"
-  },
-  {
-   "at": "2026-12-07T01:44:55.105974+00:00",
-   "task_id": "ML_sn84028194_18781228e1",
    "who": "AJAYDAS DEVADAS",
    "why": "unread at session end (feeder stop / lost release); releasing for others"
   }
