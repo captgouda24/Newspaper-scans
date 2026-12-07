@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn85038158_18741217e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18741217_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.533,
+    0.103,
+    0.654,
+    0.523
+   ],
+   "ocr_hint": "Dealer are paying the following prices for the\nYsnons articles naniea :\nWheat. Red. bnshel, new a 1 on\nCorn,... - tfa 60\nOats, a 45\nTimothy seed, Dosnei a 1 TS\n",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.652,
+     0.51,
+     0.771,
+     0.895
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nBeeves 12J4 12\nHogs dressed.. i'A &\nCotton 14 UK\nFloub Superline Western, 4 10 (a) 4 60\nWheat No. 2, Chicago 1 09 1 10\nNo. 2, Milwaukee, ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
