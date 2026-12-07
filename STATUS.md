@@ -25,14 +25,14 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 14 min ago |  |  |  |  |
 | Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 11 | 90 | 25821 | 16 min ago | 41% | 58% | 2026-12-08 19:00 | 16 min ago |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 36 min ago |  | 86% | 2026-12-11 14:00 | 36 min ago |
-| Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 59 min ago | 18% | 18% | 2026-12-11 16:00 | 59 min ago |
+| Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 60 min ago | 18% | 18% | 2026-12-11 16:00 | 60 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 96 min ago |  | 86% | 2026-12-11 14:00 | 96 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 4.0 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 4.0 h ago | 35% | 85% | 2026-12-07 11:00 | 4.0 h ago |
 | Nathan Nguyen | 2026-12-07 00:33 |  | 0 | 100 | 4631 | 6.0 h ago | 81% | 24% | 2026-12-09 18:00 | 6.0 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 16.7 h ago |  | 99% | 2026-12-09 20:00 | 16.7 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 18.1 h ago |  |  |  |  |
-| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 18.5 h ago |  |  |  |  |
+| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 18.6 h ago |  |  |  |  |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 18.7 h ago |  |  |  |  |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 20.4 h ago |  |  |  |  |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 21.0 h ago |  |  |  |  |
@@ -43,7 +43,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot E |  |  | 0 | 4 | 100 | 30.8 h ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 30.8 h ago |  |  |  |  |
 | Claude pilot G |  |  | 0 | 2 | 50 | 30.8 h ago |  |  |  |  |
-| Claude pilot J |  |  | 0 | 1 | 25 | 30.8 h ago |  |  |  |  |
+| Claude pilot J |  |  | 0 | 1 | 25 | 30.9 h ago |  |  |  |  |
 | Claude pilot I |  |  | 0 | 1 | 25 | 30.9 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 31.0 h ago |  |  |  |  |
 | Claude pilot F |  |  | 0 | 2 | 50 | 31.1 h ago |  |  |  |  |
