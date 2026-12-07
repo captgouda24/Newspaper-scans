@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-07 00:56 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-07 00:57 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -10,7 +10,7 @@ Generated 2026-12-07 00:56 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046246 | 0 | 0 | 16 | 0 | 107 |
+| market_local | 2046247 | 0 | 0 | 15 | 0 | 108 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,13 +19,13 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 5 | 0 | 0 | 0 min ago |  |  |  |  |
-| Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 0 min ago |  |  |  |  |
-| Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 11 | 90 | 25821 | 2 min ago | 41% | 58% | 2026-12-08 19:00 | 2 min ago |
-| Solo Test (Claude) |  |  | 0 | 1 | 0 | 22 min ago |  | 86% | 2026-12-11 14:00 | 22 min ago |
-| Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 46 min ago | 18% | 18% | 2026-12-11 16:00 | 46 min ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 82 min ago |  | 86% | 2026-12-11 14:00 | 82 min ago |
-| Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 3.7 h ago |  |  |  |  |
+| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 4 | 1 | 0 | 0 min ago |  |  |  |  |
+| Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 1 min ago |  |  |  |  |
+| Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 11 | 90 | 25821 | 3 min ago | 41% | 58% | 2026-12-08 19:00 | 3 min ago |
+| Solo Test (Claude) |  |  | 0 | 1 | 0 | 23 min ago |  | 86% | 2026-12-11 14:00 | 23 min ago |
+| Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 47 min ago | 18% | 18% | 2026-12-11 16:00 | 47 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 83 min ago |  | 86% | 2026-12-11 14:00 | 83 min ago |
+| Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 3.8 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 3.8 h ago | 35% | 85% | 2026-12-07 11:00 | 3.8 h ago |
 | Nathan Nguyen | 2026-12-07 00:33 |  | 0 | 100 | 4631 | 5.8 h ago | 81% | 24% | 2026-12-09 18:00 | 5.8 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 16.5 h ago |  | 99% | 2026-12-09 20:00 | 16.5 h ago |
@@ -53,22 +53,21 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn87076794_18711130e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:56 | 0 min |
-| ML_sn85038158_18711130e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:56 | 0 min |
-| ML_sn85026241_18711130e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:56 | 0 min |
-| ML_sn84020109_18711130e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:56 | 0 min |
-| ML_sn84028193_18710826e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:56 | 0 min |
-| ML_sn82016419_18700715e1 | market_local | Ame | 2026-12-07 00:50 | 5 min |
-| ML_sn84027670_18711130e1 | market_local | Ame | 2026-12-07 00:50 | 6 min |
-| ML_sn84027329_18711130e1 | market_local | Ame | 2026-12-07 00:50 | 6 min |
-| ML_sn85038115_18711128e1 | market_local | Ame | 2026-12-07 00:50 | 6 min |
-| ML_sn87075000_18711117e1 | market_local | Ame | 2026-12-07 00:50 | 6 min |
-| ML_sn87058333_18710525e1_R | market_local | Ame | 2026-12-07 00:50 | 6 min |
-| ML_sn84027352_18710525e1 | market_local | Ame | 2026-12-07 00:50 | 6 min |
-| ML_sn85025947_18710105e1 | market_local | Ame | 2026-12-07 00:50 | 6 min |
-| ML_sn83025161_18700527e1 | market_local | Ame | 2026-12-07 00:50 | 6 min |
-| ML_sn85026309_18700713e1 | market_local | Ame | 2026-12-07 00:50 | 6 min |
-| ML_sn84027239_18700518e1 | market_local | Ame | 2026-12-07 00:50 | 6 min |
+| ML_sn87076794_18711130e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:56 | 1 min |
+| ML_sn85038158_18711130e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:56 | 1 min |
+| ML_sn85026241_18711130e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:56 | 1 min |
+| ML_sn84020109_18711130e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:56 | 1 min |
+| ML_sn82016419_18700715e1 | market_local | Ame | 2026-12-07 00:50 | 6 min |
+| ML_sn84027670_18711130e1 | market_local | Ame | 2026-12-07 00:50 | 7 min |
+| ML_sn84027329_18711130e1 | market_local | Ame | 2026-12-07 00:50 | 7 min |
+| ML_sn85038115_18711128e1 | market_local | Ame | 2026-12-07 00:50 | 7 min |
+| ML_sn87075000_18711117e1 | market_local | Ame | 2026-12-07 00:50 | 7 min |
+| ML_sn87058333_18710525e1_R | market_local | Ame | 2026-12-07 00:50 | 7 min |
+| ML_sn84027352_18710525e1 | market_local | Ame | 2026-12-07 00:50 | 7 min |
+| ML_sn85025947_18710105e1 | market_local | Ame | 2026-12-07 00:50 | 7 min |
+| ML_sn83025161_18700527e1 | market_local | Ame | 2026-12-07 00:50 | 7 min |
+| ML_sn85026309_18700713e1 | market_local | Ame | 2026-12-07 00:50 | 7 min |
+| ML_sn84027239_18700518e1 | market_local | Ame | 2026-12-07 00:50 | 7 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.8 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.8 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.8 h |
@@ -84,6 +83,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn84028193_18710826e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:57 | 1 min |  | 0 regions: nothing to read (prelocate_batch); budget until queue empty or usage low; no schedules; GPT-6.1 Sol medium Codex workers; usag... |
 | ML_sn88077697_18710817e1 | market_local | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:55 | 9 min |  | 0 regions; all pages had OCR; budget until queue empty or usage low; no schedules; no model image reading needed; repeat save schedules c... |
 | ML_sn85038115_18700118e1 | market_local | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:54 | 8 min |  | budget: until queue empty or usage low; no schedules; GPT-6.2 Astra ultra Codex worker; reader tokens and usage meter unavailable (tokens... |
 | ML_sn84028385_18700413e1 | market_local | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:54 | 8 min |  | budget: until queue empty or usage low; no schedules; GPT-6.2 Astra ultra Codex worker; reader tokens and usage meter unavailable (tokens... |
@@ -108,7 +108,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn87075001_18701125e1 | market_local | Ame | 2026-12-07 00:46 | 2 min |  | budget: weekly cap 80%, usage 57% at start; 0 local, 5 distant (NY, Chicago, Cincinnati, St Louis, Milwaukee p4); p3 says only 'No change... |
 | ML_sn84028490_18710525e1 | market_local | Ame | 2026-12-07 00:46 | 2 min |  | budget: weekly cap 80%, usage 57% at start; reader token count not reported to coordinator (0 recorded); 'Street Market.' p3 names no tow... |
 | ML_sn84027239_18700727e1 | market_local | Ame | 2026-12-07 00:45 | 1 min | 57% → 80% | 0 regions: nothing to read (prelocate_batch); budget: weekly usage 57%->80% cap; usage 57% at start |
-| ML_sn85038238_18701104e1 | market_local | Ame | 2026-12-07 00:39 | 3 min | 55% → 56.0% | usage 55%->56.0% (weekly); 1 local reports, 23 local price rows, 0 distant reports. Opus, scan-worker. |
 
 ## Recently released (latest 10)
 
