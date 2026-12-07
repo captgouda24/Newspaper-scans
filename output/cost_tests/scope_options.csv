@@ -1,0 +1,7 @@
+option,issues_kept,expected_reads_kept,model_reads_kept,towns_kept,papers_kept,sample_issues_kept,issues_removed,issues_removed_pct,expected_removed,expected_removed_pct,model_reads_removed,towns_lost,papers_lost
+baseline,2046362,1825240,1211920,1394,2872,24216,0,0.0,0,0.0,0,0,0
+stop at 1900 (keep <=1900),868200,774755,514421,966,1775,11107,1178162,57.6,1050485,57.6,697499,428,1097
+stop at 1915 (keep <=1915),1680221,1498689,995097,1329,2630,19333,366141,17.9,326551,17.9,216823,65,242
+drop dailies,1161791,1037224,688695,1385,2800,20714,884571,43.2,788016,43.2,523225,9,72
+drop dailies where same-town weekly exists (same year),1771970,1580790,1049611,1394,2860,23047,274392,13.4,244450,13.4,162309,0,12
+stop at 1915 + drop dailies with same-town weekly,1441265,1285813,853752,1329,2615,18362,605097,29.6,539427,29.6,358168,65,257
