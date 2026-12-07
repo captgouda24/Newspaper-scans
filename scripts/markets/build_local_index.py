@@ -49,16 +49,27 @@ def main():
     ap.add_argument("--years", default="1870-1922")
     ap.add_argument("--titles", default=None, help="ca_titles.csv (lccn,state,...) for --states-first")
     ap.add_argument("--states-first", default="")
+    ap.add_argument("--exclude-cities", default=None,
+                    help="CSV (state,city,...,exclude): papers published in these cities are left out, because their "
+                         "market reports are the city's own market, which published price series already cover")
     a = ap.parse_args()
     y0, y1 = map(int, a.years.split("-"))
     first = {x.strip() for x in a.states_first.split(",") if x.strip()}
-    state = {r["lccn"]: r["state"] for r in csv.DictReader(open(a.titles))} if a.titles else {}
+    titles = list(csv.DictReader(open(a.titles))) if a.titles else []
+    state = {r["lccn"]: r["state"] for r in titles}
+    drop = set()
+    if a.exclude_cities:
+        ex = {(r["state"], r["city"].strip().lower()) for r in csv.DictReader(open(a.exclude_cities)) if r.get("exclude") == "1"}
+        drop = {r["lccn"] for r in titles if any((r["state"], c.strip()) in ex for c in r["city"].lower().split(";"))}
     with gzip.open(a.inp, "rt") as fh:
         hdr = fh.readline().rstrip("\n").split("\t")
-        rows = []
+        rows, dropped = [], collections.Counter()
         for l in fh:
             r = dict(zip(hdr, l.rstrip("\n").split("\t")))
             if y0 <= int(r["date"][:4]) <= y1:
+                if r["lccn"] in drop:
+                    dropped[r["lccn"]] += 1
+                    continue
                 rows.append(r)
     hdr = [h for h in hdr if h not in ("era", "screen", "era_rest")]
     eras = collections.defaultdict(list)
@@ -89,7 +100,7 @@ def main():
                 fh.write("\t".join(r[h] for h in cols) + "\n")
     n_scr = sum(r["screen"] == "1" for r in rows)
     g0 = [r for r in rows if grp(r) == 0]
-    summary = {"n_tasks": len(rows), "n_issues": len(rows), "n_pages": sum(int(r["n_pages"]) for r in rows),
+    summary = {"excluded_papers": len(dropped), "excluded_issues": sum(dropped.values()), "n_tasks": len(rows), "n_issues": len(rows), "n_pages": sum(int(r["n_pages"]) for r in rows),
                "n_papers": len({r["lccn"] for r in rows}), "n_eras": len(eras), "n_screen": n_scr,
                "first_group": {"states": sorted(first), "issues": len(g0), "papers": len({r["lccn"] for r in g0}),
                                "screen": sum(r["screen"] == "1" for r in g0)}}
