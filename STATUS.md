@@ -10,7 +10,7 @@ Generated 2026-12-07 20:03 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 283927 | 0 | 0 | 170 | 0 | 5015 |
+| market_local | 283927 | 0 | 0 | 169 | 0 | 5016 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,10 +19,10 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 23 | 385 | 5701 | 0 min ago | 8% | 46% | 2026-12-09 17:00 | 0 min ago |
 | Nathan Nguyen | 2026-12-07 17:34 |  | 5 | 233 | 5613 | 0 min ago | 26% | 30% | 2026-12-09 18:00 | 0 min ago |
 | Krutarth | 2026-12-07 18:32 |  | 28 | 321 | 7385 | 0 min ago |  |  |  |  |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:02 |  | 5 | 1 | 31 | 1 min ago |  |  |  |  |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 24 | 384 | 5656 | 1 min ago | 8% | 46% | 2026-12-09 17:00 | 2 min ago |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 13 | 23 | 567 | 3 min ago |  |  |  | 6 min ago |
 | term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 82 min ago |  |  |  |  |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 23 | 2938 | 38916 | 118 min ago |  | 15% | 2026-12-14 02:01 | 118 min ago |
@@ -109,7 +109,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn87076843_18740515e1 | market_local | Alexander | 2026-12-07 19:58 | 6 min |
 | ML_sn85038121_18740423e1 | market_local | Alexander | 2026-12-07 19:58 | 6 min |
 | ML_sn84020109_18740423e1 | market_local | Alexander | 2026-12-07 19:58 | 6 min |
-| ML_sn85038158_18740312e1 | market_local | Alexander | 2026-12-07 19:58 | 6 min |
 | ML_sn85032573_18740423e1 | market_local | Krutarth | 2026-12-07 19:56 | 7 min |
 | ML_sn87076843_18740417e1 | market_local | Krutarth | 2026-12-07 19:56 | 7 min |
 | ML_sn84027186_18740417e1 | market_local | Krutarth | 2026-12-07 19:56 | 7 min |
@@ -248,6 +247,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn85038158_18740312e1 | market_local | Alexander | 2026-12-07 20:03 | 6 min |  | 1 regions; reader 1 min; width 1; feeder |
 | ML_sn84022835_18740129e1 | market_local | Nathan Nguyen | 2026-12-07 20:03 | 5 min |  | unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prel... |
 | ML_sn85026034_18740327e1 | market_local | Nathan Nguyen | 2026-12-07 20:03 | 4 min |  | unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prel... |
 | ML_sn82016419_18740515e1 | market_local | Nathan Nguyen | 2026-12-07 20:03 | 4 min |  | unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prel... |
@@ -272,7 +272,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn82016419_18740327e1 | market_local | Alexander | 2026-12-07 19:58 | 7 min |  | 3 regions; reader 0 min; width 1; feeder |
 | ML_sn84028490_18740416e1 | market_local | Nathan Nguyen | 2026-12-07 19:58 | 8 min |  | unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prel... |
 | ML_sn84020109_18740319e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 19:57 | 18 min |  | 2 regions; reader 4 min; width 1; feeder; Gemini 4 Neon (Medium), Antigravity lean-reader |
-| ML_sn92056106_18740326e1 | market_local | Nathan Nguyen | 2026-12-07 19:57 | 8 min |  | unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prel... |
 
 ## Recently released (latest 10)
 
