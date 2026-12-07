@@ -28,7 +28,7 @@ OVERVIEW_PX = 1600
 _last = [0.0]
 
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))  # appended: scripts/queue.py must not shadow Python's queue
 import loc_rate  # noqa: E402  shared per-machine limiter for all loc.gov requests (scripts/loc_rate.py)
 
 

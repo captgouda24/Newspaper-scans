@@ -147,6 +147,10 @@ def main():
             log("reached --until: stopping")
             shutdown()
             break
+        if feeder.poll() not in (None, 0):
+            log(f"the feeder stopped with an error (exit {feeder.returncode}): see work/lanes/feeder.log. Stopping.")
+            shutdown()
+            break
         if st.get("done") or feeder.poll() is not None:
             if not any(p.poll() is None for p, _ in lanes.values()):
                 log(f"feeder finished and every lane is done: {len(st.get('finished', []))} issues read, "

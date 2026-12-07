@@ -58,13 +58,20 @@ def load(d):
     return json.loads(f.read_text()) if f.exists() else None
 
 
+def _lock_file(f):
+    # loaded by path: putting scripts/ on sys.path would let scripts/queue.py shadow Python's own `queue` module
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("loc_rate", ROOT / "scripts" / "loc_rate.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    m._lock(f)
+
+
 @contextlib.contextmanager
 def locked(d):
     """Exclusive lock on the feeder's state: many reader processes (scripts/lanes.py) call next/finish at once."""
     with open(d / "state.lock", "a+") as f:
-        sys.path.insert(0, str(ROOT / "scripts"))
-        import loc_rate
-        loc_rate._lock(f)
+        _lock_file(f)
         try:
             yield
         finally:

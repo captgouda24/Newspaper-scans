@@ -16,7 +16,7 @@ sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, "..", "ads"))
 import locate, screen                      # noqa: E402
 from fetch_page_tiles import page_service  # noqa: E402  (loc.gov issue lookup, cached in OUTDIR/_issues.json)
-sys.path.insert(0, os.path.join(HERE, ".."))
+sys.path.append(os.path.join(HERE, ".."))  # appended: scripts/queue.py must not shadow Python's queue
 import loc_rate                            # noqa: E402  shared per-machine limiter (scripts/loc_rate.py)
 
 DIST = re.compile(r"chicago|kansas city|omaha|st\.? louis|new york|toledo|detroit|buffalo|liverpool|minneapolis|duluth|"
