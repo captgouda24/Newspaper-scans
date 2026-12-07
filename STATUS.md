@@ -10,7 +10,7 @@ Generated 2026-12-07 22:23 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 283013 | 0 | 0 | 162 | 0 | 6083 |
+| market_local | 283003 | 0 | 0 | 172 | 0 | 6083 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,8 +19,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 21 | 621 | 9996 | 0 min ago | 56% | 52% | 2026-12-09 17:00 | 0 min ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 11 | 3600 | 50297 | 0 min ago |  | 18% | 2026-12-14 02:01 | 0 min ago |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 11 | 621 | 9996 | 0 min ago | 56% | 52% | 2026-12-09 17:00 | 0 min ago |
 | Lea | 2026-12-07 21:41 |  | 16 | 379 | 3295 | 3 min ago | 5% | 21% | 2026-12-12 05:00 | 46 min ago |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 21:49 |  | 0 | 41 | 876 | 9 min ago |  |  |  |  |
 | Nathan Nguyen | 2026-12-07 21:34 |  | 0 | 300 | 5662 | 93 min ago | 4% | 31% | 2026-12-09 18:00 | 93 min ago |
@@ -63,6 +63,16 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| ML_sn85038115_18751019e1_R | market_local | Alexander | 2026-12-07 22:23 | 0 min |
+| ML_sn85038115_18750720e1_R | market_local | Alexander | 2026-12-07 22:23 | 0 min |
+| ML_sn85038115_18750615e1_R | market_local | Alexander | 2026-12-07 22:23 | 0 min |
+| ML_sn85038115_18750420e1_R | market_local | Alexander | 2026-12-07 22:23 | 0 min |
+| ML_sn85038115_18750316e1_R | market_local | Alexander | 2026-12-07 22:23 | 0 min |
+| ML_sn85038088_18760121e1_R | market_local | Alexander | 2026-12-07 22:23 | 0 min |
+| ML_sn85033637_18751214e1_R | market_local | Alexander | 2026-12-07 22:23 | 0 min |
+| ML_sn85026421_18760217e1_R | market_local | Alexander | 2026-12-07 22:23 | 0 min |
+| ML_sn85026241_18760113e1_R | market_local | Alexander | 2026-12-07 22:23 | 0 min |
+| ML_sn83040340_18751113e1_R | market_local | Alexander | 2026-12-07 22:23 | 0 min |
 | ML_sn82016419_18751217e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:20 | 3 min |
 | ML_sn85038088_18750319e1_R | market_local | Alexander | 2026-12-07 22:19 | 4 min |
 | ML_sn85038088_18750115e1_R | market_local | Alexander | 2026-12-07 22:19 | 4 min |
@@ -79,13 +89,13 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85026241_18751021e1_R | market_local | Lea | 2026-12-07 22:16 | 7 min |
 | ML_sn83040340_18751218e1_R | market_local | Lea | 2026-12-07 22:16 | 7 min |
 | ML_sn83035083_18751230e1_R | market_local | Lea | 2026-12-07 22:16 | 7 min |
-| ML_sn85026241_18750624e1_R | market_local | Lea | 2026-12-07 21:56 | 26 min |
-| ML_sn85026034_18750917e1_R | market_local | Lea | 2026-12-07 21:56 | 26 min |
-| ML_sn84038485_18750527e1_R | market_local | Lea | 2026-12-07 21:56 | 26 min |
-| ML_sn84038485_18750415e1_R | market_local | Lea | 2026-12-07 21:56 | 26 min |
-| ML_sn84038485_18750128e1_R | market_local | Lea | 2026-12-07 21:56 | 26 min |
-| ML_sn84028194_18730920e1_R | market_local | Lea | 2026-12-07 21:56 | 26 min |
-| ML_sn83040340_18750529e1_R | market_local | Lea | 2026-12-07 21:56 | 26 min |
+| ML_sn85026241_18750624e1_R | market_local | Lea | 2026-12-07 21:56 | 27 min |
+| ML_sn85026034_18750917e1_R | market_local | Lea | 2026-12-07 21:56 | 27 min |
+| ML_sn84038485_18750527e1_R | market_local | Lea | 2026-12-07 21:56 | 27 min |
+| ML_sn84038485_18750415e1_R | market_local | Lea | 2026-12-07 21:56 | 27 min |
+| ML_sn84038485_18750128e1_R | market_local | Lea | 2026-12-07 21:56 | 27 min |
+| ML_sn84028194_18730920e1_R | market_local | Lea | 2026-12-07 21:56 | 27 min |
+| ML_sn83040340_18750529e1_R | market_local | Lea | 2026-12-07 21:56 | 27 min |
 | ML_sn84020109_18750415e1_R | market_local | Lea | 2026-12-07 21:53 | 30 min |
 | ML_sn83035083_18750617e1_R | market_local | Lea | 2026-12-07 21:53 | 30 min |
 | ML_sn84038485_18750624e1_R | market_local | Lea | 2026-12-07 21:43 | 40 min |
