@@ -1,0 +1,71 @@
+{
+ "issue": "ML_sn84028821_18720125e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 6
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18720125_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.435,
+    0.395,
+    0.555,
+    0.538
+   ],
+   "ocr_hint": "CLOVER bEEU. bush, - - 5 25\nTIMOTHY SEED, \" - - - 2 75\nFLAX SEED, \" - - - 1 00\nWHITE BEANS, \" - - - 2 00\nPOTATOES, \" - - ,?,\nHAY, ton, ... -8O0DO0\nEGGS, p UOZ.,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 2
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.435,
+     0.559,
+     0.653,
+     0.891
+    ],
+    "ocr_hint": "Cleveland Market.\nCLEVELAND, Jan. 24, 1872.\nFLOUR White XX, country brands, J7,50ffl8,00\n\" Amber XX, \" 7,007,50\n\" Buckwheat 8,509,00\nWHEAT So. 1 Red Winter 1,43",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
