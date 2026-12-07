@@ -57,7 +57,8 @@ MODELS = {
 MAX_TOKENS = {"local": 24000, "ads": 32000}
 # long reasoners: more room (an answer cut at max_tokens has no content at all)
 MAX_TOKENS_MODEL = {"nvidia/nemotron-3.5-super-vl": {"local": 64000, "ads": 96000},
-                    "qwen/qwen3.8-27b": {"local": 24000, "ads": 64000}}
+                    "qwen/qwen3.8-27b": {"local": 24000, "ads": 64000},
+                    "moonshotai/kimi-k3": {"local": 48000, "ads": 96000}}
 
 _lock = threading.Lock()
 
