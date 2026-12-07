@@ -1,0 +1,86 @@
+{
+ "issue": "ML_sn84028490_18740716e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18740716_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.753,
+    0.011,
+    0.875,
+    0.139
+   ],
+   "ocr_hint": "[CORRECTED BY FASSLER & MIDAY.]\nEUTTER, LARD, Ac.\nApple Butter- gal o..?Sc\nhiitltair\nCooking Butter, in rolls-I -V.Bl l.tn ISO\nLard IIMVISO\nCheese.. ...... \" . ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   7,
+   8
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.753,
+     0.213,
+     0.875,
+     0.45
+    ],
+    "ocr_hint": "Hama, sugar cured 9 lb... ltal7e\n\" eountry \" . 16c\nShoulders \" ... 12c\nBreakfast Bacon . 1-2Uc\nSalt Pork \" ... Saioc\nVeal B . 6a7o\niHicks per lb. .... 14C\nTurke",
+    "distant_cities": [
+     "new york"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "box": [
+     0.753,
+     0.483,
+     0.875,
+     0.608
+    ],
+    "ocr_hint": "Wool Markets.\nWool Markets. NEW YORK, July 13, 1874.\nPrices for all kinds, with perhaps one excep\ntion, may oe caiiea steauy. 1 ne mcreaaea ro ro-oeipts -\noeipt",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
