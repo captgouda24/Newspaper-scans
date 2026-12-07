@@ -10,7 +10,7 @@ Generated 2026-12-07 00:34 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046280 | 0 | 0 | 9 | 0 | 74 |
+| market_local | 2046281 | 0 | 0 | 8 | 0 | 74 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,9 +19,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Solo Test (Claude) |  |  | 5 | 1 | 0 | 0 min ago |  | 86% | 2026-12-11 14:00 | 0 min ago |
+| Solo Test (Claude) |  |  | 4 | 1 | 0 | 0 min ago |  | 86% | 2026-12-11 14:00 | 0 min ago |
 | Ame | 2026-12-07 00:30 | dun_refbook_pages: pass | 4 | 62 | 25638 | 0 min ago | 21% | 55% | 2026-12-08 19:00 | 0 min ago |
-| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:28 |  | 0 | 0 | 0 | 5 min ago |  |  |  |  |
+| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:28 |  | 0 | 0 | 0 | 6 min ago |  |  |  |  |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 24 min ago | 18% | 18% | 2026-12-11 16:00 | 24 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 60 min ago |  | 86% | 2026-12-11 14:00 | 60 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 3.4 h ago |  |  |  |  |
@@ -32,14 +32,14 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 18.0 h ago |  |  |  |  |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 18.1 h ago |  |  |  |  |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 19.8 h ago |  |  |  |  |
-| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 20.4 h ago |  |  |  |  |
+| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 20.5 h ago |  |  |  |  |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 21.4 h ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 27.6 h ago |  |  |  |  |
 | Claude pilot L |  |  | 0 | 1 | 25 | 29.9 h ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 30.1 h ago |  |  |  |  |
 | Claude pilot E |  |  | 0 | 4 | 100 | 30.2 h ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 30.2 h ago |  |  |  |  |
-| Claude pilot G |  |  | 0 | 2 | 50 | 30.2 h ago |  |  |  |  |
+| Claude pilot G |  |  | 0 | 2 | 50 | 30.3 h ago |  |  |  |  |
 | Claude pilot J |  |  | 0 | 1 | 25 | 30.3 h ago |  |  |  |  |
 | Claude pilot I |  |  | 0 | 1 | 25 | 30.3 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 30.4 h ago |  |  |  |  |
@@ -55,7 +55,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83035595_18710331e1 | market_local | Solo Test (Claude) | 2026-12-07 00:32 | 1 min |
 | ML_sn85038238_18701104e1 | market_local | Solo Test (Claude) | 2026-12-07 00:32 | 1 min |
 | ML_sn85038115_18700118e1 | market_local | Solo Test (Claude) | 2026-12-07 00:32 | 1 min |
-| ML_sn84024207_18700224e1 | market_local | Solo Test (Claude) | 2026-12-07 00:32 | 1 min |
 | ML_sn82016419_18700715e1 | market_local | Solo Test (Claude) | 2026-12-07 00:32 | 1 min |
 | ML_sn87076794_18700610e1 | market_local | Ame | 2026-12-07 00:31 | 3 min |
 | ML_sn85038229_18700415e1 | market_local | Ame | 2026-12-07 00:31 | 3 min |
@@ -106,6 +105,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 00:34 | ML_sn84024207_18700224e1 | Solo Test (Claude) | solo session stopped before reading |
 | 2026-12-07 00:07 | ML_sn84027352_18700818e1 | Claude (owner session) | orphaned by the interrupted rate test |
 | 2026-12-07 00:07 | ML_sn84024207_18700224e1 | Claude (owner session) | orphaned by the interrupted rate test |
 | 2026-12-07 00:07 | ML_sn84024207_18700512e1 | Claude (owner session) | orphaned by the interrupted rate test |
@@ -115,4 +115,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 00:06 | ML_sn84027239_18700720e1 | Claude (owner session) | orphaned by the interrupted rate test |
 | 2026-12-07 00:06 | ML_sn85038222_18700414e1 | Claude (owner session) | orphaned by the interrupted rate test |
 | 2026-12-07 00:06 | ML_sn84027239_18700525e1 | Claude (owner session) | orphaned by the interrupted rate test |
-| 2026-12-07 00:06 | ML_sn84028490_18700713e1 | Claude (owner session) | orphaned by the interrupted rate test |
