@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn87076794_18740416e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18740416_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.385,
+    0.498,
+    0.497,
+    0.63
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nAppi.es, dried, per A\nApples, green , .jus so\nDEESWU u , i\ndOTTEB 20 i2i\n(Va Mbai per lb, -2V,\nkoqs, per uos .",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18740416_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.111,
+    0.211,
+    0.22,
+    0.304
+   ],
+   "ocr_hint": "SS5; Cattle, 3; Sheep, $1.50; Swine,\nper pound, l cts Wheat, per bushel,\n$1.25; Corn, per buahel, 40 cU.; Oats,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.384,
+     0.652,
+     0.497,
+     0.872
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nTOLEDO, O., April 15, 74.\nWheat Firm\" with lair demand; No.\nhlte Michigan 1 60 ; amber Michigan I 57\nJnne : No. 1 red 1 58 cash : No. 2 red 1",
+    "distant_cities": [
+     "toledo"
+    ]
+   }
+  ]
+ }
+}
