@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T20:42:31.781371+00:00",
+ "generated": "2026-12-07T20:42:44.790371+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 283697,
+   "ready": 283687,
    "held": 0,
    "pilot": 0,
-   "claimed": 183,
+   "claimed": 193,
    "stale": 0,
    "done": 5247
   },
@@ -84,9 +84,24 @@
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-07T20:42:33.223354+00:00",
+  "generated": "2026-12-07T20:42:46.217350+00:00",
   "active_min": 30,
   "people": [
+   {
+    "who": "Nathan Nguyen",
+    "status": "working",
+    "open": 10,
+    "open_by_type": {
+     "market_local": 10
+    },
+    "oldest_claim": "2026-12-07T20:42:39.822560+00:00",
+    "last": "2026-12-07T20:42:39.838914+00:00",
+    "done_1h": 79,
+    "done_24h": 188,
+    "done_7d": 288,
+    "hours_7d": 7.99,
+    "per_hour_7d": 36.0
+   },
    {
     "who": "Alexander",
     "status": "working",
@@ -101,19 +116,6 @@
     "done_7d": 504,
     "hours_7d": 11.62,
     "per_hour_7d": 43.4
-   },
-   {
-    "who": "Nathan Nguyen",
-    "status": "working",
-    "open": 0,
-    "open_by_type": {},
-    "oldest_claim": "",
-    "last": "2026-12-07T20:42:17.037987+00:00",
-    "done_1h": 79,
-    "done_24h": 188,
-    "done_7d": 288,
-    "hours_7d": 7.99,
-    "per_hour_7d": 36.0
    },
    {
     "who": "Digger-Rockwell (Gemini 4 Neon, medium)",
@@ -152,7 +154,7 @@
     },
     "oldest_claim": "2026-12-07T19:53:59.135372+00:00",
     "last": "2026-12-07T20:14:49.663179+00:00",
-    "done_1h": 74,
+    "done_1h": 73,
     "done_24h": 339,
     "done_7d": 342,
     "hours_7d": 2.45,
@@ -591,7 +593,7 @@
   ],
   "types": {
    "market_local": {
-    "done_1h": 351,
+    "done_1h": 350,
     "done_24h": 5247,
     "done_7d": 5247,
     "hours_7d": 70.36,
@@ -607,24 +609,6 @@
     "week_pct_per_task": 0.024,
     "weekly_allowances_left": 34.3,
     "tokens_per_task": 2466
-   },
-   "dun_refbook_pages": {
-    "done_1h": 0,
-    "done_24h": 0,
-    "done_7d": 27,
-    "hours_7d": 19.76,
-    "people_7d": 7,
-    "items_7d": 70637,
-    "tokens_7d": 6752963,
-    "week_pct": 8.0,
-    "week_pct_tasks": 9,
-    "per_person_hour": 1.4,
-    "left": 16476,
-    "left_note": "",
-    "person_hours_left": 12058,
-    "week_pct_per_task": 0.889,
-    "weekly_allowances_left": 146.5,
-    "tokens_per_task": 250110
    },
    "ads_page": {
     "done_1h": 0,
@@ -643,6 +627,24 @@
     "week_pct_per_task": null,
     "weekly_allowances_left": null,
     "tokens_per_task": 320288
+   },
+   "dun_refbook_pages": {
+    "done_1h": 0,
+    "done_24h": 0,
+    "done_7d": 27,
+    "hours_7d": 19.76,
+    "people_7d": 7,
+    "items_7d": 70637,
+    "tokens_7d": 6752963,
+    "week_pct": 8.0,
+    "week_pct_tasks": 9,
+    "per_person_hour": 1.4,
+    "left": 16476,
+    "left_note": "",
+    "person_hours_left": 12058,
+    "week_pct_per_task": 0.889,
+    "weekly_allowances_left": 146.5,
+    "tokens_per_task": 250110
    },
    "map_edges": {
     "done_1h": 0,
@@ -700,7 +702,7 @@
    }
   },
   "working_now": 5,
-  "done_1h": 351,
+  "done_1h": 350,
   "done_24h": 5258,
   "hours_24h": 71.3
  },
@@ -816,7 +818,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -966,7 +968,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -997,7 +999,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -1507,7 +1509,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 37,
+    "issues_complete": 33,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1542,7 +1544,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 85,
+    "issues_complete": 81,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1550,8 +1552,8 @@
    "calib": [],
    "done": 288,
    "items": 5653,
-   "last": "2026-12-07T20:42:17.037987+00:00",
-   "open": 0,
+   "last": "2026-12-07T20:42:39.838914+00:00",
+   "open": 10,
    "by_type": {
     "market_local": {
      "tasks": 188,
@@ -2076,6 +2078,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85026241_18740910e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-07T20:42:39.822560+00:00",
+   "stale": false
+  },
+  {
    "task_id": "MT_sn84026822_18700203e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -2153,6 +2162,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn87076843_18741120e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-07T20:42:39.838914+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn85026309_18700323e1",
    "type": "market_local",
    "who": "Santiago (GPT-6.1 sol medium)",
@@ -2178,6 +2194,13 @@
    "type": "market_local",
    "who": "Krutarth",
    "claimed_at": "2026-12-07T20:08:32.078134+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85032573_18741029e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-07T20:42:39.828432+00:00",
    "stale": false
   },
   {
@@ -2374,6 +2397,13 @@
    "type": "market_local",
    "who": "Krutarth",
    "claimed_at": "2026-12-07T20:11:05.792367+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84027398_18741022e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-07T20:42:39.826579+00:00",
    "stale": false
   },
   {
@@ -2601,6 +2631,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85026034_18740925e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-07T20:42:39.824834+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn85038180_18741022e1",
    "type": "market_local",
    "who": "Alexander",
@@ -2671,6 +2708,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85038088_18741120e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-07T20:42:39.836906+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn92056106_18741022e1",
    "type": "market_local",
    "who": "Alexander",
@@ -2710,6 +2754,13 @@
    "type": "market_local",
    "who": "Lorenzo Ruffino",
    "claimed_at": "2026-12-07T08:52:55.047164+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn83035083_18741119e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-07T20:42:39.830047+00:00",
    "stale": false
   },
   {
@@ -2780,6 +2831,13 @@
    "type": "market_local",
    "who": "Lorenzo Ruffino",
    "claimed_at": "2026-12-07T12:36:11.851350+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85025948_18741119e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-07T20:42:39.831602+00:00",
    "stale": false
   },
   {
@@ -3126,6 +3184,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85026034_18741120e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-07T20:42:39.835081+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84029853_18891127e1",
    "type": "market_local",
    "who": "Lorenzo Ruffino",
@@ -3165,6 +3230,13 @@
    "type": "ads_page",
    "who": "Jack Whitcomb",
    "claimed_at": "2026-12-06T04:40:21.350299+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn92056106_18741119e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-07T20:42:39.833282+00:00",
    "stale": false
   },
   {
