@@ -1,6 +1,6 @@
 {
  "type": "market_local",
- "description": "Local market prices: every issue of every paper in Chronicling America, 1870-1922. Kansas, Nebraska, Iowa, Ohio and Michigan first (311 papers, 221,681 issues), then all other states. Paper-decade screen: sample first, rest only where the sample finds a local market.",
+ "description": "Local market prices: every issue of every paper in Chronicling America, 1870-1922, except papers in market cities whose prices published series already cover (data/market_cities.csv on main: 301 papers, 307,590 issues left out). Kansas, Nebraska, Iowa, Ohio and Michigan first, then all other states. Paper-decade screen: sample first, rest only where the sample finds a local market.",
  "index": "tasks/sources/index_markets_local.tsv.gz",
  "titles": "tasks/sources/titles/ca_titles.json",
  "id_prefix": "ML",
@@ -10,16 +10,16 @@
  "status": "ready",
  "replicate_every": 20,
  "instructions_version": "v1",
- "n_tasks": 2353952,
- "n_issues": 2353952,
- "n_pages": 17147649,
+ "n_tasks": 2046362,
+ "n_issues": 2046362,
+ "n_pages": 14129185,
  "n_quarterly": 0,
- "n_papers": 3173,
+ "n_papers": 2872,
  "screen": true,
- "n_screen": 26723,
+ "n_screen": 24216,
  "screen_rule": "per paper-decade: sample (4 issues for a weekly, up to 7 for a daily; all seasons, several years and weekdays) read first; rest read only if a sample issue has a local market report",
  "screen_index": "tasks/sources/index_markets_local.screen.tsv.gz",
- "n_eras": 6265,
+ "n_eras": 5720,
  "first_group": {
   "states": [
    "Iowa",
@@ -28,8 +28,13 @@
    "Nebraska",
    "Ohio"
   ],
-  "issues": 221681,
-  "papers": 311,
-  "screen": 2633
+  "issues": 179250,
+  "papers": 269,
+  "screen": 2246
+ },
+ "excluded": {
+  "papers": 301,
+  "issues": 307590,
+  "list": "data/market_cities.csv (main), exclude=1"
  }
 }
