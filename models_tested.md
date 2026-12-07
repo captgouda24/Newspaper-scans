@@ -10,3 +10,4 @@ Claude (Opus 5.5) is the reference and isn't listed.
 
 | Model and setting | Status | Tested by | Date | ads_page test (recall; ads; prices reproduced) | Calibration scores | Usage for the test | Owner's note |
 |---|---|---|---|---|---|---|---|
+| GPT-6.2 Astra, ultra | testing | Santiago | 2026-12-06 | pending | pending | budget: until queue empty or usage low; no schedules | Codex subagents authorized by collaborator; no real tasks until clearance |
