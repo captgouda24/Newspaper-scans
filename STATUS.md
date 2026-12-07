@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-07 16:47 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-07 16:48 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -10,7 +10,7 @@ Generated 2026-12-07 16:47 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 285063 | 0 | 0 | 161 | 0 | 3696 |
+| market_local | 285063 | 0 | 0 | 160 | 0 | 3697 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,8 +19,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Nathan Nguyen | 2026-12-07 16:34 |  | 0 | 143 | 5506 | 0 min ago | 7% | 27% | 2026-12-09 18:00 | 0 min ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 25 | 2161 | 23917 | 0 min ago |  | 11% | 2026-12-14 02:01 | 0 min ago |
-| Nathan Nguyen | 2026-12-07 16:34 |  | 1 | 142 | 5406 | 0 min ago | 7% | 27% | 2026-12-09 18:00 | 0 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 56 | 262 | 3583 | 4 min ago | 6% | 40% | 2026-12-09 17:00 | 4 min ago |
 | Krutarth | 2026-12-07 07:53 |  | 7 | 16 | 652 | 118 min ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 2.1 h ago |  | 20% | 2026-12-12 09:58 | 2.1 h ago |
@@ -84,7 +84,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn87058333_18711123e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:47 | 0 min |
 | ML_sn83035216_18711014e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:47 | 0 min |
 | ML_sn85026309_18711011e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:47 | 0 min |
-| ML_sn82016419_18711215e1_R | market_local | Nathan Nguyen | 2026-12-07 16:44 | 3 min |
 | ML_sn85038222_18701117e1_R | market_local | Alexander | 2026-12-07 16:42 | 5 min |
 | ML_sn85038222_18700811e1_R | market_local | Alexander | 2026-12-07 16:42 | 5 min |
 | ML_sn85038222_18700616e1_R | market_local | Alexander | 2026-12-07 16:42 | 5 min |
@@ -235,6 +234,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn82016419_18711215e1_R | market_local | Nathan Nguyen | 2026-12-07 16:47 | 3 min |  | unattended scheduled run; model Opus 5.5; claimed via queue.py claim + prelocate_batch per routine prompt.  |
 | ML_sn85038115_18720116e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:47 | 3 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn82015486_18711123e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:47 | 2 min |  | 1 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn84020109_18711026e1_R | market_local | Nathan Nguyen | 2026-12-07 16:47 | 3 min |  | unattended scheduled run; model Opus 5.5; claimed via queue.py claim + prelocate_batch per routine prompt.  |
@@ -259,7 +259,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn87076843_18720119e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:46 | 1 min |  | 2 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn87076794_18720118e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:46 | 1 min |  | 1 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn84027186_18720216e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:46 | 1 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
-| ML_sn84027186_18720126e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:46 | 1 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 
 ## Recently released (latest 10)
 
