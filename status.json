@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T01:07:09.604505+00:00",
+ "generated": "2026-12-07T01:07:18.871738+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 2046228,
    "held": 0,
    "pilot": 0,
-   "claimed": 25,
+   "claimed": 24,
    "stale": 0,
-   "done": 123
+   "done": 124
   },
   "market_tables": {
    "ready": 10,
@@ -66,7 +66,7 @@
   "printed_pages_per_image": 2
  },
  "local_markets": {
-  "expected_left": 735617,
+  "expected_left": 735616,
   "expected_note": "sample left plus expected reads after the screen; assumes 35% of paper-decades print local markets until 20 are fully sampled",
   "screen_total": 24216,
   "screen_done": 54,
@@ -76,31 +76,31 @@
   "issues_skipped": 0,
   "issues_total": 2046362,
   "issues_quarterly": 0,
-  "issues_done": 112,
-  "issues_with_local": 59,
-  "price_rows": 2608,
+  "issues_done": 113,
+  "issues_with_local": 60,
+  "price_rows": 2634,
   "papers_total": 2872,
   "papers_seen": 35,
   "papers_with_local": 22
  },
  "activity": {
-  "generated": "2026-12-07T01:07:10.647115+00:00",
+  "generated": "2026-12-07T01:07:19.814231+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Alexander",
     "status": "working",
-    "open": 14,
+    "open": 13,
     "open_by_type": {
-     "market_local": 14
+     "market_local": 13
     },
-    "oldest_claim": "2026-12-07T01:05:04.208805+00:00",
-    "last": "2026-12-07T01:07:08.711974+00:00",
-    "done_1h": 11,
-    "done_24h": 11,
-    "done_7d": 11,
+    "oldest_claim": "2026-12-07T01:05:04.221207+00:00",
+    "last": "2026-12-07T01:07:15.928668+00:00",
+    "done_1h": 12,
+    "done_24h": 12,
+    "done_7d": 12,
     "hours_7d": 0.05,
-    "per_hour_7d": 219.5
+    "per_hour_7d": 223.0
    },
    {
     "who": "Santiago (GPT-6.1 sol medium)",
@@ -524,22 +524,22 @@
     "tokens_per_task": 320288
    },
    "market_local": {
-    "done_1h": 69,
-    "done_24h": 123,
-    "done_7d": 123,
+    "done_1h": 70,
+    "done_24h": 124,
+    "done_7d": 124,
     "hours_7d": 2.22,
     "people_7d": 7,
-    "items_7d": 2152,
-    "tokens_7d": 2261028,
+    "items_7d": 2178,
+    "tokens_7d": 2285685,
     "week_pct": 14.0,
-    "week_pct_tasks": 110,
-    "per_person_hour": 55.4,
-    "left": 735617,
+    "week_pct_tasks": 111,
+    "per_person_hour": 55.9,
+    "left": 735616,
     "left_note": "sample left plus expected reads after the screen; assumes 35% of paper-decades print local markets until 20 are fully sampled",
-    "person_hours_left": 13277,
-    "week_pct_per_task": 0.127,
-    "weekly_allowances_left": 936.2,
-    "tokens_per_task": 18382
+    "person_hours_left": 13170,
+    "week_pct_per_task": 0.126,
+    "weekly_allowances_left": 927.8,
+    "tokens_per_task": 18433
    },
    "map_edges": {
     "done_1h": 0,
@@ -597,8 +597,8 @@
    }
   },
   "working_now": 4,
-  "done_1h": 69,
-  "done_24h": 387,
+  "done_1h": 70,
+  "done_24h": 388,
   "hours_24h": 33.1
  },
  "people": [
@@ -655,7 +655,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -766,7 +766,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -797,7 +797,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -910,7 +910,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 4,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -994,7 +994,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1177,21 +1177,21 @@
    },
    "checked": "2026-12-07T01:03:18.483261+00:00",
    "calib": [],
-   "done": 11,
-   "items": 231,
-   "last": "2026-12-07T01:07:08.711974+00:00",
-   "open": 14,
+   "done": 12,
+   "items": 257,
+   "last": "2026-12-07T01:07:15.928668+00:00",
+   "open": 13,
    "by_type": {
     "market_local": {
-     "tasks": 11,
-     "items": 231
+     "tasks": 12,
+     "items": 257
     }
    },
-   "done_24h": 11,
-   "done_7d": 11,
+   "done_24h": 12,
+   "done_7d": 12,
    "first": "2026-12-07T01:04:02.182168+00:00",
    "limits": {
-    "at": "2026-12-07T01:07:03.600477+00:00",
+    "at": "2026-12-07T01:07:17.921776+00:00",
     "five_hour": {
      "used_pct": 3.0,
      "resets_at": "2026-12-07T04:50:00+00:00"
@@ -1212,7 +1212,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 33,
+    "issues_complete": 29,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1247,7 +1247,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 88,
+    "issues_complete": 91,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1684,13 +1684,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn83035174_18700119e1",
-   "type": "market_local",
-   "who": "Alexander",
-   "claimed_at": "2026-12-07T01:05:04.208805+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84026822_18700407e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -1909,6 +1902,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn83035174_18700119e1",
+   "type": "market_local",
+   "who": "Alexander",
+   "claimed_at": "2026-12-07T01:05:04.208805+00:00",
+   "done_at": "2026-12-07T01:07:15.928668+00:00",
+   "items": 26,
+   "tokens": 24657,
+   "usage": "",
+   "notes": "1 regions; reader 2 min; width 8; feeder; budget: as much as I can spare (window + hourly scheduled runs); session model Opus 5.5; workers opus medium"
+  },
   {
    "task_id": "ML_sn87058333_18711228e1",
    "type": "market_local",
@@ -2447,17 +2451,6 @@
    "tokens": 23181,
    "usage": "55% \u2192 55%",
    "notes": "usage 55%->55% (weekly, meter probe); Fremont Retail Market p3, 71 rows; Toledo Market p3 recorded as distant (Fremont ~30 mi away; judgement call). Opus, scan-worker."
-  },
-  {
-   "task_id": "ML_sn84027352_18700818e1",
-   "type": "market_local",
-   "who": "Solo Test (Claude)",
-   "claimed_at": "2026-12-07T00:32:51.777165+00:00",
-   "done_at": "2026-12-07T00:34:03.451144+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions: nothing to read (feeder); solo-mode test"
   }
  ],
  "released": [
