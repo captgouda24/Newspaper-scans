@@ -1,0 +1,58 @@
+{
+ "issue": "ML_sn85038158_18740326e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 2
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.557,
+     0.293,
+     0.679,
+     0.703
+    ],
+    "ocr_hint": "Wheat No.2 Chicago 1 50 1 51\nBye Western and State 99 c 1 03\nJors New Mixed W st n, afloat 84 (3 88\nOats Mixed Western . 62 64\n. White . 63 1 65\nPork New Hess 1",
+    "distant_cities": [
+     "chicago",
+     "new york"
+    ]
+   }
+  ]
+ }
+}
