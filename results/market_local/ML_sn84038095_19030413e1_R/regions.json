@@ -1,0 +1,74 @@
+{
+ "issue": "ML_sn84038095_19030413e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 2
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038095_19030413_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.791,
+    0.449,
+    0.951,
+    0.581
+   ],
+   "ocr_hint": "Denison Local Markets\nWHEAT 86c HOGS-\u2014 6.8O\nOATS 27c BUTTER II Denison Local Markets\nWHEAT 86c HOGS-\u2014 6.8O\nOATS 27c BUTTER II\nLatest Chicago Markets.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.217,
+     0.502,
+     0.6,
+     0.978
+    ],
+    "ocr_hint": "Ithaca, April 15.\u2014A further commu-' $3.00ff/47.5 calves, iS.'t.OOfid..\"^ bulls, stags!\nnication was received by President shade highe. heavy, $7.2.\",\nSchurman o",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
