@@ -1,0 +1,20 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn84029385_18870825e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "notes": "UNREAD — blocked by image access failure. No pages inspected; reports is empty because images were unavailable, not because no market reports were found. All eight pages lack OCR and the issue lookup failed. Lane 1 previously retried page 1 overview fetch and received HTTP 503 twice. Lane 10 retried page 1 overview fetch and received HTTP 503 Service Unavailable again; interrupted the fetch while it waited in loc_rate throttling. Lane 3 retried page 1 overview fetch and received HTTP 503 twice again, then interrupted the unavailable fetch. Lane 4 retried page 1 overview fetch and received HTTP 503 twice, then interrupted it while throttling. Issue needs retry; do not treat as a negative market screen."
+}
