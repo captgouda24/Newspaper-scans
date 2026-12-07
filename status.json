@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T01:06:57.235902+00:00",
+ "generated": "2026-12-07T01:07:03.398676+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 2046237,
    "held": 0,
    "pilot": 0,
-   "claimed": 18,
+   "claimed": 16,
    "stale": 0,
-   "done": 120
+   "done": 122
   },
   "market_tables": {
    "ready": 10,
@@ -66,17 +66,17 @@
   "printed_pages_per_image": 2
  },
  "local_markets": {
-  "expected_left": 735618,
+  "expected_left": 735617,
   "expected_note": "sample left plus expected reads after the screen; assumes 35% of paper-decades print local markets until 20 are fully sampled",
   "screen_total": 24216,
-  "screen_done": 53,
+  "screen_done": 54,
   "eras_total": 5720,
   "eras_open": 22,
   "eras_closed": 0,
   "issues_skipped": 0,
   "issues_total": 2046362,
   "issues_quarterly": 0,
-  "issues_done": 111,
+  "issues_done": 112,
   "issues_with_local": 59,
   "price_rows": 2608,
   "papers_total": 2872,
@@ -84,23 +84,23 @@
   "papers_with_local": 22
  },
  "activity": {
-  "generated": "2026-12-07T01:06:58.171470+00:00",
+  "generated": "2026-12-07T01:07:04.357456+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Alexander",
     "status": "working",
-    "open": 7,
+    "open": 5,
     "open_by_type": {
-     "market_local": 7
+     "market_local": 5
     },
     "oldest_claim": "2026-12-07T01:05:04.200853+00:00",
-    "last": "2026-12-07T01:06:54.533368+00:00",
-    "done_1h": 8,
-    "done_24h": 8,
-    "done_7d": 8,
+    "last": "2026-12-07T01:07:02.615334+00:00",
+    "done_1h": 10,
+    "done_24h": 10,
+    "done_7d": 10,
     "hours_7d": 0.05,
-    "per_hour_7d": null
+    "per_hour_7d": 199.5
    },
    {
     "who": "Santiago (GPT-6.1 sol medium)",
@@ -487,23 +487,41 @@
    }
   ],
   "types": {
+   "ads_page": {
+    "done_1h": 0,
+    "done_24h": 111,
+    "done_7d": 111,
+    "hours_7d": 21.05,
+    "people_7d": 9,
+    "items_7d": 8322,
+    "tokens_7d": 35551985,
+    "week_pct": 0.0,
+    "week_pct_tasks": 1,
+    "per_person_hour": 5.3,
+    "left": 9218375,
+    "left_note": "",
+    "person_hours_left": 1748169,
+    "week_pct_per_task": null,
+    "weekly_allowances_left": null,
+    "tokens_per_task": 320288
+   },
    "market_local": {
-    "done_1h": 66,
-    "done_24h": 120,
-    "done_7d": 120,
-    "hours_7d": 2.21,
+    "done_1h": 68,
+    "done_24h": 122,
+    "done_7d": 122,
+    "hours_7d": 2.22,
     "people_7d": 7,
     "items_7d": 2111,
     "tokens_7d": 2231834,
     "week_pct": 14.0,
-    "week_pct_tasks": 107,
-    "per_person_hour": 54.3,
-    "left": 735618,
+    "week_pct_tasks": 109,
+    "per_person_hour": 55.0,
+    "left": 735617,
     "left_note": "sample left plus expected reads after the screen; assumes 35% of paper-decades print local markets until 20 are fully sampled",
-    "person_hours_left": 13548,
-    "week_pct_per_task": 0.131,
-    "weekly_allowances_left": 962.5,
-    "tokens_per_task": 18599
+    "person_hours_left": 13386,
+    "week_pct_per_task": 0.128,
+    "weekly_allowances_left": 944.8,
+    "tokens_per_task": 18294
    },
    "dun_refbook_pages": {
     "done_1h": 0,
@@ -522,24 +540,6 @@
     "week_pct_per_task": 0.889,
     "weekly_allowances_left": 146.5,
     "tokens_per_task": 250110
-   },
-   "ads_page": {
-    "done_1h": 0,
-    "done_24h": 111,
-    "done_7d": 111,
-    "hours_7d": 21.05,
-    "people_7d": 9,
-    "items_7d": 8322,
-    "tokens_7d": 35551985,
-    "week_pct": 0.0,
-    "week_pct_tasks": 1,
-    "per_person_hour": 5.3,
-    "left": 9218375,
-    "left_note": "",
-    "person_hours_left": 1748169,
-    "week_pct_per_task": null,
-    "weekly_allowances_left": null,
-    "tokens_per_task": 320288
    },
    "map_edges": {
     "done_1h": 0,
@@ -597,8 +597,8 @@
    }
   },
   "working_now": 4,
-  "done_1h": 66,
-  "done_24h": 384,
+  "done_1h": 68,
+  "done_24h": 386,
   "hours_24h": 33.1
  },
  "people": [
@@ -766,7 +766,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -846,7 +846,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -910,7 +910,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 5,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1177,21 +1177,21 @@
    },
    "checked": "2026-12-07T01:03:18.483261+00:00",
    "calib": [],
-   "done": 8,
+   "done": 10,
    "items": 190,
-   "last": "2026-12-07T01:06:54.533368+00:00",
-   "open": 7,
+   "last": "2026-12-07T01:07:02.615334+00:00",
+   "open": 5,
    "by_type": {
     "market_local": {
-     "tasks": 8,
+     "tasks": 10,
      "items": 190
     }
    },
-   "done_24h": 8,
-   "done_7d": 8,
+   "done_24h": 10,
+   "done_7d": 10,
    "first": "2026-12-07T01:04:02.182168+00:00",
    "limits": {
-    "at": "2026-12-07T01:06:56.316300+00:00",
+    "at": "2026-12-07T01:07:02.611833+00:00",
     "five_hour": {
      "used_pct": 3.0,
      "resets_at": "2026-12-07T04:50:00+00:00"
@@ -1212,7 +1212,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 28,
+    "issues_complete": 27,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1247,7 +1247,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 92,
+    "issues_complete": 90,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1747,13 +1747,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn88077697_18710817e1_R",
-   "type": "market_local",
-   "who": "Alexander",
-   "claimed_at": "2026-12-07T01:05:04.206343+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84020594_18720502e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -1772,13 +1765,6 @@
    "type": "market_local",
    "who": "Ame",
    "claimed_at": "2026-12-07T00:50:14.974456+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn87058333_18711228e1",
-   "type": "market_local",
-   "who": "Alexander",
-   "claimed_at": "2026-12-07T01:05:04.229080+00:00",
    "stale": false
   },
   {
@@ -1860,6 +1846,28 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn87058333_18711228e1",
+   "type": "market_local",
+   "who": "Alexander",
+   "claimed_at": "2026-12-07T01:05:04.229080+00:00",
+   "done_at": "2026-12-07T01:07:02.615334+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions: nothing to read (feeder); budget: as much as I can spare (window + hourly scheduled runs); session model Opus 5.5; workers opus medium"
+  },
+  {
+   "task_id": "ML_sn88077697_18710817e1_R",
+   "type": "market_local",
+   "who": "Alexander",
+   "claimed_at": "2026-12-07T01:05:04.206343+00:00",
+   "done_at": "2026-12-07T01:07:02.612407+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions: nothing to read (feeder); budget: as much as I can spare (window + hourly scheduled runs); session model Opus 5.5; workers opus medium"
+  },
   {
    "task_id": "ML_sn85026241_18711130e1_R",
    "type": "market_local",
@@ -2387,28 +2395,6 @@
    "tokens": 15056,
    "usage": "55% \u2192 55%",
    "notes": "usage 55%->55% (weekly); 0 local reports; flagged region was a dry-goods ad. Opus, scan-worker."
-  },
-  {
-   "task_id": "ML_sn84024207_18700623e1",
-   "type": "market_local",
-   "who": "Tyler Brainard",
-   "claimed_at": "2026-12-07T00:07:58.856079+00:00",
-   "done_at": "2026-12-07T00:10:21.634460+00:00",
-   "items": 1,
-   "tokens": 72578,
-   "usage": "",
-   "notes": "budget: 5 tasks (user's choice). Opus 5.5; general-purpose worker. Columbus Market recorded as local but uncertain (Lancaster paper) - please review."
-  },
-  {
-   "task_id": "ML_sn84027352_18700825e1",
-   "type": "market_local",
-   "who": "Tyler Brainard",
-   "claimed_at": "2026-12-07T00:07:58.857873+00:00",
-   "done_at": "2026-12-07T00:10:14.763155+00:00",
-   "items": 1,
-   "tokens": 73619,
-   "usage": "",
-   "notes": "budget: 5 tasks (user's choice). Opus 5.5; general-purpose worker. Ottumwa table includes dry goods/grocery lines printed inside it."
   }
  ],
  "released": [
