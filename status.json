@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T22:42:39.835428+00:00",
+ "generated": "2026-12-07T22:42:47.280019+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 282849,
+   "ready": 282850,
    "held": 0,
    "pilot": 0,
-   "claimed": 156,
+   "claimed": 155,
    "stale": 0,
    "done": 6272
   },
@@ -84,7 +84,7 @@
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-07T22:42:41.667108+00:00",
+  "generated": "2026-12-07T22:42:49.341071+00:00",
   "active_min": 30,
   "people": [
    {
@@ -96,7 +96,7 @@
     },
     "oldest_claim": "2026-12-07T18:05:05.333056+00:00",
     "last": "2026-12-07T22:42:31.254772+00:00",
-    "done_1h": 494,
+    "done_1h": 493,
     "done_24h": 3750,
     "done_7d": 3750,
     "hours_7d": 19.22,
@@ -178,9 +178,9 @@
    {
     "who": "Krutarth",
     "status": "idle",
-    "open": 47,
+    "open": 46,
     "open_by_type": {
-     "market_local": 47
+     "market_local": 46
     },
     "oldest_claim": "2026-12-07T19:53:59.135372+00:00",
     "last": "2026-12-07T20:14:49.663179+00:00",
@@ -593,7 +593,7 @@
   ],
   "types": {
    "market_local": {
-    "done_1h": 581,
+    "done_1h": 580,
     "done_24h": 6271,
     "done_7d": 6272,
     "hours_7d": 85.55,
@@ -702,7 +702,7 @@
    }
   },
   "working_now": 4,
-  "done_1h": 581,
+  "done_1h": 580,
   "done_24h": 6271,
   "hours_24h": 85.5
  },
@@ -968,7 +968,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1079,7 +1079,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1242,7 +1242,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1288,7 +1288,7 @@
    "done": 342,
    "items": 7385,
    "last": "2026-12-07T20:14:49.663179+00:00",
-   "open": 47,
+   "open": 46,
    "by_type": {
     "market_local": {
      "tasks": 339,
@@ -1509,7 +1509,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 26,
+    "issues_complete": 33,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1544,7 +1544,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 87,
+    "issues_complete": 83,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -2869,13 +2869,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84028490_18740820e1",
-   "type": "market_local",
-   "who": "Krutarth",
-   "claimed_at": "2026-12-07T20:14:49.659240+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84029853_18920530e1",
    "type": "market_local",
    "who": "Lorenzo Ruffino",
@@ -3787,6 +3780,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-07T22:42:46.027959+00:00",
+   "task_id": "ML_sn84028490_18740820e1",
+   "who": "Krutarth",
+   "why": "reader run hit the session's 2-hour limit; released unread"
+  },
+  {
    "at": "2026-12-07T22:42:18.422367+00:00",
    "task_id": "ML_sn84028490_18740319e1_R",
    "who": "Krutarth",
@@ -3837,12 +3836,6 @@
   {
    "at": "2026-12-07T22:34:33.584890+00:00",
    "task_id": "ML_sn83035083_18740521e1",
-   "who": "Krutarth",
-   "why": "reader run hit the session's 2-hour limit; released unread"
-  },
-  {
-   "at": "2026-12-07T22:34:26.417283+00:00",
-   "task_id": "ML_sn82016419_18740626e1",
    "who": "Krutarth",
    "why": "reader run hit the session's 2-hour limit; released unread"
   }
