@@ -10,7 +10,7 @@ Generated 2026-12-07 13:01 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 286967 | 0 | 0 | 86 | 0 | 1587 |
+| market_local | 286958 | 0 | 0 | 96 | 0 | 1587 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,11 +19,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Lea | 2026-12-07 08:16 |  | 23 | 193 | 1272 | 0 min ago | 5% | 1% | 2026-12-12 05:00 | 9.9 h ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 19 | 611 | 3577 | 0 min ago |  | 6% | 2026-12-14 02:01 | 0 min ago |
-| Lea | 2026-12-07 08:16 |  | 13 | 193 | 1272 | 0 min ago | 5% | 1% | 2026-12-12 05:00 | 9.9 h ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 11 | 189 | 1844 | 6 min ago |  | 17% | 2026-12-12 09:58 | 6 min ago |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 40 | 100 | 13256 | 7 min ago | 3% | 85% | 2026-12-07 11:00 | 6.6 h ago |
-| Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 12:39 |  | 0 | 1 | 0 | 19 min ago |  |  |  |  |
+| Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 12:39 |  | 0 | 1 | 0 | 20 min ago |  |  |  |  |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 0 | 133 | 2000 | 3.8 h ago | 94% | 29% | 2026-12-09 17:00 | 3.8 h ago |
 | Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 9.3 h ago | 66% | 61% | 2026-12-08 19:00 | 9.3 h ago |
 | Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 9.5 h ago |  | 88% | 2026-12-11 14:00 | 11.3 h ago |
@@ -59,6 +59,16 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| ML_sn84038335_19061220e1 | market_local | Lea | 2026-12-07 13:01 | 0 min |
+| ML_sn84028490_19060509e1 | market_local | Lea | 2026-12-07 13:01 | 0 min |
+| ML_sn85067106_19031219e1 | market_local | Lea | 2026-12-07 13:01 | 0 min |
+| ML_sn84028140_19011129e1 | market_local | Lea | 2026-12-07 13:01 | 0 min |
+| ML_sn87075213_19010922e1 | market_local | Lea | 2026-12-07 13:01 | 0 min |
+| ML_sn85067106_18990824e1_R | market_local | Lea | 2026-12-07 13:01 | 0 min |
+| ML_sn85038119_19040817e1_R | market_local | Lea | 2026-12-07 13:01 | 0 min |
+| ML_sn85029677_19020827e1_R | market_local | Lea | 2026-12-07 13:01 | 0 min |
+| ML_sn84029386_19000830e1_R | market_local | Lea | 2026-12-07 13:01 | 0 min |
+| ML_sn82014635_19001230e1_R | market_local | Lea | 2026-12-07 13:01 | 0 min |
 | ML_sn82015080_19061226e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 12:59 | 2 min |
 | ML_sn97070614_19061207e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 12:59 | 2 min |
 | ML_2023271001_19060727e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 12:59 | 2 min |
