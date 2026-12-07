@@ -10,7 +10,7 @@ Generated 2026-12-07 08:53 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 287618 | 0 | 0 | 79 | 0 | 845 |
+| market_local | 287619 | 0 | 0 | 78 | 0 | 845 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -22,13 +22,13 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Lorenzo Ruffino | 2026-12-07 08:20 | dun_refbook_pages: pass | 24 | 46 | 12638 | 0 min ago | 3% | 85% | 2026-12-07 11:00 | 2.5 h ago |
 | Lea | 2026-12-07 08:16 |  | 10 | 106 | 743 | 1 min ago | 5% | 1% | 2026-12-12 05:00 | 5.8 h ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 10 | 119 | 1901 | 2 min ago | 91% | 29% | 2026-12-09 17:00 | 2 min ago |
-| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 17 | 89 | 449 | 4 min ago |  | 2% | 2026-12-14 02:01 | 4 min ago |
+| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 16 | 89 | 449 | 4 min ago |  | 2% | 2026-12-14 02:01 | 4 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 15 | 125 | 1438 | 5 min ago |  | 12% | 2026-12-12 09:58 | 5 min ago |
 | Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 05:50 |  | 0 | 0 | 0 | 3.0 h ago |  |  |  |  |
 | Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 5.2 h ago | 66% | 61% | 2026-12-08 19:00 | 5.2 h ago |
 | Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 5.3 h ago |  | 88% | 2026-12-11 14:00 | 7.2 h ago |
 | Claude (owner session, compact test) |  |  | 3 | 14 | 119 | 6.3 h ago |  |  |  |  |
-| AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 7.1 h ago | 77% | 24% | 2026-12-10 01:00 | 7.1 h ago |
+| AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 7.2 h ago | 77% | 24% | 2026-12-10 01:00 | 7.1 h ago |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 8.0 h ago |  |  |  |  |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 8.3 h ago |  | 86% | 2026-12-11 14:00 | 8.3 h ago |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 8.7 h ago | 18% | 18% | 2026-12-11 16:00 | 8.7 h ago |
@@ -59,16 +59,16 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn83040110_18920827e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 0 min |
-| ML_2019270500_18920826e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 0 min |
-| ML_2017270211_18920825e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 0 min |
-| ML_2010270503_18920817e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 0 min |
-| ML_2010270508_18920624e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 0 min |
-| ML_sn84029853_18920530e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 0 min |
-| ML_sn98066392_18911231e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 0 min |
-| ML_sn84029838_18911127e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 0 min |
-| ML_sn98066392_18910831e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 0 min |
-| ML_2019270503_18910527e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 0 min |
+| ML_sn83040110_18920827e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 1 min |
+| ML_2019270500_18920826e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 1 min |
+| ML_2017270211_18920825e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 1 min |
+| ML_2010270503_18920817e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 1 min |
+| ML_2010270508_18920624e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 1 min |
+| ML_sn84029853_18920530e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 1 min |
+| ML_sn98066392_18911231e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 1 min |
+| ML_sn84029838_18911127e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 1 min |
+| ML_sn98066392_18910831e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 1 min |
+| ML_2019270503_18910527e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 1 min |
 | ML_sn85029079_18920720e1 | market_local | Alexander | 2026-12-07 08:50 | 3 min |
 | ML_sn87067031_18920715e1 | market_local | Alexander | 2026-12-07 08:50 | 3 min |
 | ML_2017270210_18920609e1 | market_local | Alexander | 2026-12-07 08:50 | 3 min |
@@ -103,7 +103,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83040198_18890530e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:20 | 33 min |
 | ML_sn85032814_18901225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 08:07 | 46 min |
 | ML_sn98066392_18901130e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 08:07 | 46 min |
-| ML_sn85029079_18901126e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 08:07 | 46 min |
 | ML_2017270209_18900830e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 08:07 | 46 min |
 | ML_2010270502_18900430e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 08:07 | 46 min |
 | ML_2017270209_18891221e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 08:07 | 46 min |
@@ -183,6 +182,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 08:53 | ML_sn85029079_18901126e1 | Nicholas Decker (GPT-6.1 Sol, medium) | prelocate failed |
 | 2026-12-07 08:49 | ML_sn85029677_18900725e1 | Alexander | prelocate failed |
 | 2026-12-07 08:49 | ML_sn85032490_18900311e1 | Alexander | prelocate failed |
 | 2026-12-07 08:49 | ML_sn85029079_18891109e1 | Alexander | prelocate failed |
@@ -192,4 +192,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 08:35 | ML_sn82015485_18870827e1_R | Alexander | loc.gov item JSON (www.loc.gov/item/<lccn>/<date>/ed-1/?fo=json) returned HTTP 503 repeatedly on 2026-12-07 ~08:30 UTC; page images could not be identified. ... |
 | 2026-12-07 08:15 | ML_sn88077697_18720208e1_R | Krutarth | user stopped the run; feeder interrupted before reading; released unread |
 | 2026-12-07 08:15 | ML_sn85032814_18900828e1 | Krutarth | user stopped the run; feeder interrupted before reading; released unread |
-| 2026-12-07 08:15 | ML_sn85029302_18891130e1_R | Krutarth | user stopped the run; feeder interrupted before reading; released unread |
