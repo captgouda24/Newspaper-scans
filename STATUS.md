@@ -25,7 +25,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 4 | 6 | 128 | 5 min ago |  |  |  |  |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 22 min ago |  |  |  |  |
 | Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 11 | 90 | 25821 | 24 min ago | 41% | 58% | 2026-12-08 19:00 | 24 min ago |
-| Solo Test (Claude) |  |  | 0 | 1 | 0 | 43 min ago |  | 86% | 2026-12-11 14:00 | 43 min ago |
+| Solo Test (Claude) |  |  | 0 | 1 | 0 | 44 min ago |  | 86% | 2026-12-11 14:00 | 44 min ago |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 67 min ago | 18% | 18% | 2026-12-11 16:00 | 67 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 4.1 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 4.2 h ago | 35% | 85% | 2026-12-07 11:00 | 4.2 h ago |
