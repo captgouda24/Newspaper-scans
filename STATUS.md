@@ -10,7 +10,7 @@ Generated 2026-12-07 16:36 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 285206 | 0 | 0 | 124 | 0 | 3569 |
+| market_local | 285206 | 0 | 0 | 123 | 0 | 3570 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,8 +19,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 12 | 2049 | 21924 | 0 min ago |  | 11% | 2026-12-14 02:01 | 0 min ago |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 32 | 256 | 3583 | 2 min ago | 6% | 40% | 2026-12-09 17:00 | 18 min ago |
+| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 11 | 2050 | 21980 | 0 min ago |  | 11% | 2026-12-14 02:01 | 0 min ago |
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 32 | 256 | 3583 | 2 min ago | 6% | 40% | 2026-12-09 17:00 | 19 min ago |
 | Nathan Nguyen | 2026-12-07 16:34 |  | 1 | 133 | 5350 | 2 min ago | 5% | 27% | 2026-12-09 18:00 | 23 min ago |
 | Krutarth | 2026-12-07 07:53 |  | 7 | 16 | 652 | 107 min ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 112 min ago |  | 20% | 2026-12-12 09:58 | 112 min ago |
@@ -73,7 +73,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84028821_18711116e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:35 | 2 min |
 | ML_sn84028490_18711116e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:35 | 2 min |
 | ML_sn84027352_18711116e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:35 | 2 min |
-| ML_sn85026309_18711115e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:35 | 2 min |
 | ML_sn84028490_18711026e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:35 | 2 min |
 | ML_sn82016419_18711020e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:35 | 2 min |
 | ML_sn84027352_18711019e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:35 | 2 min |
@@ -198,6 +197,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn85026309_18711115e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:36 | 2 min |  | 1 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn84028490_18710727e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:36 | 2 min |  | 2 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn84027329_18710928e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:36 | 2 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn87076794_18711019e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:36 | 1 min |  | 2 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
@@ -222,7 +222,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027186_18710811e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:34 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
 | ML_sn85026309_18710531e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:34 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
 | ML_sn82015486_18711019e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:34 | 2 min |  | 1 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
-| ML_sn85038115_18711024e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 16:34 | 2 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 
 ## Recently released (latest 10)
 
