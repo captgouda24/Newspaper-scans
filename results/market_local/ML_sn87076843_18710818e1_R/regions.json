@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn87076843_18710818e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18710818_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.46,
+    0.419,
+    0.589,
+    0.614
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nJAMES P. AVERILL. PERRYSBURG, Aug 17, 1871.\nWhcaffvhn. 1 05u?,l 15 Flour V hi. 8 00,37 00\nCorn V DI0 tbs",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.615,
+     0.36,
+     0.745,
+     0.715
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, August. 11, 1871.\nBB3P CATTLE Pair to Prime, HU M) O 114.00\nHtAiS Ltvo , 4 75 HO, 6.25\nlrosed 6 85 a 7 (Hi\nSHEEP-Live 4 Ml U 6.2\nCOTTON M",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
