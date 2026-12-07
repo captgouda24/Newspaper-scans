@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T05:50:34.256180+00:00",
+ "generated": "2026-12-07T05:50:59.053748+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 287804,
+   "ready": 287803,
    "held": 0,
    "pilot": 0,
-   "claimed": 46,
+   "claimed": 47,
    "stale": 0,
    "done": 654
   },
@@ -84,9 +84,24 @@
   "papers_with_local": 68
  },
  "activity": {
-  "generated": "2026-12-07T05:50:34.895587+00:00",
+  "generated": "2026-12-07T05:50:59.859998+00:00",
   "active_min": 30,
   "people": [
+   {
+    "who": "Guru Naishadh Nemani (GPT-6.1 Sol, medium)",
+    "status": "working",
+    "open": 1,
+    "open_by_type": {
+     "market_local": 1
+    },
+    "oldest_claim": "2026-12-07T05:50:57.443385+00:00",
+    "last": "2026-12-07T05:50:57.443385+00:00",
+    "done_1h": 0,
+    "done_24h": 0,
+    "done_7d": 0,
+    "hours_7d": 0.0,
+    "per_hour_7d": null
+   },
    {
     "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
     "status": "working",
@@ -96,7 +111,7 @@
     },
     "oldest_claim": "2026-12-07T04:08:31.736764+00:00",
     "last": "2026-12-07T05:35:54.272123+00:00",
-    "done_1h": 8,
+    "done_1h": 7,
     "done_24h": 34,
     "done_7d": 34,
     "hours_7d": 2.11,
@@ -544,7 +559,7 @@
   ],
   "types": {
    "market_local": {
-    "done_1h": 76,
+    "done_1h": 75,
     "done_24h": 654,
     "done_7d": 654,
     "hours_7d": 18.27,
@@ -560,24 +575,6 @@
     "week_pct_per_task": 0.088,
     "weekly_allowances_left": 181.9,
     "tokens_per_task": 11227
-   },
-   "market_tables": {
-    "done_1h": 0,
-    "done_24h": 109,
-    "done_7d": 109,
-    "hours_7d": 3.7,
-    "people_7d": 4,
-    "items_7d": 3563,
-    "tokens_7d": 13717984,
-    "week_pct": 11.0,
-    "week_pct_tasks": 82,
-    "per_person_hour": 29.5,
-    "left": 16,
-    "left_note": "",
-    "person_hours_left": 1,
-    "week_pct_per_task": 0.134,
-    "weekly_allowances_left": 0.0,
-    "tokens_per_task": 125853
    },
    "ads_page": {
     "done_1h": 0,
@@ -596,6 +593,24 @@
     "week_pct_per_task": null,
     "weekly_allowances_left": null,
     "tokens_per_task": 320288
+   },
+   "market_tables": {
+    "done_1h": 0,
+    "done_24h": 109,
+    "done_7d": 109,
+    "hours_7d": 3.7,
+    "people_7d": 4,
+    "items_7d": 3563,
+    "tokens_7d": 13717984,
+    "week_pct": 11.0,
+    "week_pct_tasks": 82,
+    "per_person_hour": 29.5,
+    "left": 16,
+    "left_note": "",
+    "person_hours_left": 1,
+    "week_pct_per_task": 0.134,
+    "weekly_allowances_left": 0.0,
+    "tokens_per_task": 125853
    },
    "dun_refbook_pages": {
     "done_1h": 0,
@@ -652,8 +667,8 @@
     "tokens_per_task": 41394
    }
   },
-  "working_now": 2,
-  "done_1h": 76,
+  "working_now": 3,
+  "done_1h": 75,
   "done_24h": 827,
   "hours_24h": 39.7
  },
@@ -698,8 +713,8 @@
    "calib": [],
    "done": 0,
    "items": 0,
-   "last": "",
-   "open": 0,
+   "last": "2026-12-07T05:50:57.443385+00:00",
+   "open": 1,
    "by_type": {},
    "done_24h": 0,
    "done_7d": 0,
@@ -716,7 +731,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1112,7 +1127,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 36,
+    "issues_complete": 29,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1147,7 +1162,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1227,7 +1242,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1291,7 +1306,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -1426,7 +1441,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1986,6 +2001,13 @@
    "type": "market_tables",
    "who": "David Gringras",
    "claimed_at": "2026-12-06T07:06:18.009930+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85029677_18871125e1",
+   "type": "market_local",
+   "who": "Guru Naishadh Nemani (GPT-6.1 Sol, medium)",
+   "claimed_at": "2026-12-07T05:50:57.443385+00:00",
    "stale": false
   },
   {
