@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T01:17:33.930853+00:00",
+ "generated": "2026-12-07T01:17:39.310399+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 2046167,
+   "ready": 2046168,
    "held": 0,
    "pilot": 0,
-   "claimed": 59,
+   "claimed": 58,
    "stale": 0,
    "done": 152
   },
@@ -84,7 +84,7 @@
   "papers_with_local": 26
  },
  "activity": {
-  "generated": "2026-12-07T01:17:34.691709+00:00",
+  "generated": "2026-12-07T01:17:40.243357+00:00",
   "active_min": 30,
   "people": [
    {
@@ -120,9 +120,9 @@
    {
     "who": "Claude (owner session)",
     "status": "working",
-    "open": 3,
+    "open": 2,
     "open_by_type": {
-     "market_local": 3
+     "market_local": 2
     },
     "oldest_claim": "2026-12-07T01:15:54.849911+00:00",
     "last": "2026-12-07T01:15:54.858935+00:00",
@@ -506,24 +506,6 @@
    }
   ],
   "types": {
-   "dun_refbook_pages": {
-    "done_1h": 0,
-    "done_24h": 14,
-    "done_7d": 27,
-    "hours_7d": 19.76,
-    "people_7d": 7,
-    "items_7d": 70637,
-    "tokens_7d": 6752963,
-    "week_pct": 8.0,
-    "week_pct_tasks": 9,
-    "per_person_hour": 1.4,
-    "left": 16476,
-    "left_note": "",
-    "person_hours_left": 12058,
-    "week_pct_per_task": 0.889,
-    "weekly_allowances_left": 146.5,
-    "tokens_per_task": 250110
-   },
    "ads_page": {
     "done_1h": 0,
     "done_24h": 111,
@@ -559,6 +541,24 @@
     "week_pct_per_task": 0.109,
     "weekly_allowances_left": 805.9,
     "tokens_per_task": 19402
+   },
+   "dun_refbook_pages": {
+    "done_1h": 0,
+    "done_24h": 14,
+    "done_7d": 27,
+    "hours_7d": 19.76,
+    "people_7d": 7,
+    "items_7d": 70637,
+    "tokens_7d": 6752963,
+    "week_pct": 8.0,
+    "week_pct_tasks": 9,
+    "per_person_hour": 1.4,
+    "left": 16476,
+    "left_note": "",
+    "person_hours_left": 12058,
+    "week_pct_per_task": 0.889,
+    "weekly_allowances_left": 146.5,
+    "tokens_per_task": 250110
    },
    "map_edges": {
     "done_1h": 0,
@@ -715,7 +715,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -794,7 +794,7 @@
    "done": 21,
    "items": 4954,
    "last": "2026-12-07T01:15:54.858935+00:00",
-   "open": 3,
+   "open": 2,
    "by_type": {
     "market_local": {
      "tasks": 19,
@@ -826,7 +826,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -857,7 +857,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -1054,7 +1054,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1274,7 +1274,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 30,
+    "issues_complete": 26,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1309,7 +1309,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 94,
+    "issues_complete": 87,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -2009,13 +2009,6 @@
    "type": "market_local",
    "who": "Alexander",
    "claimed_at": "2026-12-07T01:08:29.912502+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn87058333_18721128e1",
-   "type": "market_local",
-   "who": "Claude (owner session)",
-   "claimed_at": "2026-12-07T01:15:54.852733+00:00",
    "stale": false
   },
   {
@@ -2762,6 +2755,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-07T01:17:16.353942+00:00",
+   "task_id": "ML_sn87058333_18721128e1",
+   "who": "Claude (owner session)",
+   "why": "lanes test: feeder crashed before reading"
+  },
+  {
    "at": "2026-12-07T01:17:11.641933+00:00",
    "task_id": "ML_sn85038229_18721129e1",
    "who": "Claude (owner session)",
@@ -2812,12 +2811,6 @@
   {
    "at": "2026-12-07T01:13:51.791631+00:00",
    "task_id": "ML_sn86079037_18711227e1",
-   "who": "AJAYDAS DEVADAS",
-   "why": "claimed by hand by mistake; switching to feeder"
-  },
-  {
-   "at": "2026-12-07T01:13:47.313619+00:00",
-   "task_id": "ML_sn84028821_18711228e1",
    "who": "AJAYDAS DEVADAS",
    "why": "claimed by hand by mistake; switching to feeder"
   }
