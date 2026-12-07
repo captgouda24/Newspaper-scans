@@ -10,7 +10,7 @@ Generated 2026-12-07 21:31 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 283410 | 0 | 0 | 170 | 0 | 5586 |
+| market_local | 283410 | 0 | 0 | 169 | 0 | 5587 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 16 | 3170 | 43154 | 0 min ago |  | 16% | 2026-12-14 02:01 | 0 min ago |
+| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 15 | 3171 | 43154 | 0 min ago |  | 16% | 2026-12-14 02:01 | 0 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 18 | 599 | 9327 | 1 min ago | 43% | 51% | 2026-12-09 17:00 | 1 min ago |
 | Nathan Nguyen | 2026-12-07 17:34 |  | 0 | 300 | 5662 | 41 min ago | 4% | 31% | 2026-12-09 18:00 | 41 min ago |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 7 | 29 | 819 | 53 min ago |  |  |  | 53 min ago |
@@ -42,7 +42,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 37.1 h ago |  | 99% | 2026-12-09 20:00 | 37.1 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 38.4 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 38.9 h ago |  |  |  |  |
-| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 40.7 h ago |  |  |  |  |
+| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 40.8 h ago |  |  |  |  |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 41.4 h ago |  |  |  |  |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 42.4 h ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 2.0 d ago |  |  |  |  |
@@ -68,7 +68,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85026421_18750527e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 21:29 | 2 min |
 | ML_sn82016419_18750521e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 21:29 | 2 min |
 | ML_sn84028194_18750417e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 21:29 | 2 min |
-| ML_sn82015854_18750114e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 21:29 | 2 min |
 | ML_sn84027691_18730911e1_R | market_local | Alexander | 2026-12-07 21:23 | 8 min |
 | ML_sn84027329_18750121e1_R | market_local | Alexander | 2026-12-07 21:23 | 8 min |
 | ML_sn84027186_18750226e1_R | market_local | Alexander | 2026-12-07 21:23 | 8 min |
@@ -248,6 +247,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn82015854_18750114e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 21:31 | 2 min |  | 1 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn83040340_18750424e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 21:31 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
 | ML_sn85038088_18750521e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 21:31 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
 | ML_sn84022835_18750617e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 21:31 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
@@ -272,7 +272,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84028490_18750520e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 21:30 | 3 min |  | 1 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn85038115_18750420e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 21:30 | 3 min |  | 4 regions; reader 2 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn85038115_18750518e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 21:29 | 2 min |  | 3 regions; reader 2 min; width 25; feeder; lanes.py codex x25 |
-| ML_sn83040340_18750213e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 21:29 | 2 min |  | 1 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 
 ## Recently released (latest 10)
 
