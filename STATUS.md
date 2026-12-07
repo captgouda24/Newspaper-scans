@@ -10,7 +10,7 @@ Generated 2026-12-07 04:05 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 287873 | 0 | 0 | 83 | 0 | 499 |
+| market_local | 287874 | 0 | 0 | 82 | 0 | 500 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,14 +19,14 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 1 | 18 | 47 | 0 min ago |  | 1% | 2026-12-14 02:01 | 0 min ago |
+| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 0 | 19 | 47 | 0 min ago |  | 1% | 2026-12-14 02:01 | 0 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 21 | 58 | 1065 | 10 min ago | 19% | 16% | 2026-12-09 17:00 | 10 min ago |
 | Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 10 | 117 | 26255 | 12 min ago | 66% | 61% | 2026-12-08 19:00 | 22 min ago |
 | Lea | 2026-12-07 03:45 |  | 10 | 1 | 1 | 20 min ago | 5% | 1% | 2026-12-12 05:00 | 59 min ago |
 | Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 32 min ago |  | 88% | 2026-12-11 14:00 | 2.4 h ago |
 | Claude (owner session, compact test) |  |  | 3 | 14 | 119 | 91 min ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 38 | 32 | 255 | 103 min ago |  | 6% | 2026-12-12 09:58 | 103 min ago |
-| AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 2.3 h ago | 77% | 24% | 2026-12-10 01:00 | 2.3 h ago |
+| AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 2.4 h ago | 77% | 24% | 2026-12-10 01:00 | 2.3 h ago |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 3.2 h ago |  |  |  |  |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 3.5 h ago |  | 86% | 2026-12-11 14:00 | 3.5 h ago |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 3.9 h ago | 18% | 18% | 2026-12-11 16:00 | 3.9 h ago |
@@ -58,7 +58,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn2006060001_18860826e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:02 | 3 min |
 | ML_sn84024501_18861124e1 | market_local | Alexander | 2026-12-07 03:53 | 12 min |
 | ML_sn85026241_18851231e1 | market_local | Alexander | 2026-12-07 03:53 | 12 min |
 | ML_sn84029838_18851231e1 | market_local | Alexander | 2026-12-07 03:53 | 12 min |
@@ -156,6 +155,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn2006060001_18860826e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:05 | 3 min |  | 2 regions; reader 0 min; width 1; feeder; lanes.py codex x1 |
 | ML_sn85038115_18861130e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:05 | 3 min |  | 0 regions: nothing to read (feeder); lanes.py codex x1 |
 | ML_sn84027101_18861130e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:05 | 3 min |  | 0 regions: nothing to read (feeder); lanes.py codex x1 |
 | ML_sn85033549_18861124e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:03 | 4 min |  | 1 regions; reader 0 min; width 1; feeder; lanes.py codex x1 |
@@ -180,7 +180,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83025167_18860707e1 | market_local | Alexander | 2026-12-07 03:53 | 14 min |  | 0 regions: nothing to read (feeder) |
 | ML_sn84028296_18861125e1 | market_local | Ame | 2026-12-07 03:43 | 21 min |  | 1 regions; reader 6 min; width 15; feeder; budget: weekly meter 61%->80% max, meter 61% at start |
 | ML_sn85025948_18851231e1 | market_local | Alexander | 2026-12-07 03:38 | 26 min |  | 0 regions: nothing to read (feeder) |
-| ML_sn85049838_18851231e1 | market_local | Alexander | 2026-12-07 03:38 | 26 min |  | 0 regions: nothing to read (feeder) |
 
 ## Recently released (latest 10)
 
