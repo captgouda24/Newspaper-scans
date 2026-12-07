@@ -86,6 +86,8 @@ def test_verdict():
     assert L.meter_verdict(m(99, 97), 95, 97, now) == ("week", None)          # weekly wins over 5-hour
     assert L.meter_verdict(m(10, 99), 95, 97, now) == ("week", None)
     assert L.meter_verdict({}, 95, 97, now) == ("go", None)                     # unknown meters never stop anything
+    assert L.meter_verdict(m(100, 50), None, 97, now) == ("go", None)          # no 5-hour limit set: never pauses on it
+    assert L.meter_verdict(m(100, 97), None, 97, now) == ("week", None)
     v, t = L.meter_verdict(m(96, 1, r=-600), 95, 97, now)                        # stale reading: look again soon
     assert v == "pause" and now + 100 < t < now + 200, t
     v, t = L.meter_verdict({"five_hour": {"used_pct": 99}}, 95, 97, now)          # no reset time: half an hour

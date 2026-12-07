@@ -247,7 +247,7 @@ def meter_verdict(lim, stop_at, week_stop_at, now=None):
     five, week = (lim or {}).get("five_hour") or {}, (lim or {}).get("seven_day") or {}
     if week.get("used_pct") is not None and week["used_pct"] >= week_stop_at:
         return "week", None
-    if five.get("used_pct") is not None and five["used_pct"] >= stop_at:
+    if stop_at is not None and five.get("used_pct") is not None and five["used_pct"] >= stop_at:
         try:
             t = dt.datetime.fromisoformat(five["resets_at"]).timestamp() + 60
         except Exception:
@@ -272,13 +272,16 @@ def main():
     ap.add_argument("--model", default=None, help="default: opus (claude), gpt-6.1-sol (codex)")
     ap.add_argument("--effort", default="medium")
     ap.add_argument("--until", default=None, help="local time to stop, e.g. 07:30")
-    ap.add_argument("--stop-at", type=float, default=95.0, help="use each 5-hour window up to this percent, then let "
-                    "running readers finish, sleep until the window resets and go on (default 95)")
+    ap.add_argument("--stop-at", type=float, default=None, help="optional, Claude only: use each 5-hour window up to "
+                    "this percent, then let running readers finish, sleep until the window resets and go on (default: "
+                    "no 5-hour limit; at the plan's own limit readers fail fast and lanes.py waits and retries)")
     ap.add_argument("--week-stop-at", type=float, default=97.0, help="stop for good when the weekly meter reaches this "
                     "percent: running readers finish, unread issues are released (default 97)")
     ap.add_argument("--cmd", default=None, help="path of the claude or codex command")
     ap.add_argument("--codex-args", default=None, help="replace the default Codex sandbox flags (quoted string)")
     a = ap.parse_args()
+    if a.engine == "codex":
+        a.stop_at = None      # Codex plans may have no 5-hour window (or report it oddly): only the weekly limit applies
     LOGS.mkdir(parents=True, exist_ok=True)
     if a.stop:
         request_stop(a.who)
@@ -373,7 +376,8 @@ def main():
         return True
 
     log(f"lanes started: {a.engine}, {a.lanes} lanes, for {a.who}" + (f", until {stop:%H:%M}" if stop else "") +
-        f"; stops at {a.stop_at:g}% of each 5-hour window, {a.week_stop_at:g}% of the week")
+        (f"; stops at {a.stop_at:g}% of each 5-hour window, " if a.stop_at is not None else "; ") +
+        f"stops for good at {a.week_stop_at:g}% of the week")
     quick = []            # times of lanes that exited within 90 s
     pause_until = 0.0
     last_meter = 0.0
