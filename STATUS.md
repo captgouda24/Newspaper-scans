@@ -10,7 +10,7 @@ Generated 2026-12-07 05:19 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 287802 | 0 | 0 | 60 | 0 | 640 |
+| market_local | 287803 | 0 | 0 | 59 | 0 | 640 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 20 | 108 | 1901 | 0 min ago | 8% | 18% | 2026-12-09 17:00 | 0 min ago |
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 19 | 108 | 1901 | 0 min ago | 8% | 18% | 2026-12-09 17:00 | 0 min ago |
 | Lea | 2026-12-07 04:08 |  | 10 | 33 | 482 | 13 min ago | 5% | 1% | 2026-12-12 05:00 | 2.2 h ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 11 | 79 | 1085 | 14 min ago |  | 8% | 2026-12-12 09:58 | 14 min ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 16 | 30 | 230 | 28 min ago |  | 1% | 2026-12-14 02:01 | 28 min ago |
@@ -29,7 +29,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 3.6 h ago | 77% | 24% | 2026-12-10 01:00 | 3.6 h ago |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 4.4 h ago |  |  |  |  |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 4.8 h ago |  | 86% | 2026-12-11 14:00 | 4.8 h ago |
-| Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 5.1 h ago | 18% | 18% | 2026-12-11 16:00 | 5.1 h ago |
+| Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 5.2 h ago | 18% | 18% | 2026-12-11 16:00 | 5.2 h ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 8.1 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 8.2 h ago | 35% | 85% | 2026-12-07 11:00 | 8.2 h ago |
 | Nathan Nguyen | 2026-12-07 01:34 |  | 0 | 100 | 4631 | 10.2 h ago | 81% | 24% | 2026-12-09 18:00 | 10.2 h ago |
@@ -78,17 +78,16 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84029838_18781228e1 | market_local | Lea | 2026-12-07 05:03 | 16 min |
 | ML_sn84020107_18870428e1_R | market_local | Lea | 2026-12-07 05:03 | 16 min |
 | ML_sn2006060001_18821110e1_R | market_local | Lea | 2026-12-07 05:03 | 16 min |
-| ML_sn82015080_18870525e1 | market_local | Alexander | 2026-12-07 05:00 | 18 min |
-| ML_sn96076998_18870825e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 23 min |
-| ML_sn87058308_18870825e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 23 min |
-| ML_sn85038161_18870825e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 23 min |
-| ML_sn85042465_18870319e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 23 min |
-| ML_sn85038115_18790826e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 23 min |
-| ML_sn84029385_18861125e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 23 min |
-| ML_sn84027670_18851231e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 23 min |
-| ML_sn83045789_18860817e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 23 min |
-| ML_sn83040340_18861125e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 23 min |
-| ML_sn83040340_18751127e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 23 min |
+| ML_sn96076998_18870825e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 24 min |
+| ML_sn87058308_18870825e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 24 min |
+| ML_sn85038161_18870825e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 24 min |
+| ML_sn85042465_18870319e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 24 min |
+| ML_sn85038115_18790826e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 24 min |
+| ML_sn84029385_18861125e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 24 min |
+| ML_sn84027670_18851231e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 24 min |
+| ML_sn83045789_18860817e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 24 min |
+| ML_sn83040340_18861125e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 24 min |
+| ML_sn83040340_18751127e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 24 min |
 | ML_sn85026241_18870825e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:51 | 28 min |
 | ML_sn84029385_18870825e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:51 | 28 min |
 | ML_sn84030031_18870526e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:51 | 28 min |
@@ -99,7 +98,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027670_18861125e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:51 | 28 min |
 | ML_sn83045789_18860813e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:51 | 28 min |
 | ML_sn83040198_18861216e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:51 | 28 min |
-| ML_sn84029838_18851231e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:42 | 36 min |
+| ML_sn84029838_18851231e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:42 | 37 min |
 | ML_sn85032490_18861226e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:08 | 71 min |
 | ML_sn82015485_18861127e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:08 | 71 min |
 | ML_sn84029838_18860826e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:08 | 71 min |
@@ -125,7 +124,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 22.2 h |
 | MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 22.3 h |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 24.6 h |
-| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 24.6 h |
+| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 24.7 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 24.7 h |
 | AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 24.7 h |
 
@@ -163,6 +162,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 05:19 | ML_sn82015080_18870525e1 | Alexander | not read: pages without OCR need overviews and loc.gov returns 503; release for a later run |
 | 2026-12-07 05:18 | ML_sn85029677_18860529e1 | Alexander | not read: pages without OCR need overviews and loc.gov returns 503; release for a later run |
 | 2026-12-07 04:50 | ML_sn83040198_18861216e1 | Alexander | not read: pages without OCR need overviews and loc.gov returns 503; release for a later run |
 | 2026-12-07 04:50 | ML_sn84027670_18861125e1 | Alexander | not read: pages without OCR need overviews and loc.gov returns 503; release for a later run |
@@ -172,4 +172,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 04:21 | ML_sn85030221_18861125e1 | Alexander | not read: pages without OCR need overviews and loc.gov returns 503; release for a later run |
 | 2026-12-07 04:21 | ML_sn85029677_18830830e1 | Alexander | not read: pages without OCR need overviews and loc.gov returns 503; release for a later run |
 | 2026-12-07 04:21 | ML_sn83045789_18860813e1 | Alexander | not read: pages without OCR need overviews and loc.gov returns 503; release for a later run |
-| 2026-12-07 04:18 | ML_sn85038222_18721121e1 | Ame | unread: loc.gov returned 429/503 to this machine for 35+ min, pre-location never finished |
