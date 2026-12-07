@@ -19,11 +19,12 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| AJAYDAS DEVADAS | 2026-12-07 01:07 |  | 0 | 0 | 0 | 0 min ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 5 | 5 | 141 | 0 min ago |  |  |  |  |
 | Alexander | 2026-12-07 01:03 |  | 13 | 12 | 257 | 0 min ago | 3% | 14% | 2026-12-09 17:00 | 0 min ago |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 12 min ago |  |  |  |  |
 | Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 11 | 90 | 25821 | 14 min ago | 41% | 58% | 2026-12-08 19:00 | 14 min ago |
-| Solo Test (Claude) |  |  | 0 | 1 | 0 | 33 min ago |  | 86% | 2026-12-11 14:00 | 33 min ago |
+| Solo Test (Claude) |  |  | 0 | 1 | 0 | 34 min ago |  | 86% | 2026-12-11 14:00 | 34 min ago |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 57 min ago | 18% | 18% | 2026-12-11 16:00 | 57 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 94 min ago |  | 86% | 2026-12-11 14:00 | 94 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 3.9 h ago |  |  |  |  |
@@ -59,19 +60,19 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027101_18711129e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:07 | 0 min |
 | ML_sn84028193_18711125e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:07 | 0 min |
 | ML_sn84027239_18700525e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:07 | 0 min |
-| ML_sn84028193_18720302e1 | market_local | Alexander | 2026-12-07 01:07 | 0 min |
-| ML_sn88077697_18720208e1 | market_local | Alexander | 2026-12-07 01:07 | 0 min |
-| ML_sn83035216_18711230e1 | market_local | Alexander | 2026-12-07 01:07 | 0 min |
-| ML_sn85038229_18711229e1 | market_local | Alexander | 2026-12-07 01:07 | 0 min |
-| ML_sn83025161_18711229e1 | market_local | Alexander | 2026-12-07 01:07 | 0 min |
-| ML_sn87058333_18711228e1_R | market_local | Alexander | 2026-12-07 01:07 | 0 min |
-| ML_sn85033781_18711107e1 | market_local | Alexander | 2026-12-07 01:07 | 0 min |
-| ML_sn87075000_18710825e1 | market_local | Alexander | 2026-12-07 01:07 | 0 min |
-| ML_sn87075001_18700415e1 | market_local | Alexander | 2026-12-07 01:07 | 0 min |
-| ML_sn85038158_18711130e1_R | market_local | Alexander | 2026-12-07 01:07 | 0 min |
-| ML_sn84027183_18711228e1 | market_local | Alexander | 2026-12-07 01:05 | 2 min |
-| ML_sn85038145_18711130e1 | market_local | Alexander | 2026-12-07 01:05 | 2 min |
-| ML_sn84027691_18711130e1 | market_local | Alexander | 2026-12-07 01:05 | 2 min |
+| ML_sn84028193_18720302e1 | market_local | Alexander | 2026-12-07 01:07 | 1 min |
+| ML_sn88077697_18720208e1 | market_local | Alexander | 2026-12-07 01:07 | 1 min |
+| ML_sn83035216_18711230e1 | market_local | Alexander | 2026-12-07 01:07 | 1 min |
+| ML_sn85038229_18711229e1 | market_local | Alexander | 2026-12-07 01:07 | 1 min |
+| ML_sn83025161_18711229e1 | market_local | Alexander | 2026-12-07 01:07 | 1 min |
+| ML_sn87058333_18711228e1_R | market_local | Alexander | 2026-12-07 01:07 | 1 min |
+| ML_sn85033781_18711107e1 | market_local | Alexander | 2026-12-07 01:07 | 1 min |
+| ML_sn87075000_18710825e1 | market_local | Alexander | 2026-12-07 01:07 | 1 min |
+| ML_sn87075001_18700415e1 | market_local | Alexander | 2026-12-07 01:07 | 1 min |
+| ML_sn85038158_18711130e1_R | market_local | Alexander | 2026-12-07 01:07 | 1 min |
+| ML_sn84027183_18711228e1 | market_local | Alexander | 2026-12-07 01:05 | 3 min |
+| ML_sn85038145_18711130e1 | market_local | Alexander | 2026-12-07 01:05 | 3 min |
+| ML_sn84027691_18711130e1 | market_local | Alexander | 2026-12-07 01:05 | 3 min |
 | ML_sn82016419_18700715e1 | market_local | Ame | 2026-12-07 00:50 | 17 min |
 | ML_sn84027670_18711130e1 | market_local | Ame | 2026-12-07 00:50 | 17 min |
 | ML_sn84027329_18711130e1 | market_local | Ame | 2026-12-07 00:50 | 17 min |
