@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Krutarth | 2026-12-07 18:32 |  | 10 | 29 | 928 | 0 min ago |  |  |  |  |
+| Krutarth | 2026-12-07 18:32 |  | 10 | 29 | 998 | 0 min ago |  |  |  |  |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 6 | 6 | 105 | 6 min ago |  |  |  | 7 min ago |
 | Nathan Nguyen | 2026-12-07 17:34 |  | 10 | 158 | 5560 | 13 min ago | 11% | 28% | 2026-12-09 18:00 | 14 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 0 | 263 | 3615 | 23 min ago | 11% | 40% | 2026-12-09 17:00 | 23 min ago |
@@ -197,8 +197,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn82016419_18721220e1_R | market_local | Krutarth | 2026-12-07 18:36 | 3 min |  | 1 regions; reader 2 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn82016419_18720329e1_R | market_local | Krutarth | 2026-12-07 18:36 | 3 min |  | 1 regions; reader 1 min; width 20; feeder; lanes.py claude x20 |
-| ML_sn82016419_18721220e1_R | market_local | Krutarth | 2026-12-07 18:36 | 2 min |  | 1 regions; reader 1 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn83035216_18730621e1_R | market_local | Krutarth | 2026-12-07 18:36 | 2 min |  | 2 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn84027186_18710915e1_R | market_local | Krutarth | 2026-12-07 18:36 | 2 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn83035083_18720711e1_R | market_local | Krutarth | 2026-12-07 18:36 | 2 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
