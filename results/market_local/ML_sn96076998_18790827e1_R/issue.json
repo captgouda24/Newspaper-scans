@@ -1,0 +1,46 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn96076998_18790827e1_R",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.82,
+    0.62,
+    0.97,
+    0.8
+   ],
+   "distant": true,
+   "heading": "DETROIT MARKETS.",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.82,
+    0.8,
+    0.97,
+    0.88
+   ],
+   "distant": true,
+   "heading": "Detroit Stock Market.",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": []
+ },
+ "notes": "Both reports are Detroit (distant). The Detroit Stock Market item runs past the fetched zoom (y 0.86), so its bottom bbox edge is an estimate. No local market report found in the regions given."
+}
