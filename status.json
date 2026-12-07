@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T21:04:06.827746+00:00",
+ "generated": "2026-12-07T21:04:51.704063+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 283627,
    "held": 0,
    "pilot": 0,
-   "claimed": 175,
+   "claimed": 174,
    "stale": 0,
-   "done": 5326
+   "done": 5327
   },
   "market_tables": {
    "ready": 10,
@@ -66,7 +66,7 @@
   "printed_pages_per_image": 2
  },
  "local_markets": {
-  "expected_left": 141076,
+  "expected_left": 141075,
   "expected_note": "sample left plus expected reads after the screen; 228 of 503 fully sampled paper-decades print local markets",
   "screen_total": 24216,
   "screen_done": 2207,
@@ -76,30 +76,30 @@
   "issues_skipped": 13511,
   "issues_total": 288419,
   "issues_quarterly": 0,
-  "issues_done": 4650,
-  "issues_with_local": 1655,
-  "price_rows": 62599,
+  "issues_done": 4651,
+  "issues_with_local": 1656,
+  "price_rows": 62645,
   "papers_total": 2872,
   "papers_seen": 269,
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-07T21:04:08.480208+00:00",
+  "generated": "2026-12-07T21:04:53.144939+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Alexander",
     "status": "working",
-    "open": 16,
+    "open": 15,
     "open_by_type": {
-     "market_local": 16
+     "market_local": 15
     },
     "oldest_claim": "2026-12-07T19:34:55.210638+00:00",
-    "last": "2026-12-07T21:04:03.582551+00:00",
-    "done_1h": 185,
-    "done_24h": 571,
-    "done_7d": 571,
-    "hours_7d": 11.98,
+    "last": "2026-12-07T21:04:48.652606+00:00",
+    "done_1h": 180,
+    "done_24h": 572,
+    "done_7d": 572,
+    "hours_7d": 11.99,
     "per_hour_7d": 47.7
    },
    {
@@ -109,7 +109,7 @@
     "open_by_type": {},
     "oldest_claim": "",
     "last": "2026-12-07T20:50:25.657820+00:00",
-    "done_1h": 66,
+    "done_1h": 63,
     "done_24h": 200,
     "done_7d": 300,
     "hours_7d": 8.13,
@@ -590,23 +590,23 @@
    }
   ],
   "types": {
-   "dun_refbook_pages": {
-    "done_1h": 0,
-    "done_24h": 0,
-    "done_7d": 27,
-    "hours_7d": 19.76,
-    "people_7d": 7,
-    "items_7d": 70637,
-    "tokens_7d": 6752963,
-    "week_pct": 8.0,
-    "week_pct_tasks": 9,
-    "per_person_hour": 1.4,
-    "left": 16476,
-    "left_note": "",
-    "person_hours_left": 12058,
-    "week_pct_per_task": 0.889,
-    "weekly_allowances_left": 146.5,
-    "tokens_per_task": 250110
+   "market_local": {
+    "done_1h": 300,
+    "done_24h": 5327,
+    "done_7d": 5327,
+    "hours_7d": 70.87,
+    "people_7d": 17,
+    "items_7d": 70984,
+    "tokens_7d": 13095754,
+    "week_pct": 104.0,
+    "week_pct_tasks": 4277,
+    "per_person_hour": 75.2,
+    "left": 141075,
+    "left_note": "sample left plus expected reads after the screen; 228 of 503 fully sampled paper-decades print local markets",
+    "person_hours_left": 1877,
+    "week_pct_per_task": 0.024,
+    "weekly_allowances_left": 34.3,
+    "tokens_per_task": 2458
    },
    "ads_page": {
     "done_1h": 0,
@@ -626,23 +626,23 @@
     "weekly_allowances_left": null,
     "tokens_per_task": 320288
    },
-   "market_local": {
-    "done_1h": 308,
-    "done_24h": 5326,
-    "done_7d": 5326,
-    "hours_7d": 70.85,
-    "people_7d": 17,
-    "items_7d": 70938,
-    "tokens_7d": 13095754,
-    "week_pct": 104.0,
-    "week_pct_tasks": 4276,
-    "per_person_hour": 75.2,
-    "left": 141076,
-    "left_note": "sample left plus expected reads after the screen; 228 of 503 fully sampled paper-decades print local markets",
-    "person_hours_left": 1877,
-    "week_pct_per_task": 0.024,
-    "weekly_allowances_left": 34.3,
-    "tokens_per_task": 2459
+   "dun_refbook_pages": {
+    "done_1h": 0,
+    "done_24h": 0,
+    "done_7d": 27,
+    "hours_7d": 19.76,
+    "people_7d": 7,
+    "items_7d": 70637,
+    "tokens_7d": 6752963,
+    "week_pct": 8.0,
+    "week_pct_tasks": 9,
+    "per_person_hour": 1.4,
+    "left": 16476,
+    "left_note": "",
+    "person_hours_left": 12058,
+    "week_pct_per_task": 0.889,
+    "weekly_allowances_left": 146.5,
+    "tokens_per_task": 250110
    },
    "map_edges": {
     "done_1h": 0,
@@ -700,8 +700,8 @@
    }
   },
   "working_now": 4,
-  "done_1h": 308,
-  "done_24h": 5333,
+  "done_1h": 300,
+  "done_24h": 5334,
   "hours_24h": 71.0
  },
  "people": [
@@ -816,7 +816,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -966,7 +966,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -997,7 +997,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -1077,7 +1077,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1141,7 +1141,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1240,7 +1240,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1472,23 +1472,23 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 571,
-   "items": 8615,
-   "last": "2026-12-07T21:04:03.582551+00:00",
-   "open": 16,
+   "done": 572,
+   "items": 8661,
+   "last": "2026-12-07T21:04:48.652606+00:00",
+   "open": 15,
    "by_type": {
     "market_local": {
-     "tasks": 571,
-     "items": 8615
+     "tasks": 572,
+     "items": 8661
     }
    },
-   "done_24h": 571,
-   "done_7d": 571,
+   "done_24h": 572,
+   "done_7d": 572,
    "first": "2026-12-07T01:04:02.182168+00:00",
    "limits": {
-    "at": "2026-12-07T21:04:05.547947+00:00",
+    "at": "2026-12-07T21:04:50.698158+00:00",
     "five_hour": {
-     "used_pct": 33.0,
+     "used_pct": 34.0,
      "resets_at": "2026-12-08T00:50:00+00:00"
     },
     "seven_day": {
@@ -1542,7 +1542,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 86,
+    "issues_complete": 80,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1648,7 +1648,7 @@
      "items": 130
     }
    },
-   "done_24h": 2,
+   "done_24h": 1,
    "done_7d": 5,
    "first": "2026-12-06T20:40:49.474248+00:00",
    "limits": null
@@ -2790,13 +2790,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn87076794_18741217e1",
-   "type": "market_local",
-   "who": "Alexander",
-   "claimed_at": "2026-12-07T20:57:09.523142+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84027691_18740716e1",
    "type": "market_local",
    "who": "Krutarth",
@@ -3366,6 +3359,17 @@
  ],
  "recent_done": [
   {
+   "task_id": "ML_sn87076794_18741217e1",
+   "type": "market_local",
+   "who": "Alexander",
+   "claimed_at": "2026-12-07T20:57:09.523142+00:00",
+   "done_at": "2026-12-07T21:04:48.652606+00:00",
+   "items": 46,
+   "tokens": 0,
+   "usage": "",
+   "notes": "3 regions; reader 1 min; width 1; feeder"
+  },
+  {
    "task_id": "ML_sn85038180_18741217e1",
    "type": "market_local",
    "who": "Alexander",
@@ -3903,17 +3907,6 @@
    "tokens": 0,
    "usage": "",
    "notes": "1 regions; reader 1 min; width 1; feeder"
-  },
-  {
-   "task_id": "ML_sn92056106_18741119e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-07T20:42:39.833282+00:00",
-   "done_at": "2026-12-07T20:48:50.415953+00:00",
-   "items": 1,
-   "tokens": 36332,
-   "usage": "",
-   "notes": "unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prelocate_batch + prefetch_zooms prompt + scan-worker; model claude-opus-5-5; usage meter not readable unattended. DOUBT: Ottumwa Grocery Market (likely store retail) kept as local; many blurred prices '?'."
   }
  ],
  "released": [
