@@ -10,7 +10,7 @@ Generated 2026-12-07 01:55 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046038 | 0 | 0 | 68 | 0 | 280 |
+| market_local | 2046028 | 0 | 0 | 78 | 0 | 280 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 44 | 53 | 5379 | 0 min ago |  | 88% | 2026-12-11 14:00 | 12 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 54 | 53 | 5379 | 0 min ago |  | 88% | 2026-12-11 14:00 | 13 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 10 | 10 | 255 | 1 min ago |  | 5% | 2026-12-12 09:58 | 26 min ago |
 | Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 0 | 108 | 26156 | 2 min ago | 57% | 60% | 2026-12-08 19:00 | 2 min ago |
 | AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 11 min ago | 77% | 24% | 2026-12-10 01:00 | 11 min ago |
@@ -55,6 +55,16 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| ML_sn85026241_18790828e1 | market_local | Claude (owner session) | 2026-12-07 01:55 | 0 min |
+| ML_sn84027670_18790828e1 | market_local | Claude (owner session) | 2026-12-07 01:55 | 0 min |
+| ML_sn95073194_18790528e1 | market_local | Claude (owner session) | 2026-12-07 01:55 | 0 min |
+| ML_sn85033611_18780626e1 | market_local | Claude (owner session) | 2026-12-07 01:55 | 0 min |
+| ML_sn85026309_18700713e1 | market_local | Claude (owner session) | 2026-12-07 01:55 | 0 min |
+| ML_sn85025947_18710105e1 | market_local | Claude (owner session) | 2026-12-07 01:55 | 0 min |
+| ML_sn84027691_18781226e1 | market_local | Claude (owner session) | 2026-12-07 01:55 | 0 min |
+| ML_sn84027398_18740528e1 | market_local | Claude (owner session) | 2026-12-07 01:55 | 0 min |
+| ML_sn84027352_18710525e1 | market_local | Claude (owner session) | 2026-12-07 01:55 | 0 min |
+| ML_sn82016419_18790829e1 | market_local | Claude (owner session) | 2026-12-07 01:55 | 0 min |
 | ML_sn84028194_18791129e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:54 | 1 min |
 | ML_sn85025948_18791127e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:54 | 1 min |
 | ML_sn96076998_18791119e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:54 | 1 min |
@@ -130,7 +140,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 18.8 h |
 | MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 18.9 h |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 21.2 h |
-| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 21.2 h |
+| AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 21.3 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 21.3 h |
 | AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 21.3 h |
 
