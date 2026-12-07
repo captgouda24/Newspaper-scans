@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:06:36.071223+00:00",
+ "generated": "2026-12-07T00:06:40.607440+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 2353877,
+   "ready": 2353878,
    "held": 0,
    "pilot": 0,
-   "claimed": 23,
+   "claimed": 22,
    "stale": 0,
    "done": 53
   },
@@ -214,7 +214,7 @@
    "done": 21,
    "items": 4954,
    "last": "2026-12-06T23:54:34.578140+00:00",
-   "open": 9,
+   "open": 8,
    "by_type": {
     "market_local": {
      "tasks": 19,
@@ -246,7 +246,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -357,7 +357,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 1,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -441,7 +441,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -622,7 +622,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 81,
+    "issues_complete": 80,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1033,13 +1033,6 @@
    "type": "market_local",
    "who": "Ame",
    "claimed_at": "2026-12-06T23:55:30.075156+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84027239_18700525e1",
-   "type": "market_local",
-   "who": "Claude (owner session)",
-   "claimed_at": "2026-12-06T23:54:34.569034+00:00",
    "stale": false
   },
   {
@@ -1786,6 +1779,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-07T00:06:39.826359+00:00",
+   "task_id": "ML_sn84027239_18700525e1",
+   "who": "Claude (owner session)",
+   "why": "orphaned by the interrupted rate test"
+  },
+  {
    "at": "2026-12-07T00:06:35.390955+00:00",
    "task_id": "ML_sn84028490_18700713e1",
    "who": "Claude (owner session)",
@@ -1836,12 +1835,6 @@
   {
    "at": "2026-12-06T23:39:48.098038+00:00",
    "task_id": "ML_sn84027239_18700216e1",
-   "who": "Claude (owner session)",
-   "why": "owner check of screen gating (batch)"
-  },
-  {
-   "at": "2026-12-06T23:39:44.173266+00:00",
-   "task_id": "ML_sn83025161_18700513e1",
    "who": "Claude (owner session)",
    "why": "owner check of screen gating (batch)"
   }
