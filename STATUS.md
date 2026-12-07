@@ -10,7 +10,7 @@ Generated 2026-12-07 20:41 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 283707 | 0 | 0 | 177 | 0 | 5243 |
+| market_local | 283707 | 0 | 0 | 176 | 0 | 5244 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,15 +19,15 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Nathan Nguyen | 2026-12-07 17:34 |  | 2 | 286 | 5651 | 0 min ago | 2% | 31% | 2026-12-09 18:00 | 0 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 15 | 503 | 7307 | 0 min ago | 18% | 47% | 2026-12-09 17:00 | 0 min ago |
-| Nathan Nguyen | 2026-12-07 17:34 |  | 3 | 285 | 5650 | 0 min ago | 2% | 31% | 2026-12-09 18:00 | 0 min ago |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 7 | 29 | 819 | 3 min ago |  |  |  | 3 min ago |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:18 |  | 0 | 31 | 684 | 4 min ago |  |  |  |  |
 | Krutarth | 2026-12-07 18:32 |  | 57 | 342 | 7385 | 27 min ago |  |  |  |  |
 | term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 2.0 h ago |  |  |  |  |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 23 | 2938 | 38916 | 2.6 h ago |  | 15% | 2026-12-14 02:01 | 2.6 h ago |
 | Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 3.5 h ago |  |  |  |  |
-| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 5.9 h ago |  | 20% | 2026-12-12 09:58 | 5.9 h ago |
+| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 6.0 h ago |  | 20% | 2026-12-12 09:58 | 6.0 h ago |
 | Lea | 2026-12-07 08:16 |  | 12 | 344 | 2875 | 6.7 h ago | 5% | 1% | 2026-12-12 05:00 | 17.6 h ago |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 40 | 100 | 13256 | 7.8 h ago | 3% | 85% | 2026-12-07 11:00 | 14.3 h ago |
 | Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 12:39 |  | 0 | 1 | 0 | 8.0 h ago |  |  |  |  |
@@ -68,7 +68,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84028490_18741015e1 | market_local | Alexander | 2026-12-07 20:38 | 3 min |
 | ML_sn88078580_18740926e1 | market_local | Alexander | 2026-12-07 20:38 | 3 min |
 | ML_sn82016419_18740821e1 | market_local | Alexander | 2026-12-07 20:38 | 3 min |
-| ML_sn82015854_18741119e1 | market_local | Nathan Nguyen | 2026-12-07 20:36 | 5 min |
 | ML_sn85038222_18740924e1 | market_local | Nathan Nguyen | 2026-12-07 20:36 | 5 min |
 | ML_sn92056106_18740917e1 | market_local | Nathan Nguyen | 2026-12-07 20:36 | 5 min |
 | ML_sn85026241_18740820e1 | market_local | Krutarth | 2026-12-07 20:14 | 27 min |
@@ -105,11 +104,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038088_18740619e1 | market_local | Krutarth | 2026-12-07 20:06 | 36 min |
 | ML_sn82016419_18740417e1_R | market_local | Krutarth | 2026-12-07 20:06 | 36 min |
 | ML_sn84022835_18740402e1 | market_local | Krutarth | 2026-12-07 20:06 | 36 min |
-| ML_sn85026034_18740619e1 | market_local | Krutarth | 2026-12-07 20:03 | 38 min |
-| ML_sn84027186_18740619e1 | market_local | Krutarth | 2026-12-07 20:03 | 38 min |
-| ML_sn85038121_18740618e1 | market_local | Krutarth | 2026-12-07 20:03 | 38 min |
-| ML_sn85026241_18740521e1 | market_local | Krutarth | 2026-12-07 20:03 | 38 min |
-| ML_sn82016419_18740424e1 | market_local | Krutarth | 2026-12-07 20:03 | 38 min |
+| ML_sn85026034_18740619e1 | market_local | Krutarth | 2026-12-07 20:03 | 39 min |
+| ML_sn84027186_18740619e1 | market_local | Krutarth | 2026-12-07 20:03 | 39 min |
+| ML_sn85038121_18740618e1 | market_local | Krutarth | 2026-12-07 20:03 | 39 min |
+| ML_sn85026241_18740521e1 | market_local | Krutarth | 2026-12-07 20:03 | 39 min |
+| ML_sn82016419_18740424e1 | market_local | Krutarth | 2026-12-07 20:03 | 39 min |
 | ML_sn85038121_18740521e1 | market_local | Krutarth | 2026-12-07 19:59 | 42 min |
 | ML_sn84027329_18740521e1 | market_local | Krutarth | 2026-12-07 19:59 | 42 min |
 | ML_sn83035083_18740521e1 | market_local | Krutarth | 2026-12-07 19:59 | 42 min |
@@ -255,6 +254,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn82015854_18741119e1 | market_local | Nathan Nguyen | 2026-12-07 20:41 | 5 min |  | unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prel... |
 | ML_sn84028194_18741017e1 | market_local | Alexander | 2026-12-07 20:41 | 5 min |  | 1 regions; reader 1 min; width 2; feeder |
 | ML_sn85038088_18740918e1 | market_local | Nathan Nguyen | 2026-12-07 20:41 | 5 min |  | unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prel... |
 | ML_sn84027186_18741016e1 | market_local | Alexander | 2026-12-07 20:41 | 5 min |  | 2 regions; reader 1 min; width 2; feeder |
@@ -279,7 +279,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038121_18741015e1 | market_local | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:37 | 4 min |  | budget: one hour ending 2026-12-07 21:18:12 UTC; hour-run task 20; GPT-6.1 Sol, medium; usage unavailable, tokens 0 (no estimate); 1 loca... |
 | ML_sn85026034_18740918e1 | market_local | Nathan Nguyen | 2026-12-07 20:37 | 1 min |  | 0 regions: nothing to read (prelocate_batch); unattended scheduled run; hand claim per routine prompt; model claude-opus-5-5 |
 | ML_sn84020109_18741022e1 | market_local | Alexander | 2026-12-07 20:37 | 1 min |  | 0 regions: nothing to read (feeder) |
-| ML_sn85038222_18741015e1 | market_local | Alexander | 2026-12-07 20:37 | 1 min |  | 0 regions: nothing to read (feeder) |
 
 ## Recently released (latest 10)
 
