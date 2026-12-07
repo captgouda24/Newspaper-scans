@@ -1,0 +1,18 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn94056414_18841127e1",
+ "pages_checked": [1, 3],
+ "reports": [
+  {"page_seq": 3, "bbox": [0.635, 0.015, 0.785, 0.119], "distant": true, "heading": "THE MARKETS. OMAHA.", "market_place": "Omaha", "rows": []},
+  {"page_seq": 3, "bbox": [0.635, 0.120, 0.785, 0.141], "distant": true, "heading": "NEW YORK.", "market_place": "New York", "rows": []},
+  {"page_seq": 3, "bbox": [0.635, 0.143, 0.785, 0.188], "distant": true, "heading": "CHICAGO.", "market_place": "Chicago", "rows": []},
+  {"page_seq": 3, "bbox": [0.635, 0.190, 0.785, 0.218], "distant": true, "heading": "ST. LOUIS.", "market_place": "St. Louis", "rows": []},
+  {"page_seq": 3, "bbox": [0.635, 0.220, 0.785, 0.249], "distant": true, "heading": "KANSAS CITY.", "market_place": "Kansas City", "rows": []},
+  {"page_seq": 3, "bbox": [0.635, 0.252, 0.785, 0.50], "distant": true, "heading": "CHICAGO LIVE STOCK MARKET.", "market_place": "Chicago", "rows": []}
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": []
+ },
+ "notes": "McCook, Neb. paper. Page 1 region is a Hayden & Co. store ad ('Highest Market Price paid for Produce', 'Perfection Flour $2 per cwt'): no price list, skipped. Page 3 'THE MARKETS.' column has only distant markets (Omaha, New York, Chicago, St. Louis, Kansas City) plus a prose Chicago live stock report; Omaha (~250 mi away) treated as distant. Chicago live stock prose continues past y=0.50; its box bottom is approximate (not followed further). No local market found in this issue."
+}
