@@ -19,9 +19,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Krutarth | 2026-12-07 18:32 |  | 14 | 25 | 790 | 0 min ago |  |  |  |  |
-| Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 6 | 6 | 105 | 5 min ago |  |  |  | 5 min ago |
-| Nathan Nguyen | 2026-12-07 17:34 |  | 10 | 158 | 5560 | 12 min ago | 11% | 28% | 2026-12-09 18:00 | 12 min ago |
+| Krutarth | 2026-12-07 18:32 |  | 14 | 25 | 789 | 0 min ago |  |  |  |  |
+| Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 6 | 6 | 105 | 5 min ago |  |  |  | 6 min ago |
+| Nathan Nguyen | 2026-12-07 17:34 |  | 10 | 158 | 5560 | 12 min ago | 11% | 28% | 2026-12-09 18:00 | 13 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 0 | 263 | 3615 | 22 min ago | 11% | 40% | 2026-12-09 17:00 | 22 min ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 23 | 2938 | 38916 | 30 min ago |  | 15% | 2026-12-14 02:01 | 30 min ago |
 | Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 84 min ago |  |  |  |  |
@@ -44,7 +44,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 38.5 h ago |  |  |  |  |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 39.5 h ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 45.7 h ago |  |  |  |  |
-| Claude pilot L |  |  | 0 | 1 | 25 | 47.9 h ago |  |  |  |  |
+| Claude pilot L |  |  | 0 | 1 | 25 | 48.0 h ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 2.0 d ago |  |  |  |  |
 | Claude pilot E |  |  | 0 | 4 | 100 | 2.0 d ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 2.0 d ago |  |  |  |  |
@@ -201,10 +201,10 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn83035083_18720321e1_R | market_local | Krutarth | 2026-12-07 18:35 | 2 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn83035216_18721116e1_R | market_local | Krutarth | 2026-12-07 18:35 | 2 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn82016419_18720719e1_R | market_local | Krutarth | 2026-12-07 18:35 | 1 min |  | 2 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn83035083_18720711e1_R | market_local | Krutarth | 2026-12-07 18:35 | 1 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
-| ML_sn83035083_18720321e1_R | market_local | Krutarth | 2026-12-07 18:34 | 1 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn84020109_18720411e1_R | market_local | Krutarth | 2026-12-07 18:34 | 1 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn84020109_18711019e1_R | market_local | Krutarth | 2026-12-07 18:34 | 0 min |  | 0 regions: nothing to read (feeder); lanes.py claude x20 |
 | ML_sn85034457_18730918e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:30 | 7 min |  | 1 regions; reader 0 min; width 1; feeder; Gemini 4 Neon (Medium), Antigravity lean-reader |
