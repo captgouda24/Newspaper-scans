@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T23:02:04.192862+00:00",
+ "generated": "2026-12-07T23:02:11.978886+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 282736,
    "held": 0,
    "pilot": 0,
-   "claimed": 128,
+   "claimed": 127,
    "stale": 0,
-   "done": 6441
+   "done": 6442
   },
   "market_tables": {
    "ready": 10,
@@ -66,7 +66,7 @@
   "printed_pages_per_image": 2
  },
  "local_markets": {
-  "expected_left": 140101,
+  "expected_left": 140100,
   "expected_note": "sample left plus expected reads after the screen; 231 of 509 fully sampled paper-decades print local markets",
   "screen_total": 24216,
   "screen_done": 2214,
@@ -76,17 +76,32 @@
   "issues_skipped": 13726,
   "issues_total": 288419,
   "issues_quarterly": 0,
-  "issues_done": 5660,
-  "issues_with_local": 2091,
-  "price_rows": 79181,
+  "issues_done": 5661,
+  "issues_with_local": 2092,
+  "price_rows": 79198,
   "papers_total": 2872,
   "papers_seen": 269,
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-07T23:02:05.698947+00:00",
+  "generated": "2026-12-07T23:02:13.592082+00:00",
   "active_min": 30,
   "people": [
+   {
+    "who": "Krutarth",
+    "status": "working",
+    "open": 28,
+    "open_by_type": {
+     "market_local": 28
+    },
+    "oldest_claim": "2026-12-07T19:53:59.152232+00:00",
+    "last": "2026-12-07T23:02:10.705144+00:00",
+    "done_1h": 4,
+    "done_24h": 343,
+    "done_7d": 346,
+    "hours_7d": 5.24,
+    "per_hour_7d": 66.0
+   },
    {
     "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
     "status": "working",
@@ -101,21 +116,6 @@
     "done_7d": 3901,
     "hours_7d": 19.54,
     "per_hour_7d": 199.6
-   },
-   {
-    "who": "Krutarth",
-    "status": "working",
-    "open": 29,
-    "open_by_type": {
-     "market_local": 29
-    },
-    "oldest_claim": "2026-12-07T19:53:59.152232+00:00",
-    "last": "2026-12-07T23:01:05.883328+00:00",
-    "done_1h": 3,
-    "done_24h": 342,
-    "done_7d": 345,
-    "hours_7d": 5.22,
-    "per_hour_7d": 66.1
    },
    {
     "who": "Alexander",
@@ -152,7 +152,7 @@
     "open_by_type": {},
     "oldest_claim": "",
     "last": "2026-12-07T22:52:28.180827+00:00",
-    "done_1h": 26,
+    "done_1h": 25,
     "done_24h": 391,
     "done_7d": 391,
     "hours_7d": 19.14,
@@ -590,16 +590,16 @@
   "types": {
    "market_local": {
     "done_1h": 569,
-    "done_24h": 6436,
-    "done_7d": 6441,
-    "hours_7d": 89.2,
+    "done_24h": 6437,
+    "done_7d": 6442,
+    "hours_7d": 89.22,
     "people_7d": 17,
-    "items_7d": 89865,
+    "items_7d": 89882,
     "tokens_7d": 13927616,
     "week_pct": 141.0,
     "week_pct_tasks": 5334,
     "per_person_hour": 72.2,
-    "left": 140101,
+    "left": 140100,
     "left_note": "sample left plus expected reads after the screen; 231 of 509 fully sampled paper-decades print local markets",
     "person_hours_left": 1940,
     "week_pct_per_task": 0.026,
@@ -699,7 +699,7 @@
   },
   "working_now": 5,
   "done_1h": 569,
-  "done_24h": 6436,
+  "done_24h": 6437,
   "hours_24h": 89.1
  },
  "people": [
@@ -814,7 +814,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -964,7 +964,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1139,7 +1139,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 5,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1238,7 +1238,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1281,22 +1281,22 @@
    },
    "checked": "2026-12-07T22:31:37.011220+00:00",
    "calib": [],
-   "done": 345,
-   "items": 7405,
-   "last": "2026-12-07T23:01:05.883328+00:00",
-   "open": 29,
+   "done": 346,
+   "items": 7422,
+   "last": "2026-12-07T23:02:10.705144+00:00",
+   "open": 28,
    "by_type": {
     "market_local": {
-     "tasks": 342,
-     "items": 7077
+     "tasks": 343,
+     "items": 7094
     },
     "ads_page": {
      "tasks": 3,
      "items": 328
     }
    },
-   "done_24h": 342,
-   "done_7d": 345,
+   "done_24h": 343,
+   "done_7d": 346,
    "first": "2026-12-06T05:56:31.739092+00:00",
    "limits": null
   },
@@ -1505,7 +1505,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 34,
+    "issues_complete": 28,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1540,7 +1540,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 80,
+    "issues_complete": 91,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -2865,13 +2865,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84027329_18740416e1",
-   "type": "market_local",
-   "who": "Krutarth",
-   "claimed_at": "2026-12-07T19:59:43.483734+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn85038158_18760120e1_R",
    "type": "market_local",
    "who": "Alexander",
@@ -3034,6 +3027,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn84027329_18740416e1",
+   "type": "market_local",
+   "who": "Krutarth",
+   "claimed_at": "2026-12-07T19:59:43.483734+00:00",
+   "done_at": "2026-12-07T23:02:10.705144+00:00",
+   "items": 17,
+   "tokens": 0,
+   "usage": "",
+   "notes": "3 regions; reader 0 min; width 20; feeder; lanes.py claude x20"
+  },
   {
    "task_id": "ML_sn85038088_18760721e1",
    "type": "market_local",
@@ -3572,17 +3576,6 @@
    "tokens": 0,
    "usage": "",
    "notes": "1 regions; reader 0 min; width 25; feeder; lanes.py codex x25"
-  },
-  {
-   "task_id": "ML_sn85026421_18740312e1",
-   "type": "market_local",
-   "who": "Krutarth",
-   "claimed_at": "2026-12-07T19:56:31.426715+00:00",
-   "done_at": "2026-12-07T22:56:30.743059+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "1 regions; reader 0 min; width 20; feeder; lanes.py claude x20"
   }
  ],
  "released": [
