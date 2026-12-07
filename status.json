@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T01:05:05.116803+00:00",
+ "generated": "2026-12-07T01:05:24.304703+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 2046236,
    "held": 0,
    "pilot": 0,
-   "claimed": 26,
+   "claimed": 25,
    "stale": 0,
-   "done": 112
+   "done": 113
   },
   "market_tables": {
    "ready": 10,
@@ -84,22 +84,22 @@
   "papers_with_local": 21
  },
  "activity": {
-  "generated": "2026-12-07T01:05:06.189888+00:00",
+  "generated": "2026-12-07T01:05:25.326227+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Alexander",
     "status": "working",
-    "open": 14,
+    "open": 13,
     "open_by_type": {
-     "market_local": 14
+     "market_local": 13
     },
-    "oldest_claim": "2026-12-07T01:04:02.182168+00:00",
-    "last": "2026-12-07T01:05:04.229080+00:00",
-    "done_1h": 1,
-    "done_24h": 1,
-    "done_7d": 1,
-    "hours_7d": 0.01,
+    "oldest_claim": "2026-12-07T01:04:02.184636+00:00",
+    "last": "2026-12-07T01:05:21.751889+00:00",
+    "done_1h": 2,
+    "done_24h": 2,
+    "done_7d": 2,
+    "hours_7d": 0.02,
     "per_hour_7d": null
    },
    {
@@ -489,41 +489,23 @@
    }
   ],
   "types": {
-   "ads_page": {
-    "done_1h": 0,
-    "done_24h": 111,
-    "done_7d": 111,
-    "hours_7d": 21.05,
-    "people_7d": 9,
-    "items_7d": 8322,
-    "tokens_7d": 35551985,
-    "week_pct": 0.0,
-    "week_pct_tasks": 1,
-    "per_person_hour": 5.3,
-    "left": 9218375,
-    "left_note": "",
-    "person_hours_left": 1748169,
-    "week_pct_per_task": null,
-    "weekly_allowances_left": null,
-    "tokens_per_task": 320288
-   },
    "market_local": {
-    "done_1h": 61,
-    "done_24h": 112,
-    "done_7d": 112,
-    "hours_7d": 2.15,
+    "done_1h": 62,
+    "done_24h": 113,
+    "done_7d": 113,
+    "hours_7d": 2.17,
     "people_7d": 7,
     "items_7d": 1844,
-    "tokens_7d": 2070093,
+    "tokens_7d": 2084835,
     "week_pct": 14.0,
-    "week_pct_tasks": 100,
+    "week_pct_tasks": 101,
     "per_person_hour": 52.1,
     "left": 735284,
     "left_note": "sample left plus expected reads after the screen; assumes 35% of paper-decades print local markets until 20 are fully sampled",
-    "person_hours_left": 14115,
-    "week_pct_per_task": 0.14,
-    "weekly_allowances_left": 1029.4,
-    "tokens_per_task": 18483
+    "person_hours_left": 14120,
+    "week_pct_per_task": 0.139,
+    "weekly_allowances_left": 1019.2,
+    "tokens_per_task": 18450
    },
    "dun_refbook_pages": {
     "done_1h": 0,
@@ -542,6 +524,24 @@
     "week_pct_per_task": 0.889,
     "weekly_allowances_left": 146.5,
     "tokens_per_task": 250110
+   },
+   "ads_page": {
+    "done_1h": 0,
+    "done_24h": 111,
+    "done_7d": 111,
+    "hours_7d": 21.05,
+    "people_7d": 9,
+    "items_7d": 8322,
+    "tokens_7d": 35551985,
+    "week_pct": 0.0,
+    "week_pct_tasks": 1,
+    "per_person_hour": 5.3,
+    "left": 9218375,
+    "left_note": "",
+    "person_hours_left": 1748169,
+    "week_pct_per_task": null,
+    "weekly_allowances_left": null,
+    "tokens_per_task": 320288
    },
    "map_edges": {
     "done_1h": 0,
@@ -599,8 +599,8 @@
    }
   },
   "working_now": 4,
-  "done_1h": 61,
-  "done_24h": 376,
+  "done_1h": 62,
+  "done_24h": 377,
   "hours_24h": 33.0
  },
  "people": [
@@ -848,7 +848,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -912,7 +912,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 2,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -996,7 +996,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1179,21 +1179,21 @@
    },
    "checked": "2026-12-07T01:03:18.483261+00:00",
    "calib": [],
-   "done": 1,
+   "done": 2,
    "items": 0,
-   "last": "2026-12-07T01:05:04.229080+00:00",
-   "open": 14,
+   "last": "2026-12-07T01:05:21.751889+00:00",
+   "open": 13,
    "by_type": {
     "market_local": {
-     "tasks": 1,
+     "tasks": 2,
      "items": 0
     }
    },
-   "done_24h": 1,
-   "done_7d": 1,
-   "first": "2026-12-07T01:04:02.186935+00:00",
+   "done_24h": 2,
+   "done_7d": 2,
+   "first": "2026-12-07T01:04:02.182168+00:00",
    "limits": {
-    "at": "2026-12-07T01:04:28.783364+00:00",
+    "at": "2026-12-07T01:05:23.515294+00:00",
     "five_hour": {
      "used_pct": 1.0,
      "resets_at": "2026-12-07T04:50:00+00:00"
@@ -1214,7 +1214,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 36,
+    "issues_complete": 34,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1249,7 +1249,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 81,
+    "issues_complete": 80,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1679,13 +1679,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84020109_18711130e1_R",
-   "type": "market_local",
-   "who": "Alexander",
-   "claimed_at": "2026-12-07T01:04:02.182168+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn83035174_18700119e1",
    "type": "market_local",
    "who": "Alexander",
@@ -1918,6 +1911,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn84020109_18711130e1_R",
+   "type": "market_local",
+   "who": "Alexander",
+   "claimed_at": "2026-12-07T01:04:02.182168+00:00",
+   "done_at": "2026-12-07T01:05:21.751889+00:00",
+   "items": 0,
+   "tokens": 14742,
+   "usage": "",
+   "notes": "budget: as much as I can spare; Opus 5.5 coordinator, opus worker; usage meter 1% at start"
+  },
   {
    "task_id": "ML_sn87076794_18711130e1",
    "type": "market_local",
@@ -2456,17 +2460,6 @@
    "tokens": 27384,
    "usage": "53% \u2192 55%",
    "notes": "model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; 1 local (Oskaloosa Price Current, Mattison & Bro.); 2 distant (Chicago); uncertain: Beef cattle 4 ??@5 5?, Hay prairie 5 ??@7 00, Hay timothy 8 ??@9 00, Oil Carbon 50@?0; Flour Fall 2 50@2 00 as printed; usage 53%->55% (batch of 16 read issues)"
-  },
-  {
-   "task_id": "ML_sn84028490_18700420e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T23:55:30.079815+00:00",
-   "done_at": "2026-12-07T00:08:35.339637+00:00",
-   "items": 24,
-   "tokens": 23174,
-   "usage": "53% \u2192 55%",
-   "notes": "model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local (Canton MARKETS); 2 distant; CAUTION: figure column not level with labels, paired in printed order; smudged: Coffee 25@30, Rags 2\u00bd@3, Veal 7@9 - owner check advised; usage 53%->55% (batch of 16 read issues)"
   }
  ],
  "released": [
