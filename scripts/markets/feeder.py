@@ -431,6 +431,23 @@ def spot_filter(tid, reg, prm):
     return spots.pin(reg, spot)[0]
 
 
+# ---------------------------------------------------------------- distant-market filter (scripts/markets/distant_filter.py)
+# Drop regions whose OCR heading names a big distant market (Chicago, New York, ...) with no local cue, before a reader
+# sees them; never the paper's own city's market. OFF by default: replay in output/cost_tests/distant_filter.md.
+# Turn on with MARKET_DISTANT_FILTER=1. 1 in USUAL_AUDIT issues is left whole, to keep measuring what it would drop.
+DISTANT_FILTER = os.environ.get("MARKET_DISTANT_FILTER", "0") == "1"
+
+
+def distant_filter(tid, reg, prm, W):
+    if not DISTANT_FILTER or int(__import__("hashlib").md5(tid.encode()).hexdigest(), 16) % USUAL_AUDIT == 0:
+        return reg
+    import distant_filter as DFm
+    try:
+        return DFm.apply(reg, prm, W)
+    except Exception:
+        return reg      # never lose an issue to the filter
+
+
 def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
     """Claim `chunk` issues (one commit), pre-locate them from the OCR, finish the empty ones (one commit) and
     add the flagged ones to the ready list. Returns the number claimed (0: no market_local work open)."""
@@ -484,6 +501,7 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
         if pr.returncode == 0:
             reg = page_filter(t["claimed"], json.load(open(os.path.join(W, "regions.json"), encoding="utf-8")))
             reg = spot_filter(t["claimed"], reg, json.load(open(P, encoding="utf-8")))
+            reg = distant_filter(t["claimed"], reg, json.load(open(P, encoding="utf-8")), W)
             json.dump(reg, open(os.path.join(W, "regions.json"), "w", encoding="utf-8"), indent=1)
             if reg["regions"] or reg.get("pages_without_ocr"):
                 # every zoom the reader needs, fetched now at no model cost; None: the reader fetches its own
