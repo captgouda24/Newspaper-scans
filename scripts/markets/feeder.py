@@ -27,7 +27,6 @@ import argparse, concurrent.futures, contextlib, datetime as dt, json, os, re, s
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
-sys.path.insert(0, str(ROOT / "scripts"))
 MAX_WIDTH = 24          # 24 readers ran at once in one session in the 2026-12-06 test (the most tested, not a known limit)
 START_WIDTH = 8
 READER_MIN = 5.0        # typical minutes a reader takes (updated from measurements)
