@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:09:00.705987+00:00",
+ "generated": "2026-12-07T00:09:08.130545+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 2353881,
    "held": 0,
    "pilot": 0,
-   "claimed": 6,
+   "claimed": 5,
    "stale": 0,
-   "done": 66
+   "done": 67
   },
   "market_tables": {
    "ready": 10,
@@ -67,19 +67,19 @@
  },
  "local_markets": {
   "screen_total": 26723,
-  "screen_done": 17,
+  "screen_done": 18,
   "eras_total": 6265,
-  "eras_open": 18,
+  "eras_open": 19,
   "eras_closed": 0,
   "issues_skipped": 0,
   "issues_total": 2353952,
   "issues_quarterly": 0,
-  "issues_done": 65,
-  "issues_with_local": 31,
-  "price_rows": 1369,
+  "issues_done": 66,
+  "issues_with_local": 32,
+  "price_rows": 1402,
   "papers_total": 3173,
   "papers_seen": 30,
-  "papers_with_local": 18
+  "papers_with_local": 19
  },
  "people": [
   {
@@ -246,7 +246,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,7 +277,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -357,7 +357,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 2,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -365,14 +365,14 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 60,
-   "items": 25604,
-   "last": "2026-12-07T00:08:57.987552+00:00",
-   "open": 1,
+   "done": 61,
+   "items": 25637,
+   "last": "2026-12-07T00:09:05.281200+00:00",
+   "open": 0,
    "by_type": {
     "market_local": {
-     "tasks": 42,
-     "items": 1093
+     "tasks": 43,
+     "items": 1126
     },
     "dun_refbook_pages": {
      "tasks": 8,
@@ -383,11 +383,11 @@
      "items": 399
     }
    },
-   "done_24h": 58,
-   "done_7d": 60,
+   "done_24h": 59,
+   "done_7d": 61,
    "first": "2026-12-05T21:42:58.801741+00:00",
    "limits": {
-    "at": "2026-12-07T00:09:00.064859+00:00",
+    "at": "2026-12-07T00:09:07.397962+00:00",
     "five_hour": {
      "used_pct": 17.0,
      "resets_at": "2026-12-07T04:50:00+00:00"
@@ -587,7 +587,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 32,
+    "issues_complete": 27,
     "market_reports": 69,
     "quotes": 763
    },
@@ -622,7 +622,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 94,
+    "issues_complete": 93,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1001,13 +1001,6 @@
  ],
  "in_progress": [
   {
-   "task_id": "ML_sn87075001_18700826e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T23:55:30.106412+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84026822_18700203e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -1114,6 +1107,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn87075001_18700826e1",
+   "type": "market_local",
+   "who": "Ame",
+   "claimed_at": "2026-12-06T23:55:30.106412+00:00",
+   "done_at": "2026-12-07T00:09:05.281200+00:00",
+   "items": 33,
+   "tokens": 32462,
+   "usage": "53% \u2192 55%",
+   "notes": "model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; 1 local (M'Connelsville Market, just outside flagged box); 3 distant; uncertain: EGGS ?2 cts. (damaged digit); usage 53%->55% (batch of 16 read issues)"
+  },
   {
    "task_id": "ML_sn84028385_18700713e1",
    "type": "market_local",
@@ -1652,17 +1656,6 @@
    "tokens": 32190,
    "usage": "",
    "notes": "4 regions; reader 3 min; width 8; feeder; owner live test of feeder"
-  },
-  {
-   "task_id": "ML_sn84027183_18700414e1",
-   "type": "market_local",
-   "who": "Claude (owner session)",
-   "claimed_at": "2026-12-06T23:27:56.834507+00:00",
-   "done_at": "2026-12-06T23:31:50.576263+00:00",
-   "items": 0,
-   "tokens": 24442,
-   "usage": "",
-   "notes": "3 regions; reader 2 min; width 8; feeder; owner live test of feeder"
   }
  ],
  "released": [
