@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-07 00:32 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-07 00:33 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -19,16 +19,16 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Solo Test (Claude) |  |  | 6 | 0 | 0 | 0 min ago |  |  |  |  |
-| Ame | 2026-12-07 00:30 | dun_refbook_pages: pass | 5 | 61 | 25637 | 2 min ago | 17% | 55% | 2026-12-08 19:00 | 24 min ago |
-| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:28 |  | 0 | 0 | 0 | 4 min ago |  |  |  |  |
-| Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 23 min ago | 18% | 18% | 2026-12-11 16:00 | 22 min ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 59 min ago |  | 86% | 2026-12-11 14:00 | 59 min ago |
+| Solo Test (Claude) |  |  | 6 | 0 | 0 | 1 min ago |  |  |  |  |
+| Ame | 2026-12-07 00:30 | dun_refbook_pages: pass | 5 | 61 | 25637 | 3 min ago | 17% | 55% | 2026-12-08 19:00 | 25 min ago |
+| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:28 |  | 0 | 0 | 0 | 5 min ago |  |  |  |  |
+| Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 23 min ago | 18% | 18% | 2026-12-11 16:00 | 23 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 60 min ago |  | 86% | 2026-12-11 14:00 | 60 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 3.4 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 3.4 h ago | 35% | 85% | 2026-12-07 11:00 | 3.4 h ago |
-| Nathan Nguyen | 2026-12-06 23:33 |  | 0 | 100 | 4631 | 5.4 h ago | 81% | 24% | 2026-12-09 18:00 | 5.4 h ago |
+| Nathan Nguyen | 2026-12-07 00:33 |  | 0 | 100 | 4631 | 5.4 h ago | 81% | 24% | 2026-12-09 18:00 | 5.4 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 16.1 h ago |  | 99% | 2026-12-09 20:00 | 16.1 h ago |
-| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 17.4 h ago |  |  |  |  |
+| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 17.5 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 17.9 h ago |  |  |  |  |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 18.1 h ago |  |  |  |  |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 19.8 h ago |  |  |  |  |
@@ -41,7 +41,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot H |  |  | 0 | 2 | 50 | 30.2 h ago |  |  |  |  |
 | Claude pilot G |  |  | 0 | 2 | 50 | 30.2 h ago |  |  |  |  |
 | Claude pilot J |  |  | 0 | 1 | 25 | 30.2 h ago |  |  |  |  |
-| Claude pilot I |  |  | 0 | 1 | 25 | 30.2 h ago |  |  |  |  |
+| Claude pilot I |  |  | 0 | 1 | 25 | 30.3 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 30.4 h ago |  |  |  |  |
 | Claude pilot F |  |  | 0 | 2 | 50 | 30.5 h ago |  |  |  |  |
 | Claude pilot D |  |  | 0 | 2 | 50 | 30.5 h ago |  |  |  |  |
@@ -52,23 +52,23 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn83035595_18710331e1 | market_local | Solo Test (Claude) | 2026-12-07 00:32 | 0 min |
-| ML_sn85038238_18701104e1 | market_local | Solo Test (Claude) | 2026-12-07 00:32 | 0 min |
-| ML_sn85038115_18700118e1 | market_local | Solo Test (Claude) | 2026-12-07 00:32 | 0 min |
-| ML_sn84027352_18700818e1 | market_local | Solo Test (Claude) | 2026-12-07 00:32 | 0 min |
-| ML_sn84024207_18700224e1 | market_local | Solo Test (Claude) | 2026-12-07 00:32 | 0 min |
-| ML_sn82016419_18700715e1 | market_local | Solo Test (Claude) | 2026-12-07 00:32 | 0 min |
-| ML_sn87076794_18700610e1 | market_local | Ame | 2026-12-07 00:31 | 2 min |
-| ML_sn85038229_18700415e1 | market_local | Ame | 2026-12-07 00:31 | 2 min |
-| ML_sn85026309_18700525e1 | market_local | Ame | 2026-12-07 00:31 | 2 min |
-| ML_sn84028385_18700525e1 | market_local | Ame | 2026-12-07 00:31 | 2 min |
-| ML_sn84027239_18700216e1 | market_local | Ame | 2026-12-07 00:31 | 2 min |
-| MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.4 h |
-| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.4 h |
-| MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.4 h |
-| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.4 h |
-| MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.4 h |
-| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 17.5 h |
+| ML_sn83035595_18710331e1 | market_local | Solo Test (Claude) | 2026-12-07 00:32 | 1 min |
+| ML_sn85038238_18701104e1 | market_local | Solo Test (Claude) | 2026-12-07 00:32 | 1 min |
+| ML_sn85038115_18700118e1 | market_local | Solo Test (Claude) | 2026-12-07 00:32 | 1 min |
+| ML_sn84027352_18700818e1 | market_local | Solo Test (Claude) | 2026-12-07 00:32 | 1 min |
+| ML_sn84024207_18700224e1 | market_local | Solo Test (Claude) | 2026-12-07 00:32 | 1 min |
+| ML_sn82016419_18700715e1 | market_local | Solo Test (Claude) | 2026-12-07 00:32 | 1 min |
+| ML_sn87076794_18700610e1 | market_local | Ame | 2026-12-07 00:31 | 3 min |
+| ML_sn85038229_18700415e1 | market_local | Ame | 2026-12-07 00:31 | 3 min |
+| ML_sn85026309_18700525e1 | market_local | Ame | 2026-12-07 00:31 | 3 min |
+| ML_sn84028385_18700525e1 | market_local | Ame | 2026-12-07 00:31 | 3 min |
+| ML_sn84027239_18700216e1 | market_local | Ame | 2026-12-07 00:31 | 3 min |
+| MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.5 h |
+| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.5 h |
+| MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.5 h |
+| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.5 h |
+| MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.5 h |
+| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 17.6 h |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 19.9 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 19.9 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 19.9 h |
