@@ -123,7 +123,7 @@ def check_repo(a):
              "if it is a copy of the project.")
     rc, br = git("rev-parse", "--abbrev-ref", "HEAD")
     br = br.strip()
-    if br != "main":
+    if br != "main" and not a.headless:
         fail(f"this checkout is on branch `{br}`, not `main`.",
              "run `git checkout main` (the instructions and scripts on main are the current ones), then run this again.")
         return False
@@ -136,7 +136,7 @@ def check_repo(a):
     behind = int((git("rev-list", "--count", "HEAD..origin/main")[1].strip() or "0"))
     ahead = int((git("rev-list", "--count", "origin/main..HEAD")[1].strip() or "0"))
     dirty = [l for l in git("status", "--porcelain", "--untracked-files=no")[1].splitlines() if l.strip()]
-    if behind and not a.no_fix:
+    if behind and not a.no_fix and br == "main":
         rc, out = git("pull", "--ff-only", "--quiet", "origin", "main", timeout=300)
         if rc == 0:
             ok(f"updated your copy of the repository ({behind} new commits from main). Re-read the instructions "
@@ -302,7 +302,7 @@ def check_agent(q, a, engine):
     elif engine == "codex":
         exe = shutil.which("codex")
         if not exe:
-            if kind == "codex":
+            if kind == "codex" and not a.headless:
                 note("the `codex` command is not on PATH here, so scripts/lanes.py can't start Codex readers from this "
                      "shell; work inside this chat with feeder.py solo (printed below), or install the Codex CLI.")
                 return good
@@ -313,9 +313,9 @@ def check_agent(q, a, engine):
         if rc != 0 or re.search(r"not logged in", out, re.I):
             good = False
             fail("the `codex` command is not logged in.", "run `codex login` and sign in with your ChatGPT plan, then run this again.")
-        elif re.search(r"api key", out, re.I):
+        elif re.search(r"api key", out, re.I) or (a.headless and "chatgpt" not in out.lower()):
             good = False
-            fail("`codex` is logged in with a paid API key, and the project uses no paid APIs.",
+            fail("Codex login status did not confirm ChatGPT subscription access.",
                  "run `codex logout`, then `codex login` with your ChatGPT plan, then run this again.")
         else:
             ok("`codex` is installed and logged in")
@@ -387,8 +387,8 @@ def next_steps(q, a, engine):
               "and releases unread issues.")
         print("  Inside one Claude Code chat instead: COLLABORATE.md, \"What the session does\" (feeder.py run / next / finish).")
     elif engine == "codex":
-        print(f'  {cmd("lanes.py", "--who", chr(34) + who + chr(34), "--engine codex --lanes 40")}')
-        print("    40 headless Codex readers at once, from a normal terminal (not inside Codex).")
+        print(f'  {cmd("lanes.py", "--who", chr(34) + who + chr(34), "--engine codex --lanes 2")}')
+        print("    2 headless Codex readers at once, from a normal terminal (not inside Codex).")
         print(f'  Inside one Codex chat instead: {cmd("markets/feeder.py", "solo", "--who", chr(34) + who + chr(34))}'
               "   (then follow what it prints; AGENTS.md, \"The loop\")")
     else:
@@ -401,6 +401,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--who", default="", help='your name; non-Claude models add the model, e.g. "Jane Roe (GPT-6.1 Sol, medium)"')
     ap.add_argument("--engine", choices=["claude", "codex", "gemini"], default=None)
+    ap.add_argument("--headless", action="store_true", help="require subscription Codex CLI and a fresh weekly meter")
     ap.add_argument("--no-fix", action="store_true", help="only check; don't run git pull")
     ap.add_argument("--skip-network", action="store_true", help="skip the web requests to loc.gov and huggingface.co")
     a = ap.parse_args()
@@ -417,7 +418,12 @@ def main():
     q = load_queue()
     have_queue = check_queue(q, a) if repo_ok else False
     check_network(a)
-    engine = guess_engine(q, a)
+    engine = "codex" if a.headless else guess_engine(q, a)
+    if a.headless:
+        from lanes import codex_verdict, read_meters
+        import time
+        if codex_verdict(read_meters("codex", q), 100, 100, time.time())[0] == "unknown":
+            fail("weekly usage unavailable or stale", "refresh the Codex usage reading and retry")
     check_agent(q, a, engine)
     who_ok = check_who(q, a, engine, have_queue)
     if have_queue and who_ok and not FAILS:

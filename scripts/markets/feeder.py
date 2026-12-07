@@ -239,6 +239,22 @@ def pace(s, lim):
 
 
 # ---------------------------------------------------------------- background loop
+def reconcile(who, state, queue_dir):
+    """Recover a stopped supervisor's handoffs from a synchronized queue snapshot."""
+    ready = []
+    for item in list(state.get("handed", {}).values()) + state.get("ready", []):
+        tid = item["task_id"]
+        done = queue_dir / "done" / f"{tid}.json"
+        claim = queue_dir / "claims" / f"{tid}.json"
+        if done.exists():
+            record = json.loads(done.read_text())
+            if record.get("who") == who and tid not in state["finished"]:
+                state["finished"].append(tid)
+        elif claim.exists() and json.loads(claim.read_text()).get("who") == who:
+            ready.append(item)
+    state.update(ready=ready, handed={})
+
+
 def cmd_run(a):
     d = sdir(a.who)
     s = load(d) or {}
@@ -248,6 +264,34 @@ def cmd_run(a):
               "empty_done": s.get("empty_done", 0), "flag_rate": s.get("flag_rate", 3.0),
               "reader_min": s.get("reader_min", READER_MIN), "pid": os.getpid()})
     (d / "STOP").unlink(missing_ok=True)
+    if a.fixed_width and os.environ.get("QUEUE_WORKTREE"):
+        synced = q("sync")
+        if synced.returncode:
+            sys.exit("cannot reconcile queue: " + synced.stderr[-300:])
+        queue_dir = Path(os.environ["QUEUE_WORKTREE"])
+        reconcile(a.who, s, queue_dir)
+        # Only recover claims made by this lanes supervisor. Solo sessions
+        # and other volunteers can share the same queue.
+        known = {item["task_id"] for item in s["ready"]}
+        abandoned = []
+        preparing = set(s.get("preparing", []))
+        supervisor = os.environ.get("NEWSPAPER_SUPERVISOR")
+        if supervisor:
+            for path in (queue_dir / "claims").glob("*.json"):
+                if (queue_dir / "done" / path.name).exists():
+                    continue
+                record = json.loads(path.read_text())
+                if record.get("supervisor") == supervisor and record.get("who") == a.who:
+                    preparing.add(path.stem)
+        for tid in preparing:
+            claim = queue_dir / "claims" / f"{tid}.json"
+            if (queue_dir / "done" / f"{tid}.json").exists():
+                continue
+            if tid not in known and claim.exists() and json.loads(claim.read_text()).get("who") == a.who:
+                abandoned.append({"task_id": tid})
+        if abandoned and release_many(a.who, abandoned, "interrupted during issue preparation"):
+            sys.exit("unable to release interrupted preparation")
+        s["preparing"] = []
     if s["handed"]:   # a previous run was cut off (usage limit, crash) while these readers ran: read them again
         s["ready"] = list(s["handed"].values()) + s["ready"]
         s["handed"] = {}
@@ -418,6 +462,10 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
             return 0
         log(d, f"claim got nothing (push contention or a network error?), retrying: {(r.stdout + r.stderr).strip()[-200:]}")
         return -1
+    with locked(d):
+        state = load(d)
+        state["preparing"] = [task["claimed"] for task in tasks]
+        save(d, state)
     empties = []
 
     def pre(t):
@@ -498,8 +546,10 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
         r = q("done-many", "--who", who, "--file", str(f))
         if r.returncode != 0:
             log(d, f"done-many failed: {r.stdout[-300:]}{r.stderr[-300:]}")
+            raise RuntimeError("empty batch submission failed; restart to reconcile claims")
     with locked(d):
         s = load(d)
+        s["preparing"] = []
         s["empty_done"] += len(empties) if empties else 0
         flagged = len(tasks) - len(empties)
         per_issue = sum(pre_times) / max(len(pre_times), 1)

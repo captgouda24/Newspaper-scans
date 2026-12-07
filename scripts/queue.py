@@ -537,7 +537,10 @@ def codex_probe():
             for w in rl.values():
                 if not isinstance(w, dict) or w.get("used_percent") is None:
                     continue
+                out["observed_at"] = e.get("timestamp")
                 mins = w.get("window_minutes") or 0
+                if mins not in (300, 10080):
+                    continue
                 k = "five_hour" if mins and mins <= 600 else "seven_day"
                 rs = w.get("resets_at") or (now().timestamp() + w["resets_in_seconds"] if w.get("resets_in_seconds") else None)
                 out[k] = {"used_pct": round(float(w["used_percent"]), 1),
@@ -1319,7 +1322,8 @@ def claim_many(a, n):
             f = WT / "claims" / f"{tid}.json"
             if f.exists():
                 f.unlink()
-            f.write_text(json.dumps({"task_id": tid, "type": t["type"], "who": a.who, "claimed_at": now().isoformat(),
+            supervisor = os.environ.get("NEWSPAPER_SUPERVISOR")
+            f.write_text(json.dumps({**({"supervisor": supervisor} if supervisor else {}), "task_id": tid, "type": t["type"], "who": a.who, "claimed_at": now().isoformat(),
                                      "session": session_id(), "main_commit": main_commit()}, indent=1))
             recs.append((t, tid))
         write_status()

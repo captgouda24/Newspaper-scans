@@ -40,7 +40,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PY = sys.executable
-LOGS = ROOT / "work" / "lanes"
+LOGS = Path(os.environ.get("LANES_STATE_DIR", ROOT / "work" / "lanes"))
 
 sys.path.insert(0, str(ROOT / "scripts" / "markets"))
 import prefetch_zooms  # noqa: E402  the reader rules, inline (no instruction file to read)
@@ -93,12 +93,17 @@ def log(msg):
         f.write(line + "\n")
 
 
-def until_dt(s):
+def until_dt(s, *, overnight=False):
     if not s:
         return None
+    if "T" in s:
+        stamp = dt.datetime.fromisoformat(s)
+        if stamp.utcoffset() is None:
+            raise ValueError("absolute deadline requires a UTC offset")
+        return stamp.astimezone()
     h, m = map(int, s.split(":"))
     t = dt.datetime.now().replace(hour=h, minute=m, second=0, microsecond=0)
-    return t if t > dt.datetime.now() else t + dt.timedelta(days=1)
+    return t + dt.timedelta(days=1) if overnight and t <= dt.datetime.now() else t
 
 
 def lane_prompt(a, lane):
@@ -230,7 +235,14 @@ def read_meters(engine, q):
         except Exception:
             return {}
     if engine == "codex":
-        return q.codex_probe() or {}
+        try:
+            lim = q.codex_probe() or {}
+        except (OSError, ValueError, TypeError, OverflowError):
+            lim = {}
+        if codex_verdict(lim, 100, 100, time.time())[0] == "unknown":
+            from codex_limits import account_limits
+            return account_limits()
+        return lim
     saved = os.environ.pop("QUEUE_NO_LIMITS", None)     # set for the lanes' `done` calls; the probe itself must run
     try:
         return q.limits_probe() or {}
@@ -256,6 +268,20 @@ def meter_verdict(lim, stop_at, week_stop_at, now=None):
     return "go", None
 
 
+def codex_verdict(lim, short_cap, week_cap, now):
+    try:
+        stamp = dt.datetime.fromisoformat(lim["observed_at"])
+        if stamp.utcoffset() is None or not 0 <= now - stamp.timestamp() <= 300:
+            return "unknown", None
+        for window in ("seven_day", "five_hour") if "five_hour" in lim else ("seven_day",):
+            percent = lim[window]["used_pct"]
+            if type(percent) not in (int, float) or not 0 <= percent <= 100:
+                return "unknown", None
+    except (KeyError, TypeError, ValueError, OverflowError):
+        return "unknown", None
+    return meter_verdict(lim, short_cap, week_cap, now)
+
+
 def meter_note(lim):
     five, week = (lim or {}).get("five_hour") or {}, (lim or {}).get("seven_day") or {}
     return f"5-hour {five.get('used_pct', '?')}%, weekly {week.get('used_pct', '?')}%"
@@ -267,12 +293,12 @@ def main():
     ap.add_argument("--stop", action="store_true", help="stop the lanes.py running for this --who gently (readers "
                     "finish their issue, unread issues are released) and wait for it to exit")
     ap.add_argument("--engine", choices=["claude", "codex"])
-    ap.add_argument("--lanes", type=int, default=40, help="readers running at once")
+    ap.add_argument("--lanes", type=int, default=None, help="readers running at once")
     ap.add_argument("--issues-per-run", type=int, default=6, help="issues a lane reads before restarting fresh")
     ap.add_argument("--model", default=None, help="default: opus (claude), gpt-6.1-sol (codex)")
     ap.add_argument("--effort", default="medium")
-    ap.add_argument("--until", default=None, help="local time to stop, e.g. 07:30")
-    ap.add_argument("--stop-at", type=float, default=None, help="optional, Claude only: use each 5-hour window up to "
+    ap.add_argument("--until", default=None, help="ISO deadline with UTC offset or local HH:MM (today for Codex)")
+    ap.add_argument("--stop-at", type=float, default=None, help="optional: use each 5-hour window up to "
                     "this percent, then let running readers finish, sleep until the window resets and go on (default: "
                     "no 5-hour limit; at the plan's own limit readers fail fast and lanes.py waits and retries)")
     ap.add_argument("--week-stop-at", type=float, default=97.0, help="stop for good when the weekly meter reaches this "
@@ -280,15 +306,29 @@ def main():
     ap.add_argument("--cmd", default=None, help="path of the claude or codex command")
     ap.add_argument("--codex-args", default=None, help="replace the default Codex sandbox flags (quoted string)")
     a = ap.parse_args()
+    if a.lanes is None:
+        a.lanes = 2 if a.engine == "codex" else 40
+    if not 0 < a.week_stop_at <= 100 or (a.stop_at is not None and not 0 < a.stop_at <= 100) or a.lanes < 1:
+        ap.error("caps must be in (0, 100] and lanes must be positive")
+    if a.issues_per_run < 1:
+        ap.error("--issues-per-run must be positive")
     if a.engine == "codex":
-        a.stop_at = None      # Codex plans may have no 5-hour window (or report it oddly): only the weekly limit applies
+        a.stop_at = 100 if a.stop_at is None else a.stop_at
     LOGS.mkdir(parents=True, exist_ok=True)
     if a.stop:
         request_stop(a.who)
         return
     if not a.engine:
         ap.error("--engine claude or --engine codex is required")
-    _lock = single_instance(a.who)  # noqa: F841
+    stop = until_dt(a.until, overnight=a.engine == "claude")
+    _lock = single_instance(a.who)
+    status_file = LOGS / ("status-" + _slug(a.who) + ".json")
+    if stop and status_file.exists():
+        previous = json.loads(status_file.read_text())
+        if previous.get("deadline") == stop.timestamp() and previous.get("reason") == "weekly limit":
+            log("this run already stopped at its weekly limit")
+            _lock.close()
+            return
     cmd0 = a.cmd or a.engine
     if not shutil.which(cmd0) and not Path(cmd0).exists():
         sys.exit(f"{cmd0} not found: install it and log in first")
@@ -303,10 +343,26 @@ def main():
         sys.exit(g)
     if a.engine == "codex" and not q.non_claude(a.who):
         sys.exit('with --engine codex, put the model in --who, e.g. --who "Jane (GPT-6.1 Sol, medium)"')
+    if a.engine == "codex":
+        auth = subprocess.run([cmd0, "login", "status"], capture_output=True, text=True, timeout=20)
+        if auth.returncode or "chatgpt" not in (auth.stdout + auth.stderr).lower():
+            sys.exit("headless Codex requires ChatGPT subscription login")
     if hasattr(signal, "SIGHUP"):
         signal.signal(signal.SIGHUP, signal.SIG_IGN)    # survive the terminal closing (also for the lanes it starts)
-    stop = until_dt(a.until)
     lanes = {}            # lane -> (Popen, start time)
+    if a.engine == "codex":
+        import uuid
+        identity = LOGS / ("supervisor-" + _slug(a.who) + ".id")
+        if not identity.exists():
+            temp = identity.with_suffix(".tmp")
+            temp.write_text(str(uuid.uuid4()), encoding="ascii")
+            temp.replace(identity)
+        os.environ["NEWSPAPER_SUPERVISOR"] = identity.read_text(encoding="ascii").strip()
+    def sleep_active(seconds):
+        if stop:
+            seconds = min(seconds, max(0, stop.timestamp() - time.time()))
+        time.sleep(seconds)
+
     fd = {"p": None}      # the running feeder
 
     def start_feeder():
@@ -328,13 +384,24 @@ def main():
             time.sleep(5)
         if feeder.poll() is None:
             feeder.terminate()
+            try:
+                feeder.wait(timeout=10)
+            except subprocess.TimeoutExpired:
+                feeder.kill()
+                feeder.wait()
         fd["p"] = None
 
     def shutdown():
         """Stop now: end the lanes, release unread issues (issues being read are handed out again next run)."""
         for p, _ in lanes.values():
             if p.poll() is None:
-                p.terminate()
+                if os.name == "posix" and a.engine == "codex":
+                    try:
+                        os.killpg(p.pid, signal.SIGTERM)
+                    except ProcessLookupError:
+                        pass
+                else:
+                    p.terminate()
         for p, _ in lanes.values():
             try:
                 p.wait(30)
@@ -351,7 +418,7 @@ def main():
                        stdin=subprocess.DEVNULL, capture_output=True)
         t_end = time.time() + 1800
         while any(p.poll() is None for p, _ in lanes.values()) and time.time() < t_end:
-            if stop and dt.datetime.now() >= stop:
+            if stop and dt.datetime.now(stop.tzinfo) >= stop:
                 break
             time.sleep(10)
         shutdown()
@@ -359,9 +426,9 @@ def main():
     def on_signal(sig, frm):
         log("interrupted (Ctrl-C or kill): stopping lanes and releasing unread issues")
         shutdown()
+        status("interrupted")
         sys.exit(0)
-    signal.signal(signal.SIGINT, on_signal)
-    signal.signal(signal.SIGTERM, on_signal)
+
 
     def sleep_until(t, why):
         """Sleep until POSIX time t (or --until). Returns False if --until comes first."""
@@ -378,90 +445,140 @@ def main():
     log(f"lanes started: {a.engine}, {a.lanes} lanes, for {a.who}" + (f", until {stop:%H:%M}" if stop else "") +
         (f"; stops at {a.stop_at:g}% of each 5-hour window, " if a.stop_at is not None else "; ") +
         f"stops for good at {a.week_stop_at:g}% of the week")
+    initial = feeder_state(a.who)
+    initial_count = len(initial.get("finished", [])) + initial.get("empty_done", 0)
+    def status(reason):
+        state = feeder_state(a.who)
+        count = len(state.get("finished", [])) + state.get("empty_done", 0)
+        temp = status_file.with_suffix(".tmp")
+        temp.write_text(json.dumps(dict(reason=reason, at=time.time(), deadline=stop.timestamp() if stop else None, readers=sum(
+            p.poll() is None for p, _ in lanes.values()), finished=max(0, count-initial_count))))
+        temp.replace(status_file)
+    signal.signal(signal.SIGINT, on_signal)
+    signal.signal(signal.SIGTERM, on_signal)
+    width = a.lanes
     quick = []            # times of lanes that exited within 90 s
     pause_until = 0.0
     last_meter = 0.0
-    while True:
-        if stop and dt.datetime.now() >= stop:
-            log("reached --until: stopping")
-            shutdown()
-            break
-        if stop_path(a.who).exists():
-            if fd["p"]:
-                drain("stop requested (--stop)")
-            stop_path(a.who).unlink(missing_ok=True)
-            log("stopped on request")
-            break
-        if time.time() - last_meter >= METER_EVERY or (quick and len(quick) >= max(5, a.lanes // 4)):
-            lim = read_meters(a.engine, q)
-            last_meter = time.time()
-            v, t = meter_verdict(lim, a.stop_at, a.week_stop_at)
-            if v == "week":
-                if fd["p"]:
-                    drain(f"weekly meter at {meter_note(lim)} (limit {a.week_stop_at:g}%)")
-                log(f"weekly limit reached ({meter_note(lim)}): done for this week")
+    short_paused = False
+    try:
+        while True:
+            if stop and dt.datetime.now(stop.tzinfo) >= stop:
+                log("reached --until: stopping")
+                shutdown()
+                status("deadline")
                 break
-            if v == "pause":
+            if stop_path(a.who).exists():
                 if fd["p"]:
-                    drain(f"5-hour window used up to {meter_note(lim)} (limit {a.stop_at:g}%)")
-                quick = []
-                if not sleep_until(t, f"5-hour limit reached ({meter_note(lim)})"):
-                    break
-                last_meter = 0.0          # read again before starting anything
-                continue
-            if quick and len(quick) >= max(5, a.lanes // 4) and time.time() >= pause_until:
-                # lanes keep exiting at once but the meters look fine: some other error; don't spin
-                pause_until = time.time() + 900
-                log(f"lanes keep exiting at once ({meter_note(lim)}): pausing new lanes for 15 min; see the newest "
-                    f"work/lanes/{a.engine}-*.log for why")
-            quick = []
-        if fd["p"] is None:
-            start_feeder()
-            time.sleep(20)        # let the feeder queue its first issues
-        feeder = fd["p"]
-        st = feeder_state(a.who)
-        if feeder.poll() not in (None, 0):
-            log(f"the feeder stopped with an error (exit {feeder.returncode}): see work/lanes/feeder.log. Stopping.")
-            shutdown()
-            break
-        if st.get("done") or feeder.poll() is not None:
-            if not any(p.poll() is None for p, _ in lanes.values()):
-                log(f"feeder finished and every lane is done: {len(st.get('finished', []))} issues read, "
-                    f"{st.get('empty_done', 0)} empty issues finished")
-                fd["p"] = None
+                    drain("stop requested (--stop)")
+                stop_path(a.who).unlink(missing_ok=True)
+                status("stopped on request")
+                log("stopped on request")
                 break
-        for lane, (p, t0) in list(lanes.items()):
-            if p.poll() is not None:
-                took = time.time() - t0
-                del lanes[lane]
-                if took < 90:
-                    quick.append(time.time())
-        quick = [t for t in quick if time.time() - t < 300]
-        if time.time() >= pause_until and not st.get("done") and not st.get("stopping"):
-            # start only as many lanes as the feed keeps busy: a lane with nothing to read stops (WAIT) instead of
-            # polling, and every poll re-sends the lane's whole context. Lanes alive but not holding an issue
-            # (starting up, or between issues in `finish --next`) will take ready issues first.
-            alive = sum(1 for p, _ in lanes.values() if p.poll() is None)
-            idle = max(0, alive - len(st.get("handed", {})))
-            want = min(a.lanes - len(lanes), len(st.get("ready", [])) - idle)
-            for lane in range(1, a.lanes + 1):
-                if want <= 0:
+            if time.time() - last_meter >= (min(30, METER_EVERY) if a.engine == "codex" else METER_EVERY) or (quick and len(quick) >= max(5, a.lanes // 4)):
+                lim = read_meters(a.engine, q)
+                last_meter = time.time()
+                if a.engine == "codex":
+                    v, t = codex_verdict(lim, a.stop_at, a.week_stop_at, time.time())
+                    if v == "unknown" or (v == "go" and short_paused and not lim.get("five_hour")):
+                        shutdown()
+                        status("weekly meter unavailable or stale" if not short_paused else "reset unconfirmed")
+                        sys.exit(2)
+                    remaining = a.week_stop_at - lim["seven_day"]["used_pct"]
+                    if remaining <= 0.5:
+                        v = "week"
+                    width = max(1, min(a.lanes, int(remaining - 0.5)))
+                else:
+                    v, t = meter_verdict(lim, a.stop_at, a.week_stop_at)
+                if v == "week":
+                    if fd["p"]:
+                        if a.engine == "codex":
+                            shutdown()
+                        else:
+                            drain(f"weekly meter at {meter_note(lim)} (limit {a.week_stop_at:g}%)")
+                    status("weekly limit")
+                    log(f"weekly limit reached ({meter_note(lim)}): done for this week")
                     break
-                if lane in lanes:
+                if v == "pause":
+                    if fd["p"]:
+                        drain(f"5-hour window used up to {meter_note(lim)} (limit {a.stop_at:g}%)")
+                    short_paused = True
+                    status("short-window pause")
+                    quick = []
+                    if not sleep_until(t, f"5-hour limit reached ({meter_note(lim)})"):
+                        status("stopped during pause")
+                        break
+                    last_meter = 0.0          # read again before starting anything
                     continue
-                f = open(LOGS / f"{a.engine}-{lane:02d}-{dt.datetime.now():%H%M%S}.log", "w", encoding="utf-8")
-                lanes[lane] = (subprocess.Popen(lane_cmd(a, lane), cwd=ROOT, stdin=subprocess.DEVNULL, stdout=f,
-                                                stderr=subprocess.STDOUT, env=lane_env(a)), time.time())
-                want -= 1
-                time.sleep(2)     # stagger the starts
-        time.sleep(15)
-        running = sum(1 for p, _ in lanes.values() if p.poll() is None)
-        if int(time.time()) % 300 < 15:
-            log(f"{running} lanes running; read {len(st.get('finished', []))}, empty {st.get('empty_done', 0)}, "
-                f"ready {len(st.get('ready', []))}, reading {len(st.get('handed', {}))}")
+                short_paused = False
+                if quick and len(quick) >= max(5, a.lanes // 4) and time.time() >= pause_until:
+                    # lanes keep exiting at once but the meters look fine: some other error; don't spin
+                    pause_until = time.time() + 900
+                    log(f"lanes keep exiting at once ({meter_note(lim)}): pausing new lanes for 15 min; see the newest "
+                        f"work/lanes/{a.engine}-*.log for why")
+                quick = []
+            if fd["p"] is None:
+                start_feeder()
+                sleep_active(20)        # let the feeder queue its first issues
+            feeder = fd["p"]
+            st = feeder_state(a.who)
+            if feeder.poll() not in (None, 0):
+                log(f"the feeder stopped with an error (exit {feeder.returncode}): see work/lanes/feeder.log. Stopping.")
+                shutdown()
+                status("feeder failed")
+                sys.exit(1)
+            if st.get("done") or feeder.poll() is not None:
+                if not any(p.poll() is None for p, _ in lanes.values()):
+                    log(f"feeder finished and every lane is done: {len(st.get('finished', []))} issues read, "
+                        f"{st.get('empty_done', 0)} empty issues finished")
+                    fd["p"] = None
+                    status("completed")
+                    break
+            for lane, (p, t0) in list(lanes.items()):
+                if p.poll() is not None:
+                    took = time.time() - t0
+                    del lanes[lane]
+                    if took < 90:
+                        quick.append(time.time())
+            quick = [t for t in quick if time.time() - t < 300]
+            if st.get("handed") and not lanes and not st.get("stopping") and not st.get("done"):
+                # No reader remains to ask for its abandoned issue. Stop the feeder
+                # before restarting so recovery runs with exclusive access to handoffs.
+                log("recovering handoffs after the last reader exited")
+                stop_feeder()
+                continue
+            if time.time() >= pause_until and not st.get("done") and not st.get("stopping"):
+                # start only as many lanes as the feed keeps busy: a lane with nothing to read stops (WAIT) instead of
+                # polling, and every poll re-sends the lane's whole context. Lanes alive but not holding an issue
+                # (starting up, or between issues in `finish --next`) will take ready issues first.
+                alive = sum(1 for p, _ in lanes.values() if p.poll() is None)
+                idle = max(0, alive - len(st.get("handed", {})))
+                want = min(width - len(lanes), len(st.get("ready", [])) - idle)
+                for lane in range(1, a.lanes + 1):
+                    if want <= 0 or (stop and dt.datetime.now(stop.tzinfo) >= stop):
+                        break
+                    if lane in lanes:
+                        continue
+                    f = open(LOGS / f"{a.engine}-{lane:02d}-{dt.datetime.now():%H%M%S}.log", "w", encoding="utf-8")
+                    lanes[lane] = (subprocess.Popen(lane_cmd(a, lane), cwd=ROOT, stdin=subprocess.DEVNULL, stdout=f,
+                                                    stderr=subprocess.STDOUT, env=lane_env(a),
+                                                    start_new_session=os.name == "posix" and a.engine == "codex"), time.time())
+                    want -= 1
+                    sleep_active(2)     # stagger the starts
+            status("running")
+            sleep_active(15)
+            running = sum(1 for p, _ in lanes.values() if p.poll() is None)
+            if int(time.time()) % 300 < 15:
+                log(f"{running} lanes running; read {len(st.get('finished', []))}, empty {st.get('empty_done', 0)}, "
+                    f"ready {len(st.get('ready', []))}, reading {len(st.get('handed', {}))}")
+    except Exception:
+        shutdown()
+        status("supervisor error")
+        raise
     if stop_path(a.who).exists():
         stop_path(a.who).unlink(missing_ok=True)
         log("stopped on request")
+    _lock.close()
 
 
 if __name__ == "__main__":
