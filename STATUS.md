@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-07 18:41 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-07 18:42 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -10,7 +10,7 @@ Generated 2026-12-07 18:41 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 284411 | 0 | 0 | 111 | 0 | 4539 |
+| market_local | 284401 | 0 | 0 | 121 | 0 | 4539 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,8 +19,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Krutarth | 2026-12-07 18:32 |  | 0 | 59 | 1472 | 0 min ago |  |  |  |  |
-| term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 0 min ago |  |  |  |  |
+| Krutarth | 2026-12-07 18:32 |  | 10 | 59 | 1472 | 0 min ago |  |  |  |  |
+| term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 1 min ago |  |  |  |  |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 6 | 6 | 105 | 11 min ago |  |  |  | 12 min ago |
 | Nathan Nguyen | 2026-12-07 17:34 |  | 10 | 158 | 5560 | 18 min ago | 11% | 28% | 2026-12-09 18:00 | 19 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 0 | 263 | 3615 | 28 min ago | 11% | 40% | 2026-12-09 17:00 | 28 min ago |
@@ -62,6 +62,16 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| ML_sn84028194_18730719e1_R | market_local | Krutarth | 2026-12-07 18:41 | 0 min |
+| ML_sn84028194_18720921e1_R | market_local | Krutarth | 2026-12-07 18:41 | 0 min |
+| ML_sn84028193_18720217e1_R | market_local | Krutarth | 2026-12-07 18:41 | 0 min |
+| ML_sn84028193_18711021e1_R | market_local | Krutarth | 2026-12-07 18:41 | 0 min |
+| ML_sn84028193_18710916e1_R | market_local | Krutarth | 2026-12-07 18:41 | 0 min |
+| ML_sn84027691_18730918e1_R | market_local | Krutarth | 2026-12-07 18:41 | 0 min |
+| ML_sn84027691_18730320e1_R | market_local | Krutarth | 2026-12-07 18:41 | 0 min |
+| ML_sn84027691_18720229e1_R | market_local | Krutarth | 2026-12-07 18:41 | 0 min |
+| ML_sn84027398_18721017e1_R | market_local | Krutarth | 2026-12-07 18:41 | 0 min |
+| ML_sn84027398_18720919e1_R | market_local | Krutarth | 2026-12-07 18:41 | 0 min |
 | ML_sn84028194_18731018e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:31 | 11 min |
 | ML_sn87076843_18731017e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:31 | 11 min |
 | ML_sn84027186_18731017e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:31 | 11 min |
