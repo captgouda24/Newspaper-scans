@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T18:32:07.755166+00:00",
+ "generated": "2026-12-07T18:32:20.548925+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 284437,
+   "ready": 284438,
    "held": 0,
    "pilot": 0,
-   "claimed": 125,
+   "claimed": 124,
    "stale": 0,
    "done": 4499
   },
@@ -84,7 +84,7 @@
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-07T18:32:12.033027+00:00",
+  "generated": "2026-12-07T18:32:21.976712+00:00",
   "active_min": 30,
   "people": [
    {
@@ -148,9 +148,9 @@
    {
     "who": "Krutarth",
     "status": "idle",
-    "open": 14,
+    "open": 13,
     "open_by_type": {
-     "market_local": 14
+     "market_local": 13
     },
     "oldest_claim": "2026-12-07T14:35:25.959872+00:00",
     "last": "2026-12-07T17:36:02.015413+00:00",
@@ -577,6 +577,24 @@
    }
   ],
   "types": {
+   "market_local": {
+    "done_1h": 361,
+    "done_24h": 4499,
+    "done_7d": 4499,
+    "hours_7d": 62.06,
+    "people_7d": 16,
+    "items_7d": 57727,
+    "tokens_7d": 9807331,
+    "week_pct": 92.0,
+    "week_pct_tasks": 3826,
+    "per_person_hour": 72.5,
+    "left": 141100,
+    "left_note": "sample left plus expected reads after the screen; 227 of 503 fully sampled paper-decades print local markets",
+    "person_hours_left": 1946,
+    "week_pct_per_task": 0.024,
+    "weekly_allowances_left": 33.9,
+    "tokens_per_task": 2180
+   },
    "dun_refbook_pages": {
     "done_1h": 0,
     "done_24h": 8,
@@ -612,24 +630,6 @@
     "week_pct_per_task": null,
     "weekly_allowances_left": null,
     "tokens_per_task": 320288
-   },
-   "market_local": {
-    "done_1h": 361,
-    "done_24h": 4499,
-    "done_7d": 4499,
-    "hours_7d": 62.06,
-    "people_7d": 16,
-    "items_7d": 57727,
-    "tokens_7d": 9807331,
-    "week_pct": 92.0,
-    "week_pct_tasks": 3826,
-    "per_person_hour": 72.5,
-    "left": 141100,
-    "left_note": "sample left plus expected reads after the screen; 227 of 503 fully sampled paper-decades print local markets",
-    "person_hours_left": 1946,
-    "week_pct_per_task": 0.024,
-    "weekly_allowances_left": 33.9,
-    "tokens_per_task": 2180
    },
    "map_edges": {
     "done_1h": 0,
@@ -803,7 +803,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -953,7 +953,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1033,7 +1033,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1097,7 +1097,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 5,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1181,7 +1181,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1227,7 +1227,7 @@
    "done": 19,
    "items": 674,
    "last": "2026-12-07T17:36:02.015413+00:00",
-   "open": 14,
+   "open": 13,
    "by_type": {
     "market_local": {
      "tasks": 16,
@@ -1448,7 +1448,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 26,
+    "issues_complete": 27,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1483,7 +1483,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 92,
+    "issues_complete": 86,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -2308,13 +2308,6 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-07T12:34:06.214562+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn82016419_18700415e1",
-   "type": "market_local",
-   "who": "Krutarth",
-   "claimed_at": "2026-12-07T14:35:25.984326+00:00",
    "stale": false
   },
   {
@@ -3509,6 +3502,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-07T18:32:19.124817+00:00",
+   "task_id": "ML_sn82016419_18700415e1",
+   "who": "Krutarth",
+   "why": "reader process stopped when the session went idle; released unread"
+  },
+  {
    "at": "2026-12-07T18:14:49.566144+00:00",
    "task_id": "ML_sn84020109_18711019e1_R",
    "who": "Alexander",
@@ -3559,12 +3558,6 @@
   {
    "at": "2026-12-07T18:14:35.398319+00:00",
    "task_id": "ML_sn85038158_18710720e1_R",
-   "who": "Alexander",
-   "why": "feeder stopped (background time limit) before reading"
-  },
-  {
-   "at": "2026-12-07T18:14:35.398087+00:00",
-   "task_id": "ML_sn85038158_18710518e1_R",
    "who": "Alexander",
    "why": "feeder stopped (background time limit) before reading"
   }
