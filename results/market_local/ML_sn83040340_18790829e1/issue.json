@@ -1,0 +1,17 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn83040340_18790829e1",
+ "pages_checked": [3, 6],
+ "reports": [
+  {"page_seq": 6, "bbox": [0.18, 0.715, 0.31, 0.77], "distant": true, "heading": "Kansas City Markets.", "market_place": "Kansas City", "date_text": "KANSAS CITY, Mo., August 26.", "source_text": null, "note": "Kansas City is ~100 miles from Iola; treated as a distant big-city market (part of the patent-inside news page).", "rows": []},
+  {"page_seq": 6, "bbox": [0.31, 0.595, 0.435, 0.64], "distant": true, "heading": "THE MARKETS. NEW YORK, August 26, 1879.", "market_place": "New York", "date_text": "August 26, 1879", "source_text": null, "note": null, "rows": []},
+  {"page_seq": 6, "bbox": [0.31, 0.638, 0.435, 0.725], "distant": true, "heading": "ST. LOUIS.", "market_place": "St. Louis", "date_text": null, "source_text": null, "note": null, "rows": []},
+  {"page_seq": 6, "bbox": [0.31, 0.723, 0.435, 0.765], "distant": true, "heading": "CHICAGO.", "market_place": "Chicago", "date_text": null, "source_text": null, "note": null, "rows": []},
+  {"page_seq": 6, "bbox": [0.31, 0.764, 0.435, 0.793], "distant": true, "heading": "NEW ORLEANS.", "market_place": "New Orleans", "date_text": null, "source_text": null, "note": null, "rows": []}
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": []
+ },
+ "notes": "Page 3 region is an article on foreign (kilo-based) import duties, not a market report. No local Iola market report found in the flagged regions; page 6 carries only distant markets (Kansas City, New York, St. Louis, Chicago, New Orleans)."
+}
