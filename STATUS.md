@@ -10,7 +10,7 @@ Generated 2026-12-07 00:38 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046280 | 0 | 0 | 3 | 0 | 80 |
+| market_local | 2046280 | 0 | 0 | 2 | 0 | 81 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,11 +19,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-07 00:30 | dun_refbook_pages: pass | 3 | 68 | 25644 | 0 min ago | 29% | 56% | 2026-12-08 19:00 | 0 min ago |
+| Ame | 2026-12-07 00:30 | dun_refbook_pages: pass | 2 | 69 | 25645 | 0 min ago | 29% | 56% | 2026-12-08 19:00 | 0 min ago |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 4 min ago |  | 86% | 2026-12-11 14:00 | 4 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:28 |  | 0 | 0 | 0 | 10 min ago |  |  |  |  |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 28 min ago | 18% | 18% | 2026-12-11 16:00 | 28 min ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 64 min ago |  | 86% | 2026-12-11 14:00 | 64 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 65 min ago |  | 86% | 2026-12-11 14:00 | 65 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 3.5 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 3.5 h ago | 35% | 85% | 2026-12-07 11:00 | 3.5 h ago |
 | Nathan Nguyen | 2026-12-07 00:33 |  | 0 | 100 | 4631 | 5.5 h ago | 81% | 24% | 2026-12-09 18:00 | 5.5 h ago |
@@ -53,7 +53,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn85026309_18701130e1 | market_local | Ame | 2026-12-07 00:36 | 2 min |
 | ML_sn87075001_18700812e1 | market_local | Ame | 2026-12-07 00:36 | 2 min |
 | ML_sn85038238_18701104e1 | market_local | Ame | 2026-12-07 00:36 | 2 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.5 h |
@@ -71,6 +70,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn85026309_18701130e1 | market_local | Ame | 2026-12-07 00:38 | 2 min | 55% → 55% | usage 55%->55% (weekly); 3 lines with no printed price left out (noted in report); 1 local reports, 54 local price rows, 0 distant report... |
 | ML_sn85038222_18700414e1 | market_local | Ame | 2026-12-07 00:38 | 2 min | 55% → 55% | usage 55%->55% (weekly); 1 local reports, 30 local price rows, 0 distant reports. Opus, scan-worker. |
 | ML_sn87075001_18700715e1 | market_local | Ame | 2026-12-07 00:38 | 2 min | 55% → 55% | usage 55%->55% (weekly); flagged region p3 'Country Produce' is a store ad; 0 local reports, 0 local price rows, 0 distant reports. Opus,... |
 | ML_sn87076794_18700610e1 | market_local | Ame | 2026-12-07 00:36 | 5 min | 55% → 55% | RESUBMIT (fixes earlier submit that failed validation: 4 rows with no printed price removed; tokens include the fix pass). usage 55%->55%... |
@@ -95,7 +95,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn82015486_18701124e1 | market_local | Ame | 2026-12-07 00:07 | 12 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; MARKETS table: White Cloud local, St. Joseph Mo. (~40 mi) recorded l... |
 | ML_sn84028490_18701021e1 | market_local | Ame | 2026-12-07 00:07 | 12 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local (Canton MARKETS); 6 distant; prints kept as-is: Volasses, Dr... |
 | ML_sn83035595_18701230e1 | market_local | Ame | 2026-12-07 00:07 | 12 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local (p3, no heading, taken as Delaware); usage 53%->55% (batch o... |
-| ML_sn84027183_18700830e1 | market_local | Ame | 2026-12-07 00:07 | 12 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 3 regions; 0 local; 8 distant (NY, Chicago, Cincinnati, St. Louis, Milwaukee, C... |
 
 ## Recently released (latest 10)
 
