@@ -10,7 +10,7 @@ Generated 2026-12-07 22:34 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 282908 | 0 | 0 | 169 | 0 | 6191 |
+| market_local | 282909 | 0 | 0 | 168 | 0 | 6191 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -22,10 +22,10 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 12 | 3674 | 51584 | 0 min ago |  | 19% | 2026-12-14 02:01 | 0 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 13 | 649 | 10820 | 0 min ago | 60% | 53% | 2026-12-09 17:00 | 0 min ago |
 | Lea | 2026-12-07 21:41 |  | 20 | 385 | 3435 | 3 min ago | 5% | 21% | 2026-12-12 05:00 | 57 min ago |
-| term1ght (GPT-6.1 Sol, medium) | 2026-12-07 21:49 |  | 0 | 41 | 876 | 20 min ago |  |  |  |  |
+| term1ght (GPT-6.1 Sol, medium) | 2026-12-07 21:49 |  | 0 | 41 | 876 | 21 min ago |  |  |  |  |
 | Nathan Nguyen | 2026-12-07 21:34 |  | 0 | 300 | 5662 | 104 min ago | 4% | 31% | 2026-12-09 18:00 | 104 min ago |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 7 | 29 | 819 | 116 min ago |  |  |  | 116 min ago |
-| Krutarth | 2026-12-07 22:31 |  | 57 | 342 | 7385 | 2.3 h ago |  |  |  |  |
+| Krutarth | 2026-12-07 22:31 |  | 56 | 342 | 7385 | 2.3 h ago |  |  |  |  |
 | term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 3.9 h ago |  |  |  |  |
 | Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 5.4 h ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 7.8 h ago |  | 20% | 2026-12-12 09:58 | 7.8 h ago |
@@ -112,7 +112,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85026034_18740724e1 | market_local | Krutarth | 2026-12-07 20:13 | 2.4 h |
 | ML_sn85038088_18740717e1 | market_local | Krutarth | 2026-12-07 20:13 | 2.4 h |
 | ML_sn85038180_18740716e1 | market_local | Krutarth | 2026-12-07 20:13 | 2.4 h |
-| ML_sn82016419_18740626e1 | market_local | Krutarth | 2026-12-07 20:13 | 2.4 h |
 | ML_sn92056106_18740611e1 | market_local | Krutarth | 2026-12-07 20:13 | 2.4 h |
 | ML_sn84028821_18740716e1_R | market_local | Krutarth | 2026-12-07 20:13 | 2.4 h |
 | ML_sn84027186_18740717e1 | market_local | Krutarth | 2026-12-07 20:11 | 2.4 h |
@@ -277,6 +276,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 22:34 | ML_sn82016419_18740626e1 | Krutarth | reader run hit the session's 2-hour limit; released unread |
 | 2026-12-07 21:46 | ML_sn84038485_18731113e1 | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
 | 2026-12-07 21:46 | ML_sn85026241_18740219e1 | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
 | 2026-12-07 21:46 | ML_sn85026034_18740123e1 | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
@@ -286,4 +286,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 21:46 | ML_sn85034457_18731127e1 | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
 | 2026-12-07 21:46 | ML_sn84027398_18750218e1_R | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
 | 2026-12-07 21:45 | ML_sn84038485_18750128e1_R | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
-| 2026-12-07 21:45 | ML_sn84038485_18750415e1_R | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
