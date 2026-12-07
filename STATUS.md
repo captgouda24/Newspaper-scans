@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-07 00:35 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-07 00:36 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -67,7 +67,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
-| ML_sn87076794_18700610e1 | market_local | Ame | 2026-12-07 00:35 | 5 min | 55% → 55% | RESUBMIT (fixes earlier submit that failed validation: 4 rows with no printed price removed). usage 55%->55% (weekly); local reports/rows... |
+| ML_sn87076794_18700610e1 | market_local | Ame | 2026-12-07 00:36 | 5 min | 55% → 55% | RESUBMIT (fixes earlier submit that failed validation: 4 rows with no printed price removed; tokens include the fix pass). usage 55%->55%... |
 | ML_sn84028385_18700525e1 | market_local | Ame | 2026-12-07 00:35 | 4 min | 55% → 55% | usage 55%->55% (weekly, meter probe); local reports/rows/distant 3/76/4. Opus, scan-worker. |
 | ML_sn84027239_18700216e1 | market_local | Ame | 2026-12-07 00:34 | 4 min | 55% → 55% | usage 55%->55% (weekly, meter probe); 4 local reports/102 rows: pages 2 and 3 print the same two McGregor columns (D. Allen hides/wool; M... |
 | ML_sn85038229_18700415e1 | market_local | Ame | 2026-12-07 00:34 | 3 min | 55% → 55% | usage 55%->55% (weekly, meter probe); Fremont Retail Market p3, 71 rows; Toledo Market p3 recorded as distant (Fremont ~30 mi away; judge... |
