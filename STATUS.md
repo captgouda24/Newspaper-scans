@@ -10,7 +10,7 @@ Generated 2026-12-07 01:24 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046132 | 0 | 0 | 56 | 0 | 192 |
+| market_local | 2046132 | 0 | 0 | 55 | 0 | 193 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,11 +19,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 7 | 18 | 476 | 0 min ago | 34% | 18% | 2026-12-10 01:00 | 0 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 12 | 39 | 5139 | 0 min ago |  | 87% | 2026-12-11 14:00 | 0 min ago |
-| AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 8 | 17 | 476 | 0 min ago | 30% | 17% | 2026-12-10 01:00 | 4 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 14 | 41 | 984 | 1 min ago | 9% | 15% | 2026-12-09 17:00 | 1 min ago |
 | Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 20 | 91 | 25932 | 1 min ago | 43% | 58% | 2026-12-08 19:00 | 2 min ago |
-| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 2 | 8 | 176 | 3 min ago |  | 2% | 2026-12-12 09:58 | 2 min ago |
+| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 2 | 8 | 176 | 3 min ago |  | 2% | 2026-12-12 09:58 | 3 min ago |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 29 min ago |  |  |  |  |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 50 min ago |  | 86% | 2026-12-11 14:00 | 50 min ago |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 74 min ago | 18% | 18% | 2026-12-11 16:00 | 74 min ago |
@@ -57,7 +57,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 |---|---|---|---|---|
 | ML_sn91069201_18741230e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:24 | 0 min |
 | ML_sn85033781_18740527e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:24 | 0 min |
-| ML_sn86079037_18700817e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:24 | 0 min |
 | ML_sn84028385_18730723e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:24 | 0 min |
 | ML_sn84027183_18731127e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:24 | 0 min |
 | ML_sn85038121_18741126e1 | market_local | Ame | 2026-12-07 01:23 | 1 min |
@@ -126,6 +125,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn86079037_18700817e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:24 | 0 min |  | 0 regions: nothing to read (prelocate_batch) |
 | ML_sn92056106_18730828e1 | market_local | Claude (owner session) | 2026-12-07 01:24 | 4 min |  | 2 regions; reader 1 min; width 4; feeder; lanes.py claude x4 |
 | ML_sn87075147_18740918e1 | market_local | Claude (owner session) | 2026-12-07 01:24 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py claude x4 |
 | ML_sn87075167_18740107e1 | market_local | Claude (owner session) | 2026-12-07 01:24 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py claude x4 |
@@ -150,7 +150,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85032573_18730529e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:20 | 4 min |  | 3 regions; reader 3 min; width 4; feeder; budget: this 5-hour window (meter 7% at start); general-purpose worker (scan-worker type unavai... |
 | ML_sn84038485_18731211e1 | market_local | Claude (owner session) | 2026-12-07 01:20 | 1 min |  | 0 regions: nothing to read (feeder); lanes.py claude x4 |
 | ML_sn87075167_18731126e1 | market_local | Claude (owner session) | 2026-12-07 01:20 | 1 min |  | 0 regions: nothing to read (feeder); lanes.py claude x4 |
-| ML_sn87058333_18721128e1 | market_local | Claude (owner session) | 2026-12-07 01:20 | 1 min |  | 0 regions: nothing to read (feeder); lanes.py claude x4 |
 
 ## Recently released (latest 10)
 
