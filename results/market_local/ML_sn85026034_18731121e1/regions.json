@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn85026034_18731121e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026034_18731121_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.649,
+    0,
+    0.76,
+    0.109
+   ],
+   "ocr_hint": "FINDLAY MARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.556,
+     0.741,
+     0.669,
+     0.872
+    ],
+    "ocr_hint": "Live Stock Markets.\nBUFFALO, Nov. 18.\nBetF Catti.!\". Ueeelpta to-dj.y, incluilini:\nreported arrivals. 2,071 bead. The market v\nslow at ',0- ailvwoco on Inst wee",
+    "distant_cities": [
+     "buffalo"
+    ]
+   }
+  ]
+ }
+}
