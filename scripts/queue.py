@@ -389,13 +389,18 @@ def screen_blocked(tids):
     return out
 
 
+def _own_first_reading(tid, who):
+    """True for a second reading (<id>_R) of an issue this person read first: it must go to someone else."""
+    return tid.endswith("_R") and slug((read_json(WT / "done" / f"{tid[:-2]}.json") or {}).get("who", "")) == slug(who)
+
+
 def check_ids():
     """Issues read by a non-Claude model that a Claude session must read again (<id>_R) to check the model."""
     d = WT / "checks"
     return {p.name for p in d.iterdir()} if d.exists() else set()
 
 
-def source_candidates(src, taken, done_ids, k, checks=frozenset(), allow_r=True):
+def source_candidates(src, taken, done_ids, k, checks=frozenset(), allow_r=True, who=None):
     """The first k tasks in the source's order that nobody has claimed or finished. A replicate (<id>_R, a second
     reading for accuracy checks) is offered for every Nth finished task, and for every issue in checks/ (read by a
     non-Claude model and picked for checking) to Claude sessions only (allow_r)."""
@@ -414,6 +419,8 @@ def source_candidates(src, taken, done_ids, k, checks=frozenset(), allow_r=True)
             elif allow_r and tid in done_ids and tid + "_R" not in taken and (tid in checks or (
                     every and int(__import__("hashlib").md5(tid.encode()).hexdigest(), 16) % every == 0)):
                 cand = tid + "_R"
+                if who and slug((read_json(WT / "done" / f"{tid}.json") or {}).get("who", "")) == slug(who):
+                    cand = None     # a second reading must be by someone else, not by whoever read it first
             if cand:
                 out.append((cand, r, list(range(first, min(first + step, npg + 1)))))
                 if len(out) >= k:
@@ -1287,13 +1294,14 @@ def claim_many(a, n):
         open_ = [t for t in open_ if t["task_id"] not in blocked]
         if non_claude(a.who):
             open_ = [t for t in open_ if not t["task_id"].endswith("_R")]
+        open_ = [t for t in open_ if not _own_first_reading(t["task_id"], a.who)]
         taken = {p.stem for d in ("claims", "done") for p in (WT / d).glob("*.json")} | {t["task_id"] for t in tasks}
         done_ids = {p.stem for p in (WT / "done").glob("*.json")}
         nc, chk = non_claude(a.who), check_ids()
         cands = []
         for name, src in load_sources():
             if src.get("status", "ready") == "ready" and (not a.type or src["type"] == a.type) and calibrated(a.who, src["type"]):
-                cands += [(name, src, c) for c in source_candidates(src, taken, done_ids, n + 20, chk, not nc)]
+                cands += [(name, src, c) for c in source_candidates(src, taken, done_ids, n + 20, chk, not nc, a.who)]
         pool = [((int(t.get("priority") or 9), 0, t["task_id"], 0), t, None) for t in open_]
         pool += [((int(src.get("priority", 5)), 1, "", i), None, (name, src, c)) for i, (name, src, c) in enumerate(cands)]
         if not pool:
@@ -1335,6 +1343,7 @@ def claim_one(a, quiet_empty=False):
             open_ = [t for t in open_ if t["task_id"] not in sb]
             if non_claude(a.who):
                 open_ = [t for t in open_ if not t["task_id"].endswith("_R")]
+        open_ = [t for t in open_ if not _own_first_reading(t["task_id"], a.who)]
         cands = []  # (name, src, cand) from task sources, in source order
         if not a.pilot:
             taken = {p.stem for d in ("claims", "done") for p in (WT / d).glob("*.json")} | {t["task_id"] for t in tasks}
@@ -1343,7 +1352,7 @@ def claim_one(a, quiet_empty=False):
             for name, src in load_sources():
                 if src.get("status", "ready") == "ready" and (not a.type or src["type"] == a.type) \
                         and calibrated(a.who, src["type"]):
-                    cands += [(name, src, c) for c in source_candidates(src, taken, done_ids, 20, chk, not nc)]
+                    cands += [(name, src, c) for c in source_candidates(src, taken, done_ids, 20, chk, not nc, a.who)]
         if not a.pilot:
             blocked = sorted({t["type"] for t in open_ if not calibrated(a.who, t["type"])})
             open_ = [t for t in open_ if t["type"] not in blocked]
