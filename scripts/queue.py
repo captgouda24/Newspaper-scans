@@ -1197,7 +1197,8 @@ def cmd_done(a):
         shutil.rmtree(dst)
     shutil.copytree(src, dst)
     rec = {"task_id": a.id, "type": c["type"], "who": a.who, "claimed_at": c["claimed_at"], "done_at": now().isoformat(),
-           "session": session_id(), "main_commit": main_commit(), "items": a.items, "tokens": a.tokens, "notes": a.notes, "limits": limits_probe()}
+           "session": session_id(), "main_commit": main_commit(), "items": a.items, "tokens": a.tokens, "notes": a.notes,
+           "limits": (codex_probe() if non_claude(a.who) else None) or limits_probe()}
     (WT / "done").mkdir(exist_ok=True)
     (WT / "done" / f"{a.id}.json").write_text(json.dumps(rec, indent=1))
     if c["type"] in ON_TRIAL and non_claude(a.who) and not a.id.endswith("_R"):
@@ -1236,7 +1237,7 @@ def cmd_done_many(a):
     {"id", "results", "items", "tokens", "notes"}. Used by scripts/markets/feeder.py for issues with nothing to read."""
     ensure_worktree()
     entries = json.load(open(a.file))
-    lim = limits_probe()
+    lim = (codex_probe() if non_claude(a.who) else None) or limits_probe()
     done = []
     for e in entries:
         c = own_claim(e["id"], a.who)
