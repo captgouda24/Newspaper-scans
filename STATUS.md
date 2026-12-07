@@ -10,7 +10,7 @@ Generated 2026-12-07 20:10 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 283876 | 0 | 0 | 175 | 0 | 5065 |
+| market_local | 283876 | 0 | 0 | 170 | 0 | 5070 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -20,9 +20,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 22 | 406 | 5873 | 0 min ago | 12% | 47% | 2026-12-09 17:00 | 0 min ago |
+| Krutarth | 2026-12-07 18:32 |  | 32 | 337 | 7385 | 0 min ago |  |  |  |  |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 12 | 24 | 610 | 0 min ago |  |  |  | 0 min ago |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:02 |  | 2 | 9 | 175 | 1 min ago |  |  |  |  |
-| Krutarth | 2026-12-07 18:32 |  | 37 | 332 | 7385 | 2 min ago |  |  |  |  |
 | Nathan Nguyen | 2026-12-07 17:34 |  | 7 | 241 | 5618 | 2 min ago | 26% | 30% | 2026-12-09 18:00 | 2 min ago |
 | term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 89 min ago |  |  |  |  |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 23 | 2938 | 38916 | 2.1 h ago |  | 15% | 2026-12-14 02:01 | 2.1 h ago |
@@ -45,7 +45,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 39.4 h ago |  |  |  |  |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 40.1 h ago |  |  |  |  |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 41.1 h ago |  |  |  |  |
-| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 47.2 h ago |  |  |  |  |
+| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 47.3 h ago |  |  |  |  |
 | Claude pilot L |  |  | 0 | 1 | 25 | 2.1 d ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 2.1 d ago |  |  |  |  |
 | Claude pilot E |  |  | 0 | 4 | 100 | 2.1 d ago |  |  |  |  |
@@ -75,13 +75,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85026421_18740625e1_R | market_local | Alexander | 2026-12-07 20:09 | 1 min |
 | ML_sn85038222_18740716e1 | market_local | Krutarth | 2026-12-07 20:08 | 2 min |
 | ML_sn85038121_18740716e1 | market_local | Krutarth | 2026-12-07 20:08 | 2 min |
-| ML_sn84038485_18740716e1 | market_local | Krutarth | 2026-12-07 20:08 | 2 min |
 | ML_sn84027691_18740716e1 | market_local | Krutarth | 2026-12-07 20:08 | 2 min |
 | ML_sn87076843_18740626e1 | market_local | Krutarth | 2026-12-07 20:08 | 2 min |
-| ML_sn85038158_18740625e1 | market_local | Krutarth | 2026-12-07 20:08 | 2 min |
-| ML_sn85025948_18740528e1 | market_local | Krutarth | 2026-12-07 20:08 | 2 min |
-| ML_sn85025948_18740430e1 | market_local | Krutarth | 2026-12-07 20:08 | 2 min |
-| ML_sn84020109_18740430e1 | market_local | Krutarth | 2026-12-07 20:08 | 2 min |
 | ML_sn92056106_18740312e1 | market_local | Krutarth | 2026-12-07 20:08 | 2 min |
 | ML_sn85038158_18740716e1 | market_local | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:07 | 3 min |
 | ML_sn84028821_18740716e1 | market_local | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:07 | 3 min |
@@ -166,11 +161,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84028821_18730724e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 18:05 | 2.1 h |
 | ML_sn84020109_18730724e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 18:05 | 2.1 h |
 | ML_sn84028194_18730920e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 18:02 | 2.1 h |
-| ML_sn87058333_18700519e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:43 | 5.4 h |
-| ML_sn86079037_18700518e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:43 | 5.4 h |
-| ML_sn83035216_18700430e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:43 | 5.4 h |
-| ML_sn87058333_18700421e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:43 | 5.4 h |
-| ML_sn85026309_18700323e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:43 | 5.4 h |
+| ML_sn87058333_18700519e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:43 | 5.5 h |
+| ML_sn86079037_18700518e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:43 | 5.5 h |
+| ML_sn83035216_18700430e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:43 | 5.5 h |
+| ML_sn87058333_18700421e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:43 | 5.5 h |
+| ML_sn85026309_18700323e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:43 | 5.5 h |
 | ML_sn83035174_18700420e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:36 | 5.6 h |
 | ML_sn84027398_18700224e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:36 | 5.6 h |
 | ML_sn83035216_18700219e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:36 | 5.6 h |
@@ -194,9 +189,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85032801_19000531e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:52 | 7.3 h |
 | ML_sn85030821_18991229e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:52 | 7.3 h |
 | ML_sn83040340_19000525e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:52 | 7.3 h |
-| ML_sn96076641_19000830e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:49 | 7.3 h |
-| ML_sn86061214_18991228e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:49 | 7.3 h |
-| ML_sn84028490_18991229e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:49 | 7.3 h |
+| ML_sn96076641_19000830e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:49 | 7.4 h |
+| ML_sn86061214_18991228e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:49 | 7.4 h |
+| ML_sn84028490_18991229e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:49 | 7.4 h |
 | ML_sn85030687_19000830e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 12:49 | 7.4 h |
 | ML_sn96076817_19000728e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 12:49 | 7.4 h |
 | ML_sn85032801_18990404e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:44 | 7.4 h |
@@ -254,6 +249,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
 | ML_sn88078580_18740523e1 | market_local | Alexander | 2026-12-07 20:10 | 4 min |  | 1 regions; reader 0 min; width 1; feeder |
+| ML_sn84038485_18740716e1 | market_local | Krutarth | 2026-12-07 20:10 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py claude x20 |
+| ML_sn85038158_18740625e1 | market_local | Krutarth | 2026-12-07 20:10 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py claude x20 |
+| ML_sn85025948_18740528e1 | market_local | Krutarth | 2026-12-07 20:10 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py claude x20 |
+| ML_sn85025948_18740430e1 | market_local | Krutarth | 2026-12-07 20:10 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py claude x20 |
+| ML_sn84020109_18740430e1 | market_local | Krutarth | 2026-12-07 20:10 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py claude x20 |
 | ML_sn85038222_18740416e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 20:10 | 10 min |  | 1 regions; reader 9 min; width 1; feeder; Gemini 4 Neon (Medium), Antigravity lean-reader |
 | ML_sn82016419_18740522e1 | market_local | Alexander | 2026-12-07 20:10 | 3 min |  | 2 regions; reader 0 min; width 1; feeder |
 | ML_sn85032573_18740521e1 | market_local | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:09 | 2 min |  | budget: exactly 10 additional tasks then stop; task 8/10; GPT-6.1 Sol, medium; usage unavailable, tokens 0 (no estimate); 0 local reports... |
@@ -273,11 +273,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn82015854_18740625e1 | market_local | Alexander | 2026-12-07 20:08 | 1 min |  | 0 regions: nothing to read (feeder) |
 | ML_sn87076843_18740619e1 | market_local | Alexander | 2026-12-07 20:08 | 1 min |  | 0 regions: nothing to read (feeder) |
 | ML_sn84027691_18740618e1 | market_local | Alexander | 2026-12-07 20:08 | 1 min |  | 0 regions: nothing to read (feeder) |
-| ML_sn85026421_18740521e1 | market_local | Alexander | 2026-12-07 20:08 | 1 min |  | 0 regions: nothing to read (feeder) |
-| ML_sn85026421_18740423e1 | market_local | Alexander | 2026-12-07 20:08 | 1 min |  | 0 regions: nothing to read (feeder) |
-| ML_sn85026241_18740416e1 | market_local | Alexander | 2026-12-07 20:07 | 5 min |  | 2 regions; reader 1 min; width 1; feeder |
-| ML_sn83035083_18740618e1 | market_local | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:07 | 4 min |  | budget: exactly 10 additional tasks then stop; task 5/10; GPT-6.1 Sol, medium; usage unavailable, tokens 0 (no estimate); 1 local reports... |
-| ML_sn85038115_18740616e1 | market_local | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:06 | 4 min |  | budget: exactly 10 additional tasks then stop; task 4/10; GPT-6.1 Sol, medium; usage unavailable, tokens 0 (no estimate); 2 local reports... |
 
 ## Recently released (latest 10)
 

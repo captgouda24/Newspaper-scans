@@ -1,0 +1,57 @@
+{
+ "issue": "ML_sn85038158_18740625e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 2
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.846,
+     0.178,
+     0.991,
+     0.522
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nHog dressed\nCotton 17. r\nFlour Snoerfine Western. 4 70 5 35\nRye .. 1 05 1 09\nCorn- 7. f 81\nOATS Mixed Western.... St\nPork New Mess ...17 ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
