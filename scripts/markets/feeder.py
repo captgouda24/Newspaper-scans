@@ -23,7 +23,7 @@ How the coordinating Claude session uses it (from the repository root):
   3. To stop early: python3 scripts/markets/feeder.py stop   (stops claiming, releases unread issues, keeps running readers).
 State lives in work/market-feed/<name>/ in the repository (state.json, log.txt; not committed).
 """
-import argparse, concurrent.futures, contextlib, datetime as dt, json, os, re, shutil, subprocess, sys, time
+import argparse, collections, concurrent.futures, contextlib, datetime as dt, json, os, re, shutil, subprocess, sys, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
@@ -252,6 +252,59 @@ def cmd_run(a):
             continue
 
 
+
+# ---------------------------------------------------------------- bulk OCR results and usual pages
+BULK_REPO = "captgouda24/newspaper-ads-data"
+_BULK = {}          # batch -> {issue id: record} (None if that batch has no bulk file yet)
+_USUAL = {"at": 0, "pages": {}}
+USUAL_MIN = 3       # a paper's usual pages are known once this many of its issues had a local report
+USUAL_AUDIT = 10    # 1 issue in 10 still keeps every page's regions, to measure what the page filter misses
+
+
+def bulk_record(tid, batch):
+    """The issue's pre-located regions from the bulk OCR run (scripts/markets/bulk_prelocate.py), or None."""
+    if batch not in _BULK:
+        _BULK[batch] = None
+        try:
+            from huggingface_hub import hf_hub_download
+            f = hf_hub_download(BULK_REPO, f"market_local/bulk_regions/{batch}.jsonl.gz", repo_type="dataset")
+            import gzip
+            _BULK[batch] = {j["issue"]: j for j in map(json.loads, gzip.open(f, "rt"))}
+        except Exception:
+            pass
+    return (_BULK.get(batch) or {}).get(tid)
+
+
+def usual_pages(lccn):
+    """Pages on which this paper's local market reports have appeared (from finished issues), or None if not known yet."""
+    if time.time() - _USUAL["at"] > 600:
+        wt = Path(os.environ.get("QUEUE_WORKTREE", str(Path.home() / ".newspaper-queue"))) / "results" / "market_local"
+        seen = collections.defaultdict(list)
+        for f in wt.glob("ML_*/issue.json"):
+            try:
+                j = json.loads(f.read_text())
+            except Exception:
+                continue
+            ps = {r["page_seq"] for r in j.get("reports") or [] if not r.get("distant") and r.get("rows")}
+            if ps:
+                seen[f.parent.name.split("_")[1]].append(ps)
+        _USUAL.update(at=time.time(), pages={l: set().union(*v) for l, v in seen.items() if len(v) >= USUAL_MIN})
+    return _USUAL["pages"].get(lccn)
+
+
+def page_filter(tid, reg):
+    """Drop regions on pages where this paper never prints its local market (the owner accepts the few misses: where a
+    report sits on the page is unrelated to its prices). 1 in USUAL_AUDIT issues keeps every page."""
+    up = usual_pages(tid.split("_")[1])
+    if not up or int(__import__("hashlib").md5(tid.encode()).hexdigest(), 16) % USUAL_AUDIT == 0:
+        return reg
+    kept = [r for r in reg["regions"] if r["page_seq"] in up]
+    if len(kept) < len(reg["regions"]):
+        reg = {**reg, "regions": kept, "page_filter": {"usual_pages": sorted(up),
+                                                      "dropped": len(reg["regions"]) - len(kept)}}
+    return reg
+
+
 def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
     """Claim `chunk` issues (one commit), pre-locate them from the OCR, finish the empty ones (one commit) and
     add the flagged ones to the ready list. Returns the number claimed (0: no market_local work open)."""
@@ -273,6 +326,28 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
 
     def pre(t):
         t0 = time.time()
+        P, W = t["params"]["params_file"], t["params"]["workdir"]
+        try:
+            prm = json.load(open(P))
+            rec = bulk_record(t["claimed"].removesuffix("_R"), prm["pages"][0].get("batch", ""))
+        except Exception:
+            rec = None
+        if rec:      # pre-located from the bulk OCR: no loc.gov request at all; zooms use the IIIF address directly
+            bases = {pg["page_seq"]: pg.get("iiif_base") for pg in rec["pages"]}
+            for pg in prm["pages"]:
+                if bases.get(pg["page_seq"]):
+                    pg["iiif_base"], pg["resolve"] = bases[pg["page_seq"]], False
+            json.dump(prm, open(P, "w"), indent=1)
+            os.makedirs(os.path.join(W, "out"), exist_ok=True)
+            json.dump({"issue": t["claimed"], "pages": rec["pages"], "regions": rec["regions"],
+                       "pages_without_ocr": rec["pages_without_ocr"], "source": "bulk OCR"},
+                      open(os.path.join(W, "regions.json"), "w"), indent=1)
+            out = os.path.join(W, "out", "issue.json")
+            if not os.path.exists(out):
+                json.dump({"schema": "market_local/v1", "issue": t["claimed"], "pages_checked": [], "reports": [],
+                           "screen": {"regions": len(rec["regions"]), "pages_without_ocr": rec["pages_without_ocr"],
+                                      "source": "bulk OCR"}, "notes": None}, open(out, "w"), indent=1)
+            return t, subprocess.CompletedProcess([], 0, "bulk", ""), time.time() - t0
         pr = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/prelocate.py"), t["params"]["params_file"],
                              t["params"]["workdir"]], capture_output=True, text=True)
         return t, pr, time.time() - t0
@@ -288,7 +363,8 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
             log(d, f"prelocate failed for {tid}; releasing: {pr.stderr.strip()[-300:]}")
             q("release", "--who", who, "--id", tid, "--notes", "prelocate failed")
             continue
-        reg = json.load(open(os.path.join(W, "regions.json")))
+        reg = page_filter(tid, json.load(open(os.path.join(W, "regions.json"))))
+        json.dump(reg, open(os.path.join(W, "regions.json"), "w"), indent=1)
         if reg["regions"] or reg.get("pages_without_ocr"):
             with locked(d):
                 s = load(d)
