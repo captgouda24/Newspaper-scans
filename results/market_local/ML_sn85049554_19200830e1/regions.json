@@ -1,0 +1,115 @@
+{
+ "issue": "ML_sn85049554_19200830e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 10
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049554_19200830_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.148,
+    0.101,
+    0.628,
+    0.704
+   ],
+   "ocr_hint": "MINNEAPOLIS CASH GRAIN.\nWheat\u2014No. 1 durum northern,\n2.40%@2.55% No. 2 durum north northern, -\nern, northern, 2.40%@2.'50% No. 3^ durum\nNorthern, 2.35% @2.45% No",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85049554_19200830_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.149,
+    0.132,
+    0.28,
+    0.302
+   ],
+   "ocr_hint": "Quotations on Hogs Impart\nStrength to Provisions.\nBy Associated PreBs.\nChicago, Aug. 30.\u2014Weakness de developed -\nveloped developed in the wheat market today\nowi",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85049554_19200830_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.496,
+    0.075,
+    0.628,
+    0.236
+   ],
+   "ocr_hint": "MARSHALLTOWN MARKETS.\nPrices Paid For Grain, Produce,\nHides and Wool.\nPrices quoted below are quoted by\nMarshalltown dealer9*of grains, pro produce, -\nduce, pro",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   8
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "box": [
+     0.263,
+     0.599,
+     0.505,
+     0.855
+    ],
+    "ocr_hint": "KANSAS CITY CA/3H GRAIN.\nWheat\u2014No. 2 durum hard, 2/51@\n2.5/ No. 3 durum hard, 2.49@2.52\nN(f. 4 durum hard, 2.48 No. 1 hard,\n2.4fr@2.51 No. 2 hard, 2.47 @2.50 No",
+    "distant_cities": [
+     "kansas city",
+     "st louis"
+    ]
+   }
+  ]
+ }
+}
