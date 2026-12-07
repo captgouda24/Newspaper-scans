@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn84028490_18760420e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 5
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18760420_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.6,
+    0.841,
+    0.753,
+    0.95
+   ],
+   "ocr_hint": "In all parts of the city at the following prices:\nbbl (Best Family) Flonr $1 75\n' bbl (Sei ond Grade) Flour. 1 60\nranperewt 80\nMiddlings per cwt 160\nClean Chop ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028490_18760420_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.238,
+    0.514,
+    0.397,
+    0.655
+   ],
+   "ocr_hint": "[CORRECTED BY SEXAUER & MILLER.]\nDEMOCRAT OFFICE.\nCANTON, OHIO, APRIL 20, 1876.\nThe following will be found correct nnntaHnna\nthis day of the Retail price to co",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028490_18760420_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.377,
+    0.047,
+    0.538,
+    0.253
+   ],
+   "ocr_hint": "PHILADELPHIA PRODUCE MARKET.\nPHILADELPHIA, April 20.\nFlour-Quiet; Minnesota extra family, JtiOOa\n625. Pennsylvania do (iti 26.\nWheat-sieady; . l'euusylvanla red",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   5,
+   7,
+   8
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "box": [
+     0.234,
+     0.735,
+     0.397,
+     0.992
+    ],
+    "ocr_hint": "Beef Steaks, fl lb , 1014c\n\" Roasts \" Via\nDried Beef, \" 1518c\nHams, sugar cured, ft lb 16c\n\" country \" lie\nShoulders, \" 12\nBreakfast Bacon, \" 14c\nSalt Pork, ,--",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}

@@ -10,7 +10,7 @@ Generated 2026-12-07 23:18 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 282563 | 0 | 0 | 163 | 0 | 6596 |
+| market_local | 282563 | 0 | 0 | 162 | 0 | 6597 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -20,7 +20,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Ame | 2026-12-07 23:04 | dun_refbook_pages: pass | 18 | 129 | 26414 | 0 min ago | 9% | 63% | 2026-12-08 19:00 | 0 min ago |
-| Krutarth | 2026-12-07 22:31 |  | 21 | 363 | 7758 | 1 min ago |  |  |  |  |
+| Krutarth | 2026-12-07 22:31 |  | 20 | 364 | 7831 | 0 min ago |  |  |  |  |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 35 | 4026 | 56556 | 1 min ago |  | 21% | 2026-12-14 02:01 | 1 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 22 | 660 | 11023 | 23 min ago | 61% | 53% | 2026-12-09 17:00 | 23 min ago |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 21:49 |  | 0 | 44 | 922 | 24 min ago |  |  |  |  |
@@ -32,7 +32,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 8.6 h ago |  | 20% | 2026-12-12 09:58 | 8.6 h ago |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 40 | 100 | 13256 | 10.4 h ago | 3% | 85% | 2026-12-07 11:00 | 16.9 h ago |
 | Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 12:39 |  | 0 | 1 | 0 | 10.6 h ago |  |  |  |  |
-| Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 19.7 h ago |  | 88% | 2026-12-11 14:00 | 21.6 h ago |
+| Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 19.8 h ago |  | 88% | 2026-12-11 14:00 | 21.6 h ago |
 | Claude (owner session, compact test) |  |  | 3 | 14 | 119 | 20.7 h ago |  |  |  |  |
 | AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 21.6 h ago | 77% | 24% | 2026-12-10 01:00 | 21.6 h ago |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 22.4 h ago |  |  |  |  |
@@ -116,14 +116,13 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038115_18760620e1_R | market_local | Ame | 2026-12-07 23:08 | 10 min |
 | ML_sn85032573_18740611e1_R | market_local | Ame | 2026-12-07 23:05 | 13 min |
 | ML_sn84038485_18760413e1_R | market_local | Ame | 2026-12-07 23:05 | 13 min |
-| ML_sn85026034_18760616e1_R | market_local | Krutarth | 2026-12-07 22:59 | 19 min |
-| ML_sn85026034_18760421e1_R | market_local | Krutarth | 2026-12-07 22:59 | 19 min |
-| ML_sn85026034_18760317e1_R | market_local | Krutarth | 2026-12-07 22:59 | 19 min |
-| ML_sn85026034_18750917e1_R | market_local | Krutarth | 2026-12-07 22:59 | 19 min |
-| ML_sn85026034_18740724e1_R | market_local | Krutarth | 2026-12-07 22:59 | 19 min |
-| ML_sn84028821_18740716e1_R | market_local | Krutarth | 2026-12-07 22:59 | 19 min |
-| ML_sn84028490_18760420e1_R | market_local | Krutarth | 2026-12-07 22:59 | 19 min |
-| ML_sn84028194_18740516e1_R | market_local | Krutarth | 2026-12-07 22:59 | 19 min |
+| ML_sn85026034_18760616e1_R | market_local | Krutarth | 2026-12-07 22:59 | 20 min |
+| ML_sn85026034_18760421e1_R | market_local | Krutarth | 2026-12-07 22:59 | 20 min |
+| ML_sn85026034_18760317e1_R | market_local | Krutarth | 2026-12-07 22:59 | 20 min |
+| ML_sn85026034_18750917e1_R | market_local | Krutarth | 2026-12-07 22:59 | 20 min |
+| ML_sn85026034_18740724e1_R | market_local | Krutarth | 2026-12-07 22:59 | 20 min |
+| ML_sn84028821_18740716e1_R | market_local | Krutarth | 2026-12-07 22:59 | 20 min |
+| ML_sn84028194_18740516e1_R | market_local | Krutarth | 2026-12-07 22:59 | 20 min |
 | ML_sn84028194_18760617e1_R | market_local | Alexander | 2026-12-07 22:54 | 24 min |
 | ML_sn84028194_18730920e1_R | market_local | Alexander | 2026-12-07 22:54 | 24 min |
 | ML_sn84027691_18760330e1_R | market_local | Alexander | 2026-12-07 22:54 | 24 min |
@@ -242,6 +241,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
 | ML_sn85038115_18760321e1_R | market_local | Ame | 2026-12-07 23:18 | 10 min |  | 2 regions; reader 2 min; width 4; feeder; budget: weekly meter 62% at start, stop before 80% (week-stop-at 78) |
+| ML_sn84028490_18760420e1_R | market_local | Krutarth | 2026-12-07 23:18 | 19 min |  | 3 regions; reader 1 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn85038158_18760720e1_R | market_local | Ame | 2026-12-07 23:18 | 10 min |  | 2 regions; reader 1 min; width 4; feeder; budget: weekly meter 62% at start, stop before 80% (week-stop-at 78) |
 | ML_sn85038115_18740818e1 | market_local | Krutarth | 2026-12-07 23:18 | 183 min |  | 0 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn84020109_18740820e1 | market_local | Krutarth | 2026-12-07 23:18 | 185 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
@@ -265,7 +265,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84022835_18760928e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 23:16 | 1 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn84027398_18760928e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 23:16 | 1 min |  | 2 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn84027398_18761019e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 23:16 | 1 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
-| ML_sn84020109_18760831e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 23:16 | 1 min |  | 2 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 
 ## Recently released (latest 10)
 
