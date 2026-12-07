@@ -10,7 +10,7 @@ Generated 2026-12-07 01:16 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046179 | 0 | 0 | 51 | 0 | 147 |
+| market_local | 2046170 | 0 | 0 | 61 | 0 | 147 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| AJAYDAS DEVADAS | 2026-12-07 01:13 |  | 7 | 3 | 28 | 0 min ago | 15% | 15% | 2026-12-10 01:00 | 0 min ago |
+| AJAYDAS DEVADAS | 2026-12-07 01:13 |  | 17 | 3 | 28 | 0 min ago | 15% | 15% | 2026-12-10 01:00 | 0 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 10 | 21 | 4954 | 0 min ago |  | 86% | 2026-12-11 14:00 | 102 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 19 | 31 | 692 | 0 min ago | 6% | 14% | 2026-12-09 17:00 | 1 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 4 | 6 | 128 | 4 min ago |  |  |  |  |
@@ -55,6 +55,16 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| ML_sn85038229_18730829e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:16 | 0 min |
+| ML_sn85038222_18730828e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:16 | 0 min |
+| ML_sn85034457_18730828e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:16 | 0 min |
+| ML_sn84028821_18730828e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:16 | 0 min |
+| ML_sn91069200_18730530e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:16 | 0 min |
+| ML_sn85032573_18730529e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:16 | 0 min |
+| ML_sn82015484_18730529e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:16 | 0 min |
+| ML_sn85034457_18721128e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:16 | 0 min |
+| ML_sn85026241_18720521e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:16 | 0 min |
+| ML_sn85026309_18710830e1_R | market_local | AJAYDAS DEVADAS | 2026-12-07 01:16 | 0 min |
 | ML_sn85026421_18730828e1 | market_local | Claude (owner session) | 2026-12-07 01:15 | 0 min |
 | ML_sn84027398_18730828e1 | market_local | Claude (owner session) | 2026-12-07 01:15 | 0 min |
 | ML_sn87075167_18730827e1 | market_local | Claude (owner session) | 2026-12-07 01:15 | 0 min |
