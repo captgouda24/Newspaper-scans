@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T07:52:05.318659+00:00",
+ "generated": "2026-12-07T07:52:15.560149+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 287687,
+   "ready": 287688,
    "held": 0,
    "pilot": 0,
-   "claimed": 56,
+   "claimed": 55,
    "stale": 0,
    "done": 789
   },
@@ -84,17 +84,17 @@
   "papers_with_local": 75
  },
  "activity": {
-  "generated": "2026-12-07T07:52:06.152459+00:00",
+  "generated": "2026-12-07T07:52:16.354088+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Alexander",
     "status": "working",
-    "open": 2,
+    "open": 1,
     "open_by_type": {
-     "market_local": 2
+     "market_local": 1
     },
-    "oldest_claim": "2026-12-07T07:09:54.378850+00:00",
+    "oldest_claim": "2026-12-07T07:09:54.396714+00:00",
     "last": "2026-12-07T07:52:02.863664+00:00",
     "done_1h": 3,
     "done_24h": 111,
@@ -547,24 +547,6 @@
    }
   ],
   "types": {
-   "dun_refbook_pages": {
-    "done_1h": 0,
-    "done_24h": 13,
-    "done_7d": 27,
-    "hours_7d": 19.76,
-    "people_7d": 7,
-    "items_7d": 70637,
-    "tokens_7d": 6752963,
-    "week_pct": 8.0,
-    "week_pct_tasks": 9,
-    "per_person_hour": 1.4,
-    "left": 16476,
-    "left_note": "",
-    "person_hours_left": 12058,
-    "week_pct_per_task": 0.889,
-    "weekly_allowances_left": 146.5,
-    "tokens_per_task": 250110
-   },
    "market_local": {
     "done_1h": 79,
     "done_24h": 789,
@@ -582,6 +564,24 @@
     "week_pct_per_task": 0.102,
     "weekly_allowances_left": 189.1,
     "tokens_per_task": 9322
+   },
+   "dun_refbook_pages": {
+    "done_1h": 0,
+    "done_24h": 13,
+    "done_7d": 27,
+    "hours_7d": 19.76,
+    "people_7d": 7,
+    "items_7d": 70637,
+    "tokens_7d": 6752963,
+    "week_pct": 8.0,
+    "week_pct_tasks": 9,
+    "per_person_hour": 1.4,
+    "left": 16476,
+    "left_note": "",
+    "person_hours_left": 12058,
+    "week_pct_per_task": 0.889,
+    "weekly_allowances_left": 146.5,
+    "tokens_per_task": 250110
    },
    "ads_page": {
     "done_1h": 0,
@@ -1052,7 +1052,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 3,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1136,7 +1136,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1351,7 +1351,7 @@
    "done": 111,
    "items": 1901,
    "last": "2026-12-07T07:52:02.863664+00:00",
-   "open": 2,
+   "open": 1,
    "by_type": {
     "market_local": {
      "tasks": 111,
@@ -1383,7 +1383,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 35,
+    "issues_complete": 34,
     "market_reports": 69,
     "quotes": 763
    },
@@ -2078,13 +2078,6 @@
    "type": "market_local",
    "who": "Claude (owner session, compact test)",
    "claimed_at": "2026-12-07T02:29:35.927769+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn83040198_18871124e1_R",
-   "type": "market_local",
-   "who": "Alexander",
-   "claimed_at": "2026-12-07T07:09:54.378850+00:00",
    "stale": false
   },
   {
@@ -2922,6 +2915,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-07T07:52:14.942392+00:00",
+   "task_id": "ML_sn83040198_18871124e1_R",
+   "who": "Alexander",
+   "why": "loc.gov item API (www.loc.gov/item/...?fo=json) returned 503 'service unavailable' from 07:13 to 07:55 UTC; issue lookup failed so pages could not be located. Released untouched for a later run."
+  },
+  {
    "at": "2026-12-07T07:47:43.621555+00:00",
    "task_id": "ML_sn85029079_18900320e1",
    "who": "Lorenzo Ruffino",
@@ -2972,12 +2971,6 @@
   {
    "at": "2026-12-07T05:39:11.118052+00:00",
    "task_id": "ML_sn91069200_18731225e1",
-   "who": "Alexander",
-   "why": "unread: scheduled run ended (feeder hit the 2-hour background limit; loc.gov returning 503 all session); released for others"
-  },
-  {
-   "at": "2026-12-07T05:39:11.116912+00:00",
-   "task_id": "ML_sn88077697_18720201e1",
    "who": "Alexander",
    "why": "unread: scheduled run ended (feeder hit the 2-hour background limit; loc.gov returning 503 all session); released for others"
   }
