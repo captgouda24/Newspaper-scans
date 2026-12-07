@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn84020109_18731218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18731218_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.012,
+    0.343,
+    0.138,
+    0.5
+   ],
+   "ocr_hint": "White Fish, No. 1. 31.75? kit. Family $130.\nPure Cider Vinegar. 35 cts.\nProduce and Provision Marlcct.\nWheat FhU 9051 ; spring TQSSOo.\nCorn, 3 cts.\nOal els.\nJUr",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.01,
+     0.145,
+     0.14,
+     0.244
+    ],
+    "ocr_hint": "since our last the St. Louis markets have\nRdVanced. and are firm with an upward ten tendency -\ndency tendency Wheat is 8 to 10 cents higher; corn\n8 cents; oats ",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ }
+}
