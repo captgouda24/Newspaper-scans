@@ -1,5 +1,7 @@
 # Working on the Newspaper-scans queue
 
+> **Start here: the work right now is local market prices (`market_local`).** Claude users: `python3 scripts/lanes.py --who "Your Name" --engine claude --lanes 20` from the repository folder (or the feeder loop in "What the session does" below). Codex and Gemini users: follow `AGENTS.md`. Don't pick Dun or ads tasks unless the owner asks; `claim` hands out local markets first anyway.
+
 This guide is for collaborators who give some of their weekly Claude usage to the project. Each person runs tasks in **their own** Claude Code session, on their own account. A shared queue makes sure two people never work on the same task.
 
 ## One-time setup (for the human)
