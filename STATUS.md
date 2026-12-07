@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-07 00:06 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-07 00:07 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -10,7 +10,7 @@ Generated 2026-12-07 00:06 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2353882 | 0 | 0 | 18 | 0 | 53 |
+| market_local | 2353883 | 0 | 0 | 17 | 0 | 53 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -21,11 +21,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 14 | 47 | 25156 | 1 min ago | 17% | 55% | 2026-12-08 19:00 | 1 min ago |
 | Tyler Brainard | 2026-12-06 23:59 |  | 0 | 12 | 381 | 4 min ago | 7% | 17% | 2026-12-11 16:00 | 4 min ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 4 | 21 | 4954 | 12 min ago |  | 86% | 2026-12-11 14:00 | 33 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 3 | 21 | 4954 | 12 min ago |  | 86% | 2026-12-11 14:00 | 33 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 2.9 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 3.0 h ago | 35% | 85% | 2026-12-07 11:00 | 3.0 h ago |
 | Nathan Nguyen | 2026-12-06 23:33 |  | 0 | 100 | 4631 | 5.0 h ago | 81% | 24% | 2026-12-09 18:00 | 5.0 h ago |
-| davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 15.6 h ago |  | 99% | 2026-12-09 20:00 | 15.6 h ago |
+| davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 15.7 h ago |  | 99% | 2026-12-09 20:00 | 15.6 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 17.0 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 17.5 h ago |  |  |  |  |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 17.7 h ago |  |  |  |  |
@@ -50,21 +50,20 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn83035595_18701230e1 | market_local | Ame | 2026-12-06 23:55 | 11 min |
-| ML_sn82015486_18701124e1 | market_local | Ame | 2026-12-06 23:55 | 11 min |
-| ML_sn84028490_18701021e1 | market_local | Ame | 2026-12-06 23:55 | 11 min |
-| ML_sn84027183_18700830e1 | market_local | Ame | 2026-12-06 23:55 | 11 min |
-| ML_sn87075001_18700826e1 | market_local | Ame | 2026-12-06 23:55 | 11 min |
-| ML_sn83035595_18700826e1 | market_local | Ame | 2026-12-06 23:55 | 11 min |
-| ML_sn87058333_18700825e1 | market_local | Ame | 2026-12-06 23:55 | 11 min |
-| ML_sn84024207_18700526e1 | market_local | Ame | 2026-12-06 23:55 | 11 min |
-| ML_sn85038229_18700715e1 | market_local | Ame | 2026-12-06 23:55 | 11 min |
-| ML_sn84028490_18700420e1 | market_local | Ame | 2026-12-06 23:55 | 11 min |
-| ML_sn84028385_18700713e1 | market_local | Ame | 2026-12-06 23:55 | 11 min |
-| ML_sn84027329_18700414e1 | market_local | Ame | 2026-12-06 23:55 | 11 min |
-| ML_sn83035595_18700415e1 | market_local | Ame | 2026-12-06 23:55 | 11 min |
-| ML_sn82015486_18700113e1 | market_local | Ame | 2026-12-06 23:55 | 11 min |
-| ML_sn84027239_18700727e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 12 min |
+| ML_sn83035595_18701230e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
+| ML_sn82015486_18701124e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
+| ML_sn84028490_18701021e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
+| ML_sn84027183_18700830e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
+| ML_sn87075001_18700826e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
+| ML_sn83035595_18700826e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
+| ML_sn87058333_18700825e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
+| ML_sn84024207_18700526e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
+| ML_sn85038229_18700715e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
+| ML_sn84028490_18700420e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
+| ML_sn84028385_18700713e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
+| ML_sn84027329_18700414e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
+| ML_sn83035595_18700415e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
+| ML_sn82015486_18700113e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
 | ML_sn84024207_18700224e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 12 min |
 | ML_sn84027352_18700818e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 12 min |
 | ML_sn84024207_18700512e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 12 min |
@@ -113,6 +112,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 00:07 | ML_sn84027239_18700727e1 | Claude (owner session) | orphaned by the interrupted rate test |
 | 2026-12-07 00:06 | ML_sn83035216_18700528e1 | Claude (owner session) | orphaned by the interrupted rate test |
 | 2026-12-07 00:06 | ML_sn85026309_18700525e1 | Claude (owner session) | orphaned by the interrupted rate test |
 | 2026-12-07 00:06 | ML_sn84027239_18700720e1 | Claude (owner session) | orphaned by the interrupted rate test |
@@ -122,4 +122,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 00:06 | ML_sn83035174_18700119e1 | Claude (owner session) | orphaned by the interrupted rate test |
 | 2026-12-07 00:06 | ML_sn84028385_18700525e1 | Claude (owner session) | orphaned by the interrupted rate test |
 | 2026-12-06 23:52 | ML_sn85026309_18700525e1 | Claude (owner session) | owner check after scope change |
-| 2026-12-06 23:40 | ML_sn87075001_18700812e1 | Claude (owner session) | owner check of screen gating (batch) |
