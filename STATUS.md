@@ -10,7 +10,7 @@ Generated 2026-12-07 01:13 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046214 | 0 | 0 | 22 | 0 | 141 |
+| market_local | 2046214 | 0 | 0 | 21 | 0 | 142 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,11 +19,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Alexander | 2026-12-07 01:03 |  | 6 | 29 | 692 | 0 min ago | 6% | 14% | 2026-12-09 17:00 | 0 min ago |
 | AJAYDAS DEVADAS | 2026-12-07 01:13 |  | 0 | 0 | 0 | 0 min ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 4 | 6 | 128 | 1 min ago |  |  |  |  |
-| Alexander | 2026-12-07 01:03 |  | 7 | 28 | 596 | 2 min ago | 6% | 14% | 2026-12-09 17:00 | 1 min ago |
-| Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 17 min ago |  |  |  |  |
-| Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 11 | 90 | 25821 | 20 min ago | 41% | 58% | 2026-12-08 19:00 | 19 min ago |
+| Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 18 min ago |  |  |  |  |
+| Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 11 | 90 | 25821 | 20 min ago | 41% | 58% | 2026-12-08 19:00 | 20 min ago |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 39 min ago |  | 86% | 2026-12-11 14:00 | 39 min ago |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 63 min ago | 18% | 18% | 2026-12-11 16:00 | 63 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 99 min ago |  | 86% | 2026-12-11 14:00 | 99 min ago |
@@ -55,7 +55,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn82016419_18720531e1 | market_local | Alexander | 2026-12-07 01:08 | 5 min |
 | ML_sn83035083_18720530e1 | market_local | Alexander | 2026-12-07 01:08 | 5 min |
 | ML_sn85034457_18711228e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:07 | 6 min |
 | ML_sn84028385_18711227e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:07 | 6 min |
@@ -92,6 +91,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn82016419_18720531e1 | market_local | Alexander | 2026-12-07 01:13 | 5 min |  | 4 regions; reader 3 min; width 4; feeder; budget: as much as I can spare (window + hourly scheduled runs); session model Opus 5.5; worker... |
 | ML_sn84027101_18711129e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:12 | 5 min |  | 0 regions: nothing to read (prelocate_batch); budget until queue empty or usage low; no schedules; GPT-6.1 Sol medium Codex workers; usag... |
 | ML_sn87076843_18720531e1 | market_local | Alexander | 2026-12-07 01:11 | 3 min |  | 2 regions; reader 2 min; width 4; feeder; budget: as much as I can spare (window + hourly scheduled runs); session model Opus 5.5; worker... |
 | ML_sn84027329_18720530e1 | market_local | Alexander | 2026-12-07 01:11 | 3 min |  | 6 regions; reader 2 min; width 4; feeder; budget: as much as I can spare (window + hourly scheduled runs); session model Opus 5.5; worker... |
@@ -116,7 +116,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038115_18700118e1_R | market_local | Alexander | 2026-12-07 01:07 | 2 min |  | 4 regions; reader 2 min; width 8; feeder; budget: as much as I can spare (window + hourly scheduled runs); session model Opus 5.5; worker... |
 | ML_sn85026241_18711130e1_R | market_local | Alexander | 2026-12-07 01:06 | 3 min |  | budget: as much as I can spare; opus worker |
 | ML_sn83035174_18701130e1 | market_local | Alexander | 2026-12-07 01:06 | 2 min |  | 1 regions; reader 1 min; width 8; feeder; budget: as much as I can spare (window + hourly scheduled runs); session model Opus 5.5; worker... |
-| ML_sn83035083_18711130e1_R | market_local | Alexander | 2026-12-07 01:06 | 1 min |  | 1 regions; reader 1 min; width 8; feeder; budget: as much as I can spare (window + hourly scheduled runs); session model Opus 5.5; worker... |
 
 ## Recently released (latest 10)
 
