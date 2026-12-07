@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T19:57:37.093653+00:00",
+ "generated": "2026-12-07T19:57:46.859998+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 283986,
    "held": 0,
    "pilot": 0,
-   "claimed": 135,
+   "claimed": 134,
    "stale": 0,
-   "done": 4989
+   "done": 4990
   },
   "market_tables": {
    "ready": 10,
@@ -66,7 +66,7 @@
   "printed_pages_per_image": 2
  },
  "local_markets": {
-  "expected_left": 141400,
+  "expected_left": 141399,
   "expected_note": "sample left plus expected reads after the screen; 228 of 503 fully sampled paper-decades print local markets",
   "screen_total": 24216,
   "screen_done": 2207,
@@ -76,17 +76,32 @@
   "issues_skipped": 13511,
   "issues_total": 288419,
   "issues_quarterly": 0,
-  "issues_done": 4326,
-  "issues_with_local": 1525,
-  "price_rows": 57452,
+  "issues_done": 4327,
+  "issues_with_local": 1526,
+  "price_rows": 57470,
   "papers_total": 2872,
   "papers_seen": 269,
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-07T19:57:38.330637+00:00",
+  "generated": "2026-12-07T19:57:48.035656+00:00",
   "active_min": 30,
   "people": [
+   {
+    "who": "Alexander",
+    "status": "working",
+    "open": 14,
+    "open_by_type": {
+     "market_local": 14
+    },
+    "oldest_claim": "2026-12-07T19:34:55.210638+00:00",
+    "last": "2026-12-07T19:57:39.867083+00:00",
+    "done_1h": 111,
+    "done_24h": 374,
+    "done_7d": 374,
+    "hours_7d": 10.87,
+    "per_hour_7d": 34.4
+   },
    {
     "who": "Nathan Nguyen",
     "status": "working",
@@ -116,21 +131,6 @@
     "done_7d": 315,
     "hours_7d": 2.16,
     "per_hour_7d": 146.0
-   },
-   {
-    "who": "Alexander",
-    "status": "working",
-    "open": 15,
-    "open_by_type": {
-     "market_local": 15
-    },
-    "oldest_claim": "2026-12-07T19:34:55.210638+00:00",
-    "last": "2026-12-07T19:56:35.628061+00:00",
-    "done_1h": 110,
-    "done_24h": 373,
-    "done_7d": 373,
-    "hours_7d": 10.86,
-    "per_hour_7d": 34.4
    },
    {
     "who": "Digger-Rockwell (Gemini 4 Neon, medium)",
@@ -592,24 +592,6 @@
    }
   ],
   "types": {
-   "market_local": {
-    "done_1h": 375,
-    "done_24h": 4989,
-    "done_7d": 4989,
-    "hours_7d": 67.22,
-    "people_7d": 17,
-    "items_7d": 66905,
-    "tokens_7d": 11915234,
-    "week_pct": 100.0,
-    "week_pct_tasks": 4003,
-    "per_person_hour": 74.2,
-    "left": 141400,
-    "left_note": "sample left plus expected reads after the screen; 228 of 503 fully sampled paper-decades print local markets",
-    "person_hours_left": 1905,
-    "week_pct_per_task": 0.025,
-    "weekly_allowances_left": 35.3,
-    "tokens_per_task": 2388
-   },
    "ads_page": {
     "done_1h": 0,
     "done_24h": 0,
@@ -645,6 +627,24 @@
     "week_pct_per_task": 0.889,
     "weekly_allowances_left": 146.5,
     "tokens_per_task": 250110
+   },
+   "market_local": {
+    "done_1h": 376,
+    "done_24h": 4990,
+    "done_7d": 4990,
+    "hours_7d": 67.23,
+    "people_7d": 17,
+    "items_7d": 66923,
+    "tokens_7d": 11928734,
+    "week_pct": 100.0,
+    "week_pct_tasks": 4004,
+    "per_person_hour": 74.2,
+    "left": 141399,
+    "left_note": "sample left plus expected reads after the screen; 228 of 503 fully sampled paper-decades print local markets",
+    "person_hours_left": 1905,
+    "week_pct_per_task": 0.025,
+    "weekly_allowances_left": 35.3,
+    "tokens_per_task": 2391
    },
    "map_edges": {
     "done_1h": 0,
@@ -702,8 +702,8 @@
    }
   },
   "working_now": 4,
-  "done_1h": 375,
-  "done_24h": 5019,
+  "done_1h": 376,
+  "done_24h": 5020,
   "hours_24h": 68.9
  },
  "people": [
@@ -818,7 +818,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -968,7 +968,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -999,7 +999,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -1143,7 +1143,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 5,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1242,7 +1242,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1474,23 +1474,23 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 373,
-   "items": 5549,
-   "last": "2026-12-07T19:56:35.628061+00:00",
-   "open": 15,
+   "done": 374,
+   "items": 5567,
+   "last": "2026-12-07T19:57:39.867083+00:00",
+   "open": 14,
    "by_type": {
     "market_local": {
-     "tasks": 373,
-     "items": 5549
+     "tasks": 374,
+     "items": 5567
     }
    },
-   "done_24h": 373,
-   "done_7d": 373,
+   "done_24h": 374,
+   "done_7d": 374,
    "first": "2026-12-07T01:04:02.182168+00:00",
    "limits": {
-    "at": "2026-12-07T19:56:37.723837+00:00",
+    "at": "2026-12-07T19:57:41.718239+00:00",
     "five_hour": {
-     "used_pct": 5.0,
+     "used_pct": 6.0,
      "resets_at": "2026-12-08T00:50:00+00:00"
     },
     "seven_day": {
@@ -1509,7 +1509,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 26,
+    "issues_complete": 38,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1544,7 +1544,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 93,
+    "issues_complete": 80,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -2159,13 +2159,6 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-07T13:04:29.263025+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84027329_18740319e1",
-   "type": "market_local",
-   "who": "Alexander",
-   "claimed_at": "2026-12-07T19:51:35.874833+00:00",
    "stale": false
   },
   {
@@ -3088,6 +3081,17 @@
  ],
  "recent_done": [
   {
+   "task_id": "ML_sn84027329_18740319e1",
+   "type": "market_local",
+   "who": "Alexander",
+   "claimed_at": "2026-12-07T19:51:35.874833+00:00",
+   "done_at": "2026-12-07T19:57:39.867083+00:00",
+   "items": 18,
+   "tokens": 13500,
+   "usage": "",
+   "notes": "3 regions; reader 1 min; width 1; feeder"
+  },
+  {
    "task_id": "ML_sn85038121_18740212e1",
    "type": "market_local",
    "who": "Nathan Nguyen",
@@ -3625,17 +3629,6 @@
    "tokens": 44481,
    "usage": "",
    "notes": "unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prelocate_batch + prefetch_zooms prompt + scan-worker; model claude-opus-5-5; usage meter not readable unattended. DOUBT: Leavenworth 'Financial and Commercial' is a large city wholesale/commercial report (233 rows), money and bond prices omitted; may include wholesa"
-  },
-  {
-   "task_id": "ML_sn84028821_18740319e1",
-   "type": "market_local",
-   "who": "Alexander",
-   "claimed_at": "2026-12-07T19:42:25.522545+00:00",
-   "done_at": "2026-12-07T19:49:09.978581+00:00",
-   "items": 27,
-   "tokens": 13500,
-   "usage": "",
-   "notes": "2 regions; reader 1 min; width 1; feeder"
   }
  ],
  "released": [
