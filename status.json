@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T21:45:31.381893+00:00",
+ "generated": "2026-12-07T21:45:37.629619+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 283301,
+   "ready": 283302,
    "held": 0,
    "pilot": 0,
-   "claimed": 181,
+   "claimed": 180,
    "stale": 0,
    "done": 5711
   },
@@ -84,7 +84,7 @@
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-07T21:45:32.729235+00:00",
+  "generated": "2026-12-07T21:45:38.843210+00:00",
   "active_min": 30,
   "people": [
    {
@@ -120,9 +120,9 @@
    {
     "who": "Alexander",
     "status": "working",
-    "open": 12,
+    "open": 11,
     "open_by_type": {
-     "market_local": 12
+     "market_local": 11
     },
     "oldest_claim": "2026-12-07T19:34:55.210638+00:00",
     "last": "2026-12-07T21:38:20.102111+00:00",
@@ -816,7 +816,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -966,7 +966,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -997,7 +997,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -1077,7 +1077,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1141,7 +1141,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1240,7 +1240,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1475,7 +1475,7 @@
    "done": 607,
    "items": 9457,
    "last": "2026-12-07T21:38:20.102111+00:00",
-   "open": 12,
+   "open": 11,
    "by_type": {
     "market_local": {
      "tasks": 607,
@@ -1507,7 +1507,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 29,
+    "issues_complete": 36,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1542,7 +1542,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 94,
+    "issues_complete": 80,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -2811,13 +2811,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84027186_18740123e1",
-   "type": "market_local",
-   "who": "Alexander",
-   "claimed_at": "2026-12-07T19:34:55.221210+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84027186_18740417e1",
    "type": "market_local",
    "who": "Krutarth",
@@ -3960,6 +3953,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-07T21:45:36.530590+00:00",
+   "task_id": "ML_sn84027186_18740123e1",
+   "who": "Alexander",
+   "why": "unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread"
+  },
+  {
    "at": "2026-12-07T21:45:30.424919+00:00",
    "task_id": "ML_sn84020109_18750415e1_R",
    "who": "Alexander",
@@ -4012,12 +4011,6 @@
    "task_id": "ML_sn86061215_19150826e1_R",
    "who": "Lea",
    "why": "reader hit the 5-hour usage limit mid-issue; unread"
-  },
-  {
-   "at": "2026-12-07T20:57:31.827675+00:00",
-   "task_id": "ML_sn82016419_18741120e1_R",
-   "who": "Alexander",
-   "why": "unattended run: reader's issue.json was written (no market report, store ads only) but its finish command was blocked by the subagent's permission check; released rather than submitted on the subagent's behalf"
   }
  ]
 }
