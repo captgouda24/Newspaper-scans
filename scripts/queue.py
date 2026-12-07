@@ -762,6 +762,9 @@ def cmd_check(a):
         print("FAILED  could not push to the queue branch (do you have write access to captgouda24/Newspaper-scans?)")
     print(write_status())
     print("\nSETUP OK" if ok else "\nSETUP INCOMPLETE: fix the FAILED lines above before claiming work.")
+    g = model_gate(a.who, "market_local")
+    if g:
+        print("\n" + g)
     sys.exit(0 if ok else 1)
 
 
@@ -879,10 +882,80 @@ def done_last_24h(who):
     return n
 
 
+# ---------------------------------------------------------------- non-Claude models must pass the accuracy test first
+CLAUDE_WORDS = ("claude", "opus", "sonnet", "fable", "haiku")
+OTHER_ENV = ("CODEX_SANDBOX", "CODEX_SANDBOX_NETWORK_DISABLED", "CODEX_HOME", "CODEX_THREAD_ID", "GEMINI_CLI",
+             "GEMINI_API_KEY", "OPENAI_API_KEY")
+TEST_CMD = {"market_local": "python3 scripts/models/market_local_test.py prepare   (then read the 13 issues, then `score`)",
+            "ads_page": "the ads_page test in COLLABORATE.md, \"If you are not Claude\""}
+
+
+def _nk(x):
+    return re.sub(r"[^a-z0-9]", "", x.lower())
+
+
+def model_in_who(who):
+    m = re.search(r"\(([^)]*)\)", who or "")
+    return m.group(1).strip() if m else ""
+
+
+def non_claude(who):
+    """True when the session is not Claude Code: the --who names another model, or a Codex/Gemini environment."""
+    mod = model_in_who(who).lower()
+    if mod and not any(w in mod for w in CLAUDE_WORDS):
+        return True
+    if os.environ.get("CLAUDECODE"):
+        return False
+    return any(os.environ.get(k) for k in OTHER_ENV if k.startswith(("CODEX", "GEMINI_CLI")))
+
+
+def model_clearance(who):
+    """The models_tested.md row for the model named in --who: (status, row model) or (None, None)."""
+    mod = _nk(model_in_who(who))
+    f = WT / "models_tested.md"
+    if not mod or not f.exists():
+        return None, None
+    for line in f.read_text().splitlines():
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) < 2 or cells[0].startswith(("Model", "---")) or not cells[0]:
+            continue
+        rk = _nk(cells[0].split(",")[0])
+        if rk and (rk in mod or mod.startswith(rk)):
+            return cells[1], cells[0]
+    return None, None
+
+
+def model_gate(who, ttype=None):
+    """None if this session may claim `ttype`; else the message to print (the session must stop and test)."""
+    if not non_claude(who):
+        return None
+    mod = model_in_who(who)
+    if not mod or not any(c.isdigit() for c in mod):
+        return ("MODEL NAME NEEDED: this is not a Claude session, so --who must name the model and setting in brackets, "
+                'e.g. --who "Jane Doe (GPT-6.2 Astra, ultra)". Then run check again.')
+    status, row = model_clearance(who)
+    st = (status or "").lower()
+    cleared = [t.strip() for t in st.split(":", 1)[1].split(",")] if st.startswith("cleared") and ":" in st else []
+    if ttype and any(ttype == c or ttype in c for c in cleared):
+        return None
+    if not ttype and cleared:
+        return None
+    t = ttype or "market_local"
+    return (f"MODEL TEST NEEDED: {mod} is not cleared for {t} (models_tested.md: "
+            f"{(row + ' = ' + status) if status else 'no row yet'}). Do not claim tasks. Run the accuracy test first:\n"
+            f"  {TEST_CMD.get(t, 'calibrate --type ' + t)}\n"
+            f"Then put the scores in your row of models_tested.md on queue-state (status `tested, awaiting owner`) and "
+            f"stop. Full steps: AGENTS.md.")
+
+
 def cmd_claim(a):
     ensure_worktree()
     update_main()
     owner_notice()
+    g = model_gate(a.who, getattr(a, "type", None) or "market_local")
+    if g:
+        print(g)
+        sys.exit(9)
     n = max(1, int(getattr(a, "batch", 1) or 1))
     got = []
     if getattr(a, "unattended", False) and not a.pilot:
