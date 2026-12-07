@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T12:35:15.533141+00:00",
+ "generated": "2026-12-07T12:35:21.111036+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 287233,
    "held": 0,
    "pilot": 0,
-   "claimed": 89,
+   "claimed": 88,
    "stale": 0,
-   "done": 1280
+   "done": 1281
   },
   "market_tables": {
    "ready": 10,
@@ -84,23 +84,23 @@
   "papers_with_local": 98
  },
  "activity": {
-  "generated": "2026-12-07T12:35:16.312615+00:00",
+  "generated": "2026-12-07T12:35:22.052594+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Lorenzo Ruffino",
     "status": "working",
-    "open": 27,
+    "open": 26,
     "open_by_type": {
-     "market_local": 27
+     "market_local": 26
     },
     "oldest_claim": "2026-12-07T07:20:10.798111+00:00",
-    "last": "2026-12-07T12:35:04.433283+00:00",
-    "done_1h": 26,
-    "done_24h": 73,
-    "done_7d": 73,
+    "last": "2026-12-07T12:35:20.298394+00:00",
+    "done_1h": 27,
+    "done_24h": 74,
+    "done_7d": 74,
     "hours_7d": 6.61,
-    "per_hour_7d": 11.0
+    "per_hour_7d": 11.2
    },
    {
     "who": "Santiago (GPT-6.1 sol medium)",
@@ -545,6 +545,24 @@
    }
   ],
   "types": {
+   "dun_refbook_pages": {
+    "done_1h": 0,
+    "done_24h": 11,
+    "done_7d": 27,
+    "hours_7d": 19.76,
+    "people_7d": 7,
+    "items_7d": 70637,
+    "tokens_7d": 6752963,
+    "week_pct": 8.0,
+    "week_pct_tasks": 9,
+    "per_person_hour": 1.4,
+    "left": 16476,
+    "left_note": "",
+    "person_hours_left": 12058,
+    "week_pct_per_task": 0.889,
+    "weekly_allowances_left": 146.5,
+    "tokens_per_task": 250110
+   },
    "ads_page": {
     "done_1h": 0,
     "done_24h": 2,
@@ -564,10 +582,10 @@
     "tokens_per_task": 320288
    },
    "market_local": {
-    "done_1h": 157,
-    "done_24h": 1280,
-    "done_7d": 1280,
-    "hours_7d": 46.4,
+    "done_1h": 158,
+    "done_24h": 1281,
+    "done_7d": 1281,
+    "hours_7d": 46.41,
     "people_7d": 12,
     "items_7d": 13236,
     "tokens_7d": 7534149,
@@ -576,28 +594,10 @@
     "per_person_hour": 27.6,
     "left": 156259,
     "left_note": "sample left plus expected reads after the screen; 100 of 201 fully sampled paper-decades print local markets",
-    "person_hours_left": 5664,
+    "person_hours_left": 5661,
     "week_pct_per_task": 0.07,
     "weekly_allowances_left": 108.8,
-    "tokens_per_task": 5886
-   },
-   "dun_refbook_pages": {
-    "done_1h": 0,
-    "done_24h": 11,
-    "done_7d": 27,
-    "hours_7d": 19.76,
-    "people_7d": 7,
-    "items_7d": 70637,
-    "tokens_7d": 6752963,
-    "week_pct": 8.0,
-    "week_pct_tasks": 9,
-    "per_person_hour": 1.4,
-    "left": 16476,
-    "left_note": "",
-    "person_hours_left": 12058,
-    "week_pct_per_task": 0.889,
-    "weekly_allowances_left": 146.5,
-    "tokens_per_task": 250110
+    "tokens_per_task": 5881
    },
    "map_edges": {
     "done_1h": 0,
@@ -655,8 +655,8 @@
    }
   },
   "working_now": 4,
-  "done_1h": 157,
-  "done_24h": 1407,
+  "done_1h": 158,
+  "done_24h": 1408,
   "hours_24h": 58.0
  },
  "people": [
@@ -937,7 +937,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -1050,7 +1050,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1134,7 +1134,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1225,17 +1225,17 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 73,
+   "done": 74,
    "items": 12739,
-   "last": "2026-12-07T12:35:04.433283+00:00",
-   "open": 27,
+   "last": "2026-12-07T12:35:20.298394+00:00",
+   "open": 26,
    "by_type": {
     "map_edges": {
      "tasks": 25,
      "items": 615
     },
     "market_local": {
-     "tasks": 43,
+     "tasks": 44,
      "items": 195
     },
     "dun_refbook_pages": {
@@ -1243,8 +1243,8 @@
      "items": 11929
     }
    },
-   "done_24h": 73,
-   "done_7d": 73,
+   "done_24h": 74,
+   "done_7d": 74,
    "first": "2026-12-06T19:21:53.046870+00:00",
    "limits": {
     "at": "2026-12-07T06:24:03.963140+00:00",
@@ -1381,7 +1381,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 32,
+    "issues_complete": 35,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1416,7 +1416,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 81,
+    "issues_complete": 80,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -2583,13 +2583,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84038335_18990525e1_R",
-   "type": "market_local",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-07T12:33:02.928073+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn98066392_18910831e1",
    "type": "market_local",
    "who": "Lorenzo Ruffino",
@@ -2598,6 +2591,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn84038335_18990525e1_R",
+   "type": "market_local",
+   "who": "Lorenzo Ruffino",
+   "claimed_at": "2026-12-07T12:33:02.928073+00:00",
+   "done_at": "2026-12-07T12:35:20.298394+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "1 regions; reader 0 min; width 16; feeder; lanes.py claude x16"
+  },
   {
    "task_id": "ML_sn86086632_18980730e1_R",
    "type": "market_local",
@@ -3136,17 +3140,6 @@
    "tokens": 0,
    "usage": "",
    "notes": "1 regions; reader 0 min; width 25; feeder; lanes.py codex x25"
-  },
-  {
-   "task_id": "ML_sn84028272_18990222e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
-   "claimed_at": "2026-12-07T12:18:56.392432+00:00",
-   "done_at": "2026-12-07T12:19:41.282748+00:00",
-   "items": 21,
-   "tokens": 0,
-   "usage": "",
-   "notes": "3 regions; reader 0 min; width 25; feeder; lanes.py codex x25"
   }
  ],
  "released": [
