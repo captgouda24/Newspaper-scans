@@ -10,7 +10,7 @@ Generated 2026-12-07 11:06 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 287428 | 0 | 0 | 88 | 0 | 1049 |
+| market_local | 287428 | 0 | 0 | 87 | 0 | 1050 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,10 +19,10 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Lea | 2026-12-07 08:16 |  | 18 | 138 | 1041 | 0 min ago | 5% | 1% | 2026-12-12 05:00 | 8.0 h ago |
+| Lea | 2026-12-07 08:16 |  | 17 | 139 | 1041 | 0 min ago | 5% | 1% | 2026-12-12 05:00 | 8.0 h ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 29 | 241 | 1026 | 2 min ago |  | 4% | 2026-12-14 02:01 | 2 min ago |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 0 | 133 | 2000 | 112 min ago | 94% | 29% | 2026-12-09 17:00 | 111 min ago |
-| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 15 | 130 | 1462 | 2.1 h ago |  | 12% | 2026-12-12 09:58 | 2.1 h ago |
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 0 | 133 | 2000 | 112 min ago | 94% | 29% | 2026-12-09 17:00 | 112 min ago |
+| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 15 | 130 | 1462 | 2.1 h ago |  | 12% | 2026-12-12 09:58 | 2.2 h ago |
 | Lorenzo Ruffino | 2026-12-07 08:20 | dun_refbook_pages: pass | 23 | 47 | 12665 | 2.2 h ago | 3% | 85% | 2026-12-07 11:00 | 4.7 h ago |
 | Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 05:50 |  | 0 | 0 | 0 | 5.3 h ago |  |  |  |  |
 | Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 7.4 h ago | 66% | 61% | 2026-12-08 19:00 | 7.4 h ago |
@@ -100,7 +100,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83040052_18921124e1 | market_local | Lea | 2026-12-07 10:40 | 26 min |
 | ML_sn82015485_18930826e1 | market_local | Lea | 2026-12-07 10:40 | 26 min |
 | ML_sn94056415_18940525e1_R | market_local | Lea | 2026-12-07 10:40 | 26 min |
-| ML_sn85067074_18940615e1_R | market_local | Lea | 2026-12-07 10:40 | 26 min |
 | ML_2010270508_18940525e1_R | market_local | Lea | 2026-12-07 10:40 | 26 min |
 | ML_sn85031982_18931129e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 10:29 | 37 min |
 | ML_sn85031982_18921228e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 10:24 | 41 min |
@@ -162,6 +161,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn85067074_18940615e1_R | market_local | Lea | 2026-12-07 11:06 | 26 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
 | ML_sn84020107_18940529e1_R | market_local | Lea | 2026-12-07 11:06 | 26 min |  | 2 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
 | ML_sn88086003_18940808e1 | market_local | Lea | 2026-12-07 11:05 | 26 min |  | 0 regions: nothing to read (feeder); lanes.py claude x16 |
 | ML_2010270503_18941128e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 11:04 | 4 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
@@ -186,7 +186,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_2010270503_18931227e1 | market_local | Lea | 2026-12-07 10:40 | 48 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
 | ML_sn87075048_18921126e1_R | market_local | Lea | 2026-12-07 10:40 | 48 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
 | ML_sn96076998_18930406e1_R | market_local | Lea | 2026-12-07 10:40 | 48 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
-| ML_sn95077631_18930830e1_R | market_local | Lea | 2026-12-07 10:40 | 48 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
 
 ## Recently released (latest 10)
 
