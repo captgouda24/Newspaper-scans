@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T08:15:37.865587+00:00",
+ "generated": "2026-12-07T08:15:44.005677+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 287674,
+   "ready": 287675,
    "held": 0,
    "pilot": 0,
-   "claimed": 58,
+   "claimed": 57,
    "stale": 0,
    "done": 804
   },
@@ -84,7 +84,7 @@
   "papers_with_local": 75
  },
  "activity": {
-  "generated": "2026-12-07T08:15:39.266606+00:00",
+  "generated": "2026-12-07T08:15:45.466729+00:00",
   "active_min": 30,
   "people": [
    {
@@ -159,21 +159,6 @@
     "done_7d": 39,
     "hours_7d": 2.37,
     "per_hour_7d": 16.5
-   },
-   {
-    "who": "Krutarth",
-    "status": "working",
-    "open": 1,
-    "open_by_type": {
-     "market_local": 1
-    },
-    "oldest_claim": "2026-12-07T07:54:32.160200+00:00",
-    "last": "2026-12-07T07:54:32.160200+00:00",
-    "done_1h": 0,
-    "done_24h": 0,
-    "done_7d": 3,
-    "hours_7d": 0.48,
-    "per_hour_7d": 6.2
    },
    {
     "who": "Ame",
@@ -334,6 +319,19 @@
     "done_7d": 6,
     "hours_7d": 0.82,
     "per_hour_7d": 7.3
+   },
+   {
+    "who": "Krutarth",
+    "status": "off",
+    "open": 0,
+    "open_by_type": {},
+    "oldest_claim": "",
+    "last": "2026-12-06T06:25:28.068210+00:00",
+    "done_1h": 0,
+    "done_24h": 0,
+    "done_7d": 3,
+    "hours_7d": 0.48,
+    "per_hour_7d": 6.2
    },
    {
     "who": "Jack Whitcomb",
@@ -656,7 +654,7 @@
     "tokens_per_task": 0
    }
   },
-  "working_now": 6,
+  "working_now": 5,
   "done_1h": 54,
   "done_24h": 933,
   "hours_24h": 43.5
@@ -758,7 +756,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -939,7 +937,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -988,7 +986,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1052,7 +1050,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 5,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1136,7 +1134,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1181,8 +1179,8 @@
    "calib": [],
    "done": 3,
    "items": 328,
-   "last": "2026-12-07T07:54:32.160200+00:00",
-   "open": 1,
+   "last": "2026-12-06T06:25:28.068210+00:00",
+   "open": 0,
    "by_type": {
     "ads_page": {
      "tasks": 3,
@@ -1383,7 +1381,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 26,
+    "issues_complete": 38,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1418,7 +1416,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 90,
+    "issues_complete": 80,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -2036,13 +2034,6 @@
    "type": "market_local",
    "who": "Lorenzo Ruffino",
    "claimed_at": "2026-12-07T07:49:30.947131+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn88077697_18720208e1_R",
-   "type": "market_local",
-   "who": "Krutarth",
-   "claimed_at": "2026-12-07T07:54:32.160200+00:00",
    "stale": false
   },
   {
@@ -2936,6 +2927,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-07T08:15:42.919985+00:00",
+   "task_id": "ML_sn88077697_18720208e1_R",
+   "who": "Krutarth",
+   "why": "user stopped the run; feeder interrupted before reading; released unread"
+  },
+  {
    "at": "2026-12-07T08:15:36.894845+00:00",
    "task_id": "ML_sn85032814_18900828e1",
    "who": "Krutarth",
@@ -2988,12 +2985,6 @@
    "task_id": "ML_2018270201_18890829e1_R",
    "who": "Krutarth",
    "why": "user stopped the run; feeder interrupted before reading; released unread"
-  },
-  {
-   "at": "2026-12-07T08:03:15.170349+00:00",
-   "task_id": "ML_sn85032490_18900312e1",
-   "who": "Lea",
-   "why": "feeder stopped before reading"
   }
  ]
 }
