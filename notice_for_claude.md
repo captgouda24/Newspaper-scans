@@ -1,22 +1,16 @@
-2026-12-06 (22:45 UTC): PRIORITIES CHANGED AGAIN: LOCAL MARKET PRICES ARE NOW FIRST (task type market_local), ahead of Dun.
-- Finish the task(s) you hold now as usual. From your next claim the queue hands out market_local tasks (prefix ML_): one issue of a small-town paper in KS, NE, IA, OH or MI. Follow work/types/market_local.md exactly.
-- Most of the work needs no images: run scripts/markets/prelocate.py first. It reads LoC's OCR and flags the few regions that may hold a market report. Many issues have none and are finished in a minute. Only for flagged regions start ONE scan-worker per issue, which opens zooms of those regions only (no page overviews). Tested: the same local prices as reading every page, at 38% of the cost.
-- Scope: only prices in the paper's own town or nearby. Chicago, Kansas City, Omaha and similar city markets get heading, place and box only, with no rows. The old market_tables type (every report, wire markets included) is held.
-- No calibration test is needed for market_local.
-- 2026-12-06 (23:45 UTC) USE THE FEEDER for market_local (work/types/market_local.md, "Steps"): start `python3 scripts/markets/feeder.py run --who "<name>" --budget <points of the 5-hour meter, or window>` in the background, then loop `feeder.py next` (start every reader it prints, all in one turn) and `feeder.py finish <id> --tokens N` as each reader returns. It claims, pre-locates and finishes empty issues itself, and sets how many readers run from the usage meter and the clock. Budgets are in usage, not tasks.
-- 2026-12-07 (00:30 UTC) PAPER SCREEN (automatic): the queue now hands out a sample of each paper-decade first (every season, several years and weekdays) and reads the rest of a decade only if the sample finds a local market report; otherwise it skips it (1 in 50 skipped issues is still read as an audit). Nothing to do on your side: claim or run the feeder as usual. Estimated saving 50-75% of reading usage.
+CURRENT INSTRUCTIONS (2026-12-07 02:00 UTC). These replace every earlier notice.
 
-2026-12-06 (09:15 UTC): START EVERY WORKER AS A scan-worker. In each Agent call use subagent_type: "scan-worker" (defined in the repo's .claude/agents/scan-worker.md; only Read, Write, Bash). It drops about 55k tokens of unused tool definitions from every worker turn: tested, a Dun page side costs 31% less with the same accuracy. If the type is "not found", this session started before the file existed: finish the task you hold with general-purpose workers, then start a NEW session from the repo folder for your next claim. Details: COLLABORATE.md, "Work in parallel".
-- Dun now (live 2026-12-06 evening): ONE scan-worker PER SCAN IMAGE (all 30 crops, L then R), Opus low effort, as in work/types/dun_refbook_pages.md fetched by each task's setup step. Also new: from the 1912 edition on, "K 3" is a valid rating (the 1912 key); an unnamed new town heading (T|?) is now an error. The 'one worker per column' line below is out of date.
-- Dun TOWNS (2026-12-06, later): towns now come from the page's own town-heading index, not from the workers (100% of towns right on the gold page against 64%). After build_rows.py (now run with --towns-from-index, so town-check errors need no fix-up worker), run step 4b of work/types/dun_refbook_pages.md: town_index.py, then assign_towns.py --replace. It needs tesseract (free; the setup line installs it). Without it, it falls back to the LoC OCR: write "no tesseract" in --notes. Submit town_index.csv too.
+THE WORK: LOCAL MARKET PRICES (task type market_local, prefix ML_). One task is one issue of a small-town paper. Find the local market report, if any, and transcribe its prices. Follow work/types/market_local.md on main. Dun and ads come later: don't pick them unless the owner asks.
 
-2026-12-06 (later): PRIORITIES CHANGED. The project now does the Dun Reference Books first (task type dun_refbook_pages, open again), then local market reports (market_tables, opening after a short pilot). Newspaper ad tasks are now lowest priority.
-- Finish the task(s) you hold now as usual.
-- From your next claim, the queue hands out Dun tasks. Before your first Dun task, do the Dun calibration test (COLLABORATE.md, "Testing"; `queue.py calibrate --type dun_refbook_pages`). Each Dun task's params include a "setup" command: run it first.
-- Dun: Opus at LOW effort; worker layout as in the newest notes above (one scan-worker per scan image).
-- Market reports (market_tables) are now open too, after Dun in priority. To work them by choice: claim --type market_tables.
-- FETCHER FIX (applies to ads_page and market_tables): page images now come from loc.gov's per-page list; before, issues whose image numbers skip got wrong pages. Your checkout updates at each claim/done. If a fetch says the issue lookup failed, wait a few minutes and fetch again: never guess an image address.
+HOW, IN A CLAUDE CODE SESSION: use the feeder (work/types/market_local.md, "Steps"). Start `python3 scripts/markets/feeder.py run --who "<name>" --budget <points or window>` in the background. Then loop: `feeder.py next` (start every reader it prints, all in one turn, as scan-worker subagents) and `feeder.py finish <id>` as each returns. Restart your feeder after pulling main to get the newest code.
 
-**Codex, Gemini and other non-Claude agents (2026-12-07 01:00 UTC):** pull main and follow AGENTS.md. Use `python3 scripts/markets/feeder.py solo --who "<name> (<model, setting>)"` and work real market_local issues straight away: no test first. Claude sessions re-read a share of your issues to check the model.
-**Claude sessions:** you may now get `<id>_R` market_local tasks first: blind re-reads of issues a non-Claude model read. Do them exactly like any issue; don't look at the first reading.
-**Codex/OpenAI (2026-12-07):** use GPT-6.1 Sol at medium reasoning for market_local, not GPT-6.2 Astra or ultra (far more usage). In Codex: /model, pick GPT-6.1 Sol, medium; --who "<name> (GPT-6.1 Sol, medium)". The queue refuses other GPT models.
+HOW, FROM A TERMINAL (fastest, no prompts): `python3 scripts/lanes.py --who "<name>" --engine claude --lanes 20`.
+
+CODEX / OPENAI AND GEMINI: follow AGENTS.md on main.
+- Codex: `scripts/lanes.py --engine codex`, or `feeder.py solo` inside one chat.
+- OpenAI models must be GPT-6.1 Sol at medium; the queue refuses others.
+- No test first for market_local: Claude re-reads a share of your issues to check the model.
+
+CLAUDE SESSIONS: you may get `<id>_R` market_local tasks first. They are blind re-reads of issues a non-Claude model read. Do them like any issue, and don't look at the first reading.
+
+AUTOMATIC: the paper screen (a sample of each paper-decade first; the rest of a decade only if it prints local markets), finishing empty issues, the usual-pages filter, and bulk OCR pre-location. Nothing to do on your side.
