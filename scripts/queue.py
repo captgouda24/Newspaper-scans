@@ -385,6 +385,38 @@ def codex_probe():
     return {"at": now().isoformat(), "source": "codex", **out} if out else None
 
 
+def antigravity_probe():
+    """Gemini usage in Antigravity, read from its local transcripts (~/.gemini/antigravity/brain/<id>/.system_generated/
+    logs/transcript.jsonl; format from a collaborator's report script, scripts/models/report_antigravity.py): total tokens
+    over every conversation changed in the last 6 hours. Antigravity keeps no plan meter in these logs."""
+    brain = Path(os.environ.get("ANTIGRAVITY_BRAIN", str(Path.home() / ".gemini" / "antigravity" / "brain")))
+    try:
+        fs = [f for f in brain.glob("*/.system_generated/logs/transcript.jsonl")
+              if now().timestamp() - f.stat().st_mtime < 6 * 3600]
+    except Exception:
+        return None
+    if not fs:
+        return None
+    tot = 0
+    for f in fs:
+        for line in f.read_text(encoding="utf-8", errors="replace").splitlines():
+            if '_tokens"' not in line:
+                continue
+            try:
+                e = json.loads(line)
+            except ValueError:
+                continue
+            tot += sum(int(e.get(k) or 0) for k in ("input_tokens", "cache_read_tokens", "output_tokens"))
+    return {"at": now().isoformat(), "source": "antigravity", "tokens_total": tot}
+
+
+def other_probe(who):
+    """Usage for a non-Claude session: Codex's session log, or Antigravity's (Gemini) transcripts."""
+    if re.search(r"gemini", model_in_who(who).lower()):
+        return antigravity_probe()
+    return codex_probe()
+
+
 def limits_probe():
     """The account's plan usage limits (5-hour and weekly: percent used, reset time), read from the rate_limit_event that
     `claude -p --output-format stream-json` prints. One tiny call to the smallest model, run from a neutral folder so no
@@ -1200,7 +1232,7 @@ def cmd_done(a):
     shutil.copytree(src, dst)
     rec = {"task_id": a.id, "type": c["type"], "who": a.who, "claimed_at": c["claimed_at"], "done_at": now().isoformat(),
            "session": session_id(), "main_commit": main_commit(), "items": a.items, "tokens": a.tokens, "notes": a.notes,
-           "limits": (codex_probe() if non_claude(a.who) else None) or limits_probe()}
+           "limits": (other_probe(a.who) if non_claude(a.who) else None) or limits_probe()}
     (WT / "done").mkdir(exist_ok=True)
     (WT / "done" / f"{a.id}.json").write_text(json.dumps(rec, indent=1))
     if c["type"] in ON_TRIAL and non_claude(a.who) and not a.id.endswith("_R"):
@@ -1239,7 +1271,7 @@ def cmd_done_many(a):
     {"id", "results", "items", "tokens", "notes"}. Used by scripts/markets/feeder.py for issues with nothing to read."""
     ensure_worktree()
     entries = json.load(open(a.file))
-    lim = (codex_probe() if non_claude(a.who) else None) or limits_probe()
+    lim = (other_probe(a.who) if non_claude(a.who) else None) or limits_probe()
     done = []
     for e in entries:
         c = own_claim(e["id"], a.who)

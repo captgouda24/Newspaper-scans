@@ -108,6 +108,14 @@ def meter():
     return m.limits_probe()
 
 
+def probe_for(who):
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("queue_mod", ROOT / "scripts/queue.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m.other_probe(who) if m.non_claude(who) else None
+
+
 # ---------------------------------------------------------------- pacing
 def pace(s, lim):
     """Set s['width'], the number of readers that should run, from the usage meters and the feed.
@@ -495,7 +503,7 @@ def cmd_solo(a):
         s = load(d)
         if s["ready"]:
             it = s["ready"].pop(0)
-            lim = meter() or {}
+            lim = probe_for(a.who) or {}
             s["handed"][it["task_id"]] = {**it, "at": now().isoformat(), "tok0": lim.get("tokens_total")}
             save(d, s)
             print(f"read {len(s['finished'])} | empty issues finished {s['empty_done']} | ready {len(s['ready'])}\n")
@@ -531,7 +539,7 @@ def cmd_finish(a):
         print(v.stderr.strip())
         sys.exit("FIX NEEDED: send the worker back with the validator's message, then run finish again")
     if not a.tokens and it.get("tok0") is not None:      # solo under Codex: tokens from its session log
-        t1 = (meter() or {}).get("tokens_total")
+        t1 = (probe_for(a.who) or {}).get("tokens_total")
         if t1 is not None and t1 >= it["tok0"]:
             a.tokens = t1 - it["tok0"]
     rows = sum(len(r.get("rows") or []) for r in json.load(open(os.path.join(W, "out", "issue.json"))).get("reports", [])
