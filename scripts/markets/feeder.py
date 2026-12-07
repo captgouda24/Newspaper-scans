@@ -5,7 +5,7 @@ Two limits are balanced at once:
   * usage: spend the person's budget (points of their 5-hour meter) by the deadline, not faster, not slower;
   * wall clock: never leave readers idle for lack of flagged issues, and never start more readers than a
     session runs at once (MAX_WIDTH, measured) or than the Library of Congress feed can supply (one request
-    a second, about 10 s per issue, so about 6 issues a minute per person).
+    limits per service, enforced machine-wide by scripts/loc_rate.py: about 15 issues a minute per machine).
 
 How the coordinating Claude session uses it (from the repository root):
   1. Start the feeder in the background (Bash run_in_background):
@@ -34,7 +34,8 @@ READER_MIN = 5.0        # typical minutes a reader takes (updated from measureme
 PACE_EVERY = 240        # seconds between usage-meter readings
 STOP_AT_PCT = 95.0      # never push the 5-hour meter past this
 WEEK_STOP_PCT = 97.0
-CLAIM_CHUNK = 10
+CLAIM_CHUNK = 12
+PRE_PARALLEL = 3   # issues pre-located at once (loc_rate.py keeps the request rate within loc.gov's limits)
 
 
 def now():
@@ -210,33 +211,44 @@ def cmd_run(a):
             s = load(d); s["stopping"] = True; save(d, s)
             continue
         empties = []
-        for t in tasks:
-            tid, P, W = t["claimed"], t["params"]["params_file"], t["params"]["workdir"]
+        from concurrent.futures import ThreadPoolExecutor, as_completed
+
+        def pre(t):
+            P, W = t["params"]["params_file"], t["params"]["workdir"]
             t0 = time.time()
             pr = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/prelocate.py"), P, W],
                                 capture_output=True, text=True)
-            pre_times.append(time.time() - t0); del pre_times[:-30]
-            if pr.returncode != 0:
-                log(d, f"prelocate failed for {tid}; releasing: {pr.stderr.strip()[-300:]}")
-                q("release", "--who", a.who, "--id", tid, "--notes", "prelocate failed")
-                continue
-            reg = json.load(open(os.path.join(W, "regions.json")))
-            if reg["regions"] or reg.get("pages_without_ocr"):
-                s = load(d)
-                s["ready"].append({"task_id": tid, "params_file": P, "workdir": W, "regions": len(reg["regions"]),
-                                   "pages_without_ocr": reg.get("pages_without_ocr") or []})
-                save(d, s)
-            else:
-                out = os.path.join(W, "out")
-                shutil.copy(os.path.join(W, "regions.json"), out)
-                v = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/validate_local.py"), P, out],
-                                   capture_output=True, text=True)
-                if v.returncode == 0:
-                    empties.append({"id": tid, "results": out, "items": 0, "tokens": 0,
-                                    "notes": "0 regions: nothing to read (feeder)" + (f"; {a.notes}" if a.notes else "")})
+            return t, pr, time.time() - t0
+
+        # several issues at once: the shared limiter (scripts/loc_rate.py) keeps every loc.gov service under its
+        # published limit, and one issue's OCR downloads fill the gaps between another's issue lookups
+        t_batch = time.time()
+        with ThreadPoolExecutor(max_workers=PRE_PARALLEL) as ex:
+            for fut in as_completed([ex.submit(pre, t) for t in tasks]):
+                t, pr, took = fut.result()
+                tid, P, W = t["claimed"], t["params"]["params_file"], t["params"]["workdir"]
+                if pr.returncode != 0:
+                    log(d, f"prelocate failed for {tid}; releasing: {pr.stderr.strip()[-300:]}")
+                    q("release", "--who", a.who, "--id", tid, "--notes", "prelocate failed")
+                    continue
+                reg = json.load(open(os.path.join(W, "regions.json")))
+                if reg["regions"] or reg.get("pages_without_ocr"):
+                    s = load(d)
+                    s["ready"].append({"task_id": tid, "params_file": P, "workdir": W, "regions": len(reg["regions"]),
+                                       "pages_without_ocr": reg.get("pages_without_ocr") or []})
+                    save(d, s)
                 else:
-                    log(d, f"validate failed for empty {tid}; releasing")
-                    q("release", "--who", a.who, "--id", tid, "--notes", "validate failed")
+                    out = os.path.join(W, "out")
+                    shutil.copy(os.path.join(W, "regions.json"), out)
+                    v = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/validate_local.py"), P, out],
+                                       capture_output=True, text=True)
+                    if v.returncode == 0:
+                        empties.append({"id": tid, "results": out, "items": 0, "tokens": 0,
+                                        "notes": "0 regions: nothing to read (feeder)" + (f"; {a.notes}" if a.notes else "")})
+                    else:
+                        log(d, f"validate failed for empty {tid}; releasing")
+                        q("release", "--who", a.who, "--id", tid, "--notes", "validate failed")
+        pre_times.append((time.time() - t_batch) / max(len(tasks), 1)); del pre_times[:-10]
         if empties:
             f = d / "empties.json"
             f.write_text(json.dumps(empties))

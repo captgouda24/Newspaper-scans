@@ -28,22 +28,25 @@ OVERVIEW_PX = 1600
 _last = [0.0]
 
 
-def throttle():
-    dt = time.time() - _last[0]
-    if dt < 1.0:
-        time.sleep(1.0 - dt)
-    _last[0] = time.time()
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+import loc_rate  # noqa: E402  shared per-machine limiter for all loc.gov requests (scripts/loc_rate.py)
+
+
+def throttle(url=""):
+    loc_rate.wait(url)
 
 
 def get(url, tries=5, as_json=False):
     for k in range(tries):
-        throttle()
+        throttle(url)
         try:
             req = urllib.request.Request(url, headers=UA)
             with urllib.request.urlopen(req, timeout=120) as r:
                 b = r.read()
             return json.loads(b) if as_json else b
         except urllib.error.HTTPError as e:
+            if e.code == 429 or (e.code == 403 and "www.loc.gov" in url):
+                loc_rate.backoff(url)
             if 400 <= e.code < 500 and e.code not in (408, 429) and not (e.code == 403 and "www.loc.gov" in url):
                 print(f"  HTTP {e.code}, not retrying: {url}", file=sys.stderr)
                 return None
