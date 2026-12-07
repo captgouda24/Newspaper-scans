@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn85049554_19071130e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 10
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049554_19071130_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.145,
+    0.333,
+    0.277,
+    0.546
+   ],
+   "ocr_hint": "Pork\u2014January, 12.62%.\nLard\u2014January, 7.60.\nRibs\u2014January, 6.75@6.77%.\nRye\u2014Cash, 78.\nBarley\u201485@94.\nTimothy\u2014$3.60@4.20.\nClover\u2014$11@14.75.\nButter\u2014Easy creameries, 19",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85049554_19071130_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.146,
+    0.67,
+    0.277,
+    0.77
+   ],
+   "ocr_hint": "Poultry\u2014Alive, steady chickens, 10\n@11%: fowls, 10%@12 turkeys, 12@\n35 dressed\u2014irregular chickens, 12\n15 turkeys, 12@16 fowls, 9@13.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85049554_19071130_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.613,
+    0.452,
+    0.739,
+    0.585
+   ],
+   "ocr_hint": "steers $5.90@6.40 $4.90@6.30\nsteers 4.60@5.35 4.15@4.85\nhogs 6.20@6.50 3.9054.0f.\nlambs 7.50 6.15\nsheep 4.75 4.00",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "box": [
+     0.377,
+     0.467,
+     0.509,
+     0.693
+    ],
+    "ocr_hint": "Chicago Livestock.\nCattle\u2014Estimated receipts for today\n1,200 steady beeves, 3.25@6.50 stock stockers -\ners stockers and feeders, 2.10@4.15: cows, 1.15@\n4.60 cal",
+    "distant_cities": [
+     "chicago"
+    ]
+   },
+   {
+    "page_seq": 8,
+    "box": [
+     0.492,
+     0.017,
+     0.623,
+     0.371
+    ],
+    "ocr_hint": "31 steers 809 3.00\n15 steers 538 3.10\n37 steers 563 3.25\n21 steers 950 3.30\n14 steers 744 3.35\n21 steers 905 3.50\n35 steers 676 3.50\n11 leers 860 3.55\n11 steers",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}
