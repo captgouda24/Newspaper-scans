@@ -1,0 +1,84 @@
+{
+ "issue": "ML_sn87076794_18750617e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18750617_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.219,
+    0.37,
+    0.333,
+    0.502
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nApples, dried, per B) .\nApples, green, - 8031uf\nBeeswax\nCoch Meal, per lb.\nEoss.peraos .\nPes ruEKS, live KCje ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18750617_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.417,
+    0.304,
+    0.531,
+    0.451
+   ],
+   "ocr_hint": "MARKETS.\nWheat, $1.10; Oats, 55s; Shelled\ncorn, 60c ; Flax seed, $1.50 , Timothy\nseed, $2.00; Dried apples, 6c; Wool, MARKETS.\nWheat, $1.10; Oats, 55s; Shelled\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.219,
+     0.547,
+     0.333,
+     0.797
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nTOLEDO, June 16, '75.\nWheat In fair demand : No 2 White Wa\nbash, 1 2SK ; No 1 White Michl jan, held 1 28;\nbidder, IPS; extra do. No 1, 129'i ",
+    "distant_cities": [
+     "new york",
+     "toledo"
+    ]
+   }
+  ]
+ }
+}
