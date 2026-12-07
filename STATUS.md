@@ -10,7 +10,7 @@ Generated 2026-12-07 01:19 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046165 | 0 | 0 | 54 | 0 | 159 |
+| market_local | 2046166 | 0 | 0 | 53 | 0 | 159 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -20,11 +20,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 26 | 34 | 735 | 0 min ago | 8% | 15% | 2026-12-09 17:00 | 0 min ago |
-| AJAYDAS DEVADAS | 2026-12-07 01:13 |  | 8 | 12 | 213 | 1 min ago | 24% | 17% | 2026-12-10 01:00 | 0 min ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 5 | 21 | 4954 | 1 min ago |  | 86% | 2026-12-11 14:00 | 105 min ago |
+| AJAYDAS DEVADAS | 2026-12-07 01:13 |  | 8 | 12 | 213 | 1 min ago | 24% | 17% | 2026-12-10 01:00 | 1 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 4 | 21 | 4954 | 1 min ago |  | 86% | 2026-12-11 14:00 | 105 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 4 | 6 | 128 | 7 min ago |  |  |  |  |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 23 min ago |  |  |  |  |
-| Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 11 | 90 | 25821 | 25 min ago | 41% | 58% | 2026-12-08 19:00 | 25 min ago |
+| Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 11 | 90 | 25821 | 26 min ago | 41% | 58% | 2026-12-08 19:00 | 26 min ago |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 45 min ago |  | 86% | 2026-12-11 14:00 | 45 min ago |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 69 min ago | 18% | 18% | 2026-12-11 16:00 | 69 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 4.1 h ago |  |  |  |  |
@@ -58,7 +58,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038238_18730327e1 | market_local | Claude (owner session) | 2026-12-07 01:18 | 1 min |
 | ML_sn87058333_18721128e1 | market_local | Claude (owner session) | 2026-12-07 01:18 | 1 min |
 | ML_sn85038222_18721121e1 | market_local | Claude (owner session) | 2026-12-07 01:18 | 1 min |
-| ML_sn85032573_18720913e1 | market_local | Claude (owner session) | 2026-12-07 01:18 | 1 min |
 | ML_sn84027186_18720830e1 | market_local | Claude (owner session) | 2026-12-07 01:17 | 1 min |
 | ML_sn91069200_18731225e1 | market_local | Alexander | 2026-12-07 01:17 | 2 min |
 | ML_sn87075147_18730926e1 | market_local | Alexander | 2026-12-07 01:17 | 2 min |
@@ -154,6 +153,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 01:19 | ML_sn85032573_18720913e1 | Claude (owner session) | lanes test: feeder crashed before reading |
 | 2026-12-07 01:19 | ML_sn85026034_18730829e1 | Claude (owner session) | lanes test: feeder crashed before reading |
 | 2026-12-07 01:19 | ML_sn85026034_18721129e1 | Claude (owner session) | lanes test: feeder crashed before reading |
 | 2026-12-07 01:18 | ML_sn84027398_18721128e1 | Claude (owner session) | lanes test: feeder crashed before reading |
@@ -163,4 +163,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 01:17 | ML_sn85025948_18730529e1 | Claude (owner session) | lanes test: feeder crashed before reading |
 | 2026-12-07 01:17 | ML_sn87058333_18721128e1 | Claude (owner session) | lanes test: feeder crashed before reading |
 | 2026-12-07 01:17 | ML_sn85038229_18721129e1 | Claude (owner session) | lanes test: feeder crashed before reading |
-| 2026-12-07 01:17 | ML_sn85026421_18730828e1 | Claude (owner session) | lanes test: feeder crashed before reading |
