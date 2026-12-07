@@ -10,7 +10,7 @@ Generated 2026-12-07 22:54 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 282793 | 0 | 0 | 123 | 0 | 6382 |
+| market_local | 282794 | 0 | 0 | 122 | 0 | 6382 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -25,14 +25,14 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 21:49 |  | 1 | 43 | 876 | 4 min ago |  |  |  |  |
 | Nathan Nguyen | 2026-12-07 21:34 |  | 0 | 300 | 5662 | 2.1 h ago | 4% | 31% | 2026-12-09 18:00 | 2.1 h ago |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 7 | 29 | 819 | 2.3 h ago |  |  |  | 2.3 h ago |
-| Krutarth | 2026-12-07 22:31 |  | 28 | 342 | 7385 | 2.7 h ago |  |  |  |  |
+| Krutarth | 2026-12-07 22:31 |  | 27 | 342 | 7385 | 2.7 h ago |  |  |  |  |
 | term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 4.2 h ago |  |  |  |  |
 | Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 5.7 h ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 8.2 h ago |  | 20% | 2026-12-12 09:58 | 8.2 h ago |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 40 | 100 | 13256 | 10.0 h ago | 3% | 85% | 2026-12-07 11:00 | 16.5 h ago |
 | Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 12:39 |  | 0 | 1 | 0 | 10.2 h ago |  |  |  |  |
 | Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 19.2 h ago | 66% | 61% | 2026-12-08 19:00 | 19.2 h ago |
-| Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 19.3 h ago |  | 88% | 2026-12-11 14:00 | 21.2 h ago |
+| Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 19.4 h ago |  | 88% | 2026-12-11 14:00 | 21.2 h ago |
 | Claude (owner session, compact test) |  |  | 3 | 14 | 119 | 20.3 h ago |  |  |  |  |
 | AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 21.2 h ago | 77% | 24% | 2026-12-10 01:00 | 21.2 h ago |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 22.0 h ago |  |  |  |  |
@@ -90,7 +90,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn87076794_18740716e1 | market_local | Krutarth | 2026-12-07 20:11 | 2.7 h |
 | ML_sn84028194_18740620e1 | market_local | Krutarth | 2026-12-07 20:11 | 2.7 h |
 | ML_sn82016419_18740529e1 | market_local | Krutarth | 2026-12-07 20:11 | 2.7 h |
-| ML_sn87076843_18740626e1 | market_local | Krutarth | 2026-12-07 20:08 | 2.8 h |
 | ML_sn92056106_18740312e1 | market_local | Krutarth | 2026-12-07 20:08 | 2.8 h |
 | ML_sn85038088_18740619e1 | market_local | Krutarth | 2026-12-07 20:06 | 2.8 h |
 | ML_sn82016419_18740417e1_R | market_local | Krutarth | 2026-12-07 20:06 | 2.8 h |
@@ -231,6 +230,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 22:54 | ML_sn87076843_18740626e1 | Krutarth | reader run hit the session's 2-hour limit; released unread |
 | 2026-12-07 22:52 | ML_sn87076794_18751021e1_R | Lea | runner stopped mid-issue (feeder crashed on a queue timeout); unread |
 | 2026-12-07 22:52 | ML_sn87076794_18750722e1_R | Lea | runner stopped mid-issue (feeder crashed on a queue timeout); unread |
 | 2026-12-07 22:52 | ML_sn87076794_18750617e1_R | Lea | runner stopped mid-issue (feeder crashed on a queue timeout); unread |
@@ -240,4 +240,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 22:52 | ML_sn85038229_18750319e1_R | Lea | runner stopped mid-issue (feeder crashed on a queue timeout); unread |
 | 2026-12-07 22:52 | ML_sn85038229_18750219e1_R | Lea | runner stopped mid-issue (feeder crashed on a queue timeout); unread |
 | 2026-12-07 22:52 | ML_sn85038229_18750115e1_R | Lea | runner stopped mid-issue (feeder crashed on a queue timeout); unread |
-| 2026-12-07 22:52 | ML_sn85026241_18750624e1_R | Lea | runner stopped mid-issue (feeder crashed on a queue timeout); unread |
