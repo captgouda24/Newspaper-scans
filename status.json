@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:07:21.184499+00:00",
+ "generated": "2026-12-07T00:07:28.840630+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 2353886,
    "held": 0,
    "pilot": 0,
-   "claimed": 13,
+   "claimed": 12,
    "stale": 0,
-   "done": 54
+   "done": 55
   },
   "market_tables": {
    "ready": 10,
@@ -74,9 +74,9 @@
   "issues_skipped": 0,
   "issues_total": 2353952,
   "issues_quarterly": 0,
-  "issues_done": 53,
-  "issues_with_local": 20,
-  "price_rows": 921,
+  "issues_done": 54,
+  "issues_with_local": 21,
+  "price_rows": 961,
   "papers_total": 3173,
   "papers_seen": 30,
   "papers_with_local": 17
@@ -135,7 +135,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -246,7 +246,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,7 +277,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -357,7 +357,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 1,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -365,14 +365,14 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 48,
-   "items": 25156,
-   "last": "2026-12-07T00:06:26.865224+00:00",
-   "open": 13,
+   "done": 49,
+   "items": 25196,
+   "last": "2026-12-07T00:07:25.794656+00:00",
+   "open": 12,
    "by_type": {
     "market_local": {
-     "tasks": 30,
-     "items": 645
+     "tasks": 31,
+     "items": 685
     },
     "dun_refbook_pages": {
      "tasks": 8,
@@ -383,11 +383,11 @@
      "items": 399
     }
    },
-   "done_24h": 46,
-   "done_7d": 48,
+   "done_24h": 47,
+   "done_7d": 49,
    "first": "2026-12-05T21:42:58.801741+00:00",
    "limits": {
-    "at": "2026-12-07T00:06:28.968201+00:00",
+    "at": "2026-12-07T00:07:28.067008+00:00",
     "five_hour": {
      "used_pct": 17.0,
      "resets_at": "2026-12-07T04:50:00+00:00"
@@ -441,7 +441,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -587,7 +587,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 29,
+    "issues_complete": 35,
     "market_reports": 69,
     "quotes": 763
    },
@@ -622,7 +622,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 93,
+    "issues_complete": 80,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1153,16 +1153,20 @@
    "who": "Jack Whitcomb",
    "claimed_at": "2026-12-06T04:40:27.257684+00:00",
    "stale": false
-  },
+  }
+ ],
+ "recent_done": [
   {
    "task_id": "ML_sn82015486_18700113e1",
    "type": "market_local",
    "who": "Ame",
    "claimed_at": "2026-12-06T23:55:30.069690+00:00",
-   "stale": false
-  }
- ],
- "recent_done": [
+   "done_at": "2026-12-07T00:07:25.794656+00:00",
+   "items": 40,
+   "tokens": 18427,
+   "usage": "53% \u2192 55%",
+   "notes": "model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; MARKETS table: White Cloud local, St. Joseph recorded local (nearby; unsure), St. Louis distant; uncertain: St. Joseph flour 2?75@3.25; usage 53%->55% (batch of 16 read issues)"
+  },
   {
    "task_id": "ML_sn84024207_18700526e1",
    "type": "market_local",
@@ -1701,17 +1705,6 @@
    "tokens": 0,
    "usage": "49% \u2192 49%",
    "notes": "0 regions: nothing to read (prelocate_batch); budget: until queue empty/stop/usage low; usage 49%->49% (prelocate only, no model cost)"
-  },
-  {
-   "task_id": "ML_sn85038145_18700113e1",
-   "type": "market_local",
-   "who": "Claude (owner session)",
-   "claimed_at": "2026-12-06T22:55:23.953504+00:00",
-   "done_at": "2026-12-06T22:55:55.113973+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions: nothing to read (prelocate_batch); test of prelocate_batch"
   }
  ],
  "released": [
