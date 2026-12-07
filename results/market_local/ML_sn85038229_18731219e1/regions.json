@@ -1,0 +1,72 @@
+{
+ "issue": "ML_sn85038229_18731219e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18731219_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.441,
+    0.659,
+    0.564,
+    0.81
+   ],
+   "ocr_hint": "PRODUCE.\nCheese 10c Potatoes 7680\nButter X23c Onions 31.35 (aM.60\nEgES 22c Green Apples 4os60c\nLard by the keg.. 6c Dried AppleB per lb 6\n\" retail lOclDried Pea",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.442,
+     0.849,
+     0.564,
+     1
+    ],
+    "ocr_hint": "SHINGLES.- .4.00.25LAi' $3.00\nTOLEDO MARKET.\nTOLEDO, O., Dec. 10, 1873.\nWHEAT, .9,\nCORN, future Ueiivery5SL\nOATS 46c\nHOGS DflESSED $S.s0.\nCLEVELAND MARKETS.\nCLE",
+    "distant_cities": [
+     "buffalo",
+     "new york",
+     "toledo"
+    ]
+   }
+  ]
+ }
+}
