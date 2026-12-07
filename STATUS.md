@@ -19,8 +19,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 0 | 0 | 0 min ago |  |  |  |  |
 | Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 4 | 72 | 25647 | 0 min ago | 31% | 56% | 2026-12-08 19:00 | 0 min ago |
-| Solo Test (Claude) |  |  | 0 | 1 | 0 | 11 min ago |  | 86% | 2026-12-11 14:00 | 11 min ago |
+| Solo Test (Claude) |  |  | 0 | 1 | 0 | 12 min ago |  | 86% | 2026-12-11 14:00 | 12 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:28 |  | 0 | 0 | 0 | 17 min ago |  |  |  |  |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 35 min ago | 18% | 18% | 2026-12-11 16:00 | 35 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 72 min ago |  | 86% | 2026-12-11 14:00 | 72 min ago |
@@ -41,13 +42,12 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot H |  |  | 0 | 2 | 50 | 30.4 h ago |  |  |  |  |
 | Claude pilot G |  |  | 0 | 2 | 50 | 30.4 h ago |  |  |  |  |
 | Claude pilot J |  |  | 0 | 1 | 25 | 30.4 h ago |  |  |  |  |
-| Claude pilot I |  |  | 0 | 1 | 25 | 30.4 h ago |  |  |  |  |
+| Claude pilot I |  |  | 0 | 1 | 25 | 30.5 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 30.6 h ago |  |  |  |  |
 | Claude pilot F |  |  | 0 | 2 | 50 | 30.7 h ago |  |  |  |  |
 | Claude pilot D |  |  | 0 | 2 | 50 | 30.7 h ago |  |  |  |  |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 31.0 h ago |  |  |  |  |
 | Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 31.3 h ago |  |  |  |  |
-| Santiago (GPT-6.2 Astra ultra) |  | dun_refbook_pages: FAIL | 0 | 0 | 0 |  |  |  |  |  |
 
 ## In progress
 
@@ -62,7 +62,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.7 h |
 | MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.7 h |
 | MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.7 h |
-| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 17.7 h |
+| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 17.8 h |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 20.1 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 20.1 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 20.1 h |
