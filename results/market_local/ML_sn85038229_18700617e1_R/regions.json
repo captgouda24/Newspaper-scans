@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn85038229_18700617e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18700617_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.742,
+    0.237,
+    0.86,
+    0.396
+   ],
+   "ocr_hint": "FREMONT RETAIL MARKET.\nJocukaL Orrici.FBEMOKT June 2, O.1S70.\nPOKK-Perbll 28.oo\nDressed Hogs $ 10.00\nBEEF Per lb 5ca6c\nPRODUCE.\nCheese, liallti ?otatoeDerbuah .",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.742,
+     0.462,
+     0.86,
+     0.614
+    ],
+    "ocr_hint": "TOLEDO MARKET.\nTha following dispatch was received by the\nBoard of trade to day!\nFLOUR -10a20c better and excited. Wheat 4a5c\nbetter excited. Corn 2a3c better a",
+    "distant_cities": [
+     "toledo"
+    ]
+   }
+  ]
+ }
+}
