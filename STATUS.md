@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-07 00:09 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-07 00:10 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -10,7 +10,7 @@ Generated 2026-12-07 00:09 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2353881 | 0 | 0 | 3 | 0 | 69 |
+| market_local | 2353881 | 0 | 0 | 2 | 0 | 70 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Tyler Brainard | 2026-12-07 00:07 |  | 3 | 14 | 383 | 0 min ago | 18% | 18% | 2026-12-11 16:00 | 0 min ago |
+| Tyler Brainard | 2026-12-07 00:07 |  | 2 | 15 | 384 | 0 min ago | 18% | 18% | 2026-12-11 16:00 | 0 min ago |
 | Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 0 | 61 | 25637 | 1 min ago | 17% | 55% | 2026-12-08 19:00 | 1 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 36 min ago |  | 86% | 2026-12-11 14:00 | 36 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 3.0 h ago |  |  |  |  |
@@ -52,7 +52,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 |---|---|---|---|---|
 | ML_sn84027352_18700825e1 | market_local | Tyler Brainard | 2026-12-07 00:07 | 2 min |
 | ML_sn84024207_18700623e1 | market_local | Tyler Brainard | 2026-12-07 00:07 | 2 min |
-| ML_sn84027239_18700223e1 | market_local | Tyler Brainard | 2026-12-07 00:07 | 2 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.1 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.1 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.1 h |
@@ -68,6 +67,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn84027239_18700223e1 | market_local | Tyler Brainard | 2026-12-07 00:10 | 2 min |  | budget: 5 tasks (user's choice). Opus 5.5; general-purpose worker. Wholesale report incl. groceries/fish; 'Dried Apples 10 12½' and 'Gree... |
 | ML_sn84028490_18700831e1 | market_local | Tyler Brainard | 2026-12-07 00:09 | 2 min |  | budget: 5 tasks (user's choice). Opus 5.5; general-purpose worker (scan-worker type unavailable at session start). |
 | ML_sn84028490_18700713e1 | market_local | Tyler Brainard | 2026-12-07 00:09 | 2 min |  | budget: 5 tasks (user's choice). Opus 5.5; general-purpose worker (scan-worker type unavailable at session start); token count not report... |
 | ML_sn87075001_18700826e1 | market_local | Ame | 2026-12-07 00:09 | 14 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; 1 local (M'Connelsville Market, just outside flagged box); 3 distant... |
@@ -92,7 +92,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85025947_18700825e1 | market_local | Tyler Brainard | 2026-12-07 00:00 | 1 min |  | 0 regions: nothing to read (prelocate_batch) |
 | ML_sn83025161_18701125e1 | market_local | Tyler Brainard | 2026-12-07 00:00 | 1 min |  | 0 regions: nothing to read (prelocate_batch) |
 | ML_sn85025947_18701124e1 | market_local | Ame | 2026-12-06 23:58 | 3 min | 53% → 53% | 0 regions: nothing to read (prelocate_batch); model Opus 5.5; budget: until queue empty/stop/usage low; usage 53%->53% (prelocate only, n... |
-| ML_sn85034457_18700526e1 | market_local | Ame | 2026-12-06 23:56 | 1 min | 53% → 53% | 0 regions: nothing to read (prelocate_batch); model Opus 5.5; budget: until queue empty/stop/usage low; usage 53%->53% (prelocate only, n... |
 
 ## Recently released (latest 10)
 
