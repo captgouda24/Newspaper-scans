@@ -10,7 +10,7 @@ Generated 2026-12-07 22:16 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 283047 | 0 | 0 | 189 | 0 | 6011 |
+| market_local | 283047 | 0 | 0 | 188 | 0 | 6012 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,8 +19,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 42 | 3544 | 49089 | 0 min ago |  | 18% | 2026-12-14 02:01 | 0 min ago |
 | Lea | 2026-12-07 21:41 |  | 22 | 373 | 3295 | 0 min ago | 5% | 21% | 2026-12-12 05:00 | 39 min ago |
-| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 43 | 3543 | 49044 | 0 min ago |  | 18% | 2026-12-14 02:01 | 1 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 0 | 612 | 9826 | 1 min ago | 55% | 52% | 2026-12-09 17:00 | 1 min ago |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 21:49 |  | 0 | 41 | 876 | 3 min ago |  |  |  |  |
 | Nathan Nguyen | 2026-12-07 21:34 |  | 0 | 300 | 5662 | 86 min ago | 4% | 31% | 2026-12-09 18:00 | 86 min ago |
@@ -104,7 +104,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038158_18760120e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:13 | 3 min |
 | ML_sn84028490_18760120e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:13 | 3 min |
 | ML_sn92056106_18760119e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:13 | 3 min |
-| ML_sn83040340_18751225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:13 | 3 min |
 | ML_sn84038485_18751216e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:10 | 6 min |
 | ML_sn85026241_18750624e1_R | market_local | Lea | 2026-12-07 21:56 | 20 min |
 | ML_sn85026034_18750917e1_R | market_local | Lea | 2026-12-07 21:56 | 20 min |
@@ -267,6 +266,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn83040340_18751225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:16 | 3 min |  | 1 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn85026241_18750128e1_R | market_local | Lea | 2026-12-07 22:16 | 20 min |  | 2 regions; reader 10 min; width 16; feeder; lanes.py claude x16 |
 | ML_sn84027329_18760120e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:15 | 3 min |  | 1 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn84027691_18751118e1_R | market_local | Alexander | 2026-12-07 22:15 | 6 min |  | unattended scheduled run; opus scan-worker medium; Leavenworth HOME MARKETS p3; rows include groceries/drugs/oils/paints/lumber sections ... |
@@ -291,7 +291,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84038485_18751111e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:14 | 1 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn84027186_18751015e1_R | market_local | Alexander | 2026-12-07 22:13 | 4 min |  | unattended scheduled run; model opus 5.5 workers (scan-worker, medium); prelocate_batch path |
 | ML_sn84028490_18751216e1 | market_local | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 22:13 | 9 min |  | budget: 40 minutes, end 22:24 UTC; GPT-6.1 Sol medium page workers; native scan-worker type unavailable; tokens 0 for automatic Codex rec... |
-| ML_sn92056106_18751215e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:13 | 1 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 
 ## Recently released (latest 10)
 
