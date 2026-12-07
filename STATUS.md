@@ -10,43 +10,42 @@ Generated 2026-12-07 00:36 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046280 | 0 | 0 | 5 | 0 | 78 |
-| market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
+| market_local | 2046385 | 0 | 0 | 5 | 0 | 78 |
+| market_tables | 10 | 2642298 | 0 | 6 | 0 | 109 |
 
 ## People
 
-Usage limits are each account's plan limits (5-hour and weekly, percent used), read automatically when a task finishes. A blank 5-h or weekly cell means Claude did not report that window at that moment; all blank means no task finished since this column was added (2026-12-06).
-
-| Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
-|---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-07 00:30 | dun_refbook_pages: pass | 5 | 66 | 25642 | 0 min ago | 25% | 56% | 2026-12-08 19:00 | 0 min ago |
-| Solo Test (Claude) |  |  | 0 | 1 | 0 | 2 min ago |  | 86% | 2026-12-11 14:00 | 2 min ago |
-| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:28 |  | 0 | 0 | 0 | 8 min ago |  |  |  |  |
-| Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 26 min ago | 18% | 18% | 2026-12-11 16:00 | 26 min ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 62 min ago |  | 86% | 2026-12-11 14:00 | 62 min ago |
-| Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 3.4 h ago |  |  |  |  |
-| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 3.5 h ago | 35% | 85% | 2026-12-07 11:00 | 3.5 h ago |
-| Nathan Nguyen | 2026-12-07 00:33 |  | 0 | 100 | 4631 | 5.5 h ago | 81% | 24% | 2026-12-09 18:00 | 5.5 h ago |
-| davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 16.1 h ago |  | 99% | 2026-12-09 20:00 | 16.1 h ago |
-| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 17.5 h ago |  |  |  |  |
-| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 18.0 h ago |  |  |  |  |
-| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 18.2 h ago |  |  |  |  |
-| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 19.8 h ago |  |  |  |  |
-| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 20.5 h ago |  |  |  |  |
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 21.5 h ago |  |  |  |  |
-| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 27.7 h ago |  |  |  |  |
-| Claude pilot L |  |  | 0 | 1 | 25 | 30.0 h ago |  |  |  |  |
-| Claude pilot K |  |  | 0 | 1 | 25 | 30.2 h ago |  |  |  |  |
-| Claude pilot E |  |  | 0 | 4 | 100 | 30.3 h ago |  |  |  |  |
-| Claude pilot H |  |  | 0 | 2 | 50 | 30.3 h ago |  |  |  |  |
-| Claude pilot G |  |  | 0 | 2 | 50 | 30.3 h ago |  |  |  |  |
-| Claude pilot J |  |  | 0 | 1 | 25 | 30.3 h ago |  |  |  |  |
-| Claude pilot I |  |  | 0 | 1 | 25 | 30.3 h ago |  |  |  |  |
-| Claude pilot C |  |  | 0 | 2 | 50 | 30.4 h ago |  |  |  |  |
-| Claude pilot F |  |  | 0 | 2 | 50 | 30.6 h ago |  |  |  |  |
-| Claude pilot D |  |  | 0 | 2 | 50 | 30.6 h ago |  |  |  |  |
-| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 30.9 h ago |  |  |  |  |
-| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 31.2 h ago |  |  |  |  |
+| Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
+|---|---|---|---:|---:|---:|---|
+| Ame | 2026-12-07 00:30 | dun_refbook_pages: pass | 5 | 66 | 25642 | 0 min ago |
+| Solo Test (Claude) |  |  | 0 | 1 | 0 | 3 min ago |
+| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:28 |  | 0 | 0 | 0 | 8 min ago |
+| Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 26 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 63 min ago |
+| Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 3.4 h ago |
+| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 3.5 h ago |
+| Nathan Nguyen | 2026-12-07 00:33 |  | 0 | 100 | 4631 | 5.5 h ago |
+| davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 16.1 h ago |
+| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 17.5 h ago |
+| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 18.0 h ago |
+| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 18.2 h ago |
+| Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 19.8 h ago |
+| Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 20.5 h ago |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 21.5 h ago |
+| Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 27.7 h ago |
+| Claude pilot L |  |  | 0 | 1 | 25 | 30.0 h ago |
+| Claude pilot K |  |  | 0 | 1 | 25 | 30.2 h ago |
+| Claude pilot E |  |  | 0 | 4 | 100 | 30.3 h ago |
+| Claude pilot H |  |  | 0 | 2 | 50 | 30.3 h ago |
+| Claude pilot G |  |  | 0 | 2 | 50 | 30.3 h ago |
+| Claude pilot J |  |  | 0 | 1 | 25 | 30.3 h ago |
+| Claude pilot I |  |  | 0 | 1 | 25 | 30.3 h ago |
+| Claude pilot C |  |  | 0 | 2 | 50 | 30.4 h ago |
+| Claude pilot F |  |  | 0 | 2 | 50 | 30.6 h ago |
+| Claude pilot D |  |  | 0 | 2 | 50 | 30.6 h ago |
+| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 30.9 h ago |
+| Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 31.2 h ago |
+| Santiago (GPT-6.2 Astra ultra) |  | dun_refbook_pages: FAIL | 0 | 0 | 0 |  |
 
 ## In progress
 
