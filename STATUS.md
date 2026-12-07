@@ -10,7 +10,7 @@ Generated 2026-12-07 08:35 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 287658 | 0 | 0 | 68 | 0 | 811 |
+| market_local | 287659 | 0 | 0 | 67 | 0 | 811 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -23,12 +23,12 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 19 | 87 | 449 | 5 min ago |  | 2% | 2026-12-14 02:01 | 5 min ago |
 | Lorenzo Ruffino | 2026-12-07 08:20 | dun_refbook_pages: pass | 21 | 39 | 12626 | 15 min ago | 3% | 85% | 2026-12-07 11:00 | 2.2 h ago |
 | Lea | 2026-12-07 08:16 |  | 10 | 96 | 743 | 18 min ago | 5% | 1% | 2026-12-12 05:00 | 5.5 h ago |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 3 | 111 | 1901 | 25 min ago | 82% | 28% | 2026-12-09 17:00 | 43 min ago |
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 2 | 111 | 1901 | 25 min ago | 82% | 28% | 2026-12-09 17:00 | 43 min ago |
 | Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 05:50 |  | 0 | 0 | 0 | 2.7 h ago |  |  |  |  |
 | Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 4.9 h ago | 66% | 61% | 2026-12-08 19:00 | 4.9 h ago |
 | Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 5.0 h ago |  | 88% | 2026-12-11 14:00 | 6.9 h ago |
 | Claude (owner session, compact test) |  |  | 3 | 14 | 119 | 6.0 h ago |  |  |  |  |
-| AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 6.8 h ago | 77% | 24% | 2026-12-10 01:00 | 6.8 h ago |
+| AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 6.9 h ago | 77% | 24% | 2026-12-10 01:00 | 6.8 h ago |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 7.7 h ago |  |  |  |  |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 8.0 h ago |  | 86% | 2026-12-11 14:00 | 8.0 h ago |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 8.4 h ago | 18% | 18% | 2026-12-11 16:00 | 8.4 h ago |
@@ -86,7 +86,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85029302_18891228e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 08:15 | 20 min |
 | ML_2010270503_18910408e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 08:14 | 21 min |
 | ML_sn98066392_18901231e1 | market_local | Alexander | 2026-12-07 08:10 | 25 min |
-| ML_sn85029079_18891109e1 | market_local | Alexander | 2026-12-07 08:10 | 25 min |
 | ML_2010270502_18900806e1_R | market_local | Alexander | 2026-12-07 08:10 | 25 min |
 | ML_sn85032814_18901225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 08:07 | 28 min |
 | ML_sn98066392_18901130e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 08:07 | 28 min |
@@ -172,6 +171,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 08:35 | ML_sn85029079_18891109e1 | Alexander | loc.gov item JSON (www.loc.gov/item/<lccn>/<date>/ed-1/?fo=json) returned HTTP 503 repeatedly on 2026-12-07 ~08:30 UTC; page images could not be identified. ... |
 | 2026-12-07 08:35 | ML_sn84029838_18901226e1 | Alexander | loc.gov item JSON (www.loc.gov/item/<lccn>/<date>/ed-1/?fo=json) returned HTTP 503 repeatedly on 2026-12-07 ~08:30 UTC; page images could not be identified. ... |
 | 2026-12-07 08:35 | ML_sn82015485_18870827e1_R | Alexander | loc.gov item JSON (www.loc.gov/item/<lccn>/<date>/ed-1/?fo=json) returned HTTP 503 repeatedly on 2026-12-07 ~08:30 UTC; page images could not be identified. ... |
 | 2026-12-07 08:15 | ML_sn88077697_18720208e1_R | Krutarth | user stopped the run; feeder interrupted before reading; released unread |
@@ -181,4 +181,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 08:15 | ML_sn84029853_18891225e1 | Krutarth | user stopped the run; feeder interrupted before reading; released unread |
 | 2026-12-07 08:15 | ML_sn84029385_18880426e1_R | Krutarth | user stopped the run; feeder interrupted before reading; released unread |
 | 2026-12-07 08:14 | ML_sn83040198_18890530e1 | Krutarth | user stopped the run; feeder interrupted before reading; released unread |
-| 2026-12-07 08:14 | ML_sn83040198_18871124e1_R | Krutarth | user stopped the run; feeder interrupted before reading; released unread |
