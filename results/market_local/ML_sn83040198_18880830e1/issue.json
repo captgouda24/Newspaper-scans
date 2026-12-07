@@ -1,0 +1,20 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn83040198_18880830e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "notes": "UNREAD: Lane 3 retry: no images were prefetched; regions.json records failed loc.gov issue lookup for all eight pages. Retried fetching page 1 overview and again received HTTP 503 Service Unavailable. No pages checked; empty reports does not establish absence of market reports."
+}
