@@ -1,0 +1,71 @@
+{
+ "issue": "ML_sn84028821_18710216e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18710216_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.534,
+    0.11,
+    0.654,
+    0.237
+   ],
+   "ocr_hint": "General Produce and Commission Merchants.\nFEBRUARY, 15. 1871.\nFLOUIL V bbl Ketail. - - - SC On\nWIlKAT,Xo.l bush, - - 1 SO a 1 SO\nYV1U3AT, No. 2, Ceil, ! bush, -",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.533,
+     0.349,
+     0.654,
+     0.602
+    ],
+    "ocr_hint": "DRESSED HOGS E-vtra nice 8.75(49.00\nlIUTTKIt Choice roll ItcOSia\nCHEESE Prime. .. 14(4l5c\nEGGS Fresh 21cB2:lc\nPOTATOES Retail 1,20\nrromcar l.iu\nAPPLES Green, pe",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
