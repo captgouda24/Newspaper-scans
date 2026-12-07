@@ -255,7 +255,9 @@ def cmd_run(a):
 
 # ---------------------------------------------------------------- bulk OCR results and usual pages
 BULK_REPO = "captgouda24/newspaper-ads-data"
-_BULK = {}          # batch -> {issue id: record} (None if that batch has no bulk file yet)
+_BULK = {}          # batch -> (time looked up, {issue id: record} or None if that batch had no bulk file then)
+_BULK_LOCK = __import__("threading").Lock()
+BULK_RETRY = 1800   # seconds before a batch with no bulk file is looked up again (bulk_prelocate.py keeps adding batches)
 _USUAL = {"at": 0, "pages": {}}
 USUAL_MIN = 3       # a paper's usual pages are known once this many of its issues had a local report
 USUAL_AUDIT = 10    # 1 issue in 10 still keeps every page's regions, to measure what the page filter misses
@@ -263,16 +265,18 @@ USUAL_AUDIT = 10    # 1 issue in 10 still keeps every page's regions, to measure
 
 def bulk_record(tid, batch):
     """The issue's pre-located regions from the bulk OCR run (scripts/markets/bulk_prelocate.py), or None."""
-    if batch not in _BULK:
-        _BULK[batch] = None
-        try:
-            from huggingface_hub import hf_hub_download
-            f = hf_hub_download(BULK_REPO, f"market_local/bulk_regions/{batch}.jsonl.gz", repo_type="dataset")
-            import gzip
-            _BULK[batch] = {j["issue"]: j for j in map(json.loads, gzip.open(f, "rt"))}
-        except Exception:
-            pass
-    return (_BULK.get(batch) or {}).get(tid)
+    with _BULK_LOCK:    # pre() runs in threads: one download per batch, and no thread sees a half-loaded batch
+        at, recs = _BULK.get(batch, (0, None))
+        if recs is None and time.time() - at > BULK_RETRY:
+            try:
+                from huggingface_hub import hf_hub_download
+                f = hf_hub_download(BULK_REPO, f"market_local/bulk_regions/{batch}.jsonl.gz", repo_type="dataset")
+                import gzip
+                recs = {j["issue"]: j for j in map(json.loads, gzip.open(f, "rt"))}
+            except Exception:
+                recs = None
+            _BULK[batch] = (time.time(), recs)
+    return (recs or {}).get(tid)
 
 
 def usual_pages(lccn):
@@ -281,6 +285,8 @@ def usual_pages(lccn):
         wt = Path(os.environ.get("QUEUE_WORKTREE", str(Path.home() / ".newspaper-queue"))) / "results" / "market_local"
         seen = collections.defaultdict(list)
         for f in wt.glob("ML_*/issue.json"):
+            if f.parent.name.endswith("_R"):
+                continue    # a re-read of an issue already counted
             try:
                 j = json.loads(f.read_text())
             except Exception:
@@ -296,8 +302,10 @@ def page_filter(tid, reg):
     """Drop regions on pages where this paper never prints its local market (the owner accepts the few misses: where a
     report sits on the page is unrelated to its prices). 1 in USUAL_AUDIT issues keeps every page."""
     up = usual_pages(tid.split("_")[1])
-    if not up or int(__import__("hashlib").md5(tid.encode()).hexdigest(), 16) % USUAL_AUDIT == 0:
+    if not up:
         return reg
+    if int(__import__("hashlib").md5(tid.encode()).hexdigest(), 16) % USUAL_AUDIT == 0:
+        return {**reg, "page_filter": {"usual_pages": sorted(up), "dropped": 0, "audit": True}}
     kept = [r for r in reg["regions"] if r["page_seq"] in up]
     if len(kept) < len(reg["regions"]):
         reg = {**reg, "regions": kept, "page_filter": {"usual_pages": sorted(up),
