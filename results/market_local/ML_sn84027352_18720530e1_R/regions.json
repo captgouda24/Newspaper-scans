@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn84027352_18720530e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027352_18720530_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.87,
+    0.646,
+    0.992,
+    0.764
+   ],
+   "ocr_hint": "i Wheat\u2014hull, unsettled ifi.48 car\nlots or ,ftine $1.ij2U\u00a3& July.\nCorn\u2014Steady good demand,: 41\nfosh 10'k June.\nOats\u2014Quiet. fresh, 01'Jun4.\nBarley\u2014Inactive. ,\u2022 ^",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.418,
+     0.612,
+     0.655,
+     0.718
+    ],
+    "ocr_hint": "General Produce & Flour Keys Lockote,\nTry it!\nSi. Louis, Mo",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ }
+}
