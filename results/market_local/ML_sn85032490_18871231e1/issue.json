@@ -1,0 +1,20 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85032490_18871231e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "notes": "UNREAD: Lane 10 retried the required page 1 overview fetch; loc.gov issue lookup returned HTTP 503 Service Unavailable on the initial attempt and at least four retries. Lane 4 retried page 1 overview, received HTTP 503 twice, and interrupted the retry. No images were prefetched and no pages could be checked; empty reports do not establish absence of markets. Requires retry when images are accessible."
+}
