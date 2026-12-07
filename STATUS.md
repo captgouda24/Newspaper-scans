@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-07 00:47 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-07 00:48 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -10,7 +10,7 @@ Generated 2026-12-07 00:47 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046271 | 0 | 0 | 5 | 0 | 88 |
+| market_local | 2046261 | 0 | 0 | 15 | 0 | 88 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,14 +19,14 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 0 | 76 | 25724 | 0 min ago | 34% | 57% | 2026-12-08 19:00 | 0 min ago |
-| Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 5 | 0 | 0 | 1 min ago |  |  |  |  |
-| Solo Test (Claude) |  |  | 0 | 1 | 0 | 13 min ago |  | 86% | 2026-12-11 14:00 | 13 min ago |
-| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:28 |  | 0 | 0 | 0 | 18 min ago |  |  |  |  |
-| Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 37 min ago | 18% | 18% | 2026-12-11 16:00 | 37 min ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 73 min ago |  | 86% | 2026-12-11 14:00 | 73 min ago |
+| Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 10 | 76 | 25724 | 0 min ago | 34% | 57% | 2026-12-08 19:00 | 2 min ago |
+| Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 5 | 0 | 0 | 2 min ago |  |  |  |  |
+| Solo Test (Claude) |  |  | 0 | 1 | 0 | 15 min ago |  | 86% | 2026-12-11 14:00 | 15 min ago |
+| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:28 |  | 0 | 0 | 0 | 20 min ago |  |  |  |  |
+| Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 38 min ago | 18% | 18% | 2026-12-11 16:00 | 38 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 75 min ago |  | 86% | 2026-12-11 14:00 | 75 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 3.6 h ago |  |  |  |  |
-| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 3.7 h ago | 35% | 85% | 2026-12-07 11:00 | 3.6 h ago |
+| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 3.7 h ago | 35% | 85% | 2026-12-07 11:00 | 3.7 h ago |
 | Nathan Nguyen | 2026-12-07 00:33 |  | 0 | 100 | 4631 | 5.7 h ago | 81% | 24% | 2026-12-09 18:00 | 5.7 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 16.3 h ago |  | 99% | 2026-12-09 20:00 | 16.3 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 17.7 h ago |  |  |  |  |
@@ -36,28 +36,38 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 20.7 h ago |  |  |  |  |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 21.7 h ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 27.9 h ago |  |  |  |  |
-| Claude pilot L |  |  | 0 | 1 | 25 | 30.1 h ago |  |  |  |  |
+| Claude pilot L |  |  | 0 | 1 | 25 | 30.2 h ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 30.4 h ago |  |  |  |  |
-| Claude pilot E |  |  | 0 | 4 | 100 | 30.4 h ago |  |  |  |  |
+| Claude pilot E |  |  | 0 | 4 | 100 | 30.5 h ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 30.5 h ago |  |  |  |  |
 | Claude pilot G |  |  | 0 | 2 | 50 | 30.5 h ago |  |  |  |  |
 | Claude pilot J |  |  | 0 | 1 | 25 | 30.5 h ago |  |  |  |  |
 | Claude pilot I |  |  | 0 | 1 | 25 | 30.5 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 30.6 h ago |  |  |  |  |
-| Claude pilot F |  |  | 0 | 2 | 50 | 30.7 h ago |  |  |  |  |
-| Claude pilot D |  |  | 0 | 2 | 50 | 30.7 h ago |  |  |  |  |
-| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 31.0 h ago |  |  |  |  |
+| Claude pilot F |  |  | 0 | 2 | 50 | 30.8 h ago |  |  |  |  |
+| Claude pilot D |  |  | 0 | 2 | 50 | 30.8 h ago |  |  |  |  |
+| Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 31.1 h ago |  |  |  |  |
 | Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 31.4 h ago |  |  |  |  |
 
 ## In progress
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn88077697_18710817e1 | market_local | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:46 | 1 min |
-| ML_sn84028490_18700831e1_R | market_local | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:46 | 1 min |
-| ML_sn85038115_18700118e1 | market_local | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:46 | 1 min |
-| ML_sn84028385_18700413e1 | market_local | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:46 | 1 min |
-| ML_sn84024207_18700512e1 | market_local | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:46 | 1 min |
+| ML_sn82016419_18711124e1 | market_local | Ame | 2026-12-07 00:48 | 0 min |
+| ML_sn85026309_18710830e1 | market_local | Ame | 2026-12-07 00:48 | 0 min |
+| ML_sn83025161_18710825e1 | market_local | Ame | 2026-12-07 00:48 | 0 min |
+| ML_sn85033549_18710817e1 | market_local | Ame | 2026-12-07 00:48 | 0 min |
+| ML_sn86079037_18710531e1 | market_local | Ame | 2026-12-07 00:48 | 0 min |
+| ML_sn88077697_18710525e1 | market_local | Ame | 2026-12-07 00:48 | 0 min |
+| ML_sn87058333_18710525e1 | market_local | Ame | 2026-12-07 00:48 | 0 min |
+| ML_sn87075001_18710331e1 | market_local | Ame | 2026-12-07 00:48 | 0 min |
+| ML_sn83035595_18710331e1 | market_local | Ame | 2026-12-07 00:48 | 0 min |
+| ML_sn83035216_18700528e1 | market_local | Ame | 2026-12-07 00:48 | 0 min |
+| ML_sn88077697_18710817e1 | market_local | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:46 | 2 min |
+| ML_sn84028490_18700831e1_R | market_local | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:46 | 2 min |
+| ML_sn85038115_18700118e1 | market_local | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:46 | 2 min |
+| ML_sn84028385_18700413e1 | market_local | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:46 | 2 min |
+| ML_sn84024207_18700512e1 | market_local | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:46 | 2 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.7 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.7 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.7 h |
