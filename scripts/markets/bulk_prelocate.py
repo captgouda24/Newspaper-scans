@@ -22,7 +22,9 @@ from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+sys.path.append(os.path.dirname(HERE))   # for loc_rate; appended so scripts/queue.py cannot shadow the stdlib
 import prelocate  # noqa: E402
+import loc_rate  # noqa: E402
 
 ROOT = Path(HERE).parents[1]
 REPO = "captgouda24/newspaper-ads-data"
@@ -68,6 +70,7 @@ def process(batch, issues):
     tf = WORK / f"{batch}.tar.bz2"
     t0 = time.time()
     for k in range(4):
+        loc_rate.wait(URL.format(batch))      # one request (it redirects to tile.loc.gov storage-services)
         r = subprocess.run(["curl", "-sfL", "-A", UA, "--max-time", "7200", "-o", str(tf), URL.format(batch)])
         if r.returncode == 0 and tf.exists():
             break

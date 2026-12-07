@@ -58,3 +58,20 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 
 ## Monthly sample of market_local (added 2026-12-07)
 - **What:** column `month_rank` (and `era` prefixed `m:` for issues not read) in `queue-state:tasks/sources/index_markets_local.tsv.gz`: one issue per paper per month, 288,419 of 2,046,362 issues. Built by `scripts/markets/month_sample.py`. 35 MB. **Location:** branch `queue-state`.
+
+## market_local page images (added 2026-12-07)
+- **What:** full market pages of the local-market monthly sample, as JPEGs at 75% of full linear size (quality 85,
+  grayscale as scanned), one tar shard per Chronicling America batch, with a manifest per shard: one line per sample
+  issue (`issue`, `rank`, `lccn`, `date`, `edition`, `n_pages`, `note`, and `pages`: `page_seq`, `file`, `width`,
+  `height`, `bytes`, `src_url`, `src_bytes`, candidate `regions` as page fractions). Pages chosen = pages with a
+  candidate market region in `market_local/bulk_regions/<batch>.jsonl.gz` (if an issue has none but has pages without
+  OCR, those pages). `<batch>.tar` holds rank-0 issues (`month_rank` 0 or screen issues); `<batch>.fallback.tar` ranks
+  1-2 where the month's earlier issues have no market page. `_partial/<shard>.tar` = an unfinished shard left by a run
+  that stopped on its time budget (removed when the shard is finished).
+- **Source:** LoC page images (public domain), `https://tile.loc.gov/storage-services/service/ndnp/<state>/batch_<batch>/data/<lccn>/<reel>/<yyyymmddee>/<file>.jp2`
+  (seq -> file from the issue METS), fetched and converted by `scripts/markets/bulk_images.py` (paced by `scripts/loc_rate.py`).
+- **Size:** 2026-12-07 05:30 UTC (test runs): 5 shards, 4.51 GB, 931 pages (nbu_finch_ver01 + its fallback shard,
+  khi_douglas_ver01, dlc_tahoe_ver01, vi_zztop_ver02), 4.85 MB a page on average (4.1-6.0 by batch). Growing as
+  the downloader runs; `work/bulk/images_log.txt` on the machine that runs it lists every shard.
+- **Location:** HF dataset `captgouda24/newspaper-ads-data` (public), `market_local/page_images/<shard>.tar` and
+  `<shard>.manifest.jsonl`.
