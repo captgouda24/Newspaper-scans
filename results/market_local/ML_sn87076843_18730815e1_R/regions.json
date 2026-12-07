@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn87076843_18730815e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18730815_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.47,
+    0.213,
+    0.603,
+    0.349
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, August 15, 1873.\nWheat (old) 1 30,!l 4 Flour Vbbl 8 50\ndo I new I l liSl 25 Oats 2fVa'J0.;\nC",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18730815_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.504,
+    0.831,
+    0.629,
+    0.933
+   ],
+   "ocr_hint": "FLOUR-Sprlnft XX Jti.50 to $8.75\nWUUAT-Siiriug, No. 1 1.2U4Ta 1.2lli\nCORN-No. a .aavitfl\nOATS No. .27 CO\nRYE No. 1 .58 St)\nBARLEY No. I .80",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.496,
+     0.637,
+     0.626,
+     0.77
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, August 7. 1873.\nBKKP CATTLE. flU.fil) Jlvl.M)\nIIOUS Dressed b.00\nSI1KKP Live 4. ISO 6.00\nCOTTON Middling M ii\nKLOUK Good to Choice 6.20 &",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
