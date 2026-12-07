@@ -1,0 +1,20 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85032490_18880830e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "notes": "UNREAD: No images were prefetched because the loc.gov issue lookup failed. Overview fetches for pages 1–8 previously repeatedly returned HTTP 503 Service Unavailable. Lane 4 retried page 1 overview and received HTTP 520 Unknown, then interrupted the retry. No pages were visually checked; reports is empty because access failed, not because the issue has no market reports. Retry this issue when the source is available."
+}
