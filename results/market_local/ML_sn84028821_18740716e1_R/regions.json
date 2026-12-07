@@ -1,0 +1,83 @@
+{
+ "issue": "ML_sn84028821_18740716e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18740716_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.44,
+    0.38,
+    0.561,
+    0.535
+   ],
+   "ocr_hint": "MARKETS.\nMillersburg Market.\nMillersburg Market. July 15, 1874.\nFLOUIt,-(bbl, Retail, -WHEAT,\nCOEX, per bush\nute, \" -\nBAKLEV.\" 80a90\nOATS, Mbush. - -CLOVEIt\nTIM",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028821_18740716_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.838,
+    0.878,
+    0.955,
+    0.998
+   ],
+   "ocr_hint": "Produce, either In cash or trade.\nof\nBituersnurg, .pni i,\nAwake and Asleop.chroSiwi\nbe\nientmounieicomimni i uauuu.w\neelntor SO cents. Two new ehromos. Smiles\nan",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.439,
+     0.596,
+     0.561,
+     0.827
+    ],
+    "ocr_hint": "OATS- 55c\nSuoxed Meats Hams 13)tc\nButter Mi24c\nCHEESE TO\nEggs....:. - J.... 15c\nPoTATots per bu .. 3I.30al50\nLIED Hal2o\nDried Apples Ual5,'c New York Market. NE",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
