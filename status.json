@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T22:39:37.661118+00:00",
+ "generated": "2026-12-07T22:39:45.893007+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 282867,
+   "ready": 282866,
    "held": 0,
    "pilot": 0,
-   "claimed": 162,
+   "claimed": 163,
    "stale": 0,
    "done": 6243
   },
@@ -84,18 +84,18 @@
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-07T22:39:38.608019+00:00",
+  "generated": "2026-12-07T22:39:46.986894+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "term1ght (GPT-6.1 Sol, medium)",
     "status": "working",
-    "open": 2,
+    "open": 3,
     "open_by_type": {
-     "market_local": 2
+     "market_local": 3
     },
     "oldest_claim": "2026-12-07T22:37:46.179557+00:00",
-    "last": "2026-12-07T22:39:31.838059+00:00",
+    "last": "2026-12-07T22:39:45.137610+00:00",
     "done_1h": 10,
     "done_24h": 41,
     "done_7d": 41,
@@ -111,7 +111,7 @@
     },
     "oldest_claim": "2026-12-07T18:05:05.333056+00:00",
     "last": "2026-12-07T22:39:27.521575+00:00",
-    "done_1h": 493,
+    "done_1h": 492,
     "done_24h": 3722,
     "done_7d": 3722,
     "hours_7d": 19.17,
@@ -593,7 +593,7 @@
   ],
   "types": {
    "market_local": {
-    "done_1h": 579,
+    "done_1h": 578,
     "done_24h": 6243,
     "done_7d": 6243,
     "hours_7d": 85.36,
@@ -702,7 +702,7 @@
    }
   },
   "working_now": 4,
-  "done_1h": 579,
+  "done_1h": 578,
   "done_24h": 6243,
   "hours_24h": 85.3
  },
@@ -1182,8 +1182,8 @@
    "calib": [],
    "done": 41,
    "items": 876,
-   "last": "2026-12-07T22:39:31.838059+00:00",
-   "open": 2,
+   "last": "2026-12-07T22:39:45.137610+00:00",
+   "open": 3,
    "by_type": {
     "market_local": {
      "tasks": 41,
@@ -2222,6 +2222,13 @@
    "type": "market_local",
    "who": "Santiago (GPT-6.1 sol medium)",
    "claimed_at": "2026-12-07T14:36:18.184174+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84038485_18760420e1",
+   "type": "market_local",
+   "who": "term1ght (GPT-6.1 Sol, medium)",
+   "claimed_at": "2026-12-07T22:39:45.137610+00:00",
    "stale": false
   },
   {
