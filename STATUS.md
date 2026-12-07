@@ -34,7 +34,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 15.0 h ago |  | 86% | 2026-12-11 14:00 | 15.0 h ago |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 15.4 h ago | 18% | 18% | 2026-12-11 16:00 | 15.4 h ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 18.4 h ago |  |  |  |  |
-| Nathan Nguyen | 2026-12-07 01:34 |  | 0 | 100 | 4631 | 20.4 h ago | 81% | 24% | 2026-12-09 18:00 | 20.4 h ago |
+| Nathan Nguyen | 2026-12-07 15:33 |  | 0 | 100 | 4631 | 20.4 h ago | 81% | 24% | 2026-12-09 18:00 | 20.4 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 31.1 h ago |  | 99% | 2026-12-09 20:00 | 31.1 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 32.5 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 33.0 h ago |  |  |  |  |
@@ -47,7 +47,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot E |  |  | 0 | 4 | 100 | 45.2 h ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 45.2 h ago |  |  |  |  |
 | Claude pilot G |  |  | 0 | 2 | 50 | 45.2 h ago |  |  |  |  |
-| Claude pilot J |  |  | 0 | 1 | 25 | 45.2 h ago |  |  |  |  |
+| Claude pilot J |  |  | 0 | 1 | 25 | 45.3 h ago |  |  |  |  |
 | Claude pilot I |  |  | 0 | 1 | 25 | 45.3 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 45.4 h ago |  |  |  |  |
 | Claude pilot F |  |  | 0 | 2 | 50 | 45.5 h ago |  |  |  |  |
@@ -108,11 +108,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83035174_18700420e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:36 | 58 min |
 | ML_sn84027398_18700224e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:36 | 58 min |
 | ML_sn83035216_18700219e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:36 | 58 min |
-| ML_sn84027239_18700420e1 | market_local | Krutarth | 2026-12-07 14:35 | 58 min |
-| ML_sn82016419_18700415e1 | market_local | Krutarth | 2026-12-07 14:35 | 58 min |
-| ML_sn85038180_18700317e1 | market_local | Krutarth | 2026-12-07 14:35 | 58 min |
-| ML_sn96077142_19221108e1_R | market_local | Krutarth | 2026-12-07 14:35 | 58 min |
-| ML_sn84038306_19211130e1_R | market_local | Krutarth | 2026-12-07 14:35 | 58 min |
+| ML_sn84027239_18700420e1 | market_local | Krutarth | 2026-12-07 14:35 | 59 min |
+| ML_sn82016419_18700415e1 | market_local | Krutarth | 2026-12-07 14:35 | 59 min |
+| ML_sn85038180_18700317e1 | market_local | Krutarth | 2026-12-07 14:35 | 59 min |
+| ML_sn96077142_19221108e1_R | market_local | Krutarth | 2026-12-07 14:35 | 59 min |
+| ML_sn84038306_19211130e1_R | market_local | Krutarth | 2026-12-07 14:35 | 59 min |
 | ML_sn98066406_19211124e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:22 | 71 min |
 | ML_sn87057934_19211124e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:22 | 71 min |
 | ML_sn87057928_19210526e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:22 | 71 min |
