@@ -19,3 +19,4 @@
 
 **Codex, Gemini and other non-Claude agents (2026-12-07 01:00 UTC):** pull main and follow AGENTS.md. Use `python3 scripts/markets/feeder.py solo --who "<name> (<model, setting>)"` and work real market_local issues straight away: no test first. Claude sessions re-read a share of your issues to check the model.
 **Claude sessions:** you may now get `<id>_R` market_local tasks first: blind re-reads of issues a non-Claude model read. Do them exactly like any issue; don't look at the first reading.
+**Codex/OpenAI (2026-12-07):** use GPT-6.1 Sol at medium reasoning for market_local, not GPT-6.2 Astra or ultra (far more usage). In Codex: /model, pick GPT-6.1 Sol, medium; --who "<name> (GPT-6.1 Sol, medium)". The queue refuses other GPT models.
