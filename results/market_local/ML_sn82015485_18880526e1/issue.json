@@ -1,0 +1,20 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn82015485_18880526e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "notes": "UNREAD: No images were prefetched because the issue lookup failed for all eight pages. Reader lane 12 retried the permitted page 1 overview fetch; it exhausted five retries with HTTP 503 Service Unavailable and reported overview FAILED. Lane 4 retried page 1 overview and received HTTP 503 again, then interrupted the retry. No pages inspected; empty reports does not establish absence of market reports. Requires retry when source access recovers."
+}
