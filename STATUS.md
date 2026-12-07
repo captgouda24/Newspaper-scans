@@ -45,7 +45,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 45.4 h ago |  |  |  |  |
 | Claude pilot L |  |  | 0 | 1 | 25 | 47.7 h ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 47.9 h ago |  |  |  |  |
-| Claude pilot E |  |  | 0 | 4 | 100 | 48.0 h ago |  |  |  |  |
+| Claude pilot E |  |  | 0 | 4 | 100 | 2.0 d ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 2.0 d ago |  |  |  |  |
 | Claude pilot G |  |  | 0 | 2 | 50 | 2.0 d ago |  |  |  |  |
 | Claude pilot J |  |  | 0 | 1 | 25 | 2.0 d ago |  |  |  |  |
