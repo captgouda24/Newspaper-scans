@@ -163,6 +163,22 @@ def main_commit():
     return r.stdout.strip()
 
 
+PIPELINE_PATHS = ("scripts/", "work/types/", ".claude/", "COLLABORATE.md", "AGENTS.md", "GEMINI.md", "CLAUDE.md")
+
+
+def code_changes():
+    """Files of the pipeline (scripts, instructions, settings) that differ from main in this checkout: edited and not
+    committed, or changed by local commits that are not on main. Everyone must run main's code exactly; an agent that
+    "fixes" a script locally makes results nobody can reproduce. Returns a sorted list of paths ([] = exact main)."""
+    out = set()
+    st = sh("git", "status", "--porcelain", "--untracked-files=no", cwd=ROOT, check=False).stdout
+    out |= {l[3:].split(" -> ")[-1] for l in st.splitlines() if l.strip()}
+    if sh("git", "rev-parse", "--verify", "--quiet", "origin/main", cwd=ROOT, check=False).returncode == 0:
+        d = sh("git", "diff", "--name-only", "origin/main...HEAD", cwd=ROOT, check=False).stdout
+        out |= set(d.split())
+    return sorted(f for f in out if f.startswith(PIPELINE_PATHS))
+
+
 def ensure_worktree():
     if not (WT / ".git").exists():
         if WT.exists():
@@ -1252,6 +1268,15 @@ def cmd_claim(a):
     ensure_worktree()
     update_main()
     owner_notice()
+    ch = code_changes()
+    if ch and not os.environ.get("QUEUE_ALLOW_LOCAL_CHANGES"):
+        print(f"LOCAL CODE CHANGES: {len(ch)} file(s) of the project's scripts or instructions differ from main in this "
+              f"checkout ({', '.join(ch[:5])}{' ...' if len(ch) > 5 else ''}). Everyone must run main's code exactly, so "
+              "no work is handed out until they match. Do NOT edit the scripts to make something work: report the problem "
+              "to the owner instead. To go back to main's code (this discards the local edits to these files), run:\n"
+              "  git checkout -- " + " ".join(ch[:20]) + "\n  git pull --ff-only origin main\n"
+              "then run `python3 scripts/doctor.py --who \"<your name>\"` and start again.")
+        sys.exit(10)
     g = model_gate(a.who, getattr(a, "type", None) or "market_local")
     if g:
         print(g)
@@ -1421,7 +1446,8 @@ def cmd_done(a):
         shutil.rmtree(dst)
     shutil.copytree(src, dst)
     rec = {"task_id": a.id, "type": c["type"], "who": a.who, "claimed_at": c["claimed_at"], "done_at": now().isoformat(),
-           "session": session_id(), "main_commit": main_commit(), "items": a.items, "tokens": a.tokens, "notes": a.notes,
+           "session": session_id(), "main_commit": main_commit(), "code_changes": code_changes(), "items": a.items,
+           "tokens": a.tokens, "notes": a.notes,
            "limits": (other_probe(a.who) if non_claude(a.who) else None) or limits_probe()}
     (WT / "done").mkdir(exist_ok=True)
     (WT / "done" / f"{a.id}.json").write_text(json.dumps(rec, indent=1))
@@ -1462,6 +1488,7 @@ def cmd_done_many(a):
     {"id", "results", "items", "tokens", "notes"}. Used by scripts/markets/feeder.py for issues with nothing to read."""
     ensure_worktree()
     entries = json.load(open(a.file))
+    cc = code_changes()
     lim = (other_probe(a.who) if non_claude(a.who) else None) or limits_probe()
     done = []
     for e in entries:
@@ -1472,7 +1499,7 @@ def cmd_done_many(a):
             shutil.rmtree(dst)
         shutil.copytree(src, dst)
         rec = {"task_id": e["id"], "type": c["type"], "who": a.who, "claimed_at": c["claimed_at"], "done_at": now().isoformat(),
-               "session": session_id(), "main_commit": main_commit(), "items": int(e.get("items", 0)),
+               "session": session_id(), "main_commit": main_commit(), "code_changes": cc, "items": int(e.get("items", 0)),
                "tokens": int(e.get("tokens", 0)), "notes": e.get("notes", ""), "limits": lim}
         (WT / "done").mkdir(exist_ok=True)
         (WT / "done" / f"{e['id']}.json").write_text(json.dumps(rec, indent=1))

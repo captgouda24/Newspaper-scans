@@ -130,6 +130,9 @@ def log(d, msg):
     print(line, flush=True)
 
 
+GOOD_IIIF = re.compile(r"service:ndnp:[a-z]+:batch_[a-z0-9_]+:data:[a-z0-9]+:[0-9a-z]+:\d{10}:\d{4}$", re.I)
+
+
 def q(*args, timeout=600):
     return subprocess.run([sys.executable, str(ROOT / "scripts/queue.py"), *args], cwd=ROOT, capture_output=True,
                           text=True, encoding="utf-8", errors="replace", timeout=timeout)
@@ -411,7 +414,7 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
     except ValueError:
         tasks = []
     if not tasks:
-        if any(m in r.stdout for m in ("MODEL TEST NEEDED", "MODEL NAME NEEDED", "WRONG MODEL")):
+        if any(m in r.stdout for m in ("MODEL TEST NEEDED", "MODEL NAME NEEDED", "WRONG MODEL", "LOCAL CODE CHANGES")):
             print(r.stdout.strip())
             sys.exit(9)
         if "NO WORK OPEN" in r.stdout:
@@ -429,7 +432,10 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
         except Exception:
             rec = None
         if rec:      # pre-located from the bulk OCR: no loc.gov request at all; zooms use the IIIF address directly
-            bases = {pg["page_seq"]: pg.get("iiif_base") for pg in rec["pages"]}
+            # Bulk OCR files from most batches carry a producer's internal path in the ALTO <fileName>, which makes an
+            # IIIF address that 404s (e.g. "...:data::mnt:...:ocr:0605"). Use only well-formed addresses; otherwise
+            # the page keeps its own address from the index and is resolved as usual.
+            bases = {pg["page_seq"]: pg.get("iiif_base") for pg in rec["pages"] if GOOD_IIIF.search(pg.get("iiif_base") or "")}
             for pg in prm["pages"]:
                 if bases.get(pg["page_seq"]):
                     pg["iiif_base"], pg["resolve"] = bases[pg["page_seq"]], False

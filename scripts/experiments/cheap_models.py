@@ -44,7 +44,7 @@ LOCAL_IDS = ow.LOCAL_IDS
 ADS_SRC = ROOT / "work" / "cost_tests" / "ads" / "opt75"                         # opt75: tiles at 75%
 ADS_IDS = arc.IDS
 # Dun: claude/dun branch checked out (detached) here; build_rows.py and the keys are read from it
-DUNWT = Path(os.environ.get("DUN_WORKTREE", "/tmp/claude-0/s/359286754046/scratchpad/dunwt"))
+DUNWT = Path(os.environ.get("DUN_WORKTREE", str(ROOT / "work" / "dun_wt")))   # git worktree add --detach work/dun_wt origin/claude/dun
 DUN_PAGES = {   # page -> loc_id, image, edition, crop columns (printed left page), gold
     "p1905": dict(loc="jan1905v147p2", img=171, ed="1905-01", cols=(2, 3), gold="data/dun/model_test/gold_jan1905v147p2_0171_L_c2-3.csv"),
     "p1920": dict(loc="jan1920v207p1", img=317, ed="1920-01", cols=(2, 3), gold="data/dun/model_test/gold_jan1920v207p1_0317_L_c2-3.csv"),

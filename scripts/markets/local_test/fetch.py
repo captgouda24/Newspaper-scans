@@ -1,5 +1,5 @@
 import json,glob,os,re,subprocess,time,sys
-Q=os.path.expanduser('~/.newspaper-queue'); OUT='/tmp/claude-0/s/359286754046/scratchpad/mtloc/alto'
+Q=os.path.expanduser('~/.newspaper-queue'); OUT=os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'work', 'mtloc', 'alto')
 last=[0]
 def curl(url,path=None):
     dt=time.time()-last[0]
