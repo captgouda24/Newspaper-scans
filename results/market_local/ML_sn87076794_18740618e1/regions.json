@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn87076794_18740618e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18740618_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.302,
+    0.046,
+    0.418,
+    0.428
+   ],
+   "ocr_hint": "Flax Beed 1 to\nOats ,, .4Ct\nRye.\nTl-OTHTl BKED 2 2V2 50\nWheat, rea, . , 1 lOil 15 the market was active and strong, recover\ning fully from the decline noted Thu",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18740618_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.313,
+    0.469,
+    0.422,
+    0.558
+   ],
+   "ocr_hint": "\"Wheat, 1.30 ; Corn, 60c ; Oats, 45c ;\nWool, 40 to 45o ; i Butter, lCc ; Eggs,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18740618_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.404,
+    0.697,
+    0.517,
+    0.851
+   ],
+   "ocr_hint": "MARKETS.\nCorn, CO ; Flour, 7.50 ; Corn meal, 2c ;\nBran, 80o ; Middlings, 1.00. Buttef,\n12Jc ; Eggs, 12o ; Lard, 8c ; Apples,\ndried, 8c ; Hams, 12ic ; Shoulders ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.208,
+     0.883,
+     0.322,
+     0.975
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nTOLEDO, June 17, '74.",
+    "distant_cities": [
+     "toledo"
+    ]
+   },
+   {
+    "page_seq": 2,
+    "box": [
+     0.302,
+     0.218,
+     0.418,
+     0.354
+    ],
+    "ocr_hint": "Flax Beed 1 to\nOats ,, .4Ct\nRye.\nTl-OTHTl BKED 2 2V2 50\nWheat, rea, . , 1 lOil 15 LIVE STOCK MARKETS.\nNew Yore, Jane 15 -Beeves Receipts 4, 4,-330 -\n330 4,-330 ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
