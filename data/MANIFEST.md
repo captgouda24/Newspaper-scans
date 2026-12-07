@@ -49,3 +49,12 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 - **What:** cities whose own market prices for farm goods (grain, livestock, dairy, produce, cotton) are already covered by published series (exchange and board-of-trade annual reports, stockyard reports, USDA yearbook market tables, BLS wholesale price bulletins, NBER macrohistory). Tier A (`exclude=1`): papers published there are left out of the local-markets queue. Tier B (`exclude=0`): candidates whose coverage is unverified; kept in for now.
 - **Source:** compiled by Claude from knowledge of those publications, partly confirmed by web search (USDA statistical bulletins, NBER macrohistory prices chapter, Chicago Board of Trade annual reports). Not a census of every series.
 - **Size:** 62 rows, about 7 KB. **Location:** this repository, branch `main`.
+
+## market_local bulk OCR regions (added 2026-12-07)
+- **What:** for every issue in a Chronicling America OCR batch, the candidate local-market regions found offline in its ALTO OCR, plus each page's IIIF image address; the feeder uses them instead of loc.gov lookups. One `jsonl.gz` per batch.
+- **Source:** LoC bulk OCR archives `https://chroniclingamerica.loc.gov/data/ocr/<batch>.tar.bz2` (public domain), processed by `scripts/markets/bulk_prelocate.py` (states Kansas, Nebraska, Iowa, Ohio, Michigan first). The archives themselves are not kept.
+- **Size:** 4 batches, 0.9 MB on 2026-12-07 02:40 UTC (growing while the background run continues; `work/bulk/log.txt` lists each batch).
+- **Location:** HF dataset `captgouda24/newspaper-ads-data` (public), `market_local/bulk_regions/<batch>.jsonl.gz`.
+
+## Monthly sample of market_local (added 2026-12-07)
+- **What:** column `month_rank` (and `era` prefixed `m:` for issues not read) in `queue-state:tasks/sources/index_markets_local.tsv.gz`: one issue per paper per month, 288,419 of 2,046,362 issues. Built by `scripts/markets/month_sample.py`. 35 MB. **Location:** branch `queue-state`.
