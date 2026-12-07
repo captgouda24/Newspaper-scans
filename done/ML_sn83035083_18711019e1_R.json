@@ -1,0 +1,24 @@
+{
+ "task_id": "ML_sn83035083_18711019e1_R",
+ "type": "market_local",
+ "who": "Nathan Nguyen",
+ "claimed_at": "2026-12-07T18:23:34.531068+00:00",
+ "done_at": "2026-12-07T18:56:03.250515+00:00",
+ "session": "7fe0b47a-d190-5f1a-a4f5-c714dd3f0b30",
+ "main_commit": "4ca2c3c69af4093dfb7b18867337777d3c53a9d0",
+ "code_changes": [],
+ "items": 1,
+ "tokens": 17876,
+ "notes": "unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prelocate_batch + prefetch_zooms prompt + scan-worker; model claude-opus-5-5; usage meter not readable unattended. DOUBT: Higley weekly produce list (page 2): report note says side assumed buying, but rows are marked unspecified (rows are right, note is wrong); last row 'Pay 18c per lb. for Choice Table Butter' comes from a separate Higley ad just below the list, outside the bbox; town not printed, assumed Ravenna.",
+ "limits": {
+  "at": "2026-12-07T18:56:06.178043+00:00",
+  "five_hour": {
+   "used_pct": 17.0,
+   "resets_at": "2026-12-07T20:30:00+00:00"
+  },
+  "seven_day": {
+   "used_pct": 29.0,
+   "resets_at": "2026-12-09T18:00:00+00:00"
+  }
+ }
+}
