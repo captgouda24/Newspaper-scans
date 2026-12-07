@@ -1,0 +1,71 @@
+{
+ "issue": "ML_sn84028821_18731120e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18731120_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.542,
+    0.001,
+    0.666,
+    0.143
+   ],
+   "ocr_hint": "MARKETS.\nMillersburg Market.\nNovember 19, 1873.\nFLOtJB, jl bbl, Retail, tarn\nWll - 1 4U\nWH las\ncal. iei. fi ousn.\nCO i 40\niv3, per DU3U\nHI\nBARLEY : Kaiuo\nCLOVKS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 2
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.542,
+     0.274,
+     0.666,
+     0.467
+    ],
+    "ocr_hint": "Pittsburg Market. PITTSBURG, NOV. 17, 1873.\nWheat White tl 5S\n\"- : Ited 146\n\" Amber I.... 160\nCorn 60c\nOats, 47c Butter , 8a8e\nEggs. .4... '.\nChei-se 13al4c\nLar",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
