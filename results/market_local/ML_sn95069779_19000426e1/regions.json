@@ -1,0 +1,84 @@
+{
+ "issue": "ML_sn95069779_19000426e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95069779_19000426_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.061,
+    0.707,
+    0.219,
+    0.826
+   ],
+   "ocr_hint": "MILL PRICES FOR FEED\nBran bulk 70c per cwt 1300 ton\nShorts bulk 70c per cwt 1300 ton\nScreenings 40c 700\nChop Feed 100 1900\nCorn 85c 16 00\nChop corn 9io 1700",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.368,
+     0.611,
+     0.529,
+     0.97
+    ],
+    "ocr_hint": "No 2 mixed 25c to 26c clover seed old\n65c to 67c corn No 3 39c to 41c oats\nNo 2 white 25c to 26c rye No 2 58c\nto 59c barley No 2 43c to 44c pork to 675 lambs co",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
