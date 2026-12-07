@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-07 01:19 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-07 01:20 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -10,7 +10,7 @@ Generated 2026-12-07 01:19 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046160 | 0 | 0 | 55 | 0 | 163 |
+| market_local | 2046160 | 0 | 0 | 54 | 0 | 164 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,8 +19,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| AJAYDAS DEVADAS | 2026-12-07 01:13 |  | 5 | 15 | 340 | 0 min ago | 30% | 17% | 2026-12-10 01:00 | 0 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 24 | 36 | 810 | 0 min ago | 8% | 15% | 2026-12-09 17:00 | 0 min ago |
-| AJAYDAS DEVADAS | 2026-12-07 01:13 |  | 6 | 14 | 312 | 0 min ago | 29% | 17% | 2026-12-10 01:00 | 0 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 10 | 21 | 4954 | 0 min ago |  | 86% | 2026-12-11 14:00 | 106 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 4 | 6 | 128 | 8 min ago |  |  |  |  |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 24 min ago |  |  |  |  |
@@ -77,7 +77,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027101_18730623e1 | market_local | Alexander | 2026-12-07 01:17 | 3 min |
 | ML_sn85038229_18730829e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:16 | 4 min |
 | ML_sn85038222_18730828e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:16 | 4 min |
-| ML_sn84028821_18730828e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:16 | 4 min |
 | ML_sn85032573_18730529e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:16 | 4 min |
 | ML_sn84027186_18730530e1 | market_local | Alexander | 2026-12-07 01:15 | 4 min |
 | ML_sn92056106_18721128e1 | market_local | Alexander | 2026-12-07 01:15 | 4 min |
@@ -89,7 +88,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027352_18721121e1 | market_local | Alexander | 2026-12-07 01:14 | 6 min |
 | ML_sn85038115_18720528e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:14 | 6 min |
 | ML_sn82015486_18711228e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:14 | 6 min |
-| ML_sn83035083_18720530e1 | market_local | Alexander | 2026-12-07 01:08 | 11 min |
+| ML_sn83035083_18720530e1 | market_local | Alexander | 2026-12-07 01:08 | 12 min |
 | ML_sn85034457_18711228e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:07 | 13 min |
 | ML_sn84028385_18711227e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:07 | 13 min |
 | ML_sn84028193_18711125e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:07 | 13 min |
@@ -125,6 +124,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn84028821_18730828e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:19 | 4 min |  | 2 regions; reader 2 min; width 8; feeder; budget: this 5-hour window (meter 7% at start); general-purpose worker (scan-worker type unavai... |
 | ML_sn86079037_18711227e1 | market_local | Alexander | 2026-12-07 01:19 | 4 min |  | 2 regions; reader 3 min; width 4; feeder; budget: as much as I can spare (window + hourly scheduled runs); Opus 5.5 coordinator; workers ... |
 | ML_sn85034457_18730828e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:19 | 4 min |  | 2 regions; reader 2 min; width 8; feeder; budget: this 5-hour window (meter 7% at start); general-purpose worker (scan-worker type unavai... |
 | ML_sn83035174_18711227e1 | market_local | Alexander | 2026-12-07 01:18 | 3 min |  | 1 regions; reader 2 min; width 4; feeder; budget: as much as I can spare (window + hourly scheduled runs); Opus 5.5 coordinator; workers ... |
@@ -149,7 +149,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn82016419_18720531e1 | market_local | Alexander | 2026-12-07 01:13 | 5 min |  | 4 regions; reader 3 min; width 4; feeder; budget: as much as I can spare (window + hourly scheduled runs); session model Opus 5.5; worker... |
 | ML_sn84027101_18711129e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:12 | 5 min |  | 0 regions: nothing to read (prelocate_batch); budget until queue empty or usage low; no schedules; GPT-6.1 Sol medium Codex workers; usag... |
 | ML_sn87076843_18720531e1 | market_local | Alexander | 2026-12-07 01:11 | 3 min |  | 2 regions; reader 2 min; width 4; feeder; budget: as much as I can spare (window + hourly scheduled runs); session model Opus 5.5; worker... |
-| ML_sn84027329_18720530e1 | market_local | Alexander | 2026-12-07 01:11 | 3 min |  | 6 regions; reader 2 min; width 4; feeder; budget: as much as I can spare (window + hourly scheduled runs); session model Opus 5.5; worker... |
 
 ## Recently released (latest 10)
 
