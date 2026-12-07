@@ -1,0 +1,71 @@
+{
+ "issue": "ML_2010270509_19211124e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "box": [
+     0.766,
+     0.009,
+     0.926,
+     0.133
+    ],
+    "ocr_hint": "per case, case count, $14.60 to $16.60;\nPer dozen, select, 60c to 62c; No. 1,\n47 to 50c; No. 2, 35 to 40c. Live poul poultry: -\ntry: poultry: Springs, 14 to 16c",
+    "distant_cities": [
+     "liverpool"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "issue": "ML_sn87076601_19201231e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 7
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "box": [
+     0.45,
+     0.358,
+     0.976,
+     0.957
+    ],
+    "ocr_hint": "CHICAGO GRAIN OPENING.\nChicago, Dec. 31.\u2014Wheat opened\nWheat\u2014Dec. 1.71*; Meh. 1.66 K\nCorn\u2014Dec. 701 69; '.May 74%\nOats\u2014May 49449*; July 48 \u2018\nLard\u2014 Jan. 12.30; May",
+    "distant_cities": [
+     "chicago",
+     "toledo"
+    ]
+   }
+  ]
+ }
+}
