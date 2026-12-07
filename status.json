@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T04:07:52.574921+00:00",
+ "generated": "2026-12-07T04:07:58.042578+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 287867,
+   "ready": 287874,
    "held": 0,
    "pilot": 0,
-   "claimed": 87,
+   "claimed": 80,
    "stale": 0,
    "done": 502
   },
@@ -84,17 +84,15 @@
   "papers_with_local": 63
  },
  "activity": {
-  "generated": "2026-12-07T04:07:54.093257+00:00",
+  "generated": "2026-12-07T04:07:59.556584+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Lea",
     "status": "working",
-    "open": 7,
-    "open_by_type": {
-     "market_local": 7
-    },
-    "oldest_claim": "2026-12-07T03:45:42.561851+00:00",
+    "open": 0,
+    "open_by_type": {},
+    "oldest_claim": "",
     "last": "2026-12-07T04:07:51.121053+00:00",
     "done_1h": 2,
     "done_24h": 3,
@@ -758,7 +756,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -947,7 +945,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 30,
+    "issues_complete": 38,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1025,7 +1023,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1140,7 +1138,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 93,
+    "issues_complete": 85,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1216,7 +1214,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1414,7 +1412,7 @@
    "done": 3,
    "items": 1,
    "last": "2026-12-07T04:07:51.121053+00:00",
-   "open": 7,
+   "open": 0,
    "by_type": {
     "market_local": {
      "tasks": 3,
@@ -2307,55 +2305,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn83035083_18781226e1",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-07T03:45:42.561851+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84028194_18730531e1",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-07T03:45:42.566936+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84028271_18790529e1",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-07T03:45:42.568583+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84028271_18790828e1",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-07T03:45:42.570244+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84028490_18781226e1_R",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-07T03:45:42.571872+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85026421_18851231e1",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-07T03:45:42.573492+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85038088_18790828e1",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-07T03:45:42.575139+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_2010270509_18860826e1",
    "type": "market_local",
    "who": "Ame",
@@ -3120,6 +3069,48 @@
  ],
  "released": [
   {
+   "at": "2026-12-07T04:07:56.655993+00:00",
+   "task_id": "ML_sn85038088_18790828e1",
+   "who": "Lea",
+   "why": "feeder stopped before reading"
+  },
+  {
+   "at": "2026-12-07T04:07:56.655784+00:00",
+   "task_id": "ML_sn85026421_18851231e1",
+   "who": "Lea",
+   "why": "feeder stopped before reading"
+  },
+  {
+   "at": "2026-12-07T04:07:56.655576+00:00",
+   "task_id": "ML_sn84028490_18781226e1_R",
+   "who": "Lea",
+   "why": "feeder stopped before reading"
+  },
+  {
+   "at": "2026-12-07T04:07:56.655372+00:00",
+   "task_id": "ML_sn84028271_18790828e1",
+   "who": "Lea",
+   "why": "feeder stopped before reading"
+  },
+  {
+   "at": "2026-12-07T04:07:56.655174+00:00",
+   "task_id": "ML_sn84028271_18790529e1",
+   "who": "Lea",
+   "why": "feeder stopped before reading"
+  },
+  {
+   "at": "2026-12-07T04:07:56.654925+00:00",
+   "task_id": "ML_sn84028194_18730531e1",
+   "who": "Lea",
+   "why": "feeder stopped before reading"
+  },
+  {
+   "at": "2026-12-07T04:07:56.654643+00:00",
+   "task_id": "ML_sn83035083_18781226e1",
+   "who": "Lea",
+   "why": "feeder stopped before reading"
+  },
+  {
    "at": "2026-12-07T04:07:45.376179+00:00",
    "task_id": "ML_sn83040340_18851225e1",
    "who": "Lea",
@@ -3136,48 +3127,6 @@
    "task_id": "ML_sn84027670_18851231e1",
    "who": "Alexander",
    "why": "not read: loc.gov returned 503 for every page overview (no OCR pages); needs re-reading"
-  },
-  {
-   "at": "2026-12-07T04:05:21.625830+00:00",
-   "task_id": "ML_sn87076843_18830718e1",
-   "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
-   "why": "feeder stopped before reading"
-  },
-  {
-   "at": "2026-12-07T04:05:21.625690+00:00",
-   "task_id": "ML_sn85038180_18851231e1",
-   "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
-   "why": "feeder stopped before reading"
-  },
-  {
-   "at": "2026-12-07T04:05:21.625534+00:00",
-   "task_id": "ML_sn83040340_18751127e1",
-   "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
-   "why": "feeder stopped before reading"
-  },
-  {
-   "at": "2026-12-07T04:05:13.108525+00:00",
-   "task_id": "ML_sn83040340_18861125e1",
-   "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
-   "why": "prelocate failed"
-  },
-  {
-   "at": "2026-12-07T04:05:08.811372+00:00",
-   "task_id": "ML_sn84029838_18860826e1",
-   "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
-   "why": "prelocate failed"
-  },
-  {
-   "at": "2026-12-07T04:05:04.209399+00:00",
-   "task_id": "ML_sn82015485_18851226e1",
-   "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
-   "why": "prelocate failed"
-  },
-  {
-   "at": "2026-12-07T04:04:59.525703+00:00",
-   "task_id": "ML_sn82015080_18861124e1",
-   "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
-   "why": "prelocate failed"
   }
  ]
 }
