@@ -10,7 +10,7 @@ Generated 2026-12-07 20:20 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 283815 | 0 | 0 | 182 | 0 | 5123 |
+| market_local | 283805 | 0 | 0 | 192 | 0 | 5123 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,14 +19,14 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 24 | 434 | 6207 | 0 min ago | 14% | 47% | 2026-12-09 17:00 | 1 min ago |
 | Nathan Nguyen | 2026-12-07 17:34 |  | 2 | 256 | 5631 | 0 min ago | 29% | 30% | 2026-12-09 18:00 | 0 min ago |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 14 | 434 | 6207 | 1 min ago | 14% | 47% | 2026-12-09 17:00 | 1 min ago |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:18 |  | 5 | 11 | 271 | 1 min ago |  |  |  |  |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 9 | 27 | 719 | 4 min ago |  |  |  | 4 min ago |
 | Krutarth | 2026-12-07 18:32 |  | 57 | 342 | 7385 | 6 min ago |  |  |  |  |
-| term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 99 min ago |  |  |  |  |
+| term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 100 min ago |  |  |  |  |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 23 | 2938 | 38916 | 2.3 h ago |  | 15% | 2026-12-14 02:01 | 2.3 h ago |
-| Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 3.1 h ago |  |  |  |  |
+| Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 3.2 h ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 5.6 h ago |  | 20% | 2026-12-12 09:58 | 5.6 h ago |
 | Lea | 2026-12-07 08:16 |  | 12 | 344 | 2875 | 6.4 h ago | 5% | 1% | 2026-12-12 05:00 | 17.2 h ago |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 40 | 100 | 13256 | 7.4 h ago | 3% | 85% | 2026-12-07 11:00 | 13.9 h ago |
@@ -63,6 +63,16 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| ML_sn84027329_18740917e1 | market_local | Alexander | 2026-12-07 20:20 | 0 min |
+| ML_sn85038158_18740827e1 | market_local | Alexander | 2026-12-07 20:20 | 0 min |
+| ML_sn85026421_18740827e1 | market_local | Alexander | 2026-12-07 20:20 | 0 min |
+| ML_sn84027691_18740820e1 | market_local | Alexander | 2026-12-07 20:20 | 0 min |
+| ML_sn84022835_18740815e1 | market_local | Alexander | 2026-12-07 20:20 | 0 min |
+| ML_sn84028821_18740813e1 | market_local | Alexander | 2026-12-07 20:20 | 0 min |
+| ML_sn82016419_18740731e1 | market_local | Alexander | 2026-12-07 20:20 | 0 min |
+| ML_sn84027398_18740611e1 | market_local | Alexander | 2026-12-07 20:20 | 0 min |
+| ML_sn85038115_18740519e1_R | market_local | Alexander | 2026-12-07 20:20 | 0 min |
+| ML_sn84027398_18740423e1_R | market_local | Alexander | 2026-12-07 20:20 | 0 min |
 | ML_sn85032573_18740827e1 | market_local | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:19 | 1 min |
 | ML_sn85038121_18740820e1 | market_local | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:19 | 1 min |
 | ML_sn85026241_18740723e1 | market_local | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:19 | 1 min |
@@ -143,10 +153,10 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85034457_18731127e1 | market_local | Alexander | 2026-12-07 19:34 | 46 min |
 | ML_sn85038180_18731113e1 | market_local | Alexander | 2026-12-07 19:34 | 46 min |
 | ML_sn84038485_18731113e1 | market_local | Alexander | 2026-12-07 19:34 | 46 min |
-| ML_sn84027691_18731023e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 89 min |
-| ML_sn85038222_18730911e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 89 min |
-| ML_sn85026421_18730522e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 89 min |
-| ML_sn85034457_18700728e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 89 min |
+| ML_sn84027691_18731023e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 90 min |
+| ML_sn85038222_18730911e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 90 min |
+| ML_sn85026421_18730522e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 90 min |
+| ML_sn85034457_18700728e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 90 min |
 | ML_sn85026241_18730925e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:31 | 110 min |
 | ML_sn84038485_18730828e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:31 | 110 min |
 | ML_sn85025948_18730814e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:31 | 110 min |
