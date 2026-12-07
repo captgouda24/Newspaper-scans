@@ -1,0 +1,71 @@
+{
+ "issue": "ML_sn86061214_18991128e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 3
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "box": [
+     0.682,
+     0.195,
+     0.893,
+     0.672
+    ],
+    "ocr_hint": "Chicago, Xov. 27.\u2014Cattle, 11,000\ngood to choice strong, 10c higher oth others -\ners others steady beeves, 4.00@7.00 cows,\n3.00(a4.25 Texas steers, 3.25@4.00\nsto",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}

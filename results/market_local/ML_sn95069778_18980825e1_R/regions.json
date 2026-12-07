@@ -1,0 +1,73 @@
+{
+ "issue": "ML_sn95069778_18980825e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.486,
+     0.623,
+     0.642,
+     0.964
+    ],
+    "ocr_hint": "to 500 wheat No 2 red G9c to 70c\ncorn No 2 31c to 32c oats No 2 20c\nto 21c rye No 2 43c to 45c butter\nchoice creamery 17e to 10c eggs fresh\n12c to 13c potatoes ",
+    "distant_cities": [
+     "chicago",
+     "cincinnati",
+     "st louis"
+    ]
+   }
+  ]
+ }
+}
