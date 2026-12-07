@@ -10,4 +10,4 @@ Claude (Opus 5.5) is the reference and isn't listed.
 
 | Model and setting | Status | Tested by | Date | ads_page test (recall; ads; prices reproduced) | Calibration scores | Usage for the test | Owner's note |
 |---|---|---|---|---|---|---|---|
-| GPT-6.2 Astra, ultra | testing | Santiago | 2026-12-06 | pending | pending | budget: until queue empty or usage low; no schedules | Codex subagents authorized by collaborator; no real tasks until clearance |
+| GPT-6.2 Astra, ultra | tested, awaiting owner | Santiago | 2026-12-06 | recall 36/38 (95%); 54 ads vs 44; prices 35/36 (97%) | Dun FAIL: recall 100%; names 99.29%; trade 99.64%; capital 100%; credit 100%; towns 94.42% (requires 97%) | tokens/meter unavailable; duration in report; no schedules | User confirmed Codex clearance; stopped on Dun calibration failure. No tesseract; LoC OCR town fallback. Report: model_tests/gpt-6.2-astra-ultra-santiago-20261206/REPORT.md |
