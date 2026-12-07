@@ -10,7 +10,7 @@ Generated 2026-12-07 02:30 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2045901 | 0 | 0 | 116 | 0 | 372 |
+| market_local | 2045901 | 0 | 0 | 115 | 0 | 373 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,9 +19,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 52 | 115 | 6895 | 0 min ago |  | 88% | 2026-12-11 14:00 | 48 min ago |
-| Claude (owner session, compact test) |  |  | 12 | 8 | 57 | 0 min ago |  |  |  |  |
-| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 38 | 32 | 255 | 8 min ago |  | 6% | 2026-12-12 09:58 | 8 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 51 | 116 | 6960 | 0 min ago |  | 88% | 2026-12-11 14:00 | 48 min ago |
+| Claude (owner session, compact test) |  |  | 12 | 8 | 57 | 1 min ago |  |  |  |  |
+| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 38 | 32 | 255 | 9 min ago |  | 6% | 2026-12-12 09:58 | 9 min ago |
 | Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 0 | 108 | 26156 | 37 min ago | 57% | 60% | 2026-12-08 19:00 | 37 min ago |
 | AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 46 min ago | 77% | 24% | 2026-12-10 01:00 | 46 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 14 | 41 | 984 | 67 min ago | 9% | 15% | 2026-12-09 17:00 | 67 min ago |
@@ -97,7 +97,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn2003060105_18811125e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 02:17 | 13 min |
 | ML_sn84020109_18801230e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 02:17 | 13 min |
 | ML_sn85038115_18810531e1 | market_local | Claude (owner session) | 2026-12-07 02:15 | 15 min |
-| ML_sn82016419_18801231e1 | market_local | Claude (owner session) | 2026-12-07 02:15 | 15 min |
 | ML_sn82016419_18810609e1 | market_local | Claude (owner session, compact test) | 2026-12-07 02:15 | 15 min |
 | ML_sn82016419_18810527e1 | market_local | Claude (owner session, compact test) | 2026-12-07 02:15 | 15 min |
 | ML_sn85067188_18801120e1 | market_local | Claude (owner session) | 2026-12-07 02:10 | 20 min |
@@ -187,6 +186,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn82016419_18801231e1 | market_local | Claude (owner session) | 2026-12-07 02:30 | 15 min |  | 1 regions; reader 2 min; width 24; feeder; lanes.py claude x24 |
 | ML_sn84027329_18811124e1 | market_local | Claude (owner session) | 2026-12-07 02:30 | 15 min |  | 1 regions; reader 2 min; width 24; feeder; lanes.py claude x24 |
 | ML_sn84027329_18801230e1 | market_local | Claude (owner session) | 2026-12-07 02:30 | 19 min |  | 1 regions; reader 2 min; width 24; feeder; lanes.py claude x24 |
 | ML_sn2003060105_18810826e1 | market_local | Claude (owner session) | 2026-12-07 02:30 | 15 min |  | 2 regions; reader 2 min; width 24; feeder; lanes.py claude x24 |
@@ -211,7 +211,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84022835_18801125e1 | market_local | Claude (owner session, compact test) | 2026-12-07 02:27 | 13 min |  | 0 regions: nothing to read (feeder); lanes.py claude x2 |
 | ML_sn82015484_18830531e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 02:22 | 3 min |  | 0 regions: nothing to read (feeder); lanes.py codex x5 |
 | ML_sn85032573_18830412e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 02:22 | 3 min |  | 0 regions: nothing to read (feeder); lanes.py codex x5 |
-| ML_sn88077272_18830407e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 02:22 | 3 min |  | 0 regions: nothing to read (feeder); lanes.py codex x5 |
 
 ## Recently released (latest 10)
 
