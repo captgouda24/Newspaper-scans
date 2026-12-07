@@ -10,7 +10,7 @@ Generated 2026-12-07 08:14 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 287672 | 0 | 0 | 63 | 0 | 801 |
+| market_local | 287673 | 0 | 0 | 62 | 0 | 801 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -20,11 +20,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 14 | 111 | 1307 | 0 min ago |  | 11% | 2026-12-12 09:58 | 26 min ago |
-| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 22 | 84 | 437 | 3 min ago |  | 2% | 2026-12-14 02:01 | 3 min ago |
+| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 22 | 84 | 437 | 4 min ago |  | 2% | 2026-12-14 02:01 | 4 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 5 | 111 | 1901 | 5 min ago | 82% | 28% | 2026-12-09 17:00 | 23 min ago |
 | Lea | 2026-12-07 04:08 |  | 0 | 96 | 743 | 12 min ago | 5% | 1% | 2026-12-12 05:00 | 5.1 h ago |
 | Lorenzo Ruffino | 2026-12-07 07:48 | dun_refbook_pages: pass | 11 | 39 | 12626 | 19 min ago | 3% | 85% | 2026-12-07 11:00 | 111 min ago |
-| Krutarth | 2026-12-07 07:53 |  | 8 | 3 | 328 | 20 min ago |  |  |  |  |
+| Krutarth | 2026-12-07 07:53 |  | 7 | 3 | 328 | 20 min ago |  |  |  |  |
 | Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 05:50 |  | 0 | 0 | 0 | 2.4 h ago |  |  |  |  |
 | Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 4.5 h ago | 66% | 61% | 2026-12-08 19:00 | 4.5 h ago |
 | Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 4.7 h ago |  | 88% | 2026-12-11 14:00 | 6.5 h ago |
@@ -86,7 +86,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn88077697_18720208e1_R | market_local | Krutarth | 2026-12-07 07:54 | 20 min |
 | ML_sn85029302_18891130e1_R | market_local | Krutarth | 2026-12-07 07:54 | 20 min |
 | ML_sn84029385_18880426e1_R | market_local | Krutarth | 2026-12-07 07:54 | 20 min |
-| ML_sn83040198_18871124e1_R | market_local | Krutarth | 2026-12-07 07:54 | 20 min |
 | ML_2010270510_18901129e1 | market_local | Lorenzo Ruffino | 2026-12-07 07:49 | 25 min |
 | ML_sn94056415_18881130e1_R | market_local | Lorenzo Ruffino | 2026-12-07 07:49 | 25 min |
 | ML_sn85032490_18880830e1_R | market_local | Lorenzo Ruffino | 2026-12-07 07:49 | 25 min |
@@ -167,6 +166,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 08:14 | ML_sn83040198_18871124e1_R | Krutarth | user stopped the run; feeder interrupted before reading; released unread |
 | 2026-12-07 08:14 | ML_2019270503_18901126e1 | Krutarth | user stopped the run; feeder interrupted before reading; released unread |
 | 2026-12-07 08:14 | ML_2018270201_18890829e1_R | Krutarth | user stopped the run; feeder interrupted before reading; released unread |
 | 2026-12-07 08:03 | ML_sn85032490_18900312e1 | Lea | feeder stopped before reading |
@@ -176,4 +176,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 08:03 | ML_sn85029302_18891221e1 | Lea | feeder stopped before reading |
 | 2026-12-07 08:03 | ML_2017270208_18890828e1 | Lea | feeder stopped before reading |
 | 2026-12-07 08:03 | ML_sn82015485_18870827e1_R | Lea | feeder stopped before reading |
-| 2026-12-07 07:53 | ML_2010270510_18890831e1_R | Krutarth | claimed by hand by mistake before reading the new rules; released so the feeder can hand it out |
