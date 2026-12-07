@@ -11,6 +11,13 @@ You can't start Claude subagents, so don't use `feeder.py run`/`next` or any ste
    - **Gemini CLI:** `gemini --yolo --include-directories ~/.newspaper-queue`.
    - Check `--help` if a flag has changed.
 
+## Fastest: 40 readers at once (Codex), from a terminal
+Codex has no subagents, but many Codex processes can run side by side. From the repository folder, in a normal terminal (not inside Codex):
+```
+python3 scripts/lanes.py --who "Your Name (GPT-6.1 Sol, medium)" --engine codex --lanes 40
+```
+It starts one feeder and 40 headless `codex exec` readers, each reading issue after issue and restarting fresh every 6 issues. It pauses when your Codex usage limit is reached and goes on after the reset. Add `--until 07:30` to stop at a time; Ctrl-C stops it and releases unread issues. Logs are in `work/lanes/`. If Codex rejects a flag, pass your own sandbox flags with `--codex-args "..."` and tell the project owner. The solo loop below is for working inside one Codex chat.
+
 ## Usage is recorded automatically (Codex)
 The queue reads Codex's own session log (`~/.codex/sessions/`) for the tokens each issue took and your plan's usage meters (5-hour and weekly), and records them with each task. Pass `--tokens 0` to `finish`; don't guess. If `CODEX_HOME` is set elsewhere, that folder is used. Keep the default sandbox's read access to it. Gemini usage isn't read yet: write the usage shown by `/stats` into `--notes` every 10 issues.
 

@@ -36,6 +36,12 @@ The old all-markets type (`market_tables`, wire-service markets included) is hel
 7. If you have to stop partway through a task, run `python3 scripts/queue.py release --who "<name>" --id <task_id> --notes "<why>"` so someone else can pick it up. Never leave a task claimed and abandoned. A claim older than 48 hours is reopened automatically, but releasing is faster.
 
 ## Keep it running while you're away (overnight, weekends)
+**Fastest: many readers at once, on your own computer.** From the repository folder, in a terminal:
+```
+python3 scripts/lanes.py --who "Your Name" --engine claude --lanes 20
+```
+This runs 20 headless Claude readers side by side, fed by one feeder, with no permission prompts. It pauses at the usage limit and goes on after the reset. Add `--until 07:30` to stop at a time. One machine can supply about 15 issues a minute (the Library of Congress limit), which keeps about 20-30 Claude readers busy.
+
 **Easiest: the overnight runner on your own computer.** In a terminal, from the repository folder, after installing Claude Code and logging in once:
 ```
 python3 scripts/overnight.py --who "Your Name" --until 07:30
