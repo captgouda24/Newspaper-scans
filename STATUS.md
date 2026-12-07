@@ -22,7 +22,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 17 | 2619 | 32419 | 0 min ago |  | 13% | 2026-12-14 02:01 | 0 min ago |
 | Krutarth | 2026-12-07 17:32 |  | 17 | 16 | 652 | 1 min ago |  |  |  |  |
 | Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 23 min ago |  |  |  |  |
-| Nathan Nguyen | 2026-12-07 16:34 |  | 0 | 147 | 5549 | 42 min ago | 7% | 27% | 2026-12-09 18:00 | 42 min ago |
+| Nathan Nguyen | 2026-12-07 17:34 |  | 0 | 147 | 5549 | 42 min ago | 7% | 27% | 2026-12-09 18:00 | 42 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 56 | 262 | 3583 | 51 min ago | 6% | 40% | 2026-12-09 17:00 | 51 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 2.8 h ago |  | 20% | 2026-12-12 09:58 | 2.8 h ago |
 | Lea | 2026-12-07 08:16 |  | 12 | 344 | 2875 | 3.6 h ago | 5% | 1% | 2026-12-12 05:00 | 14.5 h ago |
