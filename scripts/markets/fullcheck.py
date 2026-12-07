@@ -109,8 +109,10 @@ def cmd_params(a):
 PROMPT = """Check one newspaper issue COMPLETELY for market reports. Do not use OCR text; look at the images.
 
 Issue {issue}: {paper}, {date} ({weekday}), {n_pages} pages. Params: {params}. Work dir: {wd}.
-1. Fetch every page: `python3 -I {root}/scripts/ads/fetch_page_tiles.py {params} {wd}/pages` (rate-limited; one
-   folder per page with overview.jpg and tile_r<R>c<C>.jpg at native resolution, plus tiles.json).
+1. The pages are normally fetched already in {wd}/pages (one folder per page with overview.jpg and
+   tile_r<R>c<C>.jpg at native resolution, plus tiles.json). If a page folder is missing or has no tiles, fetch:
+   `python3 -I {root}/scripts/ads/fetch_page_tiles.py {params} {wd}/pages` (rate-limited, run it in the foreground).
+   If a fetch fails, say so in "notes"; never guess a page's content.
 2. For EVERY page: open overview.jpg, then EVERY tile of that page (several in one turn). Do not skip a page or a tile
    because the overview looks like ads or news: market reports are often small items in a column, under headings
    like "Local Markets", "Home Markets", "<Town> Markets", "Corrected weekly by ...", "Produce", "Prices paid",
