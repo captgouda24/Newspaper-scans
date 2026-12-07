@@ -66,6 +66,7 @@ a{color:var(--go)}
 <div class="band">
   <h1 id="title">Who is working now</h1>
   <p class="sub" id="sub">Loading the shared work queue&hellip;</p>
+  <div class="goal" id="goal"><div class="k">Loading progress&hellip;</div></div>
   <h2>Collaborators</h2>
   <p class="sub">Everyone in the queue, plus anyone in your contact list who hasn't started. Most inactive first, so you know whom to nudge. Contact details stay in this browser only (see below); they are never uploaded.</p>
   <div class="chips" id="chips"></div>
@@ -76,7 +77,6 @@ a{color:var(--go)}
     <button type="button" id="cadd">Add person</button><button type="button" id="cexp">Export CSV</button><label class="btn"><input type="file" id="cimp" accept=".csv,text/csv" hidden>Import CSV</label><span id="cmsg" class="sub" style="font-size:13px"></span>
   </details>
 
-  <div class="goal" id="goal"><div class="k">Loading progress&hellip;</div></div>
   <h2>Running now</h2>
   <p class="sub" id="runsum"></p>
   <div class="scroll"><table class="stack" id="run"><thead><tr><th>Who</th><th>Status</th><th>Holding</th><th title="Tasks finished in the last hour">Last hour</th><th title="Tasks finished in the last 24 hours">Last 24 h</th><th title="Hours their tasks were being worked in the last 7 days (claim to finish, joined across gaps under 15 minutes)">Session hours (7 d)</th><th title="Tasks finished per session hour, last 7 days">Tasks per hour</th><th>Last activity</th></tr></thead><tbody></tbody></table></div>
