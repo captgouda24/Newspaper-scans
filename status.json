@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T20:57:10.717301+00:00",
+ "generated": "2026-12-07T20:57:32.802689+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 283636,
+   "ready": 283637,
    "held": 0,
    "pilot": 0,
-   "claimed": 183,
+   "claimed": 182,
    "stale": 0,
    "done": 5309
   },
@@ -84,15 +84,15 @@
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-07T20:57:12.075071+00:00",
+  "generated": "2026-12-07T20:57:34.086136+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Alexander",
     "status": "working",
-    "open": 24,
+    "open": 23,
     "open_by_type": {
-     "market_local": 24
+     "market_local": 23
     },
     "oldest_claim": "2026-12-07T19:34:55.210638+00:00",
     "last": "2026-12-07T20:57:09.524933+00:00",
@@ -109,7 +109,7 @@
     "open_by_type": {},
     "oldest_claim": "",
     "last": "2026-12-07T20:50:25.657820+00:00",
-    "done_1h": 77,
+    "done_1h": 75,
     "done_24h": 200,
     "done_7d": 300,
     "hours_7d": 8.13,
@@ -590,6 +590,24 @@
    }
   ],
   "types": {
+   "market_local": {
+    "done_1h": 320,
+    "done_24h": 5309,
+    "done_7d": 5309,
+    "hours_7d": 70.73,
+    "people_7d": 17,
+    "items_7d": 70692,
+    "tokens_7d": 13095754,
+    "week_pct": 104.0,
+    "week_pct_tasks": 4259,
+    "per_person_hour": 75.1,
+    "left": 141093,
+    "left_note": "sample left plus expected reads after the screen; 228 of 503 fully sampled paper-decades print local markets",
+    "person_hours_left": 1880,
+    "week_pct_per_task": 0.024,
+    "weekly_allowances_left": 34.5,
+    "tokens_per_task": 2467
+   },
    "dun_refbook_pages": {
     "done_1h": 0,
     "done_24h": 0,
@@ -607,24 +625,6 @@
     "week_pct_per_task": 0.889,
     "weekly_allowances_left": 146.5,
     "tokens_per_task": 250110
-   },
-   "market_local": {
-    "done_1h": 322,
-    "done_24h": 5309,
-    "done_7d": 5309,
-    "hours_7d": 70.73,
-    "people_7d": 17,
-    "items_7d": 70692,
-    "tokens_7d": 13095754,
-    "week_pct": 104.0,
-    "week_pct_tasks": 4259,
-    "per_person_hour": 75.1,
-    "left": 141093,
-    "left_note": "sample left plus expected reads after the screen; 228 of 503 fully sampled paper-decades print local markets",
-    "person_hours_left": 1880,
-    "week_pct_per_task": 0.024,
-    "weekly_allowances_left": 34.5,
-    "tokens_per_task": 2467
    },
    "ads_page": {
     "done_1h": 0,
@@ -700,7 +700,7 @@
    }
   },
   "working_now": 4,
-  "done_1h": 322,
+  "done_1h": 320,
   "done_24h": 5320,
   "hours_24h": 71.1
  },
@@ -816,7 +816,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -966,7 +966,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1240,7 +1240,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1475,7 +1475,7 @@
    "done": 554,
    "items": 8369,
    "last": "2026-12-07T20:57:09.524933+00:00",
-   "open": 24,
+   "open": 23,
    "by_type": {
     "market_local": {
      "tasks": 554,
@@ -1507,7 +1507,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 26,
+    "issues_complete": 35,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1542,7 +1542,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 94,
+    "issues_complete": 84,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -2234,13 +2234,6 @@
    "type": "market_local",
    "who": "Lorenzo Ruffino",
    "claimed_at": "2026-12-07T12:49:42.993699+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn82016419_18741120e1_R",
-   "type": "market_local",
-   "who": "Alexander",
-   "claimed_at": "2026-12-07T20:52:48.609048+00:00",
    "stale": false
   },
   {
@@ -3974,6 +3967,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-07T20:57:31.827675+00:00",
+   "task_id": "ML_sn82016419_18741120e1_R",
+   "who": "Alexander",
+   "why": "unattended run: reader's issue.json was written (no market report, store ads only) but its finish command was blocked by the subagent's permission check; released rather than submitted on the subagent's behalf"
+  },
+  {
    "at": "2026-12-07T18:33:48.676160+00:00",
    "task_id": "ML_sn96077142_19221108e1_R",
    "who": "Krutarth",
@@ -4024,12 +4023,6 @@
   {
    "at": "2026-12-07T18:32:52.902688+00:00",
    "task_id": "ML_sn83035083_18720711e1_R",
-   "who": "Krutarth",
-   "why": "reader process stopped when the session went idle; released unread"
-  },
-  {
-   "at": "2026-12-07T18:32:46.432221+00:00",
-   "task_id": "ML_sn83035083_18720321e1_R",
    "who": "Krutarth",
    "why": "reader process stopped when the session went idle; released unread"
   }
