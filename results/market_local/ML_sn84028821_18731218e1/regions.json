@@ -1,0 +1,71 @@
+{
+ "issue": "ML_sn84028821_18731218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028821_18731218_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.438,
+    0.548,
+    0.564,
+    0.702
+   ],
+   "ocr_hint": "OATS, ftbush. 35\nCLOVER SEED. bush, 4 50\nTIMOTHY SEED, \" - Z,MI\n,AX SEED, - 1 50\nWHITH BEANS, \" 1 60\nOTATOES. \" 95\nHAY. ton. - - . - 13 00\nEIM3S, V dot, - 95\nBI",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.439,
+     0.729,
+     0.564,
+     1
+    ],
+    "ocr_hint": "Cleveland Market.\nCLEVELAND, Dec. 16, 1873.\nlocb White XXX I as\nRVB FLOI R 5 25 a5 75\nWheat White 1 SO\nCOKH 4c\nTS 4Sc\nSmoked Meats Hams 11c Dried Peaches Peeled",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
