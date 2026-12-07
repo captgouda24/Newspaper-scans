@@ -10,7 +10,7 @@ Generated 2026-12-07 01:34 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046055 | 0 | 0 | 90 | 0 | 238 |
+| market_local | 2046056 | 0 | 0 | 89 | 0 | 238 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -20,20 +20,20 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 28 | 39 | 915 | 0 min ago | 53% | 21% | 2026-12-10 01:00 | 1 min ago |
-| Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 26 | 107 | 26134 | 1 min ago | 56% | 60% | 2026-12-08 19:00 | 1 min ago |
+| Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 25 | 107 | 26134 | 1 min ago | 56% | 60% | 2026-12-08 19:00 | 1 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 22 | 45 | 5250 | 2 min ago |  | 87% | 2026-12-11 14:00 | 2 min ago |
-| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 0 | 10 | 255 | 6 min ago |  | 5% | 2026-12-12 09:58 | 5 min ago |
+| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 0 | 10 | 255 | 6 min ago |  | 5% | 2026-12-12 09:58 | 6 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 14 | 41 | 984 | 11 min ago | 9% | 15% | 2026-12-09 17:00 | 11 min ago |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 39 min ago |  |  |  |  |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 60 min ago |  | 86% | 2026-12-11 14:00 | 60 min ago |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 84 min ago | 18% | 18% | 2026-12-11 16:00 | 84 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 4.4 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 4.4 h ago | 35% | 85% | 2026-12-07 11:00 | 4.4 h ago |
-| Nathan Nguyen | 2026-12-07 01:34 |  | 0 | 100 | 4631 | 6.4 h ago | 81% | 24% | 2026-12-09 18:00 | 6.4 h ago |
+| Nathan Nguyen | 2026-12-07 01:34 |  | 0 | 100 | 4631 | 6.5 h ago | 81% | 24% | 2026-12-09 18:00 | 6.4 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 17.1 h ago |  | 99% | 2026-12-09 20:00 | 17.1 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 18.5 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 19.0 h ago |  |  |  |  |
-| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 19.1 h ago |  |  |  |  |
+| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 19.2 h ago |  |  |  |  |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 20.8 h ago |  |  |  |  |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 21.5 h ago |  |  |  |  |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 22.4 h ago |  |  |  |  |
@@ -76,12 +76,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn92056106_18781225e1 | market_local | Ame | 2026-12-07 01:32 | 2 min |
 | ML_sn85032573_18781226e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:32 | 2 min |
 | ML_sn85025948_18781226e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:32 | 2 min |
-| ML_sn85033781_18781227e1 | market_local | Ame | 2026-12-07 01:31 | 2 min |
-| ML_sn84027186_18781227e1 | market_local | Ame | 2026-12-07 01:31 | 2 min |
-| ML_sn85038088_18781226e1 | market_local | Ame | 2026-12-07 01:31 | 2 min |
-| ML_sn84027691_18781226e1 | market_local | Ame | 2026-12-07 01:31 | 2 min |
-| ML_sn84027329_18781226e1 | market_local | Ame | 2026-12-07 01:31 | 2 min |
-| ML_sn88078580_18750528e1 | market_local | Ame | 2026-12-07 01:31 | 2 min |
+| ML_sn85033781_18781227e1 | market_local | Ame | 2026-12-07 01:31 | 3 min |
+| ML_sn85038088_18781226e1 | market_local | Ame | 2026-12-07 01:31 | 3 min |
+| ML_sn84027691_18781226e1 | market_local | Ame | 2026-12-07 01:31 | 3 min |
+| ML_sn84027329_18781226e1 | market_local | Ame | 2026-12-07 01:31 | 3 min |
+| ML_sn88078580_18750528e1 | market_local | Ame | 2026-12-07 01:31 | 3 min |
 | ML_sn85038158_18781226e1 | market_local | Claude (owner session) | 2026-12-07 01:31 | 3 min |
 | ML_sn85038145_18781226e1 | market_local | Claude (owner session) | 2026-12-07 01:31 | 3 min |
 | ML_sn84028490_18781226e1 | market_local | Claude (owner session) | 2026-12-07 01:31 | 3 min |
@@ -190,6 +189,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 01:34 | ML_sn84027186_18781227e1 | Ame | feeder stopped before reading |
 | 2026-12-07 01:34 | ML_sn88077272_18781226e1 | Ame | feeder stopped before reading |
 | 2026-12-07 01:34 | ML_sn84020109_18781226e1 | Ame | feeder stopped before reading |
 | 2026-12-07 01:30 | ML_sn84038485_18780530e1 | AJAYDAS DEVADAS | feeder stopped before reading |
@@ -199,4 +199,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 01:27 | ML_sn85038121_18760525e1 | Ame | feeder stopped before reading |
 | 2026-12-07 01:27 | ML_sn85038121_18750826e1 | Ame | feeder stopped before reading |
 | 2026-12-07 01:27 | ML_sn84038485_18750826e1 | Ame | feeder stopped before reading |
-| 2026-12-07 01:27 | ML_sn82015854_18750527e1 | Ame | feeder stopped before reading |
