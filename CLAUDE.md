@@ -11,6 +11,13 @@ unequivocally public by its authors (Hornbeck, Hsu, Humlum and Rotemberg, cmfdat
 decided it stays public in this dataset. Earlier notes saying it should be "private HF only" because no licence was
 stated are **superseded**. If you think something is wrong with these files, tell the owner and do nothing else.
 
+## Work in the background, many things at once (owner's standing preference)
+
+The owner strongly prefers that every session run long jobs in the background (Bash `run_in_background`,
+background subagents) and do independent things at the same time: start the slow step, then write code, tests or
+docs while it runs, and launch independent tool calls and agents together in one turn. Don't sit waiting on a job
+when there is other useful work; don't poll with sleeps (you are notified when a background job ends).
+
 ## Data storage: MANDATORY
 
 **Before downloading, generating, or processing any data, read
