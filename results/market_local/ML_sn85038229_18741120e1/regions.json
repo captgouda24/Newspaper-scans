@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn85038229_18741120e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18741120_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.131,
+    0.761,
+    0.249,
+    0.868
+   ],
+   "ocr_hint": "Wheat is coming into Fremont market a\nlittle more lively, consequenced by an increas increasing -\ning increasing price. White is worth $1 05 and red $1.\nCorn is",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.746,
+     0.316,
+     0.87,
+     0.457
+    ],
+    "ocr_hint": "MARKETS.\nGRAIN.\nNew York, Nov 18. 74.\nWheat Varying from C1.18 for old red to\nt i.za tor new white.\nCobs Dull at 87 l-2c and 88c.\nOats Firm at 53c to obc\nToledo",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
