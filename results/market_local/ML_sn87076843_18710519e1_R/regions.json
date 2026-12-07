@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn87076843_18710519e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18710519_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.253,
+    0.805,
+    0.381,
+    0.976
+   ],
+   "ocr_hint": "Wheats bit. 1 301 40 Flour ) bl.T 00(37\nCorn y 100 lbs 5c\ndo shelled.. .Somalia live\nlluckwhuut Flour (I Oil Clover Seed ar\" bu.\nPork V bbl ...2llffi'-'2\nHogs 0",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.586,
+     0.386,
+     0.726,
+     0.667
+    ],
+    "ocr_hint": "THE MARKETS. NEW YORK, May 12, 1871.\nBEST CATTLB Fair to Prime.118 .50 $14 60\nHlMiH Live 6 3 ffl 6 87\nSHEEP Wool 8.00 8 60\nCOTTON-Mlddllng 15 1BV4\nFIAKTK Extra ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
