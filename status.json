@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T12:46:07.601893+00:00",
+ "generated": "2026-12-07T12:46:16.898447+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 287142,
+   "ready": 287137,
    "held": 0,
    "pilot": 0,
-   "claimed": 72,
+   "claimed": 77,
    "stale": 0,
    "done": 1401
   },
@@ -84,9 +84,24 @@
   "papers_with_local": 105
  },
  "activity": {
-  "generated": "2026-12-07T12:46:08.398933+00:00",
+  "generated": "2026-12-07T12:46:17.809447+00:00",
   "active_min": 30,
   "people": [
+   {
+    "who": "Santiago (GPT-6.1 sol medium)",
+    "status": "working",
+    "open": 13,
+    "open_by_type": {
+     "market_local": 13
+    },
+    "oldest_claim": "2026-12-07T04:55:51.109355+00:00",
+    "last": "2026-12-07T12:46:15.830746+00:00",
+    "done_1h": 26,
+    "done_24h": 167,
+    "done_7d": 167,
+    "hours_7d": 11.4,
+    "per_hour_7d": 14.6
+   },
    {
     "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
     "status": "working",
@@ -101,21 +116,6 @@
     "done_7d": 490,
     "hours_7d": 9.28,
     "per_hour_7d": 52.8
-   },
-   {
-    "who": "Santiago (GPT-6.1 sol medium)",
-    "status": "working",
-    "open": 8,
-    "open_by_type": {
-     "market_local": 8
-    },
-    "oldest_claim": "2026-12-07T04:55:51.109355+00:00",
-    "last": "2026-12-07T12:45:57.320649+00:00",
-    "done_1h": 26,
-    "done_24h": 167,
-    "done_7d": 167,
-    "hours_7d": 11.4,
-    "per_hour_7d": 14.6
    },
    {
     "who": "Lorenzo Ruffino",
@@ -747,7 +747,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 2,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -806,8 +806,8 @@
    "calib": [],
    "done": 167,
    "items": 1711,
-   "last": "2026-12-07T12:45:57.320649+00:00",
-   "open": 8,
+   "last": "2026-12-07T12:46:15.830746+00:00",
+   "open": 13,
    "by_type": {
     "market_local": {
      "tasks": 167,
@@ -880,7 +880,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1182,7 +1182,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1375,7 +1375,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 87,
+    "issues_complete": 89,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1461,7 +1461,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -2171,10 +2171,24 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn94056415_18991230e1",
+   "type": "market_local",
+   "who": "Santiago (GPT-6.1 sol medium)",
+   "claimed_at": "2026-12-07T12:46:15.811810+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84027101_18991226e1",
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-07T12:34:06.229615+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87075213_18991229e1",
+   "type": "market_local",
+   "who": "Santiago (GPT-6.1 sol medium)",
+   "claimed_at": "2026-12-07T12:46:15.803483+00:00",
    "stale": false
   },
   {
@@ -2287,6 +2301,13 @@
    "type": "market_local",
    "who": "Lorenzo Ruffino",
    "claimed_at": "2026-12-07T07:49:30.949169+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn95069779_19000426e1",
+   "type": "market_local",
+   "who": "Santiago (GPT-6.1 sol medium)",
+   "claimed_at": "2026-12-07T12:46:15.830746+00:00",
    "stale": false
   },
   {
@@ -2451,6 +2472,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn84028490_18991229e1",
+   "type": "market_local",
+   "who": "Santiago (GPT-6.1 sol medium)",
+   "claimed_at": "2026-12-07T12:46:15.790120+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn95070060_18991228e1_R",
    "type": "market_local",
    "who": "Lorenzo Ruffino",
@@ -2469,6 +2497,13 @@
    "type": "market_local",
    "who": "Santiago (GPT-6.1 sol medium)",
    "claimed_at": "2026-12-07T12:43:25.660753+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85033781_19000315e1",
+   "type": "market_local",
+   "who": "Santiago (GPT-6.1 sol medium)",
+   "claimed_at": "2026-12-07T12:46:15.819654+00:00",
    "stale": false
   },
   {
