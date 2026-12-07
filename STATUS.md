@@ -10,7 +10,7 @@ Generated 2026-12-07 22:37 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 282866 | 0 | 0 | 184 | 0 | 6219 |
+| market_local | 282866 | 0 | 0 | 183 | 0 | 6220 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,8 +19,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 37 | 3699 | 51946 | 0 min ago |  | 19% | 2026-12-14 02:01 | 0 min ago |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 10 | 652 | 10960 | 0 min ago | 61% | 53% | 2026-12-09 17:00 | 0 min ago |
+| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 37 | 3699 | 51946 | 0 min ago |  | 19% | 2026-12-14 02:01 | 1 min ago |
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 9 | 653 | 11023 | 0 min ago | 61% | 53% | 2026-12-09 17:00 | 0 min ago |
 | Lea | 2026-12-07 21:41 |  | 20 | 385 | 3435 | 6 min ago | 5% | 21% | 2026-12-12 05:00 | 60 min ago |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 21:49 |  | 0 | 41 | 876 | 24 min ago |  |  |  |  |
 | Nathan Nguyen | 2026-12-07 21:34 |  | 0 | 300 | 5662 | 107 min ago | 4% | 31% | 2026-12-09 18:00 | 107 min ago |
@@ -89,16 +89,16 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83035083_18740521e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:37 | 0 min |
 | ML_sn82016419_18740626e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:37 | 0 min |
 | ML_sn84028490_18760420e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:34 | 3 min |
-| ML_sn87076794_18751021e1_R | market_local | Lea | 2026-12-07 22:28 | 9 min |
-| ML_sn87076794_18750722e1_R | market_local | Lea | 2026-12-07 22:28 | 9 min |
-| ML_sn87076794_18750617e1_R | market_local | Lea | 2026-12-07 22:28 | 9 min |
-| ML_sn87076794_18731016e1_R | market_local | Lea | 2026-12-07 22:28 | 9 min |
-| ML_sn86061215_19150826e1_R | market_local | Lea | 2026-12-07 22:28 | 9 min |
-| ML_sn85038229_18750521e1_R | market_local | Lea | 2026-12-07 22:28 | 9 min |
-| ML_sn85038229_18750319e1_R | market_local | Lea | 2026-12-07 22:28 | 9 min |
-| ML_sn85038229_18750219e1_R | market_local | Lea | 2026-12-07 22:28 | 9 min |
-| ML_sn85038229_18750115e1_R | market_local | Lea | 2026-12-07 22:28 | 9 min |
-| ML_sn84027329_18760316e1_R | market_local | Lea | 2026-12-07 22:28 | 9 min |
+| ML_sn87076794_18751021e1_R | market_local | Lea | 2026-12-07 22:28 | 10 min |
+| ML_sn87076794_18750722e1_R | market_local | Lea | 2026-12-07 22:28 | 10 min |
+| ML_sn87076794_18750617e1_R | market_local | Lea | 2026-12-07 22:28 | 10 min |
+| ML_sn87076794_18731016e1_R | market_local | Lea | 2026-12-07 22:28 | 10 min |
+| ML_sn86061215_19150826e1_R | market_local | Lea | 2026-12-07 22:28 | 10 min |
+| ML_sn85038229_18750521e1_R | market_local | Lea | 2026-12-07 22:28 | 10 min |
+| ML_sn85038229_18750319e1_R | market_local | Lea | 2026-12-07 22:28 | 10 min |
+| ML_sn85038229_18750219e1_R | market_local | Lea | 2026-12-07 22:28 | 10 min |
+| ML_sn85038229_18750115e1_R | market_local | Lea | 2026-12-07 22:28 | 10 min |
+| ML_sn84027329_18760316e1_R | market_local | Lea | 2026-12-07 22:28 | 10 min |
 | ML_sn84028490_18760316e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:27 | 10 min |
 | ML_sn85038229_18741211e1_R | market_local | Alexander | 2026-12-07 22:26 | 11 min |
 | ML_sn85038222_18740115e1_R | market_local | Alexander | 2026-12-07 22:26 | 11 min |
@@ -109,7 +109,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn82016419_18760218e1_R | market_local | Alexander | 2026-12-07 22:26 | 11 min |
 | ML_sn85038158_18750916e1_R | market_local | Alexander | 2026-12-07 22:24 | 13 min |
 | ML_sn85038158_18750520e1_R | market_local | Alexander | 2026-12-07 22:24 | 13 min |
-| ML_sn85038158_18750415e1_R | market_local | Alexander | 2026-12-07 22:24 | 13 min |
 | ML_sn85026241_18750624e1_R | market_local | Lea | 2026-12-07 21:56 | 41 min |
 | ML_sn85026034_18750917e1_R | market_local | Lea | 2026-12-07 21:56 | 41 min |
 | ML_sn84038485_18750527e1_R | market_local | Lea | 2026-12-07 21:56 | 41 min |
@@ -262,6 +261,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn85038158_18750415e1_R | market_local | Alexander | 2026-12-07 22:37 | 13 min |  | 1 regions; reader 1 min; width 1; feeder |
 | ML_sn85038121_18751216e1_R | market_local | Alexander | 2026-12-07 22:37 | 13 min |  | 1 regions; reader 2 min; width 1; feeder |
 | ML_sn83040340_18760325e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:37 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
 | ML_sn84027691_18760210e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:37 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
@@ -286,7 +286,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038180_18760420e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:35 | 1 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn85026241_18760330e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:35 | 1 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn85038121_18751118e1_R | market_local | Alexander | 2026-12-07 22:35 | 11 min |  | 1 regions; reader 1 min; width 2; feeder |
-| ML_sn82016419_18760324e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:35 | 1 min |  | 2 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 
 ## Recently released (latest 10)
 
