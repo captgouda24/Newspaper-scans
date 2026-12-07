@@ -37,7 +37,29 @@ REPO_URL = os.environ.get("QUEUE_REPO_URL", "https://github.com/captgouda24/News
 BRANCH = "queue-state"
 STALE_HOURS = 48
 ROOT = Path(__file__).resolve().parent.parent
-WT = Path(os.environ.get("QUEUE_WORKTREE", str(Path.home() / ".newspaper-queue")))
+def _writable(d):
+    try:
+        d.mkdir(parents=True, exist_ok=True)
+        t = d / f".write-test-{os.getpid()}"
+        t.touch(); t.unlink()
+        return True
+    except OSError:
+        return False
+
+
+def _default_worktree():
+    """~/.newspaper-queue, or, where the home folder is read-only (some cloud sandboxes), work/.newspaper-queue in
+    this checkout, or the temp folder."""
+    if (Path.home() / ".newspaper-queue" / ".git").exists() or _writable(Path.home()):
+        return Path.home() / ".newspaper-queue"
+    for base in (ROOT / "work", Path(__import__("tempfile").gettempdir())):
+        if _writable(base):
+            return base / ".newspaper-queue"
+    return Path.home() / ".newspaper-queue"
+
+
+WT = Path(os.environ.get("QUEUE_WORKTREE") or _default_worktree())
+os.environ.setdefault("QUEUE_WORKTREE", str(WT))
 TRAILER = ("\n\nCo-Authored-By: Claude <noreply@anthropic.com>")
 
 
@@ -1477,16 +1499,27 @@ if __name__ == "__main__":
     a = p.parse_args()
     # one queue command at a time per worktree: many reader processes (scripts/lanes.py) finish issues at once, and
     # concurrent git commands in one worktree fail on git's index lock
-    lockf = open(str(WT) + ".lock", "a+")
-    try:
-        import fcntl
-        fcntl.flock(lockf, fcntl.LOCK_EX)
-    except ImportError:
-        import msvcrt
-        while True:
-            try:
-                lockf.seek(0); msvcrt.locking(lockf.fileno(), msvcrt.LK_LOCK, 1); break
-            except OSError:
-                time.sleep(0.1)
+    lockf = None
+    for lp in (Path(str(WT) + ".lock"), ROOT / "work" / ".newspaper-queue.lock",
+               Path(__import__("tempfile").gettempdir()) / f"newspaper-queue-{slug(str(WT))[-40:]}.lock"):
+        try:
+            lp.parent.mkdir(parents=True, exist_ok=True)
+            lockf = open(lp, "a+")
+            break
+        except OSError:
+            continue
+    if lockf is None:
+        print("note: no writable place for the queue lock; running without it (fine for a single session)", file=sys.stderr)
+    else:
+        try:
+            import fcntl
+            fcntl.flock(lockf, fcntl.LOCK_EX)
+        except ImportError:
+            import msvcrt
+            while True:
+                try:
+                    lockf.seek(0); msvcrt.locking(lockf.fileno(), msvcrt.LK_LOCK, 1); break
+                except OSError:
+                    time.sleep(0.1)
     {"check": cmd_check, "claim": cmd_claim, "done": cmd_done, "done-many": cmd_done_many, "release": cmd_release, "status": cmd_status,
      "calibrate": cmd_calibrate, "calibrate-score": cmd_calibrate_score, "checkpoint": cmd_checkpoint}[a.cmd](a)
