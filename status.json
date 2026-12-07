@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:08:02.336981+00:00",
+ "generated": "2026-12-07T00:08:07.820845+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 2353881,
    "held": 0,
    "pilot": 0,
-   "claimed": 14,
+   "claimed": 13,
    "stale": 0,
-   "done": 58
+   "done": 59
   },
   "market_tables": {
    "ready": 10,
@@ -67,16 +67,16 @@
  },
  "local_markets": {
   "screen_total": 26723,
-  "screen_done": 14,
+  "screen_done": 15,
   "eras_total": 6265,
   "eras_open": 17,
   "eras_closed": 0,
   "issues_skipped": 0,
   "issues_total": 2353952,
   "issues_quarterly": 0,
-  "issues_done": 57,
-  "issues_with_local": 23,
-  "price_rows": 996,
+  "issues_done": 58,
+  "issues_with_local": 24,
+  "price_rows": 1034,
   "papers_total": 3173,
   "papers_seen": 30,
   "papers_with_local": 17
@@ -135,7 +135,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -326,7 +326,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -365,14 +365,14 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 52,
-   "items": 25231,
-   "last": "2026-12-07T00:07:48.902233+00:00",
-   "open": 9,
+   "done": 53,
+   "items": 25269,
+   "last": "2026-12-07T00:07:59.654676+00:00",
+   "open": 8,
    "by_type": {
     "market_local": {
-     "tasks": 34,
-     "items": 720
+     "tasks": 35,
+     "items": 758
     },
     "dun_refbook_pages": {
      "tasks": 8,
@@ -383,11 +383,11 @@
      "items": 399
     }
    },
-   "done_24h": 50,
-   "done_7d": 52,
+   "done_24h": 51,
+   "done_7d": 53,
    "first": "2026-12-05T21:42:58.801741+00:00",
    "limits": {
-    "at": "2026-12-07T00:07:51.118502+00:00",
+    "at": "2026-12-07T00:08:01.884542+00:00",
     "five_hour": {
      "used_pct": 17.0,
      "resets_at": "2026-12-07T04:50:00+00:00"
@@ -622,7 +622,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 86,
+    "issues_complete": 88,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1085,13 +1085,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn82015486_18701124e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T23:55:30.118521+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn83035595_18700826e1",
    "type": "market_local",
    "who": "Ame",
@@ -1170,6 +1163,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn82015486_18701124e1",
+   "type": "market_local",
+   "who": "Ame",
+   "claimed_at": "2026-12-06T23:55:30.118521+00:00",
+   "done_at": "2026-12-07T00:07:59.654676+00:00",
+   "items": 38,
+   "tokens": 21231,
+   "usage": "53% \u2192 55%",
+   "notes": "model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; MARKETS table: White Cloud local, St. Joseph Mo. (~40 mi) recorded local (unsure), St. Louis distant; uncertain: St. Joseph wheat 55@9?; usage 53%->55% (batch of 16 read issues)"
+  },
   {
    "task_id": "ML_sn84028490_18701021e1",
    "type": "market_local",
@@ -1704,17 +1708,6 @@
    "who": "Claude (owner session)",
    "claimed_at": "2026-12-06T23:27:56.836545+00:00",
    "done_at": "2026-12-06T23:29:20.177065+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions: nothing to read (feeder); owner live test of feeder"
-  },
-  {
-   "task_id": "ML_sn83035216_18700115e1",
-   "type": "market_local",
-   "who": "Claude (owner session)",
-   "claimed_at": "2026-12-06T23:27:56.832548+00:00",
-   "done_at": "2026-12-06T23:29:20.173701+00:00",
    "items": 0,
    "tokens": 0,
    "usage": "",
