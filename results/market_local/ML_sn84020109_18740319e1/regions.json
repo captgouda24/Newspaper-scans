@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn84020109_18740319e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18740319_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0,
+    0.209,
+    0.241,
+    0.312
+   ],
+   "ocr_hint": "jn our city last Wednesday, and re remained - Markets in Browfiville \"lieat\n-Tho Rev. J. T. Baird will lec- oats, 30c; corn3540c; hogs, S3. 75\n, .r- flia Ttrru.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18740319_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.23,
+    0.535,
+    0.483,
+    0.699
+   ],
+   "ocr_hint": "Union prices paid. Apply soon. 38tf\nHome Life in the Bible, advertised est. cheapest. Farmers will not have cheap, Infe Inferior -\nin auother column, is by the ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.62,
+     0.636,
+     0.841,
+     0.76
+    ],
+    "ocr_hint": "St. Louis, Mar. 10. Wheat, dull,\nNo. 2 spring, $1.21$1.22; No. 3 red\nfall;$l,401.43; No. 2, $1.53 1.55. On Hmrrt&fre.\nCorn Inactive and unsettled ; No.\n2 mixed,",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ }
+}
