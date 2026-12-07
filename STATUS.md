@@ -10,7 +10,7 @@ Generated 2026-12-07 00:44 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046280 | 0 | 0 | 0 | 0 | 83 |
+| market_local | 2046275 | 0 | 0 | 5 | 0 | 83 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,11 +19,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 0 | 71 | 25647 | 5 min ago | 29% | 56% | 2026-12-08 19:00 | 5 min ago |
+| Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 5 | 71 | 25647 | 0 min ago | 29% | 56% | 2026-12-08 19:00 | 5 min ago |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 10 min ago |  | 86% | 2026-12-11 14:00 | 10 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:28 |  | 0 | 0 | 0 | 16 min ago |  |  |  |  |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 34 min ago | 18% | 18% | 2026-12-11 16:00 | 34 min ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 70 min ago |  | 86% | 2026-12-11 14:00 | 70 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 71 min ago |  | 86% | 2026-12-11 14:00 | 71 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 3.6 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 3.6 h ago | 35% | 85% | 2026-12-07 11:00 | 3.6 h ago |
 | Nathan Nguyen | 2026-12-07 00:33 |  | 0 | 100 | 4631 | 5.6 h ago | 81% | 24% | 2026-12-09 18:00 | 5.6 h ago |
@@ -53,6 +53,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| ML_sn84028490_18710525e1 | market_local | Ame | 2026-12-07 00:44 | 0 min |
+| ML_sn87075001_18701125e1 | market_local | Ame | 2026-12-07 00:44 | 0 min |
+| ML_sn84027239_18700727e1 | market_local | Ame | 2026-12-07 00:44 | 0 min |
+| ML_sn84027239_18700720e1 | market_local | Ame | 2026-12-07 00:44 | 0 min |
+| ML_sn84024207_18700224e1 | market_local | Ame | 2026-12-07 00:44 | 0 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.6 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.6 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.6 h |
