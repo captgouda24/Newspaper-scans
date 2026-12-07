@@ -10,7 +10,7 @@ Generated 2026-12-07 19:20 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 284219 | 0 | 0 | 120 | 0 | 4748 |
+| market_local | 284219 | 0 | 0 | 119 | 0 | 4749 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -20,9 +20,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Krutarth | 2026-12-07 18:32 |  | 6 | 203 | 5211 | 0 min ago |  |  |  |  |
-| Nathan Nguyen | 2026-12-07 17:34 |  | 5 | 183 | 5580 | 1 min ago | 19% | 29% | 2026-12-09 18:00 | 1 min ago |
+| Nathan Nguyen | 2026-12-07 17:34 |  | 4 | 184 | 5580 | 0 min ago | 19% | 29% | 2026-12-09 18:00 | 0 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 6 | 292 | 4083 | 1 min ago | 25% | 42% | 2026-12-09 17:00 | 1 min ago |
-| Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 8 | 16 | 335 | 13 min ago |  |  |  | 13 min ago |
+| Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 8 | 16 | 335 | 14 min ago |  |  |  | 14 min ago |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 18:42 |  | 0 | 1 | 31 | 34 min ago |  |  |  |  |
 | term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 39 min ago |  |  |  |  |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 23 | 2938 | 38916 | 75 min ago |  | 15% | 2026-12-14 02:01 | 75 min ago |
@@ -38,7 +38,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 18.4 h ago |  |  |  |  |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 18.8 h ago |  | 86% | 2026-12-11 14:00 | 18.8 h ago |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 19.2 h ago | 18% | 18% | 2026-12-11 16:00 | 19.2 h ago |
-| Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 22.1 h ago |  |  |  |  |
+| Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 22.2 h ago |  |  |  |  |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 34.9 h ago |  | 99% | 2026-12-09 20:00 | 34.9 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 36.2 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 36.7 h ago |  |  |  |  |
@@ -63,18 +63,17 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn84028194_18731115e1 | market_local | Krutarth | 2026-12-07 19:17 | 2 min |
-| ML_sn85038180_18731023e1 | market_local | Krutarth | 2026-12-07 19:17 | 2 min |
-| ML_sn85038229_18731017e1 | market_local | Krutarth | 2026-12-07 19:17 | 2 min |
-| ML_sn84028821_18731016e1 | market_local | Krutarth | 2026-12-07 19:17 | 2 min |
-| ML_sn83035083_18731016e1 | market_local | Krutarth | 2026-12-07 19:17 | 2 min |
-| ML_sn92056106_18730918e1 | market_local | Krutarth | 2026-12-07 19:17 | 2 min |
+| ML_sn84028194_18731115e1 | market_local | Krutarth | 2026-12-07 19:17 | 3 min |
+| ML_sn85038180_18731023e1 | market_local | Krutarth | 2026-12-07 19:17 | 3 min |
+| ML_sn85038229_18731017e1 | market_local | Krutarth | 2026-12-07 19:17 | 3 min |
+| ML_sn84028821_18731016e1 | market_local | Krutarth | 2026-12-07 19:17 | 3 min |
+| ML_sn83035083_18731016e1 | market_local | Krutarth | 2026-12-07 19:17 | 3 min |
+| ML_sn92056106_18730918e1 | market_local | Krutarth | 2026-12-07 19:17 | 3 min |
 | ML_sn85026241_18731016e1 | market_local | Alexander | 2026-12-07 19:16 | 4 min |
 | ML_sn85038180_18730925e1 | market_local | Alexander | 2026-12-07 19:16 | 4 min |
 | ML_sn85038238_18700715e1 | market_local | Alexander | 2026-12-07 19:16 | 4 min |
 | ML_sn85025948_18720926e1_R | market_local | Nathan Nguyen | 2026-12-07 19:16 | 4 min |
 | ML_sn86079037_18710322e1_R | market_local | Nathan Nguyen | 2026-12-07 19:16 | 4 min |
-| ML_sn85026309_18701221e1_R | market_local | Nathan Nguyen | 2026-12-07 19:16 | 4 min |
 | ML_sn84024207_18700310e1_R | market_local | Nathan Nguyen | 2026-12-07 19:16 | 4 min |
 | ML_sn87076843_18700617e1 | market_local | Nathan Nguyen | 2026-12-07 19:16 | 4 min |
 | ML_sn92056106_18730717e1_R | market_local | Alexander | 2026-12-07 19:14 | 6 min |
@@ -199,6 +198,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
 | ML_sn85034457_18731016e1 | market_local | Krutarth | 2026-12-07 19:20 | 2 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
+| ML_sn85026309_18701221e1_R | market_local | Nathan Nguyen | 2026-12-07 19:20 | 4 min |  | 0 regions: nothing to read (prelocate_batch); unattended scheduled run; hand claim per routine prompt; model claude-opus-5-5 |
 | ML_sn85025948_18730724e1_R | market_local | Krutarth | 2026-12-07 19:20 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py claude x20 |
 | ML_sn84027101_18730618e1_R | market_local | Krutarth | 2026-12-07 19:20 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py claude x20 |
 | ML_sn84020109_18710413e1_R | market_local | Krutarth | 2026-12-07 19:20 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py claude x20 |
@@ -222,7 +222,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85034457_18700630e1 | market_local | Alexander | 2026-12-07 19:18 | 4 min |  | 4 regions; reader 1 min; width 15; feeder |
 | ML_sn87076843_18730718e1_R | market_local | Krutarth | 2026-12-07 19:18 | 5 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn87076843_18720315e1_R | market_local | Krutarth | 2026-12-07 19:18 | 5 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
-| ML_sn87076843_18711020e1_R | market_local | Krutarth | 2026-12-07 19:18 | 4 min |  | 2 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 
 ## Recently released (latest 10)
 
