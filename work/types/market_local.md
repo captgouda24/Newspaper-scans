@@ -31,7 +31,7 @@ Use the **feeder**, which keeps the right number of readers running at once: as 
 The feeder writes it (`scripts/markets/prefetch_zooms.py`, `reader_prompt`): the essentials of the worker rules and the output shape below, inline, then the issue's pre-fetched images (path, page_seq, page box), its `screen`, and the steps: open all images in one turn; fetch one more zoom only if a report is cut off at an edge (the exact command is given); write `$W/out/issue.json` with one Write; reply with one line: local reports, local price rows, distant reports. Pass it to the reader unchanged.
 
 If a zoom could not be pre-fetched, `next` says "no images pre-fetched" and prints the older prompt:
-> Transcribe the local market prices in one newspaper issue. Read /home/user/newspaper-scans/work/types/market_local.md, section "Worker rules", and follow it exactly. Params: `$P`. Regions: `$W/regions.json`. Work dir: `$W`. Write `$W/out/issue.json` (it already exists: replace `reports`, `pages_checked` and `notes`, keep `schema`, `issue` and `screen`). Reply with one line: local reports, local price rows, distant reports.
+> Transcribe the local market prices in one newspaper issue. Read <your checkout>/work/types/market_local.md, section "Worker rules", and follow it exactly. Params: `$P`. Regions: `$W/regions.json`. Work dir: `$W`. Write `$W/out/issue.json` (it already exists: replace `reports`, `pages_checked` and `notes`, keep `schema`, `issue` and `screen`). Reply with one line: local reports, local price rows, distant reports.
 
 (Use the real paths, and the repository path of your own checkout.)
 
@@ -60,6 +60,14 @@ If a zoom could not be pre-fetched, `next` says "no images pre-fetched" and prin
  "screen": {...}, "notes": "anything odd"}
 ```
 `bbox` is in page fractions (0–1, origin top left), read from the zoom's tick marks to about ±0.01; it encloses the heading and every line.
+
+**Compact form (Claude lanes).** Claude readers started by `scripts/lanes.py` write the same content as tab-separated
+lines to `<work dir>/issue.tsv` instead (`P` pages line, one `R` line per report, a TAB-led line per price row, an
+optional `N` notes line; the exact format is in `scripts/markets/compact_tsv.py`, `SPEC`, and in their prompt).
+`feeder.py finish` converts it to `out/issue.json` (keeping `schema`, `issue` and `screen`) and validates that, so the
+results are always market_local/v1 JSON. It saves about a third of the output tokens. Every other reader (solo mode,
+Codex lanes, other models) writes `out/issue.json` as above; `finish` uses issue.json whenever there is no newer
+issue.tsv.
 
 ## Test behind this design
 `output/market_local_test/` covers 29 random issues. Reading every page (overview plus zooms) cost $0.267 per issue. This method cost $0.101 per issue and got the same local market rows: 166 of 167, with no conflicting readings. It misses passing price mentions inside local-news prose, as reading every page mostly did too.

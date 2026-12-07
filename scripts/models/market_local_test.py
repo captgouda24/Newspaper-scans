@@ -6,6 +6,8 @@ same 13 issues: 9 with local prices, 2 with only distant-city markets, 2 flagged
       Read each issue yourself, following work/types/market_local.md ("Worker rules", "Output").
       --compact: also pre-fetch every zoom (scripts/markets/prefetch_zooms.py, as the feeder does) and print the
       compact reader prompt instead (the one feeder.py hands to readers).
+      --tsv (with --compact): the prompt asks for the compact WORKDIR/issue.tsv (as Claude lanes write it);
+      `score` converts it to out/issue.json first (scripts/markets/compact_tsv.py, as `feeder.py finish` does).
   python3 scripts/models/market_local_test.py score [--dir work/model_tests/market_local/run]
       validates every issue.json and compares it with the reference (output/market_local_model_test_reference/).
 
@@ -65,7 +67,8 @@ def prepare(a):
                 print(f"zoom pre-fetch failed for {tid} (run prepare again)")
                 continue
             print(f"\nREAD {tid}  ({n} regions, {len(z)} images)\n" +
-                  prefetch_zooms.reader_prompt(tid, str(P.resolve()), str(W.resolve()), z))
+                  prefetch_zooms.reader_prompt(tid, str(P.resolve()), str(W.resolve()), z,
+                                               out="tsv" if a.tsv else "json"))
             continue
         print(f"\nREAD {tid}  ({n} regions)\nRead this issue yourself. Follow {ROOT}/work/types/market_local.md, sections "
               f"\"Worker rules\" and \"Output\", exactly. Params: {P}. Regions: {W}/regions.json. Work dir: {W}. Write "
@@ -78,9 +81,18 @@ def score(a):
     d = Path(a.dir)
     tot = collections.Counter()
     print(f"{'issue':28} {'ref rows':>8} {'matched':>7} {'missed':>6} {'extra':>5} {'price differs':>13}  reports")
+    sys.path.insert(0, str(ROOT / "scripts" / "markets"))
+    import compact_tsv
     for tid in ids():
         W = d / tid
         ref = json.load(open(REF / f"{tid}.json"))
+        if compact_tsv.pending(str(W)):
+            try:
+                compact_tsv.to_json(str(W))
+            except Exception as e:
+                print(f"{tid:28} INVALID: {e}")
+                tot["invalid"] += 1
+                continue
         v = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/validate_local.py"), str(W / "params.json"),
                             str(W / "out")], capture_output=True, text=True)
         if v.returncode != 0:
@@ -123,6 +135,7 @@ def main():
         p.add_argument("--dir", default=str(KIT / "run"))
         if n == "prepare":
             p.add_argument("--compact", action="store_true", help="pre-fetch zooms; print the compact reader prompt")
+            p.add_argument("--tsv", action="store_true", help="with --compact: ask for the compact issue.tsv output")
     a = ap.parse_args()
     {"prepare": prepare, "score": score}[a.cmd](a)
 

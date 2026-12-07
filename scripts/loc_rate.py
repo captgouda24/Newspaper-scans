@@ -29,6 +29,20 @@ except ImportError:            # Windows
     except ImportError:        # neither (unusual Python builds): run unlocked rather than crash
         def _lock(f):
             return None
+
+
+def _unlock(f):
+    """Release a lock taken with _lock (closing the file releases it too)."""
+    try:
+        import fcntl
+        fcntl.flock(f, fcntl.LOCK_UN)
+    except ImportError:
+        try:
+            import msvcrt
+            f.seek(0)
+            msvcrt.locking(f.fileno(), msvcrt.LK_UNLCK, 1)
+        except (ImportError, OSError):
+            pass
 from pathlib import Path
 
 GAP = {                 # seconds between requests, per service (published limit in brackets)

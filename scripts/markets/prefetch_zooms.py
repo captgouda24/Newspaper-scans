@@ -5,21 +5,48 @@ reader prompt that lists those images, so a reader opens them all in one turn, w
 
 Per region of WORKDIR/regions.json: one zoom of its box, padded a little (work/types/market_local.md, "Worker rules"
 1); per page in pages_without_ocr: its overview (rule 4). Images go to WORKDIR/pages/<page_id>/ (as when the reader
-fetched them) and the list to WORKDIR/zooms.json. Used by scripts/markets/feeder.py (in its per-issue pre-locate
+fetched them), downscaled to 75% linear (SCALE), and the list to WORKDIR/zooms.json. The prompt asks for issue.json, or
+with out="tsv" (Claude lanes) for the compact WORKDIR/issue.tsv (scripts/markets/compact_tsv.py). Used by scripts/markets/feeder.py (in its per-issue pre-locate
 threads) and scripts/models/market_local_test.py. If any fetch fails, prefetch() returns None and the issue is read
 the old way (the reader fetches its own zooms).
 """
 import json, os, re, shutil, subprocess, sys
 from pathlib import Path
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import compact_tsv  # noqa: E402  the compact (TSV) output Claude readers write
 
 ROOT = Path(__file__).resolve().parents[2]
 FETCH = ROOT / "scripts" / "ads" / "fetch_page_tiles.py"
 PAD_X, PAD_Y = 0.01, 0.06       # OCR region boxes hug the text: reports run on above (heading) and below; in the
 # 13-issue test a 0.015 margin left 7 of 13 issues needing one more zoom (two more turns each)
+SCALE = 0.75                    # pre-fetched images are saved at 75% linear size: image tokens scale with area, and
+# at 75% the 13-issue test lost no rows (cost -9%; 50% lost some). Zooms a reader fetches itself stay full size.
+SCALED = b"prefetch_zooms scale 0.75"
+
+
+def _shrink(path):
+    """Downscale a pre-fetched image in place to SCALE (once: the JPEG comment marks it)."""
+    if SCALE >= 1:
+        return
+    try:
+        from PIL import Image
+    except ImportError:
+        return
+    try:
+        im = Image.open(path)
+        if im.info.get("comment") == SCALED:
+            return
+        im = im.convert("RGB") if im.mode not in ("RGB", "L") else im
+        im = im.resize((max(1, round(im.width * SCALE)), max(1, round(im.height * SCALE))), Image.LANCZOS)
+        tmp = path + ".tmp.jpg"
+        im.save(tmp, quality=85, comment=SCALED)
+        os.replace(tmp, path)
+    except Exception:
+        pass        # a full-size image is still fine
 
 
 def _run(args):
-    r = subprocess.run([sys.executable, "-I", str(FETCH), *args], capture_output=True, text=True, timeout=900)
+    r = subprocess.run([sys.executable, "-I", str(FETCH), *args], capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=900)
     return r.stdout.strip().splitlines()[-1] if r.returncode == 0 and r.stdout.strip() else ""
 
 
@@ -30,13 +57,13 @@ def prefetch(P, W):
     f = os.path.join(W, "zooms.json")
     if os.path.exists(f):
         try:
-            z = json.load(open(f))
+            z = json.load(open(f, encoding="utf-8"))
             if all(os.path.exists(x["path"]) for x in z):
                 return z
         except Exception:
             pass
-    prm = json.load(open(P))
-    reg = json.load(open(os.path.join(W, "regions.json")))
+    prm = json.load(open(P, encoding="utf-8"))
+    reg = json.load(open(os.path.join(W, "regions.json"), encoding="utf-8"))
     pages = os.path.join(W, "pages")
     os.makedirs(pages, exist_ok=True)
     if os.path.exists(os.path.join(W, "_issues.json")) and not os.path.exists(os.path.join(pages, "_issues.json")):
@@ -50,6 +77,7 @@ def prefetch(P, W):
         m = re.match(r"(\S+\.jpg)\s+\(scale", line)
         if not m or not os.path.exists(m.group(1)):
             return None
+        _shrink(m.group(1))
         out.append({"path": os.path.abspath(m.group(1)), "page_seq": r["page_seq"], "page_id": r["page_id"],
                     "box": box, "kind": "zoom"})
     by_seq = {p["page_seq"]: p["page_id"] for p in prm["pages"]}
@@ -61,12 +89,13 @@ def prefetch(P, W):
         ov = os.path.join(pages, pid, "overview.jpg")
         if not os.path.exists(ov):
             return None
+        _shrink(ov)
         out.append({"path": ov, "page_seq": seq, "page_id": pid, "box": [0, 0, 1, 1], "kind": "overview"})
-    json.dump(out, open(f, "w"), indent=1)
+    json.dump(out, open(f, "w", encoding="utf-8"), indent=1)
     return out
 
 
-RULES = """Transcribe the local market prices in one newspaper issue from images that are already fetched.
+RULES_BASE = """Transcribe the local market prices in one newspaper issue from images that are already fetched.
 RULES
 - LOCAL (transcribe): prices in the paper's own town or nearby towns for farm produce, live stock, grain, hay, wood, \
 hides, wool, poultry, dairy: "Local Markets", "Home Markets", "<Town> Markets", "Corrected weekly by...", "Prices paid \
@@ -83,8 +112,9 @@ row is mostly unreadable). A wrong number is worse than a missing one.
 (side buying / selling; unspecified if not said). Repeat the commodity on every grade line ("Hogs", grade "heavy"; \
 "Hogs", grade "light").
 - bbox: page fractions (0-1, origin top left) read from the image's edge ticks to about 0.01; it encloses the \
-heading and every line. Images are labelled with their page box; an overview shows the whole page.
-OUTPUT: issue.json, exactly this shape (null where not printed):
+heading and every line. Images are labelled with their page box; an overview shows the whole page."""
+
+OUTPUT_JSON = """OUTPUT: issue.json, exactly this shape (null where not printed):
 {"schema": "market_local/v1", "issue": "<id>", "pages_checked": [<page_seq of every image>],
  "reports": [{"page_seq": 3, "bbox": [x0,y0,x1,y1], "distant": false, "heading": "OSKALOOSA MARKETS.",
    "market_place": "Oskaloosa", "date_text": "Corrected Wednesday", "source_text": "Corrected by ...", "note": null,
@@ -94,23 +124,35 @@ OUTPUT: issue.json, exactly this shape (null where not printed):
  "screen": <copy the SCREEN value given below>, "notes": "anything odd" or null}
 An issue with no market report gets "reports": []."""
 
+RULES = RULES_BASE + "\n" + OUTPUT_JSON                 # issue.json output (non-Claude readers, scan-worker subagents)
+RULES_TSV = RULES_BASE + "\n" + compact_tsv.SPEC       # compact output (Claude lanes): feeder.py finish converts it
+
+
+def rules(out="json"):
+    return RULES_TSV if out == "tsv" else RULES
+
 STEPS = """STEPS (nothing else: don't read other files, don't run other commands)
 1. Open ALL the images above in ONE turn (parallel Read calls).
 2. Only if a market report is cut off at an image's edge (or a page overview shows a market report), fetch one more \
 zoom, page fractions x0 y0 x1 y1, and Read the path it prints:
    python3 -I scripts/ads/fetch_page_tiles.py --zoom <page_id> <x0> <y0> <x1> <y1> {P} {W}/pages
-3. Write {W}/out/issue.json with ONE Write call."""
+3. Write {OUT} with ONE Write call."""
 
 
-def issue_block(tid, P, W, zooms):
-    """The per-issue part of the reader prompt: id, images, screen and steps (the rules are RULES)."""
+def out_path(W, out="json"):
+    return os.path.join(W, compact_tsv.TSV_NAME) if out == "tsv" else os.path.join(W, "out", "issue.json")
+
+
+def issue_block(tid, P, W, zooms, out="json"):
+    """The per-issue part of the reader prompt: id, images, screen and steps (the rules are rules(out)). With
+    out="tsv" the reader writes W/issue.tsv (no SCREEN line: the converter keeps the screen)."""
     try:
-        screen = json.load(open(os.path.join(W, "out", "issue.json"))).get("screen")
+        screen = json.load(open(os.path.join(W, "out", "issue.json"), encoding="utf-8")).get("screen")
     except Exception:
         screen = None
     try:
         hints = {(r["page_seq"], tuple(r["box"])): r.get("distant_hint") for r in
-                 json.load(open(os.path.join(W, "regions.json"))).get("regions") or []}
+                 json.load(open(os.path.join(W, "regions.json"), encoding="utf-8")).get("regions") or []}
     except Exception:
         hints = {}
     lines = [f"ISSUE {tid}", "IMAGES (page_seq, page_id, page box shown):"]
@@ -119,8 +161,9 @@ def issue_block(tid, P, W, zooms):
                                                                if _inside(k[1], z["box"])) else ""
         what = "overview of a page without OCR" if z["kind"] == "overview" else f"box {z['box']}"
         lines.append(f"- {z['path']}  page {z['page_seq']}, {z['page_id']}, {what}{h}")
-    lines.append("SCREEN: " + json.dumps(screen))
-    lines.append(STEPS.format(P=P, W=W))
+    if out != "tsv":
+        lines.append("SCREEN: " + json.dumps(screen))
+    lines.append(STEPS.format(P=P, W=W, OUT=out_path(W, out)))
     return "\n".join(lines)
 
 
@@ -128,9 +171,9 @@ def _inside(b, z):
     return z[0] <= b[0] + 1e-6 and z[1] <= b[1] + 1e-6 and b[2] <= z[2] + 1e-6 and b[3] <= z[3] + 1e-6
 
 
-def reader_prompt(tid, P, W, zooms, reply=True):
+def reader_prompt(tid, P, W, zooms, reply=True, out="json"):
     """The whole compact prompt for one reader (subagent): rules, output shape, images, steps."""
-    return (RULES + "\n\n" + issue_block(tid, P, W, zooms) +
+    return (rules(out) + "\n\n" + issue_block(tid, P, W, zooms, out) +
             ("\nReply with one line: local reports, local price rows, distant reports." if reply else ""))
 
 
@@ -141,7 +184,7 @@ def main():
     z = prefetch(P, W)
     if z is None:
         sys.exit("FAILED: a zoom could not be fetched")
-    tid = json.load(open(P))["task_id"]
+    tid = json.load(open(P, encoding="utf-8"))["task_id"]
     print(reader_prompt(tid, os.path.abspath(P), os.path.abspath(W), z))
 
 

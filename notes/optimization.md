@@ -80,6 +80,31 @@ The target is about 3 turns per issue:
 
 Avoid commands the sandbox refuses (`cd`, `&&`, pipes, heredocs, `python -c`). Each refusal costs a turn. The headless permission list (`.claude/settings.json`) allows only plain `python3 scripts/...` commands.
 
+### 5a. In production since 2026-12-07: the "combined" reader (Claude lanes)
+
+Tested on the 13-issue set first (`output/cost_tests/reader_variants.md`), then put into `scripts/lanes.py`,
+`scripts/markets/prefetch_zooms.py`, `feeder.py` and `compact_tsv.py`:
+- **5-minute prompt cache** (`FORCE_PROMPT_CACHING_5M=1` for every lane; also `overnight.py`): Claude Code otherwise
+  writes its cache with the 1-hour lifetime at 2x the input price; the 5-minute one costs 1.25x. -23% on its own.
+- **Minimal headless reader:** `--system-prompt` (3 lines, replacing Claude Code's), `--tools Read,Write,Bash`,
+  `--setting-sources ""`, `--strict-mcp-config`, `--disable-slash-commands`, `--no-session-persistence`; permissions
+  still from `--settings .claude/settings.json --permission-mode dontAsk` (checked: `python3 scripts/...` and Writes
+  under `work/` are allowed, no CLAUDE.md is loaded). First turn about 4k tokens instead of 6.5k.
+- **Pre-fetched zooms at 75% linear size** (image tokens scale with area); zooms a reader fetches itself stay full size.
+- **Compact output:** Claude lanes write tab-separated `<work dir>/issue.tsv`; `feeder.py finish --tsv` converts it to
+  market_local/v1 `out/issue.json` and validates it (FIX NEEDED points at the TSV line). Codex lanes and solo mode
+  (other models) still write issue.json; `finish` takes issue.json whenever there is no newer issue.tsv.
+- **No polling:** a lane that gets WAIT stops instead of asking again (each poll re-sent the lane's whole context,
+  39% of lane calls in one measurement); lanes.py starts only as many lanes as the feed keeps busy, and refuses to
+  start twice for one `--who`.
+
+| Measured (Opus 5.5, medium) | $/issue | turns/issue | accuracy (13-issue set) |
+|---|---|---|---|
+| Before (lanes' reader, test harness, 2 runs) | 0.146-0.153 | 3.6-3.8 | 206 / 211 of 225 rows |
+| Combined, test harness (`reader_cost.py`, zooms reused) | 0.080 | 3.77 | 211 |
+| Combined, production code (`market_local_test.py prepare --compact --tsv`, fresh 75% zooms, lanes' flags) | 0.072 | 3.6 | 212 of 225, 0 invalid, distant 21/23 |
+| Combined, live 2-lane run on the real queue (7 issues with pre-fetched zooms; includes the `next`/`finish` turns) | 0.086 | 3.4 | (no reference) 0 refused commands, 0 FIX NEEDED |
+
 ## 6. Model and effort choice
 
 | Model | Measured | Use |

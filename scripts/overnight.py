@@ -84,8 +84,8 @@ def main():
     ap.add_argument("--until", default=None, help="local time to stop, e.g. 07:30 (default: run until Ctrl-C)")
     ap.add_argument("--model", default="opus")
     ap.add_argument("--effort", default="medium")
-    ap.add_argument("--stop-at", type=float, default=99.0, help="use each 5-hour window up to this percent")
-    ap.add_argument("--week-stop-at", type=float, default=99.5, help="stop for the week at this percent of the weekly limit")
+    ap.add_argument("--stop-at", type=float, default=95.0, help="use each 5-hour window up to this percent (default 95, as lanes.py)")
+    ap.add_argument("--week-stop-at", type=float, default=97.0, help="stop for the week at this percent of the weekly limit (default 97, as lanes.py)")
     ap.add_argument("--max-width", type=int, default=24, help="most readers at once")
     ap.add_argument("--max-runs", type=int, default=0, help="stop after this many Claude runs (0 = no limit; for tests)")
     ap.add_argument("--claude", default=os.environ.get("OVERNIGHT_CLAUDE", "claude"), help="the claude command")
@@ -159,7 +159,10 @@ def main():
         log(logf, f"run {runs}: starting Claude ({a.model}, effort {a.effort})")
         t0 = time.time()
         with open(ROOT / "work" / "overnight" / f"run-{dt.datetime.now():%Y%m%d-%H%M%S}.jsonl", "w") as out:
-            claude = subprocess.Popen(cmd, cwd=ROOT, stdin=subprocess.DEVNULL, stdout=out, stderr=subprocess.STDOUT)
+            # 5-minute prompt cache: cache writes cost 1.25x input instead of the 1-hour cache's 2x (Claude Code's
+            # default); a turn more than 5 minutes after the last one re-writes the cache, still cheaper on the whole
+            claude = subprocess.Popen(cmd, cwd=ROOT, stdin=subprocess.DEVNULL, stdout=out, stderr=subprocess.STDOUT,
+                                      env=dict(os.environ, FORCE_PROMPT_CACHING_5M="1"))
             while claude.poll() is None:
                 if stop and dt.datetime.now().astimezone() >= stop:
                     log(logf, "reached --until during a run: stopping it")

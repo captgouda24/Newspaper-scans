@@ -29,6 +29,7 @@ import argparse, collections, concurrent.futures, contextlib, datetime as dt, js
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import prefetch_zooms  # noqa: E402  pre-fetched zooms and the compact reader prompt
+import compact_tsv  # noqa: E402  compact (TSV) reader output, converted to issue.json by `finish`
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 MAX_WIDTH = 24          # 24 readers ran at once in one session in the 2026-12-06 test (the most tested, not a known limit)
@@ -58,50 +59,80 @@ def sdir(who):
 
 def load(d):
     f = d / "state.json"
-    return json.loads(f.read_text()) if f.exists() else None
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+
+
+_LR = {}
+
+
+def _loc_rate():
+    # loaded by path: putting scripts/ on sys.path would let scripts/queue.py shadow Python's own `queue` module
+    if "m" not in _LR:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("loc_rate", ROOT / "scripts" / "loc_rate.py")
+        m = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(m)
+        _LR["m"] = m
+    return _LR["m"]
 
 
 def _lock_file(f):
-    # loaded by path: putting scripts/ on sys.path would let scripts/queue.py shadow Python's own `queue` module
-    import importlib.util
-    spec = importlib.util.spec_from_file_location("loc_rate", ROOT / "scripts" / "loc_rate.py")
-    m = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(m)
-    m._lock(f)
+    _loc_rate()._lock(f)
+
+
+def pid_alive(pid):
+    """True if process `pid` is running. Never signals it (os.kill(pid, 0) would end the process on Windows)."""
+    if not pid:
+        return False
+    if os.name == "nt":
+        try:
+            import ctypes
+            k = ctypes.windll.kernel32
+            h = k.OpenProcess(0x1000, False, int(pid))      # PROCESS_QUERY_LIMITED_INFORMATION
+            if not h:
+                return False
+            code = ctypes.c_ulong()
+            ok = k.GetExitCodeProcess(h, ctypes.byref(code))
+            k.CloseHandle(h)
+            return bool(ok) and code.value == 259           # STILL_ACTIVE
+        except Exception:
+            return False
+    try:
+        os.kill(int(pid), 0)
+    except PermissionError:
+        return True
+    except (OSError, ProcessLookupError, ValueError):
+        return False
+    return True
 
 
 @contextlib.contextmanager
 def locked(d):
     """Exclusive lock on the feeder's state: many reader processes (scripts/lanes.py) call next/finish at once."""
-    with open(d / "state.lock", "a+") as f:
+    with open(d / "state.lock", "a+", encoding="utf-8") as f:
         _lock_file(f)
         try:
             yield
         finally:
-            try:
-                import fcntl
-                fcntl.flock(f, fcntl.LOCK_UN)
-            except ImportError:
-                import msvcrt
-                f.seek(0); msvcrt.locking(f.fileno(), msvcrt.LK_UNLCK, 1)
+            _loc_rate()._unlock(f)
 
 
 def save(d, s):
     tmp = d / "state.json.tmp"
-    tmp.write_text(json.dumps(s, indent=1))
+    tmp.write_text(json.dumps(s, indent=1), encoding="utf-8")
     tmp.replace(d / "state.json")
 
 
 def log(d, msg):
     line = f"{now().strftime('%H:%M:%S')} {msg}"
-    with open(d / "log.txt", "a") as f:
+    with open(d / "log.txt", "a", encoding="utf-8") as f:
         f.write(line + "\n")
     print(line, flush=True)
 
 
 def q(*args, timeout=600):
     return subprocess.run([sys.executable, str(ROOT / "scripts/queue.py"), *args], cwd=ROOT, capture_output=True,
-                          text=True, timeout=timeout)
+                          text=True, encoding="utf-8", errors="replace", timeout=timeout)
 
 
 def release_many(who, items, notes, tries=6):
@@ -233,8 +264,19 @@ def cmd_run(a):
         lim = meter()
         pace(s, lim)
     s["start_meter"] = lim
+    s.pop("idle_stop", None)
     save(d, s)
     log(d, f"feeder started: budget {a.budget}; {s.get('pace_note')}")
+
+    def on_int(sig, frm):
+        # Ctrl-C (or lanes.py / timeout signalling the whole process group) arrives mid-batch: dying there would leave
+        # the batch's claimed issues neither queued nor released. Stop cleanly instead; a second Ctrl-C quits at once.
+        if (d / "STOP").exists():
+            raise KeyboardInterrupt
+        (d / "STOP").write_text(now().isoformat(), encoding="utf-8")
+        log(d, "interrupted: stopping after the current batch (releases unread issues; interrupt again to quit now)")
+    import signal
+    signal.signal(signal.SIGINT, on_int)
     last_pace = time.time()
     pre_times = []
     no_work_since = None
@@ -272,6 +314,9 @@ def cmd_run(a):
                 with locked(d):
                     s = load(d); s["done"] = True; save(d, s)
                 return
+            if not s.get("idle_stop"):
+                with locked(d):        # nothing left to release: only waiting for readers (lanes.py may stop it now)
+                    s = load(d); s["idle_stop"] = True; save(d, s)
             time.sleep(20)
             continue
         lookahead = max(4, 2 * s["width"])
@@ -315,7 +360,7 @@ def bulk_record(tid, batch):
                 from huggingface_hub import hf_hub_download
                 f = hf_hub_download(BULK_REPO, f"market_local/bulk_regions/{batch}.jsonl.gz", repo_type="dataset")
                 import gzip
-                recs = {j["issue"]: j for j in map(json.loads, gzip.open(f, "rt"))}
+                recs = {j["issue"]: j for j in map(json.loads, gzip.open(f, "rt", encoding="utf-8"))}
             except Exception:
                 recs = None
             _BULK[batch] = (time.time(), recs)
@@ -331,7 +376,7 @@ def usual_pages(lccn):
             if f.parent.name.endswith("_R"):
                 continue    # a re-read of an issue already counted
             try:
-                j = json.loads(f.read_text())
+                j = json.loads(f.read_text(encoding="utf-8"))
             except Exception:
                 continue
             ps = {r["page_seq"] for r in j.get("reports") or [] if not r.get("distant") and r.get("rows")}
@@ -379,7 +424,7 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
         t0 = time.time()
         P, W = t["params"]["params_file"], t["params"]["workdir"]
         try:
-            prm = json.load(open(P))
+            prm = json.load(open(P, encoding="utf-8"))
             rec = bulk_record(t["claimed"].removesuffix("_R"), prm["pages"][0].get("batch", ""))
         except Exception:
             rec = None
@@ -388,24 +433,24 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
             for pg in prm["pages"]:
                 if bases.get(pg["page_seq"]):
                     pg["iiif_base"], pg["resolve"] = bases[pg["page_seq"]], False
-            json.dump(prm, open(P, "w"), indent=1)
+            json.dump(prm, open(P, "w", encoding="utf-8"), indent=1)
             os.makedirs(os.path.join(W, "out"), exist_ok=True)
             json.dump({"issue": t["claimed"], "pages": rec["pages"], "regions": rec["regions"],
                        "pages_without_ocr": rec["pages_without_ocr"], "source": "bulk OCR"},
-                      open(os.path.join(W, "regions.json"), "w"), indent=1)
+                      open(os.path.join(W, "regions.json"), "w", encoding="utf-8"), indent=1)
             out = os.path.join(W, "out", "issue.json")
             if not os.path.exists(out):
                 json.dump({"schema": "market_local/v1", "issue": t["claimed"], "pages_checked": [], "reports": [],
                            "screen": {"regions": len(rec["regions"]), "pages_without_ocr": rec["pages_without_ocr"],
-                                      "source": "bulk OCR"}, "notes": None}, open(out, "w"), indent=1)
+                                      "source": "bulk OCR"}, "notes": None}, open(out, "w", encoding="utf-8"), indent=1)
             pr = subprocess.CompletedProcess([], 0, "bulk", "")
         else:
             pr = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/prelocate.py"), P, W],
-                                capture_output=True, text=True)
+                                capture_output=True, text=True, encoding="utf-8", errors="replace")
         zooms = None
         if pr.returncode == 0:
-            reg = page_filter(t["claimed"], json.load(open(os.path.join(W, "regions.json"))))
-            json.dump(reg, open(os.path.join(W, "regions.json"), "w"), indent=1)
+            reg = page_filter(t["claimed"], json.load(open(os.path.join(W, "regions.json"), encoding="utf-8")))
+            json.dump(reg, open(os.path.join(W, "regions.json"), "w", encoding="utf-8"), indent=1)
             if reg["regions"] or reg.get("pages_without_ocr"):
                 # every zoom the reader needs, fetched now at no model cost; None: the reader fetches its own
                 try:
@@ -425,7 +470,7 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
             log(d, f"prelocate failed for {tid}; releasing: {pr.stderr.strip()[-300:]}")
             q("release", "--who", who, "--id", tid, "--notes", "prelocate failed")
             continue
-        reg = json.load(open(os.path.join(W, "regions.json")))     # page_filter already applied in pre()
+        reg = json.load(open(os.path.join(W, "regions.json"), encoding="utf-8"))     # page_filter already applied in pre()
         if reg["regions"] or reg.get("pages_without_ocr"):
             if zooms is None:
                 log(d, f"zoom pre-fetch failed for {tid}: its reader fetches its own zooms")
@@ -440,7 +485,7 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
             out = os.path.join(W, "out")
             shutil.copy(os.path.join(W, "regions.json"), out)
             v = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/validate_local.py"), P, out],
-                               capture_output=True, text=True)
+                               capture_output=True, text=True, encoding="utf-8", errors="replace")
             if v.returncode == 0:
                 empties.append({"id": tid, "results": out, "items": 0, "tokens": 0,
                                 "notes": "0 regions: nothing to read (feeder)" + (f"; {notes}" if notes else "")})
@@ -449,7 +494,7 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
                 q("release", "--who", who, "--id", tid, "--notes", "validate failed")
     if empties:
         f = d / "empties.json"
-        f.write_text(json.dumps(empties))
+        f.write_text(json.dumps(empties), encoding="utf-8")
         r = q("done-many", "--who", who, "--file", str(f))
         if r.returncode != 0:
             log(d, f"done-many failed: {r.stdout[-300:]}{r.stderr[-300:]}")
@@ -474,12 +519,14 @@ PROMPT = ("Transcribe the local market prices in one newspaper issue. Read {root
           "and `screen`). Reply with one line: local reports, local price rows, distant reports.")
 
 
-def reader_text(it, brief=False):
+def reader_text(it, brief=False, out="json"):
     """The reader prompt for a handed-out issue: the compact one when its zooms were pre-fetched (rules, image list,
-    steps; with brief, only the issue part, for lanes whose own prompt carries the rules), else the old one."""
+    steps; with brief, only the issue part, for lanes whose own prompt carries the rules), else the old one.
+    out="tsv" (`--tsv`, Claude lanes): the reader writes the compact WORKDIR/issue.tsv, which `finish` converts."""
     if it.get("zooms"):
-        f = prefetch_zooms.issue_block if brief else prefetch_zooms.reader_prompt
-        return f(it["task_id"], it["params_file"], it["workdir"], it["zooms"])
+        if brief:
+            return prefetch_zooms.issue_block(it["task_id"], it["params_file"], it["workdir"], it["zooms"], out)
+        return prefetch_zooms.reader_prompt(it["task_id"], it["params_file"], it["workdir"], it["zooms"], out=out)
     return PROMPT.format(root=ROOT, P=it["params_file"], W=it["workdir"])
 
 
@@ -518,7 +565,7 @@ def cmd_next(a):
     for it in give:
         z = f", {len(it['zooms'])} images pre-fetched" if it.get("zooms") else ", no images pre-fetched"
         print(f"\nSTART {it['task_id']}  ({it['regions']} regions{z})\nPROMPT: " +
-              reader_text(it, getattr(a, "brief", False)))
+              reader_text(it, getattr(a, "brief", False), "tsv" if getattr(a, "tsv", False) else "json"))
     if not give:
         print("WAIT: nothing ready yet; run `next --wait 300`" if running < s["width"] else "FULL: wait for a worker to finish, then `finish` and `next`")
 
@@ -545,11 +592,8 @@ def cmd_solo(a):
     d = sdir(a.who)
     s = load(d)
     if s and s.get("pid") and not s.get("solo") and not s.get("done"):
-        try:
-            os.kill(s["pid"], 0)
+        if pid_alive(s["pid"]):
             sys.exit("a background feeder (`run`) is running for this name: use `next`/`finish`, or `stop` it first")
-        except (OSError, ProcessLookupError):
-            pass
     if not s or not s.get("solo"):
         s = {"who": a.who, "budget": "solo", "solo": True, "width": 1, "spent": 0.0, "notes": a.notes,
              "started": now().isoformat(), "stopping": False, "done": False,
@@ -597,18 +641,27 @@ def cmd_finish(a):
     if not it:
         sys.exit(f"{a.id} was not handed out by this feeder")
     P, W = it["params_file"], it["workdir"]
+    tsv = compact_tsv.pending(W)       # the reader wrote the compact issue.tsv (newer than issue.json): convert it
+    fix = "send the worker back with the validator's message, then run finish again"
+    if tsv:
+        fix = f"fix {os.path.join(W, compact_tsv.TSV_NAME)} (report N = its Nth R line), then run the same finish again"
+        try:
+            compact_tsv.to_json(W)
+        except Exception as e:
+            print(f"cannot convert {os.path.join(W, compact_tsv.TSV_NAME)}: {e}")
+            sys.exit(f"FIX NEEDED: {fix}")
     shutil.copy(os.path.join(W, "regions.json"), os.path.join(W, "out"))
     v = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/validate_local.py"), P, os.path.join(W, "out")],
-                       capture_output=True, text=True)
+                       capture_output=True, text=True, encoding="utf-8", errors="replace")
     print(v.stdout.strip())
     if v.returncode != 0:
         print(v.stderr.strip())
-        sys.exit("FIX NEEDED: send the worker back with the validator's message, then run finish again")
+        sys.exit(f"FIX NEEDED: {fix}")
     if not a.tokens and it.get("tok0") is not None:      # solo under Codex: tokens from its session log
         t1 = (probe_for(a.who) or {}).get("tokens_total")
         if t1 is not None and t1 >= it["tok0"]:
             a.tokens = t1 - it["tok0"]
-    rows = sum(len(r.get("rows") or []) for r in json.load(open(os.path.join(W, "out", "issue.json"))).get("reports", [])
+    rows = sum(len(r.get("rows") or []) for r in json.load(open(os.path.join(W, "out", "issue.json"), encoding="utf-8")).get("reports", [])
                if not r.get("distant"))
     took = (now() - dt.datetime.fromisoformat(it["at"])).total_seconds() / 60
     r = q("done", "--who", a.who, "--id", a.id, "--results", os.path.join(W, "out"), "--items", str(rows),
@@ -624,7 +677,7 @@ def cmd_finish(a):
         save(d, s)
     if getattr(a, "next", False) and not s.get("solo"):
         print(f"DONE {a.id}: {rows} local prices. Next issue:", flush=True)
-        cmd_next(argparse.Namespace(who=a.who, wait=300, one=True, brief=a.brief))
+        cmd_next(argparse.Namespace(who=a.who, wait=300, one=True, brief=a.brief, tsv=a.tsv))
         return
     nxt = f'solo --who "{a.who}"' if s.get("solo") else "next"
     print(f"DONE {a.id}: {rows} local prices. Now run `feeder.py {nxt}`.")
@@ -641,7 +694,7 @@ def cmd_stop(a):
         print(f"STOPPED: released {len(items) - len(left)} unread issues." +
               (f" NOT released (run this again): {' '.join(it['task_id'] for it in left)}" if left else ""))
         return
-    (d / "STOP").write_text(now().isoformat())
+    (d / "STOP").write_text(now().isoformat(), encoding="utf-8")
     print("STOP requested: the feeder stops claiming, releases unread issues, and exits when running readers are finished.")
 
 
@@ -676,6 +729,8 @@ def main():
             p.add_argument("--one", action="store_true", help="hand out at most one issue (one reader process per call)")
         if n in ("next", "finish"):
             p.add_argument("--brief", action="store_true", help="print only the issue part of the reader prompt (lanes)")
+            p.add_argument("--tsv", action="store_true", help="readers write the compact WORKDIR/issue.tsv instead of "
+                           "issue.json (Claude lanes); `finish` converts it (finish always converts a newer issue.tsv)")
         if n == "finish":
             p.add_argument("id")
             p.add_argument("--tokens", type=int, default=0)
