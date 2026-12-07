@@ -13,4 +13,4 @@ CODEX / OPENAI AND GEMINI: follow AGENTS.md on main.
 
 CLAUDE SESSIONS: you may get `<id>_R` market_local tasks first. They are blind re-reads of issues a non-Claude model read. Do them like any issue, and don't look at the first reading.
 
-AUTOMATIC: the paper screen (a sample of each paper-decade first; the rest of a decade only if it prints local markets), finishing empty issues, the usual-pages filter, and bulk OCR pre-location. Nothing to do on your side.
+AUTOMATIC: the monthly sample (one issue per paper per month, since 2026-12-07; the queue offers only those), the paper screen (a sample of each paper-decade first; the rest of a decade only if it prints local markets), finishing empty issues, the usual-pages filter, and bulk OCR pre-location. Nothing to do on your side.
