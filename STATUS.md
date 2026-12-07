@@ -10,7 +10,7 @@ Generated 2026-12-07 22:34 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 282910 | 0 | 0 | 167 | 0 | 6191 |
+| market_local | 282911 | 0 | 0 | 166 | 0 | 6191 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -25,7 +25,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 21:49 |  | 0 | 41 | 876 | 21 min ago |  |  |  |  |
 | Nathan Nguyen | 2026-12-07 21:34 |  | 0 | 300 | 5662 | 104 min ago | 4% | 31% | 2026-12-09 18:00 | 104 min ago |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 7 | 29 | 819 | 116 min ago |  |  |  | 116 min ago |
-| Krutarth | 2026-12-07 22:31 |  | 55 | 342 | 7385 | 2.3 h ago |  |  |  |  |
+| Krutarth | 2026-12-07 22:31 |  | 54 | 342 | 7385 | 2.3 h ago |  |  |  |  |
 | term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 3.9 h ago |  |  |  |  |
 | Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 5.4 h ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 7.8 h ago |  | 20% | 2026-12-12 09:58 | 7.8 h ago |
@@ -44,7 +44,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 40.0 h ago |  |  |  |  |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 41.8 h ago |  |  |  |  |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 42.5 h ago |  |  |  |  |
-| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 43.4 h ago |  |  |  |  |
+| Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 43.5 h ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 2.1 d ago |  |  |  |  |
 | Claude pilot L |  |  | 0 | 1 | 25 | 2.2 d ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 2.2 d ago |  |  |  |  |
@@ -127,7 +127,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027691_18740716e1 | market_local | Krutarth | 2026-12-07 20:08 | 2.4 h |
 | ML_sn87076843_18740626e1 | market_local | Krutarth | 2026-12-07 20:08 | 2.4 h |
 | ML_sn92056106_18740312e1 | market_local | Krutarth | 2026-12-07 20:08 | 2.4 h |
-| ML_sn83035083_18740716e1 | market_local | Krutarth | 2026-12-07 20:06 | 2.5 h |
 | ML_sn85038088_18740619e1 | market_local | Krutarth | 2026-12-07 20:06 | 2.5 h |
 | ML_sn82016419_18740417e1_R | market_local | Krutarth | 2026-12-07 20:06 | 2.5 h |
 | ML_sn84022835_18740402e1 | market_local | Krutarth | 2026-12-07 20:06 | 2.5 h |
@@ -275,6 +274,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 22:34 | ML_sn83035083_18740716e1 | Krutarth | reader run hit the session's 2-hour limit; released unread |
 | 2026-12-07 22:34 | ML_sn83035083_18740521e1 | Krutarth | reader run hit the session's 2-hour limit; released unread |
 | 2026-12-07 22:34 | ML_sn82016419_18740626e1 | Krutarth | reader run hit the session's 2-hour limit; released unread |
 | 2026-12-07 21:46 | ML_sn84038485_18731113e1 | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
@@ -284,4 +284,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 21:46 | ML_sn87076843_18740116e1 | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
 | 2026-12-07 21:46 | ML_sn84038485_18750527e1_R | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
 | 2026-12-07 21:46 | ML_sn85034457_18731127e1 | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
-| 2026-12-07 21:46 | ML_sn84027398_18750218e1_R | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |

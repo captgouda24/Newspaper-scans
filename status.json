@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T22:34:34.730158+00:00",
+ "generated": "2026-12-07T22:34:41.674425+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 282910,
+   "ready": 282911,
    "held": 0,
    "pilot": 0,
-   "claimed": 167,
+   "claimed": 166,
    "stale": 0,
    "done": 6191
   },
@@ -84,7 +84,7 @@
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-07T22:34:36.331220+00:00",
+  "generated": "2026-12-07T22:34:43.218025+00:00",
   "active_min": 30,
   "people": [
    {
@@ -96,7 +96,7 @@
     },
     "oldest_claim": "2026-12-07T18:05:05.333056+00:00",
     "last": "2026-12-07T22:34:13.290267+00:00",
-    "done_1h": 483,
+    "done_1h": 482,
     "done_24h": 3674,
     "done_7d": 3674,
     "hours_7d": 19.08,
@@ -176,9 +176,9 @@
    {
     "who": "Krutarth",
     "status": "idle",
-    "open": 55,
+    "open": 54,
     "open_by_type": {
-     "market_local": 55
+     "market_local": 54
     },
     "oldest_claim": "2026-12-07T19:53:59.135372+00:00",
     "last": "2026-12-07T20:14:49.663179+00:00",
@@ -591,7 +591,7 @@
   ],
   "types": {
    "market_local": {
-    "done_1h": 581,
+    "done_1h": 580,
     "done_24h": 6191,
     "done_7d": 6191,
     "hours_7d": 85.22,
@@ -700,7 +700,7 @@
    }
   },
   "working_now": 4,
-  "done_1h": 581,
+  "done_1h": 580,
   "done_24h": 6191,
   "hours_24h": 85.2
  },
@@ -816,7 +816,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -966,7 +966,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -997,7 +997,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -1077,7 +1077,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1141,7 +1141,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 2,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1286,7 +1286,7 @@
    "done": 342,
    "items": 7385,
    "last": "2026-12-07T20:14:49.663179+00:00",
-   "open": 55,
+   "open": 54,
    "by_type": {
     "market_local": {
      "tasks": 339,
@@ -1507,7 +1507,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 38,
+    "issues_complete": 26,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1542,7 +1542,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 80,
+    "issues_complete": 88,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -2993,13 +2993,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn83035083_18740716e1",
-   "type": "market_local",
-   "who": "Krutarth",
-   "claimed_at": "2026-12-07T20:06:00.775387+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84038485_18730925e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
@@ -3862,6 +3855,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-07T22:34:40.399060+00:00",
+   "task_id": "ML_sn83035083_18740716e1",
+   "who": "Krutarth",
+   "why": "reader run hit the session's 2-hour limit; released unread"
+  },
+  {
    "at": "2026-12-07T22:34:33.584890+00:00",
    "task_id": "ML_sn83035083_18740521e1",
    "who": "Krutarth",
@@ -3912,12 +3911,6 @@
   {
    "at": "2026-12-07T21:46:07.019909+00:00",
    "task_id": "ML_sn85034457_18731127e1",
-   "who": "Alexander",
-   "why": "unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread"
-  },
-  {
-   "at": "2026-12-07T21:46:01.236816+00:00",
-   "task_id": "ML_sn84027398_18750218e1_R",
    "who": "Alexander",
    "why": "unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread"
   }
