@@ -10,7 +10,7 @@ Generated 2026-12-07 22:42 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 282850 | 0 | 0 | 155 | 0 | 6272 |
+| market_local | 282851 | 0 | 0 | 154 | 0 | 6272 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -25,14 +25,14 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 9 | 653 | 11023 | 5 min ago | 61% | 53% | 2026-12-09 17:00 | 5 min ago |
 | Nathan Nguyen | 2026-12-07 21:34 |  | 0 | 300 | 5662 | 112 min ago | 4% | 31% | 2026-12-09 18:00 | 112 min ago |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 7 | 29 | 819 | 2.1 h ago |  |  |  | 2.1 h ago |
-| Krutarth | 2026-12-07 22:31 |  | 46 | 342 | 7385 | 2.5 h ago |  |  |  |  |
+| Krutarth | 2026-12-07 22:31 |  | 45 | 342 | 7385 | 2.5 h ago |  |  |  |  |
 | term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 4.0 h ago |  |  |  |  |
 | Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 5.5 h ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 8.0 h ago |  | 20% | 2026-12-12 09:58 | 8.0 h ago |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 40 | 100 | 13256 | 9.8 h ago | 3% | 85% | 2026-12-07 11:00 | 16.3 h ago |
 | Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 12:39 |  | 0 | 1 | 0 | 10.0 h ago |  |  |  |  |
 | Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 19.0 h ago | 66% | 61% | 2026-12-08 19:00 | 19.0 h ago |
-| Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 19.1 h ago |  | 88% | 2026-12-11 14:00 | 21.0 h ago |
+| Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 19.2 h ago |  | 88% | 2026-12-11 14:00 | 21.0 h ago |
 | Claude (owner session, compact test) |  |  | 3 | 14 | 119 | 20.1 h ago |  |  |  |  |
 | AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 21.0 h ago | 77% | 24% | 2026-12-10 01:00 | 21.0 h ago |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 21.8 h ago |  |  |  |  |
@@ -83,8 +83,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038158_18750930e1_R | market_local | Alexander | 2026-12-07 22:26 | 16 min |
 | ML_sn85038115_18760118e1_R | market_local | Alexander | 2026-12-07 22:26 | 16 min |
 | ML_sn82016419_18760218e1_R | market_local | Alexander | 2026-12-07 22:26 | 16 min |
-| ML_sn85038158_18750916e1_R | market_local | Alexander | 2026-12-07 22:24 | 18 min |
-| ML_sn85038158_18750520e1_R | market_local | Alexander | 2026-12-07 22:24 | 18 min |
+| ML_sn85038158_18750916e1_R | market_local | Alexander | 2026-12-07 22:24 | 19 min |
+| ML_sn85038158_18750520e1_R | market_local | Alexander | 2026-12-07 22:24 | 19 min |
 | ML_sn85026241_18750624e1_R | market_local | Lea | 2026-12-07 21:56 | 46 min |
 | ML_sn85026034_18750917e1_R | market_local | Lea | 2026-12-07 21:56 | 46 min |
 | ML_sn84038485_18750527e1_R | market_local | Lea | 2026-12-07 21:56 | 46 min |
@@ -108,7 +108,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038088_18740717e1 | market_local | Krutarth | 2026-12-07 20:13 | 2.5 h |
 | ML_sn85038180_18740716e1 | market_local | Krutarth | 2026-12-07 20:13 | 2.5 h |
 | ML_sn92056106_18740611e1 | market_local | Krutarth | 2026-12-07 20:13 | 2.5 h |
-| ML_sn84028821_18740716e1_R | market_local | Krutarth | 2026-12-07 20:13 | 2.5 h |
 | ML_sn84027186_18740717e1 | market_local | Krutarth | 2026-12-07 20:11 | 2.5 h |
 | ML_sn87076794_18740716e1 | market_local | Krutarth | 2026-12-07 20:11 | 2.5 h |
 | ML_sn85038222_18740625e1 | market_local | Krutarth | 2026-12-07 20:11 | 2.5 h |
@@ -263,6 +262,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 22:42 | ML_sn84028821_18740716e1_R | Krutarth | reader run hit the session's 2-hour limit; released unread |
 | 2026-12-07 22:42 | ML_sn84028490_18740820e1 | Krutarth | reader run hit the session's 2-hour limit; released unread |
 | 2026-12-07 22:42 | ML_sn84028490_18740319e1_R | Krutarth | reader run hit the session's 2-hour limit; released unread |
 | 2026-12-07 22:41 | ML_sn84028194_18740516e1 | Krutarth | reader run hit the session's 2-hour limit; released unread |
@@ -272,4 +272,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 22:34 | ML_sn84020109_18740319e1_R | Krutarth | reader run hit the session's 2-hour limit; released unread |
 | 2026-12-07 22:34 | ML_sn84020109_18740219e1 | Krutarth | reader run hit the session's 2-hour limit; released unread |
 | 2026-12-07 22:34 | ML_sn83035083_18740716e1 | Krutarth | reader run hit the session's 2-hour limit; released unread |
-| 2026-12-07 22:34 | ML_sn83035083_18740521e1 | Krutarth | reader run hit the session's 2-hour limit; released unread |
