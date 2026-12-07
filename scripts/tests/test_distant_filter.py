@@ -97,10 +97,10 @@ def test_filter_regions_and_apply():
     assert "distant_filter" not in out
 
 
-def test_feeder_flag_off_by_default():
+def test_feeder_flag_on_by_default():
     os.environ.pop("MARKET_DISTANT_FILTER", None)
     src = (ROOT / "scripts" / "markets" / "feeder.py").read_text(encoding="utf-8")
-    assert 'os.environ.get("MARKET_DISTANT_FILTER", "0") == "1"' in src
+    assert 'os.environ.get("MARKET_DISTANT_FILTER", "1") != "0"' in src
 
 
 if __name__ == "__main__":

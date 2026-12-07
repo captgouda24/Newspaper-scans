@@ -433,9 +433,11 @@ def spot_filter(tid, reg, prm):
 
 # ---------------------------------------------------------------- distant-market filter (scripts/markets/distant_filter.py)
 # Drop regions whose OCR heading names a big distant market (Chicago, New York, ...) with no local cue, before a reader
-# sees them; never the paper's own city's market. OFF by default: replay in output/cost_tests/distant_filter.md.
-# Turn on with MARKET_DISTANT_FILTER=1. 1 in USUAL_AUDIT issues is left whole, to keep measuring what it would drop.
-DISTANT_FILTER = os.environ.get("MARKET_DISTANT_FILTER", "0") == "1"
+# sees them; never the paper's own city's market. ON (owner's decision, 2026-12-07; replay in
+# output/cost_tests/distant_filter.md: 0 of 440 local reports lost, about 7.5% of reader cost saved). What it drops is
+# recorded in each issue's regions.json ("distant_filter"). 1 in USUAL_AUDIT issues is left whole, to keep measuring
+# what it would drop. MARKET_DISTANT_FILTER=0 turns it off (development only: main's code is what everyone runs).
+DISTANT_FILTER = os.environ.get("MARKET_DISTANT_FILTER", "1") != "0"
 
 
 def distant_filter(tid, reg, prm, W):
