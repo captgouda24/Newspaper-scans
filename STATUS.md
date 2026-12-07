@@ -10,7 +10,7 @@ Generated 2026-12-07 01:58 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046008 | 0 | 0 | 82 | 0 | 296 |
+| market_local | 2046008 | 0 | 0 | 81 | 0 | 297 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 52 | 65 | 5629 | 0 min ago |  | 88% | 2026-12-11 14:00 | 16 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 51 | 66 | 5659 | 0 min ago |  | 88% | 2026-12-11 14:00 | 16 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 16 | 14 | 255 | 2 min ago |  | 5% | 2026-12-12 09:58 | 2 min ago |
 | Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 0 | 108 | 26156 | 5 min ago | 57% | 60% | 2026-12-08 19:00 | 5 min ago |
 | AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 14 min ago | 77% | 24% | 2026-12-10 01:00 | 14 min ago |
@@ -29,11 +29,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 108 min ago | 18% | 18% | 2026-12-11 16:00 | 108 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 4.8 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 4.8 h ago | 35% | 85% | 2026-12-07 11:00 | 4.8 h ago |
-| Nathan Nguyen | 2026-12-07 01:34 |  | 0 | 100 | 4631 | 6.8 h ago | 81% | 24% | 2026-12-09 18:00 | 6.8 h ago |
+| Nathan Nguyen | 2026-12-07 01:34 |  | 0 | 100 | 4631 | 6.9 h ago | 81% | 24% | 2026-12-09 18:00 | 6.8 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 17.5 h ago |  | 99% | 2026-12-09 20:00 | 17.5 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 18.9 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 19.4 h ago |  |  |  |  |
-| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 19.5 h ago |  |  |  |  |
+| Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 19.6 h ago |  |  |  |  |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 21.2 h ago |  |  |  |  |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 21.9 h ago |  |  |  |  |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 22.8 h ago |  |  |  |  |
@@ -93,7 +93,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027239_18700518e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:54 | 4 min |
 | ML_sn84020109_18790828e1 | market_local | Claude (owner session) | 2026-12-07 01:48 | 10 min |
 | ML_sn87076794_18781226e1 | market_local | Claude (owner session) | 2026-12-07 01:48 | 10 min |
-| ML_sn95073194_18780828e1 | market_local | Claude (owner session) | 2026-12-07 01:48 | 10 min |
 | ML_sn85033637_18790930e1 | market_local | Claude (owner session) | 2026-12-07 01:48 | 10 min |
 | ML_sn84028194_18781228e1 | market_local | Claude (owner session) | 2026-12-07 01:48 | 10 min |
 | ML_sn85034457_18711228e1_R | market_local | Claude (owner session) | 2026-12-07 01:48 | 10 min |
@@ -152,6 +151,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn95073194_18780828e1 | market_local | Claude (owner session) | 2026-12-07 01:58 | 10 min |  | 1 regions; reader 1 min; width 24; feeder; lanes.py claude x24 |
 | ML_sn92056106_18721128e1_R | market_local | Claude (owner session) | 2026-12-07 01:58 | 10 min |  | 2 regions; reader 1 min; width 24; feeder; lanes.py claude x24 |
 | ML_sn85033611_18760706e1 | market_local | Claude (owner session) | 2026-12-07 01:58 | 10 min |  | 1 regions; reader 1 min; width 24; feeder; lanes.py claude x24 |
 | ML_sn84028271_18791127e1 | market_local | Claude (owner session) | 2026-12-07 01:57 | 14 min |  | 3 regions; reader 3 min; width 24; feeder; lanes.py claude x24 |
@@ -176,7 +176,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn82016419_18781227e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:44 | 6 min |  | budget: this 5-hour window (meter 7% at start); general-purpose worker (scan-worker type unavailable in this session); model Opus 5.5 |
 | ML_sn82015854_18760831e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:44 | 17 min |  | budget: this 5-hour window (meter 7% at start); general-purpose worker (scan-worker type unavailable in this session); model Opus 5.5 |
 | ML_sn82015486_18711228e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:43 | 30 min |  | budget: this 5-hour window (meter 7% at start); general-purpose worker (scan-worker type unavailable in this session); model Opus 5.5 |
-| ML_sn85026421_18781226e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:43 | 5 min |  | 2 regions; reader 2 min; width 4; feeder; budget: this 5-hour window (meter 7% at start); general-purpose worker (scan-worker type unavai... |
 
 ## Recently released (latest 10)
 
