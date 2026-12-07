@@ -10,7 +10,7 @@ Generated 2026-12-07 12:01 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 287334 | 0 | 0 | 67 | 0 | 1186 |
+| market_local | 287334 | 0 | 0 | 65 | 0 | 1188 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 7 | 339 | 1428 | 0 min ago |  | 4% | 2026-12-14 02:01 | 0 min ago |
+| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 5 | 341 | 1428 | 0 min ago |  | 4% | 2026-12-14 02:01 | 0 min ago |
 | Lea | 2026-12-07 08:16 |  | 11 | 155 | 1063 | 1 min ago | 5% | 1% | 2026-12-12 05:00 | 8.9 h ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 12 | 143 | 1495 | 1 min ago |  | 16% | 2026-12-12 09:58 | 1 min ago |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 34 | 56 | 12727 | 2 min ago | 3% | 85% | 2026-12-07 11:00 | 5.6 h ago |
@@ -69,8 +69,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027670_18930309e1 | market_local | Lorenzo Ruffino | 2026-12-07 11:58 | 3 min |
 | ML_sn85067023_18980526e1_R | market_local | Lorenzo Ruffino | 2026-12-07 11:58 | 3 min |
 | ML_2017270205_18980526e1_R | market_local | Lorenzo Ruffino | 2026-12-07 11:58 | 3 min |
-| ML_sn87075213_18980528e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 11:57 | 4 min |
-| ML_sn87075213_18971229e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 11:57 | 4 min |
 | ML_2017270205_18961126e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 11:57 | 4 min |
 | ML_sn87076839_18980118e1 | market_local | Lea | 2026-12-07 11:55 | 6 min |
 | ML_sn85029677_18900725e1 | market_local | Lea | 2026-12-07 11:55 | 6 min |
@@ -141,6 +139,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn87075213_18980528e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 12:01 | 4 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
+| ML_sn87075213_18971229e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 12:01 | 4 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
 | ML_sn97070614_18971126e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 12:00 | 8 min |  | 2 regions; reader 6 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn87058235_18970525e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 12:00 | 3 min |  | 2 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn85032801_18940623e1 | market_local | Lea | 2026-12-07 12:00 | 54 min |  | 0 regions; reader 4 min; width 16; feeder; lanes.py claude x16 |
@@ -164,8 +164,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_2023271001_18921028e1_R | market_local | Lea | 2026-12-07 11:56 | 50 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
 | ML_sn85038709_18941130e1 | market_local | Lea | 2026-12-07 11:56 | 50 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
 | ML_sn87075269_18940830e1_R | market_local | Lea | 2026-12-07 11:55 | 50 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
-| ML_sn84025833_18941123e1_R | market_local | Lea | 2026-12-07 11:55 | 50 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
-| ML_sn84025833_18941109e1_R | market_local | Lea | 2026-12-07 11:55 | 49 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
 
 ## Recently released (latest 10)
 
