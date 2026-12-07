@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:07:15.967376+00:00",
+ "generated": "2026-12-07T00:07:21.184499+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 2353886,
    "held": 0,
    "pilot": 0,
-   "claimed": 14,
+   "claimed": 13,
    "stale": 0,
-   "done": 53
+   "done": 54
   },
   "market_tables": {
    "ready": 10,
@@ -67,14 +67,14 @@
  },
  "local_markets": {
   "screen_total": 26723,
-  "screen_done": 10,
+  "screen_done": 11,
   "eras_total": 6265,
   "eras_open": 17,
   "eras_closed": 0,
   "issues_skipped": 0,
   "issues_total": 2353952,
   "issues_quarterly": 0,
-  "issues_done": 52,
+  "issues_done": 53,
   "issues_with_local": 20,
   "price_rows": 921,
   "papers_total": 3173,
@@ -246,7 +246,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,7 +277,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 6,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -326,7 +326,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -365,13 +365,13 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 47,
+   "done": 48,
    "items": 25156,
-   "last": "2026-12-07T00:06:19.379059+00:00",
-   "open": 14,
+   "last": "2026-12-07T00:06:26.865224+00:00",
+   "open": 13,
    "by_type": {
     "market_local": {
-     "tasks": 29,
+     "tasks": 30,
      "items": 645
     },
     "dun_refbook_pages": {
@@ -383,11 +383,11 @@
      "items": 399
     }
    },
-   "done_24h": 45,
-   "done_7d": 47,
+   "done_24h": 46,
+   "done_7d": 48,
    "first": "2026-12-05T21:42:58.801741+00:00",
    "limits": {
-    "at": "2026-12-07T00:06:21.557481+00:00",
+    "at": "2026-12-07T00:06:28.968201+00:00",
     "five_hour": {
      "used_pct": 17.0,
      "resets_at": "2026-12-07T04:50:00+00:00"
@@ -441,7 +441,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -587,7 +587,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 36,
+    "issues_complete": 29,
     "market_reports": 69,
     "quotes": 763
    },
@@ -622,7 +622,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 85,
+    "issues_complete": 93,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1071,13 +1071,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84024207_18700526e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T23:55:30.094555+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn82015486_18701124e1",
    "type": "market_local",
    "who": "Ame",
@@ -1170,6 +1163,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn84024207_18700526e1",
+   "type": "market_local",
+   "who": "Ame",
+   "claimed_at": "2026-12-06T23:55:30.094555+00:00",
+   "done_at": "2026-12-07T00:06:26.865224+00:00",
+   "items": 0,
+   "tokens": 18407,
+   "usage": "53% \u2192 55%",
+   "notes": "model Opus 5.5; budget: until queue empty/stop/usage low; 3 regions; 3 regions: 2 produce ads without prices, 1 article; no market; usage 53%->55% (batch of 16 read issues)"
+  },
   {
    "task_id": "ML_sn86079037_18700831e1",
    "type": "market_local",
@@ -1708,17 +1712,6 @@
    "tokens": 0,
    "usage": "",
    "notes": "0 regions: nothing to read (prelocate_batch); test of prelocate_batch"
-  },
-  {
-   "task_id": "ML_sn85038222_18700113e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T22:41:22.380663+00:00",
-   "done_at": "2026-12-06T22:46:52.774364+00:00",
-   "items": 30,
-   "tokens": 21850,
-   "usage": "49% \u2192 49%",
-   "notes": "2 regions p2-3: McArthur Market p3 (30 rows); p2 store ad skipped; model: Opus 5.5 (claude-opus-5-5), scan-worker; budget: 3 tasks this session; batch of 3 run in parallel, usage 49%->49% for whole batch"
   }
  ],
  "released": [
