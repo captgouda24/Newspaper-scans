@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-07 00:34 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-07 00:35 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -10,7 +10,7 @@ Generated 2026-12-07 00:34 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046285 | 0 | 0 | 1 | 0 | 77 |
+| market_local | 2046285 | 0 | 0 | 0 | 0 | 78 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-07 00:30 | dun_refbook_pages: pass | 1 | 65 | 25641 | 0 min ago | 24% | 55% | 2026-12-08 19:00 | 0 min ago |
+| Ame | 2026-12-07 00:30 | dun_refbook_pages: pass | 0 | 66 | 25642 | 0 min ago | 24% | 55% | 2026-12-08 19:00 | 0 min ago |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 1 min ago |  | 86% | 2026-12-11 14:00 | 1 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:28 |  | 0 | 0 | 0 | 6 min ago |  |  |  |  |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 25 min ago | 18% | 18% | 2026-12-11 16:00 | 25 min ago |
@@ -36,7 +36,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 21.5 h ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 27.7 h ago |  |  |  |  |
 | Claude pilot L |  |  | 0 | 1 | 25 | 29.9 h ago |  |  |  |  |
-| Claude pilot K |  |  | 0 | 1 | 25 | 30.1 h ago |  |  |  |  |
+| Claude pilot K |  |  | 0 | 1 | 25 | 30.2 h ago |  |  |  |  |
 | Claude pilot E |  |  | 0 | 4 | 100 | 30.2 h ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 30.2 h ago |  |  |  |  |
 | Claude pilot G |  |  | 0 | 2 | 50 | 30.3 h ago |  |  |  |  |
@@ -52,7 +52,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn84028385_18700525e1 | market_local | Ame | 2026-12-07 00:31 | 4 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.5 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.5 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.5 h |
@@ -68,6 +67,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn84028385_18700525e1 | market_local | Ame | 2026-12-07 00:35 | 4 min | 55% → 55% | usage 55%->55% (weekly, meter probe); local reports/rows/distant 3/76/4. Opus, scan-worker. |
 | ML_sn87076794_18700610e1 | market_local | Ame | 2026-12-07 00:34 | 4 min | 55% → 55% | usage 55%->55% (weekly, meter probe); local reports/rows/distant 3/59/4. Opus, scan-worker. |
 | ML_sn84027239_18700216e1 | market_local | Ame | 2026-12-07 00:34 | 4 min | 55% → 55% | usage 55%->55% (weekly, meter probe); 4 local reports/102 rows: pages 2 and 3 print the same two McGregor columns (D. Allen hides/wool; M... |
 | ML_sn85038229_18700415e1 | market_local | Ame | 2026-12-07 00:34 | 3 min | 55% → 55% | usage 55%->55% (weekly, meter probe); Fremont Retail Market p3, 71 rows; Toledo Market p3 recorded as distant (Fremont ~30 mi away; judge... |
@@ -92,7 +92,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027183_18700830e1 | market_local | Ame | 2026-12-07 00:07 | 12 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 3 regions; 0 local; 8 distant (NY, Chicago, Cincinnati, St. Louis, Milwaukee, C... |
 | ML_sn82015486_18700113e1 | market_local | Ame | 2026-12-07 00:07 | 12 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; MARKETS table: White Cloud local, St. Joseph recorded local (nearby;... |
 | ML_sn84024207_18700526e1 | market_local | Ame | 2026-12-07 00:06 | 11 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 3 regions; 3 regions: 2 produce ads without prices, 1 article; no market; usage... |
-| ML_sn86079037_18700831e1 | market_local | Ame | 2026-12-07 00:06 | 11 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; Martin's Wanted notice, no prices; no market; usage 53%->55% (batch ... |
 
 ## Recently released (latest 10)
 
