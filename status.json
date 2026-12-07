@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T08:49:35.729997+00:00",
+ "generated": "2026-12-07T08:49:41.234152+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 287637,
+   "ready": 287638,
    "held": 0,
    "pilot": 0,
-   "claimed": 78,
+   "claimed": 77,
    "stale": 0,
    "done": 827
   },
@@ -84,7 +84,7 @@
   "papers_with_local": 75
  },
  "activity": {
-  "generated": "2026-12-07T08:49:36.879618+00:00",
+  "generated": "2026-12-07T08:49:42.410820+00:00",
   "active_min": 30,
   "people": [
    {
@@ -135,9 +135,9 @@
    {
     "who": "Alexander",
     "status": "working",
-    "open": 7,
+    "open": 6,
     "open_by_type": {
-     "market_local": 7
+     "market_local": 6
     },
     "oldest_claim": "2026-12-07T08:37:20.688255+00:00",
     "last": "2026-12-07T08:37:20.715808+00:00",
@@ -758,7 +758,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -908,7 +908,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1052,7 +1052,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1136,7 +1136,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1351,7 +1351,7 @@
    "done": 113,
    "items": 1901,
    "last": "2026-12-07T08:37:20.715808+00:00",
-   "open": 7,
+   "open": 6,
    "by_type": {
     "market_local": {
      "tasks": 113,
@@ -1383,7 +1383,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 38,
+    "issues_complete": 36,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1418,7 +1418,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 82,
+    "issues_complete": 84,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -2190,13 +2190,6 @@
    "type": "market_local",
    "who": "Lorenzo Ruffino",
    "claimed_at": "2026-12-07T07:20:10.798111+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85029677_18900725e1",
-   "type": "market_local",
-   "who": "Alexander",
-   "claimed_at": "2026-12-07T08:37:20.706512+00:00",
    "stale": false
   },
   {
@@ -3076,6 +3069,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-07T08:49:40.197733+00:00",
+   "task_id": "ML_sn85029677_18900725e1",
+   "who": "Alexander",
+   "why": "prelocate failed"
+  },
+  {
    "at": "2026-12-07T08:49:34.841763+00:00",
    "task_id": "ML_sn85032490_18900311e1",
    "who": "Alexander",
@@ -3126,12 +3125,6 @@
   {
    "at": "2026-12-07T08:15:24.701791+00:00",
    "task_id": "ML_sn85029302_18891130e1_R",
-   "who": "Krutarth",
-   "why": "user stopped the run; feeder interrupted before reading; released unread"
-  },
-  {
-   "at": "2026-12-07T08:15:18.312176+00:00",
-   "task_id": "ML_sn84029853_18900827e1",
    "who": "Krutarth",
    "why": "user stopped the run; feeder interrupted before reading; released unread"
   }
