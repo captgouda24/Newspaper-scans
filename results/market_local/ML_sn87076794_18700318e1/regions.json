@@ -1,0 +1,95 @@
+{
+ "issue": "ML_sn87076794_18700318e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18700318_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.415,
+    0.692,
+    0.529,
+    0.826
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WKKKXY BY BUSINESS If IS.\nDuring the past Week trade has materially\nrevived, and the market is now Ann. In the\nmatter of Butter, Eggs ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18700318_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.507,
+    0,
+    0.625,
+    0.203
+   ],
+   "ocr_hint": "White J SVtS 7i Corn 77,574 Oats No. 1,\n47. RyeSVV Pork $2B 5t29 30. Lard li t\nVk Ham ltijIX. Shoulde.-s lia 121 Bacon\nli Dressed Hogs 1U.S1L Eutter2.i:2. Chera",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18700318_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.315,
+    0.328,
+    0.424,
+    0.416
+   ],
+   "ocr_hint": "Corn is per bushel 40cts; Ulieat,\n85cts; Barley, 50cts; Oats, .33 cts;",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.415,
+     0.848,
+     0.53,
+     0.991
+    ],
+    "ocr_hint": "Wool 40 to\nFOREIGN MARKETS.\nNew York, March 16. Flour Western\nU j55 70; Kound hoop Ohio f 1 SOrje 00; Kye\nflour ft sa 40. Wheat No. 3. spring tl 00\n1 05; White ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
