@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T05:28:15.291627+00:00",
+ "generated": "2026-12-07T05:28:31.292403+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 287803,
+   "ready": 287794,
    "held": 0,
    "pilot": 0,
-   "claimed": 57,
+   "claimed": 67,
    "stale": 0,
    "done": 642
   },
@@ -84,18 +84,18 @@
   "papers_with_local": 68
  },
  "activity": {
-  "generated": "2026-12-07T05:28:16.838189+00:00",
+  "generated": "2026-12-07T05:28:33.098398+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Lea",
     "status": "working",
-    "open": 8,
+    "open": 18,
     "open_by_type": {
-     "market_local": 8
+     "market_local": 18
     },
     "oldest_claim": "2026-12-07T05:03:18.998869+00:00",
-    "last": "2026-12-07T05:28:13.848686+00:00",
+    "last": "2026-12-07T05:28:29.505363+00:00",
     "done_1h": 22,
     "done_24h": 35,
     "done_7d": 35,
@@ -756,7 +756,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -945,7 +945,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 34,
+    "issues_complete": 26,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1023,7 +1023,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1138,7 +1138,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 92,
+    "issues_complete": 94,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1214,7 +1214,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1323,7 +1323,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1354,7 +1354,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -1450,8 +1450,8 @@
    "calib": [],
    "done": 35,
    "items": 482,
-   "last": "2026-12-07T05:28:13.848686+00:00",
-   "open": 8,
+   "last": "2026-12-07T05:28:29.505363+00:00",
+   "open": 18,
    "by_type": {
     "market_local": {
      "tasks": 35,
@@ -2351,6 +2351,76 @@
    "type": "market_local",
    "who": "Alexander",
    "claimed_at": "2026-12-07T05:18:14.209461+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn82015080_18870525e1",
+   "type": "market_local",
+   "who": "Lea",
+   "claimed_at": "2026-12-07T05:28:29.478245+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85029677_18830830e1",
+   "type": "market_local",
+   "who": "Lea",
+   "claimed_at": "2026-12-07T05:28:29.480582+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85029677_18860529e1",
+   "type": "market_local",
+   "who": "Lea",
+   "claimed_at": "2026-12-07T05:28:29.482498+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85025948_18861125e1_R",
+   "type": "market_local",
+   "who": "Lea",
+   "claimed_at": "2026-12-07T05:28:29.492454+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84027670_18870825e1",
+   "type": "market_local",
+   "who": "Lea",
+   "claimed_at": "2026-12-07T05:28:29.494673+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84027101_18870830e1",
+   "type": "market_local",
+   "who": "Lea",
+   "claimed_at": "2026-12-07T05:28:29.496871+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn83025167_18871124e1",
+   "type": "market_local",
+   "who": "Lea",
+   "claimed_at": "2026-12-07T05:28:29.499023+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87075048_18871126e1",
+   "type": "market_local",
+   "who": "Lea",
+   "claimed_at": "2026-12-07T05:28:29.501138+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn96076817_18871126e1",
+   "type": "market_local",
+   "who": "Lea",
+   "claimed_at": "2026-12-07T05:28:29.503238+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84030038_18871230e1",
+   "type": "market_local",
+   "who": "Lea",
+   "claimed_at": "2026-12-07T05:28:29.505363+00:00",
    "stale": false
   }
  ],
