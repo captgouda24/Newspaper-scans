@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn85026421_18760817e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.726,
+     0.336,
+     0.852,
+     0.534
+    ],
+    "ocr_hint": "CINCINNATI Flour Quotations ranee as foi\nlows; Patent, 96 60&8; faucy, f 5 lHja7 25: family\n1 MV ...li.r \"71. ... a Jv... Ot. ....\nf I 75m3 60. Kje Hour is quie",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "box": [
+     0.731,
+     0.63,
+     0.855,
+     0.795
+    ],
+    "ocr_hint": "STOCK MARKETS.\nCINCINNATI. Cattle Common to medium,\nIN Ul AN Aim.13 Catt le, rime to extra butch'\n-lame, pi\nNEW YOUK. Cattle Sales were made of a few\nBUFFALO. K",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
