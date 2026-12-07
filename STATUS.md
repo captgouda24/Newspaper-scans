@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-07 19:15 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-07 19:16 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -10,7 +10,7 @@ Generated 2026-12-07 19:15 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 284236 | 0 | 0 | 135 | 0 | 4703 |
+| market_local | 284236 | 0 | 0 | 129 | 0 | 4709 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,12 +19,12 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 11 | 277 | 3770 | 0 min ago | 23% | 42% | 2026-12-09 17:00 | 0 min ago |
 | Krutarth | 2026-12-07 18:32 |  | 15 | 184 | 4910 | 0 min ago |  |  |  |  |
 | Nathan Nguyen | 2026-12-07 17:34 |  | 0 | 178 | 5580 | 0 min ago | 19% | 29% | 2026-12-09 18:00 | 0 min ago |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 17 | 271 | 3770 | 1 min ago | 23% | 42% | 2026-12-09 17:00 | 1 min ago |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 8 | 16 | 335 | 9 min ago |  |  |  | 9 min ago |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 18:42 |  | 0 | 1 | 31 | 30 min ago |  |  |  |  |
-| term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 34 min ago |  |  |  |  |
+| term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 35 min ago |  |  |  |  |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 23 | 2938 | 38916 | 70 min ago |  | 15% | 2026-12-14 02:01 | 70 min ago |
 | Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 2.1 h ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 4.5 h ago |  | 20% | 2026-12-12 09:58 | 4.5 h ago |
@@ -63,14 +63,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn84027352_18720620e1_R | market_local | Alexander | 2026-12-07 19:14 | 2 min |
-| ML_sn86079037_18720424e1_R | market_local | Alexander | 2026-12-07 19:14 | 2 min |
-| ML_sn82015486_18720118e1_R | market_local | Alexander | 2026-12-07 19:14 | 2 min |
-| ML_sn85038222_18710720e1_R | market_local | Alexander | 2026-12-07 19:14 | 2 min |
-| ML_sn84027398_18700630e1_R | market_local | Alexander | 2026-12-07 19:14 | 2 min |
 | ML_sn87076843_18700715e1 | market_local | Alexander | 2026-12-07 19:14 | 2 min |
 | ML_sn85034457_18700630e1 | market_local | Alexander | 2026-12-07 19:14 | 2 min |
-| ML_sn82016419_18700415e1 | market_local | Alexander | 2026-12-07 19:14 | 2 min |
 | ML_sn92056106_18730717e1_R | market_local | Alexander | 2026-12-07 19:14 | 2 min |
 | ML_sn92056106_18730529e1_R | market_local | Alexander | 2026-12-07 19:14 | 2 min |
 | ML_sn92056106_18730313e1_R | market_local | Krutarth | 2026-12-07 19:13 | 2 min |
@@ -213,6 +207,12 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn84027352_18720620e1_R | market_local | Alexander | 2026-12-07 19:15 | 1 min |  | 0 regions: nothing to read (feeder) |
+| ML_sn86079037_18720424e1_R | market_local | Alexander | 2026-12-07 19:15 | 1 min |  | 0 regions: nothing to read (feeder) |
+| ML_sn82015486_18720118e1_R | market_local | Alexander | 2026-12-07 19:15 | 1 min |  | 0 regions: nothing to read (feeder) |
+| ML_sn85038222_18710720e1_R | market_local | Alexander | 2026-12-07 19:15 | 1 min |  | 0 regions: nothing to read (feeder) |
+| ML_sn84027398_18700630e1_R | market_local | Alexander | 2026-12-07 19:15 | 1 min |  | 0 regions: nothing to read (feeder) |
+| ML_sn82016419_18700415e1 | market_local | Alexander | 2026-12-07 19:15 | 1 min |  | 0 regions: nothing to read (feeder) |
 | ML_sn87076843_18710519e1_R | market_local | Krutarth | 2026-12-07 19:15 | 3 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn85038115_18720618e1_R | market_local | Nathan Nguyen | 2026-12-07 19:15 | 18 min |  | unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prel... |
 | ML_sn87076843_18710113e1_R | market_local | Krutarth | 2026-12-07 19:15 | 3 min |  | 2 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
@@ -232,12 +232,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038115_18711024e1_R | market_local | Nathan Nguyen | 2026-12-07 19:13 | 16 min |  | unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prel... |
 | ML_sn86079037_18710920e1_R | market_local | Alexander | 2026-12-07 19:12 | 4 min |  | unattended scheduled run, model opus, budget window; hand-claimed batch via prelocate_batch; McArthur Retail Market dealer list treated a... |
 | ML_sn87058333_18720919e1_R | market_local | Alexander | 2026-12-07 19:12 | 3 min |  | unattended scheduled run, model opus, budget window; hand-claimed batch via prelocate_batch; Toledo Iowa local; 2 distant |
-| ML_sn87075001_18710217e1_R | market_local | Alexander | 2026-12-07 19:12 | 3 min |  | unattended scheduled run, model opus, budget window; hand-claimed batch via prelocate_batch; 5 distant |
-| ML_sn85038115_18720820e1_R | market_local | Nathan Nguyen | 2026-12-07 19:12 | 15 min |  | unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prel... |
-| ML_sn87058333_18720829e1_R | market_local | Alexander | 2026-12-07 19:12 | 3 min |  | unattended scheduled run, model opus, budget window; hand-claimed batch via prelocate_batch; Toledo read as Toledo, Iowa (own town); 2 di... |
-| ML_sn87058333_18710427e1_R | market_local | Alexander | 2026-12-07 19:12 | 3 min |  | unattended scheduled run, model opus, budget window; hand-claimed batch via prelocate_batch; 1 distant (Chicago) |
-| ML_sn85038238_18721219e1_R | market_local | Krutarth | 2026-12-07 19:11 | 3 min |  | 2 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
-| ML_sn85038238_18711019e1_R | market_local | Krutarth | 2026-12-07 19:11 | 2 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 
 ## Recently released (latest 10)
 
