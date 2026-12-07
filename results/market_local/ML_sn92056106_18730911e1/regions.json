@@ -1,0 +1,95 @@
+{
+ "issue": "ML_sn92056106_18730911e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18730911_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.661,
+    0.216,
+    0.86,
+    0.323
+   ],
+   "ocr_hint": "WHEAT\u2014Buoyant and active No. 3 PRICE OF TICKETS.\nred $1.40 Xo. i. red $1.00\nCORN\u2014Lower and tinsettled No. 2\nmixed nominally at 41 for cash sales\nat45,'\u00a3 for Sep",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18730911_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.874,
+    0.896,
+    0.981,
+    0.985
+   ],
+   "ocr_hint": "Country Produce.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18730911_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.543,
+    0.128,
+    0.75,
+    0.505
+   ],
+   "ocr_hint": "FLOUR\u2014|$r sack l,U0(ft 1,6ft\nCLOVER\u2014common rel,per sack 4,26@3,25\nBEESWAX 28@25\nBUTTER 16(3 20 IjIiup,Cement and Hair.\nEGGS .10@12H\nLARD ...8@12'\u201e\nTALLOW\n.SHOUL",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.663,
+     0.513,
+     0.873,
+     0.655
+    ],
+    "ocr_hint": "CHICAGO LIVE STOCK MARKET.\nThe receipts since Saturday were\nCattle, 2,500 hogs, 9,000 sheep, 100. tuneK\nCATTLE\u2014The receipts were moder moderately -\nately modera",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
