@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn84029838_18870526e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "notes": "UNREAD: Lane 8 retried the prescribed overview fetches for all four pages to completion. Every page returned HTTP 503 Service Unavailable through five retries and ended with overview FAILED because the loc.gov issue lookup failed. Earlier lanes 15, 3, 4, 2 and 11 also reported failures. No images obtained or pages inspected; reports=[] is not a finding that no market report exists. Requires retry when images are accessible."
+}
