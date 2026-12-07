@@ -10,7 +10,7 @@ Generated 2026-12-07 20:35 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 283735 | 0 | 0 | 190 | 0 | 5200 |
+| market_local | 283735 | 0 | 0 | 189 | 0 | 5201 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,11 +19,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 21 | 477 | 6837 | 0 min ago | 16% | 47% | 2026-12-09 17:00 | 0 min ago |
 | Nathan Nguyen | 2026-12-07 17:34 |  | 3 | 275 | 5644 | 0 min ago | 1% | 31% | 2026-12-09 18:00 | 0 min ago |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 22 | 476 | 6785 | 0 min ago | 16% | 47% | 2026-12-09 17:00 | 0 min ago |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:18 |  | 5 | 26 | 523 | 2 min ago |  |  |  |  |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 8 | 28 | 730 | 12 min ago |  |  |  | 12 min ago |
-| Krutarth | 2026-12-07 18:32 |  | 57 | 342 | 7385 | 20 min ago |  |  |  |  |
+| Krutarth | 2026-12-07 18:32 |  | 57 | 342 | 7385 | 21 min ago |  |  |  |  |
 | term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 114 min ago |  |  |  |  |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 23 | 2938 | 38916 | 2.5 h ago |  | 15% | 2026-12-14 02:01 | 2.5 h ago |
 | Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 3.4 h ago |  |  |  |  |
@@ -79,20 +79,19 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84028194_18740829e1 | market_local | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:33 | 2 min |
 | ML_sn87076794_18740820e1 | market_local | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:33 | 2 min |
 | ML_sn85032573_18740924e1 | market_local | Alexander | 2026-12-07 20:32 | 3 min |
-| ML_sn84027186_18740918e1 | market_local | Alexander | 2026-12-07 20:32 | 3 min |
 | ML_sn84027329_18741015e1 | market_local | Nathan Nguyen | 2026-12-07 20:30 | 4 min |
 | ML_sn84038485_18740924e1 | market_local | Nathan Nguyen | 2026-12-07 20:30 | 4 min |
 | ML_sn84028490_18740917e1 | market_local | Nathan Nguyen | 2026-12-07 20:30 | 4 min |
-| ML_sn85026241_18740820e1 | market_local | Krutarth | 2026-12-07 20:14 | 20 min |
-| ML_sn85025948_18740820e1 | market_local | Krutarth | 2026-12-07 20:14 | 20 min |
-| ML_sn84028490_18740820e1 | market_local | Krutarth | 2026-12-07 20:14 | 20 min |
-| ML_sn85038115_18740818e1 | market_local | Krutarth | 2026-12-07 20:14 | 20 min |
-| ML_sn85025948_18740730e1 | market_local | Krutarth | 2026-12-07 20:14 | 20 min |
-| ML_sn84038485_18740730e1 | market_local | Krutarth | 2026-12-07 20:14 | 20 min |
-| ML_sn85032573_18740723e1 | market_local | Krutarth | 2026-12-07 20:14 | 20 min |
-| ML_sn84022835_18740718e1 | market_local | Krutarth | 2026-12-07 20:14 | 20 min |
-| ML_sn85032573_18740611e1 | market_local | Krutarth | 2026-12-07 20:14 | 20 min |
-| ML_sn85025948_18740611e1 | market_local | Krutarth | 2026-12-07 20:14 | 20 min |
+| ML_sn85026241_18740820e1 | market_local | Krutarth | 2026-12-07 20:14 | 21 min |
+| ML_sn85025948_18740820e1 | market_local | Krutarth | 2026-12-07 20:14 | 21 min |
+| ML_sn84028490_18740820e1 | market_local | Krutarth | 2026-12-07 20:14 | 21 min |
+| ML_sn85038115_18740818e1 | market_local | Krutarth | 2026-12-07 20:14 | 21 min |
+| ML_sn85025948_18740730e1 | market_local | Krutarth | 2026-12-07 20:14 | 21 min |
+| ML_sn84038485_18740730e1 | market_local | Krutarth | 2026-12-07 20:14 | 21 min |
+| ML_sn85032573_18740723e1 | market_local | Krutarth | 2026-12-07 20:14 | 21 min |
+| ML_sn84022835_18740718e1 | market_local | Krutarth | 2026-12-07 20:14 | 21 min |
+| ML_sn85032573_18740611e1 | market_local | Krutarth | 2026-12-07 20:14 | 21 min |
+| ML_sn85025948_18740611e1 | market_local | Krutarth | 2026-12-07 20:14 | 21 min |
 | ML_sn84020109_18740820e1 | market_local | Krutarth | 2026-12-07 20:13 | 22 min |
 | ML_sn85026034_18740724e1 | market_local | Krutarth | 2026-12-07 20:13 | 22 min |
 | ML_sn85038088_18740717e1 | market_local | Krutarth | 2026-12-07 20:13 | 22 min |
@@ -268,6 +267,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn84027186_18740918e1 | market_local | Alexander | 2026-12-07 20:35 | 3 min |  | 1 regions; reader 1 min; width 2; feeder |
 | ML_sn85038088_18740821e1 | market_local | Nathan Nguyen | 2026-12-07 20:35 | 4 min |  | unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prel... |
 | ML_sn85038115_18740922e1 | market_local | Alexander | 2026-12-07 20:35 | 3 min |  | 1 regions; reader 1 min; width 2; feeder |
 | ML_sn84027398_18740924e1 | market_local | Nathan Nguyen | 2026-12-07 20:34 | 4 min |  | unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prel... |
@@ -292,7 +292,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn82016419_18740918e1 | market_local | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:31 | 3 min |  | budget: one hour ending 2026-12-07 21:18:12 UTC; hour-run task 13; GPT-6.1 Sol, medium; usage unavailable, tokens 0 (no estimate); 0 loca... |
 | ML_sn85038222_18740827e1 | market_local | Alexander | 2026-12-07 20:31 | 5 min |  | 1 regions; reader 1 min; width 2; feeder |
 | ML_sn85032573_18740813e1_R | market_local | Nathan Nguyen | 2026-12-07 20:31 | 0 min |  | 0 regions: nothing to read (prelocate_batch); unattended scheduled run; hand claim per routine prompt; model claude-opus-5-5 |
-| ML_sn85026421_18740924e1 | market_local | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:31 | 2 min |  | budget: one hour ending 2026-12-07 21:18:12 UTC; hour-run task 12; GPT-6.1 Sol, medium; usage unavailable, tokens 0 (no estimate); 0 loca... |
 
 ## Recently released (latest 10)
 
