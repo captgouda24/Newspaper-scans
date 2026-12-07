@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-07 21:44 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-07 21:45 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -10,7 +10,7 @@ Generated 2026-12-07 21:44 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 283295 | 0 | 0 | 187 | 0 | 5711 |
+| market_local | 283296 | 0 | 0 | 186 | 0 | 5711 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -21,8 +21,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 35 | 3276 | 44921 | 0 min ago |  | 16% | 2026-12-14 02:01 | 0 min ago |
 | Lea | 2026-12-07 21:41 |  | 10 | 355 | 2875 | 1 min ago | 5% | 21% | 2026-12-12 05:00 | 7 min ago |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 18 | 607 | 9457 | 7 min ago | 46% | 51% | 2026-12-09 17:00 | 7 min ago |
-| Nathan Nguyen | 2026-12-07 21:34 |  | 0 | 300 | 5662 | 54 min ago | 4% | 31% | 2026-12-09 18:00 | 54 min ago |
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 17 | 607 | 9457 | 7 min ago | 46% | 51% | 2026-12-09 17:00 | 7 min ago |
+| Nathan Nguyen | 2026-12-07 21:34 |  | 0 | 300 | 5662 | 55 min ago | 4% | 31% | 2026-12-09 18:00 | 55 min ago |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 7 | 29 | 819 | 66 min ago |  |  |  | 66 min ago |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:18 |  | 0 | 31 | 684 | 67 min ago |  |  |  |  |
 | Krutarth | 2026-12-07 18:32 |  | 57 | 342 | 7385 | 90 min ago |  |  |  |  |
@@ -100,7 +100,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn82015484_18750715e1_R | market_local | Lea | 2026-12-07 21:43 | 1 min |
 | ML_sn84038485_18750527e1_R | market_local | Alexander | 2026-12-07 21:35 | 9 min |
 | ML_sn84038485_18750415e1_R | market_local | Alexander | 2026-12-07 21:35 | 9 min |
-| ML_sn84038485_18750325e1_R | market_local | Alexander | 2026-12-07 21:35 | 9 min |
 | ML_sn84038485_18750128e1_R | market_local | Alexander | 2026-12-07 21:35 | 9 min |
 | ML_sn84028194_18730920e1_R | market_local | Alexander | 2026-12-07 21:35 | 9 min |
 | ML_sn84027398_18750218e1_R | market_local | Alexander | 2026-12-07 21:35 | 9 min |
@@ -295,6 +294,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 21:44 | ML_sn84038485_18750325e1_R | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
 | 2026-12-07 21:44 | ML_sn85038180_18731113e1 | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
 | 2026-12-07 21:44 | ML_sn85026241_18750128e1_R | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
 | 2026-12-07 21:35 | ML_sn86061215_19150826e1_R | Lea | reader hit the 5-hour usage limit mid-issue; unread |
@@ -304,4 +304,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 18:33 | ML_sn85038180_18700127e1 | Krutarth | reader process stopped when the session went idle; released unread |
 | 2026-12-07 18:33 | ML_sn85038158_18700616e1 | Krutarth | reader process stopped when the session went idle; released unread |
 | 2026-12-07 18:33 | ML_sn84038306_19211130e1_R | Krutarth | reader process stopped when the session went idle; released unread |
-| 2026-12-07 18:33 | ML_sn84027239_18700420e1 | Krutarth | reader process stopped when the session went idle; released unread |
