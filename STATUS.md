@@ -10,7 +10,7 @@ Generated 2026-12-07 18:44 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 284392 | 0 | 0 | 123 | 0 | 4548 |
+| market_local | 284392 | 0 | 0 | 122 | 0 | 4549 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Krutarth | 2026-12-07 18:32 |  | 13 | 66 | 1657 | 0 min ago |  |  |  |  |
+| Krutarth | 2026-12-07 18:32 |  | 12 | 67 | 1707 | 0 min ago |  |  |  |  |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 18:42 |  | 1 | 0 | 0 | 1 min ago |  |  |  |  |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 4 | 8 | 141 | 2 min ago |  |  |  | 2 min ago |
 | term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 3 min ago |  |  |  |  |
@@ -30,7 +30,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 4.0 h ago |  | 20% | 2026-12-12 09:58 | 4.0 h ago |
 | Lea | 2026-12-07 08:16 |  | 12 | 344 | 2875 | 4.7 h ago | 5% | 1% | 2026-12-12 05:00 | 15.6 h ago |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 40 | 100 | 13256 | 5.8 h ago | 3% | 85% | 2026-12-07 11:00 | 12.3 h ago |
-| Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 12:39 |  | 0 | 1 | 0 | 6.0 h ago |  |  |  |  |
+| Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 12:39 |  | 0 | 1 | 0 | 6.1 h ago |  |  |  |  |
 | Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 15.0 h ago | 66% | 61% | 2026-12-08 19:00 | 15.0 h ago |
 | Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 15.2 h ago |  | 88% | 2026-12-11 14:00 | 17.0 h ago |
 | Claude (owner session, compact test) |  |  | 3 | 14 | 119 | 16.2 h ago |  |  |  |  |
@@ -75,7 +75,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027186_18731017e1_R | market_local | Krutarth | 2026-12-07 18:43 | 1 min |
 | ML_sn85038222_18700721e1 | market_local | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 18:43 | 1 min |
 | ML_sn84028194_18720921e1_R | market_local | Krutarth | 2026-12-07 18:41 | 3 min |
-| ML_sn84028193_18711021e1_R | market_local | Krutarth | 2026-12-07 18:41 | 3 min |
 | ML_sn84027691_18720229e1_R | market_local | Krutarth | 2026-12-07 18:41 | 3 min |
 | ML_sn84028194_18731018e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:31 | 14 min |
 | ML_sn85026241_18730925e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:31 | 14 min |
@@ -201,6 +200,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn84028193_18711021e1_R | market_local | Krutarth | 2026-12-07 18:44 | 3 min |  | 2 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn84028194_18730719e1_R | market_local | Krutarth | 2026-12-07 18:44 | 3 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn84028193_18720217e1_R | market_local | Krutarth | 2026-12-07 18:44 | 3 min |  | 2 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn84028193_18710916e1_R | market_local | Krutarth | 2026-12-07 18:44 | 2 min |  | 2 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
@@ -225,7 +225,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027352_18710615e1_R | market_local | Krutarth | 2026-12-07 18:40 | 2 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn84027329_18730417e1_R | market_local | Krutarth | 2026-12-07 18:39 | 2 min |  | 4 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn84027329_18731016e1_R | market_local | Krutarth | 2026-12-07 18:39 | 2 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
-| ML_sn84027329_18730327e1_R | market_local | Krutarth | 2026-12-07 18:39 | 2 min |  | 3 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 
 ## Recently released (latest 10)
 
