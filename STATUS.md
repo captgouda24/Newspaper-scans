@@ -10,7 +10,7 @@ Generated 2026-12-07 00:47 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046271 | 0 | 0 | 6 | 0 | 87 |
+| market_local | 2046271 | 0 | 0 | 5 | 0 | 88 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,14 +19,14 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 1 | 75 | 25674 | 0 min ago | 34% | 57% | 2026-12-08 19:00 | 0 min ago |
+| Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 0 | 76 | 25724 | 0 min ago | 34% | 57% | 2026-12-08 19:00 | 0 min ago |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 5 | 0 | 0 | 1 min ago |  |  |  |  |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 13 min ago |  | 86% | 2026-12-11 14:00 | 13 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:28 |  | 0 | 0 | 0 | 18 min ago |  |  |  |  |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 37 min ago | 18% | 18% | 2026-12-11 16:00 | 37 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 73 min ago |  | 86% | 2026-12-11 14:00 | 73 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 3.6 h ago |  |  |  |  |
-| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 3.6 h ago | 35% | 85% | 2026-12-07 11:00 | 3.6 h ago |
+| Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 3.7 h ago | 35% | 85% | 2026-12-07 11:00 | 3.6 h ago |
 | Nathan Nguyen | 2026-12-07 00:33 |  | 0 | 100 | 4631 | 5.7 h ago | 81% | 24% | 2026-12-09 18:00 | 5.7 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 16.3 h ago |  | 99% | 2026-12-09 20:00 | 16.3 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 17.7 h ago |  |  |  |  |
@@ -39,7 +39,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot L |  |  | 0 | 1 | 25 | 30.1 h ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 30.4 h ago |  |  |  |  |
 | Claude pilot E |  |  | 0 | 4 | 100 | 30.4 h ago |  |  |  |  |
-| Claude pilot H |  |  | 0 | 2 | 50 | 30.4 h ago |  |  |  |  |
+| Claude pilot H |  |  | 0 | 2 | 50 | 30.5 h ago |  |  |  |  |
 | Claude pilot G |  |  | 0 | 2 | 50 | 30.5 h ago |  |  |  |  |
 | Claude pilot J |  |  | 0 | 1 | 25 | 30.5 h ago |  |  |  |  |
 | Claude pilot I |  |  | 0 | 1 | 25 | 30.5 h ago |  |  |  |  |
@@ -58,7 +58,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038115_18700118e1 | market_local | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:46 | 1 min |
 | ML_sn84028385_18700413e1 | market_local | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:46 | 1 min |
 | ML_sn84024207_18700512e1 | market_local | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:46 | 1 min |
-| ML_sn84027239_18700720e1 | market_local | Ame | 2026-12-07 00:44 | 3 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.7 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.7 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.7 h |
@@ -74,6 +73,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn84027239_18700720e1 | market_local | Ame | 2026-12-07 00:47 | 3 min |  | budget: weekly cap 80%, usage 57% at start; 2 local reports |
 | ML_sn84024207_18700224e1 | market_local | Ame | 2026-12-07 00:47 | 3 min |  | budget: weekly cap 80%, usage 57% at start; one wheat price partly illegible, recorded '95@1 ?0'; 2 distant (Cincinnati, NY cattle) |
 | ML_sn87075001_18701125e1 | market_local | Ame | 2026-12-07 00:46 | 2 min |  | budget: weekly cap 80%, usage 57% at start; 0 local, 5 distant (NY, Chicago, Cincinnati, St Louis, Milwaukee p4); p3 says only 'No change... |
 | ML_sn84028490_18710525e1 | market_local | Ame | 2026-12-07 00:46 | 2 min |  | budget: weekly cap 80%, usage 57% at start; reader token count not reported to coordinator (0 recorded); 'Street Market.' p3 names no tow... |
@@ -98,7 +98,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84028385_18700713e1 | market_local | Ame | 2026-12-07 00:08 | 13 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 3 regions; 3 local (Warren wholesale, Warren retail, Bloomfield O.); 5 distant;... |
 | ML_sn85038229_18700715e1 | market_local | Ame | 2026-12-07 00:08 | 13 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local (Fremont Retail Market, table dated June 2 1870 in July 15 i... |
 | ML_sn84027329_18700414e1 | market_local | Ame | 2026-12-07 00:08 | 13 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; 1 local (Oskaloosa Price Current, Mattison & Bro.); 2 distant (Chica... |
-| ML_sn84028490_18700420e1 | market_local | Ame | 2026-12-07 00:08 | 13 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local (Canton MARKETS); 2 distant; CAUTION: figure column not leve... |
 
 ## Recently released (latest 10)
 
