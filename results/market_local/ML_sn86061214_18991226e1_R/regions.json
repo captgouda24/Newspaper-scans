@@ -1,0 +1,89 @@
+{
+ "issue": "ML_sn86061214_18991226e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 9,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86061214_18991226_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.684,
+    0.362,
+    0.904,
+    0.669
+   ],
+   "ocr_hint": "Oats, Dec., 22ya May,. 23% Farmer\nHogs, choice over 100 lbs....\ncows, per ewt ..3.00\nHeifers, per cwt\nllav 7.00@8.00\nllay, baled 7.00(ct8.()0\nOats straw 3.0(J@3",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 6,
+    "box": [
+     0.56,
+     0.758,
+     0.704,
+     0.988
+    ],
+    "ocr_hint": "Chicago, Dec. 20.\u2014Cattle\u2014Receipts,\n8,500 active steers and Texans, steady\nto strong beeves, 4..i5(u 0.73 cows, 3-10\n@4.60 lexans, 4.40(n stockers.\n3.10(^4.00.\nH",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
