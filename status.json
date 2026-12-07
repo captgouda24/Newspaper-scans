@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T01:18:45.398493+00:00",
+ "generated": "2026-12-07T01:18:49.966503+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 2046161,
+   "ready": 2046162,
    "held": 0,
    "pilot": 0,
-   "claimed": 59,
+   "claimed": 58,
    "stale": 0,
    "done": 158
   },
@@ -84,7 +84,7 @@
   "papers_with_local": 27
  },
  "activity": {
-  "generated": "2026-12-07T01:18:46.238798+00:00",
+  "generated": "2026-12-07T01:18:50.836927+00:00",
   "active_min": 30,
   "people": [
    {
@@ -120,9 +120,9 @@
    {
     "who": "Claude (owner session)",
     "status": "working",
-    "open": 9,
+    "open": 8,
     "open_by_type": {
-     "market_local": 9
+     "market_local": 8
     },
     "oldest_claim": "2026-12-07T01:17:59.999457+00:00",
     "last": "2026-12-07T01:18:00.027515+00:00",
@@ -506,6 +506,24 @@
    }
   ],
   "types": {
+   "market_local": {
+    "done_1h": 86,
+    "done_24h": 158,
+    "done_7d": 158,
+    "hours_7d": 2.59,
+    "people_7d": 8,
+    "items_7d": 2856,
+    "tokens_7d": 3332606,
+    "week_pct": 17.0,
+    "week_pct_tasks": 143,
+    "per_person_hour": 61.0,
+    "left": 736312,
+    "left_note": "sample left plus expected reads after the screen; assumes 35% of paper-decades print local markets until 20 are fully sampled",
+    "person_hours_left": 12070,
+    "week_pct_per_task": 0.119,
+    "weekly_allowances_left": 875.3,
+    "tokens_per_task": 21092
+   },
    "ads_page": {
     "done_1h": 0,
     "done_24h": 111,
@@ -541,24 +559,6 @@
     "week_pct_per_task": 0.889,
     "weekly_allowances_left": 146.5,
     "tokens_per_task": 250110
-   },
-   "market_local": {
-    "done_1h": 86,
-    "done_24h": 158,
-    "done_7d": 158,
-    "hours_7d": 2.59,
-    "people_7d": 8,
-    "items_7d": 2856,
-    "tokens_7d": 3332606,
-    "week_pct": 17.0,
-    "week_pct_tasks": 143,
-    "per_person_hour": 61.0,
-    "left": 736312,
-    "left_note": "sample left plus expected reads after the screen; assumes 35% of paper-decades print local markets until 20 are fully sampled",
-    "person_hours_left": 12070,
-    "week_pct_per_task": 0.119,
-    "weekly_allowances_left": 875.3,
-    "tokens_per_task": 21092
    },
    "map_edges": {
     "done_1h": 0,
@@ -715,7 +715,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -794,7 +794,7 @@
    "done": 21,
    "items": 4954,
    "last": "2026-12-07T01:18:00.027515+00:00",
-   "open": 9,
+   "open": 8,
    "by_type": {
     "market_local": {
      "tasks": 19,
@@ -906,7 +906,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1054,7 +1054,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1274,7 +1274,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 35,
+    "issues_complete": 34,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1799,13 +1799,6 @@
    "type": "market_local",
    "who": "Alexander",
    "claimed_at": "2026-12-07T01:15:47.017616+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84028193_18711230e1",
-   "type": "market_local",
-   "who": "Claude (owner session)",
-   "claimed_at": "2026-12-07T01:18:00.002085+00:00",
    "stale": false
   },
   {
@@ -2762,6 +2755,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-07T01:18:49.245255+00:00",
+   "task_id": "ML_sn84028193_18711230e1",
+   "who": "Claude (owner session)",
+   "why": "lanes test: feeder crashed before reading"
+  },
+  {
    "at": "2026-12-07T01:18:44.638298+00:00",
    "task_id": "ML_sn85038088_18731128e1",
    "who": "Claude (owner session)",
@@ -2812,12 +2811,6 @@
   {
    "at": "2026-12-07T01:16:51.951352+00:00",
    "task_id": "ML_sn87075167_18730827e1",
-   "who": "Claude (owner session)",
-   "why": "lanes test: feeder crashed before reading"
-  },
-  {
-   "at": "2026-12-07T01:16:46.964224+00:00",
-   "task_id": "ML_sn84027398_18730828e1",
    "who": "Claude (owner session)",
    "why": "lanes test: feeder crashed before reading"
   }
