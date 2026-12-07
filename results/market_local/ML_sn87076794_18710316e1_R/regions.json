@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn87076794_18710316e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 6
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18710316_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.392,
+    0.467,
+    0.595,
+    0.707
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY BUSINESS MEN.\nAPPLE-s.green per\nApples, dried, per tt. lie\nBeeswax . 25\nButter 10to2u\nCorn Meal, per lb. .. :z..2.1\nEggs, per doz ...\nFeathe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.299,
+     0.759,
+     0.505,
+     0.907
+    ],
+    "ocr_hint": "Markets. Butter 20c; Eggs loc;\nChickens 8c; Ducks 8c; Turkeys 10c. FOREIGN MARKETS.\nCincinnati. Butter Ks30. Eir3. Ap\nper bbl., 4 0k5 CiJ. Dried apples 5-H.\n5na",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
