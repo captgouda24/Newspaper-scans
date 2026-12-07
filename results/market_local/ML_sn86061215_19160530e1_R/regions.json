@@ -1,0 +1,98 @@
+{
+ "issue": "ML_sn86061215_19160530e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 16
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86061215_19160530_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.044,
+    0.172,
+    0.591,
+    0.881
+   ],
+   "ocr_hint": "Bethlehem Steel .... ....445 Timothy\u2014$6\u00ae 8.\nStooklyp Rapid Transit .... 88 Clover\u2014$7.50\u00ae 15.\nAitta and Superior ... 22%B Pork\u2014$22\u00ae 22.50.\nCalifornia petroleum .",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn86061215_19160530_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.31,
+    0.179,
+    0.589,
+    0.362
+   ],
+   "ocr_hint": "stock market follows:\nHogs\u2014Market dull, 6c lower Quality\ngood receipts, 42.000 estimated to tomorrow, -\nmorrow, tomorrow, 18,000 left-over.: 1.674 bulk,\n$9.$0\u00ae9",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "box": [
+     0.051,
+     0.671,
+     0.327,
+     1
+    ],
+    "ocr_hint": "Chleage Produce.\nChiCago, May 29,-J-Butter\u2014Market\nEggs\u2014Steady receipts, 81.471 cases\nPotatoes\u2014Lower old, receipts, 46\n12 cars Louisiana, Texas and St. Louis Pro",
+    "distant_cities": [
+     "chicago",
+     "kansas city",
+     "st louis"
+    ]
+   }
+  ]
+ }
+}
