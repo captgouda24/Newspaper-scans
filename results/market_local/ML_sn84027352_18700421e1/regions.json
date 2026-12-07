@@ -1,0 +1,51 @@
+{
+ "issue": "ML_sn84027352_18700421e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.339,
+     0.523,
+     0.544,
+     0.677
+    ],
+    "ocr_hint": "Chicago Provision Market.\nFlour\u2014Firui. spriug extras 4.2C(r/,\n4.75.\nWheat\u2014Firm, No 'J firm at 80i\n(\u00a382:. No 1 sold at 90 No 1, V5. KEW CONCERN!\nCorn\u2014No higher a",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
