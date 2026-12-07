@@ -1,0 +1,24 @@
+{
+ "task_id": "ML_sn87076843_18700617e1",
+ "type": "market_local",
+ "who": "Nathan Nguyen",
+ "claimed_at": "2026-12-07T19:16:10.437755+00:00",
+ "done_at": "2026-12-07T19:22:16.016312+00:00",
+ "session": "7fe0b47a-d190-5f1a-a4f5-c714dd3f0b30",
+ "main_commit": "4ca2c3c69af4093dfb7b18867337777d3c53a9d0",
+ "code_changes": [],
+ "items": 1,
+ "tokens": 15412,
+ "notes": "unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prelocate_batch + prefetch_zooms prompt + scan-worker; model claude-opus-5-5; usage meter not readable unattended. DOUBT: Perrysburg eggs upper price printed '00c' (misprint?), recorded as '15@?0c'; strictly as printed it reads 15@00c.",
+ "limits": {
+  "at": "2026-12-07T19:22:19.795393+00:00",
+  "five_hour": {
+   "used_pct": 20.0,
+   "resets_at": "2026-12-07T20:30:00+00:00"
+  },
+  "seven_day": {
+   "used_pct": 29.0,
+   "resets_at": "2026-12-09T18:00:00+00:00"
+  }
+ }
+}
