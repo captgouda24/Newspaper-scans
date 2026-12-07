@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn87076843_18730516e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18730516_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.482,
+    0.412,
+    0.615,
+    0.561
+   ],
+   "ocr_hint": "Pork V bbl . $10 00 Chickens V lb.... He\nHogs 755 00 Turkeys V lb..l 2X\nPotatoes 8unJ100 Means, Navy . . f 2 0\nDried Apples 6c Deans, common 1 it\nHutter Jllr l.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18730516_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.497,
+    0.872,
+    0.637,
+    0.979
+   ],
+   "ocr_hint": "OATS-No. 1 .44 ffi .45\nDETROIT.\nease. disease. WHEAT Ko. 1\ndis disease. - Amber .1.91 n ii\nCORN -No. 1 . .47\nOATb , . .38 to ..40\nTOLEDO.\nWHEAT Amber Mich to 1.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.495,
+     0.638,
+     0.637,
+     0.84
+    ],
+    "ocr_hint": "GRAIN Wheat Spring No. 2. . 1.187\nstead instead are Oats .31\"- ,314\nPORK Mesa .ai fi 17.25\nsaid .OSS'\nI.AH!)\nWOOL Tub-washed .Ml (,8 ..10 THE MARKETS.\nNEW YORK,",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
