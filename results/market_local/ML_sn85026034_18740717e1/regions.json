@@ -1,0 +1,57 @@
+{
+ "issue": "ML_sn85026034_18740717e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.555,
+     0,
+     0.675,
+     0.139
+    ],
+    "ocr_hint": "Live Stock Markets.\nBUFFALO, July 15.\nCat t -.lay making\nk.-t w.s J'airiy act-vc at alM.ut y.-t.-ni.iv's\npriei-s; coininon cattle are a shade \"ii.\nMli.KP AND I.",
+    "distant_cities": [
+     "buffalo"
+    ]
+   }
+  ]
+ }
+}
