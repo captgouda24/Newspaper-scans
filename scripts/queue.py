@@ -471,11 +471,20 @@ def local_market_progress(done):
                 n_scr_done += (WT / "done" / f"{_source_tid(r, 1, src)}.json").exists()
                 rest[r["era"]] = int(r.get("era_rest") or 0)
             skipped = round(sum(n for e, n in rest.items() if eras.get(e) == "closed") * (1 - 1 / AUDIT_EVERY))
-            n_open, n_closed = st["open"], st["closed"]
+            # estimate the share of paper-decades that print local markets only from decades whose WHOLE sample is
+            # read: an open verdict can come after one issue, a closed one only after all of them, so counting
+            # verdicts as they arrive overstates the share early on
+            todo = collections.Counter()
+            for r in _screen_rows(src):
+                if not (WT / "done" / f"{_source_tid(r, 1, src)}.json").exists():
+                    todo[r["era"]] += 1
+            full = [e for e in rest if not todo[e]]
+            n_open = sum(1 for e in full if eras.get(e) == "open")
+            n_closed = sum(1 for e in full if eras.get(e) == "closed")
             if n_open + n_closed >= 20:
-                frac, how = n_open / (n_open + n_closed), f"{n_open} of {n_open + n_closed} sampled paper-decades print local markets"
+                frac, how = n_open / (n_open + n_closed), f"{n_open} of {n_open + n_closed} fully sampled paper-decades print local markets"
             else:
-                frac, how = 0.35, "assumes 35% of paper-decades print local markets until 20 are sampled"
+                frac, how = 0.35, "assumes 35% of paper-decades print local markets until 20 are fully sampled"
             exp_rest = sum(n * (1 if eras.get(e) == "open" else frac if eras.get(e) == "pending" else 1 / AUDIT_EVERY)
                            for e, n in rest.items())
             n_done_all = sum(1 for d in done if d.get("type") == "market_local" and not (d.get("task_id") or "").endswith("_R"))
