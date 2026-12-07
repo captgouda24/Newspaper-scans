@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T20:03:48.210121+00:00",
+ "generated": "2026-12-07T20:04:00.005890+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 283927,
    "held": 0,
    "pilot": 0,
-   "claimed": 169,
+   "claimed": 168,
    "stale": 0,
-   "done": 5016
+   "done": 5017
   },
   "market_tables": {
    "ready": 10,
@@ -66,7 +66,7 @@
   "printed_pages_per_image": 2
  },
  "local_markets": {
-  "expected_left": 141374,
+  "expected_left": 141373,
   "expected_note": "sample left plus expected reads after the screen; 228 of 503 fully sampled paper-decades print local markets",
   "screen_total": 24216,
   "screen_done": 2207,
@@ -76,17 +76,32 @@
   "issues_skipped": 13511,
   "issues_total": 288419,
   "issues_quarterly": 0,
-  "issues_done": 4352,
-  "issues_with_local": 1534,
-  "price_rows": 57719,
+  "issues_done": 4353,
+  "issues_with_local": 1535,
+  "price_rows": 57762,
   "papers_total": 2872,
   "papers_seen": 269,
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-07T20:03:49.278911+00:00",
+  "generated": "2026-12-07T20:04:01.435300+00:00",
   "active_min": 30,
   "people": [
+   {
+    "who": "Nathan Nguyen",
+    "status": "working",
+    "open": 4,
+    "open_by_type": {
+     "market_local": 4
+    },
+    "oldest_claim": "2026-12-07T19:58:49.616324+00:00",
+    "last": "2026-12-07T20:03:50.823532+00:00",
+    "done_1h": 66,
+    "done_24h": 134,
+    "done_7d": 234,
+    "hours_7d": 7.35,
+    "per_hour_7d": 31.8
+   },
    {
     "who": "Alexander",
     "status": "working",
@@ -101,21 +116,6 @@
     "done_7d": 385,
     "hours_7d": 10.98,
     "per_hour_7d": 35.1
-   },
-   {
-    "who": "Nathan Nguyen",
-    "status": "working",
-    "open": 5,
-    "open_by_type": {
-     "market_local": 5
-    },
-    "oldest_claim": "2026-12-07T19:58:49.616324+00:00",
-    "last": "2026-12-07T20:03:32.593953+00:00",
-    "done_1h": 65,
-    "done_24h": 133,
-    "done_7d": 233,
-    "hours_7d": 7.35,
-    "per_hour_7d": 31.7
    },
    {
     "who": "Krutarth",
@@ -594,24 +594,6 @@
    }
   ],
   "types": {
-   "market_local": {
-    "done_1h": 370,
-    "done_24h": 5016,
-    "done_7d": 5016,
-    "hours_7d": 67.6,
-    "people_7d": 17,
-    "items_7d": 67070,
-    "tokens_7d": 12070408,
-    "week_pct": 100.0,
-    "week_pct_tasks": 4023,
-    "per_person_hour": 74.2,
-    "left": 141374,
-    "left_note": "sample left plus expected reads after the screen; 228 of 503 fully sampled paper-decades print local markets",
-    "person_hours_left": 1905,
-    "week_pct_per_task": 0.025,
-    "weekly_allowances_left": 35.1,
-    "tokens_per_task": 2406
-   },
    "dun_refbook_pages": {
     "done_1h": 0,
     "done_24h": 0,
@@ -629,6 +611,24 @@
     "week_pct_per_task": 0.889,
     "weekly_allowances_left": 146.5,
     "tokens_per_task": 250110
+   },
+   "market_local": {
+    "done_1h": 371,
+    "done_24h": 5017,
+    "done_7d": 5017,
+    "hours_7d": 67.61,
+    "people_7d": 17,
+    "items_7d": 67071,
+    "tokens_7d": 12087633,
+    "week_pct": 100.0,
+    "week_pct_tasks": 4024,
+    "per_person_hour": 74.2,
+    "left": 141373,
+    "left_note": "sample left plus expected reads after the screen; 228 of 503 fully sampled paper-decades print local markets",
+    "person_hours_left": 1905,
+    "week_pct_per_task": 0.025,
+    "weekly_allowances_left": 35.1,
+    "tokens_per_task": 2409
    },
    "ads_page": {
     "done_1h": 0,
@@ -704,8 +704,8 @@
    }
   },
   "working_now": 5,
-  "done_1h": 370,
-  "done_24h": 5038,
+  "done_1h": 371,
+  "done_24h": 5039,
   "hours_24h": 69.2
  },
  "people": [
@@ -820,7 +820,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1145,7 +1145,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1244,7 +1244,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1511,7 +1511,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 35,
+    "issues_complete": 32,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1546,20 +1546,20 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 84,
+    "issues_complete": 94,
     "market_reports": 216,
     "quotes": 2409
    },
    "checked": "2026-12-07T17:34:03.824693+00:00",
    "calib": [],
-   "done": 233,
-   "items": 5613,
-   "last": "2026-12-07T20:03:32.593953+00:00",
-   "open": 5,
+   "done": 234,
+   "items": 5614,
+   "last": "2026-12-07T20:03:50.823532+00:00",
+   "open": 4,
    "by_type": {
     "market_local": {
-     "tasks": 133,
-     "items": 982
+     "tasks": 134,
+     "items": 983
     },
     "market_tables": {
      "tasks": 79,
@@ -1570,11 +1570,11 @@
      "items": 2222
     }
    },
-   "done_24h": 133,
-   "done_7d": 233,
+   "done_24h": 134,
+   "done_7d": 234,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
-    "at": "2026-12-07T20:03:35.607132+00:00",
+    "at": "2026-12-07T20:03:54.253159+00:00",
     "five_hour": {
      "used_pct": 26.0,
      "resets_at": "2026-12-07T20:30:00+00:00"
@@ -3235,13 +3235,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn85038115_18740421e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-07T19:58:49.622532+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_2019270500_18920826e1",
    "type": "market_local",
    "who": "Lorenzo Ruffino",
@@ -3327,6 +3320,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn85038115_18740421e1",
+   "type": "market_local",
+   "who": "Nathan Nguyen",
+   "claimed_at": "2026-12-07T19:58:49.622532+00:00",
+   "done_at": "2026-12-07T20:03:50.823532+00:00",
+   "items": 1,
+   "tokens": 17225,
+   "usage": "",
+   "notes": "unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prelocate_batch + prefetch_zooms prompt + scan-worker; model claude-opus-5-5; usage meter not readable unattended. Note: possible distant livestock/wool report in next column (x>0.86) not recorded; city name not visible in crops."
+  },
   {
    "task_id": "ML_sn85038158_18740312e1",
    "type": "market_local",
@@ -3865,17 +3869,6 @@
    "tokens": 0,
    "usage": "",
    "notes": "1 regions; reader 0 min; width 20; feeder; lanes.py claude x20"
-  },
-  {
-   "task_id": "ML_sn85026421_18740326e1",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-07T19:49:45.268185+00:00",
-   "done_at": "2026-12-07T19:53:55.085123+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions: nothing to read (prelocate_batch); unattended scheduled run; hand claim per routine prompt; model claude-opus-5-5"
   }
  ],
  "released": [
