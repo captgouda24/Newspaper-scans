@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-07 01:13 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-07 01:14 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Alexander | 2026-12-07 01:03 |  | 6 | 29 | 692 | 1 min ago | 6% | 14% | 2026-12-09 17:00 | 1 min ago |
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 6 | 29 | 692 | 1 min ago | 6% | 14% | 2026-12-09 17:00 | 1 min ago |
 | AJAYDAS DEVADAS | 2026-12-07 01:13 |  | 0 | 0 | 0 | 1 min ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 4 | 6 | 128 | 2 min ago |  |  |  |  |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 18 min ago |  |  |  |  |
@@ -55,7 +55,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn83035083_18720530e1 | market_local | Alexander | 2026-12-07 01:08 | 5 min |
+| ML_sn83035083_18720530e1 | market_local | Alexander | 2026-12-07 01:08 | 6 min |
 | ML_sn85034457_18711228e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:07 | 7 min |
 | ML_sn84028385_18711227e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:07 | 7 min |
 | ML_sn84028193_18711125e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:07 | 7 min |

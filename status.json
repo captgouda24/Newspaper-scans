@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T01:13:56.971421+00:00",
+ "generated": "2026-12-07T01:14:03.622705+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -84,7 +84,7 @@
   "papers_with_local": 25
  },
  "activity": {
-  "generated": "2026-12-07T01:13:57.687752+00:00",
+  "generated": "2026-12-07T01:14:04.527961+00:00",
   "active_min": 30,
   "people": [
    {
@@ -507,24 +507,6 @@
     "weekly_allowances_left": 146.5,
     "tokens_per_task": 250110
    },
-   "market_local": {
-    "done_1h": 70,
-    "done_24h": 142,
-    "done_7d": 142,
-    "hours_7d": 2.43,
-    "people_7d": 7,
-    "items_7d": 2600,
-    "tokens_7d": 2648027,
-    "week_pct": 14.0,
-    "week_pct_tasks": 128,
-    "per_person_hour": 58.4,
-    "left": 735968,
-    "left_note": "sample left plus expected reads after the screen; assumes 35% of paper-decades print local markets until 20 are fully sampled",
-    "person_hours_left": 12594,
-    "week_pct_per_task": 0.109,
-    "weekly_allowances_left": 805.0,
-    "tokens_per_task": 18648
-   },
    "ads_page": {
     "done_1h": 0,
     "done_24h": 111,
@@ -542,6 +524,24 @@
     "week_pct_per_task": null,
     "weekly_allowances_left": null,
     "tokens_per_task": 320288
+   },
+   "market_local": {
+    "done_1h": 70,
+    "done_24h": 142,
+    "done_7d": 142,
+    "hours_7d": 2.43,
+    "people_7d": 7,
+    "items_7d": 2600,
+    "tokens_7d": 2648027,
+    "week_pct": 14.0,
+    "week_pct_tasks": 128,
+    "per_person_hour": 58.4,
+    "left": 735968,
+    "left_note": "sample left plus expected reads after the screen; assumes 35% of paper-decades print local markets until 20 are fully sampled",
+    "person_hours_left": 12594,
+    "week_pct_per_task": 0.109,
+    "weekly_allowances_left": 805.0,
+    "tokens_per_task": 18648
    },
    "map_edges": {
     "done_1h": 0,
@@ -814,7 +814,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -1011,7 +1011,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1193,7 +1193,9 @@
     "quotes": 0
    },
    "checked": "2026-12-07T01:03:18.483261+00:00",
-   "calib": [],
+   "calib": [
+    "dun_refbook_pages: pass"
+   ],
    "done": 29,
    "items": 692,
    "last": "2026-12-07T01:13:12.431634+00:00",
@@ -1229,7 +1231,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 28,
+    "issues_complete": 38,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1264,7 +1266,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 93,
+    "issues_complete": 86,
     "market_reports": 216,
     "quotes": 2409
    },
