@@ -328,6 +328,63 @@ def _usage(notes):
     return f"{m.group(1)}% \u2192 {m.group(2)}%" if m else ""
 
 
+def _find(o, key):
+    if isinstance(o, dict):
+        if key in o:
+            return o[key]
+        for v in o.values():
+            r = _find(v, key)
+            if r is not None:
+                return r
+    elif isinstance(o, list):
+        for v in o:
+            r = _find(v, key)
+            if r is not None:
+                return r
+    return None
+
+
+def codex_probe():
+    """Codex (OpenAI) usage, read from the newest Codex session log (~/.codex/sessions/**/rollout-*.jsonl): its
+    `token_count` events carry the session's total tokens and the plan's rate limits (percent used of the short and
+    weekly windows). Returns the same shape as limits_probe plus tokens_total and source "codex", or None."""
+    home = Path(os.environ.get("CODEX_HOME", str(Path.home() / ".codex"))) / "sessions"
+    try:
+        files = sorted(home.rglob("rollout-*.jsonl"), key=lambda p: p.stat().st_mtime)
+    except Exception:
+        return None
+    if not files or now().timestamp() - files[-1].stat().st_mtime > 6 * 3600:
+        return None
+    try:
+        lines = files[-1].read_text(errors="replace").splitlines()
+    except Exception:
+        return None
+    out = {}
+    for line in reversed(lines):
+        if "token_count" not in line and "rate_limits" not in line:
+            continue
+        try:
+            e = json.loads(line)
+        except ValueError:
+            continue
+        tu = _find(e, "total_token_usage")
+        if tu and "tokens_total" not in out:
+            out["tokens_total"] = int(tu.get("total_tokens") or (tu.get("input_tokens", 0) + tu.get("output_tokens", 0)))
+        rl = _find(e, "rate_limits")
+        if isinstance(rl, dict) and "five_hour" not in out and "seven_day" not in out:
+            for w in rl.values():
+                if not isinstance(w, dict) or w.get("used_percent") is None:
+                    continue
+                mins = w.get("window_minutes") or 0
+                k = "five_hour" if mins and mins <= 600 else "seven_day"
+                rs = w.get("resets_at") or (now().timestamp() + w["resets_in_seconds"] if w.get("resets_in_seconds") else None)
+                out[k] = {"used_pct": round(float(w["used_percent"]), 1),
+                          "resets_at": dt.datetime.fromtimestamp(float(rs), dt.timezone.utc).isoformat() if rs else None}
+        if "tokens_total" in out and ("five_hour" in out or "seven_day" in out):
+            break
+    return {"at": now().isoformat(), "source": "codex", **out} if out else None
+
+
 def limits_probe():
     """The account's plan usage limits (5-hour and weekly: percent used, reset time), read from the rate_limit_event that
     `claude -p --output-format stream-json` prints. One tiny call to the smallest model, run from a neutral folder so no
@@ -335,6 +392,8 @@ def limits_probe():
     Set QUEUE_NO_LIMITS=1 to skip it."""
     if os.environ.get("QUEUE_NO_LIMITS"):
         return None
+    if any(k.startswith("CODEX") for k in os.environ) or not shutil.which("claude"):
+        return codex_probe()
     try:
         r = subprocess.run(["claude", "-p", "Reply with: ok", "--output-format", "stream-json", "--verbose", "--max-turns", "1",
                             "--model", "haiku"], cwd="/tmp" if os.path.isdir("/tmp") else None, capture_output=True, text=True, timeout=120)

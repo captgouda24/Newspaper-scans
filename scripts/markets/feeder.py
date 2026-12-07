@@ -349,7 +349,8 @@ def cmd_solo(a):
         s = load(d)
         if s["ready"]:
             it = s["ready"].pop(0)
-            s["handed"][it["task_id"]] = {**it, "at": now().isoformat()}
+            lim = meter() or {}
+            s["handed"][it["task_id"]] = {**it, "at": now().isoformat(), "tok0": lim.get("tokens_total")}
             save(d, s)
             print(f"read {len(s['finished'])} | empty issues finished {s['empty_done']} | ready {len(s['ready'])}\n")
             print(SOLO.format(tid=it["task_id"], n=it["regions"], root=ROOT, P=it["params_file"], W=it["workdir"], who=a.who))
@@ -379,6 +380,10 @@ def cmd_finish(a):
     if v.returncode != 0:
         print(v.stderr.strip())
         sys.exit("FIX NEEDED: send the worker back with the validator's message, then run finish again")
+    if not a.tokens and it.get("tok0") is not None:      # solo under Codex: tokens from its session log
+        t1 = (meter() or {}).get("tokens_total")
+        if t1 is not None and t1 >= it["tok0"]:
+            a.tokens = t1 - it["tok0"]
     rows = sum(len(r.get("rows") or []) for r in json.load(open(os.path.join(W, "out", "issue.json"))).get("reports", [])
                if not r.get("distant"))
     took = (now() - dt.datetime.fromisoformat(it["at"])).total_seconds() / 60

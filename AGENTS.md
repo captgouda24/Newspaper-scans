@@ -11,6 +11,9 @@ You can't start Claude subagents, so don't use `feeder.py run`/`next` or any ste
    - **Gemini CLI:** `gemini --yolo --include-directories ~/.newspaper-queue`.
    - Check `--help` if a flag has changed.
 
+## Usage is recorded automatically (Codex)
+The queue reads Codex's own session log (`~/.codex/sessions/`) for the tokens each issue took and your plan's usage meters (5-hour and weekly), and records them with each task. Pass `--tokens 0` to `finish`; don't guess. If `CODEX_HOME` is set elsewhere, that folder is used. Keep the default sandbox's read access to it. Gemini usage isn't read yet: write the usage shown by `/stats` into `--notes` every 10 issues.
+
 ## The loop
 1. `python3 scripts/markets/feeder.py solo --who "<who>" --notes "<model, setting>"`
    - `READ <task_id>`: read that issue yourself, following its instructions, which point to `work/types/market_local.md`, sections "Worker rules" and "Output". Then run the `finish` command it prints. `FIX NEEDED` means: fix the file as the validator says, then run `finish` again.
