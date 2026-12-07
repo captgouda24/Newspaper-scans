@@ -10,7 +10,7 @@ Generated 2026-12-07 22:55 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 282796 | 0 | 0 | 120 | 0 | 6382 |
+| market_local | 282797 | 0 | 0 | 119 | 0 | 6382 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,13 +19,13 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 16 | 656 | 11023 | 0 min ago | 61% | 53% | 2026-12-09 17:00 | 0 min ago |
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 16 | 656 | 11023 | 1 min ago | 61% | 53% | 2026-12-09 17:00 | 1 min ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 11 | 3850 | 53789 | 1 min ago |  | 20% | 2026-12-14 02:01 | 1 min ago |
 | Lea | 2026-12-07 21:41 |  | 0 | 391 | 3453 | 3 min ago | 75% | 27% | 2026-12-12 05:00 | 3 min ago |
-| term1ght (GPT-6.1 Sol, medium) | 2026-12-07 21:49 |  | 1 | 43 | 876 | 4 min ago |  |  |  |  |
+| term1ght (GPT-6.1 Sol, medium) | 2026-12-07 21:49 |  | 1 | 43 | 876 | 5 min ago |  |  |  |  |
 | Nathan Nguyen | 2026-12-07 21:34 |  | 0 | 300 | 5662 | 2.1 h ago | 4% | 31% | 2026-12-09 18:00 | 2.1 h ago |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 7 | 29 | 819 | 2.3 h ago |  |  |  | 2.3 h ago |
-| Krutarth | 2026-12-07 22:31 |  | 25 | 342 | 7385 | 2.7 h ago |  |  |  |  |
+| Krutarth | 2026-12-07 22:31 |  | 24 | 342 | 7385 | 2.7 h ago |  |  |  |  |
 | term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 4.2 h ago |  |  |  |  |
 | Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 5.7 h ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 8.2 h ago |  | 20% | 2026-12-12 09:58 | 8.2 h ago |
@@ -36,10 +36,10 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude (owner session, compact test) |  |  | 3 | 14 | 119 | 20.4 h ago |  |  |  |  |
 | AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 21.2 h ago | 77% | 24% | 2026-12-10 01:00 | 21.2 h ago |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 22.0 h ago |  |  |  |  |
-| Solo Test (Claude) |  |  | 0 | 1 | 0 | 22.3 h ago |  | 86% | 2026-12-11 14:00 | 22.3 h ago |
+| Solo Test (Claude) |  |  | 0 | 1 | 0 | 22.4 h ago |  | 86% | 2026-12-11 14:00 | 22.4 h ago |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 22.7 h ago | 18% | 18% | 2026-12-11 16:00 | 22.7 h ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 25.7 h ago |  |  |  |  |
-| davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 38.5 h ago |  | 99% | 2026-12-09 20:00 | 38.4 h ago |
+| davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 38.5 h ago |  | 99% | 2026-12-09 20:00 | 38.5 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 39.8 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 40.3 h ago |  |  |  |  |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 42.1 h ago |  |  |  |  |
@@ -90,7 +90,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn87076794_18740716e1 | market_local | Krutarth | 2026-12-07 20:11 | 2.7 h |
 | ML_sn84028194_18740620e1 | market_local | Krutarth | 2026-12-07 20:11 | 2.7 h |
 | ML_sn82016419_18740529e1 | market_local | Krutarth | 2026-12-07 20:11 | 2.7 h |
-| ML_sn92056106_18740312e1 | market_local | Krutarth | 2026-12-07 20:08 | 2.8 h |
 | ML_sn85038088_18740619e1 | market_local | Krutarth | 2026-12-07 20:06 | 2.8 h |
 | ML_sn82016419_18740417e1_R | market_local | Krutarth | 2026-12-07 20:06 | 2.8 h |
 | ML_sn84022835_18740402e1 | market_local | Krutarth | 2026-12-07 20:06 | 2.8 h |
@@ -228,6 +227,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 22:55 | ML_sn92056106_18740312e1 | Krutarth | reader run hit the session's 2-hour limit; released unread |
 | 2026-12-07 22:55 | ML_sn92056106_18731225e1_R | Krutarth | reader run hit the session's 2-hour limit; released unread |
 | 2026-12-07 22:54 | ML_sn88078580_18740418e1 | Krutarth | reader run hit the session's 2-hour limit; released unread |
 | 2026-12-07 22:54 | ML_sn87076843_18740626e1 | Krutarth | reader run hit the session's 2-hour limit; released unread |
@@ -237,4 +237,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 22:52 | ML_sn87076794_18731016e1_R | Lea | runner stopped mid-issue (feeder crashed on a queue timeout); unread |
 | 2026-12-07 22:52 | ML_sn86061215_19150826e1_R | Lea | runner stopped mid-issue (feeder crashed on a queue timeout); unread |
 | 2026-12-07 22:52 | ML_sn85038229_18750521e1_R | Lea | runner stopped mid-issue (feeder crashed on a queue timeout); unread |
-| 2026-12-07 22:52 | ML_sn85038229_18750319e1_R | Lea | runner stopped mid-issue (feeder crashed on a queue timeout); unread |

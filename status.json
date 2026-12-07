@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T22:55:02.406340+00:00",
+ "generated": "2026-12-07T22:55:09.279017+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 282796,
+   "ready": 282797,
    "held": 0,
    "pilot": 0,
-   "claimed": 120,
+   "claimed": 119,
    "stale": 0,
    "done": 6382
   },
@@ -84,7 +84,7 @@
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-07T22:55:03.919889+00:00",
+  "generated": "2026-12-07T22:55:10.922350+00:00",
   "active_min": 30,
   "people": [
    {
@@ -111,7 +111,7 @@
     },
     "oldest_claim": "2026-12-07T18:05:05.333056+00:00",
     "last": "2026-12-07T22:54:31.556759+00:00",
-    "done_1h": 497,
+    "done_1h": 496,
     "done_24h": 3850,
     "done_7d": 3850,
     "hours_7d": 19.42,
@@ -176,9 +176,9 @@
    {
     "who": "Krutarth",
     "status": "idle",
-    "open": 25,
+    "open": 24,
     "open_by_type": {
-     "market_local": 25
+     "market_local": 24
     },
     "oldest_claim": "2026-12-07T19:53:59.135372+00:00",
     "last": "2026-12-07T20:14:49.661208+00:00",
@@ -591,7 +591,7 @@
   ],
   "types": {
    "market_local": {
-    "done_1h": 586,
+    "done_1h": 585,
     "done_24h": 6378,
     "done_7d": 6382,
     "hours_7d": 86.21,
@@ -700,7 +700,7 @@
    }
   },
   "working_now": 4,
-  "done_1h": 586,
+  "done_1h": 585,
   "done_24h": 6378,
   "hours_24h": 86.1
  },
@@ -816,7 +816,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -966,7 +966,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -997,7 +997,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -1077,7 +1077,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1141,7 +1141,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 2,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1240,7 +1240,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1286,7 +1286,7 @@
    "done": 342,
    "items": 7385,
    "last": "2026-12-07T20:14:49.661208+00:00",
-   "open": 25,
+   "open": 24,
    "by_type": {
     "market_local": {
      "tasks": 339,
@@ -1507,7 +1507,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 37,
+    "issues_complete": 33,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1542,7 +1542,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 84,
+    "issues_complete": 80,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -2713,13 +2713,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn92056106_18740312e1",
-   "type": "market_local",
-   "who": "Krutarth",
-   "claimed_at": "2026-12-07T20:08:32.065500+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84038485_18730925e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
@@ -3533,6 +3526,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-07T22:55:08.127654+00:00",
+   "task_id": "ML_sn92056106_18740312e1",
+   "who": "Krutarth",
+   "why": "reader run hit the session's 2-hour limit; released unread"
+  },
+  {
    "at": "2026-12-07T22:55:01.144826+00:00",
    "task_id": "ML_sn92056106_18731225e1_R",
    "who": "Krutarth",
@@ -3583,12 +3582,6 @@
   {
    "at": "2026-12-07T22:52:42.087484+00:00",
    "task_id": "ML_sn85038229_18750521e1_R",
-   "who": "Lea",
-   "why": "runner stopped mid-issue (feeder crashed on a queue timeout); unread"
-  },
-  {
-   "at": "2026-12-07T22:52:42.087257+00:00",
-   "task_id": "ML_sn85038229_18750319e1_R",
    "who": "Lea",
    "why": "runner stopped mid-issue (feeder crashed on a queue timeout); unread"
   }
