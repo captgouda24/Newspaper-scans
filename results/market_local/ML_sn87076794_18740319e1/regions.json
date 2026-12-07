@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn87076794_18740319e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18740319_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.484,
+    0.47,
+    0.597,
+    0.755
+   ],
+   "ocr_hint": "GRAIN\nBarley.... 100\nCloves Seed, per b-tsn 4 50(45 0\nIIJK.I JO)\nFlax Seed. ..81 50\nOats\nKite. .65\nTimothy Beeo.. 2 2i4'2 \"5\nWheat, red,\nHogs, lire 4 50\nLIVE ST",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18740319_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.59,
+    0.222,
+    0.7,
+    0.367
+   ],
+   "ocr_hint": "MARKETS.\nWheat $1.05; corn 60c.; oaU 40c\nciover seed to. so ; nutter 30c. ; eggs\n15c. ; lard 6c. ; apples dried 9c. per lb.\ngreen $l.d0 per bbl.; potatoes 81.00",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.484,
+     0.808,
+     0.597,
+     0.946
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nTOLEDO, O, March 18, 1874.\nWHEAT Firmer, little doing ; amber\nMich. 1 47 ea.sb ; 1 53 seller May.\nCORN Shade bettor; high mixed 47 seller\nApr",
+    "distant_cities": [
+     "toledo"
+    ]
+   }
+  ]
+ }
+}
