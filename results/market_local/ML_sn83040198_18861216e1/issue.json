@@ -1,0 +1,20 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn83040198_18861216e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "notes": "UNREAD: Lane 8 retried the page 1 overview fetch; it exhausted five HTTP 503 Service Unavailable retries and ended with overview FAILED because the loc.gov issue lookup failed. All eight pages lack OCR and no images were pre-fetched. No pages inspected; empty reports is not evidence of no market report. Requires retry when source is available."
+}
