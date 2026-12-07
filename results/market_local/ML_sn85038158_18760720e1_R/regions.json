@@ -1,0 +1,77 @@
+{
+ "issue": "ML_sn85038158_18760720e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 9
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18760720_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.43,
+    0.695,
+    0.55,
+    0.957
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles uamea :\nWheat, Red, bushel, , 80a 1 00\nCorn, -a 50\nOats,. Sfta 40\nTimothy Seed, bushel..... a\nF",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18760720_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.431,
+    0.669,
+    0.55,
+    0.804
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles uamea :\nWheat, Red, bushel, , 80a 1 00\nCorn, -a 50\nOats,. Sfta 40\nTimothy Seed, bushel..... a\nF",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.651,
+     0.588,
+     0.773,
+     0.974
+    ],
+    "ocr_hint": "3, S(c4Mc. Rye, No. 2, 70c.: interior 6 ,c. Oats,\nprime to choice white S3)17C.; mixed, 25it0c\nMalt, Canada spnng, tirgi io; nesiern, ouaisc.\nHay, prime to choi",
+    "distant_cities": [
+     "cincinnati",
+     "milwaukee"
+    ]
+   }
+  ]
+ }
+}
