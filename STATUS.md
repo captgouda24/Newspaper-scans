@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-07 13:33 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-07 13:34 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -10,7 +10,7 @@ Generated 2026-12-07 13:33 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 286657 | 0 | 0 | 96 | 0 | 1924 |
+| market_local | 286648 | 0 | 0 | 106 | 0 | 1924 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,14 +19,14 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Lea | 2026-12-07 08:16 |  | 29 | 257 | 2056 | 0 min ago | 5% | 1% | 2026-12-12 05:00 | 10.5 h ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 25 | 827 | 5649 | 0 min ago |  | 6% | 2026-12-14 02:01 | 0 min ago |
-| Lea | 2026-12-07 08:16 |  | 19 | 257 | 2056 | 0 min ago | 5% | 1% | 2026-12-12 05:00 | 10.5 h ago |
-| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 9 | 246 | 2320 | 0 min ago |  | 18% | 2026-12-12 09:58 | 0 min ago |
+| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 9 | 246 | 2320 | 1 min ago |  | 18% | 2026-12-12 09:58 | 1 min ago |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 40 | 100 | 13256 | 39 min ago | 3% | 85% | 2026-12-07 11:00 | 7.2 h ago |
 | Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 12:39 |  | 0 | 1 | 0 | 52 min ago |  |  |  |  |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 0 | 133 | 2000 | 4.3 h ago | 94% | 29% | 2026-12-09 17:00 | 4.3 h ago |
 | Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 9.8 h ago | 66% | 61% | 2026-12-08 19:00 | 9.8 h ago |
-| Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 10.0 h ago |  | 88% | 2026-12-11 14:00 | 11.8 h ago |
+| Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 10.0 h ago |  | 88% | 2026-12-11 14:00 | 11.9 h ago |
 | Claude (owner session, compact test) |  |  | 3 | 14 | 119 | 11.0 h ago |  |  |  |  |
 | AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 11.8 h ago | 77% | 24% | 2026-12-10 01:00 | 11.8 h ago |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 12.6 h ago |  |  |  |  |
@@ -36,7 +36,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Nathan Nguyen | 2026-12-07 01:34 |  | 0 | 100 | 4631 | 18.4 h ago | 81% | 24% | 2026-12-09 18:00 | 18.4 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 29.1 h ago |  | 99% | 2026-12-09 20:00 | 29.1 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 30.5 h ago |  |  |  |  |
-| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 30.9 h ago |  |  |  |  |
+| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 31.0 h ago |  |  |  |  |
 | Krutarth | 2026-12-07 07:53 |  | 0 | 3 | 328 | 31.1 h ago |  |  |  |  |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 32.8 h ago |  |  |  |  |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 33.4 h ago |  |  |  |  |
@@ -47,7 +47,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot E |  |  | 0 | 4 | 100 | 43.2 h ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 43.2 h ago |  |  |  |  |
 | Claude pilot G |  |  | 0 | 2 | 50 | 43.2 h ago |  |  |  |  |
-| Claude pilot J |  |  | 0 | 1 | 25 | 43.2 h ago |  |  |  |  |
+| Claude pilot J |  |  | 0 | 1 | 25 | 43.3 h ago |  |  |  |  |
 | Claude pilot I |  |  | 0 | 1 | 25 | 43.3 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 43.4 h ago |  |  |  |  |
 | Claude pilot F |  |  | 0 | 2 | 50 | 43.5 h ago |  |  |  |  |
@@ -59,6 +59,16 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| ML_sn95070058_19120329e1 | market_local | Lea | 2026-12-07 13:33 | 0 min |
+| ML_sn87076839_19120125e1 | market_local | Lea | 2026-12-07 13:33 | 0 min |
+| ML_2017270207_19111229e1 | market_local | Lea | 2026-12-07 13:33 | 0 min |
+| ML_sn94056415_19111127e1 | market_local | Lea | 2026-12-07 13:33 | 0 min |
+| ML_sn95073194_19111109e1 | market_local | Lea | 2026-12-07 13:33 | 0 min |
+| ML_sn83025182_19101231e1 | market_local | Lea | 2026-12-07 13:33 | 0 min |
+| ML_sn95069780_19101230e1 | market_local | Lea | 2026-12-07 13:33 | 0 min |
+| ML_sn96076839_19090529e1_R | market_local | Lea | 2026-12-07 13:33 | 0 min |
+| ML_2017270201_19090527e1 | market_local | Lea | 2026-12-07 13:33 | 0 min |
+| ML_sn94056446_19080828e1_R | market_local | Lea | 2026-12-07 13:33 | 0 min |
 | ML_sn88077573_19111229e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:33 | 1 min |
 | ML_sn83025182_19111229e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:33 | 1 min |
 | ML_sn95070058_19111124e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:33 | 1 min |
@@ -95,12 +105,12 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn94056446_19061228e1 | market_local | Lea | 2026-12-07 13:06 | 27 min |
 | ML_sn86061214_19030528e1_R | market_local | Lea | 2026-12-07 13:06 | 27 min |
 | ML_sn82014635_19040525e1_R | market_local | Lea | 2026-12-07 13:06 | 27 min |
-| ML_2010270508_19061228e1 | market_local | Lea | 2026-12-07 13:04 | 29 min |
-| ML_sn94055463_19061227e1 | market_local | Lea | 2026-12-07 13:04 | 29 min |
-| ML_sn84038095_19061227e1 | market_local | Lea | 2026-12-07 13:04 | 29 min |
-| ML_sn86061214_19020828e1 | market_local | Lea | 2026-12-07 13:04 | 29 min |
-| ML_sn84029696_18991230e1_R | market_local | Lea | 2026-12-07 13:04 | 29 min |
-| ML_sn84038095_19030516e1_R | market_local | Lea | 2026-12-07 13:04 | 29 min |
+| ML_2010270508_19061228e1 | market_local | Lea | 2026-12-07 13:04 | 30 min |
+| ML_sn94055463_19061227e1 | market_local | Lea | 2026-12-07 13:04 | 30 min |
+| ML_sn84038095_19061227e1 | market_local | Lea | 2026-12-07 13:04 | 30 min |
+| ML_sn86061214_19020828e1 | market_local | Lea | 2026-12-07 13:04 | 30 min |
+| ML_sn84029696_18991230e1_R | market_local | Lea | 2026-12-07 13:04 | 30 min |
+| ML_sn84038095_19030516e1_R | market_local | Lea | 2026-12-07 13:04 | 30 min |
 | ML_2017270205_19001227e1 | market_local | Lorenzo Ruffino | 2026-12-07 12:52 | 42 min |
 | ML_sn82014635_19001225e1 | market_local | Lorenzo Ruffino | 2026-12-07 12:52 | 42 min |
 | ML_sn86063815_19001129e1 | market_local | Lorenzo Ruffino | 2026-12-07 12:52 | 42 min |
