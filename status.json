@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T18:33:00.734842+00:00",
+ "generated": "2026-12-07T18:33:07.785730+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 284444,
+   "ready": 284445,
    "held": 0,
    "pilot": 0,
-   "claimed": 118,
+   "claimed": 117,
    "stale": 0,
    "done": 4499
   },
@@ -84,7 +84,7 @@
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-07T18:33:02.299238+00:00",
+  "generated": "2026-12-07T18:33:09.316668+00:00",
   "active_min": 30,
   "people": [
    {
@@ -148,9 +148,9 @@
    {
     "who": "Krutarth",
     "status": "idle",
-    "open": 7,
+    "open": 6,
     "open_by_type": {
-     "market_local": 7
+     "market_local": 6
     },
     "oldest_claim": "2026-12-07T14:35:25.959872+00:00",
     "last": "2026-12-07T17:36:02.015413+00:00",
@@ -803,7 +803,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -953,7 +953,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -984,7 +984,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -1097,7 +1097,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1181,7 +1181,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1227,7 +1227,7 @@
    "done": 19,
    "items": 674,
    "last": "2026-12-07T17:36:02.015413+00:00",
-   "open": 7,
+   "open": 6,
    "by_type": {
     "market_local": {
      "tasks": 16,
@@ -1448,7 +1448,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 37,
+    "issues_complete": 28,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1483,7 +1483,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 83,
+    "issues_complete": 90,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -2897,13 +2897,6 @@
    "who": "Santiago (GPT-6.1 sol medium)",
    "claimed_at": "2026-12-07T14:36:18.176846+00:00",
    "stale": false
-  },
-  {
-   "task_id": "ML_sn84020109_18720411e1_R",
-   "type": "market_local",
-   "who": "Krutarth",
-   "claimed_at": "2026-12-07T17:33:02.572739+00:00",
-   "stale": false
   }
  ],
  "recent_done": [
@@ -3460,6 +3453,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-07T18:33:06.386042+00:00",
+   "task_id": "ML_sn84020109_18720411e1_R",
+   "who": "Krutarth",
+   "why": "reader process stopped when the session went idle; released unread"
+  },
+  {
    "at": "2026-12-07T18:32:59.641921+00:00",
    "task_id": "ML_sn83035216_18721116e1_R",
    "who": "Krutarth",
@@ -3510,12 +3509,6 @@
   {
    "at": "2026-12-07T18:14:35.399586+00:00",
    "task_id": "ML_sn85038222_18701117e1_R",
-   "who": "Alexander",
-   "why": "feeder stopped (background time limit) before reading"
-  },
-  {
-   "at": "2026-12-07T18:14:35.399402+00:00",
-   "task_id": "ML_sn85038222_18700811e1_R",
    "who": "Alexander",
    "why": "feeder stopped (background time limit) before reading"
   }
