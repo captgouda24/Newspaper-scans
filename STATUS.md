@@ -10,7 +10,7 @@ Generated 2026-12-07 12:58 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 286997 | 0 | 0 | 88 | 0 | 1550 |
+| market_local | 286997 | 0 | 0 | 87 | 0 | 1551 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 19 | 586 | 3404 | 0 min ago |  | 5% | 2026-12-14 02:01 | 0 min ago |
+| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 18 | 587 | 3404 | 0 min ago |  | 5% | 2026-12-14 02:01 | 0 min ago |
 | Lea | 2026-12-07 08:16 |  | 15 | 181 | 1182 | 1 min ago | 5% | 1% | 2026-12-12 05:00 | 9.9 h ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 11 | 189 | 1844 | 3 min ago |  | 17% | 2026-12-12 09:58 | 3 min ago |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 40 | 100 | 13256 | 4 min ago | 3% | 85% | 2026-12-07 11:00 | 6.6 h ago |
@@ -33,11 +33,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 12.4 h ago |  | 86% | 2026-12-11 14:00 | 12.4 h ago |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 12.8 h ago | 18% | 18% | 2026-12-11 16:00 | 12.8 h ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 15.8 h ago |  |  |  |  |
-| Nathan Nguyen | 2026-12-07 01:34 |  | 0 | 100 | 4631 | 17.8 h ago | 81% | 24% | 2026-12-09 18:00 | 17.8 h ago |
+| Nathan Nguyen | 2026-12-07 01:34 |  | 0 | 100 | 4631 | 17.9 h ago | 81% | 24% | 2026-12-09 18:00 | 17.8 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 28.5 h ago |  | 99% | 2026-12-09 20:00 | 28.5 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 29.9 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 30.4 h ago |  |  |  |  |
-| Krutarth | 2026-12-07 07:53 |  | 0 | 3 | 328 | 30.5 h ago |  |  |  |  |
+| Krutarth | 2026-12-07 07:53 |  | 0 | 3 | 328 | 30.6 h ago |  |  |  |  |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 32.2 h ago |  |  |  |  |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 32.9 h ago |  |  |  |  |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 33.8 h ago |  |  |  |  |
@@ -72,7 +72,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84029671_19020829e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 12:56 | 2 min |
 | ML_sn83040052_19020829e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 12:56 | 2 min |
 | ML_sn82014635_19020829e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 12:56 | 2 min |
-| ML_2018270202_19020828e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 12:56 | 2 min |
 | ML_sn83040340_19020822e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 12:56 | 2 min |
 | ML_ca06001655_19020625e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 12:56 | 2 min |
 | ML_sn84024501_19020530e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 12:56 | 2 min |
@@ -107,7 +106,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84028490_18991229e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:49 | 9 min |
 | ML_sn85030687_19000830e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 12:49 | 9 min |
 | ML_sn96076817_19000728e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 12:49 | 9 min |
-| ML_sn85032801_18990404e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:44 | 14 min |
+| ML_sn85032801_18990404e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:44 | 15 min |
 | ML_ca06001655_18991222e1 | market_local | Lorenzo Ruffino | 2026-12-07 12:36 | 22 min |
 | ML_sn84029853_18891127e1 | market_local | Lorenzo Ruffino | 2026-12-07 12:36 | 22 min |
 | ML_sn83040592_18940526e1 | market_local | Lorenzo Ruffino | 2026-12-07 12:36 | 22 min |
@@ -162,6 +161,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_2018270202_19020828e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 12:58 | 2 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn82014635_19011130e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 12:58 | 2 min |  | 4 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn85030687_19011128e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 12:58 | 2 min |  | 1 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn87075048_19020828e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 12:58 | 2 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
@@ -186,7 +186,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_2019270501_19010308e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 12:56 | 4 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
 | ML_2010270509_19010915e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 12:56 | 4 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
 | ML_sn84024501_19001228e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 12:56 | 4 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
-| ML_2019270501_19000831e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 12:56 | 4 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
 
 ## Recently released (latest 10)
 
