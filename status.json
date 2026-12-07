@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:08:38.408109+00:00",
+ "generated": "2026-12-07T00:08:45.986872+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 2353881,
    "held": 0,
    "pilot": 0,
-   "claimed": 9,
+   "claimed": 8,
    "stale": 0,
-   "done": 63
+   "done": 64
   },
   "market_tables": {
    "ready": 10,
@@ -74,9 +74,9 @@
   "issues_skipped": 0,
   "issues_total": 2353952,
   "issues_quarterly": 0,
-  "issues_done": 62,
-  "issues_with_local": 28,
-  "price_rows": 1163,
+  "issues_done": 63,
+  "issues_with_local": 29,
+  "price_rows": 1220,
   "papers_total": 3173,
   "papers_seen": 30,
   "papers_with_local": 18
@@ -135,7 +135,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -246,7 +246,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -326,7 +326,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -357,7 +357,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 4,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -365,14 +365,14 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 57,
-   "items": 25398,
-   "last": "2026-12-07T00:08:35.339637+00:00",
-   "open": 4,
+   "done": 58,
+   "items": 25455,
+   "last": "2026-12-07T00:08:43.059822+00:00",
+   "open": 3,
    "by_type": {
     "market_local": {
-     "tasks": 39,
-     "items": 887
+     "tasks": 40,
+     "items": 944
     },
     "dun_refbook_pages": {
      "tasks": 8,
@@ -383,11 +383,11 @@
      "items": 399
     }
    },
-   "done_24h": 55,
-   "done_7d": 57,
+   "done_24h": 56,
+   "done_7d": 58,
    "first": "2026-12-05T21:42:58.801741+00:00",
    "limits": {
-    "at": "2026-12-07T00:08:37.609324+00:00",
+    "at": "2026-12-07T00:08:45.175941+00:00",
     "five_hour": {
      "used_pct": 17.0,
      "resets_at": "2026-12-07T04:50:00+00:00"
@@ -441,7 +441,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -587,7 +587,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 35,
+    "issues_complete": 31,
     "market_reports": 69,
     "quotes": 763
    },
@@ -622,7 +622,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 80,
+    "issues_complete": 92,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1029,13 +1029,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84027329_18700414e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T23:55:30.075156+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84026822_18701124e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -1135,6 +1128,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn84027329_18700414e1",
+   "type": "market_local",
+   "who": "Ame",
+   "claimed_at": "2026-12-06T23:55:30.075156+00:00",
+   "done_at": "2026-12-07T00:08:43.059822+00:00",
+   "items": 57,
+   "tokens": 27384,
+   "usage": "53% \u2192 55%",
+   "notes": "model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; 1 local (Oskaloosa Price Current, Mattison & Bro.); 2 distant (Chicago); uncertain: Beef cattle 4 ??@5 5?, Hay prairie 5 ??@7 00, Hay timothy 8 ??@9 00, Oil Carbon 50@?0; Flour Fall 2 50@2 00 as printed; usage 53%->55% (batch of 16 read issues)"
+  },
   {
    "task_id": "ML_sn84028490_18700420e1",
    "type": "market_local",
@@ -1673,17 +1677,6 @@
    "tokens": 19518,
    "usage": "",
    "notes": "1 regions; reader 2 min; width 8; feeder; owner live test of feeder"
-  },
-  {
-   "task_id": "ML_sn87058333_18700113e1",
-   "type": "market_local",
-   "who": "Claude (owner session)",
-   "claimed_at": "2026-12-06T23:27:56.825664+00:00",
-   "done_at": "2026-12-06T23:31:31.577462+00:00",
-   "items": 0,
-   "tokens": 19250,
-   "usage": "",
-   "notes": "2 regions; reader 2 min; width 8; feeder; owner live test of feeder"
   }
  ],
  "released": [
