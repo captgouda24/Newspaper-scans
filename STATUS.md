@@ -10,7 +10,7 @@ Generated 2026-12-07 00:06 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2353881 | 0 | 0 | 19 | 0 | 53 |
+| market_local | 2353882 | 0 | 0 | 18 | 0 | 53 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -21,7 +21,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 14 | 47 | 25156 | 1 min ago | 17% | 55% | 2026-12-08 19:00 | 1 min ago |
 | Tyler Brainard | 2026-12-06 23:59 |  | 0 | 12 | 381 | 4 min ago | 7% | 17% | 2026-12-11 16:00 | 4 min ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 5 | 21 | 4954 | 12 min ago |  | 86% | 2026-12-11 14:00 | 33 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 4 | 21 | 4954 | 12 min ago |  | 86% | 2026-12-11 14:00 | 33 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 2.9 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 3.0 h ago | 35% | 85% | 2026-12-07 11:00 | 3.0 h ago |
 | Nathan Nguyen | 2026-12-06 23:33 |  | 0 | 100 | 4631 | 5.0 h ago | 81% | 24% | 2026-12-09 18:00 | 5.0 h ago |
@@ -65,7 +65,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83035595_18700415e1 | market_local | Ame | 2026-12-06 23:55 | 11 min |
 | ML_sn82015486_18700113e1 | market_local | Ame | 2026-12-06 23:55 | 11 min |
 | ML_sn84027239_18700727e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 12 min |
-| ML_sn83035216_18700528e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 12 min |
 | ML_sn84024207_18700224e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 12 min |
 | ML_sn84027352_18700818e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 12 min |
 | ML_sn84024207_18700512e1 | market_local | Claude (owner session) | 2026-12-06 23:54 | 12 min |
@@ -114,6 +113,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 00:06 | ML_sn83035216_18700528e1 | Claude (owner session) | orphaned by the interrupted rate test |
 | 2026-12-07 00:06 | ML_sn85026309_18700525e1 | Claude (owner session) | orphaned by the interrupted rate test |
 | 2026-12-07 00:06 | ML_sn84027239_18700720e1 | Claude (owner session) | orphaned by the interrupted rate test |
 | 2026-12-07 00:06 | ML_sn85038222_18700414e1 | Claude (owner session) | orphaned by the interrupted rate test |
@@ -123,4 +123,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 00:06 | ML_sn84028385_18700525e1 | Claude (owner session) | orphaned by the interrupted rate test |
 | 2026-12-06 23:52 | ML_sn85026309_18700525e1 | Claude (owner session) | owner check after scope change |
 | 2026-12-06 23:40 | ML_sn87075001_18700812e1 | Claude (owner session) | owner check of screen gating (batch) |
-| 2026-12-06 23:39 | ML_sn84027239_18700518e1 | Claude (owner session) | owner check of screen gating (batch) |
