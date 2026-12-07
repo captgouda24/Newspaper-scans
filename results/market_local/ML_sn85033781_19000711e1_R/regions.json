@@ -1,0 +1,84 @@
+{
+ "issue": "ML_sn85033781_19000711e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 2
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033781_19000711_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.052,
+    0.344,
+    0.213,
+    0.505
+   ],
+   "ocr_hint": "Potatoes- - 05c\nWheat white 75o 1!\"I 75c\nOatsnew .''-'\nCorn ... 15c\nRye- 5c\nFat cattle on foot. 'J to '.Vic\nHogs, ali 4 . V.,v. dressed 0)40\nSheep 3l :jic Our L",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.628,
+     0.657,
+     0.788,
+     0.975
+    ],
+    "ocr_hint": "Sheep 8 00 (C 4 25\nFLOUR Winter Straights.. 3 W '6 4 10\nMinnesota Patents 4 t) (v 5\nWHEAT No. 2 Red\nSeptember\nCORN No. 2 5H4\nSeptember\nOATS No. 2 2\".\nBUTTER Cre",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
