@@ -64,6 +64,10 @@ def until_dt(s):
 
 
 def lane_cmd(a, lane):
+    if a.engine == "codex" and a.codex_reader == "managed":
+        return [PY, str(ROOT / "scripts/markets/codex_reader.py"), "--who", a.who,
+                "--lane", str(lane), "--cmd", a.cmd or "codex",
+                "--issues-per-run", str(a.issues_per_run)]
     p = PROMPT.format(lane=lane, n=a.lanes, who=a.who, k=a.issues_per_run, py="python3" if os.name != "nt" else "py")
     if a.engine == "claude":
         return [a.cmd or "claude", "-p", p, "--permission-mode", "dontAsk", "--settings",
@@ -86,6 +90,19 @@ def feeder_state(who):
         return {}
 
 
+
+def managed_launch_allowed(state, lane, blocked, deferred, now):
+    if not state or state.get("done") or lane in blocked or deferred.get(lane, 0) > now:
+        return False
+    # During a drain, a restarted lane may finish its existing lease but
+    # cannot start another issue (take_owned enforces this under the lock).
+    return not state.get("stopping") or manages_issue(state, lane)
+
+
+def manages_issue(state, lane):
+    return any(item.get("owner") == str(lane) for item in state.get("handed", {}).values())
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--who", required=True, help='your name; for a non-Claude model add it in brackets, e.g. "Jane (GPT-6.1 Sol, medium)"')
@@ -97,7 +114,15 @@ def main():
     ap.add_argument("--until", default=None, help="local time to stop, e.g. 07:30")
     ap.add_argument("--cmd", default=None, help="path of the claude or codex command")
     ap.add_argument("--codex-args", default=None, help="replace the default Codex sandbox flags (quoted string)")
+    ap.add_argument("--codex-reader", choices=["legacy", "managed"], default="legacy",
+                    help="managed attaches prefetched evidence and owns submission (experimental)")
     a = ap.parse_args()
+    managed = a.engine == "codex" and a.codex_reader == "managed"
+    if a.issues_per_run < 1 or a.lanes < 1:
+        ap.error("--lanes and --issues-per-run must be positive")
+    if a.codex_reader == "managed" and (not managed or a.model not in (None, "gpt-6.1-sol")
+                                         or a.effort != "medium" or a.codex_args):
+        ap.error("managed reader requires Codex GPT-6.1 Sol / medium and uses its own read-only sandbox")
     LOGS.mkdir(parents=True, exist_ok=True)
     cmd0 = a.cmd or a.engine
     if not shutil.which(cmd0) and not Path(cmd0).exists():
@@ -113,16 +138,27 @@ def main():
         sys.exit(g)
     if a.engine == "codex" and not q.non_claude(a.who):
         sys.exit('with --engine codex, put the model in --who, e.g. --who "Jane (GPT-6.1 Sol, medium)"')
+    if managed:
+        # Check the executable/authentication/control surface before claiming any issues.
+        sys.path.insert(0, str(ROOT / "scripts/markets"))
+        from codex_reader import cli_setup
+        try:
+            cli_setup(a.cmd or "codex", lean=True, reader=True)
+        except (ValueError, OSError, subprocess.TimeoutExpired) as e:
+            sys.exit(str(e))
     stop = until_dt(a.until)
     feeder = subprocess.Popen([PY, str(ROOT / "scripts/markets/feeder.py"), "run", "--who", a.who, "--budget", "fixed",
-                               "--fixed-width", str(a.lanes), "--notes", f"lanes.py {a.engine} x{a.lanes}"],
+                               "--fixed-width", str(a.lanes), "--notes", f"lanes.py {a.engine} x{a.lanes}",
+                               *(["--prefetch"] if managed else [])],
                               cwd=ROOT, stdin=subprocess.DEVNULL, stdout=open(LOGS / "feeder.log", "a"), stderr=subprocess.STDOUT)
     lanes = {}            # lane -> (Popen, start time)
     quick = []            # times of lanes that exited within 90 s
+    blocked = set()       # only a failed lane is parked, never its healthy siblings
+    deferred = {}         # temporary failures keep their lane assignment
     pause_until = 0.0
     log(f"lanes started: {a.engine}, {a.lanes} lanes, for {a.who}" + (f", until {stop:%H:%M}" if stop else ""))
 
-    def shutdown(release=True):
+    def shutdown():
         for p, _ in lanes.values():
             if p.poll() is None:
                 p.terminate()
@@ -153,19 +189,40 @@ def main():
             break
         if feeder.poll() not in (None, 0):
             log(f"the feeder stopped with an error (exit {feeder.returncode}): see work/lanes/feeder.log. Stopping.")
-            shutdown()
-            break
+            # A duplicate launcher may have failed the run lock. It must not
+            # issue a STOP request to the existing supervisor.
+            if st.get("pid") == feeder.pid:
+                shutdown()
+            sys.exit(feeder.returncode)
         if st.get("done") or feeder.poll() is not None:
             if not any(p.poll() is None for p, _ in lanes.values()):
                 log(f"feeder finished and every lane is done: {len(st.get('finished', []))} issues read, "
                     f"{st.get('empty_done', 0)} empty issues finished")
                 break
         for lane, (p, t0) in list(lanes.items()):
-            if p.poll() is not None:
-                took = time.time() - t0
-                del lanes[lane]
-                if took < 90:
-                    quick.append(time.time())
+            rc = p.poll()
+            if rc is None:
+                continue
+            took = time.time() - t0
+            del lanes[lane]
+            if managed and rc == 12:
+                blocked.add(lane)
+                log(f"lane {lane} parked; its issue and output are retained. See its lane log.")
+            elif managed and rc == 13:
+                lim = q.codex_probe() or {}
+                resets = [v.get("resets_at") for v in (lim.get("five_hour"), lim.get("seven_day"))
+                          if isinstance(v, dict) and (v.get("used_pct") or 0) >= 95 and v.get("resets_at")]
+                until = min((dt.datetime.fromisoformat(x).timestamp() + 60 for x in resets),
+                            default=time.time() + 120)
+                deferred[lane] = max(time.time() + 120, until)
+                log(f"lane {lane} cooling down, then it will retry its current issue")
+            elif took < 90 and (not managed or rc):
+                quick.append(time.time())
+        can_drain = any(manages_issue(st, n) for n in range(1, a.lanes + 1) if n not in blocked)
+        if managed and (len(blocked) == a.lanes or st.get("stopping") and blocked and not lanes and not can_drain):
+            log("No healthy lanes remain able to finish. Unfinished issues were retained for restart.")
+            shutdown()
+            sys.exit(12)
         quick = [t for t in quick if time.time() - t < 300]
         if len(quick) >= max(5, a.lanes // 4) and time.time() >= pause_until:
             lim = (q.codex_probe() if a.engine == "codex" else q.limits_probe()) or {}
@@ -176,9 +233,14 @@ def main():
             quick = []
             log(f"lanes keep exiting at once (usage limit?): pausing new lanes for {max(wait, 120) / 60:.0f} min; "
                 f"see the newest work/lanes/{a.engine}-*.log for why")
-        if time.time() >= pause_until and not st.get("done") and not st.get("stopping"):
+        if time.time() >= pause_until and not st.get("done") and feeder.poll() is None:
             for lane in range(1, a.lanes + 1):
                 if lane in lanes:
+                    continue
+                if managed:
+                    if not managed_launch_allowed(st, lane, blocked, deferred, time.time()):
+                        continue
+                elif st.get("stopping"):
                     continue
                 f = open(LOGS / f"{a.engine}-{lane:02d}-{dt.datetime.now():%H%M%S}.log", "w")
                 lanes[lane] = (subprocess.Popen(lane_cmd(a, lane), cwd=ROOT, stdin=subprocess.DEVNULL, stdout=f,

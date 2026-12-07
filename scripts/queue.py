@@ -1227,6 +1227,22 @@ def cmd_done(a):
     if big:
         sys.exit(f"Refusing files over 20 MB in results (keep images out): {big[:3]}")
     dst = WT / "results" / c["type"] / a.id
+
+    def already_submitted():
+        # A push can succeed even if the reader dies before recording the ack.
+        # Compare against the synced remote result, not uncommitted local state.
+        prior = read_json(WT / "done" / f"{a.id}.json")
+        if c["type"] != "market_local" or not prior:
+            return False
+        def files(d):
+            return {f.relative_to(d): f.read_bytes() for f in d.rglob("*") if f.is_file()}
+        if slug(prior["who"]) == slug(a.who) and files(src) == files(dst):
+            print(f"DONE {a.id}: identical results already submitted")
+            return True
+        sys.exit(f"{a.id} already has a different completed submission; refusing overwrite")
+
+    if already_submitted():
+        return
     if dst.exists():
         shutil.rmtree(dst)
     shutil.copytree(src, dst)
@@ -1257,6 +1273,9 @@ def cmd_done(a):
     if not push_change(["results", "done", "checks", "tasks", "wip", "STATUS.md", "status.json", "progress.json"], f"queue: {a.who} finished {a.id}"):
         # conflicts can only come from STATUS.md; regenerate and retry once
         ensure_worktree()
+        if already_submitted():
+            return
+        own_claim(a.id, a.who)
         shutil.copytree(src, dst, dirs_exist_ok=True)
         (WT / "done" / f"{a.id}.json").write_text(json.dumps(rec, indent=1))
         write_status()
