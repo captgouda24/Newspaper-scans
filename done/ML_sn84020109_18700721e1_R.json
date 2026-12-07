@@ -1,0 +1,24 @@
+{
+ "task_id": "ML_sn84020109_18700721e1_R",
+ "type": "market_local",
+ "who": "Nathan Nguyen",
+ "claimed_at": "2026-12-07T15:36:21.057212+00:00",
+ "done_at": "2026-12-07T15:40:41.954734+00:00",
+ "session": "61a06256-9e5a-5865-a6ff-ca9c712aa442",
+ "main_commit": "4ca2c3c69af4093dfb7b18867337777d3c53a9d0",
+ "code_changes": [],
+ "items": 32,
+ "tokens": 17599,
+ "notes": "2 regions; by-hand claim (scheduled unattended run, claim --daily-limit 100); scan-worker reader; model Opus 5.5",
+ "limits": {
+  "at": "2026-12-07T15:40:45.050490+00:00",
+  "five_hour": {
+   "used_pct": 1.0,
+   "resets_at": "2026-12-07T20:30:00+00:00"
+  },
+  "seven_day": {
+   "used_pct": 26.0,
+   "resets_at": "2026-12-09T18:00:00+00:00"
+  }
+ }
+}
