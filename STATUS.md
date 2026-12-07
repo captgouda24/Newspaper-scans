@@ -25,9 +25,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Krutarth | 2026-12-07 17:32 |  | 14 | 19 | 674 | 45 min ago |  |  |  |  |
 | Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 69 min ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 3.6 h ago |  | 20% | 2026-12-12 09:58 | 3.6 h ago |
-| Lea | 2026-12-07 08:16 |  | 12 | 344 | 2875 | 4.3 h ago | 5% | 1% | 2026-12-12 05:00 | 15.2 h ago |
+| Lea | 2026-12-07 08:16 |  | 12 | 344 | 2875 | 4.4 h ago | 5% | 1% | 2026-12-12 05:00 | 15.2 h ago |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 40 | 100 | 13256 | 5.4 h ago | 3% | 85% | 2026-12-07 11:00 | 11.9 h ago |
-| Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 12:39 |  | 0 | 1 | 0 | 5.6 h ago |  |  |  |  |
+| Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 12:39 |  | 0 | 1 | 0 | 5.7 h ago |  |  |  |  |
 | Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 14.6 h ago | 66% | 61% | 2026-12-08 19:00 | 14.6 h ago |
 | Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 14.8 h ago |  | 88% | 2026-12-11 14:00 | 16.6 h ago |
 | Claude (owner session, compact test) |  |  | 3 | 14 | 119 | 15.8 h ago |  |  |  |  |
