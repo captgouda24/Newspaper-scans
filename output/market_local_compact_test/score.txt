@@ -1,0 +1,18 @@
+issue                        ref rows matched missed extra price differs  reports
+ML_sn82015486_18700113e1           40      39      0     0             1  local 2/2, distant 1/1
+ML_sn83035083_18700113e1           24      23      1     1             0  local 1/1, distant 2/2
+ML_sn83035174_18700413e1           26      22      3     3             1  local 1/1, distant 4/4
+ML_sn83035595_18701230e1           11      11      0     0             0  local 1/1, distant 0/0
+ML_sn84024207_18700113e1           18      17      0     0             1  local 1/1, distant 3/3
+ML_sn84024207_18700526e1            0       0      0     0             0  local 0/0, distant 0/0
+ML_sn84027183_18700414e1            0       0      0     0             0  local 0/0, distant 8/8
+ML_sn84027239_18700223e1           46      45      1     1             0  local 1/1, distant 0/0
+ML_sn84028490_18700713e1            6       6      0     0             0  local 1/1, distant 0/0
+ML_sn85038121_18700120e1           30      29      0     0             1  local 1/1, distant 0/0
+ML_sn85038121_18700421e1            0       0      0     0             0  local 0/0, distant 0/0
+ML_sn87058333_18700825e1           24      20      2     2             2  local 2/2, distant 0/0
+ML_sn87075001_18700114e1            0       0      0     0             0  local 0/0, distant 5/5
+
+TOTAL: 225 reference local price rows; matched exactly 212 (94%); same commodity, different price 6 (3%); missed 7 (3%); extra rows not in the reference 7.
+Local reports with prices: 11 (reference 11); distant reports: 23 (reference 23); invalid files: 0.
+For comparison, two Claude readings of the same issues agreed on 166 of 167 rows (work/types/market_local.md, "Test behind this design").
