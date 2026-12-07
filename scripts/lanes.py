@@ -9,8 +9,9 @@ From the repository root, on your own computer, with the tool installed and logg
      (several at once, under one machine-wide Library of Congress rate limit), finishes empty issues itself, and
      queues the flagged ones;
   2. keeps N lanes running. Each lane is one headless `codex exec` or `claude -p` process that takes one issue at a
-     time (`feeder.py next --one`), reads it itself, submits it (`feeder.py finish`), and after a few issues exits so
-     the next lane starts with a fresh, cheap context;
+     time (`feeder.py next --one`), opens the zooms the feeder already fetched for it in one turn, writes issue.json,
+     and submits it while asking for the next one (`feeder.py finish --next`): about 3 turns an issue. After a few
+     issues it exits so the next lane starts with a fresh, cheap context;
   3. when lanes keep exiting at once (usage limit reached), pauses all of them until the limit resets, then goes on;
   4. stops at --until, when no work is open, or on Ctrl-C (unread issues are released).
 Logs: work/lanes/. Each lane's output is in work/lanes/<engine>-<lane>-<time>.log.
@@ -26,19 +27,30 @@ ROOT = Path(__file__).resolve().parents[1]
 PY = sys.executable
 LOGS = ROOT / "work" / "lanes"
 
+sys.path.insert(0, str(ROOT / "scripts" / "markets"))
+import prefetch_zooms  # noqa: E402  the reader rules, inline (no instruction file to read)
+
 PROMPT = """You are reader lane {lane} of {n} for the Newspaper-scans project, started by scripts/lanes.py for "{who}". \
 Nobody is watching: never ask questions; decide sensibly and put doubts in the issue's `notes`. Work from the \
-repository root. Read work/types/market_local.md, sections "Worker rules" and "Output", once.
-Then repeat, at most {k} times:
-1. Run: {py} scripts/markets/feeder.py next --who "{who}" --one --wait 300
-   - `START <task_id>` with a PROMPT: do that PROMPT yourself (you are the worker; no subagents). Fetch only the zooms \
-the rules allow, transcribe exactly what is printed, never infer, and write the issue.json it names.
-   - `FINISHED`: stop now.   - `WAIT` or `FULL`: run the same command again.
-2. Run: {py} scripts/markets/feeder.py finish <task_id> --who "{who}"
-   If it prints FIX NEEDED, fix the file as the message says and run finish again.
+repository root. You read issues one after another; each START block lists that issue's images, already fetched.
+
+""" + prefetch_zooms.RULES.replace("{", "{{").replace("}", "}}") + """
+
+LOOP (at most {k} issues), one command between issues:
+1. First run: {py} scripts/markets/feeder.py next --who "{who}" --one --wait 300 --brief
+2. For each `START <task_id>` block: Read ALL its images in one turn (parallel Read calls), then Write its \
+out/issue.json with one Write call. (A START block with "no images pre-fetched": follow \
+work/types/market_local.md, "Worker rules", for that issue instead.)
+3. Then submit it and get the next issue with ONE command:
+   {py} scripts/markets/feeder.py finish <task_id> --who "{who}" --next --brief
+   For your {k}th issue drop `--next --brief`, then stop. FIX NEEDED: fix the file as it says, run the same finish again.
+   `FINISHED`: stop.   `WAIT` or `FULL`: run the command of step 1 again.
 Then stop with a one-line summary.
-Commands: run each one on its own, exactly as shown, from the repository root. No `cd`, no `&&` or `;`, no pipes, no loops, no heredocs, no `python3 -c`: those are refused and waste your turn. Write issue.json with your file-writing tool, not a shell command. Fetch zooms with the fetch command in the rules, one call per zoom. Never run git yourself, never edit files other than the issue's out/issue.json \
-(and the zoom images the fetch script writes), and don't change instructions, prompts or schemas."""
+Commands: run each exactly as shown, on its own, from the repository root, in the foreground with the Bash timeout \
+set to 400000 (`next` and `finish --next` can wait up to 5 minutes for an issue; never run them in the background). No `cd`, `&&`, `;`, pipes, loops, heredocs \
+or `python3 -c`: they are refused. Run no other commands (only the fetch command a START block gives, if a report is \
+cut off). Never run git, never edit files other than the issue's out/issue.json, and don't change instructions, \
+prompts or schemas."""
 
 
 def queue_mod():
@@ -66,7 +78,10 @@ def until_dt(s):
 def lane_cmd(a, lane):
     p = PROMPT.format(lane=lane, n=a.lanes, who=a.who, k=a.issues_per_run, py="python3" if os.name != "nt" else "py")
     if a.engine == "claude":
-        return [a.cmd or "claude", "-p", p, "--permission-mode", "dontAsk", "--settings",
+        # --agent scan-worker: only the Read, Write and Bash tools (.claude/agents/scan-worker.md), so every turn
+        # re-sends about 5k tokens of context instead of about 10k
+        return [a.cmd or "claude", "-p", p, "--agent", "scan-worker", "--strict-mcp-config",
+                "--permission-mode", "dontAsk", "--settings",
                 str(ROOT / ".claude" / "settings.json"), "--model", a.model or "opus", "--effort", a.effort,
                 "--output-format", "stream-json", "--verbose"]
     extra = a.codex_args.split() if a.codex_args else [

@@ -1,6 +1,6 @@
 You are an unattended overnight run for the Newspaper-scans project, started by scripts/overnight.py for the collaborator named in "Who" below. Nobody is watching: never ask questions, never wait for an answer; decide sensibly and write doubts into task notes. Permission prompts are switched off: anything not on the allowed list is refused, so use only the commands below, each run from the repository root as written (no `cd`, no pipes, no `&&`).
 
-Work: local market prices (work/types/market_local.md). Read its sections "Worker prompt", "Worker rules" and "Output" once. Then loop:
+Work: local market prices (work/types/market_local.md). You never open images or the worker rules yourself: each worker prompt the feeder prints carries the rules and the images already fetched for it. Loop:
 
 1. `python3 scripts/markets/feeder.py next --who "WHO" --wait 300`
    - For every `START <task_id>` block it prints, start one worker: Agent tool, subagent_type "scan-worker", with the exact PROMPT text printed under it. Start ALL of them in ONE message (several Agent calls at once, not in the background), so they run together and you get every result back before your next step.

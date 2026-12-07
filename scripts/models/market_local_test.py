@@ -4,6 +4,8 @@ same 13 issues: 9 with local prices, 2 with only distant-city markets, 2 flagged
   python3 scripts/models/market_local_test.py prepare [--dir work/model_tests/market_local/run]
       pre-locates every test issue from LoC's OCR (no model cost, about 10 s each) and prints one READ block per issue.
       Read each issue yourself, following work/types/market_local.md ("Worker rules", "Output").
+      --compact: also pre-fetch every zoom (scripts/markets/prefetch_zooms.py, as the feeder does) and print the
+      compact reader prompt instead (the one feeder.py hands to readers).
   python3 scripts/models/market_local_test.py score [--dir work/model_tests/market_local/run]
       validates every issue.json and compares it with the reference (output/market_local_model_test_reference/).
 
@@ -55,6 +57,16 @@ def prepare(a):
                 print(f"prelocate failed for {tid}: {r.stderr.strip()[-300:]}  (run prepare again)")
                 continue
         n = len(json.load(open(W / "regions.json"))["regions"])
+        if a.compact:
+            sys.path.insert(0, str(ROOT / "scripts" / "markets"))
+            import prefetch_zooms
+            z = prefetch_zooms.prefetch(str(P.resolve()), str(W.resolve()))
+            if z is None:
+                print(f"zoom pre-fetch failed for {tid} (run prepare again)")
+                continue
+            print(f"\nREAD {tid}  ({n} regions, {len(z)} images)\n" +
+                  prefetch_zooms.reader_prompt(tid, str(P.resolve()), str(W.resolve()), z))
+            continue
         print(f"\nREAD {tid}  ({n} regions)\nRead this issue yourself. Follow {ROOT}/work/types/market_local.md, sections "
               f"\"Worker rules\" and \"Output\", exactly. Params: {P}. Regions: {W}/regions.json. Work dir: {W}. Write "
               f"{W}/out/issue.json (it already exists: replace `reports`, `pages_checked` and `notes`; keep `schema`, "
@@ -109,6 +121,8 @@ def main():
     for n in ("prepare", "score"):
         p = sp.add_parser(n)
         p.add_argument("--dir", default=str(KIT / "run"))
+        if n == "prepare":
+            p.add_argument("--compact", action="store_true", help="pre-fetch zooms; print the compact reader prompt")
     a = ap.parse_args()
     {"prepare": prepare, "score": score}[a.cmd](a)
 

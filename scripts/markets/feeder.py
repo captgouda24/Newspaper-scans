@@ -12,19 +12,23 @@ How the coordinating Claude session uses it (from the repository root):
        python3 scripts/markets/feeder.py run --who "<name>" --budget 10        # spend 10 points of the 5-hour meter
        python3 scripts/markets/feeder.py run --who "<name>" --budget window    # use this 5-hour window (stops at 95%)
      It claims issues in batches (one commit each), pre-locates them from the OCR, finishes the issues with nothing
-     to read itself (several per commit), queues the flagged ones, and re-reads the usage meter every few minutes to
+     to read itself (several per commit), fetches the zooms of each flagged issue's regions (no model cost;
+     scripts/markets/prefetch_zooms.py), queues the flagged ones, and re-reads the usage meter every few minutes to
      set WIDTH, the number of readers that should be running.
   2. Loop:
        python3 scripts/markets/feeder.py next     # prints the issues to start readers for now (WIDTH minus running)
      Start one scan-worker per printed issue, all in one turn, in the background. Each time a worker finishes:
        python3 scripts/markets/feeder.py finish <task_id> --tokens <its token count>
-     then run `next` again and start whatever it prints. `next` prints FINISHED when the budget is spent and every
+     then run `next` again and start whatever it prints. A reader that works issues itself one after another (a
+     lanes.py lane) runs `finish <task_id> --next [--brief]` instead: it submits and prints the next issue. `next` prints FINISHED when the budget is spent and every
      reader is done; WAIT <s> when nothing is ready yet.
   3. To stop early: python3 scripts/markets/feeder.py stop   (stops claiming, releases unread issues, keeps running readers).
 State lives in work/market-feed/<name>/ in the repository (state.json, log.txt; not committed).
 """
 import argparse, collections, concurrent.futures, contextlib, datetime as dt, json, os, re, shutil, subprocess, sys, time
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import prefetch_zooms  # noqa: E402  pre-fetched zooms and the compact reader prompt
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 MAX_WIDTH = 24          # 24 readers ran at once in one session in the 2026-12-06 test (the most tested, not a known limit)
@@ -394,29 +398,43 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
                 json.dump({"schema": "market_local/v1", "issue": t["claimed"], "pages_checked": [], "reports": [],
                            "screen": {"regions": len(rec["regions"]), "pages_without_ocr": rec["pages_without_ocr"],
                                       "source": "bulk OCR"}, "notes": None}, open(out, "w"), indent=1)
-            return t, subprocess.CompletedProcess([], 0, "bulk", ""), time.time() - t0
-        pr = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/prelocate.py"), t["params"]["params_file"],
-                             t["params"]["workdir"]], capture_output=True, text=True)
-        return t, pr, time.time() - t0
+            pr = subprocess.CompletedProcess([], 0, "bulk", "")
+        else:
+            pr = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/prelocate.py"), P, W],
+                                capture_output=True, text=True)
+        zooms = None
+        if pr.returncode == 0:
+            reg = page_filter(t["claimed"], json.load(open(os.path.join(W, "regions.json"))))
+            json.dump(reg, open(os.path.join(W, "regions.json"), "w"), indent=1)
+            if reg["regions"] or reg.get("pages_without_ocr"):
+                # every zoom the reader needs, fetched now at no model cost; None: the reader fetches its own
+                try:
+                    zooms = prefetch_zooms.prefetch(P, W)
+                except Exception:
+                    zooms = None
+        return t, pr, time.time() - t0, zooms
 
     # several issues at once: the shared limiter (scripts/loc_rate.py) keeps the whole machine under loc.gov's limits
     t_batch = time.time()
     with concurrent.futures.ThreadPoolExecutor(PRE_PARALLEL) as ex:
         results = list(ex.map(pre, tasks))
     pre_times.append((time.time() - t_batch) / max(len(tasks), 1)); del pre_times[:-30]
-    for t, pr, _ in results:
+    for t, pr, _, zooms in results:
         tid, P, W = t["claimed"], t["params"]["params_file"], t["params"]["workdir"]
         if pr.returncode != 0:
             log(d, f"prelocate failed for {tid}; releasing: {pr.stderr.strip()[-300:]}")
             q("release", "--who", who, "--id", tid, "--notes", "prelocate failed")
             continue
-        reg = page_filter(tid, json.load(open(os.path.join(W, "regions.json"))))
-        json.dump(reg, open(os.path.join(W, "regions.json"), "w"), indent=1)
+        reg = json.load(open(os.path.join(W, "regions.json")))     # page_filter already applied in pre()
         if reg["regions"] or reg.get("pages_without_ocr"):
+            if zooms is None:
+                log(d, f"zoom pre-fetch failed for {tid}: its reader fetches its own zooms")
             with locked(d):
                 s = load(d)
                 s["ready"].append({"task_id": tid, "params_file": P, "workdir": W, "regions": len(reg["regions"]),
-                                   "pages_without_ocr": reg.get("pages_without_ocr") or []})
+                                   "pages_without_ocr": reg.get("pages_without_ocr") or [],
+                                   "zooms": [{k: z[k] for k in ("path", "page_seq", "page_id", "box", "kind")}
+                                             for z in zooms] if zooms else None})
                 save(d, s)
         else:
             out = os.path.join(W, "out")
@@ -456,6 +474,15 @@ PROMPT = ("Transcribe the local market prices in one newspaper issue. Read {root
           "and `screen`). Reply with one line: local reports, local price rows, distant reports.")
 
 
+def reader_text(it, brief=False):
+    """The reader prompt for a handed-out issue: the compact one when its zooms were pre-fetched (rules, image list,
+    steps; with brief, only the issue part, for lanes whose own prompt carries the rules), else the old one."""
+    if it.get("zooms"):
+        f = prefetch_zooms.issue_block if brief else prefetch_zooms.reader_prompt
+        return f(it["task_id"], it["params_file"], it["workdir"], it["zooms"])
+    return PROMPT.format(root=ROOT, P=it["params_file"], W=it["workdir"])
+
+
 def cmd_next(a):
     d = sdir(a.who)
     t_end = time.time() + max(0, getattr(a, "wait", 0))
@@ -489,19 +516,27 @@ def cmd_next(a):
     print(f"WIDTH {s['width']} | running {running} | starting {len(give)} | ready {len(s['ready'])} | "
           f"read {len(s['finished'])} | empty {s['empty_done']} | {s.get('pace_note', '')}")
     for it in give:
-        print(f"\nSTART {it['task_id']}  ({it['regions']} regions)\nPROMPT: " +
-              PROMPT.format(root=ROOT, P=it["params_file"], W=it["workdir"]))
+        z = f", {len(it['zooms'])} images pre-fetched" if it.get("zooms") else ", no images pre-fetched"
+        print(f"\nSTART {it['task_id']}  ({it['regions']} regions{z})\nPROMPT: " +
+              reader_text(it, getattr(a, "brief", False)))
     if not give:
         print("WAIT: nothing ready yet; run `next --wait 300`" if running < s["width"] else "FULL: wait for a worker to finish, then `finish` and `next`")
 
 
 SOLO = ("READ {tid}  ({n} regions)\n"
-        "Read this issue yourself (no subagents needed). Follow {root}/work/types/market_local.md, sections \"Worker rules\" "
-        "and \"Output\", exactly. Params: {P}. Regions: {W}/regions.json. Work dir: {W}. Write {W}/out/issue.json (it "
-        "already exists: replace `reports`, `pages_checked` and `notes`; keep `schema`, `issue` and `screen`).\n"
+        "Read this issue yourself (no subagents needed). {body}\n"
         "Then run:  python3 scripts/markets/feeder.py finish {tid} --who \"{who}\" --tokens <tokens this issue took, or 0 "
         "if your tool doesn't show them>\n"
         "Then run `feeder.py solo --who \"{who}\"` again for the next issue.")
+SOLO_OLD = ("Follow {root}/work/types/market_local.md, sections \"Worker rules\" and \"Output\", exactly. Params: {P}. "
+            "Regions: {W}/regions.json. Work dir: {W}. Write {W}/out/issue.json (it already exists: replace `reports`, "
+            "`pages_checked` and `notes`; keep `schema`, `issue` and `screen`).")
+
+
+def solo_text(it, who):
+    body = (prefetch_zooms.reader_prompt(it["task_id"], it["params_file"], it["workdir"], it["zooms"], reply=False)
+            if it.get("zooms") else SOLO_OLD.format(root=ROOT, P=it["params_file"], W=it["workdir"]))
+    return SOLO.format(tid=it["task_id"], n=it["regions"], body=body, who=who)
 
 
 def cmd_solo(a):
@@ -526,7 +561,7 @@ def cmd_solo(a):
     if s["handed"]:                       # the last issue handed out was never finished: give it again
         it = next(iter(s["handed"].values()))
         print("RESUME: this issue was handed out but not finished.\n" +
-              SOLO.format(tid=it["task_id"], n=it["regions"], root=ROOT, P=it["params_file"], W=it["workdir"], who=a.who))
+              solo_text(it, a.who))
         return
     t_end = time.time() + a.max_seconds
     pre_times = []
@@ -538,7 +573,7 @@ def cmd_solo(a):
             s["handed"][it["task_id"]] = {**it, "at": now().isoformat(), "tok0": lim.get("tokens_total")}
             save(d, s)
             print(f"read {len(s['finished'])} | empty issues finished {s['empty_done']} | ready {len(s['ready'])}\n")
-            print(SOLO.format(tid=it["task_id"], n=it["regions"], root=ROOT, P=it["params_file"], W=it["workdir"], who=a.who))
+            print(solo_text(it, a.who))
             return
         if time.time() >= t_end:
             print(f"AGAIN: no issue to read yet ({s['empty_done']} empty issues finished so far); run `feeder.py solo "
@@ -587,6 +622,10 @@ def cmd_finish(a):
         s["finished"].append(a.id)
         s["reader_min"] = round(0.7 * s.get("reader_min", READER_MIN) + 0.3 * took, 1)
         save(d, s)
+    if getattr(a, "next", False) and not s.get("solo"):
+        print(f"DONE {a.id}: {rows} local prices. Next issue:", flush=True)
+        cmd_next(argparse.Namespace(who=a.who, wait=300, one=True, brief=a.brief))
+        return
     nxt = f'solo --who "{a.who}"' if s.get("solo") else "next"
     print(f"DONE {a.id}: {rows} local prices. Now run `feeder.py {nxt}`.")
 
@@ -635,10 +674,14 @@ def main():
         if n == "next":
             p.add_argument("--wait", type=int, default=0, help="if nothing is ready, wait up to this many seconds for it")
             p.add_argument("--one", action="store_true", help="hand out at most one issue (one reader process per call)")
+        if n in ("next", "finish"):
+            p.add_argument("--brief", action="store_true", help="print only the issue part of the reader prompt (lanes)")
         if n == "finish":
             p.add_argument("id")
             p.add_argument("--tokens", type=int, default=0)
             p.add_argument("--notes", default="")
+            p.add_argument("--next", action="store_true", help="after submitting, hand out the next issue at once "
+                           "(as `next --one --wait 300`): one command per issue for a lane")
     a = ap.parse_args()
     {"run": cmd_run, "next": cmd_next, "finish": cmd_finish, "stop": cmd_stop, "status": cmd_status, "solo": cmd_solo}[a.cmd](a)
 
