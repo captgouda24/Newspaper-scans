@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T02:42:25.150990+00:00",
+ "generated": "2026-12-07T02:42:30.258923+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 287918,
+   "ready": 287919,
    "held": 0,
    "pilot": 0,
-   "claimed": 101,
+   "claimed": 100,
    "stale": 0,
    "done": 429
   },
@@ -84,15 +84,15 @@
   "papers_with_local": 58
  },
  "activity": {
-  "generated": "2026-12-07T02:42:26.262903+00:00",
+  "generated": "2026-12-07T02:42:31.248937+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Claude (owner session)",
     "status": "working",
-    "open": 46,
+    "open": 45,
     "open_by_type": {
-     "market_local": 46
+     "market_local": 45
     },
     "oldest_claim": "2026-12-07T01:20:39.272103+00:00",
     "last": "2026-12-07T02:41:58.263934+00:00",
@@ -517,6 +517,24 @@
    }
   ],
   "types": {
+   "market_local": {
+    "done_1h": 159,
+    "done_24h": 429,
+    "done_7d": 429,
+    "hours_7d": 6.52,
+    "people_7d": 9,
+    "items_7d": 7563,
+    "tokens_7d": 6729231,
+    "week_pct": 32.0,
+    "week_pct_tasks": 284,
+    "per_person_hour": 65.8,
+    "left": 222565,
+    "left_note": "sample left plus expected reads after the screen; 33 of 44 fully sampled paper-decades print local markets",
+    "person_hours_left": 3383,
+    "week_pct_per_task": 0.113,
+    "weekly_allowances_left": 250.8,
+    "tokens_per_task": 15686
+   },
    "dun_refbook_pages": {
     "done_1h": 0,
     "done_24h": 14,
@@ -552,24 +570,6 @@
     "week_pct_per_task": null,
     "weekly_allowances_left": null,
     "tokens_per_task": 320288
-   },
-   "market_local": {
-    "done_1h": 159,
-    "done_24h": 429,
-    "done_7d": 429,
-    "hours_7d": 6.52,
-    "people_7d": 9,
-    "items_7d": 7563,
-    "tokens_7d": 6729231,
-    "week_pct": 32.0,
-    "week_pct_tasks": 284,
-    "per_person_hour": 65.8,
-    "left": 222565,
-    "left_note": "sample left plus expected reads after the screen; 33 of 44 fully sampled paper-decades print local markets",
-    "person_hours_left": 3383,
-    "week_pct_per_task": 0.113,
-    "weekly_allowances_left": 250.8,
-    "tokens_per_task": 15686
    },
    "map_edges": {
     "done_1h": 0,
@@ -728,7 +728,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -807,7 +807,7 @@
    "done": 166,
    "items": 7494,
    "last": "2026-12-07T02:41:58.263934+00:00",
-   "open": 46,
+   "open": 45,
    "by_type": {
     "market_local": {
      "tasks": 164,
@@ -839,7 +839,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -919,7 +919,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -983,7 +983,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1067,7 +1067,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1330,7 +1330,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 87,
+    "issues_complete": 94,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1893,13 +1893,6 @@
    "type": "market_local",
    "who": "Santiago (GPT-6.1 sol medium)",
    "claimed_at": "2026-12-07T02:19:05.743588+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn83025167_18851231e1",
-   "type": "market_local",
-   "who": "Claude (owner session)",
-   "claimed_at": "2026-12-07T02:38:51.619539+00:00",
    "stale": false
   },
   {
@@ -3108,6 +3101,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-07T02:42:29.478464+00:00",
+   "task_id": "ML_sn83025167_18851231e1",
+   "who": "Claude (owner session)",
+   "why": "feeder stopped before reading"
+  },
+  {
    "at": "2026-12-07T02:42:24.369157+00:00",
    "task_id": "ML_sn2006060001_18851231e1",
    "who": "Claude (owner session)",
@@ -3158,12 +3157,6 @@
   {
    "at": "2026-12-07T01:55:13.297565+00:00",
    "task_id": "ML_sn87076843_18781227e1",
-   "who": "Ame",
-   "why": "feeder stopped before reading; its own release did not go through"
-  },
-  {
-   "at": "2026-12-07T01:55:08.631421+00:00",
-   "task_id": "ML_sn87075000_18711117e1",
    "who": "Ame",
    "why": "feeder stopped before reading; its own release did not go through"
   }

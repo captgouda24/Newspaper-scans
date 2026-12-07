@@ -10,7 +10,7 @@ Generated 2026-12-07 02:42 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 287918 | 0 | 0 | 101 | 0 | 429 |
+| market_local | 287919 | 0 | 0 | 100 | 0 | 429 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,8 +19,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 46 | 166 | 7494 | 0 min ago |  | 88% | 2026-12-11 14:00 | 60 min ago |
-| Claude (owner session, compact test) |  |  | 3 | 14 | 119 | 8 min ago |  |  |  |  |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 45 | 166 | 7494 | 1 min ago |  | 88% | 2026-12-11 14:00 | 60 min ago |
+| Claude (owner session, compact test) |  |  | 3 | 14 | 119 | 9 min ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 38 | 32 | 255 | 20 min ago |  | 6% | 2026-12-12 09:58 | 20 min ago |
 | Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 0 | 108 | 26156 | 49 min ago | 57% | 60% | 2026-12-08 19:00 | 49 min ago |
 | AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 58 min ago | 77% | 24% | 2026-12-10 01:00 | 58 min ago |
@@ -68,7 +68,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038088_18811124e1 | market_local | Claude (owner session) | 2026-12-07 02:41 | 1 min |
 | ML_sn84029385_18851231e1 | market_local | Claude (owner session) | 2026-12-07 02:38 | 4 min |
 | ML_sn84028296_18851231e1 | market_local | Claude (owner session) | 2026-12-07 02:38 | 4 min |
-| ML_sn83025167_18851231e1 | market_local | Claude (owner session) | 2026-12-07 02:38 | 4 min |
 | ML_sn85038115_18851229e1 | market_local | Claude (owner session) | 2026-12-07 02:37 | 5 min |
 | ML_sn87076843_18851225e1 | market_local | Claude (owner session) | 2026-12-07 02:37 | 5 min |
 | ML_sn85032575_18851127e1 | market_local | Claude (owner session) | 2026-12-07 02:37 | 5 min |
@@ -202,6 +201,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 02:42 | ML_sn83025167_18851231e1 | Claude (owner session) | feeder stopped before reading |
 | 2026-12-07 02:42 | ML_sn2006060001_18851231e1 | Claude (owner session) | feeder stopped before reading |
 | 2026-12-07 02:42 | ML_sn85029677_18851226e1 | Claude (owner session) | feeder stopped before reading |
 | 2026-12-07 02:42 | ML_2010270502_18851107e1 | Claude (owner session) | feeder stopped before reading |
@@ -211,4 +211,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 02:34 | ML_sn84022835_18840517e1 | Claude (owner session, compact test) | feeder stopped before reading |
 | 2026-12-07 02:34 | ML_sn85038088_18820622e1 | Claude (owner session, compact test) | feeder stopped before reading |
 | 2026-12-07 01:55 | ML_sn87076843_18781227e1 | Ame | feeder stopped before reading; its own release did not go through |
-| 2026-12-07 01:55 | ML_sn87075000_18711117e1 | Ame | feeder stopped before reading; its own release did not go through |
