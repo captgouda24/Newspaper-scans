@@ -1,0 +1,24 @@
+{
+ "task_id": "ML_sn82016419_18740313e1",
+ "type": "market_local",
+ "who": "Nathan Nguyen",
+ "claimed_at": "2026-12-07T19:58:49.613795+00:00",
+ "done_at": "2026-12-07T20:02:37.293830+00:00",
+ "session": "7fe0b47a-d190-5f1a-a4f5-c714dd3f0b30",
+ "main_commit": "4ca2c3c69af4093dfb7b18867337777d3c53a9d0",
+ "code_changes": [],
+ "items": 1,
+ "tokens": 11857,
+ "notes": "unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prelocate_batch + prefetch_zooms prompt + scan-worker; model claude-opus-5-5; usage meter not readable unattended. DOUBT: other Emporia News issues (1870-1874) print an 'Emporia Markets' list; here the flagged region was only grocery ads. Pre-location may have missed the market report (OCR?).",
+ "limits": {
+  "at": "2026-12-07T20:02:40.584963+00:00",
+  "five_hour": {
+   "used_pct": 26.0,
+   "resets_at": "2026-12-07T20:30:00+00:00"
+  },
+  "seven_day": {
+   "used_pct": 30.0,
+   "resets_at": "2026-12-09T18:00:00+00:00"
+  }
+ }
+}
