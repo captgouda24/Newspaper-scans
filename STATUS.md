@@ -10,7 +10,7 @@ Generated 2026-12-07 08:53 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 287619 | 0 | 0 | 76 | 0 | 847 |
+| market_local | 287625 | 0 | 0 | 70 | 0 | 847 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,12 +19,12 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 14 | 91 | 449 | 0 min ago |  | 2% | 2026-12-14 02:01 | 0 min ago |
+| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 8 | 91 | 449 | 0 min ago |  | 2% | 2026-12-14 02:01 | 0 min ago |
 | Lorenzo Ruffino | 2026-12-07 08:20 | dun_refbook_pages: pass | 24 | 46 | 12638 | 0 min ago | 3% | 85% | 2026-12-07 11:00 | 2.5 h ago |
 | Lea | 2026-12-07 08:16 |  | 10 | 106 | 743 | 1 min ago | 5% | 1% | 2026-12-12 05:00 | 5.8 h ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 10 | 119 | 1901 | 2 min ago | 91% | 29% | 2026-12-09 17:00 | 2 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 15 | 125 | 1438 | 5 min ago |  | 12% | 2026-12-12 09:58 | 5 min ago |
-| Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 05:50 |  | 0 | 0 | 0 | 3.0 h ago |  |  |  |  |
+| Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 05:50 |  | 0 | 0 | 0 | 3.1 h ago |  |  |  |  |
 | Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 5.2 h ago | 66% | 61% | 2026-12-08 19:00 | 5.2 h ago |
 | Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 5.3 h ago |  | 88% | 2026-12-11 14:00 | 7.2 h ago |
 | Claude (owner session, compact test) |  |  | 3 | 14 | 119 | 6.3 h ago |  |  |  |  |
@@ -51,7 +51,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot I |  |  | 0 | 1 | 25 | 38.6 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 38.7 h ago |  |  |  |  |
 | Claude pilot F |  |  | 0 | 2 | 50 | 38.8 h ago |  |  |  |  |
-| Claude pilot D |  |  | 0 | 2 | 50 | 38.8 h ago |  |  |  |  |
+| Claude pilot D |  |  | 0 | 2 | 50 | 38.9 h ago |  |  |  |  |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 39.2 h ago |  |  |  |  |
 | Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 39.5 h ago |  |  |  |  |
 
@@ -101,12 +101,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn87076843_18900305e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:20 | 33 min |
 | ML_sn85032814_18900828e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:20 | 33 min |
 | ML_sn83040198_18890530e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:20 | 33 min |
-| ML_sn85032814_18901225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 08:07 | 46 min |
-| ML_2010270502_18900430e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 08:07 | 46 min |
-| ML_2017270209_18891221e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 08:07 | 46 min |
-| ML_sn85032490_18900228e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 08:07 | 46 min |
-| ML_sn85029302_18891221e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 08:07 | 46 min |
-| ML_sn85029079_18900320e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 08:07 | 46 min |
 | ML_2017270208_18890828e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 08:07 | 46 min |
 | ML_2010270510_18901129e1 | market_local | Lorenzo Ruffino | 2026-12-07 07:49 | 64 min |
 | ML_sn94056415_18881130e1_R | market_local | Lorenzo Ruffino | 2026-12-07 07:49 | 64 min |
@@ -180,13 +174,13 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 08:53 | ML_sn85032814_18901225e1 | Nicholas Decker (GPT-6.1 Sol, medium) | feeder stopped before reading |
+| 2026-12-07 08:53 | ML_2010270502_18900430e1 | Nicholas Decker (GPT-6.1 Sol, medium) | feeder stopped before reading |
+| 2026-12-07 08:53 | ML_2017270209_18891221e1 | Nicholas Decker (GPT-6.1 Sol, medium) | feeder stopped before reading |
+| 2026-12-07 08:53 | ML_sn85032490_18900228e1 | Nicholas Decker (GPT-6.1 Sol, medium) | feeder stopped before reading |
+| 2026-12-07 08:53 | ML_sn85029302_18891221e1 | Nicholas Decker (GPT-6.1 Sol, medium) | feeder stopped before reading |
+| 2026-12-07 08:53 | ML_sn85029079_18900320e1 | Nicholas Decker (GPT-6.1 Sol, medium) | feeder stopped before reading |
 | 2026-12-07 08:53 | ML_sn85029079_18901126e1 | Nicholas Decker (GPT-6.1 Sol, medium) | prelocate failed |
 | 2026-12-07 08:49 | ML_sn85029677_18900725e1 | Alexander | prelocate failed |
 | 2026-12-07 08:49 | ML_sn85032490_18900311e1 | Alexander | prelocate failed |
 | 2026-12-07 08:49 | ML_sn85029079_18891109e1 | Alexander | prelocate failed |
-| 2026-12-07 08:49 | ML_sn82015485_18870827e1_R | Alexander | prelocate failed |
-| 2026-12-07 08:35 | ML_sn85029079_18891109e1 | Alexander | loc.gov item JSON (www.loc.gov/item/<lccn>/<date>/ed-1/?fo=json) returned HTTP 503 repeatedly on 2026-12-07 ~08:30 UTC; page images could not be identified. ... |
-| 2026-12-07 08:35 | ML_sn84029838_18901226e1 | Alexander | loc.gov item JSON (www.loc.gov/item/<lccn>/<date>/ed-1/?fo=json) returned HTTP 503 repeatedly on 2026-12-07 ~08:30 UTC; page images could not be identified. ... |
-| 2026-12-07 08:35 | ML_sn82015485_18870827e1_R | Alexander | loc.gov item JSON (www.loc.gov/item/<lccn>/<date>/ed-1/?fo=json) returned HTTP 503 repeatedly on 2026-12-07 ~08:30 UTC; page images could not be identified. ... |
-| 2026-12-07 08:15 | ML_sn88077697_18720208e1_R | Krutarth | user stopped the run; feeder interrupted before reading; released unread |
-| 2026-12-07 08:15 | ML_sn85032814_18900828e1 | Krutarth | user stopped the run; feeder interrupted before reading; released unread |
