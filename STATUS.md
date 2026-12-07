@@ -10,7 +10,7 @@ Generated 2026-12-07 08:14 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 287670 | 0 | 0 | 65 | 0 | 801 |
+| market_local | 287671 | 0 | 0 | 64 | 0 | 801 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -21,10 +21,10 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 14 | 111 | 1307 | 0 min ago |  | 11% | 2026-12-12 09:58 | 26 min ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 22 | 84 | 437 | 3 min ago |  | 2% | 2026-12-14 02:01 | 3 min ago |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 5 | 111 | 1901 | 4 min ago | 82% | 28% | 2026-12-09 17:00 | 22 min ago |
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 5 | 111 | 1901 | 4 min ago | 82% | 28% | 2026-12-09 17:00 | 23 min ago |
 | Lea | 2026-12-07 04:08 |  | 0 | 96 | 743 | 11 min ago | 5% | 1% | 2026-12-12 05:00 | 5.1 h ago |
-| Lorenzo Ruffino | 2026-12-07 07:48 | dun_refbook_pages: pass | 11 | 39 | 12626 | 19 min ago | 3% | 85% | 2026-12-07 11:00 | 110 min ago |
-| Krutarth | 2026-12-07 07:53 |  | 10 | 3 | 328 | 20 min ago |  |  |  |  |
+| Lorenzo Ruffino | 2026-12-07 07:48 | dun_refbook_pages: pass | 11 | 39 | 12626 | 19 min ago | 3% | 85% | 2026-12-07 11:00 | 111 min ago |
+| Krutarth | 2026-12-07 07:53 |  | 9 | 3 | 328 | 20 min ago |  |  |  |  |
 | Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 05:50 |  | 0 | 0 | 0 | 2.4 h ago |  |  |  |  |
 | Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 4.5 h ago | 66% | 61% | 2026-12-08 19:00 | 4.5 h ago |
 | Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 4.7 h ago |  | 88% | 2026-12-11 14:00 | 6.5 h ago |
@@ -83,7 +83,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85032814_18900828e1 | market_local | Krutarth | 2026-12-07 07:54 | 20 min |
 | ML_sn84029853_18900827e1 | market_local | Krutarth | 2026-12-07 07:54 | 20 min |
 | ML_sn84029853_18891225e1 | market_local | Krutarth | 2026-12-07 07:54 | 20 min |
-| ML_2018270201_18890829e1_R | market_local | Krutarth | 2026-12-07 07:54 | 20 min |
 | ML_sn83040198_18890530e1 | market_local | Krutarth | 2026-12-07 07:54 | 20 min |
 | ML_sn88077697_18720208e1_R | market_local | Krutarth | 2026-12-07 07:54 | 20 min |
 | ML_sn85029302_18891130e1_R | market_local | Krutarth | 2026-12-07 07:54 | 20 min |
@@ -109,8 +108,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85032490_18900313e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 07:36 | 38 min |
 | ML_sn84029386_18891128e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 07:36 | 38 min |
 | ML_sn84030038_18880810e1_R | market_local | Lorenzo Ruffino | 2026-12-07 07:20 | 54 min |
-| ML_sn84029853_18891211e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 07:09 | 65 min |
-| ML_sn83040198_18880830e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 07:09 | 65 min |
+| ML_sn84029853_18891211e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 07:09 | 66 min |
+| ML_sn83040198_18880830e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 07:09 | 66 min |
 | ML_sn85030221_18870825e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 06:05 | 2.2 h |
 | ML_sn96076998_18870825e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 3.3 h |
 | ML_sn87058308_18870825e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 3.3 h |
@@ -121,9 +120,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83040340_18851225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:08 | 4.1 h |
 | ML_sn82015485_18851226e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:08 | 4.1 h |
 | ML_sn82015080_18861124e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:08 | 4.1 h |
-| ML_sn85032575_18850529e1 | market_local | Claude (owner session, compact test) | 2026-12-07 02:29 | 5.7 h |
-| ML_sn83045789_18841231e1 | market_local | Claude (owner session, compact test) | 2026-12-07 02:29 | 5.7 h |
-| ML_sn94056414_18840828e1 | market_local | Claude (owner session, compact test) | 2026-12-07 02:29 | 5.7 h |
+| ML_sn85032575_18850529e1 | market_local | Claude (owner session, compact test) | 2026-12-07 02:29 | 5.8 h |
+| ML_sn83045789_18841231e1 | market_local | Claude (owner session, compact test) | 2026-12-07 02:29 | 5.8 h |
+| ML_sn94056414_18840828e1 | market_local | Claude (owner session, compact test) | 2026-12-07 02:29 | 5.8 h |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 25.1 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 25.1 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 25.1 h |
@@ -169,6 +168,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 08:14 | ML_2018270201_18890829e1_R | Krutarth | user stopped the run; feeder interrupted before reading; released unread |
 | 2026-12-07 08:03 | ML_sn85032490_18900312e1 | Lea | feeder stopped before reading |
 | 2026-12-07 08:03 | ML_sn85032490_18900311e1 | Lea | feeder stopped before reading |
 | 2026-12-07 08:03 | ML_sn85032490_18900228e1 | Lea | feeder stopped before reading |
@@ -178,4 +178,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 08:03 | ML_sn82015485_18870827e1_R | Lea | feeder stopped before reading |
 | 2026-12-07 07:53 | ML_2010270510_18890831e1_R | Krutarth | claimed by hand by mistake before reading the new rules; released so the feeder can hand it out |
 | 2026-12-07 07:52 | ML_sn85029079_18891213e1 | Alexander | loc.gov item API (www.loc.gov/item/...?fo=json) returned 503 'service unavailable' from 07:13 to 07:55 UTC; issue lookup failed so pages could not be located... |
-| 2026-12-07 07:52 | ML_sn83040198_18871124e1_R | Alexander | loc.gov item API (www.loc.gov/item/...?fo=json) returned 503 'service unavailable' from 07:13 to 07:55 UTC; issue lookup failed so pages could not be located... |
