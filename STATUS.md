@@ -10,7 +10,7 @@ Generated 2026-12-07 01:54 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046044 | 0 | 0 | 64 | 0 | 278 |
+| market_local | 2046034 | 0 | 0 | 74 | 0 | 278 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,14 +19,14 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 10 | 10 | 255 | 0 min ago |  | 5% | 2026-12-12 09:58 | 26 min ago |
 | Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 4 | 108 | 26156 | 2 min ago | 57% | 60% | 2026-12-08 19:00 | 2 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 46 | 51 | 5379 | 7 min ago |  | 88% | 2026-12-11 14:00 | 12 min ago |
 | AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 10 min ago | 77% | 24% | 2026-12-10 01:00 | 10 min ago |
-| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 0 | 10 | 255 | 26 min ago |  | 5% | 2026-12-12 09:58 | 26 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 14 | 41 | 984 | 31 min ago | 9% | 15% | 2026-12-09 17:00 | 31 min ago |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 59 min ago |  |  |  |  |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 81 min ago |  | 86% | 2026-12-11 14:00 | 81 min ago |
-| Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 104 min ago | 18% | 18% | 2026-12-11 16:00 | 104 min ago |
+| Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 105 min ago | 18% | 18% | 2026-12-11 16:00 | 105 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 4.7 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 4.8 h ago | 35% | 85% | 2026-12-07 11:00 | 4.8 h ago |
 | Nathan Nguyen | 2026-12-07 01:34 |  | 0 | 100 | 4631 | 6.8 h ago | 81% | 24% | 2026-12-09 18:00 | 6.8 h ago |
@@ -55,6 +55,16 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| ML_sn84028194_18791129e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:54 | 0 min |
+| ML_sn85025948_18791127e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:54 | 0 min |
+| ML_sn96076998_18791119e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:54 | 0 min |
+| ML_sn83040558_18790830e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:54 | 0 min |
+| ML_sn87076843_18790829e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:54 | 0 min |
+| ML_sn84029838_18780831e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:54 | 0 min |
+| ML_sn84027670_18711130e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:54 | 0 min |
+| ML_sn84027329_18781226e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:54 | 0 min |
+| ML_sn84027239_18700518e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:54 | 0 min |
+| ML_sn83040558_18781018e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:54 | 0 min |
 | ML_sn85038145_18790828e1 | market_local | Claude (owner session) | 2026-12-07 01:48 | 7 min |
 | ML_sn84020109_18790828e1 | market_local | Claude (owner session) | 2026-12-07 01:48 | 7 min |
 | ML_sn87076794_18781226e1 | market_local | Claude (owner session) | 2026-12-07 01:48 | 7 min |
