@@ -10,7 +10,7 @@ Generated 2026-12-07 04:05 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 287870 | 0 | 0 | 86 | 0 | 499 |
+| market_local | 287873 | 0 | 0 | 83 | 0 | 499 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 4 | 18 | 47 | 0 min ago |  | 1% | 2026-12-14 02:01 | 0 min ago |
+| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 1 | 18 | 47 | 0 min ago |  | 1% | 2026-12-14 02:01 | 0 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 21 | 58 | 1065 | 10 min ago | 19% | 16% | 2026-12-09 17:00 | 10 min ago |
 | Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 10 | 117 | 26255 | 12 min ago | 66% | 61% | 2026-12-08 19:00 | 22 min ago |
 | Lea | 2026-12-07 03:45 |  | 10 | 1 | 1 | 20 min ago | 5% | 1% | 2026-12-12 05:00 | 59 min ago |
@@ -43,7 +43,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 31.2 h ago |  |  |  |  |
 | Claude pilot L |  |  | 0 | 1 | 25 | 33.4 h ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 33.7 h ago |  |  |  |  |
-| Claude pilot E |  |  | 0 | 4 | 100 | 33.7 h ago |  |  |  |  |
+| Claude pilot E |  |  | 0 | 4 | 100 | 33.8 h ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 33.8 h ago |  |  |  |  |
 | Claude pilot G |  |  | 0 | 2 | 50 | 33.8 h ago |  |  |  |  |
 | Claude pilot J |  |  | 0 | 1 | 25 | 33.8 h ago |  |  |  |  |
@@ -58,9 +58,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn87076843_18830718e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:02 | 3 min |
-| ML_sn85038180_18851231e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:02 | 3 min |
-| ML_sn83040340_18751127e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:02 | 3 min |
 | ML_sn2006060001_18860826e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:02 | 3 min |
 | ML_sn84024501_18861124e1 | market_local | Alexander | 2026-12-07 03:53 | 12 min |
 | ML_sn85026241_18851231e1 | market_local | Alexander | 2026-12-07 03:53 | 12 min |
@@ -189,6 +186,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 04:05 | ML_sn87076843_18830718e1 | Nicholas Decker (GPT-6.1 Sol, medium) | feeder stopped before reading |
+| 2026-12-07 04:05 | ML_sn85038180_18851231e1 | Nicholas Decker (GPT-6.1 Sol, medium) | feeder stopped before reading |
+| 2026-12-07 04:05 | ML_sn83040340_18751127e1 | Nicholas Decker (GPT-6.1 Sol, medium) | feeder stopped before reading |
 | 2026-12-07 04:05 | ML_sn83040340_18861125e1 | Nicholas Decker (GPT-6.1 Sol, medium) | prelocate failed |
 | 2026-12-07 04:05 | ML_sn84029838_18860826e1 | Nicholas Decker (GPT-6.1 Sol, medium) | prelocate failed |
 | 2026-12-07 04:05 | ML_sn82015485_18851226e1 | Nicholas Decker (GPT-6.1 Sol, medium) | prelocate failed |
@@ -196,6 +196,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 04:01 | ML_sn83045789_18860817e1 | Nicholas Decker (GPT-6.1 Sol, medium) | prelocate failed |
 | 2026-12-07 03:59 | ML_sn88077272_18851231e1 | Nicholas Decker (GPT-6.1 Sol, medium) | feeder stopped before reading |
 | 2026-12-07 03:59 | ML_sn87058308_18861125e1 | Nicholas Decker (GPT-6.1 Sol, medium) | feeder stopped before reading |
-| 2026-12-07 03:59 | ML_sn85038180_18851231e1 | Nicholas Decker (GPT-6.1 Sol, medium) | feeder stopped before reading |
-| 2026-12-07 03:59 | ML_sn84028296_18851231e1 | Nicholas Decker (GPT-6.1 Sol, medium) | feeder stopped before reading |
-| 2026-12-07 03:59 | ML_sn2006060001_18860826e1 | Nicholas Decker (GPT-6.1 Sol, medium) | feeder stopped before reading |
