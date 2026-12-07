@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T01:23:55.244433+00:00",
+ "generated": "2026-12-07T01:24:07.460956+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 2046137,
+   "ready": 2046132,
    "held": 0,
    "pilot": 0,
-   "claimed": 55,
+   "claimed": 60,
    "stale": 0,
    "done": 188
   },
@@ -84,9 +84,24 @@
   "papers_with_local": 33
  },
  "activity": {
-  "generated": "2026-12-07T01:23:55.959171+00:00",
+  "generated": "2026-12-07T01:24:08.195184+00:00",
   "active_min": 30,
   "people": [
+   {
+    "who": "AJAYDAS DEVADAS",
+    "status": "working",
+    "open": 8,
+    "open_by_type": {
+     "market_local": 8
+    },
+    "oldest_claim": "2026-12-07T01:14:09.187878+00:00",
+    "last": "2026-12-07T01:24:06.893329+00:00",
+    "done_1h": 17,
+    "done_24h": 17,
+    "done_7d": 17,
+    "hours_7d": 0.11,
+    "per_hour_7d": 154.9
+   },
    {
     "who": "Alexander",
     "status": "working",
@@ -146,21 +161,6 @@
     "done_7d": 8,
     "hours_7d": 0.43,
     "per_hour_7d": 18.7
-   },
-   {
-    "who": "AJAYDAS DEVADAS",
-    "status": "working",
-    "open": 3,
-    "open_by_type": {
-     "market_local": 3
-    },
-    "oldest_claim": "2026-12-07T01:14:09.187878+00:00",
-    "last": "2026-12-07T01:20:44.269244+00:00",
-    "done_1h": 17,
-    "done_24h": 17,
-    "done_7d": 17,
-    "hours_7d": 0.11,
-    "per_hour_7d": 154.9
    },
    {
     "who": "Santiago (GPT-6.2 Astra ultra)",
@@ -506,24 +506,6 @@
    }
   ],
   "types": {
-   "market_local": {
-    "done_1h": 116,
-    "done_24h": 188,
-    "done_7d": 188,
-    "hours_7d": 3.42,
-    "people_7d": 8,
-    "items_7d": 3712,
-    "tokens_7d": 3973606,
-    "week_pct": 18.0,
-    "week_pct_tasks": 172,
-    "per_person_hour": 55.0,
-    "left": 737637,
-    "left_note": "sample left plus expected reads after the screen; assumes 35% of paper-decades print local markets until 20 are fully sampled",
-    "person_hours_left": 13419,
-    "week_pct_per_task": 0.105,
-    "weekly_allowances_left": 771.9,
-    "tokens_per_task": 21136
-   },
    "dun_refbook_pages": {
     "done_1h": 0,
     "done_24h": 14,
@@ -541,6 +523,24 @@
     "week_pct_per_task": 0.889,
     "weekly_allowances_left": 146.5,
     "tokens_per_task": 250110
+   },
+   "market_local": {
+    "done_1h": 116,
+    "done_24h": 188,
+    "done_7d": 188,
+    "hours_7d": 3.42,
+    "people_7d": 8,
+    "items_7d": 3712,
+    "tokens_7d": 3973606,
+    "week_pct": 18.0,
+    "week_pct_tasks": 172,
+    "per_person_hour": 55.0,
+    "left": 737637,
+    "left_note": "sample left plus expected reads after the screen; assumes 35% of paper-decades print local markets until 20 are fully sampled",
+    "person_hours_left": 13419,
+    "week_pct_per_task": 0.105,
+    "weekly_allowances_left": 771.9,
+    "tokens_per_task": 21136
    },
    "ads_page": {
     "done_1h": 0,
@@ -684,8 +684,8 @@
    ],
    "done": 17,
    "items": 476,
-   "last": "2026-12-07T01:20:44.269244+00:00",
-   "open": 3,
+   "last": "2026-12-07T01:24:06.893329+00:00",
+   "open": 8,
    "by_type": {
     "market_local": {
      "tasks": 17,
@@ -717,7 +717,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -908,7 +908,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -972,7 +972,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1056,7 +1056,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1284,7 +1284,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 38,
+    "issues_complete": 35,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1770,6 +1770,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn86079037_18700817e1",
+   "type": "market_local",
+   "who": "AJAYDAS DEVADAS",
+   "claimed_at": "2026-12-07T01:24:06.885975+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84028193_18711125e1",
    "type": "market_local",
    "who": "Santiago (GPT-6.1 sol medium)",
@@ -1938,6 +1945,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn84027183_18731127e1",
+   "type": "market_local",
+   "who": "AJAYDAS DEVADAS",
+   "claimed_at": "2026-12-07T01:24:06.880771+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84027691_18711130e1",
    "type": "market_local",
    "who": "Alexander",
@@ -1994,6 +2008,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85033781_18740527e1",
+   "type": "market_local",
+   "who": "AJAYDAS DEVADAS",
+   "claimed_at": "2026-12-07T01:24:06.890901+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn83035216_18711230e1",
    "type": "market_local",
    "who": "Alexander",
@@ -2040,6 +2061,13 @@
    "type": "market_local",
    "who": "Ame",
    "claimed_at": "2026-12-07T01:23:10.639424+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84028385_18730723e1",
+   "type": "market_local",
+   "who": "AJAYDAS DEVADAS",
+   "claimed_at": "2026-12-07T01:24:06.883983+00:00",
    "stale": false
   },
   {
@@ -2187,6 +2215,13 @@
    "type": "ads_page",
    "who": "Jack Whitcomb",
    "claimed_at": "2026-12-06T04:40:27.257684+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn91069201_18741230e1",
+   "type": "market_local",
+   "who": "AJAYDAS DEVADAS",
+   "claimed_at": "2026-12-07T01:24:06.893329+00:00",
    "stale": false
   }
  ],
