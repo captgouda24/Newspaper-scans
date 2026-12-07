@@ -10,7 +10,7 @@ Generated 2026-12-07 12:35 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 287233 | 0 | 0 | 88 | 0 | 1281 |
+| market_local | 287233 | 0 | 0 | 87 | 0 | 1282 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 26 | 74 | 12739 | 0 min ago | 3% | 85% | 2026-12-07 11:00 | 6.2 h ago |
+| Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 25 | 75 | 12739 | 0 min ago | 3% | 85% | 2026-12-07 11:00 | 6.2 h ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 15 | 150 | 1495 | 0 min ago |  | 16% | 2026-12-12 09:58 | 1 min ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 25 | 407 | 1910 | 0 min ago |  | 5% | 2026-12-14 02:01 | 0 min ago |
 | Lea | 2026-12-07 08:16 |  | 19 | 157 | 1063 | 1 min ago | 5% | 1% | 2026-12-12 05:00 | 9.5 h ago |
@@ -28,7 +28,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 8.9 h ago | 66% | 61% | 2026-12-08 19:00 | 8.9 h ago |
 | Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 9.0 h ago |  | 88% | 2026-12-11 14:00 | 10.9 h ago |
 | Claude (owner session, compact test) |  |  | 3 | 14 | 119 | 10.0 h ago |  |  |  |  |
-| AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 10.8 h ago | 77% | 24% | 2026-12-10 01:00 | 10.8 h ago |
+| AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 10.9 h ago | 77% | 24% | 2026-12-10 01:00 | 10.8 h ago |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 11.7 h ago |  |  |  |  |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 12.0 h ago |  | 86% | 2026-12-11 14:00 | 12.0 h ago |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 12.4 h ago | 18% | 18% | 2026-12-11 16:00 | 12.4 h ago |
@@ -74,7 +74,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn96076641_18970527e1_R | market_local | Lea | 2026-12-07 12:34 | 1 min |
 | ML_sn95070060_18991123e1_R | market_local | Lea | 2026-12-07 12:34 | 1 min |
 | ML_sn95069779_18990824e1_R | market_local | Lea | 2026-12-07 12:34 | 1 min |
-| ML_sn85067023_18990225e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:33 | 2 min |
 | ML_sn85033637_18980830e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:33 | 2 min |
 | ML_sn85032019_18981130e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:33 | 2 min |
 | ML_sn84028140_18990529e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:33 | 2 min |
@@ -162,6 +161,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn85067023_18990225e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:35 | 2 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
 | ML_sn84038335_18990525e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:35 | 2 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
 | ML_sn86086632_18980730e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:35 | 2 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
 | ML_sn84038335_18991130e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 12:35 | 3 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
@@ -186,7 +186,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_ca06001655_18980601e1 | market_local | Lorenzo Ruffino | 2026-12-07 12:32 | 34 min |  | 0 regions: nothing to read (feeder); lanes.py claude x16 |
 | ML_sn87076839_18980208e1 | market_local | Lorenzo Ruffino | 2026-12-07 12:32 | 34 min |  | 0 regions: nothing to read (feeder); lanes.py claude x16 |
 | ML_sn96076641_18960827e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:32 | 34 min |  | 0 regions: nothing to read (feeder); lanes.py claude x16 |
-| ML_sn85032590_18960530e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:32 | 34 min |  | 0 regions: nothing to read (feeder); lanes.py claude x16 |
 
 ## Recently released (latest 10)
 
