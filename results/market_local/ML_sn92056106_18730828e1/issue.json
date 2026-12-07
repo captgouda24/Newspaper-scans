@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn92056106_18730828e1",
+ "pages_checked": [1, 2, 3, 4],
+ "reports": [
+  {"page_seq": 2, "bbox": [0.55, 0.83, 0.67, 0.97], "distant": true, "heading": null, "market_place": "Chicago",
+   "date_text": "Aug. 25th.", "source_text": "From Chicago Inter-Ocean Aug. 25th.",
+   "note": "Live stock report (cattle, hogs) credited to the Chicago Inter-Ocean; no heading of its own, begins 'The receipts to-day were: Cattle, 4,200'. Separated by a rule from a St. Louis Democrat report just above.",
+   "rows": []}
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": []
+ },
+ "notes": "Region 1 (p2, x0.55-0.67) is a reprinted Chicago live stock report: distant, no rows. Just above it (ending ~y0.82) is a St. Louis live stock report credited 'St. Louis Democrat Aug. 26', also distant; it was outside the flagged region, so it was not zoomed further. Region 2 (p2, x0.86-0.98) is retail ads (grocery 'Cash paid for Country Produce' with no prices, B. J. Boulton & Bro. confectioneries, Emery & Hall builders): skipped. No local market report found in the flagged regions."
+}
