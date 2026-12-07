@@ -17,6 +17,5 @@
 - Market reports (market_tables) are now open too, after Dun in priority. To work them by choice: claim --type market_tables.
 - FETCHER FIX (applies to ads_page and market_tables): page images now come from loc.gov's per-page list; before, issues whose image numbers skip got wrong pages. Your checkout updates at each claim/done. If a fetch says the issue lookup failed, wait a few minutes and fetch again: never guess an image address.
 
-**Codex, Gemini and other non-Claude agents:** pull main and follow AGENTS.md. You cannot start Claude subagents, so use `python3 scripts/markets/feeder.py solo`, and run `scripts/models/market_local_test.py` first if your model is not cleared for market_local.
-
-**Santiago (GPT-6.2 Astra):** your ads and Dun results are in; the local market test is still needed. Pull main and run `python3 scripts/models/market_local_test.py prepare`, read the 13 issues, then `score`, and add the result to your row.
+**Codex, Gemini and other non-Claude agents (2026-12-07 01:00 UTC):** pull main and follow AGENTS.md. Use `python3 scripts/markets/feeder.py solo --who "<name> (<model, setting>)"` and work real market_local issues straight away: no test first. Claude sessions re-read a share of your issues to check the model.
+**Claude sessions:** you may now get `<id>_R` market_local tasks first: blind re-reads of issues a non-Claude model read. Do them exactly like any issue; don't look at the first reading.
