@@ -10,7 +10,7 @@ Generated 2026-12-07 22:19 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 283043 | 0 | 0 | 177 | 0 | 6033 |
+| market_local | 283043 | 0 | 0 | 176 | 0 | 6034 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,9 +19,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 21 | 3565 | 49679 | 0 min ago |  | 18% | 2026-12-14 02:01 | 0 min ago |
+| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 20 | 3566 | 49710 | 0 min ago |  | 18% | 2026-12-14 02:01 | 0 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 10 | 612 | 9826 | 3 min ago | 55% | 52% | 2026-12-09 17:00 | 3 min ago |
-| Lea | 2026-12-07 21:41 |  | 22 | 373 | 3295 | 3 min ago | 5% | 21% | 2026-12-12 05:00 | 41 min ago |
+| Lea | 2026-12-07 21:41 |  | 22 | 373 | 3295 | 3 min ago | 5% | 21% | 2026-12-12 05:00 | 42 min ago |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 21:49 |  | 0 | 41 | 876 | 5 min ago |  |  |  |  |
 | Nathan Nguyen | 2026-12-07 21:34 |  | 0 | 300 | 5662 | 89 min ago | 4% | 31% | 2026-12-09 18:00 | 89 min ago |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 7 | 29 | 819 | 101 min ago |  |  |  | 101 min ago |
@@ -77,7 +77,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027329_18760217e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:16 | 3 min |
 | ML_sn83035083_18760217e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:16 | 3 min |
 | ML_sn85032573_18760120e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:16 | 3 min |
-| ML_sn85026421_18760120e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:16 | 3 min |
 | ML_sn84027691_18751230e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:16 | 3 min |
 | ML_sn85033637_18751228e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:16 | 3 min |
 | ML_sn85032573_18751223e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:16 | 3 min |
@@ -255,6 +254,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn85026421_18760120e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:19 | 3 min |  | 3 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn85038115_18760215e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:19 | 3 min |  | 1 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn85033637_18760118e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:19 | 3 min |  | 1 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn85026421_18751223e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:18 | 3 min |  | 2 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
@@ -279,7 +279,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83040340_18751225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:16 | 3 min |  | 1 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn85026241_18750128e1_R | market_local | Lea | 2026-12-07 22:16 | 20 min |  | 2 regions; reader 10 min; width 16; feeder; lanes.py claude x16 |
 | ML_sn84027329_18760120e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 22:15 | 3 min |  | 1 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
-| ML_sn84027691_18751118e1_R | market_local | Alexander | 2026-12-07 22:15 | 6 min |  | unattended scheduled run; opus scan-worker medium; Leavenworth HOME MARKETS p3; rows include groceries/drugs/oils/paints/lumber sections ... |
 
 ## Recently released (latest 10)
 
