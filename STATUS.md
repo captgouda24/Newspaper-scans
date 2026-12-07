@@ -10,7 +10,7 @@ Generated 2026-12-07 00:10 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2353881 | 0 | 0 | 1 | 0 | 71 |
+| market_local | 2353881 | 0 | 0 | 0 | 0 | 72 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Tyler Brainard | 2026-12-07 00:07 |  | 1 | 16 | 385 | 0 min ago | 18% | 18% | 2026-12-11 16:00 | 0 min ago |
+| Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 0 min ago | 18% | 18% | 2026-12-11 16:00 | 0 min ago |
 | Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 0 | 61 | 25637 | 1 min ago | 17% | 55% | 2026-12-08 19:00 | 1 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 36 min ago |  | 86% | 2026-12-11 14:00 | 36 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 3.0 h ago |  |  |  |  |
@@ -50,7 +50,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn84024207_18700623e1 | market_local | Tyler Brainard | 2026-12-07 00:07 | 2 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.1 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.1 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.1 h |
@@ -66,6 +65,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn84024207_18700623e1 | market_local | Tyler Brainard | 2026-12-07 00:10 | 2 min |  | budget: 5 tasks (user's choice). Opus 5.5; general-purpose worker. Columbus Market recorded as local but uncertain (Lancaster paper) - pl... |
 | ML_sn84027352_18700825e1 | market_local | Tyler Brainard | 2026-12-07 00:10 | 2 min |  | budget: 5 tasks (user's choice). Opus 5.5; general-purpose worker. Ottumwa table includes dry goods/grocery lines printed inside it. |
 | ML_sn84027239_18700223e1 | market_local | Tyler Brainard | 2026-12-07 00:10 | 2 min |  | budget: 5 tasks (user's choice). Opus 5.5; general-purpose worker. Wholesale report incl. groceries/fish; 'Dried Apples 10 12½' and 'Gree... |
 | ML_sn84028490_18700831e1 | market_local | Tyler Brainard | 2026-12-07 00:09 | 2 min |  | budget: 5 tasks (user's choice). Opus 5.5; general-purpose worker (scan-worker type unavailable at session start). |
@@ -90,7 +90,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83035595_18701125e1 | market_local | Tyler Brainard | 2026-12-07 00:02 | 3 min |  | budget: 10 tasks; workers general-purpose (scan-worker type not loaded, session started before clone); opus medium |
 | ML_sn82015486_18710525e1 | market_local | Tyler Brainard | 2026-12-07 00:02 | 3 min |  | budget: 10 tasks; workers general-purpose (scan-worker type not loaded, session started before clone); opus medium |
 | ML_sn85025947_18700825e1 | market_local | Tyler Brainard | 2026-12-07 00:00 | 1 min |  | 0 regions: nothing to read (prelocate_batch) |
-| ML_sn83025161_18701125e1 | market_local | Tyler Brainard | 2026-12-07 00:00 | 1 min |  | 0 regions: nothing to read (prelocate_batch) |
 
 ## Recently released (latest 10)
 
