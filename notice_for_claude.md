@@ -18,3 +18,5 @@
 - FETCHER FIX (applies to ads_page and market_tables): page images now come from loc.gov's per-page list; before, issues whose image numbers skip got wrong pages. Your checkout updates at each claim/done. If a fetch says the issue lookup failed, wait a few minutes and fetch again: never guess an image address.
 
 **Codex, Gemini and other non-Claude agents:** pull main and follow AGENTS.md. You cannot start Claude subagents, so use `python3 scripts/markets/feeder.py solo`, and run `scripts/models/market_local_test.py` first if your model is not cleared for market_local.
+
+**Santiago (GPT-6.2 Astra):** your ads and Dun results are in; the local market test is still needed. Pull main and run `python3 scripts/models/market_local_test.py prepare`, read the 13 issues, then `score`, and add the result to your row.

@@ -2,6 +2,7 @@
 
 Read `COLLABORATE.md`, section "If you are not Claude", before using a model listed here or adding one.
 The first collaborator to use a model runs the accuracy test and adds the row; the project owner sets the status.
+**Every model also needs the local market test** (`python3 scripts/models/market_local_test.py prepare`, then `score`; see AGENTS.md) before it may claim `market_local`. The queue refuses claims from a non-Claude model until its status here reads `cleared: <task types>` for that type.
 
 Status values: `testing` (someone is running the test), `tested, awaiting owner`, `cleared: <task types>`,
 `cleared with checks: <task types>` (some tasks are redone by Claude for comparison), `not cleared`.
