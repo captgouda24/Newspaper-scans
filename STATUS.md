@@ -10,7 +10,7 @@ Generated 2026-12-07 23:42 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 282387 | 0 | 0 | 134 | 0 | 6840 |
+| market_local | 282394 | 0 | 0 | 127 | 0 | 6840 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -21,7 +21,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 12 | 4224 | 58678 | 0 min ago |  | 22% | 2026-12-14 02:01 | 0 min ago |
 | Krutarth | 2026-12-07 22:31 |  | 23 | 401 | 8602 | 2 min ago |  |  |  |  |
-| Ame | 2026-12-07 23:04 | dun_refbook_pages: pass | 10 | 137 | 26598 | 3 min ago | 15% | 64% | 2026-12-08 19:00 | 3 min ago |
+| Ame | 2026-12-07 23:04 | dun_refbook_pages: pass | 3 | 137 | 26598 | 3 min ago | 15% | 64% | 2026-12-08 19:00 | 3 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 22 | 660 | 11023 | 47 min ago | 61% | 53% | 2026-12-09 17:00 | 47 min ago |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 21:49 |  | 0 | 44 | 922 | 48 min ago |  |  |  |  |
 | Lea | 2026-12-07 21:41 |  | 0 | 391 | 3453 | 50 min ago | 75% | 27% | 2026-12-12 05:00 | 50 min ago |
@@ -86,13 +86,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83040340_18761118e1_R | market_local | Krutarth | 2026-12-07 23:37 | 5 min |
 | ML_sn82016419_18761215e1_R | market_local | Krutarth | 2026-12-07 23:37 | 5 min |
 | ML_sn84038485_18761026e1_R | market_local | Krutarth | 2026-12-07 23:28 | 14 min |
-| ML_sn87076794_18760817e1_R | market_local | Ame | 2026-12-07 23:17 | 25 min |
-| ML_sn87076794_18760615e1_R | market_local | Ame | 2026-12-07 23:17 | 25 min |
-| ML_sn87076794_18751216e1_R | market_local | Ame | 2026-12-07 23:17 | 25 min |
-| ML_sn87076794_18751021e1_R | market_local | Ame | 2026-12-07 23:17 | 25 min |
-| ML_sn87076794_18750722e1_R | market_local | Ame | 2026-12-07 23:17 | 25 min |
-| ML_sn85026421_18760921e1_R | market_local | Ame | 2026-12-07 23:17 | 25 min |
-| ML_sn84028490_18760831e1_R | market_local | Ame | 2026-12-07 23:17 | 25 min |
 | ML_sn83040340_18760916e1_R | market_local | Ame | 2026-12-07 23:17 | 25 min |
 | ML_sn85032573_18740611e1_R | market_local | Ame | 2026-12-07 23:05 | 37 min |
 | ML_sn84038485_18760413e1_R | market_local | Ame | 2026-12-07 23:05 | 37 min |
@@ -242,13 +235,13 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 23:42 | ML_sn87076794_18760817e1_R | Ame | feeder stopped before reading |
+| 2026-12-07 23:42 | ML_sn87076794_18760615e1_R | Ame | feeder stopped before reading |
+| 2026-12-07 23:42 | ML_sn87076794_18751216e1_R | Ame | feeder stopped before reading |
+| 2026-12-07 23:42 | ML_sn87076794_18751021e1_R | Ame | feeder stopped before reading |
+| 2026-12-07 23:42 | ML_sn87076794_18750722e1_R | Ame | feeder stopped before reading |
+| 2026-12-07 23:42 | ML_sn85026421_18760921e1_R | Ame | feeder stopped before reading |
+| 2026-12-07 23:42 | ML_sn84028490_18760831e1_R | Ame | feeder stopped before reading |
 | 2026-12-07 22:55 | ML_sn92056106_18740611e1 | Krutarth | reader run hit the session's 2-hour limit; released unread |
 | 2026-12-07 22:55 | ML_sn92056106_18740416e1 | Krutarth | reader run hit the session's 2-hour limit; released unread |
 | 2026-12-07 22:55 | ML_sn92056106_18740312e1 | Krutarth | reader run hit the session's 2-hour limit; released unread |
-| 2026-12-07 22:55 | ML_sn92056106_18731225e1_R | Krutarth | reader run hit the session's 2-hour limit; released unread |
-| 2026-12-07 22:54 | ML_sn88078580_18740418e1 | Krutarth | reader run hit the session's 2-hour limit; released unread |
-| 2026-12-07 22:54 | ML_sn87076843_18740626e1 | Krutarth | reader run hit the session's 2-hour limit; released unread |
-| 2026-12-07 22:52 | ML_sn87076794_18751021e1_R | Lea | runner stopped mid-issue (feeder crashed on a queue timeout); unread |
-| 2026-12-07 22:52 | ML_sn87076794_18750722e1_R | Lea | runner stopped mid-issue (feeder crashed on a queue timeout); unread |
-| 2026-12-07 22:52 | ML_sn87076794_18750617e1_R | Lea | runner stopped mid-issue (feeder crashed on a queue timeout); unread |
-| 2026-12-07 22:52 | ML_sn87076794_18731016e1_R | Lea | runner stopped mid-issue (feeder crashed on a queue timeout); unread |
