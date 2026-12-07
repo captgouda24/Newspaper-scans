@@ -1,0 +1,58 @@
+{
+ "issue": "ML_sn84028821_18730116e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 2
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.547,
+     0.204,
+     0.669,
+     0.502
+    ],
+    "ocr_hint": "WHEAT No. 1 Red 1.7U\nCORX Shelled 47c\nEars, on track 4Sc\nOATS No. 1 State.. S7c\nrt 1 r. o.a G5c\nBARLEY 80r(i!e\nPORK No. 1 Mesa 15.UU SMOKED MEATS Hams 14e\n\" Bre",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
