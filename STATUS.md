@@ -70,10 +70,10 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn82015854_18751005e1 | market_local | Ame | 2026-12-07 01:24 | 3 min |
 | ML_sn85038121_18750826e1 | market_local | Ame | 2026-12-07 01:24 | 3 min |
 | ML_sn84038485_18750826e1 | market_local | Ame | 2026-12-07 01:24 | 3 min |
-| ML_sn82015854_18750527e1 | market_local | Ame | 2026-12-07 01:24 | 3 min |
+| ML_sn85038229_18740529e1 | market_local | Ame | 2026-12-07 01:24 | 3 min |
 | ML_sn86079037_18721127e1 | market_local | Ame | 2026-12-07 01:24 | 3 min |
 | ML_sn85026034_18721129e1 | market_local | Ame | 2026-12-07 01:24 | 3 min |
-| ML_sn84028385_18730723e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:24 | 3 min |
+| ML_sn84028385_18730723e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:24 | 4 min |
 | ML_sn85038222_18740528e1 | market_local | Ame | 2026-12-07 01:23 | 4 min |
 | ML_sn85038222_18721121e1 | market_local | Claude (owner session) | 2026-12-07 01:22 | 5 min |
 | ML_sn92056106_18740528e1 | market_local | Claude (owner session) | 2026-12-07 01:20 | 7 min |
@@ -91,11 +91,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83035083_18720530e1 | market_local | Alexander | 2026-12-07 01:08 | 19 min |
 | ML_sn85034457_18711228e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:07 | 20 min |
 | ML_sn84028193_18711125e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:07 | 20 min |
-| ML_sn88077697_18720208e1 | market_local | Alexander | 2026-12-07 01:07 | 20 min |
-| ML_sn83035216_18711230e1 | market_local | Alexander | 2026-12-07 01:07 | 20 min |
-| ML_sn83025161_18711229e1 | market_local | Alexander | 2026-12-07 01:07 | 20 min |
-| ML_sn87058333_18711228e1_R | market_local | Alexander | 2026-12-07 01:07 | 20 min |
-| ML_sn84027691_18711130e1 | market_local | Alexander | 2026-12-07 01:05 | 22 min |
+| ML_sn88077697_18720208e1 | market_local | Alexander | 2026-12-07 01:07 | 21 min |
+| ML_sn83035216_18711230e1 | market_local | Alexander | 2026-12-07 01:07 | 21 min |
+| ML_sn83025161_18711229e1 | market_local | Alexander | 2026-12-07 01:07 | 21 min |
+| ML_sn87058333_18711228e1_R | market_local | Alexander | 2026-12-07 01:07 | 21 min |
+| ML_sn84027691_18711130e1 | market_local | Alexander | 2026-12-07 01:05 | 23 min |
 | ML_sn84027670_18711130e1 | market_local | Ame | 2026-12-07 00:50 | 37 min |
 | ML_sn84027329_18711130e1 | market_local | Ame | 2026-12-07 00:50 | 37 min |
 | ML_sn85038115_18711128e1 | market_local | Ame | 2026-12-07 00:50 | 37 min |
@@ -111,7 +111,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 18.4 h |
 | MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 18.4 h |
 | MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 18.4 h |
-| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 18.4 h |
+| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 18.5 h |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 20.8 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 20.8 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 20.8 h |
@@ -151,7 +151,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
-| 2026-12-07 01:27 | ML_sn85038229_18740529e1 | Ame | feeder stopped before reading |
+| 2026-12-07 01:27 | ML_sn82015854_18750527e1 | Ame | feeder stopped before reading |
 | 2026-12-07 01:27 | ML_sn85038180_18730828e1 | Ame | feeder stopped before reading |
 | 2026-12-07 01:25 | ML_sn85026034_18740529e1 | Claude (owner session) | feeder stopped before reading |
 | 2026-12-07 01:25 | ML_sn84027398_18740528e1 | Claude (owner session) | feeder stopped before reading |
