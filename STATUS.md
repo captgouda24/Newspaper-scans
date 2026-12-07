@@ -10,7 +10,7 @@ Generated 2026-12-07 17:35 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 284682 | 0 | 0 | 147 | 0 | 4175 |
+| market_local | 284682 | 0 | 0 | 146 | 0 | 4176 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,9 +19,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Krutarth | 2026-12-07 17:32 |  | 15 | 18 | 652 | 0 min ago |  |  |  |  |
 | Nathan Nguyen | 2026-12-07 17:34 |  | 1 | 147 | 5549 | 0 min ago | 7% | 27% | 2026-12-09 18:00 | 43 min ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 2 | 2634 | 32643 | 0 min ago |  | 13% | 2026-12-14 02:01 | 0 min ago |
-| Krutarth | 2026-12-07 17:32 |  | 16 | 17 | 652 | 0 min ago |  |  |  |  |
 | Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 24 min ago |  |  |  |  |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 56 | 262 | 3583 | 52 min ago | 6% | 40% | 2026-12-09 17:00 | 52 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 2.9 h ago |  | 20% | 2026-12-12 09:58 | 2.9 h ago |
@@ -43,7 +43,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 37.5 h ago |  |  |  |  |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 38.5 h ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 44.7 h ago |  |  |  |  |
-| Claude pilot L |  |  | 0 | 1 | 25 | 46.9 h ago |  |  |  |  |
+| Claude pilot L |  |  | 0 | 1 | 25 | 47.0 h ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 47.2 h ago |  |  |  |  |
 | Claude pilot E |  |  | 0 | 4 | 100 | 47.3 h ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 47.3 h ago |  |  |  |  |
@@ -51,7 +51,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot J |  |  | 0 | 1 | 25 | 47.3 h ago |  |  |  |  |
 | Claude pilot I |  |  | 0 | 1 | 25 | 47.3 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 47.4 h ago |  |  |  |  |
-| Claude pilot F |  |  | 0 | 2 | 50 | 47.5 h ago |  |  |  |  |
+| Claude pilot F |  |  | 0 | 2 | 50 | 47.6 h ago |  |  |  |  |
 | Claude pilot D |  |  | 0 | 2 | 50 | 47.6 h ago |  |  |  |  |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 47.9 h ago |  |  |  |  |
 | Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 2.0 d ago |  |  |  |  |
@@ -70,7 +70,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn82016419_18721220e1_R | market_local | Krutarth | 2026-12-07 17:33 | 3 min |
 | ML_sn82016419_18720719e1_R | market_local | Krutarth | 2026-12-07 17:33 | 3 min |
 | ML_sn82016419_18720329e1_R | market_local | Krutarth | 2026-12-07 17:33 | 3 min |
-| ML_sn82016419_18711013e1_R | market_local | Krutarth | 2026-12-07 17:33 | 3 min |
 | ML_sn82015486_18720418e1_R | market_local | Krutarth | 2026-12-07 17:33 | 3 min |
 | ML_sn85038222_18701117e1_R | market_local | Alexander | 2026-12-07 16:42 | 53 min |
 | ML_sn85038222_18700811e1_R | market_local | Alexander | 2026-12-07 16:42 | 53 min |
@@ -128,8 +127,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038238_18700715e1 | market_local | Alexander | 2026-12-07 14:49 | 2.8 h |
 | ML_sn87076843_18700617e1 | market_local | Alexander | 2026-12-07 14:49 | 2.8 h |
 | ML_sn84020109_18700526e1 | market_local | Alexander | 2026-12-07 14:49 | 2.8 h |
-| ML_sn85038158_18700616e1 | market_local | Krutarth | 2026-12-07 14:44 | 2.8 h |
-| ML_sn85038180_18700127e1 | market_local | Krutarth | 2026-12-07 14:44 | 2.8 h |
+| ML_sn85038158_18700616e1 | market_local | Krutarth | 2026-12-07 14:44 | 2.9 h |
+| ML_sn85038180_18700127e1 | market_local | Krutarth | 2026-12-07 14:44 | 2.9 h |
 | ML_sn87058333_18700519e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:43 | 2.9 h |
 | ML_sn86079037_18700518e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:43 | 2.9 h |
 | ML_sn83035216_18700430e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:43 | 2.9 h |
@@ -222,6 +221,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn82016419_18711013e1_R | market_local | Krutarth | 2026-12-07 17:35 | 3 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn84027691_18730220e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 17:35 | 2 min |  | 1 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn84027329_18730220e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 17:35 | 2 min |  | 2 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn84020109_18720222e1_R | market_local | Krutarth | 2026-12-07 17:35 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py claude x20 |
@@ -246,7 +246,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027186_18730117e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 17:33 | 1 min |  | 3 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn83035216_18721026e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 17:33 | 1 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn85034457_18721114e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 17:33 | 0 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
-| ML_sn85026241_18730123e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 17:32 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
 
 ## Recently released (latest 10)
 
