@@ -10,7 +10,7 @@ Generated 2026-12-07 04:50 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 287863 | 0 | 0 | 56 | 0 | 577 |
+| market_local | 287864 | 0 | 0 | 55 | 0 | 577 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,9 +19,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 22 | 69 | 1116 | 0 min ago | 0% | 17% | 2026-12-09 17:00 | 0 min ago |
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 21 | 69 | 1116 | 0 min ago | 0% | 17% | 2026-12-09 17:00 | 0 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 11 | 69 | 1013 | 1 min ago |  | 8% | 2026-12-12 09:58 | 1 min ago |
-| Lea | 2026-12-07 04:08 |  | 10 | 23 | 249 | 11 min ago | 5% | 1% | 2026-12-12 05:00 | 103 min ago |
+| Lea | 2026-12-07 04:08 |  | 10 | 23 | 249 | 11 min ago | 5% | 1% | 2026-12-12 05:00 | 104 min ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 10 | 26 | 123 | 40 min ago |  | 1% | 2026-12-14 02:01 | 40 min ago |
 | Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 67 min ago | 66% | 61% | 2026-12-08 19:00 | 67 min ago |
 | Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 76 min ago |  | 88% | 2026-12-11 14:00 | 3.1 h ago |
@@ -89,7 +89,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84028490_18781226e1_R | market_local | Lea | 2026-12-07 04:35 | 15 min |
 | ML_sn83035083_18781226e1 | market_local | Lea | 2026-12-07 04:35 | 15 min |
 | ML_sn83040198_18861216e1 | market_local | Alexander | 2026-12-07 04:21 | 28 min |
-| ML_sn84027670_18861125e1 | market_local | Alexander | 2026-12-07 04:21 | 28 min |
 | ML_sn88077272_18760525e1 | market_local | Alexander | 2026-12-07 04:21 | 28 min |
 | ML_sn85032490_18861226e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:08 | 42 min |
 | ML_sn87075048_18861218e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:08 | 42 min |
@@ -159,6 +158,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 04:50 | ML_sn84027670_18861125e1 | Alexander | not read: pages without OCR need overviews and loc.gov returns 503; release for a later run |
 | 2026-12-07 04:49 | ML_sn84029838_18781228e1 | Alexander | not read: pages without OCR need overviews and loc.gov returns 503; release for a later run |
 | 2026-12-07 04:48 | ML_sn83045789_18860817e1 | Alexander | not read: pages without OCR need overviews and loc.gov returns 503; release for a later run |
 | 2026-12-07 04:21 | ML_sn84029838_18851231e1 | Alexander | not read: pages without OCR need overviews and loc.gov returns 503; release for a later run |
@@ -168,4 +168,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 04:18 | ML_sn85038222_18721121e1 | Ame | unread: loc.gov returned 429/503 to this machine for 35+ min, pre-location never finished |
 | 2026-12-07 04:18 | ML_sn85026455_18770327e1 | Ame | unread: loc.gov returned 429/503 to this machine for 35+ min, pre-location never finished |
 | 2026-12-07 04:18 | ML_sn84029385_18861125e1 | Ame | unread: loc.gov returned 429/503 to this machine for 35+ min, pre-location never finished |
-| 2026-12-07 04:18 | ML_sn84029838_18770506e1 | Ame | unread: loc.gov returned 429/503 to this machine for 35+ min, pre-location never finished |
