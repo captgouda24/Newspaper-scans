@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-07 01:27 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-07 01:28 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -10,7 +10,7 @@ Generated 2026-12-07 01:27 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046121 | 0 | 0 | 48 | 0 | 211 |
+| market_local | 2046122 | 0 | 0 | 47 | 0 | 211 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 16 | 100 | 25993 | 1 min ago | 47% | 59% | 2026-12-08 19:00 | 1 min ago |
+| Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 15 | 100 | 25993 | 1 min ago | 47% | 59% | 2026-12-08 19:00 | 1 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 3 | 44 | 5235 | 1 min ago |  | 87% | 2026-12-11 14:00 | 1 min ago |
 | AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 13 | 22 | 510 | 1 min ago | 40% | 19% | 2026-12-10 01:00 | 1 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 14 | 41 | 984 | 4 min ago | 9% | 15% | 2026-12-09 17:00 | 4 min ago |
@@ -65,7 +65,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027101_18750101e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:26 | 1 min |
 | ML_sn82015854_18741231e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:26 | 1 min |
 | ML_sn85038158_18720530e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:26 | 1 min |
-| ML_sn85033611_18760706e1 | market_local | Ame | 2026-12-07 01:24 | 3 min |
 | ML_sn82015854_18751005e1 | market_local | Ame | 2026-12-07 01:24 | 3 min |
 | ML_sn85038229_18740529e1 | market_local | Ame | 2026-12-07 01:24 | 3 min |
 | ML_sn86079037_18721127e1 | market_local | Ame | 2026-12-07 01:24 | 3 min |
@@ -85,7 +84,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83025167_18720531e1 | market_local | Alexander | 2026-12-07 01:15 | 12 min |
 | ML_sn85038115_18720528e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:14 | 14 min |
 | ML_sn82015486_18711228e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:14 | 14 min |
-| ML_sn83035083_18720530e1 | market_local | Alexander | 2026-12-07 01:08 | 19 min |
+| ML_sn83035083_18720530e1 | market_local | Alexander | 2026-12-07 01:08 | 20 min |
 | ML_sn85034457_18711228e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:07 | 21 min |
 | ML_sn84028193_18711125e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:07 | 21 min |
 | ML_sn88077697_18720208e1 | market_local | Alexander | 2026-12-07 01:07 | 21 min |
@@ -148,6 +147,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 01:28 | ML_sn85033611_18760706e1 | Ame | feeder stopped before reading |
 | 2026-12-07 01:27 | ML_sn85038121_18760525e1 | Ame | feeder stopped before reading |
 | 2026-12-07 01:27 | ML_sn85038121_18750826e1 | Ame | feeder stopped before reading |
 | 2026-12-07 01:27 | ML_sn84038485_18750826e1 | Ame | feeder stopped before reading |
@@ -157,4 +157,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 01:25 | ML_sn84027398_18740528e1 | Claude (owner session) | feeder stopped before reading |
 | 2026-12-07 01:25 | ML_sn84028194_18730531e1 | Claude (owner session) | feeder stopped before reading |
 | 2026-12-07 01:25 | ML_sn85038229_18721129e1 | Claude (owner session) | feeder stopped before reading |
-| 2026-12-07 01:22 | ML_sn85038180_18730828e1 | Alexander | feeder stopped before reading |
