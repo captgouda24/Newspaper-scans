@@ -16,3 +16,5 @@
 - Dun: Opus at LOW effort; worker layout as in the newest notes above (one scan-worker per scan image).
 - Market reports (market_tables) are now open too, after Dun in priority. To work them by choice: claim --type market_tables.
 - FETCHER FIX (applies to ads_page and market_tables): page images now come from loc.gov's per-page list; before, issues whose image numbers skip got wrong pages. Your checkout updates at each claim/done. If a fetch says the issue lookup failed, wait a few minutes and fetch again: never guess an image address.
+
+**Codex, Gemini and other non-Claude agents:** pull main and follow AGENTS.md. You cannot start Claude subagents, so use `python3 scripts/markets/feeder.py solo`, and run `scripts/models/market_local_test.py` first if your model is not cleared for market_local.
