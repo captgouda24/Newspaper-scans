@@ -10,7 +10,7 @@ Generated 2026-12-07 18:33 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 284449 | 0 | 0 | 113 | 0 | 4499 |
+| market_local | 284450 | 0 | 0 | 112 | 0 | 4499 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -23,7 +23,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Nathan Nguyen | 2026-12-07 17:34 |  | 10 | 158 | 5560 | 10 min ago | 11% | 28% | 2026-12-09 18:00 | 10 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 0 | 263 | 3615 | 20 min ago | 11% | 40% | 2026-12-09 17:00 | 20 min ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 23 | 2938 | 38916 | 28 min ago |  | 15% | 2026-12-14 02:01 | 28 min ago |
-| Krutarth | 2026-12-07 18:32 |  | 2 | 19 | 674 | 58 min ago |  |  |  |  |
+| Krutarth | 2026-12-07 18:32 |  | 1 | 19 | 674 | 58 min ago |  |  |  |  |
 | Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 82 min ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 3.8 h ago |  | 20% | 2026-12-12 09:58 | 3.8 h ago |
 | Lea | 2026-12-07 08:16 |  | 12 | 344 | 2875 | 4.6 h ago | 5% | 1% | 2026-12-12 05:00 | 15.5 h ago |
@@ -108,7 +108,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83035174_18700420e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:36 | 4.0 h |
 | ML_sn84027398_18700224e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:36 | 4.0 h |
 | ML_sn83035216_18700219e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:36 | 4.0 h |
-| ML_sn85038180_18700317e1 | market_local | Krutarth | 2026-12-07 14:35 | 4.0 h |
 | ML_sn96077142_19221108e1_R | market_local | Krutarth | 2026-12-07 14:35 | 4.0 h |
 | ML_sn98066406_19211124e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:22 | 4.2 h |
 | ML_sn87057934_19211124e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:22 | 4.2 h |
@@ -179,7 +178,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 35.5 h |
 | MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 35.5 h |
 | MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 35.5 h |
-| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 35.5 h |
+| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 35.6 h |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 37.9 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 37.9 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 37.9 h |
@@ -219,6 +218,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 18:33 | ML_sn85038180_18700317e1 | Krutarth | reader process stopped when the session went idle; released unread |
 | 2026-12-07 18:33 | ML_sn85038180_18700127e1 | Krutarth | reader process stopped when the session went idle; released unread |
 | 2026-12-07 18:33 | ML_sn85038158_18700616e1 | Krutarth | reader process stopped when the session went idle; released unread |
 | 2026-12-07 18:33 | ML_sn84038306_19211130e1_R | Krutarth | reader process stopped when the session went idle; released unread |
@@ -228,4 +228,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 18:32 | ML_sn83035083_18720711e1_R | Krutarth | reader process stopped when the session went idle; released unread |
 | 2026-12-07 18:32 | ML_sn83035083_18720321e1_R | Krutarth | reader process stopped when the session went idle; released unread |
 | 2026-12-07 18:32 | ML_sn82016419_18721220e1_R | Krutarth | reader process stopped when the session went idle; released unread |
-| 2026-12-07 18:32 | ML_sn82016419_18720719e1_R | Krutarth | reader process stopped when the session went idle; released unread |
