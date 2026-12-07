@@ -10,7 +10,7 @@ Generated 2026-12-07 00:09 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2353881 | 0 | 0 | 5 | 0 | 67 |
+| market_local | 2353881 | 0 | 0 | 4 | 0 | 68 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,14 +19,14 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 0 | 61 | 25637 | 0 min ago | 17% | 55% | 2026-12-08 19:00 | 0 min ago |
-| Tyler Brainard | 2026-12-07 00:07 |  | 5 | 12 | 381 | 1 min ago | 7% | 17% | 2026-12-11 16:00 | 6 min ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 35 min ago |  | 86% | 2026-12-11 14:00 | 35 min ago |
+| Tyler Brainard | 2026-12-07 00:07 |  | 4 | 13 | 382 | 0 min ago | 17% | 18% | 2026-12-11 16:00 | 0 min ago |
+| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 0 | 61 | 25637 | 1 min ago | 17% | 55% | 2026-12-08 19:00 | 1 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 36 min ago |  | 86% | 2026-12-11 14:00 | 36 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 3.0 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 3.0 h ago | 35% | 85% | 2026-12-07 11:00 | 3.0 h ago |
 | Nathan Nguyen | 2026-12-06 23:33 |  | 0 | 100 | 4631 | 5.0 h ago | 81% | 24% | 2026-12-09 18:00 | 5.0 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 15.7 h ago |  | 99% | 2026-12-09 20:00 | 15.7 h ago |
-| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 17.0 h ago |  |  |  |  |
+| David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 17.1 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 17.5 h ago |  |  |  |  |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 17.7 h ago |  |  |  |  |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 19.4 h ago |  |  |  |  |
@@ -50,17 +50,16 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn84028490_18700831e1 | market_local | Tyler Brainard | 2026-12-07 00:07 | 1 min |
-| ML_sn84027352_18700825e1 | market_local | Tyler Brainard | 2026-12-07 00:07 | 1 min |
-| ML_sn84024207_18700623e1 | market_local | Tyler Brainard | 2026-12-07 00:07 | 1 min |
-| ML_sn84027239_18700223e1 | market_local | Tyler Brainard | 2026-12-07 00:07 | 1 min |
-| ML_sn84028490_18700713e1 | market_local | Tyler Brainard | 2026-12-07 00:07 | 1 min |
-| MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.0 h |
-| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.0 h |
-| MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.0 h |
-| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.0 h |
-| MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.0 h |
-| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 17.1 h |
+| ML_sn84028490_18700831e1 | market_local | Tyler Brainard | 2026-12-07 00:07 | 2 min |
+| ML_sn84027352_18700825e1 | market_local | Tyler Brainard | 2026-12-07 00:07 | 2 min |
+| ML_sn84024207_18700623e1 | market_local | Tyler Brainard | 2026-12-07 00:07 | 2 min |
+| ML_sn84027239_18700223e1 | market_local | Tyler Brainard | 2026-12-07 00:07 | 2 min |
+| MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.1 h |
+| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.1 h |
+| MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.1 h |
+| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.1 h |
+| MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.1 h |
+| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 17.2 h |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 19.5 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 19.5 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 19.5 h |
@@ -70,6 +69,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn84028490_18700713e1 | market_local | Tyler Brainard | 2026-12-07 00:09 | 2 min |  | budget: 5 tasks (user's choice). Opus 5.5; general-purpose worker (scan-worker type unavailable at session start); token count not report... |
 | ML_sn87075001_18700826e1 | market_local | Ame | 2026-12-07 00:09 | 14 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; 1 local (M'Connelsville Market, just outside flagged box); 3 distant... |
 | ML_sn84028385_18700713e1 | market_local | Ame | 2026-12-07 00:08 | 13 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 3 regions; 3 local (Warren wholesale, Warren retail, Bloomfield O.); 5 distant;... |
 | ML_sn85038229_18700715e1 | market_local | Ame | 2026-12-07 00:08 | 13 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local (Fremont Retail Market, table dated June 2 1870 in July 15 i... |
@@ -94,7 +94,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85025947_18701124e1 | market_local | Ame | 2026-12-06 23:58 | 3 min | 53% → 53% | 0 regions: nothing to read (prelocate_batch); model Opus 5.5; budget: until queue empty/stop/usage low; usage 53%->53% (prelocate only, n... |
 | ML_sn85034457_18700526e1 | market_local | Ame | 2026-12-06 23:56 | 1 min | 53% → 53% | 0 regions: nothing to read (prelocate_batch); model Opus 5.5; budget: until queue empty/stop/usage low; usage 53%->53% (prelocate only, n... |
 | ML_sn85025947_18700526e1 | market_local | Ame | 2026-12-06 23:56 | 1 min | 53% → 53% | 0 regions: nothing to read (prelocate_batch); model Opus 5.5; budget: until queue empty/stop/usage low; usage 53%->53% (prelocate only, n... |
-| ML_sn83035174_18700525e1 | market_local | Ame | 2026-12-06 23:56 | 1 min | 53% → 53% | 0 regions: nothing to read (prelocate_batch); model Opus 5.5; budget: until queue empty/stop/usage low; usage 53%->53% (prelocate only, n... |
 
 ## Recently released (latest 10)
 

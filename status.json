@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:09:08.130545+00:00",
+ "generated": "2026-12-07T00:09:45.312355+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 2353881,
    "held": 0,
    "pilot": 0,
-   "claimed": 5,
+   "claimed": 4,
    "stale": 0,
-   "done": 67
+   "done": 68
   },
   "market_tables": {
    "ready": 10,
@@ -74,9 +74,9 @@
   "issues_skipped": 0,
   "issues_total": 2353952,
   "issues_quarterly": 0,
-  "issues_done": 66,
-  "issues_with_local": 32,
-  "price_rows": 1402,
+  "issues_done": 67,
+  "issues_with_local": 33,
+  "price_rows": 1408,
   "papers_total": 3173,
   "papers_seen": 30,
   "papers_with_local": 19
@@ -135,7 +135,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -246,7 +246,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,20 +277,20 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
    "checked": "2026-12-07T00:07:44.539950+00:00",
    "calib": [],
-   "done": 12,
-   "items": 381,
-   "last": "2026-12-07T00:07:58.859621+00:00",
-   "open": 5,
+   "done": 13,
+   "items": 382,
+   "last": "2026-12-07T00:09:42.431594+00:00",
+   "open": 4,
    "by_type": {
     "market_local": {
-     "tasks": 5,
-     "items": 4
+     "tasks": 6,
+     "items": 5
     },
     "market_tables": {
      "tasks": 5,
@@ -301,17 +301,17 @@
      "items": 225
     }
    },
-   "done_24h": 12,
-   "done_7d": 12,
+   "done_24h": 13,
+   "done_7d": 13,
    "first": "2026-12-06T04:15:20.622409+00:00",
    "limits": {
-    "at": "2026-12-07T00:02:50.329309+00:00",
+    "at": "2026-12-07T00:09:44.734837+00:00",
     "five_hour": {
-     "used_pct": 7.0,
+     "used_pct": 17.0,
      "resets_at": "2026-12-07T04:50:00+00:00"
     },
     "seven_day": {
-     "used_pct": 17.0,
+     "used_pct": 18.0,
      "resets_at": "2026-12-11T16:00:00+00:00"
     }
    }
@@ -357,7 +357,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -441,7 +441,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -587,7 +587,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 27,
+    "issues_complete": 37,
     "market_reports": 69,
     "quotes": 763
    },
@@ -622,7 +622,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 93,
+    "issues_complete": 80,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1015,13 +1015,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84028490_18700713e1",
-   "type": "market_local",
-   "who": "Tyler Brainard",
-   "claimed_at": "2026-12-07T00:07:58.848846+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84026822_18701124e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -1107,6 +1100,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn84028490_18700713e1",
+   "type": "market_local",
+   "who": "Tyler Brainard",
+   "claimed_at": "2026-12-07T00:07:58.848846+00:00",
+   "done_at": "2026-12-07T00:09:42.431594+00:00",
+   "items": 1,
+   "tokens": 0,
+   "usage": "",
+   "notes": "budget: 5 tasks (user's choice). Opus 5.5; general-purpose worker (scan-worker type unavailable at session start); token count not reported to coordinator. 1 local report, 6 rows."
+  },
   {
    "task_id": "ML_sn87075001_18700826e1",
    "type": "market_local",
@@ -1645,17 +1649,6 @@
    "tokens": 31226,
    "usage": "",
    "notes": "3 regions; reader 3 min; width 8; feeder; owner live test of feeder"
-  },
-  {
-   "task_id": "ML_sn83035595_18700114e1",
-   "type": "market_local",
-   "who": "Claude (owner session)",
-   "claimed_at": "2026-12-06T23:27:56.828011+00:00",
-   "done_at": "2026-12-06T23:31:57.022035+00:00",
-   "items": 46,
-   "tokens": 32190,
-   "usage": "",
-   "notes": "4 regions; reader 3 min; width 8; feeder; owner live test of feeder"
   }
  ],
  "released": [
