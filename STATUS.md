@@ -10,7 +10,7 @@ Generated 2026-12-07 13:10 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 286861 | 0 | 0 | 95 | 0 | 1698 |
+| market_local | 286856 | 0 | 0 | 100 | 0 | 1698 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -21,7 +21,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 18 | 687 | 4836 | 0 min ago |  | 6% | 2026-12-14 02:01 | 0 min ago |
 | Lea | 2026-12-07 08:16 |  | 25 | 221 | 1592 | 0 min ago | 5% | 1% | 2026-12-12 05:00 | 10.1 h ago |
-| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 9 | 196 | 1844 | 1 min ago |  | 17% | 2026-12-12 09:58 | 1 min ago |
+| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 14 | 196 | 1844 | 0 min ago |  | 17% | 2026-12-12 09:58 | 1 min ago |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 40 | 100 | 13256 | 16 min ago | 3% | 85% | 2026-12-07 11:00 | 6.8 h ago |
 | Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 12:39 |  | 0 | 1 | 0 | 29 min ago |  |  |  |  |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 0 | 133 | 2000 | 3.9 h ago | 94% | 29% | 2026-12-09 17:00 | 3.9 h ago |
@@ -59,6 +59,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| ML_sn82015485_19071130e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 13:10 | 0 min |
+| ML_sn87076843_19071129e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 13:10 | 0 min |
+| ML_2019270502_19071129e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 13:10 | 0 min |
+| ML_sn86061215_19071128e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 13:10 | 0 min |
+| ML_sn84038335_19071128e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 13:10 | 0 min |
 | ML_sn98066406_19071129e1 | market_local | Lea | 2026-12-07 13:10 | 1 min |
 | ML_sn95070058_19071129e1 | market_local | Lea | 2026-12-07 13:10 | 1 min |
 | ML_sn96076776_19070425e1 | market_local | Lea | 2026-12-07 13:10 | 1 min |
@@ -163,7 +168,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 32.5 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 32.5 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 32.5 h |
-| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 32.5 h |
+| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 32.6 h |
 
 ## Recently finished (latest 25)
 
