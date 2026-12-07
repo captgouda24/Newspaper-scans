@@ -1,0 +1,49 @@
+{
+ "reader": "sonnet-5.5 single-shot + opus fix",
+ "model": "sonnet",
+ "fix_model": "opus",
+ "effort": "low",
+ "served_read": [
+  "claude-sonnet-5-5"
+ ],
+ "served_fix": [
+  "claude-opus-5-5"
+ ],
+ "key_id": "k1912",
+ "edition": "1923-01",
+ "loc_id": "jan1923v219p2",
+ "images": [
+  122
+ ],
+ "crops_written": 15,
+ "lines": 890,
+ "flagged": 1,
+ "fixed": 1,
+ "kept_with_note": 0,
+ "cost_read_usd": 0.5359,
+ "cost_fix_usd": 0.0277,
+ "cost_usd": 0.5637,
+ "per_side": {
+  "0122_L": {
+   "lines": 890,
+   "flagged": 1,
+   "fixed": 1,
+   "kept_with_note": 0,
+   "reasons": {
+    "7 fields instead of 6": 1
+   }
+  }
+ },
+ "confidence": {
+  "0122_L": "C|unsure|Many margin symbols are small and ambiguous. The % (confectioner) and / (cigar) symbols are not on the allowed list. Several capital and credit codes were blurry, e.g. Weiss Morris & Co. C+1, Brenner Aaron \"D G & R E\", and Aurimma Celestino M 3½. The town for the first column's top (before Jersey City) was not visible."
+ },
+ "missing_first_pass": {},
+ "meter": [
+  {
+   "rateLimitType": "seven_day",
+   "utilization": 0.96,
+   "status": "allowed_warning"
+  }
+ ],
+ "errors": []
+}

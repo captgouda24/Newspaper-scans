@@ -1,0 +1,52 @@
+{
+ "reader": "sonnet-5.5 single-shot + opus fix",
+ "model": "sonnet",
+ "fix_model": "opus",
+ "effort": "low",
+ "served_read": [
+  "claude-sonnet-5-5"
+ ],
+ "served_fix": [
+  "claude-opus-5-5"
+ ],
+ "key_id": "k1905",
+ "edition": "1908-01",
+ "loc_id": "jan1908v159p2",
+ "images": [
+  122
+ ],
+ "crops_written": 15,
+ "lines": 713,
+ "flagged": 4,
+ "fixed": 4,
+ "kept_with_note": 0,
+ "cost_read_usd": 0.3029,
+ "cost_fix_usd": 0.1148,
+ "cost_usd": 0.4176,
+ "per_side": {
+  "0122_L": {
+   "lines": 713,
+   "flagged": 4,
+   "fixed": 4,
+   "kept_with_note": 0,
+   "reasons": {
+    "credit-only code not allowed by this edition's key": 1,
+    "capital code not in the allowed list": 1,
+    "5 fields instead of 6": 2
+   },
+   "format_repaired": 1
+  }
+ },
+ "confidence": {
+  "0122_L": "C|unsure|Many margin symbols and some small credit codes were hard to distinguish; a few illegible or uncertain readings (e.g. Burwell H. J. credit, Elon Milling symbol, Fayetteville Millinery/other symbols)."
+ },
+ "missing_first_pass": {},
+ "meter": [
+  {
+   "rateLimitType": "seven_day",
+   "utilization": 0.96,
+   "status": "allowed_warning"
+  }
+ ],
+ "errors": []
+}

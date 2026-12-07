@@ -1,0 +1,43 @@
+{
+ "totals": {
+  "sonnet_rows": 672,
+  "opus_rows": 672,
+  "paired": 672,
+  "firm_name": 671,
+  "line_of_trade": 670,
+  "capital_rating_code": 672,
+  "credit_rating_code": 672
+ },
+ "disagreements": [
+  {
+   "kind": "line_of_trade",
+   "col": "1",
+   "seg": "2",
+   "seg_o": "2",
+   "sonnet": "Gro",
+   "opus": "",
+   "firm": "Toisnot Grocery Co.",
+   "firm_o": "Toisnot Grocery Co."
+  },
+  {
+   "kind": "firm_name",
+   "col": "3",
+   "seg": "2",
+   "seg_o": "2",
+   "sonnet": "Dunnie Sam",
+   "opus": "Dunie Sam",
+   "firm": "Dunnie Sam",
+   "firm_o": "Dunie Sam"
+  },
+  {
+   "kind": "line_of_trade",
+   "col": "5",
+   "seg": "2",
+   "seg_o": "2",
+   "sonnet": "Mrs.",
+   "opus": "Mfrs.",
+   "firm": "Poe E. A. Brick Co.",
+   "firm_o": "Poe E. A. Brick Co."
+  }
+ ]
+}

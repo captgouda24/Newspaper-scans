@@ -1,0 +1,51 @@
+{
+ "reader": "sonnet-5.5 single-shot + opus fix",
+ "model": "sonnet",
+ "fix_model": "opus",
+ "effort": "low",
+ "served_read": [
+  "claude-sonnet-5-5"
+ ],
+ "served_fix": [
+  "claude-opus-5-5"
+ ],
+ "key_id": "k1912",
+ "edition": "1920-01",
+ "loc_id": "jan1920v207p1",
+ "images": [
+  317
+ ],
+ "crops_written": 15,
+ "lines": 778,
+ "flagged": 57,
+ "fixed": 57,
+ "kept_with_note": 0,
+ "cost_read_usd": 0.343,
+ "cost_fix_usd": 0.3998,
+ "cost_usd": 0.7428,
+ "per_side": {
+  "0317_L": {
+   "lines": 778,
+   "flagged": 57,
+   "fixed": 57,
+   "kept_with_note": 0,
+   "reasons": {
+    "field shift: a rating code in the notes field": 47,
+    "7 fields instead of 6": 8,
+    "credit code not in the allowed list": 2
+   }
+  }
+ },
+ "confidence": {
+  "0317_L": "C|unsure|Many margin symbols guessed (bakery/confec/painters as X, hotel as □, cig/billiards as ✓, coal as ‖); several faint or cut ratings; last Smith John A. rating unclear (F L 4?); LAWRENCEBURG grid \"6 G\" uncertain."
+ },
+ "missing_first_pass": {},
+ "meter": [
+  {
+   "rateLimitType": "seven_day",
+   "utilization": 0.96,
+   "status": "allowed_warning"
+  }
+ ],
+ "errors": []
+}

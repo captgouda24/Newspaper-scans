@@ -1,5 +1,6 @@
 # Task type `dun_refbook_pages` (status: OPEN)
 
+Version 2026-12-07: **the reader is a script.** `scripts/dun/read_images.py` reads every page side with Claude Sonnet 5.5 in one message (no tools), checks every line, and has Claude Opus 5.5 re-read only the flagged lines. Your Claude runs the scripts below and nothing else: it does not open crops, dispatch workers or edit the transcriptions. About $0.50 per page side instead of about $1.10, with the same rating accuracy (`output/dun_sonnet_switch/README.md`). The town index (step 4b) also reads 1918–24 headings now.
 Version 2026-12-06: one worker per page side, full-resolution crops, and a town check in `build_rows.py`. Output format unchanged.
 Version 2026-12-06c: one worker per scan image (both page sides, 30 crops): about 12% cheaper than one per side, same accuracy.
 Version 2026-12-06d: towns come from the page's own town-heading index (`scripts/dun/town_index.py`, no model), not from the workers: 100% of towns right on the gold page against 64% for the workers' reading, and town-check errors no longer need a fix-up worker. New step 4b; `rows.csv` gains `town_worker`, `county_worker`, `town_source` and related columns.
@@ -25,7 +26,15 @@ Task params (in `queue-state:tasks/tasks.csv`, column `params`, JSON):
 ## Calibration (once per collaborator)
 
 The gold set lives in `work/gold/dun_refbook_pages/`. It is the hand-checked January 1910 Iowa page 16, left page, columns 1–2: 6 crops, 280 lines.
-- Its `params.json` has `only_crops`. In calibration, make the crops for image 300 as usual, but transcribe **only** the 6 listed crops, with one worker (the page-side brief, limited to those 6 crops). Then run `build_rows.py` (with `--towns-from-index`) and step 4b (`town_index.py jan1910v167p1 299 300`) on that folder.
+- Its `params.json` has `only_crops`. In calibration, make the crops for image 300 as usual (step 1), then read **only** the 6 listed crops, build the rows and set the towns:
+  ```bash
+  W=work_dun/calibration; mkdir -p $W/crops; python3 scripts/dun/crops.py jan1910v167p1 300 $W/crops
+  python3 scripts/dun/read_images.py --task-dir $W --loc-id jan1910v167p1 --edition 1910-01 --images 300 --only-crops jan1910v167p1_0300_L_c1_s1.jpg jan1910v167p1_0300_L_c1_s2.jpg jan1910v167p1_0300_L_c1_s3.jpg jan1910v167p1_0300_L_c2_s1.jpg jan1910v167p1_0300_L_c2_s2.jpg jan1910v167p1_0300_L_c2_s3.jpg
+  python3 scripts/dun/build_rows.py $W --edition 1910-01 --loc-id jan1910v167p1 --state IOWA --towns-from-index
+  python3 scripts/dun/town_index.py jan1910v167p1 299 300 --crops $W/crops --cache $W/ocr --out $W/town_index.csv
+  python3 scripts/dun/assign_towns.py $W/rows.csv $W/town_index.csv --crops $W/crops --cache $W/ocr --replace --out $W/rows.csv
+  python3 scripts/dun/score_gold.py work/gold/dun_refbook_pages $W
+  ```
 - The scorer is `scripts/dun/score_gold.py`. It matches rows on firm name within each column. To pass you need:
   - at least 97% of lines found;
   - at least 95% firm names exact (ignoring case and punctuation);
@@ -34,37 +43,22 @@ The gold set lives in `work/gold/dun_refbook_pages/`. It is the hand-checked Jan
   - at least 97% towns exact (added 2026-12-06: a run that put 101 Davenport rows under the town above them used to pass).
 - Do not look at `output/dun/handcheck/` or the gold answers before calibrating.
 
-## Model and effort (required)
+## The reader (required): `scripts/dun/read_images.py`
 
-Use **Claude Opus 5.5 at low effort** for all transcription work: the main session and every worker.
-- When you dispatch a worker with the Agent tool, set `subagent_type: "scan-worker"`, `model: "opus"` and `effort: "low"`. scan-worker (repo `.claude/agents/scan-worker.md`, only Read, Write, Bash) carries about 55k fewer setup tokens per turn than general-purpose: a page side cost 31% less with the same accuracy (`output/lean_worker_test/` on branch `claude/lean-worker`). If it is "not found", start a new session from the repo folder; use general-purpose only if that is impossible. These are the project's instructions for this task type.
-- Choose Opus for the main session too. If your session lets you set an effort level, set it to low.
-- **Why:** a held-out test on pages never seen in any prompt (Ohio 1905, 232 hand-adjudicated entries) compared the models. All runs cost about the same, roughly 80–130k tokens per 6 crops:
-  - **Opus low:** 100% on firm name, trade, capital code, credit code and town.
-  - **Sonnet** (3 runs): capital codes 94.0–99.1%, credit codes 93.1–98.7%.
-  - **Haiku** (3 runs): capital codes 96–100%, towns as low as 84%. Two of its three runs also broke the file-naming rule.
+Run exactly the commands in Steps. Your Claude **only runs these scripts**. It never opens a crop or page image, never dispatches a worker or subagent for this task, never edits a `.txt` file or `rows.csv`, and never changes a script. If a script fails, report the failure (in `--notes`, or to the project owner) instead of working around it. Everyone has to run the same code so the results are comparable.
 
-  Higher Opus effort levels cost 25–70% more on the gold page and gained at most one rating out of 280.
-- Don't substitute another model or a higher effort without asking the project owner. Outputs must stay comparable.
+What `read_images.py` does, per task:
+- **Reading:** one `claude -p --model sonnet --effort low` call per printed page side (its 15 crops in ONE message, no tools), with the prompt in `scripts/dun/dun_prompt.md` (the PROMPT section below). Sides run 4 at a time. The reply is split into one `.txt` per crop.
+- **Validator:** every firm line is checked: capital code in the list, credit code in the list, the capital→credit pair allowed by the edition's key (`data/dun/keys_ratings.csv`), exactly 6 fields, and no rating code in the trade, name or notes field (a field shift).
+- **Fix:** each crop with flagged lines goes to `claude -p --model opus --effort low`, one call with that crop and its flagged lines; the corrected lines replace them. If a line still fails, the script only moves values between fields where exactly one move makes it pass, and otherwise keeps Opus's reading with an `X|validator: ...` note.
+- **Log:** `<task dir>/reader.json` records the reader (`sonnet-5.5 single-shot + opus fix`), the models actually served, the cost at list price, the lines flagged, fixed and noted per side, and the usage meter. It prints one summary line.
+- It uses the minimal flags of the market lanes (`--setting-sources ""`, no MCP or slash commands, `--no-session-persistence`, `--permission-mode dontAsk`, `--settings .claude/settings.json`, `FORCE_PROMPT_CACHING_5M=1`). It needs the `claude` command logged in to your account.
+- **Time:** about 2–5 minutes for a task of 2 images. Run it with a 10-minute command timeout. If it is stopped by a time limit or a network error, run the same command again: finished sides and fixes are kept in `<task dir>/read/`.
+- **Usage limits:** if Claude refuses a call for usage, the script stops at once (exit code 3) and says so. Then stop working on Dun tasks and tell the owner; do not retry later in the same session or switch models.
 
-## Working efficiently (read this first)
+**Why Sonnet:** on the three hand-checked gold pages (802 lines) this reader got every readable capital and credit code right, 99.4% of names and 99.0% of trades, at $0.47 a page side. On four other page sides (1902, 1908, 1916, 1923; 2,768 lines) it agreed with the Opus workers on 99.9% of capital and credit codes, and on the image Sonnet was right in 5 of the 6 code disagreements. Its weak spot is unusual surnames in the narrow 1918–24 columns (98.6% against Opus's 99.5% on a 1923 page). It cost $0.42–0.69 a side there, against $0.96–1.43 for the Opus workers. Details: `output/dun_sonnet_switch/README.md`.
 
-Everything in a session's conversation is sent to the model again on every turn. A task that views 60 crop images in one conversation pays for those images again on each later turn, which roughly squares the cost. The work itself needs none of that: each crop is read once and its text is written to a file. So:
-
-1. **Read the images in subagents, never in the main session.** The main session only coordinates: it claims the task, runs the scripts, dispatches workers, runs the checks and submits. It never opens a crop or page image itself.
-2. **One subagent per scan image: all 30 crops (left page L, then right page R; columns c1–c5, segments s1–s3).** Each worker starts with an empty context, reads `scripts/dun/dun_prompt.md` and its 30 crops (a column or more per turn), writes the `.txt` files with one script call per side, and returns one line. Changed 2026-12-06 (twice): from one worker per column to one per page side (14% cheaper per column), then to one per image. Each worker carries a large fixed setup cost, and a whole-image worker spreads it over 10 columns: on three images it cost $2.14–2.16 against $2.40–2.47 for two page-side workers, with the same rating accuracy (1 disagreement in 3,050 lines, and the page-side worker was the wrong one; 100% on the gold page). Details: `notes/efficiency.md` on branch `claude/efficiency`, sections 25–28. Seeing the columns in order also keeps towns right across columns.
-3. **Workers return one line, not the transcription.** For example `L: 15 files, 702 lines, 1 X note`. The transcription lives only in the files.
-4. **Dispatch up to 4 workers at a time** (four images, several Agent calls in one message; start them together, since a worker started more than 5 minutes after the last one pays about $0.33 more to load its setup). Workers write to different files, so they never collide.
-5. **Never read the `.txt` files back into the main session.** `build_rows.py` checks them and prints a 3-line summary plus only the errors.
-6. **Keep shell output short.** Every script here prints a line or two. Don't `cat` files or print CSVs; use `head -3` or a count if you must look.
-7. **Bank lists, maps and collection laws are not transcribed.** Workers stop at the end of the firm listing and write an `X|` line. If a worker transcribed them anyway, delete those lines (and any town headings from the bank list) before building.
-8. **Fix errors with a worker, too.** For each hard error, dispatch a worker with just that crop's file name, the error line, and the full-resolution URL from `crops.json`. Ask it to correct the file and return one line. The 10-row spot check is also one worker, returning `spot-check n/10`.
-9. **Start fresh often.** After 3–4 tasks, or when the session warns that its context is long, end the session and paste the collaborator prompt into a new one. Claims and results live on `queue-state`, so nothing is lost.
-10. **No subagent tool?** Then work crop by crop in the main session: write each file right after viewing its crop, never view a crop twice, and start a new session after every task.
-
-Worker brief (dispatch with `model: "opus"`, `effort: "low"`; fill in the angle brackets and send exactly this):
-
-> Transcribe all 30 crops of one Dun Reference Book scan image (both printed page sides, left page L then right page R). Work in `<repo root>`. First read `scripts/dun/dun_prompt.md` and follow it exactly for every crop. Then view `<W>/crops/<loc_id>_<img>_<side>_c<1..5>_s<1..3>.jpg` in order (side L column 1 segments 1–3, then column 2, and so on to column 5; then side R the same way), one column or more per turn with parallel Read calls. The crops are at full resolution. Each column continues from the bottom of the previous one, and below a full-width city heading all five columns belong to that city. Write the 30 transcriptions with as few tool calls as possible (ideally one script per side) to `<W>/<image name with .jpg replaced by .txt>`. If you can't see which town a column starts in, use `T|?|||||cont`. Don't read any other files. Reply with one line only: `<files written>, <total lines>, <number of X notes>`.
+**Context:** keep shell output short (every script prints a line or two). Don't `cat` the `.txt` files or CSVs. After 3–4 tasks, start a new session; claims and results live on `queue-state`.
 
 ## Steps
 
@@ -76,26 +70,28 @@ Worker brief (dispatch with `model: "opus"`, `effort: "low"`; fill in the angle 
    W=work_dun/<task_id>; mkdir -p $W/crops
    for i in <images>; do python3 scripts/dun/crops.py <loc_id> $i $W/crops; done
    ```
-   `crops.py` writes ~30 crops per image (full resolution, since 2026-12-06) named `<loc_id>_<img>_{L,R}_c{1..5}_s{1..3}.jpg` (L/R = printed left/right page, c = column, s = vertical segment) and `<loc_id>_<img>_crops.json` with each crop's full-resolution IIIF URL. A spread with no columns (map, title page, bank list in a different layout) gives fewer or no crops; note it with an `X|` line in a file named `<loc_id>_<img>_L_c1_s1.txt` containing `T|(no listings)|||||cont` and the X line, or just record it in `--notes`.
-2. (Optional) Each image's overview is at `https://tile.loc.gov/image-services/iiif/service:stb:stbdandb:<loc_id>:<img 4 digits>/full/pct:12.5/0/default.jpg`. Don't open it in the main session; workers don't need it either.
-3. Dispatch one worker per scan image with the brief above, up to 4 workers at a time. Each worker follows `scripts/dun/dun_prompt.md`, which is the same text as the PROMPT section below.
-   - Workers must not skip lines. If a line can't be read, they write their best reading plus an `X|` line describing the problem.
-   - Check that 30 crop `.txt` files exist per image (`ls $W/*_c?_s?.txt | wc -l`; `check_report.txt` is not one). Re-dispatch the image if files are missing (or a one-side worker with the same brief limited to that side).
-4. Run the checks:
+   `crops.py` writes ~30 crops per image (full resolution, since 2026-12-06) named `<loc_id>_<img>_{L,R}_c{1..5}_s{1..3}.jpg` (L/R = printed left/right page, c = column, s = vertical segment) and `<loc_id>_<img>_crops.json` with each crop's full-resolution IIIF URL. A spread with no columns (map, title page, bank list in a different layout) gives fewer or no crops; `read_images.py` reads whatever crops there are. Record such an image in `--notes` (e.g. `image 301: no columns`).
+2. Read the crops (Sonnet single-shot, validator, Opus fix):
    ```bash
-   python3 scripts/dun/build_rows.py $W --edition <edition_date> --loc-id <loc_id> --state <state_hint>
+   python3 scripts/dun/read_images.py --task-dir $W --loc-id <loc_id> --edition <edition_date> --images <images>
    ```
-   Add `--towns-from-index` (step 4b sets the towns, so town-check errors become warnings and need no worker). Fix every other HARD ERROR by having a worker look at the crop again (see Working efficiently, item 8; same model and effort as the transcription workers). Never edit a rating just to make the check pass: if the print really shows an odd pair, keep it and add an `X|` note. Then rerun until the check is clean, or until every remaining error has an `X|` note.
+   It ends with one line such as `reader: sonnet-5.5 single-shot + opus fix | 60 crop files, 2810 firm lines | flagged 14, changed by Opus 14, ...`. Exit code 3 means a usage limit or an interrupted call: see "The reader" above.
+3. (Removed 2026-12-07: workers. Do not dispatch any.)
+4. Build the rows and run the checks:
+   ```bash
+   python3 scripts/dun/build_rows.py $W --edition <edition_date> --loc-id <loc_id> --state <state_hint> --towns-from-index
+   ```
+   Do not fix anything by hand. Remaining HARD ERRORS (rare after the validator) are reported to the owner: put their count in `--notes`, e.g. `2 hard errors left`.
 4b. Set the towns from the page (no model; about 2 minutes of CPU):
    ```bash
    python3 scripts/dun/town_index.py <loc_id> <first image - 1> <last image> --crops $W/crops --cache $W/ocr --out $W/town_index.csv
    python3 scripts/dun/assign_towns.py $W/rows.csv $W/town_index.csv --crops $W/crops --cache $W/ocr --replace --out $W/rows.csv
    ```
-   The image before the task gives the town carried in at the top. `town_index.py` finds every town and city heading in the Library of Congress OCR and in tesseract's reading of each column, checks they run in alphabetical order, and `assign_towns.py` gives each firm the last heading above it. The workers' towns stay in `town_worker`. If tesseract could not be installed, it warns and uses the LoC OCR only (95% of towns on the gold page instead of 100%): say `no tesseract` in `--notes`, and the owner reruns the index. Rerun 4b after any re-run of `build_rows.py`.
-5. Submit `rows.csv`, `check_report.txt` and all the `.txt` files. Don't submit any images.
+   The image before the task gives the town carried in at the top. `town_index.py` finds every town and city heading in the Library of Congress OCR and in tesseract's reading of each column, checks they run in alphabetical order, and `assign_towns.py` gives each firm the last heading above it. The reader's own towns stay in `town_worker`. If tesseract could not be installed, it warns and uses the LoC OCR only (95% of towns on the gold page instead of 100%): say `no tesseract` in `--notes`, and the owner reruns the index. Rerun 4b after any re-run of `build_rows.py`.
+5. Submit `rows.csv`, `check_report.txt`, `reader.json` and all the `.txt` files. Don't submit any images.
    ```bash
-   mkdir -p $W/out && cp $W/*_c?_s?.txt $W/rows.csv $W/check_report.txt $W/town_index.csv $W/out/
-   python3 scripts/queue.py done --who "<name>" --id <task_id> --results $W/out --items <rows> --notes "<problems>"
+   mkdir -p $W/out && cp $W/*_c?_s?.txt $W/rows.csv $W/check_report.txt $W/town_index.csv $W/reader.json $W/out/
+   python3 scripts/queue.py done --who "<name>" --id <task_id> --results $W/out --items <rows> --notes "reader: sonnet-5.5 single-shot + opus fix; <problems>"
    ```
 
 ## PROMPT (follow this for every crop)
@@ -137,16 +133,10 @@ Worker brief (dispatch with `model: "opus"`, `effort: "low"`; fill in the angle 
 
 ## Self-checks before submitting
 
-- `build_rows.py` reports 0 hard errors. It checks:
-  - every crop starts with `T|`;
-  - populations are numeric;
-  - capital codes are valid;
-  - each credit code is one the edition's key allows for that capital code (for example, `K 2` is impossible; `K 3` is allowed from 1912 on but not in 1910);
-  - no new town heading is left without a name (`T|?|...` without `cont` is an error);
-  - no firm names are empty.
-- No segment has fewer than 20 rows unless it really is short (the end of a page or a state, or a map). The report lists such segments; look at each one again.
-- Spot-check 10 random rows against the full-resolution crop and record the result in `--notes`, e.g. "spot-check 10/10" or "9/10, fixed".
-- Town count is plausible: the number of `T|` headings roughly matches the headings visible on the overview images.
+- `read_images.py` printed its summary line and wrote one `.txt` per crop (`ls $W/*_c?_s?.txt | wc -l`; `check_report.txt` is not one).
+- `build_rows.py` reports 0 hard errors, or the number left is in `--notes`. It checks that every crop starts with `T|`, populations are numeric, capital codes are valid, each credit code is one the edition's key allows for that capital code (for example, `K 2` is impossible; `K 3` is allowed from 1912 on but not in 1910), no new town heading is left without a name, and no firm name is empty.
+- The report lists segments with fewer than 20 rows. They are usually real (the end of a page or a state, a map); just give their count in `--notes`.
+- No manual spot check: the volunteer does not look at crops any more. The owner's `replicate_of` tasks measure agreement.
 
 ## Output schema (`rows.csv`, written by `build_rows.py`)
 
@@ -159,9 +149,6 @@ Worker brief (dispatch with `model: "opus"`, `effort: "low"`; fill in the angle 
 
 ## Expected effort
 
-These figures were measured on one page; the pilot will refine them.
-
-- **Per printed page:** about 700 lines, 15 crops, about 9.5k image tokens and about 10k output tokens.
-- **Per task, done the old way:** the first real task was done in one conversation, with every crop viewed in the main session. Its context grew to roughly half a million tokens, and that context is re-sent on every turn, so the billed total was many times larger.
-- **Per task, with workers (measured 2026-12-06):** one whole-image worker (30 full-resolution crops, Opus low) cost $2.14–2.16 at API list prices on three images: about 180k tokens written to the cache, 1.4M cache reads and 48k output. That is about $0.215 per column, against $0.24 for one worker per page side and $0.28 for one per column.
+- **Per printed page side:** about 700 lines and 15 crops.
+- **Cost at API list prices (measured 2026-12-07, `output/dun_sonnet_switch/README.md`):** Sonnet reading $0.30–0.54 per page side, plus $0.00–0.40 of Opus fixes (most sides under $0.05; a 1920 page whose credit-only ratings Sonnet put one field to the right needed $0.40). $0.50 per side on average over 7 sides, against $0.96–1.43 ($1.10 average) for the Opus workers on the same pages.
 - **Please measure it.** Note your usage meter (Settings → Usage, or `/usage`) before and after a task, and put both figures in `--notes`, e.g. `usage 12%→15% weekly`.
