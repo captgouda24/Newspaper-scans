@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:02:36.602790+00:00",
+ "generated": "2026-12-07T00:02:43.908236+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 2353874,
    "held": 0,
    "pilot": 0,
-   "claimed": 30,
+   "claimed": 29,
    "stale": 0,
-   "done": 49
+   "done": 50
   },
   "market_tables": {
    "ready": 10,
@@ -67,16 +67,16 @@
  },
  "local_markets": {
   "screen_total": 26723,
-  "screen_done": 7,
+  "screen_done": 8,
   "eras_total": 6265,
   "eras_open": 17,
   "eras_closed": 0,
   "issues_skipped": 0,
   "issues_total": 2353952,
   "issues_quarterly": 0,
-  "issues_done": 48,
-  "issues_with_local": 19,
-  "price_rows": 882,
+  "issues_done": 49,
+  "issues_with_local": 20,
+  "price_rows": 921,
   "papers_total": 3173,
   "papers_seen": 30,
   "papers_with_local": 17
@@ -135,7 +135,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -246,7 +246,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,20 +277,20 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
    "checked": "2026-12-06T23:59:24.777250+00:00",
    "calib": [],
-   "done": 10,
-   "items": 379,
-   "last": "2026-12-07T00:02:33.880808+00:00",
-   "open": 2,
+   "done": 11,
+   "items": 381,
+   "last": "2026-12-07T00:02:41.156652+00:00",
+   "open": 1,
    "by_type": {
     "market_local": {
-     "tasks": 3,
-     "items": 2
+     "tasks": 4,
+     "items": 4
     },
     "market_tables": {
      "tasks": 5,
@@ -301,11 +301,11 @@
      "items": 225
     }
    },
-   "done_24h": 10,
-   "done_7d": 10,
+   "done_24h": 11,
+   "done_7d": 11,
    "first": "2026-12-06T04:15:20.622409+00:00",
    "limits": {
-    "at": "2026-12-07T00:02:35.906135+00:00",
+    "at": "2026-12-07T00:02:43.157676+00:00",
     "five_hour": {
      "used_pct": 7.0,
      "resets_at": "2026-12-07T04:50:00+00:00"
@@ -326,7 +326,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -357,7 +357,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -441,7 +441,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -587,7 +587,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 26,
+    "issues_complete": 37,
     "market_reports": 69,
     "quotes": 763
    },
@@ -622,7 +622,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 88,
+    "issues_complete": 80,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1169,13 +1169,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn83035595_18701125e1",
-   "type": "market_local",
-   "who": "Tyler Brainard",
-   "claimed_at": "2026-12-06T23:59:35.898515+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84028490_18701021e1",
    "type": "market_local",
    "who": "Ame",
@@ -1282,6 +1275,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn83035595_18701125e1",
+   "type": "market_local",
+   "who": "Tyler Brainard",
+   "claimed_at": "2026-12-06T23:59:35.898515+00:00",
+   "done_at": "2026-12-07T00:02:41.156652+00:00",
+   "items": 2,
+   "tokens": 86124,
+   "usage": "",
+   "notes": "budget: 10 tasks; workers general-purpose (scan-worker type not loaded, session started before clone); opus medium"
+  },
   {
    "task_id": "ML_sn82015486_18710525e1",
    "type": "market_local",
@@ -1820,17 +1824,6 @@
    "tokens": 0,
    "usage": "",
    "notes": "test of market_local: 0 regions (only a satirical 'Market Report'), nothing to read"
-  },
-  {
-   "task_id": "M00230",
-   "type": "map_edges",
-   "who": "Benjamin Bjerkan-Wade",
-   "claimed_at": "2026-12-06T20:49:00.896916+00:00",
-   "done_at": "2026-12-06T21:11:13.865760+00:00",
-   "items": 1,
-   "tokens": 57206,
-   "usage": "",
-   "notes": "budget: one batch of 5; model claude-opus-5-5 default effort; general-purpose worker (scan-worker type not loaded in this session)"
   }
  ],
  "released": [
