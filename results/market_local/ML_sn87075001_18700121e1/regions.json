@@ -1,0 +1,71 @@
+{
+ "issue": "ML_sn87075001_18700121e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075001_18700121_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.578,
+    0.331,
+    0.716,
+    0.472
+   ],
+   "ocr_hint": "Tho produce, therefore, of nearly six\nacres of land is necessary to support n\nworking liorso fur one year; bnt half 1111\nacre of carrots, ut six hundred bushels",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.29,
+     0.333,
+     0.428,
+     0.468
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK.\nrr Cattm! Fair tn l'riuir (U no OUT no\nHHl,tVO , IIIV.1 I) 71\nHr-e Fair In I'rlmu 4 Ml la. C ft)\nvrrnN MhlillliiR 21\nfa litra Wi.lern 4 1",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
