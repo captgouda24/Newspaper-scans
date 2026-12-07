@@ -1,0 +1,20 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85032490_18861226e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "notes": "UNREAD: Lane 2 retried the required page 1 overview fetch. loc.gov issue lookup returned HTTP 503 Service Unavailable on retry 1; the fetch was interrupted while waiting in the shared loc.gov rate limiter. Existing notes recorded a prior lane 5 attempt with the same HTTP 503 and an earlier attempt with five failed retries. No images were prefetched, and all eight pages lack OCR because issue lookup failed. No pages were inspected. Issue remains unsubmitted; empty reports do not indicate an observed absence of markets."
+}
