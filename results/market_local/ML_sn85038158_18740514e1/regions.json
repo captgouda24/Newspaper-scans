@@ -1,0 +1,83 @@
+{
+ "issue": "ML_sn85038158_18740514e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18740514_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.429,
+    0.5,
+    0.548,
+    0.887
+   ],
+   "ocr_hint": "Barley, Fall 70a 75\nRye.... 70\nTimothy Seed, bushel a\nFlax Seed .. a 1 40\nFlour, cwt a 3 SO\nBuckwheat Flour, cwt a\nCorn Meal, bushel a 90\nPotatoes, \" ,. 0a 95\nS",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18740514_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.431,
+    0.478,
+    0.548,
+    0.614
+   ],
+   "ocr_hint": "Hillsboro Prices Current.\nCorrected Weekly by Scott A Roads, Wholesale\nand Retail Grocers and Produce Dealers.\nFor the Week ending Tuesday, May 11, 1874.\nBUYING",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.555,
+     0.431,
+     0.677,
+     0.803
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nBeeves 9 w 13\nHons Dressed , 7J 'J\nCotton r7jt\nFlock Superfine Western a 90 (S 6 io\nWheat No. 3 Chicago......... 1 5 1 56\nBte..... 1 07 1",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
