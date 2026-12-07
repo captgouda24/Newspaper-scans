@@ -10,7 +10,7 @@ Generated 2026-12-07 05:28 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 287794 | 0 | 0 | 65 | 0 | 644 |
+| market_local | 287794 | 0 | 0 | 64 | 0 | 645 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,15 +19,15 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Lea | 2026-12-07 04:08 |  | 16 | 37 | 482 | 0 min ago | 5% | 1% | 2026-12-12 05:00 | 2.4 h ago |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 19 | 108 | 1901 | 9 min ago | 8% | 18% | 2026-12-09 17:00 | 9 min ago |
-| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 11 | 79 | 1085 | 23 min ago |  | 8% | 2026-12-12 09:58 | 23 min ago |
+| Lea | 2026-12-07 04:08 |  | 15 | 38 | 482 | 0 min ago | 5% | 1% | 2026-12-12 05:00 | 2.4 h ago |
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 19 | 108 | 1901 | 10 min ago | 8% | 18% | 2026-12-09 17:00 | 10 min ago |
+| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 11 | 79 | 1085 | 24 min ago |  | 8% | 2026-12-12 09:58 | 24 min ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 16 | 30 | 230 | 37 min ago |  | 1% | 2026-12-14 02:01 | 37 min ago |
-| Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 105 min ago | 66% | 61% | 2026-12-08 19:00 | 105 min ago |
+| Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 106 min ago | 66% | 61% | 2026-12-08 19:00 | 106 min ago |
 | Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 115 min ago |  | 88% | 2026-12-11 14:00 | 3.8 h ago |
 | Claude (owner session, compact test) |  |  | 3 | 14 | 119 | 2.9 h ago |  |  |  |  |
 | AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 3.7 h ago | 77% | 24% | 2026-12-10 01:00 | 3.7 h ago |
-| Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 4.5 h ago |  |  |  |  |
+| Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 4.6 h ago |  |  |  |  |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 4.9 h ago |  | 86% | 2026-12-11 14:00 | 4.9 h ago |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 5.3 h ago | 18% | 18% | 2026-12-11 16:00 | 5.3 h ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 8.3 h ago |  |  |  |  |
@@ -78,12 +78,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85032814_18870825e1 | market_local | Alexander | 2026-12-07 05:18 | 11 min |
 | ML_sn85032037_18870528e1 | market_local | Alexander | 2026-12-07 05:18 | 11 min |
 | ML_sn87076843_18870414e1_R | market_local | Alexander | 2026-12-07 05:18 | 11 min |
-| ML_sn85038709_18870826e1 | market_local | Lea | 2026-12-07 05:03 | 25 min |
-| ML_sn83040340_18870826e1 | market_local | Lea | 2026-12-07 05:03 | 25 min |
-| ML_sn85049838_18870825e1 | market_local | Lea | 2026-12-07 05:03 | 25 min |
-| ML_sn84028296_18870825e1 | market_local | Lea | 2026-12-07 05:03 | 25 min |
-| ML_sn84029838_18781228e1 | market_local | Lea | 2026-12-07 05:03 | 25 min |
-| ML_sn2006060001_18821110e1_R | market_local | Lea | 2026-12-07 05:03 | 25 min |
+| ML_sn85038709_18870826e1 | market_local | Lea | 2026-12-07 05:03 | 26 min |
+| ML_sn83040340_18870826e1 | market_local | Lea | 2026-12-07 05:03 | 26 min |
+| ML_sn84028296_18870825e1 | market_local | Lea | 2026-12-07 05:03 | 26 min |
+| ML_sn84029838_18781228e1 | market_local | Lea | 2026-12-07 05:03 | 26 min |
+| ML_sn2006060001_18821110e1_R | market_local | Lea | 2026-12-07 05:03 | 26 min |
 | ML_sn96076998_18870825e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 33 min |
 | ML_sn87058308_18870825e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 33 min |
 | ML_sn85038161_18870825e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 33 min |
@@ -132,12 +131,13 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 24.8 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 24.8 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 24.8 h |
-| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 24.8 h |
+| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 24.9 h |
 
 ## Recently finished (latest 25)
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn85049838_18870825e1 | market_local | Lea | 2026-12-07 05:28 | 26 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
 | ML_sn2006060001_18870526e1 | market_local | Lea | 2026-12-07 05:28 | 25 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
 | ML_sn84020107_18870428e1_R | market_local | Lea | 2026-12-07 05:28 | 25 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
 | ML_sn84030037_18871026e1 | market_local | Lea | 2026-12-07 05:28 | 25 min |  | 0 regions: nothing to read (feeder); lanes.py claude x16 |
@@ -162,7 +162,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn98066392_18861231e1 | market_local | Lea | 2026-12-07 05:03 | 28 min |  | 0 regions: nothing to read (feeder); lanes.py claude x16 |
 | ML_sn84030031_18861230e1 | market_local | Lea | 2026-12-07 05:03 | 28 min |  | 0 regions: nothing to read (feeder); lanes.py claude x16 |
 | ML_sn87076916_18861129e1 | market_local | Lea | 2026-12-07 05:03 | 28 min |  | 0 regions: nothing to read (feeder); lanes.py claude x16 |
-| ML_sn88078580_18741128e1_R | market_local | Alexander | 2026-12-07 05:02 | 5 min |  | 1 regions; reader 0 min; width 2; feeder |
 
 ## Recently released (latest 10)
 
