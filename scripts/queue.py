@@ -1296,17 +1296,33 @@ def cmd_done_many(a):
 
 
 def cmd_release(a):
+    """Release one or more of your claims in one commit. An id that is no longer claimed by you (finished, or already
+    released) is skipped with a note, so a release can always be retried safely."""
     ensure_worktree()
-    own_claim(a.id, a.who)
-    (WT / "claims" / f"{a.id}.json").unlink()
-    if (WT / "wip" / a.id).exists():
-        shutil.rmtree(WT / "wip" / a.id)
-    (WT / "released").mkdir(exist_ok=True)
-    with open(WT / "released" / "log.csv", "a", newline="") as fh:
-        csv.writer(fh).writerow([now().isoformat(), a.id, a.who, a.notes or ""])
+    done_ids, skipped = [], []
+    for tid in a.id:
+        c = read_json(WT / "claims" / f"{tid}.json")
+        if not c or slug(c["who"]) != slug(a.who):
+            skipped.append(f"{tid} ({'not claimed' if not c else 'claimed by ' + c['who']})")
+            continue
+        (WT / "claims" / f"{tid}.json").unlink()
+        if (WT / "wip" / tid).exists():
+            shutil.rmtree(WT / "wip" / tid)
+        (WT / "released").mkdir(exist_ok=True)
+        with open(WT / "released" / "log.csv", "a", newline="") as fh:
+            csv.writer(fh).writerow([now().isoformat(), tid, a.who, a.notes or ""])
+        done_ids.append(tid)
+    for x in skipped:
+        print(f"SKIPPED {x}: nothing to release.")
+    if not done_ids:
+        if len(a.id) == 1 and skipped:
+            sys.exit(f"Nothing released: {skipped[0]}.")
+        return
     write_status()
-    if push_change(["claims", "released", "wip", "STATUS.md", "status.json", "progress.json"], f"queue: {a.who} releases {a.id}"):
-        print(f"RELEASED {a.id}; it is open for others again.")
+    what = done_ids[0] if len(done_ids) == 1 else f"{len(done_ids)} issues"
+    if push_change(["claims", "released", "wip", "STATUS.md", "status.json", "progress.json"], f"queue: {a.who} releases {what}"):
+        for tid in done_ids:
+            print(f"RELEASED {tid}; it is open for others again.")
     else:
         sys.exit("Release push failed; retry in a minute.")
 
@@ -1390,8 +1406,11 @@ if __name__ == "__main__":
                            help="claim this many tasks at once (prints {\"tasks\": [...]}) so they can be worked in parallel")
             q.add_argument("--unattended", action="store_true",
                            help="scheduled run: resume your own unfinished claim first; stop (exit 6) if another session of yours is active")
-        if name in ("done", "release"):
+        if name == "done":
             q.add_argument("--id", required=True)
+            q.add_argument("--notes", default="")
+        if name == "release":
+            q.add_argument("--id", required=True, nargs="+", help="one or more task ids (released in one commit)")
             q.add_argument("--notes", default="")
         if name == "checkpoint":
             q.add_argument("--id", required=True)

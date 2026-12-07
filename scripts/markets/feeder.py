@@ -100,6 +100,20 @@ def q(*args, timeout=600):
                           text=True, timeout=timeout)
 
 
+def release_many(who, items, notes, tries=6):
+    """Release claims in one queue commit, retrying on push contention. Returns the items still not released."""
+    ids = [it["task_id"] for it in items]
+    for n in range(tries):
+        r = q("release", "--who", who, "--id", *ids, "--notes", notes)
+        if r.returncode == 0:
+            return []
+        time.sleep(min(120, 15 * (n + 1)))
+    return items
+
+
+NO_WORK_GRACE = 900   # the queue can run dry for a while (push contention, decades opening): stop only after 15 min of it
+
+
 def meter():
     import importlib.util
     spec = importlib.util.spec_from_file_location("queue_mod", ROOT / "scripts/queue.py")
@@ -219,6 +233,7 @@ def cmd_run(a):
     log(d, f"feeder started: budget {a.budget}; {s.get('pace_note')}")
     last_pace = time.time()
     pre_times = []
+    no_work_since = None
     while True:
         s = load(d)
         if (d / "STOP").exists():
@@ -232,12 +247,22 @@ def cmd_run(a):
             last_pace = time.time()
             log(d, s["pace_note"])
         if s["stopping"]:
-            if s["ready"]:
-                for it in s["ready"]:
-                    q("release", "--who", a.who, "--id", it["task_id"], "--notes", "feeder stopped before reading")
-                log(d, f"released {len(s['ready'])} unread flagged issues")
-                with locked(d):
-                    s = load(d); s["ready"] = []; s["stopping"] = True; save(d, s)
+            # take the unread issues out of `ready` under the lock first, so `next` cannot hand one of them to a reader
+            # while it is being released (that released issues readers were working on, which were then read twice)
+            with locked(d):
+                s = load(d)
+                items = s.get("unreleased", []) + s["ready"]
+                s["ready"], s["unreleased"], s["stopping"] = [], [], True
+                save(d, s)
+            if items:
+                left = release_many(a.who, items, "feeder stopped before reading")
+                log(d, f"released {len(items) - len(left)} unread flagged issues" +
+                       (f"; {len(left)} failed, retrying" if left else ""))
+                if left:
+                    with locked(d):
+                        s = load(d); s["unreleased"] = left; save(d, s)
+                    time.sleep(60)
+                    continue
             if not s["handed"]:
                 log(d, "all readers finished: feeder done")
                 with locked(d):
@@ -254,10 +279,16 @@ def cmd_run(a):
             time.sleep(30)
             continue
         if not got:
-            log(d, "no market_local work open: stopping")
+            no_work_since = no_work_since or time.time()
+            if time.time() - no_work_since < NO_WORK_GRACE:
+                log(d, "no market_local work open right now: waiting (readers keep going)")
+                time.sleep(60)
+                continue
+            log(d, f"no market_local work open for {NO_WORK_GRACE // 60} minutes: stopping")
             with locked(d):
                 s = load(d); s["stopping"] = True; save(d, s)
             continue
+        no_work_since = None
 
 
 
@@ -565,11 +596,11 @@ def cmd_stop(a):
     s = load(d)
     if s and s.get("solo"):
         items = s["ready"] + list(s["handed"].values())
-        for it in items:
-            q("release", "--who", a.who, "--id", it["task_id"], "--notes", "solo session stopped before reading")
+        left = release_many(a.who, items, "solo session stopped before reading") if items else []
         s["ready"], s["handed"], s["done"] = [], {}, True
         save(d, s)
-        print(f"STOPPED: released {len(items)} unread issues.")
+        print(f"STOPPED: released {len(items) - len(left)} unread issues." +
+              (f" NOT released (run this again): {' '.join(it['task_id'] for it in left)}" if left else ""))
         return
     (d / "STOP").write_text(now().isoformat())
     print("STOP requested: the feeder stops claiming, releases unread issues, and exits when running readers are finished.")
