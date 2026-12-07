@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn86061214_18991228e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 9,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 10,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 11,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 12,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86061214_18991228_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.685,
+    0.389,
+    0.83,
+    0.504
+   ],
+   "ocr_hint": "Oats 17(a)20\nBye\nCorn 25fti27\nTimothy seed, per bushel... 75(5)80\nHay .'....7.C0ffi8.0\nHay, baled 7.00(55)8.0\nOats straw ... 3,00(5)3.50",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "box": [
+     0.691,
+     0.036,
+     0.829,
+     0.343
+    ],
+    "ocr_hint": "Chicago Poultry Market.\nChicago, Dec. 28.\u2014Poultry, firm\n0hlcai\u00a3O frodiice tlurlcat.\nChicago, Dec. 28.\u2014Wheat, Dec. 65%\nCorn, Dec. 30% Slav 32%(\u00ae32%.\nOats, Dec. 2",
+    "distant_cities": [
+     "chicago",
+     "new york"
+    ]
+   }
+  ]
+ }
+}
