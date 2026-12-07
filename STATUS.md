@@ -10,7 +10,7 @@ Generated 2026-12-07 01:18 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046160 | 0 | 0 | 63 | 0 | 155 |
+| market_local | 2046160 | 0 | 0 | 62 | 0 | 156 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,11 +19,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| AJAYDAS DEVADAS | 2026-12-07 01:13 |  | 11 | 9 | 206 | 0 min ago | 22% | 16% | 2026-12-10 01:00 | 0 min ago |
+| AJAYDAS DEVADAS | 2026-12-07 01:13 |  | 10 | 10 | 206 | 0 min ago | 23% | 16% | 2026-12-10 01:00 | 0 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 10 | 21 | 4954 | 0 min ago |  | 86% | 2026-12-11 14:00 | 104 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 27 | 33 | 735 | 1 min ago | 7% | 14% | 2026-12-09 17:00 | 1 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 4 | 6 | 128 | 6 min ago |  |  |  |  |
-| Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 22 min ago |  |  |  |  |
+| Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 23 min ago |  |  |  |  |
 | Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 11 | 90 | 25821 | 25 min ago | 41% | 58% | 2026-12-08 19:00 | 25 min ago |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 44 min ago |  | 86% | 2026-12-11 14:00 | 44 min ago |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 68 min ago | 18% | 18% | 2026-12-11 16:00 | 68 min ago |
@@ -80,19 +80,18 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85034457_18730828e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:16 | 2 min |
 | ML_sn84028821_18730828e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:16 | 2 min |
 | ML_sn85032573_18730529e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:16 | 2 min |
-| ML_sn82015484_18730529e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:16 | 2 min |
 | ML_sn85034457_18721128e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:16 | 2 min |
 | ML_sn85026241_18720521e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:16 | 2 min |
-| ML_sn84027186_18730530e1 | market_local | Alexander | 2026-12-07 01:15 | 2 min |
-| ML_sn92056106_18721128e1 | market_local | Alexander | 2026-12-07 01:15 | 2 min |
-| ML_sn84028821_18721128e1 | market_local | Alexander | 2026-12-07 01:15 | 2 min |
-| ML_sn83025167_18720531e1 | market_local | Alexander | 2026-12-07 01:15 | 2 min |
-| ML_sn84027183_18720321e1 | market_local | Alexander | 2026-12-07 01:15 | 2 min |
-| ML_sn85038238_18711228e1 | market_local | Alexander | 2026-12-07 01:15 | 2 min |
-| ML_sn84027352_18711228e1 | market_local | Alexander | 2026-12-07 01:15 | 2 min |
-| ML_sn83035174_18711227e1 | market_local | Alexander | 2026-12-07 01:15 | 2 min |
-| ML_sn84024207_18700630e1 | market_local | Alexander | 2026-12-07 01:15 | 2 min |
-| ML_sn86079037_18711227e1 | market_local | Alexander | 2026-12-07 01:15 | 2 min |
+| ML_sn84027186_18730530e1 | market_local | Alexander | 2026-12-07 01:15 | 3 min |
+| ML_sn92056106_18721128e1 | market_local | Alexander | 2026-12-07 01:15 | 3 min |
+| ML_sn84028821_18721128e1 | market_local | Alexander | 2026-12-07 01:15 | 3 min |
+| ML_sn83025167_18720531e1 | market_local | Alexander | 2026-12-07 01:15 | 3 min |
+| ML_sn84027183_18720321e1 | market_local | Alexander | 2026-12-07 01:15 | 3 min |
+| ML_sn85038238_18711228e1 | market_local | Alexander | 2026-12-07 01:15 | 3 min |
+| ML_sn84027352_18711228e1 | market_local | Alexander | 2026-12-07 01:15 | 3 min |
+| ML_sn83035174_18711227e1 | market_local | Alexander | 2026-12-07 01:15 | 3 min |
+| ML_sn84024207_18700630e1 | market_local | Alexander | 2026-12-07 01:15 | 3 min |
+| ML_sn86079037_18711227e1 | market_local | Alexander | 2026-12-07 01:15 | 3 min |
 | ML_sn84027352_18721121e1 | market_local | Alexander | 2026-12-07 01:14 | 4 min |
 | ML_sn84028385_18721127e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:14 | 4 min |
 | ML_sn85038115_18720528e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:14 | 4 min |
@@ -133,6 +132,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn82015484_18730529e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:18 | 2 min |  | 1 regions; reader 2 min; width 8; feeder; budget: this 5-hour window (meter 7% at start); general-purpose worker (scan-worker type unavai... |
 | ML_sn84028194_18720831e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:18 | 4 min |  | 4 regions; reader 2 min; width 8; feeder; budget: this 5-hour window (meter 7% at start); general-purpose worker (scan-worker type unavai... |
 | ML_sn85038222_18711230e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:17 | 3 min |  | 2 regions; reader 2 min; width 8; feeder; budget: this 5-hour window (meter 7% at start); general-purpose worker (scan-worker type unavai... |
 | ML_sn91069200_18730530e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:17 | 1 min |  | 0 regions: nothing to read (feeder) |
@@ -157,7 +157,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027691_18720530e1 | market_local | Alexander | 2026-12-07 01:10 | 2 min |  | 0 regions: nothing to read (feeder); budget: as much as I can spare (window + hourly scheduled runs); session model Opus 5.5; workers opu... |
 | ML_sn84027398_18711221e1 | market_local | Alexander | 2026-12-07 01:10 | 2 min |  | 0 regions: nothing to read (feeder); budget: as much as I can spare (window + hourly scheduled runs); session model Opus 5.5; workers opu... |
 | ML_sn85033781_18711107e1 | market_local | Alexander | 2026-12-07 01:09 | 3 min |  | 1 regions; reader 2 min; width 8; feeder; budget: as much as I can spare (window + hourly scheduled runs); session model Opus 5.5; worker... |
-| ML_sn84020109_18720530e1 | market_local | Alexander | 2026-12-07 01:09 | 1 min |  | 1 regions; reader 1 min; width 8; feeder; budget: as much as I can spare (window + hourly scheduled runs); session model Opus 5.5; worker... |
 
 ## Recently released (latest 10)
 
