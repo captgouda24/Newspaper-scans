@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:08:53.446633+00:00",
+ "generated": "2026-12-07T00:09:00.705987+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 2353881,
    "held": 0,
    "pilot": 0,
-   "claimed": 7,
+   "claimed": 6,
    "stale": 0,
-   "done": 65
+   "done": 66
   },
   "market_tables": {
    "ready": 10,
@@ -74,9 +74,9 @@
   "issues_skipped": 0,
   "issues_total": 2353952,
   "issues_quarterly": 0,
-  "issues_done": 64,
-  "issues_with_local": 30,
-  "price_rows": 1293,
+  "issues_done": 65,
+  "issues_with_local": 31,
+  "price_rows": 1369,
   "papers_total": 3173,
   "papers_seen": 30,
   "papers_with_local": 18
@@ -246,7 +246,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -326,7 +326,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -365,14 +365,14 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 59,
-   "items": 25528,
-   "last": "2026-12-07T00:08:50.715305+00:00",
-   "open": 2,
+   "done": 60,
+   "items": 25604,
+   "last": "2026-12-07T00:08:57.987552+00:00",
+   "open": 1,
    "by_type": {
     "market_local": {
-     "tasks": 41,
-     "items": 1017
+     "tasks": 42,
+     "items": 1093
     },
     "dun_refbook_pages": {
      "tasks": 8,
@@ -383,11 +383,11 @@
      "items": 399
     }
    },
-   "done_24h": 57,
-   "done_7d": 59,
+   "done_24h": 58,
+   "done_7d": 60,
    "first": "2026-12-05T21:42:58.801741+00:00",
    "limits": {
-    "at": "2026-12-07T00:08:52.757960+00:00",
+    "at": "2026-12-07T00:09:00.064859+00:00",
     "five_hour": {
      "used_pct": 17.0,
      "resets_at": "2026-12-07T04:50:00+00:00"
@@ -587,7 +587,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 38,
+    "issues_complete": 32,
     "market_reports": 69,
     "quotes": 763
    },
@@ -622,7 +622,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 83,
+    "issues_complete": 94,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1078,13 +1078,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84028385_18700713e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T23:55:30.077573+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84027352_18700825e1",
    "type": "market_local",
    "who": "Tyler Brainard",
@@ -1121,6 +1114,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn84028385_18700713e1",
+   "type": "market_local",
+   "who": "Ame",
+   "claimed_at": "2026-12-06T23:55:30.077573+00:00",
+   "done_at": "2026-12-07T00:08:57.987552+00:00",
+   "items": 76,
+   "tokens": 31998,
+   "usage": "53% \u2192 55%",
+   "notes": "model Opus 5.5; budget: until queue empty/stop/usage low; 3 regions; 3 local (Warren wholesale, Warren retail, Bloomfield O.); 5 distant; as printed: Bloomfield bare 6,50. under FISH (no commodity), Warren wood $3,00@350; usage 53%->55% (batch of 16 read issues)"
+  },
   {
    "task_id": "ML_sn85038229_18700715e1",
    "type": "market_local",
@@ -1659,17 +1663,6 @@
    "tokens": 24442,
    "usage": "",
    "notes": "3 regions; reader 2 min; width 8; feeder; owner live test of feeder"
-  },
-  {
-   "task_id": "ML_sn83035083_18700113e1",
-   "type": "market_local",
-   "who": "Claude (owner session)",
-   "claimed_at": "2026-12-06T23:27:56.822441+00:00",
-   "done_at": "2026-12-06T23:31:44.316151+00:00",
-   "items": 24,
-   "tokens": 24022,
-   "usage": "",
-   "notes": "2 regions; reader 2 min; width 8; feeder; owner live test of feeder"
   }
  ],
  "released": [
