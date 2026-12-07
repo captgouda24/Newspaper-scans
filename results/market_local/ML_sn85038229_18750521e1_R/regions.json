@@ -1,0 +1,84 @@
+{
+ "issue": "ML_sn85038229_18750521e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038229_18750521_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.799,
+    0.177,
+    0.981,
+    0.366
+   ],
+   "ocr_hint": "ately as farmers are busily engaged get getting -\nwhent is not looking near so well as last.\nyear. W heat 81-21. oats G5, corn 70 to\n72o, eggs lie, butter 18 to",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "box": [
+     0.296,
+     0.59,
+     0.446,
+     0.887
+    ],
+    "ocr_hint": "Wheat $1.281.33. -\nCorn 7576c\nOats 68j70c.\nCLEVELAND, May 19.\nWheat No. 1 Red $1.33; No. 2 81.28\nOats Ko. 1 State 70o.\nCorn Mixed shelled 78c; ear 7475o.\nLIVE S",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
