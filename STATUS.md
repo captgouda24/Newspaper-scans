@@ -10,7 +10,7 @@ Generated 2026-12-07 00:38 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046280 | 0 | 0 | 2 | 0 | 81 |
+| market_local | 2046280 | 0 | 0 | 1 | 0 | 82 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,8 +19,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-07 00:30 | dun_refbook_pages: pass | 2 | 69 | 25645 | 0 min ago | 29% | 56% | 2026-12-08 19:00 | 0 min ago |
-| Solo Test (Claude) |  |  | 0 | 1 | 0 | 4 min ago |  | 86% | 2026-12-11 14:00 | 4 min ago |
+| Ame | 2026-12-07 00:30 | dun_refbook_pages: pass | 1 | 70 | 25646 | 0 min ago | 29% | 56% | 2026-12-08 19:00 | 0 min ago |
+| Solo Test (Claude) |  |  | 0 | 1 | 0 | 5 min ago |  | 86% | 2026-12-11 14:00 | 5 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:28 |  | 0 | 0 | 0 | 10 min ago |  |  |  |  |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 28 min ago | 18% | 18% | 2026-12-11 16:00 | 28 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 65 min ago |  | 86% | 2026-12-11 14:00 | 65 min ago |
@@ -53,7 +53,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn87075001_18700812e1 | market_local | Ame | 2026-12-07 00:36 | 2 min |
 | ML_sn85038238_18701104e1 | market_local | Ame | 2026-12-07 00:36 | 2 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.5 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.5 h |
@@ -70,6 +69,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn87075001_18700812e1 | market_local | Ame | 2026-12-07 00:38 | 2 min | 55% → 55% | usage 55%->55% (weekly); 1 local reports, 33 local price rows, 1 distant reports. Opus, scan-worker. |
 | ML_sn85026309_18701130e1 | market_local | Ame | 2026-12-07 00:38 | 2 min | 55% → 55% | usage 55%->55% (weekly); 3 lines with no printed price left out (noted in report); 1 local reports, 54 local price rows, 0 distant report... |
 | ML_sn85038222_18700414e1 | market_local | Ame | 2026-12-07 00:38 | 2 min | 55% → 55% | usage 55%->55% (weekly); 1 local reports, 30 local price rows, 0 distant reports. Opus, scan-worker. |
 | ML_sn87075001_18700715e1 | market_local | Ame | 2026-12-07 00:38 | 2 min | 55% → 55% | usage 55%->55% (weekly); flagged region p3 'Country Produce' is a store ad; 0 local reports, 0 local price rows, 0 distant reports. Opus,... |
@@ -94,7 +94,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83035595_18700826e1 | market_local | Ame | 2026-12-07 00:08 | 13 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 2 local; 2 distant (Cincinnati, NY live stock); 2 lines with no prin... |
 | ML_sn82015486_18701124e1 | market_local | Ame | 2026-12-07 00:07 | 12 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; MARKETS table: White Cloud local, St. Joseph Mo. (~40 mi) recorded l... |
 | ML_sn84028490_18701021e1 | market_local | Ame | 2026-12-07 00:07 | 12 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local (Canton MARKETS); 6 distant; prints kept as-is: Volasses, Dr... |
-| ML_sn83035595_18701230e1 | market_local | Ame | 2026-12-07 00:07 | 12 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local (p3, no heading, taken as Delaware); usage 53%->55% (batch o... |
 
 ## Recently released (latest 10)
 
