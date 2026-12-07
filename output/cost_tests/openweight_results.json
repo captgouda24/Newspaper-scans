@@ -1,0 +1,2611 @@
+{
+ "spent_total": 1.1604,
+ "models": {
+  "google/gemma-4-31b-it": {
+   "provider_pinned": "open-inference/bf16",
+   "local": {
+    "n": 3,
+    "complete": false,
+    "totals": {
+     "strict_invalid": 0,
+     "repaired_invalid": 0,
+     "ref_rows": 96,
+     "cost": 0.00082806,
+     "in_tokens": 4697,
+     "out_tokens": 1054,
+     "strict_matched": 0,
+     "strict_differs": 13,
+     "strict_missed": 83,
+     "strict_extra": 39,
+     "strict_joined_matched": 0,
+     "strict_local_reports": 4,
+     "strict_distant_reports": 0,
+     "repaired_matched": 0,
+     "repaired_differs": 13,
+     "repaired_missed": 83,
+     "repaired_extra": 39,
+     "repaired_joined_matched": 0,
+     "repaired_local_reports": 4,
+     "repaired_distant_reports": 0,
+     "n": 3,
+     "failed": 0,
+     "invalid": 0
+    },
+    "cost_per_item": 0.00028,
+    "providers": {
+     "OpenInference": 3
+    },
+    "items": [
+     {
+      "id": "ML_sn82015486_18700113e1",
+      "ref_rows": 40,
+      "ok": true,
+      "cost": 0.00021746,
+      "provider": "OpenInference",
+      "in_tokens": 1209,
+      "out_tokens": 284,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 2,
+       "missed": 38,
+       "extra": 12,
+       "joined_matched": 0,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 2,
+       "missed": 38,
+       "extra": 12,
+       "joined_matched": 0,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn83035174_18700413e1",
+      "ref_rows": 26,
+      "ok": true,
+      "cost": 0.00036986,
+      "provider": "OpenInference",
+      "in_tokens": 1934,
+      "out_tokens": 519,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 7,
+       "missed": 19,
+       "extra": 18,
+       "joined_matched": 0,
+       "local_reports": 2,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 7,
+       "missed": 19,
+       "extra": 18,
+       "joined_matched": 0,
+       "local_reports": 2,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn85038121_18700120e1",
+      "ref_rows": 30,
+      "ok": true,
+      "cost": 0.00024074,
+      "provider": "OpenInference",
+      "in_tokens": 1554,
+      "out_tokens": 251,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 4,
+       "missed": 26,
+       "extra": 9,
+       "joined_matched": 0,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 4,
+       "missed": 26,
+       "extra": 9,
+       "joined_matched": 0,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     }
+    ]
+   }
+  },
+  "google/gemma-4-31b-it@crusoe": {
+   "provider_pinned": "crusoe",
+   "local": {
+    "n": 3,
+    "complete": false,
+    "totals": {
+     "strict_invalid": 0,
+     "repaired_invalid": 0,
+     "ref_rows": 96,
+     "cost": 0.0015891,
+     "in_tokens": 4685,
+     "out_tokens": 2333,
+     "strict_matched": 35,
+     "strict_differs": 6,
+     "strict_missed": 55,
+     "strict_extra": 57,
+     "strict_joined_matched": 39,
+     "strict_local_reports": 4,
+     "strict_distant_reports": 5,
+     "repaired_matched": 35,
+     "repaired_differs": 6,
+     "repaired_missed": 55,
+     "repaired_extra": 57,
+     "repaired_joined_matched": 39,
+     "repaired_local_reports": 4,
+     "repaired_distant_reports": 5,
+     "n": 3,
+     "failed": 0,
+     "invalid": 0
+    },
+    "cost_per_item": 0.00053,
+    "providers": {
+     "Crusoe": 3
+    },
+    "items": [
+     {
+      "id": "ML_sn82015486_18700113e1",
+      "ref_rows": 40,
+      "ok": true,
+      "cost": 0.00051978,
+      "provider": "Crusoe",
+      "in_tokens": 1207,
+      "out_tokens": 877,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 29,
+       "differs": 3,
+       "missed": 8,
+       "extra": 10,
+       "joined_matched": 33,
+       "local_reports": 2,
+       "distant_reports": 1
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 29,
+       "differs": 3,
+       "missed": 8,
+       "extra": 10,
+       "joined_matched": 33,
+       "local_reports": 2,
+       "distant_reports": 1
+      }
+     },
+     {
+      "id": "ML_sn83035174_18700413e1",
+      "ref_rows": 26,
+      "ok": true,
+      "cost": 0.00050512,
+      "provider": "Crusoe",
+      "in_tokens": 1928,
+      "out_tokens": 588,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 26,
+       "extra": 26,
+       "joined_matched": 0,
+       "local_reports": 1,
+       "distant_reports": 4
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 26,
+       "extra": 26,
+       "joined_matched": 0,
+       "local_reports": 1,
+       "distant_reports": 4
+      }
+     },
+     {
+      "id": "ML_sn85038121_18700120e1",
+      "ref_rows": 30,
+      "ok": true,
+      "cost": 0.0005642,
+      "provider": "Crusoe",
+      "in_tokens": 1550,
+      "out_tokens": 868,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 6,
+       "differs": 3,
+       "missed": 21,
+       "extra": 21,
+       "joined_matched": 6,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 6,
+       "differs": 3,
+       "missed": 21,
+       "extra": 21,
+       "joined_matched": 6,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     }
+    ]
+   }
+  },
+  "meta-llama/llama-4-maverick": {
+   "provider_pinned": "parasail/fp8",
+   "local": {
+    "n": 3,
+    "complete": false,
+    "totals": {
+     "strict_invalid": 2,
+     "repaired_invalid": 0,
+     "ref_rows": 96,
+     "cost": 0.00683953,
+     "in_tokens": 15815,
+     "out_tokens": 1431,
+     "strict_matched": 10,
+     "strict_differs": 15,
+     "strict_missed": 71,
+     "strict_extra": 1,
+     "strict_joined_matched": 10,
+     "strict_local_reports": 3,
+     "strict_distant_reports": 1,
+     "repaired_matched": 10,
+     "repaired_differs": 31,
+     "repaired_missed": 55,
+     "repaired_extra": 9,
+     "repaired_joined_matched": 10,
+     "repaired_local_reports": 2,
+     "repaired_distant_reports": 1,
+     "n": 3,
+     "failed": 0,
+     "invalid": 0
+    },
+    "cost_per_item": 0.00228,
+    "providers": {
+     "Parasail": 3
+    },
+    "items": [
+     {
+      "id": "ML_sn82015486_18700113e1",
+      "ref_rows": 40,
+      "ok": true,
+      "cost": 0.0014891,
+      "provider": "Parasail",
+      "in_tokens": 3166,
+      "out_tokens": 381,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": "validator: ce_text are required\nreport 1 row 20: commodity_text and price_text are required\nreport 1 row 21: commodity_text and price_text are required\nreport 1 row 22: commodity_text and price_text are required",
+       "matched": 0,
+       "differs": 0,
+       "missed": 40,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 40,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 0,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn83035174_18700413e1",
+      "ref_rows": 26,
+      "ok": true,
+      "cost": 0.0031464,
+      "provider": "Parasail",
+      "in_tokens": 7524,
+      "out_tokens": 513,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 10,
+       "differs": 15,
+       "missed": 1,
+       "extra": 1,
+       "joined_matched": 10,
+       "local_reports": 1,
+       "distant_reports": 1
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 10,
+       "differs": 15,
+       "missed": 1,
+       "extra": 1,
+       "joined_matched": 10,
+       "local_reports": 1,
+       "distant_reports": 1
+      }
+     },
+     {
+      "id": "ML_sn85038121_18700120e1",
+      "ref_rows": 30,
+      "ok": true,
+      "cost": 0.00220403,
+      "provider": "Parasail",
+      "in_tokens": 5125,
+      "out_tokens": 537,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": "validator: ce_text are required\nreport 1 row 26: commodity_text and price_text are required\nreport 1 row 27: commodity_text and price_text are required\nreport 1 row 28: commodity_text and price_text are required",
+       "matched": 0,
+       "differs": 0,
+       "missed": 30,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 16,
+       "missed": 14,
+       "extra": 8,
+       "joined_matched": 0,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     }
+    ]
+   }
+  },
+  "mistralai/mistral-large-2512": {
+   "provider_pinned": "mistral",
+   "local": {
+    "n": 4,
+    "complete": false,
+    "totals": {
+     "strict_invalid": 1,
+     "repaired_invalid": 0,
+     "ref_rows": 96,
+     "cost": 0.013383,
+     "in_tokens": 17085,
+     "out_tokens": 3227,
+     "strict_matched": 52,
+     "strict_differs": 8,
+     "strict_missed": 36,
+     "strict_extra": 35,
+     "strict_joined_matched": 78,
+     "strict_local_reports": 5,
+     "strict_distant_reports": 4,
+     "repaired_matched": 73,
+     "repaired_differs": 9,
+     "repaired_missed": 14,
+     "repaired_extra": 38,
+     "repaired_joined_matched": 76,
+     "repaired_local_reports": 5,
+     "repaired_distant_reports": 4,
+     "n": 4,
+     "failed": 0,
+     "invalid": 0
+    },
+    "cost_per_item": 0.00335,
+    "providers": {
+     "Mistral": 4
+    },
+    "items": [
+     {
+      "id": "ML_sn82015486_18700113e1",
+      "ref_rows": 40,
+      "ok": true,
+      "cost": 0.003409,
+      "provider": "Mistral",
+      "in_tokens": 2345,
+      "out_tokens": 1491,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 33,
+       "differs": 3,
+       "missed": 4,
+       "extra": 27,
+       "joined_matched": 35,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 32,
+       "differs": 3,
+       "missed": 5,
+       "extra": 28,
+       "joined_matched": 34,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn83035174_18700413e1",
+      "ref_rows": 26,
+      "ok": true,
+      "cost": 0.003656,
+      "provider": "Mistral",
+      "in_tokens": 5188,
+      "out_tokens": 708,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": "validator: report 1 row 21: commodity_text and price_text are required",
+       "matched": 0,
+       "differs": 0,
+       "missed": 26,
+       "extra": 0,
+       "joined_matched": 23,
+       "local_reports": 1,
+       "distant_reports": 4
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 22,
+       "differs": 1,
+       "missed": 3,
+       "extra": 2,
+       "joined_matched": 22,
+       "local_reports": 1,
+       "distant_reports": 4
+      }
+     },
+     {
+      "id": "ML_sn84024207_18700526e1",
+      "ref_rows": 0,
+      "ok": true,
+      "cost": 0.003177,
+      "provider": "Mistral",
+      "in_tokens": 5625,
+      "out_tokens": 243,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 3,
+       "joined_matched": 0,
+       "local_reports": 2,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 3,
+       "joined_matched": 0,
+       "local_reports": 2,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn85038121_18700120e1",
+      "ref_rows": 30,
+      "ok": true,
+      "cost": 0.003141,
+      "provider": "Mistral",
+      "in_tokens": 3927,
+      "out_tokens": 785,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 19,
+       "differs": 5,
+       "missed": 6,
+       "extra": 5,
+       "joined_matched": 20,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 19,
+       "differs": 5,
+       "missed": 6,
+       "extra": 5,
+       "joined_matched": 20,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     }
+    ]
+   }
+  },
+  "moonshotai/kimi-k3": {
+   "provider_pinned": "moonshotai",
+   "local": {
+    "n": 3,
+    "complete": false,
+    "totals": {
+     "strict_invalid": 0,
+     "repaired_invalid": 0,
+     "ref_rows": 96,
+     "cost": 0.6717588,
+     "in_tokens": 14902,
+     "out_tokens": 42080,
+     "strict_matched": 85,
+     "strict_differs": 8,
+     "strict_missed": 3,
+     "strict_extra": 3,
+     "strict_joined_matched": 86,
+     "strict_local_reports": 4,
+     "strict_distant_reports": 5,
+     "repaired_matched": 85,
+     "repaired_differs": 8,
+     "repaired_missed": 3,
+     "repaired_extra": 3,
+     "repaired_joined_matched": 86,
+     "repaired_local_reports": 4,
+     "repaired_distant_reports": 5,
+     "n": 3,
+     "failed": 0,
+     "invalid": 0
+    },
+    "cost_per_item": 0.22392,
+    "providers": {
+     "Moonshot AI": 3
+    },
+    "items": [
+     {
+      "id": "ML_sn82015486_18700113e1",
+      "ref_rows": 40,
+      "ok": true,
+      "cost": 0.136536,
+      "provider": "Moonshot AI",
+      "in_tokens": 3132,
+      "out_tokens": 8476,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 39,
+       "differs": 1,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 39,
+       "local_reports": 2,
+       "distant_reports": 1
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 39,
+       "differs": 1,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 39,
+       "local_reports": 2,
+       "distant_reports": 1
+      }
+     },
+     {
+      "id": "ML_sn83035174_18700413e1",
+      "ref_rows": 26,
+      "ok": true,
+      "cost": 0.2403624,
+      "provider": "Moonshot AI",
+      "in_tokens": 7062,
+      "out_tokens": 14750,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 22,
+       "differs": 1,
+       "missed": 3,
+       "extra": 3,
+       "joined_matched": 23,
+       "local_reports": 1,
+       "distant_reports": 4
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 22,
+       "differs": 1,
+       "missed": 3,
+       "extra": 3,
+       "joined_matched": 23,
+       "local_reports": 1,
+       "distant_reports": 4
+      }
+     },
+     {
+      "id": "ML_sn85038121_18700120e1",
+      "ref_rows": 30,
+      "ok": true,
+      "cost": 0.2948604,
+      "provider": "Moonshot AI",
+      "in_tokens": 4708,
+      "out_tokens": 18854,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 24,
+       "differs": 6,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 24,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 24,
+       "differs": 6,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 24,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     }
+    ]
+   }
+  },
+  "nvidia/nemotron-3.5-super-vl": {
+   "provider_pinned": "crusoe/bf16",
+   "local": {
+    "n": 3,
+    "complete": false,
+    "totals": {
+     "strict_invalid": 2,
+     "repaired_invalid": 2,
+     "ref_rows": 96,
+     "cost": 0.0072536,
+     "in_tokens": 2604,
+     "out_tokens": 17483,
+     "strict_matched": 11,
+     "strict_differs": 0,
+     "strict_missed": 85,
+     "strict_extra": 9,
+     "strict_joined_matched": 12,
+     "strict_local_reports": 1,
+     "strict_distant_reports": 0,
+     "repaired_matched": 11,
+     "repaired_differs": 0,
+     "repaired_missed": 85,
+     "repaired_extra": 9,
+     "repaired_joined_matched": 12,
+     "repaired_local_reports": 1,
+     "repaired_distant_reports": 0,
+     "n": 3,
+     "failed": 2,
+     "invalid": 0
+    },
+    "cost_per_item": 0.00242,
+    "providers": {
+     "Crusoe": 1
+    },
+    "items": [
+     {
+      "id": "ML_sn82015486_18700113e1",
+      "ref_rows": 40,
+      "ok": true,
+      "cost": 0.0072536,
+      "provider": "Crusoe",
+      "in_tokens": 2604,
+      "out_tokens": 17483,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 11,
+       "differs": 0,
+       "missed": 29,
+       "extra": 9,
+       "joined_matched": 12,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 11,
+       "differs": 0,
+       "missed": 29,
+       "extra": 9,
+       "joined_matched": 12,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn83035174_18700413e1",
+      "ref_rows": 26,
+      "ok": false,
+      "cost": 0,
+      "provider": null,
+      "in_tokens": null,
+      "out_tokens": null,
+      "finish": null,
+      "error": "HTTP 400: {\"error\":{\"message\":\"Provider returned error\",\"code\":400,\"metadata\":{\"raw\":\"{\\\"error\\\":{\\\"message\\\":\\\"At most 1 image(s) may be provided in one prompt. (parameter=image)\\\",\\\"type\\\":\\\"BadRequestError\\\",\\\"param\\\":\\\"image\\\",\\\"code\\\":400}}\",\"provider_name\":\"Crusoe\",\"is_byok\":false,\"provider_er",
+      "strict": {
+       "invalid": "request failed",
+       "matched": 0,
+       "differs": 0,
+       "missed": 26,
+       "extra": 0
+      },
+      "repaired": {
+       "invalid": "request failed",
+       "matched": 0,
+       "differs": 0,
+       "missed": 26,
+       "extra": 0
+      }
+     },
+     {
+      "id": "ML_sn85038121_18700120e1",
+      "ref_rows": 30,
+      "ok": false,
+      "cost": 0,
+      "provider": null,
+      "in_tokens": null,
+      "out_tokens": null,
+      "finish": null,
+      "error": "HTTP 400: {\"error\":{\"message\":\"Provider returned error\",\"code\":400,\"metadata\":{\"raw\":\"{\\\"error\\\":{\\\"message\\\":\\\"At most 1 image(s) may be provided in one prompt. (parameter=image)\\\",\\\"type\\\":\\\"BadRequestError\\\",\\\"param\\\":\\\"image\\\",\\\"code\\\":400}}\",\"provider_name\":\"Crusoe\",\"is_byok\":false,\"provider_er",
+      "strict": {
+       "invalid": "request failed",
+       "matched": 0,
+       "differs": 0,
+       "missed": 30,
+       "extra": 0
+      },
+      "repaired": {
+       "invalid": "request failed",
+       "matched": 0,
+       "differs": 0,
+       "missed": 30,
+       "extra": 0
+      }
+     }
+    ]
+   }
+  },
+  "nvidia/nemotron-3.5-super-vl@together": {
+   "provider_pinned": "together",
+   "local": {
+    "n": 3,
+    "complete": false,
+    "totals": {
+     "strict_invalid": 0,
+     "repaired_invalid": 0,
+     "ref_rows": 96,
+     "cost": 0.02317485,
+     "in_tokens": 12149,
+     "out_tokens": 42705,
+     "strict_matched": 69,
+     "strict_differs": 18,
+     "strict_missed": 9,
+     "strict_extra": 7,
+     "strict_joined_matched": 70,
+     "strict_local_reports": 4,
+     "strict_distant_reports": 5,
+     "repaired_matched": 71,
+     "repaired_differs": 4,
+     "repaired_missed": 21,
+     "repaired_extra": 19,
+     "repaired_joined_matched": 72,
+     "repaired_local_reports": 4,
+     "repaired_distant_reports": 5,
+     "n": 3,
+     "failed": 0,
+     "invalid": 0
+    },
+    "cost_per_item": 0.00772,
+    "providers": {
+     "Together": 3
+    },
+    "items": [
+     {
+      "id": "ML_sn82015486_18700113e1",
+      "ref_rows": 40,
+      "ok": true,
+      "cost": 0.0090466,
+      "provider": "Together",
+      "in_tokens": 2604,
+      "out_tokens": 17312,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 20,
+       "differs": 14,
+       "missed": 6,
+       "extra": 4,
+       "joined_matched": 20,
+       "local_reports": 2,
+       "distant_reports": 1
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 22,
+       "differs": 0,
+       "missed": 18,
+       "extra": 16,
+       "joined_matched": 22,
+       "local_reports": 2,
+       "distant_reports": 1
+      }
+     },
+     {
+      "id": "ML_sn83035174_18700413e1",
+      "ref_rows": 26,
+      "ok": true,
+      "cost": 0.007398,
+      "provider": "Together",
+      "in_tokens": 5720,
+      "out_tokens": 13080,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 23,
+       "differs": 1,
+       "missed": 2,
+       "extra": 2,
+       "joined_matched": 23,
+       "local_reports": 1,
+       "distant_reports": 4
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 23,
+       "differs": 1,
+       "missed": 2,
+       "extra": 2,
+       "joined_matched": 23,
+       "local_reports": 1,
+       "distant_reports": 4
+      }
+     },
+     {
+      "id": "ML_sn85038121_18700120e1",
+      "ref_rows": 30,
+      "ok": true,
+      "cost": 0.00673025,
+      "provider": "Together",
+      "in_tokens": 3825,
+      "out_tokens": 12313,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 26,
+       "differs": 3,
+       "missed": 1,
+       "extra": 1,
+       "joined_matched": 27,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 26,
+       "differs": 3,
+       "missed": 1,
+       "extra": 1,
+       "joined_matched": 27,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     }
+    ]
+   }
+  },
+  "qwen/qwen3-vl-235b-a22b-instruct": {
+   "provider_pinned": "parasail/fp8",
+   "local": {
+    "n": 3,
+    "complete": false,
+    "totals": {
+     "strict_invalid": 2,
+     "repaired_invalid": 0,
+     "ref_rows": 96,
+     "cost": 0.00849534,
+     "in_tokens": 11798,
+     "out_tokens": 3208,
+     "strict_matched": 25,
+     "strict_differs": 3,
+     "strict_missed": 68,
+     "strict_extra": 2,
+     "strict_joined_matched": 27,
+     "strict_local_reports": 3,
+     "strict_distant_reports": 4,
+     "repaired_matched": 47,
+     "repaired_differs": 3,
+     "repaired_missed": 46,
+     "repaired_extra": 72,
+     "repaired_joined_matched": 51,
+     "repaired_local_reports": 3,
+     "repaired_distant_reports": 4,
+     "n": 3,
+     "failed": 0,
+     "invalid": 0
+    },
+    "cost_per_item": 0.00283,
+    "providers": {
+     "Parasail": 3
+    },
+    "items": [
+     {
+      "id": "ML_sn82015486_18700113e1",
+      "ref_rows": 40,
+      "ok": true,
+      "cost": 0.00369582,
+      "provider": "Parasail",
+      "in_tokens": 2562,
+      "out_tokens": 1662,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": "validator: ce_text are required\nreport 1 row 64: commodity_text and price_text are required\nreport 1 row 65: commodity_text and price_text are required\nreport 1 row 66: commodity_text and price_text are required",
+       "matched": 0,
+       "differs": 0,
+       "missed": 40,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 22,
+       "differs": 0,
+       "missed": 18,
+       "extra": 44,
+       "joined_matched": 24,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn83035174_18700413e1",
+      "ref_rows": 26,
+      "ok": true,
+      "cost": 0.00265385,
+      "provider": "Parasail",
+      "in_tokens": 5535,
+      "out_tokens": 785,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": "validator: report 1: a local report needs at least one price row",
+       "matched": 0,
+       "differs": 0,
+       "missed": 26,
+       "extra": 0,
+       "joined_matched": 1,
+       "local_reports": 1,
+       "distant_reports": 4
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 26,
+       "extra": 26,
+       "joined_matched": 1,
+       "local_reports": 1,
+       "distant_reports": 4
+      }
+     },
+     {
+      "id": "ML_sn85038121_18700120e1",
+      "ref_rows": 30,
+      "ok": true,
+      "cost": 0.00214567,
+      "provider": "Parasail",
+      "in_tokens": 3701,
+      "out_tokens": 761,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 25,
+       "differs": 3,
+       "missed": 2,
+       "extra": 2,
+       "joined_matched": 26,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 25,
+       "differs": 3,
+       "missed": 2,
+       "extra": 2,
+       "joined_matched": 26,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     }
+    ]
+   }
+  },
+  "qwen/qwen3.8-27b": {
+   "provider_pinned": "alibaba",
+   "local": {
+    "n": 13,
+    "complete": true,
+    "totals": {
+     "strict_invalid": 4,
+     "repaired_invalid": 3,
+     "ref_rows": 225,
+     "cost": 0.26310985,
+     "in_tokens": 41498,
+     "out_tokens": 96264,
+     "strict_matched": 154,
+     "strict_differs": 13,
+     "strict_missed": 58,
+     "strict_extra": 11,
+     "strict_joined_matched": 182,
+     "strict_local_reports": 10,
+     "strict_distant_reports": 13,
+     "repaired_matched": 175,
+     "repaired_differs": 14,
+     "repaired_missed": 36,
+     "repaired_extra": 14,
+     "repaired_joined_matched": 181,
+     "repaired_local_reports": 10,
+     "repaired_distant_reports": 13,
+     "n": 13,
+     "failed": 3,
+     "invalid": 0
+    },
+    "cost_per_item": 0.02024,
+    "providers": {
+     "Alibaba": 10
+    },
+    "items": [
+     {
+      "id": "ML_sn82015486_18700113e1",
+      "ref_rows": 40,
+      "ok": true,
+      "cost": 0.0276369,
+      "provider": "Alibaba",
+      "in_tokens": 2628,
+      "out_tokens": 10400,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 39,
+       "differs": 1,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 39,
+       "local_reports": 2,
+       "distant_reports": 1
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 39,
+       "differs": 1,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 39,
+       "local_reports": 2,
+       "distant_reports": 1
+      }
+     },
+     {
+      "id": "ML_sn83035083_18700113e1",
+      "ref_rows": 24,
+      "ok": true,
+      "cost": 0.04244305,
+      "provider": "Alibaba",
+      "in_tokens": 4778,
+      "out_tokens": 15848,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 16,
+       "differs": 2,
+       "missed": 6,
+       "extra": 2,
+       "joined_matched": 16,
+       "local_reports": 1,
+       "distant_reports": 2
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 16,
+       "differs": 2,
+       "missed": 6,
+       "extra": 2,
+       "joined_matched": 16,
+       "local_reports": 1,
+       "distant_reports": 2
+      }
+     },
+     {
+      "id": "ML_sn83035174_18700413e1",
+      "ref_rows": 26,
+      "ok": true,
+      "cost": 0.014723275,
+      "provider": "Alibaba",
+      "in_tokens": 5603,
+      "out_tokens": 4840,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": "validator: report 1 row 21: commodity_text and price_text are required",
+       "matched": 0,
+       "differs": 0,
+       "missed": 26,
+       "extra": 0,
+       "joined_matched": 22,
+       "local_reports": 1,
+       "distant_reports": 4
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 21,
+       "differs": 1,
+       "missed": 4,
+       "extra": 3,
+       "joined_matched": 21,
+       "local_reports": 1,
+       "distant_reports": 4
+      }
+     },
+     {
+      "id": "ML_sn83035595_18701230e1",
+      "ref_rows": 11,
+      "ok": true,
+      "cost": 0.0233257,
+      "provider": "Alibaba",
+      "in_tokens": 5444,
+      "out_tokens": 8240,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 11,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 11,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 11,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 11,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn84024207_18700113e1",
+      "ref_rows": 18,
+      "ok": true,
+      "cost": 0.033011025,
+      "provider": "Alibaba",
+      "in_tokens": 6819,
+      "out_tokens": 11809,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 14,
+       "differs": 3,
+       "missed": 1,
+       "extra": 1,
+       "joined_matched": 14,
+       "local_reports": 1,
+       "distant_reports": 3
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 14,
+       "differs": 3,
+       "missed": 1,
+       "extra": 1,
+       "joined_matched": 14,
+       "local_reports": 1,
+       "distant_reports": 3
+      }
+     },
+     {
+      "id": "ML_sn84024207_18700526e1",
+      "ref_rows": 0,
+      "ok": false,
+      "cost": 0,
+      "provider": null,
+      "in_tokens": null,
+      "out_tokens": null,
+      "finish": null,
+      "error": "HTTP 402: {\"error\":{\"message\":\"This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.\",\"code\":402,\"metadata\":{\"reason\":\"in_flight_budget_exhausted\",\"limit_source\":\"openrouter_in_flight_budget\",\"remedy_hint\":\"Retr",
+      "strict": {
+       "invalid": "request failed",
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0
+      },
+      "repaired": {
+       "invalid": "request failed",
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0
+      }
+     },
+     {
+      "id": "ML_sn84027183_18700414e1",
+      "ref_rows": 0,
+      "ok": false,
+      "cost": 0,
+      "provider": null,
+      "in_tokens": null,
+      "out_tokens": null,
+      "finish": null,
+      "error": "HTTP 402: {\"error\":{\"message\":\"This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.\",\"code\":402,\"metadata\":{\"reason\":\"in_flight_budget_exhausted\",\"limit_source\":\"openrouter_in_flight_budget\",\"remedy_hint\":\"Retr",
+      "strict": {
+       "invalid": "request failed",
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0
+      },
+      "repaired": {
+       "invalid": "request failed",
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0
+      }
+     },
+     {
+      "id": "ML_sn84027239_18700223e1",
+      "ref_rows": 46,
+      "ok": true,
+      "cost": 0.057086,
+      "provider": "Alibaba",
+      "in_tokens": 3454,
+      "out_tokens": 21811,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 39,
+       "differs": 1,
+       "missed": 6,
+       "extra": 6,
+       "joined_matched": 43,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 39,
+       "differs": 1,
+       "missed": 6,
+       "extra": 6,
+       "joined_matched": 43,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn84028490_18700713e1",
+      "ref_rows": 6,
+      "ok": true,
+      "cost": 0.00973845,
+      "provider": "Alibaba",
+      "in_tokens": 2988,
+      "out_tokens": 3321,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 6,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 6,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 6,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 6,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn85038121_18700120e1",
+      "ref_rows": 30,
+      "ok": true,
+      "cost": 0.02954685,
+      "provider": "Alibaba",
+      "in_tokens": 3768,
+      "out_tokens": 10959,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 24,
+       "differs": 6,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 24,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 24,
+       "differs": 6,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 24,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn85038121_18700421e1",
+      "ref_rows": 0,
+      "ok": false,
+      "cost": 0,
+      "provider": null,
+      "in_tokens": null,
+      "out_tokens": null,
+      "finish": null,
+      "error": "HTTP 402: {\"error\":{\"message\":\"This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.\",\"code\":402,\"metadata\":{\"reason\":\"in_flight_budget_exhausted\",\"limit_source\":\"openrouter_in_flight_budget\",\"remedy_hint\":\"Retr",
+      "strict": {
+       "invalid": "request failed",
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0
+      },
+      "repaired": {
+       "invalid": "request failed",
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0
+      }
+     },
+     {
+      "id": "ML_sn87058333_18700825e1",
+      "ref_rows": 24,
+      "ok": true,
+      "cost": 0.01212695,
+      "provider": "Alibaba",
+      "in_tokens": 4036,
+      "out_tokens": 4083,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 5,
+       "differs": 0,
+       "missed": 19,
+       "extra": 2,
+       "joined_matched": 7,
+       "local_reports": 1,
+       "distant_reports": 1
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 5,
+       "differs": 0,
+       "missed": 19,
+       "extra": 2,
+       "joined_matched": 7,
+       "local_reports": 1,
+       "distant_reports": 1
+      }
+     },
+     {
+      "id": "ML_sn87075001_18700114e1",
+      "ref_rows": 0,
+      "ok": true,
+      "cost": 0.01347165,
+      "provider": "Alibaba",
+      "in_tokens": 1980,
+      "out_tokens": 4953,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 0,
+       "distant_reports": 2
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 0,
+       "distant_reports": 2
+      }
+     }
+    ]
+   }
+  },
+  "qwen/qwen4-35b-a3b": {
+   "provider_pinned": "featherless/bf16",
+   "local": {
+    "n": 13,
+    "complete": true,
+    "totals": {
+     "strict_invalid": 3,
+     "repaired_invalid": 0,
+     "ref_rows": 225,
+     "cost": 0.02332872,
+     "in_tokens": 56274,
+     "out_tokens": 55423,
+     "strict_matched": 133,
+     "strict_differs": 5,
+     "strict_missed": 87,
+     "strict_extra": 9,
+     "strict_joined_matched": 137,
+     "strict_local_reports": 11,
+     "strict_distant_reports": 16,
+     "repaired_matched": 189,
+     "repaired_differs": 13,
+     "repaired_missed": 23,
+     "repaired_extra": 39,
+     "repaired_joined_matched": 197,
+     "repaired_local_reports": 11,
+     "repaired_distant_reports": 16,
+     "n": 13,
+     "failed": 0,
+     "invalid": 0
+    },
+    "cost_per_item": 0.00179,
+    "providers": {
+     "Featherless": 13
+    },
+    "items": [
+     {
+      "id": "ML_sn82015486_18700113e1",
+      "ref_rows": 40,
+      "ok": true,
+      "cost": 0.00239604,
+      "provider": "Featherless",
+      "in_tokens": 2590,
+      "out_tokens": 6224,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 35,
+       "differs": 1,
+       "missed": 4,
+       "extra": 4,
+       "joined_matched": 39,
+       "local_reports": 1,
+       "distant_reports": 1
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 35,
+       "differs": 1,
+       "missed": 4,
+       "extra": 4,
+       "joined_matched": 39,
+       "local_reports": 1,
+       "distant_reports": 1
+      }
+     },
+     {
+      "id": "ML_sn83035083_18700113e1",
+      "ref_rows": 24,
+      "ok": true,
+      "cost": 0.00321696,
+      "provider": "Featherless",
+      "in_tokens": 4740,
+      "out_tokens": 8146,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 15,
+       "differs": 2,
+       "missed": 7,
+       "extra": 1,
+       "joined_matched": 15,
+       "local_reports": 1,
+       "distant_reports": 2
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 15,
+       "differs": 2,
+       "missed": 7,
+       "extra": 1,
+       "joined_matched": 15,
+       "local_reports": 1,
+       "distant_reports": 2
+      }
+     },
+     {
+      "id": "ML_sn83035174_18700413e1",
+      "ref_rows": 26,
+      "ok": true,
+      "cost": 0.00251118,
+      "provider": "Featherless",
+      "in_tokens": 5565,
+      "out_tokens": 6048,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 23,
+       "differs": 2,
+       "missed": 1,
+       "extra": 1,
+       "joined_matched": 23,
+       "local_reports": 1,
+       "distant_reports": 4
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 23,
+       "differs": 2,
+       "missed": 1,
+       "extra": 1,
+       "joined_matched": 23,
+       "local_reports": 1,
+       "distant_reports": 4
+      }
+     },
+     {
+      "id": "ML_sn83035595_18701230e1",
+      "ref_rows": 11,
+      "ok": true,
+      "cost": 0.00109836,
+      "provider": "Featherless",
+      "in_tokens": 6444,
+      "out_tokens": 1977,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 11,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 11,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 11,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 11,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn84024207_18700113e1",
+      "ref_rows": 18,
+      "ok": true,
+      "cost": 0.0020193,
+      "provider": "Featherless",
+      "in_tokens": 6781,
+      "out_tokens": 4479,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": "validator: ce_text are required\nreport 1 row 16: commodity_text and price_text are required\nreport 1 row 17: commodity_text and price_text are required\nreport 1 row 18: commodity_text and price_text are required",
+       "matched": 0,
+       "differs": 0,
+       "missed": 18,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 1,
+       "distant_reports": 3
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 14,
+       "differs": 3,
+       "missed": 1,
+       "extra": 1,
+       "joined_matched": 14,
+       "local_reports": 1,
+       "distant_reports": 3
+      }
+     },
+     {
+      "id": "ML_sn84024207_18700526e1",
+      "ref_rows": 0,
+      "ok": true,
+      "cost": 0.00048936,
+      "provider": "Featherless",
+      "in_tokens": 5048,
+      "out_tokens": 518,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 0,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 0,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn84027183_18700414e1",
+      "ref_rows": 0,
+      "ok": true,
+      "cost": 0.00166284,
+      "provider": "Featherless",
+      "in_tokens": 5700,
+      "out_tokens": 3669,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 0,
+       "distant_reports": 4
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 0,
+       "distant_reports": 4
+      }
+     },
+     {
+      "id": "ML_sn84027239_18700223e1",
+      "ref_rows": 46,
+      "ok": true,
+      "cost": 0.00434184,
+      "provider": "Featherless",
+      "in_tokens": 4516,
+      "out_tokens": 11308,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 43,
+       "differs": 0,
+       "missed": 3,
+       "extra": 3,
+       "joined_matched": 43,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 43,
+       "differs": 0,
+       "missed": 3,
+       "extra": 3,
+       "joined_matched": 43,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn84028490_18700713e1",
+      "ref_rows": 6,
+      "ok": true,
+      "cost": 0.00054204,
+      "provider": "Featherless",
+      "in_tokens": 2950,
+      "out_tokens": 1014,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 6,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 6,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 6,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 6,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn85038121_18700120e1",
+      "ref_rows": 30,
+      "ok": true,
+      "cost": 0.00208212,
+      "provider": "Featherless",
+      "in_tokens": 3730,
+      "out_tokens": 5162,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": "validator: ce_text are required\nreport 1 row 28: commodity_text and price_text are required\nreport 1 row 29: commodity_text and price_text are required\nreport 1 row 30: commodity_text and price_text are required",
+       "matched": 0,
+       "differs": 0,
+       "missed": 30,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 27,
+       "differs": 3,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 27,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn85038121_18700421e1",
+      "ref_rows": 0,
+      "ok": true,
+      "cost": 0.00053076,
+      "provider": "Featherless",
+      "in_tokens": 2270,
+      "out_tokens": 1096,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 0,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 0,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn87058333_18700825e1",
+      "ref_rows": 24,
+      "ok": true,
+      "cost": 0.0018714,
+      "provider": "Featherless",
+      "in_tokens": 3998,
+      "out_tokens": 4532,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": "validator: ce_text are required\nreport 3 row 20: commodity_text and price_text are required\nreport 3 row 21: commodity_text and price_text are required\nreport 3 row 22: commodity_text and price_text are required",
+       "matched": 0,
+       "differs": 0,
+       "missed": 24,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 3,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 15,
+       "differs": 2,
+       "missed": 7,
+       "extra": 29,
+       "joined_matched": 19,
+       "local_reports": 3,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn87075001_18700114e1",
+      "ref_rows": 0,
+      "ok": true,
+      "cost": 0.00056652,
+      "provider": "Featherless",
+      "in_tokens": 1942,
+      "out_tokens": 1250,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 0,
+       "distant_reports": 2
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 0,
+       "distant_reports": 2
+      }
+     }
+    ]
+   },
+   "ads": {
+    "n": 10,
+    "complete": true,
+    "totals": {
+     "strict_invalid": 0,
+     "repaired_invalid": 0,
+     "cost": 0.06618006000000001,
+     "in_tokens": 365973,
+     "out_tokens": 122838,
+     "ads_ref": 272,
+     "ads_model": 247,
+     "ads_matched": 181,
+     "prices_ref": 307,
+     "prices_model": 205,
+     "prices_matched": 143,
+     "prices_decimal": 1,
+     "prices_differ": 3,
+     "prices_missed": 160,
+     "prices_extra": 58,
+     "n": 10,
+     "failed": 0,
+     "invalid": 0
+    },
+    "cost_per_item": 0.00662,
+    "providers": {
+     "Featherless": 10
+    },
+    "items": [
+     {
+      "id": "sn84026822_18700804_e1_s02",
+      "ok": true,
+      "cost": 0.00505842,
+      "provider": "Featherless",
+      "in_tokens": 25591,
+      "out_tokens": 9786,
+      "finish": "stop",
+      "invalid": null,
+      "ads_ref": 23,
+      "ads_model": 22,
+      "ads_matched": 10,
+      "prices_ref": 11,
+      "prices_model": 10,
+      "prices_matched": 4,
+      "prices_decimal": 0,
+      "prices_differ": 0,
+      "prices_missed": 7,
+      "prices_extra": 6
+     },
+     {
+      "id": "sn84026836_18720312_e1_s03",
+      "ok": true,
+      "cost": 0.00830484,
+      "provider": "Featherless",
+      "in_tokens": 32856,
+      "out_tokens": 17593,
+      "finish": "stop",
+      "invalid": null,
+      "ads_ref": 42,
+      "ads_model": 32,
+      "ads_matched": 28,
+      "prices_ref": 59,
+      "prices_model": 35,
+      "prices_matched": 28,
+      "prices_decimal": 1,
+      "prices_differ": 2,
+      "prices_missed": 28,
+      "prices_extra": 4
+     },
+     {
+      "id": "sn84026837_18720501_e1_s02",
+      "ok": true,
+      "cost": 0.00889548,
+      "provider": "Featherless",
+      "in_tokens": 26086,
+      "out_tokens": 20362,
+      "finish": "stop",
+      "invalid": null,
+      "ads_ref": 32,
+      "ads_model": 33,
+      "ads_matched": 25,
+      "prices_ref": 6,
+      "prices_model": 10,
+      "prices_matched": 6,
+      "prices_decimal": 0,
+      "prices_differ": 0,
+      "prices_missed": 0,
+      "prices_extra": 4
+     },
+     {
+      "id": "sn84020594_18720216_e1_s01",
+      "ok": true,
+      "cost": 0.00508596,
+      "provider": "Featherless",
+      "in_tokens": 24526,
+      "out_tokens": 10040,
+      "finish": "stop",
+      "invalid": null,
+      "ads_ref": 36,
+      "ads_model": 27,
+      "ads_matched": 15,
+      "prices_ref": 9,
+      "prices_model": 33,
+      "prices_matched": 0,
+      "prices_decimal": 0,
+      "prices_differ": 1,
+      "prices_missed": 8,
+      "prices_extra": 32
+     },
+     {
+      "id": "sn85042354_19000402_e1_s04",
+      "ok": true,
+      "cost": 0.00610386,
+      "provider": "Featherless",
+      "in_tokens": 31639,
+      "out_tokens": 11682,
+      "finish": "stop",
+      "invalid": null,
+      "ads_ref": 24,
+      "ads_model": 23,
+      "ads_matched": 16,
+      "prices_ref": 45,
+      "prices_model": 22,
+      "prices_matched": 22,
+      "prices_decimal": 0,
+      "prices_differ": 0,
+      "prices_missed": 23,
+      "prices_extra": 0
+     },
+     {
+      "id": "sn85042354_19050401_e1_s08",
+      "ok": true,
+      "cost": 0.00684822,
+      "provider": "Featherless",
+      "in_tokens": 44453,
+      "out_tokens": 11614,
+      "finish": "stop",
+      "invalid": null,
+      "ads_ref": 20,
+      "ads_model": 18,
+      "ads_matched": 17,
+      "prices_ref": 50,
+      "prices_model": 19,
+      "prices_matched": 18,
+      "prices_decimal": 0,
+      "prices_differ": 0,
+      "prices_missed": 32,
+      "prices_extra": 1
+     },
+     {
+      "id": "sn85042354_19100701_e1_s15",
+      "ok": true,
+      "cost": 0.00863076,
+      "provider": "Featherless",
+      "in_tokens": 43982,
+      "out_tokens": 16644,
+      "finish": "stop",
+      "invalid": null,
+      "ads_ref": 62,
+      "ads_model": 63,
+      "ads_matched": 43,
+      "prices_ref": 37,
+      "prices_model": 14,
+      "prices_matched": 6,
+      "prices_decimal": 0,
+      "prices_differ": 0,
+      "prices_missed": 31,
+      "prices_extra": 8
+     },
+     {
+      "id": "sn85042354_19100701_e1_s16",
+      "ok": true,
+      "cost": 0.00620076,
+      "provider": "Featherless",
+      "in_tokens": 45374,
+      "out_tokens": 9662,
+      "finish": "stop",
+      "invalid": null,
+      "ads_ref": 8,
+      "ads_model": 8,
+      "ads_matched": 7,
+      "prices_ref": 56,
+      "prices_model": 36,
+      "prices_matched": 36,
+      "prices_decimal": 0,
+      "prices_differ": 0,
+      "prices_missed": 20,
+      "prices_extra": 0
+     },
+     {
+      "id": "sn85042354_19101001_e1_s04",
+      "ok": true,
+      "cost": 0.0058713,
+      "provider": "Featherless",
+      "in_tokens": 45373,
+      "out_tokens": 8747,
+      "finish": "stop",
+      "invalid": null,
+      "ads_ref": 12,
+      "ads_model": 10,
+      "ads_matched": 9,
+      "prices_ref": 9,
+      "prices_model": 4,
+      "prices_matched": 3,
+      "prices_decimal": 0,
+      "prices_differ": 0,
+      "prices_missed": 6,
+      "prices_extra": 1
+     },
+     {
+      "id": "sn85042354_19150101_e1_s08",
+      "ok": true,
+      "cost": 0.00518046,
+      "provider": "Featherless",
+      "in_tokens": 46093,
+      "out_tokens": 6708,
+      "finish": "stop",
+      "invalid": null,
+      "ads_ref": 13,
+      "ads_model": 11,
+      "ads_matched": 11,
+      "prices_ref": 25,
+      "prices_model": 22,
+      "prices_matched": 20,
+      "prices_decimal": 0,
+      "prices_differ": 0,
+      "prices_missed": 5,
+      "prices_extra": 2
+     }
+    ]
+   }
+  },
+  "z-ai/glm-4.6v": {
+   "provider_pinned": "z-ai/fp8",
+   "local": {
+    "n": 13,
+    "complete": true,
+    "totals": {
+     "strict_invalid": 7,
+     "repaired_invalid": 0,
+     "ref_rows": 225,
+     "cost": 0.07450064999999999,
+     "in_tokens": 68539,
+     "out_tokens": 63098,
+     "strict_matched": 52,
+     "strict_differs": 6,
+     "strict_missed": 167,
+     "strict_extra": 14,
+     "strict_joined_matched": 93,
+     "strict_local_reports": 9,
+     "strict_distant_reports": 14,
+     "repaired_matched": 135,
+     "repaired_differs": 19,
+     "repaired_missed": 71,
+     "repaired_extra": 89,
+     "repaired_joined_matched": 138,
+     "repaired_local_reports": 8,
+     "repaired_distant_reports": 14,
+     "n": 13,
+     "failed": 0,
+     "invalid": 0
+    },
+    "cost_per_item": 0.00573,
+    "providers": {
+     "Z.AI": 13
+    },
+    "items": [
+     {
+      "id": "ML_sn82015486_18700113e1",
+      "ref_rows": 40,
+      "ok": true,
+      "cost": 0.0077894,
+      "provider": "Z.AI",
+      "in_tokens": 3021,
+      "out_tokens": 7649,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": "validator: report 1 row 32: commodity_text and price_text are required\nreport 1 row 33: commodity_text and price_text are required",
+       "matched": 0,
+       "differs": 0,
+       "missed": 40,
+       "extra": 0,
+       "joined_matched": 27,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 27,
+       "differs": 2,
+       "missed": 11,
+       "extra": 29,
+       "joined_matched": 27,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn83035083_18700113e1",
+      "ref_rows": 24,
+      "ok": true,
+      "cost": 0.0071429,
+      "provider": "Z.AI",
+      "in_tokens": 5861,
+      "out_tokens": 5984,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": "validator: ce_text are required\nreport 1 row 16: commodity_text and price_text are required\nreport 1 row 17: commodity_text and price_text are required\nreport 1 row 19: commodity_text and price_text are required",
+       "matched": 0,
+       "differs": 0,
+       "missed": 24,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 1,
+       "distant_reports": 2
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 5,
+       "differs": 4,
+       "missed": 15,
+       "extra": 7,
+       "joined_matched": 5,
+       "local_reports": 1,
+       "distant_reports": 2
+      }
+     },
+     {
+      "id": "ML_sn83035174_18700413e1",
+      "ref_rows": 26,
+      "ok": true,
+      "cost": 0.0064387,
+      "provider": "Z.AI",
+      "in_tokens": 6797,
+      "out_tokens": 5089,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 23,
+       "differs": 1,
+       "missed": 2,
+       "extra": 2,
+       "joined_matched": 23,
+       "local_reports": 1,
+       "distant_reports": 4
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 23,
+       "differs": 1,
+       "missed": 2,
+       "extra": 2,
+       "joined_matched": 23,
+       "local_reports": 1,
+       "distant_reports": 4
+      }
+     },
+     {
+      "id": "ML_sn83035595_18701230e1",
+      "ref_rows": 11,
+      "ok": true,
+      "cost": 0.00623175,
+      "provider": "Z.AI",
+      "in_tokens": 8121,
+      "out_tokens": 4418,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": "validator: ice_text are required\nreport 1 row 9: commodity_text and price_text are required\nreport 1 row 10: commodity_text and price_text are required\nreport 1 row 11: commodity_text and price_text are required",
+       "matched": 0,
+       "differs": 0,
+       "missed": 11,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 11,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 0,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn84024207_18700113e1",
+      "ref_rows": 18,
+      "ok": true,
+      "cost": 0.007922,
+      "provider": "Z.AI",
+      "in_tokens": 8248,
+      "out_tokens": 6054,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": "validator: report 1 row 13: commodity_text and price_text are required",
+       "matched": 0,
+       "differs": 0,
+       "missed": 18,
+       "extra": 0,
+       "joined_matched": 14,
+       "local_reports": 1,
+       "distant_reports": 2
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 14,
+       "differs": 2,
+       "missed": 2,
+       "extra": 1,
+       "joined_matched": 14,
+       "local_reports": 1,
+       "distant_reports": 2
+      }
+     },
+     {
+      "id": "ML_sn84024207_18700526e1",
+      "ref_rows": 0,
+      "ok": true,
+      "cost": 0.0018778,
+      "provider": "Z.AI",
+      "in_tokens": 6210,
+      "out_tokens": 217,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 0,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 0,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn84027183_18700414e1",
+      "ref_rows": 0,
+      "ok": true,
+      "cost": 0.00441165,
+      "provider": "Z.AI",
+      "in_tokens": 7052,
+      "out_tokens": 2752,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 0,
+       "distant_reports": 4
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 0,
+       "distant_reports": 4
+      }
+     },
+     {
+      "id": "ML_sn84027239_18700223e1",
+      "ref_rows": 46,
+      "ok": true,
+      "cost": 0.0121895,
+      "provider": "Z.AI",
+      "in_tokens": 5541,
+      "out_tokens": 11898,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 29,
+       "differs": 5,
+       "missed": 12,
+       "extra": 12,
+       "joined_matched": 29,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 29,
+       "differs": 5,
+       "missed": 12,
+       "extra": 12,
+       "joined_matched": 29,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn84028490_18700713e1",
+      "ref_rows": 6,
+      "ok": true,
+      "cost": 0.00289965,
+      "provider": "Z.AI",
+      "in_tokens": 3533,
+      "out_tokens": 2245,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": "validator: price_text are required\nreport 1 row 4: commodity_text and price_text are required\nreport 1 row 5: commodity_text and price_text are required\nreport 1 row 6: commodity_text and price_text are required",
+       "matched": 0,
+       "differs": 0,
+       "missed": 6,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 6,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 6,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn85038121_18700120e1",
+      "ref_rows": 30,
+      "ok": true,
+      "cost": 0.00544085,
+      "provider": "Z.AI",
+      "in_tokens": 4472,
+      "out_tokens": 4755,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": "validator: ce_text are required\nreport 1 row 27: commodity_text and price_text are required\nreport 1 row 28: commodity_text and price_text are required\nreport 1 row 29: commodity_text and price_text are required",
+       "matched": 0,
+       "differs": 0,
+       "missed": 30,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 23,
+       "differs": 3,
+       "missed": 4,
+       "extra": 3,
+       "joined_matched": 24,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn85038121_18700421e1",
+      "ref_rows": 0,
+      "ok": true,
+      "cost": 0.00088325,
+      "provider": "Z.AI",
+      "in_tokens": 2618,
+      "out_tokens": 309,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 0,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 0,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn87058333_18700825e1",
+      "ref_rows": 24,
+      "ok": true,
+      "cost": 0.0084021,
+      "provider": "Z.AI",
+      "in_tokens": 4885,
+      "out_tokens": 9064,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": "validator: ce_text are required\nreport 1 row 43: commodity_text and price_text are required\nreport 1 row 44: commodity_text and price_text are required\nreport 1 row 45: commodity_text and price_text are required",
+       "matched": 0,
+       "differs": 0,
+       "missed": 24,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 1,
+       "distant_reports": 0
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 8,
+       "differs": 2,
+       "missed": 14,
+       "extra": 35,
+       "joined_matched": 10,
+       "local_reports": 1,
+       "distant_reports": 0
+      }
+     },
+     {
+      "id": "ML_sn87075001_18700114e1",
+      "ref_rows": 0,
+      "ok": true,
+      "cost": 0.0028711,
+      "provider": "Z.AI",
+      "in_tokens": 2180,
+      "out_tokens": 2664,
+      "finish": "stop",
+      "error": null,
+      "strict": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 0,
+       "distant_reports": 2
+      },
+      "repaired": {
+       "invalid": null,
+       "matched": 0,
+       "differs": 0,
+       "missed": 0,
+       "extra": 0,
+       "joined_matched": 0,
+       "local_reports": 0,
+       "distant_reports": 2
+      }
+     }
+    ]
+   }
+  }
+ },
+ "claude_combo1_local": {
+  "matched": 211,
+  "joined_matched": 215
+ }
+}
