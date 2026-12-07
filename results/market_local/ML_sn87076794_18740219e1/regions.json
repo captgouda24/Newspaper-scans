@@ -1,0 +1,95 @@
+{
+ "issue": "ML_sn87076794_18740219e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18740219_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.394,
+    0.693,
+    0.507,
+    0.819
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nApples, dried, per lb\nApplcs, green\nBeeswax\nButt 1 a\nCosif Mill, perlu.\nEoes, per dos\nKsruKA, live guoas.. , 6",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18740219_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.484,
+    0,
+    0.596,
+    0.136
+   ],
+   "ocr_hint": "LIVE STOCK MARKETS.\nNew. Vok, February l(V-Beeres Re\nceipts yesterday and to-day 4730 h-ad mak\ning 710 head for the week, against 903) head\nlaatweek. Tbe qualit",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076794_18740219_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.317,
+    0.826,
+    0.425,
+    0.923
+   ],
+   "ocr_hint": "Wheat $140; corn 60c; oats 40c.;\ntimothy seed S3 00 ) clover seed $5 50 ;\nbutter 30c ; eggs 15c ; lard 6c ; feath feathers -\ners feathers 75c ; poultry 9o ; app",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.394,
+     0.839,
+     0.507,
+     0.981
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nTOLEDO, O., Feb. 18, 1874.\nWHEAT Unchanged, little doing ; extra\nWhite Michigan 1 6S.\nCORN Little doing, unchanged;; new,\nlow mixed S3.. v\nOA",
+    "distant_cities": [
+     "toledo"
+    ]
+   }
+  ]
+ }
+}
