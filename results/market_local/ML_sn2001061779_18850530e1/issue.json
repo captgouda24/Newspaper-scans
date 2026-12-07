@@ -1,0 +1,18 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn2001061779_18850530e1",
+ "pages_checked": [1, 2, 3, 4],
+ "reports": [
+  {"page_seq": 1, "bbox": [0.447, 0.705, 0.598, 0.772], "distant": true, "heading": "Chicago Markets.", "market_place": "Chicago",
+   "date_text": "GRAND RAPIDS, May 29, 1885.", "source_text": "OFFICE OF F. V. TAYLOR, Powers's Block, GRAND RAPIDS", "note": "Chicago Board of Trade futures (wheat, corn, oats, pork, lard) under 'TRADE AND FINANCE', reported from a Grand Rapids broker's office; the market itself is Chicago.", "rows": []},
+  {"page_seq": 1, "bbox": [0.447, 0.773, 0.598, 0.829], "distant": true, "heading": "New York.", "market_place": "New York",
+   "date_text": "NEW YORK, May 29.", "source_text": null, "note": "Money, exchange and bonds only.", "rows": []},
+  {"page_seq": 1, "bbox": [0.447, 0.835, 0.598, 0.925], "distant": true, "heading": "Detroit.", "market_place": "Detroit",
+   "date_text": "DETROIT, May 29.", "source_text": null, "note": "Detroit flour and grain board quotations; Detroit is ~150 miles from Grand Rapids, treated as distant.", "rows": []}
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": []
+ },
+ "notes": "Only flagged region (p1) holds the 'TRADE AND FINANCE' column: Chicago, New York and Detroit reports, all distant. Fetched one extra zoom below the region to check for a continuation; the column ends after the Detroit report with no Grand Rapids local market."
+}
