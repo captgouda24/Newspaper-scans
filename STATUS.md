@@ -10,7 +10,7 @@ Generated 2026-12-07 04:21 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 287864 | 0 | 0 | 78 | 0 | 521 |
+| market_local | 287854 | 0 | 0 | 88 | 0 | 521 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,10 +19,10 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 17 | 60 | 1065 | 0 min ago | 21% | 16% | 2026-12-09 17:00 | 0 min ago |
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 27 | 60 | 1065 | 0 min ago | 21% | 16% | 2026-12-09 17:00 | 0 min ago |
 | Lea | 2026-12-07 04:08 |  | 10 | 13 | 111 | 10 min ago | 5% | 1% | 2026-12-12 05:00 | 75 min ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 10 | 26 | 123 | 12 min ago |  | 1% | 2026-12-14 02:01 | 12 min ago |
-| Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 38 min ago | 66% | 61% | 2026-12-08 19:00 | 38 min ago |
+| Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 39 min ago | 66% | 61% | 2026-12-08 19:00 | 38 min ago |
 | Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 48 min ago |  | 88% | 2026-12-11 14:00 | 2.6 h ago |
 | Claude (owner session, compact test) |  |  | 3 | 14 | 119 | 108 min ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 38 | 32 | 255 | 120 min ago |  | 6% | 2026-12-12 09:58 | 120 min ago |
@@ -47,7 +47,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot H |  |  | 0 | 2 | 50 | 34.0 h ago |  |  |  |  |
 | Claude pilot G |  |  | 0 | 2 | 50 | 34.0 h ago |  |  |  |  |
 | Claude pilot J |  |  | 0 | 1 | 25 | 34.0 h ago |  |  |  |  |
-| Claude pilot I |  |  | 0 | 1 | 25 | 34.0 h ago |  |  |  |  |
+| Claude pilot I |  |  | 0 | 1 | 25 | 34.1 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 34.2 h ago |  |  |  |  |
 | Claude pilot F |  |  | 0 | 2 | 50 | 34.3 h ago |  |  |  |  |
 | Claude pilot D |  |  | 0 | 2 | 50 | 34.3 h ago |  |  |  |  |
@@ -58,6 +58,16 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| ML_sn98066392_18861227e1 | market_local | Alexander | 2026-12-07 04:21 | 0 min |
+| ML_sn83040198_18861216e1 | market_local | Alexander | 2026-12-07 04:21 | 0 min |
+| ML_sn84027670_18861125e1 | market_local | Alexander | 2026-12-07 04:21 | 0 min |
+| ML_sn94056415_18860527e1 | market_local | Alexander | 2026-12-07 04:21 | 0 min |
+| ML_sn88077272_18760525e1 | market_local | Alexander | 2026-12-07 04:21 | 0 min |
+| ML_sn84029838_18781228e1 | market_local | Alexander | 2026-12-07 04:21 | 0 min |
+| ML_sn84029838_18770506e1 | market_local | Alexander | 2026-12-07 04:21 | 0 min |
+| ML_sn84028271_18790529e1 | market_local | Alexander | 2026-12-07 04:21 | 0 min |
+| ML_sn83045789_18860817e1 | market_local | Alexander | 2026-12-07 04:21 | 0 min |
+| ML_2010270509_18860826e1 | market_local | Alexander | 2026-12-07 04:21 | 0 min |
 | ML_sn85032490_18861231e1 | market_local | Lea | 2026-12-07 04:10 | 11 min |
 | ML_sn85038161_18861230e1 | market_local | Lea | 2026-12-07 04:10 | 11 min |
 | ML_sn84028296_18851231e1 | market_local | Lea | 2026-12-07 04:10 | 11 min |
@@ -141,7 +151,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 21.3 h |
 | MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 21.3 h |
 | MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 21.3 h |
-| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 21.3 h |
+| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 21.4 h |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 23.7 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 23.7 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 23.7 h |
