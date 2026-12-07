@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T01:04:03.032284+00:00",
+ "generated": "2026-12-07T01:04:29.571013+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 2046244,
    "held": 0,
    "pilot": 0,
-   "claimed": 18,
+   "claimed": 17,
    "stale": 0,
-   "done": 110
+   "done": 111
   },
   "market_tables": {
    "ready": 10,
@@ -84,22 +84,22 @@
   "papers_with_local": 21
  },
  "activity": {
-  "generated": "2026-12-07T01:04:04.045412+00:00",
+  "generated": "2026-12-07T01:04:30.582343+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Alexander",
     "status": "working",
-    "open": 5,
+    "open": 4,
     "open_by_type": {
-     "market_local": 5
+     "market_local": 4
     },
     "oldest_claim": "2026-12-07T01:04:02.182168+00:00",
-    "last": "2026-12-07T01:04:02.191308+00:00",
-    "done_1h": 0,
-    "done_24h": 0,
-    "done_7d": 0,
-    "hours_7d": 0.0,
+    "last": "2026-12-07T01:04:26.530269+00:00",
+    "done_1h": 1,
+    "done_24h": 1,
+    "done_7d": 1,
+    "hours_7d": 0.01,
     "per_hour_7d": null
    },
    {
@@ -489,24 +489,6 @@
    }
   ],
   "types": {
-   "market_local": {
-    "done_1h": 59,
-    "done_24h": 110,
-    "done_7d": 110,
-    "hours_7d": 2.12,
-    "people_7d": 6,
-    "items_7d": 1802,
-    "tokens_7d": 2070093,
-    "week_pct": 14.0,
-    "week_pct_tasks": 100,
-    "per_person_hour": 51.9,
-    "left": 735285,
-    "left_note": "sample left plus expected reads after the screen; assumes 35% of paper-decades print local markets until 20 are fully sampled",
-    "person_hours_left": 14171,
-    "week_pct_per_task": 0.14,
-    "weekly_allowances_left": 1029.4,
-    "tokens_per_task": 18819
-   },
    "dun_refbook_pages": {
     "done_1h": 0,
     "done_24h": 14,
@@ -542,6 +524,24 @@
     "week_pct_per_task": null,
     "weekly_allowances_left": null,
     "tokens_per_task": 320288
+   },
+   "market_local": {
+    "done_1h": 60,
+    "done_24h": 111,
+    "done_7d": 111,
+    "hours_7d": 2.13,
+    "people_7d": 7,
+    "items_7d": 1802,
+    "tokens_7d": 2070093,
+    "week_pct": 14.0,
+    "week_pct_tasks": 100,
+    "per_person_hour": 52.1,
+    "left": 735285,
+    "left_note": "sample left plus expected reads after the screen; assumes 35% of paper-decades print local markets until 20 are fully sampled",
+    "person_hours_left": 14110,
+    "week_pct_per_task": 0.14,
+    "weekly_allowances_left": 1029.4,
+    "tokens_per_task": 18649
    },
    "map_edges": {
     "done_1h": 0,
@@ -599,8 +599,8 @@
    }
   },
   "working_now": 4,
-  "done_1h": 59,
-  "done_24h": 374,
+  "done_1h": 60,
+  "done_24h": 375,
   "hours_24h": 33.0
  },
  "people": [
@@ -768,7 +768,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -799,7 +799,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 6,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -848,7 +848,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -912,7 +912,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 4,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1165,18 +1165,44 @@
   },
   {
    "who": "Alexander",
-   "units": {},
+   "units": {
+    "issues_touched": 0,
+    "pages": 0,
+    "ads": 0,
+    "items": 0,
+    "priced_items": 0,
+    "dun_pages": 0,
+    "dun_lines": 0,
+    "issues_complete": 0,
+    "market_reports": 0,
+    "quotes": 0
+   },
    "checked": "2026-12-07T01:03:18.483261+00:00",
    "calib": [],
-   "done": 0,
+   "done": 1,
    "items": 0,
-   "last": "2026-12-07T01:04:02.191308+00:00",
-   "open": 5,
-   "by_type": {},
-   "done_24h": 0,
-   "done_7d": 0,
-   "first": "",
-   "limits": null
+   "last": "2026-12-07T01:04:26.530269+00:00",
+   "open": 4,
+   "by_type": {
+    "market_local": {
+     "tasks": 1,
+     "items": 0
+    }
+   },
+   "done_24h": 1,
+   "done_7d": 1,
+   "first": "2026-12-07T01:04:02.186935+00:00",
+   "limits": {
+    "at": "2026-12-07T01:04:28.783364+00:00",
+    "five_hour": {
+     "used_pct": 1.0,
+     "resets_at": "2026-12-07T04:50:00+00:00"
+    },
+    "seven_day": {
+     "used_pct": 14.0,
+     "resets_at": "2026-12-09T17:00:00+00:00"
+    }
+   }
   },
   {
    "who": "David Gringras",
@@ -1188,7 +1214,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 34,
+    "issues_complete": 32,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1744,13 +1770,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84028193_18710826e1_R",
-   "type": "market_local",
-   "who": "Alexander",
-   "claimed_at": "2026-12-07T01:04:02.186935+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84026836_18720109e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -1836,6 +1855,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn84028193_18710826e1_R",
+   "type": "market_local",
+   "who": "Alexander",
+   "claimed_at": "2026-12-07T01:04:02.186935+00:00",
+   "done_at": "2026-12-07T01:04:26.530269+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions: nothing to read (prelocate_batch)"
+  },
   {
    "task_id": "ML_sn85026241_18711130e1",
    "type": "market_local",
@@ -2374,17 +2404,6 @@
    "tokens": 24468,
    "usage": "53% \u2192 55%",
    "notes": "model Opus 5.5; budget: until queue empty/stop/usage low; 3 regions; 2 local (Delaware Retail, Delaware Grain); 2 distant; uncertain: Water Lime 2 75@ ? 05; usage 53%->55% (batch of 16 read issues)"
-  },
-  {
-   "task_id": "ML_sn87058333_18700825e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T23:55:30.101623+00:00",
-   "done_at": "2026-12-07T00:08:19.989488+00:00",
-   "items": 24,
-   "tokens": 21127,
-   "usage": "53% \u2192 55%",
-   "notes": "model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 2 local (Orford, Toledo); uncertain: Toledo oats 30to?5 (broken digit); Tama City lumber list and produce-dealer ad without prices not recorded; usage 53%->55% (batch of 16 read issues)"
   }
  ],
  "released": [
