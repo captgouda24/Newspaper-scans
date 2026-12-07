@@ -1,0 +1,57 @@
+{
+ "issue": "ML_sn85038158_18740521e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 8
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 2
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.856,
+     0.172,
+     0.98,
+     0.512
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nBeeves 10(a yt\nHogs .. 5 25 5 70\nCotton 18J6\nFlock Superfine Western, 5 40 (d 5 8.5\nWhite, extra 6 70 (in 7 10\nWHEAT No. 2, Chicago p., 1",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
