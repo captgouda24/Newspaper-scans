@@ -10,7 +10,7 @@ Generated 2026-12-07 14:27 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 286121 | 0 | 0 | 105 | 0 | 2530 |
+| market_local | 286121 | 0 | 0 | 104 | 0 | 2531 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,10 +19,10 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 18 | 180 | 2223 | 0 min ago | 64% | 38% | 2026-12-09 17:00 | 0 min ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 21 | 1171 | 7228 | 0 min ago |  | 7% | 2026-12-14 02:01 | 0 min ago |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 19 | 179 | 2223 | 0 min ago | 64% | 38% | 2026-12-09 17:00 | 0 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 10 | 375 | 2636 | 0 min ago |  | 19% | 2026-12-12 09:58 | 0 min ago |
-| Lea | 2026-12-07 08:16 |  | 12 | 344 | 2875 | 28 min ago | 5% | 1% | 2026-12-12 05:00 | 11.3 h ago |
+| Lea | 2026-12-07 08:16 |  | 12 | 344 | 2875 | 28 min ago | 5% | 1% | 2026-12-12 05:00 | 11.4 h ago |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 40 | 100 | 13256 | 93 min ago | 3% | 85% | 2026-12-07 11:00 | 8.1 h ago |
 | Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 12:39 |  | 0 | 1 | 0 | 106 min ago |  |  |  |  |
 | Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 10.7 h ago | 66% | 61% | 2026-12-08 19:00 | 10.7 h ago |
@@ -99,7 +99,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn98066406_19211124e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:22 | 5 min |
 | ML_sn87057934_19211124e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:22 | 5 min |
 | ML_sn87057928_19210526e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:22 | 5 min |
-| ML_sn96076839_19210527e1_R | market_local | Alexander | 2026-12-07 14:22 | 5 min |
 | ML_sn84028473_19200827e1_R | market_local | Alexander | 2026-12-07 14:22 | 5 min |
 | ML_sn82015485_19210929e1_R | market_local | Alexander | 2026-12-07 14:22 | 5 min |
 | ML_sn82015485_19201230e1_R | market_local | Alexander | 2026-12-07 14:22 | 5 min |
@@ -131,11 +130,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83040592_18940526e1 | market_local | Lorenzo Ruffino | 2026-12-07 12:36 | 111 min |
 | ML_sn82015080_18930830e1 | market_local | Lorenzo Ruffino | 2026-12-07 12:36 | 111 min |
 | ML_sn84038335_18991130e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:36 | 111 min |
-| ML_sn84027101_18991226e1 | market_local | Lea | 2026-12-07 12:34 | 113 min |
-| ML_2018270202_18991130e1 | market_local | Lea | 2026-12-07 12:34 | 113 min |
-| ML_sn85032048_18931125e1_R | market_local | Lea | 2026-12-07 12:34 | 113 min |
-| ML_sn85032047_18930629e1_R | market_local | Lea | 2026-12-07 12:34 | 113 min |
-| ML_sn82015080_18940530e1 | market_local | Lea | 2026-12-07 12:34 | 113 min |
+| ML_sn84027101_18991226e1 | market_local | Lea | 2026-12-07 12:34 | 114 min |
+| ML_2018270202_18991130e1 | market_local | Lea | 2026-12-07 12:34 | 114 min |
+| ML_sn85032048_18931125e1_R | market_local | Lea | 2026-12-07 12:34 | 114 min |
+| ML_sn85032047_18930629e1_R | market_local | Lea | 2026-12-07 12:34 | 114 min |
+| ML_sn82015080_18940530e1 | market_local | Lea | 2026-12-07 12:34 | 114 min |
 | ML_sn85029302_18901129e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 08:57 | 5.5 h |
 | ML_sn83040110_18920827e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 5.6 h |
 | ML_2019270500_18920826e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 5.6 h |
@@ -169,7 +168,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 31.4 h |
 | MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 31.4 h |
 | MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 31.4 h |
-| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 31.4 h |
+| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 31.5 h |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 33.8 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 33.8 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 33.8 h |
@@ -179,6 +178,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn96076839_19210527e1_R | market_local | Alexander | 2026-12-07 14:27 | 5 min |  | 3 regions; reader 4 min; width 17; feeder |
 | ML_sn88078751_19220530e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 14:27 | 1 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn85029856_19211124e1 | market_local | Alexander | 2026-12-07 14:27 | 5 min |  | 3 regions; reader 4 min; width 17; feeder |
 | ML_sn84020107_19211231e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:27 | 1 min |  | 0 regions: nothing to read (feeder); lanes.py codex x5 |
@@ -203,7 +203,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn89052197_19211124e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 14:25 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
 | ML_2013218776_19211022e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 14:25 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
 | ML_sn97070614_19211125e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 14:25 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
-| ML_sn96076642_19220405e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 14:25 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
 
 ## Recently released (latest 10)
 
