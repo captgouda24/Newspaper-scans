@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-07 20:03 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-07 20:04 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -10,7 +10,7 @@ Generated 2026-12-07 20:03 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 283927 | 0 | 0 | 168 | 0 | 5017 |
+| market_local | 283927 | 0 | 0 | 167 | 0 | 5018 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,13 +19,13 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 22 | 386 | 5701 | 0 min ago | 8% | 46% | 2026-12-09 17:00 | 0 min ago |
 | Nathan Nguyen | 2026-12-07 17:34 |  | 4 | 234 | 5614 | 0 min ago | 26% | 30% | 2026-12-09 18:00 | 0 min ago |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 23 | 385 | 5701 | 0 min ago | 8% | 46% | 2026-12-09 17:00 | 0 min ago |
 | Krutarth | 2026-12-07 18:32 |  | 28 | 321 | 7385 | 1 min ago |  |  |  |  |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:02 |  | 5 | 1 | 31 | 1 min ago |  |  |  |  |
-| Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 13 | 23 | 567 | 3 min ago |  |  |  | 6 min ago |
+| Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 13 | 23 | 567 | 4 min ago |  |  |  | 6 min ago |
 | term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 83 min ago |  |  |  |  |
-| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 23 | 2938 | 38916 | 118 min ago |  | 15% | 2026-12-14 02:01 | 118 min ago |
+| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 23 | 2938 | 38916 | 119 min ago |  | 15% | 2026-12-14 02:01 | 119 min ago |
 | Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 2.9 h ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 5.3 h ago |  | 20% | 2026-12-12 09:58 | 5.3 h ago |
 | Lea | 2026-12-07 08:16 |  | 12 | 344 | 2875 | 6.1 h ago | 5% | 1% | 2026-12-12 05:00 | 17.0 h ago |
@@ -78,22 +78,22 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83035083_18740618e1 | market_local | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:02 | 1 min |
 | ML_sn85038115_18740616e1 | market_local | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:02 | 1 min |
 | ML_sn87076794_18740521e1 | market_local | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:02 | 1 min |
-| ML_sn84038485_18740618e1 | market_local | Alexander | 2026-12-07 20:02 | 1 min |
-| ML_sn84027329_18740618e1 | market_local | Alexander | 2026-12-07 20:02 | 1 min |
-| ML_sn84020109_18740618e1 | market_local | Alexander | 2026-12-07 20:02 | 1 min |
-| ML_sn88078580_18740516e1 | market_local | Alexander | 2026-12-07 20:02 | 1 min |
-| ML_sn84027186_18740515e1 | market_local | Alexander | 2026-12-07 20:02 | 1 min |
-| ML_sn84038485_18740430e1 | market_local | Alexander | 2026-12-07 20:02 | 1 min |
-| ML_sn84022835_18740430e1 | market_local | Alexander | 2026-12-07 20:02 | 1 min |
-| ML_sn85026241_18740416e1 | market_local | Alexander | 2026-12-07 20:02 | 1 min |
-| ML_sn85026421_18740212e1 | market_local | Alexander | 2026-12-07 20:02 | 1 min |
-| ML_sn85025948_18740212e1 | market_local | Alexander | 2026-12-07 20:02 | 1 min |
-| ML_sn84027691_18740521e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 20:00 | 3 min |
-| ML_sn84020109_18740521e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 20:00 | 3 min |
-| ML_sn85038115_18740519e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 20:00 | 3 min |
-| ML_sn84027398_18740423e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 20:00 | 3 min |
-| ML_sn84028194_18740418e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 20:00 | 3 min |
-| ML_sn85038222_18740416e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 20:00 | 3 min |
+| ML_sn84038485_18740618e1 | market_local | Alexander | 2026-12-07 20:02 | 2 min |
+| ML_sn84027329_18740618e1 | market_local | Alexander | 2026-12-07 20:02 | 2 min |
+| ML_sn84020109_18740618e1 | market_local | Alexander | 2026-12-07 20:02 | 2 min |
+| ML_sn88078580_18740516e1 | market_local | Alexander | 2026-12-07 20:02 | 2 min |
+| ML_sn84027186_18740515e1 | market_local | Alexander | 2026-12-07 20:02 | 2 min |
+| ML_sn84038485_18740430e1 | market_local | Alexander | 2026-12-07 20:02 | 2 min |
+| ML_sn84022835_18740430e1 | market_local | Alexander | 2026-12-07 20:02 | 2 min |
+| ML_sn85026241_18740416e1 | market_local | Alexander | 2026-12-07 20:02 | 2 min |
+| ML_sn85026421_18740212e1 | market_local | Alexander | 2026-12-07 20:02 | 2 min |
+| ML_sn85025948_18740212e1 | market_local | Alexander | 2026-12-07 20:02 | 2 min |
+| ML_sn84027691_18740521e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 20:00 | 4 min |
+| ML_sn84020109_18740521e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 20:00 | 4 min |
+| ML_sn85038115_18740519e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 20:00 | 4 min |
+| ML_sn84027398_18740423e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 20:00 | 4 min |
+| ML_sn84028194_18740418e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 20:00 | 4 min |
+| ML_sn85038222_18740416e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 20:00 | 4 min |
 | ML_sn85038121_18740521e1 | market_local | Krutarth | 2026-12-07 19:59 | 4 min |
 | ML_sn84027329_18740521e1 | market_local | Krutarth | 2026-12-07 19:59 | 4 min |
 | ML_sn83035083_18740521e1 | market_local | Krutarth | 2026-12-07 19:59 | 4 min |
@@ -107,14 +107,13 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn87076843_18740320e1 | market_local | Nathan Nguyen | 2026-12-07 19:58 | 5 min |
 | ML_sn87076843_18740515e1 | market_local | Alexander | 2026-12-07 19:58 | 6 min |
 | ML_sn85038121_18740423e1 | market_local | Alexander | 2026-12-07 19:58 | 6 min |
-| ML_sn84020109_18740423e1 | market_local | Alexander | 2026-12-07 19:58 | 6 min |
-| ML_sn85032573_18740423e1 | market_local | Krutarth | 2026-12-07 19:56 | 7 min |
-| ML_sn87076843_18740417e1 | market_local | Krutarth | 2026-12-07 19:56 | 7 min |
-| ML_sn84027186_18740417e1 | market_local | Krutarth | 2026-12-07 19:56 | 7 min |
-| ML_sn92056106_18740416e1 | market_local | Krutarth | 2026-12-07 19:56 | 7 min |
-| ML_sn84028490_18740319e1_R | market_local | Krutarth | 2026-12-07 19:56 | 7 min |
-| ML_sn85026421_18740312e1 | market_local | Krutarth | 2026-12-07 19:56 | 7 min |
-| ML_sn84020109_18740219e1 | market_local | Krutarth | 2026-12-07 19:56 | 7 min |
+| ML_sn85032573_18740423e1 | market_local | Krutarth | 2026-12-07 19:56 | 8 min |
+| ML_sn87076843_18740417e1 | market_local | Krutarth | 2026-12-07 19:56 | 8 min |
+| ML_sn84027186_18740417e1 | market_local | Krutarth | 2026-12-07 19:56 | 8 min |
+| ML_sn92056106_18740416e1 | market_local | Krutarth | 2026-12-07 19:56 | 8 min |
+| ML_sn84028490_18740319e1_R | market_local | Krutarth | 2026-12-07 19:56 | 8 min |
+| ML_sn85026421_18740312e1 | market_local | Krutarth | 2026-12-07 19:56 | 8 min |
+| ML_sn84020109_18740219e1 | market_local | Krutarth | 2026-12-07 19:56 | 8 min |
 | ML_sn88078580_18740418e1 | market_local | Krutarth | 2026-12-07 19:53 | 10 min |
 | ML_sn85026034_18740417e1 | market_local | Krutarth | 2026-12-07 19:53 | 10 min |
 | ML_sn92056106_18731225e1_R | market_local | Krutarth | 2026-12-07 19:53 | 10 min |
@@ -246,6 +245,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn84020109_18740423e1 | market_local | Alexander | 2026-12-07 20:04 | 6 min |  | 1 regions; reader 0 min; width 1; feeder |
 | ML_sn85038115_18740421e1 | market_local | Nathan Nguyen | 2026-12-07 20:03 | 5 min |  | unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prel... |
 | ML_sn85038158_18740312e1 | market_local | Alexander | 2026-12-07 20:03 | 6 min |  | 1 regions; reader 1 min; width 1; feeder |
 | ML_sn84022835_18740129e1 | market_local | Nathan Nguyen | 2026-12-07 20:03 | 5 min |  | unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prel... |
@@ -270,7 +270,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038180_18740129e1 | market_local | Krutarth | 2026-12-07 19:59 | 3 min |  | 0 regions: nothing to read (feeder); lanes.py claude x20 |
 | ML_sn84028194_18740221e1 | market_local | Nathan Nguyen | 2026-12-07 19:58 | 9 min |  | unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prel... |
 | ML_sn82016419_18740327e1 | market_local | Alexander | 2026-12-07 19:58 | 7 min |  | 3 regions; reader 0 min; width 1; feeder |
-| ML_sn84028490_18740416e1 | market_local | Nathan Nguyen | 2026-12-07 19:58 | 8 min |  | unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prel... |
 
 ## Recently released (latest 10)
 
