@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-07 19:11 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-07 19:12 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -10,7 +10,7 @@ Generated 2026-12-07 19:11 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 284271 | 0 | 0 | 118 | 0 | 4680 |
+| market_local | 284261 | 0 | 0 | 128 | 0 | 4680 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,15 +19,15 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 15 | 263 | 3615 | 0 min ago | 11% | 40% | 2026-12-09 17:00 | 58 min ago |
 | Krutarth | 2026-12-07 18:32 |  | 0 | 179 | 4837 | 0 min ago |  |  |  |  |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 5 | 263 | 3615 | 2 min ago | 11% | 40% | 2026-12-09 17:00 | 58 min ago |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 8 | 16 | 335 | 5 min ago |  |  |  | 5 min ago |
-| Nathan Nguyen | 2026-12-07 17:34 |  | 10 | 168 | 5570 | 14 min ago | 17% | 29% | 2026-12-09 18:00 | 15 min ago |
+| Nathan Nguyen | 2026-12-07 17:34 |  | 10 | 168 | 5570 | 15 min ago | 17% | 29% | 2026-12-09 18:00 | 15 min ago |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 18:42 |  | 0 | 1 | 31 | 26 min ago |  |  |  |  |
-| term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 30 min ago |  |  |  |  |
+| term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 31 min ago |  |  |  |  |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 23 | 2938 | 38916 | 66 min ago |  | 15% | 2026-12-14 02:01 | 66 min ago |
-| Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 120 min ago |  |  |  |  |
-| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 4.4 h ago |  | 20% | 2026-12-12 09:58 | 4.4 h ago |
+| Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 2.0 h ago |  |  |  |  |
+| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 4.5 h ago |  | 20% | 2026-12-12 09:58 | 4.5 h ago |
 | Lea | 2026-12-07 08:16 |  | 12 | 344 | 2875 | 5.2 h ago | 5% | 1% | 2026-12-12 05:00 | 16.1 h ago |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 40 | 100 | 13256 | 6.3 h ago | 3% | 85% | 2026-12-07 11:00 | 12.8 h ago |
 | Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 12:39 |  | 0 | 1 | 0 | 6.5 h ago |  |  |  |  |
@@ -63,26 +63,36 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn87075001_18710217e1_R | market_local | Alexander | 2026-12-07 19:09 | 2 min |
-| ML_sn87058333_18720919e1_R | market_local | Alexander | 2026-12-07 19:09 | 2 min |
-| ML_sn87058333_18720829e1_R | market_local | Alexander | 2026-12-07 19:09 | 2 min |
-| ML_sn87058333_18710427e1_R | market_local | Alexander | 2026-12-07 19:09 | 2 min |
-| ML_sn86079037_18710920e1_R | market_local | Alexander | 2026-12-07 19:09 | 2 min |
+| ML_sn87076794_18730417e1_R | market_local | Alexander | 2026-12-07 19:12 | 0 min |
+| ML_sn87076794_18730320e1_R | market_local | Alexander | 2026-12-07 19:12 | 0 min |
+| ML_sn87076794_18721121e1_R | market_local | Alexander | 2026-12-07 19:12 | 0 min |
+| ML_sn87076794_18720815e1_R | market_local | Alexander | 2026-12-07 19:12 | 0 min |
+| ML_sn87076794_18720418e1_R | market_local | Alexander | 2026-12-07 19:12 | 0 min |
+| ML_sn87076794_18720215e1_R | market_local | Alexander | 2026-12-07 19:12 | 0 min |
+| ML_sn87076794_18711019e1_R | market_local | Alexander | 2026-12-07 19:12 | 0 min |
+| ML_sn87076794_18710316e1_R | market_local | Alexander | 2026-12-07 19:12 | 0 min |
+| ML_sn87076794_18700721e1_R | market_local | Alexander | 2026-12-07 19:12 | 0 min |
+| ML_sn87075001_18710324e1_R | market_local | Alexander | 2026-12-07 19:12 | 0 min |
+| ML_sn87075001_18710217e1_R | market_local | Alexander | 2026-12-07 19:09 | 3 min |
+| ML_sn87058333_18720919e1_R | market_local | Alexander | 2026-12-07 19:09 | 3 min |
+| ML_sn87058333_18720829e1_R | market_local | Alexander | 2026-12-07 19:09 | 3 min |
+| ML_sn87058333_18710427e1_R | market_local | Alexander | 2026-12-07 19:09 | 3 min |
+| ML_sn86079037_18710920e1_R | market_local | Alexander | 2026-12-07 19:09 | 3 min |
 | ML_sn83035083_18731120e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 19:01 | 11 min |
-| ML_sn85038115_18730128e1_R | market_local | Nathan Nguyen | 2026-12-07 18:57 | 14 min |
-| ML_sn85038115_18721015e1_R | market_local | Nathan Nguyen | 2026-12-07 18:57 | 14 min |
-| ML_sn85038115_18720917e1_R | market_local | Nathan Nguyen | 2026-12-07 18:57 | 14 min |
-| ML_sn85038115_18720820e1_R | market_local | Nathan Nguyen | 2026-12-07 18:57 | 14 min |
-| ML_sn85038115_18720618e1_R | market_local | Nathan Nguyen | 2026-12-07 18:57 | 14 min |
-| ML_sn85038115_18720416e1_R | market_local | Nathan Nguyen | 2026-12-07 18:57 | 14 min |
-| ML_sn85038115_18720319e1_R | market_local | Nathan Nguyen | 2026-12-07 18:57 | 14 min |
-| ML_sn85038115_18711024e1_R | market_local | Nathan Nguyen | 2026-12-07 18:57 | 14 min |
-| ML_sn85038115_18700816e1_R | market_local | Nathan Nguyen | 2026-12-07 18:57 | 14 min |
-| ML_sn85034457_18730918e1_R | market_local | Nathan Nguyen | 2026-12-07 18:57 | 14 min |
-| ML_sn84027691_18731023e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 20 min |
-| ML_sn85038222_18730911e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 20 min |
-| ML_sn85026421_18730522e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 20 min |
-| ML_sn85034457_18700728e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 20 min |
+| ML_sn85038115_18730128e1_R | market_local | Nathan Nguyen | 2026-12-07 18:57 | 15 min |
+| ML_sn85038115_18721015e1_R | market_local | Nathan Nguyen | 2026-12-07 18:57 | 15 min |
+| ML_sn85038115_18720917e1_R | market_local | Nathan Nguyen | 2026-12-07 18:57 | 15 min |
+| ML_sn85038115_18720820e1_R | market_local | Nathan Nguyen | 2026-12-07 18:57 | 15 min |
+| ML_sn85038115_18720618e1_R | market_local | Nathan Nguyen | 2026-12-07 18:57 | 15 min |
+| ML_sn85038115_18720416e1_R | market_local | Nathan Nguyen | 2026-12-07 18:57 | 15 min |
+| ML_sn85038115_18720319e1_R | market_local | Nathan Nguyen | 2026-12-07 18:57 | 15 min |
+| ML_sn85038115_18711024e1_R | market_local | Nathan Nguyen | 2026-12-07 18:57 | 15 min |
+| ML_sn85038115_18700816e1_R | market_local | Nathan Nguyen | 2026-12-07 18:57 | 15 min |
+| ML_sn85034457_18730918e1_R | market_local | Nathan Nguyen | 2026-12-07 18:57 | 15 min |
+| ML_sn84027691_18731023e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 21 min |
+| ML_sn85038222_18730911e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 21 min |
+| ML_sn85026421_18730522e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 21 min |
+| ML_sn85034457_18700728e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 21 min |
 | ML_sn85026241_18730925e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:31 | 41 min |
 | ML_sn84038485_18730828e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:31 | 41 min |
 | ML_sn85025948_18730814e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:31 | 41 min |
