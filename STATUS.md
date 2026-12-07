@@ -10,7 +10,7 @@ Generated 2026-12-07 00:08 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2353881 | 0 | 0 | 8 | 0 | 64 |
+| market_local | 2353881 | 0 | 0 | 7 | 0 | 65 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 3 | 58 | 25455 | 0 min ago | 17% | 55% | 2026-12-08 19:00 | 0 min ago |
+| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 2 | 59 | 25528 | 0 min ago | 17% | 55% | 2026-12-08 19:00 | 0 min ago |
 | Tyler Brainard | 2026-12-07 00:07 |  | 5 | 12 | 381 | 1 min ago | 7% | 17% | 2026-12-11 16:00 | 6 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 35 min ago |  | 86% | 2026-12-11 14:00 | 35 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 3.0 h ago |  |  |  |  |
@@ -56,7 +56,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027239_18700223e1 | market_local | Tyler Brainard | 2026-12-07 00:07 | 1 min |
 | ML_sn84028490_18700713e1 | market_local | Tyler Brainard | 2026-12-07 00:07 | 1 min |
 | ML_sn87075001_18700826e1 | market_local | Ame | 2026-12-06 23:55 | 13 min |
-| ML_sn85038229_18700715e1 | market_local | Ame | 2026-12-06 23:55 | 13 min |
 | ML_sn84028385_18700713e1 | market_local | Ame | 2026-12-06 23:55 | 13 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.0 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.0 h |
@@ -73,6 +72,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn85038229_18700715e1 | market_local | Ame | 2026-12-07 00:08 | 13 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local (Fremont Retail Market, table dated June 2 1870 in July 15 i... |
 | ML_sn84027329_18700414e1 | market_local | Ame | 2026-12-07 00:08 | 13 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; 1 local (Oskaloosa Price Current, Mattison & Bro.); 2 distant (Chica... |
 | ML_sn84028490_18700420e1 | market_local | Ame | 2026-12-07 00:08 | 13 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local (Canton MARKETS); 2 distant; CAUTION: figure column not leve... |
 | ML_sn83035595_18700415e1 | market_local | Ame | 2026-12-07 00:08 | 13 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 3 regions; 2 local (Delaware Retail, Delaware Grain); 2 distant; uncertain: Wat... |
@@ -97,7 +97,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83035174_18700525e1 | market_local | Ame | 2026-12-06 23:56 | 1 min | 53% → 53% | 0 regions: nothing to read (prelocate_batch); model Opus 5.5; budget: until queue empty/stop/usage low; usage 53%->53% (prelocate only, n... |
 | ML_sn84027329_18700113e1 | market_local | Ame | 2026-12-06 23:55 | 49 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local; 1 distant; usage 49%->53% (batch of 17 read issues) |
 | ML_sn87076794_18700114e1 | market_local | Ame | 2026-12-06 23:54 | 47 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 4 regions; 2 local; 6 distant; usage 49%->53% (batch of 17 read issues) |
-| ML_sn85026309_18700112e1 | market_local | Ame | 2026-12-06 23:54 | 48 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local (Urbana, corrected by S. L. P. Stone); unclear digits marked... |
 
 ## Recently released (latest 10)
 
