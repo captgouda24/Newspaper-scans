@@ -10,7 +10,7 @@ Generated 2026-12-07 05:03 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 287811 | 0 | 0 | 65 | 0 | 626 |
+| market_local | 287811 | 0 | 0 | 64 | 0 | 627 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Lea | 2026-12-07 04:08 |  | 15 | 28 | 301 | 0 min ago | 5% | 1% | 2026-12-12 05:00 | 117 min ago |
+| Lea | 2026-12-07 04:08 |  | 14 | 29 | 333 | 0 min ago | 5% | 1% | 2026-12-12 05:00 | 117 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 12 | 78 | 1072 | 0 min ago |  | 8% | 2026-12-12 09:58 | 0 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 19 | 100 | 1723 | 1 min ago | 5% | 17% | 2026-12-09 17:00 | 1 min ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 16 | 30 | 230 | 12 min ago |  | 1% | 2026-12-14 02:01 | 12 min ago |
@@ -102,7 +102,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84029838_18851231e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:42 | 21 min |
 | ML_sn96077385_18861231e1 | market_local | Lea | 2026-12-07 04:35 | 28 min |
 | ML_sn84028296_18861125e1_R | market_local | Lea | 2026-12-07 04:35 | 28 min |
-| ML_sn85038222_18721121e1 | market_local | Lea | 2026-12-07 04:35 | 28 min |
 | ML_sn85032814_18861125e1 | market_local | Lea | 2026-12-07 04:35 | 28 min |
 | ML_sn84028490_18781226e1_R | market_local | Lea | 2026-12-07 04:35 | 28 min |
 | ML_sn85032490_18861226e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:08 | 55 min |
@@ -128,7 +127,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 22.0 h |
 | MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 22.0 h |
 | MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 22.0 h |
-| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 22.0 h |
+| MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 22.1 h |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 24.4 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 24.4 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 24.4 h |
@@ -138,6 +137,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn85038222_18721121e1 | market_local | Lea | 2026-12-07 05:03 | 28 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
 | ML_sn83035083_18781226e1 | market_local | Lea | 2026-12-07 05:03 | 28 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
 | ML_sn87076843_18870414e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 05:03 | 20 min |  | budget: continuous five-reader run; recovered previously validated output after queue lock permission failure; raw output backed up local... |
 | ML_sn87076916_18870105e1 | market_local | Lea | 2026-12-07 05:03 | 28 min |  | 0 regions: nothing to read (feeder); lanes.py claude x16 |
@@ -162,7 +162,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn88077272_18791127e1_R | market_local | Alexander | 2026-12-07 04:58 | 1 min |  | 0 regions: nothing to read (feeder) |
 | ML_sn85038088_18781226e1_R | market_local | Alexander | 2026-12-07 04:58 | 5 min |  | 2 regions; reader 0 min; width 2; feeder |
 | ML_sn85033781_18790829e1_R | market_local | Alexander | 2026-12-07 04:57 | 5 min |  | 2 regions; reader 0 min; width 2; feeder |
-| ML_sn85026241_18800527e1_R | market_local | Alexander | 2026-12-07 04:57 | 5 min |  | 1 regions; reader 1 min; width 2; feeder |
 
 ## Recently released (latest 10)
 
