@@ -1,0 +1,20 @@
+{
+  "schema": "market_local/v1",
+  "issue": "ML_sn83040198_18871124e1",
+  "pages_checked": [],
+  "reports": [],
+  "screen": {
+    "regions": 0,
+    "pages_without_ocr": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "notes": "BLOCKED: No images were prefetched; regions.json records issue lookup failure for all eight pages. Retried the permitted page 1 overview fetch; loc.gov returned HTTP 503 through five retries and the fetch ended with overview FAILED. No page images inspected. Issue remains incomplete and must be retried; empty reports does not establish absence of markets."
+}
