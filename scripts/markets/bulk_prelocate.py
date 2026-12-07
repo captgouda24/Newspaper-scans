@@ -1,0 +1,157 @@
+"""Pre-locate market reports for every issue of whole Chronicling America batches from LoC's bulk OCR files, with no
+per-issue requests to loc.gov, and publish the result to Hugging Face.
+
+  python3 -I scripts/markets/bulk_prelocate.py --index INDEX.tsv.gz --titles TITLES.json --batches B1 B2 ...
+  python3 -I scripts/markets/bulk_prelocate.py --index ... --titles ... --states Kansas Nebraska Iowa Ohio Michigan
+
+Why: the per-issue route needs one loc.gov JSON lookup per issue (limit 20 a minute) plus one OCR file per page, which
+caps one machine at about 15 issues a minute. LoC also publishes each batch's OCR as one file
+(https://chroniclingamerica.loc.gov/data/ocr/<batch>.tar.bz2: every page's ALTO, with the page image's file name).
+One download covers thousands of issues. From the ALTO this script finds the market-like regions exactly as
+prelocate.py does, and builds each page's IIIF image address from the ALTO's <fileName>, so readers can fetch zooms
+without the JSON lookup too.
+
+Output, per batch: market_local/bulk_regions/<batch>.jsonl.gz in the Hugging Face dataset captgouda24/newspaper-ads-data
+(public domain OCR-derived data), one line per issue of our index:
+  {"issue": "ML_<lccn>_<YYYYMMDD>e<ed>", "pages": [{"page_seq", "ocr", "candidates", "iiif_base"}], "regions": [...],
+   "pages_without_ocr": [...]}
+Batches already uploaded are skipped. Progress: work/bulk/log.txt. The tar file is deleted after each batch.
+"""
+import argparse, collections, csv, gzip, io, json, os, re, subprocess, sys, tarfile, time
+from pathlib import Path
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import prelocate  # noqa: E402
+
+ROOT = Path(HERE).parents[1]
+REPO = "captgouda24/newspaper-ads-data"
+URL = "https://chroniclingamerica.loc.gov/data/ocr/{}.tar.bz2"
+UA = "newspaper-scans research (bulk OCR, one batch at a time; github.com/captgouda24/Newspaper-scans)"
+WORK = ROOT / "work" / "bulk"
+
+
+def log(msg):
+    line = f"{time.strftime('%Y-%m-%d %H:%M:%S')} {msg}"
+    print(line, flush=True)
+    with open(WORK / "log.txt", "a") as f:
+        f.write(line + "\n")
+
+
+def uploaded():
+    from huggingface_hub import HfApi
+    try:
+        return {Path(f).name.removesuffix(".jsonl.gz") for f in HfApi().list_repo_files(REPO, repo_type="dataset")
+                if f.startswith("market_local/bulk_regions/")}
+    except Exception as e:
+        log(f"could not list the HF dataset ({e}); assuming nothing uploaded")
+        return set()
+
+
+def want_by_batch(index, titles, states):
+    T = json.load(open(titles)) if titles else {}
+    out = collections.defaultdict(dict)       # batch -> {issue id: row}
+    for r in csv.DictReader(gzip.open(index, "rt"), delimiter="\t"):
+        if states and T.get(r["lccn"], {}).get("state") not in states:
+            continue
+        tid = f"ML_{r['lccn']}_{r['dateed'][:8]}e{int(r['edition'])}"
+        out[r["batch"]][tid] = r
+    return out
+
+
+def awardee(batch):
+    return batch.split("_")[0]
+
+
+def process(batch, issues):
+    WORK.mkdir(parents=True, exist_ok=True)
+    tf = WORK / f"{batch}.tar.bz2"
+    t0 = time.time()
+    for k in range(4):
+        r = subprocess.run(["curl", "-sfL", "-A", UA, "--max-time", "7200", "-o", str(tf), URL.format(batch)])
+        if r.returncode == 0 and tf.exists():
+            break
+        time.sleep(60 * 2 ** k)
+    else:
+        log(f"{batch}: download failed")
+        return None
+    mb = tf.stat().st_size / 1e6
+    t_dl = time.time() - t0
+    pages = collections.defaultdict(dict)    # issue id -> {seq: (summary, regions)}
+    tmp = WORK / "page.xml"
+    with tarfile.open(tf, "r:bz2") as tar:
+        for m in tar:
+            mm = re.match(r"(sn\w+)/(\d{4})/(\d\d)/(\d\d)/ed-(\d+)/seq-(\d+)/ocr\.xml$", m.name)
+            if not mm:
+                continue
+            lccn, y, mo, d, ed, seq = mm.groups()
+            tid = f"ML_{lccn}_{y}{mo}{d}e{int(ed)}"
+            if tid not in issues:
+                continue
+            tmp.write_bytes(tar.extractfile(m).read())
+            seq = int(seq)
+            p = {"page_id": f"{lccn}_{y}{mo}{d}_e{int(ed)}_s{seq:02d}", "page_seq": seq}
+            try:
+                pg, rs = prelocate.page_regions(str(tmp), p)
+                head = tmp.read_bytes()[:4000].decode("utf-8", "replace")
+                fn = re.search(r"<fileName>([^<]+)\.(?:tif|jp2)</fileName>", head)
+                if fn:
+                    pg["iiif_base"] = ("https://tile.loc.gov/image-services/iiif/service:ndnp:" + awardee(batch) +
+                                       ":batch_" + batch + ":data:" + fn.group(1).replace("/", ":"))
+            except Exception as e:
+                pg, rs = {"page_seq": seq, "ocr": False, "note": f"OCR unreadable: {e}"}, []
+            pages[tid][seq] = (pg, rs)
+    tf.unlink()
+    out = WORK / f"{batch}.jsonl.gz"
+    n_reg = 0
+    with gzip.open(out, "wt") as f:
+        for tid, row in issues.items():
+            got = pages.get(tid, {})
+            n = int(row["n_pages"])
+            pl, regs, no = [], [], []
+            for s in range(1, n + 1):
+                if s in got:
+                    pl.append(got[s][0]); regs += got[s][1]
+                    if not got[s][0].get("ocr"):
+                        no.append(s)
+                else:
+                    pl.append({"page_seq": s, "ocr": False, "note": "no OCR in the bulk file"}); no.append(s)
+            n_reg += len(regs)
+            f.write(json.dumps({"issue": tid, "pages": pl, "regions": regs, "pages_without_ocr": no}) + "\n")
+    from huggingface_hub import HfApi
+    for k in range(4):
+        try:
+            HfApi().upload_file(path_or_fileobj=str(out), path_in_repo=f"market_local/bulk_regions/{batch}.jsonl.gz",
+                                repo_id=REPO, repo_type="dataset", commit_message=f"bulk_regions: {batch}")
+            break
+        except Exception as e:
+            log(f"{batch}: upload failed ({e}); retrying")
+            time.sleep(30 * 2 ** k)
+    else:
+        return None
+    found = sum(1 for t in issues if t in pages)
+    log(f"{batch}: {mb:.0f} MB in {t_dl:.0f} s; {found}/{len(issues)} issues in the bulk file; {n_reg} regions; "
+        f"{time.time() - t0:.0f} s in all")
+    out.unlink()
+    return found
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--index", required=True)
+    ap.add_argument("--titles", required=True)
+    ap.add_argument("--states", nargs="*", default=None)
+    ap.add_argument("--batches", nargs="*", default=None)
+    a = ap.parse_args()
+    WORK.mkdir(parents=True, exist_ok=True)
+    want = want_by_batch(a.index, a.titles, set(a.states) if a.states else None)
+    done = uploaded()
+    order = a.batches or sorted(want, key=lambda b: -len(want[b]))    # most issues first
+    todo = [b for b in order if b in want and b not in done]
+    log(f"{len(todo)} batches to do ({len(done)} already on HF), {sum(len(want[b]) for b in todo):,} issues")
+    for b in todo:
+        process(b, want[b])
+
+
+if __name__ == "__main__":
+    main()

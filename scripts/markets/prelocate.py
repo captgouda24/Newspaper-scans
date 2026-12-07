@@ -52,6 +52,20 @@ def merge(boxes):
     return out
 
 
+def page_regions(fp, p):
+    """Market-like regions on one page from its ALTO file: (page summary, regions). Used here and by bulk_prelocate.py."""
+    cs = [c for c in locate.candidates(locate.lines(fp)) if screen.market_like(c)]
+    boxes = [[max(0, c["bbox"][0] - 0.01), max(0, c["bbox"][1] - 0.04), min(1, c["bbox"][2] + 0.01), min(1, c["bbox"][3] + 0.04)]
+             for c in cs]
+    regions = []
+    for b in merge(boxes):
+        txt = " ".join(c["text"][:200] for c in cs if c["bbox"][0] >= b[0] - 0.02 and c["bbox"][1] >= b[1] - 0.02
+                       and c["bbox"][2] <= b[2] + 0.02 and c["bbox"][3] <= b[3] + 0.02)
+        regions.append(dict(page_id=p["page_id"], page_seq=p["page_seq"], box=[round(v, 3) for v in b],
+                            ocr_hint=txt[:160], distant_hint=bool(DIST.search(txt))))
+    return dict(page_seq=p["page_seq"], ocr=True, candidates=len(cs)), regions
+
+
 def main():
     if len(sys.argv) != 3:
         sys.exit(__doc__)
@@ -68,17 +82,11 @@ def main():
         if not os.path.exists(fp):
             no_ocr.append(p["page_seq"]); pages.append(dict(page_seq=p["page_seq"], ocr=False, note=note)); continue
         try:
-            cs = [c for c in locate.candidates(locate.lines(fp)) if screen.market_like(c)]
+            pg, rs = page_regions(fp, p)
         except Exception as e:
             no_ocr.append(p["page_seq"]); pages.append(dict(page_seq=p["page_seq"], ocr=False, note=f"OCR unreadable: {e}")); continue
-        pages.append(dict(page_seq=p["page_seq"], ocr=True, candidates=len(cs)))
-        boxes = [[max(0, c["bbox"][0] - 0.01), max(0, c["bbox"][1] - 0.04), min(1, c["bbox"][2] + 0.01), min(1, c["bbox"][3] + 0.04)]
-                 for c in cs]
-        for b in merge(boxes):
-            txt = " ".join(c["text"][:200] for c in cs if c["bbox"][0] >= b[0] - 0.02 and c["bbox"][1] >= b[1] - 0.02
-                           and c["bbox"][2] <= b[2] + 0.02 and c["bbox"][3] <= b[3] + 0.02)
-            regions.append(dict(page_id=p["page_id"], page_seq=p["page_seq"], box=[round(v, 3) for v in b],
-                                ocr_hint=txt[:160], distant_hint=bool(DIST.search(txt))))
+        pages.append(pg)
+        regions += rs
     iid = P["task_id"]
     json.dump(dict(issue=iid, pages=pages, regions=regions, pages_without_ocr=no_ocr), open(os.path.join(W, "regions.json"), "w"), indent=1)
     out = os.path.join(W, "out", "issue.json")
