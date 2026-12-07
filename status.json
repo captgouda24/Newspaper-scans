@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T21:07:05.944957+00:00",
+ "generated": "2026-12-07T21:07:32.389316+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 283617,
    "held": 0,
    "pilot": 0,
-   "claimed": 177,
+   "claimed": 176,
    "stale": 0,
-   "done": 5334
+   "done": 5335
   },
   "market_tables": {
    "ready": 10,
@@ -66,7 +66,7 @@
   "printed_pages_per_image": 2
  },
  "local_markets": {
-  "expected_left": 141068,
+  "expected_left": 141067,
   "expected_note": "sample left plus expected reads after the screen; 228 of 503 fully sampled paper-decades print local markets",
   "screen_total": 24216,
   "screen_done": 2207,
@@ -76,31 +76,31 @@
   "issues_skipped": 13511,
   "issues_total": 288419,
   "issues_quarterly": 0,
-  "issues_done": 4658,
-  "issues_with_local": 1658,
-  "price_rows": 62707,
+  "issues_done": 4659,
+  "issues_with_local": 1659,
+  "price_rows": 62723,
   "papers_total": 2872,
   "papers_seen": 269,
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-07T21:07:07.238631+00:00",
+  "generated": "2026-12-07T21:07:33.598018+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Alexander",
     "status": "working",
-    "open": 18,
+    "open": 17,
     "open_by_type": {
-     "market_local": 18
+     "market_local": 17
     },
     "oldest_claim": "2026-12-07T19:34:55.210638+00:00",
-    "last": "2026-12-07T21:07:03.120358+00:00",
+    "last": "2026-12-07T21:07:29.355209+00:00",
     "done_1h": 185,
-    "done_24h": 579,
-    "done_7d": 579,
-    "hours_7d": 12.03,
-    "per_hour_7d": 48.1
+    "done_24h": 580,
+    "done_7d": 580,
+    "hours_7d": 12.04,
+    "per_hour_7d": 48.2
    },
    {
     "who": "Nathan Nguyen",
@@ -137,7 +137,7 @@
     "open_by_type": {},
     "oldest_claim": "",
     "last": "2026-12-07T20:37:38.588508+00:00",
-    "done_1h": 26,
+    "done_1h": 25,
     "done_24h": 31,
     "done_7d": 31,
     "hours_7d": 0.62,
@@ -213,7 +213,7 @@
     "oldest_claim": "2026-12-07T07:20:10.798111+00:00",
     "last": "2026-12-07T12:54:34.374933+00:00",
     "done_1h": 0,
-    "done_24h": 74,
+    "done_24h": 73,
     "done_7d": 100,
     "hours_7d": 6.93,
     "per_hour_7d": 14.4
@@ -590,23 +590,23 @@
    }
   ],
   "types": {
-   "market_local": {
-    "done_1h": 293,
-    "done_24h": 5334,
-    "done_7d": 5334,
-    "hours_7d": 70.9,
-    "people_7d": 17,
-    "items_7d": 71046,
-    "tokens_7d": 13095754,
-    "week_pct": 105.0,
-    "week_pct_tasks": 4284,
-    "per_person_hour": 75.2,
-    "left": 141068,
-    "left_note": "sample left plus expected reads after the screen; 228 of 503 fully sampled paper-decades print local markets",
-    "person_hours_left": 1875,
-    "week_pct_per_task": 0.025,
-    "weekly_allowances_left": 34.6,
-    "tokens_per_task": 2455
+   "dun_refbook_pages": {
+    "done_1h": 0,
+    "done_24h": 0,
+    "done_7d": 27,
+    "hours_7d": 19.76,
+    "people_7d": 7,
+    "items_7d": 70637,
+    "tokens_7d": 6752963,
+    "week_pct": 8.0,
+    "week_pct_tasks": 9,
+    "per_person_hour": 1.4,
+    "left": 16476,
+    "left_note": "",
+    "person_hours_left": 12058,
+    "week_pct_per_task": 0.889,
+    "weekly_allowances_left": 146.5,
+    "tokens_per_task": 250110
    },
    "ads_page": {
     "done_1h": 0,
@@ -626,27 +626,27 @@
     "weekly_allowances_left": null,
     "tokens_per_task": 320288
    },
-   "dun_refbook_pages": {
-    "done_1h": 0,
-    "done_24h": 0,
-    "done_7d": 27,
-    "hours_7d": 19.76,
-    "people_7d": 7,
-    "items_7d": 70637,
-    "tokens_7d": 6752963,
-    "week_pct": 8.0,
-    "week_pct_tasks": 9,
-    "per_person_hour": 1.4,
-    "left": 16476,
-    "left_note": "",
-    "person_hours_left": 12058,
-    "week_pct_per_task": 0.889,
-    "weekly_allowances_left": 146.5,
-    "tokens_per_task": 250110
+   "market_local": {
+    "done_1h": 292,
+    "done_24h": 5335,
+    "done_7d": 5335,
+    "hours_7d": 70.91,
+    "people_7d": 17,
+    "items_7d": 71062,
+    "tokens_7d": 13095754,
+    "week_pct": 105.0,
+    "week_pct_tasks": 4285,
+    "per_person_hour": 75.2,
+    "left": 141067,
+    "left_note": "sample left plus expected reads after the screen; 228 of 503 fully sampled paper-decades print local markets",
+    "person_hours_left": 1875,
+    "week_pct_per_task": 0.025,
+    "weekly_allowances_left": 34.6,
+    "tokens_per_task": 2455
    },
    "map_edges": {
     "done_1h": 0,
-    "done_24h": 5,
+    "done_24h": 4,
     "done_7d": 30,
     "hours_7d": 1.86,
     "people_7d": 2,
@@ -700,7 +700,7 @@
    }
   },
   "working_now": 4,
-  "done_1h": 293,
+  "done_1h": 292,
   "done_24h": 5339,
   "hours_24h": 71.0
  },
@@ -816,7 +816,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -966,7 +966,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -997,7 +997,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -1077,7 +1077,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1141,7 +1141,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 4,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1369,7 +1369,7 @@
      "items": 11929
     }
    },
-   "done_24h": 74,
+   "done_24h": 73,
    "done_7d": 100,
    "first": "2026-12-06T19:21:53.046870+00:00",
    "limits": {
@@ -1472,21 +1472,21 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 579,
-   "items": 8723,
-   "last": "2026-12-07T21:07:03.120358+00:00",
-   "open": 18,
+   "done": 580,
+   "items": 8739,
+   "last": "2026-12-07T21:07:29.355209+00:00",
+   "open": 17,
    "by_type": {
     "market_local": {
-     "tasks": 579,
-     "items": 8723
+     "tasks": 580,
+     "items": 8739
     }
    },
-   "done_24h": 579,
-   "done_7d": 579,
+   "done_24h": 580,
+   "done_7d": 580,
    "first": "2026-12-07T01:04:02.182168+00:00",
    "limits": {
-    "at": "2026-12-07T21:07:04.904347+00:00",
+    "at": "2026-12-07T21:07:31.472250+00:00",
     "five_hour": {
      "used_pct": 35.0,
      "resets_at": "2026-12-08T00:50:00+00:00"
@@ -1507,7 +1507,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 26,
+    "issues_complete": 31,
     "market_reports": 69,
     "quotes": 763
    },
@@ -2573,13 +2573,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn85026034_18741218e1",
-   "type": "market_local",
-   "who": "Alexander",
-   "claimed_at": "2026-12-07T21:02:29.066219+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn87076794_18731016e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
@@ -3380,6 +3373,17 @@
  ],
  "recent_done": [
   {
+   "task_id": "ML_sn85026034_18741218e1",
+   "type": "market_local",
+   "who": "Alexander",
+   "claimed_at": "2026-12-07T21:02:29.066219+00:00",
+   "done_at": "2026-12-07T21:07:29.355209+00:00",
+   "items": 16,
+   "tokens": 0,
+   "usage": "",
+   "notes": "1 regions; reader 0 min; width 1; feeder"
+  },
+  {
    "task_id": "ML_sn85026034_18741127e1",
    "type": "market_local",
    "who": "Alexander",
@@ -3913,17 +3917,6 @@
    "who": "Alexander",
    "claimed_at": "2026-12-07T20:48:52.698751+00:00",
    "done_at": "2026-12-07T20:49:57.882614+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions: nothing to read (feeder)"
-  },
-  {
-   "task_id": "ML_sn85032573_18741126e1",
-   "type": "market_local",
-   "who": "Alexander",
-   "claimed_at": "2026-12-07T20:48:52.696344+00:00",
-   "done_at": "2026-12-07T20:49:57.880617+00:00",
    "items": 0,
    "tokens": 0,
    "usage": "",
