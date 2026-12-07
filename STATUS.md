@@ -10,7 +10,7 @@ Generated 2026-12-07 00:06 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2353874 | 0 | 0 | 27 | 0 | 52 |
+| market_local | 2353874 | 0 | 0 | 26 | 0 | 53 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,8 +19,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 15 | 46 | 25156 | 0 min ago | 17% | 55% | 2026-12-08 19:00 | 0 min ago |
-| Tyler Brainard | 2026-12-06 23:59 |  | 0 | 12 | 381 | 3 min ago | 7% | 17% | 2026-12-11 16:00 | 3 min ago |
+| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 14 | 47 | 25156 | 0 min ago | 17% | 55% | 2026-12-08 19:00 | 0 min ago |
+| Tyler Brainard | 2026-12-06 23:59 |  | 0 | 12 | 381 | 4 min ago | 7% | 17% | 2026-12-11 16:00 | 4 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 12 | 21 | 4954 | 12 min ago |  | 86% | 2026-12-11 14:00 | 32 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 2.9 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 3.0 h ago | 35% | 85% | 2026-12-07 11:00 | 3.0 h ago |
@@ -53,7 +53,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83035595_18701230e1 | market_local | Ame | 2026-12-06 23:55 | 11 min |
 | ML_sn82015486_18701124e1 | market_local | Ame | 2026-12-06 23:55 | 11 min |
 | ML_sn84028490_18701021e1 | market_local | Ame | 2026-12-06 23:55 | 11 min |
-| ML_sn86079037_18700831e1 | market_local | Ame | 2026-12-06 23:55 | 11 min |
 | ML_sn84027183_18700830e1 | market_local | Ame | 2026-12-06 23:55 | 11 min |
 | ML_sn87075001_18700826e1 | market_local | Ame | 2026-12-06 23:55 | 11 min |
 | ML_sn83035595_18700826e1 | market_local | Ame | 2026-12-06 23:55 | 11 min |
@@ -92,6 +91,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn86079037_18700831e1 | market_local | Ame | 2026-12-07 00:06 | 11 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; Martin's Wanted notice, no prices; no market; usage 53%->55% (batch ... |
 | ML_sn85038121_18700421e1 | market_local | Ame | 2026-12-07 00:06 | 11 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; Allemong & Co. grocer ad, no prices; no market; usage 53%->55% (batc... |
 | ML_sn87075001_18701230e1 | market_local | Tyler Brainard | 2026-12-07 00:02 | 3 min |  | budget: 10 tasks; workers general-purpose (scan-worker type not loaded, session started before clone); opus medium |
 | ML_sn83035595_18701125e1 | market_local | Tyler Brainard | 2026-12-07 00:02 | 3 min |  | budget: 10 tasks; workers general-purpose (scan-worker type not loaded, session started before clone); opus medium |
@@ -116,7 +116,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn82015486_18700414e1 | market_local | Ame | 2026-12-06 23:53 | 46 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; 3-col MARKETS table: White Cloud local, St. Joseph recorded local (n... |
 | ML_sn84028490_18700112e1 | market_local | Ame | 2026-12-06 23:53 | 46 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local report; 3 distant (Cincinnati, Chicago, Cleveland); usage 49... |
 | ML_sn85038121_18700120e1 | market_local | Ame | 2026-12-06 23:53 | 47 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local report; usage 49%->53% (batch of 17 read issues) |
-| ML_sn84024207_18700414e1 | market_local | Ame | 2026-12-06 23:53 | 46 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 3 distant (Cincinnati, Baltimore, NY); usage 49%->53% (batch of 17 r... |
 
 ## Recently released (latest 10)
 

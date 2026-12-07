@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:06:14.676443+00:00",
+ "generated": "2026-12-07T00:06:22.263901+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 2353874,
    "held": 0,
    "pilot": 0,
-   "claimed": 27,
+   "claimed": 26,
    "stale": 0,
-   "done": 52
+   "done": 53
   },
   "market_tables": {
    "ready": 10,
@@ -67,14 +67,14 @@
  },
  "local_markets": {
   "screen_total": 26723,
-  "screen_done": 9,
+  "screen_done": 10,
   "eras_total": 6265,
   "eras_open": 17,
   "eras_closed": 0,
   "issues_skipped": 0,
   "issues_total": 2353952,
   "issues_quarterly": 0,
-  "issues_done": 51,
+  "issues_done": 52,
   "issues_with_local": 20,
   "price_rows": 921,
   "papers_total": 3173,
@@ -135,7 +135,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -246,7 +246,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -357,7 +357,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 1,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -365,13 +365,13 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 46,
+   "done": 47,
    "items": 25156,
-   "last": "2026-12-07T00:06:10.345521+00:00",
-   "open": 15,
+   "last": "2026-12-07T00:06:19.379059+00:00",
+   "open": 14,
    "by_type": {
     "market_local": {
-     "tasks": 28,
+     "tasks": 29,
      "items": 645
     },
     "dun_refbook_pages": {
@@ -383,11 +383,11 @@
      "items": 399
     }
    },
-   "done_24h": 44,
-   "done_7d": 46,
+   "done_24h": 45,
+   "done_7d": 47,
    "first": "2026-12-05T21:42:58.801741+00:00",
    "limits": {
-    "at": "2026-12-07T00:06:12.687059+00:00",
+    "at": "2026-12-07T00:06:21.557481+00:00",
     "five_hour": {
      "used_pct": 17.0,
      "resets_at": "2026-12-07T04:50:00+00:00"
@@ -622,7 +622,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 94,
+    "issues_complete": 92,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1225,13 +1225,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn86079037_18700831e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T23:55:30.113340+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84024207_18700224e1",
    "type": "market_local",
    "who": "Claude (owner session)",
@@ -1261,6 +1254,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn86079037_18700831e1",
+   "type": "market_local",
+   "who": "Ame",
+   "claimed_at": "2026-12-06T23:55:30.113340+00:00",
+   "done_at": "2026-12-07T00:06:19.379059+00:00",
+   "items": 0,
+   "tokens": 14372,
+   "usage": "53% \u2192 55%",
+   "notes": "model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; Martin's Wanted notice, no prices; no market; usage 53%->55% (batch of 16 read issues)"
+  },
   {
    "task_id": "ML_sn85038121_18700421e1",
    "type": "market_local",
@@ -1799,17 +1803,6 @@
    "tokens": 21850,
    "usage": "49% \u2192 49%",
    "notes": "2 regions p2-3: McArthur Market p3 (30 rows); p2 store ad skipped; model: Opus 5.5 (claude-opus-5-5), scan-worker; budget: 3 tasks this session; batch of 3 run in parallel, usage 49%->49% for whole batch"
-  },
-  {
-   "task_id": "ML_sn84027186_18700114e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T22:41:14.268782+00:00",
-   "done_at": "2026-12-06T22:46:46.463437+00:00",
-   "items": 0,
-   "tokens": 19151,
-   "usage": "49% \u2192 49%",
-   "notes": "3 regions p1-2: retail/coal ads, tax valuation schedule, Poor Farm accounts; no market report; model: Opus 5.5 (claude-opus-5-5), scan-worker; budget: 3 tasks this session; batch of 3 run in parallel, usage 49%->49% for whole batch"
   }
  ],
  "released": [
