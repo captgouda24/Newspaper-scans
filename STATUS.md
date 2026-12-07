@@ -10,7 +10,7 @@ Generated 2026-12-07 09:02 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 287557 | 0 | 0 | 119 | 0 | 866 |
+| market_local | 287558 | 0 | 0 | 118 | 0 | 866 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -21,7 +21,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 62 | 99 | 449 | 4 min ago |  | 2% | 2026-12-14 02:01 | 9 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 15 | 130 | 1462 | 5 min ago |  | 12% | 2026-12-12 09:58 | 5 min ago |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 6 | 124 | 1987 | 5 min ago | 93% | 29% | 2026-12-09 17:00 | 5 min ago |
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 5 | 124 | 1987 | 5 min ago | 93% | 29% | 2026-12-09 17:00 | 5 min ago |
 | Lorenzo Ruffino | 2026-12-07 08:20 | dun_refbook_pages: pass | 23 | 47 | 12665 | 9 min ago | 3% | 85% | 2026-12-07 11:00 | 2.6 h ago |
 | Lea | 2026-12-07 08:16 |  | 10 | 106 | 743 | 10 min ago | 5% | 1% | 2026-12-12 05:00 | 5.9 h ago |
 | Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 05:50 |  | 0 | 0 | 0 | 3.2 h ago |  |  |  |  |
@@ -108,7 +108,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_2010270510_18921203e1 | market_local | Alexander | 2026-12-07 08:56 | 6 min |
 | ML_sn84028272_18921130e1 | market_local | Alexander | 2026-12-07 08:56 | 6 min |
 | ML_2017270210_18920526e1 | market_local | Alexander | 2026-12-07 08:56 | 6 min |
-| ML_sn85029079_18911230e1 | market_local | Alexander | 2026-12-07 08:56 | 6 min |
 | ML_2017270209_18891221e1 | market_local | Alexander | 2026-12-07 08:56 | 6 min |
 | ML_sn96077142_18921126e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 08:54 | 8 min |
 | ML_sn87075048_18921126e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 08:54 | 8 min |
@@ -161,7 +160,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn82015485_18880526e1_R | market_local | Lorenzo Ruffino | 2026-12-07 07:49 | 73 min |
 | ML_2017270208_18891130e1_R | market_local | Lorenzo Ruffino | 2026-12-07 07:49 | 73 min |
 | ML_2017270208_18890904e1_R | market_local | Lorenzo Ruffino | 2026-12-07 07:49 | 73 min |
-| ML_sn84029853_18891127e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 07:38 | 83 min |
+| ML_sn84029853_18891127e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 07:38 | 84 min |
 | ML_sn84029838_18900424e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 07:36 | 86 min |
 | ML_sn85032490_18900313e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 07:36 | 86 min |
 | ML_sn84030038_18880810e1_R | market_local | Lorenzo Ruffino | 2026-12-07 07:20 | 102 min |
@@ -223,6 +222,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 09:02 | ML_sn85029079_18911230e1 | Alexander | prelocate failed |
 | 2026-12-07 09:02 | ML_sn85029079_18920720e1 | Alexander | prelocate failed |
 | 2026-12-07 09:02 | ML_sn84029838_18870526e1_R | Alexander | prelocate failed |
 | 2026-12-07 09:02 | ML_sn84027670_18900828e1_R | Alexander | prelocate failed |
@@ -232,4 +232,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 08:58 | ML_sn84029136_18920128e1 | Nicholas Decker (GPT-6.1 Sol, medium) | scan preparation failed |
 | 2026-12-07 08:58 | ML_sn84029853_18921125e1 | Nicholas Decker (GPT-6.1 Sol, medium) | scan preparation failed |
 | 2026-12-07 08:58 | ML_2020271950_18920921e1 | Nicholas Decker (GPT-6.1 Sol, medium) | scan preparation failed |
-| 2026-12-07 08:58 | ML_sn85029677_18900725e1 | Nicholas Decker (GPT-6.1 Sol, medium) | scan preparation failed |
