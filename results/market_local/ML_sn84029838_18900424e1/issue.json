@@ -1,0 +1,16 @@
+{
+  "schema": "market_local/v1",
+  "issue": "ML_sn84029838_18900424e1",
+  "pages_checked": [],
+  "reports": [],
+  "screen": {
+    "regions": 0,
+    "pages_without_ocr": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "notes": "UNREAD: Lane 3 retried the page 1 overview fetch; loc.gov returned HTTP 503 through all five retries and ended with overview FAILED. No images were available to inspect. Region metadata records lookup failure for all four pages; previous lanes also reported repeated HTTP 503. Presence of market reports is undetermined; issue needs retry. Lane stopped early because the image source remained unavailable."
+}
