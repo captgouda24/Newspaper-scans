@@ -10,7 +10,7 @@ Generated 2026-12-07 18:50 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 284372 | 0 | 0 | 109 | 0 | 4582 |
+| market_local | 284362 | 0 | 0 | 119 | 0 | 4582 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,14 +19,14 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Krutarth | 2026-12-07 18:32 |  | 1 | 98 | 2629 | 0 min ago |  |  |  |  |
-| term1ght (GPT-6.1 Sol, medium) | 2026-12-07 18:42 |  | 0 | 1 | 31 | 4 min ago |  |  |  |  |
+| Krutarth | 2026-12-07 18:32 |  | 11 | 98 | 2629 | 0 min ago |  |  |  |  |
+| term1ght (GPT-6.1 Sol, medium) | 2026-12-07 18:42 |  | 0 | 1 | 31 | 5 min ago |  |  |  |  |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 3 | 9 | 192 | 7 min ago |  |  |  | 7 min ago |
 | term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 9 min ago |  |  |  |  |
 | Nathan Nguyen | 2026-12-07 17:34 |  | 10 | 158 | 5560 | 27 min ago | 11% | 28% | 2026-12-09 18:00 | 27 min ago |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 0 | 263 | 3615 | 36 min ago | 11% | 40% | 2026-12-09 17:00 | 36 min ago |
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 0 | 263 | 3615 | 37 min ago | 11% | 40% | 2026-12-09 17:00 | 37 min ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 23 | 2938 | 38916 | 45 min ago |  | 15% | 2026-12-14 02:01 | 45 min ago |
-| Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 98 min ago |  |  |  |  |
+| Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 99 min ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 4.1 h ago |  | 20% | 2026-12-12 09:58 | 4.1 h ago |
 | Lea | 2026-12-07 08:16 |  | 12 | 344 | 2875 | 4.8 h ago | 5% | 1% | 2026-12-12 05:00 | 15.7 h ago |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 40 | 100 | 13256 | 5.9 h ago | 3% | 85% | 2026-12-07 11:00 | 12.4 h ago |
@@ -38,7 +38,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 17.9 h ago |  |  |  |  |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 18.3 h ago |  | 86% | 2026-12-11 14:00 | 18.3 h ago |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 18.7 h ago | 18% | 18% | 2026-12-11 16:00 | 18.7 h ago |
-| Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 21.6 h ago |  |  |  |  |
+| Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 21.7 h ago |  |  |  |  |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 34.4 h ago |  | 99% | 2026-12-09 20:00 | 34.4 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 35.7 h ago |  |  |  |  |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 36.2 h ago |  |  |  |  |
@@ -63,10 +63,20 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn85026034_18730516e1_R | market_local | Krutarth | 2026-12-07 18:48 | 2 min |
-| ML_sn85026241_18730925e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:31 | 19 min |
-| ML_sn84038485_18730828e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:31 | 19 min |
-| ML_sn85025948_18730814e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:31 | 19 min |
+| ML_sn85026241_18721219e1_R | market_local | Krutarth | 2026-12-07 18:50 | 0 min |
+| ML_sn85026241_18721121e1_R | market_local | Krutarth | 2026-12-07 18:50 | 0 min |
+| ML_sn85026241_18720919e1_R | market_local | Krutarth | 2026-12-07 18:50 | 0 min |
+| ML_sn85026241_18720620e1_R | market_local | Krutarth | 2026-12-07 18:50 | 0 min |
+| ML_sn85026241_18720418e1_R | market_local | Krutarth | 2026-12-07 18:50 | 0 min |
+| ML_sn85026241_18720118e1_R | market_local | Krutarth | 2026-12-07 18:50 | 0 min |
+| ML_sn85026241_18710720e1_R | market_local | Krutarth | 2026-12-07 18:50 | 0 min |
+| ML_sn85026241_18710420e1_R | market_local | Krutarth | 2026-12-07 18:50 | 0 min |
+| ML_sn85026241_18710119e1_R | market_local | Krutarth | 2026-12-07 18:50 | 0 min |
+| ML_sn85026241_18701215e1_R | market_local | Krutarth | 2026-12-07 18:50 | 0 min |
+| ML_sn85026034_18730516e1_R | market_local | Krutarth | 2026-12-07 18:48 | 3 min |
+| ML_sn85026241_18730925e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:31 | 20 min |
+| ML_sn84038485_18730828e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:31 | 20 min |
+| ML_sn85025948_18730814e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:31 | 20 min |
 | ML_sn83035216_18730315e1_R | market_local | Nathan Nguyen | 2026-12-07 18:23 | 27 min |
 | ML_sn83035174_18711122e1_R | market_local | Nathan Nguyen | 2026-12-07 18:23 | 27 min |
 | ML_sn83035174_18711018e1_R | market_local | Nathan Nguyen | 2026-12-07 18:23 | 27 min |
