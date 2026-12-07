@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T12:00:10.192234+00:00",
+ "generated": "2026-12-07T12:00:15.003549+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 287314,
+   "ready": 287315,
    "held": 0,
    "pilot": 0,
-   "claimed": 91,
+   "claimed": 90,
    "stale": 0,
    "done": 1182
   },
@@ -84,7 +84,7 @@
   "papers_with_local": 85
  },
  "activity": {
-  "generated": "2026-12-07T12:00:11.069775+00:00",
+  "generated": "2026-12-07T12:00:15.789881+00:00",
   "active_min": 30,
   "people": [
    {
@@ -150,11 +150,11 @@
    {
     "who": "Alexander",
     "status": "idle",
-    "open": 4,
+    "open": 3,
     "open_by_type": {
-     "market_local": 4
+     "market_local": 3
     },
-    "oldest_claim": "2026-12-07T11:10:21.324655+00:00",
+    "oldest_claim": "2026-12-07T11:10:21.326884+00:00",
     "last": "2026-12-07T11:10:21.337183+00:00",
     "done_1h": 0,
     "done_24h": 133,
@@ -908,7 +908,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -939,7 +939,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -1052,7 +1052,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1136,7 +1136,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1351,7 +1351,7 @@
    "done": 133,
    "items": 2000,
    "last": "2026-12-07T11:10:21.337183+00:00",
-   "open": 4,
+   "open": 3,
    "by_type": {
     "market_local": {
      "tasks": 133,
@@ -1383,7 +1383,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 37,
+    "issues_complete": 26,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1418,7 +1418,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 84,
+    "issues_complete": 86,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -2424,13 +2424,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn85030821_18930825e1",
-   "type": "market_local",
-   "who": "Alexander",
-   "claimed_at": "2026-12-07T11:10:21.324655+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn83040340_18920826e1_R",
    "type": "market_local",
    "who": "Lorenzo Ruffino",
@@ -3167,6 +3160,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-07T12:00:14.379196+00:00",
+   "task_id": "ML_sn85030821_18930825e1",
+   "who": "Alexander",
+   "why": "unattended run: loc.gov item API returned 503 'service unavailable' for 45+ min (2026-12-07), so issue pages could not be looked up; nothing read"
+  },
+  {
    "at": "2026-12-07T11:59:59.405593+00:00",
    "task_id": "ML_sn82015485_18851226e1",
    "who": "Alexander",
@@ -3217,12 +3216,6 @@
   {
    "at": "2026-12-07T11:56:44.233106+00:00",
    "task_id": "ML_sn85030687_18960827e1",
-   "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
-   "why": "scan preparation failed"
-  },
-  {
-   "at": "2026-12-07T11:56:44.233029+00:00",
-   "task_id": "ML_sn84029853_18891127e1",
    "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
    "why": "scan preparation failed"
   }
