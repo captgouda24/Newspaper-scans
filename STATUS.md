@@ -10,7 +10,7 @@ Generated 2026-12-07 01:11 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046213 | 0 | 0 | 25 | 0 | 138 |
+| market_local | 2046213 | 0 | 0 | 24 | 0 | 139 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,14 +19,14 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Alexander | 2026-12-07 01:03 |  | 9 | 26 | 551 | 0 min ago | 5% | 14% | 2026-12-09 17:00 | 0 min ago |
+| Alexander | 2026-12-07 01:03 |  | 8 | 27 | 569 | 0 min ago | 6% | 14% | 2026-12-09 17:00 | 0 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 5 | 5 | 128 | 4 min ago |  |  |  |  |
 | AJAYDAS DEVADAS | 2026-12-07 01:07 |  | 0 | 0 | 0 | 4 min ago |  |  |  |  |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 16 min ago |  |  |  |  |
 | Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 11 | 90 | 25821 | 18 min ago | 41% | 58% | 2026-12-08 19:00 | 18 min ago |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 37 min ago |  | 86% | 2026-12-11 14:00 | 37 min ago |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 61 min ago | 18% | 18% | 2026-12-11 16:00 | 61 min ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 97 min ago |  | 86% | 2026-12-11 14:00 | 97 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 98 min ago |  | 86% | 2026-12-11 14:00 | 98 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 4.0 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 4.1 h ago | 35% | 85% | 2026-12-07 11:00 | 4.1 h ago |
 | Nathan Nguyen | 2026-12-07 00:33 |  | 0 | 100 | 4631 | 6.1 h ago | 81% | 24% | 2026-12-09 18:00 | 6.1 h ago |
@@ -57,7 +57,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 |---|---|---|---|---|
 | ML_sn87076843_18720531e1 | market_local | Alexander | 2026-12-07 01:08 | 3 min |
 | ML_sn82016419_18720531e1 | market_local | Alexander | 2026-12-07 01:08 | 3 min |
-| ML_sn84027329_18720530e1 | market_local | Alexander | 2026-12-07 01:08 | 3 min |
 | ML_sn83035083_18720530e1 | market_local | Alexander | 2026-12-07 01:08 | 3 min |
 | ML_sn85034457_18711228e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:07 | 4 min |
 | ML_sn84028385_18711227e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:07 | 4 min |
@@ -95,6 +94,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn84027329_18720530e1 | market_local | Alexander | 2026-12-07 01:11 | 3 min |  | 6 regions; reader 2 min; width 4; feeder; budget: as much as I can spare (window + hourly scheduled runs); session model Opus 5.5; worker... |
 | ML_sn85038145_18720530e1 | market_local | Alexander | 2026-12-07 01:10 | 2 min |  | 1 regions; reader 1 min; width 4; feeder; budget: as much as I can spare (window + hourly scheduled runs); session model Opus 5.5; worker... |
 | ML_sn84028193_18720302e1 | market_local | Alexander | 2026-12-07 01:10 | 3 min |  | 2 regions; reader 2 min; width 4; feeder; budget: as much as I can spare (window + hourly scheduled runs); session model Opus 5.5; worker... |
 | ML_sn87076843_18711124e1 | market_local | Alexander | 2026-12-07 01:10 | 2 min |  | 2 regions; reader 1 min; width 8; feeder; budget: as much as I can spare (window + hourly scheduled runs); session model Opus 5.5; worker... |
@@ -119,7 +119,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83035083_18711130e1_R | market_local | Alexander | 2026-12-07 01:06 | 1 min |  | 1 regions; reader 1 min; width 8; feeder; budget: as much as I can spare (window + hourly scheduled runs); session model Opus 5.5; worker... |
 | ML_sn87076794_18711130e1_R | market_local | Alexander | 2026-12-07 01:06 | 1 min |  | 2 regions; reader 1 min; width 8; feeder; budget: as much as I can spare (window + hourly scheduled runs); session model Opus 5.5; worker... |
 | ML_sn84028385_18700413e1_R | market_local | Alexander | 2026-12-07 01:06 | 2 min |  | budget: as much as I can spare; opus worker |
-| ML_sn84024207_18700512e1_R | market_local | Alexander | 2026-12-07 01:06 | 2 min |  | budget: as much as I can spare; opus worker. Columbus report (~30 mi away, dated city report) recorded as distant: owner may prefer local |
 
 ## Recently released (latest 10)
 
