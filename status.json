@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:55:24.484074+00:00",
+ "generated": "2026-12-07T00:55:47.764276+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,7 +34,7 @@
    "done": 30
   },
   "market_local": {
-   "ready": 2046250,
+   "ready": 2046251,
    "held": 0,
    "pilot": 0,
    "claimed": 11,
@@ -84,7 +84,7 @@
   "papers_with_local": 21
  },
  "activity": {
-  "generated": "2026-12-07T00:55:25.143339+00:00",
+  "generated": "2026-12-07T00:55:48.378073+00:00",
   "active_min": 30,
   "people": [
    {
@@ -93,12 +93,12 @@
     "open": 0,
     "open_by_type": {},
     "oldest_claim": "",
-    "last": "2026-12-07T00:54:44.284890+00:00",
+    "last": "2026-12-07T00:55:46.905653+00:00",
     "done_1h": 5,
     "done_24h": 5,
     "done_7d": 5,
-    "hours_7d": 0.14,
-    "per_hour_7d": 35.8
+    "hours_7d": 0.16,
+    "per_hour_7d": 31.8
    },
    {
     "who": "Ame",
@@ -517,16 +517,16 @@
     "done_1h": 65,
     "done_24h": 107,
     "done_7d": 107,
-    "hours_7d": 1.99,
+    "hours_7d": 2.01,
     "people_7d": 5,
     "items_7d": 1780,
     "tokens_7d": 2070093,
     "week_pct": 14.0,
     "week_pct_tasks": 100,
-    "per_person_hour": 53.8,
+    "per_person_hour": 53.2,
     "left": 735288,
     "left_note": "sample left plus expected reads after the screen; assumes 35% of paper-decades print local markets until 20 are fully sampled",
-    "person_hours_left": 13675,
+    "person_hours_left": 13812,
     "week_pct_per_task": 0.14,
     "weekly_allowances_left": 1029.4,
     "tokens_per_task": 19347
@@ -594,7 +594,7 @@
    ],
    "done": 5,
    "items": 268,
-   "last": "2026-12-07T00:54:44.284890+00:00",
+   "last": "2026-12-07T00:55:46.905653+00:00",
    "open": 0,
    "by_type": {
     "market_local": {
@@ -617,7 +617,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -903,7 +903,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 31,
+    "issues_complete": 32,
     "market_reports": 69,
     "quotes": 763
    },
@@ -938,7 +938,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1018,7 +1018,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1082,7 +1082,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -1131,7 +1131,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 85,
+    "issues_complete": 94,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1727,6 +1727,17 @@
  ],
  "recent_done": [
   {
+   "task_id": "ML_sn88077697_18710817e1",
+   "type": "market_local",
+   "who": "Santiago (GPT-6.2 Astra ultra)",
+   "claimed_at": "2026-12-07T00:46:20.969594+00:00",
+   "done_at": "2026-12-07T00:55:46.905653+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions; all pages had OCR; budget until queue empty or usage low; no schedules; no model image reading needed; repeat save schedules current blind quality check; Claude usage probe disabled"
+  },
+  {
    "task_id": "ML_sn85038115_18700118e1",
    "type": "market_local",
    "who": "Santiago (GPT-6.2 Astra ultra)",
@@ -1824,17 +1835,6 @@
    "tokens": 0,
    "usage": "",
    "notes": "0 regions: nothing to read (prelocate_batch); budget: weekly cap 80%, weekly meter 57% at start"
-  },
-  {
-   "task_id": "ML_sn88077697_18710817e1",
-   "type": "market_local",
-   "who": "Santiago (GPT-6.2 Astra ultra)",
-   "claimed_at": "2026-12-07T00:46:20.969594+00:00",
-   "done_at": "2026-12-07T00:51:19.799439+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 OCR regions; all pages had OCR; budget: until queue empty or usage low; no schedules; Codex GPT-6.2 Astra ultra; user authorized live local-market work without extra model test; no model image reading needed; Claude usage probe disabled"
   },
   {
    "task_id": "ML_sn83035595_18710331e1",
