@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T01:54:44.808021+00:00",
+ "generated": "2026-12-07T01:54:49.774406+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 2046043,
+   "ready": 2046044,
    "held": 0,
    "pilot": 0,
-   "claimed": 65,
+   "claimed": 64,
    "stale": 0,
    "done": 278
   },
@@ -84,15 +84,15 @@
   "papers_with_local": 47
  },
  "activity": {
-  "generated": "2026-12-07T01:54:45.709107+00:00",
+  "generated": "2026-12-07T01:54:50.625427+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Ame",
     "status": "working",
-    "open": 5,
+    "open": 4,
     "open_by_type": {
-     "market_local": 5
+     "market_local": 4
     },
     "oldest_claim": "2026-12-07T00:50:14.979352+00:00",
     "last": "2026-12-07T01:53:10.458158+00:00",
@@ -502,24 +502,6 @@
    }
   ],
   "types": {
-   "ads_page": {
-    "done_1h": 0,
-    "done_24h": 111,
-    "done_7d": 111,
-    "hours_7d": 21.05,
-    "people_7d": 9,
-    "items_7d": 8322,
-    "tokens_7d": 35551985,
-    "week_pct": 0.0,
-    "week_pct_tasks": 1,
-    "per_person_hour": 5.3,
-    "left": 9218375,
-    "left_note": "",
-    "person_hours_left": 1748169,
-    "week_pct_per_task": null,
-    "weekly_allowances_left": null,
-    "tokens_per_task": 320288
-   },
    "market_local": {
     "done_1h": 172,
     "done_24h": 278,
@@ -555,6 +537,24 @@
     "week_pct_per_task": 0.889,
     "weekly_allowances_left": 146.5,
     "tokens_per_task": 250110
+   },
+   "ads_page": {
+    "done_1h": 0,
+    "done_24h": 111,
+    "done_7d": 111,
+    "hours_7d": 21.05,
+    "people_7d": 9,
+    "items_7d": 8322,
+    "tokens_7d": 35551985,
+    "week_pct": 0.0,
+    "week_pct_tasks": 1,
+    "per_person_hour": 5.3,
+    "left": 9218375,
+    "left_note": "",
+    "person_hours_left": 1748169,
+    "week_pct_per_task": null,
+    "weekly_allowances_left": null,
+    "tokens_per_task": 320288
    },
    "map_edges": {
     "done_1h": 0,
@@ -713,7 +713,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -904,7 +904,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -968,7 +968,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 4,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -979,7 +979,7 @@
    "done": 108,
    "items": 26156,
    "last": "2026-12-07T01:53:10.458158+00:00",
-   "open": 5,
+   "open": 4,
    "by_type": {
     "market_local": {
      "tasks": 90,
@@ -1052,7 +1052,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1280,7 +1280,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 27,
+    "issues_complete": 34,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1315,7 +1315,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 90,
+    "issues_complete": 84,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -2123,13 +2123,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn85038115_18711128e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-07T00:50:14.983863+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn85033637_18790930e1",
    "type": "market_local",
    "who": "Claude (owner session)",
@@ -2810,6 +2803,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-07T01:54:49.020881+00:00",
+   "task_id": "ML_sn85038115_18711128e1",
+   "who": "Ame",
+   "why": "feeder stopped before reading; its own release did not go through"
+  },
+  {
    "at": "2026-12-07T01:54:44.103886+00:00",
    "task_id": "ML_sn85038088_18781226e1",
    "who": "Ame",
@@ -2860,12 +2859,6 @@
   {
    "at": "2026-12-07T01:54:05.876548+00:00",
    "task_id": "ML_sn84027329_18711130e1",
-   "who": "Ame",
-   "why": "feeder stopped before reading; its own release did not go through"
-  },
-  {
-   "at": "2026-12-07T01:54:01.023620+00:00",
-   "task_id": "ML_sn84027239_18700518e1",
    "who": "Ame",
    "why": "feeder stopped before reading; its own release did not go through"
   }
