@@ -392,7 +392,7 @@ def limits_probe():
     Set QUEUE_NO_LIMITS=1 to skip it."""
     if os.environ.get("QUEUE_NO_LIMITS"):
         return None
-    if any(k.startswith("CODEX") for k in os.environ) or not shutil.which("claude"):
+    if os.environ.get("QUEUE_METER") == "codex" or any(k.startswith("CODEX") for k in os.environ) or not shutil.which("claude"):
         return codex_probe()
     try:
         r = subprocess.run(["claude", "-p", "Reply with: ok", "--output-format", "stream-json", "--verbose", "--max-turns", "1",
@@ -973,7 +973,9 @@ def model_in_who(who):
 def non_claude(who):
     """True when the session is not Claude Code: the --who names another model, or a Codex/Gemini environment."""
     mod = model_in_who(who).lower()
-    if mod and not any(w in mod for w in CLAUDE_WORDS):
+    if any(w in (who or "").lower() for w in CLAUDE_WORDS):
+        return False
+    if mod and (re.search(r"gpt|openai|codex|gemini|grok|llama|mistral|deepseek|qwen|\bo\d", mod) or re.search(r"\d", mod)):
         return True
     if os.environ.get("CLAUDECODE"):
         return False
@@ -1003,7 +1005,7 @@ def model_gate(who, ttype=None):
     mod = model_in_who(who)
     if not mod or not any(c.isdigit() for c in mod):
         return ("MODEL NAME NEEDED: this is not a Claude session, so --who must name the model and setting in brackets, "
-                'e.g. --who "Jane Doe (GPT-6.2 Astra, ultra)". Then run check again.')
+                'e.g. --who "Jane Doe (GPT-6.1 Sol, medium)". Then run check again.')
     ml = mod.lower()
     if ttype in ON_TRIAL and re.search(r"gpt|openai|codex", ml) and not (re.search(r"6\.1", ml) and "sol" in ml and "medium" in ml):
         return (f"WRONG MODEL: {mod}. For market_local the project uses GPT-6.1 Sol at medium reasoning (the larger and "

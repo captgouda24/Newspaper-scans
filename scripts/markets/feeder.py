@@ -23,7 +23,7 @@ How the coordinating Claude session uses it (from the repository root):
   3. To stop early: python3 scripts/markets/feeder.py stop   (stops claiming, releases unread issues, keeps running readers).
 State lives in work/market-feed/<name>/ in the repository (state.json, log.txt; not committed).
 """
-import argparse, datetime as dt, json, os, re, shutil, subprocess, sys, time
+import argparse, concurrent.futures, contextlib, datetime as dt, json, os, re, shutil, subprocess, sys, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
@@ -35,6 +35,7 @@ PACE_EVERY = 240        # seconds between usage-meter readings
 STOP_AT_PCT = 95.0      # never push the 5-hour meter past this
 WEEK_STOP_PCT = 97.0
 CLAIM_CHUNK = 10
+PRE_PARALLEL = 4        # issues pre-located at once (the shared loc.gov limiter sets the real pace)
 SOLO_CHUNK = 6          # issues claimed at a time in solo mode (keeps each `solo` call to a minute or two)
 
 
@@ -55,6 +56,24 @@ def sdir(who):
 def load(d):
     f = d / "state.json"
     return json.loads(f.read_text()) if f.exists() else None
+
+
+@contextlib.contextmanager
+def locked(d):
+    """Exclusive lock on the feeder's state: many reader processes (scripts/lanes.py) call next/finish at once."""
+    with open(d / "state.lock", "a+") as f:
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import loc_rate
+        loc_rate._lock(f)
+        try:
+            yield
+        finally:
+            try:
+                import fcntl
+                fcntl.flock(f, fcntl.LOCK_UN)
+            except ImportError:
+                import msvcrt
+                f.seek(0); msvcrt.locking(f.fileno(), msvcrt.LK_UNLCK, 1)
 
 
 def save(d, s):
@@ -174,9 +193,14 @@ def cmd_run(a):
     STOP_AT_PCT = a.stop_at
     WEEK_STOP_PCT = a.week_stop_at
     MAX_WIDTH = min(MAX_WIDTH, a.max_width)
-    lim = meter()
+    if a.fixed_width:
+        s.update({"fixed": True, "width": a.fixed_width, "pace_note": f"fixed width {a.fixed_width} (scripts/lanes.py)"})
+        lim = None
+    else:
+        s["fixed"] = False
+        lim = meter()
+        pace(s, lim)
     s["start_meter"] = lim
-    pace(s, lim)
     save(d, s)
     log(d, f"feeder started: budget {a.budget}; {s.get('pace_note')}")
     last_pace = time.time()
@@ -185,22 +209,25 @@ def cmd_run(a):
         s = load(d)
         if (d / "STOP").exists():
             s["stopping"] = True
-        if time.time() - last_pace >= PACE_EVERY and not s["stopping"]:
-            pace(s, meter())
+        if time.time() - last_pace >= PACE_EVERY and not s["stopping"] and not s.get("fixed"):
+            lim = meter()
+            with locked(d):
+                s = load(d)
+                pace(s, lim)
+                save(d, s)
             last_pace = time.time()
             log(d, s["pace_note"])
-            save(d, s)
         if s["stopping"]:
             if s["ready"]:
                 for it in s["ready"]:
                     q("release", "--who", a.who, "--id", it["task_id"], "--notes", "feeder stopped before reading")
                 log(d, f"released {len(s['ready'])} unread flagged issues")
-                s["ready"] = []
-                save(d, s)
+                with locked(d):
+                    s = load(d); s["ready"] = []; s["stopping"] = True; save(d, s)
             if not s["handed"]:
                 log(d, "all readers finished: feeder done")
-                s["done"] = True
-                save(d, s)
+                with locked(d):
+                    s = load(d); s["done"] = True; save(d, s)
                 return
             time.sleep(20)
             continue
@@ -210,7 +237,8 @@ def cmd_run(a):
             continue
         if not fill(a.who, a.notes, d, pre_times):
             log(d, "no market_local work open: stopping")
-            s = load(d); s["stopping"] = True; save(d, s)
+            with locked(d):
+                s = load(d); s["stopping"] = True; save(d, s)
             continue
 
 
@@ -229,22 +257,31 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
             sys.exit(9)
         return 0
     empties = []
-    for t in tasks:
-        tid, P, W = t["claimed"], t["params"]["params_file"], t["params"]["workdir"]
+
+    def pre(t):
         t0 = time.time()
-        pr = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/prelocate.py"), P, W],
-                            capture_output=True, text=True)
-        pre_times.append(time.time() - t0); del pre_times[:-30]
+        pr = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/prelocate.py"), t["params"]["params_file"],
+                             t["params"]["workdir"]], capture_output=True, text=True)
+        return t, pr, time.time() - t0
+
+    # several issues at once: the shared limiter (scripts/loc_rate.py) keeps the whole machine under loc.gov's limits
+    t_batch = time.time()
+    with concurrent.futures.ThreadPoolExecutor(PRE_PARALLEL) as ex:
+        results = list(ex.map(pre, tasks))
+    pre_times.append((time.time() - t_batch) / max(len(tasks), 1)); del pre_times[:-30]
+    for t, pr, _ in results:
+        tid, P, W = t["claimed"], t["params"]["params_file"], t["params"]["workdir"]
         if pr.returncode != 0:
             log(d, f"prelocate failed for {tid}; releasing: {pr.stderr.strip()[-300:]}")
             q("release", "--who", who, "--id", tid, "--notes", "prelocate failed")
             continue
         reg = json.load(open(os.path.join(W, "regions.json")))
         if reg["regions"] or reg.get("pages_without_ocr"):
-            s = load(d)
-            s["ready"].append({"task_id": tid, "params_file": P, "workdir": W, "regions": len(reg["regions"]),
-                               "pages_without_ocr": reg.get("pages_without_ocr") or []})
-            save(d, s)
+            with locked(d):
+                s = load(d)
+                s["ready"].append({"task_id": tid, "params_file": P, "workdir": W, "regions": len(reg["regions"]),
+                                   "pages_without_ocr": reg.get("pages_without_ocr") or []})
+                save(d, s)
         else:
             out = os.path.join(W, "out")
             shutil.copy(os.path.join(W, "regions.json"), out)
@@ -262,14 +299,15 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
         r = q("done-many", "--who", who, "--file", str(f))
         if r.returncode != 0:
             log(d, f"done-many failed: {r.stdout[-300:]}{r.stderr[-300:]}")
-    s = load(d)
-    s["empty_done"] += len(empties) if empties else 0
-    flagged = len(tasks) - len(empties)
-    per_issue = sum(pre_times) / max(len(pre_times), 1)
-    # flagged issues produced per minute by the feed (smoothed)
-    fr = (flagged / max(len(tasks), 1)) * (60.0 / max(per_issue, 1.0))
-    s["flag_rate"] = round(0.7 * s.get("flag_rate", fr) + 0.3 * fr, 2)
-    save(d, s)
+    with locked(d):
+        s = load(d)
+        s["empty_done"] += len(empties) if empties else 0
+        flagged = len(tasks) - len(empties)
+        per_issue = sum(pre_times) / max(len(pre_times), 1)
+        # flagged issues produced per minute by the feed (smoothed)
+        fr = (flagged / max(len(tasks), 1)) * (60.0 / max(per_issue, 1.0))
+        s["flag_rate"] = round(0.7 * s.get("flag_rate", fr) + 0.3 * fr, 2)
+        save(d, s)
     log(d, f"batch of {len(tasks)}: {len(empties)} empty finished, {flagged} flagged; ready {len(s['ready'])}, "
            f"running {len(s['handed'])}, width {s['width']}; {per_issue:.0f} s/issue")
     return len(tasks)
@@ -296,11 +334,16 @@ def cmd_next(a):
     if s.get("done") or (s["stopping"] and not s["ready"] and running == 0):
         print(f"FINISHED: {len(s['finished'])} issues read, {s['empty_done']} empty issues finished; {s.get('pace_note', '')}")
         return
-    k = max(0, s["width"] - running)
-    give, s["ready"] = s["ready"][:k], s["ready"][k:]
-    for it in give:
-        s["handed"][it["task_id"]] = {**it, "at": now().isoformat()}
-    save(d, s)
+    with locked(d):
+        s = load(d)
+        running = len(s["handed"])
+        k = max(0, s["width"] - running)
+        if getattr(a, "one", False):
+            k = min(k, 1)
+        give, s["ready"] = s["ready"][:k], s["ready"][k:]
+        for it in give:
+            s["handed"][it["task_id"]] = {**it, "at": now().isoformat()}
+        save(d, s)
     print(f"WIDTH {s['width']} | running {running} | starting {len(give)} | ready {len(s['ready'])} | "
           f"read {len(s['finished'])} | empty {s['empty_done']} | {s.get('pace_note', '')}")
     for it in give:
@@ -392,11 +435,12 @@ def cmd_finish(a):
           + (f"; {a.notes}" if a.notes else "") + (f"; {s['notes']}" if s.get("notes") else ""))
     if r.returncode != 0:
         sys.exit(f"done failed:\n{r.stdout[-500:]}{r.stderr[-500:]}")
-    s = load(d)
-    s["handed"].pop(a.id, None)
-    s["finished"].append(a.id)
-    s["reader_min"] = round(0.7 * s.get("reader_min", READER_MIN) + 0.3 * took, 1)
-    save(d, s)
+    with locked(d):
+        s = load(d)
+        s["handed"].pop(a.id, None)
+        s["finished"].append(a.id)
+        s["reader_min"] = round(0.7 * s.get("reader_min", READER_MIN) + 0.3 * took, 1)
+        save(d, s)
     nxt = f'solo --who "{a.who}"' if s.get("solo") else "next"
     print(f"DONE {a.id}: {rows} local prices. Now run `feeder.py {nxt}`.")
 
@@ -438,11 +482,13 @@ def main():
             p.add_argument("--stop-at", type=float, default=95.0, help="stop when the 5-hour meter reaches this percent")
             p.add_argument("--max-width", type=int, default=MAX_WIDTH, help="never run more readers than this")
             p.add_argument("--week-stop-at", type=float, default=97.0, help="stop when the weekly meter reaches this percent")
+            p.add_argument("--fixed-width", type=int, default=0, help="keep this many readers, no meter pacing (lanes.py)")
         if n == "solo":
             p.add_argument("--notes", default="", help="added to each task's notes (e.g. the model and setting)")
             p.add_argument("--max-seconds", type=int, default=240, help="return AGAIN after this long with nothing to read")
         if n == "next":
             p.add_argument("--wait", type=int, default=0, help="if nothing is ready, wait up to this many seconds for it")
+            p.add_argument("--one", action="store_true", help="hand out at most one issue (one reader process per call)")
         if n == "finish":
             p.add_argument("id")
             p.add_argument("--tokens", type=int, default=0)

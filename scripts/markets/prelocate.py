@@ -16,6 +16,8 @@ sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, "..", "ads"))
 import locate, screen                      # noqa: E402
 from fetch_page_tiles import page_service  # noqa: E402  (loc.gov issue lookup, cached in OUTDIR/_issues.json)
+sys.path.insert(0, os.path.join(HERE, ".."))
+import loc_rate                            # noqa: E402  shared per-machine limiter (scripts/loc_rate.py)
 
 DIST = re.compile(r"chicago|kansas city|omaha|st\.? louis|new york|toledo|detroit|buffalo|liverpool|minneapolis|duluth|"
                   r"milwaukee|cincinnati|pittsburg|philadelphia|baltimore|boston|elgin|peoria|st\.? joseph|denver|cleveland|"
@@ -25,13 +27,15 @@ _last = [0.0]
 
 def fetch(url):
     for k in range(4):
-        dt = time.time() - _last[0]
-        if dt < 1.0:
-            time.sleep(1.0 - dt)
-        _last[0] = time.time()
-        r = subprocess.run(["curl", "-sfL", "--max-time", "180", url], capture_output=True)
-        if r.returncode == 0 and r.stdout:
-            return r.stdout
+        loc_rate.wait(url)
+        r = subprocess.run(["curl", "-sL", "--max-time", "180", "-w", "\n%{http_code}", url], capture_output=True)
+        body, _, code = r.stdout.rpartition(b"\n")
+        if r.returncode == 0 and code == b"200" and body:
+            return body
+        if code in (b"429", b"403") or b"captcha" in body[:2000].lower():
+            loc_rate.backoff(url)
+        elif code == b"404":
+            return None
         time.sleep(5 * 2 ** k)
     return None
 
