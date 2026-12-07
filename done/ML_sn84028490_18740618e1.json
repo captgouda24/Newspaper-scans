@@ -1,0 +1,24 @@
+{
+ "task_id": "ML_sn84028490_18740618e1",
+ "type": "market_local",
+ "who": "Nathan Nguyen",
+ "claimed_at": "2026-12-07T20:05:24.204923+00:00",
+ "done_at": "2026-12-07T20:13:21.537773+00:00",
+ "session": "7fe0b47a-d190-5f1a-a4f5-c714dd3f0b30",
+ "main_commit": "4ca2c3c69af4093dfb7b18867337777d3c53a9d0",
+ "code_changes": [],
+ "items": 1,
+ "tokens": 25510,
+ "notes": "unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prelocate_batch + prefetch_zooms prompt + scan-worker; model claude-opus-5-5; usage meter not readable unattended. Note: Canton Retail (selling) + Wholesale (buying) kept as local.",
+ "limits": {
+  "at": "2026-12-07T20:13:24.993893+00:00",
+  "five_hour": {
+   "used_pct": 27.0,
+   "resets_at": "2026-12-07T20:30:00+00:00"
+  },
+  "seven_day": {
+   "used_pct": 30.0,
+   "resets_at": "2026-12-09T18:00:00+00:00"
+  }
+ }
+}
