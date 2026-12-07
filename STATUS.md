@@ -10,7 +10,7 @@ Generated 2026-12-07 08:56 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 287590 | 0 | 0 | 100 | 0 | 852 |
+| market_local | 287590 | 0 | 0 | 99 | 0 | 853 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,11 +19,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 4 | 120 | 1901 | 0 min ago | 92% | 29% | 2026-12-09 17:00 | 0 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 11 | 129 | 1462 | 1 min ago |  | 12% | 2026-12-12 09:58 | 1 min ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 48 | 91 | 449 | 2 min ago |  | 2% | 2026-12-14 02:01 | 3 min ago |
 | Lorenzo Ruffino | 2026-12-07 08:20 | dun_refbook_pages: pass | 23 | 47 | 12665 | 3 min ago | 3% | 85% | 2026-12-07 11:00 | 2.5 h ago |
 | Lea | 2026-12-07 08:16 |  | 10 | 106 | 743 | 4 min ago | 5% | 1% | 2026-12-12 05:00 | 5.8 h ago |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 5 | 119 | 1901 | 5 min ago | 91% | 29% | 2026-12-09 17:00 | 5 min ago |
 | Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 05:50 |  | 0 | 0 | 0 | 3.1 h ago |  |  |  |  |
 | Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 5.2 h ago | 66% | 61% | 2026-12-08 19:00 | 5.2 h ago |
 | Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 5.4 h ago |  | 88% | 2026-12-11 14:00 | 7.2 h ago |
@@ -109,21 +109,20 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84029838_18911127e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 3 min |
 | ML_sn98066392_18910831e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 3 min |
 | ML_2019270503_18910527e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 3 min |
-| ML_sn87067031_18920715e1 | market_local | Alexander | 2026-12-07 08:50 | 6 min |
 | ML_2017270210_18920609e1 | market_local | Alexander | 2026-12-07 08:50 | 6 min |
 | ML_sn84029136_18920204e1 | market_local | Alexander | 2026-12-07 08:50 | 6 min |
 | ML_sn98066392_18920102e1 | market_local | Alexander | 2026-12-07 08:50 | 6 min |
 | ML_sn84029136_18911126e1 | market_local | Alexander | 2026-12-07 08:50 | 6 min |
-| ML_sn85033549_18920712e1 | market_local | Lea | 2026-12-07 08:47 | 8 min |
-| ML_2017270210_18920623e1 | market_local | Lea | 2026-12-07 08:47 | 8 min |
-| ML_sn2006060001_18920604e1 | market_local | Lea | 2026-12-07 08:47 | 8 min |
-| ML_sn83040052_18911229e1 | market_local | Lea | 2026-12-07 08:47 | 8 min |
-| ML_sn85029302_18910822e1 | market_local | Lea | 2026-12-07 08:47 | 8 min |
-| ML_sn88077697_18720208e1_R | market_local | Lea | 2026-12-07 08:47 | 8 min |
-| ML_sn85032490_18900312e1 | market_local | Lea | 2026-12-07 08:47 | 8 min |
-| ML_sn85029079_18891213e1 | market_local | Lea | 2026-12-07 08:47 | 8 min |
-| ML_sn85029302_18891228e1_R | market_local | Lea | 2026-12-07 08:47 | 8 min |
-| ML_sn84028296_18910528e1_R | market_local | Lea | 2026-12-07 08:47 | 8 min |
+| ML_sn85033549_18920712e1 | market_local | Lea | 2026-12-07 08:47 | 9 min |
+| ML_2017270210_18920623e1 | market_local | Lea | 2026-12-07 08:47 | 9 min |
+| ML_sn2006060001_18920604e1 | market_local | Lea | 2026-12-07 08:47 | 9 min |
+| ML_sn83040052_18911229e1 | market_local | Lea | 2026-12-07 08:47 | 9 min |
+| ML_sn85029302_18910822e1 | market_local | Lea | 2026-12-07 08:47 | 9 min |
+| ML_sn88077697_18720208e1_R | market_local | Lea | 2026-12-07 08:47 | 9 min |
+| ML_sn85032490_18900312e1 | market_local | Lea | 2026-12-07 08:47 | 9 min |
+| ML_sn85029079_18891213e1 | market_local | Lea | 2026-12-07 08:47 | 9 min |
+| ML_sn85029302_18891228e1_R | market_local | Lea | 2026-12-07 08:47 | 9 min |
+| ML_sn84028296_18910528e1_R | market_local | Lea | 2026-12-07 08:47 | 9 min |
 | ML_sn85031378_18920527e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 08:43 | 13 min |
 | ML_sn85038709_18920318e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 08:43 | 13 min |
 | ML_sn83025167_18910528e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 08:43 | 13 min |
@@ -174,6 +173,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn87067031_18920715e1 | market_local | Alexander | 2026-12-07 08:56 | 6 min |  | 0 regions: nothing to read (feeder) |
 | ML_sn83025167_18911126e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 08:54 | 13 min |  | 1 regions; reader 0 min; width 5; feeder; central publisher; continuous five-reader budget; ; lanes.py codex x5 |
 | ML_2017270209_18911126e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 08:54 | 13 min |  | 2 regions; reader 0 min; width 5; feeder; central publisher; continuous five-reader budget; ; lanes.py codex x5 |
 | ML_sn84029656_18911114e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 08:54 | 13 min |  | 1 regions; reader 0 min; width 5; feeder; central publisher; continuous five-reader budget; ; lanes.py codex x5 |
@@ -198,7 +198,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_2010270503_18910408e1_R | market_local | Alexander | 2026-12-07 08:49 | 13 min |  | 1 regions; reader 1 min; width 8; feeder |
 | ML_2019270500_18911127e1 | market_local | Alexander | 2026-12-07 08:49 | 12 min |  | 0 regions: nothing to read (feeder) |
 | ML_sn85029302_18910530e1 | market_local | Alexander | 2026-12-07 08:49 | 12 min |  | 0 regions: nothing to read (feeder) |
-| ML_2018270201_18890829e1_R | market_local | Alexander | 2026-12-07 08:49 | 12 min |  | 0 regions: nothing to read (feeder) |
 
 ## Recently released (latest 10)
 
