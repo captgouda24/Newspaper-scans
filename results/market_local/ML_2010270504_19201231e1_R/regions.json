@@ -1,0 +1,104 @@
+{
+ "issue": "ML_2010270504_19201231e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 2
+  },
+  {
+   "page_seq": 9,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 10,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 11,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 12,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2010270504_19201231_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.196,
+    0.371,
+    0.356,
+    0.496
+   ],
+   "ocr_hint": "gained 2y,c, at $1.00; May corn, 3c,\nat 73lc, Mlneapoll March wheat up 2 He\nnt $1.57U; Kansn City March, 2 ',4c. nt\nS1.S64 j Wlnlpeg May He at $1.74. Chi Chicag",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "box": [
+     0.195,
+     0.545,
+     0.356,
+     0.702
+    ],
+    "ocr_hint": "Hogs up an average of 26c per 100 lbs.\nlleof steers up 76cO$1.00s butcher cattle\nArm to a shade higher Sheep and lambs\nbroke sharply. Vat , lambs down 60o; food",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
