@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T04:40:10.292555+00:00",
+ "generated": "2026-12-07T04:42:53.716256+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 287877,
+   "ready": 287867,
    "held": 0,
    "pilot": 0,
-   "claimed": 52,
+   "claimed": 62,
    "stale": 0,
    "done": 563
   },
@@ -84,18 +84,18 @@
   "papers_with_local": 67
  },
  "activity": {
-  "generated": "2026-12-07T04:40:11.001317+00:00",
+  "generated": "2026-12-07T04:42:54.409883+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Santiago (GPT-6.1 sol medium)",
     "status": "working",
-    "open": 10,
+    "open": 20,
     "open_by_type": {
-     "market_local": 10
+     "market_local": 20
     },
     "oldest_claim": "2026-12-07T02:17:41.051173+00:00",
-    "last": "2026-12-07T04:40:04.929252+00:00",
+    "last": "2026-12-07T04:42:52.755338+00:00",
     "done_1h": 28,
     "done_24h": 60,
     "done_7d": 60,
@@ -235,7 +235,7 @@
     "oldest_claim": "",
     "last": "2026-12-07T00:10:21.634460+00:00",
     "done_1h": 0,
-    "done_24h": 16,
+    "done_24h": 15,
     "done_7d": 17,
     "hours_7d": 0.7,
     "per_hour_7d": 24.3
@@ -274,7 +274,7 @@
     "oldest_claim": "",
     "last": "2026-12-06T19:07:29.297863+00:00",
     "done_1h": 0,
-    "done_24h": 95,
+    "done_24h": 93,
     "done_7d": 100,
     "hours_7d": 3.92,
     "per_hour_7d": 25.5
@@ -302,7 +302,7 @@
     "oldest_claim": "2026-12-06T07:00:36.785018+00:00",
     "last": "2026-12-06T07:06:26.275482+00:00",
     "done_1h": 0,
-    "done_24h": 42,
+    "done_24h": 41,
     "done_7d": 67,
     "hours_7d": 3.8,
     "per_hour_7d": 17.6
@@ -563,6 +563,24 @@
     "weekly_allowances_left": 201.0,
     "tokens_per_task": 12588
    },
+   "ads_page": {
+    "done_1h": 0,
+    "done_24h": 47,
+    "done_7d": 111,
+    "hours_7d": 21.05,
+    "people_7d": 9,
+    "items_7d": 8322,
+    "tokens_7d": 35551985,
+    "week_pct": 0.0,
+    "week_pct_tasks": 1,
+    "per_person_hour": 5.3,
+    "left": 9218375,
+    "left_note": "",
+    "person_hours_left": 1748169,
+    "week_pct_per_task": null,
+    "weekly_allowances_left": null,
+    "tokens_per_task": 320288
+   },
    "market_tables": {
     "done_1h": 0,
     "done_24h": 109,
@@ -580,24 +598,6 @@
     "week_pct_per_task": 0.134,
     "weekly_allowances_left": 0.0,
     "tokens_per_task": 125853
-   },
-   "ads_page": {
-    "done_1h": 0,
-    "done_24h": 51,
-    "done_7d": 111,
-    "hours_7d": 21.05,
-    "people_7d": 9,
-    "items_7d": 8322,
-    "tokens_7d": 35551985,
-    "week_pct": 0.0,
-    "week_pct_tasks": 1,
-    "per_person_hour": 5.3,
-    "left": 9218375,
-    "left_note": "",
-    "person_hours_left": 1748169,
-    "week_pct_per_task": null,
-    "weekly_allowances_left": null,
-    "tokens_per_task": 320288
    },
    "dun_refbook_pages": {
     "done_1h": 0,
@@ -656,8 +656,8 @@
   },
   "working_now": 3,
   "done_1h": 87,
-  "done_24h": 767,
-  "hours_24h": 39.1
+  "done_24h": 763,
+  "hours_24h": 38.9
  },
  "people": [
   {
@@ -703,7 +703,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 4,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -762,8 +762,8 @@
    "calib": [],
    "done": 60,
    "items": 916,
-   "last": "2026-12-07T04:40:04.929252+00:00",
-   "open": 10,
+   "last": "2026-12-07T04:42:52.755338+00:00",
+   "open": 20,
    "by_type": {
     "market_local": {
      "tasks": 60,
@@ -836,7 +836,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1099,7 +1099,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 28,
+    "issues_complete": 27,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1119,7 +1119,7 @@
      "items": 763
     }
    },
-   "done_24h": 42,
+   "done_24h": 41,
    "done_7d": 67,
    "first": "2026-12-06T03:17:58.553819+00:00",
    "limits": null
@@ -1134,7 +1134,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1214,7 +1214,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1278,7 +1278,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -1302,7 +1302,7 @@
      "items": 152
     }
    },
-   "done_24h": 16,
+   "done_24h": 15,
    "done_7d": 17,
    "first": "2026-12-06T04:15:20.622409+00:00",
    "limits": {
@@ -1327,7 +1327,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 93,
+    "issues_complete": 86,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1347,7 +1347,7 @@
      "items": 2222
     }
    },
-   "done_24h": 95,
+   "done_24h": 93,
    "done_7d": 100,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
@@ -1413,7 +1413,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1920,6 +1920,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn84027186_18700415e1",
+   "type": "market_local",
+   "who": "Santiago (GPT-6.1 sol medium)",
+   "claimed_at": "2026-12-07T04:42:52.712723+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84028490_18781226e1_R",
    "type": "market_local",
    "who": "Lea",
@@ -1931,6 +1938,13 @@
    "type": "market_local",
    "who": "Santiago (GPT-6.1 sol medium)",
    "claimed_at": "2026-12-07T02:17:41.110019+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87076843_18870414e1",
+   "type": "market_local",
+   "who": "Santiago (GPT-6.1 sol medium)",
+   "claimed_at": "2026-12-07T04:42:52.738175+00:00",
    "stale": false
   },
   {
@@ -1952,6 +1966,13 @@
    "type": "ads_page",
    "who": "Jack Whitcomb",
    "claimed_at": "2026-12-06T04:40:27.257684+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85033781_18851231e1",
+   "type": "market_local",
+   "who": "Santiago (GPT-6.1 sol medium)",
+   "claimed_at": "2026-12-07T04:42:52.730350+00:00",
    "stale": false
   },
   {
@@ -1987,6 +2008,20 @@
    "type": "market_local",
    "who": "Lea",
    "claimed_at": "2026-12-07T04:35:27.246348+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn83045789_18851231e1",
+   "type": "market_local",
+   "who": "Santiago (GPT-6.1 sol medium)",
+   "claimed_at": "2026-12-07T04:42:52.707135+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85025948_18861125e1",
+   "type": "market_local",
+   "who": "Santiago (GPT-6.1 sol medium)",
+   "claimed_at": "2026-12-07T04:42:52.724455+00:00",
    "stale": false
   },
   {
@@ -2144,6 +2179,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn83025167_18790829e1",
+   "type": "market_local",
+   "who": "Santiago (GPT-6.1 sol medium)",
+   "claimed_at": "2026-12-07T04:42:52.700215+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84028271_18790828e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
@@ -2270,10 +2312,31 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn84020107_18870428e1",
+   "type": "market_local",
+   "who": "Santiago (GPT-6.1 sol medium)",
+   "claimed_at": "2026-12-07T04:42:52.749316+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84020107_18870424e1",
+   "type": "market_local",
+   "who": "Santiago (GPT-6.1 sol medium)",
+   "claimed_at": "2026-12-07T04:42:52.743783+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn2006060001_18821110e1",
    "type": "market_local",
    "who": "Santiago (GPT-6.1 sol medium)",
    "claimed_at": "2026-12-07T02:19:05.787544+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_2010270509_18870526e1",
+   "type": "market_local",
+   "who": "Santiago (GPT-6.1 sol medium)",
+   "claimed_at": "2026-12-07T04:42:52.755338+00:00",
    "stale": false
   },
   {
@@ -2309,6 +2372,13 @@
    "type": "ads_page",
    "who": "Jack Whitcomb",
    "claimed_at": "2026-12-06T04:40:18.367277+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84029838_18851231e1",
+   "type": "market_local",
+   "who": "Santiago (GPT-6.1 sol medium)",
+   "claimed_at": "2026-12-07T04:42:52.718598+00:00",
    "stale": false
   },
   {
