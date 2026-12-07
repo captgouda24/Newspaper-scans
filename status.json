@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T19:09:33.768747+00:00",
+ "generated": "2026-12-07T19:09:40.234976+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 284276,
+   "ready": 284271,
    "held": 0,
    "pilot": 0,
-   "claimed": 130,
+   "claimed": 135,
    "stale": 0,
    "done": 4663
   },
@@ -84,7 +84,7 @@
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-07T19:09:35.276234+00:00",
+  "generated": "2026-12-07T19:09:41.800203+00:00",
   "active_min": 30,
   "people": [
    {
@@ -101,6 +101,21 @@
     "done_7d": 162,
     "hours_7d": 1.36,
     "per_hour_7d": 118.8
+   },
+   {
+    "who": "Alexander",
+    "status": "working",
+    "open": 5,
+    "open_by_type": {
+     "market_local": 5
+    },
+    "oldest_claim": "2026-12-07T19:09:28.636899+00:00",
+    "last": "2026-12-07T19:09:28.652012+00:00",
+    "done_1h": 1,
+    "done_24h": 263,
+    "done_7d": 263,
+    "hours_7d": 10.07,
+    "per_hour_7d": 26.1
    },
    {
     "who": "Digger-Rockwell (Gemini 4 Neon, medium)",
@@ -144,19 +159,6 @@
     "done_7d": 1,
     "hours_7d": 0.04,
     "per_hour_7d": null
-   },
-   {
-    "who": "Alexander",
-    "status": "off",
-    "open": 0,
-    "open_by_type": {},
-    "oldest_claim": "",
-    "last": "2026-12-07T18:13:51.020359+00:00",
-    "done_1h": 1,
-    "done_24h": 263,
-    "done_7d": 263,
-    "hours_7d": 10.07,
-    "per_hour_7d": 26.1
    },
    {
     "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
@@ -699,7 +701,7 @@
     "tokens_per_task": 0
    }
   },
-  "working_now": 4,
+  "working_now": 5,
   "done_1h": 181,
   "done_24h": 4698,
   "hours_24h": 66.1
@@ -1077,7 +1079,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1141,7 +1143,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1240,7 +1242,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1474,8 +1476,8 @@
    ],
    "done": 263,
    "items": 3615,
-   "last": "2026-12-07T18:13:51.020359+00:00",
-   "open": 0,
+   "last": "2026-12-07T19:09:28.652012+00:00",
+   "open": 5,
    "by_type": {
     "market_local": {
      "tasks": 263,
@@ -1507,7 +1509,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 37,
+    "issues_complete": 38,
     "market_reports": 69,
     "quotes": 763
    },
@@ -2139,6 +2141,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn87058333_18720829e1_R",
+   "type": "market_local",
+   "who": "Alexander",
+   "claimed_at": "2026-12-07T19:09:28.647414+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn85026241_18730925e1",
    "type": "market_local",
    "who": "Digger-Rockwell (Gemini 4 Neon, medium)",
@@ -2671,6 +2680,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn86079037_18710920e1_R",
+   "type": "market_local",
+   "who": "Alexander",
+   "claimed_at": "2026-12-07T19:09:28.636899+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn83035174_18700420e1",
    "type": "market_local",
    "who": "Santiago (GPT-6.1 sol medium)",
@@ -2853,6 +2869,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn87058333_18720919e1_R",
+   "type": "market_local",
+   "who": "Alexander",
+   "claimed_at": "2026-12-07T19:09:28.650030+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84027691_18730911e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
@@ -2899,6 +2922,13 @@
    "type": "ads_page",
    "who": "Jack Whitcomb",
    "claimed_at": "2026-12-06T04:40:21.350299+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87058333_18710427e1_R",
+   "type": "market_local",
+   "who": "Alexander",
+   "claimed_at": "2026-12-07T19:09:28.641732+00:00",
    "stale": false
   },
   {
@@ -2983,6 +3013,13 @@
    "type": "market_local",
    "who": "Santiago (GPT-6.1 sol medium)",
    "claimed_at": "2026-12-07T14:43:43.950600+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn87075001_18710217e1_R",
+   "type": "market_local",
+   "who": "Alexander",
+   "claimed_at": "2026-12-07T19:09:28.652012+00:00",
    "stale": false
   },
   {
