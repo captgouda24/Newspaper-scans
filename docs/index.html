@@ -121,7 +121,7 @@ function dunBar(u) {
 function localBar(m) {
   if (!m || !m.issues_total) return "";
   const pct = 100 * m.issues_done / Math.max(1, m.issues_total - (m.issues_skipped || 0)), q = m.issues_quarterly || 0, qd = Math.min(m.issues_done, q), qp = q ? 100 * qd / q : 0;
-  return `<div class="k">Top priority: local market prices (the prices paid in town), every issue of every paper in Chronicling America, 1870&ndash;1922; Kansas, Nebraska, Iowa, Ohio and Michigan first</div>
+  return `<div class="k">Top priority: local market prices (the prices paid in town), one issue per paper per month in Chronicling America, 1870&ndash;1922; Kansas, Nebraska, Iowa, Ohio and Michigan first</div>
     <div class="v">${m.issues_done.toLocaleString()} of ${(m.issues_total - (m.issues_skipped || 0)).toLocaleString()} issues checked for a local market report${m.issues_skipped ? ` (${m.issues_skipped.toLocaleString()} more skipped by the sample)` : ''}</div>
     <div class="bar"><i style="width:${Math.min(pct, 100).toFixed(3)}%"></i></div>
     ${m.screen_total ? `<div class="k">First pass, a sample of each paper in each decade (every season, several years and weekdays): ${m.screen_done.toLocaleString()} of ${m.screen_total.toLocaleString()} issues &middot; ${(100 * m.screen_done / m.screen_total).toFixed(2)}%.

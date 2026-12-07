@@ -199,11 +199,55 @@ def screen_audit(tid):
     return int(__import__("hashlib").md5(tid.encode()).hexdigest(), 16) % AUDIT_EVERY == 0
 
 
-def _gated(r, eras, tid):
-    """True if the screen holds this row back: a non-sample issue whose era is pending, or closed and not an audit."""
+_PLAN = {}
+
+
+def _month_plan(src):
+    """Monthly sample (scripts/markets/month_sample.py): {"tid": {tid: (month key, rank)}, "month": {key: [tid by rank]}}
+    for the issues with month_rank 0-2. Empty if the index has no month_rank column (every issue is in scope)."""
+    k = src.get("index")
+    if k not in _PLAN:
+        tid, month = {}, collections.defaultdict(dict)
+        for r in _source_rows(src):
+            rk = r.get("month_rank")
+            if rk is None:
+                break
+            if rk:
+                t = _source_tid(r, 1, src)
+                key = (r["lccn"], r["dateed"][:6])
+                tid[t] = (key, int(rk), r["era"].removeprefix("m:"))
+                month[key][int(rk)] = t
+        _PLAN[k] = {"tid": tid, "month": {key: [v[i] for i in sorted(v)] for key, v in month.items()}}
+    return _PLAN[k]
+
+
+def _fallback_due(src, tid):
+    """A fall-back issue of its month (rank 1 or 2) is read only once every earlier issue of the month is done
+    without a local market report."""
+    plan = _month_plan(src)
+    key, rank, _ = plan["tid"].get(tid, (None, 0, None))
+    if key is None:
+        return False
+    for t in plan["month"][key][:rank]:
+        if not (WT / "done" / f"{t}.json").exists() or _has_local(src["type"], t):
+            return False
+    # any other finished issue of that paper-month (read before the monthly sample) with a local report covers it
+    pfx = f"{src.get('id_prefix', 'AP')}_{key[0]}_{key[1]}"
+    return not any(_has_local(src["type"], f.stem) for f in (WT / "done").glob(pfx + "*.json")
+                   if not f.stem.endswith("_R"))
+
+
+def _gated(r, eras, tid, src=None):
+    """True if the screen holds this row back: a non-sample issue outside the monthly sample (other than a due
+    fall-back), or whose era is pending, or closed and not an audit."""
     if r.get("screen") != "0":
         return False
-    st = eras.get(r.get("era"))
+    era = r.get("era") or ""
+    if era.startswith("m:"):          # not the month's issue (monthly sample)
+        if r.get("month_rank") not in ("1", "2") or not (src and _fallback_due(src, tid)):
+            return True
+        era = era[2:]
+    st = eras.get(era)
     return st != "open" and not (st == "closed" and screen_audit(tid))
 
 
@@ -229,7 +273,15 @@ def screen_blocked(tids):
             if base in sample or len(parts) < 3:
                 continue
             era = f"{parts[1]}:{int(parts[2][:4]) // 10 * 10}"
-            if _gated({"screen": "0", "era": era}, eras, base):
+            row = {"screen": "0", "era": era}
+            plan = _month_plan(src)
+            if plan["tid"]:
+                if base not in plan["tid"]:
+                    out.add(t)          # outside the monthly sample: never read
+                    continue
+                rk = plan["tid"][base][1]
+                row = {"screen": "0", "era": era if rk == 0 else "m:" + era, "month_rank": str(rk)}
+            if _gated(row, eras, base, src):
                 out.add(t)
     return out
 
@@ -247,7 +299,7 @@ def source_candidates(src, taken, done_ids, k, checks=frozenset(), allow_r=True)
     out, n, every = [], int(src.get("pages_per_task", 2)), int(src.get("replicate_every", 0))
     eras = era_status(src) if src.get("screen") else None
     for r in _source_rows(src):
-        if eras is not None and _gated(r, eras, _source_tid(r, 1, src)):
+        if eras is not None and _gated(r, eras, _source_tid(r, 1, src), src):
             continue   # this paper-era's sample has not shown a local market (yet, or ever): don't read the rest
         npg = int(r["n_pages"])
         step = n if n > 0 else max(npg, 1)   # pages_per_task 0 = the whole issue in one task
