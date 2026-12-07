@@ -30,7 +30,7 @@ Calibration: a task type with a gold set in work/gold/<type>/ (params.json, answ
 collaborator to transcribe that set and pass its scorer before claiming open tasks of that type. Results are recorded in
 calibration/<who>__<type>.json on the queue branch.
 """
-import argparse, collections, csv, datetime as dt, json, os, random, re, shutil, subprocess, sys, urllib.error, urllib.request
+import argparse, collections, time, csv, datetime as dt, json, os, random, re, shutil, subprocess, sys, urllib.error, urllib.request
 from pathlib import Path
 
 REPO_URL = os.environ.get("QUEUE_REPO_URL", "https://github.com/captgouda24/Newspaper-scans.git")
@@ -1372,5 +1372,18 @@ if __name__ == "__main__":
             q.add_argument("--tokens", type=int, default=0,
                            help="total tokens this task used: the sum of the token counts its subagents reported")
     a = p.parse_args()
+    # one queue command at a time per worktree: many reader processes (scripts/lanes.py) finish issues at once, and
+    # concurrent git commands in one worktree fail on git's index lock
+    lockf = open(str(WT) + ".lock", "a+")
+    try:
+        import fcntl
+        fcntl.flock(lockf, fcntl.LOCK_EX)
+    except ImportError:
+        import msvcrt
+        while True:
+            try:
+                lockf.seek(0); msvcrt.locking(lockf.fileno(), msvcrt.LK_LOCK, 1); break
+            except OSError:
+                time.sleep(0.1)
     {"check": cmd_check, "claim": cmd_claim, "done": cmd_done, "done-many": cmd_done_many, "release": cmd_release, "status": cmd_status,
      "calibrate": cmd_calibrate, "calibrate-score": cmd_calibrate_score, "checkpoint": cmd_checkpoint}[a.cmd](a)

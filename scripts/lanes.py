@@ -104,6 +104,9 @@ def main():
         sys.exit(f"{cmd0} not found: install it and log in first")
     if a.engine == "codex":
         os.environ["QUEUE_METER"] = "codex"
+    else:
+        # each `done` would otherwise start a tiny claude call to read the meter, one per issue, under the queue lock
+        os.environ["QUEUE_NO_LIMITS"] = "1"
     q = queue_mod()
     g = q.model_gate(a.who, "market_local")
     if g:
