@@ -10,7 +10,7 @@ Generated 2026-12-07 08:03 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 287682 | 0 | 0 | 58 | 0 | 795 |
+| market_local | 287689 | 0 | 0 | 51 | 0 | 795 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Lea | 2026-12-07 04:08 |  | 7 | 96 | 743 | 0 min ago | 5% | 1% | 2026-12-12 05:00 | 4.9 h ago |
+| Lea | 2026-12-07 04:08 |  | 0 | 96 | 743 | 0 min ago | 5% | 1% | 2026-12-12 05:00 | 4.9 h ago |
 | Lorenzo Ruffino | 2026-12-07 07:48 | dun_refbook_pages: pass | 11 | 39 | 12626 | 8 min ago | 3% | 85% | 2026-12-07 11:00 | 99 min ago |
 | Krutarth | 2026-12-07 07:53 |  | 10 | 3 | 328 | 9 min ago |  |  |  |  |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 18 | 78 | 358 | 10 min ago |  | 2% | 2026-12-14 02:01 | 10 min ago |
@@ -94,13 +94,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85032490_18900316e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 07:36 | 26 min |
 | ML_sn85032490_18900313e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 07:36 | 26 min |
 | ML_sn84029386_18891128e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 07:36 | 26 min |
-| ML_sn85032490_18900312e1 | market_local | Lea | 2026-12-07 07:36 | 27 min |
-| ML_sn85032490_18900311e1 | market_local | Lea | 2026-12-07 07:36 | 27 min |
-| ML_sn85032490_18900228e1 | market_local | Lea | 2026-12-07 07:36 | 27 min |
-| ML_sn85029302_18891228e1 | market_local | Lea | 2026-12-07 07:36 | 27 min |
-| ML_sn85029302_18891221e1 | market_local | Lea | 2026-12-07 07:36 | 27 min |
-| ML_2017270208_18890828e1 | market_local | Lea | 2026-12-07 07:36 | 27 min |
-| ML_sn82015485_18870827e1_R | market_local | Lea | 2026-12-07 07:36 | 27 min |
 | ML_sn84030038_18880810e1_R | market_local | Lorenzo Ruffino | 2026-12-07 07:20 | 43 min |
 | ML_sn84029853_18891211e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 07:09 | 54 min |
 | ML_sn83040198_18880830e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 07:09 | 54 min |
@@ -120,7 +113,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 24.9 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 24.9 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 24.9 h |
-| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 24.9 h |
+| MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 25.0 h |
 | MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 25.0 h |
 | MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 25.0 h |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 27.4 h |
@@ -162,13 +155,13 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 08:03 | ML_sn85032490_18900312e1 | Lea | feeder stopped before reading |
+| 2026-12-07 08:03 | ML_sn85032490_18900311e1 | Lea | feeder stopped before reading |
+| 2026-12-07 08:03 | ML_sn85032490_18900228e1 | Lea | feeder stopped before reading |
+| 2026-12-07 08:03 | ML_sn85029302_18891228e1 | Lea | feeder stopped before reading |
+| 2026-12-07 08:03 | ML_sn85029302_18891221e1 | Lea | feeder stopped before reading |
+| 2026-12-07 08:03 | ML_2017270208_18890828e1 | Lea | feeder stopped before reading |
+| 2026-12-07 08:03 | ML_sn82015485_18870827e1_R | Lea | feeder stopped before reading |
 | 2026-12-07 07:53 | ML_2010270510_18890831e1_R | Krutarth | claimed by hand by mistake before reading the new rules; released so the feeder can hand it out |
 | 2026-12-07 07:52 | ML_sn85029079_18891213e1 | Alexander | loc.gov item API (www.loc.gov/item/...?fo=json) returned 503 'service unavailable' from 07:13 to 07:55 UTC; issue lookup failed so pages could not be located... |
 | 2026-12-07 07:52 | ML_sn83040198_18871124e1_R | Alexander | loc.gov item API (www.loc.gov/item/...?fo=json) returned 503 'service unavailable' from 07:13 to 07:55 UTC; issue lookup failed so pages could not be located... |
-| 2026-12-07 07:47 | ML_sn85029079_18900320e1 | Lorenzo Ruffino | prelocate failed |
-| 2026-12-07 06:51 | ML_sn85032037_18871022e1 | Lorenzo Ruffino | Released unread: www.loc.gov issue lookup returning 503 service unavailable (2026-12-07), pre-location could not start |
-| 2026-12-07 06:51 | ML_sn88077697_18720208e1_R | Lorenzo Ruffino | Released unread: www.loc.gov issue lookup returning 503 service unavailable (2026-12-07), pre-location could not start |
-| 2026-12-07 06:51 | ML_2010270502_18871230e1 | Lorenzo Ruffino | Released unread: www.loc.gov issue lookup returning 503 service unavailable (2026-12-07), pre-location could not start |
-| 2026-12-07 06:51 | ML_sn85032814_18861125e1_R | Lorenzo Ruffino | Released unread: www.loc.gov issue lookup returning 503 service unavailable (2026-12-07), pre-location could not start |
-| 2026-12-07 06:01 | ML_sn85032490_18871130e1 | Guru Naishadh Nemani (GPT-6.1 Sol, medium) | GPT-6.1 Sol, medium; one successful issue requested. Official batch-one assigned this issue; LoC item lookup returned HTTP 503 before and after claim. No bul... |
-| 2026-12-07 05:52 | ML_sn85029677_18871125e1 | Guru Naishadh Nemani (GPT-6.1 Sol, medium) | Single-issue attempt; GPT-6.1 Sol, medium. Unable to inspect: LoC issue lookup repeatedly HTTP 503; direct catalog METS HTTP 403; bulk OCR cache record unava... |

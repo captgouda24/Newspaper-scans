@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T08:03:10.737083+00:00",
+ "generated": "2026-12-07T08:03:16.620494+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 287682,
+   "ready": 287689,
    "held": 0,
    "pilot": 0,
-   "claimed": 58,
+   "claimed": 51,
    "stale": 0,
    "done": 795
   },
@@ -84,17 +84,15 @@
   "papers_with_local": 75
  },
  "activity": {
-  "generated": "2026-12-07T08:03:12.301450+00:00",
+  "generated": "2026-12-07T08:03:18.167259+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Lea",
     "status": "working",
-    "open": 7,
-    "open_by_type": {
-     "market_local": 7
-    },
-    "oldest_claim": "2026-12-07T07:36:25.316818+00:00",
+    "open": 0,
+    "open_by_type": {},
+    "oldest_claim": "",
     "last": "2026-12-07T08:03:09.259289+00:00",
     "done_1h": 23,
     "done_24h": 96,
@@ -758,7 +756,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 4,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -947,7 +945,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 35,
+    "issues_complete": 26,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1062,7 +1060,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 81,
+    "issues_complete": 92,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1138,7 +1136,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1247,7 +1245,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1278,7 +1276,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -1375,7 +1373,7 @@
    "done": 96,
    "items": 743,
    "last": "2026-12-07T08:03:09.259289+00:00",
-   "open": 7,
+   "open": 0,
    "by_type": {
     "market_local": {
      "tasks": 96,
@@ -2085,55 +2083,6 @@
    "type": "market_local",
    "who": "Lorenzo Ruffino",
    "claimed_at": "2026-12-07T07:20:10.798111+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn82015485_18870827e1_R",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-07T07:36:25.316818+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_2017270208_18890828e1",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-07T07:36:25.331453+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85029302_18891221e1",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-07T07:36:25.333494+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85029302_18891228e1",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-07T07:36:25.335513+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85032490_18900228e1",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-07T07:36:25.337498+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85032490_18900311e1",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-07T07:36:25.340554+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85032490_18900312e1",
-   "type": "market_local",
-   "who": "Lea",
-   "claimed_at": "2026-12-07T07:36:25.342867+00:00",
    "stale": false
   },
   {
@@ -2936,6 +2885,48 @@
  ],
  "released": [
   {
+   "at": "2026-12-07T08:03:15.170349+00:00",
+   "task_id": "ML_sn85032490_18900312e1",
+   "who": "Lea",
+   "why": "feeder stopped before reading"
+  },
+  {
+   "at": "2026-12-07T08:03:15.170155+00:00",
+   "task_id": "ML_sn85032490_18900311e1",
+   "who": "Lea",
+   "why": "feeder stopped before reading"
+  },
+  {
+   "at": "2026-12-07T08:03:15.169948+00:00",
+   "task_id": "ML_sn85032490_18900228e1",
+   "who": "Lea",
+   "why": "feeder stopped before reading"
+  },
+  {
+   "at": "2026-12-07T08:03:15.169739+00:00",
+   "task_id": "ML_sn85029302_18891228e1",
+   "who": "Lea",
+   "why": "feeder stopped before reading"
+  },
+  {
+   "at": "2026-12-07T08:03:15.169529+00:00",
+   "task_id": "ML_sn85029302_18891221e1",
+   "who": "Lea",
+   "why": "feeder stopped before reading"
+  },
+  {
+   "at": "2026-12-07T08:03:15.169268+00:00",
+   "task_id": "ML_2017270208_18890828e1",
+   "who": "Lea",
+   "why": "feeder stopped before reading"
+  },
+  {
+   "at": "2026-12-07T08:03:15.168953+00:00",
+   "task_id": "ML_sn82015485_18870827e1_R",
+   "who": "Lea",
+   "why": "feeder stopped before reading"
+  },
+  {
    "at": "2026-12-07T07:53:38.795558+00:00",
    "task_id": "ML_2010270510_18890831e1_R",
    "who": "Krutarth",
@@ -2952,48 +2943,6 @@
    "task_id": "ML_sn83040198_18871124e1_R",
    "who": "Alexander",
    "why": "loc.gov item API (www.loc.gov/item/...?fo=json) returned 503 'service unavailable' from 07:13 to 07:55 UTC; issue lookup failed so pages could not be located. Released untouched for a later run."
-  },
-  {
-   "at": "2026-12-07T07:47:43.621555+00:00",
-   "task_id": "ML_sn85029079_18900320e1",
-   "who": "Lorenzo Ruffino",
-   "why": "prelocate failed"
-  },
-  {
-   "at": "2026-12-07T06:51:57.579267+00:00",
-   "task_id": "ML_sn85032037_18871022e1",
-   "who": "Lorenzo Ruffino",
-   "why": "Released unread: www.loc.gov issue lookup returning 503 service unavailable (2026-12-07), pre-location could not start"
-  },
-  {
-   "at": "2026-12-07T06:51:52.946069+00:00",
-   "task_id": "ML_sn88077697_18720208e1_R",
-   "who": "Lorenzo Ruffino",
-   "why": "Released unread: www.loc.gov issue lookup returning 503 service unavailable (2026-12-07), pre-location could not start"
-  },
-  {
-   "at": "2026-12-07T06:51:48.152893+00:00",
-   "task_id": "ML_2010270502_18871230e1",
-   "who": "Lorenzo Ruffino",
-   "why": "Released unread: www.loc.gov issue lookup returning 503 service unavailable (2026-12-07), pre-location could not start"
-  },
-  {
-   "at": "2026-12-07T06:51:41.580255+00:00",
-   "task_id": "ML_sn85032814_18861125e1_R",
-   "who": "Lorenzo Ruffino",
-   "why": "Released unread: www.loc.gov issue lookup returning 503 service unavailable (2026-12-07), pre-location could not start"
-  },
-  {
-   "at": "2026-12-07T06:01:57.038773+00:00",
-   "task_id": "ML_sn85032490_18871130e1",
-   "who": "Guru Naishadh Nemani (GPT-6.1 Sol, medium)",
-   "why": "GPT-6.1 Sol, medium; one successful issue requested. Official batch-one assigned this issue; LoC item lookup returned HTTP 503 before and after claim. No bulk OCR or page-image bundle for khi_hickok_ver01 in project HF catalog. Released unread; no empty result fabricated. Accessible Western Cyclone ML_sn84030031_18871125e1 scan verified separately, but queue CLI has no exact-ID claim option."
-  },
-  {
-   "at": "2026-12-07T05:52:30.014711+00:00",
-   "task_id": "ML_sn85029677_18871125e1",
-   "who": "Guru Naishadh Nemani (GPT-6.1 Sol, medium)",
-   "why": "Single-issue attempt; GPT-6.1 Sol, medium. Unable to inspect: LoC issue lookup repeatedly HTTP 503; direct catalog METS HTTP 403; bulk OCR cache record unavailable (404). No transcription or completion; released without claiming another issue."
   }
  ]
 }
