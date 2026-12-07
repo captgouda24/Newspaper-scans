@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-07 15:40 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-07 15:41 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -10,7 +10,7 @@ Generated 2026-12-07 15:40 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 285612 | 0 | 0 | 118 | 0 | 3100 |
+| market_local | 285612 | 0 | 0 | 117 | 0 | 3101 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,8 +19,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 20 | 1609 | 14026 | 0 min ago |  | 9% | 2026-12-14 02:01 | 0 min ago |
 | Nathan Nguyen | 2026-12-07 15:33 |  | 1 | 110 | 4734 | 0 min ago | 1% | 26% | 2026-12-09 18:00 | 0 min ago |
-| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 21 | 1608 | 13994 | 1 min ago |  | 9% | 2026-12-14 02:01 | 1 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 17 | 251 | 3384 | 43 min ago | 1% | 39% | 2026-12-09 17:00 | 43 min ago |
 | Krutarth | 2026-12-07 07:53 |  | 7 | 16 | 652 | 51 min ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 56 min ago |  | 20% | 2026-12-12 09:58 | 56 min ago |
@@ -43,7 +43,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 36.6 h ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 42.8 h ago |  |  |  |  |
 | Claude pilot L |  |  | 0 | 1 | 25 | 45.0 h ago |  |  |  |  |
-| Claude pilot K |  |  | 0 | 1 | 25 | 45.2 h ago |  |  |  |  |
+| Claude pilot K |  |  | 0 | 1 | 25 | 45.3 h ago |  |  |  |  |
 | Claude pilot E |  |  | 0 | 4 | 100 | 45.3 h ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 45.3 h ago |  |  |  |  |
 | Claude pilot G |  |  | 0 | 2 | 50 | 45.4 h ago |  |  |  |  |
@@ -67,7 +67,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83035083_18701229e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 15:39 | 2 min |
 | ML_sn83035216_18701224e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 15:39 | 2 min |
 | ML_sn87076843_18701223e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 15:39 | 2 min |
-| ML_sn85038238_18701222e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 15:39 | 2 min |
 | ML_sn86079037_18701221e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 15:39 | 2 min |
 | ML_sn84028385_18701221e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 15:39 | 2 min |
 | ML_sn82016419_18701216e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 15:39 | 2 min |
@@ -138,7 +137,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84028490_18991229e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:49 | 2.9 h |
 | ML_sn85030687_19000830e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 12:49 | 2.9 h |
 | ML_sn96076817_19000728e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 12:49 | 2.9 h |
-| ML_sn85032801_18990404e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:44 | 2.9 h |
+| ML_sn85032801_18990404e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:44 | 3.0 h |
 | ML_ca06001655_18991222e1 | market_local | Lorenzo Ruffino | 2026-12-07 12:36 | 3.1 h |
 | ML_sn84029853_18891127e1 | market_local | Lorenzo Ruffino | 2026-12-07 12:36 | 3.1 h |
 | ML_sn83040592_18940526e1 | market_local | Lorenzo Ruffino | 2026-12-07 12:36 | 3.1 h |
@@ -192,6 +191,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn85038238_18701222e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 15:40 | 2 min |  | 2 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn83035595_18700617e1_R | market_local | Nathan Nguyen | 2026-12-07 15:40 | 5 min |  | 4 regions; by-hand claim (scheduled unattended run, claim --daily-limit 100); scan-worker reader; model Opus 5.5 |
 | ML_sn84020109_18700721e1_R | market_local | Nathan Nguyen | 2026-12-07 15:40 | 4 min |  | 2 regions; by-hand claim (scheduled unattended run, claim --daily-limit 100); scan-worker reader; model Opus 5.5 |
 | ML_sn84020109_18701117e1_R | market_local | Nathan Nguyen | 2026-12-07 15:40 | 4 min |  | 2 regions; by-hand claim (scheduled unattended run, claim --daily-limit 100); scan-worker reader; model Opus 5.5 |
@@ -216,7 +216,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038115_18701220e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 15:39 | 3 min |  | 2 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn83035083_18700825e1_R | market_local | Nathan Nguyen | 2026-12-07 15:38 | 3 min |  | 1 regions; by-hand claim (scheduled unattended run, claim --daily-limit 100); scan-worker reader; model Opus 5.5 |
 | ML_sn84027186_18700715e1_R | market_local | Nathan Nguyen | 2026-12-07 15:38 | 2 min |  | 1 regions; by-hand claim (scheduled unattended run, claim --daily-limit 100); scan-worker reader; model Opus 5.5 |
-| ML_sn85038115_18710117e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 15:38 | 2 min |  | 1 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 
 ## Recently released (latest 10)
 
