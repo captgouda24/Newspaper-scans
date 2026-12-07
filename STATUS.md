@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-07 00:07 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-07 00:08 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -10,7 +10,7 @@ Generated 2026-12-07 00:07 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2353886 | 0 | 0 | 9 | 0 | 58 |
+| market_local | 2353881 | 0 | 0 | 14 | 0 | 58 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,8 +19,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Tyler Brainard | 2026-12-07 00:07 |  | 5 | 12 | 381 | 0 min ago | 7% | 17% | 2026-12-11 16:00 | 5 min ago |
 | Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 9 | 52 | 25231 | 0 min ago | 17% | 55% | 2026-12-08 19:00 | 0 min ago |
-| Tyler Brainard | 2026-12-07 00:07 |  | 0 | 12 | 381 | 5 min ago | 7% | 17% | 2026-12-11 16:00 | 5 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 34 min ago |  | 86% | 2026-12-11 14:00 | 34 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 2.9 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 3.0 h ago | 35% | 85% | 2026-12-07 11:00 | 3.0 h ago |
@@ -50,15 +50,20 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn82015486_18701124e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
-| ML_sn87075001_18700826e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
-| ML_sn83035595_18700826e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
-| ML_sn87058333_18700825e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
-| ML_sn85038229_18700715e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
-| ML_sn84028490_18700420e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
-| ML_sn84028385_18700713e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
-| ML_sn84027329_18700414e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
-| ML_sn83035595_18700415e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
+| ML_sn84028490_18700831e1 | market_local | Tyler Brainard | 2026-12-07 00:07 | 0 min |
+| ML_sn84027352_18700825e1 | market_local | Tyler Brainard | 2026-12-07 00:07 | 0 min |
+| ML_sn84024207_18700623e1 | market_local | Tyler Brainard | 2026-12-07 00:07 | 0 min |
+| ML_sn84027239_18700223e1 | market_local | Tyler Brainard | 2026-12-07 00:07 | 0 min |
+| ML_sn84028490_18700713e1 | market_local | Tyler Brainard | 2026-12-07 00:07 | 0 min |
+| ML_sn82015486_18701124e1 | market_local | Ame | 2026-12-06 23:55 | 13 min |
+| ML_sn87075001_18700826e1 | market_local | Ame | 2026-12-06 23:55 | 13 min |
+| ML_sn83035595_18700826e1 | market_local | Ame | 2026-12-06 23:55 | 13 min |
+| ML_sn87058333_18700825e1 | market_local | Ame | 2026-12-06 23:55 | 13 min |
+| ML_sn85038229_18700715e1 | market_local | Ame | 2026-12-06 23:55 | 13 min |
+| ML_sn84028490_18700420e1 | market_local | Ame | 2026-12-06 23:55 | 13 min |
+| ML_sn84028385_18700713e1 | market_local | Ame | 2026-12-06 23:55 | 13 min |
+| ML_sn84027329_18700414e1 | market_local | Ame | 2026-12-06 23:55 | 13 min |
+| ML_sn83035595_18700415e1 | market_local | Ame | 2026-12-06 23:55 | 13 min |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.0 h |
 | MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.0 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 17.0 h |
