@@ -10,7 +10,7 @@ Generated 2026-12-07 07:12 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 287719 | 0 | 0 | 52 | 0 | 749 |
+| market_local | 287719 | 0 | 0 | 51 | 0 | 750 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,9 +19,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Lea | 2026-12-07 04:08 |  | 11 | 82 | 730 | 0 min ago | 5% | 1% | 2026-12-12 05:00 | 4.1 h ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 9 | 106 | 1296 | 0 min ago |  | 10% | 2026-12-12 09:58 | 0 min ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 23 | 63 | 303 | 1 min ago |  | 2% | 2026-12-14 02:01 | 1 min ago |
-| Lea | 2026-12-07 04:08 |  | 12 | 81 | 730 | 2 min ago | 5% | 1% | 2026-12-12 05:00 | 4.1 h ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 5 | 108 | 1901 | 3 min ago | 8% | 18% | 2026-12-09 17:00 | 114 min ago |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 31 | 12544 | 49 min ago | 3% | 85% | 2026-12-07 11:00 | 49 min ago |
 | Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 05:50 |  | 0 | 0 | 0 | 82 min ago |  |  |  |  |
@@ -90,7 +90,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85032490_18890528e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 07:07 | 5 min |
 | ML_sn84029386_18881227e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 07:07 | 5 min |
 | ML_sn84029838_18860826e1_R | market_local | Lea | 2026-12-07 06:50 | 23 min |
-| ML_sn84027670_18861125e1_R | market_local | Lea | 2026-12-07 06:50 | 23 min |
 | ML_sn85032490_18880830e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 06:37 | 36 min |
 | ML_sn84029386_18880830e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 06:37 | 36 min |
 | ML_sn84029385_18880426e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 06:05 | 68 min |
@@ -126,6 +125,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn84027670_18861125e1_R | market_local | Lea | 2026-12-07 07:12 | 23 min |  | 0 regions; reader 3 min; width 16; feeder; lanes.py claude x16 |
 | ML_sn84028272_18890828e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 07:12 | 6 min |  | 1 regions; reader 1 min; width 5; feeder; central publisher; continuous five-reader budget; ; lanes.py codex x5 |
 | ML_sn85033781_18871130e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 07:12 | 5 min |  | 2 regions; reader 1 min; width 5; feeder; central publisher; continuous five-reader budget; ; lanes.py codex x5 |
 | ML_2018270201_18881227e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 07:12 | 5 min |  | 1 regions; reader 0 min; width 5; feeder; central publisher; continuous five-reader budget; ; lanes.py codex x5 |
@@ -150,7 +150,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_2010270510_18880526e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 07:08 | 32 min |  | 0 regions: nothing to read (feeder); lanes.py codex x40 |
 | ML_sn84030037_18871223e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 07:08 | 32 min |  | 0 regions: nothing to read (feeder); lanes.py codex x40 |
 | ML_sn87076917_18870831e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 07:08 | 32 min |  | 0 regions: nothing to read (feeder); lanes.py codex x40 |
-| ML_sn96076998_18880531e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 07:08 | 33 min |  | 1 regions; reader 0 min; width 5; feeder; central publisher; continuous five-reader budget; ; lanes.py codex x5 |
 
 ## Recently released (latest 10)
 
