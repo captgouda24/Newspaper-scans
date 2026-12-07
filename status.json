@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T18:55:54.290796+00:00",
+ "generated": "2026-12-07T18:56:05.477416+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 284346,
+   "ready": 284336,
    "held": 0,
    "pilot": 0,
-   "claimed": 108,
+   "claimed": 118,
    "stale": 0,
    "done": 4609
   },
@@ -84,9 +84,24 @@
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-07T18:55:55.532529+00:00",
+  "generated": "2026-12-07T18:56:07.258996+00:00",
   "active_min": 30,
   "people": [
+   {
+    "who": "Krutarth",
+    "status": "working",
+    "open": 10,
+    "open_by_type": {
+     "market_local": 10
+    },
+    "oldest_claim": "2026-12-07T18:55:52.440602+00:00",
+    "last": "2026-12-07T18:55:52.460614+00:00",
+    "done_1h": 100,
+    "done_24h": 116,
+    "done_7d": 119,
+    "hours_7d": 1.13,
+    "per_hour_7d": 105.5
+   },
    {
     "who": "Nathan Nguyen",
     "status": "working",
@@ -97,23 +112,10 @@
     "oldest_claim": "2026-12-07T18:23:34.523720+00:00",
     "last": "2026-12-07T18:55:50.301087+00:00",
     "done_1h": 16,
-    "done_24h": 72,
+    "done_24h": 71,
     "done_7d": 164,
     "hours_7d": 6.22,
     "per_hour_7d": 26.4
-   },
-   {
-    "who": "Krutarth",
-    "status": "working",
-    "open": 0,
-    "open_by_type": {},
-    "oldest_claim": "",
-    "last": "2026-12-07T18:55:23.496705+00:00",
-    "done_1h": 100,
-    "done_24h": 116,
-    "done_7d": 119,
-    "hours_7d": 1.13,
-    "per_hour_7d": 105.5
    },
    {
     "who": "Digger-Rockwell (Gemini 4 Neon, medium)",
@@ -165,7 +167,7 @@
     },
     "oldest_claim": "2026-12-07T18:02:37.393952+00:00",
     "last": "2026-12-07T18:05:40.402363+00:00",
-    "done_1h": 102,
+    "done_1h": 100,
     "done_24h": 2938,
     "done_7d": 2938,
     "hours_7d": 14.6,
@@ -588,24 +590,6 @@
    }
   ],
   "types": {
-   "market_local": {
-    "done_1h": 229,
-    "done_24h": 4609,
-    "done_7d": 4609,
-    "hours_7d": 63.22,
-    "people_7d": 17,
-    "items_7d": 60218,
-    "tokens_7d": 9986332,
-    "week_pct": 93.0,
-    "week_pct_tasks": 3832,
-    "per_person_hour": 72.9,
-    "left": 141096,
-    "left_note": "sample left plus expected reads after the screen; 227 of 503 fully sampled paper-decades print local markets",
-    "person_hours_left": 1935,
-    "week_pct_per_task": 0.024,
-    "weekly_allowances_left": 34.2,
-    "tokens_per_task": 2167
-   },
    "dun_refbook_pages": {
     "done_1h": 0,
     "done_24h": 5,
@@ -623,6 +607,24 @@
     "week_pct_per_task": 0.889,
     "weekly_allowances_left": 146.5,
     "tokens_per_task": 250110
+   },
+   "market_local": {
+    "done_1h": 227,
+    "done_24h": 4609,
+    "done_7d": 4609,
+    "hours_7d": 63.22,
+    "people_7d": 17,
+    "items_7d": 60218,
+    "tokens_7d": 9986332,
+    "week_pct": 93.0,
+    "week_pct_tasks": 3832,
+    "per_person_hour": 72.9,
+    "left": 141096,
+    "left_note": "sample left plus expected reads after the screen; 227 of 503 fully sampled paper-decades print local markets",
+    "person_hours_left": 1935,
+    "week_pct_per_task": 0.024,
+    "weekly_allowances_left": 34.2,
+    "tokens_per_task": 2167
    },
    "ads_page": {
     "done_1h": 0,
@@ -662,7 +664,7 @@
    },
    "market_tables": {
     "done_1h": 0,
-    "done_24h": 8,
+    "done_24h": 7,
     "done_7d": 109,
     "hours_7d": 3.7,
     "people_7d": 4,
@@ -698,8 +700,8 @@
    }
   },
   "working_now": 4,
-  "done_1h": 229,
-  "done_24h": 4652,
+  "done_1h": 227,
+  "done_24h": 4651,
   "hours_24h": 65.7
  },
  "people": [
@@ -814,7 +816,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -964,7 +966,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -995,7 +997,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -1283,8 +1285,8 @@
    "calib": [],
    "done": 119,
    "items": 3041,
-   "last": "2026-12-07T18:55:23.496705+00:00",
-   "open": 0,
+   "last": "2026-12-07T18:55:52.460614+00:00",
+   "open": 10,
    "by_type": {
     "market_local": {
      "tasks": 116,
@@ -1505,7 +1507,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 35,
+    "issues_complete": 32,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1540,7 +1542,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 81,
+    "issues_complete": 93,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1564,7 +1566,7 @@
      "items": 2222
     }
    },
-   "done_24h": 72,
+   "done_24h": 71,
    "done_7d": 164,
    "first": "2026-12-06T03:15:29.874433+00:00",
    "limits": {
@@ -2081,6 +2083,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85034457_18721219e1_R",
+   "type": "market_local",
+   "who": "Krutarth",
+   "claimed_at": "2026-12-07T18:55:52.456416+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn84038095_19061227e1",
    "type": "market_local",
    "who": "Lea",
@@ -2134,6 +2143,20 @@
    "type": "market_local",
    "who": "Digger-Rockwell (Gemini 4 Neon, medium)",
    "claimed_at": "2026-12-07T18:31:01.115059+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85034457_18710525e1_R",
+   "type": "market_local",
+   "who": "Krutarth",
+   "claimed_at": "2026-12-07T18:55:52.445929+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85034457_18720926e1_R",
+   "type": "market_local",
+   "who": "Krutarth",
+   "claimed_at": "2026-12-07T18:55:52.454665+00:00",
    "stale": false
   },
   {
@@ -2211,6 +2234,13 @@
    "type": "market_local",
    "who": "Lorenzo Ruffino",
    "claimed_at": "2026-12-07T12:52:19.153202+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85033781_18730117e1_R",
+   "type": "market_local",
+   "who": "Krutarth",
+   "claimed_at": "2026-12-07T18:55:52.440602+00:00",
    "stale": false
   },
   {
@@ -2438,10 +2468,24 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85034457_18720321e1_R",
+   "type": "market_local",
+   "who": "Krutarth",
+   "claimed_at": "2026-12-07T18:55:52.450529+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn87076794_18731016e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
    "claimed_at": "2026-12-07T18:05:05.373901+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85034457_18700721e1_R",
+   "type": "market_local",
+   "who": "Krutarth",
+   "claimed_at": "2026-12-07T18:55:52.443285+00:00",
    "stale": false
   },
   {
@@ -2606,6 +2650,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85034457_18730522e1_R",
+   "type": "market_local",
+   "who": "Krutarth",
+   "claimed_at": "2026-12-07T18:55:52.460614+00:00",
+   "stale": false
+  },
+  {
    "task_id": "MT_sn84026836_18720109e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -2652,6 +2703,13 @@
    "type": "market_local",
    "who": "Lorenzo Ruffino",
    "claimed_at": "2026-12-07T08:52:55.041032+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85034457_18730130e1_R",
+   "type": "market_local",
+   "who": "Krutarth",
+   "claimed_at": "2026-12-07T18:55:52.458169+00:00",
    "stale": false
   },
   {
@@ -2788,6 +2846,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85034457_18720620e1_R",
+   "type": "market_local",
+   "who": "Krutarth",
+   "claimed_at": "2026-12-07T18:55:52.452508+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn85032490_18871231e1_R",
    "type": "market_local",
    "who": "Lorenzo Ruffino",
@@ -2876,6 +2941,13 @@
    "type": "ads_page",
    "who": "Jack Whitcomb",
    "claimed_at": "2026-12-06T04:40:27.257684+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85034457_18710622e1_R",
+   "type": "market_local",
+   "who": "Krutarth",
+   "claimed_at": "2026-12-07T18:55:52.448023+00:00",
    "stale": false
   },
   {
