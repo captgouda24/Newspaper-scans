@@ -1,0 +1,17 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85067188_18800826e1",
+ "pages_checked": [1],
+ "reports": [
+  {"page_seq": 1, "bbox": [0.605, 0.255, 0.775, 0.375], "distant": true, "heading": "THE MARKETS. MARKET QUOTATIONS. KANSAS CITY", "market_place": "Kansas City",
+   "date_text": null, "source_text": null, "note": "Wire-style big-city quotations (grain futures, produce, live stock) for Kansas City, about 60 miles from Topeka; treated as distant big-city market, not a Topeka local report.", "rows": []},
+  {"page_seq": 1, "bbox": [0.605, 0.374, 0.775, 0.397], "distant": true, "heading": "ST. LOUIS", "market_place": "St. Louis", "date_text": null, "source_text": null, "note": null, "rows": []},
+  {"page_seq": 1, "bbox": [0.605, 0.396, 0.775, 0.427], "distant": true, "heading": "CHICAGO", "market_place": "Chicago", "date_text": null, "source_text": null, "note": null, "rows": []},
+  {"page_seq": 1, "bbox": [0.605, 0.426, 0.775, 0.448], "distant": true, "heading": "NEW YORK", "market_place": "New York", "date_text": null, "source_text": null, "note": null, "rows": []}
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": []
+ },
+ "notes": "Only flagged region is 'THE MARKETS. / MARKET QUOTATIONS.' on page 1 with Kansas City, St. Louis, Chicago and New York paragraphs; no Topeka local market in the flagged region. Kansas City judged distant (big-city wire quotations) though it is the nearest major market to Topeka."
+}
