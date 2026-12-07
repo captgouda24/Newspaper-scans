@@ -10,7 +10,7 @@ Generated 2026-12-07 13:36 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 286643 | 0 | 0 | 89 | 0 | 1951 |
+| market_local | 286643 | 0 | 0 | 88 | 0 | 1952 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,9 +19,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Lea | 2026-12-07 08:16 |  | 17 | 269 | 2128 | 0 min ago | 5% | 1% | 2026-12-12 05:00 | 10.5 h ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 12 | 253 | 2358 | 0 min ago |  | 18% | 2026-12-12 09:58 | 0 min ago |
-| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 16 | 836 | 5689 | 0 min ago |  | 6% | 2026-12-14 02:01 | 0 min ago |
-| Lea | 2026-12-07 08:16 |  | 18 | 268 | 2128 | 1 min ago | 5% | 1% | 2026-12-12 05:00 | 10.5 h ago |
+| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 16 | 836 | 5689 | 1 min ago |  | 6% | 2026-12-14 02:01 | 1 min ago |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 40 | 100 | 13256 | 42 min ago | 3% | 85% | 2026-12-07 11:00 | 7.2 h ago |
 | Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 12:39 |  | 0 | 1 | 0 | 55 min ago |  |  |  |  |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 0 | 133 | 2000 | 4.4 h ago | 94% | 29% | 2026-12-09 17:00 | 4.4 h ago |
@@ -66,7 +66,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83040198_19100826e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 13:36 | 0 min |
 | ML_sn95069780_19120516e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 13:34 | 2 min |
 | ML_sn83025182_19101231e1 | market_local | Lea | 2026-12-07 13:33 | 3 min |
-| ML_2017270201_19090527e1 | market_local | Lea | 2026-12-07 13:33 | 3 min |
 | ML_sn94056446_19080828e1_R | market_local | Lea | 2026-12-07 13:33 | 3 min |
 | ML_sn88077573_19111229e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:33 | 3 min |
 | ML_2017270201_19110831e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:33 | 3 min |
@@ -163,6 +162,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_2017270201_19090527e1 | market_local | Lea | 2026-12-07 13:36 | 3 min |  | 0 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
 | ML_sn88077573_19120415e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 13:36 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py codex x5 |
 | ML_sn87067031_19111124e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 13:36 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py codex x5 |
 | ML_sn87067031_19110526e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 13:36 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py codex x5 |
@@ -187,7 +187,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn88059319_19110829e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:34 | 2 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn94056446_19101125e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 13:34 | 4 min |  | 1 regions; reader 1 min; width 5; feeder; central publisher; continuous five-reader budget; ; lanes.py codex x5 |
 | ML_sn94055463_19081103e1_R | market_local | Lea | 2026-12-07 13:34 | 5 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
-| ML_sn87058308_19080528e1_R | market_local | Lea | 2026-12-07 13:34 | 4 min |  | 5 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
 
 ## Recently released (latest 10)
 
