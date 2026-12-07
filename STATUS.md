@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-07 00:33 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-07 00:34 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -10,7 +10,7 @@ Generated 2026-12-07 00:33 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046280 | 0 | 0 | 10 | 0 | 73 |
+| market_local | 2046280 | 0 | 0 | 9 | 0 | 74 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,8 +19,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Solo Test (Claude) |  |  | 5 | 1 | 0 | 0 min ago |  | 86% | 2026-12-11 14:00 | 0 min ago |
 | Ame | 2026-12-07 00:30 | dun_refbook_pages: pass | 4 | 62 | 25638 | 0 min ago | 21% | 55% | 2026-12-08 19:00 | 0 min ago |
-| Solo Test (Claude) |  |  | 6 | 0 | 0 | 1 min ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:28 |  | 0 | 0 | 0 | 5 min ago |  |  |  |  |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 24 min ago | 18% | 18% | 2026-12-11 16:00 | 24 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 60 min ago |  | 86% | 2026-12-11 14:00 | 60 min ago |
@@ -55,7 +55,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83035595_18710331e1 | market_local | Solo Test (Claude) | 2026-12-07 00:32 | 1 min |
 | ML_sn85038238_18701104e1 | market_local | Solo Test (Claude) | 2026-12-07 00:32 | 1 min |
 | ML_sn85038115_18700118e1 | market_local | Solo Test (Claude) | 2026-12-07 00:32 | 1 min |
-| ML_sn84027352_18700818e1 | market_local | Solo Test (Claude) | 2026-12-07 00:32 | 1 min |
 | ML_sn84024207_18700224e1 | market_local | Solo Test (Claude) | 2026-12-07 00:32 | 1 min |
 | ML_sn82016419_18700715e1 | market_local | Solo Test (Claude) | 2026-12-07 00:32 | 1 min |
 | ML_sn87076794_18700610e1 | market_local | Ame | 2026-12-07 00:31 | 3 min |
@@ -77,6 +76,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn84027352_18700818e1 | market_local | Solo Test (Claude) | 2026-12-07 00:34 | 1 min |  | 0 regions: nothing to read (feeder); solo-mode test |
 | ML_sn85026309_18700525e1 | market_local | Ame | 2026-12-07 00:33 | 3 min | 55% → 55% | usage 55%->55% (weekly); 0 local reports; flagged region was a dry-goods ad. Opus, scan-worker. |
 | ML_sn84024207_18700623e1 | market_local | Tyler Brainard | 2026-12-07 00:10 | 2 min |  | budget: 5 tasks (user's choice). Opus 5.5; general-purpose worker. Columbus Market recorded as local but uncertain (Lancaster paper) - pl... |
 | ML_sn84027352_18700825e1 | market_local | Tyler Brainard | 2026-12-07 00:10 | 2 min |  | budget: 5 tasks (user's choice). Opus 5.5; general-purpose worker. Ottumwa table includes dry goods/grocery lines printed inside it. |
@@ -101,7 +101,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038121_18700421e1 | market_local | Ame | 2026-12-07 00:06 | 11 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; Allemong & Co. grocer ad, no prices; no market; usage 53%->55% (batc... |
 | ML_sn87075001_18701230e1 | market_local | Tyler Brainard | 2026-12-07 00:02 | 3 min |  | budget: 10 tasks; workers general-purpose (scan-worker type not loaded, session started before clone); opus medium |
 | ML_sn83035595_18701125e1 | market_local | Tyler Brainard | 2026-12-07 00:02 | 3 min |  | budget: 10 tasks; workers general-purpose (scan-worker type not loaded, session started before clone); opus medium |
-| ML_sn82015486_18710525e1 | market_local | Tyler Brainard | 2026-12-07 00:02 | 3 min |  | budget: 10 tasks; workers general-purpose (scan-worker type not loaded, session started before clone); opus medium |
 
 ## Recently released (latest 10)
 
