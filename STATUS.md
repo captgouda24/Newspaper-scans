@@ -20,11 +20,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 18 | 438 | 2176 | 0 min ago |  | 5% | 2026-12-14 02:01 | 0 min ago |
+| Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 12:39 |  | 0 | 0 | 0 | 0 min ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 9 | 156 | 1513 | 1 min ago |  | 17% | 2026-12-12 09:58 | 1 min ago |
 | Lea | 2026-12-07 08:16 |  | 10 | 166 | 1148 | 1 min ago | 5% | 1% | 2026-12-12 05:00 | 9.6 h ago |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 31 | 79 | 12838 | 3 min ago | 3% | 85% | 2026-12-07 11:00 | 6.3 h ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 0 | 133 | 2000 | 3.4 h ago | 94% | 29% | 2026-12-09 17:00 | 3.4 h ago |
-| Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 05:50 |  | 0 | 0 | 0 | 6.8 h ago |  |  |  |  |
 | Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 8.9 h ago | 66% | 61% | 2026-12-08 19:00 | 8.9 h ago |
 | Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 9.1 h ago |  | 88% | 2026-12-11 14:00 | 11.0 h ago |
 | Claude (owner session, compact test) |  |  | 3 | 14 | 119 | 10.1 h ago |  |  |  |  |
@@ -47,7 +47,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot E |  |  | 0 | 4 | 100 | 42.3 h ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 42.3 h ago |  |  |  |  |
 | Claude pilot G |  |  | 0 | 2 | 50 | 42.3 h ago |  |  |  |  |
-| Claude pilot J |  |  | 0 | 1 | 25 | 42.3 h ago |  |  |  |  |
+| Claude pilot J |  |  | 0 | 1 | 25 | 42.4 h ago |  |  |  |  |
 | Claude pilot I |  |  | 0 | 1 | 25 | 42.4 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 42.5 h ago |  |  |  |  |
 | Claude pilot F |  |  | 0 | 2 | 50 | 42.6 h ago |  |  |  |  |
