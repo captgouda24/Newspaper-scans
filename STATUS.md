@@ -10,7 +10,7 @@ Generated 2026-12-07 18:36 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 284431 | 0 | 0 | 124 | 0 | 4506 |
+| market_local | 284431 | 0 | 0 | 123 | 0 | 4507 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,12 +19,12 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Krutarth | 2026-12-07 18:32 |  | 13 | 26 | 789 | 0 min ago |  |  |  |  |
+| Krutarth | 2026-12-07 18:32 |  | 12 | 27 | 803 | 0 min ago |  |  |  |  |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 6 | 6 | 105 | 5 min ago |  |  |  | 6 min ago |
 | Nathan Nguyen | 2026-12-07 17:34 |  | 10 | 158 | 5560 | 13 min ago | 11% | 28% | 2026-12-09 18:00 | 13 min ago |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 0 | 263 | 3615 | 22 min ago | 11% | 40% | 2026-12-09 17:00 | 22 min ago |
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 0 | 263 | 3615 | 23 min ago | 11% | 40% | 2026-12-09 17:00 | 23 min ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 23 | 2938 | 38916 | 31 min ago |  | 15% | 2026-12-14 02:01 | 31 min ago |
-| Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 84 min ago |  |  |  |  |
+| Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 85 min ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 3.9 h ago |  | 20% | 2026-12-12 09:58 | 3.9 h ago |
 | Lea | 2026-12-07 08:16 |  | 12 | 344 | 2875 | 4.6 h ago | 5% | 1% | 2026-12-12 05:00 | 15.5 h ago |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 40 | 100 | 13256 | 5.7 h ago | 3% | 85% | 2026-12-07 11:00 | 12.2 h ago |
@@ -71,7 +71,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027186_18721122e1_R | market_local | Krutarth | 2026-12-07 18:35 | 1 min |
 | ML_sn84027186_18720927e1_R | market_local | Krutarth | 2026-12-07 18:35 | 1 min |
 | ML_sn84027186_18720920e1_R | market_local | Krutarth | 2026-12-07 18:35 | 1 min |
-| ML_sn83035216_18730621e1_R | market_local | Krutarth | 2026-12-07 18:34 | 2 min |
 | ML_sn82016419_18721220e1_R | market_local | Krutarth | 2026-12-07 18:34 | 2 min |
 | ML_sn82016419_18720329e1_R | market_local | Krutarth | 2026-12-07 18:34 | 2 min |
 | ML_sn84028194_18731018e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:31 | 5 min |
@@ -200,6 +199,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn83035216_18730621e1_R | market_local | Krutarth | 2026-12-07 18:36 | 2 min |  | 2 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn84027186_18710915e1_R | market_local | Krutarth | 2026-12-07 18:36 | 2 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn83035083_18720711e1_R | market_local | Krutarth | 2026-12-07 18:36 | 2 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn84020109_18720411e1_R | market_local | Krutarth | 2026-12-07 18:35 | 2 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
@@ -224,7 +224,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027186_18720712e1_R | market_local | Nathan Nguyen | 2026-12-07 18:21 | 40 min |  | unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prel... |
 | ML_sn84020109_18720523e1_R | market_local | Nathan Nguyen | 2026-12-07 18:21 | 40 min |  | unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route prel... |
 | ML_sn84020109_18700526e1 | market_local | Alexander | 2026-12-07 18:13 | 204 min |  | 1 regions; reader 115 min; width 24; feeder |
-| ML_sn83035216_18730920e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 18:05 | 1 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 
 ## Recently released (latest 10)
 
