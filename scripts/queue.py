@@ -945,6 +945,11 @@ def model_gate(who, ttype=None):
     if not mod or not any(c.isdigit() for c in mod):
         return ("MODEL NAME NEEDED: this is not a Claude session, so --who must name the model and setting in brackets, "
                 'e.g. --who "Jane Doe (GPT-6.2 Astra, ultra)". Then run check again.')
+    ml = mod.lower()
+    if ttype in ON_TRIAL and re.search(r"gpt|openai|codex", ml) and not (re.search(r"6\.1", ml) and "sol" in ml and "medium" in ml):
+        return (f"WRONG MODEL: {mod}. For market_local the project uses GPT-6.1 Sol at medium reasoning (the larger and "
+                f"higher settings cost much more usage for this work). Switch the model in your tool (Codex: /model, "
+                f"pick GPT-6.1 Sol, reasoning medium) and use --who \"<name> (GPT-6.1 Sol, medium)\".")
     status, row = model_clearance(who)
     st = (status or "").lower()
     cleared = [t.strip() for t in st.split(":", 1)[1].split(",")] if st.startswith("cleared") and ":" in st else []

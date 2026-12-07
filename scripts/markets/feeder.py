@@ -224,7 +224,7 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
     except ValueError:
         tasks = []
     if not tasks:
-        if "MODEL TEST NEEDED" in r.stdout or "MODEL NAME NEEDED" in r.stdout:
+        if any(m in r.stdout for m in ("MODEL TEST NEEDED", "MODEL NAME NEEDED", "WRONG MODEL")):
             print(r.stdout.strip())
             sys.exit(9)
         return 0

@@ -3,7 +3,7 @@
 You can't start Claude subagents, so don't use `feeder.py run`/`next` or any step that says "Agent", "scan-worker" or "subagent". Use **solo mode** instead: you read each issue yourself, one at a time. Everything below runs from the repository root. On Windows use `py` in place of `python3`.
 
 ## Before you start
-1. Read COLLABORATE.md, section "If you are not Claude". Your `--who` must name the model and its setting, e.g. `"Jane Doe (GPT-6.2 Astra, ultra)"`.
+1. **Model: GPT-6.1 Sol at medium reasoning** for Codex (in Codex: `/model`, pick GPT-6.1 Sol, reasoning medium). Don't use GPT-6.2 Astra or higher reasoning settings: they cost far more usage, and this work doesn't need them. The queue refuses other GPT models. Your `--who` must name the model and setting, e.g. `"Jane Doe (GPT-6.1 Sol, medium)"`.
 2. **No test to run first for local market prices (`market_local`): go straight to real work.** Claude sessions re-read your issues blind (all of your model's first 40, then 1 in 4), and the owner compares the two readings. Other task types still need the test in COLLABORATE.md.
 3. Run `python3 scripts/queue.py check --who "<who>"`. It must print `SETUP OK`.
 4. Your tool needs network access (www.loc.gov, tile.loc.gov, github.com) and permission to write to `~/.newspaper-queue`, which is the queue's git worktree and lives outside this folder.
