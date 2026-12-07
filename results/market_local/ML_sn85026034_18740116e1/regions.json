@@ -1,0 +1,51 @@
+{
+ "issue": "ML_sn85026034_18740116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.75,
+     0.252,
+     0.86,
+     0.389
+    ],
+    "ocr_hint": "Live Stock Markets.\nCHICAGO, Jan. 13.\nBear Cattle The receipt were 3,137 head.\nThe market was dull, and prices were weak\nunder the heavy run of common stock. Go",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
