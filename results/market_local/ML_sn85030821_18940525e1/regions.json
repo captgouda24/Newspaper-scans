@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn85030821_18940525e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030821_18940525_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.182,
+    0.164,
+    0.324,
+    0.269
+   ],
+   "ocr_hint": "Wheat 13.16 11.90 12.00 10.20 9.07 6.00\nCorn 12.84 n.30 9.62 10.25 8.81 8.35\nOats 10.92 9.81 8.58 9.17 7.50 5.75\nCotton 2S.01 28.55 17.65 13.63 13.84 10.65\nTota",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.693,
+     0.774,
+     0.838,
+     0.984
+    ],
+    "ocr_hint": "; POKK Lower. Cash, I1L70; July. $11.77;\n) September, S1L87J4-\ni LARD Lower. Cash, July. &J.T5;\nKIBS-Lower. Cash. $8.12!; July, $5.10;\nSeptember, $3.10.\nSouth O",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
