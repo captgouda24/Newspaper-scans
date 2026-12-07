@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T01:54:11.314631+00:00",
+ "generated": "2026-12-07T01:54:16.062194+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 2046036,
+   "ready": 2046037,
    "held": 0,
    "pilot": 0,
-   "claimed": 72,
+   "claimed": 71,
    "stale": 0,
    "done": 278
   },
@@ -84,15 +84,15 @@
   "papers_with_local": 47
  },
  "activity": {
-  "generated": "2026-12-07T01:54:12.133547+00:00",
+  "generated": "2026-12-07T01:54:16.811272+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Ame",
     "status": "working",
-    "open": 12,
+    "open": 11,
     "open_by_type": {
-     "market_local": 12
+     "market_local": 11
     },
     "oldest_claim": "2026-12-07T00:50:14.963569+00:00",
     "last": "2026-12-07T01:53:10.458158+00:00",
@@ -713,7 +713,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -824,7 +824,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -855,7 +855,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -904,7 +904,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -979,7 +979,7 @@
    "done": 108,
    "items": 26156,
    "last": "2026-12-07T01:53:10.458158+00:00",
-   "open": 12,
+   "open": 11,
    "by_type": {
     "market_local": {
      "tasks": 90,
@@ -1280,7 +1280,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 31,
+    "issues_complete": 36,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1315,7 +1315,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 94,
+    "issues_complete": 85,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -2200,13 +2200,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84027352_18710525e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-07T00:50:14.976637+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn85038180_18781226e1",
    "type": "market_local",
    "who": "Claude (owner session)",
@@ -2859,6 +2852,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-07T01:54:15.324723+00:00",
+   "task_id": "ML_sn84027352_18710525e1",
+   "who": "Ame",
+   "why": "feeder stopped before reading; its own release did not go through"
+  },
+  {
    "at": "2026-12-07T01:54:10.502539+00:00",
    "task_id": "ML_sn84027329_18781226e1",
    "who": "Ame",
@@ -2909,12 +2908,6 @@
   {
    "at": "2026-12-07T01:45:37.643566+00:00",
    "task_id": "ML_sn87076843_18790829e1",
-   "who": "AJAYDAS DEVADAS",
-   "why": "unread at session end (feeder stop / lost release); releasing for others"
-  },
-  {
-   "at": "2026-12-07T01:45:33.017365+00:00",
-   "task_id": "ML_sn85038121_18750826e1",
    "who": "AJAYDAS DEVADAS",
    "why": "unread at session end (feeder stop / lost release); releasing for others"
   }
