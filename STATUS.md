@@ -61,16 +61,16 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn84027329_18710720e1_R | market_local | Krutarth | 2026-12-07 18:35 | 0 min |
-| ML_sn84027329_18700616e1_R | market_local | Krutarth | 2026-12-07 18:35 | 0 min |
-| ML_sn84027186_18730620e1_R | market_local | Krutarth | 2026-12-07 18:35 | 0 min |
-| ML_sn84027186_18730418e1_R | market_local | Krutarth | 2026-12-07 18:35 | 0 min |
-| ML_sn84027186_18730328e1_R | market_local | Krutarth | 2026-12-07 18:35 | 0 min |
-| ML_sn84027186_18730117e1_R | market_local | Krutarth | 2026-12-07 18:35 | 0 min |
-| ML_sn84027186_18721220e1_R | market_local | Krutarth | 2026-12-07 18:35 | 0 min |
-| ML_sn84027186_18721122e1_R | market_local | Krutarth | 2026-12-07 18:35 | 0 min |
-| ML_sn84027186_18720927e1_R | market_local | Krutarth | 2026-12-07 18:35 | 0 min |
-| ML_sn84027186_18720920e1_R | market_local | Krutarth | 2026-12-07 18:35 | 0 min |
+| ML_sn84027329_18710720e1_R | market_local | Krutarth | 2026-12-07 18:35 | 1 min |
+| ML_sn84027329_18700616e1_R | market_local | Krutarth | 2026-12-07 18:35 | 1 min |
+| ML_sn84027186_18730620e1_R | market_local | Krutarth | 2026-12-07 18:35 | 1 min |
+| ML_sn84027186_18730418e1_R | market_local | Krutarth | 2026-12-07 18:35 | 1 min |
+| ML_sn84027186_18730328e1_R | market_local | Krutarth | 2026-12-07 18:35 | 1 min |
+| ML_sn84027186_18730117e1_R | market_local | Krutarth | 2026-12-07 18:35 | 1 min |
+| ML_sn84027186_18721220e1_R | market_local | Krutarth | 2026-12-07 18:35 | 1 min |
+| ML_sn84027186_18721122e1_R | market_local | Krutarth | 2026-12-07 18:35 | 1 min |
+| ML_sn84027186_18720927e1_R | market_local | Krutarth | 2026-12-07 18:35 | 1 min |
+| ML_sn84027186_18720920e1_R | market_local | Krutarth | 2026-12-07 18:35 | 1 min |
 | ML_sn84027186_18710915e1_R | market_local | Krutarth | 2026-12-07 18:34 | 2 min |
 | ML_sn83035216_18730621e1_R | market_local | Krutarth | 2026-12-07 18:34 | 2 min |
 | ML_sn82016419_18721220e1_R | market_local | Krutarth | 2026-12-07 18:34 | 2 min |
@@ -201,11 +201,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn84020109_18720411e1_R | market_local | Krutarth | 2026-12-07 18:35 | 2 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn83035083_18720321e1_R | market_local | Krutarth | 2026-12-07 18:35 | 2 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn83035216_18721116e1_R | market_local | Krutarth | 2026-12-07 18:35 | 2 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn82016419_18720719e1_R | market_local | Krutarth | 2026-12-07 18:35 | 1 min |  | 2 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn83035083_18720711e1_R | market_local | Krutarth | 2026-12-07 18:35 | 1 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
-| ML_sn84020109_18720411e1_R | market_local | Krutarth | 2026-12-07 18:34 | 1 min |  | 1 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn84020109_18711019e1_R | market_local | Krutarth | 2026-12-07 18:34 | 0 min |  | 0 regions: nothing to read (feeder); lanes.py claude x20 |
 | ML_sn85034457_18730918e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:30 | 7 min |  | 1 regions; reader 0 min; width 1; feeder; Gemini 4 Neon (Medium), Antigravity lean-reader |
 | ML_sn87076794_18730821e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:29 | 7 min |  | 1 regions; reader 0 min; width 1; feeder; Gemini 4 Neon (Medium), Antigravity lean-reader |
