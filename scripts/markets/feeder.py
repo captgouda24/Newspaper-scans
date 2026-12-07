@@ -25,6 +25,7 @@ State lives in work/market-feed/<name>/ in the repository (state.json, log.txt; 
 """
 import argparse, collections, concurrent.futures, contextlib, datetime as dt, json, os, re, shutil, subprocess, sys, time
 from pathlib import Path
+from types import SimpleNamespace
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 MAX_WIDTH = 24          # 24 readers ran at once in one session in the 2026-12-06 test (the most tested, not a known limit)
@@ -104,9 +105,12 @@ def release_many(who, items, notes, tries=6):
     """Release claims in one queue commit, retrying on push contention. Returns the items still not released."""
     ids = [it["task_id"] for it in items]
     for n in range(tries):
-        r = q("release", "--who", who, "--id", *ids, "--notes", notes)
-        if r.returncode == 0:
-            return []
+        try:
+            r = q("release", "--who", who, "--id", *ids, "--notes", notes)
+            if r.returncode == 0:
+                return []
+        except subprocess.TimeoutExpired:
+            pass
         time.sleep(min(120, 15 * (n + 1)))
     return items
 
@@ -206,6 +210,24 @@ def pace(s, lim):
 # ---------------------------------------------------------------- background loop
 def cmd_run(a):
     d = sdir(a.who)
+    # A second supervisor must not requeue work the first one has handed out.
+    with (d / "run.lock").open("a+b") as owner:
+        owner.seek(0)
+        try:
+            import fcntl
+            fcntl.flock(owner, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except ImportError:
+            import msvcrt
+            try:
+                msvcrt.locking(owner.fileno(), msvcrt.LK_NBLCK, 1)
+            except OSError:
+                sys.exit("another background feeder is already running for this name")
+        except BlockingIOError:
+            sys.exit("another background feeder is already running for this name")
+        _run(a, d)
+
+
+def _run(a, d):
     s = load(d) or {}
     s.update({"who": a.who, "budget": a.budget, "week_budget": a.week_budget, "deadline": a.deadline, "notes": a.notes, "started": now().isoformat(),
               "stopping": False, "width": s.get("width", START_WIDTH), "spent": s.get("spent", 0.0),
@@ -213,8 +235,9 @@ def cmd_run(a):
               "empty_done": s.get("empty_done", 0), "flag_rate": s.get("flag_rate", 3.0),
               "reader_min": s.get("reader_min", READER_MIN), "pid": os.getpid()})
     (d / "STOP").unlink(missing_ok=True)
-    if s["handed"]:   # a previous run was cut off (usage limit, crash) while these readers ran: read them again
-        s["ready"] = list(s["handed"].values()) + s["ready"]
+    if s["handed"]:   # resume interrupted work; do not leave obsolete lane ownership on ready entries
+        s["ready"] = [{k: v for k, v in it.items() if k not in ("owner", "at", "tok0")}
+                      for it in s["handed"].values()] + s["ready"]
         s["handed"] = {}
     s["done"] = False
     global STOP_AT_PCT, MAX_WIDTH, WEEK_STOP_PCT
@@ -274,7 +297,7 @@ def cmd_run(a):
         if len(s["ready"]) >= lookahead:
             time.sleep(10)
             continue
-        got = fill(a.who, a.notes, d, pre_times)
+        got = fill(a.who, a.notes, d, pre_times, prefetch=a.prefetch)
         if got < 0:
             time.sleep(30)
             continue
@@ -352,10 +375,14 @@ def page_filter(tid, reg):
     return reg
 
 
-def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
+def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK, prefetch=False):
     """Claim `chunk` issues (one commit), pre-locate them from the OCR, finish the empty ones (one commit) and
     add the flagged ones to the ready list. Returns the number claimed (0: no market_local work open)."""
-    r = q("claim", "--who", who, "--type", "market_local", "--batch", str(chunk))
+    try:
+        r = q("claim", "--who", who, "--type", "market_local", "--batch", str(chunk))
+    except subprocess.TimeoutExpired:
+        log(d, "queue claim timed out; will retry without handing out new work")
+        return -1
     try:
         txt = r.stdout
         tasks = json.loads(txt[txt.index("{"):]).get("tasks") or []
@@ -375,7 +402,7 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
         t0 = time.time()
         P, W = t["params"]["params_file"], t["params"]["workdir"]
         try:
-            prm = json.load(open(P))
+            prm = json.loads(Path(P).read_text(encoding="utf-8"))
             rec = bulk_record(t["claimed"].removesuffix("_R"), prm["pages"][0].get("batch", ""))
         except Exception:
             rec = None
@@ -403,15 +430,45 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
     t_batch = time.time()
     with concurrent.futures.ThreadPoolExecutor(PRE_PARALLEL) as ex:
         results = list(ex.map(pre, tasks))
+    def prepare(result):
+        t, pr, _ = result
+        if pr.returncode:
+            return None, None
+        tid, P, W = t["claimed"], t["params"]["params_file"], t["params"]["workdir"]
+        path = Path(W) / "regions.json"
+        reg = page_filter(tid, json.loads(path.read_text(encoding="utf-8")))
+        path.write_text(json.dumps(reg, indent=1), encoding="utf-8")
+        if prefetch and (reg["regions"] or reg.get("pages_without_ocr")):
+            from market_evidence import Evidence
+            try:
+                Evidence(P, W).initial()
+            except Exception as e:
+                return reg, str(e)
+        return reg, None
+
+    # Cache crops before exposing any issue to a reader. Reuse the exact filtered
+    # region list; do not introduce an additional OCR decision.
+    if prefetch:
+        with concurrent.futures.ThreadPoolExecutor(PRE_PARALLEL) as ex:
+            prepared = list(ex.map(prepare, results))
+    else:
+        prepared = list(map(prepare, results))
     pre_times.append((time.time() - t_batch) / max(len(tasks), 1)); del pre_times[:-30]
-    for t, pr, _ in results:
+    for (t, pr, _), (reg, image_error) in zip(results, prepared):
         tid, P, W = t["claimed"], t["params"]["params_file"], t["params"]["workdir"]
         if pr.returncode != 0:
             log(d, f"prelocate failed for {tid}; releasing: {pr.stderr.strip()[-300:]}")
             q("release", "--who", who, "--id", tid, "--notes", "prelocate failed")
             continue
-        reg = page_filter(tid, json.load(open(os.path.join(W, "regions.json"))))
-        json.dump(reg, open(os.path.join(W, "regions.json"), "w"), indent=1)
+        if image_error:
+            log(d, f"crop prefetch failed for {tid}: {image_error}; releasing without marking done")
+            left = release_many(who, [{"task_id": tid}], "crop prefetch failed")
+            if left:
+                with locked(d):
+                    state = load(d)
+                    state.setdefault("unreleased", []).extend(left)
+                    save(d, state)
+            continue
         if reg["regions"] or reg.get("pages_without_ocr"):
             with locked(d):
                 s = load(d)
@@ -479,7 +536,7 @@ def cmd_next(a):
             k = 1     # one reader process asks for one issue: the number of processes (lanes) is the limit
         # an issue handed out more than 30 minutes ago whose reader died goes back to the front of the queue
         for tid, it in list(s["handed"].items()):
-            if (now() - dt.datetime.fromisoformat(it["at"])).total_seconds() > 1800:
+            if not it.get("owner") and (now() - dt.datetime.fromisoformat(it["at"])).total_seconds() > 1800:
                 s["ready"].insert(0, {k2: v for k2, v in it.items() if k2 not in ("at", "tok0")})
                 del s["handed"][tid]
         give, s["ready"] = s["ready"][:k], s["ready"][k:]
@@ -555,32 +612,72 @@ def cmd_solo(a):
             return
 
 
+def take_owned(d, owner):
+    """Atomic resume/claim for a managed lane. None is WAIT, False is terminal."""
+    with locked(d):
+        s = load(d)
+        if not s or s.get("done"):
+            return False
+        for it in s["handed"].values():
+            if it.get("owner") == owner:
+                return it
+        if s["stopping"]:
+            return False
+        if not s["ready"]:
+            return None
+        it = {**s["ready"].pop(0), "at": now().isoformat(), "owner": owner}
+        s["handed"][it["task_id"]] = it
+        save(d, s)
+        return it
+
+
 def cmd_finish(a):
     d = sdir(a.who)
-    s = load(d)
-    it = s["handed"].get(a.id)
-    if not it:
-        sys.exit(f"{a.id} was not handed out by this feeder")
+    # Serialize only attempts for this issue, not unrelated readers' OCR or submit.
+    import hashlib
+    attempt = d / ("finish-" + hashlib.sha256(a.id.encode()).hexdigest())
+    attempt.mkdir(exist_ok=True)
+    with locked(attempt):
+        _finish(a, d)
+    if getattr(a, "next", False):
+        if load(d).get("solo"):
+            cmd_solo(SimpleNamespace(who=a.who, notes=a.notes, max_seconds=a.wait or 240))
+        else:
+            cmd_next(SimpleNamespace(who=a.who, one=True, wait=a.wait))
+
+
+class SubmissionFailed(SystemExit):
+    """Queue did not acknowledge the result. Keep the lane's current issue."""
+
+
+def _finish(a, d):
+    s = load(d) or {}
+    it = s.get("handed", {}).get(a.id)
+    if not it or it.get("owner") != getattr(a, "owner", None):
+        sys.exit(f"{a.id} is not handed to this reader (it may already be done)")
     P, W = it["params_file"], it["workdir"]
     shutil.copy(os.path.join(W, "regions.json"), os.path.join(W, "out"))
-    v = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/validate_local.py"), P, os.path.join(W, "out")],
-                       capture_output=True, text=True)
-    print(v.stdout.strip())
-    if v.returncode != 0:
-        print(v.stderr.strip())
-        sys.exit("FIX NEEDED: send the worker back with the validator's message, then run finish again")
+    if not getattr(a, "validated", None):
+        v = subprocess.run([sys.executable, "-X", "utf8", "-I", str(ROOT / "scripts/markets/validate_local.py"),
+                            P, os.path.join(W, "out")], capture_output=True, text=True, encoding="utf-8")
+        print(v.stdout.strip())
+        if v.returncode:
+            print(v.stderr.strip())
+            sys.exit("FIX NEEDED: send the worker back with the validator's message, then run finish again")
+    else:
+        print(a.validated)
     if not a.tokens and it.get("tok0") is not None:      # solo under Codex: tokens from its session log
         t1 = (probe_for(a.who) or {}).get("tokens_total")
         if t1 is not None and t1 >= it["tok0"]:
             a.tokens = t1 - it["tok0"]
-    rows = sum(len(r.get("rows") or []) for r in json.load(open(os.path.join(W, "out", "issue.json"))).get("reports", [])
+    rows = sum(len(r.get("rows") or []) for r in json.loads((Path(W) / "out/issue.json").read_text(encoding="utf-8")).get("reports", [])
                if not r.get("distant"))
     took = (now() - dt.datetime.fromisoformat(it["at"])).total_seconds() / 60
     r = q("done", "--who", a.who, "--id", a.id, "--results", os.path.join(W, "out"), "--items", str(rows),
           "--tokens", str(a.tokens), "--notes", f"{it['regions']} regions; reader {took:.0f} min; width {s['width']}; feeder"
           + (f"; {a.notes}" if a.notes else "") + (f"; {s['notes']}" if s.get("notes") else ""))
     if r.returncode != 0:
-        sys.exit(f"done failed:\n{r.stdout[-500:]}{r.stderr[-500:]}")
+        raise SubmissionFailed(f"done failed:\n{r.stdout[-500:]}{r.stderr[-500:]}")
     with locked(d):
         s = load(d)
         s["handed"].pop(a.id, None)
@@ -588,7 +685,10 @@ def cmd_finish(a):
         s["reader_min"] = round(0.7 * s.get("reader_min", READER_MIN) + 0.3 * took, 1)
         save(d, s)
     nxt = f'solo --who "{a.who}"' if s.get("solo") else "next"
-    print(f"DONE {a.id}: {rows} local prices. Now run `feeder.py {nxt}`.")
+    text = f"DONE {a.id}: {rows} local prices."
+    if not getattr(a, "next", False) and not it.get("owner"):
+        text += " Now run " + chr(96) + f"feeder.py {nxt}" + chr(96) + "."
+    print(text)
 
 
 def cmd_stop(a):
@@ -628,6 +728,7 @@ def main():
             p.add_argument("--stop-at", type=float, default=95.0, help="stop when the 5-hour meter reaches this percent")
             p.add_argument("--max-width", type=int, default=MAX_WIDTH, help="never run more readers than this")
             p.add_argument("--week-stop-at", type=float, default=97.0, help="stop when the weekly meter reaches this percent")
+            p.add_argument("--prefetch", action="store_true", help="fetch evidence for managed Codex lanes")
             p.add_argument("--fixed-width", type=int, default=0, help="keep this many readers, no meter pacing (lanes.py)")
         if n == "solo":
             p.add_argument("--notes", default="", help="added to each task's notes (e.g. the model and setting)")
@@ -637,6 +738,8 @@ def main():
             p.add_argument("--one", action="store_true", help="hand out at most one issue (one reader process per call)")
         if n == "finish":
             p.add_argument("id")
+            p.add_argument("--next", action="store_true", help="hand out one more issue only after successful done")
+            p.add_argument("--wait", type=int, default=0, help="seconds to wait for the next issue with --next")
             p.add_argument("--tokens", type=int, default=0)
             p.add_argument("--notes", default="")
     a = ap.parse_args()
