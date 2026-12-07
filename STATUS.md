@@ -82,12 +82,12 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84020109_18801230e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 02:17 | 51 min |
 | ML_sn85067188_18801120e1 | market_local | Claude (owner session) | 2026-12-07 02:10 | 58 min |
 | ML_sn83025167_18800319e1 | market_local | Claude (owner session) | 2026-12-07 02:10 | 58 min |
-| ML_sn85038158_18801125e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 02:01 | 67 min |
-| ML_sn87075147_18800916e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 02:01 | 67 min |
-| ML_sn88078580_18800220e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 02:01 | 67 min |
-| ML_sn85026455_18791129e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 02:01 | 67 min |
-| ML_sn88077272_18791127e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 02:01 | 67 min |
-| ML_sn96076998_18790528e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 02:01 | 67 min |
+| ML_sn85038158_18801125e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 02:01 | 68 min |
+| ML_sn87075147_18800916e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 02:01 | 68 min |
+| ML_sn88078580_18800220e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 02:01 | 68 min |
+| ML_sn85026455_18791129e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 02:01 | 68 min |
+| ML_sn88077272_18791127e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 02:01 | 68 min |
+| ML_sn96076998_18790528e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 02:01 | 68 min |
 | ML_sn84028194_18800529e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:59 | 69 min |
 | ML_sn85067225_18800528e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:59 | 69 min |
 | ML_sn83040340_18800528e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:59 | 69 min |
