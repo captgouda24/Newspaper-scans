@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T18:43:50.632467+00:00",
+ "generated": "2026-12-07T18:43:58.214289+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 284392,
    "held": 0,
    "pilot": 0,
-   "claimed": 129,
+   "claimed": 128,
    "stale": 0,
-   "done": 4542
+   "done": 4543
   },
   "market_tables": {
    "ready": 10,
@@ -84,23 +84,23 @@
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-07T18:43:52.236852+00:00",
+  "generated": "2026-12-07T18:43:59.887805+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Krutarth",
     "status": "working",
-    "open": 19,
+    "open": 18,
     "open_by_type": {
-     "market_local": 19
+     "market_local": 18
     },
     "oldest_claim": "2026-12-07T18:41:57.722663+00:00",
-    "last": "2026-12-07T18:43:49.351261+00:00",
-    "done_1h": 41,
-    "done_24h": 57,
-    "done_7d": 60,
+    "last": "2026-12-07T18:43:56.908572+00:00",
+    "done_1h": 42,
+    "done_24h": 58,
+    "done_7d": 61,
     "hours_7d": 0.94,
-    "per_hour_7d": 64.2
+    "per_hour_7d": 65.1
    },
    {
     "who": "term1ght (GPT-6.1 Sol, medium)",
@@ -169,7 +169,7 @@
     },
     "oldest_claim": "2026-12-07T18:02:37.393952+00:00",
     "last": "2026-12-07T18:05:40.402363+00:00",
-    "done_1h": 228,
+    "done_1h": 226,
     "done_24h": 2938,
     "done_7d": 2938,
     "hours_7d": 14.6,
@@ -592,24 +592,6 @@
    }
   ],
   "types": {
-   "dun_refbook_pages": {
-    "done_1h": 0,
-    "done_24h": 7,
-    "done_7d": 27,
-    "hours_7d": 19.76,
-    "people_7d": 7,
-    "items_7d": 70637,
-    "tokens_7d": 6752963,
-    "week_pct": 8.0,
-    "week_pct_tasks": 9,
-    "per_person_hour": 1.4,
-    "left": 16476,
-    "left_note": "",
-    "person_hours_left": 12058,
-    "week_pct_per_task": 0.889,
-    "weekly_allowances_left": 146.5,
-    "tokens_per_task": 250110
-   },
    "ads_page": {
     "done_1h": 0,
     "done_24h": 0,
@@ -628,11 +610,29 @@
     "weekly_allowances_left": null,
     "tokens_per_task": 320288
    },
+   "dun_refbook_pages": {
+    "done_1h": 0,
+    "done_24h": 7,
+    "done_7d": 27,
+    "hours_7d": 19.76,
+    "people_7d": 7,
+    "items_7d": 70637,
+    "tokens_7d": 6752963,
+    "week_pct": 8.0,
+    "week_pct_tasks": 9,
+    "per_person_hour": 1.4,
+    "left": 16476,
+    "left_note": "",
+    "person_hours_left": 12058,
+    "week_pct_per_task": 0.889,
+    "weekly_allowances_left": 146.5,
+    "tokens_per_task": 250110
+   },
    "market_local": {
-    "done_1h": 288,
-    "done_24h": 4542,
-    "done_7d": 4542,
-    "hours_7d": 62.42,
+    "done_1h": 287,
+    "done_24h": 4543,
+    "done_7d": 4543,
+    "hours_7d": 62.43,
     "people_7d": 16,
     "items_7d": 58561,
     "tokens_7d": 9860531,
@@ -644,7 +644,7 @@
     "person_hours_left": 1939,
     "week_pct_per_task": 0.024,
     "weekly_allowances_left": 33.9,
-    "tokens_per_task": 2171
+    "tokens_per_task": 2170
    },
    "map_edges": {
     "done_1h": 0,
@@ -702,8 +702,8 @@
    }
   },
   "working_now": 4,
-  "done_1h": 288,
-  "done_24h": 4594,
+  "done_1h": 287,
+  "done_24h": 4595,
   "hours_24h": 65.2
  },
  "people": [
@@ -818,7 +818,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -968,7 +968,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1063,7 +1063,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1127,7 +1127,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 4,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1226,7 +1226,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1269,13 +1269,13 @@
    },
    "checked": "2026-12-07T18:32:02.220493+00:00",
    "calib": [],
-   "done": 60,
+   "done": 61,
    "items": 1472,
-   "last": "2026-12-07T18:43:49.351261+00:00",
-   "open": 19,
+   "last": "2026-12-07T18:43:56.908572+00:00",
+   "open": 18,
    "by_type": {
     "market_local": {
-     "tasks": 57,
+     "tasks": 58,
      "items": 1144
     },
     "ads_page": {
@@ -1283,8 +1283,8 @@
      "items": 328
     }
    },
-   "done_24h": 57,
-   "done_7d": 60,
+   "done_24h": 58,
+   "done_7d": 61,
    "first": "2026-12-06T05:56:31.739092+00:00",
    "limits": null
   },
@@ -1493,7 +1493,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 28,
+    "issues_complete": 37,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1528,7 +1528,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 93,
+    "issues_complete": 89,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -2286,13 +2286,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84027691_18730918e1_R",
-   "type": "market_local",
-   "who": "Krutarth",
-   "claimed_at": "2026-12-07T18:41:57.732025+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84026822_18701124e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -3030,6 +3023,17 @@
  ],
  "recent_done": [
   {
+   "task_id": "ML_sn84027691_18730918e1_R",
+   "type": "market_local",
+   "who": "Krutarth",
+   "claimed_at": "2026-12-07T18:41:57.732025+00:00",
+   "done_at": "2026-12-07T18:43:56.908572+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "1 regions; reader 0 min; width 20; feeder; lanes.py claude x20"
+  },
+  {
    "task_id": "ML_sn84027398_18721017e1_R",
    "type": "market_local",
    "who": "Krutarth",
@@ -3567,17 +3571,6 @@
    "tokens": 0,
    "usage": "",
    "notes": "0 regions: nothing to read (feeder); Gemini 4 Neon (Medium), Antigravity lean-reader"
-  },
-  {
-   "task_id": "ML_sn82016419_18730221e1_R",
-   "type": "market_local",
-   "who": "Nathan Nguyen",
-   "claimed_at": "2026-12-07T17:41:09.168758+00:00",
-   "done_at": "2026-12-07T18:23:13.406262+00:00",
-   "items": 1,
-   "tokens": 23507,
-   "usage": "",
-   "notes": "unattended scheduled run; claimed with queue.py claim --unattended --daily-limit 200 per routine prompt (not the feeder); hand route; model claude-opus-5-5; usage meter not readable unattended. DOUBT: Emporia Markets report continues below y=0.82 (Sugars and later sections) and was not zoomed; reader judged those grocery/retail and skipped leather/grocery/drug sections; two-column lines recorded a"
   }
  ],
  "released": [
