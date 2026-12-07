@@ -10,7 +10,7 @@ Generated 2026-12-07 13:37 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 286619 | 0 | 0 | 96 | 0 | 1969 |
+| market_local | 286619 | 0 | 0 | 95 | 0 | 1970 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 25 | 852 | 5692 | 0 min ago |  | 6% | 2026-12-14 02:01 | 0 min ago |
+| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 24 | 853 | 5692 | 0 min ago |  | 6% | 2026-12-14 02:01 | 0 min ago |
 | Lea | 2026-12-07 08:16 |  | 16 | 270 | 2128 | 1 min ago | 5% | 1% | 2026-12-12 05:00 | 10.5 h ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 12 | 253 | 2358 | 1 min ago |  | 18% | 2026-12-12 09:58 | 1 min ago |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 40 | 100 | 13256 | 43 min ago | 3% | 85% | 2026-12-07 11:00 | 7.2 h ago |
@@ -59,42 +59,41 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn87058308_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
-| ML_sn87057934_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
-| ML_sn87057928_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
-| ML_sn87057096_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
-| ML_sn85030287_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
-| ML_sn84038335_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
-| ML_sn84022835_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
-| ML_sn83040592_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
-| ML_sn2017270202_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
-| ML_2018270203_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
-| ML_2010270509_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
-| ML_2010270501_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
-| ML_sn96077142_19131220e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
-| ML_46032385_19131201e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
-| ML_2010270501_19130625e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
-| ML_sn88059319_19120531e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
-| ML_sn85030529_19120531e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
-| ML_2017270207_19120531e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
-| ML_sn85032585_19111125e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
-| ML_sn85030529_19111124e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
-| ML_2017270207_19111124e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
-| ML_sn94055463_19101124e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
-| ML_sn82016014_19091229e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
-| ML_sn94055463_19090806e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 0 min |
+| ML_sn87058308_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 1 min |
+| ML_sn87057934_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 1 min |
+| ML_sn87057928_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 1 min |
+| ML_sn87057096_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 1 min |
+| ML_sn85030287_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 1 min |
+| ML_sn84038335_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 1 min |
+| ML_sn84022835_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 1 min |
+| ML_sn83040592_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 1 min |
+| ML_sn2017270202_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 1 min |
+| ML_2018270203_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 1 min |
+| ML_2010270509_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 1 min |
+| ML_2010270501_19131225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 1 min |
+| ML_sn96077142_19131220e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 1 min |
+| ML_46032385_19131201e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 1 min |
+| ML_2010270501_19130625e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 1 min |
+| ML_sn88059319_19120531e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 1 min |
+| ML_sn85030529_19120531e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 1 min |
+| ML_sn85032585_19111125e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 1 min |
+| ML_sn85030529_19111124e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 1 min |
+| ML_2017270207_19111124e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 1 min |
+| ML_sn94055463_19101124e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 1 min |
+| ML_sn82016014_19091229e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 1 min |
+| ML_sn94055463_19090806e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:36 | 1 min |
 | ML_sn85030529_19130619e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 13:36 | 1 min |
 | ML_sn85033781_19130131e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 13:36 | 1 min |
 | ML_sn86086633_19121227e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 13:36 | 1 min |
 | ML_2010270504_19121211e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 13:36 | 1 min |
 | ML_sn83040198_19100826e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 13:36 | 1 min |
 | ML_sn95069780_19120516e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 13:34 | 3 min |
-| ML_sn83025182_19101231e1 | market_local | Lea | 2026-12-07 13:33 | 3 min |
+| ML_sn83025182_19101231e1 | market_local | Lea | 2026-12-07 13:33 | 4 min |
 | ML_sn85038161_19110525e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:33 | 4 min |
-| ML_sn84020107_19061231e1 | market_local | Lea | 2026-12-07 13:06 | 30 min |
-| ML_sn94056446_19061228e1 | market_local | Lea | 2026-12-07 13:06 | 30 min |
-| ML_sn86061214_19030528e1_R | market_local | Lea | 2026-12-07 13:06 | 30 min |
-| ML_sn82014635_19040525e1_R | market_local | Lea | 2026-12-07 13:06 | 30 min |
+| ML_sn84020107_19061231e1 | market_local | Lea | 2026-12-07 13:06 | 31 min |
+| ML_sn94056446_19061228e1 | market_local | Lea | 2026-12-07 13:06 | 31 min |
+| ML_sn86061214_19030528e1_R | market_local | Lea | 2026-12-07 13:06 | 31 min |
+| ML_sn82014635_19040525e1_R | market_local | Lea | 2026-12-07 13:06 | 31 min |
 | ML_2010270508_19061228e1 | market_local | Lea | 2026-12-07 13:04 | 33 min |
 | ML_sn94055463_19061227e1 | market_local | Lea | 2026-12-07 13:04 | 33 min |
 | ML_sn84038095_19061227e1 | market_local | Lea | 2026-12-07 13:04 | 33 min |
@@ -163,13 +162,14 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 30.6 h |
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 32.9 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 32.9 h |
-| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 32.9 h |
+| AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 33.0 h |
 | AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 33.0 h |
 
 ## Recently finished (latest 25)
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_2017270207_19120531e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:37 | 1 min |  | 2 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn88077573_19111229e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:37 | 4 min |  | 3 regions; reader 2 min; width 25; feeder; lanes.py codex x25 |
 | ML_2017270207_19120613e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:37 | 0 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn94056446_19080828e1_R | market_local | Lea | 2026-12-07 13:36 | 3 min |  | 3 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
@@ -194,7 +194,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn94056446_19101230e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 13:36 | 2 min |  | 0 regions: nothing to read (feeder); lanes.py codex x5 |
 | ML_sn95070058_19111124e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:35 | 3 min |  | 2 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn83025182_19111229e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:35 | 3 min |  | 2 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
-| ML_sn88077573_19101231e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 13:35 | 3 min |  | 1 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 
 ## Recently released (latest 10)
 
