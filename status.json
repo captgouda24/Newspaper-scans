@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:45:49.369134+00:00",
+ "generated": "2026-12-07T00:46:22.472043+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 2046275,
+   "ready": 2046271,
    "held": 0,
    "pilot": 0,
-   "claimed": 4,
+   "claimed": 9,
    "stale": 0,
    "done": 84
   },
@@ -84,9 +84,24 @@
   "papers_with_local": 21
  },
  "activity": {
-  "generated": "2026-12-07T00:45:50.050484+00:00",
+  "generated": "2026-12-07T00:46:23.087143+00:00",
   "active_min": 30,
   "people": [
+   {
+    "who": "Santiago (GPT-6.2 Astra ultra)",
+    "status": "working",
+    "open": 5,
+    "open_by_type": {
+     "market_local": 5
+    },
+    "oldest_claim": "2026-12-07T00:46:20.941522+00:00",
+    "last": "2026-12-07T00:46:20.969594+00:00",
+    "done_1h": 0,
+    "done_24h": 0,
+    "done_7d": 0,
+    "hours_7d": 0.0,
+    "per_hour_7d": null
+   },
    {
     "who": "Ame",
     "status": "working",
@@ -482,24 +497,6 @@
     "weekly_allowances_left": null,
     "tokens_per_task": 320288
    },
-   "dun_refbook_pages": {
-    "done_1h": 0,
-    "done_24h": 14,
-    "done_7d": 27,
-    "hours_7d": 19.76,
-    "people_7d": 7,
-    "items_7d": 70637,
-    "tokens_7d": 6752963,
-    "week_pct": 8.0,
-    "week_pct_tasks": 9,
-    "per_person_hour": 1.4,
-    "left": 16476,
-    "left_note": "",
-    "person_hours_left": 12058,
-    "week_pct_per_task": 0.889,
-    "weekly_allowances_left": 146.5,
-    "tokens_per_task": 250110
-   },
    "market_local": {
     "done_1h": 59,
     "done_24h": 84,
@@ -517,6 +514,24 @@
     "week_pct_per_task": 0.146,
     "weekly_allowances_left": 1076.1,
     "tokens_per_task": 22148
+   },
+   "dun_refbook_pages": {
+    "done_1h": 0,
+    "done_24h": 14,
+    "done_7d": 27,
+    "hours_7d": 19.76,
+    "people_7d": 7,
+    "items_7d": 70637,
+    "tokens_7d": 6752963,
+    "week_pct": 8.0,
+    "week_pct_tasks": 9,
+    "per_person_hour": 1.4,
+    "left": 16476,
+    "left_note": "",
+    "person_hours_left": 12058,
+    "week_pct_per_task": 0.889,
+    "weekly_allowances_left": 146.5,
+    "tokens_per_task": 250110
    },
    "ads_transcribe": {
     "done_1h": 0,
@@ -555,7 +570,7 @@
     "tokens_per_task": 41394
    }
   },
-  "working_now": 2,
+  "working_now": 3,
   "done_1h": 59,
   "done_24h": 348,
   "hours_24h": 32.6
@@ -570,8 +585,8 @@
    ],
    "done": 0,
    "items": 0,
-   "last": "",
-   "open": 0,
+   "last": "2026-12-07T00:46:20.969594+00:00",
+   "open": 5,
    "by_type": {},
    "done_24h": 0,
    "done_7d": 0,
@@ -588,7 +603,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -654,7 +669,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -874,7 +889,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 32,
+    "issues_complete": 36,
     "market_reports": 69,
     "quotes": 763
    },
@@ -989,7 +1004,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1053,7 +1068,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 6,
     "market_reports": 16,
     "quotes": 152
    },
@@ -1102,7 +1117,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 89,
+    "issues_complete": 80,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1563,10 +1578,24 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn84024207_18700512e1",
+   "type": "market_local",
+   "who": "Santiago (GPT-6.2 Astra ultra)",
+   "claimed_at": "2026-12-07T00:46:20.941522+00:00",
+   "stale": false
+  },
+  {
    "task_id": "MT_sn84026822_18701124e1",
    "type": "market_tables",
    "who": "David Gringras",
    "claimed_at": "2026-12-06T07:06:13.898524+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn85038115_18700118e1",
+   "type": "market_local",
+   "who": "Santiago (GPT-6.2 Astra ultra)",
+   "claimed_at": "2026-12-07T00:46:20.954453+00:00",
    "stale": false
   },
   {
@@ -1612,6 +1641,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn84028385_18700413e1",
+   "type": "market_local",
+   "who": "Santiago (GPT-6.2 Astra ultra)",
+   "claimed_at": "2026-12-07T00:46:20.948216+00:00",
+   "stale": false
+  },
+  {
    "task_id": "MT_sn84026822_18700407e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -1626,6 +1662,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn84028490_18700831e1_R",
+   "type": "market_local",
+   "who": "Santiago (GPT-6.2 Astra ultra)",
+   "claimed_at": "2026-12-07T00:46:20.963121+00:00",
+   "stale": false
+  },
+  {
    "task_id": "MT_sn84020594_18720511e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -1637,6 +1680,13 @@
    "type": "ads_page",
    "who": "Jack Whitcomb",
    "claimed_at": "2026-12-06T04:37:52.162492+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn88077697_18710817e1",
+   "type": "market_local",
+   "who": "Santiago (GPT-6.2 Astra ultra)",
+   "claimed_at": "2026-12-07T00:46:20.969594+00:00",
    "stale": false
   },
   {
