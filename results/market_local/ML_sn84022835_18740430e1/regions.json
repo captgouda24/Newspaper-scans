@@ -1,0 +1,51 @@
+{
+ "issue": "ML_sn84022835_18740430e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.441,
+     0.596,
+     0.584,
+     0.726
+    ],
+    "ocr_hint": "Wheat No. 2 Chicago 55 (5) 58\nRye Wcatern andStato 05 12\nConN Now Mixed Wcetcni 85 (d 90\nOats Slixed Western C2 (5) Ci\nTonK Ne w Mesa , 1G 75 (a)\nLard Steun 10 ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
