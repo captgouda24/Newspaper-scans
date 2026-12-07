@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn87076843_18710421e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18710421_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.246,
+    0.793,
+    0.379,
+    0.982
+   ],
+   "ocr_hint": "Wheal fbu. 1 30(31 40 Flour a bl.7 i 5 u7\nCorn Vi 100 lbs .... 65c Oats 48350c\ndo shelled. ..43((?j0o Ry 70o\nHock wheal Flour 8 00 Clover Seed V bu.\nPork ) uul.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18710421_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.495,
+    0.767,
+    0.634,
+    0.999
+   ],
+   "ocr_hint": "GRAIN Corn No. S 51\nBarley No. 84 .HO\nOuta No. II 4ti4 .47\nKyo No. 00 .91\nWheat -Spring, No. 1 1 HI I.8o',\nLARD 11 who (6.80 8.50\nFLOUR Family .\nWUBAl lieu . 1.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.495,
+     0.659,
+     0.633,
+     0.779
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, April 15, 1871.\nBTCEF CATTLE Fair to Prlme.lli. 50 $13 BO\nUOG8 Live t-ii & 7.00\nDressed 8.14 4 8.75\naud 7.60\nSIIEEF-Wool 5.50 THE MARKETS",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
