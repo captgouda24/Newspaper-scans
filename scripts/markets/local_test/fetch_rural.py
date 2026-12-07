@@ -1,5 +1,6 @@
 import json,os,re,subprocess,time
-S='/tmp/claude-0/s/359286754046/scratchpad/mtloc'; OUT=S+'/alto_rural'; os.makedirs(OUT,exist_ok=True)
+SCRATCH=os.environ.get('SCRATCH_DIR', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'work', 'scratch'))  # inputs of this one-off test (not committed)
+S=os.path.join(SCRATCH, 'mtloc'); OUT=S+'/alto_rural'; os.makedirs(OUT,exist_ok=True)
 last=[0]
 def curl(url):
     dt=time.time()-last[0]

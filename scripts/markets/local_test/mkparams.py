@@ -1,5 +1,6 @@
 import json,os
-S='/tmp/claude-0/s/359286754046/scratchpad/mtloc'
+SCRATCH=os.environ.get('SCRATCH_DIR', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'work', 'scratch'))  # inputs of this one-off test (not committed)
+S=os.path.join(SCRATCH, 'mtloc')
 idx=json.load(open(S+'/alto_rural/_issues.json'))
 for r in json.load(open(S+'/rural_sample.json')):
     key=f"{r['lccn']}/{r['date']}/ed-{r['edition'] or 1}"

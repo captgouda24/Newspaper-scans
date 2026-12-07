@@ -23,6 +23,7 @@ Usage (from the repo root on main):
   python3 scripts/queue.py done   --who "Jane Doe" --id T000123 --results path/to/outdir [--items N] [--notes "..."]
   python3 scripts/queue.py release --who "Jane Doe" --id T000123 [--notes "why"]
   python3 scripts/queue.py status
+  python3 scripts/queue.py sync      (only fetch the queue branch into the local queue folder; scripts/doctor.py uses it)
   python3 scripts/queue.py calibrate       --who "Jane Doe" --type ads_transcribe
   python3 scripts/queue.py calibrate-score --who "Jane Doe" --type ads_transcribe --results path/to/outdir
 
@@ -77,6 +78,60 @@ def _default_worktree():
 WT = Path(os.environ.get("QUEUE_WORKTREE") or _default_worktree())
 os.environ.setdefault("QUEUE_WORKTREE", str(WT))
 TRAILER = ("\n\nCo-Authored-By: Claude <noreply@anthropic.com>")
+PY = "py" if os.name == "nt" else "python3"     # the Python command to show people (Windows: the py launcher)
+PROJECT = "captgouda24/Newspaper-scans"
+LAST_PUSH_ERROR = ""                             # git's message when the last push was refused (see push_refusal_advice)
+
+
+def push_refusal_advice(err, who=None):
+    """Plain-language next step for a refused push to the queue branch, from git's error text."""
+    w = f' --who "{who}"' if who else ' --who "Your Name"'
+    again = f"Then run the check again:  {PY} scripts/queue.py check{w}"
+    e = err or ""
+    if not e.strip():
+        return ("The push did not go through after several tries (other people pushing at the same moment, or a "
+                "network problem). Wait a minute.\n  " + again)
+    if re.search(r"could not read (Username|Password)|terminal prompts disabled|Authentication failed|\b401\b|"
+                 r"no credentials|credential", e, re.I):
+        return ("Git on this computer is not logged in to GitHub, so it cannot save your work to the queue.\n"
+                "  Fix: install the GitHub CLI (https://cli.github.com) and run `gh auth login` (choose HTTPS and "
+                "\"authenticate Git\"). In a Claude cloud session, connect GitHub instead (claude.ai Settings > "
+                "Connectors).\n  " + again)
+    m = re.search(r"Permission to \S+ denied to ([\w-]+)", e)
+    acct = f"Your GitHub account ({m.group(1)})" if m else "Your GitHub account"
+    if re.search(r"\b403\b|denied|not allowed|permission|forbidden|protected branch|pre-receive", e, re.I):
+        return (f"{acct} can read this repository but is not allowed to write to it.\n"
+                f"  Fix: send the project owner your GitHub username and ask them to add you as a collaborator on "
+                f"{PROJECT}. Accept the invitation from GitHub (by email, or at https://github.com/{PROJECT}/invitations). "
+                f"In a Claude cloud session, also make sure its GitHub connection can push to this repository.\n  "
+                + again)
+    return ("The push to the queue branch failed for a reason this script does not recognise:\n    "
+            + e.strip()[-400:].replace("\n", "\n    ") + "\n  Send this message to the project owner. " + again)
+
+
+def blocked_page(e):
+    """True if an HTTP error response is a bot-check page (loc.gov answers some networks with a Cloudflare challenge:
+    every lookup fails although the host is reachable)."""
+    if getattr(e, "code", 0) not in (403, 429, 503):
+        return False
+    try:
+        body = e.read(20000).decode("utf-8", "replace").lower()
+    except Exception:
+        body = ""
+    hdr = str(getattr(e, "headers", "") or "").lower()
+    return any(w in body for w in ("cloudflare", "captcha", "challenge", "just a moment")) or "cf-mitigated" in hdr
+
+
+def agent_kind():
+    """Which agent runs this process, from its environment: "codex", "gemini", "claude" or None (a plain terminal)."""
+    env = os.environ
+    if env.get("QUEUE_METER") == "codex" or any(k.startswith("CODEX_") for k in env):
+        return "codex"
+    if env.get("GEMINI_CLI") or any(k.startswith("ANTIGRAVITY") for k in env):
+        return "gemini"
+    if env.get("CLAUDECODE") or env.get("CLAUDE_CODE_ENTRYPOINT"):
+        return "claude"
+    return None
 
 
 def sh(*args, cwd=WT, check=True, quiet=False):
@@ -141,6 +196,8 @@ def push_change(paths, message, retries=6):
             return True
         err = (pr.stderr or pr.stdout).strip()
         if re.search(r"\b(403|401)\b|denied|not allowed|authenticat|could not read Username|permission", err, re.I):
+            global LAST_PUSH_ERROR
+            LAST_PUSH_ERROR = err
             sys.stderr.write(f"git push to {BRANCH} was refused:\n{err[-600:]}\n")
             sync()
             return False      # access problem, not a race: retrying will not help
@@ -939,11 +996,20 @@ def cmd_check(a):
     probes = ["https://www.loc.gov/",
               "https://tile.loc.gov/image-services/iiif/service:stb:stbdandb:jan1910v167p1:0300/info.json",
               "https://huggingface.co/"]
+    if os.environ.get("QUEUE_NO_NET_PROBE"):    # automated tests (scripts/tests/onboarding_smoke.py): no outside requests
+        probes = []
+        print("skip    network probes (QUEUE_NO_NET_PROBE is set)")
     for url in probes:
         try:
             urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "newspaper-scans-queue"}), timeout=60)
             print(f"ok      network {url}")
         except urllib.error.HTTPError as e:
+            if blocked_page(e):
+                ok = False
+                print(f"FAILED  network {url}: HTTP {e.code}, a bot-check (Cloudflare/CAPTCHA) page. The Library of "
+                      "Congress is blocking this network. Use another network (home internet rather than a VPN, "
+                      "cloud server or office proxy), or your own computer instead of a cloud sandbox.")
+                continue
             print(f"ok      network {url} (server answered HTTP {e.code}; host reachable)")
         except Exception as e:
             ok = False
@@ -957,7 +1023,7 @@ def cmd_check(a):
         print("ok      can push to the queue branch")
     else:
         ok = False
-        print("FAILED  could not push to the queue branch (do you have write access to captgouda24/Newspaper-scans?)")
+        print("FAILED  could not push to the queue branch.\n  " + push_refusal_advice(LAST_PUSH_ERROR, a.who))
     print(write_status())
     print("\nSETUP OK" if ok else "\nSETUP INCOMPLETE: fix the FAILED lines above before claiming work.")
     g = model_gate(a.who, "market_local")
@@ -1109,7 +1175,7 @@ def non_claude(who):
         return True
     if os.environ.get("CLAUDECODE"):
         return False
-    return any(os.environ.get(k) for k in OTHER_ENV if k.startswith(("CODEX", "GEMINI_CLI")))
+    return os.environ.get("QUEUE_METER") == "codex" or any(os.environ.get(k) for k in OTHER_ENV if k.startswith(("CODEX", "GEMINI_CLI")))
 
 
 def model_clearance(who):
@@ -1128,19 +1194,36 @@ def model_clearance(who):
     return None, None
 
 
+GPT_OK = "GPT-6.1 Sol, medium"       # the only OpenAI model and setting allowed on market_local
+
+
+def person_in_who(who):
+    """The person's name from --who, without the bracketed model: "Jane Doe (GPT-6.1 Sol, medium)" -> "Jane Doe"."""
+    return re.sub(r"\s*\(.*$", "", who or "").strip() or "Your Name"
+
+
 def model_gate(who, ttype=None):
     """None if this session may claim `ttype`; else the message to print (the session must stop and test)."""
     if not non_claude(who):
         return None
-    mod = model_in_who(who)
+    mod, name = model_in_who(who), person_in_who(who)
+    def cmds(w, gemini=False):
+        solo = f"  inside one chat:      {PY} scripts/markets/feeder.py solo --who {w}"
+        if gemini:
+            return solo
+        return f"  from a terminal:      {PY} scripts/lanes.py --who {w} --engine codex --lanes 40\n" + solo
     if not mod or not any(c.isdigit() for c in mod):
-        return ("MODEL NAME NEEDED: this is not a Claude session, so --who must name the model and setting in brackets, "
-                'e.g. --who "Jane Doe (GPT-6.1 Sol, medium)". Then run check again.')
+        gem = agent_kind() == "gemini" or bool(re.search(r"gemini", mod, re.I))
+        w = f'"{name} (Gemini 3 Pro, high)"' if gem else f'"{name} ({GPT_OK})"'
+        return ("MODEL NAME NEEDED: this is not a Claude session, so --who must name the model and setting in brackets "
+                f"(this name has {'no model' if not mod else 'no model version: ' + mod}). Use the same name every time"
+                + (" (put your exact Gemini model and setting in the brackets)" if gem else "") + ":\n" + cmds(w, gem))
     ml = mod.lower()
     if ttype in ON_TRIAL and re.search(r"gpt|openai|codex", ml) and not (re.search(r"6\.1", ml) and "sol" in ml and "medium" in ml):
-        return (f"WRONG MODEL: {mod}. For market_local the project uses GPT-6.1 Sol at medium reasoning (the larger and "
-                f"higher settings cost much more usage for this work). Switch the model in your tool (Codex: /model, "
-                f"pick GPT-6.1 Sol, reasoning medium) and use --who \"<name> (GPT-6.1 Sol, medium)\".")
+        return (f"WRONG MODEL: {mod}. For market_local the project uses {GPT_OK.replace(',', ' at')} reasoning only (the "
+                f"larger models and higher settings cost much more usage for this work).\n"
+                f"1. Switch the model: in Codex type /model, pick GPT-6.1 Sol, reasoning medium.\n"
+                f"2. Then run one of:\n" + cmds(f'"{name} ({GPT_OK})"'))
     status, row = model_clearance(who)
     st = (status or "").lower()
     cleared = [t.strip() for t in st.split(":", 1)[1].split(",")] if st.startswith("cleared") and ":" in st else []
@@ -1153,7 +1236,7 @@ def model_gate(who, ttype=None):
     t = ttype or "market_local"
     return (f"MODEL TEST NEEDED: {mod} is not cleared for {t} (models_tested.md: "
             f"{(row + ' = ' + status) if status else 'no row yet'}). Do not claim tasks. Run the accuracy test first:\n"
-            f"  {TEST_CMD.get(t, 'calibrate --type ' + t)}\n"
+            f"  {TEST_CMD.get(t, PY + ' scripts/queue.py calibrate --who \"' + who + '\" --type ' + t)}\n"
             f"Then put the scores in your row of models_tested.md on queue-state (status `tested, awaiting owner`) and "
             f"stop. Full steps: AGENTS.md.")
 
@@ -1345,6 +1428,7 @@ def cmd_done(a):
             if pf0 and (WT / pf0).exists():
                 P = json.loads((WT / pf0).read_text())
                 P.update({"task_id": a.id + "_R", "replicate_of": a.id})
+                (WT / "tasks" / "virtual").mkdir(parents=True, exist_ok=True)
                 (WT / "tasks" / "params" / f"{a.id}_R.json").write_text(json.dumps(P, indent=1))
                 (WT / "tasks" / "virtual" / f"{a.id}_R.json").write_text(json.dumps(
                     {**t0, "task_id": a.id + "_R", "priority": "-2", "status": "ready",
@@ -1478,18 +1562,61 @@ def cmd_calibrate_score(a):
           "CALIBRATION NOT PASSED: do not claim tasks of this type. Tell the person running this session, and include the summary above.")
 
 
+def cmd_sync(a):
+    """Create or update the local queue folder only (no push, no record): used by scripts/doctor.py."""
+    ensure_worktree()
+    print(f"ok      queue folder {WT} is up to date with {BRANCH}")
+
+
 def cmd_status(a):
     ensure_worktree()
     print(write_status())
     push_change(["STATUS.md", "status.json", "progress.json"], "queue: status refresh")
 
 
+def take_lock():
+    """One queue command at a time per worktree: many reader processes (scripts/lanes.py) finish issues at once, and
+    concurrent git commands in one worktree fail on git's index lock. Returns the open lock file, or None when there
+    is no writable place for it or no locking module (then it runs unlocked, which is fine for a single session)."""
+    lockf = None
+    for lp in (Path(str(WT) + ".lock"), ROOT / "work" / ".newspaper-queue.lock",
+               Path(__import__("tempfile").gettempdir()) / f"newspaper-queue-{slug(str(WT))[-40:]}.lock"):
+        try:
+            lp.parent.mkdir(parents=True, exist_ok=True)
+            lockf = open(lp, "a+")
+            break
+        except OSError:
+            continue
+    if lockf is None:
+        print("note: no writable place for the queue lock; running without it (fine for a single session)", file=sys.stderr)
+        return None
+    try:
+        import fcntl
+        fcntl.flock(lockf, fcntl.LOCK_EX)
+        return lockf
+    except ImportError:
+        pass
+    try:
+        import msvcrt       # Windows
+    except ImportError:
+        print("note: no file-locking module here; running without the queue lock (fine for a single session)",
+              file=sys.stderr)
+        return lockf
+    while True:
+        try:
+            lockf.seek(0); msvcrt.locking(lockf.fileno(), msvcrt.LK_LOCK, 1)
+            return lockf
+        except OSError:
+            time.sleep(0.1)
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = p.add_subparsers(dest="cmd", required=True)
-    for name in ("check", "claim", "done", "release", "status", "calibrate", "calibrate-score", "checkpoint", "done-many"):
+    for name in ("check", "claim", "done", "release", "status", "calibrate", "calibrate-score", "checkpoint", "done-many",
+                 "sync"):
         q = sp.add_parser(name)
-        if name != "status":
+        if name not in ("status", "sync"):
             q.add_argument("--who", required=True)
         if name in ("calibrate", "calibrate-score"):
             q.add_argument("--type", required=True)
@@ -1521,29 +1648,7 @@ if __name__ == "__main__":
             q.add_argument("--tokens", type=int, default=0,
                            help="total tokens this task used: the sum of the token counts its subagents reported")
     a = p.parse_args()
-    # one queue command at a time per worktree: many reader processes (scripts/lanes.py) finish issues at once, and
-    # concurrent git commands in one worktree fail on git's index lock
-    lockf = None
-    for lp in (Path(str(WT) + ".lock"), ROOT / "work" / ".newspaper-queue.lock",
-               Path(__import__("tempfile").gettempdir()) / f"newspaper-queue-{slug(str(WT))[-40:]}.lock"):
-        try:
-            lp.parent.mkdir(parents=True, exist_ok=True)
-            lockf = open(lp, "a+")
-            break
-        except OSError:
-            continue
-    if lockf is None:
-        print("note: no writable place for the queue lock; running without it (fine for a single session)", file=sys.stderr)
-    else:
-        try:
-            import fcntl
-            fcntl.flock(lockf, fcntl.LOCK_EX)
-        except ImportError:
-            import msvcrt
-            while True:
-                try:
-                    lockf.seek(0); msvcrt.locking(lockf.fileno(), msvcrt.LK_LOCK, 1); break
-                except OSError:
-                    time.sleep(0.1)
+    _lock = take_lock()     # keep a reference: the lock lasts as long as the file stays open
     {"check": cmd_check, "claim": cmd_claim, "done": cmd_done, "done-many": cmd_done_many, "release": cmd_release, "status": cmd_status,
-     "calibrate": cmd_calibrate, "calibrate-score": cmd_calibrate_score, "checkpoint": cmd_checkpoint}[a.cmd](a)
+     "calibrate": cmd_calibrate, "calibrate-score": cmd_calibrate_score, "checkpoint": cmd_checkpoint,
+     "sync": cmd_sync}[a.cmd](a)

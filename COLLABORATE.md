@@ -1,20 +1,20 @@
 # Working on the Newspaper-scans queue
 
-> **Start here: the work right now is local market prices (`market_local`).** Claude users: `python3 scripts/lanes.py --who "Your Name" --engine claude --lanes 20` from the repository folder (or the feeder loop in "What the session does" below). Codex and Gemini users: follow `AGENTS.md`. Don't pick Dun or ads tasks unless the owner asks; `claim` hands out local markets first anyway.
+> **Start here.** Clone the repository, then from its folder run `python3 scripts/doctor.py --who "Your Name"` (Windows: `py scripts\doctor.py --who "Your Name"`). Fix each `FAILED` line as it says and run it again until its last line is `READY`; it then prints the command to start with. The work right now is local market prices (`market_local`). Claude users: `python3 scripts/lanes.py --who "Your Name" --engine claude --lanes 20` from a terminal, or the feeder loop in "What the session does" below inside one Claude Code chat. Codex and Gemini users: follow `AGENTS.md`. Don't pick Dun or ads tasks unless the owner asks.
 
 This guide is for collaborators who give some of their weekly Claude usage to the project. Each person runs tasks in **their own** Claude Code session, on their own account. A shared queue makes sure two people never work on the same task.
 
 ## One-time setup (for the human)
-1. The repository is public, so anyone can read it. To claim and push work you need write access: send the project owner your GitHub username, then accept the invitation to `captgouda24/Newspaper-scans`.
+1. The repository is public, so anyone can read it. To claim and push work you need write access: send the project owner your GitHub username and ask to be added as a collaborator, then accept the invitation to `captgouda24/Newspaper-scans` (by email, or at github.com/captgouda24/Newspaper-scans/invitations).
 2. In Claude, connect GitHub (claude.ai Settings → Connectors) so your cloud sessions can push to the repo.
-3. Your cloud environment needs network access to `www.loc.gov`, `tile.loc.gov` and `huggingface.co`. The setup check below tests this. If it fails, add those hosts to your environment's allowed hosts.
+3. Your computer or cloud environment needs network access to `www.loc.gov`, `tile.loc.gov`, `huggingface.co` and `github.com`. If the doctor reports one blocked, add those hosts to your environment's allowed hosts (cloud) or try another network (some VPNs and office networks get a bot-check page from loc.gov).
+4. Run `python3 scripts/doctor.py --who "Your Name"` until it prints `READY`. Use the same `--who` every time; it is how your work is counted on the dashboard.
 
-## What is open now (2026-12-06, evening)
-The owner set the order: **local market prices first, then Dun Reference Books, then newspaper ads.** `claim` follows it automatically.
-1. **Local market prices (`market_local`)**: the top priority. One task is one issue of a small-town paper (Kansas, Nebraska, Iowa, Ohio, Michigan; 1870–1922): find the local market report, if any ("Local Markets", "Corrected weekly by...") and transcribe its prices. Distant city markets (Chicago and the like) are noted, not transcribed. Follow `work/types/market_local.md`. No calibration test needed. These tasks are cheap and mostly need no images, so **claim 20 at a time** and run every worker at once.
-2. **Dun Reference Books (`dun_refbook_pages`)**: next. Transcribe every business line from the Dun ratings books, one edition a year for 1900–1924. Pass the Dun calibration test ("Testing" below) before your first Dun task; each task's params include a `setup` command to run first. Opus at **low** effort.
-3. **Newspaper ads, whole pages (`ads_page`)**: lowest priority, still open (`--type ads_page`), following `work/types/ads_page.md`.
-The old all-markets type (`market_tables`, wire-service markets included) is held.
+## What is open now
+The owner sets the order: **local market prices first, then Dun Reference Books, then newspaper ads.** `claim` and the feeder follow it automatically. The owner's latest notice is printed on every claim and finish (`notice_for_claude.md` on the queue branch); it overrides anything older.
+1. **Local market prices (`market_local`)**: the work now. One task is one issue of a small-town paper (Kansas, Nebraska, Iowa, Ohio, Michigan; 1870–1922; one issue per paper per month): find the local market report, if any ("Local Markets", "Corrected weekly by...") and transcribe its prices. Distant city markets (Chicago and the like) are noted, not transcribed. Follow `work/types/market_local.md`. No calibration test needed. Use the feeder (or `lanes.py`, or `feeder.py solo` for non-Claude agents), never `claim` by hand: it claims, pre-locates and finishes empty issues for you.
+2. **Dun Reference Books (`dun_refbook_pages`)** and **newspaper ads (`ads_page`)**: only when the owner asks. Each needs the calibration test ("Testing" below) before the first task; each task's params include a `setup` command to run first.
+The old all-markets type (`market_tables`) is held.
 
 ## What the session does (for Claude)
 0. **First, before anything else, ask the human how much of their usage to spend**, and wait for the answer. Ask in one short message, with these choices:
@@ -24,8 +24,8 @@ The old all-markets type (`market_tables`, wire-service markets included) is hel
    - **As much as they can spare:** keep going until the limit, and also help them set up the hourly scheduled run (see "Keep it running while you're away") so work resumes after each reset. Ask whether to cap it at a number of tasks per day.
    Also ask them to read off their usage meter (Claude settings, Usage) now, so you can note it. Repeat their choice back in one line, stick to it, and write it in the `--notes` of each task (e.g. "budget: 10% of usage, meter 49% at start"). If they don't answer, do one task and stop. Never spend more than they chose; if you're unsure whether another task fits, stop and ask.
 1. Clone `captgouda24/Newspaper-scans` (branch `main`) and read this file.
-2. Run `python3 scripts/queue.py check --who "<collaborator name>"`. If it doesn't print `SETUP OK`, tell the human which lines failed and stop.
-3. **Local markets (the top priority): use the feeder** (`work/types/market_local.md`, "Steps"). Start `python3 scripts/markets/feeder.py run --who "<collaborator name>" --budget <points of their 5-hour meter, or window>` in the background and follow its `next` / `finish` loop. It sets the number of readers running at once from the usage meter (more when usage is behind the budget's pace, fewer when ahead) and the clock, and stops at the budget. For Dun and ads: `python3 scripts/queue.py claim --who "<collaborator name>" --batch 5` and work every task of the batch at the same time ("Work in parallel" below).
+2. Run `python3 scripts/doctor.py --who "<collaborator name>"`. If its last line is not `READY`, fix what the `FAILED` lines say that you can fix yourself (it already updates the checkout by itself), run it again, and tell the human the lines that need them (for example write access, or a network setting). Stop until it prints `READY`.
+3. **Local markets (the top priority): use the feeder** (`work/types/market_local.md`, "Steps"). Start `python3 scripts/markets/feeder.py run --who "<collaborator name>" --budget <points of their 5-hour meter, or window>` in the background and follow its `next` / `finish` loop. It sets the number of readers running at once from the usage meter (more when usage is behind the budget's pace, fewer when ahead) and the clock, and stops at the budget. Only if the owner asked for Dun or ads: `python3 scripts/queue.py claim --who "<collaborator name>" --type <type> --batch 5` and work every task of the batch at the same time ("Work in parallel" below). Steps 4-7 are for those claims; the feeder does them itself for local markets.
    - If it prints `CALIBRATION NEEDED` for a task type, calibrate first (see "Testing" below), then claim again.
    - If it prints `NO WORK OPEN`, tell the human and stop. That is normal: bulk work opens only after the pilot has been validated.
    - Otherwise it prints JSON `{"tasks": [...]}`; each entry has the task id, its parameters, the instruction file to follow (`work/types/<type>.md`) and the results folder name.
@@ -57,24 +57,19 @@ A session stops when it hits the 5-hour usage limit, and nothing restarts it whe
 **Set it up once (for the human), at [claude.ai/code/routines](https://claude.ai/code/routines):**
 1. New routine. Repository: `captgouda24/Newspaper-scans`. Model: the one the collaborator page says to use. Use the same environment as your normal sessions (network access to www.loc.gov, tile.loc.gov and huggingface.co).
 2. Trigger: schedule, **every hour**.
-3. Prompt (put your name in place of YOUR NAME, and the most tasks you want done per 24 hours in place of TASKS_PER_DAY; each ads task is two newspaper pages, and a task's usage is shown in your finished tasks' notes on the dashboard):
+3. Prompt (put your name in place of YOUR NAME):
 ```
 I'm a collaborator on the Newspaper-scans project. My name is YOUR NAME. This is an unattended scheduled run: nobody is watching, so don't ask questions; decide sensibly and note doubts in the task notes.
-1. Read COLLABORATE.md in this repository and follow it, with two differences:
-   - Claim with: python3 scripts/queue.py claim --who "YOUR NAME" --unattended --batch 20 --daily-limit TASKS_PER_DAY
-     If it prints DAILY LIMIT REACHED, stop immediately: I've used the amount I set for today.
-     If it prints BUSY, another run of mine is still working: stop immediately and do nothing else.
-     If it prints "resumed", continue that task: files saved earlier are restored in its workdir/out; do only the pages that aren't finished.
-   - After finishing each page (or each batch of crops), save progress with:
-     python3 scripts/queue.py checkpoint --who "YOUR NAME" --id <task id> --results <your output folder>
-2. Keep claiming and finishing tasks until the queue says NO WORK OPEN or usage runs out.
+1. Run: python3 scripts/doctor.py --who "YOUR NAME". If its last line is not READY, stop and report the FAILED lines.
+2. Read COLLABORATE.md and follow "What the session does" from step 3 (local market prices, with the feeder), with budget "window" (use this 5-hour window). Don't ask me for a budget.
+3. Keep going until the feeder prints FINISHED or usage runs out; then run feeder.py stop --who "YOUR NAME".
 Push only to the queue-state branch through scripts/queue.py; never push to main. Don't use paid APIs.
 ```
 4. Save it. To stop, pause or delete the routine on the same page. Turn it off if you want your usage for something else.
 
 **Notes.** Runs push to the `queue-state` branch only because the prompt and the queue script tell them to. If your runs report that a push to `queue-state` was refused, tell the project owner. If you'd rather work in a terminal on your own computer, an interactive `claude` session left open waits for the limit to reset and then carries on by itself (the "auto-continue at usage limit" setting, on by default for subscriptions). It stops if the terminal is closed or a permission prompt comes up, so use a permission mode that doesn't ask.
 
-**For Claude (every session, scheduled or not):** run `queue.py checkpoint` after each finished page or batch. It saves your partial output to the queue branch and refreshes your claim. If the session is cut off, the next run resumes from that point instead of starting the task over. A claim with no checkpoint or finish for 48 hours reopens for others.
+**For Claude on Dun or ads tasks (every session, scheduled or not):** run `queue.py checkpoint` after each finished page or batch. It saves your partial output to the queue branch and refreshes your claim. If the session is cut off, the next run resumes from that point instead of starting the task over. A claim with no checkpoint or finish for 48 hours reopens for others. For unattended Dun or ads runs the owner asked for, claim with `queue.py claim --who "YOUR NAME" --unattended --batch 5 --daily-limit N`: it resumes your unfinished tasks first, prints `BUSY` if another run of yours is active and `DAILY LIMIT REACHED` at N tasks a day; stop on either.
 
 ## Which model
 Use only frontier models, from any provider: the most capable model available. No small, fast or cheap variants ("mini", "flash", "lite", "nano", Haiku). If the session can see which model it is running, put it in the `--notes` of each task.
@@ -82,9 +77,9 @@ Use only frontier models, from any provider: the most capable model available. N
 **Effort setting (Claude).** Run the most capable Claude model (Opus) at **medium** effort for `ads_page`, for the main session and for worker subagents. In Claude Code, choose the effort level in `/model`. In a test on 20 ads, medium was as accurate as high and max and used about 45% fewer tokens than max (`notes/efficiency.md`, section 3). Higher effort costs more and does not read more accurately. Other models: use their highest reasoning setting until they have been tested.
 
 ## If you are not Claude (OpenAI, Google or another model)
-**How to work: follow `AGENTS.md`** (Codex and Gemini CLI read it automatically). Your tool can't start Claude subagents, so use the feeder's single-agent mode (`feeder.py solo`). For local market prices there is no test to run first: work real issues, and Claude sessions re-read a share of them blind to check the model (`scripts/models/compare_checks.py`). The rules below apply to the other task types.
+**How to work: follow `AGENTS.md`** (Codex and Gemini CLI read it automatically). **For local market prices, that is all you need: skip the rest of this section.** Your tool can't start Claude subagents, so use the feeder's single-agent mode (`feeder.py solo`). For local market prices there is no test to run first: work real issues, and Claude sessions re-read a share of them blind to check the model (`scripts/models/compare_checks.py`). The rules below apply to the other task types.
 
-Output from other models must be tested for accuracy and comparability before it is used. Put the exact model and setting in `--who` (e.g. `"Jane Doe (Gemini 3 Pro, high)"` or `"Jane Doe (GPT-5 Codex, high)"`). Use only a frontier model at its highest setting, except for OpenAI models on local market prices: use **GPT-6.1 Sol at medium** (not GPT-6.2 Astra or ultra; they cost far more usage), which the queue enforces.
+The rest of this section is for the other task types. Output from other models must be tested for accuracy and comparability before it is used. Put the exact model and setting in `--who` (e.g. `"Jane Doe (Gemini 3 Pro, high)"` or `"Jane Doe (GPT-6.1 Sol, medium)"`). Use only a frontier model at its highest setting, except for OpenAI models on local market prices: use **GPT-6.1 Sol at medium** (not GPT-6.2 Astra or ultra; they cost far more usage), which the queue enforces.
 
 **Check `models_tested.md` on the `queue-state` branch first** (in your queue worktree, `~/.newspaper-queue/models_tested.md`, after `git -C ~/.newspaper-queue pull`; or [on GitHub](https://github.com/captgouda24/Newspaper-scans/blob/queue-state/models_tested.md)). It lists every non-Claude model that has been tested or is being tested, and what it is cleared for.
 - **If your model is not listed, you are its first user, and your job is to test it.** Add a row for it with status `testing`, your name and today's date, then commit and push it from the queue worktree (`git -C ~/.newspaper-queue commit -am "models: testing <model>" && git -C ~/.newspaper-queue push origin HEAD:queue-state`; pull with rebase and retry if the push is rejected). Never push to `main`. Then run the accuracy test below and nothing else. Report the printed results to the human and stop.
@@ -101,8 +96,9 @@ Output from other models must be tested for accuracy and comparability before it
 Don't claim real tasks with a model until its row says it is cleared for that task type.
 
 ## Work in parallel (the biggest speed-up)
+*For Dun and ads tasks. For local market prices the feeder (or `lanes.py`) already works in parallel: skip this section and "Working efficiently".*
 A finished two-page task has been taking 3–15 minutes of wall-clock time and only about 1% of a 5-hour usage allowance. Working one task at a time, a session runs out of hours long before it runs out of usage. So keep many workers busy at once:
-- **Claim a batch:** `claim --batch 20` for local markets, `claim --batch 5` for Dun and ads. In unattended runs `--unattended --batch 5` first resumes all your unfinished tasks, then tops up with new ones.
+- **Claim a batch:** `claim --batch 5`. In unattended runs `--unattended --batch 5` first resumes all your unfinished tasks, then tops up with new ones.
 - **Fetch all the pages** of the batch, one task after another (`fetch_page_tiles.py` for each task's params; keep to one fetch at a time, so the Library of Congress servers see about one request a second from you). Start workers for a task as soon as its fetch finishes; don't wait for the whole batch.
 - **Start every worker as a `scan-worker`** (`subagent_type: "scan-worker"` in the Agent call). The type is defined in `.claude/agents/scan-worker.md` and carries only the Read, Write and Bash tools. A general-purpose worker carries about 60k tokens of tool definitions it never uses and re-reads them on every turn; a scan-worker carries about 7k. Tested 2026-12-06 (`output/lean_worker_test/` on branch `claude/lean-worker`): a Dun page side cost 31% less with the same accuracy, and on ads the saving is about $0.50 per page. If the Agent tool says the type is not found, your session started before the file existed or outside the repo: start a new session from the repo folder. Use `general-purpose` only if that is impossible, and say so in your task notes.
 - **One worker subagent per page, all at once.** Start them with parallel Agent calls in a single turn: 10 pages means 10 workers running together. Each worker gets the instruction file, its page folder and its output folder, writes its files, and replies in one line. If a page is dense (many ads, classified columns), split it: one worker per group of columns.

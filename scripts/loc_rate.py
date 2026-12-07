@@ -15,16 +15,20 @@ try:
     def _lock(f):
         fcntl.flock(f, fcntl.LOCK_EX)
 except ImportError:            # Windows
-    import msvcrt
+    try:
+        import msvcrt
 
-    def _lock(f):
-        f.seek(0)
-        while True:
-            try:
-                msvcrt.locking(f.fileno(), msvcrt.LK_LOCK, 1)
-                return
-            except OSError:
-                time.sleep(0.05)
+        def _lock(f):
+            f.seek(0)
+            while True:
+                try:
+                    msvcrt.locking(f.fileno(), msvcrt.LK_LOCK, 1)
+                    return
+                except OSError:
+                    time.sleep(0.05)
+    except ImportError:        # neither (unusual Python builds): run unlocked rather than crash
+        def _lock(f):
+            return None
 from pathlib import Path
 
 GAP = {                 # seconds between requests, per service (published limit in brackets)

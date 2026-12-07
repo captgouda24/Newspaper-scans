@@ -1,8 +1,9 @@
 import json,glob,os,sys,collections
+SCRATCH=os.environ.get('SCRATCH_DIR', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'work', 'scratch'))  # inputs of this one-off test (not committed)
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import locate
 Q=os.path.expanduser('~/.newspaper-queue/results/market_tables')
-A='/tmp/claude-0/s/359286754046/scratchpad/mtloc/alto'
+A=os.path.join(SCRATCH, 'mtloc/alto')
 DIST={'philadelphia','baltimore','new york','london','havana','norfolk','chicago'}
 def is_local(r):
     if r['report_type'] in ('securities','money_gold_exchange'): return False

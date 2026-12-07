@@ -1,8 +1,9 @@
 import json,glob,os,re,subprocess,collections,sys,html
+SCRATCH=os.environ.get('SCRATCH_DIR', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'work', 'scratch'))  # inputs of this one-off test (not committed)
 Q=os.path.expanduser('~/.newspaper-queue/results/ads_page')
-C='/tmp/claude-0/s/359286754046/scratchpad/nick/cache'; os.makedirs(C,exist_ok=True)
+C=os.path.join(SCRATCH, 'nick/cache'); os.makedirs(C,exist_ok=True)
 man={}
-for l in open('/tmp/claude-0/s/359286754046/scratchpad/nick/manifest.jsonl'):
+for l in open(os.path.join(SCRATCH, 'nick/manifest.jsonl')):
     d=json.loads(l); man[d['page_id']]=d
 def curl(u,f):
     p=os.path.join(C,f)

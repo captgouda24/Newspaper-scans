@@ -1,12 +1,16 @@
 # For Codex, Gemini and any agent that is not Claude Code
 
-You can't start Claude subagents, so don't use `feeder.py run`/`next` or any step that says "Agent", "scan-worker" or "subagent". Use **solo mode** instead: you read each issue yourself, one at a time. Everything below runs from the repository root. On Windows use `py` in place of `python3`.
+**First, from the repository root:** `python3 scripts/doctor.py --who "<who>"` (Windows: `py scripts\doctor.py --who "<who>"`, and `py` in place of `python3` everywhere below). Fix each `FAILED` line as it says and run it again until its last line is `READY`; it then prints the exact command to start with. The work is local market prices (`market_local`).
+
+You can't start Claude subagents, so don't use `feeder.py run`/`next` or any step that says "Agent", "scan-worker" or "subagent". Use **solo mode** inside a chat (you read each issue yourself, one at a time), or `scripts/lanes.py --engine codex` from a terminal.
 
 ## Before you start
-1. **Model: GPT-6.1 Sol at medium reasoning** for Codex (in Codex: `/model`, pick GPT-6.1 Sol, reasoning medium). Don't use GPT-6.2 Astra or higher reasoning settings: they cost far more usage, and this work doesn't need them. The queue refuses other GPT models. Your `--who` must name the model and setting, e.g. `"Jane Doe (GPT-6.1 Sol, medium)"`.
-2. **No test to run first for local market prices (`market_local`): go straight to real work.** Claude sessions re-read your issues blind (all of your model's first 40, then 1 in 4), and the owner compares the two readings. Other task types still need the test in COLLABORATE.md.
-3. Run `python3 scripts/queue.py check --who "<who>"`. It must print `SETUP OK`.
-4. Your tool needs network access (www.loc.gov, tile.loc.gov, github.com) and permission to write to `~/.newspaper-queue`, which is the queue's git worktree and lives outside this folder.
+0. **Ask the human how much to do** (a number of issues, or until a time) and stick to it; if they don't answer, do 5 issues and stop.
+1. **Your `--who`: your name, then the model and setting in brackets**, the same every time, e.g. `"Jane Doe (GPT-6.1 Sol, medium)"` or `"Jane Doe (Gemini 3 Pro, high)"`.
+2. **Model: GPT-6.1 Sol at medium reasoning** for Codex (in Codex: `/model`, pick GPT-6.1 Sol, reasoning medium). Don't use GPT-6.2 Astra or higher reasoning settings: they cost far more usage, and this work doesn't need them. The queue refuses other GPT models (exit code 9) and prints the command to run instead. Gemini: its most capable model at its highest setting.
+3. **No test to run first for `market_local`: go straight to real work.** Claude sessions re-read your issues blind (all of your model's first 40, then 1 in 4), and the owner compares the two readings. Other task types still need the test in COLLABORATE.md ("If you are not Claude").
+4. **Write access:** the doctor checks that you can push to the queue branch. If it can't, it says so: send the project owner your GitHub username and ask to be added as a collaborator, then accept the invitation.
+5. **Network and sandbox:** your tool needs network access (www.loc.gov, tile.loc.gov, huggingface.co, github.com) and permission to write the queue folder. That is `~/.newspaper-queue`, or `work/.newspaper-queue` inside this folder when the home folder is read-only (the doctor prints which).
    - **Codex:** `codex --sandbox workspace-write -c sandbox_workspace_write.network_access=true --add-dir ~/.newspaper-queue --ask-for-approval never`. If git pushes still fail inside the sandbox, use `--sandbox danger-full-access`.
    - **Gemini CLI:** `gemini --yolo --include-directories ~/.newspaper-queue`.
    - Check `--help` if a flag has changed.
@@ -27,6 +31,7 @@ The queue reads Codex's own session log (`~/.codex/sessions/`) for the tokens ea
    - `AGAIN`: run `solo` again. In the meantime it has finished empty issues by itself.
    - `RESUME`: an issue you started wasn't finished. Do it now.
    - `FINISHED`: no work is open. Stop.
+   - `MODEL NAME NEEDED` or `WRONG MODEL` (exit code 9): your `--who` or model is not allowed. Switch the model if it says so, then run the exact command it prints.
 2. Repeat. Each `solo` call returns within about 4 minutes, and nothing runs in the background.
 3. Stop when the human's budget (a number of issues, or a time) is reached, or your usage runs low. Then run `python3 scripts/markets/feeder.py stop --who "<who>"`, which releases the issues you claimed but didn't read.
 4. To save context, open only the zooms you need. If your tool doesn't compact its context, start a fresh session about every 15 issues (`solo` resumes where you left off).

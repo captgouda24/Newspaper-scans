@@ -4,7 +4,9 @@ import json,csv,gzip,collections,sys,shapefile
 from pyproj import Transformer
 from shapely.geometry import Point, shape
 from shapely.strtree import STRtree
-REPO='/home/user/newspaper-scans'; R='/tmp/claude-0/s/359286754046/scratchpad/railcheck'
+import os
+REPO=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+R=os.environ.get('RAILCHECK_DIR', os.path.join(REPO, 'work', 'railcheck'))   # rail shapefile and GNIS inputs (not committed)
 STATES={'Kansas':'KS','Nebraska':'NE','Ohio':'OH','Michigan':'MI','Iowa':'IA'}
 BIG={'Kansas':('topeka','kansas city','wichita','leavenworth'),'Nebraska':('omaha','lincoln'),
      'Ohio':('cleveland','cincinnati','columbus','toledo','dayton'),'Michigan':('detroit','grand rapids'),
