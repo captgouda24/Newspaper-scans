@@ -1,0 +1,23 @@
+{
+ "task_id": "ML_sn83035595_18700826e1",
+ "type": "market_local",
+ "who": "Ame",
+ "claimed_at": "2026-12-06T23:55:30.103929+00:00",
+ "done_at": "2026-12-07T00:08:12.558352+00:00",
+ "session": "38a17b4e-d71c-5ace-8627-80645bf1f29e",
+ "main_commit": "7b64fc9583add42afbafb97173c09c16549ab10c",
+ "items": 36,
+ "tokens": 26491,
+ "notes": "model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 2 local; 2 distant (Cincinnati, NY live stock); 2 lines with no printed price left out; usage 53%->55% (batch of 16 read issues)",
+ "limits": {
+  "at": "2026-12-07T00:08:14.699744+00:00",
+  "five_hour": {
+   "used_pct": 17.0,
+   "resets_at": "2026-12-07T04:50:00+00:00"
+  },
+  "seven_day": {
+   "used_pct": 55.0,
+   "resets_at": "2026-12-08T19:00:00+00:00"
+  }
+ }
+}
