@@ -10,7 +10,7 @@ Generated 2026-12-07 01:40 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046026 | 0 | 0 | 96 | 0 | 263 |
+| market_local | 2046036 | 0 | 0 | 85 | 0 | 264 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 30 | 47 | 5250 | 0 min ago |  | 87% | 2026-12-11 14:00 | 0 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 19 | 48 | 5250 | 0 min ago |  | 87% | 2026-12-11 14:00 | 0 min ago |
 | AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 35 | 62 | 1259 | 0 min ago | 72% | 23% | 2026-12-10 01:00 | 0 min ago |
 | Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 17 | 107 | 26134 | 7 min ago | 56% | 60% | 2026-12-08 19:00 | 7 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 0 | 10 | 255 | 12 min ago |  | 5% | 2026-12-12 09:58 | 12 min ago |
@@ -55,16 +55,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn84028271_18791225e1 | market_local | Claude (owner session) | 2026-12-07 01:40 | 0 min |
-| ML_sn85026455_18791129e1 | market_local | Claude (owner session) | 2026-12-07 01:40 | 0 min |
-| ML_sn85026421_18791127e1 | market_local | Claude (owner session) | 2026-12-07 01:40 | 0 min |
-| ML_sn96076998_18791126e1 | market_local | Claude (owner session) | 2026-12-07 01:40 | 0 min |
-| ML_sn88078580_18790829e1 | market_local | Claude (owner session) | 2026-12-07 01:40 | 0 min |
-| ML_sn83040340_18790829e1 | market_local | Claude (owner session) | 2026-12-07 01:40 | 0 min |
-| ML_sn83025167_18790829e1 | market_local | Claude (owner session) | 2026-12-07 01:40 | 0 min |
-| ML_sn84020109_18790828e1 | market_local | Claude (owner session) | 2026-12-07 01:40 | 0 min |
-| ML_sn84024501_18790528e1 | market_local | Claude (owner session) | 2026-12-07 01:40 | 0 min |
-| ML_sn87076794_18781226e1 | market_local | Claude (owner session) | 2026-12-07 01:40 | 0 min |
 | ML_sn95073194_18791126e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:40 | 1 min |
 | ML_sn85033637_18790930e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:40 | 1 min |
 | ML_sn87076843_18790829e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:40 | 1 min |
@@ -96,7 +86,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83035083_18781226e1 | market_local | Claude (owner session) | 2026-12-07 01:31 | 9 min |
 | ML_sn88077272_18760525e1 | market_local | Claude (owner session) | 2026-12-07 01:31 | 9 min |
 | ML_sn85038121_18760525e1 | market_local | Claude (owner session) | 2026-12-07 01:31 | 9 min |
-| ML_sn85034457_18700414e1 | market_local | Claude (owner session) | 2026-12-07 01:31 | 9 min |
 | ML_sn84038485_18780530e1 | market_local | Claude (owner session) | 2026-12-07 01:31 | 9 min |
 | ML_sn95073194_18781225e1 | market_local | Claude (owner session) | 2026-12-07 01:30 | 10 min |
 | ML_sn84024501_18781225e1 | market_local | Claude (owner session) | 2026-12-07 01:30 | 10 min |
@@ -122,7 +111,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85033611_18780626e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:28 | 12 min |
 | ML_sn82015854_18760831e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:26 | 14 min |
 | ML_sn85033637_18760829e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:26 | 14 min |
-| ML_sn85038222_18740528e1 | market_local | Ame | 2026-12-07 01:23 | 17 min |
+| ML_sn85038222_18740528e1 | market_local | Ame | 2026-12-07 01:23 | 18 min |
 | ML_sn85038222_18721121e1 | market_local | Claude (owner session) | 2026-12-07 01:22 | 18 min |
 | ML_sn92056106_18740528e1 | market_local | Claude (owner session) | 2026-12-07 01:20 | 20 min |
 | ML_sn91069200_18731225e1 | market_local | Alexander | 2026-12-07 01:17 | 23 min |
@@ -166,6 +155,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn85034457_18700414e1 | market_local | Claude (owner session) | 2026-12-07 01:40 | 9 min |  | 1 regions; reader 0 min; width 24; feeder; lanes.py claude x24 |
 | ML_sn87076794_18790424e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:40 | 5 min |  | 2 regions; reader 3 min; width 4; feeder; budget: this 5-hour window (meter 7% at start); general-purpose worker (scan-worker type unavai... |
 | ML_sn84022835_18781226e1 | market_local | Claude (owner session) | 2026-12-07 01:40 | 9 min |  | 0 regions: nothing to read (feeder); lanes.py claude x24 |
 | ML_sn84024501_18741128e1 | market_local | Claude (owner session) | 2026-12-07 01:40 | 9 min |  | 0 regions: nothing to read (feeder); lanes.py claude x24 |
@@ -190,7 +180,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84022835_18790529e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:35 | 2 min |  | 0 regions: nothing to read (feeder) |
 | ML_sn85033637_18781231e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:35 | 2 min |  | 0 regions: nothing to read (feeder) |
 | ML_sn84027101_18781231e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:35 | 2 min |  | 0 regions: nothing to read (feeder) |
-| ML_sn85026455_18781228e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:35 | 2 min |  | 0 regions: nothing to read (feeder) |
 
 ## Recently released (latest 10)
 
