@@ -465,14 +465,24 @@ def local_market_progress(done):
             eras = era_status(src)
             st = collections.Counter(eras.values())
             n_scr = n_scr_done = skipped = 0
-            rest = {}
+            rest, scr = {}, {}
             for r in _screen_rows(src):
                 n_scr += 1
                 n_scr_done += (WT / "done" / f"{_source_tid(r, 1, src)}.json").exists()
                 rest[r["era"]] = int(r.get("era_rest") or 0)
             skipped = round(sum(n for e, n in rest.items() if eras.get(e) == "closed") * (1 - 1 / AUDIT_EVERY))
-            scr = {"screen_total": n_scr, "screen_done": n_scr_done, "eras_total": len(eras), "eras_open": st["open"],
-                   "eras_closed": st["closed"], "issues_skipped": skipped}
+            n_open, n_closed = st["open"], st["closed"]
+            if n_open + n_closed >= 20:
+                frac, how = n_open / (n_open + n_closed), f"{n_open} of {n_open + n_closed} sampled paper-decades print local markets"
+            else:
+                frac, how = 0.35, "assumes 35% of paper-decades print local markets until 20 are sampled"
+            exp_rest = sum(n * (1 if eras.get(e) == "open" else frac if eras.get(e) == "pending" else 1 / AUDIT_EVERY)
+                           for e, n in rest.items())
+            n_done_all = sum(1 for d in done if d.get("type") == "market_local" and not (d.get("task_id") or "").endswith("_R"))
+            scr["expected_left"] = max(0, round((n_scr - n_scr_done) + exp_rest - max(0, n_done_all - n_scr_done)))
+            scr["expected_note"] = f"sample left plus expected reads after the screen; {how}"
+            scr.update({"screen_total": n_scr, "screen_done": n_scr_done, "eras_total": len(eras), "eras_open": st["open"],
+                        "eras_closed": st["closed"], "issues_skipped": skipped})
         except Exception as e:  # progress must never break claim/done
             scr = {"screen_error": str(e)[:200]}
     return {**scr, "issues_total": int(src.get("n_tasks", 0)), "issues_quarterly": int(src.get("n_quarterly", 0)),
@@ -498,6 +508,106 @@ def issues_done(done):
                 issues.add((lccn, date, str(x.get("edition") or 1)))
                 pages.add((lccn, date, str(x.get("edition") or 1), str(x.get("page_seq") or "")))
     return {"issues": len(issues), "pages": len(pages), "counted_types": sorted(WHOLE_PAGE_TYPES)}
+
+
+ACTIVE_MIN = 30      # a person counts as working now if they claimed or finished something in the last 30 minutes
+MERGE_GAP_MIN = 15   # finished tasks less than 15 minutes apart belong to one stretch of session time
+
+
+def _ts(x):
+    try:
+        return dt.datetime.fromisoformat(x)
+    except Exception:
+        return None
+
+
+def _union_hours(iv, gap_min=MERGE_GAP_MIN):
+    """Total hours covered by (start, end) intervals, joining those less than gap_min apart."""
+    iv = sorted((a, b) for a, b in iv if a and b and b >= a)
+    tot, cur = 0.0, None
+    for a, b in iv:
+        if cur and (a - cur[1]).total_seconds() <= gap_min * 60:
+            cur[1] = max(cur[1], b)
+        else:
+            if cur:
+                tot += (cur[1] - cur[0]).total_seconds()
+            cur = [a, b]
+    if cur:
+        tot += (cur[1] - cur[0]).total_seconds()
+    return tot / 3600
+
+
+def activity(done, claims, states, by_type, local):
+    """Who is working now and how fast; per task type: rate per person-hour of session time, usage per task, and
+    the person-hours and weekly allowances left. Session time = the stretches in which a person's tasks were being
+    worked (claim to finish, joined across gaps under MERGE_GAP_MIN), over the last 7 days."""
+    t = now()
+    wk = t - dt.timedelta(days=7)
+    ttype = {}
+    per = {}
+    for d in done:
+        w = d.get("who") or "?"
+        a, b = _ts(d.get("claimed_at", "")), _ts(d.get("done_at", ""))
+        per.setdefault(w, {"done": [], "open": []})["done"].append((a, b, d.get("type") or "?", d))
+    for c in claims:
+        if states.get(c.get("task_id")) in ("claimed", "stale"):
+            per.setdefault(c.get("who") or "?", {"done": [], "open": []})["open"].append(c)
+    people, types = [], {}
+    for w, x in per.items():
+        recent = [(a, b, ty, d) for a, b, ty, d in x["done"] if b and b >= wk]
+        hrs = _union_hours([(max(a, wk) if a else b, b) for a, b, _, _ in recent])
+        last_done = max((b for _, b, _, _ in x["done"] if b), default=None)
+        last_claim = max((_ts(c.get("claimed_at", "")) for c in x["open"] if _ts(c.get("claimed_at", ""))), default=None)
+        last = max([v for v in (last_done, last_claim) if v], default=None)
+        mins = (t - last).total_seconds() / 60 if last else None
+        open_by = collections.Counter(c.get("task_type") or c.get("type") or "?" for c in x["open"])
+        d1 = sum(1 for _, b, _, _ in x["done"] if b and (t - b).total_seconds() <= 3600)
+        d24 = sum(1 for _, b, _, _ in x["done"] if b and (t - b).total_seconds() <= 86400)
+        people.append({"who": w, "status": "working" if mins is not None and mins <= ACTIVE_MIN else ("idle" if x["open"] else "off"),
+                       "open": len(x["open"]), "open_by_type": dict(open_by), "oldest_claim": min((c.get("claimed_at", "") for c in x["open"]), default=""),
+                       "last": last.isoformat() if last else "", "done_1h": d1, "done_24h": d24, "done_7d": len(recent),
+                       "hours_7d": round(hrs, 2), "per_hour_7d": round(len(recent) / hrs, 1) if hrs > 0.05 else None})
+        # per type, per person session time (a person rarely works two types at once)
+        for ty in {ty for _, _, ty, _ in recent}:
+            r = [(a, b) for a, b, tt, _ in recent if tt == ty]
+            T = types.setdefault(ty, {"done_1h": 0, "done_24h": 0, "done_7d": 0, "hours_7d": 0.0, "people_7d": 0, "items_7d": 0,
+                                      "tokens_7d": 0, "week_pct": 0.0, "week_pct_tasks": 0})
+            T["done_7d"] += len(r); T["people_7d"] += 1
+            T["hours_7d"] += _union_hours([(max(a, wk) if a else b, b) for a, b in r])
+            T["done_1h"] += sum(1 for _, b in r if (t - b).total_seconds() <= 3600)
+            T["done_24h"] += sum(1 for _, b in r if (t - b).total_seconds() <= 86400)
+            for _, _, tt, d in recent:
+                if tt == ty:
+                    T["items_7d"] += int(d.get("items") or 0); T["tokens_7d"] += int(d.get("tokens") or 0)
+        # weekly-meter points per task: rises of the weekly meter between this person's consecutive finished tasks
+        seq = sorted((b, ty, (d.get("limits") or {}).get("seven_day") or {}) for a, b, ty, d in x["done"] if b and b >= wk)
+        prev = None
+        for b, ty, wkl in seq:
+            if wkl.get("used_pct") is None:
+                continue
+            if prev and prev.get("resets_at") == wkl.get("resets_at") and ty in types:
+                types[ty]["week_pct"] += max(0.0, wkl["used_pct"] - prev["used_pct"]); types[ty]["week_pct_tasks"] += 1
+            prev = wkl
+    for ty, T in types.items():
+        bt = by_type.get(ty, {})
+        left = (bt.get("ready", 0) or 0) + (bt.get("claimed", 0) or 0) + (bt.get("stale", 0) or 0)
+        note = ""
+        if ty == "market_local" and local.get("expected_left") is not None:
+            left, note = local["expected_left"], local.get("expected_note", "")
+        T["hours_7d"] = round(T["hours_7d"], 2)
+        rate = T["done_7d"] / T["hours_7d"] if T["hours_7d"] > 0.05 else None
+        ppt = T["week_pct"] / T["week_pct_tasks"] if T["week_pct_tasks"] >= 5 else None
+        T.update({"per_person_hour": round(rate, 1) if rate else None, "left": int(left), "left_note": note,
+                  "person_hours_left": round(left / rate) if rate else None,
+                  "week_pct_per_task": round(ppt, 3) if ppt is not None else None,
+                  "weekly_allowances_left": round(left * ppt / 100, 1) if ppt else None,
+                  "tokens_per_task": round(T["tokens_7d"] / T["done_7d"]) if T["done_7d"] else None})
+    working = [p for p in people if p["status"] == "working"]
+    return {"generated": t.isoformat(), "active_min": ACTIVE_MIN, "people": sorted(people, key=lambda p: p["last"], reverse=True),
+            "types": types, "working_now": len(working), "done_1h": sum(p["done_1h"] for p in people),
+            "done_24h": sum(p["done_24h"] for p in people),
+            "hours_24h": round(sum(_union_hours([(max(a, t - dt.timedelta(days=1)) if a else b, b) for a, b, _, _ in x["done"]
+                                                 if b and (t - b).total_seconds() <= 86400]) for x in per.values()), 1)}
 
 
 def write_status():
@@ -585,7 +695,8 @@ def write_status():
     rel_rows = [r for r in csv.reader(open(rel)) if len(r) >= 3][-10:] if rel.exists() else []
     units = person_units(done, tasks)
     J = {"generated": now().isoformat(), "by_type": by_type, "issues": issues_done(done), "dun": dun_progress(tasks, states),
-         "local_markets": local_market_progress(done),
+         "local_markets": (lm := local_market_progress(done)),
+         "activity": activity(done, claims, states, by_type, lm),
          "people": [dict(who=w, units=units.get(w, {}), **{k: v for k, v in q.items()}) for w, q in people.items()],
          "in_progress": [dict(task_id=c.get("task_id"), type=ttype.get(c.get("task_id"), ""), who=c.get("who"),
                               claimed_at=c.get("claimed_at"), stale=states.get(c.get("task_id")) == "stale") for c in openc],

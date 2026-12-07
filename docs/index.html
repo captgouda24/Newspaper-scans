@@ -77,7 +77,13 @@ a{color:var(--go)}
   </details>
 
   <div class="goal" id="goal"><div class="k">Loading progress&hellip;</div></div>
-  <div class="board" id="board"></div>
+  <h2>Running now</h2>
+  <p class="sub" id="runsum"></p>
+  <div class="scroll"><table class="stack" id="run"><thead><tr><th>Who</th><th>Status</th><th>Holding</th><th title="Tasks finished in the last hour">Last hour</th><th title="Tasks finished in the last 24 hours">Last 24 h</th><th title="Hours their tasks were being worked in the last 7 days (claim to finish, joined across gaps under 15 minutes)">Session hours (7 d)</th><th title="Tasks finished per session hour, last 7 days">Tasks per hour</th><th>Last activity</th></tr></thead><tbody></tbody></table></div>
+  <h2>Rates and time to finish</h2>
+  <p class="sub">Measured over the last 7 days. A <b>session hour</b> is an hour in which someone's Claude session was working tasks (the person need not watch it). <b>Person-hours left</b> = tasks left &divide; tasks per session hour, with one session at a time. <b>Usage per task</b> is the rise in the weekly usage meter per task finished, averaged over everyone with meter readings: a rough, plan-dependent figure that includes anything else those accounts did. <b>Weekly allowances left</b> = tasks left &times; usage per task &divide; 100%: how many full weeks of one person's plan the rest would take.</p>
+  <div class="scroll"><table class="stack" id="rates"><thead><tr><th>Task type</th><th>Done, last 24 h</th><th>Session hours (7 d)</th><th>Tasks per session hour</th><th>Tokens per task</th><th>Usage per task</th><th>Tasks left</th><th>Person-hours left</th><th>Weekly allowances left</th></tr></thead><tbody></tbody></table></div>
+  <details class="contacts" style="margin-top:12px"><summary>Every open claim, one by one</summary><div class="board" id="board"></div></details>
   <div class="strip" id="strip"></div>
 
   <h2>People</h2>
@@ -234,6 +240,27 @@ var render = function (d) {
      <div class="task">${esc(label(c.type))} &middot; ${esc(c.task_id)}</div>
      <div class="meta">claimed ${esc(ago(c.claimed_at))}${c.stale ? " &middot; <b>stale, reopened</b>" : ""}</div></div>`).join("")
     : '<div class="empty">No task is claimed at the moment.</div>';
+
+  const A = d.activity || {}, hr = x => x == null ? "&ndash;" : (x >= 100 ? Math.round(x).toLocaleString() : x.toLocaleString());
+  const shown = (A.people || []).filter(p => p.status !== "off" || p.done_24h > 0);
+  const nOff = (A.people || []).length - shown.length;
+  document.getElementById("runsum").innerHTML = `<b>${A.working_now || 0}</b> ${A.working_now === 1 ? "person" : "people"} working now (claimed or finished a task in the last ${A.active_min || 30} minutes) &middot;
+    <b>${(A.done_1h || 0).toLocaleString()}</b> tasks finished in the last hour, <b>${(A.done_24h || 0).toLocaleString()}</b> in the last 24 hours &middot;
+    <b>${hr(A.hours_24h)}</b> session hours in the last 24 hours.${nOff ? ` ${nOff} more ${nOff === 1 ? "person has" : "people have"} done nothing in the last 24 hours.` : ""}`;
+  const stat = p => p.status === "working" ? '<b style="color:var(--go)">Working now</b>'
+    : p.status === "idle" ? `Idle, still holding ${p.open} claim${p.open > 1 ? "s" : ""} (oldest ${esc(ago(p.oldest_claim))})` : "Not working";
+  document.querySelector("#run tbody").innerHTML = shown.map(p => `<tr><td>${esc(p.who)}</td><td>${stat(p)}</td>
+    <td>${Object.entries(p.open_by_type || {}).map(([t, n]) => `${n} ${esc(label(t))}`).join(", ") || "&ndash;"}</td>
+    <td class="n">${p.done_1h}</td><td class="n">${p.done_24h}</td><td class="n">${hr(p.hours_7d)}</td><td class="n">${hr(p.per_hour_7d)}</td>
+    <td class="t">${esc(ago(p.last))}</td></tr>`).join("") || '<tr><td colspan="8">Nobody has worked in the last 24 hours.</td></tr>';
+  const TT = Object.entries(A.types || {}).sort((a, b) => (b[1].done_24h - a[1].done_24h) || (b[1].done_7d - a[1].done_7d));
+  document.querySelector("#rates tbody").innerHTML = TT.map(([t, x]) => `<tr><td>${esc(label(t))}</td><td class="n">${x.done_24h.toLocaleString()}</td>
+    <td class="n">${hr(x.hours_7d)}</td><td class="n">${hr(x.per_person_hour)}</td><td class="n">${x.tokens_per_task ? Math.round(x.tokens_per_task / 1000) + "k" : "&ndash;"}</td>
+    <td class="n">${x.week_pct_per_task == null ? "&ndash;" : x.week_pct_per_task.toFixed(2) + "% of a week"}</td>
+    <td class="n" title="${esc(x.left_note || "")}">${x.left.toLocaleString()}${x.left_note ? " *" : ""}</td>
+    <td class="n">${hr(x.person_hours_left)}</td><td class="n">${hr(x.weekly_allowances_left)}</td></tr>`).join("")
+    + (TT.some(([, x]) => x.left_note) ? `<tr><td colspan="9" class="note">* ${esc(TT.find(([, x]) => x.left_note)[1].left_note)}.</td></tr>` : "")
+    || '<tr><td colspan="9">No tasks finished in the last 7 days.</td></tr>';
 
   document.getElementById("strip").innerHTML = Object.entries(d.by_type || {}).map(([t, c]) => {
     const total = (c.ready||0) + (c.held||0) + (c.pilot||0) + (c.claimed||0) + (c.stale||0) + (c.done||0);
