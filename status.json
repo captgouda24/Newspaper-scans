@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T23:59:36.662814+00:00",
+ "generated": "2026-12-07T00:00:12.359397+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 2353874,
    "held": 0,
    "pilot": 0,
-   "claimed": 33,
+   "claimed": 32,
    "stale": 0,
-   "done": 46
+   "done": 47
   },
   "market_tables": {
    "ready": 10,
@@ -67,14 +67,14 @@
  },
  "local_markets": {
   "screen_total": 26723,
-  "screen_done": 4,
+  "screen_done": 5,
   "eras_total": 6265,
   "eras_open": 17,
   "eras_closed": 0,
   "issues_skipped": 0,
   "issues_total": 2353952,
   "issues_quarterly": 0,
-  "issues_done": 45,
+  "issues_done": 46,
   "issues_with_local": 18,
   "price_rows": 838,
   "papers_total": 3173,
@@ -135,7 +135,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -246,7 +246,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,17 +277,21 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
    "checked": "2026-12-06T23:59:24.777250+00:00",
    "calib": [],
-   "done": 7,
+   "done": 8,
    "items": 377,
-   "last": "2026-12-06T23:59:35.902779+00:00",
-   "open": 5,
+   "last": "2026-12-07T00:00:06.261653+00:00",
+   "open": 4,
    "by_type": {
+    "market_local": {
+     "tasks": 1,
+     "items": 0
+    },
     "market_tables": {
      "tasks": 5,
      "items": 152
@@ -297,14 +301,14 @@
      "items": 225
     }
    },
-   "done_24h": 7,
-   "done_7d": 7,
+   "done_24h": 8,
+   "done_7d": 8,
    "first": "2026-12-06T04:15:20.622409+00:00",
    "limits": {
-    "at": "2026-12-06T16:25:31.041720+00:00",
+    "at": "2026-12-07T00:00:11.705994+00:00",
     "five_hour": {
-     "used_pct": 43.0,
-     "resets_at": "2026-12-06T21:10:00+00:00"
+     "used_pct": 1.0,
+     "resets_at": "2026-12-07T04:50:00+00:00"
     },
     "seven_day": {
      "used_pct": 16.0,
@@ -353,7 +357,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 2,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -583,7 +587,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 31,
+    "issues_complete": 26,
     "market_reports": 69,
     "quotes": 763
    },
@@ -618,7 +622,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 91,
+    "issues_complete": 94,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1060,13 +1064,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn83025161_18701125e1",
-   "type": "market_local",
-   "who": "Tyler Brainard",
-   "claimed_at": "2026-12-06T23:59:35.896478+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84027239_18700525e1",
    "type": "market_local",
    "who": "Claude (owner session)",
@@ -1299,6 +1296,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn83025161_18701125e1",
+   "type": "market_local",
+   "who": "Tyler Brainard",
+   "claimed_at": "2026-12-06T23:59:35.896478+00:00",
+   "done_at": "2026-12-07T00:00:06.261653+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions: nothing to read (prelocate_batch)"
+  },
   {
    "task_id": "ML_sn85025947_18701124e1",
    "type": "market_local",
@@ -1837,17 +1845,6 @@
    "tokens": 37267,
    "usage": "",
    "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 40 edges, 19 low confidence, schema ok.  Did not run run_shard.py finish (it edits the manifest for pushing to claude/maps); submitted via queue.py only. Legend shows only Paved, Macadam & gravel, Other thoroughfares. Several via-junction edges have null miles."
-  },
-  {
-   "task_id": "M00257",
-   "type": "map_edges",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-06T21:05:26.231043+00:00",
-   "done_at": "2026-12-06T21:07:53.637523+00:00",
-   "items": 25,
-   "tokens": 34147,
-   "usage": "",
-   "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 25 edges, 13 low confidence, schema ok.  Did not run run_shard.py finish (it edits the manifest for pushing to claude/maps); submitted via queue.py only. Legend shows only Paved, Macadam & gravel, Other thoroughfares. Via-junction edges have null miles; Maugansville road left out (unclear)."
   }
  ],
  "released": [
