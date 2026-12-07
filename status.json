@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:00:41.721176+00:00",
+ "generated": "2026-12-07T00:02:36.602790+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 2353874,
    "held": 0,
    "pilot": 0,
-   "claimed": 31,
+   "claimed": 30,
    "stale": 0,
-   "done": 48
+   "done": 49
   },
   "market_tables": {
    "ready": 10,
@@ -67,16 +67,16 @@
  },
  "local_markets": {
   "screen_total": 26723,
-  "screen_done": 6,
+  "screen_done": 7,
   "eras_total": 6265,
   "eras_open": 17,
   "eras_closed": 0,
   "issues_skipped": 0,
   "issues_total": 2353952,
   "issues_quarterly": 0,
-  "issues_done": 47,
-  "issues_with_local": 18,
-  "price_rows": 838,
+  "issues_done": 48,
+  "issues_with_local": 19,
+  "price_rows": 882,
   "papers_total": 3173,
   "papers_seen": 30,
   "papers_with_local": 17
@@ -135,7 +135,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -246,7 +246,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,20 +277,20 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
    "checked": "2026-12-06T23:59:24.777250+00:00",
    "calib": [],
-   "done": 9,
-   "items": 377,
-   "last": "2026-12-07T00:00:35.912226+00:00",
-   "open": 3,
+   "done": 10,
+   "items": 379,
+   "last": "2026-12-07T00:02:33.880808+00:00",
+   "open": 2,
    "by_type": {
     "market_local": {
-     "tasks": 2,
-     "items": 0
+     "tasks": 3,
+     "items": 2
     },
     "market_tables": {
      "tasks": 5,
@@ -301,17 +301,17 @@
      "items": 225
     }
    },
-   "done_24h": 9,
-   "done_7d": 9,
+   "done_24h": 10,
+   "done_7d": 10,
    "first": "2026-12-06T04:15:20.622409+00:00",
    "limits": {
-    "at": "2026-12-07T00:00:41.016496+00:00",
+    "at": "2026-12-07T00:02:35.906135+00:00",
     "five_hour": {
-     "used_pct": 1.0,
+     "used_pct": 7.0,
      "resets_at": "2026-12-07T04:50:00+00:00"
     },
     "seven_day": {
-     "used_pct": 16.0,
+     "used_pct": 17.0,
      "resets_at": "2026-12-11T16:00:00+00:00"
     }
    }
@@ -441,7 +441,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -587,7 +587,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 35,
+    "issues_complete": 26,
     "market_reports": 69,
     "quotes": 763
    },
@@ -622,7 +622,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 84,
+    "issues_complete": 88,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1099,13 +1099,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn82015486_18710525e1",
-   "type": "market_local",
-   "who": "Tyler Brainard",
-   "claimed_at": "2026-12-06T23:59:35.902779+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn87075001_18701230e1",
    "type": "market_local",
    "who": "Tyler Brainard",
@@ -1289,6 +1282,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn82015486_18710525e1",
+   "type": "market_local",
+   "who": "Tyler Brainard",
+   "claimed_at": "2026-12-06T23:59:35.902779+00:00",
+   "done_at": "2026-12-07T00:02:33.880808+00:00",
+   "items": 2,
+   "tokens": 73124,
+   "usage": "",
+   "notes": "budget: 10 tasks; workers general-purpose (scan-worker type not loaded, session started before clone); opus medium"
+  },
   {
    "task_id": "ML_sn85025947_18700825e1",
    "type": "market_local",
@@ -1827,17 +1831,6 @@
    "tokens": 57206,
    "usage": "",
    "notes": "budget: one batch of 5; model claude-opus-5-5 default effort; general-purpose worker (scan-worker type not loaded in this session)"
-  },
-  {
-   "task_id": "M00280",
-   "type": "map_edges",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-06T21:05:30.256792+00:00",
-   "done_at": "2026-12-06T21:08:12.384025+00:00",
-   "items": 41,
-   "tokens": 45662,
-   "usage": "",
-   "notes": "budget: this session's 5-hour allowance; usage meter not given; Opus, default effort, one scan-worker. 41 edges, 14 low confidence, schema ok.  Did not run run_shard.py finish (it edits the manifest for pushing to claude/maps); submitted via queue.py only. Legend has 3 styles: 'Paved & Hard Surfaced' (recorded as paved, since one style covers both classes), Macadam & gravel, Other thoroughfares. E"
   }
  ],
  "released": [
