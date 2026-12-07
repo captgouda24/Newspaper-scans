@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:08:15.432088+00:00",
+ "generated": "2026-12-07T00:08:22.899598+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 2353881,
    "held": 0,
    "pilot": 0,
-   "claimed": 12,
+   "claimed": 11,
    "stale": 0,
-   "done": 60
+   "done": 61
   },
   "market_tables": {
    "ready": 10,
@@ -67,19 +67,19 @@
  },
  "local_markets": {
   "screen_total": 26723,
-  "screen_done": 16,
+  "screen_done": 17,
   "eras_total": 6265,
-  "eras_open": 17,
+  "eras_open": 18,
   "eras_closed": 0,
   "issues_skipped": 0,
   "issues_total": 2353952,
   "issues_quarterly": 0,
-  "issues_done": 59,
-  "issues_with_local": 25,
-  "price_rows": 1070,
+  "issues_done": 60,
+  "issues_with_local": 26,
+  "price_rows": 1094,
   "papers_total": 3173,
   "papers_seen": 30,
-  "papers_with_local": 17
+  "papers_with_local": 18
  },
  "people": [
   {
@@ -135,7 +135,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -246,7 +246,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -277,7 +277,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 7,
+    "issues_complete": 5,
     "market_reports": 16,
     "quotes": 152
    },
@@ -326,7 +326,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -357,7 +357,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -365,14 +365,14 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 54,
-   "items": 25305,
-   "last": "2026-12-07T00:08:12.558352+00:00",
-   "open": 7,
+   "done": 55,
+   "items": 25329,
+   "last": "2026-12-07T00:08:19.989488+00:00",
+   "open": 6,
    "by_type": {
     "market_local": {
-     "tasks": 36,
-     "items": 794
+     "tasks": 37,
+     "items": 818
     },
     "dun_refbook_pages": {
      "tasks": 8,
@@ -383,11 +383,11 @@
      "items": 399
     }
    },
-   "done_24h": 52,
-   "done_7d": 54,
+   "done_24h": 53,
+   "done_7d": 55,
    "first": "2026-12-05T21:42:58.801741+00:00",
    "limits": {
-    "at": "2026-12-07T00:08:14.699744+00:00",
+    "at": "2026-12-07T00:08:22.077721+00:00",
     "five_hour": {
      "used_pct": 17.0,
      "resets_at": "2026-12-07T04:50:00+00:00"
@@ -441,7 +441,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -587,7 +587,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 26,
+    "issues_complete": 36,
     "market_reports": 69,
     "quotes": 763
    },
@@ -622,7 +622,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 86,
+    "issues_complete": 89,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1022,13 +1022,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn87058333_18700825e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T23:55:30.101623+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84028490_18700713e1",
    "type": "market_local",
    "who": "Tyler Brainard",
@@ -1156,6 +1149,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn87058333_18700825e1",
+   "type": "market_local",
+   "who": "Ame",
+   "claimed_at": "2026-12-06T23:55:30.101623+00:00",
+   "done_at": "2026-12-07T00:08:19.989488+00:00",
+   "items": 24,
+   "tokens": 21127,
+   "usage": "53% \u2192 55%",
+   "notes": "model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 2 local (Orford, Toledo); uncertain: Toledo oats 30to?5 (broken digit); Tama City lumber list and produce-dealer ad without prices not recorded; usage 53%->55% (batch of 16 read issues)"
+  },
   {
    "task_id": "ML_sn83035595_18700826e1",
    "type": "market_local",
@@ -1690,17 +1694,6 @@
    "who": "Claude (owner session)",
    "claimed_at": "2026-12-06T23:29:24.521197+00:00",
    "done_at": "2026-12-06T23:30:46.617932+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions: nothing to read (feeder); owner live test of feeder"
-  },
-  {
-   "task_id": "ML_sn84027398_18700414e1",
-   "type": "market_local",
-   "who": "Claude (owner session)",
-   "claimed_at": "2026-12-06T23:27:56.838941+00:00",
-   "done_at": "2026-12-06T23:29:20.179342+00:00",
    "items": 0,
    "tokens": 0,
    "usage": "",
