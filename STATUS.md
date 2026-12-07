@@ -10,7 +10,7 @@ Generated 2026-12-07 00:00 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2353874 | 0 | 0 | 32 | 0 | 47 |
+| market_local | 2353874 | 0 | 0 | 31 | 0 | 48 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,9 +19,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Tyler Brainard | 2026-12-06 23:59 |  | 4 | 8 | 377 | 0 min ago | 1% | 16% | 2026-12-11 16:00 | 0 min ago |
+| Tyler Brainard | 2026-12-06 23:59 |  | 3 | 9 | 377 | 0 min ago | 1% | 16% | 2026-12-11 16:00 | 0 min ago |
 | Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 16 | 45 | 25156 | 2 min ago | 1% | 52% | 2026-12-08 19:00 | 2 min ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 12 | 21 | 4954 | 6 min ago |  | 86% | 2026-12-11 14:00 | 26 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 12 | 21 | 4954 | 6 min ago |  | 86% | 2026-12-11 14:00 | 27 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 2.8 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 2.9 h ago | 35% | 85% | 2026-12-07 11:00 | 2.9 h ago |
 | Nathan Nguyen | 2026-12-06 23:33 |  | 0 | 100 | 4631 | 4.9 h ago | 81% | 24% | 2026-12-09 18:00 | 4.9 h ago |
@@ -53,7 +53,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn82015486_18710525e1 | market_local | Tyler Brainard | 2026-12-06 23:59 | 1 min |
 | ML_sn87075001_18701230e1 | market_local | Tyler Brainard | 2026-12-06 23:59 | 1 min |
 | ML_sn83035595_18701125e1 | market_local | Tyler Brainard | 2026-12-06 23:59 | 1 min |
-| ML_sn85025947_18700825e1 | market_local | Tyler Brainard | 2026-12-06 23:59 | 1 min |
 | ML_sn83035595_18701230e1 | market_local | Ame | 2026-12-06 23:55 | 5 min |
 | ML_sn82015486_18701124e1 | market_local | Ame | 2026-12-06 23:55 | 5 min |
 | ML_sn84028490_18701021e1 | market_local | Ame | 2026-12-06 23:55 | 5 min |
@@ -97,6 +96,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn85025947_18700825e1 | market_local | Tyler Brainard | 2026-12-07 00:00 | 1 min |  | 0 regions: nothing to read (prelocate_batch) |
 | ML_sn83025161_18701125e1 | market_local | Tyler Brainard | 2026-12-07 00:00 | 1 min |  | 0 regions: nothing to read (prelocate_batch) |
 | ML_sn85025947_18701124e1 | market_local | Ame | 2026-12-06 23:58 | 3 min | 53% → 53% | 0 regions: nothing to read (prelocate_batch); model Opus 5.5; budget: until queue empty/stop/usage low; usage 53%->53% (prelocate only, n... |
 | ML_sn85034457_18700526e1 | market_local | Ame | 2026-12-06 23:56 | 1 min | 53% → 53% | 0 regions: nothing to read (prelocate_batch); model Opus 5.5; budget: until queue empty/stop/usage low; usage 53%->53% (prelocate only, n... |
@@ -121,7 +121,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027239_18700413e1 | market_local | Ame | 2026-12-06 23:52 | 46 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; store ad only, no market; usage 49%->53% (batch of 17 read issues) |
 | ML_sn84027398_18700714e1 | market_local | Claude (owner session) | 2026-12-06 23:33 | 2 min |  | 0 regions: nothing to read (feeder); owner live test of feeder |
 | ML_sn83035083_18700714e1 | market_local | Claude (owner session) | 2026-12-06 23:33 | 2 min |  | 0 regions: nothing to read (feeder); owner live test of feeder |
-| ML_sn85026241_18700414e1 | market_local | Claude (owner session) | 2026-12-06 23:32 | 4 min |  | 5 regions; reader 3 min; width 16; feeder; owner live test of feeder |
 
 ## Recently released (latest 10)
 
