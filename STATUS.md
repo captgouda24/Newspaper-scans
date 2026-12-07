@@ -10,7 +10,7 @@ Generated 2026-12-07 14:23 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 286159 | 0 | 0 | 108 | 0 | 2477 |
+| market_local | 286159 | 0 | 0 | 107 | 0 | 2478 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,8 +19,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 26 | 1141 | 7057 | 0 min ago |  | 7% | 2026-12-14 02:01 | 0 min ago |
-| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 11 | 369 | 2584 | 0 min ago |  | 19% | 2026-12-12 09:58 | 0 min ago |
+| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 25 | 1142 | 7057 | 0 min ago |  | 7% | 2026-12-14 02:01 | 0 min ago |
+| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 11 | 369 | 2584 | 1 min ago |  | 19% | 2026-12-12 09:58 | 1 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 16 | 162 | 2196 | 1 min ago | 63% | 38% | 2026-12-09 17:00 | 1 min ago |
 | Lea | 2026-12-07 08:16 |  | 12 | 344 | 2875 | 24 min ago | 5% | 1% | 2026-12-12 05:00 | 11.3 h ago |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 40 | 100 | 13256 | 89 min ago | 3% | 85% | 2026-12-07 11:00 | 8.0 h ago |
@@ -28,7 +28,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 10.7 h ago | 66% | 61% | 2026-12-08 19:00 | 10.7 h ago |
 | Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 10.8 h ago |  | 88% | 2026-12-11 14:00 | 12.7 h ago |
 | Claude (owner session, compact test) |  |  | 3 | 14 | 119 | 11.8 h ago |  |  |  |  |
-| AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 12.7 h ago | 77% | 24% | 2026-12-10 01:00 | 12.6 h ago |
+| AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 12.7 h ago | 77% | 24% | 2026-12-10 01:00 | 12.7 h ago |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 13.5 h ago |  |  |  |  |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 13.8 h ago |  | 86% | 2026-12-11 14:00 | 13.8 h ago |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 14.2 h ago | 18% | 18% | 2026-12-11 16:00 | 14.2 h ago |
@@ -75,7 +75,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn88078388_19211124e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 14:22 | 1 min |
 | ML_sn87076872_19211124e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 14:22 | 1 min |
 | ML_sn87076552_19211124e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 14:22 | 1 min |
-| ML_sn85049804_19211124e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 14:22 | 1 min |
 | ML_sn85034418_19211124e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 14:22 | 1 min |
 | ML_2013218776_19211022e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 14:22 | 1 min |
 | ML_sn84028473_19210930e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 14:22 | 1 min |
@@ -128,7 +127,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84028490_18991229e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:49 | 94 min |
 | ML_sn85030687_19000830e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 12:49 | 94 min |
 | ML_sn96076817_19000728e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 12:49 | 94 min |
-| ML_sn85032801_18990404e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:44 | 99 min |
+| ML_sn85032801_18990404e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:44 | 100 min |
 | ML_ca06001655_18991222e1 | market_local | Lorenzo Ruffino | 2026-12-07 12:36 | 107 min |
 | ML_sn84029853_18891127e1 | market_local | Lorenzo Ruffino | 2026-12-07 12:36 | 107 min |
 | ML_sn83040592_18940526e1 | market_local | Lorenzo Ruffino | 2026-12-07 12:36 | 107 min |
@@ -182,6 +181,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn85049804_19211124e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 14:23 | 1 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn87076601_19211115e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 14:23 | 4 min |  | 4 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn82015485_19210526e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 14:23 | 3 min |  | 1 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_2010270500_19211124e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 14:23 | 3 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
@@ -206,7 +206,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn89075140_19211123e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 14:21 | 2 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn96076839_19210527e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 14:21 | 2 min |  | 4 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn87057928_19211124e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:21 | 1 min |  | 0 regions: nothing to read (feeder); lanes.py codex x5 |
-| ML_sn84029690_19211124e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:21 | 1 min |  | 0 regions: nothing to read (feeder); lanes.py codex x5 |
 
 ## Recently released (latest 10)
 
