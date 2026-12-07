@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:02:51.006989+00:00",
+ "generated": "2026-12-07T00:06:14.676443+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 2353874,
    "held": 0,
    "pilot": 0,
-   "claimed": 28,
+   "claimed": 27,
    "stale": 0,
-   "done": 51
+   "done": 52
   },
   "market_tables": {
    "ready": 10,
@@ -74,7 +74,7 @@
   "issues_skipped": 0,
   "issues_total": 2353952,
   "issues_quarterly": 0,
-  "issues_done": 50,
+  "issues_done": 51,
   "issues_with_local": 20,
   "price_rows": 921,
   "papers_total": 3173,
@@ -135,7 +135,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -246,7 +246,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -326,7 +326,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -357,7 +357,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -365,13 +365,13 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 45,
+   "done": 46,
    "items": 25156,
-   "last": "2026-12-06T23:58:38.557888+00:00",
-   "open": 16,
+   "last": "2026-12-07T00:06:10.345521+00:00",
+   "open": 15,
    "by_type": {
     "market_local": {
-     "tasks": 27,
+     "tasks": 28,
      "items": 645
     },
     "dun_refbook_pages": {
@@ -383,17 +383,17 @@
      "items": 399
     }
    },
-   "done_24h": 43,
-   "done_7d": 45,
+   "done_24h": 44,
+   "done_7d": 46,
    "first": "2026-12-05T21:42:58.801741+00:00",
    "limits": {
-    "at": "2026-12-06T23:58:40.775645+00:00",
+    "at": "2026-12-07T00:06:12.687059+00:00",
     "five_hour": {
-     "used_pct": 1.0,
+     "used_pct": 17.0,
      "resets_at": "2026-12-07T04:50:00+00:00"
     },
     "seven_day": {
-     "used_pct": 52.0,
+     "used_pct": 55.0,
      "resets_at": "2026-12-08T19:00:00+00:00"
     }
    }
@@ -441,7 +441,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 1,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -587,7 +587,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 30,
+    "issues_complete": 28,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1036,13 +1036,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn85038121_18700421e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T23:55:30.082088+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn87058333_18700825e1",
    "type": "market_local",
    "who": "Ame",
@@ -1268,6 +1261,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn85038121_18700421e1",
+   "type": "market_local",
+   "who": "Ame",
+   "claimed_at": "2026-12-06T23:55:30.082088+00:00",
+   "done_at": "2026-12-07T00:06:10.345521+00:00",
+   "items": 0,
+   "tokens": 14661,
+   "usage": "53% \u2192 55%",
+   "notes": "model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; Allemong & Co. grocer ad, no prices; no market; usage 53%->55% (batch of 16 read issues)"
+  },
   {
    "task_id": "ML_sn87075001_18701230e1",
    "type": "market_local",
@@ -1806,17 +1810,6 @@
    "tokens": 19151,
    "usage": "49% \u2192 49%",
    "notes": "3 regions p1-2: retail/coal ads, tax valuation schedule, Poor Farm accounts; no market report; model: Opus 5.5 (claude-opus-5-5), scan-worker; budget: 3 tasks this session; batch of 3 run in parallel, usage 49%->49% for whole batch"
-  },
-  {
-   "task_id": "ML_sn84027183_18700113e1",
-   "type": "market_local",
-   "who": "Ame",
-   "claimed_at": "2026-12-06T22:41:18.385715+00:00",
-   "done_at": "2026-12-06T22:46:39.294951+00:00",
-   "items": 0,
-   "tokens": 17228,
-   "usage": "49% \u2192 49%",
-   "notes": "2 regions p2, both store ads, no market report; model: Opus 5.5 (claude-opus-5-5), scan-worker; budget: 3 tasks this session; batch of 3 run in parallel, usage 49%->49% for whole batch"
   }
  ],
  "released": [
