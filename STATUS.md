@@ -110,11 +110,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83035174_18700420e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:36 | 3.7 h |
 | ML_sn84027398_18700224e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:36 | 3.7 h |
 | ML_sn83035216_18700219e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:36 | 3.7 h |
-| ML_sn84027239_18700420e1 | market_local | Krutarth | 2026-12-07 14:35 | 3.7 h |
-| ML_sn82016419_18700415e1 | market_local | Krutarth | 2026-12-07 14:35 | 3.7 h |
-| ML_sn85038180_18700317e1 | market_local | Krutarth | 2026-12-07 14:35 | 3.7 h |
-| ML_sn96077142_19221108e1_R | market_local | Krutarth | 2026-12-07 14:35 | 3.7 h |
-| ML_sn84038306_19211130e1_R | market_local | Krutarth | 2026-12-07 14:35 | 3.7 h |
+| ML_sn84027239_18700420e1 | market_local | Krutarth | 2026-12-07 14:35 | 3.8 h |
+| ML_sn82016419_18700415e1 | market_local | Krutarth | 2026-12-07 14:35 | 3.8 h |
+| ML_sn85038180_18700317e1 | market_local | Krutarth | 2026-12-07 14:35 | 3.8 h |
+| ML_sn96077142_19221108e1_R | market_local | Krutarth | 2026-12-07 14:35 | 3.8 h |
+| ML_sn84038306_19211130e1_R | market_local | Krutarth | 2026-12-07 14:35 | 3.8 h |
 | ML_sn98066406_19211124e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:22 | 4.0 h |
 | ML_sn87057934_19211124e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:22 | 4.0 h |
 | ML_sn87057928_19210526e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:22 | 4.0 h |
