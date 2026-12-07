@@ -27,6 +27,7 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 | `output/market_local/prices.csv.gz` | 1.3M | `626a50cd1a79fbbe` | All market_local local price rows (first readings and Claude check re-reads; 6,370 results on `queue-state` at 2026-12-07 22:53 UTC) with product, attributes, unit, dollars, price checks and side. `scripts/markets/commodities.py flatten` | claude/commodity-lookup |
 | `data/ref/ca_title_coord_fixes.csv` | 2K | n/a | Corrected coordinates for 8 Chronicling America titles whose LoC lat/lon were 172-691 km off; from kelvins/US-Cities-Database (GitHub, MIT), county checked; see `notes/market_local_coverage.md` | claude/commodity-lookup |
 | `output/market_local/towns_by_decade.png` | <1 MB | n/a | Map: towns printing local markets by decade, five states, from queue-state results 2026-12-07 | claude/commodity-lookup |
+| `data/markets/fullcheck_plan.csv` | ~600K | n/a (regenerated, seed 20261207) | Full-issue check plan: one run of 15 consecutive issues per market_local paper (269 papers in KS NE IA OH MI; 3,805 issues, 26,112 pages), every page to be read from images with no OCR shortcut. `scripts/markets/fullcheck.py plan` from the queue index | claude/commodity-lookup |
 | `data/dun/rating_reader.npz` (branch `claude/dun-rating-reader`) | 3.8 MB | numpy weights of the experimental Dun rating reader (small CNN), trained 2026-12-06 on the strips above; `scripts/dun/rating_train.py fit` | claude/dun-rating-reader |
 
 ## Stored on Hugging Face
