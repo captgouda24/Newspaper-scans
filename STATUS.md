@@ -25,7 +25,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 0 | 10 | 255 | 13 min ago |  | 5% | 2026-12-12 09:58 | 13 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 14 | 41 | 984 | 18 min ago | 9% | 15% | 2026-12-09 17:00 | 18 min ago |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 46 min ago |  |  |  |  |
-| Solo Test (Claude) |  |  | 0 | 1 | 0 | 67 min ago |  | 86% | 2026-12-11 14:00 | 67 min ago |
+| Solo Test (Claude) |  |  | 0 | 1 | 0 | 68 min ago |  | 86% | 2026-12-11 14:00 | 68 min ago |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 91 min ago | 18% | 18% | 2026-12-11 16:00 | 91 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 4.5 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 4.6 h ago | 35% | 85% | 2026-12-07 11:00 | 4.6 h ago |
@@ -47,7 +47,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot I |  |  | 0 | 1 | 25 | 31.4 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 31.5 h ago |  |  |  |  |
 | Claude pilot F |  |  | 0 | 2 | 50 | 31.6 h ago |  |  |  |  |
-| Claude pilot D |  |  | 0 | 2 | 50 | 31.6 h ago |  |  |  |  |
+| Claude pilot D |  |  | 0 | 2 | 50 | 31.7 h ago |  |  |  |  |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 32.0 h ago |  |  |  |  |
 | Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 32.3 h ago |  |  |  |  |
 
@@ -55,15 +55,15 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn95073194_18791126e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:40 | 1 min |
-| ML_sn85033637_18790930e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:40 | 1 min |
-| ML_sn87076843_18790829e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:40 | 1 min |
-| ML_sn85033781_18790829e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:40 | 1 min |
-| ML_sn82016419_18790829e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:40 | 1 min |
-| ML_sn85033611_18790702e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:40 | 1 min |
-| ML_sn88078580_18781227e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:40 | 1 min |
-| ML_sn85025948_18781226e1_R | market_local | AJAYDAS DEVADAS | 2026-12-07 01:40 | 1 min |
-| ML_sn96076998_18790528e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:40 | 1 min |
+| ML_sn95073194_18791126e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:40 | 2 min |
+| ML_sn85033637_18790930e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:40 | 2 min |
+| ML_sn87076843_18790829e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:40 | 2 min |
+| ML_sn85033781_18790829e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:40 | 2 min |
+| ML_sn82016419_18790829e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:40 | 2 min |
+| ML_sn85033611_18790702e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:40 | 2 min |
+| ML_sn88078580_18781227e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:40 | 2 min |
+| ML_sn85025948_18781226e1_R | market_local | AJAYDAS DEVADAS | 2026-12-07 01:40 | 2 min |
+| ML_sn84028194_18781228e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:40 | 2 min |
 | ML_sn85026421_18781226e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:37 | 4 min |
 | ML_sn85033781_18781227e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:37 | 4 min |
 | ML_sn82016419_18781227e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:37 | 4 min |
@@ -121,7 +121,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83035216_18711230e1 | market_local | Alexander | 2026-12-07 01:07 | 34 min |
 | ML_sn83025161_18711229e1 | market_local | Alexander | 2026-12-07 01:07 | 34 min |
 | ML_sn87058333_18711228e1_R | market_local | Alexander | 2026-12-07 01:07 | 34 min |
-| ML_sn84027691_18711130e1 | market_local | Alexander | 2026-12-07 01:05 | 36 min |
+| ML_sn84027691_18711130e1 | market_local | Alexander | 2026-12-07 01:05 | 37 min |
 | ML_sn84027670_18711130e1 | market_local | Ame | 2026-12-07 00:50 | 51 min |
 | ML_sn84027329_18711130e1 | market_local | Ame | 2026-12-07 00:50 | 51 min |
 | ML_sn85038115_18711128e1 | market_local | Ame | 2026-12-07 00:50 | 51 min |
@@ -177,7 +177,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
-| 2026-12-07 01:41 | ML_sn84028194_18781228e1 | AJAYDAS DEVADAS | feeder stopped before reading |
+| 2026-12-07 01:41 | ML_sn96076998_18790528e1 | AJAYDAS DEVADAS | feeder stopped before reading |
 | 2026-12-07 01:41 | ML_sn85038158_18790828e1 | AJAYDAS DEVADAS | feeder stopped before reading |
 | 2026-12-07 01:41 | ML_sn85038088_18790828e1 | AJAYDAS DEVADAS | feeder stopped before reading |
 | 2026-12-07 01:41 | ML_sn84028271_18790828e1 | AJAYDAS DEVADAS | feeder stopped before reading |
