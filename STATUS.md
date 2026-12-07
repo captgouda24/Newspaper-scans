@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-07 01:16 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-07 01:17 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -10,7 +10,7 @@ Generated 2026-12-07 01:16 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046174 | 0 | 0 | 54 | 0 | 150 |
+| market_local | 2046175 | 0 | 0 | 53 | 0 | 150 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -21,7 +21,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 18 | 32 | 708 | 1 min ago | 7% | 14% | 2026-12-09 17:00 | 1 min ago |
 | AJAYDAS DEVADAS | 2026-12-07 01:13 |  | 15 | 5 | 114 | 1 min ago | 16% | 16% | 2026-12-10 01:00 | 1 min ago |
-| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 6 | 21 | 4954 | 1 min ago |  | 86% | 2026-12-11 14:00 | 103 min ago |
+| Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 5 | 21 | 4954 | 1 min ago |  | 86% | 2026-12-11 14:00 | 103 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 4 | 6 | 128 | 5 min ago |  |  |  |  |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 21 min ago |  |  |  |  |
 | Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 11 | 90 | 25821 | 23 min ago | 41% | 58% | 2026-12-08 19:00 | 23 min ago |
@@ -70,7 +70,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038229_18721129e1 | market_local | Claude (owner session) | 2026-12-07 01:15 | 1 min |
 | ML_sn87058333_18721128e1 | market_local | Claude (owner session) | 2026-12-07 01:15 | 1 min |
 | ML_sn85038222_18721121e1 | market_local | Claude (owner session) | 2026-12-07 01:15 | 1 min |
-| ML_sn84027670_18720530e1 | market_local | Claude (owner session) | 2026-12-07 01:15 | 1 min |
 | ML_sn84027186_18730530e1 | market_local | Alexander | 2026-12-07 01:15 | 1 min |
 | ML_sn92056106_18721128e1 | market_local | Alexander | 2026-12-07 01:15 | 1 min |
 | ML_sn84028821_18721128e1 | market_local | Alexander | 2026-12-07 01:15 | 1 min |
@@ -88,7 +87,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038115_18720528e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:14 | 3 min |
 | ML_sn85038222_18711230e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:14 | 3 min |
 | ML_sn82015486_18711228e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:14 | 3 min |
-| ML_sn83035083_18720530e1 | market_local | Alexander | 2026-12-07 01:08 | 8 min |
+| ML_sn83035083_18720530e1 | market_local | Alexander | 2026-12-07 01:08 | 9 min |
 | ML_sn85034457_18711228e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:07 | 10 min |
 | ML_sn84028385_18711227e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:07 | 10 min |
 | ML_sn84028193_18711125e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 01:07 | 10 min |
@@ -154,6 +153,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 01:17 | ML_sn84027670_18720530e1 | Claude (owner session) | lanes test: feeder crashed before reading |
 | 2026-12-07 01:16 | ML_sn84027101_18730623e1 | Claude (owner session) | lanes test: feeder crashed before reading |
 | 2026-12-07 01:16 | ML_sn87075167_18730827e1 | Claude (owner session) | lanes test: feeder crashed before reading |
 | 2026-12-07 01:16 | ML_sn84027398_18730828e1 | Claude (owner session) | lanes test: feeder crashed before reading |
@@ -163,4 +163,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 01:13 | ML_sn84028821_18711228e1 | AJAYDAS DEVADAS | claimed by hand by mistake; switching to feeder |
 | 2026-12-07 01:13 | ML_sn84028193_18711230e1 | AJAYDAS DEVADAS | claimed by hand by mistake; switching to feeder |
 | 2026-12-07 01:13 | ML_sn84027101_18711129e1_R | AJAYDAS DEVADAS | claimed by hand by mistake; switching to feeder |
-| 2026-12-07 00:34 | ML_sn82016419_18700715e1 | Solo Test (Claude) | solo session stopped before reading |
