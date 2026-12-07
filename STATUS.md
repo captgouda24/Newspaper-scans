@@ -10,7 +10,7 @@ Generated 2026-12-07 21:45 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 283302 | 0 | 0 | 180 | 0 | 5711 |
+| market_local | 283303 | 0 | 0 | 179 | 0 | 5711 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -21,7 +21,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 35 | 3276 | 44921 | 1 min ago |  | 16% | 2026-12-14 02:01 | 1 min ago |
 | Lea | 2026-12-07 21:41 |  | 10 | 355 | 2875 | 2 min ago | 5% | 21% | 2026-12-12 05:00 | 8 min ago |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 11 | 607 | 9457 | 7 min ago | 46% | 51% | 2026-12-09 17:00 | 7 min ago |
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 10 | 607 | 9457 | 7 min ago | 46% | 51% | 2026-12-09 17:00 | 7 min ago |
 | Nathan Nguyen | 2026-12-07 21:34 |  | 0 | 300 | 5662 | 55 min ago | 4% | 31% | 2026-12-09 18:00 | 55 min ago |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 7 | 29 | 819 | 67 min ago |  |  |  | 67 min ago |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:18 |  | 0 | 31 | 684 | 68 min ago |  |  |  |  |
@@ -163,7 +163,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85026241_18740219e1 | market_local | Alexander | 2026-12-07 19:34 | 2.2 h |
 | ML_sn85026034_18740123e1 | market_local | Alexander | 2026-12-07 19:34 | 2.2 h |
 | ML_sn87076843_18740116e1 | market_local | Alexander | 2026-12-07 19:34 | 2.2 h |
-| ML_sn85038222_18740115e1 | market_local | Alexander | 2026-12-07 19:34 | 2.2 h |
 | ML_sn85034457_18731127e1 | market_local | Alexander | 2026-12-07 19:34 | 2.2 h |
 | ML_sn84038485_18731113e1 | market_local | Alexander | 2026-12-07 19:34 | 2.2 h |
 | ML_sn84027691_18731023e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 2.9 h |
@@ -288,6 +287,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 21:45 | ML_sn85038222_18740115e1 | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
 | 2026-12-07 21:45 | ML_sn84027186_18740123e1 | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
 | 2026-12-07 21:45 | ML_sn84020109_18750415e1_R | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
 | 2026-12-07 21:45 | ML_sn84027329_18750520e1_R | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
@@ -297,4 +297,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 21:44 | ML_sn84038485_18750325e1_R | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
 | 2026-12-07 21:44 | ML_sn85038180_18731113e1 | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
 | 2026-12-07 21:44 | ML_sn85026241_18750128e1_R | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
-| 2026-12-07 21:35 | ML_sn86061215_19150826e1_R | Lea | reader hit the 5-hour usage limit mid-issue; unread |
