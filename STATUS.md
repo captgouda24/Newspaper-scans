@@ -10,7 +10,7 @@ Generated 2026-12-07 14:36 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 286025 | 0 | 0 | 116 | 0 | 2628 |
+| market_local | 286020 | 0 | 0 | 121 | 0 | 2628 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -20,8 +20,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 24 | 1217 | 7894 | 0 min ago |  | 7% | 2026-12-14 02:01 | 0 min ago |
+| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 393 | 3050 | 0 min ago |  | 19% | 2026-12-12 09:58 | 0 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 15 | 213 | 2423 | 0 min ago | 67% | 39% | 2026-12-09 17:00 | 0 min ago |
-| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 12 | 393 | 3050 | 0 min ago |  | 19% | 2026-12-12 09:58 | 0 min ago |
 | Krutarth | 2026-12-07 07:53 |  | 10 | 3 | 328 | 1 min ago |  |  |  |  |
 | Lea | 2026-12-07 08:16 |  | 12 | 344 | 2875 | 37 min ago | 5% | 1% | 2026-12-12 05:00 | 11.5 h ago |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 40 | 100 | 13256 | 102 min ago | 3% | 85% | 2026-12-07 11:00 | 8.2 h ago |
@@ -59,6 +59,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| ML_sn83035174_18700420e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:36 | 0 min |
+| ML_sn87076794_18700318e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:36 | 0 min |
+| ML_sn84027398_18700224e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:36 | 0 min |
+| ML_sn83035216_18700219e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:36 | 0 min |
+| ML_sn85038238_18700218e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:36 | 0 min |
 | ML_sn84027239_18700420e1 | market_local | Krutarth | 2026-12-07 14:35 | 1 min |
 | ML_sn85038115_18700419e1 | market_local | Krutarth | 2026-12-07 14:35 | 1 min |
 | ML_sn82016419_18700415e1 | market_local | Krutarth | 2026-12-07 14:35 | 1 min |
