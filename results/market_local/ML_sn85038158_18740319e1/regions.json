@@ -1,0 +1,57 @@
+{
+ "issue": "ML_sn85038158_18740319e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 7
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.549,
+     0.409,
+     0.671,
+     0.825
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nBeeves 10 (9 121\nHoos Dressed Western 6 75 (9 7 00\nCotton . 16 O\nFlock 8npe-fin Western 5 60 S 6 85\nWheat No. 3 Chicago 1 61 1 55\nIowa an",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
