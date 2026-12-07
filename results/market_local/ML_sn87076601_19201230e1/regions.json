@@ -1,0 +1,86 @@
+{
+ "issue": "ML_sn87076601_19201230e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 11
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076601_19201230_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.582,
+    0.321,
+    0.73,
+    0.48
+   ],
+   "ocr_hint": "four years the live stock business\nshould not be harassed unduly by\nlegal restrictions. They asked that a\nsecretary of agriculture be selected\nin harmony with t",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "box": [
+     0.45,
+     0.106,
+     0.991,
+     0.987
+    ],
+    "ocr_hint": "Wheat\u2014Mch ProWheat\u2014Mch 1.66 01.66 %: May,\n1.61* @1.61%. . ,\nCorn\u2014Dec. 73 072%: May 75%\n49% @49 * : July 48%.\nOats\u2014Dec. 471047%: May.\n49* 049*; July $8%.\nLard-Ja",
+    "distant_cities": [
+     "chicago",
+     "new york",
+     "toledo"
+    ]
+   }
+  ]
+ }
+}
