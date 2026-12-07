@@ -10,7 +10,7 @@ Generated 2026-12-07 04:21 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 287854 | 0 | 0 | 88 | 0 | 521 |
+| market_local | 287858 | 0 | 0 | 84 | 0 | 521 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,11 +19,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 27 | 60 | 1065 | 0 min ago | 21% | 16% | 2026-12-09 17:00 | 0 min ago |
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 23 | 60 | 1065 | 0 min ago | 21% | 16% | 2026-12-09 17:00 | 0 min ago |
 | Lea | 2026-12-07 04:08 |  | 10 | 13 | 111 | 10 min ago | 5% | 1% | 2026-12-12 05:00 | 75 min ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 10 | 26 | 123 | 12 min ago |  | 1% | 2026-12-14 02:01 | 12 min ago |
-| Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 39 min ago | 66% | 61% | 2026-12-08 19:00 | 38 min ago |
-| Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 48 min ago |  | 88% | 2026-12-11 14:00 | 2.6 h ago |
+| Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 39 min ago | 66% | 61% | 2026-12-08 19:00 | 39 min ago |
+| Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 48 min ago |  | 88% | 2026-12-11 14:00 | 2.7 h ago |
 | Claude (owner session, compact test) |  |  | 3 | 14 | 119 | 108 min ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 38 | 32 | 255 | 120 min ago |  | 6% | 2026-12-12 09:58 | 120 min ago |
 | AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 2.6 h ago | 77% | 24% | 2026-12-10 01:00 | 2.6 h ago |
@@ -35,7 +35,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Nathan Nguyen | 2026-12-07 01:34 |  | 0 | 100 | 4631 | 9.2 h ago | 81% | 24% | 2026-12-09 18:00 | 9.2 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 19.9 h ago |  | 99% | 2026-12-09 20:00 | 19.9 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 21.3 h ago |  |  |  |  |
-| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 21.7 h ago |  |  |  |  |
+| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 21.8 h ago |  |  |  |  |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 21.9 h ago |  |  |  |  |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 23.6 h ago |  |  |  |  |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 24.2 h ago |  |  |  |  |
@@ -89,13 +89,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn82015485_18851226e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:08 | 13 min |
 | ML_sn82015080_18861124e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:08 | 13 min |
 | ML_sn84024501_18861124e1 | market_local | Alexander | 2026-12-07 03:53 | 28 min |
-| ML_sn84029838_18851231e1 | market_local | Alexander | 2026-12-07 03:53 | 28 min |
 | ML_sn85033549_18851230e1_R | market_local | Alexander | 2026-12-07 03:53 | 28 min |
 | ML_sn85038238_18730327e1 | market_local | Alexander | 2026-12-07 03:53 | 28 min |
-| ML_sn85030221_18861125e1 | market_local | Alexander | 2026-12-07 03:53 | 28 min |
-| ML_sn85029677_18830830e1 | market_local | Alexander | 2026-12-07 03:53 | 28 min |
 | ML_sn84038485_18780530e1 | market_local | Alexander | 2026-12-07 03:53 | 28 min |
-| ML_sn83045789_18860813e1 | market_local | Alexander | 2026-12-07 03:53 | 28 min |
 | ML_sn85032575_18850529e1 | market_local | Claude (owner session, compact test) | 2026-12-07 02:29 | 112 min |
 | ML_sn83045789_18841231e1 | market_local | Claude (owner session, compact test) | 2026-12-07 02:29 | 112 min |
 | ML_sn94056414_18840828e1 | market_local | Claude (owner session, compact test) | 2026-12-07 02:29 | 112 min |
@@ -191,13 +187,13 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 04:21 | ML_sn84029838_18851231e1 | Alexander | not read: pages without OCR need overviews and loc.gov returns 503; release for a later run |
+| 2026-12-07 04:21 | ML_sn85030221_18861125e1 | Alexander | not read: pages without OCR need overviews and loc.gov returns 503; release for a later run |
+| 2026-12-07 04:21 | ML_sn85029677_18830830e1 | Alexander | not read: pages without OCR need overviews and loc.gov returns 503; release for a later run |
+| 2026-12-07 04:21 | ML_sn83045789_18860813e1 | Alexander | not read: pages without OCR need overviews and loc.gov returns 503; release for a later run |
 | 2026-12-07 04:18 | ML_sn85038222_18721121e1 | Ame | unread: loc.gov returned 429/503 to this machine for 35+ min, pre-location never finished |
 | 2026-12-07 04:18 | ML_sn85026455_18770327e1 | Ame | unread: loc.gov returned 429/503 to this machine for 35+ min, pre-location never finished |
 | 2026-12-07 04:18 | ML_sn84029385_18861125e1 | Ame | unread: loc.gov returned 429/503 to this machine for 35+ min, pre-location never finished |
 | 2026-12-07 04:18 | ML_sn84029838_18770506e1 | Ame | unread: loc.gov returned 429/503 to this machine for 35+ min, pre-location never finished |
 | 2026-12-07 04:18 | ML_sn84027186_18700415e1 | Ame | unread: loc.gov returned 429/503 to this machine for 35+ min, pre-location never finished |
 | 2026-12-07 04:18 | ML_sn85038115_18790826e1 | Ame | unread: loc.gov returned 429/503 to this machine for 35+ min, pre-location never finished |
-| 2026-12-07 04:18 | ML_sn83025167_18790829e1 | Ame | unread: loc.gov returned 429/503 to this machine for 35+ min, pre-location never finished |
-| 2026-12-07 04:18 | ML_2010270509_18860826e1 | Ame | unread: loc.gov returned 429/503 to this machine for 35+ min, pre-location never finished |
-| 2026-12-07 04:18 | ML_sn85025948_18861125e1 | Ame | unread: loc.gov returned 429/503 to this machine for 35+ min, pre-location never finished |
-| 2026-12-07 04:18 | ML_sn85033781_18851231e1 | Ame | unread: loc.gov returned 429/503 to this machine for 35+ min, pre-location never finished |

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T04:21:48.302227+00:00",
+ "generated": "2026-12-07T04:21:54.739687+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 287854,
+   "ready": 287858,
    "held": 0,
    "pilot": 0,
-   "claimed": 88,
+   "claimed": 84,
    "stale": 0,
    "done": 521
   },
@@ -84,15 +84,15 @@
   "papers_with_local": 66
  },
  "activity": {
-  "generated": "2026-12-07T04:21:49.381082+00:00",
+  "generated": "2026-12-07T04:21:55.659624+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Alexander",
     "status": "working",
-    "open": 27,
+    "open": 23,
     "open_by_type": {
-     "market_local": 27
+     "market_local": 23
     },
     "oldest_claim": "2026-12-07T01:08:29.912502+00:00",
     "last": "2026-12-07T04:21:47.547544+00:00",
@@ -545,24 +545,6 @@
    }
   ],
   "types": {
-   "ads_page": {
-    "done_1h": 0,
-    "done_24h": 58,
-    "done_7d": 111,
-    "hours_7d": 21.05,
-    "people_7d": 9,
-    "items_7d": 8322,
-    "tokens_7d": 35551985,
-    "week_pct": 0.0,
-    "week_pct_tasks": 1,
-    "per_person_hour": 5.3,
-    "left": 9218375,
-    "left_note": "",
-    "person_hours_left": 1748169,
-    "week_pct_per_task": null,
-    "weekly_allowances_left": null,
-    "tokens_per_task": 320288
-   },
    "dun_refbook_pages": {
     "done_1h": 0,
     "done_24h": 14,
@@ -598,6 +580,24 @@
     "week_pct_per_task": 0.103,
     "weekly_allowances_left": 214.6,
     "tokens_per_task": 13513
+   },
+   "ads_page": {
+    "done_1h": 0,
+    "done_24h": 58,
+    "done_7d": 111,
+    "hours_7d": 21.05,
+    "people_7d": 9,
+    "items_7d": 8322,
+    "tokens_7d": 35551985,
+    "week_pct": 0.0,
+    "week_pct_tasks": 1,
+    "per_person_hour": 5.3,
+    "left": 9218375,
+    "left_note": "",
+    "person_hours_left": 1748169,
+    "week_pct_per_task": null,
+    "weekly_allowances_left": null,
+    "tokens_per_task": 320288
    },
    "map_edges": {
     "done_1h": 0,
@@ -906,7 +906,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -986,7 +986,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1050,7 +1050,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 3,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1134,7 +1134,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1330,7 +1330,7 @@
    "done": 60,
    "items": 1065,
    "last": "2026-12-07T04:21:47.547544+00:00",
-   "open": 27,
+   "open": 23,
    "by_type": {
     "market_local": {
      "tasks": 60,
@@ -1362,7 +1362,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 27,
+    "issues_complete": 26,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1397,7 +1397,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 90,
+    "issues_complete": 91,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -2347,13 +2347,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn83045789_18860813e1",
-   "type": "market_local",
-   "who": "Alexander",
-   "claimed_at": "2026-12-07T03:53:38.479184+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84038485_18780530e1",
    "type": "market_local",
    "who": "Alexander",
@@ -2403,20 +2396,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn85029677_18830830e1",
-   "type": "market_local",
-   "who": "Alexander",
-   "claimed_at": "2026-12-07T03:53:38.486976+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85030221_18861125e1",
-   "type": "market_local",
-   "who": "Alexander",
-   "claimed_at": "2026-12-07T03:53:38.488855+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn96076998_18791119e1",
    "type": "market_local",
    "who": "Santiago (GPT-6.1 sol medium)",
@@ -2449,13 +2428,6 @@
    "type": "ads_page",
    "who": "Jack Whitcomb",
    "claimed_at": "2026-12-06T04:40:21.350299+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84029838_18851231e1",
-   "type": "market_local",
-   "who": "Alexander",
-   "claimed_at": "2026-12-07T03:53:38.509323+00:00",
    "stale": false
   },
   {
@@ -3125,6 +3097,30 @@
  ],
  "released": [
   {
+   "at": "2026-12-07T04:21:53.989957+00:00",
+   "task_id": "ML_sn84029838_18851231e1",
+   "who": "Alexander",
+   "why": "not read: pages without OCR need overviews and loc.gov returns 503; release for a later run"
+  },
+  {
+   "at": "2026-12-07T04:21:53.986157+00:00",
+   "task_id": "ML_sn85030221_18861125e1",
+   "who": "Alexander",
+   "why": "not read: pages without OCR need overviews and loc.gov returns 503; release for a later run"
+  },
+  {
+   "at": "2026-12-07T04:21:53.985622+00:00",
+   "task_id": "ML_sn85029677_18830830e1",
+   "who": "Alexander",
+   "why": "not read: pages without OCR need overviews and loc.gov returns 503; release for a later run"
+  },
+  {
+   "at": "2026-12-07T04:21:53.984992+00:00",
+   "task_id": "ML_sn83045789_18860813e1",
+   "who": "Alexander",
+   "why": "not read: pages without OCR need overviews and loc.gov returns 503; release for a later run"
+  },
+  {
    "at": "2026-12-07T04:18:38.177945+00:00",
    "task_id": "ML_sn85038222_18721121e1",
    "who": "Ame",
@@ -3157,30 +3153,6 @@
   {
    "at": "2026-12-07T04:18:38.177041+00:00",
    "task_id": "ML_sn85038115_18790826e1",
-   "who": "Ame",
-   "why": "unread: loc.gov returned 429/503 to this machine for 35+ min, pre-location never finished"
-  },
-  {
-   "at": "2026-12-07T04:18:38.176856+00:00",
-   "task_id": "ML_sn83025167_18790829e1",
-   "who": "Ame",
-   "why": "unread: loc.gov returned 429/503 to this machine for 35+ min, pre-location never finished"
-  },
-  {
-   "at": "2026-12-07T04:18:38.176671+00:00",
-   "task_id": "ML_2010270509_18860826e1",
-   "who": "Ame",
-   "why": "unread: loc.gov returned 429/503 to this machine for 35+ min, pre-location never finished"
-  },
-  {
-   "at": "2026-12-07T04:18:38.176435+00:00",
-   "task_id": "ML_sn85025948_18861125e1",
-   "who": "Ame",
-   "why": "unread: loc.gov returned 429/503 to this machine for 35+ min, pre-location never finished"
-  },
-  {
-   "at": "2026-12-07T04:18:38.173408+00:00",
-   "task_id": "ML_sn85033781_18851231e1",
    "who": "Ame",
    "why": "unread: loc.gov returned 429/503 to this machine for 35+ min, pre-location never finished"
   }
