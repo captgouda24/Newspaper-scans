@@ -10,7 +10,7 @@ Generated 2026-12-07 00:07 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2353886 | 0 | 0 | 10 | 0 | 57 |
+| market_local | 2353886 | 0 | 0 | 9 | 0 | 58 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 10 | 51 | 25207 | 0 min ago | 17% | 55% | 2026-12-08 19:00 | 0 min ago |
+| Ame | 2026-12-06 23:05 | dun_refbook_pages: pass | 9 | 52 | 25231 | 0 min ago | 17% | 55% | 2026-12-08 19:00 | 0 min ago |
 | Tyler Brainard | 2026-12-07 00:07 |  | 0 | 12 | 381 | 5 min ago | 7% | 17% | 2026-12-11 16:00 | 5 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 34 min ago |  | 86% | 2026-12-11 14:00 | 34 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 2.9 h ago |  |  |  |  |
@@ -51,7 +51,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
 | ML_sn82015486_18701124e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
-| ML_sn84028490_18701021e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
 | ML_sn87075001_18700826e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
 | ML_sn83035595_18700826e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
 | ML_sn87058333_18700825e1 | market_local | Ame | 2026-12-06 23:55 | 12 min |
@@ -75,6 +74,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn84028490_18701021e1 | market_local | Ame | 2026-12-07 00:07 | 12 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local (Canton MARKETS); 6 distant; prints kept as-is: Volasses, Dr... |
 | ML_sn83035595_18701230e1 | market_local | Ame | 2026-12-07 00:07 | 12 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local (p3, no heading, taken as Delaware); usage 53%->55% (batch o... |
 | ML_sn84027183_18700830e1 | market_local | Ame | 2026-12-07 00:07 | 12 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 3 regions; 0 local; 8 distant (NY, Chicago, Cincinnati, St. Louis, Milwaukee, C... |
 | ML_sn82015486_18700113e1 | market_local | Ame | 2026-12-07 00:07 | 12 min | 53% → 55% | model Opus 5.5; budget: until queue empty/stop/usage low; 1 regions; MARKETS table: White Cloud local, St. Joseph recorded local (nearby;... |
@@ -99,7 +99,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027352_18700113e1 | market_local | Ame | 2026-12-06 23:54 | 48 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local; 2 distant; usage 49%->53% (batch of 17 read issues) |
 | ML_sn84024207_18700113e1 | market_local | Ame | 2026-12-06 23:53 | 47 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 4 regions; 1 local (Lancaster Markets); 3 distant; uncertain: wheat 95@1 ?0 (no... |
 | ML_sn83035174_18700413e1 | market_local | Ame | 2026-12-06 23:53 | 47 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 3 regions; 1 local (Ashland Prices Current, Stofer & Kagey); 4 distant; uncerta... |
-| ML_sn85038229_18700114e1 | market_local | Ame | 2026-12-06 23:53 | 47 min | 49% → 53% | model Opus 5.5; budget: until queue empty/stop/usage low; 2 regions; 1 local report; usage 49%->53% (batch of 17 read issues) |
 
 ## Recently released (latest 10)
 
