@@ -10,7 +10,7 @@ Generated 2026-12-07 14:16 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 286275 | 0 | 0 | 73 | 0 | 2387 |
+| market_local | 286265 | 0 | 0 | 83 | 0 | 2387 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -21,7 +21,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 1 | 1091 | 6864 | 0 min ago |  | 7% | 2026-12-14 02:01 | 0 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 9 | 351 | 2562 | 0 min ago |  | 19% | 2026-12-12 09:58 | 0 min ago |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 8 | 140 | 2032 | 1 min ago | 61% | 38% | 2026-12-09 17:00 | 1 min ago |
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 18 | 140 | 2032 | 0 min ago | 61% | 38% | 2026-12-09 17:00 | 1 min ago |
 | Lea | 2026-12-07 08:16 |  | 12 | 344 | 2875 | 17 min ago | 5% | 1% | 2026-12-12 05:00 | 11.2 h ago |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 40 | 100 | 13256 | 82 min ago | 3% | 85% | 2026-12-07 11:00 | 7.9 h ago |
 | Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 12:39 |  | 0 | 1 | 0 | 95 min ago |  |  |  |  |
@@ -59,6 +59,16 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| ML_sn96076642_19181225e1_R | market_local | Alexander | 2026-12-07 14:16 | 0 min |
+| ML_sn96076642_19180828e1_R | market_local | Alexander | 2026-12-07 14:16 | 0 min |
+| ML_sn89075140_19201229e1_R | market_local | Alexander | 2026-12-07 14:16 | 0 min |
+| ML_sn88078775_19200528e1_R | market_local | Alexander | 2026-12-07 14:16 | 0 min |
+| ML_sn88077067_19150827e1_R | market_local | Alexander | 2026-12-07 14:16 | 0 min |
+| ML_sn87058235_19160531e1_R | market_local | Alexander | 2026-12-07 14:16 | 0 min |
+| ML_sn87057928_19160525e1_R | market_local | Alexander | 2026-12-07 14:16 | 0 min |
+| ML_sn87057262_19201218e1_R | market_local | Alexander | 2026-12-07 14:16 | 0 min |
+| ML_sn87057262_19201130e1_R | market_local | Alexander | 2026-12-07 14:16 | 0 min |
+| ML_sn87057096_19200617e1_R | market_local | Alexander | 2026-12-07 14:16 | 0 min |
 | ML_sn84038306_19201229e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:14 | 2 min |
 | ML_sn85049554_19200830e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:14 | 2 min |
 | ML_sn84038095_19200526e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 14:14 | 2 min |
@@ -99,11 +109,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83040592_18940526e1 | market_local | Lorenzo Ruffino | 2026-12-07 12:36 | 100 min |
 | ML_sn82015080_18930830e1 | market_local | Lorenzo Ruffino | 2026-12-07 12:36 | 100 min |
 | ML_sn84038335_18991130e1_R | market_local | Lorenzo Ruffino | 2026-12-07 12:36 | 100 min |
-| ML_sn84027101_18991226e1 | market_local | Lea | 2026-12-07 12:34 | 102 min |
-| ML_2018270202_18991130e1 | market_local | Lea | 2026-12-07 12:34 | 102 min |
-| ML_sn85032048_18931125e1_R | market_local | Lea | 2026-12-07 12:34 | 102 min |
-| ML_sn85032047_18930629e1_R | market_local | Lea | 2026-12-07 12:34 | 102 min |
-| ML_sn82015080_18940530e1 | market_local | Lea | 2026-12-07 12:34 | 102 min |
+| ML_sn84027101_18991226e1 | market_local | Lea | 2026-12-07 12:34 | 103 min |
+| ML_2018270202_18991130e1 | market_local | Lea | 2026-12-07 12:34 | 103 min |
+| ML_sn85032048_18931125e1_R | market_local | Lea | 2026-12-07 12:34 | 103 min |
+| ML_sn85032047_18930629e1_R | market_local | Lea | 2026-12-07 12:34 | 103 min |
+| ML_sn82015080_18940530e1 | market_local | Lea | 2026-12-07 12:34 | 103 min |
 | ML_sn85029302_18901129e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 08:57 | 5.3 h |
 | ML_sn83040110_18920827e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 5.4 h |
 | ML_2019270500_18920826e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:52 | 5.4 h |
