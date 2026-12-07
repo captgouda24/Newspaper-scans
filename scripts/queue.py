@@ -220,8 +220,11 @@ def screen_blocked(tids):
             continue
         eras = era_status(src)
         sample = {_source_tid(r, 1, src) for r in _screen_rows(src)}
+        chk = check_ids()
         for t in mine:
             base = t.removesuffix("_R")
+            if t.endswith("_R") and base in chk:
+                continue    # a Claude re-read of a non-Claude reading is always read
             parts = base.split("_")
             if base in sample or len(parts) < 3:
                 continue
@@ -231,9 +234,16 @@ def screen_blocked(tids):
     return out
 
 
-def source_candidates(src, taken, done_ids, k):
+def check_ids():
+    """Issues read by a non-Claude model that a Claude session must read again (<id>_R) to check the model."""
+    d = WT / "checks"
+    return {p.name for p in d.iterdir()} if d.exists() else set()
+
+
+def source_candidates(src, taken, done_ids, k, checks=frozenset(), allow_r=True):
     """The first k tasks in the source's order that nobody has claimed or finished. A replicate (<id>_R, a second
-    reading for accuracy checks) is offered for every Nth finished task."""
+    reading for accuracy checks) is offered for every Nth finished task, and for every issue in checks/ (read by a
+    non-Claude model and picked for checking) to Claude sessions only (allow_r)."""
     out, n, every = [], int(src.get("pages_per_task", 2)), int(src.get("replicate_every", 0))
     eras = era_status(src) if src.get("screen") else None
     for r in _source_rows(src):
@@ -246,9 +256,8 @@ def source_candidates(src, taken, done_ids, k):
             cand = None
             if tid not in taken:
                 cand = tid
-            elif every and tid in done_ids \
-                    and int(__import__("hashlib").md5(tid.encode()).hexdigest(), 16) % every == 0 \
-                    and tid + "_R" not in taken:
+            elif allow_r and tid in done_ids and tid + "_R" not in taken and (tid in checks or (
+                    every and int(__import__("hashlib").md5(tid.encode()).hexdigest(), 16) % every == 0)):
                 cand = tid + "_R"
             if cand:
                 out.append((cand, r, list(range(first, min(first + step, npg + 1)))))
@@ -883,6 +892,9 @@ def done_last_24h(who):
 
 
 # ---------------------------------------------------------------- non-Claude models must pass the accuracy test first
+ON_TRIAL = {"market_local"}   # types a non-Claude model may work on before clearance (checked by Claude re-reads)
+CHECK_ALL_FIRST = 40          # every one of a model's first 40 read issues is re-read by Claude, then 1 in CHECK_EVERY
+CHECK_EVERY = 4
 CLAUDE_WORDS = ("claude", "opus", "sonnet", "fable", "haiku")
 OTHER_ENV = ("CODEX_SANDBOX", "CODEX_SANDBOX_NETWORK_DISABLED", "CODEX_HOME", "CODEX_THREAD_ID", "GEMINI_CLI",
              "GEMINI_API_KEY", "OPENAI_API_KEY")
@@ -938,6 +950,8 @@ def model_gate(who, ttype=None):
     cleared = [t.strip() for t in st.split(":", 1)[1].split(",")] if st.startswith("cleared") and ":" in st else []
     if ttype and any(ttype == c or ttype in c for c in cleared):
         return None
+    if ttype in ON_TRIAL and not st.startswith("not cleared"):
+        return None     # works on real tasks; Claude re-reads a share of them (checks/) and the owner compares
     if not ttype and cleared:
         return None
     t = ttype or "market_local"
@@ -992,19 +1006,23 @@ def claim_many(a, n):
                  and calibrated(a.who, t["type"])]
         blocked = screen_blocked([t["task_id"] for t in open_])
         open_ = [t for t in open_ if t["task_id"] not in blocked]
+        if non_claude(a.who):
+            open_ = [t for t in open_ if not t["task_id"].endswith("_R")]
         taken = {p.stem for d in ("claims", "done") for p in (WT / d).glob("*.json")} | {t["task_id"] for t in tasks}
         done_ids = {p.stem for p in (WT / "done").glob("*.json")}
+        nc, chk = non_claude(a.who), check_ids()
         cands = []
         for name, src in load_sources():
             if src.get("status", "ready") == "ready" and (not a.type or src["type"] == a.type) and calibrated(a.who, src["type"]):
-                cands += [(name, src, c) for c in source_candidates(src, taken, done_ids, n + 20)]
+                cands += [(name, src, c) for c in source_candidates(src, taken, done_ids, n + 20, chk, not nc)]
         pool = [((int(t.get("priority") or 9), 0, t["task_id"], 0), t, None) for t in open_]
         pool += [((int(src.get("priority", 5)), 1, "", i), None, (name, src, c)) for i, (name, src, c) in enumerate(cands)]
         if not pool:
             return []
         pool.sort(key=lambda x: x[0])
-        window = pool[:n + 20]
-        pick = sorted(random.sample(window, min(n, len(window))), key=lambda x: x[0])  # spread simultaneous claimers
+        first = [x for x in pool if x[0][0] <= -2][:n]       # Claude re-reads of non-Claude readings go first
+        window = [x for x in pool if x[0][0] > -2][:n + 20]
+        pick = sorted(first + random.sample(window, min(n - len(first), len(window))), key=lambda x: x[0])  # spread simultaneous claimers
         (WT / "claims").mkdir(exist_ok=True)
         recs = []
         for _, t, cand in pick:
@@ -1036,14 +1054,17 @@ def claim_one(a, quiet_empty=False):
         if not a.pilot:
             sb = screen_blocked([t["task_id"] for t in open_])
             open_ = [t for t in open_ if t["task_id"] not in sb]
+            if non_claude(a.who):
+                open_ = [t for t in open_ if not t["task_id"].endswith("_R")]
         cands = []  # (name, src, cand) from task sources, in source order
         if not a.pilot:
             taken = {p.stem for d in ("claims", "done") for p in (WT / d).glob("*.json")} | {t["task_id"] for t in tasks}
             done_ids = {p.stem for p in (WT / "done").glob("*.json")}
+            nc, chk = non_claude(a.who), check_ids()
             for name, src in load_sources():
                 if src.get("status", "ready") == "ready" and (not a.type or src["type"] == a.type) \
                         and calibrated(a.who, src["type"]):
-                    cands += [(name, src, c) for c in source_candidates(src, taken, done_ids, 20)]
+                    cands += [(name, src, c) for c in source_candidates(src, taken, done_ids, 20, chk, not nc)]
         if not a.pilot:
             blocked = sorted({t["type"] for t in open_ if not calibrated(a.who, t["type"])})
             open_ = [t for t in open_ if t["type"] not in blocked]
@@ -1062,7 +1083,8 @@ def claim_one(a, quiet_empty=False):
         pool = [((int(t.get("priority") or 9), 0, t["task_id"], 0), t, None) for t in open_]
         pool += [((int(src.get("priority", 5)), 1, "", i), None, (name, src, c)) for i, (name, src, c) in enumerate(cands)]
         pool.sort(key=lambda x: x[0])
-        _, t, cand = random.choice(pool[:20])  # spread simultaneous claimers over different tasks
+        top = [x for x in pool if x[0][0] <= -2]
+        _, t, cand = top[0] if top else random.choice(pool[:20])  # spread simultaneous claimers over different tasks
         if cand:
             t = materialize(*cand)
         tid = t["task_id"]
@@ -1114,16 +1136,32 @@ def cmd_done(a):
            "session": session_id(), "main_commit": main_commit(), "items": a.items, "tokens": a.tokens, "notes": a.notes, "limits": limits_probe()}
     (WT / "done").mkdir(exist_ok=True)
     (WT / "done" / f"{a.id}.json").write_text(json.dumps(rec, indent=1))
+    if c["type"] in ON_TRIAL and non_claude(a.who) and not a.id.endswith("_R"):
+        mod = model_in_who(a.who)
+        cd = WT / "checks"; cd.mkdir(exist_ok=True)
+        seen = sum(1 for p in cd.iterdir() if p.read_text().strip() == mod)
+        if seen < CHECK_ALL_FIRST or int(__import__("hashlib").md5(a.id.encode()).hexdigest(), 16) % CHECK_EVERY == 0:
+            (cd / a.id).write_text(mod + "\n")
+            # the Claude re-read becomes a ready task at once, ahead of all new issues (priority -2), for Claude only
+            t0 = next((t for t in load_tasks() if t["task_id"] == a.id), None)
+            pf0 = json.loads((t0 or {}).get("params") or "{}").get("file")
+            if pf0 and (WT / pf0).exists():
+                P = json.loads((WT / pf0).read_text())
+                P.update({"task_id": a.id + "_R", "replicate_of": a.id})
+                (WT / "tasks" / "params" / f"{a.id}_R.json").write_text(json.dumps(P, indent=1))
+                (WT / "tasks" / "virtual" / f"{a.id}_R.json").write_text(json.dumps(
+                    {**t0, "task_id": a.id + "_R", "priority": "-2", "status": "ready",
+                     "params": json.dumps({"file": f"tasks/params/{a.id}_R.json"})}, indent=1))
     if (WT / "wip" / a.id).exists():
         shutil.rmtree(WT / "wip" / a.id)
     write_status()
-    if not push_change(["results", "done", "wip", "STATUS.md", "status.json", "progress.json"], f"queue: {a.who} finished {a.id}"):
+    if not push_change(["results", "done", "checks", "tasks", "wip", "STATUS.md", "status.json", "progress.json"], f"queue: {a.who} finished {a.id}"):
         # conflicts can only come from STATUS.md; regenerate and retry once
         ensure_worktree()
         shutil.copytree(src, dst, dirs_exist_ok=True)
         (WT / "done" / f"{a.id}.json").write_text(json.dumps(rec, indent=1))
         write_status()
-        if not push_change(["results", "done", "wip", "STATUS.md", "status.json", "progress.json"], f"queue: {a.who} finished {a.id}"):
+        if not push_change(["results", "done", "checks", "tasks", "wip", "STATUS.md", "status.json", "progress.json"], f"queue: {a.who} finished {a.id}"):
             sys.exit("Push failed twice; results are still in your local directory. Retry `done` in a minute.")
     print(f"DONE {a.id}: results pushed to branch {BRANCH} at results/{c['type']}/{a.id}")
     update_main(); owner_notice()
