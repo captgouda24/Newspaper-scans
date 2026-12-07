@@ -23,10 +23,10 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 16 | 35 | 5139 | 0 min ago |  | 87% | 2026-12-11 14:00 | 0 min ago |
 | Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 20 | 91 | 25932 | 1 min ago | 43% | 58% | 2026-12-08 19:00 | 1 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 2 | 8 | 176 | 2 min ago |  | 2% | 2026-12-12 09:58 | 2 min ago |
-| AJAYDAS DEVADAS | 2026-12-07 01:13 |  | 3 | 17 | 476 | 3 min ago | 30% | 17% | 2026-12-10 01:00 | 3 min ago |
+| AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 3 | 17 | 476 | 3 min ago | 30% | 17% | 2026-12-10 01:00 | 3 min ago |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 28 min ago |  |  |  |  |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 50 min ago |  | 86% | 2026-12-11 14:00 | 50 min ago |
-| Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 73 min ago | 18% | 18% | 2026-12-11 16:00 | 73 min ago |
+| Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 74 min ago | 18% | 18% | 2026-12-11 16:00 | 74 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 4.2 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 4.3 h ago | 35% | 85% | 2026-12-07 11:00 | 4.3 h ago |
 | Nathan Nguyen | 2026-12-07 00:33 |  | 0 | 100 | 4631 | 6.3 h ago | 81% | 24% | 2026-12-09 18:00 | 6.3 h ago |
@@ -38,7 +38,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 21.3 h ago |  |  |  |  |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 22.3 h ago |  |  |  |  |
 | Claude worker A | 2026-12-05 20:42 | dun_refbook_pages: pass | 0 | 1 | 2859 | 28.5 h ago |  |  |  |  |
-| Claude pilot L |  |  | 0 | 1 | 25 | 30.7 h ago |  |  |  |  |
+| Claude pilot L |  |  | 0 | 1 | 25 | 30.8 h ago |  |  |  |  |
 | Claude pilot K |  |  | 0 | 1 | 25 | 31.0 h ago |  |  |  |  |
 | Claude pilot E |  |  | 0 | 4 | 100 | 31.1 h ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 31.1 h ago |  |  |  |  |
@@ -46,7 +46,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot J |  |  | 0 | 1 | 25 | 31.1 h ago |  |  |  |  |
 | Claude pilot I |  |  | 0 | 1 | 25 | 31.1 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 31.2 h ago |  |  |  |  |
-| Claude pilot F |  |  | 0 | 2 | 50 | 31.3 h ago |  |  |  |  |
+| Claude pilot F |  |  | 0 | 2 | 50 | 31.4 h ago |  |  |  |  |
 | Claude pilot D |  |  | 0 | 2 | 50 | 31.4 h ago |  |  |  |  |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 31.7 h ago |  |  |  |  |
 | Claude pilot A | 2026-12-05 17:10 |  | 0 | 1 | 25 | 32.0 h ago |  |  |  |  |

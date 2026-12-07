@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T01:23:48.587244+00:00",
+ "generated": "2026-12-07T01:23:55.244433+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -84,7 +84,7 @@
   "papers_with_local": 33
  },
  "activity": {
-  "generated": "2026-12-07T01:23:49.949786+00:00",
+  "generated": "2026-12-07T01:23:55.959171+00:00",
   "active_min": 30,
   "people": [
    {
@@ -506,6 +506,24 @@
    }
   ],
   "types": {
+   "market_local": {
+    "done_1h": 116,
+    "done_24h": 188,
+    "done_7d": 188,
+    "hours_7d": 3.42,
+    "people_7d": 8,
+    "items_7d": 3712,
+    "tokens_7d": 3973606,
+    "week_pct": 18.0,
+    "week_pct_tasks": 172,
+    "per_person_hour": 55.0,
+    "left": 737637,
+    "left_note": "sample left plus expected reads after the screen; assumes 35% of paper-decades print local markets until 20 are fully sampled",
+    "person_hours_left": 13419,
+    "week_pct_per_task": 0.105,
+    "weekly_allowances_left": 771.9,
+    "tokens_per_task": 21136
+   },
    "dun_refbook_pages": {
     "done_1h": 0,
     "done_24h": 14,
@@ -541,24 +559,6 @@
     "week_pct_per_task": null,
     "weekly_allowances_left": null,
     "tokens_per_task": 320288
-   },
-   "market_local": {
-    "done_1h": 116,
-    "done_24h": 188,
-    "done_7d": 188,
-    "hours_7d": 3.42,
-    "people_7d": 8,
-    "items_7d": 3712,
-    "tokens_7d": 3973606,
-    "week_pct": 18.0,
-    "week_pct_tasks": 172,
-    "per_person_hour": 55.0,
-    "left": 737637,
-    "left_note": "sample left plus expected reads after the screen; assumes 35% of paper-decades print local markets until 20 are fully sampled",
-    "person_hours_left": 13419,
-    "week_pct_per_task": 0.105,
-    "weekly_allowances_left": 771.9,
-    "tokens_per_task": 21136
    },
    "map_edges": {
     "done_1h": 0,
@@ -679,7 +679,9 @@
     "quotes": 0
    },
    "checked": "2026-12-07T01:13:11.451038+00:00",
-   "calib": [],
+   "calib": [
+    "dun_refbook_pages: pass"
+   ],
    "done": 17,
    "items": 476,
    "last": "2026-12-07T01:20:44.269244+00:00",
@@ -715,7 +717,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -826,7 +828,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -906,7 +908,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -970,7 +972,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1054,7 +1056,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1282,7 +1284,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 37,
+    "issues_complete": 38,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1317,7 +1319,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 82,
+    "issues_complete": 80,
     "market_reports": 216,
     "quotes": 2409
    },
