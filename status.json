@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T18:32:40.978860+00:00",
+ "generated": "2026-12-07T18:32:47.484739+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 284441,
+   "ready": 284442,
    "held": 0,
    "pilot": 0,
-   "claimed": 121,
+   "claimed": 120,
    "stale": 0,
    "done": 4499
   },
@@ -84,7 +84,7 @@
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-07T18:32:42.425580+00:00",
+  "generated": "2026-12-07T18:32:48.848237+00:00",
   "active_min": 30,
   "people": [
    {
@@ -148,9 +148,9 @@
    {
     "who": "Krutarth",
     "status": "idle",
-    "open": 10,
+    "open": 9,
     "open_by_type": {
-     "market_local": 10
+     "market_local": 9
     },
     "oldest_claim": "2026-12-07T14:35:25.959872+00:00",
     "last": "2026-12-07T17:36:02.015413+00:00",
@@ -1227,7 +1227,7 @@
    "done": 19,
    "items": 674,
    "last": "2026-12-07T17:36:02.015413+00:00",
-   "open": 10,
+   "open": 9,
    "by_type": {
     "market_local": {
      "tasks": 16,
@@ -2717,13 +2717,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn83035083_18720321e1_R",
-   "type": "market_local",
-   "who": "Krutarth",
-   "claimed_at": "2026-12-07T17:33:02.563050+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_2010270503_18920817e1",
    "type": "market_local",
    "who": "Lorenzo Ruffino",
@@ -3481,6 +3474,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-07T18:32:46.432221+00:00",
+   "task_id": "ML_sn83035083_18720321e1_R",
+   "who": "Krutarth",
+   "why": "reader process stopped when the session went idle; released unread"
+  },
+  {
    "at": "2026-12-07T18:32:39.754049+00:00",
    "task_id": "ML_sn82016419_18721220e1_R",
    "who": "Krutarth",
@@ -3531,12 +3530,6 @@
   {
    "at": "2026-12-07T18:14:35.399003+00:00",
    "task_id": "ML_sn85038180_18700915e1_R",
-   "who": "Alexander",
-   "why": "feeder stopped (background time limit) before reading"
-  },
-  {
-   "at": "2026-12-07T18:14:35.398835+00:00",
-   "task_id": "ML_sn85038158_18711019e1_R",
    "who": "Alexander",
    "why": "feeder stopped (background time limit) before reading"
   }
