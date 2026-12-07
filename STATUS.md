@@ -10,13 +10,14 @@ Generated 2026-12-07 07:52 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 287689 | 0 | 0 | 54 | 0 | 789 |
+| market_local | 287689 | 0 | 0 | 55 | 0 | 789 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active |
 |---|---|---|---:|---:|---:|---|
+| Krutarth | 2026-12-07 07:52 |  | 1 | 3 | 328 | 0 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 0 | 111 | 1901 | 1 min ago |
 | Lorenzo Ruffino | 2026-12-07 07:48 | dun_refbook_pages: pass | 13 | 37 | 12626 | 2 min ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 19 | 77 | 358 | 3 min ago |
@@ -35,7 +36,6 @@ Generated 2026-12-07 07:52 UTC, after the latest queue action. It updates whenev
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 23.4 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 24.8 h ago |
 | Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 25.3 h ago |
-| Krutarth | 2026-12-07 07:52 |  | 0 | 3 | 328 | 25.5 h ago |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 27.1 h ago |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 27.8 h ago |
 | Patrick Zhao | 2026-12-06 02:29 | dun_refbook_pages: pass | 0 | 10 | 6167 | 28.8 h ago |
@@ -57,6 +57,7 @@ Generated 2026-12-07 07:52 UTC, after the latest queue action. It updates whenev
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| ML_2010270510_18890831e1_R | market_local | Krutarth | 2026-12-07 07:52 | 0 min |
 | ML_2010270510_18901129e1 | market_local | Lorenzo Ruffino | 2026-12-07 07:49 | 3 min |
 | ML_sn94056415_18881130e1_R | market_local | Lorenzo Ruffino | 2026-12-07 07:49 | 3 min |
 | ML_sn85032490_18880830e1_R | market_local | Lorenzo Ruffino | 2026-12-07 07:49 | 3 min |
@@ -82,16 +83,16 @@ Generated 2026-12-07 07:52 UTC, after the latest queue action. It updates whenev
 | ML_sn85032490_18900316e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 07:36 | 16 min |
 | ML_sn85032490_18900313e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 07:36 | 16 min |
 | ML_sn84029386_18891128e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 07:36 | 16 min |
-| ML_sn96076817_18900401e1 | market_local | Lea | 2026-12-07 07:36 | 16 min |
-| ML_sn85032490_18900312e1 | market_local | Lea | 2026-12-07 07:36 | 16 min |
-| ML_sn85032490_18900311e1 | market_local | Lea | 2026-12-07 07:36 | 16 min |
-| ML_sn85032490_18900228e1 | market_local | Lea | 2026-12-07 07:36 | 16 min |
-| ML_sn85029302_18891228e1 | market_local | Lea | 2026-12-07 07:36 | 16 min |
-| ML_sn85029302_18891221e1 | market_local | Lea | 2026-12-07 07:36 | 16 min |
-| ML_2017270208_18890828e1 | market_local | Lea | 2026-12-07 07:36 | 16 min |
-| ML_sn85029303_18880915e1 | market_local | Lea | 2026-12-07 07:36 | 16 min |
-| ML_sn87076917_18871230e1 | market_local | Lea | 2026-12-07 07:36 | 16 min |
-| ML_sn82015485_18870827e1_R | market_local | Lea | 2026-12-07 07:36 | 16 min |
+| ML_sn96076817_18900401e1 | market_local | Lea | 2026-12-07 07:36 | 17 min |
+| ML_sn85032490_18900312e1 | market_local | Lea | 2026-12-07 07:36 | 17 min |
+| ML_sn85032490_18900311e1 | market_local | Lea | 2026-12-07 07:36 | 17 min |
+| ML_sn85032490_18900228e1 | market_local | Lea | 2026-12-07 07:36 | 17 min |
+| ML_sn85029302_18891228e1 | market_local | Lea | 2026-12-07 07:36 | 17 min |
+| ML_sn85029302_18891221e1 | market_local | Lea | 2026-12-07 07:36 | 17 min |
+| ML_2017270208_18890828e1 | market_local | Lea | 2026-12-07 07:36 | 17 min |
+| ML_sn85029303_18880915e1 | market_local | Lea | 2026-12-07 07:36 | 17 min |
+| ML_sn87076917_18871230e1 | market_local | Lea | 2026-12-07 07:36 | 17 min |
+| ML_sn82015485_18870827e1_R | market_local | Lea | 2026-12-07 07:36 | 17 min |
 | ML_sn85032490_18900315e1 | market_local | Lorenzo Ruffino | 2026-12-07 07:20 | 33 min |
 | ML_sn84030038_18880810e1_R | market_local | Lorenzo Ruffino | 2026-12-07 07:20 | 33 min |
 | ML_sn84029838_18851231e1_R | market_local | Lorenzo Ruffino | 2026-12-07 07:20 | 33 min |
@@ -99,10 +100,10 @@ Generated 2026-12-07 07:52 UTC, after the latest queue action. It updates whenev
 | ML_sn83040198_18880830e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 07:09 | 44 min |
 | ML_sn84029385_18880426e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 06:05 | 108 min |
 | ML_sn85030221_18870825e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 06:05 | 108 min |
-| ML_sn96076998_18870825e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 2.9 h |
-| ML_sn87058308_18870825e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 2.9 h |
-| ML_sn85038161_18870825e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 2.9 h |
-| ML_sn83045789_18860817e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 2.9 h |
+| ML_sn96076998_18870825e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 3.0 h |
+| ML_sn87058308_18870825e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 3.0 h |
+| ML_sn85038161_18870825e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 3.0 h |
+| ML_sn83045789_18860817e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 04:55 | 3.0 h |
 | ML_sn84029838_18870526e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:51 | 3.0 h |
 | ML_sn85032490_18861226e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:08 | 3.7 h |
 | ML_sn83040340_18851225e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 04:08 | 3.7 h |
@@ -120,7 +121,7 @@ Generated 2026-12-07 07:52 UTC, after the latest queue action. It updates whenev
 | AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 27.2 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 27.2 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 27.2 h |
-| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 27.2 h |
+| AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 27.3 h |
 
 ## Recently finished (latest 25)
 
