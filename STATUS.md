@@ -10,7 +10,7 @@ Generated 2026-12-07 01:45 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046041 | 0 | 0 | 68 | 0 | 277 |
+| market_local | 2046042 | 0 | 0 | 67 | 0 | 277 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,20 +19,20 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 1 | 72 | 1550 | 1 min ago | 77% | 24% | 2026-12-10 01:00 | 1 min ago |
+| AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 2 min ago | 77% | 24% | 2026-12-10 01:00 | 1 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 36 | 51 | 5379 | 2 min ago |  | 88% | 2026-12-11 14:00 | 3 min ago |
 | Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 17 | 107 | 26134 | 12 min ago | 56% | 60% | 2026-12-08 19:00 | 12 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 0 | 10 | 255 | 17 min ago |  | 5% | 2026-12-12 09:58 | 17 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 14 | 41 | 984 | 22 min ago | 9% | 15% | 2026-12-09 17:00 | 22 min ago |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 50 min ago |  |  |  |  |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 72 min ago |  | 86% | 2026-12-11 14:00 | 72 min ago |
-| Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 96 min ago | 18% | 18% | 2026-12-11 16:00 | 95 min ago |
+| Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 96 min ago | 18% | 18% | 2026-12-11 16:00 | 96 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 4.6 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 4.6 h ago | 35% | 85% | 2026-12-07 11:00 | 4.6 h ago |
 | Nathan Nguyen | 2026-12-07 01:34 |  | 0 | 100 | 4631 | 6.6 h ago | 81% | 24% | 2026-12-09 18:00 | 6.6 h ago |
 | davidgringras | 2026-12-06 07:13 | dun_refbook_pages: pass | 0 | 9 | 9561 | 17.3 h ago |  | 99% | 2026-12-09 20:00 | 17.3 h ago |
 | David Gringras | 2026-12-06 05:11 |  | 6 | 67 | 4457 | 18.7 h ago |  |  |  |  |
-| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 19.1 h ago |  |  |  |  |
+| Thadeus | 2026-12-06 05:46 |  | 0 | 6 | 577 | 19.2 h ago |  |  |  |  |
 | Krutarth | 2026-12-06 05:56 |  | 0 | 3 | 328 | 19.3 h ago |  |  |  |  |
 | Jack Whitcomb | 2026-12-06 04:05 | dun_refbook_pages: pass | 4 | 10 | 12064 | 21.0 h ago |  |  |  |  |
 | Noah Collins | 2026-12-06 03:47 |  | 0 | 9 | 300 | 21.6 h ago |  |  |  |  |
@@ -43,7 +43,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot E |  |  | 0 | 4 | 100 | 31.4 h ago |  |  |  |  |
 | Claude pilot H |  |  | 0 | 2 | 50 | 31.4 h ago |  |  |  |  |
 | Claude pilot G |  |  | 0 | 2 | 50 | 31.4 h ago |  |  |  |  |
-| Claude pilot J |  |  | 0 | 1 | 25 | 31.4 h ago |  |  |  |  |
+| Claude pilot J |  |  | 0 | 1 | 25 | 31.5 h ago |  |  |  |  |
 | Claude pilot I |  |  | 0 | 1 | 25 | 31.5 h ago |  |  |  |  |
 | Claude pilot C |  |  | 0 | 2 | 50 | 31.6 h ago |  |  |  |  |
 | Claude pilot F |  |  | 0 | 2 | 50 | 31.7 h ago |  |  |  |  |
@@ -95,7 +95,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84028194_18730531e1 | market_local | Claude (owner session) | 2026-12-07 01:30 | 15 min |
 | ML_sn84027186_18700415e1 | market_local | Claude (owner session) | 2026-12-07 01:30 | 15 min |
 | ML_sn83040340_18751127e1 | market_local | Claude (owner session) | 2026-12-07 01:30 | 15 min |
-| ML_sn95073194_18780828e1 | market_local | AJAYDAS DEVADAS | 2026-12-07 01:28 | 17 min |
 | ML_sn85038222_18740528e1 | market_local | Ame | 2026-12-07 01:23 | 23 min |
 | ML_sn85038222_18721121e1 | market_local | Claude (owner session) | 2026-12-07 01:22 | 23 min |
 | ML_sn92056106_18740528e1 | market_local | Claude (owner session) | 2026-12-07 01:20 | 25 min |
@@ -168,6 +167,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 01:45 | ML_sn95073194_18780828e1 | AJAYDAS DEVADAS | unread at session end (feeder stop / lost release); releasing for others |
 | 2026-12-07 01:45 | ML_sn92056106_18721128e1_R | AJAYDAS DEVADAS | unread at session end (feeder stop / lost release); releasing for others |
 | 2026-12-07 01:45 | ML_sn88078580_18781227e1 | AJAYDAS DEVADAS | unread at session end (feeder stop / lost release); releasing for others |
 | 2026-12-07 01:45 | ML_sn88078580_18741128e1 | AJAYDAS DEVADAS | unread at session end (feeder stop / lost release); releasing for others |
@@ -177,4 +177,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 01:45 | ML_sn85033781_18790829e1 | AJAYDAS DEVADAS | unread at session end (feeder stop / lost release); releasing for others |
 | 2026-12-07 01:45 | ML_sn85033637_18790930e1 | AJAYDAS DEVADAS | unread at session end (feeder stop / lost release); releasing for others |
 | 2026-12-07 01:45 | ML_sn85033611_18780626e1 | AJAYDAS DEVADAS | unread at session end (feeder stop / lost release); releasing for others |
-| 2026-12-07 01:45 | ML_sn85033611_18760706e1 | AJAYDAS DEVADAS | unread at session end (feeder stop / lost release); releasing for others |
