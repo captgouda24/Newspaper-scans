@@ -1,0 +1,103 @@
+{
+ "issue": "ML_sn86061215_19150826e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 13
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86061215_19150826_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.029,
+    0.129,
+    0.575,
+    1
+   ],
+   "ocr_hint": "broilers 20c asked fowls, 16c asked\ndressed,' dull, prices unchanged.\nChicago, Aug. 25.\u2014Butter unchang unchanged -\ned unchanged receipts 10,098 tubs.\nEggs\u2014Tone ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn86061215_19150826_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.214,
+    0.014,
+    0.571,
+    0.129
+   ],
+   "ocr_hint": "Markets of W oriel",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   5,
+   7
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "box": [
+     0.174,
+     0.38,
+     0.314,
+     0.522
+    ],
+    "ocr_hint": "Chicago, Aug. ^25\u2014Grain market\nCorn\u2014No. 2 yellow, 80% 81c others\nOats\u2014No. 3 white, 36%@37%c\nRye\u2014No. 2. $1.00\u00ae 1.02.\nBarley\u201450@68c.\nClover\u2014$8.50\u00ae 13.25.\nLard\u2014$8.",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
