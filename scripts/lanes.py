@@ -36,7 +36,8 @@ the rules allow, transcribe exactly what is printed, never infer, and write the 
    - `FINISHED`: stop now.   - `WAIT` or `FULL`: run the same command again.
 2. Run: {py} scripts/markets/feeder.py finish <task_id> --who "{who}"
    If it prints FIX NEEDED, fix the file as the message says and run finish again.
-Then stop with a one-line summary. Never run git yourself, never edit files other than the issue's out/issue.json \
+Then stop with a one-line summary.
+Commands: run each one on its own, exactly as shown, from the repository root. No `cd`, no `&&` or `;`, no pipes, no loops, no heredocs, no `python3 -c`: those are refused and waste your turn. Write issue.json with your file-writing tool, not a shell command. Fetch zooms with the fetch command in the rules, one call per zoom. Never run git yourself, never edit files other than the issue's out/issue.json \
 (and the zoom images the fetch script writes), and don't change instructions, prompts or schemas."""
 
 

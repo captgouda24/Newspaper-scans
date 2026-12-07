@@ -3,6 +3,8 @@
     "allow": [
       "Bash(python3 scripts/*)",
       "Bash(python3 -I scripts/*)",
+      "Bash(python3 /*/scripts/*)",
+      "Bash(python3 -I /*/scripts/*)",
       "Bash(python scripts/*)",
       "Bash(python -I scripts/*)",
       "Bash(py scripts/*)",
@@ -19,8 +21,10 @@
       "Read",
       "Glob",
       "Grep",
-      "Edit(work/**)", "Edit(./work/**)",
-      "Write(work/**)", "Write(./work/**)",
+      "Edit(work/**)",
+      "Edit(./work/**)",
+      "Write(work/**)",
+      "Write(./work/**)",
       "Agent"
     ],
     "deny": [

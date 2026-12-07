@@ -241,7 +241,11 @@ def cmd_run(a):
         if len(s["ready"]) >= lookahead:
             time.sleep(10)
             continue
-        if not fill(a.who, a.notes, d, pre_times):
+        got = fill(a.who, a.notes, d, pre_times)
+        if got < 0:
+            time.sleep(30)
+            continue
+        if not got:
             log(d, "no market_local work open: stopping")
             with locked(d):
                 s = load(d); s["stopping"] = True; save(d, s)
@@ -261,7 +265,10 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
         if any(m in r.stdout for m in ("MODEL TEST NEEDED", "MODEL NAME NEEDED", "WRONG MODEL")):
             print(r.stdout.strip())
             sys.exit(9)
-        return 0
+        if "NO WORK OPEN" in r.stdout:
+            return 0
+        log(d, f"claim got nothing (push contention or a network error?), retrying: {(r.stdout + r.stderr).strip()[-200:]}")
+        return -1
     empties = []
 
     def pre(t):
@@ -331,7 +338,8 @@ def cmd_next(a):
     t_end = time.time() + max(0, getattr(a, "wait", 0))
     while True:
         s = load(d)
-        if not s or s.get("done") or s["ready"] or len(s["handed"]) >= s["width"] or s["stopping"] or time.time() >= t_end:
+        full = len(s["handed"]) >= s["width"] and not getattr(a, "one", False) if s else False
+        if not s or s.get("done") or s["ready"] or full or s["stopping"] or time.time() >= t_end:
             break
         time.sleep(10)
     if not s:
@@ -345,7 +353,12 @@ def cmd_next(a):
         running = len(s["handed"])
         k = max(0, s["width"] - running)
         if getattr(a, "one", False):
-            k = min(k, 1)
+            k = 1     # one reader process asks for one issue: the number of processes (lanes) is the limit
+        # an issue handed out more than 30 minutes ago whose reader died goes back to the front of the queue
+        for tid, it in list(s["handed"].items()):
+            if (now() - dt.datetime.fromisoformat(it["at"])).total_seconds() > 1800:
+                s["ready"].insert(0, {k2: v for k2, v in it.items() if k2 not in ("at", "tok0")})
+                del s["handed"][tid]
         give, s["ready"] = s["ready"][:k], s["ready"][k:]
         for it in give:
             s["handed"][it["task_id"]] = {**it, "at": now().isoformat()}
@@ -409,7 +422,11 @@ def cmd_solo(a):
                   f"--who \"{a.who}\"` again")
             return
         print("claiming and pre-locating issues (about 10 s each; empty ones are finished automatically)...", flush=True)
-        if not fill(a.who, a.notes, d, pre_times, chunk=SOLO_CHUNK):
+        got = fill(a.who, a.notes, d, pre_times, chunk=SOLO_CHUNK)
+        if got < 0:
+            time.sleep(20)
+            continue
+        if not got:
             s = load(d); s["done"] = True; save(d, s)
             print(f"FINISHED: no market_local work open. {len(s['finished'])} issues read, {s['empty_done']} empty finished.")
             return
