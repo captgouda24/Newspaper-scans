@@ -136,12 +136,12 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83040340_18751127e1 | market_local | Claude (owner session) | 2026-12-07 01:30 | 98 min |
 | ML_sn85038222_18721121e1 | market_local | Claude (owner session) | 2026-12-07 01:22 | 106 min |
 | ML_sn92056106_18740528e1 | market_local | Claude (owner session) | 2026-12-07 01:20 | 108 min |
-| ML_sn91069200_18731225e1 | market_local | Alexander | 2026-12-07 01:17 | 111 min |
-| ML_sn87075147_18730926e1 | market_local | Alexander | 2026-12-07 01:17 | 111 min |
-| ML_sn87075147_18730924e1 | market_local | Alexander | 2026-12-07 01:17 | 111 min |
-| ML_sn88077697_18720201e1 | market_local | Alexander | 2026-12-07 01:17 | 111 min |
-| ML_sn84027670_18720530e1 | market_local | Alexander | 2026-12-07 01:17 | 111 min |
-| ML_sn84027101_18730623e1 | market_local | Alexander | 2026-12-07 01:17 | 111 min |
+| ML_sn91069200_18731225e1 | market_local | Alexander | 2026-12-07 01:17 | 112 min |
+| ML_sn87075147_18730926e1 | market_local | Alexander | 2026-12-07 01:17 | 112 min |
+| ML_sn87075147_18730924e1 | market_local | Alexander | 2026-12-07 01:17 | 112 min |
+| ML_sn88077697_18720201e1 | market_local | Alexander | 2026-12-07 01:17 | 112 min |
+| ML_sn84027670_18720530e1 | market_local | Alexander | 2026-12-07 01:17 | 112 min |
+| ML_sn84027101_18730623e1 | market_local | Alexander | 2026-12-07 01:17 | 112 min |
 | ML_sn84028821_18721128e1 | market_local | Alexander | 2026-12-07 01:15 | 113 min |
 | ML_sn83025167_18720531e1 | market_local | Alexander | 2026-12-07 01:15 | 113 min |
 | ML_sn83035083_18720530e1 | market_local | Alexander | 2026-12-07 01:08 | 2.0 h |
