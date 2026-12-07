@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:31:12.402406+00:00",
+ "generated": "2026-12-07T00:32:52.593569+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 2046286,
+   "ready": 2046280,
    "held": 0,
    "pilot": 0,
-   "claimed": 5,
+   "claimed": 11,
    "stale": 0,
    "done": 72
   },
@@ -84,9 +84,24 @@
   "papers_with_local": 20
  },
  "activity": {
-  "generated": "2026-12-07T00:31:13.220271+00:00",
+  "generated": "2026-12-07T00:32:53.455878+00:00",
   "active_min": 30,
   "people": [
+   {
+    "who": "Solo Test (Claude)",
+    "status": "working",
+    "open": 6,
+    "open_by_type": {
+     "market_local": 6
+    },
+    "oldest_claim": "2026-12-07T00:32:51.771638+00:00",
+    "last": "2026-12-07T00:32:51.786574+00:00",
+    "done_1h": 0,
+    "done_24h": 0,
+    "done_7d": 0,
+    "hours_7d": 0.0,
+    "per_hour_7d": null
+   },
    {
     "who": "Ame",
     "status": "working",
@@ -122,7 +137,7 @@
     "open_by_type": {},
     "oldest_claim": "",
     "last": "2026-12-06T23:33:55.037285+00:00",
-    "done_1h": 12,
+    "done_1h": 2,
     "done_24h": 19,
     "done_7d": 21,
     "hours_7d": 0.53,
@@ -506,7 +521,7 @@
     "tokens_per_task": 125853
    },
    "market_local": {
-    "done_1h": 59,
+    "done_1h": 49,
     "done_24h": 72,
     "done_7d": 72,
     "hours_7d": 1.45,
@@ -542,8 +557,8 @@
     "tokens_per_task": 0
    }
   },
-  "working_now": 2,
-  "done_1h": 59,
+  "working_now": 3,
+  "done_1h": 49,
   "done_24h": 336,
   "hours_24h": 32.3
  },
@@ -712,7 +727,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -792,7 +807,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -823,7 +838,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -907,7 +922,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1068,7 +1083,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 37,
+    "issues_complete": 30,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1103,7 +1118,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 82,
+    "issues_complete": 94,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1478,6 +1493,21 @@
    "done_7d": 1,
    "first": "2026-12-05T18:26:55.162309+00:00",
    "limits": null
+  },
+  {
+   "who": "Solo Test (Claude)",
+   "units": {},
+   "checked": "",
+   "calib": [],
+   "done": 0,
+   "items": 0,
+   "last": "2026-12-07T00:32:51.786574+00:00",
+   "open": 6,
+   "by_type": {},
+   "done_24h": 0,
+   "done_7d": 0,
+   "first": "",
+   "limits": null
   }
  ],
  "in_progress": [
@@ -1510,6 +1540,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85038115_18700118e1",
+   "type": "market_local",
+   "who": "Solo Test (Claude)",
+   "claimed_at": "2026-12-07T00:32:51.779203+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn87076794_18700610e1",
    "type": "market_local",
    "who": "Ame",
@@ -1531,6 +1568,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn82016419_18700715e1",
+   "type": "market_local",
+   "who": "Solo Test (Claude)",
+   "claimed_at": "2026-12-07T00:32:51.771638+00:00",
+   "stale": false
+  },
+  {
    "task_id": "AP_sn84020594_18720207e1_p03",
    "type": "ads_page",
    "who": "Jack Whitcomb",
@@ -1545,6 +1589,13 @@
    "stale": false
   },
   {
+   "task_id": "ML_sn85038238_18701104e1",
+   "type": "market_local",
+   "who": "Solo Test (Claude)",
+   "claimed_at": "2026-12-07T00:32:51.784421+00:00",
+   "stale": false
+  },
+  {
    "task_id": "ML_sn85026309_18700525e1",
    "type": "market_local",
    "who": "Ame",
@@ -1556,6 +1607,13 @@
    "type": "market_tables",
    "who": "David Gringras",
    "claimed_at": "2026-12-06T07:00:36.785018+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn83035595_18710331e1",
+   "type": "market_local",
+   "who": "Solo Test (Claude)",
+   "claimed_at": "2026-12-07T00:32:51.786574+00:00",
    "stale": false
   },
   {
@@ -1577,6 +1635,20 @@
    "type": "ads_page",
    "who": "Jack Whitcomb",
    "claimed_at": "2026-12-06T04:40:18.367277+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84024207_18700224e1",
+   "type": "market_local",
+   "who": "Solo Test (Claude)",
+   "claimed_at": "2026-12-07T00:32:51.774416+00:00",
+   "stale": false
+  },
+  {
+   "task_id": "ML_sn84027352_18700818e1",
+   "type": "market_local",
+   "who": "Solo Test (Claude)",
+   "claimed_at": "2026-12-07T00:32:51.777165+00:00",
    "stale": false
   },
   {
