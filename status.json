@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T18:44:29.591009+00:00",
+ "generated": "2026-12-07T18:44:37.010859+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 284392,
    "held": 0,
    "pilot": 0,
-   "claimed": 124,
+   "claimed": 123,
    "stale": 0,
-   "done": 4547
+   "done": 4548
   },
   "market_tables": {
    "ready": 10,
@@ -84,23 +84,23 @@
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-07T18:44:31.405316+00:00",
+  "generated": "2026-12-07T18:44:38.419557+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Krutarth",
     "status": "working",
-    "open": 14,
+    "open": 13,
     "open_by_type": {
-     "market_local": 14
+     "market_local": 13
     },
     "oldest_claim": "2026-12-07T18:41:57.727788+00:00",
-    "last": "2026-12-07T18:44:28.458212+00:00",
-    "done_1h": 46,
-    "done_24h": 62,
-    "done_7d": 65,
+    "last": "2026-12-07T18:44:35.856126+00:00",
+    "done_1h": 47,
+    "done_24h": 63,
+    "done_7d": 66,
     "hours_7d": 0.95,
-    "per_hour_7d": 68.7
+    "per_hour_7d": 69.6
    },
    {
     "who": "term1ght (GPT-6.1 Sol, medium)",
@@ -169,7 +169,7 @@
     },
     "oldest_claim": "2026-12-07T18:02:37.393952+00:00",
     "last": "2026-12-07T18:05:40.402363+00:00",
-    "done_1h": 220,
+    "done_1h": 218,
     "done_24h": 2938,
     "done_7d": 2938,
     "hours_7d": 14.6,
@@ -592,6 +592,24 @@
    }
   ],
   "types": {
+   "market_local": {
+    "done_1h": 284,
+    "done_24h": 4548,
+    "done_7d": 4548,
+    "hours_7d": 62.44,
+    "people_7d": 16,
+    "items_7d": 58746,
+    "tokens_7d": 9860531,
+    "week_pct": 92.0,
+    "week_pct_tasks": 3826,
+    "per_person_hour": 72.8,
+    "left": 141098,
+    "left_note": "sample left plus expected reads after the screen; 227 of 503 fully sampled paper-decades print local markets",
+    "person_hours_left": 1937,
+    "week_pct_per_task": 0.024,
+    "weekly_allowances_left": 33.9,
+    "tokens_per_task": 2168
+   },
    "dun_refbook_pages": {
     "done_1h": 0,
     "done_24h": 7,
@@ -609,24 +627,6 @@
     "week_pct_per_task": 0.889,
     "weekly_allowances_left": 146.5,
     "tokens_per_task": 250110
-   },
-   "market_local": {
-    "done_1h": 285,
-    "done_24h": 4547,
-    "done_7d": 4547,
-    "hours_7d": 62.44,
-    "people_7d": 16,
-    "items_7d": 58692,
-    "tokens_7d": 9860531,
-    "week_pct": 92.0,
-    "week_pct_tasks": 3826,
-    "per_person_hour": 72.8,
-    "left": 141098,
-    "left_note": "sample left plus expected reads after the screen; 227 of 503 fully sampled paper-decades print local markets",
-    "person_hours_left": 1938,
-    "week_pct_per_task": 0.024,
-    "weekly_allowances_left": 33.9,
-    "tokens_per_task": 2169
    },
    "ads_page": {
     "done_1h": 0,
@@ -702,8 +702,8 @@
    }
   },
   "working_now": 4,
-  "done_1h": 285,
-  "done_24h": 4599,
+  "done_1h": 284,
+  "done_24h": 4600,
   "hours_24h": 65.1
  },
  "people": [
@@ -968,7 +968,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1063,7 +1063,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1127,7 +1127,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 2,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1226,7 +1226,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1269,22 +1269,22 @@
    },
    "checked": "2026-12-07T18:32:02.220493+00:00",
    "calib": [],
-   "done": 65,
-   "items": 1603,
-   "last": "2026-12-07T18:44:28.458212+00:00",
-   "open": 14,
+   "done": 66,
+   "items": 1657,
+   "last": "2026-12-07T18:44:35.856126+00:00",
+   "open": 13,
    "by_type": {
     "market_local": {
-     "tasks": 62,
-     "items": 1275
+     "tasks": 63,
+     "items": 1329
     },
     "ads_page": {
      "tasks": 3,
      "items": 328
     }
    },
-   "done_24h": 62,
-   "done_7d": 65,
+   "done_24h": 63,
+   "done_7d": 66,
    "first": "2026-12-06T05:56:31.739092+00:00",
    "limits": null
   },
@@ -1493,7 +1493,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 37,
+    "issues_complete": 36,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1528,7 +1528,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 83,
+    "issues_complete": 84,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -2433,13 +2433,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84028194_18730719e1_R",
-   "type": "market_local",
-   "who": "Krutarth",
-   "claimed_at": "2026-12-07T18:41:57.743152+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84020109_18731016e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
@@ -2995,6 +2988,17 @@
  ],
  "recent_done": [
   {
+   "task_id": "ML_sn84028194_18730719e1_R",
+   "type": "market_local",
+   "who": "Krutarth",
+   "claimed_at": "2026-12-07T18:41:57.743152+00:00",
+   "done_at": "2026-12-07T18:44:35.856126+00:00",
+   "items": 54,
+   "tokens": 0,
+   "usage": "",
+   "notes": "1 regions; reader 0 min; width 20; feeder; lanes.py claude x20"
+  },
+  {
    "task_id": "ML_sn84028193_18720217e1_R",
    "type": "market_local",
    "who": "Krutarth",
@@ -3529,17 +3533,6 @@
    "claimed_at": "2026-12-07T18:23:15.601154+00:00",
    "done_at": "2026-12-07T18:30:13.780425+00:00",
    "items": 0,
-   "tokens": 22503,
-   "usage": "",
-   "notes": "1 regions; reader 0 min; width 1; feeder; Gemini 4 Neon (Medium), Antigravity lean-reader"
-  },
-  {
-   "task_id": "ML_sn87076794_18730821e1",
-   "type": "market_local",
-   "who": "Digger-Rockwell (Gemini 4 Neon, medium)",
-   "claimed_at": "2026-12-07T18:23:15.545012+00:00",
-   "done_at": "2026-12-07T18:29:51.250841+00:00",
-   "items": 48,
    "tokens": 22503,
    "usage": "",
    "notes": "1 regions; reader 0 min; width 1; feeder; Gemini 4 Neon (Medium), Antigravity lean-reader"
