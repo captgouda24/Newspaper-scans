@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn85033781_19000315e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 2
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033781_19000315_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.618,
+    0.784,
+    0.918,
+    0.965
+   ],
+   "ocr_hint": "GUAIN - Wheat, May 0;\nCorn. May 3.VVD .wi\nOats, May 23Vfi 23;\nRve, No. 2 644\nllarley, Malting 30 (if 40\nGUAIN Wheat, No. llS'or'n 6f (ft (Wi\nOats! No. 2 White 2",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85033781_19000315_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.037,
+    0.018,
+    0.199,
+    0.185
+   ],
+   "ocr_hint": "Wheat vhit....CSu lied C8c\nOats new . 27c\nCorn 40c\nRyo. &0c\nBuckwheat .rj0c\nFat cattle on foot 3 to 3$c\nllos, alive 4Jc dressed 5lc\nSheep 3to3Mc Our. Local Mark",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.653,
+     0.655,
+     0.773,
+     0.75
+    ],
+    "ocr_hint": "THE MARKETS.\nNew York, March 12.",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
