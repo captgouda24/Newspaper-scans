@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn87076843_18720315e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18720315_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.383,
+    0.689,
+    0.519,
+    0.829
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY GILBERT BEACH AND\nJAMES P. AVERILL.\nPERRYSBURG, March 14, 1872.\nWheal bu. 1 3i)51 46 Flour bl.6 00:38 24\nCorn V I Ob tbe 50(;i5c Oils SJilii",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.595,
+     0.65,
+     0.731,
+     0.928
+    ],
+    "ocr_hint": "GRAIN W heat Spring, No. 1.. J .an l.Stl\nLARD .WX( .ON'i\nPO KH- U.1S Ml 11. NO\nWOOL Tiib-wssbed .1)0 i .8.1\nCINCINNATI.\nFLOUR Family $7.85 a t7.M\nW Hit AT Eed 1",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
