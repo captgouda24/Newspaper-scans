@@ -1,0 +1,86 @@
+{
+ "issue": "ML_sn85038158_18741015e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18741015_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.54,
+    0.502,
+    0.658,
+    0.896
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nvarious articles named :\nWheat, Red, bushel, new 90a 95\n\" \" \" old a\nCorn, B5a 6tl\nOats, - 40a 45\nTimothy Seed, b",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038158_18741015_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.541,
+    0.464,
+    0.659,
+    0.617
+   ],
+   "ocr_hint": "August Flower. THE MARKETS.\nIlillMboro Prices Current.\nCorrected Weekly by Scott & Roads, Wholesale\nand Retail Grocers and Produce Dealers.\nFor the Week ending ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.745,
+     0.378,
+     0.869,
+     0.747
+    ],
+    "ocr_hint": "The Markets.\nNEW YORK.\nBeeves 9 12\nHogs dressed.............. 8 8\nCotton - l-V-iC5\nFLOUR Superfine Western, 4 40 5 00\nWhite, extra ......... 5 8o 640\nWheat No. ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
