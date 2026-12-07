@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-07 00:55 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-07 00:56 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -10,7 +10,7 @@ Generated 2026-12-07 00:55 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 2046251 | 0 | 0 | 11 | 0 | 107 |
+| market_local | 2046246 | 0 | 0 | 16 | 0 | 107 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,11 +19,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
+| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 5 | 0 | 0 | 0 min ago |  |  |  |  |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 0 min ago |  |  |  |  |
-| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 0 | 0 | 0 | 0 min ago |  |  |  |  |
 | Ame | 2026-12-07 00:44 | dun_refbook_pages: pass | 11 | 90 | 25821 | 2 min ago | 41% | 58% | 2026-12-08 19:00 | 2 min ago |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 22 min ago |  | 86% | 2026-12-11 14:00 | 22 min ago |
-| Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 45 min ago | 18% | 18% | 2026-12-11 16:00 | 45 min ago |
+| Tyler Brainard | 2026-12-07 00:07 |  | 0 | 17 | 386 | 46 min ago | 18% | 18% | 2026-12-11 16:00 | 46 min ago |
 | Claude (owner session) | 2026-12-05 20:34 | dun_refbook_pages: pass | 0 | 21 | 4954 | 82 min ago |  | 86% | 2026-12-11 14:00 | 82 min ago |
 | Benjamin Bjerkan-Wade |  |  | 0 | 5 | 130 | 3.7 h ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-06 19:17 | dun_refbook_pages: pass | 0 | 30 | 12544 | 3.8 h ago | 35% | 85% | 2026-12-07 11:00 | 3.8 h ago |
@@ -53,6 +53,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
+| ML_sn87076794_18711130e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:56 | 0 min |
+| ML_sn85038158_18711130e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:56 | 0 min |
+| ML_sn85026241_18711130e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:56 | 0 min |
+| ML_sn84020109_18711130e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:56 | 0 min |
+| ML_sn84028193_18710826e1 | market_local | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:56 | 0 min |
 | ML_sn82016419_18700715e1 | market_local | Ame | 2026-12-07 00:50 | 5 min |
 | ML_sn84027670_18711130e1 | market_local | Ame | 2026-12-07 00:50 | 6 min |
 | ML_sn84027329_18711130e1 | market_local | Ame | 2026-12-07 00:50 | 6 min |
