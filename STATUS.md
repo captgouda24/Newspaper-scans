@@ -10,7 +10,7 @@ Generated 2026-12-07 19:19 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 284219 | 0 | 0 | 126 | 0 | 4742 |
+| market_local | 284219 | 0 | 0 | 125 | 0 | 4743 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -20,8 +20,8 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Krutarth | 2026-12-07 18:32 |  | 11 | 198 | 5191 | 0 min ago |  |  |  |  |
+| Nathan Nguyen | 2026-12-07 17:34 |  | 5 | 183 | 5580 | 0 min ago | 19% | 29% | 2026-12-09 18:00 | 0 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 6 | 292 | 4083 | 1 min ago | 25% | 42% | 2026-12-09 17:00 | 1 min ago |
-| Nathan Nguyen | 2026-12-07 17:34 |  | 6 | 182 | 5580 | 1 min ago | 19% | 29% | 2026-12-09 18:00 | 1 min ago |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 8 | 16 | 335 | 13 min ago |  |  |  | 13 min ago |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 18:42 |  | 0 | 1 | 31 | 34 min ago |  |  |  |  |
 | term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 38 min ago |  |  |  |  |
@@ -79,11 +79,10 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85025948_18720926e1_R | market_local | Nathan Nguyen | 2026-12-07 19:16 | 4 min |
 | ML_sn86079037_18710322e1_R | market_local | Nathan Nguyen | 2026-12-07 19:16 | 4 min |
 | ML_sn85026309_18701221e1_R | market_local | Nathan Nguyen | 2026-12-07 19:16 | 4 min |
-| ML_sn84027398_18701020e1_R | market_local | Nathan Nguyen | 2026-12-07 19:16 | 4 min |
 | ML_sn84024207_18700310e1_R | market_local | Nathan Nguyen | 2026-12-07 19:16 | 4 min |
 | ML_sn87076843_18700617e1 | market_local | Nathan Nguyen | 2026-12-07 19:16 | 4 min |
-| ML_sn92056106_18730717e1_R | market_local | Alexander | 2026-12-07 19:14 | 5 min |
-| ML_sn92056106_18730529e1_R | market_local | Alexander | 2026-12-07 19:14 | 5 min |
+| ML_sn92056106_18730717e1_R | market_local | Alexander | 2026-12-07 19:14 | 6 min |
+| ML_sn92056106_18730529e1_R | market_local | Alexander | 2026-12-07 19:14 | 6 min |
 | ML_sn87076843_18730815e1_R | market_local | Krutarth | 2026-12-07 19:13 | 6 min |
 | ML_sn87076794_18730417e1_R | market_local | Alexander | 2026-12-07 19:12 | 8 min |
 | ML_sn83035083_18731120e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 19:01 | 19 min |
@@ -205,6 +204,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
 | ML_sn92056106_18730313e1_R | market_local | Krutarth | 2026-12-07 19:19 | 6 min |  | 2 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
+| ML_sn84027398_18701020e1_R | market_local | Nathan Nguyen | 2026-12-07 19:19 | 3 min |  | 0 regions: nothing to read (prelocate_batch); unattended scheduled run; hand claim per routine prompt; model claude-opus-5-5 |
 | ML_sn87076843_18730516e1_R | market_local | Krutarth | 2026-12-07 19:19 | 6 min |  | 2 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn87076843_18731017e1_R | market_local | Krutarth | 2026-12-07 19:19 | 6 min |  | 3 regions; reader 0 min; width 20; feeder; lanes.py claude x20 |
 | ML_sn87076843_18700715e1 | market_local | Alexander | 2026-12-07 19:19 | 5 min |  | 1 regions; reader 2 min; width 15; feeder |
@@ -228,7 +228,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn87076794_18700721e1_R | market_local | Alexander | 2026-12-07 19:17 | 6 min |  | 2 regions; reader 4 min; width 15; feeder |
 | ML_sn87076794_18721121e1_R | market_local | Alexander | 2026-12-07 19:17 | 6 min |  | 3 regions; reader 4 min; width 15; feeder |
 | ML_sn87076794_18710316e1_R | market_local | Alexander | 2026-12-07 19:17 | 5 min |  | 1 regions; reader 4 min; width 15; feeder |
-| ML_sn87076794_18730320e1_R | market_local | Alexander | 2026-12-07 19:17 | 5 min |  | 2 regions; reader 3 min; width 15; feeder |
 
 ## Recently released (latest 10)
 
