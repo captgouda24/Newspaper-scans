@@ -1,0 +1,16 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85025948_18781226e1_R",
+ "pages_checked": [3],
+ "reports": [
+  {"page_seq": 3, "bbox": [0.735, 0.045, 0.975, 0.965], "distant": true, "heading": "Cincinnatier Marktbericht.", "market_place": "Cincinnati",
+   "date_text": "Cincinnati, 23. Dez. 1878.", "source_text": null,
+   "note": "Report is split over two columns: heading and first lines (Baumwolle, Besenkorn, Bohnen) at the foot of column 7 (about x 0.735-0.850, y 0.915-0.965), continued at the head of column 8 (about x 0.845-0.975, y 0.045-0.462: Butter ... Wolle). The bbox is the union of both pieces. Flagged region (Heu, Hopfen, Käse) is inside the column-8 part.",
+   "rows": []}
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": []
+ },
+ "notes": "Paper is Der Westbote, Columbus, Ohio; the only flagged market is a Cincinnati wholesale report (distant), so no local rows. Immediately below it, at about y 0.462 in column 8, begins 'Pittsburger Viehmarkt' (distant, not flagged, not zoomed beyond its heading line), not recorded as a report. No Columbus local market found in the flagged region."
+}
