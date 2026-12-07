@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T17:59:32.310306+00:00",
+ "generated": "2026-12-07T17:59:38.590495+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 284466,
    "held": 0,
    "pilot": 0,
-   "claimed": 158,
+   "claimed": 157,
    "stale": 0,
-   "done": 4424
+   "done": 4425
   },
   "market_tables": {
    "ready": 10,
@@ -66,7 +66,7 @@
   "printed_pages_per_image": 2
  },
  "local_markets": {
-  "expected_left": 141165,
+  "expected_left": 141164,
   "expected_note": "sample left plus expected reads after the screen; 227 of 503 fully sampled paper-decades print local markets",
   "screen_total": 24216,
   "screen_done": 2207,
@@ -76,31 +76,31 @@
   "issues_skipped": 13575,
   "issues_total": 288419,
   "issues_quarterly": 0,
-  "issues_done": 4028,
-  "issues_with_local": 1375,
-  "price_rows": 50895,
+  "issues_done": 4029,
+  "issues_with_local": 1376,
+  "price_rows": 50936,
   "papers_total": 2872,
   "papers_seen": 269,
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-07T17:59:33.633264+00:00",
+  "generated": "2026-12-07T17:59:39.946038+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
     "status": "working",
-    "open": 6,
+    "open": 5,
     "open_by_type": {
-     "market_local": 6
+     "market_local": 5
     },
     "oldest_claim": "2026-12-07T17:57:29.158243+00:00",
-    "last": "2026-12-07T17:59:30.872878+00:00",
+    "last": "2026-12-07T17:59:37.574819+00:00",
     "done_1h": 598,
-    "done_24h": 2880,
-    "done_7d": 2880,
+    "done_24h": 2881,
+    "done_7d": 2881,
     "hours_7d": 14.5,
-    "per_hour_7d": 198.6
+    "per_hour_7d": 198.7
    },
    {
     "who": "Nathan Nguyen",
@@ -566,39 +566,21 @@
   "types": {
    "market_local": {
     "done_1h": 602,
-    "done_24h": 4424,
-    "done_7d": 4424,
+    "done_24h": 4425,
+    "done_7d": 4425,
     "hours_7d": 59.32,
     "people_7d": 15,
-    "items_7d": 55942,
+    "items_7d": 55983,
     "tokens_7d": 9542842,
     "week_pct": 91.0,
-    "week_pct_tasks": 3757,
+    "week_pct_tasks": 3758,
     "per_person_hour": 74.6,
-    "left": 141165,
+    "left": 141164,
     "left_note": "sample left plus expected reads after the screen; 227 of 503 fully sampled paper-decades print local markets",
-    "person_hours_left": 1893,
+    "person_hours_left": 1892,
     "week_pct_per_task": 0.024,
     "weekly_allowances_left": 34.2,
     "tokens_per_task": 2157
-   },
-   "dun_refbook_pages": {
-    "done_1h": 0,
-    "done_24h": 8,
-    "done_7d": 27,
-    "hours_7d": 19.76,
-    "people_7d": 7,
-    "items_7d": 70637,
-    "tokens_7d": 6752963,
-    "week_pct": 8.0,
-    "week_pct_tasks": 9,
-    "per_person_hour": 1.4,
-    "left": 16476,
-    "left_note": "",
-    "person_hours_left": 12058,
-    "week_pct_per_task": 0.889,
-    "weekly_allowances_left": 146.5,
-    "tokens_per_task": 250110
    },
    "map_edges": {
     "done_1h": 0,
@@ -617,6 +599,24 @@
     "week_pct_per_task": 0.08,
     "weekly_allowances_left": 0.1,
     "tokens_per_task": 41394
+   },
+   "dun_refbook_pages": {
+    "done_1h": 0,
+    "done_24h": 8,
+    "done_7d": 27,
+    "hours_7d": 19.76,
+    "people_7d": 7,
+    "items_7d": 70637,
+    "tokens_7d": 6752963,
+    "week_pct": 8.0,
+    "week_pct_tasks": 9,
+    "per_person_hour": 1.4,
+    "left": 16476,
+    "left_note": "",
+    "person_hours_left": 12058,
+    "week_pct_per_task": 0.889,
+    "weekly_allowances_left": 146.5,
+    "tokens_per_task": 250110
    },
    "ads_page": {
     "done_1h": 0,
@@ -675,7 +675,7 @@
   },
   "working_now": 3,
   "done_1h": 602,
-  "done_24h": 4501,
+  "done_24h": 4502,
   "hours_24h": 63.5
  },
  "people": [
@@ -720,7 +720,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 4,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1243,23 +1243,23 @@
    },
    "checked": "2026-12-07T03:49:30.701540+00:00",
    "calib": [],
-   "done": 2880,
-   "items": 37278,
-   "last": "2026-12-07T17:59:30.872878+00:00",
-   "open": 6,
+   "done": 2881,
+   "items": 37319,
+   "last": "2026-12-07T17:59:37.574819+00:00",
+   "open": 5,
    "by_type": {
     "market_local": {
-     "tasks": 2880,
-     "items": 37278
+     "tasks": 2881,
+     "items": 37319
     }
    },
-   "done_24h": 2880,
-   "done_7d": 2880,
+   "done_24h": 2881,
+   "done_7d": 2881,
    "first": "2026-12-07T03:12:21.694599+00:00",
    "limits": {
-    "at": "2026-12-07T17:59:30.923169+00:00",
+    "at": "2026-12-07T17:59:37.595013+00:00",
     "source": "codex",
-    "tokens_total": 612720,
+    "tokens_total": 750750,
     "seven_day": {
      "used_pct": 14.0,
      "resets_at": "2026-12-14T02:01:41+00:00"
@@ -1276,7 +1276,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 35,
+    "issues_complete": 37,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1311,7 +1311,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1428,7 +1428,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -2204,13 +2204,6 @@
    "type": "market_local",
    "who": "Alexander",
    "claimed_at": "2026-12-07T16:39:38.915222+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84020109_18730821e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
-   "claimed_at": "2026-12-07T17:57:29.191514+00:00",
    "stale": false
   },
   {
@@ -3140,6 +3133,17 @@
  ],
  "recent_done": [
   {
+   "task_id": "ML_sn84020109_18730821e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
+   "claimed_at": "2026-12-07T17:57:29.191514+00:00",
+   "done_at": "2026-12-07T17:59:37.574819+00:00",
+   "items": 41,
+   "tokens": 0,
+   "usage": "",
+   "notes": "3 regions; reader 1 min; width 25; feeder; lanes.py codex x25"
+  },
+  {
    "task_id": "ML_sn83035083_18730918e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
@@ -3673,17 +3677,6 @@
    "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
    "claimed_at": "2026-12-07T17:53:18.381703+00:00",
    "done_at": "2026-12-07T17:55:13.742576+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions: nothing to read (feeder); lanes.py codex x25"
-  },
-  {
-   "task_id": "ML_sn85026421_18730717e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
-   "claimed_at": "2026-12-07T17:53:18.379086+00:00",
-   "done_at": "2026-12-07T17:55:13.740638+00:00",
    "items": 0,
    "tokens": 0,
    "usage": "",
