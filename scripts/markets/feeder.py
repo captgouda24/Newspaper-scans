@@ -21,7 +21,7 @@ How the coordinating Claude session uses it (from the repository root):
      then run `next` again and start whatever it prints. `next` prints FINISHED when the budget is spent and every
      reader is done; WAIT <s> when nothing is ready yet.
   3. To stop early: python3 scripts/markets/feeder.py stop   (stops claiming, releases unread issues, keeps running readers).
-State lives in ~/market-feed/<name>/ (state.json, log.txt).
+State lives in work/market-feed/<name>/ in the repository (state.json, log.txt; not committed).
 """
 import argparse, datetime as dt, json, os, re, shutil, subprocess, sys, time
 from pathlib import Path
@@ -35,6 +35,7 @@ PACE_EVERY = 240        # seconds between usage-meter readings
 STOP_AT_PCT = 95.0      # never push the 5-hour meter past this
 WEEK_STOP_PCT = 97.0
 CLAIM_CHUNK = 10
+SOLO_CHUNK = 6          # issues claimed at a time in solo mode (keeps each `solo` call to a minute or two)
 
 
 def now():
@@ -46,7 +47,7 @@ def slug(s):
 
 
 def sdir(who):
-    d = Path(os.environ.get("MARKET_FEED_DIR", str(Path.home() / "market-feed"))) / slug(who)
+    d = Path(os.environ.get("MARKET_FEED_DIR", str(ROOT / "work" / "market-feed"))) / slug(who)
     d.mkdir(parents=True, exist_ok=True)
     return d
 
@@ -165,6 +166,14 @@ def cmd_run(a):
               "empty_done": s.get("empty_done", 0), "flag_rate": s.get("flag_rate", 3.0),
               "reader_min": s.get("reader_min", READER_MIN), "pid": os.getpid()})
     (d / "STOP").unlink(missing_ok=True)
+    if s["handed"]:   # a previous run was cut off (usage limit, crash) while these readers ran: read them again
+        s["ready"] = list(s["handed"].values()) + s["ready"]
+        s["handed"] = {}
+    s["done"] = False
+    global STOP_AT_PCT, MAX_WIDTH, WEEK_STOP_PCT
+    STOP_AT_PCT = a.stop_at
+    WEEK_STOP_PCT = a.week_stop_at
+    MAX_WIDTH = min(MAX_WIDTH, a.max_width)
     lim = meter()
     s["start_meter"] = lim
     pace(s, lim)
@@ -199,60 +208,68 @@ def cmd_run(a):
         if len(s["ready"]) >= lookahead:
             time.sleep(10)
             continue
-        r = q("claim", "--who", a.who, "--type", "market_local", "--batch", str(CLAIM_CHUNK))
-        try:
-            txt = r.stdout
-            tasks = json.loads(txt[txt.index("{"):]).get("tasks") or []
-        except ValueError:
-            tasks = []
-        if not tasks:
+        if not fill(a.who, a.notes, d, pre_times):
             log(d, "no market_local work open: stopping")
             s = load(d); s["stopping"] = True; save(d, s)
             continue
-        empties = []
-        for t in tasks:
-            tid, P, W = t["claimed"], t["params"]["params_file"], t["params"]["workdir"]
-            t0 = time.time()
-            pr = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/prelocate.py"), P, W],
-                                capture_output=True, text=True)
-            pre_times.append(time.time() - t0); del pre_times[:-30]
-            if pr.returncode != 0:
-                log(d, f"prelocate failed for {tid}; releasing: {pr.stderr.strip()[-300:]}")
-                q("release", "--who", a.who, "--id", tid, "--notes", "prelocate failed")
-                continue
-            reg = json.load(open(os.path.join(W, "regions.json")))
-            if reg["regions"] or reg.get("pages_without_ocr"):
-                s = load(d)
-                s["ready"].append({"task_id": tid, "params_file": P, "workdir": W, "regions": len(reg["regions"]),
-                                   "pages_without_ocr": reg.get("pages_without_ocr") or []})
-                save(d, s)
+
+
+def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
+    """Claim `chunk` issues (one commit), pre-locate them from the OCR, finish the empty ones (one commit) and
+    add the flagged ones to the ready list. Returns the number claimed (0: no market_local work open)."""
+    r = q("claim", "--who", who, "--type", "market_local", "--batch", str(chunk))
+    try:
+        txt = r.stdout
+        tasks = json.loads(txt[txt.index("{"):]).get("tasks") or []
+    except ValueError:
+        tasks = []
+    if not tasks:
+        return 0
+    empties = []
+    for t in tasks:
+        tid, P, W = t["claimed"], t["params"]["params_file"], t["params"]["workdir"]
+        t0 = time.time()
+        pr = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/prelocate.py"), P, W],
+                            capture_output=True, text=True)
+        pre_times.append(time.time() - t0); del pre_times[:-30]
+        if pr.returncode != 0:
+            log(d, f"prelocate failed for {tid}; releasing: {pr.stderr.strip()[-300:]}")
+            q("release", "--who", who, "--id", tid, "--notes", "prelocate failed")
+            continue
+        reg = json.load(open(os.path.join(W, "regions.json")))
+        if reg["regions"] or reg.get("pages_without_ocr"):
+            s = load(d)
+            s["ready"].append({"task_id": tid, "params_file": P, "workdir": W, "regions": len(reg["regions"]),
+                               "pages_without_ocr": reg.get("pages_without_ocr") or []})
+            save(d, s)
+        else:
+            out = os.path.join(W, "out")
+            shutil.copy(os.path.join(W, "regions.json"), out)
+            v = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/validate_local.py"), P, out],
+                               capture_output=True, text=True)
+            if v.returncode == 0:
+                empties.append({"id": tid, "results": out, "items": 0, "tokens": 0,
+                                "notes": "0 regions: nothing to read (feeder)" + (f"; {notes}" if notes else "")})
             else:
-                out = os.path.join(W, "out")
-                shutil.copy(os.path.join(W, "regions.json"), out)
-                v = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/validate_local.py"), P, out],
-                                   capture_output=True, text=True)
-                if v.returncode == 0:
-                    empties.append({"id": tid, "results": out, "items": 0, "tokens": 0,
-                                    "notes": "0 regions: nothing to read (feeder)" + (f"; {a.notes}" if a.notes else "")})
-                else:
-                    log(d, f"validate failed for empty {tid}; releasing")
-                    q("release", "--who", a.who, "--id", tid, "--notes", "validate failed")
-        if empties:
-            f = d / "empties.json"
-            f.write_text(json.dumps(empties))
-            r = q("done-many", "--who", a.who, "--file", str(f))
-            if r.returncode != 0:
-                log(d, f"done-many failed: {r.stdout[-300:]}{r.stderr[-300:]}")
-        s = load(d)
-        s["empty_done"] += len(empties) if empties else 0
-        flagged = len(tasks) - len(empties)
-        per_issue = sum(pre_times) / max(len(pre_times), 1)
-        # flagged issues produced per minute by the feed (smoothed)
-        fr = (flagged / max(len(tasks), 1)) * (60.0 / max(per_issue, 1.0))
-        s["flag_rate"] = round(0.7 * s.get("flag_rate", fr) + 0.3 * fr, 2)
-        save(d, s)
-        log(d, f"batch of {len(tasks)}: {len(empties)} empty finished, {flagged} flagged; ready {len(s['ready'])}, "
-               f"running {len(s['handed'])}, width {s['width']}; {per_issue:.0f} s/issue")
+                log(d, f"validate failed for empty {tid}; releasing")
+                q("release", "--who", who, "--id", tid, "--notes", "validate failed")
+    if empties:
+        f = d / "empties.json"
+        f.write_text(json.dumps(empties))
+        r = q("done-many", "--who", who, "--file", str(f))
+        if r.returncode != 0:
+            log(d, f"done-many failed: {r.stdout[-300:]}{r.stderr[-300:]}")
+    s = load(d)
+    s["empty_done"] += len(empties) if empties else 0
+    flagged = len(tasks) - len(empties)
+    per_issue = sum(pre_times) / max(len(pre_times), 1)
+    # flagged issues produced per minute by the feed (smoothed)
+    fr = (flagged / max(len(tasks), 1)) * (60.0 / max(per_issue, 1.0))
+    s["flag_rate"] = round(0.7 * s.get("flag_rate", fr) + 0.3 * fr, 2)
+    save(d, s)
+    log(d, f"batch of {len(tasks)}: {len(empties)} empty finished, {flagged} flagged; ready {len(s['ready'])}, "
+           f"running {len(s['handed'])}, width {s['width']}; {per_issue:.0f} s/issue")
+    return len(tasks)
 
 
 # ---------------------------------------------------------------- coordinator commands
@@ -264,7 +281,12 @@ PROMPT = ("Transcribe the local market prices in one newspaper issue. Read {root
 
 def cmd_next(a):
     d = sdir(a.who)
-    s = load(d)
+    t_end = time.time() + max(0, getattr(a, "wait", 0))
+    while True:
+        s = load(d)
+        if not s or s.get("done") or s["ready"] or len(s["handed"]) >= s["width"] or s["stopping"] or time.time() >= t_end:
+            break
+        time.sleep(10)
     if not s:
         sys.exit("feeder not started: run `feeder.py run` first")
     running = len(s["handed"])
@@ -282,7 +304,62 @@ def cmd_next(a):
         print(f"\nSTART {it['task_id']}  ({it['regions']} regions)\nPROMPT: " +
               PROMPT.format(root=ROOT, P=it["params_file"], W=it["workdir"]))
     if not give:
-        print("WAIT 60" if running < s["width"] else "FULL: wait for a worker to finish, then `finish` and `next`")
+        print("WAIT: nothing ready yet; run `next --wait 300`" if running < s["width"] else "FULL: wait for a worker to finish, then `finish` and `next`")
+
+
+SOLO = ("READ {tid}  ({n} regions)\n"
+        "Read this issue yourself (no subagents needed). Follow {root}/work/types/market_local.md, sections \"Worker rules\" "
+        "and \"Output\", exactly. Params: {P}. Regions: {W}/regions.json. Work dir: {W}. Write {W}/out/issue.json (it "
+        "already exists: replace `reports`, `pages_checked` and `notes`; keep `schema`, `issue` and `screen`).\n"
+        "Then run:  python3 scripts/markets/feeder.py finish {tid} --who \"{who}\" --tokens <tokens this issue took, or 0 "
+        "if your tool doesn't show them>\n"
+        "Then run `feeder.py solo --who \"{who}\"` again for the next issue.")
+
+
+def cmd_solo(a):
+    """One issue at a time, for a single agent that reads issues itself (Codex, Gemini, or any tool without Claude
+    subagents). Runs in the foreground and returns within a few minutes: no background process, no usage meter."""
+    d = sdir(a.who)
+    s = load(d)
+    if s and s.get("pid") and not s.get("solo") and not s.get("done"):
+        try:
+            os.kill(s["pid"], 0)
+            sys.exit("a background feeder (`run`) is running for this name: use `next`/`finish`, or `stop` it first")
+        except (OSError, ProcessLookupError):
+            pass
+    if not s or not s.get("solo"):
+        s = {"who": a.who, "budget": "solo", "solo": True, "width": 1, "spent": 0.0, "notes": a.notes,
+             "started": now().isoformat(), "stopping": False, "done": False,
+             "ready": (s or {}).get("ready", []) + list(((s or {}).get("handed") or {}).values()), "handed": {},
+             "finished": (s or {}).get("finished", []), "empty_done": (s or {}).get("empty_done", 0),
+             "flag_rate": 3.0, "reader_min": READER_MIN, "pace_note": "solo: one issue at a time"}
+        save(d, s)
+    (d / "STOP").unlink(missing_ok=True)
+    if s["handed"]:                       # the last issue handed out was never finished: give it again
+        it = next(iter(s["handed"].values()))
+        print("RESUME: this issue was handed out but not finished.\n" +
+              SOLO.format(tid=it["task_id"], n=it["regions"], root=ROOT, P=it["params_file"], W=it["workdir"], who=a.who))
+        return
+    t_end = time.time() + a.max_seconds
+    pre_times = []
+    while True:
+        s = load(d)
+        if s["ready"]:
+            it = s["ready"].pop(0)
+            s["handed"][it["task_id"]] = {**it, "at": now().isoformat()}
+            save(d, s)
+            print(f"read {len(s['finished'])} | empty issues finished {s['empty_done']} | ready {len(s['ready'])}\n")
+            print(SOLO.format(tid=it["task_id"], n=it["regions"], root=ROOT, P=it["params_file"], W=it["workdir"], who=a.who))
+            return
+        if time.time() >= t_end:
+            print(f"AGAIN: no issue to read yet ({s['empty_done']} empty issues finished so far); run `feeder.py solo "
+                  f"--who \"{a.who}\"` again")
+            return
+        print("claiming and pre-locating issues (about 10 s each; empty ones are finished automatically)...", flush=True)
+        if not fill(a.who, a.notes, d, pre_times, chunk=SOLO_CHUNK):
+            s = load(d); s["done"] = True; save(d, s)
+            print(f"FINISHED: no market_local work open. {len(s['finished'])} issues read, {s['empty_done']} empty finished.")
+            return
 
 
 def cmd_finish(a):
@@ -312,11 +389,21 @@ def cmd_finish(a):
     s["finished"].append(a.id)
     s["reader_min"] = round(0.7 * s.get("reader_min", READER_MIN) + 0.3 * took, 1)
     save(d, s)
-    print(f"DONE {a.id}: {rows} local prices. Now run `feeder.py next`.")
+    nxt = f'solo --who "{a.who}"' if s.get("solo") else "next"
+    print(f"DONE {a.id}: {rows} local prices. Now run `feeder.py {nxt}`.")
 
 
 def cmd_stop(a):
     d = sdir(a.who)
+    s = load(d)
+    if s and s.get("solo"):
+        items = s["ready"] + list(s["handed"].values())
+        for it in items:
+            q("release", "--who", a.who, "--id", it["task_id"], "--notes", "solo session stopped before reading")
+        s["ready"], s["handed"], s["done"] = [], {}, True
+        save(d, s)
+        print(f"STOPPED: released {len(items)} unread issues.")
+        return
     (d / "STOP").write_text(now().isoformat())
     print("STOP requested: the feeder stops claiming, releases unread issues, and exits when running readers are finished.")
 
@@ -332,7 +419,7 @@ def cmd_status(a):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = ap.add_subparsers(dest="cmd", required=True)
-    for n in ("run", "next", "finish", "stop", "status"):
+    for n in ("run", "next", "finish", "stop", "status", "solo"):
         p = sp.add_parser(n)
         p.add_argument("--who", required=True)
         if n == "run":
@@ -340,12 +427,20 @@ def main():
             p.add_argument("--week-budget", type=float, default=None, help="points of the weekly meter to spend at most")
             p.add_argument("--deadline", default=None, help="ISO time to spend the budget by (default: the 5-hour reset)")
             p.add_argument("--notes", default="")
+            p.add_argument("--stop-at", type=float, default=95.0, help="stop when the 5-hour meter reaches this percent")
+            p.add_argument("--max-width", type=int, default=MAX_WIDTH, help="never run more readers than this")
+            p.add_argument("--week-stop-at", type=float, default=97.0, help="stop when the weekly meter reaches this percent")
+        if n == "solo":
+            p.add_argument("--notes", default="", help="added to each task's notes (e.g. the model and setting)")
+            p.add_argument("--max-seconds", type=int, default=240, help="return AGAIN after this long with nothing to read")
+        if n == "next":
+            p.add_argument("--wait", type=int, default=0, help="if nothing is ready, wait up to this many seconds for it")
         if n == "finish":
             p.add_argument("id")
             p.add_argument("--tokens", type=int, default=0)
             p.add_argument("--notes", default="")
     a = ap.parse_args()
-    {"run": cmd_run, "next": cmd_next, "finish": cmd_finish, "stop": cmd_stop, "status": cmd_status}[a.cmd](a)
+    {"run": cmd_run, "next": cmd_next, "finish": cmd_finish, "stop": cmd_stop, "status": cmd_status, "solo": cmd_solo}[a.cmd](a)
 
 
 if __name__ == "__main__":

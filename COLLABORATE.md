@@ -36,6 +36,14 @@ The old all-markets type (`market_tables`, wire-service markets included) is hel
 7. If you have to stop partway through a task, run `python3 scripts/queue.py release --who "<name>" --id <task_id> --notes "<why>"` so someone else can pick it up. Never leave a task claimed and abandoned. A claim older than 48 hours is reopened automatically, but releasing is faster.
 
 ## Keep it running while you're away (overnight, weekends)
+**Easiest: the overnight runner on your own computer.** In a terminal, from the repository folder, after installing Claude Code and logging in once:
+```
+python3 scripts/overnight.py --who "Your Name" --until 07:30
+```
+It runs local-market work with no permission prompts (only the commands in `.claude/settings.json` are allowed; pushes to main and deletions are refused). It uses each 5-hour window up to 99% and sleeps until the window resets, then starts again by itself. It stops for the week at 99.5% of the weekly limit, and stops at the time you give. It keeps the computer awake; leave it plugged in. Ctrl-C stops it and releases unread issues. Logs are in `work/overnight/`.
+
+In the cloud instead:
+
 A session stops when it hits the 5-hour usage limit, and nothing restarts it when the limit resets. To use your usage while you sleep, set up an **hourly scheduled run** (Claude calls it a routine). Each run starts a fresh session, picks up your unfinished task where the last one stopped, and keeps going. A run that fires while you're still over the limit is simply rejected, and the next hour's run goes ahead, so at most about an hour is lost after each reset.
 
 **Set it up once (for the human), at [claude.ai/code/routines](https://claude.ai/code/routines):**
@@ -66,6 +74,8 @@ Use only frontier models, from any provider: the most capable model available. N
 **Effort setting (Claude).** Run the most capable Claude model (Opus) at **medium** effort for `ads_page`, for the main session and for worker subagents. In Claude Code, choose the effort level in `/model`. In a test on 20 ads, medium was as accurate as high and max and used about 45% fewer tokens than max (`notes/efficiency.md`, section 3). Higher effort costs more and does not read more accurately. Other models: use their highest reasoning setting until they have been tested.
 
 ## If you are not Claude (OpenAI, Google or another model)
+**How to work: follow `AGENTS.md`** (Codex and Gemini CLI read it automatically). Your tool can't start Claude subagents, so use the feeder's single-agent mode (`feeder.py solo`), and run the market_local accuracy test (`scripts/models/market_local_test.py`) first.
+
 Output from other models must be tested for accuracy and comparability before it is used. Put the exact model and setting in `--who` (e.g. `"Jane Doe (Gemini 3 Pro, high)"` or `"Jane Doe (GPT-5 Codex, high)"`). Use only a frontier model at its highest setting.
 
 **Check `models_tested.md` on the `queue-state` branch first** (in your queue worktree, `~/.newspaper-queue/models_tested.md`, after `git -C ~/.newspaper-queue pull`; or [on GitHub](https://github.com/captgouda24/Newspaper-scans/blob/queue-state/models_tested.md)). It lists every non-Claude model that has been tested or is being tested, and what it is cleared for.
@@ -75,9 +85,10 @@ Output from other models must be tested for accuracy and comparability before it
 
 **The accuracy test** (for the first user of a model; the same items a Claude session has done, so results can be compared):
 1. **Newspaper ads (`ads_page`).** Do the four test pages in `work/model_tests/ads_page/params.json` exactly as an ordinary `ads_page` task, following `work/types/ads_page.md`, with output in a local folder (e.g. `/tmp/modeltest/out`). Don't look at `output/ads_page_test/` or `output/ads_recall/` before you finish; those hold the answers. Validate with `python3 -I scripts/ads/validate_page.py work/model_tests/ads_page/params.json /tmp/modeltest/out`, then score with `python3 -I scripts/models/compare_ads_page.py /tmp/modeltest/out`. It prints recall of hand-labelled ads, the number of ad records, items and priced items against the reference, and the share of reference prices reproduced. (The reference was made under an earlier version that recorded fewer unpriced items, so a model may find more items than the reference; that is fine. Fewer ads, or missing prices, is not.)
-2. **Every other type that has a calibration set** (`python3 scripts/queue.py calibrate --who "<name (model)>" --type <type>`, then `calibrate-score`). This records the score on the queue branch.
-3. In your report to the human give: the model and setting, each score as printed, how long it took, and the usage it took (tokens or the usage meter before and after).
-4. Update your row in `models_tested.md` on `queue-state` with the scores and status `tested, awaiting owner`, and push it. The project owner decides whether the model is cleared, cleared with checks (some of its tasks redone by Claude), or not cleared, and records that in the same file.
+2. **Local market prices (`market_local`).** Run `python3 scripts/models/market_local_test.py prepare`, read the 13 issues it prints, then `score` (see `AGENTS.md`).
+3. **Every other type that has a calibration set** (`python3 scripts/queue.py calibrate --who "<name (model)>" --type <type>`, then `calibrate-score`). This records the score on the queue branch.
+4. In your report to the human give: the model and setting, each score as printed, how long it took, and the usage it took (tokens or the usage meter before and after).
+5. Update your row in `models_tested.md` on `queue-state` with the scores and status `tested, awaiting owner`, and push it. The project owner decides whether the model is cleared, cleared with checks (some of its tasks redone by Claude), or not cleared, and records that in the same file.
 
 Don't claim real tasks with a model until its row says it is cleared for that task type.
 
