@@ -32,7 +32,12 @@ from concurrent.futures import ThreadPoolExecutor
 A = '{http://www.loc.gov/standards/alto/ns-v3#}'
 BASE = "https://tile.loc.gov/image-services/iiif/service:stb:stbdandb:{id}:{img:04d}"
 ALTO = "https://tile.loc.gov/storage-services/service/stb/stbdandb/{id}/{img:04d}.alto.xml"
-HEAD = re.compile(r"\b([A-Z]{2}[A-Z'.\- ]*[A-Z])\s*,\s+([A-Z][A-Za-z.'\- ]*?)\s+C[oe0]\b\.?(.*)$")
+# the comma after the town is often read as "." or lost in the 1918-24 type ("LAKETON Wabash Co.", "LAPEL. Madison Co.")
+# and a county can be read in lower case ("LAKEVILLE. st. Joseph Co.")
+HEAD = re.compile(r"\b([A-Z]{2}[A-Z'.\- ]*[A-Z])\s*[,.]?\s+([A-Za-z][A-Za-z.'\- ]*?)\s+C[oe0]\b\.?(.*)$")
+# a heading broken over two lines: "LAPORTE," then "LAPORTE CO.—1 C" (1920)
+HEAD1 = re.compile(r"^\W*([A-Z]{2}[A-Z'.\- ]*[A-Z])\s*,\s*$")
+HEAD2 = re.compile(r"^\W*([A-Z][A-Za-z.'\- ]*?)\s+C[oOe0]\b\.?(.*)$")
 WIDE = re.compile(r"([A-Z]{2}[A-Z'.\- ]*[A-Z])\s*,\s*([A-Z]{3,}|[A-Z][a-z]+)\.?")
 POP = re.compile(r"Popu\w*\s+([\d,]+)")
 CITY = re.compile(r"Census|Location on Map")
@@ -231,7 +236,16 @@ def headings(lines, whole, rules, geo):
     hs_ = sorted(l["h"] for l in lines if l["h"] > 5)
     med_h = hs_[len(hs_) // 2] if hs_ else 35
     found = []
+    joined = []
     for l in lines:
+        m1 = HEAD1.match(l["text"])
+        if m1:
+            nxt = [k for k in lines if k["src"] == l["src"] and k["side"] == l["side"] and k["col"] == l["col"]
+                   and 0 < k["y"] - l["y"] <= 90]
+            nxt.sort(key=lambda k: k["y"])
+            if nxt and HEAD2.match(nxt[0]["text"]):
+                joined.append(dict(l, text=l["text"].strip() + " " + re.sub(r"\sCO\b", " Co", nxt[0]["text"].strip())))
+    for l in list(lines) + joined:
         m = HEAD.search(l["text"])
         if m and len(norm(m.group(1))) >= 3 and len(re.sub(r"[^A-Za-z]", "", m.group(2))) >= 3:
             g = GRID.search(m.group(3) or "")

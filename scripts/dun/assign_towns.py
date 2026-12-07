@@ -54,7 +54,7 @@ def main():
         return pages[img]
 
     rows.sort(key=lambda r: (int(r["image"]), r["side"], int(r["column"]), int(r["segment"]), int(r["line"])))
-    last_y = {}
+    last_y, since = {}, {}
     for r in rows:
         img, side, col = int(r["image"]), r["side"], int(r["column"])
         n = key_name(r["firm_name"])
@@ -67,12 +67,18 @@ def main():
                 t = key_name(l["text"])
                 t = t[1:] if t[:1] in "0123456789" else t
                 sc = difflib.SequenceMatcher(None, n, t[: len(n)]).ratio()
+                # a far jump down the column needs a near-exact name: a short name read loosely ("Harris J. T." for
+                # "Harris J. S", 2 inches lower) would otherwise push every later row of the column past its town
+                if k in last_y and l["y"] > last_y[k] + 600 + 60 * since.get(k, 0) and sc < 0.95:
+                    continue
                 if sc > br:
                     best, br = l, sc
         if best is not None and br >= 0.8:
             y, how = best["y"], "found"
+            since[k] = 0
         else:
             y, how = last_y.get(k, 0) + 1, "carried"
+            since[k] = since.get(k, 0) + 1
         last_y[k] = max(y, last_y.get(k, 0))
         band = sum(1 for c in cuts.get((img, side), []) if c <= y)
         rk = (img, side, band, col, y)
