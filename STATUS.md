@@ -10,7 +10,7 @@ Generated 2026-12-07 08:49 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 287635 | 0 | 0 | 80 | 0 | 827 |
+| market_local | 287636 | 0 | 0 | 79 | 0 | 827 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -22,7 +22,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 17 | 89 | 449 | 0 min ago |  | 2% | 2026-12-14 02:01 | 0 min ago |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 15 | 125 | 1438 | 1 min ago |  | 12% | 2026-12-12 09:58 | 1 min ago |
 | Lea | 2026-12-07 08:16 |  | 15 | 101 | 743 | 1 min ago | 5% | 1% | 2026-12-12 05:00 | 5.7 h ago |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 9 | 113 | 1901 | 12 min ago | 88% | 29% | 2026-12-09 17:00 | 12 min ago |
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 8 | 113 | 1901 | 12 min ago | 88% | 29% | 2026-12-09 17:00 | 13 min ago |
 | Lorenzo Ruffino | 2026-12-07 08:20 | dun_refbook_pages: pass | 21 | 39 | 12626 | 29 min ago | 3% | 85% | 2026-12-07 11:00 | 2.4 h ago |
 | Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 05:50 |  | 0 | 0 | 0 | 3.0 h ago |  |  |  |  |
 | Ame | 2026-12-07 03:22 | dun_refbook_pages: pass | 0 | 117 | 26255 | 5.1 h ago | 66% | 61% | 2026-12-08 19:00 | 5.1 h ago |
@@ -49,7 +49,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Claude pilot G |  |  | 0 | 2 | 50 | 38.5 h ago |  |  |  |  |
 | Claude pilot J |  |  | 0 | 1 | 25 | 38.5 h ago |  |  |  |  |
 | Claude pilot I |  |  | 0 | 1 | 25 | 38.5 h ago |  |  |  |  |
-| Claude pilot C |  |  | 0 | 2 | 50 | 38.6 h ago |  |  |  |  |
+| Claude pilot C |  |  | 0 | 2 | 50 | 38.7 h ago |  |  |  |  |
 | Claude pilot F |  |  | 0 | 2 | 50 | 38.8 h ago |  |  |  |  |
 | Claude pilot D |  |  | 0 | 2 | 50 | 38.8 h ago |  |  |  |  |
 | Claude pilot B | 2026-12-05 17:10 |  | 0 | 1 | 25 | 39.1 h ago |  |  |  |  |
@@ -84,7 +84,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85029302_18910530e1 | market_local | Alexander | 2026-12-07 08:37 | 12 min |
 | ML_sn85029677_18900725e1 | market_local | Alexander | 2026-12-07 08:37 | 12 min |
 | ML_sn85032490_18900311e1 | market_local | Alexander | 2026-12-07 08:37 | 12 min |
-| ML_sn85029079_18891109e1 | market_local | Alexander | 2026-12-07 08:37 | 12 min |
 | ML_2018270201_18890829e1_R | market_local | Alexander | 2026-12-07 08:37 | 12 min |
 | ML_2010270503_18910408e1_R | market_local | Alexander | 2026-12-07 08:37 | 12 min |
 | ML_sn84029656_18911031e1 | market_local | Lorenzo Ruffino | 2026-12-07 08:20 | 29 min |
@@ -145,7 +144,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 25.7 h |
 | MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 25.7 h |
 | MT_sn84026836_18720109e1 | market_tables | David Gringras | 2026-12-06 07:00 | 25.8 h |
-| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 28.1 h |
+| AP_sn84026836_18720213e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 28.2 h |
 | AP_sn84026836_18720312e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 28.2 h |
 | AP_sn84020594_18720306e1_p01 | ads_page | Jack Whitcomb | 2026-12-06 04:40 | 28.2 h |
 | AP_sn84020594_18720207e1_p03 | ads_page | Jack Whitcomb | 2026-12-06 04:37 | 28.2 h |
@@ -184,6 +183,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 08:49 | ML_sn85029079_18891109e1 | Alexander | prelocate failed |
 | 2026-12-07 08:49 | ML_sn82015485_18870827e1_R | Alexander | prelocate failed |
 | 2026-12-07 08:35 | ML_sn85029079_18891109e1 | Alexander | loc.gov item JSON (www.loc.gov/item/<lccn>/<date>/ed-1/?fo=json) returned HTTP 503 repeatedly on 2026-12-07 ~08:30 UTC; page images could not be identified. ... |
 | 2026-12-07 08:35 | ML_sn84029838_18901226e1 | Alexander | loc.gov item JSON (www.loc.gov/item/<lccn>/<date>/ed-1/?fo=json) returned HTTP 503 repeatedly on 2026-12-07 ~08:30 UTC; page images could not be identified. ... |
@@ -193,4 +193,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 08:15 | ML_sn85029302_18891130e1_R | Krutarth | user stopped the run; feeder interrupted before reading; released unread |
 | 2026-12-07 08:15 | ML_sn84029853_18900827e1 | Krutarth | user stopped the run; feeder interrupted before reading; released unread |
 | 2026-12-07 08:15 | ML_sn84029853_18891225e1 | Krutarth | user stopped the run; feeder interrupted before reading; released unread |
-| 2026-12-07 08:15 | ML_sn84029385_18880426e1_R | Krutarth | user stopped the run; feeder interrupted before reading; released unread |
