@@ -57,7 +57,8 @@ MODELS = {
 MAX_TOKENS = {"local": 24000, "ads": 32000}
 # long reasoners: more room (an answer cut at max_tokens has no content at all)
 MAX_TOKENS_MODEL = {"nvidia/nemotron-3.5-super-vl": {"local": 64000, "ads": 96000},
-                    "qwen/qwen3.8-27b": {"local": 24000, "ads": 64000}}
+                    "qwen/qwen3.8-27b": {"local": 24000, "ads": 64000},
+                    "moonshotai/kimi-k3": {"local": 48000, "ads": 96000}}
 
 _lock = threading.Lock()
 
@@ -138,12 +139,39 @@ def b64(path):
 
 
 # ---------------------------------------------------------------- requests
-def post(body, timeout=900):
-    req = urllib.request.Request(URL, data=json.dumps(body).encode(), method="POST", headers={
+def post(body, timeout=600):
+    """Streamed request (long reasoning replies take longer than any sane read timeout without it); returns a dict
+    shaped like a non-streamed response: id, provider, choices[0].message.{content, reasoning}, finish_reason, usage.
+    The timeout is per read, i.e. the longest silence allowed."""
+    req = urllib.request.Request(URL, data=json.dumps(dict(body, stream=True)).encode(), method="POST", headers={
         "Content-Type": "application/json", "Authorization": "Bearer proxy-injected",
         "X-Title": "newspaper-scans openweight test"})
+    out = {"choices": [{"message": {"content": "", "reasoning": ""}, "finish_reason": None}]}
+    msg = out["choices"][0]["message"]
     with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.loads(r.read())
+        for raw in r:
+            line = raw.decode("utf-8", errors="replace").strip()
+            if not line.startswith("data:"):
+                continue                      # SSE comments (": OPENROUTER PROCESSING") keep the line alive
+            data = line[5:].strip()
+            if data == "[DONE]":
+                break
+            ev = json.loads(data)
+            if "error" in ev:
+                out["error"] = ev["error"]
+            out["id"] = ev.get("id", out.get("id"))
+            out["provider"] = ev.get("provider", out.get("provider"))
+            if ev.get("usage"):
+                out["usage"] = ev["usage"]
+            for ch in ev.get("choices") or []:
+                d = ch.get("delta") or {}
+                msg["content"] += d.get("content") or ""
+                msg["reasoning"] += d.get("reasoning") or ""
+                if ch.get("finish_reason"):
+                    out["choices"][0]["finish_reason"] = ch["finish_reason"]
+    if "error" in out and not msg["content"]:
+        out.pop("choices")
+    return out
 
 
 def call(model, set_, i):
@@ -170,6 +198,8 @@ def call(model, set_, i):
             if "error" in r and not r.get("choices"):
                 raise RuntimeError(json.dumps(r["error"])[:500])
             ch = r["choices"][0]
+            if r.get("error"):
+                rec["stream_error"] = json.dumps(r["error"])[:500]
             u = r.get("usage") or {}
             rec.update(ok=True, error=None, text=ch["message"].get("content") or "", finish=ch.get("finish_reason"),
                        provider=r.get("provider"), gen_id=r.get("id"), usage=u, cost=u.get("cost") or 0,
