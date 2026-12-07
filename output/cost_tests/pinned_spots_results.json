@@ -1,0 +1,5937 @@
+{
+ "params": {
+  "MIN_AGREE": 3,
+  "AGREE_CD": 0.1,
+  "AGREE_IOU": 0.3,
+  "MARGIN": 0.03,
+  "TOK_PER_ZOOM": 900
+ },
+ "issues": 876,
+ "issues_with_local": 283,
+ "papers_with_2plus_local": 63,
+ "stability": {
+  "all": {
+   "pairs": 204,
+   "same_page": 0.794,
+   "same_rel_page": 0.77,
+   "iou_ge_0.3": 0.196,
+   "cdist_le_0.10": 0.24,
+   "agree": 0.245,
+   "median_iou": 0.0,
+   "median_cdist_same_page": 0.22
+  },
+  "same_n_pages": {
+   "pairs": 183,
+   "same_page": 0.82,
+   "same_rel_page": 0.82,
+   "iou_ge_0.3": 0.202,
+   "cdist_le_0.10": 0.251,
+   "agree": 0.257,
+   "median_iou": 0.0,
+   "median_cdist_same_page": 0.223
+  },
+  "different_n_pages": {
+   "pairs": 21,
+   "same_page": 0.571,
+   "same_rel_page": 0.333,
+   "iou_ge_0.3": 0.143,
+   "cdist_le_0.10": 0.143,
+   "agree": 0.143,
+   "median_iou": 0.0,
+   "median_cdist_same_page": 0.217
+  },
+  "same_n_pages_same_year": {
+   "pairs": 65,
+   "same_page": 0.8,
+   "same_rel_page": 0.8,
+   "iou_ge_0.3": 0.292,
+   "cdist_le_0.10": 0.338,
+   "agree": 0.338,
+   "median_iou": 0.0,
+   "median_cdist_same_page": 0.12
+  },
+  "by_era": {
+   "1870": {
+    "pairs": 145,
+    "same_page": 0.834,
+    "same_rel_page": 0.828,
+    "iou_ge_0.3": 0.166,
+    "cdist_le_0.10": 0.221,
+    "agree": 0.228,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.262
+   },
+   "1880": {
+    "pairs": 53,
+    "same_page": 0.66,
+    "same_rel_page": 0.623,
+    "iou_ge_0.3": 0.245,
+    "cdist_le_0.10": 0.245,
+    "agree": 0.245,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.182
+   },
+   "1890": {
+    "pairs": 6,
+    "same_page": 1.0,
+    "same_rel_page": 0.667,
+    "iou_ge_0.3": 0.5,
+    "cdist_le_0.10": 0.667,
+    "agree": 0.667,
+    "median_iou": 0.523,
+    "median_cdist_same_page": 0.084
+   }
+  },
+  "by_paper": {
+   "2010270502": {
+    "paper": "Lincoln County Tribune (North Platte, Neb.) 1885-1890",
+    "pairs": 1,
+    "same_page": 1.0,
+    "same_rel_page": 0.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.143
+   },
+   "2010270509": {
+    "paper": "The Frontier (O'Neill City, Holt County, Neb.) 1880-1965",
+    "pairs": 2,
+    "same_page": 0.5,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.5,
+    "cdist_le_0.10": 0.5,
+    "agree": 0.5,
+    "median_iou": 0.569,
+    "median_cdist_same_page": 0.022
+   },
+   "2017270208": {
+    "paper": "The Alliance (Lincoln, Nebraska) 1889-1889",
+    "pairs": 3,
+    "same_page": 0.667,
+    "same_rel_page": 0.333,
+    "iou_ge_0.3": 0.333,
+    "cdist_le_0.10": 0.333,
+    "agree": 0.333,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.64
+   },
+   "2017270209": {
+    "paper": "The Farmers' Alliance (Lincoln, Nebraska) 1889-1892",
+    "pairs": 3,
+    "same_page": 0.667,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.667,
+    "cdist_le_0.10": 0.667,
+    "agree": 0.667,
+    "median_iou": 0.597,
+    "median_cdist_same_page": 0.021
+   },
+   "2018270201": {
+    "paper": "The Sioux County Journal (Harrison, Nebraska) 1888-1899",
+    "pairs": 2,
+    "same_page": 0.5,
+    "same_rel_page": 0.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.2
+   },
+   "sn2003060105": {
+    "paper": "The Owosso Times (Owosso, Mich.) 18??-1882",
+    "pairs": 2,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.574
+   },
+   "sn82015486": {
+    "paper": "White Cloud Kansas Chief (White Cloud, Kan.) 1857-1872",
+    "pairs": 4,
+    "same_page": 0.75,
+    "same_rel_page": 0.75,
+    "iou_ge_0.3": 0.25,
+    "cdist_le_0.10": 0.25,
+    "agree": 0.25,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.536
+   },
+   "sn82015854": {
+    "paper": "Knoxville Journal (Knoxville, Iowa) 1874-1986",
+    "pairs": 2,
+    "same_page": 0.0,
+    "same_rel_page": 0.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": null
+   },
+   "sn82016419": {
+    "paper": "The Emporia News (Emporia, Kan.) 1859-1881",
+    "pairs": 8,
+    "same_page": 0.25,
+    "same_rel_page": 0.25,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.489
+   },
+   "sn83016672": {
+    "paper": "Grand Rapids Herald (Grand Rapids, Mich.) 1892-1959",
+    "pairs": 1,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 1.0,
+    "cdist_le_0.10": 1.0,
+    "agree": 1.0,
+    "median_iou": 0.931,
+    "median_cdist_same_page": 0.016
+   },
+   "sn83025167": {
+    "paper": "The Iowa Plain Dealer (New Oregon, Howard County, Iowa) 1867-1895",
+    "pairs": 3,
+    "same_page": 1.0,
+    "same_rel_page": 0.667,
+    "iou_ge_0.3": 1.0,
+    "cdist_le_0.10": 1.0,
+    "agree": 1.0,
+    "median_iou": 0.526,
+    "median_cdist_same_page": 0.03
+   },
+   "sn83035083": {
+    "paper": "The Democratic Press (Ravenna, O. [Ohio]) 1868-1901",
+    "pairs": 4,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.25,
+    "agree": 0.25,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.529
+   },
+   "sn83035174": {
+    "paper": "The States and Union (Ashland, Ohio) 1868-1872",
+    "pairs": 4,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.25,
+    "cdist_le_0.10": 0.25,
+    "agree": 0.25,
+    "median_iou": 0.07,
+    "median_cdist_same_page": 0.212
+   },
+   "sn83035595": {
+    "paper": "Delaware Gazette (Delaware, Ohio) 1855-1886",
+    "pairs": 5,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.4,
+    "cdist_le_0.10": 0.4,
+    "agree": 0.4,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.108
+   },
+   "sn83040340": {
+    "paper": "The Iola Register (Iola, Allen County, Kansas) 1875-1902",
+    "pairs": 1,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.034,
+    "median_cdist_same_page": 0.131
+   },
+   "sn83045705": {
+    "paper": "The Daily Eagle (Wichita, Kan.) 1884-1884",
+    "pairs": 4,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.5,
+    "cdist_le_0.10": 0.5,
+    "agree": 0.5,
+    "median_iou": 0.796,
+    "median_cdist_same_page": 0.207
+   },
+   "sn84020107": {
+    "paper": "The Beatrice Daily Express (Beatrice, Neb.) 1884-1924",
+    "pairs": 1,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 1.0,
+    "cdist_le_0.10": 1.0,
+    "agree": 1.0,
+    "median_iou": 0.539,
+    "median_cdist_same_page": 0.071
+   },
+   "sn84020109": {
+    "paper": "Nebraska Advertiser (Brownville, Nemaha County, N.T. [Neb.]) 1856-1882",
+    "pairs": 2,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 1.0,
+    "cdist_le_0.10": 1.0,
+    "agree": 1.0,
+    "median_iou": 0.484,
+    "median_cdist_same_page": 0.081
+   },
+   "sn84024207": {
+    "paper": "The Lancaster Gazette (Lancaster, Ohio) 1863-1886",
+    "pairs": 4,
+    "same_page": 0.75,
+    "same_rel_page": 0.75,
+    "iou_ge_0.3": 0.25,
+    "cdist_le_0.10": 0.25,
+    "agree": 0.25,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.12
+   },
+   "sn84027186": {
+    "paper": "Buchanan County Bulletin (Independence, Iowa) 1869-1891",
+    "pairs": 2,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.5,
+    "agree": 0.5,
+    "median_iou": 0.046,
+    "median_cdist_same_page": 0.732
+   },
+   "sn84027239": {
+    "paper": "North Iowa Times (McGregor, Iowa) 1867-Current",
+    "pairs": 4,
+    "same_page": 0.25,
+    "same_rel_page": 0.5,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.426
+   },
+   "sn84027329": {
+    "paper": "The Weekly Oskaloosa Herald (Oskaloosa, Iowa) 1855-1885",
+    "pairs": 9,
+    "same_page": 0.778,
+    "same_rel_page": 0.778,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.357
+   },
+   "sn84027352": {
+    "paper": "The Weekly Ottumwa Courier (Ottumwa, Iowa) 1857-1872",
+    "pairs": 2,
+    "same_page": 0.0,
+    "same_rel_page": 0.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": null
+   },
+   "sn84027398": {
+    "paper": "The Tipton Advertiser (Tipton, Cedar Co., Iowa) 1856-1962",
+    "pairs": 2,
+    "same_page": 0.5,
+    "same_rel_page": 0.5,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.397
+   },
+   "sn84027691": {
+    "paper": "The Leavenworth Weekly Times (Leavenworth, Kan.) 1870-1880",
+    "pairs": 2,
+    "same_page": 0.5,
+    "same_rel_page": 0.5,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.5,
+    "agree": 0.5,
+    "median_iou": 0.177,
+    "median_cdist_same_page": 0.055
+   },
+   "sn84028193": {
+    "paper": "Painesville Journal (Painesville, Ohio) 1871-1872",
+    "pairs": 2,
+    "same_page": 0.0,
+    "same_rel_page": 0.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": null
+   },
+   "sn84028194": {
+    "paper": "Northern Ohio Journal (Painesville, Ohio) 1872-1896",
+    "pairs": 7,
+    "same_page": 0.857,
+    "same_rel_page": 0.857,
+    "iou_ge_0.3": 0.429,
+    "cdist_le_0.10": 0.571,
+    "agree": 0.571,
+    "median_iou": 0.14,
+    "median_cdist_same_page": 0.098
+   },
+   "sn84028271": {
+    "paper": "The Wellington Enterprise (Wellington, Ohio) 1867-188?",
+    "pairs": 5,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.2,
+    "agree": 0.2,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.262
+   },
+   "sn84028272": {
+    "paper": "The Enterprise (Wellington, Ohio) 188?-1899",
+    "pairs": 4,
+    "same_page": 0.25,
+    "same_rel_page": 0.25,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.182
+   },
+   "sn84028296": {
+    "paper": "Democratic Northwest (Napoleon, Ohio) 1869-1894",
+    "pairs": 5,
+    "same_page": 1.0,
+    "same_rel_page": 0.6,
+    "iou_ge_0.3": 0.2,
+    "cdist_le_0.10": 0.4,
+    "agree": 0.4,
+    "median_iou": 0.007,
+    "median_cdist_same_page": 0.151
+   },
+   "sn84028385": {
+    "paper": "Western Reserve Chronicle (Warren, Ohio) 1855-1921",
+    "pairs": 5,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 1.0,
+    "cdist_le_0.10": 1.0,
+    "agree": 1.0,
+    "median_iou": 0.753,
+    "median_cdist_same_page": 0.012
+   },
+   "sn84028490": {
+    "paper": "The Stark County Democrat (Canton, Ohio) 1833-1912",
+    "pairs": 6,
+    "same_page": 0.833,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.468
+   },
+   "sn84028821": {
+    "paper": "Holmes County Republican (Millersburg, Holmes Co., O. [Ohio]) 1870-1895",
+    "pairs": 3,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.333,
+    "cdist_le_0.10": 0.667,
+    "agree": 0.667,
+    "median_iou": 0.031,
+    "median_cdist_same_page": 0.095
+   },
+   "sn84038485": {
+    "paper": "The Toledo Chronicle (Toledo, Tama County, Iowa) 1873-1924",
+    "pairs": 1,
+    "same_page": 1.0,
+    "same_rel_page": 0.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.694
+   },
+   "sn85026034": {
+    "paper": "The Findlay Jeffersonian (Findlay, Hancock County, Ohio) 1870-1881",
+    "pairs": 3,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.333,
+    "agree": 0.333,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.617
+   },
+   "sn85026241": {
+    "paper": "Belmont Chronicle (St. Clairsville, Ohio) 1855-1973",
+    "pairs": 2,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.715
+   },
+   "sn85026309": {
+    "paper": "Urbana Union (Urbana, Ohio) 1862-1872",
+    "pairs": 3,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.583
+   },
+   "sn85026421": {
+    "paper": "The Lake County Star (Chase, Mich.) 1873-Current",
+    "pairs": 3,
+    "same_page": 0.667,
+    "same_rel_page": 0.667,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.555
+   },
+   "sn85032573": {
+    "paper": "The Wichita City Eagle (Wichita, Kan.) 1872-1883",
+    "pairs": 3,
+    "same_page": 0.667,
+    "same_rel_page": 0.667,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.334
+   },
+   "sn85032575": {
+    "paper": "Wichita Eagle (Wichita, Kan.) 1883-1888",
+    "pairs": 1,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.162
+   },
+   "sn85033611": {
+    "paper": "The Cass County Republican (Dowagiac, Mich.) 18??-1880",
+    "pairs": 4,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.344
+   },
+   "sn85033637": {
+    "paper": "The Hillsdale Standard (Hillsdale, Mich.) 1851-1909",
+    "pairs": 1,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.455
+   },
+   "sn85038088": {
+    "paper": "The Somerset Press (Somerset, Ohio) 1873-1977",
+    "pairs": 1,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.291
+   },
+   "sn85038115": {
+    "paper": "The Spirit of Democracy (Woodsfield, Ohio) 1844-1994",
+    "pairs": 7,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.143,
+    "cdist_le_0.10": 0.143,
+    "agree": 0.143,
+    "median_iou": 0.01,
+    "median_cdist_same_page": 0.147
+   },
+   "sn85038121": {
+    "paper": "Gallipolis Journal (Gallipolis, Ohio) 1837-1919",
+    "pairs": 5,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.342
+   },
+   "sn85038158": {
+    "paper": "The Highland Weekly News (Hillsborough [Hillsboro], Highland County, Ohio) 1853-1886",
+    "pairs": 4,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.25,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.25,
+    "median_iou": 0.045,
+    "median_cdist_same_page": 0.326
+   },
+   "sn85038161": {
+    "paper": "The News-Herald (Hillsboro, Highland Co., Ohio) 1886-1973",
+    "pairs": 2,
+    "same_page": 0.0,
+    "same_rel_page": 0.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": null
+   },
+   "sn85038180": {
+    "paper": "The Jackson Standard (Jackson C.H., Ohio) 1847-1888",
+    "pairs": 2,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.439
+   },
+   "sn85038222": {
+    "paper": "The Vinton Record (M'arthur, Vinton County, Ohio) 1866-1891",
+    "pairs": 5,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 1.0,
+    "cdist_le_0.10": 1.0,
+    "agree": 1.0,
+    "median_iou": 0.619,
+    "median_cdist_same_page": 0.025
+   },
+   "sn85038229": {
+    "paper": "The Fremont Weekly Journal (Fremont, Sandusky County, Ohio) 1867-1877",
+    "pairs": 6,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.167,
+    "cdist_le_0.10": 0.333,
+    "agree": 0.333,
+    "median_iou": 0.062,
+    "median_cdist_same_page": 0.201
+   },
+   "sn85038238": {
+    "paper": "Wyandot County Republican (Upper Sandusky, Ohio) 1869-1903",
+    "pairs": 2,
+    "same_page": 0.5,
+    "same_rel_page": 0.5,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.018,
+    "median_cdist_same_page": 0.186
+   },
+   "sn85049838": {
+    "paper": "Audubon County Republican (Audubon, Audubon Co., Iowa) 1885-1894",
+    "pairs": 1,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.573
+   },
+   "sn87075000": {
+    "paper": "South-Eastern Independent (McConnelsville, Ohio) 1871-1871",
+    "pairs": 2,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.43
+   },
+   "sn87075001": {
+    "paper": "The Conservative (M'connelsville, Ohio) 1866-1871",
+    "pairs": 2,
+    "same_page": 0.5,
+    "same_rel_page": 0.5,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.5,
+    "agree": 0.5,
+    "median_iou": 0.161,
+    "median_cdist_same_page": 0.082
+   },
+   "sn87076794": {
+    "paper": "The Tiffin Tribune (Tiffin, Ohio) 1868-1887",
+    "pairs": 5,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.324
+   },
+   "sn87076843": {
+    "paper": "Perrysburg Journal (Perrysburg, Wood Co., O. [Ohio]) 186?-1965",
+    "pairs": 8,
+    "same_page": 0.875,
+    "same_rel_page": 0.875,
+    "iou_ge_0.3": 0.25,
+    "cdist_le_0.10": 0.25,
+    "agree": 0.25,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.234
+   },
+   "sn88077272": {
+    "paper": "The Eaton Democrat (Eaton, Ohio) 1875-1903",
+    "pairs": 2,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.496
+   },
+   "sn88078580": {
+    "paper": "Ashtabula Telegraph (Ashtabula, Ohio) 1874-1880",
+    "pairs": 6,
+    "same_page": 0.667,
+    "same_rel_page": 0.667,
+    "iou_ge_0.3": 0.167,
+    "cdist_le_0.10": 0.167,
+    "agree": 0.167,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.265
+   },
+   "sn88078581": {
+    "paper": "Ashtabula Weekly Telegraph (Ashtabula, Ohio) 1880-1886",
+    "pairs": 1,
+    "same_page": 0.0,
+    "same_rel_page": 0.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": null
+   },
+   "sn92056106": {
+    "paper": "Ottumwa Weekly Courier (Ottumwa, Wapello County, Iowa) 1872-1899",
+    "pairs": 1,
+    "same_page": 0.0,
+    "same_rel_page": 0.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": null
+   },
+   "sn95073194": {
+    "paper": "The Columbus Journal (Columbus, Neb.) 1874-1911",
+    "pairs": 4,
+    "same_page": 1.0,
+    "same_rel_page": 0.5,
+    "iou_ge_0.3": 0.25,
+    "cdist_le_0.10": 0.25,
+    "agree": 0.25,
+    "median_iou": 0.022,
+    "median_cdist_same_page": 0.339
+   },
+   "sn96077385": {
+    "paper": "The Times (Owosso, Mich.) 1882-1897",
+    "pairs": 2,
+    "same_page": 0.5,
+    "same_rel_page": 0.5,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.326
+   },
+   "sn98066392": {
+    "paper": "Telegram-Herald (Grand Rapids, Mich.) 18??-1892",
+    "pairs": 1,
+    "same_page": 1.0,
+    "same_rel_page": 1.0,
+    "iou_ge_0.3": 0.0,
+    "cdist_le_0.10": 0.0,
+    "agree": 0.0,
+    "median_iou": 0.0,
+    "median_cdist_same_page": 0.271
+   }
+  }
+ },
+ "extra_regions": {
+  "issues": 283,
+  "with_other_regions": 149,
+  "regions": 574,
+  "other_regions": 244,
+  "tokens_upper_bound": 219600
+ },
+ "weekly_phrases": {
+  "sn85038115": {
+   "paper": "The Spirit of Democracy (Woodsfield, Ohio) 1844-1994",
+   "issues": 8,
+   "kinds": {
+    "report:weekly": 8
+   },
+   "examples": [
+    " | SATURDAY, April 9, 1870. | CORRECTED WEEKLY | Under general heading COMME",
+    "SATURDAY, January 15, 1870. | CORRECTED WEEKLY | "
+   ]
+  },
+  "sn84028296": {
+   "paper": "Democratic Northwest (Napoleon, Ohio) 1869-1894",
+   "issues": 6,
+   "kinds": {
+    "report:weekly": 14,
+    "ocr_hint:ocr_weekly?": 1,
+    "ocr_hint:weekly": 1
+   },
+   "examples": [
+    "APOLEON, O., Nov. 24, 1886. | Corrected weekly by A. Bradley. | Apples green",
+    "eat Market. | Nov. 24, 1886 | Corrected Weekly by John Diemer. | "
+   ]
+  },
+  "sn83035595": {
+   "paper": "Delaware Gazette (Delaware, Ohio) 1855-1886",
+   "issues": 5,
+   "kinds": {
+    "report:weekly": 7,
+    "ocr_hint:weekly": 1
+   },
+   "examples": [
+    "Delaware Retail Market. |  | Corrected weekly by DONAVIN & POTWIN Wholesale",
+    "Delaware Grain Market. |  | Corrected weekly by HILLS & BUCK, Proprietors "
+   ]
+  },
+  "sn87076794": {
+   "paper": "The Tiffin Tribune (Tiffin, Ohio) 1868-1887",
+   "issues": 5,
+   "kinds": {
+    "report:weekly": 7,
+    "ocr_hint:weekly": 6
+   },
+   "examples": [
+    "TIFFIN MARKETS. |  | CORRECTED WEEKLY BY BUSINESS MEN. | Under COMM",
+    "BELLEVUE MARKETS. |  | Corrected Weekly by Higbee & Co. | Bellevue, O"
+   ]
+  },
+  "sn85038121": {
+   "paper": "Gallipolis Journal (Gallipolis, Ohio) 1837-1919",
+   "issues": 5,
+   "kinds": {
+    "report:weekly": 5,
+    "ocr_hint:weekly": 1
+   },
+   "examples": [
+    "Wholesale Market. |  | Corrected Weekly by HENKING, ALLEMONG & Co | L",
+    "Corrected Weekly by HENNING, ALLEMONG & Co Whe"
+   ]
+  },
+  "sn83035174": {
+   "paper": "The States and Union (Ashland, Ohio) 1868-1872",
+   "issues": 5,
+   "kinds": {
+    "report:weekly": 5,
+    "ocr_hint:weekly": 1
+   },
+   "examples": [
+    "ASHLAND PRICES CURRENT. | CORRECTED WEEKLY | CORRECTED WEEKLY BY STOFER ",
+    "corrected weekly bt STOFER &- KAGEY. West End "
+   ]
+  },
+  "sn85038158": {
+   "paper": "The Highland Weekly News (Hillsborough [Hillsboro], Highland County, Ohio) 1853-1886",
+   "issues": 5,
+   "kinds": {
+    "report:weekly": 5,
+    "ocr_hint:weekly": 3
+   },
+   "examples": [
+    "g Wednesday, Nov. 29, 1871. | Corrected Weekly by Scott & Roads, Wholesale a",
+    "Hillsboro Prices Current. Corrected Weekly by Scott A Roans, Wholesale a"
+   ]
+  },
+  "sn84028271": {
+   "paper": "The Wellington Enterprise (Wellington, Ohio) 1867-188?",
+   "issues": 5,
+   "kinds": {
+    "report:weekly": 9,
+    "ocr_hint:weekly": 1
+   },
+   "examples": [
+    "Wellington Produce Market. | CORRECTED WEEKLY | CORRECTED WEEKLY BY BALDWIN",
+    "Grain, Flour and Feed. | CORRECTED WEEKLY | CORRECTED WEEKLY BY H. B. H"
+   ]
+  },
+  "sn85033611": {
+   "paper": "The Cass County Republican (Dowagiac, Mich.) 18??-1880",
+   "issues": 5,
+   "kinds": {
+    "report:weekly": 5
+   },
+   "examples": [
+    "esday Morning, June 28, '76 | Corrected weekly by Cooper & Mosher. | Current",
+    "SDAY MORNING, June 26 1878. | CORRECTED WEEKLY BY F. J. MOSHER. Current pric"
+   ]
+  },
+  "sn85026309": {
+   "paper": "Urbana Union (Urbana, Ohio) 1862-1872",
+   "issues": 4,
+   "kinds": {
+    "report:weekly": 4
+   },
+   "examples": [
+    "A RETAIL MARKETS. | Carefully corrected every week | CAREFULLY CORRECTED EVERY W",
+    "ETAIL MARKETS. |  | Carefully corrected every week by S. L. P. Stone, Grocer and"
+   ]
+  },
+  "sn84027329": {
+   "paper": "The Weekly Oskaloosa Herald (Oskaloosa, Iowa) 1855-1885",
+   "issues": 4,
+   "kinds": {
+    "report:weekly": 5,
+    "ocr_hint:ocr_weekly?": 1
+   },
+   "examples": [
+    "loosa, Iowa, Jan. 13, 1870. | Corrected weekly by Mattison & Bro., Grocers a",
+    "oosa, Iowa, April 13, 1870. | Corrected weekly by Mattison & Bro., Grocers a"
+   ]
+  },
+  "sn84028385": {
+   "paper": "Western Reserve Chronicle (Warren, Ohio) 1855-1921",
+   "issues": 4,
+   "kinds": {
+    "report:weekly": 4
+   },
+   "examples": [
+    "he following are CASH prices, corrected weekly by Howe, Savage & Smith. | Bl",
+    "he following are CASH prices, corrected weekly by Howe, Savage & Smith. | Bl"
+   ]
+  },
+  "sn87076843": {
+   "paper": "Perrysburg Journal (Perrysburg, Wood Co., O. [Ohio]) 186?-1965",
+   "issues": 4,
+   "kinds": {
+    "report:weekly": 4,
+    "ocr_hint:weekly": 4
+   },
+   "examples": [
+    "RYSBURG, November 23, 1871. | CORRECTED WEEKLY BY GILBERT BEACH AND JAMES P.",
+    "CORRECTED WEEKLY BY GILBERT BEACH AND JAMES P,"
+   ]
+  },
+  "sn84024207": {
+   "paper": "The Lancaster Gazette (Lancaster, Ohio) 1863-1886",
+   "issues": 3,
+   "kinds": {
+    "report:weekly": 3,
+    "ocr_hint:ocr_weekly?": 1,
+    "ocr_hint:weekly": 1
+   },
+   "examples": [
+    "Lancaster Retail Market. | Corrected weekly | Corrected weekly by Butler,",
+    "Lancaster Retail Market. |  | Corrected weekly by BUTLER, BRO. & CO., Grocer"
+   ]
+  },
+  "sn85038238": {
+   "paper": "Wyandot County Republican (Upper Sandusky, Ohio) 1869-1903",
+   "issues": 3,
+   "kinds": {
+    "report:weekly": 3,
+    "ocr_hint:weekly": 2
+   },
+   "examples": [
+    "Markets. |  | CORRECTED WEEKLY BY PURVIANCE BARTLET | Corn s",
+    "CP 85 On ken Apples,... 40a50 CORRECTED WEEKLY BY PTJRVIANCE BARTLET FLorR(E"
+   ]
+  },
+  "sn82015854": {
+   "paper": "Knoxville Journal (Knoxville, Iowa) 1874-1986",
+   "issues": 3,
+   "kinds": {
+    "report:weekly": 3
+   },
+   "examples": [
+    "Knoxville Market. |  | CORRECTED WEEKLY BY J. G. BOCKAFELLOW, GROCER.",
+    "Knoxville Market. |  | CORRECTED WEEKLY BY ROCKAFELLOW & GREENLEE, GR"
+   ]
+  },
+  "sn85026421": {
+   "paper": "The Lake County Star (Chase, Mich.) 1873-Current",
+   "issues": 3,
+   "kinds": {
+    "report:weekly": 3
+   },
+   "examples": [
+    "win, Mich., Dec. 26, 1878. | (Corrected, weekly.) | Units printed as ditto ma",
+    "win, Mich., Nov. 27, 1879. | (Corrected, weekly.) | Found in the column immed"
+   ]
+  },
+  "sn85038161": {
+   "paper": "The News-Herald (Hillsboro, Highland Co., Ohio) 1886-1973",
+   "issues": 3,
+   "kinds": {
+    "report:weekly": 3,
+    "ocr_hint:weekly": 2
+   },
+   "examples": [
+    "ARKETS. | Tuesday, Dec. 28. | Corrected Weekly by H. Roads & Co., Wholesale ",
+    "Corrected Weekly br H. Roads A 6.. Whole sale "
+   ]
+  },
+  "sn85038180": {
+   "paper": "The Jackson Standard (Jackson C.H., Ohio) 1847-1888",
+   "issues": 2,
+   "kinds": {
+    "report:weekly": 2,
+    "ocr_hint:weekly": 1
+   },
+   "examples": [
+    "OMMERCIAL. JACKSON MARKETS. | Corrected weekly | CORRECTED WEEKLY BY RICE & ",
+    "JACKSON MARKETS. | Corrected every Tuesday | Corrected every Tuesday "
+   ]
+  },
+  "sn85038088": {
+   "paper": "The Somerset Press (Somerset, Ohio) 1873-1977",
+   "issues": 2,
+   "kinds": {
+    "report:weekly": 2
+   },
+   "examples": [
+    "MARKET REPORT. |  | CORRECTED WEEKLY BY A. R. YOST. | Local: A. R.",
+    "MARKET REPORT. |  | CORRECTED WEEKLY BY A. R. YOST. | Somerset pap"
+   ]
+  },
+  "sn84020109": {
+   "paper": "Nebraska Advertiser (Brownville, Nemaha County, N.T. [Neb.]) 1856-1882",
+   "issues": 2,
+   "kinds": {
+    "report:weekly": 2
+   },
+   "examples": [
+    "ealer; STREET MARKET\u2014PRODUCE: Corrected weekly by H. C. Lett, dealer in drug",
+    "ealer. STREET MARKET-PRODUCE: Corrected weekly by H. C. Lett, dealer in drug"
+   ]
+  },
+  "sn85033637": {
+   "paper": "The Hillsdale Standard (Hillsdale, Mich.) 1851-1909",
+   "issues": 2,
+   "kinds": {
+    "report:weekly": 2
+   },
+   "examples": [
+    "MARKETS. | Corrected every Monday ... HILLSDALE, Aug. 22, 18",
+    "S. / HILLSDALE QUOTATIONS. | [Corrected every Monday Afternoon.] |  | Opening p"
+   ]
+  },
+  "2010270502": {
+   "paper": "Lincoln County Tribune (North Platte, Neb.) 1885-1890",
+   "issues": 2,
+   "kinds": {
+    "report:weekly": 3,
+    "ocr_hint:ocr_weekly?": 1
+   },
+   "examples": [
+    "NORTH PLATTE MARKETS. | Corrected weekly |  | Selling price.",
+    "SEIXrXG PRICE. CORRECTED WXKXT.T. Corn, per cwt -tSSmm Oats,"
+   ]
+  },
+  "sn85026241": {
+   "paper": "Belmont Chronicle (St. Clairsville, Ohio) 1855-1973",
+   "issues": 1,
+   "kinds": {
+    "report:weekly": 1
+   },
+   "examples": [
+    " | WHEELING, April 12, 187? | Corrected every Wednesday morning by a leading Whole"
+   ]
+  },
+  "sn82016419": {
+   "paper": "The Emporia News (Emporia, Kan.) 1859-1881",
+   "issues": 1,
+   "kinds": {
+    "report:weekly": 1
+   },
+   "examples": [
+    "EMPORIA MARKETS. | Corrected weekly. |  | Report also has Emporia"
+   ]
+  },
+  "sn84027186": {
+   "paper": "Buchanan County Bulletin (Independence, Iowa) 1869-1891",
+   "issues": 1,
+   "kinds": {
+    "ocr_hint:weekly": 1
+   },
+   "examples": [
+    "CORRECTED WEEKLY. Examine these Goods, Compare"
+   ]
+  },
+  "sn83040340": {
+   "paper": "The Iola Register (Iola, Allen County, Kansas) 1875-1902",
+   "issues": 1,
+   "kinds": {
+    "report:weekly": 1
+   },
+   "examples": [
+    "IOLA MARKET REPORTS. | corrected every Friday morning at 11 o'clock | Th"
+   ]
+  },
+  "sn2003060105": {
+   "paper": "The Owosso Times (Owosso, Mich.) 18??-1882",
+   "issues": 1,
+   "kinds": {
+    "report:weekly": 1
+   },
+   "examples": [
+    "OWOSSO CITY MARKET. | CORRECTED WEEKLY |  | "
+   ]
+  },
+  "sn2006060001": {
+   "paper": "Weekly Expositor (Brockway Centre, Mich.) 1882-1894",
+   "issues": 1,
+   "kinds": {
+    "report:weekly": 1,
+    "ocr_hint:weekly": 1
+   },
+   "examples": [
+    "KWAY CENTRE MARKET. | Reports corrected every Wednesday | Reports corrected every ",
+    "Ucports corrected every Wednesday by O. W Nol White Wheat S3"
+   ]
+  },
+  "sn94056415": {
+   "paper": "The McCook Tribune (McCook, Neb.) 1886-1936",
+   "issues": 1,
+   "kinds": {
+    "report:weekly": 1
+   },
+   "examples": [
+    "McCOOK GRAIN MARKET. | Corrected every Thursday morning. |  | "
+   ]
+  },
+  "sn96076998": {
+   "paper": "Crawford Avalanche (Grayling, Mich.) 1879-19??",
+   "issues": 1,
+   "kinds": {
+    "report:weekly": 1
+   },
+   "examples": [
+    " Hanson & Co's. Price List | (Corrected Weekly.) | Salling, Hanson & Co. | L"
+   ]
+  },
+  "2018270201": {
+   "paper": "The Sioux County Journal (Harrison, Nebraska) 1888-1899",
+   "issues": 1,
+   "kinds": {
+    "report:weekly": 1,
+    "ocr_hint:weekly": 1
+   },
+   "examples": [
+    "HARRISON MARKET. | Corrected every Thursday. |  | ",
+    "Corrected every Thursday. I -Hippy New Year to all."
+   ]
+  },
+  "sn96077385": {
+   "paper": "The Times (Owosso, Mich.) 1882-1897",
+   "issues": 1,
+   "kinds": {
+    "report:weekly": 1,
+    "ocr_hint:weekly": 1
+   },
+   "examples": [
+    "Owosso Markets. | CORRECTED EVERY FRIDAY MORNING. |  | One digit in",
+    "CORRECTED EVERY FRIDAY MOltNlNO. uuuer.per . .. 1"
+   ]
+  }
+ },
+ "replay": {
+  "min_agree_2": {
+   "summary": {
+    "all_pinned_issues": {
+     "issues": 25,
+     "regions": 43,
+     "dropped": 10,
+     "fallbacks": 12,
+     "local_reports": 33,
+     "local_seen_before": 32,
+     "local_kept": 31,
+     "local_kept_share": 0.9688,
+     "rows_lost": 1,
+     "tokens_saved": 9000
+    },
+    "with_local": {
+     "issues": 17,
+     "regions": 33,
+     "dropped": 10,
+     "fallbacks": 4,
+     "local_reports": 33,
+     "local_seen_before": 32,
+     "local_kept": 31,
+     "local_kept_share": 0.9688,
+     "rows_lost": 1,
+     "tokens_saved": 9000
+    },
+    "distant_only": {
+     "issues": 3,
+     "regions": 4,
+     "dropped": 0,
+     "fallbacks": 3,
+     "local_reports": 0,
+     "local_seen_before": 0,
+     "local_kept": 0,
+     "local_kept_share": null,
+     "rows_lost": 0,
+     "tokens_saved": 0
+    },
+    "no_report": {
+     "issues": 5,
+     "regions": 6,
+     "dropped": 0,
+     "fallbacks": 5,
+     "local_reports": 0,
+     "local_seen_before": 0,
+     "local_kept": 0,
+     "local_kept_share": null,
+     "rows_lost": 0,
+     "tokens_saved": 0
+    }
+   },
+   "papers_pinned_at_end": 10,
+   "lost": [
+    {
+     "id": "ML_sn84028385_18700413e1",
+     "lccn": "sn84028385",
+     "regions": 4,
+     "dropped": 3,
+     "fallback": false,
+     "local_reports": 3,
+     "local_seen_before": 3,
+     "local_kept": 2,
+     "lost": [
+      {
+       "page_seq": 4,
+       "bbox": [
+        0.545,
+        0.69,
+        0.645,
+        0.914
+       ],
+       "heading": "ATTENTION FARMERS,",
+       "rows": 1
+      }
+     ],
+     "distant_only": false,
+     "no_report": false
+    }
+   ]
+  },
+  "min_agree_3": {
+   "summary": {
+    "all_pinned_issues": {
+     "issues": 9,
+     "regions": 16,
+     "dropped": 5,
+     "fallbacks": 2,
+     "local_reports": 17,
+     "local_seen_before": 16,
+     "local_kept": 15,
+     "local_kept_share": 0.9375,
+     "rows_lost": 1,
+     "tokens_saved": 4500
+    },
+    "with_local": {
+     "issues": 7,
+     "regions": 13,
+     "dropped": 5,
+     "fallbacks": 0,
+     "local_reports": 17,
+     "local_seen_before": 16,
+     "local_kept": 15,
+     "local_kept_share": 0.9375,
+     "rows_lost": 1,
+     "tokens_saved": 4500
+    },
+    "distant_only": {
+     "issues": 0,
+     "regions": 0,
+     "dropped": 0,
+     "fallbacks": 0,
+     "local_reports": 0,
+     "local_seen_before": 0,
+     "local_kept": 0,
+     "local_kept_share": null,
+     "rows_lost": 0,
+     "tokens_saved": 0
+    },
+    "no_report": {
+     "issues": 2,
+     "regions": 3,
+     "dropped": 0,
+     "fallbacks": 2,
+     "local_reports": 0,
+     "local_seen_before": 0,
+     "local_kept": 0,
+     "local_kept_share": null,
+     "rows_lost": 0,
+     "tokens_saved": 0
+    }
+   },
+   "papers_pinned_at_end": 6,
+   "lost": [
+    {
+     "id": "ML_sn84028385_18700413e1",
+     "lccn": "sn84028385",
+     "regions": 4,
+     "dropped": 3,
+     "fallback": false,
+     "local_reports": 3,
+     "local_seen_before": 3,
+     "local_kept": 2,
+     "lost": [
+      {
+       "page_seq": 4,
+       "bbox": [
+        0.545,
+        0.69,
+        0.645,
+        0.914
+       ],
+       "heading": "ATTENTION FARMERS,",
+       "rows": 1
+      }
+     ],
+     "distant_only": false,
+     "no_report": false
+    }
+   ]
+  },
+  "min_agree_4": {
+   "summary": {
+    "all_pinned_issues": {
+     "issues": 5,
+     "regions": 8,
+     "dropped": 2,
+     "fallbacks": 1,
+     "local_reports": 9,
+     "local_seen_before": 8,
+     "local_kept": 8,
+     "local_kept_share": 1.0,
+     "rows_lost": 0,
+     "tokens_saved": 1800
+    },
+    "with_local": {
+     "issues": 4,
+     "regions": 6,
+     "dropped": 2,
+     "fallbacks": 0,
+     "local_reports": 9,
+     "local_seen_before": 8,
+     "local_kept": 8,
+     "local_kept_share": 1.0,
+     "rows_lost": 0,
+     "tokens_saved": 1800
+    },
+    "distant_only": {
+     "issues": 0,
+     "regions": 0,
+     "dropped": 0,
+     "fallbacks": 0,
+     "local_reports": 0,
+     "local_seen_before": 0,
+     "local_kept": 0,
+     "local_kept_share": null,
+     "rows_lost": 0,
+     "tokens_saved": 0
+    },
+    "no_report": {
+     "issues": 1,
+     "regions": 2,
+     "dropped": 0,
+     "fallbacks": 1,
+     "local_reports": 0,
+     "local_seen_before": 0,
+     "local_kept": 0,
+     "local_kept_share": null,
+     "rows_lost": 0,
+     "tokens_saved": 0
+    }
+   },
+   "papers_pinned_at_end": 3,
+   "lost": []
+  }
+ },
+ "pairs": [
+  {
+   "lccn": "sn85038222",
+   "a": "ML_sn85038222_18700113e1",
+   "b": "ML_sn85038222_18700414e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.677,
+   "cdist": 0.019,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038222",
+   "a": "ML_sn85038222_18700414e1",
+   "b": "ML_sn85038222_18711230e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.754,
+   "cdist": 0.016,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038222",
+   "a": "ML_sn85038222_18711230e1",
+   "b": "ML_sn85038222_18721121e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.619,
+   "cdist": 0.025,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038222",
+   "a": "ML_sn85038222_18721121e1",
+   "b": "ML_sn85038222_18730828e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.535,
+   "cdist": 0.04,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038222",
+   "a": "ML_sn85038222_18730828e1",
+   "b": "ML_sn85038222_18740528e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.579,
+   "cdist": 0.033,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn83035083",
+   "a": "ML_sn83035083_18700113e1",
+   "b": "ML_sn83035083_18711130e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.694,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn83035083",
+   "a": "ML_sn83035083_18711130e1",
+   "b": "ML_sn83035083_18720530e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.255,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn83035083",
+   "a": "ML_sn83035083_18720530e1",
+   "b": "ML_sn83035083_18781226e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.234,
+   "cdist": 0.092,
+   "years": 6,
+   "era": 1870
+  },
+  {
+   "lccn": "sn83035083",
+   "a": "ML_sn83035083_18781226e1",
+   "b": "ML_sn83035083_18790828e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.529,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn83035595",
+   "a": "ML_sn83035595_18700114e1",
+   "b": "ML_sn83035595_18700415e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.181,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn83035595",
+   "a": "ML_sn83035595_18700415e1",
+   "b": "ML_sn83035595_18700826e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.357,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn83035595",
+   "a": "ML_sn83035595_18700826e1",
+   "b": "ML_sn83035595_18701125e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.448,
+   "cdist": 0.033,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn83035595",
+   "a": "ML_sn83035595_18701125e1",
+   "b": "ML_sn83035595_18701230e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.108,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn83035595",
+   "a": "ML_sn83035595_18701230e1",
+   "b": "ML_sn83035595_18710331e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.504,
+   "cdist": 0.016,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn87076794",
+   "a": "ML_sn87076794_18700114e1",
+   "b": "ML_sn87076794_18700415e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.502,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn87076794",
+   "a": "ML_sn87076794_18700415e1",
+   "b": "ML_sn87076794_18700610e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.013,
+   "cdist": 0.102,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn87076794",
+   "a": "ML_sn87076794_18700610e1",
+   "b": "ML_sn87076794_18711130e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.131,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn87076794",
+   "a": "ML_sn87076794_18711130e1",
+   "b": "ML_sn87076794_18781226e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.578,
+   "years": 7,
+   "era": 1870
+  },
+  {
+   "lccn": "sn87076794",
+   "a": "ML_sn87076794_18781226e1",
+   "b": "ML_sn87076794_18790424e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.324,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85026241",
+   "a": "ML_sn85026241_18700414e1",
+   "b": "ML_sn85026241_18711130e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.715,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85026241",
+   "a": "ML_sn85026241_18711130e1",
+   "b": "ML_sn85026241_18720521e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.223,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038121",
+   "a": "ML_sn85038121_18700120e1",
+   "b": "ML_sn85038121_18731225e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.342,
+   "years": 3,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038121",
+   "a": "ML_sn85038121_18731225e1",
+   "b": "ML_sn85038121_18741126e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.283,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038121",
+   "a": "ML_sn85038121_18741126e1",
+   "b": "ML_sn85038121_18750826e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.322,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038121",
+   "a": "ML_sn85038121_18750826e1",
+   "b": "ML_sn85038121_18760525e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.382,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038121",
+   "a": "ML_sn85038121_18760525e1",
+   "b": "ML_sn85038121_18800826e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.599,
+   "years": 4,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028490",
+   "a": "ML_sn84028490_18700112e1",
+   "b": "ML_sn84028490_18700420e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.425,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028490",
+   "a": "ML_sn84028490_18700420e1",
+   "b": "ML_sn84028490_18700713e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.929,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028490",
+   "a": "ML_sn84028490_18700713e1",
+   "b": "ML_sn84028490_18700831e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.468,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028490",
+   "a": "ML_sn84028490_18700831e1",
+   "b": "ML_sn84028490_18701021e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.016,
+   "cdist": 0.107,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028490",
+   "a": "ML_sn84028490_18701021e1",
+   "b": "ML_sn84028490_18710525e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.836,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028490",
+   "a": "ML_sn84028490_18710525e1",
+   "b": "ML_sn84028490_18781226e1",
+   "same_n_pages": false,
+   "n_pages": [
+    4,
+    9
+   ],
+   "same_page": false,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 7,
+   "era": 1870
+  },
+  {
+   "lccn": "sn82015486",
+   "a": "ML_sn82015486_18700113e1",
+   "b": "ML_sn82015486_18700414e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.656,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn82015486",
+   "a": "ML_sn82015486_18700414e1",
+   "b": "ML_sn82015486_18701124e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.708,
+   "cdist": 0.019,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn82015486",
+   "a": "ML_sn82015486_18701124e1",
+   "b": "ML_sn82015486_18710525e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.536,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn82015486",
+   "a": "ML_sn82015486_18710525e1",
+   "b": "ML_sn82015486_18711228e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038115",
+   "a": "ML_sn85038115_18700118e1",
+   "b": "ML_sn85038115_18700412e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.01,
+   "cdist": 0.147,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038115",
+   "a": "ML_sn85038115_18700412e1",
+   "b": "ML_sn85038115_18711128e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.053,
+   "cdist": 0.111,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038115",
+   "a": "ML_sn85038115_18711128e1",
+   "b": "ML_sn85038115_18781231e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.468,
+   "years": 7,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038115",
+   "a": "ML_sn85038115_18781231e1",
+   "b": "ML_sn85038115_18790826e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.03,
+   "cdist": 0.113,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038115",
+   "a": "ML_sn85038115_18790826e1",
+   "b": "ML_sn85038115_18800831e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.35,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038115",
+   "a": "ML_sn85038115_18800831e1",
+   "b": "ML_sn85038115_18810531e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.168,
+   "years": 1,
+   "era": 1880
+  },
+  {
+   "lccn": "sn85038115",
+   "a": "ML_sn85038115_18810531e1",
+   "b": "ML_sn85038115_18851229e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.646,
+   "cdist": 0.006,
+   "years": 4,
+   "era": 1880
+  },
+  {
+   "lccn": "sn85038229",
+   "a": "ML_sn85038229_18700114e1",
+   "b": "ML_sn85038229_18700415e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.099,
+   "cdist": 0.092,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038229",
+   "a": "ML_sn85038229_18700415e1",
+   "b": "ML_sn85038229_18700715e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.453,
+   "cdist": 0.08,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038229",
+   "a": "ML_sn85038229_18700715e1",
+   "b": "ML_sn85038229_18711229e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.399,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038229",
+   "a": "ML_sn85038229_18711229e1",
+   "b": "ML_sn85038229_18721129e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.201,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038229",
+   "a": "ML_sn85038229_18721129e1",
+   "b": "ML_sn85038229_18730829e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.062,
+   "cdist": 0.121,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038229",
+   "a": "ML_sn85038229_18730829e1",
+   "b": "ML_sn85038229_18740529e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.426,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn83035174",
+   "a": "ML_sn83035174_18700119e1",
+   "b": "ML_sn83035174_18700413e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.07,
+   "cdist": 0.117,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn83035174",
+   "a": "ML_sn83035174_18700413e1",
+   "b": "ML_sn83035174_18701130e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.4,
+   "cdist": 0.064,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn83035174",
+   "a": "ML_sn83035174_18701130e1",
+   "b": "ML_sn83035174_18710830e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.212,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn83035174",
+   "a": "ML_sn83035174_18710830e1",
+   "b": "ML_sn83035174_18711227e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.448,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84024207",
+   "a": "ML_sn84024207_18700113e1",
+   "b": "ML_sn84024207_18700224e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84024207",
+   "a": "ML_sn84024207_18700224e1",
+   "b": "ML_sn84024207_18700512e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.194,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84024207",
+   "a": "ML_sn84024207_18700512e1",
+   "b": "ML_sn84024207_18700623e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.12,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84024207",
+   "a": "ML_sn84024207_18700623e1",
+   "b": "ML_sn84024207_18700630e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.639,
+   "cdist": 0.029,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84027352",
+   "a": "ML_sn84027352_18700113e1",
+   "b": "ML_sn84027352_18700825e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84027352",
+   "a": "ML_sn84027352_18700825e1",
+   "b": "ML_sn84027352_18721121e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 2,
+   "era": 1870
+  },
+  {
+   "lccn": "sn82016419",
+   "a": "ML_sn82016419_18700114e1",
+   "b": "ML_sn82016419_18700715e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn82016419",
+   "a": "ML_sn82016419_18700715e1",
+   "b": "ML_sn82016419_18711124e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.489,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn82016419",
+   "a": "ML_sn82016419_18711124e1",
+   "b": "ML_sn82016419_18720531e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn82016419",
+   "a": "ML_sn82016419_18720531e1",
+   "b": "ML_sn82016419_18781227e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 6,
+   "era": 1870
+  },
+  {
+   "lccn": "sn82016419",
+   "a": "ML_sn82016419_18781227e1",
+   "b": "ML_sn82016419_18790829e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.263,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn82016419",
+   "a": "ML_sn82016419_18790829e1",
+   "b": "ML_sn82016419_18801126e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn82016419",
+   "a": "ML_sn82016419_18801126e1",
+   "b": "ML_sn82016419_18801231e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 0,
+   "era": 1880
+  },
+  {
+   "lccn": "sn82016419",
+   "a": "ML_sn82016419_18801231e1",
+   "b": "ML_sn82016419_18810527e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 1,
+   "era": 1880
+  },
+  {
+   "lccn": "sn84028385",
+   "a": "ML_sn84028385_18700112e1",
+   "b": "ML_sn84028385_18700413e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.568,
+   "cdist": 0.024,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028385",
+   "a": "ML_sn84028385_18700413e1",
+   "b": "ML_sn84028385_18700525e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.778,
+   "cdist": 0.004,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028385",
+   "a": "ML_sn84028385_18700525e1",
+   "b": "ML_sn84028385_18700713e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.565,
+   "cdist": 0.021,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028385",
+   "a": "ML_sn84028385_18700713e1",
+   "b": "ML_sn84028385_18721127e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.753,
+   "cdist": 0.01,
+   "years": 2,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028385",
+   "a": "ML_sn84028385_18721127e1",
+   "b": "ML_sn84028385_18730723e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.767,
+   "cdist": 0.012,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85026309",
+   "a": "ML_sn85026309_18700112e1",
+   "b": "ML_sn85026309_18700713e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.787,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85026309",
+   "a": "ML_sn85026309_18700713e1",
+   "b": "ML_sn85026309_18701130e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.329,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85026309",
+   "a": "ML_sn85026309_18701130e1",
+   "b": "ML_sn85026309_18711227e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.583,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84027329",
+   "a": "ML_sn84027329_18700113e1",
+   "b": "ML_sn84027329_18700414e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.19,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84027329",
+   "a": "ML_sn84027329_18700414e1",
+   "b": "ML_sn84027329_18711130e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.15,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84027329",
+   "a": "ML_sn84027329_18711130e1",
+   "b": "ML_sn84027329_18720530e1",
+   "same_n_pages": false,
+   "n_pages": [
+    4,
+    5
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.357,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84027329",
+   "a": "ML_sn84027329_18720530e1",
+   "b": "ML_sn84027329_18781226e1",
+   "same_n_pages": false,
+   "n_pages": [
+    5,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.599,
+   "years": 6,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84027329",
+   "a": "ML_sn84027329_18781226e1",
+   "b": "ML_sn84027329_18790828e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.269,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84027329",
+   "a": "ML_sn84027329_18790828e1",
+   "b": "ML_sn84027329_18801230e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.566,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84027329",
+   "a": "ML_sn84027329_18801230e1",
+   "b": "ML_sn84027329_18811124e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 1,
+   "era": 1880
+  },
+  {
+   "lccn": "sn84027329",
+   "a": "ML_sn84027329_18811124e1",
+   "b": "ML_sn84027329_18820831e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 1,
+   "era": 1880
+  },
+  {
+   "lccn": "sn84027329",
+   "a": "ML_sn84027329_18820831e1",
+   "b": "ML_sn84027329_18850423e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.441,
+   "years": 3,
+   "era": 1880
+  },
+  {
+   "lccn": "sn87075001",
+   "a": "ML_sn87075001_18700415e1",
+   "b": "ML_sn87075001_18700812e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn87075001",
+   "a": "ML_sn87075001_18700812e1",
+   "b": "ML_sn87075001_18700826e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.161,
+   "cdist": 0.082,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84027239",
+   "a": "ML_sn84027239_18700216e1",
+   "b": "ML_sn84027239_18700223e1",
+   "same_n_pages": false,
+   "n_pages": [
+    6,
+    3
+   ],
+   "same_page": true,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 0.426,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84027239",
+   "a": "ML_sn84027239_18700223e1",
+   "b": "ML_sn84027239_18700518e1",
+   "same_n_pages": false,
+   "n_pages": [
+    3,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84027239",
+   "a": "ML_sn84027239_18700518e1",
+   "b": "ML_sn84027239_18700525e1",
+   "same_n_pages": false,
+   "n_pages": [
+    4,
+    6
+   ],
+   "same_page": false,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84027239",
+   "a": "ML_sn84027239_18700525e1",
+   "b": "ML_sn84027239_18700720e1",
+   "same_n_pages": false,
+   "n_pages": [
+    6,
+    5
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038238",
+   "a": "ML_sn85038238_18701104e1",
+   "b": "ML_sn85038238_18711228e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038238",
+   "a": "ML_sn85038238_18711228e1",
+   "b": "ML_sn85038238_18730327e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.018,
+   "cdist": 0.186,
+   "years": 2,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038158",
+   "a": "ML_sn85038158_18711130e1",
+   "b": "ML_sn85038158_18720530e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.451,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038158",
+   "a": "ML_sn85038158_18720530e1",
+   "b": "ML_sn85038158_18781226e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.326,
+   "years": 6,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038158",
+   "a": "ML_sn85038158_18781226e1",
+   "b": "ML_sn85038158_18790828e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.402,
+   "cdist": 0.102,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038158",
+   "a": "ML_sn85038158_18790828e1",
+   "b": "ML_sn85038158_18801125e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.045,
+   "cdist": 0.244,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn87075000",
+   "a": "ML_sn87075000_18710825e1",
+   "b": "ML_sn87075000_18711117e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.411,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn87075000",
+   "a": "ML_sn87075000_18711117e1",
+   "b": "ML_sn87075000_18711124e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.43,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn87076843",
+   "a": "ML_sn87076843_18700114e1",
+   "b": "ML_sn87076843_18700415e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.581,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn87076843",
+   "a": "ML_sn87076843_18700415e1",
+   "b": "ML_sn87076843_18711124e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.186,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn87076843",
+   "a": "ML_sn87076843_18711124e1",
+   "b": "ML_sn87076843_18720531e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.551,
+   "cdist": 0.023,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn87076843",
+   "a": "ML_sn87076843_18720531e1",
+   "b": "ML_sn87076843_18781227e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.234,
+   "years": 6,
+   "era": 1870
+  },
+  {
+   "lccn": "sn87076843",
+   "a": "ML_sn87076843_18781227e1",
+   "b": "ML_sn87076843_18790829e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.304,
+   "cdist": 0.032,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn87076843",
+   "a": "ML_sn87076843_18790829e1",
+   "b": "ML_sn87076843_18830718e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.696,
+   "years": 4,
+   "era": 1870
+  },
+  {
+   "lccn": "sn87076843",
+   "a": "ML_sn87076843_18830718e1",
+   "b": "ML_sn87076843_18870414e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.585,
+   "years": 4,
+   "era": 1880
+  },
+  {
+   "lccn": "sn87076843",
+   "a": "ML_sn87076843_18870414e1",
+   "b": "ML_sn87076843_18900305e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 3,
+   "era": 1880
+  },
+  {
+   "lccn": "sn84028193",
+   "a": "ML_sn84028193_18711125e1",
+   "b": "ML_sn84028193_18711230e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028193",
+   "a": "ML_sn84028193_18711230e1",
+   "b": "ML_sn84028193_18720302e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028821",
+   "a": "ML_sn84028821_18711228e1",
+   "b": "ML_sn84028821_18721128e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.616,
+   "cdist": 0.019,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028821",
+   "a": "ML_sn84028821_18721128e1",
+   "b": "ML_sn84028821_18730828e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.031,
+   "cdist": 0.095,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028821",
+   "a": "ML_sn84028821_18730828e1",
+   "b": "ML_sn84028821_18740528e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.319,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028194",
+   "a": "ML_sn84028194_18720831e1",
+   "b": "ML_sn84028194_18730531e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.299,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028194",
+   "a": "ML_sn84028194_18730531e1",
+   "b": "ML_sn84028194_18781228e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 5,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028194",
+   "a": "ML_sn84028194_18781228e1",
+   "b": "ML_sn84028194_18791129e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.358,
+   "cdist": 0.024,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028194",
+   "a": "ML_sn84028194_18791129e1",
+   "b": "ML_sn84028194_18800228e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.14,
+   "cdist": 0.098,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028194",
+   "a": "ML_sn84028194_18800228e1",
+   "b": "ML_sn84028194_18800529e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.711,
+   "cdist": 0.014,
+   "years": 0,
+   "era": 1880
+  },
+  {
+   "lccn": "sn84028194",
+   "a": "ML_sn84028194_18800529e1",
+   "b": "ML_sn84028194_18800619e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.855,
+   "cdist": 0.009,
+   "years": 0,
+   "era": 1880
+  },
+  {
+   "lccn": "sn84028194",
+   "a": "ML_sn84028194_18800619e1",
+   "b": "ML_sn84028194_18800626e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.391,
+   "years": 0,
+   "era": 1880
+  },
+  {
+   "lccn": "sn85032573",
+   "a": "ML_sn85032573_18730529e1",
+   "b": "ML_sn85032573_18781226e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 5,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85032573",
+   "a": "ML_sn85032573_18781226e1",
+   "b": "ML_sn85032573_18811124e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.334,
+   "years": 3,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85032573",
+   "a": "ML_sn85032573_18811124e1",
+   "b": "ML_sn85032573_18820831e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.14,
+   "years": 1,
+   "era": 1880
+  },
+  {
+   "lccn": "sn85026421",
+   "a": "ML_sn85026421_18730828e1",
+   "b": "ML_sn85026421_18781226e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 5,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85026421",
+   "a": "ML_sn85026421_18781226e1",
+   "b": "ML_sn85026421_18791127e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.263,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85026421",
+   "a": "ML_sn85026421_18791127e1",
+   "b": "ML_sn85026421_18800826e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.555,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85026034",
+   "a": "ML_sn85026034_18721129e1",
+   "b": "ML_sn85026034_18730829e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.136,
+   "cdist": 0.075,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85026034",
+   "a": "ML_sn85026034_18730829e1",
+   "b": "ML_sn85026034_18740529e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.617,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85026034",
+   "a": "ML_sn85026034_18740529e1",
+   "b": "ML_sn85026034_18781227e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.634,
+   "years": 4,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038180",
+   "a": "ML_sn85038180_18730828e1",
+   "b": "ML_sn85038180_18740528e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.351,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038180",
+   "a": "ML_sn85038180_18740528e1",
+   "b": "ML_sn85038180_18800527e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.439,
+   "years": 6,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84027186",
+   "a": "ML_sn84027186_18700415e1",
+   "b": "ML_sn84027186_18730530e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.046,
+   "cdist": 0.09,
+   "years": 3,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84027186",
+   "a": "ML_sn84027186_18730530e1",
+   "b": "ML_sn84027186_18781227e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.732,
+   "years": 5,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85038088",
+   "a": "ML_sn85038088_18731128e1",
+   "b": "ML_sn85038088_18740529e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.291,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84027398",
+   "a": "ML_sn84027398_18721128e1",
+   "b": "ML_sn84027398_18730828e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84027398",
+   "a": "ML_sn84027398_18730828e1",
+   "b": "ML_sn84027398_18740528e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.397,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn88077272",
+   "a": "ML_sn88077272_18750826e1",
+   "b": "ML_sn88077272_18851231e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.496,
+   "years": 10,
+   "era": 1870
+  },
+  {
+   "lccn": "sn88077272",
+   "a": "ML_sn88077272_18851231e1",
+   "b": "ML_sn88077272_18861125e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.475,
+   "years": 1,
+   "era": 1880
+  },
+  {
+   "lccn": "sn83040340",
+   "a": "ML_sn83040340_18760527e1",
+   "b": "ML_sn83040340_18781227e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.034,
+   "cdist": 0.131,
+   "years": 2,
+   "era": 1870
+  },
+  {
+   "lccn": "sn82015854",
+   "a": "ML_sn82015854_18741231e1",
+   "b": "ML_sn82015854_18750527e1",
+   "same_n_pages": true,
+   "n_pages": [
+    8,
+    8
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn82015854",
+   "a": "ML_sn82015854_18750527e1",
+   "b": "ML_sn82015854_18760831e1",
+   "same_n_pages": false,
+   "n_pages": [
+    8,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84038485",
+   "a": "ML_sn84038485_18750826e1",
+   "b": "ML_sn84038485_18780530e1",
+   "same_n_pages": false,
+   "n_pages": [
+    5,
+    8
+   ],
+   "same_page": true,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 0.694,
+   "years": 3,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84020109",
+   "a": "ML_sn84020109_18781226e1",
+   "b": "ML_sn84020109_18790828e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.47,
+   "cdist": 0.076,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84020109",
+   "a": "ML_sn84020109_18790828e1",
+   "b": "ML_sn84020109_18800527e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.484,
+   "cdist": 0.081,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn92056106",
+   "a": "ML_sn92056106_18740528e1",
+   "b": "ML_sn92056106_18781225e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 4,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85033637",
+   "a": "ML_sn85033637_18760829e1",
+   "b": "ML_sn85033637_18790930e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.455,
+   "years": 3,
+   "era": 1870
+  },
+  {
+   "lccn": "sn88078580",
+   "a": "ML_sn88078580_18741128e1",
+   "b": "ML_sn88078580_18750528e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.14,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn88078580",
+   "a": "ML_sn88078580_18750528e1",
+   "b": "ML_sn88078580_18790829e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.469,
+   "years": 4,
+   "era": 1870
+  },
+  {
+   "lccn": "sn88078580",
+   "a": "ML_sn88078580_18790829e1",
+   "b": "ML_sn88078580_18800130e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.265,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn88078580",
+   "a": "ML_sn88078580_18800130e1",
+   "b": "ML_sn88078580_18800206e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 0,
+   "era": 1880
+  },
+  {
+   "lccn": "sn88078580",
+   "a": "ML_sn88078580_18800206e1",
+   "b": "ML_sn88078580_18800213e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 0,
+   "era": 1880
+  },
+  {
+   "lccn": "sn88078580",
+   "a": "ML_sn88078580_18800213e1",
+   "b": "ML_sn88078580_18800220e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.398,
+   "cdist": 0.07,
+   "years": 0,
+   "era": 1880
+  },
+  {
+   "lccn": "sn95073194",
+   "a": "ML_sn95073194_18780828e1",
+   "b": "ML_sn95073194_18790528e1",
+   "same_n_pages": false,
+   "n_pages": [
+    4,
+    6
+   ],
+   "same_page": true,
+   "same_rel_page": false,
+   "iou": 0.516,
+   "cdist": 0.041,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn95073194",
+   "a": "ML_sn95073194_18790528e1",
+   "b": "ML_sn95073194_18791126e1",
+   "same_n_pages": false,
+   "n_pages": [
+    6,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 0.339,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn95073194",
+   "a": "ML_sn95073194_18791126e1",
+   "b": "ML_sn95073194_18861124e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.022,
+   "cdist": 0.143,
+   "years": 7,
+   "era": 1870
+  },
+  {
+   "lccn": "sn95073194",
+   "a": "ML_sn95073194_18861124e1",
+   "b": "ML_sn95073194_18930830e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.642,
+   "years": 7,
+   "era": 1880
+  },
+  {
+   "lccn": "sn84027691",
+   "a": "ML_sn84027691_18711130e1",
+   "b": "ML_sn84027691_18781226e1",
+   "same_n_pages": false,
+   "n_pages": [
+    4,
+    6
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 7,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84027691",
+   "a": "ML_sn84027691_18781226e1",
+   "b": "ML_sn84027691_18800101e1",
+   "same_n_pages": true,
+   "n_pages": [
+    6,
+    6
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.177,
+   "cdist": 0.055,
+   "years": 2,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028271",
+   "a": "ML_sn84028271_18790529e1",
+   "b": "ML_sn84028271_18790828e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.194,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028271",
+   "a": "ML_sn84028271_18790828e1",
+   "b": "ML_sn84028271_18791127e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.262,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028271",
+   "a": "ML_sn84028271_18791127e1",
+   "b": "ML_sn84028271_18791225e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.229,
+   "cdist": 0.041,
+   "years": 0,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028271",
+   "a": "ML_sn84028271_18791225e1",
+   "b": "ML_sn84028271_18801230e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.328,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn84028271",
+   "a": "ML_sn84028271_18801230e1",
+   "b": "ML_sn84028271_18811130e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.527,
+   "years": 1,
+   "era": 1880
+  },
+  {
+   "lccn": "sn85033611",
+   "a": "ML_sn85033611_18760706e1",
+   "b": "ML_sn85033611_18780626e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.379,
+   "years": 2,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85033611",
+   "a": "ML_sn85033611_18780626e1",
+   "b": "ML_sn85033611_18790702e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.344,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85033611",
+   "a": "ML_sn85033611_18790702e1",
+   "b": "ML_sn85033611_18800630e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.23,
+   "years": 1,
+   "era": 1870
+  },
+  {
+   "lccn": "sn85033611",
+   "a": "ML_sn85033611_18800630e1",
+   "b": "ML_sn85033611_18800818e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.339,
+   "years": 0,
+   "era": 1880
+  },
+  {
+   "lccn": "sn2003060105",
+   "a": "ML_sn2003060105_18810826e1",
+   "b": "ML_sn2003060105_18811230e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.574,
+   "years": 0,
+   "era": 1880
+  },
+  {
+   "lccn": "sn2003060105",
+   "a": "ML_sn2003060105_18811230e1",
+   "b": "ML_sn2003060105_18820324e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.22,
+   "years": 1,
+   "era": 1880
+  },
+  {
+   "lccn": "sn88078581",
+   "a": "ML_sn88078581_18800528e1",
+   "b": "ML_sn88078581_18800827e1",
+   "same_n_pages": true,
+   "n_pages": [
+    8,
+    8
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 0,
+   "era": 1880
+  },
+  {
+   "lccn": "sn83045705",
+   "a": "ML_sn83045705_18840530e1",
+   "b": "ML_sn83045705_18840601e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.796,
+   "cdist": 0.011,
+   "years": 0,
+   "era": 1880
+  },
+  {
+   "lccn": "sn83045705",
+   "a": "ML_sn83045705_18840601e1",
+   "b": "ML_sn83045705_18840603e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.873,
+   "cdist": 0.005,
+   "years": 0,
+   "era": 1880
+  },
+  {
+   "lccn": "sn83045705",
+   "a": "ML_sn83045705_18840603e1",
+   "b": "ML_sn83045705_18840605e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.207,
+   "years": 0,
+   "era": 1880
+  },
+  {
+   "lccn": "sn83045705",
+   "a": "ML_sn83045705_18840605e1",
+   "b": "ML_sn83045705_18840607e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.239,
+   "years": 0,
+   "era": 1880
+  },
+  {
+   "lccn": "sn85032575",
+   "a": "ML_sn85032575_18840829e1",
+   "b": "ML_sn85032575_18851127e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.162,
+   "years": 1,
+   "era": 1880
+  },
+  {
+   "lccn": "2010270509",
+   "a": "ML_2010270509_18851009e1",
+   "b": "ML_2010270509_18860826e1",
+   "same_n_pages": false,
+   "n_pages": [
+    4,
+    8
+   ],
+   "same_page": false,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 1,
+   "era": 1880
+  },
+  {
+   "lccn": "2010270509",
+   "a": "ML_2010270509_18860826e1",
+   "b": "ML_2010270509_18870526e1",
+   "same_n_pages": true,
+   "n_pages": [
+    8,
+    8
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.569,
+   "cdist": 0.022,
+   "years": 1,
+   "era": 1880
+  },
+  {
+   "lccn": "2010270502",
+   "a": "ML_2010270502_18851107e1",
+   "b": "ML_2010270502_18860119e1",
+   "same_n_pages": false,
+   "n_pages": [
+    4,
+    8
+   ],
+   "same_page": true,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 0.143,
+   "years": 1,
+   "era": 1880
+  },
+  {
+   "lccn": "sn84028296",
+   "a": "ML_sn84028296_18861125e1",
+   "b": "ML_sn84028296_18870825e1",
+   "same_n_pages": true,
+   "n_pages": [
+    8,
+    8
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.328,
+   "cdist": 0.038,
+   "years": 1,
+   "era": 1880
+  },
+  {
+   "lccn": "sn84028296",
+   "a": "ML_sn84028296_18870825e1",
+   "b": "ML_sn84028296_18880531e1",
+   "same_n_pages": false,
+   "n_pages": [
+    8,
+    10
+   ],
+   "same_page": true,
+   "same_rel_page": false,
+   "iou": 0.007,
+   "cdist": 0.217,
+   "years": 1,
+   "era": 1880
+  },
+  {
+   "lccn": "sn84028296",
+   "a": "ML_sn84028296_18880531e1",
+   "b": "ML_sn84028296_18900828e1",
+   "same_n_pages": true,
+   "n_pages": [
+    10,
+    10
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.31,
+   "years": 2,
+   "era": 1880
+  },
+  {
+   "lccn": "sn84028296",
+   "a": "ML_sn84028296_18900828e1",
+   "b": "ML_sn84028296_18910528e1",
+   "same_n_pages": false,
+   "n_pages": [
+    10,
+    8
+   ],
+   "same_page": true,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 0.151,
+   "years": 1,
+   "era": 1890
+  },
+  {
+   "lccn": "sn84028296",
+   "a": "ML_sn84028296_18910528e1",
+   "b": "ML_sn84028296_18921229e1",
+   "same_n_pages": true,
+   "n_pages": [
+    8,
+    8
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.168,
+   "cdist": 0.084,
+   "years": 1,
+   "era": 1890
+  },
+  {
+   "lccn": "sn84020107",
+   "a": "ML_sn84020107_18861228e1",
+   "b": "ML_sn84020107_18861231e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.539,
+   "cdist": 0.071,
+   "years": 0,
+   "era": 1880
+  },
+  {
+   "lccn": "sn85038161",
+   "a": "ML_sn85038161_18861230e1",
+   "b": "ML_sn85038161_18880531e1",
+   "same_n_pages": true,
+   "n_pages": [
+    8,
+    8
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 2,
+   "era": 1880
+  },
+  {
+   "lccn": "sn85038161",
+   "a": "ML_sn85038161_18880531e1",
+   "b": "ML_sn85038161_18930831e1",
+   "same_n_pages": true,
+   "n_pages": [
+    8,
+    8
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 5,
+   "era": 1880
+  },
+  {
+   "lccn": "sn96077385",
+   "a": "ML_sn96077385_18861231e1",
+   "b": "ML_sn96077385_18871125e1",
+   "same_n_pages": false,
+   "n_pages": [
+    8,
+    10
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 1,
+   "era": 1880
+  },
+  {
+   "lccn": "sn96077385",
+   "a": "ML_sn96077385_18871125e1",
+   "b": "ML_sn96077385_18931124e1",
+   "same_n_pages": true,
+   "n_pages": [
+    10,
+    10
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.326,
+   "years": 6,
+   "era": 1880
+  },
+  {
+   "lccn": "sn83025167",
+   "a": "ML_sn83025167_18871124e1",
+   "b": "ML_sn83025167_18900828e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.526,
+   "cdist": 0.03,
+   "years": 3,
+   "era": 1880
+  },
+  {
+   "lccn": "sn83025167",
+   "a": "ML_sn83025167_18900828e1",
+   "b": "ML_sn83025167_18901225e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.523,
+   "cdist": 0.047,
+   "years": 0,
+   "era": 1890
+  },
+  {
+   "lccn": "sn83025167",
+   "a": "ML_sn83025167_18901225e1",
+   "b": "ML_sn83025167_18911126e1",
+   "same_n_pages": false,
+   "n_pages": [
+    4,
+    8
+   ],
+   "same_page": true,
+   "same_rel_page": false,
+   "iou": 0.864,
+   "cdist": 0.011,
+   "years": 1,
+   "era": 1890
+  },
+  {
+   "lccn": "sn85049838",
+   "a": "ML_sn85049838_18880531e1",
+   "b": "ML_sn85049838_18900828e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.573,
+   "years": 2,
+   "era": 1880
+  },
+  {
+   "lccn": "sn84028272",
+   "a": "ML_sn84028272_18890529e1",
+   "b": "ML_sn84028272_18890828e1",
+   "same_n_pages": true,
+   "n_pages": [
+    8,
+    8
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 0,
+   "era": 1880
+  },
+  {
+   "lccn": "sn84028272",
+   "a": "ML_sn84028272_18890828e1",
+   "b": "ML_sn84028272_18891127e1",
+   "same_n_pages": true,
+   "n_pages": [
+    8,
+    8
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 0,
+   "era": 1880
+  },
+  {
+   "lccn": "sn84028272",
+   "a": "ML_sn84028272_18891127e1",
+   "b": "ML_sn84028272_18891225e1",
+   "same_n_pages": true,
+   "n_pages": [
+    8,
+    8
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.036,
+   "cdist": 0.182,
+   "years": 0,
+   "era": 1880
+  },
+  {
+   "lccn": "sn84028272",
+   "a": "ML_sn84028272_18891225e1",
+   "b": "ML_sn84028272_18930531e1",
+   "same_n_pages": true,
+   "n_pages": [
+    8,
+    8
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 4,
+   "era": 1880
+  },
+  {
+   "lccn": "2018270201",
+   "a": "ML_2018270201_18881227e1",
+   "b": "ML_2018270201_18890530e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 1,
+   "era": 1880
+  },
+  {
+   "lccn": "2018270201",
+   "a": "ML_2018270201_18890530e1",
+   "b": "ML_2018270201_18921229e1",
+   "same_n_pages": false,
+   "n_pages": [
+    4,
+    6
+   ],
+   "same_page": true,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 0.2,
+   "years": 3,
+   "era": 1880
+  },
+  {
+   "lccn": "2017270208",
+   "a": "ML_2017270208_18890828e1",
+   "b": "ML_2017270208_18890904e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.64,
+   "years": 0,
+   "era": 1880
+  },
+  {
+   "lccn": "2017270208",
+   "a": "ML_2017270208_18890904e1",
+   "b": "ML_2017270208_18891130e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": false,
+   "same_rel_page": false,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 0,
+   "era": 1880
+  },
+  {
+   "lccn": "2017270208",
+   "a": "ML_2017270208_18891130e1",
+   "b": "ML_2017270208_18891207e1",
+   "same_n_pages": false,
+   "n_pages": [
+    4,
+    6
+   ],
+   "same_page": true,
+   "same_rel_page": false,
+   "iou": 0.479,
+   "cdist": 0.022,
+   "years": 0,
+   "era": 1880
+  },
+  {
+   "lccn": "2017270209",
+   "a": "ML_2017270209_18891214e1",
+   "b": "ML_2017270209_18891221e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.719,
+   "cdist": 0.012,
+   "years": 0,
+   "era": 1880
+  },
+  {
+   "lccn": "2017270209",
+   "a": "ML_2017270209_18891221e1",
+   "b": "ML_2017270209_18891228e1",
+   "same_n_pages": true,
+   "n_pages": [
+    4,
+    4
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.597,
+   "cdist": 0.021,
+   "years": 0,
+   "era": 1880
+  },
+  {
+   "lccn": "2017270209",
+   "a": "ML_2017270209_18891228e1",
+   "b": "ML_2017270209_18920331e1",
+   "same_n_pages": false,
+   "n_pages": [
+    4,
+    8
+   ],
+   "same_page": false,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 1.0,
+   "years": 3,
+   "era": 1880
+  },
+  {
+   "lccn": "sn98066392",
+   "a": "ML_sn98066392_18911229e1",
+   "b": "ML_sn98066392_18920102e1",
+   "same_n_pages": true,
+   "n_pages": [
+    8,
+    8
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.0,
+   "cdist": 0.271,
+   "years": 1,
+   "era": 1890
+  },
+  {
+   "lccn": "sn83016672",
+   "a": "ML_sn83016672_18930530e1",
+   "b": "ML_sn83016672_18931130e1",
+   "same_n_pages": true,
+   "n_pages": [
+    8,
+    8
+   ],
+   "same_page": true,
+   "same_rel_page": true,
+   "iou": 0.931,
+   "cdist": 0.016,
+   "years": 0,
+   "era": 1890
+  }
+ ],
+ "replay_rows": [
+  {
+   "id": "ML_sn84028385_18700413e1",
+   "lccn": "sn84028385",
+   "regions": 4,
+   "dropped": 3,
+   "fallback": false,
+   "local_reports": 3,
+   "local_seen_before": 3,
+   "local_kept": 2,
+   "lost": [
+    {
+     "page_seq": 4,
+     "bbox": [
+      0.545,
+      0.69,
+      0.645,
+      0.914
+     ],
+     "heading": "ATTENTION FARMERS,",
+     "rows": 1
+    }
+   ],
+   "distant_only": false,
+   "no_report": false
+  },
+  {
+   "id": "ML_sn84028385_18721127e1",
+   "lccn": "sn84028385",
+   "regions": 2,
+   "dropped": 1,
+   "fallback": false,
+   "local_reports": 4,
+   "local_seen_before": 3,
+   "local_kept": 3,
+   "lost": [],
+   "distant_only": false,
+   "no_report": false
+  },
+  {
+   "id": "ML_sn84028385_18711227e1",
+   "lccn": "sn84028385",
+   "regions": 2,
+   "dropped": 0,
+   "fallback": true,
+   "local_reports": 0,
+   "local_seen_before": 0,
+   "local_kept": 0,
+   "lost": [],
+   "distant_only": false,
+   "no_report": true
+  },
+  {
+   "id": "ML_sn85038222_18730828e1",
+   "lccn": "sn85038222",
+   "regions": 1,
+   "dropped": 0,
+   "fallback": false,
+   "local_reports": 1,
+   "local_seen_before": 1,
+   "local_kept": 1,
+   "lost": [],
+   "distant_only": false,
+   "no_report": false
+  },
+  {
+   "id": "ML_sn84028385_18730723e1",
+   "lccn": "sn84028385",
+   "regions": 2,
+   "dropped": 1,
+   "fallback": false,
+   "local_reports": 3,
+   "local_seen_before": 3,
+   "local_kept": 3,
+   "lost": [],
+   "distant_only": false,
+   "no_report": false
+  },
+  {
+   "id": "ML_sn85038222_18740528e1",
+   "lccn": "sn85038222",
+   "regions": 1,
+   "dropped": 0,
+   "fallback": false,
+   "local_reports": 1,
+   "local_seen_before": 1,
+   "local_kept": 1,
+   "lost": [],
+   "distant_only": false,
+   "no_report": false
+  },
+  {
+   "id": "ML_sn84020109_18801230e1",
+   "lccn": "sn84020109",
+   "regions": 1,
+   "dropped": 0,
+   "fallback": true,
+   "local_reports": 0,
+   "local_seen_before": 0,
+   "local_kept": 0,
+   "lost": [],
+   "distant_only": false,
+   "no_report": true
+  },
+  {
+   "id": "ML_sn85038222_18721121e1",
+   "lccn": "sn85038222",
+   "regions": 1,
+   "dropped": 0,
+   "fallback": false,
+   "local_reports": 1,
+   "local_seen_before": 1,
+   "local_kept": 1,
+   "lost": [],
+   "distant_only": false,
+   "no_report": false
+  },
+  {
+   "id": "ML_sn84028296_18921229e1",
+   "lccn": "sn84028296",
+   "regions": 2,
+   "dropped": 0,
+   "fallback": false,
+   "local_reports": 4,
+   "local_seen_before": 4,
+   "local_kept": 4,
+   "lost": [],
+   "distant_only": false,
+   "no_report": false
+  }
+ ],
+ "spot_table_now": {
+  "2017270209": {
+   "4": {
+    "page_seq": 1,
+    "boxes": [
+     [
+      0.82,
+      0.81,
+      0.95,
+      0.87
+     ],
+     [
+      0.832,
+      0.8,
+      0.958,
+      0.868
+     ],
+     [
+      0.81,
+      0.81,
+      0.94,
+      0.873
+     ]
+    ],
+    "n": 3,
+    "issues": [
+     "ML_2017270209_18891214e1",
+     "ML_2017270209_18891221e1",
+     "ML_2017270209_18891228e1"
+    ],
+    "other_pages": []
+   }
+  },
+  "sn83025167": {
+   "4": {
+    "page_seq": 3,
+    "boxes": [
+     [
+      0.05,
+      0.28,
+      0.16,
+      0.47
+     ],
+     [
+      0.07,
+      0.285,
+      0.19,
+      0.433
+     ],
+     [
+      0.07,
+      0.33,
+      0.19,
+      0.482
+     ]
+    ],
+    "n": 3,
+    "issues": [
+     "ML_sn83025167_18871124e1",
+     "ML_sn83025167_18900828e1",
+     "ML_sn83025167_18901225e1"
+    ],
+    "other_pages": []
+   }
+  },
+  "sn84020109": {
+   "4": {
+    "page_seq": 3,
+    "boxes": [
+     [
+      0.828,
+      0.597,
+      0.956,
+      0.888
+     ],
+     [
+      0.795,
+      0.655,
+      0.945,
+      0.975
+     ],
+     [
+      0.82,
+      0.59,
+      0.94,
+      0.88
+     ]
+    ],
+    "n": 3,
+    "issues": [
+     "ML_sn84020109_18781226e1",
+     "ML_sn84020109_18790828e1",
+     "ML_sn84020109_18800527e1"
+    ],
+    "other_pages": []
+   }
+  },
+  "sn84028296": {
+   "8": {
+    "page_seq": 5,
+    "boxes": [
+     [
+      0.333,
+      0.515,
+      0.482,
+      0.59
+     ],
+     [
+      0.333,
+      0.59,
+      0.482,
+      0.668
+     ],
+     [
+      0.333,
+      0.668,
+      0.482,
+      0.765
+     ],
+     [
+      0.333,
+      0.765,
+      0.482,
+      0.879
+     ],
+     [
+      0.33,
+      0.62,
+      0.47,
+      0.95
+     ],
+     [
+      0.33,
+      0.67,
+      0.48,
+      0.74
+     ],
+     [
+      0.33,
+      0.74,
+      0.48,
+      0.81
+     ],
+     [
+      0.33,
+      0.81,
+      0.48,
+      0.89
+     ],
+     [
+      0.33,
+      0.89,
+      0.48,
+      0.96
+     ],
+     [
+      0.42,
+      0.58,
+      0.55,
+      0.65
+     ],
+     [
+      0.42,
+      0.65,
+      0.55,
+      0.71
+     ],
+     [
+      0.42,
+      0.71,
+      0.55,
+      0.79
+     ],
+     [
+      0.42,
+      0.79,
+      0.55,
+      0.85
+     ]
+    ],
+    "n": 4,
+    "issues": [
+     "ML_sn84028296_18861125e1",
+     "ML_sn84028296_18870825e1",
+     "ML_sn84028296_18910528e1",
+     "ML_sn84028296_18921229e1"
+    ],
+    "other_pages": []
+   }
+  },
+  "sn84028385": {
+   "4": {
+    "page_seq": 3,
+    "boxes": [
+     [
+      0.643,
+      0.06,
+      0.738,
+      0.174
+     ],
+     [
+      0.643,
+      0.178,
+      0.738,
+      0.267
+     ],
+     [
+      0.646,
+      0.052,
+      0.745,
+      0.135
+     ],
+     [
+      0.645,
+      0.137,
+      0.744,
+      0.225
+     ],
+     [
+      0.637,
+      0.048,
+      0.752,
+      0.13
+     ],
+     [
+      0.633,
+      0.133,
+      0.752,
+      0.221
+     ],
+     [
+      0.745,
+      0.05,
+      0.838,
+      0.155
+     ],
+     [
+      0.655,
+      0.025,
+      0.755,
+      0.115
+     ],
+     [
+      0.652,
+      0.113,
+      0.755,
+      0.205
+     ],
+     [
+      0.752,
+      0.025,
+      0.86,
+      0.143
+     ],
+     [
+      0.662,
+      0.03,
+      0.76,
+      0.126
+     ],
+     [
+      0.658,
+      0.128,
+      0.76,
+      0.215
+     ],
+     [
+      0.759,
+      0.03,
+      0.873,
+      0.205
+     ],
+     [
+      0.655,
+      0.888,
+      0.757,
+      0.956
+     ],
+     [
+      0.645,
+      0.027,
+      0.75,
+      0.122
+     ],
+     [
+      0.645,
+      0.126,
+      0.75,
+      0.213
+     ],
+     [
+      0.75,
+      0.028,
+      0.852,
+      0.203
+     ]
+    ],
+    "n": 6,
+    "issues": [
+     "ML_sn84028385_18700112e1",
+     "ML_sn84028385_18700413e1",
+     "ML_sn84028385_18700525e1",
+     "ML_sn84028385_18700713e1",
+     "ML_sn84028385_18721127e1",
+     "ML_sn84028385_18730723e1"
+    ],
+    "other_pages": [
+     4
+    ]
+   }
+  },
+  "sn85038222": {
+   "4": {
+    "page_seq": 3,
+    "boxes": [
+     [
+      0.43,
+      0.793,
+      0.555,
+      0.956
+     ],
+     [
+      0.425,
+      0.82,
+      0.575,
+      0.965
+     ],
+     [
+      0.425,
+      0.795,
+      0.555,
+      0.965
+     ],
+     [
+      0.42,
+      0.82,
+      0.59,
+      0.98
+     ],
+     [
+      0.41,
+      0.775,
+      0.56,
+      0.955
+     ],
+     [
+      0.445,
+      0.752,
+      0.588,
+      0.958
+     ]
+    ],
+    "n": 6,
+    "issues": [
+     "ML_sn85038222_18700113e1",
+     "ML_sn85038222_18700414e1",
+     "ML_sn85038222_18711230e1",
+     "ML_sn85038222_18721121e1",
+     "ML_sn85038222_18730828e1",
+     "ML_sn85038222_18740528e1"
+    ],
+    "other_pages": []
+   }
+  }
+ },
+ "variants": {
+  "box_k2": {
+   "papers_pinned_at_end": 10,
+   "all_pinned_issues": {
+    "issues": 25,
+    "regions": 43,
+    "dropped": 10,
+    "fallbacks": 12,
+    "local_seen_before": 32,
+    "local_kept": 31,
+    "local_kept_share": 0.9688,
+    "rows_lost": 1,
+    "tokens_saved": 9000
+   },
+   "with_local": {
+    "issues": 17,
+    "regions": 33,
+    "dropped": 10,
+    "fallbacks": 4,
+    "local_seen_before": 32,
+    "local_kept": 31,
+    "local_kept_share": 0.9688,
+    "rows_lost": 1,
+    "tokens_saved": 9000
+   },
+   "distant_only": {
+    "issues": 3,
+    "regions": 4,
+    "dropped": 0,
+    "fallbacks": 3,
+    "local_seen_before": 0,
+    "local_kept": 0,
+    "local_kept_share": null,
+    "rows_lost": 0,
+    "tokens_saved": 0
+   },
+   "no_report": {
+    "issues": 5,
+    "regions": 6,
+    "dropped": 0,
+    "fallbacks": 5,
+    "local_seen_before": 0,
+    "local_kept": 0,
+    "local_kept_share": null,
+    "rows_lost": 0,
+    "tokens_saved": 0
+   }
+  },
+  "box_k3": {
+   "papers_pinned_at_end": 6,
+   "all_pinned_issues": {
+    "issues": 9,
+    "regions": 16,
+    "dropped": 5,
+    "fallbacks": 2,
+    "local_seen_before": 16,
+    "local_kept": 15,
+    "local_kept_share": 0.9375,
+    "rows_lost": 1,
+    "tokens_saved": 4500
+   },
+   "with_local": {
+    "issues": 7,
+    "regions": 13,
+    "dropped": 5,
+    "fallbacks": 0,
+    "local_seen_before": 16,
+    "local_kept": 15,
+    "local_kept_share": 0.9375,
+    "rows_lost": 1,
+    "tokens_saved": 4500
+   },
+   "distant_only": {
+    "issues": 0,
+    "regions": 0,
+    "dropped": 0,
+    "fallbacks": 0,
+    "local_seen_before": 0,
+    "local_kept": 0,
+    "local_kept_share": null,
+    "rows_lost": 0,
+    "tokens_saved": 0
+   },
+   "no_report": {
+    "issues": 2,
+    "regions": 3,
+    "dropped": 0,
+    "fallbacks": 2,
+    "local_seen_before": 0,
+    "local_kept": 0,
+    "local_kept_share": null,
+    "rows_lost": 0,
+    "tokens_saved": 0
+   }
+  },
+  "box_k4": {
+   "papers_pinned_at_end": 3,
+   "all_pinned_issues": {
+    "issues": 5,
+    "regions": 8,
+    "dropped": 2,
+    "fallbacks": 1,
+    "local_seen_before": 8,
+    "local_kept": 8,
+    "local_kept_share": 1.0,
+    "rows_lost": 0,
+    "tokens_saved": 1800
+   },
+   "with_local": {
+    "issues": 4,
+    "regions": 6,
+    "dropped": 2,
+    "fallbacks": 0,
+    "local_seen_before": 8,
+    "local_kept": 8,
+    "local_kept_share": 1.0,
+    "rows_lost": 0,
+    "tokens_saved": 1800
+   },
+   "distant_only": {
+    "issues": 0,
+    "regions": 0,
+    "dropped": 0,
+    "fallbacks": 0,
+    "local_seen_before": 0,
+    "local_kept": 0,
+    "local_kept_share": null,
+    "rows_lost": 0,
+    "tokens_saved": 0
+   },
+   "no_report": {
+    "issues": 1,
+    "regions": 2,
+    "dropped": 0,
+    "fallbacks": 1,
+    "local_seen_before": 0,
+    "local_kept": 0,
+    "local_kept_share": null,
+    "rows_lost": 0,
+    "tokens_saved": 0
+   }
+  },
+  "column_k2": {
+   "papers_pinned_at_end": 15,
+   "all_pinned_issues": {
+    "issues": 42,
+    "regions": 73,
+    "dropped": 14,
+    "fallbacks": 17,
+    "local_seen_before": 43,
+    "local_kept": 42,
+    "local_kept_share": 0.9767,
+    "rows_lost": 1,
+    "tokens_saved": 12600
+   },
+   "with_local": {
+    "issues": 27,
+    "regions": 54,
+    "dropped": 14,
+    "fallbacks": 2,
+    "local_seen_before": 43,
+    "local_kept": 42,
+    "local_kept_share": 0.9767,
+    "rows_lost": 1,
+    "tokens_saved": 12600
+   },
+   "distant_only": {
+    "issues": 7,
+    "regions": 10,
+    "dropped": 0,
+    "fallbacks": 7,
+    "local_seen_before": 0,
+    "local_kept": 0,
+    "local_kept_share": null,
+    "rows_lost": 0,
+    "tokens_saved": 0
+   },
+   "no_report": {
+    "issues": 8,
+    "regions": 9,
+    "dropped": 0,
+    "fallbacks": 8,
+    "local_seen_before": 0,
+    "local_kept": 0,
+    "local_kept_share": null,
+    "rows_lost": 0,
+    "tokens_saved": 0
+   }
+  },
+  "column_k3": {
+   "papers_pinned_at_end": 6,
+   "all_pinned_issues": {
+    "issues": 13,
+    "regions": 22,
+    "dropped": 1,
+    "fallbacks": 3,
+    "local_seen_before": 21,
+    "local_kept": 20,
+    "local_kept_share": 0.9524,
+    "rows_lost": 1,
+    "tokens_saved": 900
+   },
+   "with_local": {
+    "issues": 11,
+    "regions": 19,
+    "dropped": 1,
+    "fallbacks": 1,
+    "local_seen_before": 21,
+    "local_kept": 20,
+    "local_kept_share": 0.9524,
+    "rows_lost": 1,
+    "tokens_saved": 900
+   },
+   "distant_only": {
+    "issues": 0,
+    "regions": 0,
+    "dropped": 0,
+    "fallbacks": 0,
+    "local_seen_before": 0,
+    "local_kept": 0,
+    "local_kept_share": null,
+    "rows_lost": 0,
+    "tokens_saved": 0
+   },
+   "no_report": {
+    "issues": 2,
+    "regions": 3,
+    "dropped": 0,
+    "fallbacks": 2,
+    "local_seen_before": 0,
+    "local_kept": 0,
+    "local_kept_share": null,
+    "rows_lost": 0,
+    "tokens_saved": 0
+   }
+  },
+  "column_k4": {
+   "papers_pinned_at_end": 3,
+   "all_pinned_issues": {
+    "issues": 6,
+    "regions": 9,
+    "dropped": 0,
+    "fallbacks": 2,
+    "local_seen_before": 9,
+    "local_kept": 9,
+    "local_kept_share": 1.0,
+    "rows_lost": 0,
+    "tokens_saved": 0
+   },
+   "with_local": {
+    "issues": 5,
+    "regions": 7,
+    "dropped": 0,
+    "fallbacks": 1,
+    "local_seen_before": 9,
+    "local_kept": 9,
+    "local_kept_share": 1.0,
+    "rows_lost": 0,
+    "tokens_saved": 0
+   },
+   "distant_only": {
+    "issues": 0,
+    "regions": 0,
+    "dropped": 0,
+    "fallbacks": 0,
+    "local_seen_before": 0,
+    "local_kept": 0,
+    "local_kept_share": null,
+    "rows_lost": 0,
+    "tokens_saved": 0
+   },
+   "no_report": {
+    "issues": 1,
+    "regions": 2,
+    "dropped": 0,
+    "fallbacks": 1,
+    "local_seen_before": 0,
+    "local_kept": 0,
+    "local_kept_share": null,
+    "rows_lost": 0,
+    "tokens_saved": 0
+   }
+  },
+  "box_drop_distant_hint_only_k2": {
+   "all_pinned_issues": {
+    "issues": 25,
+    "regions": 43,
+    "dropped": 1,
+    "fallbacks": 12,
+    "local_seen_before": 32,
+    "local_kept": 32,
+    "local_kept_share": 1.0,
+    "rows_lost": 0,
+    "tokens_saved": 900
+   },
+   "with_local": {
+    "issues": 17,
+    "regions": 33,
+    "dropped": 1,
+    "fallbacks": 4,
+    "local_seen_before": 32,
+    "local_kept": 32,
+    "local_kept_share": 1.0,
+    "rows_lost": 0,
+    "tokens_saved": 900
+   },
+   "distant_only": {
+    "issues": 3,
+    "regions": 4,
+    "dropped": 0,
+    "fallbacks": 3,
+    "local_seen_before": 0,
+    "local_kept": 0,
+    "local_kept_share": null,
+    "rows_lost": 0,
+    "tokens_saved": 0
+   },
+   "no_report": {
+    "issues": 5,
+    "regions": 6,
+    "dropped": 0,
+    "fallbacks": 5,
+    "local_seen_before": 0,
+    "local_kept": 0,
+    "local_kept_share": null,
+    "rows_lost": 0,
+    "tokens_saved": 0
+   }
+  },
+  "box_drop_distant_hint_only_k3": {
+   "all_pinned_issues": {
+    "issues": 9,
+    "regions": 16,
+    "dropped": 1,
+    "fallbacks": 2,
+    "local_seen_before": 16,
+    "local_kept": 16,
+    "local_kept_share": 1.0,
+    "rows_lost": 0,
+    "tokens_saved": 900
+   },
+   "with_local": {
+    "issues": 7,
+    "regions": 13,
+    "dropped": 1,
+    "fallbacks": 0,
+    "local_seen_before": 16,
+    "local_kept": 16,
+    "local_kept_share": 1.0,
+    "rows_lost": 0,
+    "tokens_saved": 900
+   },
+   "distant_only": {
+    "issues": 0,
+    "regions": 0,
+    "dropped": 0,
+    "fallbacks": 0,
+    "local_seen_before": 0,
+    "local_kept": 0,
+    "local_kept_share": null,
+    "rows_lost": 0,
+    "tokens_saved": 0
+   },
+   "no_report": {
+    "issues": 2,
+    "regions": 3,
+    "dropped": 0,
+    "fallbacks": 2,
+    "local_seen_before": 0,
+    "local_kept": 0,
+    "local_kept_share": null,
+    "rows_lost": 0,
+    "tokens_saved": 0
+   }
+  }
+ },
+ "variants_note": "column = agree/keep by column (x overlap) instead of box; box_drop_distant_hint_only = pin, but drop only regions whose OCR hint names a distant city. Made by a one-off replay variant of spots.py (not committed).",
+ "idea2_weekly_series": {
+  "papers": [
+   {
+    "lccn": "sn87076843",
+    "paper": "Perrysburg Journal (Perrysburg, Wood Co., O. [Ohio])",
+    "decades": [
+     1870,
+     1880,
+     1890
+    ],
+    "years": 30,
+    "issues_in_loc": 1548,
+    "monthly_plan": 360,
+    "extra": 1188,
+    "read_so_far": 13
+   },
+   {
+    "lccn": "sn85038180",
+    "paper": "The Jackson Standard (Jackson C.H., Ohio)",
+    "decades": [
+     1870,
+     1880
+    ],
+    "years": 17,
+    "issues_in_loc": 860,
+    "monthly_plan": 204,
+    "extra": 656,
+    "read_so_far": 8
+   },
+   {
+    "lccn": "sn85038115",
+    "paper": "The Spirit of Democracy (Woodsfield, Ohio)",
+    "decades": [
+     1870,
+     1880
+    ],
+    "years": 17,
+    "issues_in_loc": 845,
+    "monthly_plan": 204,
+    "extra": 641,
+    "read_so_far": 11
+   },
+   {
+    "lccn": "sn85038158",
+    "paper": "The Highland Weekly News (Hillsborough [Hillsboro], Highland County, Ohio)",
+    "decades": [
+     1870,
+     1880
+    ],
+    "years": 17,
+    "issues_in_loc": 836,
+    "monthly_plan": 204,
+    "extra": 632,
+    "read_so_far": 8
+   },
+   {
+    "lccn": "sn84027329",
+    "paper": "The Weekly Oskaloosa Herald (Oskaloosa, Iowa)",
+    "decades": [
+     1870,
+     1880
+    ],
+    "years": 16,
+    "issues_in_loc": 799,
+    "monthly_plan": 192,
+    "extra": 607,
+    "read_so_far": 10
+   },
+   {
+    "lccn": "sn85038161",
+    "paper": "The News-Herald (Hillsboro, Highland Co., Ohio)",
+    "decades": [
+     1880,
+     1890
+    ],
+    "years": 14,
+    "issues_in_loc": 710,
+    "monthly_plan": 168,
+    "extra": 542,
+    "read_so_far": 6
+   },
+   {
+    "lccn": "sn96077385",
+    "paper": "The Times (Owosso, Mich.)",
+    "decades": [
+     1880,
+     1890
+    ],
+    "years": 16,
+    "issues_in_loc": 726,
+    "monthly_plan": 188,
+    "extra": 538,
+    "read_so_far": 6
+   },
+   {
+    "lccn": "sn85026421",
+    "paper": "The Lake County Star (Chase, Mich.)",
+    "decades": [
+     1870,
+     1880
+    ],
+    "years": 15,
+    "issues_in_loc": 689,
+    "monthly_plan": 180,
+    "extra": 509,
+    "read_so_far": 8
+   },
+   {
+    "lccn": "sn84020109",
+    "paper": "Nebraska Advertiser (Brownville, Nemaha County, N.T. [Neb.])",
+    "decades": [
+     1870,
+     1880
+    ],
+    "years": 13,
+    "issues_in_loc": 659,
+    "monthly_plan": 156,
+    "extra": 503,
+    "read_so_far": 8
+   },
+   {
+    "lccn": "sn84028296",
+    "paper": "Democratic Northwest (Napoleon, Ohio)",
+    "decades": [
+     1880,
+     1890
+    ],
+    "years": 14,
+    "issues_in_loc": 657,
+    "monthly_plan": 158,
+    "extra": 499,
+    "read_so_far": 8
+   },
+   {
+    "lccn": "sn82016419",
+    "paper": "The Emporia News (Emporia, Kan.)",
+    "decades": [
+     1870,
+     1880
+    ],
+    "years": 12,
+    "issues_in_loc": 592,
+    "monthly_plan": 144,
+    "extra": 448,
+    "read_so_far": 10
+   },
+   {
+    "lccn": "2018270201",
+    "paper": "The Sioux County Journal (Harrison, Nebraska)",
+    "decades": [
+     1880,
+     1890
+    ],
+    "years": 12,
+    "issues_in_loc": 543,
+    "monthly_plan": 144,
+    "extra": 399,
+    "read_so_far": 6
+   },
+   {
+    "lccn": "sn85026241",
+    "paper": "Belmont Chronicle (St. Clairsville, Ohio)",
+    "decades": [
+     1870
+    ],
+    "years": 10,
+    "issues_in_loc": 506,
+    "monthly_plan": 120,
+    "extra": 386,
+    "read_so_far": 12
+   },
+   {
+    "lccn": "sn87076794",
+    "paper": "The Tiffin Tribune (Tiffin, Ohio)",
+    "decades": [
+     1870
+    ],
+    "years": 10,
+    "issues_in_loc": 480,
+    "monthly_plan": 120,
+    "extra": 360,
+    "read_so_far": 6
+   },
+   {
+    "lccn": "sn96076998",
+    "paper": "Crawford Avalanche (Grayling, Mich.)",
+    "decades": [
+     1880
+    ],
+    "years": 9,
+    "issues_in_loc": 459,
+    "monthly_plan": 108,
+    "extra": 351,
+    "read_so_far": 9
+   },
+   {
+    "lccn": "sn2006060001",
+    "paper": "Weekly Expositor (Brockway Centre, Mich.)",
+    "decades": [
+     1880
+    ],
+    "years": 8,
+    "issues_in_loc": 398,
+    "monthly_plan": 96,
+    "extra": 302,
+    "read_so_far": 8
+   },
+   {
+    "lccn": "sn84028271",
+    "paper": "The Wellington Enterprise (Wellington, Ohio)",
+    "decades": [
+     1870,
+     1880
+    ],
+    "years": 8,
+    "issues_in_loc": 348,
+    "monthly_plan": 96,
+    "extra": 252,
+    "read_so_far": 8
+   },
+   {
+    "lccn": "sn85038088",
+    "paper": "The Somerset Press (Somerset, Ohio)",
+    "decades": [
+     1870
+    ],
+    "years": 7,
+    "issues_in_loc": 314,
+    "monthly_plan": 84,
+    "extra": 230,
+    "read_so_far": 8
+   },
+   {
+    "lccn": "sn83040340",
+    "paper": "The Iola Register (Iola, Allen County, Kansas)",
+    "decades": [
+     1870
+    ],
+    "years": 5,
+    "issues_in_loc": 261,
+    "monthly_plan": 60,
+    "extra": 201,
+    "read_so_far": 7
+   },
+   {
+    "lccn": "sn85038121",
+    "paper": "Gallipolis Journal (Gallipolis, Ohio)",
+    "decades": [
+     1870,
+     1880
+    ],
+    "years": 6,
+    "issues_in_loc": 235,
+    "monthly_plan": 66,
+    "extra": 169,
+    "read_so_far": 10
+   },
+   {
+    "lccn": "sn85033637",
+    "paper": "The Hillsdale Standard (Hillsdale, Mich.)",
+    "decades": [
+     1870
+    ],
+    "years": 5,
+    "issues_in_loc": 206,
+    "monthly_plan": 60,
+    "extra": 146,
+    "read_so_far": 4
+   },
+   {
+    "lccn": "sn84028385",
+    "paper": "Western Reserve Chronicle (Warren, Ohio)",
+    "decades": [
+     1870
+    ],
+    "years": 4,
+    "issues_in_loc": 184,
+    "monthly_plan": 48,
+    "extra": 136,
+    "read_so_far": 7
+   },
+   {
+    "lccn": "sn85038238",
+    "paper": "Wyandot County Republican (Upper Sandusky, Ohio)",
+    "decades": [
+     1870
+    ],
+    "years": 4,
+    "issues_in_loc": 168,
+    "monthly_plan": 48,
+    "extra": 120,
+    "read_so_far": 5
+   },
+   {
+    "lccn": "sn82015854",
+    "paper": "Knoxville Journal (Knoxville, Iowa)",
+    "decades": [
+     1870
+    ],
+    "years": 4,
+    "issues_in_loc": 140,
+    "monthly_plan": 43,
+    "extra": 97,
+    "read_so_far": 4
+   },
+   {
+    "lccn": "sn94056415",
+    "paper": "The McCook Tribune (McCook, Neb.)",
+    "decades": [
+     1880
+    ],
+    "years": 5,
+    "issues_in_loc": 156,
+    "monthly_plan": 60,
+    "extra": 96,
+    "read_so_far": 5
+   },
+   {
+    "lccn": "sn85026309",
+    "paper": "Urbana Union (Urbana, Ohio)",
+    "decades": [
+     1870
+    ],
+    "years": 3,
+    "issues_in_loc": 105,
+    "monthly_plan": 28,
+    "extra": 77,
+    "read_so_far": 7
+   },
+   {
+    "lccn": "sn83035174",
+    "paper": "The States and Union (Ashland, Ohio)",
+    "decades": [
+     1870
+    ],
+    "years": 2,
+    "issues_in_loc": 96,
+    "monthly_plan": 24,
+    "extra": 72,
+    "read_so_far": 7
+   },
+   {
+    "lccn": "sn83035595",
+    "paper": "Delaware Gazette (Delaware, Ohio)",
+    "decades": [
+     1870
+    ],
+    "years": 2,
+    "issues_in_loc": 61,
+    "monthly_plan": 24,
+    "extra": 37,
+    "read_so_far": 6
+   },
+   {
+    "lccn": "2010270502",
+    "paper": "Lincoln County Tribune (North Platte, Neb.)",
+    "decades": [
+     1880
+    ],
+    "years": 5,
+    "issues_in_loc": 69,
+    "monthly_plan": 40,
+    "extra": 29,
+    "read_so_far": 9
+   },
+   {
+    "lccn": "sn2003060105",
+    "paper": "The Owosso Times (Owosso, Mich.)",
+    "decades": [
+     1880
+    ],
+    "years": 2,
+    "issues_in_loc": 36,
+    "monthly_plan": 24,
+    "extra": 12,
+    "read_so_far": 4
+   },
+   {
+    "lccn": "sn84024207",
+    "paper": "The Lancaster Gazette (Lancaster, Ohio)",
+    "decades": [
+     1870
+    ],
+    "years": 1,
+    "issues_in_loc": 18,
+    "monthly_plan": 12,
+    "extra": 6,
+    "read_so_far": 7
+   },
+   {
+    "lccn": "sn85033611",
+    "paper": "The Cass County Republican (Dowagiac, Mich.)",
+    "decades": [
+     1870,
+     1880
+    ],
+    "years": 4,
+    "issues_in_loc": 5,
+    "monthly_plan": 5,
+    "extra": 0,
+    "read_so_far": 5
+   }
+  ],
+  "totals": {
+   "years": 297,
+   "issues_in_loc": 13709,
+   "monthly_plan": 3468,
+   "extra": 10241,
+   "read_so_far": 240
+  },
+  "assumptions": {
+   "usd_per_issue": 0.08,
+   "sent_tokens_per_issue": 33061,
+   "cache_write_tokens_per_issue": 7878,
+   "loc_requests_per_issue": 3
+  }
+ }
+}

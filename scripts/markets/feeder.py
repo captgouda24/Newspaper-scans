@@ -30,6 +30,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import prefetch_zooms  # noqa: E402  pre-fetched zooms and the compact reader prompt
 import compact_tsv  # noqa: E402  compact (TSV) reader output, converted to issue.json by `finish`
+import spots  # noqa: E402  pinned spots: where a paper prints its local report (off unless MARKET_PIN_SPOTS=1)
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 MAX_WIDTH = 24          # 24 readers ran at once in one session in the 2026-12-06 test (the most tested, not a known limit)
@@ -404,6 +405,32 @@ def page_filter(tid, reg):
     return reg
 
 
+# Pinned spots (scripts/markets/spots.py): once >= spots.MIN_AGREE finished issues of a paper (same page count) all had
+# their local report in the same place, send only the OCR regions at that place. OFF by default: in the no-leakage
+# replay (output/cost_tests/pinned_spots.md) it kept 15 of 16 local reports (target 99.5%) and saved 5 zooms in 876
+# issues, because report positions move between issues far more often than expected. Turn on with MARKET_PIN_SPOTS=1.
+PIN_SPOTS = os.environ.get("MARKET_PIN_SPOTS", "0") == "1"
+_SPOTS = {"at": 0, "table": {}}
+_SPOTS_LOCK = __import__("threading").Lock()
+
+
+def spot_filter(tid, reg, prm):
+    """Keep only the regions at the paper's pinned spot (all of them if none is there). 1 in USUAL_AUDIT issues is
+    left whole, to keep measuring what pinning would miss."""
+    if not PIN_SPOTS or int(__import__("hashlib").md5(tid.encode()).hexdigest(), 16) % USUAL_AUDIT == 0:
+        return reg
+    with _SPOTS_LOCK:
+        if time.time() - _SPOTS["at"] > 600:
+            try:
+                _SPOTS["table"] = spots.table(spots.load(spots.queue_dir(), with_regions=False))
+            except Exception:
+                pass
+            _SPOTS["at"] = time.time()
+        pg = prm["pages"][0]
+        spot = _SPOTS["table"].get(pg["lccn"], {}).get(pg.get("issue_n_pages") or len(prm["pages"]))
+    return spots.pin(reg, spot)[0]
+
+
 def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
     """Claim `chunk` issues (one commit), pre-locate them from the OCR, finish the empty ones (one commit) and
     add the flagged ones to the ready list. Returns the number claimed (0: no market_local work open)."""
@@ -456,6 +483,7 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
         zooms = None
         if pr.returncode == 0:
             reg = page_filter(t["claimed"], json.load(open(os.path.join(W, "regions.json"), encoding="utf-8")))
+            reg = spot_filter(t["claimed"], reg, json.load(open(P, encoding="utf-8")))
             json.dump(reg, open(os.path.join(W, "regions.json"), "w", encoding="utf-8"), indent=1)
             if reg["regions"] or reg.get("pages_without_ocr"):
                 # every zoom the reader needs, fetched now at no model cost; None: the reader fetches its own
