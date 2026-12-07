@@ -10,7 +10,7 @@ Generated 2026-12-07 21:45 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16476 | 0 | 0 | 0 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 283299 | 0 | 0 | 183 | 0 | 5711 |
+| market_local | 283300 | 0 | 0 | 182 | 0 | 5711 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -21,11 +21,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 35 | 3276 | 44921 | 1 min ago |  | 16% | 2026-12-14 02:01 | 1 min ago |
 | Lea | 2026-12-07 21:41 |  | 10 | 355 | 2875 | 2 min ago | 5% | 21% | 2026-12-12 05:00 | 8 min ago |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 14 | 607 | 9457 | 7 min ago | 46% | 51% | 2026-12-09 17:00 | 7 min ago |
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 13 | 607 | 9457 | 7 min ago | 46% | 51% | 2026-12-09 17:00 | 7 min ago |
 | Nathan Nguyen | 2026-12-07 21:34 |  | 0 | 300 | 5662 | 55 min ago | 4% | 31% | 2026-12-09 18:00 | 55 min ago |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 7 | 29 | 819 | 67 min ago |  |  |  | 67 min ago |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 20:18 |  | 0 | 31 | 684 | 68 min ago |  |  |  |  |
-| Krutarth | 2026-12-07 18:32 |  | 57 | 342 | 7385 | 90 min ago |  |  |  |  |
+| Krutarth | 2026-12-07 18:32 |  | 57 | 342 | 7385 | 91 min ago |  |  |  |  |
 | term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 3.1 h ago |  |  |  |  |
 | Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 4.6 h ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 7.0 h ago |  | 20% | 2026-12-12 09:58 | 7.0 h ago |
@@ -103,18 +103,17 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84038485_18750128e1_R | market_local | Alexander | 2026-12-07 21:35 | 10 min |
 | ML_sn84028194_18730920e1_R | market_local | Alexander | 2026-12-07 21:35 | 10 min |
 | ML_sn84027398_18750218e1_R | market_local | Alexander | 2026-12-07 21:35 | 10 min |
-| ML_sn84027329_18750520e1_R | market_local | Alexander | 2026-12-07 21:35 | 10 min |
 | ML_sn84020109_18750415e1_R | market_local | Alexander | 2026-12-07 21:35 | 10 min |
-| ML_sn85026241_18740820e1 | market_local | Krutarth | 2026-12-07 20:14 | 90 min |
-| ML_sn85025948_18740820e1 | market_local | Krutarth | 2026-12-07 20:14 | 90 min |
-| ML_sn84028490_18740820e1 | market_local | Krutarth | 2026-12-07 20:14 | 90 min |
-| ML_sn85038115_18740818e1 | market_local | Krutarth | 2026-12-07 20:14 | 90 min |
-| ML_sn85025948_18740730e1 | market_local | Krutarth | 2026-12-07 20:14 | 90 min |
-| ML_sn84038485_18740730e1 | market_local | Krutarth | 2026-12-07 20:14 | 90 min |
-| ML_sn85032573_18740723e1 | market_local | Krutarth | 2026-12-07 20:14 | 90 min |
-| ML_sn84022835_18740718e1 | market_local | Krutarth | 2026-12-07 20:14 | 90 min |
-| ML_sn85032573_18740611e1 | market_local | Krutarth | 2026-12-07 20:14 | 90 min |
-| ML_sn85025948_18740611e1 | market_local | Krutarth | 2026-12-07 20:14 | 90 min |
+| ML_sn85026241_18740820e1 | market_local | Krutarth | 2026-12-07 20:14 | 91 min |
+| ML_sn85025948_18740820e1 | market_local | Krutarth | 2026-12-07 20:14 | 91 min |
+| ML_sn84028490_18740820e1 | market_local | Krutarth | 2026-12-07 20:14 | 91 min |
+| ML_sn85038115_18740818e1 | market_local | Krutarth | 2026-12-07 20:14 | 91 min |
+| ML_sn85025948_18740730e1 | market_local | Krutarth | 2026-12-07 20:14 | 91 min |
+| ML_sn84038485_18740730e1 | market_local | Krutarth | 2026-12-07 20:14 | 91 min |
+| ML_sn85032573_18740723e1 | market_local | Krutarth | 2026-12-07 20:14 | 91 min |
+| ML_sn84022835_18740718e1 | market_local | Krutarth | 2026-12-07 20:14 | 91 min |
+| ML_sn85032573_18740611e1 | market_local | Krutarth | 2026-12-07 20:14 | 91 min |
+| ML_sn85025948_18740611e1 | market_local | Krutarth | 2026-12-07 20:14 | 91 min |
 | ML_sn84020109_18740820e1 | market_local | Krutarth | 2026-12-07 20:13 | 92 min |
 | ML_sn85026034_18740724e1 | market_local | Krutarth | 2026-12-07 20:13 | 92 min |
 | ML_sn85038088_18740717e1 | market_local | Krutarth | 2026-12-07 20:13 | 92 min |
@@ -247,7 +246,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83045789_18841231e1 | market_local | Claude (owner session, compact test) | 2026-12-07 02:29 | 19.3 h |
 | ML_sn94056414_18840828e1 | market_local | Claude (owner session, compact test) | 2026-12-07 02:29 | 19.3 h |
 | MT_sn84020594_18720511e1 | market_tables | David Gringras | 2026-12-06 07:06 | 38.6 h |
-| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 38.6 h |
+| MT_sn84026822_18700203e1 | market_tables | David Gringras | 2026-12-06 07:06 | 38.7 h |
 | MT_sn84020594_18720502e1 | market_tables | David Gringras | 2026-12-06 07:06 | 38.7 h |
 | MT_sn84026822_18701124e1 | market_tables | David Gringras | 2026-12-06 07:06 | 38.7 h |
 | MT_sn84026822_18700407e1 | market_tables | David Gringras | 2026-12-06 07:06 | 38.7 h |
@@ -291,6 +290,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | When | Task | Who | Why |
 |---|---|---|---|
+| 2026-12-07 21:45 | ML_sn84027329_18750520e1_R | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
 | 2026-12-07 21:45 | ML_sn82015854_18750429e1_R | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
 | 2026-12-07 21:45 | ML_sn84028821_18740219e1 | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
 | 2026-12-07 21:45 | ML_sn84027329_18740219e1 | Alexander | unattended run ended: feeder hit the 2-hour background limit before this issue was read; released unread |
@@ -300,4 +300,3 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | 2026-12-07 21:35 | ML_sn86061215_19150826e1_R | Lea | reader hit the 5-hour usage limit mid-issue; unread |
 | 2026-12-07 20:57 | ML_sn82016419_18741120e1_R | Alexander | unattended run: reader's issue.json was written (no market report, store ads only) but its finish command was blocked by the subagent's permission check; rel... |
 | 2026-12-07 18:33 | ML_sn96077142_19221108e1_R | Krutarth | reader process stopped when the session went idle; released unread |
-| 2026-12-07 18:33 | ML_sn85038180_18700317e1 | Krutarth | reader process stopped when the session went idle; released unread |
