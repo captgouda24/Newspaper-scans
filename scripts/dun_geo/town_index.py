@@ -38,7 +38,9 @@ BASE = "https://tile.loc.gov/image-services/iiif/service:stb:stbdandb:{id}:{img:
 ALTO = "https://tile.loc.gov/storage-services/service/stb/stbdandb/{id}/{img:04d}.alto.xml"
 # the comma after the town is often read as "." or lost in the 1918-24 type ("LAKETON Wabash Co.", "LAPEL. Madison Co.")
 # and a county can be read in lower case ("LAKEVILLE. st. Joseph Co.")
-HEAD = re.compile(r"\b([A-Z]{2}[A-Z'.\- ]*[A-Z])\s*[,.]?\s+([A-Za-z][A-Za-z.'\- ]*?)\s+C[oe0]\b\.?(.*)$")
+# "Go." and "C0." for "Co.", a county read with a digit first ("8tory Co." = Story); a one- or two-letter county
+# only when the map grid follows ("COOL, W Co.—6 F")
+HEAD = re.compile(r"\b([A-Z]{2}[A-Z'.\- ]*[A-Z])\s*[,.]?\s+([A-Za-z0-9][A-Za-z.'\- ]*?)\s+[CG][oe0]\b\.?(.*)$")
 # a heading broken over two lines: "LAPORTE," then "LAPORTE CO.—1 C" (1920)
 HEAD1 = re.compile(r"^\W*([A-Z]{2}[A-Z'.\- ]*[A-Z])\s*,\s*$")
 HEAD2 = re.compile(r"^\W*([A-Z][A-Za-z.'\- ]*?)\s+C[oOe0]\b\.?(.*)$")
@@ -46,12 +48,41 @@ WIDE = re.compile(r"([A-Z]{2}[A-Z'.\- ]*[A-Z])\s*,\s*([A-Z]{3,}|[A-Z][a-z]+)\.?"
 POP = re.compile(r"\bPop(?:u\w*|\.)\s*([\d,]+)")
 CITY = re.compile(r"Census|Location on Map")
 GRID = re.compile(r"(\d{1,2})\s*([A-Z])\b")
-CONFUSE = {"G": "C", "C": "G", "O": "C", "Q": "O", "B": "R", "R": "B", "E": "F", "F": "E", "I": "L", "L": "I",
+CONFUSE = {"G": "C", "C": "G", "O": "C", "Q": "GO", "B": "R", "R": "B", "E": "F", "F": "E", "I": "L", "L": "I",
            "H": "M", "M": "H", "U": "O", "D": "O", "S": "B", "T": "I"}
 
 
 def norm(s):
     return re.sub(r"[^A-Z]", "", (s or "").upper())
+
+
+def fix_case(t):
+    """Upper-case words that are mostly capitals ("COLUMBUS CiTY" -> "COLUMBUS CITY"), so HEAD sees the town."""
+    def f(m):
+        w = m.group(0)
+        up = sum(c.isupper() for c in w)
+        return w.upper() if len(w) >= 3 and w[0].isupper() and up >= 2 and up >= 0.6 * len(w) else w
+    return re.sub(r"[A-Za-z]+", f, t)
+
+
+def fix_town(t):
+    """OCR repairs that are safe for town names: Q not followed by U is G (QRANGER, STERLINQ), 0 is O."""
+    t = re.sub(r"Q(?!U)", "G", t.upper())
+    return re.sub(r"(?<=[A-Z])0|0(?=[A-Z])", "O", t)
+
+
+# last word of a firm name ending in "Co." ("Davis SEAN Telephone Co."): never a county
+FIRM_WORDS = set("""TELEPHONE LUMBER GRAIN ELEVATOR MFG HARDWARE MERCANTILE SUPPLY LAND OIL BROS IMPLEMENT FURNITURE
+DRUG MILLING MILL CREAMERY PRODUCE BRICK TILE GAS LIGHT ELECTRIC POWER WATER ICE TRUST INVESTMENT REALTY LOAN CIGAR
+MACHINE CEMENT SHOE GOODS STORE PACKING CANNING PRINTING PUBLISHING CONSTRUCTION MANUFACTURING MOTOR AUTO WAGON
+CARRIAGE COOPERATIVE CLOTHING BANKING BANK STOVE PUMP NAIL SONS SON TOBACCO COMMISSION""".split())
+
+
+def bad_town(t):
+    """Readings that are not town names: Roman-numeral-like rating marks ("III", "IL L", "II. E") and the like."""
+    n = norm(t)
+    return (len(n) < 3 or len(set(n)) < 2 or re.fullmatch(r"[IVXL]+[A-Z]?", n) is not None
+            or not re.search(r"[AEIOUY]", n))
 
 
 def curl(url, out):
@@ -326,17 +357,26 @@ def headings(lines, whole, rules, geo):
             if nxt and HEAD2.match(nxt[0]["text"]):
                 joined.append(dict(l, text=l["text"].strip() + " " + re.sub(r"\sCO\b", " Co", nxt[0]["text"].strip())))
     for l in list(lines) + joined:
-        m = HEAD.search(l["text"])
-        if m and len(norm(m.group(1))) >= 3 and len(re.sub(r"[^A-Za-z]", "", m.group(2))) >= 3:
-            g = GRID.search(m.group(3) or "")
+        m = HEAD.search(fix_case(l["text"]))
+        if not m or bad_town(m.group(1)):
+            continue
+        g = GRID.search(m.group(3) or "")
+        nc = len(re.sub(r"[^A-Za-z]", "", m.group(2)))
+        cw = re.sub(r"[^A-Za-z ]", "", m.group(2)).split()
+        if cw and cw[-1].upper() in FIRM_WORDS:
+            continue
+        if nc >= 3 or (nc >= 1 and g and g.start() <= 4):
             found.append(dict(x=l["x"], y=l["y"], side=l["side"], column=l["col"], src=l["src"], kind="town",
-                              town=m.group(1).strip(), county=m.group(2).strip(),
+                              town=fix_town(m.group(1).strip()), county=re.sub(r"^8", "S", m.group(2).strip()),
                               grid=f"{g.group(1)} {g.group(2)}" if g else "", ocr=l["text"]))
     # big-city headings: a short line of tall type spanning columns (LoC OCR keeps it whole)
     for l in whole:
         mw = WIDE.search(l["text"])
+        # a city heading names county and state in capitals ("DAVENPORT, IOWA.", "CHICAGO, COOK CO., ILL."); a small
+        # town's heading ("JESUP, Buchanan Co.—3 J") read as one tall line across columns is not a city
         if (mw and mw.start(1) <= 3 and l["w"] > 1.4 * colw and len(l["text"].split()) <= 8
-                and l["h"] >= 1.6 * med_h and "OFFICE" not in l["text"]):
+                and l["h"] >= 1.6 * med_h and "OFFICE" not in l["text"]
+                and re.search(r"[A-Z]{3,}|\bIowa\b|\bOhio\b|\bUtah\b", fix_case(l["text"][mw.end(1):]))):
             side, _ = locate(l["x"] + l["w"] / 2, geo)
             found.append(dict(x=l["x"], y=l["y"], side=side, column=0, src="alto", kind="wide",
                               town=mw.group(1).strip(), county="", grid="", ocr=l["text"]))
@@ -426,9 +466,17 @@ def lnds(seq):
     return out
 
 
+def okey(t):
+    """Dun's filing order: Mc before every other M name (MCVEIGH, then MACEDONIA), ST./MT./FT. as SAINT/MOUNT/FORT."""
+    t = re.sub(r"^\W*(ST|STE)\b\.?", "SAINT", (t or "").upper())
+    t = re.sub(r"^\W*MT\b\.?", "MOUNT", t); t = re.sub(r"^\W*FT\b\.?", "FORT", t)
+    n = norm(t)
+    return "M@" + n[2:] if n.startswith("MC") else n
+
+
 def check_order(rows):
     named = [h for h in rows if h["kind"] in ("town", "wide") and h["town"] != "?"]
-    ok = lnds([norm(h["town"]) for h in named])
+    ok = lnds([okey(h["town"]) for h in named])
     trusted = sorted(ok)
     for i, h in enumerate(named):
         h["alpha_ok"] = int(i in ok)
@@ -437,15 +485,20 @@ def check_order(rows):
         if h["alpha_ok"]:
             continue
         j = bisect.bisect_left(trusted, i)
-        lo = norm(named[trusted[j - 1]]["town"]) if j else ""
-        hi = norm(named[trusted[j]]["town"]) if j < len(trusted) else "~"
+        lo = okey(named[trusted[j - 1]]["town"]) if j else ""
+        hi = okey(named[trusted[j]]["town"]) if j < len(trusted) else "~"
         t = h["town"]
         cands = [h["alt"]] if h.get("alt") else []
         for k, ch in enumerate(t):
-            if ch in CONFUSE:
-                cands.append(t[:k] + CONFUSE[ch] + t[k + 1:])
+            for c2 in CONFUSE.get(ch, ""):
+                cands.append(t[:k] + c2 + t[k + 1:])
+        # first letters lost ("ULKNER" between FARSON and FAYETTE = FAULKNER, "MESTON" = HUMESTON): the
+        # neighbours' common prefix put in front of the reading
+        pre = os.path.commonprefix([lo, hi]) if lo and hi != "~" else ""
+        if pre and not norm(t).startswith(pre[0]) and len(norm(t)) >= 4 and " " not in t.strip():
+            cands.append(pre + t.strip())
         for c in cands:
-            if c and lo <= norm(c) <= hi:
+            if c and lo <= okey(c) <= hi:
                 h["repaired"] = h["town"]; h["town"] = c; h["alpha_ok"] = 1
                 break
     for h in rows:
