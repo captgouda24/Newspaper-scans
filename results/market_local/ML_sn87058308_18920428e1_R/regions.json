@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn87058308_18920428e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11436,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 12131,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11573,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8874,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5853,
+   "ocr_real_words": 0.963,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.976,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5948,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.974,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_18920428_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.161,
+    0.148,
+    0.265,
+    0.3
+   ],
+   "ocr_hint": "Wheat, bu 33,151,488 26,741,039\nOats, bu 115,810,800 26,636,484\nRye, bu 2,061,400 1,333,410\nHarley, bu\nBuckwheat, bu.... 414,000 276,1X10\nPotatoes,lrish,.. 25.6",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058308_18920428_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.596,
+    0.687,
+    0.785,
+    0.946
+   ],
+   "ocr_hint": "Rye\u2014Quiet and unchanged. No. 2 cash, T2*o;\nsample lots, 74\u00ae75c; May delivery, 72*c.\nBarley\u2014Rather slow and easy. Sample\nlots quotable. Low grades at 38\u00a942c; oom",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00992,
+  "audit": true
+ }
+}
