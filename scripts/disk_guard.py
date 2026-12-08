@@ -48,7 +48,10 @@ def queue_results_dir():
 
 
 def _submitted(tid, results):
-    tid = tid.removesuffix("_R")
+    if tid.endswith("_R"):
+        # A re-read shares its results folder with the first reading, which exists before the re-read starts:
+        # only the re-read's own done record shows it was submitted (else its fresh images were deleted unread).
+        return (results.parent / "done" / f"{tid}.json").exists()
     for sub in ("market_local", "market_tables"):
         if (results / sub / tid).exists():
             return True
