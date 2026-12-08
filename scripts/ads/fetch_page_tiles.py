@@ -67,13 +67,42 @@ def resolve_service(base):
         return base, (d["width"], d["height"]), ""
     m = re.search(r"(batch_[a-z0-9_]+?_ver)(\d\d)", base)
     if m:
-        for v in range(int(m.group(2)) + 1, int(m.group(2)) + 4):
+        known = _versions().get(m.group(0))      # what an earlier page of this batch found: try only that
+        tries = [known] if isinstance(known, int) else [] if known == "none" else \
+            range(int(m.group(2)) + 1, int(m.group(2)) + 4)
+        for v in tries:
             alt = base.replace(m.group(0), f"{m.group(1)}{v:02d}")
             d = get(alt + "/info.json", tries=2, as_json=True)
             if d:
+                _versions(m.group(0), v)
                 return alt, (d["width"], d["height"]), (f"batch reissued as {m.group(1)}{v:02d}: check the page is the right one "
                                                          "(paper, date, page number)")
+        if known is None:
+            _versions(m.group(0), "none")     # no reissue answered: later pages of this batch skip the 3 guesses
     return None, None, "fetch failed"
+
+
+_VERSIONS_F = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "work", "batch_versions.json")
+
+
+def _versions(key=None, value=None):
+    """Batch version guesses that worked ("batch_x_ver01" -> 3) or all failed ("none"), shared by every process on the
+    machine through work/batch_versions.json: one 404 for each wrong guess per batch, not per page (2026-12-08: up to
+    four 404s per page wasted the image-service allowance)."""
+    try:
+        cur = json.load(open(_VERSIONS_F))
+    except (OSError, ValueError):
+        cur = {}
+    if key is None:
+        return cur
+    cur[key] = value
+    try:
+        os.makedirs(os.path.dirname(_VERSIONS_F), exist_ok=True)
+        tmp = f"{_VERSIONS_F}.{os.getpid()}"
+        json.dump(cur, open(tmp, "w")); os.replace(tmp, _VERSIONS_F)
+    except OSError:
+        pass
+    return cur
 
 
 def resolve_issue(page, out):
