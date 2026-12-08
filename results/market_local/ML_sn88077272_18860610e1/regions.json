@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn88077272_18860610e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6085,
+   "ocr_real_words": 0.45,
+   "ocr_clean": 0.812,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.374,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886061001:0315"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8811,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886061001:0316"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6864,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.806,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886061001:0317"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10456,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886061001:0318"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18860610_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.627,
+    0.454,
+    0.753,
+    0.582
+   ],
+   "ocr_hint": "PRODUCE!\ntaken in exchange for Groceries-. Giv\nme a call.\nEaton, Jan. 3,1681.\nCome and See the JNe-w\nJEWELRY STORE!",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18860610_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.737,
+    0.817,
+    0.863,
+    0.994
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nIV o. 134\nWest Jflain Streets\nWEST END GROCERY\nIs located, where you will always find\nGOOD COODS\nsold at low prices, for cash or countrj\nproduce",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18860610_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.497,
+    0.784,
+    0.622,
+    0.942
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for groceries. Give\nme a call, and try my prices and goods.\nEaton, Dec. 20, '83-ly\nTeachers' Examinations.\nrPHE EXAMINERS of Preble Co",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
