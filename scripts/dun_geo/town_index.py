@@ -29,12 +29,21 @@ import argparse, bisect, csv, difflib, json, os, re, subprocess, sys, shutil
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 
-A = '{http://www.loc.gov/standards/alto/ns-v3#}'
+A = '{http://www.loc.gov/standards/alto/ns-v3#}'   # 1900-24 items; the pre-1900 items use ns-v4 (alto_ns)
+
+
+def alto_ns(root):
+    return root.tag.split("}")[0] + "}" if root.tag.startswith("{") else ''
 BASE = "https://tile.loc.gov/image-services/iiif/service:stb:stbdandb:{id}:{img:04d}"
 ALTO = "https://tile.loc.gov/storage-services/service/stb/stbdandb/{id}/{img:04d}.alto.xml"
-HEAD = re.compile(r"\b([A-Z]{2}[A-Z'.\- ]*[A-Z])\s*,\s+([A-Z][A-Za-z.'\- ]*?)\s+C[oe0]\b\.?(.*)$")
+# the comma after the town is often read as "." or lost in the 1918-24 type ("LAKETON Wabash Co.", "LAPEL. Madison Co.")
+# and a county can be read in lower case ("LAKEVILLE. st. Joseph Co.")
+HEAD = re.compile(r"\b([A-Z]{2}[A-Z'.\- ]*[A-Z])\s*[,.]?\s+([A-Za-z][A-Za-z.'\- ]*?)\s+C[oe0]\b\.?(.*)$")
+# a heading broken over two lines: "LAPORTE," then "LAPORTE CO.—1 C" (1920)
+HEAD1 = re.compile(r"^\W*([A-Z]{2}[A-Z'.\- ]*[A-Z])\s*,\s*$")
+HEAD2 = re.compile(r"^\W*([A-Z][A-Za-z.'\- ]*?)\s+C[oOe0]\b\.?(.*)$")
 WIDE = re.compile(r"([A-Z]{2}[A-Z'.\- ]*[A-Z])\s*,\s*([A-Z]{3,}|[A-Z][a-z]+)\.?")
-POP = re.compile(r"Popu\w*\s+([\d,]+)")
+POP = re.compile(r"\bPop(?:u\w*|\.)\s*([\d,]+)")
 CITY = re.compile(r"Census|Location on Map")
 GRID = re.compile(r"(\d{1,2})\s*([A-Z])\b")
 CONFUSE = {"G": "C", "C": "G", "O": "C", "Q": "O", "B": "R", "R": "B", "E": "F", "F": "E", "I": "L", "L": "I",
@@ -128,10 +137,10 @@ def text_box_columns(loc_id, img, cache):
 
 def locate(x, geo):
     sides = [s for s in ("L", "R") if s in geo]
-    side = min(sides, key=lambda s: 0 if geo[s][0] - 40 <= x <= geo[s][5] + 40 else
-               min(abs(x - geo[s][0]), abs(x - geo[s][5])))
+    side = min(sides, key=lambda s: 0 if geo[s][0] - 40 <= x <= geo[s][-1] + 40 else
+               min(abs(x - geo[s][0]), abs(x - geo[s][-1])))
     b = geo[side]; col = 1
-    for i in range(1, 5):
+    for i in range(1, len(b) - 1):
         if x >= b[i] - 15:
             col = i + 1
     return side, col
@@ -140,7 +149,8 @@ def locate(x, geo):
 def alto_lines(path, geo):
     """LoC OCR lines split into columns word by word, plus whole lines (for city headings) and rules."""
     root = ET.parse(path).getroot()
-    page = root.find(f".//{A}Page"); W, H = int(page.get("WIDTH")), int(page.get("HEIGHT"))
+    A = alto_ns(root)
+    page = root.find(f".//{A}Page"); W, H = int(float(page.get("WIDTH"))), int(float(page.get("HEIGHT")))
     parts, whole, rules = [], [], []
     for ln in root.iter(A + "TextLine"):
         x, y, w, h = (int(float(ln.get(k))) for k in ("HPOS", "VPOS", "WIDTH", "HEIGHT"))
@@ -159,6 +169,81 @@ def alto_lines(path, geo):
             loc = locate(wx, geo)
             if cur is None or loc != cur["loc"]:
                 # a line run across columns takes the top of its highest word: use each piece's own words
+                cur = dict(x=wx, y=wy, w=0, h=h, text=c, src="alto", side=loc[0], col=loc[1], loc=loc)
+                parts.append(cur)
+            else:
+                cur["text"] += " " + c
+                cur["y"] = min(cur["y"], wy)
+    return parts, whole, rules, W, H
+
+
+def compact_geometry(d, ncol=None):
+    """Column edges from the LoC OCR word boxes alone (no image request): {'L': [edges], 'R': [...]}.
+    A two-page microfilm spread (1900-24) is wider than tall and gives L and R; a single page (pre-1900) gives L only.
+    Columns are the runs of word coverage between empty gutters; if that does not give a plausible count, the text
+    box is cut into `ncol` equal columns (5 for spreads, 6 for 1875-99 pages, 4 for 1860s-70s pages)."""
+    import numpy as np
+    W, H = d["W"], d["H"]
+    words = [w for ln in d["lines"] for w in ln[4] if w[4].strip() and H * 0.06 < w[1] < H * 0.97 and w[2] < W * 0.2]
+    if len(words) < 40:
+        return {}
+    cov = np.zeros(W // 8 + 2)
+    for x, y, w, h, t in words:
+        cov[x // 8:(x + w) // 8 + 1] += 1
+    sides = {}
+    if W > 1.15 * H:
+        mid = cov[int(len(cov) * .4):int(len(cov) * .6)]
+        cut = (int(len(cov) * .4) + int(np.argmin(np.convolve(mid, np.ones(5), "same")))) * 8
+        sides = {"L": (0, cut), "R": (cut, W)}
+    else:
+        sides = {"L": (0, W)}
+    out = {}
+    for side, (x0, x1) in sides.items():
+        c = cov[x0 // 8:x1 // 8 + 1]
+        if c.sum() == 0:
+            continue
+        c = np.convolve(c, np.ones(3) / 3, "same")
+        thr = 0.3 * np.percentile(c[c > 0], 75)   # gutters still hold a few words of long lines
+        on = c > thr; runs, st = [], None
+        for i, v in enumerate(list(on) + [False]):
+            if v and st is None: st = i
+            if not v and st is not None: runs.append([st, i - 1]); st = None
+        merged = []
+        for r in runs:   # gutters are wider than word gaps: join runs split by a short gap
+            if merged and r[0] - merged[-1][1] < 4: merged[-1][1] = r[1]
+            else: merged.append(r)
+        width = sum(r[1] - r[0] for r in merged)
+        runs = [r for r in merged if r[1] - r[0] > 0.04 * width]
+        if not runs:
+            continue
+        left, right = x0 + runs[0][0] * 8, x0 + runs[-1][1] * 8 + 8
+        n = ncol or (5 if len(sides) == 2 else 6)
+        ok = (len(runs) == ncol) if ncol else (len(runs) == 5 if len(sides) == 2 else 4 <= len(runs) <= 6)
+        if ok:
+            edges = [left] + [x0 + (runs[i][1] + runs[i + 1][0]) * 4 + 4 for i in range(len(runs) - 1)] + [right]
+        else:
+            edges = [left + (right - left) * i / n for i in range(n + 1)]
+        out[side] = edges
+    return out
+
+
+def compact_lines(d, geo):
+    """alto_lines() for the compact OCR copy written by scripts/dun_near/fetch_alto_lines.py."""
+    W, H = d["W"], d["H"]
+    parts, whole, rules = [], [], []
+    for x, y, w, h, ws in d["lines"]:
+        t = " ".join(c[4] for c in ws).strip()
+        if not re.search(r"[A-Za-z0-9]{2}", t):
+            if w > 0.25 * W and h < 45:
+                rules.append(dict(x=x, y=y, w=w, h=h))
+            continue
+        whole.append(dict(x=x, y=y, w=w, h=h, text=t))
+        cur = None
+        for wx, wy, ww, wh, c in ws:
+            if not c.strip():
+                continue
+            loc = locate(wx, geo)
+            if cur is None or loc != cur["loc"]:
                 cur = dict(x=wx, y=wy, w=0, h=h, text=c, src="alto", side=loc[0], col=loc[1], loc=loc)
                 parts.append(cur)
             else:
@@ -207,7 +292,7 @@ def tess_lines(loc_id, img, geo, H, cache, workers=4):
         if side not in geo:
             continue
         b = geo[side]
-        for c in range(1, 6):
+        for c in range(1, len(b)):
             rx = max(int(b[c - 1] - 25), 0)
             jobs.append((loc_id, img, side, c, rx, int(b[c] - b[c - 1] + 50), H, cache))
     with ThreadPoolExecutor(workers) as ex:
@@ -227,11 +312,20 @@ def page_lines(loc_id, img, cache, crops_dir=None):
 
 
 def headings(lines, whole, rules, geo):
-    colw = (geo["L"][5] - geo["L"][0]) / 5 if "L" in geo else 800
+    colw = (geo["L"][-1] - geo["L"][0]) / (len(geo["L"]) - 1) if "L" in geo else 800
     hs_ = sorted(l["h"] for l in lines if l["h"] > 5)
     med_h = hs_[len(hs_) // 2] if hs_ else 35
     found = []
+    joined = []
     for l in lines:
+        m1 = HEAD1.match(l["text"])
+        if m1:
+            nxt = [k for k in lines if k["src"] == l["src"] and k["side"] == l["side"] and k["col"] == l["col"]
+                   and 0 < k["y"] - l["y"] <= 90]
+            nxt.sort(key=lambda k: k["y"])
+            if nxt and HEAD2.match(nxt[0]["text"]):
+                joined.append(dict(l, text=l["text"].strip() + " " + re.sub(r"\sCO\b", " Co", nxt[0]["text"].strip())))
+    for l in list(lines) + joined:
         m = HEAD.search(l["text"])
         if m and len(norm(m.group(1))) >= 3 and len(re.sub(r"[^A-Za-z]", "", m.group(2))) >= 3:
             g = GRID.search(m.group(3) or "")
@@ -303,7 +397,7 @@ def headings(lines, whole, rules, geo):
     for r in rules:
         side, _ = locate(r["x"] + r["w"] / 2, geo)
         b = geo[side]
-        if r["w"] > 0.6 * (b[5] - b[0]):
+        if r["w"] > 0.6 * (b[-1] - b[0]):
             found.append(dict(x=r["x"], y=r["y"], side=side, column=0, src="alto", kind="rule", town="",
                               county="", grid="", ocr=""))
     for side in ("L", "R"):
