@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn85038180_18841113e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4382,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029051:1884111301:0394"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4656,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029051:1884111301:0395"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4438,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.003,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029051:1884111301:0396"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4343,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:00296029051:1884111301:0397"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18841113_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.5,
+    0.799,
+    0.627,
+    0.955
+   ],
+   "ocr_hint": "Country Produce taken in\nexchange for goods.\nCall and see this fine stock\nof Goods.\nLETTER LI ST\nListof letters remaining in the Postoffice at Jack Jackson, -\ns",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18841113_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.393,
+    0.884,
+    0.52,
+    1
+   ],
+   "ocr_hint": "Country Produce taken in\nexchange for goods.\nCall and see this fine stock\nof Goods.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18841113_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.621,
+    0.187,
+    0.747,
+    0.322
+   ],
+   "ocr_hint": "Produce Markets,\nthe condition of Money, columns of Miscellaneous\nBeading. Poetry, a complete story every week, Jokes\nnod Anecdotes, sportliiK News,\nPopular Sci",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
