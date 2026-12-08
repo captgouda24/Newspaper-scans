@@ -1,34 +1,34 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.602 0.433 0.898 0.768\tL\tLOCAL MARKET REPORT.\tNa. 2 Wheat per bushel 90\tCorrected every Thursday morning.\t\t\n\t\t1\tNa. 2 Wheat\tper bu\t90\tper bu\tb\t1\n\t\t2\tCorn\tper bu\t60\tper bu\tb\t1\n\t\t3\t1st grade flour\tper cwt\t2 70\tper cwt\tb\t1\n\t\t4\t2nd grade flour\tper cwt\t2 60\tper cwt\tb\t1\n\t\t5\tCorn meal\tper cwt\t1 70\tper cwt\tb\t1\n\t\t6\tCorn chop\tper cwt\t1 40\tper cwt\tb\t1\n\t\t7\tBran\tper cwt\t1 00\tper cwt\tb\t1\n\t\t8\tShort\tper cwt\t1 10\tper cwt\tb\t1\n\t\t9\tLard\tper lb\t15\tper lb\tb\t1\n\t\t10\tButter\tper lb\t50\tper lb\tb\t1\n\t\t11\tEggs\tper doz\t14\tper doz\tb\t1\n\t\t12\tHens\tper lb\t08\tper lb\tb\t1\n\t\t13\tRoosters\teach\t15\teach\tb\t1\n\t\t14\tHides\tper lb\t?\tper lb\tb\t1\n\t\t15\tCattle butchered\tper cwt\t3\tper cwt\tb\t1\n\t\t16\tHogs\tper cwt\t8\tper cwt\tb\t1\n\t\t17\tSpring Chickens\tper doz\t10\tper doz\tb\t1\nN\tOCR text is extremely noisy with many zeros and fragmented words; the market report section is legible but surrounded by garbled text and a death notice. The price for Hides is unreadable (tf).",
  "usage": {
-  "prompt_tokens": 1796,
-  "completion_tokens": 16000,
-  "total_tokens": 17796,
-  "cost": 0.0041796,
+  "prompt_tokens": 1798,
+  "completion_tokens": 457,
+  "total_tokens": 2255,
+  "cost": 0.00041991,
   "is_byok": false,
   "prompt_tokens_details": {
-   "cached_tokens": 576,
+   "cached_tokens": 0,
    "cache_write_tokens": 0,
    "audio_tokens": 0,
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0041796,
-   "upstream_inference_prompt_cost": 0.0001796,
-   "upstream_inference_completions_cost": 0.004
+   "upstream_inference_cost": 0.00041991,
+   "upstream_inference_prompt_cost": 0.00030566,
+   "upstream_inference_completions_cost": 0.00011425
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 0,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Parasail",
- "finish": "length",
- "seconds": 178.62,
- "cost": 0.0041796,
- "error": "empty reply",
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.73,
+ "cost": 0.00041991,
+ "error": null,
  "model": "qwen/qwen3.5-9b",
  "id": "ML_sn83040198_19100826e1",
  "extra": {},

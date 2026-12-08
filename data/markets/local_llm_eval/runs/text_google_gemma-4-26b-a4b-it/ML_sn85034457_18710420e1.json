@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nN\tImage 1 contains a retail advertisement for a grocery and provision store (Hiram Shank & Son) and a notice that they buy country produce; no market reports found.",
+ "usage": {
+  "prompt_tokens": 1380,
+  "completion_tokens": 41,
+  "total_tokens": 1421,
+  "cost": 0.0001149795,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001149795,
+   "upstream_inference_prompt_cost": 0.00010557,
+   "upstream_inference_completions_cost": 9.4095e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 1.06,
+ "cost": 0.0001149795,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85034457_18710420e1",
+ "extra": {},
+ "input": "ocr_text"
+}

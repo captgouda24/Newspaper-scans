@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "P\t4 6\nR\t4\t0.492 0.357 0.681 0.645\tL\tChicago Market.\tChicago, April 27.\tChicago Market.\tChicago, April 27.\tChicago Market.\tChicago, April 27.\tChicago Market.\tChicago, April 27.\tChicago Market.\tChicago, April 27.\tChicago Market.\tChicago, April 27.\tChicago Market.\tChicago, April 27.\tChicago Market.\tChicago, April 27.\tChicago Market.\tChicago",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 3931,
+  "completion_tokens": 136
+ },
+ "finish": "loop",
+ "seconds": 51.7,
+ "ttft_s": 24.3,
+ "prefill_tok_s": 161.5,
+ "decode_tok_s": 4.94,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "id": "ML_sn82015854_18750429e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   676,
+   1500
+  ],
+  [
+   688,
+   1500
+  ],
+  [
+   626,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 7.6,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.0
+ }
+}

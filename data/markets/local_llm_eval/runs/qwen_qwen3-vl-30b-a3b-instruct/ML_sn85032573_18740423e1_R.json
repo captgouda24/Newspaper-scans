@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 3\nR\t3\t0.321 0.426 0.46 0.684\tL\tLOCAL MARKETS.\tTopeka\tApril 16, 1874\tFrom the Topeka Daily State Journal\tHeading is \"LOCAL MARKETS.\" and the content lists local prices for farm produce, livestock, and other goods in Topeka.\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\n\t\tCorn\tNo. 2\t50@55\tper bu\tb\t1\n\t\tOats\tNo. 2\t35@40\tper bu\tb\t1\n\t\tHogs\tHeavy\t6.50\tper cwt\ts\t1\n\t\tHogs\tLight\t6.00\tper cwt\ts\t1\n\t\tBeef\tPrime\t7.00\tper cwt\ts\t1\n\t\tButter\t\t20\tper lb\ts\t1\n\t\tEggs\t\t30\tper doz\ts\t1\n\t\tChickens\t\t15\tper doz\ts\t1\n\t\tFlour\t\t5.00\tper bbl\ts\t1\n\t\tBarley\t\t50\tper bu\tb\t1\n\t\tBeans\t\t1.50\tper bu\tb\t1\n\t\tPotatoes\t\t10\tper bushel\tb\t1\n\t\tStrawberries\t\t1.00\tper quart\ts\t1\n\t\tOranges\t\t1.50\tper doz\ts\t1\n\t\tLeather\t\t12.00\tper cwt\tb\t1\n\t\tWool\t\t18.00\tper cwt\tb\t1\n\t\tHay\t\t10.00\tper ton\tb\t1\n\t\tWood\t\t15.00\tper cord\tb\t1\nN\tNo distant market reports found. Image 1 contains no market data. Image 2 contains a distant report for St. Louis, but it is not a market report; it is an advertisement for passenger coaches.",
+ "usage": {
+  "prompt_tokens": 2657,
+  "completion_tokens": 473,
+  "total_tokens": 3130,
+  "cost": 0.00068235,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00068235,
+   "upstream_inference_prompt_cost": 0.00039855,
+   "upstream_inference_completions_cost": 0.0002838
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 8.98,
+ "cost": 0.00068235,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn85032573_18740423e1_R",
+ "extra": {}
+}

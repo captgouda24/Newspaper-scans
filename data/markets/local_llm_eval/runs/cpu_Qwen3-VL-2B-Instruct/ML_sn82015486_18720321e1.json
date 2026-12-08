@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t3 6\nR\t3\t0.142 0.453 0.309 0.718\tL\tCHICAGO MARKET.\tChicago. March 18.\tCHICAGO MARKET.\tCHICAGO MARKET.\tCHICAGO MARKET.\tCHICAGO MARKET.\tCHICAGO MARKET.\tCHICAGO MARKET.\tCHICAGO MARKET.\tCHICAGO MARKET.\tCHICAGO MARKET.\tCHICAGO MARKET.\tCHICAGO MARKET.\tCHICAGO MARKET.\tCHICAGO MARKET.\tCHICAGO MARKET.\tCHICAGO MARK",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2504,
+  "completion_tokens": 152
+ },
+ "finish": "loop",
+ "seconds": 36.6,
+ "ttft_s": 11.6,
+ "prefill_tok_s": 215.3,
+ "decode_tok_s": 6.06,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "id": "ML_sn82015486_18720321e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   686,
+   1393
+  ],
+  [
+   900,
+   767
+  ]
+ ],
+ "rss_peak_gb": 7.6,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.0
+ }
+}

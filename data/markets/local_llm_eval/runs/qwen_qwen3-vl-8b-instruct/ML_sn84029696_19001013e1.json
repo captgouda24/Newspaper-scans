@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.794 0.013 0.956 0.344\tD\tCOMPLETE MARKET REPORTS.\tKansas City\t\tSource: Kansas City market report\nR\t2\t0.794 0.013 0.956 0.344\tD\tCOMPLETE MARKET REPORTS.\tChicago\t\tSource: Chicago market report\nR\t2\t0.794 0.013 0.956 0.344\tD\tCOMPLETE MARKET REPORTS.\tSt. Louis Live Stock\t\tSource: St. Louis Live Stock market report\nR\t2\t0.794 0.013 0.956 0.344\tD\tCOMPLETE MARKET REPORTS.\tCotton. Uplands, Gulf\t\tSource: Cotton market report\nR\t2\t0.794 0.013 0.956 0.344\tD\tCOMPLETE MARKET REPORTS.\tWichita Grain\t\tSource: Wichita Grain market report\nR\t2\t0.794 0.013 0.956 0.344\tD\tCOMPLETE MARKET REPORTS.\tWichita Live Stock\t\tSource: Wichita Live Stock market report\nR\t2\t0.794 0.013 0.956 0.344\tD\tCOMPLETE MARKET REPORTS.\tChicago Live Stock\t\tSource: Chicago Live Stock market report\nN\tAll market reports are distant (cities: Kansas City, Chicago, St. Louis, Gulf, Wichita, New York, Liverpool, Galveston). No local market reports found.",
+ "usage": {
+  "prompt_tokens": 1696,
+  "completion_tokens": 393,
+  "total_tokens": 2089,
+  "cost": 0.00062723,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00062723,
+   "upstream_inference_prompt_cost": 0.00033248,
+   "upstream_inference_completions_cost": 0.00029475
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 8.62,
+ "cost": 0.00062723,
+ "error": null,
+ "model": "qwen/qwen3-vl-8b-instruct",
+ "id": "ML_sn84029696_19001013e1",
+ "extra": {}
+}

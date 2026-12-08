@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.333 0.766 0.464 0.98\tD\tABILENE MARKETS.\tAbilene\tAug. 31, 1893\t\t\t\nN\tAbilene is a distant market (not local to the paper's town); confirmed by city name in heading.",
+ "usage": {
+  "prompt_tokens": 1227,
+  "completion_tokens": 81,
+  "total_tokens": 1308,
+  "cost": 0.00027598,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00027598,
+   "upstream_inference_prompt_cost": 0.00021523,
+   "upstream_inference_completions_cost": 6.075e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 2.24,
+ "cost": 0.00027598,
+ "error": null,
+ "model": "qwen/qwen3-vl-8b-instruct",
+ "id": "ML_sn84029386_18930831e1_R",
+ "extra": {}
+}

@@ -1,0 +1,40 @@
+{
+ "ok": false,
+ "text": "",
+ "usage": {
+  "prompt_tokens": 2271,
+  "completion_tokens": 8000,
+  "total_tokens": 10271,
+  "cost": 0.0022271,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0022271,
+   "upstream_inference_prompt_cost": 0.0002271,
+   "upstream_inference_completions_cost": 0.002
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8000,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "length",
+ "seconds": 151.63,
+ "cost": 0.0022271,
+ "error": "empty reply",
+ "verdict": null,
+ "reasoning_tokens": 8000,
+ "model": "qwen/qwen3.5-9b",
+ "issue": "ML_2023271001_19080529e1",
+ "page_seq": 3,
+ "page_id": "2023271001_19080529_e1_s03",
+ "images": 1,
+ "extra": {}
+}

@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nN\tOnly a grocery/provision store advertisement (Hiram Shank & Son, Eaton, Ohio) offering to buy country produce at highest market price for groceries or cash; no market price report present.",
+ "usage": {
+  "prompt_tokens": 1372,
+  "completion_tokens": 45,
+  "total_tokens": 1417,
+  "cost": 9.852e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.852e-05,
+   "upstream_inference_prompt_cost": 8.232e-05,
+   "upstream_inference_completions_cost": 1.62e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 1.23,
+ "cost": 9.852e-05,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85034457_18710420e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

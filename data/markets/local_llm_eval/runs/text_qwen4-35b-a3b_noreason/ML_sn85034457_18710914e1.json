@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.156 0.361 0.324 0.609\tL\tEATON MARKET.\tEaton\tRevised weekly by George Lockwood\tWholesale and retail dealer\n\t\tFlour\t\t?\tper bbl\tu\t0\n\t\tMolasses\t?\t?\t?\tu\t0\n\t\tWheat\t\t?\t?\tu\t0\n\t\tCorn\t\t?\t?\tu\t0\n\t\tClover Seed\t\t6 20\t?\tu\t0\n\t\tButter\t\t?\t?\tper ?\tu\t0\n\t\tFeed\t\t?\t?\tper lb\tu\t0\n\t\tEggs\t\t?\t?\tper doz\tu\t0\n\t\tMolasses\t\t?\t?\tper quart\tu\t0\n\t\tNew Orleans\t?\t?\t?\tu\t0\n\t\tSyrup\t\t?\t?\t?\tu\t0\n\t\tSugar\t\t?\t?\tper lb\tu\t0\n\t\tCorn Meal\t\t?\t?\tper ?\tu\t0\n\t\tTea\t\t?\t?\t?\tu\t0\n\t\tSalt\t\t?\t?\tper ?\tu\t0\n\t\tMackerel\t\tsingle\t10\t?\tu\t0\n\t\tMackerel\t\tby ?\t2 00\t?\tu\t0\n\t\tWhite fish\t\t?\t12\t?\tu\t0\n\t\tHay\t\t?\t16 00\tper ton\tu\t0\nR\t3\t0.524 0.499 0.679 0.724\tD\tCINCINNATI MARKETS\tCincinnati\t\t\t\nR\t4\t0.442 0.0 0.604 0.223\tD\tCINCINNATI MARKETS\tCincinnati\t\t\t\nR\t4\t0.446 0.173 0.602 0.451\tD\tCINCINNATI MARKETS\tCincinnati\t\t\t\nR\t5\t0.455 0.02 0.595 0.71\tD\tCINCINNATI MARKETS\tCincinnati\t\t\t\nN\tImage 1 Eaton Market prices are heavily garbled by OCR; most prices illegible. Image 2 is a grocery ad (Geo. R. Lockwood) offering to pay highest market price for country produce but lists no prices. Images 3-5 are Cincinnati distant market reports (images 3, 4, 5 overlap).",
+ "usage": {
+  "prompt_tokens": 6595,
+  "completion_tokens": 569,
+  "total_tokens": 7164,
+  "cost": 0.00060054,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00060054,
+   "upstream_inference_prompt_cost": 0.0003957,
+   "upstream_inference_completions_cost": 0.00020484
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 2.87,
+ "cost": 0.00060054,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85034457_18710914e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

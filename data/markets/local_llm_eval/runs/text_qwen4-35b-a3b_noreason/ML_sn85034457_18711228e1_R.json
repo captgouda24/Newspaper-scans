@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.172 0.722 0.341 0.985\tD\tCINCINNATI MARKETS.\tCincinnati\tFrom daily Enq'r of Wednesday, Dec. 12th\t\t\nR\t2\t0.295 0.294 0.462 0.54\tL\tEATON MARKET.\tEaton\tRevised weekly by George Lockwood\tWholesale and retail dealer in family groceries and fine teas\n\t\tFlour\t\t6 50@8 00\tper bbl\tu\t0\n\t\tPork\t\tHeld\tper bunch\tu\t0\n\t\tWheat\t\t1 10\tdo\tu\t0\n\t\tCorn\t\t50\tdo\tu\t0\n\t\tClover Seed\t\t6 20\tdo\tu\t0\n\t\tButter\t\t18\tlb\tu\t0\n\t\tLard\t\t\tper tb\tu\t0\n\t\tEggs\t\t25\tper doz\tu\t0\n\t\tMolasses\t\t\tper quart\tu\t0\n\t\tNew Orleans Molasses\t\t\tdo\tu\t0\n\t\tSyrup\t\t\tdo\tu\t0\n\t\tSugar\t\t\tper lb\tu\t0\n\t\tCorn Meal\t\t1?a\tper lb\tu\t0\n\t\tTea\t\t1 00@2 00\tper lb\tu\t0\n\t\tSalt\t\t3 10\tper bbl\tu\t0\n\t\tMackerel\tsingle\t10\t\teach\tu\t0\n\t\tMackerel\tby the kit\t1 00\t\tkit\tu\t0\n\t\tWhite Fish\tsingle\t12?\t\teach\tu\t0\n\t\tHay\t\t\t11 00\tper ton\tu\t0\n\t\tChickens\t\t75@1 00\tper dozen\tu\t0\n\t\tTurkeys\t\t75@1 00\t\teach\tu\t0\n\t\tDucks\t\t6 00\tper dozen\tu\t0\nR\t3\t0.426 0.473 0.591 0.899\tD\tTHE MARKETS.\tChicago\t\t\tHeading \"The Markets\" with sub-sections for Chicago, New York, Cincinnati, St. Louis, Milwaukee, Toledo\nN\tImage 2 (Eaton Market) is very badly garbled by OCR; most prices are uncertain or unreadable. Image 1 contains a Cincinnati market report (distant). Image 3 contains a multi-city market report (distant).",
+ "usage": {
+  "prompt_tokens": 4548,
+  "completion_tokens": 572,
+  "total_tokens": 5120,
+  "cost": 0.0004788,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004788,
+   "upstream_inference_prompt_cost": 0.00027288,
+   "upstream_inference_completions_cost": 0.00020592
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 3.54,
+ "cost": 0.0004788,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85034457_18711228e1_R",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

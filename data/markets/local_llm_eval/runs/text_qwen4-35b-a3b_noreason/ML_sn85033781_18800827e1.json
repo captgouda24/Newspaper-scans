@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.486 0.723 0.667 0.94\tL\tOur market is about as follow\tunknown\t\tLansing mentioned as nearby; local news column reports own market prices\tunsure if local — appears in a small-town news item reporting \"our market\"\n\tCorn\t\t\t85?\t\t?\t1\n\tOats\t\t\t22@22c\t\t?\t1\n\tWool\t\t\t35@40c\t\t?\t1\n\tClover seed\t\t\t1.00\t\t?\t1\n\tWheat\t\t\t83?@85c\t\t?\t1\n\tPotatoes\tearly ros\t\tc 02?c\t\t?\t1\n\tLive hogs\t\t\t?3.00@4.90\tper ct\t?\t0\nR\t2\t0.809 0.564 0.908 0.777\tD\tTHE MARKETS\tNew York\t\t\t\nR\t3\t0.77 0.645 0.95 0.96\tD\tTHE MARKETS\tNew York\t\t\t\nN\tImage 1: town name not legible in OCR; Lansing referenced as nearby, so treated as local. Prices heavily garbled by OCR. Images 2 and 3 overlap showing the same New York market report plus Milwaukee, St. Louis, Cincinnati, Toledo, Chicago, Indianapolis, and East Liberty PA distant markets.",
+ "usage": {
+  "prompt_tokens": 3406,
+  "completion_tokens": 334,
+  "total_tokens": 3740,
+  "cost": 0.000280824,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000280824,
+   "upstream_inference_prompt_cost": 0.000160584,
+   "upstream_inference_completions_cost": 0.00012024
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 4.62,
+ "cost": 0.000280824,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85033781_18800827e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

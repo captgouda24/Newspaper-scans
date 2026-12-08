@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.06 0.71 0.20 0.84\tL\tMARKETS.\tWhite Cloud\t\t\tWhite Cloud column of a three-column table (White Cloud / St. Joseph / St. Louis)\n\t\tWheat\t\t50@80\t\t\tu\t1\n\t\tCorn\t\t35\t\t\tu\t1\n\t\tOats\t\t25@30\t\t\tu\t1\n\t\tBarley\t\t65@80\t\t\tu\t1\n\t\tPotatoes\t\t20\t\t\tu\t1\n\t\tFlour\t\t2.25@3.00\tper 100\tu\t1\n\t\tLard\t\t20\t\t\tu\t1\n\t\tButter\t\t25\t\t\tu\t1\n\t\tEggs\t\t25\tper doz.\tu\t1\n\t\tHides\tflint\t15\tper lb\tu\t1\n\t\tSalt\t\t4.50\tper bbl.\tu\t1\n\t\tSugar\t\t14@20\tper lb\tu\t1\n\t\tCoffee\t\t25@28\t\t\tu\t1\n\t\tWool\twashed\t35@50\t\t\tu\t1\n\t\tDried Apples\t\t12½\t\t\tu\t1\n\t\tDried Peaches\t\t15\t\t\tu\t1\n\t\tFence Wire\t\t9½\t\t\tu\t1\n\t\tFence Nails\t\t6.00\tper kg.\tu\t1\n\t\tLumber\t\t1.75\tper 100 ft.\tu\t1\n\t\tHogs\t\t7.50\tper 100 gross\tu\t1\nR\t3\t0.06 0.71 0.20 0.84\tL\tMARKETS.\tSt. Joseph\t\t\tSt. Joseph column of the same table; St. Joseph, Mo. is a nearby regional town, not on the big-city list, so it is recorded as local\n\t\tWheat\t\t50@95\t\t\tu\t1\n\t\tCorn\t\t50@60\t\t\tu\t1\n\t\tOats\t\t35\t\t\tu\t1\n\t\tBarley\t\t40@70\t\t\tu\t1\n\t\tPotatoes\t\t25@30\t\t\tu\t1\n\t\tFlour\t\t2 75@3.25\tper 100\tu\t1\n\t\tBacon\t\t18@19\tper lb\tu\t1\n\t\tHams\t\t18@19\t\t\tu\t1\n\t\tLard\t\t15@16\t\t\tu\t1\n\t\tButter\t\t25@30\t\t\tu\t1\n\t\tEggs\t\t23@28\tper doz.\tu\t1\n\t\tHides\tflint\t17\tper lb\tu\t1\n\t\tSalt\t\t3.25\tper bbl.\tu\t1\n\t\tSugar\t\t15@18\tper lb\tu\t1\n\t\tCoffee\t\t21@23\t\t\tu\t1\n\t\tWool\twashed\t47@50\t\t\tu\t1\n\t\tDried Apples\t\t8½@9\t\t\tu\t1\n\t\tDried Peaches\t\t11@12\t\t\tu\t1\n\t\tFence Nails\t\t5.25\tper kg.\tu\t1\n\t\tHogs\t\t7.00@8.00\tper 100 gross\tu\t1\nR\t3\t0.06 0.71 0.20 0.84\tD\tMARKETS.\tSt. Louis\t\t\tSt. Louis column of the same table\nN\tThe single MARKETS table has three city columns, so it is split into three reports that share one bbox. The White Cloud column has no Bacon or Hams prices. Fence Wire and Lumber are printed only for White Cloud. The St. Joseph flour price is printed as \"2 75@3.25\", with a space where the point should be.",
+ "seconds": 18.4,
+ "cost": 0.05213,
+ "finish": "end_turn",
+ "usage": {
+  "prompt_tokens": 3828,
+  "completion_tokens": 1841
+ },
+ "provider": "claude-cli",
+ "error": null,
+ "model": "opus",
+ "id": "ML_sn82015486_18700113e1",
+ "effort": "medium"
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.465 0.555 0.608 0.769\tL\tMARKETS.\tChase, Mich.\tAug. 28th, 1873.\t\tNote: The market report is local to Chase, Michigan, as indicated by the heading and the context of the prices listed.\n\t\tFlour\t\t$9 50\t\tper\t\tb\t1\n\t\tWheat\t\t1 75\t\tper\t\tb\t1\n\t\tCorn\t\t70\t\tper\t\tb\t1\n\t\tBarley\t\t80@90\t\tper\t\tb\t1\n\t\tRye\t\t80\t\tper\t\tb\t1\n\t\tOats\t\t40\t\tper\t\tb\t1\n\t\tPotatoes\t\t62½\t\tper\t\tb\t1\n\t\tClover Seed\t\t$6@6 25\t\tper\t\tb\t1\n\t\tTimothy Seed\t\t4 50\t\tper\t\tb\t1\n\t\tApples\t\tGreen,1 00; Dried,10c\t\tper\t\tb\t1\n\t\tPork\t\t$19 bbl\t\tper\t\tb\t1\n\t\tButter\t\t20\t\tper\t\tb\t1\n\t\tEggs\t\t18\t\tper\t\tb\t1\n\t\tShoulders\t\t12½\t\tper\t\tb\t1\n\t\tMaple Sugar\t\t12½\t\tper\t\tb\t1\n\t\tLard\t\t14\t\tper\t\tb\t1\n\t\tTallow\t\t10\t\tper\t\tb\t1\n\t\tFeathers\t\t1 25\t\tper\t\tb\t1\n\t\tFeed\t\t1 60\t\tper\t\tb\t1\n\t\tHay\t\t$20\t\tper\t\tb\t1\n\t\tHides\t\t5@6½\t\tper\t\tb\t1\n\t\tBeans\t\t$2 75\t\tper\t\tb\t1\n\t\tCranberries\t\t12½c per quart\t\tper\t\tb\t1\n\t\tOnions\t\t1 50\t\tper\t\tb\t1\n\t\tShingles\t\t2 25@4 00\t\tper\t\tb\t1\nN\tNote: The market report is local to Chase, Michigan, as indicated by the heading and the context of the prices listed. The prices are listed in a table format with commodity, grade, price, and per unit. The side is specified as buying (b) for all items. The date is August 28th, 1873.",
+ "usage": {
+  "prompt_tokens": 3209,
+  "completion_tokens": 602,
+  "total_tokens": 3811,
+  "cost": 0.00084255,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00084255,
+   "upstream_inference_prompt_cost": 0.00048135,
+   "upstream_inference_completions_cost": 0.0003612
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 8.95,
+ "cost": 0.00084255,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn85026421_18730828e1",
+ "extra": {}
+}

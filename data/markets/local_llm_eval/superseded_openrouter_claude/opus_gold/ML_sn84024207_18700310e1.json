@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.48 0.75 0.60 0.87\tD\tCincinnati Market.\tCincinnati\tMarch 7.\t\t\nR\t3\t0.49 0.40 0.61 0.51\tL\tLancaster Markets.\tLancaster\t\t\t\n\t\tFlour\t\t$6 00@6 40\tbbl.\tu\t1\n\t\tWheat\t\t95@1 00\tbu.\tu\t1\n\t\tCorn\t\t55@60\tbu.\tu\t1\n\t\tRye\t\t65@70\tbu.\tu\t1\n\t\tBarley\t\t100@110\tbu.\tu\t1\n\t\tOats\t\t40\tbu.\tu\t1\n\t\tPotatoes\tnew\t50@60\tbu.\tu\t1\n\t\tOnions\t\t60a80\tbu.\tu\t1\n\t\tButter\t\t28@30\tlb.\tu\t1\n\t\tLard\t\t16@18\tlb.\tu\t1\n\t\tHams\t\t18@20\tlb.\tu\t1\n\t\tSides\t\t16@12\tlb.\tu\t1\n\t\tShoulders\t\t15@10\tlb.\tu\t1\n\t\tTallow\t\t8½@9\tlb.\tu\t1\n\t\tEggs\t\t15\tdoz.\tu\t1\n\t\tHay\t\t10\tton\tu\t1\n\t\tDried Apples\t\t—\tlb.\tu\t1\n\t\tDried Peaches\t\t10\tlb.\tu\t1\nR\t3\t0.49 0.51 0.61 0.57\tD\tNew York Cattle Market.\tNew York\tMarch 7.\t\t\nN\tLancaster Sides (16@12) and Shoulders (15@10) are transcribed as printed. Dried Apples shows only a dash, not a price. The New York Cattle Market report continues past the bottom of the image crop. Page 4 has a \"Country Produce Wanted\" store ad with no prices, so it was skipped.",
+ "usage": {
+  "prompt_tokens": 4465,
+  "completion_tokens": 1170,
+  "total_tokens": 5635,
+  "cost": 0.04126,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.04126,
+   "upstream_inference_prompt_cost": 0.01786,
+   "upstream_inference_completions_cost": 0.0234
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 609,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 12.86,
+ "cost": 0.04126,
+ "error": null,
+ "model": "anthropic/claude-opus-5.5",
+ "id": "ML_sn84024207_18700310e1",
+ "extra": {}
+}

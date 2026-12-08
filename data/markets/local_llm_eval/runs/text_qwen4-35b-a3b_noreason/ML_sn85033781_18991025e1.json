@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.639 0.285 1.0 0.702\tD\tTHE MARKETS.\tNew York\tOct. 23\t\t\t\nR\t1\t0.639 0.285 1.0 0.702\tD\tTHE MARKETS.\tChicago\t\t\t\nR\t1\t0.639 0.285 1.0 0.702\tD\tTHE MARKETS.\tMilwaukee\t\t\t\nR\t1\t0.639 0.285 1.0 0.702\tD\tTHE MARKETS.\tKansas City\t\t\t\nR\t1\t0.639 0.285 1.0 0.702\tD\tTHE MARKETS.\tSt. Louis\t\t\t\nR\t1\t0.639 0.285 1.0 0.702\tD\tTHE MARKETS.\tOmaha\t\t\t\nR\t2\t0.043 0.0 0.222 0.229\tL\tOur Local Markets.\t\tnone\tFollowing aro tho prices paid by our merchants and dealers for the products named:\t\n\t\tLive stock\tFat cattle on foot\t3 to 4c\tlb\tb\t1\n\t\tLive stock\tHogs, alive\t\t4c\tlb\tb\t1\n\t\tLive stock\tHogs, dressed\t\t5c\tlb\tb\t1\n\t\tLive stock\tSheep\t\t3 to 4c\tlb\tb\t1\n\t\tPoultry\tSpring Chickens\t\t7c\tlb\tb\t1\n\t\tDairy\tButter\t\t\t10c\tlb\tb\t1\n\t\tDairy\tEggs\t\t\t10c\tdoz\tb\t1\n\t\tProduce\tPotatoes\tnew\t?\t?\tb\t0\n\t\tGrain\tWheat\twhite\t?\t?\tb\t0\n\t\tGrain\tOats\tnew\t2-?\t?\tb\t0\n\t\tGrain\tCorn\t\t3?c\t?\tb\t0\n\t\tGrain\tRye\t\t52c\t?\tb\t1\n\t\tGrain\tBuckwheat\t\t\t?\t?\tb\t0\nN\tPer-pound units not printed; inferred from typical 1899 local buying prices. Several prices in the local market are illegible due to OCR noise. Buckwheat price is missing entirely. The distant markets section (image 1) covers New York, Chicago, Milwaukee, Kansas City, St. Louis, and Omaha under the heading \"THE MARKETS.\"",
+ "usage": {
+  "prompt_tokens": 3019,
+  "completion_tokens": 578,
+  "total_tokens": 3597,
+  "cost": 0.00038922,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00038922,
+   "upstream_inference_prompt_cost": 0.00018114,
+   "upstream_inference_completions_cost": 0.00020808
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 4.58,
+ "cost": 0.00038922,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85033781_18991025e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

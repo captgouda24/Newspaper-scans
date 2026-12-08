@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t1\t0.001 0.895 0.187 0.985\tL\tMARKET REPORT.\tO'Neill\t\t\t\n\t\tWheat\t\t$ 40\t\t\tu\t1\n\t\tRye\t\t30\t\t\tu\t1\n\t\tOats\t\t20\t\t\tu\t1\n\t\tCorn\t\t30\t\t\tu\t1\n\t\tBarley\t\t25@30\t\t\tu\t1\n\t\tPotatoes\t\t25\t\t\tu\t1\n\t\tOnions\t\t1.00\t\t\tu\t1\n\t\tButter\t\t10\t\t\tu\t1\n\t\tEggs\t\t08\t\t\tu\t1\n\t\tFlour\t\t2.00@3.25\t\t\tu\t1\n\t\tHay\t\t2.50\t\t\tu\t1\n\t\tGreen hides\t\t05\t\t\tu\t1\n\t\tDry hides\t\t08\t\t\tu\t1\n\t\tDea????\t\t25\t\t\tu\t0\n\t\tDressed Hogs\t\t(blank, dashes)\t\t\tu\t0\nR\t3\t0.03 0.27 0.15 0.36\tL\tCaught-on-the-Fly\tO'Neill\tOct. 9, 1885\t\t\n\t\tRye\t\t25 cts.\t\t\tu\t1\n\t\tOats\t\t16 cts.\t\t\tu\t1\n\t\tEggs\t\t10 cts.\t\t\tu\t1\n\t\tWheat\t\t40 cts.\t\t\tu\t1\n\t\tSteers\tfat\t$3.\t\t\tu\t1\n\t\tButter\t\t12½ cts.\t\t\tu\t1\n\t\tHogs\t\t$2.50 and 2.75.\t\t\tu\t1\n\t\tCows\tfat\t$2.50 and $2.60.\t\t\tu\t1\nN\tPage 1 market list has no per-unit or date printed; the line after Peas(?) \"Dea????\" is partly obscured (likely peas). Dressed Hogs has only a dash line, no price. Page 3 prices are from a local news column, the bbox covers the price lines only.",
+ "seconds": 9.04,
+ "cost": 0.0142,
+ "finish": "end_turn",
+ "usage": {
+  "prompt_tokens": 4448,
+  "completion_tokens": 530
+ },
+ "provider": "claude-cli",
+ "error": null,
+ "model": "sonnet",
+ "id": "ML_2010270509_18851009e1",
+ "effort": "medium"
+}

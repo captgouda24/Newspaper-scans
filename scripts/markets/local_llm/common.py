@@ -27,13 +27,17 @@ def b64(path):
     return base64.b64encode(open(path, "rb").read()).decode()
 
 
-def transcribe_messages(tid):
-    """OpenAI-style messages for one issue: rules, then each zoom labelled as the production reader prompt does."""
+def transcribe_messages(tid, variant="v1", only=None):
+    """OpenAI-style messages for one issue: rules (prompts.VARIANTS[variant]), then each zoom labelled as the
+    production reader prompt does. only: indices (0-based) of the zooms to include (one-zoom-per-request mode)."""
+    from prompts import VARIANTS
     zooms = json.load(open(ISSUES / tid / "zooms.json"))
     reg = json.load(open(ISSUES / tid / "regions.json"))
     hints = [(r["page_seq"], r["box"]) for r in reg.get("regions") or [] if r.get("distant_hint")]
-    content = [{"type": "text", "text": RULES + f"\n\nISSUE {tid}\nIMAGES (page_seq, page_id, page box shown):"}]
+    content = [{"type": "text", "text": VARIANTS[variant] + f"\n\nISSUE {tid}\nIMAGES (page_seq, page_id, page box shown):"}]
     for k, z in enumerate(zooms, 1):
+        if only is not None and k - 1 not in only:
+            continue
         h = " (distant hint)" if any(s == z["page_seq"] and pz._inside(b, z["box"]) for s, b in hints) else ""
         content.append({"type": "text", "text": f"Image {k}: page {z['page_seq']}, {z['page_id']}, box {z['box']}{h}"})
         content.append({"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + b64(IMG / z["path"])}})
@@ -70,4 +74,5 @@ def chat(url, model, messages, max_tokens=16000, extra=None, timeout=900, header
 def clean(t):
     t = re.sub(r"<think>.*?</think>", "", t or "", flags=re.S)
     t = re.sub(r"^```[a-zA-Z]*\s*$", "", t, flags=re.M)
+    t = re.sub(r"^BEGIN COPY\s*$.*?^END COPY\s*$", "", t, flags=re.M | re.S)
     return t.strip("\n")

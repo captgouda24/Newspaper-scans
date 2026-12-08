@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.40 0.33 0.55 0.545\tL\tIOLA MARKET.\tIola\t\t\t\tRetail provisions sections (flour, coffee, tea, sugar, molasses, misc.) printed as part of the same market report\n\tCATTLE AND HOGS.\tLive hogs\t\t6 25\t\tu\t1\n\tCATTLE AND HOGS.\tDressed hogs\t\t7.00\t\tu\t1\n\tCATTLE AND HOGS.\tMilch cows\t\t20 00@30 00\t\tu\t1\n\tCATTLE AND HOGS.\tFat cattle\t\t2 00@2 50\t\tu\t1\n\tGRAIN.\tWheat\tbest\t$1 00\t\tu\t1\n\tGRAIN.\tWheat\t2nd best\t75c\t\tu\t1\n\tGRAIN.\tCorn\t\t20 c\t\tu\t1\n\tGRAIN.\tOats\t\t20 c\t\tu\t1\n\tPRODUCE.\tGreen Apples\t\t$1.00@150\t\tu\t1\n\tPRODUCE.\tBeans (Dry)\t\t1.00@1.25\t\tu\t1\n\tPRODUCE.\tBeets\t\t50 c\t\tu\t1\n\tPRODUCE.\tTurnips\t\t15 c\t\tu\t1\n\tPRODUCE.\tButter\t1st quality\t12½ c\t\tu\t1\n\tPRODUCE.\tButter\t2d quality\t10 ?\t\tu\t1\n\tPRODUCE.\tIrish potatoes\t\t20 c\t\tu\t1\n\tPRODUCE.\tEggs\t\t8 c\t\tu\t1\n\tPRODUCE.\tChickens, live\t\t2 00\tper dozen\tu\t1\n\tHIDES.\tGreen\t\t4 c\t\tu\t1\n\tHIDES.\tDry flint\t\t10 c\t\tu\t1\n\tWOOD.\tHickory\t\t3 00@3 50\t\tu\t1\n\tSALT.\tOhio River\t\t2 50\t\tu\t1\n\tSALT.\tSaginaw\t\t2 65\t\tu\t1\n\tPROVISIONS AT RETAIL—FLOUR\tIola Mills\tXXXX\t4 00\tper 100 lbs\ts\t1\n\tPROVISIONS AT RETAIL—FLOUR\tIola Mills\tXXX\t3 25\t\ts\t1\n\tPROVISIONS AT RETAIL—FLOUR\tGraham Flour\t\t4 00\t\ts\t1\n\tPROVISIONS AT RETAIL—FLOUR\tCorn meal\t\t1 00\tper 100 pounds\ts\t1\n\tPROVISIONS AT RETAIL—FLOUR\tSalt pork\t\t16 c\tper pound\ts\t1\n\tPROVISIONS AT RETAIL—FLOUR\tSugar cured hams\t\t17 c\t\ts\t1\n\tPROVISIONS AT RETAIL—FLOUR\tChoice steak\t\t10 c\t\ts\t1\n\tCOFFEE.\tRio\tBest\t28? c\tper pound\ts\t1\n\tCOFFEE.\tRio\tSecond\t26? c\tper pound\ts\t1\n\tTEA.\tImperial\t\t50@1 40\t\ts\t1\n\tTEA.\tGunpowder\t\t1 25@1 5?\t\ts\t1\n\tTEA.\tJapan\t\t1 00\t\ts\t1\n\tSUGAR.\tSugar\tA\t12½ c\t\ts\t1\n\tSUGAR.\tSugar\tEx C\t12? c\t\ts\t1\n\tSUGAR.\tSugar\tXXX\t11? c\t\ts\t1\n\tSUGAR.\tSugar\tNew Orleans\t11 c\t\ts\t1\n\tMOLASSES.\tSugar house molasses\t\t65@80 c\t\ts\t1\n\tMOLASSES.\tGolden Syrup\t\t1 00\t\ts\t1\n\tMOLASSES.\tNew Orleans\t\t1 00\t\ts\t1\n\tMOLASSES.\tSorghum\t\t50 c\t\ts\t1\n\tMISCELLANEOUS.\tCoal oil\t\t25 c\tper gallon\ts\t1\n\tMISCELLANEOUS.\tStone ware\t\t12½@15\tper gallon\ts\t1\n\tMISCELLANEOUS.\tFruit jars, glass\t\t1 50@3 00\tper dozen\ts\t1\nN\t\"Choice Spring\" flour line has no price printed. Fractions on the coffee and sugar lines are unclear, so they are shown as ?.",
+ "usage": {
+  "prompt_tokens": 3419,
+  "completion_tokens": 2496,
+  "total_tokens": 5915,
+  "cost": 0.063596,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.063596,
+   "upstream_inference_prompt_cost": 0.013676,
+   "upstream_inference_completions_cost": 0.04992
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1109,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 20.85,
+ "cost": 0.063596,
+ "error": null,
+ "model": "anthropic/claude-opus-5.5",
+ "id": "ML_sn83040340_18760219e1",
+ "extra": {}
+}

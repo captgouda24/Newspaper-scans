@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.744 0.0 0.931 0.203\tL\tMARKETS.\tHillsdale\tJanuary 17, 1876\t\tNote: This is a local market report for Hillsdale, as indicated by the heading and the context of the prices listed.\n\t\tFLOUR, white wheat\t\t7 00\tper cwt\tb\t1\n\t\tFLOUR, red wheat\t\t6 00\tper cwt\tb\t1\n\t\tWHEAT, extra Diet\t\t1 20@ 1 25\tper bu\tb\t1\n\t\tWHEAT, No. 1 Treadwell\t\t1 15@ 1 20\tper bu\tb\t1\n\t\tWHEAT, No. 2 White\t\t1 00@ 1 05\tper bu\tb\t1\n\t\tWHEAT, Red\t\t1 10@ 1 12\tper bu\tb\t1\n\t\tBUCKWHEAT\t\t50\tper bu\tb\t1\n\t\tOATS\t\t20@ 35\tper bu\tb\t1\n\t\tCORN, Shelled\t\t40\tper bu\tb\t1\n\t\tCORN, Ears\t\t20\tper bu\tb\t1\n\t\tRYE\t\t75\tper bu\tb\t1\n\t\tTIMOTHY SEED\t\t2 00\tper bu\tb\t1\n\t\tCLOVER SEED\t\t7 00\tper bu\tb\t1\n\t\tBEANS\t\t50@ 1 00\tper bu\tb\t1\n\t\tPOTATOES\t\t7 00@ 7 50\tper bu\tb\t1\n\t\tPORK, Dressed\t\t5 00@ 5 50\tper cwt\tb\t1\n\t\tPORK, Live\t\t5 00@ 5 50\tper cwt\tb\t1\n\t\tBUTTER\t\t15@ 20\tper lb\tb\t1\n\t\tLARD\t\t13\tper cwt\tb\t1\n\t\tTALLOW\t\t8\tper cwt\tb\t1\n\t\tCHEESE\t\t15\tper cwt\tb\t1\n\t\tEGGS\t\t20\tper doz\tb\t1\n\t\tCRANBERRIES, per bushel\t\t2 20@ 2 50\tper bu\tb\t1\n\t\tDRIED APPLES\t\t7\tper cwt\tb\t1\n\t\tDRIED PEACHES\t\t14@ 16\tper cwt\tb\t1\n\t\tTURKEYS\t\t12\tper cwt\tb\t1\n\t\tCHICKENS\t\t10\tper cwt\tb\t1\n\t\tWOOD, Beach and Maple\t\t4 00@ 4 50\tper cord\tb\t1\n\t\tWOOD, Oak\t\t3 50\tper cord\tb\t1\n\t\tGREEN HIDES\t\t6@ 7\tper cwt\tb\t1\n\t\tCALF HIDES\t\t11\tper cwt\tb\t1\nR\t3\t0.75 0.19 0.87 0.26\tD\tTOLEDO MARKET.\tToledo\t\tNote: This is a distant market report for Toledo, as it is a city and the report is not local to the newspaper's town.\nR\t3\t0.75 0.19 0.87 0.26\tD\tCHICAGO MARKET.\tChicago\t\tNote: This is a distant market report for Chicago, as it is a city and the report is not local to the newspaper's town.\nN\tNote: The report for New York Market is not included as it is not a local market report. The report for Toledo and Chicago are distant market reports. The report for Hillsdale is a local market report.",
+ "usage": {
+  "prompt_tokens": 3093,
+  "completion_tokens": 883,
+  "total_tokens": 3976,
+  "cost": 0.00099375,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00099375,
+   "upstream_inference_prompt_cost": 0.00046395,
+   "upstream_inference_completions_cost": 0.0005298
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 16.66,
+ "cost": 0.00099375,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn85033637_18760118e1",
+ "extra": {}
+}

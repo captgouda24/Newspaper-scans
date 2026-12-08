@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.27 0.65 0.39 0.79\tL\tRED CLOUD CURRENT MARKET REPORt\tRed Cloud\tCORRECTED WEEKLY BY S. GARBER.\tS. Garber\tStore retail items in the same list (dried apples, peaches, sugars, coffee, rice, prunes, blackberries, currants, teas, muslins, ducks, prints) were not transcribed.\n\t\tWheat\t\t$ .80\tper bushel\tu\t1\n\t\tCorn\t\t25\tper bushel\tu\t1\n\t\tPotatoes\t\t25\tper bushel\tu\t1\n\t\tOats\t\t20\tper bushel\tu\t1\n\t\tBarley\t\t25\tper bushel\tu\t1\n\t\tEggs\t\t05\tper dozen\tu\t1\n\t\tButter\t\t15\tper pound\tu\t1\n\t\tLard\t\t10\tper pound\tu\t1\n\t\tOnions\t\t75\tper bushel\tu\t1\nR\t4\t0.32 0.05 0.45 0.10\tD\tTHE MARKETS. NEW YORK.\tNew York\t\t\t\nR\t4\t0.32 0.10 0.45 0.14\tD\tCHICAGO.\tChicago\t\t\t\nR\t4\t0.32 0.13 0.45 0.17\tD\tST. LOUIS.\tSt. Louis\t\t\t\nR\t4\t0.32 0.16 0.45 0.20\tD\tCINCINNATI.\tCincinnati\t\t\t\nR\t4\t0.32 0.20 0.45 0.22\tD\tMILWAUKEE.\tMilwaukee\t\t\t\nR\t4\t0.32 0.22 0.45 0.25\tD\tDES MOINES.\tDes Moines\t\t\t\tDes Moines is part of a telegraphic city-market column, far from Red Cloud, Neb., so it is treated as distant. The image is cut off at y 0.244, so the report may continue below.\nN\tPage 3 Red Cloud report mixes local produce prices with retail grocery and dry-goods prices; only the produce rows (Wheat through Onions) were transcribed.",
+ "usage": {
+  "prompt_tokens": 6801,
+  "completion_tokens": 1406,
+  "total_tokens": 8207,
+  "cost": 0.055324,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.055324,
+   "upstream_inference_prompt_cost": 0.027204,
+   "upstream_inference_completions_cost": 0.02812
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 753,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 15.53,
+ "cost": 0.055324,
+ "error": null,
+ "model": "anthropic/claude-opus-5.5",
+ "id": "ML_sn84022835_18770315e1",
+ "extra": {}
+}

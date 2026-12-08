@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.40 0.55 0.55 0.90\tD\tLATEST GRAIN AND LIVE STOCK MARKET\tChicago\tChicago, Oct. 15.\t\t\t\nR\t3\t0.55 0.34 0.69 0.44\tD\tChicago Futures.\tChicago\t\tThis market is furnished by the Christie Grain Co., LePoidevin block, Frank T. McMahon, manager.\t\nR\t3\t0.55 0.44 0.69 0.54\tD\tKansas City Cash Market.\tKansas City\t\t\t\nR\t3\t0.40 0.90 0.55 0.98\tD\tKansas City Live Stock Market.\tKansas City\tKansas City, Oct. 15.\t\tReport continues at the top of the next column (about 0.53 0.25 0.69 0.31) with calves, western steers, western cows and hogs.\nR\t3\t0.545 0.54 0.675 0.585\tL\tLocal Markets.\tBeatrice\t\t\t\tThe town is taken from the Beatrice, Neb. ordinance on the same page.\n\t\tWheat\t\t.87\t\t\tu\t1\n\t\tMixed corn\t\t.65\t\t\tu\t1\n\t\tYellow corn\t\t.66\t\t\tu\t1\n\t\tWhite corn\t\t.66\t\t\tu\t1\n\t\tMixed oats\t\t.42\t\t\tu\t1\n\t\tWhite oats\t\t.44\t\t\tu\t1\nN\tOnly page 3 was supplied. The local market list gives no units, date or dealer.",
+ "usage": {
+  "prompt_tokens": 5754,
+  "completion_tokens": 1131,
+  "total_tokens": 6885,
+  "cost": 0.045636,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.045636,
+   "upstream_inference_prompt_cost": 0.023016,
+   "upstream_inference_completions_cost": 0.02262
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 668,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 14.05,
+ "cost": 0.045636,
+ "error": null,
+ "model": "anthropic/claude-opus-5.5",
+ "id": "ML_sn84020107_19081016e1",
+ "extra": {}
+}

@@ -1,34 +1,34 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.339 0.72 0.52 0.984\tL\tDEALER'S BUYING LIST.\t?\tCorrected weekly by?\t\t\n\t\tHens\tper lb\t07 c\tper lb\tb\t1\n\t\tSpring chickens\tper lb\t26@? c\tper lb\tb\t1\n\t\tBroilers\tper lb\t09 c\tper lb\tb\t1\n\t\tBoosters, old\teach\t15 c\teach\tb\t1\n\t\tBoosters, young\teach\t19 c\teach\tb\t1\n\t\tYoung Turkeys\tper lb\t07 c\tper lb\tb\t1\n\t\tYoung gobblers\tper lb\t07 c\tper lb\tb\t1\n\t\tOld gobblers\tper lb\t07 c\tper lb\tb\t1\n\t\tGeese\tper lb\t04 c\tper lb\tb\t1\n\t\tDucks\tper lb\t09 c\tper lb\tb\t1\n\t\tYoung ducks\tper lb\t00 c\tper lb\tb\t1\n\t\tEggs\tper doz\t19 c\tper doz\tb\t1\n\t\tButter\tper lb\t14 c\tper lb\tb\t1\n\t\tGreen hides\tper lb\t08 c\tper lb\tb\t1\nN\tOCR is very noisy; many words are fragments or misread (e.g., \"Hena\", \"cblcken\", \"Boosters\", \"Sen\", \"Toang\", \"Docks\", \"Batter\", \"bides\"). Prices are transcribed as digits visible in the text. \"2l6a\" interpreted as range 26@? due to noise. \"0Bc\" interpreted as 08c. \"CO r\" interpreted as 00 c.",
  "usage": {
-  "prompt_tokens": 1436,
-  "completion_tokens": 16000,
-  "total_tokens": 17436,
-  "cost": 0.0041436,
+  "prompt_tokens": 1438,
+  "completion_tokens": 404,
+  "total_tokens": 1842,
+  "cost": 0.00034546,
   "is_byok": false,
   "prompt_tokens_details": {
-   "cached_tokens": 576,
+   "cached_tokens": 0,
    "cache_write_tokens": 0,
    "audio_tokens": 0,
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0041436,
-   "upstream_inference_prompt_cost": 0.0001436,
-   "upstream_inference_completions_cost": 0.004
+   "upstream_inference_cost": 0.00034546,
+   "upstream_inference_prompt_cost": 0.00024446,
+   "upstream_inference_completions_cost": 0.000101
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 0,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Parasail",
- "finish": "length",
- "seconds": 183.98,
- "cost": 0.0041436,
- "error": "empty reply",
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.95,
+ "cost": 0.00034546,
+ "error": null,
  "model": "qwen/qwen3.5-9b",
  "id": "ML_sn83040592_19070829e1",
  "extra": {},

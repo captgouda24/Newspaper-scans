@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.473 0.744 0.64 1.0\tD\tCincinnati Market.\tCincinnati\tMarch 7.\t\tdistant: true\nR\t3\t0.485 0.306 0.617 0.568\tL\tLancaster Markets.\tLancaster\t\t\t\n\tFlour\t\t$6 00@6 40\tbbl.\tb\t1\n\tWheat\t\t95@1 60\tbu.\tb\t1\n\tCorn\t\t55@60\t..\tb\t1\n\tRyo\t\t65@70\t..\tb\t1\n\tBarley\t\t100@110\t..\tb\t1\n\tOats\t\t40\t..\tb\t1\n\tPotatoes\tnew 50@60\t..\tb\t1\n\tOnions\t\tC0@80\t..\tb\t1\n\tButter\t1b.\t28@30\t1b.\tb\t1\n\tLard\t\t16@18\t..\tb\t1\n\tHams\t\t18@20\t..\tb\t1\n\tSides\t\t16@12\t..\tb\t1\n\tShoulders\t15@10\t..\tb\t1\n\tTallow\t\t8½@9\t..\tb\t1\n\tEggs\tCoz.\t15\tCoz.\tb\t1\n\tHay\tton\t10\tton\tb\t1\n\tDried Apples\tlb.\t—\tlb.\tb\t1\n\tPeaches\t\t10\t..\tb\t1\nN\tdistant: Cincinnati Market is a big city (distant market)",
+ "usage": {
+  "prompt_tokens": 4031,
+  "completion_tokens": 4866,
+  "total_tokens": 8897,
+  "cost": 0.00540795,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 723,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00540795,
+   "upstream_inference_prompt_cost": 0.00102855,
+   "upstream_inference_completions_cost": 0.0043794
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4514,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 160.72,
+ "cost": 0.00540795,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn84024207_18700310e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.501 0.727 0.665 0.938\tL\tLocal Markets.\t<town not printed>\t<date not printed>\t<source not printed>\t\n\t\tButter good\t\t14\tper doz\t\tu\t1\n\t\tEggs pe. doz.\t\t15\tper doz\t\tu\t1\n\t\tGeese\t\t3\tper doz\t\tu\t1\n\t\tDucks and geese\t\t8\tper doz\t\tu\t1\n\t\tFlour per 100 lbs.\t\t1 30 @ 1 40\tper 100 lbs.\tb\t1\n\t\tHogs per 100 lbs.\t\t4 75 @ 5 10\tper 100 lbs.\tb\t1\n\t\tCows per 100 lbs.\t\t2 00 @ 3 00\tper 100 lbs.\tb\t1\n\t\tSteers per 100 lbs.\t\t2 00 @ 3 50\tper 100 lbs.\tb\t1\n\t\tSheep on foot\t\t3 00 @ 4 00\tper 100 lbs.\tb\t1\n\t\tPotatoes\t\t60\tper bu\t\tu\t1\n\t\tWheat No. 2\t\t90 @ 92\tper bu\t\tu\t1\n\t\tWheat No. 3\t\t80 @ 87\tper bu\t\tu\t1\n\t\tWheat No. 4\t\t62 @ 75\tper bu\t\tu\t1\n\t\tWheat rejected\t\t55\tper bu\t\tu\t1\n\t\tBarley\t\t38\tper bu\t\tu\t1\n\t\tRye\t\t30\tper bu\t\tu\t1\nR\t2\t0.488 0.586 0.755 0.856\tD\tMARKETS BY TELEGRAPH.\t<town not printed>\t<date not printed>\t<source not printed>\t\nR\t3\t0.485 0.908 0.661 0.971\tL\tBUTTER MARKET.\t<town not printed>\t<date not printed>\t<source not printed>\t\n\t\t<commodity not printed>\t\t<grade not printed>\t19c\tper doz\t\tu\t1\n\t\t<commodity not printed>\t\t<grade not printed>\t17c\tper doz\t\tu\t1\n\t\t<commodity not printed>\t\t<grade not printed>\t14 @ 20 1/4c\tper doz\t\tu\t1\n\t\t<commodity not printed>\t\t<grade not printed>\t13 @ 17c\tper doz\t\tu\t1\nR\t4\t0.496 0.821 0.67 0.89\tD\t<heading not printed>\t<town not printed>\t<date not printed>\t<source not printed>\t\nR\t5\t0.496 0.88 0.67 1.0\tD\t<heading not printed>\t<town not printed>\t<date not printed>\t<source not printed>\t\nN\tImages 2, 4, 5 contain distant market reports (Kansas City, Chicago, St. Louis) but no local market headings or prices. Image 3 is a local butter market report with prices for creamery butter at points named for week ending today, but the town is not printed. Image 1 is a local market report with prices for butter, eggs, geese, ducks, flour, hogs, cows, steers, sheep, potatoes, wheat, barley, and rye.",
+ "usage": {
+  "prompt_tokens": 3833,
+  "completion_tokens": 873,
+  "total_tokens": 4706,
+  "cost": 0.00152148,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00152148,
+   "upstream_inference_prompt_cost": 0.00086673,
+   "upstream_inference_completions_cost": 0.00065475
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 17.57,
+ "cost": 0.00152148,
+ "error": null,
+ "model": "qwen/qwen3-vl-8b-instruct",
+ "id": "ML_sn84029386_19041020e1",
+ "extra": {}
+}

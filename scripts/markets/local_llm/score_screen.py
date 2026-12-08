@@ -71,7 +71,8 @@ def main():
     P(f"Gold: {len(keys_all)} pages, {sum(G[k]['local'] for k in keys_all)} local, "
       f"{sum(G[k]['any'] for k in keys_all)} any market. Haiku-agent subset: {len(keys_h)} pages, "
       f"{sum(G[k]['local'] for k in keys_h)} local, {sum(G[k]['any'] for k in keys_h)} any.\n")
-    models = sorted(d for d in RUNS.iterdir() if d.is_dir()) if RUNS.exists() else []
+    models = sorted((d for d in RUNS.iterdir() if d.is_dir()), key=lambda d: (not d.name.startswith("claude_cli"),
+                    d.name.startswith("openrouter_anthropic"), d.name)) if RUNS.exists() else []
     summ, detail = [], []
     # LoC OCR baseline from the CSV
     loc_l = {k: G[k]["loc_local"] for k in keys_all}
@@ -99,6 +100,8 @@ def main():
             cost = f"{sum(x.get('cost') or 0 for x in R.values()) / n:.5f}"
             sec = f"{sum(x.get('seconds') or 0 for x in R.values()) / n:.1f}"
             it = f"{sum((x.get('usage') or {}).get('prompt_tokens') or 0 for x in R.values()) / n:,.0f}"
+            if it == "0":       # claude CLI runs record only total tokens
+                it = f"{sum((x.get('usage') or {}).get('total_tokens') or 0 for x in R.values()) / n:,.0f} (total)"
             ot = f"{sum((x.get('usage') or {}).get('completion_tokens') or 0 for x in R.values()) / n:,.0f}"
             rt = f"{sum(x.get('reasoning_tokens') or 0 for x in R.values()) / n:,.0f}"
         P(f"| {name} | {ok} | {fmt(tp, pos)} | {fp}/{neg} | {fmt(tph, posh)} | {fph}/{negh} | {fmt(tpa, posa)} | "
@@ -111,8 +114,10 @@ def main():
         detail.append(f"\n### {name}")
         detail.append("- missed LOCAL pages: " + (", ".join(
             f"{i} p{s} (gold {G[(i, s)]['gold']}, said {verdict_s(R.get((i, s)))})" for i, s in miss) or "none"))
-        detail.append("- LOCAL false alarms: " + (", ".join(
-            f"{i} p{s} (gold {G[(i, s)]['gold']}, said {verdict_s(R.get((i, s)))})" for i, s in fal) or "none"))
+        fl = [f"{i} p{s} (gold {G[(i, s)]['gold']}, said {verdict_s(R.get((i, s)))})" for i, s in fal]
+        if len(fl) > 30:
+            fl = fl[:10] + [f"... and {len(fl) - 10} more"]
+        detail.append(f"- LOCAL false alarms ({len(fal)}): " + (", ".join(fl) or "none"))
         if fail:
             errs = {}
             for k in fail:

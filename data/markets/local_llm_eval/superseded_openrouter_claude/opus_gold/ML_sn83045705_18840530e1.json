@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.81 0.12 0.95 0.255\tL\tWICHITA MARKETS.\tWichita\t\t\t\tUnder \"FINANCE AND COMMERCE.\"\n\tLive Stock.\tShipping steers\t\t$5 00@5 50\t\tu\t1\n\tLive Stock.\tButchers' steers\t\t3 25@5 00\t\tu\t1\n\tLive Stock.\tFat cows and heifers\t\t3 25@4 00\t\tu\t1\n\tLive Stock.\tFat shipping hogs, best\t\t4 00@4 55\t\tu\t1\n\tLive Stock.\tStock and feeding hogs\t\t4 00@4 40\t\tu\t1\n\tLive Stock.\tSheep\t\t3 00@3 50\t\tu\t1\n\tProduce.\tPotatoes\tWholesale\t80\tper bu.\tu\t1\n\tProduce.\tPotatoes\tRetail\t1 00\tper bu.\ts\t1\n\tProduce.\tPotatoes, new\tRetail\t75\tper peck\ts\t1\n\tProduce.\tEggs\tWholesale\t12½\t\tu\t1\n\tProduce.\tEggs\tRetail\t15\t\ts\t1\n\tProduce.\tButter\tWholesale\t12@18\t\tu\t1\n\tProduce.\tButter\tRetail\t18@20\t\ts\t1\n\tProduce.\tCheese\tWholesale\t17\t\tu\t1\n\tProduce.\tCheese\tRetail\t20\t\ts\t1\n\tProduce.\tLard\tWholesale\t10\t\tu\t1\n\tProduce.\tLard\tRetail\t15\t\ts\t1\n\tProduce.\tChickens\tWholesale\t6\tper lb.\tu\t1\n\tProduce.\tChickens\tRetail\t8\tper lb.\ts\t1\n\tProduce.\tChickens\tWholesale\t3.50\tper dozen\tu\t1\n\tProduce.\tChickens\tRetail\t35\teach\ts\t1\n\tProduce.\tBacon\tWholesale\t10\t\tu\t1\n\tProduce.\tBacon\tRetail\t15\t\ts\t1\n\tProduce.\tShoulders\tWholesale\t8\t\tu\t1\n\tProduce.\tShoulders\tRetail\t10\t\ts\t1\n\tProduce.\tHams\tWholesale\t14\t\tu\t1\n\tProduce.\tHams\tRetail\t16\t\ts\t1\n\tProduce.\tCorn meal\tWholesale\t1 00\t\tu\t1\n\tProduce.\tCorn meal\tRetail\t1 20\t\ts\t1\n\tProduce.\tFlour, high patent\tRetail\t3 50\t\ts\t1\n\tProduce.\tFlour, patent\tRetail\t2 65@2 90\t\ts\t1\n\tProduce.\tFlour, XXXX\tRetail\t2 45@2 65\t\ts\t1\n\tProduce.\tFlour XXX\tRetail\t2 00\t\ts\t1\n\tProduce.\tChop feed\t\t80@1 00\t\tu\t1\n\tProduce.\tBran\tRetail\t8?\t\ts\t1\n\tProduce.\tShorts\tRetail\t90\t\ts\t1\n\tGrain.\tMilling wheat\t\t90@95\t\tu\t1\n\tGrain.\tShipping wheat\t\t50@75\t\tu\t1\n\tGrain.\tCorn\t\t31@32\t\tu\t1\n\tGrain.\tOats\t\t28@30\t\tu\t1\n\tGrain.\tCorn, pure white\t\t35@40\t\tu\t1\nR\t1\t0.81 0.375 0.95 0.425\tD\tKansas City Live Stock.\tKansas City\tMay 29, 1884\tLive-Stock Indicator\t\nR\t1\t0.81 0.435 0.95 0.56\tD\tSt. Louis Grain and Produce.\tSt. Louis\tMay 29, 1884\t\t\nR\t1\t0.81 0.56 0.95 0.60\tD\tSt. Louis Live Stock.\tSt. Louis\tMay 29, 1884\t\t\nR\t1\t0.81 0.60 0.95 0.795\tD\tChicago Grain and Produce.\tChicago\tMay 29, 1884\t\t\nR\t1\t0.81 0.80 0.95 0.86\tD\tChicago Live Stock.\tChicago\tMay 29, 1884\tDrover's Journal\t\nN\tThe Wichita produce table has Wholesale and Retail columns. Retail rows are marked selling; wholesale rows are marked unspecified. Some flour and chop-feed prices sit between the two columns: Flour patent, XXXX and XXX are assigned to the retail column, and Chop feed 80@1 00 is left without a column. The Bran figure is unclear (86 or 85). A \"New York Money Market\" item (stocks and bonds, not produce) was skipped.",
+ "usage": {
+  "prompt_tokens": 6350,
+  "completion_tokens": 2779,
+  "total_tokens": 9129,
+  "cost": 0.08098,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.08098,
+   "upstream_inference_prompt_cost": 0.0254,
+   "upstream_inference_completions_cost": 0.05558
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1294,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 24.32,
+ "cost": 0.08098,
+ "error": null,
+ "model": "anthropic/claude-opus-5.5",
+ "id": "ML_sn83045705_18840530e1",
+ "extra": {}
+}

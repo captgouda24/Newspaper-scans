@@ -10,7 +10,11 @@
       A rerun sends only missing or failed pages. Stops sending once summed usage.cost passes --budget.
 
 --overview-only sends only the whole-page image (1 image instead of 5) with the QUESTION's first sentence trimmed to
-match; everything else is unchanged. Scored by score_screen.py.
+match; everything else is unchanged.
+  python3 -I scripts/markets/local_llm/run_screen.py cli-haiku [--par 6]
+      the Haiku baseline through haiku_screen.classify() itself (claude CLI), into screen_runs/claude_cli_haiku/.
+Do not pass Claude/Anthropic models to `run` (owner instruction, 2026-12-08: no Claude via OpenRouter).
+Scored by score_screen.py.
 """
 import argparse, ast, concurrent.futures as cf, inspect, json, os, re, sys, threading, time
 from pathlib import Path
@@ -165,9 +169,39 @@ def run(model, par, budget, overview_only, tag, max_tokens, extra):
     print(f"spent ${spent[0]:.3f}")
 
 
+def run_cli(par):
+    """Baseline through the project's own path: haiku_screen.classify() (headless `claude -p --model haiku`, the
+    production screen call), cached in screen_runs/claude_cli_haiku/. No Claude model is called through OpenRouter."""
+    out = OUT / "claude_cli_haiku"
+    out.mkdir(parents=True, exist_ok=True)
+
+    def one(item):
+        tid, pg = item
+        f = out / f"{tid}_p{pg['page_seq']}.json"
+        if f.exists() and json.load(open(f)).get("verdict"):
+            return f.name, "cached"
+        paths = views_for(tid, pg)
+        if not paths:
+            return f.name, "no views"
+        t0 = time.time()
+        v = hs.classify(paths, pg)
+        r = {"ok": bool(v), "verdict": ({k: v[k] for k in ("market_report", "local_quarters", "confidence")}
+                                        if v else None),
+             "cost": v.get("cost_usd") if v else None, "usage": {"total_tokens": v.get("tokens") if v else None},
+             "seconds": round(time.time() - t0, 2), "provider": "claude CLI (haiku_screen.classify)",
+             "error": None if v else "classify returned None", "model": "claude -p --model " + hs.MODEL,
+             "issue": tid, "page_seq": pg["page_seq"], "page_id": pg["page_id"], "images": 5}
+        json.dump(r, open(f, "w"), indent=1, ensure_ascii=False)
+        return f.name, (v["market_report"] if v else "FAIL") + f" {r['seconds']}s ${r['cost']}"
+
+    with cf.ThreadPoolExecutor(par) as ex:
+        for name, msg in ex.map(one, all_pages()):
+            print(name, msg, flush=True)
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["views", "run"]); ap.add_argument("model", nargs="?")
+    ap.add_argument("cmd", choices=["views", "run", "cli-haiku"]); ap.add_argument("model", nargs="?")
     ap.add_argument("--jobs", type=int, default=4); ap.add_argument("--par", type=int, default=8)
     ap.add_argument("--budget", type=float, default=3.0); ap.add_argument("--overview-only", action="store_true")
     ap.add_argument("--tag"); ap.add_argument("--max-tokens", type=int, default=8000)
@@ -175,6 +209,8 @@ def main():
     a = ap.parse_args()
     if a.cmd == "views":
         build_views(a.jobs)
+    elif a.cmd == "cli-haiku":
+        run_cli(a.par)
     else:
         run(a.model, a.par, a.budget, a.overview_only, a.tag, a.max_tokens, json.loads(a.extra))
 

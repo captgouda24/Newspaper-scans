@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.524 0.105 0.66 0.331\tL\tLOCAL MARKETS.\t?\t?\t?\t?\t?\t?\n\t\tWheat, Fall\t\t1.00\tper bushel\tb\t1\n\t\tCorn, per bushel\t\t1.15\t1.25\tper bushel\tb\t1\n\t\tOats\t\t75\t75\tper bushel\tb\t1\n\t\tHay, per ton\t\t4.80\tper ton\tb\t1\n\t\tBeef cattle gross\t\t2.50@4.00\tper cwt\tb\t1\n\t\tPork, live\t\t3.50@4.00\tper cwt\tb\t1\n\t\tSheep\t\t2.00@4.00\tper cwt\tb\t1\n\t\tVeal calf, each\t\t5.00@7.00\tper head\tb\t1\n\t\tApple\t\t1.50@2.00\tper bushel\tb\t1\n\t\tTapsu\t\t75\t1.00\tper bushel\tb\t1\n\t\tBitter\t\t40\t60\tper bushel\tb\t1\n\t\tCabbage, per head\t\t12½\t25\tper bushel\tb\t1\n\t\tNew Potatoes, per bushel\t\t1.05\tper bushel\tb\t1\n\t\tSpring Chickens, per dozen\t\t1.50@2.00\tper dozen\tb\t1\nR\t2\t0.52 0.04 0.665 0.98\tD\tCHICAGO GRAIN\tChicago\t?\t?\t?\t?\nN\tNo local market report found in Image 1; Image 2 contains a distant market report for Chicago. The heading in Image 1 is not clearly labeled as a local market, but the content appears to be local produce and livestock prices. The market place is not specified. The date text is not visible. The source text is not provided. The prices are transcribed as printed. The commodity and grade text are transcribed as printed. The price text is transcribed as printed. The per text is transcribed as printed. The side is buying. The legible field is 1. The distant market report in Image 2 is for Chicago. The heading is \"CHICAGO GRAIN\". The market place is Chicago. The date text is not visible. The source text is not provided. The note field is empty.",
+ "usage": {
+  "prompt_tokens": 2226,
+  "completion_tokens": 571,
+  "total_tokens": 2797,
+  "cost": 0.0006765,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006765,
+   "upstream_inference_prompt_cost": 0.0003339,
+   "upstream_inference_completions_cost": 0.0003426
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 9.41,
+ "cost": 0.0006765,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn85032573_18750218e1_R",
+ "extra": {}
+}
