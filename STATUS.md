@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-08 02:21 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-08 02:22 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -10,7 +10,7 @@ Generated 2026-12-08 02:21 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16471 | 0 | 0 | 0 | 0 | 32 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 281019 | 0 | 0 | 204 | 0 | 8377 |
+| market_local | 281020 | 0 | 0 | 203 | 0 | 8378 |
 | market_tables | 0 | 2642177 | 0 | 6 | 0 | 119 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 36 | 5421 | 72415 | 0 min ago |  | 28% | 2026-12-14 02:01 | 0 min ago |
+| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 35 | 5422 | 72415 | 0 min ago |  | 28% | 2026-12-14 02:01 | 0 min ago |
 | Nicholas Decker | 2026-12-08 02:03 |  | 10 | 20 | 193 | 1 min ago |  |  |  |  |
 | Ame | 2026-12-08 01:36 | dun_refbook_pages: pass | 34 | 176 | 26991 | 2 min ago | 37% | 66% | 2026-12-08 19:00 | 2 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 13 | 749 | 12524 | 2 min ago | 26% | 60% | 2026-12-09 17:00 | 2 min ago |
@@ -109,7 +109,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038709_18971022e1 | market_local | Nicholas Decker | 2026-12-08 02:20 | 2 min |
 | ML_sn87057928_18961029e1 | market_local | Nicholas Decker | 2026-12-08 02:20 | 2 min |
 | ML_sn87057928_18991019e1_R | market_local | Nicholas Decker | 2026-12-08 02:20 | 2 min |
-| ML_sn87058308_18971028e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 02:18 | 3 min |
 | ML_sn85038153_18981018e1 | market_local | davidgringras | 2026-12-08 02:18 | 3 min |
 | ML_sn82016014_18981017e1 | market_local | davidgringras | 2026-12-08 02:18 | 3 min |
 | ML_sn95069778_18971028e1 | market_local | davidgringras | 2026-12-08 02:18 | 3 min |
@@ -283,6 +282,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn87058308_18971028e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 02:21 | 3 min |  | 4 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn82016014_18961017e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 02:21 | 3 min |  | 2 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn85038153_18991017e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 02:21 | 3 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
 | ML_sn85038709_18951011e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 02:21 | 3 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
@@ -307,7 +307,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84020107_18961017e1 | market_local | Nicholas Decker | 2026-12-08 02:20 | 9 min |  | 3 regions; reader 0 min; width 24; feeder; lanes.py claude x24 |
 | ML_sn84029386_18971021e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 02:20 | 1 min |  | 3 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn85033781_18930104e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 02:19 | 1 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
-| ML_2018270201_18981020e1 | market_local | Ame | 2026-12-08 02:19 | 3 min |  | 0 regions after the Haiku screen (2 pages screened, $0.00358): nothing to read (feeder); budget: stop at 80% weekly, weekly meter 64% at ... |
 
 ## Recently released (latest 10)
 
