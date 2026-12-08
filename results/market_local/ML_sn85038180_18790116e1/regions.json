@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn85038180_18790116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8789,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9203,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.121,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9509,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.088,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7819,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.214,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18790116_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.284,
+    0.52,
+    0.407,
+    0.629
+   ],
+   "ocr_hint": "Wheat 80 So\nCorn 40\nOats 25\nPotatoes 50 to 00\nApples, dried 50\nCoal 6 JACKSON MARKETS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18790116_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.837,
+    0.343,
+    0.963,
+    0.448
+   ],
+   "ocr_hint": "Henry W. Westfall, potatoes.. 4 00\nxnara: oternoerger, muse so 61\nN. Lowensteln, beef, bacon and mdse 350 75\nH. J. Carr, cow and mdse 38 22\nA. Worthington, soft",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00516,
+  "audit": false
+ }
+}
