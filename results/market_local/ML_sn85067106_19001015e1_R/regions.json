@@ -1,0 +1,105 @@
+{
+ "issue": "ML_sn85067106_19001015e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2205,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5069,
+   "ocr_real_words": 0.963,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.977,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3937,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1770,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.085,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85067106_19001015_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.22,
+    0.053,
+    0.386,
+    0.231
+   ],
+   "ocr_hint": "Quotations from the Speeches He\nMad* There.\n/From the Louisville Evening Post,\nIn 1899 the people of Kentucky\nfought a great fight for liberty with\nthe combined",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85067106_19001015_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.84,
+    0.057,
+    0.991,
+    0.171
+   ],
+   "ocr_hint": "WHEAT\u2014No. 2 hard -\u25a0>\u201e\nCORN\u2014No. 2. *\nOATS\u2014No. 2 w, 3\n8EEVE5.......... y .-a \u201e\nSTOCKERS & FEEDERS.... 2<U' 6\nSOUTHERN STEERS 3J 3 j \u00ae",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00751,
+  "audit": false
+ }
+}
