@@ -1,0 +1,204 @@
+{
+ "issue": "ML_sn85049554_19081015e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6268,
+   "ocr_real_words": 0.96,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5438,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5158,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6555,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5128,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4238,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4166,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 9,
+   "ocr_words": 6390,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.141,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049554_19081015_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.135,
+    0.538,
+    0.381,
+    0.641
+   ],
+   "ocr_hint": "chop and cracked corn per 100 pounds, ssy~mijiutes,\n51.40, wheat per bushel, $1.00. New corn\n60 cents old 70 cents oats, 48 to 50.j The quality of coke depends ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85049554_19081015_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.255,
+    0.503,
+    0.617,
+    0.925
+   ],
+   "ocr_hint": "22,000 opened steady beeves. 3.40(?U\n7.40 stockers and feeders, 2.60@4.50\ncows and heifers, 1.60@5:30 western westerners, -\ners, westerners, 3.10@5.70.\nHogs\u2014Est",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   6,
+   8
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "box": [
+     0.021,
+     0.652,
+     0.156,
+     0.922
+    ],
+    "ocr_hint": "October ..j '13.70|13.70\nJanuary ..jl5.35|15.45115.25|15|27|15.30\nMay '.jl5.30|15.30jl5.15|15.20|15.17\nLard\u2014 I I I\nOctober 9.37! 9.45! 9.37[ 9.451 9.35\nJanuary ",
+    "distant_cities": [
+     "st louis"
+    ]
+   },
+   {
+    "page_seq": 8,
+    "box": [
+     0.026,
+     0.406,
+     0.156,
+     0.555
+    ],
+    "ocr_hint": "Pork\u2014January, 15.27%.\nLard\u2014January, 9.20.\nRibs\u2014January, 8.17%.\nBarley\u2014Cash, 56 @63.\nRye\u201475.\n.Clover\u2014October, 8.00.\nTimothy\u2014October, 3.50@3.70.\nButter Steady cre",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   6,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   6,
+   8
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00393,
+  "audit": false
+ }
+}
