@@ -179,7 +179,12 @@ def screen_one(tid, pg, jobs):
     P = W / "params.json"
     P.write_text(json.dumps({"task_id": tid, "pages": pg}, indent=1))
     t0 = time.time()
-    scr = haiku_screen.screen_issue(str(P), str(W), pages=None, jobs=jobs)
+    try:
+        scr = haiku_screen.screen_issue(str(P), str(W), pages=None, jobs=jobs)
+    finally:            # the page views are not kept (2 MB an issue; the disk is shared with the live run)
+        import glob, shutil
+        for d in glob.glob(str(W / "pages" / "*" / "screen")):
+            shutil.rmtree(d, ignore_errors=True)
     v = scr.get("pages") or {}
     local = sorted(int(s) for s, x in v.items() if x and x["market_report"] in ("local", "both"))
     return {"issue": tid, "n_pages": len(pg), "screened": sorted(int(s) for s, x in v.items() if x),
