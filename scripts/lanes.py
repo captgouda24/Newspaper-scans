@@ -52,7 +52,7 @@ repository root. You read issues one after another; each START block lists that 
 {rules}
 
 LOOP (at most {k} issues), one command between issues:
-1. First run: {py} scripts/markets/feeder.py next --who "{who}" --one --wait 300 --brief{flag}
+1. First run: {py} scripts/markets/feeder.py next --who "{who}" --one --wait 240 --brief{flag}
 2. For each `START <task_id>` block: Read ALL its images in one turn (parallel Read calls), then Write its \
 {outfile} with one Write call (the path its STEPS give). (A START block with "no images pre-fetched": follow \
 work/types/market_local.md, "Worker rules", for that issue instead, and write its out/issue.json.)
@@ -62,7 +62,7 @@ work/types/market_local.md, "Worker rules", for that issue instead, and write it
    `FINISHED`, `WAIT` or `FULL`: stop at once (don't ask again: lanes.py starts a fresh lane when issues are ready).
 Then stop with a one-line summary.
 Commands: run each exactly as shown, on its own, from the repository root, in the foreground with the Bash timeout \
-set to 400000 (`next` and `finish --next` can wait up to 5 minutes for an issue; never run them in the background). No `cd`, `&&`, `;`, pipes, loops, heredocs \
+set to 400000 (`next` and `finish --next` can wait up to 4 minutes for an issue; never run them in the background). No `cd`, `&&`, `;`, pipes, loops, heredocs \
 or `python3 -c`: they are refused. Run no other commands (only the fetch command a START block gives, if a report is \
 cut off). Never run git, never edit files other than the issue's {outfile}, and don't change instructions, \
 prompts or schemas."""
@@ -114,6 +114,8 @@ def lane_env(a):
     if a.engine == "claude":
         # Claude Code writes its prompt cache with the 1-hour lifetime (2x the input price); a lane's turns are
         # seconds to minutes apart, so the 5-minute cache (1.25x) loses nothing: about -23% per issue
+        # as long as no wait reaches 5 minutes: feeder.py caps a lane's wait for its next issue at 240 s
+        # (MARKET_WAIT_CAP); waits of 300 s+ missed the cache on 84% of turns (~13k tokens re-written each)
         return dict(os.environ, FORCE_PROMPT_CACHING_5M="1")
     return None
 
