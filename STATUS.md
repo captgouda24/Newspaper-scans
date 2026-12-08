@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-08 02:17 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-08 02:18 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -10,7 +10,7 @@ Generated 2026-12-08 02:17 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16471 | 0 | 0 | 0 | 0 | 32 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 281098 | 0 | 0 | 171 | 0 | 8325 |
+| market_local | 281098 | 0 | 0 | 170 | 0 | 8326 |
 | market_tables | 0 | 2642177 | 0 | 6 | 0 | 119 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 11 | 5396 | 72239 | 0 min ago |  | 28% | 2026-12-14 02:01 | 0 min ago |
+| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 10 | 5397 | 72264 | 0 min ago |  | 28% | 2026-12-14 02:01 | 0 min ago |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-08 01:56 |  | 0 | 48 | 961 | 0 min ago |  |  |  |  |
 | Ame | 2026-12-08 01:36 | dun_refbook_pages: pass | 27 | 173 | 26991 | 1 min ago | 36% | 66% | 2026-12-08 19:00 | 2 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 17 | 745 | 12524 | 2 min ago | 25% | 59% | 2026-12-09 17:00 | 2 min ago |
@@ -84,7 +84,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85032018_18971027e1 | market_local | Alexander | 2026-12-08 02:16 | 2 min |
 | ML_sn88059319_18971015e1 | market_local | Alexander | 2026-12-08 02:16 | 2 min |
 | ML_sn87058235_18951011e1 | market_local | Alexander | 2026-12-08 02:16 | 2 min |
-| ML_sn82014635_18981015e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 02:14 | 3 min |
 | ML_sn87058308_18971021e1 | market_local | davidgringras | 2026-12-08 02:13 | 4 min |
 | ML_sn83040340_18971022e1 | market_local | davidgringras | 2026-12-08 02:13 | 4 min |
 | ML_2010270508_18961023e1 | market_local | davidgringras | 2026-12-08 02:13 | 4 min |
@@ -250,6 +249,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn82014635_18981015e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 02:18 | 3 min |  | 3 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn85038709_18941012e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 02:17 | 3 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
 | ML_sn85038709_18971015e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 02:17 | 3 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
 | ML_sn84029386_18981020e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 02:17 | 3 min |  | 0 regions: nothing to read (feeder); lanes.py codex x25 |
@@ -274,7 +274,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85032018_18961021e1 | market_local | Ame | 2026-12-08 02:16 | 8 min |  | 0 regions after the Haiku screen (16 pages screened, $0.02777): nothing to read (feeder); budget: stop at 80% weekly, weekly meter 64% at... |
 | ML_sn84022835_18961016e1 | market_local | Ame | 2026-12-08 02:16 | 8 min |  | 0 regions after the Haiku screen (5 pages screened, $0.00861): nothing to read (feeder); budget: stop at 80% weekly, weekly meter 64% at ... |
 | ML_sn94056415_18951018e1 | market_local | Ame | 2026-12-08 02:16 | 8 min |  | 0 regions after the Haiku screen (3 pages screened, $0.00508): nothing to read (feeder); budget: stop at 80% weekly, weekly meter 64% at ... |
-| ML_sn82016014_18951016e1 | market_local | Ame | 2026-12-08 02:16 | 8 min |  | 0 regions after the Haiku screen (4 pages screened, $0.00649): nothing to read (feeder); budget: stop at 80% weekly, weekly meter 64% at ... |
 
 ## Recently released (latest 10)
 
