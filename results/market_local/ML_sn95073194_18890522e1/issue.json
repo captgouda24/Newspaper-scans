@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn95073194_18890522e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: regions.json looks corrupt. Both page-3 region boxes have x0 > x1 (1.225 > 1, 1.252 > 1), so no valid zoom can be fetched. The pages' iiif_base URLs point to other batches (KHS BAX 1897-1902, OHS FUL 1919-1920), not this 1889 paper, so any fetched image might show the wrong page. Page 1 is marked ocr true with 0 words. No images were fetched; the pre-location for this issue needs rerunning."
+}
