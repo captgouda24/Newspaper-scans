@@ -1,0 +1,132 @@
+{
+ "issue": "ML_2017270200_18920721e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6923,
+   "ocr_real_words": 0.666,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.646,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8216,
+   "ocr_real_words": 0.625,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.617,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7818,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.872,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6077,
+   "ocr_real_words": 0.817,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9552,
+   "ocr_real_words": 0.606,
+   "ocr_clean": 0.905,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.577,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9642,
+   "ocr_real_words": 0.664,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.656,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2017270200_18920721_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  6
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   6
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.01076,
+  "audit": false
+ }
+}
