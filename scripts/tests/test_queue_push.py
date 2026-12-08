@@ -13,8 +13,11 @@ no real queue. Under 30 seconds.
 7. A stale .git/index.lock (a command killed mid-git) is removed by sync() while the queue lock is held.
 8. write_status() skips the full rebuild while status.json is fresh, rebuilds when it is old or forced.
 9. A claim past its time limit stops pushing at once and leaves the worktree clean.
-10. claim --prefer (batches already pre-located from bulk OCR): claim_many takes their issues first, then the
-    usual order; without --prefer the order is unchanged.
+10. claim --prefer (batches already pre-located from bulk OCR): claim_many takes some of their issues (at most
+    QUEUE_CLAIM_PREFER_SHARE of the picks), the rest in the usual order; without --prefer the order is unchanged.
+11. Batch picks (_claim_picks): re-reads first; preferred issues drawn at random, at most the preferred share of the
+    picks and about QUEUE_CLAIM_PREFER_TAKE of those in view (not the same few for every claimer); the others from
+    the first QUEUE_CLAIM_WINDOW candidates, weighted toward the front.
 """
 import importlib.util, os, subprocess, sys, tempfile
 from pathlib import Path
@@ -233,13 +236,66 @@ def test_claim_prefer(tmp):
     assert Q.prefer_batches(types.SimpleNamespace(prefer="a, b")) == {"a", "b"}
     assert Q.prefer_batches(types.SimpleNamespace()) == frozenset()
     a = types.SimpleNamespace(who="Claude test", type="market_local", prefer=str(pf))
-    got = [t["claimed"] for t in Q.claim_many(a, 2)]
-    assert sorted(got) == ["ML_sn2_18800201e1", "ML_sn2_18800202e1"], got
+    Q.CLAIM_PREFER_TAKE = 1.0      # 2 preferred issues in view: may take both (test 11 covers the default)
+    got = [t["claimed"] for t in Q.claim_many(a, 4)]     # half the picks preferred, the rest in the usual order
+    assert sorted(g for g in got if g.startswith("ML_sn2_")) == ["ML_sn2_18800201e1", "ML_sn2_18800202e1"], got
+    assert len(got) == 4 and sum(g.startswith("ML_sn1_") for g in got) == 2, got
     got = [t["claimed"] for t in Q.claim_many(a, 3)]     # preferred batch used up: the usual order
     assert len(got) == 3 and all(t.startswith("ML_sn1_") for t in got), got
-    plain = [t["claimed"] for t in Q.claim_many(types.SimpleNamespace(who="Claude test", type="market_local"), 4)]
-    assert len(plain) == 4 and all(t.startswith("ML_sn1_") for t in plain), plain
-    print("ok   claim --prefer: issues of pre-located batches first, then the usual order")
+    plain = [t["claimed"] for t in Q.claim_many(types.SimpleNamespace(who="Claude test", type="market_local"), 2)]
+    assert len(plain) == 2 and all(t.startswith("ML_sn1_") for t in plain), plain
+    print("ok   claim --prefer: half the picks from pre-located batches, the rest in the usual order")
+
+
+def test_claim_picks():
+    import collections, random
+    Q = load_queue(Path(tempfile.gettempdir()))
+    def pool(n_first, n_pref, n_rest, prio=5):
+        out = [((-2, 0, f"F{i}", 0), {"task_id": f"F{i}"}, None) for i in range(n_first)]
+        out += [((prio, 1, "", i - n_pref), None, ("s", {}, (f"P{i}",))) for i in range(n_pref)]
+        out += [((prio, 1, "", i), None, ("s", {}, (f"R{i}",))) for i in range(n_rest)]
+        return sorted(out, key=lambda x: x[0])
+    tid = lambda x: x[1]["task_id"] if x[1] else x[2][2][0]
+    random.seed(1)
+    # re-reads first; preferred at most half; the rest only from the first W, front-weighted
+    p = pool(3, 400, 5000)
+    ranks, counts = [], collections.Counter()
+    for _ in range(300):
+        got = [tid(x) for x in Q._claim_picks(p, 48, window=2000, share=0.5, take=0.25)]
+        assert len(got) == 48 == len(set(got)), got
+        assert got[:3] == ["F0", "F1", "F2"], got[:3]
+        pr = [g for g in got if g[0] == "P"]
+        assert len(pr) == round(45 * 0.5) == 22, len(pr)
+        rr = [int(g[1:]) for g in got if g[0] == "R"]
+        assert max(rr) < 2000, max(rr)
+        ranks += rr
+        counts.update(pr)
+    ranks.sort()
+    med = ranks[len(ranks) // 2]
+    assert 450 < med < 700, med                       # linear decay: median about 0.29 W
+    assert sum(r < 500 for r in ranks) > 3 * sum(r >= 1500 for r in ranks)
+    assert len(counts) > 300 and max(counts.values()) < 60, (len(counts), max(counts.values()))   # spread, not a fixed set
+    # few preferred in view: about a quarter of them, at random, so claimers don't all take the same few
+    p = pool(0, 5, 3000)
+    seen, sizes = collections.Counter(), []
+    for _ in range(2000):
+        got = [tid(x) for x in Q._claim_picks(p, 24, window=2000, share=0.5, take=0.25)]
+        pr = [g for g in got if g[0] == "P"]
+        assert len(got) == 24 and len(pr) in (1, 2), pr
+        sizes.append(len(pr))
+        seen.update(pr)
+    assert 1.15 < sum(sizes) / len(sizes) < 1.35, sum(sizes) / len(sizes)    # 5 * 0.25 = 1.25 a claim
+    assert len(seen) == 5 and min(seen.values()) > 80, seen
+    # too few others: the picks fill up with preferred ones; nothing preferred: all from the window
+    got = [tid(x) for x in Q._claim_picks(pool(0, 30, 4), 12, window=2000, share=0.5, take=0.25)]
+    assert len(got) == 12 and sum(g[0] == "R" for g in got) == 4, got
+    got = [tid(x) for x in Q._claim_picks(pool(0, 0, 50), 12, window=20, share=0.5, take=0.25)]
+    assert len(got) == 12 and max(int(g[1:]) for g in got) < 20, got
+    # preferred issues at a later priority than the front are not preferred
+    p = sorted(pool(0, 0, 100, prio=1) + [((5, 1, "", -1), None, ("s", {}, ("P0",)))], key=lambda x: x[0])
+    for _ in range(50):
+        assert "P0" not in [tid(x) for x in Q._claim_picks(p, 10, window=2000, share=0.5, take=1.0)]
+    print("ok   batch picks: re-reads first, preferred at random (at most half), the rest front-weighted from a wide window")
 
 
 RACER = r'''
@@ -293,3 +349,4 @@ if __name__ == "__main__":
         test_empty_index(tmp, bare)
         test_claim_deadline(tmp, bare)
         test_claim_prefer(tmp)
+        test_claim_picks()
