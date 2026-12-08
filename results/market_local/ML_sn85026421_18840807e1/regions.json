@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85026421_18840807e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4172,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1884080701:0500"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4134,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1884080701:0501"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3117,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1884080701:0502"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6420,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.075,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1884080701:0503"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.836,
+     0.411,
+     0.963,
+     0.556
+    ],
+    "ocr_hint": "DETROIT MARKETS.\nFloor Receipts for week Just closed hava\nbeen less than 1,000 bbls. Very little flour la\nbeing secured for shipment\nMichigan white wheat. a uva",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
