@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn87060189_18850529e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4522,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_fargo_ver01:data:sn87060189:00206533663:1885052901:0506"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3495,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_fargo_ver01:data:sn87060189:00206533663:1885052901:0507"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3979,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_fargo_ver01:data:sn87060189:00206533663:1885052901:0508"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1971,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_fargo_ver01:data:sn87060189:00206533663:1885052901:0509"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87060189_18850529_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.395,
+    0.205,
+    0.579,
+    0.376
+   ],
+   "ocr_hint": "FLOUR Fancy, SUJS.OJ; family, $1,153\nt.w.\nWHEAT No. 2 rod, 51.0031.01-, No. 8, &Wc.\nCOHN .So, a mixed, lS,t$'Jc; Ho. i white,\nOATS -No. 3 mixed, 3737o; No. 2 mi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87060189_18850529_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.573,
+    0.37,
+    0.759,
+    0.529
+   ],
+   "ocr_hint": "CIIIUAfl MARKETS.\nFURMSriRB BY W. A. NORTON.\nJuno wheat, f, 86 fcb86X; corn, V,\nJ; pork, 10 5o, UiVA. 10 oO, 10 ; lard, cms.\nJuly wheat, 88J4, b,eW; corn, i'ji,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.738,
+     0.369,
+     0.924,
+     0.523
+    ],
+    "ocr_hint": "Chicago Markets received every ton minutes.\nOrders taken for 1,000 bushels and upwards.\nOfllce: Cooper's building Second St.\nTlTcCORMICK BROS.,\n(Successors to M",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
