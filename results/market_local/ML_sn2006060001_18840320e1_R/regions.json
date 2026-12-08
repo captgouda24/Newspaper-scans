@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn2006060001_18840320e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3886,
+   "ocr_real_words": 0.45,
+   "ocr_clean": 0.847,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.39,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2012:batch_gaylord:CMU-2543:ocr:1172"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5015,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:SHSM:SHSM_NDNP_2010:batch_gordon:SGF_19090102-19141226:ocr:0179a"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4922,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:SHSM:SHSM_NDNP_2010:batch_gordon:SGF_19090102-19141226:ocr:0179b"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3855,
+   "ocr_real_words": 0.738,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.694,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:SHSM:SHSM_NDNP_2010:batch_gordon:SGF_19090102-19141226:ocr:0180a"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2006060001_18840320_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.564,
+    0.579,
+    0.706,
+    0.709
+   ],
+   "ocr_hint": "Reports corrected every Wednesday hy O. W\nNo 1 White Wheat $ 97\nNo i white Wheat M\nNo $ red Wheat t7\nHarley 1 10 to 1 S5\nNo 2 white Oats 35\nNo 1 mixed Oats\nTeas",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00368,
+  "audit": false
+ }
+}

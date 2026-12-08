@@ -1,0 +1,97 @@
+{
+ "issue": "ML_sn95073194_18840319e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3312,
+   "ocr_real_words": 0.379,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.35,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19100106-19170719:ocr:0737a"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4369,
+   "ocr_real_words": 0.398,
+   "ocr_clean": 0.886,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.361,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19100106-19170719:ocr:0737b"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3643,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.375,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:RCP_19150101-19181122:ocr:0201b"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3786,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:RCP_19150101-19181122:ocr:0203a"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18840319_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.707,
+    0.458,
+    0.834,
+    0.587
+   ],
+   "ocr_hint": "Butter 1&S15\nEggs,- 1S20\nPotatoes, 2Cg25\nHams,.... ... IS\nShoulders,.. 1012\nSides, 14\nFat Hogs\nFat Cattle 3 504 jG\nSheep 300\nIova .. . . $ 3 00",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00518,
+  "audit": false
+ }
+}
