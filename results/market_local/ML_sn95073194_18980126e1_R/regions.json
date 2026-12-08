@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn95073194_18980126e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5966,
+   "ocr_real_words": 0.685,
+   "ocr_clean": 0.881,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.617,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19120530-19151028:ocr:0345"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12573,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:KHS:NDNP_2009:batch_earhart:LWT_18700707-18741231:ocr:0685"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9198,
+   "ocr_real_words": 0.728,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.679,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:University_of_North_Carolina:UNC_NDNP_2012:batch_haw:ClCAU_18840313-18911231:ocr:0354"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4273,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19120530-19151028:ocr:0351"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18980126_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.037,
+    0.525,
+    0.166,
+    0.647
+   ],
+   "ocr_hint": "Wheat -V busheL 71&\nCorn, shelled bushel.. . 16Le\nOats V busheL 175\nEye V brshel 3:J:\n-Hocs-V cwt. 3 Wa: 3 15\nFat cattle \"p cwt 3 & 4 00\nPotatoes V bnshel fir i",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00663,
+  "audit": true
+ }
+}
