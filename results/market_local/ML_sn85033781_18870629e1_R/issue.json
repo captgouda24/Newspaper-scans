@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85033781_18870629e1_R",
+ "pages_checked": [7],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only region (p7, 0.06-0.215 x 0.633-0.784) is an article on eating cuttle-fish ('Chinese markets piles of sun-dried squids'), not a market report. The params iiif_base for p7 (sn86061215 path) returned 404; zoom fetched by resolving the page from a scratch copy of params. Screen says 2 regions but regions.json lists 1 (p2 has candidates=1 but no region listed); p2 not checked."
+}
