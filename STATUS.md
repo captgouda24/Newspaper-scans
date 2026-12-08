@@ -21,9 +21,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 23 | 5111 | 69937 | 0 min ago |  | 27% | 2026-12-14 02:01 | 0 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 16 | 694 | 11354 | 2 min ago | 15% | 58% | 2026-12-09 17:00 | 2 min ago |
-| davidgringras | 2026-12-08 00:19 | dun_refbook_pages: pass | 12 | 92 | 23220 | 8 min ago | 14% | 89% | 2026-12-08 19:00 | 34 min ago |
+| davidgringras | 2026-12-08 00:19 | dun_refbook_pages: pass | 12 | 92 | 23220 | 9 min ago | 14% | 89% | 2026-12-08 19:00 | 34 min ago |
 | Krutarth | 2026-12-07 22:31 |  | 27 | 451 | 9708 | 69 min ago |  |  |  |  |
-| Ame | 2026-12-08 01:34 | dun_refbook_pages: pass | 2 | 138 | 26643 | 113 min ago | 16% | 64% | 2026-12-08 19:00 | 113 min ago |
+| Ame | 2026-12-08 01:35 | dun_refbook_pages: pass | 2 | 138 | 26643 | 113 min ago | 16% | 64% | 2026-12-08 19:00 | 113 min ago |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 21:49 |  | 0 | 44 | 922 | 2.7 h ago |  |  |  |  |
 | Lea | 2026-12-07 21:41 |  | 0 | 391 | 3453 | 2.7 h ago | 75% | 27% | 2026-12-12 05:00 | 2.7 h ago |
 | Nathan Nguyen | 2026-12-07 21:34 |  | 0 | 300 | 5662 | 4.8 h ago | 4% | 31% | 2026-12-09 18:00 | 4.8 h ago |
