@@ -210,13 +210,17 @@ def _side(s):
 
 def parse_price(text, typical=None):
     """Price text -> (lo, hi, flag), dollars. flag: 'ok' (unit marked or decimal), 'inferred' (a bare number read as
-    cents or dollars by nearness to the other side of the range, else to `typical`), 'no_price', 'illegible',
+    cents or dollars by nearness to the other side of the range, else to `typical`), 'guessed' (a digit in [brackets]:
+    the reader's best reading of a faint digit), 'no_price', 'illegible',
     'unparsed'. Bare numbers with no typical price stay unparsed."""
     t = (text or "").strip()
     if not t:
         return None, None, "no_price"
     if "?" in t:
         return None, None, "illegible"
+    if "[" in t or "]" in t:        # reader's best reading of a doubtful digit, e.g. "4[0]": parse it, flag it
+        lo, hi, flag = parse_price(t.replace("[", "").replace("]", ""), typical)
+        return lo, hi, ("guessed" if flag in ("ok", "inferred") else flag)
     low = t.lower()
     if NOPRICE.search(low) and not re.search(r"\d", low):
         return None, None, "no_price"

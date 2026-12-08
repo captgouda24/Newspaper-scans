@@ -152,8 +152,9 @@ Cincinnati, Toledo, Detroit, Milwaukee, Buffalo...): one report with "distant": 
 bbox, and "rows": []. A region's distant hint only means the OCR saw a city name: check it yourself.
 - NOT market reports (skip; mention in `notes` only if close): most images. Store retail ads, articles, tax \
 valuation lists, prize lists, crop yields, crop statistics, feed-value tables.
-- Transcribe exactly what is printed; NEVER infer. An unclear character is ? in price_text (legible: false if the \
-row is mostly unreadable). A wrong number is worse than a missing one.
+- Transcribe exactly what is printed; never invent rows or prices. Write your best reading of EVERY digit: if a \
+digit is faint, smudged or broken, put your reading of it in square brackets ("4[0]", "1.[0]0", "12[½]"). Use ? only \
+for a digit you cannot read at all, and legible: false only if the row is mostly unreadable.
 - One row per printed price. "Wheat ... 60@65" is one row with a range; buying and selling columns are two rows \
 (side buying / selling; unspecified if not said). Repeat the commodity on every grade line ("Hogs", grade "heavy"; \
 "Hogs", grade "light").
