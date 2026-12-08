@@ -1,0 +1,131 @@
+#!/usr/bin/env python3
+"""Crops that cover only the target towns' listings, instead of whole page sides.
+
+A town's listing runs from its heading to the next heading in reading order (column by column, page side by page side).
+The heading index (book_index.py) gives every heading's image, side, column and height; the compact LoC OCR gives the
+column edges and text box (town_index.compact_geometry, crops_single.text_box); IIIF info.json gives the scale from
+OCR pixels to image pixels. For each target town this cuts the listing into strips, padded by PAD text lines above and
+below so a slightly misplaced heading loses nothing, and splits strips taller than a normal crop segment (a third of a
+column) into overlapping pieces. Overlapping strips in one column are merged.
+
+Names follow crops.py (<vol>_<img>_<side>_c<col>_s<n>.jpg, n = 1..9 top to bottom within the column), so
+read_images.py and build_rows.py work unchanged; the reader transcribes whatever towns are in the strips and
+filter_rows (below) keeps the target towns' rows afterwards.
+
+  python3 scripts/dun_near/town_crops.py VOL --images 336 345 --town-pages data/dun_near/town_pages.csv.gz \
+      --index data/dun_near/book_index --lines LINES_DIR --out TASKDIR/crops [--bands 0 15] [--states KANSAS]
+Writes the crops, <vol>_<img>_crops.json per image, and targets.csv (the target headings and their strips).
+"""
+import argparse, csv, gzip, json, sys
+from collections import defaultdict
+from pathlib import Path
+from PIL import Image
+HERE = Path(__file__).resolve().parent
+sys.path.append(str(HERE)); sys.path.insert(0, str(HERE.parent / "dun_geo"))
+import loc  # noqa: E402
+import town_index as T  # noqa: E402
+from crops_single import text_box  # noqa: E402
+
+PAD = 1.5          # text lines of padding above and below a listing
+MAXSEG = 0.36      # longest strip, as a share of the column height (a normal segment is 1/3 + 8% overlap)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("vol"); ap.add_argument("--images", type=int, nargs="+", required=True)
+    ap.add_argument("--town-pages", required=True); ap.add_argument("--index", required=True)
+    ap.add_argument("--lines", required=True); ap.add_argument("--out", required=True)
+    ap.add_argument("--bands", nargs="+", default=["0", "15"]); ap.add_argument("--states", nargs="*", default=None)
+    a = ap.parse_args()
+    out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
+    op = gzip.open if a.town_pages.endswith(".gz") else open
+    target = set()
+    for r in csv.DictReader(op(a.town_pages, "rt")):
+        if r["vol"] == a.vol and r["band"] in a.bands and (not a.states or r["state"] in a.states):
+            target.add((int(r["image"]), r["side"], int(r["column"]), int(float(r["y"]))))
+    heads = [r for r in csv.DictReader(gzip.open(Path(a.index) / f"{a.vol}_headings.csv.gz", "rt"))
+             if r["kind"] in ("town", "wide", "missing_name")]
+    lo, hi = min(a.images) - 1, max(a.images) + 1
+    heads = [h for h in heads if lo <= int(h["image"]) <= hi]
+    order = lambda h: (int(h["image"]), h["side"], int(h.get("band") or 0), int(h["column"]), int(float(h["y"])))
+    heads.sort(key=order)
+
+    geo, box, scale, dims = {}, {}, {}, {}
+    def page(img):
+        if img in geo:
+            return
+        d = json.load(gzip.open(Path(a.lines) / a.vol / f"{img:04d}.json.gz", "rt"))
+        g = T.compact_geometry(d); geo[img] = g
+        box[img] = {s: text_box(d, e) for s, e in g.items()}
+        inf = json.load(open(loc.get(loc.IIIF.format(id=a.vol, img=img) + "/info.json", out / f"{a.vol}_{img:04d}_info.json")))
+        scale[img] = inf["width"] / d["W"]; dims[img] = (inf["width"], inf["height"])
+        hs = sorted(w[3] for ln in d["lines"] for w in ln[4] if w[4].strip())
+        box[img]["lh"] = hs[len(hs) // 2] if hs else 25
+
+    # walk the listings: a target heading's listing runs until the next heading of any town
+    spans = defaultdict(list)        # (img, side, col) -> [(y0, y1, town)]
+    rows_t = []
+    for i, h in enumerate(heads):
+        img, side, col, y = int(h["image"]), h["side"], int(h["column"]), int(float(h["y"]))
+        if (img, side, col, y) not in target or img not in a.images:
+            continue
+        nxt = heads[i + 1] if i + 1 < len(heads) else None
+        page(img)
+        lh = box[img]["lh"]; ncol = len(geo[img].get(side, [])) - 1
+        if ncol < 1:
+            continue
+        col = min(max(col, 1), ncol)     # headings just outside the text box are indexed as column 0 or ncol+1
+        cur = (img, side, col); ystart = y - PAD * lh
+        while True:
+            ci, cs, cc = cur
+            page(ci)
+            top, bot = box[ci].get(cs, (0, 0))
+            if nxt and (int(nxt["image"]), nxt["side"], int(nxt["column"])) == cur:
+                spans[cur].append((max(top, ystart), int(float(nxt["y"])) + PAD * lh, h["town"])); break
+            spans[cur].append((max(top, ystart), bot, h["town"]))
+            # continue at the top of the next column / side / image
+            sides = sorted(geo[ci]); nc = len(geo[ci][cs]) - 1
+            if cc < nc: cur = (ci, cs, cc + 1)
+            elif sides.index(cs) + 1 < len(sides): cur = (ci, sides[sides.index(cs) + 1], 1)
+            else:
+                if ci + 1 not in a.images: break
+                cur = (ci + 1, "L", 1); page(ci + 1)
+            ystart = box[cur[0]].get(cur[1], (0, 0))[0]
+        rows_t.append(dict(image=img, side=side, column=col, y=y, town=h["town"], county=h["county"], state=h["state"]))
+
+    meta = defaultdict(list); n = 0
+    for (img, side, col), ss in sorted(spans.items()):
+        ss.sort(); merged = []
+        for y0, y1, t in ss:            # merge overlapping strips
+            if merged and y0 <= merged[-1][1]: merged[-1] = [merged[-1][0], max(merged[-1][1], y1)]
+            else: merged.append([y0, y1])
+        top, bot = box[img][side]; mx = MAXSEG * (bot - top); pieces = []
+        for y0, y1 in merged:           # split tall strips into overlapping pieces
+            k = max(1, int((y1 - y0) / mx + 0.999)); hgt = (y1 - y0) / k
+            for j in range(k):
+                pieces.append((y0 + j * hgt - (0.04 * mx if j else 0), y0 + (j + 1) * hgt + (0.04 * mx if j < k - 1 else 0)))
+        if len(pieces) > 9:
+            sys.exit(f"{img} {side} c{col}: {len(pieces)} pieces (>9)")
+        e = geo[img][side]; k = scale[img]; W, H = dims[img]
+        cw = e[col] - e[col - 1]
+        x0, x1 = max(0, int((e[col - 1] - 0.06 * cw) * k)), min(W, int((e[col] + 0.06 * cw) * k))
+        for s, (y0, y1) in enumerate(pieces, 1):
+            Y0, Y1 = max(0, int(y0 * k)), min(H, int(y1 * k))
+            name = f"{a.vol}_{img:04d}_{side}_c{col}_s{s}.jpg"
+            u = f"{loc.IIIF.format(id=a.vol, img=img)}/{x0},{Y0},{x1 - x0},{Y1 - Y0}/full/0/default.jpg"
+            if not (out / name).exists():
+                raw = out / (name + ".raw")
+                if not loc.get(u, raw):
+                    sys.exit(f"crop fetch failed: {u}")
+                Image.open(raw).convert("L").save(out / name, quality=90); raw.unlink()
+            meta[img].append(dict(file=name, side=side, column=col, segment=s, iiif_full_res=u)); n += 1
+    for img in a.images:
+        json.dump(meta.get(img, []), open(out / f"{a.vol}_{img:04d}_crops.json", "w"), indent=1)
+    with open(out.parent / "targets.csv", "w", newline="") as fh:
+        w = csv.DictWriter(fh, ["image", "side", "column", "y", "town", "county", "state"]); w.writeheader(); w.writerows(rows_t)
+    full = sum(len(geo[i][s]) - 1 for i in a.images if i in geo for s in geo[i]) * 3
+    print(f"{a.vol} {a.images}: {len(rows_t)} target towns, {n} strip crops (whole pages: ~{full} crops)")
+
+
+if __name__ == "__main__":
+    main()
