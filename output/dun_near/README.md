@@ -57,7 +57,20 @@ One capital/credit miss in 782 lines.
 ### Cost
 (list prices of the API calls the reader made; table from `pilot_summary.py`)
 
-TABLE_PILOT
+| task | page sides | rows | towns | target towns (paper / ≤15 mi / ≤30 mi) | rows in target towns | USD | USD/side | USD/target town | USD/1k rows |
+|---|---:|---:|---:|---|---:|---:|---:|---:|---:|
+| p1910_IA_312_317 | 4 | 3029 | 148 | 82 (2 / 31 / 49) | 1826 | 2.04 | 0.51 | 0.025 | 0.68 |
+| p1910_KS_336_345 | 4 | 3030 | 100 | 62 (2 / 20 / 40) | 1933 | 2.56 | 0.64 | 0.041 | 0.85 |
+| p1890_0410 | 1 | 601 | 31 | 23 (1 / 13 / 9) | 503 | 0.31 | 0.31 | 0.013 | 0.51 |
+| p1890_IA_457_ncol5 | 1 | 601 | 1 | 1 (0 / 1 / 0) | 601 | 0.45 | 0.45 | 0.445 | 0.74 |
+| p1890_KS_480_509_ncol5 | 2 | 798 | 56 | 30 (1 / 13 / 16) | 595 | 0.61 | 0.30 | 0.020 | 0.76 |
+| p1890_IA_424_457 | 2 | 1175 | 13 | 9 (2 / 3 / 4) | 1166 | 1.99 | 1.00 | 0.222 | 1.70 |
+| p1890_KS_480_497_509 | 3 | 1503 | 84 | 45 (2 / 19 / 24) | 1127 | 1.54 | 0.51 | 0.034 | 1.03 |
+
+The last two rows are the first 1890 runs, superseded: images 424/457 and 480/509 were cut into 6 columns (below).
+"Target towns" counts only towns whose heading matched a GNIS place within 30 miles; per town, cost is driven by
+city pages (Des Moines fills all of image 457). **Per 1,000 firm rows the reader costs $0.51–0.85; per page side
+$0.30–0.45 (1890) and $0.51–0.64 (1910).** Total pilot: 17 page sides, 9,059 rows, $10.31 (including the superseded runs).
 
 - A 1910 page side holds ~750 firm lines and costs ~$0.51–0.64; an 1890 page ~600 lines and ~$0.31–0.50.
 - Two 1890 pages were first cut into 6 columns (a column split between names and trades). That produced "empty firm

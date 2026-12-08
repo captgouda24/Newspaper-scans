@@ -1,0 +1,28 @@
+files: 33  rows: 1175  (overlap duplicates removed: 46)  towns: 13
+rated (capital code): 669  credit-only: 38  unrated: 468
+HARD ERRORS (3):
+00078734103_0457_L_c1_s1.txt:9: credit_not_allowed_for_capital: Amsler John | F 2
+00078734103_0457_L_c1_s1.txt:19: credit_not_allowed_for_capital: Ashley A. M. (Mrs. A. W.) | K 3
+00078734103_0457_L_c1_s1.txt:22: credit_not_allowed_for_capital: Aune H. J. | K 3
+segments with <20 rows (check they are really short, e.g. page end) (0):
+X problem notes (20):
+00078734103_0424_L_c1_s2.txt:2: crop starts with "Population 50,000" heading remnant of Des Moines
+00078734103_0457_L_c1_s1.txt:10: validator: capital/credit pair not allowed by this edition's key; kept as read again by Opus: F|✓|Amsler John|Mnfr. & Whol. & Ret. Cigars.|F|2|
+00078734103_0457_L_c1_s1.txt:20: validator: capital/credit pair not allowed by this edition's key; kept as read again by Opus: F|✓|Ashley A. M. (Mrs. A. W.)|Cig., &c.|K|3|
+00078734103_0457_L_c1_s1.txt:23: validator: capital/credit pair not allowed by this edition's key; kept as read again by Opus: F|>|Aune H. J.|Variety.|K|3|
+00078734103_0457_L_c2_s1.txt:6: validator: field shift: a rating code in the trade field; kept as read again by Opus: F|T|Doane Mrs. J. B.|G|||
+00078734103_0457_L_c2_s1.txt:11: validator: field shift: a rating code in the trade field; kept as read again by Opus: F|▲|Dorsey W. C.|D|||
+00078734103_0457_L_c2_s1.txt:24: validator: field shift: a rating code in the trade field; kept as read again by Opus: F|T|Ede David & Co.|C|||
+00078734103_0457_L_c2_s1.txt:31: validator: field shift: a rating code in the trade field; kept as read again by Opus: F|T|Enright & Myers|C|||
+00078734103_0457_L_c2_s1.txt:33: validator: field shift: a rating code in the trade field; kept as read again by Opus: F|T|Erhardt John|C|||
+00078734103_0457_L_c2_s1.txt:35: validator: field shift: a rating code in the trade field; kept as read again by Opus: F|T|Erhardt & Son|C|||
+00078734103_0457_L_c2_s1.txt:39: validator: field shift: a rating code in the trade field; kept as read again by Opus: F|T|Estlack C. W.|C|||
+00078734103_0457_L_c2_s1.txt:51: validator: field shift: a rating code in the trade field; kept as read again by Opus: F|C|Ferguson E. S.|H|||
+00078734103_0457_L_c2_s2.txt:50: Right side of crop cut off: trades mostly truncated, ratings not visible (left-edge ratings belong to previous column), so trade/capital/credit left blank. Symbol before Fitzgibbon, Gilmore & Gould not in list (slash, inverted-V shape) left blank; Fullerton note "Also Armour, Mitchell, ... Sioux Falls" truncated.
+00078734103_0457_L_c2_s3.txt:43: ratings and trade text for this column cut off at right edge; left-edge ratings belong to previous column; slash-type margin marks left blank; Machine Works & Eng line may be continuation of Haley A. M. & Son
+00078734103_0457_L_c3_s1.txt:3: Hebert & Son line has a slash-shaped margin mark not in the symbol list; trade cut off at right edge
+00078734103_0457_L_c3_s2.txt:13: validator: field shift: a rating code in the trade field; kept as read again by Opus: F|T|Ingersoll & Warner|G|||
+00078734103_0457_L_c3_s3.txt:44: validator: field shift: a rating code in the trade field; kept as read again by Opus: F|✓|Lynch Wm.|C|||
+00078734103_0457_L_c3_s3.txt:50: crop cuts off trade lines and ratings at right edge; left-hand ratings belong to the neighbouring column and were ignored
+(town set by the town index) 00078734103_0424_L_c1_s3.txt:1: town check: this crop continues an unknown town ('?') but another column at segment 3 continues DES MOINES; look for a full-width city heading above and name the town
+(town set by the town index) 00078734103_0424_L_c1_s2.txt:1: town check: this crop continues an unknown town ('?') but another column at segment 2 continues DES MOINES; look for a full-width city heading above and name the town
