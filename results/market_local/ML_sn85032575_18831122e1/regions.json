@@ -1,0 +1,109 @@
+{
+ "issue": "ML_sn85032575_18831122e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9711,
+   "ocr_real_words": 0.769,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.724,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_douglas:CMU-0020:ocr:00522"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8450,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_beetlebailey:TWC_18770830-18850806:ocr:0526b"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6063,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_beetlebailey:TWC_18770830-18850806:ocr:0527b"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2582,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_douglas:CMU-0020:ocr:00526"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032575_18831122_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.308,
+    0.624,
+    0.417,
+    0.72
+   ],
+   "ocr_hint": "Shipping wheat f073\nCo.-n 28\nNew corn 25\nOats r. ...18\nHogs $3.503.SO",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18831122_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.773,
+    0.54,
+    0.872,
+    0.642
+   ],
+   "ocr_hint": "PRODUCE COMMISSION MERCHANT.\nWell Boring and Drilling",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00529,
+  "audit": false
+ }
+}
