@@ -1,0 +1,52 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.687 0.799 0.852 1.0\tL\tChicago Live Stock Market\tChicago\tOct. 16.\t\t\n\t\tCATTLE—Receipts estimated dat 27,000. Market steady. Bees, $4.80@8.40; Texas steers, $4.10@6.15; western steers, $4.25@6.75; stockers and feeders, $3.00@5.75; cows and heifers, $2.20@6.20; calves, $5.50@9.50.\n\t\tHOGS—Receipts estimated at 30,000. Market slow. Light, $5.95@6.70; mixed, $6.05@6.75; heavy, $6.00@6.75; rough, $6.00@6.20; god to choice heavy, $6.20@6.75; pigs, $3.75@6.00; bulk of sales, $6.35@6.70.\n\t\tSHEEP—Receipts estimated at 75,000. Market slow. Native, $2.20@4.00; yearlings, $3.70@4.50; native lambs, $4.00@6.00; western lambs, $4.00@6.10.\nR\t2\t0.689 0.068 0.986 0.553\tD\tChicago Grain Market\tChicago\tOct. 16.\t\t\n\t\tWHEAT—Open High Low Today\n\t\tDec.\t.99-99%\t93%-12 98%\t93%\t98%\n\t\tMay\t.104%-7%\t104%-65104%-12104%\t104%\n\t\tJuly\t.99%\t100%\t94%-5%\t99%\n\t\tDec.\t.99%\t100%\t94%-5%\t99%\n\t\tCORN—Receipts, 291,000 bushels; shipments, 252,000 bushels.\n\t\tCar lot receipts: Wheat, 48 cars, with 17 of contract grade; corn, 268 cars, with 60 of contract grade; oats, 158 cars.\n\t\tTotal receipts of wheat at Chicago, Minneapolis and Duluth today were 837 cars, compared with 1,521 cars last week and 945 cars the corresponding day a year ago.\nR\t2\t0.689 0.068 0.986 0.553\tD\tKansas City Live Stock Sales.\tKansas City\tOct. 16.—CATTLE—Receipts today 25,000. Market steady. Hogs—Receipts today, $6,300@6.45; top, $6.47%. SHEEP—Receipts today 20,000. Market slow.\nR\t2\t0.689 0.068 0.986 0.553\tD\tKansas City Live Stock Sales.\tKansas City\tOct. 16.—CATTLE—",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 4789,
+  "completion_tokens": 792
+ },
+ "finish": "loop",
+ "seconds": 304.9,
+ "ttft_s": 44.0,
+ "prefill_tok_s": 108.8,
+ "decode_tok_s": 3.03,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-4B-Instruct",
+ "id": "ML_sn82016014_19111016e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   685,
+   965
+  ],
+  [
+   762,
+   1442
+  ],
+  [
+   628,
+   1500
+  ],
+  [
+   731,
+   900
+  ],
+  [
+   900,
+   522
+  ]
+ ],
+ "rss_peak_gb": 11.36,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 1.9
+ }
+}

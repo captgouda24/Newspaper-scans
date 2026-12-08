@@ -82,3 +82,14 @@ with 4. OCR-text route done (`ocr_text_results.md`): it loses one half to two th
   behaviour). With it, F1 vs Opus: production 80.0, Sonnet 63.9, Haiku 63.9, Qwen4 59.9.
 - Owner (2026-12-08): we want the best guess at a digit, not "?". Proposed change in REPORT/answer; not applied to
   main (needs the owner's go-ahead, since the queue requires main's instructions).
+
+### Re-screen of finished issues and the paper-decade gate (2026-12-08, night)
+- **Gate check** (queue's own definition, `queue.py era_status`): 278 paper-decades are closed (every screen sample
+  read, none with a local report). 25 of them also had other issues read: 2 of those 25 turned out to print local
+  reports (sn84022835 in the 1870s, 19 issues; sn84020107 in the 1890s, 2). The 1-in-50 audits so far: 2 local
+  in 31. Small numbers, but a closed decade is not a certain "no".
+- **Re-screen running** (`scripts/markets/local_llm/rescreen.py`, Qwen4-35B-A3B, production screen prompt and
+  views). Target: 4,231 finished issues (23,472 pages) with no local report whose paper prints local reports in
+  other finished issues. Replies go to `data/markets/local_llm_eval/rescreen/`. The LoC page images are the
+  bottleneck (one catalogue lookup per issue at 15 a minute, then 1–2 MB per page). Nothing is written to the
+  queue; flagged pages are kept in work/ for checking.

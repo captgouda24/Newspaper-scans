@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.014 0.106 0.444 0.627\tD\tChicago Livestock Market.\tChicago\tOct. 15.\tChicago Livestock Market.\tMarket steady.\n\t\t0.014 0.106 0.444 0.627\tD\tNew York Money Market.\tNew York\tOct. 15.\tNew York Money Market.\tMarket steady.\n\t\t0.014 0.106 0.444 0.627\tD\tKansas City Livestock Market.\tKansas City\tOct. 15.\tKansas City Livestock Market.\tMarket steady.\n\t\t0.014 0.106 0.444 0.627\tD\tSt. Louis Livestock Market.\tSt. Louis\tOct. 15.\tSt. Louis Livestock Market.\tMarket steady.\n\t\t0.014 0.106 0.444 0.627\tD\tChicago Grain Market.\tChicago\tOct. 15.\tChicago Grain Market.\tMarket steady.\n\t\t0.014 0.106 0.444 0.627\tD\tNew York Butter Market.\tNew York\tOct. 15.\tNew York Butter Market.\tMarket steady.\n\t\t0.014 0.106 0.444 0.627\tD\tCotton Market.\tNew York\tOct. 15.\tCotton Market.\tMarket steady.\n\t\t0.014 0.106 0.444 0.627\tD\tWool Market.\tSt. Louis\tOct. 15.\tWool Market.\tMarket steady.\n\t\t0.014 0.106 0.444 0.627\tD\tTopeka Market.\tTopeka\tOct. 15.\tTopeka Market.\tMarket steady.\nR\t6\t0.147 0.732 0.314 1.0\tD\tNew York Butter Market.\tNew York\tOct. 15.\tNew York Butter Market.\tMarket steady.\nR\t6\t0.147 0.732 0.314 1.0\tD\tCotton Market.\tNew York\tOct. 15.\tCotton Market.\tMarket steady.\nR\t6\t0.147 0.732 0.314 1.0\tD\tWool Market.\tSt. Louis\tOct. 15.\tWool Market.\tMarket steady.\nR\t6\t0.147 0.732 0.314 1.0\tD\tTopeka Market.\tTopeka\tOct. 15.\tTopeka Market.\tMarket steady.\nR\t6\t0.15 0.04 0.45 0.98\tD\tTopeka Hide Market.\tTopeka\tOct. 15.\tTopeka Hide Market.\tMarket steady.\nR\t6\t0.15 0.04 0.45 0.98\tD\tTopeka Market.\tTopeka\tOct. 15.\tTopeka Market.\tMarket steady.\nR\t6\t0.15 0.04 0.45 0.98\tD\t",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 3463,
+  "completion_tokens": 808
+ },
+ "finish": "loop",
+ "seconds": 270.8,
+ "ttft_s": 30.7,
+ "prefill_tok_s": 112.8,
+ "decode_tok_s": 3.36,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-4B-Instruct",
+ "id": "ML_sn82016014_19031015e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   866,
+   1270
+  ],
+  [
+   670,
+   1300
+  ],
+  [
+   395,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 10.93,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 1.9
+ }
+}

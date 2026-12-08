@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "P\t2 3\nR\t2\t0.034 0.498 0.172 0.711\tL\tLOCAL MARKETS.\tEmporia\tKansas, June 1876\t\t\n\t\tCorn\t20 to 28cts; wheat 50 to 90; oats 15cts. only, to-day; butter 10 to 12½, and eggs the same; new potatoes plenty at 40 cents per peck; green peas 30cts per peck; strawberries nearly gone, not being sold below 25cts, per quart.\n\t\tCorn\t20 to 28cts; wheat 50 to 90; oats 15cts. only, to-day; butter 10 to 12½, and eggs the same; new potatoes plenty at 40 cents",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 4144,
+  "completion_tokens": 192
+ },
+ "finish": "loop",
+ "seconds": 98.8,
+ "ttft_s": 38.8,
+ "prefill_tok_s": 106.8,
+ "decode_tok_s": 3.19,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-4B-Instruct",
+ "id": "ML_sn82016419_18760616e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   776,
+   1417
+  ],
+  [
+   773,
+   1422
+  ],
+  [
+   774,
+   1418
+  ]
+ ],
+ "rss_peak_gb": 11.36,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 1.9
+ }
+}
