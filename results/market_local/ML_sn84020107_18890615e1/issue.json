@@ -1,0 +1,80 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn84020107_18890615e1",
+ "pages_checked": [
+  1,
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.63,
+    0.57,
+    0.74,
+    0.71
+   ],
+   "distant": true,
+   "heading": "THE MARKETS.",
+   "market_place": "Chicago",
+   "date_text": "June 14",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.63,
+    0.71,
+    0.74,
+    0.78
+   ],
+   "distant": true,
+   "heading": "Live Stock. Union Stock Yards, Chicago",
+   "market_place": "Chicago",
+   "date_text": "June 14",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.63,
+    0.78,
+    0.74,
+    0.82
+   ],
+   "distant": true,
+   "heading": "St. Louis Market.",
+   "market_place": "St. Louis",
+   "date_text": "June 14",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.63,
+    0.82,
+    0.74,
+    0.87
+   ],
+   "distant": true,
+   "heading": "Omaha Live Stock.",
+   "market_place": "Omaha",
+   "date_text": "June 13",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 1 region is an article (Superstitions About Gems), not a market. Page 3 \"The Markets\" holds only distant reports (Chicago, St. Louis, Omaha); the Omaha report runs past the fetched zoom, so its bottom edge (0.87) is estimated. No local market seen."
+}

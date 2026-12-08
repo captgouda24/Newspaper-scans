@@ -1,0 +1,235 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_2018270201_18890620e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.17,
+    0.2,
+    0.29,
+    0.27
+   ],
+   "distant": false,
+   "heading": "Harrison Market.",
+   "market_place": "Harrison",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "8c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "10c.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Poultry",
+     "grade_text": null,
+     "price_text": "$2.40 to $3.",
+     "per_text": "per doz.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "$1.40",
+     "per_text": "per 100 lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "65c.",
+     "per_text": "per 100 lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bran",
+     "grade_text": null,
+     "price_text": "$1.10",
+     "per_text": "per 100 lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Feed",
+     "grade_text": "chopped",
+     "price_text": "$1.35",
+     "per_text": "per 100 lb",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "25c.",
+     "per_text": "per bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sorghum",
+     "grade_text": null,
+     "price_text": "50c.",
+     "per_text": "per gal.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Onions",
+     "grade_text": null,
+     "price_text": "$1.50",
+     "per_text": "per bu.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Beans",
+     "grade_text": null,
+     "price_text": "$1.00",
+     "per_text": "per bu.",
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.8,
+    0.63,
+    0.94,
+    0.73
+   ],
+   "distant": true,
+   "heading": "LIVE STOCK AND PRODUCE MARKETS. OMAHA.",
+   "market_place": "Omaha",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.8,
+    0.72,
+    0.94,
+    0.75
+   ],
+   "distant": true,
+   "heading": "NEW YORK.",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.8,
+    0.75,
+    0.94,
+    0.82
+   ],
+   "distant": true,
+   "heading": "CHICAGO.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.8,
+    0.82,
+    0.94,
+    0.86
+   ],
+   "distant": true,
+   "heading": "ST. LOUIS.",
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.8,
+    0.86,
+    0.94,
+    0.9
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY.",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.8,
+    0.9,
+    0.94,
+    0.97
+   ],
+   "distant": true,
+   "heading": "SIOUX CITY.",
+   "market_place": "Sioux City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 2 distant markets read only from the overview (no zoom fetched; one zoom allowed, used for Harrison Market), so their bboxes and headings are approximate. Pages 3 and 4: no markets."
+}
