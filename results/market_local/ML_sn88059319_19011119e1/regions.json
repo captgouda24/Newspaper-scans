@@ -1,0 +1,103 @@
+{
+ "issue": "ML_sn88059319_19011119e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3031,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1901111901:0619"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6849,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1901111901:0620"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7008,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1901111901:0621"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7430,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1901111901:0622"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_19011119_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.21,
+    0.601,
+    0.344,
+    0.772
+   ],
+   "ocr_hint": "GUTTER\u2014Market firm. Creameries,\nLIVE POULTRY\u2014Dull and weak. Tur\nPJ.QUR\u2014State and western steadily held\nWHEAT\u2014Opepefl up a little on cable\nRYE\u2014Steady. State, 63@",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   4
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
