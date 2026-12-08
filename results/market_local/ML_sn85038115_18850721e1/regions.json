@@ -1,0 +1,91 @@
+{
+ "issue": "ML_sn85038115_18850721e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7699,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7518,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7686,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7972,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.22,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18850721_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.601,
+    0.678,
+    0.727,
+    0.976
+   ],
+   "ocr_hint": "Eggs per doien..- 9 10\nGreen Apples per t ushel 40 .. CO\nBeans, nary, per b.. . .... 21 ' 3\nDried pbaBbes \" ...t.. .. 8 10\nDried apples 3 4\nPotatoes per bus lei",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00349,
+  "audit": false
+ }
+}
