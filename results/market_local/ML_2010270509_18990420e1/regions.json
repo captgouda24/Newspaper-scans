@@ -1,0 +1,158 @@
+{
+ "issue": "ML_2010270509_18990420e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4122,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5199,
+   "ocr_real_words": 0.965,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.978,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4118,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2522,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2373,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5156,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5264,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5853,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2010270509_18990420_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.047,
+    0.205,
+    0.206,
+    0.311
+   ],
+   "ocr_hint": "This statement is not from one farmer\nbut from hundreds who tell the same\ntale. Oats yield from 70 to 100 bushels\nto the acre, barley from 40 to 60 bush bushels",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.192,
+     0.677,
+     0.353,
+     0.994
+    ],
+    "ocr_hint": "Omaha, Chicago ami New York Market\nButter\u2014Creamery separator... i* a to\nButter Clioioe fancy country. 14 a 16\nKggs\u2014Fresh. per do/.. 10 a It\nChickens live, per p",
+    "distant_cities": [
+     "chicago",
+     "new york",
+     "omaha"
+    ]
+   }
+  ]
+ }
+}
