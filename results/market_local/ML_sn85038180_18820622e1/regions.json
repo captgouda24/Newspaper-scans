@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn85038180_18820622e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4604,
+   "ocr_real_words": 0.965,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882062201:0415"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882062201:0416"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4178,
+   "ocr_real_words": 0.68,
+   "ocr_clean": 0.907,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.63,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882062201:0417"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4387,
+   "ocr_real_words": 0.702,
+   "ocr_clean": 0.921,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.66,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data:sn85038180:0029602904A:1882062201:0418"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18820622_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.722,
+    0.124,
+    0.849,
+    0.256
+   ],
+   "ocr_hint": "corrected by taking Simmons Liver Regulator.\nSIlllTriOnS T.ivPr PjXrnUtnr cAnn n.,lilnP l.l.l.\nlief relief when Simmons Liver Regulator Is administered.\nAdults ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18820622_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.598,
+    0.825,
+    0.724,
+    0.956
+   ],
+   "ocr_hint": "JACKSOA MARKETS.\nCIOKKECTED WEEKLY.\nApples, green, bush-. ..fl 00 (S'fl 2.\"'\nApples, dried, lb a\nButler, It, IK\nBacon, bams. It, I -'.Si\nBacon, shoulders, tb IS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00637,
+  "audit": true
+ }
+}
