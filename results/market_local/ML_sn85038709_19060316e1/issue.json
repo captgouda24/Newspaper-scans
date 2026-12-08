@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85038709_19060316e1",
+ "pages_checked": [1],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 1 region is an Alma Roller Mills retail flour price list (grocer selling prices), skipped. Page 5 region (OCR shows 'WEEKLY MARKET REPORT.' with Wheat, Oats, Rye, Corn, Hay etc., likely a LOCAL report) could NOT be read: zoom fetch failed with HTTP 404 on its iiif_base (which points to a different LCCN, sn86061215; page iiif_base values in regions.json look mismatched). Needs re-fetch with the correct image and re-read; no rows transcribed from OCR."
+}

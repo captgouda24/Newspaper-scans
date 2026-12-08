@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn87057928_19050216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8637,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_hariyama_ver01:data:sn87057928:00340584466:1905021601:0050"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4916,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_hariyama_ver01:data:sn87057928:00340584466:1905021601:0051"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4326,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_hariyama_ver01:data:sn87057928:00340584466:1905021601:0052"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6162,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_hariyama_ver01:data:sn87057928:00340584466:1905021601:0053"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87057928_19050216_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.051,
+    0.341,
+    0.427,
+    0.588
+   ],
+   "ocr_hint": "property: Live Stock, Implements,\nHousehold goods, etc. consisting of\n1 cow 3 yrs. old, 1 calf (i months old,.\n1 horse 8 years old, 4 doz. chickens,\ntop buggy, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4,
+   5,
+   8,
+   10
+  ],
+  "dropped": 2
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
