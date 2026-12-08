@@ -1,0 +1,137 @@
+{
+ "issue": "ML_sn88077272_18840221e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10437,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884022101:0355"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6182,
+   "ocr_real_words": 0.586,
+   "ocr_clean": 0.854,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.512,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884022101:0356"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7297,
+   "ocr_real_words": 0.412,
+   "ocr_clean": 0.824,
+   "ocr_digits": 0.099,
+   "ocr_q": 0.347,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884022101:0357"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8795,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884022101:0358"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18840221_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.613,
+    0.877,
+    0.723,
+    0.982
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for Groceries.\ncie a call.\nEaton,. Tun. :t,188t.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18840221_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.617,
+    0.207,
+    0.718,
+    0.292
+   ],
+   "ocr_hint": "PRODUCE",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18840221_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.478,
+    0.312,
+    0.608,
+    0.508
+   ],
+   "ocr_hint": "4. The Debate of Webster and Hay oe.\n5. The Leading event olJackaon's Administra Administration. -\nPrices of Eaton Dealers.\nWheat, 95c.\nCorn, old, 45c.\nCorn, ne",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18840221_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.603,
+    0.9,
+    0.728,
+    0.986
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

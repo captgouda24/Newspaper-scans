@@ -1,0 +1,87 @@
+{
+ "issue": "ML_sn88077272_18830329e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10583,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883032901:0165"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9923,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883032901:0166"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7033,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883032901:0167"
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883032901:0168"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18830329_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.811,
+    0.618,
+    0.937,
+    0.859
+   ],
+   "ocr_hint": "Country Produce.\nEaton, Aug. 24, '82-6m . .\nJCT LANDER,\n193 & 135 Commercial Block, Eaton, 0\nDEALER IX\nSTAPLE AND FANCY\nQueensware,\n.'ten: and Earthernware,\nLIQ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

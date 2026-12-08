@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85032575_18830628e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8650,
+   "ocr_real_words": 0.603,
+   "ocr_clean": 0.887,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.546,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281895:1883062801:0396"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2615,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281895:1883062801:0397"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1850,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281895:1883062801:0398"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4241,
+   "ocr_real_words": 0.644,
+   "ocr_clean": 0.866,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.57,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281895:1883062801:0399"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032575_18830628_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.214,
+    0.003,
+    0.323,
+    0.106
+   ],
+   "ocr_hint": "Wheat , S3\nCorn... 23\nOats .23\nHogs ?G05.SO\nCATTLE,\nUutchcrs' 3-50R4.00\nShippers' ?1.00,f3.00",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18830628_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.251,
+    0.802,
+    0.371,
+    0.887
+   ],
+   "ocr_hint": "PRODUCE, CASH OR TRADE.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
