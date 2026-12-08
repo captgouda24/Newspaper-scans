@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85033781_18820818e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ: zoom fetch for the only flagged region (page 5, box 0.77 0.148 0.868 0.239, OCR hint 'Produce,') failed with HTTP 404. The iiif_base in params.json for pages 3, 5, 6, 7 points to lccn sn86061215 (a different paper), and pages 1, 2, 4, 8 point to unrelated batches (SHSM batch_gordon, CMU batch_mimtptc_chelsea); page IDs look mis-resolved. No image was examined, so absence of reports is unverified; please re-resolve page URLs and re-queue."
+}
