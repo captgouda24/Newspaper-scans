@@ -19,6 +19,7 @@ import base64, concurrent.futures, importlib.util, json, os, re, shutil, subproc
 from pathlib import Path
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import staged_images  # noqa: E402  page images staged on Hugging Face (bulk_images.py), used before LoC
+import distant_filter as _DF  # noqa: E402  its STRONG_CUE (local-market words) protects regions from a "distant" page verdict
 
 ROOT = Path(__file__).resolve().parents[2]
 WIDTH = 2300            # page width the quarters are cut from (as tested)
@@ -212,7 +213,12 @@ def merge(reg, scr, prm, audit=False):
     verdict = {int(s): v for s, v in (scr.get("pages") or {}).items() if v}
     local = {s for s, v in verdict.items() if v["market_report"] in ("local", "both")}
     no = {s for s in verdict if s not in local}
-    regions = [r for r in reg.get("regions") or [] if audit or r["page_seq"] not in no]
+    # a local-override crop (distant_filter.override: the local block under a page's big-city tables) or an OCR region
+    # with a strong local cue survives a none/distant verdict: Haiku sees the big-city tables and can miss a small local
+    # block below them
+    def strong(r):
+        return r.get("source") == "local_override" or bool(_DF.STRONG_CUE.search(r.get("ocr_hint") or ""))
+    regions = [r for r in reg.get("regions") or [] if audit or r["page_seq"] not in no or strong(r)]
     has = {r["page_seq"] for r in regions}
     added = []
     for s in sorted(local - has):

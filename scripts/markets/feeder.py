@@ -612,6 +612,7 @@ def spot_filter(tid, reg, prm):
 # output/cost_tests/distant_filter.md: 0 of 440 local reports lost, about 7.5% of reader cost saved). What it drops is
 # recorded in each issue's regions.json ("distant_filter"). 1 in USUAL_AUDIT issues is left whole, to keep measuring
 # what it would drop. MARKET_DISTANT_FILTER=0 turns it off (development only: main's code is what everyone runs).
+# Then the local override (2026-12-08) adds back the local sub-blocks of dropped columns and narrows mixed ones.
 DISTANT_FILTER = os.environ.get("MARKET_DISTANT_FILTER", "1") != "0"
 
 
@@ -620,9 +621,16 @@ def distant_filter(tid, reg, prm, W):
         return reg
     import distant_filter as DFm
     try:
-        return DFm.apply(reg, prm, W)
+        reg = DFm.apply(reg, prm, W)
     except Exception:
         return reg      # never lose an issue to the filter
+    try:
+        # local override: a dropped column's local sub-blocks ("Local Grain Market" under the Chicago tables) come back
+        # as narrow crops, and a kept column mixing both is cropped to its local part (fetches a bulk-OCR page's ALTO
+        # once per page with a dropped region; distant_filter.override, notes/local_override.md)
+        return DFm.override(reg, prm, W, fetch=True)
+    except Exception:
+        return reg
 
 
 # ---------------------------------------------------------------- Haiku page screen (scripts/markets/haiku_screen.py)

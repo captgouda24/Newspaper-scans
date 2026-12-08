@@ -290,6 +290,7 @@ WEAK_CUE = re.compile(
 SUBHEAD = re.compile(r"m\W?[a-z]?\W?r\W?k\W?[a-z]?\W?t|quotations|board\s+of\s+trade|\bgr[a-z]{0,2}[il1]n\b|live\s*stock|"
                      r"produce|poultry|prices|futures|provisions|cash|dairy|butter\s+and|creamery|elgin|" + _L, re.I)
 ATTRIB = re.compile(r"^\W*(furn[il1|!][s5]h|corr?ected|quotations\s+furn|by\s|\(|\[)", re.I)
+DEALER = re.compile(r"^\W*(furn[il1|!][s5]h(ed|e)?|corr?ected)\s+(by|hy|bv|weekly|daily|every)\b", re.I)
 COMMOD_SUB = re.compile(r"^\W*(wheat|corn|oats|rye|barley|flour|hogs|cattle|sheep|butter|eggs|poultry|hay|potatoes|"
                         r"lard|pork|ribs|provisions|cheese|seeds?|flax|cotton|wool|hides)\W*$", re.I)
 MONTH = r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s*\d"
@@ -328,8 +329,7 @@ def _is_subhead(l, cx0, cx1):
     if not t or len(w) > 8 or ATTRIB.search(t) or COMMOD_SUB.search(t):
         return False
     digits = len(re.findall(r"\d", t))
-    if cities_in(" ".join(w[:4])) and (len(w) <= 6 or re.search(MONTH, t, re.I)) and not PRICE_ROW.search(t) \
-            and not re.search(r"\d\s*(c|cts)?\s*$", t.split(",")[0]):
+    if cities_in(" ".join(w[:4])) and not PRICE_ROW.search(t) and (re.search(MONTH, t, re.I) or digits <= 1 and len(w) <= 6):
         return True                                    # "Kansas City Live Stock." / "Chicago, March 16."
     if digits > 2:
         return False
@@ -345,6 +345,12 @@ def split_subblocks(col):
     cx0, cx1 = min(l["x0"] for l in col), max(l["x1"] for l in col)
     out = []
     for l in col:
+        # "Furnished by <dealer>" / "Corrected by ..." right after price rows starts a dealer's own list
+        dealer = bool(out) and len(out[-1]["lines"]) > 1 and bool(DEALER.search(l["t"])) \
+            and bool(re.search(r"\d", out[-1]["lines"][-1]["t"]))
+        if dealer:
+            out.append({"head": l, "lines": [l]})
+            continue
         if _is_subhead(l, cx0, cx1) or not out:
             if out and out[-1]["head"] is not None and len(out[-1]["lines"]) == 1 and l["y0"] - out[-1]["lines"][-1]["y1"] < 0.01:
                 out[-1]["lines"].append(l)              # a two-line heading ("Local Grain" / "Market.")
