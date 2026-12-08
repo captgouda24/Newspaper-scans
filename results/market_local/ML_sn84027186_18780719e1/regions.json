@@ -1,0 +1,92 @@
+{
+ "issue": "ML_sn84027186_18780719e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8088,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8378,
+   "ocr_real_words": 0.963,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.977,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7172,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6561,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027186_18780719_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.048,
+    0.566,
+    0.254,
+    0.795
+   ],
+   "ocr_hint": "INDEPENDENCE MARKETS.\nWheat $ s8@ 75\n(Corn- 70 Hlfrji 20\nOats\u2014IB lbs 19\nBarley 25s9 Xi\nTimothy Seed, 00\nClover Seed, .... 4 00@4 50\nFlax 85 @90\nWool\u2014Fleece Wash",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00517,
+  "audit": false
+ }
+}
