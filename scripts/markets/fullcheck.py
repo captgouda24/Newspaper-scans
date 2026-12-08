@@ -18,7 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 WT = Path(os.environ.get("QUEUE_WORKTREE", str(Path.home() / ".newspaper-queue")))
-PLAN = ROOT / "data" / "markets" / "fullcheck_plan.csv"
+PLAN = Path(os.environ.get("FULLCHECK_PLAN") or ROOT / "data" / "markets" / "fullcheck_plan.csv")   # env: another plan (test sets)
 STATES = "Kansas,Nebraska,Iowa,Ohio,Michigan"
 
 
