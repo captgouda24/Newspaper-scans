@@ -60,6 +60,23 @@ def main():
     for r in heads:
         if (r["state"], nm(r["town"])) in names and (not a.states or r["state"] in a.states) and r.get("section") != "banks":
             target.add((int(r["image"]), r["side"], int(r["column"]), int(float(r["y"]))))
+    # a target town whose heading this edition's OCR missed sits inside the listing of the heading just before it
+    # alphabetically (e.g. Pittsburg 1909 under Piqua): read that listing too
+    by_state = defaultdict(list)
+    for r in heads:
+        if r.get("section") != "banks" and r["town"] and r.get("alpha_ok", "1") == "1":
+            by_state[r["state"]].append((nm(r["town"]), r))
+    n_missed = 0
+    for st, lst in by_state.items():
+        lst.sort(key=lambda x: x[0]); found = {x[0] for x in lst}; keys = [x[0] for x in lst]
+        import bisect
+        for (st2, t) in names:
+            if st2 != st or t in found:
+                continue
+            i = bisect.bisect_left(keys, t) - 1
+            if 0 <= i < len(lst):
+                r = lst[i][1]; target.add((int(r["image"]), r["side"], int(r["column"]), int(float(r["y"])))); n_missed += 1
+    print(f"{n_missed} target names not found as headings here: the listing before each is read")
     lo, hi = min(a.images) - 1, max(a.images) + 1
     heads = [h for h in heads if lo <= int(h["image"]) <= hi]
     order = lambda h: (int(h["image"]), h["side"], int(h.get("band") or 0), int(h["column"]), int(float(h["y"])))
@@ -177,8 +194,11 @@ def main():
             # the town in effect at the top of this piece: the latest listing that covers it (a strip that starts
             # mid-listing, e.g. under a city heading centred over other columns, does not show its town)
             cov = [t for (a0, a1, t) in ss if a0 <= y0 + 2 * box[img]["lh"] and a1 > y0]
+            lh_ = box[img]["lh"]
             meta[img].append(dict(file=name, side=side, column=col, segment=s, iiif_full_res=u,
-                                  town_hint=cov[-1] if cov else "")); n += 1
+                                  town_hint=cov[-1] if cov else "",
+                                  at_top=int(y0 <= top + 3 * lh_), at_bottom=int(y1 >= bot - 3 * lh_),
+                                  joins_prev=int(s > 1 and y0 <= pieces[s - 2][1] + 1))); n += 1
     for img in a.images:
         json.dump(meta.get(img, []), open(out / f"{a.vol}_{img:04d}_crops.json", "w"), indent=1)
     with open(out.parent / "targets.csv", "w", newline="") as fh:
