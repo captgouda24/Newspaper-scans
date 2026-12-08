@@ -1,6 +1,6 @@
 {
  "type": "market_local",
- "description": "Local market prices: every issue of every paper in Chronicling America, 1870-1922, except papers in market cities whose prices published series already cover (data/market_cities.csv on main: 301 papers, 307,590 issues left out). Kansas, Nebraska, Iowa, Ohio and Michigan first, then all other states. Paper-decade screen: sample first, rest only where the sample finds a local market. Monthly sample: one issue per paper per month (scripts/markets/month_sample.py).",
+ "description": "Local market prices: every issue of every paper in Chronicling America, 1870-1922, except papers in market cities whose prices published series already cover (data/market_cities.csv on main: 301 papers, 307,590 issues left out). Kansas, Nebraska, Iowa, Ohio and Michigan first, then all other states. Paper-decade screen: sample first, rest only where the sample finds a local market. Monthly sample: one issue per paper per month (scripts/markets/month_sample.py). Order: Kansas, Nebraska, Iowa, Ohio, Michigan first, scope before thickness (screen samples, then one issue per paper-year, quarterly, monthly; scripts/markets/scope_order.py), then everything else as before.",
  "index": "tasks/sources/index_markets_local.tsv.gz",
  "titles": "tasks/sources/titles/ca_titles.json",
  "id_prefix": "ML",
@@ -39,5 +39,29 @@
  },
  "n_issues_all": 2046362,
  "n_paper_months": 286738,
- "sampling": "one issue per paper per month (month_rank 0: the screen sample issue of that month, else the first issue on or after the 15th); up to 2 fall-back issues of the month are read only if the earlier ones had no local market report; all other issues are never read"
+ "sampling": "one issue per paper per month (month_rank 0: the screen sample issue of that month, else the first issue on or after the 15th); up to 2 fall-back issues of the month are read only if the earlier ones had no local market report; all other issues are never read",
+ "focus": {
+  "states": [
+   "Kansas",
+   "Nebraska",
+   "Iowa",
+   "Ohio",
+   "Michigan"
+  ],
+  "script": "scripts/markets/scope_order.py",
+  "layers": {
+   "0": "screen samples",
+   "1": "one issue per paper-year (Oct, else Apr, Jul, Jan)",
+   "2": "quarterly (Jan/Apr/Jul/Oct)",
+   "3": "monthly",
+   "9": "not read"
+  },
+  "n_by_layer": {
+   "0": 2246,
+   "1": 8220,
+   "2": 22373,
+   "3": 59296,
+   "9": 87115
+  }
+ }
 }
