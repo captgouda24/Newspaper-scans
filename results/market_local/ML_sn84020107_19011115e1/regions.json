@@ -1,0 +1,69 @@
+{
+ "issue": "ML_sn84020107_19011115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0640"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0641"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0642"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0643"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19011115_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.693,
+    0.817,
+    0.829,
+    0.906
+   ],
+   "ocr_hint": "Local Grain Markets\nBeatricx.Not. 15.\u2014The market quotations",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.306,
+     0.539,
+     0.448,
+     0.687
+    ],
+    "ocr_hint": "CHICAGO GRAIN AND PROVISIONS\nFeatures of the Day\u2019s Trading and\nChicago, Nor. 14.\u2014Strength in quotations,\nboth on cash and speculative demands,\nbrought moderatel",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
