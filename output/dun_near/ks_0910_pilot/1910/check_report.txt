@@ -1,0 +1,215 @@
+files: 386  rows: 9706  (overlap duplicates removed: 314)  towns: 479
+rated (capital code): 8476  credit-only: 546  unrated: 684
+HARD ERRORS (11):
+jan1910v167p1_0336_R_c2_s1.txt:1: town check: 4 columns of this page continue HUTCHINSON at segment 1, but this crop continues HOYT; check for a full-width city heading above it
+jan1910v167p1_0339_L_c1_s1.txt:1: town check: 5 columns of this page continue LEAVENWORTH at segment 1, but this crop continues LEANNA; check for a full-width city heading above it
+jan1910v167p1_0339_L_c1_s2.txt:1: town check: 5 columns of this page continue LEAVENWORTH at segment 2, but this crop continues LEANNA; check for a full-width city heading above it
+jan1910v167p1_0345_R_c2_s1.txt:1: town check: 5 columns of this page continue TOPEKA at segment 1, but this crop continues TOWANDA; check for a full-width city heading above it
+jan1910v167p1_0345_R_c4_s1.txt:1: town check: 5 columns of this page continue TOPEKA at segment 1, but this crop continues TROY; check for a full-width city heading above it
+jan1910v167p1_0333_R_c4_s1.txt:2: empty firm name
+jan1910v167p1_0334_L_c3_s2.txt:24: credit_not_allowed_for_capital: Tarlton J. M | K 3
+jan1910v167p1_0334_L_c5_s1.txt:13: credit_only_not_valid: Pratt Mill & Elevator Co |  C+
+jan1910v167p1_0335_L_c4_s2.txt:1: town check: new town heading with no town name; read the heading (if a full-width city heading is cut off in this crop, take the name from the neighbouring columns' crops)
+jan1910v167p1_0338_R_c2_s1.txt:20: credit_not_allowed_for_capital: Henninger & Son | G 2½
+jan1910v167p1_0343_R_c3_s2.txt:2: credit_not_allowed_for_capital: Martin & Smith | L 3
+segments with <20 rows (check they are really short, e.g. page end) (174):
+(329, 'L', 2, 2): 5 rows
+(329, 'L', 3, 1): 11 rows
+(329, 'L', 5, 2): 7 rows
+(329, 'R', 1, 1): 4 rows
+(329, 'R', 1, 2): 14 rows
+(329, 'R', 3, 1): 2 rows
+(330, 'L', 2, 1): 4 rows
+(330, 'L', 3, 1): 6 rows
+(330, 'L', 4, 1): 12 rows
+(330, 'L', 4, 2): 3 rows
+(330, 'L', 4, 3): 16 rows
+(330, 'L', 5, 1): 11 rows
+(330, 'R', 2, 1): 10 rows
+(330, 'R', 3, 1): 10 rows
+(330, 'R', 3, 3): 16 rows
+(330, 'R', 3, 4): 7 rows
+(330, 'R', 4, 1): 1 rows
+(330, 'R', 4, 2): 3 rows
+(330, 'R', 4, 3): 2 rows
+(330, 'R', 5, 1): 8 rows
+(330, 'R', 5, 2): 5 rows
+(331, 'L', 1, 1): 2 rows
+(331, 'L', 1, 2): 3 rows
+(331, 'L', 1, 3): 7 rows
+(331, 'L', 1, 4): 19 rows
+(331, 'L', 2, 1): 3 rows
+(331, 'R', 1, 1): 7 rows
+(331, 'R', 2, 1): 14 rows
+(331, 'R', 2, 2): 6 rows
+(332, 'L', 2, 1): 3 rows
+(332, 'L', 3, 1): 2 rows
+(332, 'L', 4, 1): 3 rows
+(333, 'L', 1, 1): 7 rows
+(333, 'L', 2, 3): 17 rows
+(333, 'L', 3, 1): 6 rows
+(333, 'L', 3, 3): 19 rows
+(333, 'L', 4, 2): 8 rows
+(333, 'L', 5, 3): 4 rows
+(333, 'R', 1, 1): 3 rows
+(333, 'R', 1, 2): 10 rows
+(333, 'R', 5, 1): 15 rows
+(333, 'R', 5, 2): 5 rows
+(333, 'R', 5, 3): 11 rows
+(334, 'L', 4, 1): 2 rows
+(334, 'L', 4, 2): 13 rows
+(334, 'L', 4, 3): 3 rows
+(334, 'L', 4, 4): 2 rows
+(334, 'L', 5, 1): 15 rows
+(334, 'L', 5, 2): 4 rows
+(334, 'R', 5, 1): 16 rows
+(335, 'L', 2, 1): 4 rows
+(335, 'L', 2, 3): 13 rows
+(335, 'L', 2, 4): 8 rows
+(335, 'L', 3, 1): 12 rows
+(335, 'L', 4, 1): 3 rows
+(335, 'R', 1, 1): 11 rows
+(335, 'R', 1, 2): 4 rows
+(335, 'R', 1, 3): 6 rows
+(335, 'R', 2, 1): 15 rows
+(335, 'R', 2, 2): 2 rows
+(335, 'R', 2, 3): 1 rows
+(335, 'R', 2, 5): 3 rows
+(335, 'R', 2, 6): 5 rows
+(335, 'R', 3, 1): 2 rows
+(335, 'R', 3, 3): 3 rows
+(335, 'R', 4, 2): 3 rows
+(336, 'L', 1, 1): 3 rows
+(336, 'L', 1, 2): 11 rows
+(336, 'L', 3, 3): 10 rows
+(336, 'R', 5, 2): 1 rows
+(337, 'L', 2, 1): 10 rows
+(337, 'L', 4, 1): 5 rows
+(337, 'L', 4, 2): 3 rows
+(338, 'L', 1, 1): 9 rows
+(338, 'L', 1, 2): 3 rows
+(338, 'L', 2, 1): 2 rows
+(338, 'L', 2, 2): 14 rows
+(338, 'R', 1, 2): 8 rows
+(338, 'R', 3, 1): 17 rows
+(338, 'R', 5, 1): 5 rows
+(339, 'L', 2, 3): 15 rows
+(339, 'L', 4, 3): 13 rows
+(339, 'R', 2, 1): 14 rows
+(339, 'R', 3, 2): 13 rows
+(339, 'R', 4, 1): 6 rows
+(340, 'L', 4, 1): 3 rows
+(340, 'L', 5, 1): 12 rows
+(340, 'R', 2, 1): 11 rows
+(340, 'R', 2, 2): 4 rows
+(340, 'R', 2, 3): 18 rows
+(340, 'R', 2, 4): 5 rows
+(340, 'R', 2, 5): 16 rows
+(340, 'R', 2, 6): 2 rows
+(340, 'R', 3, 1): 8 rows
+(340, 'R', 4, 1): 9 rows
+(340, 'R', 4, 2): 11 rows
+(340, 'R', 4, 4): 12 rows
+(341, 'L', 2, 2): 14 rows
+(341, 'L', 2, 3): 5 rows
+(341, 'L', 4, 1): 5 rows
+(341, 'L', 4, 2): 10 rows
+(341, 'L', 4, 3): 5 rows
+(341, 'R', 2, 1): 11 rows
+(341, 'R', 2, 2): 2 rows
+(341, 'R', 3, 1): 4 rows
+(342, 'L', 4, 1): 2 rows
+(342, 'R', 2, 2): 17 rows
+(342, 'R', 2, 3): 5 rows
+(342, 'R', 3, 1): 4 rows
+(342, 'R', 3, 3): 12 rows
+(342, 'R', 4, 1): 13 rows
+(343, 'L', 1, 1): 16 rows
+(343, 'L', 2, 1): 4 rows
+(343, 'L', 2, 2): 4 rows
+(343, 'L', 2, 3): 4 rows
+(343, 'L', 2, 4): 6 rows
+(343, 'L', 2, 5): 4 rows
+(343, 'L', 3, 1): 11 rows
+(343, 'L', 4, 1): 10 rows
+(343, 'L', 4, 2): 7 rows
+(343, 'L', 5, 1): 2 rows
+(343, 'R', 1, 1): 17 rows
+(343, 'R', 1, 2): 18 rows
+(343, 'R', 1, 3): 2 rows
+(343, 'R', 1, 4): 15 rows
+(343, 'R', 2, 2): 7 rows
+(343, 'R', 2, 4): 17 rows
+(343, 'R', 3, 1): 1 rows
+(343, 'R', 4, 1): 2 rows
+(343, 'R', 4, 2): 8 rows
+(343, 'R', 5, 1): 9 rows
+(343, 'R', 5, 2): 3 rows
+(343, 'R', 5, 3): 4 rows
+(344, 'L', 1, 1): 2 rows
+(344, 'L', 3, 1): 1 rows
+(344, 'L', 4, 1): 7 rows
+(344, 'L', 5, 1): 3 rows
+(344, 'R', 1, 2): 13 rows
+(344, 'R', 1, 3): 7 rows
+(344, 'R', 1, 4): 4 rows
+(344, 'R', 1, 5): 3 rows
+(344, 'R', 2, 1): 12 rows
+(344, 'R', 2, 4): 6 rows
+(344, 'R', 3, 3): 8 rows
+(344, 'R', 3, 4): 11 rows
+(344, 'R', 4, 1): 2 rows
+(344, 'R', 5, 1): 3 rows
+(345, 'L', 1, 1): 8 rows
+(345, 'L', 2, 1): 1 rows
+(345, 'L', 2, 2): 1 rows
+(345, 'L', 4, 1): 4 rows
+(345, 'L', 5, 1): 4 rows
+(345, 'R', 1, 2): 9 rows
+(345, 'R', 2, 4): 11 rows
+(346, 'L', 1, 1): 17 rows
+(346, 'L', 1, 2): 3 rows
+(346, 'L', 2, 1): 10 rows
+(346, 'L', 2, 2): 4 rows
+(346, 'L', 2, 3): 5 rows
+(346, 'L', 2, 5): 2 rows
+(346, 'L', 3, 1): 3 rows
+(346, 'L', 3, 3): 2 rows
+(346, 'L', 3, 4): 6 rows
+(346, 'L', 4, 1): 2 rows
+(346, 'R', 1, 1): 2 rows
+(346, 'R', 5, 2): 1 rows
+(347, 'R', 1, 1): 8 rows
+(347, 'R', 1, 2): 4 rows
+(347, 'R', 1, 3): 2 rows
+(347, 'R', 4, 1): 6 rows
+(347, 'R', 5, 1): 1 rows
+(347, 'R', 5, 2): 3 rows
+(348, 'L', 2, 1): 12 rows
+(348, 'L', 5, 1): 10 rows
+X problem notes (25):
+jan1910v167p1_0329_L_c5_s2.txt:2: top line "(See Wichita.)" belongs to previous entry
+jan1910v167p1_0330_L_c4_s3.txt:2: top line "(Also Bigelow.)" belongs to previous entry, partly cut
+jan1910v167p1_0331_R_c3_s1.txt:2: top line "(See Ridge.)" belongs to a cross-reference heading above, not visible
+jan1910v167p1_0333_L_c5_s3.txt:2: top line "(Also Navarre.)" belongs to previous entry, not transcribed
+jan1910v167p1_0333_R_c4_s1.txt:3: validator: empty firm name; kept as read again by Opus: F||||||See Moline
+jan1910v167p1_0334_L_c3_s2.txt:25: validator: capital/credit pair not allowed by this edition's key; kept as read again by Opus: F|T|Tarlton J. M|Confec|K|3|
+jan1910v167p1_0334_L_c5_s1.txt:14: validator: 7 fields instead of 6; Opus re-read gave no matching line: F|‖|Pratt Mill & Elevator Co|||C+|1|Branch of Pratt.
+jan1910v167p1_0334_R_c4_s1.txt:2: top line "(Branch of Omaha, Neb.)" is a note for an entry above the crop
+jan1910v167p1_0335_R_c4_s1.txt:2: top line "(Also Medicine Lodge.)" is a note belonging to a firm above the crop
+jan1910v167p1_0336_R_c3_s3.txt:25: validator: field shift: a rating code in the notes field; kept as read again by Opus: F|■|Hutchinson Implement Co. (not inc)||||3
+jan1910v167p1_0337_L_c2_s2.txt:2: top: "(See Cimarron)" cross-reference fragment, town above unreadable
+jan1910v167p1_0338_L_c1_s2.txt:2: top line "(See Wichita.)" is the tail of the previous entry
+jan1910v167p1_0338_L_c2_s1.txt:5: validator: field shift: a rating code in the trade field; Opus re-read gave no matching line: F||Kickapoo Telephone Co|M||4|
+jan1910v167p1_0338_L_c4_s1.txt:2: top line "(See Edna.)" belongs to previous entry
+jan1910v167p1_0338_R_c2_s1.txt:21: validator: capital/credit pair not allowed by this edition's key; kept as read again by Opus: F|⊐|Henninger & Son|Furniture|G|2½|
+jan1910v167p1_0338_R_c5_s1.txt:9: LAWTON heading shows "Population 7—Banking Town Columbus" below the R. D. line; population not captured in T line
+jan1910v167p1_0339_L_c2_s3.txt:2: top line "Wills Bros. H'ware & Pianos H 3½" cut off at top edge, not transcribed
+jan1910v167p1_0339_L_c3_s2.txt:9: validator: field shift: a rating code in the notes field; kept as read again by Opus: F|═|Ketcheson Printing Co||||4
+jan1910v167p1_0341_R_c1_s2.txt:2: top partial line "(See Lawrence.)" cut off
+jan1910v167p1_0343_R_c3_s2.txt:3: validator: capital/credit pair not allowed by this edition's key; kept as read again by Opus: F|*|Martin & Smith|G. S|L|3|(d)
+jan1910v167p1_0343_R_c5_s1.txt:2: top line "(Also Oneida and Hiawatha.)" is a note from a previous entry, not transcribed
+jan1910v167p1_0344_L_c4_s1.txt:5: validator: 7 fields instead of 6; kept as read again by Opus: F|¬|Hill-Engstrom Lumber Co.|||||See Wichita.
+jan1910v167p1_0344_L_c5_s2.txt:29: Brandt note: Also Fall River.
+jan1910v167p1_0345_L_c5_s2.txt:49: bank list from here
+jan1910v167p1_0346_L_c1_s2.txt:2: top line "(Also Winfield)" partial note, belongs to previous entry

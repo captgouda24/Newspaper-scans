@@ -1,0 +1,222 @@
+files: 419  rows: 10265  (overlap duplicates removed: 398)  towns: 515
+rated (capital code): 9177  credit-only: 534  unrated: 554
+HARD ERRORS (10):
+jan1909v163p1_0323_L_c5_s1.txt:1: town check: 5 columns of this page continue ATCHISON at segment 1, but this crop continues BAXTER SPRINGS; check for a full-width city heading above it
+jan1909v163p1_0325_L_c2_s2.txt:1: town check: 4 columns of this page continue COFFEYVILLE at segment 2, but this crop continues CLIMAX; check for a full-width city heading above it
+jan1909v163p1_0331_R_c1_s2.txt:1: town check: 5 columns of this page continue LEAVENWORTH at segment 2, but this crop continues LAWRENCE; check for a full-width city heading above it
+jan1909v163p1_0331_R_c5_s2.txt:1: town check: 5 columns of this page continue LEAVENWORTH at segment 2, but this crop continues LAWSON; check for a full-width city heading above it
+jan1909v163p1_0325_L_c3_s2.txt:2: empty firm name
+jan1909v163p1_0325_L_c3_s2.txt:29: line does not start with T|, F|, S| or X|
+jan1909v163p1_0326_L_c4_s1.txt:2: empty firm name
+jan1909v163p1_0334_R_c5_s2.txt:2: credit_not_allowed_for_capital: Ryan J. J. | D 4
+jan1909v163p1_0339_L_c1_s1.txt:14: credit_only_not_valid: Acme Painting & Paperhanging Co. (not inc ) |  M
+jan1909v163p1_0339_L_c1_s1.txt:16: credit_only_not_valid: Aetna Milling & Elevator Co., The |  C+
+segments with <20 rows (check they are really short, e.g. page end) (165):
+(322, 'L', 2, 1): 13 rows
+(322, 'L', 2, 2): 5 rows
+(322, 'L', 2, 4): 5 rows
+(322, 'L', 3, 1): 5 rows
+(322, 'L', 5, 2): 5 rows
+(322, 'L', 5, 3): 5 rows
+(322, 'L', 5, 4): 1 rows
+(322, 'R', 1, 1): 6 rows
+(322, 'R', 3, 1): 1 rows
+(323, 'L', 1, 2): 19 rows
+(323, 'L', 1, 3): 4 rows
+(323, 'L', 2, 2): 12 rows
+(323, 'L', 4, 1): 17 rows
+(323, 'L', 5, 2): 15 rows
+(323, 'R', 1, 2): 9 rows
+(323, 'R', 2, 1): 12 rows
+(323, 'R', 2, 3): 19 rows
+(323, 'R', 3, 1): 7 rows
+(323, 'R', 3, 2): 3 rows
+(323, 'R', 3, 3): 10 rows
+(323, 'R', 3, 4): 2 rows
+(323, 'R', 4, 1): 6 rows
+(323, 'R', 4, 2): 5 rows
+(323, 'R', 5, 1): 3 rows
+(323, 'R', 5, 2): 3 rows
+(323, 'R', 5, 3): 7 rows
+(323, 'R', 5, 4): 15 rows
+(324, 'L', 1, 1): 4 rows
+(324, 'L', 1, 2): 2 rows
+(324, 'L', 3, 2): 1 rows
+(324, 'L', 3, 3): 1 rows
+(324, 'L', 5, 1): 2 rows
+(324, 'R', 1, 1): 14 rows
+(324, 'R', 1, 2): 5 rows
+(325, 'L', 1, 1): 4 rows
+(325, 'L', 2, 2): 5 rows
+(325, 'L', 3, 1): 1 rows
+(325, 'R', 2, 1): 17 rows
+(325, 'R', 4, 1): 8 rows
+(325, 'R', 5, 3): 19 rows
+(326, 'L', 1, 1): 3 rows
+(326, 'L', 2, 3): 10 rows
+(326, 'L', 2, 4): 13 rows
+(326, 'L', 3, 3): 10 rows
+(326, 'L', 4, 1): 2 rows
+(326, 'L', 4, 2): 10 rows
+(326, 'R', 3, 3): 14 rows
+(326, 'R', 3, 5): 10 rows
+(327, 'L', 2, 2): 6 rows
+(327, 'L', 2, 3): 12 rows
+(327, 'L', 2, 4): 4 rows
+(327, 'L', 2, 5): 2 rows
+(327, 'R', 5, 2): 15 rows
+(327, 'R', 5, 3): 7 rows
+(328, 'L', 1, 1): 13 rows
+(328, 'L', 2, 1): 3 rows
+(328, 'L', 2, 2): 17 rows
+(328, 'L', 4, 1): 3 rows
+(328, 'L', 4, 3): 5 rows
+(328, 'L', 5, 1): 9 rows
+(328, 'L', 5, 3): 3 rows
+(328, 'L', 5, 4): 2 rows
+(328, 'L', 5, 5): 3 rows
+(328, 'R', 1, 3): 5 rows
+(328, 'R', 3, 3): 11 rows
+(328, 'R', 4, 2): 1 rows
+(328, 'R', 4, 3): 5 rows
+(329, 'L', 1, 1): 19 rows
+(329, 'L', 3, 1): 17 rows
+(329, 'L', 5, 1): 17 rows
+(329, 'R', 2, 3): 17 rows
+(329, 'R', 5, 4): 2 rows
+(330, 'L', 2, 1): 6 rows
+(330, 'L', 2, 2): 2 rows
+(331, 'L', 1, 1): 15 rows
+(331, 'L', 1, 2): 8 rows
+(331, 'L', 1, 3): 3 rows
+(331, 'L', 1, 4): 16 rows
+(331, 'L', 3, 2): 9 rows
+(331, 'L', 5, 1): 15 rows
+(332, 'L', 1, 3): 17 rows
+(332, 'L', 2, 1): 12 rows
+(332, 'L', 5, 1): 15 rows
+(332, 'R', 1, 1): 6 rows
+(332, 'R', 4, 1): 12 rows
+(332, 'R', 5, 1): 17 rows
+(333, 'L', 1, 1): 2 rows
+(333, 'L', 3, 3): 4 rows
+(333, 'L', 3, 4): 3 rows
+(333, 'L', 4, 1): 19 rows
+(333, 'L', 4, 2): 3 rows
+(333, 'L', 4, 3): 11 rows
+(333, 'L', 4, 4): 2 rows
+(333, 'R', 1, 1): 6 rows
+(333, 'R', 1, 2): 8 rows
+(333, 'R', 3, 1): 3 rows
+(333, 'R', 5, 2): 6 rows
+(333, 'R', 5, 3): 13 rows
+(333, 'R', 5, 4): 4 rows
+(334, 'L', 3, 1): 10 rows
+(334, 'L', 4, 1): 2 rows
+(334, 'L', 4, 2): 3 rows
+(334, 'R', 4, 3): 6 rows
+(334, 'R', 5, 1): 13 rows
+(334, 'R', 5, 2): 4 rows
+(335, 'L', 2, 4): 8 rows
+(335, 'L', 3, 2): 18 rows
+(335, 'L', 3, 3): 4 rows
+(335, 'L', 3, 4): 13 rows
+(335, 'L', 4, 3): 16 rows
+(335, 'R', 2, 3): 3 rows
+(335, 'R', 3, 1): 15 rows
+(335, 'R', 3, 2): 4 rows
+(335, 'R', 3, 3): 6 rows
+(335, 'R', 3, 4): 16 rows
+(335, 'R', 5, 1): 10 rows
+(335, 'R', 5, 2): 6 rows
+(335, 'R', 5, 3): 2 rows
+(336, 'L', 1, 2): 17 rows
+(336, 'L', 2, 3): 4 rows
+(336, 'L', 3, 1): 8 rows
+(336, 'L', 3, 3): 16 rows
+(336, 'L', 3, 4): 13 rows
+(336, 'L', 4, 1): 9 rows
+(336, 'L', 4, 2): 2 rows
+(336, 'L', 5, 2): 9 rows
+(336, 'R', 1, 2): 5 rows
+(336, 'R', 4, 2): 2 rows
+(336, 'R', 4, 3): 6 rows
+(336, 'R', 5, 2): 3 rows
+(337, 'L', 1, 2): 14 rows
+(337, 'L', 1, 3): 14 rows
+(337, 'L', 1, 4): 6 rows
+(337, 'L', 2, 1): 13 rows
+(337, 'L', 2, 2): 12 rows
+(337, 'L', 4, 1): 2 rows
+(337, 'L', 5, 1): 4 rows
+(337, 'R', 1, 1): 9 rows
+(337, 'R', 1, 2): 1 rows
+(337, 'R', 1, 3): 9 rows
+(337, 'R', 2, 1): 7 rows
+(337, 'R', 3, 1): 15 rows
+(337, 'R', 4, 1): 3 rows
+(338, 'L', 4, 1): 2 rows
+(338, 'R', 1, 1): 17 rows
+(338, 'R', 1, 2): 3 rows
+(338, 'R', 1, 5): 5 rows
+(338, 'R', 2, 2): 6 rows
+(338, 'R', 2, 4): 10 rows
+(338, 'R', 2, 5): 3 rows
+(338, 'R', 2, 6): 13 rows
+(338, 'R', 3, 2): 2 rows
+(338, 'R', 3, 3): 6 rows
+(338, 'R', 3, 4): 2 rows
+(338, 'R', 5, 2): 2 rows
+(339, 'L', 3, 1): 4 rows
+(339, 'L', 5, 2): 1 rows
+(340, 'L', 1, 1): 5 rows
+(340, 'L', 1, 2): 4 rows
+(340, 'L', 1, 3): 6 rows
+(340, 'L', 4, 1): 5 rows
+(340, 'L', 4, 2): 2 rows
+(340, 'L', 4, 3): 3 rows
+(340, 'L', 5, 1): 12 rows
+(340, 'L', 5, 2): 10 rows
+X problem notes (42):
+jan1909v163p1_0322_R_c5_s1.txt:27: R. G. DUN & CO.'S OFFICE, 120 North Fifth St. (printed box between rules)
+jan1909v163p1_0324_R_c2_s1.txt:2: top line "(See Ridge.)" is a cross-reference note, no firm
+jan1909v163p1_0325_L_c3_s2.txt:3: validator: empty firm name; kept as read again by Opus: F|||& Fuel.|F|2½|
+jan1909v163p1_0326_L_c4_s1.txt:3: validator: empty firm name; Opus re-read gave no matching line: F||||||Branch of Arkansas City
+jan1909v163p1_0326_R_c3_s5.txt:2: top line "(Branch of Topeka.)" belongs to an entry cut off above
+jan1909v163p1_0326_R_c5_s1.txt:2: top line "(Branch of Omaha, Neb.)" belongs to an entry cut off above
+jan1909v163p1_0328_L_c2_s1.txt:2: top line "(Also Cambridge.)" partially cut off
+jan1909v163p1_0328_R_c5_s3.txt:58: Symbol "/" (cigar mark) used for cigar-trade entries; not in the allowed list. Other margin marks mapped to nearest allowed symbol (⊐ for furniture, ‖ for grain/coal/bakery/ice).
+jan1909v163p1_0328_R_c5_s3.txt:59: c2_s1 first line Woodward R. M. & Son is cut at top edge; symbol and trade partly read.
+jan1909v163p1_0328_R_c5_s3.txt:60: c4_s2 Steinmitz symbol read as T, partly cut at top edge.
+jan1909v163p1_0330_L_c2_s2.txt:2: top fragment "(See Lacygne.)" belongs to the entry above, partially cut
+jan1909v163p1_0332_L_c1_s3.txt:4: population 408 printed
+jan1909v163p1_0332_L_c3_s1.txt:6: population 200 printed
+jan1909v163p1_0333_R_c5_s2.txt:2: top line partial: "Wallace W. H. ... Implts." cut off, not transcribed
+jan1909v163p1_0334_R_c5_s2.txt:3: validator: capital/credit pair not allowed by this edition's key; kept as read again by Opus: F|■|Ryan J. J.|Hardware|D|4|
+jan1909v163p1_0335_L_c5_s1.txt:36: validator: field shift: a rating code in the notes field; kept as read again by Opus: F|‖|Bannister Nevius Coal Co.||||3
+jan1909v163p1_0335_R_c5_s2.txt:2: top line "Feed. J 3" has firm name cut off above the crop
+jan1909v163p1_0336_L_c2_s3.txt:8: first line at top is cut off; firm name not visible
+jan1909v163p1_0336_L_c5_s2.txt:2: top line cut off: (Also Oneida and Hiawatha.)
+jan1909v163p1_0337_L_c5_s1.txt:7: first line of c5_s1: firm name cut off at left, only "Furniture & Drugs. 4" visible
+jan1909v163p1_0339_L_c1_s1.txt:15: validator: credit code not in the allowed list; kept as read again by Opus: F|X|Acme Painting & Paperhanging Co. (not inc )|Painting & Paperhanging||M|
+jan1909v163p1_0339_L_c1_s1.txt:17: validator: 7 fields instead of 6; kept as read again by Opus: F|‖|Aetna Milling & Elevator Co., The|||C+|1|Also Branches
+jan1909v163p1_0339_L_c5_s2.txt:3: R. G. Dun & Co.'s Office notice, Sedgwick Block, cor. First and Market Sts. (not a firm listing)
+jan1909v163p1_0340_L_c1_s2.txt:2: top line "(Also Branches.)" partial, belongs to previous entry
+jan1909v163p1_0340_R_c1_s1.txt:2: bank list from here
+jan1909v163p1_0340_R_c1_s2.txt:2: bank list from here
+jan1909v163p1_0340_R_c1_s3.txt:2: bank list from here
+jan1909v163p1_0340_R_c1_s4.txt:2: bank list from here
+jan1909v163p1_0340_R_c1_s5.txt:2: bank list from here
+jan1909v163p1_0340_R_c2_s1.txt:2: bank list from here
+jan1909v163p1_0340_R_c2_s2.txt:2: bank list from here
+jan1909v163p1_0340_R_c2_s3.txt:2: bank list from here
+jan1909v163p1_0340_R_c3_s1.txt:2: bank list from here
+jan1909v163p1_0340_R_c3_s2.txt:2: bank list from here
+jan1909v163p1_0340_R_c3_s3.txt:2: bank list from here
+jan1909v163p1_0340_R_c4_s1.txt:2: bank list from here
+jan1909v163p1_0340_R_c4_s2.txt:2: bank list from here
+jan1909v163p1_0340_R_c4_s3.txt:2: bank list from here
+jan1909v163p1_0340_R_c4_s4.txt:2: bank list from here
+jan1909v163p1_0340_R_c5_s1.txt:2: bank list from here
+jan1909v163p1_0340_R_c5_s2.txt:2: bank list from here
+jan1909v163p1_0340_R_c5_s3.txt:2: bank list from here
