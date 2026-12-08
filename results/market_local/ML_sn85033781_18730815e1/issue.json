@@ -1,0 +1,160 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85033781_18730815e1",
+ "pages_checked": [
+  5,
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.5,
+    0.21,
+    0.64,
+    0.51
+   ],
+   "distant": true,
+   "heading": "COMMERCIAL. DETROIT MARKET.",
+   "market_place": "Detroit",
+   "date_text": "Detroit, Aug. 13, 1873.",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.5,
+    0.5,
+    0.64,
+    0.63
+   ],
+   "distant": true,
+   "heading": "NEW YORK MARKET.",
+   "market_place": "New York",
+   "date_text": "New York, Aug. 12, 1873.",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.35,
+    0.48,
+    0.49,
+    0.62
+   ],
+   "distant": true,
+   "heading": "The Markets. NEW YORK",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.35,
+    0.54,
+    0.49,
+    0.62
+   ],
+   "distant": true,
+   "heading": "CHICAGO.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.35,
+    0.62,
+    0.49,
+    0.66
+   ],
+   "distant": true,
+   "heading": "ST. LOUIS.",
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.35,
+    0.65,
+    0.49,
+    0.69
+   ],
+   "distant": true,
+   "heading": "CINCINNATI.",
+   "market_place": "Cincinnati",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.35,
+    0.68,
+    0.49,
+    0.71
+   ],
+   "distant": true,
+   "heading": "MILWAUKEE.",
+   "market_place": "Milwaukee",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.35,
+    0.71,
+    0.49,
+    0.73
+   ],
+   "distant": true,
+   "heading": "CLEVELAND.",
+   "market_place": "Cleveland",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.35,
+    0.73,
+    0.49,
+    0.75
+   ],
+   "distant": true,
+   "heading": "TOLEDO.",
+   "market_place": "Toledo",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "All markets are big-city reports (Detroit market letter on p5 treated as distant per rules; New York report on p5 continues below image edge, not fetched since distant). Page 7 \"The Markets\" table split into one distant report per city. Cleveland is not in the listed city examples but is a big city; marked distant."
+}

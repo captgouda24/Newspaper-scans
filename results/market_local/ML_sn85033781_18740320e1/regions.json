@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85033781_18740320e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "no OCR in the bulk file"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "no OCR in the bulk file"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5778,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_gaylord_ver02:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2012:batch_gaylord:CMU-2535:web:0402"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1845,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_gaylord_ver02:data:\\\\lustre01.iarchives.com\\lustre01\\root\\projects\\production\\newspaper\\UNL\\NDNP2\\Falls_City_Tribune\\071_F19t-0002\\ocr\\0501a"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6165,
+   "ocr_real_words": 0.765,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.715,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_gaylord_ver02:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:UNL:NDNP2:Falls_City_Tribune:071_F19t-0002:ocr:0502a"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5335,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_gaylord_ver02:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_chelsea:CMU-0010:ocr:00917"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033781_18740320_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.639,
+    0.401,
+    0.801,
+    0.712
+   ],
+   "ocr_hint": "tbe ice on the hikes melt aud the \" grain mix mixing\" -\nwill take place. White extra cloeed at 1 60, ant\nNo. 1 white at 1 53, or 2j(a3c lower than a\nweek ago. C",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1,
+  2
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   5
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

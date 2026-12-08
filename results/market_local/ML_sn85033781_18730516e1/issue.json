@@ -1,0 +1,80 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85033781_18730516e1",
+ "pages_checked": [
+  5,
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.21,
+    0.62,
+    0.35,
+    0.8
+   ],
+   "distant": true,
+   "heading": null,
+   "market_place": "New York",
+   "date_text": "May 1[5], 1873",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.21,
+    0.79,
+    0.35,
+    0.89
+   ],
+   "distant": true,
+   "heading": "DETROIT MARKET.",
+   "market_place": "Detroit",
+   "date_text": "May 14, 1873",
+   "source_text": null,
+   "note": "continues at top of next column (0.35 0.05 0.49 0.27)",
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.38,
+    0.36,
+    0.51,
+    0.42
+   ],
+   "distant": true,
+   "heading": "The Markets. NEW YORK",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.38,
+    0.42,
+    0.51,
+    0.5
+   ],
+   "distant": true,
+   "heading": "CHICAGO.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  }
+ ],
+ "screen": {
+  "regions": 4,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 5 New York report heading is cut off above the zoom. Page 7 \"The Markets.\" list continues below the zoom (cut off at Chicago dairy line); not fetched since it appears to be a distant-city boilerplate list, so any further section (possibly local) was not checked. No local market report seen."
+}
