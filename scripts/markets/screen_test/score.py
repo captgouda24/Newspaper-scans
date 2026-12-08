@@ -51,8 +51,10 @@ for idir in a.issues:
         if os.path.exists(os.path.join(d, "tess.json")):
             T = json.load(open(os.path.join(d, "tess.json")))
             row.update(tess_any=T["flag"])
-        for tag, m in low.items():
-            v = m.get(s, "none")
+        for tag, m in low.items():      # a page the reader never recorded is not scored for that reader
+            if s not in m:
+                continue
+            v = m[s]
             row[f"lowres_{tag}_local"] = v in ("local", "both"); row[f"lowres_{tag}_any"] = v != "none"
         rows.append(row)
 
