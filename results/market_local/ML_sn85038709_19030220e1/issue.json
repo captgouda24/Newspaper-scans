@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85038709_19030220e1",
+ "pages_checked": [6],
+ "reports": [
+  {"page_seq": 6, "bbox": [0.66, 0.03, 0.78, 0.18], "distant": true, "heading": "THE MARKETS.", "market_place": "New York, Chicago", "date_text": "Feb.", "source_text": null, "note": "Bottom of report runs past the zoom; bbox bottom estimated.", "rows": []}
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 5 region (0.477 0.329 0.636 0.499) could not be fetched: IIIF HTTP 404 (regions.json iiif_base for page 5 points to a different paper, sn86061215 1914). Its OCR hint is local news ('Produce Co., his duties to commence March 1st', a trip to Chicago), probably not a market report, but unverified. iiif_base values for several pages in regions.json look mismatched to this issue."
+}
