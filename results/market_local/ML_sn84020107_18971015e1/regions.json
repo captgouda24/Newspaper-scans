@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn84020107_18971015e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6383,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6637,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4979,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3706,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18971015_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.431,
+    0.596,
+    0.577,
+    0.985
+   ],
+   "ocr_hint": "higher. Closing prices:\nWheat\u2014Dec., flQH@90%c; May, 88%c.\nCohn\u2014Dec., 26%c; May, 90%c.\nOats\u2014Dec., 18%c; May, 20%c.\nPork\u2014Dec., 17.75; Jan., $8.70.\nLARD-Dec., $4.2",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   4,
+   6
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00669,
+  "audit": true
+ }
+}
