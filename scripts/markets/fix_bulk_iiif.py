@@ -82,7 +82,7 @@ def manifest(batch):
         for algo in ("md5", "sha1", "sha256", "sha512"):
             f = f"manifest-{algo}.txt"
             txt = _get_text(TILE.format(aw=aw, b=batch, f=f)) or _get_text(CA.format(b=batch, f=f))
-            if txt and "data/" in txt:
+            if txt and ".jp2" in txt:      # some batches' md5 manifest lists only the METS files
                 CACHE.mkdir(parents=True, exist_ok=True)
                 with gzip.open(cf, "wt") as g:
                     g.write(algo + "\n" + txt)
