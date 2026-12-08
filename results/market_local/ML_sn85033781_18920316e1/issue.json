@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85033781_18920316e1",
+ "pages_checked": [8],
+ "reports": [],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Zoom fetch for page 8 failed (IIIF HTTP 404; iiif_base appears to belong to a different paper, sn86061216). Judged from OCR hint: the flagged region is a public sale bill (work horses, milch cows, sheep, corn, hay), not a market report. Page iiif_base mismatches (pages 2,5,6 point to an SHSM batch) suggest the issue's page metadata is wrong; worth rechecking."
+}
