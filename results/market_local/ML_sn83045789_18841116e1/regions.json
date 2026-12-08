@@ -1,0 +1,143 @@
+{
+ "issue": "ML_sn83045789_18841116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 1885,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_douglas:CMU-0022:ocr:00096"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1892,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_douglas:CMU-0022:ocr:00098"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9204,
+   "ocr_real_words": 0.682,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.648,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_douglas:CMU-0022:ocr:00100"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3271,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.898,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_douglas:CMU-0022:ocr:00102"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045789_18841116_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.175,
+    0.483,
+    0.221,
+    0.566
+   ],
+   "ocr_hint": "MARKETS-",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83045789_18841116_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.65,
+    0.69,
+    0.769,
+    0.8
+   ],
+   "ocr_hint": "Oats Market lower: B'.'Scasb and Notc-d-Iwrp.'.gJ-X\near; K 7.\nKsM.nr I a Tlonr. 5.08C barrel j wheat, M,04)\nbasasls; com, Jl.ose busksl; oeu, IS.osn\nbushels; ry",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83045789_18841116_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.761,
+    0.387,
+    0.963,
+    0.48
+   ],
+   "ocr_hint": "Newmarkets, Ac . In all size.\nN. B. A deposit of one or five dollars will secure any garment, and the\nbalance can bo paid to suit the customer. Call on us.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.652,
+     0.413,
+     0.975,
+     0.556
+    ],
+    "ocr_hint": "MARKETS BY TELEGRAPH.\nNew York Money Market.\nXbw You;. November 15. law. REDUCTION IN FACT ALL CLOAKS SOLD AT ANY\nMont Kaajr at 101 f cent., elotlnf at\nPum Itza",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
