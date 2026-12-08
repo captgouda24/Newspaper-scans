@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn84020107_19191015e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2791,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3294,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2748,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2722,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19191015_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.673,
+    0.68,
+    0.842,
+    0.785
+   ],
+   "ocr_hint": "falfa hay, $1.00 a bale; wild hay,\n90 cents a bale; barley and alfalfa\nmixed, 50 cents a bale; rye hay 50\ncents a bale, and blue grass hay 65",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.824,
+     0.124,
+     0.993,
+     0.292
+    ],
+    "ocr_hint": "South Omaha, Oct. 15.\u2014Cattle 15.\u2014CattleReceipts --\nReceipts 15.\u2014CattleReceipts 8,500; market steady to\nstrong; steers 10.00@18.00; cows d\nheifers 4.75@10.20; St",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00548,
+  "audit": false
+ }
+}
