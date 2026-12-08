@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn84020107_18941117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0312"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0313"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0314"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0315"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18941117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.172,
+    0.303,
+    0.315,
+    0.399
+   ],
+   "ocr_hint": "with higher quotations for butter, eggs\nand hides. Wheat, 17{c higher; sugar,\n8-lsc; oats. ?$c; lard, l-5c; pork, 25c,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18941117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.174,
+    0.034,
+    0.32,
+    0.199
+   ],
+   "ocr_hint": "HIGHEB QUOTATIONS IN PBIOES.\nManufacturers and Jobbers Report Largor |\nTolu we of Business and This Tendency Is\nCorroborated by Bank Clearings\u2014Deel- \u2022\nsion to I",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18941117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.558,
+    0.601,
+    0.702,
+    0.927
+   ],
+   "ocr_hint": "OATS\u2014November. SB%o; December. 20H*c;\nMay. 3#*e.\nPORK\u2014November. 112.35; January, $12.30;\nLARD\u2014January, $7.15; May. $7.3#*.\nBIBcl\u2014November. $6.17)*: May. $0.37)*",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.431,
+     0.005,
+     0.575,
+     0.138
+    ],
+    "ocr_hint": "Chicago. Nov. 17\u2014Hogs. 28,000. Left\nover, 25,000. Good live cents higher.\nLight weak. Cattle 4,000 steady.\nSheep 1,000 firm.\nChicago, Nov. 17.\u2014Closing, 81$.\nCor",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

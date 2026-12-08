@@ -1,0 +1,72 @@
+{
+ "issue": "ML_sn84020107_18950516e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0112"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0113"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0114"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0115"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18950516_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.433,
+    0.668,
+    0.577,
+    0.759
+   ],
+   "ocr_hint": "68i; corn SI*; oats 28|; pork 12.17; lard\n8.67; ribs 6.15.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18950516_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.685,
+    0.561,
+    0.833,
+    0.907
+   ],
+   "ocr_hint": "\u2022old at about yestord ty\u2019s prices, but heavy and\ncommon cattle were slow of sale and about lUc\nlower. Cattle weighing 870 to 155J lbs. sold at\n$4 0X0.0.0), a fe",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
