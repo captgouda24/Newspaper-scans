@@ -411,18 +411,39 @@ USUAL_MIN = 3       # a paper's usual pages are known once this many of its issu
 USUAL_AUDIT = 10    # 1 issue in 10 still keeps every page's regions, to measure what the page filter misses
 
 
+BULK_TIMEOUT = float(os.environ.get("MARKET_BULK_TIMEOUT", "60"))   # seconds to wait for one batch's download
+_BULK_LOCKS = {}    # batch -> lock: threads wait only for their own batch's download, never for another batch's
+
+
+def _bulk_download(batch):
+    """{issue id: record} for one batch, or None. Runs in a daemon thread so a hung download (a blocked CDN host)
+    costs BULK_TIMEOUT seconds once, then the batch is marked missing for BULK_RETRY and pre() falls back to live OCR."""
+    box = {}
+
+    def get():
+        try:
+            from huggingface_hub import hf_hub_download
+            f = hf_hub_download(BULK_REPO, f"market_local/bulk_regions/{batch}.jsonl.gz", repo_type="dataset")
+            import gzip
+            box["recs"] = {j["issue"]: j for j in map(json.loads, gzip.open(f, "rt", encoding="utf-8"))}
+        except Exception as e:
+            box["err"] = e
+    t = __import__("threading").Thread(target=get, daemon=True)
+    t.start(); t.join(BULK_TIMEOUT)
+    if t.is_alive():
+        print(f"bulk OCR for {batch}: no download after {BULK_TIMEOUT:.0f} s (blocked host?); using live OCR for "
+              f"{BULK_RETRY // 60} min", file=sys.stderr)
+    return box.get("recs")
+
+
 def bulk_record(tid, batch):
     """The issue's pre-located regions from the bulk OCR run (scripts/markets/bulk_prelocate.py), or None."""
-    with _BULK_LOCK:    # pre() runs in threads: one download per batch, and no thread sees a half-loaded batch
+    with _BULK_LOCK:
+        lock = _BULK_LOCKS.setdefault(batch, __import__("threading").Lock())
+    with lock:          # one download per batch, and no thread sees a half-loaded batch
         at, recs = _BULK.get(batch, (0, None))
         if recs is None and time.time() - at > BULK_RETRY:
-            try:
-                from huggingface_hub import hf_hub_download
-                f = hf_hub_download(BULK_REPO, f"market_local/bulk_regions/{batch}.jsonl.gz", repo_type="dataset")
-                import gzip
-                recs = {j["issue"]: j for j in map(json.loads, gzip.open(f, "rt", encoding="utf-8"))}
-            except Exception:
-                recs = None
+            recs = _bulk_download(batch)
             _BULK[batch] = (time.time(), recs)
     return (recs or {}).get(tid)
 
