@@ -1,0 +1,49 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_2010270500_19211110e1",
+ "pages_checked": [
+  2,
+  3,
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.47,
+    0.08,
+    0.63,
+    0.77
+   ],
+   "distant": true,
+   "heading": "MARKET REVIEW",
+   "market_place": "Omaha",
+   "date_text": "past week",
+   "source_text": "Compiled by the Nebraska State Bureau",
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.36,
+    0.23,
+    0.52,
+    0.62
+   ],
+   "distant": true,
+   "heading": "U. S. MARKET REPORT",
+   "market_place": "Chicago",
+   "date_text": "Washington, Nov. 5",
+   "source_text": "Marketgram of U. S. Bureau of Markets and Crop Reports",
+   "note": null,
+   "rows": []
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 3 Market Review is a Nebraska State Bureau weekly summary of Omaha markets; its \"local prices\" for eggs, poultry and butter mean Omaha, so it's marked distant. Page 6 national report is cut off at the bottom of the image, so its bbox bottom is estimated. Page 2 is a forest-service livestock-mortality article, not a market report."
+}
