@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn95073194_18941219e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7913,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:University_of_North_Carolina:UNC_NDNP_2012:batch_haw:HeGL_18820608-18881220:ocr:0230"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4408,
+   "ocr_real_words": 0.774,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:KHS:NDNP_2009:batch_earhart:LWT_18700707-18741231:ocr:0261"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2103,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19090610-19120523:ocr:0062"
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18941219_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.614,
+    0.392,
+    0.734,
+    0.532
+   ],
+   "ocr_hint": "COLUMBUS MARKETS.\n5?Oiiriiiiotationof thoinarkettareobtaiued\nOUUN.KTC.\n1UOPUCK.\nLIVESTOCK.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18941219_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.69,
+    0.177,
+    0.891,
+    0.327
+   ],
+   "ocr_hint": "Newmarkets, and Muffs Linen Handkerchiefs,\nto match.\nCLOTHING ! Comforts,\nDo you know that we carry one of the Hats,\nlargest stocks of\nMen's, Youtlis and Childr",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18941219_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.821,
+    0.703,
+    0.952,
+    0.857
+   ],
+   "ocr_hint": "Quotations from \"Dean Swift.\"\nPhysics pages )G to Go.\nChurch History, Section 53-5-1. Chap Chapters -\nters Chapters iv to viii.\nCurrent events.\nDuett, Mrs. Wm. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

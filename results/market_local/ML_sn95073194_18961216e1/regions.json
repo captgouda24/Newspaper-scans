@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn95073194_18961216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5202,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:University_of_North_Carolina:UNC_NDNP_2012:batch_haw:ClCAU_18840313-18911231:ocr:0189"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3383,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:KHS:NDNP_2009:batch_earhart:LWT_18700707-18741231:ocr:0530"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 1832,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19090610-19120523:ocr:0994"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11359,
+   "ocr_real_words": 0.726,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.68,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19090610-19120523:ocr:0997"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18961216_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.822,
+    0.491,
+    0.949,
+    0.615
+   ],
+   "ocr_hint": "JSHigliest market prices paid for\nHides and Tallow.\nTHIRTEENTH ST.,\nCOLUMBUS, - - NEBRASKA\nUNDERTAKING!",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18961216_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.825,
+    0.621,
+    0.951,
+    0.782
+   ],
+   "ocr_hint": "Potatoes 25\nFathogs 20ASO9\nFat cows $2 0062 50\nFataheep BlSOigZOO\nFat steers is 23jS SO COLUMBUS MARKETS.\nEVOarqnotatioBsof the marketsareobtained\nTuesday after",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
