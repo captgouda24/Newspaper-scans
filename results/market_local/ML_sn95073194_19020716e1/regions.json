@@ -1,0 +1,97 @@
+{
+ "issue": "ML_sn95073194_19020716e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8689,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:KHS:NDNP_2009:batch_earhart:TCC_18850312-18861028:ocr:0449"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3868,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:KHS:NDNP_2009:batch_earhart:WKW_18850321-18861030:ocr:0586"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_19020716_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.167,
+    0.305,
+    0.294,
+    0.476
+   ],
+   "ocr_hint": "ducting producta fed to live stock, $1,026.\nThe number of farms operated by own own-era -\nby share tenants, 334211.\nthe state was 51244; of other neat cattle\n2,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_19020716_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.608,
+    0.396,
+    0.734,
+    0.54
+   ],
+   "ocr_hint": "Wheat, old 600\nWheat spring SO\nCorn, shelled-V bushel.. 500\nOats, t? bushel- 37\nBye V bushel 40\nHogs ?cwt 7000 725\nFatBteers-ycwt 2 500 4 00\nFatcows-3? cwt 3 00",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00375,
+  "audit": false
+ }
+}
