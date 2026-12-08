@@ -136,8 +136,42 @@ GOOD_IIIF = re.compile(r"service:ndnp:[a-z]+:batch_[a-z0-9_]+:data:[a-z0-9]+:[0-
 
 
 def q(*args, timeout=600):
-    return subprocess.run([sys.executable, str(ROOT / "scripts/queue.py"), *args], cwd=ROOT, capture_output=True,
-                          text=True, encoding="utf-8", errors="replace", timeout=timeout)
+    """Run a queue command. A command that hangs (a busy queue branch) comes back as a failure with returncode 124
+    instead of raising, so the caller retries it as it would any failed queue command."""
+    try:
+        return subprocess.run([sys.executable, str(ROOT / "scripts/queue.py"), *args], cwd=ROOT, capture_output=True,
+                              text=True, encoding="utf-8", errors="replace", timeout=timeout)
+    except subprocess.TimeoutExpired as e:
+        out = e.stdout.decode("utf-8", "replace") if isinstance(e.stdout, bytes) else (e.stdout or "")
+        return subprocess.CompletedProcess(e.cmd, 124, out, f"queue.py {args[0]} timed out after {timeout} s")
+
+
+def submit_empties(who, d, new=()):
+    """Finish issues with nothing to read in one done-many commit: the new ones plus any whose done-many failed
+    before (kept in state["empties_pending"], still claimed, and retried here until the queue takes them).
+    Only issues the queue accepted count in empty_done. Returns the number still pending."""
+    with locked(d):
+        s = load(d)
+        pending = s.get("empties_pending", []) + list(new)
+        s["empties_pending"] = []
+        save(d, s)
+    if not pending:
+        return 0
+    f = d / "empties.json"
+    f.write_text(json.dumps(pending), encoding="utf-8")
+    r = q("done-many", "--who", who, "--file", str(f))
+    ok = r.returncode == 0
+    if not ok:
+        log(d, f"done-many failed for {len(pending)} empty issues; keeping them to retry: "
+               f"{r.stdout[-300:]}{r.stderr[-300:]}")
+    with locked(d):
+        s = load(d)
+        if ok:
+            s["empty_done"] = s.get("empty_done", 0) + len(pending)
+        else:
+            s["empties_pending"] = pending + s.get("empties_pending", [])
+        save(d, s)
+    return 0 if ok else len(pending)
 
 
 def release_many(who, items, notes, tries=6):
@@ -250,7 +284,7 @@ def cmd_run(a):
     s.update({"who": a.who, "budget": a.budget, "week_budget": a.week_budget, "deadline": a.deadline, "notes": a.notes, "started": now().isoformat(),
               "stopping": False, "width": s.get("width", START_WIDTH), "spent": s.get("spent", 0.0),
               "ready": s.get("ready", []), "handed": s.get("handed", {}), "finished": s.get("finished", []),
-              "empty_done": s.get("empty_done", 0), "flag_rate": s.get("flag_rate", 3.0),
+              "empty_done": s.get("empty_done", 0), "empties_pending": s.get("empties_pending", []), "flag_rate": s.get("flag_rate", 3.0),
               "reader_min": s.get("reader_min", READER_MIN), "pid": os.getpid()})
     (d / "STOP").unlink(missing_ok=True)
     if s["handed"]:   # a previous run was cut off (usage limit, crash) while these readers ran: read them again
@@ -314,6 +348,9 @@ def cmd_run(a):
                         s = load(d); s["unreleased"] = left; save(d, s)
                     time.sleep(60)
                     continue
+            if submit_empties(a.who, d):       # empty issues whose done-many failed: finish them before exiting
+                time.sleep(60)
+                continue
             if not s["handed"]:
                 log(d, "all readers finished: feeder done")
                 with locked(d):
@@ -326,6 +363,8 @@ def cmd_run(a):
             continue
         lookahead = max(4, 2 * s["width"])
         if len(s["ready"]) >= lookahead:
+            if s.get("empties_pending"):
+                submit_empties(a.who, d)
             time.sleep(10)
             continue
         got = fill(a.who, a.notes, d, pre_times)
@@ -571,15 +610,9 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
             else:
                 log(d, f"validate failed for empty {tid}; releasing")
                 q("release", "--who", who, "--id", tid, "--notes", "validate failed")
-    if empties:
-        f = d / "empties.json"
-        f.write_text(json.dumps(empties), encoding="utf-8")
-        r = q("done-many", "--who", who, "--file", str(f))
-        if r.returncode != 0:
-            log(d, f"done-many failed: {r.stdout[-300:]}{r.stderr[-300:]}")
+    submit_empties(who, d, empties)
     with locked(d):
         s = load(d)
-        s["empty_done"] += len(empties) if empties else 0
         s["screen_cost_usd"] = round(s.get("screen_cost_usd", 0.0) + scost, 4)
         flagged = len(tasks) - len(empties)
         per_issue = sum(pre_times) / max(len(pre_times), 1)
@@ -679,6 +712,7 @@ def cmd_solo(a):
              "started": now().isoformat(), "stopping": False, "done": False,
              "ready": (s or {}).get("ready", []) + list(((s or {}).get("handed") or {}).values()), "handed": {},
              "finished": (s or {}).get("finished", []), "empty_done": (s or {}).get("empty_done", 0),
+             "empties_pending": (s or {}).get("empties_pending", []),
              "flag_rate": 3.0, "reader_min": READER_MIN, "pace_note": "solo: one issue at a time"}
         save(d, s)
     (d / "STOP").unlink(missing_ok=True)
