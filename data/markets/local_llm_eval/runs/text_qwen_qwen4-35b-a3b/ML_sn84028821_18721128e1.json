@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.532 0.080 0.677 0.170\tL\tMILLERSBURG MARKET.\tMillersburg\tNov. 21, 1872.\t\tMillersburg taken as the paper's own town (local market); most prices lost in the OCR\n\t\tFlour\tRetail\t?\tper bbl\tu\t0\n\t\tWheat\tWhite\t?\tper bush\tu\t0\n\t\tWheat\tRed\t?\tper bush\tu\t0\n\t\tCorn\tNew\t35@?\tper bush\tu\t0\n\t\tRye\t\t?\t\tu\t0\n\t\tBarley\t\t?\t\tu\t0\n\t\tOats\t\t50\t\tu\t1\n\t\tClover seed\t\t5\tper bush\tu\t0\n\t\tTimothy seed\t\t?\t\tu\t0\n\t\tWhite flax seed\t\t?\t\tu\t0\n\t\tHay\t\t10.00\tper ton\tu\t0\n\t\tPared peaches\t\t15\t\tu\t1\n\t\tSalt\tRetail\t2.00\tper bbl\tu\t1\n\t\tOil\t\t?\tper lb\tu\t0\n\t\tWood\t\t3.00@4.00\tper cord\tu\t0\nR\t3\t0.532 0.169 0.677 0.197\tD\tCLEVELAND MONEY MARKET.\tCleveland\tNov. 27, 1872.\t\tClosing rates of gold, silver and government securities, not produce\nR\t3\t0.532 0.363 0.677 0.422\tD\tCLEVELAND MARKET.\tCleveland\tNov. 27, 1872.\t\t\nR\t3\t0.532 0.424 0.677 0.465\tD\tPITTSBURG MARKET.\tPittsburg\tNov. 27, 1872.\t\t\nR\t3\t0.532 0.467 0.677 0.500\tD\tNEW YORK MARKET.\tNew York\tNov. 27, 1872.\t\t\nN\tAll three regions are page 3; image 3 repeats the tail of the Cleveland money market and the heads of the Cleveland and Pittsburg markets, so those reports are recorded once.\nN\tMany Millersburg lines (potatoes, eggs, butter, cheese, lard, hams, tallow, shoulders, dried apples, dried peaches, rags, feathers, dressed hogs) print no readable price in the OCR and were omitted.\nN\tRemaining page text is store/medicine advertisements and a Missouri Pacific Railroad notice and 'Errors of Youth' ad — not market reports.",
+ "usage": {
+  "prompt_tokens": 3854,
+  "completion_tokens": 10195,
+  "total_tokens": 14049,
+  "cost": 0.003857664,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.003857664,
+   "upstream_inference_prompt_cost": 0.000187464,
+   "upstream_inference_completions_cost": 0.0036702
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9553,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 69.97,
+ "cost": 0.003857664,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028821_18721128e1",
+ "extra": {},
+ "input": "ocr_text"
+}

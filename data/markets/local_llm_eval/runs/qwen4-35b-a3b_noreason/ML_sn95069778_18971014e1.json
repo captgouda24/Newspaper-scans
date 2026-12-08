@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.13 0.19 0.80 0.86\tD\tMARKET QUOTATIONS\t\t\t\t\nN\tDistant hint on page 1 refers to the \"MARKET QUOTATIONS\" section, which lists only big-city markets (Chicago, Indianapolis, St. Louis, Cincinnati, Detroit, Toledo, Milwaukee, Buffalo, New York); no local market report is present.",
+ "usage": {
+  "prompt_tokens": 1631,
+  "completion_tokens": 91,
+  "total_tokens": 1722,
+  "cost": 0.00013062,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00013062,
+   "upstream_inference_prompt_cost": 9.786e-05,
+   "upstream_inference_completions_cost": 3.276e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 1.5,
+ "cost": 0.00013062,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn95069778_18971014e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t2\t0.755 0.54 0.867 0.692\tL\tOttumwa Markets.\tOttumwa\t\t\nR\t2\t0.755 0.65 0.867 0.81\tL\tOttumwa Produce Market.\tOttumwa\t\t\nR\t2\t0.755 0.261 0.867 0.322\tD\tChicago Market\tChicago\tDec. 24\tBy Telegraph.\nR\t2\t0.655 0.296 0.853 0.519\tD\tChicago Live Stock Market\tChicago\tDec. 24\tBy Telegraph.\nR\t2\t0.655 0.296 0.853 0.519\tD\tSt. Louis Market\tSt. Louis\tDec. 24\tBy Telegraph.\nR\t2\t0.655 0.296 0.853 0.519\tD\tLive Stock Market\tSt. Louis\tDec. 24\tBy Telegraph.\nR\t2\t0.655 0.296 0.853 0.519\tD\tNew York Market\tNew York\tDec. 24\tBy Telegraph.\nN\tImages 3 and 4 overlap; the Grocery Market table spans both. The Produce Market table continues into the Live Stock section at the bottom of image 4. Several prices in the Ottumwa tables are partially obscured by print damage or fold marks and are marked illegible.",
+ "usage": {
+  "prompt_tokens": 6025,
+  "completion_tokens": 378,
+  "total_tokens": 6403,
+  "cost": 0.00049758,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00049758,
+   "upstream_inference_prompt_cost": 0.0003615,
+   "upstream_inference_completions_cost": 0.00013608
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 2.4,
+ "cost": 0.00049758,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn92056106_18781225e1_R",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.65 0.74 0.825 0.81\tL\tABILENE MARKETS.\tAbilene\tOct. ?, 1897\t\t\n\t\tButter\tgood\t10@?\t\tu\t1\n\t\tEggs\t\t?\tper doz.\tu\t0\n\t\tSpring Chicken\t\t4?\t\tu\t1\n\t\tDuck and Geese\t\t4\t\tu\t1\n\t\tTurkeys\t\t?\tper lb live\tu\t0\n\t\tNew Potatoes\t\t?@?\tper bu\tu\t0\n\t\tFlour\t\t2.00@?\tper 100 lbs\tu\t1\n\t\tHens\t\t3.10@?\tper 100 lbs\tu\t0\n\t\tCow\t\t2?@3.00\tper 100 lbs\tu\t0\n\t\tSteers\t\t?@?\tper 100 lbs\tu\t0\n\t\tSheep on foot\t\t?@3.00\t\tu\t0\n\t\tNew wheat\tNo. 2\t?4\tper bu\tu\t0\n\t\tNew wheat\tNo. 2\t70\tper bu\tu\t1\n\t\tCorn\t\t80\t\tu\t1\n\t\tRye\t\t20@?\t\tu\t0\n\t\tOats\t\t15\t\tu\t1\nR\t2\t0.65 0.815 0.825 0.857\tD\tBUTTER MARKET.\tKansas City, Chicago, New York\t\t\nN\tImage 1 is a business/store advertisement (groceries, clothing) - not a market report. Image 3 is a general grain-market article (wheat/corn commentary, visible supply of grain in the U.S. and Canada) - not a local market report, skipped. The Abilene list is badly garbled by OCR: most prices are ranges whose second figure is unreadable, so doubtful digits are given as ?; a line reading only \"Hens\" appears with no legible price and is not given as a row. The BUTTER MARKET report quotes creamery butter at Kansas City, Chicago and New York (distant cities), so it is recorded as distant with no rows.",
+ "usage": {
+  "prompt_tokens": 2720,
+  "completion_tokens": 9262,
+  "total_tokens": 11982,
+  "cost": 0.00349752,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00349752,
+   "upstream_inference_prompt_cost": 0.0001632,
+   "upstream_inference_completions_cost": 0.00333432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8750,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 42.33,
+ "cost": 0.00349752,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84029386_18971021e1",
+ "extra": {},
+ "input": "ocr_text"
+}

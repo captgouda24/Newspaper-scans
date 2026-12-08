@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.16 0.43 0.88 0.74\tL\tPERRYSBURG MARKET.\tPerrysburg\tJuly 21, 1870\tCorrected weekly by F. R. Miller & Co.\t\n\t\tFlour\t\t6 50@7 50\tper barrel\tu\t1\n\t\tGrain\tEar Corn\t115\tper 100 lbs\tu\t1\n\t\tGrain\tOats\t\t50@55\tper bushel\tu\t1\n\t\tGrain\tRye\t\t80\tper bushel\tu\t1\n\t\tGrain\tWheat\t\t1 20@1 35\tper bushel\tu\t1\n\t\tGrain\tShelled Corn\t\t80@85\tper bushel\tu\t1\n\t\tButter\t\t20@25\tper lb\tu\t1\n\t\tEggs\t\t18@20\tper doz\tu\t1\n\t\tLard\t\t22@25\tper lb\tu\t1\n\t\tPotatoes\t\t100@0\tper bushel\tu\t1\n\t\tSalt\t\t2 50\tper barrel\tu\t1\n\t\tWool\t\t30@40\tper lb\tu\t1\n\t\tHides and Skins\tGreen hides\t\t7@8\tper lb\tu\t1\n\t\tHides and Skins\tDo calf\t\t14\tper lb\tu\t1\n\t\tHides and Skins\tDo salted cured\t\t14@15\tper lb\tu\t1\n\t\tHides and Skins\tDo dry\t\t20@25\tper lb\tu\t1\nN\t\"Potatoes—100@0c\" appears to be a misprint for 100@0c or similar; transcribed as printed. The \"P\" symbol before units is likely a typographical mark for \"per\" and is omitted from price_text.",
+ "usage": {
+  "prompt_tokens": 1710,
+  "completion_tokens": 449,
+  "total_tokens": 2159,
+  "cost": 0.00026424,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00026424,
+   "upstream_inference_prompt_cost": 0.0001026,
+   "upstream_inference_completions_cost": 0.00016164
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 2.81,
+ "cost": 0.00026424,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87076843_18710721e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

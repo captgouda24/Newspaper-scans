@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.44 0.13 0.58 0.22\tL\tMARKET REPORT.\tSomerset\t\t\tCorrected weekly by A. R. Yost; local dealer's buying list.\n\tPRODUCE\tBUTTER\t\t18\tper lb\tu\t1\n\tPRODUCE\tEGGS\t\t10\t\tu\t1\n\tPRODUCE\tPOTATOES\t\t90\tper bush\tu\t1\n\tPRODUCE\tONIONS\t\t1 00\tper bush\tu\t1\n\tPRODUCE\tLARD\t\t10\tper lb\tu\t1\n\tPRODUCE\tFEATHERS\t\t60\tper lb\tu\t1\n\tPRODUCE\tRAGS\t\t2\t\tu\t1\n\tPRODUCE\tCOUNTRY SOAP\t\t5@6\tper lb\tu\t1\n\tPRODUCE\tWHITE BEANS\t\t1 75\tper bush\tu\t1\n\tPRODUCE\tBEESWAX\t\t25\tper lb\tu\t1\n\tBACON\tHOGS ROUND\t\t12\t\tu\t1\n\tBACON\tHAMS\t\t9\t\tu\t1\n\tBACON\tSHOULDERS\t\t3\t\tu\t1\nR\t1\t0.44 0.22 0.58 0.27\tL\tSomerset Grain Market.\tSomerset\t\t\tCorrected by Arnold & Helsel.\n\t\tWHEAT\t\t1 40\tper bush\tu\t1\n\t\tCORN\t\t60\tper bush\tu\t1\n\t\tRYE\t\t60\tper bush\tu\t1\n\t\tOATS\t\t35\tper bush\tu\t1\n\t\tTIMOTHY SEED\t\t3.00\t\tu\t1\n\t\tFLAX SEED\t\t1.25\t\tu\t1\n\t\tCLOVER SEED\t\t5 00\t\tu\t1\nR\t1\t0.44 0.27 0.58 0.37\tD\tBoston Wool Market.\tBoston\t\t\tContinues in images 2 and 5; distant city report, rows omitted.\nR\t2\t0.44 0.51 0.58 0.63\tD\tStock Markets.\tPittsburg\tMay 27\t\tDistant city stock report, rows omitted.\nN\tImage 3 is a township tax valuation list (not a market report); image 4 is a dealer's ad (\"highest market price paid for Country Produce\", Somerset, O.) with no prices printed; image 5 overlaps the content of images 1-2.",
+ "usage": {
+  "prompt_tokens": 5287,
+  "completion_tokens": 12225,
+  "total_tokens": 17512,
+  "cost": 0.00471822,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00471822,
+   "upstream_inference_prompt_cost": 0.00031722,
+   "upstream_inference_completions_cost": 0.004401
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11635,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 55.73,
+ "cost": 0.00471822,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038088_18740529e1",
+ "extra": {}
+}

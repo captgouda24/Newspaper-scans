@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.09 0.35 0.85 0.61\tL\tMarket Report for Today.\t\t\t\t\n\t\tWheat\t\t\t.50\tper bu\tu\t1\n\t\tBarley\t\t\t.30\tper bu\tu\t1\n\t\tOats\t\t\t.32\tper bu\tu\t1\n\t\tCorn\t\t\t.42\tper bu\tu\t1\n\t\tRye\t\t\t.42\tper bu\tu\t1\n\t\tButter\t\t\t.12\tper lb\tu\t1\n\t\tEggs\t\t\t.15\tper dz\tu\t1\n\t\tPotatoes\tper bushel\t\t1.00\tper bushel\tu\t1\n\t\tOnions\tper bushel\t\t1.00\tper bushel\tu\t1\n\t\tChickens\tper pound\t\t.04\tper pound\tu\t1\n\t\tHogs\t\t\t5.50\tper cwt\tu\t1\n\t\tCows\t\t\t$2.00 @ 2.50\tper head\tu\t1\n\t\tSteers\t\t\t$3.50 @ 4.00\tper cwt\tu\t1\n\t\tTurkeys\tper pound\t\t.05\tper pound\tu\t1\n\t\tStraw\tper cwt\t\t.10\tper cwt\tu\t1\n\t\tHay\tNew\tper ton\t4.00\tper ton\tu\t1\nN\tMarket Report for Today. has no town name or date; recorded as local because it lists farm produce, live stock, hay, and straw at retail-style prices typical of a small-town paper. Image 2 contains no market report.",
+ "usage": {
+  "prompt_tokens": 2764,
+  "completion_tokens": 382,
+  "total_tokens": 3146,
+  "cost": 0.00030336,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00030336,
+   "upstream_inference_prompt_cost": 0.00016584,
+   "upstream_inference_completions_cost": 0.00013752
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.75,
+ "cost": 0.00030336,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn94055463_19011024e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

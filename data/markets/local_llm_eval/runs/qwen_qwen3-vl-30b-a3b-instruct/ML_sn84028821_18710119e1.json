@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.542 0.254 0.683 0.804\tL\tMillersburg Market.\tMillersburg\tJANUARY 18, 1871.\t\t1871-01-18\tGeneral Produce and Commission Merchants.\t\t0.06 0.70 0.18 0.84\n\t\tFLOUR-White XX, country brands, $7.50@7.50\tper bbl\tb\t1\n\t\tFLOUR-No. 1 9 bush.\t$1.10\tper bbl\tb\t1\n\t\tWHEAT-2, 3, 4, 5 bush.\t$1.15\tper bbl\tb\t1\n\t\tCORN, per bush (new)\t65\tper bu\tb\t1\n\t\tBEANS\t65\tper bu\tb\t1\n\t\tBARLEY\t60\tper bu\tb\t1\n\t\tGOATS\t300@300\tper 100\tl\t1\n\t\tCLOVER SEED, 9 bush.\t5.00\tper bu\tb\t1\n\t\tFLAX SEED, 9 bush.\t1.50\tper bu\tb\t1\n\t\tPEAS, 9 bush.\t1.50\tper bu\tb\t1\n\t\tPOTATOES\t50\tper 100\tl\t1\n\t\tEGGS, 3 doz.\t23\tper doz\tb\t1\n\t\tBUTTER, (in roll) 9 lb.\t10\tper lb\tb\t1\n\t\tCHEESE\t12\tper lb\tb\t1\n\t\tHAMS\t10\tper lb\tb\t1\n\t\tSHOULDERS, 9 lb.\t7\tper lb\tb\t1\n\t\tFALLOW\t5\tper bu\tb\t1\n\t\tDRIED APPLES, 9 lb.\t7.50\tper lb\tb\t1\n\t\tDRIED PEACHES, 9 lb.\t14\tper lb\tb\t1\n\t\tBLACK PEACHES, 9 lb.\t14\tper lb\tb\t1\n\t\tFEATHERS, 9 lb.\t4.00\tper lb\tb\t1\n\t\tBLACK PEACHES, 9 lb.\t4.00\tper lb\tb\t1\n\t\tWOOL, 9 lb.\t40\tper lb\tb\t1\n\t\tDOGS, 9 lb.\t4.00\tper lb\tb\t1\n\t\tDRESSED HOGS\t6.00\tper 100\tl\t1\n\t\tCHICKENS\t10\tper 100\tl\t1\n\t\tPIGEONS\t10\tper 100\tl\t1\n\t\tAPPLES-Green, per bbl\t3.25@3.50\tper bbl\tb\t1\n\t\tSEEDS-Clover Seed\t4.50\tper lb\tb\t1\n\t\tSEEDS-Timothy Seed\t4.00\tper lb\tb\t1\n\t\tSALT-Oonodago and Saginaw, fine, solar\t2.00\tper bbl\tb\t1\n\t\tButter sold Saturday at 20 cents\t20\tper lb\tb\t1\nR\t1\t0.542 0.254 0.683 0.804\tD\tCHICAGO GRAIN\tChicago\t\t\t1871-01-18\t\t0.06 0.70 0.18 0.84\nN\tFound distant market hint in image 1, but no distant market report present. The only market report is local (Millersburg Market).",
+ "usage": {
+  "prompt_tokens": 1278,
+  "completion_tokens": 866,
+  "total_tokens": 2144,
+  "cost": 0.0007113,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007113,
+   "upstream_inference_prompt_cost": 0.0001917,
+   "upstream_inference_completions_cost": 0.0005196
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 31.39,
+ "cost": 0.0007113,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn84028821_18710119e1",
+ "extra": {}
+}

@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t3\t0.12 0.06 0.92 0.15\tD\tTODAY'S MARKETS\tChicago\t\t\nR\t1\t0.15 0.06 0.85 0.15\tD\tTODAY'S MARKETS\tChicago\t\t\nR\t1\t0.15 0.06 0.85 0.22\tD\tCHICAGO LIVE STOCK\tChicago\t\t\nR\t1\t0.15 0.15 0.85 0.45\tD\tCLEVELAND LIVE STOCK\tCleveland\t\t\nR\t1\t0.15 0.25 0.85 0.45\tD\tPITTSBURGH LIVE STOCK\tPittsburgh\t\t\nR\t1\t0.15 0.48 0.85 0.75\tL\tLOCAL PRODUCE\t\tPrices paid by H. V. Smoot\t\t\n\tFresh Eggs\t\t\t36c\t\te\t1\n\tNo. 1 Country Butter\t\t\t36c\t\tb\t1\n\tNo. 2 Country Butter\t\t\t27c\t\tb\t1\n\tHeavy Hens\t\t\t28c\t\tb\t1\n\tLight Hens\t\t\t26c\t\tb\t1\n\tHeavy Spring Chickens\t\t\t26c\t\tb\t1\n\tSmall Spring Chickens\t\t\t26c\t\tb\t1\n\tOld Roosters\t\t\t18c\t\tb\t1\n\tDucks\t\t\t26c\t\tb\t1\n\tGeese\t\t\t20c\t\tb\t1\n\tTurkeys\t\t\t28c\t\tb\t1\nN\tImage 2 is a store retail ad and is skipped.",
+ "usage": {
+  "prompt_tokens": 3490,
+  "completion_tokens": 387,
+  "total_tokens": 3877,
+  "cost": 0.00034872,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00034872,
+   "upstream_inference_prompt_cost": 0.0002094,
+   "upstream_inference_completions_cost": 0.00013932
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 3.47,
+ "cost": 0.00034872,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88078751_19190331e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

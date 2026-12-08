@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nN\tOnly region is a feature article on the Kansas Free Fair at Topeka (Sept. 11-16, prize money, contest departments); no market price report appears in the provided text.",
+ "usage": {
+  "prompt_tokens": 1534,
+  "completion_tokens": 122,
+  "total_tokens": 1656,
+  "cost": 0.00013596,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00013596,
+   "upstream_inference_prompt_cost": 9.204e-05,
+   "upstream_inference_completions_cost": 4.392e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 73,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.21,
+ "cost": 0.00013596,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84029690_19220831e1",
+ "extra": {},
+ "input": "ocr_text"
+}
