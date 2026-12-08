@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn95073194_18850715e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2247,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_18930225-18970807:ocr:1044"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 1570,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3312,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_18930225-18970807:ocr:1048"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18850715_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.507,
+    0.448,
+    0.614,
+    0.533
+   ],
+   "ocr_hint": "corrected by the town board",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18850715_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.828,
+    0.352,
+    0.957,
+    0.54
+   ],
+   "ocr_hint": "Our quotations of the markets are ob obtained -\ntained obtained Tuesday afternoon, and are correct\nand reliable at the time.\nWheat (()\nCorn In ear 8\nCorn shelle",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00382,
+  "audit": false
+ }
+}
