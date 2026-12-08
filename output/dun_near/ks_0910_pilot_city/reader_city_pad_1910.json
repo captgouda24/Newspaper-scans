@@ -1,0 +1,197 @@
+{
+ "reader": "sonnet-5.5 single-shot + opus fix",
+ "model": "sonnet",
+ "fix_model": "opus",
+ "effort": "low",
+ "served_read": [
+  "claude-sonnet-5-5"
+ ],
+ "served_fix": [
+  "claude-opus-5-5"
+ ],
+ "key_id": "k1910",
+ "edition": "1910-01",
+ "loc_id": "jan1910v167p1",
+ "images": [
+  328,
+  330,
+  331,
+  335,
+  337,
+  338,
+  340,
+  341,
+  343,
+  344,
+  346,
+  347
+ ],
+ "crops_written": 180,
+ "lines": 9352,
+ "flagged": 148,
+ "fixed": 147,
+ "format_repaired": 1,
+ "kept_with_note": 2,
+ "cost_read_usd": 4.29,
+ "cost_fix_usd": 2.4257,
+ "cost_usd": 6.7157,
+ "per_side": {
+  "0330_R": {
+   "lines": 746,
+   "flagged": 7,
+   "fixed": 7,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "5 fields instead of 6": 4,
+    "7 fields instead of 6": 1,
+    "credit code not in the allowed list": 2
+   }
+  },
+  "0331_L": {
+   "lines": 769,
+   "flagged": 0,
+   "fixed": 0,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {}
+  },
+  "0335_R": {
+   "lines": 796,
+   "flagged": 11,
+   "fixed": 11,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "5 fields instead of 6": 10,
+    "7 fields instead of 6": 1
+   }
+  },
+  "0337_R": {
+   "lines": 804,
+   "flagged": 4,
+   "fixed": 4,
+   "format_repaired": 0,
+   "kept_with_note": 1,
+   "reasons": {
+    "5 fields instead of 6": 1,
+    "field shift: a rating code in the notes field": 2,
+    "7 fields instead of 6": 1
+   }
+  },
+  "0338_L": {
+   "lines": 818,
+   "flagged": 21,
+   "fixed": 21,
+   "format_repaired": 1,
+   "kept_with_note": 0,
+   "reasons": {
+    "credit code not in the allowed list": 1,
+    "5 fields instead of 6": 18,
+    "field shift: a rating code in the notes field": 2
+   }
+  },
+  "0340_L": {
+   "lines": 831,
+   "flagged": 11,
+   "fixed": 11,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "5 fields instead of 6": 6,
+    "field shift: a rating code in the notes field": 3,
+    "7 fields instead of 6": 2
+   }
+  },
+  "0341_R": {
+   "lines": 790,
+   "flagged": 19,
+   "fixed": 18,
+   "format_repaired": 0,
+   "kept_with_note": 1,
+   "reasons": {
+    "7 fields instead of 6": 2,
+    "field shift: a rating code in the notes field": 17
+   }
+  },
+  "0343_L": {
+   "lines": 771,
+   "flagged": 9,
+   "fixed": 9,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "field shift: a rating code in the notes field": 2,
+    "7 fields instead of 6": 7
+   }
+  },
+  "0343_R": {
+   "lines": 748,
+   "flagged": 24,
+   "fixed": 24,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "5 fields instead of 6": 20,
+    "field shift: a rating code in the trade field": 1,
+    "7 fields instead of 6": 3
+   }
+  },
+  "0346_L": {
+   "lines": 757,
+   "flagged": 10,
+   "fixed": 10,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "5 fields instead of 6": 8,
+    "capital code not in the allowed list": 2
+   }
+  },
+  "0344_R": {
+   "lines": 736,
+   "flagged": 31,
+   "fixed": 31,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "5 fields instead of 6": 11,
+    "field shift: a rating code in the notes field": 18,
+    "7 fields instead of 6": 2
+   }
+  },
+  "0347_L": {
+   "lines": 786,
+   "flagged": 1,
+   "fixed": 1,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "5 fields instead of 6": 1
+   }
+  }
+ },
+ "confidence": {
+  "0330_R": "C|unsure|Some ratings (3½ vs 3⅜ blur), margin symbols, and starting town of c1_s1 uncertain; a few notes (Bonaccord, Bond) fields duplicated.",
+  "0331_L": "C|unsure|Several margin symbols (cigars slash, ice/coal I, planing-mill L) are approximations; some small fractions (3½ vs 3¼) and a few capital letters (G/C, K/H) were hard to read; the opening Kansas City town heading was not visible.",
+  "0335_R": "C|unsure|Some margin symbols and a few ratings (e.g. 3½ vs 3¾, M vs H) were hard to read; the Havana/Haven heading area and the \"S|KANSAS\" placement at c5 are assumed from the running head.",
+  "0337_R": "C|unsure|Several margin symbols, a few smudged ratings (e.g. 3½ vs 3¼), and some blank-credit entries were hard to read; the c1_s1 town heading and the c1_s1 \"Voliz & Birch\" spelling are uncertain.",
+  "0338_L": "C|unsure|Many margin symbols are guesses. Some ratings and fractions (3½ vs 3¼) were hard to read. Town carry-overs across column joins are unclear. The Kiowa heading was split across two crops, so I wrote it twice. The Kinsley Electric Light & Power Co. and Kinsley Mercantile Co. ratings were not clear.",
+  "0340_L": "C|unsure|Many margin symbols are small and ambiguous; some credit codes (3 vs 8, 3½ vs 3¾) and blank-code readings are uncertain; first-crop continuation town inferred as unknown.",
+  "0341_R": "C|unsure|Margin symbols are often tiny and ambiguous; some ratings (e.g. 3½ vs 3¼ and a few smudged codes) and a few lines at crop joins may be misread. The T|ONAGA heading and the first Onaga lines in c4_s2 overlap with c4_s3.",
+  "0343_L": "C|unsure|Margin symbols are approximate throughout. A few ratings were hard to read, e.g. Smith Bros. and Fleshner M. Some names are blurred, e.g. Stofle, Eifert and Bichet. Overlap lines may differ slightly between segments.",
+  "0343_R": "C|unsure|Margin symbols are guesses in many places (e.g. ■ vs. similar block marks, ‖ vs. grain mark); several faint ratings (3½ vs 3¼) and some capital codes were hard to read.",
+  "0346_L": "C|unsure|Folsom Ray's credit mark unreadable; some margin symbols (▮/‖/T/Z) and small ratings may be misjudged; Waneta/Wakeeney codes lightly checked|",
+  "0344_R": "C|unsure|Margin symbols for coal/mill (‖) and some others are approximate; a few faint ratings (e.g. Hoyt, Roby, Hensley, Harkleroad) may be misread; crop c1_s1 starting town unknown (T|?)",
+  "0347_L": "C|unsure|Many margin symbols were approximated (single-bar coal mark written as ‖, cigar slash as ✓, some unclear marks); a few \"8\" ratings read as 3; some cut-off partial lines at crop edges skipped."
+ },
+ "missing_first_pass": {},
+ "meter": [
+  {
+   "rateLimitType": "five_hour",
+   "utilization": null,
+   "status": "allowed"
+  }
+ ],
+ "errors": []
+}
