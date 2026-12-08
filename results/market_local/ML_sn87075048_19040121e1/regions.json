@@ -1,0 +1,91 @@
+{
+ "issue": "ML_sn87075048_19040121e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5656,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5903,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3940,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3556,
+   "ocr_real_words": 0.739,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.709,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075048_19040121_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.552,
+    0.445,
+    0.692,
+    0.909
+   ],
+   "ocr_hint": "Grain and Stock Prices For Jan. 19.\nCleveland Cattle: Choice fat dry dry-fed -\nfed dry-fed steers, 1,150 lbs. and up, U 50?4 SO;\ngood to choice, 1,000 to 1,160 ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
