@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn83045789_18860115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 8918,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4190,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5250,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7103,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045789_18860115_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.563,
+    0.563,
+    0.682,
+    0.783
+   ],
+   "ocr_hint": "Oats No.:, cash 27 bid.\nHye nominal.\nHay email bales, $7 00.\nFges weak, at 16c.\nButter unchanged.\nDryMeatj Sugar cured hams, 9r; bacon,\n7c; dried beer, ttfc; dr",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83045789_18860115_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.564,
+    0.839,
+    0.682,
+    0.948
+   ],
+   "ocr_hint": "quiet, steady, firmer: shipping steers, K3755GU\ncommon to good shippers, 3 S 75$4 Sv); batch batchers' -\nJ003G0; stockers and feeders tl S093 90.\nHogs receipts ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83045789_18860115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.715,
+    0.327,
+    0.869,
+    0.416
+   ],
+   "ocr_hint": "MARKETS\n4 Aules Trimmed",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83045789_18860115_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00686,
+  "audit": true
+ }
+}
