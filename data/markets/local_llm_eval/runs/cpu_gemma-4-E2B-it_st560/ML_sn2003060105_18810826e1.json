@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t1\t0.00 0.21 0.18 0.84\tL\tOWOSSO CITY MARKET.\tCorrected Weekly\n\t\tPatent Flour per bbl.\t-\t$ 7 50\tper bbl.\tunspecified\t1\n\t\tFlour per bbl.\t-\t6 50\tper bbl.\tunspecified\t1\n\t\tMeal, fine bolted, per 100 lb.\t-\t1 50\tper 100 lb.\tunspecified\t1\n\t\tMeal, coarse.\t-\t1 25\tper 100 lb.\tunspecified\t1\n\t\tBran per 100 lb.\t-\t75\tper 100 lb.\tunspecified\t1\n\t\tFeed per 100 lb.\t-\t1 25\tper 100 lb.\tunspecified\t1\n\t\tWheat No. 1.\t-\t100 to 100\tper 100 lb.\tunspecified\t1\n\t\tCorn.\t-\t50\tper 100 lb.\tunspecified\t1\n\t\tCorn in ear.\t-\t20 to 25\tper 100 lb.\tunspecified\t1\n\t\tOats.\t-\t1 25 to 1 40\tper 100 lb.\tunspecified\t1\n\t\tBarley per 100 lb.\t-\t200\tper 100 lb.\tunspecified\t1\n\t\tPotatoes.\t-\t1 00\tper 100 lb.\tunspecified\t1\n\t\tApples, Green, per bbl.\t-\t1 00\tper bbl.\tunspecified\t1\n\t\tOnions.\t-\t1 00\tper bbl.\tunspecified\t1\n\t\tButter.\t-\t18\tper bbl.\tunspecified\t1\n\t\tCheese, dairy.\t-\t10\tper bbl.\tunspecified\t1\n\t\tLard.\t-\t11\tper bbl.\tunspecified\t1\n\t\tHoney.\t-\t14\tper bbl.\tunspecified\t1\n\t\tEggs, fresh.\t-\t10\tper bbl.\tunspecified\t1\n\t\tBees wax.\t-\t15\tper bbl.\tunspecified\t1\n\t\tTallow.\t-\t30 to 35\tper ton\tunspecified\t1\n\t\tWool.\t-\t8 00 to 10 00\tper ton\tunspecified\t1\n\t\tDressed Hogs.\t-\t6 25 to 6 75\tper ton\tunspecified\t1\n\t\tHides, green.\t-\t5 to 6\tper ton\tunspecified\t1\n\t\tHides, dry.\t-\t17 to 18\tper ton\tunspecified\t1\n\t\tClover Seed Prime.\t-\t4 00 to 5 00\tper ton\tunspecified\t1\nN\tNo notes",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2019,
+  "completion_tokens": 707
+ },
+ "finish": "stop",
+ "seconds": 126.8,
+ "ttft_s": 13.1,
+ "prefill_tok_s": 154.0,
+ "decode_tok_s": 6.21,
+ "cost": 0,
+ "model": "google/gemma-4-E2B-it",
+ "id": "ML_sn2003060105_18810826e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   781,
+   1408
+  ],
+  [
+   562,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 6.7,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.4
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t8\nR\t8\t0.13 0.703 0.281 0.986\tD\tPeoria Grain\tPeoria\tOct. 16\t\nR\t8\t0.13 0.703 0.281 0.986\tD\tSt. Louis Grain\tSt. Louis\tOct. 16\t\nR\t8\t0.13 0.703 0.281 0.986\tD\tKansas City Grain\tKansas City\tOct. 16\t\nR\t8\t0.13 0.703 0.281 0.986\tD\tNew York Produce\tNew York\tOct. 16\t\nR\t8\t0.13 0.703 0.281 0.986\tD\tLiverpool Grain\tLiverpool\tOct. 16\t\nR\t8\t0.13 0.703 0.281 0.986\tD\tThe Money Market\tNew York\tOct. 16\t\nR\t8\t0.132 0.416 0.28 0.65\tD\tChicago Produce\tChicago\tOct. 16\t\nR\t8\t0.361 0.271 0.63 0.704\tD\tKansas City Livestock\tKansas City\tOct. 16\t\nR\t8\t0.361 0.271 0.63 0.704\tD\tChicago Livestock\tChicago\tOct. 16\t\nR\t8\t0.361 0.271 0.63 0.704\tD\tTHE DAY BEFORE\tChicago\tOct. 14\t\nR\t8\t0.361 0.271 0.63 0.704\tD\tSt. Louis Livestock\tSt. Louis\tOct. 16\t\nR\t8\t0.361 0.271 0.63 0.704\tD\tRepresentative Cattle Sales\tChicago\t\t\nR\t8\t0.361 0.271 0.63 0.704\tD\tRepresentative Hog Sales\tChicago\t\t\nR\t8\t0.24 0.18 0.37 0.39\tL\tPOTATO PROFITS\tGrundy Center\tOct. 16\t\n\t\tpotatoes\t\t27 to 32 cents\tper bushel\tu\t1\nN\tLocal market for potatoes in Grundy Center mentioned in an article.",
+ "usage": {
+  "prompt_tokens": 3424,
+  "completion_tokens": 622,
+  "total_tokens": 4046,
+  "cost": 0.00060748,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00060748,
+   "upstream_inference_prompt_cost": 0.000396,
+   "upstream_inference_completions_cost": 0.00021148
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 8.07,
+ "cost": 0.00060748,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85049554_19051016e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

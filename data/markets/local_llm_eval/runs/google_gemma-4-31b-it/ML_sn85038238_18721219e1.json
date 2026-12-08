@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.35 0.15 0.65 0.65\tL\tMarkets.\t\t\t\tOur dealers are paying the following prices for country produce\n\t\tWheat\t\t$1 30\t\tb\t1\n\t\tCorn\told\t35\t\tb\t1\n\t\tCorn\tnew\t30\t\tb\t1\n\t\tClover seed\t\t4 75\t\tb\t1\n\t\tOats\t\t25\t\tb\t1\n\t\tButter\t\t17@ 16\t\tb\t1\n\t\tEggs\t\t24\t\tb\t1\n\t\tLard\t\t5\t\tb\t1\n\t\tPotatoes\t\t40 @ 45\t\tb\t1\n\t\tFlour, retail\t\t8 00\t\tb\t1\nR\t3\t0.65 0.15 0.85 0.85\tL\tEast Liberty Live Stock Market.\tEast Liberty, Pa.\tDec. 16.\t\t\n\t\tCattle\tfair\t$6.50@6.80\t\tb\t1\n\t\tCattle\tstockers\t$3.50@4.00\t\tb\t1\n\t\tSheep\tlight\t$5.50@6.00\t\tb\t1\n\t\tSheep\tmedium\t$4.50@5.00\t\tb\t1\n\t\tSheep\tcommon\t$3.50a.00r\t\tb\t1\n\t\tHogs\tPhiladelphia\t$4.10a4.20\t\tb\t1\n\t\tHogs\tYorkers\t$3.90a4.10\t\tb\t1\nR\t4\t0.30 0.40 0.60 0.60\tD\tTHE MARKETS.\tNew York\tDec. 13, 1872\t\t\nR\t4\t0.30 0.40 0.60 0.60\tD\tTHE MARKETS.\tChicago\t\t\t\nR\t4\t0.30 0.40 0.60 0.60\tD\tTHE MARKETS.\tCincinnati\t\t\t\nR\t4\t0.30 0.40 0.60 0.60\tD\tTHE MARKETS.\tSt. Louis\t\t\t\nR\t4\t0.30 0.40 0.60 0.60\tD\tTHE MARKETS.\tMilwaukee\t\t\t\nR\t4\t0.30 0.40 0.60 0.60\tD\tTHE MARKETS.\tCleveland\t\t\t\nR\t4\t0.30 0.40 0.60 0.60\tD\tTHE MARKETS.\tDetroit\t\t\t\nR\t4\t0.30 0.40 0.60 0.60\tD\tTHE MARKETS.\tToledo",
+ "usage": {
+  "prompt_tokens": 1473,
+  "completion_tokens": 655,
+  "total_tokens": 2128,
+  "cost": 0.00037,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00037,
+   "upstream_inference_prompt_cost": 0.0001473,
+   "upstream_inference_completions_cost": 0.0002227
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 6.69,
+ "cost": 0.00037,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85038238_18721219e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t8\nR\t8\t0.54 0.423 0.833 1.0\tD\tCHICAGO\tChicago\t\t\t\nR\t8\t0.54 0.423 0.833 1.0\tD\tNEW YORK\tNew York\t\t\t\nR\t8\t0.54 0.423 0.833 1.0\tD\tPEORIA\tPeoria\t\t\t\nR\t8\t0.54 0.423 0.833 1.0\tD\tST. LOUIS\tSt. Louis\t\t\t\nR\t8\t0.54 0.423 0.833 1.0\tD\tNEW YORK PRODUCT\tNew York\t\t\t\nR\t8\t0.83 0.42 0.99 0.99\tL\tOTTUMWA MARKETS.\tOttumwa\t\t\n\t\tChoice hogs\t150 to 200 lbs\t5.50\tper cwt\tu\t1\n\t\tChoice hogs\t200 to 250 lbs\t5.35\tper cwt\tu\t1",
+ "usage": {
+  "prompt_tokens": 1152,
+  "completion_tokens": 267,
+  "total_tokens": 1419,
+  "cost": 0.00023478,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00023478,
+   "upstream_inference_prompt_cost": 0.000144,
+   "upstream_inference_completions_cost": 9.078e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 2.52,
+ "cost": 0.00023478,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn86061214_19011126e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

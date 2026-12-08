@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.56 0.31 0.68 0.44\tD\tSt. Louis Produce Market.\tSt. Louis\tSeptember 25.\t\t\nR\t3\t0.56 0.4 0.68 0.48\tD\tSt. Louis Live Stock Market\tSt. Louis\tSeptember 26.\t\t\nR\t3\t0.56 0.44 0.68 0.56\tD\tNew York Produce Market.\tNew York\tSeptember 26.\t\t\nR\t3\t0.56 0.52 0.68 0.63\tD\tChicago Produce Market.\tChicago\tSeptember 26.\t\t\nR\t3\t0.56 0.59 0.68 0.67\tD\tChicago Live Stock Market.\tChicago\tSeptember 26.\t\t\nN\tNo local market reports found; all listed markets are distant (St. Louis, New York, Chicago). The only potential local price mention (\"New corn is selling at 20@25c per bushel...\") in Image 1 is not formatted as a market report and lacks a clear heading or structured table, so it is not transcribed as a local market.",
+ "usage": {
+  "prompt_tokens": 6832,
+  "completion_tokens": 283,
+  "total_tokens": 7115,
+  "cost": 0.00189498,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00189498,
+   "upstream_inference_prompt_cost": 0.00135728,
+   "upstream_inference_completions_cost": 0.0005377
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 5.14,
+ "cost": 0.00189498,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84027691_18760928e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

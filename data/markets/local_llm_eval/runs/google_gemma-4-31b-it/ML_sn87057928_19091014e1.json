@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t5\nN\tRetail ads for coats and a poultry buying ad for E. Bilharz & Son; no market reports.",
+ "usage": {
+  "prompt_tokens": 1146,
+  "completion_tokens": 29,
+  "total_tokens": 1175,
+  "cost": 0.00012446,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 736,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00012446,
+   "upstream_inference_prompt_cost": 0.0001146,
+   "upstream_inference_completions_cost": 9.86e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 0.77,
+ "cost": 0.00012446,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn87057928_19091014e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

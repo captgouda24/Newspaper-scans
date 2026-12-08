@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.5 0.1 0.7 0.3\tL\tNORTH PLATTE MARKETS.\tNorth Platte\tCorrected Weekly\t\t\n\t\tFeed\tCorn, per cwt\t$85@90\tper cwt\tu\t1\n\t\tFeed\tOats\t115@1\tper cwt\tu\t1\n\t\tFeed\tChopped Feed, per cwt\t1.10\tper cwt\tu\t1\n\t\tFeed\tShorts, per cwt\t1.10\tper cwt\tu\t1\n\t\tFeed\tBran\t85@160\tper cwt\tu\t1\n\t\tFlour\tSunbeam\t3.50\tper box\tu\t1\n\t\tFlour\tOther Nebraska brands\t2.00@3.50\tper box\tu\t1\n\t\tFlour\tMinneapolis\t4.00\tper box\tu\t1\n\t\tProduce\tCreamery\t20\tper box\tu\t1\n\t\tProduce\tEggs, per dozen\t25\tper dozen\tu\t1\n\t\tProduce\tPotatoes, per bushel\t50\tper bushel\tu\t1\n\t\tProduce\tBeans, per bushel\t2.25\tper bushel\tu\t1\n\t\tProduce\tCabbage, per lb\t03\tper lb\tu\t1\n\t\tPoultry\tSpring Chickens\t25 to 40c\tper head\tu\t1\nN\t",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1438,
+  "completion_tokens": 332
+ },
+ "finish": "stop",
+ "seconds": 60.4,
+ "ttft_s": 7.9,
+ "prefill_tok_s": 181.3,
+ "decode_tok_s": 6.31,
+ "cost": 0,
+ "model": "google/gemma-4-E2B-it",
+ "id": "ML_2010270502_18851107e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   698,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 6.29,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.4
+ }
+}

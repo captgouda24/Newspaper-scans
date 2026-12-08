@@ -1,0 +1,64 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t1\t0.29 0.46 0.63 0.86\tL\tCHICAGO MARKET.\tOct. 15.\t\t\n\t\tWHEAT\tOpened.\t51\t513\t508\t503\n\t\tCORN\tOpened.\t49\t49\t4834\t4834\n\t\tOATS\tOpened.\t62\t2734\t2734\t2714\n\t\tPORK\tOpened.\t12\t60\t1250\t1250\n\t\tLARD\tJan.\t7\t65\t765\t765\n\t\tRIBS\tJan.\t6\t6216\t6714\t660\nN\t",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 5582,
+  "completion_tokens": 183
+ },
+ "finish": "stop",
+ "seconds": 120.4,
+ "ttft_s": 71.5,
+ "prefill_tok_s": 78.1,
+ "decode_tok_s": 3.72,
+ "cost": 0,
+ "model": "google/gemma-4-E2B-it",
+ "id": "ML_sn82014635_18941016e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   953,
+   1153
+  ],
+  [
+   728,
+   1500
+  ],
+  [
+   776,
+   1416
+  ],
+  [
+   523,
+   1373
+  ],
+  [
+   320,
+   1500
+  ],
+  [
+   494,
+   1500
+  ],
+  [
+   710,
+   1077
+  ],
+  [
+   710,
+   1010
+  ]
+ ],
+ "rss_peak_gb": 6.77,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.4
+ }
+}

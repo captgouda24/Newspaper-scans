@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "P\t1\t0.05 0.10 0.20 0.30\tL\tNOTES\tNo local market data\nR\t1\t0.06 0.12 0.18 0.24\tL\tTHOMAS & JONES\tGROCERIES\tFlour Grain Country Produce\nN\t2\t0.08 0.15 0.22 0.29\tEMORIA KANSAS\tFarmers and Citizens S.R. Hall Groceries Provisions Lowest Prices",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2381,
+  "completion_tokens": 120
+ },
+ "finish": "stop",
+ "seconds": 24.1,
+ "ttft_s": 14.0,
+ "prefill_tok_s": 170.1,
+ "decode_tok_s": 11.77,
+ "cost": 0,
+ "model": "openbmb/MiniCPM-V-4.7-1B",
+ "id": "ML_sn82016419_18760616e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   776,
+   1417
+  ],
+  [
+   773,
+   1422
+  ],
+  [
+   774,
+   1418
+  ]
+ ],
+ "rss_peak_gb": 5.19,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.4
+ }
+}

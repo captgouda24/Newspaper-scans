@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\t0.40\t0.50\tLOCAL\tMarket\tLocal note: stock-yard town\nR\t1\t0.40\t0.50\tDISTANT\tMarket\tNote: distant city market\nN\t1\t0.50\t0.55\tNOT market\tNo report",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1188,
+  "completion_tokens": 70
+ },
+ "finish": "stop",
+ "seconds": 9.3,
+ "ttft_s": 4.0,
+ "prefill_tok_s": 293.6,
+ "decode_tok_s": 13.02,
+ "cost": 0,
+ "model": "openbmb/MiniCPM-V-4.7-1B",
+ "id": "ML_sn82016419_18740417e1_R",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   584,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 5.19,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.4
+ }
+}

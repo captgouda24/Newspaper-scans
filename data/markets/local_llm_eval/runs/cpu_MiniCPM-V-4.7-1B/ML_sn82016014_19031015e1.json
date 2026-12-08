@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "P\t6\t0.01 0.10 0.44 0.63\tL\tOSKALOOSA MARKETS.\tOskaloosa\tCorrected Wednesday\t\t\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\nR\t6\t0.5 0.1 0.7 0.3\tD\tCHICAGO GRAIN\tChicago\t\t\t\nP\t6\t0.15 0.45 0.98\tL\tTOPEKA STATE JOURNAL.\tTopeka\tPrices paid for potatoes, sugar, molasses, sugar firm. Crushed, granulated, $3%. Refined sugar firm. Crushed, $5.35; powdered, $4.85; granulated, $4.75. COFFEE-Market steady. No. 7 Rio, coffee-steady. No. 7 Rio, molasses—Market steady. MOLASSES—Market steady.\nN\tnotes\nP\t6\t0.14 0.07 0.23 0.10\tL\tNEW YORK MARKET.\tNew York\tPrices paid for sugar, crude oil, cotton, wheat, etc.\nR\t6\t0.20 0.20 0.20 0.20\tD\tCHICAGO LIVESTOCK.\tChicago\tLivestock Market.\nP\t6\t0.20 0.20 0.20 0.20\tD\tCHICAGO LIVESTOCK.\tChicago\tLivestock Market.\nR\t6\t0.20 0.20 0.20 0.20\tD\tCHICAGO LIVESTOCK.\tChicago\tLivestock Market.\nP\t6\t0.20 0.2",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2273,
+  "completion_tokens": 400
+ },
+ "finish": "loop",
+ "seconds": 45.9,
+ "ttft_s": 12.1,
+ "prefill_tok_s": 188.1,
+ "decode_tok_s": 11.8,
+ "cost": 0,
+ "model": "openbmb/MiniCPM-V-4.7-1B",
+ "id": "ML_sn82016014_19031015e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   866,
+   1270
+  ],
+  [
+   670,
+   1300
+  ],
+  [
+   395,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 5.19,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.4
+ }
+}

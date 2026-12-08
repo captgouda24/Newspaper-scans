@@ -1,0 +1,48 @@
+{
+ "ok": true,
+ "text": "P\t2\t0.05\t0.40\tMarket Quotations.\tEMORIA MARKETS.\tCorrected up to Noon each Day.\tAugust 28, 1879.\tL\tLOCAL\tGrains, per bushel.\tWheat, No. 3.\t75\tTO\tWHOLE SALE.\t75\tRETAIL.\tTO\t10\nP\t2\t0.05\t0.40\tGrains, per bushel.\tWheat, No. 3.\t75\tTO\tWHOLE SALE.\t75\tRETAIL.\tTO\t10\nP\t2\t0.05\t0.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2752,
+  "completion_tokens": 152
+ },
+ "finish": "loop",
+ "seconds": 29.7,
+ "ttft_s": 17.0,
+ "prefill_tok_s": 161.9,
+ "decode_tok_s": 11.93,
+ "cost": 0,
+ "model": "openbmb/MiniCPM-V-4.7-1B",
+ "id": "ML_sn82016419_18790829e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   763,
+   1208
+  ],
+  [
+   636,
+   1500
+  ],
+  [
+   763,
+   1418
+  ],
+  [
+   399,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 5.19,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.4
+ }
+}

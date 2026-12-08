@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "P\t6\t0.08 0.85 0.17 0.81\tL\tTopeka Markets Today.\tTopeka.\tAug. 31.\tCOWS-30,003.15\tHELTER-5,002.25\tLIGHT-47,069.00\tMEDIUM and HEAVY-44,705.80\tN.2 WHEAT-32C.\tNO. 2 WHEAT-34C.\tMIXED-24C.\tNO. 3 WHITE CORN-54C.\t20AOTS-HAY-50,650.50\tEGGS-12 cents.\tCHICKENS-4% cents.\tBUTTER-16 cents.\nR\t6\t0.08 0.85 0.17 0.81\tD\tTopeka Hide Market.\tTopeka.\tAug. 31.\tBased on Chicago and Boston.\tAug. 31.\tFollows. At market prices.\tNO. 1 TAILOW-9C.\tNO. 1 TAILOW-9C.\tGREEN-SALT CURED-5%\tGreen-Salt Cured-5%\nN\tnotes\tnone",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2019,
+  "completion_tokens": 298
+ },
+ "finish": "stop",
+ "seconds": 34.4,
+ "ttft_s": 9.9,
+ "prefill_tok_s": 204.7,
+ "decode_tok_s": 12.09,
+ "cost": 0,
+ "model": "openbmb/MiniCPM-V-4.7-1B",
+ "id": "ML_sn82016014_19000831e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   861,
+   1277
+  ],
+  [
+   900,
+   422
+  ],
+  [
+   544,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 5.19,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.4
+ }
+}

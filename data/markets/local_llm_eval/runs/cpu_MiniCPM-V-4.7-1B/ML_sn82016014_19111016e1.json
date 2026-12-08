@@ -1,0 +1,52 @@
+{
+ "ok": true,
+ "text": "P\t8\t0.06 0.79 0.10 0.85\nR\t8\t0.06 0.70 0.18 0.84\tL\tOSKALOOSA MARKETS.\tOskaloosa\tCorrected Wednesday\t\t\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\nR\t6\t0.5 0.1 0.7 0.3\tD\tCHICAGO GRAIN\tChicago\t\t\t\nN\tnotes (odd entries omitted)",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2863,
+  "completion_tokens": 124
+ },
+ "finish": "stop",
+ "seconds": 28.6,
+ "ttft_s": 18.0,
+ "prefill_tok_s": 158.8,
+ "decode_tok_s": 11.64,
+ "cost": 0,
+ "model": "openbmb/MiniCPM-V-4.7-1B",
+ "id": "ML_sn82016014_19111016e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   685,
+   965
+  ],
+  [
+   762,
+   1442
+  ],
+  [
+   628,
+   1500
+  ],
+  [
+   731,
+   900
+  ],
+  [
+   900,
+   522
+  ]
+ ],
+ "rss_peak_gb": 5.19,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.4
+ }
+}

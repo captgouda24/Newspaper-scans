@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t7\nR\t7\t0.06 0.06 0.61 0.40\tD\tCHICAGO GRAIN AND PRODUCE\tChicago\t\t\t\nR\t7\t0.06 0.06 0.61 0.40\tD\tCHICAGO LIVE STOCK\tChicago\t\t\t\nR\t7\t0.06 0.06 0.61 0.40\tD\tKANSAS CITY GRAIN\tKansas City\t\t\t\nR\t7\t0.06 0.06 0.61 0.40\tD\tST. LOUIS GRAIN\tSt. Louis\t\t\t\nR\t7\t0.06 0.06 0.61 0.40\tD\tOMAHA GRAIN\tOmaha\t\t\t\nR\t7\t0.06 0.06 0.61 0.40\tD\tNEW YORK CEREAL\tNew York\t\t\t\nR\t7\t0.06 0.06 0.61 0.40\tD\tNEW YORK COTTON\tNew York\t\t\t\nR\t7\t0.06 0.06 0.61 0.40\tD\tLIVERPOOL GRAIN\tLiverpool\t\t\t\nR\t7\t0.06 0.06 0.61 0.40\tD\tPEORIA GRAIN\tPeoria\t\t\t\nR\t7\t0.06 0.06 0.61 0.40\tD\tGALVESTON COTTON\tGalveston\t\t\t",
+ "usage": {
+  "prompt_tokens": 1806,
+  "completion_tokens": 358,
+  "total_tokens": 2164,
+  "cost": 0.00030232,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 538,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00030232,
+   "upstream_inference_prompt_cost": 0.0001806,
+   "upstream_inference_completions_cost": 0.00012172
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "KT",
+ "finish": "stop",
+ "seconds": 8.57,
+ "cost": 0.00030232,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn86061215_19111019e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

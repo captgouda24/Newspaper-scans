@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.001 0.807 0.187 1.0\tL\tOFFICE HOURS.\t\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\n\t\tRye\t-\t25 cts.\tper\tu\t1\n\t\tOats\t-\t16 cts.\tper\tu\t1\n\t\tEggs\t-\t10 cts.\tper\tu\t1\n\t\tWheat\t-\t40 cts.\tper\tu\t1\n\t\tFat steers\t-\t$3.\tper\tu\t1\n\t\tButter\t-\t12½ cts.\tper\tu\t1\n\t\tHogs\t-\t$2.50 and $2.75.\tper\tu\t1\n\t\tFat cows\t-\t$2.50 and $2.60.\tper\tu\t1\nN\tNo notes found",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2011,
+  "completion_tokens": 214
+ },
+ "finish": "stop",
+ "seconds": 46.8,
+ "ttft_s": 12.5,
+ "prefill_tok_s": 161.4,
+ "decode_tok_s": 6.2,
+ "cost": 0,
+ "model": "google/gemma-4-E2B-it",
+ "id": "ML_2010270509_18851009e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   620,
+   911
+  ],
+  [
+   591,
+   1362
+  ]
+ ],
+ "rss_peak_gb": 6.58,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.4
+ }
+}

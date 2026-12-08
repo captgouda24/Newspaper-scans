@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\t0.06 0.70 0.18 0.84\tL\tPRICES STILL GOING.\tOSKALOOSA Markets.\tOskaloosa\tCorrected weekly by...\tNote: local\n\t\tWheat\t56.6% Dec.\t80/90\tDec.\tOSKALOOSA OATN.\tSept. 21.\t42.1%\t12.7\t1.5\n\t\tPORK-Sept. 13.\t45.2%\t12.1\t1.5\tOSKALOOSA PORK-Sept. 21.\t42.1%\t12.7\t1.5\n\t\tRIBS-Sept. 18.\t81.4%\t42.1\t1.5\tOSKALOOSA RIBS-Sept. 21.\t81.4%\t42.1\t1.5\n\t\tNo. 8\t21.5\t60.\tNo. 8\tOSKALOOSA No. 8\t21.5\t60.\tNo. 8\n\t\tNo. 21\t82.5\t60.\tNo. 21\tOSKALOOSA No. 21\t82.5\t60.\tNo. 21\n\t\tSouth Omaha Live stock.\tSouth Omaha Live\tOSKALOOSA\tPrices paid for produce.\tDealer's buying list.\tNote: local\n\t\tWestern steers.\t$2,730.65.\t10.\t10.\t10.\tOSKALOOSA\tRecepts.\t10.\t10.\t10.\n\t\tTexas steers.\t$2,130.45.\t10.\t10.\t10.\tOSKALOOSA\tRecepts.\t10.\t10.\t10.\n\t\tStocks.\t$2,060.25.\t10.\t10.\t10.\tOSKALOOSA\tRecepts.\t10.\t10.\t10.\n\t\tLight: lamb.\t$1,420.75.\t10.\t10.\t10.\tOSKALOOSA\tRecepts.\t10.\t10.\t10.\n\t\tLight: sheep.\t$1,420.75.\t10.\t10.\t10.\tOSKALOOSA\tRecepts.\t10.\t10.\t10.\n\t\tLight: lambs.\t$6,003.65.\t10.\t10.\t10.\tOSKALOOSA\tRecepts.\t10.\t10.\t10.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1147,
+  "completion_tokens": 654
+ },
+ "finish": "stop",
+ "seconds": 57.7,
+ "ttft_s": 3.8,
+ "prefill_tok_s": 305.0,
+ "decode_tok_s": 12.1,
+ "cost": 0,
+ "model": "openbmb/MiniCPM-V-4.7-1B",
+ "id": "ML_2010270504_18960828e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   503,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 5.19,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.4
+ }
+}

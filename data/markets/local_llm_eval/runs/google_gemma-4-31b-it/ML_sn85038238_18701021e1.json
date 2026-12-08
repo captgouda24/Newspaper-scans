@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.246 0.477 0.399 0.733\tL\tPURVIANCE BARTLET\t\t\tCorrected weekly by...\t\n\t\tFLOUR\tExtra\t$ 6 00\t\tb\t1\n\t\tWOOL\t\t35@45c\t\tb\t1\n\t\tHAY\t(P tun)\t$7 00 to $8 00\t\tb\t1\n\t\tPOTATOES\t\t5c to 60\t\tb\t1\n\t\tONIONS\t(P bushel)\t50\t\tb\t1\n\t\tBUTTER\t\t2c\t\tb\t1\n\t\tEGGS\t\t22c\t\tb\t1\n\t\tBACON\t\t15c\t\tb\t1\n\t\tTALLOW\t\t8c\t\tb\t1\n\t\tLARD\t\t14c\t\tb\t1\n\t\tCHEESE\t\t18 a 20c\t\tb\t1\n\t\tRAGS\t\t2 1/2\t\tb\t1\n\t\tBEANS\t\t1 50\t\tb\t1\n\t\tSALT\t(P barrel)\t2 80\t\tb\t1\n\t\tCarbon Oil\t\t50\t\tb\t1\n\t\tCorn\t\t40c\t\tb\t1\n\t\tOats\t\t30c\t\tb\t1\n\t\tWheat\t\t100\t\tb\t1\n\t\tRye\t\t50\t\tb\t1\n\t\tSYRUP\t\t85\t\tb\t1\n\t\tDRIED APPLES\t\t04c lb\t\tb\t1\n\t\tGREEN APPLES\t\t40c\t\tb\t1\n\t\tMOLASSES\t\t$1 00\t\tb\t1",
+ "usage": {
+  "prompt_tokens": 1155,
+  "completion_tokens": 434,
+  "total_tokens": 1589,
+  "cost": 0.000291935,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000291935,
+   "upstream_inference_prompt_cost": 0.000144375,
+   "upstream_inference_completions_cost": 0.00014756
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 3.44,
+ "cost": 0.000291935,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85038238_18701021e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

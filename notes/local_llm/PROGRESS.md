@@ -36,3 +36,25 @@ Branch `claude/local-llm-markets`. The report will go in `notes/local_llm/REPORT
 - Interim failure modes: Qwen3.6-35B reasons until it hits the 16k-token limit (11 of 25 empty replies); Qwen3-VL-8B
   sometimes loops until the length limit; Gemma 3 12B returns nothing usable; small models invent rows on the
   negative issues (Qwen3.5-9B produced 683 rows on 6 negative issues).
+
+### Scored against Opus (gold; owner: "Opus is the gold standard"), 2026-12-08 evening
+Claude arms now run only through our own headless CLI (`run_claude_cli.py`). The earlier OpenRouter-Claude replies
+are in `data/markets/local_llm_eval/superseded_openrouter_claude/` and are not used. Gold = Opus 5.5, single shot,
+same crops and prompt, all 210 issues (`runs/claude_cli_opus`). Scorer: `score_transcribe.py --ref claude_cli_opus`.
+
+| reader | issues | F1 vs Opus [95% CI] | price right when commodity matches | $/issue |
+|---|---|---|---|---|
+| production queue readings (agents, mostly Codex) | 210 | 77.0 [73.7–80.4] | 90.2 | – |
+| Sonnet 5.5, single shot (CLI) | 210 | 61.9 [56.6–67.2] | 90.5 | 0.027 |
+| Haiku 5.5, single shot (CLI) | 210 | 61.8 [57.6–66.3] | 88.4 | 0.0035 |
+| **Qwen4-35B-A3B (open)** | 142 | **52.7 [46.6–58.9]** | 79.5 | 0.0027 |
+| Qwen3.8-27B | 60 | 45.5 [33.8–56.9] | 90.0 (fails on 19 of 60 issues) | 0.018 |
+| Qwen4, reasoning off | 210 | 38.1 [33.4–43.2] | 77.4 | 0.0004 |
+| GLM-4.6V, Nemotron 3.5, Qwen3-VL-235B, Gemma 4 31B, Mistral Small 3.2 | 60–142 | 20–31 | 57–77 | ≤0.006 |
+
+Prompt variants, dev split (71 issues), scored against Opus. Qwen4: v1 53.5 (47 issues), v2 checklist 56.4, v3 copy
+first 57.8, v2 one zoom per request 50.7. Gemma 4 31B: 26.4 → 25.2 (no gain). Qwen3-VL-235B: 23.5 → 29.6.
+Prompting gives Qwen4 about +3–4 F1 points (noisy). It does not rescue the weaker models.
+
+Screen stage done (`screen_results.md`): Qwen4-35B-A3B 25/26 local pages with 2 false alarms; CLI Haiku 26/26
+with 4. OCR-text route done (`ocr_text_results.md`): it loses one half to two thirds of the rows; not viable.

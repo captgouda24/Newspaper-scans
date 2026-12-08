@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t7\nR\t7\t0.445 0.877 0.615 0.97\tL\tLOCAL MARKET.\tFort Dodge\t \t \t\n\tLocal Market\tShelled corn\t\t1.35\t\tu\t1\n\tLocal Market\tEar corn\t\t1.30\t\tu\t1\n\tLocal Market\tOats\t\t.60\t\tu\t1\n\tLocal Market\tWheat\t\t2.25\t\tu\t1\n\tLocal Market\tBarley\t\t.75\t\tu\t1\n\tLocal Market\tEggs\t\t.42\t\tu\t1\n\tLocal Market\tButter\t\t.45\t\tu\t1\nR\t7\t0.435 0.555 0.80 0.86\tL\tRANGE IN PRICES.\tFort Dodge\t \t \t\n\tCorn\tSept\t1.43 1.43 1.40 1.42\tper bu\tu\t1\n\tCorn\tDec\t.20 1.21 1.17 1.18\tper bu\tu\t1\n\tCorn\tDec\t1.19 1.19 1.16 1.17\tper bu\tu\t1\n\tOats\tSept\t.66 .66 .65 .65\tper bu\tu\t1\n\tOats\tDec\t.66 .66 .65 .65\tper bu\tu\t1\n\tOats\tDec\t.69 .69 .68 .68\tper bu\tu\t1\n\tWheat\tSept\t2.31 2.32 2.26 2.28\tper bu\tu\t1\n\tWheat\tDec\t2.32 2.33 2.26 2.28\tper bu\tu\t1\n\tWheat\tMarch\t2.32 2.33 2.26 2.28\tper bu\tu\t1",
+ "usage": {
+  "prompt_tokens": 1797,
+  "completion_tokens": 461,
+  "total_tokens": 2258,
+  "cost": 0.00033644,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00033644,
+   "upstream_inference_prompt_cost": 0.0001797,
+   "upstream_inference_completions_cost": 0.00015674
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "KT",
+ "finish": "stop",
+ "seconds": 5.1,
+ "cost": 0.00033644,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85050913_19200823e1_R",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

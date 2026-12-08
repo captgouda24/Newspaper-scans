@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t8\t0.05 0.75 0.10 0.80\tL\tHogs and Cattle\tBought and highest market prices paid\tPHONES\tResidence Red 636\tOffice 459\tC. H. WALTERS. NURSE BROWN MEMORIAL HOSPITAL\t1098 West Fourth St. MRS. M. HALL, Superintendent. JOHN S. TWINEM, Physician and Surgeon.\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\n\t\tSawdust\tNo. 3\t45@55\tper bu\tb\t2\n\t\tRoast beef\tNo. 4\t75@80\tper lb\tb\t3\n\t\tRibeye\tNo. 5\t85@90\tper lb\tb\t4\n\t\tNorthern wheat\tNo. 6\t70@75\tper bu\tb\t5\n\t\tRoast pork\tNo. 7\t65@70\tper lb\tb\t6\n\t\tButter sold Saturday at 20 cents\tButter\tNo. 8\t20c\ts\t1",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1334,
+  "completion_tokens": 266
+ },
+ "finish": "stop",
+ "seconds": 26.6,
+ "ttft_s": 5.3,
+ "prefill_tok_s": 250.7,
+ "decode_tok_s": 12.48,
+ "cost": 0,
+ "model": "openbmb/MiniCPM-V-4.7-1B",
+ "id": "ML_2010270504_19150528e1_R",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   674,
+   1204
+  ]
+ ],
+ "rss_peak_gb": 5.19,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.4
+ }
+}
