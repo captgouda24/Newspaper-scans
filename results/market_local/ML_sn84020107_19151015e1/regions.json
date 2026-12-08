@@ -1,0 +1,174 @@
+{
+ "issue": "ML_sn84020107_19151015e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2674,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3547,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 3741,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.088,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2358,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2562,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2664,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2725,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1953,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19151015_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.211,
+    0.48,
+    0.381,
+    0.743
+   ],
+   "ocr_hint": "Local Grain Market.\nFurnished by Black Bros.\nOld wheat ..$1.05\nNew wheat.$1.01\nCorn.54c\nOats. 27c Cash Poultry and Produce.\nFurnished by the Beatrice Gold\nHons,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.212,
+     0.135,
+     0.381,
+     0.303
+    ],
+    "ocr_hint": "MARKETS\nSouth Omaha, Oct. 15.\u2014Cattle\u2014\nReceipts 1,200; market steady;\nsteers $0.00 to 9.73; cows and heif heifers -\ners heifers $4.00 to 6.75; Stockers and feed ",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00974,
+  "audit": false
+ }
+}
