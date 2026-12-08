@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85033781_18781025e1",
+ "pages_checked": [
+  5
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 6,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only flagged region (p5, 0.496-0.645 x 0.56-0.645) is a retail ad: \"North Market, Opened by H. P. Nelson. Meats of all kinds... Farmers, bring in your Beef, Pork, Mutton, Butter, Eggs and Produce. 1224\" - no prices, skipped. The iiif_base for p5 in params.json returned 404 (it points at sn86061215 data; pages 1-4 point at sn85050913), so the zoom was fetched with resolve:true from a scratch copy of params; it resolved to loc.gov sn85033781/1878-10-25/ed-1 seq 5 (...1878102501:1079), and the ad text matches the OCR hint. Note: the ads (Sellers Liver Pills, Carters Little Liver Pills) look later than 1878; the scan date may be worth checking. screen.regions=6 but regions.json lists only 1 region."
+}
