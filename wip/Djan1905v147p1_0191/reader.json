@@ -1,0 +1,91 @@
+{
+ "reader": "sonnet-5.5 single-shot + opus fix",
+ "model": "sonnet",
+ "fix_model": "opus",
+ "effort": "low",
+ "served_read": [
+  "claude-sonnet-5-5"
+ ],
+ "served_fix": [
+  "claude-opus-5-5"
+ ],
+ "key_id": "k1905",
+ "edition": "1905-01",
+ "loc_id": "jan1905v147p1",
+ "images": [
+  191,
+  192
+ ],
+ "crops_written": 60,
+ "lines": 3244,
+ "flagged": 58,
+ "fixed": 57,
+ "format_repaired": 0,
+ "kept_with_note": 6,
+ "cost_read_usd": 1.996,
+ "cost_fix_usd": 0.8599,
+ "cost_usd": 2.8559,
+ "per_side": {
+  "0192_L": {
+   "lines": 815,
+   "flagged": 17,
+   "fixed": 17,
+   "format_repaired": 0,
+   "kept_with_note": 3,
+   "reasons": {
+    "capital code not in the allowed list": 2,
+    "5 fields instead of 6": 10,
+    "field shift: a rating code in the notes field": 5
+   }
+  },
+  "0191_L": {
+   "lines": 794,
+   "flagged": 4,
+   "fixed": 4,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "capital code not in the allowed list": 1,
+    "field shift: a rating code in the notes field": 2,
+    "7 fields instead of 6": 1
+   }
+  },
+  "0192_R": {
+   "lines": 807,
+   "flagged": 36,
+   "fixed": 35,
+   "format_repaired": 0,
+   "kept_with_note": 2,
+   "reasons": {
+    "field shift: a rating code in the notes field": 29,
+    "7 fields instead of 6": 6,
+    "credit code not in the allowed list": 1
+   }
+  },
+  "0191_R": {
+   "lines": 828,
+   "flagged": 1,
+   "fixed": 1,
+   "format_repaired": 0,
+   "kept_with_note": 1,
+   "reasons": {
+    "capital/credit pair not allowed by this edition's key": 1
+   }
+  }
+ },
+ "confidence": {
+  "0192_L": "C|unsure|Many margin symbols are small and guessed from the closest listed mark; the ‖ versus ▮ coal/grain marks and the ■/⊐ marks in particular are uncertain. A few blank or dash credit slots were hard to read. The first-crop town for the opening Zimmerman entries is unknown, so I used T|?.",
+  "0191_L": "C|unsure|Several margin symbols (slash-shaped cigar mark, coal mark, sawmill/lumber mark) were approximated; \"Colen[?] & Howell\" is partly illegible; the first town in c1_s1 is unknown; ILLINOIS running head not given an S line.",
+  "0192_R": "C|unsure|Single-bar coal/ice margin symbol mapped to ‖; slash cigar symbol mapped to ✓; right-edge ratings cut off in c5_s3 (Dailey, Farmers & Merchants' Bank, Farris, Gaston, Goodenough, Kiefhaber, Kincaid); town for column starts inferred from preceding columns; Lincoln heading not visible.",
+  "0191_R": "C|unsure|Margin symbols for cigar (pencil-like), coal (single bar) and a few others had no exact match in the list, so ✓ and ‖ were my approximations; La Prairie Center heading details (population, R.F.D. note) and a few partly obscured names are uncertain."
+ },
+ "missing_first_pass": {},
+ "meter": [
+  {
+   "rateLimitType": "seven_day",
+   "utilization": 0.86,
+   "status": "allowed_warning"
+  }
+ ],
+ "errors": []
+}
