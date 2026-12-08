@@ -36,6 +36,7 @@ def main():
     ap.add_argument("--town-pages", required=True); ap.add_argument("--index", required=True)
     ap.add_argument("--lines", required=True); ap.add_argument("--out", required=True)
     ap.add_argument("--bands", nargs="+", default=["0", "15"]); ap.add_argument("--states", nargs="*", default=None)
+    ap.add_argument("--dry-run", action="store_true", help="fetch no crops; report the strips' share of the text area")
     a = ap.parse_args()
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     op = gzip.open if a.town_pages.endswith(".gz") else open
@@ -93,7 +94,7 @@ def main():
             ystart = box[cur[0]].get(cur[1], (0, 0))[0]
         rows_t.append(dict(image=img, side=side, column=col, y=y, town=h["town"], county=h["county"], state=h["state"]))
 
-    meta = defaultdict(list); n = 0
+    meta = defaultdict(list); n = 0; area = [0]
     for (img, side, col), ss in sorted(spans.items()):
         ss.sort(); merged = []
         for y0, y1, t in ss:            # merge overlapping strips
@@ -113,7 +114,8 @@ def main():
             Y0, Y1 = max(0, int(y0 * k)), min(H, int(y1 * k))
             name = f"{a.vol}_{img:04d}_{side}_c{col}_s{s}.jpg"
             u = f"{loc.IIIF.format(id=a.vol, img=img)}/{x0},{Y0},{x1 - x0},{Y1 - Y0}/full/0/default.jpg"
-            if not (out / name).exists():
+            area[0] += (x1 - x0) * (Y1 - Y0)
+            if not a.dry_run and not (out / name).exists():
                 raw = out / (name + ".raw")
                 if not loc.get(u, raw):
                     sys.exit(f"crop fetch failed: {u}")
@@ -123,7 +125,14 @@ def main():
         json.dump(meta.get(img, []), open(out / f"{a.vol}_{img:04d}_crops.json", "w"), indent=1)
     with open(out.parent / "targets.csv", "w", newline="") as fh:
         w = csv.DictWriter(fh, ["image", "side", "column", "y", "town", "county", "state"]); w.writeheader(); w.writerows(rows_t)
+    for i in a.images:
+        page(i)
     full = sum(len(geo[i][s]) - 1 for i in a.images if i in geo for s in geo[i]) * 3
+    fa = 0
+    for i in a.images:
+        for s_, e in geo[i].items():
+            t_, b_ = box[i][s_]; fa += (e[-1] - e[0]) * 1.12 * (b_ - t_) * 1.08 * scale[i] ** 2
+    print(f"strip area {area[0] / max(fa, 1):.0%} of the full text area")
     print(f"{a.vol} {a.images}: {len(rows_t)} target towns, {n} strip crops (whole pages: ~{full} crops)")
 
 
