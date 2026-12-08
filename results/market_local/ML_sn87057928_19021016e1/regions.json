@@ -1,0 +1,200 @@
+{
+ "issue": "ML_sn87057928_19021016e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3642,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5349,
+   "ocr_real_words": 0.961,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.977,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4379,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3481,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5089,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7170,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6073,
+   "ocr_real_words": 0.965,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.973,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5104,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87057928_19021016_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.442,
+    0.526,
+    0.579,
+    0.633
+   ],
+   "ocr_hint": "property to-wit: 4o head cattle consisting of 4\nmilch cows, 15 heifers, 11 yearling steers, 2\nhead of spring calves and 1 good Short Hbrn\nbull, 2 lieul of good ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87057928_19021016_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.05,
+    0.168,
+    0.189,
+    0.254
+   ],
+   "ocr_hint": "Corrected every Thursday.\nWheat Mo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87057928_19021016_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.401,
+    0.373,
+    0.623,
+    0.506
+   ],
+   "ocr_hint": "Chicago, Oct 10.\u2014Quotations on the\nboard of trade to-day:\nWheat\u2014 Open. High. Low. Close.\nOctl .68% > .68% I .68% $ .68%\nDecS9A4 .70(4 .69% .70\nMay \u2022.70% .71% .7",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87057928_19021016_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.331,
+    0.594,
+    0.462,
+    0.774
+   ],
+   "ocr_hint": "Hamlin markets: Eggs, 18; butter,\nMabel Gleason,of Audubon, visited\nN, Corstensen of near Elkhorn, is\nMrs. R. F. Hansen went to Audubon\nMrs. C. Berg and son Art",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   1,
+   5,
+   8,
+   10
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   5,
+   8
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0142,
+  "audit": true
+ }
+}
