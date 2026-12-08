@@ -1,0 +1,69 @@
+{
+ "issue": "ML_sn84020107_19071015e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:0388"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:0389"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:0390"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:0391"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19071015_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.553,
+    0.853,
+    0.697,
+    0.98
+   ],
+   "ocr_hint": "Jan.l 16.25 16.25 15.95 16.97\nMay) 16.52 16.35 16.35\nWheat .94\nWhite corn.53\nYellow corn.53\nMixed corn \u2014..53\nWhite oats .45\nMixed oats .44",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.555,
+     0.273,
+     0.707,
+     0.553
+    ],
+    "ocr_hint": "l South Omaha Live Stock.\nCATTLE\u2014Receipts, 9,000. Mar Mar| -\n| Mar| ket steady. Native steers, $4.50\u00ae\n$7.00; cows and heifers, $2.75 @4. @4.I -\nI @4.I 50; 'west",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn84020107_19071015e1",
+ "pages_checked": [4],
+ "reports": [
+  {"page_seq": 4, "bbox": [0.563, 0.795, 0.69, 0.904], "distant": true, "heading": "Grain and Live Stock Markets. Chicago Cash Market.", "market_place": "Chicago", "rows": []},
+  {"page_seq": 4, "bbox": [0.563, 0.906, 0.69, 0.942], "distant": false, "heading": "Local Markets.", "market_place": "Beatrice",
+   "date_text": null, "source_text": null, "note": "Place assumed from paper's town (Beatrice).",
+   "rows": [
+    {"section": null, "commodity_text": "Wheat", "grade_text": null, "price_text": "94", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "White corn", "grade_text": null, "price_text": "53", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "Yellow corn", "grade_text": null, "price_text": "53", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "Mixed corn", "grade_text": null, "price_text": "53", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "White oats", "grade_text": null, "price_text": "45", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "Mixed oats", "grade_text": null, "price_text": "44", "per_text": null, "side": "unspecified", "legible": true}
+   ]}
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Distant filter dropped a 'South Omaha Live Stock' report on page 2 (approx box 0.555 0.273 0.707 0.553); not viewed, distant anyway. Chicago futures table furnished by Midland Grain and Stock Co., Beatrice."
+}
