@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn83040558_18780419e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4543,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9507,
+   "ocr_real_words": 0.971,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.98,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7435,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4381,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040558_18780419_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.7,
+    0.883,
+    0.846,
+    0.995
+   ],
+   "ocr_hint": "PRODUCE, ETC.,\nNo. 113 - Ma rket Squa re,\nFORT SCOTT. KANSAS",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040558_18780419_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.829,
+    0.422,
+    0.975,
+    0.529
+   ],
+   "ocr_hint": "Msar markets\nNo. 111, South Side Market Square.\nFORT SCOTT. - - A'J.V.S'JN.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.831,
+     0.682,
+     0.973,
+     0.997
+    ],
+    "ocr_hint": "BEEVES\u2014Native Steers.... $8 75 \u00ae $10.50\n\u2022 Texan and Cherokee .... \u00ae \u25a0 \u25a0\nSHEEP 5.60 \u00ae oco\nHOGS\u2014Live 3.75 \u00ae LOO\nCOTTON\u2014Middling \u00ae 10\u20194\nFLOUR\u2014Good to Choice.... 5.",
+    "distant_cities": [
+     "new york",
+     "st louis"
+    ]
+   }
+  ]
+ }
+}
