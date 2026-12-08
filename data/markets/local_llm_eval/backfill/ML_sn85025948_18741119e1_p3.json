@@ -1,0 +1,535 @@
+{
+ "issue": "ML_sn85025948_18741119e1",
+ "page_seq": 3,
+ "page_id": "sn85025948_18741119_e1_s03",
+ "quarters": [
+  "r2c2"
+ ],
+ "cost": 0.0077034600000000005,
+ "steps": [
+  {
+   "step": "locate",
+   "ok": true,
+   "text": "P\t1\nR\t1\t0.66 0.61 0.80 0.71\tD\tNew Yorker Geldmarkt.\tNew York\t\t\nR\t1\t0.66 0.72 0.80 0.80\tL\tColumbus Marktbericht.\tColumbus\tColumbus, 17. Nov. 1874.\t\t\n\t\tWeizen\t\t6.00-7.00\t\tu\t1\n\t\tRoggen\t\t1.00-1.15\t\tu\t1\n\t\tMais\t\t50-60\t\tu\t1\n\t\tHafer\t\t45-50\t\tu\t1\n\t\tGerste\t\t1.00\t\tu\t1\n\t\tKartoffeln\t\t75-1.00\t\tu\t1\n\t\tEier\t\t25-28 Cts.\t\tu\t1\n\t\tButter\t\t25-30\t\tu\t1\n\t\tSchwein\t\t18\t\tu\t1\n\t\tSchinken\t\t18-19\t\tu\t1\n\t\tSpeck\t\t16-20\t\tu\t1\nN\tColumbus Marktbericht taken as local (town produce market report; Columbus not in the distant big-city list). New Yorker Geldmarkt is a New York money-market table, recorded as distant with no rows. Other columns are German articles and ads, skipped."
+  },
+  {
+   "step": "read",
+   "ok": true,
+   "text": "P\t1\nR\t1\t0.73 0.68 0.85 0.84\tL\t\t\tGerman market price list (Fraktur); heading, place and date cut off at top of image; treated as local because the facing column carries this town's own news (Stadtrath, mayor, Columbus Garbage Company).\n\t\tWeizenmehl\tOrdinares\t$3.25—3.50\tper Barrel\tu\t1\n\t\tWeizenmehl\tsuperfeines\t$3.65—4.00\tper Barrel\tu\t1\n\t\tWeizenmehl\tExtra\t$4.65—4.90\tper Barrel\tu\t1\n\t\tWeizenmehl\tWinter-Familien\t$4.90—5.10\tper Barrel\tu\t1\n\t\tWeizenmehl\tFancy\t$5.40—6.25\tper Barrel\tu\t1\n\t\tWeizenmehl\tSpring\t$5.00 bis $5.50\tper Barrel\tu\t1\n\t\tRoggenmehl\t\t$5.15—5.40\tper Brl.\tu\t1\n\t\tBuchweizenmehl\t\t$7.00—7.50\tper Brl.\tu\t1\n\t\tMolasses\tNeuer New Orleans\t85—90 Cts\tper Gall.\tu\t1\n\t\tMolasses\tSirup Ordinärer\t40—45 Cts\tper Gall.\tu\t1\n\t\tMolasses\tSirup golden\t55—75 Cts\tper Gall.\tu\t1\n\t\tMolasses\tSirup extrafeinen\t80 Cts bis $1.00\tper Gall.\tu\t1\n\t\tMolasses\tSorghum\t50—55 Cts\tper Gall.\tu\t1\n\t\tObst\tGedörrtes Appel\t4—6½ Cts\tper Pfd.\tu\t1\n\t\tObst\tGedörrtes Pfirsiche (halbe)\t7—8½ Cts\tper Pfd.\tu\t1\n\t\tObst\tGedörrtes Pfirsiche (Viertel)\t5—5½ Cts\tper Pfd.\tu\t1\n\t\tObst\tGrüne Appel\t$1.75—3.50\tper Barrel\tu\t1\n\t\tDel\tLeinöl\t80—82 Cts\tper Gall.\tu\t1\n\t\tDel\tbestes Winter Lardöl\t$1.10—1.12\tper Gall.\tu\t1\n\t\tDel\tGerberöl\t80—83 Cts\tper Gall.\tu\t1\n\t\tDel\tNeatsfoot\t80—85 Cts\tper Gall.\tu\t1\n\t\tDel\traffinirtes Petroleum\t11½—12½ Cts\tper Gall.\tu\t1\n\t\tDel\tSchmieröl\t23—28 Cts\tper Gall.\tu\t1\n\t\tRindvieh\tAußerlesenes Vieh\t$6.00—___\t\tu\t1\n\t\tRindvieh\tprima\t$4.25—$5.00\t\tu\t1\n\t\tRindvieh\tmedium\t$3.25—4.00\t\tu\t1\n\t\tRindvieh\tcommon\t$2.25—3.00\t\tu\t1\n\t\tRindvieh\tBullen\t$2.25—4.00\t\tu\t1\n\t\tRindvieh\tMilchkühe\t$30—60\tper Stück\tu\t1\n\t\tRindvieh\tSaug-Kälber\t5½—7 Cts\tper Pfund\tu\t1\n\t\tSchweine\tOrdinaire und leichte\t$6.90—7.10\tper Ctr.\tu\t1\n\t\tSchweine\tschwere\t$7.20—7.40\tper Ctr.\tu\t1\n\t\tSchweine\tAußergewöhnlich schwere\t$7.50\t\tu\t1\n\t\tSchafe\tOrdinaire gute bis beste\t3—4½ Cts\tper Pfund\tu\t1\n\t\tSchafe\tLämmer\t4—5½ Cts\tper Pfund\tu\t1\n\t\tSchweinefleisch\tMeßport City\t$20.00\tper Barrel\tu\t1\n\t\tSchweinefleisch\tMeßport Country\t$___\tper Barrel\tu\t1\n\t\tBacon\tSchultern\t9[¼]—9½ Cts\tper Pfund\tu\t1\n\t\tBacon\tclare Rippenseiten\t13 Cts\tper Pfund\tu\t1\n\t\tBacon\tclare Seiten\t14 Cts\tper Pfund\tu\t1\n\t\tBezuckerte Schinken\tfür neue\t13—14 Cts\tper Pfd.\tu\t1\n\t\tSchweinesmalz\tfrisches\t13—13½ Cts\t\tu\t1\n\t\tGrünes Fleisch\tSchultern\t6¼ Cts\tper Pfd.\tu\t1\n\t\tGrünes Fleisch\tSeiten\t9¼ Cts\tper Pfd.\tu\t1\n\t\tGrünes Fleisch\tSchinken\t10½ Cts\tper Pfd.\tu\t1\n\t\tTalg\tCity\t8[⅜]—8½ Cts\tper Pfd.\tu\t1\n\t\tTalg\tCountry\t8—8¼ Cts\tper Pfd.\tu\t1\n\t\tWachs\tbestes gelbes\t25 Cts\tper Pfund\tu\t1\n\t\tWhisky\t\t98 Cts\tper Gallone\tu\t1\n\t\tWolle\tTubwasched\t50—52 Cts\tper Pfd.\tu\t1\n\t\tWolle\tOhio Fleece\t43—47 Cts\tper Pfd.\tu\t1\n\t\tWolle\tPulled Superfein\t35—38 Cts\tper Pfd.\tu\t1\n\t\tWolle\tungewaschene Combing\t35—39 Cts\tper Pfd.\tu\t1\n\t\tWolle\tUngewaschene Clothing\t32—34 Cts\tper Pfd.\tu\t1\nN\tTop of right column (heading, place, date and one partial line above Weizenmehl) is cut off in the image; that partial line was skipped. Printed blanks for the upper limit of \"außerlesenes Vieh\" and for \"Country\" mess pork are given as \"$___\". The commodity before \"City 8[⅜]—8½\" is read as \"Talg\" but the first letter is uncertain. A non-price comment \"Markt schwach und Preise nicht wesentlich verändert.\" appears between the flour entries and was not transcribed as a row."
+  }
+ ],
+ "zooms": [
+  [
+   0.61,
+   0.68,
+   0.85,
+   0.84
+  ]
+ ],
+ "reader": "qwen4",
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.73,
+    0.68,
+    0.85,
+    0.84
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": null,
+   "date_text": "German market price list (Fraktur); heading, place and date cut off at top of image; treated as local because the facing column carries this town's own news (Stadtrath, mayor, Columbus Garbage Company).",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Weizenmehl",
+     "grade_text": "Ordinares",
+     "price_text": "$3.25—3.50",
+     "per_text": "per Barrel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Weizenmehl",
+     "grade_text": "superfeines",
+     "price_text": "$3.65—4.00",
+     "per_text": "per Barrel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Weizenmehl",
+     "grade_text": "Extra",
+     "price_text": "$4.65—4.90",
+     "per_text": "per Barrel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Weizenmehl",
+     "grade_text": "Winter-Familien",
+     "price_text": "$4.90—5.10",
+     "per_text": "per Barrel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Weizenmehl",
+     "grade_text": "Fancy",
+     "price_text": "$5.40—6.25",
+     "per_text": "per Barrel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Weizenmehl",
+     "grade_text": "Spring",
+     "price_text": "$5.00 bis $5.50",
+     "per_text": "per Barrel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Roggenmehl",
+     "grade_text": null,
+     "price_text": "$5.15—5.40",
+     "per_text": "per Brl.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Buchweizenmehl",
+     "grade_text": null,
+     "price_text": "$7.00—7.50",
+     "per_text": "per Brl.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Molasses",
+     "grade_text": "Neuer New Orleans",
+     "price_text": "85—90 Cts",
+     "per_text": "per Gall.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Molasses",
+     "grade_text": "Sirup Ordinärer",
+     "price_text": "40—45 Cts",
+     "per_text": "per Gall.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Molasses",
+     "grade_text": "Sirup golden",
+     "price_text": "55—75 Cts",
+     "per_text": "per Gall.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Molasses",
+     "grade_text": "Sirup extrafeinen",
+     "price_text": "80 Cts bis $1.00",
+     "per_text": "per Gall.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Molasses",
+     "grade_text": "Sorghum",
+     "price_text": "50—55 Cts",
+     "per_text": "per Gall.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Obst",
+     "grade_text": "Gedörrtes Appel",
+     "price_text": "4—6½ Cts",
+     "per_text": "per Pfd.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Obst",
+     "grade_text": "Gedörrtes Pfirsiche (halbe)",
+     "price_text": "7—8½ Cts",
+     "per_text": "per Pfd.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Obst",
+     "grade_text": "Gedörrtes Pfirsiche (Viertel)",
+     "price_text": "5—5½ Cts",
+     "per_text": "per Pfd.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Obst",
+     "grade_text": "Grüne Appel",
+     "price_text": "$1.75—3.50",
+     "per_text": "per Barrel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Del",
+     "grade_text": "Leinöl",
+     "price_text": "80—82 Cts",
+     "per_text": "per Gall.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Del",
+     "grade_text": "bestes Winter Lardöl",
+     "price_text": "$1.10—1.12",
+     "per_text": "per Gall.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Del",
+     "grade_text": "Gerberöl",
+     "price_text": "80—83 Cts",
+     "per_text": "per Gall.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Del",
+     "grade_text": "Neatsfoot",
+     "price_text": "80—85 Cts",
+     "per_text": "per Gall.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Del",
+     "grade_text": "raffinirtes Petroleum",
+     "price_text": "11½—12½ Cts",
+     "per_text": "per Gall.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Del",
+     "grade_text": "Schmieröl",
+     "price_text": "23—28 Cts",
+     "per_text": "per Gall.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rindvieh",
+     "grade_text": "Außerlesenes Vieh",
+     "price_text": "$6.00—___",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rindvieh",
+     "grade_text": "prima",
+     "price_text": "$4.25—$5.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rindvieh",
+     "grade_text": "medium",
+     "price_text": "$3.25—4.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rindvieh",
+     "grade_text": "common",
+     "price_text": "$2.25—3.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rindvieh",
+     "grade_text": "Bullen",
+     "price_text": "$2.25—4.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rindvieh",
+     "grade_text": "Milchkühe",
+     "price_text": "$30—60",
+     "per_text": "per Stück",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rindvieh",
+     "grade_text": "Saug-Kälber",
+     "price_text": "5½—7 Cts",
+     "per_text": "per Pfund",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Schweine",
+     "grade_text": "Ordinaire und leichte",
+     "price_text": "$6.90—7.10",
+     "per_text": "per Ctr.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Schweine",
+     "grade_text": "schwere",
+     "price_text": "$7.20—7.40",
+     "per_text": "per Ctr.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Schweine",
+     "grade_text": "Außergewöhnlich schwere",
+     "price_text": "$7.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Schafe",
+     "grade_text": "Ordinaire gute bis beste",
+     "price_text": "3—4½ Cts",
+     "per_text": "per Pfund",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Schafe",
+     "grade_text": "Lämmer",
+     "price_text": "4—5½ Cts",
+     "per_text": "per Pfund",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Schweinefleisch",
+     "grade_text": "Meßport City",
+     "price_text": "$20.00",
+     "per_text": "per Barrel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Schweinefleisch",
+     "grade_text": "Meßport Country",
+     "price_text": "$___",
+     "per_text": "per Barrel",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "Schultern",
+     "price_text": "9[¼]—9½ Cts",
+     "per_text": "per Pfund",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "clare Rippenseiten",
+     "price_text": "13 Cts",
+     "per_text": "per Pfund",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bacon",
+     "grade_text": "clare Seiten",
+     "price_text": "14 Cts",
+     "per_text": "per Pfund",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bezuckerte Schinken",
+     "grade_text": "für neue",
+     "price_text": "13—14 Cts",
+     "per_text": "per Pfd.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Schweinesmalz",
+     "grade_text": "frisches",
+     "price_text": "13—13½ Cts",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Grünes Fleisch",
+     "grade_text": "Schultern",
+     "price_text": "6¼ Cts",
+     "per_text": "per Pfd.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Grünes Fleisch",
+     "grade_text": "Seiten",
+     "price_text": "9¼ Cts",
+     "per_text": "per Pfd.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Grünes Fleisch",
+     "grade_text": "Schinken",
+     "price_text": "10½ Cts",
+     "per_text": "per Pfd.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Talg",
+     "grade_text": "City",
+     "price_text": "8[⅜]—8½ Cts",
+     "per_text": "per Pfd.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Talg",
+     "grade_text": "Country",
+     "price_text": "8—8¼ Cts",
+     "per_text": "per Pfd.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wachs",
+     "grade_text": "bestes gelbes",
+     "price_text": "25 Cts",
+     "per_text": "per Pfund",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Whisky",
+     "grade_text": null,
+     "price_text": "98 Cts",
+     "per_text": "per Gallone",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wolle",
+     "grade_text": "Tubwasched",
+     "price_text": "50—52 Cts",
+     "per_text": "per Pfd.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wolle",
+     "grade_text": "Ohio Fleece",
+     "price_text": "43—47 Cts",
+     "per_text": "per Pfd.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wolle",
+     "grade_text": "Pulled Superfein",
+     "price_text": "35—38 Cts",
+     "per_text": "per Pfd.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wolle",
+     "grade_text": "ungewaschene Combing",
+     "price_text": "35—39 Cts",
+     "per_text": "per Pfd.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Wolle",
+     "grade_text": "Ungewaschene Clothing",
+     "price_text": "32—34 Cts",
+     "per_text": "per Pfd.",
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  }
+ ]
+}

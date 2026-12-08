@@ -1,0 +1,58 @@
+{
+ "issue": "ML_sn85034457_18701229e1",
+ "page_seq": 2,
+ "page_id": "sn85034457_18701229_e1_s02",
+ "quarters": [
+  "r2c2"
+ ],
+ "cost": 0.00359814,
+ "steps": [
+  {
+   "step": "locate",
+   "ok": true,
+   "text": "P\t1\nR\t1\t0.55 0.40 0.75 0.55\tL\tEATON MARKET\tEaton\t\t\n\t\tHogs\t\t6 cts\t\tu\t1\nN\tEaton Market is a local stock-yard report (hogs); the average-price word is faint (reads \"cts\", glyph could be \"ets\"); Quin's 448-hog shipment and the poultry/grain remarks carry no price; the \"Flax Straw Wanted\" ad (Eaton, $8-9 per ton) is a wanted ad, not a market report, so skipped."
+  },
+  {
+   "step": "read",
+   "ok": true,
+   "text": "P\t2\nR\t2\t0.74 0.67 0.86 0.75\tL\tEATON MAKET\tEaton\t\t\tLocal stock-yard report (narrative); heading probably 'EATON MARKET'; price is the average for hogs received by Deem & Co.\n\t\tHogs\t\t6 cts.\t\tu\t1\nN\tReport is a narrative market letter, not a table; '448 hogs' shipped by Messrs Quin is a quantity, not a price; other text on the image is unrelated news/ads and was skipped."
+  }
+ ],
+ "zooms": [
+  [
+   0.698,
+   0.624,
+   0.91,
+   0.788
+  ]
+ ],
+ "reader": "qwen4",
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.74,
+    0.67,
+    0.86,
+    0.75
+   ],
+   "distant": false,
+   "heading": "EATON MAKET",
+   "market_place": "Eaton",
+   "date_text": null,
+   "source_text": null,
+   "note": "Local stock-yard report (narrative); heading probably 'EATON MARKET'; price is the average for hogs received by Deem & Co.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "6 cts.",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  }
+ ]
+}

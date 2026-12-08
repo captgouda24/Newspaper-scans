@@ -1,0 +1,281 @@
+{
+ "issue": "ML_sn84028821_18721017e1",
+ "page_seq": 3,
+ "page_id": "sn84028821_18721017_e1_s03",
+ "quarters": [
+  "r2c1"
+ ],
+ "cost": 0.00675594,
+ "steps": [
+  {
+   "step": "locate",
+   "ok": true,
+   "text": "P\t1\nR\t1\t0.36 0.57 0.46 0.68\tL\tMillersburg Market.\tMillersburg\tOct. 16, 1872\t\tMillersburg is the paper's own town, so local.\n\t\tFLOUR\t$8 bbl. Retail\t8 60@9 00\t\tu\t1\n\t\tWHEAT\tWhite\t1 20@1 50\t& bush\tu\t1\n\t\tWHEAT\tRed\t1 [4]0@1 50\t& bush\tu\t1\n\t\tOATS\t\t50\tper bush (new)\tu\t1\n\t\tRYE\t\t60\t\tu\t1\n\t\tBARLEY\t\t50\t\tu\t1\n\t\tOATS\tnew\t25\t& bush\tu\t1\n\t\tTIMOTHY SEED\t\t3 00@3 25\t\tu\t1\n\t\tWHITE BEANS\t\t1 50\t\tu\t1\n\t\tPOTATOES\t\t12\t\tu\t1\n\t\tHAY\t\t8 00@9 00\t& ton\tu\t1\n\t\tSUGAR\t\t12\t& lbs. retail\tu\t1\n\t\tBUTTER\t(in roll)\t15\t& lb\tu\t1\n\t\tCHEESE\t\t12\t\tu\t1\n\t\tLARD\t\t6\t\tu\t1\n\t\tHAM\t\t7\t\tu\t1\n\t\tSHOULDERS\t\t7\t& lb\tu\t1\n\t\tTALLOW\t\t8\t\tu\t1\n\t\tCURED BACON\t\t8\t& lb\tu\t1\n\t\tHAMS\t\t8\t& lb\tu\t1\n\t\tBACON\t\t8\t& lb\tu\t1\n\t\tDRESSED HOGS\t\t3 50@4 00\t\tu\t1\n\t\tWOOD\t\t3 50@4 00\tper cord\tu\t1\nR\t1\t0.36 0.69 0.46 0.80\tD\tCleveland Money Market.\tCleveland\tOct. 16, 1872\t\t\nR\t1\t0.36 0.80 0.46 0.93\tD\tCleveland Market.\tCleveland\tOct. 16, 1872\t\t\nR\t1\t0.36 0.93 0.45 0.99\tD\tPittsburg Market.\tPittsburg\tOct. 16, 1872\t\t\nR\t1\t0.36 0.94 0.45 1.00\tD\tNew York Market.\tNew York\tOct. 16, 1872\t\t\nN\tCleveland, Pittsburg and New York are big-city markets, recorded as distant with no rows; Cleveland Money Market is a gold/silver buying-selling table. In the Millersburg list the red-wheat range middle digit is faint, read as [4]; several lines (clover seed, flax seed, dried apples, dried peaches) print no price and are omitted."
+  },
+  {
+   "step": "read",
+   "ok": true,
+   "text": "P\t3\nR\t3\t0.35 0.55 0.45 0.65\tL\tMillersburg Market.\tMillersburg\tOct. 16, 1872\t\t\n\t\tFLOUR\t\t8 60 9 00\tper bbl.\tu\t1\n\t\tWHEAT\tWhite\t1,50@1,60\tper bush.\tu\t1\n\t\tWHEAT\tRed\t1,40@1,50\tper bush\tu\t1\n\t\tCORN\t(new)\t35@40\tper bush\tu\t1\n\t\tRYE\t\t60\t\tu\t1\n\t\tBARLEY\t\t50\t\tu\t1\n\t\tOATS\tnew\t25\tper bush.\tu\t1\n\t\tTIMOTHY SEED\t\t3,00@3,25\t\tu\t1\n\t\tWHITE BEANS\t\t1 50\t\tu\t1\n\t\tPOTATOES\t\t50\t\tu\t1\n\t\tHAY\t\t8 60@9 00\tper ton\tu\t1\n\t\tEGGS\t\t15\tper doz.\tu\t1\n\t\tBUTTER\t(in roll)\t15\tper lb.\tu\t1\n\t\tCHEESE\t\t12\t\tu\t1\n\t\tLARD\t\t6\t\tu\t1\n\t\tHAMS\t\t12\t\tu\t1\n\t\tSHOULDERS\t\t8\tper lb.\tu\t1\n\t\tTALLOW\t\t7\t\tu\t1\n\t\tDRIED APPLES\t\t5\tper lb.\tu\t1\n\t\tRAGS\t\t[3]\tper lb.\tu\t1\n\t\tFEATHERS\t\t85\tper lb.\tu\t1\n\t\tSALT\t\t2 50\tper bbl. retail\tu\t1\n\t\tWOOL\t\t55@60\tper lb.\tu\t1\n\t\tWOOD\t\t3 50@4 00\tper cord\tu\t1\nR\t3\t0.35 0.65 0.45 0.71\tD\tCleveland Money Market.\tCleveland\tOct. 16, 1872\t\tSecurities (money) market, not produce; noted only.\nN\tCLOVER SEED, FLAX SEED, DRIED PEACHES and DRESSED HOGS lines have no price printed; RAGS price faint. A \"Cleveland Market.\" heading begins at the bottom edge (content continues off-page)."
+  }
+ ],
+ "zooms": [
+  [
+   0.31,
+   0.53,
+   0.51,
+   0.72
+  ]
+ ],
+ "reader": "qwen4",
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.35,
+    0.55,
+    0.45,
+    0.65
+   ],
+   "distant": false,
+   "heading": "Millersburg Market.",
+   "market_place": "Millersburg",
+   "date_text": "Oct. 16, 1872",
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "FLOUR",
+     "grade_text": null,
+     "price_text": "8 60 9 00",
+     "per_text": "per bbl.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "WHEAT",
+     "grade_text": "White",
+     "price_text": "1,50@1,60",
+     "per_text": "per bush.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "WHEAT",
+     "grade_text": "Red",
+     "price_text": "1,40@1,50",
+     "per_text": "per bush",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "CORN",
+     "grade_text": "(new)",
+     "price_text": "35@40",
+     "per_text": "per bush",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "RYE",
+     "grade_text": null,
+     "price_text": "60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "BARLEY",
+     "grade_text": null,
+     "price_text": "50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "OATS",
+     "grade_text": "new",
+     "price_text": "25",
+     "per_text": "per bush.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "TIMOTHY SEED",
+     "grade_text": null,
+     "price_text": "3,00@3,25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "WHITE BEANS",
+     "grade_text": null,
+     "price_text": "1 50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "POTATOES",
+     "grade_text": null,
+     "price_text": "50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "HAY",
+     "grade_text": null,
+     "price_text": "8 60@9 00",
+     "per_text": "per ton",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "EGGS",
+     "grade_text": null,
+     "price_text": "15",
+     "per_text": "per doz.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "BUTTER",
+     "grade_text": "(in roll)",
+     "price_text": "15",
+     "per_text": "per lb.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "CHEESE",
+     "grade_text": null,
+     "price_text": "12",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "LARD",
+     "grade_text": null,
+     "price_text": "6",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "HAMS",
+     "grade_text": null,
+     "price_text": "12",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SHOULDERS",
+     "grade_text": null,
+     "price_text": "8",
+     "per_text": "per lb.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "TALLOW",
+     "grade_text": null,
+     "price_text": "7",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "DRIED APPLES",
+     "grade_text": null,
+     "price_text": "5",
+     "per_text": "per lb.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "RAGS",
+     "grade_text": null,
+     "price_text": "[3]",
+     "per_text": "per lb.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "FEATHERS",
+     "grade_text": null,
+     "price_text": "85",
+     "per_text": "per lb.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SALT",
+     "grade_text": null,
+     "price_text": "2 50",
+     "per_text": "per bbl. retail",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "WOOL",
+     "grade_text": null,
+     "price_text": "55@60",
+     "per_text": "per lb.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "WOOD",
+     "grade_text": null,
+     "price_text": "3 50@4 00",
+     "per_text": "per cord",
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.35,
+    0.65,
+    0.45,
+    0.71
+   ],
+   "distant": true,
+   "heading": "Cleveland Money Market.",
+   "market_place": "Cleveland",
+   "date_text": "Oct. 16, 1872",
+   "source_text": null,
+   "note": "Securities (money) market, not produce; noted only.",
+   "rows": []
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn84029386_19071128e1",
+ "page_seq": 5,
+ "page_id": "sn84029386_19071128_e1_s05",
+ "quarters": [
+  "r2c1"
+ ],
+ "cost": 0.0051942,
+ "steps": [
+  {
+   "step": "locate",
+   "ok": true,
+   "text": "P\t1\nR\t1\t0.35 0.60 0.45 0.82\tL\tLocal Markets.\t\t\tGrain markets corrected every Thursday morning by W. B. Giles, grain and coal.\tLow-resolution image; many price digits faint, best reading given with brackets where unsure.\n\t\tButter good\t\t20\t\tu\t1\n\t\tEggs\t\t20\tper doz\tu\t0\n\t\tOld ducks\t\t85\t\tu\t0\n\t\tYoung ducks\t\t85\t\tu\t0\n\t\tOld chickens\t\t5[?]\t\tu\t0\n\t\tYoung chickens\t\t5[?]\t\tu\t0\n\t\tFlour\t\t1 50@2 75\tper 100 lbs\tu\t0\n\t\tHogs\t\t5[3]0\tper 100 lbs\tu\t0\n\t\tCows\t\t3 25@3 75\tper 100 lbs\tu\t0\n\t\tSteers\t\t3 50\tper 100 lbs\tu\t0\n\t\tPotatoes\t\t1 25\t\tu\t0\n\t\tNew Wheat\tNo. 2\t85\t\tu\t0\n\t\tWheat\tNo. 3\t75@80\t\tu\t0\n\t\tWheat\tNo. 4\t72@75\t\tu\t0\n\t\tWheat\trejected\t70\t\tu\t0\n\t\tCorn\t\t40\t\tu\t1\n\t\tRye\t\t40\t\tu\t1\n\t\tOats\t\t40\t\tu\t1\nR\t1\t0.35 0.82 0.45 0.89\tD\tBUTTER MARKET.\tKansas City; Chicago\t\t\t\nN\tThe \"BUTTER MARKET.\" block gives Kansas City and Chicago prices (distant cities), so recorded as distant with no rows; its bracketed note mentions local creamery butter but prints no clear local figure. Local Markets table is the paper's own town (corrected weekly by W. B. Giles). Image is faint; most price digits are uncertain."
+  },
+  {
+   "step": "read",
+   "ok": true,
+   "text": "P\t1\nR\t1\t0.35 0.77 0.50 0.86\tL\tLocal Markets.\t\t\tHeading \"Local Markets.\"; right edge of image cuts off price column; list continues below bottom edge.\n\t\tFlour\t\t2 50 0\tper 100 lbs.\tu\t1\n\t\tHogs\t\t5\tper 100 lbs.\tu\t1\n\t\tCows\t\t25 4 2\tper 100 lbs.\tu\t1\n\t\tSteers\t\t3 0\tper 100 lbs.\tu\t1\n\t\tNew Wheat\tNo. 2\t78 0\t\tu\t1\nN\tRight edge of image cuts off the price column; only partial prices visible. List continues below the bottom edge of the image."
+  }
+ ],
+ "zooms": [
+  [
+   0.3,
+   0.56,
+   0.5,
+   0.86
+  ]
+ ],
+ "reader": "qwen4",
+ "reports": [
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.35,
+    0.77,
+    0.5,
+    0.86
+   ],
+   "distant": false,
+   "heading": "Local Markets.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "Heading \"Local Markets.\"; right edge of image cuts off price column; list continues below bottom edge.",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Flour",
+     "grade_text": null,
+     "price_text": "2 50 0",
+     "per_text": "per 100 lbs.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "5",
+     "per_text": "per 100 lbs.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cows",
+     "grade_text": null,
+     "price_text": "25 4 2",
+     "per_text": "per 100 lbs.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Steers",
+     "grade_text": null,
+     "price_text": "3 0",
+     "per_text": "per 100 lbs.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "New Wheat",
+     "grade_text": "No. 2",
+     "price_text": "78 0",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  }
+ ]
+}

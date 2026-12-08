@@ -1,0 +1,294 @@
+{
+ "issue": "ML_sn87076601_19201230e1",
+ "page_seq": 7,
+ "page_id": "sn87076601_19201230_e1_s07",
+ "quarters": [
+  "r1c2",
+  "r2c1",
+  "r2c2"
+ ],
+ "cost": 0.0068781,
+ "steps": [
+  {
+   "step": "locate",
+   "ok": true,
+   "text": "P\t1 2 3\nR\t1\t0.05 0.30 0.27 0.36\tD\tNEW YORK HAY MARKET\tNew York\t\t\nR\t1\t0.05 0.36 0.27 0.41\tD\tNEW YORK WOOL MARKET\tNew York\t\t\nR\t1\t0.05 0.41 0.27 0.58\tD\tCHICAGO GRAIN OPENING\tChicago\t\t\nR\t1\t0.05 0.58 0.27 0.72\tD\tCHICAGO GRAIN CLOSING\tChicago\t\t\nR\t1\t0.05 0.72 0.27 0.86\tD\tTOLEDO GRAIN MARKET\tToledo\t\t\nR\t1\t0.05 0.86 0.27 1.00\tD\tCHICAGO UNION STOCK YARDS\tChicago\t\t\nR\t1\t0.28 0.50 0.50 0.72\tD\tCLEVELAND LIVE STOCK\tCleveland\t\t\nR\t1\t0.28 0.90 0.50 1.00\tD\tPITTSBURGH LIVE STOCK\tPittsburgh\t\t\nR\t1\t0.51 0.57 0.96 0.70\tL\tBUCYRUS CITY MARKETS\tBucyrus\tThursday, December 30, 1920.\t\n\tGrain and Seeds\tWheat\t\t$1.75\tper 100 lb\tu\t1\n\tGrain and Seeds\tCorn\t\t\t1.00\tper 100 lb\tu\t1\n\tGrain and Seeds\tOats\t\t\t.40\t\tu\t1\n\tGrain and Seeds\tRye\t\t\t1.50\t\tu\t1\n\tGrain and Seeds\tNew barley\t\t\t.90\t\tu\t1\n\tGrain and Seeds\tTimothy seed\t\t\t3.00\t\tu\t1\n\tGrain and Seeds\tRed clover\t\t\t10.00\t\tu\t1\n\tGrain and Seeds\tAlsike clover\t\t\t12.00\t\tu\t1\n\tGrain and Seeds\tHay on track\t\t\t20.00\t\tu\t1\n\tPotatoes, Retail\tPotatoes\tneck\t.50\t\tu\t1\n\tPotatoes, Retail\tPotatoes\tbushel\t1.30\t\tu\t1\n\tButter and Eggs\tEggs\t\tpaying .60\t\tb\t1\n\tButter and Eggs\tEggs\t\tselling .50\t\ts\t1\n\tButter and Eggs\tCreamery butter\t\tselling .60\t\ts\t1\n\tButter and Eggs\tCountry butter\t\tpaying .45@.50\t\tb\t1\n\tLocal Flour Market\tSmall sacks\t24[½] pounds\t1.[5]0\t\tu\t1\n\tLocal Flour Market\tLarge sacks\t49 pounds\t.40\t\tu\t1\n\tLive Poultry, Paying\tFowls and springers\tover four pounds\t.25\t\tb\t1\n\tLive Poultry, Paying\tFowls and springers\tunder\t.21\t\tb\t1\n\tLive Poultry, Paying\tTurkeys\t\t\t.35\t\tb\t1\n\tLive Poultry, Paying\tGeese\t\t\t.20\t\tb\t1\n\tLive Poultry, Paying\tDucks\t\t\t.20\t\tb\t1\n\tLive Poultry, Paying\tOld roosters\t\t\t.11\t\tb\t1\nR\t2\t0.83 0.62 0.99 0.80\tL\tBUCYRUS LIVE STOCK\tBucyrus\t\t\n\tCattle\t\t\t7.00@9.00\t\tu\t1\n\tCalves\t\t\t12.00\t\tu\t1\n\tSheep\t\t\t2.00@3.00\t\tu\t1\n\tLambs\t\t\t10.00\t\tu\t1\n\tHeavy hogs\t\t\t9.00\t\tu\t1\n\tLight hogs and pigs\t\t\t9.00\t\tu\t1\n\tRoughs\t\t\t6.50\t\tu\t1\n\tStags\t\t\t5.50\t\tu\t1\nR\t2\t0.83 0.80 0.99 0.93\tD\tTOLEDO UNION STOCK YARDS\tToledo\t\t\nR\t2\t0.83 0.93 0.99 1.00\tD\tCLEVELAND PRODUCE MARKET\tCleveland\t\t\nN\tToledo, Cleveland and Pittsburgh treated as distant big-city markets; Bucyrus is the paper's home town so its City Markets and Live Stock reports are local. Some digits faint (e.g. Small sacks price) bracketed."
+  },
+  {
+   "step": "read",
+   "ok": true,
+   "text": "P\t7\nR\t7\t0.46 0.53 0.71 0.74\tL\t\t\t\tLivestock market report; heading and town not visible in this crop; recorded as local per rule (unsure whether local or distant stock-yard report).\n\t\tPacking sheep\tsmooth\t4.50@9.30\t\tu\t1\n\t\tPigs\t\t9.75@10.45\t\tu\t1\n\t\tBeef steers\tchoice and prime\t12.00@13.25\t\tu\t1\n\t\tBeef steers\tmedium and good\t11.50@12.00\t\tu\t1\n\t\tBeef steers\tlight weight, good and choice\t10.50@12.50\t\tu\t1\n\t\tBeef steers\tcommon and medium\t7.50@10.50\t\tu\t1\n\t\tButcher cattle, heifers\t\t5.35@10.50\t\tu\t1\n\t\tCows\t\t5.00@9.25\t\tu\t1\n\t\tBulls\t\t5.00@8.00\t\tu\t1\n\t\tCanners and cutters, cows and\t\t3.25@5.00\t\tu\t1\n\t\tCanner steers\t\t4.00@5.75\t\tu\t1\n\t\tVeal calves\tlight and handy-weights\t10.00@12.50\t\tu\t1\n\t\tFeeder steers\t\t6.25@9.00\t\tu\t1\n\t\tStocker steers\t\t4.25@8.00\t\tu\t1\n\t\tStocker cows and heifers\t\t4.25@6.25\t\tu\t1\n\t\tLambs\t(84 pounds down)\t10.50@12.25\t\tu\t1\n\t\tCulls and common\t\t8.00@10.25\t\tu\t1\n\t\tYearling wethers\t\t8.00@10.25\t\tu\t1\n\t\tEwes\t\t4.25@5.25\t\tu\t1\n\t\tCull to common\t\t2.00@3.50\t\tu\t1\n\t\tBreeding ewes\t\t4.00@5.50\t\tu\t1\n\t\ter and common\t\t8.50@10.50\t\tu\t1\n\t\tCommon to good fat bulls\t\t6.00@6.00\t\tu\t1\n\t\tCommon to good fat cows\t\t6.00@8.00\t\tu\t1\n\t\tHeifers\t\t8.50@10.00\t\tu\t1\n\t\tFresh cows and springers\t\t60@120\t\tu\t1\n\t\tVeal calves\t\t18.50\t\tu\t1\nN\tTop and bottom lines of the report are cut off by the crop; heading, town and date not visible. \"Receipts\" and \"Market, steady\" lines are not prices and were not transcribed. The middle-column first line is a fragment (\"er and common\")."
+  }
+ ],
+ "zooms": [
+  [
+   0.46,
+   0.53,
+   1,
+   0.74
+  ]
+ ],
+ "reader": "qwen4",
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.46,
+    0.53,
+    0.71,
+    0.74
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": null,
+   "date_text": null,
+   "source_text": "Livestock market report; heading and town not visible in this crop; recorded as local per rule (unsure whether local or distant stock-yard report).",
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Packing sheep",
+     "grade_text": "smooth",
+     "price_text": "4.50@9.30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Pigs",
+     "grade_text": null,
+     "price_text": "9.75@10.45",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Beef steers",
+     "grade_text": "choice and prime",
+     "price_text": "12.00@13.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Beef steers",
+     "grade_text": "medium and good",
+     "price_text": "11.50@12.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Beef steers",
+     "grade_text": "light weight, good and choice",
+     "price_text": "10.50@12.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Beef steers",
+     "grade_text": "common and medium",
+     "price_text": "7.50@10.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butcher cattle, heifers",
+     "grade_text": null,
+     "price_text": "5.35@10.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cows",
+     "grade_text": null,
+     "price_text": "5.00@9.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Bulls",
+     "grade_text": null,
+     "price_text": "5.00@8.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Canners and cutters, cows and",
+     "grade_text": null,
+     "price_text": "3.25@5.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Canner steers",
+     "grade_text": null,
+     "price_text": "4.00@5.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Veal calves",
+     "grade_text": "light and handy-weights",
+     "price_text": "10.00@12.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Feeder steers",
+     "grade_text": null,
+     "price_text": "6.25@9.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Stocker steers",
+     "grade_text": null,
+     "price_text": "4.25@8.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Stocker cows and heifers",
+     "grade_text": null,
+     "price_text": "4.25@6.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lambs",
+     "grade_text": "(84 pounds down)",
+     "price_text": "10.50@12.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Culls and common",
+     "grade_text": null,
+     "price_text": "8.00@10.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Yearling wethers",
+     "grade_text": null,
+     "price_text": "8.00@10.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Ewes",
+     "grade_text": null,
+     "price_text": "4.25@5.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Cull to common",
+     "grade_text": null,
+     "price_text": "2.00@3.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Breeding ewes",
+     "grade_text": null,
+     "price_text": "4.00@5.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "er and common",
+     "grade_text": null,
+     "price_text": "8.50@10.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Common to good fat bulls",
+     "grade_text": null,
+     "price_text": "6.00@6.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Common to good fat cows",
+     "grade_text": null,
+     "price_text": "6.00@8.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Heifers",
+     "grade_text": null,
+     "price_text": "8.50@10.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Fresh cows and springers",
+     "grade_text": null,
+     "price_text": "60@120",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Veal calves",
+     "grade_text": null,
+     "price_text": "18.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  }
+ ]
+}
