@@ -196,6 +196,15 @@ def _clear_interrupted_git():
     a rebase or merge, with summary files unmerged; every later command would then fail. Abort it: the worktree is
     reset to the branch next anyway, and the killed command's change was either pushed already or is redone."""
     g = WT / ".git"
+    il = g / "index.lock"
+    # a command killed mid-git (feeder's 600 s timeout, lanes.py stopping a reader) leaves index.lock behind and every
+    # later git command fails. Holding the queue lock, no other queue command can be using it; without the lock,
+    # only a lock older than 2 minutes is taken as stale.
+    try:
+        if il.exists() and (HAVE_LOCK[0] or time.time() - il.stat().st_mtime > 120):
+            il.unlink()
+    except OSError:
+        pass
     if (g / "rebase-merge").exists() or (g / "rebase-apply").exists():
         sh("git", "rebase", "--abort", check=False)
     if (g / "MERGE_HEAD").exists():
@@ -246,6 +255,8 @@ def push_change(paths, message, retries=12):
     sh("git", "add", "-A", *paths)
     sh("git", "commit", "--quiet", "-m", message + TRAILER)
     for n in range(retries):
+        if claim_late():
+            break       # a claim past its time limit: give up cleanly (sync below) rather than be killed mid-git
         pr = sh("git", "push", "--quiet", "origin", f"HEAD:{BRANCH}", check=False)
         if pr.returncode == 0:
             return True
@@ -934,8 +945,21 @@ def activity(done, claims, states, by_type, local):
                                                  if b and (t - b).total_seconds() <= 86400]) for x in per.values()), 1)}
 
 
-def write_status():
-    """STATUS.md on queue-state: counts, people, work in progress, recent finishes. Rewritten on every queue action."""
+STATUS_EVERY = float(os.environ.get("QUEUE_STATUS_EVERY", "300"))   # seconds; 0 rebuilds on every action
+
+
+def write_status(force=False):
+    """STATUS.md, status.json and progress.json on queue-state: counts, people, work in progress, recent finishes.
+    Rebuilt by a queue action only when the copy on the branch is more than STATUS_EVERY seconds old (or with force,
+    by `status` and `check`): a rebuild reads every task, claim and done file (about 20,000 files, ~20 s on Windows),
+    and rebuilding on every action made every push conflict and every busy-queue command slow."""
+    if not force and STATUS_EVERY > 0:
+        try:
+            g = json.loads((WT / "status.json").read_text()).get("generated")
+            if g and (now() - dt.datetime.fromisoformat(g)).total_seconds() < STATUS_EVERY:
+                return "\n".join((WT / "STATUS.md").read_text().splitlines()[:12])
+        except Exception:
+            pass
     tasks = load_tasks()
     by_type, states = {}, {}
     for t in tasks:
@@ -978,7 +1002,7 @@ def write_status():
     for c in claims:
         if states.get(c.get("task_id")) in ("claimed", "stale"):
             q = P(c.get("who")); q["open"] += 1; q["last"] = max(q["last"], c.get("claimed_at", ""))
-    L = [f"# Queue status", "", f"Generated {now():%Y-%m-%d %H:%M} UTC, after the latest queue action. "
+    L = [f"# Queue status", "", f"Generated {now():%Y-%m-%d %H:%M} UTC (rebuilt at most every {STATUS_EVERY / 60:.0f} minutes by queue actions). "
          "It updates whenever anyone checks setup, claims, finishes or releases a task.", "",
          "## Tasks", "", "| Task type | Open | Held | Pilot (owner only) | In progress | Stale claims | Done |",
          "|---|---:|---:|---:|---:|---:|---:|"]
@@ -1084,7 +1108,7 @@ def cmd_check(a):
     else:
         ok = False
         print("FAILED  could not push to the queue branch.\n  " + push_refusal_advice(LAST_PUSH_ERROR, a.who))
-    print(write_status())
+    print(write_status(force=True))
     print("\nSETUP OK" if ok else "\nSETUP INCOMPLETE: fix the FAILED lines above before claiming work.")
     g = model_gate(a.who, "market_local")
     if g:
@@ -1319,6 +1343,7 @@ def cmd_claim(a):
         print(g)
         sys.exit(9)
     n = max(1, int(getattr(a, "batch", 1) or 1))
+    CLAIM_DEADLINE[0] = time.time() + CLAIM_SECONDS
     got = []
     if getattr(a, "unattended", False) and not a.pilot:
         got = resume_own(a, n)
@@ -1331,7 +1356,7 @@ def cmd_claim(a):
         n = min(n, len(got) + max(left, 0))
     if n - len(got) > 1 and not a.pilot:
         got += claim_many(a, n - len(got))
-    while len(got) < n:
+    while len(got) < n and not claim_late():
         r = claim_one(a, quiet_empty=bool(got))
         if r is None:
             break
@@ -1345,10 +1370,25 @@ def cmd_claim(a):
                                   "Finish each task with its own `done`."}, indent=1))
 
 
+# A claim gives up after CLAIM_SECONDS (QUEUE_CLAIM_SECONDS), returning what it has: feeder.py kills a claim at 600 s,
+# and a kill mid-git leaves the worktree locked. Without a limit, 6 batch attempts and then up to 8 single attempts
+# per task, each with up to 12 pushes, ran for half an hour on a busy queue (2026-12-07 report).
+CLAIM_SECONDS = float(os.environ.get("QUEUE_CLAIM_SECONDS", "420"))
+CLAIM_DEADLINE = [float("inf")]
+
+
+def claim_late():
+    return time.time() > CLAIM_DEADLINE[0]
+
+
 def claim_many(a, n):
     """Claim up to n tasks in ONE commit and push (claiming one at a time costs a push, about 5 s, per task).
     Returns the claimed task dicts, possibly fewer than n; [] when nothing is open."""
     for attempt in range(6):
+        if claim_late():
+            return []
+        if attempt:
+            time.sleep(random.uniform(0.5, 2.0))    # machines that collided keep colliding if they retry in step
         tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
         open_ = [t for t in tasks if t["status"] == "ready" and task_state(t) in ("ready", "stale")
                  and calibrated(a.who, t["type"])]
@@ -1397,6 +1437,10 @@ def claim_many(a, n):
 
 def claim_one(a, quiet_empty=False):
     for attempt in range(8):
+        if claim_late():
+            return None
+        if attempt:
+            time.sleep(random.uniform(0.5, 2.0))    # machines that collided keep colliding if they retry in step
         tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
         want = ("pilot",) if a.pilot else ("ready",)
         open_ = [t for t in tasks if t["status"] in want and task_state(t) in (t["status"], "stale")]
@@ -1643,8 +1687,11 @@ def cmd_sync(a):
 
 def cmd_status(a):
     ensure_worktree()
-    print(write_status())
+    print(write_status(force=True))
     push_change(["STATUS.md", "status.json", "progress.json"], "queue: status refresh")
+
+
+HAVE_LOCK = [False]     # set by __main__ once take_lock() holds the per-worktree queue lock
 
 
 def take_lock():
@@ -1722,6 +1769,7 @@ if __name__ == "__main__":
                            help="total tokens this task used: the sum of the token counts its subagents reported")
     a = p.parse_args()
     _lock = take_lock()     # keep a reference: the lock lasts as long as the file stays open
+    HAVE_LOCK[0] = _lock is not None
     {"check": cmd_check, "claim": cmd_claim, "done": cmd_done, "done-many": cmd_done_many, "release": cmd_release, "status": cmd_status,
      "calibrate": cmd_calibrate, "calibrate-score": cmd_calibrate_score, "checkpoint": cmd_checkpoint,
      "sync": cmd_sync}[a.cmd](a)
