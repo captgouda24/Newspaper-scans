@@ -1,0 +1,177 @@
+{
+ "issue": "ML_sn85038161_19101229e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4180,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6093,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.076,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3594,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2854,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2676,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3086,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3705,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4302,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038161_19101229_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.031,
+    0.277,
+    0.195,
+    0.393
+   ],
+   "ocr_hint": "Salt a 1\nHams. city ougar cured, lb 16a\nBeeves, cwt gross 1 00a i oo\nBeeves shipping I sua i Ml\nSheep and Lambs, per cwt s ooa\nHogs, cwt., gross 5 60s 0 40\nStoc",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038161_19101229_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.051,
+    0.125,
+    0.183,
+    0.233
+   ],
+   "ocr_hint": "HILLSBORO MARKETS.\nUILLSDORO, Dec. ST 1910\nRetail Grocers.\nBUYING PIUOIS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   7
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0137,
+  "audit": true
+ }
+}
