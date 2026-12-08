@@ -1,13 +1,37 @@
 # Working on the Newspaper-scans queue
 
-> **Start here.** Clone the repository, then from its folder run `python3 scripts/doctor.py --who "Your Name"` (Windows: `py scripts\doctor.py --who "Your Name"`). Fix each `FAILED` line as it says and run it again until its last line is `READY`; it then prints the command to start with. The work right now is local market prices (`market_local`). Claude users: `python3 scripts/lanes.py --who "Your Name" --engine claude --lanes 20` from a terminal, or the feeder loop in "What the session does" below inside one Claude Code chat. Codex and Gemini users: follow `AGENTS.md`. Don't pick Dun or ads tasks unless the owner asks.
+> **Start here.** Clone the repository, then from its folder run `python3 scripts/doctor.py --who "Your Name"` (Windows: `py scripts\doctor.py --who "Your Name"`). Fix each `FAILED` line as it says and run it again until its last line is `READY`; it then prints the command to start with. The work right now is local market prices (`market_local`). **Best place to run it: a Claude Code cloud session** (see "Run it in a cloud session" below). Claude users: `python3 scripts/lanes.py --who "Your Name" --engine claude --lanes 20` from a terminal, or the feeder loop in "What the session does" below inside one Claude Code chat. Codex and Gemini users: follow `AGENTS.md`. Don't pick Dun or ads tasks unless the owner asks.
+
+## Run it in a cloud session (recommended)
+
+A Claude Code cloud session at [claude.ai/code](https://claude.ai/code) is the fastest and most predictable place to run the
+local-market work: a fresh machine with 4 CPUs and 16 GB, steady internet, no laptop going to sleep, and the same setup
+for everyone, so problems are easy to diagnose. Measured 2026-12-08: one cloud session ran about 250–350 issues an hour;
+laptops on the dashboard ran 40–130.
+
+**Once, set up the environment** (claude.ai/code → the environment menu → edit, or a new environment):
+- Network access: limited, package managers allowed, and these allowed hosts: `www.loc.gov`, `tile.loc.gov`,
+  `chroniclingamerica.loc.gov`, `huggingface.co`, `us.aws.cdn.hf.co`, `github.com`. Without `us.aws.cdn.hf.co` the
+  Hugging Face downloads hang (the pre-located OCR in the repo still works); without `chroniclingamerica.loc.gov` bulk
+  OCR downloads fail.
+- Repository: `captgouda24/Newspaper-scans`, and GitHub connected (claude.ai Settings → Connectors) so it can push.
+
+**Then each time, open a new session on that environment and send one prompt:**
+
+> Run `python3 scripts/doctor.py --who "Your Name"` and fix anything it reports until it prints READY. Then start
+> `python3 scripts/lanes.py --who "Your Name" --engine claude --lanes 32` in the background, detached (setsid nohup),
+> and keep checking it every 20 minutes: report issues per hour, restart it if it stopped, and tell me if anything fails.
+
+32 lanes fit a cloud machine's 16 GB (each Claude reader uses about 200 MB); don't run other heavy jobs (bulk
+downloads) in the same session. Keep the chat open while it works; for overnight runs see "Keep it running while
+you're away" below.
 
 This guide is for collaborators who give some of their weekly Claude usage to the project. Each person runs tasks in **their own** Claude Code session, on their own account. A shared queue makes sure two people never work on the same task.
 
 ## One-time setup (for the human)
 1. The repository is public, so anyone can read it. To claim and push work you need write access: send the project owner your GitHub username and ask to be added as a collaborator, then accept the invitation to `captgouda24/Newspaper-scans` (by email, or at github.com/captgouda24/Newspaper-scans/invitations).
 2. In Claude, connect GitHub (claude.ai Settings → Connectors) so your cloud sessions can push to the repo.
-3. Your computer or cloud environment needs network access to `www.loc.gov`, `tile.loc.gov`, `huggingface.co` and `github.com`. If the doctor reports one blocked, add those hosts to your environment's allowed hosts (cloud) or try another network (some VPNs and office networks get a bot-check page from loc.gov).
+3. Your computer or cloud environment needs network access to `www.loc.gov`, `tile.loc.gov`, `chroniclingamerica.loc.gov`, `huggingface.co`, `us.aws.cdn.hf.co` and `github.com`. If the doctor reports one blocked, add those hosts to your environment's allowed hosts (cloud) or try another network (some VPNs and office networks get a bot-check page from loc.gov).
 4. Run `python3 scripts/doctor.py --who "Your Name"` until it prints `READY`. Use the same `--who` every time; it is how your work is counted on the dashboard.
 
 ## What is open now
