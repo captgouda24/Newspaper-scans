@@ -1,0 +1,60 @@
+{
+ "issue": "ML_sn84020107_18910518e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0008"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0009"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0010"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0011"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18910518_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.393,
+    0.673,
+    0.526,
+    0.914
+   ],
+   "ocr_hint": "WHEAT\u2014July, $1.01%; September, 96%c.\nCORN\u2014July, 68c.\nOATS\u2014September, 36%c.\nPORN\u2014September, $11.65.\nLARD\u2014July, $6.50; September, $6.72%.\nSHORT-RIES\u2014July, $6.00; ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
