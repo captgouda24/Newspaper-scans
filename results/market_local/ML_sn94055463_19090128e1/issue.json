@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn94055463_19090128e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [
+   17
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "regions.json lists no regions (screen says 1; page 9 shows candidates 1 but no region was given). Only page in pages_without_ocr is 17; overview fetch failed: loc.gov says the issue has only 16 pages, page 17 does not exist. Page metadata looks mixed (iiif bases from different batches/papers). No images read; no market report found."
+}
