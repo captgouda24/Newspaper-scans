@@ -1,0 +1,115 @@
+{
+ "issue": "ML_sn85038115_18850120e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7528,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8574,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.082,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6747,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7558,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.179,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18850120_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.387,
+    0.508,
+    0.514,
+    0.632
+   ],
+   "ocr_hint": "OKOCERY MARKET.\nOOBBECTED WBSKIT BY T. 8CBFW tniB. JB & BUO\nFlour, per bbl, ohoioe $1 S0a4 75\n\" i \" sack S$a6n\nWheat, per baab.il, new 75a80\nOats, per bushel,' ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.387,
+     0.706,
+     0.515,
+     0.977
+    ],
+    "ocr_hint": "Potatoes per bushel 50 60\nOuious per buihal ..... ... 40 SO\nJan. 19 Catsk 3ale per ponnd\nSheep 3alo per ponnd. Hogs 8$a4 per\npound gross.\nJan. 16 Flour 2 70a575",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0038,
+  "audit": false
+ }
+}
