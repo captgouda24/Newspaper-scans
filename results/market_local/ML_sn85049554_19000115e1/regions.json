@@ -1,0 +1,191 @@
+{
+ "issue": "ML_sn85049554_19000115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6095,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5099,
+   "ocr_real_words": 0.826,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5472,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5595,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3136,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4469,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4874,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4585,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049554_19000115_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.301,
+    0.659,
+    0.442,
+    0.772
+   ],
+   "ocr_hint": "prices: .....\n\u2022\\Vheat\u201453@a4.\nOats\u2014IH.\nNew corn\u2014\"2.\nRye \u201441.\nBarley\u201427.\nHay\u2014Tame, 0.50 whd, 8.30, selling",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85049554_19000115_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.301,
+    0.811,
+    0.443,
+    0.954
+   ],
+   "ocr_hint": "lowing following prices for country produce:\nPotatoes\u201425 cents per bushel\nBeans\u20141.7515-2.00 per bushel in trade.\nEggs\u201417 cents in trade.\nButler\u2014Dairy. 20\u00ae21 cen",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   6,
+   8,
+   10
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "box": [
+     0.298,
+     0.355,
+     0.44,
+     0.496
+    ],
+    "ocr_hint": "MARKETS BY WIRE\nChicago Lt ve 5tsclc.\nleady, others a shade lower\n4: cows. -l.s5 Tex-\nJ-lous -Kstimated ?ct-jp:s, 37,hmi\nactjve shade highvi\" im:i d. 1.5orri4.T",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   6,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   8
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00373,
+  "audit": false
+ }
+}
