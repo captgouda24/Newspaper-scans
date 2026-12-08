@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn85026421_18800318e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2082,
+   "ocr_real_words": 0.72,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.666,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19070105-19081226:ocr:0123b"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2521,
+   "ocr_real_words": 0.813,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19070105-19081226:ocr:0125a"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4933,
+   "ocr_real_words": 0.387,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.372,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0412a"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3264,
+   "ocr_real_words": 0.328,
+   "ocr_clean": 0.8,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.268,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0412b"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18800318_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.365,
+    0.596,
+    0.589,
+    0.8
+   ],
+   "ocr_hint": "Wheat per bushel ..1 00 ( 1 25\nPotatoes; nw ...... . . . . 50 to 00\nrorK per in c BILLHEADS,\nAonlos. llrltxl ner lit 10 to VIXr\nBeans per bush i . i u ..... 1 2",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18800318_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.591,
+    0.249,
+    0.717,
+    0.398
+   ],
+   "ocr_hint": "READY MARKETS!\nMichigan Offers Greater Ad van\ntagcB to Intelligent Farmers of Small\nMeans than either the West or South!\nTITL E F miFE CT.\nSeBd for Pamphlets En",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
