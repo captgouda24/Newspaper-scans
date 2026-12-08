@@ -1,0 +1,83 @@
+{
+ "issue": "ML_sn92056106_18750818e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18750818_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.545,
+    0.088,
+    0.769,
+    0.244
+   ],
+   "ocr_hint": "sells roadily at quotations given to-wlt\nG0@C2. There is but little Barley in\nmarket, and tho quality is so hard to\ngrade that a regular prico for the new LEGAL",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18750818_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.545,
+    0.307,
+    0.762,
+    0.47
+   ],
+   "ocr_hint": "quotations are substantially correct:\nWool, fleeco washed. :7aXS nnwash nnwashed, - WM II CALftWKLI..\ned, nnwashed, fine, heavy to light. 2la25e un unwashed, -\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.755,
+     0.22,
+     0.978,
+     0.58
+    ],
+    "ocr_hint": "in not discounting their drafts as was Milwaukee Market\ntheir custom, bnt it is thought they\nwill continue business to-morrow. MILWAUKEE, Ang. 17.\nNEW YORK, Aug",
+    "distant_cities": [
+     "milwaukee"
+    ]
+   }
+  ]
+ }
+}
