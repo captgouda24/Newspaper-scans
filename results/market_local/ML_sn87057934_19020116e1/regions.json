@@ -1,0 +1,209 @@
+{
+ "issue": "ML_sn87057934_19020116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3875,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5392,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4962,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4218,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3135,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2520,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4961,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3835,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87057934_19020116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.613,
+    0.304,
+    0.778,
+    0.408
+   ],
+   "ocr_hint": "Pony. 60 Head of Cattle 13 Cows. 4 two twoyear-old -\nyear-old twoyear-old Steers, 9 Heifers, 2 years old 20\niearUng Heifers, 13 Spring Calves, 1 Bull.\nHead of S",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87057934_19020116_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.077,
+    0.098,
+    0.242,
+    0.196
+   ],
+   "ocr_hint": "Market on Tuesday.\u2014Hogs, $5.80\neorn, 53c oats, 41c butter, lGc eggs,\n20c chicken, (Uc turkey, 9ic, ducks 0c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87057934_19020116_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.294,
+    0.704,
+    0.486,
+    0.809
+   ],
+   "ocr_hint": "Oil Meal, perewt $1.65\nBurbank Potatoes, sand grown, per bu. $1.00\nRed Cross Flour $1.16\nRye Graham ...40c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   6,
+   7,
+   8
+  ],
+  "dropped": 2
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "box": [
+     0.168,
+     0.447,
+     0.331,
+     0.703
+    ],
+    "ocr_hint": "4,000 active, steady native steers, $4,000\n'0.75 cows and heifers, JXOOCySi.OO western\nsteers, $3.80(g5.30 Teias steers, $3.40g4.40\n$2.75ft4.U0 calves, $3.00(4J",
+    "distant_cities": [
+     "kansas city",
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3,
+   4,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
