@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn82016419_18780426e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10813,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.822,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8941,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9500,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8296,
+   "ocr_real_words": 0.754,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.253,
+   "ocr_q": 0.734,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18780426_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.429,
+    0.665,
+    0.547,
+    0.97
+   ],
+   "ocr_hint": "Emporia Markets.\nCorn Shippers pay 2S, and dealers 35\ncents.\nOats S3 cents.\nFall Wheat No. 3, 1 001 10. Spring\nwncat, 7B cents.\nArmor's Flour A A, S 25; 4x wint",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.429,
+     0.851,
+     0.547,
+     0.981
+    ],
+    "ocr_hint": ": 8T. LOUIS MARKETS\nua aim Wheat firmer at opening; closed\nlower aso. neavy ; mo. b rea, si w bid; No.\n4 do. $1 U7Mst 'X- .COrtt steady at 97 we.\nOats firmer at",
+    "distant_cities": [
+     "kansas city",
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00524,
+  "audit": false
+ }
+}
