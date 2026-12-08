@@ -1,0 +1,99 @@
+{
+ "issue": "ML_sn83040592_19071017e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2207,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19050223-19090603:ocr:0730"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5509,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:UNL:NDNP_2009:Columbus_Journal:071_C72j-0007:ocr:0367"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3424,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:UNL:NDNP_2009:Columbus_Journal:071_C72j-0007:ocr:0368"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1674,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:KHS:NDNP_2009:batch_earhart:LWT_18700707-18741231:ocr:0093"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040592_19071017_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00379,
+  "audit": false
+ }
+}
