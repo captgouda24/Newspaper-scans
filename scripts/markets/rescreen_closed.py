@@ -62,17 +62,37 @@ def foreign(lccn):
     return any(x != "English" for x in langs)
 
 
-def done_screened():
-    """Issues already in rescreen_issues.jsonl (resume)."""
-    out = {}
+def all_records():
+    """Every record in rescreen_issues.jsonl, in order (an issue retried for failed pages has several)."""
+    out = []
     if ISSUES.exists():
         for line in open(ISSUES, encoding="utf-8"):
             try:
-                j = json.loads(line)
-                out[j["issue"]] = j
+                out.append(json.loads(line))
             except ValueError:
                 pass
     return out
+
+
+def done_screened():
+    """Issues already in rescreen_issues.jsonl (resume): the latest record of each."""
+    return {j["issue"]: j for j in all_records()}
+
+
+def total_spent():
+    """USD spent on the re-screen so far: every record, retries included."""
+    return sum(r.get("cost_usd") or 0 for r in all_records())
+
+
+def append_record(rec):
+    """Append one line; first end a line cut short by an interrupted run, so the new record is not glued to it."""
+    with open(ISSUES, "a+b") as fh:
+        fh.seek(0, 2)
+        if fh.tell():
+            fh.seek(-1, 2)
+            if fh.read(1) != b"\n":
+                fh.write(b"\n")
+        fh.write((json.dumps(rec) + "\n").encode("utf-8"))
 
 
 def full_haiku(reg, n_pages):
@@ -205,7 +225,7 @@ def cmd_run(a):
     Q = _queue()
     order, pages, _ = plan(Q)
     done = done_screened()
-    spent = sum(r.get("cost_usd") or 0 for r in done.values())
+    spent = total_spent()
     hit_eras = {r["era"] for r in done.values() if is_hit(r)}
     n_pages = sum(len(pages[t]) for _, ids in order for t in ids if t not in done or done[t].get("failed"))
     print(f"{len(order)} decades, {sum(len(i) for _, i in order)} issues to screen ({n_pages} pages not yet done); "
@@ -231,8 +251,7 @@ def cmd_run(a):
             rec["era"] = e
             with _W:
                 state["spent"] += rec["cost_usd"] or 0
-                with open(ISSUES, "a", encoding="utf-8") as fh:
-                    fh.write(json.dumps(rec) + "\n")
+                append_record(rec)
                 if is_hit(rec):
                     hit_eras.add(e)
                 print(f"{tid} {e}: {len(rec['screened'])}/{rec['n_pages']} pages, local {rec['local_pages']}, "
@@ -273,7 +292,7 @@ def cmd_summary(a):
         kinds[(k, "reopened")] += e in out
     print(json.dumps({"issues": len(recs), "pages": sum(len(r["screened"]) for r in recs.values()),
                       "pages_failed": sum(len(r["failed"]) for r in recs.values()),
-                      "cost_usd": round(sum(r.get("cost_usd") or 0 for r in recs.values()), 2),
+                      "cost_usd": round(total_spent(), 2),
                       "decades_screened": len(eras), "decades_reopened": len(out),
                       "weak_hits_not_reopened": sum(1 for r in recs.values() if is_hit(r, False) and not is_hit(r)),
                       "by_kind": {f"{k}/{w}": n for (k, w), n in sorted(kinds.items())}}, indent=1))
