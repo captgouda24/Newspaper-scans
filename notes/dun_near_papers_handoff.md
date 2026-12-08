@@ -58,6 +58,29 @@ What the early tests showed:
   - 1890 also needs the pre-1900 key to ratings, read from the book's front matter and added to `data/dun/keys_ratings.csv` (as, say, `k1890`). Without it, `read_images.py` falls back to `k1910`.
 - **Step 4 (estimate).** Use `n_lines` from `town_pages.csv`: roughly 700 firm lines per printed page side, at about $0.50 per side for the Sonnet reader. Pages are then about the sum of `n_lines` divided by 700 for each state and year.
 
+## Step 2 fixes (2026-12-08, later session)
+Measured on the partial OCR downloads (scratch indexes, not committed):
+- **1910 out-of-order headings were mostly the state bank lists.** After each state's towns the 1900-24 books print
+  "IOWA BANKS AND BANKERS", a second A-Z of town headings (Iowa 320-326, Indiana 289-291 in jan1910v167p1). These are
+  now `section=banks` in the headings file, checked apart, and skipped by `map_towns.py`. Iowa 1910 town list:
+  41.9% out of order before, 4.4% after. Whole volumes now: 1890 0.9%, 1880 5.4%, 1910 part 1 6.7%, part 2 16%
+  (the part 2 film OCR loses first letters of many headings: "YTON" for CLAYTON).
+- **States** come from a cheapest path over the running heads: a change of state is free at an alphabetical
+  restart near A and costs 2.5 head votes elsewhere; city headings ("CHICAGO, COOK CO., ILL.") vote double.
+  Fixes 1890 KANSAS-for-ARKANSAS, Connecticut's first pages, Washington D.C., Illinois opening with Chicago, and the
+  many misread heads of 1910 part 2.
+- **Heading reading** (`town_index.py`): "Go."/"C0." for "Co.", digit-first counties, mixed-case towns, Q->G,
+  firm names ending "Telephone Co." and rating marks ("III") rejected, town lines across columns no longer taken as
+  city headings, Dun filing order (Mc first in M, St. = Saint), prefix repair. Gold page (Jan 1910 image 300 L,
+  cols 1-2): 6 of 7 headings both before and after; CURLEW is not in the LoC OCR at all. Against the tesseract+LoC
+  index of images 299-301: 78 -> 82 of 94 (about 85 are in the LoC text at all).
+- **map_towns.py**: fuzzy county, suffix stems (STATION, CITY ...), Q->G and the pre-repair reading. US headings
+  matched to GNIS: 1880 72%, 1890 74%, 1910 75% (Iowa 1910 town list 85% -> 88%; trusted 90%). Most of the rest are
+  places GNIS does not have (Dun's defunct post offices: CLAY WORKS, GYPSUM, HARKES), Canada, or OCR garbage.
+- **Interpolated rows** go to `<out>_interpolated.csv` (match=interpolated): each target GNIS place no heading
+  matched, put between the nearest trusted headings of its state (image range image..last_image, prev/next heading
+  named). Many are not in Dun at all; treat them as a search range.
+
 ## Commands
 ```bash
 S=<scratch dir>; export LOC_RATE_FILE=<live checkout>/work/loc-rate.json

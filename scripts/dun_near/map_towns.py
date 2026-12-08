@@ -5,7 +5,7 @@ ends, and the OCR line count under the heading (about the number of firm lines).
 
 Matching: same state, same name after normalising (St./Saint, Ft./Fort, Mt./Mount, punctuation, spaces); where a
 name occurs more than once in a state, the Dun county must agree with the GNIS county; then a close spelling
-(difflib >= 0.88) in the same county for OCR slips, or the same name with a county read badly (difflib >= 0.7), or
+(difflib >= 0.85) in the same county for OCR slips, or the same name with a county read badly (difflib >= 0.7), or
 the name without a suffix Dun adds or drops (STATION, DEPOT, P. O., CITY, MILLS ...). OCR repairs: Q not before U is G
 (QRANGER = GRANGER), and the reading before town_index's alphabetical repair is tried too. Dun towns that match no
 GNIS place are kept with gnis_id empty. Headings of a state's list of banks (section=banks in the index) are skipped:
@@ -88,9 +88,13 @@ def main():
         g_by[(r["state"], norm(r["name"]))].append(r)
         if stem(r["name"]):
             g_stem[(r["state"], stem(r["name"]))].append(r)
-    by_state = collections.defaultdict(list)
+    by_county = collections.defaultdict(set)   # (state, county) -> normalised names, for the fuzzy pass
     for (st, n), rs in g_by.items():
-        by_state[st].append(n)
+        for r in rs:
+            by_county[(st, cnorm(r["county"]))].add(n)
+    counties = collections.defaultdict(list)
+    for st, cn in by_county:
+        counties[st].append(cn)
     near_by_state = collections.defaultdict(list)
     for r in near.values():
         near_by_state[r["state"]].append(r)
@@ -123,10 +127,13 @@ def main():
                       if same_county(c, h["county"])] if (sn or n) else []
                 if cc:
                     return cc, "stem_county"
-        for t in readings:
-            n = norm(t)
-            for st in sts:
-                for m in difflib.get_close_matches(n, by_state[st], n=3, cutoff=0.85):
+        hc = cnorm(h["county"])
+        for st in sts:
+            near_c = [cn for cn in counties[st] if cn == hc or (len(hc) >= 3 and
+                                                                 difflib.SequenceMatcher(None, cn, hc).ratio() >= 0.7)]
+            pool = sorted(set().union(*(by_county[(st, cn)] for cn in near_c))) if near_c else []
+            for t in readings:
+                for m in difflib.get_close_matches(norm(t), pool, n=3, cutoff=0.85):
                     cc = [c for c in g_by[(st, m)] if same_county(c, h["county"])]
                     if cc:
                         return cc, "fuzzy_county"
