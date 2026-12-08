@@ -1,0 +1,84 @@
+{
+ "issue": "ML_sn84020107_18950116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0500"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0501"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0502"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0503"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18950116_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.567,
+    0.409,
+    0.71,
+    0.499
+   ],
+   "ocr_hint": "58; corn 47J; oats 80|; pork $11.42; lard\n$6.80; ribs $5.80.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18950116_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.574,
+    0.243,
+    0.712,
+    0.368
+   ],
+   "ocr_hint": "Live Stock Markets.\nChicago. Jan. 16\u2014Hogs 53.000; left\nCattle\u201421,000. Dull, 10 to 20 cents\nSheep\u201415,000. Slow, steady.",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00698,
+  "audit": true
+ }
+}
