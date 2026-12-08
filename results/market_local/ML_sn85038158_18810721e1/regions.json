@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn85038158_18810721e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6107,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8692,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 10330,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9945,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18810721_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.742,
+    0.361,
+    0.865,
+    0.641
+   ],
+   "ocr_hint": "Dealer! are paying the following prices tor the\nvarious articles named :\nwaeat, Ked, bnanel ..l 07a 1 10\nCorn, 4oa 43\nOats, 3o a\nTimothy Soed, bushel a\nFlax See",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18810721_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.748,
+    0.676,
+    0.857,
+    0.944
+   ],
+   "ocr_hint": "tions. quotations. Other articles unchanged.\nWheat, White, bu...\nWheat, Amber........... 1 561,al 18\nWheat, Red, bu .. ..l 16i;al 18\nCorn . 8 a 54\nOnta 41 a 44\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00845,
+  "audit": true
+ }
+}
