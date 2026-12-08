@@ -1,0 +1,188 @@
+{
+ "issue": "ML_sn94056415_19010419e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4590,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5147,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6166,
+   "ocr_real_words": 0.968,
+   "ocr_clean": 0.999,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.988,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3699,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5460,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4475,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4030,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3707,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn94056415_19010419_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.66,
+    0.429,
+    0.982,
+    0.889
+   ],
+   "ocr_hint": "PRODUCE AS GOOD AS CASH.\nGEO. HOCKNELL , President. price.'V",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn94056415_19010419_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.347,
+    0.56,
+    0.504,
+    0.742
+   ],
+   "ocr_hint": "Corrected Friday morning.\nCorn $ .3\nWheat 5\nOats 41\nRye 3\nHogs 4j.7\nEggS I ;\nButter i2 > Corrected Friday morning.\nCorn $ .3\nWheat 5\nOats 41\nRye 3\nHogs 4j.7\nEgg",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn94056415_19010419_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.486,
+    0.282,
+    0.649,
+    0.457
+   ],
+   "ocr_hint": "prices.\nTexans-steady ; feeders , cows and heifers\nabout steady ; native beef steers , St.T\n5.00 ; stockers and feeders , $3.S3@4.90 ; west western -\nern wester",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4,
+   5,
+   7,
+   9
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01378,
+  "audit": true
+ }
+}
