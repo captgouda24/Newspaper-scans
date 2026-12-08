@@ -1,0 +1,29 @@
+# Shared setup of the loc_prep jobs (.github/workflows/loc_prep.yml): Python, dependencies, HF_TOKEN and git identity.
+name: loc_prep setup
+description: Python 3.12, requests / pillow / huggingface_hub, HF_TOKEN check, git identity
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+
+    # requests (LoC, IIIF checks), Pillow wheels include OpenJPEG (jp2 -> JPEG), huggingface_hub (uploads); everything
+    # else loc_prep / bulk_prelocate / bulk_images / queue.py import is the standard library. curl and git come with
+    # the runner.
+    - name: Install dependencies
+      shell: bash
+      run: python -m pip install --quiet requests pillow huggingface_hub
+
+    - name: Check setup
+      shell: bash
+      run: |
+        if [ -z "$HF_TOKEN" ]; then
+          echo "::error::HF_TOKEN empty: the repository secret HF_TOKEN is not set (Settings -> Secrets and variables -> Actions)."
+          exit 1
+        fi
+        python -c "from PIL import features; assert features.check('jpg_2000'), 'Pillow lacks OpenJPEG'"
+        python -c "from huggingface_hub import HfApi; print('HF user:', HfApi().whoami()['name'])"
+        git config --global user.name "github-actions[bot]"
+        git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+        df -h . | tail -1
