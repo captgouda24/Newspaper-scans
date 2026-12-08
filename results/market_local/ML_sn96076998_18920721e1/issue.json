@@ -1,0 +1,22 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn96076998_18920721e1",
+ "pages_checked": [3, 8],
+ "reports": [
+  {"page_seq":8,"bbox":[0.32,0.70,0.46,0.75],"distant":true,"heading":"MARKET QUOTATIONS. CHICAGO.","market_place":"Chicago","rows":[]},
+  {"page_seq":8,"bbox":[0.32,0.75,0.46,0.78],"distant":true,"heading":"INDIANAPOLIS.","market_place":"Indianapolis","rows":[]},
+  {"page_seq":8,"bbox":[0.32,0.78,0.46,0.80],"distant":true,"heading":"ST. LOUIS.","market_place":"St. Louis","rows":[]},
+  {"page_seq":8,"bbox":[0.32,0.80,0.46,0.83],"distant":true,"heading":"CINCINNATI.","market_place":"Cincinnati","rows":[]},
+  {"page_seq":8,"bbox":[0.32,0.83,0.46,0.85],"distant":true,"heading":"DETROIT.","market_place":"Detroit","rows":[]},
+  {"page_seq":8,"bbox":[0.32,0.85,0.46,0.87],"distant":true,"heading":"TOLEDO.","market_place":"Toledo","rows":[]},
+  {"page_seq":8,"bbox":[0.32,0.87,0.46,0.88],"distant":true,"heading":"BUFFALO.","market_place":"Buffalo","rows":[]},
+  {"page_seq":8,"bbox":[0.32,0.88,0.46,0.91],"distant":true,"heading":"MILWAUKEE.","market_place":"Milwaukee","rows":[]},
+  {"page_seq":8,"bbox":[0.32,0.91,0.46,0.94],"distant":true,"heading":"NEW YORK.","market_place":"New York","rows":[]}
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 3 Prices Were Up is a historical restaurant bill from Richmond in January 1864, not a current produce market. Page 8 Markets Are Active is a national trade and crop review, not local market quotations. No local reports in the flagged regions. Images required retries after HTTP 500/503 errors."
+}
