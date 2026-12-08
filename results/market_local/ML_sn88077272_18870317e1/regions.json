@@ -1,0 +1,101 @@
+{
+ "issue": "ML_sn88077272_18870317e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5761,
+   "ocr_real_words": 0.706,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.681,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1887031701:0486"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5473,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1887031701:0487"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4971,
+   "ocr_real_words": 0.753,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1887031701:0488"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5355,
+   "ocr_real_words": 0.751,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1887031701:0489"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18870317_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.491,
+    0.188,
+    0.62,
+    0.373
+   ],
+   "ocr_hint": "EATON MARKETS.\nWheat, per bushel.TTT 78\nCorn, per bushel\nOats, per bushel 33\nRye. ter bushel 45\nBarley, per bushel. . . :, . 60\nPotatoes, per bushel... 60\nHides",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

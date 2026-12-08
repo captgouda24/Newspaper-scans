@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn85026421_18840911e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3112,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1884091101:0516"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2885,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1884091101:0517"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3372,
+   "ocr_real_words": 0.32,
+   "ocr_clean": 0.832,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.272,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1884091101:0518"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5976,
+   "ocr_real_words": 0.748,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.086,
+   "ocr_q": 0.712,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1884091101:0519"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18840911_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.38,
+    0.424,
+    0.507,
+    0.532
+   ],
+   "ocr_hint": "eggs, add them to 3 cups of green corn\ngrated from tho cob; half a teaspoon teaspoon-f -\nf teaspoon-f ul of melted butter, 2 pinches of salt.\nBako ono hour; oat",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.611,
+     0.584,
+     0.738,
+     0.786
+    ],
+    "ocr_hint": "DETROIT MARKETS!.\nWheat No. 1, white ..t 80 (4 84\nWheat-new red 80 84\nFlour 4 CO (d 4 75\nCorn M Q 54\nOats .' 28 $ SI\nBarley....\"\" 65 3 75\nRye... 55 80\nOloverSee",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
