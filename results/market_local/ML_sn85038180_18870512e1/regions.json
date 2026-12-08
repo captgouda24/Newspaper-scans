@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn85038180_18870512e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4962,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_douglas:CMU-0842:ocr:00211"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2574,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2015:batch_khi_brooks:AWR_19010103-19021225:ocr:0416a"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7238,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2015:batch_khi_brooks:AWR_19010103-19021225:ocr:0417a"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4652,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2015:batch_khi_brooks:AWR_19010103-19021225:ocr:0419a"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 945,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_konscak:JAC_18870106-18880726:web:0084"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18870512_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.615,
+    0.794,
+    0.742,
+    0.92
+   ],
+   "ocr_hint": "COUNTRY PRODUCE,\nPs\"oviioii!, Feed, &c.\nBroadway Strtet, JACKSON, Ofro.\nWALLACE BROTHERS",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18870512_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.738,
+    0.865,
+    0.818,
+    0.949
+   ],
+   "ocr_hint": "COUNTRY PRODUCE,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
