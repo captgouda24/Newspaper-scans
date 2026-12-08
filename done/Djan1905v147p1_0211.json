@@ -1,0 +1,37 @@
+{
+ "task_id": "Djan1905v147p1_0211",
+ "type": "dun_refbook_pages",
+ "who": "davidgringras",
+ "claimed_at": "2026-12-08T00:20:16.080778+00:00",
+ "done_at": "2026-12-08T00:36:16.411163+00:00",
+ "session": "756bf6d5-28f2-4c8c-b5de-c91e70761277",
+ "main_commit": "4ca2c3c69af4093dfb7b18867337777d3c53a9d0",
+ "code_changes": [
+  "scripts/dun/01_loc_inventory.py",
+  "scripts/dun/02_ia_inventory.py",
+  "scripts/dun/03_build_handcheck.py",
+  "scripts/dun/04_state_ranges.py",
+  "scripts/dun/05_tesseract_eval.py",
+  "scripts/dun/06_edition_state_map.py",
+  "scripts/dun/07_make_tasks.py",
+  "scripts/dun/08_publish_tasks.py",
+  "scripts/dun/assign_towns.py",
+  "scripts/dun/build_rows.py",
+  "scripts/dun/crops.py",
+  "scripts/dun/dun_prompt.md",
+  "scripts/dun/heldout_eval.py",
+  "scripts/dun/read_images.py",
+  "scripts/dun/town_index.py",
+  "work/types/dun_refbook_pages.md"
+ ],
+ "items": 0,
+ "tokens": 0,
+ "notes": "reader: sonnet-5.5 single-shot + opus fix; reader marked all 60 crops 'X|bank list from here' (images 211-212 appear to be the Illinois bank list, not transcribed per rules), 0 firm rows, 0 hard errors; town index skipped (no rows). Not verified by eye (rules forbid opening crops) - owner please confirm these images are the bank list. usage meter: weekly limit hit during this batch.",
+ "limits": {
+  "at": "2026-12-08T00:36:19.063783+00:00",
+  "seven_day": {
+   "used_pct": 100.0,
+   "resets_at": "2026-12-09T20:00:00+00:00"
+  }
+ }
+}
