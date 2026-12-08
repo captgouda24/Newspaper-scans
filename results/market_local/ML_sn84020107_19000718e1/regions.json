@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn84020107_19000718e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0284"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0285"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0286"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0287"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19000718_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.177,
+    0.633,
+    0.323,
+    0.979
+   ],
+   "ocr_hint": "teniber Septeniber pork 55c. September lard 12%@15c and\nSeptember ribs 12%(\u00ae15c depressed. Closing\nWhkat\u2014Aug., 76%\u00ae76%c; Sept., 77%\u00ae77%c.\nCorn\u2014Aug-, 89%\u00ae39%c; S",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19000718_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.299,
+    0.495,
+    0.441,
+    0.593
+   ],
+   "ocr_hint": "wheat yields 23 to 40 bushels, oats 40\nto 50, barley 30 to 40.\nThayer\u2014Wheat threshing from 15 to\n29 bushels, oats 20 to 35; corn badly",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19000718_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.795,
+    0.516,
+    0.94,
+    0.647
+   ],
+   "ocr_hint": "prices. Cows and heifers are also sailing\nto as good advantage as at the close of\nlast week and there is a better felling in\nstock cattle. Native steers are quo",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.667,
+     0.739,
+     0.813,
+     0.853
+    ],
+    "ocr_hint": "Sept.. 11.65-70 11.7 11.57 11.70\nCars received at Chicago\u2014Today\u2014Wheat,.\n73; corn, 338; oats, 8(1.\nEstimate tomorrow\u2014Wheat, \u2014;; corn, \u2014;\noats. \u2014.\nHogs\u2014Kansas Cit",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
