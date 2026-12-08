@@ -1,0 +1,18 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85038709_19070918e1",
+ "pages_checked": [2],
+ "reports": [
+  {"page_seq": 2, "bbox": [0.82, 0.36, 0.99, 0.50], "distant": true, "heading": "THE MARKETS.", "market_place": "Detroit", "date_text": null, "source_text": null, "note": "Detroit live stock", "rows": []},
+  {"page_seq": 2, "bbox": [0.82, 0.50, 0.99, 0.58], "distant": true, "heading": "East Buffalo Cattle", "market_place": "East Buffalo", "date_text": null, "source_text": null, "note": null, "rows": []},
+  {"page_seq": 2, "bbox": [0.82, 0.58, 0.99, 0.65], "distant": true, "heading": "Grain, Etc.", "market_place": "Detroit", "date_text": null, "source_text": null, "note": null, "rows": []}
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [
+   6
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "No local market report found. Page 2 region at 0.195 0.678 is a news item about state institutions' provision prices (not a market report). Page 6 has no OCR and loc.gov lists no image for it, so it could not be checked. regions.json iiif_base URLs point to other papers' batches (Chelsea, SHSM), possibly a metadata mix-up."
+}

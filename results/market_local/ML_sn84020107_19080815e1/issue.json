@@ -1,0 +1,118 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn84020107_19080815e1",
+ "pages_checked": [
+  2
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.46,
+    0.08,
+    0.6,
+    0.31
+   ],
+   "distant": true,
+   "heading": "(grain market report, heading above fetched area)",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.46,
+    0.31,
+    0.6,
+    0.42
+   ],
+   "distant": true,
+   "heading": "Kansas City, Aug. 14.",
+   "market_place": "Kansas City",
+   "date_text": "Aug. 14",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.47,
+    0.42,
+    0.6,
+    0.46
+   ],
+   "distant": false,
+   "heading": "Local Markets.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "New wheat",
+     "grade_text": null,
+     "price_text": "85",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "White corn",
+     "grade_text": null,
+     "price_text": "68",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mixed corn",
+     "grade_text": null,
+     "price_text": "67",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Yellow corn",
+     "grade_text": null,
+     "price_text": "66",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "White oats",
+     "grade_text": null,
+     "price_text": "47",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mixed oats",
+     "grade_text": null,
+     "price_text": "46",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "The distant grain futures report above Kansas City (wheat/corn/oats September options) starts above y 0.10; its heading was not seen, market place assumed Chicago and its top bbox estimated."
+}

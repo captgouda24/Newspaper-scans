@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85038709_19060919e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "IMAGES UNAVAILABLE: zoom fetch for pages 5 and 8 failed with HTTP 404; the iiif_base in params/regions points to a different paper's batch (sn86061215 ... 1915032301), so page image metadata looks wrong. OCR hints show a likely LOCAL report on p8 (box ~0.787 0.175 0.925 0.322, 'WEEKLY MARKET REPORT': wheat, oats, rye, corn, buckwheat, hay, straw, beans) and a local poultry buying list on p5 (box ~0.652 0.844 0.812 0.977, Central Michigan Produce Co: fowls, spring chickens, ducks, geese, turkeys). Not transcribed because the images could not be read; this issue needs re-reading once the image URLs are fixed."
+}

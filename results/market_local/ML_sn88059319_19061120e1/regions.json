@@ -1,0 +1,95 @@
+{
+ "issue": "ML_sn88059319_19061120e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7396,
+   "ocr_real_words": 0.67,
+   "ocr_clean": 0.909,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.622,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622880:1906112001:0653"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5922,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.157,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622880:1906112001:0654"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3026,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622880:1906112001:0655"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5278,
+   "ocr_real_words": 0.441,
+   "ocr_clean": 0.869,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.391,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622880:1906112001:0656"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_19061120_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.546,
+    0.811,
+    0.689,
+    0.948
+   ],
+   "ocr_hint": ":CRESCP MARKET. |\u00a7\u00a7.-\nWheat 65\nOats.................. 2JW27\nShelled Corn 30\nTimothy seed per cwt... -3 103 30\nBarley 30@42\nFlaxseed .105@\nCfoversged per cwt 9.0",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

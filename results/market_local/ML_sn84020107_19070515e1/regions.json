@@ -1,0 +1,72 @@
+{
+ "issue": "ML_sn84020107_19070515e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:0464"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:0465"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:0466"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:0467"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19070515_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.011,
+    0.623,
+    0.167,
+    1
+   ],
+   "ocr_hint": "Closing prices: ^ . o\n1 Wheat\u2014May, 93%c; July, 95%@\n$6%c; Sept., 97%<5 97%c; Dec., 98%e.\nCorn\u2014May, 52:>i@52%c; July, 52>4c.\nOats\u2014May, -1514c; July, 44%@44%c.\nPo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19070515_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.151,
+    0.115,
+    0.297,
+    0.327
+   ],
+   "ocr_hint": "May 16.30 16.30 16.30 16.30\nJuly 16.60 16.60 16.50 16.50\nWheat . n\nWhite oats . 40\nMixed oats. 39\nWhite corn. 45\nMixed corn ... . .44\nYellow corn .44 White oats",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
