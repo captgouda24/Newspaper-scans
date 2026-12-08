@@ -1,0 +1,123 @@
+{
+ "issue": "ML_sn88077272_18850115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12642,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6351,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7014,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11486,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18850115_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.615,
+    0.101,
+    0.741,
+    0.292
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for groceries. Give\nme a call, and try my prices and goods.\nEaton, Dec. 20, '83-ly\nCome and See th.e New\nJEWELRY STOEE!\nWARD BROS..\nIn",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18850115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.82,
+    0.796,
+    0.945,
+    0.968
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nA- M. CRISLER,\nATTORNEY AT LAW and Notary\nPublic. Office In Eidson's build build-lug, -\nlug, build-lug, second fl cor, opposite Court House\nEat",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18850115_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.72,
+    0.311,
+    0.852,
+    0.554
+   ],
+   "ocr_hint": "THE MARKETS.\nCINCINNATI, January 12, '35\nLIVE STOCK Cattle-Commonf2 00 & 2 75\nHOGS Common 3 65 i 15\nSHEEP Good to choice 8 60 4 25\nFLOCK Fumily 8 60 & i SO\nGKA1",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00654,
+  "audit": true
+ }
+}
