@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85038709_18961218e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Zoom fetch for page 5 failed (HTTP 404); iiif_base paths point to sn85050913, not sn85038709, so the page links look wrong for this issue. The only flagged region (p5) has OCR of a grocer's retail ad (Ed. Kelly / L. H. Hayt, sugar prices), not a market report. Page 9 has no OCR but is not listed in pages_without_ocr. No images were checked; issue may need re-fetching."
+}
