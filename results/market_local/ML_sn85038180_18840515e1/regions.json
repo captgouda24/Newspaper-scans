@@ -1,0 +1,86 @@
+{
+ "issue": "ML_sn85038180_18840515e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4817,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_douglas:CMU-0537:ocr:00805"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3915,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5614,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_douglas:CMU-0537:ocr:00807"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18840515_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.497,
+    0.423,
+    0.716,
+    0.597
+   ],
+   "ocr_hint": "Country Produce taken in\nexchange for goods.\nCall and see this fine stock\nof Goods.\nADMINISTRATOR'S SALE\nOr Real Estate. NOTIONS !\nIn pursuance of an order of s",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

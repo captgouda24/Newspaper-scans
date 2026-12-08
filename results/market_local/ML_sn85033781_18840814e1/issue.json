@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85033781_18840814e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Could not check: zoom fetches for both flagged regions (p1 \"Best Prices paid for\", p6 market-like OCR with Cheese/Eggs/Potatoes/Pork/Lard/Wheat No. 2) failed with HTTP 404 on info.json. The iiif_base URLs in regions.json point to other batches/papers (sn86061215, CMU, SHSM), so page metadata looks wrong for this issue. Page 6 region very likely holds a local market report; needs re-run with correct images."
+}

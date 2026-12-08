@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn88077272_18830913e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9492,
+   "ocr_real_words": 0.787,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.745,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883091301:0262"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9095,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883091301:0263"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6716,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.763,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883091301:0264"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9613,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883091301:0265"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18830913_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.624,
+    0.751,
+    0.75,
+    0.878
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nMm I\nand all others will save money in\nSlate IScofing-,\nGalvanized Iron Work, Tin\nor Iron Roofing, Spout Spout-ins:, -",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18830913_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.604,
+    0.587,
+    0.739,
+    0.853
+   ],
+   "ocr_hint": "LIVE STOCK Cattle common f2 00 3 00\nChoice butchers 4 25 4 75\nHOGS Common 4 00 4 7\nGood packers 4 80 5 15\nSHEEP 3 75 4 50 Corn Np. 2 mixed 54V4 55\nOats No. 2 mi",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
