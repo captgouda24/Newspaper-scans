@@ -1,0 +1,165 @@
+{
+ "issue": "ML_sn87057262_19181015e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3341,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 4570,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.074,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4440,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5016,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3170,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3582,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3663,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2477,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87057262_19181015_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.59,
+    0.024,
+    0.992,
+    0.437
+   ],
+   "ocr_hint": "CHICAGO, Oct. 15.\u2014Wheat, No. 2\nred, f2.24 No. 3 red, $2.21 No. 3\nhard, $2.24 No. 3 spring, $2.20.\nCorn\u2014No. 2 yellow, $1.47 No. 3\nyellow, $1.35@1.42 No. 4 yellow",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn87057262_19181015_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.723,
+    0.286,
+    0.914,
+    0.434
+   ],
+   "ocr_hint": "Lard, bulk 28 %c to 29c pec pound\nLard, small pails 29c to 3Cc per pound\nLard, substitutes, bulk24c to 25c per pound\nLard, substitutes,\nCheese ,85c to 36c per p",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01336,
+  "audit": true
+ }
+}
