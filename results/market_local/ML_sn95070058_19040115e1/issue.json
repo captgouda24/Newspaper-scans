@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn95070058_19040115e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   3
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "No flagged regions. Page 3 has no OCR and its overview fetch failed (loc.gov lists no image for page 3), so it could not be checked. The iiif_base values in regions.json point to other batches/papers (page 4: Norfolk_Weekly_News reel 071; pages 5-7: a UNC North Carolina batch; pages 1-2: KHS batch_dole), so the page OCR used for screening may not belong to this issue."
+}
