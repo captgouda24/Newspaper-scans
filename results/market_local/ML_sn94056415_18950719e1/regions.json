@@ -1,0 +1,167 @@
+{
+ "issue": "ML_sn94056415_18950719e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4847,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7127,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "issue has 8 pages on loc.gov"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2626,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2365,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6718,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5922,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3482,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn94056415_18950719_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.786,
+    0.809,
+    0.956,
+    0.964
+   ],
+   "ocr_hint": "Lard. . . . . . . . . Gip rd , a ,5\n1io.-Packers and mixed. . , . 4 i 5 y 5 \"J\ntattle-Steersextra.--- , ; , 5 ; 0 . ,\nsheep-Lambs . . . . . . . . . . . . . . . ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn94056415_18950719_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.787,
+    0.665,
+    1,
+    0.812
+   ],
+   "ocr_hint": "LIVE STOCK AND PItODUCEMAIKET.\nIluotations from New York , Chicago , St.\nLouis , Omaha and Elsewhere. '\nRutter-Creamery separator. . 14 3 1 ;\nButter-I air to go",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4,
+   5,
+   7,
+   9
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01393,
+  "audit": true
+ }
+}
