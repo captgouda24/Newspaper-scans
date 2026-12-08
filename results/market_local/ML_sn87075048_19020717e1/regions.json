@@ -1,0 +1,103 @@
+{
+ "issue": "ML_sn87075048_19020717e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 10,
+   "ocr_words": 4144,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.128,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4524,
+   "ocr_real_words": 0.787,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.77,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4122,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5384,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.755,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.046,
+     0.451,
+     0.312,
+     0.815
+    ],
+    "ocr_hint": "good, 45O;ffr\"I)0. 'Calves-Good to best,\nJOOOJiff 00. IIogs-Torkers, $T 70; medli\nurns and hearri, $8 00C((8 00.\nstockers and fecdors, J2 50C(i5 23; cows.\n$1 MO",
+    "distant_cities": [
+     "cincinnati",
+     "toledo"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00641,
+  "audit": false
+ }
+}
