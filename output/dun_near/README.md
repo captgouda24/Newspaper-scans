@@ -4,8 +4,7 @@ Branch `claude/dun-near-papers`. Goal: firms (name, trade, estimated capital, cr
 Agency Reference Books for the towns whose papers we read for local market prices, and the towns within 15 and 30
 miles of them, one book per decade 1860–1910. Library of Congress scans, public domain.
 
-**Status: steps 1–3 done; step 4 (estimate) done for 1900 and 1910, pending for 1870–1890 while their OCR downloads.**
-This file is updated as the remaining volumes are indexed.
+**Status: steps 1–4 done (2026-12-08). Nothing scaled up; decisions for the owner at the end of section 4.**
 
 ## 1. Paper towns (step 1)
 `data/dun_near/paper_towns.csv`: 1,308 towns of market_local papers with GNIS points; 152 in the five focus states
@@ -21,10 +20,10 @@ matched to GNIS (`map_towns.py`). No model is used.
 | Year | Volume (LoC) | Layout | Images | Headings | Out of alphabetical order | Matched to GNIS |
 |---|---|---|---:|---:|---:|---:|
 | 1910 | `jan1910v167p1` + `p2` | 2-page spreads, 5 col | 1,375 | 50,450 | 1910 p1 6.7%, p2 16% | 70.5% |
-| 1900 | `mar1900v128p1` (+ `p2` downloading) | spreads, 5 col | 410 | 20,991 | 5.2% | 75.6% |
-| 1890 | `00078734103` (Jul; no Jan 1890 at LoC) | 1 page, 5 col | 2,180 | (downloading) | 0.9% on 1–560 | ~74% |
-| 1880 | `00221930344` (Jan) | 1 page, 5 col | 1,420 | (indexing) | 5.4% | ~72% |
-| 1870 | `00099410346` (Jan) | 1 page, 4 col | 1,664 | (downloading) | | |
+| 1900 | `mar1900v128p1` + `p2` | spreads, 5 col | 1,054 | 59,795 | p1 5.2%, p2 6.9% | 70.1% |
+| 1890 | `00078734103` (Jul; no Jan 1890 at LoC) | 1 page, 5 col | 2,180 | 55,633 | 1.2% | 68.5% |
+| 1880 | `00221930344` (Jan) | 1 page, 5 col | 1,420 | 32,598 | 5.6% | 66.6% |
+| 1870 | `00099410346` (Jan) | 1 page, 4 col | 1,664 | 4,979 (too few: index needs work) | 15% | 56.9% |
 | 1860 | 5 parts | not checked | | | | |
 
 - Each state's town list is followed (1900–24) by a "Banks and Bankers" list, a second A–Z of the same towns; it is
@@ -86,7 +85,55 @@ UNVERIFIED in `data/dun/keys_ratings.csv` (`k1890`). The codes as printed are wh
 
 ## 4. Estimate and plan (step 4)
 
-ESTIMATE
+Page counts come from the heading indexes (`output/dun_near/estimate.csv`, `estimate.py`). Costs use the pilot:
+$0.55 per 1900–24 page side and $0.40 per pre-1900 page (pilot $0.51–0.64 and $0.30–0.45), list prices, Sonnet reader.
+
+**A. The five focus states in full** (recommended; near-paper towns fill every page there):
+
+| Book | Iowa | Kansas | Michigan | Nebraska | Ohio | Page sides | Firm rows (est.) | Cost |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Jan 1910 | 54 | 39 | 69 | 31 | 112 | 305 | ~230k | ~$170 |
+| Mar 1900 | 52 | 30 | 55 | 22 | 100 | 259 | ~195k | ~$140 |
+| Jul 1890 | 58 | 44 | 69 | 35 | 112 | 318 | ~190k | ~$130 |
+| Jan 1880 | 36 | 18 | 42 | 10 | 75 | 181 | ~110k | ~$70 |
+| Jan 1870 | 42 | 11 | 43 | ? | 65 | 161+ | ~100k | ~$65 |
+| **1870–1910** | | | | | | **~1,225** | **~825k** | **~$575** |
+
+1860 is not yet mapped (5 small parts; the 1860 book covers few western towns). Nebraska 1870 is missing from the
+index (small, probably mislabelled), and the 1870 index found only 4,979 headings: it needs the same fixes as the
+other years before tasks are cut.
+
+**B. Add the focus papers' neighbours across state lines** (Illinois, Indiana, Missouri, Kentucky, Pennsylvania,
+West Virginia, Wisconsin, Minnesota...): 340–370 more page sides a year for 1890–1910 (760–1,030 towns, 1–3 towns per
+side), ~$150–200 a year. Low yield: better done later, only for the few paper towns near a border.
+
+**C. All 1,308 paper towns nationwide plus neighbours**: 1,850–2,100 page sides a year for 1890–1910, i.e. most of
+the book, ~$1,000–1,150 a year (~$4,000 for 1870–1910). Only worth it once market_local reads papers outside the five
+states.
+
+### How to run it (proposal)
+1. **Queue tasks (`dun_refbook_pages`), 2 images per task, cut from the index.** For 1900–24 the type exists as is
+   (`work/types/dun_refbook_pages.md`). For pre-1900 add `crops_single.py --ncol 5` (4 for 1870),
+   `--extra-rules scripts/dun_near/dun_prompt_pre1900.md`, and towns from the worker's T| lines checked against the
+   book index (the 1900–24 town step, `scripts/dun/town_index.py`, assumes spreads). About 610 tasks for plan A.
+   This touches `scripts/queue.py` task creation only through the existing `07_make_tasks.py`/`08_publish_tasks.py`;
+   no change to queue.py or market_local is needed, but the owner should decide when Dun tasks open (COLLABORATE.md
+   puts them after local markets).
+2. **Or run it here, unattended:** `pilot_task.sh` per task. Measured: a 1910 task of 4 sides took 24–34 minutes end
+   to end (crops 5–10, then reading and the tesseract town step), i.e. ~8 sides an hour per lane; a pre-1900 page
+   took 2–3 minutes. Plan A is ~100 lane-hours (~50 hours with the 2 lanes this machine allows), ~$575.
+3. **The rating reader (CNN):** not needed. The reader got every capital and credit code right on the 1910 and 1890 Iowa
+   samples (522 lines) and all but one line of 260 on Kansas 1890; the CNN's own false-alarm rate (0.8%) would cost more
+   than it catches. Keep the validator + Opus fix.
+4. **Bulk OCR:** done for the seven volumes (LoC compact OCR on Hugging Face, `dun_near/loc_ocr_compact/`); it is
+   used only to find pages and towns, not to read firms (LoC OCR splits names from ratings).
+5. **Before opening pre-1900 tasks:** read the 1880 and 1870 keys (IA copies; the 1890 one is half hidden), check the
+   1870 layout (4 columns) with a hand-checked sample, and fix the 1870 heading index.
+
+### Decisions for the owner
+- Scope: plan A (focus states in full, ~$575 for 1870–1910)? B and C only later?
+- Book per decade: Jan where LoC has it; 1890 is July (no Jan 1890 at LoC), 1900 is March (no Jan 1900).
+- Run as queue tasks for collaborators, or here in this session's lanes?
 
 ## Files
 - Code: `scripts/dun_near/` (fetch_alto_lines, book_index, map_towns, estimate, crops_single, pilot_task.sh,
