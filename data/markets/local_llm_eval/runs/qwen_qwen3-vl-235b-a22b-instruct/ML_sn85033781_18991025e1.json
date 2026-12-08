@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 8\nR\t8\t0.043 0.0 0.222 0.229\tL\tOur Local Markets.\t\t\tCorrected weekly by...\t\n\t\tOur Local Markets.\tFat cattle on foot\t\t3 to 4c\tper lb\tb\t1\n\t\tOur Local Markets.\tHogs, alive\t\t4½c\tper lb\tb\t1\n\t\tOur Local Markets.\tHogs, dressed\t\t5½c\tper lb\tb\t1\n\t\tOur Local Markets.\tSheep\t\t3 to 4c\tper lb\tb\t1\n\t\tOur Local Markets.\tSpring Chickens\t\t7c\tper lb\tb\t1\n\t\tOur Local Markets.\tButter\t\t16c\tper lb\tb\t1\n\t\tOur Local Markets.\tEggs\t\t16c\tper doz\tb\t1\n\t\tOur Local Markets.\tPotatoes—new\t\t30c\tper bu\tb\t1\n\t\tOur Local Markets.\tWheat—white\t\t63c\tper bu\tb\t1\n\t\tOur Local Markets.\tWheat—Red\t\t63c\tper bu\tb\t1\n\t\tOur Local Markets.\tOats—new\t\t25c\tper bu\tb\t1\n\t\tOur Local Markets.\tCorn\t\t35c\tper bu\tb\t1\n\t\tOur Local Markets.\tRye\t\t52c\tper bu\tb\t1\n\t\tOur Local Markets.\tBuckwheat\t\t60c\tper bu\tb\t1\nR\t2\t0.639 0.285 1.0 0.702\tD\tTHE MARKETS.\tNew York\t\t\t\nR\t2\t0.639 0.285 1.0 0.702\tD\tTHE MARKETS.\tChicago\t\t\t\nR\t2\t0.639 0.285 1.0 0.702\tD\tTHE MARKETS.\tMilwaukee\t\t\t\nR\t2\t0.639 0.285 1.0 0.702\tD\tTHE MARKETS.\tKansas City\t\t\t\nR\t2\t0.639 0.285 1.0 0.702\tD\tTHE MARKETS.\tSt. Louis\t\t\t\nR\t2\t0.639 0.285 1.0 0.702\tD\tTHE MARKETS.\tOmaha\t\t\t\nN\tNo local market place named; assumed local per rule. Distant markets are listed under \"THE MARKETS.\" with city names.",
+ "usage": {
+  "prompt_tokens": 3499,
+  "completion_tokens": 590,
+  "total_tokens": 4089,
+  "cost": 0.00177835,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00177835,
+   "upstream_inference_prompt_cost": 0.00065735,
+   "upstream_inference_completions_cost": 0.001121
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 10.97,
+ "cost": 0.00177835,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85033781_18991025e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

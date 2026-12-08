@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.38 0.41 0.52 0.71\tL\tMcConnellsville Market.\tMcConnellsville\t\t\n\t\tButter\t\tretailing\t20 cts\tper\ts\t1\n\t\tEggs\t\tretailing\t10 cts\tper\ts\t1\n\t\tWheat\t\tretailing\t$1\tper\ts\t1\n\t\tMills\t\tretailing\t40 cts\tper\ts\t1\n\t\tBeef Cattle\tthe best\t$5 a hundred\t\tb\t1\n\t\tBeef roast and steak\t\t15 cts\tper\ts\t1\n\t\tBeef shoulders\t\t10 cts\tper\ts\t1\n\t\tBeef side meat\t1/4\t12 1/2 cts\tper\ts\t1\n\t\tBeef common hams\t\t35 cts\tper\ts\t1\n\t\tBeef sugar-cured hams\t\t17 cts\tper\ts\t1\n\t\tLeaf lard\t\t16 cts\tper\ts\t1\nR\t3\t0.52 0.14 0.85 0.49\tD\tCincinnati Live Stock Market.\tCincinnati\tEve. of Apr. 17.\t\t\t\nN\tThe McConnellsville report is a paragraph of retail prices. The Cincinnati report is distant.",
+ "usage": {
+  "prompt_tokens": 5751,
+  "completion_tokens": 287,
+  "total_tokens": 6038,
+  "cost": 0.000586055,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000586055,
+   "upstream_inference_prompt_cost": 0.000488475,
+   "upstream_inference_completions_cost": 9.758e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 3.75,
+ "cost": 0.000586055,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn87075000_18710421e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

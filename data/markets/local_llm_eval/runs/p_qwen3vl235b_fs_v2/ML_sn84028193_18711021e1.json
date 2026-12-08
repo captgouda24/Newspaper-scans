@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 3\nR\t3\t0.73 0.28 0.86 0.73\tL\tCOMMERCIAL.\tPainesville\tOct. 20—6 P. M.\tJOURNAL OFFICE\t\n\t\tWheat Flour\tXX Spring\t6 50\tper cwt.\tb\t1\n\t\tWheat Flour\tXX Red Winter\t10 00\tper cwt.\tb\t1\n\t\tWheat Flour\tXXX Amber\t4 00\tper cwt.\tb\t1\n\t\tWheat Flour\tXXX White\t4 00\tper cwt.\tb\t1\n\t\tWheat Flour\tGraham Flour\t4 00\tper cwt.\tb\t1\n\t\tWheat Flour\tBuckwheat Flour\t4 00\tper cwt.\tb\t1\n\t\tCorn Meal\tcar\t1 50@1 60\tper cwt.\tb\t1\n\t\tCorn Meal\tper bbl.\t1 50@1 60\tper bbl.\tb\t1\n\t\tSalt\tper bbl.\t2 00\tper bbl.\tb\t1\n\t\tMarked Fish\tper ½ bbl.\t6 00\tper ½ bbl.\tb\t1\n\t\tGrain\tper ½ bbl.\t6 00\tper ½ bbl.\tb\t1\n\t\tPotatoes\tcar\t45 store\t\tb\t1\n\t\tPotatoes\tRed Wheat, new\t1 00@1 50\tper bu.\tb\t1\n\t\tRye\t\t65\tper bu.\tb\t1\n\t\tCorn, shelled\t\t74\tper bu.\tb\t1\n\t\tCorn, ear\t\t60\tper bu.\tb\t1\n\t\tOats\t\t37\tper bu.\tb\t1\n\t\tOats\t\t43\tper bu.\ts\t1\n\t\tBarley\t\t50\tper bu.\tb\t1\n\t\tBarley\t\t50\tper bu.\ts\t1\n\t\tChickens\t\t10\tper doz.\tb\t1\n\t\tChickens\t\t14\tper doz.\ts\t1\n\t\tHams\t\t10¼\tper lb.\tb\t1\n\t\tHams\t\t12¼\tper lb.\ts\t1\n\t\tDressed Hogs\t\t5 00\tper 100 lbs.\tb\t1\n\t\tBeef\t\t5 00@6 00\tper 100 lbs.\tb\t1\n\t\tBeans\t\t1 25@3 00\tper bu.\tb\t1\n\t\tDried Apples\t\t50@60\tper bu.\tb\t1\n\t\tQuinces\t\t1 00@1 50\tper bu.\tb\t1\nR\t3\t0.73 0.28 0.86 0.73\tD\tCleveland.\tCleveland\tOct. 20.\t\t\nR\t3\t0.73 0.28 0.86 0.73\tD\tCincinnati.\tCincinnati\tOct. 20.\t\t\nR\t3\t0.73 0.28 0.86 0.73\tD\tToledo.\tToledo\tOct. 20.\t\t\nN\t\"COMMERICAL.\" heading is likely a typo for \"COMMERCIAL\". Cleveland, Cincinnati, and Toledo are distant markets. The Painesville Market section includes both buying and selling prices for some items (e.g., Oats, Barley, Chickens, Hams). No per-unit text is printed for some prices (e.g., Wheat Flour grades, Corn Meal car, Potatoes car).",
+ "usage": {
+  "prompt_tokens": 7060,
+  "completion_tokens": 851,
+  "total_tokens": 7911,
+  "cost": 0.00245182,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00245182,
+   "upstream_inference_prompt_cost": 0.00083492,
+   "upstream_inference_completions_cost": 0.0016169
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 15.91,
+ "cost": 0.00245182,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84028193_18711021e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

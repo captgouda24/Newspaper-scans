@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 7 9\nR\t7\t0.65 0.68 0.82 0.89\tL\tABILENE MARKETS.\tAbilene, Kas.\tABILENE, KAS., Oct. 21, 1897.\t\tSection includes local prices and a separate \"BUTTER MARKET\" with distant cities\n\t\tButter\tgood\t10 @ 15\t\tb\t1\n\t\tEggs\tper doz.\t11\t\tb\t1\n\t\tHens\t\t4½\t\tb\t1\n\t\tChickens\tSpring\t4½\t\tb\t1\n\t\tDucks and geese\t\t4\t\tb\t1\n\t\tTurkeys\tper lb alive\t5\t\tb\t1\n\t\tPotatoes\tNew, per bu.\t60 @ 75\t\tb\t1\n\t\tFlour\tper 100 lbs.\t2 20 @ 2 40\t\tb\t1\n\t\tHogs\tper 100 lbs.\t3 10 @ 3 20\t\tb\t1\n\t\tCows\tper 100 lbs.\t2 75 @ 3 00\t\tb\t1\n\t\tSteers\tper 100 lbs.\t3 50 @ 4 00\t\tb\t1\n\t\tSheep\ton foot\t2 00 @ 3 00\t\tb\t1\n\t\tWheat\tNew, No. 2\t74\t\tb\t1\n\t\tWheat\tNew, No. 3\t70\t\tb\t1\n\t\tCorn\t\t20 @ 18\t\tb\t1\n\t\tRye\t\t20 @ 25\t\tb\t1\n\t\tOats\t\t15 @ 17\t\tb\t1\nR\t7\t0.65 0.89 0.82 0.93\tD\tBUTTER MARKET.\tChicago\t\t\t\nR\t7\t0.65 0.89 0.82 0.93\tD\tBUTTER MARKET.\tKansas City\t\t\t\nR\t7\t0.65 0.89 0.82 0.93\tD\tBUTTER MARKET.\tNew York\t\t\t\nN\t\"ABILENE MARKETS.\" is local; \"BUTTER MARKET.\" lists distant cities (Chicago, Kansas City, New York) and is marked distant. No per-unit text printed for most items except where specified (e.g., \"per doz.\", \"per 100 lbs.\", \"per lb alive\"). Prices for corn, rye, and oats are printed as ranges with higher number first (e.g., \"20 @ 18\").",
+ "usage": {
+  "prompt_tokens": 7830,
+  "completion_tokens": 614,
+  "total_tokens": 8444,
+  "cost": 0.00216322,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00216322,
+   "upstream_inference_prompt_cost": 0.00099662,
+   "upstream_inference_completions_cost": 0.0011666
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 11.26,
+ "cost": 0.00216322,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84029386_18971021e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

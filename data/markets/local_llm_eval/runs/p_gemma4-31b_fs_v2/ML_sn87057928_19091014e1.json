@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t5\nN\tThe text \"Bring In Your Poultry---Highest Prices Paid\" is part of a business advertisement for E. Bilharz & Son, not a market report.",
+ "usage": {
+  "prompt_tokens": 5106,
+  "completion_tokens": 39,
+  "total_tokens": 5145,
+  "cost": 0.00044671,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00044671,
+   "upstream_inference_prompt_cost": 0.00043345,
+   "upstream_inference_completions_cost": 1.326e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 2.55,
+ "cost": 0.00044671,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn87057928_19091014e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

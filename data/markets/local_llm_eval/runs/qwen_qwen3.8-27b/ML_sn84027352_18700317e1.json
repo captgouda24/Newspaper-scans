@@ -2,34 +2,36 @@
  "ok": false,
  "text": "",
  "usage": {
-  "prompt_tokens": 3879,
+  "prompt_tokens": 2464,
   "completion_tokens": 16000,
-  "total_tokens": 19879,
-  "cost": 0.03159274,
+  "total_tokens": 18464,
+  "cost": 0.022654272,
   "is_byok": false,
   "prompt_tokens_details": {
-   "cached_tokens": 0,
+   "cached_tokens": 768,
    "cache_write_tokens": 0,
    "audio_tokens": 0,
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.03159274,
-   "upstream_inference_prompt_cost": 0.00023274,
-   "upstream_inference_completions_cost": 0.03136
+   "upstream_inference_cost": 0.022654272,
+   "upstream_inference_prompt_cost": 0.000254272,
+   "upstream_inference_completions_cost": 0.0224
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16002,
+   "reasoning_tokens": 16000,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Wafer",
+ "provider": "Tenstorrent",
  "finish": "length",
- "seconds": 39.73,
- "cost": 0.03159274,
+ "seconds": 93.8,
+ "cost": 0.022654272,
  "error": "empty reply",
  "model": "qwen/qwen3.8-27b",
  "id": "ML_sn84027352_18700317e1",
- "extra": {}
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
 }

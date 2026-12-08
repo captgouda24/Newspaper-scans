@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.334 0.557 0.653 1.0\tD\tTHE MARKETS.\tChicago\t\t\t\nR\t2\t0.334 0.557 0.653 1.0\tD\tTHE MARKETS.\tMilwaukee\t\t\t\nR\t2\t0.334 0.557 0.653 1.0\tD\tTHE MARKETS.\tDetroit\t\t\t\nR\t2\t0.334 0.557 0.653 1.0\tD\tTHE MARKETS.\tToledo\t\t\t\nR\t2\t0.334 0.557 0.653 1.0\tD\tTHE MARKETS.\tNew York\t\t\t\nR\t2\t0.334 0.557 0.653 1.0\tD\tTHE MARKETS.\tSt. Louis\t\t\t\nR\t2\t0.334 0.557 0.653 1.0\tD\tTHE MARKETS.\tIndianapolis\t\t\t\nR\t2\t0.334 0.557 0.653 1.0\tD\tTHE MARKETS.\tCincinnati\t\t\t\nR\t2\t0.334 0.557 0.653 1.0\tD\tTHE MARKETS.\tKansas City\t\t\t\nN\tAll market reports are for distant cities (Chicago, Milwaukee, Detroit, Toledo, New York, St. Louis, Indianapolis, Cincinnati, Kansas City) as per the rules; no local market reports found. Image 1 shows only store ad text (\"DRY GOODS, BOOTS AND SHOES\") and no market data.",
+ "usage": {
+  "prompt_tokens": 3214,
+  "completion_tokens": 388,
+  "total_tokens": 3602,
+  "cost": 0.0013347,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0013347,
+   "upstream_inference_prompt_cost": 0.0005975,
+   "upstream_inference_completions_cost": 0.0007372
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 7.06,
+ "cost": 0.0013347,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85033781_18881017e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "\n\nP\t1 3 3\nR\t3\t0.475 0.73 0.58 0.79\tD\tCHICAGO, NOVEMBER 17, 1872.\tChicago\tNOVEMBER 17, 1872.\t\t\nR\t3\t0.475 0.79 0.58 0.845\tL\tDAVENPORT, NOVEMBER 17, 1872.\tDavenport\tNOVEMBER 17, 1872.\t\tIowa town, local to paper's region\n\t\tWheat\tnew\t75 @ 1 00\t\tu\t1\n\t\tCorn\t\t24 @ 25\t\tu\t1\n\t\tOats\t\t19 @ 24\t\tu\t1\n\t\tBarley\t\t25 @ 70\t\tu\t1\n\t\tRye\t\t40 @ 45\t\tu\t1\n\t\tPotatoes\tnew\t15 @ 22\t\tu\t1\nR\t3\t0.475 0.845 0.61 0.92\tL\tMINOTTON, NOV. 17, 1872.\tMinotton\tNOV. 17, 1872.\t\tIowa town, local to paper's region\n\t\tWheat\tnew\t75 @ 1 00\t\tu\t1\n\t\tCorn\t\t24 @ 25\t\tu\t1\n\t\tRye\t\t40 @ 45\t\tu\t1\n\t\tBarley\t\t40 @ 70\t\tu\t1\n\t\tLard\t\t7\t\tu\t1\n\t\tPotatoes\tnew\t30 @ 40\t\tu\t1\n\t\tHogs\tlive\t3 25 @ 3 50\t\tu\t1\nR\t3\t0.48 0.915 0.61 0.975\tL\tSTANWOOD, NOV. 17, 1872.\tStanwood\tNOV. 17, 1872.\t\tIowa town, local to paper's region\n\t\tSpring wheat\tNo. 1\t$1,15\t\tu\t1\n\t\tSpring wheat\tNo. 2\t95\t\tu\t1\n\t\tSpring wheat\tNo. 2\t85 @ 90\t\tu\t1\n\t\tCorn in the ear\t\t18 cts.\t\tu\t1\n\t\tShelled corn\t\t20 do\t\tu\t1\n\t\tOats\tNo. 2\t15 do\t\tu\t1\n\t\tRejected Oats\t\t12 do\t\tu\t1\n\t\tRye\t\t40 do\t\tu\t1\n\t\tBarley\tNo. 2\t45 do\t\tu\t1\n\t\tBarley\tNo. 3\t20 do\t\tu\t1\n\t\tPotatoes\t\t25 do\t\tu\t1\n\t\tTimothy seed\t\t22.50\t\tu\t1\n\t\tLive hogs\t\t$3,25 @ 4,0\t\tu\t1\nN\tPage 1 \"Meat Markets\" / \"FRESH MEAT\" items (W. Porter's, B. Latting) are retail store ads with no price list, so skipped. Stanwood wheat prints \"do do 2\" on two consecutive lines as shown.",
  "usage": {
-  "prompt_tokens": 3753,
-  "completion_tokens": 16000,
-  "total_tokens": 19753,
-  "cost": 0.0323753,
+  "prompt_tokens": 2451,
+  "completion_tokens": 12583,
+  "total_tokens": 15034,
+  "cost": 0.01793483,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,22 +14,24 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0323753,
-   "upstream_inference_prompt_cost": 0.0003753,
-   "upstream_inference_completions_cost": 0.032
+   "upstream_inference_cost": 0.01793483,
+   "upstream_inference_prompt_cost": 0.00031863,
+   "upstream_inference_completions_cost": 0.0176162
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 11806,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "River",
- "finish": "length",
- "seconds": 40.7,
- "cost": 0.0323753,
- "error": "empty reply",
+ "provider": "Tenstorrent",
+ "finish": "stop",
+ "seconds": 71.16,
+ "cost": 0.01793483,
+ "error": null,
  "model": "qwen/qwen3.8-27b",
  "id": "ML_sn84027398_18721128e1",
- "extra": {}
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
 }

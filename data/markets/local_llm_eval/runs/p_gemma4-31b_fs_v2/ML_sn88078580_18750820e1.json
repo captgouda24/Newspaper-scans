@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.15 0.46 0.85 0.82\tL\tAshtabula Market.\tAshtabula\tAug. 16, 1875.\t\tDealers pay the following Prices.\n\t\tWheat\tNo. 1, White\t1.40 @ 1.50\t\tb\t1\n\t\tWheat\tNo. 1, Red\t1.35 @ 1.45\t\tb\t1\n\t\tCorn\tshelled\t75 @ 80\t\tb\t1\n\t\tOats\told\t50\t\tb\t1\n\t\tCorn Meal\t\t35.00\t\tb\t1\n\t\tChopped Feed\tCorn & Oats\t36.00\t\tb\t1\n\t\tBran\t\t15.00\tper ton\tb\t1\n\t\tSalt\tper brl. at Harbor\t1.35\t\tb\t1\n\t\tSalt\tin store\t1.55\t\tb\t1\n\t\tApples\t\t75\t\tb\t1\n\t\tPotatoes\told, retail\t50\t\tb\t1\n\t\tPotatoes\tnew\t40\t\tb\t1\n\t\tBlackberries\t\t12½\t\tb\t1\n\t\tDried Apples\t\t7\t\tb\t1\n\t\tEggs\t\t17\t\tb\t1\n\t\tButter\t\t20 @ 22\t\tb\t1\n\t\tIce\tper cwt.\t\t25\t\tb\t1\n\t\tVinegar\tper gallon\t28\t\tb\t1\n\t\tFresh White Fish\t\t6½\t\tb\t1\n\t\tBass\t\t7\t\tb\t1\n\t\tSoft Fish\t\t3\t\tb\t1\n\t\tBeef\tdressed\t7 @ 8\t\tb\t1\n\t\tTurkeys\t\t12\t\tb\t1\n\t\tDucks & Chickens\t\t10\t\tb\t1",
+ "usage": {
+  "prompt_tokens": 5126,
+  "completion_tokens": 410,
+  "total_tokens": 5536,
+  "cost": 0.00057535,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00057535,
+   "upstream_inference_prompt_cost": 0.00043595,
+   "upstream_inference_completions_cost": 0.0001394
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 3.18,
+ "cost": 0.00057535,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn88078580_18750820e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.06 0.45 0.14 0.50\tL\t\t\t\tHome-markets paragraph; no heading or town name printed on page.\n\t\tButter\t\t20 cents\tper pound\ts\t1\n\t\tEggs\t\t20 cents\tper dozen\ts\t1\n\t\tWheat\t\t$1.10\t\tu\t1\n\t\tFlour\t\t$6.50\ta barrel\tu\t1\n\t\tFlour\t\t$1.75\ta sack\tu\t1\n\t\tPotatoes\t\t$1\ta bushel\ts\t1\n\t\tPotatoes\t\t30 cents\ta peck\ts\t1\nR\t4\t0.37 0.68 0.51 0.79\tD\tMARKETS. NEW YORK.\tNew York\t\t\nR\t4\t0.37 0.77 0.51 0.84\tD\tCHICAGO.\tChicago\t\t\nR\t4\t0.37 0.84 0.51 0.88\tD\tCINCINNATI.\tCincinnati\t\t\nR\t4\t0.37 0.88 0.51 0.93\tD\tST. LOUIS.\tSt. Louis\t\t\nR\t4\t0.37 0.93 0.51 0.98\tD\tMILWAUKEE.\tMilwaukee\t\t\nN\tCorn \"not to be had at any price\"; groceries, pork and beef \"at the old prices\" (no figures printed). Town name not printed on page 3. Page 4 carries distant city market reports (New York, Chicago, Cincinnati, St. Louis, Milwaukee), noted only.",
+ "usage": {
+  "prompt_tokens": 2542,
+  "completion_tokens": 8995,
+  "total_tokens": 11537,
+  "cost": 0.00339072,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00339072,
+   "upstream_inference_prompt_cost": 0.00015252,
+   "upstream_inference_completions_cost": 0.0032382
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8604,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 28.52,
+ "cost": 0.00339072,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87075001_18710217e1_R",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.48 0.77 0.59 0.86\tD\tTOLEDO MARKET REPORT.\tToledo\tMarch 20, 1872\t\t\nR\t3\t0.48 0.86 0.59 0.91\tD\tCHICAGO MARKETS.\tChicago\tMarch 18, 1872\t\t\nR\t3\t0.48 0.91 0.59 0.96\tD\tST. LOUIS MARKETS.\tSt. Louis\tMarch 18, 1872\t\t\nN\tNo local market report on this page; the Toledo, Chicago and St. Louis reports are all for distant cities (Toledo is a big city per the rules, despite the \"Corrected weekly\" heading).",
+ "usage": {
+  "prompt_tokens": 2286,
+  "completion_tokens": 10704,
+  "total_tokens": 12990,
+  "cost": 0.0039906,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0039906,
+   "upstream_inference_prompt_cost": 0.00013716,
+   "upstream_inference_completions_cost": 0.00385344
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10516,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 34.17,
+ "cost": 0.0039906,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87058333_18720321e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

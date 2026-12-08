@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 7\nR\t7\t0.15 0.16 0.41 0.41\tL\tLOCAL MARKETS\tAlma\t\t\tCorrected every Thursday morning\n\t\tWheat\tNo. 1 white\t88c\t\tb\t1\n\t\tWheat\tNo. 2 red\t\tb\t1\n\t\tOats\told or new\t46c\t\tb\t1\n\t\tCorn\tshelled\t70c\t\tb\t1\n\t\tBeans\t\tper bu.\t2.00\t\tb\t1\n\t\tRed Kidney Beans\t\t2.50\t\tb\t1\n\t\tRye\t\t92c\t\tb\t1\n\t\tBuckwheat\t\t2.00 per 100 lbs.\t\tb\t1\n\t\tBarley\t\t1.85 per 100 lbs.\t\tb\t1\n\t\tEar Corn\t\t32c\t\tb\t1\n\t\tTimothy hay\tNo. 1\t1.60\t\tb\t1\n\t\tTimothy hay\tLight Mixed\t1.35\t\tb\t1\n\t\tClover\t\t1.00\tper ton\tb\t1\n\t\tStraw\t\t4.00\t\tb\t1\n\t\tMillet\t\t1.90\t\tb\t1\n\t\tClover Seed\tJune\t11.00 per bushel\t\tb\t1\n\t\tClover Seed\tAlsyke\t9.00 per bushel\t\tb\t1\n\t\tClover Seed\tMammoth\t11.00 per bushel\t\tb\t1\n\t\tClover Seed\tNo. 1 Prime\t9.00 per bu.\t\tb\t1\n\t\tClover Seed\tTimothy\tStrictly prime\t6.75\t\tb\t1\n\t\tHogs\t\tb\t1\n\t\tBeef Calves\t\tb\t1\n\t\tBeef Cattle\t\t3.00 @ 4.25 per cwt.\t\tb\t1\n\t\tSheep\t\t3.00 per cwt.\t\tb\t1\n\t\tLambs\t\t4.50 to 5.00 per cwt.\t\tb\t1\n\t\tVeal Calves\t\t7.00\t\tb\t1\n\t\tBeef\t\t6c @ 8c per pound\t\tb\t1\n\t\tHogs\t\t8.00 per cwt.\t\tb\t1\n\t\tMutton\t\t5.00 per pound\t\tb\t1\n\t\tVeal Calves\t\t10c per pound\t\tb\t1\n\t\tHens\t\t8c\t\tb\t1\n\t\tBroilers\t\t9c per pound\t\tb\t1\n\t\tBeef Hides\t\t7½c per pound\t\tb\t1\n\t\tHorse Hides\t\t2 @ 3.00\t\tb\t1\n\t\tDeacon Skins\t\t25c\t\tb\t1\n\t\tCalf Skins\t\t10c per pound\t\tb\t1\n\t\tTallow\t\t4c per pound\t\tb\t1\n\t\tButter\t\t27c per pound\t\tb\t1\n\t\tEggs\t\t24c per dozen\t\tb\t1\nN\tWheat No. 2 red has no price listed. Hogs and Beef Calves under LIVE STOCK have no prices listed.",
+ "usage": {
+  "prompt_tokens": 5454,
+  "completion_tokens": 687,
+  "total_tokens": 6141,
+  "cost": 0.00071053,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00071053,
+   "upstream_inference_prompt_cost": 0.00047695,
+   "upstream_inference_completions_cost": 0.00023358
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 6.17,
+ "cost": 0.00071053,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85038709_19111019e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

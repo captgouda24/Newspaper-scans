@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t7\nR\t7\t0.44 0.66 0.61 0.84\tL\tRANGE IN PRICES.\tWebster City\t1920-08-23\tE. W. Wagner company\t\n\t\tCorn\tSept. Open\t1.43\tper bu\tu\t1\n\t\tCorn\tSept. High\t1.43\tper bu\tu\t1\n\t\tCorn\tSept. Low\t1.40\tper bu\tu\t1\n\t\tCorn\tSept. Close\t1.42\tper bu\tu\t1\n\t\tCorn\tDec. Open\t.20\tper bu\tu\t1\n\t\tCorn\tDec. High\t1.21\tper bu\tu\t1\n\t\tCorn\tDec. Low\t1.17\tper bu\tu\t1\n\t\tCorn\tDec. Close\t1.18\tper bu\tu\t1\n\t\tCorn\tMay Open\t1.19\tper bu\tu\t1\n\t\tCorn\tMay High\t1.19\tper bu\tu\t1\n\t\tCorn\tMay Low\t1.16\tper bu\tu\t1\n\t\tCorn\tMay Close\t1.17\tper bu\tu\t1\n\t\tOats\tSept. Open\t.66\tper bu\tu\t1\n\t\tOats\tSept. High\t.66\tper bu\tu\t1\n\t\tOats\tSept. Low\t.65\tper bu\tu\t1\n\t\tOats\tSept. Close\t.65\tper bu\tu\t1\n\t\tOats\tMay Open\t.66\tper bu\tu\t1\n\t\tOats\tMay High\t.66\tper bu\tu\t1\n\t\tOats\tMay Low\t.65\tper bu\tu\t1\n\t\tOats\tMay Close\t.65\tper bu\tu\t1\n\t\tOats\tMay\t.69\tper bu\tu\t1\n\t\tOats\tMay\t.69\tper bu\tu\t1\n\t\tOats\tMay\t.68\tper bu\tu\t1\n\t\tOats\tMay\t.68\tper bu\tu\t1\n\t\tWheat\tDec. Open\t2.31\tper bu\tu\t1\n\t\tWheat\tDec. High\t2.32\tper bu\tu\t1\n\t\tWheat\tDec. Low\t2.26\tper bu\tu\t1\n\t\tWheat\tDec. Close\t2.28\tper bu\tu\t1\n\t\tWheat\tMarch Open\t2.33\tper bu\tu\t1\n\t\tWheat\tMarch High\t2.33\tper bu\tu\t1\n\t\tWheat\tMarch Low\t2.26\tper bu\tu\t1\n\t\tWheat\tMarch Close\t2.28\tper bu\tu\t1\nR\t7\t0.44 0.88 0.61 0.97\tL\tLOCAL MARKET.\tWebster City\t1920-08-23\tE. W. Wagner company\t\n\t\tShelled corn\t\t$1.35\t\tu\t1\n\t\tEar corn\t\t1.30\t\tu\t1\n\t\tOats\t\t.60\t\tu\t1\n\t\tWheat\t\t2.25\t\tu\t1\n\t\tBarley\t\t.75\t\tu\t1\n\t\tEggs\t\t.42\t\tu\t1\n\t\tButter\t\t.45\t\tu\t1\nN\tThe \"Range in Prices\" table has some confusing alignment in the Oats May rows; transcribed as printed. \"per bu\" is inferred from context of corn/oats/wheat but not explicitly printed in the table.",
+ "usage": {
+  "prompt_tokens": 5754,
+  "completion_tokens": 829,
+  "total_tokens": 6583,
+  "cost": 0.00077071,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00077071,
+   "upstream_inference_prompt_cost": 0.00048885,
+   "upstream_inference_completions_cost": 0.00028186
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 5.8,
+ "cost": 0.00077071,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85050913_19200823e1_R",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

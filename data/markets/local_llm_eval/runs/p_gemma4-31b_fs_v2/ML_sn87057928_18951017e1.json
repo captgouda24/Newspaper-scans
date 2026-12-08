@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.13 0.33 0.85 0.38\tL\tMARKETS TODAY\t\t\t\tShort item in local news column\n\t\tOats\t\t13 cts\t\tu\t1\n\t\twheat\t\t30 cts to 40 cts\t\tu\t1\n\t\tbarley\t\t10 cts to 18 cts\t\tu\t1",
+ "usage": {
+  "prompt_tokens": 5101,
+  "completion_tokens": 89,
+  "total_tokens": 5190,
+  "cost": 0.000437485,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000437485,
+   "upstream_inference_prompt_cost": 0.000407225,
+   "upstream_inference_completions_cost": 3.026e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 2.75,
+ "cost": 0.000437485,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn87057928_18951017e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

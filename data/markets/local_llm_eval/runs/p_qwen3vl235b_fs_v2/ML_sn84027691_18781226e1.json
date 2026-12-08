@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.86 0.00 0.99 0.35\tL\tHOME MARKETS.\t\t\tDecember 24, 1878 (inferred from adjacent reports)\t\t\"HOME MARKETS\" heading; no town named but context implies local; includes \"Stock Market\" and \"Markets by Telegraph\" with local items\n\t\tHay\t\t$7.00 per ton for choice\t\tb\t1\n\t\tHay\t\t$2.10 per bu.\t\tb\t1\n\t\tBeans\t\t35c\t\tb\t1\n\t\tApples\t\t2 25@2 50 per barrel wholesale\t\tb\t1\n\t\tEggs\t\t$1 per bushel\t\tb\t1\n\t\tLard\t\t7c per pound, wholesale\t\tb\t1\n\t\tCheese\tKansas, 10c\t\tb\t1\n\t\tWheat\tNo. 2, 70c; No. 3, 63c; rejected, 60c\t\tb\t1\n\t\tCorn\tFrom wagons 24c per bushel\t\tb\t1\n\t\tPotatoes\tDealers prices, wholesale, Early rose 25c; Peach Blows 12½@18; retail 45c@50c per bushel\t\tb\t1\n\t\tFlour\tWholesale, choice Family XXXX $2.75; Golden Eagle, $2.35; Dexter $2.10; Western Rose, $1.50; Waldron W., $2.75 Premium, XXXX, $2.50\t\tb\t1\n\t\tButter\tWholesale, 12½@18; retail 18@25c\t\tb\t1\n\t\tBran\t\t$8 per ton\t\tb\t1\n\t\tShip Stuff\t\t$10 per ton\t\tb\t1\n\t\tOnions\tPer bushel, 65@70c. Retail, $1.\t\tb\t1\n\t\tPoultry\tChickens 75c@1.00; retail, $3.00 per dozen; turkeys, dressed, retail, 10c per pound; geese, 25c per pound dressed; retail; ducks 25c each, dressed. Few offered.\t\tb\t1\n\t\tBacon\tRetail 10c, for sides; hams, 17c country hams 18½\t\tb\t1\n\t\tHoney\t\t9c per pound\t\tb\t1\n\t\tCranberries\t\t$6.00 per bbl.\t\tb\t1\n\t\tOranges\t\t$8.25 per bbl.\t\tb\t1\n\t\tCows\tBeef\t2½@3c\t\tb\t1\n\t\tSteers\tBeef\t2½@3½c\t\tb\t1\n\t\tVeal\t\t4@4½c\t\tb\t1\n\t\tMutton\t\t3@3½c\t\tb\t1\n\t\tHogs\t\t6@6½c per cwt. paid by packers. Receipts good of medium\t\tb\t1\nR\t2\t0.86 0.32 0.99 0.56\tD\tST. LOUIS PRODUCE MARKET\tSt. Louis\tDecember 24\t\t\t\nR\t2\t0.86 0.55 0.99 0.79\tD\tCHICAGO STOCK MARKET\tChicago\tDecember 24\t\t\t\nR\t2\t0.86 0.32 0.99 0.56\tD\tST. LOUIS STOCK MARKET\tSt. Louis\tDecember 24\t\t\t\nR\t2\t0.86 0.55 0.99 0.79\tD\tCHICAGO PRODUCE MARKET\tChicago\tDecember 24\t\t\t\nR\t2\t0.86 0.00 0.99 0.35\tD\tNEW YORK MONEY MARKET\tNew York\tDecember 24\t\t\t\nR\t2\t0.86 0.00 0.99 0.35\tD\tNEW YORK PRODUCE MARKET\tNew York\tDecember 24\t\t\t\nN\t\"HOME MARKETS\" section has no explicit town but includes local stock market and poultry prices; transcribed as local per rule. All other reports are for Chicago, St. Louis, New York — big cities — marked distant. Date for HOME MARKETS inferred from adjacent reports. Some prices have ranges (e.g., 2 25@2 50) or multiple grades (e.g., Wheat No. 2, 70c; No. 3, 63c). \"Markets by Telegraph\" includes New York reports — marked distant.",
+ "usage": {
+  "prompt_tokens": 8721,
+  "completion_tokens": 1074,
+  "total_tokens": 9795,
+  "cost": 0.00322433,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00322433,
+   "upstream_inference_prompt_cost": 0.00118373,
+   "upstream_inference_completions_cost": 0.0020406
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 20.12,
+ "cost": 0.00322433,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84027691_18781226e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}
