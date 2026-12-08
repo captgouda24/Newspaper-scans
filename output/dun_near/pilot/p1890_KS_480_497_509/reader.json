@@ -1,0 +1,79 @@
+{
+ "reader": "sonnet-5.5 single-shot + opus fix",
+ "model": "sonnet",
+ "fix_model": "opus",
+ "effort": "low",
+ "served_read": [
+  "claude-sonnet-5-5"
+ ],
+ "served_fix": [
+  "claude-opus-5-5"
+ ],
+ "key_id": "k1890",
+ "edition": "1890-07",
+ "loc_id": "00078734103",
+ "images": [
+  480,
+  497,
+  509
+ ],
+ "crops_written": 51,
+ "lines": 1601,
+ "flagged": 82,
+ "fixed": 41,
+ "format_repaired": 3,
+ "kept_with_note": 41,
+ "cost_read_usd": 0.8489,
+ "cost_fix_usd": 0.6923,
+ "cost_usd": 1.5412,
+ "per_side": {
+  "0497_L": {
+   "lines": 720,
+   "flagged": 24,
+   "fixed": 24,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "field shift: a rating code in the notes field": 2,
+    "5 fields instead of 6": 20,
+    "7 fields instead of 6": 1,
+    "capital code not in the allowed list": 1
+   }
+  },
+  "0509_L": {
+   "lines": 192,
+   "flagged": 41,
+   "fixed": 0,
+   "format_repaired": 0,
+   "kept_with_note": 41,
+   "reasons": {
+    "empty firm name": 41
+   }
+  },
+  "0480_L": {
+   "lines": 689,
+   "flagged": 17,
+   "fixed": 17,
+   "format_repaired": 3,
+   "kept_with_note": 0,
+   "reasons": {
+    "7 fields instead of 6": 15,
+    "credit code not in the allowed list": 2
+   }
+  }
+ },
+ "confidence": {
+  "0497_L": "C|unsure|Several lines were hard to read: the Parsons Hacker & Appich and Hall & Baird credit codes, the stacked entries near the bottom of c5_s3, and a few margin symbols. I also left out some ratings on entries where they were blurred or faint.",
+  "0509_L": "C|unsure|Columns 4 and 5 are split so the names and trades are on different crops; I could not align them, and the margin symbols and some codes are guesses. Stray zero-width characters may also appear in a few empty fields.",
+  "0480_L": "C|unsure|Cols 2 and 3 were split lengthwise, so I merged them by row alignment. Several symbols (pencil mark for cigars, I, U) are guesses. Some credit marks (e.g. 2⅓ read as 2½) are uncertain."
+ },
+ "missing_first_pass": {},
+ "meter": [
+  {
+   "rateLimitType": "five_hour",
+   "utilization": null,
+   "status": "allowed"
+  }
+ ],
+ "errors": []
+}

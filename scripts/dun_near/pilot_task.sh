@@ -6,7 +6,7 @@ W=$1; VOL=$2; ED=$3; ST=$4; shift 4; IMGS="$@"
 cd "$(dirname "$0")/../.."; mkdir -p $W/crops
 export LOC_RATE_FILE=${LOC_RATE_FILE:-$PWD/work/loc-rate.json} OMP_THREAD_LIMIT=1
 for i in $IMGS; do
-  if [ "${PRE1900:-0}" = 1 ]; then python3 scripts/dun_near/crops_single.py $VOL $i $W/crops --lines $LINES
+  if [ "${PRE1900:-0}" = 1 ]; then python3 scripts/dun_near/crops_single.py $VOL $i $W/crops --lines $LINES ${NCOL:+--ncol $NCOL}
   else ls $W/crops/${VOL}_$(printf %04d $i)_crops.json >/dev/null 2>&1 || python3 scripts/dun/crops.py $VOL $i $W/crops; fi
 done
 EXTRA=""; [ "${PRE1900:-0}" = 1 ] && EXTRA="--extra-rules scripts/dun_near/dun_prompt_pre1900.md"
