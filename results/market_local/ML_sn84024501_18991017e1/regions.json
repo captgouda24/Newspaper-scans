@@ -1,0 +1,91 @@
+{
+ "issue": "ML_sn84024501_18991017e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4133,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "nb",
+    "da",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "issue has 4 pages on loc.gov"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4723,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "nb",
+    "da",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4749,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "nb",
+    "da",
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84024501_18991017_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2,
+  4
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00177,
+  "audit": false
+ }
+}
