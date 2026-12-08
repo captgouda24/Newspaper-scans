@@ -232,7 +232,7 @@ class FakeQ:
 def feeder_state(F, who, **kw):
     d = F.sdir(who)
     s = {"who": who, "width": 4, "ready": [], "handed": {}, "finished": [], "empty_done": 0, "empties_pending": [],
-         "stopping": False, "done": False, "notes": "", "pid": os.getpid(), "reader_min": 5.0}
+         "stopping": False, "done": False, "notes": "", "pid": os.getpid(), "submits_pid": os.getpid(), "reader_min": 5.0}
     s.update(kw)
     F.save(d, s)
     return d
@@ -265,8 +265,8 @@ def test_feeder_finish(tmp):
     assert [e["id"] for e in s["submit_pending"]] == ["A1"] and s["submit_pending"][0]["items"] == 2
     assert "A1" in s["finished"] and "A1" not in s["handed"]
     assert nexts and 0 <= nexts[0] <= F.WAIT_CAP, nexts
-    # no feeder running: finish submits it itself (old behaviour)
-    s["pid"] = 0
+    # a feeder started before batched submits (no submits_pid), or none running: finish submits it itself
+    s["submits_pid"] = None
     F.save(d, s)
     with contextlib.redirect_stdout(out):
         F.cmd_finish(argparse.Namespace(who="Ann", id="A2", tokens=7, notes="", next=False, brief=False, tsv=False))

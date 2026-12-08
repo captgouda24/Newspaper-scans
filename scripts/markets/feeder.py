@@ -226,8 +226,10 @@ def submit_readings(who, d, force=False):
 
 def _feeder_alive(s):
     """True when a background `run` feeder is running for this state and will submit queued readings."""
-    return bool(s and s.get("pid") and not s.get("solo") and not s.get("done") and not s.get("idle_stop")
-                and pid_alive(s["pid"]))
+    # submits_pid: only a feeder started from this code submits queued readings. A feeder process started before
+    # this change (main is pulled into a running checkout by every claim) would leave them unsubmitted.
+    return bool(s and s.get("pid") and s.get("submits_pid") == s["pid"] and not s.get("solo") and not s.get("done")
+                and not s.get("idle_stop") and pid_alive(s["pid"]))
 
 
 def release_many(who, items, notes, tries=6):
@@ -341,7 +343,7 @@ def cmd_run(a):
               "stopping": False, "width": s.get("width", START_WIDTH), "spent": s.get("spent", 0.0),
               "ready": s.get("ready", []), "handed": s.get("handed", {}), "finished": s.get("finished", []),
               "empty_done": s.get("empty_done", 0), "empties_pending": s.get("empties_pending", []), "flag_rate": s.get("flag_rate", 3.0),
-              "reader_min": s.get("reader_min", READER_MIN), "pid": os.getpid()})
+              "reader_min": s.get("reader_min", READER_MIN), "pid": os.getpid(), "submits_pid": os.getpid()})
     (d / "STOP").unlink(missing_ok=True)
     if s["handed"]:   # a previous run was cut off (usage limit, crash) while these readers ran: read them again
         s["ready"] = list(s["handed"].values()) + s["ready"]
