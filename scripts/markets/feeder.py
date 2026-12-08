@@ -349,6 +349,13 @@ def cmd_run(a):
               "empty_done": s.get("empty_done", 0), "empties_pending": s.get("empties_pending", []), "flag_rate": s.get("flag_rate", 3.0),
               "reader_min": s.get("reader_min", READER_MIN), "pid": os.getpid(), "submits_pid": os.getpid()})
     (d / "STOP").unlink(missing_ok=True)
+    if haiku_screen.available():
+        print(f"page screen: {haiku_screen.label()} (backend {haiku_screen.backend()})", flush=True)
+    else:
+        print("WARNING: no page screen on this machine, so issues get OCR regions only, which miss about 30% of local "
+              "market reports. Fix: install the claude CLI, or set OPENROUTER_API_KEY, or install the codex CLI "
+              "(see COLLABORATE.md, 'The page screen'). MARKET_HAIKU_SCREEN=0 turns this warning off on purpose.",
+              file=sys.stderr, flush=True)
     if s["handed"]:   # a previous run was cut off (usage limit, crash) while these readers ran: read them again
         s["ready"] = list(s["handed"].values()) + s["ready"]
         s["handed"] = {}
@@ -629,7 +636,9 @@ def distant_filter(tid, reg, prm, W):
 # calls none/distant lose their OCR regions, pages it calls local but where the OCR found nothing get regions on the
 # quarters it names. Screen test (notes/screen_test.md): Haiku 15/16 local pages and 0 false alarms on 224 pages, all 4
 # OCR misses found; about $0.002 a page. 1 in USUAL_AUDIT issues screens every page and drops nothing (audit).
-# ON by default; MARKET_HAIKU_SCREEN=0 turns it off, and it is skipped where the claude CLI is not installed.
+# ON by default; MARKET_HAIKU_SCREEN=0 turns it off. Backend (haiku_screen.backend()): Haiku via the claude CLI; where
+# there is none, Qwen4-35B-A3B through OpenRouter if OPENROUTER_API_KEY is set, else the codex CLI. With no backend the
+# issue keeps its OCR regions only, which miss ~30% of local reports (notes/local_llm/REPORT.md), so the feeder warns.
 def screen_filter(tid, reg, P, W):
     if not haiku_screen.available():
         return reg

@@ -26,6 +26,17 @@ OVERLAP = 0.06          # quarter overlap, as tested
 OVERVIEW_PX = 1600
 MODEL = os.environ.get("MARKET_SCREEN_MODEL", "haiku")
 CLAUDE = os.environ.get("MARKET_SCREEN_CLAUDE", "claude")
+# Machines without the claude CLI (e.g. Codex-only workers) used to get no screen at all (OCR regions only, which miss
+# ~30% of local reports: notes/local_llm/REPORT.md). Backends, chosen by MARKET_SCREEN_BACKEND (default auto):
+#   claude      claude -p --model haiku (as tested)
+#   openrouter  Qwen4-35B-A3B through OpenRouter, needs OPENROUTER_API_KEY (screen test: 25/26 local pages, 2 false
+#               alarms, vs Haiku 26/26, 4; notes/local_llm/screen_results.md)
+#   codex       codex exec with the five images attached (-i), read-only sandbox, on the worker's own Codex plan
+# auto = claude if installed, else openrouter if OPENROUTER_API_KEY is set, else codex if installed.
+BACKEND = os.environ.get("MARKET_SCREEN_BACKEND", "auto")
+OR_MODEL = os.environ.get("MARKET_SCREEN_OPENROUTER_MODEL", "qwen/qwen4-35b-a3b")
+CODEX = os.environ.get("MARKET_SCREEN_CODEX", "codex")
+CODEX_MODEL = os.environ.get("MARKET_SCREEN_CODEX_MODEL", "gpt-6.1-sol")
 CALLS = threading.Semaphore(int(os.environ.get("MARKET_SCREEN_CALLS", "12")))   # Haiku processes at once, machine-wide per feeder
 QUARTERS = {"r1c1": (0, 0), "r1c2": (0, 1), "r2c1": (1, 0), "r2c2": (1, 1)}
 
@@ -61,9 +72,25 @@ def _fetcher():
         return _fpt
 
 
+def backend():
+    """The screen backend this machine uses ("claude", "openrouter", "codex"), or None (no screen: OCR regions only)."""
+    if os.environ.get("MARKET_HAIKU_SCREEN", "1") == "0":
+        return None
+    have = {"claude": shutil.which(CLAUDE) is not None, "openrouter": bool(os.environ.get("OPENROUTER_API_KEY")),
+            "codex": shutil.which(CODEX) is not None}
+    if BACKEND != "auto":
+        return BACKEND if have.get(BACKEND) else None
+    return next((b for b in ("claude", "openrouter", "codex") if have[b]), None)
+
+
+def label():
+    b = backend()
+    return {"claude": MODEL, "openrouter": "openrouter:" + OR_MODEL, "codex": "codex:" + CODEX_MODEL}.get(b, "none")
+
+
 def available():
-    """True if the screen can run here: on unless MARKET_HAIKU_SCREEN=0, and the claude CLI is installed."""
-    return os.environ.get("MARKET_HAIKU_SCREEN", "1") != "0" and shutil.which(CLAUDE) is not None
+    """True if the screen can run here: on unless MARKET_HAIKU_SCREEN=0, and one backend is usable (backend())."""
+    return backend() is not None
 
 
 def quarter_box(name, overlap=OVERLAP):
@@ -119,6 +146,96 @@ def page_views(page, pages_dir):
 
 
 def classify(paths, page, timeout=240):
+    """One screen call on the five views, by backend(): Claude (below), OpenRouter or Codex (same prompt and reply).
+    Returns the same dict for every backend, or None if the call failed or the reply was not understood."""
+    b = backend()
+    if b == "openrouter":
+        return _classify_openrouter(paths, page, timeout)
+    if b == "codex":
+        return _classify_codex(paths, page, timeout)
+    return _classify_claude(paths, page, timeout)
+
+
+def _verdict(text):
+    m = re.search(r"\{.*\}", text or "", re.S)
+    try:
+        v = json.loads(m.group(0)) if m else None
+    except ValueError:
+        v = None
+    if not isinstance(v, dict) or v.get("market_report") not in ("none", "local", "distant", "both"):
+        for c in reversed(re.findall(r"\{[^{}]*\}", text or "")):      # a reply with prose or a reasoning echo
+            try:
+                v = json.loads(c)
+            except ValueError:
+                continue
+            if isinstance(v, dict) and v.get("market_report") in ("none", "local", "distant", "both"):
+                break
+        else:
+            return None
+    return {"market_report": v["market_report"], "local_quarters": [q for q in (v.get("local_quarters") or []) if q in QUARTERS],
+            "confidence": v.get("confidence")}
+
+
+LABELS = ["whole page", "top-left quarter (r1c1)", "top-right quarter (r1c2)", "bottom-left quarter (r2c1)",
+          "bottom-right quarter (r2c2)"]
+
+
+def _classify_openrouter(paths, page, timeout):
+    import urllib.request
+    content = []
+    for lab, p in zip(LABELS, paths):
+        content.append({"type": "text", "text": lab})
+        content.append({"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + base64.b64encode(open(p, "rb").read()).decode()}})
+    content.append({"type": "text", "text": QUESTION.format(paper=page.get("paper", ""), date=page.get("pub_date", ""), seq=page["page_seq"])})
+    body = {"model": OR_MODEL, "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": content}],
+            "temperature": 0, "max_tokens": 8000}
+    with CALLS:
+        for k in range(4):
+            try:
+                req = urllib.request.Request("https://openrouter.ai/api/v1/chat/completions", data=json.dumps(body).encode(),
+                                             headers={"Content-Type": "application/json",
+                                                      "Authorization": "Bearer " + os.environ.get("OPENROUTER_API_KEY", "")})
+                with urllib.request.urlopen(req, timeout=timeout) as r:
+                    x = json.loads(r.read())
+                break
+            except Exception as e:
+                code = getattr(e, "code", None)
+                if code in (429, 500, 502, 503, 504) and k < 3:
+                    time.sleep(10 * 2 ** k); continue
+                return None
+    ch = (x.get("choices") or [{}])[0]
+    v = _verdict((ch.get("message") or {}).get("content"))
+    if not v:
+        return None
+    u = x.get("usage") or {}
+    return {**v, "cost_usd": round(u.get("cost") or 0.0, 5), "tokens": (u.get("prompt_tokens") or 0) + (u.get("completion_tokens") or 0)}
+
+
+def _classify_codex(paths, page, timeout):
+    import tempfile
+    prompt = (SYSTEM + "\n\nThe attached images are, in order: " + "; ".join(LABELS) + ".\n\n" +
+              QUESTION.format(paper=page.get("paper", ""), date=page.get("pub_date", ""), seq=page["page_seq"]))
+    with tempfile.TemporaryDirectory() as d:
+        out = os.path.join(d, "reply.txt")
+        cmd = [CODEX, "exec", "-m", CODEX_MODEL, "-c", 'model_reasoning_effort="low"', "--skip-git-repo-check",
+               "--sandbox", "read-only", "--ephemeral", "-C", d]
+        for p in paths:
+            cmd += ["-i", os.path.abspath(p)]
+        cmd += ["-o", out, prompt]
+        with CALLS:
+            try:
+                subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=timeout,
+                               stdin=subprocess.DEVNULL)
+            except (subprocess.TimeoutExpired, OSError):
+                return None
+        try:
+            v = _verdict(open(out, encoding="utf-8").read())
+        except OSError:
+            return None
+    return {**v, "cost_usd": 0.0, "tokens": 0} if v else None    # billed to the worker's Codex plan, not in dollars
+
+
+def _classify_claude(paths, page, timeout=240):
     """One Haiku call on the five views. Returns {"market_report", "local_quarters", "confidence", "cost_usd",
     "tokens"} or None if the call failed or the reply was not understood."""
     labels = ["whole page", "top-left quarter (r1c1)", "top-right quarter (r1c2)", "bottom-left quarter (r2c1)",
@@ -193,7 +310,7 @@ def screen_issue(P, W, pages=None, jobs=4):
 
     with concurrent.futures.ThreadPoolExecutor(max(1, jobs)) as ex:
         got = dict(ex.map(one, todo))
-    out = {"model": MODEL, "pages": {str(s): v for s, v in sorted(got.items())},
+    out = {"model": label(), "pages": {str(s): v for s, v in sorted(got.items())},
            "cost_usd": round(sum((v or {}).get("cost_usd", 0) for v in got.values()), 5),
            "tokens": sum((v or {}).get("tokens", 0) for v in got.values()), "seconds": round(time.time() - t0, 1)}
     json.dump(out, open(f, "w", encoding="utf-8"), indent=1)

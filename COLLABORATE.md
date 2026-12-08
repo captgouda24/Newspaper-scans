@@ -100,6 +100,17 @@ Use only frontier models, from any provider: the most capable model available. N
 
 **Effort setting (Claude).** Run the most capable Claude model (Opus) at **medium** effort for `ads_page`, for the main session and for worker subagents. In Claude Code, choose the effort level in `/model`. In a test on 20 ads, medium was as accurate as high and max and used about 45% fewer tokens than max (`notes/efficiency.md`, section 3). Higher effort costs more and does not read more accurately. Other models: use their highest reasoning setting until they have been tested.
 
+## The page screen (local market prices)
+Before any reader looks at an issue, the feeder screens every page at low resolution for a local market report. This
+matters: the OCR pre-locator alone misses about 30% of local reports (`notes/local_llm/REPORT.md`). The feeder prints
+which screen it uses when it starts. It picks the first that works on your machine:
+1. **Claude** (Haiku through the `claude` command): used automatically if `claude` is installed.
+2. **OpenRouter** (the open model Qwen4-35B-A3B, about $0.006 an issue): set `OPENROUTER_API_KEY` in your environment.
+3. **Codex** (`codex exec`, on your own Codex plan): used automatically if `codex` is installed and neither of the above is.
+
+If it prints "WARNING: no page screen", fix that before running: install one of the three. To force one, set
+`MARKET_SCREEN_BACKEND` to `claude`, `openrouter` or `codex`.
+
 ## If you are not Claude (OpenAI, Google or another model)
 **How to work: follow `AGENTS.md`** (Codex and Gemini CLI read it automatically). **For local market prices, that is all you need: skip the rest of this section.** Your tool can't start Claude subagents, so use the feeder's single-agent mode (`feeder.py solo`). For local market prices there is no test to run first: work real issues, and Claude sessions re-read a share of them blind to check the model (`scripts/models/compare_checks.py`). The rules below apply to the other task types.
 
