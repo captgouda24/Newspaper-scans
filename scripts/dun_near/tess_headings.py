@@ -36,8 +36,11 @@ def main():
     for run in runs:
         out = Path(a.cache) / f"ti_{a.vol}_{run[0]}_{run[-1]}.csv"
         if not out.exists():
-            subprocess.run([sys.executable, str(R / "scripts/dun/town_index.py"), a.vol, str(run[0]), str(run[-1]),
-                            "--cache", a.cache, "--out", str(out)], check=True, stdout=subprocess.DEVNULL)
+            p = subprocess.run([sys.executable, str(R / "scripts/dun/town_index.py"), a.vol, str(run[0]), str(run[-1]),
+                                "--cache", a.cache, "--out", str(out)], stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True)
+            if p.returncode != 0:       # e.g. a truncated cached image: report it, keep the other ranges
+                print(f"WARNING {a.vol} {run[0]}-{run[-1]}: town_index.py failed: {p.stderr.strip().splitlines()[-1:]}")
+                continue
         for t in csv.DictReader(open(out)):
             if t["kind"] not in ("town", "wide") or not t["town"]:
                 continue
