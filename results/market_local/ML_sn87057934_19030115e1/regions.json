@@ -1,0 +1,190 @@
+{
+ "issue": "ML_sn87057934_19030115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3130,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4757,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4700,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2416,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3158,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.159,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2848,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5203,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5888,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87057934_19030115_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.513,
+    0.482,
+    0.672,
+    0.608
+   ],
+   "ocr_hint": "Horn ShortHorn bull 11 head of steers coming two\nyears old, 21 last spring, calves. All these\ncattle are grajde Short-Horns and Here Herefords. -\nfords. Herefor",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87057934_19030115_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.214,
+    0.197,
+    0.375,
+    0.358
+   ],
+   "ocr_hint": "Tuesday's markets for the most part\nwere looking up cattle butchers stuff\n2c@3c hogs $6.20 wheat 55c corn\n28}c oats 26c barley 34c creamery\nbutter 29c dairy 20c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87057934_19030115_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.073,
+    0.058,
+    0.234,
+    0.2
+   ],
+   "ocr_hint": "EXIRA MARKETS-THURSDAY\nCom 29c. Cat'l, b'tch\u2014\nWboat 55o. Top 4?.\u00a3c\nBarley 34c. Hogs ...$6.15\nOats 27c. Hay, delivored .$10.00\nButter _.20c. Hens 8c\nEggs 20c. Cb",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   4,
+   6
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01337,
+  "audit": true
+ }
+}
