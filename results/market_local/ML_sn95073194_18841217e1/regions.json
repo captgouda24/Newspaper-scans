@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn95073194_18841217e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6317,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3180,
+   "ocr_real_words": 0.373,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.356,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19100106-19170719:ocr:0773b"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3421,
+   "ocr_real_words": 0.366,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.354,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3113,
+   "ocr_real_words": 0.403,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.386,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19100106-19170719:ocr:0775a"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18841217_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.822,
+    0.168,
+    0.948,
+    0.348
+   ],
+   "ocr_hint": "COLUMBUS MARKETS.\nWheat 42\nCorn in ear . ... 10\nCorn shelled 10\nOats new, 14\nRye 25\nFlour 2 60(23 50\nButter, 120\nEgK, 2225\nPotatoes, 2530\nHams, 12KQ13\nShoulders",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
