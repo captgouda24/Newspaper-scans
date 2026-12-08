@@ -173,4 +173,8 @@ def main():
 
 
 if __name__ == "__main__":
+    try:
+        os.nice(19)   # background job: the reading run's queue commands are CPU-bound and must not starve (2026-12-08)
+    except (AttributeError, OSError):
+        pass
     main()

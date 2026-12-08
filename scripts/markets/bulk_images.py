@@ -397,7 +397,7 @@ def do_shard(batch, shard, issues, emit, a, deadline, partial_on_hf):
 
     stopped = False
     # JPEG 2000 decoding holds the GIL: convert in worker processes, one per core
-    with ProcessPoolExecutor(a.convert_procs or os.cpu_count() or 2, initializer=_quiet) as conv, ThreadPoolExecutor(a.workers) as ex:
+    with ProcessPoolExecutor(a.convert_procs or max(1, (os.cpu_count() or 2) // 4), initializer=_quiet) as conv, ThreadPoolExecutor(a.workers) as ex:
         futs = set()
         for tid, r, pages, _ in picked:
             need = [s for s in sorted(pages) if (tid, s) not in done]
@@ -480,7 +480,7 @@ def main():
     ap.add_argument("--skip-no-ocr-pages", action="store_true",
                     help="do not download pages without OCR when an issue has no market region")
     ap.add_argument("--workers", type=int, default=12, help="concurrent downloads (pace is set by loc_rate)")
-    ap.add_argument("--convert-procs", type=int, default=0, help="processes converting jp2 to JPEG (default: cores)")
+    ap.add_argument("--convert-procs", type=int, default=0, help="processes converting jp2 to JPEG (default: a quarter of the cores, so a reading run on the same machine is not starved)")
     ap.add_argument("--scale", type=float, default=0.75)
     ap.add_argument("--quality", type=int, default=85)
     ap.add_argument("--index", help="market_local index (.tsv.gz); default: branch queue-state, else GitHub raw")
@@ -549,4 +549,8 @@ def main():
             f.write("nothing left to do\n")
 
 if __name__ == "__main__":
+    try:
+        os.nice(19)   # background job: the reading run's queue commands are CPU-bound and must not starve (2026-12-08)
+    except (AttributeError, OSError):
+        pass
     main()
