@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.505 0.785 0.660 0.865\tL\tLocal Markets\t\t\t\t\n\t\t\t\t\n\t\tButter\tgood\t\tu\t0\n\t\tKirns\t\t?\tper doz\tu\t0\n\t\tHens\t\t\tu\t0\n\t\tDucks and geese\t\t\tu\t0\n\t\tFlour\t\t?\tper 100 lbs\tu\t0\n\t\tHogs\t\t?\tper 100 lbs\tu\t0\n\t\tCows\t\t?\tper 100 lbs\tu\t0\n\t\tSteers\t\t?\tper 100 lbs\tu\t0\n\t\tSheep\t\t?\tper head\tu\t0\n\t\tPotatoes\t\t50\t\tu\t1\n\t\tWheat\tNo. 2\t\tu\t0\n\t\tWheat\tNo. 1\t\tu\t0\n\t\tWheat\tNo. 4\t\tu\t0\n\t\tWheat\trejected\t\tu\t0\nR\t2\t0.490 0.678 0.750 0.693\tD\tMARKETS BY TELEGRAPH. Live Stock.\tKansas City, Mo.\t\t\nR\t2\t0.490 0.694 0.750 0.710\tD\tMARKETS BY TELEGRAPH. Live Stock.\tSt. Louis, Mo.\t\t\nR\t2\t0.490 0.711 0.750 0.720\tD\tMARKETS BY TELEGRAPH. Live Stock.\tChicago, Ill.\t\t\nR\t2\t0.490 0.722 0.750 0.742\tD\tMARKETS BY TELEGRAPH. Grain.\tKansas City, Mo.\t\t\nR\t2\t0.490 0.747 0.750 0.755\tD\tMARKETS BY TELEGRAPH. Grain.\tChicago, Ill.\t\t\nR\t3\t0.485 0.920 0.661 0.971\tL\tBUTTER MARKET.\t\tweek ending today\t\tHeading and market place garbled in OCR (\"CTTSB MARK BY\", \"at aclnls\"); text compares prices with New York and Chicago and mentions Kansas City, but it stands in the same page-5 column as \"Local Markets\", so recorded as local.\n\t\tButter\tFancy creamery\t?\t\tu\t0\n\t\tButter\tdairy\t?\t\tu\t0\nR\t4\t0.496 0.849 0.670 0.874\tD\tMARKETS BY TELEGRAPH. Grain.\tChicago, Ill.\t\t\nR\t4\t0.496 0.874 0.670 0.890\tD\tMARKETS BY TELEGRAPH. Grain.\tSt. Louis, Mo.\t\t\nR\t5\t0.496 0.912 0.670 1.000\tD\tMARKETS BY TELEGRAPH. Produce and poultry.\tKansas City, Mo.\t\t\nN\tImages 1 and 3 are the same page-5 column (image 1's tail repeats the butter-market lines); images 2, 4, 5 are the page-8 \"MARKETS BY TELEGRAPH\" column, all distant, no rows.\nN\tThe page-5 \"Local Markets\" list is almost illegible in the OCR: only \"Potatoes 50\" could be read; every other price is doubtful and left as ? or blank. \"Kirns pe. doe r\" is an unreadable commodity name (poultry/eggs list, \"per doz\").\nN\tNo town name is printed in the local region, so market_place is left blank; no date line is printed with the local list.\nN\tRemaining text in all regions is news, a story, and unrelated matter, not market reports.",
  "usage": {
   "prompt_tokens": 3398,
-  "completion_tokens": 16000,
-  "total_tokens": 19398,
-  "cost": 0.00596388,
+  "completion_tokens": 15323,
+  "total_tokens": 18721,
+  "cost": 0.00572016,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,21 +14,21 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.00596388,
+   "upstream_inference_cost": 0.00572016,
    "upstream_inference_prompt_cost": 0.00020388,
-   "upstream_inference_completions_cost": 0.00576
+   "upstream_inference_completions_cost": 0.00551628
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 14432,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Makora",
- "finish": "length",
- "seconds": 72.23,
- "cost": 0.00596388,
- "error": "empty reply",
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 64.55,
+ "cost": 0.00572016,
+ "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_sn84029386_19041020e1",
  "extra": {},
