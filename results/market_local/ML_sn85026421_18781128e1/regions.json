@@ -1,0 +1,133 @@
+{
+ "issue": "ML_sn85026421_18781128e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4561,
+   "ocr_real_words": 0.628,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.588,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0259a"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4703,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:RCP_19051117-19101223:ocr:0061b"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 9407,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_beulah:CMU-5701:ocr:00338"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3445,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19050107-19061229:ocr:0266a"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18781128_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.259,
+    0.483,
+    0.386,
+    0.696
+   ],
+   "ocr_hint": "(Corrected, weekly.\nBaldwin, Mich., Nov. 23, 1S78.\nFlour ier bid 5 0, 5 75\nWheat ier bushel 70 () 80e\nPotatoes \" \" 60 to 00c\nPork per lb 7 to 8c\nApples, Dried p",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18781128_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.608,
+    0.425,
+    0.734,
+    0.67
+   ],
+   "ocr_hint": "Flour Choice white ...4 40(3 4 75\nWheat Extra white 98 (499)1\nuomt a'j((?4uo per busn,\nOats 2326c. Hides Oreen, 66oj cured, 77Vc\nHojtet 12X14c\nPotatoes 55(rt)60",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18781128_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.615,
+    0.144,
+    0.725,
+    0.253
+   ],
+   "ocr_hint": "READY MARKETS!\n- GOOD SCIIOOLS!\ntages Advantages to Intelligent Farmers of Small",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00747,
+  "audit": true
+ }
+}

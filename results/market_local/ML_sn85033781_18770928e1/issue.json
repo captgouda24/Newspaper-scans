@@ -1,0 +1,147 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85033781_18770928e1",
+ "pages_checked": [
+  2,
+  6,
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.78,
+    0.66,
+    0.95,
+    0.739
+   ],
+   "distant": true,
+   "heading": "THE MARKETS. \u2014 NEW YORK.",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": "sub-section of 'THE MARKETS.' (page 2, last column)",
+   "rows": []
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.78,
+    0.739,
+    0.95,
+    0.784
+   ],
+   "distant": true,
+   "heading": "CHICAGO.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "sub-section of 'THE MARKETS.' (page 2, last column)",
+   "rows": []
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.78,
+    0.784,
+    0.95,
+    0.81
+   ],
+   "distant": true,
+   "heading": "MILWAUKEE.",
+   "market_place": "Milwaukee",
+   "date_text": null,
+   "source_text": null,
+   "note": "sub-section of 'THE MARKETS.' (page 2, last column)",
+   "rows": []
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.78,
+    0.81,
+    0.95,
+    0.843
+   ],
+   "distant": true,
+   "heading": "ST. LOUIS.",
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": "sub-section of 'THE MARKETS.' (page 2, last column)",
+   "rows": []
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.78,
+    0.843,
+    0.95,
+    0.867
+   ],
+   "distant": true,
+   "heading": "CINCINNATI.",
+   "market_place": "Cincinnati",
+   "date_text": null,
+   "source_text": null,
+   "note": "sub-section of 'THE MARKETS.' (page 2, last column)",
+   "rows": []
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.78,
+    0.867,
+    0.95,
+    0.888
+   ],
+   "distant": true,
+   "heading": "TOLEDO.",
+   "market_place": "Toledo",
+   "date_text": null,
+   "source_text": null,
+   "note": "sub-section of 'THE MARKETS.' (page 2, last column)",
+   "rows": []
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.78,
+    0.888,
+    0.95,
+    0.914
+   ],
+   "distant": true,
+   "heading": "DETROIT.",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": "sub-section of 'THE MARKETS.' (page 2, last column)",
+   "rows": []
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.78,
+    0.914,
+    0.95,
+    0.943
+   ],
+   "distant": true,
+   "heading": "EAST LIBERTY, PA.",
+   "market_place": "East Liberty, Pa.",
+   "date_text": null,
+   "source_text": null,
+   "note": "sub-section of 'THE MARKETS.' (page 2, last column)",
+   "rows": []
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [
+   6
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "The params/regions iiif_base for pages 2 and 7 points to another paper (sn85050913, 1912) and returns 404; fetched the correct images by resolving the issue on loc.gov (scratch params with resolve:true). The flagged page-2 region is 'THE MARKETS.' (OCR hint matches it): distant city quotations only (New York, Chicago, Milwaukee, St. Louis, Cincinnati, Toledo, Detroit, East Liberty Pa.), recorded as 8 distant reports. Page 6 (no OCR) overview: fiction, articles, poetry, no market report. Page 7 overview (OCR mismatch) checked: articles and patent-medicine ads, no market report. No Paw Paw local market found."
+}
