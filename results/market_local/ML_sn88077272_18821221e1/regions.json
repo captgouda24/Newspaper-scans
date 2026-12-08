@@ -1,0 +1,88 @@
+{
+ "issue": "ML_sn88077272_18821221e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9678,
+   "ocr_real_words": 0.737,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.694,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1882122101:0106"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6621,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1882122101:0107"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7520,
+   "ocr_real_words": 0.857,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1882122101:0108"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7649,
+   "ocr_real_words": 0.773,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.724,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1882122101:0109"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [],
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00336,
+  "audit": false
+ }
+}
