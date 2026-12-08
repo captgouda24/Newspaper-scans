@@ -99,7 +99,7 @@ def setup(tmp):
     feeder = tmp / "fake_feeder.py"; feeder.write_text(FAKE_FEEDER)
     reader = tmp / "fake_reader.py"; reader.write_text(FAKE_READER); reader.chmod(0o755)
     env = dict(os.environ, LANES_FEEDER=str(feeder), LANES_METER_FILE=str(tmp / "meters.json"), LANES_METER_EVERY="5",
-               MARKET_FEED_DIR=str(tmp / "feed"), EVENTS=str(tmp / "events.txt"))
+               MARKET_FEED_DIR=str(tmp / "feed"), EVENTS=str(tmp / "events.txt"), LANES_LOG_DIR=str(tmp / "lanes"))
     (tmp / "events.txt").write_text("")
     return env, reader
 

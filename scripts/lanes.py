@@ -40,7 +40,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PY = sys.executable
-LOGS = ROOT / "work" / "lanes"
+LOGS = Path(os.environ.get("LANES_LOG_DIR", str(ROOT / "work" / "lanes")))   # tests point this at a temp dir
 
 sys.path.insert(0, str(ROOT / "scripts" / "markets"))
 import prefetch_zooms  # noqa: E402  the reader rules, inline (no instruction file to read)
