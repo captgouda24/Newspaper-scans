@@ -1,0 +1,37 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn87075269_18981027e1_R",
+ "pages_checked": [4, 8],
+ "reports": [
+  {"page_seq": 4, "bbox": [0.77, 0.80, 0.95, 0.90], "distant": false, "heading": "ZANESVILLE MARKETS.", "market_place": "Zanesville",
+   "date_text": null, "source_text": null,
+   "note": "Zanesville appears to be the market town near the paper (Cumberland ads on p. 8), so recorded as local.",
+   "rows": [
+    {"section": null, "commodity_text": "Eggs", "grade_text": null, "price_text": "15c.", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "butter", "grade_text": null, "price_text": "20c.", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "lard", "grade_text": null, "price_text": "? to 10c.", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "dressed chickens", "grade_text": null, "price_text": "30c.", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "flour", "grade_text": null, "price_text": "47 to 60c.", "per_text": "1/8 sack", "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "cabbage", "grade_text": null, "price_text": "2¼ to 4c.", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "potatoes", "grade_text": null, "price_text": "50c.", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": "Retail", "commodity_text": "Hay", "grade_text": null, "price_text": "$10 to $12", "per_text": "per ton", "side": "selling", "legible": true},
+    {"section": "Retail", "commodity_text": "straw", "grade_text": null, "price_text": "$6", "per_text": "per ton", "side": "selling", "legible": true},
+    {"section": "Retail", "commodity_text": "corn", "grade_text": null, "price_text": "50c.", "per_text": null, "side": "selling", "legible": true},
+    {"section": "Retail", "commodity_text": "oats", "grade_text": null, "price_text": "35 to 40c.", "per_text": null, "side": "selling", "legible": true},
+    {"section": "Retail", "commodity_text": "timothy seed", "grade_text": null, "price_text": "$1.50", "per_text": "per bu.", "side": "selling", "legible": true},
+    {"section": "Retail", "commodity_text": "clover seed", "grade_text": null, "price_text": "$2.80 to $3.50", "per_text": "per bu.", "side": "selling", "legible": true},
+    {"section": "Wholesale", "commodity_text": "Hay", "grade_text": "timothy, bulk", "price_text": "$5 to $7", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": "Wholesale", "commodity_text": "Hay", "grade_text": "timothy, baled", "price_text": "$6 to $9", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": "Wholesale", "commodity_text": "straw", "grade_text": null, "price_text": "$4 to $5", "per_text": "per ton", "side": "unspecified", "legible": true},
+    {"section": "Wholesale", "commodity_text": "corn", "grade_text": null, "price_text": "40 to 45c.", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": "Wholesale", "commodity_text": "oats", "grade_text": null, "price_text": "20 to 25c.", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": "Wholesale", "commodity_text": "wheat", "grade_text": null, "price_text": "50c.", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": "Wholesale", "commodity_text": "bran and middlings", "grade_text": null, "price_text": "$16 to $17", "per_text": "per ton", "side": "unspecified", "legible": true}
+   ]}
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": []
+ },
+ "notes": "No images were pre-fetched, so I fetched the zooms myself. The p. 8 region is a Cumberland Produce Co. ad ('highest market prices') with no figures, so I skipped it. The lard low figure looks like 8 or 3, so I wrote it as '?'. The retail corn '50c.' has a smudge over the 5 (OCR read 00c). For the Retail section I set side to 'selling' from the printed word 'Retail'. A distant New York block on p. 7 was dropped by the filter and not checked."
+}
