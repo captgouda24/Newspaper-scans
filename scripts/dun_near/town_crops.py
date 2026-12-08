@@ -109,8 +109,11 @@ def main():
                 e[-1] = max(e[-1], float(np.percentile([x[1] for x in xs], 99.5)))
         geo[img] = g
         box[img] = {s: text_box(d, e) for s, e in g.items()}
-        inf = json.load(open(loc.get(loc.IIIF.format(id=a.vol, img=img) + "/info.json", out / f"{a.vol}_{img:04d}_info.json")))
-        scale[img] = inf["width"] / d["W"]; dims[img] = (inf["width"], inf["height"])
+        if a.dry_run:                   # shares of area do not depend on the scale: no LoC request
+            scale[img] = 1.0; dims[img] = (d["W"], d["H"])
+        else:
+            inf = json.load(open(loc.get(loc.IIIF.format(id=a.vol, img=img) + "/info.json", out / f"{a.vol}_{img:04d}_info.json")))
+            scale[img] = inf["width"] / d["W"]; dims[img] = (inf["width"], inf["height"])
         nc = {sd: len(e) - 1 for sd, e in g.items()}
         for hh in heads:
             if int(hh["image"]) == img and nc.get(hh["side"], 0) >= 1:
