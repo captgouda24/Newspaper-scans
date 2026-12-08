@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.404 0.64 0.561 1.0\tD\tCHICAGO GRAIN\tChicago\tAug. 20\tPrices Still Going Down.\n\t\tCorn\tSept.\t21@21½; May, 25¼.\tper bu\tb\t1\n\t\tWheat\tSept.\t50@50½; Dec., 50@59½.\tper bu\tb\t1\n\t\tOats\tSept.\t16; May 17¼.\tper bu\tb\t1\n\t\tPork\tSept.\t$5 ¼½; Jan., $6 7½.\tper lb\tb\t1\n\t\tLard\tSept.\t$3.32½; Jan., $3.72½.\tper lb\tb\t1\n\t\tRibs\tSept.\t$3.15; Jan., $3.42½.\tper lb\tb\t1\n\t\tCash quotations: No. 2 red wheat, 60c; No. 3 red, 55½c; No. 2 spring, 56c; No. 2 corn, 16c.\tper bu\tb\t1\nR\t2\t0.404 0.64 0.561 1.0\tD\tSOUTH OMAHA LIVE STOCK.\tSouth Omaha\tAug. 20\tPrices Still Going Down.\n\t\tCattle\tReceipts, 14.0; stronger; native beef steers, $3.40@3.25; western steers, $2.75@3.65; Texas steers, $2.00@2.90; cows and heifers, $2.00@3.00; canners, $1.50@2.00; stockers and feeders, $2.00@3.00; bulls, 1c higher, $1.60@2.75; calves, $3.00@2.55; stags, etc., $1.60@2.75.\tper cwt\tb\t1\n\t\tHogs\tReceipts, 3.30; shade lower; heavy, $2.65@2.80; mixed, $2.70@2.80; light, $2.80@2.95; bulk of sales, $2.75@2.80.\tper cwt\tb\t1\n\t\tSheep\tReceipts: none; steady; fair to choice natives, $2.65@3.25; fair to choice westerns, $2.40@3.00; common and stock sheep, $2.00@2.65; lambs, $3.00@2.50.\tper cwt\tb\t1\nR\t2\t0.404 0.64 0.561 1.0\tD\tCHICAGO LIVE STOCK.\tChicago\tAug. 20\tPrices Still Going Down.\n\t\tHogs\tReceipts, 25,000; active, light firm, others steady to 5c lower; light, $3.25@3.60; mixed, $2.90@3.50; heavy, $2.60@3.30; rough, $2.00@2.80.\tper cwt\tb\t1\n\t\tCattle\tReceipts, 15,000; natives steady to a shade higher, others unchanged; beevies $3.10@4.80; cows and heifers, $1.20@3.00; Texas steers, $2.40@3.25; westerns, $2.70@3.85; stockers and feeders, $2.50@3.65.\tper cwt\tb\t1\n\t\tSheep\tReceipts, 12,000; steady to stronger.\tper cwt\tb\t1\nN\tPrices in Chicago and South Omaha are distant markets. No local market prices found.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1608,
+  "completion_tokens": 938
+ },
+ "finish": "stop",
+ "seconds": 256.5,
+ "ttft_s": 10.4,
+ "prefill_tok_s": 154.6,
+ "decode_tok_s": 3.81,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-4B-Instruct",
+ "id": "ML_2010270504_18960828e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   503,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 12.15,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.1
+ }
+}

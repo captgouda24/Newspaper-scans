@@ -1,0 +1,48 @@
+{
+ "ok": true,
+ "text": "P\t2 3 4\nR\t2\t0.67 0.577 0.993 0.811\tL\tKnoxville Market.\tKnoxville\tCorrected Weekly by Rockafellow Low & Greenlee, Grocers.\t\n\t\tApples, dried ? lb.\t?\t114\tper lb\tb\t1\n\t\tBeans, ? bu.\t?\t$2 00@3 00\tper bu\tb\t1\n\t\tBeeswax, ? lb.\t?\t25\tper lb\tb\t1\n\t\tButter, ? lb.\t?\t15@ 20\tper lb\tb\t1\n\t\tCheese, ? lb.\t?\t20\tper lb\tb\t1\n\t\tChickens, ? doz.\t?\t2 00\tper doz\tb\t1\n\t\tCoffee, ? lb.\t?\t25\tper lb\tb\t1\n\t\tCoal oil, ? gal.\t?\t25\tper gal\tb\t1\n\t\tCorn, ? bu.\t?\t35\tper bu\tb\t1\n\t\tCoal, ? bu.\t?\t10\tper bu\tb\t1\n\t\tCement, ? bbl.\t?\t4 10\tper bbl\tb\t1\n\t\tEggs, ? doz.\t?\t84\tper doz\tb\t1\n\t\tFish—Cod, ? lb.\t?\t10\tper lb\tb\t1\n\t\tMackerel, ? lb\t?\t8@ 10\tper lb\tb\t1\n\t\tWhite, ? lb.\t?\t16\tper lb\tb\t1\n\t\tFLOUR, ? cwt.\t?\t3 00\tper cwt\tb\t1\n\t\tFeathers, ? lb.\t?\t55\tper lb\tb\t1\n\t\tHides—Dry, ? lb.\t?\t12\tper lb\tb\t1\n\t\tGreen, ? lb.\t?\t54\tper lb\tb\t1\n\t\tHay, ? ton.\t?\t6 00@14 00\tper ton\tb\t1\n\t\tHogs, per cwt.\t?\t5 50@6 00\tper cwt\tb\t1\n\t\tLard, per lb.\t?\t13@ 14\tper lb\tb\t1\n\t\tMolasses—Sorghum, ? gal.\t?\t50\tper gal\tb\t1\n\t\tSyrup, ? gal.\t?\t90@1 00\tper gal\tb\t1\n\t\tOnions, ? bu.\t?\t80\tper bu\tb\t1\n\t\tOats, ? bu.\t?\t40\tper bu\tb\t1\n\t\tPotatoes—White, ? bu.\t?\t25\tper bu\tb\t1\n\t\tRaisins, ? lb.\t?\t25\tper lb\tb\t1\n\t\tRice, per lb.\t?\t8@ 10@ 121\tper lb\tb\t1\n\t\tRags, per lb.\t?\t01\tper lb\tb\t1\n\t\tSpring Wheat, per bu.\t?\t90\tper bu\tb\t1\n\t\tSugar, per lb.\t?\t8@ 121\tper lb\tb\t1\n\t\tSalt, per bbl.\t?\t2 60\tper bbl\tb\t1\n\t\tTea, per lb.\t?\t60@1 40\tper lb\tb\t1\n\t\tTallow, per lb.\t?\t5\tper lb\tb\t1\nR\t4\t0.678 0.837 0.85 0.943\tD\tChicago Markets.\tChicago\tAug. 9.\t\n\t\tWHEAT—Firily active, irregular and higher; No. 1 spring 1 20; No. 2, closed 1 46; cash or August.\t\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?\t?",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 4766,
+  "completion_tokens": 1008
+ },
+ "finish": "loop",
+ "seconds": 426.9,
+ "ttft_s": 50.7,
+ "prefill_tok_s": 94.0,
+ "decode_tok_s": 2.68,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-4B-Instruct",
+ "id": "ML_sn82015854_18750812e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   787,
+   1396
+  ],
+  [
+   980,
+   1122
+  ],
+  [
+   623,
+   1500
+  ],
+  [
+   900,
+   876
+  ]
+ ],
+ "rss_peak_gb": 12.15,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.1
+ }
+}
