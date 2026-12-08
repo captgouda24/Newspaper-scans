@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn83040340_18771215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6671,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:University_of_North_Carolina:UNC_NDNP_2012:batch_haw:HeGL_18980106-19001227:ocr:0228"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5436,
+   "ocr_real_words": 0.686,
+   "ocr_clean": 0.868,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.608,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:News_Herald:NEH_18900904-18921027:ocr:0625b"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5290,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:News_Herald:NEH_18900904-18921027:ocr:0626a"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040340_18771215_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.671,
+    0.693,
+    0.917,
+    0.874
+   ],
+   "ocr_hint": "ed corrected every Friday morning at 11 o'clock'. .\nLive hogs $ 3 SO\nMilch cows 00930 00\nKat cattle 3 509 3 75\nWheat, best.... 110\nWheat, 2d best i. ......... 1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040340_18771215_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.555,
+    0.674,
+    0.701,
+    0.78
+   ],
+   "ocr_hint": "RYE-No., r. ...j-..-... HI 66f'\nPORK Now Mess a\nBEEVES Native steers 3.00 . 4.50\n-- - cows. 2ja 2.60\nHOGS ,. -. 3.85 S 4.05\n;MDB-rr to Patent, 8ack '2.00 4.00",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   12
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

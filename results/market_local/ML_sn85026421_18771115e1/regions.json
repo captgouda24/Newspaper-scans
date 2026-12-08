@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn85026421_18771115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2762,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19050107-19061229:ocr:0021a"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4953,
+   "ocr_real_words": 0.413,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.401,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0057a"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3454,
+   "ocr_real_words": 0.344,
+   "ocr_clean": 0.88,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.309,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0058a"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3530,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19050107-19061229:ocr:0022a"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18771115_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.724,
+    0.566,
+    0.966,
+    0.824
+   ],
+   "ocr_hint": "Oats No. 1 white, 311 J mixed,' 29.\nBarley $1 10 1 43 per hd. lbs.\nRye 55(3600 tier bush. '\nApples $33 60 per bbl.\n11 eans Unpicked, fl ool 05 per bush. HUMflL ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

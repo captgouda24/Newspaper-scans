@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn83040340_18770929e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6770,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:News_Herald:NEH_18900904-18921027:ocr:0563a"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5214,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:University_of_North_Carolina:UNC_NDNP_2012:batch_haw:ClCAU_18980106-18991221:ocr:0192"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9840,
+   "ocr_real_words": 0.749,
+   "ocr_clean": 0.899,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.688,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:News_Herald:NEH_18900904-18921027:ocr:0565a"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040340_18770929_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.825,
+    0.602,
+    0.969,
+    0.716
+   ],
+   "ocr_hint": "of land are under cultivation. The grain\ncrop of this year is expected to aggregate\n130,000,000 bushels, of which about 80,000,000\nwill be corn, nearly 20,000,0",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040340_18770929_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.564,
+    0.461,
+    0.835,
+    0.647
+   ],
+   "ocr_hint": "Milch cows 3) 00&30 00\ntat cattle 3 501 3 75\nWheat, best 1 10\nCorn 20\nOats 15\nGreen apples 40 CO\nBeans 1506 2 O)\nIteiM 25\nTnrmps 2j\nButter, 1st quality 12)4\nBut",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040340_18770929_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.548,
+    0.66,
+    0.694,
+    0.99
+   ],
+   "ocr_hint": "BEEVES NatlveSteers.... 8.00 a 11.73\ni Aexan ana unerases .7o 8JS0\nSHEEP 4.25 5.75\nLambs 5.23 &S0\nHOGS Iiie 5.50 5 75\nCOTTON-JUddHns .... 11\nFLOUR Good to Choic",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
