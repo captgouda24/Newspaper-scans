@@ -1,0 +1,103 @@
+{
+ "issue": "ML_sn87075048_19020731e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4400,
+   "ocr_real_words": 0.843,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3865,
+   "ocr_real_words": 0.752,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.732,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3372,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4611,
+   "ocr_real_words": 0.757,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.114,
+   "ocr_q": 0.729,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87075048_19020731_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.312,
+    0.686,
+    0.45,
+    0.976
+   ],
+   "ocr_hint": "0 00 Sheep nnd Umbe-Good to choice\npethors, J4 004 T3; fair to choice mixed.\n2 BOSH 00; ue.twn sheep. J3 00(34 CO. un'\ntlve lambs, J3 BOflO 4a Calrc-2 004\n0 00 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87075048_19020731_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.314,
+    0.584,
+    0.451,
+    0.699
+   ],
+   "ocr_hint": "THE MARKETS.\nlhe Prices on Grain and\nStock, as Fixed by The",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
