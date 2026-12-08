@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn88077272_18840612e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7407,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.811,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884061201:0419"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5944,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884061201:0420"
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884061201:0421"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10501,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884061201:0422"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18840612_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.505,
+    0.917,
+    0.629,
+    1
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
