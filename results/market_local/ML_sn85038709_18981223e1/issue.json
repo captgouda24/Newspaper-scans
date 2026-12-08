@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85038709_18981223e1",
+ "pages_checked": [],
+ "reports": [
+  {"page_seq": 6, "bbox": [0.213, 0.733, 0.373, 0.886], "distant": true, "heading": "THE MARKETS.", "market_place": "New York; Chicago", "date_text": null, "source_text": null, "note": "Not seen: image fetch failed (HTTP 404); classified from OCR hint only, bbox = flagged region", "rows": []},
+  {"page_seq": 8, "bbox": [0.502, 0.58, 0.668, 0.756], "distant": true, "heading": "Detroit Live Stock Market", "market_place": "Detroit", "date_text": null, "source_text": null, "note": "Not seen: image fetch failed (HTTP 404); classified from OCR hint only, bbox = flagged region", "rows": []}
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Both zoom fetches failed with HTTP 404: iiif_base URLs in regions.json point to other papers (sn85050913, sn86061215), so page metadata for this paper (sn85038709) looks wrong; same problem in ML_sn85038709_18970827e1. Reports recorded as distant from OCR hints only (New York/Chicago livestock table; Detroit Live Stock Market); a local section under 'THE MARKETS.' could not be checked. Needs re-fetch with correct image URLs."
+}
