@@ -27,4 +27,12 @@ READ_FIRST = """
 METHOD: for each local report, first copy its printed lines verbatim between a line "BEGIN COPY" and a line
 "END COPY" (these lines are ignored), then write its R line and price rows from that copy."""
 
-VARIANTS = {"v1": RULES, "v2": RULES + CHECKLIST, "v3": RULES + CHECKLIST + READ_FIRST}
+OLD_Q = ("- Transcribe exactly what is printed; NEVER infer. An unclear character is ? in price_text (legible: false if the "
+         "row is mostly unreadable). A wrong number is worse than a missing one.")
+NEW_Q = ("- Transcribe exactly what is printed; never invent rows or prices. Write your best reading of EVERY digit: if a "
+         "digit is faint, smudged or broken, put your reading of it in square brackets (\"4[0]\", \"1.[0]0\", \"12[½]\"). Use ? only "
+         "for a digit you cannot read at all, and legible: false only if the row is mostly unreadable.")
+assert OLD_Q in RULES, "production wording changed"
+GUESS = RULES.replace(OLD_Q, NEW_Q)
+
+VARIANTS = {"guess": GUESS, "v1": RULES, "v2": RULES + CHECKLIST, "v3": RULES + CHECKLIST + READ_FIRST}

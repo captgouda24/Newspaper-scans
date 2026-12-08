@@ -63,7 +63,7 @@ def call(model, content, effort, timeout=900):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("model"); ap.add_argument("--tag"); ap.add_argument("--par", type=int, default=4)
-    ap.add_argument("--effort", default="medium"); ap.add_argument("--ids"); ap.add_argument("--limit", type=int)
+    ap.add_argument("--effort", default="medium"); ap.add_argument("--ids"); ap.add_argument("--limit", type=int); ap.add_argument("--prompt", default="v1")
     a = ap.parse_args()
     ids = [r["task_id"] for r in csv.DictReader(open(EVAL / "sample.csv")) if (ISSUES / r["task_id"] / "zooms.json").exists()]
     if a.ids:
@@ -76,8 +76,8 @@ def main():
         f = out / f"{tid}.json"
         if f.exists() and json.load(open(f)).get("ok"):
             return tid, "cached"
-        r = call(a.model, to_anthropic(transcribe_messages(tid)), a.effort)
-        r.update(model=a.model, id=tid, effort=a.effort)
+        r = call(a.model, to_anthropic(transcribe_messages(tid, a.prompt)), a.effort)
+        r.update(model=a.model, id=tid, effort=a.effort, prompt=a.prompt)
         json.dump(r, open(f, "w"), indent=1, ensure_ascii=False)
         return tid, ("ok" if r["ok"] else "FAIL " + (r.get("error") or "")[:200]) + f" {r.get('seconds')}s ${r.get('cost')}"
 
