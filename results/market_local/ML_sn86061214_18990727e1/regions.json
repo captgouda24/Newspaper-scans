@@ -1,0 +1,201 @@
+{
+ "issue": "ML_sn86061214_18990727e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5519,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6515,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.874,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6338,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5036,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5704,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5971,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5024,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 5658,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86061214_18990727_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn86061214_18990727_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  8
+ ],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "box": [
+     0.552,
+     0.654,
+     0.821,
+     0.971
+    ],
+    "ocr_hint": "Chicago Lire Stoclc market*.\nChicago, July 27.\u2014Hogs, 28,000\nstrong light 4.:iS(S,4.(i2ya mixed 4.20\n@4.30 heavy 3.95@4.50.\nCattle, 7,000 strong beeves 4.50(5' S",
+    "distant_cities": [
+     "chicago"
+    ]
+   },
+   {
+    "page_seq": 8,
+    "box": [
+     0.678,
+     0.467,
+     0.821,
+     0.669
+    ],
+    "ocr_hint": "Chicago, Jn'.y 27.\u2014Butter, steady:\ncreameries, 14@17 dairies, 12@15t(..\nEggs, weal: 11 ((('!.!.\nChicago, July 27.\u2014Dressed poultry,\ndun turkeys, 7y2@sys ducks, 7",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5,
+   6,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   8
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 2,
+  "cost_usd": 0.00528,
+  "audit": false
+ }
+}
