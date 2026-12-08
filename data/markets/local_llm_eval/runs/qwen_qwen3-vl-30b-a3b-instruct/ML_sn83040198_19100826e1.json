@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.602 0.433 0.898 0.768\tL\tLocal Market Report.\tOskaloosa\tCorrected every Thursday morning.\t\t\n\t\tWheat\tNo. 2\t90\tper bushel\tb\t1\n\t\tCorn\tper bushel\t60\tper bushel\tb\t1\n\t\tFlour\t1st grade\t2 70\tper cwt\tb\t1\n\t\tFlour\t2nd grade\t2 60\tper cwt\tb\t1\n\t\tCorn meal\tper cwt\t1 70\tper cwt\tb\t1\n\t\tCorn chop\tper cwt\t1 40\tper cwt\tb\t1\n\t\tBran\tper cwt\t1 00\tper cwt\tb\t1\n\t\tShorts\tper cwt\t1 10\tper cwt\tb\t1\n\t\tLard\tper pound\t15\tper pound\tb\t1\n\t\tButter\tper pound\t20\tper pound\tb\t1\n\t\tEggs\tper dozen\t14\tper dozen\tb\t1\n\t\tHens\tper pound\t08\tper pound\tb\t1\n\t\tRoosters\teach\t15\teach\tb\t1\n\t\tHides\tper pound\t6\tper pound\tb\t1\n\t\tCattle butchered\t\t3½c\tper pound\tb\t1\n\t\tHogs\t\t8½c\tper pound\tb\t1\n\t\tSpring Chickens\t\t10c\tper dozen\tb\t1\nN\tNote: The market report is labeled \"Local Market Report\" and is corrected every Thursday morning, indicating it is a local market report for Oskaloosa. The prices are listed in a table format with commodities, grades, prices, and units. The market place is inferred as Oskaloosa based on the context of the newspaper.",
+ "usage": {
+  "prompt_tokens": 1978,
+  "completion_tokens": 426,
+  "total_tokens": 2404,
+  "cost": 0.0005523,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005523,
+   "upstream_inference_prompt_cost": 0.0002967,
+   "upstream_inference_completions_cost": 0.0002556
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 6.74,
+ "cost": 0.0005523,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn83040198_19100826e1",
+ "extra": {}
+}

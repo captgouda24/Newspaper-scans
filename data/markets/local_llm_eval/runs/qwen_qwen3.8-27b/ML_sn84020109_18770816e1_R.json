@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t2\nN\tNo market report on this page. The visible text is store advertising (marble/monuments; John McPherson, dealer in goods, clothing, groceries, Brownville, Neb.). The phrase \"COUNTRY PRODUCE ... IN EXCHANGE FOR GOODS\" is part of that general-store ad (produce accepted as payment), not a price list or market report, so it is skipped.",
+ "usage": {
+  "prompt_tokens": 1386,
+  "completion_tokens": 607,
+  "total_tokens": 1993,
+  "cost": 0.000963932,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000963932,
+   "upstream_inference_prompt_cost": 0.000114132,
+   "upstream_inference_completions_cost": 0.0008498
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 519,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Tenstorrent",
+ "finish": "stop",
+ "seconds": 3.95,
+ "cost": 0.000963932,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn84020109_18770816e1_R",
+ "extra": {}
+}

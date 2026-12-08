@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.13 0.31 0.88 0.68\tL\tLOCAL MARKET QUOTATIONS\t\tRussell\tSeptember 29th\t\t\n\t\tWheat\tTop\t$1.15\t\t\t1\n\t\tCorn, oats and barley\t\tfrom 35c to 50c\t\t\t1\n\t\tEggs\t\t\t28c\t\t\t1\n\t\tCream\t\t\t34c\t\t\t1\n\t\tHens\t\t\t12c to 17c\t\t\t1\n\t\tSprings\t\t\t16c\t\t\t1\n\t\tOld roosters\t\t\t6c\t\t\t1\n\t\tTurkeys\t\t\t32c\t\t\t1\n\t\tBran\t\t\t75c\t\t\t1\n\t\tShorts\t\t\t$1.00\t\t\t1\n\t\tCoal, delivered\t\tTon\t$14.50\t\t\t1\nN\tAll local trade, none shipped.",
+ "usage": {
+  "prompt_tokens": 1932,
+  "completion_tokens": 221,
+  "total_tokens": 2153,
+  "cost": 0.00019548,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00019548,
+   "upstream_inference_prompt_cost": 0.00011592,
+   "upstream_inference_completions_cost": 7.956e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 2.82,
+ "cost": 0.00019548,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82015485_19210929e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

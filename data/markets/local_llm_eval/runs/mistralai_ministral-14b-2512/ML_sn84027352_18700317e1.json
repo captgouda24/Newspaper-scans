@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.31 0.468 0.44 0.539\tL\tOttumwa Live Stock Market.\tOttumwa\tMarch 15\t\t\n\t\tBullocks\t\t50\tper head\tb\t1\n\t\tCows and Heifers\t\t4\tper head\tb\t1\nN\tNo operations in live hogs reported. Butchers' prices for home use only.",
+ "usage": {
+  "prompt_tokens": 4946,
+  "completion_tokens": 103,
+  "total_tokens": 5049,
+  "cost": 0.0008946,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0008946,
+   "upstream_inference_prompt_cost": 0.000874,
+   "upstream_inference_completions_cost": 2.06e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 3.08,
+ "cost": 0.0008946,
+ "error": null,
+ "model": "mistralai/ministral-14b-2512",
+ "id": "ML_sn84027352_18700317e1",
+ "extra": {}
+}

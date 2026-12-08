@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t5 8\nR\t8\t0.67 0.63 0.99 0.86\tL\tKnoxville Market.\tKnoxville\tCorrected weekly by Rockafellow & Greenlee, Grocers.\t\t\n\t\tApples, dried\t\t11 1/2\tper lb\tb\t1\n\t\tBeans\t\t$2 00@3 00\tper bu\tb\t1\n\t\tBeeswax\t\t25\tper lb\tb\t1\n\t\tButter\t\t15@20\tper lb\tb\t1\n\t\tCheese\t\t20\tper lb\tb\t1\n\t\tChickens\t\t2 00\tper doz\tb\t1\n\t\tCoffee\t\t25\tper lb\tb\t1\n\t\tCoal oil\t\t25\tper gal\tb\t1\n\t\tCorn\t\t35\tper bu\tb\t1\n\t\tCoal\t\t10\tper bu\tb\t1\n\t\tCement\t\t4 10\tper bbl\tb\t1\n\t\tEggs\t\t8 1/2\tper doz\tb\t1\n\t\tFish—Cod\t\t10\tper lb\tb\t1\n\t\tMackerel\t\tlb lb\t8@10\t\tb\t1\n\t\tWhite\t\t10\tper lb\tb\t1\n\t\tFlour\t\t3 00\tper cwt\tb\t1\n\t\tFeathers\t\t55\tper lb\tb\t1\n\t\tHides—Dry\t\t12\tper lb\tb\t1\n\t\tGreen\t\t5 1/2\tper lb\tb\t1\n\t\tHay\t\t6 00@14 00\tper ton\tb\t1\n\t\tHogs\t\t5 50@6 00\tper cwt\tb\t1\n\t\tLard\t\t13@14\tper lb\tb\t1\n\t\tMolasses—Sorghum\t\t50\tper gal\tb\t1\n\t\tSyrup\t\t90@1 00\tper gal\tb\t1\n\t\tOnions\t\t80\tper bu\tb\t1\n\t\tOats\t\t40\tper bu\tb\t1\n\t\tPotatoes—White\t\t25\tper bu\tb\t1\n\t\tRaisins\t\t25\tper lb\tb\t1\n\t\tRice\t\t8 1/2 10@12 1/2\tper lb\tb\t1\n\t\tRags\t\t01\tper lb\tb\t1\n\t\tSpring Wheat\t\t90\tper bu\tb\t1\n\t\tSugar\t\t8 1/2 @ 12 1/2\tper lb\tb\t1\n\t\tSalt\t\t2 60\tper bbl\tb\t1\n\t\tTea\t\t60@1 40\tper lb\tb\t1\n\t\tTallow\t\t5\tper lb\tb\t1\nR\t8\t0.68 0.86 0.85 0.94\tD\tChicago Markets.\tChicago\tAug. 9.\t\t\nN\tKnoxville Market is local. Chicago Markets is distant. Image 1 is an advertisement.",
+ "usage": {
+  "prompt_tokens": 5724,
+  "completion_tokens": 12989,
+  "total_tokens": 18713,
+  "cost": 0.01213261,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01213261,
+   "upstream_inference_prompt_cost": 0.0005724,
+   "upstream_inference_completions_cost": 0.01156021
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12268,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 68.65,
+ "cost": 0.01213261,
+ "error": null,
+ "model": "qwen/qwen3.6-35b-a3b",
+ "id": "ML_sn82015854_18750812e1",
+ "extra": {}
+}

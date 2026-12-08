@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.05 0.33 0.48 0.58\tD\tDaily Range of Prices.\tChicago\tOct. 14\t\t\nR\t2\t0.49 0.26 0.95 0.52\tD\tChicago Live Stock.\tChicago\tOct. 14\t\t\nR\t2\t0.05 0.58 0.48 0.75\tD\tSt. Louis Hay Market.\tSt. Louis\tOct. 14\t\t\nR\t2\t0.49 0.62 0.95 0.75\tL\tLocal Grain Market.\tKeokuk\tOct. 10\t\t\n\t\tNo. 2, Wheat\tred\t.83\tper bu\tu\t1\n\t\tNo. 3, Wheat\tred\t.81\tper bu\tu\t1\n\t\tNo. 2, Wheat\thard\t.94\tper bu\tu\t1\n\t\tWhite oats\t\t.42\tper bu\tu\t1\n\t\tMixed oats\t\t.40\tper bu\tu\t1\n\t\tCorn\t\t.61\tper bu\tu\t1\nR\t2\t0.49 0.76 0.95 0.90\tL\tLocal Live Stock.\tKeokuk\tOct. 10\t\t\n\t\tHogs\tGood butchers\t$5.75\tper head\tu\t1\n\t\tSheep\tButchers\t$2.50@$4.00\tper head\tu\t1\n\t\tLambs\t\t$6 to $6.50\tper head\tu\t1\n\t\tCalves\t\t$5.00 to $6.00\tper head\tu\t1\nN\tImages 1 and 3 show the same \"THE MARKETS\" section header and \"The Grain Market\" (Chicago) text; no tabular prices in those images.",
+ "usage": {
+  "prompt_tokens": 4084,
+  "completion_tokens": 443,
+  "total_tokens": 4527,
+  "cost": 0.00040452,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00040452,
+   "upstream_inference_prompt_cost": 0.00024504,
+   "upstream_inference_completions_cost": 0.00015948
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 5.03,
+ "cost": 0.00040452,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83025182_19111015e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

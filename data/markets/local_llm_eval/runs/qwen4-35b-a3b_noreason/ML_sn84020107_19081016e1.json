@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t1\t0.49 0.59 0.93 0.73\tD\tChicago Futures\tChicago\t\t\t\nR\t1\t0.49 0.32 0.93 0.58\tD\tKansas City Cash Market\tKansas City\t\t\t\nR\t1\t0.49 0.59 0.93 0.73\tL\tLocal Markets.\t\t\t\t\t\n\t\tCash\tWheat\t\t.87\tper bu\tu\t1\n\t\tCash\tMixed corn\t\t.65\tper bu\tu\t1\n\t\tCash\tYellow corn\t\t.66\tper bu\tu\t1\n\t\tCash\tWhite corn\t\t.66\tper bu\tu\t1\n\t\tCash\tMixed oats\t\t.42\tper bu\tu\t1\n\t\tCash\tWhite oats\t\t.44\tper bu\tu\t1\nN\tNo local market town is printed; \"Local Markets\" is recorded as local per the rules. Kansas City Live Stock Market heading appears at the bottom of image 3 but its prices are not visible in any image.",
+ "usage": {
+  "prompt_tokens": 4334,
+  "completion_tokens": 254,
+  "total_tokens": 4588,
+  "cost": 0.00035148,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00035148,
+   "upstream_inference_prompt_cost": 0.00026004,
+   "upstream_inference_completions_cost": 9.144e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.35,
+ "cost": 0.00035148,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84020107_19081016e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

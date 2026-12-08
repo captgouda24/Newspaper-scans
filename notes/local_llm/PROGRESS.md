@@ -22,3 +22,17 @@ Branch `claude/local-llm-markets`. The report will go in `notes/local_llm/REPORT
   Small 3.2, Gemma 3 4B and Ministral 3B, plus Claude Haiku 5.5 in the same harness as a baseline.
 - The permission classifier refused two ways of building llama.cpp: compiling a git clone, and installing
   llama-cpp-python from PyPI. CPU tests use PyTorch + transformers instead.
+
+### Later on 2026-12-08
+- Inter-reader ceiling: on 1,179 queue replicate pairs (the same issue read twice by production readers, mostly
+  Codex vs other readers), the second reading matches the first on only **74% of exact rows** (F1 0.740, 95% CI
+  0.717–0.764; 0.757 with commodity and grade joined). No model can be expected to score much above ~75% against a
+  single reference. Script: `replicate_agreement.py`; output: `data/markets/local_llm_eval/replicate_agreement.json`.
+- About 20 OpenRouter models are running, plus a Qwen4 variant with reasoning off (`--tag qwen4-35b-a3b_noreason`;
+  ~950 output tokens instead of ~6,500). Background agents are running the screen stage (`run_screen.py`), small
+  VLMs on CPU (`run_hf_local.py`), and the OCR-text-only route (`ocr_text.py`, `run_text.py`).
+- First hand-check (Qwen4, ML_sn83035216_18710916e1): the reference was right on both price disagreements. Qwen4
+  read "1 25@1 35" as "1 25@1 25" and "35" as "25". Another issue showed Qwen4 stopping after 6 of 31 rows.
+- Interim failure modes: Qwen3.6-35B reasons until it hits the 16k-token limit (11 of 25 empty replies); Qwen3-VL-8B
+  sometimes loops until the length limit; Gemma 3 12B returns nothing usable; small models invent rows on the
+  negative issues (Qwen3.5-9B produced 683 rows on 6 negative issues).

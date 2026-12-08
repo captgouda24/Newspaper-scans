@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.08 0.27 0.54 0.49\tL\tTIPTON MARKET.\tTipton\tMay 20th, 1874.\t\t\n\tWheat\t\t\t@ $1.00\tper bu\tu\t1\n\tOats\t\t\t35 @ 40\tper bu\tu\t1\n\tCorn\t\t\t40 \" 45\tper bu\tu\t1\n\tBarley\t\t\t80 @ 1.00\tper bu\tu\t1\n\tRye\t\t\t.80\tper bu\tu\t1\n\tTimothy Seed\t\t\t2.00 @ 2.25\tper bu\tu\t1\n\tClover\t\t\t@ 7.00\tper bu\tu\t1\n\tBlue Grass\t\t\t1.75 @ 2.00\tper bu\tu\t1\n\tCattle\t\t\t5.00 @ 5.50\tper head\tu\t1\n\tHogs\t\t\t4.00 @ 4.50\tper head\tu\t1\n\tFlour, at retail\tper sack\t$1.75 $1.80\t\tper sack\tu\t1\n\tCorn meal\t\t\t.45\tper lb\tu\t1\n\tButter\t\t\t15 @\tper lb\tu\t1\n\tEggs\t\t\t8 @\tper dozen\tu\t1\nR\t1\t0.08 0.50 0.54 0.62\tL\tMUSCATINE MARKET.\tMuscatine\tMay 16th, 1874.\t\t\n\tWheat, new\t\t\t$1.10 @ $1.12\tper bu\tu\t1\n\tCorn\t\t\t50 @ 55\tper bu\tu\t1\n\tRye\t\t\t75 @ .80\tper bu\tu\t1\n\tOats\t\t\t47 @ 48\tper bu\tu\t1\n\tBarley\t\t\t1.00 @ $1.25\tper bu\tu\t1\n\tLard\t\t\t9 @ 11\tper lb\tu\t1\n\tPotatoes, new\t\t\t@ 1.50\tper bu\tu\t1\n\tHogs, live\t\t\t4.75 @\tper head\tu\t1\nR\t1\t0.08 0.63 0.54 0.73\tL\tDAVENPORT MARKET.\tDavenport\tMay 20 1874.\t\t\n\tWheat, new\t\t\t1.06 @ $1.08\tper bu\tu\t1\n\tCorn\t\t\t50 @ 55\tper bu\tu\t1\n\tOats\t\t\t50 @ .52\tper bu\tu\t1\n\tBarley\t\t\t70 @ .80\tper bu\tu\t1\n\tRye\t\t\t60 @ 70\tper bu\tu\t1\n\tPotatoes\t\t\t1.30 @ 1.60\tper bu\tu\t1\nR\t1\t0.08 0.74 0.54 0.86\tD\tCHICAGO MARKET.\tChicago\tMay 20, 1874.\t\t\nN\tChicago Market is treated as distant because Chicago is a major city market.",
+ "usage": {
+  "prompt_tokens": 1910,
+  "completion_tokens": 730,
+  "total_tokens": 2640,
+  "cost": 0.0003774,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003774,
+   "upstream_inference_prompt_cost": 0.0001146,
+   "upstream_inference_completions_cost": 0.0002628
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 4.38,
+ "cost": 0.0003774,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027398_18740528e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

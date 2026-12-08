@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.473 0.744 0.64 1.0\tL\tCincinnati Market.\tCincinnati\tMarch 7.\t\t\n\t\tFlour\tUnchanged\t\tper bbl\tu\t1\n\t\tGrain\tWheat dull and unchanged\t\tper bu\tu\t1\n\t\tGrain\tCorn\t68@74c\tper bu\tu\t1\n\t\tGrain\tOats dull\t48@54c\tper bu\tu\t1\n\t\tGrain\tRye dull and unchanged\t\tper bu\tu\t1\n\t\tGrain\tBarley\t90@1 10\tper bu\tu\t1\n\t\tProvisions\tMess pork\t$26 50\tper purpose\tu\t1\n\t\tProvisions\tBulk shoulders\t9@9c\tper c\tu\t1\n\t\tProvisions\tBulk sides\t13c\tper c\tu\t1\n\t\tProvisions\tInside ribs\t14@14c\tper c\tu\t1\n\t\tProvisions\tClear rib and clear\t14@14c\tper c\tu\t1\n\t\tProvisions\tBacon dull\t\tper c\tu\t1\n\t\tProvisions\tShoulders\t11c\tper c\tu\t1\n\t\tProvisions\tClear sides\t15c\tper c\tu\t1\n\t\tProvisions\tClear rib\t17@18c\tper c\tu\t1\n\t\tProvisions\tSugar cured hams dull\t\tper c\tu\t1\n\t\tProvisions\tLard dull\t14c\tper c\tu\t1\n\t\tProvisions\tKettle\t13@13c\tper c\tu\t1\n\t\tProvisions\tSteam\t13@13c\tper c\tu\t1\n\t\tProvisions\tCountry kettle rendered\t\tper c\tu\t1\n\t\tProduce\tButter\t30@35c\tper c\tu\t1\n\t\tProduce\tCheese\t16@17c\tper c\tu\t1\n\t\tProduce\tEggs\t20c\tper c\tu\t1\n\t\tSeed\tClover seed dull\t13c@14c\tper c\tu\t1\n\t\tSeed\tTimothy\t$1 50@4 60\tper c\tu\t1\n\t\tSeed\tFlax\t$1 90@$2\tper c\tu\t1\nR\t3\t0.485 0.306 0.617 0.568\tL\tLancaster Markets.\tLancaster\t\tCorrected weekly by...\t\t\n\t\tFlour\tbbl.\t$6 00@6 40\tper bbl\tb\t1\n\t\tWheat\tbu.\t95@1 60\tper bu\tb\t1\n\t\tCorn\t\"\t55@60\tper bu\tb\t1\n\t\tRye\t\"\t65@70\tper bu\tb\t1\n\t\tBarley\t\"\t100@110\tper bu\tb\t1\n\t\tOats\t\"\t40\tper bu\tb\t1\n\t\tPotatoes\t\"\tnew\t50@60\tper bu\tb\t1\n\t\tOnions\t\"\t60@80\tper bu\tb\t1\n\t\tButter\tlb.\t28@30\tper lb\tb\t1\n\t\tLard\t\"\t16@18\tper lb\tb\t1\n\t\tHams\t\"\t18@20\tper lb\tb\t1\n\t\tSides\t\"\t16@12\tper lb\tb\t1\n\t\tShoulders\t\"\t15@10\tper lb\tb\t1\n\t\tTallow\t\"\t8@9\tper lb\tb\t1\n\t\tEggs\tCoz.\t15\tper coz\tb\t1\n\t\tHay\tton.\t10\tper ton\tb\t1\n\t\tDried Apples\tlb.\t\tper lb\tb\t1\n\t\tPeaches\t\"\t10\tper lb\tb\t1\nR\t3\t0.485 0.306 0.617 0.568\tD\tNew York Cattle Market.\tNew York\tMarch 7.\t\t\nN\tImage 3 is an advertisement for groceries and country produce wanted, not a market report.",
+ "usage": {
+  "prompt_tokens": 3476,
+  "completion_tokens": 1016,
+  "total_tokens": 4492,
+  "cost": 0.00108032,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00108032,
+   "upstream_inference_prompt_cost": 0.00057232,
+   "upstream_inference_completions_cost": 0.000508
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "BaseTen",
+ "finish": "stop",
+ "seconds": 2.89,
+ "cost": 0.00108032,
+ "error": null,
+ "model": "nvidia/nemotron-3.5-super-vl",
+ "id": "ML_sn84024207_18700310e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t4 7\nN\tNo local or distant market report found in this issue. Page 4 contains a tuberculosis/cattle-testing article, a Baxter State Bank stockholders meeting notice, and a retail shoe ad; page 7 contains a British insurance-act article and a building photograph. No produce, livestock, grain, or other market prices printed.",
+ "usage": {
+  "prompt_tokens": 2635,
+  "completion_tokens": 570,
+  "total_tokens": 3205,
+  "cost": 0.0012753,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0012753,
+   "upstream_inference_prompt_cost": 0.0001581,
+   "upstream_inference_completions_cost": 0.0011172
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 495,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Wafer",
+ "finish": "stop",
+ "seconds": 1.7,
+ "cost": 0.0012753,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn83040592_19131225e1_R",
+ "extra": {}
+}

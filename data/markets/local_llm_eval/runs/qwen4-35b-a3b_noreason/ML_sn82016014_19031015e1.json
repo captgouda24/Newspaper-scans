@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.06 0.40 0.44 0.62\tD\tCHICAGO PRODUCE\tChicago\tOct. 15\t\t\nR\t1\t0.06 0.62 0.44 0.72\tD\tCHICAGO LIVE STOCK MARKET\tChicago\tOct. 15\t\t\nR\t1\t0.06 0.72 0.44 0.82\tD\tKANSAS CITY LIVE STOCK MARKET\tKansas City\tOct. 15\t\t\nR\t1\t0.06 0.82 0.44 0.92\tD\tKANSAS CITY PRODUCE MARKET\tKansas City\tOct. 15\t\t\nR\t1\t0.06 0.92 0.44 0.98\tD\tSt. Louis Live Stock Market\tSt. Louis\tOct. 15\t\t\nR\t1\t0.06 0.30 0.44 0.40\tD\tNew York Money Market\tNew York\tOct. 15\t\t\nR\t1\t0.06 0.40 0.44 0.44\tD\tNew York Produce Market\tNew York\tOct. 15\t\t\nR\t2\t0.15 0.73 0.31 0.82\tD\tNew York Butter Market\tNew York\tOct. 15\t\t\nR\t2\t0.15 0.82 0.31 0.88\tD\tCotton Market\tNew York\tOct. 15\t\t\nR\t2\t0.15 0.88 0.31 0.92\tD\tWool Market\tSt. Louis\tOct. 15\t\t\nR\t2\t0.15 0.92 0.31 1.00\tL\tTopeka Market\tTopeka\tOct. 15\t\t\n\t\tHOGS\tMixed\t$5.15@5.55\tper head\tu\t1\n\t\tHOGS\tHeavy\t5.10@5.20\tper head\tu\t1\n\t\tHOGS\tLight\t5.35@5.45\tper head\tu\t1\n\t\tDRY LOT CATTLE\tSteers\t$3.50@4.25\tper head\tu\t1\n\t\tDRY LOT CATTLE\tCows and Heifers\t3.00@3.50\tper head\tu\t1\n\t\tGRASS CATTLE\tCows\t$2.50@2.75\tper head\tu\t1\n\t\tGRASS CATTLE\tHeifers\t2.50@3.25\tper head\tu\t1\n\t\tCALVES\tVeal Calves\t$2.50@3.25\tper head\tu\t1\n\t\tGRAIN\tNo. 2 Wheat\t\t65c\tbu\tu\t1\n\t\tGRAIN\tNo. 3 Wheat\t\t62@63c\tbu\tu\t1\n\t\tGRAIN\tWhite Corn\t\t38c\tbu\tu\t1\n\t\tGRAIN\tYellow and Mixed Corn\t\t38c\tbu\tu\t1\n\t\tGRAIN\tNo. 2 Oats\t\t30c\tbu\tu\t1\n\t\tGRAIN\tNo. 3 Oats\t\t29c\tbu\tu\t1\n\t\tFRUITS\tColorado peaches\t\t$1.10\tper box\tu\t1\n\t\tFRUITS\tCalifornia quinces\t\t1.00\tper box\tu\t1\nR\t1\t0.06 0.20 0.44 0.30\tL\tTopeka Hide Market\tTopeka\tOct. 15\t\t\n\t\tGREEN SALT CURED FLAT\t\t75@70c\tlb\tu\t1\n\t\tNO. 1 TALLOW\t\t40c\tlb\tu\t1\nN\tTopeka Hide Market prices are partially obscured by a newspaper fold crease in the image. The first price is read as 75@70c due to unclear characters.",
+ "usage": {
+  "prompt_tokens": 3940,
+  "completion_tokens": 941,
+  "total_tokens": 4881,
+  "cost": 0.00057516,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00057516,
+   "upstream_inference_prompt_cost": 0.0002364,
+   "upstream_inference_completions_cost": 0.00033876
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 9.72,
+ "cost": 0.00057516,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82016014_19031015e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t3\nN\tNo market reports found in this issue. The page contains local news items and advertisements, including a brief mention of a hide purchase by Epstein & Co. and a reference to \"City markets and news items,\" but no structured market price tables or reports.",
+ "usage": {
+  "prompt_tokens": 1723,
+  "completion_tokens": 57,
+  "total_tokens": 1780,
+  "cost": 0.0001239,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001239,
+   "upstream_inference_prompt_cost": 0.00010338,
+   "upstream_inference_completions_cost": 2.052e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.66,
+ "cost": 0.0001239,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82016419_18740417e1_R",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

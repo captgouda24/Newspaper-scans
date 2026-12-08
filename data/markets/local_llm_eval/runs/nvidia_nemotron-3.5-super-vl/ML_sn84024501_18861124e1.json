@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t8\nN\tNo local market prices; page 8 is a Danish-language article mentioning distant cities (Newmarkets, St. Paul, Manitoba) but no local farm produce, livestock, grain, hay, wood, hides, wool, poultry, or dairy prices.",
+ "usage": {
+  "prompt_tokens": 1802,
+  "completion_tokens": 58,
+  "total_tokens": 1860,
+  "cost": 0.00026652,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00026652,
+   "upstream_inference_prompt_cost": 0.00023752,
+   "upstream_inference_completions_cost": 2.9e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "BaseTen",
+ "finish": "stop",
+ "seconds": 0.99,
+ "cost": 0.00026652,
+ "error": null,
+ "model": "nvidia/nemotron-3.5-super-vl",
+ "id": "ML_sn84024501_18861124e1",
+ "extra": {}
+}

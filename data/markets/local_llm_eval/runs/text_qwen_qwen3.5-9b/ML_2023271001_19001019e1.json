@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.621 0.436 0.806 0.725\tD\tIDAHO POLITICAL SPEECH\t\t\t\tNo market report found; text is a political speech regarding Idaho's economy and the Republican party.\nN\t1\tOCR text contains severe noise and fragmentation typical of a speech column, not a market table. Mentions of prices ($3.50, $14,114,005, $1.15, $2.50, $10) are within narrative sentences describing economic trends, not a structured market report.",
+ "usage": {
+  "prompt_tokens": 1869,
+  "completion_tokens": 138,
+  "total_tokens": 2007,
+  "cost": 0.000176115,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000176115,
+   "upstream_inference_prompt_cost": 0.000158865,
+   "upstream_inference_completions_cost": 1.725e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 2.34,
+ "cost": 0.000176115,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_2023271001_19001019e1",
+ "extra": {},
+ "input": "ocr_text"
+}

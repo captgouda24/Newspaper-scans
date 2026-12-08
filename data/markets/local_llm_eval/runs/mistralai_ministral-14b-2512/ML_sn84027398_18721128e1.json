@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nN\tPage 1: no market reports (ads only).\nR\t3\t0.475 0.694 0.686 0.93\tL\tTHE MARKETS.\tChicago\tNovember 27, 1872\n\t\tWheat\tNo. 2 spring\t1 07 @ 100\tper bu\tb\t1\n\t\tWheat\tNo. 3\t90.00\tper bu\tb\t1\n\t\tCorn\t\t5 37\tper bu\tb\t1\n\t\tOats\t\t22 @ 24\tper bu\tb\t1\n\t\tRye\t\t65 @ 66\tper bu\tb\t1\n\t\tBarley\t\t62 @ 64\tper bu\tb\t1\n\t\tButter\t\t20 @ 22\tper lb\tb\t1\n\t\tCattle\t\t8.00 @ 10.00\tper head\tb\t1\n\t\tHogs, live\t3 85 @ 4.00\tper head\tb\t1\nR\t3\t0.475 0.694 0.686 0.93\tL\tTHE MARKETS.\tDavenport\tNovember 27, 1872\n\t\tWheat, now\t\t8 75 @ 1.08\tper bu\tb\t1\n\t\tCorn,\t\t20 @ 22\tper bu\tb\t1\n\t\tOats\t\t18 @ 24\tper bu\tb\t1\n\t\tBarley\t\t25 @ 70\tper bu\tb\t1\n\t\tRye\t\t48\tper bu\tb\t1\n\t\tPotatoes, now\t15 @ 22\tper bu\tb\t1\nR\t3\t0.475 0.694 0.686 0.93\tL\tTHE MARKETS.\tMuscatine\tNovember 27, 1872\n\t\tWheat, now\t\t8 75 @ 1.00\tper bu\tb\t1\n\t\tCorn\t\t25 @ 27\tper bu\tb\t1\n\t\tRye\t\t50 @ 52\tper bu\tb\t1\n\t\tOats\t\t18 @ 16\tper bu\tb\t1\n\t\tBarley\t\t40 @ 70\tper bu\tb\t1\n\t\tLard\t\t7 50 @ 8.00\tper bu\tb\t1\n\t\tPotatoes, now\t20 @ 22\tper bu\tb\t1\n\t\tHogs, live\t3 25 @ 3.50\tper head\tb\t1\nR\t3\t0.480 0.885 0.610 0.982\tL\tTHE MARKETS.\tStanwood\tNovember 27, 1872\n\t\tSpring wheat\tNo. 1\t71.16\tper bu\tb\t1\n\t\tSpring wheat\tNo. 2\t86\tper bu\tb\t1\n\t\tSpring wheat\tNo. 3\t85 @ 90\tper bu\tb\t1\n\t\tCorn in the ear\t\t18 cts.\tper bu\tb\t1\n\t\tShelled corn\t\t20 do\tper bu\tb\t1\n\t\tOats, No. 2\t\t16 do\tper bu\tb\t1\n\t\tRejected Oats\t\t12 do\tper bu\tb\t1\n\t\tRye\t\t40 @ 42\tper bu\tb\t1\n\t\tBarley, No. 2\t\t40 @ 41\tper bu\tb\t1\n\t\tPotatoes\t\t20 @ 22\tper bu\tb\t1\n\t\tTimothy\t\t12 @ 14\tper bu\tb\t1\n\t\tLive hogs\t\t3 25 @ 3.40\tper head\tb\t1\nN\tPage 3: \"THE MARKETS\" includes multiple local markets (Chicago, Davenport, Muscatine, Stanwood). All are considered local as they are nearby towns. No distant markets found.",
+ "usage": {
+  "prompt_tokens": 4827,
+  "completion_tokens": 973,
+  "total_tokens": 5800,
+  "cost": 0.0010448,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0010448,
+   "upstream_inference_prompt_cost": 0.0008502,
+   "upstream_inference_completions_cost": 0.0001946
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 19.19,
+ "cost": 0.0010448,
+ "error": null,
+ "model": "mistralai/ministral-14b-2512",
+ "id": "ML_sn84027398_18721128e1",
+ "extra": {}
+}

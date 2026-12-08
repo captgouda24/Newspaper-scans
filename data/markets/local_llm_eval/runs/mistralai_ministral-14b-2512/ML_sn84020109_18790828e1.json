@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 3\nR\t2\t0.063 0.816 0.212 1.000\tD\tCHICAGO MARKET REPORTS\tChicago\tAugust 26, 1879\n\t\tHogs\tmedium packing\t$3.00@$3.30\tper head\ts\t0\n\t\tHogs\tchoice heavy\t$3.35@$3.80\tper head\ts\t0\n\t\tHogs\tlight weights\t$3.50@$3.80\tper head\ts\t0\n\t\tCattle\tbutchers\t$4.00@$4.60\tper head\ts\t0\n\t\tCattle\texport grades\t$4.80@$5.25\tper head\ts\t0\n\t\tWheat\tNo. 2 spring\t86¢\tper bu\ts\t0\n\t\tWheat\tred winter\t93¢@94¢\tper bu\ts\t0\n\t\tCorn\tNo. 2 mixed\t31¢@32¢\tper bu\ts\t0\nR\t3\t0.783 0.569 0.957 0.923\tL\tTHE BROWNVILLE MARKETS\tBrownville\tAugust 28, 1879\n\t\tLIVE STOCK\tHogs\t@50@2 75\tper head\tb\t1\n\t\tLIVE STOCK\tSteers\tfair to choice\t2 50@2 75\tper head\tb\t1\n\t\tLIVE STOCK\tCows\tfat\t2 00@2 50\tper head\tb\t1\n\t\tGRAIN MARKET\tWheat\tchoice fall\t70@70\tper bu\tb\t1\n\t\tGRAIN MARKET\tWheat\tspring\t65@70\tper bu\tb\t1\n\t\tGRAIN MARKET\tRye\t@25\tper bu\tb\t1\n\t\tGRAIN MARKET\tBarley\t28@60\tper bu\tb\t1\n\t\tGRAIN MARKET\tCorn—in the ear\t@21\tper bu\tb\t1\n\t\tGRAIN MARKET\tCorn\tshelled\t@22\tper bu\tb\t1\n\t\tSTREET MARKET\tCorn Meal\t$0.80@1.00\tper 100 lbs\tb\t1\n\t\tSTREET MARKET\tButter\t10¢@12½¢\tper lb\tb\t1\n\t\tSTREET MARKET\tEggs\t@10\tper dozen\tb\t1\n\t\tSTREET MARKET\tLard\t7¢@10¢\tper lb\tb\t1\n\t\tSTREET MARKET\tPotatoes\t@25\tper bushel\tb\t1\n\t\tSTREET MARKET\tApples\t1 00@1 25\tper bushel\tb\t1\n\t\tSTREET MARKET\tOnions\t50¢\tper bushel\tb\t1\n\t\tSTREET MARKET\tChickens\told\t2 00@2 25\tper dozen\tb\t1\n\t\tSTREET MARKET\tChickens\tspring\t1 50@1 75\tper dozen\tb\t1\n\t\tSTREET MARKET\tChickens\tdressed\t@5\tper lb\tb\t1\n\t\tSTREET MARKET\tTurkeys\tdressed\t7¢@8¢\tper lb\tb\t1\n\t\tSTREET MARKET\tWood\t3 25@5 00\tper cord\tb\t1\n\t\tSTREET MARKET\tHay\t4 50@5 00\tper ton\tb\t1\nN\tImage 2 contains a retail market section, which is not a market report. The \"RETAIL MARKET\" section is skipped as per rules.",
+ "usage": {
+  "prompt_tokens": 4912,
+  "completion_tokens": 911,
+  "total_tokens": 5823,
+  "cost": 0.00102636,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00102636,
+   "upstream_inference_prompt_cost": 0.00084416,
+   "upstream_inference_completions_cost": 0.0001822
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 19.72,
+ "cost": 0.00102636,
+ "error": null,
+ "model": "mistralai/ministral-14b-2512",
+ "id": "ML_sn84020109_18790828e1",
+ "extra": {}
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nN\tImage 1 is a political campaign article (Republican party record in Idaho) that mentions sheep, wool and cattle price increases; it is not a market report, so nothing transcribed.",
+ "usage": {
+  "prompt_tokens": 1879,
+  "completion_tokens": 136,
+  "total_tokens": 2015,
+  "cost": 0.0001617,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001617,
+   "upstream_inference_prompt_cost": 0.00011274,
+   "upstream_inference_completions_cost": 4.896e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 93,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 1.99,
+ "cost": 0.0001617,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_2023271001_19001019e1",
+ "extra": {},
+ "input": "ocr_text"
+}

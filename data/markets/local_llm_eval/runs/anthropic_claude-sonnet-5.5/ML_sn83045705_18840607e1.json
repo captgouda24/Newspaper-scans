@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.597 0.408 0.703 0.546\tL\tWICHITA MARKETS.\tWichita\t\t\t\tWichita is assumed to be the paper's own town. Produce has Wholesale and Retail columns.\n\tLive Stock\tShipping steers\t\t$5 00@5 50\t\tu\t1\n\tLive Stock\tButchers' steers\t\t3 25@5 00\t\tu\t1\n\tLive Stock\tFat cows and heifers\t\t3 25@4 00\t\tu\t1\n\tLive Stock\tFat shipping hogs, best\t\t4 00@4 40\t\tu\t1\n\tLive Stock\tStock and feeding hogs\t\t4 00@4 40\t\tu\t1\n\tLive Stock\tSheep\t\t3 00@3 50\t\tu\t1\n\tProduce\tPotatoes\twholesale\t80\tper bu.\tu\t1\n\tProduce\tPotatoes\tretail\t1 00\tper bu.\tu\t1\n\tProduce\tPotatoes, new\tretail\t75\tper peck\tu\t1\n\tProduce\tEggs\twholesale\t12½\t\tu\t1\n\tProduce\tEggs\tretail\t15\t\tu\t1\n\tProduce\tButter\twholesale\t12@18\t\tu\t1\n\tProduce\tButter\tretail\t18@20\t\tu\t1\n\tProduce\tCheese\twholesale\t17\t\tu\t1\n\tProduce\tCheese\tretail\t20\t\tu\t1\n\tProduce\tChickens\twholesale\t6\tper lb\tu\t1\n\tProduce\tChickens\tretail\t8\tper lb\tu\t1\n\tProduce\tChickens\twholesale\t3 50\tper dozen\tu\t1\n\tProduce\tChickens\tretail\teach, 35\tper dozen\tu\t1\n\tProduce\tS. C. Hams\twholesale\t13½\t\tu\t1\n\tProduce\tS. C. Hams\tretail\t16½\t\tu\t1\n\tProduce\tS. C. Bk. Bacon\twholesale\t12\t\tu\t1\n\tProduce\tS. C. Bk. Bacon\tretail\t15\t\tu\t1\n\tProduce\tBacon sides\twholesale\t10½\t\tu\t1\n\tProduce\tBacon sides\tretail\t12½\t\tu\t1\n\tProduce\tD. S. Sides\twholesale\t9¾\t\tu\t1\n\tProduce\tD. S. Sides\tretail\t12\t\tu\t1\n\tProduce\tShoulders\twholesale\t8\t\tu\t1\n\tProduce\tShoulders\tretail\t10\t\tu\t1\n\tProduce\tLard\twholesale\t9½\t\tu\t1\n\tProduce\tLard\tretail\t12½\t\tu\t1\n\tProduce\tCorn meal\twholesale\t1 00\t\tu\t1\n\tProduce\tCorn meal\tretail\t1 20\t\tu\t1\n\tProduce\tFlour, high patent\tretail\t3 50\t\tu\t1\n\tProduce\tFlour, patent\tretail\t2 65@2 90\t\tu\t1\n\tProduce\tFlour, XXXX\tretail\t2 45@2 65\t\tu\t1\n\tProduce\tFlour XXX\tretail\t2 00\t\tu\t0\n\tProduce\tChop feed\tretail\t80@1 00\t\tu\t1\n\tProduce\tBran\tretail\t86\t\tu\t0\n\tProduce\tShorts\tretail\t90\t\tu\t0\n\tGrain\tMilling wheat\t\t90@93\t\tu\t1\n\tGrain\tShipping wheat\t\t50@75\t\tu\t1\n\tGrain\tCorn\t\t31@32\t\tu\t1\n\tGrain\tOats\t\t28@30\t\tu\t1\n\tGrain\tCorn, pure white\t\t35@40\t\tu\t1\nR\t1\t0.597 0.562 0.703 0.662\tD\tNew York Money Market\tNew York\tJune 6, 1884\t\t\nR\t2\t0.600 0.664 0.703 0.716\tD\tKansas City Live Stock.\tKansas City\tJune 6, 1884\tThe Live-Stock Indicator\t\nR\t3\t0.600 0.718 0.703 0.781\tD\tSt. Louis Grain and Produce.\tSt. Louis\tJune 6, 1884\t\t\nR\t4\t0.600 0.784 0.703 0.877\tD\tChicago Grain and Produce.\tChicago\tJune 6, 1884\t\t\nR\t5\t0.600 0.879 0.703 0.940\tD\tChicago Live Stock.\tChicago\tJune 6, 1884\tThe Drover's Journal\t\nN\tImages 1-5 are one page-1 column. The Wichita produce prices are assigned to the wholesale or retail column by position and the alignment is uncertain. Flour XXX, Bran and Shorts are least certain.",
+ "usage": {
+  "prompt_tokens": 6332,
+  "completion_tokens": 3557,
+  "total_tokens": 9889,
+  "cost": 0.048234,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.048234,
+   "upstream_inference_prompt_cost": 0.012664,
+   "upstream_inference_completions_cost": 0.03557
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2079,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 21.92,
+ "cost": 0.048234,
+ "error": null,
+ "model": "anthropic/claude-sonnet-5.5",
+ "id": "ML_sn83045705_18840607e1",
+ "extra": {}
+}

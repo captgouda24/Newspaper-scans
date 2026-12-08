@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.485 0.306 0.617 0.568\tL\tLancaster Markets.\tLancaster\tMarch 7\t\t\n\t\tFlour\tbbl.\t$6 00@6 40\t\t1\n\t\tWheat\tbu.\t95@1 00\t\t1\n\t\tCorn\t\t55@60\t\t1\n\t\tRye\t\t65@70\t\t1\n\t\tBarley\t\t100@110\t\t1\n\t\tOats\t\t40\t\t1\n\t\tPotatoes\t\tnew 50@60\t\t1\n\t\tOnions\t\t60@80\t\t1\n\t\tButter\tlb.\t28@30\t\t1\n\t\tLard\t\t16@18\t\t1\n\t\tHams\t\t18@20\t\t1\n\t\tSides\t\t16@12\t\t1\n\t\tShoulders\t\t15@10\t\t1\n\t\tTallow\t\t8½@9\t\t1\n\t\tEggs\tCoz.\t15\t\t1\n\t\tHay\tton\t10\t\t1\n\t\tDried Apples\tlb.\t—\t\t1\n\t\t“ Peaches “\t\t10\t\t1\nR\t3\t0.473 0.744 0.64 1.0\tD\tCincinnati Market.\tCincinnati\tMarch 7\t\t\nR\t3\t0.473 0.744 0.64 1.0\tD\tNew York Cattle Market.\tNew York\tMarch 7\t\t\nN\tNo local market report on page 4; only an ad for \"Country Produce WANTED!\" with no prices.",
+ "usage": {
+  "prompt_tokens": 3336,
+  "completion_tokens": 416,
+  "total_tokens": 3752,
+  "cost": 0.00141352,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00141352,
+   "upstream_inference_prompt_cost": 0.00062312,
+   "upstream_inference_completions_cost": 0.0007904
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 7.52,
+ "cost": 0.00141352,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84024207_18700310e1",
+ "extra": {}
+}

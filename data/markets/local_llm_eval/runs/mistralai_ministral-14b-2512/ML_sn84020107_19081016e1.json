@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.402 0.331 0.695 0.685\tL\tLocal Markets.\tToledo\tOct. 16\t\t\n\t\tWheat\t\t.87\tper bu\tb\t1\n\t\tMixed corn\t\t.65\tper bu\tb\t1\n\t\tYellow corn\t\t.66\tper bu\tb\t1\n\t\tWhite corn\t\t.66\tper bu\tb\t1\n\t\tMixed oats\t\t.42\tper bu\tb\t1\n\t\tWhite oats\t\t.44\tper bu\tb\t1\nR\t3\t0.525 0.153 0.69 0.404\tL\tKansas City Live Stock Market.\tKansas City\tOct. 15\t\t\n\t\tHogs\tBulk\t$5.50@5.90\tper hd\tb\t1\n\t\tHogs\tHeavy\t$5.80@6.00\tper hd\tb\t1\n\t\tHogs\tPackers and butchers\t$5.60@6.00\tper hd\tb\t1\n\t\tHogs\tLights\t$5.10@5.80\tper hd\tb\t1\n\t\tHogs\tPigs\t$4.00@5.00\tper hd\tb\t1\nR\t3\t0.4 0.52 0.55 0.91\tD\tLATEST GRAIN AND LIVE STOCK MARKET\tChicago\tOct. 15\t\t\nR\t3\t0.4 0.23 0.69 0.98\tD\tKansas City Cash Market.\tKansas City\tOct. 15\t\t\n\t\tWheat\tNo. 2 hard\t.95@1.00\tper bu\tb\t1\n\t\tWheat\tNo. 3 hard\t.92 1/2@97 1/2\tper bu\tb\t1\n\t\tWheat\tNo. 4 hard\t.91@96\tper bu\tb\t1\n\t\tCorn\tNo. 2 mixed\t.71@ 1/4\tper bu\tb\t1\n\t\tCorn\tNo. 3 mixed\t.62 1/2\tper bu\tb\t1\n\t\tCorn\tNo. 2 yellow\t.71 1/2\tper bu\tb\t1\n\t\tCorn\tNo. 3 yellow\t.71\tper bu\tb\t1\n\t\tCorn\tNo. 2 white\t.71 1/2\tper bu\tb\t1\n\t\tCorn\tNo. 3 white\t.71\tper bu\tb\t1\n\t\tOats\tNo. 2 mixed\t.47 1/2@48 1/2\tper bu\tb\t1\n\t\tOats\tNo. 3 mixed\t.47@ 1/2\tper bu\tb\t1\n\t\tOats\tNo. 2 white\t.48 1/2@50 1/2\tper bu\tb\t1\n\t\tOats\tNo. 3 white\t.47 1/2@48 1/2\tper bu\tb\t1\nN\tToledo markets are recorded as local because the heading \"Local Markets\" is used and no other city is specified. The Kansas City Live Stock Market is recorded as local because it is a specific market report for a nearby city. The Chicago and Kansas City Cash Market reports are marked as distant due to their association with major grain markets.",
+ "usage": {
+  "prompt_tokens": 5671,
+  "completion_tokens": 824,
+  "total_tokens": 6495,
+  "cost": 0.0011838,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0011838,
+   "upstream_inference_prompt_cost": 0.001019,
+   "upstream_inference_completions_cost": 0.0001648
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 14.19,
+ "cost": 0.0011838,
+ "error": null,
+ "model": "mistralai/ministral-14b-2512",
+ "id": "ML_sn84020107_19081016e1",
+ "extra": {}
+}

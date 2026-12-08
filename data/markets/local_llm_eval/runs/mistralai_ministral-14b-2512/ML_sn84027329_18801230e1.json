@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.00 0.15 0.25 0.45\tL\tUskaloosa Market.\tOskaloosa\tWednesday, Dec. 29, 1880\tCorrected weekly by James McCulloch, proprietor Rock Island Elevator, Oskaloosa, Iowa.\n\t\tGrain\tWheat—milling\tper bu\t75\tb\t1\n\t\tGrain\tWheat—shippers\tper bu\t70@80\tb\t1\n\t\tGrain\tOats—White\tper bu\t35\tb\t1\n\t\tGrain\tCorn\tper bu\t35\tb\t1\n\t\tGrain\tRye\tper bu\t35\tb\t1\n\t\tGrain\tBarley\tper bu\t35\tb\t1\n\t\tGrain\tTimothy Seed\tper bu\t1.65\tb\t1\n\t\tGrain\tClover Seed\tper bu\t8.50\tb\t1\n\t\tProduce\tHogs\tper cwt\t18@20\tb\t1\n\t\tProduce\tButter\tper lb\t18@20\tb\t1\n\t\tProduce\tCheese\tper lb\t12@16\tb\t1\n\t\tProduce\tPotatoes\tper bu\t30@40\tb\t1\n\t\tProduce\tOnions\tper bu\t.00@1.25\tb\t1\n\t\tProduce\tApples\tper bu\t30@40\tb\t1\n\t\tFeed\tBest Kansas brands\tper bu\t$0.80@0.85\tb\t1\n\t\tFeed\tMahaska co. new wheat\tper bu\t2.00@2.80\tb\t1\n\t\tFeed\tGraham Flour\tper bu\t7.00@8.00\tb\t1\n\t\tFeed\tCorn Meal\tper bu\t70@80\tb\t1\n\t\tFeed\tChopped Feed\tper bu\t75@85\tb\t1\n\t\tLive Stock\tCattle—Steers\tper head\t$20@4.00\tb\t1\n\t\tLive Stock\tCattle—Cows\tper head\t2.00@2.75\tb\t1\n\t\tLive Stock\tHogs\tper head\t3.50@4.00\tb\t1\nR\t1\t0.45 0.15 0.75 0.45\tD\tChicago Markets\tChicago\tWednesday, December 29th 1880\nN\tPage 1 contains a distant market report (Chicago) and a local market report (Oskaloosa). The Chicago report is marked as distant due to its reference to a major city. The Oskaloosa report is local and includes grain, produce, and livestock prices. The \"per\" units are inferred from context (e.g., per bushel for grain, per pound for butter/cheese).",
+ "usage": {
+  "prompt_tokens": 2117,
+  "completion_tokens": 678,
+  "total_tokens": 2795,
+  "cost": 0.0004438,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004438,
+   "upstream_inference_prompt_cost": 0.0003082,
+   "upstream_inference_completions_cost": 0.0001356
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 10.4,
+ "cost": 0.0004438,
+ "error": null,
+ "model": "mistralai/ministral-14b-2512",
+ "id": "ML_sn84027329_18801230e1",
+ "extra": {}
+}

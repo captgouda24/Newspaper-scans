@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.34 0.72 0.52 0.984\tL\tDeMoss & Chubb PAY THE Best Prices at all times for the following.\tBaxter Springs\t19070829\tHen, per pound ... .07 c; Spring chicken, 2 lbs and over .09 c; Broilers, 1½ to 2 lbs, per lb ... .09 c; Roosters, old, each ... .15 c; Roosters, young, each ... .15 c; Hen Turkeys, per lb ... .07 c; Young gobblers, per lb ... .07 c; Old gobblers, per lb ... .07 c; Geese, per lb ... .04 c; Ducks, per lb ... .05 c; Young ducks, per lb ... .05 c; Eggs, per dozen ... .15 c; Butter per lb ... .14 c; Green hides, per lb ... .06½ c\n\t\tHens\tunspecified\t.07\tper lb\tb\t1\n\t\tSpring chicken\t2 lbs and over\t.09\tper lb\tb\t1\n\t\tBroilers\t1½ to 2 lbs\t.09\tper lb\tb\t1\n\t\tRoosters\told\t.15\teach\tb\t1\n\t\tRoosters\tyoung\t.15\teach\tb\t1\n\t\tHen Turkeys\tunspecified\t.07\tper lb\tb\t1\n\t\tYoung gobblers\tunspecified\t.07\tper lb\tb\t1\n\t\tOld gobblers\tunspecified\t.07\tper lb\tb\t1\n\t\tGeese\tunspecified\t.04\tper lb\tb\t1\n\t\tDucks\tunspecified\t.05\tper lb\tb\t1\n\t\tYoung ducks\tunspecified\t.05\tper lb\tb\t1\n\t\tEggs\tunspecified\t.15\tper dozen\tb\t1\n\t\tButter\tunspecified\t.14\tper lb\tb\t1\n\t\tGreen hides\tunspecified\t.06½\tper lb\tb\t1\nN\tThis is a dealer's buying list (not a market report), but since it lists prices for local farm produce and commodities, it is included as \"local\" with a note. The prices are buying prices (\"pay the best prices\" implies they are buying). The market_place is inferred as Baxter Springs, as it is the closest named town in the ad.",
+ "usage": {
+  "prompt_tokens": 2073,
+  "completion_tokens": 575,
+  "total_tokens": 2648,
+  "cost": 0.0004144,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004144,
+   "upstream_inference_prompt_cost": 0.0002994,
+   "upstream_inference_completions_cost": 0.000115
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 9.59,
+ "cost": 0.0004144,
+ "error": null,
+ "model": "mistralai/ministral-14b-2512",
+ "id": "ML_sn83040592_19070829e1",
+ "extra": {}
+}

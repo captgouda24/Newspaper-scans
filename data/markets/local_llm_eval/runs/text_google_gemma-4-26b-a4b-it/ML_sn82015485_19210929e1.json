@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.415 0.53 0.724 0.65\tL\tLOCAL, MARKET QUOTATIONS\tlocal\tSeptember 28th\tThe following prices prevail on the local market today, September 28th.\t\n\t\tWheat\t\t1.15\t$\ts\t1\n\t\tCorn, oats and barley\t\t35c to 50c\tc\tu\t1\n\t\tEggs\t\t28c\tc\ts\t1\n\t\tCream\t\t34c\tc\ts\t1\n\t\tHens\t\t12c to 17c\tc\ts\t1\n\t\tSprings\t\t16c\tc\ts\t1\n\t\tOld roosters\t\t6c\tc\ts\t1\n\t\tTurkeys\t\t32c\tc\ts\t1\n\t\tBran\t\t75c\tc\ts\t1\n\t\tShorts\t\t1.00\t$\ts\t1\n\t\tCoal, delivered, ton\t\t14.50\t$\ts\t1\nN\t\"Springs\" likely refers to \"Spring chickens\"",
+ "usage": {
+  "prompt_tokens": 1541,
+  "completion_tokens": 249,
+  "total_tokens": 1790,
+  "cost": 0.0002288,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002288,
+   "upstream_inference_prompt_cost": 0.0001541,
+   "upstream_inference_completions_cost": 7.47e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 2.13,
+ "cost": 0.0002288,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn82015485_19210929e1",
+ "extra": {},
+ "input": "ocr_text"
+}

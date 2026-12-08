@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.22 0.32 0.90 0.67\tL\tNORTH PLATTE MARKETS.\tNorth Platte\tCorrected Weekly\t\t\n\t\tFEED\tCorn\t\t85@90\tper cwt\tu\t1\n\t\tFEED\tOats\t\t1.15@1.10\tper cwt\tu\t1\n\t\tFEED\tChopped Feed\t\t1.10\tper cwt\tu\t1\n\t\tFEED\tShorts\t\t1.10\tper cwt\tu\t1\n\t\tFEED\tBran\t\t85@1.00\tper cwt\tu\t1\n\t\tFLOUR\tSunbeam\t\t3.50\t\tu\t1\n\t\tFLOUR\tOther Nebraska brands\t\t2.00@3.50\t\tu\t1\n\t\tFLOUR\tMinneapolis\t\t4.00\t\tu\t1\n\t\tPRODUCE\tBUTTER\tFair\t20\tper lb\tu\t1\n\t\tPRODUCE\tBUTTER\tCreamery\t25\tper lb\tu\t1\n\t\tPRODUCE\tBUTTER\tCreamery\t50\tper box\tu\t1\n\t\tPRODUCE\tEggs\t\t25\tper dozen\tu\t1\n\t\tPRODUCE\tPotatoes\t\t50\tper bushel\tu\t1\n\t\tPRODUCE\tBeans\t\t2.25\tper bushel\tu\t1\n\t\tPRODUCE\tCabbage\t\t03\tper lb\tu\t1\n\t\tPOULTRY\tSpring Chickens\t\t25 to 40c\teach\tu\t1\nN\tButter prices have no per_text printed; inferred per lb/box from context but left blank as not printed. Oats price printed as 1.15@1.10. Cabbage price printed as 03.",
+ "usage": {
+  "prompt_tokens": 1919,
+  "completion_tokens": 421,
+  "total_tokens": 2340,
+  "cost": 0.0002667,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002667,
+   "upstream_inference_prompt_cost": 0.00011514,
+   "upstream_inference_completions_cost": 0.00015156
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 2.66,
+ "cost": 0.0002667,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_2010270502_18851107e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

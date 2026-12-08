@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t7\nN\tImage 1 contains political text and general statistics about Idaho industries (lead, sheep, cattle) but no specific market reports or price lists.",
+ "usage": {
+  "prompt_tokens": 1893,
+  "completion_tokens": 35,
+  "total_tokens": 1928,
+  "cost": 0.000152847,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000152847,
+   "upstream_inference_prompt_cost": 0.0001448145,
+   "upstream_inference_completions_cost": 8.0325e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 0.9,
+ "cost": 0.000152847,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_2023271001_19001019e1",
+ "extra": {},
+ "input": "ocr_text"
+}

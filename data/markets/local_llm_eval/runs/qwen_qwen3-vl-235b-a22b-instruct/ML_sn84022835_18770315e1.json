@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.257 0.566 0.405 0.793\tL\tRED CLOUD CURRENT MARKET REPORT\tCorrected weekly by S. Garber.\t\t\n\t\tWheat\tper bushel\t.80\tper bu\tb\t1\n\t\tCorn\t\t.25\tper bu\tb\t1\n\t\tPotatoes\t\t.20\tper bu\tb\t1\n\t\tOats\t\t.20\tper bu\tb\t1\n\t\tBarley\t\t.25\tper bu\tb\t1\n\t\tEggs\tper dozen\t.05\tper doz\tb\t1\n\t\tButter\tper pound\t.15\tper lb\tb\t1\n\t\tLard\t\t.10\tper lb\tb\t1\n\t\tOnions\tper bushel\t.75\tper bu\tb\t1\n\t\tPried apples\t10 lbs for\t1.00\tper 10 lbs\tb\t1\n\t\tSalt Lake peaches\t5 1/2 lbs for\t1.00\tper 5 1/2 lbs\tb\t1\n\t\tA Sugar\t6 1/2 lbs for\t1.00\tper 6 1/2 lbs\tb\t1\n\t\tC Sugar\t7 lbs for\t1.00\tper 7 lbs\tb\t1\n\t\tNew Orleans sugar\t8 lbs for\t1.00\tper 8 lbs\tb\t1\n\t\tBeat Rio Coffee\t3 1/2 lbs for\t1.00\tper 3 1/2 lbs\tb\t1\n\t\tRice\t9 lbs for\t1.00\tper 9 lbs\tb\t1\n\t\tPrunes\t9 lbs for\t1.00\tper 9 lbs\tb\t1\n\t\tBlackberries\t6 lbs for\t1.00\tper 6 lbs\tb\t1\n\t\tCurrants\t8 lbs for\t1.00\tper 8 lbs\tb\t1\n\t\tTeas\tfrom 40 cts. to $1.00\tper lb\tb\t1\n\t\tMuslins\t10 to 12\tper yard\tb\t1\n\t\tDucks\tfrom 17 to 25 cts.\tper yard\tb\t1\n\t\tPrints\t9 cents\tper yard\tb\t1\nR\t4\t0.315 0.035 0.458 0.244\tD\tTHE MARKETS.\tNew York\t\t\t\nR\t4\t0.315 0.035 0.458 0.119\tD\tTHE MARKETS.\tNew York\t\t\t\nR\t4\t0.315 0.079 0.458 0.164\tD\tCHICAGO.\tChicago\t\t\t\nR\t4\t0.315 0.124 0.458 0.195\tD\tST. LOUIS.\tSt. Louis\t\t\t\nR\t4\t0.315 0.182 0.458 0.244\tD\tMILWAUKEE.\tMilwaukee\t\t\t\nR\t4\t0.315 0.182 0.458 0.244\tD\tDES MOINES.\tDes Moines\t\t\t\nN\tImages 2-6 show distant market reports for New York, Chicago, St. Louis, Milwaukee, and Des Moines; these are marked as distant per rules. Image 1 contains the local Red Cloud market report.",
+ "usage": {
+  "prompt_tokens": 5092,
+  "completion_tokens": 798,
+  "total_tokens": 5890,
+  "cost": 0.00250808,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00250808,
+   "upstream_inference_prompt_cost": 0.00099188,
+   "upstream_inference_completions_cost": 0.0015162
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 14.52,
+ "cost": 0.00250808,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84022835_18770315e1",
+ "extra": {}
+}

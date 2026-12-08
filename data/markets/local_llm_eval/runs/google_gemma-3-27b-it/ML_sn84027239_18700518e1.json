@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.133 0.334 0.396 0.675\tL\tMcGregor Wholesale Market Report.\tMcGregor\tCorrected by J. Peterson & Larson.\t\t\n\t\tWheat\tNo. 1\t85\tper bu\tu\t1\n\t\tWheat\tNo. 2\t82\tper bu\tu\t1\n\t\tCorn\t80\tper bu\tu\t1\n\t\tOats\t40@50\tper bu\tu\t1\n\t\tBarley\t45@50\tper bu\tu\t1\n\t\tFlour\t$5 50\tper bbl\tu\t1\n\t\tPortland Sugar\t12½\tper lb\tu\t1\n\t\tCrushed Sugar\t12@13\tper lb\tu\t1\n\t\tCoffee\t20@25\tper lb\tu\t1\n\t\tRio Coffee\t18\tper lb\tu\t1\n\t\tSyrup & Molasses\t$1 00@1 25\tper gal\tu\t1\n\t\tPow'd. Sugar\t10@12\tper lb\tu\t1\n\t\tTeas\t$1 00@$2 00\tper lb\tu\t1\n\t\tTobacco\t30@60\tper lb\tu\t1\n\t\tNails\t10@12\tper lb\tu\t1\n\t\tSalt\t$2 50\tper bbl\tu\t1\n\t\tDried Apples\t10@12½\tper lb\tu\t1\n\t\tGreen Apples\t$1 00@$2 00\tper bu\tu\t1\nR\t3\t0.512 0.334 0.769 0.675\tL\tDubuque Market.\tDubuque\tWednesday, May 18, 1870\t\t\n\t\tWheat\tNo. 1\t$1 05\tper bu\tb\t1\n\t\tWheat\tNo. 2\t$1 00\tper bu\tb\t1\n\t\tCorn\t60\tper bu\tb\t1\n\t\tOats\t35\tper bu\tb\t1\n\t\tBarley\t50\tper bu\tb\t1\n\t\tRye\t75\tper bu\tb\t1\n\t\tPotatoes\t75\tper bu\tb\t1\n\t\tButter\t20@25\tper lb\tb\t1\n\t\tEggs\t15\tper doz\tb\t1\n\t\tChickens\t$3 00\tper doz\tb\t1\nN\t3\tThe Dubuque report lists prices \"paid for produce\".",
+ "usage": {
+  "prompt_tokens": 1145,
+  "completion_tokens": 603,
+  "total_tokens": 1748,
+  "cost": 0.00033223,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00033223,
+   "upstream_inference_prompt_cost": 6.088e-05,
+   "upstream_inference_completions_cost": 0.00027135
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 9.78,
+ "cost": 0.00033223,
+ "error": null,
+ "model": "google/gemma-3-27b-it",
+ "id": "ML_sn84027239_18700518e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t3\t0.475 0.694 0.686 0.930\tD\tTHE MARKETS\tChicago\tNovember 27, 1872\t\n\t\tWheat, No. 2 spring......\t\t107@109\t1\n\t\tWheat, No. 3................\t\t98@100\t1\n\t\tCorn.......................\t\t32@35\t1\n\t\tOats.......................\t\t20@24\t1\n\t\tRye.......................\t\t56\t1\n\t\tBarley.....................\t\t62@64\t1\n\t\tButter.....................\t\t20@22\t1\n\t\tCattle.....................\t\t$8.00@$4.00\t1\n\t\tHogs, live................\t\t$3.85@$4.00\t1\nR\t3\t0.480 0.885 0.610 0.982\tL\tDavenport Markets\tDavenport\tNovember 27, 1872\t\n\t\tWheat, new................\t$0.75@$1.00\t1\n\t\tCorn.......................\t\t20@25\t1\n\t\tOats.......................\t\t18@24\t1\n\t\tBarley.....................\t\t25@30\t1\n\t\tRye.......................\t\t15@22\t1\n\t\tPotatoes, new.............\t............\t1\n\t\tWheat, new................\t$0.75@$1.00\t1\n\t\tCorn.......................\t\t20@25\t1\n\t\tRye.......................\t\t18@24\t1\n\t\tOats.......................\t\t15@16\t1\n\t\tBarley.....................\t\t40@70\t1\n\t\tLard.......................\t............\t1\n\t\tPotatoes, new.............\t............\t1\n\t\tHogs, live................\t\t$3.25@$3.50\t1\nR\t3\t0.480 0.885 0.610 0.982\tL\tMuscatine, Nov. 27, 1872\tMuscatine\t\n\t\tSpring wheat, No. 1.....\t$1.15\t1\n\t\tdo\t2................\t.95\t1\n\t\tdo\t3................\t85@90\t1\n\t\tCorn in the ear...........\t18 ots.\t1\n\t\tShelled corn................\t20 do\t1\n\t\tOats, No. 2................\t16 do\t1\n\t\tRejected Oats.............\t12 do\t1\n\t\tRye.......................\t40 do\t1\n\t\tBarley, No. 2..............\t45 do\t1\n\t\tdo\t3................\t20 do\t1\n\t\tPotatoes....................\t............\t1\n\t\tTimothy.....................\t............\t1\n\t\tLive hogs....................\t$2.50@$2.40\t1\nN\tnear 3: illegible text near bottom of page.",
+ "usage": {
+  "prompt_tokens": 6265,
+  "completion_tokens": 634,
+  "total_tokens": 6899,
+  "cost": 0.0008167,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0008167,
+   "upstream_inference_prompt_cost": 0.0006265,
+   "upstream_inference_completions_cost": 0.0001902
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 11.33,
+ "cost": 0.0008167,
+ "error": null,
+ "model": "meta-llama/llama-4-scout",
+ "id": "ML_sn84027398_18721128e1",
+ "extra": {}
+}

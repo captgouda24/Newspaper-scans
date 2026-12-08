@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.265 0.717 0.375 0.851\tL\tLincoln Market.\tLincoln\tLINCOLN. Nov 12th 1875.\tFrom the State Journal\tReprinted from the Lincoln State Journal, not the paper's own town. Lincoln is not a listed big city and the quotations are street prices, so it is recorded as local.\n\t\tWheat\tactive\t75 cents\t\tu\t1\n\t\tCorn\tinactive and dull\t15@20\t\tu\t1\n\t\tOats\tdull and heavy\t20@23\t\tu\t1\n\t\tBarley\tNo. 2, active\t45@50\t\tu\t1\n\t\tPotatoes\tdull and heavy\t10@15\t\tu\t1\n\t\tBeef cattle\t\t2@3\tper cwt\tu\t1\n\t\tHogs\t\t5@6\tper cwt\tu\t1\n\t\tSheep\t\t2 50@4 00\tper head\tu\t1\n\t\tTurnips\t\t10@20\tper bu\tu\t1\n\t\tChickens\tspring\t1 75@2 25\tper doz\tu\t1\n\t\tButter\t\t15@20\t\tu\t1\n\t\tEggs\tdull and lower\t10@12½\t\tu\t1\n\t\tHides\tgreen salt\t5@6\t\tu\t1\n\t\tHides\tgreen\t4½@5\t\tu\t1\n\t\tHides\tgreen calf\t8@10\t\tu\t1\n\t\tHides\tdry\t11@12\t\tu\t1\n\t\tHay\t\t3 50@4 00\tper ton\tu\t1\nR\t3\t0.266 0.856 0.377 0.938\tL\tRed Cloud Retail Market.\tRed Cloud\tCORRECTED WEEKLY BY L. BAUM\tCORRECTED WEEKLY BY L. BAUM\tRetail store price list. Only the butter and eggs lines are transcribed. The groceries and dry goods lines are skipped.\n\t\tButter\t\t15\tper lb\tu\t1\n\t\tEggs\t\t10\tper dozen\tu\t1\nR\t4\t0.444 0.175 0.564 0.224\tD\tNEW YORK\tNew York\t\t\t\nR\t4\t0.444 0.225 0.568 0.278\tD\tCHICAGO\tChicago\t\t\t\nR\t4\t0.444 0.281 0.568 0.316\tD\tST. LOUIS\tSt. Louis\t\t\t\nR\t4\t0.444 0.318 0.568 0.350\tD\tCINCINNATI\tCincinnati\t\t\t\nR\t4\t0.444 0.353 0.568 0.377\tD\tMILWAUKEE\tMilwaukee\t\t\t\nR\t4\t0.444 0.380 0.568 0.419\tD\tDES MOINES\tDes Moines\t\tDes Moines, Iowa is a distant regional city for a Nebraska paper, so it is recorded as distant.\nN\tThe Lincoln report has no price for rye (\"no offerings and prices nominal\"), so no row was made for it. The distant markets (New York to Des Moines) appear under the heading THE MARKETS on page 4.",
+ "usage": {
+  "prompt_tokens": 6924,
+  "completion_tokens": 2876,
+  "total_tokens": 9800,
+  "cost": 0.042608,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.042608,
+   "upstream_inference_prompt_cost": 0.013848,
+   "upstream_inference_completions_cost": 0.02876
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1942,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 19.7,
+ "cost": 0.042608,
+ "error": null,
+ "model": "anthropic/claude-sonnet-5.5",
+ "id": "ML_sn84022835_18751223e1",
+ "extra": {}
+}

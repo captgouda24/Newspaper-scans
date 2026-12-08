@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.10 0.22 0.92 0.30\tL\tTHE MARKETS.\tWellington\tNov. 17, 1881.\t\t\nR\t1\t0.10 0.30 0.92 0.40\tL\tShipments for Week Ending Nov. 29.\tWellington\tNov. 29.\t\t\n\tCheese\t\t1,403 boxes. 56,021 pounds.\t\tu\t1\n\tButter\t\t509 pkgs. 29,045 pounds.\t\tu\t1\nR\t1\t0.10 0.40 0.92 0.60\tL\tGrain, Flour and Feed.\tCorrected weekly by H. B. Hamlin.\t\t\n\t\tFlour\t\t$1.25 @ 2.50\tper sack (49 lbs.)\tu\t1\n\t\tFlour\twheat\t2.50\tper cwt.\tu\t1\n\t\tFlour\tGraham\t3.50\tper cwt.\tu\t1\n\t\tFlour\tCorn meal\t1.50\tper cwt.\tu\t1\n\t\tChop\t\t1.50\tper cwt.\tu\t1\n\t\tNuts\tHickory\t0.85\t1.00\tper cwt.\tu\t1\n\t\tMiddlings\t\t1.50\tper cwt.\tu\t1\n\t\tShorts\t\t1.10\tper cwt.\tu\t1\n\t\tBran\t\t1.00\tper cwt.\tu\t1\n\t\tOil Meal\t\t1.50\tper cwt.\tu\t1\n\t\tClover Seed\t\t4.50\t5.00\tper bush.\tu\t1\n\t\tTimothy Seed\t\t2.75\t3.00\tper bush.\tu\t1\n\t\tCorn\tshelled\t0.73\t0.78\tper bush.\tu\t1\n\t\tCorn\tin ear\t0.73\t0.78\tper bush.\tu\t1\n\t\tOats\t\t0.40\t0.45\tper bush.\tu\t1\n\t\tWheat\t\t1.23\t1.30\tper bush.\tu\t1\n\t\tHay\t\t10.00\t12.00\tper ton\tu\t1\nR\t1\t0.10 0.60 0.92 0.78\tL\tGeneral Produce.\tCorrected by Baldwin, Laundon & Co.\t\t\n\t\tButter\tdairy\t$0.25 @ 0.27\tper lb.\tu\t1\n\t\tButter\tcreamery\t0.35\t0.37\tper lb.\tu\t1\n\t\tChickens\tdressed\t0.08\t0.10\tper lb.\tu\t1\n\t\tEggs\t\t0.25\t0.27\tper doz.\tu\t1\n\t\tBeef\t\t5.00\t6.00\tper cwt.\tu\t1\n\t\tHam\tsmoked\t0.10\t\tper lb.\tu\t1\n\t\tPotatoes\t\t1.00\t1.20\tper bush.\tu\t1\n\t\tApples\tgreen\t1.00\t1.25\tper bush.\tu\t1\n\t\tApples\tdried\t0.04\t\tper lb.\tu\t1\nN\tWellington, Ohio. The cheese and butter section reports weekly shipments rather than prices. The Grain, Flour and Feed and General Produce sections list two price columns without explicit buying/selling labels.",
+ "usage": {
+  "prompt_tokens": 1579,
+  "completion_tokens": 853,
+  "total_tokens": 2432,
+  "cost": 0.00040182,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00040182,
+   "upstream_inference_prompt_cost": 9.474e-05,
+   "upstream_inference_completions_cost": 0.00030708
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 4.34,
+ "cost": 0.00040182,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028271_18811130e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

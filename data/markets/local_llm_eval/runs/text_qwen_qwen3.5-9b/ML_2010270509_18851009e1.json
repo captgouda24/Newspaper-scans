@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.0 0.95 0.05 0.1\tL\tNEEDS MARKETS.\tNeeds\tCorrected Wednesday\t\t\n\t\tWheat\tNo. 2\t40\tper bu\tb\t1\n\t\tRye\tNo. 2\t30\tper bu\tb\t1\n\t\tOats\tNo. 2\t20\tper bu\tb\t1\n\t\tCorn\tNo. 2\t30\tper bu\tb\t1\n\t\tBarley\tNo. 2\t23@30\tper bu\tb\t1\n\t\tPotatoes\tNo. 2\t25\tper bu\tb\t1\n\t\tUnions\tNo. 2\t1.00\tper bu\tb\t1\n\t\tMutter\tNo. 2\t10\tper bu\tb\t1\n\t\tDressed Hogs\tNo. 2\t\tper bu\tb\t0\nR\t2\t0.0 0.43 0.02 0.19\tD\tFRONTIER MARKETS.\tFrontier\tCorrected Wednesday\t\t\n\t\tWheat\tNo. 2\t40\tper bu\tb\t1\n\t\tOats\tNo. 2\t16\tper bu\tb\t1\n\t\tEggs\tNo. 2\t10\tper doz\tb\t1\n\t\tFat steers\tNo. 2\t3\tper cwt\tb\t1\n\t\tHogs\tNo. 2\t3.50@3.75\tper cwt\tb\t1\n\t\tFat cows\tNo. 2\t2.50@2.00\tper cwt\tb\t1\nN\t1\tOCR noise in middle of page 1 (teacher, fit to, etc.) likely from adjacent column or smudge; \"Mutter\" likely Butter; \"Unions\" likely Onions; \"pea^«\" unreadable fragment.\nN\t2\tAd section; \"Halier Vi}!\" likely Hay 10 cts; \"Ers to ye\" likely \"Ears to ye\" or similar ad copy; \"3.50 and 3.75\" for Hogs.",
+ "usage": {
+  "prompt_tokens": 2094,
+  "completion_tokens": 489,
+  "total_tokens": 2583,
+  "cost": 0.000239115,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000239115,
+   "upstream_inference_prompt_cost": 0.00017799,
+   "upstream_inference_completions_cost": 6.1125e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.04,
+ "cost": 0.000239115,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_2010270509_18851009e1",
+ "extra": {},
+ "input": "ocr_text"
+}

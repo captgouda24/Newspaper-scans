@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.04 0.17 0.30 0.52\tL\tHARRISON MARKET.\tHarrison\tCorrected every Thursday\t\t\n\t\tWheat\tNo. 2\t40\tper bushel\tb\t1\n\t\tHogs\tper hundred\t90\tper hundred\tb\t1\n\t\tHogs\tper hundred\t80\tper hundred\ts\t1\n\t\tPoultry\tturkey\t?0\tper lb\ts\t0\nN\tThe OCR is very noisy; prices for wheat, hogs, and poultry are extracted based on the most legible fragments. \"Hogs\" grades are inferred from the context of buying/selling patterns common in such lists.",
+ "usage": {
+  "prompt_tokens": 3037,
+  "completion_tokens": 159,
+  "total_tokens": 3196,
+  "cost": 0.00045841,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00045841,
+   "upstream_inference_prompt_cost": 0.00039481,
+   "upstream_inference_completions_cost": 6.36e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 3.06,
+ "cost": 0.00045841,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_2018270201_18921229e1",
+ "extra": {},
+ "input": "ocr_text"
+}

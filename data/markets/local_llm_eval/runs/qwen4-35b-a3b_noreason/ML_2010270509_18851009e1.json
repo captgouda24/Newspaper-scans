@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.10 0.48 0.95 0.83\tL\tMARKET REPORT.\tO'Neill\t\t\n\t\tFarm produce\tWheat\t\t$ .40\tper bu\tu\t1\n\t\tFarm produce\tRye\t\t.30\tper bu\tu\t1\n\t\tFarm produce\tOats\t\t.20\tper bu\tu\t1\n\t\tFarm produce\tCorn\t\t.30\tper bu\tu\t1\n\t\tFarm produce\tBarley\t\t.25@.30\tper bu\tu\t1\n\t\tFarm produce\tPotatoes\t\t.25\tper bu\tu\t1\n\t\tFarm produce\tOnions\t\t1.00\tper bu\tu\t1\n\t\tDairy\tButter\t\t\t.10\tlb\tu\t1\n\t\tPoultry\tEggs\t\t\t.08\tdz\tu\t1\n\t\tFarm produce\tFlour\t\t2.00@3.25\t\tper lb\tu\t1\n\t\tHay\tHay\t\t\t2.50\tton\tu\t1\n\t\tHides\tGreen hides\t\t\t.05\tlb\tu\t1\n\t\tHides\tDry hides\t\t\t.08\tlb\tu\t1\n\t\tHides\tDe?\t\t\t.25\tlb\tu\t0\n\t\tLive stock\tDressed Hogs\t\t\t?\t\tper lb\tu\t0\nN\tPage 2 \"Caught-on-the-Fly\" is a dealer's buying list (George W. Pepper, O'Neill) and was not transcribed as it appears to be a verse advertisement rather than a formal market table. Page 1 prices are likely per pound unless otherwise noted; units inferred from context where not printed.",
+ "usage": {
+  "prompt_tokens": 2248,
+  "completion_tokens": 386,
+  "total_tokens": 2634,
+  "cost": 0.00027384,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00027384,
+   "upstream_inference_prompt_cost": 0.00013488,
+   "upstream_inference_completions_cost": 0.00013896
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.99,
+ "cost": 0.00027384,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_2010270509_18851009e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

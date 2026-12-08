@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.40 0.31 0.56 0.57\tL\tIOLA MARKET.\tIola\t\t\n\tCATTLE AND HOGS.\tLive hogs\t\t6 25\t\tu\t1\n\tCATTLE AND HOGS.\tDressed hogs\t\t7.00\t\tu\t1\n\tCATTLE AND HOGS.\tMilch cows\t\t20 00@30 00\t\tu\t1\n\tCATTLE AND HOGS.\tFat cattle\t\t2 00@2 50\t\tu\t1\n\tGRAIN.\tWheat, best\t\t$1 00\t\tu\t1\n\tGRAIN.\tWheat, 2nd best\t\t75c\t\tu\t1\n\tGRAIN.\tCorn\t\t20 c\t\tu\t1\n\tGRAIN.\tOats\t\t20 c\t\tu\t1\n\tPRODUCE.\tGreen Apples\t\t$1.00@1.50\t\tu\t1\n\tPRODUCE.\tBeans (Dry)\t\t1.00@1.25\t\tu\t1\n\tPRODUCE.\tBeets\t\t50 c\t\tu\t1\n\tPRODUCE.\tTurnips\t\t15 c\t\tu\t1\n\tPRODUCE.\tButter\t1st quality\t12 1/2 c\t\tu\t1\n\tPRODUCE.\tButter\t2d quality\t10 c\t\tu\t1\n\tPRODUCE.\tIrish potatoes\t\t20 c\t\tu\t1\n\tPRODUCE.\tEggs\t\t8 c\t\tu\t1\n\tPRODUCE.\tChickens, live, per dozen\t\t2 00\t\tu\t1\n\tHIDES.\tGreen\t\t4 c\t\tu\t1\n\tHIDES.\tDry flint\t\t10 c\t\tu\t1\n\tWOOD.\tHickory\t\t3 00@3 50\t\tu\t1\n\tSALT.\tOhio River\t\t2 50\t\tu\t1\n\tSALT.\tSaginaw\t\t2 65\t\tu\t1\n\tPROVISIONS AT RETAIL—FLOUR\tIola Mills, XXXX, per 100 lbs.\t\t4 00\t\tu\t1\n\tPROVISIONS AT RETAIL—FLOUR\tIola Mills, XXX\t\t3 25\t\tu\t1\n\tPROVISIONS AT RETAIL—FLOUR\tChoice Spring\t\t0.45\t\tu\t1\n\tPROVISIONS AT RETAIL—FLOUR",
+ "usage": {
+  "prompt_tokens": 2636,
+  "completion_tokens": 16000,
+  "total_tokens": 18636,
+  "cost": 0.0075954,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0075954,
+   "upstream_inference_prompt_cost": 0.0003954,
+   "upstream_inference_completions_cost": 0.0072
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 15379,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "length",
+ "seconds": 41.7,
+ "cost": 0.0075954,
+ "error": null,
+ "model": "nvidia/nemotron-3.5-super-vl",
+ "id": "ML_sn83040340_18760219e1",
+ "extra": {}
+}

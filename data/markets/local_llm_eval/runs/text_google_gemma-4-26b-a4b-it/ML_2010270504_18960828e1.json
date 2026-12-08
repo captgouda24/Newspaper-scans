@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.64 0.85 0.95 1.0\tL\tSouth Omaha Live Stock.\tSouth Omaha\t\t\n\t\tHogs\tbulk of sales\t2.75@2.80\tper cwt\tu\t1\n\t\tlambs\t-\t3.00@3.50\tper cwt\tu\t1\nR\t2\t0.40 0.55 0.55 0.65\tD\tChicago Live Stock.\tChicago\t\t\t\nR\t2\t0.65 0.75 0.85 0.95\tD\tChicago. Aug. 20. Provision and corn...\tChicago\tAug. 20\t\t\n\t\tCorn\t-\t5c\tper bu\tu\t1\n\t\tWheat\tSep t.\t56@59c\tper bu\tu\t1\n\t\tWheat\tDec\t50@59c\tper bu\tu\t1\n\t\tWheat\tNo. 2 red\t-\t60c\tper bu\tu\t1\nR\t2\t0.75 0.85 0.95 1.0\tL\tSouth OMAHA. Aug. 20.\tSouth Omaha\tAug. 20\t\t\n\t\tCATTLE\tbeef steers\t3.40@3.25\tper cwt\tu\t1\n\t\tCATTLE\twestern steers\t2.75@3.63\tper cwt\tu\t1\n\t\tCATTLE\tTexas steers\t2.10@2.95\tper cwt\tu\t1\n\t\tCATTLE\tcows and heifers\t2.00@3.00\tper cwt\tu\t1\n\t\tCATTLE\tcanners\t1.50@2.00\tper cwt\tu\t1\n\t\tCATTLE\tstockers and feeders\t2.75@3.50\tper cwt\tu\t1\n\t\tCATTLE\tcalves\t3.15@3.25\tper cwt\tu\t1\n\t\tCATTLE\tbulls, stags, etc.\t-\t-\tper cwt\tu\t0\n\t\tHOGS\theavy\t2.65@2.85\tper cwt\tu\t1\n\t\tHOGS\tmixed\t2.70@2.80\tper cwt\tu\t1\n\t\tHOGS\tlight\t2.85@2.93\tper cwt\tu\t1\n\t\tSHEEP\tnatives\t2.63@3.25\tper cwt\tu\t1\n\t\tSHEEP\tfair to choice westerns\t2.00@3.00\tper cwt\tu\t1\n\t\tSHEEP\tcommon and stock sheep\t2.00@2.65\tper cwt\tu\t1\nR\t2\t0.55 0.65 0.75 0.85\tD\tChicago. Aug. 26 HOGS Receipts...\tChicago\tAug. 26\t\t\n\t\tHOGS\tlight\t3.25@3.50\tper cwt\tu\t1\n\t\tHOGS\tmixed\t2.95@3.50\tper cwt\tu\t1\n\t\tHOGS\theavy\t2.00@2.00\tper cwt\tu\t1\nR\t2\t0.55 0.65 0.75 0.85\tD\tCATTLE Receipts.\tChicago\tAug. 26\t\t\n\t\tCATTLE\tbeeves\t3.10@3.45\tper cwt\tu\t1\n\t\tCATTLE\tcows and heifers\t2.00@3.90\tper cwt\tu\t1\n\t\tCATTLE\tTexas steers\t2.40@3.25\tper cwt\tu\t1\n\t\tCATTLE\twesterns\t2.70@3.85\tper cwt\tu\t1\nN\tThe OCR text contains several overlapping or fragmented market reports for South Omaha and Chicago. Some prices are partially illegible or contain OCR errors (e.g., '$L602.7St').",
+ "usage": {
+  "prompt_tokens": 2380,
+  "completion_tokens": 961,
+  "total_tokens": 3341,
+  "cost": 0.00047367,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00047367,
+   "upstream_inference_prompt_cost": 0.0002142,
+   "upstream_inference_completions_cost": 0.00025947
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 7.64,
+ "cost": 0.00047367,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_2010270504_18960828e1",
+ "extra": {},
+ "input": "ocr_text"
+}

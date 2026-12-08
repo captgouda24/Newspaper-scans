@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5 6 7 8\nR\t1 2\t0.06 0.61 0.45 0.86\tD\tChicago Market\tChicago\tOct. 15\t\t\nR\t1 2\t0.06 0.75 0.45 0.86\tD\tSt. Louis Grain\tSt. Louis\tOct. 15\t\t\nR\t3\t0.05 0.22 0.58 0.48\tD\tKansas City Grain\tKansas City\tOct. 15\t\t\nR\t3\t0.05 0.48 0.58 0.78\tD\tCotton Market\tNew Orleans\tOct. 15\t\t\nR\t6\t0.0 0.16 0.57 0.48\tD\tBig Receipts—Lower Hogs\tChicago\tOct. 15\t\t\nR\t1 7\t0.43 0.60 0.57 0.76\tL\tWichita Markets\tWichita\tOct. 15\t\t\n\tHogs\tHogs\t\t4 50\tper head\tu\t1\n\tHogs\tHogs\t\t4 35\tper head\tu\t1\n\tHogs\tHogs\t\t4 45\tper head\tu\t1\n\tHogs\tHogs\t\t4 50\tper head\tu\t1\n\tHogs\tHogs\t\t4 65\tper head\tu\t1\n\tHogs\tHogs\t\t4 60\tper head\tu\t1\n\tHogs\tHogs\t\t4 50\tper head\tu\t1\n\tHogs\tHogs\t\t4 50\tper head\tu\t1\n\tHogs\tHogs\t\t4 60\tper head\tu\t1\n\tHogs\tHogs\t\t4 05\tper head\tu\t1\n\tHogs\tHogs\t\t4 65\tper head\tu\t1\n\tCattle\tcows & heifers\t\t$2 05\tper head\tu\t1\n\tCattle\tstockers\t\t2 75\tper head\tu\t1\n\tCattle\tstockers\t\t2 75\tper head\tu\t1\n\tCattle\tcow\t\t1 70\tper head\tu\t1\n\tCattle\tstock str\t\t2 60\tper head\tu\t1\n\tCattle\tcow\t\t1 85\tper head\tu\t1\n\tCattle\theifers\t\t2 75\tper head\tu\t1\n\tCattle\tcows & heifers\t\t$2 05\tper head\tu\t1\n\tCattle\tstockers\t\t600\tper head\tu\t1\n\tCattle\tcow\t\t1130\tper head\tu\t1\n\tCattle\tbull\t\t1420\tper head\tu\t1\n\tCattle\tstock str\t\t575\tper head\tu\t1\n\tCattle\tfeeder\t\t1335\tper head\tu\t1\n\tCattle\theifers\t\t910\tper head\tu\t1\nR\t4 8\t0.447 0.752 0.55 0.956\tL\tCampbell Produce Co.\tWichita\tOct. 15\t\tCampbell Produce Co. buying list; heading not printed\n\tPoultry\tTurkeys\tover 8 lbs\t5 to 5½\tper pound\tb\t1\n\tPoultry\tHens\t\t4 to 4½\tper pound\tb\t1\n\tPoultry\tChickens, roosters\t\t2\tper pound\tb\t1\n\tPoultry\tSpring chickens\t\t4 to 4½\tper pound\tb\t1\n\tPoultry\tDucks\t\t4 to 4½\tper pound\tb\t1\n\tPoultry\tEggs\twithout cases\t13\tper dozen\tb\t1\n\tPoultry\tButter\tfresh\t10 to 12\tper pound\tb\t1\nN\tGrain Quotations by Hodges & Seymour (images 4, 8) is an unsigned dealer ad with no prices printed; skipped.",
+ "usage": {
+  "prompt_tokens": 8678,
+  "completion_tokens": 918,
+  "total_tokens": 9596,
+  "cost": 0.00085116,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00085116,
+   "upstream_inference_prompt_cost": 0.00052068,
+   "upstream_inference_completions_cost": 0.00033048
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 9.7,
+ "cost": 0.00085116,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82014635_18941016e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

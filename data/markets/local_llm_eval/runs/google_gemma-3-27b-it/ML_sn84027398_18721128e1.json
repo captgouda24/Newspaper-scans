@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.475 0.694 0.686 0.93\tL\tTHE MARKETS.\tDavison\tNovember 27, 1872\t\t\n\t\tWheat\tNo.2 spring\t1 07 @ 1 09\tper bu\tu\t1\n\t\tWheat\tNo. 3\t60 @ 64\tper bu\tu\t1\n\t\tCorn\t60 @ 64\tper bu\tu\t1\n\t\tOats\t26 @ 28\tper bu\tu\t1\n\t\tRye\t62 @ 64\tper bu\tu\t1\n\t\tBarley\t60 @ 62\tper bu\tu\t1\n\t\tLive Hogs\t3 85 @ 4 00\tper cwt\tu\t1\nR\t2\t0.48 0.885 0.61 0.982\tL\tSTANWOOD, Nov. 27, 1872\t\t\n\t\tSpring wheat\tNo. 1\t$1,15\tper bu\tu\t1\n\t\tSpring wheat\tdo 2\t95\tper bu\tu\t1\n\t\tSpring wheat\tdo 3\t85@90\tper bu\tu\t1\n\t\tCorn in the ear\t18\tcts\tu\t1\n\t\tShelled corn\t20\tdo\tu\t1\n\t\tOats, No. 2\t16\tdo\tu\t1\n\t\tRejected Oats\t12\tdo\tu\t1\n\t\tRye\t40\tdo\tu\t1\n\t\tBarley, No. 2\t45\tdo\tu\t1\n\t\tdo do 3\t30\tdo\tu\t1\n\t\tPotatoes\t25 @ 28\tdo\tu\t1\n\t\tTimothy\t$8,50@4,0\tdo\tu\t1\nN\tImage 1 has a mention of \"Meat Markets\" but no prices.",
+ "usage": {
+  "prompt_tokens": 1788,
+  "completion_tokens": 465,
+  "total_tokens": 2253,
+  "cost": 0.00032157,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00032157,
+   "upstream_inference_prompt_cost": 0.00011232,
+   "upstream_inference_completions_cost": 0.00020925
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 9.23,
+ "cost": 0.00032157,
+ "error": null,
+ "model": "google/gemma-3-27b-it",
+ "id": "ML_sn84027398_18721128e1",
+ "extra": {}
+}

@@ -113,37 +113,39 @@ def zoom_lines(lines, box):
         if best:
             best["t"] += "  " + s["t"]; best["x1"] = max(best["x1"], s["x1"]); best["words"] += s["words"]
         else:
-            rows.append(dict(s, yc=yc, h=s["y1"] - s["y0"], words=list(s["words"])))
+            rows.append(dict(s, yc=yc, h=s["y1"] - s["y0"], fx1=s["x1"], words=list(s["words"])))
     if not rows:
         return [], []
-    # 2. columns: union of x-intervals of the narrower rows
-    zw = max(1e-6, X1 - X0)
-    narrow = [r for r in rows if r["x1"] - r["x0"] < 0.6 * zw]
+    # 2. columns: union of the x-intervals of the rows' first fragments (a joined fragment can be a mis-join across
+    #    the gutter, so it does not define columns); rows spanning more than one printed column do not take part
+    for r in rows:
+        r["cx0"], r["cx1"] = r["x0"], r["fx1"]
+    thr = max(1.4 * statistics.median(r["cx1"] - r["cx0"] for r in rows), 0.6 * (X1 - X0))
+    narrow = [r for r in rows if r["cx1"] - r["cx0"] < thr]
     cols = []
-    for r in sorted(narrow, key=lambda r: r["x0"]):
+    for r in sorted(narrow, key=lambda r: r["cx0"]):
         for c in cols:
-            ov = min(c[1], r["x1"]) - max(c[0], r["x0"])
-            if ov > 0.25 * min(c[1] - c[0], r["x1"] - r["x0"]):
-                c[0] = min(c[0], r["x0"]); c[1] = max(c[1], r["x1"]); break
+            ov = min(c[1], r["cx1"]) - max(c[0], r["cx0"])
+            if ov > 0.25 * min(c[1] - c[0], r["cx1"] - r["cx0"]):
+                c[0] = min(c[0], r["cx0"]); c[1] = max(c[1], r["cx1"]); break
         else:
-            cols.append([r["x0"], r["x1"]])
+            cols.append([r["cx0"], r["cx1"]])
     cols.sort()
 
     def col_of(r):
-        if r["x1"] - r["x0"] >= 0.6 * zw or len(cols) <= 1:
-            return -1 if len(cols) > 1 and r["x1"] - r["x0"] >= 0.6 * zw else 0
-        ov = [min(c[1], r["x1"]) - max(c[0], r["x0"]) for c in cols]
+        if len(cols) <= 1:
+            return 0
+        if r["cx1"] - r["cx0"] >= thr:
+            return -1
+        ov = [min(c[1], r["cx1"]) - max(c[0], r["cx0"]) for c in cols]
         return max(range(len(cols)), key=lambda i: ov[i])
 
-    # wide rows (headlines across columns) are read in y order before the columns they sit above
-    order = sorted(rows, key=lambda r: (col_of(r), r["y0"]) if col_of(r) >= 0 else (-1, r["y0"]))
+    order = sorted(rows, key=lambda r: r["y0"])
     if len(cols) > 1:
+        # wide rows (headlines across columns) above all columns come first, the rest column by column, top to
+        # bottom; wide rows lower down go at the end
         wide = [r for r in rows if col_of(r) < 0]
         rest = [r for r in rows if col_of(r) >= 0]
-        order = []
-        for i, w in enumerate(sorted(wide, key=lambda r: r["y0"])):
-            pass
-        # simple: wide rows above everything else first, the rest by column; wide rows below the top go at the end
         top = min((r["y0"] for r in rest), default=1)
         order = sorted([w for w in wide if w["y0"] <= top], key=lambda r: r["y0"]) + \
             sorted(rest, key=lambda r: (col_of(r), r["y0"])) + sorted([w for w in wide if w["y0"] > top], key=lambda r: r["y0"])

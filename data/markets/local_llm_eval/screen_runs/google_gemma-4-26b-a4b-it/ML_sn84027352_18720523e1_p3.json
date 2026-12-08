@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "{\"market_report\": \"none\", \"local_quarters\": [], \"confidence\": \"high\"}",
+ "usage": {
+  "prompt_tokens": 1769,
+  "completion_tokens": 21,
+  "total_tokens": 1790,
+  "cost": 0.000140148,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000140148,
+   "upstream_inference_prompt_cost": 0.0001353285,
+   "upstream_inference_completions_cost": 4.8195e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 2.6,
+ "cost": 0.000140148,
+ "error": null,
+ "verdict": {
+  "market_report": "none",
+  "local_quarters": [],
+  "confidence": "high"
+ },
+ "reasoning_tokens": 0,
+ "model": "google/gemma-4-26b-a4b-it",
+ "issue": "ML_sn84027352_18720523e1",
+ "page_seq": 3,
+ "page_id": "sn84027352_18720523_e1_s03",
+ "images": 5,
+ "extra": {}
+}

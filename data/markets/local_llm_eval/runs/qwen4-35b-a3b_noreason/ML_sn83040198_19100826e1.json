@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.06 0.26 0.54 0.71\tL\tLocal Market Report.\t\t\tCorrected every Thursday morning.\n\t\tNo. 2 Wheat\t\t90\tbu\tu\t1\n\t\tCorn\t\t\t60\tbu\tu\t1\n\t\t1st grade flour\t\t2 70\tcwt\tu\t1\n\t\t2nd grade flour\t\t2 60\tcwt\tu\t1\n\t\tCorn meal\t\t1 70\tcwt\tu\t1\n\t\tCorn chop\t\t1 40\tcwt\tu\t1\n\t\tBran\t\t1 00\tcwt\tu\t1\n\t\tShorts\t\t1 10\tcwt\tu\t1\n\t\tLard\t\t15\tpound\tu\t1\n\t\tButter\t\t20\tpound\tu\t1\n\t\tEggs\t\t14\tdozen\tu\t1\n\t\tHens\t\t08\tpound\tu\t1\n\t\tRoosters\t\t15\teach\tu\t1\n\t\tHides\t\t6\tpound\tu\t1\n\t\tCattle\tbutchered\t3¾c\t\tlb\tu\t1\n\t\tHogs\t\t8¼c\t\tlb\tu\t1\n\t\tSpring Chickens\t\t10c\t\tu\t1",
+ "usage": {
+  "prompt_tokens": 2004,
+  "completion_tokens": 298,
+  "total_tokens": 2302,
+  "cost": 0.00022752,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00022752,
+   "upstream_inference_prompt_cost": 0.00012024,
+   "upstream_inference_completions_cost": 0.00010728
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 3.68,
+ "cost": 0.00022752,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83040198_19100826e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

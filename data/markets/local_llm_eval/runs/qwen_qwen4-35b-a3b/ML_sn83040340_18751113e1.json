@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.42 0.11 0.56 0.23\tL\tIOLA MARKET.\tIola\t\t\t\n\tCATTLE AND HOGS.\tLive hogs\t\t6.50\t\tu\t1\n\tCATTLE AND HOGS.\tDressed hogs\t\t8.00\t\tu\t1\n\tCATTLE AND HOGS.\tMilch cows\t\t20 00@30 00\t\tu\t1\n\tCATTLE AND HOGS.\tFat cattle\t\t2 00@2 50\t\tu\t1\n\tGRAIN.\tWheat, best\t\t$1 20\t\tu\t1\n\tGRAIN.\tWheat, 2nd best\t\t1 00\t\tu\t1\n\tGRAIN.\tCorn\t\t20 c\t\tu\t1\n\tGRAIN.\tOats\t\t20 c\t\tu\t1\n\tPRODUCE.\tGreen Apples\t\t$1.00@150\t\tu\t1\n\tPRODUCE.\tBeans (Dry)\t\t1.50@2.00\t\tu\t1\n\tPRODUCE.\tBeets\t\t50 c\t\tu\t1\n\tPRODUCE.\tTurnips\t\t15 c\t\tu\t1\n\tPRODUCE.\tButter, 1st quality\t\t15c\t\tu\t1\n\tPRODUCE.\tButter, 2d quality\t\t12½ c\t\tu\t1\n\tPRODUCE.\tIrish potatoes\t\t20 c\t\tu\t1\n\tPRODUCE.\tEggs\t\t12½ c\t\tu\t1\n\tPRODUCE.\tChickens, live\t\t2 00\tper dozen\tu\t1\n\tHIDES.\tGreen\t\t4 c\t\tu\t1\n\tHIDES.\tDry flint\t\t10 c\t\tu\t1\n\tWOOD.\tHickory\t\t3 00@3 50\t\tu\t1\nN\tImage 2 is advertisements only (wholesale salt, New Meat Market, cash paid for hides, merchant tailor). The Iola Market report (images 1 and 3) also lists SALT, PROVISIONS AT RETAIL, COFFEE, TEA, SUGAR, MOLASSES and MISCELLANEOUS prices (retail grocery items), which were not transcribed.",
+ "usage": {
+  "prompt_tokens": 3269,
+  "completion_tokens": 9509,
+  "total_tokens": 12778,
+  "cost": 0.00361938,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00361938,
+   "upstream_inference_prompt_cost": 0.00019614,
+   "upstream_inference_completions_cost": 0.00342324
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8979,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 79.19,
+ "cost": 0.00361938,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83040340_18751113e1",
+ "extra": {}
+}

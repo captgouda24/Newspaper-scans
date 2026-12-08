@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.10 0.40 0.92 0.63\tD\tTHE MARKETS.\tNew York\tOctober 9, 1880\t\t\nR\t1\t0.10 0.63 0.92 0.71\tD\tTHE MARKETS.\tSt. Louis\t\t\nR\t2\t0.10 0.71 0.92 0.81\tD\tTHE MARKETS.\tSt. Louis\t\t\nR\t3\t0.10 0.81 0.92 0.86\tD\tTHE MARKETS.\tChicago\t\t\nR\t4\t0.10 0.86 0.92 0.90\tD\tTHE MARKETS.\tKansas City\t\t\nR\t4\t0.10 0.90 0.92 0.98\tD\tTHE MARKETS.\tNew Orleans\t\t0.90 0.98 0.92 0.98\tAll market reports in this issue are for distant cities (New York, St. Louis, Chicago, Kansas City, New Orleans). No local market reports found.",
+ "usage": {
+  "prompt_tokens": 4314,
+  "completion_tokens": 275,
+  "total_tokens": 4589,
+  "cost": 0.00035784,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00035784,
+   "upstream_inference_prompt_cost": 0.00025884,
+   "upstream_inference_completions_cost": 9.9e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.65,
+ "cost": 0.00035784,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83040340_18801015e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

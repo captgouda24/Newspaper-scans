@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1 2\t0.581 0.346 0.727 0.752\tL\tWICHITA MARKETS.\tWichita\tJune 6, 1884\t\t\n\t\tLive Stock\tShipping steers\t\t$5.00@$5.50\tper head\tu\t1\n\t\tLive Stock\tButchers' steers\t\t$3.25@$3.75\tper head\tu\t1\n\t\tLive Stock\tFat cows and heifers\t\t$3.25@$4.00\tper head\tu\t1\n\t\tLive Stock\tFat shipping hogs, best\t\t$4.00@$4.40\tper head\tu\t1\n\t\tLive Stock\tStock and feeding hogs\t\t$4.00@$4.40\tper head\tu\t1\n\t\tLive Stock\tSheep\t\t$3.00@$3.50\tper head\tu\t1\n\t\tProduce\tPotatoes\t\t80\tper bu\tu\t1\n\t\tProduce\tPotatoes\tnew, per peck\t\t1.00\tper peck\tu\t1\n\t\tProduce\tEggs\t\t12½@18\tdoz\tu\t1\n\t\tProduce\tButter\t12@18\t18@20\tlb\tu\t1\n\t\tProduce\tCheese\t\t17\tlb\tu\t1\n\t\tProduce\tChickens\tper lb\t6\teach\tu\t1\n\t\tProduce\tChickens\tper dozen\t3.50\teach\tu\t1\n\t\tProduce\tS. C. Hams\t\t15½\tlb\tu\t1\n\t\tProduce\tS. C. Bk. Bacon\t\t12\tlb\tu\t1\n\t\tProduce\tBacon sides\t\t10½\tlb\tu\t1\n\t\tProduce\tD. S. Sides\t\t9½\tlb\tu\t1\n\t\tProduce\tShoulders\t\t8\tlb\tu\t1\n\t\tProduce\tLard\t\t9½\tlb\tu\t1\n\t\tProduce\tCorn meal\t\t1.00\tsack\tu\t1\n\t\tProduce\tFlour\thigh patent\t2.65@$2.90\tbarrel\tu\t1\n\t\tProduce\tFlour\tXXXX\t2.45@$2.65\tbarrel\tu\t1\n\t\tProduce\tFlour\tXXX\t2.00\tbarrel\tu\t1\n\t\tProduce\tChop feed\t\t80@1.00\tsack\tu\t1\n\t\tProduce\tBran\t\t86\tsack\tu\t1\n\t\tProduce\tShorts\t\t90\tsack\tu\t1\n\t\tGrain\tMilling wheat\t\t90@93\tbu\tu\t1\n\t\tGrain\tShipping wheat\t\t50@75\tbu\tu\t1\n\t\tGrain\tCorn\t\t31@32\tbu\tu\t1\n\t\tGrain\tOats\t\t28@30\tbu\tu\t1\n\t\tGrain\tCorn, pure white\t\t35@40\tbu\tu\t1\nR\t1 2\t0.581 0.55 0.727 0.643\tD\tNew York Money Market.\tNew York\tJune 6, 1884\t\t\nR\t1 2 4 5\t0.581 0.643 0.727 0.752\tD\tKansas City Live Stock.\tKansas City\tJune 6, 1884\t\t\nR\t2 3\t0.585 0.712 0.72 0.817\tD\tSt. Louis Grain and Produce.\tSt. Louis\tJune 6, 1884\t\t\nR\t3 4 5\t0.585 0.777 0.72 0.897\tD\tChicago Grain and Produce.\tChicago\tJune 6, 1884\t\t\nR\t4 5\t0.585 0.857 0.72 0.967\tD\tChicago Live Stock.\tChicago\tJune 6, 1884",
+ "usage": {
+  "prompt_tokens": 4749,
+  "completion_tokens": 991,
+  "total_tokens": 5740,
+  "cost": 0.0006417,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006417,
+   "upstream_inference_prompt_cost": 0.00028494,
+   "upstream_inference_completions_cost": 0.00035676
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 6.57,
+ "cost": 0.0006417,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83045705_18840607e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

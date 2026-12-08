@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t2 2\nN\tNo market reports found. Only advertisements and an auction notice.",
+ "usage": {
+  "prompt_tokens": 3088,
+  "completion_tokens": 6062,
+  "total_tokens": 9150,
+  "cost": 0.0057646,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0057646,
+   "upstream_inference_prompt_cost": 0.0003088,
+   "upstream_inference_completions_cost": 0.0054558
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6039,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 14.99,
+ "cost": 0.0057646,
+ "error": null,
+ "model": "qwen/qwen3.6-35b-a3b",
+ "id": "ML_sn82016419_18750611e1",
+ "extra": {}
+}

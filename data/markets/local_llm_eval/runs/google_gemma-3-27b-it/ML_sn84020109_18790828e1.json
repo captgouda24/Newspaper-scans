@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 3\nR\t2\t0.063 0.816 0.212 1.0\tD\tCHICAGO MARKET REPORTS\tChicago\tAugust 26th\t\t\nR\t3\t0.783 0.569 0.957 0.923\tL\tTHE BROWNVILLE MARKETS.\tBrownville\tAugust 28, 1879\t\t\n\t\tHogs\t 50@52 75\n\t\tSteers, fair to choice\t 50@52 75\n\t\tCows, fat\t 2 00@2 50\n\t\tWheat, choice fall\t 70@ 70\n\t\tWheat, spring\t 65@ 70\n\t\tRye\t 29@ 30\n\t\tBarley\t @ 60\n\t\tCorn-in the ear\t @ 21\n\t\tCorn-shelled\t @ 22\n\t\tCorn Meal, $ 100\t 80@1 00\n\t\tButter\t 10@12½\n\t\tEggs\t 7@9\n\t\tLard\t 7@9\n\t\tPotatoes\t 1 00@1 25\n\t\tOnions\t 1 00@1 50\n\t\tChickens, old, per dozen\t 2 00@2 50\n\t\tChickens, spring\t 1 50@1 75\n\t\tTurkeys, dressed, p lb\t 7@8\n\t\tWood, $ cord\t 2 50@3 00\n\t\tHay, $ ton\t 5 00@5 00\n\t\tFlour, S. T. Davis\t 3 50\n\t\tGlen Rock fall wheat\t 70\n\t\tGlen Rock spring wheat\t 65\n\t\tNemaha Valley spring\t 62\n\t\tApples, dried\t 1 25@1 50\n\t\tApples, green\t 50@75\n\t\tFlax seed, bush\t 1 00\n\t\tTimothy Hay, $ ton\t 12 00\n\t\tPrairie Hay, $ ton\t 8 00\n\t\tBran, $ ton\t 14 00\n\t\tCorn Cob Meal, $ ton\t 6 00\n\t\tGround Feed, $ ton\t 10 00\n\t\tBarley, $ bush\t 30\n\t\tRye, $ bush\t 28\n\t\tOats, $ bush\t 25\nN\tImage 1 contains a distant report for Chicago. Images 2 and 3 contain local market reports for Brownville.",
+ "usage": {
+  "prompt_tokens": 1793,
+  "completion_tokens": 598,
+  "total_tokens": 2391,
+  "cost": 0.00031262,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00031262,
+   "upstream_inference_prompt_cost": 0.00013322,
+   "upstream_inference_completions_cost": 0.0001794
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Nebius",
+ "finish": "stop",
+ "seconds": 10.18,
+ "cost": 0.00031262,
+ "error": null,
+ "model": "google/gemma-3-27b-it",
+ "id": "ML_sn84020109_18790828e1",
+ "extra": {}
+}

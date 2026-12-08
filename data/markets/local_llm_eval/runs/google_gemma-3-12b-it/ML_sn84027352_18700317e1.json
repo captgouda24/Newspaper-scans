@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.305 0.523 0.533 0.745\tL\tFarmers and Mechanics cottonades\tOttumwa\tMarch 16 1870\t\t\n\t3\t0.31 0.468 0.44 0.539\tL\tOttumwa Live Stock Market\tOttumwa\tMarch 15 1870\t\t\n\t3\t0.31 0.503 0.44 0.795\tL\tFarmers and Mechanics cottonades\tOttumwa\tMarch 16 1870\t\t\nN\tImage 2 and 3 contain the same text.",
+ "usage": {
+  "prompt_tokens": 1787,
+  "completion_tokens": 166,
+  "total_tokens": 1953,
+  "cost": 0.00011425,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00011425,
+   "upstream_inference_prompt_cost": 8.935e-05,
+   "upstream_inference_completions_cost": 2.49e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 4.08,
+ "cost": 0.00011425,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn84027352_18700317e1",
+ "extra": {}
+}

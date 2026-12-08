@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 2 4 5 6\n\nR\t2\t0.393 0.032 0.538 0.275\tD\tBaltimore Market.\tBaltimore\tJune 27\t\t\nR\t2\t0.393 0.15 0.538 0.275\tD\tColumbus Market.\tColumbus\tJune 27\t\t\nR\t2\t0.393 0.22 0.538 0.275\tD\tCincinnati Market.\tCincinnati\tJune 27\t\t\nR\t4\t0.29 0.532 0.43 0.742\tL\tLancaster Retail Market.\tLancaster\tCorrected weekly by Butler, Bro. & Co.\t\t\n\t\tFamily Flour\t\t6.00@\tper bbl\tb\t1\n\t\tExtra Flour\t\t5.50@\tper bbl\tb\t1\n\t\tWheat\t\t1.10\tper bu\tb\t1\n\t\tOats\t\t45@\tper bushel\tb\t1\n\t\tCorn\t\t75@80c\tper bu\tb\t1\n\t\tMeal\t\t1.00\tper bu\tb\t1\n\t\tButter\t\t15@18c\tper lb\tb\t1\n\t\tLard\t\t18c\tper lb\tb\t1\n\t\tEggs\t\t15c\tper doz\tb\t1\n\t\tHay\t\t8@10\tper ton\tb\t1\n\t\tCoffee\t\t22@25c\tper lb\tb\t1\n\t\tTobacco\t\t80@1.00\tper lb\tb\t1\n\t\tGreen Apples\t\t75\tper bu\tb\t1\n\t\tOnions\t\t75\tper bu\tb\t1\n\t\tTea\t\t1.40 1.80\tper lb\tb\t1\n\t\tSugar Brown\t\t10 14c\tper lb\tb\t1\n\t\tHam\t\t18 22c\tper lb\tb\t1\n\t\tSide Pork\t\t15\tper lb\tb\t1\n\t\tChickens, dressed\t\t10 12½\tper\t1\n\t\tFeathers\t\t60 75\tper\t1\n\t\tWool\t\t35@40c\tper lb\tb\t1\nR\t5\t0.29 0.7 0.43 0.892\tD\tNew York Cattle Market.\tNew York\tJune 27\t\t\nR\t6\t0.29 0.852 0.43 0.975\tD\tNew York Market.\tNew York\tJune 27\t\t\n\nN\tImage 1 and 3 are not market reports. Image 1 contains an article, and Image 3 is an advertisement.",
+ "usage": {
+  "prompt_tokens": 7094,
+  "completion_tokens": 678,
+  "total_tokens": 7772,
+  "cost": 0.0014392,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0014392,
+   "upstream_inference_prompt_cost": 0.0013036,
+   "upstream_inference_completions_cost": 0.0001356
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 12.59,
+ "cost": 0.0014392,
+ "error": null,
+ "model": "mistralai/ministral-14b-2512",
+ "id": "ML_sn84024207_18700630e1",
+ "extra": {}
+}

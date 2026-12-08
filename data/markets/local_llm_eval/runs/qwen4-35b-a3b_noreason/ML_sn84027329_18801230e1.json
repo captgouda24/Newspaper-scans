@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.16 0.07 0.84 0.24\tL\tOSKALOOSA MARKET.\tOskaloosa\tWednesday, Dec. 29, 1880.\tCorrected weekly by Jamee McCulloch, proprietor Rock Island Elevator, Oskaloosa, Iowa.\t\n\t\tGrain\tWheat\tmilling\t75\tper bu\tu\t1\n\t\tGrain\tWheat\tshipping\t70@80\tper bu\tu\t1\n\t\tGrain\tOats\tWhite\t25\tper bu\tu\t1\n\t\tGrain\tCorn\t\t25\tper bu\tu\t1\n\t\tGrain\tRye\t\t50\tper bu\tu\t1\n\t\tGrain\tBarley\t\t75\tper bu\tu\t1\n\t\tGrain\tTimothy Seed\t\t1 65\tper bu\tu\t1\n\t\tGrain\tClover Seed\t\t8 50\tper bu\tu\t1\n\t\tProduce Vegetables and Fruit\tEggs\t\t18@20\tper doz\tu\t1\n\t\tProduce Vegetables and Fruit\tButter\t\t18@20\tper lb\tu\t1\n\t\tProduce Vegetables and Fruit\tCheese\t\t12@16\tper lb\tu\t1\n\t\tProduce Vegetables and Fruit\tPotatoes\t\t30@40\tper bu\tu\t1\n\t\tProduce Vegetables and Fruit\tOnions\t\t60@1 25\tper bu\tu\t1\n\t\tProduce Vegetables and Fruit\tApples\t\t30@50\tper bu\tu\t1\n\t\tFlour, Feed, etc.\tFlour\tBest Kansas brands\t2 50@2 50\tper lb\tu\t1\n\t\tFlour, Feed, etc.\tFlour\tMahaska co. new wheat\t2 00@2 80\tper lb\tu\t1\n\t\tFlour, Feed, etc.\tGraham Flour\t\t2 00\tper lb\tu\t1\n\t\tFlour, Feed, etc.\tCorn Meal\t\t70@80\tper bu\tu\t1\n\t\tFlour, Feed, etc.\tChopped Feed\t\t75@85\tper bu\tu\t1\nR\t2\t0.18 0.38 0.82 0.47\tL\tLIVE STOCK.\tOskaloosa\tCorrected weekly by Johnson & Hawkins.\t\tOskaloosa Live Stock Market.\n\t\tLive Stock\tCattle\tSteers\t3 20@4 00\tper head\tu\t1\n\t\tLive Stock\tCattle\tCows\t2 00@2 75\tper head\tu\t1\n\t\tLive Stock\tHogs\t\t3 50@4 00\tper head\tu\t1\nR\t2\t0.18 0.48 0.82 0.61\tD\tChicago Markets.\tChicago\tWednesday, December 29th 1880.\t\t\nN\tFlour prices in the \"Flour, Feed, etc.\" section appear to be per barrel (printed as \"per lb\" or similar abbreviation that is unclear); transcribed as printed.\nN\t\"Jamee McCulloch\" in the source text appears to be a typo for \"James McCulloch\" in the original newspaper; transcribed exactly as printed.",
+ "usage": {
+  "prompt_tokens": 1769,
+  "completion_tokens": 779,
+  "total_tokens": 2548,
+  "cost": 0.00030446,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00030446,
+   "upstream_inference_prompt_cost": 7.076e-05,
+   "upstream_inference_completions_cost": 0.0002337
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 3.67,
+ "cost": 0.00030446,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027329_18801230e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

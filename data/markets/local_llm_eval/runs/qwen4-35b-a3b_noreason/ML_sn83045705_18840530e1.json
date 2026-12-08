@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.14 0.22 0.95 0.56\tL\tWICHITA MARKETS.\tWichita\t\t\t\n\t\tLive Stock\tShipping steers\t\t$3 00@$3 50\tper head\tu\t1\n\t\tLive Stock\tButchers' steers\t\t$3 25@$4 00\tper head\tu\t1\n\t\tLive Stock\tFat cows and heifers\t\t$3 25@$4 00\tper head\tu\t1\n\t\tLive Stock\tFat shipping hogs, best\t\t$4 00@$4 55\tper head\tu\t1\n\t\tLive Stock\tStock and feed-kg hogs\t\t$4 00@$4 40\tper head\tu\t1\n\t\tLive Stock\tSheep\t\t$3 00@$3 50\tper head\tu\t1\n\t\tProduce\tPotatoes\t\t80\tper bu\tu\t1\n\t\tProduce\tPotatoes, new\t\t75\tper peck\tu\t1\n\t\tProduce\tEggs\t12½\t15\tper lb\tu\t1\n\t\tProduce\tButter\t13@15\t18@20\tper lb\tu\t1\n\t\tProduce\tCheese\t17\t20\tper lb\tu\t1\n\t\tProduce\tLard\t10\t15\tper lb\tu\t1\n\t\tProduce\tChickens\t\t8\tper lb\tu\t1\n\t\tProduce\tChickens\t\t35\teach\tu\t1\n\t\tProduce\tBacon\t10\t15\tper lb\tu\t1\n\t\tProduce\tShoulders\t8\t10\tper lb\tu\t1\n\t\tProduce\tHams\t14\t16\tper lb\tu\t1\n\t\tProduce\tCorn meal\t1 00\t1 20\tper lb\tu\t1\n\t\tProduce\tFlour, high patent\t\t3 50\tper ?\tu\t1\n\t\tProduce\tFlour, patent\t2 65@2 90\tper ?\tu\t1\n\t\tProduce\tFlour, XXXX\t2 45@2 65\tper ?\tu\t1\n\t\tProduce\tFlour XXX\t2 00\tper ?\tu\t1\n\t\tProduce\tChop feed\t\t80\tper ?\tu\t1\n\t\tProduce\tBran\t\t80\tper ?\tu\t1\n\t\tProduce\tShorts\t\t80\tper ?\tu\t1\n\t\tGrain\tMilling wheat\t\t90@95\tper bu\tu\t1\n\t\tGrain\tShipping wheat\t\t50@75\tper bu\tu\t1\n\t\tGrain\tCorn\t\t31@32\tper bu\tu\t1\n\t\tGrain\tOats\t\t28@30\tper bu\tu\t1\n\t\tGrain\tCorn, pure white\t\t35@40\tper bu\tu\t1\nR\t1\t0.14 0.56 0.95 0.62\tD\tNew York Money Market\tNew York\tMay 29, 1884\t\t\nR\t1\t0.14 0.62 0.95 0.82\tD\tKansas City Live Stock\tKansas City\tMay 29, 1884\t\t\nR\t2\t0.10 0.415 0.95 0.58\tD\tSt. Louis Grain and Produce\tSt. Louis\tMay 29, 1884\t\t\nR\t3\t0.10 0.54 0.95 0.62\tD\tSt. Louis Live Stock\tSt. Louis\tMay 29, 1884\t\t\nR\t3\t0.10 0.58 0.95 0.82\tD\tChicago Grain and Produce\tChicago\tMay 29, 1884\t\t\nR\t5\t0.10 0.78 0.95 0.88\tD\tChicago Live Stock\tChicago\tMay 29, 1884",
+ "usage": {
+  "prompt_tokens": 4780,
+  "completion_tokens": 982,
+  "total_tokens": 5762,
+  "cost": 0.00064032,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00064032,
+   "upstream_inference_prompt_cost": 0.0002868,
+   "upstream_inference_completions_cost": 0.00035352
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 6.28,
+ "cost": 0.00064032,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83045705_18840530e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

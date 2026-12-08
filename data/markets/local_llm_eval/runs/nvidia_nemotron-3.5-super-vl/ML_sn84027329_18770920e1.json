@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t1\t0.14 0.687 0.274 0.985\tL\tPRODUCE DEALERS. CASH FOR Grain, Seeds, Live Stock, Hides AND WOOL.\tOskaloosa, Iowa\t\tE. E. Tucker, New Sharon, Searsboro, Beacon and Oskaloosa.\t\n\t\tGrain\t\t\tper bu\tu\t0\n\t\tSeeds\t\t\tper bu\tu\t0\n\t\tLive Stock\t\t\tper head\tu\t0\n\t\tHides\t\t\tper lb\tu\t0\n\t\tWOOL\t\t\tper lb\tu\t0\nR\t3\t0.054 0.683 0.174 0.892\tL\tAT THE LOWEST CASH PRICE Country Produce taken in exchange for goods at CASH PRICE.\tOskaloosa\t\tChilds & Johnson\t\n\t\tCountry Produce\t\t\tper item\tu\t0\nN\tImage 1 is a dealer's buying list for local produce; no prices are printed, only commodity categories. Image 3 is a local exchange advertisement with no printed prices.",
+ "usage": {
+  "prompt_tokens": 2749,
+  "completion_tokens": 272,
+  "total_tokens": 3021,
+  "cost": 0.0006858,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006858,
+   "upstream_inference_prompt_cost": 0.0005498,
+   "upstream_inference_completions_cost": 0.000136
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "BaseTen",
+ "finish": "stop",
+ "seconds": 1.19,
+ "cost": 0.0006858,
+ "error": null,
+ "model": "nvidia/nemotron-3.5-super-vl",
+ "id": "ML_sn84027329_18770920e1",
+ "extra": {}
+}

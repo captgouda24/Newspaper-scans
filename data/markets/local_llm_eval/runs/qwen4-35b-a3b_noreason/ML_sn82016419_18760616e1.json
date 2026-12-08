@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.03 0.58 0.17 0.62\tL\t(local market prices)\tEmporia, Kansas\tto-day\t\t\n\t\tCorn\t\t20 to 28cts\t\tunspecified\t1\n\t\tWheat\t\t50 to 90\t\tunspecified\t1\n\t\tOats\t\t15cts\t\tunspecified\t1\n\t\tButter\t\t10 to 12½\t\tunspecified\t1\n\t\tEggs\t\tsame\t\tunspecified\t1\n\t\tNew potatoes\t\t40\tper peck\tunspecified\t1\n\t\tGreen peas\t\t30cts\tper peck\tunspecified\t1\n\t\tStrawberries\t\t25cts\tper quart\tunspecified\t1\nN\tImage 1 is general news (railroad, county reports, alfalfa). Image 3 is a grocery/produce dealer advertisement (Thomas & Jones, S. R. Hall) with no prices listed. The market prices in Image 2 have no heading or named source; recorded as local because they are short current-price items typical of a small-town paper.",
+ "usage": {
+  "prompt_tokens": 4263,
+  "completion_tokens": 254,
+  "total_tokens": 4517,
+  "cost": 0.00024672,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00024672,
+   "upstream_inference_prompt_cost": 0.00017052,
+   "upstream_inference_completions_cost": 7.62e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 2.87,
+ "cost": 0.00024672,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82016419_18760616e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

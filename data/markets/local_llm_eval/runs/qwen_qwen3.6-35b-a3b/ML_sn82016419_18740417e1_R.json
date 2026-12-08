@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t3\nN\tCity markets mentioned as \"crowded out by the rush of new advertisements\", but no actual market price list is present.",
+ "usage": {
+  "prompt_tokens": 1710,
+  "completion_tokens": 1099,
+  "total_tokens": 2809,
+  "cost": 0.0011601,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0011601,
+   "upstream_inference_prompt_cost": 0.000171,
+   "upstream_inference_completions_cost": 0.0009891
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1066,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 4.6,
+ "cost": 0.0011601,
+ "error": null,
+ "model": "qwen/qwen3.6-35b-a3b",
+ "id": "ML_sn82016419_18740417e1_R",
+ "extra": {}
+}

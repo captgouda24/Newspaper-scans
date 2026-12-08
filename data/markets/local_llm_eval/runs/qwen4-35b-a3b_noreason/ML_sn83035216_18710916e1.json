@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.10 0.15 0.90 0.53\tL\tAshtabula Market\tAshtabula\tSept. 15th, 1871\tDealers pay the following Prices.\t\n\t\tDealers\tWheat\tNo 1, White\t$1 30@1 40\tper bu\tb\t1\n\t\tDealers\tDo\tNo. 1 Red\t1 25@1 25\tper bu\tb\t1\n\t\tDealers\tCorn\tShelled\t60\tper bu\tb\t1\n\t\tDealers\tDo\tIn the ear\t25\tper bu\tb\t1\n\t\tDealers\tOats\t\t37½\tper bu\tb\t1\n\t\tDealers\tButter\t\t17 to 19\tper lb\tb\t1\n\t\tDealers\tCheese\t\t7 to 8½\tper lb\tb\t1\n\t\tDealers\tDried Apples\t\t6\tper lb\tb\t1\n\t\tDealers\tLard\t\t11\tper lb\tb\t1\n\t\tDealers\tEggs\t\t14\tper dz\tb\t1\n\t\tDealers\tPotatoes\t\t40\tper bu\tb\t1\n\t\tDealers\tCorn Meal\t\tSelling Price\t28 00\tper ton\ts\t1\n\t\tDealers\tChopped Feed\tCorn and oats\t28 00\tper ton\ts\t1\nR\t1\t0.10 0.54 0.90 0.99\tD\tCleveland Wholesale Market\tCleveland\tWednesday, Sept. 13.\t\t\nR\t2\t0.05 0.00 0.95 0.93\tD\tCleveland Wholesale Market\tCleveland\tWednesday, Sept. 13.\t\t\nR\t2\t0.05 0.93 0.95 0.99\tD\tNew York Cattle Market\tNew York\tSept. 12th, 1871.\t\t\nR\t3\t0.05 0.00 0.95 0.83\tD\tNew York Cattle Market\tNew York\tSept. 12th, 1871.\t\t\nN\tCleveland is treated as distant as a major city wholesale market; New York is a major city.",
+ "usage": {
+  "prompt_tokens": 3080,
+  "completion_tokens": 543,
+  "total_tokens": 3623,
+  "cost": 0.00038028,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00038028,
+   "upstream_inference_prompt_cost": 0.0001848,
+   "upstream_inference_completions_cost": 0.00019548
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 3.18,
+ "cost": 0.00038028,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83035216_18710916e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

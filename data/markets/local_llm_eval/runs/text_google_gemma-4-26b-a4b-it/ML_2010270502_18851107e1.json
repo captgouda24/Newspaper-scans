@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.76 0.60 0.93 0.88\tL\tWEEKLY PRICE. CORRECTED WEEKLY.\tNorth Platte\t\t\n\t\tgrain\tCorn\tper cwt\t?\tu\t1\n\t\tgrain\tOats\tper cwt\t?\tu\t1\n\t\tgrain\tChopped Feed\tper cwt\t1.10\tu\t1\n\t\tgrain\tShorts\tper cwt\t?\tu\t1\n\t\tgrain\tBran\tper cwt\t?\tu\t1\n\t\tgrain\tSunbeam\tper cwt\t?\tu\t1\n\t\tgrain\tOther Nebraska brands\tper cwt\t2.00@2.50\tu\t1\n\t\tproduce\tButter Fair\t?\t30\tu\t1\n\t\tproduce\tCreamery\t?\t?\tu\t1\n\t\tproduce\tEggs\tper dozen\t35\tu\t1\n\t\tproduce\tPotatoes\tper bushel\t?\tu\t1\n\t\tproduce\tBeans\tper bushel\t2.25\tu\t1\n\t\tproduce\tCabbage\tper lb\t?\t0.3\tu\t1\n\t\tpoultry\tSpring Chickens\t?\t35\tu\t1\nN\tThe OCR is very noisy; prices for Corn, Oats, Shorts, Bran, Sunbeam, Creamery, Potatoes, Cabbage, and Spring Chickens are partially illegible or contain questionable characters.",
+ "usage": {
+  "prompt_tokens": 1781,
+  "completion_tokens": 322,
+  "total_tokens": 2103,
+  "cost": 0.0002101455,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002101455,
+   "upstream_inference_prompt_cost": 0.0001362465,
+   "upstream_inference_completions_cost": 7.3899e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 2.59,
+ "cost": 0.0002101455,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_2010270502_18851107e1",
+ "extra": {},
+ "input": "ocr_text"
+}

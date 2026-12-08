@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t3\t0.496 0.783 0.604 0.832\tD\tTHE MARKETS. CHICAGO, NOVEMBER 27, 1872.\tChicago\tNOVEMBER 27, 1872\t\t\nR\t3\t0.496 0.833 0.604 0.865\tL\tDAVENPORT, NOVEMBER 27, 1872.\tDavenport\tNOVEMBER 27, 1872\t\tDavenport is a nearby Iowa town (paper is from Tipton, Iowa), so recorded as local\n\t\tWheat\tnew\t$ 75@1,0?\t\t\tu\t1\n\t\tCorn\t\t20@25\t\t\tu\t1\n\t\tOats\t\t18@24\t\t\tu\t1\n\t\tBarley\t\t25@70\t\t\tu\t1\n\t\tRye\t\t48\t\t\tu\t1\n\t\tPotatoes\t\t15@22\t\t\tu\t1\nR\t3\t0.496 0.867 0.604 0.905\tL\tMUSCATINE, Nov. 27, 1872.\tMuscatine\tNov. 27, 1872\t\tNearby Iowa town\n\t\tWheat\tnew\t$ 75@1 00\t\t\tu\t1\n\t\tCorn\t\t20@25\t\t\tu\t1\n\t\tRye\t\t30@?2\t\t\tu\t1\n\t\tOats\t\t15@16\t\t\tu\t1\n\t\tBarley\t\t40@70\t\t\tu\t1\n\t\tLard\t\t7\t\t\tu\t1\n\t\tPotatoes\tnew\t30@40\t\t\tu\t1\n\t\tHogs\tlive\t3 25@3,50\t\t\tu\t1\nR\t3\t0.496 0.905 0.604 0.964\tL\tSTANWOOD, Nov. 27, 1872.\tStanwood\tNov. 27, 1872\t\tNearby Iowa town\n\t\tSpring wheat\tNo. 1\t$1,15\t\t\tu\t1\n\t\tSpring wheat\tNo. 2\t95\t\t\tu\t1\n\t\tSpring wheat\tNo. 3\t85@90\t\t\tu\t1\n\t\tCorn in the ear\t\t18 cts.\t\t\tu\t1\n\t\tShelled corn\t\t20 do\t\t\tu\t1\n\t\tOats\tNo. 2\t15 do\t\t\tu\t1\n\t\tRejected Oats\t\t12 do\t\t\tu\t1\n\t\tRye\t\t40 do\t\t\tu\t1\n\t\tBarley\tNo. 2\t45 do\t\t\tu\t1\n\t\tBarley\tNo. 3\t20 do\t\t\tu\t1\n\t\tPotatoes\t\t25 do\t\t\tu\t1\n\t\tTimothy seed\t\t$2,50\t\t\tu\t1\n\t\tLive hogs\t\t$3,25@4,0\t\t\tu\t1\nN\tPage 1 image shows only meat market advertisements (no prices), skipped.",
+ "usage": {
+  "prompt_tokens": 4984,
+  "completion_tokens": 2132,
+  "total_tokens": 7116,
+  "cost": 0.031288,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.031288,
+   "upstream_inference_prompt_cost": 0.009968,
+   "upstream_inference_completions_cost": 0.02132
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1346,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 15.52,
+ "cost": 0.031288,
+ "error": null,
+ "model": "anthropic/claude-sonnet-5.5",
+ "id": "ML_sn84027398_18721128e1",
+ "extra": {}
+}

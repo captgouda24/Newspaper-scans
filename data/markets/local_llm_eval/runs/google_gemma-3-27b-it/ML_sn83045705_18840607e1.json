@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.581 0.346 0.727 0.71\tL\tWICHITA MARKETS.\tWichita\tJune 6, 1884\t\t\n\t\tShipping steers\t...\t$3.00@5.50\tper cwt\tb\t1\n\t\tButchers' steers\t...\t$2.50@4.00\tper cwt\tb\t1\n\t\tStockers & feeders\t...\t$2.00@3.40\tper cwt\tb\t1\n\t\tFat shipping hogs, best\t...\t$4.00@4.10\tper cwt\tb\t1\n\t\tStock and feeding hogs\t...\t$3.00@3.75\tper cwt\tb\t1\n\t\tSheep\t...\t$3.00@3.50\tper cwt\tb\t1\nR\t1\t0.581 0.346 0.727 0.71\tL\tWICHITA MARKETS.\tWichita\tJune 6, 1884\t\t\n\t\tPotatoes\t...\t.80\tper bu\tb\t1\n\t\tOnions, per bu\t...\t1.25\tper bu\tb\t1\n\t\tEggs\t...\t12@15\tper doz\tb\t1\n\t\tChickens, per lb\t...\t3.50\tper lb\tb\t1\n\t\tTurkey, per lb\t...\t6@8\tper lb\tb\t1\n\t\tBacon sides\t...\t10@12\tper lb\tb\t1\n\t\tShoulders\t...\t8@10\tper lb\tb\t1\n\t\tLard\t...\t1.00\tper lb\tb\t1\n\t\tCorn meal\t...\t.50\tper cwt\tb\t1\n\t\tFlour, high patent\t...\t6.50@6.75\tper cwt\tb\t1\n\t\tFlour, XXX\t...\t4.50@5.00\tper cwt\tb\t1\n\t\tFlour, low\t...\t3.00@3.50\tper cwt\tb\t1\n\t\tChop feed\t...\t.75\tper bu\tb\t1\nR\t1\t0.581 0.346 0.727 0.71\tL\tWICHITA MARKETS.\tWichita\tJune 6, 1884\t\t\n\t\tMilling wheat\t...\t$1.05@$1.10\tper bu\tb\t1\n\t\tNo. 2 hard wheat\t...\t$1.00@$1.05\tper bu\tb\t1\n\t\tNo. 3 red\t...\t$0.95\tper bu\tb\t1\n\t\tOats\t...\t$0.32@$0.35\tper bu\tb\t1\n\t\tCorn, pure white\t...\t$0.52@$0.55\tper bu\tb\t1\nR\t2\t0.585 0.643 0.72 0.752\tD\tKANSAS CITY LIVE STOCK\tKansas City\tJune 6, 1884\t\trows: []\nR\t3\t0.585 0.712 0.72 0.817\tD\tST. LOUIS GRAIN AND PRODUCE\tSt. Louis\tJune 6, 1884\t\trows: []\nR\t4\t0.585 0.777 0.72 0.897\tD\tCHICAGO GRAIN AND PRODUCE\tChicago\tJune 6, 1884\t\trows: []\nR\t5\t0.585 0.857 0.72 0.967\tD\tCHICAGO LIVE STOCK\tChicago\tJune 6, 1884\t\trows: []\nN\t1\tThe \"Produce\" section includes prices for eggs, chickens, and turkeys, which are local market items.",
+ "usage": {
+  "prompt_tokens": 2432,
+  "completion_tokens": 954,
+  "total_tokens": 3386,
+  "cost": 0.00048332,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00048332,
+   "upstream_inference_prompt_cost": 0.00019712,
+   "upstream_inference_completions_cost": 0.0002862
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Nebius",
+ "finish": "stop",
+ "seconds": 19.95,
+ "cost": 0.00048332,
+ "error": null,
+ "model": "google/gemma-3-27b-it",
+ "id": "ML_sn83045705_18840607e1",
+ "extra": {}
+}

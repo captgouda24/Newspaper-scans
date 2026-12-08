@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 4 4 4 4 4\n\nR\t3\t0.257 0.566 0.405 0.793\tL\tRED CLOUD CURRENT MARKET REPORT.\tCORRECTED WEEKLY BY S. GARBER.\tRed Cloud\t18770315\t\n\t\tWheat\tNo. 2\t80\tper bu\tb\t1\n\t\tCorn\tNo. 2\t25\tper bu\tb\t1\n\t\tPotatoes\tNo. 2\t25\tper bu\tb\t1\n\t\tOats\tNo. 2\t20\tper bu\tb\t1\n\t\tBarley\tNo. 2\t25\tper bu\tb\t1\n\t\tEggs\tper dozen\t5\tper dz\tb\t1\n\t\tButter\tper pound\t15\tper lb\tb\t1\n\t\tLard\tper pound\t10\tper lb\tb\t1\n\t\tOnions\tper bushel\t75\tper bu\tb\t1\n\t\tPrid apples\t10 lbs for\t100\tper 10 lbs\tb\t1\n\t\tSalt Lake peaches\t34 lbs for\t100\tper 34 lbs\tb\t1\n\t\tSugar, A\t6 1/2 lbs for\t100\tper 6 1/2 lbs\tb\t1\n\t\tSugar, C\t7 lbs for\t100\tper 7 lbs\tb\t1\n\t\tNew Orleans sugar\t8 lbs for\t100\tper 8 lbs\tb\t1\n\t\tBeat Rio Coffee\t3 1/2 lbs for\t100\tper 3 1/2 lbs\tb\t1\n\t\tRice\t9 lbs for\t100\tper 9 lbs\tb\t1\n\t\tPrunes\t9 lbs for\t100\tper 9 lbs\tb\t1\n\t\tBlackberries\t6 lbs for\t100\tper 6 lbs\tb\t1\n\t\tCurrants\t8 lbs for\t100\tper 8 lbs\tb\t1\n\t\tTeas\t40 cts to $1.00\tper lb\trange\tb\t0\n\t\tMulins\t10 to 12\tper yard\trange\tb\t0\n\t\tDucks\t17 to 25\tper yard\trange\tb\t0\n\t\tPrints\t9\tper yard\tb\t1\n\nR\t4\t0.341 0.0 0.436 0.165\tD\tTHE MARKETS.\tNew York\t18770315\t\nR\t4\t0.315 0.035 0.458 0.119\tD\tTHE MARKETS.\tNew York\t18770315\t\nR\t4\t0.315 0.079 0.458 0.164\tD\tTHE MARKETS.\tChicago\t18770315\t\nR\t4\t0.315 0.124 0.458 0.195\tD\tTHE MARKETS.\tSt. Louis\t18770315\t\nR\t4\t0.315 0.182 0.458 0.244\tD\tTHE MARKETS.\tCincinnati\t18770315\t\n\nN\tPage 4 distant markets are all major cities (New York, Chicago, St. Louis, Cincinnati) and thus marked as distant. No local markets on page 4.",
+ "usage": {
+  "prompt_tokens": 6732,
+  "completion_tokens": 835,
+  "total_tokens": 7567,
+  "cost": 0.0013982,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0013982,
+   "upstream_inference_prompt_cost": 0.0012312,
+   "upstream_inference_completions_cost": 0.000167
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 14.86,
+ "cost": 0.0013982,
+ "error": null,
+ "model": "mistralai/ministral-14b-2512",
+ "id": "ML_sn84022835_18770315e1",
+ "extra": {}
+}

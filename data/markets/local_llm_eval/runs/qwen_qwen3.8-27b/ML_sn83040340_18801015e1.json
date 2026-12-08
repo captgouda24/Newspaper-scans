@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t3 3 3 3 3\nR\t3\t0.22 0.68 0.41 0.72\tD\tNEW YORK\tNew York\toctober 9, 1880\t\nR\t3\t0.22 0.72 0.41 0.83\tD\tST. LOUIS.\tSt. Louis\t\t\nR\t3\t0.22 0.84 0.41 0.89\tD\tCHICAGO.\tChicago\t\t\nR\t3\t0.22 0.89 0.41 0.92\tD\tKANSAS CITY.\tKansas City\t\t\nR\t3\t0.22 0.92 0.41 0.96\tD\tNEW ORLEANS.\tNew Orleans\t\t\nN\tAll markets in this issue are distant big-city reports (New York, St. Louis, Chicago, Kansas City, New Orleans); no local market report present.",
+ "usage": {
+  "prompt_tokens": 4343,
+  "completion_tokens": 7981,
+  "total_tokens": 12324,
+  "cost": 0.01853002,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01853002,
+   "upstream_inference_prompt_cost": 0.00017372,
+   "upstream_inference_completions_cost": 0.0183563
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5244,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Modal",
+ "finish": "stop",
+ "seconds": 36.46,
+ "cost": 0.01853002,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn83040340_18801015e1",
+ "extra": {}
+}

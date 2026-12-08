@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\n\nR\t1\t0.81 0.024 0.95 0.432\tL\tWICHITA MARKETS.\tWichita\tMay 29, 1884\n\t\tLive Stock\tShipping steers\t85@90@95\tper head\tb\t1\n\t\tLive Stock\tButchers' steers\t3@20@25\tper head\tb\t1\n\t\tLive Stock\tFat cows and heifers\t3@25@30\tper head\tb\t1\n\t\tLive Stock\tFat steers, best\t4@30@35\tper head\tb\t1\n\t\tLive Stock\tFat steers, feeding\t3@25@30\tper head\tb\t1\n\t\tLive Stock\tSheep\t3@6@8\tper head\tb\t1\n\t\tProduce\tPotatoes\t\t90\tper bu\tb\t1\n\t\tProduce\tPotatoes, new\t\t75\tper peck\tb\t1\n\t\tProduce\tEggs\t\t12¢\tper dozen\tb\t1\n\t\tProduce\tButter\t\t18@20¢\tper lb\tb\t1\n\t\tProduce\tCheese\t\t17¢\tper lb\tb\t1\n\t\tProduce\tLard\t\t6¢\tper lb\tb\t1\n\t\tProduce\tChickens, per dozen\t3.50\teach\tb\t1\n\t\tProduce\tBaacon\t\t10\tper lb\tb\t1\n\t\tProduce\tShoulders\t\t8\tper lb\tb\t1\n\t\tProduce\tHams\t\t16\tper lb\tb\t1\n\t\tProduce\tCorn meal\t\t1¢\tper lb\tb\t1\n\t\tProduce\tFlour, high patent\t2@63¢\tper barrel\tb\t1\n\t\tProduce\tFlour, XXX\t\t2@45¢\tper barrel\tb\t1\n\t\tProduce\tChop feed\t\t80¢\tper ton\tb\t1\n\t\tProduce\tBran\t\t85\tper ton\tb\t1\n\t\tProduce\tShorts\t\t90\tper ton\tb\t1\n\t\tGrain\tMilling wheat\t\t90@95\tper bu\tb\t1\n\t\tGrain\tShipping wheat\t\t85@90\tper bu\tb\t1\n\t\tGrain\tCorn\t\t31@32\tper bu\tb\t1\n\t\tGrain\tOats\t\t28@30\tper bu\tb\t1\n\t\tGrain\tCorn, pure white\t\t35@40\tper bu\tb\t1\n\nR\t1\t0.81 0.415 0.95 0.58\tD\tKansas City Live Stock\tKansas City\tMay 29, 1884\nR\t1\t0.81 0.54 0.95 0.62\tD\tSt. Louis Grain and Produce\tSt. Louis\tMay 29, 1884\nR\t1\t0.81 0.58 0.95 0.82\tD\tChicago Grain and Produce\tChicago\tMay 29, 1884\nR\t1\t0.81 0.78 0.95 0.88\tD\tChicago Live Stock\tChicago\tMay 29, 1884\n\nN\tImage 1 contains only distant markets (Kansas City, St. Louis, Chicago) and one local market (Wichita). The Wichita markets are transcribed as local since it is the paper's own town.",
+ "usage": {
+  "prompt_tokens": 6266,
+  "completion_tokens": 856,
+  "total_tokens": 7122,
+  "cost": 0.0013092,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0013092,
+   "upstream_inference_prompt_cost": 0.001138,
+   "upstream_inference_completions_cost": 0.0001712
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 17.46,
+ "cost": 0.0013092,
+ "error": null,
+ "model": "mistralai/ministral-14b-2512",
+ "id": "ML_sn83045705_18840530e1",
+ "extra": {}
+}

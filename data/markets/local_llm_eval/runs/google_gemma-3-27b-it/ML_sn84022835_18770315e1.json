@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5 6\nR\t1\t0.257 0.566 0.405 0.793\tL\tRED CLOUD CURRENT MARKET REPORT\tRed Cloud\tCorrected weekly by S. Garber.\t\n\t\tWheat\tper bushel\t.80\tper bu\tu\t1\n\t\tCorn\t“\t25\t“\tu\t1\n\t\tPotatoes\t“\t25\t“\tu\t1\n\t\tOats\t“\t20\t“\tu\t1\n\t\tBarley\t“\t25\t“\tu\t1\n\t\tEggs\tper dozen\t.15\t“\tu\t1\n\t\tButter\tper pound\t15\t“\tu\t1\n\t\tLard\t“\t10\t“\tu\t1\n\t\tOnions\tper bushel\t75\t“\tu\t1\n\t\tPr'd apples\t10 lbs for\t1 00\t“\tu\t1\n\t\tAsh Lake peaches\t24 lbs for\t1 00\t“\tu\t1\n\t\tSugar\t6 lbs for\t1 00\t“\tu\t1\n\t\tNew Orleans sugar\t3 lbs for\t1 00\t“\tu\t1\n\t\tBest Rio Coffee\t3½ lbs for\t1 03\t“\tu\t1\n\t\tRice\t5 lbs for\t1 00\t“\tu\t1\n\t\tPrunes\t9 lbs for\t1 00\t“\tu\t1\n\t\tBlackberries\t6 lbs for\t1 00\t“\tu\t1\n\t\tCurrants\t8 lbs for\t1 00\t“\tu\t1\n\t\tTeas\tfrom 40 cts. to $1.00 per lb.\t \tu\t1\n\t\tMuslins\tfrom 12 to 25 cts. per yard.\t \tu\t1\n\t\tDucks\t10 to 22 cts. per yard.\t \tu\t1\n\t\tPrints\t9 cents per yard.\t \tu\t1\nR\t2\t0.341 0.0 0.436 0.165\tD\tTHE MARKETS. NEW YORK.\tNew York\t\t\t\nR\t3\t0.315 0.035 0.458 0.119\tD\tTHE MARKETS. NEW YORK.\tNew York\t\t\t\nR\t4\t0.315 0.079 0.458 0.164\tD\tTHE MARKETS. NEW YORK.\tNew York\t\t\t\nR\t5\t0.315 0.124 0.458 0.195\tD\tTHE MARKETS. NEW YORK.\tNew York\t\t\t\nR\t6\t0.315 0.182 0.458 0.244\tD\tTHE MARKETS. NEW YORK.\tNew York\t\t\t\nN\tThe images 2-6 are all the same market report, just different sections of the same page.",
+ "usage": {
+  "prompt_tokens": 2758,
+  "completion_tokens": 699,
+  "total_tokens": 3457,
+  "cost": 0.00050703,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00050703,
+   "upstream_inference_prompt_cost": 0.00019248,
+   "upstream_inference_completions_cost": 0.00031455
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 11.24,
+ "cost": 0.00050703,
+ "error": null,
+ "model": "google/gemma-3-27b-it",
+ "id": "ML_sn84022835_18770315e1",
+ "extra": {}
+}

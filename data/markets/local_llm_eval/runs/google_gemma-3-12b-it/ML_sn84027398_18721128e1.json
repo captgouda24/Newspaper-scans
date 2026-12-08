@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t3\t0.475 0.694 0.686 0.93\tL\tTipton Markets\tTipton\tCorrected weekly by W. Porter's Market\t\n\tBeef\tper lb\t10@12\tb\t1\n\tPork\tper lb\t8@10\tb\t1\n\tMutton\tper lb\t8@10\tb\t1\n\tVeal\tper lb\t8@10\tb\t1\nN\t\"Tipton Markets\" heading is a bit cut off at the bottom.\n\nR\t3\t0.48 0.885 0.61 0.982\tL\tDAVENPORT, IOWA\tDavenport\tNOVEMBER 27, 1872\t\n\tWheat, No. 1\t1 07 1/2\tper bu\tb\t1\n\tWheat, No. 3\t76\tper bu\tb\t1\n\tCorn\t60\tper bu\tb\t1\n\tOats\t24\tper bu\tb\t1\n\tHay\t$12 00\tper ton\tb\t1\n\tLive Hogs\t$3 25@4 0\tper 100 lbs\tb\t1\n\tLard\t7\tper lb\tb\t1\n\tPotatoes\t40@70\tper bu\tb\t1\n\tBarley\t85@90\tper bu\tb\t1\n\tRye\t40\tper bu\tb\t1\n\tTimothy Hay\t$10 00\tper ton\tb\t1\nN\tThe market report is a list of prices.",
+ "usage": {
+  "prompt_tokens": 1788,
+  "completion_tokens": 390,
+  "total_tokens": 2178,
+  "cost": 0.0001479,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001479,
+   "upstream_inference_prompt_cost": 8.94e-05,
+   "upstream_inference_completions_cost": 5.85e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 7.74,
+ "cost": 0.0001479,
+ "error": null,
+ "model": "google/gemma-3-12b-it",
+ "id": "ML_sn84027398_18721128e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.525 0.35 0.69 0.404\tL\t\t\t\t\t[This market is furnished by the Christie Grain Co., LePoidevin block, Frank T. McMahon, manager.]\tHeading not visible; local agent furnishing report.\n\t\tCalves\t\t$3.50 @ 7.00\t\tu\t1\n\t\tWestern steers\t\t$3.40 @ 5.10\t\tu\t1\n\t\tWestern cows\t\t$2.40 @ 3.75\t\tu\t1\n\t\tHogs\tBulk of sales\t$5.50 @ 5.90\t\tu\t1\n\t\tHogs\theavy\t$5.80 @ 6.00\t\tu\t1\n\t\tHogs\tpackers and butchers\t$5.60 @ 6.00\t\tu\t1\n\t\tHogs\tlights\t$5.10 @ 5.80\t\tu\t1\n\t\tPigs\t\t$4.00 @ $5.00\t\tu\t1\nR\t3\t0.402 0.331 0.695 0.45\tD\tCHICAGO FUTURES\tChicago\t\t\nR\t3\t0.402 0.45 0.695 0.60\tD\tKANSAS CITY OASH MARKET\tKansas City\t\t\nR\t3\t0.402 0.60 0.695 0.685\tL\tLocal Markets.\t\t\tLocal Markets.\n\t\tWheat\t\t.87\t\tu\t1\n\t\tMixed corn\t\t.65\t\tu\t1\n\t\tYellow corn\t\t.66\t\tu\t1\n\t\tWhite corn\t\t.66\t\tu\t1\n\t\tMixed oats\t\t.42\t\tu\t1\n\t\tWhite oats\t\t.44\t\tu\t1\nR\t3\t0.4 0.85 0.69 0.98\tD\tKANSAS CITY LIVE STOCK MARKET\tKansas City\tKansas City, Oct. 15, 1908.\t\t\nN\tPage 3 contains article \"LATEST GRAIN AND LIVE STOCK MARKET\" discussing Chicago market; skipped. Retail ads and real estate transfers skipped.",
+ "usage": {
+  "prompt_tokens": 4476,
+  "completion_tokens": 14348,
+  "total_tokens": 18824,
+  "cost": 0.007128,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.007128,
+   "upstream_inference_prompt_cost": 0.0006714,
+   "upstream_inference_completions_cost": 0.0064566
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 13791,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 31.17,
+ "cost": 0.007128,
+ "error": null,
+ "model": "nvidia/nemotron-3.5-super-vl",
+ "id": "ML_sn84020107_19081016e1",
+ "extra": {}
+}

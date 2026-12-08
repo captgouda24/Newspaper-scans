@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1 2\t0.13 0.33 0.95 0.70\tL\tMARKET REPORTS.\t\t\t\n\t\tProduce and Provision.\tSpring Wheat\t\t75@85\tcts. per bushel\tu\t1\n\t\tProduce and Provision.\tYellow Corn\t\t15\tcts.\tu\t1\n\t\tProduce and Provision.\tWhite Corn\t\t20\tcts.\tu\t1\n\t\tProduce and Provision.\tOats\t\t15\tcts.\tu\t1\n\t\tProduce and Provision.\tRye\t\t25@27\tcts.\tu\t1\n\t\tProduce and Provision.\tBarley\t\t20@25\tcts.\tu\t1\n\t\tProduce and Provision.\tFlour\t\tbest quality Fall\t$5,50\t\tu\t1\n\t\tProduce and Provision.\tFlour\t\tSpring\t$1,00\t\tu\t1\n\t\tProduce and Provision.\tChickens\t\tlive\t$1,50@$2\tper dozen\tu\t1\n\t\tProduce and Provision.\tEggs\t\tper dozen\t8\tcts.\tu\t1\n\t\tProduce and Provision.\tButter\t\tchoice\t8@12½\tcts.\tu\t1\n\t\tProduce and Provision.\tOnions\t\t$1,00\t\tu\t1\n\t\tProduce and Provision.\tPotatoes\t\t30\tcts.\tu\t1\n\t\tProduce and Provision.\tCanvassed Hams\t\t14@15\tcts.\tu\t1\n\t\tProduce and Provision.\tHams\t\tcountry\t9\tcts.\tu\t1\n\t\tProduce and Provision.\tShoulders\t\t6\tcts.\tu\t1\n\t\tProduce and Provision.\tSides\t\t10\tcts.\tu\t1\n\t\tProduce and Provision.\tLard\t\t8\tcts.\tu\t1\nR\t1 2\t0.13 0.70 0.95 0.99\tL\tGroceries.\t\t\t\n\t\tGroceries.\tSugar\t\tNew York A, 8 lbs for\t$1.\t\tu\t1\n\t\tGroceries.\tSugar\t\tNew Orleans, 7@10 lbs for\t$1.\t\tu\t1\n\t\tGroceries.\tCoffee\t\tchoice, 3½ to 4 lbs to the\t$1.\t\tu\t1\n\t\tGroceries.\tImperial Tea\t\t$1,00@$1,75.\t\tu\t1\n\t\tGroceries.\tGun Powder Tea\t\t$1,50@$2,00.\t\tu\t1\n\t\tGroceries.\tJapan Tea\t\t$1,00@$1,25.\t\tu\t1\n\t\tGroceries.\tBlack Tea\t\t75@$1.25\tper lb\tu\t1\n\t\tGroceries.\tDried Apples\t\t12½\tcts.\tu\t1\n\t\tGroceries.\tDried Peaches\t\t12@16½\tcts.\tu\t1\n\t\tGroceries.\tRice\t\t12½\tcts.\tu\t1\n\t\tGroceries.\tCheese\t\tN. Y. Factory, 20\tcts.\tu\t1\n\t\tGroceries.\tNew York Salt\t\t$3,50.\t\tu\t1\n\t\tGroceries.\tOhio River Salt\t\t$3,25.\t\tu\t1\n\t\tGroceries.\tSyrup\t\tcommon, 60@75\tcts.\tu\t1\n\t\tGroceries.\tSyrup\t\tgolden, $1.00.\tu\t1\n\t\tGroceries.\tSyrup\t\tsugar loaf, $1.25.\tu\t1\n\t\tGroceries.\tCoal Oil\t\t40\tcts.\tu\t1\n\t\tGroceries.\tMackerel\t\tNo. 1, $1.75\tper kit\tu\t1\n\t\tGroceries.\tWhite Fish\t\tNo. 1, $1.50\tper kit\tu\t1\n\t\tGroceries.\tPure Cider Vinegar\t\t10\tcts.\tu\t1\nR\t2\t0.08 0.78 0.95 0.91\tL\tLive Stock.\tCorrected weekly by M'COY BROTHERS.\t\t\n\t\tLive Stock.\tCattle\t\tcorn fed Steers,\t4@5\tcts. per pound\tb\t1\n\t\tLive Stock.\tCattle\t\tgrass fed Steers,\t3@4\tcts.\tu\t1\n\t\tLive Stock.\tCows\t\tfat, 2¼@3¼\tcts.\tu\t1\n\t\tLive Stock.\tHogs\t\tactive at 3\tcts.\tu\t1\n\t\tLive Stock.\tSheep\t\tunchanged at $1,50@$2\tper head\tu\t1\nN\tNo town name printed with the market reports; recorded as local because the paper presents them as its own market column.",
+ "usage": {
+  "prompt_tokens": 2533,
+  "completion_tokens": 1158,
+  "total_tokens": 3691,
+  "cost": 0.00044872,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00044872,
+   "upstream_inference_prompt_cost": 0.00010132,
+   "upstream_inference_completions_cost": 0.0003474
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 6.08,
+ "cost": 0.00044872,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84020109_18720822e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

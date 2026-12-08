@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t1 3 3\nR\t2\t0.04 0.58 0.12 0.63\tL\t\tEmporia\t\t\tShort item of local (Emporia) prices with no printed heading; as-printed qualifiers kept out of price_text: oats \"only, to-day\", new potatoes \"plenty\", strawberries \"nearly gone, not being sold below\".\n\t\tCorn\t\t20 to 28cts\t\tu\t1\n\t\tWheat\t\t50 to 90\t\tu\t1\n\t\tOats\t\t15cts.\t\tu\t1\n\t\tButter\t\t10 to 12½\t\tu\t1\n\t\tEggs\t\tthe same\t\tu\t1\n\t\tNew potatoes\t\t40 cents\tper peck\tu\t1\n\t\tGreen peas\t\t30cts\tper peck\tu\t1\n\t\tStrawberries\t\tbelow 25cts.\tper quart\tu\t1\nN\tImage 1 is an article (alfalfa, M.K.&T. railroad, Cowley county statistics) with no market prices. Image 3 is a grocery / country-produce dealer ad (T. McCutcheon, Thomas & Jones, S. R. Hall, \"Cash at the Very Lowest Prices\") with no price list, so skipped.",
+ "usage": {
+  "prompt_tokens": 2471,
+  "completion_tokens": 9250,
+  "total_tokens": 11721,
+  "cost": 0.013205182,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.013205182,
+   "upstream_inference_prompt_cost": 0.000255182,
+   "upstream_inference_completions_cost": 0.01295
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8956,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Tenstorrent",
+ "finish": "stop",
+ "seconds": 49.08,
+ "cost": 0.013205182,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn82016419_18760616e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.41 0.75 0.54 0.84\tD\tThe Grain Market.\tChicago\tOct. 14.\tGate City Leased Wire Service.\nR\t2\t0.66 0.75 0.85 0.92\tD\tDaily Range of Prices.\tChicago\tOct. 14.\nR\t2\t0.75 0.75 0.95 0.88\tD\tChicago Live Stock.\tChicago\tOct. 14.\nR\t2\t0.75 0.88 0.95 0.92\tL\tLocal Grain Market.\tKeokuk\tOct. 10.\n\t\tWheat\tNo. 2 Red\t$ .83\tper bu\tb\t1\n\t\tWheat\tNo. 3 Red\t.81\tper bu\tb\t1\n\t\tWheat\tNo. 2 Hard\t.94\tper bu\tb\t1\n\t\tOats\tWhite\t.42\tper bu\tb\t1\n\t\tOats\tMixed\t.40\tper bu\tb\t1\n\t\tCorn\t\t.61\tper bu\tb\t1\nR\t2\t0.75 0.92 0.95 0.98\tL\tLocal Live Stock.\tKeokuk\tOct. 10.\n\t\tHogs\tGood butchers\t$5.75\tper cwt\tb\t1\n\t\tSheep\tButchers\t$2.50@4.00\tper cwt\tb\t1\n\t\tLambs\t\t$6 to $6.50\tper cwt\tb\t1\n\t\tCalves\t\t$5.00 to $6.00\tper cwt\tb\t1\nR\t3\t0.55 0.78 0.68 0.9\tD\tThe Stock Market.\tNew York\tOct. 14.",
+ "usage": {
+  "prompt_tokens": 4071,
+  "completion_tokens": 10060,
+  "total_tokens": 14131,
+  "cost": 0.0093605,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0093605,
+   "upstream_inference_prompt_cost": 0.0004071,
+   "upstream_inference_completions_cost": 0.0089534
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9606,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 53.46,
+ "cost": 0.0093605,
+ "error": null,
+ "model": "qwen/qwen3.6-35b-a3b",
+ "id": "ML_sn83025182_19111015e1",
+ "extra": {}
+}

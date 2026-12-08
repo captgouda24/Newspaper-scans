@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t10\nR\t10\t0.14 0.24 0.90 0.56\tL\tMEDINA MARKETS\tMedina\tCorrected every Thursday noon\t\t\n\t\tLive Stock\tPrime Cattle\t\t$14.00\tper head\tu\t1\n\t\tLive Stock\tCows\t\t$8.00 to $9.00\tper head\tu\t1\n\t\tLive Stock\tBulls\t\t$6.00 to $9.00\tper head\tu\t1\n\t\tLive Stock\tVeal Calves\t\t$14.00\tper head\tu\t1\n\t\tLive Stock\tHogs\theavy\t\t$19.00\tper head\tu\t1\n\t\tLive Stock\tHogs\tHeavy Yorkes\t\t$19.00\tper head\tu\t1\n\t\tLive Stock\tPigs\t\t$18.00\tper head\tu\t1\n\t\tLive Stock\tEwes\tChoice\t\t$10.00\tper head\tu\t1\n\t\tLive Stock\tLambs\t\t$12.00 to $14.00\tper head\tu\t1\n\t\tLive Stock\tSpringers\t\t32\tper head\tu\t1\n\t\tLive Stock\tFowls\t\t32\tper head\tu\t1\n\t\tGeneral Produce\tButter\t\t30c to 45c\tper pound\tb\t1\n\t\tGeneral Produce\tEggs\t\t45c\tper dozen\tb\t1\n\t\tGeneral Produce\tPotatoes\t\t$1.25\tper unit\tb\t1\n\t\tGeneral Produce\tBeans\tbushel\t$6.00\tper bushel\tb\t1\n\t\tGeneral Produce\tLard\tbest\t35c\tper pound\tb\t1\n\t\tGrain, Flour and Seeds\tWheat\t\t$2.50\tper bushel\tb\t1\n\t\tGrain, Flour and Seeds\tOats\t\t.70\tper bushel\tb\t1\n\t\tGrain, Flour and Seeds\tTimothy seed\t\t$5.50\tper unit\ts\t1\n\t\tGrain, Flour and Seeds\tFlour\tper barrel, blended\t\t$13.60\tper barrel\ts\t1\n\t\tGrain, Flour and Seeds\tFlour\tper 1-4 barrel\t\t$3.40\tper barrel\ts\t1\n\t\tGrain, Flour and Seeds\tBran\tcwt.\t\t$2.65\tper cwt\ts\t1\n\t\tGrain, Flour and Seeds\tMiddlings\tcwt.\t\t$2.80-$3.20\tper cwt\ts\t1\n\t\tGrain, Flour and Seeds\tChop\t\t$3.40\tper unit\ts\t1\n\t\tGrain, Flour and Seeds\tScratch Grains\t\t$4.50\tper unit\ts\t1\n\t\tGrain, Flour and Seeds\tChick Feed\tcwt.\t\t$5.50\tper cwt\ts\t1\n\t\tGrain, Flour and Seeds\tBeef Scrap\tcwt.\t\t$6.00\tper cwt\ts\t1\n\t\tGrain, Flour and Seeds\tCorn meal\tper 10 pounds\t\t.50c\tper 10 pounds\ts\t1\n\t\tGrain, Flour and Seeds\tGraham\tper 10 pounds\t\t.75\tper 10 pounds\ts\t1\n\t\tGrain, Flour and Seeds\tCorn\tbushel\t$2.00 to $2.10\tper bushel\ts\t1\nN\t\"Yorkes\" transcribed as printed for hogs. \"Potatoes\" and \"Fowls\" per_text inferred as standard units (per unit/per head) as not explicitly printed. \"Heavy Yorkes\" kept as grade text.",
+ "usage": {
+  "prompt_tokens": 1487,
+  "completion_tokens": 865,
+  "total_tokens": 2352,
+  "cost": 0.00040062,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00040062,
+   "upstream_inference_prompt_cost": 8.922e-05,
+   "upstream_inference_completions_cost": 0.0003114
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 5.99,
+ "cost": 0.00040062,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028262_19190530e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

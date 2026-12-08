@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.14 0.01 0.78 0.46\tD\tCincinnati Market.\tCincinnati\tMarch 7\t\t\nR\t2\t0.14 0.38 0.82 0.78\tL\tLancaster Markets.\tLancaster\t\t\t\n\t\tFlour\t\tbbl.\t$6 00@6 40\tper bbl\tu\t1\n\t\tWheat\t\tbu.\t95@1 00\tper bu\tu\t1\n\t\tCorn\t\tbu.\t55@60\tper bu\tu\t1\n\t\tRye\t\tbu.\t65@70\tper bu\tu\t1\n\t\tBarley\t\tbu.\t100@110\tper bu\tu\t1\n\t\tOats\t\tbu.\t40\tper bu\tu\t1\n\t\tPotatoes\tnew\t50@60\tper bu\tu\t1\n\t\tOnions\t\t60@80\tper bu\tu\t1\n\t\tButter\t\tlb.\t28@30\tper lb\tu\t1\n\t\tLard\t\tlb.\t16@18\tper lb\tu\t1\n\t\tHams\t\tlb.\t18@20\tper lb\tu\t1\n\t\tSides\t\tlb.\t16@12\tper lb\tu\t1\n\t\tShoulders\t\tlb.\t15@10\tper lb\tu\t1\n\t\tTallow\t\tlb.\t8½@9\tper lb\tu\t1\n\t\tEggs\tCoz.\t15\tper Coz\tu\t1\n\t\tHay\t\tton\t10\tper ton\tu\t1\n\t\tDried Apples\tlb.\t—\tper lb\tu\t1\n\t\tPeaches\tlb.\t10\tper lb\tu\t1\nR\t2\t0.04 0.80 0.96 1.00\tD\tNew York Cattle Market\tNew York\tMarch 7\t\t\nN\tImage 3 is a Tallmadge Block produce-wanted ad, not a market report.",
+ "usage": {
+  "prompt_tokens": 3362,
+  "completion_tokens": 486,
+  "total_tokens": 3848,
+  "cost": 0.00037668,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00037668,
+   "upstream_inference_prompt_cost": 0.00020172,
+   "upstream_inference_completions_cost": 0.00017496
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 3.36,
+ "cost": 0.00037668,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84024207_18700310e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

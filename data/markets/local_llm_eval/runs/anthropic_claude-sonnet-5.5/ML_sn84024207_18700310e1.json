@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.49 0.75 0.60 0.87\tD\tCincinnati Market.\tCincinnati\tCINCINNATI, March 7.\t\t\nR\t3\t0.49 0.405 0.60 0.512\tL\tLancaster Markets.\tLancaster\t\t\tPrinted list with no date or source. Some digits are poorly printed.\n\t\tFlour\t\t$6 00@6 40\tbbl.\tu\t1\n\t\tWheat\t\t95@1 00\tbu.\tu\t1\n\t\tCorn\t\t55@60\tbu.\tu\t1\n\t\tRye\t\t65@70\tbu.\tu\t1\n\t\tBarley\t\t100@110\tbu.\tu\t1\n\t\tOats\t\t40\tbu.\tu\t1\n\t\tPotatoes\tnew\t50@60\tbu.\tu\t1\n\t\tOnions\t\t60@80\tbu.\tu\t1\n\t\tButter\t\t28@30\tlb.\tu\t1\n\t\tLard\t\t16@18\tlb.\tu\t1\n\t\tHams\t\t18@20\tlb.\tu\t1\n\t\tSides\t\t16@12\tlb.\tu\t1\n\t\tShoulders\t\t15@10\tlb.\tu\t1\n\t\tTallow\t\t8½@9\tlb.\tu\t1\n\t\tEggs\t\t15\tdoz.\tu\t1\n\t\tHay\t\t10\tton\tu\t1\n\t\tDried Apples\t\t—\tlb.\tu\t1\n\t\tDried Peaches\t\t10\tlb.\tu\t1\nR\t3\t0.49 0.515 0.60 0.568\tD\tNew York Cattle Market.\tNew York\tNEW YORK, March 7.\t\t\nN\tImage 3 (page 4) is a grocer's ad (\"Country Produce Wanted! Highest Market Price Paid\") with no prices, so it was skipped. The Lancaster flour price is printed \"$C 00@C 40\"; I read C as 6. The onions \"C0a80\" is read as 60@80. The sides and shoulders ranges (16@12, 15@10) are printed as shown.",
+ "usage": {
+  "prompt_tokens": 4465,
+  "completion_tokens": 1470,
+  "total_tokens": 5935,
+  "cost": 0.02363,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02363,
+   "upstream_inference_prompt_cost": 0.00893,
+   "upstream_inference_completions_cost": 0.0147
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 851,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 10.38,
+ "cost": 0.02363,
+ "error": null,
+ "model": "anthropic/claude-sonnet-5.5",
+ "id": "ML_sn84024207_18700310e1",
+ "extra": {}
+}

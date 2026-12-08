@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5 6\nR\t2 5\t0.437 0.266 0.566 0.439\tL\tDelaware Retail market.\tDelaware\t\tCorrected weekly by DONAVIN & POTWIN Wholesale and Retail Grocers and dealers in Country Produce.\t\n\tFLOUR\tFlour\tbest brands\t$6 50\tper bbl\tu\t1\n\tFLOUR\tFlour\tExtra Family\t5 75\tper bbl\tu\t1\n\tFLOUR\tBuckwheat Flour\t\t6 50\tper cwt\tu\t1\n\tFLOUR\tCorn Meal\t\t1 75\tper cwt\tu\t1\n\tSUNDRIES\tHard-refined Sugar\t\t$ 19\t\tu\t1\n\tSUNDRIES\tCoffee A Sugar\t\t16¾\t\tu\t1\n\tSUNDRIES\tExtra C Sugar\t\t16\t\tu\t1\n\tSUNDRIES\tBro C Sugar\t\t14\t\tu\t1\n\tSUNDRIES\tCoffee\tChoice Rio\t28\t\tu\t1\n\tSUNDRIES\tCoffee\tFair\t25\t\tu\t1\n\tSUNDRIES\tCoffee\tJava\t40\t\tu\t1\n\tSUNDRIES\tRice\tCarolina\t12½\t\tu\t1\n\tSUNDRIES\tRice\tRangoon\t11\t\tu\t1\n\tSUNDRIES\tSyrups\tDrips\t1 25\t\tu\t1\n\tSUNDRIES\tSyrups\tGolden\t1 00\t\tu\t1\n\tSUNDRIES\tSyrups\tBest Sugar House\t1 00\t\tu\t1\n\tSUNDRIES\tSyrups\tFair\t80\t\tu\t1\n\tSUNDRIES\tMackerel\tNo. 1\t3 15\t\tu\t1\n\tSUNDRIES\tMackerel\tNo. 2\t3 00\t\tu\t1\n\tSUNDRIES\tWhite Fish\t\t8 25\tper keg\tu\t1\n\tSUNDRIES\tBeans\tNavy\t2 50\tper bu\tu\t1\n\tSUNDRIES\tButter\t\t2¼@30\tper lb\tu\t1\n\tSUNDRIES\tCheese\told\t22\tper lb\tu\t1\n\tSUNDRIES\tCheese\tnew\t20\tper lb\tu\t1\n\tSUNDRIES\tEggs\t\t30\tper doz\tu\t1\n\tSUNDRIES\tLard\t\t25\tper lb\tu\t1\n\tSUNDRIES\tRaisins\t\t25\tper lb\tu\t1\n\tSUNDRIES\tPotatoes\t\t50\tper bu\tu\t1\n\tSUNDRIES\tSalt\t\t2 50\tper bbl\tu\t1\n\tSUNDRIES\tHams\tsugar-cured\t25\t\tu\t1\n\tSUNDRIES\tHams\thome-cured\t20\t\tu\t1\nR\t5 1\t0.437 0.37 0.566 0.61\tDelaware Grain Market.\tDelaware\t\tCorrected weekly by HILLS & BUCK, Proprietors of City Mills, East Delaware.\t\n\t\tWheat\t\t95@1 00\tper bu\tu\t1\n\t\tCorn\t\t65@75\tper bu\tu\t1\n\t\tOats\t\t60@70\tper bu\tu\t1\n\t\tRye\t\t75@80\tper bu\tu\t1\n\t\tClover Seed\t\t7 00@9 00\tper bu\tu\t1\n\t\tTimothy Seed\t\t3 50@4 00\tper bu\tu\t1\n\t\tFlax Seed\t\t00@2 25\tper bu\tu\t1\n\t\tFlour\t\t4 00@6 75\tper bbl\tu\t1\n\t\tCorn Meal\t\t1 80@2 25\tper cwt\tu\t1\n\t\tSalt\t\t2 40@2 75\tper bbl\tu\t1\n\t\tWater Lime\t\t2 75@3 05\tper bbl\tu\t1\n\t\tBran\t\t75@1 00\tper cwt\tu\t1\n\t\tShorts\t\t80@1 25\tper cwt\tu\t1\n\t\tMiddlings\t\t1 75@2 25\tper cwt\tu\t1\nR\t1 6\t0.437 0.487 0.566 0.652\tD\tCincinnati Live Stock Market.\tCincinnati\tJan. 10, 1870\t\t\nR\t1 6\t0.437 0.53 0.566 0.652\tD\tNew York Live Stock Market.\tNew York\tJan. 10, 1870\t\t\nN\tFlax Seed low price printed as \"00@2 25\" — likely a missing leading digit.\nN\tImages 3 and 4 contain store ads mentioning \"highest market price paid for Country Produce\" but no actual price lists — skipped.",
+ "usage": {
+  "prompt_tokens": 6238,
+  "completion_tokens": 1142,
+  "total_tokens": 7380,
+  "cost": 0.0007854,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007854,
+   "upstream_inference_prompt_cost": 0.00037428,
+   "upstream_inference_completions_cost": 0.00041112
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 6.81,
+ "cost": 0.0007854,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83035595_18700114e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

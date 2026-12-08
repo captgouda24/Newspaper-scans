@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.12 0.22 0.48 0.52\tL\tTHURSDAY MARKETS\tBeatrice\tThursday, August 31, 1922\t\t\n\t\tLOCAL\tNew wheat\t\t82c\t\tb\t1\n\t\tLOCAL\tOld wheat\t\t36c\t\tb\t1\n\t\tLOCAL\tYellow corn\t\t43c\t\tb\t1\n\t\tLOCAL\tWhite and mixed\t\t40c\t\tb\t1\n\t\tLOCAL\tOats\t\t35c\t\tb\t1\n\t\tClaussen Produce Co.\tOld roosters\t\t6c\t\tb\t1\n\t\tClaussen Produce Co.\tCream\t\t28c\t\tb\t1\n\t\tClaussen Produce Co.\tEggs\t\t15c\t\tb\t1\n\t\tClaussen Produce Co.\tHens\t\t15c\t\tb\t1\n\t\tClaussen Produce Co.\tSprings\t\t16c\t\tb\t1\n\t\tClaussen Produce Co.\tDucks\t\t10c\t\tb\t1\n\t\tClaussen Produce Co.\tGeese\t\t6c\t\tb\t1\n\t\tClaussen Produce Co.\tTurkeys\t\t26c\t\tb\t1\n\t\tCentral Co-op. Creamery Co.\tDucks\t\t10c\t\tb\t1\n\t\tCentral Co-op. Creamery Co.\tTurkeys\t\t26c\t\tb\t1\n\t\tCentral Co-op. Creamery Co.\tHens\t\t15c\t\tb\t1\n\t\tCentral Co-op. Creamery Co.\tCroilers\t\t16c\t\tb\t1\n\t\tCentral Co-op. Creamery Co.\tCream\t\t28c\t\tb\t1\n\t\tCentral Co-op. Creamery Co.\tEggs\t\t19c\t\tb\t1\n\t\tFurnished by Swift & Co.\tHens\t\t15c\t\tb\t1\n\t\tFurnished by Swift & Co.\tSprings\t\t16c\t\tb\t1\n\t\tFurnished by Swift & Co.\tEggs\t\t19c\t\tb\t1\n\t\tFurnished by Swift & Co.\tCream\t\t28c\t\tb\t1\n\t\tFurnished by Swift & Co.\tOld roosters\t\t6c\t\tb\t1\n\t\tFurnished by Swift & Co.\tDucks\t\t10c\t\tb\t1\n\t\tFurnished by Swift & Co.\tOld roosters\t\t6c\t\tb\t1\n\t\tFurnished by Swift & Co.\tGeese\t\t6c\t\tb\t1\n\t\tFurnished by Swift & Co.\tTurkeys\t\t26c\t\tb\t1\n\t\tBeatrice Creamery Co.\tSweet cream\t\t38c\t\tb\t1\n\t\tBeatrice Creamery Co.\tChurning cream\t\t28c\t\tb\t1\n\t\tBeatrice Creamery Co.\tEggs\t\t18c\t\tb\t1\nR\t2\t0.48 0.04 0.98 0.09\tD\tMarket receipts\tChicago\tThursday, August 31, 1922\t\t\nR\t2\t0.48 0.09 0.98 0.14\tD\tKansas City Live Stock\tKansas City\tAug. 31\t\t\nR\t2\t0.48 0.14 0.98 0.18\tD\tSt. Joseph Live Stock\tSt. Joseph\tAug. 31\t\t\nR\t2\t0.48 0.18 0.98 0.25\tD\tWHEAT\tChicago\tAug. 31, 1922\t\t\nR\t2\t0.48 0.25 0.98 0.30\tD\tCORN\tChicago\tAug. 31, 1922\t\t\nR\t2\t0.48 0.30 0.98 0.33\tD\tOATS\tChicago\tAug. 31, 1922\t\t\nR\t2\t0.48 0.33 0.98 0.36\tD\tKansas City Futures\tKansas City\t\t\t\nR\t2\t0.48 0.36 0.98 0.40\tD\tWHEAT\tChicago\t\t\t\nR\t2\t0.48 0.40 0.98 0.44\tD\tCORN\tChicago\t\t\t\nR\t2\t0.48 0.44 0.98 0.48\tD\tOATS\tChicago\t\t\t\nR\t2\t0.48 0.50 0.98 0.60\tD\tOmaha Cash Grain\tOmaha\tAug. 31\t\t\nR\t2\t0.48 0.60 0.98 0.65\tD\tOmaha Live Stock\tOmaha\tAug. 31\t\t\nN\tOld roosters listed twice under Swift & Co. as printed.\nN\tPrices in the LOCAL section are buying prices as implied by the context of local dealer lists.",
+ "usage": {
+  "prompt_tokens": 2348,
+  "completion_tokens": 1160,
+  "total_tokens": 3508,
+  "cost": 0.00055848,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00055848,
+   "upstream_inference_prompt_cost": 0.00014088,
+   "upstream_inference_completions_cost": 0.0004176
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 4.43,
+ "cost": 0.00055848,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84020107_19220831e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

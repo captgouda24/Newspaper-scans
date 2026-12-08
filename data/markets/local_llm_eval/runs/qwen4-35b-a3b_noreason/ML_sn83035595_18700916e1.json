@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.22 0.44 0.55 0.56\tL\t(markets)\t\t1870-09-16\t\t\n\tOats\t\t33\tper bu\tu\t1\n\tRye\t\t70\tper bu\tu\t1\n\tCorn\t\t70\tper bu\tu\t1\n\tWheat\t\t$1.00\tper bu\tu\t1\n\tFlour\t\t$6.00@$7.00\tper bbl\tu\t1\nR\t3\t0.30 0.30 0.95 0.88\tL\tMarkets. Delaware Retail Market.\tDelaware\tCorrected weekly by Donavin & Potwin\t\t\n\tFlour\tbest brands\tper bbl\t$7.00\tper bbl\tu\t1\n\tFlour\tExtra Family\tper bbl\t600\tper bbl\tu\t1\n\tFlour\tBuckwheat\tper cwt\t12½\tper cwt\tu\t1\n\tFlour\tCorn Meal\tcwt\t200\tper cwt\tu\t1\n\tSundries\tHard-refined Sugar\t\t$ 18\tper lb\tu\t1\n\tSundries\tCoffee A Sugar\t\t16½\tper lb\tu\t1\n\tSundries\tCoffee Extra C Sugar\t\t15\tper lb\tu\t1\n\tSundries\tCoffee Bro C Sugar\t\t12½\tper lb\tu\t1\n\tSundries\tCoffee Choice Rio\t\t25\tper lb\tu\t1\n\tSundries\tCoffee Fair\t\t22\tper lb\tu\t1\n\tSundries\tCoffee Java\t\t25\tper lb\tu\t1\n\tSundries\tRice (Carolina)\t\t12½\tper lb\tu\t1\n\tSundries\tRice (Rangoon)\t\t10\tper lb\tu\t1\n\tSundries\tSyrups Drips\t\t1 25\tper gal\tu\t1\n\tSundries\tSyrups Golden\t\t1 00\tper gal\tu\t1\n\tSundries\tSyrups Best Sugar House\t\t1 00\tper gal\tu\t1\n\tSundries\tSyrups Fair\t\t80\tper gal\tu\t1\n\tSundries\tMackerel No. 1\t\t3 15\tper box\tu\t1\n\tSundries\tMackerel No. 2\t\t3 00\tper box\tu\t1\n\tSundries\tWhite Fish\tper keg\t8 25\tper keg\tu\t1\n\tSundries\tBeans Navy\tper bu\t2 00\tper bu\tu\t1\n\tSundries\tButter\tper lb\t25\tper lb\tu\t1\n\tSundries\tCheese (old)\tper lb\t18\tper lb\tu\t1\n\tSundries\tCheese (new)\tper lb\t20\tper lb\tu\t1\n\tSundries\tEggs\tper doz\t20\tper doz\tu\t1\n\tSundries\tLard\tper lb\t25\tper lb\tu\t1\n\tSundries\tRaisins\tper lb\t10\tper lb\tu\t1\n\tSundries\tNew Potatoes\tper bu\t1 00\tper bu\tu\t1\n\tSundries\tSalt\tper bbl\t2 50\tper bbl\tu\t1\n\tSundries\tHams\tsugar-cured\t30\tper lb\tu\t1\n\tSundries\tHams\thome-cured\t30\tper lb\tu\t1\nR\t3\t0.55 0.42 0.95 0.50\tD\tCincinnati Live Stock Market.\tCincinnati\tSept. 12, 1870\t\t\nR\t3\t0.55 0.48 0.95 0.63\tD\tNew York Live Stock Market.\tNew York\tSept. 12, 1870\t\t\nN\tImage 2 is a tax valuation list, not a market report. Image 4 is a store advertisement, not a market report. Image 1 has no heading; prices appear in a column of miscellaneous items.",
+ "usage": {
+  "prompt_tokens": 4752,
+  "completion_tokens": 945,
+  "total_tokens": 5697,
+  "cost": 0.00062532,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00062532,
+   "upstream_inference_prompt_cost": 0.00028512,
+   "upstream_inference_completions_cost": 0.0003402
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 5.32,
+ "cost": 0.00062532,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83035595_18700916e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

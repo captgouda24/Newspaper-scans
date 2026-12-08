@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.61 0.15 0.88 0.85\tD\tMARKETS.\tSt. Louis\t1870\tWhite Olond. Su Joseph. St. Louis.\t\n\t\tWheat\t \t50 55 65 120\tper bu\tu\t1\n\t\tCorn\t \t35 50 72 81\tper bu\tu\t1\n\t\tOat\t \t25 30 35 47 3\tper bu\tu\t1\n\t\tBarley\t \t40 70 70 1.50\tper bu\tu\t1\n\t\tPotatoes\t \t50 55 30 32 40\tper bu\tu\t1\n\t\tFlour\t \t100 525 3.00 2.75 3.25 2.00 3.00\tper bbl\tu\t1\n\t\tBacon\t \t18 19 14 18\tper cwt\tu\t1\n\t\tHam\t \t20 21 19 21\tper cwt\tu\t1\n\t\tLard\t \t15 16 13 18\tper cwt\tu\t1\n\t\tButter\t \t25 25 30 23 36\tper lb\tu\t1\n\t\tEggs\t \t25 25 23 23 33 37\tper doz\tu\t1\n\t\tHide, flint\t \t8 15 17 19 20\tper cwt\tu\t1\n\t\tSalt\t \t40 30 5 7.75\tper bbl\tu\t1\n\t\tSugar\t \t8 14 20 15 18 11 15\tper cwt\tu\t1\n\t\tCoffee\t \t25 23 21 25 20 25\tper lb\tu\t1\n\t\tWool, washed\t \t35 50 47 50 51 53\tper lb\tu\t1\n\t\tDri. Apple\t \t12 8 9 6 7\tper bbl\tu\t1\n\t\tFresh Peach\t \t15 12 8 9\tper bbl\tu\t1\n\t\tNew Nails\t \t? kg. G 00 5 25\tper ?\tu\t1\n\t\tHogs, 100 lb\t \t7 10 7 7 8 8 0 9 0 3\tper cwt\tu\t1\nN\tOCR is very noisy; prices for Wheat, Corn, Oats, Barley, Potatoes, Flour, Bacon, Ham, Lard, Butter, Eggs, Hide, Salt, Sugar, Wool, Apples, Peaches, Nails, and Hogs are transcribed from the noisy text block. \"White Olond. Su Joseph. St. Louis\" likely refers to White Cloud, St. Joseph, and St. Louis.",
+ "usage": {
+  "prompt_tokens": 1873,
+  "completion_tokens": 722,
+  "total_tokens": 2595,
+  "cost": 0.000326774,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000326774,
+   "upstream_inference_prompt_cost": 0.000131834,
+   "upstream_inference_completions_cost": 0.00019494
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.51,
+ "cost": 0.000326774,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn82015486_18700113e1",
+ "extra": {},
+ "input": "ocr_text"
+}

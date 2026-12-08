@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t13 13 13\nR\t13\t0.42 0.74 0.62 0.88\tD\tThe Grain Market.\tChicago\tOct. 14\t[Gate City Leased Wire Service.]\t\nR\t13\t0.66 0.74 0.85 0.90\tD\tDaily Range of Prices.\tChicago\tOct. 14\t\nR\t13\t0.66 0.91 0.85 1.00\tD\tSt. Louis Hay Market.\tSt. Louis\tOct. 14\t\nR\t13\t0.85 0.74 0.96 0.87\tD\tChicago Live Stock.\tChicago\tOct. 14\t\nR\t13\t0.85 0.88 0.96 0.95\tL\tLocal Grain Market.\tKeokuk\tOct. 10\t\n\t\tWheat\tNo. 2, red\t$ .83\t\tu\t1\n\t\tWheat\tNo. 3, red\t.81\t\tu\t1\n\t\tWheat\tNo. 2, hard\t.94\t\tu\t1\n\t\tWhite oats\t\t.42\t\tu\t1\n\t\tMixed oats\t\t.40\t\tu\t1\n\t\tCorn\t\t.61\t\tu\t1\nR\t13\t0.85 0.95 0.96 1.00\tL\tLocal Live Stock.\tKeokuk\tOct. 10\tfurnished today by Joseph Haubert\n\t\tHogs\tGood butchers\t$5.75\t\tu\t1\n\t\tSheep\tButchers\t$2.50@4.00\t\tu\t1\n\t\tLambs\t\t$6 to $6.50\t\tu\t1\n\t\tCalves\t\t$5.00 to $6.00\t\tu\t1\nN\tNew York \"The Stock Market.\" (image 3 right column) is a financial stock report, not a produce market, so skipped. The \"RED G. GLASER / BELL PHONE\" block is a retail ad, skipped. The St. Louis Hay Market report's final line (\"prairie, $10.00 to $15.00; alfalfa, $15.00 to $17.00.\") appears at the top of the right column (image 2) rather than under its heading in the left column.",
+ "usage": {
+  "prompt_tokens": 4113,
+  "completion_tokens": 8398,
+  "total_tokens": 12511,
+  "cost": 0.0134196,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0134196,
+   "upstream_inference_prompt_cost": 0.0008226,
+   "upstream_inference_completions_cost": 0.012597
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7827,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Reka",
+ "finish": "stop",
+ "seconds": 41.62,
+ "cost": 0.0134196,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn83025182_19111015e1",
+ "extra": {}
+}

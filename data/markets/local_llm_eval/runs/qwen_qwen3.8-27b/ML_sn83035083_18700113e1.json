@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t2 2 2\nR\t2\t0.495 0.73 0.625 0.79\tL\tRAVENNA MARKET.\tRavenna\t\tBuyers pay the following prices:\t\n\t\tWheat\t\t$1 10\t\tb\t1\n\t\tRye\t\t90\t\tb\t1\n\t\tCorn\t\t70\t\tb\t1\n\t\tOats\t\t40\t\tb\t1\n\t\tBarley\t\t1 00\t\tb\t1\n\t\tFlour\t\t6 00@7 40\t\tb\t1\n\t\tPotatoes\t\t30@35\t\tb\t1\n\t\tWhite Beans\t\t1 50\t\tb\t1\n\t\tGreen Apples\t\t.75@1 00\t\tb\t1\n\t\tDried Apples\t\t10\t\tb\t1\n\t\tRags\t\t3\t\tb\t1\n\t\tHay\t\t12 00@15 00\tper ton\tb\t1\n\t\tButter\t\t25@28\t\tb\t1\n\t\tCheese\tdull\t10@14\t\tb\t1\n\t\tEggs\t\t22@25\t\tb\t1\n\t\tBeef\t\t8@9\t\tb\t1\n\t\tTallow\t\t9\t\tb\t1\n\t\tPork\t\t15@18\t\tb\t1\n\t\tHams\t\t18\t\tb\t1\n\t\tShoulders\t\t14\t\tb\t1\n\t\tSides\t\t16\t\tb\t1\n\t\tLard\t\t18\t\tb\t1\n\t\tHoney\t\t30\t\tb\t1\n\t\tBeeswax\t\t25@30\t\tb\t1\nR\t2\t0.49 0.785 0.70 0.88\tD\tMARKETS.\tCleveland\t\t\t\nR\t2\t0.49 0.88 0.70 0.93\tD\tMARKETS.\tNew York\t\t\t\nN\tImage 2 (Beecher & Seymour, \"Highest Market Price paid for all kinds of produce\") is a store ad with no price list, skipped. Top of image 1 repeats the bottom of the Ravenna Market table. Cleveland and New York reports under the MARKETS. heading are distant city markets.",
+ "usage": {
+  "prompt_tokens": 3765,
+  "completion_tokens": 4908,
+  "total_tokens": 8673,
+  "cost": 0.0101925,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0101925,
+   "upstream_inference_prompt_cost": 0.0003765,
+   "upstream_inference_completions_cost": 0.009816
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4371,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "River",
+ "finish": "stop",
+ "seconds": 21.09,
+ "cost": 0.0101925,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn83035083_18700113e1",
+ "extra": {}
+}

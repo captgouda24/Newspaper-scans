@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.08 0.02 0.48 0.22\tL\tTopeka Markets Today\tTopeka\tAug. 31\t\t\n\tCATTLE\tCows\t\t$3.00@$3.15\tper head\tu\t1\n\tCATTLE\tHeifers\t\t$3.00@$3.25\tper head\tu\t1\n\tHOGS\tLight\t\t$4.70@$4.90\tper head\tu\t1\n\tHOGS\tMedium and Heavy\t\t$4.70@$4.85\tper head\tu\t1\n\tGRAIN\tNo. 2 Wheat\tNo. 2\t63c\tper bu\tu\t1\n\tGRAIN\tNo. 2 Mixed Corn\tNo. 2\t34½c\tper bu\tu\t1\n\tGRAIN\tNo. 2 White Corn\tNo. 2\t35½c\tper bu\tu\t1\n\tGRAIN\tNo. 2 Oats\tNo. 2\t24c\tper bu\tu\t1\n\tGRAIN\tHay\t\t$5.00@$5.50\tper ton\tu\t1\n\tPRODUCE\tEggs\t\t12 cents\tper dozen\tu\t1\n\tPRODUCE\tChickens\t\t6½ cents\tper lb\tu\t1\n\tPRODUCE\tButter\t\t16 cents\tper lb\tu\t1\nR\t1\t0.15 0.23 0.48 0.30\tL\tTopeka Hide Market\tTopeka\tAug. 31\t\tPrices paid in Topeka this week\n\tGREEN SALT CURED\t\t6¼c\tper lb\tb\t1\n\tNO. 1 TALLOW\t\t3½c\tper lb\tb\t1\n\tGREEN-SALT HALF CURED\t\t5c\tper lb\tb\t1\nR\t1\t0.52 0.02 0.97 0.05\tD\tCOTTON\tGalveston, Texas\tAug. 31\t\t\nR\t2\t0.33 0.10 0.97 0.28\tD\tCotton Market\tNew York\tAug. 31\t\t\nR\t2\t0.33 0.28 0.97 0.42\tD\tButter Market\tNew York\tAug. 31\t\t\nR\t1\t0.52 0.05 0.97 0.48\tD\tRanges of Prices on Stocks\tTopeka\tAug. 31\t\tFurnished by J. C. Goings, Commission Merchant, 112 East Fifth street, Topeka, Kan., receiver and shipper of grain.\nR\t1\t0.52 0.48 0.97 0.60\tD\tRange of Prices\tTopeka\tAug. 31\t\tFurnished by J. C. Goings, Commission Merchant, 112 East Fifth street, Topeka, Kansas, receiver and shipper of grain.\nN\tTopeka Hide Market prices are net prices paid in Topeka based on Chicago and Boston quotations.\nN\tChickens price is printed as 6½ cents without a unit of measure.\nN\tRange of Prices on Stocks includes distant market tables for New York, Kansas City, and Chicago.",
+ "usage": {
+  "prompt_tokens": 3665,
+  "completion_tokens": 762,
+  "total_tokens": 4427,
+  "cost": 0.00049422,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00049422,
+   "upstream_inference_prompt_cost": 0.0002199,
+   "upstream_inference_completions_cost": 0.00027432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 5.34,
+ "cost": 0.00049422,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82016014_19000831e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

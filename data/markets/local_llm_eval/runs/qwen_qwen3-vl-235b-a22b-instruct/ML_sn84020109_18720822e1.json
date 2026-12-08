@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.81 0.26 0.95 0.54\tL\tMARKET REPORTS.\t\t\tCorrected weekly by McCoy Brothers.\t\n\t\tProduce and Provision.\tSpring Wheat\tNo. 2\t75@85\tper bushel\tb\t1\n\t\tProduce and Provision.\tYellow Corn\t\t15\tcts.\tb\t1\n\t\tProduce and Provision.\tWhite Corn\t\t20\tcts.\tb\t1\n\t\tProduce and Provision.\tOats\t\t15\tcts.\tb\t1\n\t\tProduce and Provision.\tRye\t\t25@27\tcts.\tb\t1\n\t\tProduce and Provision.\tBarley\t\t20@25\tcts.\tb\t1\n\t\tProduce and Provision.\tFlour\tbest quality Fall\t$5,50\tb\t1\n\t\tProduce and Provision.\tFlour\tSpring\t$1,00\tb\t1\n\t\tProduce and Provision.\tChickens\tlive\t$1,50@$2\tper dozen\tb\t1\n\t\tProduce and Provision.\tEggs\tper dozen\t8\tcts.\tb\t1\n\t\tProduce and Provision.\tButter\tchoice\t8@12½\tcts.\tb\t1\n\t\tProduce and Provision.\tOnions\t\t$1,00\tb\t1\n\t\tProduce and Provision.\tPotatoes\t\t30\tcts.\tb\t1\n\t\tProduce and Provision.\tCanvassed Hams\t\t14@15\tcts.\tb\t1\n\t\tProduce and Provision.\tHams\tcountry\t9\tcts.\tb\t1\n\t\tProduce and Provision.\tShoulders\t\t6\tcts.\tb\t1\n\t\tProduce and Provision.\tSides\t\t10\tcts.\tb\t1\n\t\tProduce and Provision.\tLard\t\t8\tcts.\tb\t1\n\t\tLive Stock.\tCattle\texceedingly dull. Corn fed Steers\t4@5\tcts. per pound\tb\t1\n\t\tLive Stock.\tCattle\tGrass fed Steers\t3@4\tcts.\tb\t1\n\t\tLive Stock.\tCows\tfat\t2½@3¼\tcts.\tb\t1\n\t\tLive Stock.\tHogs\t\t3\tcts.\tb\t1\n\t\tLive Stock.\tSheep\tunchanged\t$1,50@$2\tper head\tb\t1\nN\t\"Produce and Provision\" and \"Live Stock\" are subheadings under \"MARKET REPORTS.\" Prices are listed as buying prices unless specified otherwise. \"Groceries\" section includes retail prices (e.g., Sugar, Tea) and is not transcribed as it is not farm produce or livestock.",
+ "usage": {
+  "prompt_tokens": 2507,
+  "completion_tokens": 630,
+  "total_tokens": 3137,
+  "cost": 0.000991,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 720,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000991,
+   "upstream_inference_prompt_cost": 0.0004366,
+   "upstream_inference_completions_cost": 0.0005544
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 32.92,
+ "cost": 0.000991,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84020109_18720822e1",
+ "extra": {}
+}

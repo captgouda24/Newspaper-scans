@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.402 0.635 0.695 0.735\tL\tLocal Markets.\t\t\tCorrected weekly by...\t\n\t\tWheat\t\t.87\tper bu\tu\t1\n\t\tMixed corn\t\t.65\tper bu\tu\t1\n\t\tYellow corn\t\t.66\tper bu\tu\t1\n\t\tWhite corn\t\t.66\tper bu\tu\t1\n\t\tMixed oats\t\t.42\tper bu\tu\t1\n\t\tWhite oats\t\t.44\tper bu\tu\t1\nR\t3\t0.4 0.87 0.69 0.98\tL\tKansas City Live Stock Market.\tKansas City\tOct. 15.\t\t\n\t\tCattle\tReceipts, 10,000, including 1,500 southern.\t\t?\tper head\tu\t0\n\t\tCattle\tMarket steady.\t\t?\tper head\tu\t0\n\t\tCattle\tNative steers, $4.75@7.50; southern steers, $3.90@4.40; southern cows, $2.00@2.35; native cows and heifers, $2.00@4.50; stockers and feeders, $2.80@4.50; bulls, $2.00@?\tper head\tu\t0\nR\t3\t0.525 0.35 0.69 0.404\tD\tChicago Futures.\tChicago\t\t\t\nR\t3\t0.4 0.23 0.69 0.404\tD\tKansas City Cash Market.\tKansas City\t\t\t\nN\tImages 1, 2, 3, 4 all show parts of page 3; OCR hint \"distant\" for Chicago/Kansas City but only Local Markets and Kansas City Live Stock Market are transcribed as local per rules (Kansas City is a stock-yard town and report is a dealer's buying list). Chicago Futures and Kansas City Cash Market are distant. Some cattle prices in Kansas City Live Stock Market are cut off or unclear (legible=0).",
+ "usage": {
+  "prompt_tokens": 4308,
+  "completion_tokens": 493,
+  "total_tokens": 4801,
+  "cost": 0.00176394,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00176394,
+   "upstream_inference_prompt_cost": 0.00082724,
+   "upstream_inference_completions_cost": 0.0009367
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 9.12,
+ "cost": 0.00176394,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84020107_19081016e1",
+ "extra": {}
+}
