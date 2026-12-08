@@ -1,0 +1,111 @@
+{
+ "issue": "ML_sn86069533_18910226e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4225,
+   "ocr_real_words": 0.714,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.693,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_greyhound_ver01:data:sn86069533:00516998349:1891022601:0305"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1615,
+   "ocr_real_words": 0.809,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_greyhound_ver01:data:sn86069533:00516998349:1891022601:0306"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2099,
+   "ocr_real_words": 0.686,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.665,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_greyhound_ver01:data:sn86069533:00516998349:1891022601:0307"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2755,
+   "ocr_real_words": 0.758,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_greyhound_ver01:data:sn86069533:00516998349:1891022601:0311"
+  },
+  {
+   "page_seq": 5,
+   "ocr": false,
+   "note": "no OCR in the bulk file"
+  },
+  {
+   "page_seq": 6,
+   "ocr": false,
+   "note": "no OCR in the bulk file"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86069533_18910226_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.147,
+    0.247,
+    0.281,
+    0.361
+   ],
+   "ocr_hint": "MEAT MARKETS\nMbat Mabbbt\naai Ika tkaapnl call gaaoaraaai\nA lull (apply al all kind al rani",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  5,
+  6
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
