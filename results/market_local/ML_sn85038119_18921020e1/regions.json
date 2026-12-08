@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn85038119_18921020e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 5330,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5154,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5383,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6616,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.091,
+   "ocr_q": 0.747,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.803,
+     0.305,
+     0.996,
+     0.809
+    ],
+    "ocr_hint": "$6 50$j;G 75fconiruon to good S4 50\n5 75. Hogs: market slow and lower;\nselected heavies $5 80(a;5 85. fair to best\nmedium weights $5 755 80, lair to best\ncorn Y",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.0066,
+  "audit": false
+ }
+}
