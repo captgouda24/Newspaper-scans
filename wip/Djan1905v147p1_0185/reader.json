@@ -1,0 +1,85 @@
+{
+ "reader": "sonnet-5.5 single-shot + opus fix",
+ "model": "sonnet",
+ "fix_model": "opus",
+ "effort": "low",
+ "served_read": [
+  "claude-sonnet-5-5"
+ ],
+ "served_fix": [
+  "claude-opus-5-5"
+ ],
+ "key_id": "k1905",
+ "edition": "1905-01",
+ "loc_id": "jan1905v147p1",
+ "images": [
+  185,
+  186
+ ],
+ "crops_written": 60,
+ "lines": 3244,
+ "flagged": 10,
+ "fixed": 10,
+ "format_repaired": 0,
+ "kept_with_note": 1,
+ "cost_read_usd": 2.002,
+ "cost_fix_usd": 0.2362,
+ "cost_usd": 2.2381,
+ "per_side": {
+  "0185_R": {
+   "lines": 796,
+   "flagged": 7,
+   "fixed": 7,
+   "format_repaired": 0,
+   "kept_with_note": 1,
+   "reasons": {
+    "5 fields instead of 6": 1,
+    "field shift: a rating code in the notes field": 5,
+    "7 fields instead of 6": 1
+   }
+  },
+  "0185_L": {
+   "lines": 807,
+   "flagged": 0,
+   "fixed": 0,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {}
+  },
+  "0186_L": {
+   "lines": 794,
+   "flagged": 1,
+   "fixed": 1,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "capital code not in the allowed list": 1
+   }
+  },
+  "0186_R": {
+   "lines": 847,
+   "flagged": 2,
+   "fixed": 2,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "7 fields instead of 6": 2
+   }
+  }
+ },
+ "confidence": {
+  "0185_R": "C|unsure|Column 1 town unseen (used T|?); single-bar \"I\" margin mark mapped to ‖ (no exact symbol); some small capital/credit codes blurry.",
+  "0185_L": "C|unsure|Several margin marks don't map cleanly to the allowed symbols: the diagonal cigar mark, single-bar vs double-bar marks, and the crossed mark on Williams & Co. Some lines in c3_s2 are partly obscured (Rodgers, Siddall, Smith C. W., Wather). The credit on Bunn & Guthrie could be 3¼ or 3½. I chose 'Banking Town Fairfield' for Enterprise, though the print reads 'Towr'. I left a few margin symbols blank on lines where I couldn't see one, for example Bairstow.",
+  "0186_L": "C|unsure|Single-bar \"I\" coal symbol mapped to ‖; Ɔ mapped to ⊐; slanted bar to ✓; Chaney W. F. (c1_s3) partly obscured; Freeport Can Mfg./Bull Remedy ratings faint; some 3½ vs 3 readings may be off.",
+  "0186_R": "C|unsure|Several margin symbols were guesses (the five-and-ten store mark, the hash mark before Peck Geo. F., and the single-bar ice/coal mark, which I wrote as ‖). People's Traction Co. rating was unreadable, the Wenzelman-Powell Co. credit was smudged, and the town at the top of column 1 was not visible. The S|ILLINOIS line comes from the running head on the column 5 crop."
+ },
+ "missing_first_pass": {},
+ "meter": [
+  {
+   "rateLimitType": "seven_day",
+   "utilization": 0.86,
+   "status": "allowed_warning"
+  }
+ ],
+ "errors": []
+}
