@@ -1,0 +1,154 @@
+{
+ "issue": "ML_sn84028490_18841009e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6742,
+   "ocr_real_words": 0.714,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.684,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7262,
+   "ocr_real_words": 0.504,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.464,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5013,
+   "ocr_real_words": 0.671,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.632,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6041,
+   "ocr_real_words": 0.754,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.728,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7222,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4968,
+   "ocr_real_words": 0.699,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.665,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7134,
+   "ocr_real_words": 0.604,
+   "ocr_clean": 0.853,
+   "ocr_digits": 0.123,
+   "ocr_q": 0.526,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3698,
+   "ocr_real_words": 0.507,
+   "ocr_clean": 0.864,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.448,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028490_18841009_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  8
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4,
+   5,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   8
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.011,
+  "audit": false
+ }
+}
