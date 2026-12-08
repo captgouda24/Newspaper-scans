@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn97071110_18890713e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3244,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_quartz_ver02:data:sn97071110:print:1889071301:0010"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2638,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_quartz_ver02:data:sn97071110:print:1889071301:0011"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2397,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_quartz_ver02:data:sn97071110:print:1889071301:0012"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4926,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:oru:batch_oru_quartz_ver02:data:sn97071110:print:1889071301:0013"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn97071110_18890713_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.408,
+    0.339,
+    0.592,
+    0.447
+   ],
+   "ocr_hint": "Eggs.. ,,:....18 !' \" dozen\nButter... : -.20 \" ' \" pound\nCabbage. 2 \" \" \" \" '\nSpring Chickens . i, . . . $2.50 per dozen\nDucks...... V 4.50 \" \"",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
