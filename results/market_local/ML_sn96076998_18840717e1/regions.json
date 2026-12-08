@@ -1,0 +1,97 @@
+{
+ "issue": "ML_sn96076998_18840717e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3379,
+   "ocr_real_words": 0.329,
+   "ocr_clean": 0.831,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.279,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19100106-19170719:ocr:0112a"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4458,
+   "ocr_real_words": 0.372,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.349,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4460,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:RCP_19101230-19141225:ocr:0005b"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4324,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.856,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:RCP_19101230-19141225:ocr:0006a"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076998_18840717_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.05,
+    0.08,
+    0.169,
+    0.194
+   ],
+   "ocr_hint": "(Corrected Weekly.\n1 1 V . No ltimntlijr. ht tn,;i7 00.\n1ay tl'tur, rnll'T pnlpnt. jvr tturwl. 7 M.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00655,
+  "audit": false
+ }
+}
