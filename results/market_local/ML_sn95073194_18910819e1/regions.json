@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn95073194_18910819e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5794,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_magellan:FUL_19210106-19220413:ocr:0198"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5410,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19020412-19050216:ocr:0947"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2222,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3731,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.091,
+   "ocr_q": 0.857,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_magellan:FUL_19210106-19220413:ocr:0203"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18910819_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.483,
+    0.802,
+    0.605,
+    1
+   ],
+   "ocr_hint": "Cattle Common to prime. S 3 85 9 5.05\nHogs Shipping grades 4.70 A 5.50\nShxet. . .......... .......... 4.00 4.45\nWheat Cash 04K -06? Cattle Common to prime. $ 3.",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn95073194_18910819_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.477,
+    0.396,
+    0.602,
+    0.56
+   ],
+   "ocr_hint": "Er7\"\"Onranotation8 of the markets areobtained\nTuesday afternoon, and are correct and reliable\nat the time.\nWheat 70\nCorn 45\nOats ao\nDj6 K0\nJf AOusTai a $2 5063 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
