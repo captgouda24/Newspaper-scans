@@ -1,0 +1,75 @@
+{
+ "issue": "ML_sn83040340_18791031e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 3
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040340_18791031_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.31,
+    0.695,
+    0.453,
+    0.802
+   ],
+   "ocr_hint": "Cattle Native Feeders, sales at 2.'JjeX30;\nNatiicCows, $2.20e2J0.\nHogs Sides Rt $2.80X25,\nMieep Colorado, $2.25 each.\nWheat No.2,J1.12 bid; No.3,n.07K1.0SK.\nCor",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 6,
+    "box": [
+     0.439,
+     0.39,
+     0.583,
+     0.668
+    ],
+    "ocr_hint": "CATTLE Native Steers $7.00 U$ltLM\nSIIEEl' Common to Choice. 3.25 tt 4.75\nHOGS Live 3.S3 & 4.20\nCOTTON-Middling a II f\nriAiuit unoa to cnotce fuo 0 t.ta\nWHEAT Jf",
+    "distant_cities": [
+     "new york",
+     "st louis"
+    ]
+   }
+  ]
+ }
+}
