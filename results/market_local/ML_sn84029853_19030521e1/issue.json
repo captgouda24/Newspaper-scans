@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn84029853_19030521e1",
+ "pages_checked": [6],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Zoom of p6 region (0.321-0.461, 0.671-0.926) shows only telegraph news (Bible Printers' Strike, Booker Washington's Bed, Enmity Against Friars, Saloonkeepers Barred); the OCR hint's grain/cattle/hogs prices (likely a Kansas City/distant market) are not in the image. iiif_base values in regions.json point to mismatched batches (CMU, WCE, TGR), so the fetched image may not match the OCR page; possible image/OCR misalignment worth rechecking."
+}
