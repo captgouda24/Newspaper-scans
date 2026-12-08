@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn83045232_18760211e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5305,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_kingsombra_ver01:data:sn83045232:00415661964:1876021101:0424"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5501,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_kingsombra_ver01:data:sn83045232:00415661964:1876021101:0425"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4446,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.069,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_kingsombra_ver01:data:sn83045232:00415661964:1876021101:0426"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6521,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_kingsombra_ver01:data:sn83045232:00415661964:1876021101:0427"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045232_18760211_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.636,
+    0.513,
+    0.722,
+    0.607
+   ],
+   "ocr_hint": "MARKETS.\nMoney Market.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.598,
+     0.801,
+     0.77,
+     0.956
+    ],
+    "ocr_hint": "St. Louis, Feb. 10. Flour steady and un\nchanged. Wheat dull and lower 10 sen;\nfor traded sampie ot uuu xwx\nmand; No. 2 red winter $1 50; Nov. do.\n$1 35 bid. Cor",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

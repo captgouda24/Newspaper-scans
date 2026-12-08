@@ -1,0 +1,108 @@
+{
+ "issue": "ML_2018270504_18780615e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5708,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_agate_ver01:data:2018270504:00383343550:1878061501:0348"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6341,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_agate_ver01:data:2018270504:00383343550:1878061501:0349"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5111,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_agate_ver01:data:2018270504:00383343550:1878061501:0350"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5742,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_agate_ver01:data:2018270504:00383343550:1878061501:0351"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2018270504_18780615_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.034,
+    0.833,
+    0.16,
+    0.993
+   ],
+   "ocr_hint": "anteed. guaranteed. Market prices paid\nfor chickens, eggs,butter and\nwool. We keen constantly\nmi hand thebest.family lamp\noil that is made, non explo explosive,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "2018270504_18780615_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.16,
+    0.561,
+    0.289,
+    0.732
+   ],
+   "ocr_hint": "anteed. guaranteed. Market prices paid\nfor chickens, eggs,butter and\nwool. We keen constantly i\non band thebest family lamp\noil that is made, non explo-j\nsi ve.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
