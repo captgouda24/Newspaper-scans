@@ -95,7 +95,7 @@
     <div class="nav"><button id="prev">&larr; Previous</button><button id="next">Next &rarr;</button></div>
   </div>
   <div class="dots" id="dots"></div>
-  <div class="help">Keys: 1-5 choose, &larr; &rarr; move, Enter in the text box saves and moves on. Answers stay in this browser (localStorage). Spacing, commas vs periods, "@" vs "to" and "c" do not matter; judge the digits and fractions. "?" in a reading claims the digit cannot be read. The price asked about is the one for the commodity named above, in the market column named (for tables with several towns).</div>
+  <div class="help">Keys: 1-5 choose, &larr; &rarr; move, Enter in the text box saves and moves on. Answers are saved as you go; Claude can read them. <span id="dbst"></span> Spacing, commas vs periods, "@" vs "to" and "c" do not matter; judge the digits and fractions. "?" in a reading claims the digit cannot be read. The price asked about is the one for the commodity named above, in the market column named (for tables with several towns).</div>
   <div class="reveal" id="reveal" hidden></div>
 </main>
 <script>
@@ -106,7 +106,18 @@ let ans = {}; try { ans = JSON.parse(localStorage.getItem(LS) || "{}"); } catch 
 let cur = 0; try { cur = Math.min(ITEMS.length - 1, +(localStorage.getItem(LS + "-cur") || 0)); } catch (e) {}
 const $ = id => document.getElementById(id);
 const ABS = "(no price printed for this item here)";
-function save() { localStorage.setItem(LS, JSON.stringify(ans)); localStorage.setItem(LS + "-cur", cur); }
+function save() { try { localStorage.setItem(LS, JSON.stringify(ans)); localStorage.setItem(LS + "-cur", cur); } catch (e) {} }
+// Grades are also saved to the artifact's db (grades/<item id>) so Claude can read them back.
+let DB = null; const dbTimers = {};
+function push(id) { if (!DB) return; clearTimeout(dbTimers[id]); dbTimers[id] = setTimeout(() => {
+  const a = ans[id] || {}; DB.doc("grades/" + id).set({id: id, choice: a.choice || "", note: a.note || "", t: a.t || new Date().toISOString()}).catch(() => {}); }, 600); }
+(async () => { try { const db = await window.claude.use("db"); if (!db) return;
+  const snap = await db.collection("grades").get(); let changed = false;
+  snap.docs.forEach(d => { const v = d.data(); const id = v.id || d.id; if (id && !ans[id] && v.choice) { ans[id] = {choice: v.choice, note: v.note || "", t: v.t}; changed = true; } });
+  DB = db; Object.keys(ans).forEach(id => { if (!snap.docs.some(d => (d.data().id || d.id) === id)) push(id); });
+  if (changed) { save(); render(); }
+  const st = document.getElementById("dbst"); if (st) st.textContent = "Saved to this page for Claude to read.";
+} catch (e) {} })();
 function setv(el, v) { el.textContent = v === ABS ? "not printed / absent" : v; el.className = "v" + (v === ABS ? " absent" : ""); }
 function render() {
   const it = ITEMS[cur], a = ans[it.id] || {};
@@ -133,7 +144,7 @@ function render() {
 }
 function choose(c) {
   const it = ITEMS[cur]; const a = ans[it.id] || {};
-  a.choice = c; a.t = new Date().toISOString(); ans[it.id] = a; save();
+  a.choice = c; a.t = new Date().toISOString(); ans[it.id] = a; save(); push(it.id);
   if (c === "both_wrong") { render(); $("note").focus(); return; }
   render(); setTimeout(() => move(1), 150);
 }
@@ -141,7 +152,7 @@ function move(d) { cur = Math.max(0, Math.min(ITEMS.length - 1, cur + d)); save(
 document.querySelectorAll("#btns button").forEach(b => b.onclick = () => choose(b.dataset.c));
 $("prev").onclick = () => move(-1);
 $("next").onclick = () => { if (cur === ITEMS.length - 1) { $("rv").scrollIntoView(); } else move(1); };
-$("note").addEventListener("input", e => { const it = ITEMS[cur]; const a = ans[it.id] || {}; a.note = e.target.value; ans[it.id] = a; save(); });
+$("note").addEventListener("input", e => { const it = ITEMS[cur]; const a = ans[it.id] || {}; a.note = e.target.value; ans[it.id] = a; save(); push(it.id); });
 $("note").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); move(1); } e.stopPropagation(); });
 $("img").onclick = () => { const c = $("img").parentNode; c.classList.toggle("zoom");
   if (c.classList.contains("zoom")) c.scrollLeft = c.scrollWidth; };
@@ -159,9 +170,7 @@ $("dl").onclick = () => {
   const rows = [["item_id", "choice", "note"]];
   ITEMS.forEach(i => { const a = ans[i.id] || {}; rows.push([i.id, a.choice || "", a.note || ""]); });
   const blob = new Blob([rows.map(r => r.map(csvq).join(",")).join("\n") + "\n"], {type: "text/csv"});
-  const u = URL.createObjectURL(blob); const l = document.createElement("a");
-  l.href = u; l.download = "grades_cheap_adjudication.csv"; document.body.appendChild(l); l.click(); l.remove();
-  setTimeout(() => URL.revokeObjectURL(u), 1000);
+  window.claude.use("downloads").then(d => d ? d.save({filename: "grades_cheap_adjudication.csv", data: rows.map(r => r.map(csvq).join(",")).join("\n") + "\n"}) : null).catch(() => {});
 };
 const OUT = {X: "X", Y: "Y", both_wrong: "both_wrong", not_price: "neither_present", cant_tell: "illegible"};
 const NICE = {X: "X right", Y: "Y right", both_wrong: "both wrong", neither_present: "not printed", not_price: "not a price", illegible: "can't tell", cant_tell: "can't tell"};
