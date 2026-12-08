@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn2006060001_18820824e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7655,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:SHSM:SHSM_NDNP_2010:batch_gordon:SGF_19050107-19081226:ocr:0167a"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4671,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2012:batch_gaylord:CMU-2543:ocr:0127"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5819,
+   "ocr_real_words": 0.445,
+   "ocr_clean": 0.872,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.397,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:SHSM:SHSM_NDNP_2010:batch_gordon:SGF_19050107-19081226:ocr:0168a"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3594,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2012:batch_gaylord:CMU-2543:ocr:0129"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2006060001_18820824_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.047,
+    0.424,
+    0.211,
+    0.547
+   ],
+   "ocr_hint": "PRODUCE, TL Highest Prices paid for allj",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn2006060001_18820824_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.044,
+    0.83,
+    0.204,
+    0.968
+   ],
+   "ocr_hint": "BROCK WAY tCNTlti: MARKET.\nReports correct .d t vrr Ww'iu Tar by O. W\nWheat No 1 White 03\nWheat No 2 HO\n\"Wheat No 2 Red . M\n\"Wheat No 2 Spring DO\nOats white 40\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   5
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00701,
+  "audit": true
+ }
+}
