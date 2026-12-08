@@ -16,11 +16,10 @@ as you go and note the date and the reply. Contacts marked ✔ were seen on an o
   (format, cost, whether the PDFs carry OCR text).
   - ? larry@advantagearchives.com (sales; [MNHS directory](https://www.mnhs.org/preservation/directory/2995), may be
     out of date), phone 855-303-2727. The address info@AdvantageArchives.com could not be confirmed.
-- [ ] **Kansas Historical Society (KSHS).** The Kansas papers on Newspapers.com, 1854–1923. Ask whether research
-  data access, a Newspapers.com research licence, or a copy of the KSHS digital files is possible; otherwise ask
-  about microfilm loans.
+- [ ] **Kansas Historical Society (KSHS).** The Kansas papers on Newspapers.com, 1854–1923. Ask whether the Society
+  holds copies of the digital images from the partnership, or can arrange research access through Newspapers.com.
+  (Microfilm is not an option at this scale: about 7,000–10,000 reels, 2 reels per loan.)
   - ✔ KSHS.reference@ks.gov, 785-272-8681 ext. 117 ([page](https://www.kansashistory.gov/p/ask-a-research-question/10096)).
-  - Interlibrary loan: kshs.ill@ks.gov.
   - Name to ask for: the State Archives Division director.
 - [ ] **History Nebraska.** Ask for help with the Advantage library sites (Cass County, Adams Community Archives,
   Seward) and about its Newspapers.com titles.
