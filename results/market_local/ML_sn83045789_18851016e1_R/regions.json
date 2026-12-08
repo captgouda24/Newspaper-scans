@@ -1,0 +1,78 @@
+{
+ "issue": "ML_sn83045789_18851016e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 6
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045789_18851016_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.546,
+    0.266,
+    0.663,
+    0.382
+   ],
+   "ocr_hint": "Lard firmer; cish. SS 10: Nov. 597g6C2,\nclosed at 85 !i76 00; Dec, S5 975 w.\nEggs easier, at 17c.\nButter ruled Ann and quiet; creamery I&322;\nuiirj, ii$i.j.\nRec",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.451,
+     0.848,
+     0.557,
+     0.945
+    ],
+    "ocr_hint": "MARKETS BY TELEGRAPH.\nKasus City Oram xn Freicjs\nKsiits Crrr. October li",
+    "distant_cities": [
+     "kansas city"
+    ]
+   },
+   {
+    "page_seq": 1,
+    "box": [
+     0.544,
+     0.429,
+     0.729,
+     0.692
+    ],
+    "ocr_hint": "market slow; generilly steady: extra cattle.\n; M): shipping steers 4 ! t.Virt (0; stockers air!\nr-edrrs,$2 i \"31 1\": cows, bulls and mlsed $1 So\nl i4; lhrugb Te",
+    "distant_cities": [
+     "new york",
+     "st louis"
+    ]
+   }
+  ]
+ }
+}
