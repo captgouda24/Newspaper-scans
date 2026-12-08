@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn83025167_18870421e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8782,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6358,
+   "ocr_real_words": 0.769,
+   "ocr_clean": 0.883,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.693,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5136,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.895,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.72,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8560,
+   "ocr_real_words": 0.879,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025167_18870421_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.058,
+    0.337,
+    0.184,
+    0.565
+   ],
+   "ocr_hint": "CKESCO MARKET.\nJO-DAYS QUOTATION*.\nWhWt !fo. 2. 63c. Wheat No. #, 85.\nBailey, 45c to 40c.\nOats, 23c to 25c.\nCorn, 35c.\nHay. tame, $\u2022\" 00 to $5.50 Wild 84.00\nTim",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   3
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00172,
+  "audit": false
+ }
+}
