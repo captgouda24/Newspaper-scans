@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn87076843_19040325e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1904032501:0510"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1904032501:0511"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1904032501:0512"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1904032501:0513"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1904032501:0514"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1904032501:0515"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1904032501:0516"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282759:1904032501:0517"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_19040325_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.212,
+    0.605,
+    0.522,
+    0.769
+   ],
+   "ocr_hint": "Quotations from Bret Ilnrto were improving.\ngiyen in response to roll call. By the -r-Miss Minnie Schultz, daughter of\nWest Gate of tho Woild and the John Schul",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_19040325_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.655,
+    0.847,
+    0.818,
+    0.955
+   ],
+   "ocr_hint": "Jork (dressed) 55.40 toJC.26\nGeese 0o\nCuiukenB, porlb. (Uvo) (spring! gtolO\nChickens \" \"(dressed) 1C to Hi\nChickens (old) live 7 to He\nChickens (old) dressed U ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "box": [
+     0.492,
+     0.509,
+     0.652,
+     0.825
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YOKK. jrUCH 22. 1001.\nFlour Quiet and lower.\nWheat No. 2 led $1.00.\nCorn No2 yellow 'i0c.\nOats, No. 2 white 4fa.c.\nHay Quiet.\nDeeveri Steers $-",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   3,
+   4,
+   5,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
