@@ -83,6 +83,59 @@ Kansas or Iowa: Kansas's last award was 2013 and Iowa's 2018, while Nebraska has
 | – | Wisconsin; South Dakota, Idaho, New Mexico | Wisconsin: BadgerLink needs a Wisconsin library card. SD, ID and NM put their digitized papers into CA itself. | | | Nothing to add. |
 | – | NYS Historic Newspapers | 14.4M pages, rural New York ([guide](https://libguides.colgate.edu/nyshistnews)). | [robots.txt](https://www.nyshistoricnewspapers.org/robots.txt) disallows all except `archive.org_bot`; permission needed beyond fair use ([NYSL](https://nysl.nysed.gov/scandocs/rights)). | Veridian. | Off-region; permission needed. Fultonhistory.com: no API or terms, off-region. |
 
+## Advantage Archives in detail (added 2026-12-08)
+
+**Who they are.** Advantage Archives (formerly Advantage Preservation, part of the Advantage Companies, Cedar Rapids,
+Iowa) is a commercial microfilming and scanning firm. It scans a library's newspaper microfilm (or films the paper
+first) and hosts the result free to read as a "Community History Archive" ([Wikipedia](https://en.wikipedia.org/wiki/Advantage_Archives)).
+The cost is paid locally, mostly by library foundations, Friends groups and local businesses; users are not charged
+([2017 interview with the COO](https://www.theancestorhunt.com/blog/a-revealing-interview-with-advantage-preservations-coo-jeff-kiley):
+"engage local community businesses to assist with funding"; at that time about 1,300 libraries in 37 states).
+Post-1929 pages are online "with help and permission from the rights holders" (publishers).
+
+**State Historical Society of Iowa deal (2017).** SHSI lent its roughly 12M unfilmed pages to Advantage. "The state …
+retains ownership of the physical papers, microfilm and digital images", and "Advantage bears the cost of scanning
+and digitizing in exchange for potential profit" ([Infodocket](https://www.infodocket.com/2017/02/19/iowa-saving-12-million-pages-of-iowa-newspaper-history-is-hard-seeing-it-all-online-may-be-harder/),
+[SHSI](https://history.iowa.gov/research/collections/newspapers)). By 2017 Advantage held about 15M Iowa pages in
+140 collections, about 3.5M of them public domain. How much of the SHSI film is now online is unconfirmed. **The
+images belong to SHSI**, so SHSI can share them with researchers, and asking it is the most promising route to Iowa.
+
+**Who the libraries are.**
+- **Iowa** (`data/sources/advantage_archives_iowa.csv`, from the Iowa Old Press list): 208 links to 176 sites.
+  - 190 town runs touch 1870–1920; only 8 of those towns are in CA.
+  - Most sites belong to a town's public library: Postville, Lansing, Centerville, Casey, Waverly, Algona,
+    Charles City, Elkader, West Union, Le Mars, Sibley, Clarinda, Red Oak, Villisca, Winterset, Chariton and so on.
+  - Some are county-wide sites run by a county library group or historical society: Benton, Calhoun, Carroll,
+    Chickasaw, Clayton, Hamilton, Jones, Kossuth, Mills, Monona, Sac, Sioux, Tama, Warren, Winneshiek and others.
+  - `seiowa` is a multi-town site for southeast Iowa (10 towns, including Mount Pleasant, Fairfield, Keota and
+    Washington).
+  - A few are colleges (Coe, Cornell, Central, Upper Iowa, Buena Vista, Morningside, Grinnell through `drakelib`)
+    and the Cedar Rapids Gazette (`cedarrapids`, 1883 on).
+- **Nebraska** (`data/sources/advantage_archives_nebraska.csv`, from History Nebraska's list): 279 entries in 212
+  towns, from about 40 sites.
+  - About 100 towns with at least 10 title-years in 1870–1920 are not in CA.
+  - Most of the volume sits on three sites: Cass County (`casscountyne`), the Adams Community Archives
+    (`hometownadamsgagecountyne`) and the Seward library (`seward`).
+  - Many entries on the Cass County and Adams sites are a single year from a distant town, so those two sites look
+    like catch-all collections of scattered film.
+  - Then come Otoe County, Fillmore County, North Platte Genealogical Society, Central City, Polk County Historical
+    Society, Nuckolls County, Dixon County, and about 25 town libraries: Ainsworth, Albion, Atkinson, Creighton,
+    Crete Heritage Society, Humphrey, Neligh, North Bend, Oakland, Ponca, Saint Paul, Scotia, Scribner, Sidney,
+    Tilden and others.
+- **North Dakota:** the State Historical Society's whole newspaper collection (1.4M+ pages) is an Advantage site,
+  `ndarchives.historyarchives.online` ([SHSND](https://history.nd.gov/archives/whatnewspapers.html)).
+- **Kansas:** few or none found.
+
+**Who to ask for what.** Advantage has agreed not to "provide the digital content to a 3rd party without the prior
+written approval of Rights Holder" ([copyright policy](https://seward.advantage-preservation.com/copyright-policy)).
+So the ask should go to the rights holders, with Advantage copied, since Advantage would have to deliver the files:
+- for Iowa, one request to SHSI, which owns the images of its film;
+- for North Dakota, SHSND;
+- for Nebraska, the largest hosts: Cass County, the Adams Community Archives and Seward.
+
+Ask for page images and any OCR text of public-domain issues (pre-1929), for research use. Scraping 200 separate
+sites is the fallback, not the plan.
+
 ## Cross-state sources
 
 - **Internet Archive, collection `newspaperarchive`.** I checked this myself.
