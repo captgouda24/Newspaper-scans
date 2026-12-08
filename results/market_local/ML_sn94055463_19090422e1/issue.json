@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn94055463_19090422e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   9
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "No flagged regions. Page 9 (listed without OCR) does not exist: loc.gov says the issue has only 8 pages. Suspect pre-location data: the per-page iiif_base URLs in regions.json mix paths from other batches (CMU chelsea/gaylord, Custer Co. Republican), so the OCR screen may not be from this issue. Result 'no market report' is unverified."
+}
