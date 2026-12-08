@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn87091094_18780109e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6261,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_jay_ver01:data:sn87091094:00202197462:1878010901:0275"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5936,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_jay_ver01:data:sn87091094:00202197462:1878010901:0276"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6782,
+   "ocr_real_words": 0.76,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.713,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_jay_ver01:data:sn87091094:00202197462:1878010901:0277"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8048,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.767,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:vtu:batch_vtu_jay_ver01:data:sn87091094:00202197462:1878010901:0278"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87091094_18780109_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.253,
+    0.317,
+    0.396,
+    0.475
+   ],
+   "ocr_hint": "Scriptural quotations ami Old ;'- sumcm\nfacts. A spotless record as ni'-ini)- r- o(\nthe Baptist church unfiili .g -it - -at . I ICC\nits meeting, a considerate, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87091094_18780109_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.614,
+    0.44,
+    0.724,
+    0.556
+   ],
+   "ocr_hint": "The Markets.\nsw loss.\nTexas aud Gherok. 08 A 0V,\n40 00 t70 00\nllta lilt",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.582,
+     0.598,
+     0.725,
+     0.72
+    ],
+    "ocr_hint": "Wheat No. 1 Milwaukee 1 91\nCorn Mixed 0 ru\nOats .... SI 3D\nBve i 78 lO\nBarley M 8S\nBarley Halt I' 81\nBeef Osttlf Extra ,. 08 MS\nHoirs Dressed\nFloor Pennsylvania",
+    "distant_cities": [
+     "milwaukee"
+    ]
+   }
+  ]
+ }
+}
