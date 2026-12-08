@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn88077272_18831129e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7083,
+   "ocr_real_words": 0.734,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.692,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883112901:0306"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6409,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883112901:0307"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9101,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883112901:0308"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 7167,
+   "ocr_real_words": 0.718,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.661,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883112901:0309"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18831129_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.617,
+    0.39,
+    0.741,
+    0.51
+   ],
+   "ocr_hint": "COUNTRY PRODUCE.\nCome and See the New\nM Store !",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18831129_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.862,
+    0.807,
+    0.962,
+    0.962
+   ],
+   "ocr_hint": "PRODUCE\nW. W. JEFFEKSOX\nNo, 134\n18 WHERE\nGOOD GOODS\nS. II.\nHUB DELI",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18831129_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.028,
+    0.061,
+    0.165,
+    0.246
+   ],
+   "ocr_hint": "Prices of Eaton Dealers.\nCom, 43c.\nBuckwheat, 7c.\nWheat, $1.00.\nBye, per bushel, 65c.\nEggs per dozen, 25c.\nLard, per pound, 12)c.\nSalt, per barrel, fl.40.\nOats,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

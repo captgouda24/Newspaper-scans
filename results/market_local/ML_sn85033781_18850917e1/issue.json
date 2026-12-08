@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85033781_18850917e1",
+ "pages_checked": [3],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [
+   3
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 2 zoom could not be fetched: HTTP 404, and its iiif_base points to another paper's batch (sn86061215), so the OCR regions may belong to a different paper. Page 2's OCR hints (Beeves, Hogs, Wheat No. 1 White, Pork Mess, 'Cattle Best') look like a stock 'THE MARKETS' column (probably Detroit/New York/Chicago, so distant), but this could not be checked. Page 3 overview (no OCR) shows no market report. Pages 4-7 iiif_base values also point to other batches. Recheck page 2 if an image becomes available."
+}

@@ -1,0 +1,115 @@
+{
+ "issue": "ML_sn85032575_18850821e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6264,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.976,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_beetlebailey:KCC_18930106-18950705:ocr:0261"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3855,
+   "ocr_real_words": 0.973,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.986,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_beetlebailey:KCC_18930106-18950705:ocr:0265"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4136,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.787,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_beetlebailey:KCC_18930106-18950705:ocr:0267"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6718,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_beetlebailey:KCC_18930106-18950705:ocr:0269"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032575_18850821_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.85,
+    0.415,
+    0.959,
+    0.568
+   ],
+   "ocr_hint": "MARKETS BY TELEGRAPH.\nVaw York Karktt.\nNew Total. Annut lS.lSSV.\nHoney On call esar st IX per eeat: bibb\nrorein Kxehance Quiet at St SiVforsiitv\nGovernment bond",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18850821_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.852,
+    0.235,
+    0.96,
+    0.372
+   ],
+   "ocr_hint": "WICHITA MARKETS.\nWichita. live Stock Xai-kst.\nWichita, Aagatt 19.1888.\nSew rciHIng-what. No. 1 xm\nNew hlppiBr wheat, lower trades.. Xfcto\nOldmllUaa-Xo. I SOSM\nM",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
