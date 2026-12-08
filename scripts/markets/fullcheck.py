@@ -124,7 +124,13 @@ Issue {issue}: {paper}, {date} ({weekday}), {n_pages} pages. Params: {params}. W
    market (Chicago, New York, St. Louis, Kansas City, Omaha, Toledo, Cincinnati...) - record it, no rows. Retail store
    ads with prices are NOT market reports (note them only if they look like a dealer's produce list).
 4. Transcribe each local report exactly as printed, one row per printed price; never infer; unclear character = "?".
-5. Write {wd}/out/issue.json with ONE write:
+5. Work ONE PAGE AT A TIME. Images are removed from your context after a while, so as soon as you have finished a
+   page (overview, every tile, zooms) and BEFORE opening the next page, append one JSON line for it to
+   {wd}/out/pages.jsonl (shell `echo '...' >> file` is fine):
+   {{"page_seq": 1, "market_report": "none|local|distant|both", "tiles_opened": 12, "note": null, "reports": [...same
+   report objects as below, with rows...]}}
+   Never re-open a page you have recorded; never record a page you did not see.
+6. When every page has its line, write {wd}/out/issue.json with ONE write:
 {{"schema": "market_fullcheck/v1", "issue": "{issue}", "pages_checked": [1, 2, ...every page...],
  "tiles_checked": <number of tile images you opened>,
  "pages": [{{"page_seq": 1, "market_report": "none|local|distant|both", "note": null}}, ...one per page...],
@@ -133,7 +139,7 @@ Issue {issue}: {paper}, {date} ({weekday}), {n_pages} pages. Params: {params}. W
    "rows": [{{"section": null, "commodity_text": "Wheat", "grade_text": null, "price_text": "60@65", "per_text": null,
              "side": "buying|selling|unspecified", "legible": true}}]}}],
  "notes": "anything odd (missing or unreadable pages, report cut off, supplements)"}}
-6. Reply with ONE line: local reports, local price rows, distant reports, pages checked, tiles opened.
+7. Reply with ONE line: local reports, local price rows, distant reports, pages checked, tiles opened.
 """
 
 

@@ -10,7 +10,7 @@ import json, os, sys
 PROMPT = """Screen one newspaper issue for MARKET REPORTS, page by page, from low-resolution images. Do not use any OCR
 text, do not fetch or zoom anything, do not open any other image than the ones listed below. Look at the images only.
 
-Paper: {paper}, {date}. {n} pages. For each page folder below open exactly these 5 images (several in one turn is fine):
+Paper: {paper}, {date}. {n} pages. Work ONE PAGE AT A TIME, in order. For a page, open exactly these 5 images in one turn:
 overview.jpg (whole page) and q_r1c1.jpg, q_r1c2.jpg, q_r2c1.jpg, q_r2c2.jpg (top-left, top-right, bottom-left,
 bottom-right quarters, slightly overlapping).
 {pages}
@@ -23,10 +23,14 @@ paper's own town or nearby towns (or the heading names no city and it is not obv
 a big-city market (Chicago, New York, St. Louis, Kansas City, Omaha, Toledo, Cincinnati, Detroit, Liverpool...).
 Retail store advertisements with prices are NOT market reports.
 
-Write {out} with ONE write:
+Right after looking at a page's 5 images, and BEFORE opening the next page, append that page's verdict as one JSON
+line to {jsonl} (e.g. with a shell `echo '...' >> file`):
+{{"page_seq": 1, "market_report": "none|local|distant|both", "confidence": "high|medium|low", "where": "..." or null}}
+Images are removed from your context after a while, so a page not recorded at once is lost; never re-open a page you
+have recorded, and never guess a page you did not see (if an image fails to load, open it again once, alone).
+When every page has its line, write {out} with ONE write:
 {{"schema": "screen_lowres/v1", "issue": "{issue}", "model": "{tag}",
- "pages": [{{"page_seq": 1, "market_report": "none|local|distant|both", "confidence": "high|medium|low",
-            "where": "e.g. top-right quarter, column 2, under 'Home Markets'" or null}}, ...one entry per page...],
+ "pages": [ ...the page lines, one entry per page... ],
  "images_opened": <number>, "notes": null}}
 Reply with ONE line: pages with a local report, pages with a distant report, images opened."""
 
@@ -37,7 +41,8 @@ def main():
     pg = P["pages"]
     lines = "\n".join(f"  page {p['page_seq']}: {os.path.join(idir, 'pages', p['page_id'])}/" for p in pg)
     print(PROMPT.format(paper=pg[0]["paper"], date=pg[0]["pub_date"], n=len(pg), pages=lines, issue=P["task_id"],
-                        tag=tag, out=os.path.join(idir, "out", f"lowres_{tag}.json")))
+                        tag=tag, out=os.path.join(idir, "out", f"lowres_{tag}.json"),
+                        jsonl=os.path.join(idir, "out", f"lowres_{tag}.pages.jsonl")))
 
 
 if __name__ == "__main__":

@@ -29,12 +29,16 @@ for idir in a.issues:
             continue
         gpage[s] = kind if cur in ("none", kind) else "both"
     low = {}
-    for f in glob.glob(os.path.join(idir, "out", "lowres_*.json")):
-        tag = os.path.basename(f)[7:-5]
-        try:
-            low[tag] = {p["page_seq"]: p.get("market_report", "none") for p in json.load(open(f)).get("pages", [])}
-        except (ValueError, KeyError):
-            pass
+    for f in glob.glob(os.path.join(idir, "out", "lowres_*.pages.jsonl")):     # page lines, written as the reader goes
+        tag = os.path.basename(f)[7:-12]
+        m = {}
+        for line in open(f):
+            try:
+                x = json.loads(line); m[int(x["page_seq"])] = x.get("market_report", "none")
+            except (ValueError, KeyError, TypeError):
+                pass
+        if m:
+            low[tag] = m
     for pg in P["pages"]:
         s = pg["page_seq"]; d = os.path.join(idir, "pages", pg["page_id"])
         g = gpage.get(s, "none")
