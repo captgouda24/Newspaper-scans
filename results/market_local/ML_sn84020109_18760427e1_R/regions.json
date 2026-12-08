@@ -1,0 +1,71 @@
+{
+ "issue": "ML_sn84020109_18760427e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18760427_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.35,
+    0.812,
+    0.483,
+    0.905
+   ],
+   "ocr_hint": "Cattle, horses and mules, per head 15\nFootmen, per head . .. ... 10\nSheep and hogs, per head-.... 05",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.23,
+     0.522,
+     0.365,
+     0.691
+    ],
+    "ocr_hint": "The Ghicago markets reported\ndull on the 24th, but steady. Iu cat cattle, -\ntle, cattle, good to choice steers, 1,050 to 1,600\npounds average, $4.255.50 ; good\n",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
