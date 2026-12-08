@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn84020107_18981215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0260"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0261"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0262"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0263"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18981215_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.559,
+    0.722,
+    0.7,
+    1
+   ],
+   "ocr_hint": "procure ears for the shipment of grain. Th*\neereals closed c lower. Provi$i$ss de declined -\nclined declined 2^\u00ae5c. Closing priees:\nWhist\u2014Dec- ; May.dS^e.\nCoen\u2014",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18981215_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.309,
+    0.494,
+    0.45,
+    0.639
+   ],
+   "ocr_hint": "Odell markets\u2014Corn 23%c, potatoes 60c,\neggs 20c, butter 15c, hogs 3c. Odell markets\u2014Corn 23%c, potatoes 60c,\neggs 20c, butter 15c, hogs 3c.\nThe sick ones are al",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.55,
+     0.51,
+     0.693,
+     0.624
+    ],
+    "ocr_hint": "Jan.... 9.32 9 35 9.27 9.35\nMay. 9.60 9.65 9 52 9.65\nOars received at Chicago\u2014Today\u2014Wheat,\n172; corn, 436, oats, 328.\nEstimate tomorrow\u2014Wheat, 125; corn, 410;\no",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
