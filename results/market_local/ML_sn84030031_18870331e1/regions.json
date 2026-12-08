@@ -1,0 +1,72 @@
+{
+ "issue": "ML_sn84030031_18870331e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_tahoe_ver01:data:sn84030031:0022072041A:1887033101:0001"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_tahoe_ver01:data:sn84030031:0022072041A:1887033101:0002"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_tahoe_ver01:data:sn84030031:0022072041A:1887033101:0003"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_tahoe_ver01:data:sn84030031:0022072041A:1887033101:0004"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84030031_18870331_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.8,
+    0.57,
+    0.974,
+    0.809
+   ],
+   "ocr_hint": "Live STock\u2014Hogs\u2014FEstimated nnw to today. -\nday. today. 10,515 head; shipments, 4,174 head; over,\nabout \u00a34OO head; quality of to<day's rec\u00e9ipts\na little better. ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84030031_18870331_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.309,
+    0.206,
+    0.465,
+    0.298
+   ],
+   "ocr_hint": "COUNTRY PRODUCE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
