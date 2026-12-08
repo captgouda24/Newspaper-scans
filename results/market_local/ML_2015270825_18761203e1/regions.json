@@ -1,0 +1,108 @@
+{
+ "issue": "ML_2015270825_18761203e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3568,
+   "ocr_real_words": 0.744,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.205,
+   "ocr_q": 0.716,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_caliente_ver02:data:2015270825:00415668399:1876120301:1117"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4570,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_caliente_ver02:data:2015270825:00415668399:1876120301:1118"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5136,
+   "ocr_real_words": 0.777,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.163,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_caliente_ver02:data:2015270825:00415668399:1876120301:1119"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8127,
+   "ocr_real_words": 0.591,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.418,
+   "ocr_q": 0.565,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_caliente_ver02:data:2015270825:00415668399:1876120301:1120"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2015270825_18761203_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.621,
+    0.552,
+    0.784,
+    0.652
+   ],
+   "ocr_hint": "Utah Produce and\nGeneral Merchandise.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "2015270825_18761203_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.658,
+    0.416,
+    0.747,
+    0.506
+   ],
+   "ocr_hint": "Produce Vendors, &o.,\nravSS tf",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

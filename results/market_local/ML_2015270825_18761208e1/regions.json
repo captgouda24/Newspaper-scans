@@ -1,0 +1,120 @@
+{
+ "issue": "ML_2015270825_18761208e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3648,
+   "ocr_real_words": 0.749,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.182,
+   "ocr_q": 0.729,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_caliente_ver02:data:2015270825:00415668399:1876120801:1125"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4078,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_caliente_ver02:data:2015270825:00415668399:1876120801:1126"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4373,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.776,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_caliente_ver02:data:2015270825:00415668399:1876120801:1127"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4323,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_caliente_ver02:data:2015270825:00415668399:1876120801:1128"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2015270825_18761208_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.519,
+    0.363,
+    0.585,
+    0.447
+   ],
+   "ocr_hint": "Markets afford.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "2015270825_18761208_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.766,
+    0.765,
+    0.888,
+    0.851
+   ],
+   "ocr_hint": "Utah Produce and",
+   "distant_hint": false
+  },
+  {
+   "page_id": "2015270825_18761208_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.373,
+    0.766,
+    0.535,
+    0.867
+   ],
+   "ocr_hint": "Utah Produce and\nConeral Merchandise.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
