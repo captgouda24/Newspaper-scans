@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn85038115_18790415e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8471,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9258,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.763,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8028,
+   "ocr_real_words": 0.693,
+   "ocr_clean": 0.903,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.639,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7259,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18790415_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.476,
+    0.457,
+    0.713,
+    0.566
+   ],
+   "ocr_hint": "Flour, 1 per berre'l....::,! .7 ,M 7o5 00 projnpfattentib'&: '' x . v :\nFlout, pit ' hundred ' . 2 60\nWheat, efBsheV... 7569\nCorn, ;....334U B Keeps' Bresd, . C",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038115_18790415_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.477,
+    0.73,
+    0.715,
+    0.834
+   ],
+   "ocr_hint": "Ry48oo Barley 83a95u. - a- thereto' and y pitted the following .Super .Supervisors' -\n- AA'aihs-i'M; BonOHMBBi '\n'April lJr-Flour 3 30a5 25 ; Wheat 1\nii 'dfeotd",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00366,
+  "audit": false
+ }
+}
