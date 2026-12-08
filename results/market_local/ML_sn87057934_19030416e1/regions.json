@@ -1,0 +1,188 @@
+{
+ "issue": "ML_sn87057934_19030416e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2395,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2766,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2806,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3093,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4351,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3329,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4463,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4201,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87057934_19030416_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.336,
+    0.071,
+    0.494,
+    0.234
+   ],
+   "ocr_hint": "The local markets last Tuesday were\nfor butcher's cattle 2c and 3c Cattle\nprime steers 83.00 and $4.45 Ilogs\n8(5.85 and .\u2022?().95: wheat 54c corn 24c:\noats 2:!c:",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87057934_19030416_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.034,
+    0.055,
+    0.197,
+    0.185
+   ],
+   "ocr_hint": "EXIRA MARKETS-THURSDAY\nBarley 30c. HORS ,$ti.90\nOats Hay, delivered. .$5.00\nPotatoes 25c Ducks -7%c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87057934_19030416_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.637,
+    0.235,
+    0.799,
+    0.402
+   ],
+   "ocr_hint": "Markets up to Tuesday afternoon:\ncorn, ear 24c, shelled 22c, wheat 54c,\nbailey 32c, hogs $6.80, butter 14c,\neggs 12c. Markets up to Tuesday afternoon:\ncorn, ear",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   6,
+   7,
+   8
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   4,
+   6,
+   7
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01103,
+  "audit": false
+ }
+}
