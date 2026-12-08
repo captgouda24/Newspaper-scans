@@ -143,6 +143,30 @@ def push_main(batch):
     return False
 
 
+def verify(batch, n=3):
+    """Spot-check the new file's IIIF addresses: share well-formed (fix_bulk_iiif.good) and info.json of n random
+    pages (paced by loc_rate). Returns a short summary for the log and steps.tsv."""
+    import gzip as gz, random, requests, fix_bulk_iiif, loc_rate
+    src = ROOT / "data" / "markets" / "bulk_regions" / f"{batch}.jsonl.gz"
+    pages = [p for line in gz.open(src, "rt") for p in json.loads(line)["pages"]]
+    good = [p for p in pages if fix_bulk_iiif.good(p.get("iiif_base"))]
+    ok = 0
+    for p in random.Random(batch).sample(good, min(n, len(good))):
+        url = p["iiif_base"] + "/info.json"
+        loc_rate.wait(url)
+        try:
+            st = requests.get(url, timeout=60, headers={"User-Agent": bulk_prelocate.UA}).status_code
+        except Exception as e:
+            st = type(e).__name__
+        if st == 429:
+            loc_rate.backoff(url)
+        ok += st == 200
+    msg = f"iiif {len(good)}/{len(pages)} well-formed, info.json {ok}/{min(n, len(good))} ok"
+    if len(good) < 0.9 * len(pages) or ok < min(n, len(good)):
+        msg = "IIIF CHECK FAILED: " + msg
+    return msg
+
+
 def step_log(*f):
     with open(W / "steps.tsv", "a") as fh:
         fh.write("\t".join(str(x) for x in (time.strftime("%Y-%m-%dT%H:%M:%S"), *f)) + "\n")
@@ -212,10 +236,15 @@ def main():
                     time.sleep(120)
                     continue
                 pre.add(b)
+                try:
+                    chk = verify(b)
+                except Exception as e:
+                    chk = f"IIIF CHECK FAILED: {type(e).__name__}: {e}"
+                log(f"{b}: {chk}")
                 phase("push", b)
                 push_main(b)
                 dt = time.time() - t0
-                step_log("prelocate", b, n_all, n_open, round(dt))
+                step_log("prelocate", b, n_all, n_open, round(dt), chk)
                 log(f"{b}: pre-located {n_all} issues ({n_open} open tasks) in {dt:.0f} s")
             if images and b not in img:
                 wait_disk(a.min_free_gb)
@@ -228,6 +257,10 @@ def main():
                 step_log("images", b, n_all, n_open, round(time.time() - t0), r.returncode)
                 log(f"{b}: images step ended (exit {r.returncode}) in {time.time() - t0:.0f} s")
             STATE["steps"] += 1
+            if (W / "restart").exists():
+                (W / "restart").unlink()
+                log("restart requested (work/loc_prep/restart); exiting so the supervisor reloads the code")
+                return
             if a.once:
                 return
 
