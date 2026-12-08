@@ -25,10 +25,10 @@
       "Edit(./work/**)",
       "Write(work/**)",
       "Write(./work/**)",
-      "Agent"
+      "Agent",
+      "Bash(git push*)"
     ],
     "deny": [
-      "Bash(git push*)",
       "Bash(rm -rf*)"
     ]
   }

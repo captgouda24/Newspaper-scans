@@ -261,7 +261,7 @@ def lean_cmd(task, model, p):
         import lanes
         return ["claude", "-p", p, "--system-prompt", lanes.MIN_SYS, "--tools", "Read,Write,Bash",
                 "--setting-sources", "", "--strict-mcp-config", "--disable-slash-commands", "--no-session-persistence",
-                "--permission-mode", "dontAsk", "--settings", str(ROOT / ".claude" / "settings.json")] + common, ROOT
+                "--permission-mode", "dontAsk", "--settings", str(ROOT / ".claude" / "headless-settings.json")] + common, ROOT
     if task == "ads":       # exactly ads_reader_cost.cmd("opt") (the opt75 reader), with --add-dir covering this test
         NEUTRAL.mkdir(exist_ok=True)
         allow = ["Read", "Write", f"Bash(python3 -I {ROOT}/scripts/ads/fetch_page_tiles.py:*)"]
@@ -270,7 +270,7 @@ def lean_cmd(task, model, p):
                 "--permission-mode", "dontAsk", "--add-dir", str(C)] + common, NEUTRAL
     # dun: a scan-worker (Read, Write, Bash) as the Dun guide dispatches it, run headless from the repo root
     return ["claude", "-p", p, "--agent", "scan-worker", "--strict-mcp-config", "--permission-mode", "dontAsk",
-            "--settings", str(ROOT / ".claude" / "settings.json"), "--no-session-persistence"] + common, ROOT
+            "--settings", str(ROOT / ".claude" / "headless-settings.json"), "--no-session-persistence"] + common, ROOT
 
 
 def single_cmd(task, model):

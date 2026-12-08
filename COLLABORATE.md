@@ -72,7 +72,7 @@ This runs 20 headless Claude readers side by side, fed by one feeder, with no pe
 ```
 python3 scripts/overnight.py --who "Your Name" --until 07:30
 ```
-It runs local-market work with no permission prompts (only the commands in `.claude/settings.json` are allowed; pushes to main and deletions are refused). It uses each 5-hour window up to 99% and sleeps until the window resets, then starts again by itself. It stops for the week at 99.5% of the weekly limit, and stops at the time you give. It keeps the computer awake; leave it plugged in. Ctrl-C stops it and releases unread issues. Logs are in `work/overnight/`.
+It runs local-market work with no permission prompts (only the commands in `.claude/headless-settings.json` are allowed; pushes to main and deletions are refused). It uses each 5-hour window up to 99% and sleeps until the window resets, then starts again by itself. It stops for the week at 99.5% of the weekly limit, and stops at the time you give. It keeps the computer awake; leave it plugged in. Ctrl-C stops it and releases unread issues. Logs are in `work/overnight/`.
 
 In the cloud instead:
 

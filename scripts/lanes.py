@@ -70,7 +70,7 @@ prompts or schemas."""
 # Claude lanes: a replaced, short system prompt and only the Read, Write and Bash tools (no CLAUDE.md, settings
 # sources, MCP or slash commands): about 4k tokens of fixed context a turn instead of about 6.5k with
 # `--agent scan-worker` (output/cost_tests/reader_variants.md, #10). Permissions still come from
-# .claude/settings.json (--settings), so the lane's `python3 scripts/...` commands and Writes under work/ are allowed.
+# .claude/headless-settings.json (--settings), so the lane's `python3 scripts/...` commands and Writes under work/ are allowed.
 MIN_SYS = ("You are a careful transcriber of historical newspaper scans, running headless. Use the Read tool to open "
            "image files, the Write tool to write output files at the paths the user gives, and Bash only for the "
            "commands the user gives, exactly as written. Follow the user's rules exactly; never ask questions. Be brief.")
@@ -125,7 +125,7 @@ def lane_cmd(a, lane):
     if a.engine == "claude":
         return [a.cmd or "claude", "-p", p, "--system-prompt", MIN_SYS, "--tools", "Read,Write,Bash",
                 "--setting-sources", "", "--strict-mcp-config", "--disable-slash-commands", "--no-session-persistence",
-                "--permission-mode", "dontAsk", "--settings", str(ROOT / ".claude" / "settings.json"),
+                "--permission-mode", "dontAsk", "--settings", str(ROOT / ".claude" / "headless-settings.json"),
                 "--model", a.model or "opus", "--effort", a.effort, "--output-format", "stream-json", "--verbose"]
     extra = a.codex_args.split() if a.codex_args else [
         "--sandbox", "workspace-write", "-c", "sandbox_workspace_write.network_access=true",

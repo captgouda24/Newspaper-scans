@@ -138,7 +138,7 @@ def cmd(mode, p):
     if mode == "base":
         allow = [f"Bash(python3 {BASE}/*)", "Bash(python3 work/cost_tests/ads/*)", f"Write({BASE}/**)", f"Write(/{BASE}/**)"]
         return ["claude", "-p", p, "--agent", "scan-worker", "--strict-mcp-config", "--permission-mode", "dontAsk",
-                "--settings", str(ROOT / ".claude" / "settings.json"), "--allowedTools", *allow] + common, ROOT
+                "--settings", str(ROOT / ".claude" / "headless-settings.json"), "--allowedTools", *allow] + common, ROOT
     NEUTRAL_CWD.mkdir(exist_ok=True)
     tools = "Read,Write" if mode == "opt_nobash" else "Read,Write,Bash"
     allow = ["Read", "Write"] + ([] if mode == "opt_nobash" else [f"Bash(python3 -I {ROOT}/scripts/ads/fetch_page_tiles.py:*)"])

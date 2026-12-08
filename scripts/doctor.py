@@ -280,14 +280,14 @@ def check_agent(q, a, engine):
                             None: "a plain terminal (no agent detected)"}[kind]
        + f"; reader engine: {engine}" + ("" if a.engine else " (guessed; override with --engine)"))
     good = True
-    settings = ROOT / ".claude" / "settings.json"
+    settings = ROOT / ".claude" / "headless-settings.json"
     try:
         json.loads(settings.read_text(encoding="utf-8"))
-        ok(".claude/settings.json is present (headless readers run with its permissions, no prompts)")
+        ok(".claude/headless-settings.json is present (headless readers run with its permissions, no prompts)")
     except Exception as e:
         good = False
-        fail(f".claude/settings.json is missing or broken ({e.__class__.__name__}).",
-             "run `git checkout -- .claude/settings.json` (or clone the repository again), then run this again.")
+        fail(f".claude/headless-settings.json is missing or broken ({e.__class__.__name__}).",
+             "run `git checkout -- .claude/headless-settings.json` (or clone the repository again), then run this again.")
     if engine == "claude":
         if not (ROOT / ".claude" / "agents" / "scan-worker.md").exists():
             note(".claude/agents/scan-worker.md is missing: in-session feeder workers would cost more. `git checkout -- .claude`.")

@@ -147,7 +147,7 @@ MIN_SYS = ("You are a careful transcriber of historical newspaper scans, running
 def cmd(mode, p):
     if mode == "base":
         return ["claude", "-p", p, "--agent", "scan-worker", "--strict-mcp-config", "--permission-mode", "dontAsk",
-                "--settings", str(ROOT / ".claude" / "settings.json"), "--model", "opus", "--effort", "medium",
+                "--settings", str(ROOT / ".claude" / "headless-settings.json"), "--model", "opus", "--effort", "medium",
                 "--output-format", "stream-json", "--verbose"], ROOT
     if mode == "minimal":
         NEUTRAL_CWD.mkdir(exist_ok=True)

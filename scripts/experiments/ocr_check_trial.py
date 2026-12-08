@@ -13,7 +13,7 @@ textreply_q: textreply on the prevdiff issues (prepared with prepare_from).
 textreply: control for ocrcheck: the normal prompt, but the reader replies with issue.json as text (no Write call),
           to separate the saving from OCR drafts from the saving of answering in text.
 Both are run as lanes.py runs readers: claude -p --agent scan-worker --permission-mode dontAsk --settings
-.claude/settings.json --output-format stream-json --verbose; tokens are read from the stream's result event.
+.claude/headless-settings.json --output-format stream-json --verbose; tokens are read from the stream's result event.
 The model never sees the reference (it is read only by `score`, after the runs). Work dir:
 work/cost_tests/ocr_ideas/trial/<mode>/<id>; results output/cost_tests/ocr_check_trial.json.
 """
@@ -225,7 +225,7 @@ def run(mode, ids):
         prompt = build_prompt(mode, tid, W)
         open(os.path.join(W, "prompt.txt"), "w").write(prompt)
         cmd = ["claude", "-p", prompt, "--agent", "scan-worker", "--strict-mcp-config", "--permission-mode", "dontAsk",
-               "--settings", os.path.join(L.ROOT, ".claude", "settings.json"), "--model", "opus",
+               "--settings", os.path.join(L.ROOT, ".claude", "headless-settings.json"), "--model", "opus",
                "--output-format", "stream-json", "--verbose"]
         t0 = time.time()
         r = subprocess.run(cmd, capture_output=True, text=True, cwd=L.ROOT, timeout=1800)

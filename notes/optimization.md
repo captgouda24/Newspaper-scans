@@ -96,7 +96,7 @@ The target is about 3 turns per issue:
 2. write `issue.json` with one write;
 3. one command that validates, submits and hands out the next issue (`feeder.py finish <id> --next`).
 
-Avoid commands the sandbox refuses (`cd`, `&&`, pipes, heredocs, `python -c`). Each refusal costs a turn. The headless permission list (`.claude/settings.json`) allows only plain `python3 scripts/...` commands.
+Avoid commands the sandbox refuses (`cd`, `&&`, pipes, heredocs, `python -c`). Each refusal costs a turn. The headless permission list (`.claude/headless-settings.json`) allows only plain `python3 scripts/...` commands.
 
 ### 5a. In production since 2026-12-07: the "combined" reader (Claude lanes)
 
@@ -106,7 +106,7 @@ Tested on the 13-issue set first (`output/cost_tests/reader_variants.md`), then 
   writes its cache with the 1-hour lifetime at 2x the input price; the 5-minute one costs 1.25x. -23% on its own.
 - **Minimal headless reader:** `--system-prompt` (3 lines, replacing Claude Code's), `--tools Read,Write,Bash`,
   `--setting-sources ""`, `--strict-mcp-config`, `--disable-slash-commands`, `--no-session-persistence`; permissions
-  still from `--settings .claude/settings.json --permission-mode dontAsk` (checked: `python3 scripts/...` and Writes
+  still from `--settings .claude/headless-settings.json --permission-mode dontAsk` (checked: `python3 scripts/...` and Writes
   under `work/` are allowed, no CLAUDE.md is loaded). First turn about 4k tokens instead of 6.5k.
 - **Pre-fetched zooms at 75% linear size** (image tokens scale with area); zooms a reader fetches itself stay full size.
 - **Compact output:** Claude lanes write tab-separated `<work dir>/issue.tsv`; `feeder.py finish --tsv` converts it to

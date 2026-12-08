@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 scripts/*)",
+      "Bash(python3 -I scripts/*)",
+      "Bash(python3 /*/scripts/*)",
+      "Bash(python3 -I /*/scripts/*)",
+      "Bash(python scripts/*)",
+      "Bash(python -I scripts/*)",
+      "Bash(py scripts/*)",
+      "Bash(py -I scripts/*)",
+      "Bash(git pull*)",
+      "Bash(git status*)",
+      "Bash(git log*)",
+      "Bash(ls*)",
+      "Bash(cat work/*)",
+      "Bash(head *)",
+      "Bash(tail *)",
+      "Bash(cp work/*)",
+      "Bash(mkdir -p work/*)",
+      "Read",
+      "Glob",
+      "Grep",
+      "Edit(work/**)",
+      "Edit(./work/**)",
+      "Write(work/**)",
+      "Write(./work/**)",
+      "Agent"
+    ],
+    "deny": [
+      "Bash(git push*)",
+      "Bash(rm -rf*)"
+    ]
+  }
+}

@@ -9,7 +9,7 @@ What it does, in a loop, until --until (local time) or Ctrl-C:
   2. Starts the local-markets feeder (claims issues, checks them against the OCR, finishes empty ones, sets how many
      readers to run from your meter) set to use this 5-hour window up to --stop-at percent.
   3. Starts Claude Code headless (`claude -p`) with work/overnight_prompt.md. Permission prompts are off
-     (--permission-mode dontAsk): only the actions allowed in .claude/settings.json can run, anything else is refused
+     (--permission-mode dontAsk): only the actions allowed in .claude/headless-settings.json can run, anything else is refused
      instead of waiting for you. So it never stalls on a question.
   4. When Claude stops (window used up, limit hit, or any error), it stops the feeder and goes back to 1. Readers that
      were cut off are handed out again on the next round; nothing is lost.
@@ -153,7 +153,7 @@ def main():
         time.sleep(5)
         # --settings loads the allow list even where the folder was never "trusted" in an interactive session
         # (project settings are otherwise ignored by `claude -p` there, and every tool call would be refused)
-        cmd = [a.claude, "-p", prompt, "--permission-mode", "dontAsk", "--settings", str(ROOT / ".claude" / "settings.json"),
+        cmd = [a.claude, "-p", prompt, "--permission-mode", "dontAsk", "--settings", str(ROOT / ".claude" / "headless-settings.json"),
                "--model", a.model, "--effort", a.effort,
                "--output-format", "stream-json", "--verbose"]
         log(logf, f"run {runs}: starting Claude ({a.model}, effort {a.effort})")
