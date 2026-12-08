@@ -1,0 +1,91 @@
+{
+ "issue": "ML_sn85038153_19020415e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6002,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5666,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5719,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4405,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038153_19020415_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.704,
+    0.024,
+    0.824,
+    0.211
+   ],
+   "ocr_hint": "Corrected by Carter Brothers.\nRETAIL auYiaa r ricks.\nBacon, smoked. 10c\nBeeswax, 80c\nBatter, choice yellow 18417c.\nYoung chickens, live, per t. 9c.\nEggs, per do",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00342,
+  "audit": false
+ }
+}
