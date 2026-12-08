@@ -1,0 +1,97 @@
+{
+ "issue": "ML_sn96076998_18820720e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3496,
+   "ocr_real_words": 0.267,
+   "ocr_clean": 0.77,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.21,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0588b"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4617,
+   "ocr_real_words": 0.315,
+   "ocr_clean": 0.849,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.273,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0589b"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3226,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TMP_19081009-19091230:ocr:0051a"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3238,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076998_18820720_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.718,
+    0.837,
+    0.831,
+    0.975
+   ],
+   "ocr_hint": "Flour, perbbl., $7.2.\"5a$7.75.\nMeal, per ewt, $2.25.\nCorn, ier bushel, $1.10.\nOats, per buM G8a70e.\nFeed, per ton, $3G.(0a$'38.00\nHay, per ton, $20.00.\nMess Por",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00686,
+  "audit": false
+ }
+}
