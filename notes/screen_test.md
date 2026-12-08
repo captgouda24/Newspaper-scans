@@ -1,7 +1,7 @@
 # Screening test: can a cheap pass find the market-report pages? (2026-12-08)
 
-The gold standard is a full-resolution read of every tile (`out/issue.json`). There are 50 issues and 330 pages, with
-25 pages carrying a local report and 52 carrying any market report. The issues are 15 Wichita 1887 issues plus 35
+The gold standard is a full-resolution read of every tile (`out/issue.json`). There are 50 issues and 334 pages, with
+26 pages carrying a local report and 53 carrying any market report. The issues are 15 Wichita 1887 issues plus 35
 spread across the five states and 1870–1921. The scorer is `scripts/markets/screen_test/score.py`, and the per-page
 table is `data/markets/screen_test_scores.csv`.
 
@@ -9,8 +9,8 @@ table is `data/markets/screen_test_scores.csv`.
 
 | method | pages | recall | false alarms |
 |---|---|---|---|
-| LoC OCR regions (queue's prelocate), any region | 330 | 20/25 (80%) | 33 |
-| … OCR band good | 287 | 18/21 (86%) | 28 |
+| LoC OCR regions (queue's prelocate), any region | 334 | 21/26 (81%) | 33 |
+| … OCR band good | 291 | 19/22 (86%) | 28 |
 | … OCR band fair | 36 | 2/4 (50%) | 4 |
 | tesseract price-block screen (Wichita only so far) | 128 | 2/3 | 10 |
 | low-res Haiku, "local" verdict | 223 | 15/16 | **0** |
@@ -19,7 +19,7 @@ table is `data/markets/screen_test_scores.csv`.
 | LoC OCR on the same 224 pages | 224 | 15/16 | 28 |
 
 For any market report, local or distant, recall was 36/37 for Haiku, 35/37 for Sonnet and 35/37 for Opus, with 1 to 4
-false alarms each. LoC OCR found 39/52, with 14 false alarms.
+false alarms each. LoC OCR found 40/53, with 14 false alarms.
 
 - All three models missed the same page, Wichita 1887-03-23 p8. It is a one-sentence news item quoting mill wheat
   and corn prices, not a price list, so it is arguably not a market report at all.
