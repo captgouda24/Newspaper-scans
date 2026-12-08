@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.07 0.93 0.18 0.88\tL\tNORTH PLATTE MARKETS.\tNorth Platte\tCorrected Weekly\t\t\n\t\tCorn\tper cwt\t$85@90\tb\t1\n\t\tOats\tper cwt\t115@110\tb\t1\n\t\tChopped Feed\tper cwt\t1.10\tb\t1\n\t\tShorts\tper cwt\t85@100\tb\t1\n\t\tBran\tper cwt\t.10\tb\t1\n\t\tSunbeam\tper cwt\t3.50\tb\t1\n\t\tOther Nebraska brands\tper cwt\t2.00@3.50\tb\t1\n\t\tMinneapolis\tper cwt\t4.00\tb\t1\n\t\tButter\tper box\t20\tb\t1\n\t\tCreamery\tper box\t25\tb\t1\n\t\tEggs\tper dozen\t50\tb\t1\n\t\tPotatoes\tper bushel\t50\tb\t1\n\t\tBeans\tper bushel\t2.25\tb\t1\n\t\tCabbage\tper lb\t.03\tb\t1\n\t\tSpring Chickens\t\t25 to 40c\tb\t1\nN\tThe heading \"NORTH PLATTE MARKETS.\" suggests a local market report for North Platte.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1438,
+  "completion_tokens": 314
+ },
+ "finish": "stop",
+ "seconds": 178.1,
+ "ttft_s": 73.9,
+ "prefill_tok_s": 19.4,
+ "decode_tok_s": 3.01,
+ "cost": 0,
+ "model": "google/gemma-4-E4B-it",
+ "id": "ML_2010270502_18851107e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   698,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 10.52,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 8.0
+ }
+}

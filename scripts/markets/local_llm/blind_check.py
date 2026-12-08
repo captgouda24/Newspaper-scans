@@ -14,8 +14,8 @@ ap.add_argument("--n", type=int, default=40); ap.add_argument("--seed", type=int
 a = ap.parse_args()
 rng = random.Random(a.seed)
 cands = []
-for f in sorted((RUNS / a.tag).glob("*.json")):
-    tid = f.stem
+names = sorted(p.name for p in ISSUES.iterdir()) if a.tag == "queue_ref" else sorted(f.stem for f in (RUNS / a.tag).glob("*.json"))
+for tid in names:
     R, G = st.load_issue(tid, a.ref), st.load_issue(tid, a.tag)
     if not R or not G:
         continue

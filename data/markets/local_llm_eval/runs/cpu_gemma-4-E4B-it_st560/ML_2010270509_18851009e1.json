@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.001 0.807 0.187 1.0\tL\tMARKET REPORT.\t\t\t\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\n\t\tRye\t\t40\t\t\tb\t1\n\t\tOats\t\t30\t\t\tb\t1\n\t\tCorn\t\t30\t\t\tb\t1\n\t\tBarley\t25@30\t\t\tb\t1\n\t\tPotatoes\t\t25\t\t\tb\t1\n\t\tOnions\t\t1.00\t\t\tb\t1\n\t\tButter\t\t10\t\t\tb\t1\n\t\tEggs\t\t08\t\t\tb\t1\n\t\tFlour\t2.00@3.25\t\t\tb\t1\n\t\tHay\t\t2.50\t\t\tb\t1\n\t\tGreen hides\t\t05\t\t\tb\t1\n\t\tDry hides\t\t08\t\t\tb\t1\n\t\tDeans\t\t25\t\t\tb\t1\n\t\tDressed Hogs\t\t25\t\t\tb\t1\nR\t2\t0.019 0.139 0.196 0.43\tL\tCaught-on-the-Fly.\t\t\t\n\t\tRye\t\t25 cts.\t\t\tb\t1\n\t\tOats\t\t16 cts.\t\t\tb\t1\n\t\tEggs\t\t10 cts.\t\t\tb\t1\n\t\tWheat\t\t40 cts.\t\t\tb\t1\n\t\tFat steers\t\t$3.\t\t\tb\t1\n\t\tButter\t\t12 1/2 cts.\t\t\tb\t1\n\t\tHogs\t\t$2.50 and 2.75.\t\t\tb\t1\n\t\tFat cows\t\t$2.50 and $2.60.\t\t\tb\t1",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2011,
+  "completion_tokens": 454
+ },
+ "finish": "stop",
+ "seconds": 163.0,
+ "ttft_s": 25.8,
+ "prefill_tok_s": 77.9,
+ "decode_tok_s": 3.3,
+ "cost": 0,
+ "model": "google/gemma-4-E4B-it",
+ "id": "ML_2010270509_18851009e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   620,
+   911
+  ],
+  [
+   591,
+   1362
+  ]
+ ],
+ "rss_peak_gb": 10.98,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.2
+ }
+}

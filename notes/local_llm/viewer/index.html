@@ -1,0 +1,178 @@
+<meta charset="utf-8">
+<title>Market Reader Check</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a checking desk for transcriptions
+   IDEA a "Price Current" ledger: the printed report beside a ruled sheet with one column per reader
+   PICTURE the newspaper crops themselves, large, next to the aligned ledger
+   COLOUR white ground, ink, teal for agreement with the gold, vermilion for a different price, amber for a missed row
+   TYPE Libre Caslon Text (titles, like the papers' headings) + Inter
+   LAYOUT laptop: picker bar on top, crops left 45%, ledger right; phone: picker, crops, ledger stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1214);--ink:light-dark(#15171a,#e7e9ea);--mute:light-dark(#5b6168,#9aa3ab);--rule:light-dark(#dfe2e5,#2a3035);--panel:light-dark(#f5f6f7,#171b1e);--same:light-dark(#0b5d63,#5cc2c9);--sameb:light-dark(#e3f1f2,#123336);--diff:light-dark(#b8370f,#ff8a62);--diffb:light-dark(#fbe7df,#3a1d13);--miss:light-dark(#8a5a00,#f0b84a);--missb:light-dark(#fdf2d8,#33280f);--extra:light-dark(#4a4f8c,#a9adf0);--extrab:light-dark(#ecedf8,#22243d)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+header{padding-block:22px 14px;border-bottom:1px solid var(--rule)}
+h1{font:700 clamp(26px,3.4vw,38px)/1.08 "Libre Caslon Text",Georgia,serif;letter-spacing:-.02em;margin:0 0 4px}
+.sub{color:var(--mute);margin:0;max-width:75ch}
+.bar{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;padding-block:12px;border-bottom:1px solid var(--rule);position:sticky;top:0;background:var(--bg);z-index:5}
+select,input[type=search],button{font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:6px;padding:7px 10px;min-height:40px}
+select#pick{max-width:min(100%,560px)}
+button{cursor:pointer}
+button:hover,select:hover{border-color:var(--mute)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--same);outline-offset:1px}
+.tog{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;color:var(--mute);font-size:14px}
+.tog label{display:inline-flex;gap:5px;align-items:center;white-space:nowrap}
+.pos{color:var(--mute);font-size:14px;white-space:nowrap}
+.head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 24px;align-items:end;padding-block:18px 10px}
+h2{font:700 clamp(20px,2.4vw,28px)/1.15 "Libre Caslon Text",Georgia,serif;margin:0;letter-spacing:-.01em}
+.meta{color:var(--mute);font-size:14px;margin-top:3px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--rule);border-radius:999px;padding:3px 10px;font-size:13px;white-space:nowrap}
+.chip b{font-variant-numeric:tabular-nums}
+.main{display:grid;grid-template-columns:minmax(0,45fr) minmax(0,55fr);gap:24px;padding-block:6px 40px;align-items:start}
+.crops{position:sticky;top:76px;max-height:calc(100svh - 92px);overflow:auto;border:1px solid var(--rule);border-radius:8px;background:var(--panel);padding:10px}
+.crop{margin:0 0 14px}
+.crop canvas{width:100%;height:auto;display:block;background:#fff;cursor:zoom-in;border-radius:3px}
+.crop figcaption{font-size:13px;color:var(--mute);margin-top:4px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mute);margin:0 0 10px}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:5px}
+.scroll{overflow-x:auto;border:1px solid var(--rule);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:5px 8px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+th{font-weight:600;font-size:13px;background:var(--panel);white-space:nowrap}
+td.com{font-weight:500}
+td.g{color:var(--mute)}
+td.p{white-space:nowrap;font-variant-numeric:tabular-nums}
+td.p small{color:var(--mute);margin-left:4px;font-size:12px}
+td.same{background:var(--sameb);color:var(--same)}
+td.diff{background:var(--diffb);color:var(--diff);font-weight:600}
+td.miss{background:var(--missb);color:var(--miss)}
+td.extra{background:var(--extrab);color:var(--extra)}
+td.none{color:var(--rule)}
+tr.x td.com,tr.x td.g{font-style:italic}
+.empty{padding:16px;color:var(--mute)}
+h3{font:600 15px/1.3 Inter,sans-serif;margin:22px 0 8px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px 18px;font-size:14px}
+.cols div b{display:block;font-weight:600}
+.cols div span{color:var(--mute)}
+.check{border-left:3px solid var(--rule);padding:4px 10px;margin:6px 0;font-size:14px}
+.check.w{border-color:var(--same)}.check.l{border-color:var(--diff)}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.82);z-index:20;overflow:auto;padding:max(16px,env(safe-area-inset-top,0px)) 16px;cursor:zoom-out}
+.lb canvas{display:block;margin:0 auto;max-width:none;background:#fff}
+.load{padding:40px 0;color:var(--mute)}
+@media(max-width:860px){.main{grid-template-columns:minmax(0,1fr)}.crops{position:static;max-height:none}.head{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:5px 5px}select#pick{width:100%}}
+</style>
+
+<header class="band">
+  <h1>Market reader check</h1>
+  <p class="sub">210 newspaper issues from the market_local eval. Each issue shows the crops the readers saw and every price row, lined up against the Opus 5.5 reading (the gold).</p>
+</header>
+<div class="bar band">
+  <button id="prev" aria-label="Previous issue">← Prev</button>
+  <select id="pick" aria-label="Issue"></select>
+  <button id="next" aria-label="Next issue">Next →</button>
+  <select id="filter" aria-label="Filter">
+    <option value="all">All issues</option><option value="pos">With local rows</option><option value="neg">No local report (reference)</option>
+    <option value="dev">Dev split</option><option value="test">Test split</option><option value="checked">Hand-checked rows</option>
+  </select>
+  <select id="sort" aria-label="Sort">
+    <option value="id">Sort: by id</option><option value="qwen4">Sort: Qwen4 agreement, low first</option><option value="prod">Sort: production agreement, low first</option><option value="date">Sort: by date</option>
+  </select>
+  <span class="pos" id="pos"></span>
+  <div class="tog" id="tog"></div>
+</div>
+<main class="band" id="view"><div class="load" id="load">Loading data…</div></main>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+let D=null,list=[],cur=0,onlyDiff=false;
+const shown=new Set(["opus","prod","qwen4","sonnet","haiku"]);
+const label={same:"same as Opus",diff:"different price",miss:"row missing",extra:"row Opus doesn't have"};
+
+async function load(){
+  try{
+    const r=await fetch("data.json");const total=+r.headers.get("content-length")||0;
+    const rd=r.body.getReader();let got=0,parts=[];
+    for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;$("#load").textContent=`Loading data… ${(got/1e6).toFixed(1)} MB${total?" of "+(total/1e6).toFixed(1):""}`;}
+    D=JSON.parse(new TextDecoder().decode(await new Blob(parts).arrayBuffer()));
+  }catch(e){$("#load").textContent="Could not load data.json ("+e.message+").";return}
+  $("#tog").innerHTML=D.readers.map(r=>`<label><input type="checkbox" data-k="${r.key}" checked>${esc(r.name)}</label>`).join("")+`<label><input type="checkbox" id="od">Only disagreements</label>`;
+  $("#tog").addEventListener("change",e=>{const k=e.target.dataset.k;if(k){e.target.checked?shown.add(k):shown.delete(k)}else onlyDiff=e.target.checked;render()});
+  rebuild();
+  const h=decodeURIComponent(location.hash.slice(1));const i=list.findIndex(x=>x.id===h);go(i>=0?i:0);
+}
+function rebuild(){
+  const f=$("#filter").value,s=$("#sort").value;
+  list=D.issues.filter(x=>f==="all"||x.set===f||x.split===f||(f==="checked"&&x.checks.length));
+  const sc=(x,k)=>x.scores[k]==null?-1:x.scores[k];
+  if(s==="qwen4"||s==="prod")list.sort((a,b)=>sc(a,s)-sc(b,s));
+  else if(s==="date")list.sort((a,b)=>a.date.localeCompare(b.date));
+  else list.sort((a,b)=>a.id.localeCompare(b.id));
+  $("#pick").innerHTML=list.map((x,i)=>`<option value="${i}">${esc(x.date)} · ${esc(x.paper.replace(/\s*\(.*$/,"").slice(0,40))} · ${esc(x.id)}</option>`).join("");
+}
+function go(i){
+  if(!list.length){$("#view").innerHTML='<div class="empty">No issues match this filter.</div>';$("#pos").textContent="0 issues";return}
+  cur=(i+list.length)%list.length;$("#pick").value=cur;
+  $("#pos").textContent=`${cur+1} of ${list.length}`;
+  history.replaceState(null,"","#"+list[cur].id);render();
+}
+function render(){
+  const x=list[cur];if(!x)return;
+  const R=D.readers.filter(r=>shown.has(r.key));
+  const chips=D.readers.filter(r=>r.key!=="opus").map(r=>`<span class="chip">${esc(r.name)}: <b>${x.scores[r.key]==null?"no usable reply":x.scores[r.key]+"%"}</b></span>`).join("");
+  const opusRows=x.rows.filter(t=>t.cells.opus).length;
+  let rows=x.rows.map(t=>{
+    const extra=!t.cells.opus;
+    const cells=R.map(r=>{
+      const c=t.cells[r.key];
+      if(c){const cls=c[2]==="gold"?"":c[2]==="same"?"same":c[2]==="diff"?"diff":"extra";return `<td class="p ${cls}" title="${esc(label[cls]||"")}">${esc(c[0])}${c[1]?`<small>${esc(c[1])}</small>`:""}</td>`}
+      if(!extra&&r.key!=="opus"&&!x.missing.includes(r.key))return `<td class="p miss" title="row missing">—</td>`;
+      return `<td class="p none">·</td>`;
+    });
+    const dis=extra||R.some(r=>r.key!=="opus"&&(!t.cells[r.key]?!x.missing.includes(r.key):t.cells[r.key][2]!=="same"));
+    return {dis,html:`<tr class="${extra?"x":""}"><td class="com">${esc(t.com)}</td><td class="g">${esc(t.grade)}</td><td class="p">${esc(t.page)}</td>${cells.join("")}</tr>`};
+  });
+  if(onlyDiff)rows=rows.filter(r=>r.dis);
+  const table=x.rows.length?`<div class="scroll"><table><thead><tr><th>Commodity</th><th>Grade</th><th>Pg</th>${R.map(r=>`<th>${esc(r.name.replace(" (gold)",""))}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>r.html).join("")||`<tr><td colspan="${3+R.length}" class="empty">No disagreements in the shown columns.</td></tr>`}</tbody></table></div>`
+    :`<div class="empty">No reader recorded a local price row in this issue.</div>`;
+  const dist=D.readers.map(r=>`<div><b>${esc(r.name)}</b><span>${x.missing.includes(r.key)?"no usable reply":(x.distant[r.key]||[]).map(esc).join("; ")||"none"}</span></div>`).join("");
+  const notes=D.readers.filter(r=>x.notes[r.key]).map(r=>`<div><b>${esc(r.name)}</b><span>${esc(x.notes[r.key])}</span></div>`).join("");
+  const checks=x.checks.map(c=>{const w=c.verdict==="Opus right"?"w":/right/.test(c.verdict)?"l":"";return `<div class="check ${w}"><b>${esc(c.commodity)}${c.grade?" ("+esc(c.grade)+")":""}</b>: Opus <i>${esc(c.opus??"no row")}</i> vs ${esc(c.vs)} <i>${esc(c.other??"no row")}</i> → <b>${esc(c.verdict)}</b>. Print says ${esc(c.print||"?")}. ${esc(c.note||"")}</div>`}).join("");
+  $("#view").innerHTML=`
+    <div class="head"><div><h2>${esc(x.paper.replace(/\s*\d{4}-\d{4}$/,""))}</h2>
+      <div class="meta">${esc(x.date)} · ${esc(x.state)} · ${esc(x.id)} · ${x.set==="neg"?"no local report in the production reading":"local rows in the production reading"} · ${esc(x.split)} split · production read by ${esc(x.orig)}</div></div>
+      <div class="chips">${chips}</div></div>
+    <div class="main">
+      <div class="crops" id="crops">${x.zooms.map((z,i)=>`<figure class="crop"><canvas data-i="${i}" width="${z.w}" height="${z.h}" aria-label="Crop ${i+1}, page ${z.page}"></canvas><figcaption>Crop ${i+1} · page ${z.page} · box ${z.box.map(v=>(+v).toFixed(2)).join(" ")}${z.kind==="extra"?" · extra zoom of a report outside the OCR regions":""} · click to enlarge</figcaption></figure>`).join("")}</div>
+      <div>
+        <div class="legend"><span><i class="sw" style="background:var(--sameb);border:1px solid var(--same)"></i>same as Opus</span><span><i class="sw" style="background:var(--diffb);border:1px solid var(--diff)"></i>different price</span><span><i class="sw" style="background:var(--missb);border:1px solid var(--miss)"></i>row missing</span><span><i class="sw" style="background:var(--extrab);border:1px solid var(--extra)"></i>row Opus doesn't have (italic)</span></div>
+        ${table}
+        <div class="meta" style="margin-top:6px">${opusRows} Opus rows · % = row agreement with Opus (F1 on commodity + grade + price)</div>
+        ${checks?`<h3>Hand-checked against the print</h3>${checks}`:""}
+        <h3>Distant (big-city) reports recorded</h3><div class="cols">${dist}</div>
+        ${notes?`<h3>Readers' notes</h3><div class="cols">${notes}</div>`:""}
+      </div>
+    </div>`;
+  const img=new Image();img.onload=()=>{document.querySelectorAll("#crops canvas").forEach(c=>{const z=x.zooms[+c.dataset.i];c.getContext("2d").drawImage(img,0,z.y,z.w,z.h,0,0,z.w,z.h);c.onclick=()=>enlarge(c)})};img.src=x.img;
+}
+function enlarge(c){
+  const lb=document.createElement("div");lb.className="lb";const k=document.createElement("canvas");
+  const s=Math.max(1,Math.min(2,(innerWidth-32)/c.width));k.width=c.width;k.height=c.height;k.style.width=c.width*s+"px";
+  k.getContext("2d").drawImage(c,0,0);lb.appendChild(k);lb.onclick=()=>lb.remove();document.body.appendChild(lb);
+}
+$("#prev").onclick=()=>go(cur-1);$("#next").onclick=()=>go(cur+1);
+$("#pick").onchange=e=>go(+e.target.value);
+$("#filter").onchange=()=>{rebuild();go(0)};$("#sort").onchange=()=>{const id=list[cur]?.id;rebuild();const i=list.findIndex(x=>x.id===id);go(i>=0?i:0)};
+addEventListener("keydown",e=>{if(e.target.closest("select,input"))return;if(e.key==="ArrowRight")go(cur+1);if(e.key==="ArrowLeft")go(cur-1);if(e.key==="Escape")document.querySelector(".lb")?.remove()});
+addEventListener("hashchange",()=>{const i=list.findIndex(x=>x.id===decodeURIComponent(location.hash.slice(1)));if(i>=0&&i!==cur)go(i)});
+load();
+}
+</script>
