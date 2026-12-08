@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t3\t0.04 0.35 0.12 0.55\t\nR\t3\t0.04 0.35 0.12 0.55\t\nL\tOSKALOOSA MARKETS.\tOskaloosa\tCorrected Wednesday\t\t\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\nR\t6\t0.5 0.1 0.7 0.3\tD\tCHICAGO GRAIN\tChicago\t\t\t\n\t\tWheat\tNo. 1\t55@58\tper bu\tb\t1\nR\t6\t0.5 0.1 0.7 0.3\tD\tCHICAGO GRAIN\tChicago\t\t\t\n\t\tWheat\tNo. 2\t55@58\tper bu\tb\t1\nR\t6\t0.5 0.1 0.7 0.3\tD\tCHICAGO GRAIN\tChicago\t\t\t\n\t\tWheat\tNo. 3\t50@53\tper bu\tb\t1\nR\t6\t0.5 0.1 0.7 0.3\tD\tCHICAGO GRAIN\tChicago\t\t\t\n\t\tWheat\tNo. 4\t45@42\tper bu\tb\t1\nN\tnotes (none)",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1716,
+  "completion_tokens": 294
+ },
+ "finish": "stop",
+ "seconds": 32.4,
+ "ttft_s": 7.8,
+ "prefill_tok_s": 220.1,
+ "decode_tok_s": 11.89,
+ "cost": 0,
+ "model": "openbmb/MiniCPM-V-4.7-1B",
+ "id": "ML_sn82015486_18720321e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   686,
+   1393
+  ],
+  [
+   900,
+   767
+  ]
+ ],
+ "rss_peak_gb": 5.19,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.4
+ }
+}
