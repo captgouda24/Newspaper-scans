@@ -1,0 +1,112 @@
+{
+ "issue": "ML_sn88059319_19020117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1321,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.112,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6580,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5027,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4792,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_19020117_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.466,
+    0.804,
+    0.606,
+    0.974
+   ],
+   "ocr_hint": "Wheat 60@65\nBarley 48@52\nOats 38@39\nShelled Oorn 65@\nTimothy seed per cwt $5.6'\nFlaxseed l!20@1.50\nClover seed per cwt 5a0@8.00\nLive hogs 5.f 0@5.75\nBeef on iot",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88059319_19020117_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.705,
+    0.255,
+    0.844,
+    0.424
+   ],
+   "ocr_hint": "Eastern markets, weighing from 1000\npounds up, and ages 5 years up. Will\nhe In Cresco, at Ruddys barn for next\nsix weeks. 33tl2 E. ANDERSON.\nPeople living in th",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   4
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}
