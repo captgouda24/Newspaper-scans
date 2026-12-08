@@ -1,0 +1,188 @@
+{
+ "schema": "market_fullcheck/v1",
+ "issue": "ML_sn85032490_18870318e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "tiles_checked": 96,
+ "pages": [
+  {
+   "page_seq": 1,
+   "market_report": "distant",
+   "note": "Chicago and New York grain, col 7 bottom"
+  },
+  {
+   "page_seq": 2,
+   "market_report": "none",
+   "note": null
+  },
+  {
+   "page_seq": 3,
+   "market_report": "none",
+   "note": null
+  },
+  {
+   "page_seq": 4,
+   "market_report": "none",
+   "note": null
+  },
+  {
+   "page_seq": 5,
+   "market_report": "distant",
+   "note": "'Finance and Commerce / Markets by Telegraph', col 1: NY money, KC and Chicago live stock, KC and St. Louis grain, St. Louis live stock"
+  },
+  {
+   "page_seq": 6,
+   "market_report": "none",
+   "note": null
+  },
+  {
+   "page_seq": 7,
+   "market_report": "none",
+   "note": null
+  },
+  {
+   "page_seq": 8,
+   "market_report": "none",
+   "note": null
+  }
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.83,
+    0.7,
+    0.99,
+    0.94
+   ],
+   "distant": true,
+   "heading": "Chicago Grain and Provisions",
+   "market_place": "Chicago",
+   "date_text": "March 17",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.83,
+    0.94,
+    0.99,
+    0.99
+   ],
+   "distant": true,
+   "heading": "New York grain and provisions",
+   "market_place": "New York",
+   "date_text": "March 17",
+   "source_text": null,
+   "note": "small item at foot of the column, partly cut off at page bottom",
+   "rows": []
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.06,
+    0.12,
+    0.19,
+    0.21
+   ],
+   "distant": true,
+   "heading": "New York Money",
+   "market_place": "New York",
+   "date_text": "March 17",
+   "source_text": null,
+   "note": "under 'Finance and Commerce. Markets by Telegraph.'; stocks and money",
+   "rows": []
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.06,
+    0.21,
+    0.19,
+    0.26
+   ],
+   "distant": true,
+   "heading": "Kansas City Live Stock",
+   "market_place": "Kansas City",
+   "date_text": "March 17",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.06,
+    0.26,
+    0.19,
+    0.3
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock",
+   "market_place": "Chicago",
+   "date_text": "March 17",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.06,
+    0.3,
+    0.19,
+    0.4
+   ],
+   "distant": true,
+   "heading": "Kansas City Grain and Provisions",
+   "market_place": "Kansas City",
+   "date_text": "March 17",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.06,
+    0.4,
+    0.19,
+    0.45
+   ],
+   "distant": true,
+   "heading": "St. Louis Grain and Provisions",
+   "market_place": "St. Louis",
+   "date_text": "March 17",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 5,
+   "bbox": [
+    0.06,
+    0.45,
+    0.19,
+    0.5
+   ],
+   "distant": true,
+   "heading": "St. Louis Live Stock",
+   "market_place": "St. Louis",
+   "date_text": "March 17",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  }
+ ],
+ "notes": "All 8 pages fetched OK (3x4 tiles each; 96 tiles plus 8 overviews viewed). No local Wichita market report found. Bboxes are approximate, read off the overviews. Page 6 reads 'Prices Lower than the Lowest' and page 8 has 'Real Estate Transfers', but both are about real estate, not produce. Page 5 'Wichita City Roller Mills' ad lists flour brands without prices."
+}

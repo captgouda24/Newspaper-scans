@@ -1,0 +1,74 @@
+{
+ "schema": "market_fullcheck/v1",
+ "issue": "ML_sn85049838_18931130e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "tiles_checked": 60,
+ "pages": [
+  {
+   "page_seq": 1,
+   "market_report": "distant",
+   "note": "Chicago Board of Trade report with quotations table (col 5, lower half)"
+  },
+  {
+   "page_seq": 2,
+   "market_report": "distant",
+   "note": "Image 0862 is a second scan of page 1 (front page, same content); contains same Chicago Board of Trade report"
+  },
+  {
+   "page_seq": 3,
+   "market_report": "none",
+   "note": "Editorial/ads page with heavy bleed-through; county treasurer report; G. W. Preston retail ad (flour 90c, $1, $1.15 sack) and Geo. C. Farmer ad (\"highest market price for all kinds of produce\", no prices) are not market reports"
+  },
+  {
+   "page_seq": 4,
+   "market_report": "none",
+   "note": "Local news/ads page; no market report column. Only scattered dealer locals with selling prices (coal $3.50 per ton at Stuart Coal Co.; yellow pine $15 per 1000 feet at Weighton lumber yard; lime 75 cents per barrel, plastering hair 20 cents per bushel) - not produce market reports"
+  },
+  {
+   "page_seq": 5,
+   "market_report": "none",
+   "note": "Ready-print/patent inside: Talmage sermon, humor, miscellany, patent-medicine ads; no market report"
+  }
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.66,
+    0.48,
+    0.88,
+    0.82
+   ],
+   "distant": true,
+   "heading": "Chicago Board of Trade.",
+   "market_place": "Chicago",
+   "date_text": "Nov. 25",
+   "source_text": null,
+   "note": "distant; no rows",
+   "rows": []
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.66,
+    0.48,
+    0.88,
+    0.82
+   ],
+   "distant": true,
+   "heading": "Chicago Board of Trade.",
+   "market_place": "Chicago",
+   "date_text": "Nov. 25",
+   "source_text": null,
+   "note": "distant; duplicate of page 1 scan; no rows",
+   "rows": []
+  }
+ ],
+ "notes": "No local market report found in this issue. Page 1 carries a Chicago Board of Trade report (distant). Image for page 2 (0862) appears to be a second scan of the front page, so the same Chicago report is recorded again there. Pages 3-4 have heavy bleed-through; only scattered dealer locals with lumber/coal/lime prices and a retail flour price ad, none of them produce market reports."
+}

@@ -1,0 +1,26 @@
+{"schema": "market_fullcheck/v1", "issue": "ML_sn85032490_18870323e1", "pages_checked": [1,2,3,4,5,6,7,8],
+ "tiles_checked": 96,
+ "pages": [
+  {"page_seq": 1, "market_report": "none", "note": null},
+  {"page_seq": 2, "market_report": "none", "note": null},
+  {"page_seq": 3, "market_report": "none", "note": null},
+  {"page_seq": 4, "market_report": "none", "note": null},
+  {"page_seq": 5, "market_report": "distant", "note": "FINANCE AND COMMERCE / MARKETS BY TELEGRAPH column, far-left column: New York money, St. Louis, Chicago and Kansas City markets"},
+  {"page_seq": 6, "market_report": "none", "note": "real-estate ads and classifieds only"},
+  {"page_seq": 7, "market_report": "none", "note": "special notices and ads only"},
+  {"page_seq": 8, "market_report": "local", "note": "brief local-news item giving Wichita street prices for wheat and corn; also real-estate transfers (not a market report)"}
+ ],
+ "reports": [
+  {"page_seq": 5, "bbox": [0.03,0.055,0.18,0.135], "distant": true, "heading": "New York Money", "market_place": "New York", "date_text": "New York, March 22.", "source_text": "Markets by Telegraph", "note": "under FINANCE AND COMMERCE. MARKETS BY TELEGRAPH.", "rows": []},
+  {"page_seq": 5, "bbox": [0.03,0.155,0.18,0.22], "distant": true, "heading": "St. Louis Grain and Provisions", "market_place": "St. Louis", "date_text": null, "source_text": "Markets by Telegraph", "note": null, "rows": []},
+  {"page_seq": 5, "bbox": [0.03,0.22,0.18,0.265], "distant": true, "heading": "Chicago Live Stock", "market_place": "Chicago", "date_text": null, "source_text": "Markets by Telegraph", "note": null, "rows": []},
+  {"page_seq": 5, "bbox": [0.03,0.265,0.18,0.44], "distant": true, "heading": "Chicago Grain and Provisions", "market_place": "Chicago", "date_text": "Chicago, March 22.", "source_text": "Markets by Telegraph", "note": null, "rows": []},
+  {"page_seq": 5, "bbox": [0.03,0.445,0.18,0.60], "distant": true, "heading": "Kansas City Grain and Provisions", "market_place": "Kansas City", "date_text": null, "source_text": "Markets by Telegraph", "note": null, "rows": []},
+  {"page_seq": 5, "bbox": [0.03,0.60,0.18,0.65], "distant": true, "heading": "Kansas City Live Stock", "market_place": "Kansas City", "date_text": null, "source_text": "Markets by Telegraph", "note": null, "rows": []},
+  {"page_seq": 8, "bbox": [0.175,0.487,0.305,0.517], "distant": false, "heading": null, "market_place": "Wichita (on the streets)", "date_text": "yesterday", "source_text": "So says Farmer Doolittle", "note": "Single local-news paragraph, no heading: 'Good mill wheat was selling on the streets, yesterday at 80 cents per bushel and white corn at 26 cents per bushel. So says Farmer Doolittle.'",
+   "rows": [
+    {"section": null, "commodity_text": "Good mill wheat", "grade_text": null, "price_text": "80 cents", "per_text": "per bushel", "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "white corn", "grade_text": null, "price_text": "26 cents", "per_text": "per bushel", "side": "unspecified", "legible": true}
+   ]}
+ ],
+ "notes": "All 8 pages fetched and complete (3x4 tiles each). The only local prices are a one-paragraph news item on p8, not a formal market table. Distant reports on p5 were counted as 6 sub-reports under one 'Markets by Telegraph' column; their bboxes are approximate, taken from the overview. Page 8's long Real Estate Transfers list and the real-estate price ads were not counted as market reports."}

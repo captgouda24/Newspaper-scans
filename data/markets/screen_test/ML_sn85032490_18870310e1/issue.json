@@ -1,0 +1,17 @@
+{"schema": "market_fullcheck/v1", "issue": "ML_sn85032490_18870310e1", "pages_checked": [1,2,3,4,5,6,7,8],
+ "tiles_checked": 98,
+ "pages": [
+  {"page_seq": 1, "market_report": "none", "note": null},
+  {"page_seq": 2, "market_report": "none", "note": null},
+  {"page_seq": 3, "market_report": "none", "note": null},
+  {"page_seq": 4, "market_report": "none", "note": null},
+  {"page_seq": 5, "market_report": "distant", "note": "Col. 1 'FINANCE AND COMMERCE. MARKETS BY TELEGRAPH.': New York Money, Chicago Grain and Provisions (with cash quotations), continuing down column 1."},
+  {"page_seq": 6, "market_report": "none", "note": "Special notices only; Steinhauser-Merkle retail notices (potatoes 85c/bu, maple syrup 70c) are store ads, not market reports."},
+  {"page_seq": 7, "market_report": "none", "note": "Same Steinhauser-Merkle retail notices; real estate ads."},
+  {"page_seq": 8, "market_report": "none", "note": "Real estate transfers, notices, store ads."}
+ ],
+ "reports": [
+  {"page_seq": 5, "bbox": [0.08, 0.255, 0.18, 0.33], "distant": true, "heading": "New York Money.", "market_place": "New York", "date_text": "NEW YORK, March 9.", "source_text": "MARKETS BY TELEGRAPH", "note": "Money and stocks list", "rows": []},
+  {"page_seq": 5, "bbox": [0.08, 0.33, 0.18, 0.60], "distant": true, "heading": "Chicago Grain and Provisions.", "market_place": "Chicago", "date_text": "CHICAGO, March 9.", "source_text": "MARKETS BY TELEGRAPH", "note": "Futures table (wheat, corn, oats, mess pork, lard) and cash quotations; any further telegraphed markets below in same column are also distant", "rows": []}
+ ],
+ "notes": "No local (Wichita) market report found in this issue. Only distant telegraphed markets on p5 col. 1. Bboxes for p5 reports are approximate."}

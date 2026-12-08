@@ -1,0 +1,19 @@
+{"schema": "market_fullcheck/v1", "issue": "ML_sn85032490_18870308e1", "pages_checked": [1,2,3,4,5,6,7,8],
+ "tiles_checked": 98,
+ "pages": [
+  {"page_seq": 1, "market_report": "distant", "note": "Telegraph items 'Grain in Sight' (Chicago visible supply) and 'British Grain Trade' (London) in col 6; no local prices"},
+  {"page_seq": 2, "market_report": "none", "note": "Editorial and ads (coal dealer, real estate, Boston Store); no market report"},
+  {"page_seq": 3, "market_report": "none", "note": null},
+  {"page_seq": 4, "market_report": "none", "note": null},
+  {"page_seq": 5, "market_report": "distant", "note": "'FINANCE AND COMMERCE. MARKETS BY TELEGRAPH.' col 1: New York Money and Chicago Grain and Provisions (Mar. 7). No local Wichita market"},
+  {"page_seq": 6, "market_report": "none", "note": "Local retail notices with a few grocery prices (retail ads, not market reports)"},
+  {"page_seq": 7, "market_report": "none", "note": "Bank and real estate ads"},
+  {"page_seq": 8, "market_report": "none", "note": "Real estate transfers, local items, store ads"}
+ ],
+ "reports": [
+  {"page_seq": 1, "bbox": [0.70,0.28,0.83,0.40], "distant": true, "heading": "Grain in Sight", "market_place": "Chicago", "date_text": "CHICAGO, March 7", "source_text": null, "note": "Visible supply statement, bushel figures; no prices", "rows": []},
+  {"page_seq": 1, "bbox": [0.70,0.36,0.83,0.39], "distant": true, "heading": "British Grain Trade", "market_place": "London", "date_text": "LONDON, March 7", "source_text": "Mark Lane Express", "note": null, "rows": []},
+  {"page_seq": 5, "bbox": [0.04,0.34,0.17,0.45], "distant": true, "heading": "New York Money", "market_place": "New York", "date_text": "NEW YORK, March 7", "source_text": "Markets by Telegraph", "note": "Money, bonds and stocks", "rows": []},
+  {"page_seq": 5, "bbox": [0.04,0.45,0.17,0.65], "distant": true, "heading": "Chicago Grain and Provisions", "market_place": "Chicago", "date_text": "CHICAGO, March 7", "source_text": "Markets by Telegraph", "note": "Futures for wheat, corn, oats, mess pork, lard", "rows": []}
+ ],
+ "notes": "All 8 pages and all 12 tiles per page were present and viewed. No local (Wichita) produce/grain/livestock market report found in this issue. Page 6 has merchant retail price notices (not dealer produce lists)."}

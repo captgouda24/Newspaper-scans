@@ -1,0 +1,603 @@
+{
+ "schema": "market_fullcheck/v1",
+ "issue": "ML_sn84027352_18720523e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "tiles_checked": 50,
+ "pages": [
+  {
+   "page_seq": 1,
+   "market_report": "none",
+   "note": "front page: political news, Laws of Iowa, telegraphic news; no market report"
+  },
+  {
+   "page_seq": 2,
+   "market_report": "distant",
+   "note": "four distant telegraphic market reports at foot of last column (Chicago, Chicago Live Stock, St. Louis, St. Louis Live Stock); no local market"
+  },
+  {
+   "page_seq": 3,
+   "market_report": "local",
+   "note": "Ottumwa Markets list in col 3 lower half; 2 zooms"
+  },
+  {
+   "page_seq": 4,
+   "market_report": "none",
+   "note": "local items, Laws of Iowa, business cards/ads; dealer ads (hides/furs, butter/eggs wanted) without price lists; no market report"
+  }
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.85,
+    0.785,
+    0.995,
+    0.857
+   ],
+   "distant": true,
+   "heading": "Chicago Market.",
+   "market_place": "Chicago",
+   "date_text": "CHICAGO, May 22.",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.85,
+    0.857,
+    0.995,
+    0.897
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock Market.",
+   "market_place": "Chicago",
+   "date_text": "CHICAGO, May 22.",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.85,
+    0.897,
+    0.995,
+    0.952
+   ],
+   "distant": true,
+   "heading": "St. Louis Market.",
+   "market_place": "St. Louis",
+   "date_text": "ST. LOUIS, May 22.",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.85,
+    0.952,
+    0.995,
+    0.975
+   ],
+   "distant": true,
+   "heading": "St. Louis Live Stock Market.",
+   "market_place": "St. Louis",
+   "date_text": "ST. LOUIS, May 22.",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.33,
+    0.625,
+    0.44,
+    0.8
+   ],
+   "distant": false,
+   "heading": "OTTUMWA MARKETS.",
+   "market_place": "Ottumwa",
+   "date_text": "OTTUMWA May 28, 1872.",
+   "source_text": "Corrected by J. R. Young & Co., Grocers.",
+   "note": "commodity per-units (per sack, per bbl, per qt) kept in grade_text as printed; date reads 28 though issue is May 23",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "FLOUR",
+     "grade_text": "per sack",
+     "price_text": "$1.85@3.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "WHEAT",
+     "grade_text": "Winter",
+     "price_text": "1 ?@2.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "WHEAT",
+     "grade_text": "Spring",
+     "price_text": "100@1.10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "CORN MEAL",
+     "grade_text": null,
+     "price_text": "70@?0",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "RYE",
+     "grade_text": null,
+     "price_text": "60@65",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "CORN",
+     "grade_text": "in ear",
+     "price_text": "35@40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "CORN",
+     "grade_text": "Shelled",
+     "price_text": "40@45",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "BARLEY",
+     "grade_text": null,
+     "price_text": "?5@40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "OATS",
+     "grade_text": null,
+     "price_text": "28@35",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "TIMOTHY SEED",
+     "grade_text": null,
+     "price_text": "2.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "CLOVER",
+     "grade_text": "common red",
+     "price_text": "5.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "CLOVER",
+     "grade_text": "mammoth",
+     "price_text": "5.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "HIDES",
+     "grade_text": "dry flint",
+     "price_text": "16",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "HIDES",
+     "grade_text": "dry salted",
+     "price_text": "13@14",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "HIDES",
+     "grade_text": "green",
+     "price_text": "7½@8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "HIDES",
+     "grade_text": "green salted",
+     "price_text": "9",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "HIDES",
+     "grade_text": "green kip",
+     "price_text": "10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "HIDES",
+     "grade_text": "green calf",
+     "price_text": "12½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "PELTS",
+     "grade_text": null,
+     "price_text": "20@1.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "BEESWAX",
+     "grade_text": null,
+     "price_text": "20@25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "APPLES",
+     "grade_text": "green per bbl",
+     "price_text": "3.?0",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "CRANBERRIES",
+     "grade_text": "per qt",
+     "price_text": "15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "BUTTER",
+     "grade_text": null,
+     "price_text": "15@20",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "EGGS",
+     "grade_text": null,
+     "price_text": "9@10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "LARD",
+     "grade_text": null,
+     "price_text": "8@12½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "TALLOW",
+     "grade_text": null,
+     "price_text": "6@?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "POTATOES",
+     "grade_text": null,
+     "price_text": "5?@?5",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "HAMS",
+     "grade_text": "sugar cured",
+     "price_text": "12½@15",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "HAMS",
+     "grade_text": "country cured",
+     "price_text": "10@12½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SHOULDERS",
+     "grade_text": "Country",
+     "price_text": "10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SHOULDERS",
+     "grade_text": "Sugar cured",
+     "price_text": "10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "CHEESE",
+     "grade_text": null,
+     "price_text": "20@25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "TEA",
+     "grade_text": "Imperial",
+     "price_text": "$1.25@1.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "TEA",
+     "grade_text": "Young Hyson",
+     "price_text": "1.00@1.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "TEA",
+     "grade_text": "Gunpowder",
+     "price_text": "1.50@1.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SUGAR",
+     "grade_text": "Brown, Cuba",
+     "price_text": "10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SUGAR",
+     "grade_text": "Light Orleans",
+     "price_text": "11",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SUGAR",
+     "grade_text": "Clarified, yellow",
+     "price_text": "12",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SUGAR",
+     "grade_text": "Coffee A",
+     "price_text": "14",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SUGAR",
+     "grade_text": "Coffee C",
+     "price_text": "12½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SUGAR",
+     "grade_text": "White crushed",
+     "price_text": "1?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "COFFEE",
+     "grade_text": "Java",
+     "price_text": "30@?5",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "COFFEE",
+     "grade_text": "Rio",
+     "price_text": "22@27½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "COFFEE",
+     "grade_text": "Laguira",
+     "price_text": "25@27½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SYRUPS",
+     "grade_text": "Sugar Drip",
+     "price_text": "1.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "SYRUPS",
+     "grade_text": "Silver Drip",
+     "price_text": "1.00@1.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "MAPLE Sugar Syrup",
+     "grade_text": null,
+     "price_text": "1.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sorghum",
+     "grade_text": null,
+     "price_text": "35@50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "POULTRY",
+     "grade_text": "Dressed chickens",
+     "price_text": "6@7",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "POULTRY",
+     "grade_text": "Turkeys",
+     "price_text": "9@11",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "POULTRY",
+     "grade_text": "Geese",
+     "price_text": "4",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "FURS",
+     "grade_text": "No 1 Mink",
+     "price_text": "1 75@2.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "FURS",
+     "grade_text": "Coon",
+     "price_text": "25@30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "FURS",
+     "grade_text": "Muskrat",
+     "price_text": "5@?5",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ]
+  }
+ ],
+ "notes": "All 4 pages present. Local report: 'Ottumwa Markets' (p3) corrected by J. R. Young & Co., Grocers, dated 'May 28, 1872' as printed (issue date May 23). Some figures blurred, marked with ?. Distant: Chicago, Chicago Live Stock, St. Louis, St. Louis Live Stock (p2). tiles_checked includes 2 zooms."
+}

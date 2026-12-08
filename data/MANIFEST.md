@@ -86,3 +86,13 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 - **What:** row order (and a new column `layer`) of `queue-state:tasks/sources/index_markets_local.tsv.gz`, plus a `focus` block in `markets_local.json`. Kansas, Nebraska, Iowa, Ohio and Michigan issues first, in layers: 0 screen samples, 1 one issue per paper-year (October, else April, July, January), 2 quarterly, 3 monthly, 9 not read; month fall-backs right after their month's issue; date order within a layer. All other states keep their previous order after them. Which issues are read is unchanged (paper-decade screen + monthly sample); only when.
 - **Built by:** `scripts/markets/scope_order.py --states "Kansas,Nebraska,Iowa,Ohio,Michigan"` (branch `claude/commodity-lookup`), on queue-state commit 9f02d6f6. Layer sizes: 2,246 / 8,220 / 22,373 / 59,296 / 87,115 issues (layers 1-3 include fall-backs). At push time the yearly layer had 1,421 issues in open or pending decades, 213 read.
 - **Location:** branch `queue-state`, commit 8f87cff2. Re-run the script after rebuilding the index or the monthly sample.
+
+## market screen test set (2026-12-08)
+- **What:** `data/markets/screen_test/<issue>/`: the 50 test issues (334 pages; 15 Wichita Daily Eagle 1887, 35 across KS, NE, IA, OH, MI 1870–1921).
+  - `params.json`: pages, with no images. The page images can be fetched again from the Library of Congress (IIIF).
+  - `issue.json`: the gold standard, a full-resolution read of every tile (schema market_fullcheck/v1).
+  - `lowres_{haiku,sonnet,opus}.pages.jsonl`: low-resolution model verdicts, where they were run.
+  - `lowres_haiku_misscheck.pages.jsonl`: one-page Haiku checks of the 4 pages the OCR missed.
+  - Page-level scores: `data/markets/screen_test_scores.csv`. Write-up: `notes/screen_test.md`. Scorer: `scripts/markets/screen_test/score.py`.
+- **Size:** 1.2 MB, our own outputs (public-domain newspapers).
+- **Location:** this repository, branch `claude/commodity-lookup`.

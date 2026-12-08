@@ -1,0 +1,132 @@
+{
+ "schema": "market_fullcheck/v1",
+ "issue": "ML_sn88077272_18870630e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "tiles_checked": 48,
+ "pages": [
+  {
+   "page_seq": 1,
+   "market_report": "none",
+   "note": "front page: general news, articles, miscellany; no market report"
+  },
+  {
+   "page_seq": 2,
+   "market_report": "none",
+   "note": "editorial page and business ads (wall paper price list is retail, not market report); no market report"
+  },
+  {
+   "page_seq": 3,
+   "market_report": "none",
+   "note": "Local Department page: no market report column; only a local item at ~(0.12,0.29): New potatoes are retailing at $1 per bushel in Eaton (not a market report)"
+  },
+  {
+   "page_seq": 4,
+   "market_report": "distant",
+   "note": "Ready-print/miscellany page; 'THE MARKETS.' column of big-city quotations at x~0.72-0.86, y~0.455-0.67"
+  }
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.715,
+    0.47,
+    0.865,
+    0.565
+   ],
+   "distant": true,
+   "heading": "THE MARKETS.",
+   "market_place": "Cincinnati",
+   "date_text": "June 27.",
+   "source_text": null,
+   "note": "part of boilerplate 'THE MARKETS.' column (Cincinnati, New York, Chicago, Baltimore, Indianapolis, Louisville); no rows recorded for distant market",
+   "rows": []
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.715,
+    0.565,
+    0.865,
+    0.595
+   ],
+   "distant": true,
+   "heading": "THE MARKETS.",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": "part of boilerplate 'THE MARKETS.' column (Cincinnati, New York, Chicago, Baltimore, Indianapolis, Louisville); no rows recorded for distant market",
+   "rows": []
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.715,
+    0.595,
+    0.865,
+    0.625
+   ],
+   "distant": true,
+   "heading": "THE MARKETS.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "part of boilerplate 'THE MARKETS.' column (Cincinnati, New York, Chicago, Baltimore, Indianapolis, Louisville); no rows recorded for distant market",
+   "rows": []
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.715,
+    0.625,
+    0.865,
+    0.645
+   ],
+   "distant": true,
+   "heading": "THE MARKETS.",
+   "market_place": "Baltimore",
+   "date_text": null,
+   "source_text": null,
+   "note": "part of boilerplate 'THE MARKETS.' column (Cincinnati, New York, Chicago, Baltimore, Indianapolis, Louisville); no rows recorded for distant market",
+   "rows": []
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.715,
+    0.645,
+    0.865,
+    0.655
+   ],
+   "distant": true,
+   "heading": "THE MARKETS.",
+   "market_place": "Indianapolis",
+   "date_text": null,
+   "source_text": null,
+   "note": "part of boilerplate 'THE MARKETS.' column (Cincinnati, New York, Chicago, Baltimore, Indianapolis, Louisville); no rows recorded for distant market",
+   "rows": []
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.715,
+    0.655,
+    0.865,
+    0.668
+   ],
+   "distant": true,
+   "heading": "THE MARKETS.",
+   "market_place": "Louisville",
+   "date_text": null,
+   "source_text": null,
+   "note": "part of boilerplate 'THE MARKETS.' column (Cincinnati, New York, Chicago, Baltimore, Indianapolis, Louisville); no rows recorded for distant market",
+   "rows": []
+  }
+ ],
+ "notes": "No local market report in this issue. Page 3 (Local Department) has only a news item 'New potatoes are retailing at $1 per bushel in Eaton.' Page 4 carries distant 'THE MARKETS.' (Cincinnati June 27, New York, Chicago, Baltimore, Indianapolis, Louisville), recorded as 6 distant reports without rows. All 4 pages fetched and complete."
+}

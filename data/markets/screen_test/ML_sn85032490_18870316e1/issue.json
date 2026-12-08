@@ -1,0 +1,22 @@
+{"schema": "market_fullcheck/v1", "issue": "ML_sn85032490_18870316e1", "pages_checked": [1,2,3,4,5,6,7,8],
+ "tiles_checked": 96,
+ "pages": [
+  {"page_seq": 1, "market_report": "distant", "note": "FINANCE AND COMMERCE / MARKETS BY TELEGRAPH column, right column, lower half: New York money, St. Louis grain & provisions, Chicago grain & provisions, Chicago live stock, Kansas City grain & provisions, Kansas City live stock, St. Louis live stock. No Wichita/local market."},
+  {"page_seq": 2, "market_report": "none", "note": null},
+  {"page_seq": 3, "market_report": "none", "note": null},
+  {"page_seq": 4, "market_report": "none", "note": "Local news and retail ads only."},
+  {"page_seq": 5, "market_report": "none", "note": null},
+  {"page_seq": 6, "market_report": "none", "note": null},
+  {"page_seq": 7, "market_report": "none", "note": null},
+  {"page_seq": 8, "market_report": "none", "note": "Real estate ads only."}
+ ],
+ "reports": [
+  {"page_seq": 1, "bbox": [0.83,0.44,0.99,0.46], "distant": true, "heading": "New York Money", "market_place": "New York", "date_text": "New York, March 15.", "source_text": "Markets by Telegraph", "note": "money and stocks", "rows": []},
+  {"page_seq": 1, "bbox": [0.83,0.50,0.99,0.55], "distant": true, "heading": "St. Louis Grain and Provisions", "market_place": "St. Louis", "date_text": "St. Louis, March 15.", "source_text": "Markets by Telegraph", "note": null, "rows": []},
+  {"page_seq": 1, "bbox": [0.83,0.55,0.99,0.71], "distant": true, "heading": "Chicago Grain and Provisions", "market_place": "Chicago", "date_text": "Chicago, March 15", "source_text": "Markets by Telegraph", "note": null, "rows": []},
+  {"page_seq": 1, "bbox": [0.83,0.71,0.99,0.74], "distant": true, "heading": "Chicago Live Stock", "market_place": "Chicago", "date_text": "Chicago, March 15.", "source_text": "Drovers Journal", "note": null, "rows": []},
+  {"page_seq": 1, "bbox": [0.83,0.74,0.99,0.86], "distant": true, "heading": "Kansas City Grain and Provisions", "market_place": "Kansas City", "date_text": "Kansas City, March 15.", "source_text": "Daily Indicator", "note": null, "rows": []},
+  {"page_seq": 1, "bbox": [0.83,0.86,0.99,0.90], "distant": true, "heading": "Kansas City Live Stock", "market_place": "Kansas City", "date_text": "Kansas City, March 15.", "source_text": null, "note": null, "rows": []},
+  {"page_seq": 1, "bbox": [0.83,0.90,0.99,0.94], "distant": true, "heading": "St. Louis Live Stock", "market_place": "St. Louis", "date_text": "St. Louis, March 15.", "source_text": null, "note": null, "rows": []}
+ ],
+ "notes": "All 8 pages fetched OK (3x4 tiles each). No local (Wichita) market report found in this issue; page 1 carries only telegraphic big-city markets. 96 distinct tiles opened, plus 8 overviews; pages 1 and 4 tiles were re-opened a second time (24 extra opens) for verification."}

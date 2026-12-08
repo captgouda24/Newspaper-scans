@@ -1,0 +1,21 @@
+{"schema": "market_fullcheck/v1", "issue": "ML_sn85032490_18870322e1", "pages_checked": [1,2,3,4,5,6,7,8],
+ "tiles_checked": 96,
+ "pages": [
+  {"page_seq": 1, "market_report": "distant", "note": "Telegraph news column: Chicago Grain and Provisions and Kansas City grain/provisions tables"},
+  {"page_seq": 2, "market_report": "none", "note": null},
+  {"page_seq": 3, "market_report": "none", "note": null},
+  {"page_seq": 4, "market_report": "none", "note": null},
+  {"page_seq": 5, "market_report": "distant", "note": "FINANCE AND COMMERCE / Markets by Telegraph: New York Money, Kansas City Live Stock, St. Louis Grain and Provisions, Chicago Live Stock; no local Wichita market"},
+  {"page_seq": 6, "market_report": "none", "note": "real estate and business ads"},
+  {"page_seq": 7, "market_report": "none", "note": "special notices and ads; no produce prices"},
+  {"page_seq": 8, "market_report": "none", "note": "real estate transfers, local news, ads"}
+ ],
+ "reports": [
+  {"page_seq": 1, "bbox": [0.69,0.72,0.81,0.90], "distant": true, "heading": "Chicago Grain and Provisions", "market_place": "Chicago", "date_text": "CHICAGO, March 19.", "source_text": null, "note": "futures table (opened/ranged/closed)", "rows": []},
+  {"page_seq": 1, "bbox": [0.69,0.84,0.81,0.90], "distant": true, "heading": "Kansas City Grain and Provisions", "market_place": "Kansas City", "date_text": null, "source_text": null, "note": "bbox approximate, from overview", "rows": []},
+  {"page_seq": 5, "bbox": [0.03,0.05,0.34,0.08], "distant": true, "heading": "New York Money", "market_place": "New York", "date_text": "NEW YORK, March 21.", "source_text": "Markets by Telegraph", "note": "stocks/money", "rows": []},
+  {"page_seq": 5, "bbox": [0.03,0.17,0.34,0.20], "distant": true, "heading": "Kansas City Live Stock", "market_place": "Kansas City", "date_text": "KANSAS CITY, March 21.", "source_text": "Markets by Telegraph", "note": null, "rows": []},
+  {"page_seq": 5, "bbox": [0.03,0.21,0.34,0.25], "distant": true, "heading": "St. Louis Grain and Provisions", "market_place": "St. Louis", "date_text": "ST. LOUIS, March 21.", "source_text": "Markets by Telegraph", "note": null, "rows": []},
+  {"page_seq": 5, "bbox": [0.03,0.25,0.34,0.27], "distant": true, "heading": "Chicago Live Stock", "market_place": "Chicago", "date_text": "CHICAGO, March 21.", "source_text": "Drovers Journal", "note": null, "rows": []}
+ ],
+ "notes": "All 8 pages fetched and checked tile by tile. No local (Wichita) market report found in this issue; only telegraphed big-city markets on pp.1 and 5. A few tiles were reopened after context loss (not counted in tiles_checked)."}

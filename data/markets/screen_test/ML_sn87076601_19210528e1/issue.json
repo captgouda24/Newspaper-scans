@@ -1,0 +1,627 @@
+{
+ "schema": "market_fullcheck/v1",
+ "issue": "ML_sn87076601_19210528e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "tiles_checked": 72,
+ "pages": [
+  {
+   "page_seq": 1,
+   "market_report": "none",
+   "note": null
+  },
+  {
+   "page_seq": 2,
+   "market_report": "none",
+   "note": null
+  },
+  {
+   "page_seq": 3,
+   "market_report": "none",
+   "note": "Dairy Products Co. ad (x~0.04-0.18, y~0.29-0.40) says \"We pay 2 to 5c above Chicago for Cream. According to Quality\" - buying statement, no actual price quoted; not recorded as a report. Sanitary Grocery sugar ad is retail."
+  },
+  {
+   "page_seq": 4,
+   "market_report": "none",
+   "note": "Editorial page; no market reports."
+  },
+  {
+   "page_seq": 5,
+   "market_report": "none",
+   "note": "Church services, locals, ads; no market reports."
+  },
+  {
+   "page_seq": 6,
+   "market_report": "none",
+   "note": "Sports page, news, ads; no market reports."
+  },
+  {
+   "page_seq": 7,
+   "market_report": "both",
+   "note": "Markets page: 'THE MARKETS, SATURDAY, MAY 28, 1921'. 3 zooms made."
+  },
+  {
+   "page_seq": 8,
+   "market_report": "none",
+   "note": "Geiger Spot Cash Grocery Saturday Specials (retail, incl. Potatoes bushel 75c, Spring Chickens lb 45c) - retail ad, not a market report. Farm Bureau wheat seed article, no prices."
+  }
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.8,
+    0.535,
+    0.94,
+    0.715
+   ],
+   "distant": false,
+   "heading": "BUCYRUS CITY MARKETS.",
+   "market_place": "Bucyrus",
+   "date_text": null,
+   "source_text": null,
+   "note": "Part of 'THE MARKETS, SATURDAY, MAY 28, 1921' section. 'Small sacks' flour price printed '145' (no decimal point). 'Old roosters' price printed '.5' (spot is smudged; possibly a dropped digit).",
+   "rows": [
+    {
+     "section": "Grain and Seeds.",
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "$ 1.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain and Seeds.",
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": ".90",
+     "per_text": "per 100 pounds",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain and Seeds.",
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": ".32",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain and Seeds.",
+     "commodity_text": "Barley",
+     "grade_text": null,
+     "price_text": ".60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain and Seeds.",
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "1.10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Grain and Seeds.",
+     "commodity_text": "Hay on track",
+     "grade_text": null,
+     "price_text": "13.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Butter and Eggs.",
+     "commodity_text": "Eggs, paying",
+     "grade_text": null,
+     "price_text": ".18",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Butter and Eggs.",
+     "commodity_text": "Eggs, selling",
+     "grade_text": null,
+     "price_text": ".23",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Butter and Eggs.",
+     "commodity_text": "Creamery buter, selling",
+     "grade_text": null,
+     "price_text": ".35",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Butter and Eggs.",
+     "commodity_text": "Country butter, selling",
+     "grade_text": null,
+     "price_text": ".30",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Butter and Eggs.",
+     "commodity_text": "Country butter, paying",
+     "grade_text": null,
+     "price_text": ".20@.25",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Potatoes, Retail.",
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": ".25",
+     "per_text": "peck",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Potatoes, Retail.",
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": ".90",
+     "per_text": "bushel",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Local Fluor, Retail.",
+     "commodity_text": "Small sacks, 24 1/2 pounds",
+     "grade_text": null,
+     "price_text": "145",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Local Fluor, Retail.",
+     "commodity_text": "Large sacks, 49 pounds",
+     "grade_text": null,
+     "price_text": "2.85",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Live Poultry, Paying.",
+     "commodity_text": "Fowls, delivered",
+     "grade_text": null,
+     "price_text": ".16",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Live Poultry, Paying.",
+     "commodity_text": "Broilers",
+     "grade_text": null,
+     "price_text": ".32",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Live Poultry, Paying.",
+     "commodity_text": "Leghorn broilers",
+     "grade_text": null,
+     "price_text": ".28",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Live Poultry, Paying.",
+     "commodity_text": "Turkeys",
+     "grade_text": null,
+     "price_text": ".25",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Live Poultry, Paying.",
+     "commodity_text": "Ducks",
+     "grade_text": null,
+     "price_text": ".15",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Live Poultry, Paying.",
+     "commodity_text": "Geese",
+     "grade_text": null,
+     "price_text": ".15",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Live Poultry, Paying.",
+     "commodity_text": "Old roosters",
+     "grade_text": null,
+     "price_text": ".5",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    }
+   ]
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.55,
+    0.86,
+    0.68,
+    0.928
+   ],
+   "distant": false,
+   "heading": "BUCYRUS LIVE STOCK.",
+   "market_place": "Bucyrus",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Cattle",
+     "grade_text": null,
+     "price_text": "6.00@6.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Calves",
+     "grade_text": null,
+     "price_text": "6.50@7.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Sheep",
+     "grade_text": null,
+     "price_text": "2.50@3.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lambs",
+     "grade_text": null,
+     "price_text": "7.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Heavy hogs",
+     "grade_text": null,
+     "price_text": "6.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Light hogs and pigs",
+     "grade_text": null,
+     "price_text": "7.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Roughs",
+     "grade_text": null,
+     "price_text": "4.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Stags",
+     "grade_text": null,
+     "price_text": "3.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.55,
+    0.932,
+    0.8,
+    0.465
+   ],
+   "distant": false,
+   "heading": "MARION UNION STOCK YARDS.",
+   "market_place": "Marion",
+   "date_text": null,
+   "source_text": null,
+   "note": "(Market closed Decoration day.) Report runs from bottom of column (x0.55-0.68, y0.93-0.99) to top of next column (x0.69-0.80, y0.43-0.46); bbox spans both.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Heavy hogs",
+     "grade_text": null,
+     "price_text": "6.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Mediums, heavy and light yorkers and pigs",
+     "grade_text": null,
+     "price_text": "7.60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Roughs",
+     "grade_text": null,
+     "price_text": "5.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Stags",
+     "grade_text": null,
+     "price_text": "3.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Top lambs",
+     "grade_text": null,
+     "price_text": "7.00@8.00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Top calves",
+     "grade_text": null,
+     "price_text": "8.00@9.50",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.38,
+    0.84,
+    0.55,
+    0.87
+   ],
+   "distant": true,
+   "heading": "NEW YORK MARKET CLOSED.",
+   "market_place": "New York",
+   "date_text": "May 28",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.38,
+    0.875,
+    0.55,
+    0.9
+   ],
+   "distant": true,
+   "heading": "NEW YORK HAY MARKET.",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.38,
+    0.905,
+    0.55,
+    0.93
+   ],
+   "distant": true,
+   "heading": "NEW YOORK WOOL MARKET.",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.38,
+    0.935,
+    0.55,
+    0.99
+   ],
+   "distant": true,
+   "heading": "Boston Wool Market.",
+   "market_place": "Boston",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.55,
+    0.52,
+    0.68,
+    0.585
+   ],
+   "distant": true,
+   "heading": "CHICAGO GRAIN OPENING.",
+   "market_place": "Chicago",
+   "date_text": "May 28",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.55,
+    0.59,
+    0.68,
+    0.69
+   ],
+   "distant": true,
+   "heading": "CHICAGO GRAIN CLOSING.",
+   "market_place": "Chicago",
+   "date_text": "May 28",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.55,
+    0.69,
+    0.68,
+    0.77
+   ],
+   "distant": true,
+   "heading": "TOLEDO GRAIN MARKET.",
+   "market_place": "Toledo",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.55,
+    0.775,
+    0.68,
+    0.855
+   ],
+   "distant": true,
+   "heading": "CHICAGO UNION STOCK YARDS.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.68,
+    0.46,
+    0.8,
+    0.58
+   ],
+   "distant": true,
+   "heading": "TOLEDO UNION STOCK YARDS.",
+   "market_place": "Toledo",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.68,
+    0.58,
+    0.8,
+    0.71
+   ],
+   "distant": true,
+   "heading": "CLEVELAND PRODUCE MARKET.",
+   "market_place": "Cleveland",
+   "date_text": "May 28",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.68,
+    0.71,
+    0.8,
+    0.87
+   ],
+   "distant": true,
+   "heading": "CLEVELAND LIVE STOCK.",
+   "market_place": "Cleveland",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.68,
+    0.87,
+    0.94,
+    0.53
+   ],
+   "distant": true,
+   "heading": "PITTSBURGH LIVE STOCK.",
+   "market_place": "Pittsburgh",
+   "date_text": null,
+   "source_text": null,
+   "note": "Pittsburgh report continues at top of third market column (x0.80-0.94, y0.44-0.53).",
+   "rows": []
+  }
+ ],
+ "notes": "All 8 pages present and checked (9 tiles each, plus 3 zooms on page 7). All market reports are on page 7 under 'THE MARKETS, SATURDAY, MAY 28, 1921'. Local: Bucyrus City Markets, Bucyrus Live Stock, Marion Union Stock Yards (Marion report continues across a column break). Page 3 Dairy Products Co. ad and page 8 grocery specials not counted."
+}

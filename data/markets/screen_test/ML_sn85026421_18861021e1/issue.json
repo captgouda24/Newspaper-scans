@@ -1,0 +1,52 @@
+{
+ "schema": "market_fullcheck/v1",
+ "issue": "ML_sn85026421_18861021e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "tiles_checked": 80,
+ "pages": [
+  {
+   "page_seq": 1,
+   "market_report": "none",
+   "note": "Front page: local news, ads, railway timetables. No price list; Townsend ad says it pays the highest market price for farm produce but quotes no prices."
+  },
+  {
+   "page_seq": 2,
+   "market_report": "distant",
+   "note": "Detroit Markets (with Live Stock Market subsection, place unstated) in col 8; no local market report."
+  },
+  {
+   "page_seq": 3,
+   "market_report": "none",
+   "note": "Inside page of boilerplate: fiction, miscellany, patent-medicine ads. No market report."
+  },
+  {
+   "page_seq": 4,
+   "market_report": "none",
+   "note": "Editorial page, Additional Local, legal notices, ads (Baldwin and Newaygo flouring mills, A. Bush groceries); none quote produce prices. No market report."
+  }
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.8,
+    0.575,
+    0.96,
+    0.985
+   ],
+   "distant": true,
+   "heading": "DETROIT MARKETS",
+   "market_place": "Detroit",
+   "date_text": null,
+   "source_text": null,
+   "note": "Big-city market; includes THE LIVE STOCK MARKET subsection (cattle, hogs, sheep). No rows recorded.",
+   "rows": []
+  }
+ ],
+ "notes": "All 4 pages fetched and checked (20 tiles each). The only market report is DETROIT MARKETS (with a live stock subsection) on page 2, which is distant. No local Baldwin market report in this issue. Page 3 and 4 bottom edges are dark and torn but the text was legible enough to rule out a market report."
+}

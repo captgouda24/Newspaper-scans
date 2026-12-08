@@ -1,0 +1,746 @@
+{
+ "schema": "market_fullcheck/v1",
+ "issue": "ML_sn84028140_18990831e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "tiles_checked": 48,
+ "pages": [
+  {
+   "page_seq": 1,
+   "market_report": "none",
+   "note": "Front page news, personals, city finances table, ads; no market report"
+  },
+  {
+   "page_seq": 2,
+   "market_report": "local",
+   "note": null
+  },
+  {
+   "page_seq": 3,
+   "market_report": "none",
+   "note": "Classifieds, ads, wire news, railroad time tables; no market report (Peterson & Wright grain/hay ad has no prices)"
+  },
+  {
+   "page_seq": 4,
+   "market_report": "none",
+   "note": "Local news, teachers assignment, country correspondence, retail ads (grocery/canning fruit ad by J.C. Herbruck with retail prices, not a market report)"
+  }
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.73,
+    0.585,
+    0.835,
+    0.835
+   ],
+   "distant": false,
+   "heading": "LOCAL MARKETS.",
+   "market_place": "Akron",
+   "date_text": "August 30, 3 p.m.",
+   "source_text": null,
+   "note": "Sub-heading 'WHEAT 69 CENTS.'; sections Retail Prices, Wholesale Prices, Lumber. Wholesale side not stated.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "69 cents",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "Butter",
+     "grade_text": "creamery",
+     "price_text": "27c",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "Butter",
+     "grade_text": "country",
+     "price_text": "22-24c",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "lard",
+     "grade_text": null,
+     "price_text": "10c",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "eggs",
+     "grade_text": null,
+     "price_text": "18c",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "chickens",
+     "grade_text": "dressed",
+     "price_text": "16c",
+     "per_text": "per lb.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "spring chicken",
+     "grade_text": null,
+     "price_text": "35c",
+     "per_text": "a piece",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "Corn",
+     "grade_text": "ear",
+     "price_text": "25c",
+     "per_text": "per bushel",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "Corn",
+     "grade_text": "shelled",
+     "price_text": "48c",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "oats",
+     "grade_text": null,
+     "price_text": "32c",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "hay",
+     "grade_text": null,
+     "price_text": "60c",
+     "per_text": "a hundred",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "straw",
+     "grade_text": null,
+     "price_text": "35c",
+     "per_text": "a hundred",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "Lettuce",
+     "grade_text": null,
+     "price_text": "8 to 10c",
+     "per_text": "per pound",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "Head lettuce",
+     "grade_text": null,
+     "price_text": "12c",
+     "per_text": null,
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "New onions",
+     "grade_text": null,
+     "price_text": "5c",
+     "per_text": "three bunches for",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "Radishes",
+     "grade_text": null,
+     "price_text": "5c",
+     "per_text": "two bunches for",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "Cucumbers",
+     "grade_text": null,
+     "price_text": "5c",
+     "per_text": "2 for",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "Celery",
+     "grade_text": null,
+     "price_text": "10c",
+     "per_text": "a bunch",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "Wax Beans",
+     "grade_text": null,
+     "price_text": "10c",
+     "per_text": "a measure",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "Tomatoes",
+     "grade_text": "home grown",
+     "price_text": "5c",
+     "per_text": "a 2 qt. measure",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "New beets",
+     "grade_text": null,
+     "price_text": "5c",
+     "per_text": "2 for",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "Summer squash",
+     "grade_text": null,
+     "price_text": "5c to 10c",
+     "per_text": "a piece",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "New potatoes",
+     "grade_text": null,
+     "price_text": "65c",
+     "per_text": "a bu.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "Home grown cabbage",
+     "grade_text": null,
+     "price_text": "5 to 8c",
+     "per_text": "head",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Retail Prices",
+     "commodity_text": "Green Corn",
+     "grade_text": null,
+     "price_text": "12½c",
+     "per_text": "doz.",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "69c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "oats",
+     "grade_text": null,
+     "price_text": "20 to 22c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "corn",
+     "grade_text": "ear",
+     "price_text": "19c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "corn",
+     "grade_text": "shelled",
+     "price_text": "36½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "hay",
+     "grade_text": null,
+     "price_text": "$10",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "rye",
+     "grade_text": null,
+     "price_text": "55c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "Butter",
+     "grade_text": "creamery",
+     "price_text": "22c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "Butter",
+     "grade_text": "country",
+     "price_text": "15 to 17c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "lard",
+     "grade_text": null,
+     "price_text": "6 to 6½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "eggs",
+     "grade_text": null,
+     "price_text": "12 to 13c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "chickens",
+     "grade_text": "live",
+     "price_text": "7½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "chickens",
+     "grade_text": "dressed",
+     "price_text": "11c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "Navy beans",
+     "grade_text": null,
+     "price_text": "$1.34, $1.40",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "marrowfat beans",
+     "grade_text": null,
+     "price_text": "$1.50, $1.65",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "Cured hides",
+     "grade_text": "No. 1",
+     "price_text": "8½",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "Cured hides",
+     "grade_text": "No. 2",
+     "price_text": "8c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "hides, green",
+     "grade_text": "No. 1",
+     "price_text": "7½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "hides, green",
+     "grade_text": "No. 2",
+     "price_text": "6½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "cured calf skins",
+     "grade_text": "No. 1",
+     "price_text": "10½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "cured calf skins",
+     "grade_text": "No. 2",
+     "price_text": "9½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "calf skins, green",
+     "grade_text": "No. 1",
+     "price_text": "9c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "calf skins, green",
+     "grade_text": "No. 2",
+     "price_text": "8c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "tallow",
+     "grade_text": "No. 1",
+     "price_text": "4c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "sheep pelts",
+     "grade_text": null,
+     "price_text": "35c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "lamb skins",
+     "grade_text": null,
+     "price_text": "45c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "Pork",
+     "grade_text": "dressed",
+     "price_text": "5½ to 6",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "Pork",
+     "grade_text": "live",
+     "price_text": "4½ to 5c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "beef",
+     "grade_text": "dressed",
+     "price_text": "7¾c to 8¾c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "beef",
+     "grade_text": "live",
+     "price_text": "3½c to 6c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "mutton",
+     "grade_text": "live",
+     "price_text": "4½c to 5c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "mutton",
+     "grade_text": "dressed",
+     "price_text": "8½c to 9c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "spring lamb",
+     "grade_text": null,
+     "price_text": "10 to 11c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "pork, loins",
+     "grade_text": null,
+     "price_text": "9c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "veal",
+     "grade_text": "live",
+     "price_text": "5½c to 6",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "veal",
+     "grade_text": "dressed",
+     "price_text": "10c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "Sugar-cured ham",
+     "grade_text": null,
+     "price_text": "10½c to 11½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "shoulder",
+     "grade_text": null,
+     "price_text": "6¾ to 7c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "California ham",
+     "grade_text": null,
+     "price_text": "7 to 7½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "bacon",
+     "grade_text": null,
+     "price_text": "7 to 8½c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "dried beef",
+     "grade_text": null,
+     "price_text": "15 to 18c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "lard, simon pure",
+     "grade_text": null,
+     "price_text": "6⅝",
+     "per_text": "in tub",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "lard, simon pure",
+     "grade_text": null,
+     "price_text": "6½c",
+     "per_text": "in tierces",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "country kettle",
+     "grade_text": null,
+     "price_text": "6c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Wholesale Prices",
+     "commodity_text": "pure lard",
+     "grade_text": null,
+     "price_text": "6c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Lumber",
+     "commodity_text": "Hemlock bill stuff",
+     "grade_text": null,
+     "price_text": "$17",
+     "per_text": "per m",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Lumber",
+     "commodity_text": "Norway bill stuff",
+     "grade_text": null,
+     "price_text": "$20",
+     "per_text": "per m",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Lumber",
+     "commodity_text": "Yellow pine siding",
+     "grade_text": "No. 1",
+     "price_text": "$27",
+     "per_text": "per m",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Lumber",
+     "commodity_text": "Yellow pine flooring",
+     "grade_text": "No. 1 common",
+     "price_text": "$23",
+     "per_text": "per m",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Lumber",
+     "commodity_text": "Yellow pine ceiling",
+     "grade_text": "No. 1",
+     "price_text": "$27",
+     "per_text": "per m",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Lumber",
+     "commodity_text": "White pine lath",
+     "grade_text": "No. 2",
+     "price_text": "$3.50",
+     "per_text": "per 1000",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Lumber",
+     "commodity_text": "Clear red cedar shingles",
+     "grade_text": null,
+     "price_text": "$3.40",
+     "per_text": "per 1000",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": "Lumber",
+     "commodity_text": "Clear hemlock shingles",
+     "grade_text": null,
+     "price_text": "$2.50",
+     "per_text": "per 1000",
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  }
+ ],
+ "notes": "All 4 pages fetched and checked. One local report (LOCAL MARKETS, page 2, col 7) with retail, wholesale and lumber sections; no distant market reports."
+}

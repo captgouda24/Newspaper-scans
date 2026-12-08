@@ -1,0 +1,18 @@
+{"schema": "market_fullcheck/v1", "issue": "ML_sn85032490_18870311e1", "pages_checked": [1,2,3,4,5,6,7,8],
+ "tiles_checked": 96,
+ "pages": [
+  {"page_seq": 1, "market_report": "none", "note": null},
+  {"page_seq": 2, "market_report": "none", "note": null},
+  {"page_seq": 3, "market_report": "none", "note": "classifieds, bank statements"},
+  {"page_seq": 4, "market_report": "none", "note": "local news and ads"},
+  {"page_seq": 5, "market_report": "distant", "note": "Kansas City grain and provisions, St. Louis live stock, St. Louis grain and provisions; bottom of col 1 running to top of col 2"},
+  {"page_seq": 6, "market_report": "none", "note": "special notices only; retail notices: potatoes 85c per bushel or in 10 bushel lots 80c at Steinhauser-Merkle Supply Co.; maple syrup 70 cents (retail, not a market report)"},
+  {"page_seq": 7, "market_report": "none", "note": "special notices and real estate ads; same Steinhauser-Merkle potato/maple syrup retail notices"},
+  {"page_seq": 8, "market_report": "none", "note": "real estate transfers, notices, store ads"}
+ ],
+ "reports": [
+  {"page_seq": 5, "bbox": [0.0, 0.75, 0.17, 1.0], "distant": true, "heading": "Kansas City Grain and Provisions", "market_place": "Kansas City", "date_text": null, "source_text": null, "note": "bbox approximate (bottom of col 1 continuing to top of col 2)", "rows": []},
+  {"page_seq": 5, "bbox": [0.0, 0.75, 0.17, 1.0], "distant": true, "heading": "St. Louis Live Stock", "market_place": "St. Louis", "date_text": null, "source_text": null, "note": "bbox approximate", "rows": []},
+  {"page_seq": 5, "bbox": [0.155, 0.13, 0.33, 0.22], "distant": true, "heading": "St. Louis Grain and Provisions", "market_place": "St. Louis", "date_text": null, "source_text": null, "note": "starts at bottom of col 1, continues at top of col 2; bbox approximate", "rows": []}
+ ],
+ "notes": "All 8 pages fetched and checked (12 tiles each). No local Wichita market report found in this issue. Only telegraphic distant markets on page 5. Steinhauser-Merkle potato price notices (pp. 6-7) are retail store notices, not market reports. Page-5 bboxes are approximate."}
