@@ -1,0 +1,97 @@
+{
+ "issue": "ML_sn84020107_19010215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0364"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0365"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0366"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0367"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19010215_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.55,
+    0.602,
+    0.691,
+    0.996
+   ],
+   "ocr_hint": "Hosing prices:\nWheal-Fell.. 7*1ie; March. 74074<fc>;\nMay. 751/ife.T.Vic.\nCorn-Feb., 38He; Mareh. 39c: May, 40^\nfi4ov;c.\nOats\u2014Feb.. 24 \u25a0- May, 2.VV 2.VVPork\u2014Feb.",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19010215_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.423,
+    0.255,
+    0.565,
+    0.407
+   ],
+   "ocr_hint": "European markets. The cattle will be\nalmost entirely grass fed and will\nmake excellent beef. Consul Swalm\nadds that the number that can be ex exported -\nported ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.691,
+     0.89,
+     0.83,
+     0.987
+    ],
+    "ocr_hint": "Estimate tomorrow -Wheat, 55; Cora 210;\nHogs\u2014Chicago 210Hogs\u2014Chicago 38.000: Kansas City. 14.000;\nCattle-Jhlci-ui 2.500; Kansas City, 3.500;",
+    "distant_cities": [
+     "chicago",
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
