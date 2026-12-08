@@ -18,6 +18,15 @@ background subagents) and do independent things at the same time: start the slow
 docs while it runs, and launch independent tool calls and agents together in one turn. Don't sit waiting on a job
 when there is other useful work; don't poll with sleeps (you are notified when a background job ends).
 
+## Disk: clean up after yourself
+
+A cloud session has a fixed disk allowance (about 30 GB; `df` overstates it), shared by the reading run and every
+agent. A full disk stalls the readers. So: delete your own scratch copies (queue clones, page-image and OCR caches,
+extracted archives) as soon as your task no longer needs them, and before ending; download big archives one at a
+time and delete each once it is processed and pushed; check `python3 scripts/disk_guard.py --dry-run` before a big
+download. The feeder prunes images of issues already submitted (scripts/disk_guard.py) and stops claiming below
+4 GB free. Delete only what you made or what is safely stored elsewhere.
+
 ## Data storage: MANDATORY
 
 **Before downloading, generating, or processing any data, read

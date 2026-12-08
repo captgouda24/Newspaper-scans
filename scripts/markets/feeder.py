@@ -32,6 +32,9 @@ import prefetch_zooms  # noqa: E402  pre-fetched zooms and the compact reader pr
 import compact_tsv  # noqa: E402  compact (TSV) reader output, converted to issue.json by `finish`
 import haiku_screen  # noqa: E402  low-res Haiku page screen (notes/screen_test.md); MARKET_HAIKU_SCREEN=0 turns it off
 import spots  # noqa: E402  pinned spots: where a paper prints its local report (off unless MARKET_PIN_SPOTS=1)
+import importlib.util as _ilu  # noqa: E402
+_spec = _ilu.spec_from_file_location("disk_guard", Path(__file__).resolve().parent.parent / "disk_guard.py")
+disk_guard = _ilu.module_from_spec(_spec); _spec.loader.exec_module(disk_guard)  # noqa: E702  prunes caches, low-disk stop
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 MAX_WIDTH = 24          # 24 readers ran at once in one session in the 2026-12-06 test (the most tested, not a known limit)
@@ -243,6 +246,7 @@ def release_many(who, items, notes, tries=6):
     return items
 
 
+DISK_EVERY = 300     # seconds between disk housekeeping rounds (scripts/disk_guard.py)
 NO_WORK_GRACE = 900   # the queue can run dry for a while (push contention, decades opening): stop only after 15 min of it
 
 
@@ -380,6 +384,7 @@ def cmd_run(a):
     fills, pause_until = [], 0.0
     fill_ex = concurrent.futures.ThreadPoolExecutor(max(1, FILLERS))
     status_ex, status_job, last_status = concurrent.futures.ThreadPoolExecutor(1), None, 0.0
+    disk_ex, disk_job, last_disk, low_disk = concurrent.futures.ThreadPoolExecutor(1), None, 0.0, False
     while True:
         s = load(d)
         if (d / "STOP").exists():
@@ -393,6 +398,25 @@ def cmd_run(a):
             # keeps the dashboard's status.json (docs/index.html) fresh now that done/done-many don't rebuild it:
             # `status` returns at once without the queue lock while the copy is younger than 5 minutes
             status_job, last_status = status_ex.submit(q, "status", timeout=300), time.time()
+        if time.time() - last_disk >= DISK_EVERY and (disk_job is None or disk_job.done()):
+            # images and OCR of issues the queue has accepted are deleted, old lane logs too (scripts/disk_guard.py):
+            # before this a 32-lane run filled the disk in a few hours and its readers stalled
+            if disk_job is not None:
+                try:
+                    msg = disk_job.result()
+                    if msg:
+                        log(d, msg)
+                except Exception as e:
+                    log(d, f"disk housekeeping failed: {e!r}")
+            disk_job, last_disk = disk_ex.submit(disk_guard.housekeeping), time.time()
+        free = disk_guard.free_gb()
+        if (free < disk_guard.MIN_FREE_GB) != low_disk:
+            low_disk = not low_disk
+            log(d, f"DISK LOW: {free:.1f} GB free (< {disk_guard.MIN_FREE_GB} GB): no new claims or pre-fetches until "
+                   f"housekeeping frees space; see scripts/disk_guard.py" if low_disk else
+                   f"disk ok again ({free:.1f} GB free): claiming resumes")
+            if low_disk and (disk_job is None or disk_job.done()):
+                disk_job, last_disk = disk_ex.submit(disk_guard.housekeeping), time.time()
         if time.time() - last_pace >= PACE_EVERY and not s["stopping"] and not s.get("fixed"):
             lim = meter()
             with locked(d):
@@ -463,7 +487,7 @@ def cmd_run(a):
                 submit_empties(a.who, d)
             time.sleep(10)
             continue
-        if len(fills) < FILLERS and time.time() >= pause_until:
+        if len(fills) < FILLERS and time.time() >= pause_until and not low_disk:
             fills.append(fill_ex.submit(fill, a.who, a.notes, d, pre_times))
         time.sleep(2)
 

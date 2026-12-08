@@ -97,6 +97,18 @@ def check_python():
     return True
 
 
+def check_disk():
+    """A reading run keeps page images only until the queue has the results (scripts/disk_guard.py), but it still needs
+    a few GB of room; cloud sessions have a per-session allowance that `df` doesn't show."""
+    free = shutil.disk_usage(ROOT).free / 1e9
+    if free < 4:
+        fail(f"only {free:.1f} GB free on this disk.", "free space first: `python3 scripts/disk_guard.py` deletes the "
+             "images of issues already submitted; also delete old scratch copies (queue clones, image caches).")
+        return
+    (ok if free >= 10 else note)(f"{free:.0f} GB free on this disk" + ("" if free >= 10 else
+                                 " (a 32-lane run wants about 10 GB; scripts/disk_guard.py prunes as it goes)"))
+
+
 def check_git():
     if not shutil.which("git"):
         fail("git is not installed.", "install it from https://git-scm.com/downloads (macOS: `xcode-select --install`), "
@@ -415,6 +427,7 @@ def main():
     if not check_git():
         print("\nNOT READY: fix the FAILED line above and run this again.")
         sys.exit(1)
+    check_disk()
     if os.environ.get("QUEUE_WORKTREE"):
         os.environ["_DOCTOR_QWT"] = "1"
     repo_ok = check_repo(a)
