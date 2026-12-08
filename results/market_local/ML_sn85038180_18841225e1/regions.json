@@ -1,0 +1,103 @@
+{
+ "issue": "ML_sn85038180_18841225e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3504,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_douglas:CMU-0841:ocr:00974"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7627,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2015:batch_khi_brooks:AWR_19010103-19021225:ocr:0193a"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7661,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2015:batch_khi_brooks:AWR_19010103-19021225:ocr:0194a"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3451,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2015:batch_khi_brooks:AWR_19010103-19021225:ocr:0194b"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18841225_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.512,
+    0.871,
+    0.64,
+    1
+   ],
+   "ocr_hint": "Country Produce taken in\nexchange for goods.\nCall and see this fine gtopk\nof Goods.\nThe undersigned has been appointed by the Probate\nCourt of Jackson County. O",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "issue": "ML_sn85032575_18841121e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2653,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_douglas:CMU-0022:ocr:00148"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2813,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_douglas:CMU-0022:ocr:00150"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 752,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.705,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_douglas:CMU-0022:ocr:00155"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6772,
+   "ocr_real_words": 0.838,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_douglas:CMU-0022:ocr:00160"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032575_18841121_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.421,
+    0.022,
+    0.497,
+    0.107
+   ],
+   "ocr_hint": "WICHITA MARKETS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18841121_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.176,
+    0.766,
+    0.218,
+    0.848
+   ],
+   "ocr_hint": "MARKETS-",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18841121_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.603,
+    0.813,
+    0.729,
+    0.904
+   ],
+   "ocr_hint": "Newmarkets, tc. In all sizes.\nbalance can be paid to suit the customer. Call on us.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85032575_18841121_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.813,
+    0.462,
+    0.971,
+    0.568
+   ],
+   "ocr_hint": "PRODUCE, CASH OR TRADE.\nFOUND IN A FD3ST-CLA8S\nSTORE.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.41,
+     0.265,
+     0.516,
+     0.56
+    ],
+    "ocr_hint": "MARKETS BY TELEGRAPH.\nKansas City Grain and Produce.\nKansas Citt, Xovember 19,1-I\nTht Dat'y Lidicctor reports :\nFlour Dnll and weak, Kansas City Live Stock.\nKan",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
