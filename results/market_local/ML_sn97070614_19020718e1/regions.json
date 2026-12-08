@@ -1,0 +1,172 @@
+{
+ "issue": "ML_sn97070614_19020718e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3439,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5146,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5980,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5006,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3265,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4222,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4957,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 5423,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn97070614_19020718_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.523,
+    0.554,
+    0.683,
+    0.843
+   ],
+   "ocr_hint": "Slock Market. Thursday, July 17th. quality\nSoor: prime steers and heifers, lo.fO 16.50;\nandy butchers, 14.25 3 5.J5: common. 12.50\nsi.uj canners- cow. i,:o 32.u",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "box": [
+     0.632,
+     0.473,
+     0.928,
+     0.794
+    ],
+    "ocr_hint": "this kind are necessary to show the GENERAL MARKETS\nhorse that he must stop when the com command -\n\"After these preliminaries are satis satisfactorily - DETROIT",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   8
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00513,
+  "audit": false
+ }
+}
