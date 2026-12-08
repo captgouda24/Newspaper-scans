@@ -1,0 +1,70 @@
+{
+ "issue": "ML_sn84020107_18991018e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0004"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0005"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0006"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0007"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18991018_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.313,
+    0.633,
+    0.452,
+    0.94
+   ],
+   "ocr_hint": "Closing prices:\nWheat\u2014Dec.. 70%c: May, 74%c.\nCorn\u2014Dec., 80%e: May, 81%c.\nOats\u2014Dec., 22$tffi*2%c; May, 23J$o.\nPork\u2014Dec.. $7.95; Jan., $9.37%.\nRlBS-Dec., $4.75; J",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18991018_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.801,
+    0.446,
+    0.945,
+    0.586
+   ],
+   "ocr_hint": "Hay. 24 ia *' \" 24\nFork ForkSept. -\nSept. ForkSept.\nJau.. 9.3\" 9.42 9.87 9.40s\nDec.. 8.95 7.95 7.95JJ\nGars received at Chicago\u2014Today\u2014Wheat,\nlflO; corn, 426: oat",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00356,
+  "audit": false
+ }
+}
