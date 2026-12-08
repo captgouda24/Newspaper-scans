@@ -1,0 +1,115 @@
+{
+ "issue": "ML_sn85038180_18780912e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8895,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.105,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2015:batch_khi_brooks:AWR_18990105-19001227:ocr:0094a"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3565,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2015:batch_khi_brooks:AWR_18990105-19001227:ocr:0095a"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3702,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2015:batch_khi_brooks:AWR_18990105-19001227:ocr:0096a"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8891,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2015:batch_khi_brooks:AWR_18990105-19001227:ocr:0097a"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18780912_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.391,
+    0.593,
+    0.519,
+    0.694
+   ],
+   "ocr_hint": "day. Farmers say crops are splendid, and\nthat certainly ought to bring money, and\nour hopes to get the money out of them.\nI quote wheat 90 cents, oats 22 cents ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038180_18780912_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.5,
+    0.25,
+    0.602,
+    0.334
+   ],
+   "ocr_hint": "JACKSON MARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

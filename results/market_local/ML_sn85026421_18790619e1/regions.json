@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn85026421_18790619e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3755,
+   "ocr_real_words": 0.303,
+   "ocr_clean": 0.797,
+   "ocr_digits": 0.095,
+   "ocr_q": 0.246,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0344a"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11585,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:RCP_19051117-19101223:ocr:0141a"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3711,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:RCP_19051117-19101223:ocr:0141b"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1196,
+   "ocr_real_words": 0.802,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:RCP_19051117-19101223:ocr:0142b"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18790619_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.262,
+    0.575,
+    0.39,
+    0.676
+   ],
+   "ocr_hint": "deep; also, springs. Has now about 10\nacres improved, and a log house. He\nkeeps 2 oxen, cow, 2 young cattle, 1\nhog and poultry. Raised corn and po potatoes,' -\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18790619_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.821,
+    0.64,
+    0.952,
+    0.874
+   ],
+   "ocr_hint": "Potatoes Old 60385o per bush. Mew 15.0 .\ntSperbl.\nPbo visions Pork Hess 910 tlP RQ; Lard Lard-6X; -\nders, 4Ka0 Baoon, 7Hoj extra Mass\nBeef, t9 50310. per bbL\nPo",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026421_18790619_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.275,
+    0.181,
+    0.402,
+    0.339
+   ],
+   "ocr_hint": "Flour per bbl .... . 5 00, 0 00\nWheat per bushel 70 ( 80o\nPotatoes\" \" 70 to 80o\nPork per lb G to So\nApples, Dried per lb 6 to 6c\nlk'ans per bush 1 25 to 1 75\nOn",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

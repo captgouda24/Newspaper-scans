@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn84028194_18791220e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12020,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_norgay:NOJ_18761104-18800626:ocr:0447"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8462,
+   "ocr_real_words": 0.778,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.095,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_norgay:NOJ_18761104-18800626:ocr:0448"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9281,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_norgay:NOJ_18761104-18800626:ocr:0449"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12568,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_norgay:NOJ_18761104-18800626:ocr:0450"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18791220_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.639,
+    0.354,
+    0.753,
+    0.488
+   ],
+   "ocr_hint": "White Wheat 1 SO ....\nBye , 55 .. ..\nCorn, shelled 40\nEar Corn, per 70 lbs 40 .. ..\noats New 36\nButter....... SO 85\nLard ... .... 8 .10\nCheese .... 1 15\nTallow ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18791220_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.64,
+    0.746,
+    0.753,
+    0.846
+   ],
+   "ocr_hint": "Chickens.live weight 6 6X\n\" dressed 8\nDucks.live weight.... ...... . 7\nTurkeys, live weight......... 8 W 9\n\" dressed 10 d 11\nGeese, live : 50 (a) 60",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}
