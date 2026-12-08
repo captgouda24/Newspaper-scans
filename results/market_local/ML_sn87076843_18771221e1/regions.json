@@ -1,0 +1,86 @@
+{
+ "issue": "ML_sn87076843_18771221e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2231,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87057928\\00340584508\\1913080701\\0495"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5853,
+   "ocr_real_words": 0.967,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.985,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_beetlebailey:KCC_19050818-19070726:web:0192"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3210,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_beetlebailey:KCC_19050818-19070726:web:0193"
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18771221_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.027,
+    0.386,
+    0.168,
+    0.54
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nPERRYSBURG MARKETS. CORRECTED WEEKLY BY F. R. MILLER & CO.\nPERRYSBURG, December 21, 1877.\nWhMf. I 9 1 2iRve. l(S,1Hn\nV .rn V 100 I 50 Kl.Mir",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00352,
+  "audit": false
+ }
+}

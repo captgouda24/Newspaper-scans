@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn95073194_18781120e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3686,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19130103-19141225:ocr:0287b"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4300,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_18900104-18930218:ocr:0030a"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2881,
+   "ocr_real_words": 0.409,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.387,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19100106-19170719:ocr:0480a"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3438,
+   "ocr_real_words": 0.368,
+   "ocr_clean": 0.907,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.341,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19100106-19170719:ocr:0480b"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18781120_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.625,
+    0.367,
+    0.75,
+    0.509
+   ],
+   "ocr_hint": "Corrected by Columbus State Bank\nGold ?1.00\nPlatte Count' Warrants. . 85 to 100\nOther \" \" . . 70 to 90\nCity \" 75 to 30\nSchool District Bonds. 75 to 80\nState War",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18781120_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.626,
+    0.072,
+    0.756,
+    0.269
+   ],
+   "ocr_hint": "Corn, 13(fllS-\nOats,.. 20\nBarley 30\nuye 20\nFlour, $225!75 Eggs, 2022\nPotatoes,.... lo'J0\nBeaufbu.. 150-'00\nPeas ' .. 5075\nOnions 40050\nTurnini' 25(i40\nBeets ...",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00696,
+  "audit": true
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85033781_18781115e1",
+ "pages_checked": [
+  7
+ ],
+ "reports": [],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only region (p7 0.635,0.326-0.796,0.487) is a Smith Organ Co. ad (\"Leading Markets of the World\"), not a market report. params.json iiif_base for p7 (also p2, p8) points to lccn sn86061215 and returned HTTP 404; zoom fetched via a scratch params copy with resolve=true for p7."
+}

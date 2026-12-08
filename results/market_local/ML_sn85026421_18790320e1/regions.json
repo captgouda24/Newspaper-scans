@@ -1,0 +1,88 @@
+{
+ "issue": "ML_sn85026421_18790320e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3422,
+   "ocr_real_words": 0.341,
+   "ocr_clean": 0.863,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.3,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0312b"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2564,
+   "ocr_real_words": 0.354,
+   "ocr_clean": 0.885,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.32,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0314a"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3944,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:RCP_19051117-19101223:ocr:0092b"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18790320_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.384,
+    0.185,
+    0.513,
+    0.364
+   ],
+   "ocr_hint": "Flour per bbl 4 50, 5 50\nWheat per bushel 70 ( 8()c\nPotatoes 44 44 50ioC0c\nIWfc nor Hi C tO 8C\nApples, Driel per lb 5 to Cc\nlJeun per uusu w io a w\nOulons 44 44",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00769,
+  "audit": false
+ }
+}
