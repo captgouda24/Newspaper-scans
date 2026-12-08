@@ -1,0 +1,145 @@
+{
+ "issue": "ML_sn84038095_19101221e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2390,
+   "ocr_real_words": 0.963,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4962,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "loc.gov lists no image for page 3"
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "loc.gov lists no image for page 4"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2245,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3837,
+   "ocr_real_words": 0.961,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3349,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3722,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038095_19101221_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.09,
+    0.117,
+    0.249,
+    0.224
+   ],
+   "ocr_hint": "Cattle 1,198,693 1,098,914 99,7' \u20229\nHogs .1,839,536 2 ,087,557 248,021\nSheep 2,948,749 2 ,118,374 830,375\nThis week opened up with a very\nmoderate run of cattle",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84038095_19101221_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.091,
+    0.325,
+    0.25,
+    0.448
+   ],
+   "ocr_hint": "a broad inquiry and a strong market\nfor bulls, stags, etc.\nGood to choice cows & hfrs $-i.7 i@5.40\nFair to good grades $3.65@4.40\nCanners and cutters $3.00 @3.5",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  3,
+  4
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   4,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "issue": "ML_sn86061215_19110615e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4861,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2412,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6262,
+   "ocr_real_words": 0.961,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 13,
+   "ocr_words": 5358,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.147,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4434,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2083,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.087,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4673,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2563,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86061215_19110615_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.046,
+    0.095,
+    0.587,
+    0.883
+   ],
+   "ocr_hint": "Northern Pacific 27% Rye\u2014 91 %c.\nPacific Mall 125 Farlev\u201465 (8) 98c.\nPennsylvania ....106% Timothy\u2014$85811,\npeople's Gas 161% Clover\u2014$8 @14. delivery $15 for por",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn86061215_19110615_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.079,
+    0.025,
+    0.437,
+    0.123
+   ],
+   "ocr_hint": "MARKETS OF THE WORLD",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   4,
+   5,
+   7,
+   8
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.177,
+     0.714,
+     0.421,
+     0.987
+    ],
+    "ocr_hint": "July .. 15.20 13.25 15.25 15.12\nSept .. 15.25 15.25 15.10 15.10\nLard, per 100 lbs.\u2014\nJulv .. 8.12 8.17 8.12 8.17\nSept .. 8 25 S.32 8.25 8.32\nShort Ribs, per 100 ",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   4,
+   5,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

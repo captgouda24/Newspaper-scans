@@ -1,0 +1,180 @@
+{
+ "issue": "ML_sn86061215_19100915e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4275,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5786,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6266,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3355,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4506,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4531,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 11,
+   "ocr_words": 4834,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.165,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4303,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86061215_19100915_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.012,
+    0.421,
+    0.473,
+    0.966
+   ],
+   "ocr_hint": "S -rf|JlsTAIL- markets^\nGraham flour, per-sack ... SO\nCorn chops, per cwt 1.75\nSherts. per cwt\nBran, per cwt ... ... ... 1.50\nEar corn, per bu\nShelled corn,,j?e",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn86061215_19100915_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.013,
+    0.709,
+    0.358,
+    0.968
+   ],
+   "ocr_hint": "S -rf|JlsTAIL- markets^\nGraham flour, per-sack ... SO\nCorn chops, per cwt 1.75\nSherts. per cwt\nBran, per cwt ... ... ... 1.50\nEar corn, per bu\nShelled corn,,j?e",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86061215_19100915_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.28,
+    0.022,
+    0.656,
+    0.171
+   ],
+   "ocr_hint": "steers made $4.4005.25. with -fleshy\nstrong weights up to $6. Prices had\nthe foliownig range:\nChoice to fancy steers ....$7,150 8.35\nMedium to good steers .....",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   4,
+   5,
+   7,
+   8
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   4,
+   5,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

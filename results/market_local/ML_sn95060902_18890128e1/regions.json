@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn95060902_18890128e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1543,
+   "ocr_real_words": 0.67,
+   "ocr_clean": 0.878,
+   "ocr_digits": 0.061,
+   "ocr_q": 0.601,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_dragonfly_ver01:data:sn95060902:00211107169:1889012801:0998"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3159,
+   "ocr_real_words": 0.754,
+   "ocr_clean": 0.895,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.689,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_dragonfly_ver01:data:sn95060902:00211107169:1889012801:0999"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4700,
+   "ocr_real_words": 0.78,
+   "ocr_clean": 0.916,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.73,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_dragonfly_ver01:data:sn95060902:00211107169:1889012801:1000"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2028,
+   "ocr_real_words": 0.588,
+   "ocr_clean": 0.851,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.511,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_dragonfly_ver01:data:sn95060902:00211107169:1889012801:1001"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95060902_18890128_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.553,
+    0.81,
+    0.645,
+    0.898
+   ],
+   "ocr_hint": "PRODUCE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

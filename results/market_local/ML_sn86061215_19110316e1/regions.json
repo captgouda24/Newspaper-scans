@@ -1,0 +1,198 @@
+{
+ "issue": "ML_sn86061215_19110316e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4043,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3822,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5276,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2869,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1863,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.143,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3321,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 22,
+   "ocr_words": 5124,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.17,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2561,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86061215_19110316_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.708,
+    0.806,
+    0.898,
+    0.922
+   ],
+   "ocr_hint": "Corn\u2014Illinois 13.3 Iowa, 11.0. N\nWinter wheat\u2014Kansas. 13.12 Indiana, 8.0.\nSpring wheat\u2014Minnesota. 40.7 South Dakota 20.2.\nAll wheat\u2014Minnesota. 1^.5 Kansas 8.9.\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86061215_19110316_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.051,
+    0.024,
+    0.41,
+    0.126
+   ],
+   "ocr_hint": "MARKETS OF THE WORLD",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86061215_19110316_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.153,
+    0.862,
+    0.431,
+    0.996
+   ],
+   "ocr_hint": "Corn\u2014Market %@%c higher No. 2\nwhite, 41%\u00ae 42c. No. 3 white, 41\u00ae)\n41%c.* No. 2 vellow, 41%@42%c. No.\n3 yellow. 41(5241 %c. No. 2, 41%&\n42%c. No. 3, 40%@41%rC.\nOa",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "box": [
+     0.022,
+     0.125,
+     0.957,
+     0.958
+    ],
+    "ocr_hint": "Potatoes\u2014Market steady choice to\nfancy, 40@42c. fair to good, 36\u00ae)38c.\nPoultry\u2014Market firm turkeys,\ndressed, 18c. hens, live, 14%c. springs\nlive, 14c.\nVeal\u2014Mark",
+    "distant_cities": [
+     "chicago",
+     "kansas city",
+     "new york",
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   4,
+   5,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
