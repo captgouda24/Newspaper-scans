@@ -1,0 +1,103 @@
+{
+ "issue": "ML_sn95073194_19031216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8221,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:University_of_North_Carolina:UNC_NDNP_2012:batch_haw:ClCAU_18920107-18941227:ocr:0361"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7043,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:News_Herald:NEH_18860407-18880531:ocr:0041b"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2238,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.101,
+   "ocr_q": 0.784,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:KHS:NDNP_2009:batch_earhart:WKW_18861106-18880428:ocr:0095"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5727,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:KHS:NDNP_2009:batch_earhart:TCC_18861104-18880223:ocr:0096"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_19031216_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.715,
+    0.386,
+    0.843,
+    0.577
+   ],
+   "ocr_hint": "Wheat, new T9\nCorn, old shelled bushel 27\nCorn, new 27\nOats bushel 24\nBye V bushel 33\nBarley, -\nHogs-V cwt. 3 85 4 00\nStock steers-yon 3 00 4 00\nFatcows-y cwt 2",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

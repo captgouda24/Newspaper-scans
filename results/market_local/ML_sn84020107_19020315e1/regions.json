@@ -1,0 +1,84 @@
+{
+ "issue": "ML_sn84020107_19020315e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 5,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0406"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0407"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0408"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0409"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19020315_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.288,
+    0.527,
+    0.432,
+    0.981
+   ],
+   "ocr_hint": "prices:\n821408314c; No. 3 red wheat, 771408044c; 1\nNo. 3 spring wheat, 7107514c; No. 2 hard '\nwheat, 741407544c; No. 3 hard wheat. 740 j\nT5c; No. 3 cash corn, 5",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19020315_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.667,
+    0.764,
+    0.81,
+    0.913
+   ],
+   "ocr_hint": "The market quotation! for this locally at\n5 p. in. today are:\nWheat. 60\nCorn. 57-60\nOats,. 40-42\nRye. 55\nHay, loose, 9.50\nbaled 11.00\nSteers.J4.OjJ5.CO\nStockers",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}
