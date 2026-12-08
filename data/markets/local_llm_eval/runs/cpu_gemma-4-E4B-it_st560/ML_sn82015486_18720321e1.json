@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.142 0.453 0.309 0.718\tL\tWHITE CLOUD MARKET.\tWhite Cloud\tFeb 6m\t\n\t\tFall Wheat\tNo. 2\t35@1.50\tper bu\tu\t1\n\t\tCorn\t20@22\tper bu\tu\t1\n\t\tOats\t25c\tper bu\tu\t1\n\t\tBarley\t25@50c\tper bu\tu\t1\n\t\tPotatoes\t4.75@5.00\tper hundred\tu\t1\n\t\tPork-Clear sides\t10c\tper lb\tu\t1\n\t\tHams\t12c\tper lb\tu\t1\n\t\tLard\t10c\tper lb\tu\t1\n\t\tButter\t15c\tper lb\tu\t1\n\t\tEggs\t10c\tper dozen\tu\t1\n\t\tHides-Dry\t16.7c\tper piece\tu\t1\n\t\tWool-Washed\t40@50c\tper bale\tu\t1\n\t\tGroceries-Sugar\t12@16c\tper lb\tu\t1\n\t\tCoffee\t28c\tper bbl\tu\t1\n\t\tSalt\tper bbl\tu\t1\n\t\tDried Apples\t12c\tper lb\tu\t1\n\t\tDried Peaches\t12c\tper lb\tu\t1\n\t\tChickens\tper dozen\tu\t1\n\t\tNails\tper keg\tu\t1\n\t\tCottonwood Lumber\t18.00@20.00\tper M.\tu\t1\n\t\tHogs\tper 100 pounds\t3.25\tu\t1\nR\t3\t0.309 0.453 0.718 0.718\tL\tST. LOUIS MARKET.\tSt. Louis\tMarch 18\t\n\t\tFlour-Slow\tbut unchanged\tper bu\tu\t1\n\t\tWheat-Spring dull and lower\tNo. 2\t$1 39@40\tper bu\tb\t1\n\t\tWheat-Spring dull and irregular\tNo. 3\t$1 70@72\tper bu\tb\t1\n\t\tCorn-Active for white\tbut dull and unchanged for mixed and yellow\tNo. 2 mixed\t40@50c\tper bu\tu\t1\n\t\tCorn-Active for white\tbut dull and unchanged for mixed and yellow\tNo. 3 mixed\t49@50c\tper bu\tu\t1\n\t\tOats-Inactive\tbut unchanged\tNo. 2 mixed\t36c\tper bu\tu\t1\n\t\tBarley-Quiet\tchoice Iowa spring\t70c\tper bu\tu\t1\n\t\tRye-Dull and lower\tNo. 2\t80c\tper bu\tu\t1\n\t\tMess Pork-Dull and lower\t$1 11 75@12\tper cwt\tb\t1\n\t\tCattle-Quiet\t3@6c\tper head\tu\t1\n\t\tHogs\t$3 80@4 60\tper hundred\tu\t1\nR\t3\t0.718 0.453 0.718 0.718\tD\tCHICAGO MARKET.\tChicago\tMarch 18\t\n\t\tFlour-Quiet and firm\textra spring at 61@7c\tper bu\tu\t1\n\t\tWheat-Unsettled and irregular\tNo. 2 spring at $1 19@20\tper bu\ts\t1\n\t\tCorn-A shade firmer\tNo. 2 mixed at 36@36\tper bu\ts\t1\n\t\tOats-A shade firmer\tNo. 2 at 30c\tper bu\tu\t1\n\t\tRye-Quiet and easier at 36@70c\tper bu\tu\t1\n\t\tBarley-Dull and inactive at 49c\tper bu\tu\t1\n\t\tProvisions-Steadier\tmarket for mess pork in better de-mand and firmer al $1 12@11 20; seller April at $1 11 30\tper cwt\tu\t1\n\t\tLard-Strong at $8 25@8 30\tper lb\tu\t1\n\t\tHams in pickle-Steady at 71@8c\tper lb\tu\t1\n\t\tHams-Nominal plain at 7@8c\tper lb\tu\t1\n\t\tBulk Meats-Quiet and steady\tper lb\tu\t1\n\t\tShoulders-At 4c; clear rib at 51; clear sides at 6jc\tper lb\tu\t1\n\t\tHogs-More active and steady at $4 20@4 70\tper hundred\tu\t1\nN\tImage 1 contains a section titled \"WHITE CLOUD MARKET.\" which is treated as local because it is not explicitly listed as a major distant city market, and the prices are for local produce.\nN\tImage 2 contains a section titled \"CHICAGO MARKET.\" which is treated as distant because Chicago is a major city listed in the rules.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2000,
+  "completion_tokens": 1194
+ },
+ "finish": "stop",
+ "seconds": 346.4,
+ "ttft_s": 15.0,
+ "prefill_tok_s": 133.6,
+ "decode_tok_s": 3.6,
+ "cost": 0,
+ "model": "google/gemma-4-E4B-it",
+ "id": "ML_sn82015486_18720321e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   686,
+   1393
+  ],
+  [
+   900,
+   767
+  ]
+ ],
+ "rss_peak_gb": 12.42,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.2
+ }
+}

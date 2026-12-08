@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t7\nR\t7\t0.621 0.436 0.806 0.725\tD\t\t\t",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1419,
+  "completion_tokens": 37
+ },
+ "finish": "stop",
+ "seconds": 17.2,
+ "ttft_s": 7.6,
+ "prefill_tok_s": 187.7,
+ "decode_tok_s": 3.74,
+ "cost": 0,
+ "model": "google/gemma-4-E4B-it",
+ "id": "ML_2023271001_19001019e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   602,
+   1376
+  ]
+ ],
+ "rss_peak_gb": 12.42,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.2
+ }
+}

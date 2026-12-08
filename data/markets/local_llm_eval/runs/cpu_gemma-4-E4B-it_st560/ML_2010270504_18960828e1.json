@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.404 0.64 0.561 1.0\tD\tCHICAGO GRAIN\tChicago\tAug. 26\t\nN\tThe image contains market reports, but the distant hint is for Chicago, which is a major city.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1411,
+  "completion_tokens": 67
+ },
+ "finish": "stop",
+ "seconds": 25.7,
+ "ttft_s": 8.1,
+ "prefill_tok_s": 173.3,
+ "decode_tok_s": 3.77,
+ "cost": 0,
+ "model": "google/gemma-4-E4B-it",
+ "id": "ML_2010270504_18960828e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   503,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 12.42,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.2
+ }
+}

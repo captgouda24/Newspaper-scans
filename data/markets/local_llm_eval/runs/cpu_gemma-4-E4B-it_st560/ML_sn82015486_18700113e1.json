@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.044 0.612 0.2 0.884\tL\tMARKETS.\tWhite Cloud, St. Joseph, St. Louis\t\t\n\t\tWheat\t\t50@80\tper bu\tb\t1\n\t\tWheat\t\t50@95\tper bu\tb\t1\n\t\tWheat\t\t85@120\tper bu\tb\t1\n\t\tCorn\t\t50@60\tper bu\tb\t1\n\t\tCorn\t\t72@81\tper bu\tb\t1\n\t\tOats\t\t25@30\tper bu\tb\t1\n\t\tOats\t\t35\tper bu\tb\t1\n\t\tOats\t\t47@48\tper bu\tb\t1\n\t\tBarley\t\t65@80\tper bu\tb\t1\n\t\tBarley\t\t40@70\tper bu\tb\t1\n\t\tBarley\t\t70@1.50\tper bu\tb\t1\n\t\tPotatoes\t\t20\tper bu\tb\t1\n\t\tPotatoes\t\t25@30\tper bu\tb\t1\n\t\tPotatoes\t\t32@40\tper bu\tb\t1\n\t\tFlour\t\t100\t2.25@3.00\tper bu\tb\t1\n\t\tFlour\t\t275@3.25\tper bu\tb\t1\n\t\tFlour\t\t2.00@3.00\tper bu\tb\t1\n\t\tBacon\t\t18@19\tper lb\tb\t1\n\t\tBacon\t\t14@18\tper lb\tb\t1\n\t\tHams\t\t18@19\tper lb\tb\t1\n\t\tHams\t\t21\tper lb\tb\t1\n\t\tLard\t\t20\tper lb\tb\t1\n\t\tLard\t\t15@16\tper lb\tb\t1\n\t\tLard\t\t16@18\tper lb\tb\t1\n\t\tButter\t\t25\tper lb\tb\t1\n\t\tButter\t\t25@30\tper lb\tb\t1\n\t\tButter\t\t23@36\tper lb\tb\t1\n\t\tEggs\t\t25\tper doz\tb\t1\n\t\tEggs\t\t23@28\tper doz\tb\t1\n\t\tEggs\t\t33@37\tper doz\tb\t1\n\t\tHides\t\t2\tper lb\tb\t1\n\t\tHides\t\t15\tper lb\tb\t1\n\t\tHides\t\t19@20\tper lb\tb\t1\n\t\tSalt\t\t4.50\tper bbl\tb\t1\n\t\tSalt\t\t3.25\tper bbl\tb\t1\n\t\tSalt\t\t2.75\tper bbl\tb\t1\n\t\tSugar\t\t14@20\tper lb\tb\t1\n\t\tSugar\t\t15@18\tper lb\tb\t1\n\t\tSugar\t\t11@15\tper lb\tb\t1\n\t\tCoffee\t\t25@28\tper lb\tb\t1\n\t\tCoffee\t\t21@25\tper lb\tb\t1\n\t\tCoffee\t\t20@25\tper lb\tb\t1\n\t\tWool, washed\t\t35@50\tper lb\tb\t1\n\t\tWool, washed\t\t47@50\tper lb\tb\t1\n\t\tWool, washed\t\t51@53\tper lb\tb\t1\n\t\tDried Apples\t\t12@\tper cwt\tb\t1\n\t\tDried Apples\t\t8@9\tper cwt\tb\t1\n\t\tDried Apples\t\t6@73\tper cwt\tb\t1\n\t\tDried Peaches\t\t15\tper cwt\tb\t1\n\t\tDried Peaches\t\t11@12\tper cwt\tb\t1\n\t\tDried Peaches\t\t8@9\tper cwt\tb\t1\n\t\tFence Wire\t\t9/4\tper unit\tb\t1\n\t\tFence Nails\t\t6.00\tper kg\tb\t1\n\t\tFence Nails\t\t5.25\tper kg\tb\t1\n\t\tLumber\t\t100\t7.50\tper ft\tb\t1\n\t\tLumber\t\t7.00@8.00\tper ft\tb\t1\n\t\tLumber\t\t8.50@9.00\tper ft\tb\t1\n\t\tHogs\t\t100\t7.50\tper gross\tb\t1\nN\tThe market report includes prices for White Cloud, St. Joseph, and St. Louis.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1410,
+  "completion_tokens": 1099
+ },
+ "finish": "stop",
+ "seconds": 315.5,
+ "ttft_s": 7.7,
+ "prefill_tok_s": 184.2,
+ "decode_tok_s": 3.57,
+ "cost": 0,
+ "model": "google/gemma-4-E4B-it",
+ "id": "ML_sn82015486_18700113e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   646,
+   1477
+  ]
+ ],
+ "rss_peak_gb": 12.42,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.2
+ }
+}

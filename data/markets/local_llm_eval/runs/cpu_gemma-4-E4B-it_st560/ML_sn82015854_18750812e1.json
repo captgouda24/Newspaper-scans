@@ -1,0 +1,48 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t2\t0.67 0.577 0.993 0.811\tL\tKnoxville Market.\tKnoxville\tCorrected Weekly by Rockafell-Low & Greenlee, Grocers.\t\t\n\tApples, dried\t\t$2 00@3 00\tper lb\tu\t1\n\tBeans\t\t$2 00@3 00\tper bu\tu\t1\n\tBeeswax\t\t25\tper lb\tu\t1\n\tButter\t\t15@20\tper lb\tu\t1\n\tCheese\t\t20\tper lb\tu\t1\n\tChickens\t\t2 00\tper doz.\tu\t1\n\tCoffee\t\t25\tper lb\tu\t1\n\tCoal oil\t\t25\tper gal.\tu\t1\n\tCorn\t\t35\tper bu\tu\t1\n\tCoal\t\t10\tper bu\tu\t1\n\tCement\t\t4 10\tper bbl\tu\t1\n\tEggs\t\t84\tper doz.\tu\t1\n\tFish-Cod\t\t10\tper lb\tu\t1\n\tMackerel\t\t8@10\tper lb\tu\t1\n\tWhite\t\t10\tper lb\tu\t1\n\tFlour\t\t3 00\tper cwt.\tu\t1\n\tFeathers\t\t55\tper lb\tu\t1\n\tHides-Dry\t\t12\tper lb\tu\t1\n\tGreen\t\t54\tper lb\tu\t1\n\tHay\t\t6 00@14 00\tper ton\tu\t1\n\tHogs, per ewt.\t\t5 50@6 00\tper ewt.\tu\t1\n\tLard\t\t13@14\tper lb\tu\t1\n\tMolasses-Sorghum\t\t13@14\tper gal.\tu\t1\n\tSyrup\t\t90@1 00\tper gal.\tu\t1\n\tOnions\t\t80\tper bu\tu\t1\n\tOats\t\t40\tper bu\tu\t1\n\tPotatoes-White\t\t25\tper bu\tu\t1\n\tRaisins\t\t25\tper lb\tu\t1\n\tRice\t\t8@10 124\tper lb\tu\t1\n\tRags\t\t01\tper lb\tu\t1\n\tSpring Wheat\t\t90\tper bu\tu\t1\n\tSugar\t\t8@12 124\tper lb\tu\t1\n\tSalt\t\t2 60\tper bbl\tu\t1\n\tTea\t\t60@1 40\tper lb\tu\t1\n\tTallow\t\t5\tper lb\tu\t1\nR\t3\t0.678 0.629 0.839 0.874\tL\tKnoxville Market.\tKnoxville\tCorrected Weekly by Rockafell-Low & Greenlee, Grocers.\t\t\n\tApples, dried\t\t114\tper lb\tu\t1\n\tBeans\t\t$2 00@3 00\tper bu\tu\t1\n\tBeeswax\t\t25\tper lb\tu\t1\n\tButter",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 3224,
+  "completion_tokens": 792
+ },
+ "finish": "loop",
+ "seconds": 250.4,
+ "ttft_s": 31.6,
+ "prefill_tok_s": 102.0,
+ "decode_tok_s": 3.61,
+ "cost": 0,
+ "model": "google/gemma-4-E4B-it",
+ "id": "ML_sn82015854_18750812e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   787,
+   1396
+  ],
+  [
+   980,
+   1122
+  ],
+  [
+   623,
+   1500
+  ],
+  [
+   900,
+   876
+  ]
+ ],
+ "rss_peak_gb": 12.42,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.2
+ }
+}

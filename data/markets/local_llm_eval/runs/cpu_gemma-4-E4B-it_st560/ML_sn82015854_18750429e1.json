@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "P\t4 4 4\nR\t4\t0.492 0.357 0.681 0.645\tL\t\t\t\n\t\tFlour\t\t2 75\t\tu\t1\n\t\tBuckwheat flour\t\t4 50@5 00\t\tu\t1\n\t\tFeathers\t\t55\t\tu\t1\n\t\tHides-Dry\t\t12\t\tu\t1\n\t\tHay\t\t6 00@10 00\t\tu\t1\n\t\tHogs\t\t6 00@6 25\t\tu\t1\n\t\tLard\t\t15\t\tu\t1\n\t\tMolasses-Sorghum\t\t50\t\tu\t1\n\t\tSyrup\t\t1 00\t\tu\t1\n\t\tOnions\t\t1 00\t\tu\t1\n\t\tOats\t\t40\t\tu\t1\n\t\tPotatoes-White\t\t50@60\t\tu\t1\n\t\tSweet\t\t1 05\t\tu\t1\n\t\tRaisins\t\t20\t\tu\t1\n\t\tRice\t\t10@13\t\tu\t1\n\t\tSpring Wheat\t\t60\t\tu\t1\n\t\tSugar\t\t10@15\t\tu\t1\n\t\tSalt\t\t2 70\t\tu\t1\n\t\tTurkeys\t\t8\t\tu\t1\n\t\tTea\t\t60@1 42\t\tu\t1\n\t\tTallow\t\t5\t\tu\t1\n\t\tTimothy seed\t\t2 00@2 50\t\tu\t1\n\t\tClover seed\t\t$7 00@8\t\tu\t1\nR\t4\t0.5 0.24 0.67 0.52\tL\tKnoxville Market.\tKnoxville\tCorrected Weekly by J. G. Rocka-Fellow, Grocer.\t\n\t\tApples, Green\t\t$2 50\t\tu\t1\n\t\tDried\t\t124\t\tu\t1\n\t\tBeans\t\t$1 50@3 00\t\tu\t1\n\t\tBeeswax\t\t25\t\tu\t1\n\t\tButter\t\t15\t\tu\t1\n\t\tCheese\t\t25\t\tu\t1\n\t\tChickens\t\t1 75\t\tu\t1\n\t\tCoffee\t\t25\t\tu\t1\n\t\tCoal oil\t\t25\t\tu\t1\n\t\tCorn\t\t35\t\tu\t1\n\t\tCoal\t\t10\t\tu\t1\n\t\tCement\t\t4 10\t\tu\t1\n\t\tEggs\t\t10\t\tu\t1\n\t\tFish-Cod\t\t10\t\tu\t1\n\t\tMackerel\t\t10\t\tu\t1\n\t\tWhite\t\t10\t\tu\t1\n\t\tFlour\t\t2 75\t\tu\t1\n\t\tBuckwheat flour\t\t4 50@5 00\t\tu\t1\n\t\tFeathers\t\t55\t\tu\t1\n",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2620,
+  "completion_tokens": 720
+ },
+ "finish": "loop",
+ "seconds": 222.3,
+ "ttft_s": 23.7,
+ "prefill_tok_s": 110.4,
+ "decode_tok_s": 3.62,
+ "cost": 0,
+ "model": "google/gemma-4-E4B-it",
+ "id": "ML_sn82015854_18750429e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   676,
+   1500
+  ],
+  [
+   688,
+   1500
+  ],
+  [
+   626,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 12.42,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.2
+ }
+}
