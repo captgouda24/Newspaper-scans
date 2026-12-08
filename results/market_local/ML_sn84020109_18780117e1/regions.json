@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn84020109_18780117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6998,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7005,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 6845,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.084,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8479,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18780117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.501,
+    0.402,
+    0.631,
+    0.502
+   ],
+   "ocr_hint": "large iron kettle, 1 hay-rack, 2 corn\nknives, 2 scythes. 1 span mules, II\nhead cattle, 47 head hogs. Expenses\nsince Oct. 1st, $122.55.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020109_18780117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.73,
+    0.302,
+    0.864,
+    0.691
+   ],
+   "ocr_hint": "Hay, ton 2,090 Ooage Orange, 32\nLime, unslacked SO Timoth7 45\nMalt. Barley 30 Tnrnlp .55\nOats 3 Wheat..\nOnions 57 Broom Corn. 46 CORRECTED BT E. 31. WILCOX, PRO",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.618,
+     0.15,
+     0.918,
+     0.325
+    ],
+    "ocr_hint": "E. Colernaa. 2 Wehere-2 59 ' with give quotations, as follows :\nJ. W. Webber, \" 5 00 1 OMAHA So. 1 sprinsc wheat, S74c\": No. 2\nC.S. Swaa, 11 00 ' KVJc: new com.",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00386,
+  "audit": false
+ }
+}
