@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85042623_18751124e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6064,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_grandamericancoonhunt_ver01:data:sn85042623:00295862154:1875112401:0202"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4446,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_grandamericancoonhunt_ver01:data:sn85042623:00295862154:1875112401:0203"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3198,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.753,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_grandamericancoonhunt_ver01:data:sn85042623:00295862154:1875112401:0204"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7032,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.755,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:scu:batch_scu_grandamericancoonhunt_ver01:data:sn85042623:00295862154:1875112401:0205"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.316,
+     0.648,
+     0.66,
+     0.772
+    ],
+    "ocr_hint": "sft Wheat?Ited Westeru 1 41 <4 1 40 ASTERN GUN WORKS, chicaao, m..\n~r No. 2 Spring 1 31 @ 1 31 ,Br\nfle Barley?State 10 ^ I Oi \\\nOats?Mixed Western 40 <4 41 MM K",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00681,
+  "audit": false
+ }
+}
