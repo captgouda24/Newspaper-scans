@@ -1,0 +1,91 @@
+{
+ "issue": "ML_sn85038115_18790715e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8180,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9206,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7355,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7211,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038115_18790715_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.71,
+    0.309,
+    0.836,
+    0.825
+   ],
+   "ocr_hint": "Woodsfield Produce Uarbet.\nOOBSIOTU WISELY BT ?. SCHTTV4CBBB. J8.\nv . , Monday, J al v 14, . 1879.\nIf lour, pet barrel $5 506 00\nFlour, per hundred 2 75(3 00\nWh",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00364,
+  "audit": false
+ }
+}
