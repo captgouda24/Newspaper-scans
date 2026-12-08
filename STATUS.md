@@ -10,7 +10,7 @@ Generated 2026-12-08 08:53 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16471 | 0 | 0 | 0 | 0 | 32 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 286634 | 0 | 0 | 1320 | 0 | 14215 |
+| market_local | 286634 | 0 | 0 | 1315 | 0 | 14220 |
 | market_tables | 0 | 2642177 | 0 | 0 | 6 | 119 |
 
 ## People
@@ -19,15 +19,15 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 159 | 7236 | 88185 | 0 min ago |  | 38% | 2026-12-14 02:01 | 0 min ago |
-| Addison LeClair | 2026-12-08 08:47 |  | 66 | 78 | 706 | 0 min ago |  |  |  |  |
+| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 158 | 7237 | 88185 | 0 min ago |  | 38% | 2026-12-14 02:01 | 0 min ago |
+| @a_moral_animal | 2026-12-08 08:41 |  | 65 | 464 | 3607 | 0 min ago |  |  |  |  |
+| Addison LeClair | 2026-12-08 08:47 |  | 66 | 78 | 706 | 1 min ago |  |  |  |  |
 | Lea | 2026-12-08 08:26 |  | 34 | 776 | 5990 | 1 min ago | 75% | 27% | 2026-12-12 05:00 | 10.0 h ago |
 | davidgringras | 2026-12-08 00:19 | dun_refbook_pages: pass | 13 | 961 | 29947 | 1 min ago | 14% | 89% | 2026-12-08 19:00 | 7.9 h ago |
-| @a_moral_animal | 2026-12-08 08:41 |  | 69 | 460 | 3548 | 3 min ago |  |  |  |  |
 | Nicholas Decker | 2026-12-08 02:03 |  | 300 | 723 | 10670 | 12 min ago |  |  |  |  |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-08 07:58 |  | 0 | 115 | 1643 | 13 min ago |  |  |  |  |
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 55 | 221 | 14237 | 56 min ago | 18% | 25% | 2026-12-14 11:00 | 56 min ago |
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 0 | 1063 | 15071 | 60 min ago | 31% | 68% | 2026-12-09 17:00 | 60 min ago |
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 0 | 1063 | 15071 | 61 min ago | 31% | 68% | 2026-12-09 17:00 | 61 min ago |
 | Ame | 2026-12-08 07:37 | dun_refbook_pages: pass | 214 | 564 | 31678 | 61 min ago | 38% | 67% | 2026-12-08 19:00 | 5.9 h ago |
 | muduri | 2026-12-08 08:53 |  | 282 | 290 | 4453 | 77 min ago |  |  |  |  |
 | Codyz | 2026-12-08 04:53 |  | 74 | 382 | 5079 | 105 min ago |  |  |  |  |
@@ -36,7 +36,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Nathan Nguyen | 2026-12-07 21:34 |  | 0 | 300 | 5662 | 12.1 h ago | 4% | 31% | 2026-12-09 18:00 | 12.1 h ago |
 | term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 14.2 h ago |  |  |  |  |
 | Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 15.7 h ago |  |  |  |  |
-| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 18.1 h ago |  | 20% | 2026-12-12 09:58 | 18.1 h ago |
+| Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 18.2 h ago |  | 20% | 2026-12-12 09:58 | 18.2 h ago |
 | Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 12:39 |  | 0 | 1 | 0 | 20.2 h ago |  |  |  |  |
 | Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 29.3 h ago |  | 88% | 2026-12-11 14:00 | 31.2 h ago |
 | Claude (owner session, compact test) |  |  | 3 | 14 | 119 | 30.3 h ago |  |  |  |  |
@@ -78,28 +78,28 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_2013218776_19191115e1 | market_local | davidgringras | 2026-12-08 08:52 | 1 min |
 | ML_sn86063815_19101020e1 | market_local | davidgringras | 2026-12-08 08:52 | 1 min |
 | ML_2019270501_18991027e1 | market_local | davidgringras | 2026-12-08 08:52 | 1 min |
-| ML_sn83040592_19180719e1 | market_local | Lea | 2026-12-08 08:51 | 2 min |
-| ML_sn87076843_19180718e1 | market_local | Lea | 2026-12-08 08:51 | 2 min |
-| ML_sn87057928_19180718e1 | market_local | Lea | 2026-12-08 08:51 | 2 min |
-| ML_sn85038709_19180718e1 | market_local | Lea | 2026-12-08 08:51 | 2 min |
-| ML_sn96076776_19180419e1 | market_local | Lea | 2026-12-08 08:51 | 2 min |
-| ML_sn88077067_19180419e1 | market_local | Lea | 2026-12-08 08:51 | 2 min |
-| ML_sn87076552_19180419e1 | market_local | Lea | 2026-12-08 08:51 | 2 min |
-| ML_sn87076843_19180418e1 | market_local | Lea | 2026-12-08 08:51 | 2 min |
-| ML_sn85038709_19180418e1 | market_local | Lea | 2026-12-08 08:51 | 2 min |
-| ML_2010270504_19180416e1 | market_local | Lea | 2026-12-08 08:51 | 2 min |
-| ML_sn96076776_19180118e1 | market_local | Lea | 2026-12-08 08:51 | 2 min |
-| ML_sn87076552_19180118e1 | market_local | Lea | 2026-12-08 08:51 | 2 min |
-| ML_sn84028473_19180118e1 | market_local | Lea | 2026-12-08 08:51 | 2 min |
-| ML_sn84028473_19170720e1 | market_local | Lea | 2026-12-08 08:51 | 2 min |
-| ML_2010270504_19170717e1 | market_local | Lea | 2026-12-08 08:51 | 2 min |
-| ML_sn88077067_19170420e1 | market_local | Lea | 2026-12-08 08:51 | 2 min |
-| ML_sn85038709_19170419e1 | market_local | Lea | 2026-12-08 08:51 | 2 min |
-| ML_sn83040592_19170118e1 | market_local | Lea | 2026-12-08 08:51 | 2 min |
-| ML_sn86061216_19170116e1 | market_local | Lea | 2026-12-08 08:51 | 2 min |
-| ML_sn87076843_19130411e1 | market_local | Lea | 2026-12-08 08:51 | 2 min |
-| ML_sn84028473_19130425e1 | market_local | Lea | 2026-12-08 08:51 | 2 min |
-| ML_sn85038709_19130130e1 | market_local | Lea | 2026-12-08 08:51 | 2 min |
+| ML_sn83040592_19180719e1 | market_local | Lea | 2026-12-08 08:51 | 3 min |
+| ML_sn87076843_19180718e1 | market_local | Lea | 2026-12-08 08:51 | 3 min |
+| ML_sn87057928_19180718e1 | market_local | Lea | 2026-12-08 08:51 | 3 min |
+| ML_sn85038709_19180718e1 | market_local | Lea | 2026-12-08 08:51 | 3 min |
+| ML_sn96076776_19180419e1 | market_local | Lea | 2026-12-08 08:51 | 3 min |
+| ML_sn88077067_19180419e1 | market_local | Lea | 2026-12-08 08:51 | 3 min |
+| ML_sn87076552_19180419e1 | market_local | Lea | 2026-12-08 08:51 | 3 min |
+| ML_sn87076843_19180418e1 | market_local | Lea | 2026-12-08 08:51 | 3 min |
+| ML_sn85038709_19180418e1 | market_local | Lea | 2026-12-08 08:51 | 3 min |
+| ML_2010270504_19180416e1 | market_local | Lea | 2026-12-08 08:51 | 3 min |
+| ML_sn96076776_19180118e1 | market_local | Lea | 2026-12-08 08:51 | 3 min |
+| ML_sn87076552_19180118e1 | market_local | Lea | 2026-12-08 08:51 | 3 min |
+| ML_sn84028473_19180118e1 | market_local | Lea | 2026-12-08 08:51 | 3 min |
+| ML_sn84028473_19170720e1 | market_local | Lea | 2026-12-08 08:51 | 3 min |
+| ML_2010270504_19170717e1 | market_local | Lea | 2026-12-08 08:51 | 3 min |
+| ML_sn88077067_19170420e1 | market_local | Lea | 2026-12-08 08:51 | 3 min |
+| ML_sn85038709_19170419e1 | market_local | Lea | 2026-12-08 08:51 | 3 min |
+| ML_sn83040592_19170118e1 | market_local | Lea | 2026-12-08 08:51 | 3 min |
+| ML_sn86061216_19170116e1 | market_local | Lea | 2026-12-08 08:51 | 3 min |
+| ML_sn87076843_19130411e1 | market_local | Lea | 2026-12-08 08:51 | 3 min |
+| ML_sn84028473_19130425e1 | market_local | Lea | 2026-12-08 08:51 | 3 min |
+| ML_sn85038709_19130130e1 | market_local | Lea | 2026-12-08 08:51 | 3 min |
 | ML_sn84029838_18810721e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 08:50 | 3 min |
 | ML_sn82015484_18810721e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 08:50 | 3 min |
 | ML_sn84027101_18810719e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 08:50 | 3 min |
@@ -112,7 +112,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038121_18800729e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 08:50 | 3 min |
 | ML_sn85025948_18800715e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 08:50 | 3 min |
 | ML_sn84024501_18800421e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 08:50 | 3 min |
-| ML_sn84029838_18800417e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 08:50 | 3 min |
 | ML_sn85025948_18800415e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 08:50 | 3 min |
 | ML_sn84024501_18800121e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 08:50 | 3 min |
 | ML_sn84029838_18800124e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 08:50 | 3 min |
@@ -189,26 +188,23 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85050913_19120730e1 | market_local | Addison LeClair | 2026-12-08 08:46 | 7 min |
 | ML_sn83040198_19110414e1 | market_local | Addison LeClair | 2026-12-08 08:46 | 7 min |
 | ML_sn85026241_18790123e1_R | market_local | Addison LeClair | 2026-12-08 08:46 | 7 min |
-| ML_sn87076552_19150716e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 8 min |
-| ML_sn85033781_19150716e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 8 min |
-| ML_sn84028473_19150716e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 8 min |
-| ML_sn87076843_19150715e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 8 min |
-| ML_sn87057928_19150715e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 8 min |
-| ML_2018270203_19150715e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 8 min |
-| ML_sn96076776_19150416e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 8 min |
-| ML_sn88078751_19150416e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 8 min |
-| ML_sn88077067_19150416e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 8 min |
-| ML_sn85038709_19150415e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 8 min |
-| ML_sn85038709_19150121e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 8 min |
-| ML_sn83040592_19140122e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 8 min |
-| ML_sn85050913_19130128e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 8 min |
-| ML_sn96076776_19130110e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 8 min |
-| ML_sn83040198_19130124e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 8 min |
-| ML_2010270504_19130121e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 8 min |
-| ML_sn83040592_19130123e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 8 min |
-| ML_sn84028473_19120119e1_R | market_local | @a_moral_animal | 2026-12-08 08:45 | 8 min |
-| ML_sn87057928_19110713e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 8 min |
-| ML_sn88078751_19110725e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 8 min |
+| ML_sn87076552_19150716e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 9 min |
+| ML_sn85033781_19150716e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 9 min |
+| ML_sn84028473_19150716e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 9 min |
+| ML_sn87076843_19150715e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 9 min |
+| ML_sn87057928_19150715e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 9 min |
+| ML_2018270203_19150715e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 9 min |
+| ML_sn88078751_19150416e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 9 min |
+| ML_sn88077067_19150416e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 9 min |
+| ML_sn85038709_19150415e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 9 min |
+| ML_sn85038709_19150121e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 9 min |
+| ML_sn83040592_19140122e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 9 min |
+| ML_sn85050913_19130128e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 9 min |
+| ML_sn96076776_19130110e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 9 min |
+| ML_sn83040198_19130124e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 9 min |
+| ML_2010270504_19130121e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 9 min |
+| ML_sn87057928_19110713e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 9 min |
+| ML_sn88078751_19110725e1 | market_local | @a_moral_animal | 2026-12-08 08:45 | 9 min |
 | ML_sn84028473_19150416e1 | market_local | @a_moral_animal | 2026-12-08 08:44 | 9 min |
 | ML_2010270504_19150416e1 | market_local | @a_moral_animal | 2026-12-08 08:44 | 9 min |
 | ML_sn87076843_19150415e1 | market_local | @a_moral_animal | 2026-12-08 08:44 | 9 min |
@@ -216,7 +212,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_2018270203_19150415e1 | market_local | @a_moral_animal | 2026-12-08 08:44 | 9 min |
 | ML_sn87076843_19150121e1 | market_local | @a_moral_animal | 2026-12-08 08:44 | 9 min |
 | ML_sn88078751_19150115e1 | market_local | @a_moral_animal | 2026-12-08 08:44 | 9 min |
-| ML_sn87076552_19150115e1 | market_local | @a_moral_animal | 2026-12-08 08:44 | 9 min |
 | ML_sn84028473_19150115e1 | market_local | @a_moral_animal | 2026-12-08 08:44 | 9 min |
 | ML_sn84028473_19140717e1 | market_local | @a_moral_animal | 2026-12-08 08:44 | 9 min |
 | ML_sn83040198_19140717e1 | market_local | @a_moral_animal | 2026-12-08 08:44 | 9 min |
@@ -323,7 +318,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn86063815_18941024e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 08:34 | 19 min |
 | ML_2019270501_18931027e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 08:34 | 19 min |
 | ML_sn98066392_18891017e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 08:34 | 19 min |
-| ML_sn87057928_19100127e1 | market_local | Lea | 2026-12-08 08:29 | 24 min |
+| ML_sn87057928_19100127e1 | market_local | Lea | 2026-12-08 08:29 | 25 min |
 | ML_sn84020107_19110715e1 | market_local | Lea | 2026-12-08 08:28 | 26 min |
 | ML_sn88077067_19110421e1 | market_local | Lea | 2026-12-08 08:28 | 26 min |
 | ML_sn87057928_19110112e1 | market_local | Lea | 2026-12-08 08:28 | 26 min |
@@ -425,32 +420,32 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn95070058_19050414e1 | market_local | Nicholas Decker | 2026-12-08 07:41 | 72 min |
 | ML_sn96076839_19050128e1 | market_local | Nicholas Decker | 2026-12-08 07:41 | 72 min |
 | ML_sn85033781_18731031e1_R | market_local | Nicholas Decker | 2026-12-08 07:41 | 72 min |
-| ML_sn85033781_19070719e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 73 min |
-| ML_sn95073194_19070717e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 73 min |
-| ML_sn95073194_19070417e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 73 min |
-| ML_sn95073194_19070116e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 73 min |
-| ML_sn85033781_19060713e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 73 min |
-| ML_sn95073194_19060718e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 73 min |
-| ML_sn95073194_19050118e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 73 min |
-| ML_sn96076839_19040423e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 73 min |
-| ML_sn95070058_19020131e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 73 min |
-| ML_2018270202_19000118e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 73 min |
-| ML_sn2006060001_18920415e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 73 min |
-| ML_sn96076998_18810414e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 73 min |
-| ML_sn85033781_18780118e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 73 min |
-| ML_sn85033781_18980112e1 | market_local | Ame | 2026-12-08 07:39 | 74 min |
-| ML_sn85038709_18970723e1 | market_local | Ame | 2026-12-08 07:39 | 74 min |
-| ML_sn84020107_18970716e1 | market_local | Ame | 2026-12-08 07:39 | 74 min |
-| ML_sn84020107_18960716e1 | market_local | Ame | 2026-12-08 07:39 | 74 min |
-| ML_sn2006060001_18920115e1 | market_local | Ame | 2026-12-08 07:39 | 74 min |
-| ML_sn2006060001_18910417e1 | market_local | Ame | 2026-12-08 07:39 | 74 min |
-| ML_sn85038709_18880420e1 | market_local | Ame | 2026-12-08 07:39 | 74 min |
-| ML_sn85038709_18870415e1 | market_local | Ame | 2026-12-08 07:39 | 74 min |
-| ML_sn83040198_18870120e1 | market_local | Ame | 2026-12-08 07:39 | 74 min |
-| ML_sn85038709_18860416e1 | market_local | Ame | 2026-12-08 07:39 | 74 min |
-| ML_sn85033781_18770119e1 | market_local | Ame | 2026-12-08 07:39 | 74 min |
-| ML_sn95073194_19041019e1 | market_local | Ame | 2026-12-08 07:39 | 74 min |
-| ML_sn85033781_18741030e1 | market_local | Ame | 2026-12-08 07:39 | 74 min |
+| ML_sn85033781_19070719e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 74 min |
+| ML_sn95073194_19070717e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 74 min |
+| ML_sn95073194_19070417e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 74 min |
+| ML_sn95073194_19070116e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 74 min |
+| ML_sn85033781_19060713e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 74 min |
+| ML_sn95073194_19060718e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 74 min |
+| ML_sn95073194_19050118e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 74 min |
+| ML_sn96076839_19040423e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 74 min |
+| ML_sn95070058_19020131e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 74 min |
+| ML_2018270202_19000118e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 74 min |
+| ML_sn2006060001_18920415e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 74 min |
+| ML_sn96076998_18810414e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 74 min |
+| ML_sn85033781_18780118e1 | market_local | Nicholas Decker | 2026-12-08 07:40 | 74 min |
+| ML_sn85033781_18980112e1 | market_local | Ame | 2026-12-08 07:39 | 75 min |
+| ML_sn85038709_18970723e1 | market_local | Ame | 2026-12-08 07:39 | 75 min |
+| ML_sn84020107_18970716e1 | market_local | Ame | 2026-12-08 07:39 | 75 min |
+| ML_sn84020107_18960716e1 | market_local | Ame | 2026-12-08 07:39 | 75 min |
+| ML_sn2006060001_18920115e1 | market_local | Ame | 2026-12-08 07:39 | 75 min |
+| ML_sn2006060001_18910417e1 | market_local | Ame | 2026-12-08 07:39 | 75 min |
+| ML_sn85038709_18880420e1 | market_local | Ame | 2026-12-08 07:39 | 75 min |
+| ML_sn85038709_18870415e1 | market_local | Ame | 2026-12-08 07:39 | 75 min |
+| ML_sn83040198_18870120e1 | market_local | Ame | 2026-12-08 07:39 | 75 min |
+| ML_sn85038709_18860416e1 | market_local | Ame | 2026-12-08 07:39 | 75 min |
+| ML_sn85033781_18770119e1 | market_local | Ame | 2026-12-08 07:39 | 75 min |
+| ML_sn95073194_19041019e1 | market_local | Ame | 2026-12-08 07:39 | 75 min |
+| ML_sn85033781_18741030e1 | market_local | Ame | 2026-12-08 07:39 | 75 min |
 | ML_sn85067106_19041029e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 07:37 | 76 min |
 | ML_sn96076641_19040414e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 07:37 | 76 min |
 | ML_sn85067106_19021018e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 07:37 | 76 min |
@@ -492,30 +487,30 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn85038709_18881026e1 | market_local | muduri | 2026-12-08 07:36 | 77 min |
 | ML_sn83040198_18881018e1_R | market_local | muduri | 2026-12-08 07:36 | 77 min |
 | ML_sn85038709_18871028e1 | market_local | muduri | 2026-12-08 07:36 | 77 min |
-| ML_sn96076998_18790716e1 | market_local | muduri | 2026-12-08 07:31 | 82 min |
-| ML_sn83040340_18780727e1 | market_local | muduri | 2026-12-08 07:31 | 82 min |
-| ML_sn84029690_19221019e1 | market_local | muduri | 2026-12-08 07:31 | 82 min |
-| ML_2010270504_19221017e1 | market_local | muduri | 2026-12-08 07:31 | 82 min |
-| ML_sn84029690_19211020e1 | market_local | muduri | 2026-12-08 07:31 | 82 min |
-| ML_sn84029690_19201021e1 | market_local | muduri | 2026-12-08 07:31 | 82 min |
-| ML_sn83040592_19171025e1 | market_local | muduri | 2026-12-08 07:31 | 82 min |
-| ML_sn85038709_19151014e1 | market_local | muduri | 2026-12-08 07:31 | 82 min |
-| ML_sn83040592_19151028e1 | market_local | muduri | 2026-12-08 07:31 | 82 min |
-| ML_sn88078751_19151019e1 | market_local | muduri | 2026-12-08 07:31 | 82 min |
-| ML_2010270504_19151019e1 | market_local | muduri | 2026-12-08 07:31 | 82 min |
-| ML_sn83040592_19141022e1 | market_local | muduri | 2026-12-08 07:31 | 82 min |
-| ML_sn85033781_19121025e1 | market_local | muduri | 2026-12-08 07:31 | 82 min |
-| ML_sn85033781_19101028e1 | market_local | muduri | 2026-12-08 07:31 | 82 min |
-| ML_2018270203_19101020e1 | market_local | muduri | 2026-12-08 07:31 | 82 min |
-| ML_sn84029690_19091016e1 | market_local | muduri | 2026-12-08 07:31 | 82 min |
-| ML_sn96076839_19081017e1 | market_local | muduri | 2026-12-08 07:31 | 82 min |
-| ML_sn96076839_19061020e1 | market_local | muduri | 2026-12-08 07:31 | 82 min |
-| ML_sn85033781_19051027e1 | market_local | muduri | 2026-12-08 07:31 | 82 min |
-| ML_sn83040198_19041028e1 | market_local | muduri | 2026-12-08 07:31 | 82 min |
-| ML_2018270203_19031030e1 | market_local | muduri | 2026-12-08 07:31 | 82 min |
-| ML_sn84029853_19021016e1 | market_local | muduri | 2026-12-08 07:31 | 82 min |
-| ML_sn96076998_18980120e1 | market_local | muduri | 2026-12-08 07:31 | 82 min |
-| ML_sn95070058_19031016e1_R | market_local | muduri | 2026-12-08 07:31 | 82 min |
+| ML_sn96076998_18790716e1 | market_local | muduri | 2026-12-08 07:31 | 83 min |
+| ML_sn83040340_18780727e1 | market_local | muduri | 2026-12-08 07:31 | 83 min |
+| ML_sn84029690_19221019e1 | market_local | muduri | 2026-12-08 07:31 | 83 min |
+| ML_2010270504_19221017e1 | market_local | muduri | 2026-12-08 07:31 | 83 min |
+| ML_sn84029690_19211020e1 | market_local | muduri | 2026-12-08 07:31 | 83 min |
+| ML_sn84029690_19201021e1 | market_local | muduri | 2026-12-08 07:31 | 83 min |
+| ML_sn83040592_19171025e1 | market_local | muduri | 2026-12-08 07:31 | 83 min |
+| ML_sn85038709_19151014e1 | market_local | muduri | 2026-12-08 07:31 | 83 min |
+| ML_sn83040592_19151028e1 | market_local | muduri | 2026-12-08 07:31 | 83 min |
+| ML_sn88078751_19151019e1 | market_local | muduri | 2026-12-08 07:31 | 83 min |
+| ML_2010270504_19151019e1 | market_local | muduri | 2026-12-08 07:31 | 83 min |
+| ML_sn83040592_19141022e1 | market_local | muduri | 2026-12-08 07:31 | 83 min |
+| ML_sn85033781_19121025e1 | market_local | muduri | 2026-12-08 07:31 | 83 min |
+| ML_sn85033781_19101028e1 | market_local | muduri | 2026-12-08 07:31 | 83 min |
+| ML_2018270203_19101020e1 | market_local | muduri | 2026-12-08 07:31 | 83 min |
+| ML_sn84029690_19091016e1 | market_local | muduri | 2026-12-08 07:31 | 83 min |
+| ML_sn96076839_19081017e1 | market_local | muduri | 2026-12-08 07:31 | 83 min |
+| ML_sn96076839_19061020e1 | market_local | muduri | 2026-12-08 07:31 | 83 min |
+| ML_sn85033781_19051027e1 | market_local | muduri | 2026-12-08 07:31 | 83 min |
+| ML_sn83040198_19041028e1 | market_local | muduri | 2026-12-08 07:31 | 83 min |
+| ML_2018270203_19031030e1 | market_local | muduri | 2026-12-08 07:31 | 83 min |
+| ML_sn84029853_19021016e1 | market_local | muduri | 2026-12-08 07:31 | 83 min |
+| ML_sn96076998_18980120e1 | market_local | muduri | 2026-12-08 07:31 | 83 min |
+| ML_sn95070058_19031016e1_R | market_local | muduri | 2026-12-08 07:31 | 83 min |
 | ML_2018270202_19050119e1 | market_local | muduri | 2026-12-08 07:27 | 86 min |
 | ML_2018270202_19041020e1 | market_local | muduri | 2026-12-08 07:27 | 86 min |
 | ML_sn96076839_19041015e1 | market_local | muduri | 2026-12-08 07:27 | 86 min |
@@ -578,25 +573,25 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83040198_19001012e1 | market_local | @a_moral_animal | 2026-12-08 07:18 | 95 min |
 | ML_sn82016014_19131015e1 | market_local | @a_moral_animal | 2026-12-08 07:18 | 95 min |
 | ML_2010270504_19171016e1 | market_local | @a_moral_animal | 2026-12-08 07:18 | 95 min |
-| ML_sn85033781_19110127e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 96 min |
-| ML_sn85033781_19011018e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 96 min |
-| ML_sn85033781_19000110e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 96 min |
-| ML_sn85032801_18960716e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 96 min |
-| ML_sn85032585_19061020e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 96 min |
-| ML_sn85032585_19051021e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 96 min |
-| ML_sn85032018_18960415e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 96 min |
-| ML_sn85032018_18950724e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 96 min |
-| ML_sn85030529_19061026e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 96 min |
-| ML_sn85030287_19061018e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 96 min |
-| ML_sn85029856_19151015e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 96 min |
-| ML_sn85026241_18790417e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 96 min |
-| ML_sn84029696_19041015e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 96 min |
-| ML_sn84028490_19031016e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 96 min |
-| ML_sn84028473_19131017e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 96 min |
-| ML_sn84028272_18970716e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 96 min |
-| ML_sn84020107_18980115e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 96 min |
-| ML_sn83040198_19051020e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 96 min |
-| ML_sn83035565_19111026e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 96 min |
+| ML_sn85033781_19110127e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 97 min |
+| ML_sn85033781_19011018e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 97 min |
+| ML_sn85033781_19000110e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 97 min |
+| ML_sn85032801_18960716e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 97 min |
+| ML_sn85032585_19061020e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 97 min |
+| ML_sn85032585_19051021e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 97 min |
+| ML_sn85032018_18960415e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 97 min |
+| ML_sn85032018_18950724e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 97 min |
+| ML_sn85030529_19061026e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 97 min |
+| ML_sn85030287_19061018e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 97 min |
+| ML_sn85029856_19151015e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 97 min |
+| ML_sn85026241_18790417e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 97 min |
+| ML_sn84029696_19041015e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 97 min |
+| ML_sn84028490_19031016e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 97 min |
+| ML_sn84028473_19131017e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 97 min |
+| ML_sn84028272_18970716e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 97 min |
+| ML_sn84020107_18980115e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 97 min |
+| ML_sn83040198_19051020e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 97 min |
+| ML_sn83035565_19111026e1 | market_local | Nicholas Decker | 2026-12-08 07:17 | 97 min |
 | ML_sn84020107_18980415e1 | market_local | Nicholas Decker | 2026-12-08 07:15 | 98 min |
 | ML_sn84020107_18921018e1 | market_local | Nicholas Decker | 2026-12-08 07:15 | 98 min |
 | ML_sn83040340_18810429e1 | market_local | Nicholas Decker | 2026-12-08 07:15 | 98 min |
@@ -1236,13 +1231,13 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn87057928_19061018e1 | market_local | Nicholas Decker | 2026-12-08 02:57 | 5.9 h |
 | ML_sn84029386_19061018e1 | market_local | Nicholas Decker | 2026-12-08 02:57 | 5.9 h |
 | ML_sn85049554_19061015e1 | market_local | Nicholas Decker | 2026-12-08 02:57 | 5.9 h |
-| ML_sn88059319_19061016e1 | market_local | Nicholas Decker | 2026-12-08 02:56 | 5.9 h |
-| ML_sn84029696_19051021e1 | market_local | Nicholas Decker | 2026-12-08 02:56 | 5.9 h |
-| ML_sn84022835_19051020e1 | market_local | Nicholas Decker | 2026-12-08 02:56 | 5.9 h |
-| ML_2018270203_19051026e1 | market_local | Nicholas Decker | 2026-12-08 02:56 | 5.9 h |
-| ML_sn84038095_19051025e1 | market_local | Nicholas Decker | 2026-12-08 02:56 | 5.9 h |
-| ML_sn87075048_19041027e1 | market_local | Nicholas Decker | 2026-12-08 02:56 | 5.9 h |
-| ML_2018270203_19041020e1 | market_local | Nicholas Decker | 2026-12-08 02:56 | 5.9 h |
+| ML_sn88059319_19061016e1 | market_local | Nicholas Decker | 2026-12-08 02:56 | 6.0 h |
+| ML_sn84029696_19051021e1 | market_local | Nicholas Decker | 2026-12-08 02:56 | 6.0 h |
+| ML_sn84022835_19051020e1 | market_local | Nicholas Decker | 2026-12-08 02:56 | 6.0 h |
+| ML_2018270203_19051026e1 | market_local | Nicholas Decker | 2026-12-08 02:56 | 6.0 h |
+| ML_sn84038095_19051025e1 | market_local | Nicholas Decker | 2026-12-08 02:56 | 6.0 h |
+| ML_sn87075048_19041027e1 | market_local | Nicholas Decker | 2026-12-08 02:56 | 6.0 h |
+| ML_2018270203_19041020e1 | market_local | Nicholas Decker | 2026-12-08 02:56 | 6.0 h |
 | ML_sn85038153_19041018e1 | market_local | Nicholas Decker | 2026-12-08 02:53 | 6.0 h |
 | ML_sn86061215_19031020e1 | market_local | Nicholas Decker | 2026-12-08 02:53 | 6.0 h |
 | ML_sn85038709_19031016e1 | market_local | Nicholas Decker | 2026-12-08 02:53 | 6.0 h |
@@ -1310,7 +1305,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84038485_18761026e1_R | market_local | Krutarth | 2026-12-07 23:28 | 9.4 h |
 | ML_sn85032573_18740611e1_R | market_local | Ame | 2026-12-07 23:05 | 9.8 h |
 | ML_sn84038485_18760413e1_R | market_local | Ame | 2026-12-07 23:05 | 9.8 h |
-| ML_sn85025948_18740820e1 | market_local | Krutarth | 2026-12-07 20:14 | 12.6 h |
+| ML_sn85025948_18740820e1 | market_local | Krutarth | 2026-12-07 20:14 | 12.7 h |
 | ML_sn84027691_18731023e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 14.0 h |
 | ML_sn85038222_18730911e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 14.0 h |
 | ML_sn85026421_18730522e1 | market_local | Digger-Rockwell (Gemini 4 Neon, medium) | 2026-12-07 18:51 | 14.0 h |
@@ -1403,6 +1398,11 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn84029838_18800417e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 08:53 | 3 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
+| ML_sn84028473_19120119e1_R | market_local | @a_moral_animal | 2026-12-08 08:53 | 8 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
+| ML_sn96076776_19150416e1 | market_local | @a_moral_animal | 2026-12-08 08:53 | 8 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
+| ML_sn87076552_19150115e1 | market_local | @a_moral_animal | 2026-12-08 08:53 | 9 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
+| ML_sn83040592_19130123e1 | market_local | @a_moral_animal | 2026-12-08 08:53 | 8 min |  | 2 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
 | ML_sn84027670_18790410e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 08:53 | 3 min |  | 1 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn85030221_18810721e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 08:53 | 3 min |  | 2 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn84027670_18780711e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 08:53 | 2 min |  | 2 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
@@ -1423,11 +1423,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84027670_18810721e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 08:52 | 2 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn96076776_19160721e1 | market_local | Lea | 2026-12-08 08:52 | 5 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
 | ML_sn87076552_19160721e1 | market_local | Lea | 2026-12-08 08:52 | 5 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
-| ML_sn88077067_19160721e1 | market_local | Lea | 2026-12-08 08:52 | 5 min |  | 1 regions; reader 0 min; width 16; feeder; lanes.py claude x16 |
-| ML_sn87057928_19160720e1 | market_local | Lea | 2026-12-08 08:52 | 5 min |  | 0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); lanes.py claude x16 |
-| ML_sn85038709_19160720e1 | market_local | Lea | 2026-12-08 08:52 | 5 min |  | 0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); lanes.py claude x16 |
-| ML_sn83040592_19130731e1 | market_local | Lea | 2026-12-08 08:52 | 5 min |  | 0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); lanes.py claude x16 |
-| ML_sn83040592_19150128e1 | market_local | Lea | 2026-12-08 08:52 | 5 min |  | 0 regions after the Haiku screen (0 pages screened, $0): nothing to read (feeder); lanes.py claude x16 |
 
 ## Recently released (latest 10)
 
