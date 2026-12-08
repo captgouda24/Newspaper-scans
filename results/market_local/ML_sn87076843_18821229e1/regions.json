@@ -1,0 +1,85 @@
+{
+ "issue": "ML_sn87076843_18821229e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:Perrysburg_Journal:PEJ_18801126-18860423:ocr:0238b"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:Perrysburg_Journal:PEJ_18801126-18860423:ocr:0239a"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:Perrysburg_Journal:PEJ_18801126-18860423:ocr:0239b"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:Perrysburg_Journal:PEJ_18801126-18860423:ocr:0240a"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18821229_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.463,
+    0.107,
+    0.591,
+    0.241
+   ],
+   "ocr_hint": "PSRRYSBURQ MARKLT.\ncunRKCTKD nr k. i KtNoamiRr.\nWheal U0$92eEucs ' 25c\nCorn 9 100 lbs--- Otic Flour t bbtt.150 (1 nt)\ntn ahelled\"70 0 75c Oats. ,in0\nDrcsisdlleo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18821229_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.543,
+    0.71,
+    0.637,
+    0.801
+   ],
+   "ocr_hint": "THE MARKETS.\nNew Yoiik, December SO. 182.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4,
+   5,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00689,
+  "audit": true
+ }
+}
