@@ -1,0 +1,103 @@
+{
+ "issue": "ML_sn88077272_18810825e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6156,
+   "ocr_real_words": 0.349,
+   "ocr_clean": 0.807,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.287,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881082501:0368"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6216,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.881,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881082501:0369"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7385,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881082501:0370"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 9665,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881082501:0371"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18810825_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.364,
+    0.789,
+    0.493,
+    0.95
+   ],
+   "ocr_hint": "PRODUCE.\nFlour .5 50f 6 00\nWheat new per Du 1\nCorn per bu\nOats per bu\nFlax Seed per bu 1 00 1\nHay Timothy per ton. ..10 14 EATON MARKETS.\nCORRECTED WEEKLY BY ST",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00356,
+  "audit": false
+ }
+}
