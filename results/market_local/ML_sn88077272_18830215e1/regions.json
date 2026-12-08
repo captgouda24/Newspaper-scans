@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn88077272_18830215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8532,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883021501:0141"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7893,
+   "ocr_real_words": 0.804,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.773,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883021501:0142"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9219,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.762,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883021501:0143"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8665,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1883021501:0144"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18830215_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.508,
+    0.408,
+    0.633,
+    0.531
+   ],
+   "ocr_hint": "Turkeys 10.00\nSandwiches 20.00\nSpring chickens 18.75\nBread and butter 4.00\nIce 5.50\nSugar l.o\nCheese and German mustard. 75\nWorcestershire sauce 50\nSardines 8.0",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18830215_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.046,
+    0.339,
+    0.171,
+    0.541
+   ],
+   "ocr_hint": "luxury in our markets this season.\nhis farm house last Friday night. It was\nhis wife's birthday.\nWe will be ready to specimen any quan quantity -\nInd., has been",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
