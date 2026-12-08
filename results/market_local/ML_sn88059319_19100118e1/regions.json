@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn88059319_19100118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 692,
+   "ocr_real_words": 0.968,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.097,
+   "ocr_q": 0.675,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622892:1910011801:0983"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3149,
+   "ocr_real_words": 0.398,
+   "ocr_clean": 0.765,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.311,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_garfield:MWL_19190102-19201230:ocr:0452a"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4742,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622892:1910011801:0985"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4284,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622892:1910011801:0986"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_19100118_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.68,
+    0.017,
+    0.82,
+    0.159
+   ],
+   "ocr_hint": "Grain, OatsGrain, 60 bushels J5.42\nBtraw, 1V4 ions 4.86\nTotal $10.81\nWheat WheatGrain, -\nGrain, WheatGrain, i!5 bushels $5.16\nStraw, 1 ton 2.68\nTotal\nTimothy, t",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88059319_19100118_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.683,
+    0.244,
+    0.822,
+    0.345
+   ],
+   "ocr_hint": "corn. S.3C bushels of wheat and GS6\npounds of clover. The value of the\nincreased yields due to the eight tons\nof manure was $17.32, or $2.17 per ton",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
