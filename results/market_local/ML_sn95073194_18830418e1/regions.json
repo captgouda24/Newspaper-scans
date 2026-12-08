@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn95073194_18830418e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7183,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19100106-19170719:ocr:0691a"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6579,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_18930225-18970807:ocr:0397"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2914,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_18930225-18970807:ocr:0398"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2599,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_18930225-18970807:ocr:0400"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18830418_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.605,
+    0.723,
+    0.732,
+    0.865
+   ],
+   "ocr_hint": "the local markets. An attentive and\npersistent fisherman will make about\nas much out of his day's sport as a\n'laborer who comes home sore and stiff\naiknight wit",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18830418_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.819,
+    0.228,
+    0.948,
+    0.389
+   ],
+   "ocr_hint": "Our quotations ofthe markets are ob obtained -\ntained obtained Tuesday afternoon,and are correct\nand reliable at the time.\nNew wheat 75\nCorn, 30\nOats new, 30\nFl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00687,
+  "audit": true
+ }
+}
