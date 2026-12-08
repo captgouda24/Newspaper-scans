@@ -1,0 +1,95 @@
+{
+ "issue": "ML_sn88078751_19100715e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:Democratic_Banner:KDB_19100104-19110331:ocr:0253b"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:Democratic_Banner:KDB_19100104-19110331:ocr:0254a"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:Democratic_Banner:KDB_19100104-19110331:ocr:0254b"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:Democratic_Banner:KDB_19100104-19110331:ocr:0255a"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 6,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:Democratic_Banner:KDB_19100104-19110331:ocr:0255b"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:Democratic_Banner:KDB_19100104-19110331:ocr:0256a"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:Democratic_Banner:KDB_19100104-19110331:ocr:0256b"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:Democratic_Banner:KDB_19100104-19110331:ocr:0257a"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "box": [
+     0.428,
+     0.645,
+     0.585,
+     0.997
+    ],
+    "ocr_hint": "LIVE STOCK AND GRAIN\nCHICAGO Cftttle: Beeves, J5 2008 40;\nTexas steera, $1 IO0G BO; western steers,\nJ5 0007 00; Rtockerx and feeders, $3 GO\n5 75: cows and heife",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   3,
+   5,
+   6,
+   8
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
