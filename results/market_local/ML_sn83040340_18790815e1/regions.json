@@ -1,0 +1,157 @@
+{
+ "issue": "ML_sn83040340_18790815e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6976,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:KHS:NDNP_2009:batch_earhart:WKW_18910502-18921231:ocr:0478"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7241,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:News_Herald:NEH_18921103-18941227:ocr:0296a"
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4991,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:News_Herald:NEH_18921103-18941227:ocr:0296b"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4879,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:University_of_North_Carolina:UNC_NDNP_2012:batch_haw:HeGL_18980106-19001227:ocr:0416"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6813,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:News_Herald:NEH_18921103-18941227:ocr:0298a"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040340_18790815_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.559,
+    0.26,
+    0.703,
+    0.553
+   ],
+   "ocr_hint": "Country Produce Butter 8c ; eggs\n6c; new potatoes 50c; beets 50c; beans,\ngreen 75 c.\nGroceries and Provisions Flour,\nIola Mills, XXXX $2.75; XXX $2.50;\nGraham f",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040340_18790815_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.158,
+    0.697,
+    0.301,
+    0.825
+   ],
+   "ocr_hint": "Beeves Native Stows, sales at $i50ai.60;\nNative Cows, JV2'02.75.\nHogs Sales nt 15.108X50.\nWheat No. 2. SljVSSlKc: No. 3. SOX081C.\nCorn No. 2 mixed, ilUt-ISc; re",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040340_18790815_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.417,
+    0.28,
+    0.563,
+    0.562
+   ],
+   "ocr_hint": "BEEVES Native Steers WW S10.5O\nSHEEP Common to Choice. 8.79 a.\nHOGS-Live 3.50\nCOTTON-Middling. 11X\nFLOUR Good to Choice.... 1.65 621\nWHEAT No. 3 Red LOSJga L08X",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   12
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}
