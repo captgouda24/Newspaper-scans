@@ -76,24 +76,15 @@ as you go and note the date and the reply. Contacts marked ✔ were seen on an o
 - [ ] Check each site's terms before uploading **page images** from any non-LoC source to the public HF dataset
   (`DATA_STORAGE.md`). Price transcriptions are our own output.
 
-## D. Email template (adapt per recipient)
+## D. Email template (the owner's text)
 
-> Subject: Research access to digitized [State] newspapers, 1870–1920
+> My name is Nicholas Decker, and I am an economist who is researching agricultural markets from 1870-1920. As part
+> of this, I am assembling a dataset of the local agricultural prices paid to farmers for their crops from millions
+> of historic newspaper scans. It is my understanding that you scanned a great deal of newspapers, and I would like
+> to work out how it would be possible to access them in bulk.
 >
-> Dear [Name],
->
-> I am [name, position, institution]. I lead a research project measuring local farm prices across US towns,
-> 1870–1920, using the "local markets" columns of small-town newspapers. So far we use Chronicling America; your
-> collection covers many towns it lacks ([examples]).
->
-> We would like to read about one issue per paper per month for 1870–1920 (public-domain material only). We
-> extract only the price tables, and we will cite your collection in all outputs. Could you tell us whether:
-> (1) you could provide page images and OCR text for these years as a bulk transfer (we can supply drives or
-> cover costs), or
-> (2) you would permit a slow, rate-limited automated fetch (we would follow any limits you set)?
->
-> The reading is assisted by AI models; nothing is used to train models. Happy to talk by phone.
->
-> Best regards, [signature]
+> Sincerely,
+> Nicholas Decker
 
-Log the replies here (date, who, answer).
+The tickable version of this checklist is a private claude.ai page (link in the owner's chat). Log the replies there
+or here (date, who, answer).
