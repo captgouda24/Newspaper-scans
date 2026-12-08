@@ -1,0 +1,173 @@
+{
+ "issue": "ML_sn82016014_19020415e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7019,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6933,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6760,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5206,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5282,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 5973,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.113,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5898,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4831,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016014_19020415_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.693,
+    0.269,
+    0.968,
+    0.739
+   ],
+   "ocr_hint": "CORN No. :S, 6ifi61i,c.\nOATS No. 2. 42ij43c: No. 3. 42424c.\nFLAX Cash: N.-W., $1.77; S.-W., $1.6oii;\nMav. $1.67: Sept., $1.SS.\nRTE Mav, Mr; Julv. 56S;e.\nBARLEY ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 6,
+    "box": [
+     0.822,
+     0.026,
+     0.967,
+     0.291
+    ],
+    "ocr_hint": "head; cattle, 4,4 head; sheep. 2.S00 head\nHogs steady to 6c lower; cattle and ahtel\nstadv.\nKansas City grain reit.ts Wheal. 41\ncars; corn, 44 cars: oats. S4 car",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   6
+  ],
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00689,
+  "audit": false
+ }
+}
