@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn95073194_19010417e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6163,
+   "ocr_real_words": 0.96,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.976,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:University_of_North_Carolina:UNC_NDNP_2012:batch_haw:ClCAU_18920107-18941227:ocr:0094"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6662,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.783,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19151104-19190725:ocr:0603"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1513,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.065,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:KHS:NDNP_2009:batch_earhart:TCC_18850312-18861028:ocr:0297"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_19010417_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.719,
+    0.8,
+    0.843,
+    0.889
+   ],
+   "ocr_hint": "aamrTTi'gheet market prices paid for\nHides and Tallow.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_19010417_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.724,
+    0.027,
+    0.851,
+    0.165
+   ],
+   "ocr_hint": "Wheat, $ buehel 55\nCorn, shelled-V bnsheL . 32\nBarley, V bnsksl 909\nOats, V baeheL 21\nRye-V bushel 37\nHogs $ owt. 5 405 50\nFat cattle-;? owt 3 OOA 4 25\nFoUtces-",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00333,
+  "audit": false
+ }
+}
