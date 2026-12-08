@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn83040592_19110126e1",
+ "pages_checked": [2],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only flagged region (p2) is a livestock-care article ('Shelter and Feed for Sow'), not a market report. Page 5 has ocr_band no_ocr (114 words) but is not listed in pages_without_ocr, so it was not checked. regions.json iiif_base for pages 1, 6 and 7 points to other batches (UNC HeGL; UNL Columbus Journal): possible image/OCR mismatch for those pages."
+}
