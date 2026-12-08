@@ -1,0 +1,91 @@
+{
+ "issue": "ML_sn87076843_18790117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11797,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8114,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8519,
+   "ocr_real_words": 0.776,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.746,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 12310,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18790117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.005,
+    0.31,
+    0.152,
+    0.413
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nPERRYSBURG MARKETS. CORRECTED BY KINGSBURY & WILSON.\nPERRYSBURG O. January 17 1879.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00356,
+  "audit": false
+ }
+}
