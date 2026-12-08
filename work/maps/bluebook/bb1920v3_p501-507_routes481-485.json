@@ -1,0 +1,653 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1920_vol_3",
+  "year": 1920,
+  "volume": "Official Automobile Blue Book 1920, vol. 3",
+  "pages": [
+   501,
+   502,
+   503,
+   504,
+   505,
+   506,
+   507
+  ],
+  "leaf_offset": 47,
+  "prompt": "prompts/maps/bluebook_route_v1.md",
+  "extracted_by": "pilot session (claude-opus-5-5), read from page images"
+ },
+ "routes": [
+  {
+   "route": 481,
+   "origin": "Harrisburg",
+   "destination": "Lancaster",
+   "total_mi": 36.2,
+   "reverse_route": 263,
+   "surface_text": "Via Steelton, Middletown, Mt. Joy and Landisville. Macadam and concrete roads all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     36.2,
+     "Macadam and concrete roads all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "state": "PA",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 501
+    },
+    {
+     "name": "Steelton",
+     "cum_mi": 3.2,
+     "kind": "step",
+     "page": 501
+    },
+    {
+     "name": "Highspire",
+     "cum_mi": 6.4,
+     "kind": "thru",
+     "page": 501
+    },
+    {
+     "name": "Middletown",
+     "cum_mi": 9.7,
+     "kind": "step",
+     "page": 501
+    },
+    {
+     "name": "Elizabethtown",
+     "cum_mi": 17.6,
+     "kind": "step",
+     "page": 501
+    },
+    {
+     "name": "Rheems",
+     "cum_mi": 19.7,
+     "kind": "step",
+     "page": 501
+    },
+    {
+     "name": "Florin",
+     "cum_mi": 22.8,
+     "kind": "thru",
+     "page": 501
+    },
+    {
+     "name": "Mt. Joy",
+     "cum_mi": 23.9,
+     "kind": "step",
+     "page": 501
+    },
+    {
+     "name": "Salunga",
+     "cum_mi": 27.9,
+     "kind": "step",
+     "page": 501
+    },
+    {
+     "name": "Landisville",
+     "cum_mi": 29.1,
+     "kind": "step",
+     "page": 501
+    },
+    {
+     "name": "Lancaster",
+     "cum_mi": 36.2,
+     "kind": "step",
+     "page": 502
+    }
+   ]
+  },
+  {
+   "route": 482,
+   "origin": "Harrisburg",
+   "destination": "Baltimore",
+   "total_mi": 80.4,
+   "reverse_route": 776,
+   "surface_text": "First 4.4 miles macadam and stone road; then 10.6 miles gravel and shale; 8.7 miles stone road; 6.8 miles macadam; 7.4 miles under construction (to be macadam); 10.7 miles fair shale and gravel; 5.2 miles rough, stony dirt pike (to be improved); balance (26.6 miles) macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     4.4,
+     "macadam and stone road"
+    ],
+    [
+     4.4,
+     15.0,
+     "gravel and shale"
+    ],
+    [
+     15.0,
+     23.7,
+     "stone road"
+    ],
+    [
+     23.7,
+     30.5,
+     "macadam"
+    ],
+    [
+     30.5,
+     37.9,
+     "under construction (to be macadam)"
+    ],
+    [
+     37.9,
+     48.6,
+     "fair shale and gravel"
+    ],
+    [
+     48.6,
+     53.8,
+     "rough, stony dirt pike (to be improved)"
+    ],
+    [
+     53.8,
+     80.4,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "state": "PA",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 502
+    },
+    {
+     "name": "Lemoyne",
+     "cum_mi": 1.1,
+     "kind": "step",
+     "page": 502
+    },
+    {
+     "name": "New Cumberland",
+     "cum_mi": 3.2,
+     "kind": "step",
+     "page": 502
+    },
+    {
+     "name": "Lewisberry",
+     "cum_mi": 11.9,
+     "kind": "thru",
+     "page": 502
+    },
+    {
+     "name": "Newberrytown",
+     "cum_mi": 15.9,
+     "kind": "step",
+     "page": 502
+    },
+    {
+     "name": "Yorkhaven",
+     "cum_mi": 20.5,
+     "kind": "step",
+     "page": 502
+    },
+    {
+     "name": "Manchester",
+     "state": "PA",
+     "cum_mi": 24.0,
+     "kind": "step",
+     "page": 502
+    },
+    {
+     "name": "Emigsville",
+     "cum_mi": 27.0,
+     "kind": "thru",
+     "page": 502
+    },
+    {
+     "name": "York",
+     "cum_mi": 30.8,
+     "kind": "step",
+     "page": 502
+    },
+    {
+     "name": "Jacobus",
+     "cum_mi": 36.4,
+     "kind": "thru",
+     "page": 502
+    },
+    {
+     "name": "Loganville",
+     "cum_mi": 38.5,
+     "kind": "thru",
+     "page": 502
+    },
+    {
+     "name": "Shrewsbury",
+     "state": "PA",
+     "cum_mi": 45.0,
+     "kind": "thru",
+     "page": 502
+    },
+    {
+     "name": "Maryland Line",
+     "state": "MD",
+     "cum_mi": 49.0,
+     "kind": "thru",
+     "page": 503
+    },
+    {
+     "name": "Parkton",
+     "cum_mi": 54.3,
+     "kind": "thru",
+     "page": 503
+    },
+    {
+     "name": "Hereford",
+     "cum_mi": 58.1,
+     "kind": "thru",
+     "page": 503
+    },
+    {
+     "name": "Cockeysville",
+     "cum_mi": 65.8,
+     "kind": "thru",
+     "page": 503
+    },
+    {
+     "name": "Timonium",
+     "cum_mi": 69.1,
+     "kind": "thru",
+     "page": 503
+    },
+    {
+     "name": "Touson",
+     "cum_mi": 71.9,
+     "kind": "thru",
+     "page": 503,
+     "note": "printed 'Touson' (Towson)"
+    },
+    {
+     "name": "Baltimore",
+     "state": "MD",
+     "cum_mi": 80.4,
+     "kind": "step",
+     "page": 503
+    }
+   ]
+  },
+  {
+   "route": 483,
+   "origin": "Harrisburg",
+   "destination": "Baltimore",
+   "total_mi": 86.6,
+   "reverse_route": 775,
+   "surface_text": "Via Dillsburg, E. Berlin, Hanover, Manchester and Westminster. Macadam to Lemoyne; stone, dirt and gravelly dirt to E. Berlin; macadam to Hanover; stone to Melrose; then 24.1 miles macadam; 7.7 miles concrete; balance (8.6 miles) macadam. Summary: 43.6 miles macadam; 36.3 miles stone, gravelly dirt and dirt; 7.7 miles concrete.",
+   "surface_segments": [
+    [
+     0.0,
+     1.2,
+     "macadam"
+    ],
+    [
+     1.2,
+     27.1,
+     "stone, dirt and gravelly dirt"
+    ],
+    [
+     27.1,
+     36.8,
+     "macadam"
+    ],
+    [
+     36.8,
+     46.2,
+     "stone"
+    ],
+    [
+     46.2,
+     70.3,
+     "macadam"
+    ],
+    [
+     70.3,
+     78.0,
+     "concrete"
+    ],
+    [
+     78.0,
+     86.6,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "state": "PA",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 503
+    },
+    {
+     "name": "Lemoyne",
+     "cum_mi": 1.2,
+     "kind": "step",
+     "page": 503
+    },
+    {
+     "name": "Shepherdstown",
+     "cum_mi": 8.7,
+     "kind": "thru",
+     "page": 503
+    },
+    {
+     "name": "Dillsburg",
+     "cum_mi": 13.7,
+     "kind": "step",
+     "page": 503
+    },
+    {
+     "name": "Franklintown",
+     "cum_mi": 16.1,
+     "kind": "thru",
+     "page": 503
+    },
+    {
+     "name": "E. Berlin",
+     "cum_mi": 27.1,
+     "kind": "step",
+     "page": 503
+    },
+    {
+     "name": "Abbottstown",
+     "cum_mi": 30.6,
+     "kind": "step",
+     "page": 503
+    },
+    {
+     "name": "Hanover",
+     "cum_mi": 36.8,
+     "kind": "step",
+     "page": 503
+    },
+    {
+     "name": "Pleasant Hill",
+     "state": "PA",
+     "cum_mi": 41.9,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "Melrose",
+     "state": "MD",
+     "cum_mi": 46.2,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "Manchester",
+     "state": "MD",
+     "cum_mi": 48.3,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "Westminster",
+     "state": "MD",
+     "cum_mi": 57.5,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "Baltimore",
+     "state": "MD",
+     "cum_mi": 86.6,
+     "kind": "step",
+     "page": 504,
+     "via_other_route": true,
+     "note": "follow Route 495 (mileage 23.5 to 52.6) balance of the way; intermediate towns not listed here"
+    }
+   ],
+   "checks": {
+    "note": "stated summary stone/dirt 36.3 mi vs 35.3 implied by segment breakpoints"
+   }
+  },
+  {
+   "route": 484,
+   "origin": "Harrisburg",
+   "destination": "Gettysburg",
+   "total_mi": 36.2,
+   "reverse_route": 491,
+   "surface_text": "Via Dillsburg, Clear Spring and Heidelersburg. Macadam to Lemoyne (1.4 miles); then 5.9 miles stone; 27.3 miles gravelly dirt, with some short stretches of stone; balance (1.6 miles) macadam. Summary: 3.0 miles macadam; 33.2 miles stone and gravelly dirt.",
+   "surface_segments": [
+    [
+     0.0,
+     1.4,
+     "macadam"
+    ],
+    [
+     1.4,
+     7.3,
+     "stone"
+    ],
+    [
+     7.3,
+     34.6,
+     "gravelly dirt, with some short stretches of stone"
+    ],
+    [
+     34.6,
+     36.2,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "state": "PA",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "Lemoyne",
+     "cum_mi": 1.2,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "Shepherdstown",
+     "cum_mi": 8.7,
+     "kind": "thru",
+     "page": 504
+    },
+    {
+     "name": "Dillsburg",
+     "cum_mi": 13.7,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "Clear Spring",
+     "cum_mi": 18.0,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "York Spring",
+     "cum_mi": 22.5,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "Heidlersburg",
+     "cum_mi": 26.7,
+     "kind": "step",
+     "page": 504
+    },
+    {
+     "name": "Gettysburg",
+     "cum_mi": 36.2,
+     "kind": "step",
+     "page": 504
+    }
+   ]
+  },
+  {
+   "route": 485,
+   "origin": "Harrisburg",
+   "destination": "Hagerstown",
+   "total_mi": 73.2,
+   "reverse_route": 744,
+   "surface_text": "Via Carlisle, Shippensburg, Chambersburg and Greencastle. Macadam and stone roads.",
+   "surface_segments": [
+    [
+     0.0,
+     73.2,
+     "Macadam and stone roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "state": "PA",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 505
+    },
+    {
+     "name": "Lemoyne",
+     "cum_mi": 1.1,
+     "kind": "step",
+     "page": 505
+    },
+    {
+     "name": "Camp Hill",
+     "cum_mi": 3.3,
+     "kind": "step",
+     "page": 505
+    },
+    {
+     "name": "Hogestown",
+     "cum_mi": 8.7,
+     "kind": "thru",
+     "page": 505
+    },
+    {
+     "name": "New Kingstown",
+     "cum_mi": 11.2,
+     "kind": "step",
+     "page": 505
+    },
+    {
+     "name": "Balfour",
+     "cum_mi": 14.4,
+     "kind": "thru",
+     "page": 505
+    },
+    {
+     "name": "Carlisle",
+     "cum_mi": 17.9,
+     "kind": "step",
+     "page": 505
+    },
+    {
+     "name": "Centerville",
+     "state": "PA",
+     "cum_mi": 28.3,
+     "kind": "thru",
+     "page": 505
+    },
+    {
+     "name": "Walnut Bottom",
+     "cum_mi": 32.1,
+     "kind": "thru",
+     "page": 505
+    },
+    {
+     "name": "Shippensburg",
+     "cum_mi": 39.2,
+     "kind": "step",
+     "page": 505
+    },
+    {
+     "name": "Green Village",
+     "cum_mi": 45.1,
+     "kind": "step",
+     "page": 506
+    },
+    {
+     "name": "Chambersburg",
+     "cum_mi": 50.0,
+     "kind": "step",
+     "page": 506
+    },
+    {
+     "name": "Marion",
+     "state": "PA",
+     "cum_mi": 55.7,
+     "kind": "step",
+     "page": 507
+    },
+    {
+     "name": "Greencastle",
+     "state": "PA",
+     "cum_mi": 61.1,
+     "kind": "step",
+     "page": 507
+    },
+    {
+     "name": "Cearfoss",
+     "state": "MD",
+     "cum_mi": 68.0,
+     "kind": "step",
+     "page": 507
+    },
+    {
+     "name": "Hagerstown",
+     "state": "MD",
+     "cum_mi": 73.2,
+     "kind": "step",
+     "page": 507
+    }
+   ]
+  },
+  {
+   "route": 485,
+   "variant": "a",
+   "origin": "Cearfoss",
+   "destination": "Williamsport",
+   "total_mi": 7.4,
+   "reverse_route": null,
+   "surface_text": "Note (a) Route 485, Cearfoss to Williamsport, Md. Via Huyetts Cross-roads. All stone and macadam road. Toll road.",
+   "surface_segments": [
+    [
+     0.0,
+     7.4,
+     "All stone and macadam road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Cearfoss",
+     "state": "MD",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 507
+    },
+    {
+     "name": "Huyetts Cross-roads",
+     "state": "MD",
+     "cum_mi": 3.6,
+     "kind": "thru",
+     "page": 507
+    },
+    {
+     "name": "Williamsport",
+     "state": "MD",
+     "cum_mi": 7.4,
+     "kind": "step",
+     "page": 507,
+     "note": "end mileage from the note header (continues on p507 below the crop read)"
+    }
+   ]
+  }
+ ]
+}

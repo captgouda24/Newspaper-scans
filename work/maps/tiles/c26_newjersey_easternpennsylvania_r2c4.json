@@ -1,0 +1,207 @@
+{
+ "tile_id": "c26_newjersey_easternpennsylvania_r2c4",
+ "map_id": "c26_newjersey_easternpennsylvania",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Carlstadt",
+  "Rutherford",
+  "Ridgefield Pk.",
+  "Ridgefield",
+  "Leonia",
+  "Fort Lee",
+  "Palisades Park",
+  "Edgewater",
+  "Fairview",
+  "Cliffside",
+  "Hudson Hts.",
+  "Secaucus",
+  "Guttenberg",
+  "W. New York",
+  "Hoboken",
+  "W. Hoboken",
+  "Belleville",
+  "Arlington",
+  "Harrison",
+  "Jersey City",
+  "New York City",
+  "Long Island City",
+  "Clason Point",
+  "Flushing",
+  "Bayside",
+  "Jamaica",
+  "Mineola",
+  "Lynbrook",
+  "Lawrence",
+  "Far Rockaway",
+  "Arverne",
+  "Long Beach",
+  "Coney Island",
+  "New Brighton",
+  "Staten Island",
+  "Clifton",
+  "Richmond",
+  "New Dorp",
+  "Great Kills"
+ ],
+ "edges": [
+  {
+   "a": "Flushing",
+   "b": "Bayside",
+   "miles": 4,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Long Island City",
+   "b": "Flushing",
+   "miles": 6,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "west endpoint dot near Long Island City label assumed"
+  },
+  {
+   "a": "Jamaica",
+   "b": "Mineola",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "printed 4 near Jamaica and 5 near Mineola; possible unlabeled intermediate point"
+  },
+  {
+   "a": "Mineola",
+   "b": "Jericho",
+   "miles": 5,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Jericho off map; 'To Jericho 5 Mi.' printed"
+  },
+  {
+   "a": "Jamaica",
+   "b": "Lynbrook",
+   "miles": 8,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Lynbrook",
+   "b": "Freeport",
+   "miles": 6,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Freeport off map; 'To Freeport 6 Mi' printed"
+  },
+  {
+   "a": "Lynbrook",
+   "b": "Lawrence",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Lawrence",
+   "b": "Far Rockaway",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Far Rockaway",
+   "b": "Arverne",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "New York City",
+   "b": "Coney Island",
+   "miles": 11,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via unnamed junction in Brooklyn; 11 printed near the road"
+  },
+  {
+   "a": "New York City",
+   "b": "Jamaica",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "through Brooklyn junction; 4 and 6 printed on parts"
+  },
+  {
+   "a": "Jersey City",
+   "b": "New York City",
+   "miles": 5,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Harrison",
+   "b": "Jersey City",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": "Blue",
+   "confidence": "low",
+   "note": "4 and 3 printed on parts of the road"
+  },
+  {
+   "a": "Guttenberg",
+   "b": "W. New York",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Hudson Hts.",
+   "b": "Guttenberg",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Rutherford",
+   "b": "Carlstadt",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Richmond",
+   "b": "New Dorp",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "New Dorp",
+   "b": "Great Kills",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "New Dorp",
+   "b": "Clifton",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,370 @@
+{
+ "tile_id": "c26_maryland_delaware_r2c4",
+ "map_id": "clason1926_maryland_delaware",
+ "model": "claude-opus-5-5",
+ "reading": "Legend crop shows a different (3-class) Clason legend: Paved Roads (solid heavy line), Macadam & Gravel (heavy line with white dashes), Other Thoroughfares (thin double line). Mapped Paved->paved, Macadam & Gravel->graveled, Other->other_thoroughfare; concrete/hard_surfaced/improved not distinguishable on this sheet. Tile covers Baltimore County, Harford County, upper Chesapeake and Kent County. Baltimore hub and Relay/Halethorp/Catonsville area very crowded; many spokes left out because intermediate places/endpoints could not be resolved.",
+ "places": [
+  "White Hall",
+  "Hereford",
+  "Monkton",
+  "Forest Hill",
+  "Bel Air",
+  "Fallston",
+  "Shawan",
+  "Glyndon",
+  "Reisterstown",
+  "Owings Mills",
+  "Pikesville",
+  "Cockeysville",
+  "Texas",
+  "Timonium",
+  "Lutherville",
+  "Towson",
+  "Glenarm",
+  "Kingsville",
+  "White Marsh",
+  "Joppa",
+  "Loreley",
+  "Bengies",
+  "Stemmers Run",
+  "Churchville",
+  "Darlington",
+  "Rowlandsville",
+  "Port Deposit",
+  "Havre de Grace",
+  "Perryville",
+  "Principio",
+  "Aberdeen",
+  "Belcamp",
+  "Perryman",
+  "Abingdon",
+  "Edgewood",
+  "Baltimore",
+  "Catonsville",
+  "Relay",
+  "Elkridge",
+  "Lansdowne",
+  "Halethorp",
+  "Linthicum Hts.",
+  "Glenburnie",
+  "Harmans",
+  "Savage",
+  "Odenton",
+  "Pasadena",
+  "Sparrows Point",
+  "Betterton",
+  "Still Pond",
+  "Worton",
+  "Fairlee",
+  "Chestertown",
+  "Rock Hall",
+  "Church Hill",
+  "Crumpton",
+  "Earleville"
+ ],
+ "edges": [
+  {
+   "a": "Hereford",
+   "b": "Monkton",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "short solid segment; no mileage seen"
+  },
+  {
+   "a": "Hereford",
+   "b": "Cockeysville",
+   "miles": 8,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cockeysville",
+   "b": "Texas",
+   "miles": 2,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Texas",
+   "b": "Timonium",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Timonium",
+   "b": "Lutherville",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lutherville",
+   "b": "Towson",
+   "miles": 1,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "'1' printed between the two roads south of Lutherville"
+  },
+  {
+   "a": "Towson",
+   "b": "Baltimore",
+   "miles": 8,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Reisterstown",
+   "b": "Owings Mills",
+   "miles": 4,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Reisterstown dot at tile edge"
+  },
+  {
+   "a": "Owings Mills",
+   "b": "Pikesville",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "a '2' is printed just SE of Owings Mills, possibly to a junction"
+  },
+  {
+   "a": "Pikesville",
+   "b": "Baltimore",
+   "miles": 5,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "'5' near Pikesville; several parallel spokes"
+  },
+  {
+   "a": "Shawan",
+   "b": "Baltimore",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "dashed road S from Shawan with '4' and '10' printed; no named place seen between"
+  },
+  {
+   "a": "Bel Air",
+   "b": "Forest Hill",
+   "miles": 2,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bel Air",
+   "b": "Churchville",
+   "miles": 5,
+   "surface": "graveled",
+   "route_marker": "ATLANTIC",
+   "confidence": "high"
+  },
+  {
+   "a": "Bel Air",
+   "b": "Kingsville",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": "HY",
+   "confidence": "low",
+   "note": "Fallston dot sits beside the road on a short spur"
+  },
+  {
+   "a": "Kingsville",
+   "b": "Baltimore",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": "HY",
+   "confidence": "low"
+  },
+  {
+   "a": "Churchville",
+   "b": "Havre de Grace",
+   "miles": 8,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Churchville",
+   "b": "Aberdeen",
+   "miles": 6,
+   "surface": "graveled",
+   "route_marker": "HY",
+   "confidence": "low",
+   "note": "a '2' also printed near Aberdeen"
+  },
+  {
+   "a": "Aberdeen",
+   "b": "Havre de Grace",
+   "miles": 5,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "dashed and solid portions"
+  },
+  {
+   "a": "Perryman",
+   "b": "Aberdeen",
+   "miles": 2,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line from Perryman joins main road just W of Aberdeen"
+  },
+  {
+   "a": "Joppa",
+   "b": "Abingdon",
+   "miles": 4,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Abingdon",
+   "b": "Belcamp",
+   "miles": 3,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Belcamp on a short spur off the main road"
+  },
+  {
+   "a": "Belcamp",
+   "b": "Aberdeen",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "White Marsh",
+   "b": "Joppa",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "White Marsh",
+   "b": "Baltimore",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": "LEE HY",
+   "confidence": "low",
+   "note": "two '4's printed along the road"
+  },
+  {
+   "a": "Stemmers Run",
+   "b": "Bengies",
+   "miles": 4,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Relay",
+   "b": "Elkridge",
+   "miles": 1,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Relay",
+   "b": "Halethorp",
+   "miles": 2,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Elkridge",
+   "b": "Savage",
+   "miles": 8,
+   "surface": "mixed",
+   "route_marker": "ATLANTIC HY",
+   "confidence": "low",
+   "note": "solid, then double line with '8', then dashed near Savage"
+  },
+  {
+   "a": "Linthicum Hts.",
+   "b": "Harmans",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Glenburnie",
+   "b": "Baltimore",
+   "miles": 10,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Glenburnie",
+   "b": "Pasadena",
+   "miles": 5,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Betterton",
+   "b": "Still Pond",
+   "miles": 4,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "dashed and solid"
+  },
+  {
+   "a": "Chestertown",
+   "b": "Fairlee",
+   "miles": 6,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fairlee",
+   "b": "Rock Hall",
+   "miles": 8,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Chestertown",
+   "b": "Church Hill",
+   "miles": 7,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Worton",
+   "b": "Chestertown",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line from Worton joins Kennedyville road; '2's printed"
+  }
+ ]
+}

@@ -1,0 +1,514 @@
+{
+ "tile_id": "clason1926_r1c2",
+ "map_id": "clason1926",
+ "model": "claude-opus-5-5",
+ "prompt": "prompts/maps/map_tile_roads_v1.md",
+ "reading": "4 quadrant crops (1120x896/864 px) read whole, then each quadrant re-cropped into 4 overlapping parts upscaled 2x; no legend crop, surface classes from the four line-symbol descriptions. Dense Main Line / Philadelphia suburbs and Reading-south/Birdsboro road networks left out where circle-label assignment was unclear.",
+ "places": [
+  "Hamburg",
+  "Auburn",
+  "Shoemakersville",
+  "Mohrsville",
+  "Leesport",
+  "W. Leesport",
+  "Bethel",
+  "Rehrersburg",
+  "Womelsdorf",
+  "Robesonia",
+  "Wernersville",
+  "Sinking Spg",
+  "Wyomissing",
+  "Reading",
+  "Mt. Penn",
+  "Shillington",
+  "Kutztown",
+  "Crystal Cave",
+  "Fleetwood",
+  "Blandon",
+  "Topton",
+  "Alburtis",
+  "Macungie",
+  "Fogelsville",
+  "Allentown",
+  "Bethlehem",
+  "Emaus",
+  "Center Val",
+  "Coopersburg",
+  "Quakertown",
+  "Riegelsville",
+  "Ferndale",
+  "Ottsville",
+  "E. Greenville",
+  "Pennsburg",
+  "Red Hill",
+  "Greenlane",
+  "Sellersville",
+  "Telford",
+  "Chalfont",
+  "Doylestown",
+  "Boyertown",
+  "Pottstown",
+  "Denver",
+  "Adamstown",
+  "Ephrata",
+  "Lincoln",
+  "Akron",
+  "Morgantown",
+  "Joanna",
+  "Birdsboro",
+  "Elverson",
+  "New Holland",
+  "Honey Brook",
+  "Parkesburg",
+  "Christiana",
+  "Coatesville",
+  "Downingtown",
+  "Unionville",
+  "Spring City",
+  "Phoenixville",
+  "Collegeville",
+  "Lansdale",
+  "Norristown",
+  "Hatboro",
+  "Willow Grove",
+  "Glenside",
+  "Conshohocken",
+  "Jenkintown",
+  "Bridgeport",
+  "Malvern",
+  "Wayne",
+  "Radnor",
+  "Bryn Mawr",
+  "Narberth",
+  "Ardmore",
+  "W Chester",
+  "Media",
+  "Lansdowne",
+  "Philadelphia"
+ ],
+ "edges": [
+  {
+   "a": "Myerstown",
+   "b": "Womelsdorf",
+   "miles": 7,
+   "surface": "hard_surfaced",
+   "confidence": "low",
+   "route_marker": "3",
+   "note": "Myerstown name cut at tile edge"
+  },
+  {
+   "a": "Womelsdorf",
+   "b": "Robesonia",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "confidence": "high"
+  },
+  {
+   "a": "Robesonia",
+   "b": "Wernersville",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "confidence": "high"
+  },
+  {
+   "a": "Wernersville",
+   "b": "Sinking Spg",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "confidence": "high"
+  },
+  {
+   "a": "Sinking Spg",
+   "b": "Wyomissing",
+   "miles": 5,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "Wyomissing",
+   "b": "Reading",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "Bethel",
+   "b": "Hamburg",
+   "miles": null,
+   "surface": "unclear",
+   "confidence": "low",
+   "route_marker": "via crossroads; 3 printed near Bethel, 14 on heavy middle part; double line then heavy then dotted"
+  },
+  {
+   "a": "Hamburg",
+   "b": "Shoemakersville",
+   "miles": 4,
+   "surface": "concrete",
+   "confidence": "low"
+  },
+  {
+   "a": "Shoemakersville",
+   "b": "Mohrsville",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "confidence": "high"
+  },
+  {
+   "a": "Mohrsville",
+   "b": "Leesport",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "Leesport",
+   "b": "Reading",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "confidence": "low",
+   "route_marker": "passes Temple label; unclear whether Temple circle lies on this line"
+  },
+  {
+   "a": "Kutztown",
+   "b": "Crystal Cave",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "confidence": "low",
+   "route_marker": "circle labelled Crystal Cave may be an unnamed junction"
+  },
+  {
+   "a": "Crystal Cave",
+   "b": "Fleetwood",
+   "miles": null,
+   "surface": "concrete",
+   "confidence": "low"
+  },
+  {
+   "a": "Kutztown",
+   "b": "Fogelsville",
+   "miles": 10,
+   "surface": "hard_surfaced",
+   "confidence": "low",
+   "route_marker": "3",
+   "note": "Fogelsville reached by short spur from main road"
+  },
+  {
+   "a": "Fogelsville",
+   "b": "Allentown",
+   "miles": 9,
+   "surface": "concrete",
+   "confidence": "low",
+   "note": "Fogelsville reached by short spur from main road"
+  },
+  {
+   "a": "Allentown",
+   "b": "Bethlehem",
+   "miles": null,
+   "surface": "concrete",
+   "confidence": "low"
+  },
+  {
+   "a": "Allentown",
+   "b": "Emaus",
+   "miles": 6,
+   "surface": "concrete",
+   "confidence": "high"
+  },
+  {
+   "a": "Emaus",
+   "b": "E. Greenville",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "confidence": "low",
+   "route_marker": "via unnamed junction; 4 printed on last part"
+  },
+  {
+   "a": "E. Greenville",
+   "b": "Pennsburg",
+   "miles": 1,
+   "surface": "hard_surfaced",
+   "confidence": "high"
+  },
+  {
+   "a": "Pennsburg",
+   "b": "Red Hill",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "Red Hill",
+   "b": "Greenlane",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "Allentown",
+   "b": "Center Val",
+   "miles": 7,
+   "surface": "hard_surfaced",
+   "confidence": "high"
+  },
+  {
+   "a": "Center Val",
+   "b": "Coopersburg",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "confidence": "high"
+  },
+  {
+   "a": "Coopersburg",
+   "b": "Quakertown",
+   "miles": 7,
+   "surface": "hard_surfaced",
+   "confidence": "high"
+  },
+  {
+   "a": "Quakertown",
+   "b": "Sellersville",
+   "miles": 7,
+   "surface": "hard_surfaced",
+   "confidence": "low",
+   "route_marker": "Sellersville circle ambiguous (two circles close together)"
+  },
+  {
+   "a": "Sellersville",
+   "b": "Doylestown",
+   "miles": 13,
+   "surface": "hard_surfaced",
+   "confidence": "low",
+   "route_marker": "line partly hidden under Sellersville label"
+  },
+  {
+   "a": "Riegelsville",
+   "b": "Ferndale",
+   "miles": 4,
+   "surface": "concrete",
+   "confidence": "low"
+  },
+  {
+   "a": "Ferndale",
+   "b": "Ottsville",
+   "miles": 6,
+   "surface": "concrete",
+   "confidence": "high"
+  },
+  {
+   "a": "Ottsville",
+   "b": "Doylestown",
+   "miles": 12,
+   "surface": "concrete",
+   "confidence": "high",
+   "route_marker": "2"
+  },
+  {
+   "a": "Doylestown",
+   "b": "Chalfont",
+   "miles": 5,
+   "surface": "concrete",
+   "confidence": "low",
+   "route_marker": "digit read as 5, could be 3"
+  },
+  {
+   "a": "Doylestown",
+   "b": "Willow Grove",
+   "miles": 12,
+   "surface": "concrete",
+   "confidence": "low",
+   "route_marker": "2"
+  },
+  {
+   "a": "Reading",
+   "b": "Boyertown",
+   "miles": 12,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "Boyertown",
+   "b": "Pottstown",
+   "miles": 7,
+   "surface": "hard_surfaced",
+   "confidence": "high"
+  },
+  {
+   "a": "Reading",
+   "b": "Mt. Penn",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "Mt. Penn",
+   "b": "Pottstown",
+   "miles": 14,
+   "surface": "concrete",
+   "confidence": "low",
+   "route_marker": "13",
+   "note": "Lakes to Sea Hy; several parallel lines leave Reading here"
+  },
+  {
+   "a": "Reading",
+   "b": "Shillington",
+   "miles": 1,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "Shillington",
+   "b": "Adamstown",
+   "miles": 7,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "Adamstown",
+   "b": "Ephrata",
+   "miles": 8,
+   "surface": "hard_surfaced",
+   "confidence": "high"
+  },
+  {
+   "a": "Ephrata",
+   "b": "Lincoln",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "Ephrata",
+   "b": "Akron",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "Ephrata",
+   "b": "Honey Brook",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "confidence": "low",
+   "route_marker": "6 and 8 printed along line"
+  },
+  {
+   "a": "New Holland",
+   "b": "Morgantown",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "confidence": "low",
+   "route_marker": "3 and 8 printed on two parts via crossroads"
+  },
+  {
+   "a": "Morgantown",
+   "b": "Joanna",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "Coatesville",
+   "b": "Downingtown",
+   "miles": 7,
+   "surface": "concrete",
+   "confidence": "high"
+  },
+  {
+   "a": "Honey Brook",
+   "b": "Downingtown",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "confidence": "low",
+   "route_marker": "8 printed on last part"
+  },
+  {
+   "a": "Coatesville",
+   "b": "Unionville",
+   "miles": 11,
+   "surface": "concrete",
+   "confidence": "low"
+  },
+  {
+   "a": "Downingtown",
+   "b": "W Chester",
+   "miles": 5,
+   "surface": "hard_surfaced",
+   "confidence": "high"
+  },
+  {
+   "a": "Unionville",
+   "b": "W Chester",
+   "miles": 9,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "W Chester",
+   "b": "Philadelphia",
+   "miles": null,
+   "surface": "concrete",
+   "confidence": "low",
+   "note": "14 printed on western part; Philadelphia label truncated 'Phila'"
+  },
+  {
+   "a": "Pottstown",
+   "b": "Collegeville",
+   "miles": null,
+   "surface": "unclear",
+   "confidence": "low",
+   "note": "Lakes to Sea Hy, heavy then dotted; 7 printed on eastern part"
+  },
+  {
+   "a": "Collegeville",
+   "b": "Norristown",
+   "miles": 8,
+   "surface": "concrete",
+   "confidence": "low",
+   "route_marker": "13"
+  },
+  {
+   "a": "Collegeville",
+   "b": "Phoenixville",
+   "miles": 7,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "Lansdale",
+   "b": "Norristown",
+   "miles": 10,
+   "surface": "unclear",
+   "confidence": "low",
+   "note": "dotted then heavy line"
+  },
+  {
+   "a": "Lansdale",
+   "b": "Willow Grove",
+   "miles": null,
+   "surface": "concrete",
+   "confidence": "low",
+   "note": "via N. Wales crossing; 13 printed on eastern part"
+  },
+  {
+   "a": "Willow Grove",
+   "b": "Hatboro",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "Willow Grove",
+   "b": "Jenkintown",
+   "miles": null,
+   "surface": "concrete",
+   "confidence": "low"
+  },
+  {
+   "a": "Jenkintown",
+   "b": "Philadelphia",
+   "miles": 5,
+   "surface": "concrete",
+   "confidence": "low"
+  }
+ ]
+}

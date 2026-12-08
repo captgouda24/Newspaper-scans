@@ -1,0 +1,375 @@
+{
+ "tile_id": "c26_newjersey_easternpennsylvania_r4c2",
+ "map_id": "clason1926_newjersey_easternpennsylvania",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Hartsville",
+  "Neshaminy",
+  "Hatboro",
+  "Willow Grove",
+  "Southampton",
+  "Langhorne",
+  "S Langhorne",
+  "Newtown",
+  "Jenkintown",
+  "Rockledge",
+  "Ogontz",
+  "Andalusia",
+  "Eddington",
+  "Bridgewater",
+  "Yardley",
+  "Wilburtha",
+  "Trenton",
+  "Mercerville",
+  "Hamilton Square",
+  "Morrisville",
+  "Yardville",
+  "Crosswicks",
+  "Bordentown",
+  "Fieldsboro",
+  "Tullytown",
+  "Florence",
+  "Dobbins",
+  "Roebling",
+  "Bristol",
+  "Columbus",
+  "Beverly",
+  "Delanco",
+  "Riverside",
+  "Riverton",
+  "Palmyra",
+  "Delair",
+  "Fish House",
+  "Maple Shade",
+  "Merchantville",
+  "Moorestown",
+  "Camden",
+  "Burlington",
+  "Edgewater Park",
+  "Bridgeboro",
+  "Rancocas",
+  "Bougher",
+  "Masonville",
+  "Hartford",
+  "Lumberton",
+  "Mt Holly",
+  "Jacobstown",
+  "Juliustown",
+  "Leewistown",
+  "Smith",
+  "Birmingham",
+  "Vincentown"
+ ],
+ "edges": [
+  {
+   "a": "Hartsville",
+   "b": "Neshaminy",
+   "miles": null,
+   "surface": "concrete",
+   "route_marker": "2",
+   "confidence": "high"
+  },
+  {
+   "a": "Neshaminy",
+   "b": "Willow Grove",
+   "miles": null,
+   "surface": "concrete",
+   "route_marker": "2",
+   "confidence": "high"
+  },
+  {
+   "a": "Willow Grove",
+   "b": "Jenkintown",
+   "miles": 3,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Neshaminy",
+   "b": "Hatboro",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Hatboro",
+   "b": "Willow Grove",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Hartsville",
+   "b": "Southampton",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "numbers 2 and 4 both printed along line; possible unnamed junction between"
+  },
+  {
+   "a": "Newtown",
+   "b": "Langhorne",
+   "miles": 4,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Newtown",
+   "b": "Yardley",
+   "miles": 6,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Yardley",
+   "b": "Trenton",
+   "miles": 4,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Langhorne",
+   "b": "S Langhorne",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Langhorne",
+   "b": "Morrisville",
+   "miles": 8,
+   "surface": "mixed",
+   "route_marker": "1",
+   "confidence": "low",
+   "note": "hard surfaced near Langhorne, concrete through route 1 shield, hard surfaced into Morrisville; S Langhorne concrete branch merges, 8 could belong to either"
+  },
+  {
+   "a": "Morrisville",
+   "b": "Trenton",
+   "miles": 1,
+   "surface": "hard_surfaced",
+   "route_marker": "1",
+   "confidence": "low"
+  },
+  {
+   "a": "Morrisville",
+   "b": "Tullytown",
+   "miles": 5,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "concrete from Morrisville, hard surfaced near Tullytown"
+  },
+  {
+   "a": "Trenton",
+   "b": "Yardville",
+   "miles": 4,
+   "surface": "hard_surfaced",
+   "route_marker": "2",
+   "confidence": "low",
+   "note": "passes junction with Brown road"
+  },
+  {
+   "a": "Trenton",
+   "b": "Mercerville",
+   "miles": 5,
+   "surface": "hard_surfaced",
+   "route_marker": "1",
+   "confidence": "low"
+  },
+  {
+   "a": "Bordentown",
+   "b": "Fieldsboro",
+   "miles": 1,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Bordentown",
+   "b": "Crosswicks",
+   "miles": 4,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Bordentown",
+   "b": "Columbus",
+   "miles": 5,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Roebling",
+   "b": "Burlington",
+   "miles": 9,
+   "surface": "concrete",
+   "route_marker": "2",
+   "confidence": "low",
+   "note": "labelled HY."
+  },
+  {
+   "a": "Burlington",
+   "b": "Columbus",
+   "miles": 8,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Burlington",
+   "b": "Mt Holly",
+   "miles": 7,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Bridgeboro",
+   "b": "Burlington",
+   "miles": 3,
+   "surface": "concrete",
+   "route_marker": "2",
+   "confidence": "low"
+  },
+  {
+   "a": "Beverly",
+   "b": "Edgewater Park",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Edgewater Park",
+   "b": "Burlington",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Beverly",
+   "b": "Rancocas",
+   "miles": 4,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Palmyra",
+   "b": "Riverton",
+   "miles": 1,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Palmyra",
+   "b": "Delair",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Delair",
+   "b": "Fish House",
+   "miles": 1,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Riverside",
+   "b": "Delanco",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Delanco",
+   "b": "Beverly",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Riverton",
+   "b": "Riverside",
+   "miles": 4,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Andalusia",
+   "b": "Eddington",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Eddington",
+   "b": "Bridgewater",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Merchantville",
+   "b": "Maple Shade",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Mt Holly",
+   "b": "Lumberton",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Mt Holly",
+   "b": "Masonville",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Mt Holly",
+   "b": "Vincentown",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Columbus",
+   "b": "Mt Holly",
+   "miles": 4,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "passes near Jacobstown label, no dot seen"
+  }
+ ]
+}

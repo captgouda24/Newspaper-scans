@@ -1,0 +1,591 @@
+{
+ "tile_id": "aaa1916_r0c1",
+ "map_id": "aaa1916",
+ "model": "claude-opus-5-5",
+ "reading": "Read legend (note: heavy lines = main arteries) and all four quadrants (a=NW, b=NE, c=SW, d=SE) with the Read tool; cropped/enlarged Cogan Valley-Williamsport (a), Williamsport-Muncy (b), Eagles Mere/Mawrglen (b), Lock Haven-Lamar (c), the Hartleton road (c), Allenwood-Milton (d), Lewisburg-Northumberland (d) and Mausdale-Danville (d). No mileages printed, so miles null. Bold = main_artery, hairline = other_road; a few medium-weight lines given main_artery at low confidence. Unnamed or clipped circles (east of Eagles Mere road, west of Hartleton, Sunbury, New Berlin, Nittany/Hublersville) and off-tile roads not used as endpoints; edges to clipped Danville/Whitehall kept as low.",
+ "places": [
+  "Trout Run",
+  "Cogan Valley",
+  "Saladasburg",
+  "Caldwell",
+  "Jersey Shore",
+  "Linden",
+  "Newberry",
+  "Williamsport",
+  "Antes Fort",
+  "Oval",
+  "Collomsville",
+  "Elimsport",
+  "Montoursville",
+  "Halls",
+  "Muncy",
+  "Hughesville",
+  "Pitcairn",
+  "Tivoli",
+  "Mawrglen",
+  "Eagles Mere",
+  "Clarkestown",
+  "Moreland",
+  "Alvira",
+  "Allenwood",
+  "Dewart",
+  "Watsontown",
+  "White Deer",
+  "New Columbia",
+  "W. Milton",
+  "Milton",
+  "McEwensville",
+  "Turbotville",
+  "Washingtonville",
+  "Mausdale",
+  "Riverside",
+  "Northumberland",
+  "Lewisburg",
+  "Montandon",
+  "Buffalo X Rd.",
+  "Cowan",
+  "Wicksburg",
+  "Mifflinburg",
+  "Hartleton",
+  "Livonia",
+  "Wolf Store",
+  "Rebersburg",
+  "Lock Haven",
+  "Flemington",
+  "Mill Hall",
+  "Cedar Springs",
+  "Lamar"
+ ],
+ "edges": [
+  {
+   "a": "Trout Run",
+   "b": "Cogan Valley",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cogan Valley",
+   "b": "Saladasburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Saladasburg",
+   "b": "Jersey Shore",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "joins the Jersey Shore-Linden road at a junction just east of Jersey Shore"
+  },
+  {
+   "a": "Jersey Shore",
+   "b": "Linden",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Linden",
+   "b": "Newberry",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cogan Valley",
+   "b": "Newberry",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Newberry",
+   "b": "Williamsport",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cogan Valley",
+   "b": "Williamsport",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "eastern road; a short thin stub at Cogan Valley before the heavy line"
+  },
+  {
+   "a": "Jersey Shore",
+   "b": "Lock Haven",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Caldwell",
+   "b": "Lock Haven",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "hairline reaches the Lock Haven area across the river; join at Lock Haven circle not certain"
+  },
+  {
+   "a": "Jersey Shore",
+   "b": "Antes Fort",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Antes Fort",
+   "b": "Oval",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Oval",
+   "b": "Collomsville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Collomsville",
+   "b": "Elimsport",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Williamsport",
+   "b": "Elimsport",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Elimsport",
+   "b": "Alvira",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Alvira",
+   "b": "Allenwood",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Allenwood",
+   "b": "Dewart",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "crosses the river"
+  },
+  {
+   "a": "Dewart",
+   "b": "Watsontown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Watsontown",
+   "b": "Milton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Watsontown",
+   "b": "McEwensville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-weight line, between bold and hairline; assigned main_artery"
+  },
+  {
+   "a": "McEwensville",
+   "b": "Milton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "joins the Watsontown-Milton road at a junction north of Milton"
+  },
+  {
+   "a": "Muncy",
+   "b": "McEwensville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "western of the two heavy roads running south from Muncy"
+  },
+  {
+   "a": "Muncy",
+   "b": "Turbotville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "eastern of the two heavy roads running south from Muncy"
+  },
+  {
+   "a": "McEwensville",
+   "b": "Turbotville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-weight line, between bold and hairline; assigned main_artery"
+  },
+  {
+   "a": "Turbotville",
+   "b": "Washingtonville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Turbotville",
+   "b": "Whitehall",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Whitehall label clipped at east edge ('Whitel')"
+  },
+  {
+   "a": "Washingtonville",
+   "b": "Mausdale",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Milton",
+   "b": "Mausdale",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mausdale",
+   "b": "Danville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Danville label clipped at east edge ('Dan')"
+  },
+  {
+   "a": "Northumberland",
+   "b": "Danville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Danville label clipped; road along north bank past Riverside bridge"
+  },
+  {
+   "a": "Riverside",
+   "b": "Danville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "short bridge link; Danville label clipped"
+  },
+  {
+   "a": "Williamsport",
+   "b": "Montoursville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Montoursville",
+   "b": "Halls",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Halls",
+   "b": "Muncy",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Halls",
+   "b": "Hughesville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Muncy",
+   "b": "Hughesville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hughesville",
+   "b": "Pitcairn",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pitcairn",
+   "b": "Tivoli",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tivoli",
+   "b": "Mawrglen",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mawrglen",
+   "b": "Eagles Mere",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "hairline from Mawrglen joins the heavy Eagles Mere road at a junction; last stretch is heavy"
+  },
+  {
+   "a": "Muncy",
+   "b": "Clarkestown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Clarkestown",
+   "b": "Moreland",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Moreland",
+   "b": "Whitehall",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Whitehall label clipped"
+  },
+  {
+   "a": "Allenwood",
+   "b": "White Deer",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "White Deer",
+   "b": "New Columbia",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Columbia",
+   "b": "W. Milton",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "W. Milton",
+   "b": "Lewisburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "hairline along west bank; reaches Lewisburg but faint"
+  },
+  {
+   "a": "Lewisburg",
+   "b": "Montandon",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "river bridge"
+  },
+  {
+   "a": "Montandon",
+   "b": "Milton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Montandon",
+   "b": "Northumberland",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lewisburg",
+   "b": "Buffalo X Rd.",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Buffalo X Rd.",
+   "b": "Cowan",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cowan",
+   "b": "Livonia",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Livonia",
+   "b": "Wolf Store",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wolf Store",
+   "b": "Rebersburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rebersburg",
+   "b": "Madisonburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Madisonburg label clipped here ('nburg'), full in neighbouring tile"
+  },
+  {
+   "a": "Lewisburg",
+   "b": "Wicksburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wicksburg",
+   "b": "Mifflinburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mifflinburg",
+   "b": "Hartleton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lock Haven",
+   "b": "Flemington",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Flemington",
+   "b": "Mill Hall",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mill Hall",
+   "b": "Cedar Springs",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cedar Springs",
+   "b": "Lamar",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  }
+ ]
+}

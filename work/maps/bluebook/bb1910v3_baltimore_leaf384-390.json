@@ -1,0 +1,428 @@
+{
+ "source": {
+  "ia_id": "baskes_gv1024_a92_1910_vol_3",
+  "year": 1910,
+  "volume": "Official Automobile Blue Book 1910, vol. 3",
+  "pages": [
+   375,
+   376,
+   377,
+   378,
+   379,
+   380,
+   381
+  ],
+  "leaf_offset": 9,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5",
+  "note": "Leaves 384-390 are the end of the Philadelphia, Pa., Section (routes into Baltimore), not the Baltimore Section proper."
+ },
+ "routes": [
+  {
+   "route": 237,
+   "continuation": true,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "places": [
+    {
+     "name": "Havre de Grace",
+     "cum_mi": 66.0,
+     "kind": "step",
+     "page": 375
+    },
+    {
+     "name": "Earlton",
+     "cum_mi": 69.7,
+     "kind": "thru",
+     "page": 375,
+     "note": "country store only"
+    },
+    {
+     "name": "Churchville",
+     "cum_mi": 75.6,
+     "kind": "step",
+     "page": 375
+    },
+    {
+     "name": "Belair",
+     "cum_mi": 81.4,
+     "kind": "step",
+     "page": 375
+    },
+    {
+     "name": "Bagley",
+     "cum_mi": 85.2,
+     "kind": "thru",
+     "page": 375
+    },
+    {
+     "name": "Fork",
+     "cum_mi": 88.6,
+     "kind": "step",
+     "page": 375
+    },
+    {
+     "name": "Towson",
+     "cum_mi": 98.8,
+     "kind": "step",
+     "page": 376
+    },
+    {
+     "name": "Baltimore",
+     "cum_mi": 108.3,
+     "kind": "step",
+     "page": 376
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": null,
+    "segments_tile_total": null,
+    "notes": "Continuation from before leaf 384 (header on an earlier page); route ends at Baltimore 108.3 on p.376, header total not on these pages. Glenarm Station, Lock Raven Station, Woodbrook station omitted per station rule. Detour from Fork recommended (fall 1909); mileages continue."
+   }
+  },
+  {
+   "route": 240,
+   "origin": "Philadelphia",
+   "destination": "Baltimore",
+   "total_mi": 143.0,
+   "reverse_route": null,
+   "surface_text": "Through Fairmount Park and out Montgomery Ave., meeting the old Lancaster Pike at Ardmore, thence through Downingtown, COATESVILLE, Sadsburyville, LANCASTER and Columbia to YORK; there a turn south is made on the York Turnpike, practically direct to Baltimore. Alternate, York to Baltimore via Abbottstown, Hanover and Littlestown. Toll-road practically all the way, varying from very good to poor and rough.",
+   "surface_segments": [
+    [
+     0.0,
+     143.0,
+     "Toll-road practically all the way, varying from very good to poor and rough"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 377,
+     "state": "PA"
+    },
+    {
+     "name": "Ardmore",
+     "cum_mi": 11.6,
+     "kind": "thru",
+     "page": 377,
+     "via_other_route": true,
+     "note": "identical with Route 234"
+    },
+    {
+     "name": "Bryn Mawr",
+     "cum_mi": 13.6,
+     "kind": "thru",
+     "page": 377,
+     "via_other_route": true
+    },
+    {
+     "name": "Paoli",
+     "cum_mi": 22.9,
+     "kind": "thru",
+     "page": 377,
+     "via_other_route": true
+    },
+    {
+     "name": "Coatesville",
+     "cum_mi": 41.8,
+     "kind": "thru",
+     "page": 377,
+     "via_other_route": true
+    },
+    {
+     "name": "Lancaster",
+     "cum_mi": 68.4,
+     "kind": "thru",
+     "page": 377,
+     "via_other_route": true
+    },
+    {
+     "name": "Columbia",
+     "cum_mi": 79.2,
+     "kind": "thru",
+     "page": 377,
+     "via_other_route": true
+    },
+    {
+     "name": "York",
+     "cum_mi": 92.4,
+     "kind": "step",
+     "page": 377,
+     "via_other_route": true
+    },
+    {
+     "name": "Loganville",
+     "cum_mi": 100.8,
+     "kind": "step",
+     "page": 377,
+     "printed_mi": 8.4
+    },
+    {
+     "name": "Shrewsbury",
+     "cum_mi": 106.9,
+     "kind": "step",
+     "page": 377,
+     "printed_mi": 14.5
+    },
+    {
+     "name": "Maryland Line",
+     "cum_mi": 111.0,
+     "kind": "step",
+     "page": 377,
+     "state": "Md.",
+     "printed_mi": 18.6
+    },
+    {
+     "name": "Parkton",
+     "cum_mi": 116.4,
+     "kind": "step",
+     "page": 378,
+     "printed_mi": 24.0
+    },
+    {
+     "name": "Hereford",
+     "cum_mi": 120.2,
+     "kind": "step",
+     "page": 378,
+     "printed_mi": 27.8
+    },
+    {
+     "name": "Lutherville",
+     "cum_mi": 131.5,
+     "kind": "thru",
+     "page": 378,
+     "printed_mi": 39.1,
+     "note": "'Tollgate (Lutherville)'"
+    },
+    {
+     "name": "Towson",
+     "cum_mi": 134.4,
+     "kind": "step",
+     "page": 378,
+     "printed_mi": 42.0
+    },
+    {
+     "name": "Baltimore",
+     "cum_mi": 143.0,
+     "kind": "step",
+     "page": 378,
+     "printed_mi": 50.6
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "York-Baltimore part (50.6 m) restarts mileage at 0.0 at York; cum_mi = 92.4 + printed. Printed total 143.0 confirmed. Cockeysville station and Woodbrook station omitted per station rule; Downingtown/Sadsburyville named only in summary, no mileage, not listed."
+   }
+  },
+  {
+   "route": 241,
+   "origin": "Philadelphia",
+   "destination": "Baltimore",
+   "total_mi": 163.5,
+   "reverse_route": null,
+   "surface_text": "",
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 378,
+     "state": "PA"
+    },
+    {
+     "name": "Ardmore",
+     "cum_mi": 11.6,
+     "kind": "thru",
+     "page": 378,
+     "via_other_route": true,
+     "note": "identical with Route 234"
+    },
+    {
+     "name": "Bryn Mawr",
+     "cum_mi": 13.6,
+     "kind": "thru",
+     "page": 378,
+     "via_other_route": true
+    },
+    {
+     "name": "Paoli",
+     "cum_mi": 22.9,
+     "kind": "thru",
+     "page": 378,
+     "via_other_route": true
+    },
+    {
+     "name": "Coatesville",
+     "cum_mi": 41.8,
+     "kind": "thru",
+     "page": 379,
+     "via_other_route": true
+    },
+    {
+     "name": "Lancaster",
+     "cum_mi": 68.4,
+     "kind": "thru",
+     "page": 379,
+     "via_other_route": true
+    },
+    {
+     "name": "Columbia",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 379,
+     "via_other_route": true,
+     "note": "named without mileage"
+    },
+    {
+     "name": "York",
+     "cum_mi": 92.4,
+     "kind": "thru",
+     "page": 379,
+     "via_other_route": true
+    },
+    {
+     "name": "Abbottstown",
+     "cum_mi": 107.2,
+     "kind": "step",
+     "page": 379,
+     "via_other_route": true
+    },
+    {
+     "name": "Hanover",
+     "cum_mi": 113.2,
+     "kind": "step",
+     "page": 379,
+     "printed_mi": 6.0
+    },
+    {
+     "name": "Littlestown",
+     "cum_mi": 120.2,
+     "kind": "step",
+     "page": 379,
+     "printed_mi": 13.0
+    },
+    {
+     "name": "Union Mills",
+     "cum_mi": 126.6,
+     "kind": "step",
+     "page": 379,
+     "printed_mi": 19.4
+    },
+    {
+     "name": "Westminster",
+     "cum_mi": 134.0,
+     "kind": "step",
+     "page": 379,
+     "printed_mi": 26.8
+    },
+    {
+     "name": "Finksburg",
+     "cum_mi": 142.2,
+     "kind": "step",
+     "page": 379,
+     "printed_mi": 35.0
+    },
+    {
+     "name": "Reisterstown",
+     "cum_mi": 146.4,
+     "kind": "step",
+     "page": 379,
+     "printed_mi": 39.2
+    },
+    {
+     "name": "Pikesville",
+     "cum_mi": 154.6,
+     "kind": "step",
+     "page": 379,
+     "printed_mi": 47.4
+    },
+    {
+     "name": "Baltimore",
+     "cum_mi": 163.5,
+     "kind": "step",
+     "page": 380,
+     "printed_mi": 56.3
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": null,
+    "notes": "No surface summary paragraph printed for this route, so no surface segments. Abbottstown-Baltimore part (56.3 m) restarts at 0.0; cum_mi = 107.2 + printed; printed total 163.5 confirmed. Owings Mills station omitted."
+   }
+  },
+  {
+   "route": 243,
+   "origin": "Philadelphia",
+   "destination": "Reading",
+   "total_mi": 57.0,
+   "reverse_route": 329,
+   "surface_text": "Out North Broad St., with several turns in the Germantown-Chestnut Hill district; thence a practically direct line, running just above Norristown, through COLLEGEVILLE, Limerick, POTTSTOWN and Douglassville, entering Reading by Perkiomen Ave. and Penn St.; with connection into Norristown. Macadam practically throughout.",
+   "surface_segments": [
+    [
+     0.0,
+     57.0,
+     "Macadam practically throughout"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 380,
+     "state": "PA"
+    },
+    {
+     "name": "Barren Hill",
+     "cum_mi": 14.4,
+     "kind": "step",
+     "page": 381
+    },
+    {
+     "name": "Fairview",
+     "cum_mi": 23.6,
+     "kind": "step",
+     "page": 381
+    },
+    {
+     "name": "Lower Providence",
+     "cum_mi": 26.8,
+     "kind": "thru",
+     "page": 381
+    },
+    {
+     "name": "Collegeville",
+     "cum_mi": 28.3,
+     "kind": "step",
+     "page": 381
+    },
+    {
+     "name": "Trappe",
+     "cum_mi": 28.9,
+     "kind": "step",
+     "page": 381
+    },
+    {
+     "name": "Limerick",
+     "cum_mi": 32.9,
+     "kind": "step",
+     "page": 381
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": false,
+    "segments_tile_total": true,
+    "notes": "Route continues past leaf 390 (p.381); recorded through Limerick 32.9. North Philadelphia station and Collegeville station omitted. Note A (Norristown connection) not on these pages."
+   }
+  }
+ ]
+}

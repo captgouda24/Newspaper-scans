@@ -1,0 +1,968 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1915_v_3",
+  "year": 1915,
+  "volume": "Official Automobile Blue Book 1915, vol. 3",
+  "pages": [
+   291,
+   292,
+   293,
+   294,
+   295,
+   296,
+   297,
+   298,
+   299,
+   300,
+   301,
+   302,
+   303
+  ],
+  "leaf_offset": 17,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5 (shard 104 subagent), read from page images"
+ },
+ "routes": [
+  {
+   "route": 282,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Glassboro",
+     "cum_mi": 19.5,
+     "kind": "thru",
+     "page": 291
+    },
+    {
+     "name": "Clayton",
+     "cum_mi": 22.8,
+     "kind": "thru",
+     "page": 291
+    },
+    {
+     "name": "Franklinville",
+     "cum_mi": 25.1,
+     "kind": "step",
+     "page": 291
+    },
+    {
+     "name": "Malaga",
+     "cum_mi": 28.5,
+     "kind": "step",
+     "page": 291
+    },
+    {
+     "name": "Pleasantville",
+     "cum_mi": 30.4,
+     "kind": "thru",
+     "page": 291
+    },
+    {
+     "name": "Vineland",
+     "cum_mi": 34.4,
+     "kind": "step",
+     "page": 291
+    },
+    {
+     "name": "Millville",
+     "cum_mi": 40.7,
+     "kind": "step",
+     "page": 291
+    },
+    {
+     "name": "Port Elizabeth",
+     "cum_mi": 46.9,
+     "kind": "step",
+     "page": 291
+    },
+    {
+     "name": "Dorchester",
+     "cum_mi": 50.4,
+     "kind": "thru",
+     "page": 291
+    },
+    {
+     "name": "Delmont",
+     "cum_mi": 55.3,
+     "kind": "thru",
+     "page": 291
+    },
+    {
+     "name": "Eldora",
+     "cum_mi": 57.8,
+     "kind": "step",
+     "page": 291
+    },
+    {
+     "name": "Dennisville",
+     "cum_mi": 62.8,
+     "kind": "step",
+     "page": 291
+    },
+    {
+     "name": "Goshen",
+     "cum_mi": 67.5,
+     "kind": "step",
+     "page": 291
+    },
+    {
+     "name": "Cape May Court House",
+     "cum_mi": 71.7,
+     "kind": "step",
+     "page": 291
+    },
+    {
+     "name": "Cape May City",
+     "cum_mi": 84.8,
+     "kind": "step",
+     "page": 291
+    }
+   ],
+   "continuation": true,
+   "checks": {
+    "note": "continuation from previous leaf; header not on these pages. Route number 282 taken from Route 286 cross-reference (Malaga 28.5 matches); running page header shows 'Route 283'. Ends at Cape May City 84.8 (route complete).",
+    "strictly_increasing": true,
+    "last_equals_total": false,
+    "segments_tile": false
+   }
+  },
+  {
+   "route": 283,
+   "origin": "Philadelphia",
+   "destination": "Cape May",
+   "total_mi": 93.2,
+   "reverse_route": 247,
+   "surface_text": "Longest but best way via Egg Harbor City and Mays Landing. Fine gravel to Mays Landing; fair-to-poor stretch across marshes with frequent bridges to Cape May C. H.; balance fine gravel. Several dangerous RR. crossings between Tuckahoe and Cape May. Descriptive outline in Route 246.",
+   "surface_segments": [
+    [
+     0.0,
+     49.4,
+     "Fine gravel"
+    ],
+    [
+     49.4,
+     93.2,
+     "fair-to-poor stretch across marshes with frequent bridges to Cape May C. H.; balance fine gravel"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 291,
+     "state": "PA"
+    },
+    {
+     "name": "Egg Harbor City",
+     "cum_mi": 42.2,
+     "kind": "step",
+     "page": 291,
+     "via_other_route": true
+    },
+    {
+     "name": "Mays Landing",
+     "cum_mi": 49.4,
+     "kind": "step",
+     "page": 292
+    },
+    {
+     "name": "Cape May City",
+     "cum_mi": 93.2,
+     "kind": "step",
+     "page": 292,
+     "via_other_route": true,
+     "note": "'Reset odometer at 19.5 and follow Route 240 to' Cape May City; 93.2 is printed total"
+    }
+   ],
+   "checks": {
+    "note": "segment break at Mays Landing (49.4) inferred from 'to Mays Landing'; Route 240 segment places not printed here",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 285,
+   "origin": "Philadelphia",
+   "destination": "Atlantic City",
+   "total_mi": 62.1,
+   "reverse_route": 234,
+   "surface_text": "Via The White Horse Pike thru Hammonton and Egg Harbor City. Good roads throughout. Caution for speed traps 1915.",
+   "surface_segments": [
+    [
+     0.0,
+     62.1,
+     "Good roads throughout"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 292,
+     "state": "PA"
+    },
+    {
+     "name": "Camden",
+     "cum_mi": 2.0,
+     "kind": "step",
+     "page": 292,
+     "state": "NJ"
+    },
+    {
+     "name": "Haddon Heights",
+     "cum_mi": 7.1,
+     "kind": "thru",
+     "page": 292
+    },
+    {
+     "name": "Magnolia",
+     "cum_mi": 10.0,
+     "kind": "thru",
+     "page": 292
+    },
+    {
+     "name": "Overbrook",
+     "cum_mi": 13.0,
+     "kind": "thru",
+     "page": 292
+    },
+    {
+     "name": "Berlin",
+     "cum_mi": 17.1,
+     "kind": "thru",
+     "page": 292
+    },
+    {
+     "name": "Hammonton",
+     "cum_mi": 31.1,
+     "kind": "step",
+     "page": 293
+    },
+    {
+     "name": "Egg Harbor City",
+     "cum_mi": 42.2,
+     "kind": "step",
+     "page": 293
+    },
+    {
+     "name": "Pomona",
+     "cum_mi": 47.4,
+     "kind": "thru",
+     "page": 293
+    },
+    {
+     "name": "Absecon",
+     "cum_mi": 53.0,
+     "kind": "step",
+     "page": 293
+    },
+    {
+     "name": "Pleasantville",
+     "cum_mi": 55.5,
+     "kind": "thru",
+     "page": 293
+    },
+    {
+     "name": "Atlantic City",
+     "cum_mi": 62.1,
+     "kind": "step",
+     "page": 293
+    }
+   ],
+   "checks": {
+    "note": "Ancora Sta. 25.4 omitted (station); Pleasantville at RR crossing 55.5-55.6",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 286,
+   "origin": "Philadelphia",
+   "destination": "Atlantic City",
+   "total_mi": 67.8,
+   "reverse_route": 235,
+   "surface_text": "An agreeable option but less direct than Route 285. Fine gravel practically all the way. Descriptive outline in Route 235.",
+   "surface_segments": [
+    [
+     0.0,
+     67.8,
+     "Fine gravel practically all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 294,
+     "state": "PA"
+    },
+    {
+     "name": "Malaga",
+     "cum_mi": 28.5,
+     "kind": "step",
+     "page": 294,
+     "via_other_route": true
+    },
+    {
+     "name": "Buena Vista",
+     "cum_mi": 37.0,
+     "kind": "thru",
+     "page": 294
+    },
+    {
+     "name": "Mays Landing",
+     "cum_mi": 48.6,
+     "kind": "step",
+     "page": 294
+    },
+    {
+     "name": "Pleasantville",
+     "cum_mi": 51.3,
+     "kind": "step",
+     "page": 294
+    },
+    {
+     "name": "Atlantic City",
+     "cum_mi": 67.8,
+     "kind": "step",
+     "page": 294
+    }
+   ],
+   "checks": {
+    "note": "Landsville Sta. 35.9 and Richland Sta. 40.2 omitted (stations)",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 288,
+   "origin": "Philadelphia",
+   "destination": "Lakewood",
+   "total_mi": 57.2,
+   "reverse_route": 219,
+   "surface_text": "Via Moorestown, Mt. Holly, Pemberton and New Egypt. Improved road, considerably lessening distance.",
+   "surface_segments": [
+    [
+     0.0,
+     57.2,
+     "Improved road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 294,
+     "state": "PA"
+    },
+    {
+     "name": "Camden",
+     "cum_mi": 1.3,
+     "kind": "thru",
+     "page": 294,
+     "state": "NJ",
+     "note": "no own mileage; reached leaving ferry (step 'Ferry to Camden, N. J.' 1.3)"
+    },
+    {
+     "name": "Morrisville",
+     "cum_mi": 6.6,
+     "kind": "thru",
+     "page": 294
+    },
+    {
+     "name": "Parry",
+     "cum_mi": 8.5,
+     "kind": "step",
+     "page": 294
+    },
+    {
+     "name": "Moorestown",
+     "cum_mi": 12.1,
+     "kind": "step",
+     "page": 295
+    },
+    {
+     "name": "Mt. Holly",
+     "cum_mi": 21.0,
+     "kind": "step",
+     "page": 295
+    },
+    {
+     "name": "Pemberton",
+     "cum_mi": 27.4,
+     "kind": "step",
+     "page": 295
+    },
+    {
+     "name": "Lewistown",
+     "cum_mi": 30.4,
+     "kind": "thru",
+     "page": 295
+    },
+    {
+     "name": "Wrightstown",
+     "cum_mi": 36.0,
+     "kind": "thru",
+     "page": 295,
+     "note": "printed 'Wrightstown P. O.'"
+    },
+    {
+     "name": "Cookstown",
+     "cum_mi": 36.2,
+     "kind": "thru",
+     "page": 295,
+     "note": "printed 'Cookstown P. O.'"
+    },
+    {
+     "name": "New Egypt",
+     "cum_mi": 38.5,
+     "kind": "step",
+     "page": 295
+    },
+    {
+     "name": "Cassville",
+     "cum_mi": 46.3,
+     "kind": "step",
+     "page": 295
+    },
+    {
+     "name": "Lakewood",
+     "cum_mi": 57.2,
+     "kind": "step",
+     "page": 296
+    }
+   ],
+   "checks": {
+    "note": "S. Pemberton Sta. 27.0 omitted (station)",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 288,
+   "origin": "Philadelphia",
+   "destination": "Lakewood",
+   "total_mi": 58.4,
+   "reverse_route": null,
+   "surface_text": "Via Mt. Holly, Pemberton, Brown's Mills and Lakehurst. All macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     58.4,
+     "All macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 296,
+     "state": "PA"
+    },
+    {
+     "name": "Pemberton",
+     "cum_mi": 27.4,
+     "kind": "step",
+     "page": 296,
+     "via_other_route": true
+    },
+    {
+     "name": "Brown's Mills",
+     "cum_mi": 32.8,
+     "kind": "step",
+     "page": 296
+    },
+    {
+     "name": "Lakehurst",
+     "cum_mi": 49.4,
+     "kind": "step",
+     "page": 296
+    },
+    {
+     "name": "Lakewood",
+     "cum_mi": 58.4,
+     "kind": "step",
+     "page": 296
+    }
+   ],
+   "variant": "A",
+   "reverse_route_printed": "220A",
+   "checks": {
+    "note": "Route printed as '288 A'; route=288, variant='A'. Reverse route printed '220A' (non-integer).",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 289,
+   "origin": "Philadelphia",
+   "destination": "Lakewood",
+   "total_mi": 94.9,
+   "reverse_route": 220,
+   "surface_text": "A very long and circuitous connection via New Gretna and Toms River. Descriptive outline in Route 220.",
+   "surface_segments": [
+    [
+     0.0,
+     94.9,
+     "A very long and circuitous connection"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 297
+    },
+    {
+     "name": "Nesco",
+     "cum_mi": 35.3,
+     "kind": "thru",
+     "page": 297
+    },
+    {
+     "name": "Batsto",
+     "cum_mi": 38.0,
+     "kind": "step",
+     "page": 297
+    },
+    {
+     "name": "Green Bank",
+     "cum_mi": 42.5,
+     "kind": "step",
+     "page": 297
+    },
+    {
+     "name": "New Gretna",
+     "cum_mi": 51.0,
+     "kind": "step",
+     "page": 297
+    },
+    {
+     "name": "Tuckerton",
+     "cum_mi": 57.1,
+     "kind": "thru",
+     "page": 297
+    },
+    {
+     "name": "Parkertown",
+     "cum_mi": 59.3,
+     "kind": "thru",
+     "page": 297
+    },
+    {
+     "name": "Manahawkin",
+     "cum_mi": 64.9,
+     "kind": "step",
+     "page": 297
+    },
+    {
+     "name": "Barnegat",
+     "cum_mi": 69.2,
+     "kind": "step",
+     "page": 297
+    },
+    {
+     "name": "Waretown",
+     "cum_mi": 72.0,
+     "kind": "step",
+     "page": 297
+    },
+    {
+     "name": "Forked River",
+     "cum_mi": 75.9,
+     "kind": "step",
+     "page": 297
+    },
+    {
+     "name": "Toms River",
+     "cum_mi": 85.1,
+     "kind": "step",
+     "page": 297
+    },
+    {
+     "name": "Lakewood",
+     "cum_mi": 94.9,
+     "kind": "step",
+     "page": 297
+    }
+   ],
+   "checks": {
+    "note": "first 29.9 mi follows Route 285 (no places listed)",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 294,
+   "origin": "Philadelphia",
+   "destination": "Salem",
+   "total_mi": 36.8,
+   "reverse_route": 249,
+   "surface_text": "Via Woodbury. Mostly good macadam and shell roads.",
+   "surface_segments": [
+    [
+     0.0,
+     36.8,
+     "Mostly good macadam and shell roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 298,
+     "state": "PA"
+    },
+    {
+     "name": "Camden",
+     "cum_mi": 2.0,
+     "kind": "step",
+     "page": 298,
+     "state": "NJ"
+    },
+    {
+     "name": "Gloucester",
+     "cum_mi": 5.8,
+     "kind": "thru",
+     "page": 298
+    },
+    {
+     "name": "Westville",
+     "cum_mi": 7.2,
+     "kind": "step",
+     "page": 298
+    },
+    {
+     "name": "Woodbury",
+     "cum_mi": 9.9,
+     "kind": "step",
+     "page": 298
+    },
+    {
+     "name": "Mantua",
+     "cum_mi": 13.4,
+     "kind": "thru",
+     "page": 298
+    },
+    {
+     "name": "Jefferson",
+     "cum_mi": 16.7,
+     "kind": "thru",
+     "page": 298
+    },
+    {
+     "name": "Mullica Hill",
+     "cum_mi": 18.5,
+     "kind": "step",
+     "page": 298
+    },
+    {
+     "name": "Masonville",
+     "cum_mi": 22.5,
+     "kind": "step",
+     "page": 298
+    },
+    {
+     "name": "Woodstown",
+     "cum_mi": 26.9,
+     "kind": "step",
+     "page": 298
+    },
+    {
+     "name": "Salem",
+     "cum_mi": 36.8,
+     "kind": "step",
+     "page": 298
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 297,
+   "origin": "Philadelphia",
+   "destination": "Philadelphia",
+   "total_mi": 52.4,
+   "reverse_route": null,
+   "surface_text": "A round trip; going via the Main Line, and returning via the North Bank of the Schuylkill. All macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     52.4,
+     "All macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 299
+    },
+    {
+     "name": "Ardmore",
+     "cum_mi": 9.0,
+     "kind": "step",
+     "page": 300
+    },
+    {
+     "name": "Haverford",
+     "cum_mi": 10.2,
+     "kind": "thru",
+     "page": 300
+    },
+    {
+     "name": "Bryn Mawr",
+     "cum_mi": 11.2,
+     "kind": "thru",
+     "page": 300
+    },
+    {
+     "name": "Rosemont",
+     "cum_mi": 11.8,
+     "kind": "thru",
+     "page": 300
+    },
+    {
+     "name": "Villanova",
+     "cum_mi": 12.6,
+     "kind": "thru",
+     "page": 300
+    },
+    {
+     "name": "The Gulph",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 300,
+     "note": "no mileage printed (between 13.5 and 14.8)"
+    },
+    {
+     "name": "King of Prussia",
+     "cum_mi": 17.7,
+     "kind": "step",
+     "page": 300
+    },
+    {
+     "name": "Port Kennedy",
+     "cum_mi": 20.2,
+     "kind": "step",
+     "page": 300
+    },
+    {
+     "name": "Valley Forge Park",
+     "cum_mi": 22.5,
+     "kind": "step",
+     "page": 300
+    },
+    {
+     "name": "Port Kennedy",
+     "cum_mi": 24.8,
+     "kind": "step",
+     "page": 300,
+     "printed_mi": 2.3
+    },
+    {
+     "name": "Norritonville",
+     "cum_mi": 30.6,
+     "kind": "step",
+     "page": 300,
+     "printed_mi": 8.1
+    },
+    {
+     "name": "Barren Hill",
+     "cum_mi": 38.0,
+     "kind": "step",
+     "page": 300,
+     "printed_mi": 15.5
+    },
+    {
+     "name": "Chestnut Hill",
+     "cum_mi": 41.0,
+     "kind": "thru",
+     "page": 301,
+     "printed_mi": 18.5
+    },
+    {
+     "name": "Germantown",
+     "cum_mi": 42.8,
+     "kind": "thru",
+     "page": 301,
+     "printed_mi": 20.3,
+     "note": "'thru outskirts of'"
+    },
+    {
+     "name": "Philadelphia",
+     "cum_mi": 52.4,
+     "kind": "step",
+     "page": 301,
+     "printed_mi": 29.9
+    }
+   ],
+   "reverse_route_printed": "297R",
+   "checks": {
+    "note": "Round trip; 'RETURN TRIP' restarts mileage at 0.0 at Valley Forge Park (22.5): cum_mi = printed + 22.5. Reverse route printed '297R' (non-integer). Bala Sta. 5.7 omitted.",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 297,
+   "origin": "Philadelphia",
+   "destination": "Philadelphia",
+   "total_mi": 52.4,
+   "reverse_route": 297,
+   "surface_text": "A round trip; going via the north bank of the Schuylkill and returning by way of the \"Main Line.\" All macadam. Descriptive outline in Route 297.",
+   "surface_segments": [
+    [
+     0.0,
+     52.4,
+     "All macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 301
+    },
+    {
+     "name": "Germantown",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 301,
+     "note": "'thru outskirts of'; no mileage printed (between 8.3 and 10.3)"
+    },
+    {
+     "name": "Chestnut Hill",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 301,
+     "note": "no mileage printed (between 10.3 and 11.8)"
+    },
+    {
+     "name": "Barren Hill",
+     "cum_mi": 14.4,
+     "kind": "step",
+     "page": 301
+    },
+    {
+     "name": "Norritonville",
+     "cum_mi": 21.8,
+     "kind": "step",
+     "page": 301
+    },
+    {
+     "name": "Jeffersonville",
+     "cum_mi": 24.2,
+     "kind": "step",
+     "page": 301
+    },
+    {
+     "name": "Port Kennedy",
+     "cum_mi": 27.6,
+     "kind": "step",
+     "page": 301
+    },
+    {
+     "name": "Valley Forge Park",
+     "cum_mi": 29.9,
+     "kind": "step",
+     "page": 301
+    },
+    {
+     "name": "Port Kennedy",
+     "cum_mi": 32.2,
+     "kind": "step",
+     "page": 302,
+     "printed_mi": 2.3
+    },
+    {
+     "name": "King of Prussia",
+     "cum_mi": 34.7,
+     "kind": "step",
+     "page": 302,
+     "printed_mi": 4.8
+    },
+    {
+     "name": "The Gulph",
+     "cum_mi": 37.6,
+     "kind": "thru",
+     "page": 302,
+     "printed_mi": 7.7
+    },
+    {
+     "name": "Villanova",
+     "cum_mi": 39.8,
+     "kind": "thru",
+     "page": 302,
+     "printed_mi": 9.9
+    },
+    {
+     "name": "Rosemont",
+     "cum_mi": 40.6,
+     "kind": "thru",
+     "page": 302,
+     "printed_mi": 10.7
+    },
+    {
+     "name": "Bryn Mawr",
+     "cum_mi": 41.2,
+     "kind": "thru",
+     "page": 302,
+     "printed_mi": 11.3
+    },
+    {
+     "name": "Haverford",
+     "cum_mi": 42.2,
+     "kind": "thru",
+     "page": 302,
+     "printed_mi": 12.3
+    },
+    {
+     "name": "Ardmore",
+     "cum_mi": 43.4,
+     "kind": "thru",
+     "page": 302,
+     "printed_mi": 13.5
+    },
+    {
+     "name": "Philadelphia",
+     "cum_mi": 52.4,
+     "kind": "step",
+     "page": 302,
+     "printed_mi": 22.5
+    }
+   ],
+   "variant": "R",
+   "checks": {
+    "note": "Route printed as '297 R'; route=297, variant='R'. Round trip; return mileage restarts at Valley Forge Park (29.9): cum_mi = printed + 29.9. North Philadelphia Sta. 3.0 and Bala Sta. 16.8 (return) omitted.",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  }
+ ]
+}

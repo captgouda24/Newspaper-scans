@@ -1,0 +1,816 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1915_v_3",
+  "year": 1915,
+  "volume": "Official Automobile Blue Book 1915, vol. 3",
+  "pages": [
+   259,
+   260,
+   261,
+   262,
+   263,
+   264,
+   265,
+   266,
+   267,
+   268,
+   269,
+   270,
+   271,
+   272,
+   273,
+   274
+  ],
+  "leaf_offset": 17,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5 (subagent), read from page images"
+ },
+ "routes": [
+  {
+   "route": 270,
+   "continuation": true,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 101.5,
+     "kind": "step",
+     "page": 259
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": false
+   }
+  },
+  {
+   "route": 270,
+   "variant": "A",
+   "origin": "Philadelphia",
+   "destination": "Downingtown, Pa.",
+   "total_mi": 31.5,
+   "reverse_route": 493,
+   "surface_text": "Via West Chester. Following the West Chester Pike most of the way. A more direct connection to West Chester than in Route 273 via Paoli, but not quite so good.",
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 259
+    },
+    {
+     "name": "Newtown Square",
+     "cum_mi": 12.8,
+     "kind": "step",
+     "page": 259
+    },
+    {
+     "name": "Edgemont",
+     "cum_mi": 15.7,
+     "kind": "thru",
+     "page": 259
+    },
+    {
+     "name": "West Chester",
+     "cum_mi": 24.1,
+     "kind": "step",
+     "page": 259
+    },
+    {
+     "name": "Downingtown",
+     "cum_mi": 31.5,
+     "kind": "step",
+     "page": 259
+    }
+   ],
+   "note": "printed as Route 270 A (a lettered route number, not a Note (a) alternate); variant field holds the letter",
+   "surface_segments": [
+    [
+     0.0,
+     31.5,
+     "Via West Chester. Following the West Chester Pike most of the way. A more direct connection to West Chester than in Route 273 via Paoli, but not quite so good."
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 271,
+   "origin": "Philadelphia",
+   "destination": "Gettysburg, Pa.",
+   "total_mi": 118.2,
+   "reverse_route": 491,
+   "surface_text": "Via the Lancaster Pike. Through Lancaster and York. All macadam or stone road, being improved.",
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 259
+    },
+    {
+     "name": "Ardmore",
+     "cum_mi": 9.1,
+     "kind": "step",
+     "page": 260
+    },
+    {
+     "name": "Bryn Mawr",
+     "cum_mi": 11.5,
+     "kind": "step",
+     "page": 260
+    },
+    {
+     "name": "Wayne",
+     "cum_mi": 15.6,
+     "kind": "step",
+     "page": 260
+    },
+    {
+     "name": "Paoli",
+     "cum_mi": 21.1,
+     "kind": "step",
+     "page": 260
+    },
+    {
+     "name": "Malvern",
+     "cum_mi": 22.7,
+     "kind": "step",
+     "page": 260
+    },
+    {
+     "name": "Whitford P. O.",
+     "cum_mi": 30.1,
+     "kind": "thru",
+     "page": 260
+    },
+    {
+     "name": "Downingtown",
+     "cum_mi": 33.2,
+     "kind": "step",
+     "page": 260
+    },
+    {
+     "name": "Coatesville",
+     "cum_mi": 39.3,
+     "kind": "step",
+     "page": 261
+    },
+    {
+     "name": "Sadsburyville",
+     "cum_mi": 42.9,
+     "kind": "thru",
+     "page": 261
+    },
+    {
+     "name": "Paradise",
+     "cum_mi": 55.6,
+     "kind": "thru",
+     "page": 261
+    },
+    {
+     "name": "Lancaster",
+     "cum_mi": 65.3,
+     "kind": "step",
+     "page": 262
+    },
+    {
+     "name": "Montville P. O.",
+     "cum_mi": 72.0,
+     "kind": "thru",
+     "page": 262
+    },
+    {
+     "name": "Columbia",
+     "cum_mi": 75.7,
+     "kind": "step",
+     "page": 262
+    },
+    {
+     "name": "Wrightsville",
+     "cum_mi": 77.8,
+     "kind": "thru",
+     "page": 262
+    },
+    {
+     "name": "Hellam",
+     "cum_mi": 81.9,
+     "kind": "thru",
+     "page": 262
+    },
+    {
+     "name": "York",
+     "cum_mi": 89.2,
+     "kind": "step",
+     "page": 263
+    },
+    {
+     "name": "Abbottstown",
+     "cum_mi": 104.3,
+     "kind": "thru",
+     "page": 263
+    },
+    {
+     "name": "New Oxford",
+     "cum_mi": 108.3,
+     "kind": "step",
+     "page": 264
+    },
+    {
+     "name": "Gettysburg",
+     "cum_mi": 118.2,
+     "kind": "step",
+     "page": 264
+    }
+   ],
+   "surface_segments": [
+    [
+     0.0,
+     118.2,
+     "Via the Lancaster Pike. Through Lancaster and York. All macadam or stone road, being improved."
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 271,
+   "variant": "a",
+   "origin": "Abbottstown",
+   "destination": "Gettysburg",
+   "total_mi": 20.2,
+   "reverse_route": null,
+   "surface_text": "",
+   "places": [
+    {
+     "name": "Abbottstown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 264,
+     "printed_mi": 104.3
+    },
+    {
+     "name": "Hanover",
+     "cum_mi": 6.2,
+     "kind": "thru",
+     "page": 264,
+     "printed_mi": 110.5
+    },
+    {
+     "name": "Bonneauville",
+     "cum_mi": 15.0,
+     "kind": "thru",
+     "page": 264,
+     "printed_mi": 119.3
+    },
+    {
+     "name": "Gettysburg",
+     "cum_mi": 20.2,
+     "kind": "thru",
+     "page": 264,
+     "printed_mi": 124.5
+    }
+   ],
+   "note": "Note (a) variant Abbottstown to Gettysburg via Hanover; printed mileages continue Route 271 figures (Abbottstown 104.3, Gettysburg 124.5); cum_mi rebased to 0.0 at Abbottstown, total_mi computed as 124.5-104.3; no surface summary printed",
+   "surface_segments": [],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true
+   }
+  },
+  {
+   "route": 272,
+   "origin": "Wilmington, Del.",
+   "destination": "Atlantic City, N. J.",
+   "total_mi": 69.3,
+   "reverse_route": 239,
+   "surface_text": "Via Franklinville and Mays Landing. Fine gravel practically all the way.",
+   "places": [
+    {
+     "name": "Wilmington",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 264,
+     "state": "DE"
+    },
+    {
+     "name": "Pennsgrove",
+     "cum_mi": 2.0,
+     "kind": "step",
+     "page": 264,
+     "state": "NJ"
+    },
+    {
+     "name": "Sharptown",
+     "cum_mi": 10.1,
+     "kind": "step",
+     "page": 264
+    },
+    {
+     "name": "Woodstown",
+     "cum_mi": 12.5,
+     "kind": "step",
+     "page": 264
+    },
+    {
+     "name": "Pitts Grove",
+     "cum_mi": 18.3,
+     "kind": "step",
+     "page": 264
+    },
+    {
+     "name": "Monroeville",
+     "cum_mi": 22.3,
+     "kind": "step",
+     "page": 265
+    },
+    {
+     "name": "Franklinville",
+     "cum_mi": 26.6,
+     "kind": "step",
+     "page": 265
+    },
+    {
+     "name": "Malaga",
+     "cum_mi": 30.0,
+     "kind": "step",
+     "page": 265
+    },
+    {
+     "name": "Mays Landing",
+     "cum_mi": 49.8,
+     "kind": "step",
+     "page": 265
+    },
+    {
+     "name": "Pleasantville",
+     "cum_mi": 62.5,
+     "kind": "step",
+     "page": 265
+    },
+    {
+     "name": "Atlantic City",
+     "cum_mi": 69.3,
+     "kind": "step",
+     "page": 265
+    }
+   ],
+   "surface_segments": [
+    [
+     0.0,
+     69.3,
+     "Via Franklinville and Mays Landing. Fine gravel practically all the way."
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 273,
+   "origin": "Philadelphia",
+   "destination": "Kennett Square, Pa.",
+   "total_mi": 42.2,
+   "reverse_route": null,
+   "surface_text": "Via Paoli and West Chester. Better, though slightly longer, connection to West Chester than Route 270A.",
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 266
+    },
+    {
+     "name": "Paoli",
+     "cum_mi": 21.1,
+     "kind": "step",
+     "page": 266,
+     "via_other_route": true
+    },
+    {
+     "name": "West Chester",
+     "cum_mi": 29.9,
+     "kind": "step",
+     "page": 266
+    },
+    {
+     "name": "Darlington's Corners",
+     "cum_mi": 33.1,
+     "kind": "step",
+     "page": 266
+    },
+    {
+     "name": "Pocopson",
+     "cum_mi": 35.8,
+     "kind": "step",
+     "page": 266
+    },
+    {
+     "name": "Parkersville",
+     "cum_mi": 37.4,
+     "kind": "thru",
+     "page": 266
+    },
+    {
+     "name": "Kennett Square",
+     "cum_mi": 42.2,
+     "kind": "step",
+     "page": 266
+    }
+   ],
+   "note": "reverse route printed as No. 273R (lettered; integer field left null)",
+   "surface_segments": [
+    [
+     0.0,
+     42.2,
+     "Via Paoli and West Chester. Better, though slightly longer, connection to West Chester than Route 270A."
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 273,
+   "variant": "R",
+   "origin": "Kennett Square",
+   "destination": "Philadelphia, Pa.",
+   "total_mi": 42.2,
+   "reverse_route": 273,
+   "surface_text": "Via West Chester and Paoli. A better, though slighly longer, connection from West Chester into Philadelphia than Route 493.",
+   "places": [
+    {
+     "name": "Kennett Square",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 266
+    },
+    {
+     "name": "Parkersville",
+     "cum_mi": 4.8,
+     "kind": "thru",
+     "page": 266
+    },
+    {
+     "name": "Pocopson",
+     "cum_mi": 6.4,
+     "kind": "step",
+     "page": 266
+    },
+    {
+     "name": "Darlington's Corners",
+     "cum_mi": 9.1,
+     "kind": "step",
+     "page": 266
+    },
+    {
+     "name": "West Chester",
+     "cum_mi": 12.3,
+     "kind": "step",
+     "page": 266
+    },
+    {
+     "name": "Paoli",
+     "cum_mi": 21.1,
+     "kind": "step",
+     "page": 267
+    },
+    {
+     "name": "Philadelphia",
+     "cum_mi": 42.2,
+     "kind": "step",
+     "page": 267,
+     "via_other_route": true,
+     "note": "follow Route 491 (reset odometer at 97.1); total printed as 42.2"
+    }
+   ],
+   "note": "printed as Route 273 R (lettered route number, reverse of 273); variant field holds the letter",
+   "surface_segments": [
+    [
+     0.0,
+     42.2,
+     "Via West Chester and Paoli. A better, though slighly longer, connection from West Chester into Philadelphia than Route 493."
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 274,
+   "origin": "Philadelphia, Pa.",
+   "destination": "Baltimore, Md.",
+   "total_mi": 101.8,
+   "reverse_route": 646,
+   "surface_text": "New and improved short route. Via Chester, Wilmington, Newark, Elkton, Havre de Grace and Bel Air. Macadam and stone road to Wilmington, balance all fine new macadam . With option, Newark to Bel Air via Rising Sun and Conowingo in Note (a).",
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 268
+    },
+    {
+     "name": "Darby",
+     "cum_mi": 6.5,
+     "kind": "step",
+     "page": 269
+    },
+    {
+     "name": "Sharon Hill",
+     "cum_mi": 7.1,
+     "kind": "thru",
+     "page": 269
+    },
+    {
+     "name": "Chester",
+     "cum_mi": 13.9,
+     "kind": "step",
+     "page": 269,
+     "state": "PA"
+    },
+    {
+     "name": "Wilmington",
+     "cum_mi": 26.5,
+     "kind": "step",
+     "page": 270,
+     "state": "DE"
+    },
+    {
+     "name": "Newark",
+     "cum_mi": 40.4,
+     "kind": "step",
+     "page": 271,
+     "state": "DE"
+    },
+    {
+     "name": "Elkton",
+     "cum_mi": 47.1,
+     "kind": "step",
+     "page": 271,
+     "state": "MD"
+    },
+    {
+     "name": "North East",
+     "cum_mi": 53.3,
+     "kind": "step",
+     "page": 271
+    },
+    {
+     "name": "Charlestown",
+     "cum_mi": 56.3,
+     "kind": "step",
+     "page": 271
+    },
+    {
+     "name": "Principio Furnace",
+     "cum_mi": 59.7,
+     "kind": "thru",
+     "page": 272
+    },
+    {
+     "name": "Perryville",
+     "cum_mi": 62.6,
+     "kind": "step",
+     "page": 272
+    },
+    {
+     "name": "Havre de Grace",
+     "cum_mi": 63.4,
+     "kind": "step",
+     "page": 272
+    },
+    {
+     "name": "Earlton",
+     "cum_mi": 67.1,
+     "kind": "step",
+     "page": 272
+    },
+    {
+     "name": "Bel Air",
+     "cum_mi": 78.8,
+     "kind": "step",
+     "page": 272
+    },
+    {
+     "name": "Kingsville",
+     "cum_mi": 86.2,
+     "kind": "step",
+     "page": 272
+    },
+    {
+     "name": "Baltimore",
+     "cum_mi": 101.8,
+     "kind": "step",
+     "page": 273
+    }
+   ],
+   "surface_segments": [
+    [
+     0.0,
+     26.5,
+     "Macadam and stone road"
+    ],
+    [
+     26.5,
+     101.8,
+     "all fine new macadam"
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 274,
+   "variant": "a",
+   "origin": "Newark",
+   "destination": "Bel Air",
+   "total_mi": 41.6,
+   "reverse_route": null,
+   "surface_text": "",
+   "places": [
+    {
+     "name": "Newark",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 273,
+     "printed_mi": 40.4
+    },
+    {
+     "name": "Fair Hill",
+     "cum_mi": 6.4,
+     "kind": "thru",
+     "page": 273,
+     "printed_mi": 46.8
+    },
+    {
+     "name": "Calvert",
+     "cum_mi": 12.6,
+     "kind": "thru",
+     "page": 273,
+     "printed_mi": 53.0
+    },
+    {
+     "name": "Rising Sun",
+     "cum_mi": 17.0,
+     "kind": "thru",
+     "page": 273,
+     "printed_mi": 57.4
+    },
+    {
+     "name": "Conowingo",
+     "cum_mi": 25.1,
+     "kind": "thru",
+     "page": 273,
+     "printed_mi": 65.5
+    },
+    {
+     "name": "Berkeley P. O.",
+     "cum_mi": 27.4,
+     "kind": "thru",
+     "page": 273,
+     "printed_mi": 67.8
+    },
+    {
+     "name": "Bel Air",
+     "cum_mi": 41.6,
+     "kind": "thru",
+     "page": 273,
+     "printed_mi": 82.0
+    }
+   ],
+   "note": "Note (a) variant Newark to Bel Air via Rising Sun and Conowingo; printed mileages continue Route 274 figures (Newark 40.4, Bel Air 82.0, then reset odometer to 78.9 and follow regular route); cum_mi rebased to 0.0 at Newark, total_mi computed as 82.0-40.4; no surface summary printed",
+   "surface_segments": [],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true
+   }
+  },
+  {
+   "route": 275,
+   "origin": "Coatesville, Pa.",
+   "destination": "Bel Air, Md.",
+   "total_mi": 54.3,
+   "reverse_route": 647,
+   "surface_text": "A connecting route for motorists from the East and North wishing to avoid Philadelphia. Fair-to-good dirt; some macadam.",
+   "places": [
+    {
+     "name": "Coatesville",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 273
+    },
+    {
+     "name": "Parkesburg",
+     "cum_mi": 5.9,
+     "kind": "step",
+     "page": 273
+    },
+    {
+     "name": "Atglen",
+     "cum_mi": 9.4,
+     "kind": "step",
+     "page": 274
+    },
+    {
+     "name": "Christiana",
+     "cum_mi": 10.6,
+     "kind": "step",
+     "page": 274
+    },
+    {
+     "name": "Smyrna",
+     "cum_mi": 13.2,
+     "kind": "thru",
+     "page": 274
+    },
+    {
+     "name": "Green Tree",
+     "cum_mi": 16.2,
+     "kind": "step",
+     "page": 274
+    },
+    {
+     "name": "Quarryville",
+     "cum_mi": 21.7,
+     "kind": "step",
+     "page": 274
+    },
+    {
+     "name": "Mechanic Grove",
+     "cum_mi": 25.3,
+     "kind": "step",
+     "page": 274
+    },
+    {
+     "name": "Wakefield P. O.",
+     "cum_mi": 31.6,
+     "kind": "thru",
+     "page": 274
+    },
+    {
+     "name": "Pleasant Grove",
+     "cum_mi": 34.7,
+     "kind": "step",
+     "page": 274,
+     "state": "PA"
+    },
+    {
+     "name": "Pilot",
+     "cum_mi": 36.7,
+     "kind": "thru",
+     "page": 274,
+     "state": "MD"
+    },
+    {
+     "name": "Conowingo",
+     "cum_mi": 38.4,
+     "kind": "step",
+     "page": 274
+    },
+    {
+     "name": "Berkeley",
+     "cum_mi": 40.6,
+     "kind": "thru",
+     "page": 274
+    },
+    {
+     "name": "Bel Air",
+     "cum_mi": 54.3,
+     "kind": "step",
+     "page": 274
+    }
+   ],
+   "surface_segments": [
+    [
+     0.0,
+     54.3,
+     "A connecting route for motorists from the East and North wishing to avoid Philadelphia. Fair-to-good dirt; some macadam."
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  }
+ ]
+}

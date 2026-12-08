@@ -1,0 +1,501 @@
+{
+ "tile_id": "rm1912e_r3c1",
+ "map_id": "rm1912_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Biglerville",
+  "Table Rock",
+  "Goldenville",
+  "Mummasburg",
+  "Seven Stars",
+  "Gettysburg",
+  "Round Top",
+  "Granite or Granitehill P.O.",
+  "Guldens",
+  "New Oxford",
+  "Berlin Jc.",
+  "Abbottstown",
+  "East Berlin",
+  "Hampton",
+  "Newchester",
+  "Hunterstown",
+  "Plainview",
+  "Irishtown",
+  "Bittinger",
+  "Edgegrove",
+  "Cedarridge",
+  "Centennial",
+  "McSherrystown",
+  "McSherry",
+  "Sells Sta.",
+  "Leferre",
+  "Littlestown",
+  "Kingsdale",
+  "Raubenstine",
+  "Redland",
+  "Greenmount",
+  "Barlow",
+  "Fairplay",
+  "Bruceville",
+  "Westminster",
+  "Hanover",
+  "Gitts Run",
+  "Jacobs Mills",
+  "Iron Ridge",
+  "Menges Mills",
+  "Spring Grove",
+  "Martin",
+  "Bair",
+  "Graybill",
+  "Thomasville",
+  "Nashville",
+  "Menges",
+  "Porters or Porters Sideling",
+  "Smiths Sta.",
+  "Valley Jc.",
+  "Codorus",
+  "Cold Spring",
+  "Strickhousers",
+  "Hanover Jc.",
+  "Brillhart",
+  "Glatfelters",
+  "Smyser or Seven Valleys",
+  "Larue",
+  "Glen Rock",
+  "Seitz",
+  "Shrewsbury or Railroad P.O.",
+  "New Freedom",
+  "Sinsheim",
+  "Pentland",
+  "Brodbecks",
+  "Glenville",
+  "Summit or Hokes P.O.",
+  "Fiscal",
+  "Intersection",
+  "Black Rock",
+  "Hoffman",
+  "Ebbvale",
+  "Heller",
+  "Naces",
+  "Marburg",
+  "Bandanna",
+  "Hobart",
+  "Wiota",
+  "Okete",
+  "Neiman",
+  "Bonnair",
+  "Stiltz",
+  "Jacobus",
+  "York New Salem"
+ ],
+ "edges": [
+  {
+   "a": "Biglerville",
+   "b": "Table Rock",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high"
+  },
+  {
+   "a": "Table Rock",
+   "b": "Goldenville",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low",
+   "note": "two adjacent circles; label-to-circle assignment uncertain"
+  },
+  {
+   "a": "Goldenville",
+   "b": "Gettysburg",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Gettysburg",
+   "b": "Round Top",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high"
+  },
+  {
+   "a": "Seven Stars",
+   "b": "Gettysburg",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "high"
+  },
+  {
+   "a": "Gettysburg",
+   "b": "Granite or Granitehill P.O.",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "high"
+  },
+  {
+   "a": "Granite or Granitehill P.O.",
+   "b": "Guldens",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "high"
+  },
+  {
+   "a": "Guldens",
+   "b": "New Oxford",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "high"
+  },
+  {
+   "a": "New Oxford",
+   "b": "Berlin Jc.",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "high"
+  },
+  {
+   "a": "Berlin Jc.",
+   "b": "Hanover",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "low",
+   "note": "line path near Edgegrove crossing unclear"
+  },
+  {
+   "a": "Berlin Jc.",
+   "b": "East Berlin",
+   "mode": "steam",
+   "rr_number": 47,
+   "confidence": "low",
+   "note": "E.B. branch passes Abbottstown, no station circle visible"
+  },
+  {
+   "a": "Kingsdale",
+   "b": "Bruceville",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "CEN. line south into Maryland"
+  },
+  {
+   "a": "Kingsdale",
+   "b": "Littlestown",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Littlestown",
+   "b": "Leferre",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Leferre",
+   "b": "Sells Sta.",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Sells Sta.",
+   "b": "McSherry",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McSherry",
+   "b": "Hanover",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Hanover",
+   "b": "Gitts Run",
+   "mode": "steam",
+   "rr_number": 123,
+   "confidence": "high"
+  },
+  {
+   "a": "Gitts Run",
+   "b": "Jacobs Mills",
+   "mode": "steam",
+   "rr_number": 123,
+   "confidence": "high"
+  },
+  {
+   "a": "Jacobs Mills",
+   "b": "Iron Ridge",
+   "mode": "steam",
+   "rr_number": 123,
+   "confidence": "high"
+  },
+  {
+   "a": "Iron Ridge",
+   "b": "Menges Mills",
+   "mode": "steam",
+   "rr_number": 123,
+   "confidence": "high"
+  },
+  {
+   "a": "Menges Mills",
+   "b": "Spring Grove",
+   "mode": "steam",
+   "rr_number": 123,
+   "confidence": "high"
+  },
+  {
+   "a": "Spring Grove",
+   "b": "Martin",
+   "mode": "steam",
+   "rr_number": 123,
+   "confidence": "high"
+  },
+  {
+   "a": "Martin",
+   "b": "Bair",
+   "mode": "steam",
+   "rr_number": 123,
+   "confidence": "high"
+  },
+  {
+   "a": "Bair",
+   "b": "Graybill",
+   "mode": "steam",
+   "rr_number": 123,
+   "confidence": "low"
+  },
+  {
+   "a": "Thomasville",
+   "b": "Nashville",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "high"
+  },
+  {
+   "a": "Nashville",
+   "b": "Spring Grove",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "low"
+  },
+  {
+   "a": "Spring Grove",
+   "b": "Menges",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "low"
+  },
+  {
+   "a": "Menges",
+   "b": "Porters or Porters Sideling",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "low",
+   "note": "circle at junction assumed to be Porters"
+  },
+  {
+   "a": "Hanover",
+   "b": "Smiths Sta.",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "high"
+  },
+  {
+   "a": "Smiths Sta.",
+   "b": "Porters or Porters Sideling",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "low"
+  },
+  {
+   "a": "Porters or Porters Sideling",
+   "b": "Valley Jc.",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "low"
+  },
+  {
+   "a": "Valley Jc.",
+   "b": "Codorus",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "high"
+  },
+  {
+   "a": "Codorus",
+   "b": "Cold Spring",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "high"
+  },
+  {
+   "a": "Cold Spring",
+   "b": "Strickhousers",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "high"
+  },
+  {
+   "a": "Strickhousers",
+   "b": "Hanover Jc.",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "high"
+  },
+  {
+   "a": "Valley Jc.",
+   "b": "Sinsheim",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "high"
+  },
+  {
+   "a": "Sinsheim",
+   "b": "Pentland",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "high"
+  },
+  {
+   "a": "Pentland",
+   "b": "Brodbecks",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "high"
+  },
+  {
+   "a": "Brodbecks",
+   "b": "Glenville",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "high"
+  },
+  {
+   "a": "Glenville",
+   "b": "Summit or Hokes P.O.",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "high"
+  },
+  {
+   "a": "Summit or Hokes P.O.",
+   "b": "Intersection",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "high"
+  },
+  {
+   "a": "Intersection",
+   "b": "Black Rock",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "high"
+  },
+  {
+   "a": "Black Rock",
+   "b": "Ebbvale",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "high"
+  },
+  {
+   "a": "Intersection",
+   "b": "Hoffman",
+   "mode": "steam",
+   "rr_number": 194,
+   "confidence": "low",
+   "note": "Hoffman circle just south of state line"
+  },
+  {
+   "a": "Brillhart",
+   "b": "Glatfelters",
+   "mode": "steam",
+   "rr_number": 123,
+   "confidence": "high"
+  },
+  {
+   "a": "Glatfelters",
+   "b": "Smyser or Seven Valleys",
+   "mode": "steam",
+   "rr_number": 123,
+   "confidence": "high"
+  },
+  {
+   "a": "Smyser or Seven Valleys",
+   "b": "Hanover Jc.",
+   "mode": "steam",
+   "rr_number": 123,
+   "confidence": "low"
+  },
+  {
+   "a": "Hanover Jc.",
+   "b": "Larue",
+   "mode": "steam",
+   "rr_number": 123,
+   "confidence": "low"
+  },
+  {
+   "a": "Larue",
+   "b": "Glen Rock",
+   "mode": "steam",
+   "rr_number": 123,
+   "confidence": "high"
+  },
+  {
+   "a": "Glen Rock",
+   "b": "Seitz",
+   "mode": "steam",
+   "rr_number": 123,
+   "confidence": "high"
+  },
+  {
+   "a": "Seitz",
+   "b": "Shrewsbury or Railroad P.O.",
+   "mode": "steam",
+   "rr_number": 123,
+   "confidence": "low"
+  },
+  {
+   "a": "Shrewsbury or Railroad P.O.",
+   "b": "New Freedom",
+   "mode": "steam",
+   "rr_number": 123,
+   "confidence": "low"
+  },
+  {
+   "a": "Littlestown",
+   "b": "McSherrystown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line begins just NE of Littlestown"
+  },
+  {
+   "a": "McSherrystown",
+   "b": "Hanover",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hanover",
+   "b": "Spring Grove",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "red stops (dots) unlabeled"
+  },
+  {
+   "a": "Gettysburg",
+   "b": "Round Top",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red loop south of Gettysburg ends before Round Top"
+  }
+ ]
+}

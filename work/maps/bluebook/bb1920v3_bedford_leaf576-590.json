@@ -1,0 +1,1045 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1920_vol_3",
+  "year": 1920,
+  "volume": "Official Automobile Blue Book 1920, vol. 3",
+  "pages": [
+   529,
+   530,
+   531,
+   532,
+   533,
+   534,
+   535,
+   536,
+   537,
+   538,
+   539,
+   540,
+   541,
+   542,
+   543
+  ],
+  "leaf_offset": 47,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5"
+ },
+ "routes": [
+  {
+   "route": 509,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "continuation": true,
+   "places": [
+    {
+     "name": "Carlisle Springs",
+     "cum_mi": 33.9,
+     "kind": "step",
+     "page": 529
+    },
+    {
+     "name": "Shermans Dale",
+     "cum_mi": 39.6,
+     "kind": "step",
+     "page": 529
+    },
+    {
+     "name": "New Bloomfield",
+     "cum_mi": 48.9,
+     "kind": "step",
+     "page": 529
+    },
+    {
+     "name": "Newport",
+     "cum_mi": 54.8,
+     "kind": "step",
+     "page": 529
+    },
+    {
+     "name": "Millerstown",
+     "cum_mi": 60.3,
+     "kind": "step",
+     "page": 529
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": null,
+    "segments_tile_total": null,
+    "notes": "Continuation of Route 509 (Gettysburg Section; header in previous pages). Route ends at Millerstown 60.3 on p529; header total not on these pages."
+   }
+  },
+  {
+   "route": 511,
+   "origin": "Bedford",
+   "destination": "Gettysburg",
+   "total_mi": 79.9,
+   "reverse_route": 507,
+   "surface_text": "Via Everett, McConnellsburg and Chambersburg. First 25.4 miles macadam; then 2 miles concrete to Harrisonville; balance macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     25.4,
+     "macadam"
+    ],
+    [
+     25.4,
+     27.4,
+     "concrete"
+    ],
+    [
+     27.4,
+     79.9,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bedford",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 531
+    },
+    {
+     "name": "Cliffs",
+     "cum_mi": 1.3,
+     "kind": "step",
+     "page": 531
+    },
+    {
+     "name": "Everett",
+     "cum_mi": 7.9,
+     "kind": "step",
+     "page": 532
+    },
+    {
+     "name": "Breezewood",
+     "cum_mi": 16.2,
+     "kind": "thru",
+     "page": 532
+    },
+    {
+     "name": "Saluvia",
+     "cum_mi": 25.4,
+     "kind": "thru",
+     "page": 532,
+     "note": "printed 'Saluvia P. O.'"
+    },
+    {
+     "name": "Harrisonville",
+     "cum_mi": 27.5,
+     "kind": "thru",
+     "page": 532
+    },
+    {
+     "name": "McConnellsburg",
+     "cum_mi": 33.9,
+     "kind": "step",
+     "page": 532
+    },
+    {
+     "name": "Ft. Loudon",
+     "cum_mi": 41.9,
+     "kind": "step",
+     "page": 532
+    },
+    {
+     "name": "St. Thomas",
+     "cum_mi": 48.0,
+     "kind": "step",
+     "page": 532
+    },
+    {
+     "name": "Chambersburg",
+     "cum_mi": 55.4,
+     "kind": "step",
+     "page": 532
+    },
+    {
+     "name": "Fayetteville",
+     "cum_mi": 61.5,
+     "kind": "step",
+     "page": 533
+    },
+    {
+     "name": "Caledonia",
+     "cum_mi": 63.2,
+     "kind": "thru",
+     "page": 533
+    },
+    {
+     "name": "Cashtown",
+     "cum_mi": 72.2,
+     "kind": "thru",
+     "page": 533
+    },
+    {
+     "name": "McKnightstown",
+     "cum_mi": 74.1,
+     "kind": "thru",
+     "page": 533
+    },
+    {
+     "name": "Seven Stars",
+     "cum_mi": 75.9,
+     "kind": "thru",
+     "page": 533
+    },
+    {
+     "name": "Gettysburg",
+     "cum_mi": 79.9,
+     "kind": "step",
+     "page": 533
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Mt. Dalls Sta. 6.7 omitted. Concrete ends 27.4 vs Harrisonville 27.5 as printed."
+   }
+  },
+  {
+   "route": 512,
+   "origin": "Bedford",
+   "destination": "Baltimore",
+   "total_mi": 128.4,
+   "reverse_route": 772,
+   "surface_text": "Via Everett, McConnellsburg, Mercersburg, Greencastle, Waynesboro, Blue Ridge Summit, Emmitsburg and Westminster. First 25.4 miles macadam; 2 miles concrete to Harrisonville; then 13.5 miles gravel; 25.2 miles stone road to Rouzerville; 13.0 miles gravel and some stone road over mountains to Emmitsburg; 8.0 miles concrete; 2.3 miles macadam; 9.8 miles concrete to Westminster; balance macadam and concrete. Summary: 20.4 miles concrete; 48.0 miles macadam; 26.0 miles stone; 25.0 miles gravel (some stony).",
+   "surface_segments": [
+    [
+     0.0,
+     25.4,
+     "macadam"
+    ],
+    [
+     25.4,
+     27.4,
+     "concrete"
+    ],
+    [
+     27.4,
+     40.9,
+     "gravel"
+    ],
+    [
+     40.9,
+     66.1,
+     "stone road"
+    ],
+    [
+     66.1,
+     79.1,
+     "gravel and some stone road"
+    ],
+    [
+     79.1,
+     87.1,
+     "concrete"
+    ],
+    [
+     87.1,
+     89.4,
+     "macadam"
+    ],
+    [
+     89.4,
+     99.2,
+     "concrete"
+    ],
+    [
+     99.2,
+     128.4,
+     "macadam and concrete"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bedford",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 533,
+     "state": "PA"
+    },
+    {
+     "name": "Cliffs",
+     "cum_mi": 1.3,
+     "kind": "step",
+     "page": 533
+    },
+    {
+     "name": "Everett",
+     "cum_mi": 7.9,
+     "kind": "step",
+     "page": 534
+    },
+    {
+     "name": "Breezewood",
+     "cum_mi": 16.2,
+     "kind": "thru",
+     "page": 534
+    },
+    {
+     "name": "Saluvia",
+     "cum_mi": 25.4,
+     "kind": "thru",
+     "page": 534,
+     "note": "printed 'Saluvia P. O.'"
+    },
+    {
+     "name": "Harrisonville",
+     "cum_mi": 27.5,
+     "kind": "thru",
+     "page": 534
+    },
+    {
+     "name": "McConnellsburg",
+     "cum_mi": 33.9,
+     "kind": "step",
+     "page": 534
+    },
+    {
+     "name": "Foltz",
+     "cum_mi": 41.0,
+     "kind": "step",
+     "page": 534
+    },
+    {
+     "name": "Mercersburg",
+     "cum_mi": 44.4,
+     "kind": "step",
+     "page": 534
+    },
+    {
+     "name": "Upton",
+     "cum_mi": 50.2,
+     "kind": "thru",
+     "page": 534
+    },
+    {
+     "name": "Greencastle",
+     "cum_mi": 54.7,
+     "kind": "step",
+     "page": 534
+    },
+    {
+     "name": "Shady Grove",
+     "cum_mi": 57.8,
+     "kind": "thru",
+     "page": 534
+    },
+    {
+     "name": "Waynecastle",
+     "cum_mi": 58.9,
+     "kind": "thru",
+     "page": 534
+    },
+    {
+     "name": "Zullinger",
+     "cum_mi": 60.0,
+     "kind": "thru",
+     "page": 534
+    },
+    {
+     "name": "Waynesboro",
+     "cum_mi": 63.0,
+     "kind": "step",
+     "page": 534
+    },
+    {
+     "name": "Rouzerville",
+     "cum_mi": 66.2,
+     "kind": "step",
+     "page": 534
+    },
+    {
+     "name": "Blue Ridge Summit",
+     "cum_mi": 69.3,
+     "kind": "step",
+     "page": 534
+    },
+    {
+     "name": "Charmian",
+     "cum_mi": 69.9,
+     "kind": "thru",
+     "page": 534,
+     "note": "printed 'Charmian P. O.'"
+    },
+    {
+     "name": "Fountain Dale",
+     "cum_mi": 72.1,
+     "kind": "thru",
+     "page": 534,
+     "state": "PA"
+    },
+    {
+     "name": "Emmitsburg",
+     "cum_mi": 78.9,
+     "kind": "step",
+     "page": 535,
+     "state": "MD"
+    },
+    {
+     "name": "Taneytown",
+     "cum_mi": 87.5,
+     "kind": "step",
+     "page": 535
+    },
+    {
+     "name": "Tyrone",
+     "cum_mi": 92.8,
+     "kind": "step",
+     "page": 535
+    },
+    {
+     "name": "Frizzleburg",
+     "cum_mi": 94.6,
+     "kind": "step",
+     "page": 535
+    },
+    {
+     "name": "Westminster",
+     "cum_mi": 99.3,
+     "kind": "step",
+     "page": 535
+    },
+    {
+     "name": "Baltimore",
+     "cum_mi": 128.4,
+     "kind": "step",
+     "page": 535,
+     "state": "MD",
+     "via_other_route": true
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Mt. Dallas Sta. omitted. Westminster to Baltimore follows Route 495 (mileage 23.5-52.6). Surface break points computed from summary (Emmitsburg 79.1 vs step 78.9; Westminster 99.2 vs 99.3)."
+   }
+  },
+  {
+   "route": 513,
+   "origin": "Bedford",
+   "destination": "Cumberland",
+   "total_mi": 31.3,
+   "reverse_route": 737,
+   "surface_text": "Via Bedford Springs and Centerville. First two miles and last six miles macadam, brick and concrete; balance graded dirt and gravel.",
+   "surface_segments": [
+    [
+     0.0,
+     2.0,
+     "macadam, brick and concrete"
+    ],
+    [
+     2.0,
+     25.3,
+     "graded dirt and gravel"
+    ],
+    [
+     25.3,
+     31.3,
+     "macadam, brick and concrete"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bedford",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 535,
+     "state": "PA"
+    },
+    {
+     "name": "Bedford Springs",
+     "cum_mi": 1.9,
+     "kind": "step",
+     "page": 535
+    },
+    {
+     "name": "Centerville",
+     "cum_mi": 16.6,
+     "kind": "step",
+     "page": 535,
+     "state": "PA"
+    },
+    {
+     "name": "Cumberland",
+     "cum_mi": 31.3,
+     "kind": "step",
+     "page": 535,
+     "state": "MD"
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": ""
+   }
+  },
+  {
+   "route": 514,
+   "origin": "Bedford",
+   "destination": "Somerset",
+   "total_mi": 39.6,
+   "reverse_route": 734,
+   "surface_text": "Via Buckstown and Friedens. Macadam and gravelly dirt roads.",
+   "surface_segments": [
+    [
+     0.0,
+     39.6,
+     "Macadam and gravelly dirt roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bedford",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 536
+    },
+    {
+     "name": "Stoyestown",
+     "cum_mi": 28.8,
+     "kind": "step",
+     "page": 536,
+     "via_other_route": true,
+     "note": "'See Route 515 for directions to' end of road at edge of Stoyestown"
+    },
+    {
+     "name": "Friedens",
+     "cum_mi": 33.8,
+     "kind": "step",
+     "page": 536
+    },
+    {
+     "name": "Somerset",
+     "cum_mi": 39.6,
+     "kind": "step",
+     "page": 536
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Bedford to Stoyestown via Route 515 directions (intermediate places not printed in this route)."
+   }
+  },
+  {
+   "route": 515,
+   "origin": "Bedford",
+   "destination": "Pittsburgh",
+   "total_mi": 98.0,
+   "reverse_route": 672,
+   "surface_text": "Via Ligonier and Greensburg. Brick and macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     98.0,
+     "Brick and macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bedford",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 536
+    },
+    {
+     "name": "Wolfsburg",
+     "cum_mi": 2.8,
+     "kind": "thru",
+     "page": 536
+    },
+    {
+     "name": "Schellburg",
+     "cum_mi": 9.5,
+     "kind": "step",
+     "page": 536
+    },
+    {
+     "name": "Buckstown",
+     "cum_mi": 22.9,
+     "kind": "thru",
+     "page": 536
+    },
+    {
+     "name": "Kantner",
+     "cum_mi": 28.0,
+     "kind": "thru",
+     "page": 536
+    },
+    {
+     "name": "Stoyestown",
+     "cum_mi": 29.0,
+     "kind": "step",
+     "page": 536
+    },
+    {
+     "name": "Jenners",
+     "cum_mi": 35.7,
+     "kind": "thru",
+     "page": 536
+    },
+    {
+     "name": "Jennerstown",
+     "cum_mi": 36.9,
+     "kind": "step",
+     "page": 536
+    },
+    {
+     "name": "Laughlintown",
+     "cum_mi": 45.2,
+     "kind": "thru",
+     "page": 537
+    },
+    {
+     "name": "Ligonier",
+     "cum_mi": 48.3,
+     "kind": "step",
+     "page": 537
+    },
+    {
+     "name": "Longbridge",
+     "cum_mi": 52.3,
+     "kind": "thru",
+     "page": 537
+    },
+    {
+     "name": "Youngstown",
+     "cum_mi": 57.0,
+     "kind": "step",
+     "page": 537
+    },
+    {
+     "name": "Greensburg",
+     "cum_mi": 67.2,
+     "kind": "step",
+     "page": 537
+    },
+    {
+     "name": "Grapeville",
+     "cum_mi": 71.4,
+     "kind": "step",
+     "page": 537
+    },
+    {
+     "name": "Adamsburg",
+     "cum_mi": 73.4,
+     "kind": "step",
+     "page": 537
+    },
+    {
+     "name": "Irwin",
+     "cum_mi": 76.8,
+     "kind": "step",
+     "page": 537
+    },
+    {
+     "name": "Jacksonville",
+     "cum_mi": 77.5,
+     "kind": "step",
+     "page": 537
+    },
+    {
+     "name": "E. McKeesport",
+     "cum_mi": 83.9,
+     "kind": "step",
+     "page": 537
+    },
+    {
+     "name": "Wilkinsburg",
+     "cum_mi": 91.0,
+     "kind": "step",
+     "page": 537
+    },
+    {
+     "name": "E. Liberty",
+     "cum_mi": 93.4,
+     "kind": "step",
+     "page": 538
+    },
+    {
+     "name": "Pittsburgh",
+     "cum_mi": 98.0,
+     "kind": "step",
+     "page": 538
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Turtle Creek Sta. 86.0 omitted (station)."
+   }
+  },
+  {
+   "route": 516,
+   "origin": "Bedford",
+   "destination": "Greensburg",
+   "total_mi": 84.5,
+   "reverse_route": 676,
+   "surface_text": "Via Fishertown, Windber, Dale, Johnstown, Armagh and Blairsville. Macadam, graded dirt, gravel and shale roads.",
+   "surface_segments": [
+    [
+     0.0,
+     84.5,
+     "Macadam, graded dirt, gravel and shale roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bedford",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 538
+    },
+    {
+     "name": "Fishertown",
+     "cum_mi": 9.9,
+     "kind": "step",
+     "page": 538
+    },
+    {
+     "name": "Pleasantville",
+     "cum_mi": 15.3,
+     "kind": "step",
+     "page": 538
+    },
+    {
+     "name": "Felix",
+     "cum_mi": 21.8,
+     "kind": "thru",
+     "page": 538
+    },
+    {
+     "name": "Rummell",
+     "cum_mi": 28.8,
+     "kind": "thru",
+     "page": 539
+    },
+    {
+     "name": "Windber",
+     "cum_mi": 30.6,
+     "kind": "step",
+     "page": 539
+    },
+    {
+     "name": "Scalp Level",
+     "cum_mi": 31.6,
+     "kind": "step",
+     "page": 539
+    },
+    {
+     "name": "Geistown",
+     "cum_mi": 35.5,
+     "kind": "step",
+     "page": 539
+    },
+    {
+     "name": "Dale",
+     "cum_mi": 38.0,
+     "kind": "step",
+     "page": 539
+    },
+    {
+     "name": "Johnstown",
+     "cum_mi": 39.2,
+     "kind": "step",
+     "page": 539
+    },
+    {
+     "name": "Seward",
+     "cum_mi": 49.0,
+     "kind": "step",
+     "page": 540
+    },
+    {
+     "name": "Armagh",
+     "cum_mi": 51.8,
+     "kind": "step",
+     "page": 540
+    },
+    {
+     "name": "Clyde",
+     "cum_mi": 54.3,
+     "kind": "thru",
+     "page": 540
+    },
+    {
+     "name": "Blairsville",
+     "cum_mi": 65.3,
+     "kind": "step",
+     "page": 540
+    },
+    {
+     "name": "New Alexandria",
+     "cum_mi": 74.9,
+     "kind": "step",
+     "page": 540
+    },
+    {
+     "name": "Crabtree",
+     "cum_mi": 78.3,
+     "kind": "step",
+     "page": 540
+    },
+    {
+     "name": "Greensburg",
+     "cum_mi": 84.5,
+     "kind": "step",
+     "page": 540
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": ""
+   }
+  },
+  {
+   "route": 517,
+   "origin": "Johnstown",
+   "destination": "Carrolltown",
+   "total_mi": 27.7,
+   "reverse_route": 525,
+   "surface_text": "Via Conemaugh, Vinco, Mundys Corners and Ebensburg. First 5 miles brick, followed by 6 miles of Sproul road to Mundys Corners; macadam to Ebensburg; balance gravel; winding, with some long grades.",
+   "surface_segments": [
+    [
+     0.0,
+     5.0,
+     "brick"
+    ],
+    [
+     5.0,
+     11.0,
+     "Sproul road"
+    ],
+    [
+     11.0,
+     17.9,
+     "macadam"
+    ],
+    [
+     17.9,
+     27.7,
+     "gravel"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Johnstown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 540
+    },
+    {
+     "name": "Conemaugh",
+     "cum_mi": 2.7,
+     "kind": "step",
+     "page": 540
+    },
+    {
+     "name": "Vinco",
+     "cum_mi": 7.8,
+     "kind": "thru",
+     "page": 540
+    },
+    {
+     "name": "Mundys Corners",
+     "cum_mi": 11.0,
+     "kind": "step",
+     "page": 541
+    },
+    {
+     "name": "Ebensburg",
+     "cum_mi": 17.9,
+     "kind": "step",
+     "page": 541
+    },
+    {
+     "name": "Carrolltown",
+     "cum_mi": 27.7,
+     "kind": "step",
+     "page": 541
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": ""
+   }
+  },
+  {
+   "route": 518,
+   "origin": "Johnstown",
+   "destination": "Pittsburgh",
+   "total_mi": 79.7,
+   "reverse_route": 679,
+   "surface_text": "Via Jennerstown, Ligonier and Greensburg. Macadam, brick and gravelly dirt.",
+   "surface_segments": [
+    [
+     0.0,
+     79.7,
+     "Macadam, brick and gravelly dirt"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Johnstown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 541
+    },
+    {
+     "name": "Jennerstown",
+     "cum_mi": 18.6,
+     "kind": "step",
+     "page": 541
+    },
+    {
+     "name": "Pittsburgh",
+     "cum_mi": 79.7,
+     "kind": "step",
+     "page": 541,
+     "via_other_route": true
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Jennerstown to Pittsburgh follows Route 515 (mileage 36.9 to 98.0)."
+   }
+  },
+  {
+   "route": 519,
+   "origin": "Bedford",
+   "destination": "Altoona",
+   "total_mi": 38.3,
+   "reverse_route": 539,
+   "surface_text": "Via Claysburg and Hollidaysburg. First 19.6 miles macadam; balance (18.7 miles) gravel, shale and dirt.",
+   "surface_segments": [
+    [
+     0.0,
+     19.6,
+     "macadam"
+    ],
+    [
+     19.6,
+     38.3,
+     "gravel, shale and dirt"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bedford",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 541
+    },
+    {
+     "name": "Cessna",
+     "cum_mi": 6.3,
+     "kind": "step",
+     "page": 541
+    },
+    {
+     "name": "St. Clairsville",
+     "cum_mi": 10.1,
+     "kind": "step",
+     "page": 541
+    },
+    {
+     "name": "Osterburg",
+     "cum_mi": 11.4,
+     "kind": "step",
+     "page": 541
+    },
+    {
+     "name": "Sproul",
+     "cum_mi": 19.3,
+     "kind": "thru",
+     "page": 541
+    },
+    {
+     "name": "Claysburg",
+     "cum_mi": 21.0,
+     "kind": "step",
+     "page": 541
+    },
+    {
+     "name": "E. Freedom",
+     "cum_mi": 25.5,
+     "kind": "step",
+     "page": 541
+    },
+    {
+     "name": "Hollidaysburg",
+     "cum_mi": 31.5,
+     "kind": "step",
+     "page": 542
+    },
+    {
+     "name": "Altoona",
+     "cum_mi": 38.3,
+     "kind": "step",
+     "page": 542
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": ""
+   }
+  },
+  {
+   "route": 521,
+   "origin": "Altoona",
+   "destination": "Pittsburgh",
+   "total_mi": 107.7,
+   "reverse_route": 669,
+   "surface_text": "Via Carrolltown, Indiana and Mamont. Forty-seven miles macadam and brick followed by 2 1/2 miles of stony road; balance shale, gravel and dirt.",
+   "surface_segments": [
+    [
+     0.0,
+     47.0,
+     "macadam and brick"
+    ],
+    [
+     47.0,
+     49.5,
+     "stony road"
+    ],
+    [
+     49.5,
+     107.7,
+     "shale, gravel and dirt"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Altoona",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 543
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": false,
+    "segments_tile_total": true,
+    "notes": "Route begins on p543 (last page); continues past this shard."
+   }
+  }
+ ]
+}

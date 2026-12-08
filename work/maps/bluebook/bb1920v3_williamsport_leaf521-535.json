@@ -1,0 +1,1472 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1920_vol_3",
+  "year": 1920,
+  "volume": "Official Automobile Blue Book 1920, vol. 3",
+  "pages": [
+   474,
+   475,
+   476,
+   477,
+   478,
+   479,
+   480,
+   481,
+   482,
+   483,
+   484,
+   485,
+   486,
+   487,
+   488
+  ],
+  "leaf_offset": 47,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5"
+ },
+ "routes": [
+  {
+   "route": 449,
+   "origin": null,
+   "destination": "Elmira",
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "",
+   "places": [
+    {
+     "name": "Montour Falls",
+     "cum_mi": 2.9,
+     "kind": "step",
+     "page": 474
+    },
+    {
+     "name": "Millport",
+     "cum_mi": 9.3,
+     "kind": "step",
+     "page": 474
+    },
+    {
+     "name": "Pine Valley",
+     "cum_mi": 12.0,
+     "kind": "step",
+     "page": 474
+    },
+    {
+     "name": "Horseheads",
+     "cum_mi": 16.4,
+     "kind": "step",
+     "page": 474
+    },
+    {
+     "name": "Elmira",
+     "cum_mi": 22.2,
+     "kind": "step",
+     "page": 474
+    }
+   ],
+   "continuation": true,
+   "checks": {
+    "increasing": true,
+    "last_equals_total": null,
+    "segments_tile": null,
+    "note": "Route 449 (Elmira Section) continued from p473 (outside shard); header and total not on these pages; ends at Elmira 22.2"
+   }
+  },
+  {
+   "route": 451,
+   "origin": "Williamsport",
+   "destination": "Elmira",
+   "total_mi": 81.0,
+   "reverse_route": 439,
+   "surface_text": "Via Trout river, Blossburg, Mansfield and Southport. All graded shale, dirt and gravel road, except the last 35 miles, which is macadam and brick.",
+   "surface_segments": [
+    [
+     0.0,
+     46.0,
+     "graded shale, dirt and gravel road"
+    ],
+    [
+     46.0,
+     81.0,
+     "macadam and brick"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 475,
+     "state": "PA"
+    },
+    {
+     "name": "Hepburnville",
+     "cum_mi": 7.6,
+     "kind": "thru",
+     "page": 475
+    },
+    {
+     "name": "Cogan Valley",
+     "cum_mi": 8.9,
+     "kind": "thru",
+     "page": 475
+    },
+    {
+     "name": "Trout Run",
+     "cum_mi": 14.9,
+     "kind": "step",
+     "page": 475
+    },
+    {
+     "name": "Buttonwood",
+     "cum_mi": 25.8,
+     "kind": "thru",
+     "page": 475
+    },
+    {
+     "name": "Liberty",
+     "cum_mi": 30.6,
+     "kind": "step",
+     "page": 476
+    },
+    {
+     "name": "Sebring",
+     "cum_mi": 31.4,
+     "kind": "thru",
+     "page": 476
+    },
+    {
+     "name": "Blossburg",
+     "cum_mi": 41.2,
+     "kind": "step",
+     "page": 476
+    },
+    {
+     "name": "Covington",
+     "cum_mi": 46.2,
+     "kind": "step",
+     "page": 476
+    },
+    {
+     "name": "Canoe Camp",
+     "cum_mi": 49.0,
+     "kind": "thru",
+     "page": 476
+    },
+    {
+     "name": "Mansfield",
+     "cum_mi": 50.8,
+     "kind": "step",
+     "page": 476
+    },
+    {
+     "name": "Roseville",
+     "cum_mi": 60.3,
+     "kind": "thru",
+     "page": 476
+    },
+    {
+     "name": "Jobs Corners",
+     "cum_mi": 66.4,
+     "kind": "step",
+     "page": 476
+    },
+    {
+     "name": "Daggett",
+     "cum_mi": 67.9,
+     "kind": "step",
+     "page": 476,
+     "state": "PA"
+    },
+    {
+     "name": "Mosherville",
+     "cum_mi": 70.3,
+     "kind": "step",
+     "page": 476,
+     "state": "NY"
+    },
+    {
+     "name": "Seeley Creek",
+     "cum_mi": 73.2,
+     "kind": "thru",
+     "page": 476
+    },
+    {
+     "name": "Pine City",
+     "cum_mi": 75.2,
+     "kind": "thru",
+     "page": 476
+    },
+    {
+     "name": "Southport",
+     "cum_mi": 78.9,
+     "kind": "step",
+     "page": 476
+    },
+    {
+     "name": "Elmira",
+     "cum_mi": 81.0,
+     "kind": "step",
+     "page": 476
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Williamsport Section begins on p475"
+   }
+  },
+  {
+   "route": 452,
+   "origin": "Williamsport",
+   "destination": "Hornell",
+   "total_mi": 117.0,
+   "reverse_route": 568,
+   "surface_text": "Via Mansfield, Tioga, Lawrenceville, Lindley, Presho and Addison. Graded dirt, shale, gravel and macadam roads.",
+   "surface_segments": [
+    [
+     0.0,
+     117.0,
+     "Graded dirt, shale, gravel and macadam roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 476,
+     "state": "PA"
+    },
+    {
+     "name": "Mansfield",
+     "cum_mi": 50.8,
+     "kind": "step",
+     "page": 476,
+     "via_other_route": true,
+     "printed_mi": 0.0,
+     "note": "0-50.8 follows Route 451; odometer reset here"
+    },
+    {
+     "name": "Tioga",
+     "cum_mi": 59.4,
+     "kind": "step",
+     "page": 477,
+     "printed_mi": 8.6
+    },
+    {
+     "name": "Miltehall Creek",
+     "cum_mi": 62.0,
+     "kind": "step",
+     "page": 477,
+     "printed_mi": 11.2
+    },
+    {
+     "name": "Lawrenceville",
+     "cum_mi": 67.0,
+     "kind": "step",
+     "page": 477,
+     "state": "PA",
+     "printed_mi": 16.2
+    },
+    {
+     "name": "Lindley",
+     "cum_mi": 69.3,
+     "kind": "step",
+     "page": 477,
+     "state": "NY",
+     "printed_mi": 18.5
+    },
+    {
+     "name": "Presho",
+     "cum_mi": 73.8,
+     "kind": "step",
+     "page": 477,
+     "printed_mi": 23.0
+    },
+    {
+     "name": "Addison",
+     "cum_mi": 80.9,
+     "kind": "step",
+     "page": 477,
+     "printed_mi": 30.1
+    },
+    {
+     "name": "Woodhull",
+     "cum_mi": 92.6,
+     "kind": "step",
+     "page": 477,
+     "printed_mi": 41.8
+    },
+    {
+     "name": "Jasper",
+     "cum_mi": 99.1,
+     "kind": "step",
+     "page": 477,
+     "printed_mi": 48.3
+    },
+    {
+     "name": "S. Canisteo",
+     "cum_mi": 105.4,
+     "kind": "step",
+     "page": 477,
+     "printed_mi": 54.6
+    },
+    {
+     "name": "Canisteo",
+     "cum_mi": 111.7,
+     "kind": "step",
+     "page": 477,
+     "printed_mi": 60.9
+    },
+    {
+     "name": "Hornell",
+     "cum_mi": 117.0,
+     "kind": "step",
+     "page": 477,
+     "printed_mi": 66.2
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "follows Route 451 to Mansfield (50.8) and resets odometer; cum_mi = printed + 50.8; Tioga Junction Sta. omitted"
+   }
+  },
+  {
+   "route": 453,
+   "origin": "Williamsport",
+   "destination": "Eagles Mere",
+   "total_mi": 34.8,
+   "reverse_route": 435,
+   "surface_text": "Via Montoursville, Picture Rocks and Muncy Valley. Concrete and brick to Halls; clay and macadam to Hughesville; concrete being laid between Hughesville and Picture Rocks; balance state dirt and shale. It is necessary to detour between Hughesville and Picture Rocks until road is finished.",
+   "surface_segments": [
+    [
+     0.0,
+     9.9,
+     "Concrete and brick"
+    ],
+    [
+     9.9,
+     15.4,
+     "clay and macadam"
+    ],
+    [
+     15.4,
+     17.9,
+     "concrete being laid (detour necessary)"
+    ],
+    [
+     17.9,
+     34.8,
+     "state dirt and shale"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 477
+    },
+    {
+     "name": "Montoursville",
+     "cum_mi": 4.4,
+     "kind": "step",
+     "page": 477
+    },
+    {
+     "name": "Halls",
+     "cum_mi": 9.9,
+     "kind": "step",
+     "page": 477
+    },
+    {
+     "name": "Pennsville",
+     "cum_mi": 11.4,
+     "kind": "thru",
+     "page": 478
+    },
+    {
+     "name": "Hughesville",
+     "cum_mi": 15.4,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Picture Rocks",
+     "cum_mi": 17.9,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Eagles Mere",
+     "cum_mi": 34.8,
+     "kind": "step",
+     "page": 478,
+     "via_other_route": true,
+     "note": "follows Route 472 from mileage 7.4 to 24.3"
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 456,
+   "origin": "Williamsport",
+   "destination": "Wilkes-Barre",
+   "total_mi": 86.5,
+   "reverse_route": 411,
+   "surface_text": "Via Montoursville, Muncy, Washingtonville, Danville and Bloomsburg. Concrete to Muncy; balance dirt roads, with some macadam, winding over the hills and valleys.",
+   "surface_segments": [
+    [
+     0.0,
+     13.2,
+     "Concrete"
+    ],
+    [
+     13.2,
+     86.5,
+     "dirt roads, with some macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Montoursville",
+     "cum_mi": 4.5,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Halls",
+     "cum_mi": 10.0,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Muncy",
+     "cum_mi": 13.2,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Turbotville",
+     "cum_mi": 21.2,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Washingtonville",
+     "cum_mi": 28.9,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Danville",
+     "cum_mi": 36.6,
+     "kind": "step",
+     "page": 478
+    },
+    {
+     "name": "Wilkes-Barre",
+     "cum_mi": 86.5,
+     "kind": "step",
+     "page": 478,
+     "via_other_route": true,
+     "note": "follows Route 474 from mileage 11.3 to 61.2"
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "the step line '4.5 0.7 Montoursville' is misprinted above the Williamsport 0.0 line; placed in mileage order"
+   }
+  },
+  {
+   "route": 458,
+   "origin": "Williamsport",
+   "destination": "Harrisburg",
+   "total_mi": 93.8,
+   "reverse_route": 471,
+   "surface_text": "Via Northumberland, Selinsgrove, Liverpool and Clarks Ferry. Concrete to Muncy; alternating stretches of gravel, shale and macadam to Clarks Ferry; balance under construction (to be concrete).",
+   "surface_segments": [
+    [
+     0.0,
+     13.2,
+     "Concrete"
+    ],
+    [
+     13.2,
+     79.2,
+     "alternating stretches of gravel, shale and macadam"
+    ],
+    [
+     79.2,
+     93.8,
+     "under construction (to be concrete)"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 479
+    },
+    {
+     "name": "Montoursville",
+     "cum_mi": 4.5,
+     "kind": "step",
+     "page": 479
+    },
+    {
+     "name": "Halls",
+     "cum_mi": 10.0,
+     "kind": "step",
+     "page": 479
+    },
+    {
+     "name": "Muncy",
+     "cum_mi": 13.2,
+     "kind": "step",
+     "page": 479
+    },
+    {
+     "name": "McEwensville",
+     "cum_mi": 22.8,
+     "kind": "step",
+     "page": 479
+    },
+    {
+     "name": "Milton",
+     "cum_mi": 27.3,
+     "kind": "step",
+     "page": 479
+    },
+    {
+     "name": "Lewisburg",
+     "cum_mi": 31.2,
+     "kind": "step",
+     "page": 479
+    },
+    {
+     "name": "Northumberland",
+     "cum_mi": 38.4,
+     "kind": "step",
+     "page": 479
+    },
+    {
+     "name": "Sunbury",
+     "cum_mi": 40.9,
+     "kind": "thru",
+     "page": 479
+    },
+    {
+     "name": "Shamokin Dam",
+     "cum_mi": 41.4,
+     "kind": "step",
+     "page": 479
+    },
+    {
+     "name": "Selinsgrove",
+     "cum_mi": 45.7,
+     "kind": "step",
+     "page": 479
+    },
+    {
+     "name": "Port Treverton",
+     "cum_mi": 52.2,
+     "kind": "step",
+     "page": 479
+    },
+    {
+     "name": "Chapman",
+     "cum_mi": 54.1,
+     "kind": "thru",
+     "page": 480,
+     "note": "name on p479, mileage on p480"
+    },
+    {
+     "name": "Independence",
+     "cum_mi": 54.7,
+     "kind": "thru",
+     "page": 480
+    },
+    {
+     "name": "McKee Half Falls",
+     "cum_mi": 56.5,
+     "kind": "thru",
+     "page": 480
+    },
+    {
+     "name": "Liverpool",
+     "cum_mi": 64.4,
+     "kind": "step",
+     "page": 480
+    },
+    {
+     "name": "Montgomery Ferry",
+     "cum_mi": 69.5,
+     "kind": "thru",
+     "page": 480
+    },
+    {
+     "name": "New Buffalo",
+     "cum_mi": 74.1,
+     "kind": "thru",
+     "page": 480
+    },
+    {
+     "name": "Clarks Ferry",
+     "cum_mi": 79.2,
+     "kind": "step",
+     "page": 480
+    },
+    {
+     "name": "Speeceville",
+     "cum_mi": 81.8,
+     "kind": "thru",
+     "page": 480,
+     "note": "name partly obscured in scan ('Speecev..'); reading assumed"
+    },
+    {
+     "name": "Dauphin",
+     "cum_mi": 85.5,
+     "kind": "step",
+     "page": 480
+    },
+    {
+     "name": "Fort Hunter",
+     "cum_mi": 88.1,
+     "kind": "step",
+     "page": 480
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 93.8,
+     "kind": "step",
+     "page": 480
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 458,
+   "origin": "Clarks Ferry",
+   "destination": "Harrisburg",
+   "total_mi": 18.1,
+   "reverse_route": 471,
+   "surface_text": "Via Duncannon and Marysville. Macadam road all the way, running along west side of Susquehanna river.",
+   "surface_segments": [
+    [
+     0.0,
+     18.1,
+     "Macadam road all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Clarks Ferry",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 480
+    },
+    {
+     "name": "Duncannon",
+     "cum_mi": 1.5,
+     "kind": "step",
+     "page": 480
+    },
+    {
+     "name": "Marysville",
+     "cum_mi": 9.4,
+     "kind": "step",
+     "page": 480
+    },
+    {
+     "name": "West Fairview",
+     "cum_mi": 15.1,
+     "kind": "thru",
+     "page": 480
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 18.1,
+     "kind": "step",
+     "page": 480
+    }
+   ],
+   "variant": "a",
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Note (a) Route 458; 'Reverse Note (a) on Route 471'"
+   }
+  },
+  {
+   "route": 459,
+   "origin": "Williamsport",
+   "destination": "Reading",
+   "total_mi": 122.9,
+   "reverse_route": 278,
+   "surface_text": "Via Muncy, Milton, Northumberland, Sunbury, Shamokin, Mt. Carmel, Ashland, Saint Clair, Pottsville, Orwigsburg and Hamburg. Gravel and shale to Northumberland; then 13.5 miles under construction (to be macadam); 17.7 miles macadam; 15.1 miles gravel; 11.0 miles macadam; 9.6 miles under construction (to be concrete); 2.0 miles macadam; 2.2 miles under construction (to be concrete); 13.2 miles macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     38.4,
+     "Gravel and shale"
+    ],
+    [
+     38.4,
+     51.9,
+     "under construction (to be macadam)"
+    ],
+    [
+     51.9,
+     69.6,
+     "macadam"
+    ],
+    [
+     69.6,
+     84.7,
+     "gravel"
+    ],
+    [
+     84.7,
+     95.7,
+     "macadam"
+    ],
+    [
+     95.7,
+     105.3,
+     "under construction (to be concrete)"
+    ],
+    [
+     105.3,
+     107.3,
+     "macadam"
+    ],
+    [
+     107.3,
+     109.5,
+     "under construction (to be concrete)"
+    ],
+    [
+     109.5,
+     122.9,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 481,
+     "state": "PA"
+    },
+    {
+     "name": "Northumberland",
+     "cum_mi": 38.4,
+     "kind": "step",
+     "page": 481,
+     "via_other_route": true,
+     "printed_mi": 0.0,
+     "note": "0-38.4 follows Route 458; odometer reset here"
+    },
+    {
+     "name": "Sunbury",
+     "cum_mi": 40.9,
+     "kind": "step",
+     "page": 481,
+     "printed_mi": 2.5
+    },
+    {
+     "name": "Stonington",
+     "cum_mi": 47.5,
+     "kind": "thru",
+     "page": 481,
+     "printed_mi": 9.1
+    },
+    {
+     "name": "Paxinos",
+     "cum_mi": 51.9,
+     "kind": "thru",
+     "page": 481,
+     "printed_mi": 13.5
+    },
+    {
+     "name": "Shamokin",
+     "cum_mi": 57.5,
+     "kind": "step",
+     "page": 481,
+     "printed_mi": 19.1
+    },
+    {
+     "name": "Brady",
+     "cum_mi": 59.2,
+     "kind": "thru",
+     "page": 481,
+     "printed_mi": 20.8
+    },
+    {
+     "name": "Kulpmont",
+     "cum_mi": 61.8,
+     "kind": "thru",
+     "page": 481,
+     "printed_mi": 23.4
+    },
+    {
+     "name": "Mt. Carmel",
+     "cum_mi": 65.6,
+     "kind": "step",
+     "page": 481,
+     "printed_mi": 27.2
+    },
+    {
+     "name": "Centralia",
+     "cum_mi": 69.6,
+     "kind": "step",
+     "page": 481,
+     "printed_mi": 31.2
+    },
+    {
+     "name": "Burrsville",
+     "cum_mi": 70.2,
+     "kind": "step",
+     "page": 481,
+     "printed_mi": 31.8
+    },
+    {
+     "name": "Ashland",
+     "cum_mi": 71.6,
+     "kind": "step",
+     "page": 481,
+     "printed_mi": 33.2
+    },
+    {
+     "name": "Fountain Springs",
+     "cum_mi": 73.1,
+     "kind": "thru",
+     "page": 481,
+     "printed_mi": 34.7
+    },
+    {
+     "name": "Frackville",
+     "cum_mi": 78.6,
+     "kind": "step",
+     "page": 481,
+     "printed_mi": 40.2
+    },
+    {
+     "name": "Saint Clair",
+     "cum_mi": 84.6,
+     "kind": "step",
+     "page": 482,
+     "printed_mi": 46.2
+    },
+    {
+     "name": "Pottsville",
+     "cum_mi": 87.4,
+     "kind": "step",
+     "page": 482,
+     "printed_mi": 49.0
+    },
+    {
+     "name": "Schuylkill Haven",
+     "cum_mi": 91.6,
+     "kind": "step",
+     "page": 482,
+     "printed_mi": 53.2
+    },
+    {
+     "name": "Orwigsburg",
+     "cum_mi": 95.8,
+     "kind": "step",
+     "page": 482,
+     "printed_mi": 57.4
+    },
+    {
+     "name": "Pinedale",
+     "cum_mi": 98.8,
+     "kind": "thru",
+     "page": 482,
+     "printed_mi": 60.4
+    },
+    {
+     "name": "Port Clinton",
+     "cum_mi": 102.9,
+     "kind": "thru",
+     "page": 482,
+     "printed_mi": 64.5
+    },
+    {
+     "name": "Hamburg",
+     "cum_mi": 106.4,
+     "kind": "step",
+     "page": 482,
+     "printed_mi": 68.0
+    },
+    {
+     "name": "Shoemakersville",
+     "cum_mi": 110.5,
+     "kind": "thru",
+     "page": 482,
+     "printed_mi": 72.1
+    },
+    {
+     "name": "Mohrsville",
+     "cum_mi": 112.4,
+     "kind": "thru",
+     "page": 482,
+     "printed_mi": 74.0
+    },
+    {
+     "name": "Leesport",
+     "cum_mi": 114.2,
+     "kind": "step",
+     "page": 482,
+     "printed_mi": 75.8
+    },
+    {
+     "name": "Muhlenburg",
+     "cum_mi": 119.5,
+     "kind": "thru",
+     "page": 482,
+     "printed_mi": 81.1
+    },
+    {
+     "name": "Reading",
+     "cum_mi": 122.9,
+     "kind": "step",
+     "page": 482,
+     "printed_mi": 84.5
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "follows Route 458 to Northumberland (38.4) and resets odometer; cum_mi = printed + 38.4"
+   }
+  },
+  {
+   "route": 462,
+   "origin": "Williamsport",
+   "destination": "Altoona",
+   "total_mi": 104.2,
+   "reverse_route": 532,
+   "surface_text": "Via Avis, Lock Haven, Bellefonte and Tyrone. Macadam to Milesburg; balance graded gravelly dirt and shale, following the valley of Susquehanna river as far as Lock Haven.",
+   "surface_segments": [
+    [
+     0.0,
+     57.9,
+     "Macadam"
+    ],
+    [
+     57.9,
+     104.2,
+     "graded gravelly dirt and shale"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 482
+    },
+    {
+     "name": "Linden",
+     "cum_mi": 7.8,
+     "kind": "thru",
+     "page": 482
+    },
+    {
+     "name": "Jersey Shore",
+     "cum_mi": 15.2,
+     "kind": "step",
+     "page": 483
+    },
+    {
+     "name": "Avis",
+     "cum_mi": 19.4,
+     "kind": "step",
+     "page": 483
+    },
+    {
+     "name": "Lock Haven",
+     "cum_mi": 27.6,
+     "kind": "step",
+     "page": 483
+    },
+    {
+     "name": "Flemington",
+     "cum_mi": 29.2,
+     "kind": "step",
+     "page": 483
+    },
+    {
+     "name": "Mill Hall",
+     "cum_mi": 31.1,
+     "kind": "step",
+     "page": 483
+    },
+    {
+     "name": "Cedar Springs",
+     "cum_mi": 33.3,
+     "kind": "thru",
+     "page": 483
+    },
+    {
+     "name": "Lamar",
+     "cum_mi": 39.3,
+     "kind": "step",
+     "page": 483
+    },
+    {
+     "name": "Nittany",
+     "cum_mi": 41.2,
+     "kind": "thru",
+     "page": 483
+    },
+    {
+     "name": "Hublersburg",
+     "cum_mi": 45.0,
+     "kind": "step",
+     "page": 483
+    },
+    {
+     "name": "Zion",
+     "cum_mi": 50.1,
+     "kind": "step",
+     "page": 484
+    },
+    {
+     "name": "Bellefonte",
+     "cum_mi": 55.3,
+     "kind": "step",
+     "page": 484
+    },
+    {
+     "name": "Milesburg",
+     "cum_mi": 57.9,
+     "kind": "step",
+     "page": 484
+    },
+    {
+     "name": "Unionville",
+     "cum_mi": 63.5,
+     "kind": "thru",
+     "page": 484
+    },
+    {
+     "name": "Julian",
+     "cum_mi": 67.9,
+     "kind": "thru",
+     "page": 484
+    },
+    {
+     "name": "Port Matilda",
+     "cum_mi": 75.6,
+     "kind": "step",
+     "page": 484
+    },
+    {
+     "name": "Bald Eagle",
+     "cum_mi": 84.2,
+     "kind": "step",
+     "page": 484
+    },
+    {
+     "name": "Tyrone",
+     "cum_mi": 89.2,
+     "kind": "step",
+     "page": 484
+    },
+    {
+     "name": "Bellwood",
+     "cum_mi": 96.7,
+     "kind": "step",
+     "page": 484
+    },
+    {
+     "name": "Juniata",
+     "cum_mi": 102.2,
+     "kind": "step",
+     "page": 484
+    },
+    {
+     "name": "Altoona",
+     "cum_mi": 104.2,
+     "kind": "step",
+     "page": 484
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 463,
+   "origin": "Williamsport",
+   "destination": "Olean",
+   "total_mi": 125.4,
+   "reverse_route": 567,
+   "surface_text": "Via Jersey Shore, Avis, Caldwell, Coudersport, Shingle House and Portville. Clay, sand and gravel, with some brick and macadam. This road is not completed and inquiry should be made before attempting the trip.",
+   "surface_segments": [
+    [
+     0.0,
+     125.4,
+     "Clay, sand and gravel, with some brick and macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 485,
+     "state": "PA"
+    },
+    {
+     "name": "Avis",
+     "cum_mi": 19.4,
+     "kind": "step",
+     "page": 485,
+     "via_other_route": true,
+     "printed_mi": 0.0,
+     "note": "0-19.4 follows Route 462; odometer reset here"
+    },
+    {
+     "name": "Woolrich",
+     "cum_mi": 24.3,
+     "kind": "step",
+     "page": 485,
+     "printed_mi": 4.9
+    },
+    {
+     "name": "Caldwell",
+     "cum_mi": 31.5,
+     "kind": "step",
+     "page": 485,
+     "printed_mi": 12.1
+    },
+    {
+     "name": "Lucullus",
+     "cum_mi": 42.1,
+     "kind": "thru",
+     "page": 485,
+     "printed_mi": 22.7
+    },
+    {
+     "name": "Oleona",
+     "cum_mi": 61.8,
+     "kind": "step",
+     "page": 485,
+     "printed_mi": 42.4
+    },
+    {
+     "name": "Carter Camp",
+     "cum_mi": 67.0,
+     "kind": "thru",
+     "page": 485,
+     "printed_mi": 47.6
+    },
+    {
+     "name": "Cherry Springs",
+     "cum_mi": 71.4,
+     "kind": "thru",
+     "page": 485,
+     "printed_mi": 52.0
+    },
+    {
+     "name": "Sweden Valley",
+     "cum_mi": 85.6,
+     "kind": "step",
+     "page": 485,
+     "printed_mi": 66.2
+    },
+    {
+     "name": "Coudersport",
+     "cum_mi": 89.6,
+     "kind": "step",
+     "page": 485,
+     "printed_mi": 70.2
+    },
+    {
+     "name": "E. Hebron",
+     "cum_mi": 98.3,
+     "kind": "thru",
+     "page": 485,
+     "printed_mi": 78.9
+    },
+    {
+     "name": "Coneville",
+     "cum_mi": 101.3,
+     "kind": "step",
+     "page": 485,
+     "printed_mi": 81.9
+    },
+    {
+     "name": "Millport",
+     "cum_mi": 105.2,
+     "kind": "step",
+     "page": 485,
+     "printed_mi": 85.8
+    },
+    {
+     "name": "Sharon Center",
+     "cum_mi": 107.0,
+     "kind": "step",
+     "page": 485,
+     "printed_mi": 87.6
+    },
+    {
+     "name": "Shingle House",
+     "cum_mi": 110.3,
+     "kind": "step",
+     "page": 485,
+     "state": "PA",
+     "printed_mi": 90.9
+    },
+    {
+     "name": "Ceres",
+     "cum_mi": 115.0,
+     "kind": "step",
+     "page": 485,
+     "state": "NY",
+     "printed_mi": 95.6
+    },
+    {
+     "name": "Portville",
+     "cum_mi": 119.9,
+     "kind": "step",
+     "page": 486,
+     "printed_mi": 100.5
+    },
+    {
+     "name": "Westons Mills",
+     "cum_mi": 122.5,
+     "kind": "step",
+     "page": 486,
+     "printed_mi": 103.1
+    },
+    {
+     "name": "Olean",
+     "cum_mi": 125.4,
+     "kind": "step",
+     "page": 486,
+     "printed_mi": 106.0
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "follows Route 462 to Avis (19.4) and resets odometer; cum_mi = printed + 19.4"
+   }
+  },
+  {
+   "route": 465,
+   "origin": "Williamsport",
+   "destination": "Dubois",
+   "total_mi": 131.2,
+   "reverse_route": 556,
+   "surface_text": "Via Bellefonte and Clearfield. Gravelly, dirt, shale and some short stretches of macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     131.2,
+     "Gravelly, dirt, shale and some short stretches of macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 486,
+     "state": "PA"
+    },
+    {
+     "name": "Bellefonte",
+     "cum_mi": 55.3,
+     "kind": "step",
+     "page": 486,
+     "via_other_route": true,
+     "printed_mi": 0.0,
+     "note": "0-55.3 follows Route 462; odometer reset here"
+    },
+    {
+     "name": "Milesburg",
+     "cum_mi": 57.9,
+     "kind": "step",
+     "page": 486,
+     "printed_mi": 2.6
+    },
+    {
+     "name": "Snow Shoe",
+     "cum_mi": 71.5,
+     "kind": "step",
+     "page": 486,
+     "printed_mi": 16.2
+    },
+    {
+     "name": "Moshannon",
+     "cum_mi": 74.6,
+     "kind": "step",
+     "page": 486,
+     "printed_mi": 19.3
+    },
+    {
+     "name": "Drifting",
+     "cum_mi": 81.5,
+     "kind": "thru",
+     "page": 486,
+     "printed_mi": 26.2
+    },
+    {
+     "name": "Kylertown",
+     "cum_mi": 86.0,
+     "kind": "step",
+     "page": 486,
+     "printed_mi": 30.7
+    },
+    {
+     "name": "Grahamton",
+     "cum_mi": 92.0,
+     "kind": "thru",
+     "page": 486,
+     "printed_mi": 36.7
+    },
+    {
+     "name": "Bigler",
+     "cum_mi": 95.1,
+     "kind": "thru",
+     "page": 486,
+     "printed_mi": 39.8
+    },
+    {
+     "name": "Woodland",
+     "cum_mi": 97.2,
+     "kind": "step",
+     "page": 486,
+     "printed_mi": 41.9
+    },
+    {
+     "name": "Clearfield",
+     "cum_mi": 103.2,
+     "kind": "step",
+     "page": 487,
+     "printed_mi": 47.9
+    },
+    {
+     "name": "Curwensville",
+     "cum_mi": 109.8,
+     "kind": "step",
+     "page": 487,
+     "printed_mi": 54.5
+    },
+    {
+     "name": "Grampian",
+     "cum_mi": 115.2,
+     "kind": "step",
+     "page": 487,
+     "printed_mi": 59.9
+    },
+    {
+     "name": "Luthersburg",
+     "cum_mi": 125.0,
+     "kind": "step",
+     "page": 487,
+     "printed_mi": 69.7
+    },
+    {
+     "name": "Dubois",
+     "cum_mi": 131.2,
+     "kind": "step",
+     "page": 487,
+     "printed_mi": 75.9
+    }
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "follows Route 462 to Bellefonte (55.3) and resets odometer; cum_mi = printed + 55.3"
+   }
+  },
+  {
+   "route": 465,
+   "origin": "Moshannon",
+   "destination": "Philipsburg",
+   "total_mi": 21.6,
+   "reverse_route": 558,
+   "surface_text": "Via Drifting and Winburne. Macadam and stone roads.",
+   "surface_segments": [
+    [
+     0.0,
+     21.6,
+     "Macadam and stone roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Moshannon",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 487,
+     "printed_mi": 19.3
+    },
+    {
+     "name": "Drifting",
+     "cum_mi": 6.9,
+     "kind": "thru",
+     "page": 487,
+     "printed_mi": 26.2
+    },
+    {
+     "name": "Winburne",
+     "cum_mi": 11.7,
+     "kind": "thru",
+     "page": 487,
+     "printed_mi": 31.0
+    },
+    {
+     "name": "Philipsburg",
+     "cum_mi": 21.6,
+     "kind": "step",
+     "page": 487,
+     "printed_mi": 40.9
+    }
+   ],
+   "variant": "a",
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Note (a) Route 465; 'Reverse Note (a) on Route 558'; printed mileage continues from Route 465 (starts at 19.3), cum_mi rebased to 0.0 at Moshannon"
+   }
+  }
+ ]
+}

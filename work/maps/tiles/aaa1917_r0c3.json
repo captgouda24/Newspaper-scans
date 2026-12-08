@@ -1,0 +1,803 @@
+{
+ "tile_id": "aaa1917_r0c3",
+ "map_id": "aaa1917",
+ "model": "claude-opus-5-5",
+ "reading": "Read legend (heavy lines = main arteries) and all four quadrants (a=NW, b=NE, c=SW, d=SE, overlapping). Cut each quadrant into four overlapping 2x crops (crop_<q><0-3>.jpg) and read a0,a1,a3,b0,b3,c1,c3,d0,d2,d3; other parts read at quadrant scale. No mileages printed, so miles null. Bold = main_artery high, hairline = other_road, medium-weight = main_artery low. Wavy hairlines from the small lakes in Pike County treated as streams. Clipped or unlabeled circles (Taylor, Canadensis 'C...', NJ circle east of Dingmans Ferry, circle between Columbia and Warrington, '...de' near Tannersville, Bear Creek Sta has no circle) not used as endpoints, except where noted. Roads leaving the tile not reported.",
+ "places": [
+  "Minooka",
+  "Moosic",
+  "Elmhurst",
+  "Drinker",
+  "Hollisterville",
+  "Madisonville",
+  "Moscow",
+  "Daleville",
+  "Gouldsboro",
+  "Newfoundland",
+  "Greentown",
+  "Crosses",
+  "Laanna",
+  "Tobyhanna",
+  "Mt. Pocono",
+  "Stoddartville",
+  "Blakeslee",
+  "Pocono Lake",
+  "Naomi Pines",
+  "Pocono Summit",
+  "Blooming Grove",
+  "Lords Valley",
+  "Milford",
+  "Dingmans Ferry",
+  "Egypt Mills",
+  "Bushkill",
+  "Forest Park",
+  "Canadensis",
+  "Mountainhome",
+  "Cresco",
+  "Paradise Valley",
+  "Swiftwater",
+  "Scot Run",
+  "Tannersville",
+  "Bartonsville",
+  "Long Pond",
+  "Marvinsburg",
+  "Effort",
+  "Gilbert",
+  "Kresgeville",
+  "McMichaels",
+  "Broadheadsville",
+  "Snydersville",
+  "Scioto",
+  "McIlhaney",
+  "Rossland",
+  "Saylorsburg",
+  "Ross Common",
+  "Henryville",
+  "Analomink",
+  "E. Stroudsburg",
+  "Stroudsburg",
+  "Marshalls Creek",
+  "Shawnee",
+  "Delaware Water Gap",
+  "Stormville",
+  "Kemmererville",
+  "Slateford",
+  "Portland",
+  "Bethel",
+  "Bangor",
+  "Columbia",
+  "Delaware",
+  "Warrington",
+  "Hainesburg",
+  "Blairstown",
+  "Stillwater",
+  "Paulina",
+  "Johnsonburg",
+  "Marksboro",
+  "Hope",
+  "Great Meadow"
+ ],
+ "edges": [
+  {
+   "a": "Minooka",
+   "b": "Moosic",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Elmhurst",
+   "b": "Moscow",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Moscow",
+   "b": "Daleville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Daleville",
+   "b": "Tobyhanna",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Daleville",
+   "b": "Gouldsboro",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "cross link from the Daleville-Tobyhanna road east to Gouldsboro"
+  },
+  {
+   "a": "Gouldsboro",
+   "b": "Tobyhanna",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gouldsboro",
+   "b": "Newfoundland",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Newfoundland",
+   "b": "Greentown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Elmhurst",
+   "b": "Madisonville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Elmhurst",
+   "b": "Drinker",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Drinker",
+   "b": "Hollisterville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Crosses",
+   "b": "Greentown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Laanna",
+   "b": "Newfoundland",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "hairline north from Laanna toward Newfoundland/Greentown crossing"
+  },
+  {
+   "a": "Laanna",
+   "b": "Mountainhome",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "hairline SE from Laanna joins the heavy arm into Mountainhome; mixed weight"
+  },
+  {
+   "a": "Greentown",
+   "b": "Canadensis",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "hairline south from Greentown; Canadensis circle in tile"
+  },
+  {
+   "a": "Canadensis",
+   "b": "Mountainhome",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mountainhome",
+   "b": "Cresco",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cresco",
+   "b": "Paradise Valley",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tobyhanna",
+   "b": "Mt. Pocono",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Pocono",
+   "b": "Pocono Summit",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Pocono",
+   "b": "Paradise Valley",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Pocono",
+   "b": "Swiftwater",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pocono Summit",
+   "b": "Swiftwater",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Paradise Valley",
+   "b": "Swiftwater",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Swiftwater",
+   "b": "Scot Run",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Scot Run",
+   "b": "Tannersville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tannersville",
+   "b": "Bartonsville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stoddartville",
+   "b": "Blakeslee",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Blakeslee",
+   "b": "Pocono Lake",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pocono Lake",
+   "b": "Naomi Pines",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Naomi Pines",
+   "b": "Pocono Summit",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Blakeslee",
+   "b": "Long Pond",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pocono Lake",
+   "b": "Long Pond",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-weight line south from Pocono Lake then SE"
+  },
+  {
+   "a": "Long Pond",
+   "b": "Marvinsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Marvinsburg",
+   "b": "Effort",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Effort",
+   "b": "Broadheadsville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Long Pond",
+   "b": "McMichaels",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McMichaels",
+   "b": "Broadheadsville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Broadheadsville",
+   "b": "Gilbert",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gilbert",
+   "b": "Kresgeville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Broadheadsville",
+   "b": "Snydersville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Snydersville",
+   "b": "Scioto",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Scioto",
+   "b": "Saylorsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Broadheadsville",
+   "b": "McIlhaney",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McIlhaney",
+   "b": "Saylorsburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rossland",
+   "b": "Saylorsburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Saylorsburg",
+   "b": "Ross Common",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bartonsville",
+   "b": "Snydersville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bartonsville",
+   "b": "Stroudsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Snydersville",
+   "b": "Stroudsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "crowded around Stroudsburg"
+  },
+  {
+   "a": "Stroudsburg",
+   "b": "Stormville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stormville",
+   "b": "Saylorsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Saylorsburg",
+   "b": "Kemmererville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kemmererville",
+   "b": "Delaware Water Gap",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "hairline NE from Kemmererville to the Water Gap"
+  },
+  {
+   "a": "Blooming Grove",
+   "b": "Lords Valley",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lords Valley",
+   "b": "Dingmans Ferry",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy line SE from Lords Valley; crowded crossings near Dingmans Ferry"
+  },
+  {
+   "a": "Milford",
+   "b": "Dingmans Ferry",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "several heavy lines between Milford and Dingmans Ferry cross; crowded"
+  },
+  {
+   "a": "Dingmans Ferry",
+   "b": "Egypt Mills",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Egypt Mills",
+   "b": "Bushkill",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dingmans Ferry",
+   "b": "Bushkill",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "western heavy line from the junction just west of Dingmans Ferry SW to Bushkill"
+  },
+  {
+   "a": "Forest Park",
+   "b": "Bushkill",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-weight line"
+  },
+  {
+   "a": "Paradise Valley",
+   "b": "Henryville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Henryville",
+   "b": "Analomink",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Analomink",
+   "b": "E. Stroudsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy line stops just short of E. Stroudsburg"
+  },
+  {
+   "a": "Stroudsburg",
+   "b": "E. Stroudsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "E. Stroudsburg",
+   "b": "Marshalls Creek",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Marshalls Creek",
+   "b": "Bushkill",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stroudsburg",
+   "b": "Delaware Water Gap",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Delaware Water Gap",
+   "b": "Shawnee",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shawnee",
+   "b": "Bushkill",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Delaware Water Gap",
+   "b": "Slateford",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Slateford",
+   "b": "Portland",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Portland",
+   "b": "Bethel",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bethel",
+   "b": "Bangor",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium-weight line"
+  },
+  {
+   "a": "Portland",
+   "b": "Columbia",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "bridge"
+  },
+  {
+   "a": "Columbia",
+   "b": "Delaware",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "crowded along river"
+  },
+  {
+   "a": "Columbia",
+   "b": "Warrington",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "unlabeled circle between them"
+  },
+  {
+   "a": "Warrington",
+   "b": "Hainesburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hainesburg",
+   "b": "Blairstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Warrington",
+   "b": "Hope",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Blairstown",
+   "b": "Hope",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Blairstown",
+   "b": "Paulina",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Blairstown",
+   "b": "Stillwater",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Paulina",
+   "b": "Johnsonburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Johnsonburg",
+   "b": "Hope",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Johnsonburg",
+   "b": "Marksboro",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Paulina",
+   "b": "Marksboro",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "branches NE from the Paulina-Johnsonburg road"
+  },
+  {
+   "a": "Hope",
+   "b": "Great Meadow",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  }
+ ]
+}

@@ -1,0 +1,754 @@
+{
+ "tile_id": "rm1924e_r2c1",
+ "map_id": "rm1924_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Accra",
+  "Admire",
+  "Allen",
+  "Alpine",
+  "Andersontown",
+  "Ariosa",
+  "Aspers",
+  "Balfour",
+  "Barnitz",
+  "Bendersville",
+  "Bermudian",
+  "Bigdam",
+  "Biglerville",
+  "Bigmount",
+  "Boiling Springs",
+  "Bonny Brook",
+  "Botts",
+  "Bowlder",
+  "Bowmansdale",
+  "Brandtsville",
+  "Bressler",
+  "Bricklyn",
+  "Carlisle",
+  "Carlisle Jc",
+  "Carlisle Springs",
+  "Center Mills",
+  "Clearspring",
+  "Clifton",
+  "Cly",
+  "Craighead",
+  "D. & M. Jc.",
+  "Davidsburg",
+  "Dillsburg",
+  "Dillsburg Jc.",
+  "Dover",
+  "E. Middletown",
+  "East Berlin",
+  "Eastmont",
+  "Eberts",
+  "Elliottson",
+  "Emigsville",
+  "Enhaut",
+  "Floradale",
+  "Fortney",
+  "Franklintown",
+  "Freys Grove",
+  "Gardners",
+  "Gargol",
+  "Gettysburg Jc.",
+  "Goldsboro or Etters P. O.",
+  "Goodyear",
+  "Grantham",
+  "Grantley",
+  "Graybill",
+  "Guernsey",
+  "Hall",
+  "Hampton",
+  "Hatton",
+  "Heidlersburg",
+  "Henry Clay",
+  "Highspire",
+  "Hilton",
+  "Hogestown",
+  "Hummelstown",
+  "Hunters Run",
+  "Idaville",
+  "Latimore",
+  "Leidighs",
+  "Lemoyne",
+  "Lewisberry",
+  "Lisburn",
+  "Manchester",
+  "Mechanicsburg",
+  "Menallen",
+  "Middlesex",
+  "Middletown",
+  "Middletown Ferry",
+  "Monaghan",
+  "Mooredale",
+  "Moors Mill",
+  "Mt Wolf",
+  "Mt. Holly Springs",
+  "Mt. Top",
+  "Mulberry",
+  "New Cumberland",
+  "New Market",
+  "Newberrytown",
+  "Oberlin",
+  "Ore Br. Jc.",
+  "Plainview",
+  "Roler",
+  "Rossmoyne",
+  "Rossville",
+  "Roundhill",
+  "Royalton",
+  "Rutherford",
+  "Salem Church",
+  "Shepherdstown",
+  "Siddonsburg",
+  "Staley",
+  "Starners",
+  "Starview",
+  "Steelton",
+  "Stoverdale",
+  "Strinestown",
+  "Swam",
+  "Taxville",
+  "Thomasville",
+  "Toland",
+  "Trindle Spring",
+  "Upper Mill",
+  "Uriah",
+  "Wago",
+  "Waltonville",
+  "Weigelstown",
+  "Wellsville",
+  "West York",
+  "White Hill Sta.",
+  "Williams Grove",
+  "Wingert",
+  "Yocumtown",
+  "York",
+  "York Springs",
+  "Yorkhaven",
+  "Zions View"
+ ],
+ "edges": [
+  {
+   "a": "Elliottson",
+   "b": "Carlisle",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "no station circle seen at Elliottson"
+  },
+  {
+   "a": "Carlisle",
+   "b": "Gettysburg Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Gettysburg Jc.",
+   "b": "Middlesex",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Middlesex",
+   "b": "Hogestown",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "station circle beside Hogestown label"
+  },
+  {
+   "a": "Hogestown",
+   "b": "Dillsburg Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Dillsburg Jc.",
+   "b": "Mechanicsburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Mechanicsburg",
+   "b": "Lemoyne",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "two unnamed station circles between (possibly White Hill Sta., Riverton)"
+  },
+  {
+   "a": "Dillsburg Jc.",
+   "b": "Trindle Spring",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Trindle Spring",
+   "b": "Wingert",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Wingert",
+   "b": "Williams Grove",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Williams Grove",
+   "b": "D. & M. Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "D. & M. Jc.",
+   "b": "Dillsburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Gettysburg Jc.",
+   "b": "Bonny Brook",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Bonny Brook",
+   "b": "Craighead",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Craighead",
+   "b": "Carlisle Jc",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Moors Mill",
+   "b": "Carlisle Jc",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "line from Huntsdale/Moors Mill (prev tile); one unnamed station near 'Holly Sprs. R.' label"
+  },
+  {
+   "a": "Carlisle Jc",
+   "b": "Mt. Holly Springs",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Mt. Holly Springs",
+   "b": "Upper Mill",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Upper Mill",
+   "b": "Hunters Run",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Hunters Run",
+   "b": "Goodyear",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Goodyear",
+   "b": "Starners",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Starners",
+   "b": "Idaville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Idaville",
+   "b": "Gardners",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Gardners",
+   "b": "Bendersville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Bendersville",
+   "b": "Aspers",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Aspers",
+   "b": "Center Mills",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Center Mills",
+   "b": "Guernsey",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Guernsey",
+   "b": "Biglerville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Hunters Run",
+   "b": "Toland",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "South Mountain line ('& R.')"
+  },
+  {
+   "a": "Toland",
+   "b": "Henry Clay",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "Henry Clay label split across tiles"
+  },
+  {
+   "a": "Carlisle Jc",
+   "b": "Boiling Springs",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Boiling Springs",
+   "b": "Ore Br. Jc.",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Ore Br. Jc.",
+   "b": "Leidighs",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Leidighs",
+   "b": "Brandtsville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Brandtsville",
+   "b": "D. & M. Jc.",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "D. & M. Jc.",
+   "b": "Grantham",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Grantham",
+   "b": "Bowmansdale",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Bowmansdale",
+   "b": "Rossmoyne",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Rossmoyne",
+   "b": "White Hill Sta.",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "White Hill label ambiguous between this line and the PA line"
+  },
+  {
+   "a": "White Hill Sta.",
+   "b": "Lemoyne",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "one unnamed station (Riverton?) between"
+  },
+  {
+   "a": "Lemoyne",
+   "b": "New Cumberland",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "New Cumberland",
+   "b": "New Market",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "New Market",
+   "b": "Middletown Ferry",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Middletown Ferry",
+   "b": "Goldsboro or Etters P. O.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Goldsboro or Etters P. O.",
+   "b": "Cly",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Cly",
+   "b": "Yorkhaven",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Yorkhaven",
+   "b": "Wago",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Wago",
+   "b": "Mt Wolf",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Mt Wolf",
+   "b": "Emigsville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "Starview circle not on this line"
+  },
+  {
+   "a": "Emigsville",
+   "b": "York",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Steelton",
+   "b": "Bressler",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "PRR/P&R along river; line assignment uncertain"
+  },
+  {
+   "a": "Bressler",
+   "b": "Highspire",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Highspire",
+   "b": "Middletown",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Middletown",
+   "b": "E. Middletown",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high",
+   "note": "P.&R. Middletown-Hummelstown line"
+  },
+  {
+   "a": "E. Middletown",
+   "b": "Freys Grove",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Freys Grove",
+   "b": "Clifton",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Clifton",
+   "b": "Stoverdale",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "Waltonville label between; a parallel second line not resolved"
+  },
+  {
+   "a": "Rutherford",
+   "b": "Hummelstown",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "Hummelstown label cut at top"
+  },
+  {
+   "a": "York",
+   "b": "West York",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "Western Maryland ('MARY.')"
+  },
+  {
+   "a": "West York",
+   "b": "Eberts",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Eberts",
+   "b": "Bricklyn",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "Bricklyn label may belong to the PA/electric line"
+  },
+  {
+   "a": "Bricklyn",
+   "b": "Botts",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Botts",
+   "b": "Thomasville",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "York",
+   "b": "Graybill",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "PA. Hanover line; unnamed circle(s) between, Bricklyn possibly"
+  },
+  {
+   "a": "York",
+   "b": "Grantley",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "PA. line south"
+  },
+  {
+   "a": "Carlisle",
+   "b": "Salem Church",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Salem Church",
+   "b": "Boiling Springs",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "via Ore Br. Jc. area; red line ends at Boiling Springs"
+  },
+  {
+   "a": "Ore Br. Jc.",
+   "b": "Allen",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red branch east from near Ore Br. Jc."
+  },
+  {
+   "a": "Allen",
+   "b": "Trindle Spring",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "passes near Williams Grove label"
+  },
+  {
+   "a": "Trindle Spring",
+   "b": "Mechanicsburg",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mechanicsburg",
+   "b": "Lemoyne",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "two red lines toward Lemoyne; passes White Hill/Riverton area"
+  },
+  {
+   "a": "Carlisle",
+   "b": "Mt. Holly Springs",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line south passes Bonny Brook and Craighead"
+  },
+  {
+   "a": "Lemoyne",
+   "b": "New Cumberland",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Steelton",
+   "b": "Bressler",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bressler",
+   "b": "Highspire",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Highspire",
+   "b": "Middletown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Oberlin",
+   "b": "Enhaut",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Enhaut",
+   "b": "Steelton",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Yorkhaven",
+   "b": "Wago",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Wago",
+   "b": "Manchester",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "passes Mt Wolf"
+  },
+  {
+   "a": "Manchester",
+   "b": "Emigsville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Emigsville",
+   "b": "York",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dover",
+   "b": "Hilton",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hilton",
+   "b": "York",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "passes West York"
+  },
+  {
+   "a": "York",
+   "b": "Graybill",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line parallel to PA Hanover line"
+  }
+ ]
+}

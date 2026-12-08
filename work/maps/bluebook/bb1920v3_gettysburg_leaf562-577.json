@@ -1,0 +1,1026 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1920_vol_3",
+  "year": 1920,
+  "volume": "Official Automobile Blue Book 1920, vol. 3 (Gettysburg Section)",
+  "pages": [
+   515,
+   516,
+   517,
+   518,
+   519,
+   520,
+   521,
+   522,
+   523,
+   524,
+   525,
+   526,
+   527,
+   528,
+   529,
+   530
+  ],
+  "leaves": [
+   562,
+   563,
+   564,
+   565,
+   566,
+   567,
+   568,
+   569,
+   570,
+   571,
+   572,
+   573,
+   574,
+   575,
+   576,
+   577
+  ],
+  "leaf_offset": 47,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5",
+  "skipped_pages": "515 (Gettysburg Chamber of Commerce ad), 516 (Gettysburg points of interest + ads), 518 (ads), 530 (Bedford Section points of interest + city map + ads)"
+ },
+ "routes": [
+  {
+   "route": 491,
+   "origin": "Gettysburg",
+   "destination": "Harrisburg",
+   "total_mi": 36.2,
+   "reverse_route": 484,
+   "surface_text": "Via Heidlersburg, Clear Spring and Dillsburg. First 1.6 miles macadam; then 27.3 miles gravelly dirt, with some stretches of stone; 5.9 miles stone; balance (1.4 miles) macadam. Summary: 3.0 miles macadam; 33.2 miles stone and gravelly dirt. Thru rolling country, with some picturesque sections.",
+   "surface_segments": [
+    [
+     0.0,
+     1.6,
+     "macadam"
+    ],
+    [
+     1.6,
+     28.9,
+     "gravelly dirt, with some stretches of stone"
+    ],
+    [
+     28.9,
+     34.8,
+     "stone"
+    ],
+    [
+     34.8,
+     36.2,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Gettysburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 517
+    },
+    {
+     "name": "Heidlersburg",
+     "cum_mi": 9.5,
+     "kind": "step",
+     "page": 517
+    },
+    {
+     "name": "York Spring",
+     "cum_mi": 13.7,
+     "kind": "step",
+     "page": 517
+    },
+    {
+     "name": "Clear Spring",
+     "cum_mi": 18.2,
+     "kind": "step",
+     "page": 517
+    },
+    {
+     "name": "Dillsburg",
+     "cum_mi": 22.4,
+     "kind": "step",
+     "page": 517
+    },
+    {
+     "name": "Shepherdstown",
+     "cum_mi": 27.5,
+     "kind": "thru",
+     "page": 517
+    },
+    {
+     "name": "Lemoyne",
+     "cum_mi": 35.0,
+     "kind": "step",
+     "page": 517
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 36.2,
+     "kind": "step",
+     "page": 517
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 492,
+   "origin": "Gettysburg",
+   "destination": "Lancaster",
+   "total_mi": 53.1,
+   "reverse_route": 259,
+   "surface_text": "Via York and Columbia. Macadam all the way. This is a section of the Lincoln highway, thru excellent rolling farming country. The bridge crossing the Susquehanna river from Wrightsville to Columbia on this route is 1.2 miles long.",
+   "surface_segments": [
+    [
+     0.0,
+     53.1,
+     "Macadam all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Gettysburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 517
+    },
+    {
+     "name": "New Oxford",
+     "cum_mi": 9.9,
+     "kind": "step",
+     "page": 519
+    },
+    {
+     "name": "Abbottstown",
+     "cum_mi": 14.0,
+     "kind": "step",
+     "page": 519
+    },
+    {
+     "name": "Thomasville",
+     "cum_mi": 21.8,
+     "kind": "step",
+     "page": 519
+    },
+    {
+     "name": "York",
+     "cum_mi": 29.0,
+     "kind": "step",
+     "page": 519
+    },
+    {
+     "name": "Hallam",
+     "cum_mi": 36.3,
+     "kind": "step",
+     "page": 519
+    },
+    {
+     "name": "Wrightsville",
+     "cum_mi": 40.5,
+     "kind": "step",
+     "page": 519
+    },
+    {
+     "name": "Columbia",
+     "cum_mi": 42.3,
+     "kind": "step",
+     "page": 519
+    },
+    {
+     "name": "Mountville",
+     "cum_mi": 46.4,
+     "kind": "step",
+     "page": 520
+    },
+    {
+     "name": "Lancaster",
+     "cum_mi": 53.1,
+     "kind": "step",
+     "page": 520
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 495,
+   "origin": "Gettysburg",
+   "destination": "Baltimore",
+   "total_mi": 52.6,
+   "reverse_route": 774,
+   "surface_text": "Via Littlestown, Westminster and Reisterstown. First 12 miles macadam; next 6.7 miles stony gravel; 4.0 miles concrete; 13.6 miles macadam; 7.7 miles concrete and 8.6 miles macadam. Summary: 11.7 miles concrete; 34.2 miles macadam; 6.7 miles stony gravel. The 6.7 miles of gravel is to be concreted and when this is accomplished this will be the best route between the above terminals. At present it is rough but passable even in wet weather. Runs thru part of the Gettysburg battlefield and then thru a rolling and hilly farming country to Baltimore. Connects at Westminster with Route 497 to Washington. Route 500 to Emmitsburg combined with Route 512 to Baltimore offers a longer option.",
+   "surface_segments": [
+    [
+     0.0,
+     12.0,
+     "macadam"
+    ],
+    [
+     12.0,
+     18.7,
+     "stony gravel"
+    ],
+    [
+     18.7,
+     22.7,
+     "concrete"
+    ],
+    [
+     22.7,
+     36.3,
+     "macadam"
+    ],
+    [
+     36.3,
+     44.0,
+     "concrete"
+    ],
+    [
+     44.0,
+     52.6,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Gettysburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 520,
+     "state": "PA"
+    },
+    {
+     "name": "Mt. Zion",
+     "cum_mi": 2.9,
+     "kind": "thru",
+     "page": 520
+    },
+    {
+     "name": "Littlestown",
+     "cum_mi": 10.0,
+     "kind": "step",
+     "page": 520,
+     "state": "PA"
+    },
+    {
+     "name": "Silver Run",
+     "cum_mi": 14.9,
+     "kind": "thru",
+     "page": 520,
+     "state": "MD"
+    },
+    {
+     "name": "Union Mills",
+     "cum_mi": 16.5,
+     "kind": "thru",
+     "page": 520
+    },
+    {
+     "name": "Westminster",
+     "cum_mi": 23.5,
+     "kind": "step",
+     "page": 520
+    },
+    {
+     "name": "Clearfield",
+     "cum_mi": 26.4,
+     "kind": "thru",
+     "page": 520
+    },
+    {
+     "name": "Reese",
+     "cum_mi": 27.6,
+     "kind": "thru",
+     "page": 520
+    },
+    {
+     "name": "Finksburg",
+     "cum_mi": 31.8,
+     "kind": "step",
+     "page": 520
+    },
+    {
+     "name": "Reisterstown",
+     "cum_mi": 35.6,
+     "kind": "step",
+     "page": 521
+    },
+    {
+     "name": "Pleasant Hill",
+     "cum_mi": 38.9,
+     "kind": "thru",
+     "page": 521
+    },
+    {
+     "name": "Turnpike",
+     "cum_mi": 41.2,
+     "kind": "thru",
+     "page": 521,
+     "note": "'Cross RR at Turnpike 41.2' (bold locality name)"
+    },
+    {
+     "name": "Pikesville",
+     "cum_mi": 44.0,
+     "kind": "step",
+     "page": 521
+    },
+    {
+     "name": "Baltimore",
+     "cum_mi": 52.6,
+     "kind": "step",
+     "page": 521,
+     "state": "MD"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 497,
+   "origin": "Westminster",
+   "destination": "Washington",
+   "total_mi": 58.0,
+   "reverse_route": 818,
+   "surface_text": "Via Johnstown, W. Friendship, Cooksville and Olney. Macadam to Olney; dirt to Cooksville; balance macadam. Thru hilly farming country.",
+   "surface_segments": [
+    [
+     0.0,
+     58.0,
+     "Macadam to Olney; dirt to Cooksville; balance macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Westminster",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 521,
+     "state": "MD"
+    },
+    {
+     "name": "Smallwood",
+     "cum_mi": 4.9,
+     "kind": "step",
+     "page": 521
+    },
+    {
+     "name": "Bird Hill",
+     "cum_mi": 6.7,
+     "kind": "thru",
+     "page": 521
+    },
+    {
+     "name": "Gamber",
+     "cum_mi": 9.3,
+     "kind": "thru",
+     "page": 521
+    },
+    {
+     "name": "Eldersburg",
+     "cum_mi": 14.4,
+     "kind": "thru",
+     "page": 521
+    },
+    {
+     "name": "Sykesville",
+     "cum_mi": 17.5,
+     "kind": "step",
+     "page": 521
+    },
+    {
+     "name": "W. Friendship",
+     "cum_mi": 22.2,
+     "kind": "step",
+     "page": 521
+    },
+    {
+     "name": "Cooksville",
+     "cum_mi": 25.9,
+     "kind": "step",
+     "page": 521
+    },
+    {
+     "name": "Glenwood",
+     "cum_mi": 28.2,
+     "kind": "thru",
+     "page": 521
+    },
+    {
+     "name": "Brookeville",
+     "cum_mi": 36.7,
+     "kind": "step",
+     "page": 521
+    },
+    {
+     "name": "Olney",
+     "cum_mi": 38.9,
+     "kind": "step",
+     "page": 521
+    },
+    {
+     "name": "Norbeck",
+     "cum_mi": 41.9,
+     "kind": "thru",
+     "page": 521
+    },
+    {
+     "name": "Wheaton",
+     "cum_mi": 47.3,
+     "kind": "thru",
+     "page": 521
+    },
+    {
+     "name": "Silver Spring",
+     "cum_mi": 51.2,
+     "kind": "thru",
+     "page": 521,
+     "state": "MD"
+    },
+    {
+     "name": "Brightwood",
+     "cum_mi": 53.5,
+     "kind": "step",
+     "page": 521,
+     "state": "DC"
+    },
+    {
+     "name": "Washington",
+     "cum_mi": 58.0,
+     "kind": "step",
+     "page": 522,
+     "state": "DC"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Surface summary lists Olney before Cooksville although Cooksville (25.9) comes before Olney (38.9) on the route (apparently written in the reverse direction), so it is kept as one route-level segment. 'Johnstown' in the summary is not in the step text"
+   }
+  },
+  {
+   "route": 500,
+   "origin": "Gettysburg",
+   "destination": "Washington",
+   "total_mi": 88.2,
+   "reverse_route": 816,
+   "surface_text": "Via Frederick, Ridgeville and Rockville. First 7.5 miles macadam; then 5.3 miles gravel and dirt; balance macadam and concrete. Summary: 84.3 miles macadam and concrete; 5.3 miles gravel and dirt. Thru hilly farming country, traversing part of battlefield.",
+   "surface_segments": [
+    [
+     0.0,
+     7.5,
+     "macadam"
+    ],
+    [
+     7.5,
+     12.8,
+     "gravel and dirt"
+    ],
+    [
+     12.8,
+     88.2,
+     "macadam and concrete"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Gettysburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 522,
+     "state": "PA"
+    },
+    {
+     "name": "Emmitsburg",
+     "cum_mi": 13.3,
+     "kind": "step",
+     "page": 522,
+     "state": "MD"
+    },
+    {
+     "name": "St. Marys City",
+     "cum_mi": 16.0,
+     "kind": "thru",
+     "page": 522
+    },
+    {
+     "name": "Thurmont",
+     "cum_mi": 21.0,
+     "kind": "step",
+     "page": 522
+    },
+    {
+     "name": "Catoctin",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 522,
+     "note": "'Right-hand diagonal road; bear right. Thru Catoctin.' at 21.1 - no mileage printed for Catoctin"
+    },
+    {
+     "name": "Lewistown",
+     "cum_mi": 27.8,
+     "kind": "step",
+     "page": 522
+    },
+    {
+     "name": "Harmony Grove",
+     "cum_mi": 25.0,
+     "kind": "thru",
+     "page": 522,
+     "note": "printed 25.0 ('Cross RR at Harmony Grove 25.0') in the 28.0-34.7 step; breaks increasing order - misprint (also 'Cross RR 17.9' after Lewistown 27.8)"
+    },
+    {
+     "name": "Frederick",
+     "cum_mi": 37.0,
+     "kind": "step",
+     "page": 523,
+     "state": "MD"
+    },
+    {
+     "name": "Washington",
+     "cum_mi": 88.2,
+     "kind": "step",
+     "page": 523,
+     "state": "DC",
+     "via_other_route": true,
+     "printed_mi": 88.2,
+     "note": "'follow Route 750 (from mileage 0.0 at Frederick to 51.2) balance of the way'; printed 88.2 already from the route origin (37.0 + 51.2)"
+    }
+   ],
+   "checks": {
+    "cum_increasing": false,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "cum_increasing false only because of the misprinted Harmony Grove 25.0 (see place note). Summary miles (84.3 + 5.3 = 89.6) do not add to 88.2; segments use the per-stretch figures. Camp Colt (5.0) and Rose Hill Manor (35.5) omitted as non-places; Ridgeville and Rockville lie on Route 750 and are not printed here"
+   }
+  },
+  {
+   "route": 505,
+   "origin": "Gettysburg",
+   "destination": "Hagerstown",
+   "total_mi": 34.0,
+   "reverse_route": 746,
+   "surface_text": "Via Fairfield, Blue Ridge Summit and Waynesboro. First 1.6 miles macadam; then 9.3 miles gravelly dirt; 5.7 miles stone; 2.9 miles gravel; 12.8 miles stone; balance (1.7 miles) macadam. Summary: 12.2 miles gravelly dirt and gravel; 18.5 miles stone; 3.3 miles macadam. Thru hilly country, with long, easy climb over Blue Ridge mountains.",
+   "surface_segments": [
+    [
+     0.0,
+     1.6,
+     "macadam"
+    ],
+    [
+     1.6,
+     10.9,
+     "gravelly dirt"
+    ],
+    [
+     10.9,
+     16.6,
+     "stone"
+    ],
+    [
+     16.6,
+     19.5,
+     "gravel"
+    ],
+    [
+     19.5,
+     32.3,
+     "stone"
+    ],
+    [
+     32.3,
+     34.0,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Gettysburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 523,
+     "state": "PA"
+    },
+    {
+     "name": "Fairfield",
+     "cum_mi": 8.2,
+     "kind": "step",
+     "page": 523
+    },
+    {
+     "name": "Fountaindale",
+     "cum_mi": 12.9,
+     "kind": "thru",
+     "page": 524
+    },
+    {
+     "name": "Charmian",
+     "cum_mi": 15.2,
+     "kind": "thru",
+     "page": 524,
+     "note": "'Cross RR at Charmian P. O.'"
+    },
+    {
+     "name": "Blue Ridge Summit",
+     "cum_mi": 15.6,
+     "kind": "step",
+     "page": 524
+    },
+    {
+     "name": "Rouzerville",
+     "cum_mi": 18.7,
+     "kind": "step",
+     "page": 524
+    },
+    {
+     "name": "Waynesboro",
+     "cum_mi": 21.9,
+     "kind": "step",
+     "page": 524,
+     "state": "PA"
+    },
+    {
+     "name": "Leitersburg",
+     "cum_mi": 27.2,
+     "kind": "step",
+     "page": 524,
+     "state": "MD"
+    },
+    {
+     "name": "Hagerstown",
+     "cum_mi": 34.0,
+     "kind": "step",
+     "page": 524
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 507,
+   "origin": "Gettysburg",
+   "destination": "Bedford",
+   "total_mi": 79.9,
+   "reverse_route": 511,
+   "surface_text": "Via Chambersburg, McConnellsburg and Everett. Macadam to Harrisonville; then 2 miles concrete; balance 25.4 miles macadam. This route runs entirely thru the mountains, affording many beautiful views. A heavy climb is encountered over Cove mountain between Ft. Louden and McConnellsburg.",
+   "surface_segments": [
+    [
+     0.0,
+     52.4,
+     "Macadam"
+    ],
+    [
+     52.4,
+     54.4,
+     "concrete"
+    ],
+    [
+     54.4,
+     79.9,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Gettysburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 524
+    },
+    {
+     "name": "Seven Stars",
+     "cum_mi": 4.0,
+     "kind": "thru",
+     "page": 524
+    },
+    {
+     "name": "McKnightstown",
+     "cum_mi": 5.8,
+     "kind": "thru",
+     "page": 524
+    },
+    {
+     "name": "Cashtown",
+     "cum_mi": 7.7,
+     "kind": "thru",
+     "page": 524
+    },
+    {
+     "name": "Caledonia",
+     "cum_mi": 16.7,
+     "kind": "thru",
+     "page": 524
+    },
+    {
+     "name": "Fayetteville",
+     "cum_mi": 18.4,
+     "kind": "step",
+     "page": 524
+    },
+    {
+     "name": "Chambersburg",
+     "cum_mi": 24.5,
+     "kind": "step",
+     "page": 525
+    },
+    {
+     "name": "St. Thomas",
+     "cum_mi": 31.9,
+     "kind": "step",
+     "page": 525
+    },
+    {
+     "name": "Ft. Loudon",
+     "cum_mi": 38.0,
+     "kind": "step",
+     "page": 525
+    },
+    {
+     "name": "McConnellsburg",
+     "cum_mi": 46.0,
+     "kind": "step",
+     "page": 525
+    },
+    {
+     "name": "Harrisonville",
+     "cum_mi": 52.4,
+     "kind": "thru",
+     "page": 525
+    },
+    {
+     "name": "Saluvia",
+     "cum_mi": 54.5,
+     "kind": "thru",
+     "page": 526,
+     "note": "'Pass Saluvia P. O. on right 54.5'"
+    },
+    {
+     "name": "Breezewood",
+     "cum_mi": 64.7,
+     "kind": "thru",
+     "page": 526
+    },
+    {
+     "name": "Everett",
+     "cum_mi": 72.0,
+     "kind": "step",
+     "page": 526
+    },
+    {
+     "name": "Bedford",
+     "cum_mi": 79.9,
+     "kind": "step",
+     "page": 526
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Harrisonville breakpoint taken from its printed mileage 52.4 (last stretch 25.5 vs 25.4 printed). Tuscarawa Summit (42.5, mountain summit), Mt. Dallas Sta. (73.2) and 'Cliffs, end of road' (78.6, not set as a place name) omitted"
+   }
+  },
+  {
+   "route": 508,
+   "origin": "Everett",
+   "destination": "Altoona",
+   "total_mi": 40.3,
+   "reverse_route": 538,
+   "surface_text": "Via Loysburg, Woodbury, Roaring Spring and Hollidaysburg. First mile stone; then 7.8 miles gravel and shale; 1.8 miles stony dirt; 28.6 miles macadam (dirt road to be improved). Road winds thru a mountainous country, following a valley most of the way. Best connection for those coming from the east on the Lincoln highway. Connects at Hollidaysburg with Routes to Johnstown, Ebensburg and Pittsburgh.",
+   "surface_segments": [
+    [
+     0.0,
+     1.0,
+     "stone"
+    ],
+    [
+     1.0,
+     8.8,
+     "gravel and shale"
+    ],
+    [
+     8.8,
+     10.6,
+     "stony dirt"
+    ],
+    [
+     10.6,
+     39.2,
+     "macadam (dirt road to be improved)"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Everett",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 526
+    },
+    {
+     "name": "Loysburg",
+     "cum_mi": 12.5,
+     "kind": "step",
+     "page": 526
+    },
+    {
+     "name": "Woodbury",
+     "cum_mi": 17.2,
+     "kind": "thru",
+     "page": 526
+    },
+    {
+     "name": "Roaring Spring",
+     "cum_mi": 25.2,
+     "kind": "step",
+     "page": 526
+    },
+    {
+     "name": "McKee",
+     "cum_mi": 27.1,
+     "kind": "step",
+     "page": 526
+    },
+    {
+     "name": "Hollidaysburg",
+     "cum_mi": 33.1,
+     "kind": "step",
+     "page": 527
+    },
+    {
+     "name": "Altoona",
+     "cum_mi": 40.3,
+     "kind": "step",
+     "page": 527
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": false,
+    "note": "printed stretches sum to 39.2, 1.1 mi short of the 40.3 total, so segments do not tile"
+   }
+  },
+  {
+   "route": 509,
+   "origin": "Gettysburg",
+   "destination": "Millerstown",
+   "total_mi": 60.3,
+   "reverse_route": 537,
+   "surface_text": "Via Biglerville, Mt. Holly Springs, Carlisle, New Bloomfield and Newport. First 3.7 miles macadam; then 2.9 miles shale; 0.6 miles macadam; 1.4 miles shale; 1.6 miles macadam; 12.6 miles shale and gravel; 7.8 miles macadam and stone; 24.4 miles shale and gravel; 1.5 miles macadam; balance (3.8 miles) gravel. Summary: 15.2 miles macadam; 3.8 miles gravel; 41.3 miles shale and gravel. Road winds thru a hilly farming country, no steep or long grades. Connects at Carlisle with Route 744 to Harrisburg and at Millerstown with Route 487 to Altoona and Route 536 to Liverpool, where connection can be made with Route 471 to Williamsport.",
+   "surface_segments": [
+    [
+     0.0,
+     3.7,
+     "macadam"
+    ],
+    [
+     3.7,
+     6.6,
+     "shale"
+    ],
+    [
+     6.6,
+     7.2,
+     "macadam"
+    ],
+    [
+     7.2,
+     8.6,
+     "shale"
+    ],
+    [
+     8.6,
+     10.2,
+     "macadam"
+    ],
+    [
+     10.2,
+     22.8,
+     "shale and gravel"
+    ],
+    [
+     22.8,
+     30.6,
+     "macadam and stone"
+    ],
+    [
+     30.6,
+     55.0,
+     "shale and gravel"
+    ],
+    [
+     55.0,
+     56.5,
+     "macadam"
+    ],
+    [
+     56.5,
+     60.3,
+     "gravel"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Gettysburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 527
+    },
+    {
+     "name": "Biglerville",
+     "cum_mi": 6.9,
+     "kind": "step",
+     "page": 527
+    },
+    {
+     "name": "Elk Horn",
+     "cum_mi": 10.6,
+     "kind": "step",
+     "page": 527
+    },
+    {
+     "name": "Gardners",
+     "cum_mi": 14.6,
+     "kind": "thru",
+     "page": 528
+    },
+    {
+     "name": "Idaville",
+     "cum_mi": 15.3,
+     "kind": "thru",
+     "page": 528
+    },
+    {
+     "name": "Goodyear",
+     "cum_mi": 17.5,
+     "kind": "thru",
+     "page": 528
+    },
+    {
+     "name": "Mt. Holly Springs",
+     "cum_mi": 22.8,
+     "kind": "step",
+     "page": 528
+    },
+    {
+     "name": "Carlisle",
+     "cum_mi": 28.8,
+     "kind": "step",
+     "page": 528
+    },
+    {
+     "name": "Carlisle Springs",
+     "cum_mi": 33.9,
+     "kind": "step",
+     "page": 529
+    },
+    {
+     "name": "Shermans Dale",
+     "cum_mi": 39.6,
+     "kind": "step",
+     "page": 529
+    },
+    {
+     "name": "New Bloomfield",
+     "cum_mi": 48.9,
+     "kind": "step",
+     "page": 529
+    },
+    {
+     "name": "Newport",
+     "cum_mi": 54.8,
+     "kind": "step",
+     "page": 529
+    },
+    {
+     "name": "Millerstown",
+     "cum_mi": 60.3,
+     "kind": "step",
+     "page": 529
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "non-place step lines on page 527 print 12.6 then 12.0 (break order; intermediates 0.6 and 1.4 after Elk Horn 10.6 imply 11.2, and 12.0 = 14.9 - 2.9); place mileages unaffected"
+   }
+  }
+ ]
+}

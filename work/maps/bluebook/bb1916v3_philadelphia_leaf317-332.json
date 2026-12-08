@@ -1,0 +1,598 @@
+{
+ "source": {
+  "ia_id": "baskes_gv1024_a92_1916_v_3",
+  "year": 1916,
+  "volume": "Official Automobile Blue Book 1916, vol. 3 (Philadelphia Section; Eastern Shore of Maryland Section from p292)",
+  "pages": [
+   284,
+   285,
+   286,
+   287,
+   288,
+   289,
+   290,
+   291,
+   292,
+   293,
+   294,
+   295
+  ],
+  "leaves": [
+   317,
+   318,
+   319,
+   320,
+   321,
+   322,
+   323,
+   324,
+   325,
+   326,
+   327,
+   328,
+   329,
+   330,
+   331,
+   332
+  ],
+  "leaf_offset": 33,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5",
+  "skipped_pages": "p286 Wilmington city map and ads; leaves 322-325 unnumbered Atlantic Gasoline ad inserts (incl. 2-leaf road map); p292 Eastern Shore index map. Leaf offset 33 for leaves 317-321 (pp284-288), 37 for leaves 326-332 (pp289-295)"
+ },
+ "routes": [
+  {
+   "route": 274,
+   "continuation": true,
+   "origin": null,
+   "destination": null,
+   "total_mi": 104.8,
+   "reverse_route": null,
+   "places": [
+    {
+     "name": "Darby",
+     "cum_mi": 8.0,
+     "kind": "step",
+     "page": 284
+    },
+    {
+     "name": "Norwood",
+     "cum_mi": 10.9,
+     "kind": "step",
+     "page": 285
+    },
+    {
+     "name": "Chester",
+     "cum_mi": 15.4,
+     "kind": "step",
+     "page": 285
+    },
+    {
+     "name": "Marcus Hook",
+     "cum_mi": 19.3,
+     "kind": "step",
+     "page": 285,
+     "state": "PA"
+    },
+    {
+     "name": "Wilmington",
+     "cum_mi": 28.2,
+     "kind": "step",
+     "page": 287,
+     "state": "DE"
+    },
+    {
+     "name": "Newark",
+     "cum_mi": 42.0,
+     "kind": "step",
+     "page": 287,
+     "state": "DE"
+    },
+    {
+     "name": "Elkton",
+     "cum_mi": 48.7,
+     "kind": "step",
+     "page": 288,
+     "state": "MD"
+    },
+    {
+     "name": "North East",
+     "cum_mi": 54.7,
+     "kind": "step",
+     "page": 288
+    },
+    {
+     "name": "Charlestown",
+     "cum_mi": 57.8,
+     "kind": "step",
+     "page": 288
+    },
+    {
+     "name": "Principio Furnace",
+     "cum_mi": 61.1,
+     "kind": "step",
+     "page": 288
+    },
+    {
+     "name": "Perryville",
+     "cum_mi": 63.9,
+     "kind": "step",
+     "page": 288
+    },
+    {
+     "name": "Havre de Grace",
+     "cum_mi": 64.8,
+     "kind": "step",
+     "page": 288
+    },
+    {
+     "name": "Aberdeen",
+     "cum_mi": 70.2,
+     "kind": "step",
+     "page": 289
+    },
+    {
+     "name": "Churchville",
+     "cum_mi": 76.4,
+     "kind": "step",
+     "page": 289
+    },
+    {
+     "name": "Bel Air",
+     "cum_mi": 81.8,
+     "kind": "step",
+     "page": 289
+    },
+    {
+     "name": "Kingsville",
+     "cum_mi": 89.2,
+     "kind": "step",
+     "page": 289
+    },
+    {
+     "name": "Baltimore",
+     "cum_mi": 104.8,
+     "kind": "step",
+     "page": 290
+    }
+   ],
+   "note": "continued from page 283 (previous shard; header Philadelphia to Baltimore 104.8 m.). Fernwood Sta., Elsmere Sta., Marshalltown Sta. omitted. Leaves 322-325 are unnumbered Atlantic Gasoline ad/map inserts.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": false
+   }
+  },
+  {
+   "route": 274,
+   "variant": "a",
+   "origin": "Newark",
+   "destination": "Bel Air",
+   "total_mi": 41.6,
+   "reverse_route": null,
+   "surface_text": "",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Newark",
+     "cum_mi": 0.0,
+     "kind": "thru",
+     "page": 290,
+     "printed_mi": 42.0
+    },
+    {
+     "name": "Fair Hill",
+     "cum_mi": 6.4,
+     "kind": "thru",
+     "page": 290,
+     "printed_mi": 48.4
+    },
+    {
+     "name": "Calvert",
+     "cum_mi": 12.6,
+     "kind": "thru",
+     "page": 290,
+     "printed_mi": 54.6
+    },
+    {
+     "name": "Rising Sun",
+     "cum_mi": 17.0,
+     "kind": "thru",
+     "page": 290,
+     "printed_mi": 59.0
+    },
+    {
+     "name": "Conowingo",
+     "cum_mi": 25.1,
+     "kind": "thru",
+     "page": 290,
+     "printed_mi": 67.1
+    },
+    {
+     "name": "Berkeley P. O.",
+     "cum_mi": 27.4,
+     "kind": "thru",
+     "page": 290,
+     "printed_mi": 69.4
+    },
+    {
+     "name": "Bel Air",
+     "cum_mi": 41.6,
+     "kind": "thru",
+     "page": 290,
+     "printed_mi": 83.6
+    }
+   ],
+   "note": "Note (a) variant Newark to Bel Air (via Fair Hill, Rising Sun, Conowingo); printed mileages continue Route 274 figures (Newark 42.0, Bel Air 83.6; then 'Reset odometer at 87.9 and follow regular route'); cum_mi rebased to 0.0 at Newark, total_mi computed as 83.6-42.0; no surface summary printed",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": false
+   }
+  },
+  {
+   "route": 275,
+   "origin": "Coatesville",
+   "destination": "Bel Air",
+   "total_mi": 54.3,
+   "reverse_route": 647,
+   "surface_text": "A connecting route for motorists from the East and North wishing to avoid Philadelphia. Fair-to-good dirt; some macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     54.3,
+     "Fair-to-good dirt; some macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Coatesville",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 290,
+     "state": "PA"
+    },
+    {
+     "name": "Parkesburg",
+     "cum_mi": 5.9,
+     "kind": "step",
+     "page": 290
+    },
+    {
+     "name": "Atglen",
+     "cum_mi": 9.4,
+     "kind": "step",
+     "page": 291
+    },
+    {
+     "name": "Christiana",
+     "cum_mi": 10.6,
+     "kind": "step",
+     "page": 291
+    },
+    {
+     "name": "Smyrna",
+     "cum_mi": 13.2,
+     "kind": "thru",
+     "page": 291
+    },
+    {
+     "name": "Green Tree",
+     "cum_mi": 16.2,
+     "kind": "step",
+     "page": 291
+    },
+    {
+     "name": "Quarryville",
+     "cum_mi": 21.7,
+     "kind": "step",
+     "page": 291
+    },
+    {
+     "name": "Mechanic Grove",
+     "cum_mi": 25.3,
+     "kind": "step",
+     "page": 291
+    },
+    {
+     "name": "Wakefield P. O.",
+     "cum_mi": 31.6,
+     "kind": "thru",
+     "page": 291
+    },
+    {
+     "name": "Pleasant Grove",
+     "cum_mi": 34.7,
+     "kind": "step",
+     "page": 291,
+     "state": "PA"
+    },
+    {
+     "name": "Pilot",
+     "cum_mi": 36.7,
+     "kind": "thru",
+     "page": 291,
+     "state": "MD"
+    },
+    {
+     "name": "Conowingo",
+     "cum_mi": 38.4,
+     "kind": "step",
+     "page": 291
+    },
+    {
+     "name": "Berkley",
+     "cum_mi": 40.6,
+     "kind": "thru",
+     "page": 291
+    },
+    {
+     "name": "Bel Air",
+     "cum_mi": 54.3,
+     "kind": "step",
+     "page": 291,
+     "state": "MD"
+    }
+   ],
+   "note": "Eldora Sta. 30.3 omitted (station).",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 276,
+   "origin": "Wilmington",
+   "destination": "Easton",
+   "total_mi": 89.6,
+   "reverse_route": null,
+   "reverse_route_label": "276R",
+   "surface_text": "A very attractive trip thru a splendid farming country, dotted with large estates and delightful old houses. Macadam and shell road.",
+   "surface_segments": [
+    [
+     0.0,
+     89.6,
+     "Macadam and shell road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Wilmington",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 293,
+     "state": "DE"
+    },
+    {
+     "name": "Kirkwood",
+     "cum_mi": 14.8,
+     "kind": "step",
+     "page": 293
+    },
+    {
+     "name": "Mt. Pleasant",
+     "cum_mi": 19.8,
+     "kind": "step",
+     "page": 293
+    },
+    {
+     "name": "Middletown",
+     "cum_mi": 24.0,
+     "kind": "step",
+     "page": 293,
+     "state": "DE"
+    },
+    {
+     "name": "Warwick",
+     "cum_mi": 28.0,
+     "kind": "step",
+     "page": 293,
+     "state": "MD"
+    },
+    {
+     "name": "Cecilton",
+     "cum_mi": 33.2,
+     "kind": "step",
+     "page": 294
+    },
+    {
+     "name": "Fredericktown",
+     "cum_mi": 36.2,
+     "kind": "thru",
+     "page": 294
+    },
+    {
+     "name": "Georgetown",
+     "cum_mi": 36.6,
+     "kind": "thru",
+     "page": 294
+    },
+    {
+     "name": "Galena",
+     "cum_mi": 38.2,
+     "kind": "step",
+     "page": 294
+    },
+    {
+     "name": "Locust Grove",
+     "cum_mi": 42.2,
+     "kind": "step",
+     "page": 294
+    },
+    {
+     "name": "Kennedyville",
+     "cum_mi": 45.4,
+     "kind": "thru",
+     "page": 294
+    },
+    {
+     "name": "Chestertown",
+     "cum_mi": 53.5,
+     "kind": "step",
+     "page": 294
+    },
+    {
+     "name": "Church Hill",
+     "cum_mi": 60.2,
+     "kind": "thru",
+     "page": 294
+    },
+    {
+     "name": "Centerville",
+     "cum_mi": 69.0,
+     "kind": "step",
+     "page": 294
+    },
+    {
+     "name": "Wye Mills",
+     "cum_mi": 76.4,
+     "kind": "step",
+     "page": 294
+    },
+    {
+     "name": "Longwoods",
+     "cum_mi": 83.3,
+     "kind": "step",
+     "page": 294
+    },
+    {
+     "name": "Easton",
+     "cum_mi": 89.6,
+     "kind": "step",
+     "page": 294
+    }
+   ],
+   "note": "reverse route printed as No. 276R (lettered; integer field left null). State Road Station 7.9 omitted. Page 294 running header reads 'Route 276 R'. Page 292 is the Eastern Shore index map; p293 opens with an Eastern Shore description (skipped).",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 276,
+   "route_label": "276R",
+   "route_suffix": "R",
+   "origin": "Easton",
+   "destination": "Wilmington",
+   "total_mi": 89.6,
+   "reverse_route": 276,
+   "surface_text": "Macadam and shell road. A very pretty trip through a splendid farming country, dotted with many large estates and old houses.",
+   "surface_segments": [
+    [
+     0.0,
+     89.6,
+     "Macadam and shell road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 294,
+     "state": "MD"
+    },
+    {
+     "name": "Longwoods",
+     "cum_mi": 6.3,
+     "kind": "step",
+     "page": 294
+    },
+    {
+     "name": "Wye Mills",
+     "cum_mi": 13.2,
+     "kind": "step",
+     "page": 295
+    },
+    {
+     "name": "Centerville",
+     "cum_mi": 20.6,
+     "kind": "step",
+     "page": 295
+    },
+    {
+     "name": "Church Hill",
+     "cum_mi": 29.4,
+     "kind": "thru",
+     "page": 295
+    },
+    {
+     "name": "Chestertown",
+     "cum_mi": 36.1,
+     "kind": "step",
+     "page": 295
+    },
+    {
+     "name": "Kennedyville",
+     "cum_mi": 44.2,
+     "kind": "step",
+     "page": 295
+    },
+    {
+     "name": "Locust Grove",
+     "cum_mi": 47.4,
+     "kind": "step",
+     "page": 295
+    },
+    {
+     "name": "Galena",
+     "cum_mi": 51.4,
+     "kind": "step",
+     "page": 295
+    },
+    {
+     "name": "Georgetown",
+     "cum_mi": 53.0,
+     "kind": "step",
+     "page": 295
+    },
+    {
+     "name": "Fredericktown",
+     "cum_mi": 53.4,
+     "kind": "thru",
+     "page": 295
+    },
+    {
+     "name": "Cecilton",
+     "cum_mi": 56.4,
+     "kind": "step",
+     "page": 295
+    },
+    {
+     "name": "Warwick",
+     "cum_mi": 61.6,
+     "kind": "step",
+     "page": 295,
+     "state": "MD"
+    },
+    {
+     "name": "Middletown",
+     "cum_mi": 65.6,
+     "kind": "step",
+     "page": 295,
+     "state": "DE"
+    },
+    {
+     "name": "Mt. Pleasant",
+     "cum_mi": 69.8,
+     "kind": "step",
+     "page": 295
+    },
+    {
+     "name": "Kirkwood",
+     "cum_mi": 74.8,
+     "kind": "step",
+     "page": 295
+    }
+   ],
+   "note": "printed as Route 276R (lettered route number, reverse of 276). Continues past page 295 (last line: RR. bridge 85.4); Wilmington not on these pages. State Road Sta. 81.7 omitted.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "segments_tile": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,1030 @@
+{
+ "source": {
+  "ia_id": "baskes_gv1024_a92_1916_v_3",
+  "year": 1916,
+  "volume": "Official Automobile Blue Book 1916, vol. 3",
+  "pages": [
+   510,
+   511,
+   512,
+   513,
+   514,
+   515,
+   516,
+   517,
+   518,
+   519,
+   520,
+   521,
+   522
+  ],
+  "leaf_offset": 37,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5"
+ },
+ "routes": [
+  {
+   "route": 463,
+   "continuation": true,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "places": [
+    {
+     "name": "Palmyra",
+     "cum_mi": 16.1,
+     "kind": "step",
+     "page": 510
+    },
+    {
+     "name": "Annville",
+     "cum_mi": 20.6,
+     "kind": "thru",
+     "page": 510
+    },
+    {
+     "name": "Lebanon",
+     "cum_mi": 25.4,
+     "kind": "step",
+     "page": 510
+    },
+    {
+     "name": "Avon",
+     "cum_mi": 27.5,
+     "kind": "thru",
+     "page": 510
+    },
+    {
+     "name": "Myerstown",
+     "cum_mi": 32.4,
+     "kind": "step",
+     "page": 510
+    },
+    {
+     "name": "Waterloo",
+     "cum_mi": 36.3,
+     "kind": "thru",
+     "page": 510
+    },
+    {
+     "name": "Womelsdorf",
+     "cum_mi": 39.1,
+     "kind": "thru",
+     "page": 510
+    },
+    {
+     "name": "Robesonia",
+     "cum_mi": 41.8,
+     "kind": "thru",
+     "page": 510
+    },
+    {
+     "name": "Wernersville",
+     "cum_mi": 45.2,
+     "kind": "step",
+     "page": 510
+    },
+    {
+     "name": "Sinking Springs",
+     "cum_mi": 48.2,
+     "kind": "thru",
+     "page": 511
+    },
+    {
+     "name": "Reading",
+     "cum_mi": 53.5,
+     "kind": "step",
+     "page": 511
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": null,
+    "segments_tile_total": null,
+    "notes": "Continuation from page 509 (before this shard); header not on these pages, so total/origin/destination unknown. Route ends at Reading 53.5 on p511."
+   }
+  },
+  {
+   "route": 464,
+   "origin": "Lebanon",
+   "destination": "Lancaster",
+   "total_mi": 24.3,
+   "reverse_route": 268,
+   "surface_text": "Connecting route via Mt. Gretna. Last seven miles macadam and good gravel, balance fair-to-good dirt.",
+   "surface_segments": [
+    [
+     0.0,
+     17.3,
+     "fair-to-good dirt"
+    ],
+    [
+     17.3,
+     24.3,
+     "macadam and good gravel"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Lebanon",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 511,
+     "state": "PA"
+    },
+    {
+     "name": "Bismarck",
+     "cum_mi": 4.5,
+     "kind": "step",
+     "page": 511
+    },
+    {
+     "name": "Manheim",
+     "cum_mi": 13.6,
+     "kind": "thru",
+     "page": 511
+    },
+    {
+     "name": "Petersburg",
+     "cum_mi": 19.1,
+     "kind": "thru",
+     "page": 511
+    },
+    {
+     "name": "Lancaster",
+     "cum_mi": 24.3,
+     "kind": "step",
+     "page": 511,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Mt. Gretna named only in summary (no mileage), not listed. Surface break at 17.3 derived from 'last seven miles' (24.3-7.0)."
+   }
+  },
+  {
+   "route": 466,
+   "origin": "Harrisburg",
+   "destination": "Williamsport",
+   "total_mi": 93.8,
+   "reverse_route": 421,
+   "surface_text": "Via Northumberland. A good gravel road and shale, with short stretches of macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     93.8,
+     "A good gravel road and shale, with short stretches of macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 512,
+     "state": "PA"
+    },
+    {
+     "name": "Ft. Hunter",
+     "cum_mi": 6.4,
+     "kind": "thru",
+     "page": 512
+    },
+    {
+     "name": "Dauphin",
+     "cum_mi": 8.3,
+     "kind": "step",
+     "page": 512
+    },
+    {
+     "name": "Clarks Ferry",
+     "cum_mi": 14.4,
+     "kind": "step",
+     "page": 512
+    },
+    {
+     "name": "New Buffalo",
+     "cum_mi": 19.6,
+     "kind": "thru",
+     "page": 512
+    },
+    {
+     "name": "Liverpool",
+     "cum_mi": 29.3,
+     "kind": "thru",
+     "page": 512
+    },
+    {
+     "name": "McKees Half Falls",
+     "cum_mi": 37.4,
+     "kind": "thru",
+     "page": 512,
+     "note": "printed 'McKees Half Falls P. O. (on right—37.4)'"
+    },
+    {
+     "name": "Independence",
+     "cum_mi": 39.1,
+     "kind": "thru",
+     "page": 512
+    },
+    {
+     "name": "Chapman",
+     "cum_mi": 39.5,
+     "kind": "thru",
+     "page": 512
+    },
+    {
+     "name": "Port Trevorton",
+     "cum_mi": 41.4,
+     "kind": "thru",
+     "page": 512
+    },
+    {
+     "name": "Selinsgrove",
+     "cum_mi": 48.2,
+     "kind": "step",
+     "page": 512
+    },
+    {
+     "name": "Shamokin Dam",
+     "cum_mi": 52.3,
+     "kind": "thru",
+     "page": 512
+    },
+    {
+     "name": "Northumberland",
+     "cum_mi": 55.4,
+     "kind": "step",
+     "page": 513
+    },
+    {
+     "name": "Milton",
+     "cum_mi": 66.6,
+     "kind": "step",
+     "page": 513
+    },
+    {
+     "name": "McEwensville",
+     "cum_mi": 71.0,
+     "kind": "thru",
+     "page": 513
+    },
+    {
+     "name": "Muncy",
+     "cum_mi": 80.7,
+     "kind": "step",
+     "page": 513
+    },
+    {
+     "name": "Montoursville",
+     "cum_mi": 89.3,
+     "kind": "thru",
+     "page": 513
+    },
+    {
+     "name": "Williamsport",
+     "cum_mi": 93.8,
+     "kind": "step",
+     "page": 513,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Halls Sta. (83.7) omitted per station rule. Sunbury mentioned only as side road (no mileage), not listed."
+   }
+  },
+  {
+   "route": 469,
+   "origin": "Harrisburg",
+   "destination": "Wilkes-Barre",
+   "total_mi": 116.5,
+   "reverse_route": 391,
+   "surface_text": "Via Northumberland, Bloomsburg and Berwick. Good gravel and dirt road, with considerable macadam. Descriptive outline in Route 391.",
+   "surface_segments": [
+    [
+     0.0,
+     116.5,
+     "Good gravel and dirt road, with considerable macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 513,
+     "state": "PA"
+    },
+    {
+     "name": "Northumberland",
+     "cum_mi": 55.4,
+     "kind": "step",
+     "page": 513,
+     "via_other_route": true,
+     "note": "'Follow directions in Route 466 to' Northumberland; intermediate towns not listed here"
+    },
+    {
+     "name": "Danville",
+     "cum_mi": 66.7,
+     "kind": "step",
+     "page": 513
+    },
+    {
+     "name": "Grovania",
+     "cum_mi": 71.2,
+     "kind": "thru",
+     "page": 513,
+     "note": "printed 'Grovania P. O. (on right—71.2)'"
+    },
+    {
+     "name": "Bloomsburg",
+     "cum_mi": 75.9,
+     "kind": "step",
+     "page": 513
+    },
+    {
+     "name": "Espy",
+     "cum_mi": 78.9,
+     "kind": "thru",
+     "page": 514
+    },
+    {
+     "name": "Almedia",
+     "cum_mi": 79.9,
+     "kind": "thru",
+     "page": 514
+    },
+    {
+     "name": "Berwick",
+     "cum_mi": 88.6,
+     "kind": "step",
+     "page": 514
+    },
+    {
+     "name": "Beach Haven",
+     "cum_mi": 91.8,
+     "kind": "thru",
+     "page": 514
+    },
+    {
+     "name": "Shickshinny",
+     "cum_mi": 99.1,
+     "kind": "thru",
+     "page": 514
+    },
+    {
+     "name": "W. Nanticoke",
+     "cum_mi": 107.9,
+     "kind": "thru",
+     "page": 514
+    },
+    {
+     "name": "Nanticoke",
+     "cum_mi": 109.3,
+     "kind": "step",
+     "page": 514
+    },
+    {
+     "name": "Wilkes-Barre",
+     "cum_mi": 116.5,
+     "kind": "step",
+     "page": 514,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Route starts p513, continues onto p514."
+   }
+  },
+  {
+   "route": 472,
+   "origin": "Harrisburg",
+   "destination": "Eagles Mere",
+   "total_mi": 103.2,
+   "reverse_route": null,
+   "surface_text": "Via Northumberland and Muncy. All good road; macadam, shale and dirt, excepting a few miles that are rough but by no means bad. Some waterbars in the mountains between Muncy and Eagles Mere.",
+   "surface_segments": [
+    [
+     0.0,
+     103.2,
+     "All good road; macadam, shale and dirt, excepting a few miles that are rough but by no means bad"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 514,
+     "state": "PA"
+    },
+    {
+     "name": "Muncy",
+     "cum_mi": 80.7,
+     "kind": "step",
+     "page": 514,
+     "via_other_route": true,
+     "note": "'Follow directions in Route 466 to' Muncy; intermediate towns not listed here"
+    },
+    {
+     "name": "Hughesville",
+     "cum_mi": 85.2,
+     "kind": "step",
+     "page": 514
+    },
+    {
+     "name": "Picture Rocks",
+     "cum_mi": 88.1,
+     "kind": "step",
+     "page": 514
+    },
+    {
+     "name": "Tivoli",
+     "cum_mi": 90.4,
+     "kind": "step",
+     "page": 514
+    },
+    {
+     "name": "Eagles Mere",
+     "cum_mi": 103.2,
+     "kind": "step",
+     "page": 516,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Reverse route printed as 'No. 472R' (non-integer), so reverse_route null. Page 515 is all advertisements; p516 has Eagles Mere city map plus end of route. Towanda named only as side road."
+   }
+  },
+  {
+   "route": 472,
+   "route_label": "472R",
+   "reverse_direction": true,
+   "origin": "Eagles Mere",
+   "destination": "Harrisburg",
+   "total_mi": 103.2,
+   "reverse_route": 472,
+   "surface_text": "Via Muncy and Northumberland. All good road; macadam, shale and dirt, excepting a few miles that are rough but by no means bad. Some waterbars in the mountains between Eagles Mere and Muncy. Descriptive Outline in Route 472.",
+   "surface_segments": [
+    [
+     0.0,
+     103.2,
+     "All good road; macadam, shale and dirt, excepting a few miles that are rough but by no means bad"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Eagles Mere",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 517,
+     "state": "PA"
+    },
+    {
+     "name": "Tivoli",
+     "cum_mi": 12.8,
+     "kind": "step",
+     "page": 517
+    },
+    {
+     "name": "Picture Rocks",
+     "cum_mi": 15.1,
+     "kind": "step",
+     "page": 517
+    },
+    {
+     "name": "Hughesville",
+     "cum_mi": 18.0,
+     "kind": "step",
+     "page": 517
+    },
+    {
+     "name": "Muncy",
+     "cum_mi": 22.5,
+     "kind": "step",
+     "page": 517
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 103.2,
+     "kind": "step",
+     "page": 517,
+     "state": "PA",
+     "via_other_route": true,
+     "printed_mi": 103.2,
+     "note": "'Reset odometer at 13.2 and follow Route 421 to' Harrisburg; printed intermediate 80.7; total column already measured from route origin"
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Printed as Route 472R (reverse of 472); stored as route 472 with route_label '472R'. Hughesville 18.0 vs Muncy 22.5 consistent with forward route (85.2-80.7=4.5)."
+   }
+  },
+  {
+   "route": 473,
+   "origin": "Eagles Mere",
+   "destination": "Elmira",
+   "total_mi": 75.2,
+   "reverse_route": null,
+   "surface_text": "Via La Porte, Towanda and Waverly. Fair dirt road, hilly and narrow in places. First 13 miles somewhat stony.",
+   "surface_segments": [
+    [
+     0.0,
+     13.0,
+     "Fair dirt road, hilly and narrow in places; somewhat stony"
+    ],
+    [
+     13.0,
+     75.2,
+     "Fair dirt road, hilly and narrow in places"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Eagles Mere",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 517,
+     "state": "PA"
+    },
+    {
+     "name": "La Porte",
+     "cum_mi": 5.9,
+     "kind": "step",
+     "page": 517
+    },
+    {
+     "name": "Elmira",
+     "cum_mi": 75.2,
+     "kind": "step",
+     "page": 517,
+     "state": "NY",
+     "via_other_route": true,
+     "printed_mi": 75.2,
+     "note": "'Reset odometer at 49.1 and follow Route 382 to' Elmira from Satterfield Sta. (13.1); printed intermediate 62.1; Towanda and Waverly (in summary) not listed with mileage"
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Reverse route printed 'No. 473R' (non-integer), so reverse_route null. Satterfield Sta. (13.1) omitted per station rule."
+   }
+  },
+  {
+   "route": 473,
+   "route_label": "473R",
+   "reverse_direction": true,
+   "origin": "Elmira",
+   "destination": "Eagles Mere",
+   "total_mi": 75.2,
+   "reverse_route": 473,
+   "surface_text": "Via Waverly, Towanda and La Porte. Fair dirt road, hilly and narrow in places. Last 13 miles somewhat stony.",
+   "surface_segments": [
+    [
+     0.0,
+     62.2,
+     "Fair dirt road, hilly and narrow in places"
+    ],
+    [
+     62.2,
+     75.2,
+     "Fair dirt road, hilly and narrow in places; somewhat stony"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Elmira",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 518,
+     "state": "NY"
+    },
+    {
+     "name": "La Porte",
+     "cum_mi": 69.3,
+     "kind": "step",
+     "page": 518,
+     "note": "first 62.1 mi follow Route 382R to Satterfield Sta. (station omitted); Waverly and Towanda not listed with mileage"
+    },
+    {
+     "name": "Eagles Mere",
+     "cum_mi": 75.2,
+     "kind": "step",
+     "page": 518,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Printed as Route 473R; stored as route 473 with route_label '473R'."
+   }
+  },
+  {
+   "route": 476,
+   "origin": "Harrisburg",
+   "destination": "Altoona",
+   "total_mi": 139.3,
+   "reverse_route": 514,
+   "surface_text": "Via Liverpool, Lewistown, Huntingdon and Hollidaysburg. Following the general line of the Juniata River through the beautiful Lewistown Narrows. All but 5 miles good macadam or stone road. With variants: (a) Harrisburg to Millerstown via Newport and (b) Huntingdon to Altoona via Tyrone; see Notes A and B.",
+   "surface_segments": [
+    [
+     0.0,
+     139.3,
+     "All but 5 miles good macadam or stone road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 518,
+     "state": "PA"
+    },
+    {
+     "name": "Dauphin",
+     "cum_mi": 8.4,
+     "kind": "thru",
+     "page": 518
+    },
+    {
+     "name": "New Buffalo",
+     "cum_mi": 19.8,
+     "kind": "thru",
+     "page": 519
+    },
+    {
+     "name": "Liverpool",
+     "cum_mi": 29.3,
+     "kind": "step",
+     "page": 519
+    },
+    {
+     "name": "Millerstown",
+     "cum_mi": 40.0,
+     "kind": "step",
+     "page": 519
+    },
+    {
+     "name": "Thompsontown",
+     "cum_mi": 45.0,
+     "kind": "thru",
+     "page": 519
+    },
+    {
+     "name": "Mifflintown",
+     "cum_mi": 54.7,
+     "kind": "step",
+     "page": 519
+    },
+    {
+     "name": "Lewistown",
+     "cum_mi": 66.8,
+     "kind": "step",
+     "page": 519
+    },
+    {
+     "name": "Yeagertown",
+     "cum_mi": 70.5,
+     "kind": "thru",
+     "page": 519
+    },
+    {
+     "name": "Reedsville",
+     "cum_mi": 72.6,
+     "kind": "thru",
+     "page": 519
+    },
+    {
+     "name": "Belleville",
+     "cum_mi": 81.2,
+     "kind": "thru",
+     "page": 519
+    },
+    {
+     "name": "Allensville",
+     "cum_mi": 88.0,
+     "kind": "thru",
+     "page": 519
+    },
+    {
+     "name": "Mill Creek",
+     "cum_mi": 97.9,
+     "kind": "step",
+     "page": 519
+    },
+    {
+     "name": "Huntingdon",
+     "cum_mi": 103.6,
+     "kind": "step",
+     "page": 519
+    },
+    {
+     "name": "Alexandria",
+     "cum_mi": 111.9,
+     "kind": "step",
+     "page": 520
+    },
+    {
+     "name": "Water Street",
+     "cum_mi": 114.7,
+     "kind": "step",
+     "page": 520
+    },
+    {
+     "name": "Canoe Creek",
+     "cum_mi": 125.0,
+     "kind": "step",
+     "page": 520
+    },
+    {
+     "name": "Frankstown",
+     "cum_mi": 130.2,
+     "kind": "thru",
+     "page": 520
+    },
+    {
+     "name": "Hollidaysburg",
+     "cum_mi": 132.6,
+     "kind": "step",
+     "page": 520
+    },
+    {
+     "name": "Lakemont",
+     "cum_mi": 134.9,
+     "kind": "thru",
+     "page": 520,
+     "note": "printed 'Lakemont P. O. on left 134.9'"
+    },
+    {
+     "name": "Altoona",
+     "cum_mi": 139.3,
+     "kind": "step",
+     "page": 520,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Alfrata Sta. (113.3) omitted per station rule. Bedford named only as side road."
+   }
+  },
+  {
+   "route": 476,
+   "variant": "a",
+   "origin": "Harrisburg",
+   "destination": "Millerstown",
+   "total_mi": 31.9,
+   "reverse_route": null,
+   "surface_text": "Harrisburg to Millerstown via Newport. Shorter than, but not so good as, the regular route.",
+   "surface_segments": [
+    [
+     0.0,
+     31.9,
+     "Shorter than, but not so good as, the regular route"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 520,
+     "state": "PA"
+    },
+    {
+     "name": "Ft. Hunter",
+     "cum_mi": 6.4,
+     "kind": "thru",
+     "page": 520
+    },
+    {
+     "name": "Dauphin",
+     "cum_mi": 8.4,
+     "kind": "step",
+     "page": 520
+    },
+    {
+     "name": "Clark's Ferry",
+     "cum_mi": 14.5,
+     "kind": "step",
+     "page": 520
+    },
+    {
+     "name": "Newport",
+     "cum_mi": 26.4,
+     "kind": "step",
+     "page": 520
+    },
+    {
+     "name": "Millerstown",
+     "cum_mi": 31.9,
+     "kind": "step",
+     "page": 520,
+     "note": "'Reset odometer at 40.0 and follow regular route'"
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Note A; no total in note header, total taken from last printed mileage. Duncannon named only as side road."
+   }
+  },
+  {
+   "route": 476,
+   "variant": "b",
+   "origin": "Huntingdon",
+   "destination": "Altoona",
+   "total_mi": 43.1,
+   "reverse_route": null,
+   "surface_text": "Huntingdon to Altoona via Tyrone.",
+   "surface_segments": [
+    [
+     0.0,
+     43.1,
+     "Huntingdon to Altoona via Tyrone"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Huntingdon",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 521
+    },
+    {
+     "name": "Alexandria",
+     "cum_mi": 8.3,
+     "kind": "step",
+     "page": 521
+    },
+    {
+     "name": "Water Street",
+     "cum_mi": 11.1,
+     "kind": "step",
+     "page": 521
+    },
+    {
+     "name": "Birmingham",
+     "cum_mi": 21.9,
+     "kind": "step",
+     "page": 521
+    },
+    {
+     "name": "Tyrone",
+     "cum_mi": 27.4,
+     "kind": "step",
+     "page": 521
+    },
+    {
+     "name": "Juniata",
+     "cum_mi": 40.8,
+     "kind": "step",
+     "page": 521
+    },
+    {
+     "name": "Altoona",
+     "cum_mi": 43.1,
+     "kind": "step",
+     "page": 521
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Note B; heading on p520, mileage table on p521. No surface description printed; no total in note header (taken from last mileage). Alfrata Sta. omitted."
+   }
+  },
+  {
+   "route": 477,
+   "origin": "Lewistown",
+   "destination": "Bellefonte",
+   "total_mi": 31.8,
+   "reverse_route": 448,
+   "surface_text": "Over the \"Seven-Mountain Road.\" All good stone and shale. There are long climbs over the mountains, but none of them are steep. With connection to Penn's Cave in Note (a).",
+   "surface_segments": [
+    [
+     0.0,
+     31.8,
+     "All good stone and shale"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Lewistown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 521
+    },
+    {
+     "name": "Yeagertown",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 521,
+     "note": "passed between 2.1 and 4.6 ('past Yeagertown P. O.'); no mileage printed"
+    },
+    {
+     "name": "Reedsville",
+     "cum_mi": 5.8,
+     "kind": "step",
+     "page": 521
+    },
+    {
+     "name": "Milroy",
+     "cum_mi": 9.6,
+     "kind": "step",
+     "page": 522
+    },
+    {
+     "name": "Potter's Mills",
+     "cum_mi": 18.0,
+     "kind": "step",
+     "page": 522
+    },
+    {
+     "name": "Center Hall",
+     "cum_mi": 23.1,
+     "kind": "step",
+     "page": 522
+    },
+    {
+     "name": "Pleasant Gap",
+     "cum_mi": 26.6,
+     "kind": "step",
+     "page": 522
+    },
+    {
+     "name": "Axemann",
+     "cum_mi": 29.6,
+     "kind": "thru",
+     "page": 522
+    },
+    {
+     "name": "Bellefonte",
+     "cum_mi": 31.8,
+     "kind": "step",
+     "page": 522
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Lemont and State College named only as side road."
+   }
+  },
+  {
+   "route": 477,
+   "variant": "a",
+   "origin": "Center Hall",
+   "destination": "Penn's Cave",
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "For Penn's Cave.",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Center Hall",
+     "cum_mi": 23.1,
+     "kind": "step",
+     "page": 522,
+     "note": "note mileage continues from Route 477 origin (Lewistown), not reset to 0"
+    },
+    {
+     "name": "Penn's Cave",
+     "cum_mi": 28.7,
+     "kind": "step",
+     "page": 522,
+     "note": "cave/resort, not a town"
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": null,
+    "segments_tile_total": null,
+    "notes": "Note (a) mileages are cumulative from Lewistown as printed (23.1 -> 28.7), i.e. a 5.6-mile spur; no total printed, no surface text."
+   }
+  }
+ ]
+}

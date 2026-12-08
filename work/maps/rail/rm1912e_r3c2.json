@@ -1,0 +1,611 @@
+{
+ "tile_id": "rm1912e_r3c2",
+ "map_id": "rm1912_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Ore Valley",
+  "Spry",
+  "Relay",
+  "Yoe",
+  "Dallastown Jc.",
+  "Dallastown",
+  "Redlion",
+  "Windsor",
+  "Freysville",
+  "Bittersville",
+  "Springvale",
+  "Keys",
+  "Brownton",
+  "Brogueville",
+  "Felton",
+  "Brogueville or Parke P.O.",
+  "Fenmore",
+  "Laurel",
+  "High Rock",
+  "Muddycreek Forks",
+  "Bruce",
+  "Bridgeton",
+  "Woodbine",
+  "South Side",
+  "Castle Fin",
+  "Castle Fin Sta.",
+  "Ailston",
+  "Bryansville",
+  "Delta",
+  "Slatehill",
+  "West Bangor",
+  "McDermott",
+  "Constitution",
+  "Kyleville",
+  "Sunnyburn",
+  "Slab",
+  "Airville",
+  "Chanceford",
+  "Lucky",
+  "Rockey",
+  "New Bridgeville",
+  "Grahamville",
+  "Rye",
+  "Arbor",
+  "Loganville",
+  "Graydon",
+  "Winterstown",
+  "Crossroads",
+  "Potosi",
+  "Glen Rock",
+  "Seitzland",
+  "Shrewsbury",
+  "Shrewsbury or Railroad P.O.",
+  "New Freedom",
+  "Hametown",
+  "Wilben",
+  "Boyle",
+  "Rinely",
+  "Hopewell Center",
+  "Dolf",
+  "Gatchellville",
+  "Baldeagle",
+  "Stewartstown",
+  "Sheffer",
+  "Turnpike or Tolna P.O.",
+  "Orwig",
+  "Draco",
+  "Gemmill",
+  "New Park",
+  "Kisner",
+  "Fawngrove",
+  "Hoffmanville",
+  "Safe Harbor",
+  "Shenks Ferry",
+  "Pequea or Pequea Creek P.O.",
+  "Pequea",
+  "York Furnace Sta.",
+  "Tucquan",
+  "Holtwood",
+  "Bethesda",
+  "Face Rock",
+  "Wissler",
+  "Fishing Creek",
+  "Benton or Drumore P.O.",
+  "Whitaker Sta.",
+  "Peach Bottom or Peterscreek P.O.",
+  "Peach Bottom",
+  "Martic Forge",
+  "Colemanville",
+  "Mt. Nebo",
+  "Rawlinsville",
+  "Smithville",
+  "Truce",
+  "New Providence",
+  "Cabeens",
+  "Camargo",
+  "Hess",
+  "Quarryville",
+  "Oakbottom",
+  "State Road",
+  "Buck",
+  "Blackburn",
+  "Mechanic Grove",
+  "Unicorn",
+  "Hubers",
+  "Hensel",
+  "Fairmount",
+  "Fulton House",
+  "Liberty Square",
+  "Chestnut Level",
+  "Ferngen",
+  "Furniss",
+  "Edwin",
+  "Goshen",
+  "Eldora",
+  "Greene",
+  "Westbrook",
+  "Arcadia or McSparran",
+  "Oakryn",
+  "Wakefield",
+  "Lyles",
+  "Haines",
+  "Kirks Mills",
+  "Pleasantgrove",
+  "Octoraro"
+ ],
+ "edges": [
+  {
+   "a": "Ore Valley",
+   "b": "Relay",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Relay",
+   "b": "Yoe",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Yoe",
+   "b": "Dallastown Jc.",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "low",
+   "note": "short link; circle-to-label assignment uncertain"
+  },
+  {
+   "a": "Dallastown Jc.",
+   "b": "Redlion",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "low"
+  },
+  {
+   "a": "Yoe",
+   "b": "Dallastown",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "low",
+   "note": "Dallastown spur"
+  },
+  {
+   "a": "Redlion",
+   "b": "Springvale",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Springvale",
+   "b": "Brownton",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Brownton",
+   "b": "Felton",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Felton",
+   "b": "Brogueville or Parke P.O.",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Brogueville or Parke P.O.",
+   "b": "Fenmore",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Fenmore",
+   "b": "Laurel",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Laurel",
+   "b": "High Rock",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "High Rock",
+   "b": "Muddycreek Forks",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Muddycreek Forks",
+   "b": "Bruce",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Bruce",
+   "b": "Bridgeton",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Bridgeton",
+   "b": "Woodbine",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Woodbine",
+   "b": "South Side",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "low"
+  },
+  {
+   "a": "South Side",
+   "b": "Castle Fin Sta.",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "low"
+  },
+  {
+   "a": "Castle Fin Sta.",
+   "b": "Ailston",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Ailston",
+   "b": "Delta",
+   "mode": "steam",
+   "rr_number": 92,
+   "confidence": "high"
+  },
+  {
+   "a": "Glen Rock",
+   "b": "Seitzland",
+   "mode": "steam",
+   "rr_number": 123,
+   "confidence": "high"
+  },
+  {
+   "a": "Seitzland",
+   "b": "Shrewsbury or Railroad P.O.",
+   "mode": "steam",
+   "rr_number": 123,
+   "confidence": "low"
+  },
+  {
+   "a": "Shrewsbury or Railroad P.O.",
+   "b": "New Freedom",
+   "mode": "steam",
+   "rr_number": 123,
+   "confidence": "low"
+  },
+  {
+   "a": "New Freedom",
+   "b": "Sheffer",
+   "mode": "steam",
+   "rr_number": 155,
+   "confidence": "low",
+   "note": "circle-to-label (Sheffer vs Turnpike or Tolna P.O.) uncertain"
+  },
+  {
+   "a": "Sheffer",
+   "b": "Orwig",
+   "mode": "steam",
+   "rr_number": 155,
+   "confidence": "low"
+  },
+  {
+   "a": "Orwig",
+   "b": "Stewartstown",
+   "mode": "steam",
+   "rr_number": 155,
+   "confidence": "high"
+  },
+  {
+   "a": "Stewartstown",
+   "b": "Gemmill",
+   "mode": "steam",
+   "rr_number": 103,
+   "confidence": "high"
+  },
+  {
+   "a": "Gemmill",
+   "b": "New Park",
+   "mode": "steam",
+   "rr_number": 103,
+   "confidence": "high"
+  },
+  {
+   "a": "New Park",
+   "b": "Kisner",
+   "mode": "steam",
+   "rr_number": 103,
+   "confidence": "low"
+  },
+  {
+   "a": "Kisner",
+   "b": "Fawngrove",
+   "mode": "steam",
+   "rr_number": 103,
+   "confidence": "high"
+  },
+  {
+   "a": "Safe Harbor",
+   "b": "Shenks Ferry",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "low",
+   "note": "river-bank line, station-label assignment uncertain"
+  },
+  {
+   "a": "Shenks Ferry",
+   "b": "Pequea or Pequea Creek P.O.",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "low"
+  },
+  {
+   "a": "Pequea or Pequea Creek P.O.",
+   "b": "York Furnace Sta.",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "low"
+  },
+  {
+   "a": "York Furnace Sta.",
+   "b": "Tucquan",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "low"
+  },
+  {
+   "a": "Tucquan",
+   "b": "Holtwood",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "low"
+  },
+  {
+   "a": "Holtwood",
+   "b": "Face Rock",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "low"
+  },
+  {
+   "a": "Face Rock",
+   "b": "Wissler",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "high"
+  },
+  {
+   "a": "Wissler",
+   "b": "Fishing Creek",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "high"
+  },
+  {
+   "a": "Fishing Creek",
+   "b": "Benton or Drumore P.O.",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "high"
+  },
+  {
+   "a": "Benton or Drumore P.O.",
+   "b": "Whitaker Sta.",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "high"
+  },
+  {
+   "a": "Whitaker Sta.",
+   "b": "Peach Bottom or Peterscreek P.O.",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "low"
+  },
+  {
+   "a": "Peach Bottom or Peterscreek P.O.",
+   "b": "Haines",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "high"
+  },
+  {
+   "a": "Haines",
+   "b": "Octoraro",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "high"
+  },
+  {
+   "a": "Peach Bottom or Peterscreek P.O.",
+   "b": "Arcadia or McSparran",
+   "mode": "steam",
+   "rr_number": 80,
+   "confidence": "low"
+  },
+  {
+   "a": "Arcadia or McSparran",
+   "b": "Westbrook",
+   "mode": "steam",
+   "rr_number": 80,
+   "confidence": "high"
+  },
+  {
+   "a": "Westbrook",
+   "b": "Eldora",
+   "mode": "steam",
+   "rr_number": 80,
+   "confidence": "high"
+  },
+  {
+   "a": "Eldora",
+   "b": "Goshen",
+   "mode": "steam",
+   "rr_number": 80,
+   "confidence": "high"
+  },
+  {
+   "a": "Goshen",
+   "b": "Fulton House",
+   "mode": "steam",
+   "rr_number": 80,
+   "confidence": "high"
+  },
+  {
+   "a": "Fulton House",
+   "b": "Fairmount",
+   "mode": "steam",
+   "rr_number": 80,
+   "confidence": "low",
+   "note": "junction circle just right of Fairmount label; Fairmount P.O. circle also printed nearby"
+  },
+  {
+   "a": "Fairmount",
+   "b": "Unicorn",
+   "mode": "steam",
+   "rr_number": 80,
+   "confidence": "high"
+  },
+  {
+   "a": "Unicorn",
+   "b": "Mechanic Grove",
+   "mode": "steam",
+   "rr_number": 80,
+   "confidence": "high"
+  },
+  {
+   "a": "Mechanic Grove",
+   "b": "Blackburn",
+   "mode": "steam",
+   "rr_number": 80,
+   "confidence": "low"
+  },
+  {
+   "a": "Blackburn",
+   "b": "Quarryville",
+   "mode": "steam",
+   "rr_number": 80,
+   "confidence": "high"
+  },
+  {
+   "a": "New Providence",
+   "b": "Cabeens",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "low"
+  },
+  {
+   "a": "Cabeens",
+   "b": "Camargo",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "low"
+  },
+  {
+   "a": "Camargo",
+   "b": "Quarryville",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Colemanville",
+   "b": "Smithville",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "PA. low-grade line"
+  },
+  {
+   "a": "Smithville",
+   "b": "Quarryville",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Relay",
+   "b": "Redlion",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red passes near Dallastown/Yoe without clear stops"
+  },
+  {
+   "a": "Redlion",
+   "b": "Windsor",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Windsor",
+   "b": "Bittersville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Martic Forge",
+   "b": "Colemanville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Colemanville",
+   "b": "Pequea or Pequea Creek P.O.",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Colemanville",
+   "b": "Mt. Nebo",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Mt. Nebo",
+   "b": "Rawlinsville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red continues SE past Fishing Cr. and ends unlabeled"
+  },
+  {
+   "a": "New Providence",
+   "b": "Cabeens",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Cabeens",
+   "b": "Camargo",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  }
+ ]
+}

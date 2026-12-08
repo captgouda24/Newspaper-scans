@@ -1,0 +1,343 @@
+{
+ "tile_id": "rm1924w_r3c1",
+ "map_id": "rm1924_pa_west",
+ "model": "claude-opus-5-5",
+ "places": [
+  "McSpadden",
+  "Garrett",
+  "Berkley",
+  "Burkhelder",
+  "Pinehill",
+  "Salisbury Jc.",
+  "Meyersdale",
+  "W. Meyersdale",
+  "Keystone",
+  "Sand Patch",
+  "Deal",
+  "Colmar",
+  "Manila",
+  "Mance",
+  "Philson",
+  "Glencoe",
+  "Foley",
+  "Fairhope",
+  "Williams",
+  "Hoblitzell",
+  "Hyndman",
+  "Wills Creek",
+  "Fossilville",
+  "Madley",
+  "Cooks Mills",
+  "State Line",
+  "Hocking Jc.",
+  "Boynton",
+  "Grassy Run Jc.",
+  "Elk Lick",
+  "Worth",
+  "Mt. Savage",
+  "Mt. Savage Jc.",
+  "Cumberland",
+  "Ridgeley",
+  "Eckhart Mines",
+  "Hoffman",
+  "Midland Jc.",
+  "Lord",
+  "Koontz",
+  "Detmold",
+  "McKenzie",
+  "Wellersburg",
+  "Johnsburg",
+  "Hays Mill"
+ ],
+ "edges": [
+  {
+   "a": "McSpadden",
+   "b": "Garrett",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high",
+   "note": "B&O main line"
+  },
+  {
+   "a": "Garrett",
+   "b": "Salisbury Jc.",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Salisbury Jc.",
+   "b": "Meyersdale",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Garrett",
+   "b": "Meyersdale",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high",
+   "note": "Western Maryland, parallel line west of B&O"
+  },
+  {
+   "a": "Garrett",
+   "b": "Burkhelder",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low",
+   "note": "B&O branch NE toward Pinehill/Berlin"
+  },
+  {
+   "a": "Burkhelder",
+   "b": "Pinehill",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low",
+   "note": "unlabeled station circle between may be another named place"
+  },
+  {
+   "a": "Meyersdale",
+   "b": "Manila",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Manila",
+   "b": "Mance",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Mance",
+   "b": "Philson",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Philson",
+   "b": "Glencoe",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Glencoe",
+   "b": "Fairhope",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Fairhope",
+   "b": "Williams",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low",
+   "note": "unnamed circles between"
+  },
+  {
+   "a": "Williams",
+   "b": "Hoblitzell",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Hoblitzell",
+   "b": "Hyndman",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Hyndman",
+   "b": "Cooks Mills",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high",
+   "note": "two Cooks Mills stations, one per line"
+  },
+  {
+   "a": "Cooks Mills",
+   "b": "State Line",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Hyndman",
+   "b": "Wills Creek",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "Pennsylvania RR north from Hyndman"
+  },
+  {
+   "a": "Wills Creek",
+   "b": "Fossilville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Fossilville",
+   "b": "Madley",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Hyndman",
+   "b": "Cooks Mills",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "parallel PRR line east of B&O"
+  },
+  {
+   "a": "Cooks Mills",
+   "b": "State Line",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "State Line",
+   "b": "Mt. Savage Jc.",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Savage Jc.",
+   "b": "Cumberland",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Meyersdale",
+   "b": "Keystone",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Keystone",
+   "b": "Sand Patch",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Sand Patch",
+   "b": "Deal",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Deal",
+   "b": "Colmar",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Colmar",
+   "b": "Cumberland",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "low",
+   "note": "via unnamed circle near Mt. Savage; Maryland portion"
+  },
+  {
+   "a": "Salisbury Jc.",
+   "b": "Grassy Run Jc.",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low",
+   "note": "via unnamed station circle"
+  },
+  {
+   "a": "Grassy Run Jc.",
+   "b": "Boynton",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Hocking Jc.",
+   "b": "Grassy Run Jc.",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Mt. Savage",
+   "b": "Mt. Savage Jc.",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "C. & P. line"
+  },
+  {
+   "a": "Cumberland",
+   "b": "Eckhart Mines",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "low",
+   "note": "W. M. branch"
+  },
+  {
+   "a": "Eckhart Mines",
+   "b": "Hoffman",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "low"
+  },
+  {
+   "a": "Cumberland",
+   "b": "Ridgeley",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "low"
+  },
+  {
+   "a": "Cumberland",
+   "b": "McKenzie",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low",
+   "note": "B. & O. along Potomac"
+  },
+  {
+   "a": "Garrett",
+   "b": "Meyersdale",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "red electric line"
+  },
+  {
+   "a": "Meyersdale",
+   "b": "Boynton",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "red electric line past W. Meyersdale"
+  },
+  {
+   "a": "Boynton",
+   "b": "Elk Lick",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "red electric line ends at Elk Lick"
+  }
+ ]
+}

@@ -1,0 +1,1078 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1915_v_3",
+  "year": 1915,
+  "volume": "Official Automobile Blue Book 1915, vol. 3 (Reading Section)",
+  "pages": [
+   426,
+   427,
+   428,
+   429,
+   430,
+   431,
+   432,
+   433,
+   434,
+   435,
+   436,
+   437,
+   438,
+   439
+  ],
+  "leaves": [
+   443,
+   444,
+   445,
+   446,
+   447,
+   448,
+   449,
+   450,
+   451,
+   452,
+   453,
+   454,
+   455,
+   456
+  ],
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5, read from page images",
+  "leaf_offset": 17,
+  "notes": "p426-439 = leaves 443-456 (offset 17). p426 has the tail of Route 399 plus the Reading Section index map; p427 list of routes + Reading city map; p439 is the Williamsport Section index map."
+ },
+ "routes": [
+  {
+   "route": 399,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Delaware Water Gap",
+     "cum_mi": 55.9,
+     "kind": "step",
+     "page": 426
+    }
+   ],
+   "continuation": true,
+   "notes": "Continuation of Route 399 (Scranton-Wilkes-Barre Section). Route number from running header 'Route 399' on p425 (leaf 442, outside this shard; viewed only to identify the route). p426 header reads 'Index Map'.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": null,
+    "note": "header not in shard"
+   }
+  },
+  {
+   "route": 399,
+   "origin": "Pocono Summit",
+   "destination": "Mt. Pocono",
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "Note (a)—Variant via Mt. Pocono.",
+   "surface_segments": [
+    [
+     0.0,
+     1.7,
+     "Variant via Mt. Pocono"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Pocono Summit",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 426,
+     "printed_mi": 35.4
+    },
+    {
+     "name": "Mt. Pocono",
+     "cum_mi": 1.7,
+     "kind": "step",
+     "page": 426,
+     "printed_mi": 37.1,
+     "note": "reset odometer at 38.9 (reverse fork 39.7) and follow regular route"
+    }
+   ],
+   "variant": "a",
+   "notes": "Printed mileages continue from Route 399; rebased to 0.0. Mt. Pleasant House and Hawthorne Inn are hotels, omitted.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "note": "no total printed",
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 401,
+   "origin": "Reading",
+   "destination": "Harrisburg",
+   "total_mi": 53.5,
+   "reverse_route": 463,
+   "surface_text": "Via Wernersville and Lebanon. This is a very direct route, the roads being all good pike. The toll, however, is outrageous, a charge of 68c-$1.02 being made for 53 miles, necessitating a slow-down at each one of the numerous tollgates, which in a great measure destroys the pleasure of traveling over this (for Pennsylvania) good road.",
+   "surface_segments": [
+    [
+     0.0,
+     53.5,
+     "all good pike"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Reading",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 428
+    },
+    {
+     "name": "Sinking Sprgs.",
+     "cum_mi": 4.9,
+     "kind": "thru",
+     "page": 428
+    },
+    {
+     "name": "Wernersville",
+     "cum_mi": 8.2,
+     "kind": "step",
+     "page": 428
+    },
+    {
+     "name": "Robesonia",
+     "cum_mi": 11.5,
+     "kind": "thru",
+     "page": 428
+    },
+    {
+     "name": "Womelsdorf",
+     "cum_mi": 14.4,
+     "kind": "thru",
+     "page": 428
+    },
+    {
+     "name": "Waterloo",
+     "cum_mi": 17.2,
+     "kind": "thru",
+     "page": 428
+    },
+    {
+     "name": "Myerstown",
+     "cum_mi": 21.1,
+     "kind": "step",
+     "page": 428
+    },
+    {
+     "name": "Avon",
+     "cum_mi": 26.0,
+     "kind": "thru",
+     "page": 428
+    },
+    {
+     "name": "Lebanon",
+     "cum_mi": 28.1,
+     "kind": "step",
+     "page": 428
+    },
+    {
+     "name": "Annville",
+     "cum_mi": 32.9,
+     "kind": "thru",
+     "page": 428
+    },
+    {
+     "name": "Palmyra",
+     "cum_mi": 37.4,
+     "kind": "step",
+     "page": 428
+    },
+    {
+     "name": "Hummelstown",
+     "cum_mi": 44.0,
+     "kind": "step",
+     "page": 429
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 53.5,
+     "kind": "step",
+     "page": 429
+    }
+   ],
+   "notes": "Swatara Sta. 41.5 omitted.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 403,
+   "origin": "Reading",
+   "destination": "Gettysburg",
+   "total_mi": 88.5,
+   "reverse_route": 492,
+   "surface_text": "Via Ephrata, Lancaster and York. Mostly fair-to-good macadam and pike.",
+   "surface_segments": [
+    [
+     0.0,
+     88.5,
+     "Mostly fair-to-good macadam and pike"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Reading",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 429
+    },
+    {
+     "name": "Fritztown",
+     "cum_mi": 8.2,
+     "kind": "step",
+     "page": 429
+    },
+    {
+     "name": "Reinholds",
+     "cum_mi": 12.0,
+     "kind": "step",
+     "page": 429,
+     "note": "printed 'Reinholds, P. O.'"
+    },
+    {
+     "name": "Denver",
+     "cum_mi": 14.8,
+     "kind": "step",
+     "page": 429
+    },
+    {
+     "name": "Stevens",
+     "cum_mi": 16.4,
+     "kind": "thru",
+     "page": 429
+    },
+    {
+     "name": "Ephrata",
+     "cum_mi": 19.6,
+     "kind": "step",
+     "page": 430
+    },
+    {
+     "name": "Akron",
+     "cum_mi": 21.9,
+     "kind": "thru",
+     "page": 430
+    },
+    {
+     "name": "Earlville",
+     "cum_mi": 25.0,
+     "kind": "thru",
+     "page": 430
+    },
+    {
+     "name": "Mechanicsburg",
+     "cum_mi": 28.1,
+     "kind": "step",
+     "page": 430
+    },
+    {
+     "name": "Lancaster",
+     "cum_mi": 35.6,
+     "kind": "step",
+     "page": 430
+    },
+    {
+     "name": "Gettysburg",
+     "cum_mi": 88.5,
+     "kind": "step",
+     "page": 430,
+     "via_other_route": true,
+     "note": "Reset odometer at 65.3 and follow Route 271 (intermediate 52.9)"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 405,
+   "origin": "Reading",
+   "destination": "Wilmington",
+   "total_mi": 55.6,
+   "reverse_route": 649,
+   "surface_text": "Via Downingtown. Fair-to-good pike to Downingtown; balance fair-to-good dirt, some macadam. This route crosses the Lancaster Pike at Downingtown and connects further south with route 492 to West Chester and Route 273 to Kennett Square.",
+   "surface_segments": [
+    [
+     0.0,
+     31.8,
+     "Fair-to-good pike"
+    ],
+    [
+     31.8,
+     55.6,
+     "fair-to-good dirt, some macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Reading",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 430,
+     "state": "PA"
+    },
+    {
+     "name": "Loag's (4) Corners",
+     "cum_mi": 19.8,
+     "kind": "step",
+     "page": 431
+    },
+    {
+     "name": "Brandywine Manor",
+     "cum_mi": 24.5,
+     "kind": "step",
+     "page": 431
+    },
+    {
+     "name": "Guthriesville",
+     "cum_mi": 27.9,
+     "kind": "thru",
+     "page": 431
+    },
+    {
+     "name": "Downingtown",
+     "cum_mi": 31.8,
+     "kind": "step",
+     "page": 431
+    },
+    {
+     "name": "Lenape",
+     "cum_mi": 41.0,
+     "kind": "thru",
+     "page": 431,
+     "note": "passed 'to right across river'"
+    },
+    {
+     "name": "Pocopson",
+     "cum_mi": 42.2,
+     "kind": "step",
+     "page": 431
+    },
+    {
+     "name": "Chadds Ford",
+     "cum_mi": 44.9,
+     "kind": "step",
+     "page": 431,
+     "state": "PA"
+    },
+    {
+     "name": "Montchanin",
+     "cum_mi": 51.6,
+     "kind": "thru",
+     "page": 431,
+     "state": "DE"
+    },
+    {
+     "name": "Wilmington",
+     "cum_mi": 55.6,
+     "kind": "step",
+     "page": 431,
+     "state": "DE"
+    }
+   ],
+   "notes": "Joanna Sta. 13.7 and Barneston Sta. 21.6 omitted; Geigertown and Coatesville named only as side destinations.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 406,
+   "origin": "Reading",
+   "destination": "Philadelphia",
+   "total_mi": 62.2,
+   "reverse_route": 264,
+   "surface_text": "Via Pottstown. Almost all good pike. The entrance into Philadelphia on this route takes one through the prettiest parts of Chestnut Hill and Germantown.",
+   "surface_segments": [
+    [
+     0.0,
+     62.2,
+     "Almost all good pike"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Reading",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 432
+    },
+    {
+     "name": "Oley",
+     "cum_mi": 7.2,
+     "kind": "step",
+     "page": 432
+    },
+    {
+     "name": "Amityville",
+     "cum_mi": 14.2,
+     "kind": "thru",
+     "page": 432
+    },
+    {
+     "name": "Stowe P. O.",
+     "cum_mi": 20.4,
+     "kind": "thru",
+     "page": 432
+    },
+    {
+     "name": "Pottstown",
+     "cum_mi": 22.1,
+     "kind": "step",
+     "page": 432
+    },
+    {
+     "name": "Sanatoga",
+     "cum_mi": 24.9,
+     "kind": "thru",
+     "page": 432
+    },
+    {
+     "name": "Limerick",
+     "cum_mi": 29.1,
+     "kind": "thru",
+     "page": 432
+    },
+    {
+     "name": "Trappe",
+     "cum_mi": 32.2,
+     "kind": "thru",
+     "page": 432
+    },
+    {
+     "name": "Norritonville",
+     "cum_mi": 40.1,
+     "kind": "thru",
+     "page": 432
+    },
+    {
+     "name": "Barren Hill",
+     "cum_mi": 47.5,
+     "kind": "step",
+     "page": 432
+    },
+    {
+     "name": "Chestnut Hill",
+     "cum_mi": 51.1,
+     "kind": "step",
+     "page": 432
+    },
+    {
+     "name": "Germantown",
+     "cum_mi": 52.0,
+     "kind": "step",
+     "page": 432
+    },
+    {
+     "name": "Philadelphia",
+     "cum_mi": 62.2,
+     "kind": "step",
+     "page": 433
+    }
+   ],
+   "notes": "Omitted stations: Douglassville Sta. 17.6, Stowe Sta. 20.1, Collegeville Sta. 34.0. Norristown (3 m. off route) omitted.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 410,
+   "origin": "Reading",
+   "destination": "Easton",
+   "total_mi": 51.6,
+   "reverse_route": 301,
+   "surface_text": "Via Allentown and Bethlehem. State macadam first 27 miles, then a 6-mile stretch of dirt road; balance alternating dirt and pike. With wet weather detour, Bethlehem to Easton via outskirts of Nazareth in Note (a). Descriptive outline in Route 301.",
+   "surface_segments": [
+    [
+     0.0,
+     27.0,
+     "State macadam"
+    ],
+    [
+     27.0,
+     33.0,
+     "dirt road"
+    ],
+    [
+     33.0,
+     51.6,
+     "alternating dirt and pike"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Reading",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 433
+    },
+    {
+     "name": "Center Square",
+     "cum_mi": 4.2,
+     "kind": "thru",
+     "page": 433
+    },
+    {
+     "name": "Tempe",
+     "cum_mi": 5.7,
+     "kind": "thru",
+     "page": 433
+    },
+    {
+     "name": "Kirbyville",
+     "cum_mi": 11.4,
+     "kind": "thru",
+     "page": 433
+    },
+    {
+     "name": "Moselem Springs",
+     "cum_mi": 12.9,
+     "kind": "thru",
+     "page": 433
+    },
+    {
+     "name": "Kutztown",
+     "cum_mi": 16.7,
+     "kind": "step",
+     "page": 433
+    },
+    {
+     "name": "Monterey",
+     "cum_mi": 20.1,
+     "kind": "step",
+     "page": 433
+    },
+    {
+     "name": "Maxatawny",
+     "cum_mi": 22.1,
+     "kind": "thru",
+     "page": 433
+    },
+    {
+     "name": "Allentown",
+     "cum_mi": 35.3,
+     "kind": "step",
+     "page": 433
+    },
+    {
+     "name": "Bethlehem",
+     "cum_mi": 40.5,
+     "kind": "step",
+     "page": 433
+    },
+    {
+     "name": "Butztown",
+     "cum_mi": 44.2,
+     "kind": "thru",
+     "page": 434
+    },
+    {
+     "name": "Easton",
+     "cum_mi": 51.6,
+     "kind": "step",
+     "page": 434
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 410,
+   "origin": "Bethlehem",
+   "destination": "Easton",
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "Note (a)—Wet weather variant via Nazareth.",
+   "surface_segments": [
+    [
+     0.0,
+     14.5,
+     "direct macadam into outskirts of Nazareth"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bethlehem",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 434,
+     "printed_mi": 41.6,
+     "note": "fork of three roads in outskirts of Bethlehem"
+    },
+    {
+     "name": "Nazareth",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 434,
+     "note": "outskirts of Nazareth; no mileage printed (between 41.6 and 49.3)"
+    },
+    {
+     "name": "Easton",
+     "cum_mi": 14.5,
+     "kind": "step",
+     "page": 434,
+     "printed_mi": 56.1
+    }
+   ],
+   "variant": "a",
+   "notes": "Printed mileages continue from Route 410; rebased to 0.0 at the 41.6 fork.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "note": "no total printed",
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 414,
+   "origin": "Reading",
+   "destination": "Wilkes-Barre",
+   "total_mi": 91.7,
+   "reverse_route": 393,
+   "surface_text": "Via Tamaqua. Macadam and stone, with 20 miles of good dirt.",
+   "surface_segments": [
+    [
+     0.0,
+     91.7,
+     "Macadam and stone, with 20 miles of good dirt"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Reading",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 434
+    },
+    {
+     "name": "Leesport",
+     "cum_mi": 8.7,
+     "kind": "step",
+     "page": 434
+    },
+    {
+     "name": "Mohrsville",
+     "cum_mi": 10.3,
+     "kind": "thru",
+     "page": 434
+    },
+    {
+     "name": "Hamburg",
+     "cum_mi": 16.4,
+     "kind": "step",
+     "page": 434
+    },
+    {
+     "name": "Port Clinton",
+     "cum_mi": 19.8,
+     "kind": "thru",
+     "page": 434
+    },
+    {
+     "name": "Drehersville",
+     "cum_mi": 24.6,
+     "kind": "thru",
+     "page": 434
+    },
+    {
+     "name": "McKeansburg",
+     "cum_mi": 27.7,
+     "kind": "step",
+     "page": 435
+    },
+    {
+     "name": "Tamaqua",
+     "cum_mi": 39.0,
+     "kind": "step",
+     "page": 435
+    },
+    {
+     "name": "McAdoo",
+     "cum_mi": 47.8,
+     "kind": "thru",
+     "page": 435
+    },
+    {
+     "name": "Audenried",
+     "cum_mi": 48.6,
+     "kind": "step",
+     "page": 435
+    },
+    {
+     "name": "Yorktown",
+     "cum_mi": 48.9,
+     "kind": "step",
+     "page": 435
+    },
+    {
+     "name": "Hazleton",
+     "cum_mi": 52.1,
+     "kind": "step",
+     "page": 435
+    },
+    {
+     "name": "Harleigh",
+     "cum_mi": 54.4,
+     "kind": "thru",
+     "page": 436
+    },
+    {
+     "name": "Ebervale",
+     "cum_mi": 55.2,
+     "kind": "thru",
+     "page": 436
+    },
+    {
+     "name": "Oakdale",
+     "cum_mi": 57.3,
+     "kind": "thru",
+     "page": 436
+    },
+    {
+     "name": "Jeddo",
+     "cum_mi": 57.9,
+     "kind": "step",
+     "page": 436
+    },
+    {
+     "name": "Drifton",
+     "cum_mi": 58.8,
+     "kind": "thru",
+     "page": 436
+    },
+    {
+     "name": "Freeland",
+     "cum_mi": 60.0,
+     "kind": "step",
+     "page": 436
+    },
+    {
+     "name": "Pond Creek",
+     "cum_mi": 64.3,
+     "kind": "step",
+     "page": 436
+    },
+    {
+     "name": "White Haven",
+     "cum_mi": 68.8,
+     "kind": "step",
+     "page": 436,
+     "note": "reset odometer at 54.8 and follow Route 260"
+    },
+    {
+     "name": "Wilkes-Barre",
+     "cum_mi": 91.7,
+     "kind": "step",
+     "page": 436,
+     "via_other_route": true
+    }
+   ],
+   "notes": "Muhlenburg Sta. 3.2 and McKeansburg Sta. 26.5 omitted. Mohrsville mileage read as 10.3 (slightly smudged).",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 417,
+   "origin": "Reading",
+   "destination": "Williamsport",
+   "total_mi": 123.7,
+   "reverse_route": 424,
+   "surface_text": "Via Pottsville, Shamokin and Northumberland. First part in the Anthracite District, mostly rough and difficult to follow, and the route directions should be supplemented by local inquiry; good gravel and macadam roads Sunbury to Williamsport. No toll.",
+   "surface_segments": [
+    [
+     0.0,
+     82.6,
+     "First part in the Anthracite District, mostly rough and difficult to follow"
+    ],
+    [
+     82.6,
+     123.7,
+     "good gravel and macadam roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Reading",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 436
+    },
+    {
+     "name": "Leesport",
+     "cum_mi": 8.7,
+     "kind": "thru",
+     "page": 436
+    },
+    {
+     "name": "Mohrsville",
+     "cum_mi": 10.7,
+     "kind": "thru",
+     "page": 436
+    },
+    {
+     "name": "Shoemakersville",
+     "cum_mi": 12.1,
+     "kind": "thru",
+     "page": 436
+    },
+    {
+     "name": "Hamburg",
+     "cum_mi": 16.5,
+     "kind": "step",
+     "page": 436
+    },
+    {
+     "name": "Port Clinton",
+     "cum_mi": 20.1,
+     "kind": "step",
+     "page": 436
+    },
+    {
+     "name": "Orwigsburg",
+     "cum_mi": 27.4,
+     "kind": "thru",
+     "page": 437
+    },
+    {
+     "name": "Schuylkill Haven",
+     "cum_mi": 31.1,
+     "kind": "thru",
+     "page": 437,
+     "note": "'crossing RR. 31.1 passing thru outskirts of Schuylkill Haven'; mileage is the RR crossing"
+    },
+    {
+     "name": "Pottsville",
+     "cum_mi": 35.8,
+     "kind": "step",
+     "page": 437
+    },
+    {
+     "name": "St. Clair",
+     "cum_mi": 38.5,
+     "kind": "step",
+     "page": 437
+    },
+    {
+     "name": "Frackville",
+     "cum_mi": 44.8,
+     "kind": "step",
+     "page": 437,
+     "note": "outskirts"
+    },
+    {
+     "name": "Ashland",
+     "cum_mi": 52.1,
+     "kind": "step",
+     "page": 437
+    },
+    {
+     "name": "Locustdale",
+     "cum_mi": 53.9,
+     "kind": "thru",
+     "page": 437
+    },
+    {
+     "name": "Kulpmont",
+     "cum_mi": 60.8,
+     "kind": "thru",
+     "page": 437
+    },
+    {
+     "name": "Shamokin",
+     "cum_mi": 65.6,
+     "kind": "step",
+     "page": 437
+    },
+    {
+     "name": "Paxinos",
+     "cum_mi": 71.2,
+     "kind": "step",
+     "page": 438
+    },
+    {
+     "name": "Stonington",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 438,
+     "note": "cross-roads at Stonington, no mileage printed (between 71.2 and 75.9)"
+    },
+    {
+     "name": "Sunbury",
+     "cum_mi": 82.6,
+     "kind": "step",
+     "page": 438
+    },
+    {
+     "name": "Northumberland",
+     "cum_mi": 85.3,
+     "kind": "step",
+     "page": 438,
+     "note": "reset odometer at 55.4 and follow Route 466"
+    },
+    {
+     "name": "Williamsport",
+     "cum_mi": 123.7,
+     "kind": "step",
+     "page": 438,
+     "via_other_route": true
+    }
+   ],
+   "notes": "Locust Gap Sta. 57.9 omitted. Surface break at Sunbury (82.6).",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 417,
+   "origin": "Ashland",
+   "destination": "Mt. Carmel",
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "Note (a)—Option via Centralia and Mt. Carmel.",
+   "surface_segments": [
+    [
+     0.0,
+     6.1,
+     "Option via Centralia and Mt. Carmel"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Ashland",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 438,
+     "printed_mi": 52.1
+    },
+    {
+     "name": "Centralia",
+     "cum_mi": 2.0,
+     "kind": "step",
+     "page": 438,
+     "printed_mi": 54.1
+    },
+    {
+     "name": "Mt. Carmel",
+     "cum_mi": 6.1,
+     "kind": "step",
+     "page": 438,
+     "printed_mi": 58.2,
+     "note": "4-corners 61.8 beyond rejoins regular route; reset odometer at 60.8"
+    }
+   ],
+   "variant": "a",
+   "notes": "Printed mileages continue from Route 417; rebased to 0.0. Ends at 4-corners 61.8 (= regular 60.8, Kulpmont).",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "note": "no total printed",
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 417,
+   "origin": "Northumberland",
+   "destination": "Jersey Shore",
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "Note (b)—Connection to Jersey Shore from Northumberland.",
+   "surface_segments": [
+    [
+     0.0,
+     43.0,
+     "poor narrow road over Niptenose Mtn.; fine macadam from Columnsville"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Northumberland",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 438
+    },
+    {
+     "name": "Lewisburg",
+     "cum_mi": 7.8,
+     "kind": "step",
+     "page": 438
+    },
+    {
+     "name": "N. Milton",
+     "cum_mi": 11.7,
+     "kind": "step",
+     "page": 438
+    },
+    {
+     "name": "New Columbia",
+     "cum_mi": 13.2,
+     "kind": "thru",
+     "page": 438
+    },
+    {
+     "name": "Allenwood",
+     "cum_mi": 19.0,
+     "kind": "step",
+     "page": 438
+    },
+    {
+     "name": "Elmsport",
+     "cum_mi": 26.4,
+     "kind": "step",
+     "page": 438
+    },
+    {
+     "name": "Columnsville",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 438,
+     "note": "'Descend thru Columnsville turning right at end of road 38.7'; town mileage not printed separately"
+    },
+    {
+     "name": "Entesford",
+     "cum_mi": 41.3,
+     "kind": "thru",
+     "page": 438
+    },
+    {
+     "name": "Jersey Shore",
+     "cum_mi": 43.0,
+     "kind": "step",
+     "page": 438,
+     "note": "connecting with Route 447"
+    }
+   ],
+   "variant": "b",
+   "notes": "Note (b) mileages start at 0.0 at Northumberland as printed.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "note": "no total printed",
+    "segments_tile": true
+   }
+  }
+ ]
+}

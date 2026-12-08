@@ -1,0 +1,52 @@
+{
+ "source": {
+  "ia_id": "baskes_gv1024_a92_1916_v_3",
+  "year": 1916,
+  "volume": "Official Automobile Blue Book 1916, vol. 3",
+  "pages": [
+   906,
+   907,
+   908
+  ],
+  "leaf_offset": 45,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5"
+ },
+ "routes": [
+  {
+   "route": 656,
+   "continuation": true,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "places": [
+    {
+     "name": "Gaylord",
+     "cum_mi": 35.5,
+     "kind": "step",
+     "page": 906,
+     "state": "VA"
+    },
+    {
+     "name": "Berryville",
+     "cum_mi": 39.5,
+     "kind": "step",
+     "page": 906
+    },
+    {
+     "name": "Winchester",
+     "cum_mi": 50.1,
+     "kind": "step",
+     "page": 907
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": null,
+    "segments_tile_total": null,
+    "notes": "Continuation of Route 656 (Frederick, Md., to Winchester, Va., 50.1 m., header on p904 in previous shard); ends at Winchester 50.1 = header total. Rest of p906-907 is the Baltimore-Washington-Frederick detail map; p908 is the Washington Section index map."
+   }
+  }
+ ]
+}

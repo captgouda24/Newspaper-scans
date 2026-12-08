@@ -1,0 +1,697 @@
+{
+ "tile_id": "rm1924e_r0c3",
+ "map_id": "rm1924_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Adamsdale",
+  "Albany Sta.",
+  "Andreas",
+  "Andreas Sta.",
+  "Balliet",
+  "Barnesville",
+  "Berlinsville",
+  "Best",
+  "Bowmans",
+  "Bowmanstown Sta.",
+  "Brockton",
+  "Chain",
+  "Coaldale",
+  "Delano",
+  "Drehersville",
+  "E. Mahanoy Jc.",
+  "E. Mauch Chunk",
+  "Eagle Hill Jc.",
+  "Elixir",
+  "Emerald",
+  "Emerald Sta.",
+  "Frisbie",
+  "Gerhards",
+  "Germansville",
+  "Glen Onoko",
+  "Hauto",
+  "Hazard",
+  "Hecla",
+  "Hometown",
+  "Kelayres",
+  "Kempton",
+  "Kepner",
+  "Lansford",
+  "Lehigh Gap",
+  "Lehighton",
+  "Little Run Jc.",
+  "Lizard Creek Jc.",
+  "Lockport",
+  "Lofty",
+  "Lynnport",
+  "Mantz",
+  "Mauch Chunk",
+  "McAdoo",
+  "Middleport",
+  "Millers",
+  "Molino",
+  "Mosserville",
+  "Neffs",
+  "Nesquehoning",
+  "New Philadelphia",
+  "New Philadelphia Sta.",
+  "New Ringgold",
+  "New Tripoli P.O.",
+  "Newkirk",
+  "Orwigsburg",
+  "Packerton",
+  "Palmerton",
+  "Parryville",
+  "Port Clinton",
+  "Rauschs",
+  "Reynolds",
+  "Schnecksville",
+  "Seek",
+  "Siegersville",
+  "Silver Brook",
+  "Slate Val.",
+  "Slatedale",
+  "Slatington",
+  "Snyders",
+  "Spring Garden",
+  "Staudtsville",
+  "Stewarts",
+  "Summit Hill",
+  "Tamanend",
+  "Tamaqua",
+  "Trenton",
+  "Trexler",
+  "Tuscarora",
+  "Vulcan",
+  "Walkton",
+  "Walnutport",
+  "Wanamakers",
+  "Weissport",
+  "West Penn",
+  "Zehners"
+ ],
+ "edges": [
+  {
+   "a": "Kelayres",
+   "b": "McAdoo",
+   "mode": "steam",
+   "rr_number": 87,
+   "confidence": "low"
+  },
+  {
+   "a": "McAdoo",
+   "b": "Silver Brook",
+   "mode": "steam",
+   "rr_number": 87,
+   "confidence": "high"
+  },
+  {
+   "a": "Silver Brook",
+   "b": "Lofty",
+   "mode": "steam",
+   "rr_number": 87,
+   "confidence": "low"
+  },
+  {
+   "a": "Stewarts",
+   "b": "Gerhards",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Trenton",
+   "b": "Delano",
+   "mode": "steam",
+   "rr_number": 87,
+   "confidence": "low"
+  },
+  {
+   "a": "Delano",
+   "b": "Vulcan",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low",
+   "note": "P.&R. label along line"
+  },
+  {
+   "a": "Delano",
+   "b": "Elixir",
+   "mode": "steam",
+   "rr_number": 87,
+   "confidence": "low"
+  },
+  {
+   "a": "E. Mahanoy Jc.",
+   "b": "Barnesville",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high"
+  },
+  {
+   "a": "Barnesville",
+   "b": "Tamaqua",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Vulcan",
+   "b": "E. Mahanoy Jc.",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Tamanend",
+   "b": "Hometown",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low",
+   "note": "station names in Haucks/Tamanend cluster uncertain"
+  },
+  {
+   "a": "Hometown",
+   "b": "Hauto",
+   "mode": "steam",
+   "rr_number": 26,
+   "confidence": "low",
+   "note": "C. of N.J. label"
+  },
+  {
+   "a": "Hauto",
+   "b": "Nesquehoning",
+   "mode": "steam",
+   "rr_number": 26,
+   "confidence": "high"
+  },
+  {
+   "a": "Nesquehoning",
+   "b": "Mauch Chunk",
+   "mode": "steam",
+   "rr_number": 26,
+   "confidence": "low"
+  },
+  {
+   "a": "Lansford",
+   "b": "Hauto",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tamaqua",
+   "b": "Seek",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Seek",
+   "b": "Coaldale",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Coaldale",
+   "b": "Lansford",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tamaqua",
+   "b": "Newkirk",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high"
+  },
+  {
+   "a": "Newkirk",
+   "b": "Tuscarora",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high"
+  },
+  {
+   "a": "Tuscarora",
+   "b": "Brockton",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high"
+  },
+  {
+   "a": "Brockton",
+   "b": "Middleport",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Middleport",
+   "b": "New Philadelphia",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Tamaqua",
+   "b": "Zehners",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Zehners",
+   "b": "Reynolds",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high"
+  },
+  {
+   "a": "Reynolds",
+   "b": "New Philadelphia Sta.",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low",
+   "note": "Kruger label near the same circle"
+  },
+  {
+   "a": "New Philadelphia Sta.",
+   "b": "Hecla",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high"
+  },
+  {
+   "a": "Hecla",
+   "b": "New Ringgold",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high"
+  },
+  {
+   "a": "New Ringgold",
+   "b": "Rauschs",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high"
+  },
+  {
+   "a": "Rauschs",
+   "b": "Drehersville",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Drehersville",
+   "b": "Millers",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Millers",
+   "b": "Molino",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high"
+  },
+  {
+   "a": "Molino",
+   "b": "Port Clinton",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high"
+  },
+  {
+   "a": "Spring Garden",
+   "b": "Frisbie",
+   "mode": "steam",
+   "rr_number": 87,
+   "confidence": "low"
+  },
+  {
+   "a": "Frisbie",
+   "b": "Rauschs",
+   "mode": "steam",
+   "rr_number": 87,
+   "confidence": "low"
+  },
+  {
+   "a": "Rauschs",
+   "b": "Kepner",
+   "mode": "steam",
+   "rr_number": 87,
+   "confidence": "low",
+   "note": "unlabeled station between"
+  },
+  {
+   "a": "Kepner",
+   "b": "Staudtsville",
+   "mode": "steam",
+   "rr_number": 87,
+   "confidence": "high"
+  },
+  {
+   "a": "Staudtsville",
+   "b": "Mantz",
+   "mode": "steam",
+   "rr_number": 87,
+   "confidence": "low"
+  },
+  {
+   "a": "Chain",
+   "b": "Snyders",
+   "mode": "steam",
+   "rr_number": 89,
+   "confidence": "high"
+  },
+  {
+   "a": "Snyders",
+   "b": "West Penn",
+   "mode": "steam",
+   "rr_number": 89,
+   "confidence": "high"
+  },
+  {
+   "a": "Glen Onoko",
+   "b": "Mauch Chunk",
+   "mode": "steam",
+   "rr_number": 26,
+   "confidence": "low"
+  },
+  {
+   "a": "E. Mauch Chunk",
+   "b": "Lehighton",
+   "mode": "steam",
+   "rr_number": 87,
+   "confidence": "low"
+  },
+  {
+   "a": "Mauch Chunk",
+   "b": "Packerton",
+   "mode": "steam",
+   "rr_number": 87,
+   "confidence": "high"
+  },
+  {
+   "a": "Packerton",
+   "b": "Lehighton",
+   "mode": "steam",
+   "rr_number": 87,
+   "confidence": "low"
+  },
+  {
+   "a": "Weissport",
+   "b": "Parryville",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Parryville",
+   "b": "Bowmans",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Bowmans",
+   "b": "Lizard Creek Jc.",
+   "mode": "steam",
+   "rr_number": 87,
+   "confidence": "low"
+  },
+  {
+   "a": "Bowmanstown Sta.",
+   "b": "Hazard",
+   "mode": "steam",
+   "rr_number": 26,
+   "confidence": "high"
+  },
+  {
+   "a": "Hazard",
+   "b": "Palmerton",
+   "mode": "steam",
+   "rr_number": 26,
+   "confidence": "low"
+  },
+  {
+   "a": "Palmerton",
+   "b": "Lehigh Gap",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Lizard Creek Jc.",
+   "b": "Slatington",
+   "mode": "steam",
+   "rr_number": 87,
+   "confidence": "low",
+   "note": "unlabeled station between"
+  },
+  {
+   "a": "Lehigh Gap",
+   "b": "Walkton",
+   "mode": "steam",
+   "rr_number": 30,
+   "confidence": "high"
+  },
+  {
+   "a": "Slatington",
+   "b": "Lockport",
+   "mode": "steam",
+   "rr_number": 26,
+   "confidence": "low"
+  },
+  {
+   "a": "Slatington",
+   "b": "Emerald Sta.",
+   "mode": "steam",
+   "rr_number": 89,
+   "confidence": "low"
+  },
+  {
+   "a": "Emerald Sta.",
+   "b": "Little Run Jc.",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Little Run Jc.",
+   "b": "Slatedale",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Lizard Creek Jc.",
+   "b": "Balliet",
+   "mode": "steam",
+   "rr_number": 87,
+   "confidence": "low"
+  },
+  {
+   "a": "Andreas Sta.",
+   "b": "Andreas",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Best",
+   "b": "Germansville",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high"
+  },
+  {
+   "a": "Germansville",
+   "b": "Mosserville",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Mosserville",
+   "b": "New Tripoli P.O.",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "New Tripoli P.O.",
+   "b": "Lynnport",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high"
+  },
+  {
+   "a": "Lynnport",
+   "b": "Wanamakers",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high"
+  },
+  {
+   "a": "Wanamakers",
+   "b": "Kempton",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Trexler",
+   "b": "Kempton",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "Kempton",
+   "b": "Albany Sta.",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low"
+  },
+  {
+   "a": "McAdoo",
+   "b": "Kelayres",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Tamaqua",
+   "b": "Coaldale",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "passes Seek"
+  },
+  {
+   "a": "Coaldale",
+   "b": "Lansford",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lansford",
+   "b": "Summit Hill",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Summit Hill",
+   "b": "Mauch Chunk",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Mauch Chunk",
+   "b": "Lehighton",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Tamaqua",
+   "b": "Newkirk",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Newkirk",
+   "b": "Tuscarora",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tuscarora",
+   "b": "Brockton",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Brockton",
+   "b": "Middleport",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Middleport",
+   "b": "New Philadelphia",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Philadelphia",
+   "b": "Eagle Hill Jc.",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Adamsdale",
+   "b": "Orwigsburg",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Walnutport",
+   "b": "Slate Val.",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Slate Val.",
+   "b": "Berlinsville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Slatington",
+   "b": "Emerald",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Slatington",
+   "b": "Neffs",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "passes Newhard"
+  },
+  {
+   "a": "Neffs",
+   "b": "Schnecksville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Schnecksville",
+   "b": "Siegersville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  }
+ ]
+}

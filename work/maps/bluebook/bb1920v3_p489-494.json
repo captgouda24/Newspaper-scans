@@ -1,0 +1,457 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1920_vol_3",
+  "year": 1920,
+  "volume": "Official Automobile Blue Book 1920, vol. 3",
+  "pages": [
+   489,
+   490,
+   491,
+   492,
+   493,
+   494
+  ],
+  "leaf_offset": 47,
+  "prompt": "prompts/maps/bluebook_route_v1.md",
+  "extracted_by": "claude-opus-5-5 (shard 10 subagent), read from page images",
+  "page_notes": "p489 ads only; p493 Eagles Mere city map and ads only. Route 473 header does not appear on these pages."
+ },
+ "routes": [
+  {
+   "route": 471,
+   "origin": "Harrisburg",
+   "destination": "Williamsport",
+   "total_mi": 93.8,
+   "reverse_route": 458,
+   "surface_text": "Via Clarks Ferry, Liverpool, Selinsgrove and Northumberland. Road under construction to Clarks Ferry (to be concrete); alternating stretches of gravel, shale and macadam to Muncy; balance concrete.",
+   "surface_segments": [
+    [
+     0.0,
+     14.6,
+     "under construction (to be concrete)"
+    ],
+    [
+     14.6,
+     80.6,
+     "alternating stretches of gravel, shale and macadam"
+    ],
+    [
+     80.6,
+     93.8,
+     "concrete"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 490,
+     "state": "PA"
+    },
+    {
+     "name": "Fort Hunter",
+     "cum_mi": 5.7,
+     "kind": "step",
+     "page": 490
+    },
+    {
+     "name": "Dauphin",
+     "cum_mi": 8.3,
+     "kind": "step",
+     "page": 490
+    },
+    {
+     "name": "Speeceville",
+     "cum_mi": 12.0,
+     "kind": "thru",
+     "page": 490
+    },
+    {
+     "name": "Clarks Ferry",
+     "cum_mi": 14.6,
+     "kind": "step",
+     "page": 490
+    },
+    {
+     "name": "New Buffalo",
+     "cum_mi": 19.7,
+     "kind": "thru",
+     "page": 490
+    },
+    {
+     "name": "Montgomerys Ferry",
+     "cum_mi": 24.3,
+     "kind": "thru",
+     "page": 490
+    },
+    {
+     "name": "Liverpool",
+     "cum_mi": 29.4,
+     "kind": "step",
+     "page": 490
+    },
+    {
+     "name": "McKees Half Falls",
+     "cum_mi": 37.3,
+     "kind": "step",
+     "page": 490
+    },
+    {
+     "name": "Independence",
+     "cum_mi": 39.1,
+     "kind": "thru",
+     "page": 490
+    },
+    {
+     "name": "Chapman",
+     "cum_mi": 39.7,
+     "kind": "thru",
+     "page": 490
+    },
+    {
+     "name": "Port Treverton",
+     "cum_mi": 41.6,
+     "kind": "step",
+     "page": 491
+    },
+    {
+     "name": "Selinsgrove",
+     "cum_mi": 48.1,
+     "kind": "step",
+     "page": 491
+    },
+    {
+     "name": "Shamokin Dam",
+     "cum_mi": 52.4,
+     "kind": "step",
+     "page": 491
+    },
+    {
+     "name": "Sunbury",
+     "cum_mi": 52.9,
+     "kind": "thru",
+     "page": 491,
+     "note": "trolley crossed 'at outskirts of Sunbury 52.9'; route does not enter town"
+    },
+    {
+     "name": "Northumberland",
+     "cum_mi": 55.4,
+     "kind": "step",
+     "page": 491
+    },
+    {
+     "name": "Lewisburg",
+     "cum_mi": 62.6,
+     "kind": "step",
+     "page": 491,
+     "note": "fork at outskirts of town; center 0.5 mi off route"
+    },
+    {
+     "name": "Milton",
+     "cum_mi": 66.6,
+     "kind": "step",
+     "page": 491
+    },
+    {
+     "name": "McEwensville",
+     "cum_mi": 71.0,
+     "kind": "step",
+     "page": 491
+    },
+    {
+     "name": "Muncy",
+     "cum_mi": 80.6,
+     "kind": "step",
+     "page": 491
+    },
+    {
+     "name": "Halls",
+     "cum_mi": 83.6,
+     "kind": "step",
+     "page": 491
+    },
+    {
+     "name": "Montoursville",
+     "cum_mi": 89.3,
+     "kind": "step",
+     "page": 492
+    },
+    {
+     "name": "Williamsport",
+     "cum_mi": 93.8,
+     "kind": "step",
+     "page": 492
+    }
+   ],
+   "alternates": [
+    {
+     "label": "Note (a) Route 471\u2014Harrisburg to Clarks Ferry, Pa.\u201418.1 m.",
+     "reverse": "Note (a) on Route 458",
+     "total_mi": 18.1,
+     "surface_text": "Via Marysville and Duncannon. Macadam road all the way.",
+     "places": [
+      {
+       "name": "Harrisburg",
+       "cum_mi": 0.0,
+       "kind": "step",
+       "page": 492,
+       "state": "PA"
+      },
+      {
+       "name": "West Fairview",
+       "cum_mi": 3.0,
+       "kind": "step",
+       "page": 492
+      },
+      {
+       "name": "Marysville",
+       "cum_mi": 8.7,
+       "kind": "step",
+       "page": 492
+      },
+      {
+       "name": "Duncannon",
+       "cum_mi": 16.6,
+       "kind": "step",
+       "page": 492
+      },
+      {
+       "name": "Clarks Ferry",
+       "cum_mi": 18.1,
+       "kind": "step",
+       "page": 492
+      }
+     ]
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Note (a) alternate (18.1 m.) stored under 'alternates'; not part of main places list"
+   }
+  },
+  {
+   "route": 472,
+   "origin": "Muncy",
+   "destination": "Eagles Mere",
+   "total_mi": 24.3,
+   "reverse_route": 434,
+   "surface_text": "Via Hughesville, Picture Rocks, Tivoli and Muncy Valley. State dirt and shale.",
+   "surface_segments": [
+    [
+     0.0,
+     24.3,
+     "State dirt and shale"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Muncy",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 492,
+     "state": "PA"
+    },
+    {
+     "name": "Hughesville",
+     "cum_mi": 4.6,
+     "kind": "step",
+     "page": 492
+    },
+    {
+     "name": "Picture Rocks",
+     "cum_mi": 7.4,
+     "kind": "step",
+     "page": 492
+    },
+    {
+     "name": "Tivoli",
+     "cum_mi": 9.6,
+     "kind": "step",
+     "page": 492
+    },
+    {
+     "name": "Glen Mawr",
+     "cum_mi": 12.0,
+     "kind": "step",
+     "page": 492
+    },
+    {
+     "name": "Strawbridge",
+     "cum_mi": 15.5,
+     "kind": "thru",
+     "page": 492
+    },
+    {
+     "name": "Muncy Valley",
+     "cum_mi": 18.5,
+     "kind": "step",
+     "page": 492
+    },
+    {
+     "name": "Eagles Mere",
+     "cum_mi": 24.3,
+     "kind": "step",
+     "page": 494
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 474,
+   "origin": "Harrisburg",
+   "destination": "Wilkes-Barre",
+   "total_mi": 116.6,
+   "reverse_route": 408,
+   "surface_text": "Via Northumberland, Danville, Bloomsburg, Berwick, Shickshinny and Nanticoke. Under construction to Clarks Ferry (to be concrete); alternating stretches of gravel, shale and macadam to Northumberland; from Northumberland 11.3 miles shale and gravel to Danville; 21.8 miles macadam to Berwick; under construction to Wilkes-Barre (to be macadam and concrete).",
+   "surface_segments": [
+    [
+     0.0,
+     14.6,
+     "under construction (to be concrete)"
+    ],
+    [
+     14.6,
+     55.4,
+     "alternating stretches of gravel, shale and macadam"
+    ],
+    [
+     55.4,
+     66.7,
+     "shale and gravel"
+    ],
+    [
+     66.7,
+     88.5,
+     "macadam"
+    ],
+    [
+     88.5,
+     116.6,
+     "under construction (to be macadam and concrete)"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 494,
+     "state": "PA"
+    },
+    {
+     "name": "Northumberland",
+     "cum_mi": 55.4,
+     "kind": "step",
+     "page": 494,
+     "via_other_route": true,
+     "note": "See Route 471 for directions to Northumberland, 55.4 miles, where odometer is reset to 0.0; intermediate towns not listed here. All later cum_mi = 55.4 + printed (reset) mileage"
+    },
+    {
+     "name": "Danville",
+     "cum_mi": 66.7,
+     "kind": "step",
+     "page": 494,
+     "note": "printed 11.3 after reset"
+    },
+    {
+     "name": "Grovania",
+     "cum_mi": 71.3,
+     "kind": "thru",
+     "page": 494,
+     "note": "printed 15.9 after reset"
+    },
+    {
+     "name": "Bloomsburg",
+     "cum_mi": 75.8,
+     "kind": "step",
+     "page": 494,
+     "note": "printed 20.4 after reset"
+    },
+    {
+     "name": "Espy",
+     "cum_mi": 78.7,
+     "kind": "thru",
+     "page": 494,
+     "note": "printed 23.3 after reset"
+    },
+    {
+     "name": "Almedia",
+     "cum_mi": 79.9,
+     "kind": "thru",
+     "page": 494,
+     "note": "printed 24.5 after reset"
+    },
+    {
+     "name": "Briar Creek",
+     "cum_mi": 86.0,
+     "kind": "thru",
+     "page": 494,
+     "note": "printed 30.6 after reset"
+    },
+    {
+     "name": "West Berwick",
+     "cum_mi": 87.6,
+     "kind": "thru",
+     "page": 494,
+     "note": "printed 32.2 after reset"
+    },
+    {
+     "name": "Berwick",
+     "cum_mi": 88.5,
+     "kind": "step",
+     "page": 494,
+     "note": "printed 33.1 after reset"
+    },
+    {
+     "name": "Beach Haven",
+     "cum_mi": 91.7,
+     "kind": "step",
+     "page": 494,
+     "note": "printed 36.3 after reset"
+    },
+    {
+     "name": "Shickshinny",
+     "cum_mi": 99.1,
+     "kind": "step",
+     "page": 494,
+     "note": "printed 43.7 after reset"
+    },
+    {
+     "name": "W. Nanticoke",
+     "cum_mi": 107.8,
+     "kind": "thru",
+     "page": 494,
+     "note": "'Pass W. Nanticoke P. O. on left 52.4' (after reset)"
+    },
+    {
+     "name": "Nanticoke",
+     "cum_mi": 109.3,
+     "kind": "step",
+     "page": 494,
+     "note": "printed 53.9 after reset; route continues past page 494"
+    },
+    {
+     "name": "Wilkes-Barre",
+     "cum_mi": 116.6,
+     "kind": "step",
+     "page": 495,
+     "note": "added by coordinator from p495 (printed 61.2 after reset at Northumberland 55.4)"
+    }
+   ],
+   "notes": "Route continues past page 494 (last entry on these pages: Nanticoke, printed 53.9 after reset = 109.3 cumulative). Wilkes-Barre (116.6) and any places after Nanticoke are on page 495, not in this shard.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "route cut off at page boundary; last place on given pages is Nanticoke 109.3 of 116.6"
+   }
+  }
+ ]
+}

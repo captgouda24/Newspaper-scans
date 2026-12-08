@@ -1,0 +1,41 @@
+{
+ "reference_pairs": 104,
+ "recall_direct": 0.74,
+ "recall_connected_within_20pct": 0.798,
+ "direct_with_printed_miles": 57,
+ "mileage_abs_err_median": 0.4,
+ "mileage_within_1mi_or_15pct": 0.895,
+ "surface_pairs": 96,
+ "map_rank_ge_bb": 0.958,
+ "improved_binary_agreement": 0.878,
+ "surface_crosstab": {
+  "concrete": {
+   "concrete": 2,
+   "hard_surfaced": 7,
+   "macadam_gravel": 15,
+   "other": 5,
+   "under_construction": 3
+  },
+  "hard_surfaced": {
+   "concrete": 0,
+   "hard_surfaced": 0,
+   "macadam_gravel": 36,
+   "other": 1,
+   "under_construction": 1
+  },
+  "macadam_gravel": {
+   "concrete": 0,
+   "hard_surfaced": 2,
+   "macadam_gravel": 17,
+   "other": 3,
+   "under_construction": 2
+  },
+  "other": {
+   "concrete": 0,
+   "hard_surfaced": 1,
+   "macadam_gravel": 1,
+   "other": 0,
+   "under_construction": 0
+  }
+ }
+}

@@ -1,0 +1,1014 @@
+{
+ "tile_id": "aaa1917_r3c3",
+ "map_id": "aaa1917",
+ "model": "claude-opus-5-5",
+ "reading": "Read legend (heavy = main_artery, thin = other_road) and quadrants a-d with the Read tool; cropped/enlarged Unionville-Kennett Square-Hamorton, Chadds Ford-Concordville-Chester, Wilmington-Newark-New Castle, Penns Grove-Auburn-Pennsville, Chester-Paulsboro-Bridgeport, Haddonfield-Berlin cluster, Woodbury-Glassboro and Delaware/Salem areas into work/maps/shard_inputs/166/. No mileages printed, so miles null. Very crowded tile: the Wilmington hub, Rockland/Booth Corner roads, Darby/Sharon Hill/Essington cluster at the NW Philadelphia edge and several crossing NJ roads near Penns Grove/Sharptown could not be traced unambiguously and were left out. Labels cut at tile edges (Westgrove, Gloucester, Buena, Embreeville) used only where context makes the name certain (low). Middle-weight lines classed main_artery, low.",
+ "places": [
+  "Embreeville",
+  "Unionville",
+  "Willowdale",
+  "Kennett Square",
+  "Toughkenamon",
+  "Kaolin",
+  "Hockessin",
+  "Lenape",
+  "Pocopson",
+  "Darlington Corners",
+  "Wawa",
+  "Concordville",
+  "Chadds Ford",
+  "Hamorton",
+  "Mendenhall",
+  "Chelsea",
+  "Booth Corner",
+  "Village Green",
+  "Felton Sta",
+  "Marcus Hook",
+  "Holly Oak",
+  "Rockland",
+  "Chester",
+  "Wilmington",
+  "Marshallton",
+  "Newport",
+  "Stanton",
+  "Newark",
+  "Christiana",
+  "Hares Corner",
+  "State Road",
+  "New Castle",
+  "Coochs Bridge",
+  "Glasgow",
+  "Kirkwood",
+  "Red Lion",
+  "Delaware City",
+  "Port Penn",
+  "Mt. Pleasant",
+  "Odessa",
+  "Middletown",
+  "Bridgeport",
+  "Pedricktown",
+  "Penns Grove",
+  "Pennsville",
+  "Auburn",
+  "Sharptown",
+  "Salem",
+  "Quinton",
+  "Alloway",
+  "Hancocks Bridge",
+  "Canton",
+  "Shiloh",
+  "Roadstown",
+  "Darby",
+  "Sharon Hill",
+  "Essington",
+  "Ft. Mifflin",
+  "Paulsboro",
+  "Gibbstown",
+  "Westville",
+  "Woodbury",
+  "Mickleton",
+  "Swedesboro",
+  "Wenonah",
+  "Fairhaven",
+  "Hurffville",
+  "Cross Keys",
+  "Glassboro",
+  "Williamstown",
+  "Clayton",
+  "Franklinville",
+  "Mullica Hill",
+  "Hardingville",
+  "Woodstown",
+  "Pittsgrove",
+  "Shirley",
+  "Elmer",
+  "Norma",
+  "Malaga",
+  "Vineland",
+  "Haddon Heights",
+  "Haddonfield",
+  "Ellisburg",
+  "Marlton",
+  "Magnolia",
+  "Kirkwood (NJ)",
+  "Gibbsboro",
+  "Milford",
+  "Berlin",
+  "Clementon"
+ ],
+ "edges": [
+  {
+   "a": "Embreeville",
+   "b": "Unionville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Embreeville label cut at tile edge"
+  },
+  {
+   "a": "Unionville",
+   "b": "Hamorton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Unionville",
+   "b": "Willowdale",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Willowdale",
+   "b": "Kennett Square",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Kennett Square",
+   "b": "Pocopson",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-thin"
+  },
+  {
+   "a": "Kennett Square",
+   "b": "Toughkenamon",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle weight"
+  },
+  {
+   "a": "Kaolin",
+   "b": "Hockessin",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hockessin",
+   "b": "Wilmington",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lenape",
+   "b": "Pocopson",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pocopson",
+   "b": "Darlington Corners",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pocopson",
+   "b": "Chadds Ford",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Darlington Corners",
+   "b": "Chadds Ford",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle weight"
+  },
+  {
+   "a": "Hamorton",
+   "b": "Chadds Ford",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hamorton",
+   "b": "Mendenhall",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mendenhall",
+   "b": "Chadds Ford",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "loop south of the Hamorton-Chadds Ford road"
+  },
+  {
+   "a": "Chadds Ford",
+   "b": "Concordville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Concordville",
+   "b": "Wawa",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Concordville",
+   "b": "Chelsea",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Chelsea",
+   "b": "Village Green",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Village Green",
+   "b": "Felton Sta",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Felton Sta",
+   "b": "Chester",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Chelsea",
+   "b": "Booth Corner",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wilmington",
+   "b": "Holly Oak",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Holly Oak",
+   "b": "Marcus Hook",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Marcus Hook",
+   "b": "Chester",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Chester",
+   "b": "Sharon Hill",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Sharon Hill",
+   "b": "Darby",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Newark",
+   "b": "Stanton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stanton",
+   "b": "Newport",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Newport",
+   "b": "Wilmington",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Marshallton",
+   "b": "Wilmington",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Marshallton",
+   "b": "Stanton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "joins the Newark-Stanton road just west of Stanton"
+  },
+  {
+   "a": "Christiana",
+   "b": "Stanton",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Christiana",
+   "b": "Coochs Bridge",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Newark",
+   "b": "Coochs Bridge",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Hares Corner",
+   "b": "Wilmington",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "State Road",
+   "b": "Hares Corner",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wilmington",
+   "b": "New Castle",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle weight"
+  },
+  {
+   "a": "Newport",
+   "b": "New Castle",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Coochs Bridge",
+   "b": "Glasgow",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Glasgow",
+   "b": "Kirkwood",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Glasgow",
+   "b": "State Road",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle weight"
+  },
+  {
+   "a": "Red Lion",
+   "b": "State Road",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Red Lion",
+   "b": "Kirkwood",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kirkwood",
+   "b": "Mt. Pleasant",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Pleasant",
+   "b": "Middletown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "State Road",
+   "b": "Delaware City",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Delaware City",
+   "b": "Port Penn",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Port Penn",
+   "b": "Mt. Pleasant",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Port Penn",
+   "b": "Odessa",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Odessa",
+   "b": "Middletown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pedricktown",
+   "b": "Penns Grove",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Penns Grove",
+   "b": "Pennsville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Penns Grove",
+   "b": "Auburn",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Penns Grove",
+   "b": "Sharptown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle weight"
+  },
+  {
+   "a": "Pennsville",
+   "b": "Salem",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Salem",
+   "b": "Woodstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Salem",
+   "b": "Sharptown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Salem",
+   "b": "Quinton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Quinton",
+   "b": "Alloway",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Quinton",
+   "b": "Shiloh",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shiloh",
+   "b": "Roadstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Salem",
+   "b": "Hancocks Bridge",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hancocks Bridge",
+   "b": "Canton",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Alloway",
+   "b": "Shirley",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bridgeport",
+   "b": "Gibbstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gibbstown",
+   "b": "Paulsboro",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Paulsboro",
+   "b": "Westville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Paulsboro",
+   "b": "Swedesboro",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mickleton",
+   "b": "Woodbury",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mickleton",
+   "b": "Swedesboro",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Swedesboro",
+   "b": "Auburn",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Swedesboro",
+   "b": "Woodstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Auburn",
+   "b": "Woodstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Westville",
+   "b": "Woodbury",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Westville",
+   "b": "Haddon Heights",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Haddon Heights",
+   "b": "Haddonfield",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Haddonfield",
+   "b": "Ellisburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ellisburg",
+   "b": "Marlton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Marlton",
+   "b": "Milford",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Milford",
+   "b": "Berlin",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Haddon Heights",
+   "b": "Magnolia",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Haddonfield",
+   "b": "Magnolia",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Magnolia",
+   "b": "Kirkwood (NJ)",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kirkwood (NJ)",
+   "b": "Berlin",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Haddonfield",
+   "b": "Gibbsboro",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gibbsboro",
+   "b": "Berlin",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wenonah",
+   "b": "Clementon",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Clementon",
+   "b": "Gibbsboro",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Woodbury",
+   "b": "Wenonah",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wenonah",
+   "b": "Glassboro",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Westville",
+   "b": "Fairhaven",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Fairhaven",
+   "b": "Hurffville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hurffville",
+   "b": "Glassboro",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hurffville",
+   "b": "Cross Keys",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cross Keys",
+   "b": "Williamstown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Williamstown",
+   "b": "Clayton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Glassboro",
+   "b": "Clayton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Clayton",
+   "b": "Franklinville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Franklinville",
+   "b": "Malaga",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Woodbury",
+   "b": "Mullica Hill",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mullica Hill",
+   "b": "Glassboro",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mullica Hill",
+   "b": "Hardingville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hardingville",
+   "b": "Glassboro",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hardingville",
+   "b": "Elmer",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Woodstown",
+   "b": "Pittsgrove",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pittsgrove",
+   "b": "Elmer",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pittsgrove",
+   "b": "Shirley",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shirley",
+   "b": "Elmer",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Elmer",
+   "b": "Malaga",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Elmer",
+   "b": "Norma",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Norma",
+   "b": "Vineland",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Malaga",
+   "b": "Vineland",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  }
+ ]
+}

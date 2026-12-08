@@ -1,0 +1,862 @@
+{
+ "tile_id": "rm1912e_r1c3",
+ "map_id": "rm1912_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Adamstown",
+  "Albany Sta.",
+  "Alburtis",
+  "Auburn",
+  "Barto",
+  "Bechtelsville",
+  "Berkley",
+  "Bern",
+  "Bernharts",
+  "Birdsboro",
+  "Birdsboro Sta.",
+  "Bittenbender",
+  "Blandon",
+  "Bowers",
+  "Boyertown",
+  "Chapman",
+  "Crane",
+  "Dankel",
+  "Dauberville",
+  "Douglassville",
+  "Dreibelbis",
+  "East Texas",
+  "Eshbach",
+  "Esterly",
+  "Evansville",
+  "Five Lock",
+  "Fleetwood",
+  "Fritztown",
+  "Frush Valley",
+  "Gardener",
+  "Gehman",
+  "Gilbertsville",
+  "Gouglersville",
+  "Hamburg",
+  "Hamburg Sta.",
+  "Hancock",
+  "Hartzell",
+  "Heinley",
+  "Hinterleiter",
+  "Iron Stone",
+  "Jacksonwald",
+  "Klapperthal",
+  "Klinesville",
+  "Kutztown",
+  "Laros",
+  "Leesport",
+  "Leesport Sta.",
+  "Lenhartsville",
+  "Lichty",
+  "Lorane",
+  "Lyon Sta.",
+  "Macungie",
+  "Maiden Creek",
+  "Mertztown",
+  "Millers",
+  "Mohnton",
+  "Mohrsville",
+  "Mohrsville Sta.",
+  "Molino",
+  "Monocacy",
+  "Monocacy Sta.",
+  "Moselem",
+  "New Berlinville",
+  "New Hanover Sta.",
+  "Oley",
+  "Ontelaune",
+  "Perry",
+  "Pine Forge",
+  "Port Clinton",
+  "Pottstown",
+  "Reading",
+  "Reinholds Sta.",
+  "Rickenbach",
+  "Rittenhouse Gap",
+  "Schweyers",
+  "Seisholtzville",
+  "Shamrock Sta.",
+  "Shoemakersville",
+  "Sinking Spring",
+  "South Mountain",
+  "Spangsville",
+  "Spring Creek",
+  "Temple",
+  "Temple Sta.",
+  "Topton",
+  "Trexlertown",
+  "Tuckerton",
+  "Vinemont",
+  "Virginville",
+  "Wernersville",
+  "West Reading",
+  "Wetzel"
+ ],
+ "edges": [
+  {
+   "a": "Auburn",
+   "b": "Port Clinton",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "two lines via Stony Creek junction; crowded"
+  },
+  {
+   "a": "Port Clinton",
+   "b": "Molino",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high",
+   "note": "Little Schuylkill branch (P. Lit.)"
+  },
+  {
+   "a": "Molino",
+   "b": "Millers",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high",
+   "note": "Millers at top edge"
+  },
+  {
+   "a": "Port Clinton",
+   "b": "Hamburg Sta.",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "Schuylkill valley: two parallel lines; rr numbers 126/131 both printed nearby, not assigned"
+  },
+  {
+   "a": "Port Clinton",
+   "b": "Hamburg",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "Schuylkill valley: two parallel lines; rr numbers 126/131 both printed nearby, not assigned"
+  },
+  {
+   "a": "Hamburg Sta.",
+   "b": "Bern",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "Hamburg Sta. or Berks P.O.; west line labelled PH."
+  },
+  {
+   "a": "Bern",
+   "b": "Five Lock",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Five Lock",
+   "b": "Perry",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Perry",
+   "b": "Mohrsville Sta.",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "unlabeled circle near Centerport between"
+  },
+  {
+   "a": "Mohrsville Sta.",
+   "b": "Dauberville",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dauberville",
+   "b": "Leesport Sta.",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "Leesport Sta. or W. Leesport P.O."
+  },
+  {
+   "a": "Leesport Sta.",
+   "b": "Rickenbach",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rickenbach",
+   "b": "Tuckerton",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Tuckerton",
+   "b": "Reading",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "crowded north Reading"
+  },
+  {
+   "a": "Hamburg",
+   "b": "Shoemakersville",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "unlabeled circle between"
+  },
+  {
+   "a": "Shoemakersville",
+   "b": "Mohrsville",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mohrsville",
+   "b": "Leesport",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Leesport",
+   "b": "Ontelaune",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ontelaune",
+   "b": "Temple Sta.",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Temple Sta.",
+   "b": "Reading",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "via Muhlenberg area; crowded"
+  },
+  {
+   "a": "Berkley",
+   "b": "Reading",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "one unlabeled circle between"
+  },
+  {
+   "a": "Berkley",
+   "b": "Maiden Creek",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Maiden Creek",
+   "b": "Evansville",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Evansville",
+   "b": "Moselem",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Moselem",
+   "b": "Virginville",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Virginville",
+   "b": "Dreibelbis",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dreibelbis",
+   "b": "Lenhartsville",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lenhartsville",
+   "b": "Klinesville",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "circle could be Greenawalt"
+  },
+  {
+   "a": "Klinesville",
+   "b": "Albany Sta.",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Reading",
+   "b": "Bernharts",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Bernharts",
+   "b": "Frush Valley",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Frush Valley",
+   "b": "Temple",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high",
+   "note": "Laurel Dale labelled between, no circle seen"
+  },
+  {
+   "a": "Temple",
+   "b": "Blandon",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Blandon",
+   "b": "Fleetwood",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Fleetwood",
+   "b": "Lyon Sta.",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Lyon Sta.",
+   "b": "Bowers",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Bowers",
+   "b": "Topton",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Topton",
+   "b": "Hancock",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Hancock",
+   "b": "Mertztown",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Mertztown",
+   "b": "Alburtis",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "two unlabeled circles between"
+  },
+  {
+   "a": "Alburtis",
+   "b": "Macungie",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Kutztown",
+   "b": "Hinterleiter",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "Kutztown branch; label placement ambiguous"
+  },
+  {
+   "a": "Hinterleiter",
+   "b": "Schweyers",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Schweyers",
+   "b": "Topton",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Chapman",
+   "b": "Crane",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Crane",
+   "b": "East Texas",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "East Texas",
+   "b": "Spring Creek",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Spring Creek",
+   "b": "Alburtis",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Alburtis",
+   "b": "Heinley",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Heinley",
+   "b": "Shamrock Sta.",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Shamrock Sta.",
+   "b": "Gardener",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Gardener",
+   "b": "Dankel",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dankel",
+   "b": "Wetzel",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wetzel",
+   "b": "Rittenhouse Gap",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wetzel",
+   "b": "Seisholtzville",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Seisholtzville",
+   "b": "Bittenbender",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bittenbender",
+   "b": "Gehman",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Crane",
+   "b": "Trexlertown",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "branch west from Crane"
+  },
+  {
+   "a": "Trexlertown",
+   "b": "Hartzell",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Hartzell",
+   "b": "Laros",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "South Mountain",
+   "b": "Wernersville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "station names from crowded labels"
+  },
+  {
+   "a": "Wernersville",
+   "b": "Sinking Spring",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Sinking Spring",
+   "b": "West Reading",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "West Reading",
+   "b": "Reading",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Sinking Spring",
+   "b": "Fritztown",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "Reading & Columbia; unlabeled circle (Montello?) between"
+  },
+  {
+   "a": "Fritztown",
+   "b": "Vinemont",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Vinemont",
+   "b": "Reinholds Sta.",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "label cut at west edge"
+  },
+  {
+   "a": "Reading",
+   "b": "Klapperthal",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "crowded south Reading"
+  },
+  {
+   "a": "Klapperthal",
+   "b": "Lorane",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Lorane",
+   "b": "Birdsboro Sta.",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Birdsboro Sta.",
+   "b": "Monocacy Sta.",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Monocacy Sta.",
+   "b": "Douglassville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Douglassville",
+   "b": "Pottstown",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "Stowe area crowded"
+  },
+  {
+   "a": "Birdsboro",
+   "b": "Monocacy",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "south-bank line"
+  },
+  {
+   "a": "Monocacy",
+   "b": "Douglassville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "south-bank line"
+  },
+  {
+   "a": "Pottstown",
+   "b": "Pine Forge",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "via Glasgow/Stowe; crowded"
+  },
+  {
+   "a": "Pine Forge",
+   "b": "Iron Stone",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "Iron Stone or Little Oley P.O.; one unlabeled circle between"
+  },
+  {
+   "a": "Iron Stone",
+   "b": "Boyertown",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Boyertown",
+   "b": "New Berlinville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "New Berlinville",
+   "b": "Bechtelsville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Bechtelsville",
+   "b": "Eshbach",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Eshbach",
+   "b": "Barto",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Reading",
+   "b": "Temple",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line west of East Penn"
+  },
+  {
+   "a": "Temple",
+   "b": "Blandon",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Blandon",
+   "b": "Fleetwood",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fleetwood",
+   "b": "Lyon Sta.",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lyon Sta.",
+   "b": "Kutztown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "red north from Lyon Sta. junction"
+  },
+  {
+   "a": "Kutztown",
+   "b": "Lichty",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red NE via Swoyer/Schofer/Monterey labels"
+  },
+  {
+   "a": "Lichty",
+   "b": "East Texas",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red east via Breinigsville"
+  },
+  {
+   "a": "Wernersville",
+   "b": "Sinking Spring",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Sinking Spring",
+   "b": "West Reading",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "West Reading",
+   "b": "Reading",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Reading",
+   "b": "Mohnton",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red south past Oakbrook/Grill"
+  },
+  {
+   "a": "Mohnton",
+   "b": "Gouglersville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gouglersville",
+   "b": "Adamstown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Reading",
+   "b": "Esterly",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red east over Mount Penn"
+  },
+  {
+   "a": "Esterly",
+   "b": "Jacksonwald",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Jacksonwald",
+   "b": "Oley",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Oley",
+   "b": "Spangsville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Spangsville",
+   "b": "Boyertown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Boyertown",
+   "b": "Gilbertsville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Gilbertsville",
+   "b": "New Hanover Sta.",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "New Hanover Sta.",
+   "b": "Pottstown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Reading",
+   "b": "Birdsboro",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red down Schuylkill via Neversink"
+  }
+ ]
+}

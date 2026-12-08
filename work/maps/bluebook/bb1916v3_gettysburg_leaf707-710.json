@@ -1,0 +1,261 @@
+{
+ "source": {
+  "ia_id": "baskes_gv1024_a92_1916_v_3",
+  "year": 1916,
+  "volume": "Official Automobile Blue Book 1916, vol. 3 (Gettysburg Section)",
+  "pages": [
+   664,
+   665,
+   666,
+   667
+  ],
+  "leaves": [
+   707,
+   708,
+   709,
+   710
+  ],
+  "leaf_offset": 43,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5",
+  "skipped_pages": "667 (start of Altoona-Bedford Section: route list, city description, Altoona city map)"
+ },
+ "routes": [
+  {
+   "route": 492,
+   "origin": "Gettysburg",
+   "destination": "Reading",
+   "total_mi": 88.5,
+   "reverse_route": 403,
+   "surface_text": "Via York, Lancaster and Ephrata. Mostly fair-to-good macadam and pike. Descriptive outline in Route 403.",
+   "surface_segments": [
+    [
+     0.0,
+     88.5,
+     "Mostly fair-to-good macadam and pike"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Gettysburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 664
+    },
+    {
+     "name": "Lancaster",
+     "cum_mi": 52.9,
+     "kind": "step",
+     "page": 664,
+     "via_other_route": true,
+     "note": "'Follow Route 491 to' Lancaster; intermediate places (York etc.) not listed here"
+    },
+    {
+     "name": "Mechanicsburg",
+     "cum_mi": 60.3,
+     "kind": "step",
+     "page": 664
+    },
+    {
+     "name": "Earlville",
+     "cum_mi": 63.4,
+     "kind": "thru",
+     "page": 664
+    },
+    {
+     "name": "Brownstown",
+     "cum_mi": 64.1,
+     "kind": "thru",
+     "page": 664
+    },
+    {
+     "name": "Akron",
+     "cum_mi": 66.5,
+     "kind": "thru",
+     "page": 664
+    },
+    {
+     "name": "Ephrata",
+     "cum_mi": 68.9,
+     "kind": "step",
+     "page": 664
+    },
+    {
+     "name": "Stevens",
+     "cum_mi": 72.0,
+     "kind": "thru",
+     "page": 664
+    },
+    {
+     "name": "Denver",
+     "cum_mi": 73.7,
+     "kind": "step",
+     "page": 664
+    },
+    {
+     "name": "Reinholds",
+     "cum_mi": 76.5,
+     "kind": "step",
+     "page": 664,
+     "note": "printed 'Reinholds, P. O.'"
+    },
+    {
+     "name": "Fritztown",
+     "cum_mi": 80.2,
+     "kind": "thru",
+     "page": 664
+    },
+    {
+     "name": "Reading",
+     "cum_mi": 88.5,
+     "kind": "step",
+     "page": 664,
+     "note": "total figure poorly printed (reads like 38.5); 83.5 + 5.0 = 88.5 = header"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "sign 'Leola' at 56.5 is a direction sign, not passed; not included"
+   }
+  },
+  {
+   "route": 493,
+   "origin": "Downingtown",
+   "destination": "Philadelphia",
+   "total_mi": 31.5,
+   "reverse_route": null,
+   "surface_text": "Via West Chester. Following the West Chester Pike most of the way. A more direct connection between West Chester and Philadelphia, but not quite so good as Route 273R via Paoli.",
+   "surface_segments": [
+    [
+     0.0,
+     31.5,
+     "Following the West Chester Pike most of the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Downingtown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 665
+    },
+    {
+     "name": "West Chester",
+     "cum_mi": 7.4,
+     "kind": "step",
+     "page": 665
+    },
+    {
+     "name": "Edgemont",
+     "cum_mi": 15.8,
+     "kind": "thru",
+     "page": 665
+    },
+    {
+     "name": "Newtown Square",
+     "cum_mi": 18.7,
+     "kind": "step",
+     "page": 665
+    },
+    {
+     "name": "Llanerch",
+     "cum_mi": 24.4,
+     "kind": "thru",
+     "page": 665
+    },
+    {
+     "name": "Philadelphia",
+     "cum_mi": 31.5,
+     "kind": "step",
+     "page": 665
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "reverse route printed as 'No. 270A' (not an integer; kept in note, reverse_route null)"
+   }
+  },
+  {
+   "route": 498,
+   "origin": "Gettysburg",
+   "destination": "Harrisburg",
+   "total_mi": 37.1,
+   "reverse_route": 457,
+   "surface_text": "This is now the best and shortest way to Harrisburg. Good gravel and dirt road, greatly improved during the last few years.",
+   "surface_segments": [
+    [
+     0.0,
+     37.1,
+     "Good gravel and dirt road, greatly improved during the last few years"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Gettysburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 666
+    },
+    {
+     "name": "Heidlersburg",
+     "cum_mi": 9.3,
+     "kind": "thru",
+     "page": 666
+    },
+    {
+     "name": "York Springs",
+     "cum_mi": 13.5,
+     "kind": "thru",
+     "page": 666,
+     "note": "'thru outskirts of York Springs'"
+    },
+    {
+     "name": "Clear Spring",
+     "cum_mi": 18.2,
+     "kind": "step",
+     "page": 666
+    },
+    {
+     "name": "Dillsburg",
+     "cum_mi": 22.2,
+     "kind": "step",
+     "page": 666
+    },
+    {
+     "name": "Shepherdstown",
+     "cum_mi": 27.3,
+     "kind": "thru",
+     "page": 666,
+     "note": "printed 'Shepherdstown P. O.'"
+    },
+    {
+     "name": "Shiremanstown",
+     "cum_mi": 31.6,
+     "kind": "step",
+     "page": 666
+    },
+    {
+     "name": "Camp Hill",
+     "cum_mi": 34.4,
+     "kind": "thru",
+     "page": 666
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 37.1,
+     "kind": "step",
+     "page": 666
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  }
+ ]
+}

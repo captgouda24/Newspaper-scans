@@ -1,0 +1,117 @@
+{
+ "tile_id": "rm1924w_r2c3",
+ "map_id": "rm1924_pa_west",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Blacklog",
+  "Cedar Rock",
+  "Chambersburg",
+  "Culbertson",
+  "Fort Loudon",
+  "Locke Valley",
+  "Neelyton",
+  "Orbisonia",
+  "Plainfield",
+  "Pogue",
+  "Richmond Furnace",
+  "Rockhill Furnace",
+  "Shade Gap",
+  "Siloam",
+  "Tascott"
+ ],
+ "edges": [
+  {
+   "a": "Rockhill Furnace",
+   "b": "Orbisonia",
+   "mode": "steam",
+   "rr_number": "49",
+   "confidence": "high"
+  },
+  {
+   "a": "Orbisonia",
+   "b": "Pogue",
+   "mode": "steam",
+   "rr_number": "49",
+   "confidence": "high"
+  },
+  {
+   "a": "Orbisonia",
+   "b": "Blacklog",
+   "mode": "steam",
+   "rr_number": "49",
+   "confidence": "high"
+  },
+  {
+   "a": "Blacklog",
+   "b": "Cedar Rock",
+   "mode": "steam",
+   "rr_number": "49",
+   "confidence": "low"
+  },
+  {
+   "a": "Cedar Rock",
+   "b": "Locke Valley",
+   "mode": "steam",
+   "rr_number": "49",
+   "confidence": "low"
+  },
+  {
+   "a": "Locke Valley",
+   "b": "Shade Gap",
+   "mode": "steam",
+   "rr_number": "49",
+   "confidence": "high"
+  },
+  {
+   "a": "Shade Gap",
+   "b": "Neelyton",
+   "mode": "steam",
+   "rr_number": "49",
+   "confidence": "high"
+  },
+  {
+   "a": "Fort Loudon",
+   "b": "Tascott",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Tascott",
+   "b": "Richmond Furnace",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "Richmond or Richmond Furnace P.O."
+  },
+  {
+   "a": "Chambersburg",
+   "b": "Siloam",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Siloam",
+   "b": "Plainfield",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Chambersburg",
+   "b": "Culbertson",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "line labelled W."
+  },
+  {
+   "a": "Chambersburg",
+   "b": "Culbertson",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  }
+ ]
+}

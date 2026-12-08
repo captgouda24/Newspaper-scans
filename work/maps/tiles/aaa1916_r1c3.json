@@ -1,0 +1,1289 @@
+{
+ "tile_id": "aaa1916_r1c3",
+ "map_id": "aaa1916",
+ "model": "claude-opus-5-5",
+ "reading": "Read the legend crop (heavy = main arteries, thin = other roads) and all four quadrants, then cropped/enlarged 2x the Palmerton/Slatington, Egypt/Catasauqua, Nazareth, Easton, Allentown, Bangor and Belvidere areas (crop_*.jpg in work/maps/shard_inputs/67/). No mileages printed, so miles null. Railroads/canals along the Lehigh and Delaware ignored. Medium-weight lines and junction-joined pairs marked low; Delaware-river crossings and pairs with cut-off names (Hackettstown, Hope-Delaware) left out.",
+ "places": [
+  "Kresgeville",
+  "Mauch Chunk",
+  "Packerton",
+  "Lehighton",
+  "Weissport",
+  "Parryville",
+  "Bowmanstown",
+  "Seiberlings",
+  "Little Gap",
+  "Kunkletown",
+  "Rossland",
+  "Saylorsburg",
+  "Ross Common",
+  "Wind Gap",
+  "Belfast",
+  "Palmerton",
+  "Lehigh Gap Sta.",
+  "Slatington",
+  "Emerald",
+  "Best",
+  "Germansville",
+  "Newhard",
+  "Casey",
+  "Schnecksville",
+  "Ballietsville",
+  "Siegfried",
+  "Egypt",
+  "Catasauqua",
+  "Levan",
+  "Siegersville",
+  "Bath",
+  "Jackson",
+  "Nazareth",
+  "Hecktown",
+  "Bethlehem",
+  "Allentown",
+  "Butztown",
+  "Farmersville",
+  "Easton",
+  "Stockertown",
+  "Tatamy",
+  "Martins Creek",
+  "Bangor",
+  "Flicksville",
+  "Richmond",
+  "Kemmererville",
+  "Delaware",
+  "Hope",
+  "Allamuchy",
+  "Great Meadow",
+  "Vienna",
+  "Bridgeville",
+  "Buttzville",
+  "Belvidere",
+  "Rockport",
+  "Port Murray",
+  "Pennville",
+  "Anderson",
+  "Washington",
+  "Harmony",
+  "Broadway",
+  "New Village",
+  "Phillipsburg",
+  "Still Valley",
+  "Bloomsbury",
+  "Asbury",
+  "W. Portal",
+  "New Hampton",
+  "Hampton",
+  "Glen Gardner",
+  "Clinton",
+  "Raubsville",
+  "Riegelsville",
+  "Spring Mills",
+  "Milford",
+  "Kintnersville",
+  "Uhlerstown",
+  "Frenchtown",
+  "Baptistown",
+  "Revere",
+  "Ottsville",
+  "Pipersville",
+  "Plumsteadville",
+  "Pt. Pleasant",
+  "Stockton",
+  "Center Bridge",
+  "New Hope",
+  "Lambertville",
+  "Mt. Airy",
+  "Hellertown",
+  "Springtown",
+  "Pleasant Valley",
+  "Richlandtown",
+  "Quakertown",
+  "Weisel",
+  "Hagersville",
+  "Perkasie",
+  "Dublin",
+  "Bunker Hill",
+  "Snydersville",
+  "Fogelsville",
+  "Weisenburg",
+  "Wescoesville",
+  "Trexlertown",
+  "Breinigsville",
+  "Maxatawny",
+  "Macungie",
+  "Emaus",
+  "Vera Cruz",
+  "Shimersville",
+  "Treichlersville",
+  "Hereford",
+  "Palm",
+  "E. Greenville",
+  "Pennsburg",
+  "Red Hill",
+  "Bally",
+  "Spinnerstown",
+  "Milford",
+  "Trumbauersville",
+  "S. Bethlehem",
+  "Mountainville",
+  "Friedensville",
+  "Center Valley",
+  "Coopersburg",
+  "Manatawney"
+ ],
+ "edges": [
+  {
+   "a": "Mauch Chunk",
+   "b": "Packerton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Packerton",
+   "b": "Lehighton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Weissport",
+   "b": "Parryville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Parryville",
+   "b": "Bowmanstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bowmanstown",
+   "b": "Palmerton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Weissport",
+   "b": "Seiberlings",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Seiberlings",
+   "b": "Palmerton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Seiberlings",
+   "b": "Kresgeville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bowmanstown",
+   "b": "Little Gap",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Little Gap",
+   "b": "Kunkletown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kunkletown",
+   "b": "Ross Common",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin line NE from Kunkletown toward Ross Common/Saylorsburg"
+  },
+  {
+   "a": "Rossland",
+   "b": "Saylorsburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Saylorsburg",
+   "b": "Ross Common",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ross Common",
+   "b": "Wind Gap",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wind Gap",
+   "b": "Belfast",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Belfast",
+   "b": "Nazareth",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Palmerton",
+   "b": "Lehigh Gap Sta.",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lehigh Gap Sta.",
+   "b": "Slatington",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Slatington",
+   "b": "Newhard",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Slatington",
+   "b": "Emerald",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Emerald",
+   "b": "Best",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Best",
+   "b": "Germansville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Slatington",
+   "b": "Bath",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Slatington",
+   "b": "Siegfried",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Newhard",
+   "b": "Casey",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Casey",
+   "b": "Schnecksville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Schnecksville",
+   "b": "Levan",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Levan",
+   "b": "Siegersville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Siegersville",
+   "b": "Allentown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Newhard",
+   "b": "Ballietsville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium weight"
+  },
+  {
+   "a": "Ballietsville",
+   "b": "Egypt",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium weight"
+  },
+  {
+   "a": "Egypt",
+   "b": "Allentown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium weight"
+  },
+  {
+   "a": "Siegfried",
+   "b": "Egypt",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Siegfried",
+   "b": "Catasauqua",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Catasauqua",
+   "b": "Allentown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Siegfried",
+   "b": "Jackson",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Jackson",
+   "b": "Bath",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bath",
+   "b": "Nazareth",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "two parallel heavy roads"
+  },
+  {
+   "a": "Nazareth",
+   "b": "Easton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Nazareth",
+   "b": "Hecktown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hecktown",
+   "b": "Bethlehem",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Allentown",
+   "b": "Bethlehem",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bethlehem",
+   "b": "Butztown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Butztown",
+   "b": "Farmersville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Farmersville",
+   "b": "Easton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Belfast",
+   "b": "Stockertown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Nazareth",
+   "b": "Stockertown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stockertown",
+   "b": "Tatamy",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tatamy",
+   "b": "Easton",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium weight near Easton"
+  },
+  {
+   "a": "Bangor",
+   "b": "Stockertown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Bangor",
+   "b": "Wind Gap",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bangor",
+   "b": "Flicksville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Flicksville",
+   "b": "Martins Creek",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Martins Creek",
+   "b": "Richmond",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Martins Creek",
+   "b": "Easton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Saylorsburg",
+   "b": "Kemmererville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Easton",
+   "b": "Phillipsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Phillipsburg",
+   "b": "New Village",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Village",
+   "b": "Broadway",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Broadway",
+   "b": "Washington",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Washington",
+   "b": "Anderson",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Anderson",
+   "b": "Pennville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Phillipsburg",
+   "b": "Still Valley",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Still Valley",
+   "b": "Bloomsbury",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bloomsbury",
+   "b": "W. Portal",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bloomsbury",
+   "b": "Asbury",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Asbury",
+   "b": "Hampton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hampton",
+   "b": "New Hampton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Hampton",
+   "b": "Washington",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hampton",
+   "b": "Glen Gardner",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Glen Gardner",
+   "b": "Clinton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy line south from Glen Gardner reaching Clinton"
+  },
+  {
+   "a": "W. Portal",
+   "b": "Clinton",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Washington",
+   "b": "Buttzville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Buttzville",
+   "b": "Bridgeville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bridgeville",
+   "b": "Belvidere",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bridgeville",
+   "b": "Hope",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hope",
+   "b": "Great Meadow",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Great Meadow",
+   "b": "Buttzville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Great Meadow",
+   "b": "Vienna",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Belvidere",
+   "b": "Delaware",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Belvidere",
+   "b": "Harmony",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Harmony",
+   "b": "Phillipsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "zigzag road joining the Phillipsburg-New Village road"
+  },
+  {
+   "a": "Rockport",
+   "b": "Port Murray",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Port Murray",
+   "b": "Anderson",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Easton",
+   "b": "Raubsville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Raubsville",
+   "b": "Riegelsville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Riegelsville",
+   "b": "Kintnersville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kintnersville",
+   "b": "Revere",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Revere",
+   "b": "Ottsville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ottsville",
+   "b": "Pipersville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pipersville",
+   "b": "Plumsteadville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Spring Mills",
+   "b": "Milford",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Milford, NJ on the Delaware (a second Milford is near Quakertown)"
+  },
+  {
+   "a": "Milford",
+   "b": "Frenchtown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Milford, NJ on the Delaware (a second Milford is near Quakertown)"
+  },
+  {
+   "a": "Frenchtown",
+   "b": "Baptistown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Uhlerstown",
+   "b": "Pt. Pleasant",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pt. Pleasant",
+   "b": "Plumsteadville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stockton",
+   "b": "Center Bridge",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "river crossing"
+  },
+  {
+   "a": "Stockton",
+   "b": "Lambertville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stockton",
+   "b": "Mt. Airy",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "medium weight"
+  },
+  {
+   "a": "Hellertown",
+   "b": "Springtown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Springtown",
+   "b": "Riegelsville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Hellertown",
+   "b": "Pleasant Valley",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pleasant Valley",
+   "b": "Richlandtown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Richlandtown",
+   "b": "Quakertown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Quakertown",
+   "b": "Weisel",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Weisel",
+   "b": "Hagersville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hagersville",
+   "b": "Dublin",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hagersville",
+   "b": "Perkasie",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Bethlehem",
+   "b": "S. Bethlehem",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "S. Bethlehem",
+   "b": "Friedensville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Friedensville",
+   "b": "Center Valley",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Center Valley",
+   "b": "Coopersburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Coopersburg",
+   "b": "Quakertown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Quakertown",
+   "b": "Bunker Hill",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "S. Bethlehem",
+   "b": "Hellertown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Allentown",
+   "b": "Mountainville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mountainville",
+   "b": "Center Valley",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Allentown",
+   "b": "Emaus",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Emaus",
+   "b": "Vera Cruz",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Vera Cruz",
+   "b": "Shimersville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shimersville",
+   "b": "Treichlersville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Treichlersville",
+   "b": "Hereford",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hereford",
+   "b": "Palm",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Palm",
+   "b": "E. Greenville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "E. Greenville",
+   "b": "Pennsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pennsburg",
+   "b": "Red Hill",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Treichlersville",
+   "b": "Bally",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Allentown",
+   "b": "Wescoesville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wescoesville",
+   "b": "Trexlertown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Trexlertown",
+   "b": "Breinigsville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Breinigsville",
+   "b": "Maxatawny",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Allentown",
+   "b": "Snydersville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy road west of Allentown; join with Snydersville road at a junction"
+  },
+  {
+   "a": "Snydersville",
+   "b": "Fogelsville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fogelsville",
+   "b": "Weisenburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Trexlertown",
+   "b": "Macungie",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Macungie",
+   "b": "Shimersville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wescoesville",
+   "b": "Emaus",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin line from the Wescoesville road SE to Emaus"
+  },
+  {
+   "a": "E. Greenville",
+   "b": "Spinnerstown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Spinnerstown",
+   "b": "Milford",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Milford in Bucks Co., PA near Spinnerstown/Quakertown (a second Milford, NJ, is on the Delaware)"
+  },
+  {
+   "a": "Milford",
+   "b": "Quakertown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Milford in Bucks Co., PA near Spinnerstown/Quakertown (a second Milford, NJ, is on the Delaware)"
+  },
+  {
+   "a": "Milford",
+   "b": "Trumbauersville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Milford in Bucks Co., PA near Spinnerstown/Quakertown (a second Milford, NJ, is on the Delaware)"
+  },
+  {
+   "a": "Trumbauersville",
+   "b": "Quakertown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  }
+ ]
+}

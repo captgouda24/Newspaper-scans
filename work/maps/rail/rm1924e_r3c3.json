@@ -1,0 +1,426 @@
+{
+ "tile_id": "rm1924e_r3c3",
+ "map_id": "rm1924_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Aikin",
+  "Avondale",
+  "Baker",
+  "Barnsley",
+  "Brintons Bridge",
+  "Broad Run",
+  "Buck Run",
+  "Camargo",
+  "Chadds Ford",
+  "Chadds Ford Jc.",
+  "Chatham",
+  "Childs",
+  "Clonmell",
+  "Cossart",
+  "Delaware City",
+  "Doe Run",
+  "Elkton",
+  "Elkview",
+  "Elsmere",
+  "Green Lawn",
+  "Kelton",
+  "Kennett Sq.",
+  "Landenberg",
+  "Landenberg Jc.",
+  "Lenape",
+  "Lincoln University",
+  "Mendenhall",
+  "New Castle",
+  "New Eden",
+  "Newark",
+  "Northbrook",
+  "Nottingham",
+  "Octoraro",
+  "Oxford",
+  "Pocopson",
+  "Porters",
+  "Providence",
+  "Quarryville",
+  "Richardson Park",
+  "Rosedale",
+  "Springdell",
+  "Toughkenamon",
+  "Unionville",
+  "Wawaset",
+  "Westgrove",
+  "Willowdale"
+ ],
+ "edges": [
+  {
+   "a": "Octoraro",
+   "b": "Nottingham",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Nottingham",
+   "b": "Barnsley",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Barnsley",
+   "b": "Oxford",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Oxford",
+   "b": "Lincoln University",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Lincoln University",
+   "b": "Elkview",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Elkview",
+   "b": "Kelton",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Kelton",
+   "b": "Westgrove",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Westgrove",
+   "b": "Avondale",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Avondale",
+   "b": "Toughkenamon",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Toughkenamon",
+   "b": "Kennett Sq.",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Kennett Sq.",
+   "b": "Mendenhall",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "low",
+   "note": "one unlabeled station circle between them"
+  },
+  {
+   "a": "Mendenhall",
+   "b": "Chadds Ford Jc.",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Chadds Ford Jc.",
+   "b": "Chadds Ford",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Octoraro",
+   "b": "Aikin",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Buck Run",
+   "b": "Doe Run",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Doe Run",
+   "b": "Springdell",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Springdell",
+   "b": "Green Lawn",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Green Lawn",
+   "b": "Clonmell",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Clonmell",
+   "b": "Chatham",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Chatham",
+   "b": "Baker",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Baker",
+   "b": "Avondale",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Avondale",
+   "b": "New Eden",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "New Eden",
+   "b": "Landenberg",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Landenberg",
+   "b": "Newark",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high",
+   "note": "along White Clay Creek"
+  },
+  {
+   "a": "Newark",
+   "b": "Porters",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Porters",
+   "b": "Delaware City",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Porters",
+   "b": "New Castle",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Richardson Park",
+   "b": "New Castle",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "low",
+   "note": "north-south line on east edge"
+  },
+  {
+   "a": "Elkton",
+   "b": "Richardson Park",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "low",
+   "note": "PRR main; no intermediate station circles drawn; east end near tile edge"
+  },
+  {
+   "a": "Northbrook",
+   "b": "Wawaset",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high",
+   "note": "rr number uncertain: '131' printed near Chadds Ford Jc."
+  },
+  {
+   "a": "Wawaset",
+   "b": "Lenape",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high",
+   "note": "rr number uncertain: '131' printed near Chadds Ford Jc."
+  },
+  {
+   "a": "Lenape",
+   "b": "Pocopson",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low",
+   "note": "rr number uncertain: '131' printed near Chadds Ford Jc.; Pocopson label not directly at circle"
+  },
+  {
+   "a": "Pocopson",
+   "b": "Brintons Bridge",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low",
+   "note": "rr number uncertain: '131' printed near Chadds Ford Jc.; 'Brintons Br...' cut off"
+  },
+  {
+   "a": "Brintons Bridge",
+   "b": "Chadds Ford Jc.",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "low",
+   "note": "rr number uncertain: '131' printed near Chadds Ford Jc."
+  },
+  {
+   "a": "Chadds Ford Jc.",
+   "b": "Cossart",
+   "mode": "steam",
+   "rr_number": 131,
+   "confidence": "high",
+   "note": "rr number uncertain: '131' printed near Chadds Ford Jc."
+  },
+  {
+   "a": "Childs",
+   "b": "Newark",
+   "mode": "steam",
+   "rr_number": 8,
+   "confidence": "high",
+   "note": "BALT. & OHIO"
+  },
+  {
+   "a": "Newark",
+   "b": "Landenberg Jc.",
+   "mode": "steam",
+   "rr_number": 8,
+   "confidence": "high"
+  },
+  {
+   "a": "Landenberg Jc.",
+   "b": "Elsmere",
+   "mode": "steam",
+   "rr_number": 8,
+   "confidence": "high"
+  },
+  {
+   "a": "Aikin",
+   "b": "Childs",
+   "mode": "steam",
+   "rr_number": 8,
+   "confidence": "low",
+   "note": "OHIO label; Aikin label at west end"
+  },
+  {
+   "a": "Childs",
+   "b": "Providence",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "short spur north from Childs"
+  },
+  {
+   "a": "Landenberg",
+   "b": "Broad Run",
+   "mode": "steam",
+   "rr_number": 8,
+   "confidence": "low",
+   "note": "B&O Landenberg branch; 'Broad Run' may be stream name"
+  },
+  {
+   "a": "Camargo",
+   "b": "Quarryville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Westgrove",
+   "b": "Avondale",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Avondale",
+   "b": "Toughkenamon",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Toughkenamon",
+   "b": "Kennett Sq.",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kennett Sq.",
+   "b": "Willowdale",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Willowdale",
+   "b": "Unionville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Unionville",
+   "b": "Lenape",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Kennett Sq.",
+   "b": "Rosedale",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rosedale",
+   "b": "Landenberg Jc.",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Landenberg Jc.",
+   "b": "Elsmere",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  }
+ ]
+}

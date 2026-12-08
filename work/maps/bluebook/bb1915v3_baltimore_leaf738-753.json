@@ -1,0 +1,735 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1915_v_3",
+  "year": 1915,
+  "volume": "Official Automobile Blue Book 1915, vol. 3 (Baltimore Section)",
+  "pages": [
+   713,
+   714,
+   715,
+   716,
+   717,
+   718,
+   719,
+   720,
+   721,
+   722,
+   723,
+   724,
+   725,
+   726,
+   727,
+   728
+  ],
+  "leaf_offset": 25,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5 (shard 98 subagent), read from page images; djvu OCR used to double-check"
+ },
+ "routes": [
+  {
+   "route": 641,
+   "origin": "Baltimore",
+   "destination": "Washington",
+   "total_mi": 37.9,
+   "reverse_route": 665,
+   "surface_text": "Via Laurel and Beltsville. Macadam all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     37.9,
+     "Macadam all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Baltimore",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 719,
+     "state": "MD"
+    },
+    {
+     "name": "Laurel",
+     "cum_mi": 19.2,
+     "kind": "step",
+     "page": 719
+    },
+    {
+     "name": "Beltsville",
+     "cum_mi": 25.1,
+     "kind": "step",
+     "page": 720
+    },
+    {
+     "name": "Hyattsville",
+     "cum_mi": 31.3,
+     "kind": "step",
+     "page": 720
+    },
+    {
+     "name": "Washington",
+     "cum_mi": 37.9,
+     "kind": "step",
+     "page": 721,
+     "state": "DC"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 641,
+   "origin": "Laurel",
+   "destination": "Rockville",
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Laurel",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 721,
+     "note": "odometer reset to zero at Laurel (Route 641 at 19.2)"
+    },
+    {
+     "name": "Burtonville",
+     "cum_mi": 5.6,
+     "kind": "thru",
+     "page": 721
+    },
+    {
+     "name": "Ashton",
+     "cum_mi": 11.5,
+     "kind": "thru",
+     "page": 721
+    },
+    {
+     "name": "Olney",
+     "cum_mi": 14.7,
+     "kind": "thru",
+     "page": 721
+    },
+    {
+     "name": "Oakdale",
+     "cum_mi": 16.2,
+     "kind": "thru",
+     "page": 721
+    },
+    {
+     "name": "Norbeck",
+     "cum_mi": 17.7,
+     "kind": "thru",
+     "page": 721
+    },
+    {
+     "name": "Rockville",
+     "cum_mi": 22.6,
+     "kind": "thru",
+     "page": 721
+    },
+    {
+     "name": "Gaithersburg",
+     "cum_mi": 27.7,
+     "kind": "thru",
+     "page": 721,
+     "note": "note continues past Rockville to Gaithersburg; then reset at 19.6 and follow Route 679 to Winchester"
+    }
+   ],
+   "variant": "a",
+   "notes": "Note (a)--Connection Laurel to Rockville (for Winchester). No total printed.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": null,
+    "segments_tile": null,
+    "note": "no total printed"
+   }
+  },
+  {
+   "route": 643,
+   "origin": "Baltimore",
+   "destination": "Annapolis",
+   "total_mi": 27.7,
+   "reverse_route": null,
+   "surface_text": "State road all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     27.7,
+     "State road all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Baltimore",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 721
+    },
+    {
+     "name": "Brooklyn",
+     "cum_mi": 4.4,
+     "kind": "step",
+     "page": 721
+    },
+    {
+     "name": "Glenburnie",
+     "cum_mi": 9.9,
+     "kind": "step",
+     "page": 721
+    },
+    {
+     "name": "Boon",
+     "cum_mi": 18.3,
+     "kind": "step",
+     "page": 721
+    },
+    {
+     "name": "Revell",
+     "cum_mi": 21.0,
+     "kind": "step",
+     "page": 721
+    },
+    {
+     "name": "Annapolis",
+     "cum_mi": 27.7,
+     "kind": "step",
+     "page": 722
+    }
+   ],
+   "notes": "Reverse Route printed as 643R.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 643,
+   "origin": "Annapolis",
+   "destination": "Baltimore",
+   "total_mi": 27.7,
+   "reverse_route": 643,
+   "surface_text": "All State macadam. Descriptive Outline in Route 643.",
+   "surface_segments": [
+    [
+     0.0,
+     27.7,
+     "All State macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Annapolis",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 722
+    },
+    {
+     "name": "Revell",
+     "cum_mi": 6.7,
+     "kind": "step",
+     "page": 723
+    },
+    {
+     "name": "Boon",
+     "cum_mi": 9.4,
+     "kind": "step",
+     "page": 723
+    },
+    {
+     "name": "Glenburnie",
+     "cum_mi": 17.8,
+     "kind": "step",
+     "page": 723
+    },
+    {
+     "name": "Brooklyn",
+     "cum_mi": 23.3,
+     "kind": "step",
+     "page": 723
+    },
+    {
+     "name": "Baltimore",
+     "cum_mi": 27.7,
+     "kind": "step",
+     "page": 723
+    }
+   ],
+   "variant": "R",
+   "notes": "Printed as Route 643R (reverse of 643), not a Note variant; 'variant' field used to carry the R suffix.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 644,
+   "origin": "Wilmington",
+   "destination": "Trenton",
+   "total_mi": 65.0,
+   "reverse_route": 168,
+   "surface_text": "Via Pennsgrove Ferry, Westville, Haddon Heights, Moorestown, Mt. Holly and Bordentown. The best and most used connection from Washington, Baltimore and Wilmington into Central and Northeastern New Jersey; avoiding, as it does, the congested thoroughfares through Chester, Philadelphia and Camden. This route, connecting at Mt. Holly with Routes 288 and 288A, forms the most direct and best connection from Wilmington to Lakewood.",
+   "surface_segments": [
+    [
+     0.0,
+     65.0,
+     "no surface stated"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Wilmington",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 723,
+     "state": "DE"
+    },
+    {
+     "name": "Pennsgrove",
+     "cum_mi": 2.0,
+     "kind": "step",
+     "page": 723,
+     "state": "NJ"
+    },
+    {
+     "name": "Pedricktown",
+     "cum_mi": 6.2,
+     "kind": "step",
+     "page": 723
+    },
+    {
+     "name": "Gibbstown",
+     "cum_mi": 15.1,
+     "kind": "thru",
+     "page": 723
+    },
+    {
+     "name": "Paulsboro",
+     "cum_mi": 18.0,
+     "kind": "thru",
+     "page": 723
+    },
+    {
+     "name": "Westville",
+     "cum_mi": 24.5,
+     "kind": "step",
+     "page": 723
+    },
+    {
+     "name": "Haddon Heights",
+     "cum_mi": 28.1,
+     "kind": "step",
+     "page": 723
+    },
+    {
+     "name": "Haddonfield",
+     "cum_mi": 29.6,
+     "kind": "step",
+     "page": 723
+    },
+    {
+     "name": "Ellisburg",
+     "cum_mi": 31.4,
+     "kind": "thru",
+     "page": 723
+    },
+    {
+     "name": "Moorestown",
+     "cum_mi": 36.0,
+     "kind": "step",
+     "page": 724
+    },
+    {
+     "name": "Mt. Holly",
+     "cum_mi": 44.9,
+     "kind": "step",
+     "page": 724
+    },
+    {
+     "name": "Columbus",
+     "cum_mi": 52.2,
+     "kind": "step",
+     "page": 724
+    },
+    {
+     "name": "Bordentown",
+     "cum_mi": 57.6,
+     "kind": "step",
+     "page": 724
+    },
+    {
+     "name": "Trenton",
+     "cum_mi": 65.0,
+     "kind": "step",
+     "page": 724
+    }
+   ],
+   "notes": "Wilmington-Pennsgrove Ferry (1.5) omitted as not a place.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 645,
+   "origin": "Wilmington",
+   "destination": "Cape May City",
+   "total_mi": 93.8,
+   "reverse_route": 248,
+   "surface_text": "Via Pennsgrove Ferry, Salem, Bridgeton and Millville. Improved roads practically all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     93.8,
+     "Improved roads practically all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Wilmington",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 724,
+     "state": "DE"
+    },
+    {
+     "name": "Pennsgrove",
+     "cum_mi": 2.0,
+     "kind": "step",
+     "page": 724,
+     "state": "NJ"
+    },
+    {
+     "name": "Pennsville",
+     "cum_mi": 8.3,
+     "kind": "step",
+     "page": 724
+    },
+    {
+     "name": "Salem",
+     "cum_mi": 15.1,
+     "kind": "step",
+     "page": 724
+    },
+    {
+     "name": "Quinton",
+     "cum_mi": 18.5,
+     "kind": "step",
+     "page": 725
+    },
+    {
+     "name": "Holloway",
+     "cum_mi": 21.4,
+     "kind": "thru",
+     "page": 725
+    },
+    {
+     "name": "Shirley",
+     "cum_mi": 28.2,
+     "kind": "step",
+     "page": 725
+    },
+    {
+     "name": "Deerfield Street",
+     "cum_mi": 31.4,
+     "kind": "thru",
+     "page": 725
+    },
+    {
+     "name": "Bridgeton",
+     "cum_mi": 38.9,
+     "kind": "step",
+     "page": 725
+    },
+    {
+     "name": "Millville",
+     "cum_mi": 49.7,
+     "kind": "step",
+     "page": 725
+    },
+    {
+     "name": "Cape May City",
+     "cum_mi": 93.8,
+     "kind": "step",
+     "page": 725,
+     "via_other_route": true,
+     "note": "'Reset odometer at 40.7 and follow Route 282'; printed total 93.8 already cumulative from Wilmington"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 646,
+   "origin": "Baltimore",
+   "destination": "Philadelphia",
+   "total_mi": 101.8,
+   "reverse_route": 274,
+   "surface_text": "New and improved short route. Via Bel Air, Havre de Grace, Elkton, Newark, Wilmington and Chester. All fine macadam to Wilmington, balance stone road and pavement. With variant, Bel Air to Newark, Del., via Conowingo in Note (a).",
+   "surface_segments": [
+    [
+     0.0,
+     75.2,
+     "fine macadam"
+    ],
+    [
+     75.2,
+     101.8,
+     "stone road and pavement"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Baltimore",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 725
+    },
+    {
+     "name": "Kingsville",
+     "cum_mi": 15.6,
+     "kind": "step",
+     "page": 725
+    },
+    {
+     "name": "Bel Air",
+     "cum_mi": 22.9,
+     "kind": "step",
+     "page": 725
+    },
+    {
+     "name": "Earlton",
+     "cum_mi": 34.7,
+     "kind": "step",
+     "page": 725
+    },
+    {
+     "name": "Havre de Grace",
+     "cum_mi": 38.4,
+     "kind": "step",
+     "page": 725
+    },
+    {
+     "name": "Perryville",
+     "cum_mi": 39.2,
+     "kind": "step",
+     "page": 726
+    },
+    {
+     "name": "Principio Furnace",
+     "cum_mi": 42.1,
+     "kind": "thru",
+     "page": 726
+    },
+    {
+     "name": "Charlestown",
+     "cum_mi": 45.5,
+     "kind": "step",
+     "page": 726
+    },
+    {
+     "name": "North East",
+     "cum_mi": 48.5,
+     "kind": "step",
+     "page": 726
+    },
+    {
+     "name": "Elkton",
+     "cum_mi": 54.7,
+     "kind": "step",
+     "page": 726,
+     "state": "MD"
+    },
+    {
+     "name": "Newark",
+     "cum_mi": 61.4,
+     "kind": "step",
+     "page": 726,
+     "state": "DE"
+    },
+    {
+     "name": "Wilmington",
+     "cum_mi": 75.2,
+     "kind": "step",
+     "page": 726
+    },
+    {
+     "name": "Chester",
+     "cum_mi": 87.9,
+     "kind": "step",
+     "page": 727,
+     "state": "PA"
+    },
+    {
+     "name": "Sharon Hill",
+     "cum_mi": 94.7,
+     "kind": "thru",
+     "page": 727
+    },
+    {
+     "name": "Darby",
+     "cum_mi": 95.3,
+     "kind": "step",
+     "page": 727
+    },
+    {
+     "name": "Philadelphia",
+     "cum_mi": 101.8,
+     "kind": "step",
+     "page": 728
+    }
+   ],
+   "notes": "Stations omitted: Marshalltown Sta., Elsmere Jct., Ridley Park Sta.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 646,
+   "origin": "Bel Air",
+   "destination": "Newark",
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Bel Air",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 728,
+     "printed_mi": 22.9
+    },
+    {
+     "name": "Berkeley",
+     "cum_mi": 14.2,
+     "kind": "thru",
+     "page": 728,
+     "printed_mi": 37.1,
+     "note": "P. O. at printed 37.1"
+    },
+    {
+     "name": "Conowingo",
+     "cum_mi": 16.4,
+     "kind": "thru",
+     "page": 728,
+     "printed_mi": 39.3
+    },
+    {
+     "name": "Rising Sun",
+     "cum_mi": 24.6,
+     "kind": "thru",
+     "page": 728,
+     "printed_mi": 47.5
+    },
+    {
+     "name": "Calvert",
+     "cum_mi": 29.0,
+     "kind": "thru",
+     "page": 728,
+     "printed_mi": 51.9
+    },
+    {
+     "name": "Fair Hill",
+     "cum_mi": 35.2,
+     "kind": "thru",
+     "page": 728,
+     "printed_mi": 58.1
+    },
+    {
+     "name": "Newark",
+     "cum_mi": 41.5,
+     "kind": "thru",
+     "page": 728,
+     "state": "DE",
+     "printed_mi": 64.4,
+     "note": "then reset odometer at 61.4 and follow regular route"
+    }
+   ],
+   "variant": "a",
+   "notes": "Note (a)--Variant Bel Air to Newark, Del., via Conowingo. Mileages printed continuing from Route 646 (Bel Air 22.9); cum_mi re-based to 0.0 at Bel Air, printed figure in printed_mi. No total printed.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": null,
+    "segments_tile": null,
+    "note": "no total printed"
+   }
+  },
+  {
+   "route": 647,
+   "origin": "Bel Air",
+   "destination": "Coatesville",
+   "total_mi": 54.3,
+   "reverse_route": 275,
+   "surface_text": "A connecting link for motorists going north and east wishing to avoid Philadelphia. Fair-to-good dirt; some macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     54.3,
+     "Fair-to-good dirt; some macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bel Air",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 728,
+     "state": "MD"
+    },
+    {
+     "name": "Berkeley",
+     "cum_mi": 13.7,
+     "kind": "thru",
+     "page": 728,
+     "note": "cross-roads at Berkeley just beyond 3-corners 12.8; mileage is the P. O. (13.7)"
+    },
+    {
+     "name": "Conowingo",
+     "cum_mi": 15.9,
+     "kind": "step",
+     "page": 728
+    },
+    {
+     "name": "Pilot",
+     "cum_mi": 17.6,
+     "kind": "thru",
+     "page": 728,
+     "state": "MD"
+    },
+    {
+     "name": "Pleasant Grove",
+     "cum_mi": 19.6,
+     "kind": "thru",
+     "page": 728,
+     "state": "PA"
+    },
+    {
+     "name": "Wakefield",
+     "cum_mi": 22.7,
+     "kind": "thru",
+     "page": 728
+    }
+   ],
+   "notes": "Route continues past page 728 (last entry 25.7 on this page); remainder in next shard.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "segments_tile": true,
+    "note": "route continues onto page 729 (next shard)"
+   }
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1915_v_3",
+  "year": 1915,
+  "volume": "Official Automobile Blue Book 1915, vol. 3",
+  "pages": [
+   471,
+   472,
+   473
+  ],
+  "leaf_offset": 17,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5 (shard 107 subagent), read from page images",
+  "note": "p.473 is the Harrisburg Section index map (skipped)"
+ },
+ "routes": [
+  {
+   "route": 447,
+   "continuation": true,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "places": [
+    {
+     "name": "Bellefonte",
+     "cum_mi": 53.7,
+     "kind": "step",
+     "page": 471
+    },
+    {
+     "name": "Milesburg",
+     "cum_mi": 56.4,
+     "kind": "step",
+     "page": 471
+    },
+    {
+     "name": "Fleming",
+     "cum_mi": 62.0,
+     "kind": "thru",
+     "page": 471
+    },
+    {
+     "name": "Juliana",
+     "cum_mi": 66.3,
+     "kind": "thru",
+     "page": 471
+    },
+    {
+     "name": "Port Matilda",
+     "cum_mi": 73.9,
+     "kind": "step",
+     "page": 471
+    },
+    {
+     "name": "Bald Eagle",
+     "cum_mi": 82.6,
+     "kind": "step",
+     "page": 471
+    },
+    {
+     "name": "Tyrone",
+     "cum_mi": 87.6,
+     "kind": "step",
+     "page": 471
+    },
+    {
+     "name": "Juniata",
+     "cum_mi": 101.4,
+     "kind": "thru",
+     "page": 472
+    },
+    {
+     "name": "Altoona",
+     "cum_mi": 103.3,
+     "kind": "step",
+     "page": 472
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": null,
+    "note": "continuation from earlier page (header not on these pages); route ends at Altoona 103.3 on p.472 (route header total not visible). Running header on p.472 says 'Route 448' but top lines continue Route 447."
+   }
+  },
+  {
+   "route": 448,
+   "origin": "Bellefonte",
+   "destination": "Lewistown",
+   "total_mi": 31.8,
+   "reverse_route": 477,
+   "surface_text": "Over the \"Seven-Mountain Road.\" All good stone and shale. There are long climbs over the mountains, but none of them are steep. With connection to Penn's Cave in Note (a).",
+   "surface_segments": [
+    [
+     0.0,
+     31.8,
+     "All good stone and shale"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bellefonte",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 472
+    },
+    {
+     "name": "Axemann",
+     "cum_mi": 2.2,
+     "kind": "thru",
+     "page": 472
+    },
+    {
+     "name": "Pleasant Gap",
+     "cum_mi": 5.2,
+     "kind": "thru",
+     "page": 472
+    },
+    {
+     "name": "Center Hall",
+     "cum_mi": 8.7,
+     "kind": "step",
+     "page": 472
+    },
+    {
+     "name": "Potter's Mills",
+     "cum_mi": 13.8,
+     "kind": "thru",
+     "page": 472
+    },
+    {
+     "name": "Milroy",
+     "cum_mi": 22.2,
+     "kind": "thru",
+     "page": 472
+    },
+    {
+     "name": "Reedsville",
+     "cum_mi": 26.0,
+     "kind": "step",
+     "page": 472
+    },
+    {
+     "name": "Yeagertown P. O.",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 472,
+     "note": "passed after RR crossing at 27.2 and before fork at 29.7; no mileage printed"
+    },
+    {
+     "name": "Lewistown",
+     "cum_mi": 31.8,
+     "kind": "step",
+     "page": 472,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 448,
+   "variant": "a",
+   "origin": "Center Hall",
+   "destination": "Penn's Cave",
+   "total_mi": 5.6,
+   "surface_text": "Note (a)\u2014For Penn's Cave. At Center Hall 8.7, turn left on stone road.",
+   "places": [
+    {
+     "name": "Center Hall",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 472,
+     "printed_mi": 8.7
+    },
+    {
+     "name": "Penn's Cave",
+     "cum_mi": 5.6,
+     "kind": "step",
+     "page": 472,
+     "printed_mi": 14.3,
+     "note": "note mileages continue from Bellefonte; printed figure reads 14.3 (possibly 14.8, faint)"
+    }
+   ],
+   "surface_segments": [
+    [
+     0.0,
+     5.6,
+     "stone road"
+    ]
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "no total printed; total_mi set to Penn's Cave distance from Center Hall (14.3-8.7)"
+   }
+  }
+ ]
+}

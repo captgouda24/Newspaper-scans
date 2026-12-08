@@ -1,0 +1,914 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1920_vol_3",
+  "year": 1920,
+  "volume": "Official Automobile Blue Book 1920, vol. 3 (Hagerstown Section)",
+  "leaf_offset": 61,
+  "pages": [
+   710,
+   711,
+   712,
+   713,
+   714,
+   715,
+   716,
+   717,
+   718,
+   719,
+   720,
+   721,
+   722,
+   723,
+   724,
+   725
+  ],
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5 (subagent, prompt v2), read from page images",
+  "notes": "Leaves 771-786 = printed pages 710-725 (offset 61). Page 710 is Route 737 (Cumberland Section, complete on the page). Hagerstown Section starts p.711 (city map). Pages 711, 714, 724, 725 are maps/ads. Route 756 continues into leaf 787."
+ },
+ "routes": [
+  {
+   "route": 737,
+   "origin": "Cumberland",
+   "destination": "Bedford",
+   "total_mi": 31.3,
+   "reverse_route": 513,
+   "surface_text": "Via Centerville and Bedford Springs. First six miles and last two miles macadam, brick or concrete; balance graded dirt and gravel. Thru rolling country, no steep grades.",
+   "surface_segments": [
+    [
+     0.0,
+     6.0,
+     "macadam, brick or concrete"
+    ],
+    [
+     6.0,
+     29.3,
+     "graded dirt and gravel"
+    ],
+    [
+     29.3,
+     31.3,
+     "macadam, brick or concrete"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Cumberland",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 710,
+     "state": "MD"
+    },
+    {
+     "name": "Centerville",
+     "cum_mi": 14.7,
+     "kind": "step",
+     "page": 710,
+     "state": "PA"
+    },
+    {
+     "name": "Bedford Springs",
+     "cum_mi": 29.4,
+     "kind": "step",
+     "page": 710
+    },
+    {
+     "name": "Bedford",
+     "cum_mi": 31.3,
+     "kind": "step",
+     "page": 710,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 741,
+   "origin": "Hagerstown",
+   "destination": "Cumberland",
+   "total_mi": 64.7,
+   "reverse_route": 721,
+   "surface_text": "Via Hancock. Macadam, with some short stretches of brick and concrete. Thru a hilly wooded and farming country, with some long ascents and descents and a few sharp curves. Many fine views. Some large apple orchards near Hancock. This is a section of the Old National road.",
+   "surface_segments": [
+    [
+     0.0,
+     64.7,
+     "Macadam, with some short stretches of brick and concrete"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Hagerstown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 712,
+     "state": "MD"
+    },
+    {
+     "name": "Huyett's Cross-roads",
+     "cum_mi": 4.2,
+     "kind": "thru",
+     "page": 712
+    },
+    {
+     "name": "Wilson",
+     "cum_mi": 7.0,
+     "kind": "thru",
+     "page": 712
+    },
+    {
+     "name": "Clear Springs",
+     "cum_mi": 11.3,
+     "kind": "thru",
+     "page": 712,
+     "note": "footnote spells it 'Clear Spring, Md.'"
+    },
+    {
+     "name": "Indian Springs",
+     "cum_mi": 15.6,
+     "kind": "thru",
+     "page": 712
+    },
+    {
+     "name": "Hancock",
+     "cum_mi": 26.4,
+     "kind": "step",
+     "page": 713
+    },
+    {
+     "name": "Piney Grove",
+     "cum_mi": 39.7,
+     "kind": "thru",
+     "page": 713
+    },
+    {
+     "name": "Gilpen",
+     "cum_mi": 51.2,
+     "kind": "thru",
+     "page": 713
+    },
+    {
+     "name": "Flint Stone",
+     "cum_mi": 52.2,
+     "kind": "thru",
+     "page": 713
+    },
+    {
+     "name": "Cumberland",
+     "cum_mi": 64.7,
+     "kind": "step",
+     "page": 713,
+     "state": "MD"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 744,
+   "origin": "Hagerstown",
+   "destination": "Harrisburg",
+   "total_mi": 73.2,
+   "reverse_route": 485,
+   "surface_text": "Via Greencastle, Chambersburg, Shippensburg and Carlisle. Macadam and stone roads.",
+   "surface_segments": [
+    [
+     0.0,
+     73.2,
+     "Macadam and stone roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Hagerstown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 713,
+     "state": "MD"
+    },
+    {
+     "name": "Cearfoss",
+     "cum_mi": 5.2,
+     "kind": "step",
+     "page": 713,
+     "state": "MD"
+    },
+    {
+     "name": "Greencastle",
+     "cum_mi": 12.1,
+     "kind": "step",
+     "page": 715,
+     "state": "PA"
+    },
+    {
+     "name": "Marion",
+     "cum_mi": 17.5,
+     "kind": "step",
+     "page": 715
+    },
+    {
+     "name": "Chambersburg",
+     "cum_mi": 23.2,
+     "kind": "step",
+     "page": 715
+    },
+    {
+     "name": "Green Village",
+     "cum_mi": 28.1,
+     "kind": "step",
+     "page": 715
+    },
+    {
+     "name": "Shippensburg",
+     "cum_mi": 34.0,
+     "kind": "step",
+     "page": 715
+    },
+    {
+     "name": "Walnut Bottom",
+     "cum_mi": 41.1,
+     "kind": "thru",
+     "page": 716
+    },
+    {
+     "name": "Centerville",
+     "cum_mi": 44.9,
+     "kind": "thru",
+     "page": 716
+    },
+    {
+     "name": "Carlisle",
+     "cum_mi": 55.3,
+     "kind": "step",
+     "page": 716
+    },
+    {
+     "name": "Balfour",
+     "cum_mi": 58.8,
+     "kind": "thru",
+     "page": 716
+    },
+    {
+     "name": "New Kingstown",
+     "cum_mi": 62.0,
+     "kind": "step",
+     "page": 716
+    },
+    {
+     "name": "Hagerstown",
+     "cum_mi": 64.5,
+     "kind": "thru",
+     "page": 716,
+     "note": "printed 'Hagers-town' (likely Hogestown, Cumberland Co., PA)"
+    },
+    {
+     "name": "Camp Hill",
+     "cum_mi": 69.9,
+     "kind": "step",
+     "page": 716
+    },
+    {
+     "name": "Lemoyne",
+     "cum_mi": 72.1,
+     "kind": "step",
+     "page": 716
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 73.2,
+     "kind": "step",
+     "page": 716,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Page 714 is a full-page Carlisle Chamber of Commerce advertisement."
+   }
+  },
+  {
+   "route": 745,
+   "origin": "Carlisle",
+   "destination": "York",
+   "total_mi": 33.2,
+   "reverse_route": 773,
+   "surface_text": "Via Dillsburg, Wellsville and Dover. First 4.2 miles macadam; then 5.6 miles gravel and dirt; balance macadam. Summary: 27.6 miles macadam; 5.6 miles gravel and dirt. A very good connection.",
+   "surface_segments": [
+    [
+     0.0,
+     4.2,
+     "macadam"
+    ],
+    [
+     4.2,
+     9.8,
+     "gravel and dirt"
+    ],
+    [
+     9.8,
+     33.2,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Carlisle",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 716
+    },
+    {
+     "name": "Bran",
+     "cum_mi": 7.9,
+     "kind": "step",
+     "page": 717
+    },
+    {
+     "name": "Dillsburg",
+     "cum_mi": 10.9,
+     "kind": "step",
+     "page": 717
+    },
+    {
+     "name": "Wellsville",
+     "cum_mi": 18.2,
+     "kind": "step",
+     "page": 717
+    },
+    {
+     "name": "Rossville",
+     "cum_mi": 20.0,
+     "kind": "step",
+     "page": 717
+    },
+    {
+     "name": "Dover",
+     "cum_mi": 25.8,
+     "kind": "step",
+     "page": 717
+    },
+    {
+     "name": "York",
+     "cum_mi": 33.2,
+     "kind": "step",
+     "page": 717
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 746,
+   "origin": "Hagerstown",
+   "destination": "Gettysburg",
+   "total_mi": 34.0,
+   "reverse_route": 505,
+   "surface_text": "Via Waynesboro, Blue Ridge Summit and Fairfield. First 1.7 miles macadam; then 12.8 miles stone; 2.9 miles gravel; 5.7 miles stone; 9.3 miles gravelly dirt; balance 1.6 miles macadam. Summary: 12.2 miles gravelly dirt and gravel; 18.5 miles stone; 3.3 miles macadam. Thru hilly country, with long easy climb over Blue Ridge mountains.",
+   "surface_segments": [
+    [
+     0.0,
+     1.7,
+     "macadam"
+    ],
+    [
+     1.7,
+     14.5,
+     "stone"
+    ],
+    [
+     14.5,
+     17.4,
+     "gravel"
+    ],
+    [
+     17.4,
+     23.1,
+     "stone"
+    ],
+    [
+     23.1,
+     32.4,
+     "gravelly dirt"
+    ],
+    [
+     32.4,
+     34.0,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Hagerstown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 717,
+     "state": "MD"
+    },
+    {
+     "name": "Leitersburg",
+     "cum_mi": 6.8,
+     "kind": "step",
+     "page": 717,
+     "state": "MD"
+    },
+    {
+     "name": "Waynesboro",
+     "cum_mi": 12.1,
+     "kind": "step",
+     "page": 718,
+     "state": "PA"
+    },
+    {
+     "name": "Rouzerville",
+     "cum_mi": 15.3,
+     "kind": "step",
+     "page": 718
+    },
+    {
+     "name": "Blue Ridge Summit",
+     "cum_mi": 18.4,
+     "kind": "step",
+     "page": 718
+    },
+    {
+     "name": "Charmian",
+     "cum_mi": 18.8,
+     "kind": "thru",
+     "page": 718,
+     "note": "'Cross RR at Charmian P. O. 18.8' in the 18.9 step text"
+    },
+    {
+     "name": "Fountaindale",
+     "cum_mi": 21.1,
+     "kind": "thru",
+     "page": 718
+    },
+    {
+     "name": "Fairfield",
+     "cum_mi": 25.8,
+     "kind": "step",
+     "page": 718
+    },
+    {
+     "name": "Gettysburg",
+     "cum_mi": 34.0,
+     "kind": "step",
+     "page": 718
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 748,
+   "origin": "Hagerstown",
+   "destination": "Baltimore",
+   "total_mi": 71.2,
+   "reverse_route": 767,
+   "surface_text": "Via Boonsboro, Middletown, Frederick, New Market, Ellicott City and Catonville. Macadam all the way, except cobblestone road thru Ellicott City. Thru a hilly farming country, no steep grades. Connects at Ridgeville with Route 750 to Washington.",
+   "surface_segments": [
+    [
+     0.0,
+     71.2,
+     "Macadam all the way, except cobblestone road thru Ellicott City"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Hagerstown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 719,
+     "state": "MD"
+    },
+    {
+     "name": "Funkstown",
+     "cum_mi": 2.3,
+     "kind": "step",
+     "page": 719
+    },
+    {
+     "name": "Benevola",
+     "cum_mi": 7.3,
+     "kind": "step",
+     "page": 719
+    },
+    {
+     "name": "Boonsboro",
+     "cum_mi": 10.3,
+     "kind": "step",
+     "page": 719
+    },
+    {
+     "name": "Middletown",
+     "cum_mi": 17.7,
+     "kind": "step",
+     "page": 719
+    },
+    {
+     "name": "Braddock Heights",
+     "cum_mi": 20.5,
+     "kind": "step",
+     "page": 719
+    },
+    {
+     "name": "Frederick",
+     "cum_mi": 25.5,
+     "kind": "step",
+     "page": 719
+    },
+    {
+     "name": "New Market",
+     "cum_mi": 33.4,
+     "kind": "step",
+     "page": 719
+    },
+    {
+     "name": "Ridgeville",
+     "cum_mi": 39.3,
+     "kind": "step",
+     "page": 719
+    },
+    {
+     "name": "Lisbon",
+     "cum_mi": 44.8,
+     "kind": "step",
+     "page": 719
+    },
+    {
+     "name": "Cooksville",
+     "cum_mi": 47.7,
+     "kind": "step",
+     "page": 719
+    },
+    {
+     "name": "W. Friendship",
+     "cum_mi": 51.5,
+     "kind": "step",
+     "page": 719
+    },
+    {
+     "name": "Ellicott City",
+     "cum_mi": 60.3,
+     "kind": "step",
+     "page": 719
+    },
+    {
+     "name": "Catonsville",
+     "cum_mi": 64.2,
+     "kind": "step",
+     "page": 720
+    },
+    {
+     "name": "Baltimore",
+     "cum_mi": 71.2,
+     "kind": "step",
+     "page": 720,
+     "state": "MD"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 750,
+   "origin": "Hagerstown",
+   "destination": "Washington",
+   "total_mi": 76.7,
+   "reverse_route": 814,
+   "surface_text": "Via Boonsboro, Braddock Heights, Frederick, Ridgeville, Gaithersburg and Rockville. All macadam and concrete roads. Thru a hilly farming country.",
+   "surface_segments": [
+    [
+     0.0,
+     76.7,
+     "All macadam and concrete roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Hagerstown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 720,
+     "state": "MD"
+    },
+    {
+     "name": "Frederick",
+     "cum_mi": 25.5,
+     "kind": "step",
+     "page": 720,
+     "via_other_route": true,
+     "printed_mi": 0.0,
+     "note": "See Route 748 for directions to Frederick, 25.5 miles, where reset odometer to 0.0"
+    },
+    {
+     "name": "New Market",
+     "cum_mi": 33.4,
+     "kind": "step",
+     "page": 720,
+     "printed_mi": 7.9
+    },
+    {
+     "name": "Ridgeville",
+     "cum_mi": 39.3,
+     "kind": "step",
+     "page": 720,
+     "printed_mi": 13.8
+    },
+    {
+     "name": "Damascus",
+     "cum_mi": 45.2,
+     "kind": "step",
+     "page": 720,
+     "printed_mi": 19.7
+    },
+    {
+     "name": "Cedargrove",
+     "cum_mi": 49.3,
+     "kind": "step",
+     "page": 720,
+     "printed_mi": 23.8
+    },
+    {
+     "name": "Gaithersburg",
+     "cum_mi": 57.0,
+     "kind": "step",
+     "page": 720,
+     "printed_mi": 31.5
+    },
+    {
+     "name": "Westmore",
+     "cum_mi": 60.8,
+     "kind": "thru",
+     "page": 720,
+     "printed_mi": 35.3
+    },
+    {
+     "name": "Rockville",
+     "cum_mi": 61.8,
+     "kind": "step",
+     "page": 721,
+     "printed_mi": 36.3
+    },
+    {
+     "name": "Bethesda",
+     "cum_mi": 69.6,
+     "kind": "step",
+     "page": 721,
+     "printed_mi": 44.1,
+     "state": "MD"
+    },
+    {
+     "name": "Washington",
+     "cum_mi": 76.7,
+     "kind": "step",
+     "page": 721,
+     "printed_mi": 51.2,
+     "state": "DC"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 751,
+   "origin": "Frederick",
+   "destination": "Middleburg",
+   "total_mi": 45.0,
+   "reverse_route": 910,
+   "surface_text": "Via Adamstown, Point of Rock, Lucketts and Leesburg. First 14.7 miles stone road, then 5 miles dirt and 7.4 miles stone road to Leesburg; balance macadam and stone. Summary: 37.6 miles stone macadam; 7.4 miles dirt. Thru rolling farming country. This is a toll road (charges $1.02).",
+   "surface_segments": [
+    [
+     0.0,
+     14.7,
+     "stone road"
+    ],
+    [
+     14.7,
+     19.7,
+     "dirt"
+    ],
+    [
+     19.7,
+     27.1,
+     "stone road"
+    ],
+    [
+     27.1,
+     45.0,
+     "macadam and stone"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Frederick",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 721,
+     "state": "MD"
+    },
+    {
+     "name": "Buckeystown",
+     "cum_mi": 5.9,
+     "kind": "step",
+     "page": 721
+    },
+    {
+     "name": "Adamstown",
+     "cum_mi": 9.1,
+     "kind": "step",
+     "page": 721
+    },
+    {
+     "name": "Bauv",
+     "cum_mi": 10.6,
+     "kind": "thru",
+     "page": 721,
+     "note": "'Bear left at Bauv 10.6' (printed so)"
+    },
+    {
+     "name": "Point of Rock",
+     "cum_mi": 14.7,
+     "kind": "step",
+     "page": 721,
+     "state": "MD"
+    },
+    {
+     "name": "Lucketts",
+     "cum_mi": 19.8,
+     "kind": "step",
+     "page": 721,
+     "state": "VA"
+    },
+    {
+     "name": "Leesburg",
+     "cum_mi": 27.2,
+     "kind": "step",
+     "page": 722
+    },
+    {
+     "name": "Aldie",
+     "cum_mi": 39.9,
+     "kind": "step",
+     "page": 722
+    },
+    {
+     "name": "Middleburg",
+     "cum_mi": 45.0,
+     "kind": "step",
+     "page": 722,
+     "state": "VA"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Itemized surface says 5 mi dirt but summary says 7.4 mi dirt; itemized stretches used. Page 722 running header reads 'Route 753' though it opens with the end of Route 751."
+   }
+  },
+  {
+   "route": 753,
+   "origin": "Hagerstown",
+   "destination": "Winchester",
+   "total_mi": 53.2,
+   "reverse_route": 888,
+   "surface_text": "Via Antietam Battlefield, Shepherdstown, Halltown, Charles Town, Rippon and Berryville. Stone road all the way. Toll on route approximately $1.50. Longer and not so good as Route 756.",
+   "surface_segments": [
+    [
+     0.0,
+     53.2,
+     "Stone road all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Hagerstown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 722,
+     "state": "MD"
+    },
+    {
+     "name": "Tilghmantown",
+     "cum_mi": 7.9,
+     "kind": "thru",
+     "page": 722
+    },
+    {
+     "name": "Sharpsburg",
+     "cum_mi": 13.2,
+     "kind": "step",
+     "page": 722
+    },
+    {
+     "name": "Shepherdstown",
+     "cum_mi": 17.1,
+     "kind": "step",
+     "page": 722,
+     "state": "WV"
+    },
+    {
+     "name": "Halltown",
+     "cum_mi": 25.9,
+     "kind": "step",
+     "page": 722,
+     "state": "WV"
+    },
+    {
+     "name": "Winchester",
+     "cum_mi": 53.2,
+     "kind": "step",
+     "page": 722,
+     "state": "VA",
+     "via_other_route": true,
+     "note": "follow Route 769 (from mileage 23.3 to 50.6) balance of way; Charles Town, Rippon, Berryville passed on Route 769, mileages not printed here"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "'Thru Antietam Battlefield' (no mileage) and 'Antietam Sta., Md.' (station) omitted."
+   }
+  },
+  {
+   "route": 756,
+   "origin": "Hagerstown",
+   "destination": "Staunton",
+   "total_mi": 136.2,
+   "reverse_route": 881,
+   "surface_text": "Via Williamsport, Martinsburg, Winchester, Woodstock, Middletown and Harrisonburg. Macadam and stone road all the way. Thru a rolling farming country, following the Shenandoah valley from Winchester. Farms are devoted to grain, fruit and dairies.",
+   "surface_segments": [
+    [
+     0.0,
+     136.2,
+     "Macadam and stone road all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Hagerstown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 723,
+     "state": "MD"
+    },
+    {
+     "name": "Halfway",
+     "cum_mi": 3.5,
+     "kind": "thru",
+     "page": 723,
+     "note": "'Cross RR at Halfway P. O. 3.5'"
+    },
+    {
+     "name": "Williamsport",
+     "cum_mi": 6.3,
+     "kind": "step",
+     "page": 723,
+     "state": "MD"
+    },
+    {
+     "name": "Falling Waters",
+     "cum_mi": 11.5,
+     "kind": "step",
+     "page": 723,
+     "state": "WV"
+    },
+    {
+     "name": "Berkeley",
+     "cum_mi": 15.5,
+     "kind": "thru",
+     "page": 723
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "segments_tile": true,
+    "note": "Route continues past p.723; pages 724-725 are the Winchester city map and ads; remainder on leaf 787+ (next shard)."
+   }
+  }
+ ]
+}

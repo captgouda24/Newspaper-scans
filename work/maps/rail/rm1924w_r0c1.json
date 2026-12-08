@@ -1,0 +1,669 @@
+{
+ "tile_id": "rm1924w_r0c1",
+ "map_id": "rm1924_pa_west",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Trade City",
+  "Shields",
+  "Covode",
+  "Juneau",
+  "Locust",
+  "Savan",
+  "Oak Tree",
+  "Barton",
+  "Marion Center",
+  "Home",
+  "Hillman",
+  "Sidney",
+  "McGees Mills",
+  "Mahaffey Jc.",
+  "Bells Landing",
+  "Kermoor",
+  "Gazzam",
+  "New Millport",
+  "Olanta",
+  "Ostend",
+  "La Jose",
+  "Mayes",
+  "Berwinsdale",
+  "Irvona",
+  "New Washington Sta.",
+  "St. Lu",
+  "Waukesha",
+  "Five Points",
+  "Welshdale",
+  "Westover",
+  "Garway",
+  "Ridge",
+  "Bellnap",
+  "Cush Creek Jc.",
+  "Glen Campbell Jc.",
+  "Glen Campbell",
+  "Hooverhurst",
+  "Gipsy",
+  "Wilgus",
+  "Arcadia",
+  "Dowler Jc.",
+  "Burnside",
+  "Glen Campbell Sta.",
+  "Patchen",
+  "Cherry Tree",
+  "Chesterfield",
+  "Blain City",
+  "Rosebud",
+  "Coalport",
+  "Flinton",
+  "Fallentimber",
+  "Van Ormer",
+  "Sandy Run",
+  "Frugality",
+  "Dean",
+  "Condron",
+  "Dysart",
+  "Ashville",
+  "Sterling No. 10",
+  "Thomas Mill",
+  "Patton",
+  "Eckenrode Mill",
+  "Fleming Summit",
+  "Commodore",
+  "Starford",
+  "Wandin",
+  "Clymer",
+  "Dixonville",
+  "Rayne",
+  "Manver",
+  "Kinter",
+  "Pine Flats",
+  "Glory",
+  "Barnesboro",
+  "Stiles",
+  "Klines",
+  "Garman",
+  "North Barnesboro",
+  "Hastings",
+  "Cymbria Mines",
+  "Carrolltown Road",
+  "Sample Run",
+  "Sample"
+ ],
+ "edges": [
+  {
+   "a": "Trade City",
+   "b": "Shields",
+   "mode": "steam",
+   "rr_number": "23",
+   "confidence": "high"
+  },
+  {
+   "a": "Shields",
+   "b": "Covode",
+   "mode": "steam",
+   "rr_number": "23",
+   "confidence": "high"
+  },
+  {
+   "a": "Covode",
+   "b": "Juneau",
+   "mode": "steam",
+   "rr_number": "23",
+   "confidence": "high"
+  },
+  {
+   "a": "Juneau",
+   "b": "Locust",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "high"
+  },
+  {
+   "a": "Locust",
+   "b": "Savan",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "high"
+  },
+  {
+   "a": "Savan",
+   "b": "Oak Tree",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "high"
+  },
+  {
+   "a": "Oak Tree",
+   "b": "Barton",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "high"
+  },
+  {
+   "a": "Barton",
+   "b": "Marion Center",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "high"
+  },
+  {
+   "a": "Marion Center",
+   "b": "Home",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "high"
+  },
+  {
+   "a": "Hillman",
+   "b": "Sidney",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Sidney",
+   "b": "McGees Mills",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "McGees Mills",
+   "b": "Mahaffey Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Mahaffey Jc.",
+   "b": "Bells Landing",
+   "mode": "steam",
+   "rr_number": "106",
+   "confidence": "low",
+   "note": "N.Y.C.; unlabeled circle between"
+  },
+  {
+   "a": "Bells Landing",
+   "b": "Kermoor",
+   "mode": "steam",
+   "rr_number": "106",
+   "confidence": "low"
+  },
+  {
+   "a": "Kermoor",
+   "b": "Gazzam",
+   "mode": "steam",
+   "rr_number": "106",
+   "confidence": "high"
+  },
+  {
+   "a": "Kermoor",
+   "b": "New Millport",
+   "mode": "steam",
+   "rr_number": "106",
+   "confidence": "low"
+  },
+  {
+   "a": "New Millport",
+   "b": "Olanta",
+   "mode": "steam",
+   "rr_number": "106",
+   "confidence": "high"
+  },
+  {
+   "a": "Mahaffey Jc.",
+   "b": "Ostend",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Ostend",
+   "b": "La Jose",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "La Jose",
+   "b": "Mayes",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "unlabeled circle on Wilson Run between"
+  },
+  {
+   "a": "Mayes",
+   "b": "Berwinsdale",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Berwinsdale",
+   "b": "Irvona",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Mahaffey Jc.",
+   "b": "New Washington Sta.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "New Washington Sta.",
+   "b": "St. Lu",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "name partly hidden under red 126"
+  },
+  {
+   "a": "St. Lu",
+   "b": "Waukesha",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Waukesha",
+   "b": "Five Points",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Five Points",
+   "b": "Welshdale",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Welshdale",
+   "b": "Westover",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Westover",
+   "b": "Garway",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Ridge",
+   "b": "Bellnap",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "PA. R.R. corridor parallel to N.Y.C., crowded"
+  },
+  {
+   "a": "Bellnap",
+   "b": "Cush Creek Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Cush Creek Jc.",
+   "b": "Glen Campbell Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Glen Campbell",
+   "b": "Glen Campbell Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Glen Campbell Jc.",
+   "b": "Hooverhurst",
+   "mode": "steam",
+   "rr_number": "106",
+   "confidence": "low",
+   "note": "Hooverhurst label split between two circles"
+  },
+  {
+   "a": "Hooverhurst",
+   "b": "Gipsy",
+   "mode": "steam",
+   "rr_number": "106",
+   "confidence": "low"
+  },
+  {
+   "a": "Hooverhurst",
+   "b": "Wilgus",
+   "mode": "steam",
+   "rr_number": "106",
+   "confidence": "low"
+  },
+  {
+   "a": "Glen Campbell Jc.",
+   "b": "Arcadia",
+   "mode": "steam",
+   "rr_number": "106",
+   "confidence": "low"
+  },
+  {
+   "a": "Dowler Jc.",
+   "b": "Burnside",
+   "mode": "steam",
+   "rr_number": "106",
+   "confidence": "low"
+  },
+  {
+   "a": "Burnside",
+   "b": "Glen Campbell Sta.",
+   "mode": "steam",
+   "rr_number": "106",
+   "confidence": "low"
+  },
+  {
+   "a": "Glen Campbell Sta.",
+   "b": "Patchen",
+   "mode": "steam",
+   "rr_number": "106",
+   "confidence": "low"
+  },
+  {
+   "a": "Patchen",
+   "b": "Cherry Tree",
+   "mode": "steam",
+   "rr_number": "106",
+   "confidence": "low"
+  },
+  {
+   "a": "Irvona",
+   "b": "Chesterfield",
+   "mode": "steam",
+   "rr_number": "106",
+   "confidence": "low",
+   "note": "N.Y.C. along Clearfield Cr."
+  },
+  {
+   "a": "Irvona",
+   "b": "Blain City",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Irvona",
+   "b": "Rosebud",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Rosebud",
+   "b": "Coalport",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Coalport",
+   "b": "Flinton",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "Heverly label between, no circle seen"
+  },
+  {
+   "a": "Flinton",
+   "b": "Fallentimber",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Fallentimber",
+   "b": "Van Ormer",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Van Ormer",
+   "b": "Sandy Run",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Sandy Run",
+   "b": "Frugality",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Frugality",
+   "b": "Dean",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Dean",
+   "b": "Condron",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Condron",
+   "b": "Dysart",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Dysart",
+   "b": "Ashville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Garway",
+   "b": "Sterling No. 10",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Garway",
+   "b": "Thomas Mill",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Thomas Mill",
+   "b": "Patton",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Patton",
+   "b": "Eckenrode Mill",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Cherry Tree",
+   "b": "Fleming Summit",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Fleming Summit",
+   "b": "Commodore",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Commodore",
+   "b": "Starford",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "unlabeled circle between"
+  },
+  {
+   "a": "Starford",
+   "b": "Wandin",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Wandin",
+   "b": "Clymer",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Clymer",
+   "b": "Dixonville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Dixonville",
+   "b": "Rayne",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Wandin",
+   "b": "Manver",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Manver",
+   "b": "Kinter",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Manver",
+   "b": "Pine Flats",
+   "mode": "steam",
+   "rr_number": "24",
+   "confidence": "low"
+  },
+  {
+   "a": "Pine Flats",
+   "b": "Glory",
+   "mode": "steam",
+   "rr_number": "24",
+   "confidence": "low"
+  },
+  {
+   "a": "Glory",
+   "b": "Barnesboro",
+   "mode": "steam",
+   "rr_number": "24",
+   "confidence": "low",
+   "note": "intermediate circle by Greismore/(Alverda) labels"
+  },
+  {
+   "a": "Barnesboro",
+   "b": "Stiles",
+   "mode": "steam",
+   "rr_number": "24",
+   "confidence": "low"
+  },
+  {
+   "a": "Stiles",
+   "b": "Klines",
+   "mode": "steam",
+   "rr_number": "24",
+   "confidence": "high"
+  },
+  {
+   "a": "Cherry Tree",
+   "b": "Garman",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Garman",
+   "b": "North Barnesboro",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Garman",
+   "b": "Hastings",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Hastings",
+   "b": "Cymbria Mines",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Hastings",
+   "b": "Carrolltown Road",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Clymer",
+   "b": "Sample Run",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Sample Run",
+   "b": "Sample",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line continues west off tile toward Sample"
+  },
+  {
+   "a": "Hastings",
+   "b": "Cymbria Mines",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Cymbria Mines",
+   "b": "Patton",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  }
+ ]
+}

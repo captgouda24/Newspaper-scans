@@ -1,0 +1,995 @@
+{
+ "tile_id": "rm1912e_r2c3",
+ "map_id": "rm1912_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Adamstown",
+  "Alert",
+  "Allegheny ville",
+  "Angelica",
+  "Anselma",
+  "Ash",
+  "Atglen",
+  "Barneston",
+  "Barth",
+  "Beckersville",
+  "Birchrunville",
+  "Birdell",
+  "Birdsboro",
+  "Blackhorse",
+  "Blue Rock",
+  "Blueball",
+  "Bowmansville",
+  "Bradford Hills",
+  "Brandamore",
+  "Brandywine Manor",
+  "Briarton",
+  "Buchanans Road",
+  "Buckrun",
+  "Buyerstown",
+  "Byers or Uwchland P.O.",
+  "Cains",
+  "Caln",
+  "Cambridge",
+  "Cedarknoll",
+  "Cedarlane",
+  "Cedarville",
+  "Chester Springs",
+  "Christiana",
+  "Churchtown",
+  "Churchtown Road",
+  "Coatesville",
+  "Cold Run",
+  "Compass",
+  "Conestoga",
+  "Corinne",
+  "Cornog",
+  "Coventryville",
+  "Dampman",
+  "Denver",
+  "Dilworthtown",
+  "Doe Run",
+  "Doe Run Sta.",
+  "Dorlan",
+  "Douglassville",
+  "Dowlin",
+  "Downingtown",
+  "East Earl",
+  "East Nantmeal",
+  "Elverson",
+  "Embreeville",
+  "Ephrata",
+  "Ercildoun",
+  "Exton",
+  "Fern Hill",
+  "Fetterville",
+  "Fontaine",
+  "Frazer",
+  "Fricks Lock Sta.",
+  "Gallagherville",
+  "Gap",
+  "Geigertown or Geigers Mills P.O.",
+  "Glenhall",
+  "Glenloch",
+  "Glenmoore",
+  "Goodville",
+  "Gordonville",
+  "Gouglersville",
+  "Greenbank",
+  "Greenhill",
+  "Groffdale",
+  "Gumtree",
+  "Guthriesville",
+  "Hahnstown",
+  "Hallmans",
+  "Hertzler",
+  "Hibernia",
+  "Hill Switch",
+  "Hinkletown",
+  "Honeybrook",
+  "Hummels Store",
+  "Icedale",
+  "Ironsides",
+  "Isabella",
+  "Joanna",
+  "Joanna Heights",
+  "Kenilworth",
+  "Kenneys",
+  "Kimberton",
+  "Kinzers",
+  "Kirkland",
+  "Knauers",
+  "Lapps",
+  "Laurel",
+  "Leaman Place",
+  "Ledger",
+  "Lenape",
+  "Lenover",
+  "Lewis Mills",
+  "Linfield",
+  "Lionville",
+  "Lionville Sta.",
+  "Lyndell",
+  "Malvern",
+  "Marsh",
+  "Marshallton",
+  "Martins Corner",
+  "Martinsdale",
+  "Mast",
+  "Matthews",
+  "Milford Mills",
+  "Modena",
+  "Monocacy",
+  "Morgantown",
+  "Mortonville",
+  "Muddycreek",
+  "Nantmeal Village",
+  "Narvon",
+  "New Holland",
+  "Newlin or Timicula P.O.",
+  "Nickel Mines",
+  "Ninepoints",
+  "Northbrook",
+  "Oakbourne",
+  "Oakland",
+  "Paradise",
+  "Parkerford",
+  "Parkesburg",
+  "Pequea",
+  "Pikeland",
+  "Plowville",
+  "Pocopson",
+  "Pomeroy",
+  "Pottstown",
+  "Pughtown",
+  "Reamstown",
+  "Reeds Road",
+  "Reidenbachs Store",
+  "Reinholds Sta.",
+  "Roberts",
+  "Rockville",
+  "Romansville",
+  "Sadsburyville",
+  "Salisbury",
+  "Sanatoga",
+  "Sensenig",
+  "Sheeder",
+  "Siousca",
+  "Slonaker",
+  "Smedley",
+  "Smyrna",
+  "Spotswood",
+  "Spring City",
+  "Springdell",
+  "Springgrove",
+  "Springton",
+  "St. Peters",
+  "Steelville",
+  "Stevens",
+  "Stottsville",
+  "Stowe",
+  "Strasburg",
+  "Suplee",
+  "Swartzville",
+  "Terrehill",
+  "Thornbury",
+  "Thorndale",
+  "Trap Rock",
+  "Trythall",
+  "Uniongrove",
+  "Valley",
+  "Vici",
+  "Vinola",
+  "Vintage",
+  "Wagontown",
+  "Wallace",
+  "Warwick",
+  "Wawaset",
+  "Weaverland",
+  "West Chester",
+  "West Vincent",
+  "Westtown",
+  "White Bear or Scarlets Mill P.O.",
+  "Whitford",
+  "Woodbine",
+  "Wyebrook"
+ ],
+ "edges": [
+  {
+   "a": "Stevens",
+   "b": "Denver",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Denver",
+   "b": "Reinholds Sta.",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "two parallel lines north of Denver"
+  },
+  {
+   "a": "Ephrata",
+   "b": "Reamstown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Reamstown",
+   "b": "Swartzville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Swartzville",
+   "b": "Adamstown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Adamstown",
+   "b": "Gouglersville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Terrehill",
+   "b": "Blueball",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Blueball",
+   "b": "New Holland",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Groffdale",
+   "b": "New Holland",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "New Holland",
+   "b": "East Earl",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "East Earl",
+   "b": "Cedarlane",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Cedarlane",
+   "b": "Churchtown Road",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Churchtown Road",
+   "b": "Narvon",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "on-line circle near Narvon label"
+  },
+  {
+   "a": "Narvon",
+   "b": "Honeybrook",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Honeybrook",
+   "b": "Buchanans Road",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Buchanans Road",
+   "b": "Suplee",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Suplee",
+   "b": "Dampman",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Dampman",
+   "b": "Lewis Mills",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Lewis Mills",
+   "b": "Wyebrook",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Wyebrook",
+   "b": "Barneston",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Barneston",
+   "b": "Glenmoore",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Glenmoore",
+   "b": "Springton",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Springton",
+   "b": "Cornog",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Cornog",
+   "b": "Lyndell",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Lyndell",
+   "b": "Reeds Road",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Reeds Road",
+   "b": "Dorlan",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Dorlan",
+   "b": "Dowlin",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Dowlin",
+   "b": "Downingtown",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Birdsboro",
+   "b": "Trap Rock",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Trap Rock",
+   "b": "White Bear or Scarlets Mill P.O.",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "short branch"
+  },
+  {
+   "a": "Trap Rock",
+   "b": "Geigertown or Geigers Mills P.O.",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Geigertown or Geigers Mills P.O.",
+   "b": "Cold Run",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Cold Run",
+   "b": "Joanna Heights",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Joanna Heights",
+   "b": "Joanna",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Joanna",
+   "b": "Kenneys",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Kenneys",
+   "b": "Elverson",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Elverson",
+   "b": "Conestoga",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Conestoga",
+   "b": "Isabella",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Isabella",
+   "b": "Fontaine",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Fontaine",
+   "b": "Suplee",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Suplee",
+   "b": "Birdell",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Birdell",
+   "b": "Rockville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Rockville",
+   "b": "Icedale",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Icedale",
+   "b": "Brandamore",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Brandamore",
+   "b": "Cedarknoll",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Cedarknoll",
+   "b": "Hibernia",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Hibernia",
+   "b": "Wagontown",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Wagontown",
+   "b": "Siousca",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Siousca",
+   "b": "Valley",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Valley",
+   "b": "Hill Switch",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Hill Switch",
+   "b": "Coatesville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Coatesville",
+   "b": "Modena",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Modena",
+   "b": "Mortonville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Mortonville",
+   "b": "Laurel",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Laurel",
+   "b": "Embreeville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Embreeville",
+   "b": "Glenhall",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Glenhall",
+   "b": "Northbrook",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Northbrook",
+   "b": "Wawaset",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Wawaset",
+   "b": "Lenape",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Lenape",
+   "b": "Pocopson",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Elverson",
+   "b": "Warwick",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Warwick",
+   "b": "Trythall",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Trythall",
+   "b": "St. Peters",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Byers or Uwchland P.O.",
+   "b": "Lionville Sta.",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Lionville Sta.",
+   "b": "Anselma",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Anselma",
+   "b": "Chester Springs",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Chester Springs",
+   "b": "Pikeland",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Pikeland",
+   "b": "Hallmans",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Hallmans",
+   "b": "Kimberton",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Kimberton",
+   "b": "Ironsides",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Gordonville",
+   "b": "Paradise",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Paradise",
+   "b": "Leaman Place",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Leaman Place",
+   "b": "Kinzers",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Kinzers",
+   "b": "Gap",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Gap",
+   "b": "Christiana",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Christiana",
+   "b": "Atglen",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Atglen",
+   "b": "Lenover",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Lenover",
+   "b": "Parkesburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Parkesburg",
+   "b": "Pomeroy",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Pomeroy",
+   "b": "Coatesville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Coatesville",
+   "b": "Caln",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Caln",
+   "b": "Thorndale",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Thorndale",
+   "b": "Gallagherville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Gallagherville",
+   "b": "Downingtown",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Leaman Place",
+   "b": "Strasburg",
+   "mode": "steam",
+   "rr_number": "160",
+   "confidence": "high",
+   "note": "Strasburg RR"
+  },
+  {
+   "a": "Pomeroy",
+   "b": "Stottsville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Stottsville",
+   "b": "Buckrun",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Buckrun",
+   "b": "Doe Run Sta.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Doe Run Sta.",
+   "b": "Springdell",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Paradise",
+   "b": "Gap",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Gap",
+   "b": "Christiana",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Christiana",
+   "b": "Atglen",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Atglen",
+   "b": "Parkesburg",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Parkesburg",
+   "b": "Coatesville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Coatesville",
+   "b": "Downingtown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Downingtown",
+   "b": "West Chester",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "West Chester",
+   "b": "Lenape",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "Marshallton circle beside the line"
+  },
+  {
+   "a": "Lenape",
+   "b": "Corinne",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Kirkland",
+   "b": "Greenhill",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Greenhill",
+   "b": "Fern Hill",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Fern Hill",
+   "b": "West Chester",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "West Chester",
+   "b": "Oakbourne",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Oakbourne",
+   "b": "Westtown",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Birdsboro",
+   "b": "Monocacy",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Monocacy",
+   "b": "Douglassville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Douglassville",
+   "b": "Stowe",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Stowe",
+   "b": "Pottstown",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Fricks Lock Sta.",
+   "b": "Parkerford",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Parkerford",
+   "b": "Spring City",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Pottstown",
+   "b": "Sanatoga",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Sanatoga",
+   "b": "Linfield",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Stowe",
+   "b": "Pottstown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Pottstown",
+   "b": "Sanatoga",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  }
+ ]
+}

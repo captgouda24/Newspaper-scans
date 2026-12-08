@@ -1,0 +1,559 @@
+{
+ "tile_id": "rm1912e_r1c2",
+ "map_id": "rm1912_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Annville",
+  "Auburn",
+  "Aucheys",
+  "Avon",
+  "Beuchler",
+  "Brookside",
+  "Bunkerhill",
+  "Campbelltown",
+  "Cleona",
+  "Cold Spring",
+  "Cornwall Jc.",
+  "Dauberts",
+  "Dayton",
+  "Derry Church",
+  "Donaghmore",
+  "Exmoor",
+  "Greenfields",
+  "Greenpoint",
+  "Heilmandale",
+  "Hershey",
+  "Hockersville",
+  "Inwood",
+  "Irving",
+  "Jefferson",
+  "Jonestown",
+  "Lebanon",
+  "Lickdale",
+  "Lorberry Jc.",
+  "Lykens",
+  "Midway",
+  "Moyers Sta.",
+  "Mt. Gretna",
+  "Murray",
+  "Myerstown",
+  "North Cornwall",
+  "Outwood",
+  "Overlook",
+  "Palmyra",
+  "Pine Grove",
+  "Prescott",
+  "Rausch Gap",
+  "Richland",
+  "Robesonia",
+  "Rock",
+  "Roeders",
+  "Sheridan",
+  "Stanhope",
+  "Stonemont",
+  "Suedberg",
+  "Summit Sta.",
+  "Swatara Sta.",
+  "Thompson",
+  "Tower City",
+  "Tremont",
+  "West Lebanon",
+  "Westmont",
+  "Wiconisco",
+  "Williamstown",
+  "Womelsdorf",
+  "Yellow Spring"
+ ],
+ "edges": [
+  {
+   "a": "Lykens",
+   "b": "Wiconisco",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high",
+   "note": "N.C. branch, black with parallel red"
+  },
+  {
+   "a": "Wiconisco",
+   "b": "Williamstown",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "Wiconisco",
+   "b": "Williamstown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Williamstown",
+   "b": "Tower City",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line continues east past county line toward Muir; endpoint unclear"
+  },
+  {
+   "a": "Williamstown",
+   "b": "Brookside",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "coal-region tangle at county line"
+  },
+  {
+   "a": "Lykens",
+   "b": "Dayton",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high",
+   "note": "lower 'W.' line"
+  },
+  {
+   "a": "Dayton",
+   "b": "Greenfields",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "intermediate circle labelled 'V. Sta.' between"
+  },
+  {
+   "a": "Greenfields",
+   "b": "Thompson",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "label 'Thompson...' cut at county line"
+  },
+  {
+   "a": "Thompson",
+   "b": "Tower City",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Yellow Spring",
+   "b": "Cold Spring",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Cold Spring",
+   "b": "Rausch Gap",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Rausch Gap",
+   "b": "Murray",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Murray",
+   "b": "Outwood",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high",
+   "note": "passes Gold Mine label"
+  },
+  {
+   "a": "Outwood",
+   "b": "Beuchler",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Beuchler",
+   "b": "Pine Grove",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Pine Grove",
+   "b": "Exmoor",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Exmoor",
+   "b": "Irving",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Irving",
+   "b": "Suedberg",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Suedberg",
+   "b": "Dauberts",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Dauberts",
+   "b": "Greenpoint",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high",
+   "note": "one unlabeled circle between"
+  },
+  {
+   "a": "Greenpoint",
+   "b": "Inwood",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high",
+   "note": "Inwood or Onset P.O."
+  },
+  {
+   "a": "Inwood",
+   "b": "Lickdale",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Lickdale",
+   "b": "Jonestown",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Jonestown",
+   "b": "Bunkerhill",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Bunkerhill",
+   "b": "Heilmandale",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "label offset from circle"
+  },
+  {
+   "a": "Heilmandale",
+   "b": "Westmont",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Westmont",
+   "b": "Cornwall Jc.",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Cornwall Jc.",
+   "b": "Lebanon",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Cornwall Jc.",
+   "b": "West Lebanon",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Pine Grove",
+   "b": "Lorberry Jc.",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high",
+   "note": "Lorberry Jc. or Ravine P.O."
+  },
+  {
+   "a": "Lorberry Jc.",
+   "b": "Tremont",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "crowded collieries area"
+  },
+  {
+   "a": "Pine Grove",
+   "b": "Stanhope",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Stanhope",
+   "b": "Rock",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Rock",
+   "b": "Moyers Sta.",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high",
+   "note": "Moyers Sta. or Dow P.O."
+  },
+  {
+   "a": "Moyers Sta.",
+   "b": "Stonemont",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Stonemont",
+   "b": "Summit Sta.",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "Hammon or Summit Sta. P.O.; labels crowded"
+  },
+  {
+   "a": "Summit Sta.",
+   "b": "Roeders",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Roeders",
+   "b": "Aucheys",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Aucheys",
+   "b": "Jefferson",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Jefferson",
+   "b": "Auburn",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Swatara Sta.",
+   "b": "Hershey",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Hershey",
+   "b": "Derry Church",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Derry Church",
+   "b": "Palmyra",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Palmyra",
+   "b": "Annville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Annville",
+   "b": "Cleona",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Cleona",
+   "b": "Lebanon",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Lebanon",
+   "b": "Avon",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Avon",
+   "b": "Prescott",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Prescott",
+   "b": "Myerstown",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Myerstown",
+   "b": "Richland",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "station names east of Myerstown inferred from label placement"
+  },
+  {
+   "a": "Richland",
+   "b": "Sheridan",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Sheridan",
+   "b": "Womelsdorf",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Womelsdorf",
+   "b": "Robesonia",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Lebanon",
+   "b": "Donaghmore",
+   "mode": "steam",
+   "rr_number": "32",
+   "confidence": "low",
+   "note": "two parallel lines (CORN./LEB.)"
+  },
+  {
+   "a": "Donaghmore",
+   "b": "Midway",
+   "mode": "steam",
+   "rr_number": "32",
+   "confidence": "low"
+  },
+  {
+   "a": "Midway",
+   "b": "North Cornwall",
+   "mode": "steam",
+   "rr_number": "32",
+   "confidence": "high"
+  },
+  {
+   "a": "North Cornwall",
+   "b": "Overlook",
+   "mode": "steam",
+   "rr_number": "32",
+   "confidence": "low",
+   "note": "via unlabeled junction near Cornwall"
+  },
+  {
+   "a": "Overlook",
+   "b": "Mt. Gretna",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Hockersville",
+   "b": "Derry Church",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red north from Hockersville to junction"
+  },
+  {
+   "a": "Derry Church",
+   "b": "Palmyra",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Derry Church",
+   "b": "Campbelltown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "red SE past Hershey label"
+  },
+  {
+   "a": "Palmyra",
+   "b": "Annville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Annville",
+   "b": "Lebanon",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "passes Westmont/Cleona"
+  },
+  {
+   "a": "Lebanon",
+   "b": "Avon",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Avon",
+   "b": "Prescott",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Prescott",
+   "b": "Myerstown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Womelsdorf",
+   "b": "Robesonia",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line starts near Womelsdorf and continues east off tile"
+  }
+ ]
+}

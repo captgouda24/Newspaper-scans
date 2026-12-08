@@ -1,0 +1,557 @@
+{
+ "tile_id": "rm1912e_r3c3",
+ "map_id": "rm1912_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Quarryville",
+  "May",
+  "Ninepoints",
+  "Bartville",
+  "Collins",
+  "Blackburn Run",
+  "Kirkwood",
+  "Colerain",
+  "Unicorn",
+  "Fairmount",
+  "Fulton House",
+  "Kings Bridge",
+  "Whiterock",
+  "Sprucegrove",
+  "Point Lookout",
+  "Oakhill",
+  "Tayloria",
+  "Tweedale",
+  "Hopewell",
+  "Cream",
+  "Glenroy",
+  "Fremont",
+  "Oxford",
+  "Barnsley",
+  "Nottingham",
+  "Chrome",
+  "Hickoryhill",
+  "Elk Mills",
+  "Steelville",
+  "Cochranville",
+  "Collamar",
+  "Faggs Manor",
+  "Londonderry",
+  "Russellville",
+  "Lincoln University",
+  "Lincoln University Sta.",
+  "Elkview",
+  "Kelton",
+  "Jennersville",
+  "Wickerton",
+  "Westgrove",
+  "New London",
+  "Kemblesville",
+  "Strickersville",
+  "Lewisville",
+  "Timicula P.O.",
+  "Buckrun",
+  "Gumtree",
+  "Green Lawn",
+  "Clonmell",
+  "Chatham",
+  "Doe Run Sta.",
+  "Doe Run",
+  "Springdell",
+  "Londongrove",
+  "Baker",
+  "Avondale",
+  "Toughkenamon",
+  "Kennett or Kennett Sq. P.O.",
+  "Rosedale",
+  "Newgarden",
+  "Kaolin",
+  "Eden",
+  "Broad Run",
+  "Landenberg",
+  "Chesterville",
+  "Leonard",
+  "Willowdale",
+  "Unionville",
+  "Parkersville",
+  "Northbrook",
+  "Corinne",
+  "Wawaset",
+  "Lenape",
+  "Pocopson",
+  "Dilworthtown",
+  "Brintons Bridge",
+  "Chadds Ford Jc.",
+  "Chadds Ford",
+  "Elam",
+  "Hamorton",
+  "Mendenhall",
+  "Fairville",
+  "Cossart",
+  "Kiamens",
+  "Delaware Jc.",
+  "Delaware River Pier",
+  "New Castle",
+  "Newark",
+  "Providence",
+  "Childs",
+  "Elkton",
+  "Porters",
+  "Delaware City",
+  "Octoraro",
+  "Aikin",
+  "Perryville"
+ ],
+ "edges": [
+  {
+   "a": "Quarryville",
+   "b": "May",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Unicorn",
+   "b": "Fairmount",
+   "mode": "steam",
+   "rr_number": 80,
+   "confidence": "high"
+  },
+  {
+   "a": "Fairmount",
+   "b": "Kings Bridge",
+   "mode": "steam",
+   "rr_number": 80,
+   "confidence": "high"
+  },
+  {
+   "a": "Kings Bridge",
+   "b": "Whiterock",
+   "mode": "steam",
+   "rr_number": 80,
+   "confidence": "high"
+  },
+  {
+   "a": "Whiterock",
+   "b": "Sprucegrove",
+   "mode": "steam",
+   "rr_number": 80,
+   "confidence": "high"
+  },
+  {
+   "a": "Sprucegrove",
+   "b": "Point Lookout",
+   "mode": "steam",
+   "rr_number": 80,
+   "confidence": "high"
+  },
+  {
+   "a": "Point Lookout",
+   "b": "Tweedale",
+   "mode": "steam",
+   "rr_number": 80,
+   "confidence": "high"
+  },
+  {
+   "a": "Tweedale",
+   "b": "Hopewell",
+   "mode": "steam",
+   "rr_number": 80,
+   "confidence": "high"
+  },
+  {
+   "a": "Hopewell",
+   "b": "Oxford",
+   "mode": "steam",
+   "rr_number": 80,
+   "confidence": "high"
+  },
+  {
+   "a": "Oxford",
+   "b": "Barnsley",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "high"
+  },
+  {
+   "a": "Barnsley",
+   "b": "Nottingham",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "high"
+  },
+  {
+   "a": "Nottingham",
+   "b": "Octoraro",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "high",
+   "note": "PHIL. line into Maryland"
+  },
+  {
+   "a": "Octoraro",
+   "b": "Aikin",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "low",
+   "note": "river line; Aikin label diagonal"
+  },
+  {
+   "a": "Aikin",
+   "b": "Perryville",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "high"
+  },
+  {
+   "a": "Perryville",
+   "b": "Elkton",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "low",
+   "note": "BALT. main curving around head of bay"
+  },
+  {
+   "a": "Aikin",
+   "b": "Childs",
+   "mode": "steam",
+   "rr_number": 8,
+   "confidence": "low",
+   "note": "OHIO line"
+  },
+  {
+   "a": "Childs",
+   "b": "Providence",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Childs",
+   "b": "Newark",
+   "mode": "steam",
+   "rr_number": 8,
+   "confidence": "low"
+  },
+  {
+   "a": "Newark",
+   "b": "Kiamens",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "two near-parallel lines Newark-Wilmington; assignment uncertain"
+  },
+  {
+   "a": "Elkton",
+   "b": "Delaware Jc.",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "low",
+   "note": "WASH. line passes south of the Newark circle"
+  },
+  {
+   "a": "Newark",
+   "b": "Porters",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Porters",
+   "b": "Delaware City",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Porters",
+   "b": "New Castle",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Castle",
+   "b": "Delaware Jc.",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Newark",
+   "b": "Landenberg",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high",
+   "note": "via White Clay Cr."
+  },
+  {
+   "a": "Landenberg",
+   "b": "Avondale",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Landenberg",
+   "b": "Broad Run",
+   "mode": "steam",
+   "rr_number": 8,
+   "confidence": "low"
+  },
+  {
+   "a": "Broad Run",
+   "b": "Eden",
+   "mode": "steam",
+   "rr_number": 8,
+   "confidence": "low"
+  },
+  {
+   "a": "Eden",
+   "b": "Kiamens",
+   "mode": "steam",
+   "rr_number": 8,
+   "confidence": "low",
+   "note": "long BALT. & OHIO curve with no circles"
+  },
+  {
+   "a": "Oxford",
+   "b": "Lincoln University Sta.",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "high"
+  },
+  {
+   "a": "Lincoln University Sta.",
+   "b": "Elkview",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "low"
+  },
+  {
+   "a": "Elkview",
+   "b": "Wickerton",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "low"
+  },
+  {
+   "a": "Wickerton",
+   "b": "Westgrove",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "low"
+  },
+  {
+   "a": "Westgrove",
+   "b": "Avondale",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "high"
+  },
+  {
+   "a": "Avondale",
+   "b": "Toughkenamon",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "high"
+  },
+  {
+   "a": "Toughkenamon",
+   "b": "Rosedale",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "low",
+   "note": "Kennett Square station not separately marked"
+  },
+  {
+   "a": "Rosedale",
+   "b": "Mendenhall",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "low",
+   "note": "passes an unlabeled circle"
+  },
+  {
+   "a": "Mendenhall",
+   "b": "Chadds Ford Jc.",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "high"
+  },
+  {
+   "a": "Chadds Ford Jc.",
+   "b": "Chadds Ford",
+   "mode": "steam",
+   "rr_number": 130,
+   "confidence": "high"
+  },
+  {
+   "a": "Wawaset",
+   "b": "Lenape",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lenape",
+   "b": "Pocopson",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pocopson",
+   "b": "Brintons Bridge",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Brintons Bridge",
+   "b": "Chadds Ford Jc.",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Chadds Ford Jc.",
+   "b": "Cossart",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Doe Run Sta.",
+   "b": "Springdell",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Springdell",
+   "b": "Green Lawn",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Green Lawn",
+   "b": "Clonmell",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Clonmell",
+   "b": "Chatham",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "low",
+   "note": "circle may be Londongrove"
+  },
+  {
+   "a": "Chatham",
+   "b": "Baker",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "low"
+  },
+  {
+   "a": "Baker",
+   "b": "Avondale",
+   "mode": "steam",
+   "rr_number": 126,
+   "confidence": "high"
+  },
+  {
+   "a": "Westgrove",
+   "b": "Toughkenamon",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red begins near Westgrove, runs beside steam line"
+  },
+  {
+   "a": "Toughkenamon",
+   "b": "Kennett or Kennett Sq. P.O.",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Kennett or Kennett Sq. P.O.",
+   "b": "Willowdale",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Willowdale",
+   "b": "Unionville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Unionville",
+   "b": "Corinne",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Corinne",
+   "b": "Lenape",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lenape",
+   "b": "Wawaset",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Kennett or Kennett Sq. P.O.",
+   "b": "Kiamens",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red runs SE down Mill Cr. toward Wilmington; passes near Kiamens"
+  },
+  {
+   "a": "Cochranville",
+   "b": "Londonderry",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "dashed red line (possibly projected/under construction)"
+  },
+  {
+   "a": "Londonderry",
+   "b": "Russellville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "dashed red"
+  },
+  {
+   "a": "Russellville",
+   "b": "Lincoln University",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "dashed red"
+  },
+  {
+   "a": "Lincoln University",
+   "b": "Oxford",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "dashed red"
+  }
+ ]
+}

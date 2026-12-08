@@ -1,0 +1,1284 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1920_vol_3",
+  "year": 1920,
+  "volume": "Official Automobile Blue Book 1920, vol. 3 (Altoona Section)",
+  "leaf_offset": 47,
+  "pages": [
+   542,
+   543,
+   544,
+   545,
+   546,
+   547,
+   548,
+   549,
+   550,
+   551,
+   552,
+   553,
+   554,
+   555,
+   556,
+   557
+  ],
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5 (subagent, prompt v2), read from page images",
+  "notes": "Leaves 589-604 = printed pages 542-557 (offset 47). Page 542 is the end of Route 519 (Bedford Section); Altoona Section starts p.543. Route numbers 524, 526, 528, 529, 531 do not appear on these pages. Route 536 continues into leaf 605."
+ },
+ "routes": [
+  {
+   "route": 519,
+   "continuation": true,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "places": [
+    {
+     "name": "Hollidaysburg",
+     "cum_mi": 31.5,
+     "kind": "step",
+     "page": 542
+    },
+    {
+     "name": "Altoona",
+     "cum_mi": 38.3,
+     "kind": "step",
+     "page": 542
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "note": "Page 542 (Bedford Section) opens mid-route 519 (Bedford to Altoona per running header and Route 539 'Reverse Route 519'); header on an earlier page outside this shard. 38.3 is presumably the route total."
+   }
+  },
+  {
+   "route": 521,
+   "origin": "Altoona",
+   "destination": "Pittsburgh",
+   "total_mi": 107.7,
+   "reverse_route": 669,
+   "surface_text": "Via Carrolltown, Indiana and Mamont. Forty-seven miles macadam and brick followed by 2½ miles of stony road; balance shale, gravel and dirt.",
+   "surface_segments": [
+    [
+     0.0,
+     47.0,
+     "macadam and brick"
+    ],
+    [
+     47.0,
+     49.5,
+     "stony road"
+    ],
+    [
+     49.5,
+     107.7,
+     "shale, gravel and dirt"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Altoona",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 543,
+     "state": "PA"
+    },
+    {
+     "name": "Ashville",
+     "cum_mi": 10.3,
+     "kind": "step",
+     "page": 544
+    },
+    {
+     "name": "Chest Springs",
+     "cum_mi": 13.8,
+     "kind": "step",
+     "page": 544
+    },
+    {
+     "name": "Eckenrode",
+     "cum_mi": 17.1,
+     "kind": "thru",
+     "page": 544
+    },
+    {
+     "name": "Carrolltown",
+     "cum_mi": 20.7,
+     "kind": "step",
+     "page": 544
+    },
+    {
+     "name": "St. Benedict",
+     "cum_mi": 23.0,
+     "kind": "step",
+     "page": 544
+    },
+    {
+     "name": "Spangler",
+     "cum_mi": 25.8,
+     "kind": "step",
+     "page": 544
+    },
+    {
+     "name": "Barnesboro",
+     "cum_mi": 27.4,
+     "kind": "step",
+     "page": 544
+    },
+    {
+     "name": "Garman",
+     "cum_mi": 29.7,
+     "kind": "step",
+     "page": 544
+    },
+    {
+     "name": "Penn Run",
+     "cum_mi": 42.5,
+     "kind": "thru",
+     "page": 544
+    },
+    {
+     "name": "Indiana",
+     "cum_mi": 51.0,
+     "kind": "step",
+     "page": 544
+    },
+    {
+     "name": "Kent",
+     "cum_mi": 60.5,
+     "kind": "step",
+     "page": 544
+    },
+    {
+     "name": "Clarksburg",
+     "cum_mi": 66.2,
+     "kind": "step",
+     "page": 544
+    },
+    {
+     "name": "Saltsburg",
+     "cum_mi": 72.1,
+     "kind": "step",
+     "page": 544
+    },
+    {
+     "name": "Mamont",
+     "cum_mi": 80.7,
+     "kind": "step",
+     "page": 545
+    },
+    {
+     "name": "Pittsburgh",
+     "cum_mi": 107.7,
+     "kind": "step",
+     "page": 545,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 522,
+   "origin": "Altoona",
+   "destination": "Pittsburgh",
+   "total_mi": 101.5,
+   "reverse_route": 675,
+   "surface_text": "Via Hollidaysburg, Ebensburg, Blairsville, New Alexandria, Delmont and Wilkinsburg. Thirty-four miles brick and macadam followed by 11 miles of gravel; 46 miles gravel shale and dirt; balance macadam, brick and asphalt.",
+   "surface_segments": [
+    [
+     0.0,
+     34.0,
+     "brick and macadam"
+    ],
+    [
+     34.0,
+     45.0,
+     "gravel"
+    ],
+    [
+     45.0,
+     91.0,
+     "gravel shale and dirt"
+    ],
+    [
+     91.0,
+     101.5,
+     "macadam, brick and asphalt"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Altoona",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 545,
+     "state": "PA"
+    },
+    {
+     "name": "Hollidaysburg",
+     "cum_mi": 6.8,
+     "kind": "step",
+     "page": 545
+    },
+    {
+     "name": "Duncansville",
+     "cum_mi": 9.0,
+     "kind": "step",
+     "page": 546
+    },
+    {
+     "name": "Cresson",
+     "cum_mi": 18.8,
+     "kind": "step",
+     "page": 546
+    },
+    {
+     "name": "Munster",
+     "cum_mi": 22.1,
+     "kind": "thru",
+     "page": 546
+    },
+    {
+     "name": "Ebensburg",
+     "cum_mi": 26.8,
+     "kind": "step",
+     "page": 546
+    },
+    {
+     "name": "Muncy Corners",
+     "cum_mi": 33.9,
+     "kind": "thru",
+     "page": 546
+    },
+    {
+     "name": "Armagh",
+     "cum_mi": 45.1,
+     "kind": "step",
+     "page": 546
+    },
+    {
+     "name": "Clyde",
+     "cum_mi": 47.6,
+     "kind": "thru",
+     "page": 546
+    },
+    {
+     "name": "Blairsville",
+     "cum_mi": 58.6,
+     "kind": "step",
+     "page": 546
+    },
+    {
+     "name": "New Alexandria",
+     "cum_mi": 68.2,
+     "kind": "step",
+     "page": 546
+    },
+    {
+     "name": "Allsworth",
+     "cum_mi": 69.2,
+     "kind": "thru",
+     "page": 546
+    },
+    {
+     "name": "Delmont",
+     "cum_mi": 76.3,
+     "kind": "step",
+     "page": 546
+    },
+    {
+     "name": "White Valley",
+     "cum_mi": 78.0,
+     "kind": "thru",
+     "page": 546
+    },
+    {
+     "name": "Export",
+     "cum_mi": 79.4,
+     "kind": "step",
+     "page": 546
+    },
+    {
+     "name": "Murraysville",
+     "cum_mi": 83.3,
+     "kind": "thru",
+     "page": 546
+    },
+    {
+     "name": "Wilkinsburg",
+     "cum_mi": 94.5,
+     "kind": "step",
+     "page": 547
+    },
+    {
+     "name": "E. Liberty",
+     "cum_mi": 97.0,
+     "kind": "step",
+     "page": 547
+    },
+    {
+     "name": "Pittsburgh",
+     "cum_mi": 101.5,
+     "kind": "step",
+     "page": 547,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 523,
+   "origin": "Altoona",
+   "destination": "Indiana",
+   "total_mi": 53.6,
+   "reverse_route": 670,
+   "surface_text": "Via Hollidaysburg, Ebensburg and Pikes Peak. Clay and gravel roads, some heavy grades, winding in places. Several rocky stretches. Not as good as Route 521.",
+   "surface_segments": [
+    [
+     0.0,
+     53.6,
+     "Clay and gravel roads, some heavy grades, winding in places. Several rocky stretches"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Altoona",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 547,
+     "state": "PA"
+    },
+    {
+     "name": "Ebensburg",
+     "cum_mi": 26.8,
+     "kind": "step",
+     "page": 547,
+     "via_other_route": true,
+     "printed_mi": 0.0,
+     "note": "See Route 522 for directions to Ebensburg, 26.8 miles, where reset odometer to 0.0"
+    },
+    {
+     "name": "Strongstown",
+     "cum_mi": 39.1,
+     "kind": "thru",
+     "page": 547,
+     "printed_mi": 12.3
+    },
+    {
+     "name": "Nolo",
+     "cum_mi": 41.7,
+     "kind": "thru",
+     "page": 547,
+     "printed_mi": 14.9
+    },
+    {
+     "name": "Pikes Peak",
+     "cum_mi": 45.4,
+     "kind": "thru",
+     "page": 547,
+     "printed_mi": 18.6
+    },
+    {
+     "name": "Indiana",
+     "cum_mi": 53.6,
+     "kind": "step",
+     "page": 547,
+     "printed_mi": 26.8,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 525,
+   "origin": "Carrolltown",
+   "destination": "Johnstown",
+   "total_mi": 27.7,
+   "reverse_route": 517,
+   "surface_text": "Via Ebensburg, Mundys Corners, Vinco and Conemaugh. Gravel to Ebensburg, macadam to Mundys Corners; then 6 miles of Sproul road; balance brick. Winding, with some long grades. Attractive scenery.",
+   "surface_segments": [
+    [
+     0.0,
+     9.8,
+     "Gravel"
+    ],
+    [
+     9.8,
+     16.7,
+     "macadam"
+    ],
+    [
+     16.7,
+     22.7,
+     "Sproul road"
+    ],
+    [
+     22.7,
+     27.7,
+     "brick"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Carrolltown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 547
+    },
+    {
+     "name": "Ebensburg",
+     "cum_mi": 9.8,
+     "kind": "step",
+     "page": 548
+    },
+    {
+     "name": "Mundys Corners",
+     "cum_mi": 16.7,
+     "kind": "step",
+     "page": 548
+    },
+    {
+     "name": "Vinco",
+     "cum_mi": 19.9,
+     "kind": "thru",
+     "page": 548
+    },
+    {
+     "name": "Conemaugh",
+     "cum_mi": 25.0,
+     "kind": "step",
+     "page": 548
+    },
+    {
+     "name": "Johnstown",
+     "cum_mi": 27.7,
+     "kind": "step",
+     "page": 548,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 527,
+   "origin": "Indiana",
+   "destination": "Butler",
+   "total_mi": 50.1,
+   "reverse_route": 618,
+   "surface_text": "Via Shelocta, Whitesburg, Kittanning, and Worthington. Dirt and shale roads.",
+   "surface_segments": [
+    [
+     0.0,
+     50.1,
+     "Dirt and shale roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Indiana",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 548
+    },
+    {
+     "name": "Shelocta",
+     "cum_mi": 9.1,
+     "kind": "thru",
+     "page": 548
+    },
+    {
+     "name": "Elderton",
+     "cum_mi": 13.0,
+     "kind": "thru",
+     "page": 548
+    },
+    {
+     "name": "Whitesburg",
+     "cum_mi": 18.0,
+     "kind": "thru",
+     "page": 548
+    },
+    {
+     "name": "Kittanning",
+     "cum_mi": 27.8,
+     "kind": "step",
+     "page": 548
+    },
+    {
+     "name": "Worthington",
+     "cum_mi": 34.6,
+     "kind": "step",
+     "page": 548
+    },
+    {
+     "name": "Butler",
+     "cum_mi": 50.1,
+     "kind": "step",
+     "page": 549,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 530,
+   "origin": "Tyrone",
+   "destination": "Dubois",
+   "total_mi": 64.4,
+   "reverse_route": 558,
+   "surface_text": "Via Philipsburg, Woodland and Clearfield. Macadam, brick, gravelly dirt and shale roads. Thru hilly farming country.",
+   "surface_segments": [
+    [
+     0.0,
+     64.4,
+     "Macadam, brick, gravelly dirt and shale roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Tyrone",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 549
+    },
+    {
+     "name": "Bald Eagle",
+     "cum_mi": 5.0,
+     "kind": "step",
+     "page": 549
+    },
+    {
+     "name": "Philipsburg",
+     "cum_mi": 19.2,
+     "kind": "step",
+     "page": 549
+    },
+    {
+     "name": "W. Decatur",
+     "cum_mi": 23.4,
+     "kind": "step",
+     "page": 549
+    },
+    {
+     "name": "Wallaceton",
+     "cum_mi": 25.8,
+     "kind": "step",
+     "page": 549
+    },
+    {
+     "name": "Bigler",
+     "cum_mi": 28.3,
+     "kind": "thru",
+     "page": 549,
+     "note": "'Cross RR at Bigler 28.3'"
+    },
+    {
+     "name": "Woodland",
+     "cum_mi": 30.4,
+     "kind": "step",
+     "page": 549
+    },
+    {
+     "name": "Dubois",
+     "cum_mi": 64.4,
+     "kind": "step",
+     "page": 549,
+     "via_other_route": true,
+     "state": "PA",
+     "note": "follow Route 465 (from mileage 41.9 to 75.9) balance of the way; Clearfield passed on Route 465, mileage not printed here"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 532,
+   "origin": "Altoona",
+   "destination": "Williamsport",
+   "total_mi": 104.2,
+   "reverse_route": 462,
+   "surface_text": "Via Tyrone, Bellefonte, Lockhaven and Avis. Graded gravelly dirt and shale to Milesburg, balance macadam. Thru valley of Susquehanna river from Lock Haven.",
+   "surface_segments": [
+    [
+     0.0,
+     46.3,
+     "Graded gravelly dirt and shale"
+    ],
+    [
+     46.3,
+     104.2,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Altoona",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 549,
+     "state": "PA"
+    },
+    {
+     "name": "Juniata",
+     "cum_mi": 2.0,
+     "kind": "step",
+     "page": 549
+    },
+    {
+     "name": "Bellwood",
+     "cum_mi": 7.5,
+     "kind": "step",
+     "page": 549
+    },
+    {
+     "name": "Tyrone",
+     "cum_mi": 15.0,
+     "kind": "step",
+     "page": 550
+    },
+    {
+     "name": "Bald Eagle",
+     "cum_mi": 20.0,
+     "kind": "step",
+     "page": 550
+    },
+    {
+     "name": "Port Matilda",
+     "cum_mi": 26.6,
+     "kind": "step",
+     "page": 550
+    },
+    {
+     "name": "Julian",
+     "cum_mi": 36.3,
+     "kind": "thru",
+     "page": 550
+    },
+    {
+     "name": "Unionville",
+     "cum_mi": 40.7,
+     "kind": "step",
+     "page": 550,
+     "note": "also 'Thru Unionville 40.7' in preceding text"
+    },
+    {
+     "name": "Milesburg",
+     "cum_mi": 46.3,
+     "kind": "step",
+     "page": 550
+    },
+    {
+     "name": "Bellefonte",
+     "cum_mi": 48.9,
+     "kind": "step",
+     "page": 550
+    },
+    {
+     "name": "Zion",
+     "cum_mi": 54.1,
+     "kind": "step",
+     "page": 550
+    },
+    {
+     "name": "Hublersburg",
+     "cum_mi": 59.2,
+     "kind": "thru",
+     "page": 550
+    },
+    {
+     "name": "Nittany",
+     "cum_mi": 63.0,
+     "kind": "thru",
+     "page": 550
+    },
+    {
+     "name": "Lamar",
+     "cum_mi": 64.9,
+     "kind": "step",
+     "page": 550
+    },
+    {
+     "name": "Cedar Springs",
+     "cum_mi": 70.8,
+     "kind": "thru",
+     "page": 550
+    },
+    {
+     "name": "Mill Hall",
+     "cum_mi": 73.1,
+     "kind": "step",
+     "page": 550
+    },
+    {
+     "name": "Flemington",
+     "cum_mi": 74.9,
+     "kind": "step",
+     "page": 551
+    },
+    {
+     "name": "Lock Haven",
+     "cum_mi": 76.5,
+     "kind": "step",
+     "page": 551
+    },
+    {
+     "name": "Avis",
+     "cum_mi": 84.8,
+     "kind": "step",
+     "page": 551
+    },
+    {
+     "name": "Jersey Shore",
+     "cum_mi": 89.0,
+     "kind": "step",
+     "page": 551
+    },
+    {
+     "name": "Linden",
+     "cum_mi": 96.4,
+     "kind": "thru",
+     "page": 551
+    },
+    {
+     "name": "Williamsport",
+     "cum_mi": 104.2,
+     "kind": "step",
+     "page": 551,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 533,
+   "origin": "Bellefonte",
+   "destination": "Lewistown",
+   "total_mi": 31.8,
+   "reverse_route": 488,
+   "surface_text": "Over the \"Seven-Mountain road\" via Center Hall, Reedsville and Yeagertown. Stone and shale road all the way. There are long climbs over the mountains, none of which is steep. Attractive scenery.",
+   "surface_segments": [
+    [
+     0.0,
+     31.8,
+     "Stone and shale road all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bellefonte",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 551
+    },
+    {
+     "name": "Axemann",
+     "cum_mi": 2.2,
+     "kind": "step",
+     "page": 552
+    },
+    {
+     "name": "Pleasant Gap",
+     "cum_mi": 5.2,
+     "kind": "step",
+     "page": 552
+    },
+    {
+     "name": "Center Hall",
+     "cum_mi": 8.7,
+     "kind": "step",
+     "page": 552
+    },
+    {
+     "name": "Potter's Mills",
+     "cum_mi": 13.8,
+     "kind": "step",
+     "page": 552
+    },
+    {
+     "name": "Milroy",
+     "cum_mi": 22.2,
+     "kind": "step",
+     "page": 552
+    },
+    {
+     "name": "Reedsville",
+     "cum_mi": 26.0,
+     "kind": "step",
+     "page": 552
+    },
+    {
+     "name": "Yeagertown",
+     "cum_mi": 28.1,
+     "kind": "step",
+     "page": 552
+    },
+    {
+     "name": "Burnham",
+     "cum_mi": 29.0,
+     "kind": "thru",
+     "page": 552
+    },
+    {
+     "name": "Lewistown",
+     "cum_mi": 31.8,
+     "kind": "step",
+     "page": 552,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Distance-between figures at 29.7 (3.0) and 30.5 (2.4) do not match the totals column; totals recorded as printed."
+   }
+  },
+  {
+   "route": 534,
+   "origin": "Altoona",
+   "destination": "Wilkes-Barre",
+   "total_mi": 169.5,
+   "reverse_route": 410,
+   "surface_text": "Via Tyrone, Lewisburg, Milton and Danville. Macadam, shale, stone and gravel roads. Thru farming country practically all the way. From Pleasant Gap to Center Hall a long ascent and descent over the mountains is made. Route 535 offers longer but better option to Graysville.",
+   "surface_segments": [
+    [
+     0.0,
+     169.5,
+     "Macadam, shale, stone and gravel roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Altoona",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 553,
+     "state": "PA"
+    },
+    {
+     "name": "Juniata",
+     "cum_mi": 1.9,
+     "kind": "step",
+     "page": 553
+    },
+    {
+     "name": "Bellwood",
+     "cum_mi": 7.6,
+     "kind": "step",
+     "page": 553
+    },
+    {
+     "name": "Tyrone",
+     "cum_mi": 14.9,
+     "kind": "step",
+     "page": 553
+    },
+    {
+     "name": "Warriors Mark",
+     "cum_mi": 21.8,
+     "kind": "step",
+     "page": 554
+    },
+    {
+     "name": "Graysville",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 554,
+     "note": "'Thru Graysville and Pine Grove Mills 37.9'; no separate mileage printed for Graysville"
+    },
+    {
+     "name": "Pine Grove Mills",
+     "cum_mi": 37.9,
+     "kind": "thru",
+     "page": 554
+    },
+    {
+     "name": "State College",
+     "cum_mi": 43.6,
+     "kind": "step",
+     "page": 554
+    },
+    {
+     "name": "Lemont",
+     "cum_mi": 46.2,
+     "kind": "step",
+     "page": 554
+    },
+    {
+     "name": "Pleasant Gap",
+     "cum_mi": 52.0,
+     "kind": "step",
+     "page": 554
+    },
+    {
+     "name": "Center Hall",
+     "cum_mi": 56.2,
+     "kind": "step",
+     "page": 554
+    },
+    {
+     "name": "Spring Mills",
+     "cum_mi": 62.8,
+     "kind": "step",
+     "page": 554
+    },
+    {
+     "name": "Penn Hall",
+     "cum_mi": 63.7,
+     "kind": "thru",
+     "page": 554
+    },
+    {
+     "name": "Millheim",
+     "cum_mi": 68.5,
+     "kind": "step",
+     "page": 554
+    },
+    {
+     "name": "Aaronsburg",
+     "cum_mi": 69.9,
+     "kind": "thru",
+     "page": 554
+    },
+    {
+     "name": "Woodward",
+     "cum_mi": 75.2,
+     "kind": "step",
+     "page": 554
+    },
+    {
+     "name": "Hartleton",
+     "cum_mi": 86.3,
+     "kind": "step",
+     "page": 554
+    },
+    {
+     "name": "Mifflinburg",
+     "cum_mi": 92.0,
+     "kind": "step",
+     "page": 554
+    },
+    {
+     "name": "Vicksburg",
+     "cum_mi": 95.5,
+     "kind": "thru",
+     "page": 555
+    },
+    {
+     "name": "Lewisburg",
+     "cum_mi": 101.1,
+     "kind": "step",
+     "page": 555
+    },
+    {
+     "name": "Milton",
+     "cum_mi": 105.2,
+     "kind": "step",
+     "page": 555
+    },
+    {
+     "name": "Pottsgrove",
+     "cum_mi": 110.2,
+     "kind": "thru",
+     "page": 555
+    },
+    {
+     "name": "Mooresburg",
+     "cum_mi": 114.0,
+     "kind": "step",
+     "page": 555
+    },
+    {
+     "name": "Mausdale",
+     "cum_mi": 117.7,
+     "kind": "step",
+     "page": 555
+    },
+    {
+     "name": "Danville",
+     "cum_mi": 119.6,
+     "kind": "step",
+     "page": 555
+    },
+    {
+     "name": "Wilkes-Barre",
+     "cum_mi": 169.5,
+     "kind": "step",
+     "page": 555,
+     "via_other_route": true,
+     "state": "PA",
+     "note": "follow Route 474 (from mileage 11.3 to 61.2) balance of the way"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 535,
+   "origin": "Altoona",
+   "destination": "Bellefonte",
+   "total_mi": 63.6,
+   "reverse_route": 409,
+   "surface_text": "Via Hollidaysburg, Water Street, Graysville and State College. Macadam to Pleasant gap, with the exception of about 2 miles thru Spruce Creek, which is narrow gravel; balance stone.",
+   "surface_segments": [
+    [
+     0.0,
+     59.1,
+     "Macadam, with the exception of about 2 miles thru Spruce Creek, which is narrow gravel"
+    ],
+    [
+     59.1,
+     63.6,
+     "stone"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Altoona",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 555,
+     "state": "PA"
+    },
+    {
+     "name": "Water Street",
+     "cum_mi": 24.8,
+     "kind": "step",
+     "page": 555,
+     "via_other_route": true,
+     "note": "See Route 536 for directions to Water Street"
+    },
+    {
+     "name": "Spruce Creek",
+     "cum_mi": 28.1,
+     "kind": "step",
+     "page": 555
+    },
+    {
+     "name": "Franklinville",
+     "cum_mi": 32.2,
+     "kind": "step",
+     "page": 555
+    },
+    {
+     "name": "Graysville",
+     "cum_mi": 36.9,
+     "kind": "thru",
+     "page": 555
+    },
+    {
+     "name": "Pine Grove Mills",
+     "cum_mi": 44.9,
+     "kind": "step",
+     "page": 555
+    },
+    {
+     "name": "State College",
+     "cum_mi": 50.6,
+     "kind": "step",
+     "page": 555
+    },
+    {
+     "name": "Lemont",
+     "cum_mi": 53.2,
+     "kind": "step",
+     "page": 555
+    },
+    {
+     "name": "Pleasant Gap",
+     "cum_mi": 59.1,
+     "kind": "step",
+     "page": 555
+    },
+    {
+     "name": "Axemann",
+     "cum_mi": 61.4,
+     "kind": "thru",
+     "page": 556
+    },
+    {
+     "name": "Bellefonte",
+     "cum_mi": 63.6,
+     "kind": "step",
+     "page": 556,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Hollidaysburg (in 'Via' line) is passed on Route 536 directions; not listed separately."
+   }
+  },
+  {
+   "route": 536,
+   "origin": "Altoona",
+   "destination": "Harrisburg",
+   "total_mi": 137.4,
+   "reverse_route": 487,
+   "surface_text": "Via Hollidaysburg, Huntingdon, Mill Creek, Reidsville, Lewistown, Mifflintown, Montgomery's Ferry and Clark's Ferry. Macadam to Mifflintown; gravel to Liverpool; shale and gravel, with a short stretch of stone thru Dauphin; balance macadam. Summary: 91.1 miles macadam; 24.9 miles gravel; 8 miles stone; 20.7 miles shale and gravel.",
+   "surface_segments": [
+    [
+     0.0,
+     83.3,
+     "Macadam"
+    ],
+    [
+     83.3,
+     108.2,
+     "gravel"
+    ],
+    [
+     108.2,
+     137.4,
+     "shale and gravel, with a short stretch of stone thru Dauphin; balance macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Altoona",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 556,
+     "state": "PA"
+    },
+    {
+     "name": "Hollidaysburg",
+     "cum_mi": 6.6,
+     "kind": "step",
+     "page": 556
+    },
+    {
+     "name": "Frankstown",
+     "cum_mi": 9.0,
+     "kind": "step",
+     "page": 556
+    },
+    {
+     "name": "Canoe Creek",
+     "cum_mi": 14.1,
+     "kind": "step",
+     "page": 557
+    },
+    {
+     "name": "Yellow Spring",
+     "cum_mi": 19.5,
+     "kind": "step",
+     "page": 557
+    },
+    {
+     "name": "Water Street",
+     "cum_mi": 24.8,
+     "kind": "step",
+     "page": 557
+    },
+    {
+     "name": "Alfarata",
+     "cum_mi": 25.9,
+     "kind": "step",
+     "page": 557
+    },
+    {
+     "name": "Alexandria",
+     "cum_mi": 27.1,
+     "kind": "step",
+     "page": 557
+    },
+    {
+     "name": "Smithfield",
+     "cum_mi": 34.3,
+     "kind": "step",
+     "page": 557
+    },
+    {
+     "name": "Huntingdon",
+     "cum_mi": 35.3,
+     "kind": "step",
+     "page": 557
+    },
+    {
+     "name": "Mill Creek",
+     "cum_mi": 40.8,
+     "kind": "step",
+     "page": 557
+    },
+    {
+     "name": "Allensville",
+     "cum_mi": 50.5,
+     "kind": "thru",
+     "page": 557
+    },
+    {
+     "name": "White Hall",
+     "cum_mi": 54.6,
+     "kind": "thru",
+     "page": 557
+    },
+    {
+     "name": "Belleville",
+     "cum_mi": 57.2,
+     "kind": "step",
+     "page": 557
+    },
+    {
+     "name": "Reedsville",
+     "cum_mi": 65.7,
+     "kind": "step",
+     "page": 557
+    },
+    {
+     "name": "Yeagertown",
+     "cum_mi": 67.8,
+     "kind": "step",
+     "page": 557
+    },
+    {
+     "name": "Burnham",
+     "cum_mi": 68.7,
+     "kind": "step",
+     "page": 557
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "segments_tile": true,
+    "note": "Route continues on page 558 (next shard, leaf 605): Lewistown 71.4 ... Harrisburg 137.4. Surface segment breaks use Mifflintown 83.3 and Liverpool 108.2 printed on p.558; Dauphin (on Route 458) mileage not printed, so the last segment is left combined. Printed summary miles sum to 144.7, not 137.4."
+   }
+  }
+ ]
+}

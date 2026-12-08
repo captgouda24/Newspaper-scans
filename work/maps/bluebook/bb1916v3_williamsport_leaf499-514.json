@@ -1,0 +1,1235 @@
+{
+ "source": {
+  "ia_id": "baskes_gv1024_a92_1916_v_3",
+  "year": 1916,
+  "volume": "Official Automobile Blue Book 1916, vol. 3 (Williamsport Section)",
+  "pages": [
+   462,
+   463,
+   464,
+   465,
+   466,
+   467,
+   468,
+   469,
+   470,
+   471,
+   472,
+   473,
+   474,
+   475,
+   476,
+   477
+  ],
+  "leaves": [
+   499,
+   500,
+   501,
+   502,
+   503,
+   504,
+   505,
+   506,
+   507,
+   508,
+   509,
+   510,
+   511,
+   512,
+   513,
+   514
+  ],
+  "leaf_offset": 37,
+  "extracted_by": "claude-opus-5-5 (subagent shard 125), read from page images",
+  "prompt": "prompts/maps/bluebook_route_v2.md"
+ },
+ "routes": [
+  {
+   "route": 417,
+   "continuation": true,
+   "origin": null,
+   "destination": null,
+   "total_mi": 123.7,
+   "reverse_route": null,
+   "surface_text": "",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Northumberland",
+     "cum_mi": 85.3,
+     "kind": "step",
+     "page": 462
+    },
+    {
+     "name": "Williamsport",
+     "cum_mi": 123.7,
+     "kind": "step",
+     "page": 462,
+     "via_other_route": true,
+     "note": "Reset odometer at 55.4 and follow Route 466; 123.7 printed total, 38.4 intermediate"
+    }
+   ],
+   "note": "Continuation from Reading Section (Route 417, Reading to Williamsport); route header before leaf 499. Total 123.7 is the final cumulative figure printed at Williamsport (reverse of Route 424, 123.7 m.).",
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": null
+   }
+  },
+  {
+   "route": 417,
+   "variant": "a",
+   "origin": "Ashland",
+   "destination": "Ashland (4-corners, rejoin regular route)",
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "Option via Centralia and Mt. Carmel.",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Ashland",
+     "cum_mi": 0.0,
+     "printed_mi": 52.1,
+     "kind": "step",
+     "page": 462
+    },
+    {
+     "name": "Centralia",
+     "cum_mi": 2.0,
+     "printed_mi": 54.1,
+     "kind": "thru",
+     "page": 462
+    },
+    {
+     "name": "Mt. Carmel",
+     "cum_mi": 6.1,
+     "printed_mi": 58.2,
+     "kind": "thru",
+     "page": 462
+    }
+   ],
+   "note": "Note (a) of Route 417; mileages printed continue the main route's odometer (from Reading), not from 0.0; rejoins at 4-corners 61.8, reset odometer at 60.8.",
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": null,
+    "segments_tile": null
+   }
+  },
+  {
+   "route": 417,
+   "variant": "b",
+   "origin": "Northumberland",
+   "destination": "Jersey Shore",
+   "total_mi": 43.0,
+   "reverse_route": null,
+   "surface_text": "Connection to Jersey Shore from Northumberland.",
+   "surface_segments": [
+    [
+     0.0,
+     43.0,
+     "Connection to Jersey Shore from Northumberland"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Northumberland",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 462
+    },
+    {
+     "name": "Lewisburg",
+     "cum_mi": 7.8,
+     "kind": "thru",
+     "page": 462
+    },
+    {
+     "name": "N. Milton",
+     "cum_mi": 11.7,
+     "kind": "thru",
+     "page": 462
+    },
+    {
+     "name": "New Columbia",
+     "cum_mi": 13.2,
+     "kind": "thru",
+     "page": 462
+    },
+    {
+     "name": "Allenwood",
+     "cum_mi": 19.0,
+     "kind": "thru",
+     "page": 462
+    },
+    {
+     "name": "Elmsport",
+     "cum_mi": 26.4,
+     "kind": "thru",
+     "page": 462
+    },
+    {
+     "name": "Columnsville",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 462,
+     "note": "no mileage printed; between 27.2 and 38.7"
+    },
+    {
+     "name": "Entesford",
+     "cum_mi": 41.3,
+     "kind": "thru",
+     "page": 462
+    },
+    {
+     "name": "Jersey Shore",
+     "cum_mi": 43.0,
+     "kind": "thru",
+     "page": 462
+    }
+   ],
+   "note": "Note (b) of Route 417; connects with Route 447 at Jersey Shore.",
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 421,
+   "origin": "Williamsport",
+   "destination": "Harrisburg",
+   "total_mi": 93.8,
+   "reverse_route": 466,
+   "surface_text": "Via Northumberland, following the Susquehanna River all the way. Good gravel and dirt with some macadam, some dangerous railroad crossings.",
+   "surface_segments": [
+    [
+     0.0,
+     93.8,
+     "Good gravel and dirt with some macadam, some dangerous railroad crossings"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "state": "PA",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 465
+    },
+    {
+     "name": "Montoursville",
+     "cum_mi": 4.5,
+     "kind": "thru",
+     "page": 465
+    },
+    {
+     "name": "Muncy",
+     "cum_mi": 13.2,
+     "kind": "step",
+     "page": 465
+    },
+    {
+     "name": "McEwensville",
+     "cum_mi": 22.8,
+     "kind": "thru",
+     "page": 465
+    },
+    {
+     "name": "Milton",
+     "cum_mi": 27.3,
+     "kind": "step",
+     "page": 466
+    },
+    {
+     "name": "Northumberland",
+     "cum_mi": 38.6,
+     "kind": "step",
+     "page": 466
+    },
+    {
+     "name": "Shamokin Dam",
+     "cum_mi": 41.6,
+     "kind": "step",
+     "page": 466
+    },
+    {
+     "name": "Selinsgrove",
+     "cum_mi": 45.9,
+     "kind": "step",
+     "page": 466
+    },
+    {
+     "name": "Port Trevorton",
+     "cum_mi": 52.4,
+     "kind": "step",
+     "page": 466
+    },
+    {
+     "name": "Chapman",
+     "cum_mi": 54.3,
+     "kind": "thru",
+     "page": 466
+    },
+    {
+     "name": "Independence",
+     "cum_mi": 54.7,
+     "kind": "thru",
+     "page": 466
+    },
+    {
+     "name": "McKee Half Falls",
+     "cum_mi": 56.7,
+     "kind": "thru",
+     "page": 466
+    },
+    {
+     "name": "Liverpool",
+     "cum_mi": 64.4,
+     "kind": "thru",
+     "page": 466
+    },
+    {
+     "name": "New Buffalo",
+     "cum_mi": 74.2,
+     "kind": "thru",
+     "page": 466
+    },
+    {
+     "name": "Dauphin",
+     "cum_mi": 85.5,
+     "kind": "thru",
+     "page": 466
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 93.8,
+     "kind": "step",
+     "page": 466
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 424,
+   "origin": "Williamsport",
+   "destination": "Reading",
+   "total_mi": 123.7,
+   "reverse_route": 417,
+   "surface_text": "Via Northumberland, Shamokin and Pottsville. Good gravel and macadam roads to Sunbury; balance considerably improved. Caution in passing through villages in Anthracite District. No toll on this route.",
+   "surface_segments": [
+    [
+     0.0,
+     41.1,
+     "Good gravel and macadam roads to Sunbury"
+    ],
+    [
+     41.1,
+     123.7,
+     "balance considerably improved"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "state": "PA",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 467
+    },
+    {
+     "name": "Northumberland",
+     "cum_mi": 38.6,
+     "kind": "step",
+     "page": 467,
+     "via_other_route": true
+    },
+    {
+     "name": "Sunbury",
+     "cum_mi": 41.1,
+     "kind": "step",
+     "page": 467
+    },
+    {
+     "name": "Stonington",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 467,
+     "note": "no mileage printed; just beyond 45.1"
+    },
+    {
+     "name": "Shamokin",
+     "cum_mi": 58.1,
+     "kind": "step",
+     "page": 467
+    },
+    {
+     "name": "Locustdale",
+     "cum_mi": 69.8,
+     "kind": "thru",
+     "page": 467
+    },
+    {
+     "name": "Ashland",
+     "cum_mi": 71.6,
+     "kind": "step",
+     "page": 467
+    },
+    {
+     "name": "Fountain Springs",
+     "cum_mi": 73.1,
+     "kind": "step",
+     "page": 467
+    },
+    {
+     "name": "Frackville",
+     "cum_mi": 78.9,
+     "kind": "step",
+     "page": 468
+    },
+    {
+     "name": "St. Clair",
+     "cum_mi": 85.2,
+     "kind": "step",
+     "page": 468
+    },
+    {
+     "name": "Pottsville",
+     "cum_mi": 87.9,
+     "kind": "step",
+     "page": 468
+    },
+    {
+     "name": "Orwigsburg",
+     "cum_mi": 96.3,
+     "kind": "thru",
+     "page": 468
+    },
+    {
+     "name": "Port Clinton",
+     "cum_mi": 103.6,
+     "kind": "step",
+     "page": 468
+    },
+    {
+     "name": "Hamburg",
+     "cum_mi": 107.2,
+     "kind": "step",
+     "page": 468
+    },
+    {
+     "name": "Shoemakersville",
+     "cum_mi": 111.6,
+     "kind": "thru",
+     "page": 468
+    },
+    {
+     "name": "Mohrsville",
+     "cum_mi": 113.0,
+     "kind": "thru",
+     "page": 468
+    },
+    {
+     "name": "Leesport",
+     "cum_mi": 115.0,
+     "kind": "thru",
+     "page": 468
+    },
+    {
+     "name": "Reading",
+     "cum_mi": 123.7,
+     "kind": "step",
+     "page": 468
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 424,
+   "variant": "a",
+   "origin": "4-corners (62.9 on Route 424)",
+   "destination": "Ashland",
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "Option via Mt. Carmel and Centralia.",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Mt. Carmel",
+     "cum_mi": 3.6,
+     "printed_mi": 66.5,
+     "kind": "thru",
+     "page": 468
+    },
+    {
+     "name": "Centralia",
+     "cum_mi": 7.5,
+     "printed_mi": 70.4,
+     "kind": "thru",
+     "page": 468
+    },
+    {
+     "name": "Ashland",
+     "cum_mi": 9.2,
+     "printed_mi": 72.1,
+     "kind": "step",
+     "page": 468,
+     "note": "reset odometer to 71.6 (main-route figure)"
+    }
+   ],
+   "note": "Note (a) of Route 424; mileages printed continue the main route's odometer (from Williamsport), not from 0.0; reset odometer at 71.6 in Ashland and follow regular route.",
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": null,
+    "segments_tile": null
+   }
+  },
+  {
+   "route": 427,
+   "origin": "Williamsport",
+   "destination": "Wilkes-Barre",
+   "total_mi": 86.5,
+   "reverse_route": 389,
+   "surface_text": "Via Muncy and Danville. Fair-to-good mountain and valley roads with some stretches of macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     86.5,
+     "Fair-to-good mountain and valley roads with some stretches of macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "state": "PA",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 469
+    },
+    {
+     "name": "Montoursville",
+     "cum_mi": 4.5,
+     "kind": "thru",
+     "page": 469
+    },
+    {
+     "name": "Muncy",
+     "cum_mi": 13.2,
+     "kind": "step",
+     "page": 469
+    },
+    {
+     "name": "Turbotville",
+     "cum_mi": 21.2,
+     "kind": "step",
+     "page": 469
+    },
+    {
+     "name": "Washingtonville",
+     "cum_mi": 28.9,
+     "kind": "thru",
+     "page": 469
+    },
+    {
+     "name": "Danville",
+     "cum_mi": 36.8,
+     "kind": "step",
+     "page": 469
+    },
+    {
+     "name": "Grovania",
+     "cum_mi": 41.3,
+     "kind": "thru",
+     "page": 469,
+     "note": "printed 'Grovania P. O.'"
+    },
+    {
+     "name": "Bloomsburg",
+     "cum_mi": 46.0,
+     "kind": "step",
+     "page": 469
+    },
+    {
+     "name": "Wilkes-Barre",
+     "cum_mi": 86.5,
+     "kind": "step",
+     "page": 469,
+     "via_other_route": true,
+     "note": "Reset odometer at 76.2 and follow Route 469; 86.5 printed total, 40.2 intermediate"
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 430,
+   "origin": "Williamsport",
+   "destination": "Eagles Mere",
+   "total_mi": 33.3,
+   "reverse_route": null,
+   "surface_text": "A picturesque route with many sharp curves, steep grades and RR. crossings. All good road; macadam, shale and dirt, excepting a few miles that are rough but by no means bad. Some water-bars in the mountains between Picture Rocks and Eagles Mere.",
+   "surface_segments": [
+    [
+     0.0,
+     33.3,
+     "All good road; macadam, shale and dirt, excepting a few miles that are rough but by no means bad"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 470
+    },
+    {
+     "name": "Montoursville",
+     "cum_mi": 4.6,
+     "kind": "step",
+     "page": 470
+    },
+    {
+     "name": "Hughesville",
+     "cum_mi": 15.7,
+     "kind": "step",
+     "page": 470
+    },
+    {
+     "name": "Picture Rocks",
+     "cum_mi": 18.1,
+     "kind": "thru",
+     "page": 470
+    },
+    {
+     "name": "Tivoli",
+     "cum_mi": 18.9,
+     "kind": "thru",
+     "page": 470
+    },
+    {
+     "name": "Eagles Mere",
+     "cum_mi": 33.3,
+     "kind": "step",
+     "page": 470
+    }
+   ],
+   "note": "Reverse Route printed as No. 430R (not an integer; reverse_route left null).",
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 430,
+   "variant": "R",
+   "origin": "Eagles Mere",
+   "destination": "Williamsport",
+   "total_mi": 33.3,
+   "reverse_route": 430,
+   "surface_text": "All good road; macadam, shale and dirt, excepting a few miles that are rough but by no means bad. Some water-bars in the mountains between Eagles Mere and Picture Rocks.",
+   "surface_segments": [
+    [
+     0.0,
+     33.3,
+     "All good road; macadam, shale and dirt, excepting a few miles that are rough but by no means bad"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Eagles Mere",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 470
+    },
+    {
+     "name": "Tivoli",
+     "cum_mi": 12.8,
+     "kind": "step",
+     "page": 470,
+     "note": "last digit faint on scan ('12.?'); 10.8 + 2.0 = 12.8"
+    },
+    {
+     "name": "Picture Rocks",
+     "cum_mi": 15.1,
+     "kind": "step",
+     "page": 471
+    },
+    {
+     "name": "Hughesville",
+     "cum_mi": 17.7,
+     "kind": "step",
+     "page": 471
+    },
+    {
+     "name": "Montoursville",
+     "cum_mi": 28.7,
+     "kind": "thru",
+     "page": 471
+    },
+    {
+     "name": "Williamsport",
+     "cum_mi": 33.3,
+     "kind": "step",
+     "page": 471
+    }
+   ],
+   "note": "Route 430R (reverse of 430); route number stored as 430 with variant 'R'.",
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 434,
+   "origin": "Williamsport",
+   "destination": "Elmira",
+   "total_mi": 74.9,
+   "reverse_route": null,
+   "surface_text": "Via Canton and Troy. Fair roads, with some macadam, hilly and narrow places. Dangerous RR. crossings. An option to this route is furnished in Route 437 to Wellsboro and 435 to Elmira.",
+   "surface_segments": [
+    [
+     0.0,
+     74.9,
+     "Fair roads, with some macadam, hilly and narrow places"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 471
+    },
+    {
+     "name": "Ralston",
+     "cum_mi": 25.8,
+     "kind": "step",
+     "page": 472
+    },
+    {
+     "name": "Roaring Branch",
+     "cum_mi": 30.0,
+     "kind": "thru",
+     "page": 472,
+     "note": "printed in parentheses at country store, 30.0"
+    },
+    {
+     "name": "Canton",
+     "cum_mi": 40.1,
+     "kind": "step",
+     "page": 472
+    },
+    {
+     "name": "Troy",
+     "cum_mi": 50.6,
+     "kind": "step",
+     "page": 472
+    },
+    {
+     "name": "Columbia Cross Roads",
+     "cum_mi": 54.9,
+     "kind": "step",
+     "page": 472
+    },
+    {
+     "name": "Gillett",
+     "cum_mi": 63.5,
+     "kind": "thru",
+     "page": 472
+    },
+    {
+     "name": "Southport",
+     "state": "NY",
+     "cum_mi": 72.7,
+     "kind": "step",
+     "page": 472
+    },
+    {
+     "name": "Elmira",
+     "cum_mi": 74.9,
+     "kind": "step",
+     "page": 472
+    }
+   ],
+   "note": "Reverse Route printed as No. 434R (not an integer; reverse_route left null).",
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 434,
+   "variant": "R",
+   "origin": "Elmira",
+   "destination": "Williamsport",
+   "total_mi": 74.9,
+   "reverse_route": 434,
+   "surface_text": "Fair roads, with some macadam, hilly and narrow in places. Dangerous RR. crossings. An agreeable option to this route is furnished in Route 435R to Wellsboro and Route 437R to Williamsport.",
+   "surface_segments": [
+    [
+     0.0,
+     74.9,
+     "Fair roads, with some macadam, hilly and narrow in places"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Elmira",
+     "state": "NY",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 472
+    },
+    {
+     "name": "Southport",
+     "state": "NY",
+     "cum_mi": 2.2,
+     "kind": "step",
+     "page": 473
+    },
+    {
+     "name": "Gillett",
+     "cum_mi": 11.4,
+     "kind": "thru",
+     "page": 473
+    },
+    {
+     "name": "Columbia Cross Roads",
+     "cum_mi": 20.0,
+     "kind": "step",
+     "page": 473
+    },
+    {
+     "name": "Troy",
+     "cum_mi": 24.3,
+     "kind": "step",
+     "page": 473
+    },
+    {
+     "name": "Canton",
+     "cum_mi": 34.7,
+     "kind": "step",
+     "page": 473
+    },
+    {
+     "name": "Roaring Branch",
+     "cum_mi": 44.8,
+     "kind": "thru",
+     "page": 473,
+     "note": "printed in parentheses at country store, 44.8"
+    },
+    {
+     "name": "Ralston",
+     "cum_mi": 49.1,
+     "kind": "step",
+     "page": 473
+    },
+    {
+     "name": "Williamsport",
+     "state": "PA",
+     "cum_mi": 74.9,
+     "kind": "step",
+     "page": 473
+    }
+   ],
+   "note": "Route 434R (reverse of 434); route number stored as 434 with variant 'R'.",
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 435,
+   "origin": "Wellsboro",
+   "destination": "Elmira",
+   "total_mi": 44.0,
+   "reverse_route": null,
+   "surface_text": "Via Hammond and Tioga. Longest but best way at all seasons. Easy grades and good dirt roads.",
+   "surface_segments": [
+    [
+     0.0,
+     44.0,
+     "Easy grades and good dirt roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Wellsboro",
+     "state": "PA",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 474
+    },
+    {
+     "name": "Niles Valley",
+     "cum_mi": 6.1,
+     "kind": "thru",
+     "page": 474
+    },
+    {
+     "name": "Middlebury",
+     "cum_mi": 7.6,
+     "kind": "thru",
+     "page": 474
+    },
+    {
+     "name": "Hollidaytown",
+     "cum_mi": 9.7,
+     "kind": "thru",
+     "page": 474
+    },
+    {
+     "name": "Hammond",
+     "cum_mi": 12.7,
+     "kind": "step",
+     "page": 474
+    },
+    {
+     "name": "Tioga",
+     "cum_mi": 16.8,
+     "kind": "step",
+     "page": 474
+    },
+    {
+     "name": "Mitchell Creek",
+     "cum_mi": 19.3,
+     "kind": "thru",
+     "page": 474
+    },
+    {
+     "name": "Tioga Junction",
+     "cum_mi": 21.2,
+     "kind": "thru",
+     "page": 474
+    },
+    {
+     "name": "Somers Lane",
+     "state": "PA",
+     "cum_mi": 22.1,
+     "kind": "thru",
+     "page": 474
+    },
+    {
+     "name": "Seely Creek",
+     "state": "NY",
+     "cum_mi": 36.5,
+     "kind": "step",
+     "page": 474
+    },
+    {
+     "name": "Pine City",
+     "cum_mi": 38.5,
+     "kind": "thru",
+     "page": 474
+    },
+    {
+     "name": "Southport",
+     "cum_mi": 41.4,
+     "kind": "thru",
+     "page": 474
+    },
+    {
+     "name": "Elmira",
+     "cum_mi": 44.0,
+     "kind": "step",
+     "page": 474
+    }
+   ],
+   "note": "Reverse Route printed as No. 435R (not an integer; reverse_route left null).",
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 435,
+   "variant": "A",
+   "origin": "Elmira",
+   "destination": "Binghamton",
+   "total_mi": 59.2,
+   "reverse_route": 363,
+   "surface_text": "Via Waverly and Owego. All new State road.",
+   "surface_segments": [
+    [
+     0.0,
+     59.2,
+     "All new State road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Elmira",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 475
+    },
+    {
+     "name": "Lowman",
+     "cum_mi": 6.7,
+     "kind": "step",
+     "page": 475
+    },
+    {
+     "name": "Chemung",
+     "cum_mi": 12.7,
+     "kind": "step",
+     "page": 475
+    },
+    {
+     "name": "Waverly",
+     "cum_mi": 17.5,
+     "kind": "step",
+     "page": 475
+    },
+    {
+     "name": "Barton",
+     "cum_mi": 24.3,
+     "kind": "step",
+     "page": 475
+    },
+    {
+     "name": "Smithboro",
+     "cum_mi": 26.9,
+     "kind": "step",
+     "page": 475
+    },
+    {
+     "name": "Tioga Center",
+     "cum_mi": 31.0,
+     "kind": "step",
+     "page": 475
+    },
+    {
+     "name": "Owego",
+     "cum_mi": 36.7,
+     "kind": "step",
+     "page": 475
+    },
+    {
+     "name": "Apalachin",
+     "cum_mi": 43.7,
+     "kind": "step",
+     "page": 475
+    },
+    {
+     "name": "Vestal",
+     "cum_mi": 50.0,
+     "kind": "step",
+     "page": 475
+    },
+    {
+     "name": "Union",
+     "cum_mi": 50.7,
+     "kind": "step",
+     "page": 475
+    },
+    {
+     "name": "Endicott",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 475,
+     "note": "'thru outskirts of Endicott' after 50.7; no mileage printed"
+    },
+    {
+     "name": "Johnson City",
+     "cum_mi": 58.4,
+     "kind": "thru",
+     "page": 476
+    },
+    {
+     "name": "Binghamton",
+     "cum_mi": 59.2,
+     "kind": "step",
+     "page": 476
+    }
+   ],
+   "note": "Route 435 A (route number stored as 435 with variant 'A').",
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 435,
+   "variant": "R",
+   "origin": "Elmira",
+   "destination": "Wellsboro",
+   "total_mi": 44.0,
+   "reverse_route": 435,
+   "surface_text": "Via Tioga and Hammond. Longest but best way at all seasons. Easy grades and good dirt roads.",
+   "surface_segments": [
+    [
+     0.0,
+     44.0,
+     "Easy grades and good dirt roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Elmira",
+     "state": "NY",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 476
+    },
+    {
+     "name": "Southport",
+     "cum_mi": 2.6,
+     "kind": "thru",
+     "page": 476
+    },
+    {
+     "name": "Pine City",
+     "cum_mi": 5.6,
+     "kind": "thru",
+     "page": 476
+    },
+    {
+     "name": "Seely Creek",
+     "cum_mi": 7.6,
+     "kind": "step",
+     "page": 476
+    },
+    {
+     "name": "Sagetown",
+     "state": "NY",
+     "cum_mi": 11.1,
+     "kind": "thru",
+     "page": 476
+    },
+    {
+     "name": "Somers Lane",
+     "state": "PA",
+     "cum_mi": 21.8,
+     "kind": "thru",
+     "page": 476
+    },
+    {
+     "name": "Tioga Junction",
+     "cum_mi": 22.7,
+     "kind": "thru",
+     "page": 476
+    },
+    {
+     "name": "Mitchell Creek",
+     "cum_mi": 24.7,
+     "kind": "thru",
+     "page": 476
+    },
+    {
+     "name": "Tioga",
+     "cum_mi": 27.2,
+     "kind": "step",
+     "page": 476
+    },
+    {
+     "name": "Hammond",
+     "cum_mi": 31.3,
+     "kind": "thru",
+     "page": 476
+    },
+    {
+     "name": "Hollidaytown",
+     "cum_mi": 34.3,
+     "kind": "thru",
+     "page": 476
+    },
+    {
+     "name": "Middlebury",
+     "cum_mi": 36.4,
+     "kind": "thru",
+     "page": 476
+    },
+    {
+     "name": "Niles Valley",
+     "cum_mi": 37.9,
+     "kind": "thru",
+     "page": 476
+    },
+    {
+     "name": "Wellsboro",
+     "state": "PA",
+     "cum_mi": 44.0,
+     "kind": "step",
+     "page": 476
+    }
+   ],
+   "note": "Route 435R (reverse of 435); route number stored as 435 with variant 'R'.",
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 437,
+   "origin": "Williamsport",
+   "destination": "Jamestown",
+   "total_mi": 201.7,
+   "reverse_route": null,
+   "surface_text": "Via Coudersport, Smethport and Warren. A thoroughly practicable route, encountering no great difficulties. Mainly poor-to-good dirt and gravel road, with some rough spots, counterbalanced by short stretches of macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     201.7,
+     "Mainly poor-to-good dirt and gravel road, with some rough spots, counterbalanced by short stretches of macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "state": "PA",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 477
+    },
+    {
+     "name": "Trout Run",
+     "cum_mi": 14.8,
+     "kind": "step",
+     "page": 477
+    },
+    {
+     "name": "Liberty",
+     "cum_mi": 30.2,
+     "kind": "step",
+     "page": 477
+    },
+    {
+     "name": "Nauvoo",
+     "cum_mi": 36.2,
+     "kind": "step",
+     "page": 477
+    },
+    {
+     "name": "Morris",
+     "cum_mi": 41.6,
+     "kind": "step",
+     "page": 477
+    }
+   ],
+   "note": "Route continues past leaf 514 (page 477); remainder in next shard. Reverse Route printed as No. 437R (not an integer; reverse_route left null).",
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": false,
+    "segments_tile": true
+   }
+  }
+ ]
+}

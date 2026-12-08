@@ -1,0 +1,607 @@
+{
+ "tile_id": "clason1926_r0c1",
+ "map_id": "clason1926",
+ "model": "claude-opus-5-5",
+ "prompt": "prompts/maps/map_tile_roads_v1.md",
+ "reading": "4 overlapping quadrant crops (1120x~880 px) read whole, plus ~20 scratchpad crops enlarged 2-4x (Lancaster resampling) for crowded areas (Williamsport/Duboistown, Montgomery/Watsontown/Milton, Sunbury/Selinsgrove, Shamokin/Mt. Carmel/Ashland, Middleburg/Beavertown). No legend crop; surfaces judged from the four described symbols. Several unlabeled circles near Globe Mills and Middleburg left out.",
+ "places": [
+  "Williamsport",
+  "Jersey Shore",
+  "Avis",
+  "Lock Haven",
+  "Flemington",
+  "Mill Hall",
+  "Antes Ft",
+  "Duboistown",
+  "S. Williamsport",
+  "Elimsport",
+  "Montoursville",
+  "Montgomery",
+  "New Columbia",
+  "Lewisburg",
+  "Mifflinburg",
+  "Carroll",
+  "Loganton",
+  "Aaronsburg",
+  "Millheim",
+  "Woodward",
+  "Picture Rocks",
+  "Hughesville",
+  "Muncy",
+  "Lairdsville",
+  "Watsontown",
+  "Milton",
+  "Montandon",
+  "Millville",
+  "Benton",
+  "Jamison City",
+  "Huntington Mills",
+  "Orangeville",
+  "Danville",
+  "Bloomsburg",
+  "Espy",
+  "Lime Rdg",
+  "Berwick",
+  "Catawissa",
+  "New Berlin",
+  "McClure",
+  "Beaver Spgs",
+  "Beavertown",
+  "Middleburg",
+  "Kreamer",
+  "Mifflintown",
+  "Thompsontown",
+  "Selinsgrove",
+  "Northumberland",
+  "Sunbury",
+  "Paxinos",
+  "Shamokin",
+  "Kulpmont",
+  "Excelsior",
+  "Mt. Carmel",
+  "Centralia",
+  "Ashland",
+  "Girardville",
+  "Mahanoy Plane",
+  "Frackville",
+  "Trevorton",
+  "Dornsife",
+  "Herndon",
+  "Dalmatia",
+  "Tremont",
+  "Branchdale",
+  "Minersville"
+ ],
+ "edges": [
+  {
+   "a": "Lock Haven",
+   "b": "Avis",
+   "miles": 8,
+   "surface": "hard_surfaced",
+   "confidence": "high"
+  },
+  {
+   "a": "Avis",
+   "b": "Jersey Shore",
+   "miles": 4,
+   "surface": "hard_surfaced",
+   "confidence": "low",
+   "note": "two parallel lines between; 4 printed between them"
+  },
+  {
+   "a": "Lock Haven",
+   "b": "Flemington",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "Flemington",
+   "b": "Mill Hall",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "Jersey Shore",
+   "b": "Williamsport",
+   "miles": 15,
+   "surface": "concrete",
+   "confidence": "low",
+   "note": "15 printed between this heavy line and a parallel thin road; may belong to either"
+  },
+  {
+   "a": "Jersey Shore",
+   "b": "S. Williamsport",
+   "miles": null,
+   "surface": "other",
+   "confidence": "low",
+   "note": "thin double line parallel to the heavy road, south side"
+  },
+  {
+   "a": "Jersey Shore",
+   "b": "Antes Ft",
+   "miles": 2,
+   "surface": "macadam_gravel",
+   "confidence": "high"
+  },
+  {
+   "a": "Antes Ft",
+   "b": "Duboistown",
+   "miles": null,
+   "surface": "macadam_gravel",
+   "confidence": "low",
+   "note": "via unnamed fork; 7 printed on first part, 9 near fork"
+  },
+  {
+   "a": "Duboistown",
+   "b": "S. Williamsport",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "confidence": "high"
+  },
+  {
+   "a": "S. Williamsport",
+   "b": "Williamsport",
+   "miles": null,
+   "surface": "unclear",
+   "confidence": "low",
+   "note": "short link to the Williamsport crossing"
+  },
+  {
+   "a": "Williamsport",
+   "b": "Elimsport",
+   "miles": 9,
+   "surface": "other",
+   "confidence": "low"
+  },
+  {
+   "a": "Antes Ft",
+   "b": "Elimsport",
+   "miles": null,
+   "surface": "unclear",
+   "confidence": "low",
+   "note": "via unnamed fork south of Duboistown; 9 printed near fork; dashed then plain double line"
+  },
+  {
+   "a": "Elimsport",
+   "b": "New Columbia",
+   "miles": 12,
+   "surface": "macadam_gravel",
+   "confidence": "low",
+   "note": "line passes under the Montgomery label (not the Montgomery circle)"
+  },
+  {
+   "a": "Williamsport",
+   "b": "Montoursville",
+   "miles": 4,
+   "surface": "concrete",
+   "confidence": "high"
+  },
+  {
+   "a": "Montoursville",
+   "b": "Muncy",
+   "miles": null,
+   "surface": "concrete",
+   "confidence": "low",
+   "note": "via unlabeled circle; 6 printed on first part"
+  },
+  {
+   "a": "Montgomery",
+   "b": "Muncy",
+   "miles": 3,
+   "surface": "concrete",
+   "confidence": "low",
+   "note": "a 2 is also printed nearby"
+  },
+  {
+   "a": "Montgomery",
+   "b": "Watsontown",
+   "miles": 9,
+   "surface": "macadam_gravel",
+   "confidence": "low",
+   "note": "runs beside river lines"
+  },
+  {
+   "a": "Muncy",
+   "b": "Hughesville",
+   "miles": 5,
+   "surface": "concrete",
+   "confidence": "low",
+   "note": "4 also printed near Muncy; parallel road via unlabeled circle"
+  },
+  {
+   "a": "Hughesville",
+   "b": "Picture Rocks",
+   "miles": 3,
+   "surface": "concrete",
+   "confidence": "high"
+  },
+  {
+   "a": "Hughesville",
+   "b": "Lairdsville",
+   "miles": 7,
+   "surface": "other",
+   "confidence": "high"
+  },
+  {
+   "a": "Lairdsville",
+   "b": "Millville",
+   "miles": 14,
+   "surface": "other",
+   "confidence": "low"
+  },
+  {
+   "a": "Muncy",
+   "b": "Watsontown",
+   "miles": 10,
+   "surface": "concrete",
+   "confidence": "high",
+   "route_marker": "4"
+  },
+  {
+   "a": "Muncy",
+   "b": "Millville",
+   "miles": 17,
+   "surface": "other",
+   "confidence": "low"
+  },
+  {
+   "a": "Watsontown",
+   "b": "Milton",
+   "miles": null,
+   "surface": "concrete",
+   "confidence": "low",
+   "note": "two parallel heavy lines forming a loop with 2 printed inside; 4 printed alongside"
+  },
+  {
+   "a": "Watsontown",
+   "b": "Millville",
+   "miles": null,
+   "surface": "unclear",
+   "confidence": "low",
+   "note": "via unnamed junction; 6 (dashed part) + 12 (plain double part)"
+  },
+  {
+   "a": "Millville",
+   "b": "Benton",
+   "miles": 11,
+   "surface": "other",
+   "confidence": "low"
+  },
+  {
+   "a": "Benton",
+   "b": "Jamison City",
+   "miles": null,
+   "surface": "other",
+   "confidence": "low"
+  },
+  {
+   "a": "Benton",
+   "b": "Huntington Mills",
+   "miles": null,
+   "surface": "unclear",
+   "confidence": "low",
+   "note": "via unnamed junction; 2 printed on last heavy part"
+  },
+  {
+   "a": "Millville",
+   "b": "Bloomsburg",
+   "miles": 10,
+   "surface": "macadam_gravel",
+   "confidence": "low"
+  },
+  {
+   "a": "Bloomsburg",
+   "b": "Orangeville",
+   "miles": 6,
+   "surface": "macadam_gravel",
+   "confidence": "low"
+  },
+  {
+   "a": "Orangeville",
+   "b": "Benton",
+   "miles": 10,
+   "surface": "macadam_gravel",
+   "confidence": "low",
+   "note": "via unnamed junction near Shickshinny label, last part heavy"
+  },
+  {
+   "a": "Danville",
+   "b": "Bloomsburg",
+   "miles": 9,
+   "surface": "concrete",
+   "confidence": "high"
+  },
+  {
+   "a": "Bloomsburg",
+   "b": "Espy",
+   "miles": null,
+   "surface": "concrete",
+   "confidence": "low"
+  },
+  {
+   "a": "Espy",
+   "b": "Lime Rdg",
+   "miles": 3,
+   "surface": "concrete",
+   "confidence": "high"
+  },
+  {
+   "a": "Lime Rdg",
+   "b": "Berwick",
+   "miles": null,
+   "surface": "concrete",
+   "confidence": "low"
+  },
+  {
+   "a": "Bloomsburg",
+   "b": "Catawissa",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "confidence": "high"
+  },
+  {
+   "a": "Catawissa",
+   "b": "Centralia",
+   "miles": 18,
+   "surface": "macadam_gravel",
+   "confidence": "low",
+   "note": "passes a cross symbol near Kulpmont label"
+  },
+  {
+   "a": "Catawissa",
+   "b": "Paxinos",
+   "miles": null,
+   "surface": "unclear",
+   "confidence": "low",
+   "note": "double line to unnamed junction, then heavy line"
+  },
+  {
+   "a": "Danville",
+   "b": "Paxinos",
+   "miles": null,
+   "surface": "unclear",
+   "confidence": "low",
+   "note": "8 printed on double-line part to unnamed junction, then heavy line with 2"
+  },
+  {
+   "a": "Northumberland",
+   "b": "Danville",
+   "miles": 11,
+   "surface": "concrete",
+   "confidence": "high",
+   "route_marker": "19"
+  },
+  {
+   "a": "Milton",
+   "b": "Danville",
+   "miles": 13,
+   "surface": "macadam_gravel",
+   "confidence": "low",
+   "note": "line interrupted by the Montandon label; 2 printed near Danville"
+  },
+  {
+   "a": "Milton",
+   "b": "Montandon",
+   "miles": 4,
+   "surface": "hard_surfaced",
+   "confidence": "low",
+   "route_marker": "4",
+   "note": "Montandon circle sits just beside the route 4 line"
+  },
+  {
+   "a": "Lewisburg",
+   "b": "Montandon",
+   "miles": null,
+   "surface": "unclear",
+   "confidence": "low"
+  },
+  {
+   "a": "Montandon",
+   "b": "Northumberland",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "confidence": "low",
+   "route_marker": "4"
+  },
+  {
+   "a": "Northumberland",
+   "b": "Sunbury",
+   "miles": null,
+   "surface": "concrete",
+   "confidence": "low"
+  },
+  {
+   "a": "Northumberland",
+   "b": "Selinsgrove",
+   "miles": 8,
+   "surface": "hard_surfaced",
+   "confidence": "low",
+   "route_marker": "4",
+   "note": "unnamed junction with bridge to Sunbury on the way"
+  },
+  {
+   "a": "Sunbury",
+   "b": "Paxinos",
+   "miles": 11,
+   "surface": "concrete",
+   "confidence": "low"
+  },
+  {
+   "a": "Sunbury",
+   "b": "Herndon",
+   "miles": 11,
+   "surface": "other",
+   "confidence": "low"
+  },
+  {
+   "a": "Paxinos",
+   "b": "Shamokin",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "Shamokin",
+   "b": "Kulpmont",
+   "miles": 5,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "Kulpmont",
+   "b": "Mt. Carmel",
+   "miles": 4,
+   "surface": "concrete",
+   "confidence": "low"
+  },
+  {
+   "a": "Mt. Carmel",
+   "b": "Centralia",
+   "miles": 4,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "Trevorton",
+   "b": "Shamokin",
+   "miles": 6,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "Trevorton",
+   "b": "Dornsife",
+   "miles": 7,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "Herndon",
+   "b": "Dalmatia",
+   "miles": null,
+   "surface": "macadam_gravel",
+   "confidence": "low",
+   "note": "2 and 6 printed nearby"
+  },
+  {
+   "a": "Ashland",
+   "b": "Girardville",
+   "miles": 2,
+   "surface": "concrete",
+   "confidence": "low"
+  },
+  {
+   "a": "Girardville",
+   "b": "Mahanoy Plane",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "Tremont",
+   "b": "Branchdale",
+   "miles": 5,
+   "surface": "unclear",
+   "confidence": "low",
+   "note": "heavy solid then plain double"
+  },
+  {
+   "a": "Branchdale",
+   "b": "Minersville",
+   "miles": 4,
+   "surface": "other",
+   "confidence": "high"
+  },
+  {
+   "a": "Lewisburg",
+   "b": "New Columbia",
+   "miles": 6,
+   "surface": "other",
+   "confidence": "low"
+  },
+  {
+   "a": "Mifflinburg",
+   "b": "Lewisburg",
+   "miles": 7,
+   "surface": "hard_surfaced",
+   "confidence": "low"
+  },
+  {
+   "a": "Mifflinburg",
+   "b": "New Berlin",
+   "miles": 5,
+   "surface": "macadam_gravel",
+   "confidence": "high"
+  },
+  {
+   "a": "New Berlin",
+   "b": "Lewisburg",
+   "miles": null,
+   "surface": "unclear",
+   "confidence": "low",
+   "note": "dashed to unnamed junction, then double line; 4 printed near Lewisburg"
+  },
+  {
+   "a": "Loganton",
+   "b": "Carroll",
+   "miles": null,
+   "surface": "other",
+   "confidence": "low"
+  },
+  {
+   "a": "Millheim",
+   "b": "Aaronsburg",
+   "miles": 1,
+   "surface": "macadam_gravel",
+   "confidence": "low"
+  },
+  {
+   "a": "Aaronsburg",
+   "b": "Woodward",
+   "miles": 5,
+   "surface": "macadam_gravel",
+   "confidence": "low"
+  },
+  {
+   "a": "Woodward",
+   "b": "Mifflinburg",
+   "miles": 17,
+   "surface": "unclear",
+   "confidence": "low",
+   "note": "dashed west part, heavy solid east part"
+  },
+  {
+   "a": "McClure",
+   "b": "Beaver Spgs",
+   "miles": 6,
+   "surface": "macadam_gravel",
+   "confidence": "low"
+  },
+  {
+   "a": "Beaver Spgs",
+   "b": "Beavertown",
+   "miles": 2,
+   "surface": "macadam_gravel",
+   "confidence": "high"
+  },
+  {
+   "a": "Beavertown",
+   "b": "Middleburg",
+   "miles": 6,
+   "surface": "macadam_gravel",
+   "confidence": "low",
+   "route_marker": "19",
+   "note": "ends at unnamed junction just NE of Middleburg circle"
+  },
+  {
+   "a": "Kreamer",
+   "b": "Selinsgrove",
+   "miles": 4,
+   "surface": "macadam_gravel",
+   "confidence": "low",
+   "note": "joins Susquehanna Trail south of Selinsgrove"
+  }
+ ]
+}

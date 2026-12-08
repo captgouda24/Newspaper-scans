@@ -1,0 +1,1094 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1915_v_3",
+  "year": 1915,
+  "volume": "Official Automobile Blue Book 1915, vol. 3",
+  "pages": [
+   534,
+   535,
+   536,
+   537,
+   538,
+   539,
+   540,
+   541,
+   542,
+   543,
+   544,
+   545,
+   546,
+   547,
+   548,
+   549
+  ],
+  "leaf_offset": 21,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5 (shard 109 subagent), read from page images",
+  "note": "City maps of Bedford (p.536), Greensburg (p.537), Johnstown (p.540) and ads skipped."
+ },
+ "routes": [
+  {
+   "route": 515,
+   "origin": null,
+   "destination": null,
+   "total_mi": 105.3,
+   "reverse_route": null,
+   "surface_text": "",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Northumberland",
+     "cum_mi": 105.3,
+     "kind": "step",
+     "page": 534
+    }
+   ],
+   "continuation": true,
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "note": "continuation from p.533 (previous shard); header total 105.3 from p.533; p.534 starts mid-instruction at 100.2 (Lewisburg 97.2 is on p.533)."
+   }
+  },
+  {
+   "route": 515,
+   "origin": "Center Hall",
+   "destination": "Penn's Cave",
+   "total_mi": 5.6,
+   "reverse_route": null,
+   "surface_text": "Note (a)\u2014For Penn's Cave. At end of road 53.9, turn left, crossing RR. 54.3 into Center Hall 55.1, 4-corners. Turn right on stone road.",
+   "surface_segments": [
+    [
+     0.0,
+     5.6,
+     "stone road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Center Hall",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 534,
+     "printed_mi": 55.1
+    },
+    {
+     "name": "Penn's Cave",
+     "cum_mi": 5.6,
+     "kind": "step",
+     "page": 534,
+     "printed_mi": 60.7,
+     "note": "Penn's Cave & Hotel; note mileages continue Route 515's odometer; rejoins regular route at 64.6 = 59.2 (Spring Mills)"
+    }
+   ],
+   "variant": "a",
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "no separate total printed; total_mi = 60.7-55.1"
+   }
+  },
+  {
+   "route": 517,
+   "origin": "Altoona",
+   "destination": "Williamsport",
+   "total_mi": 103.3,
+   "reverse_route": 447,
+   "surface_text": "Via Bellefonte and Lock Haven. Macadam and stone road first 20 miles; fair dirt and gravel with some stretches of clay next 25 miles; macadam and stone next 35 miles; balance clay and fair-to-good dirt roads. Descriptive Outline in Route 447.",
+   "surface_segments": [
+    [
+     0.0,
+     20.0,
+     "Macadam and stone road"
+    ],
+    [
+     20.0,
+     45.0,
+     "fair dirt and gravel with some stretches of clay"
+    ],
+    [
+     45.0,
+     80.0,
+     "macadam and stone"
+    ],
+    [
+     80.0,
+     103.3,
+     "clay and fair-to-good dirt roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Altoona",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 534
+    },
+    {
+     "name": "Juniata",
+     "cum_mi": 0.1,
+     "kind": "thru",
+     "page": 534
+    },
+    {
+     "name": "Tyrone",
+     "cum_mi": 15.7,
+     "kind": "step",
+     "page": 534
+    },
+    {
+     "name": "Bald Eagle",
+     "cum_mi": 20.8,
+     "kind": "thru",
+     "page": 534
+    },
+    {
+     "name": "Port Matilda",
+     "cum_mi": 29.4,
+     "kind": "step",
+     "page": 534
+    },
+    {
+     "name": "Juliana",
+     "cum_mi": 37.0,
+     "kind": "thru",
+     "page": 534
+    },
+    {
+     "name": "Fleming",
+     "cum_mi": 41.3,
+     "kind": "thru",
+     "page": 534
+    },
+    {
+     "name": "Milesburg",
+     "cum_mi": 46.9,
+     "kind": "step",
+     "page": 535
+    },
+    {
+     "name": "Bellefonte",
+     "cum_mi": 49.6,
+     "kind": "step",
+     "page": 535
+    },
+    {
+     "name": "Zion",
+     "cum_mi": 54.7,
+     "kind": "thru",
+     "page": 535
+    },
+    {
+     "name": "Hublersburg",
+     "cum_mi": 59.8,
+     "kind": "thru",
+     "page": 535
+    },
+    {
+     "name": "Clintondale",
+     "cum_mi": 63.5,
+     "kind": "thru",
+     "page": 535
+    },
+    {
+     "name": "Lamar",
+     "cum_mi": 65.3,
+     "kind": "step",
+     "page": 535
+    },
+    {
+     "name": "Cedar Sprgs.",
+     "cum_mi": 70.6,
+     "kind": "step",
+     "page": 535
+    },
+    {
+     "name": "Mill Hall",
+     "cum_mi": 72.8,
+     "kind": "thru",
+     "page": 535
+    },
+    {
+     "name": "Flemington",
+     "cum_mi": 74.4,
+     "kind": "step",
+     "page": 535
+    },
+    {
+     "name": "Lock Haven",
+     "cum_mi": 76.1,
+     "kind": "step",
+     "page": 535
+    },
+    {
+     "name": "Avis",
+     "cum_mi": 84.1,
+     "kind": "thru",
+     "page": 535
+    },
+    {
+     "name": "Jersey Shore",
+     "cum_mi": 88.2,
+     "kind": "step",
+     "page": 536
+    },
+    {
+     "name": "Linden",
+     "cum_mi": 95.5,
+     "kind": "thru",
+     "page": 536
+    },
+    {
+     "name": "Williamsport",
+     "cum_mi": 103.3,
+     "kind": "step",
+     "page": 536,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 521,
+   "origin": "Bedford",
+   "destination": "Pittsburgh",
+   "total_mi": 96.9,
+   "reverse_route": 572,
+   "surface_text": "Via Ligonier. Macadam nearly all the way. Fine views on the mountains. Hilly but easy grade.",
+   "surface_segments": [
+    [
+     0.0,
+     96.9,
+     "Macadam nearly all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bedford",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 537
+    },
+    {
+     "name": "Wolfsburg",
+     "cum_mi": 2.8,
+     "kind": "thru",
+     "page": 537
+    },
+    {
+     "name": "Buckstown",
+     "cum_mi": 23.0,
+     "kind": "thru",
+     "page": 537
+    },
+    {
+     "name": "Katner",
+     "cum_mi": 27.4,
+     "kind": "thru",
+     "page": 537
+    },
+    {
+     "name": "Stoyestown",
+     "cum_mi": 28.3,
+     "kind": "thru",
+     "page": 537,
+     "note": "named at the 28.3 step without its own mileage"
+    },
+    {
+     "name": "Jenners",
+     "cum_mi": 34.9,
+     "kind": "thru",
+     "page": 537
+    },
+    {
+     "name": "Jennerstown",
+     "cum_mi": 35.9,
+     "kind": "thru",
+     "page": 537
+    },
+    {
+     "name": "Laughlintown",
+     "cum_mi": 44.5,
+     "kind": "thru",
+     "page": 537
+    },
+    {
+     "name": "Ligonier",
+     "cum_mi": 47.4,
+     "kind": "step",
+     "page": 537
+    },
+    {
+     "name": "Greensburg",
+     "cum_mi": 66.1,
+     "kind": "step",
+     "page": 538
+    },
+    {
+     "name": "Grapeville",
+     "cum_mi": 70.2,
+     "kind": "thru",
+     "page": 538
+    },
+    {
+     "name": "Adamsburg",
+     "cum_mi": 72.4,
+     "kind": "step",
+     "page": 538
+    },
+    {
+     "name": "Irwin",
+     "cum_mi": 76.8,
+     "kind": "thru",
+     "page": 538
+    },
+    {
+     "name": "Jacksonville",
+     "cum_mi": 77.6,
+     "kind": "thru",
+     "page": 538
+    },
+    {
+     "name": "E. McKeesport",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 538,
+     "note": "passed between 77.6 and 82.7; no mileage printed"
+    },
+    {
+     "name": "East Pittsburgh",
+     "cum_mi": 84.8,
+     "kind": "step",
+     "page": 539
+    },
+    {
+     "name": "Wilkinsburg",
+     "cum_mi": 89.9,
+     "kind": "step",
+     "page": 539
+    },
+    {
+     "name": "Pittsburgh",
+     "cum_mi": 96.9,
+     "kind": "step",
+     "page": 539
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Laurel Ridge summit, Mt. Pleasant (side road) and Turtle Creek Sta. omitted. Running header on p.539 reads 'Route 522' but top continues Route 521."
+   }
+  },
+  {
+   "route": 522,
+   "origin": "Bedford",
+   "destination": "Pittsburgh",
+   "total_mi": 115.2,
+   "reverse_route": 573,
+   "surface_text": "Via Johnstown and Greensburg. Rough and poor mountain road to Greensburg, balance mostly macadam. All precautions should be taken to see that brakes and tires are in good condition before starting.",
+   "surface_segments": [
+    [
+     0.0,
+     84.4,
+     "Rough and poor mountain road"
+    ],
+    [
+     84.4,
+     115.2,
+     "mostly macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bedford",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 539
+    },
+    {
+     "name": "Fishertown",
+     "cum_mi": 10.0,
+     "kind": "step",
+     "page": 539
+    },
+    {
+     "name": "Pleasantville",
+     "cum_mi": 15.2,
+     "kind": "thru",
+     "page": 539
+    },
+    {
+     "name": "Felix P. O.",
+     "cum_mi": 21.9,
+     "kind": "thru",
+     "page": 539
+    },
+    {
+     "name": "Windber",
+     "cum_mi": 30.7,
+     "kind": "step",
+     "page": 540
+    },
+    {
+     "name": "Geistown",
+     "cum_mi": 35.5,
+     "kind": "step",
+     "page": 540
+    },
+    {
+     "name": "Johnstown",
+     "cum_mi": 39.4,
+     "kind": "step",
+     "page": 540
+    },
+    {
+     "name": "Cramer",
+     "cum_mi": 48.1,
+     "kind": "thru",
+     "page": 541
+    },
+    {
+     "name": "Armagh",
+     "cum_mi": 51.9,
+     "kind": "thru",
+     "page": 541
+    },
+    {
+     "name": "Blairsville",
+     "cum_mi": 61.5,
+     "kind": "step",
+     "page": 541
+    },
+    {
+     "name": "New Alexandria",
+     "cum_mi": 74.8,
+     "kind": "step",
+     "page": 541
+    },
+    {
+     "name": "Crabtree",
+     "cum_mi": 78.2,
+     "kind": "thru",
+     "page": 541
+    },
+    {
+     "name": "Greensburg",
+     "cum_mi": 84.4,
+     "kind": "step",
+     "page": 541
+    },
+    {
+     "name": "Pittsburgh",
+     "cum_mi": 115.2,
+     "kind": "step",
+     "page": 541,
+     "via_other_route": true,
+     "note": "Greensburg: 'Set odometer at 66.1 and follow Route 521 to' Pittsburgh; 115.2 printed cumulative"
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Scalp Level Sta. omitted. Running header on p.541 reads 'Route 523' but top continues Route 522."
+   }
+  },
+  {
+   "route": 523,
+   "origin": "Bedford",
+   "destination": "Greensburg",
+   "total_mi": 80.8,
+   "reverse_route": 574,
+   "surface_text": "Via Somerset. Poor-to-good pike, rough and stony places. With stretch of macadam entering Greensburg.",
+   "surface_segments": [
+    [
+     0.0,
+     80.8,
+     "Poor-to-good pike, rough and stony places"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bedford",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 541
+    },
+    {
+     "name": "Manns Choice",
+     "cum_mi": 7.9,
+     "kind": "step",
+     "page": 542
+    },
+    {
+     "name": "Somerset",
+     "cum_mi": 38.4,
+     "kind": "step",
+     "page": 542
+    },
+    {
+     "name": "Bakersville",
+     "cum_mi": 46.4,
+     "kind": "thru",
+     "page": 542
+    },
+    {
+     "name": "Jones' Mills",
+     "cum_mi": 55.2,
+     "kind": "thru",
+     "page": 542
+    },
+    {
+     "name": "Donegal",
+     "cum_mi": 57.9,
+     "kind": "thru",
+     "page": 542
+    },
+    {
+     "name": "Mt. Pleasant",
+     "cum_mi": 67.3,
+     "kind": "step",
+     "page": 542
+    },
+    {
+     "name": "Greensburg",
+     "cum_mi": 80.8,
+     "kind": "step",
+     "page": 542
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Running header on p.542 reads 'Route 524' but top continues Route 523."
+   }
+  },
+  {
+   "route": 524,
+   "origin": "Greensburg",
+   "destination": "Uniontown",
+   "total_mi": 36.5,
+   "reverse_route": 622,
+   "surface_text": "Via Mt. Pleasant and Connellsville. Nearly all macadam and brick.",
+   "surface_segments": [
+    [
+     0.0,
+     36.5,
+     "Nearly all macadam and brick"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Greensburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 542
+    },
+    {
+     "name": "Calumet",
+     "cum_mi": 7.4,
+     "kind": "step",
+     "page": 543
+    },
+    {
+     "name": "Mt. Pleasant",
+     "cum_mi": 14.2,
+     "kind": "step",
+     "page": 543
+    },
+    {
+     "name": "Connellsville",
+     "cum_mi": 24.2,
+     "kind": "step",
+     "page": 543
+    },
+    {
+     "name": "Uniontown",
+     "cum_mi": 36.5,
+     "kind": "step",
+     "page": 543,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Running header on p.543 reads 'Route 526' but top continues Route 524."
+   }
+  },
+  {
+   "route": 526,
+   "origin": "Bedford",
+   "destination": "Cumberland",
+   "total_mi": 30.5,
+   "reverse_route": 613,
+   "surface_text": "Surveyed to be improved for 18 miles. In the Fall of 1914, this road was in very bad condition, being rough and stony, with no signs of improvement in Pennsylvania. It is best to inquire at Bedford as to a suitable way to avoid the last 16 miles of bad road on this route, although it is possible that the improvements may have been completed by the beginning of the touring season of 1915.",
+   "surface_segments": [
+    [
+     0.0,
+     30.5,
+     "very bad condition, being rough and stony (Fall of 1914)"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bedford",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 543,
+     "state": "PA"
+    },
+    {
+     "name": "Bedford Springs",
+     "cum_mi": 1.8,
+     "kind": "step",
+     "page": 543
+    },
+    {
+     "name": "Centerville",
+     "cum_mi": 16.3,
+     "kind": "step",
+     "page": 544,
+     "state": "PA"
+    },
+    {
+     "name": "Cumberland",
+     "cum_mi": 30.5,
+     "kind": "step",
+     "page": 544,
+     "state": "MD"
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 528,
+   "origin": "Bedford",
+   "destination": "Hagerstown",
+   "total_mi": 66.6,
+   "reverse_route": 612,
+   "surface_text": "Via McConnellsburg, Mercersburg and Greencastle. A direct connection from northwestern Pennsylvania, Pittsburgh and Altoona to Baltimore, Washington and points in the Shenandoah Valley, saving 11 miles over Chambersburg route. Fine view from top of mountains.",
+   "surface_segments": [
+    [
+     0.0,
+     66.6,
+     "no surface description printed"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bedford",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 544,
+     "state": "PA"
+    },
+    {
+     "name": "Greencastle",
+     "cum_mi": 54.6,
+     "kind": "step",
+     "page": 544,
+     "state": "PA",
+     "via_other_route": true,
+     "note": "'Follow Route 530 to' Greencastle"
+    },
+    {
+     "name": "Hagerstown",
+     "cum_mi": 66.6,
+     "kind": "step",
+     "page": 544,
+     "state": "MD"
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 529,
+   "origin": "Bedford",
+   "destination": "Gettysburg",
+   "total_mi": 80.1,
+   "reverse_route": 481,
+   "surface_text": "Via Chambersburg. Mostly hilly roads. Some good pike. Fine views from top of mountains.",
+   "surface_segments": [
+    [
+     0.0,
+     80.1,
+     "Mostly hilly roads. Some good pike"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bedford",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 544
+    },
+    {
+     "name": "Everett",
+     "cum_mi": 8.1,
+     "kind": "step",
+     "page": 545
+    },
+    {
+     "name": "Breezewood",
+     "cum_mi": 16.4,
+     "kind": "thru",
+     "page": 545
+    },
+    {
+     "name": "Harrisonville",
+     "cum_mi": 27.8,
+     "kind": "thru",
+     "page": 545
+    },
+    {
+     "name": "McConnellsburg",
+     "cum_mi": 34.1,
+     "kind": "step",
+     "page": 545
+    },
+    {
+     "name": "Fort Loudon",
+     "cum_mi": 42.1,
+     "kind": "thru",
+     "page": 545
+    },
+    {
+     "name": "St. Thomas",
+     "cum_mi": 48.3,
+     "kind": "step",
+     "page": 545
+    },
+    {
+     "name": "Chambersburg",
+     "cum_mi": 55.6,
+     "kind": "step",
+     "page": 545
+    },
+    {
+     "name": "Fayetteville",
+     "cum_mi": 62.1,
+     "kind": "thru",
+     "page": 545
+    },
+    {
+     "name": "Cashtown",
+     "cum_mi": 72.4,
+     "kind": "thru",
+     "page": 545
+    },
+    {
+     "name": "McKnightstown",
+     "cum_mi": 74.3,
+     "kind": "thru",
+     "page": 545
+    },
+    {
+     "name": "Gettysburg",
+     "cum_mi": 80.1,
+     "kind": "step",
+     "page": 545
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Mt. Dallas Sta. (6.8) omitted."
+   }
+  },
+  {
+   "route": 530,
+   "origin": "Bedford",
+   "destination": "Baltimore",
+   "total_mi": 128.7,
+   "reverse_route": 653,
+   "surface_text": "Via McConnellsburg, Mercersburg, Greencastle, Waynesboro, Emmitsburg and Westminster. This is the most direct and best connection between Bedford and the Maryland metropolis. Good macadam and gravel to McConnellsburg, then good gravel to Greencastle; balance almost all good macadam and pike. Between McConnellsburg and Mercersburg there is a very long climb over Cove Mountain with water-bars, somewhat stony. Toll for the entire distance 94c.\u2014$1.77.",
+   "surface_segments": [
+    [
+     0.0,
+     33.8,
+     "Good macadam and gravel"
+    ],
+    [
+     33.8,
+     54.6,
+     "good gravel"
+    ],
+    [
+     54.6,
+     128.7,
+     "almost all good macadam and pike"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bedford",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 546,
+     "state": "PA"
+    },
+    {
+     "name": "Everett",
+     "cum_mi": 7.9,
+     "kind": "step",
+     "page": 546
+    },
+    {
+     "name": "Breezewood P. O.",
+     "cum_mi": 16.1,
+     "kind": "thru",
+     "page": 546
+    },
+    {
+     "name": "McConnellsburg",
+     "cum_mi": 33.8,
+     "kind": "step",
+     "page": 546
+    },
+    {
+     "name": "Foltz",
+     "cum_mi": 40.9,
+     "kind": "step",
+     "page": 547
+    },
+    {
+     "name": "Mercersburg",
+     "cum_mi": 44.3,
+     "kind": "step",
+     "page": 547
+    },
+    {
+     "name": "Upton",
+     "cum_mi": 50.2,
+     "kind": "thru",
+     "page": 547
+    },
+    {
+     "name": "Greencastle",
+     "cum_mi": 54.6,
+     "kind": "step",
+     "page": 547
+    },
+    {
+     "name": "Shady Grove P. O.",
+     "cum_mi": 57.7,
+     "kind": "thru",
+     "page": 547
+    },
+    {
+     "name": "Waynesboro",
+     "cum_mi": 63.0,
+     "kind": "step",
+     "page": 547
+    },
+    {
+     "name": "Rouzerville P. O.",
+     "cum_mi": 66.3,
+     "kind": "thru",
+     "page": 547
+    },
+    {
+     "name": "Blue Ridge Summit",
+     "cum_mi": 69.3,
+     "kind": "step",
+     "page": 547
+    },
+    {
+     "name": "Charmian",
+     "cum_mi": 69.8,
+     "kind": "step",
+     "page": 547
+    },
+    {
+     "name": "Fountaindale",
+     "cum_mi": 72.5,
+     "kind": "thru",
+     "page": 547,
+     "state": "PA"
+    },
+    {
+     "name": "Emmitsburg",
+     "cum_mi": 78.4,
+     "kind": "step",
+     "page": 547,
+     "state": "MD"
+    },
+    {
+     "name": "Taneytown",
+     "cum_mi": 87.1,
+     "kind": "step",
+     "page": 547
+    },
+    {
+     "name": "Tyrone",
+     "cum_mi": 92.1,
+     "kind": "step",
+     "page": 547
+    },
+    {
+     "name": "Frizzelburg",
+     "cum_mi": 93.9,
+     "kind": "step",
+     "page": 547
+    },
+    {
+     "name": "Westminster",
+     "cum_mi": 98.6,
+     "kind": "step",
+     "page": 548
+    },
+    {
+     "name": "Finksburg",
+     "cum_mi": 106.4,
+     "kind": "thru",
+     "page": 548
+    },
+    {
+     "name": "Reisterstown",
+     "cum_mi": 109.2,
+     "kind": "step",
+     "page": 548
+    },
+    {
+     "name": "Baltimore",
+     "cum_mi": 128.7,
+     "kind": "step",
+     "page": 548,
+     "state": "MD"
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Mt. Dallas Sta., Wayne Castle Sta., Turnpike Sta., Chattolanee Sta. omitted; segment breaks at McConnellsburg 33.8 and Greencastle 54.6. Running header on p.548 reads 'Route 531' but top continues Route 530."
+   }
+  },
+  {
+   "route": 531,
+   "origin": "Bedford",
+   "destination": "Harrisburg",
+   "total_mi": 106.0,
+   "reverse_route": 453,
+   "surface_text": "Via McConnellsburg, Chambersburg, Shippensburg and Carlisle. Almost all good pike.",
+   "surface_segments": [
+    [
+     0.0,
+     106.0,
+     "Almost all good pike"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bedford",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 548
+    },
+    {
+     "name": "Everett",
+     "cum_mi": 7.9,
+     "kind": "step",
+     "page": 548
+    },
+    {
+     "name": "Breezewood P. O.",
+     "cum_mi": 16.1,
+     "kind": "thru",
+     "page": 548
+    },
+    {
+     "name": "McConnellsburg",
+     "cum_mi": 33.8,
+     "kind": "step",
+     "page": 548
+    },
+    {
+     "name": "Fort Loudon",
+     "cum_mi": 41.8,
+     "kind": "thru",
+     "page": 549
+    },
+    {
+     "name": "St. Thomas",
+     "cum_mi": 48.0,
+     "kind": "step",
+     "page": 549
+    },
+    {
+     "name": "Chambersburg",
+     "cum_mi": 55.3,
+     "kind": "step",
+     "page": 549
+    },
+    {
+     "name": "Green Village",
+     "cum_mi": 60.2,
+     "kind": "thru",
+     "page": 549
+    },
+    {
+     "name": "Shippensburg",
+     "cum_mi": 66.3,
+     "kind": "step",
+     "page": 549
+    },
+    {
+     "name": "Walnut Bottom",
+     "cum_mi": 73.3,
+     "kind": "thru",
+     "page": 549
+    },
+    {
+     "name": "Centerville",
+     "cum_mi": 78.7,
+     "kind": "thru",
+     "page": 549
+    },
+    {
+     "name": "Carlisle",
+     "cum_mi": 87.8,
+     "kind": "step",
+     "page": 549
+    },
+    {
+     "name": "Balfour",
+     "cum_mi": 91.2,
+     "kind": "thru",
+     "page": 549
+    },
+    {
+     "name": "New Kingston",
+     "cum_mi": 94.7,
+     "kind": "thru",
+     "page": 549
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": false,
+    "segments_tile": true,
+    "note": "Route continues past p.549 (last page of shard); 'Hoges-' (Hogestown) split at page end with its mileage on p.550, not recorded. Mt. Dallas Sta. omitted."
+   }
+  }
+ ]
+}

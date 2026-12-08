@@ -1,0 +1,429 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1920_vol_3",
+  "year": 1920,
+  "volume": "Official Automobile Blue Book 1920, vol. 3 (Altoona Section)",
+  "leaf_offset": 47,
+  "pages": [
+   558,
+   559,
+   560,
+   561
+  ],
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5 (subagent, prompt v2), read from page images",
+  "notes": "Leaves 605-608 = printed pages 558-561 (offset 47). Opens mid Route 536; Route 539 continues past leaf 608."
+ },
+ "routes": [
+  {
+   "route": 536,
+   "continuation": true,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "places": [
+    {
+     "name": "Lewistown",
+     "cum_mi": 71.4,
+     "kind": "step",
+     "page": 558
+    },
+    {
+     "name": "Mifflintown",
+     "cum_mi": 83.3,
+     "kind": "step",
+     "page": 558
+    },
+    {
+     "name": "Mexico",
+     "cum_mi": 86.7,
+     "kind": "step",
+     "page": 558
+    },
+    {
+     "name": "Vandyke",
+     "cum_mi": 89.0,
+     "kind": "thru",
+     "page": 558
+    },
+    {
+     "name": "Thompsontown",
+     "cum_mi": 93.1,
+     "kind": "step",
+     "page": 558
+    },
+    {
+     "name": "Millerstown",
+     "cum_mi": 97.9,
+     "kind": "step",
+     "page": 558
+    },
+    {
+     "name": "Liverpool",
+     "cum_mi": 108.2,
+     "kind": "step",
+     "page": 558
+    },
+    {
+     "name": "Montgomery's Ferry",
+     "cum_mi": 113.1,
+     "kind": "step",
+     "page": 558
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 137.4,
+     "kind": "step",
+     "page": 558,
+     "via_other_route": true,
+     "note": "follow Route 458 (from mileage 69.5 to 93.8) balance of way"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "note": "Continuation of Route 536 Altoona to Harrisburg (137.4 m., header on p.556, previous shard). Last place equals the 137.4 header total."
+   }
+  },
+  {
+   "route": 536,
+   "variant": "a",
+   "origin": "Altoona",
+   "destination": "Water Street",
+   "total_mi": 24.9,
+   "reverse_route": 487,
+   "surface_text": "Via Tyrone. Macadam and stone road.",
+   "surface_segments": [
+    [
+     0.0,
+     24.9,
+     "Macadam and stone road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Altoona",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 558,
+     "state": "PA"
+    },
+    {
+     "name": "Juniata",
+     "cum_mi": 2.0,
+     "kind": "step",
+     "page": 558
+    },
+    {
+     "name": "Bellwood",
+     "cum_mi": 7.5,
+     "kind": "step",
+     "page": 558
+    },
+    {
+     "name": "Tyrone",
+     "cum_mi": 15.0,
+     "kind": "step",
+     "page": 558
+    },
+    {
+     "name": "Birmingham",
+     "cum_mi": 16.4,
+     "kind": "step",
+     "page": 558
+    },
+    {
+     "name": "Schoenberger",
+     "cum_mi": 19.3,
+     "kind": "step",
+     "page": 558
+    },
+    {
+     "name": "Union Furnace",
+     "cum_mi": 21.5,
+     "kind": "thru",
+     "page": 558
+    },
+    {
+     "name": "Water Street",
+     "cum_mi": 24.9,
+     "kind": "step",
+     "page": 558
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Reverse is Note (a) Route 487."
+   }
+  },
+  {
+   "route": 537,
+   "origin": "Millerstown",
+   "destination": "Gettysburg",
+   "total_mi": 60.3,
+   "reverse_route": 509,
+   "surface_text": "Via Newport, New Bloomfield, Carlisle, Mt. Holly Springs, and Biglerville. First 3.8 miles gravel; then 1.5 miles macadam; 24.4 miles shale and gravel; 7.8 miles macadam and stone; 12.6 miles shale; 6 miles macadam; 2.9 miles shale; 3.7 miles macadam. Summary: 15.2 miles macadam; 3.8 miles gravel; 41.3 miles shale and gravel.",
+   "surface_segments": [
+    [
+     0.0,
+     3.8,
+     "gravel"
+    ],
+    [
+     3.8,
+     5.3,
+     "macadam"
+    ],
+    [
+     5.3,
+     29.7,
+     "shale and gravel"
+    ],
+    [
+     29.7,
+     37.5,
+     "macadam and stone"
+    ],
+    [
+     37.5,
+     50.1,
+     "shale"
+    ],
+    [
+     50.1,
+     56.1,
+     "macadam"
+    ],
+    [
+     56.1,
+     59.0,
+     "shale"
+    ],
+    [
+     59.0,
+     62.7,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Millerstown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 559
+    },
+    {
+     "name": "Newport",
+     "cum_mi": 5.5,
+     "kind": "step",
+     "page": 559
+    },
+    {
+     "name": "New Bloomfield",
+     "cum_mi": 11.4,
+     "kind": "step",
+     "page": 559
+    },
+    {
+     "name": "Sherman's Dale",
+     "cum_mi": 20.7,
+     "kind": "thru",
+     "page": 559
+    },
+    {
+     "name": "Carlisle Springs",
+     "cum_mi": 26.4,
+     "kind": "step",
+     "page": 559
+    },
+    {
+     "name": "Carlisle",
+     "cum_mi": 31.5,
+     "kind": "step",
+     "page": 559
+    },
+    {
+     "name": "Mt. Holly Springs",
+     "cum_mi": 37.5,
+     "kind": "step",
+     "page": 559
+    },
+    {
+     "name": "Goodyear",
+     "cum_mi": 42.8,
+     "kind": "thru",
+     "page": 559
+    },
+    {
+     "name": "Idaville",
+     "cum_mi": 45.0,
+     "kind": "thru",
+     "page": 559
+    },
+    {
+     "name": "Gardners",
+     "cum_mi": 45.7,
+     "kind": "thru",
+     "page": 559
+    },
+    {
+     "name": "Elk Horn",
+     "cum_mi": 49.7,
+     "kind": "step",
+     "page": 559
+    },
+    {
+     "name": "Biglerville",
+     "cum_mi": 53.4,
+     "kind": "step",
+     "page": 559
+    },
+    {
+     "name": "Gettysburg",
+     "cum_mi": 60.3,
+     "kind": "step",
+     "page": 560,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": false,
+    "note": "Itemized surface stretches sum to 62.7 mi, 2.4 more than the 60.3 total (summary line sums to 60.3); segments kept cumulative as printed, so they overrun the total."
+   }
+  },
+  {
+   "route": 538,
+   "origin": "Altoona",
+   "destination": "Everett",
+   "total_mi": 40.3,
+   "reverse_route": 508,
+   "surface_text": "Via Hollidaysburg, Roaring Spring, Woodbury and Loysburg. First 28.6 miles macadam; then 1.8 miles stony dirt (to be improved); 7.8 miles gravel and shale; balance (1 mile) stone road.",
+   "surface_segments": [
+    [
+     0.0,
+     28.6,
+     "macadam"
+    ],
+    [
+     28.6,
+     30.4,
+     "stony dirt (to be improved)"
+    ],
+    [
+     30.4,
+     38.2,
+     "gravel and shale"
+    ],
+    [
+     38.2,
+     40.3,
+     "stone road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Altoona",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 560,
+     "state": "PA"
+    },
+    {
+     "name": "Hollidaysburg",
+     "cum_mi": 7.1,
+     "kind": "step",
+     "page": 560
+    },
+    {
+     "name": "McKee",
+     "cum_mi": 13.2,
+     "kind": "step",
+     "page": 561
+    },
+    {
+     "name": "Roaring Spring",
+     "cum_mi": 15.1,
+     "kind": "step",
+     "page": 561
+    },
+    {
+     "name": "Woodbury",
+     "cum_mi": 23.1,
+     "kind": "thru",
+     "page": 561
+    },
+    {
+     "name": "Loysburg",
+     "cum_mi": 27.8,
+     "kind": "step",
+     "page": 561
+    },
+    {
+     "name": "Everett",
+     "cum_mi": 40.3,
+     "kind": "step",
+     "page": 561,
+     "state": "PA"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Left margin of p.561 is cropped (first digits of tens partly cut); totals read as 13.2, 15.1, 27.8 from the distance column. Last surface stretch printed 'balance (1 mile)' but 38.2-40.3 is 2.1 mi."
+   }
+  },
+  {
+   "route": 539,
+   "origin": "Altoona",
+   "destination": "Bedford",
+   "total_mi": 38.3,
+   "reverse_route": 519,
+   "surface_text": "Via Hollidaysburg and Claysburg. First 18.7 miles gravel; balance 19.6 miles macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     18.7,
+     "gravel"
+    ],
+    [
+     18.7,
+     38.3,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Altoona",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 561,
+     "state": "PA"
+    },
+    {
+     "name": "Hollidaysburg",
+     "cum_mi": 6.8,
+     "kind": "step",
+     "page": 561
+    },
+    {
+     "name": "E. Freedom",
+     "cum_mi": 12.8,
+     "kind": "step",
+     "page": 561
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "segments_tile": true,
+    "note": "Route continues past p.561 (last page of shard); Claysburg and Bedford on later pages."
+   }
+  }
+ ]
+}

@@ -1,0 +1,1060 @@
+{
+ "source": {
+  "ia_id": "baskes_gv1024_a92_1916_v_3",
+  "year": 1916,
+  "volume": "Official Automobile Blue Book 1916, vol. 3",
+  "pages": [
+   890,
+   891,
+   892,
+   893,
+   894,
+   895,
+   896,
+   897,
+   898,
+   899,
+   900,
+   901,
+   902,
+   903,
+   904,
+   905
+  ],
+  "leaf_offset": 45,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5"
+ },
+ "routes": [
+  {
+   "route": 646,
+   "continuation": true,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "places": [
+    {
+     "name": "Chester",
+     "cum_mi": 89.3,
+     "kind": "step",
+     "page": 890
+    },
+    {
+     "name": "Norwood",
+     "cum_mi": 93.9,
+     "kind": "step",
+     "page": 890
+    },
+    {
+     "name": "Darby",
+     "cum_mi": 96.8,
+     "kind": "step",
+     "page": 890
+    },
+    {
+     "name": "Philadelphia",
+     "cum_mi": 104.9,
+     "kind": "step",
+     "page": 891
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": null,
+    "segments_tile_total": null,
+    "notes": "Continuation of Route 646 (Baltimore, Md., to Philadelphia, Pa., 104.9 m., header on p887 in previous shard); ends at Philadelphia 104.9 = header total."
+   }
+  },
+  {
+   "route": 646,
+   "variant": "a",
+   "origin": "Bel Air",
+   "destination": "Newark, Del.",
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "Note (a)\u2014Variant Bel Air to Newark, Del., via Conowingo.",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Bel Air",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 891,
+     "printed_mi": 23.0,
+     "note": "printed mileages in Note (a) are cumulative from Baltimore; cum_mi measured from Bel Air (23.0)"
+    },
+    {
+     "name": "Berkeley",
+     "cum_mi": 14.1,
+     "kind": "thru",
+     "page": 891,
+     "printed_mi": 37.1,
+     "note": "printed 'Berkeley P. O.'"
+    },
+    {
+     "name": "Conowingo",
+     "cum_mi": 16.3,
+     "kind": "thru",
+     "page": 891,
+     "printed_mi": 39.3
+    },
+    {
+     "name": "Rising Sun",
+     "cum_mi": 24.5,
+     "kind": "thru",
+     "page": 891,
+     "printed_mi": 47.5
+    },
+    {
+     "name": "Calvert",
+     "cum_mi": 28.9,
+     "kind": "thru",
+     "page": 891,
+     "printed_mi": 51.9
+    },
+    {
+     "name": "Fair Hill",
+     "cum_mi": 35.1,
+     "kind": "thru",
+     "page": 891,
+     "printed_mi": 58.1
+    },
+    {
+     "name": "Newark",
+     "cum_mi": 41.4,
+     "kind": "thru",
+     "page": 891,
+     "printed_mi": 64.4,
+     "state": "DE",
+     "note": "then 'reset odometer at 61.4 and follow regular route' (regular route has Newark at 62.8)"
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": null,
+    "segments_tile_total": null,
+    "notes": "No total printed for the variant; last printed mileage Newark 64.4 from Baltimore (41.4 from Bel Air)."
+   }
+  },
+  {
+   "route": 647,
+   "origin": "Bel Air, Md.",
+   "destination": "Coatesville, Pa.",
+   "total_mi": 54.3,
+   "reverse_route": 275,
+   "surface_text": "A connecting link for motorists going north and east wishing to avoid Philadelphia. Fair-to-good dirt; some macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     54.3,
+     "Fair-to-good dirt; some macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bel Air",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 892,
+     "state": "MD"
+    },
+    {
+     "name": "Berkley",
+     "cum_mi": 13.7,
+     "kind": "thru",
+     "page": 892,
+     "note": "cross-roads at Berkley (P. O. on left\u201413.7)"
+    },
+    {
+     "name": "Conowingo",
+     "cum_mi": 15.9,
+     "kind": "step",
+     "page": 892
+    },
+    {
+     "name": "Pilot",
+     "cum_mi": 17.6,
+     "kind": "thru",
+     "page": 892,
+     "state": "MD"
+    },
+    {
+     "name": "Pleasant Grove",
+     "cum_mi": 19.6,
+     "kind": "thru",
+     "page": 892,
+     "state": "PA"
+    },
+    {
+     "name": "Wakefield",
+     "cum_mi": 22.7,
+     "kind": "thru",
+     "page": 892
+    },
+    {
+     "name": "Mechanic Grove",
+     "cum_mi": 29.0,
+     "kind": "step",
+     "page": 892
+    },
+    {
+     "name": "Quarryville",
+     "cum_mi": 32.6,
+     "kind": "step",
+     "page": 892
+    },
+    {
+     "name": "Green Tree",
+     "cum_mi": 38.1,
+     "kind": "step",
+     "page": 892
+    },
+    {
+     "name": "Smyrna",
+     "cum_mi": 41.1,
+     "kind": "thru",
+     "page": 892
+    },
+    {
+     "name": "Christiana",
+     "cum_mi": 43.7,
+     "kind": "step",
+     "page": 892
+    },
+    {
+     "name": "Atglen",
+     "cum_mi": 44.9,
+     "kind": "step",
+     "page": 893
+    },
+    {
+     "name": "Parkesburg",
+     "cum_mi": 48.4,
+     "kind": "step",
+     "page": 893
+    },
+    {
+     "name": "Coatesville",
+     "cum_mi": 54.3,
+     "kind": "step",
+     "page": 893
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true
+   }
+  },
+  {
+   "route": 648,
+   "origin": "Baltimore, Md.",
+   "destination": "York, Pa.",
+   "total_mi": 49.5,
+   "reverse_route": 459,
+   "surface_text": "Direct route. Via Towson. First 20 miles fine macadam, next 17 miles poor rough stony pike, being improved. Balance fair pike. This is the direct route between Baltimore and the Pennsylvania Capital when used in conjunction with Route 648A. It is, however, not a very desirable connection and the better way to go between these two cities is via Westminster and Gettysburg, which though longer, is almost all macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     20.0,
+     "fine macadam"
+    ],
+    [
+     20.0,
+     37.0,
+     "poor rough stony pike, being improved"
+    ],
+    [
+     37.0,
+     49.5,
+     "fair pike"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Baltimore",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 893,
+     "state": "MD"
+    },
+    {
+     "name": "Govans",
+     "cum_mi": 4.6,
+     "kind": "step",
+     "page": 893
+    },
+    {
+     "name": "Towson",
+     "cum_mi": 7.9,
+     "kind": "step",
+     "page": 893
+    },
+    {
+     "name": "Hereford",
+     "cum_mi": 21.9,
+     "kind": "thru",
+     "page": 893
+    },
+    {
+     "name": "Parkton",
+     "cum_mi": 25.6,
+     "kind": "step",
+     "page": 893,
+     "state": "MD"
+    },
+    {
+     "name": "Maryland Line",
+     "cum_mi": 31.1,
+     "kind": "thru",
+     "page": 893,
+     "note": "printed 'Maryland Line P. O.'"
+    },
+    {
+     "name": "Shrewsbury",
+     "cum_mi": 35.2,
+     "kind": "step",
+     "page": 894,
+     "state": "PA"
+    },
+    {
+     "name": "Loganville",
+     "cum_mi": 41.2,
+     "kind": "thru",
+     "page": 894
+    },
+    {
+     "name": "York",
+     "cum_mi": 49.5,
+     "kind": "step",
+     "page": 894
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Cockeysville mentioned only as 'Cockeysville Sta.' with no mileage; omitted."
+   }
+  },
+  {
+   "route": 648,
+   "route_label": "648A",
+   "origin": "York",
+   "destination": "Harrisburg, Pa.",
+   "total_mi": 27.1,
+   "reverse_route": 458,
+   "surface_text": "Direct route thru the hills. First 7 and last 3\u00bd miles macadam, balance fair-to-poor dirt, stony, but being improved. When completed, this will make a splendid short connection from Baltimore to the Pennsylvania Capital.",
+   "surface_segments": [
+    [
+     0.0,
+     7.0,
+     "macadam"
+    ],
+    [
+     7.0,
+     23.6,
+     "fair-to-poor dirt, stony, but being improved"
+    ],
+    [
+     23.6,
+     27.1,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "York",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 894
+    },
+    {
+     "name": "Emigsville",
+     "cum_mi": 4.1,
+     "kind": "step",
+     "page": 894
+    },
+    {
+     "name": "Manchester",
+     "cum_mi": 6.9,
+     "kind": "step",
+     "page": 894
+    },
+    {
+     "name": "York Haven",
+     "cum_mi": 10.5,
+     "kind": "step",
+     "page": 894
+    },
+    {
+     "name": "Newberrytown",
+     "cum_mi": 15.1,
+     "kind": "step",
+     "page": 894
+    },
+    {
+     "name": "New Cumberland",
+     "cum_mi": 23.9,
+     "kind": "step",
+     "page": 894
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 27.1,
+     "kind": "step",
+     "page": 894
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true
+   }
+  },
+  {
+   "route": 649,
+   "origin": "Wilmington, Del.",
+   "destination": "Reading Pa.",
+   "total_mi": 55.6,
+   "reverse_route": 405,
+   "surface_text": "Via Downingtown. Fair-to-good dirt, with some macadam, to Downingtown; balance fair-to-good pike. This route connects with Route 492 to West Chester and Route 273 to Kennett Square, and further north crosses the Lancaster Pike at Downingtown.",
+   "surface_segments": [
+    [
+     0.0,
+     23.8,
+     "Fair-to-good dirt, with some macadam"
+    ],
+    [
+     23.8,
+     55.6,
+     "fair-to-good pike"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Wilmington",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 895,
+     "state": "DE"
+    },
+    {
+     "name": "Montchanin",
+     "cum_mi": 4.0,
+     "kind": "thru",
+     "page": 895,
+     "state": "DE"
+    },
+    {
+     "name": "Chadds Ford",
+     "cum_mi": 10.7,
+     "kind": "step",
+     "page": 895,
+     "state": "PA"
+    },
+    {
+     "name": "Pocopson",
+     "cum_mi": 13.4,
+     "kind": "step",
+     "page": 895
+    },
+    {
+     "name": "Lenape",
+     "cum_mi": 14.6,
+     "kind": "thru",
+     "page": 895,
+     "note": "passed over to left across creek"
+    },
+    {
+     "name": "Downingtown",
+     "cum_mi": 23.8,
+     "kind": "step",
+     "page": 895
+    },
+    {
+     "name": "Guthriesville",
+     "cum_mi": 27.7,
+     "kind": "step",
+     "page": 896
+    },
+    {
+     "name": "Brandywine Manor",
+     "cum_mi": 31.1,
+     "kind": "step",
+     "page": 896
+    },
+    {
+     "name": "Loag's Corners",
+     "cum_mi": 35.8,
+     "kind": "step",
+     "page": 896,
+     "note": "printed \"Loag's (4) Corners\""
+    },
+    {
+     "name": "Reading",
+     "cum_mi": 55.6,
+     "kind": "step",
+     "page": 896
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true
+   }
+  },
+  {
+   "route": 650,
+   "origin": "Chester",
+   "destination": "Allentown, Pa.",
+   "total_mi": 67.8,
+   "reverse_route": 395,
+   "surface_text": "Via Media, Paoli, Collegeville and Valley Forge. A good and convenient connection for Northeastern Pennsylvania, avoiding large cities. Good pike and macadam all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     67.8,
+     "Good pike and macadam all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Chester",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 896
+    },
+    {
+     "name": "Media",
+     "cum_mi": 5.0,
+     "kind": "step",
+     "page": 897,
+     "note": "4-corners in outskirts of town, which lies over to left"
+    },
+    {
+     "name": "Newtown Square",
+     "cum_mi": 10.2,
+     "kind": "step",
+     "page": 897
+    },
+    {
+     "name": "Leopard",
+     "cum_mi": 14.0,
+     "kind": "step",
+     "page": 897
+    },
+    {
+     "name": "Paoli",
+     "cum_mi": 16.0,
+     "kind": "step",
+     "page": 897
+    },
+    {
+     "name": "Valley Forge",
+     "cum_mi": 21.8,
+     "kind": "step",
+     "page": 897
+    },
+    {
+     "name": "Port Kennedy",
+     "cum_mi": 24.2,
+     "kind": "step",
+     "page": 897
+    },
+    {
+     "name": "Jeffersonville",
+     "cum_mi": 27.6,
+     "kind": "step",
+     "page": 898
+    },
+    {
+     "name": "Collegeville",
+     "cum_mi": 32.9,
+     "kind": "step",
+     "page": 898,
+     "note": "reset odometer at 26.9 and follow Route 259"
+    },
+    {
+     "name": "Allentown",
+     "cum_mi": 67.8,
+     "kind": "step",
+     "page": 898,
+     "via_other_route": true
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true
+   }
+  },
+  {
+   "route": 651,
+   "origin": "Baltimore, Md.",
+   "destination": "Gettysburg, Pa.",
+   "total_mi": 54.4,
+   "reverse_route": 489,
+   "surface_text": "Via Westminster and Littlestown. Good pike and macadam to Littlestown, balance rough and stony. Optional route is 655 to Frederick and 676 to Gettysburg.",
+   "surface_segments": [
+    [
+     0.0,
+     44.2,
+     "Good pike and macadam"
+    ],
+    [
+     44.2,
+     54.4,
+     "rough and stony"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Baltimore",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 898,
+     "state": "MD"
+    },
+    {
+     "name": "Reisterstown",
+     "cum_mi": 19.5,
+     "kind": "step",
+     "page": 898
+    },
+    {
+     "name": "Finksburg",
+     "cum_mi": 22.3,
+     "kind": "thru",
+     "page": 898
+    },
+    {
+     "name": "Westminster",
+     "cum_mi": 30.1,
+     "kind": "step",
+     "page": 898,
+     "state": "MD"
+    },
+    {
+     "name": "Union Mills",
+     "cum_mi": 37.8,
+     "kind": "thru",
+     "page": 898
+    },
+    {
+     "name": "Littlestown",
+     "cum_mi": 44.2,
+     "kind": "step",
+     "page": 899,
+     "state": "PA"
+    },
+    {
+     "name": "Gettysburg",
+     "cum_mi": 54.4,
+     "kind": "step",
+     "page": 899
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true
+   }
+  },
+  {
+   "route": 651,
+   "variant": "a",
+   "origin": "Littlestown",
+   "destination": "Gettysburg",
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "Note (a)\u2014Variant Littlestown to Gettysburg\u2014by way of Hanover.",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Littlestown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 899,
+     "printed_mi": 44.2,
+     "note": "printed mileages are cumulative from Baltimore; cum_mi measured from Littlestown (44.2)"
+    },
+    {
+     "name": "Booneville",
+     "cum_mi": 5.0,
+     "kind": "thru",
+     "page": 899,
+     "printed_mi": 49.2
+    },
+    {
+     "name": "Gettysburg",
+     "cum_mi": 10.1,
+     "kind": "thru",
+     "page": 899,
+     "printed_mi": 54.3
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": null,
+    "segments_tile_total": null,
+    "notes": "Hanover is only named as the destination of a right-hand road at 47.0; not on the variant, omitted. No variant total printed (Gettysburg 54.3 from Baltimore)."
+   }
+  },
+  {
+   "route": 653,
+   "origin": "Baltimore, Md.",
+   "destination": "Bedford, Pa.",
+   "total_mi": 128.7,
+   "reverse_route": 530,
+   "surface_text": "Via Westminster, Emmitsburg, Waynesboro, Greencastle, Mercersburg and McConnellsburg. This is the most direct and best connection between the Maryland metropolis and Bedford. Almost all good macadam and pike to Greencastle, then good gravel to McConnellsburg; balance good gravel and macadam. Between Mercersburg and McConnellsburg, there is a very long climb over Cove Mountain with water-bars, somewhat stony. Toll for the entire distance 94c.-$1.77.",
+   "surface_segments": [
+    [
+     0.0,
+     74.1,
+     "Almost all good macadam and pike"
+    ],
+    [
+     74.1,
+     94.9,
+     "good gravel"
+    ],
+    [
+     94.9,
+     128.7,
+     "good gravel and macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Baltimore",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 899,
+     "state": "MD"
+    },
+    {
+     "name": "Reisterstown",
+     "cum_mi": 19.5,
+     "kind": "step",
+     "page": 899
+    },
+    {
+     "name": "Finksburg",
+     "cum_mi": 22.3,
+     "kind": "step",
+     "page": 899
+    },
+    {
+     "name": "Westminster",
+     "cum_mi": 30.1,
+     "kind": "step",
+     "page": 899
+    },
+    {
+     "name": "Frizzelburg",
+     "cum_mi": 34.8,
+     "kind": "step",
+     "page": 900
+    },
+    {
+     "name": "Tyrone",
+     "cum_mi": 36.6,
+     "kind": "step",
+     "page": 900
+    },
+    {
+     "name": "Taneytown",
+     "cum_mi": 41.6,
+     "kind": "step",
+     "page": 900
+    },
+    {
+     "name": "Emmitsburg",
+     "cum_mi": 50.3,
+     "kind": "step",
+     "page": 900,
+     "state": "MD"
+    },
+    {
+     "name": "Fountaindale",
+     "cum_mi": 56.2,
+     "kind": "thru",
+     "page": 900,
+     "state": "PA"
+    },
+    {
+     "name": "Charmian",
+     "cum_mi": 58.9,
+     "kind": "thru",
+     "page": 900,
+     "note": "printed 'Charmian P. O.'"
+    },
+    {
+     "name": "Blue Ridge Summit",
+     "cum_mi": 59.4,
+     "kind": "step",
+     "page": 900
+    },
+    {
+     "name": "Rouzerville",
+     "cum_mi": 62.4,
+     "kind": "thru",
+     "page": 900,
+     "note": "printed 'Rouzerville P. O.'"
+    },
+    {
+     "name": "Waynesboro",
+     "cum_mi": 65.7,
+     "kind": "step",
+     "page": 900
+    },
+    {
+     "name": "Shady Grove",
+     "cum_mi": 71.0,
+     "kind": "thru",
+     "page": 900,
+     "note": "printed 'Shady Grove P. O.'"
+    },
+    {
+     "name": "Greencastle",
+     "cum_mi": 74.1,
+     "kind": "step",
+     "page": 901
+    },
+    {
+     "name": "Upton",
+     "cum_mi": 78.5,
+     "kind": "thru",
+     "page": 901
+    },
+    {
+     "name": "Mercersburg",
+     "cum_mi": 84.4,
+     "kind": "step",
+     "page": 901
+    },
+    {
+     "name": "Foltz",
+     "cum_mi": 87.8,
+     "kind": "step",
+     "page": 901
+    },
+    {
+     "name": "McConnellsburg",
+     "cum_mi": 94.9,
+     "kind": "step",
+     "page": 901
+    },
+    {
+     "name": "Breezewood",
+     "cum_mi": 112.6,
+     "kind": "thru",
+     "page": 901,
+     "note": "printed 'Breezewood P. O.'"
+    },
+    {
+     "name": "Everett",
+     "cum_mi": 120.8,
+     "kind": "step",
+     "page": 901
+    },
+    {
+     "name": "Bedford",
+     "cum_mi": 128.7,
+     "kind": "step",
+     "page": 901
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true
+   }
+  },
+  {
+   "route": 655,
+   "origin": "Baltimore",
+   "destination": "Hagerstown, Md.",
+   "total_mi": 71.4,
+   "reverse_route": 607,
+   "surface_text": "Via Ellicott City, Cooksville and Frederick. All fine new macadam. The first section of the National Road from Baltimore to the Ohio River. Via the Frederick and Hagerstown Turnpike.",
+   "surface_segments": [
+    [
+     0.0,
+     71.4,
+     "All fine new macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Baltimore",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 902,
+     "state": "MD"
+    },
+    {
+     "name": "Catonsville",
+     "cum_mi": 6.9,
+     "kind": "step",
+     "page": 902
+    },
+    {
+     "name": "Ellicott City",
+     "cum_mi": 10.8,
+     "kind": "step",
+     "page": 902
+    },
+    {
+     "name": "W. Friendship",
+     "cum_mi": 19.5,
+     "kind": "step",
+     "page": 902
+    },
+    {
+     "name": "Cooksville",
+     "cum_mi": 23.2,
+     "kind": "step",
+     "page": 903
+    },
+    {
+     "name": "Lisbon",
+     "cum_mi": 26.2,
+     "kind": "thru",
+     "page": 903
+    },
+    {
+     "name": "Ridgeville",
+     "cum_mi": 31.7,
+     "kind": "step",
+     "page": 903
+    },
+    {
+     "name": "New Market",
+     "cum_mi": 37.6,
+     "kind": "thru",
+     "page": 903
+    },
+    {
+     "name": "Frederick",
+     "cum_mi": 45.5,
+     "kind": "step",
+     "page": 903
+    },
+    {
+     "name": "Braddock Heights",
+     "cum_mi": 47.9,
+     "kind": "thru",
+     "page": 904
+    },
+    {
+     "name": "Middletown",
+     "cum_mi": 53.5,
+     "kind": "thru",
+     "page": 904
+    },
+    {
+     "name": "Boonsboro",
+     "cum_mi": 61.1,
+     "kind": "step",
+     "page": 904
+    },
+    {
+     "name": "Benevola",
+     "cum_mi": 64.0,
+     "kind": "thru",
+     "page": 904
+    },
+    {
+     "name": "Funkstown",
+     "cum_mi": 69.0,
+     "kind": "step",
+     "page": 904
+    },
+    {
+     "name": "Hagerstown",
+     "cum_mi": 71.4,
+     "kind": "step",
+     "page": 904
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true
+   }
+  },
+  {
+   "route": 656,
+   "origin": "Frederick, Md.",
+   "destination": "Winchester, Va.",
+   "total_mi": 50.1,
+   "reverse_route": 713,
+   "surface_text": "Via Harper's Ferry, Charlestown and Berryville. All macadam and good stone road. Toll $1.00.",
+   "surface_segments": [
+    [
+     0.0,
+     50.1,
+     "All macadam and good stone road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Frederick",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 904,
+     "state": "MD"
+    },
+    {
+     "name": "Jefferson",
+     "cum_mi": 7.7,
+     "kind": "thru",
+     "page": 904,
+     "note": "printed 'Jefferson P. O.'; mileage 7.7 printed at top of p905"
+    },
+    {
+     "name": "Knoxville",
+     "cum_mi": 15.5,
+     "kind": "step",
+     "page": 905,
+     "state": "MD"
+    },
+    {
+     "name": "Harper's Ferry",
+     "cum_mi": 19.3,
+     "kind": "step",
+     "page": 905,
+     "state": "WV"
+    },
+    {
+     "name": "Bolivar",
+     "cum_mi": 20.4,
+     "kind": "thru",
+     "page": 905,
+     "note": "printed 'Bolivar P. O.'"
+    },
+    {
+     "name": "Charlestown",
+     "cum_mi": 26.9,
+     "kind": "step",
+     "page": 905
+    },
+    {
+     "name": "Rippon",
+     "cum_mi": 32.6,
+     "kind": "step",
+     "page": 905
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": false,
+    "segments_tile_total": true,
+    "notes": "Route continues past p905 (last leaf of shard)."
+   }
+  }
+ ]
+}

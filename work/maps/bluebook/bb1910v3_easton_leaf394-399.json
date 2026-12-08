@@ -1,0 +1,479 @@
+{
+ "source": {
+  "ia_id": "baskes_gv1024_a92_1910_vol_3",
+  "year": 1910,
+  "volume": "Official Automobile Blue Book 1910, vol. 3",
+  "pages": [
+   385,
+   386,
+   387,
+   388,
+   389,
+   390
+  ],
+  "leaf_offset": 9,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5",
+  "note": "Leaves 394-399 are the end of the Philadelphia, Pa., Section (routes to Easton / Water Gap), not the Easton Section proper."
+ },
+ "routes": [
+  {
+   "route": 246,
+   "continuation": true,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "places": [
+    {
+     "name": "Allentown",
+     "cum_mi": 54.1,
+     "kind": "step",
+     "page": 385
+    },
+    {
+     "name": "Bethlehem",
+     "cum_mi": 59.4,
+     "kind": "step",
+     "page": 386
+    },
+    {
+     "name": "Easton",
+     "cum_mi": 75.0,
+     "kind": "step",
+     "page": 386
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": null,
+    "segments_tile_total": null,
+    "notes": "Continuation from before leaf 394 (header on an earlier page); route ends at Easton 75.0 on p.386. Nazareth not entered ('This route does not enter Nazareth'), omitted. p.385 lower half and p.386 boxes are ads/map."
+   }
+  },
+  {
+   "route": 246,
+   "variant": "Centre Valley-Bethlehem connection",
+   "origin": "Center Valley",
+   "destination": "Bethlehem",
+   "total_mi": 7.0,
+   "reverse_route": null,
+   "surface_text": "Directions and distances approximate (not covered by the Blue Book car).",
+   "places": [
+    {
+     "name": "Center Valley",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 387,
+     "printed_mi": 46.7
+    },
+    {
+     "name": "Friedensville",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 387
+    },
+    {
+     "name": "Seidersville",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 387
+    },
+    {
+     "name": "South Bethlehem",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 387,
+     "note": "'Wyandotte St., South Bethlehem'"
+    },
+    {
+     "name": "Bethlehem",
+     "cum_mi": 7.0,
+     "kind": "step",
+     "page": 387,
+     "printed_mi": 53.7
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": null,
+    "notes": "'CONNECTION FROM CENTRE VALLEY TO BETHLEHEM THROUGH S. BETHLEHEM (NOT THROUGH ALLENTOWN)' printed at top of p.387 after Route 246 (running header says Route 248); assigned to Route 246, which it refers to. Printed mileages reckoned from Philadelphia; cum_mi rebased to 0.0 at Center Valley, printed figure in printed_mi. Intermediate places named without mileage."
+   }
+  },
+  {
+   "route": 248,
+   "origin": "Philadelphia",
+   "destination": "Easton",
+   "total_mi": 57.1,
+   "reverse_route": 266,
+   "surface_text": "Through line via OGONTZ, Willow Grove and DOYLESTOWN, connecting at Easton for Delaware Gap, Pa., Middletown, Newburgh, N. Y., etc. This route not revised for 1910, and not considered as satisfactory as the longer way via Allentown, Bethlehem and Nazareth (No. 246).",
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 387
+    },
+    {
+     "name": "Ogontz",
+     "cum_mi": 8.9,
+     "kind": "step",
+     "page": 387
+    },
+    {
+     "name": "Jenkintown",
+     "cum_mi": 10.2,
+     "kind": "thru",
+     "page": 387
+    },
+    {
+     "name": "Abington",
+     "cum_mi": 11.6,
+     "kind": "thru",
+     "page": 387
+    },
+    {
+     "name": "Willow Grove",
+     "cum_mi": 13.7,
+     "kind": "step",
+     "page": 387
+    },
+    {
+     "name": "Hatboro",
+     "cum_mi": 16.0,
+     "kind": "thru",
+     "page": 387
+    },
+    {
+     "name": "Doylestown",
+     "cum_mi": 26.4,
+     "kind": "step",
+     "page": 388
+    },
+    {
+     "name": "Danboro",
+     "cum_mi": 29.5,
+     "kind": "thru",
+     "page": 388
+    },
+    {
+     "name": "Plumbsteadville",
+     "cum_mi": 32.0,
+     "kind": "thru",
+     "page": 388
+    },
+    {
+     "name": "Piperville",
+     "cum_mi": 34.8,
+     "kind": "step",
+     "page": 388
+    },
+    {
+     "name": "Ottsville",
+     "cum_mi": 38.4,
+     "kind": "thru",
+     "page": 388
+    },
+    {
+     "name": "Revere",
+     "cum_mi": 41.8,
+     "kind": "thru",
+     "page": 388,
+     "note": "'Revere P. O.'"
+    },
+    {
+     "name": "Ferndale",
+     "cum_mi": 43.4,
+     "kind": "thru",
+     "page": 388
+    },
+    {
+     "name": "Kintnersville",
+     "cum_mi": 45.1,
+     "kind": "step",
+     "page": 388
+    },
+    {
+     "name": "Monroe",
+     "cum_mi": 46.6,
+     "kind": "thru",
+     "page": 388
+    },
+    {
+     "name": "Riegelsville",
+     "cum_mi": 48.2,
+     "kind": "thru",
+     "page": 388
+    },
+    {
+     "name": "Raubsville",
+     "cum_mi": 51.6,
+     "kind": "step",
+     "page": 388
+    },
+    {
+     "name": "Easton",
+     "cum_mi": 57.1,
+     "kind": "step",
+     "page": 389
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": null,
+    "notes": "No surface description in the summary, so no surface segments. North Philadelphia station omitted."
+   }
+  },
+  {
+   "route": 250,
+   "origin": "Philadelphia",
+   "destination": "Delaware Water Gap",
+   "total_mi": 96.2,
+   "reverse_route": 287,
+   "surface_text": "Out N. Broad St. and the Bethlehem Pike through Springhouse, Sellersville, Old Quakertown and ALLENTOWN to BETHLEHEM, thence through Nazareth, Wind Gap and Saylorsburg to the Water Gap. With 2 important intermediate connections: (1) Saylorsburg to Wilkes-Barre; (2) Stormville to Mt. Pocono.",
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 389
+    },
+    {
+     "name": "Springhouse",
+     "cum_mi": 19.0,
+     "kind": "thru",
+     "page": 389,
+     "via_other_route": true,
+     "note": "identical with Route 246"
+    },
+    {
+     "name": "Sellersville",
+     "cum_mi": 32.8,
+     "kind": "thru",
+     "page": 389,
+     "via_other_route": true
+    },
+    {
+     "name": "Center Valley",
+     "cum_mi": 46.7,
+     "kind": "thru",
+     "page": 389,
+     "via_other_route": true
+    },
+    {
+     "name": "Allentown",
+     "cum_mi": 54.1,
+     "kind": "thru",
+     "page": 389,
+     "via_other_route": true
+    },
+    {
+     "name": "Bethlehem",
+     "cum_mi": 59.4,
+     "kind": "thru",
+     "page": 389,
+     "via_other_route": true
+    },
+    {
+     "name": "Nazareth",
+     "cum_mi": 69.0,
+     "kind": "step",
+     "page": 389
+    },
+    {
+     "name": "Cherry Hill",
+     "cum_mi": 70.6,
+     "kind": "step",
+     "page": 389,
+     "note": "balance not covered by the Blue Book car"
+    },
+    {
+     "name": "Belfast",
+     "cum_mi": 74.0,
+     "kind": "step",
+     "page": 389
+    },
+    {
+     "name": "Wind Gap Village",
+     "cum_mi": 78.1,
+     "kind": "step",
+     "page": 389
+    },
+    {
+     "name": "Saylorsburg",
+     "cum_mi": 83.3,
+     "kind": "step",
+     "page": 389
+    },
+    {
+     "name": "Bossardville",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 389,
+     "note": "between 83.3 and 90.0, no mileage"
+    },
+    {
+     "name": "Stormville",
+     "cum_mi": 90.0,
+     "kind": "step",
+     "page": 390
+    },
+    {
+     "name": "Delaware Water Gap",
+     "cum_mi": 96.2,
+     "kind": "step",
+     "page": 390
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": null,
+    "notes": "No surface description, so no surface segments. 'WIND GAP' (80.7, the summit/pass) is a step entry but not a populated place; omitted. Old Quakertown named only in summary. Balance from Nazareth not covered by the Blue Book car."
+   }
+  },
+  {
+   "route": 250,
+   "variant": "1",
+   "origin": "Saylorsburg",
+   "destination": "Wilkes-Barre",
+   "total_mi": 45.4,
+   "reverse_route": null,
+   "surface_text": "Saylorsburg to Long Lake Tavern very fair in summer. Long Lake Tavern to Bear Creek poor. Bear Creek to Wilkes-Barre good in summer. All from Nazareth to Wilkes-Barre is hilly.",
+   "surface_segments": [
+    [
+     0.0,
+     18.4,
+     "very fair in summer"
+    ],
+    [
+     18.4,
+     35.4,
+     "poor"
+    ],
+    [
+     35.4,
+     45.4,
+     "good in summer"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Saylorsburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 390,
+     "printed_mi": 83.3
+    },
+    {
+     "name": "Brodheadsville",
+     "cum_mi": 5.9,
+     "kind": "thru",
+     "page": 390,
+     "printed_mi": 89.2
+    },
+    {
+     "name": "Effort",
+     "cum_mi": 9.4,
+     "kind": "thru",
+     "page": 390,
+     "printed_mi": 92.7
+    },
+    {
+     "name": "Long Lake Tavern",
+     "cum_mi": 18.4,
+     "kind": "thru",
+     "page": 390,
+     "printed_mi": 101.7,
+     "note": "tavern/locality"
+    },
+    {
+     "name": "Stoddardville",
+     "cum_mi": 26.4,
+     "kind": "thru",
+     "page": 390,
+     "printed_mi": 109.7
+    },
+    {
+     "name": "Bear Creek",
+     "cum_mi": 35.4,
+     "kind": "step",
+     "page": 390,
+     "printed_mi": 118.7
+    },
+    {
+     "name": "Oliver's Mills",
+     "cum_mi": 41.4,
+     "kind": "step",
+     "page": 390,
+     "printed_mi": 124.7,
+     "note": "'(Laurel Run.)'"
+    },
+    {
+     "name": "Wilkes-Barre",
+     "cum_mi": 45.4,
+     "kind": "step",
+     "page": 390,
+     "printed_mi": 128.7
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "'INTERMEDIATE CONNECTING ROUTE (1), SAYLORSBURG TO WILKES-BARRE, PA., MAKING A PHILADELPHIA-WILKESBARRE ROUTE OF 128.7 MILES.' Printed mileages reckoned from Philadelphia; cum_mi rebased to 0.0 at Saylorsburg (total 128.7 - 83.3 = 45.4)."
+   }
+  },
+  {
+   "route": 250,
+   "variant": "2",
+   "continuation": true,
+   "origin": "Stormville",
+   "destination": "Mt. Pocono",
+   "total_mi": 19.9,
+   "reverse_route": null,
+   "places": [
+    {
+     "name": "Stormville",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 390,
+     "printed_mi": 90.0
+    },
+    {
+     "name": "Stroudsburg",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 390,
+     "note": "option (1) of a choice of roads"
+    },
+    {
+     "name": "Spragueville",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 390
+    },
+    {
+     "name": "Henryville",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 390
+    },
+    {
+     "name": "Paradise Valley",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 390
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": false,
+    "segments_tile_total": null,
+    "notes": "'INTERMEDIATE CONNECTING ROUTE (2) STORMVILLE TO MT. POCONO, PA., MAKING A PHILADELPHIA-MT. POCONO ROUTE OF 109.9 MILES.' Mileage from Philadelphia; rebased to Stormville (109.9 - 90.0 = 19.9). Continues past leaf 399 (p.390); places so far have no mileage."
+   }
+  }
+ ]
+}

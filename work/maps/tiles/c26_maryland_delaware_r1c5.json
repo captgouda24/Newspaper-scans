@@ -1,0 +1,383 @@
+{
+ "tile_id": "c26_maryland_delaware_r1c5",
+ "map_id": "c26_maryland_delaware",
+ "model": "claude-opus-5-5",
+ "reading": "Supplied legend crop shows only Paved (solid -> paved), Macadam & Gravel (checkered -> graveled) and Other Thoroughfares (double line -> other_thoroughfare); concrete/hard_surfaced/improved not distinguishable. Mileage split at undotted junctions reported as null with parts in note.",
+ "places": [
+  "Coatesville",
+  "Downing",
+  "W Chester",
+  "Kennett Sq",
+  "Avondale",
+  "Cochranville",
+  "Yorklyn",
+  "Brandywine Summit",
+  "Rockland",
+  "Hockessin",
+  "Marshallton",
+  "Elsmere",
+  "Stanton",
+  "Newark",
+  "Christiana",
+  "Ironhill",
+  "Glasgow",
+  "Redlion",
+  "Elk Mills",
+  "Cherry Hill",
+  "Childs",
+  "Calvert",
+  "Elkton",
+  "Northeast",
+  "Charlestown",
+  "Nottingham",
+  "Media",
+  "Chester",
+  "Darby",
+  "Lansdowne",
+  "Ardmore",
+  "Philadelphia",
+  "Claymont",
+  "Bellevue",
+  "Edgemoor",
+  "Wilmington",
+  "Newport",
+  "New Castle",
+  "Pennsgrove",
+  "Harrisonville",
+  "Mullica Hill",
+  "Salem",
+  "Pittsgrove"
+ ],
+ "edges": [
+  {
+   "a": "Coatesville",
+   "b": "Kennett Sq",
+   "miles": 13,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "solid S of Coatesville, then double-line (other thoroughfare) section with the 13, then checkered into Kennett Sq"
+  },
+  {
+   "a": "Coatesville",
+   "b": "Downing",
+   "miles": 6,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Downing(town) label cut by tile/edge; the 6 sits at the Coatesville corner and may belong to the checkered road N"
+  },
+  {
+   "a": "Downing",
+   "b": "W Chester",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "147",
+   "confidence": "low",
+   "note": "checkered 5 Downing to undotted junction, then solid route 147 S with a 4; parts 5+4"
+  },
+  {
+   "a": "Avondale",
+   "b": "Kennett Sq",
+   "miles": 5,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cochranville",
+   "b": "Avondale",
+   "miles": 8,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "label printed truncated as '...hranville'"
+  },
+  {
+   "a": "Kennett Sq",
+   "b": "Yorklyn",
+   "miles": 4,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "W Chester",
+   "b": "Brandywine Summit",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": "135",
+   "confidence": "low",
+   "note": "route 135 checkered; parts 6 + 2 split at undotted crossing"
+  },
+  {
+   "a": "Kennett Sq",
+   "b": "Brandywine Summit",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "solid E 6 to crossing with 135, then checkered S 2"
+  },
+  {
+   "a": "Avondale",
+   "b": "Hockessin",
+   "miles": 8,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "assigned the circle just right of the Hockessin label"
+  },
+  {
+   "a": "Media",
+   "b": "Lansdowne",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": "131",
+   "confidence": "low",
+   "note": "solid E 2 to crossing with N-S road, then route 131 4 to Lansdowne"
+  },
+  {
+   "a": "Media",
+   "b": "Chester",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Media E 2 to crossing, then N-S road S 4 into Chester (last stretch checkered)"
+  },
+  {
+   "a": "Chester",
+   "b": "Darby",
+   "miles": 7,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "ATLANTIC HY"
+  },
+  {
+   "a": "Chester",
+   "b": "Claymont",
+   "miles": 6,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ardmore",
+   "b": "Philadelphia",
+   "miles": 9,
+   "surface": "paved",
+   "route_marker": "142",
+   "confidence": "low",
+   "note": "Philadelphia printed only as 'P' at tile edge"
+  },
+  {
+   "a": "W Chester",
+   "b": "Philadelphia",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": "133",
+   "confidence": "low",
+   "note": "133 E: 20 to junction with 225, then 4 and 3 to Philadelphia; partly checkered near W Chester"
+  },
+  {
+   "a": "Claymont",
+   "b": "Wilmington",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "solid road SW from Claymont with a 4 near Claymont; crowded"
+  },
+  {
+   "a": "Rockland",
+   "b": "Wilmington",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "checkered with a 3 near Wilmington; crowded"
+  },
+  {
+   "a": "Wilmington",
+   "b": "Newport",
+   "miles": 2,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Calvert",
+   "b": "Northeast",
+   "miles": 8,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line S of Calvert with the 8, checkered into Northeast; label printed truncated '...theast'"
+  },
+  {
+   "a": "Calvert",
+   "b": "Cherry Hill",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "solid E 7 to undotted junction, then S 3 to Cherry Hill"
+  },
+  {
+   "a": "Northeast",
+   "b": "Elkton",
+   "miles": 6,
+   "surface": "paved",
+   "route_marker": "ATLANTIC",
+   "confidence": "low",
+   "note": "Northeast label truncated"
+  },
+  {
+   "a": "Northeast",
+   "b": "Charlestown",
+   "miles": 3,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Cherry Hill",
+   "b": "Elkton",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Elkton",
+   "b": "Glasgow",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Newark",
+   "b": "Christiana",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Christiana",
+   "b": "Stanton",
+   "miles": 3,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Newark",
+   "b": "Glasgow",
+   "miles": 5,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "checkered S from Newark with 5, solid into Glasgow; passes the Christiana label but not its circle"
+  },
+  {
+   "a": "Glasgow",
+   "b": "Christiana",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "checkered NE 5 to junction, then N 2"
+  },
+  {
+   "a": "Redlion",
+   "b": "Christiana",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "2 + 2 via undotted junction"
+  },
+  {
+   "a": "Newark",
+   "b": "Marshallton",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Newark",
+   "b": "Ironhill",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "4 printed near Newark; Ironhill = circle SW of Newark next to label"
+  },
+  {
+   "a": "Elk Mills",
+   "b": "Ironhill",
+   "miles": 2,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Stanton",
+   "b": "Newport",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "short checkered link; a 2 nearby may belong to this"
+  },
+  {
+   "a": "Harrisonville",
+   "b": "Mullica Hill",
+   "miles": 4,
+   "surface": "paved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mullica Hill",
+   "b": "Pittsgrove",
+   "miles": 9,
+   "surface": "paved",
+   "route_marker": "6",
+   "confidence": "low",
+   "note": "Pittsgrove printed truncated 'Pittsg'"
+  },
+  {
+   "a": "Harrisonville",
+   "b": "Pittsgrove",
+   "miles": 7,
+   "surface": "graveled",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Pittsgrove truncated"
+  },
+  {
+   "a": "Salem",
+   "b": "Harrisonville",
+   "miles": null,
+   "surface": "paved",
+   "route_marker": "6",
+   "confidence": "low",
+   "note": "11 and 4 printed on parts split at undotted crossing with 18"
+  },
+  {
+   "a": "Pennsgrove",
+   "b": "Pittsgrove",
+   "miles": null,
+   "surface": "graveled",
+   "route_marker": "18",
+   "confidence": "low",
+   "note": "4 and 7 on parts split at crossing with route 6"
+  }
+ ]
+}

@@ -1,0 +1,292 @@
+{
+ "tile_id": "rm1924w_r3c0",
+ "map_id": "rm1924_pa_west",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Bear Run",
+  "Ohiopyle",
+  "Victoria",
+  "B. Bidwell",
+  "M. Bidwell",
+  "Huston",
+  "Draketown",
+  "Confluence",
+  "Charlestown",
+  "Tub Run",
+  "Somerfield",
+  "Reason Run",
+  "Watson",
+  "Kendall",
+  "Ursina",
+  "Humbert",
+  "Mays Run Transfer",
+  "Brook",
+  "Fort Hill",
+  "Pinkerton",
+  "Markleton",
+  "Casselman",
+  "Harnedsville",
+  "Deeter",
+  "Dumas",
+  "Beachly",
+  "Listonburg",
+  "Unamis",
+  "McSpadden",
+  "Garrett",
+  "Hocking Jc.",
+  "Boynton",
+  "W. Salisbury",
+  "Tub Mill Mine",
+  "Worth",
+  "Niverton"
+ ],
+ "edges": [
+  {
+   "a": "Bear Run",
+   "b": "Ohiopyle",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high",
+   "note": "B&O on east bank of Youghiogheny"
+  },
+  {
+   "a": "Ohiopyle",
+   "b": "Victoria",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Victoria",
+   "b": "B. Bidwell",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "B. Bidwell",
+   "b": "Huston",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Huston",
+   "b": "Confluence",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Huston",
+   "b": "Draketown",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "thin spur line toward Draketown"
+  },
+  {
+   "a": "Ohiopyle",
+   "b": "M. Bidwell",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high",
+   "note": "Western Maryland on west bank"
+  },
+  {
+   "a": "M. Bidwell",
+   "b": "Confluence",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Confluence",
+   "b": "Charlestown",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high",
+   "note": "B&O line up Youghiogheny to Oakland"
+  },
+  {
+   "a": "Charlestown",
+   "b": "Tub Run",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Tub Run",
+   "b": "Somerfield",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Somerfield",
+   "b": "Reason Run",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Reason Run",
+   "b": "Watson",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Watson",
+   "b": "Kendall",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Confluence",
+   "b": "Ursina",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high",
+   "note": "B&O Pittsburgh line up Laurel Hill Cr / Casselman"
+  },
+  {
+   "a": "Ursina",
+   "b": "Brook",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Brook",
+   "b": "Fort Hill",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low",
+   "note": "two Fort Hill stations (B&O and WM); label placement ambiguous"
+  },
+  {
+   "a": "Fort Hill",
+   "b": "Pinkerton",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Pinkerton",
+   "b": "Markleton",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Markleton",
+   "b": "Casselman",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Ursina",
+   "b": "Humbert",
+   "mode": "steam",
+   "rr_number": "178",
+   "confidence": "high"
+  },
+  {
+   "a": "Humbert",
+   "b": "Mays Run Transfer",
+   "mode": "steam",
+   "rr_number": "178",
+   "confidence": "high"
+  },
+  {
+   "a": "Confluence",
+   "b": "Harnedsville",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high",
+   "note": "unnamed station circle between"
+  },
+  {
+   "a": "Harnedsville",
+   "b": "Deeter",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "high"
+  },
+  {
+   "a": "Deeter",
+   "b": "Fort Hill",
+   "mode": "steam",
+   "rr_number": "194",
+   "confidence": "low",
+   "note": "curving connection north to WM Fort Hill station"
+  },
+  {
+   "a": "Confluence",
+   "b": "Dumas",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Dumas",
+   "b": "Beachly",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Beachly",
+   "b": "Listonburg",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Listonburg",
+   "b": "Unamis",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  },
+  {
+   "a": "Boynton",
+   "b": "Hocking Jc.",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low",
+   "note": "junction layout near Grassy Run Jc. unclear"
+  },
+  {
+   "a": "Boynton",
+   "b": "W. Salisbury",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "W. Salisbury",
+   "b": "Tub Mill Mine",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "W. Salisbury",
+   "b": "Worth",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Worth",
+   "b": "Niverton",
+   "mode": "steam",
+   "rr_number": "8",
+   "confidence": "high"
+  }
+ ]
+}

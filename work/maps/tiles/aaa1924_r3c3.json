@@ -1,0 +1,848 @@
+{
+ "tile_id": "aaa1924_r3c3",
+ "map_id": "aaa_pa_1924",
+ "model": "claude-opus-5-5",
+ "prompt": "prompts/maps/map_tile_roads_v2.md",
+ "reading": "Read legend and 4 quadrant images (~1377x1050 px each); enlarged quadrant a in five crops (Chester Co., Wilmington, Newark/Stanton), quadrant b in four crops (Chester/Media, Camden/Westville, Penns Grove, Glassboro) and quadrant c top. No mileage printed, so all miles null. The dot-dash 12-mile arc and MD/DE lines were excluded as boundaries. Roads entering Wilmington and Camden end in a street grid or city label without a town circle; those edges are low. Primary vs secondary judged by line width only.",
+ "places": [
+  "Youngsburg",
+  "Mortonville",
+  "Embreeville",
+  "Lenape",
+  "Tanguy",
+  "Gradyville",
+  "Darlington Cor's",
+  "Brandywine Battlefield",
+  "Unionville",
+  "Willowdale",
+  "Longwood",
+  "Hamorton",
+  "Chadds Ford",
+  "Kennett Square",
+  "Toughkenamon",
+  "Chatham",
+  "Westgrove",
+  "Kaolin",
+  "Hockessin",
+  "New London",
+  "Kemblesville",
+  "Strickersville",
+  "Fair Hill",
+  "Appleton",
+  "Andover",
+  "Childs",
+  "Elkton",
+  "Newark",
+  "Coochs Bridge",
+  "Christiana",
+  "Stanton",
+  "Marshallton",
+  "Newport",
+  "Wilmington",
+  "New Castle",
+  "State Road",
+  "Red Lion",
+  "Rockland",
+  "Holly Oak",
+  "Concordville",
+  "Wawa",
+  "Chelsea",
+  "Booth Cor's",
+  "Media",
+  "Swarthmore",
+  "Darby",
+  "Chester",
+  "Essington",
+  "Marcus Hook",
+  "Camden",
+  "Gloucester",
+  "Westville",
+  "Mt. Ephraim",
+  "Glendora",
+  "Blackwood",
+  "Kirkwood",
+  "Woodbury",
+  "Wenonah",
+  "Mickleton",
+  "Fairview",
+  "Hurffville",
+  "Mullica Hill",
+  "Glassboro",
+  "Gibbstown",
+  "Bridgeport",
+  "Pedricktown",
+  "Swedesboro",
+  "Penns Grove",
+  "Pennsville",
+  "Auburn",
+  "Sharptown",
+  "Woodstown",
+  "Hardingville",
+  "Pittsgrove",
+  "Elmer"
+ ],
+ "edges": [
+  {
+   "a": "Youngsburg",
+   "b": "Mortonville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Youngsburg circle at top edge of tile"
+  },
+  {
+   "a": "Mortonville",
+   "b": "Embreeville",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "minor double line from Mortonville joining the solid 273 road just north of Embreeville"
+  },
+  {
+   "a": "Embreeville",
+   "b": "Unionville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "273",
+   "confidence": "low",
+   "note": "solid line broken by the 273 label; primary vs secondary width unclear"
+  },
+  {
+   "a": "Unionville",
+   "b": "Willowdale",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Unionville",
+   "b": "Longwood",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Longwood circle is the one on the Baltimore Pike west of Hamorton"
+  },
+  {
+   "a": "Willowdale",
+   "b": "Longwood",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy east of Willowdale, then minor double line into Longwood"
+  },
+  {
+   "a": "Willowdale",
+   "b": "Kennett Square",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kennett Square",
+   "b": "Longwood",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Longwood",
+   "b": "Hamorton",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hamorton",
+   "b": "Chadds Ford",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kennett Square",
+   "b": "Toughkenamon",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "131",
+   "confidence": "low",
+   "note": "short heavy stubs between label and town circles"
+  },
+  {
+   "a": "Toughkenamon",
+   "b": "Westgrove",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "131",
+   "confidence": "high",
+   "note": "through a junction with route 215"
+  },
+  {
+   "a": "Chatham",
+   "b": "Kaolin",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "215",
+   "confidence": "low",
+   "note": "through the junction with route 131 between Westgrove and Toughkenamon"
+  },
+  {
+   "a": "Kaolin",
+   "b": "Hockessin",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "215",
+   "confidence": "high"
+  },
+  {
+   "a": "Hockessin",
+   "b": "Wilmington",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "ends in the Wilmington street grid (no town circle)"
+  },
+  {
+   "a": "Kennett Square",
+   "b": "Wilmington",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "ends in the Wilmington street grid"
+  },
+  {
+   "a": "New London",
+   "b": "Kemblesville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kemblesville",
+   "b": "Strickersville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fair Hill",
+   "b": "Appleton",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Appleton",
+   "b": "Newark",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "crosses the MD-DE line"
+  },
+  {
+   "a": "Fair Hill",
+   "b": "Andover",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Andover",
+   "b": "Elkton",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Childs",
+   "b": "Elkton",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Elkton",
+   "b": "Newark",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Elkton",
+   "b": "State Road",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "long minor double line passing south of Coochs Bridge without touching it"
+  },
+  {
+   "a": "Newark",
+   "b": "Marshallton",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Marshallton",
+   "b": "Wilmington",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "ends in the Wilmington street grid"
+  },
+  {
+   "a": "Newark",
+   "b": "Coochs Bridge",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Coochs Bridge",
+   "b": "Christiana",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Christiana",
+   "b": "Stanton",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stanton",
+   "b": "Newport",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Newport",
+   "b": "Wilmington",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "ends in the Wilmington street grid"
+  },
+  {
+   "a": "Newport",
+   "b": "New Castle",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "minor double line south of Newport, then heavy into New Castle"
+  },
+  {
+   "a": "Wilmington",
+   "b": "New Castle",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Wilmington",
+   "b": "State Road",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "State Road",
+   "b": "Red Lion",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lenape",
+   "b": "Darlington Cor's",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Darlington Cor's",
+   "b": "Tanguy",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Tanguy circle at top edge, name partly cut"
+  },
+  {
+   "a": "Lenape",
+   "b": "Chadds Ford",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "minor double line along the Brandywine past Brandywine Battlefield"
+  },
+  {
+   "a": "Darlington Cor's",
+   "b": "Wilmington",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "135",
+   "confidence": "low",
+   "note": "crosses route 131 east of Chadds Ford at an unnamed junction; ends in Wilmington grid"
+  },
+  {
+   "a": "Chadds Ford",
+   "b": "Concordville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "131",
+   "confidence": "low",
+   "note": "crosses the 135 road at an unnamed junction"
+  },
+  {
+   "a": "Chadds Ford",
+   "b": "Rockland",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "minor double line along the Brandywine"
+  },
+  {
+   "a": "Rockland",
+   "b": "Wilmington",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Concordville",
+   "b": "Wawa",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Tanguy",
+   "b": "Gradyville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "179",
+   "confidence": "low"
+  },
+  {
+   "a": "Gradyville",
+   "b": "Wawa",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via an unnamed junction NE of Wawa"
+  },
+  {
+   "a": "Concordville",
+   "b": "Chelsea",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Chelsea",
+   "b": "Booth Cor's",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Booth Cor's",
+   "b": "Wilmington",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Holly Oak",
+   "b": "Wilmington",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Wawa",
+   "b": "Media",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Media",
+   "b": "Swarthmore",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "130",
+   "confidence": "low"
+  },
+  {
+   "a": "Media",
+   "b": "Chester",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "132",
+   "confidence": "low"
+  },
+  {
+   "a": "Swarthmore",
+   "b": "Chester",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "225",
+   "confidence": "high"
+  },
+  {
+   "a": "Chelsea",
+   "b": "Chester",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "180",
+   "confidence": "low"
+  },
+  {
+   "a": "Chester",
+   "b": "Darby",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "180",
+   "confidence": "low"
+  },
+  {
+   "a": "Chester",
+   "b": "Marcus Hook",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "132",
+   "confidence": "low",
+   "note": "line broken by the 132 label"
+  },
+  {
+   "a": "Chester",
+   "b": "Essington",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Gloucester",
+   "b": "Camden",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Camden is a city label, no circle"
+  },
+  {
+   "a": "Westville",
+   "b": "Gloucester",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Westville",
+   "b": "Mt. Ephraim",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Ephraim",
+   "b": "Glendora",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Glendora",
+   "b": "Blackwood",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Westville",
+   "b": "Woodbury",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Westville",
+   "b": "Fairview",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fairview",
+   "b": "Blackwood",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Fairview",
+   "b": "Hurffville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hurffville",
+   "b": "Glassboro",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Woodbury",
+   "b": "Wenonah",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wenonah",
+   "b": "Glassboro",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Woodbury",
+   "b": "Mickleton",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Woodbury",
+   "b": "Mullica Hill",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Woodbury",
+   "b": "Glassboro",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "branches from the Woodbury-Mullica Hill road at an unnamed junction"
+  },
+  {
+   "a": "Mickleton",
+   "b": "Swedesboro",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Swedesboro",
+   "b": "Auburn",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Swedesboro",
+   "b": "Bridgeport",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bridgeport",
+   "b": "Gibbstown",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bridgeport",
+   "b": "Pedricktown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pedricktown",
+   "b": "Penns Grove",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "several short heavy links west of Pedricktown"
+  },
+  {
+   "a": "Penns Grove",
+   "b": "Auburn",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Penns Grove",
+   "b": "Pennsville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Swedesboro",
+   "b": "Woodstown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Auburn",
+   "b": "Woodstown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Auburn",
+   "b": "Sharptown",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mullica Hill",
+   "b": "Woodstown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mullica Hill",
+   "b": "Glassboro",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mullica Hill",
+   "b": "Hardingville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hardingville",
+   "b": "Glassboro",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hardingville",
+   "b": "Pittsgrove",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Woodstown",
+   "b": "Pittsgrove",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pittsgrove",
+   "b": "Elmer",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Elmer",
+   "b": "Hardingville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via an unnamed junction east of Hardingville"
+  }
+ ]
+}

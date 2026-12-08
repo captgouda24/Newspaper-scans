@@ -1,0 +1,513 @@
+{
+ "tile_id": "aaa1916_r3c1",
+ "map_id": "aaa1916",
+ "model": "claude-opus-5-5",
+ "reading": "Read legend (heavy = main_artery, thin = other_road) and quadrants a-d with the Read tool; cropped and enlarged Fountaindale/Blueridge Summit, Gettysburg, Emmitsburg/Harney/Taneytown and Hanover into work/maps/shard_inputs/73/. No mileages printed, so miles null. Circles at the top edge whose names are cut off (Biglerville?, '...burg' NE of Plainview) and roads leaving the tile toward York/Frederick were not used. Reese has a label but no circle on the Westminster road, so no edge was given to it. Two places are named Greenmount (south of Gettysburg, and north of Hampstead MD). Medium-weight lines marked low confidence.",
+ "places": [
+  "Fayetteville",
+  "Black Gap",
+  "Caledonia Park",
+  "Cashtown",
+  "McKnightstown",
+  "Seven Stars",
+  "Charmian",
+  "Rouzerville",
+  "Fountaindale",
+  "Blueridge Summit",
+  "Fairfield",
+  "Gettysburg",
+  "Plainview",
+  "Guldens",
+  "New Oxford",
+  "Bonneauville",
+  "McSherrystown",
+  "Two Taverns",
+  "Greenmount",
+  "Emmitsburg",
+  "Harney",
+  "Taneytown",
+  "Littlestown",
+  "Hampton",
+  "Abbottstown",
+  "Thomasville",
+  "Spring Grove",
+  "Hanover",
+  "Dallastown",
+  "Loganville",
+  "Hametown",
+  "Shrewsbury",
+  "Melrose",
+  "Manchester",
+  "Union Mills",
+  "Thurmont",
+  "Lewiston",
+  "Keymar",
+  "New Midway",
+  "Woodsboro",
+  "Tyrone",
+  "Westminster",
+  "Hampstead",
+  "Upperco",
+  "Fenby",
+  "Reese",
+  "Parkton",
+  "Hereford",
+  "Cockeysville"
+ ],
+ "edges": [
+  {
+   "a": "Fayetteville",
+   "b": "Black Gap",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Black Gap",
+   "b": "Caledonia Park",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Caledonia Park",
+   "b": "Cashtown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cashtown",
+   "b": "McKnightstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McKnightstown",
+   "b": "Seven Stars",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Seven Stars",
+   "b": "Gettysburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rouzerville",
+   "b": "Charmian",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Charmian",
+   "b": "Fountaindale",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "northern branch of a loop"
+  },
+  {
+   "a": "Charmian",
+   "b": "Blueridge Summit",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "southern branch of the loop"
+  },
+  {
+   "a": "Blueridge Summit",
+   "b": "Fountaindale",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fountaindale",
+   "b": "Fairfield",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fairfield",
+   "b": "Gettysburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fountaindale",
+   "b": "Emmitsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gettysburg",
+   "b": "Plainview",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gettysburg",
+   "b": "Guldens",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Guldens",
+   "b": "New Oxford",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Oxford",
+   "b": "Abbottstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Abbottstown",
+   "b": "Thomasville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Thomasville",
+   "b": "Spring Grove",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Spring Grove road joins the Lincoln Highway just east of Thomasville"
+  },
+  {
+   "a": "Spring Grove",
+   "b": "Hanover",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "line weight between heavy and thin"
+  },
+  {
+   "a": "Abbottstown",
+   "b": "Hanover",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hampton",
+   "b": "Hanover",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gettysburg",
+   "b": "Bonneauville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "line weight between heavy and thin"
+  },
+  {
+   "a": "Bonneauville",
+   "b": "McSherrystown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McSherrystown",
+   "b": "Hanover",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gettysburg",
+   "b": "Greenmount",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Greenmount south of Gettysburg (PA)"
+  },
+  {
+   "a": "Greenmount",
+   "b": "Emmitsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gettysburg",
+   "b": "Two Taverns",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Two Taverns",
+   "b": "Littlestown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Littlestown",
+   "b": "Hanover",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Emmitsburg",
+   "b": "Harney",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "line weight unclear"
+  },
+  {
+   "a": "Harney",
+   "b": "Littlestown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Harney road runs east and joins the Taneytown-Littlestown road just south of Littlestown"
+  },
+  {
+   "a": "Emmitsburg",
+   "b": "Taneytown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Taneytown",
+   "b": "Littlestown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Emmitsburg",
+   "b": "Thurmont",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Thurmont",
+   "b": "Lewiston",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Taneytown",
+   "b": "Keymar",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Keymar",
+   "b": "New Midway",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Midway",
+   "b": "Woodsboro",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Taneytown",
+   "b": "Tyrone",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tyrone",
+   "b": "Westminster",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Littlestown",
+   "b": "Union Mills",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Union Mills",
+   "b": "Westminster",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hanover",
+   "b": "Melrose",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "line weight between heavy and thin"
+  },
+  {
+   "a": "Melrose",
+   "b": "Manchester",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "line weight between heavy and thin"
+  },
+  {
+   "a": "Manchester",
+   "b": "Westminster",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Manchester",
+   "b": "Greenmount",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Greenmount north of Hampstead (MD); line weight unclear"
+  },
+  {
+   "a": "Greenmount",
+   "b": "Hampstead",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Greenmount (MD)"
+  },
+  {
+   "a": "Hampstead",
+   "b": "Upperco",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "line weight unclear"
+  },
+  {
+   "a": "Westminster",
+   "b": "Fenby",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "branch off the Westminster-Reese road; weight unclear"
+  },
+  {
+   "a": "Loganville",
+   "b": "Hametown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hametown",
+   "b": "Shrewsbury",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shrewsbury",
+   "b": "Parkton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Parkton",
+   "b": "Hereford",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hereford",
+   "b": "Cockeysville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  }
+ ]
+}

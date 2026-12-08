@@ -1,0 +1,981 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1915_v_3",
+  "year": 1915,
+  "volume": "Official Automobile Blue Book 1915, vol. 3",
+  "pages": [
+   245,
+   246,
+   247,
+   248,
+   249,
+   250,
+   251,
+   252,
+   253,
+   254,
+   255,
+   256,
+   257,
+   258
+  ],
+  "leaf_offset": 15,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5 (subagent), read from page images",
+  "leaf_offset_note": "leaf = page + 15 for leaves 260-267; leaves 268-269 are unnumbered ad pages, so leaf = page + 17 for leaves 270-275"
+ },
+ "routes": [
+  {
+   "route": 257,
+   "continuation": true,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "places": [
+    {
+     "name": "Nazareth",
+     "cum_mi": 68.1,
+     "kind": "step",
+     "page": 245
+    },
+    {
+     "name": "Easton",
+     "cum_mi": 74.9,
+     "kind": "step",
+     "page": 245
+    }
+   ],
+   "note": "running header on p245 reads Route 258; this is the tail of the preceding route (257, Philadelphia to Easton), whose header is on an earlier page",
+   "checks": {
+    "increasing": true,
+    "last_equals_total": false
+   }
+  },
+  {
+   "route": 258,
+   "origin": "Philadelphia",
+   "destination": "Easton, Pa.",
+   "total_mi": 56.3,
+   "reverse_route": 304,
+   "surface_text": "Short route, via Ogontz and Doylestown. About one-half macadam; balance fair-to-good dirt and stone roads. Toll for runabout, entire trip, 25c.",
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 245
+    },
+    {
+     "name": "Ogontz",
+     "cum_mi": 8.9,
+     "kind": "step",
+     "page": 245
+    },
+    {
+     "name": "Jenkintown",
+     "cum_mi": 10.1,
+     "kind": "step",
+     "page": 246
+    },
+    {
+     "name": "Abington",
+     "cum_mi": 11.7,
+     "kind": "thru",
+     "page": 246
+    },
+    {
+     "name": "Willow Grove",
+     "cum_mi": 13.8,
+     "kind": "step",
+     "page": 246
+    },
+    {
+     "name": "Neshaminy",
+     "cum_mi": 19.8,
+     "kind": "step",
+     "page": 246
+    },
+    {
+     "name": "Doylestown",
+     "cum_mi": 25.6,
+     "kind": "step",
+     "page": 246
+    },
+    {
+     "name": "Danboro",
+     "cum_mi": 28.7,
+     "kind": "thru",
+     "page": 246
+    },
+    {
+     "name": "Plumsteadville",
+     "cum_mi": 31.2,
+     "kind": "thru",
+     "page": 246
+    },
+    {
+     "name": "Pipersville",
+     "cum_mi": 34.0,
+     "kind": "step",
+     "page": 246
+    },
+    {
+     "name": "Otisville",
+     "cum_mi": 37.6,
+     "kind": "thru",
+     "page": 246
+    },
+    {
+     "name": "Revere P. O.",
+     "cum_mi": 41.0,
+     "kind": "thru",
+     "page": 246,
+     "note": "turn is at left-hand road just beyond Revere P. O. (41.0)"
+    },
+    {
+     "name": "Ferndale",
+     "cum_mi": 42.6,
+     "kind": "thru",
+     "page": 246
+    },
+    {
+     "name": "Kintnersville",
+     "cum_mi": 44.3,
+     "kind": "step",
+     "page": 246
+    },
+    {
+     "name": "Monroe",
+     "cum_mi": 45.8,
+     "kind": "thru",
+     "page": 246
+    },
+    {
+     "name": "Riegelsville",
+     "cum_mi": 47.4,
+     "kind": "thru",
+     "page": 246
+    },
+    {
+     "name": "Raubsville",
+     "cum_mi": 50.8,
+     "kind": "step",
+     "page": 247
+    },
+    {
+     "name": "Easton",
+     "cum_mi": 56.3,
+     "kind": "step",
+     "page": 247
+    }
+   ],
+   "surface_segments": [
+    [
+     0.0,
+     56.3,
+     "Short route, via Ogontz and Doylestown. About one-half macadam; balance fair-to-good dirt and stone roads. Toll for runabout, entire trip, 25c."
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 259,
+   "origin": "Philadelphia",
+   "destination": "Allentown, Pa.",
+   "total_mi": 61.8,
+   "reverse_route": 396,
+   "surface_text": "Via Norristown. Fair-to-good pike; some macadam.",
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 247
+    },
+    {
+     "name": "Swedeland P. O.",
+     "cum_mi": 16.4,
+     "kind": "thru",
+     "page": 247
+    },
+    {
+     "name": "Norristown",
+     "cum_mi": 19.3,
+     "kind": "step",
+     "page": 247
+    },
+    {
+     "name": "Collegeville",
+     "cum_mi": 26.9,
+     "kind": "step",
+     "page": 248
+    },
+    {
+     "name": "Graterford",
+     "cum_mi": 29.7,
+     "kind": "thru",
+     "page": 248
+    },
+    {
+     "name": "Schwenkville P. O.",
+     "cum_mi": 32.1,
+     "kind": "thru",
+     "page": 248
+    },
+    {
+     "name": "Zieglerville",
+     "cum_mi": 33.8,
+     "kind": "step",
+     "page": 248
+    },
+    {
+     "name": "Perkiomenville P. O.",
+     "cum_mi": 37.1,
+     "kind": "thru",
+     "page": 248,
+     "note": "passed just beyond fork at 37.1; no own mileage printed"
+    },
+    {
+     "name": "Red Hill",
+     "cum_mi": 41.4,
+     "kind": "thru",
+     "page": 248
+    },
+    {
+     "name": "Pennsburg",
+     "cum_mi": 42.9,
+     "kind": "thru",
+     "page": 248
+    },
+    {
+     "name": "Palm",
+     "cum_mi": 46.0,
+     "kind": "thru",
+     "page": 248
+    },
+    {
+     "name": "Hereford",
+     "cum_mi": 48.0,
+     "kind": "step",
+     "page": 248
+    },
+    {
+     "name": "Zionsville",
+     "cum_mi": 51.4,
+     "kind": "step",
+     "page": 248
+    },
+    {
+     "name": "Shimerville",
+     "cum_mi": 52.1,
+     "kind": "step",
+     "page": 248
+    },
+    {
+     "name": "Vera Cruz",
+     "cum_mi": 53.9,
+     "kind": "step",
+     "page": 248
+    },
+    {
+     "name": "Emaus",
+     "cum_mi": 56.5,
+     "kind": "step",
+     "page": 248
+    },
+    {
+     "name": "Allentown",
+     "cum_mi": 61.8,
+     "kind": "step",
+     "page": 248
+    }
+   ],
+   "surface_segments": [
+    [
+     0.0,
+     61.8,
+     "Via Norristown. Fair-to-good pike; some macadam."
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 260,
+   "origin": "Allentown",
+   "destination": "Wilkes-Barre, Pa.",
+   "total_mi": 77.7,
+   "reverse_route": 394,
+   "surface_text": "Via Mauch Chunk and Bear Creek. Good macadam to Mauch Chunk, then 9 or 10 miles of State road, followed by poor pike to within 5 miles of Bear Creek; balance good macadam.",
+   "places": [
+    {
+     "name": "Allentown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 249
+    },
+    {
+     "name": "Snyderville",
+     "cum_mi": 6.8,
+     "kind": "step",
+     "page": 249
+    },
+    {
+     "name": "Siegersville",
+     "cum_mi": 7.9,
+     "kind": "thru",
+     "page": 249
+    },
+    {
+     "name": "Schnecksville",
+     "cum_mi": 10.7,
+     "kind": "thru",
+     "page": 249
+    },
+    {
+     "name": "Newhard",
+     "cum_mi": 15.3,
+     "kind": "step",
+     "page": 249
+    },
+    {
+     "name": "Slatington",
+     "cum_mi": 17.4,
+     "kind": "step",
+     "page": 249
+    },
+    {
+     "name": "Bowmanstown P. O.",
+     "cum_mi": 24.2,
+     "kind": "thru",
+     "page": 250
+    },
+    {
+     "name": "Parryville P. O.",
+     "cum_mi": 25.8,
+     "kind": "thru",
+     "page": 250
+    },
+    {
+     "name": "Weissport",
+     "cum_mi": 27.7,
+     "kind": "step",
+     "page": 250
+    },
+    {
+     "name": "Lehighton",
+     "cum_mi": 28.4,
+     "kind": "step",
+     "page": 250
+    },
+    {
+     "name": "Mauch Chunk",
+     "cum_mi": 31.8,
+     "kind": "step",
+     "page": 250
+    },
+    {
+     "name": "Hudsondale",
+     "cum_mi": 41.1,
+     "kind": "thru",
+     "page": 251
+    },
+    {
+     "name": "Weatherly",
+     "cum_mi": 44.0,
+     "kind": "step",
+     "page": 251
+    },
+    {
+     "name": "White Haven",
+     "cum_mi": 55.0,
+     "kind": "step",
+     "page": 251
+    },
+    {
+     "name": "Bear Creek",
+     "cum_mi": 66.3,
+     "kind": "step",
+     "page": 251
+    },
+    {
+     "name": "Wilkes-Barre",
+     "cum_mi": 77.7,
+     "kind": "step",
+     "page": 251
+    }
+   ],
+   "surface_segments": [
+    [
+     0.0,
+     31.8,
+     "Good macadam"
+    ],
+    [
+     31.8,
+     41.4,
+     "9 or 10 miles of State road"
+    ],
+    [
+     41.4,
+     61.3,
+     "poor pike"
+    ],
+    [
+     61.3,
+     77.7,
+     "good macadam"
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "segment breakpoints 41.4 (start of 'poor dirt road' in text) and 61.3 (5 miles before Bear Creek 66.3) derived from route text, not printed in summary"
+   }
+  },
+  {
+   "route": 261,
+   "origin": "Philadelphia",
+   "destination": "Delaware Water Gap, Pa.",
+   "total_mi": 87.9,
+   "reverse_route": 326,
+   "surface_text": "Via Lambertville, Flemington, Clinton and Washington. Macadam to Flemington. Good dirt (when dry) to Clinton; balance macadam and good dirt. This is the best and shortest connection between Philadelphia and the Water Gap. When wet, however, use Route 255 to White House and Route 41 to Clinton, there resuming these directions.",
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 252,
+     "state": "PA"
+    },
+    {
+     "name": "Flemington",
+     "cum_mi": 45.7,
+     "kind": "step",
+     "page": 252,
+     "state": "NJ",
+     "via_other_route": true
+    },
+    {
+     "name": "Clinton",
+     "cum_mi": 58.5,
+     "kind": "step",
+     "page": 252
+    },
+    {
+     "name": "Glen Gardner",
+     "cum_mi": 61.5,
+     "kind": "step",
+     "page": 252
+    },
+    {
+     "name": "Hampton",
+     "cum_mi": 62.4,
+     "kind": "step",
+     "page": 252
+    },
+    {
+     "name": "Washington",
+     "cum_mi": 67.0,
+     "kind": "step",
+     "page": 252
+    },
+    {
+     "name": "Oxford Furnace",
+     "cum_mi": 70.5,
+     "kind": "step",
+     "page": 252
+    },
+    {
+     "name": "Buttzville",
+     "cum_mi": 72.7,
+     "kind": "step",
+     "page": 252
+    },
+    {
+     "name": "Bridgeville",
+     "cum_mi": 73.8,
+     "kind": "step",
+     "page": 253,
+     "state": "NJ"
+    },
+    {
+     "name": "Albertson's Ferry",
+     "cum_mi": 79.3,
+     "kind": "step",
+     "page": 253
+    },
+    {
+     "name": "Portland",
+     "cum_mi": 82.6,
+     "kind": "step",
+     "page": 253,
+     "state": "PA"
+    },
+    {
+     "name": "Delaware Water Gap",
+     "cum_mi": 87.9,
+     "kind": "step",
+     "page": 253
+    }
+   ],
+   "surface_segments": [
+    [
+     0.0,
+     45.7,
+     "Macadam"
+    ],
+    [
+     45.7,
+     58.5,
+     "Good dirt (when dry)"
+    ],
+    [
+     58.5,
+     87.9,
+     "macadam and good dirt"
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 264,
+   "origin": "Philadelphia",
+   "destination": "Reading Pa.",
+   "total_mi": 62.2,
+   "reverse_route": 406,
+   "surface_text": "Via Pottstown. Almost all good pike. The exit from Philadelphia on this route takes one through the prettiest parts of Germantown and Chestnut Hill.",
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 253
+    },
+    {
+     "name": "Germantown",
+     "cum_mi": 10.2,
+     "kind": "step",
+     "page": 254
+    },
+    {
+     "name": "Chestnut Hill",
+     "cum_mi": 11.1,
+     "kind": "step",
+     "page": 254
+    },
+    {
+     "name": "Barren Hill",
+     "cum_mi": 14.7,
+     "kind": "step",
+     "page": 254
+    },
+    {
+     "name": "Penn Square",
+     "cum_mi": 20.4,
+     "kind": "thru",
+     "page": 254
+    },
+    {
+     "name": "Norritonville",
+     "cum_mi": 22.1,
+     "kind": "thru",
+     "page": 254
+    },
+    {
+     "name": "Lower Providence",
+     "cum_mi": 27.1,
+     "kind": "thru",
+     "page": 254
+    },
+    {
+     "name": "Collegeville",
+     "cum_mi": 28.0,
+     "kind": "step",
+     "page": 254
+    },
+    {
+     "name": "Trappe P. O.",
+     "cum_mi": 30.0,
+     "kind": "thru",
+     "page": 254
+    },
+    {
+     "name": "Limerick",
+     "cum_mi": 33.1,
+     "kind": "thru",
+     "page": 254
+    },
+    {
+     "name": "Sanatoga",
+     "cum_mi": 37.3,
+     "kind": "thru",
+     "page": 254
+    },
+    {
+     "name": "Pottstown",
+     "cum_mi": 40.1,
+     "kind": "step",
+     "page": 254
+    },
+    {
+     "name": "Stowe P. O.",
+     "cum_mi": 41.8,
+     "kind": "thru",
+     "page": 254
+    },
+    {
+     "name": "Amityville",
+     "cum_mi": 48.0,
+     "kind": "thru",
+     "page": 254
+    },
+    {
+     "name": "Oley",
+     "cum_mi": 55.0,
+     "kind": "step",
+     "page": 254
+    },
+    {
+     "name": "Reading",
+     "cum_mi": 62.2,
+     "kind": "step",
+     "page": 255
+    }
+   ],
+   "surface_segments": [
+    [
+     0.0,
+     62.2,
+     "Via Pottstown. Almost all good pike. The exit from Philadelphia on this route takes one through the prettiest parts of Germantown and Chestnut Hill."
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 267,
+   "origin": "Lancaster, Pa.",
+   "destination": "Trenton, N. J.",
+   "total_mi": 94.3,
+   "reverse_route": 163,
+   "surface_text": "Avoiding Philadelphia. Pike and macadam. A few short stretches of dirt. Descriptive outline in Route 163.",
+   "places": [
+    {
+     "name": "Lancaster",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 255
+    },
+    {
+     "name": "Paradise",
+     "cum_mi": 9.6,
+     "kind": "thru",
+     "page": 255
+    },
+    {
+     "name": "Leaman Pl. P. O.",
+     "cum_mi": 10.4,
+     "kind": "thru",
+     "page": 255
+    },
+    {
+     "name": "Williamstown",
+     "cum_mi": 12.3,
+     "kind": "step",
+     "page": 255
+    },
+    {
+     "name": "Sadsburyville",
+     "cum_mi": 20.4,
+     "kind": "thru",
+     "page": 255
+    },
+    {
+     "name": "Coatesville",
+     "cum_mi": 25.7,
+     "kind": "step",
+     "page": 255
+    },
+    {
+     "name": "Thorndale",
+     "cum_mi": 30.0,
+     "kind": "thru",
+     "page": 255
+    },
+    {
+     "name": "Downingtown",
+     "cum_mi": 32.9,
+     "kind": "step",
+     "page": 255
+    },
+    {
+     "name": "Whitford",
+     "cum_mi": 37.2,
+     "kind": "thru",
+     "page": 255
+    },
+    {
+     "name": "Exton",
+     "cum_mi": 37.6,
+     "kind": "thru",
+     "page": 255
+    },
+    {
+     "name": "Glen Loch",
+     "cum_mi": 39.9,
+     "kind": "thru",
+     "page": 255
+    },
+    {
+     "name": "King of Prussia",
+     "cum_mi": 51.7,
+     "kind": "step",
+     "page": 256
+    },
+    {
+     "name": "Norristown",
+     "cum_mi": 55.1,
+     "kind": "step",
+     "page": 256
+    },
+    {
+     "name": "Broad Axe",
+     "cum_mi": 61.5,
+     "kind": "step",
+     "page": 256
+    },
+    {
+     "name": "Ambler",
+     "cum_mi": 63.2,
+     "kind": "thru",
+     "page": 256
+    },
+    {
+     "name": "Threetuns",
+     "cum_mi": 65.5,
+     "kind": "step",
+     "page": 256
+    },
+    {
+     "name": "Horsham",
+     "cum_mi": 69.0,
+     "kind": "step",
+     "page": 256
+    },
+    {
+     "name": "Hatboro",
+     "cum_mi": 70.7,
+     "kind": "step",
+     "page": 256
+    },
+    {
+     "name": "Ottsville",
+     "cum_mi": 78.5,
+     "kind": "thru",
+     "page": 256
+    },
+    {
+     "name": "Davisville",
+     "cum_mi": 79.8,
+     "kind": "thru",
+     "page": 256
+    },
+    {
+     "name": "Trappe",
+     "cum_mi": 80.5,
+     "kind": "step",
+     "page": 256
+    },
+    {
+     "name": "Langhorne",
+     "cum_mi": 84.9,
+     "kind": "step",
+     "page": 257
+    },
+    {
+     "name": "Glen Lake",
+     "cum_mi": 86.2,
+     "kind": "thru",
+     "page": 257
+    },
+    {
+     "name": "Oxford Valley",
+     "cum_mi": 87.7,
+     "kind": "thru",
+     "page": 257
+    },
+    {
+     "name": "Trenton",
+     "cum_mi": 94.3,
+     "kind": "step",
+     "page": 257,
+     "state": "NJ"
+    }
+   ],
+   "surface_segments": [
+    [
+     0.0,
+     94.3,
+     "Avoiding Philadelphia. Pike and macadam. A few short stretches of dirt. Descriptive outline in Route 163."
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 268,
+   "origin": "Lancaster",
+   "destination": "Lebanon, Pa.",
+   "total_mi": 24.3,
+   "reverse_route": 464,
+   "surface_text": "Connecting route via Mt. Gretna. First seven miles macadam and good gravel; balance fair to good dirt.",
+   "places": [
+    {
+     "name": "Lancaster",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 257
+    },
+    {
+     "name": "Petersburg",
+     "cum_mi": 5.2,
+     "kind": "thru",
+     "page": 257
+    },
+    {
+     "name": "Manheim",
+     "cum_mi": 10.7,
+     "kind": "thru",
+     "page": 257
+    },
+    {
+     "name": "Bismarck",
+     "cum_mi": 19.9,
+     "kind": "step",
+     "page": 257
+    },
+    {
+     "name": "Lebanon",
+     "cum_mi": 24.3,
+     "kind": "step",
+     "page": 257
+    }
+   ],
+   "surface_segments": [
+    [
+     0.0,
+     7.0,
+     "macadam and good gravel"
+    ],
+    [
+     7.0,
+     24.3,
+     "fair to good dirt"
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 270,
+   "origin": "Philadelphia",
+   "destination": "Harrisburg, Pa.",
+   "total_mi": 101.5,
+   "reverse_route": 460,
+   "surface_text": "Via Lancaster. All macadam and good pike, recently improved.",
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 258
+    },
+    {
+     "name": "Lancaster",
+     "cum_mi": 65.3,
+     "kind": "step",
+     "page": 258,
+     "via_other_route": true
+    },
+    {
+     "name": "Landisville",
+     "cum_mi": 72.1,
+     "kind": "thru",
+     "page": 258
+    },
+    {
+     "name": "Mt. Joy",
+     "cum_mi": 77.3,
+     "kind": "step",
+     "page": 258
+    },
+    {
+     "name": "Florin",
+     "cum_mi": 78.4,
+     "kind": "thru",
+     "page": 258
+    },
+    {
+     "name": "Rheems",
+     "cum_mi": 81.3,
+     "kind": "thru",
+     "page": 258
+    },
+    {
+     "name": "Elizabethtown",
+     "cum_mi": 83.7,
+     "kind": "step",
+     "page": 258
+    },
+    {
+     "name": "Middletown",
+     "cum_mi": 91.6,
+     "kind": "step",
+     "page": 258
+    },
+    {
+     "name": "Steelton",
+     "cum_mi": 98.3,
+     "kind": "step",
+     "page": 258
+    }
+   ],
+   "surface_segments": [
+    [
+     0.0,
+     101.5,
+     "Via Lancaster. All macadam and good pike, recently improved."
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": false,
+    "segments_tile": true,
+    "note": "route continues past last page of shard (Harrisburg 101.5 on page 259, next shard)"
+   }
+  }
+ ]
+}

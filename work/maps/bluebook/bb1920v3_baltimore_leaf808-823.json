@@ -1,0 +1,1686 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1920_vol_3",
+  "year": 1920,
+  "volume": "Official Automobile Blue Book 1920, vol. 3",
+  "pages": [
+   747,
+   748,
+   749,
+   750,
+   751,
+   752,
+   753,
+   754,
+   755,
+   756,
+   757,
+   758,
+   759,
+   760,
+   761,
+   762
+  ],
+  "leaf_offset": 61,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5"
+ },
+ "routes": [
+  {
+   "route": 772,
+   "continuation": true,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "places": [
+    {
+     "name": "Zullinger",
+     "cum_mi": 39.3,
+     "kind": "thru",
+     "page": 747
+    },
+    {
+     "name": "Waynecastle",
+     "cum_mi": 40.4,
+     "kind": "thru",
+     "page": 747
+    },
+    {
+     "name": "Shady Grove",
+     "cum_mi": 41.5,
+     "kind": "thru",
+     "page": 747
+    },
+    {
+     "name": "Greencastle",
+     "cum_mi": 44.6,
+     "kind": "step",
+     "page": 747
+    },
+    {
+     "name": "Upton",
+     "cum_mi": 49.1,
+     "kind": "thru",
+     "page": 747
+    },
+    {
+     "name": "Mercersburg",
+     "cum_mi": 54.9,
+     "kind": "step",
+     "page": 747
+    },
+    {
+     "name": "Foltz",
+     "cum_mi": 58.3,
+     "kind": "step",
+     "page": 747
+    },
+    {
+     "name": "McConnellsburg",
+     "cum_mi": 65.4,
+     "kind": "step",
+     "page": 747
+    },
+    {
+     "name": "Harrisonville",
+     "cum_mi": 71.8,
+     "kind": "thru",
+     "page": 747
+    },
+    {
+     "name": "Saluvia",
+     "cum_mi": 73.9,
+     "kind": "thru",
+     "page": 747,
+     "note": "'Pass Saluvia P. O. on right'"
+    },
+    {
+     "name": "Breezewood",
+     "cum_mi": 83.1,
+     "kind": "thru",
+     "page": 747
+    },
+    {
+     "name": "Everett",
+     "cum_mi": 91.4,
+     "kind": "step",
+     "page": 747
+    },
+    {
+     "name": "Cliffs",
+     "cum_mi": 98.0,
+     "kind": "step",
+     "page": 747
+    },
+    {
+     "name": "Bedford",
+     "cum_mi": 99.3,
+     "kind": "step",
+     "page": 747
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": null,
+    "segments_tile_total": null,
+    "notes": "Continuation of Route 772 (Baltimore to Bedford; header in previous shard). Running header on p747 reads 'Route 773'; route identified from 'Left fork is Route 772 to Bedford' (p748). Mt. Dallas sta. omitted."
+   }
+  },
+  {
+   "route": 773,
+   "origin": "York",
+   "destination": "Carlisle",
+   "total_mi": 33.2,
+   "reverse_route": 745,
+   "surface_text": "Via Dover, Wellsville and Dillsburg. Macadam to Dillsburg; then 5.6 miles gravel and dirt; balance 4.2 miles macadam. Summary: 27.6 miles macadam; 5.6 miles gravel and dirt.",
+   "surface_segments": [
+    [
+     0.0,
+     23.4,
+     "Macadam"
+    ],
+    [
+     23.4,
+     29.0,
+     "gravel and dirt"
+    ],
+    [
+     29.0,
+     33.2,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "York",
+     "state": "PA",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 747
+    },
+    {
+     "name": "Dover",
+     "cum_mi": 7.4,
+     "kind": "step",
+     "page": 747
+    },
+    {
+     "name": "Rossville",
+     "cum_mi": 13.2,
+     "kind": "step",
+     "page": 747
+    },
+    {
+     "name": "Wellsville",
+     "cum_mi": 15.0,
+     "kind": "step",
+     "page": 747
+    },
+    {
+     "name": "Dillsburg",
+     "cum_mi": 22.3,
+     "kind": "step",
+     "page": 747
+    },
+    {
+     "name": "Bran",
+     "cum_mi": 25.3,
+     "kind": "step",
+     "page": 748
+    },
+    {
+     "name": "Carlisle",
+     "cum_mi": 33.2,
+     "kind": "step",
+     "page": 748
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "'Macadam to Dillsburg' (22.3) + 5.6 + 4.2 = 32.1 < 33.2; segments placed from the end using the summary (27.6 macadam), so first break is 23.4 not 22.3."
+   }
+  },
+  {
+   "route": 774,
+   "origin": "Baltimore",
+   "destination": "Gettysburg",
+   "total_mi": 52.6,
+   "reverse_route": 495,
+   "surface_text": "Via Reisterstown, Westminster and Littlestown. First 8.6 miles macadam; next 7.7 miles concrete; 13.6 miles macadam; 4 miles concrete; 6.7 miles stony gravel; 12 miles macadam. Summary: 11.7 miles concrete; 34.2 miles macadam; 6.7 miles stony gravel.",
+   "surface_segments": [
+    [
+     0.0,
+     8.6,
+     "macadam"
+    ],
+    [
+     8.6,
+     16.3,
+     "concrete"
+    ],
+    [
+     16.3,
+     29.9,
+     "macadam"
+    ],
+    [
+     29.9,
+     33.9,
+     "concrete"
+    ],
+    [
+     33.9,
+     40.6,
+     "stony gravel"
+    ],
+    [
+     40.6,
+     52.6,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Baltimore",
+     "state": "MD",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 748
+    },
+    {
+     "name": "Pikesville",
+     "cum_mi": 8.6,
+     "kind": "step",
+     "page": 748
+    },
+    {
+     "name": "Turnpike",
+     "cum_mi": 11.4,
+     "kind": "thru",
+     "page": 748
+    },
+    {
+     "name": "Pleasant Hill",
+     "cum_mi": 13.7,
+     "kind": "thru",
+     "page": 748
+    },
+    {
+     "name": "Reisterstown",
+     "cum_mi": 17.0,
+     "kind": "step",
+     "page": 748
+    },
+    {
+     "name": "Finksburg",
+     "cum_mi": 20.8,
+     "kind": "thru",
+     "page": 748
+    },
+    {
+     "name": "Reese",
+     "cum_mi": 25.0,
+     "kind": "thru",
+     "page": 748
+    },
+    {
+     "name": "Clearfield",
+     "cum_mi": 26.2,
+     "kind": "thru",
+     "page": 748
+    },
+    {
+     "name": "Westminster",
+     "cum_mi": 29.1,
+     "kind": "step",
+     "page": 748
+    },
+    {
+     "name": "Union Mills",
+     "cum_mi": 36.1,
+     "kind": "thru",
+     "page": 748
+    },
+    {
+     "name": "Silver Run",
+     "state": "Md.",
+     "cum_mi": 37.7,
+     "kind": "thru",
+     "page": 748
+    },
+    {
+     "name": "Littlestown",
+     "state": "Pa.",
+     "cum_mi": 42.6,
+     "kind": "step",
+     "page": 748
+    },
+    {
+     "name": "Mt. Zion",
+     "cum_mi": 49.7,
+     "kind": "thru",
+     "page": 748
+    },
+    {
+     "name": "Gettysburg",
+     "cum_mi": 52.6,
+     "kind": "step",
+     "page": 748
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true
+   }
+  },
+  {
+   "route": 775,
+   "origin": "Baltimore",
+   "destination": "Harrisburg",
+   "total_mi": 86.6,
+   "reverse_route": 483,
+   "surface_text": "Via Westminster, Manchester, Hanover, E. Berlin, and Dillsburg. First 8.6 miles macadam; next 7.7 miles concrete; 24.1 miles macadam to Melrose; stone to Hanover; macadam to E. Berlin; stone, dirt and gravelly dirt to Lemoyne; balance macadam. Summary: 43.6 miles macadam; 36.3 miles stone, gravelly dirt and dirt; 7.7 miles concrete.",
+   "surface_segments": [
+    [
+     0.0,
+     8.6,
+     "macadam"
+    ],
+    [
+     8.6,
+     16.3,
+     "concrete"
+    ],
+    [
+     16.3,
+     40.4,
+     "macadam"
+    ],
+    [
+     40.4,
+     49.8,
+     "stone"
+    ],
+    [
+     49.8,
+     59.5,
+     "macadam"
+    ],
+    [
+     59.5,
+     85.4,
+     "stone, dirt and gravelly dirt"
+    ],
+    [
+     85.4,
+     86.6,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Baltimore",
+     "state": "MD",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 749
+    },
+    {
+     "name": "Westminster",
+     "cum_mi": 29.1,
+     "kind": "step",
+     "page": 749,
+     "printed_mi": 0.0,
+     "via_other_route": true,
+     "note": "via Route 774 (29.1 mi), odometer reset to 0.0"
+    },
+    {
+     "name": "Manchester",
+     "cum_mi": 38.3,
+     "kind": "step",
+     "page": 749,
+     "printed_mi": 9.2
+    },
+    {
+     "name": "Melrose",
+     "state": "Md.",
+     "cum_mi": 40.4,
+     "kind": "step",
+     "page": 749,
+     "printed_mi": 11.3
+    },
+    {
+     "name": "Pleasant Hill",
+     "state": "Pa.",
+     "cum_mi": 44.7,
+     "kind": "step",
+     "page": 749,
+     "printed_mi": 15.6
+    },
+    {
+     "name": "Hanover",
+     "cum_mi": 49.8,
+     "kind": "step",
+     "page": 749,
+     "printed_mi": 20.7
+    },
+    {
+     "name": "Abbottstown",
+     "cum_mi": 56.0,
+     "kind": "step",
+     "page": 749,
+     "printed_mi": 26.9
+    },
+    {
+     "name": "E. Berlin",
+     "cum_mi": 59.5,
+     "kind": "step",
+     "page": 749,
+     "printed_mi": 30.4
+    },
+    {
+     "name": "Franklintown",
+     "cum_mi": 70.5,
+     "kind": "thru",
+     "page": 749,
+     "printed_mi": 41.4,
+     "note": "printed '414' (decimal point missing)"
+    },
+    {
+     "name": "Dillsburg",
+     "cum_mi": 72.8,
+     "kind": "step",
+     "page": 749,
+     "printed_mi": 43.7
+    },
+    {
+     "name": "Shepherdstown",
+     "cum_mi": 77.9,
+     "kind": "thru",
+     "page": 749,
+     "printed_mi": 48.8
+    },
+    {
+     "name": "Lemoyne",
+     "cum_mi": 85.4,
+     "kind": "step",
+     "page": 749,
+     "printed_mi": 56.3
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 86.6,
+     "kind": "step",
+     "page": 750,
+     "printed_mi": 57.5
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Odometer reset at Westminster (29.1 via Route 774); cum_mi = printed + 29.1. Stone/dirt segments sum to 35.3 vs summary 36.3 (same discrepancy as reverse Route 483)."
+   }
+  },
+  {
+   "route": 776,
+   "origin": "Baltimore",
+   "destination": "Harrisburg",
+   "total_mi": 80.4,
+   "reverse_route": 482,
+   "surface_text": "Via Cockeysville, Shrewsbury, Loganville, York, Manchester, Yorkhaven and New Cumberland. First 26.6 miles macadam; then 5.2 miles stony dirt pike (to be macadam); 10.7 miles gravel and shale; next 7.4 miles under construction, being macadamized; 6.8 miles macadam; 8.7 miles stone; 10.6 miles gravel and shale; balance (4.4 miles) stone and macadam. Summary: 37.8 miles macadam; 8.7 miles stone road; 21.3 miles shale and gravel; 7.4 miles under construction (to be macadam); 5.2 miles rough stony dirt and gravel.",
+   "surface_segments": [
+    [
+     0.0,
+     26.6,
+     "macadam"
+    ],
+    [
+     26.6,
+     31.8,
+     "stony dirt pike (to be macadam)"
+    ],
+    [
+     31.8,
+     42.5,
+     "gravel and shale"
+    ],
+    [
+     42.5,
+     49.9,
+     "under construction, being macadamized"
+    ],
+    [
+     49.9,
+     56.7,
+     "macadam"
+    ],
+    [
+     56.7,
+     65.4,
+     "stone"
+    ],
+    [
+     65.4,
+     76.0,
+     "gravel and shale"
+    ],
+    [
+     76.0,
+     80.4,
+     "stone and macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Baltimore",
+     "state": "MD",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 750
+    },
+    {
+     "name": "Towson",
+     "cum_mi": 8.5,
+     "kind": "thru",
+     "page": 750
+    },
+    {
+     "name": "Timonium",
+     "cum_mi": 11.3,
+     "kind": "thru",
+     "page": 750
+    },
+    {
+     "name": "Cockeysville",
+     "cum_mi": 14.6,
+     "kind": "thru",
+     "page": 750
+    },
+    {
+     "name": "Hereford",
+     "cum_mi": 22.3,
+     "kind": "thru",
+     "page": 750
+    },
+    {
+     "name": "Parkton",
+     "cum_mi": 26.1,
+     "kind": "thru",
+     "page": 750
+    },
+    {
+     "name": "Maryland Line",
+     "state": "Md.",
+     "cum_mi": 31.4,
+     "kind": "thru",
+     "page": 750
+    },
+    {
+     "name": "Shrewsbury",
+     "state": "Pa.",
+     "cum_mi": 35.4,
+     "kind": "thru",
+     "page": 750
+    },
+    {
+     "name": "Loganville",
+     "cum_mi": 41.9,
+     "kind": "thru",
+     "page": 750
+    },
+    {
+     "name": "Jacobus",
+     "cum_mi": 44.0,
+     "kind": "thru",
+     "page": 750
+    },
+    {
+     "name": "York",
+     "cum_mi": 49.6,
+     "kind": "step",
+     "page": 750
+    },
+    {
+     "name": "Emigsville",
+     "cum_mi": 53.4,
+     "kind": "thru",
+     "page": 751
+    },
+    {
+     "name": "Manchester",
+     "cum_mi": 56.4,
+     "kind": "step",
+     "page": 751
+    },
+    {
+     "name": "Yorkhaven",
+     "cum_mi": 59.9,
+     "kind": "step",
+     "page": 751
+    },
+    {
+     "name": "Newberrytown",
+     "cum_mi": 64.5,
+     "kind": "thru",
+     "page": 751
+    },
+    {
+     "name": "Lewisberry",
+     "cum_mi": 68.5,
+     "kind": "thru",
+     "page": 751
+    },
+    {
+     "name": "New Cumberland",
+     "cum_mi": 77.2,
+     "kind": "step",
+     "page": 751
+    },
+    {
+     "name": "Lemoyne",
+     "cum_mi": 79.3,
+     "kind": "step",
+     "page": 751
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 80.4,
+     "kind": "step",
+     "page": 751
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true
+   }
+  },
+  {
+   "route": 777,
+   "origin": "Baltimore",
+   "destination": "Philadelphia",
+   "total_mi": 104.0,
+   "reverse_route": 186,
+   "surface_text": "Via Bel Air, Conowingo, Calvert, Oxford, Chadds Ford and Media. Macadam, concrete and stone road.",
+   "surface_segments": [
+    [
+     0.0,
+     104.0,
+     "Macadam, concrete and stone road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Baltimore",
+     "state": "MD",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 751
+    },
+    {
+     "name": "Bel Air",
+     "cum_mi": 22.5,
+     "kind": "step",
+     "page": 751,
+     "printed_mi": 0.0,
+     "via_other_route": true,
+     "note": "via Route 778 (22.5 mi), odometer reset to 0.0"
+    },
+    {
+     "name": "Kalmia",
+     "cum_mi": 29.4,
+     "kind": "thru",
+     "page": 751,
+     "printed_mi": 6.9
+    },
+    {
+     "name": "Berkley",
+     "cum_mi": 36.6,
+     "kind": "step",
+     "page": 751,
+     "printed_mi": 14.1
+    },
+    {
+     "name": "Conowingo",
+     "cum_mi": 38.7,
+     "kind": "step",
+     "page": 751,
+     "printed_mi": 16.2
+    },
+    {
+     "name": "Rising Sun",
+     "cum_mi": 47.0,
+     "kind": "step",
+     "page": 752,
+     "printed_mi": 24.5
+    },
+    {
+     "name": "Sylmar",
+     "state": "Md.",
+     "cum_mi": 50.3,
+     "kind": "thru",
+     "page": 752,
+     "printed_mi": 27.8
+    },
+    {
+     "name": "Barnsley",
+     "state": "Pa.",
+     "cum_mi": 55.5,
+     "kind": "thru",
+     "page": 752,
+     "printed_mi": 33.0
+    },
+    {
+     "name": "Oxford",
+     "cum_mi": 56.0,
+     "kind": "step",
+     "page": 752,
+     "printed_mi": 33.5
+    },
+    {
+     "name": "Jennersville",
+     "cum_mi": 62.4,
+     "kind": "thru",
+     "page": 752,
+     "printed_mi": 39.9
+    },
+    {
+     "name": "West Grove",
+     "cum_mi": 64.9,
+     "kind": "step",
+     "page": 752,
+     "printed_mi": 42.4
+    },
+    {
+     "name": "Avondale",
+     "cum_mi": 67.5,
+     "kind": "step",
+     "page": 752,
+     "printed_mi": 45.0
+    },
+    {
+     "name": "Toughkenamor",
+     "cum_mi": 69.1,
+     "kind": "thru",
+     "page": 752,
+     "printed_mi": 46.6
+    },
+    {
+     "name": "Kennett Square",
+     "cum_mi": 71.8,
+     "kind": "step",
+     "page": 752,
+     "printed_mi": 49.3
+    },
+    {
+     "name": "Hamorton",
+     "cum_mi": 75.2,
+     "kind": "thru",
+     "page": 752,
+     "printed_mi": 52.7
+    },
+    {
+     "name": "Chadds Ford",
+     "cum_mi": 78.9,
+     "kind": "step",
+     "page": 752,
+     "printed_mi": 56.4
+    },
+    {
+     "name": "Concordsville",
+     "cum_mi": 82.7,
+     "kind": "step",
+     "page": 752,
+     "printed_mi": 60.2
+    },
+    {
+     "name": "Lima",
+     "cum_mi": 87.6,
+     "kind": "thru",
+     "page": 752,
+     "printed_mi": 65.1
+    },
+    {
+     "name": "Media",
+     "cum_mi": 90.2,
+     "kind": "step",
+     "page": 752,
+     "printed_mi": 67.7
+    },
+    {
+     "name": "Clifton Heights",
+     "cum_mi": 95.6,
+     "kind": "step",
+     "page": 752,
+     "printed_mi": 73.1
+    },
+    {
+     "name": "Lansdowne",
+     "cum_mi": 97.0,
+     "kind": "step",
+     "page": 752,
+     "printed_mi": 74.5
+    },
+    {
+     "name": "Philadelphia",
+     "cum_mi": 104.0,
+     "kind": "step",
+     "page": 753,
+     "printed_mi": 81.5
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Odometer reset at Bel Air (22.5 via Route 778); cum_mi = printed + 22.5; Philadelphia 81.5+22.5 = 104.0."
+   }
+  },
+  {
+   "route": 777,
+   "variant": "a",
+   "origin": "Rising Sun",
+   "destination": "Newark",
+   "total_mi": 17.0,
+   "reverse_route": 183,
+   "surface_text": "",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Rising Sun",
+     "state": "Md.",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 753,
+     "note": "printed 'RISING RUN' (misprint; header reads Rising Sun, Md.)"
+    },
+    {
+     "name": "Calvert",
+     "cum_mi": 4.4,
+     "kind": "step",
+     "page": 753
+    },
+    {
+     "name": "Fair Hill",
+     "state": "Md.",
+     "cum_mi": 10.6,
+     "kind": "step",
+     "page": 753
+    },
+    {
+     "name": "Newark",
+     "state": "DEL.",
+     "cum_mi": 17.0,
+     "kind": "step",
+     "page": 753
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": null,
+    "notes": "Note (a): no surface description printed; reverse is Note (a) Route 183."
+   }
+  },
+  {
+   "route": 778,
+   "origin": "Baltimore",
+   "destination": "Philadelphia",
+   "total_mi": 104.0,
+   "reverse_route": 183,
+   "surface_text": "Via Bel Air, Havre De Grace, Elkton, Newark, Wilmington and Chester. All concrete, macadam and stone roads.",
+   "surface_segments": [
+    [
+     0.0,
+     104.0,
+     "All concrete, macadam and stone roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Baltimore",
+     "state": "MD",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 753
+    },
+    {
+     "name": "Kingsville",
+     "cum_mi": 15.1,
+     "kind": "step",
+     "page": 753
+    },
+    {
+     "name": "Bel Air",
+     "cum_mi": 22.5,
+     "kind": "step",
+     "page": 753
+    },
+    {
+     "name": "Churchville",
+     "cum_mi": 27.9,
+     "kind": "step",
+     "page": 753
+    },
+    {
+     "name": "Aberdeen",
+     "cum_mi": 34.2,
+     "kind": "step",
+     "page": 753
+    },
+    {
+     "name": "Havre de Grace",
+     "cum_mi": 39.4,
+     "kind": "step",
+     "page": 754
+    },
+    {
+     "name": "Perryville",
+     "cum_mi": 40.4,
+     "kind": "step",
+     "page": 754
+    },
+    {
+     "name": "Principio Furnace",
+     "cum_mi": 43.2,
+     "kind": "step",
+     "page": 754
+    },
+    {
+     "name": "Charlestown",
+     "cum_mi": 46.5,
+     "kind": "step",
+     "page": 754
+    },
+    {
+     "name": "North East",
+     "cum_mi": 49.6,
+     "kind": "step",
+     "page": 754
+    },
+    {
+     "name": "Elkton",
+     "state": "Md.",
+     "cum_mi": 55.6,
+     "kind": "step",
+     "page": 754
+    },
+    {
+     "name": "Newark",
+     "state": "Del.",
+     "cum_mi": 62.3,
+     "kind": "step",
+     "page": 754
+    },
+    {
+     "name": "Wilmington",
+     "state": "Del.",
+     "cum_mi": 76.0,
+     "kind": "step",
+     "page": 755
+    },
+    {
+     "name": "Claymont",
+     "cum_mi": 82.6,
+     "kind": "thru",
+     "page": 756
+    },
+    {
+     "name": "Marcus Hook",
+     "state": "Pa.",
+     "cum_mi": 84.8,
+     "kind": "step",
+     "page": 756
+    },
+    {
+     "name": "Chester",
+     "cum_mi": 88.6,
+     "kind": "step",
+     "page": 756
+    },
+    {
+     "name": "Eddystone",
+     "cum_mi": 90.2,
+     "kind": "step",
+     "page": 757
+    },
+    {
+     "name": "Norwood",
+     "cum_mi": 93.5,
+     "kind": "thru",
+     "page": 757
+    },
+    {
+     "name": "Darby",
+     "cum_mi": 96.0,
+     "kind": "step",
+     "page": 757
+    },
+    {
+     "name": "Philadelphia",
+     "cum_mi": 104.0,
+     "kind": "step",
+     "page": 757
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Unnamed 'small village' 8.3 and 12.0 omitted; Marshalltown Sta. and Elsmere Sta. omitted (stations)."
+   }
+  },
+  {
+   "route": 779,
+   "origin": "Conowingo",
+   "destination": "Lancaster",
+   "total_mi": 31.0,
+   "reverse_route": 256,
+   "surface_text": "Via Quarryville and New Providence. Graded dirt road to Unicorn; tar macadam to Quarryville; balance stone.",
+   "surface_segments": [
+    [
+     0.0,
+     11.9,
+     "Graded dirt road"
+    ],
+    [
+     11.9,
+     16.3,
+     "tar macadam"
+    ],
+    [
+     16.3,
+     31.0,
+     "stone"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Conowingo",
+     "state": "MD.",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 758
+    },
+    {
+     "name": "Pleasant Grove",
+     "state": "Pa.",
+     "cum_mi": 3.6,
+     "kind": "step",
+     "page": 758
+    },
+    {
+     "name": "Wakefield",
+     "cum_mi": 6.6,
+     "kind": "step",
+     "page": 758
+    },
+    {
+     "name": "Goshen",
+     "cum_mi": 8.0,
+     "kind": "step",
+     "page": 758
+    },
+    {
+     "name": "Fulton House",
+     "cum_mi": 9.5,
+     "kind": "step",
+     "page": 758
+    },
+    {
+     "name": "Unicorn",
+     "cum_mi": 11.9,
+     "kind": "thru",
+     "page": 758
+    },
+    {
+     "name": "Mechanic Grove",
+     "cum_mi": 12.7,
+     "kind": "step",
+     "page": 758
+    },
+    {
+     "name": "Quarryville",
+     "cum_mi": 16.3,
+     "kind": "step",
+     "page": 758
+    },
+    {
+     "name": "New Providence",
+     "cum_mi": 19.5,
+     "kind": "step",
+     "page": 758
+    },
+    {
+     "name": "Hessdale",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 758,
+     "note": "'Thru Hessdale.' with no mileage printed; between 19.7-20.7 and 21.6"
+    },
+    {
+     "name": "Refton",
+     "cum_mi": 22.6,
+     "kind": "step",
+     "page": 758
+    },
+    {
+     "name": "Lancaster",
+     "cum_mi": 31.0,
+     "kind": "step",
+     "page": 758
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Hessdale has no printed mileage (cum_mi null); increasing check run on non-null values."
+   }
+  },
+  {
+   "route": 783,
+   "origin": "Wilmington",
+   "destination": "Reading",
+   "total_mi": 56.3,
+   "reverse_route": 273,
+   "surface_text": "Via West Chester, Whitford and E. Downingtown. Alternating stretches of gravel, macadam and stone pike. Summary: 29.7 miles gravel; 19.6 miles macadam; 7 miles stone.",
+   "surface_segments": [
+    [
+     0.0,
+     56.3,
+     "Alternating stretches of gravel, macadam and stone pike"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Wilmington",
+     "state": "DEL.",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 758
+    },
+    {
+     "name": "Brandywine Summit",
+     "state": "Pa.",
+     "cum_mi": 9.2,
+     "kind": "thru",
+     "page": 758
+    },
+    {
+     "name": "West Chester",
+     "cum_mi": 16.2,
+     "kind": "step",
+     "page": 759
+    },
+    {
+     "name": "Whitford",
+     "cum_mi": 21.4,
+     "kind": "step",
+     "page": 759
+    },
+    {
+     "name": "E. Downingtown",
+     "cum_mi": 24.8,
+     "kind": "step",
+     "page": 759
+    },
+    {
+     "name": "Guthriesville",
+     "cum_mi": 28.7,
+     "kind": "thru",
+     "page": 759
+    },
+    {
+     "name": "Brandywine Manor",
+     "cum_mi": 32.0,
+     "kind": "step",
+     "page": 759
+    },
+    {
+     "name": "Barneston",
+     "cum_mi": 34.9,
+     "kind": "thru",
+     "page": 759
+    },
+    {
+     "name": "Loag's Corners",
+     "cum_mi": 36.6,
+     "kind": "step",
+     "page": 759
+    },
+    {
+     "name": "Reading",
+     "cum_mi": 56.3,
+     "kind": "step",
+     "page": 759
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Joanna Sta. (42.7) omitted as a station."
+   }
+  },
+  {
+   "route": 784,
+   "origin": "Chester",
+   "destination": "Allentown",
+   "total_mi": 68.7,
+   "reverse_route": 291,
+   "surface_text": "Via Media, Newton Square, Paoli, Valley Forge, Jeffersonville, Collegeville, Schwenkville, Red Hill, Pennsburg, E. Greenville and Emaus. First 12.6 miles macadam; then 4.2 miles gravel; 4.3 miles macadam; 1.5 miles stone; 11 miles macadam; 1 mile stone; 10.7 miles macadam; 9.5 miles stone; balance (13.9 miles) macadam. Summary: All macadam and stone road, except 4 miles of gravel.",
+   "surface_segments": [
+    [
+     0.0,
+     12.6,
+     "macadam"
+    ],
+    [
+     12.6,
+     16.8,
+     "gravel"
+    ],
+    [
+     16.8,
+     21.1,
+     "macadam"
+    ],
+    [
+     21.1,
+     22.6,
+     "stone"
+    ],
+    [
+     22.6,
+     33.6,
+     "macadam"
+    ],
+    [
+     33.6,
+     34.6,
+     "stone"
+    ],
+    [
+     34.6,
+     45.3,
+     "macadam"
+    ],
+    [
+     45.3,
+     54.8,
+     "stone"
+    ],
+    [
+     54.8,
+     68.7,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Chester",
+     "state": "PA",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 759
+    },
+    {
+     "name": "Media",
+     "cum_mi": 4.9,
+     "kind": "step",
+     "page": 759
+    },
+    {
+     "name": "Newtown Square",
+     "cum_mi": 11.0,
+     "kind": "step",
+     "page": 760
+    },
+    {
+     "name": "Leopard",
+     "cum_mi": 14.9,
+     "kind": "step",
+     "page": 760
+    },
+    {
+     "name": "Paoli",
+     "cum_mi": 16.8,
+     "kind": "step",
+     "page": 760
+    },
+    {
+     "name": "New Centerville",
+     "cum_mi": 20.0,
+     "kind": "step",
+     "page": 760
+    },
+    {
+     "name": "Valley Forge",
+     "cum_mi": 22.6,
+     "kind": "step",
+     "page": 760
+    },
+    {
+     "name": "Port Kennedy",
+     "cum_mi": 24.9,
+     "kind": "step",
+     "page": 760
+    },
+    {
+     "name": "Jeffersonville",
+     "cum_mi": 28.4,
+     "kind": "step",
+     "page": 760
+    },
+    {
+     "name": "Eagleville",
+     "cum_mi": 30.8,
+     "kind": "thru",
+     "page": 760
+    },
+    {
+     "name": "Collegeville",
+     "cum_mi": 33.6,
+     "kind": "step",
+     "page": 760
+    },
+    {
+     "name": "Iron Bridge",
+     "cum_mi": 35.2,
+     "kind": "thru",
+     "page": 760
+    },
+    {
+     "name": "Graterford",
+     "cum_mi": 36.4,
+     "kind": "step",
+     "page": 760
+    },
+    {
+     "name": "Schwenkville",
+     "cum_mi": 38.9,
+     "kind": "step",
+     "page": 760
+    },
+    {
+     "name": "Zieglerville",
+     "cum_mi": 40.5,
+     "kind": "step",
+     "page": 760
+    },
+    {
+     "name": "Perkiomenville",
+     "cum_mi": 44.1,
+     "kind": "thru",
+     "page": 760
+    },
+    {
+     "name": "Green Lane",
+     "cum_mi": 45.3,
+     "kind": "step",
+     "page": 760
+    },
+    {
+     "name": "Red Hill",
+     "cum_mi": 48.2,
+     "kind": "step",
+     "page": 761
+    },
+    {
+     "name": "Pennsburg",
+     "cum_mi": 49.9,
+     "kind": "step",
+     "page": 761
+    },
+    {
+     "name": "E. Greenville",
+     "cum_mi": 50.5,
+     "kind": "step",
+     "page": 761
+    },
+    {
+     "name": "Palm",
+     "cum_mi": 52.7,
+     "kind": "thru",
+     "page": 761
+    },
+    {
+     "name": "Chapel",
+     "cum_mi": 53.5,
+     "kind": "thru",
+     "page": 761
+    },
+    {
+     "name": "Hereford",
+     "cum_mi": 54.8,
+     "kind": "step",
+     "page": 761
+    },
+    {
+     "name": "Zionsville",
+     "cum_mi": 58.1,
+     "kind": "step",
+     "page": 761
+    },
+    {
+     "name": "Shimerville",
+     "cum_mi": 58.9,
+     "kind": "step",
+     "page": 761
+    },
+    {
+     "name": "Vera Cruz",
+     "cum_mi": 60.7,
+     "kind": "step",
+     "page": 761
+    },
+    {
+     "name": "Emaus",
+     "cum_mi": 63.2,
+     "kind": "step",
+     "page": 761
+    },
+    {
+     "name": "Allentown",
+     "cum_mi": 68.7,
+     "kind": "step",
+     "page": 761
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Header text says 'Newton Square'; step entry prints 'Newtown Square'."
+   }
+  },
+  {
+   "route": 786,
+   "origin": "Wilmington",
+   "destination": "Trenton",
+   "total_mi": 64.9,
+   "reverse_route": 146,
+   "surface_text": "Via Penns Grove Ferry, Haddon Heights, Haddonfield, Moorestown, Mt. Holly and Bordentown. First 1.5 miles pavement, then 3.7 miles gravel, 6.8 miles macadam, 5.0 miles gravel, 13.5 miles macadam, 5.4 miles gravel to Moorestown. From Moorestown to Mt. Holly, road under construction, then 3.8 miles macadam, 2.6 miles gravel, 13.7 miles macadam, balance asphalt. Summary: 39.9 miles macadam; 16.6 miles gravel; 8.6 miles under construction (to be macadam).",
+   "surface_segments": [
+    [
+     0.0,
+     1.5,
+     "pavement"
+    ],
+    [
+     1.5,
+     5.2,
+     "gravel"
+    ],
+    [
+     5.2,
+     12.0,
+     "macadam"
+    ],
+    [
+     12.0,
+     17.0,
+     "gravel"
+    ],
+    [
+     17.0,
+     30.5,
+     "macadam"
+    ],
+    [
+     30.5,
+     36.5,
+     "gravel"
+    ],
+    [
+     36.5,
+     45.1,
+     "road under construction"
+    ],
+    [
+     45.1,
+     48.9,
+     "macadam"
+    ],
+    [
+     48.9,
+     51.5,
+     "gravel"
+    ],
+    [
+     51.5,
+     64.9,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Wilmington",
+     "state": "DEL.",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 761
+    },
+    {
+     "name": "Penns Grove",
+     "state": "N. J.",
+     "cum_mi": 1.7,
+     "kind": "step",
+     "page": 762
+    },
+    {
+     "name": "Pedricktown",
+     "cum_mi": 5.9,
+     "kind": "step",
+     "page": 762
+    },
+    {
+     "name": "Bridgeport",
+     "cum_mi": 11.2,
+     "kind": "thru",
+     "page": 762
+    },
+    {
+     "name": "Repaupo",
+     "cum_mi": 13.6,
+     "kind": "thru",
+     "page": 762
+    },
+    {
+     "name": "Gibbstown",
+     "cum_mi": 15.3,
+     "kind": "thru",
+     "page": 762
+    },
+    {
+     "name": "Paulsboro",
+     "cum_mi": 18.2,
+     "kind": "thru",
+     "page": 762
+    },
+    {
+     "name": "Thorofare",
+     "cum_mi": 20.7,
+     "kind": "thru",
+     "page": 762
+    },
+    {
+     "name": "Westville",
+     "cum_mi": 25.0,
+     "kind": "step",
+     "page": 762
+    },
+    {
+     "name": "Mt. Ephraim",
+     "cum_mi": 27.2,
+     "kind": "thru",
+     "page": 762
+    },
+    {
+     "name": "Haddon Heights",
+     "cum_mi": 28.6,
+     "kind": "thru",
+     "page": 762
+    },
+    {
+     "name": "Haddonfield",
+     "cum_mi": 30.2,
+     "kind": "step",
+     "page": 762
+    },
+    {
+     "name": "Ellisburg",
+     "cum_mi": 31.9,
+     "kind": "thru",
+     "page": 762
+    },
+    {
+     "name": "Moorestown",
+     "cum_mi": 36.5,
+     "kind": "step",
+     "page": 762
+    },
+    {
+     "name": "Mt. Holly",
+     "cum_mi": 45.1,
+     "kind": "step",
+     "page": 762
+    },
+    {
+     "name": "Trenton",
+     "cum_mi": 64.9,
+     "kind": "step",
+     "page": 762,
+     "via_other_route": true,
+     "note": "follow Route 118 (mileage 59.6 to 79.4) balance of the way"
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile_total": true,
+    "notes": "Surface lengths are internally inconsistent: first six stretches sum to 35.9 but Moorestown is at 36.5 (gravel stretch extended to 36.5); after Mt. Holly 3.8+2.6+13.7 = 20.1 > 19.8 remaining, so the last macadam stretch is truncated at 64.9 and the 'balance asphalt' cannot be placed. Summary (39.9 macadam, 16.6 gravel) also disagrees with the itemised figures (37.8, 16.7). Running header on p762 reads 'Route 788' though page starts with Route 786."
+   }
+  },
+  {
+   "route": 788,
+   "origin": "Wilmington",
+   "destination": "Atlantic City",
+   "total_mi": 71.7,
+   "reverse_route": 120,
+   "surface_text": "Via Woodstown, Malaga and Mays Landing. All good gravel to within 5 miles of Atlantic City, which is over the Atlantic City Blvd.",
+   "surface_segments": [
+    [
+     0.0,
+     66.7,
+     "All good gravel"
+    ],
+    [
+     66.7,
+     71.7,
+     "Atlantic City Blvd."
+    ]
+   ],
+   "places": [
+    {
+     "name": "Wilmington",
+     "state": "DEL.",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 762
+    },
+    {
+     "name": "Penns Grove",
+     "state": "N. J.",
+     "cum_mi": 1.9,
+     "kind": "step",
+     "page": 762
+    },
+    {
+     "name": "Pedricktown",
+     "cum_mi": 6.2,
+     "kind": "step",
+     "page": 762
+    },
+    {
+     "name": "Woodstown",
+     "cum_mi": 15.1,
+     "kind": "step",
+     "page": 762
+    }
+   ],
+   "checks": {
+    "cum_mi_strictly_increasing": true,
+    "last_equals_total": false,
+    "segments_tile_total": true,
+    "notes": "Route continues past p762 (last page of shard); Friendship Sta. and Oldman Sta. omitted."
+   }
+  }
+ ]
+}

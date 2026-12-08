@@ -1,0 +1,617 @@
+{
+ "tile_id": "aaa1924_r2c0",
+ "map_id": "aaa1924",
+ "model": "claude-opus-5-5",
+ "prompt": "prompts/maps/map_tile_roads_v2.md",
+ "reading": "Read the legend crop and the 4 overlapping 1.6x quadrants, then 1.6x enlarged sub-crops of every quadrant's four corners (z_*.jpg in work/maps/shard_inputs/36/). Classified thick solid as improved_primary, medium solid as improved_secondary, black-with-white-dash (both primary and secondary authorized) as authorized_unimproved, double thin line as minor_fair_weather. No mileage figures are printed on this map; all miles null. Edges through unnamed junctions are noted.",
+ "places": [
+  "Drab",
+  "James Creek",
+  "Colfax",
+  "Calvin",
+  "Cassville",
+  "Silver Creek",
+  "Shy Beaver",
+  "Saxton",
+  "Saltillo",
+  "Three Springs",
+  "Mt. Union",
+  "Shirleysburg",
+  "Orbisonia",
+  "Shade Gap",
+  "Newton Hamilton",
+  "Peru Mills",
+  "Honey Grove",
+  "E. Waterford",
+  "Andersonburg",
+  "Blain",
+  "Waterloo",
+  "Blairs Mills",
+  "Shade Valley",
+  "Concord",
+  "Doylesburg",
+  "Dry Run",
+  "Spring Run",
+  "Willow Hill",
+  "Hopewell",
+  "Waterfall",
+  "Gracey",
+  "Mentzer",
+  "Burnt Cabins",
+  "Hustontown",
+  "Ft. Littleton",
+  "Knobsville",
+  "Rays Hill",
+  "Breezewood",
+  "Crystal Spring",
+  "Saluvia",
+  "Harrisonville",
+  "Andover",
+  "McConnellsburg",
+  "Metal",
+  "Richmond Furnace",
+  "Fannettsburg",
+  "Strasburg",
+  "Pleasant Hall",
+  "Roxbury",
+  "Orrstown",
+  "Newburg",
+  "Shippensburg",
+  "Green Village",
+  "Scotland",
+  "Stonehenge",
+  "Chambersburg"
+ ],
+ "edges": [
+  {
+   "a": "Drab",
+   "b": "Silver Creek",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "James Creek",
+   "b": "Shy Beaver",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "46",
+   "confidence": "high",
+   "note": "solid improved through James Creek, authorized (dashed) from the 46 label south to Shy Beaver"
+  },
+  {
+   "a": "Shy Beaver",
+   "b": "Saxton",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "46",
+   "confidence": "high",
+   "note": "dashed authorized line; short solid piece at the bend just north of Saxton"
+  },
+  {
+   "a": "Shy Beaver",
+   "b": "Saxton",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "separate double-line minor road parallel to 46, joins it just north of Saxton"
+  },
+  {
+   "a": "Saxton",
+   "b": "Hopewell",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "46",
+   "confidence": "high"
+  },
+  {
+   "a": "Colfax",
+   "b": "Calvin",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "192",
+   "confidence": "high"
+  },
+  {
+   "a": "Calvin",
+   "b": "Cassville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "192",
+   "confidence": "high"
+  },
+  {
+   "a": "Cassville",
+   "b": "Saltillo",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "192",
+   "confidence": "high"
+  },
+  {
+   "a": "Saltillo",
+   "b": "Three Springs",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "192",
+   "confidence": "high"
+  },
+  {
+   "a": "Three Springs",
+   "b": "Waterfall",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "192",
+   "confidence": "high"
+  },
+  {
+   "a": "Waterfall",
+   "b": "Gracey",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "192",
+   "confidence": "high"
+  },
+  {
+   "a": "Gracey",
+   "b": "Hustontown",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "192",
+   "confidence": "high"
+  },
+  {
+   "a": "Hustontown",
+   "b": "Knobsville",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "192",
+   "confidence": "low",
+   "note": "short solid stretch east of Hustontown then dashed curve joining the Ft. Littleton-Knobsville road at an unnamed junction"
+  },
+  {
+   "a": "Hustontown",
+   "b": "Harrisonville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "323",
+   "confidence": "low",
+   "note": "323 dashed south from Hustontown ends in a hook and resumes slightly west; continuity not certain"
+  },
+  {
+   "a": "Hustontown",
+   "b": "Saluvia",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line SW from Hustontown meets route 39 just west of Saluvia"
+  },
+  {
+   "a": "Harrisonville",
+   "b": "Andover",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "323",
+   "confidence": "high"
+  },
+  {
+   "a": "Breezewood",
+   "b": "Rays Hill",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "39",
+   "confidence": "high"
+  },
+  {
+   "a": "Rays Hill",
+   "b": "Saluvia",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "39",
+   "confidence": "high"
+  },
+  {
+   "a": "Saluvia",
+   "b": "Harrisonville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "39",
+   "confidence": "high"
+  },
+  {
+   "a": "Harrisonville",
+   "b": "McConnellsburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "39",
+   "confidence": "high"
+  },
+  {
+   "a": "Breezewood",
+   "b": "Crystal Spring",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "short road south of Breezewood; which circle is Crystal Spring is ambiguous"
+  },
+  {
+   "a": "Mt. Union",
+   "b": "Newton Hamilton",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Union",
+   "b": "Shirleysburg",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "121",
+   "confidence": "high",
+   "note": "solid improved primary from Mt. Union to the 121 label, authorized (checkered) to Shirleysburg"
+  },
+  {
+   "a": "Shirleysburg",
+   "b": "Orbisonia",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "121",
+   "confidence": "high"
+  },
+  {
+   "a": "Orbisonia",
+   "b": "Shade Gap",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "121 south to unnamed junction with 193, then checkered to Shade Gap"
+  },
+  {
+   "a": "Orbisonia",
+   "b": "Spring Run",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "121",
+   "confidence": "high",
+   "note": "through unnamed junction north of Shade Gap"
+  },
+  {
+   "a": "Shade Valley",
+   "b": "Shade Gap",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "193",
+   "confidence": "high",
+   "note": "193 solid (improved) to junction north of Shade Gap, short authorized stretch into Shade Gap"
+  },
+  {
+   "a": "Shade Gap",
+   "b": "Mentzer",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "193",
+   "confidence": "high"
+  },
+  {
+   "a": "Mentzer",
+   "b": "Burnt Cabins",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "193",
+   "confidence": "high",
+   "note": "route number printed as '.93', probably 193"
+  },
+  {
+   "a": "Burnt Cabins",
+   "b": "Ft. Littleton",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ft. Littleton",
+   "b": "Knobsville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Knobsville",
+   "b": "McConnellsburg",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "192",
+   "confidence": "high",
+   "note": "dashed authorized from Knobsville, solid near McConnellsburg"
+  },
+  {
+   "a": "Burnt Cabins",
+   "b": "Fannettsburg",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double-line minor road east from Burnt Cabins meets route 45 just south of Fannettsburg"
+  },
+  {
+   "a": "Metal",
+   "b": "Richmond Furnace",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "45",
+   "confidence": "high"
+  },
+  {
+   "a": "Fannettsburg",
+   "b": "Metal",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "45",
+   "confidence": "high"
+  },
+  {
+   "a": "Willow Hill",
+   "b": "Fannettsburg",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "45",
+   "confidence": "low",
+   "note": "short stretch near the 45 label may be dashed"
+  },
+  {
+   "a": "Spring Run",
+   "b": "Willow Hill",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "45",
+   "confidence": "high"
+  },
+  {
+   "a": "Dry Run",
+   "b": "Spring Run",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "45",
+   "confidence": "high"
+  },
+  {
+   "a": "Doylesburg",
+   "b": "Dry Run",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "45",
+   "confidence": "high"
+  },
+  {
+   "a": "Concord",
+   "b": "Doylesburg",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "45",
+   "confidence": "high"
+  },
+  {
+   "a": "Blairs Mills",
+   "b": "Concord",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Blairs Mills",
+   "b": "Waterloo",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Waterloo",
+   "b": "E. Waterford",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "45",
+   "confidence": "high"
+  },
+  {
+   "a": "E. Waterford",
+   "b": "Honey Grove",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shade Valley",
+   "b": "Blairs Mills",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Peru Mills",
+   "b": "Blairs Mills",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "193",
+   "confidence": "high",
+   "note": "dashed authorized from Peru Mills to the 193 label, solid improved into Blairs Mills"
+  },
+  {
+   "a": "Concord",
+   "b": "Blain",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "22",
+   "confidence": "high"
+  },
+  {
+   "a": "Blain",
+   "b": "Andersonburg",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Spring Run",
+   "b": "Roxbury",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "264",
+   "confidence": "high"
+  },
+  {
+   "a": "Fannettsburg",
+   "b": "Strasburg",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Strasburg",
+   "b": "Pleasant Hall",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Strasburg",
+   "b": "Roxbury",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "340",
+   "confidence": "high"
+  },
+  {
+   "a": "Pleasant Hall",
+   "b": "Orrstown",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Roxbury",
+   "b": "Orrstown",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "264",
+   "confidence": "high"
+  },
+  {
+   "a": "Roxbury",
+   "b": "Newburg",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Newburg",
+   "b": "Shippensburg",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "264",
+   "confidence": "high",
+   "note": "dashed authorized from Newburg, solid improved south of the 264 label"
+  },
+  {
+   "a": "Orrstown",
+   "b": "Shippensburg",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pleasant Hall",
+   "b": "Chambersburg",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "340",
+   "confidence": "low",
+   "note": "340 joins 264 at an unnamed junction before Chambersburg"
+  },
+  {
+   "a": "Orrstown",
+   "b": "Chambersburg",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "264",
+   "confidence": "low",
+   "note": "264 joins 340 at an unnamed junction before Chambersburg"
+  },
+  {
+   "a": "Shippensburg",
+   "b": "Green Village",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "35",
+   "confidence": "high"
+  },
+  {
+   "a": "Green Village",
+   "b": "Chambersburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "35",
+   "confidence": "high"
+  },
+  {
+   "a": "Green Village",
+   "b": "Scotland",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Chambersburg",
+   "b": "Scotland",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line NE from Chambersburg joins the Green Village-Scotland road just north of Scotland"
+  },
+  {
+   "a": "Scotland",
+   "b": "Shippensburg",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Newburg",
+   "b": "Newville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Newville name partly cut at tile edge ('Newv...')"
+  },
+  {
+   "a": "Shippensburg",
+   "b": "Stoughstown",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "name partly cut ('Stoughs...')"
+  }
+ ]
+}

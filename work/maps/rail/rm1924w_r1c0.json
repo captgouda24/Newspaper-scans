@@ -1,0 +1,814 @@
+{
+ "tile_id": "rm1924w_r1c0",
+ "map_id": "rm1924_pa_west",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Andrico",
+  "Arona",
+  "Aultman",
+  "Avonmore",
+  "Bells",
+  "Black Lick",
+  "Blairsville",
+  "Blairsville Int.",
+  "Bolivar",
+  "Bradenville",
+  "Brinkerton",
+  "Bruce",
+  "Calumet",
+  "Carney Mine",
+  "Clarksburg",
+  "Coral",
+  "Crabtree",
+  "Cribbs",
+  "Darlington",
+  "Delmont",
+  "Derry",
+  "Donohoe",
+  "Edna Jc.",
+  "Edna Mine No. 1",
+  "Eisaman",
+  "Elrico",
+  "Forbes Road",
+  "Fort Palmer",
+  "George",
+  "Graceton",
+  "Grapeville",
+  "Gray",
+  "Greensburg",
+  "Greenwald",
+  "Hannahs Run",
+  "Hannastown",
+  "Hecla",
+  "Herminie",
+  "Heshbon",
+  "Hillside",
+  "Homer City",
+  "Homer City Sta.",
+  "Hostetter",
+  "Huff",
+  "Idlewild",
+  "Iselin",
+  "Jeannette",
+  "Josephine",
+  "Kent",
+  "Kingston",
+  "Latrobe",
+  "Ligonier",
+  "Livermore",
+  "Lockport Sta.",
+  "Long Bridge",
+  "Madison",
+  "Mammoth",
+  "Manordale",
+  "McCance",
+  "Millbank",
+  "Millwood",
+  "Murrysville",
+  "N. Ligonier",
+  "New Alexandria",
+  "New Stanton",
+  "Newlinsburg",
+  "Palmers",
+  "Penn",
+  "Pennine",
+  "Pleasant Unity",
+  "Radebaugh",
+  "Raggaley",
+  "Ray",
+  "Remoh",
+  "Salina",
+  "Saltsburg",
+  "Saunders",
+  "Slickville",
+  "Smith",
+  "Social Hall",
+  "St. Vincent",
+  "Trauger",
+  "Trees Mills",
+  "Tunnelton",
+  "W. Apollo",
+  "Waterman",
+  "Westmoreland Cy.",
+  "White (Mooween P.O.)",
+  "White Valley",
+  "Whitney",
+  "Wilpen",
+  "Wilson",
+  "Winthrop",
+  "Youngstown",
+  "Youngwood"
+ ],
+ "edges": [
+  {
+   "a": "W. Apollo",
+   "b": "Salina",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "line follows Kiskiminetas R.; intermediate stations unclear"
+  },
+  {
+   "a": "Salina",
+   "b": "Avonmore",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Avonmore",
+   "b": "Saltsburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Saltsburg",
+   "b": "White (Mooween P.O.)",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "White (Mooween P.O.)",
+   "b": "Tunnelton",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Tunnelton",
+   "b": "Livermore",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Livermore",
+   "b": "Social Hall",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Social Hall",
+   "b": "Blairsville Int.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "Cokeville adjacent"
+  },
+  {
+   "a": "Saltsburg",
+   "b": "Elrico",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "via Fairbanks area"
+  },
+  {
+   "a": "Elrico",
+   "b": "Slickville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Slickville",
+   "b": "Trees Mills",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Trees Mills",
+   "b": "Delmont",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Delmont",
+   "b": "White Valley",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "White Valley",
+   "b": "Manordale",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Manordale",
+   "b": "Newlinsburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Newlinsburg",
+   "b": "Murrysville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Murrysville",
+   "b": "Saunders",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Westmoreland Cy.",
+   "b": "Penn",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Penn",
+   "b": "Jeannette",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Jeannette",
+   "b": "Grapeville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Grapeville",
+   "b": "Radebaugh",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Radebaugh",
+   "b": "Greensburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Greensburg",
+   "b": "George",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "George",
+   "b": "Donohoe",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Donohoe",
+   "b": "Carney Mine",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Carney Mine",
+   "b": "St. Vincent",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "Beatty label nearby"
+  },
+  {
+   "a": "St. Vincent",
+   "b": "Latrobe",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Latrobe",
+   "b": "Derry",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Derry",
+   "b": "Millwood",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Millwood",
+   "b": "Hillside",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Hillside",
+   "b": "Gray",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Gray",
+   "b": "Blairsville Int.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Blairsville Int.",
+   "b": "Bolivar",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "along Conemaugh R."
+  },
+  {
+   "a": "Bolivar",
+   "b": "Lockport Sta.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Lockport Sta.",
+   "b": "Bruce",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Donohoe",
+   "b": "Winthrop",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Winthrop",
+   "b": "Crabtree",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Crabtree",
+   "b": "Hannastown",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Hannastown",
+   "b": "Forbes Road",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Crabtree",
+   "b": "Greenwald",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Greenwald",
+   "b": "New Alexandria",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "New Alexandria",
+   "b": "Andrico",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Radebaugh",
+   "b": "Pennine",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "via junction north of Huff"
+  },
+  {
+   "a": "Pennine",
+   "b": "Eisaman",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Eisaman",
+   "b": "Edna Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Edna Jc.",
+   "b": "Edna Mine No. 1",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Edna Jc.",
+   "b": "Arona",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Arona",
+   "b": "Madison",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Madison",
+   "b": "Herminie",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Greensburg",
+   "b": "Huff",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Huff",
+   "b": "Youngwood",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Youngwood",
+   "b": "New Stanton",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Youngwood",
+   "b": "Brinkerton",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "via Weavers Old Stand"
+  },
+  {
+   "a": "Brinkerton",
+   "b": "Wilson",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Wilson",
+   "b": "Calumet",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Calumet",
+   "b": "Mammoth",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Latrobe",
+   "b": "Palmers",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Palmers",
+   "b": "Whitney",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Palmers",
+   "b": "Hostetter",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Latrobe",
+   "b": "Kingston",
+   "mode": "steam",
+   "rr_number": "90",
+   "confidence": "low"
+  },
+  {
+   "a": "Kingston",
+   "b": "Long Bridge",
+   "mode": "steam",
+   "rr_number": "90",
+   "confidence": "high"
+  },
+  {
+   "a": "Long Bridge",
+   "b": "Darlington",
+   "mode": "steam",
+   "rr_number": "90",
+   "confidence": "high"
+  },
+  {
+   "a": "Darlington",
+   "b": "McCance",
+   "mode": "steam",
+   "rr_number": "90",
+   "confidence": "low"
+  },
+  {
+   "a": "McCance",
+   "b": "Idlewild",
+   "mode": "steam",
+   "rr_number": "90",
+   "confidence": "low"
+  },
+  {
+   "a": "Idlewild",
+   "b": "Millbank",
+   "mode": "steam",
+   "rr_number": "90",
+   "confidence": "high"
+  },
+  {
+   "a": "Millbank",
+   "b": "Bells",
+   "mode": "steam",
+   "rr_number": "90",
+   "confidence": "low"
+  },
+  {
+   "a": "Bells",
+   "b": "Ligonier",
+   "mode": "steam",
+   "rr_number": "90",
+   "confidence": "low"
+  },
+  {
+   "a": "Ligonier",
+   "b": "N. Ligonier",
+   "mode": "steam",
+   "rr_number": "90",
+   "confidence": "high"
+  },
+  {
+   "a": "N. Ligonier",
+   "b": "Hannahs Run",
+   "mode": "steam",
+   "rr_number": "90",
+   "confidence": "high"
+  },
+  {
+   "a": "Hannahs Run",
+   "b": "Wilpen",
+   "mode": "steam",
+   "rr_number": "90",
+   "confidence": "high"
+  },
+  {
+   "a": "Wilpen",
+   "b": "Fort Palmer",
+   "mode": "steam",
+   "rr_number": "90",
+   "confidence": "high"
+  },
+  {
+   "a": "Blairsville",
+   "b": "Smith",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Smith",
+   "b": "Black Lick",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Black Lick",
+   "b": "Josephine",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Josephine",
+   "b": "Heshbon",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Clarksburg",
+   "b": "Cribbs",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "low"
+  },
+  {
+   "a": "Cribbs",
+   "b": "Iselin",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "low"
+  },
+  {
+   "a": "Ray",
+   "b": "Kent",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "low"
+  },
+  {
+   "a": "Kent",
+   "b": "Aultman",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "low"
+  },
+  {
+   "a": "Coral",
+   "b": "Remoh",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "low"
+  },
+  {
+   "a": "Waterman",
+   "b": "Homer City Sta.",
+   "mode": "steam",
+   "rr_number": "21",
+   "confidence": "low"
+  },
+  {
+   "a": "Penn",
+   "b": "Jeannette",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Jeannette",
+   "b": "Greensburg",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line passes Grapeville/Radebaugh without clear stops"
+  },
+  {
+   "a": "Greensburg",
+   "b": "Youngwood",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "two red routes via Huff / E. Greensburg"
+  },
+  {
+   "a": "Youngwood",
+   "b": "New Stanton",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Youngwood",
+   "b": "Hecla",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "via Weavers Old Stand"
+  },
+  {
+   "a": "Hecla",
+   "b": "Wilson",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Wilson",
+   "b": "Trauger",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Trauger",
+   "b": "Pleasant Unity",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Pleasant Unity",
+   "b": "Raggaley",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Raggaley",
+   "b": "Youngstown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Youngstown",
+   "b": "Latrobe",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Latrobe",
+   "b": "Bradenville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bradenville",
+   "b": "Derry",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Blairsville",
+   "b": "Smith",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Smith",
+   "b": "Black Lick",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Black Lick",
+   "b": "Josephine",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Josephine",
+   "b": "Coral",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Coral",
+   "b": "Graceton",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Graceton",
+   "b": "Homer City",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  }
+ ]
+}

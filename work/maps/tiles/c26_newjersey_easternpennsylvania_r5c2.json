@@ -1,0 +1,472 @@
+{
+ "tile_id": "c26_newjersey_easternpennsylvania_r5c2",
+ "map_id": "clason1926_newjersey_easternpennsylvania",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Camden",
+  "Collingswood",
+  "Westmont",
+  "Gloucester City",
+  "Westville",
+  "Merchantville",
+  "Haddonfield",
+  "Audubon",
+  "Haddon Hgts",
+  "Barrington",
+  "Ashland",
+  "Kirkwood",
+  "Gibbsboro",
+  "Magnolia",
+  "Woodbury Hts",
+  "Chews",
+  "Stratford",
+  "Laurel Spgs",
+  "Lindenwold",
+  "W. Berlin",
+  "Berlin",
+  "Clementon",
+  "Almonesson",
+  "Wenonah",
+  "Blackwood",
+  "Sewell",
+  "Grenloch",
+  "Turnersville",
+  "Marlton",
+  "Medford",
+  "Vincentown",
+  "Indian Mills",
+  "Louden",
+  "Atco",
+  "Chesilhurst",
+  "Waterford Works",
+  "Ancora",
+  "Blue Anchor",
+  "Elm",
+  "Winslow",
+  "Rosedale",
+  "Hammonton",
+  "Atsion",
+  "Cedar Brook",
+  "Sicklerville",
+  "Williamstown",
+  "Cross Keys",
+  "Downer",
+  "Glassboro",
+  "Pitman",
+  "Aura",
+  "Clayton",
+  "Franklinville",
+  "Monroeville"
+ ],
+ "edges": [
+  {
+   "a": "Camden",
+   "b": "Collingswood",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "dense area near Camden"
+  },
+  {
+   "a": "Collingswood",
+   "b": "Westmont",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "dot-to-name assignment uncertain"
+  },
+  {
+   "a": "Westmont",
+   "b": "Haddonfield",
+   "miles": 1,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "dot-to-name assignment uncertain"
+  },
+  {
+   "a": "Camden",
+   "b": "Merchantville",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": "2",
+   "confidence": "low"
+  },
+  {
+   "a": "Camden",
+   "b": "Gloucester City",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Gloucester City",
+   "b": "Westville",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Westville",
+   "b": "Haddon Hgts",
+   "miles": 2,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "east endpoint dot could be Barrington"
+  },
+  {
+   "a": "Haddon Hgts",
+   "b": "Magnolia",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": "3",
+   "confidence": "low",
+   "note": "west endpoint dot could be Barrington"
+  },
+  {
+   "a": "Magnolia",
+   "b": "Kirkwood",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": "3",
+   "confidence": "low"
+  },
+  {
+   "a": "Kirkwood",
+   "b": "Lindenwold",
+   "miles": null,
+   "surface": "concrete",
+   "route_marker": "3",
+   "confidence": "low"
+  },
+  {
+   "a": "Kirkwood",
+   "b": "Gibbsboro",
+   "miles": 2,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Gibbsboro",
+   "b": "Lindenwold",
+   "miles": null,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Gibbsboro",
+   "b": "W. Berlin",
+   "miles": 2,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Lindenwold",
+   "b": "W. Berlin",
+   "miles": 3,
+   "surface": "concrete",
+   "route_marker": "3",
+   "confidence": "low"
+  },
+  {
+   "a": "W. Berlin",
+   "b": "Berlin",
+   "miles": null,
+   "surface": "concrete",
+   "route_marker": "3",
+   "confidence": "low"
+  },
+  {
+   "a": "Magnolia",
+   "b": "Chews",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Chews",
+   "b": "Blackwood",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Blackwood",
+   "b": "Grenloch",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Grenloch",
+   "b": "Turnersville",
+   "miles": 1,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Blackwood",
+   "b": "Clementon",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "two mileages (2, 2) printed along segment; possible unmarked junction toward Laurel Spgs"
+  },
+  {
+   "a": "Clementon",
+   "b": "Lindenwold",
+   "miles": null,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Clementon",
+   "b": "W. Berlin",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Marlton",
+   "b": "W. Berlin",
+   "miles": null,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "mileages 3 and 4 along segment, possible junction without a dot"
+  },
+  {
+   "a": "Camden",
+   "b": "Marlton",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "road passes north of Haddonfield dot; mileages 5 and 2 printed along it"
+  },
+  {
+   "a": "Marlton",
+   "b": "Medford",
+   "miles": 6,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Medford",
+   "b": "Indian Mills",
+   "miles": 8,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Medford",
+   "b": "Vincentown",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "5 and 4 printed near; unclear which segment"
+  },
+  {
+   "a": "Indian Mills",
+   "b": "Atsion",
+   "miles": 5,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Atsion",
+   "b": "Hammonton",
+   "miles": 7,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Berlin",
+   "b": "Atco",
+   "miles": 2,
+   "surface": "concrete",
+   "route_marker": "3",
+   "confidence": "high"
+  },
+  {
+   "a": "Atco",
+   "b": "Chesilhurst",
+   "miles": 3,
+   "surface": "concrete",
+   "route_marker": "3",
+   "confidence": "high"
+  },
+  {
+   "a": "Chesilhurst",
+   "b": "Waterford Works",
+   "miles": 1,
+   "surface": "concrete",
+   "route_marker": "3",
+   "confidence": "high"
+  },
+  {
+   "a": "Waterford Works",
+   "b": "Ancora",
+   "miles": 2,
+   "surface": "concrete",
+   "route_marker": "3",
+   "confidence": "high"
+  },
+  {
+   "a": "Ancora",
+   "b": "Elm",
+   "miles": null,
+   "surface": "concrete",
+   "route_marker": "3",
+   "confidence": "low"
+  },
+  {
+   "a": "Berlin",
+   "b": "Cedar Brook",
+   "miles": 4,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Cedar Brook",
+   "b": "Blue Anchor",
+   "miles": 2,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Blue Anchor",
+   "b": "Winslow",
+   "miles": null,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Winslow",
+   "b": "Rosedale",
+   "miles": 2,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Rosedale",
+   "b": "Hammonton",
+   "miles": 3,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Rosedale",
+   "b": "Elm",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Turnersville",
+   "b": "Cross Keys",
+   "miles": 5,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Turnersville",
+   "b": "Sicklerville",
+   "miles": 6,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Cross Keys",
+   "b": "Williamstown",
+   "miles": null,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Williamstown",
+   "b": "Sicklerville",
+   "miles": 2,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Downer",
+   "b": "Williamstown",
+   "miles": 3,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Clayton",
+   "b": "Williamstown",
+   "miles": 4,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Pitman",
+   "b": "Glassboro",
+   "miles": 2,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Glassboro",
+   "b": "Clayton",
+   "miles": 4,
+   "surface": "concrete",
+   "route_marker": "20",
+   "confidence": "low"
+  },
+  {
+   "a": "Clayton",
+   "b": "Franklinville",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": "20",
+   "confidence": "low"
+  },
+  {
+   "a": "Glassboro",
+   "b": "Aura",
+   "miles": null,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  }
+ ]
+}

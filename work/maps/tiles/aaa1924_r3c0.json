@@ -1,0 +1,681 @@
+{
+ "tile_id": "aaa1924_r3c0",
+ "map_id": "aaa1924",
+ "model": "claude-opus-5-5",
+ "reading": "Read legend and all four quadrants with the Read tool; cropped and 2x enlarged six sub-areas (crop_*.jpg in shard_inputs/40). Map prints no mileages, so miles are all null. Barred lines = authorized_unimproved; primary vs secondary solid lines distinguished by width, which is often ambiguous, so most secondary calls are low confidence.",
+ "places": [
+  "Crystal Spring",
+  "Emmaville",
+  "Needmore",
+  "Dott",
+  "Warfordsburg",
+  "Bucks Valley",
+  "Gem",
+  "Big Cove",
+  "Dickeys Mtn",
+  "Pleasant Ridge",
+  "Andover",
+  "Webster Mill",
+  "McConnellsburg",
+  "Foltz",
+  "Ft. Loudon",
+  "Furnace",
+  "Markes",
+  "Lemaster",
+  "Mercersburg",
+  "Shimpston",
+  "Welch Run",
+  "Chambersburg",
+  "St. Thomas",
+  "Marion",
+  "New Franklin",
+  "Upton",
+  "Greencastle",
+  "Shadygrove",
+  "Waynesboro",
+  "Rouserville",
+  "Charmian",
+  "Middleburg",
+  "Stonehenge",
+  "Fayetteville",
+  "Black Gap",
+  "Caledonia Park",
+  "Scotland",
+  "Mont Alto",
+  "Quincy",
+  "Hancock",
+  "Millstone",
+  "Park Head Sta.",
+  "Indian Spring",
+  "Big Pool",
+  "Clear Spring",
+  "Berkeley Springs",
+  "Wilson",
+  "Williamsport",
+  "Cearfoss",
+  "Huyett",
+  "Hagerstown",
+  "Funkstown",
+  "Leitersville",
+  "Chewsville",
+  "Smithsburg"
+ ],
+ "edges": [
+  {
+   "a": "Crystal Spring",
+   "b": "Emmaville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "267",
+   "confidence": "high"
+  },
+  {
+   "a": "Dott",
+   "b": "Warfordsburg",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "38",
+   "confidence": "high"
+  },
+  {
+   "a": "Dott",
+   "b": "Needmore",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Needmore",
+   "b": "Gem",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "38",
+   "confidence": "low",
+   "note": "authorized (barred) near Needmore, solid black toward Gem"
+  },
+  {
+   "a": "Gem",
+   "b": "Webster Mill",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "solid black from Gem, barred authorized near Webster Mill"
+  },
+  {
+   "a": "Needmore",
+   "b": "Pleasant Ridge",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "323",
+   "confidence": "low",
+   "note": "line interrupted by the 323 label just N of Needmore"
+  },
+  {
+   "a": "Pleasant Ridge",
+   "b": "Andover",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "323",
+   "confidence": "high"
+  },
+  {
+   "a": "Needmore",
+   "b": "Hancock",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "323",
+   "confidence": "low",
+   "note": "323 runs S from junction E of Needmore, passes E of Warfordsburg without touching its circle; segment partly hidden under labels"
+  },
+  {
+   "a": "Warfordsburg",
+   "b": "Hancock",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "38",
+   "confidence": "low",
+   "note": "solid black from Warfordsburg to state line, then double minor line into Hancock"
+  },
+  {
+   "a": "Bucks Valley",
+   "b": "Warfordsburg",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "267",
+   "confidence": "low",
+   "note": "via barred line NE of Bucks Valley and 267 junction; loop area crowded"
+  },
+  {
+   "a": "McConnellsburg",
+   "b": "Webster Mill",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "38",
+   "confidence": "low",
+   "note": "solid black from McConnellsburg, barred authorized near Webster Mill"
+  },
+  {
+   "a": "McConnellsburg",
+   "b": "Ft. Loudon",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Lincoln Highway, heaviest line"
+  },
+  {
+   "a": "McConnellsburg",
+   "b": "Foltz",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "224",
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Foltz",
+   "b": "Ft. Loudon",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Foltz",
+   "b": "Mercersburg",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via unnamed junction; primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Markes",
+   "b": "Mercersburg",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via unnamed junction; primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Foltz",
+   "b": "Markes",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via unnamed junction SE of Foltz; primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Furnace",
+   "b": "Ft. Loudon",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "place label truncated at tile top ('...Furnace')"
+  },
+  {
+   "a": "Markes",
+   "b": "Lemaster",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Markes",
+   "b": "St. Thomas",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "341",
+   "confidence": "low",
+   "note": "via junction on Lincoln Hwy W of St. Thomas; primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Lemaster",
+   "b": "Upton",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mercersburg",
+   "b": "Shimpston",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Mercersburg",
+   "b": "Upton",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "224",
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Mercersburg",
+   "b": "Welch Run",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Upton",
+   "b": "Greencastle",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "224",
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Greencastle",
+   "b": "Shadygrove",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "224",
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Shadygrove",
+   "b": "Waynesboro",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "224",
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Waynesboro",
+   "b": "Rouserville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "44",
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Rouserville",
+   "b": "Charmian",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "44",
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "St. Thomas",
+   "b": "Ft. Loudon",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Lincoln Highway"
+  },
+  {
+   "a": "Chambersburg",
+   "b": "St. Thomas",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "Lincoln Highway"
+  },
+  {
+   "a": "Chambersburg",
+   "b": "Marion",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "36",
+   "confidence": "high"
+  },
+  {
+   "a": "Marion",
+   "b": "Greencastle",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "36",
+   "confidence": "high"
+  },
+  {
+   "a": "Greencastle",
+   "b": "Middleburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "36",
+   "confidence": "high"
+  },
+  {
+   "a": "Middleburg",
+   "b": "Hagerstown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Greencastle",
+   "b": "Cearfoss",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Welch Run",
+   "b": "Cearfoss",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Cearfoss",
+   "b": "Hagerstown",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Cearfoss",
+   "b": "Huyett",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Huyett",
+   "b": "Williamsport",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Chambersburg",
+   "b": "Stonehenge",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "43",
+   "confidence": "high"
+  },
+  {
+   "a": "Stonehenge",
+   "b": "Fayetteville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "43",
+   "confidence": "high"
+  },
+  {
+   "a": "Fayetteville",
+   "b": "Black Gap",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "passes an unlabeled circle between them; circle-label assignment checked against adjacent tile r3c1"
+  },
+  {
+   "a": "Chambersburg",
+   "b": "New Franklin",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mont Alto",
+   "b": "Penn. State Tuberculosis Sanatorium",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "label truncated at tile edge"
+  },
+  {
+   "a": "Mont Alto",
+   "b": "Quincy",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Quincy",
+   "b": "Waynesboro",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line ends at 224 just E of Waynesboro circle"
+  },
+  {
+   "a": "Penn. State Tuberculosis Sanatorium",
+   "b": "Black Gap",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line N from sanatorium circle"
+  },
+  {
+   "a": "Mont Alto",
+   "b": "Fayetteville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via fork N of Mont Alto"
+  },
+  {
+   "a": "Waynesboro",
+   "b": "Leitersville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "44",
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Leitersville",
+   "b": "Hagerstown",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Rouserville",
+   "b": "Smithsburg",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "solid black south from Rouserville, barred authorized near Smithsburg; northern join hidden under label"
+  },
+  {
+   "a": "Hagerstown",
+   "b": "Smithsburg",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "passes Chewsville label (no circle)"
+  },
+  {
+   "a": "Wilson",
+   "b": "Huyett",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "National Road"
+  },
+  {
+   "a": "Huyett",
+   "b": "Hagerstown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "National Road"
+  },
+  {
+   "a": "Williamsport",
+   "b": "Hagerstown",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "primary vs secondary judged by line width only; widths close"
+  },
+  {
+   "a": "Hagerstown",
+   "b": "Funkstown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hancock",
+   "b": "Millstone",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "National Road"
+  },
+  {
+   "a": "Millstone",
+   "b": "Park Head Sta.",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Park Head Sta.",
+   "b": "Indian Spring",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "circle assigned to 'Indian Spring' label"
+  },
+  {
+   "a": "Indian Spring",
+   "b": "Clear Spring",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Clear Spring",
+   "b": "Wilson",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Indian Spring",
+   "b": "Big Pool",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Big Pool",
+   "b": "Clear Spring",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hancock",
+   "b": "Berkeley Springs",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gem",
+   "b": "Big Cove",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via junction W of Webster Mill; Big Cove label/circle assignment uncertain"
+  },
+  {
+   "a": "Webster Mill",
+   "b": "Big Cove",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Big Cove label/circle assignment uncertain"
+  },
+  {
+   "a": "Big Cove",
+   "b": "Dickeys Mtn",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Dickeys Mtn",
+   "b": "Hancock",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "passes an unlabeled circle S of Dickeys Mtn"
+  },
+  {
+   "a": "Charmian",
+   "b": "Blue Ridge Summit",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "name truncated at tile edge ('Blu.. Su..')"
+  },
+  {
+   "a": "Leitersville",
+   "b": "Blue Ridge Summit",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "name truncated; several minor branches near state line"
+  }
+ ]
+}

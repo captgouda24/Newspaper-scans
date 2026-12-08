@@ -1,0 +1,32 @@
+{
+  "tile_id": "c26_maryland_delaware_r1c1",
+  "map_id": "c26_maryland_delaware",
+  "model": "claude-opus-5-5",
+  "reading": "The supplied legend crop is not the six-class Clason legend. It shows Paved Roads (solid), Macadam & Gravel (checkered) and Other Thoroughfares (hollow double line), so I mapped solid to paved, checkered to graveled and hollow double to other_thoroughfare. The tile covers Somerset and Bedford Co. PA and the Cumberland and Frostburg area of Allegany Co. MD. Around Cumberland several roads meet at junctions with no dot and short 2-3 mi segments. Where a pair is joined through such a junction I gave miles null and listed the printed numbers in note. Roads that leave the tile with no legible endpoint are not reported.",
+  "places": ["Somerset", "Berlin", "Garrett", "Hyndman", "Bedford", "Everett", "Salisbury", "Grantsville", "Piney Grove", "Mt. Savage", "Frostburg", "Eckhart Mines", "Vale Summit", "Midland", "Cresaptown", "Ellerslie", "Cumberland", "Ridgeley", "North Branch", "Flint Stone", "Keyser", "Lonaconing", "Bellegrove"],
+  "edges": [
+    {"a": "Somerset", "b": "Berlin", "miles": 11, "surface": "mixed", "route_marker": "51", "confidence": "low", "note": "solid (paved) from Somerset, a checkered (graveled) stretch in the middle, solid again into Berlin"},
+    {"a": "Berlin", "b": "Garrett", "miles": 6, "surface": "paved", "route_marker": null, "confidence": "high"},
+    {"a": "Garrett", "b": "Salisbury", "miles": 9, "surface": "paved", "route_marker": "51", "confidence": "high"},
+    {"a": "Somerset", "b": "Confluence", "miles": 19, "surface": "other_thoroughfare", "route_marker": "50", "confidence": "low", "note": "hollow double line leaves the tile to the SW. Confluence is only seen in the adjacent tile r1c0, where the 19 and the 50 shield also appear."},
+    {"a": "Salisbury", "b": "Grantsville", "miles": null, "surface": "mixed", "route_marker": null, "confidence": "low", "note": "solid from Salisbury south across the state line to an unnamed junction on the National Pike, then checkered 2 mi west to Grantsville"},
+    {"a": "Salisbury", "b": "Piney Grove", "miles": null, "surface": "mixed", "route_marker": null, "confidence": "low", "note": "solid from Salisbury to the same junction, then checkered 2 mi east to Piney Grove"},
+    {"a": "Grantsville", "b": "Piney Grove", "miles": null, "surface": "graveled", "route_marker": null, "confidence": "low", "note": "National Pike, checkered; 2 + 2 printed either side of the undotted Salisbury-road junction"},
+    {"a": "Keyser", "b": "Grantsville", "miles": 6, "surface": "graveled", "route_marker": null, "confidence": "high", "note": "Keyser at the left tile edge (Keysers Ridge)"},
+    {"a": "Piney Grove", "b": "Frostburg", "miles": 7, "surface": "graveled", "route_marker": null, "confidence": "low", "note": "mostly checkered, solid for a short stretch into Frostburg"},
+    {"a": "Frostburg", "b": "Mt. Savage", "miles": 4, "surface": "graveled", "route_marker": null, "confidence": "high"},
+    {"a": "Frostburg", "b": "Eckhart Mines", "miles": null, "surface": "graveled", "route_marker": null, "confidence": "low", "note": "short checkered segment to the dot just east of Frostburg; the dot is taken to be Eckhart Mines"},
+    {"a": "Eckhart Mines", "b": "Vale Summit", "miles": null, "surface": "paved", "route_marker": null, "confidence": "low", "note": "solid: 1 mi east to an undotted junction, then 2 mi SW to Vale Summit"},
+    {"a": "Eckhart Mines", "b": "Cumberland", "miles": null, "surface": "mixed", "route_marker": null, "confidence": "low", "note": "solid 1 + 7 to a junction on the Ellerslie-Cumberland road, then checkered 2 into Cumberland"},
+    {"a": "Mt. Savage", "b": "Cumberland", "miles": null, "surface": "mixed", "route_marker": null, "confidence": "low", "note": "checkered 2 east to a junction, 3 to a junction on the Ellerslie road, then 2 + 2 south into Cumberland, partly solid"},
+    {"a": "Ellerslie", "b": "Cumberland", "miles": null, "surface": "mixed", "route_marker": null, "confidence": "low", "note": "solid from Ellerslie, then checkered; numbers 2, 2, 2 printed between undotted junctions"},
+    {"a": "Hyndman", "b": "Ellerslie", "miles": 7, "surface": "other_thoroughfare", "route_marker": "356", "confidence": "high"},
+    {"a": "Hyndman", "b": "Bedford", "miles": 18, "surface": "mixed", "route_marker": "49", "confidence": "low", "note": "hollow double line north from Hyndman, then checkered from the 49 shield to a junction with the 119 road just west of Bedford"},
+    {"a": "Cumberland", "b": "Bedford", "miles": null, "surface": "mixed", "route_marker": "48", "confidence": "low", "note": "checkered, then solid NE from Cumberland (6 printed near Cumberland) to the state line, then a hollow double line (route 48) north with 31 printed. The two numbers belong to different segments with no dot between them."},
+    {"a": "Cresaptown", "b": "Cumberland", "miles": 6, "surface": "paved", "route_marker": null, "confidence": "high"},
+    {"a": "Ridgeley", "b": "Cumberland", "miles": null, "surface": "graveled", "route_marker": null, "confidence": "low", "note": "very short segment; the route 54 checkered road continues south off the tile"},
+    {"a": "Cumberland", "b": "Flint Stone", "miles": 12, "surface": "graveled", "route_marker": null, "confidence": "high", "note": "National Pike"},
+    {"a": "Flint Stone", "b": "Bellegrove", "miles": 17, "surface": "graveled", "route_marker": null, "confidence": "low", "note": "Old (National) Pike. The label is cut off at the tile edge as 'Belleg...'."},
+    {"a": "Bedford", "b": "Everett", "miles": 8, "surface": "graveled", "route_marker": "39", "confidence": "high"}
+  ]
+}

@@ -1,0 +1,475 @@
+{
+ "tile_id": "rm1912e_r0c1",
+ "map_id": "rm1912_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Cowan",
+  "Lewisburg",
+  "Laurelton",
+  "Hartleton",
+  "Swengel",
+  "Rand",
+  "Barber",
+  "Mifflinburg",
+  "Vicksburg",
+  "Dice",
+  "Whitesprings",
+  "Millmont",
+  "Rutherton",
+  "Gleniron",
+  "Penns Creek",
+  "New Berlin",
+  "Middleswarth",
+  "Troxelville",
+  "Ritter",
+  "Kissimee",
+  "Middleburg",
+  "Globe Mills",
+  "Meiser",
+  "Kreamer",
+  "Pawling",
+  "Paxtonville",
+  "Swineford",
+  "Benfer",
+  "Freeburg",
+  "Biehl",
+  "Bucknell",
+  "Winfield",
+  "Northumberland",
+  "Dry Valley Crossroads",
+  "Montandon",
+  "Kapps",
+  "Blue Hill",
+  "Clement",
+  "Sunbury",
+  "Kratzerville",
+  "Shreiner",
+  "Shamokin Dam",
+  "Hummels Wharf",
+  "Salem",
+  "Selinsgrove",
+  "Selins Grove Jc.",
+  "Fishers Ferry",
+  "Kantz",
+  "Chulasky",
+  "Cameron",
+  "Wolverton",
+  "Klines Grove Sta.",
+  "Klines Grove",
+  "Kipps Run",
+  "Keefer",
+  "Arters",
+  "Snydertown Sta.",
+  "East Sunbury",
+  "Harps",
+  "Augustaville",
+  "Stonington",
+  "Sevenpoints",
+  "Farnsworth",
+  "Mile Run",
+  "Asherton",
+  "Resler",
+  "Raker",
+  "Trevorton",
+  "Dunkelbergers",
+  "Gottshalls",
+  "Hunter",
+  "Dornsife",
+  "Red Cross",
+  "Otto",
+  "Kneass",
+  "Herndon",
+  "Mahanoy",
+  "Rebuck",
+  "Greenbrier",
+  "Urban",
+  "Hebe",
+  "Raubs Mills",
+  "Beaver Springs",
+  "Beavertown",
+  "Richfield",
+  "Mt. Pleasant Mills",
+  "Schnee",
+  "Shadle",
+  "Aline",
+  "Strouptown",
+  "Hoffer",
+  "McKees Half Falls",
+  "Evendale",
+  "Cocolamus",
+  "Knousetown",
+  "Oriental",
+  "Mahantango",
+  "Loschs",
+  "Dimmsville",
+  "East Salem",
+  "Cabala",
+  "Verdilla",
+  "Dundore",
+  "Produce",
+  "Port Trevorton",
+  "Pallas",
+  "Chapman",
+  "Meiserville",
+  "Dalmatia",
+  "Hickory Corners",
+  "Malta",
+  "Countyline"
+ ],
+ "edges": [
+  {
+   "a": "Gleniron",
+   "b": "Millmont",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Millmont",
+   "b": "Whitesprings",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "station circle sits between 'Swengel' (above) and 'Whitesprings' (below) labels; could be Swengel"
+  },
+  {
+   "a": "Whitesprings",
+   "b": "Barber",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Barber",
+   "b": "Mifflinburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Mifflinburg",
+   "b": "Vicksburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Vicksburg",
+   "b": "Biehl",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Biehl",
+   "b": "Lewisburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Lewisburg",
+   "b": "Winfield",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high",
+   "note": "P. & R. line"
+  },
+  {
+   "a": "Winfield",
+   "b": "Blue Hill",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Blue Hill",
+   "b": "Clement",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Clement",
+   "b": "Sunbury",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "crowded river crossing"
+  },
+  {
+   "a": "New Berlin",
+   "b": "Dry Valley Crossroads",
+   "mode": "steam",
+   "rr_number": "100",
+   "confidence": "high",
+   "note": "N. B. & W."
+  },
+  {
+   "a": "Dry Valley Crossroads",
+   "b": "Winfield",
+   "mode": "steam",
+   "rr_number": "100",
+   "confidence": "low",
+   "note": "joins P.&R. near Winfield"
+  },
+  {
+   "a": "Montandon",
+   "b": "Kapps",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "Montandon at tile top edge"
+  },
+  {
+   "a": "Kapps",
+   "b": "Northumberland",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Northumberland",
+   "b": "Sunbury",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "crowded junction/bridges"
+  },
+  {
+   "a": "Northumberland",
+   "b": "Cameron",
+   "mode": "steam",
+   "rr_number": "38",
+   "confidence": "low",
+   "note": "D. L. & W.; junction crowded"
+  },
+  {
+   "a": "Cameron",
+   "b": "Chulasky",
+   "mode": "steam",
+   "rr_number": "38",
+   "confidence": "high"
+  },
+  {
+   "a": "Sunbury",
+   "b": "Klines Grove Sta.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Klines Grove Sta.",
+   "b": "Wolverton",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Wolverton",
+   "b": "Kipps Run",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Sunbury",
+   "b": "Keefer",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "low",
+   "note": "East Sunbury circle near the start; NOR. line"
+  },
+  {
+   "a": "Sunbury",
+   "b": "Arters",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "label 'Arters' rotated beside station; East Sunbury nearby"
+  },
+  {
+   "a": "Arters",
+   "b": "Snydertown Sta.",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Sunbury",
+   "b": "Selins Grove Jc.",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high",
+   "note": "Northern Central"
+  },
+  {
+   "a": "Selins Grove Jc.",
+   "b": "Fishers Ferry",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "Fishers Ferry",
+   "b": "Herndon",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "Herndon",
+   "b": "Dalmatia",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "Dalmatia",
+   "b": "Mahantango",
+   "mode": "steam",
+   "rr_number": "123",
+   "confidence": "low",
+   "note": "label 'Mahantango or ...ton P.O.' cut at tile bottom"
+  },
+  {
+   "a": "Selins Grove Jc.",
+   "b": "Selinsgrove",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Selinsgrove",
+   "b": "Pawling",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Pawling",
+   "b": "Kreamer",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Kreamer",
+   "b": "Meiser",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Meiser",
+   "b": "Middleburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "Globe Mills label near a loop in the line; may be a station between"
+  },
+  {
+   "a": "Middleburg",
+   "b": "Paxtonville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "station is near Paxtonville label but Paxtonville town circle is separate"
+  },
+  {
+   "a": "Paxtonville",
+   "b": "Beavertown",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Beavertown",
+   "b": "Beaver Springs",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Beaver Springs",
+   "b": "Raubs Mills",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Trevorton",
+   "b": "Hunter",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high",
+   "note": "PH. & READ.; passes Dunkelbergers label without a station circle"
+  },
+  {
+   "a": "Hunter",
+   "b": "Dornsife",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Dornsife",
+   "b": "Otto",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Otto",
+   "b": "Kneass",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Kneass",
+   "b": "Herndon",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Sunbury",
+   "b": "Shamokin Dam",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shamokin Dam",
+   "b": "Hummels Wharf",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "Hummels Wharf circle just off the red line"
+  },
+  {
+   "a": "Hummels Wharf",
+   "b": "Selinsgrove",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Sunbury",
+   "b": "Northumberland",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line crosses river north from Sunbury"
+  },
+  {
+   "a": "Lewisburg",
+   "b": "Montandon",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line leaves Lewisburg eastward across river at tile top"
+  }
+ ]
+}

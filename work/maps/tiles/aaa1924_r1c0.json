@@ -1,0 +1,842 @@
+{
+ "tile_id": "aaa1924_r1c0",
+ "map_id": "aaa1924",
+ "model": "claude-opus-5-5",
+ "reading": "Read legend and all four quadrants at full size, then cropped/enlarged 2x every quadrant (crop_*.jpg in work/maps/shard_inputs/32/). Thick solid = improved_primary, thinner solid = improved_secondary, checkered/dashed = authorized_unimproved, double line = minor_fair_weather. The map prints no mileages, so miles are null. Primary vs secondary weight is judged by eye and is uncertain for medium lines (marked low). Railroads and rivers ignored. Edges with endpoints cut off or not visible were left out.",
+ "places": [
+  "Osceola Mills",
+  "Powelton",
+  "Sandy Ridge",
+  "Port Matilda",
+  "Martha",
+  "Julian",
+  "Hannah",
+  "Bald Eagle",
+  "Vail",
+  "Tyrone",
+  "Warriors Mark",
+  "Stormstown",
+  "Buffalo Run",
+  "Waddle",
+  "Briarly",
+  "Fillmore",
+  "State College",
+  "Rock Spring",
+  "Pine Grove Mills",
+  "Pennsylvania Furnace",
+  "Graysville",
+  "Seven Stars",
+  "Franklinville",
+  "Colerain",
+  "Birmingham",
+  "Union Furnace",
+  "Arch Spring",
+  "Spruce Creek",
+  "Neffs Mills",
+  "Cottage",
+  "Manor Hill",
+  "Ennisville",
+  "McAlevys Fort",
+  "Greenwood Furnace",
+  "Barrville",
+  "Lemont",
+  "Peru",
+  "Oak Hall",
+  "Boalsburg",
+  "Tusseyville",
+  "Center Hall",
+  "Old Fort",
+  "Spring Mill",
+  "Penn Hall",
+  "Potters Mills",
+  "Milroy",
+  "Reedsville",
+  "Yeager",
+  "Burnham",
+  "Cedar Hills",
+  "Belleville",
+  "Lewistown",
+  "Bellwood",
+  "Water Street",
+  "Ribot",
+  "Petersburg",
+  "Alexandria",
+  "Huntingdon",
+  "Ardenheim",
+  "Mill Creek",
+  "Center Union",
+  "Donation",
+  "Allensville",
+  "Yellow Springs",
+  "Canoe Creek",
+  "Ganister",
+  "Williamsburg",
+  "Royer",
+  "McConnellsburg",
+  "James Creek",
+  "Menno",
+  "Airydale",
+  "Atkinsons Mills",
+  "Strodes Mills",
+  "McVeytown",
+  "Walnut",
+  "Doyles Mills",
+  "McCoysville",
+  "Reeds Gap",
+  "Honey Grove",
+  "Newton Hamilton"
+ ],
+ "edges": [
+  {
+   "a": "Osceola Mills",
+   "b": "Powelton",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Powelton",
+   "b": "Sandy Ridge",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Sandy Ridge",
+   "b": "Bald Eagle",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "57",
+   "confidence": "high",
+   "note": "solid (improved primary) just south of Sandy Ridge, then checkered authorized to Bald Eagle"
+  },
+  {
+   "a": "Bald Eagle",
+   "b": "Vail",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "57",
+   "confidence": "high"
+  },
+  {
+   "a": "Vail",
+   "b": "Tyrone",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "57",
+   "confidence": "high"
+  },
+  {
+   "a": "Bald Eagle",
+   "b": "Hannah",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "245",
+   "confidence": "low",
+   "note": "short checkered/dashed connector from the Bald Eagle junction NE to Hannah"
+  },
+  {
+   "a": "Hannah",
+   "b": "Port Matilda",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Port Matilda",
+   "b": "Martha",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Martha",
+   "b": "Julian",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bald Eagle",
+   "b": "Warriors Mark",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tyrone",
+   "b": "Warriors Mark",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "56",
+   "confidence": "high",
+   "note": "medium-weight solid line"
+  },
+  {
+   "a": "Warriors Mark",
+   "b": "Seven Stars",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "56",
+   "confidence": "high"
+  },
+  {
+   "a": "Warriors Mark",
+   "b": "Stormstown",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "solid line; weight between primary and secondary"
+  },
+  {
+   "a": "Stormstown",
+   "b": "Buffalo Run",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Buffalo Run",
+   "b": "Waddle",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Waddle",
+   "b": "Briarly",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Briarly",
+   "b": "Fillmore",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stormstown",
+   "b": "Pennsylvania Furnace",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tyrone",
+   "b": "Birmingham",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "55",
+   "confidence": "low",
+   "note": "solid, weight looks primary but thinner than 55 SW of Tyrone"
+  },
+  {
+   "a": "Birmingham",
+   "b": "Union Furnace",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "55",
+   "confidence": "low",
+   "note": "line breaks at the 55 label before Union Furnace"
+  },
+  {
+   "a": "Union Furnace",
+   "b": "Water Street",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "55",
+   "confidence": "low",
+   "note": "line breaks at the 55 label"
+  },
+  {
+   "a": "Tyrone",
+   "b": "Arch Spring",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line leaves road 55 just SE of Tyrone, not exactly at the Tyrone circle"
+  },
+  {
+   "a": "Arch Spring",
+   "b": "Union Furnace",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Spruce Creek",
+   "b": "Water Street",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Spruce Creek",
+   "b": "Colerain",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "346",
+   "confidence": "high"
+  },
+  {
+   "a": "Colerain",
+   "b": "Franklinville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Franklinville",
+   "b": "Seven Stars",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Seven Stars",
+   "b": "Graysville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Graysville",
+   "b": "Pennsylvania Furnace",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pennsylvania Furnace",
+   "b": "Rock Spring",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "56",
+   "confidence": "high"
+  },
+  {
+   "a": "Rock Spring",
+   "b": "Pine Grove Mills",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "56",
+   "confidence": "high"
+  },
+  {
+   "a": "Pine Grove Mills",
+   "b": "State College",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "56",
+   "confidence": "high",
+   "note": "a double minor line runs alongside near State College"
+  },
+  {
+   "a": "State College",
+   "b": "Lemont",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "State College",
+   "b": "Boalsburg",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lemont",
+   "b": "Oak Hall",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Oak Hall",
+   "b": "Boalsburg",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lemont",
+   "b": "Peru",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "56",
+   "confidence": "low",
+   "note": "line interrupted by the 56 label"
+  },
+  {
+   "a": "Peru",
+   "b": "Pleasant Gap",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Pleasant Gap name cut off at tile top; joins the primary road just below its circle"
+  },
+  {
+   "a": "Oak Hall",
+   "b": "Old Fort",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line from the Lemont/Oak Hall junction NE to Old Fort"
+  },
+  {
+   "a": "Boalsburg",
+   "b": "Tusseyville",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "solid improved east of Boalsburg, then double minor line to Tusseyville"
+  },
+  {
+   "a": "Tusseyville",
+   "b": "Potters Mills",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pleasant Gap",
+   "b": "Center Hall",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Pleasant Gap name cut off at tile top"
+  },
+  {
+   "a": "Center Hall",
+   "b": "Old Fort",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Old Fort",
+   "b": "Potters Mills",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Potters Mills",
+   "b": "Milroy",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Milroy",
+   "b": "Reedsville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Old Fort",
+   "b": "Spring Mill",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "solid; weight between primary and secondary"
+  },
+  {
+   "a": "Spring Mill",
+   "b": "Penn Hall",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Milroy",
+   "b": "Barrville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Barrville",
+   "b": "Greenwood Furnace",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Greenwood Furnace",
+   "b": "McAlevys Fort",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "261",
+   "confidence": "low",
+   "note": "checkered; McAlevys Fort/Ennisville circles are ambiguous (two circles close together)"
+  },
+  {
+   "a": "Greenwood Furnace",
+   "b": "Belleville",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "261",
+   "confidence": "low",
+   "note": "checkered and solid sections"
+  },
+  {
+   "a": "Pine Grove Mills",
+   "b": "McAlevys Fort",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "352",
+   "confidence": "low",
+   "note": "thin checkered south of Pine Grove Mills, then solid 352; endpoint circle assignment ambiguous"
+  },
+  {
+   "a": "McAlevys Fort",
+   "b": "Ennisville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "short checkered link between the two adjacent circles; assignment ambiguous"
+  },
+  {
+   "a": "Ennisville",
+   "b": "Manor Hill",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "352",
+   "confidence": "low",
+   "note": "checkered; circle assignment ambiguous"
+  },
+  {
+   "a": "Ennisville",
+   "b": "Donation",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "261",
+   "confidence": "low",
+   "note": "checkered line south to Donation; circle assignment ambiguous"
+  },
+  {
+   "a": "Manor Hill",
+   "b": "Neffs Mills",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "352",
+   "confidence": "high"
+  },
+  {
+   "a": "Neffs Mills",
+   "b": "Cottage",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cottage",
+   "b": "Ribot",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "352",
+   "confidence": "high"
+  },
+  {
+   "a": "Ribot",
+   "b": "Petersburg",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Petersburg",
+   "b": "Alexandria",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "solid; weight between primary and secondary"
+  },
+  {
+   "a": "Water Street",
+   "b": "Alexandria",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Alexandria",
+   "b": "Huntingdon",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "55",
+   "confidence": "high"
+  },
+  {
+   "a": "Huntingdon",
+   "b": "Ardenheim",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "33",
+   "confidence": "high"
+  },
+  {
+   "a": "Ardenheim",
+   "b": "Mill Creek",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "33",
+   "confidence": "high"
+  },
+  {
+   "a": "Huntingdon",
+   "b": "Center Union",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "261",
+   "confidence": "high",
+   "note": "solid out of Huntingdon, checkered near Center Union"
+  },
+  {
+   "a": "Center Union",
+   "b": "Donation",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "261",
+   "confidence": "high"
+  },
+  {
+   "a": "Huntingdon",
+   "b": "McConnellsburg",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "46",
+   "confidence": "low",
+   "note": "joins road 55 just west of Huntingdon"
+  },
+  {
+   "a": "McConnellsburg",
+   "b": "James Creek",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "solid; weight between primary and secondary"
+  },
+  {
+   "a": "Water Street",
+   "b": "Yellow Springs",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "260",
+   "confidence": "low",
+   "note": "line interrupted at the 260 label"
+  },
+  {
+   "a": "Yellow Springs",
+   "b": "Williamsburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "260",
+   "confidence": "high"
+  },
+  {
+   "a": "Williamsburg",
+   "b": "Royer",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mill Creek",
+   "b": "Airydale",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "192",
+   "confidence": "high"
+  },
+  {
+   "a": "Airydale",
+   "b": "Allensville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "192",
+   "confidence": "high"
+  },
+  {
+   "a": "Allensville",
+   "b": "Menno",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "192",
+   "confidence": "high"
+  },
+  {
+   "a": "Menno",
+   "b": "Belleville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "192",
+   "confidence": "high"
+  },
+  {
+   "a": "Belleville",
+   "b": "Cedar Hills",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "192",
+   "confidence": "high"
+  },
+  {
+   "a": "Cedar Hills",
+   "b": "Reedsville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Reedsville",
+   "b": "Yeager",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Yeager",
+   "b": "Burnham",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Burnham",
+   "b": "Lewistown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lewistown",
+   "b": "Strodes Mills",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "33",
+   "confidence": "high"
+  },
+  {
+   "a": "Strodes Mills",
+   "b": "McVeytown",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "33",
+   "confidence": "high",
+   "note": "solid primary from Strodes Mills, checkered authorized near McVeytown"
+  },
+  {
+   "a": "McVeytown",
+   "b": "Atkinsons Mills",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "33",
+   "confidence": "high"
+  },
+  {
+   "a": "Atkinsons Mills",
+   "b": "Newton Hamilton",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "33",
+   "confidence": "low",
+   "note": "via a junction just west of Newton Hamilton"
+  },
+  {
+   "a": "Mill Creek",
+   "b": "Newton Hamilton",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "33",
+   "confidence": "low",
+   "note": "solid south from Mill Creek, then checkered east"
+  },
+  {
+   "a": "Walnut",
+   "b": "Okeson",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "193",
+   "confidence": "low",
+   "note": "Okeson name cut at tile edge"
+  },
+  {
+   "a": "Okeson",
+   "b": "Doyles Mills",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "193",
+   "confidence": "low",
+   "note": "Okeson name cut at tile edge"
+  },
+  {
+   "a": "Doyles Mills",
+   "b": "McCoysville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "193",
+   "confidence": "high"
+  },
+  {
+   "a": "McCoysville",
+   "b": "Reeds Gap",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "193",
+   "confidence": "high"
+  }
+ ]
+}

@@ -1,0 +1,501 @@
+{
+ "source": {
+  "ia_id": "baskes_gv1024_a92_1916_v_3",
+  "year": 1916,
+  "volume": "Official Automobile Blue Book 1916, vol. 3 (Philadelphia Section)",
+  "pages": [
+   242,
+   243,
+   244,
+   245,
+   246,
+   247,
+   248,
+   249,
+   250,
+   251,
+   252,
+   253,
+   254,
+   255
+  ],
+  "leaves": [
+   269,
+   270,
+   271,
+   272,
+   273,
+   274,
+   275,
+   276,
+   277,
+   278,
+   279,
+   280,
+   281,
+   282,
+   283,
+   284
+  ],
+  "leaf_offset": 27,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5",
+  "skipped_pages": "242-243 (index map), 244-245 (city map), 246-248 (list of routes, ads, street regulations, city description), 249 top (city description); leaves 278-279 are unnumbered inserted ads, so leaf offset is 27 for leaves 269-277 and 29 for leaves 280-284",
+  "notes": "Station-only names omitted (Ogontz Sta., White House Sta., Far Hills Sta., Towaco Sta., Oakland Sta.)."
+ },
+ "routes": [
+  {
+   "route": 251,
+   "origin": "Philadelphia",
+   "destination": "Trenton",
+   "total_mi": 32.1,
+   "reverse_route": 164,
+   "surface_text": "Via Bustleton and Langhorne. All macadam. Toll for entire trip, 10-20c. Descriptive Outline in Route 164.",
+   "surface_segments": [
+    [
+     0.0,
+     32.1,
+     "All macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 249,
+     "state": "PA"
+    },
+    {
+     "name": "Bustleton",
+     "cum_mi": 13.3,
+     "kind": "step",
+     "page": 250
+    },
+    {
+     "name": "La Trappe",
+     "cum_mi": 19.8,
+     "kind": "step",
+     "page": 250
+    },
+    {
+     "name": "Langhorne",
+     "cum_mi": 22.8,
+     "kind": "step",
+     "page": 250,
+     "state": "PA"
+    },
+    {
+     "name": "Trenton",
+     "cum_mi": 32.1,
+     "kind": "step",
+     "page": 250,
+     "state": "NJ"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 252,
+   "origin": "Philadelphia",
+   "destination": "Trenton",
+   "total_mi": 34.7,
+   "reverse_route": 165,
+   "surface_text": "Via the new boulevard, Holmesburg and Bristol. All macadam, some of it a little worn.",
+   "surface_segments": [
+    [
+     0.0,
+     34.7,
+     "All macadam, some of it a little worn"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 250
+    },
+    {
+     "name": "Holmesburg",
+     "cum_mi": 12.7,
+     "kind": "step",
+     "page": 250
+    },
+    {
+     "name": "Eddington",
+     "cum_mi": 18.6,
+     "kind": "thru",
+     "page": 250
+    },
+    {
+     "name": "Bristol",
+     "cum_mi": 22.8,
+     "kind": "step",
+     "page": 250
+    },
+    {
+     "name": "Emilie",
+     "cum_mi": 27.7,
+     "kind": "step",
+     "page": 251,
+     "state": "PA"
+    },
+    {
+     "name": "Trenton",
+     "cum_mi": 34.7,
+     "kind": "step",
+     "page": 251,
+     "state": "NJ"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 254,
+   "origin": "Philadelphia",
+   "destination": "Trenton",
+   "total_mi": 38.8,
+   "reverse_route": 167,
+   "surface_text": "On New Jersey side of the Delaware River via Burlington and Bordentown. Mostly macadam and good gravel roads except poor pavement in Camden. Descriptive outline in Route 167.",
+   "surface_segments": [
+    [
+     0.0,
+     38.8,
+     "Mostly macadam and good gravel roads except poor pavement in Camden"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 251
+    },
+    {
+     "name": "Camden",
+     "cum_mi": 1.3,
+     "kind": "step",
+     "page": 251,
+     "state": "NJ",
+     "note": "step reads 'Ferry to Camden, N. J.'"
+    },
+    {
+     "name": "Cinnaminson",
+     "cum_mi": 10.1,
+     "kind": "thru",
+     "page": 251,
+     "note": "printed 'Cinnaminson P. O. (on right-10.1)'"
+    },
+    {
+     "name": "Bridgeboro",
+     "cum_mi": 13.6,
+     "kind": "step",
+     "page": 251
+    },
+    {
+     "name": "Burlington",
+     "cum_mi": 18.9,
+     "kind": "step",
+     "page": 251
+    },
+    {
+     "name": "Columbus",
+     "cum_mi": 26.2,
+     "kind": "step",
+     "page": 251
+    },
+    {
+     "name": "Bordentown",
+     "cum_mi": 31.6,
+     "kind": "step",
+     "page": 252
+    },
+    {
+     "name": "Trenton",
+     "cum_mi": 38.8,
+     "kind": "step",
+     "page": 252
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 255,
+   "origin": "Philadelphia",
+   "destination": "Newburgh",
+   "total_mi": 154.0,
+   "reverse_route": 255,
+   "reverse_route_label": "255R",
+   "surface_text": "Via Lambertville, Flemington, Somerville, Morristown and Suffern, avoiding all large cities. A through connection from Philadelphia to the Southern gateway to the Catskills, or to New England points. Connecting at White House with route to the Water Gap; at Morristown for New York City; at Somerville for Lake Hopatcong; and at Suffern for the Nyack-Tarrytown Ferry. Excellent macadam all the way. Toll for entire trip, 57c.",
+   "surface_segments": [
+    [
+     0.0,
+     154.0,
+     "Excellent macadam all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 252
+    },
+    {
+     "name": "Jenkintown",
+     "cum_mi": 10.1,
+     "kind": "step",
+     "page": 252
+    },
+    {
+     "name": "Abington",
+     "cum_mi": 11.5,
+     "kind": "step",
+     "page": 252
+    },
+    {
+     "name": "Willow Grove",
+     "cum_mi": 13.7,
+     "kind": "step",
+     "page": 252
+    },
+    {
+     "name": "Hatboro",
+     "cum_mi": 15.9,
+     "kind": "step",
+     "page": 252
+    },
+    {
+     "name": "Buckingham",
+     "cum_mi": 26.7,
+     "kind": "step",
+     "page": 252,
+     "note": "printed 'Buckingham, P. O.'"
+    },
+    {
+     "name": "Lahaska",
+     "cum_mi": 29.0,
+     "kind": "thru",
+     "page": 252
+    },
+    {
+     "name": "New Hope",
+     "cum_mi": 33.4,
+     "kind": "step",
+     "page": 253,
+     "state": "PA"
+    },
+    {
+     "name": "Lambertville",
+     "cum_mi": 33.8,
+     "kind": "step",
+     "page": 253,
+     "state": "NJ"
+    },
+    {
+     "name": "Ringoes",
+     "cum_mi": 40.0,
+     "kind": "step",
+     "page": 253
+    },
+    {
+     "name": "Flemington",
+     "cum_mi": 45.7,
+     "kind": "step",
+     "page": 253
+    },
+    {
+     "name": "White House",
+     "cum_mi": 57.0,
+     "kind": "thru",
+     "page": 253
+    },
+    {
+     "name": "North Branch",
+     "cum_mi": 61.0,
+     "kind": "thru",
+     "page": 253,
+     "note": "printed 'North Branch P. O.'"
+    },
+    {
+     "name": "Somerville",
+     "cum_mi": 64.6,
+     "kind": "step",
+     "page": 253
+    },
+    {
+     "name": "Pluckemin",
+     "cum_mi": 70.1,
+     "kind": "step",
+     "page": 253
+    },
+    {
+     "name": "Bedminster",
+     "cum_mi": 72.5,
+     "kind": "step",
+     "page": 253
+    },
+    {
+     "name": "Bernardsville",
+     "cum_mi": 77.5,
+     "kind": "step",
+     "page": 253
+    },
+    {
+     "name": "Morristown",
+     "cum_mi": 84.9,
+     "kind": "step",
+     "page": 254
+    },
+    {
+     "name": "Morris Plains",
+     "cum_mi": 87.3,
+     "kind": "step",
+     "page": 254
+    },
+    {
+     "name": "Parsippany",
+     "cum_mi": 91.8,
+     "kind": "step",
+     "page": 254
+    },
+    {
+     "name": "Boonton",
+     "cum_mi": 94.8,
+     "kind": "step",
+     "page": 254
+    },
+    {
+     "name": "Montville",
+     "cum_mi": 96.2,
+     "kind": "step",
+     "page": 254
+    },
+    {
+     "name": "Mountain View",
+     "cum_mi": 102.8,
+     "kind": "step",
+     "page": 254
+    },
+    {
+     "name": "Wayne",
+     "cum_mi": 103.6,
+     "kind": "thru",
+     "page": 254,
+     "note": "printed 'Wayne P. O.'"
+    },
+    {
+     "name": "Pompton",
+     "cum_mi": 108.6,
+     "kind": "step",
+     "page": 254,
+     "state": "NJ"
+    },
+    {
+     "name": "Suffern",
+     "cum_mi": 121.1,
+     "kind": "step",
+     "page": 255,
+     "state": "NY"
+    },
+    {
+     "name": "Newburgh",
+     "cum_mi": 154.0,
+     "kind": "step",
+     "page": 255,
+     "via_other_route": true,
+     "note": "'Reset odometer at 27.9 and follow Route 1'; 154.0 is the printed cumulative total"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 255,
+   "route_label": "255R",
+   "origin": "Newburgh",
+   "destination": "Philadelphia",
+   "total_mi": 154.0,
+   "reverse_route": 255,
+   "surface_text": "Via Suffern, Morristown, Somerville and Lambertville. A short and desirable connection between New England points, or the Southern Gateway of the Catskills and the Pennsylvania Metropolis, avoiding all large cities. Excellent macadam all the way. Toll (from Delaware River) 57c.",
+   "surface_segments": [
+    [
+     0.0,
+     154.0,
+     "Excellent macadam all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Newburgh",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 255
+    },
+    {
+     "name": "Suffern",
+     "cum_mi": 32.9,
+     "kind": "step",
+     "page": 255,
+     "state": "NY",
+     "via_other_route": true,
+     "note": "'Follow Route 1R to'"
+    },
+    {
+     "name": "Pompton",
+     "cum_mi": 45.4,
+     "kind": "step",
+     "page": 255,
+     "state": "NJ"
+    },
+    {
+     "name": "Wayne",
+     "cum_mi": 50.4,
+     "kind": "thru",
+     "page": 255,
+     "note": "printed 'Wayne P. O.'"
+    },
+    {
+     "name": "Mountain View",
+     "cum_mi": 51.2,
+     "kind": "step",
+     "page": 255
+    },
+    {
+     "name": "Montville",
+     "cum_mi": 57.8,
+     "kind": "step",
+     "page": 255
+    },
+    {
+     "name": "Boonton",
+     "cum_mi": 59.7,
+     "kind": "step",
+     "page": 255
+    }
+   ],
+   "note": "continues past page 255 (next shard)",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": false,
+    "segments_tile": true
+   }
+  }
+ ]
+}

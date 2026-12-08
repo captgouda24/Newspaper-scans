@@ -1,0 +1,1072 @@
+{
+ "tile_id": "aaa1924_r2c1",
+ "map_id": "aaa1924",
+ "model": "claude-opus-5-5",
+ "prompt": "prompts/maps/map_tile_roads_v2.md",
+ "reading": "Read the legend crop and the 4 overlapping 1.6x quadrants, then 1.6x enlarged corner sub-crops of every quadrant (z_*.jpg in work/maps/shard_inputs/37/). Thick solid = improved_primary, medium solid = improved_secondary (width call is judgment; routes 123, 191, 250, 333, 370 read as medium), black-with-white-dash (primary or secondary authorized) = authorized_unimproved, double thin line = minor_fair_weather. No mileage printed on this map. Dense Harrisburg/York area: edges through unnamed junctions or partly hidden by labels are marked low.",
+ "places": [
+  "Bloomfield",
+  "Elliottsburg",
+  "Green Park",
+  "Center",
+  "Cisna Run",
+  "Landisburg",
+  "Lebo",
+  "Doubling Gap",
+  "McCrea",
+  "Newville",
+  "Dromgold",
+  "Roseglen",
+  "Duncannon",
+  "Shermans Dale",
+  "Grier Point",
+  "Sterretts Gap",
+  "Carlisle Springs",
+  "Balfour",
+  "Hogestown",
+  "New Kingstown",
+  "Mechanicsburg",
+  "Carlisle",
+  "Plainfield",
+  "Mt. Rock",
+  "Stoughstown",
+  "Dickinson",
+  "Moorsdale",
+  "Walnut Bottom",
+  "Mt. Holly Springs",
+  "Boiling Springs",
+  "Allen",
+  "Hunters Run",
+  "Idaville",
+  "Gardners",
+  "Aspers",
+  "Benderville",
+  "Clear Spring",
+  "York Springs",
+  "Heidlersburg",
+  "Big Dam",
+  "Dillsburg",
+  "Rose Garden",
+  "Shepherdstown",
+  "Franklintown",
+  "Mt. Top",
+  "Wellsville",
+  "Kralltown",
+  "Rosstown",
+  "Lewisberry",
+  "Navoo",
+  "Dover",
+  "Weigelstown",
+  "York",
+  "Thomasville",
+  "E. Berlin",
+  "Newberrytown",
+  "Yorkhaven",
+  "Strinestown",
+  "Zion View",
+  "Manchester",
+  "Emigsville",
+  "Stonybrook",
+  "Falmouth",
+  "Bainbridge",
+  "Clarks Ferry",
+  "Dauphin",
+  "Cove",
+  "Marysville",
+  "Enola",
+  "W. Fairview",
+  "Wormleysburg",
+  "Camp Hill",
+  "New Cumberland",
+  "Lucknow",
+  "Harrisburg",
+  "Progress",
+  "Linglestown",
+  "Manada Hill",
+  "W. Hanover",
+  "Hanoverdale",
+  "Union Deposit",
+  "Hummelstown",
+  "Steelton",
+  "Oberlin",
+  "High Spire",
+  "Middletown"
+ ],
+ "edges": [
+  {
+   "a": "Andersonburg",
+   "b": "Cisna Run",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Andersonburg label cut at the west tile edge ('...burg')"
+  },
+  {
+   "a": "Cisna Run",
+   "b": "Center",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Center",
+   "b": "Green Park",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Green Park",
+   "b": "Elliottsburg",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Elliottsburg",
+   "b": "Bloomfield",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "122",
+   "confidence": "high"
+  },
+  {
+   "a": "Green Park",
+   "b": "Landisburg",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "191",
+   "confidence": "low",
+   "note": "route label covers much of the short segment; visible pieces look solid"
+  },
+  {
+   "a": "Landisburg",
+   "b": "Doubling Gap",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "191",
+   "confidence": "high"
+  },
+  {
+   "a": "Doubling Gap",
+   "b": "McCrea",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "191",
+   "confidence": "high"
+  },
+  {
+   "a": "McCrea",
+   "b": "Newville",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "191",
+   "confidence": "high",
+   "note": "dashed authorized from McCrea, solid improved for the last stretch into Newville"
+  },
+  {
+   "a": "Landisburg",
+   "b": "Lebo",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "305",
+   "confidence": "high"
+  },
+  {
+   "a": "Lebo",
+   "b": "Carlisle",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "305",
+   "confidence": "high",
+   "note": "dashed authorized, short solid stretch entering Carlisle"
+  },
+  {
+   "a": "Landisburg",
+   "b": "Dromgold",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bloomfield",
+   "b": "Dromgold",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "30",
+   "confidence": "low",
+   "note": "30 runs from Bloomfield to an unnamed junction where the Roseglen branch leaves, then down to Dromgold; a parallel double-line minor road also runs Bloomfield-Dromgold"
+  },
+  {
+   "a": "Dromgold",
+   "b": "Roseglen",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "30",
+   "confidence": "high"
+  },
+  {
+   "a": "Roseglen",
+   "b": "Duncannon",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "30",
+   "confidence": "high"
+  },
+  {
+   "a": "Dromgold",
+   "b": "Shermans Dale",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "40",
+   "confidence": "high"
+  },
+  {
+   "a": "Shermans Dale",
+   "b": "Sterretts Gap",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "40",
+   "confidence": "high"
+  },
+  {
+   "a": "Shermans Dale",
+   "b": "Grier Point",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line leaves route 40 just south of Shermans Dale"
+  },
+  {
+   "a": "Shermans Dale",
+   "b": "Duncannon",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Grier Point",
+   "b": "Sterretts Gap",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Grier Point",
+   "b": "Marysville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Sterretts Gap",
+   "b": "Carlisle Springs",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "40",
+   "confidence": "high"
+  },
+  {
+   "a": "Carlisle Springs",
+   "b": "Carlisle",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "40",
+   "confidence": "high",
+   "note": "checkered authorized to the 40 label, solid improved into Carlisle"
+  },
+  {
+   "a": "Newville",
+   "b": "Plainfield",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Plainfield",
+   "b": "Carlisle",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Newville",
+   "b": "Dickinson",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "191",
+   "confidence": "high"
+  },
+  {
+   "a": "Newville",
+   "b": "Shippensburg",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line SSW from Newville; Shippensburg circle outside the tile"
+  },
+  {
+   "a": "Stoughstown",
+   "b": "Shippensburg",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Shippensburg circle outside the tile"
+  },
+  {
+   "a": "Stoughstown",
+   "b": "Mt. Rock",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Rock",
+   "b": "Carlisle",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Rock",
+   "b": "Moorsdale",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shippensburg",
+   "b": "Walnut Bottom",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "35",
+   "confidence": "high"
+  },
+  {
+   "a": "Walnut Bottom",
+   "b": "Dickinson",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "35",
+   "confidence": "high"
+  },
+  {
+   "a": "Dickinson",
+   "b": "Moorsdale",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "35",
+   "confidence": "high"
+  },
+  {
+   "a": "Moorsdale",
+   "b": "Carlisle",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "35",
+   "confidence": "high"
+  },
+  {
+   "a": "Moorsdale",
+   "b": "Boiling Springs",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "crosses the Carlisle-Mt. Holly Springs road at an unnamed crossing"
+  },
+  {
+   "a": "Carlisle",
+   "b": "Mt. Holly Springs",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Holly Springs",
+   "b": "Boiling Springs",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Carlisle",
+   "b": "Boiling Springs",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Boiling Springs",
+   "b": "Allen",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Allen",
+   "b": "Mechanicsburg",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Carlisle",
+   "b": "Mechanicsburg",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Carlisle",
+   "b": "Dillsburg",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "125",
+   "confidence": "high",
+   "note": "passes between Allen and Boiling Springs without touching either"
+  },
+  {
+   "a": "Carlisle",
+   "b": "Balfour",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "34",
+   "confidence": "high"
+  },
+  {
+   "a": "Balfour",
+   "b": "New Kingstown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "34",
+   "confidence": "low",
+   "note": "which of the two circles east of Balfour is New Kingstown vs Hogestown is inferred from label placement"
+  },
+  {
+   "a": "New Kingstown",
+   "b": "Hogestown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "34",
+   "confidence": "low",
+   "note": "see Balfour-New Kingstown"
+  },
+  {
+   "a": "Hogestown",
+   "b": "Camp Hill",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "34",
+   "confidence": "high"
+  },
+  {
+   "a": "Camp Hill",
+   "b": "Wormleysburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "34",
+   "confidence": "high"
+  },
+  {
+   "a": "Mechanicsburg",
+   "b": "Camp Hill",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "joins route 34 just west of Camp Hill"
+  },
+  {
+   "a": "Mechanicsburg",
+   "b": "Shepherdstown",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shepherdstown",
+   "b": "Wormleysburg",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "123",
+   "confidence": "low",
+   "note": "123 runs NE to a junction at the west end of the river bridge"
+  },
+  {
+   "a": "Shepherdstown",
+   "b": "Rose Garden",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "Rose Garden",
+   "b": "Dillsburg",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "Dillsburg",
+   "b": "Clear Spring",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "Clear Spring",
+   "b": "York Springs",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "York Springs",
+   "b": "Heidlersburg",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "123",
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Holly Springs",
+   "b": "Hunters Run",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "41",
+   "confidence": "high"
+  },
+  {
+   "a": "Hunters Run",
+   "b": "Idaville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "41",
+   "confidence": "high"
+  },
+  {
+   "a": "Idaville",
+   "b": "Gardners",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "41",
+   "confidence": "high"
+  },
+  {
+   "a": "Gardners",
+   "b": "Aspers",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "41",
+   "confidence": "high"
+  },
+  {
+   "a": "Aspers",
+   "b": "Benderville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "very short link between adjacent circles"
+  },
+  {
+   "a": "Mt. Holly Springs",
+   "b": "York Springs",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "342",
+   "confidence": "high",
+   "note": "342 leaves 41 just south of Mt. Holly Springs"
+  },
+  {
+   "a": "Heidlersburg",
+   "b": "E. Berlin",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "crosses route 342 at an unnamed crossing"
+  },
+  {
+   "a": "Dillsburg",
+   "b": "Franklintown",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "374",
+   "confidence": "high"
+  },
+  {
+   "a": "Franklintown",
+   "b": "Big Dam",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "374",
+   "confidence": "high"
+  },
+  {
+   "a": "Big Dam",
+   "b": "E. Berlin",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "374",
+   "confidence": "low",
+   "note": "374 joins 190 at an unnamed junction north of E. Berlin"
+  },
+  {
+   "a": "Franklintown",
+   "b": "Mt. Top",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "124",
+   "confidence": "low",
+   "note": "124 starts under the Franklintown label; exact tie to the circle unclear"
+  },
+  {
+   "a": "Mt. Top",
+   "b": "Wellsville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "124",
+   "confidence": "high"
+  },
+  {
+   "a": "Wellsville",
+   "b": "Rosstown",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "124",
+   "confidence": "high"
+  },
+  {
+   "a": "Wellsville",
+   "b": "Kralltown",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "190",
+   "confidence": "low",
+   "note": "symbol near Wellsville partly hidden by label"
+  },
+  {
+   "a": "Kralltown",
+   "b": "E. Berlin",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "190",
+   "confidence": "high",
+   "note": "solid improved from Kralltown, dashed near E. Berlin"
+  },
+  {
+   "a": "Wellsville",
+   "b": "Dover",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rosstown",
+   "b": "Dover",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "124",
+   "confidence": "low",
+   "note": "line interrupted by the Wellsville label"
+  },
+  {
+   "a": "Rosstown",
+   "b": "Lewisberry",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dover",
+   "b": "Weigelstown",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "124",
+   "confidence": "low"
+  },
+  {
+   "a": "Weigelstown",
+   "b": "York",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "124",
+   "confidence": "high"
+  },
+  {
+   "a": "Navoo",
+   "b": "Lewisberry",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "250",
+   "confidence": "high"
+  },
+  {
+   "a": "New Cumberland",
+   "b": "Navoo",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "250",
+   "confidence": "low",
+   "note": "gap at the 250 label"
+  },
+  {
+   "a": "Lewisberry",
+   "b": "Newberrytown",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Cumberland",
+   "b": "Newberrytown",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "333",
+   "confidence": "high"
+  },
+  {
+   "a": "Newberrytown",
+   "b": "Strinestown",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "333",
+   "confidence": "high"
+  },
+  {
+   "a": "Newberrytown",
+   "b": "Yorkhaven",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "line starts under the 'town' label"
+  },
+  {
+   "a": "Yorkhaven",
+   "b": "Manchester",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "250",
+   "confidence": "high"
+  },
+  {
+   "a": "Manchester",
+   "b": "Emigsville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "250",
+   "confidence": "high"
+  },
+  {
+   "a": "Emigsville",
+   "b": "York",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "250",
+   "confidence": "high"
+  },
+  {
+   "a": "Strinestown",
+   "b": "Zion View",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "333",
+   "confidence": "high"
+  },
+  {
+   "a": "Zion View",
+   "b": "York",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "333",
+   "confidence": "high"
+  },
+  {
+   "a": "Zion View",
+   "b": "Manchester",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "York",
+   "b": "Stonybrook",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "York",
+   "b": "Thomasville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Falmouth",
+   "b": "Bainbridge",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Duncannon",
+   "b": "Cove",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "30",
+   "confidence": "high"
+  },
+  {
+   "a": "Cove",
+   "b": "Marysville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "30",
+   "confidence": "high"
+  },
+  {
+   "a": "Marysville",
+   "b": "Enola",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "30",
+   "confidence": "high"
+  },
+  {
+   "a": "Enola",
+   "b": "W. Fairview",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "30",
+   "confidence": "high"
+  },
+  {
+   "a": "W. Fairview",
+   "b": "Wormleysburg",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "30",
+   "confidence": "high"
+  },
+  {
+   "a": "Duncannon",
+   "b": "Clarks Ferry",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Duncannon's checkered road meets route 1 at the river crossing north of Clarks Ferry"
+  },
+  {
+   "a": "Clarks Ferry",
+   "b": "Dauphin",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "1",
+   "confidence": "high"
+  },
+  {
+   "a": "Dauphin",
+   "b": "Lucknow",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "1",
+   "confidence": "high"
+  },
+  {
+   "a": "Lucknow",
+   "b": "Harrisburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "1",
+   "confidence": "high"
+  },
+  {
+   "a": "Wormleysburg",
+   "b": "Harrisburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "river bridge"
+  },
+  {
+   "a": "Wormleysburg",
+   "b": "New Cumberland",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Harrisburg",
+   "b": "Progress",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "370",
+   "confidence": "high"
+  },
+  {
+   "a": "Progress",
+   "b": "Linglestown",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "370",
+   "confidence": "high"
+  },
+  {
+   "a": "Lucknow",
+   "b": "Linglestown",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Linglestown",
+   "b": "Manada Hill",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Manada Hill",
+   "b": "W. Hanover",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "W. Hanover",
+   "b": "E. Hanover",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "E. Hanover label cut at the east tile edge"
+  },
+  {
+   "a": "Manada Hill",
+   "b": "Hanoverdale",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hanoverdale",
+   "b": "Union Deposit",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Union Deposit",
+   "b": "Hershey",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Hershey label cut ('Hersh...')"
+  },
+  {
+   "a": "Harrisburg",
+   "b": "Hummelstown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "139",
+   "confidence": "high"
+  },
+  {
+   "a": "Hummelstown",
+   "b": "Hershey",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Hershey label cut"
+  },
+  {
+   "a": "Harrisburg",
+   "b": "Steelton",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Steelton",
+   "b": "High Spire",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "High Spire",
+   "b": "Middletown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Oberlin",
+   "b": "Middletown",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Middletown",
+   "b": "Falmouth",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line south from Middletown along the river; continuity to Falmouth inferred across quadrant overlap"
+  }
+ ]
+}

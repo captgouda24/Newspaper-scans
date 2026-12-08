@@ -1,0 +1,478 @@
+{
+ "tile_id": "c26_newjersey_easternpennsylvania_r3c2",
+ "map_id": "c26_newjersey_easternpennsylvania",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Upper Black Eddy",
+  "Milford",
+  "Ferndale",
+  "Everittstown",
+  "Uhlertown",
+  "Frenchtown",
+  "Quakertown",
+  "Cherryville",
+  "Baptistown",
+  "Croton",
+  "Ottsville",
+  "Port Pleasant",
+  "Pipersville",
+  "Raven Rock",
+  "Rosemont",
+  "Sergeantsville",
+  "Stockton",
+  "Lumberville",
+  "Center Bridge",
+  "Dublin",
+  "Danboro",
+  "Doylestown",
+  "Centreville",
+  "Lahaska",
+  "New Hope",
+  "Bushington",
+  "Chalfont",
+  "Hartsville",
+  "Montgomeryville",
+  "Lambertville",
+  "Harbourton",
+  "Titusville",
+  "Flemington",
+  "Three Bridges",
+  "Copper Hill",
+  "Sand Brook",
+  "Reaville",
+  "Cloverhill",
+  "Neshanic Station",
+  "So. Branch",
+  "Ringoes",
+  "Harlingen",
+  "Zion",
+  "Skillman",
+  "Hopewell",
+  "Blawenburg",
+  "Woodsville",
+  "Rocky Hill",
+  "Glen Moore",
+  "Pennington",
+  "Princeton",
+  "Lawrenceville",
+  "Trenton Jct.",
+  "Wilburtha",
+  "Yardley",
+  "Mercerville"
+ ],
+ "edges": [
+  {
+   "a": "Upper Black Eddy",
+   "b": "Ferndale",
+   "miles": null,
+   "surface": "concrete",
+   "route_marker": "2",
+   "confidence": "low"
+  },
+  {
+   "a": "Ferndale",
+   "b": "Ottsville",
+   "miles": 6,
+   "surface": "concrete",
+   "route_marker": "2",
+   "confidence": "high"
+  },
+  {
+   "a": "Ottsville",
+   "b": "Pipersville",
+   "miles": 3,
+   "surface": "concrete",
+   "route_marker": "2",
+   "confidence": "low",
+   "note": "3 printed near Port Pleasant junction"
+  },
+  {
+   "a": "Upper Black Eddy",
+   "b": "Milford",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Uhlertown",
+   "b": "Port Pleasant",
+   "miles": 16,
+   "surface": "other_thoroughfare",
+   "route_marker": "326",
+   "confidence": "low"
+  },
+  {
+   "a": "Frenchtown",
+   "b": "Baptistown",
+   "miles": 3,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Baptistown",
+   "b": "Croton",
+   "miles": 5,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Croton",
+   "b": "Flemington",
+   "miles": 5,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Frenchtown",
+   "b": "Raven Rock",
+   "miles": 9,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Baptistown",
+   "b": "Rosemont",
+   "miles": null,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via junction; 3 and 11 printed along it"
+  },
+  {
+   "a": "Raven Rock",
+   "b": "Stockton",
+   "miles": 2,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Sergeantsville",
+   "b": "Stockton",
+   "miles": 4,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Sergeantsville",
+   "b": "Sand Brook",
+   "miles": null,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Sergeantsville",
+   "b": "Ringoes",
+   "miles": 5,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Sand Brook",
+   "b": "Flemington",
+   "miles": 4,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Flemington",
+   "b": "Copper Hill",
+   "miles": null,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Copper Hill",
+   "b": "Ringoes",
+   "miles": 5,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stockton",
+   "b": "Lambertville",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Ringoes",
+   "b": "Lambertville",
+   "miles": 6,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Lumberville",
+   "b": "Center Bridge",
+   "miles": 3,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Center Bridge",
+   "b": "New Hope",
+   "miles": 3,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Port Pleasant",
+   "b": "Lumberville",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Port Pleasant",
+   "b": "Danboro",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Pipersville",
+   "b": "Danboro",
+   "miles": null,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Dublin",
+   "b": "Doylestown",
+   "miles": 13,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Danboro",
+   "b": "Doylestown",
+   "miles": null,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Doylestown",
+   "b": "Chalfont",
+   "miles": 4,
+   "surface": "hard_surfaced",
+   "route_marker": "178",
+   "confidence": "low"
+  },
+  {
+   "a": "Doylestown",
+   "b": "Centreville",
+   "miles": 4,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Centreville",
+   "b": "Lahaska",
+   "miles": 3,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lahaska",
+   "b": "New Hope",
+   "miles": 4,
+   "surface": "hard_surfaced",
+   "route_marker": "155",
+   "confidence": "high"
+  },
+  {
+   "a": "Centreville",
+   "b": "Bushington",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Doylestown",
+   "b": "Hartsville",
+   "miles": null,
+   "surface": "concrete",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "New Hope",
+   "b": "Lambertville",
+   "miles": null,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Flemington",
+   "b": "Reaville",
+   "miles": 4,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Reaville",
+   "b": "Three Bridges",
+   "miles": null,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Reaville",
+   "b": "Cloverhill",
+   "miles": null,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Cloverhill",
+   "b": "Neshanic Station",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Neshanic Station",
+   "b": "So. Branch",
+   "miles": null,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "4 and 6 printed near So. Branch"
+  },
+  {
+   "a": "Ringoes",
+   "b": "Reaville",
+   "miles": 3,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Ringoes",
+   "b": "Woodsville",
+   "miles": 3,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Hopewell",
+   "b": "Blawenburg",
+   "miles": 4,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Woodsville",
+   "b": "Harbourton",
+   "miles": 4,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Harbourton",
+   "b": "Pennington",
+   "miles": 4,
+   "surface": "other_thoroughfare",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Woodsville",
+   "b": "Pennington",
+   "miles": null,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Hopewell",
+   "b": "Glen Moore",
+   "miles": 3,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Glen Moore",
+   "b": "Pennington",
+   "miles": null,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Pennington",
+   "b": "Lawrenceville",
+   "miles": 4,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Lawrenceville",
+   "b": "Princeton",
+   "miles": null,
+   "surface": "concrete",
+   "route_marker": "Lee Hy.",
+   "confidence": "low",
+   "note": "labelled LEE HY. and Brown"
+  },
+  {
+   "a": "Lambertville",
+   "b": "Titusville",
+   "miles": 7,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Titusville",
+   "b": "Wilburtha",
+   "miles": 5,
+   "surface": "hard_surfaced",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Harbourton",
+   "b": "Trenton Jct.",
+   "miles": null,
+   "surface": "improved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "4 printed along it"
+  }
+ ]
+}

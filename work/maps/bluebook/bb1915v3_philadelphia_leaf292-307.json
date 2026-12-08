@@ -1,0 +1,1230 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1915_v_3",
+  "year": 1915,
+  "volume": "Official Automobile Blue Book 1915, vol. 3",
+  "pages": [
+   275,
+   277,
+   278,
+   279,
+   280,
+   281,
+   282,
+   283,
+   284,
+   285,
+   286,
+   287,
+   288,
+   289,
+   290
+  ],
+  "leaf_offset": 17,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5 (subagent), read from page images"
+ },
+ "routes": [
+  {
+   "route": 276,
+   "origin": "Wilmington, Del.",
+   "destination": "Easton, Md.",
+   "total_mi": 89.6,
+   "reverse_route": null,
+   "surface_text": "A very attractive trip thru a splendid farming country, dotted with large estates and delightful old houses. Macadam and shell road.",
+   "places": [
+    {
+     "name": "Wilmington",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 275
+    },
+    {
+     "name": "Kirkwood",
+     "cum_mi": 14.8,
+     "kind": "step",
+     "page": 275
+    },
+    {
+     "name": "Mt. Pleasant",
+     "cum_mi": 19.8,
+     "kind": "step",
+     "page": 275
+    },
+    {
+     "name": "Middletown",
+     "cum_mi": 24.0,
+     "kind": "step",
+     "page": 275,
+     "state": "DE"
+    },
+    {
+     "name": "Warwick",
+     "cum_mi": 28.0,
+     "kind": "step",
+     "page": 277,
+     "state": "MD"
+    },
+    {
+     "name": "Cecilton",
+     "cum_mi": 33.2,
+     "kind": "step",
+     "page": 277
+    },
+    {
+     "name": "Fredericktown",
+     "cum_mi": 36.2,
+     "kind": "thru",
+     "page": 277
+    },
+    {
+     "name": "Georgetown",
+     "cum_mi": 36.6,
+     "kind": "thru",
+     "page": 277
+    },
+    {
+     "name": "Galena",
+     "cum_mi": 38.2,
+     "kind": "step",
+     "page": 277
+    },
+    {
+     "name": "Locust Grove",
+     "cum_mi": 42.2,
+     "kind": "step",
+     "page": 277
+    },
+    {
+     "name": "Kennedyville",
+     "cum_mi": 45.4,
+     "kind": "thru",
+     "page": 277
+    },
+    {
+     "name": "Chestertown",
+     "cum_mi": 53.5,
+     "kind": "step",
+     "page": 277
+    },
+    {
+     "name": "Church Hill",
+     "cum_mi": 60.2,
+     "kind": "thru",
+     "page": 277
+    },
+    {
+     "name": "Centerville",
+     "cum_mi": 69.0,
+     "kind": "step",
+     "page": 277
+    },
+    {
+     "name": "Wye Mills",
+     "cum_mi": 76.4,
+     "kind": "step",
+     "page": 277
+    },
+    {
+     "name": "Longwoods",
+     "cum_mi": 83.3,
+     "kind": "step",
+     "page": 277
+    },
+    {
+     "name": "Easton",
+     "cum_mi": 89.6,
+     "kind": "step",
+     "page": 277
+    }
+   ],
+   "note": "reverse route printed as No. 276R (lettered; integer field left null)",
+   "surface_segments": [
+    [
+     0.0,
+     89.6,
+     "A very attractive trip thru a splendid farming country, dotted with large estates and delightful old houses. Macadam and shell road."
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 276,
+   "variant": "R",
+   "origin": "Easton, Md.",
+   "destination": "Wilmington, Del.",
+   "total_mi": 89.6,
+   "reverse_route": 276,
+   "surface_text": "Macadam and shell road. A very pretty trip through a splendid farming country, dotted with many large estates and old houses.",
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 277
+    },
+    {
+     "name": "Longwoods",
+     "cum_mi": 6.3,
+     "kind": "step",
+     "page": 278
+    },
+    {
+     "name": "Wye Mills",
+     "cum_mi": 13.2,
+     "kind": "step",
+     "page": 278
+    },
+    {
+     "name": "Centerville",
+     "cum_mi": 20.6,
+     "kind": "step",
+     "page": 278
+    },
+    {
+     "name": "Church Hill",
+     "cum_mi": 29.4,
+     "kind": "thru",
+     "page": 278
+    },
+    {
+     "name": "Chestertown",
+     "cum_mi": 36.1,
+     "kind": "step",
+     "page": 278
+    },
+    {
+     "name": "Kennedyville",
+     "cum_mi": 44.2,
+     "kind": "step",
+     "page": 278
+    },
+    {
+     "name": "Locust Grove",
+     "cum_mi": 47.4,
+     "kind": "step",
+     "page": 278
+    },
+    {
+     "name": "Galena",
+     "cum_mi": 51.4,
+     "kind": "step",
+     "page": 278
+    },
+    {
+     "name": "Georgetown",
+     "cum_mi": 53.0,
+     "kind": "step",
+     "page": 278
+    },
+    {
+     "name": "Fredericktown",
+     "cum_mi": 53.4,
+     "kind": "thru",
+     "page": 278
+    },
+    {
+     "name": "Cecilton",
+     "cum_mi": 56.4,
+     "kind": "step",
+     "page": 278
+    },
+    {
+     "name": "Warwick",
+     "cum_mi": 61.6,
+     "kind": "step",
+     "page": 278,
+     "state": "MD"
+    },
+    {
+     "name": "Middletown",
+     "cum_mi": 65.6,
+     "kind": "step",
+     "page": 278,
+     "state": "DE"
+    },
+    {
+     "name": "Mt. Pleasant",
+     "cum_mi": 69.8,
+     "kind": "step",
+     "page": 278
+    },
+    {
+     "name": "Kirkwood",
+     "cum_mi": 74.8,
+     "kind": "step",
+     "page": 278
+    },
+    {
+     "name": "Wilmington",
+     "cum_mi": 89.6,
+     "kind": "step",
+     "page": 279
+    }
+   ],
+   "note": "printed as Route 276R (lettered route number, reverse of 276); variant field holds the letter",
+   "surface_segments": [
+    [
+     0.0,
+     89.6,
+     "Macadam and shell road. A very pretty trip through a splendid farming country, dotted with many large estates and old houses."
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 277,
+   "origin": "Easton",
+   "destination": "Claiborne, Md.",
+   "total_mi": 16.1,
+   "reverse_route": null,
+   "surface_text": "Good shell road all the way.",
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 279
+    },
+    {
+     "name": "Royal Oak",
+     "cum_mi": 7.2,
+     "kind": "step",
+     "page": 279
+    },
+    {
+     "name": "St. Michaels",
+     "cum_mi": 11.1,
+     "kind": "step",
+     "page": 279
+    },
+    {
+     "name": "Claiborne",
+     "cum_mi": 16.0,
+     "kind": "step",
+     "page": 279
+    }
+   ],
+   "note": "reverse route printed as No. 277R (lettered; integer field left null)",
+   "surface_segments": [
+    [
+     0.0,
+     16.1,
+     "Good shell road all the way."
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": false,
+    "segments_tile": true,
+    "note": "last place Claiborne 16.0; header total 16.1 is the Claiborne-Annapolis Ferry landing (not a place)"
+   }
+  },
+  {
+   "route": 277,
+   "variant": "A",
+   "origin": "Easton",
+   "destination": "Oxford, Md.",
+   "total_mi": 10.5,
+   "reverse_route": null,
+   "surface_text": "All shell road; connecting by ferry with Annapolis.",
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 279
+    },
+    {
+     "name": "Oxford",
+     "cum_mi": 10.5,
+     "kind": "step",
+     "page": 279
+    }
+   ],
+   "note": "printed as Route 277A (lettered route number); reverse route printed as No. 277B (integer field left null)",
+   "surface_segments": [
+    [
+     0.0,
+     10.5,
+     "All shell road; connecting by ferry with Annapolis."
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 277,
+   "variant": "B",
+   "origin": "Oxford",
+   "destination": "Easton, Md.",
+   "total_mi": 10.5,
+   "reverse_route": null,
+   "surface_text": "Shell road all the way.",
+   "places": [
+    {
+     "name": "Oxford",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 280
+    },
+    {
+     "name": "Easton",
+     "cum_mi": 10.5,
+     "kind": "step",
+     "page": 280
+    }
+   ],
+   "note": "printed as Route 277B (lettered route number); reverse route printed as No. 277A (integer field left null)",
+   "surface_segments": [
+    [
+     0.0,
+     10.5,
+     "Shell road all the way."
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 277,
+   "variant": "C",
+   "origin": "Easton, Md.",
+   "destination": "\"The Wilderness\"",
+   "total_mi": 13.6,
+   "reverse_route": null,
+   "surface_text": "Shell road all the way. A pretty trip to the home of J. Ramsay Spear, Esq., of Pittsburgh—one of the finest examples of old Colonial houses in the United States.",
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 280
+    },
+    {
+     "name": "Trappe",
+     "cum_mi": 9.0,
+     "kind": "step",
+     "page": 280
+    },
+    {
+     "name": "The Wilderness",
+     "cum_mi": 13.6,
+     "kind": "step",
+     "page": 280,
+     "note": "private estate, not a town"
+    }
+   ],
+   "note": "printed as Route 277C (lettered route number); no reverse route printed; destination is a private estate",
+   "surface_segments": [
+    [
+     0.0,
+     13.6,
+     "Shell road all the way. A pretty trip to the home of J. Ramsay Spear, Esq., of Pittsburgh—one of the finest examples of old Colonial houses in the United States."
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 277,
+   "variant": "R",
+   "origin": "Claiborne",
+   "destination": "Easton, Md.",
+   "total_mi": 16.1,
+   "reverse_route": 277,
+   "surface_text": "Good shell road all the way.",
+   "places": [
+    {
+     "name": "Claiborne",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 280
+    },
+    {
+     "name": "St. Michaels",
+     "cum_mi": 5.0,
+     "kind": "step",
+     "page": 281
+    },
+    {
+     "name": "Royal Oak",
+     "cum_mi": 7.9,
+     "kind": "step",
+     "page": 281
+    },
+    {
+     "name": "Easton",
+     "cum_mi": 16.1,
+     "kind": "step",
+     "page": 281
+    }
+   ],
+   "note": "printed as Route 277R (lettered route number, reverse of 277)",
+   "surface_segments": [
+    [
+     0.0,
+     16.1,
+     "Good shell road all the way."
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 278,
+   "origin": "Easton",
+   "destination": "Salisbury, Md.",
+   "total_mi": 49.1,
+   "reverse_route": 280,
+   "surface_text": "A useful connection between the Eastern Shore and the trunk-line to the Virginia Capes; State road all the way.",
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 281
+    },
+    {
+     "name": "Bethlehem",
+     "cum_mi": 7.6,
+     "kind": "step",
+     "page": 281
+    },
+    {
+     "name": "Preston",
+     "cum_mi": 11.0,
+     "kind": "step",
+     "page": 281
+    },
+    {
+     "name": "Hurlock",
+     "cum_mi": 17.3,
+     "kind": "step",
+     "page": 281
+    },
+    {
+     "name": "Shiloh Church",
+     "cum_mi": 20.7,
+     "kind": "thru",
+     "page": 281,
+     "note": "end of road at Shiloh Church (named on index map as a place)"
+    },
+    {
+     "name": "Rhodesdale",
+     "cum_mi": 22.8,
+     "kind": "step",
+     "page": 281
+    },
+    {
+     "name": "Brookview",
+     "cum_mi": 25.1,
+     "kind": "step",
+     "page": 281
+    },
+    {
+     "name": "Eldorado",
+     "cum_mi": 25.7,
+     "kind": "step",
+     "page": 281
+    },
+    {
+     "name": "Sharptown",
+     "cum_mi": 31.6,
+     "kind": "step",
+     "page": 282
+    },
+    {
+     "name": "Mardela Springs",
+     "cum_mi": 37.6,
+     "kind": "step",
+     "page": 282
+    },
+    {
+     "name": "Salisbury",
+     "cum_mi": 49.1,
+     "kind": "step",
+     "page": 282
+    }
+   ],
+   "surface_segments": [
+    [
+     0.0,
+     49.1,
+     "A useful connection between the Eastern Shore and the trunk-line to the Virginia Capes; State road all the way."
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 279,
+   "origin": "Wilmington, Del.",
+   "destination": "Cape Charles, Va.",
+   "total_mi": 213.1,
+   "reverse_route": null,
+   "surface_text": "Via Middletown, Dover, Seaford, Laurel, Salisbury and Pocomoke City. Last 75 miles adapted by permission from the White Route Book No. 4. Alternating stretches of macadam and good dirt, with some heavy sand.",
+   "places": [
+    {
+     "name": "Wilmington",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 282
+    },
+    {
+     "name": "Middletown",
+     "cum_mi": 24.0,
+     "kind": "step",
+     "page": 283,
+     "via_other_route": true
+    },
+    {
+     "name": "Smyrna",
+     "cum_mi": 38.1,
+     "kind": "step",
+     "page": 283
+    },
+    {
+     "name": "Dover",
+     "cum_mi": 49.3,
+     "kind": "step",
+     "page": 283
+    },
+    {
+     "name": "Camden",
+     "cum_mi": 52.6,
+     "kind": "step",
+     "page": 283
+    },
+    {
+     "name": "Felton",
+     "cum_mi": 61.0,
+     "kind": "step",
+     "page": 283
+    },
+    {
+     "name": "Harrington",
+     "cum_mi": 67.5,
+     "kind": "step",
+     "page": 283
+    },
+    {
+     "name": "Farmington",
+     "cum_mi": 71.9,
+     "kind": "step",
+     "page": 283
+    },
+    {
+     "name": "Greenwood",
+     "cum_mi": 76.1,
+     "kind": "step",
+     "page": 283
+    },
+    {
+     "name": "Bridgeville",
+     "cum_mi": 81.1,
+     "kind": "step",
+     "page": 283,
+     "note": "printed \"town over to right; straight ahead\""
+    },
+    {
+     "name": "Seaford",
+     "cum_mi": 88.6,
+     "kind": "step",
+     "page": 283
+    },
+    {
+     "name": "Blades",
+     "cum_mi": 89.0,
+     "kind": "step",
+     "page": 283
+    },
+    {
+     "name": "Laurel",
+     "cum_mi": 94.8,
+     "kind": "step",
+     "page": 284
+    },
+    {
+     "name": "Bacons",
+     "cum_mi": 98.6,
+     "kind": "step",
+     "page": 284
+    },
+    {
+     "name": "Delmar",
+     "cum_mi": 102.2,
+     "kind": "step",
+     "page": 284,
+     "state": "DE"
+    },
+    {
+     "name": "Salisbury",
+     "cum_mi": 109.2,
+     "kind": "step",
+     "page": 284,
+     "state": "MD"
+    },
+    {
+     "name": "Allen",
+     "cum_mi": 116.9,
+     "kind": "thru",
+     "page": 284
+    },
+    {
+     "name": "Princess Anne",
+     "cum_mi": 124.1,
+     "kind": "step",
+     "page": 284
+    },
+    {
+     "name": "Pocomoke City",
+     "cum_mi": 138.9,
+     "kind": "step",
+     "page": 284,
+     "state": "MD"
+    },
+    {
+     "name": "New Church",
+     "cum_mi": 147.5,
+     "kind": "thru",
+     "page": 284,
+     "state": "VA"
+    },
+    {
+     "name": "Temperanceville",
+     "cum_mi": 153.9,
+     "kind": "step",
+     "page": 284
+    },
+    {
+     "name": "Mappsville",
+     "cum_mi": 157.3,
+     "kind": "step",
+     "page": 285
+    },
+    {
+     "name": "Accomac",
+     "cum_mi": 167.9,
+     "kind": "thru",
+     "page": 285
+    },
+    {
+     "name": "Onley",
+     "cum_mi": 171.3,
+     "kind": "thru",
+     "page": 285
+    },
+    {
+     "name": "Keller",
+     "cum_mi": 179.0,
+     "kind": "step",
+     "page": 285
+    },
+    {
+     "name": "Belle Haven",
+     "cum_mi": 186.2,
+     "kind": "thru",
+     "page": 285
+    },
+    {
+     "name": "Exmore",
+     "cum_mi": 187.8,
+     "kind": "thru",
+     "page": 285
+    },
+    {
+     "name": "Franktown",
+     "cum_mi": 192.6,
+     "kind": "thru",
+     "page": 285
+    },
+    {
+     "name": "Shadyside",
+     "cum_mi": 203.2,
+     "kind": "thru",
+     "page": 285
+    },
+    {
+     "name": "Eastville",
+     "cum_mi": 204.0,
+     "kind": "thru",
+     "page": 285
+    },
+    {
+     "name": "Sunnyside",
+     "cum_mi": 207.9,
+     "kind": "thru",
+     "page": 285
+    },
+    {
+     "name": "Cape Charles City",
+     "cum_mi": 212.5,
+     "kind": "step",
+     "page": 285
+    }
+   ],
+   "note": "reverse route printed as No. 279R (lettered; integer field left null)",
+   "surface_segments": [
+    [
+     0.0,
+     213.1,
+     "Via Middletown, Dover, Seaford, Laurel, Salisbury and Pocomoke City. Last 75 miles adapted by permission from the White Route Book No. 4. Alternating stretches of macadam and good dirt, with some heavy sand."
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": false,
+    "segments_tile": true,
+    "note": "last place Cape Charles City 212.5; header total 213.1 is the Steamboat Pier for Norfolk (not a place)"
+   }
+  },
+  {
+   "route": 279,
+   "variant": "R",
+   "origin": "Salisbury, Md.",
+   "destination": "Wilmington, Del.",
+   "total_mi": 109.2,
+   "reverse_route": 279,
+   "surface_text": "Via Laurel, Seaford and Dover. The northern half of the trunk-line from the Virginia Capes to Wilmington. Alternating stretches of macadam and good dirt with some heavy sand. Descriptive outline in Route 279.",
+   "places": [
+    {
+     "name": "Salisbury",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 285,
+     "state": "MD"
+    },
+    {
+     "name": "Delmar",
+     "cum_mi": 7.0,
+     "kind": "step",
+     "page": 285,
+     "state": "DE"
+    },
+    {
+     "name": "Bacons",
+     "cum_mi": 10.6,
+     "kind": "step",
+     "page": 285
+    },
+    {
+     "name": "Laurel",
+     "cum_mi": 14.4,
+     "kind": "step",
+     "page": 286
+    },
+    {
+     "name": "Blades",
+     "cum_mi": 20.2,
+     "kind": "step",
+     "page": 286
+    },
+    {
+     "name": "Seaford",
+     "cum_mi": 20.6,
+     "kind": "step",
+     "page": 286
+    },
+    {
+     "name": "Bridgeville",
+     "cum_mi": 28.1,
+     "kind": "step",
+     "page": 286,
+     "note": "printed \"town over to left; straight ahead\""
+    },
+    {
+     "name": "Greenwood",
+     "cum_mi": 33.1,
+     "kind": "step",
+     "page": 286
+    },
+    {
+     "name": "Farmington",
+     "cum_mi": 37.3,
+     "kind": "step",
+     "page": 286
+    },
+    {
+     "name": "Harrington",
+     "cum_mi": 41.7,
+     "kind": "step",
+     "page": 286
+    },
+    {
+     "name": "Felton",
+     "cum_mi": 48.2,
+     "kind": "step",
+     "page": 286
+    },
+    {
+     "name": "Camden",
+     "cum_mi": 56.6,
+     "kind": "step",
+     "page": 286
+    },
+    {
+     "name": "Dover",
+     "cum_mi": 59.9,
+     "kind": "step",
+     "page": 286
+    },
+    {
+     "name": "Smyrna",
+     "cum_mi": 71.1,
+     "kind": "step",
+     "page": 286
+    },
+    {
+     "name": "Middletown",
+     "cum_mi": 85.2,
+     "kind": "step",
+     "page": 286
+    },
+    {
+     "name": "Mt. Pleasant",
+     "cum_mi": 89.4,
+     "kind": "step",
+     "page": 286
+    },
+    {
+     "name": "Kirkwood",
+     "cum_mi": 94.4,
+     "kind": "step",
+     "page": 287
+    },
+    {
+     "name": "Wilmington",
+     "cum_mi": 109.2,
+     "kind": "step",
+     "page": 287
+    }
+   ],
+   "note": "printed as Route 279R (lettered route number, reverse of 279); variant field holds the letter",
+   "surface_segments": [
+    [
+     0.0,
+     109.2,
+     "Via Laurel, Seaford and Dover. The northern half of the trunk-line from the Virginia Capes to Wilmington. Alternating stretches of macadam and good dirt with some heavy sand. Descriptive outline in Route 279."
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 280,
+   "origin": "Salisbury",
+   "destination": "Easton, Md.",
+   "total_mi": 49.1,
+   "reverse_route": 278,
+   "surface_text": "Connection between the trunk-line from the Virginia Capes and the Eastern Shore; all State road.",
+   "places": [
+    {
+     "name": "Salisbury",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 287
+    },
+    {
+     "name": "Mardela Springs",
+     "cum_mi": 11.5,
+     "kind": "step",
+     "page": 287
+    },
+    {
+     "name": "Sharptown",
+     "cum_mi": 17.5,
+     "kind": "step",
+     "page": 287
+    },
+    {
+     "name": "Eldorado",
+     "cum_mi": 23.4,
+     "kind": "step",
+     "page": 287
+    },
+    {
+     "name": "Brookview",
+     "cum_mi": 24.0,
+     "kind": "step",
+     "page": 288
+    },
+    {
+     "name": "Rhodesdale",
+     "cum_mi": 26.3,
+     "kind": "step",
+     "page": 288
+    },
+    {
+     "name": "Shiloh Church",
+     "cum_mi": 28.4,
+     "kind": "step",
+     "page": 288
+    },
+    {
+     "name": "Hurlock",
+     "cum_mi": 31.8,
+     "kind": "step",
+     "page": 288
+    },
+    {
+     "name": "Preston",
+     "cum_mi": 38.1,
+     "kind": "step",
+     "page": 288
+    },
+    {
+     "name": "Bethlehem",
+     "cum_mi": 41.5,
+     "kind": "step",
+     "page": 288
+    },
+    {
+     "name": "Easton",
+     "cum_mi": 49.1,
+     "kind": "step",
+     "page": 288
+    }
+   ],
+   "surface_segments": [
+    [
+     0.0,
+     49.1,
+     "Connection between the trunk-line from the Virginia Capes and the Eastern Shore; all State road."
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "Ellwood Station (36.1) omitted per station rule"
+   }
+  },
+  {
+   "route": 281,
+   "origin": "Easton, Md.",
+   "destination": "Lancaster, Pa.",
+   "total_mi": 130.1,
+   "reverse_route": null,
+   "surface_text": "Via Elkton and Conowingo. A short connection between the Eastern Shore of Maryland and Central Pennsylvania. Macadam and shell road to Elkton; balance macadam and good gravel.",
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 288
+    },
+    {
+     "name": "Cecilton",
+     "cum_mi": 56.4,
+     "kind": "step",
+     "page": 288,
+     "via_other_route": true
+    },
+    {
+     "name": "Cayots",
+     "cum_mi": 62.7,
+     "kind": "step",
+     "page": 288
+    },
+    {
+     "name": "Chesapeake City",
+     "cum_mi": 66.1,
+     "kind": "step",
+     "page": 288
+    },
+    {
+     "name": "Elkton",
+     "cum_mi": 72.4,
+     "kind": "step",
+     "page": 289
+    },
+    {
+     "name": "Fair Hill",
+     "cum_mi": 79.8,
+     "kind": "step",
+     "page": 289
+    },
+    {
+     "name": "Calvert",
+     "cum_mi": 86.0,
+     "kind": "step",
+     "page": 289
+    },
+    {
+     "name": "Rising Sun",
+     "cum_mi": 90.4,
+     "kind": "step",
+     "page": 289
+    },
+    {
+     "name": "Conowingo",
+     "cum_mi": 98.6,
+     "kind": "step",
+     "page": 289
+    },
+    {
+     "name": "Pilot",
+     "cum_mi": 100.5,
+     "kind": "step",
+     "page": 289,
+     "state": "MD"
+    },
+    {
+     "name": "Pleasant Grove",
+     "cum_mi": 102.3,
+     "kind": "step",
+     "page": 289,
+     "state": "PA"
+    },
+    {
+     "name": "Wakefield P. O.",
+     "cum_mi": 105.2,
+     "kind": "thru",
+     "page": 289
+    },
+    {
+     "name": "Peach Bottom",
+     "cum_mi": 108.4,
+     "kind": "step",
+     "page": 289
+    },
+    {
+     "name": "Unicorn",
+     "cum_mi": 110.8,
+     "kind": "step",
+     "page": 289
+    },
+    {
+     "name": "Mechanics Grove",
+     "cum_mi": 111.7,
+     "kind": "step",
+     "page": 289
+    },
+    {
+     "name": "Quarryville",
+     "cum_mi": 115.4,
+     "kind": "step",
+     "page": 289
+    },
+    {
+     "name": "New Providence",
+     "cum_mi": 118.7,
+     "kind": "step",
+     "page": 289
+    },
+    {
+     "name": "Refton",
+     "cum_mi": 121.4,
+     "kind": "step",
+     "page": 289
+    },
+    {
+     "name": "Lancaster",
+     "cum_mi": 130.1,
+     "kind": "step",
+     "page": 290
+    }
+   ],
+   "note": "reverse route printed as No. 460A (lettered; integer field left null)",
+   "surface_segments": [
+    [
+     0.0,
+     72.4,
+     "Macadam and shell road"
+    ],
+    [
+     72.4,
+     130.1,
+     "macadam and good gravel"
+    ]
+   ],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 282,
+   "origin": "Philadelphia, Pa.",
+   "destination": "Cape May City, N. J.",
+   "total_mi": 84.8,
+   "reverse_route": 246,
+   "surface_text": "",
+   "places": [
+    {
+     "name": "Philadelphia",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 290,
+     "state": "PA"
+    },
+    {
+     "name": "Camden",
+     "cum_mi": 2.0,
+     "kind": "step",
+     "page": 290,
+     "state": "NJ"
+    },
+    {
+     "name": "Gloucester",
+     "cum_mi": 5.9,
+     "kind": "step",
+     "page": 290
+    },
+    {
+     "name": "Westville",
+     "cum_mi": 7.1,
+     "kind": "step",
+     "page": 290
+    },
+    {
+     "name": "Fairview",
+     "cum_mi": 13.6,
+     "kind": "step",
+     "page": 290
+    },
+    {
+     "name": "Hurffville",
+     "cum_mi": 15.6,
+     "kind": "thru",
+     "page": 290
+    }
+   ],
+   "note": "no surface summary paragraph printed (only a Descriptive Outline); Note on Gloucester ferry option (reset odometer at 5.8) has no separate mileages and is not extracted as a variant",
+   "surface_segments": [],
+   "checks": {
+    "increasing": true,
+    "last_equals_total": false,
+    "note": "route continues past last page of shard (page 291, next shard)"
+   }
+  }
+ ]
+}

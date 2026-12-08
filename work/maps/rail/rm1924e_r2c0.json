@@ -1,0 +1,197 @@
+{
+ "tile_id": "rm1924e_r2c0",
+ "map_id": "rm1924_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Mt. Tabor",
+  "Newburg",
+  "Mowersville",
+  "Middlespring",
+  "Orrstown",
+  "Shippensburg",
+  "Lurgan",
+  "Green Village",
+  "Scotland",
+  "Burgner",
+  "Brookside",
+  "Woodstock",
+  "Stonehedge",
+  "Doubling Gap",
+  "McCrea",
+  "Bloserville",
+  "Entlerville",
+  "Accra",
+  "Greider",
+  "Plainfield",
+  "Heberlig",
+  "Greenspring",
+  "Oakville",
+  "Newville",
+  "Mountrock",
+  "Bigspring",
+  "Alterton",
+  "Greason",
+  "Elliottson",
+  "Dickinson",
+  "Montsera",
+  "Greythorne",
+  "Hays Grove",
+  "Walnut Bottom",
+  "Longsdorf",
+  "Huntsdale",
+  "Moors Mill",
+  "Lees Cross Roads",
+  "Cleversburg",
+  "Cleversburg Jc.",
+  "Pine Grove Furnace",
+  "Henry Clay",
+  "Clay Rock",
+  "Starners",
+  "Bendersville",
+  "Floradale",
+  "Trust",
+  "Brysonia",
+  "Biglerville",
+  "Arendtsville"
+ ],
+ "edges": [
+  {
+   "a": "Shippensburg",
+   "b": "Oakville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "PA. line north; passes Lees Cross Roads label with no station circle"
+  },
+  {
+   "a": "Oakville",
+   "b": "Newville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Newville",
+   "b": "Alterton",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Alterton",
+   "b": "Greason",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Greason",
+   "b": "Elliottson",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "Elliottson (label overprinted by 126) at east tile edge; station circle not seen"
+  },
+  {
+   "a": "Shippensburg",
+   "b": "Scotland",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "PA. line south toward Chambersburg; no intermediate circle"
+  },
+  {
+   "a": "Shippensburg",
+   "b": "Cleversburg Jc.",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high",
+   "note": "P.&R."
+  },
+  {
+   "a": "Cleversburg Jc.",
+   "b": "Greythorne",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high",
+   "note": "one unnamed station circle between"
+  },
+  {
+   "a": "Greythorne",
+   "b": "Hays Grove",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Hays Grove",
+   "b": "Longsdorf",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Longsdorf",
+   "b": "Huntsdale",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Huntsdale",
+   "b": "Moors Mill",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high",
+   "note": "drawn as two parallel lines here; second line not separately resolved"
+  },
+  {
+   "a": "Shippensburg",
+   "b": "Lurgan",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high",
+   "note": "W.M./P.&R. line SW of Shippensburg (double line)"
+  },
+  {
+   "a": "Pine Grove Furnace",
+   "b": "Clay Rock",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "short spur from Pine Grove Furnace joins the mountain line; Clay Rock label ends at this station"
+  },
+  {
+   "a": "Clay Rock",
+   "b": "Henry Clay",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "station read as Henry Clay (label continues onto next tile); earlier reading 'Starr' is the tail of Starners on next tile"
+  },
+  {
+   "a": "Brookside",
+   "b": "Woodstock",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "branch line SW of Scotland"
+  },
+  {
+   "a": "Scotland",
+   "b": "Brookside",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "branch leaves main line at unnamed junction SW of Scotland; Burgner may be on it (no circle seen)"
+  },
+  {
+   "a": "Stonehedge",
+   "b": "Woodstock",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red line along south edge of quadrant c; Woodstock may be only a crossing"
+  }
+ ]
+}

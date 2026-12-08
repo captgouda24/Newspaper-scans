@@ -1,0 +1,239 @@
+{
+ "tile_id": "rm1924w_r0c3",
+ "map_id": "rm1924_pa_west",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Julian",
+  "Unionville",
+  "Snow Shoe Int.",
+  "Milesburg",
+  "Bellefonte",
+  "Coleville",
+  "Morris",
+  "Stevens",
+  "Hunters Park",
+  "Fillmore",
+  "Briarly",
+  "Waddles",
+  "Krumrine",
+  "Strubles",
+  "State College",
+  "Axemann",
+  "Pleasant Gap Sta.",
+  "Rockview",
+  "Dale Summit",
+  "Lemont",
+  "Oak Hall Sta.",
+  "Linden Hall",
+  "Gregg",
+  "Center Hall",
+  "Penn Cave",
+  "Belleville",
+  "Union Mills",
+  "Gibboney",
+  "Inwood",
+  "Taylor"
+ ],
+ "edges": [
+  {
+   "a": "Julian",
+   "b": "Unionville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Unionville",
+   "b": "Snow Shoe Int.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Snow Shoe Int.",
+   "b": "Milesburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Milesburg",
+   "b": "Bellefonte",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Bellefonte",
+   "b": "Coleville",
+   "mode": "steam",
+   "rr_number": "13",
+   "confidence": "high",
+   "note": "B.C. line"
+  },
+  {
+   "a": "Coleville",
+   "b": "Morris",
+   "mode": "steam",
+   "rr_number": "13",
+   "confidence": "high"
+  },
+  {
+   "a": "Morris",
+   "b": "Stevens",
+   "mode": "steam",
+   "rr_number": "13",
+   "confidence": "high"
+  },
+  {
+   "a": "Stevens",
+   "b": "Hunters Park",
+   "mode": "steam",
+   "rr_number": "13",
+   "confidence": "high"
+  },
+  {
+   "a": "Hunters Park",
+   "b": "Fillmore",
+   "mode": "steam",
+   "rr_number": "13",
+   "confidence": "high"
+  },
+  {
+   "a": "Fillmore",
+   "b": "Briarly",
+   "mode": "steam",
+   "rr_number": "13",
+   "confidence": "high"
+  },
+  {
+   "a": "Briarly",
+   "b": "Waddles",
+   "mode": "steam",
+   "rr_number": "13",
+   "confidence": "high"
+  },
+  {
+   "a": "Waddles",
+   "b": "Krumrine",
+   "mode": "steam",
+   "rr_number": "13",
+   "confidence": "low",
+   "note": "via junction west of Waddles; Krumrine also has a short spur"
+  },
+  {
+   "a": "Krumrine",
+   "b": "Strubles",
+   "mode": "steam",
+   "rr_number": "13",
+   "confidence": "high"
+  },
+  {
+   "a": "Strubles",
+   "b": "State College",
+   "mode": "steam",
+   "rr_number": "13",
+   "confidence": "high"
+  },
+  {
+   "a": "Bellefonte",
+   "b": "Axemann",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Axemann",
+   "b": "Pleasant Gap Sta.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Pleasant Gap Sta.",
+   "b": "Rockview",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Rockview",
+   "b": "Dale Summit",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Dale Summit",
+   "b": "Lemont",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Lemont",
+   "b": "Oak Hall Sta.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "junction circle; label sits southwest of it"
+  },
+  {
+   "a": "Oak Hall Sta.",
+   "b": "Linden Hall",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Linden Hall",
+   "b": "Gregg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Gregg",
+   "b": "Center Hall",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Center Hall",
+   "b": "Penn Cave",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Belleville",
+   "b": "Union Mills",
+   "mode": "steam",
+   "rr_number": "76",
+   "confidence": "low",
+   "note": "K.V. line; station order inferred from stacked labels"
+  },
+  {
+   "a": "Union Mills",
+   "b": "Gibboney",
+   "mode": "steam",
+   "rr_number": "76",
+   "confidence": "low"
+  },
+  {
+   "a": "Gibboney",
+   "b": "Inwood",
+   "mode": "steam",
+   "rr_number": "76",
+   "confidence": "low"
+  },
+  {
+   "a": "Inwood",
+   "b": "Taylor",
+   "mode": "steam",
+   "rr_number": "76",
+   "confidence": "low"
+  }
+ ]
+}

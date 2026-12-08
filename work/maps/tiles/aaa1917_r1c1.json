@@ -1,0 +1,734 @@
+{
+ "tile_id": "aaa1917_r1c1",
+ "map_id": "aaa1917",
+ "model": "claude-opus-5-5",
+ "reading": "Read legend (heavy = main arteries, thin = other roads) and all four quadrants; cropped/enlarged Sunbury/Shamokin Dam/New Berlin, Freeburg/Freemont/Mahantango, Snydertown/Stonington/Trevorton, Newport and Benvenue/Clarks Ferry (crop_*.jpg in work/maps/shard_inputs/156/). No mileages printed, so miles null. Railroads/rivers ignored. Middle-weight lines (e.g. Middleburg-Maitland valley road) classed main_artery low; junction-ambiguous pairs low; pairs with off-tile or illegible endpoints left out.",
+ "places": [
+  "Millheim",
+  "Aaronsburg",
+  "Woodward",
+  "Penn Hall",
+  "Hartleton",
+  "Mifflinburg",
+  "Wicksburg",
+  "New Berlin",
+  "Penns Creek",
+  "Kratzerville",
+  "Middleburg",
+  "Beaver Springs",
+  "McClure",
+  "Wagner",
+  "Shindler",
+  "Paintersville",
+  "Freemont",
+  "Richfield",
+  "Evendale",
+  "Bunkertown",
+  "McAllisterville",
+  "Northumberland",
+  "Sunbury",
+  "Snydertown",
+  "Stonington",
+  "Shamokin Dam",
+  "Selins Grove",
+  "Kantz",
+  "Freeburg",
+  "Trevorton",
+  "Fishers Ferry",
+  "Dornsife",
+  "Port Trevorton",
+  "Herndon",
+  "Chapman",
+  "McKees Half Falls",
+  "Urban",
+  "Klingerstown",
+  "Valley",
+  "Sacramento",
+  "Mahantango",
+  "Georgetown",
+  "Pillow",
+  "Maitland",
+  "Oakland Mills",
+  "E. Salem",
+  "Thompsontown",
+  "Mifflin",
+  "Mexico",
+  "Port Royal",
+  "Spruce Hill",
+  "Millerstown",
+  "Liverpool",
+  "Montgomerys Ferry",
+  "Newport",
+  "New Bloomfield",
+  "Elliottsburg",
+  "Roseglen",
+  "Paxton",
+  "Gratz",
+  "Berrysburg",
+  "Killinger",
+  "Wiconisco",
+  "Lykens",
+  "Williamstown",
+  "Elizabethville",
+  "Millersburg",
+  "New Buffalo",
+  "Halifax",
+  "Powls Valley",
+  "Benvenue",
+  "Clarks Ferry",
+  "Towers",
+  "E. Hanover",
+  "Grantville"
+ ],
+ "edges": [
+  {
+   "a": "Millheim",
+   "b": "Aaronsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Aaronsburg",
+   "b": "Woodward",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Millheim",
+   "b": "Woodward",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "southern loop road"
+  },
+  {
+   "a": "Woodward",
+   "b": "Hartleton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hartleton",
+   "b": "Mifflinburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mifflinburg",
+   "b": "Penns Creek",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Penns Creek",
+   "b": "Middleburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Middleburg",
+   "b": "Selins Grove",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Penns Creek",
+   "b": "New Berlin",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Berlin",
+   "b": "Kratzerville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Berlin",
+   "b": "Shamokin Dam",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin line east from New Berlin via junction to Shamokin Dam"
+  },
+  {
+   "a": "Kratzerville",
+   "b": "Shamokin Dam",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Kratzerville",
+   "b": "Selins Grove",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Selins Grove",
+   "b": "Shamokin Dam",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shamokin Dam",
+   "b": "Northumberland",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shamokin Dam",
+   "b": "Sunbury",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "bridge connection"
+  },
+  {
+   "a": "Northumberland",
+   "b": "Sunbury",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Sunbury",
+   "b": "Snydertown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Sunbury",
+   "b": "Stonington",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "Sunbury",
+   "b": "Trevorton",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin line drops south from Sunbury-Stonington road"
+  },
+  {
+   "a": "Trevorton",
+   "b": "Dornsife",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Middleburg",
+   "b": "Beaver Springs",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "Beaver Springs",
+   "b": "McClure",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "McClure",
+   "b": "Wagner",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "Wagner",
+   "b": "Shindler",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "Shindler",
+   "b": "Paintersville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "Paintersville",
+   "b": "Maitland",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "Middleburg",
+   "b": "Freemont",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Freemont",
+   "b": "Freeburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Freeburg",
+   "b": "Kantz",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kantz",
+   "b": "Selins Grove",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Freemont",
+   "b": "Richfield",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Freemont",
+   "b": "Mahantango",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Richfield",
+   "b": "Evendale",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Evendale",
+   "b": "Bunkertown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Bunkertown",
+   "b": "McAllisterville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McAllisterville",
+   "b": "Oakland Mills",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Oakland Mills",
+   "b": "Mifflin",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Evendale",
+   "b": "E. Salem",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "E. Salem",
+   "b": "Thompsontown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Selins Grove",
+   "b": "Port Trevorton",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Port Trevorton",
+   "b": "Chapman",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Chapman",
+   "b": "McKees Half Falls",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McKees Half Falls",
+   "b": "Mahantango",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mahantango",
+   "b": "Liverpool",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lewistown",
+   "b": "Mifflin",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Lewistown dot just off tile, name partly cut"
+  },
+  {
+   "a": "Mifflin",
+   "b": "Mexico",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mexico",
+   "b": "Thompsontown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Thompsontown",
+   "b": "Millerstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Millerstown",
+   "b": "Liverpool",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Millerstown",
+   "b": "Newport",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mexico",
+   "b": "Port Royal",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Port Royal",
+   "b": "Spruce Hill",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "Newport",
+   "b": "New Bloomfield",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Newport",
+   "b": "Benvenue",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "long heavy line SE across quadrant boundary"
+  },
+  {
+   "a": "Newport",
+   "b": "Montgomerys Ferry",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "New Bloomfield",
+   "b": "Elliottsburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Liverpool",
+   "b": "Montgomerys Ferry",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Montgomerys Ferry",
+   "b": "New Buffalo",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Buffalo",
+   "b": "Benvenue",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Benvenue",
+   "b": "Clarks Ferry",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Millersburg",
+   "b": "Halifax",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Halifax",
+   "b": "Clarks Ferry",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy line jogs south from Halifax toward Clarks Ferry"
+  },
+  {
+   "a": "Millersburg",
+   "b": "Elizabethville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Millersburg",
+   "b": "Killinger",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "Killinger",
+   "b": "Berrysburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "middle-weight line"
+  },
+  {
+   "a": "Berrysburg",
+   "b": "Elizabethville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Berrysburg",
+   "b": "Pillow",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Pillow",
+   "b": "Urban",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Urban",
+   "b": "Herndon",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Herndon",
+   "b": "Dornsife",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Berrysburg",
+   "b": "Gratz",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gratz",
+   "b": "Klingerstown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gratz",
+   "b": "Sacramento",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Elizabethville",
+   "b": "Lykens",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lykens",
+   "b": "Wiconisco",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wiconisco",
+   "b": "Williamstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Millersburg",
+   "b": "Paxton",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Paxton",
+   "b": "Georgetown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  }
+ ]
+}

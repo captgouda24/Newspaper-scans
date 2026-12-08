@@ -1,0 +1,678 @@
+{
+ "tile_id": "rm1912e_r0c3",
+ "map_id": "rm1912_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Cranberry",
+  "Harwood",
+  "Humboldt Road or Harwood Mines P.O.",
+  "Oneida Jc.",
+  "Beaver Brook",
+  "Kelayres",
+  "McAdoo",
+  "Silver Brook Jc.",
+  "Hazleton Jc.",
+  "Lofty",
+  "Quakake",
+  "Delano",
+  "Leviston",
+  "Jeanesville",
+  "Tresckow",
+  "Audenried",
+  "Silverbrook",
+  "Stewarts",
+  "Beaver Meadows",
+  "Hudsondale",
+  "Gerhards",
+  "Black Creek Jc.",
+  "Weatherly",
+  "Tamanend",
+  "Haucks",
+  "Hometown",
+  "Mintzers",
+  "Elixir",
+  "Barnesville",
+  "E. Mahanoy Jc.",
+  "Tamaqua",
+  "Newkirk",
+  "Tuscarora",
+  "Coaldale",
+  "Seek",
+  "Lansford",
+  "Hauto",
+  "Summithill",
+  "Nesquehoning",
+  "Mauch Chunk",
+  "New Mahoning",
+  "Pleasant Corners",
+  "Penn Haven Jc.",
+  "Christmans",
+  "Hatchery",
+  "Glen Onoko",
+  "E. Mauch Chunk",
+  "Lehighton",
+  "Weissport",
+  "Harrity",
+  "Packerton",
+  "Parryville",
+  "Bowmans",
+  "Lizard Creek Jc.",
+  "Bowmanstown",
+  "Hazard",
+  "Lehigh Gap",
+  "Palmerton",
+  "Little Gap",
+  "Carbon",
+  "Stembersville",
+  "Aquashicola",
+  "Slatington",
+  "Ashfield",
+  "Balliet",
+  "Germans",
+  "Normal",
+  "Benningers",
+  "Harper",
+  "Danielsville",
+  "Berlinsville",
+  "Walnutport",
+  "Slate Val.",
+  "Lockport",
+  "Zehners",
+  "Reynolds",
+  "Kruger",
+  "Hecla",
+  "New Ringgold",
+  "Rauschs",
+  "Drehersville",
+  "Millers",
+  "Molino",
+  "Brockton",
+  "Middleport",
+  "New Philadelphia Sta. or Silvercreek P.O.",
+  "McKeansburg",
+  "McKeansburg Sta.",
+  "Frisbie",
+  "Orwigsburg",
+  "Pinedale",
+  "Rene Mont",
+  "Kepner",
+  "Dorset or Staudtsville P.O.",
+  "West Penn",
+  "Snyders",
+  "Mantz",
+  "Longacre",
+  "Andreas or Sittler P.O.",
+  "North Penn",
+  "Wehr",
+  "Chain",
+  "Steinsville",
+  "Jacksonville",
+  "Kempton",
+  "Trexler",
+  "Albany Sta.",
+  "Albany",
+  "Stony Run",
+  "New Tripoli",
+  "Mosserville",
+  "Lynnport",
+  "Germansville",
+  "Saegersville",
+  "Best",
+  "Slatedale",
+  "Emerald Sta.",
+  "Little Run Jc.",
+  "Hoffman",
+  "Newhard",
+  "Rockdale",
+  "Laurys Sta.",
+  "Risingsun",
+  "Neffs",
+  "Schnecksville",
+  "Levans",
+  "Ironton",
+  "Egypt",
+  "Guths Sta.",
+  "Siegersville",
+  "Orefield",
+  "Lowhill",
+  "Jordan",
+  "Lochland"
+ ],
+ "edges": [
+  {
+   "a": "Haucks",
+   "b": "Hometown",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "high",
+   "note": "LEH./CEN. line"
+  },
+  {
+   "a": "Tamanend",
+   "b": "Haucks",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "low",
+   "note": "crowded junction area"
+  },
+  {
+   "a": "Hometown",
+   "b": "Hauto",
+   "mode": "steam",
+   "rr_number": "26",
+   "confidence": "low"
+  },
+  {
+   "a": "Hauto",
+   "b": "Nesquehoning",
+   "mode": "steam",
+   "rr_number": "26",
+   "confidence": "low"
+  },
+  {
+   "a": "Stewarts",
+   "b": "Gerhards",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "high"
+  },
+  {
+   "a": "Gerhards",
+   "b": "Hudsondale",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "high"
+  },
+  {
+   "a": "Hudsondale",
+   "b": "Black Creek Jc.",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "high"
+  },
+  {
+   "a": "Black Creek Jc.",
+   "b": "Weatherly",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "low"
+  },
+  {
+   "a": "Leviston",
+   "b": "Beaver Meadows",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "low"
+  },
+  {
+   "a": "Tamaqua",
+   "b": "Coaldale",
+   "mode": "steam",
+   "rr_number": "26",
+   "confidence": "high",
+   "note": "CEN. line"
+  },
+  {
+   "a": "Coaldale",
+   "b": "Lansford",
+   "mode": "steam",
+   "rr_number": "26",
+   "confidence": "high"
+  },
+  {
+   "a": "Middleport",
+   "b": "Brockton",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low",
+   "note": "black line under red electric"
+  },
+  {
+   "a": "Brockton",
+   "b": "Tuscarora",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Tuscarora",
+   "b": "Newkirk",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Newkirk",
+   "b": "Tamaqua",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Tamaqua",
+   "b": "Zehners",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Zehners",
+   "b": "Reynolds",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Reynolds",
+   "b": "Kruger",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Kruger",
+   "b": "Hecla",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Hecla",
+   "b": "New Ringgold",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "New Ringgold",
+   "b": "Rauschs",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Rauschs",
+   "b": "Drehersville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Drehersville",
+   "b": "Millers",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Millers",
+   "b": "Molino",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Penn Haven Jc.",
+   "b": "Glen Onoko",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "high"
+  },
+  {
+   "a": "Glen Onoko",
+   "b": "E. Mauch Chunk",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "low",
+   "note": "river corridor crowded"
+  },
+  {
+   "a": "Parryville",
+   "b": "Bowmans",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "high"
+  },
+  {
+   "a": "Bowmans",
+   "b": "Lizard Creek Jc.",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "high"
+  },
+  {
+   "a": "Lizard Creek Jc.",
+   "b": "Slatington",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "low"
+  },
+  {
+   "a": "Weissport",
+   "b": "Bowmanstown",
+   "mode": "steam",
+   "rr_number": "26",
+   "confidence": "low",
+   "note": "CEN. on east bank"
+  },
+  {
+   "a": "Bowmanstown",
+   "b": "Hazard",
+   "mode": "steam",
+   "rr_number": "26",
+   "confidence": "low"
+  },
+  {
+   "a": "Hazard",
+   "b": "Lehigh Gap",
+   "mode": "steam",
+   "rr_number": "26",
+   "confidence": "low",
+   "note": "an unlabeled station circle lies between"
+  },
+  {
+   "a": "Lehigh Gap",
+   "b": "Little Gap",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "C. R. line up Aquashicola Creek"
+  },
+  {
+   "a": "Lizard Creek Jc.",
+   "b": "Balliet",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "high"
+  },
+  {
+   "a": "Balliet",
+   "b": "Germans",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "high"
+  },
+  {
+   "a": "Germans",
+   "b": "Andreas or Sittler P.O.",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "low"
+  },
+  {
+   "a": "Andreas or Sittler P.O.",
+   "b": "Millers",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "low",
+   "note": "Millers/Longacre stations closely spaced"
+  },
+  {
+   "a": "Millers",
+   "b": "Longacre",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "low"
+  },
+  {
+   "a": "Longacre",
+   "b": "West Penn",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "low"
+  },
+  {
+   "a": "West Penn",
+   "b": "Dorset or Staudtsville P.O.",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "high"
+  },
+  {
+   "a": "Dorset or Staudtsville P.O.",
+   "b": "Kepner",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "high"
+  },
+  {
+   "a": "Kepner",
+   "b": "Rene Mont",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "high"
+  },
+  {
+   "a": "Rene Mont",
+   "b": "Rauschs",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "high"
+  },
+  {
+   "a": "Rauschs",
+   "b": "McKeansburg",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "low",
+   "note": "McKeansburg Sta. label sits near Rauschs"
+  },
+  {
+   "a": "McKeansburg",
+   "b": "Frisbie",
+   "mode": "steam",
+   "rr_number": "87",
+   "confidence": "low"
+  },
+  {
+   "a": "Albany Sta.",
+   "b": "Kempton",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Kempton",
+   "b": "Trexler",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Trexler",
+   "b": "Steinsville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Steinsville",
+   "b": "Lynnport",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Lynnport",
+   "b": "New Tripoli",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high",
+   "note": "READ. line"
+  },
+  {
+   "a": "New Tripoli",
+   "b": "Mosserville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Mosserville",
+   "b": "Germansville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Germansville",
+   "b": "Saegersville",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Saegersville",
+   "b": "Best",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "high"
+  },
+  {
+   "a": "Best",
+   "b": "Slatedale",
+   "mode": "steam",
+   "rr_number": "131",
+   "confidence": "low"
+  },
+  {
+   "a": "Tuscarora",
+   "b": "Newkirk",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Newkirk",
+   "b": "Tamaqua",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Middleport",
+   "b": "Brockton",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Brockton",
+   "b": "Tuscarora",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Tamaqua",
+   "b": "Coaldale",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Coaldale",
+   "b": "Lansford",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lansford",
+   "b": "Summithill",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lansford",
+   "b": "Nesquehoning",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "passes Hauto label"
+  },
+  {
+   "a": "Nesquehoning",
+   "b": "Mauch Chunk",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Mauch Chunk",
+   "b": "Lehighton",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "passes E. Mauch Chunk and Packerton"
+  },
+  {
+   "a": "Beaver Brook",
+   "b": "McAdoo",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "crowded Hazleton area"
+  },
+  {
+   "a": "Slatedale",
+   "b": "Slatington",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "passes Emerald"
+  },
+  {
+   "a": "Slatington",
+   "b": "Danielsville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "crosses river, passes Benningers/Harper"
+  },
+  {
+   "a": "Slatington",
+   "b": "Neffs",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "passes Risingsun"
+  },
+  {
+   "a": "Neffs",
+   "b": "Schnecksville",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Schnecksville",
+   "b": "Levans",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Levans",
+   "b": "Guths Sta.",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Schnecksville",
+   "b": "Ironton",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Ironton",
+   "b": "Egypt",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "reference_pairs": 852,
+ "recall_direct": 0.711,
+ "recall_connected_within_20pct": 0.806,
+ "direct_with_printed_miles": 0,
+ "mileage_abs_err_median": null,
+ "mileage_within_1mi_or_15pct": null,
+ "surface_pairs": 819,
+ "map_rank_ge_bb": 0.0,
+ "improved_binary_agreement": 0.061,
+ "surface_crosstab": {
+  "main_artery": {
+   "concrete": 11,
+   "hard_surfaced": 32,
+   "macadam_gravel": 646,
+   "other": 40,
+   "under_construction": 22
+  },
+  "other_road": {
+   "concrete": 4,
+   "hard_surfaced": 2,
+   "macadam_gravel": 53,
+   "other": 9,
+   "under_construction": 0
+  }
+ }
+}

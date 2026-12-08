@@ -1,0 +1,36 @@
+{
+ "tile_id": "rm1924w_r3c2",
+ "map_id": "rm1924_pa_west",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Cove Gap (Foltz)",
+  "Creigh",
+  "Gap Road",
+  "Mercersburg",
+  "Mercersburg Jc.",
+  "Cromer",
+  "McConnellsburg",
+  "Berkeley Springs",
+  "Cherry Run",
+  "Warrenpoint",
+  "Northcraft"
+ ],
+ "edges": [
+  {
+   "a": "Cove Gap (Foltz)",
+   "b": "Gap Road",
+   "mode": "steam",
+   "rr_number": "125",
+   "confidence": "low",
+   "note": "short line NE from Cove Gap to PA. branch at tile edge; red number read as 125"
+  },
+  {
+   "a": "Creigh",
+   "b": "Gap Road",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "PA. Fort Loudon branch at right tile edge"
+  }
+ ]
+}

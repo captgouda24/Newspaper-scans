@@ -1,0 +1,615 @@
+{
+ "tile_id": "rm1924w_r1c2",
+ "map_id": "rm1924_pa_west",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Alexandria",
+  "Altoona",
+  "Ardenheim",
+  "Barree",
+  "Bellwood",
+  "Blairfour",
+  "Bossler",
+  "Brookes Mills",
+  "Brumbaugh",
+  "Calcite",
+  "Canoe Creek",
+  "Carlim",
+  "Claysburg",
+  "Cove",
+  "Covedale",
+  "Curry or Curryville P.O.",
+  "Duncansville",
+  "E. Altoona",
+  "E. Freedom",
+  "Eldorado",
+  "Entriken",
+  "Erb",
+  "Flowing Spring",
+  "Frankstown",
+  "Ganister",
+  "Grafton",
+  "Henrietta",
+  "Hollidaysburg",
+  "Horrell",
+  "Hummel",
+  "Huntingdon",
+  "Juniata",
+  "Kittanning Pt.",
+  "Kladder",
+  "Lakemont",
+  "Loop",
+  "Mapleton Depot",
+  "Marklesburg or Aitch P.O.",
+  "Martinsburg",
+  "Martinsburg Jc.",
+  "Matthews Summit",
+  "McConnellstown",
+  "McKee",
+  "Mill Creek",
+  "Morrell (Barbara)",
+  "Morrisons Cove Jc.",
+  "Moyston",
+  "Mt. Etna",
+  "New Portage Jc.",
+  "Ore Hill",
+  "Oreminea or Mines P.O.",
+  "Page",
+  "Peck",
+  "Petersburg",
+  "Point View",
+  "Queen",
+  "Reese",
+  "Reservoir Sta.",
+  "Roaring Spring",
+  "Rodman",
+  "Royer",
+  "S. Altoona",
+  "Sabbath Rest",
+  "Spring Meadow",
+  "Sproul",
+  "Spruce Creek",
+  "Sunbrook",
+  "Warrior Ridge",
+  "Water Street",
+  "Wertz",
+  "White Bridge",
+  "Williamsburg"
+ ],
+ "edges": [
+  {
+   "a": "Bellwood",
+   "b": "Sabbath Rest",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Sabbath Rest",
+   "b": "E. Altoona",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "E. Altoona",
+   "b": "Juniata",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Juniata",
+   "b": "Altoona",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Altoona",
+   "b": "S. Altoona",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "S. Altoona",
+   "b": "Kittanning Pt.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Altoona",
+   "b": "Eldorado",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Eldorado",
+   "b": "Spring Meadow",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Spring Meadow",
+   "b": "Sunbrook",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Sunbrook",
+   "b": "New Portage Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "New Portage Jc.",
+   "b": "Duncansville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "New Portage Jc.",
+   "b": "Hollidaysburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Hollidaysburg",
+   "b": "Morrisons Cove Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Morrisons Cove Jc.",
+   "b": "Frankstown",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Frankstown",
+   "b": "White Bridge",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "White Bridge",
+   "b": "Reese",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Reese",
+   "b": "Horrell",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Horrell",
+   "b": "Flowing Spring",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Horrell",
+   "b": "Canoe Creek",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Canoe Creek",
+   "b": "Point View",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Point View",
+   "b": "Ganister",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Ganister",
+   "b": "Williamsburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Wertz",
+   "b": "Moyston",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Moyston",
+   "b": "Royer",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Royer",
+   "b": "Morrell (Barbara)",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Morrell (Barbara)",
+   "b": "Oreminea or Mines P.O.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Morrisons Cove Jc.",
+   "b": "Loop",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Loop",
+   "b": "Reservoir Sta.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Reservoir Sta.",
+   "b": "Kladder",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Kladder",
+   "b": "Brookes Mills",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Brookes Mills",
+   "b": "McKee",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "McKee",
+   "b": "Rodman",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Rodman",
+   "b": "Roaring Spring",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Roaring Spring",
+   "b": "Erb",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Erb",
+   "b": "Peck",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Peck",
+   "b": "Martinsburg Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Martinsburg Jc.",
+   "b": "Martinsburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Martinsburg Jc.",
+   "b": "Bossler",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Bossler",
+   "b": "Curry or Curryville P.O.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Curry or Curryville P.O.",
+   "b": "Matthews Summit",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Matthews Summit",
+   "b": "Page",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Page",
+   "b": "Henrietta",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Roaring Spring",
+   "b": "Ore Hill",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "short spur south of Roaring Spring; another line via Ore Hill station to west"
+  },
+  {
+   "a": "Kladder",
+   "b": "E. Freedom",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "E. Freedom",
+   "b": "Ore Hill",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Ore Hill",
+   "b": "Claysburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Claysburg",
+   "b": "Sproul",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Sproul",
+   "b": "Queen",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Spruce Creek",
+   "b": "Barree",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Barree",
+   "b": "Petersburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Water Street",
+   "b": "Alexandria",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Alexandria",
+   "b": "Petersburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Petersburg",
+   "b": "Warrior Ridge",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Warrior Ridge",
+   "b": "Huntingdon",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Huntingdon",
+   "b": "Ardenheim",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Ardenheim",
+   "b": "Mill Creek",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Mill Creek",
+   "b": "Mapleton Depot",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Water Street",
+   "b": "Blairfour",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Blairfour",
+   "b": "Mt. Etna",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Etna",
+   "b": "Carlim",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Carlim",
+   "b": "Covedale",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Covedale",
+   "b": "Williamsburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Williamsburg",
+   "b": "Calcite",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Huntingdon",
+   "b": "McConnellstown",
+   "mode": "steam",
+   "rr_number": "65",
+   "confidence": "low"
+  },
+  {
+   "a": "McConnellstown",
+   "b": "Grafton",
+   "mode": "steam",
+   "rr_number": "65",
+   "confidence": "low"
+  },
+  {
+   "a": "Grafton",
+   "b": "Brumbaugh",
+   "mode": "steam",
+   "rr_number": "65",
+   "confidence": "high"
+  },
+  {
+   "a": "Brumbaugh",
+   "b": "Marklesburg or Aitch P.O.",
+   "mode": "steam",
+   "rr_number": "65",
+   "confidence": "high"
+  },
+  {
+   "a": "Marklesburg or Aitch P.O.",
+   "b": "Entriken",
+   "mode": "steam",
+   "rr_number": "65",
+   "confidence": "low"
+  },
+  {
+   "a": "Entriken",
+   "b": "Hummel",
+   "mode": "steam",
+   "rr_number": "65",
+   "confidence": "low"
+  },
+  {
+   "a": "Hummel",
+   "b": "Cove",
+   "mode": "steam",
+   "rr_number": "65",
+   "confidence": "low"
+  },
+  {
+   "a": "Bellwood",
+   "b": "Sabbath Rest",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Sabbath Rest",
+   "b": "Juniata",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "passes E. Altoona"
+  },
+  {
+   "a": "Juniata",
+   "b": "Altoona",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Altoona",
+   "b": "Eldorado",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Altoona",
+   "b": "Lakemont",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lakemont",
+   "b": "Hollidaysburg",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  }
+ ]
+}

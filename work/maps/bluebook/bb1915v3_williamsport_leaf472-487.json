@@ -1,0 +1,1157 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1915_v_3",
+  "year": 1915,
+  "volume": "Official Automobile Blue Book 1915, vol. 3",
+  "pages": [
+   455,
+   456,
+   457,
+   458,
+   459,
+   460,
+   461,
+   462,
+   463,
+   464,
+   465,
+   466,
+   467,
+   468,
+   469,
+   470
+  ],
+  "leaf_offset": 17,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5 (shard 106 subagent), read from page images"
+ },
+ "routes": [
+  {
+   "route": 437,
+   "origin": null,
+   "destination": null,
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Liberty",
+     "cum_mi": 30.2,
+     "kind": "step",
+     "page": 455
+    },
+    {
+     "name": "Nauvoo",
+     "cum_mi": 36.2,
+     "kind": "step",
+     "page": 455
+    },
+    {
+     "name": "Morris",
+     "cum_mi": 41.6,
+     "kind": "step",
+     "page": 455
+    },
+    {
+     "name": "Wellsboro",
+     "cum_mi": 53.7,
+     "kind": "step",
+     "page": 455
+    },
+    {
+     "name": "Ansonia",
+     "cum_mi": 61.9,
+     "kind": "step",
+     "page": 455
+    },
+    {
+     "name": "Gaines",
+     "cum_mi": 69.8,
+     "kind": "thru",
+     "page": 455
+    },
+    {
+     "name": "Galeton",
+     "cum_mi": 74.5,
+     "kind": "step",
+     "page": 455
+    },
+    {
+     "name": "Brookland",
+     "cum_mi": 85.4,
+     "kind": "step",
+     "page": 455
+    },
+    {
+     "name": "Coudersport",
+     "cum_mi": 99.2,
+     "kind": "step",
+     "page": 455
+    },
+    {
+     "name": "Roulette",
+     "cum_mi": 108.3,
+     "kind": "thru",
+     "page": 455
+    },
+    {
+     "name": "Burtville",
+     "cum_mi": 111.4,
+     "kind": "thru",
+     "page": 455,
+     "note": "printed 'Burtville P. O.'"
+    },
+    {
+     "name": "Port Allegheny",
+     "cum_mi": 116.1,
+     "kind": "step",
+     "page": 455
+    },
+    {
+     "name": "Smethport",
+     "cum_mi": 127.4,
+     "kind": "step",
+     "page": 456
+    },
+    {
+     "name": "Farmers Valley",
+     "cum_mi": 131.2,
+     "kind": "step",
+     "page": 456
+    },
+    {
+     "name": "E. Bradford",
+     "cum_mi": 143.6,
+     "kind": "step",
+     "page": 456
+    },
+    {
+     "name": "Bradford",
+     "cum_mi": 145.1,
+     "kind": "step",
+     "page": 456
+    },
+    {
+     "name": "Custer City",
+     "cum_mi": 148.6,
+     "kind": "step",
+     "page": 456
+    },
+    {
+     "name": "Kinzua",
+     "cum_mi": 168.5,
+     "kind": "step",
+     "page": 457
+    },
+    {
+     "name": "Warren",
+     "cum_mi": 181.0,
+     "kind": "step",
+     "page": 457
+    },
+    {
+     "name": "N. Warren",
+     "cum_mi": 183.3,
+     "kind": "thru",
+     "page": 457
+    },
+    {
+     "name": "Russell",
+     "cum_mi": 188.3,
+     "kind": "thru",
+     "page": 458,
+     "state": "PA"
+    },
+    {
+     "name": "Jamestown",
+     "cum_mi": 201.7,
+     "kind": "step",
+     "page": 458,
+     "state": "NY"
+    }
+   ],
+   "continuation": true,
+   "checks": {
+    "note": "Continuation of Route 437 Williamsport-Jamestown (201.7 m., header on p.454, previous shard); ends at Jamestown 201.7 = header total (route complete). Stations omitted: Walton Sta. 82.0, E. Smethport Sta. 126.9, Sugar Run Sta. 165.7, Kingston Sta. 168.0. Pp. 456-457 carry ads and Bradford/Warren city maps (skipped).",
+    "strictly_increasing": true,
+    "last_equals_total": false,
+    "segments_tile": false
+   }
+  },
+  {
+   "route": 437,
+   "origin": "Jamestown",
+   "destination": "Williamsport",
+   "total_mi": 201.7,
+   "reverse_route": 437,
+   "surface_text": "Via Warren, Smethport and Coudersport. A thoroughly practicable route, encountering no great difficulties. Mainly poor-to-good dirt and gravel roads, with some rough spots, counterbalanced by short stretches of macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     201.7,
+     "Mainly poor-to-good dirt and gravel roads, with some rough spots, counterbalanced by short stretches of macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Jamestown",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 458,
+     "state": "NY"
+    },
+    {
+     "name": "Russell",
+     "cum_mi": 13.4,
+     "kind": "thru",
+     "page": 458,
+     "state": "PA"
+    },
+    {
+     "name": "N. Warren",
+     "cum_mi": 18.5,
+     "kind": "thru",
+     "page": 458
+    },
+    {
+     "name": "Warren",
+     "cum_mi": 20.7,
+     "kind": "step",
+     "page": 458
+    },
+    {
+     "name": "Kinzua",
+     "cum_mi": 33.2,
+     "kind": "step",
+     "page": 458
+    },
+    {
+     "name": "Custer City",
+     "cum_mi": 53.7,
+     "kind": "step",
+     "page": 459
+    },
+    {
+     "name": "Bradford",
+     "cum_mi": 56.6,
+     "kind": "step",
+     "page": 459
+    },
+    {
+     "name": "East Bradford",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 459,
+     "note": "'(East Bradford)' in parentheses, no mileage (between 57.0 and 58.1)"
+    },
+    {
+     "name": "Farmers' Valley",
+     "cum_mi": 70.5,
+     "kind": "step",
+     "page": 459
+    },
+    {
+     "name": "Smethport",
+     "cum_mi": 74.3,
+     "kind": "step",
+     "page": 459
+    },
+    {
+     "name": "Port Allegheny",
+     "cum_mi": 85.6,
+     "kind": "step",
+     "page": 459
+    },
+    {
+     "name": "Burtville",
+     "cum_mi": 90.3,
+     "kind": "thru",
+     "page": 459,
+     "note": "printed 'Burtville P. O.'"
+    },
+    {
+     "name": "Roulette",
+     "cum_mi": 93.4,
+     "kind": "thru",
+     "page": 459
+    },
+    {
+     "name": "Coudersport",
+     "cum_mi": 102.5,
+     "kind": "step",
+     "page": 459
+    },
+    {
+     "name": "Brookland",
+     "cum_mi": 116.3,
+     "kind": "step",
+     "page": 459
+    },
+    {
+     "name": "Galeton",
+     "cum_mi": 127.2,
+     "kind": "thru",
+     "page": 460
+    },
+    {
+     "name": "Gaines",
+     "cum_mi": 131.9,
+     "kind": "thru",
+     "page": 460
+    },
+    {
+     "name": "Ansonia",
+     "cum_mi": 139.8,
+     "kind": "step",
+     "page": 460
+    },
+    {
+     "name": "Wellsboro",
+     "cum_mi": 148.0,
+     "kind": "step",
+     "page": 460
+    },
+    {
+     "name": "Morris",
+     "cum_mi": 160.1,
+     "kind": "step",
+     "page": 460
+    },
+    {
+     "name": "Nauvoo",
+     "cum_mi": 165.5,
+     "kind": "step",
+     "page": 460
+    },
+    {
+     "name": "Liberty",
+     "cum_mi": 171.4,
+     "kind": "step",
+     "page": 460
+    },
+    {
+     "name": "Trout Run",
+     "cum_mi": 186.9,
+     "kind": "step",
+     "page": 460
+    },
+    {
+     "name": "Williamsport",
+     "cum_mi": 201.7,
+     "kind": "step",
+     "page": 461,
+     "state": "PA"
+    }
+   ],
+   "variant": "R",
+   "checks": {
+    "note": "Route printed as '437 R'; route=437, variant='R'. Stations omitted: Sugar Run Sta. 36.0, E. Smethport Sta. 75.8, Walton Sta. 119.8.",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 438,
+   "origin": "Coudersport",
+   "destination": "Wellsville",
+   "total_mi": 29.8,
+   "reverse_route": null,
+   "surface_text": "Connecting route between Pennsylvania and New York Trunk Lines. Macadam first 3 miles, balance fair-to-good winding dirt roads.",
+   "surface_segments": [
+    [
+     0.0,
+     3.0,
+     "Macadam"
+    ],
+    [
+     3.0,
+     29.8,
+     "fair-to-good winding dirt roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Coudersport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 461
+    },
+    {
+     "name": "Colesburg",
+     "cum_mi": 7.2,
+     "kind": "step",
+     "page": 461
+    },
+    {
+     "name": "Andrews",
+     "cum_mi": 12.5,
+     "kind": "thru",
+     "page": 461
+    },
+    {
+     "name": "Ellisburg",
+     "cum_mi": 14.7,
+     "kind": "step",
+     "page": 461,
+     "state": "PA"
+    },
+    {
+     "name": "Wellsville",
+     "cum_mi": 29.8,
+     "kind": "step",
+     "page": 461,
+     "state": "NY"
+    }
+   ],
+   "reverse_route_printed": "438R",
+   "checks": {
+    "note": "Shongo Sta. 21.4 omitted. Reverse route printed '438R'.",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 438,
+   "origin": "Wellsville",
+   "destination": "Coudersport",
+   "total_mi": 29.8,
+   "reverse_route": 438,
+   "surface_text": "Connecting route between New York and Pennsylvania Trunk Lines. Fair-to-good winding dirt roads; last 3 miles macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     26.8,
+     "Fair-to-good winding dirt roads"
+    ],
+    [
+     26.8,
+     29.8,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Wellsville",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 461,
+     "state": "NY"
+    },
+    {
+     "name": "Ellisburg",
+     "cum_mi": 15.1,
+     "kind": "step",
+     "page": 461,
+     "state": "PA"
+    },
+    {
+     "name": "Andrews",
+     "cum_mi": 17.3,
+     "kind": "thru",
+     "page": 461
+    },
+    {
+     "name": "Colesburg",
+     "cum_mi": 22.6,
+     "kind": "step",
+     "page": 462
+    },
+    {
+     "name": "Coudersport",
+     "cum_mi": 29.8,
+     "kind": "step",
+     "page": 462,
+     "state": "PA"
+    }
+   ],
+   "variant": "R",
+   "checks": {
+    "note": "Route printed as '438 R'; route=438, variant='R'. Shongo Sta. 8.3 omitted. p.462 running header reads 'Route 439' though top lines are 438R.",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 439,
+   "origin": "Coudersport",
+   "destination": "Ridgway",
+   "total_mi": 60.4,
+   "reverse_route": null,
+   "surface_text": "Via Emporium. Good dirt roads, with 13 miles of macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     60.4,
+     "Good dirt roads, with 13 miles of macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Coudersport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 462
+    },
+    {
+     "name": "Keating Summit",
+     "cum_mi": 13.3,
+     "kind": "step",
+     "page": 462
+    },
+    {
+     "name": "Emporium",
+     "cum_mi": 27.7,
+     "kind": "step",
+     "page": 462
+    },
+    {
+     "name": "St. Marys",
+     "cum_mi": 49.5,
+     "kind": "step",
+     "page": 462
+    },
+    {
+     "name": "Ridgway",
+     "cum_mi": 60.4,
+     "kind": "step",
+     "page": 462
+    }
+   ],
+   "reverse_route_printed": "580A",
+   "checks": {
+    "note": "Reverse route printed 'No. 580A' (non-integer).",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 440,
+   "origin": "Wellsboro",
+   "destination": "Towanda",
+   "total_mi": 53.9,
+   "reverse_route": 387,
+   "surface_text": "Fair-to-good dirt road, with some macadam.",
+   "surface_segments": [
+    [
+     0.0,
+     53.9,
+     "Fair-to-good dirt road, with some macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Wellsboro",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 463
+    },
+    {
+     "name": "E. Charleston",
+     "cum_mi": 6.1,
+     "kind": "step",
+     "page": 463
+    },
+    {
+     "name": "Mansfield",
+     "cum_mi": 13.6,
+     "kind": "thru",
+     "page": 463
+    },
+    {
+     "name": "Mainsburg",
+     "cum_mi": 18.5,
+     "kind": "thru",
+     "page": 463
+    },
+    {
+     "name": "Sylvania",
+     "cum_mi": 27.2,
+     "kind": "thru",
+     "page": 463
+    },
+    {
+     "name": "Troy",
+     "cum_mi": 31.1,
+     "kind": "step",
+     "page": 463
+    },
+    {
+     "name": "E. Troy",
+     "cum_mi": 34.3,
+     "kind": "thru",
+     "page": 463
+    },
+    {
+     "name": "W. Burlington",
+     "cum_mi": 37.6,
+     "kind": "thru",
+     "page": 463
+    },
+    {
+     "name": "Burlington",
+     "cum_mi": 41.5,
+     "kind": "thru",
+     "page": 463
+    },
+    {
+     "name": "Towanda",
+     "cum_mi": 53.9,
+     "kind": "step",
+     "page": 463
+    }
+   ],
+   "checks": {
+    "note": "RR. Sta. 0.8 (unnamed) ignored.",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 441,
+   "origin": "Bradford",
+   "destination": "Buffalo",
+   "total_mi": 78.8,
+   "reverse_route": null,
+   "surface_text": "Via Salamanca, Springville and Hamburg. Partly macadam, balance good dirt and gravel road.",
+   "surface_segments": [
+    [
+     0.0,
+     78.8,
+     "Partly macadam, balance good dirt and gravel road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Bradford",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 463,
+     "state": "PA"
+    },
+    {
+     "name": "Limestone",
+     "cum_mi": 5.8,
+     "kind": "thru",
+     "page": 463,
+     "state": "NY",
+     "note": "'outskirts of'"
+    },
+    {
+     "name": "Carrollton",
+     "cum_mi": 12.6,
+     "kind": "thru",
+     "page": 463,
+     "note": "'northern edge of'"
+    },
+    {
+     "name": "Ellicottville",
+     "cum_mi": 26.8,
+     "kind": "step",
+     "page": 464
+    },
+    {
+     "name": "Ashford",
+     "cum_mi": 31.4,
+     "kind": "step",
+     "page": 464
+    },
+    {
+     "name": "West Valley",
+     "cum_mi": 37.6,
+     "kind": "thru",
+     "page": 464
+    },
+    {
+     "name": "Springville",
+     "cum_mi": 46.9,
+     "kind": "step",
+     "page": 464
+    },
+    {
+     "name": "Boston",
+     "cum_mi": 56.8,
+     "kind": "step",
+     "page": 464
+    },
+    {
+     "name": "North Boston",
+     "cum_mi": 61.5,
+     "kind": "thru",
+     "page": 464
+    },
+    {
+     "name": "Hamburg",
+     "cum_mi": 65.2,
+     "kind": "step",
+     "page": 464
+    },
+    {
+     "name": "Lackawanna",
+     "cum_mi": 72.8,
+     "kind": "step",
+     "page": 464
+    },
+    {
+     "name": "Buffalo",
+     "cum_mi": 78.8,
+     "kind": "step",
+     "page": 465
+    }
+   ],
+   "reverse_route_printed": "441R",
+   "checks": {
+    "note": "Salamanca named only as side route (Route 383A). Reverse route printed '441R'.",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 441,
+   "origin": "Buffalo",
+   "destination": "Bradford",
+   "total_mi": 78.8,
+   "reverse_route": 441,
+   "surface_text": "Via Hamburg, Springville and Salamanca. Partly macadam, balance good dirt and gravel road.",
+   "surface_segments": [
+    [
+     0.0,
+     78.8,
+     "Partly macadam, balance good dirt and gravel road"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Buffalo",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 465,
+     "state": "NY"
+    },
+    {
+     "name": "Lackawanna",
+     "cum_mi": 6.0,
+     "kind": "step",
+     "page": 465
+    },
+    {
+     "name": "Hamburg",
+     "cum_mi": 13.6,
+     "kind": "step",
+     "page": 465
+    },
+    {
+     "name": "North Boston",
+     "cum_mi": 17.3,
+     "kind": "thru",
+     "page": 465
+    },
+    {
+     "name": "Boston",
+     "cum_mi": 22.0,
+     "kind": "step",
+     "page": 465
+    },
+    {
+     "name": "Springville",
+     "cum_mi": 31.9,
+     "kind": "step",
+     "page": 465
+    },
+    {
+     "name": "West Valley",
+     "cum_mi": 41.3,
+     "kind": "step",
+     "page": 465
+    },
+    {
+     "name": "Ashford",
+     "cum_mi": 47.4,
+     "kind": "thru",
+     "page": 465
+    },
+    {
+     "name": "Ellicottville",
+     "cum_mi": 52.0,
+     "kind": "step",
+     "page": 465
+    },
+    {
+     "name": "Carrollton",
+     "cum_mi": 66.2,
+     "kind": "thru",
+     "page": 466,
+     "note": "'northern edge of'"
+    },
+    {
+     "name": "Limestone",
+     "cum_mi": 73.0,
+     "kind": "thru",
+     "page": 466,
+     "state": "NY",
+     "note": "'outskirts of'"
+    },
+    {
+     "name": "Bradford",
+     "cum_mi": 78.8,
+     "kind": "step",
+     "page": 466,
+     "state": "PA"
+    }
+   ],
+   "variant": "R",
+   "checks": {
+    "note": "Route printed as '441 R'; route=441, variant='R'. p.466 running header reads 'Route 443'.",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 443,
+   "origin": "Warren",
+   "destination": "Erie",
+   "total_mi": 67.1,
+   "reverse_route": 595,
+   "surface_text": "Via Corry. Fair-to-good dirt and gravel roads.",
+   "surface_segments": [
+    [
+     0.0,
+     67.1,
+     "Fair-to-good dirt and gravel roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Warren",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 466
+    },
+    {
+     "name": "Irvineton",
+     "cum_mi": 6.7,
+     "kind": "step",
+     "page": 466
+    },
+    {
+     "name": "Youngsville",
+     "cum_mi": 9.4,
+     "kind": "thru",
+     "page": 466
+    },
+    {
+     "name": "Pittsfield",
+     "cum_mi": 13.1,
+     "kind": "step",
+     "page": 466
+    },
+    {
+     "name": "Wrightsville",
+     "cum_mi": 18.8,
+     "kind": "step",
+     "page": 466
+    },
+    {
+     "name": "Columbus",
+     "cum_mi": 28.2,
+     "kind": "step",
+     "page": 466
+    },
+    {
+     "name": "Corry",
+     "cum_mi": 31.4,
+     "kind": "step",
+     "page": 466
+    },
+    {
+     "name": "Erie",
+     "cum_mi": 67.1,
+     "kind": "step",
+     "page": 466,
+     "state": "PA",
+     "via_other_route": true,
+     "note": "'Reset odometer at 31.9 and follow Route 594 R to'; 67.1 printed"
+    }
+   ],
+   "checks": {
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 445,
+   "origin": "Williamsport",
+   "destination": "Dubois",
+   "total_mi": 136.4,
+   "reverse_route": 589,
+   "surface_text": "Via Lock Haven, Bellefonte and Clearfield. With option via Port Matilda and Philipsburg in Note (a). About 1/2 macadam and stone road; balance fair-to-good shale and dirt.",
+   "surface_segments": [
+    [
+     0.0,
+     136.4,
+     "About 1/2 macadam and stone road; balance fair-to-good shale and dirt"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 467
+    },
+    {
+     "name": "Bellefonte",
+     "cum_mi": 53.7,
+     "kind": "step",
+     "page": 467,
+     "via_other_route": true
+    },
+    {
+     "name": "Milesburg",
+     "cum_mi": 56.4,
+     "kind": "step",
+     "page": 467
+    },
+    {
+     "name": "Snow Shoe",
+     "cum_mi": 70.0,
+     "kind": "step",
+     "page": 467
+    },
+    {
+     "name": "Moshannon",
+     "cum_mi": 73.1,
+     "kind": "step",
+     "page": 467
+    },
+    {
+     "name": "Drifting",
+     "cum_mi": 80.0,
+     "kind": "thru",
+     "page": 467,
+     "note": "printed 'Drifting P. O.'"
+    },
+    {
+     "name": "Winburne",
+     "cum_mi": 84.8,
+     "kind": "thru",
+     "page": 467,
+     "note": "printed 'Winburne P. O.'"
+    },
+    {
+     "name": "Philipsburg",
+     "cum_mi": 94.7,
+     "kind": "step",
+     "page": 467
+    },
+    {
+     "name": "Wallaceton",
+     "cum_mi": 100.5,
+     "kind": "thru",
+     "page": 467
+    },
+    {
+     "name": "Clearfield",
+     "cum_mi": 111.6,
+     "kind": "step",
+     "page": 468
+    },
+    {
+     "name": "Curwensville",
+     "cum_mi": 117.9,
+     "kind": "step",
+     "page": 468
+    },
+    {
+     "name": "Luthersburg",
+     "cum_mi": 130.4,
+     "kind": "step",
+     "page": 468
+    },
+    {
+     "name": "Dubois",
+     "cum_mi": 136.4,
+     "kind": "step",
+     "page": 468
+    }
+   ],
+   "checks": {
+    "note": "'Follow Route 447 to' Bellefonte 53.7 (no intermediate places). Stations omitted: Bigler Sta. 102.9, Woodlawn Sta. 105.2.",
+    "strictly_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 445,
+   "origin": "Bellefonte",
+   "destination": "Philipsburg",
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "Note (a)\u2014Option, Bellefonte to Philipsburg, via Port Matilda. Shorter but not so good.",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Bellefonte",
+     "cum_mi": null,
+     "kind": "step",
+     "page": 468
+    },
+    {
+     "name": "Port Matilda",
+     "cum_mi": null,
+     "kind": "thru",
+     "page": 468,
+     "via_other_route": true
+    },
+    {
+     "name": "Philipsburg",
+     "cum_mi": null,
+     "kind": "step",
+     "page": 468,
+     "via_other_route": true
+    }
+   ],
+   "variant": "a",
+   "checks": {
+    "note": "Note (a) gives no mileages: 'Follow Route 447 from Bellefonte to Port Matilda and Note (a) on Route 501 to Philipsburg.'",
+    "strictly_increasing": true,
+    "last_equals_total": false,
+    "segments_tile": false
+   }
+  },
+  {
+   "route": 445,
+   "origin": null,
+   "destination": "Clearfield",
+   "total_mi": null,
+   "reverse_route": null,
+   "surface_text": "Note (b)\u2014Short-cut to Clearfield, avoiding Philipsburg.",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Kylertown",
+     "cum_mi": 1.0,
+     "kind": "thru",
+     "page": 468
+    },
+    {
+     "name": "Grahamton",
+     "cum_mi": 7.0,
+     "kind": "thru",
+     "page": 468
+    }
+   ],
+   "variant": "b",
+   "checks": {
+    "note": "Mileage from 4-corners (printed 81.8 in note, 83.5 in main text: discrepancy). Prominent 4-corners at 9.5 m.; reset odometer at 102.9 (Bigler Sta.) and follow regular route. Mileages printed as '1 m.', '7 m.'.",
+    "strictly_increasing": true,
+    "last_equals_total": false,
+    "segments_tile": false
+   }
+  },
+  {
+   "route": 447,
+   "origin": "Williamsport",
+   "destination": "Altoona",
+   "total_mi": 103.3,
+   "reverse_route": 517,
+   "surface_text": "Along the Susquehanna River to Lock Haven, then on hilly road thru Bellefonte and Tyrone. About one-half macadam and old stone road, balance varying from good shale and gravel to rough dirt and clay. A very satisfactory trip when roads are dry.",
+   "surface_segments": [
+    [
+     0.0,
+     103.3,
+     "About one-half macadam and old stone road, balance varying from good shale and gravel to rough dirt and clay"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Williamsport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 469
+    },
+    {
+     "name": "Linden",
+     "cum_mi": 7.8,
+     "kind": "thru",
+     "page": 469
+    },
+    {
+     "name": "Jersey Shore",
+     "cum_mi": 15.1,
+     "kind": "step",
+     "page": 469
+    },
+    {
+     "name": "Avis",
+     "cum_mi": 19.2,
+     "kind": "thru",
+     "page": 470
+    },
+    {
+     "name": "Lock Haven",
+     "cum_mi": 27.1,
+     "kind": "step",
+     "page": 470
+    },
+    {
+     "name": "Flemington",
+     "cum_mi": 28.9,
+     "kind": "step",
+     "page": 470
+    },
+    {
+     "name": "Mill Hall",
+     "cum_mi": 30.5,
+     "kind": "thru",
+     "page": 470
+    },
+    {
+     "name": "Cedar Springs",
+     "cum_mi": 32.7,
+     "kind": "step",
+     "page": 470
+    },
+    {
+     "name": "Lamar",
+     "cum_mi": 38.0,
+     "kind": "step",
+     "page": 470
+    },
+    {
+     "name": "Clintondale",
+     "cum_mi": 39.8,
+     "kind": "thru",
+     "page": 470
+    },
+    {
+     "name": "Hublersburg",
+     "cum_mi": 43.5,
+     "kind": "thru",
+     "page": 470
+    },
+    {
+     "name": "Zion",
+     "cum_mi": 48.6,
+     "kind": "thru",
+     "page": 470
+    }
+   ],
+   "checks": {
+    "note": "Route continues past last leaf (487 = p.470); extracted through 53.6 (last line, 4-corners before Bellefonte). Bellefonte not yet reached on these pages.",
+    "strictly_increasing": true,
+    "last_equals_total": false,
+    "segments_tile": true
+   }
+  }
+ ]
+}

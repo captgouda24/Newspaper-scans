@@ -1,0 +1,811 @@
+{
+ "tile_id": "aaa1924_r0c3",
+ "map_id": "aaa1924",
+ "model": "claude-opus-5-5",
+ "prompt": "prompts/maps/map_tile_roads_v2.md",
+ "reading": "Legend crop (identical to shard 30's) and 4 quadrant images read at native size, plus 2x enlargements of quadrants a and b sub-crops and 2x crops of the Stroudsburg/Delaware Water Gap, Saylorsburg/Wind Gap and Portland/Belvidere areas (z_*.jpg, x_*.jpg). Classes: very thick solid = improved_primary, medium solid = improved_secondary, black line with white dashes = authorized_unimproved, open double line = minor_fair_weather. No mileage printed; miles null. Primary vs secondary by line weight is a judgement call; route numbers often interrupt the line, flagged low.",
+ "places": [
+  "Pittston",
+  "Wilkes-Barre",
+  "Daleville",
+  "Goldsboro",
+  "Angels",
+  "Haags Mill",
+  "Laanna",
+  "Panther",
+  "Newfoundland",
+  "Canadensis",
+  "Buck Hill Falls",
+  "Mountainhome",
+  "Cresco",
+  "Paradise Valley",
+  "Porters Lake",
+  "Ressaca",
+  "Forest Park",
+  "Bushkill",
+  "Bear Creek",
+  "Stoddartsville",
+  "Blakeslee",
+  "Tobyhanna",
+  "Pocono Lake",
+  "Naomi Pines",
+  "Pocono Summit",
+  "Mt. Pocono",
+  "Pocono Manor",
+  "Swiftwater",
+  "Henryville",
+  "Stites Bridge",
+  "Analomink",
+  "Scotrun",
+  "Long Pond",
+  "Tannersville",
+  "Bartonsville",
+  "Stroudsburg",
+  "E. Stroudsburg",
+  "Marshalls Creek",
+  "Echo Lake",
+  "Shawnee",
+  "N. Water Gap",
+  "Delaware Water Gap",
+  "Slateford",
+  "Portland",
+  "Bethel",
+  "Columbia",
+  "Warrington",
+  "Hainesburg",
+  "Delaware",
+  "Bridgeville",
+  "Belvidere",
+  "Richmond",
+  "Bangor",
+  "Flicksville",
+  "Ross Common",
+  "Wind Gap",
+  "Saylorsburg",
+  "Stormville",
+  "Snydersville",
+  "Brodheadsville",
+  "Gilbert",
+  "Rossland",
+  "Kunkletown",
+  "Effort",
+  "Marvinsburg",
+  "McMichaels",
+  "Kresgeville",
+  "Carbon",
+  "Stembersville",
+  "Little Gap",
+  "Weissport",
+  "Lehighton",
+  "Packerton",
+  "Mauch Chunk",
+  "Weatherly",
+  "Hudsondale",
+  "White Haven",
+  "Summit Springs"
+ ],
+ "edges": [
+  {
+   "a": "Wilkes-Barre",
+   "b": "Bear Creek",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "169",
+   "confidence": "low",
+   "note": "Wilkes-Barre circle lies in the tile to the west; thick line enters at the left edge"
+  },
+  {
+   "a": "Bear Creek",
+   "b": "Stoddartsville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "169",
+   "confidence": "high"
+  },
+  {
+   "a": "Stoddartsville",
+   "b": "Blakeslee",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "169",
+   "confidence": "high"
+  },
+  {
+   "a": "Blakeslee",
+   "b": "Pocono Lake",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "169",
+   "confidence": "low",
+   "note": "gap in the line at the 169 label"
+  },
+  {
+   "a": "Pocono Lake",
+   "b": "Naomi Pines",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "169",
+   "confidence": "high"
+  },
+  {
+   "a": "Naomi Pines",
+   "b": "Pocono Summit",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "169",
+   "confidence": "high"
+  },
+  {
+   "a": "Bear Creek",
+   "b": "Daleville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bear Creek",
+   "b": "White Haven",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Blakeslee",
+   "b": "White Haven",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Summit Springs",
+   "b": "White Haven",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Summit Springs circle is in the tile to the west"
+  },
+  {
+   "a": "Blakeslee",
+   "b": "Long Pond",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "passes an unmarked junction with the Pocono Lake road"
+  },
+  {
+   "a": "Pocono Lake",
+   "b": "Long Pond",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Blakeslee",
+   "b": "Marvinsburg",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "long double line S; junctions near Long Pond crowded"
+  },
+  {
+   "a": "Long Pond",
+   "b": "McMichaels",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Marvinsburg",
+   "b": "Effort",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Effort",
+   "b": "Gilbert",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "McMichaels",
+   "b": "Brodheadsville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Daleville",
+   "b": "Tobyhanna",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "168",
+   "confidence": "low",
+   "note": "Goldsboro joins by a short spur at an unmarked junction; label gap at 168"
+  },
+  {
+   "a": "Goldsboro",
+   "b": "Tobyhanna",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Goldsboro",
+   "b": "Angels",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "254",
+   "confidence": "low",
+   "note": "break at the 254 label"
+  },
+  {
+   "a": "Angels",
+   "b": "Haags Mill",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Haags Mill",
+   "b": "Laanna",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Laanna",
+   "b": "Buck Hill Falls",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "171",
+   "confidence": "low",
+   "note": "break at the 171 label"
+  },
+  {
+   "a": "Buck Hill Falls",
+   "b": "Mountainhome",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "171",
+   "confidence": "high"
+  },
+  {
+   "a": "Mountainhome",
+   "b": "Canadensis",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "short stub"
+  },
+  {
+   "a": "Mountainhome",
+   "b": "Cresco",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Panther",
+   "b": "Canadensis",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Canadensis",
+   "b": "Stites Bridge",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "324",
+   "confidence": "low",
+   "note": "faint dashed segments with label breaks"
+  },
+  {
+   "a": "Tobyhanna",
+   "b": "Mt. Pocono",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "168",
+   "confidence": "high"
+  },
+  {
+   "a": "Pocono Summit",
+   "b": "Mt. Pocono",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pocono Summit",
+   "b": "Pocono Manor",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "171",
+   "confidence": "high"
+  },
+  {
+   "a": "Pocono Manor",
+   "b": "Swiftwater",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "dashed; joins 168 just N of Swiftwater"
+  },
+  {
+   "a": "Mt. Pocono",
+   "b": "Swiftwater",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "168",
+   "confidence": "high"
+  },
+  {
+   "a": "Swiftwater",
+   "b": "Scotrun",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "168",
+   "confidence": "high"
+  },
+  {
+   "a": "Scotrun",
+   "b": "Tannersville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "168",
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Pocono",
+   "b": "Paradise Valley",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "169",
+   "confidence": "low",
+   "note": "break at 169 label; spur to Cresco at unmarked junction"
+  },
+  {
+   "a": "Cresco",
+   "b": "Paradise Valley",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Swiftwater",
+   "b": "Paradise Valley",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Paradise Valley",
+   "b": "Henryville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "169",
+   "confidence": "low",
+   "note": "break at 169 label"
+  },
+  {
+   "a": "Henryville",
+   "b": "Stites Bridge",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "169",
+   "confidence": "high"
+  },
+  {
+   "a": "Henryville",
+   "b": "Tannersville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Stites Bridge",
+   "b": "Analomink",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "169",
+   "confidence": "high"
+  },
+  {
+   "a": "Analomink",
+   "b": "E. Stroudsburg",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "169",
+   "confidence": "high"
+  },
+  {
+   "a": "Tannersville",
+   "b": "Bartonsville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "168",
+   "confidence": "high"
+  },
+  {
+   "a": "Bartonsville",
+   "b": "Stroudsburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stroudsburg",
+   "b": "E. Stroudsburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "E. Stroudsburg",
+   "b": "N. Water Gap",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "crowded junction near Delaware Water Gap"
+  },
+  {
+   "a": "E. Stroudsburg",
+   "b": "Delaware Water Gap",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "crowded junction"
+  },
+  {
+   "a": "Stroudsburg",
+   "b": "Delaware Water Gap",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "N. Water Gap",
+   "b": "Shawnee",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shawnee",
+   "b": "Echo Lake",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via unmarked junction NE of Echo Lake"
+  },
+  {
+   "a": "Echo Lake",
+   "b": "Marshalls Creek",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Echo Lake",
+   "b": "Bushkill",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via unmarked junction"
+  },
+  {
+   "a": "Porters Lake",
+   "b": "Ressaca",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "220",
+   "confidence": "high"
+  },
+  {
+   "a": "Ressaca",
+   "b": "Marshalls Creek",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "220",
+   "confidence": "low",
+   "note": "dashed 220 then solid near Marshalls Creek"
+  },
+  {
+   "a": "Forest Park",
+   "b": "Bushkill",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Delaware Water Gap",
+   "b": "Slateford",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "166",
+   "confidence": "high"
+  },
+  {
+   "a": "Slateford",
+   "b": "Portland",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Portland",
+   "b": "Bethel",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bethel",
+   "b": "Richmond",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Portland",
+   "b": "Columbia",
+   "miles": null,
+   "surface": "unclear",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "river crossing, thin line"
+  },
+  {
+   "a": "Columbia",
+   "b": "Warrington",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Warrington",
+   "b": "Hainesburg",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Portland",
+   "b": "Delaware",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "crosses river"
+  },
+  {
+   "a": "Bridgeville",
+   "b": "Belvidere",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Brodheadsville",
+   "b": "Snydersville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "164",
+   "confidence": "high"
+  },
+  {
+   "a": "Snydersville",
+   "b": "Stroudsburg",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "164",
+   "confidence": "low",
+   "note": "break at 164 label"
+  },
+  {
+   "a": "Brodheadsville",
+   "b": "Gilbert",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gilbert",
+   "b": "Kresgeville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kresgeville",
+   "b": "Carbon",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "164",
+   "confidence": "high"
+  },
+  {
+   "a": "Carbon",
+   "b": "Stembersville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "164",
+   "confidence": "high"
+  },
+  {
+   "a": "Stembersville",
+   "b": "Weissport",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "164",
+   "confidence": "low",
+   "note": "dashed then thick near Weissport"
+  },
+  {
+   "a": "Saylorsburg",
+   "b": "Stormville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "165",
+   "confidence": "high"
+  },
+  {
+   "a": "Stormville",
+   "b": "Stroudsburg",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "165",
+   "confidence": "low",
+   "note": "break at 165 label"
+  },
+  {
+   "a": "Saylorsburg",
+   "b": "Ross Common",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "165",
+   "confidence": "high"
+  },
+  {
+   "a": "Ross Common",
+   "b": "Wind Gap",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "165",
+   "confidence": "low",
+   "note": "break at 165 label"
+  },
+  {
+   "a": "Wind Gap",
+   "b": "Bangor",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "165",
+   "confidence": "high"
+  },
+  {
+   "a": "Bangor",
+   "b": "Flicksville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "165",
+   "confidence": "high"
+  },
+  {
+   "a": "Bangor",
+   "b": "Bethel",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "166",
+   "confidence": "low",
+   "note": "solid, break at 166 label, thick near Bethel"
+  },
+  {
+   "a": "Saylorsburg",
+   "b": "Rossland",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rossland",
+   "b": "Kunkletown",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Kunkletown",
+   "b": "Little Gap",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Nesquehoning",
+   "b": "Mauch Chunk",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mauch Chunk",
+   "b": "Packerton",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Packerton",
+   "b": "Lehighton",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lehighton",
+   "b": "Weissport",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "White Haven",
+   "b": "Weatherly",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line S of White Haven then thick to Weatherly"
+  }
+ ]
+}

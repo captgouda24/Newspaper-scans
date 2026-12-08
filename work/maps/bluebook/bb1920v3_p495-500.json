@@ -1,0 +1,605 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1920_vol_3",
+  "year": 1920,
+  "volume": "Official Automobile Blue Book 1920, vol. 3",
+  "pages": [
+   495,
+   496,
+   497,
+   498,
+   499,
+   500
+  ],
+  "leaf_offset": 47,
+  "prompt": "prompts/maps/bluebook_route_v1.md",
+  "extracted_by": "claude-opus-5-5",
+  "notes": "Route 477 not present on these pages. Route 475's step entries begin at p495 (top of p495 is end of a Wilkes-Barre route, not extracted). p499 lower half and p500 lower half are advertisements."
+ },
+ "routes": [
+  {
+   "route": 475,
+   "origin": "Harrisburg",
+   "destination": "Pottsville",
+   "total_mi": 73.0,
+   "reverse_route": 317,
+   "surface_text": "Via Clarks Ferry, Millersburg, Elizabethville, Lykens, Williamstown and Tower City. Road is under construction to Clarks Ferry (will be concrete); next 13.5 miles shale and dirt; 6.0 miles under construction (will be concrete); 2.4 miles gravel; 13.7 miles stone; 20.1 miles gravel; balance (2.7 miles) macadam. Summary: 20.6 miles under construction; 2.7 miles macadam; 13.7 miles stone; 22.5 miles gravel; 13.5 miles shale and dirt.",
+   "surface_segments": [
+    [
+     0.0,
+     14.6,
+     "under construction (will be concrete)"
+    ],
+    [
+     14.6,
+     28.1,
+     "shale and dirt"
+    ],
+    [
+     28.1,
+     34.1,
+     "under construction (will be concrete)"
+    ],
+    [
+     34.1,
+     36.5,
+     "gravel"
+    ],
+    [
+     36.5,
+     50.2,
+     "stone"
+    ],
+    [
+     50.2,
+     70.3,
+     "gravel"
+    ],
+    [
+     70.3,
+     73.0,
+     "macadam"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 495,
+     "state": "PA"
+    },
+    {
+     "name": "Fort Hunter",
+     "cum_mi": 5.7,
+     "kind": "step",
+     "page": 495
+    },
+    {
+     "name": "Dauphin",
+     "cum_mi": 8.3,
+     "kind": "step",
+     "page": 495
+    },
+    {
+     "name": "Speeceville",
+     "cum_mi": 12.0,
+     "kind": "thru",
+     "page": 495
+    },
+    {
+     "name": "Clarks Ferry",
+     "cum_mi": 14.6,
+     "kind": "step",
+     "page": 495
+    },
+    {
+     "name": "Halifax",
+     "cum_mi": 22.0,
+     "kind": "step",
+     "page": 495
+    },
+    {
+     "name": "McClellan Sta.",
+     "cum_mi": 26.0,
+     "kind": "thru",
+     "page": 495,
+     "note": "printed 'Pass McClellan Sta. on left 26.0' (railroad station name)"
+    },
+    {
+     "name": "Millersburg",
+     "cum_mi": 28.1,
+     "kind": "step",
+     "page": 495
+    },
+    {
+     "name": "Rife",
+     "cum_mi": 34.1,
+     "kind": "step",
+     "page": 495
+    },
+    {
+     "name": "Elizabethville",
+     "cum_mi": 37.2,
+     "kind": "step",
+     "page": 495
+    },
+    {
+     "name": "Loyalton",
+     "cum_mi": 40.3,
+     "kind": "thru",
+     "page": 495
+    },
+    {
+     "name": "Lykens",
+     "cum_mi": 43.7,
+     "kind": "step",
+     "page": 495
+    },
+    {
+     "name": "Wiconisco",
+     "cum_mi": 44.3,
+     "kind": "step",
+     "page": 495
+    },
+    {
+     "name": "Williamstown",
+     "cum_mi": 48.3,
+     "kind": "step",
+     "page": 495
+    },
+    {
+     "name": "Tower City",
+     "cum_mi": 52.0,
+     "kind": "step",
+     "page": 496
+    },
+    {
+     "name": "Keffers",
+     "cum_mi": 56.6,
+     "kind": "thru",
+     "page": 496
+    },
+    {
+     "name": "Joliet",
+     "cum_mi": 57.3,
+     "kind": "step",
+     "page": 496
+    },
+    {
+     "name": "Tremont",
+     "cum_mi": 61.1,
+     "kind": "step",
+     "page": 496
+    },
+    {
+     "name": "Newtown",
+     "cum_mi": 63.8,
+     "kind": "step",
+     "page": 496
+    },
+    {
+     "name": "Llewellyn",
+     "cum_mi": 68.2,
+     "kind": "thru",
+     "page": 496
+    },
+    {
+     "name": "Pottsville",
+     "cum_mi": 73.0,
+     "kind": "step",
+     "page": 496
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "note": "p496 'Caution for RR 53.8' at Joliet 57.3 is as printed (likely misprint for 58.8); not a place, no effect"
+   }
+  },
+  {
+   "route": 476,
+   "origin": "Harrisburg",
+   "destination": "Delaware Water Gap",
+   "total_mi": 129.7,
+   "reverse_route": 316,
+   "surface_text": "Via Linglestown, Ono, Pottsville, Port Carbon, Tuscarora, Tamaqua, Mauch Chunk and Lehighton. Macadam to Linglestown; balance clay and gravel, with some short stretches of macadam or brick thru towns.",
+   "surface_segments": [
+    [
+     0.0,
+     8.7,
+     "macadam"
+    ],
+    [
+     8.7,
+     129.7,
+     "clay and gravel, with some short stretches of macadam or brick thru towns"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 496,
+     "state": "PA"
+    },
+    {
+     "name": "Progress",
+     "cum_mi": 3.1,
+     "kind": "thru",
+     "page": 496
+    },
+    {
+     "name": "Linglestown",
+     "cum_mi": 8.7,
+     "kind": "step",
+     "page": 496
+    },
+    {
+     "name": "W. Hanover",
+     "cum_mi": 15.4,
+     "kind": "step",
+     "page": 496
+    },
+    {
+     "name": "Grantville",
+     "cum_mi": 17.1,
+     "kind": "step",
+     "page": 496
+    },
+    {
+     "name": "E. Hanover",
+     "cum_mi": 20.4,
+     "kind": "step",
+     "page": 496
+    },
+    {
+     "name": "Harpers Tavern",
+     "cum_mi": 21.3,
+     "kind": "thru",
+     "page": 496
+    },
+    {
+     "name": "Ono",
+     "cum_mi": 23.6,
+     "kind": "step",
+     "page": 496
+    },
+    {
+     "name": "Bordnersville",
+     "cum_mi": 27.9,
+     "kind": "step",
+     "page": 496
+    },
+    {
+     "name": "Inwood",
+     "cum_mi": 30.9,
+     "kind": "step",
+     "page": 496,
+     "note": "printed 'Inwood (or Onset P. O.)'"
+    },
+    {
+     "name": "Suedburg",
+     "cum_mi": 37.8,
+     "kind": "thru",
+     "page": 496
+    },
+    {
+     "name": "Pine Grove",
+     "cum_mi": 43.1,
+     "kind": "step",
+     "page": 496
+    },
+    {
+     "name": "Friedensburg",
+     "cum_mi": 51.9,
+     "kind": "step",
+     "page": 497
+    },
+    {
+     "name": "Schuylkill Haven",
+     "cum_mi": 56.9,
+     "kind": "step",
+     "page": 497
+    },
+    {
+     "name": "Pottsville",
+     "cum_mi": 60.6,
+     "kind": "step",
+     "page": 497
+    },
+    {
+     "name": "Port Carbon",
+     "cum_mi": 62.4,
+     "kind": "step",
+     "page": 497
+    },
+    {
+     "name": "New Philadelphia",
+     "cum_mi": 66.2,
+     "kind": "step",
+     "page": 497
+    },
+    {
+     "name": "Middleport",
+     "cum_mi": 68.3,
+     "kind": "thru",
+     "page": 497
+    },
+    {
+     "name": "Tuscarora",
+     "cum_mi": 72.4,
+     "kind": "step",
+     "page": 497
+    },
+    {
+     "name": "Tamaqua",
+     "cum_mi": 76.6,
+     "kind": "step",
+     "page": 497
+    },
+    {
+     "name": "Mauch Chunk",
+     "cum_mi": 90.7,
+     "kind": "step",
+     "page": 497
+    },
+    {
+     "name": "Lehighton",
+     "cum_mi": 94.4,
+     "kind": "step",
+     "page": 497
+    },
+    {
+     "name": "Weissport",
+     "cum_mi": 94.9,
+     "kind": "step",
+     "page": 498
+    },
+    {
+     "name": "E. Weissport",
+     "cum_mi": 95.7,
+     "kind": "step",
+     "page": 498
+    },
+    {
+     "name": "Harrity",
+     "cum_mi": 97.0,
+     "kind": "step",
+     "page": 498
+    },
+    {
+     "name": "Stemlersville",
+     "cum_mi": 100.8,
+     "kind": "step",
+     "page": 498
+    },
+    {
+     "name": "Carbon",
+     "cum_mi": 105.9,
+     "kind": "step",
+     "page": 498
+    },
+    {
+     "name": "Kresgeville",
+     "cum_mi": 108.2,
+     "kind": "step",
+     "page": 498
+    },
+    {
+     "name": "Gilbert",
+     "cum_mi": 111.8,
+     "kind": "step",
+     "page": 498
+    },
+    {
+     "name": "Brodheadsville",
+     "cum_mi": 114.3,
+     "kind": "step",
+     "page": 498
+    },
+    {
+     "name": "McIlhaney",
+     "cum_mi": 116.3,
+     "kind": "step",
+     "page": 498
+    },
+    {
+     "name": "Sciota",
+     "cum_mi": 118.7,
+     "kind": "step",
+     "page": 498
+    },
+    {
+     "name": "Bossardsville",
+     "cum_mi": 123.7,
+     "kind": "step",
+     "page": 498
+    },
+    {
+     "name": "Delaware Water Gap",
+     "cum_mi": 129.7,
+     "kind": "step",
+     "page": 498
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 478,
+   "origin": "Harrisburg",
+   "destination": "Reading",
+   "total_mi": 52.8,
+   "reverse_route": 276,
+   "surface_text": "Via Hummelstown, Lebanon, Womelsdorf and Wernersville. Macadam and stone roads all the way.",
+   "surface_segments": [
+    [
+     0.0,
+     52.8,
+     "Macadam and stone roads all the way"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 498,
+     "state": "PA"
+    },
+    {
+     "name": "Hummelstown",
+     "cum_mi": 9.4,
+     "kind": "step",
+     "page": 498
+    },
+    {
+     "name": "Swatara",
+     "cum_mi": 11.8,
+     "kind": "thru",
+     "page": 498
+    },
+    {
+     "name": "Hershey",
+     "cum_mi": 12.8,
+     "kind": "thru",
+     "page": 498
+    },
+    {
+     "name": "Palmyra",
+     "cum_mi": 16.1,
+     "kind": "step",
+     "page": 498
+    },
+    {
+     "name": "Annville",
+     "cum_mi": 20.7,
+     "kind": "step",
+     "page": 498
+    },
+    {
+     "name": "Lebanon",
+     "cum_mi": 25.3,
+     "kind": "step",
+     "page": 499
+    },
+    {
+     "name": "Avon",
+     "cum_mi": 27.4,
+     "kind": "thru",
+     "page": 499
+    },
+    {
+     "name": "Myerstown",
+     "cum_mi": 32.0,
+     "kind": "thru",
+     "page": 499
+    },
+    {
+     "name": "Stouchsburg",
+     "cum_mi": 35.7,
+     "kind": "thru",
+     "page": 499
+    },
+    {
+     "name": "Womelsdorf",
+     "cum_mi": 38.6,
+     "kind": "step",
+     "page": 499
+    },
+    {
+     "name": "Robesonia",
+     "cum_mi": 41.2,
+     "kind": "step",
+     "page": 499
+    },
+    {
+     "name": "Wernersville",
+     "cum_mi": 44.7,
+     "kind": "step",
+     "page": 500
+    },
+    {
+     "name": "Sinking Springs",
+     "cum_mi": 47.8,
+     "kind": "step",
+     "page": 500
+    },
+    {
+     "name": "Reading",
+     "cum_mi": 52.8,
+     "kind": "step",
+     "page": 500
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  },
+  {
+   "route": 479,
+   "origin": "Lebanon",
+   "destination": "Lancaster",
+   "total_mi": 24.4,
+   "reverse_route": 265,
+   "surface_text": "Via Cornwall, Manheim and E. Petersburg. Stone pike and graded dirt roads.",
+   "surface_segments": [
+    [
+     0.0,
+     24.4,
+     "Stone pike and graded dirt roads"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Lebanon",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 500,
+     "state": "PA"
+    },
+    {
+     "name": "Cornwall",
+     "cum_mi": 5.1,
+     "kind": "step",
+     "page": 500
+    },
+    {
+     "name": "Manheim",
+     "cum_mi": 13.7,
+     "kind": "step",
+     "page": 500
+    },
+    {
+     "name": "E. Petersburg",
+     "cum_mi": 19.2,
+     "kind": "step",
+     "page": 501,
+     "note": "added by coordinator from p501"
+    },
+    {
+     "name": "Lancaster",
+     "cum_mi": 24.4,
+     "kind": "step",
+     "page": 501,
+     "note": "added by coordinator from p501"
+    }
+   ],
+   "note": "Route continues past page 500 (last entry on given pages: Manheim 13.7); remainder (incl. E. Petersburg, Lancaster) on p501, not extracted here.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true,
+    "last_equals_total_note": "expected false: route cut off at page 500"
+   }
+  }
+ ]
+}

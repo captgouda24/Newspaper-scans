@@ -1,0 +1,1475 @@
+{
+ "tile_id": "aaa1916_r2c2",
+ "map_id": "aaa1916",
+ "model": "claude-opus-5-5",
+ "prompt": "prompts/maps/map_tile_roads_v2.md",
+ "reading": "Read the legend crop (heavy lines = main arteries, thin = other roads; no mileage printed, all miles null) and the 4 quadrants, then enlarged crops z_a1-z_a3, z_b1-z_b2, z_c1-z_c2, z_d1-z_d2 in work/maps/shard_inputs/70/. Heavy = main_artery, hairline = other_road; several roads (Lebanon-Bismarck-Manheim, Manheim-Lititz, Mechanicsburg-New Holland, Gap-Atglen-Greentree) are drawn at an intermediate weight and are marked low confidence. Edges through unnamed junctions are noted. Very crowded areas (Ephrata/Akron/Brownstown junction, Reading east roads toward Amity/Douglassville, Elverson/Marsh/Loag) were only partly resolved; unresolved pairs left out.",
+ "places": [
+  "Jonestown",
+  "Mt. Zion",
+  "Bell Grove",
+  "Lebanon",
+  "Annville",
+  "Palmyra",
+  "Myerstown",
+  "Stouchburg",
+  "Womelsdorf",
+  "Avon",
+  "Prescott",
+  "Newmanstown",
+  "Milbach",
+  "Kleinfeltersville",
+  "Schaefferstown",
+  "Bismarck",
+  "Fontana",
+  "Cornwall",
+  "Campbelltown",
+  "Colebrook",
+  "Mt. Gretna",
+  "Mt. Hope",
+  "Elstonville",
+  "Mastersonville",
+  "Brickerville",
+  "Clay",
+  "Schoeneck",
+  "Denver",
+  "Stevens",
+  "Lincoln",
+  "Brunnerville",
+  "Manheim",
+  "Lititz",
+  "Elizabethtown",
+  "Rheems",
+  "Ephrata",
+  "Akron",
+  "Brownstown",
+  "Temple",
+  "Muhlenburg",
+  "Reading",
+  "Friedensburg",
+  "Oley",
+  "Jacksonwald",
+  "Stonersville",
+  "Baumstown",
+  "Robesonia",
+  "Wernersville",
+  "Sinking Spring",
+  "Fritztown",
+  "Shillington",
+  "Gouglersville",
+  "Reinhold Sta.",
+  "Adamstown",
+  "Swartzville",
+  "Reamstown",
+  "Gibraltar",
+  "Birdsboro",
+  "Beckersville",
+  "Falls French Creek",
+  "Warwick",
+  "Knauertown",
+  "Morgantown",
+  "Elverson",
+  "Marsh",
+  "Murrell",
+  "Weaverland",
+  "Hinkletown",
+  "Churchtown",
+  "Goodville",
+  "Blue Ball",
+  "New Holland",
+  "Bareville",
+  "Mechanicsburg",
+  "Beartown",
+  "Honey Brook",
+  "Loag",
+  "Glenmore",
+  "E. Nantmeal",
+  "Lyndale",
+  "Guthrieville",
+  "Mt. Joy",
+  "Salunga",
+  "Landisville",
+  "Maytown",
+  "Bainbridge",
+  "Marietta",
+  "Silver Spring",
+  "Rohrerstown",
+  "Mountville",
+  "Columbia",
+  "Wrightsville",
+  "Hellam",
+  "Stonybrook",
+  "Washington Boro",
+  "Manorville",
+  "Millersville",
+  "Cresswell",
+  "Rock Hill",
+  "Safe Harbor",
+  "New Danville",
+  "Marticville",
+  "Neffsville",
+  "E. Petersburg",
+  "Oregon",
+  "Landis Valley",
+  "Binkley",
+  "Lancaster",
+  "Bird in Hand",
+  "Intercourse",
+  "Pequa",
+  "Compass",
+  "Wagontown",
+  "Sadsburyville",
+  "Coatesville",
+  "Thorndale",
+  "Soudersburg",
+  "Paradise",
+  "Kinzers",
+  "Strasburg",
+  "Gap",
+  "Christiana",
+  "Bart",
+  "Greentree",
+  "Atglen",
+  "Parkesburg",
+  "Pomeroy",
+  "Youngsburg",
+  "Embreeville",
+  "Unionville",
+  "Cochranville",
+  "New Providence",
+  "Quarryville",
+  "Red Lion",
+  "Rawlinsville"
+ ],
+ "edges": [
+  {
+   "a": "Grantville",
+   "b": "E. Hanover",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Grantville circle at the tile's western edge (label cut to \"...lle\")"
+  },
+  {
+   "a": "E. Hanover",
+   "b": "Jonestown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Jonestown",
+   "b": "Lebanon",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hershey",
+   "b": "Palmyra",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Hershey circle at the tile's western edge (label outside tile)"
+  },
+  {
+   "a": "Palmyra",
+   "b": "Annville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Annville",
+   "b": "Lebanon",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bell Grove",
+   "b": "Annville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin line joins the artery at an unnamed junction just west of Annville"
+  },
+  {
+   "a": "Jonestown",
+   "b": "Mt. Zion",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Mt. Zion",
+   "b": "Myerstown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lebanon",
+   "b": "Avon",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Avon",
+   "b": "Prescott",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Prescott",
+   "b": "Myerstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Avon",
+   "b": "Myerstown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "thin direct road north of the artery"
+  },
+  {
+   "a": "Myerstown",
+   "b": "Stouchburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stouchburg",
+   "b": "Womelsdorf",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Avon",
+   "b": "Schaefferstown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Schaefferstown",
+   "b": "Kleinfeltersville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kleinfeltersville",
+   "b": "Milbach",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Milbach",
+   "b": "Newmanstown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Newmanstown",
+   "b": "Womelsdorf",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Schaefferstown",
+   "b": "Cornwall",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "thin road branching; several parallel thin lines between Avon, Cornwall and Schaefferstown"
+  },
+  {
+   "a": "Schaefferstown",
+   "b": "Clay",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "long thin line south to the artery at Clay"
+  },
+  {
+   "a": "Campbelltown",
+   "b": "Fontana",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fontana",
+   "b": "Bismarck",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bismarck",
+   "b": "Cornwall",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fontana",
+   "b": "Colebrook",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Colebrook",
+   "b": "Mastersonville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mastersonville",
+   "b": "Mt. Hope",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mastersonville",
+   "b": "Manheim",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lebanon",
+   "b": "Bismarck",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "intermediate weight, lighter than the Lebanon-Cornwall line"
+  },
+  {
+   "a": "Lebanon",
+   "b": "Cornwall",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bismarck",
+   "b": "Mt. Hope",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "intermediate weight; passes east of Mt. Gretna"
+  },
+  {
+   "a": "Mt. Gretna",
+   "b": "Mt. Hope",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Mt. Hope",
+   "b": "Elstonville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "intermediate weight"
+  },
+  {
+   "a": "Elstonville",
+   "b": "Manheim",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "intermediate weight"
+  },
+  {
+   "a": "Cornwall",
+   "b": "Brickerville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Brickerville",
+   "b": "Lititz",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Brickerville",
+   "b": "Clay",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Clay",
+   "b": "Lincoln",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lincoln",
+   "b": "Ephrata",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Clay",
+   "b": "Brunnerville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Brunnerville",
+   "b": "Lititz",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Schoeneck",
+   "b": "Clay",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Schoeneck",
+   "b": "Denver",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Manheim",
+   "b": "Lititz",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "intermediate weight"
+  },
+  {
+   "a": "Lititz",
+   "b": "Akron",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "line weight between thin and heavy; crowded junction near Akron"
+  },
+  {
+   "a": "Womelsdorf",
+   "b": "Robesonia",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Robesonia",
+   "b": "Wernersville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wernersville",
+   "b": "Sinking Spring",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Sinking Spring",
+   "b": "Reading",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Sinking Spring",
+   "b": "Fritztown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Fritztown",
+   "b": "Reinhold Sta.",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wernersville",
+   "b": "Reinhold Sta.",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "wiggly thin line"
+  },
+  {
+   "a": "Reinhold Sta.",
+   "b": "Denver",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Denver",
+   "b": "Reamstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "short heavy link"
+  },
+  {
+   "a": "Denver",
+   "b": "Stevens",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stevens",
+   "b": "Ephrata",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Reading",
+   "b": "Shillington",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Shillington",
+   "b": "Gouglersville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gouglersville",
+   "b": "Adamstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Adamstown",
+   "b": "Swartzville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Swartzville",
+   "b": "Reamstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Reamstown",
+   "b": "Ephrata",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Reading",
+   "b": "Muhlenburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Reading",
+   "b": "Temple",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Reading",
+   "b": "Jacksonwald",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Jacksonwald",
+   "b": "Oley",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Jacksonwald",
+   "b": "Stonersville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Reading",
+   "b": "Baumstown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "heavy line southeast from Reading; exact start at Reading crowded by river"
+  },
+  {
+   "a": "Reading",
+   "b": "Gibraltar",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gibraltar",
+   "b": "Birdsboro",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Reading",
+   "b": "Beckersville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Beckersville",
+   "b": "Birdsboro",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Beckersville",
+   "b": "Morgantown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Morgantown",
+   "b": "Elverson",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Elverson",
+   "b": "Warwick",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Warwick",
+   "b": "Knauertown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Falls French Creek",
+   "b": "Knauertown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Ephrata",
+   "b": "Murrell",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Murrell",
+   "b": "Hinkletown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hinkletown",
+   "b": "Weaverland",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Weaverland",
+   "b": "Churchtown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Churchtown",
+   "b": "Morgantown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hinkletown",
+   "b": "Blue Ball",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Blue Ball",
+   "b": "Goodville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Goodville",
+   "b": "Churchtown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Blue Ball",
+   "b": "Beartown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Beartown",
+   "b": "Honey Brook",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Morgantown",
+   "b": "Honey Brook",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Honey Brook",
+   "b": "Guthrieville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Loag",
+   "b": "Glenmore",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Glenmore",
+   "b": "Lyndale",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Brownstown",
+   "b": "Mechanicsburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mechanicsburg",
+   "b": "Bareville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "intermediate weight"
+  },
+  {
+   "a": "Bareville",
+   "b": "New Holland",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "intermediate weight"
+  },
+  {
+   "a": "New Holland",
+   "b": "Blue Ball",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "intermediate weight"
+  },
+  {
+   "a": "Elizabethtown",
+   "b": "Rheems",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rheems",
+   "b": "Mt. Joy",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Joy",
+   "b": "Salunga",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "lighter near Mt. Joy, heavy from Salunga east"
+  },
+  {
+   "a": "Salunga",
+   "b": "Landisville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Landisville",
+   "b": "Lancaster",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Joy",
+   "b": "Manheim",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Manheim",
+   "b": "E. Petersburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "intermediate weight"
+  },
+  {
+   "a": "E. Petersburg",
+   "b": "Lancaster",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "intermediate weight"
+  },
+  {
+   "a": "Lititz",
+   "b": "Neffsville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Neffsville",
+   "b": "Lancaster",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Oregon",
+   "b": "Landis Valley",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "intermediate weight"
+  },
+  {
+   "a": "Landis Valley",
+   "b": "Lancaster",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "intermediate weight"
+  },
+  {
+   "a": "Binkley",
+   "b": "Lancaster",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Binkley",
+   "b": "Mechanicsburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Elizabethtown",
+   "b": "Maytown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Bainbridge",
+   "b": "Maytown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Joy",
+   "b": "Maytown",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "intermediate weight"
+  },
+  {
+   "a": "Maytown",
+   "b": "Marietta",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mt. Joy",
+   "b": "Marietta",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "joins the Marietta-Columbia road at an unnamed junction east of Marietta"
+  },
+  {
+   "a": "Marietta",
+   "b": "Columbia",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Silver Spring",
+   "b": "Rohrerstown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rohrerstown",
+   "b": "Lancaster",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Lancaster",
+   "b": "Mountville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Mountville",
+   "b": "Columbia",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Columbia",
+   "b": "Wrightsville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "river bridge"
+  },
+  {
+   "a": "Wrightsville",
+   "b": "Hellam",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Hellam",
+   "b": "Stonybrook",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lancaster",
+   "b": "Millersville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Millersville",
+   "b": "Manorville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Manorville",
+   "b": "Washington Boro",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Washington Boro",
+   "b": "Cresswell",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Cresswell",
+   "b": "Safe Harbor",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Millersville",
+   "b": "Rock Hill",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rock Hill",
+   "b": "Safe Harbor",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lancaster",
+   "b": "New Danville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Danville",
+   "b": "Marticville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lancaster",
+   "b": "New Providence",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "line weight between thin and heavy"
+  },
+  {
+   "a": "Lancaster",
+   "b": "Bird in Hand",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bird in Hand",
+   "b": "Intercourse",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Intercourse",
+   "b": "Pequa",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pequa",
+   "b": "Compass",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Compass",
+   "b": "Wagontown",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wagontown",
+   "b": "Coatesville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Compass",
+   "b": "Sadsburyville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lancaster",
+   "b": "Soudersburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Soudersburg",
+   "b": "Paradise",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Paradise",
+   "b": "Kinzers",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kinzers",
+   "b": "Sadsburyville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high",
+   "note": "passes just north of Gap"
+  },
+  {
+   "a": "Sadsburyville",
+   "b": "Coatesville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Coatesville",
+   "b": "Thorndale",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lancaster",
+   "b": "Strasburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Strasburg",
+   "b": "Gap",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Gap",
+   "b": "Christiana",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "intermediate weight"
+  },
+  {
+   "a": "Christiana",
+   "b": "Atglen",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "intermediate weight"
+  },
+  {
+   "a": "Bart",
+   "b": "Greentree",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Strasburg",
+   "b": "Bart",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "via unnamed junction on the Strasburg-Gap road"
+  },
+  {
+   "a": "Greentree",
+   "b": "Atglen",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "intermediate weight"
+  },
+  {
+   "a": "Greentree",
+   "b": "Quarryville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "intermediate weight"
+  },
+  {
+   "a": "New Providence",
+   "b": "Quarryville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Atglen",
+   "b": "Parkesburg",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Parkesburg",
+   "b": "Sadsburyville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Parkesburg",
+   "b": "Pomeroy",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pomeroy",
+   "b": "Coatesville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pomeroy",
+   "b": "Youngsburg",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Atglen",
+   "b": "Cochranville",
+   "miles": null,
+   "surface": "main_artery",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Coatesville",
+   "b": "Embreeville",
+   "miles": null,
+   "surface": "other_road",
+   "route_marker": null,
+   "confidence": "low"
+  }
+ ]
+}

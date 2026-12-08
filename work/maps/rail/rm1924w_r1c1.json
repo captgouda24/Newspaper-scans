@@ -1,0 +1,690 @@
+{
+ "tile_id": "rm1924w_r1c1",
+ "map_id": "rm1924_pa_west",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Adams",
+  "Ashville",
+  "Belsano",
+  "Beulah Road",
+  "Border",
+  "Bradley Jc.",
+  "Bruce",
+  "Brush Valley",
+  "Carrolltown",
+  "Cassandra",
+  "Claghorn",
+  "Colver",
+  "Colver Heights",
+  "Condron",
+  "Conemaugh",
+  "Conpitt Jc.",
+  "Cresson",
+  "Dale",
+  "Dam",
+  "Davidsville",
+  "Dias",
+  "Dilltown",
+  "Driscoll",
+  "Dunlo",
+  "Dysart",
+  "Ebensburg",
+  "Ebensburg Jc.",
+  "Edwards",
+  "Ehrenfeld",
+  "Eleanor",
+  "Elton",
+  "Ferndale",
+  "Foustwell",
+  "Gallitzin",
+  "Heshbon",
+  "Huff",
+  "Johnstown",
+  "Klines",
+  "Krings",
+  "Lilly",
+  "Llanfair",
+  "Lloydell",
+  "Loretto Road",
+  "Lovett or Sidman P.O.",
+  "Luckett",
+  "Martintown",
+  "Mineral Point",
+  "Nanty Glo",
+  "New Florence",
+  "Nipton",
+  "Noel",
+  "Onnalinda",
+  "Paint Creek",
+  "Parkhill",
+  "Portage",
+  "Puritan",
+  "Revloc",
+  "Revloc Jc.",
+  "Rexis",
+  "Romar",
+  "Ruthford",
+  "Salix",
+  "Scalp Level",
+  "Seanor",
+  "Seward",
+  "Shade Creek",
+  "Sonman",
+  "South Fork",
+  "St. Michael",
+  "Summerhill",
+  "Syberton",
+  "Vintondale",
+  "Walsall",
+  "Wehrum",
+  "Wheatfield",
+  "Wildwood Sprs.",
+  "Wilmore",
+  "Windber"
+ ],
+ "edges": [
+  {
+   "a": "Heshbon",
+   "b": "Dias",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Dias",
+   "b": "Dilltown",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "Scottglen label nearby"
+  },
+  {
+   "a": "Dilltown",
+   "b": "Wheatfield",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Wheatfield",
+   "b": "Wehrum",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Wehrum",
+   "b": "Rexis",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Rexis",
+   "b": "Vintondale",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Vintondale",
+   "b": "Nanty Glo",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Nanty Glo",
+   "b": "Revloc Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Revloc Jc.",
+   "b": "Beulah Road",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Beulah Road",
+   "b": "Revloc",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Revloc",
+   "b": "Ebensburg",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Ebensburg",
+   "b": "Ebensburg Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Heshbon",
+   "b": "Claghorn",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Claghorn",
+   "b": "Brush Valley",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Rexis",
+   "b": "Nipton",
+   "mode": "steam",
+   "rr_number": "24",
+   "confidence": "low"
+  },
+  {
+   "a": "Adams",
+   "b": "Klines",
+   "mode": "steam",
+   "rr_number": "24",
+   "confidence": "low"
+  },
+  {
+   "a": "Revloc Jc.",
+   "b": "Romar",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "Cambria & Indiana?"
+  },
+  {
+   "a": "Romar",
+   "b": "Eleanor",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Eleanor",
+   "b": "Belsano",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Belsano",
+   "b": "Edwards",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Edwards",
+   "b": "Colver",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Bradley Jc.",
+   "b": "Colver Heights",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Bradley Jc.",
+   "b": "Carrolltown",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Bradley Jc.",
+   "b": "Driscoll",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Driscoll",
+   "b": "Loretto Road",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Loretto Road",
+   "b": "Ebensburg Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Ebensburg Jc.",
+   "b": "Noel",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Noel",
+   "b": "Luckett",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "Munster label nearby"
+  },
+  {
+   "a": "Luckett",
+   "b": "Cresson",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Cresson",
+   "b": "Wildwood Sprs.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Wildwood Sprs.",
+   "b": "Syberton",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Syberton",
+   "b": "Ashville",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Ashville",
+   "b": "Dysart",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Dysart",
+   "b": "Condron",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Bruce",
+   "b": "Huff",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Huff",
+   "b": "Seward",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "river line, Boltz between?"
+  },
+  {
+   "a": "Seward",
+   "b": "Johnstown",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "New Florence",
+   "b": "Conpitt Jc.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Johnstown",
+   "b": "Conemaugh",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Conemaugh",
+   "b": "Parkhill",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Parkhill",
+   "b": "Mineral Point",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Mineral Point",
+   "b": "South Fork",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "South Fork",
+   "b": "Summerhill",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Summerhill",
+   "b": "Wilmore",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Wilmore",
+   "b": "Portage",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Portage",
+   "b": "Sonman",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Sonman",
+   "b": "Cassandra",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Cassandra",
+   "b": "Lilly",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Lilly",
+   "b": "Cresson",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Cresson",
+   "b": "Gallitzin",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "South Fork",
+   "b": "Ehrenfeld",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Ehrenfeld",
+   "b": "St. Michael",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "St. Michael",
+   "b": "Lovett or Sidman P.O.",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Lovett or Sidman P.O.",
+   "b": "Ruthford",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Ruthford",
+   "b": "Onnalinda",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Portage",
+   "b": "Puritan",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Puritan",
+   "b": "Martintown",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Lloydell",
+   "b": "Dunlo",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Dunlo",
+   "b": "Llanfair",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Elton",
+   "b": "Salix",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Johnstown",
+   "b": "Ferndale",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Ferndale",
+   "b": "Krings",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Krings",
+   "b": "Walsall",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Walsall",
+   "b": "Paint Creek",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Paint Creek",
+   "b": "Border",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Border",
+   "b": "Dam",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Dam",
+   "b": "Seanor",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Seanor",
+   "b": "Foustwell",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Walsall",
+   "b": "Scalp Level",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Scalp Level",
+   "b": "Windber",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Scalp Level",
+   "b": "Elton",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low"
+  },
+  {
+   "a": "Nanty Glo",
+   "b": "Beulah Road",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Ebensburg",
+   "b": "Beulah Road",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "red lines join south of Beulah Road"
+  },
+  {
+   "a": "Beulah Road",
+   "b": "Mineral Point",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "via Salt Lick Run"
+  },
+  {
+   "a": "Mineral Point",
+   "b": "South Fork",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Mineral Point",
+   "b": "Parkhill",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Parkhill",
+   "b": "Conemaugh",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Conemaugh",
+   "b": "Johnstown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Johnstown",
+   "b": "Dale",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dale",
+   "b": "Walsall",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "via Krings"
+  },
+  {
+   "a": "Walsall",
+   "b": "Scalp Level",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Scalp Level",
+   "b": "Windber",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dale",
+   "b": "Shade Creek",
+   "mode": "electric",
+   "rr_number": "8",
+   "confidence": "low",
+   "note": "red 8 printed on line"
+  },
+  {
+   "a": "Shade Creek",
+   "b": "Davidsville",
+   "mode": "electric",
+   "rr_number": "8",
+   "confidence": "low"
+  },
+  {
+   "a": "Davidsville",
+   "b": "Foustwell",
+   "mode": "electric",
+   "rr_number": "8",
+   "confidence": "low"
+  }
+ ]
+}

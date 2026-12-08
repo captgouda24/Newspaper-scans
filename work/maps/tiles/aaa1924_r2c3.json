@@ -1,0 +1,1188 @@
+{
+ "tile_id": "aaa1924_r2c3",
+ "map_id": "aaa1924",
+ "model": "claude-opus-5-5",
+ "reading": "Read legend and all four quadrants, then 1.5x enlarged sub-crops of the a, b and c quadrants (crop_*.jpg in work/maps/shard_inputs/39/). Classes come from line weight: heavy = primary, medium = secondary, black with white breaks = authorized, thin double = minor. The map prints no mileages. The Philadelphia/Camden core (quadrant d) is too dense to resolve, so only a few clear suburban edges are recorded there. Several dots sit ambiguously between labels; those edges are marked low.",
+ "places": [
+  "Ambler",
+  "Amityville",
+  "Anselma",
+  "Ardmore",
+  "Bally",
+  "Barto",
+  "Baumstown",
+  "Berwyn",
+  "Birdsboro",
+  "Blooming Glen",
+  "Boyertown",
+  "Brandywine",
+  "Bridgeport",
+  "Broomall",
+  "Bryn Mawr",
+  "Buckingham",
+  "Bud",
+  "Bustleton",
+  "CAMDEN",
+  "COATESVILLE",
+  "Center Bridge",
+  "Center Square",
+  "Chalfont",
+  "Chester Springs",
+  "Conshohocken",
+  "Coventryville",
+  "Danboro",
+  "Darby",
+  "Devault",
+  "Devon",
+  "Douglassville",
+  "Downingtown",
+  "Doylestown",
+  "Dreshertown",
+  "Dublin",
+  "E.Greenville",
+  "Eagle",
+  "Edison",
+  "Elverson",
+  "Embreeville",
+  "Exton",
+  "Fairview",
+  "Feasterville",
+  "Fountainville",
+  "Friedensburg",
+  "Gilbertsville",
+  "Glenmoore",
+  "Goshenville",
+  "Gradyville",
+  "Green Lane",
+  "Guthrieville",
+  "Gwynedd",
+  "Harleysville",
+  "Hartsville",
+  "Hatboro",
+  "Hatfield",
+  "Horsham",
+  "Iron Bridge",
+  "Jacksonwald",
+  "Jamison",
+  "Jenkintown",
+  "Kimberton",
+  "Kulpsville",
+  "Lahaska",
+  "Lansdale",
+  "Lansdowne",
+  "Lime Kiln",
+  "Limerick",
+  "Line Lexington",
+  "Linfield",
+  "Lionville",
+  "Llanerch",
+  "Loag",
+  "Lyndell",
+  "Malvern",
+  "Manatawny",
+  "Marple",
+  "Marsh",
+  "Montgomeryville",
+  "Mortonville",
+  "N.Wales",
+  "NORRISTOWN",
+  "Neshaminy",
+  "New Hanover",
+  "Newtown Square",
+  "Oaks",
+  "Obelisk",
+  "Ogontz",
+  "PHILADELPHIA",
+  "PHOENIXVILLE",
+  "POTTSTOWN",
+  "Paoli",
+  "Parkersford",
+  "Pennsburg",
+  "Perkasie",
+  "Perkiomenville",
+  "Pineville",
+  "Plumsteadville",
+  "Plymouth Meeting",
+  "Pughtown",
+  "Red Hill",
+  "Richboro",
+  "Riverton",
+  "Rocky Hill",
+  "Scarlets Mill",
+  "Schwenksville",
+  "Sellersville",
+  "Shanesville",
+  "Sheeder",
+  "Skippack",
+  "Souderton",
+  "Southampton",
+  "Spring City",
+  "Spring House",
+  "Stowe",
+  "Tanguy",
+  "Thorndale",
+  "Three Tuns",
+  "Valley Forge",
+  "Vernfield",
+  "WEST CHESTER",
+  "Wagontown",
+  "Warwick",
+  "Wayne",
+  "White Horse",
+  "Whitford",
+  "Willow Grove",
+  "Worcester",
+  "Yellow House",
+  "Youngsburg",
+  "Zieglerville"
+ ],
+ "edges": [
+  {
+   "a": "Friedensburg",
+   "b": "Manatawny",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "197",
+   "confidence": "low",
+   "note": "dot below Friedensburg label assumed to be Friedensburg"
+  },
+  {
+   "a": "Manatawny",
+   "b": "Shanesville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "197",
+   "confidence": "high"
+  },
+  {
+   "a": "Shanesville",
+   "b": "Boyertown",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "197",
+   "confidence": "high"
+  },
+  {
+   "a": "Boyertown",
+   "b": "Gilbertsville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "197",
+   "confidence": "high"
+  },
+  {
+   "a": "Gilbertsville",
+   "b": "Obelisk",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "197",
+   "confidence": "high"
+  },
+  {
+   "a": "Yellow House",
+   "b": "Boyertown",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Yellow House",
+   "b": "Amityville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lime Kiln",
+   "b": "Yellow House",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Lime Kiln",
+   "b": "Jacksonwald",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Jacksonwald",
+   "b": "Amityville",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "double line west, solid black east"
+  },
+  {
+   "a": "Amityville",
+   "b": "Douglassville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Boyertown",
+   "b": "Barto",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "284",
+   "confidence": "high"
+  },
+  {
+   "a": "Barto",
+   "b": "Bally",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Bally label clipped at tile top"
+  },
+  {
+   "a": "Boyertown",
+   "b": "POTTSTOWN",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "284",
+   "confidence": "high"
+  },
+  {
+   "a": "Gilbertsville",
+   "b": "New Hanover",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Hanover",
+   "b": "Obelisk",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "New Hanover",
+   "b": "Eagle",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Eagle",
+   "b": "Limerick",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Obelisk",
+   "b": "Zieglerville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "E.Greenville",
+   "b": "Pennsburg",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pennsburg",
+   "b": "Red Hill",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Red Hill",
+   "b": "Green Lane",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "158",
+   "confidence": "high"
+  },
+  {
+   "a": "Green Lane",
+   "b": "Perkiomenville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Perkiomenville",
+   "b": "Zieglerville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "broken black segments"
+  },
+  {
+   "a": "Zieglerville",
+   "b": "Schwenksville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Schwenksville",
+   "b": "Iron Bridge",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "158",
+   "confidence": "high"
+  },
+  {
+   "a": "Baumstown",
+   "b": "Douglassville",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "146",
+   "confidence": "high"
+  },
+  {
+   "a": "Douglassville",
+   "b": "Stowe",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Stowe",
+   "b": "POTTSTOWN",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "POTTSTOWN",
+   "b": "Limerick",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Limerick",
+   "b": "NORRISTOWN",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "146",
+   "confidence": "low",
+   "note": "long heavy line; Iron Bridge and Fairview lie off it"
+  },
+  {
+   "a": "Birdsboro",
+   "b": "POTTSTOWN",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "147",
+   "confidence": "high"
+  },
+  {
+   "a": "Birdsboro",
+   "b": "Scarlets Mill",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "244",
+   "confidence": "high"
+  },
+  {
+   "a": "POTTSTOWN",
+   "b": "Pughtown",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "147",
+   "confidence": "high"
+  },
+  {
+   "a": "POTTSTOWN",
+   "b": "Parkersford",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "201",
+   "confidence": "low"
+  },
+  {
+   "a": "Limerick",
+   "b": "Linfield",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Iron Bridge",
+   "b": "Skippack",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Skippack",
+   "b": "Schwenksville",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "197",
+   "confidence": "low",
+   "note": "solid with authorized dashes"
+  },
+  {
+   "a": "Elverson",
+   "b": "Warwick",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Warwick",
+   "b": "Coventryville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Coventryville",
+   "b": "Pughtown",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pughtown",
+   "b": "Sheeder",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Elverson",
+   "b": "Marsh",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Marsh",
+   "b": "Bud",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Bud",
+   "b": "Anselma",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Pughtown",
+   "b": "Bud",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "147",
+   "confidence": "low",
+   "note": "solid black with authorized dashes"
+  },
+  {
+   "a": "Bud",
+   "b": "Lionville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "147",
+   "confidence": "low",
+   "note": "mostly dashed (authorized)"
+  },
+  {
+   "a": "Elverson",
+   "b": "Loag",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "328",
+   "confidence": "low"
+  },
+  {
+   "a": "Loag",
+   "b": "Glenmoore",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "328",
+   "confidence": "low",
+   "note": "dashed"
+  },
+  {
+   "a": "Loag",
+   "b": "Brandywine",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Brandywine",
+   "b": "Wagontown",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "372",
+   "confidence": "low"
+  },
+  {
+   "a": "Wagontown",
+   "b": "COATESVILLE",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "372",
+   "confidence": "low"
+  },
+  {
+   "a": "Sheeder",
+   "b": "Spring City",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Sheeder",
+   "b": "Kimberton",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kimberton",
+   "b": "PHOENIXVILLE",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "PHOENIXVILLE",
+   "b": "Oaks",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "PHOENIXVILLE",
+   "b": "Valley Forge",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Chester Springs",
+   "b": "Anselma",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "PHOENIXVILLE",
+   "b": "Chester Springs",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "line's north end is below the PHOENIXVILLE label"
+  },
+  {
+   "a": "Anselma",
+   "b": "Lionville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "270",
+   "confidence": "high"
+  },
+  {
+   "a": "Lionville",
+   "b": "Exton",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "COATESVILLE",
+   "b": "Thorndale",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "142",
+   "confidence": "high"
+  },
+  {
+   "a": "Thorndale",
+   "b": "Downingtown",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Downingtown",
+   "b": "Whitford",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "142",
+   "confidence": "high"
+  },
+  {
+   "a": "Whitford",
+   "b": "Exton",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Exton",
+   "b": "Malvern",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Malvern",
+   "b": "Paoli",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Paoli",
+   "b": "Berwyn",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Berwyn",
+   "b": "Devon",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Devon",
+   "b": "Wayne",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Wayne",
+   "b": "Bryn Mawr",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": "142",
+   "confidence": "low"
+  },
+  {
+   "a": "Bryn Mawr",
+   "b": "Ardmore",
+   "miles": null,
+   "surface": "improved_primary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Ardmore dot identification uncertain"
+  },
+  {
+   "a": "Brandywine",
+   "b": "Guthrieville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "137",
+   "confidence": "high"
+  },
+  {
+   "a": "Guthrieville",
+   "b": "Downingtown",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "137",
+   "confidence": "high"
+  },
+  {
+   "a": "Downingtown",
+   "b": "WEST CHESTER",
+   "miles": null,
+   "surface": "mixed",
+   "route_marker": "147",
+   "confidence": "low",
+   "note": "solid black with authorized stretch; parallel minor 137 road too"
+  },
+  {
+   "a": "COATESVILLE",
+   "b": "Mortonville",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "WEST CHESTER",
+   "b": "Goshenville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Goshenville",
+   "b": "Rocky Hill",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Rocky Hill",
+   "b": "White Horse",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "White Horse dot identification uncertain"
+  },
+  {
+   "a": "White Horse",
+   "b": "Newtown Square",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "133",
+   "confidence": "low"
+  },
+  {
+   "a": "Rocky Hill",
+   "b": "Tanguy",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Tanguy",
+   "b": "Gradyville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "179",
+   "confidence": "high"
+  },
+  {
+   "a": "Goshenville",
+   "b": "Malvern",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "143",
+   "confidence": "low"
+  },
+  {
+   "a": "Perkasie",
+   "b": "Sellersville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Perkasie",
+   "b": "Blooming Glen",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "154",
+   "confidence": "low"
+  },
+  {
+   "a": "Blooming Glen",
+   "b": "Dublin",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Dublin",
+   "b": "Fountainville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "154",
+   "confidence": "high"
+  },
+  {
+   "a": "Fountainville",
+   "b": "Doylestown",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Plumsteadville",
+   "b": "Danboro",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Danboro",
+   "b": "Doylestown",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Doylestown",
+   "b": "Edison",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "151",
+   "confidence": "high"
+  },
+  {
+   "a": "Edison",
+   "b": "Neshaminy",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "151",
+   "confidence": "high"
+  },
+  {
+   "a": "Doylestown",
+   "b": "Chalfont",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "178",
+   "confidence": "high"
+  },
+  {
+   "a": "Chalfont",
+   "b": "Montgomeryville",
+   "miles": null,
+   "surface": "authorized_unimproved",
+   "route_marker": "178",
+   "confidence": "high"
+  },
+  {
+   "a": "Doylestown",
+   "b": "Buckingham",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "152",
+   "confidence": "high"
+  },
+  {
+   "a": "Buckingham",
+   "b": "Lahaska",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Buckingham",
+   "b": "Pineville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Buckingham",
+   "b": "Jamison",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Jamison",
+   "b": "Hartsville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "155",
+   "confidence": "high"
+  },
+  {
+   "a": "Hartsville",
+   "b": "Hatboro",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "155",
+   "confidence": "high"
+  },
+  {
+   "a": "Hatboro",
+   "b": "Willow Grove",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Neshaminy",
+   "b": "Horsham",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "151",
+   "confidence": "low",
+   "note": "Horsham dot identification uncertain"
+  },
+  {
+   "a": "Horsham",
+   "b": "Willow Grove",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "151",
+   "confidence": "low"
+  },
+  {
+   "a": "Neshaminy",
+   "b": "Southampton",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Horsham",
+   "b": "Hatboro",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Three Tuns",
+   "b": "Horsham",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Spring House",
+   "b": "Three Tuns",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Southampton",
+   "b": "Feasterville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Richboro",
+   "b": "Southampton",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "362",
+   "confidence": "low"
+  },
+  {
+   "a": "Souderton",
+   "b": "Hatfield",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Vernfield",
+   "b": "Harleysville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Harleysville",
+   "b": "Kulpsville",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "198",
+   "confidence": "high"
+  },
+  {
+   "a": "Kulpsville",
+   "b": "N.Wales",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Kulpsville",
+   "b": "Hatfield",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "N.Wales",
+   "b": "Gwynedd",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low",
+   "note": "Gwynedd/Spring House dot assignment uncertain"
+  },
+  {
+   "a": "Gwynedd",
+   "b": "Spring House",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Spring House",
+   "b": "Ambler",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "153",
+   "confidence": "high"
+  },
+  {
+   "a": "Skippack",
+   "b": "Worcester",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Worcester",
+   "b": "Center Square",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Center Square",
+   "b": "NORRISTOWN",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "178",
+   "confidence": "low"
+  },
+  {
+   "a": "Iron Bridge",
+   "b": "Fairview",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Fairview",
+   "b": "NORRISTOWN",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "NORRISTOWN",
+   "b": "Bridgeport",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "NORRISTOWN",
+   "b": "Plymouth Meeting",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Plymouth Meeting",
+   "b": "Conshohocken",
+   "miles": null,
+   "surface": "minor_fair_weather",
+   "route_marker": null,
+   "confidence": "low"
+  },
+  {
+   "a": "Willow Grove",
+   "b": "Jenkintown",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "151",
+   "confidence": "high"
+  },
+  {
+   "a": "Jenkintown",
+   "b": "Ogontz",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": null,
+   "confidence": "high"
+  },
+  {
+   "a": "Newtown Square",
+   "b": "Broomall",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "133",
+   "confidence": "high"
+  },
+  {
+   "a": "Broomall",
+   "b": "Llanerch",
+   "miles": null,
+   "surface": "improved_secondary",
+   "route_marker": "133",
+   "confidence": "high"
+  }
+ ]
+}

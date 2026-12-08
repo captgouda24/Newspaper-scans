@@ -1,0 +1,12 @@
+{"$schema":"http://json-schema.org/draft-07/schema#","type":"object",
+ "required":["source","rows"],
+ "properties":{
+  "source":{"type":"object","properties":{"ia_id":{"type":"string"},"leaves":{"type":"string"},"year":{"type":"integer"}}},
+  "model":{"type":"string"},
+  "rows":{"type":"array","items":{"type":"object","required":["state","county","total_mi"],
+    "properties":{"state":{"type":"string"},"county":{"type":"string"},"total_mi":{"type":["number","null"]},
+      "improved":{"type":"object","additionalProperties":{"type":["number","null"]}},
+      "improved_total_mi":{"type":["number","null"]},"pct_improved":{"type":["number","null"]},"page":{"type":["integer","string","null"]}}}},
+  "state_total":{"type":"array","items":{"type":"object"}},
+  "uncertain":{"type":"array","items":{"type":"object"}},
+  "skipped_pages":{"type":"array","items":{"type":"object"}}}}

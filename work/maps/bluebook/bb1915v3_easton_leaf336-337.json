@@ -1,0 +1,101 @@
+{
+ "source": {
+  "ia_id": "case_gv1024_a92_1915_v_3",
+  "year": 1915,
+  "volume": "Official Automobile Blue Book 1915, vol. 3 (Easton Section)",
+  "pages": [
+   319,
+   320
+  ],
+  "leaf_offset": 17,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5 (shard 112 subagent), read from page images",
+  "notes": "Page 320 is the Delaware Water Gap city map with ads; no route text."
+ },
+ "routes": [
+  {
+   "route": 318,
+   "origin": "Easton",
+   "destination": "Wilkes-Barre",
+   "total_mi": 73.3,
+   "reverse_route": 397,
+   "surface_text": "Fair-to-good dirt roads, with steep climb over Pocono Mountains.",
+   "surface_segments": [
+    [
+     0.0,
+     73.3,
+     "Fair-to-good dirt roads, with steep climb over Pocono Mountains"
+    ]
+   ],
+   "places": [
+    {
+     "name": "Easton",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 319
+    },
+    {
+     "name": "Stockertown",
+     "cum_mi": 5.9,
+     "kind": "step",
+     "page": 319
+    },
+    {
+     "name": "Belfast",
+     "cum_mi": 8.1,
+     "kind": "thru",
+     "page": 319
+    },
+    {
+     "name": "Wind Gap",
+     "cum_mi": 12.7,
+     "kind": "step",
+     "page": 319
+    },
+    {
+     "name": "Ross Common",
+     "cum_mi": 14.6,
+     "kind": "thru",
+     "page": 319
+    },
+    {
+     "name": "Saylorsburg",
+     "cum_mi": 17.0,
+     "kind": "step",
+     "page": 319
+    },
+    {
+     "name": "Sciota, P. O.",
+     "cum_mi": 20.7,
+     "kind": "step",
+     "page": 319
+    },
+    {
+     "name": "Snydersville",
+     "cum_mi": 23.6,
+     "kind": "step",
+     "page": 319
+    },
+    {
+     "name": "Tannersville",
+     "cum_mi": 29.4,
+     "kind": "thru",
+     "page": 319
+    },
+    {
+     "name": "Wilkes-Barre",
+     "cum_mi": 73.3,
+     "kind": "step",
+     "page": 319,
+     "via_other_route": true
+    }
+   ],
+   "notes": "Belfast Jct. (6.8) and Bartonsville Sta. (26.8) omitted as railroad stations. At 30.0: 'Reset odometer at 12.6, turn right and follow Route 323 to Wilkes-Barre' (43.3 intermediate); printed total 73.3 is already from the route origin (30.0 + 43.3), so no offset applied. Places along Route 323 are not printed here.",
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": true
+   }
+  }
+ ]
+}

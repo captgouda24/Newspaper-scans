@@ -1,0 +1,260 @@
+{
+ "tile_id": "rm1924e_r1c0",
+ "map_id": "rm1924_pa_east",
+ "model": "claude-opus-5-5",
+ "places": [
+  "Andersonburg",
+  "Blain",
+  "Bloomfield Jc.",
+  "Burnham",
+  "Center",
+  "Cisna Run",
+  "Denholm",
+  "East Waterford",
+  "Elliottsburg",
+  "Esh",
+  "Fort Bingham",
+  "Fort Robinson",
+  "Freedom",
+  "Grahams",
+  "Greenpark",
+  "Hawstone",
+  "Heckman",
+  "Honey Grove",
+  "Lewistown",
+  "Loysville",
+  "Mexico",
+  "Mifflin",
+  "New Germantown",
+  "Old Port",
+  "Pleasant View Sta.",
+  "Port Royal",
+  "Spruce Hill",
+  "Thompsontown",
+  "Tuscarora",
+  "Vandyke",
+  "Warble"
+ ],
+ "edges": [
+  {
+   "a": "Burnham",
+   "b": "Lewistown",
+   "mode": "electric",
+   "rr_number": null,
+   "confidence": "high",
+   "note": "red line from top edge at Burnham south to Lewistown"
+  },
+  {
+   "a": "Burnham",
+   "b": "Lewistown",
+   "mode": "steam",
+   "rr_number": null,
+   "confidence": "low",
+   "note": "black line parallel to red line; Burnham at tile top edge"
+  },
+  {
+   "a": "Lewistown",
+   "b": "Hawstone",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "PA. line along Juniata; exact junction routing at Lewistown unclear"
+  },
+  {
+   "a": "Hawstone",
+   "b": "Denholm",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Denholm",
+   "b": "Mifflin",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Mifflin",
+   "b": "Port Royal",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Port Royal",
+   "b": "Mexico",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Mexico",
+   "b": "Tuscarora",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high",
+   "note": "station labelled 'Tuscarora or Kilmer P.O.'"
+  },
+  {
+   "a": "Tuscarora",
+   "b": "Vandyke",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "high"
+  },
+  {
+   "a": "Vandyke",
+   "b": "Thompsontown",
+   "mode": "steam",
+   "rr_number": "126",
+   "confidence": "low",
+   "note": "Thompsontown station at tile east edge"
+  },
+  {
+   "a": "Port Royal",
+   "b": "Old Port",
+   "mode": "steam",
+   "rr_number": "173",
+   "confidence": "high",
+   "note": "Tuscarora Valley R.R."
+  },
+  {
+   "a": "Old Port",
+   "b": "Freedom",
+   "mode": "steam",
+   "rr_number": "173",
+   "confidence": "high",
+   "note": "an unlabelled station circle lies between them"
+  },
+  {
+   "a": "Freedom",
+   "b": "Grahams",
+   "mode": "steam",
+   "rr_number": "173",
+   "confidence": "high"
+  },
+  {
+   "a": "Grahams",
+   "b": "Spruce Hill",
+   "mode": "steam",
+   "rr_number": "173",
+   "confidence": "high"
+  },
+  {
+   "a": "Spruce Hill",
+   "b": "Esh",
+   "mode": "steam",
+   "rr_number": "173",
+   "confidence": "high"
+  },
+  {
+   "a": "Esh",
+   "b": "Pleasant View Sta.",
+   "mode": "steam",
+   "rr_number": "173",
+   "confidence": "high"
+  },
+  {
+   "a": "Pleasant View Sta.",
+   "b": "Warble",
+   "mode": "steam",
+   "rr_number": "173",
+   "confidence": "high"
+  },
+  {
+   "a": "Warble",
+   "b": "Fort Bingham",
+   "mode": "steam",
+   "rr_number": "173",
+   "confidence": "low",
+   "note": "station near 'Fort Bingham' label; name split over two lines"
+  },
+  {
+   "a": "Fort Bingham",
+   "b": "Honey Grove",
+   "mode": "steam",
+   "rr_number": "173",
+   "confidence": "high"
+  },
+  {
+   "a": "Honey Grove",
+   "b": "Heckman",
+   "mode": "steam",
+   "rr_number": "173",
+   "confidence": "high"
+  },
+  {
+   "a": "Heckman",
+   "b": "East Waterford",
+   "mode": "steam",
+   "rr_number": "173",
+   "confidence": "high"
+  },
+  {
+   "a": "New Germantown",
+   "b": "Blain",
+   "mode": "steam",
+   "rr_number": "164",
+   "confidence": "high",
+   "note": "S. & W. R."
+  },
+  {
+   "a": "Blain",
+   "b": "Andersonburg",
+   "mode": "steam",
+   "rr_number": "164",
+   "confidence": "high"
+  },
+  {
+   "a": "Andersonburg",
+   "b": "Cisna Run",
+   "mode": "steam",
+   "rr_number": "164",
+   "confidence": "high"
+  },
+  {
+   "a": "Cisna Run",
+   "b": "Center",
+   "mode": "steam",
+   "rr_number": "164",
+   "confidence": "high"
+  },
+  {
+   "a": "Center",
+   "b": "Fort Robinson",
+   "mode": "steam",
+   "rr_number": "164",
+   "confidence": "high"
+  },
+  {
+   "a": "Fort Robinson",
+   "b": "Loysville",
+   "mode": "steam",
+   "rr_number": "164",
+   "confidence": "high"
+  },
+  {
+   "a": "Loysville",
+   "b": "Greenpark",
+   "mode": "steam",
+   "rr_number": "164",
+   "confidence": "high"
+  },
+  {
+   "a": "Greenpark",
+   "b": "Elliottsburg",
+   "mode": "steam",
+   "rr_number": "164",
+   "confidence": "high"
+  },
+  {
+   "a": "Elliottsburg",
+   "b": "Bloomfield Jc.",
+   "mode": "steam",
+   "rr_number": "164",
+   "confidence": "low",
+   "note": "next station at east edge (Bloomfield Jc. per adjoining tile)"
+  }
+ ]
+}

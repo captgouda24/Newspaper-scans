@@ -1,0 +1,290 @@
+{
+ "source": {
+  "ia_id": "baskes_gv1024_a92_1910_vol_3",
+  "year": 1910,
+  "volume": "Official Automobile Blue Book 1910, vol. 3",
+  "pages": [
+   493,
+   494,
+   495,
+   496,
+   497,
+   498
+  ],
+  "leaf_offset": 7,
+  "prompt": "prompts/maps/bluebook_route_v2.md",
+  "extracted_by": "claude-opus-5-5"
+ },
+ "routes": [
+  {
+   "route": 369,
+   "origin": "Newport",
+   "destination": "Harrisburg",
+   "total_mi": 26.4,
+   "reverse_route": null,
+   "surface_text": "",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Newport",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 493
+    },
+    {
+     "name": "Dauphin",
+     "cum_mi": 17.9,
+     "kind": "step",
+     "page": 493
+    },
+    {
+     "name": "Rockville",
+     "cum_mi": 20.6,
+     "kind": "thru",
+     "page": 493,
+     "note": "printed in parentheses: 'Under RR. bridge (Rockville)'"
+    },
+    {
+     "name": "Harrisburg",
+     "cum_mi": 26.4,
+     "kind": "step",
+     "page": 493
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": null,
+    "note": "no surface summary or reverse-route number printed (1910 layout)"
+   }
+  },
+  {
+   "route": 371,
+   "origin": "Harrisburg",
+   "destination": "Altoona",
+   "total_mi": 48.3,
+   "reverse_route": null,
+   "surface_text": "The only satisfactory route from Harrisburg to Altoona, so far as covered by specific detail in this edition, is via Bedford; to Bedford see Route No. 354; Bedford to Altoona, see Route No. 446. Route No. 368 gives running directions from Harrisburg to Dauphin, Clarks Ferry and Newport, which is part of the alternate line from Harrisburg to Altoona that way; but complete running directions and mileages have not yet been secured. In running from Harrisburg to Bedford, via the main-traveled pike over the mountains, special care should be taken to continue all the way into Bedford and then go north to Altoona; the corresponding line from Everett to Altoona should be avoided. Some macadam has also been laid on this line; but directions are difficult to follow over a considerable portion of it, and there are stretches that spoil the trip.",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 494,
+     "note": "no running directions printed; route described as via Bedford"
+    },
+    {
+     "name": "Bedford",
+     "cum_mi": null,
+     "kind": "step",
+     "page": 494,
+     "via_other_route": true,
+     "note": "'to Bedford see Route No. 354'; no mileage printed"
+    },
+    {
+     "name": "Altoona",
+     "cum_mi": 48.3,
+     "kind": "step",
+     "page": 494,
+     "via_other_route": true,
+     "note": "'Bedford to Altoona, see Route No. 446'; mileage = header total"
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": null,
+    "note": "text-only route, no mileage table; 48.3 is printed header total"
+   }
+  },
+  {
+   "route": 373,
+   "origin": "Harrisburg",
+   "destination": "Wilkes-Barre",
+   "total_mi": 116.9,
+   "reverse_route": null,
+   "surface_text": "Out 2nd, Maclay and Front Sts., through Dauphin, Clarks Ferry, Port Trevorton, Selinsgrove, Shamokin Dam, NORTHUMBERLAND, Danville, BLOOMSBURG, Berwick, Shickshinny, West Nanticoke and Shickshinny. A contributed route, not covered throughout by the Blue Book car.",
+   "surface_segments": [],
+   "places": [
+    {
+     "name": "Harrisburg",
+     "cum_mi": 0.0,
+     "kind": "step",
+     "page": 494
+    },
+    {
+     "name": "Coxestown",
+     "cum_mi": 4.2,
+     "kind": "step",
+     "page": 494
+    },
+    {
+     "name": "Rockville",
+     "cum_mi": 5.8,
+     "kind": "thru",
+     "page": 494,
+     "note": "'Under Rockville RR. bridge'"
+    },
+    {
+     "name": "Dauphin",
+     "cum_mi": 8.4,
+     "kind": "step",
+     "page": 494
+    },
+    {
+     "name": "Clarks Ferry",
+     "cum_mi": 14.6,
+     "kind": "step",
+     "page": 494
+    },
+    {
+     "name": "Benvenue",
+     "cum_mi": 15.0,
+     "kind": "thru",
+     "page": 494,
+     "note": "'Benvenue Tollhouse' at other end of bridge"
+    },
+    {
+     "name": "New Buffalo",
+     "cum_mi": 19.5,
+     "kind": "step",
+     "page": 494
+    },
+    {
+     "name": "Montgomery's Ferry",
+     "cum_mi": 24.3,
+     "kind": "step",
+     "page": 494
+    },
+    {
+     "name": "Liverpool",
+     "cum_mi": 29.0,
+     "kind": "thru",
+     "page": 494,
+     "note": "'Take right fork to Liverpool'"
+    },
+    {
+     "name": "McKee's Half Falls",
+     "cum_mi": 37.1,
+     "kind": "step",
+     "page": 495
+    },
+    {
+     "name": "Independence",
+     "cum_mi": 38.9,
+     "kind": "step",
+     "page": 495
+    },
+    {
+     "name": "Chapman",
+     "cum_mi": 39.6,
+     "kind": "step",
+     "page": 495
+    },
+    {
+     "name": "Port Trevorton",
+     "cum_mi": 41.0,
+     "kind": "thru",
+     "page": 495
+    },
+    {
+     "name": "Selinsgrove",
+     "cum_mi": 47.9,
+     "kind": "step",
+     "page": 495
+    },
+    {
+     "name": "Shamokin Dam",
+     "cum_mi": 52.2,
+     "kind": "step",
+     "page": 495
+    },
+    {
+     "name": "Northumberland",
+     "cum_mi": 55.0,
+     "kind": "step",
+     "page": 495,
+     "note": "also named at 54.6 ('to Northumberland')"
+    },
+    {
+     "name": "Chulasky",
+     "cum_mi": 63.8,
+     "kind": "step",
+     "page": 495
+    },
+    {
+     "name": "Danville",
+     "cum_mi": 67.0,
+     "kind": "step",
+     "page": 495
+    },
+    {
+     "name": "Grovana",
+     "cum_mi": 71.5,
+     "kind": "step",
+     "page": 495
+    },
+    {
+     "name": "Bloomsburg",
+     "cum_mi": 76.8,
+     "kind": "step",
+     "page": 495,
+     "note": "'Cross RR. into Bloomsburg' at 76.5; the Square at 76.8"
+    },
+    {
+     "name": "Espy",
+     "cum_mi": 79.9,
+     "kind": "step",
+     "page": 495
+    },
+    {
+     "name": "Berwick",
+     "cum_mi": 89.4,
+     "kind": "step",
+     "page": 495,
+     "note": "also named at 88.9 ('follow trolley to Berwick')"
+    },
+    {
+     "name": "Beach Haven",
+     "cum_mi": 92.5,
+     "kind": "thru",
+     "page": 496,
+     "note": "'Beach Haven Hotel (on right)'"
+    },
+    {
+     "name": "Shickshinny",
+     "cum_mi": 99.4,
+     "kind": "step",
+     "page": 496
+    },
+    {
+     "name": "West Nanticoke",
+     "cum_mi": 108.3,
+     "kind": "step",
+     "page": 496,
+     "note": "named again at 109.2 (Donovan's Hotel)"
+    },
+    {
+     "name": "Plymouth",
+     "cum_mi": 112.3,
+     "kind": "step",
+     "page": 496,
+     "note": "'entering Plymouth' at 112.0"
+    },
+    {
+     "name": "Wilkes-Barre",
+     "cum_mi": 116.9,
+     "kind": "step",
+     "page": 496
+    }
+   ],
+   "checks": {
+    "cum_increasing": true,
+    "last_equals_total": true,
+    "segments_tile": null,
+    "note": "summary gives no surface description; no reverse-route number printed"
+   }
+  }
+ ]
+}
