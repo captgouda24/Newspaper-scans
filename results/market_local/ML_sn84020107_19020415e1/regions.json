@@ -1,0 +1,89 @@
+{
+ "issue": "ML_sn84020107_19020415e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0510"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0511"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0512"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0513"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19020415_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.289,
+    0.522,
+    0.43,
+    0.984
+   ],
+   "ocr_hint": "B00; 18,B00; strong to 10c higher; good to prime\nsteers, $6.7507.00; poor to medium, $5,500\n8.8$: stoekers sad feeder*, $2.7506.25; oews,\n$1.4006.10; heifers, $",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19020415_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.0075,
+  "audit": true
+ }
+}
