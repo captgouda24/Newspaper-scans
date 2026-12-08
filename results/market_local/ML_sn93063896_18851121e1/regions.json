@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn93063896_18851121e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5602,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_gordon_ver01:data:sn93063896:00296020990:1885112101:0900"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3223,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_gordon_ver01:data:sn93063896:00296020990:1885112101:0901"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4753,
+   "ocr_real_words": 0.662,
+   "ocr_clean": 0.885,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.598,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_gordon_ver01:data:sn93063896:00296020990:1885112101:0902"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6183,
+   "ocr_real_words": 0.861,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_gordon_ver01:data:sn93063896:00296020990:1885112101:0903"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn93063896_18851121_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.475,
+    0.747,
+    0.621,
+    0.94
+   ],
+   "ocr_hint": "Potatoes. 50cts. per bshl.\nOnions. $1.\nFlour. $3.20 cwt.\nSugar. 8 to 10c. lb.\nButter. (Dairy) 23o.\nBacon. 10c.\nBeef. 6 to 12c.\nMutton. 6 to 10c.\nEggs. (Scarce) ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn93063896_18851121_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.343,
+    0.665,
+    0.498,
+    0.944
+   ],
+   "ocr_hint": "XilVR STOCK Cattle-Commonfl BO 2 25\nChoice Ilutcners 8 60 & 4 25\nHOGS Common 3 00 3 40\nGood packers 8 50 3 70\nSHEEP Good to choice.. ... 3 00 8 75\nFLOUR Kami I ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
