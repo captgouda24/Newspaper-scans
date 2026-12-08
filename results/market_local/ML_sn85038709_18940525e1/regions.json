@@ -1,0 +1,141 @@
+{
+ "issue": "ML_sn85038709_18940525e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3107,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.907,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_chelsea_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:UNL:NDNP2:Falls_City_Tribune:071_F19t-0002:ocr:0664b"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2980,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_chelsea_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:UNL:NDNP2:Falls_City_Tribune:071_F19t-0002:ocr:0665a"
+  },
+  {
+   "page_seq": 3,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2707,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_chelsea_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:UNL:NDNP2:CusterCo_Republican:071_B78r-0005:ocr:0037b"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6833,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_chelsea_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2012:batch_gaylord:CMU-2535:web:0653"
+  },
+  {
+   "page_seq": 7,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6447,
+   "ocr_real_words": 0.713,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.672,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_chelsea_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:UNL:NDNP2:CusterCo_Republican:071_B78r-0005:ocr:0039a"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038709_18940525_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.018,
+    0.187,
+    0.182,
+    0.364
+   ],
+   "ocr_hint": "Oats Market closed for Mixed West Western -\nern Western 40'ii4lc; White do., -lOc.\nWheat No. 2, spring, Wc.\nCokx No. 3 30.\nOats No. 2, White. 2oKc\nWHEAT-Cash, r",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [
+  3,
+  7
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
