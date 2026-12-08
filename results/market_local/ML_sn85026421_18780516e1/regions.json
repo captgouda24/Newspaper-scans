@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn85026421_18780516e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3736,
+   "ocr_real_words": 0.389,
+   "ocr_clean": 0.798,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.317,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0148b"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3999,
+   "ocr_real_words": 0.56,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.534,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0149b"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3090,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.873,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19050107-19061229:ocr:0161b"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3477,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19050107-19061229:ocr:0162b"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18780516_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.611,
+    0.324,
+    0.846,
+    0.559
+   ],
+   "ocr_hint": "It sheep sklus, 75 1 50.\nIlONET 15 to IGiV '\nMaplk Sugar 1012o per JK '\nPotatoes Early Kose 2520; Peach\nblows, 28 .\nProvisions Mess Pork 9 75: Clear\nPork, 111 0",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00688,
+  "audit": true
+ }
+}
