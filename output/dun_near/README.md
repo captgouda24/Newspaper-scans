@@ -70,7 +70,7 @@ One capital/credit miss in 782 lines.
 The last two rows are the first 1890 runs, superseded: images 424/457 and 480/509 were cut into 6 columns (below).
 "Target towns" counts only towns whose heading matched a GNIS place within 30 miles; per town, cost is driven by
 city pages (Des Moines fills all of image 457). **Per 1,000 firm rows the reader costs $0.51–0.85; per page side
-$0.30–0.45 (1890) and $0.51–0.64 (1910).** Total pilot: 17 page sides, 9,059 rows, $10.31 (including the superseded runs).
+$0.30–0.45 (1890) and $0.51–0.64 (1910).** Total pilot: 17 page sides, 10,737 rows, $9.50 (including the superseded runs), plus $0.21 for the 1910 calibration.
 
 - A 1910 page side holds ~750 firm lines and costs ~$0.51–0.64; an 1890 page ~600 lines and ~$0.31–0.50.
 - Two 1890 pages were first cut into 6 columns (a column split between names and trades). That produced "empty firm
