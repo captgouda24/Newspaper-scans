@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn85026421_18860617e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2222,
+   "ocr_real_words": 0.77,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:RCP_19101230-19141225:ocr:0106a"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3425,
+   "ocr_real_words": 0.357,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.336,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19100106-19170719:ocr:0224b"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3510,
+   "ocr_real_words": 0.311,
+   "ocr_clean": 0.874,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.278,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19100106-19170719:ocr:0226a"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3004,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19110106-19121227:ocr:0204a"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18860617_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.556,
+    0.878,
+    0.704,
+    0.968
+   ],
+   "ocr_hint": "Farm Produce 13",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18860617_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.604,
+    0.627,
+    0.846,
+    0.823
+   ],
+   "ocr_hint": "are in the market In largo quantity and\nnnaing reaay saie.\nChickens ... 11 (3 19\nDucks V lb 12 $ 13 I\nGeese. 8 9 I\nTurkeys 13 (ft 13\nPotatoes V bu 27 80\nPotatoe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

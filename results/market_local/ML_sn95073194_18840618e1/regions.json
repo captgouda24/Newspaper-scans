@@ -1,0 +1,114 @@
+{
+ "issue": "ML_sn95073194_18840618e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3339,
+   "ocr_real_words": 0.367,
+   "ocr_clean": 0.881,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.33,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19100106-19170719:ocr:0749a"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6934,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_magellan:FUL_19160331-19170504:ocr:0282"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5650,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_magellan:FUL_19160331-19170504:ocr:0283"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18840618_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.818,
+    0.165,
+    0.946,
+    0.359
+   ],
+   "ocr_hint": "Our quotatfons of the markets are ob obtained -\ntained obtained Tuesday afteriioon.and are correct\nuid reliable at the time.\nWheat . 03\nCorn, new 23\nOats new, 2",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18840618_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.819,
+    0.528,
+    0.945,
+    0.631
+   ],
+   "ocr_hint": "sale, 20 calves, 23 yearling, 35 cowp,\n8 three-year-old steers, 14 two-year-old\nsteers and heifers, 40 shoats, 20\nsows with pig, 3 geldings, 2 mares, 14\nsheep; ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

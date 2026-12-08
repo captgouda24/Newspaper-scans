@@ -1,0 +1,113 @@
+{
+ "issue": "ML_sn88077272_18840821e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6388,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884082101:0459"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6398,
+   "ocr_real_words": 0.779,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.753,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884082101:0460"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9443,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884082101:0461"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8641,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:0029602725A:1884082101:0462"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18840821_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.495,
+    0.623,
+    0.62,
+    0.799
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for groceries. Ghe\nme a call, and try my prices and gords.\nEaton, Dec. 20, '83-ly\nPIANOS' AND ORGANS.\nChickering, At prices where. els",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18840821_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.732,
+    0.74,
+    0.83,
+    0.84
+   ],
+   "ocr_hint": "PRODUCE\nW. W. JEFFERSON",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
