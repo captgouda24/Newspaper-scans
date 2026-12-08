@@ -1,0 +1,72 @@
+{
+ "issue": "ML_sn84020107_19000317e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0508"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0509"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0510"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0511"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19000317_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.536,
+    0.642,
+    0.678,
+    0.978
+   ],
+   "ocr_hint": "Closing prices:\nWheat\u2014Slay, 07^e: Julv, 677^@68c.\nCobs\u2014May, HTJtJc; July, 37?ic.\nOats\u2014May, 23%\u00ae21c; July,\nPork\u2014May, $11.15: July, $11.07^^11.10.\nRins-May, $6.07",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19000317_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.692,
+    0.713,
+    0.83,
+    0.831
+   ],
+   "ocr_hint": "May PorkMay .. 10.20-25 11 35 11.20 11.32\nJuly.. 11.15 11.2714 11.15 112514\nJan .\nCars received at Chicago\u2014Today\u2014Wheat.\nEstimate Monday\u2014Wheat, 57: corn, 320,\nHo",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
