@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1 3\t0.69 0.59 0.985 0.80\tD\tCincinnati Marktbericht\tCincinnati\t23. Dez. 1878\t\tGerman-language report of a distant city; image 1 is a partial duplicate of the same report (from \"Geflügel\" down), so no rows are given.\nR\t3\t0.69 0.79 0.985 0.81\tD\tPittsburger Biehmarkt\tPittsburg\t23. Dez. 1878\t\tStock/cattle market of Pittsburg, an out-of-town (non-local) market.\nR\t2 3\t0.84 0.615 0.98 0.652\tL\tColumbus Marktbericht\tColumbus\t24. Dez. 1878\t\tPaper's own town (Columbus, Franklin Co.); printed as a two-column table, right-hand column items follow the left-hand ones.\n\tMehl\t\t$5.00—6.00\t\tu\t1\n\tKartoffeln\t\t60—70\t\tu\t1\n\tWeizen\t\t80—83 Cts.\t\tu\t1\n\tEier\t\t20—22\t\tu\t1\n\tKorn\t\t27—30 Cts.\t\tu\t1\n\tButter\t\t15—20\t\tu\t1\n\tRoggen\t\t60—65\t\tu\t1\n\tSchinken\t\t9—10\t\tu\t1\n\tHafer\t\t23—25 Cts.\t\tu\t1\n\tSchultern\t\t6—8\t\tu\t1\n\tWhisky\t\t$1.50—3.00\t\tu\t1\n\tSchmalz\t\t6—8\t\tu\t1\n\tSalz per Faß\t\t1.25—1.35\t\tu\t1\n\tHeu\t\t$5.00—7.46\t\tu\t1\nN\tIssue is a German-language paper of Columbus, Ohio; market reports are printed in German and are transcribed in the original wording. Only the Columbus report is local. The New York money-market list (government bonds, gold) is a financial quotation, not a produce market, and was skipped. Units are often not printed for the Columbus butter, eggs, ham, shoulders, lard and potato figures, and the unit mark after \"Kartoffeln 60—70\" is illegible in the OCR; nothing was supplied. The upper hay figure reads \"746\" in the OCR and may be a misread digit.",
+ "usage": {
+  "prompt_tokens": 10289,
+  "completion_tokens": 15132,
+  "total_tokens": 25421,
+  "cost": 0.00606486,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00606486,
+   "upstream_inference_prompt_cost": 0.00061734,
+   "upstream_inference_completions_cost": 0.00544752
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14527,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 72.69,
+ "cost": 0.00606486,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85025948_18781226e1",
+ "extra": {},
+ "input": "ocr_text"
+}

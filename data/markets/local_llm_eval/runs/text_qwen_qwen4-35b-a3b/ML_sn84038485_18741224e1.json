@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.0 0.678 0.334 0.766\tD\tTHE MARKETS\tNew York; Chicago; East Liverpool; Cincinnati; St. Louis; Milwaukee; Toledo; Cleveland; Detroit; Buffalo\t\t\tOne \"THE MARKETS\" section of distant city reports (cotton, live stock, breadstuffs, provisions, wool, lumber); no local market in this region.\nR\t2\t0.431 0.79 0.571 0.83\tL\tToledo Markets\tToledo, Iowa\t\t\tHeading printed \"Toledo Market\"; the deeds just above are Tama County, Iowa (Traer, Tama City, West Irving), so this is the paper's own town — recorded local. Date line under heading illegible.\n\t\tHogs\tLive\t?\tper ewt\tu\t0\n\t\tWheat\tNo. 1\t?\t\tu\t0\n\t\tWheat\tNo. 2\t?\t\tu\t0\n\t\tWheat\tNo. 3\t?\t\tu\t0\n\t\tWheat\tRejected\t?\t\tu\t0\n\t\tBarley\tNo. 2\t?\t\tu\t0\n\t\tFlax Seed\t\t1.40@1.50\t\tu\t1\n\t\tCorn—Shelled\t\t?\t\tu\t0\n\t\tCorn—in the ear\t\t42@?\t\tu\t0\n\t\t?\t\t1.00@?\t\tu\t0\n\t\tPotatoes\t\t40@50\t\tu\t0\n\t\tButter\t\t85\tper lb\tu\t0\n\t\tLard\t\t?\t\tu\t0\n\t\tEggs\t\t15@?\tper doz\tu\t0\n\t\tHome Apples\t\t3.25\tper bbl\tu\t1\n\t\tMichigan Apples\t\t4.25\tper bbl\tu\t1\nN\tImage 1 contains only distant city market reports, given as a single distant record with no rows. Image 2's \"Toledo Market\" is badly garbled by OCR: most prices unreadable; one commodity line reads \"O a i one\" (illegible, possibly Onions); the line beneath the heading (date) is illegible; Barley \"Rejected\", Oats, Turkey (Live) and Chickens (Live) show no legible price and are omitted.",
+ "usage": {
+  "prompt_tokens": 5708,
+  "completion_tokens": 15054,
+  "total_tokens": 20762,
+  "cost": 0.00576192,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00576192,
+   "upstream_inference_prompt_cost": 0.00034248,
+   "upstream_inference_completions_cost": 0.00541944
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14515,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 84.59,
+ "cost": 0.00576192,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84038485_18741224e1",
+ "extra": {},
+ "input": "ocr_text"
+}

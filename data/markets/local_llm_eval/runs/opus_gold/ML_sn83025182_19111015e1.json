@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t13\nR\t13\t0.41 0.73 0.55 0.87\tD\tTHE MARKETS / The Grain Market.\tChicago\tOct. 14\tGate City Leased Wire Service\t\nR\t13\t0.67 0.76 0.80 0.93\tD\tDaily Range of Prices.\tChicago\tOct. 14\t\t\nR\t13\t0.67 0.92 0.93 0.97\tD\tSt. Louis Hay Market.\tSt. Louis\tOct. 14\t\tcontinues at top of next column\nR\t13\t0.80 0.73 0.93 0.86\tD\tChicago Live Stock.\tChicago\tOct. 14\t\t\nR\t13\t0.80 0.86 0.93 0.91\tL\tLocal Grain Market.\tKeokuk\tOct. 10\t\t\n\t\tWheat\tNo. 2, red\t$ .83\t\tu\t1\n\t\tWheat\tNo. 3, red\t.81\t\tu\t1\n\t\tWheat\tNo. 2, hard\t.94\t\tu\t1\n\t\tWhite oats\t\t.42\t\tu\t1\n\t\tMixed oats\t\t.40\t\tu\t1\n\t\tCorn\t\t.61\t\tu\t1\nR\t13\t0.80 0.91 0.93 0.97\tL\tLocal Live Stock.\tKeokuk\tOct. 10\tfurnished today by Joseph Haubert\t\n\t\tHogs\tGood butchers\t$5.75\t\tu\t1\n\t\tSheep\tButchers\t$3.50@4.00\t\tu\t1\n\t\tLambs\t\t$6 to $6.5?\t\tu\t1\n\t\tCalves\t\t$5.00 to $?.00\t\tu\t1\nN\tNew York stock market report (Oct. 14) skipped as not a commodity market. Lambs and Calves upper prices partly illegible.",
+ "usage": {
+  "prompt_tokens": 5396,
+  "completion_tokens": 1455,
+  "total_tokens": 6851,
+  "cost": 0.050684,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.050684,
+   "upstream_inference_prompt_cost": 0.021584,
+   "upstream_inference_completions_cost": 0.0291
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 902,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 16.08,
+ "cost": 0.050684,
+ "error": null,
+ "model": "anthropic/claude-opus-5.5",
+ "id": "ML_sn83025182_19111015e1",
+ "extra": {}
+}

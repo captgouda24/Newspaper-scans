@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.72 0.37 0.83 0.55\tL\tThe Markets. ASHLAND PRICES CURRENT.\tAshland\tCORRECTED WEEKLY\tJONAS STEVENS, STONE CORNER, ASHLAND, O\t\n\t\tFlour\t\t6,00\t⅌ barrel\tu\t1\n\t\tWheat\t\t1,00\t⅌ bushel\tu\t1\n\t\tCorn\t\t70\t⅌ bushel\tu\t1\n\t\tOats\t\t43\t⅌ bushel\tu\t1\n\t\tRye\t\t75\t⅌ bushel\tu\t1\n\t\tBarley\t\t75 to 1,00\t⅌ bushel\tu\t1\n\t\tButter\t\t25\t⅌ pound\tu\t1\n\t\tEggs\t\t20\t⅌ dozen\tu\t1\n\t\tCheese\t\t20\t⅌ pound\tu\t1\n\t\tLard\t\t15\t⅌ pounds\tu\t1\n\t\tTallow\t\t7\t⅌ pound\tu\t1\n\t\tBeans\t\t2,00\t⅌ bushel\tu\t1\n\t\tDried apples\t\t9\t⅌ pound\tu\t1\n\t\tDried peaches\t\t9\t⅌ pound\tu\t1\n\t\tDried peaches\tpealed\t15\t\tu\t1\n\t\tClover seed\t\t7,50\t⅌ bushel\tu\t1\n\t\tSalt\t\t2,80\t⅌ barrel\tu\t1\n\t\tTimothy seed\t\t3,00\t⅌ bushel\tu\t1\n\t\tWhite fish\tNo. 1\t7,00\t⅌ barrel\tu\t1\n\t\tPickeral\tNo. 1\t6,00\t⅌ half barrel\tu\t1\n\t\tWhite bass\t\t6,25\t£ half barrel\tu\t1\n\t\tHerring\t\t6,0?\t⅌ half barrel\tu\t1\n\t\tCoal\t\t4,50\t⅌ ton\tu\t1\nR\t3\t0.72 0.55 0.83 0.66\tD\tCINCINNATI MARKET.\tCincinnati\t\t\t\nR\t3\t0.72 0.66 0.83 0.76\tD\tCLEVELAND MARKET.\tCleveland\t\t\t\nR\t3\t0.72 0.77 0.83 0.83\tD\tNew York Market.\tNew York\t\t\t\nR\t3\t0.72 0.84 0.83 0.88\tD\tPhiladelphia Market.\tPhiladelphia\t\t\t\nN\tAshland list prints Ham, Shoulder and Bacon ⅌ pound with no price (blank), so they are not transcribed. Herring price reads 6,00 in one image and 6,09 in another, so the last digit is marked ?. Cleveland is treated as a distant big-city market.",
+ "usage": {
+  "prompt_tokens": 6326,
+  "completion_tokens": 1607,
+  "total_tokens": 7933,
+  "cost": 0.057444,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.057444,
+   "upstream_inference_prompt_cost": 0.025304,
+   "upstream_inference_completions_cost": 0.03214
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 771,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 15.08,
+ "cost": 0.057444,
+ "error": null,
+ "model": "anthropic/claude-opus-5.5",
+ "id": "ML_sn83035174_18700216e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.56 0.516 0.692 0.823\tL\tFINDLAY MARKETS.\tFindlay\tAugust 28, 1873.\t\tNote: This section is titled \"FINDLAY MARKETS\" and lists prices for farm produce and livestock in Findlay, Ohio, making it a local market report.\n\t\tWheat\t\t$1 25 1 30\tper bu\tb\t1\n\t\tOats\t\t25@30 cents\tper bu\tb\t1\n\t\tCorn\t\t10@40 to 50 cents\tper bu\tb\t1\n\t\tFeathers\t\tSteady at 50@60 cents\tper lb\tb\t1\n\t\tPotatoes\t\tDull at 40@65\tper bu\tb\t1\n\t\tApples\t\tGreen bring 25@30 cents, and bring $2 00.\tper bu\tb\t1\n\t\tBeans\t\tNot much doing, and bring $2 00.\tper bu\tb\t1\n\t\tButter\t\tFirm at 12@14 cents\tper lb\tb\t1\n\t\tEggs\t\tFirm at 14 cents\tper doz\tb\t1\n\t\tLard\t\tBrings 7 cents\tper lb\tb\t1\n\t\tHay\t\tUnchanged, $10 00@12 00 per ton\tper ton\tb\t1\n\t\tBeeswax\t\tGood demand at 25 cents\tper lb\tb\t1\n\t\tTallow\t\tSells for 7 cents\tper lb\tb\t1\n\t\tHides\t\tDry 14 cents, Green 7 cts.\tper lb\tb\t1\n\t\tBacon\t\tHams 10 cts., Side and Shoulder, 7 cts.\tper lb\tb\t1\n\t\tSalt\t\tSells for $2 25 per barrel\tper barrel\tb\t1\n\t\tWool\t\tSteady at 35@41 cents\tper lb\tb\t1\nR\t2\t0.566 0.686 0.678 0.91\tL\tLIVE STOCK MARKETS.\tBuffalo\tAugust 27.\t\tNote: This section is titled \"LIVE STOCK MARKETS\" and reports on livestock prices in Buffalo, which is a nearby town, making it a local market report.\n\t\tBeefers\t\t651 Illinois steers, 1120@1620 lbs average, at $5.30@6.50; 195 Ohio steers, 947@1210 lbs average, at $4.00@5.25; 368 Indiana steers, 1132@1468 lbs average, at $5.55@6.25; 88 Texas steers, 952@1107 lbs average, at $3.37@4.50; 11 Michigan steers, 947@1106 at $3.87@4.00; 45 Kentucky steers, 1417 lbs average, at $5.85.\tper head\tb\t1\n\t\tSheep and Lambs\t\t2200 Michigan sheep, 68@69 lbs average, at $4.00@5.25; 892 Ohio sheep, 68@79 lbs average, at $4.00@4.25; 1000 Indiana sheep, 59@62 lbs average, at $4.80; 2,000 Canada lambs, 70@94 lbs average, at $6.25@6.50.\tper head\tb\t1\n\t\tHogs\t\t800 Michigan and Indiana hogs, 177@247 lbs average, at $4.70@5.05.\tper head\tb\t1\nR\t3\t0.566 0.87 0.678 0.97\tD\tCHICAGO, August 27.\tChicago\t\tNote: This section is titled \"CHICAGO, August 27.\" and reports on cattle prices in Chicago, which is a distant market.\n\t\tCattle\t\tReceipts to day 3,000 head. The market was quiet and prices weak. Sales of good to choice shipping steers at $5.25@5.70; choice butchers' steers at $4.85@5.05; through Texan steers at $1.62@3.25. Shipments 1,447 head\tper head\tb\t1\n\t\tHogs\t\tReceipts to-day 11,000 head. The market was dull and prices weak and easier at $4.30@4.50 for fair to good heavy; $4.60@4.75 for good\tper head\tb\t1\nN\tNote: The \"FINDLAY MARKETS\" section is a local market report for Findlay, Ohio. The \"LIVE STOCK MARKETS\" section is a local market report for Buffalo, a nearby town. The \"CHICAGO, August 27.\" section is a distant market report for Chicago.",
+ "usage": {
+  "prompt_tokens": 3125,
+  "completion_tokens": 1213,
+  "total_tokens": 4338,
+  "cost": 0.00119655,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00119655,
+   "upstream_inference_prompt_cost": 0.00046875,
+   "upstream_inference_completions_cost": 0.0007278
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 23.88,
+ "cost": 0.00119655,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn85026034_18730829e1",
+ "extra": {}
+}

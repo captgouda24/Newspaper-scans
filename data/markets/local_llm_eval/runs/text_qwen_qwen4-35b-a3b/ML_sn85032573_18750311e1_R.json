@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2 2\nN\tPage 2 (both regions, one column) carries \"Wichita Wholesale and Retail Prices Current\" — a wholesale/retail dealer's price list (teas, coffee, sugar, flour, tobacco, soap, fish, syrup, dried fruits, nuts, candles, wines and liquors, spices, boots and shoes, oils, building paper, building materials, lumber, dry goods, groceries), with only small sections for country produce, hides and pelts, cattle wholesale and grain. Treated as a store advertisement / dealer's selling list rather than a market report, so no rows transcribed; the remainder of the column is probate and legal notices for Sedgwick County.",
+ "usage": {
+  "prompt_tokens": 6807,
+  "completion_tokens": 4254,
+  "total_tokens": 11061,
+  "cost": 0.00193986,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00193986,
+   "upstream_inference_prompt_cost": 0.00040842,
+   "upstream_inference_completions_cost": 0.00153144
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4105,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 14.86,
+ "cost": 0.00193986,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85032573_18750311e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

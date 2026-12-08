@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2 3\nN\tNo market reports in this issue. Image 1 (page 2) is an article on lost registered letters and on Topeka's dull business; image 2 (page 3) is railroad short-line advertising, a dry-goods dealer's advertisement, and Sedgwick County tax-sale notices. The \"distant hint\" on image 2 came only from city names (Kansas City, St. Louis, Leavenworth, Atchison) in railroad ads, not from any market report.",
+ "usage": {
+  "prompt_tokens": 3067,
+  "completion_tokens": 211,
+  "total_tokens": 3278,
+  "cost": 0.00025998,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00025998,
+   "upstream_inference_prompt_cost": 0.00018402,
+   "upstream_inference_completions_cost": 7.596e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 98,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 2.58,
+ "cost": 0.00025998,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85032573_18740423e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

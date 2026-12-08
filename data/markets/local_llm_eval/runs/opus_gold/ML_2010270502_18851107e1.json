@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.79 0.70 0.91 0.80\tL\tNORTH PLATTE MARKETS.\tNorth Platte\tCORRECTED WEEKLY.\t\tSelling prices. Minneapolis appears only as a flour brand sold locally, so this is a local report.\n\tFEED.\tCorn\tper cwt\t$85@90\tper cwt\ts\t1\n\tFEED.\tOats\t\t115@1.10\tper cwt\ts\t1\n\tFEED.\tChopped Feed\t\t1.10\tper cwt\ts\t1\n\tFEED.\tShorts\t\t1.10\tper cwt\ts\t1\n\tFEED.\tBran\t\t85@1.?0\tper cwt\ts\t1\n\tFLOUR.\tSunbeam\t\t3.50\t\ts\t1\n\tFLOUR.\tOther Nebraska brands\t\t2.00@3.50\t\ts\t1\n\tFLOUR.\tMinneapolis\t\t4.00\t\ts\t1\n\tPRODUCE.\tButter\tFair\t20\t\ts\t1\n\tPRODUCE.\tButter\tCreamery\t25\t\ts\t1\n\tPRODUCE.\tButter\tCreamery, per box\t50\tper box\ts\t1\n\tPRODUCE.\tEggs\t\t25\tper dozen\ts\t1\n\tPRODUCE.\tPotatoes\t\t50\tper bushel\ts\t1\n\tPRODUCE.\tBeans\t\t2.25\tper bushel\ts\t1\n\tPRODUCE.\tCabbage\t\t03\tper lb\ts\t1\n\tPOULTRY.\tSpring Chickens\t\t25 to 4?c\t\ts\t1\nN\tOats is printed \"115@1.10\" as shown. Corn is printed \"$85@90\". The Bran upper price is partly unclear. The distant hint came from the Minneapolis flour brand.",
+ "usage": {
+  "prompt_tokens": 2543,
+  "completion_tokens": 1196,
+  "total_tokens": 3739,
+  "cost": 0.034092,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.034092,
+   "upstream_inference_prompt_cost": 0.010172,
+   "upstream_inference_completions_cost": 0.02392
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 621,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 12.0,
+ "cost": 0.034092,
+ "error": null,
+ "model": "anthropic/claude-opus-5.5",
+ "id": "ML_2010270502_18851107e1",
+ "extra": {}
+}

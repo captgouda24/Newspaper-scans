@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.16 0.535 0.29 0.60\tL\tWHITE CLOUD MARKET.\tWhite Cloud\t\t\t\t\n\t\tFall Wheat\t\t1 35@$1.50\t\tu\t1\n\t\tCorn\t\t20@22½\t\tu\t1\n\t\tOats\t\t25c\t\tu\t1\n\t\tBarley\t\t25@50c\t\tu\t1\n\t\tPotatoes\t\t70@75c\t\tu\t1\n\t\tFlour\t\t$4.75@5.00\tper hundred\tu\t1\n\t\tPork\tClear sides\t10c\t\tu\t1\n\t\tHams\t\t12½c\t\tu\t1\n\t\tLard\t\t10c\t\tu\t1\n\t\tButter\t\t15c\t\tu\t1\n\t\tEggs\t\t10c\t\tu\t1\n\t\tHides\tDry flint\t16?c\t\tu\t1\n\t\tWool\tWashed\t40@?0c\t\tu\t1\n\tGroceries\tSugar\t\t12½@16½c\t\tu\t1\n\tGroceries\tCoffee\t\t28c\t\tu\t1\n\tGroceries\tSalt\t\t$3.50\tper bbl.\tu\t1\n\tGroceries\tDried Apples\t\t12½c\t\tu\t1\n\tGroceries\tDried Peaches\t\t12½c\t\tu\t1\n\t\tChickens\t\t$2.50\tper dozen\tu\t1\n\t\tNails\t\t$6.50\tper keg\tu\t1\n\t\tCottonwood Lumber\t\t$18.00@20.00\tper M.\tu\t1\n\t\tHogs\tgross\t$3.25\tper 100 pounds\tu\t1\nR\t3\t0.16 0.60 0.29 0.69\tD\tST. LOUIS MARKET.\tSt. Louis\tSt. Louis, March 18.\t\t\t\nR\t3\t0.16 0.70 0.29 0.765\tD\tCHICAGO MARKET.\tChicago\tChicago, March 18.\t\t\t\nN\tThe fraction in the White Cloud hides price (16?c) and the second figure of the wool price (40@?0c) are unclear in the print. The White Cloud list also includes groceries, nails and lumber, which are transcribed as printed.",
+ "usage": {
+  "prompt_tokens": 3412,
+  "completion_tokens": 1497,
+  "total_tokens": 4909,
+  "cost": 0.043588,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.043588,
+   "upstream_inference_prompt_cost": 0.013648,
+   "upstream_inference_completions_cost": 0.02994
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 858,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 14.49,
+ "cost": 0.043588,
+ "error": null,
+ "model": "anthropic/claude-opus-5.5",
+ "id": "ML_sn82015486_18720321e1",
+ "extra": {}
+}

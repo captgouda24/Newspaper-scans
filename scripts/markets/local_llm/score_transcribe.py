@@ -115,13 +115,30 @@ def parse_any(txt, tid):
         return None
 
 
+REF_TAG = None     # --ref RUN_TAG: score against another run's (repaired) reply, e.g. the Opus gold run
+
+
+def load_issue(tid, tag):
+    """A run's reply as market_local/v1 (repaired), or the queue reference for tag 'queue_ref'. None if unusable."""
+    if tag == "queue_ref":
+        return json.load(open(ISSUES / tid / "ref.json"))
+    f = RUNS / tag / f"{tid}.json"
+    if not f.exists():
+        return None
+    rec = json.load(open(f))
+    return parse_any(repair(clean(rec.get("text") or "")), tid) if rec.get("ok") else None
+
+
 def score_issue(tid, rec):
-    ref = json.load(open(ISSUES / tid / "ref.json"))
+    ref = load_issue(tid, REF_TAG) if REF_TAG else json.load(open(ISSUES / tid / "ref.json"))
     prm = json.load(open(ISSUES / tid / "params.json"))
     R = rows(ref)
-    txt = clean(rec.get("text") or "") if rec and rec.get("ok") else ""
-    strict = parse_any(txt, tid) if txt else None
-    rep = parse_any(repair(txt), tid) if txt else None
+    if rec and rec.get("queue_ref"):
+        rep = strict = json.load(open(ISSUES / tid / "ref.json"))
+    else:
+        txt = clean(rec.get("text") or "") if rec and rec.get("ok") else ""
+        strict = parse_any(txt, tid) if txt else None
+        rep = parse_any(repair(txt), tid) if txt else None
     G = rows(rep) if rep else []
     rk = collections.Counter((x["c"], x["p"]) for x in R)
     gk = collections.Counter((x["c"], x["p"]) for x in G)
@@ -178,10 +195,19 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("tags", nargs="*"); ap.add_argument("--json"); ap.add_argument("--md")
     ap.add_argument("--common", action="store_true", help="score only issues every listed run has")
+    ap.add_argument("--ref", help="reference run tag (default: the queue reference ref.json)")
     a = ap.parse_args()
+    global REF_TAG
+    REF_TAG = a.ref
     sample = {r["task_id"]: r for r in csv.DictReader(open(EVAL / "sample.csv"))}
     tags = a.tags or sorted(p.name for p in RUNS.iterdir() if p.is_dir())
-    have = {t: {f.stem for f in (RUNS / t).glob("*.json")} for t in tags}
+    have = {t: ({p.name for p in ISSUES.iterdir()} if t == "queue_ref" else {f.stem for f in (RUNS / t).glob("*.json")})
+            for t in tags}
+    if a.ref:   # only issues the reference run read successfully
+        okref = ({p.name for p in ISSUES.iterdir()} if a.ref == "queue_ref" else
+                 {f.stem for f in (RUNS / a.ref).glob("*.json") if load_issue(f.stem, a.ref) is not None})
+        have = {t: v & okref for t, v in have.items() if t != a.ref}
+        tags = [t for t in tags if t != a.ref]
     common = set.intersection(*have.values()) if a.common and have else None
     res, lines = {}, []
     hdr = ("| run | issues | row recall [95% CI] | row precision [95% CI] | commodity recall | price exact given commodity "
@@ -189,7 +215,8 @@ def main():
     lines += [hdr, "|" + "---|" * 16]
     for t in tags:
         ids = sorted(common if common is not None else have[t])
-        S = [score_issue(i, json.load(open(RUNS / t / f"{i}.json"))) for i in ids if i in sample]
+        S = [score_issue(i, {"queue_ref": True, "ok": True} if t == "queue_ref" else json.load(open(RUNS / t / f"{i}.json")))
+             for i in ids if i in sample]
         if not S:
             continue
         A = agg(S); A["recall_ci"] = ci(S, "recall"); A["precision_ci"] = ci(S, "precision"); A["f1_ci"] = ci(S, "f1")

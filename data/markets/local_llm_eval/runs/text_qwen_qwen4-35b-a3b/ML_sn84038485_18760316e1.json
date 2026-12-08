@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.09 0.82 0.23 0.87\tD\tTHE MARKETS.—NEW YORK.\tNew York\t\t\nR\t1\t0.09 0.87 0.23 0.93\tD\tTHE MARKETS.—CHICAGO.\tChicago\t\t\nR\t1\t0.09 0.93 0.23 0.97\tD\tTHE MARKETS.—EAST LIBERTY.\tEast Liberty\t\t\nR\t1\t0.192 0.575 0.331 0.625\tD\tCURRENT PRICES FOR LEADING STAPLES\tSt. Louis\t\t\nR\t2\t0.094 0.905 0.215 0.995\tL\tToledo Market.\tToledo\t\t\tRecorded as local: the table stands in the local-news column of this Jones County, Iowa paper and the same issue's letter names \"Mr. Will Clark, of Toledo\" as a nearby town (Toledo, Iowa), not the Ohio city; only two prices survived the OCR.\n\t\tCattle\t\t\t3.00@4.00\t\tu\t1\n\t\tHogs\tLive\t$?.50@7.80\tper cwt\tu\t1\n\t\tWheat\tNo.\t\t\tu\t0\n\t\tWheat\tNo.\t\t\tu\t0\n\t\tWheat\tRejected\t\t\tu\t0\n\t\tBarley\tNo. 2\t\t\tu\t0\n\t\tBarley\tRejected\t\t\tu\t0\n\t\tOats\t\t\tu\t0\n\t\tFlax Seed\t\t\tu\t0\n\t\tNew Corn\t\t\tu\t0\n\t\tCorn\tShelled\t\t\tu\t0\n\t\tCorn\tIn the ear\t\t\tu\t0\n\t\tOnions\t\t\tu\t0\n\t\tPotatoes\t\t\tu\t0\n\t\tButter\t\t\tper lb\tu\t0\n\t\tLard\t\t\tu\t0\n\t\tEggs\t\t\tu\t0\nN\tImage 1's distant hint verified: the \"THE MARKETS\" column is New York, Chicago and East Liberty (big-city reports, rows omitted). Image 2's St. Louis price paragraph likewise distant; its Iowa corn-crop statistics, Woman's Missionary Society notice and legislative items are not market reports and were skipped. In the Toledo Market table the dotted leaders and prices were lost in OCR for every line except Cattle and Hogs; the Hogs figure's first digit is doubtful, hence \"?\".",
+ "usage": {
+  "prompt_tokens": 4810,
+  "completion_tokens": 5417,
+  "total_tokens": 10227,
+  "cost": 0.00223872,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00223872,
+   "upstream_inference_prompt_cost": 0.0002886,
+   "upstream_inference_completions_cost": 0.00195012
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4859,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 45.16,
+ "cost": 0.00223872,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84038485_18760316e1",
+ "extra": {},
+ "input": "ocr_text"
+}

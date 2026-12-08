@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nN\tImage 1 (page 6) is general news: an article \"Live Stock Prices Higher\" mentions mares averaging $195 per head and good mules around $200, but it is a narrative news item about one shipment from Norton to Fort Collins, Col., not a market report; no market table present.",
+ "usage": {
+  "prompt_tokens": 1654,
+  "completion_tokens": 336,
+  "total_tokens": 1990,
+  "cost": 0.0002202,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002202,
+   "upstream_inference_prompt_cost": 9.924e-05,
+   "upstream_inference_completions_cost": 0.00012096
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 261,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 2.94,
+ "cost": 0.0002202,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85032585_19071019e1",
+ "extra": {},
+ "input": "ocr_text"
+}

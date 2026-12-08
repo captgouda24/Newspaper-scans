@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.84 0.565 0.98 0.665\tL\tColumbus Marktbericht.\tColumbus\t24. Dez. 1878.\t\tNote: This is a local market report for Columbus, Ohio, as indicated by the heading and the date. The prices are listed in German currency (Cts. and $), which is consistent with the local context of the time.\n\t\tMehl\t\t$5.00–6.00\t\tper\t\tb\t1\n\t\tWeizen\t\t80–83 Cts.\t\tper\t\tb\t1\n\t\tKorn\t\t27–30 Cts.\t\tper\t\tb\t1\n\t\tReggen\t\t60–65\t\tper\t\tb\t1\n\t\tHafer\t\t23–25\t\tper\t\tb\t1\n\t\tWhisky\t\t$1.50–3.00\t\tper\t\tb\t1\n\t\tSalzpr. Fak\t1.25–1.35\t\tper\t\tb\t1\n\t\tKartoffeln\t\t60–70 Cts.\t\tper\t\tb\t1\n\t\tTier\t\t20–22\t\tper\t\tb\t1\n\t\tButter\t\t15–20\t\tper\t\tb\t1\n\t\tSchinken\t\t9–10\t\tper\t\tb\t1\n\t\tSchultern\t\t6–8\t\tper\t\tb\t1\n\t\tSchmalz\t\t6–8\t\tper\t\tb\t1\n\t\tHeu\t\t$5.00–7.00\t\tper\t\tb\t1\nR\t3\t0.69 0.0 0.985 1.0\tL\tColumbus Marktbericht.\tColumbus\t24. Dez. 1878.\t\tNote: This is a continuation of the local market report from the same issue, with the same date and location. The prices are listed in German currency (Cts. and $), consistent with the local context.\n\t\tMehl\t\t$5.00–6.00\t\tper\t\tb\t1\n\t\tWeizen\t\t80–83 Cts.\t\tper\t\tb\t1\n\t\tKorn\t\t27–30 Cts.\t\tper\t\tb\t1\n\t\tReggen\t\t60–65\t\tper\t\tb\t1\n\t\tHafer\t\t23–25\t\tper\t\tb\t1\n\t\tWhisky\t\t$1.50–3.00\t\tper\t\tb\t1\n\t\tSalzpr. Fak\t1.25–1.35\t\tper\t\tb\t1\n\t\tKartoffeln\t\t60–70 Cts.\t\tper\t\tb\t1\n\t\tTier\t\t20–22\t\tper\t\tb\t1\n\t\tButter\t\t15–20\t\tper\t\tb\t1\n\t\tSchinken\t\t9–10\t\tper\t\tb\t1\n\t\tSchultern\t\t6–8\t\tper\t\tb\t1\n\t\tSchmalz\t\t6–8\t\tper\t\tb\t1\n\t\tHeu\t\t$5.00–7.00\t\tper\t\tb\t1\nN\tNote: The market report in Image 1 is in German and appears to be a local market report for a town in Germany, not the United States. However, the issue is from a newspaper in the United States, and the other two images are clearly from a U.S. newspaper. The German text in Image 1 may be a translation or a report from a German-speaking community in the U.S. or a foreign news item. The prices are in German currency (Cts. and $), which is consistent with the local context of the time. The report in Image 1 is not a local market report for the U.S. town of Columbus, Ohio, as the other two images suggest. Therefore, the report in Image 1 should be considered a distant market report from a German-speaking town, and the report in Image 2 and 3 should be considered local market reports for Columbus, Ohio.",
+ "usage": {
+  "prompt_tokens": 3059,
+  "completion_tokens": 970,
+  "total_tokens": 4029,
+  "cost": 0.00104085,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00104085,
+   "upstream_inference_prompt_cost": 0.00045885,
+   "upstream_inference_completions_cost": 0.000582
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 14.17,
+ "cost": 0.00104085,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn85025948_18781226e1",
+ "extra": {}
+}

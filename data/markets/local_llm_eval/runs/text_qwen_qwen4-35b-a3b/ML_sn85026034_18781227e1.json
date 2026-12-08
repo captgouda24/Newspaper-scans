@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.702 0.54 0.837 0.60\tL\tLocal Produce Market\tFindlay, O.\tDecember 26, 1878\t\t\n\tProduce\tChickens\t\t4\tcts\tu\t1\n\tProduce\tDucks\t\t4\tcts\tu\t1\n\tProduce\tGeese\t\t4\tcts\tu\t1\n\tProduce\tTurkeys\t\t6\tcts\tu\t1\n\tProduce\tBacon\t\t46\tcts per lb\tu\t1\n\tProduce\tShoulders\t\t46\tc per lb\tu\t1\n\tProduce\tHams\t\t68\tc\tu\t1\n\tProduce\tEggs\t\t18\tcents\tu\t1\n\tProduce\tButter\t\t6?2\tcents\tu\t0\n\tProduce\tHides\tgreen\t4?5\tcents\tu\t0\n\tProduce\tHides\tdry\t10\tcents\tu\t1\n\tProduce\tCalf\tgreen\t6?3\tcents\tu\t0\n\tProduce\tSheep Pelts\t\t25@75\tc\tu\t1\n\tProduce\tTallow\t\t5\tcents\tu\t1\n\tProduce\tLard\t\t8\tc\tu\t1\n\tProduce\tFlax seed\t\t$1.10\t\tu\t0\n\tProduce\tRags\t\t1\tcent\tu\t1\n\tProduce\tBeeswax\t\t20\tcents\tu\t1\n\tProduce\tTimothy Seed\t\t75@1 00\tper bu\tu\t1\n\tProduce\tClover Seed\t\t6\tper 2\tu\t0\n\tProduce\tOats\t\t20\tcents\tu\t1\n\tProduce\tPotatoes\t\t40@30\tcts per bu\tu\t1\n\tProduce\tDried apples\t\t2\tper lb\tu\t0\nR\t3\t0.702 0.59 0.837 0.615\tL\tLocal Grain Market\tFindlay, O.\tDecember 26, 1878\tThe above prices are paid to-day by C. V. HERSH, at the L. E. & L. R. Y. elevators.\tHeading \"Local Grain Market\" merged by OCR with the produce heading line; list follows the \"Local Business Notices\" heading.\n\tGrain\tWheat\tNew No. 1\t85\tc\tb\t1\n\tGrain\tCorn\tNew ear\t36\tc per 100 lbs\tb\t1\n\tGrain\tOats\t\t20\tc per bu\tb\t1\nN\tRegion also carries a \"Handle Timber Wanted\" notice (highest cash price for prime second-growth white ash and bass wood handle timber, Findlay Stave & Handle Works) with no prices printed, and a \"Removal\" notice; both skipped. Several prices garbled by OCR (Butter, Hides green, Calf green, Flax seed, Clover Seed, Dried apples) and marked illegible.",
+ "usage": {
+  "prompt_tokens": 2212,
+  "completion_tokens": 10672,
+  "total_tokens": 12884,
+  "cost": 0.00397464,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00397464,
+   "upstream_inference_prompt_cost": 0.00013272,
+   "upstream_inference_completions_cost": 0.00384192
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9988,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 58.07,
+ "cost": 0.00397464,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85026034_18781227e1",
+ "extra": {},
+ "input": "ocr_text"
+}

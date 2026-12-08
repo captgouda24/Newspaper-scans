@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.402 0.331 0.695 0.685\tL\tLocal Markets.\t\t\t (Image 1)\n\t\tLocal Markets.\tWheat\t\t.87\tper bu\tu\t1\n\t\tLocal Markets.\tMixed corn\t\t.65\tper bu\tu\t1\n\t\tLocal Markets.\tYellow corn\t\t.66\tper bu\tu\t1\n\t\tLocal Markets.\tWhite corn\t\t.66\tper bu\tu\t1\n\t\tLocal Markets.\tMixed oats\t\t.42\tper bu\tu\t1\n\t\tLocal Markets.\tWhite oats\t\t.44\tper bu\tu\t1\nR\t3\t0.4 0.23 0.69 0.5\tD\tKansas City Cash Market.\tKansas City\tOct. 15.\t\tdistant: true (Image 4)\nR\t3\t0.4 0.5 0.69 0.98\tL\tLocal Markets.\t\t\t (Image 4)\n\t\tLocal Markets.\tWheat\t\t.87\tper bu\tu\t1\n\t\tLocal Markets.\tMixed corn\t\t.65\tper bu\tu\t1\n\t\tLocal Markets.\tYellow corn\t\t.66\tper bu\tu\t1\n\t\tLocal Markets.\tWhite corn\t\t.66\tper bu\tu\t1\n\t\tLocal Markets.\tMixed oats\t\t.42\tper bu\tu\t1\n\t\tLocal Markets.\tWhite oats\t\t.44\tper bu\tu\t1\nR\t3\t0.4 0.52 0.55 0.91\tD\tLATEST GRAIN AND LIVE STOCK MARKET\tChicago\tOct. 15.\t\tdistant: true (Image 3)",
+ "usage": {
+  "prompt_tokens": 5295,
+  "completion_tokens": 7604,
+  "total_tokens": 12899,
+  "cost": 0.0082516,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 722,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0082516,
+   "upstream_inference_prompt_cost": 0.001408,
+   "upstream_inference_completions_cost": 0.0068436
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7222,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 243.2,
+ "cost": 0.0082516,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn84020107_19081016e1",
+ "extra": {}
+}

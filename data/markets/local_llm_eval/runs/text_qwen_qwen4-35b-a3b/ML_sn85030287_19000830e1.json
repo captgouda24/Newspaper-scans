@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.419 0.088 0.582 0.122\tD\tCOMPLETE MARKET REPORTS — CHICAGO PRODUCE\tChicago\t\t\nR\t2\t0.419 0.120 0.582 0.133\tD\tCOMPLETE MARKET REPORTS — CHICAGO GRAIN\tChicago\t\t\nR\t2\t0.419 0.131 0.582 0.147\tD\tST. LOUIS LIVE STOCK\tSt. Louis\t\t\nR\t2\t0.419 0.145 0.582 0.161\tD\tCOTTON (UPLANDS / GULF)\tLiverpool; New York; Galveston\t\t\nR\t2\t0.419 0.159 0.582 0.194\tD\tWICHITA GRAIN (CLOSE/OPENING, HIGH, LOW, TO-DAY, Y'DAY)\tWichita\t\t\nR\t2\t0.419 0.192 0.582 0.203\tD\tWICHITA LIVE STOCK\tWichita\t\t\nR\t2\t0.419 0.201 0.582 0.220\tD\tCOMPLETE MARKET REPORTS — CHICAGO LIVE STOCK\tChicago\t\t\nN\tThe single region supplied (page 2, narrow column) holds only a general wire market column headed \"COMPLETE MARKET REPORTS\"; every sub-report is for an outside market (Chicago, St. Louis, Liverpool/New York/Galveston cotton, Wichita), so no local market report exists in this issue's text.\nN\tWichita is recorded as distant, not local: it is listed among the same wire city reports as Chicago and St. Louis, and the paper's home town is not named anywhere in the region; if the paper proves to be a Wichita sheet these two blocks would be local.\nN\tNo prices transcribed: the OCR of the figures is badly garbled (e.g. \"CATTUB Hemvy 4 90 M\", \"BUTTER IB 18X\", \"Sept X U7i 73J4\"), and guessing digits is forbidden; the distant records therefore carry no rows.\nN\tSame region also contains fragments of a neighbouring column (an article about a fire/Marshall) and the start of \"THE LATEST NEWS IN BRIEF\" (Minister Conger, St. Paul and Minneapolis populations, blackleg in northwest Missouri, St. Louis population, Berlin anarchist meeting) — not market reports.",
+ "usage": {
+  "prompt_tokens": 1894,
+  "completion_tokens": 4032,
+  "total_tokens": 5926,
+  "cost": 0.00156516,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00156516,
+   "upstream_inference_prompt_cost": 0.00011364,
+   "upstream_inference_completions_cost": 0.00145152
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3451,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 39.62,
+ "cost": 0.00156516,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85030287_19000830e1",
+ "extra": {},
+ "input": "ocr_text"
+}

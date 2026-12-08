@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.0 0.537 0.334 0.989\tL\tNEW YORK.\tNew York\t\t$1.00@1.08; No. 1 Red, $1.07@1.08. Corn—72@84c. Oats—No. 1 State, 57@60c.\t\t1\nR\t1\t0.0 0.537 0.334 0.989\tL\tCHICAGO.\tChicago\t\t$5.50@6.00; good, $1.25@5.00; medium, $2.75@4.25; butchers' stock, $2.75@4.25; stock cattle, $2.50@3.50. Hogs—Live, good to choice, $6.75@7.00. Sheep—Live, $5.00@6.50.\t\t1\nR\t1\t0.0 0.537 0.334 0.989\tL\tMILWAUKEE.\tMilwaukee\t\t$5.35@5.50. Wheat—Spring, No. 1, 69@69½c; No. 2, 68@69c. Corn—No. 2 New, 69@70c. Oats—No. 2, 51@51½c. Rye—No. 1, $1.02@1.03. Barley—No. 2, $1.30@1.38.\t\t1\nR\t1\t0.0 0.537 0.334 0.989\tL\tTOLEDO.\tToledo\t\t$1.01@1.04; No. 2 Red, $1.06@1.06. Corn—New, 72@73c. Oats—No. 1 State, 57@60c.\t\t1\nR\t1\t0.0 0.537 0.334 0.989\tL\tDETROIT.\tDetroit\t\t$1.11@1.14; No. 2 Red, $1.06@1.06. Corn—New, 72@73c. Oats—No. 1 State, 57@60c.\t\t1\nR\t1\t0.0 0.537 0.334 0.989\tL\tBUFFALO.\tBuffalo\t\t$4.50@4.75. Hogs—Live, $6.00@6.50. Sheep—Live, $5.00@5.50.\t\t1\nR\t2\t0.431 0.692 0.571 0.929\tL\tToledo Market.\tToledo\t\t$2.30@2.60.\t\t1\n\t\tFlour, per cwt\t\t$2.30@2.60\tper cwt\tb\t1\n\t\tHogs, Live, per cwt\t\t5.80@6.00\tper cwt\tb\t1\n\t\tWheat, No. 1\t\t68@70\tper cwt\tb\t1\n\t\tWheat, No. 2\t\t65@70\tper cwt\tb\t1\n\t\tWheat, No. 3\t\t60@70\tper cwt\tb\t1\n\t\tBarley, No. 2\t\t57@70\tper cwt\tb\t1\n\t\tBarley, No. 3\t\t95@70\tper cwt\tb\t1\n\t\t\"Rejected\"\t\t85@70\tper cwt\tb\t1\n\t\tOats\t\t35@40\tper cwt\tb\t1\n\t\tFlax Seed\t\t1.40@1.50\tper cwt\tb\t1\n\t\tCorn—Shelled\t\t45@70\tper cwt\tb\t1\n\t\tCorn—In the ear\t\t42@70\tper cwt\tb\t1\n\t\tOnions\t\t1.00@70\tper cwt\tb\t1\n\t\tPotatoes\t\t40@70\tper cwt\tb\t1\n\t\tButter, per lb\t\t18@70\tper lb\tb\t1\n\t\tLard, \" \"\t\t25@70\tper cwt\tb\t1\n\t\tEggs, \" Doz.\t\t15@70\tper doz\tb\t1\n\t\tTurkey, Live\t\t6@70\tper lb\tb\t1\n\t\tChickens, Live\t\t3@70\tper lb\tb\t1\n\t\tIllinois Apples, 3 bbl. 3.25, Retail.\t\t3.25\tper bbl\tb\t1\n\t\tMichigan Apples, 3 bbl. 4.25, Retail.\t\t4.25\tper bbl\tb\t1\nN\tNo notes.",
+ "usage": {
+  "prompt_tokens": 3214,
+  "completion_tokens": 1219,
+  "total_tokens": 4433,
+  "cost": 0.0012135,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0012135,
+   "upstream_inference_prompt_cost": 0.0004821,
+   "upstream_inference_completions_cost": 0.0007314
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 34.73,
+ "cost": 0.0012135,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn84038485_18741224e1",
+ "extra": {}
+}

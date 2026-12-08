@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.70 0.545 0.83 0.62\tL\tTopeka Markets Today\tTopeka\tTopeka, Aug. 31.\t\t\n\tCATTLE\tCOWS\t\t$3.00@3.15\t\tu\t1\n\tCATTLE\tHEIFERS\t\t$3.00@3.25\t\tu\t1\n\tHOGS\tHogs\tLIGHT\t$4.70@4.90\t\tu\t1\n\tHOGS\tHogs\tMEDIUM AND HEAVY\t$4.70@4.85\t\tu\t1\n\tGRAIN\tWHEAT\tNO. 2\t63c\t\tu\t1\n\tGRAIN\tMIXED CORN\tNO. 2\t34½c\t\tu\t1\n\tGRAIN\tWHITE CORN\tNO. 2\t35½c\t\tu\t1\n\tGRAIN\tOATS\tNO. 2\t24c\t\tu\t1\n\tGRAIN\tHAY\t\t$5.00@5.50\t\tu\t1\n\tPRODUCE\tEGGS\t\t12 cents\t\tu\t1\n\tPRODUCE\tCHICKENS\t\t6½ cents\t\tu\t1\n\tPRODUCE\tBUTTER\t\t16 cents\t\tu\t1\nR\t6\t0.70 0.62 0.83 0.655\tL\tTopeka Hide Market.\tTopeka\tTopeka, Aug. 31.\t\tNet prices paid in Topeka this week, based on Chicago and Boston quotations\n\t\tGREEN SALT CURED\t\t6¼c\t\tb\t1\n\t\tTALLOW\tNO. 1\t3½c\t\tb\t1\n\t\tGREEN-SALT HALF CURED\t\t5¾c\t\tb\t1\nR\t6\t0.83 0.535 0.97 0.55\tD\t\tNew York\tNew York, Aug. 31.\t\tSugar and coffee; heading cut off above image\nR\t6\t0.83 0.555 0.97 0.57\tD\tRanges of Prices on Stocks.\tGalveston\tGalveston, Texas, Aug. 31.\t\tCotton item\nR\t6\t0.83 0.57 0.97 0.705\tD\tRanges of Prices on Stocks.\tNew York\tNew York, Aug. 31.\tFurnished by J. C. Goings, Commission Merchant\tStock prices\nR\t6\t0.83 0.705 0.97 0.865\tD\tRange of Prices.\tNew York; Kansas City; Chicago\t\tFurnished by J. C. Goings, Commission Merchant\tGrain and provisions futures\nR\t6\t0.82 0.48 0.97 0.50\tD\tCotton Market.\tNew York\tNew York, Aug. 31.\t\t\nR\t6\t0.82 0.50 0.97 0.53\tD\tButter Market.\tNew York\tNew York, Aug. 31.\t\t\nN\tThe \"Market Gossip\" column (0.70 0.655 0.83 0.96) is commentary on receipts and foreign markets with no local prices, so it was skipped.",
+ "usage": {
+  "prompt_tokens": 4900,
+  "completion_tokens": 1754,
+  "total_tokens": 6654,
+  "cost": 0.05468,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.05468,
+   "upstream_inference_prompt_cost": 0.0196,
+   "upstream_inference_completions_cost": 0.03508
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 814,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 18.95,
+ "cost": 0.05468,
+ "error": null,
+ "model": "anthropic/claude-opus-5.5",
+ "id": "ML_sn82016014_19000831e1",
+ "extra": {}
+}

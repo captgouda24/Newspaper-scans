@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.06 0.71 0.18 0.84\tL\tMARKETS.\tWhite Cloud\t\t\t\t\t\n\t\tWheat\t\t50@80\t\tu\t1\n\t\tCorn\t\t35\t\tu\t1\n\t\tOats\t\t25@30\t\tu\t1\n\t\tBarley\t\t65@80\t\tu\t1\n\t\tPotatoes\t\t20\t\tu\t1\n\t\tFlour\t\t2.25@3.00\tper 100\tu\t1\n\t\tLard\t\t20\t\tu\t1\n\t\tButter\t\t25\t\tu\t1\n\t\tEggs\t\t25\tper doz.\tu\t1\n\t\tHides\tflint\t15\tper lb\tu\t1\n\t\tSalt\t\t4.50\tper bbl.\tu\t1\n\t\tSugar\t\t14@20\tper lb\tu\t1\n\t\tCoffee\t\t25@28\t\tu\t1\n\t\tWool\twashed\t35@50\t\tu\t1\n\t\tDried Apples\t\t12½\t\tu\t1\n\t\tDried Peaches\t\t15\t\tu\t1\n\t\tFence Wire\t\t9½\t\tu\t1\n\t\tFence Nails\t\t6.00\tper kg.\tu\t1\n\t\tLumber\t\t1.75\tper 100 ft.\tu\t1\n\t\tHogs\t\t7.50\tper 100 gross\tu\t1\nR\t3\t0.06 0.71 0.18 0.84\tL\tMARKETS.\tSt. Joseph\t\t\t\tSt. Joseph column of a three-column table; St. Joseph, Mo. is a nearby town, so it is recorded as local\t\n\t\tWheat\t\t50@95\t\tu\t1\n\t\tCorn\t\t50@60\t\tu\t1\n\t\tOats\t\t35\t\tu\t1\n\t\tBarley\t\t40@70\t\tu\t1\n\t\tPotatoes\t\t25@30\t\tu\t1\n\t\tFlour\t\t2 75@3.25\tper 100\tu\t1\n\t\tBacon\t\t18@19\tper lb\tu\t1\n\t\tHams\t\t18@19\t\tu\t1\n\t\tLard\t\t15@16\t\tu\t1\n\t\tButter\t\t25@30\t\tu\t1\n\t\tEggs\t\t23@28\tper doz.\tu\t1\n\t\tHides\tflint\t17\tper lb\tu\t1\n\t\tSalt\t\t3.25\tper bbl.\tu\t1\n\t\tSugar\t\t15@18\tper lb\tu\t1\n\t\tCoffee\t\t21@25\t\tu\t1\n\t\tWool\twashed\t47@50\t\tu\t1\n\t\tDried Apples\t\t8½@9\t\tu\t1\n\t\tDried Peaches\t\t11@12\t\tu\t1\n\t\tFence Nails\t\t5.25\tper kg.\tu\t1\n\t\tHogs\t\t7.00@8.00\tper 100 gross\tu\t1\nR\t3\t0.06 0.71 0.18 0.84\tD\tMARKETS.\tSt. Louis\t\t\t\tSt. Louis column of the same table\t\nN\tOne table titled MARKETS has three columns: White Cloud, St. Joseph and St. Louis. All three reports share the table's bbox. Blank cells are omitted. White Cloud has no Bacon or Hams price, and St. Joseph has no Fence Wire or Lumber price. The Flour price at St. Joseph is printed \"2 75@3.25\". The ₱ symbol is rendered as \"per\".",
+ "usage": {
+  "prompt_tokens": 2460,
+  "completion_tokens": 1877,
+  "total_tokens": 4337,
+  "cost": 0.04738,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.04738,
+   "upstream_inference_prompt_cost": 0.00984,
+   "upstream_inference_completions_cost": 0.03754
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 928,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 16.41,
+ "cost": 0.04738,
+ "error": null,
+ "model": "anthropic/claude-opus-5.5",
+ "id": "ML_sn82015486_18700113e1",
+ "extra": {}
+}

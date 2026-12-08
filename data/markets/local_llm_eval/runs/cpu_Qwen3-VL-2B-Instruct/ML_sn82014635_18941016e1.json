@@ -1,0 +1,64 @@
+{
+ "ok": true,
+ "text": "P\t3 6\nR\t3\t0.292 0.441 0.579 0.703\tL\tCHICAGO MARKETS.\tChicago, Oct. 15.\tChicago Market.\tNote: The market is in Chicago, a distant city.\nR\t3\t0.292 0.611 0.453 0.861\tL\tCHICAGO MARKETS.\tChicago, Oct. 15.\tChicago Market.\tNote: The market is in Chicago, a distant city.\nR\t3\t0.42 0.0 0.58 0.22\tD\tKANSAS CITY GRAIN.\tKansas City, Mo.\tOct. 15.\tKansas City Grain.\tNote: The market is in Kansas City, a distant city.\nR\t3\t0.447 0.752 0.55 0.956\tL\tWICHITA MARKETS.\tWichita, Oct. 15.\tWichita Markets.\tNote: The market is in Wichita, a distant city.\nR\t3\t0.29 0.03 0.46 0.63\tL\tCHICAGO MARKETS.\tChicago, Oct. 15.\tChicago Market.\tNote: The market is in Chicago, a distant city.\nR\t3\t0.43 0.16 0.57 0.48\tD\tKANSAS CITY GRAIN.\tKansas City, Mo.\tOct. 15.\tKansas City Grain.\tNote: The market is in Kansas City, a distant city.\nR\t3\t0.43 0.6 0.57 0.76\tL\tWICHITA MARKETS.\tWichita, Oct. 15.\tWichita Markets.\tNote: The market is in Wichita, a distant city.\nR\t3\t0.43 0.72 0.57 0.87\tL\tCAMPBELL PRODUCE CO.\tCampbell, Oct. 15.\tCampbell Produce Co.\tNote: The market is in Campbell, a distant city.\nR\t3\t0.292 0.441 0.579 0.703\tL\tCHICAGO MARKETS.\tChicago, Oct. 15.\tChicago Market.\tNote: The market is",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 7722,
+  "completion_tokens": 544
+ },
+ "finish": "loop",
+ "seconds": 195.3,
+ "ttft_s": 57.1,
+ "prefill_tok_s": 135.3,
+ "decode_tok_s": 3.93,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "id": "ML_sn82014635_18941016e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   953,
+   1153
+  ],
+  [
+   728,
+   1500
+  ],
+  [
+   776,
+   1416
+  ],
+  [
+   523,
+   1373
+  ],
+  [
+   320,
+   1500
+  ],
+  [
+   494,
+   1500
+  ],
+  [
+   710,
+   1077
+  ],
+  [
+   710,
+   1010
+  ]
+ ],
+ "rss_peak_gb": 7.6,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.0
+ }
+}

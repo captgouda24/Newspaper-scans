@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.06 0.18 0.18 0.28\tL\tHARRISON MARKET.\tHarrison\tCorrected every Thursday.\t\t\n\t\tWheat\t\t45@50\tper bushel\tu\t1\n\t\tOats\t\t30\tper bushel\tu\t1\n\t\tCorn\t\t40\tper bushel\tu\t1\n\t\tShorts\t\t1 00\tper hundred lb\tu\t1\n\t\tBran\t\t90\tper hundred lb\tu\t1\n\t\tFeed\tchopped\t1 25\tper hundred lb\tu\t1\n\t\tPotatoes\t\t50\tper bushel\tu\t1\n\t\tButter\t\t20\tper lb\tu\t1\n\t\tEggs\t\t20\tper doz\tu\t1\n\t\tPoultry\t\t2 40\tper doz\tu\t1\n\t\tOnions\t\t3\tper lb\tu\t1\n\t\tBeans\t\t4½\tper lb\tu\t1\n\t\tCoal\t\t4 50\tper ton\tu\t1\n\t\tWood\t\t3 50\tper cord\tu\t1\n\t\tLumber\tnative\t15 00\tper m. ft.\tu\t1\nN\tThe first letters of several commodity names are cut off at the column edge (e.g. \"heat\", \"ats\", \"orn\", \"ran\", \"otatoes\", \"ggs\", \"oultry\", \"nions\", \"eans\", \"oal\"). The names are completed from the visible remainder; the prices are clearly legible. Image 2 holds only local news items, such as \"Highest market prices paid for wheat. Grant Guthrie\", which give no prices.",
+ "usage": {
+  "prompt_tokens": 3667,
+  "completion_tokens": 930,
+  "total_tokens": 4597,
+  "cost": 0.033268,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.033268,
+   "upstream_inference_prompt_cost": 0.014668,
+   "upstream_inference_completions_cost": 0.0186
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 466,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 10.19,
+ "cost": 0.033268,
+ "error": null,
+ "model": "anthropic/claude-opus-5.5",
+ "id": "ML_2018270201_18921229e1",
+ "extra": {}
+}

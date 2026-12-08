@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2 4 4 2\nR\t2\t0.61 0.49 0.756 0.66\tD\tDETROIT MARKETS\tDetroit\t\t\tDistant city report; the same column continues with a \"Detroit Stock Market\" receipts item (cattle 764; hogs 13,838; sheep 3,214).\nR\t4\t0.38 0.045 0.51 0.21\tL\tMarket\tUuKlwIn, Mich.\tNov. 27, 1879\t\tHeading and dateline town are badly garbled in the OCR (\"I'm hi iiiifjmiwmurjfcxu mtiurKm / Markef.\"); \"(Corrected weekly.)\" printed under the heading; OCR reads the year as 1870, issue is of Nov. 27, 1879.\n\t\tFlour\t\t?\tper lb\tu\t0\n\t\tWheat\t\t?\tper bushel\tu\t0\n\t\t?\t\t40 to ?c\tper bushel\tu\t0\n\t\tPork\t\t?\tper lb\tu\t0\n\t\tApples\tDried\t?\tper lb\tu\t0\n\t\t?\t\t?\tper bushel\tu\t0\n\t\tOnions\t\t?\t\tu\t0\n\t\tTurnips\t\t25 to ?c\t\tu\t1\n\t\tTimothy\t\t2 50 to ?\t\tu\t1\n\t\tClover\t\t6 00\t\tu\t1\n\t\tBuckwheat\t\t60 to ?c\t\tu\t1\n\t\tShingles\t\t1 00 to 2 00\tper M\tu\t1\n\t\tLumber\tcommon\t?\t\tu\t0\n\t\tCorn\t\t60 to 70\tper bushel\tu\t1\n\t\tMeal\t\t1 40 to ?\tper cwt\tu\t1\n\t\tChickens\tdressed\t8 to 10c\t\tu\t1\n\t\tFresh Beef\t\t7 00 to 8 00\tper cwt\tu\t1\n\t\tEggs\t\t?\tper dozen\tu\t0\n\t\tPlaster\t\t?\tper bbl\tu\t0\n\t\tButter\t\t18 to 22\tper lb\tu\t1\n\t\tCheese\t\t?\t\tu\t0\n\t\tWood\t\t75 to ?\tper cord\tu\t1\n\t\tFeed\t\t1 25 to 1 50\tper cwt\tu\t1\n\t\tBrick\t\t?\tper M\tu\t0\n\t\tLime\t\t?\t\tu\t0\n\t\tOats\t\t?\tper bushel\tu\t0\n\t\tHay\t\t?00 to 20 00\tper ton\tu\t1\n\t\tSalt\t\t1 00\tper bbl\tu\t1\n\t\tCorn meal\t\t6c\tper lb\tu\t1\nN\tRow 3 commodity illegible (OCR \"VotHtovH\", price 40 to ?c per bushel); row 6 commodity illegible (OCR \"Jk'illll\"); a stray word \"live\" appears mid-list and was not taken as a price line.\nN\tOCR reads \"Ont meal\" for the last row, taken as corn meal; \"Wood ... vtuvu leugth\" grade word illegible so grade left blank.\nN\tOther image (page 4, box 0.487 0.083 0.632 0.351) is land/railway advertising and a fragment of a crop-value table, not a market report; skipped.",
+ "usage": {
+  "prompt_tokens": 4787,
+  "completion_tokens": 10059,
+  "total_tokens": 14846,
+  "cost": 0.00390846,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00390846,
+   "upstream_inference_prompt_cost": 0.00028722,
+   "upstream_inference_completions_cost": 0.00362124
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9222,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 37.74,
+ "cost": 0.00390846,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85026421_18791127e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.295 0.605 0.452 0.823\tD\tChicago Market.\tChicago\tOct. 15\t\t\t\nR\t3\t0.295 0.822 0.452 0.861\tD\tSt. Louis Grain.\tSt. Louis\tOct. 15\t\tReport continues below the image edge\t\nR\t3\t0.432 0.050 0.568 0.124\tD\tKansas City Grain.\tKansas City\tOct. 15\t\t\t\nR\t3\t0.432 0.124 0.568 0.176\tD\tCOTTON MARKET. New Orleans.\tNew Orleans\tOct. 15\t\t\t\nR\t3\t0.432 0.176 0.568 0.461\tD\tBIG RECEIPTS—LOWER HOGS.\tChicago\tOct. 15\t\t\t\nR\t3\t0.432 0.461 0.568 0.561\tD\tOMAHA\tOmaha\tOct. 15\t\t\t\nR\t3\t0.432 0.563 0.568 0.618\tD\tKANSAS CITY\tKansas City\tOct. 15\t\t\t\nR\t3\t0.432 0.625 0.568 0.736\tL\tWICHITA MARKETS\tWichita\tOct. 15\t\tRepresentative sales at the yards; grade shows No. / Dock / Ave as printed\n\tHogs\tHogs\tNo 7, Dock ...., Ave 275\t4 50\t\tu\t1\n\tHogs\tHogs\tNo 4, Dock ...., Ave 212\t4 35\t\tu\t1\n\tHogs\tHogs\tNo 6, Dock ...., Ave 224\t4 45\t\tu\t1\n\tHogs\tHogs\tNo 5, Dock 40, Ave 246\t4 50\t\tu\t1\n\tHogs\tHogs\tNo 28, Dock 80, Ave 244\t4 65\t\tu\t1\n\tHogs\tHogs\tNo 10, Dock ...., Ave 218\t4 60\t\tu\t1\n\tHogs\tHogs\tNo 4, Dock 80, Ave 287\t4 50\t\tu\t1\n\tHogs\tHogs\tNo 5, Dock ...., Ave 244\t4 50\t\tu\t1\n\tHogs\tHogs\tNo 2, Dock ...., Ave 320\t4 60\t\tu\t1\n\tHogs\tHogs\tNo 8, Dock 40, Ave 166\t4 05\t\tu\t1\n\tHogs\tHogs\tNo 48, Dock 680, Ave 254\t4 65\t\tu\t1\n\tCattle\tcws&hfrs\tNo 12, Av 760\t$2 05\t\tu\t1\n\tCattle\tstockers\tNo 7, Av 823\t2 75\t\tu\t1\n\tCattle\tstockers\tNo 15, Av 896\t2 75\t\tu\t1\n\tCattle\tcow\tNo 1, Av 980\t1 70\t\tu\t1\n\tCattle\tstock str\tNo 1, Av 570\t2 60\t\tu\t1\n\tCattle\tcow\tNo 1, Av 840\t1 85\t\tu\t1\n\tCattle\theifers\tNo 2, Av 1140\t2 75\t\tu\t1\n\tCattle\tcws & hfs\tNo 19, Av 737\t$2 05\t\tu\t1\n\tCattle\tstockers\tNo 6, Av 600\t2 75\t\tu\t1\n\tCattle\tcow\tNo 1, Av 1130\t2 65\t\tu\t1\n\tCattle\tbull\tNo 1, Av 1420\t1 80\t\tu\t1\n\tCattle\tstock strs\tNo 3, Av 575\t2 25\t\tu\t1\n\tCattle\tfeeder\tNo 1, Av 1335\t3 75\t\tu\t1\n\tCattle\theifers\tNo 2, Av 910\t2 10\t\tu\t1\nR\t3\t0.432 0.743 0.568 0.843\tL\tCAMPBELL PRODUCE CO. Buyers and shippers of BUTTER, EGGS and POULTRY\tWichita\t\tWe are paying today as follows\tA. E. Lawrence, Manager\tDealer's buying list in a Wichita ad; prices in cents\n\tLive Poultry\tTurkeys\tover 8 lbs\t5 to 5½\tper pound\tb\t1\n\tLive Poultry\tHens\t\t4 to 4½\tper pound\tb\t1\n\tLive Poultry\tChickens\troosters\t2\tper pound\tb\t1\n\tLive Poultry\tSpring chickens\t\t4 to 4½\tper lb\tb\t1\n\tLive Poultry\tDucks\t\t4 to 4½\tper pound\tb\t1\n\t\tEggs\twithout cases\t13\tper dozen\tb\t1\n\t\tButter\tfresh\t10 to 12\t\tb\t1\nN\tThe front article \"IT KEEPS RIGHT ON\" is a Chicago grain market story and is not recorded separately. The Hodges & Seymour grain quotations ad prints no prices. The second digit in the Campbell butter price \"10 to 12\" is slightly blurred.",
+ "usage": {
+  "prompt_tokens": 11461,
+  "completion_tokens": 2748,
+  "total_tokens": 14209,
+  "cost": 0.100804,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.100804,
+   "upstream_inference_prompt_cost": 0.045844,
+   "upstream_inference_completions_cost": 0.05496
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1162,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 34.23,
+ "cost": 0.100804,
+ "error": null,
+ "model": "anthropic/claude-opus-5.5",
+ "id": "ML_sn82014635_18941016e1",
+ "extra": {}
+}

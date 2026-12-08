@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.51 0.74 0.61 0.79\tL\tRAVENNA MARKET.\tRavenna\t\tBuyers pay the following prices:\t\n\t\tWheat\t\t$1 10\t\tb\t1\n\t\tRye\t\t90\t\tb\t1\n\t\tCorn\t\t70\t\tb\t1\n\t\tOats\t\t40\t\tb\t1\n\t\tBarley\t\t1 00\t\tb\t1\n\t\tFlour\t\t6 00@7 40\t\tb\t1\n\t\tPotatoes\t\t30@35\t\tb\t1\n\t\tWhite Beans\t\t1 50\t\tb\t1\n\t\tGreen Apples\t\t75@1 00\t\tb\t1\n\t\tDried Apples\t\t10\t\tb\t1\n\t\tRags\t\t3\t\tb\t1\n\t\tHay\t\t12 00@15 ?0\t℔ ton\tb\t1\n\t\tButter\t\t25@28\t\tb\t1\n\t\tCheese\tdull\t10@14\t\tb\t1\n\t\tEggs\t\t22@25\t\tb\t1\n\t\tBeef\t\t8@9\t\tb\t1\n\t\tTallow\t\t9\t\tb\t1\n\t\tPork\t\t15@18\t\tb\t1\n\t\tHams\t\t18\t\tb\t1\n\t\tShoulders\t\t14\t\tb\t1\n\t\tSides\t\t16\t\tb\t1\n\t\tLard\t\t18\t\tb\t1\n\t\tHoney\t\t30\t\tb\t1\n\t\tBeeswax\t\t25@30\t\tb\t1\nR\t2\t0.51 0.79 0.61 0.88\tD\tMARKETS. CLEVELAND, Jan. 10, 1870.\tCleveland\tJan. 10, 1870\t\t\nR\t2\t0.51 0.88 0.61 0.93\tD\tNEW YORK, Jan. 11, 1870.\tNew York\tJan. 11, 1870\t\t\nN\tHay price last digits smudged (printed like \"15 C0\"). Beecher & Seymour ad \"Highest Market Price paid for all kinds of Produce\" (page 2, ~0.81-0.95 x, 0.83-1.0 y) is a store ad with no prices, so it was skipped.",
+ "usage": {
+  "prompt_tokens": 5009,
+  "completion_tokens": 1428,
+  "total_tokens": 6437,
+  "cost": 0.048596,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.048596,
+   "upstream_inference_prompt_cost": 0.020036,
+   "upstream_inference_completions_cost": 0.02856
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 820,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 13.85,
+ "cost": 0.048596,
+ "error": null,
+ "model": "anthropic/claude-opus-5.5",
+ "id": "ML_sn83035083_18700113e1",
+ "extra": {}
+}

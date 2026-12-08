@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nN\tNo market report found in the image. The content is an announcement about the Kansas Free Fair at Topeka, including details about exhibits, contests, and prizes, but no price listings for farm produce, livestock, or other commodities.",
+ "usage": {
+  "prompt_tokens": 1884,
+  "completion_tokens": 54,
+  "total_tokens": 1938,
+  "cost": 0.000315,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000315,
+   "upstream_inference_prompt_cost": 0.0002826,
+   "upstream_inference_completions_cost": 3.24e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 2.29,
+ "cost": 0.000315,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn84029690_19220831e1",
+ "extra": {}
+}

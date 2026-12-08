@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t10 10\nR\t10\t0.51 0.10 0.67 0.145\tL\tDenison Local Markets\tDenison\t\t\n\t\tWheat\t\t55c\t\tu\t1\n\t\tHogs\t\t6.00\t\tu\t1\n\t\tCorn\t\t34?\t\tu\t1\n\t\tEggs\t\t13\t\tu\t1\n\t\tOats\t\t27c\t\tu\t1\n\t\tButter\t\t11\t\tu\t1\nR\t10\t0.51 0.13 0.67 0.44\tD\tLatest Chicago Markets\tChicago\tMay 15, 1903\t\tFurnished by We Are Commission Co., R. E. Grason, Mgr., Denison Office; big-city report, rows not transcribed.\nN\tBoth images are overlapping OCR of the same page-10 column; the Denison price box and the Chicago report appear in each.\nN\tPer-unit wording (per bu, per head, per dozen, per lb) is not printed in the local box; side not stated, so u.\nN\tOCR noise: \"CO«N 34?\" last digit unreadable; \"BUTTER II I\" read as 11; \"EGGS  1 3\" read as 13.",
+ "usage": {
+  "prompt_tokens": 2195,
+  "completion_tokens": 5897,
+  "total_tokens": 8092,
+  "cost": 0.00225462,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00225462,
+   "upstream_inference_prompt_cost": 0.0001317,
+   "upstream_inference_completions_cost": 0.00212292
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5588,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 67.31,
+ "cost": 0.00225462,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84038095_19030516e1",
+ "extra": {},
+ "input": "ocr_text"
+}

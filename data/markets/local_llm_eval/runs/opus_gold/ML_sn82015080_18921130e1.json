@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 1 1\nR\t1\t0.81 0.13 0.95 0.41\tD\tKansas City Live Stock.\tKansas City\tNov. 1?\t\tUnder the general heading MARKET REPORTS.\nR\t1\t0.81 0.40 0.95 0.45\tD\tChicago Live Stock.\tChicago\tNov. 19\t\t\nR\t1\t0.81 0.45 0.95 0.48\tD\tSt. Louis Live Stock.\tSt. Louis\tNov. 19\t\t\nR\t1\t0.81 0.48 0.95 0.57\tD\tKansas City Grain Market.\tKansas City\tNov. 19\t\t\nR\t1\t0.81 0.57 0.95 0.66\tD\tChicago Grain and Provisions.\tChicago\tNov. 19\t\t\nR\t1\t0.81 0.66 0.95 0.70\tD\tSt. Louis Grain.\tSt. Louis\tNov. 19\t\t\nR\t1\t0.81 0.70 0.95 0.75\tD\tKansas City Produce.\tKansas City\tNov. 19\t\t\nN\tAll market reports in the MARKET REPORTS column on page 1 are from distant cities (Kansas City, Chicago, St. Louis). No local market report was found in these images. The three images are overlapping crops of the same page. Bounding boxes are approximate, especially for the lower reports.",
+ "usage": {
+  "prompt_tokens": 4210,
+  "completion_tokens": 1117,
+  "total_tokens": 5327,
+  "cost": 0.03918,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.03918,
+   "upstream_inference_prompt_cost": 0.01684,
+   "upstream_inference_completions_cost": 0.02234
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 666,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 11.68,
+ "cost": 0.03918,
+ "error": null,
+ "model": "anthropic/claude-opus-5.5",
+ "id": "ML_sn82015080_18921130e1",
+ "extra": {}
+}

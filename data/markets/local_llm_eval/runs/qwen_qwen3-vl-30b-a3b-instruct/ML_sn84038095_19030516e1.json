@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t10\nR\t10\t0.498 0.0 0.7 0.395\tL\tDenison Local Markets.\tDenison\t\t\"Corrected Wednesday\"\t\tNote: The heading \"Denison Local Markets\" indicates a local market report for Denison and nearby towns.\n\t\tWheat\t\t55c\tper bu\tb\t1\n\t\tCorn\t\t34c\tper bu\tb\t1\n\t\tOats\t\t27c\tper bu\tb\t1\n\t\tHogs\t\t6.00\tper cwt\tb\t1\n\t\tEggs\t\t13\tper doz\tb\t1\n\t.Butter\t\t11\tper lb\tb\t1\nR\t10\t0.51 0.09 0.67 0.44\tD\tLatest Chicago Markets.\tChicago\tMay 15, 1903\t\t\"Through R. E. GRASON, Mgr. Denison Office.\"\t\n\t\tWheat\tNo. 2, N. S.\t80-82\tper bu\ts\t1\n\t\tWheat\t\" 3. Spr.\t73-80\tper bu\ts\t1\n\t\tCorn\tNo. 2\t46½\tper bu\ts\t1\n\t\tCorn\t\" 2. W.\t47¼-48\tper bu\ts\t1\n\t\tCorn\t\" 2. Y.\t47¼-48\tper bu\ts\t1\n\t\tCorn\t\" 3. W.\t44¾-45¼\tper bu\ts\t1\n\t\tCorn\t\" 3. Y.\t47-47¼\tper bu\ts\t1\n\t\tOats\tNo. 2\t32¼\tper bu\ts\t1\n\t\tOats\t\" 2. W.\t37-38\tper bu\ts\t1\n\t\tOats\t\" 3.\t31¼-32\tper bu\ts\t1\n\t\tOats\t\" 3. W.\t35-36\tper bu\ts\t1\n\t\tOats\t\" 4. W.\t33-34¼\tper bu\ts\t1\n\t\tOats\tStadardnd\t36-37\tper bu\ts\t1\n\t\tCattle\tReceipts\t2,000\t\tper\t1\n\t\tCattle\tBeeves\t400-565\tper cwt\ts\t1\n\t\tCattle\tCows and H.\t160-450\tper cwt\ts\t1\n\t\tCattle\tStockers and Feeders\t300-490\tper cwt\ts\t1\n\t\tHogs\tReceipts today\t17,000\t\tper\t1\n\t\tHogs\tLeft over\t2500\t\tper\t1\n\t\tHogs\tLight\t615-650\tper cwt\ts\t1\n\t\tHogs\tMixed\t635-680\tper cwt\ts\t1\n\t\tHogs\tHeavy\t675-695\tper cwt\ts\t1\n\t\tHogs\tRough\t635-665\tper cwt\ts\t1\n\t\tHogs\tEstimates for tomorrow\t10,000\t\tper\t1\n\t\tSheep\tNatives\t4,000\t\tper\t1\n\t\tSheep\tWestern\t625-600\tper cwt\ts\t1\n\t\tSheep\tLambs\t450-760\tper cwt\ts\t1\nN\tNote: The \"Latest Chicago Markets\" report is a distant market report for Chicago, as indicated by the heading and the city name. The \"Denison Local Markets\" report is local to Denison.",
+ "usage": {
+  "prompt_tokens": 2411,
+  "completion_tokens": 859,
+  "total_tokens": 3270,
+  "cost": 0.00087705,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00087705,
+   "upstream_inference_prompt_cost": 0.00036165,
+   "upstream_inference_completions_cost": 0.0005154
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 40.63,
+ "cost": 0.00087705,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn84038095_19030516e1",
+ "extra": {}
+}
