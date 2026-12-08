@@ -1,0 +1,118 @@
+{
+ "issue": "ML_sn84028271_18790320e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10059,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027340:1879032001:0053"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7642,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.855,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027340:1879032001:0055"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8586,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027340:1879032001:0056"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 9917,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cousteau_ver02:data:sn84028271:00296027340:1879032001:0057"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028271_18790320_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.501,
+    0.666,
+    0.629,
+    0.859
+   ],
+   "ocr_hint": "CORRECTED WEEKLY BY BALDWIN, LAUN\nApplfta, dried. H.....2V Oeeae dreraed. o lb 00\nApplea, preen, at bu....2. H .y. ton 8 ua\nBrc.w.x. lb 1.', Ham. amoked, a lb a",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028271_18790320_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.709,
+    0.266,
+    0.857,
+    0.505
+   ],
+   "ocr_hint": "WHEAT No. a Rmi Winter - 1 15 1 ISM\nOORN No. S r MM\nOATS Mixed Western S3\nBYE Western SO\nPORK Mess 9 47f 11 uu\nLARD Prime Steam.. 65\nBUTTE R Western 07 .. 98\nCH",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}
