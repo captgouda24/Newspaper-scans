@@ -1,0 +1,92 @@
+{
+ "issue": "ML_sn85038180_18800415e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7800,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6059,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 11099,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5838,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.085,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18800415_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.817,
+    0.275,
+    0.942,
+    0.402
+   ],
+   "ocr_hint": "Corrected every Tuesday bv W. Rlce.l\nApples, green, hush HI .\" 0\nAbides dried, bush . ... 2 '!\nButter, Ik Hi\nBacon, hams, a, . .10 U'a\nBacon, shoulders. II, 07\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00566,
+  "audit": false
+ }
+}
