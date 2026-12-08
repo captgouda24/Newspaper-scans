@@ -1,0 +1,205 @@
+{
+ "issue": "ML_sn84027101_18901021e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3705,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4904,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4565,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4920,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.998,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4900,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4397,
+   "ocr_real_words": 0.866,
+   "ocr_clean": 0.998,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3594,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.832,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4175,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027101_18901021_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn84027101_18901021_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn84027101_18901021_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn84027101_18901021_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  5,
+  8
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   5,
+   8
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 4,
+  "cost_usd": 0.01541,
+  "audit": false
+ }
+}
