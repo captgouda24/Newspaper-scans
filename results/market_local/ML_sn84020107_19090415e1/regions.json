@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn84020107_19090415e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:0454"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:0455"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:0456"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:0457"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19090415_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.037,
+    0.437,
+    0.181,
+    0.591
+   ],
+   "ocr_hint": "Woodring market S:45 and 10:45 a.\nm., and 2:45 and 4:45 p. m. Be\nsure to get your order in before\nthose deliveries if you want prompt\nservice. al5to\nMaynard Spi",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19090415_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.301,
+    0.379,
+    0.443,
+    0.48
+   ],
+   "ocr_hint": "Corn, 59c.\nWheat, $1.12%. j\nOats, 48c.\nHogs, $6.50. ^ ]",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19090415_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.295,
+     0.561,
+     0.443,
+     0.693
+    ],
+    "ocr_hint": "Kansas City Cash Market.\nNo. 2 hard wheat.1.29 to 1-36\nNo. 3 hard wheat ... . 1:2'6 to 1.34\nNo. 4 hard wheat.1.27\nNo. 2 yellow corn.66%\nNo. 3 yellow corn.66\nNo.",
+    "distant_cities": [
+     "kansas city"
+    ]
+   },
+   {
+    "page_seq": 2,
+    "box": [
+     0.299,
+     0.032,
+     0.443,
+     0.503
+    ],
+    "ocr_hint": "Closing Quotations.\nChicago, April 15\u2014Wheat for May\ndelivery sold on the board of trade to today -\nday today at $1.29 per bushel. Closing prices:\n\u25a0 Wheat\u2014May, $",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "ocr_regions_dropped": 1,
+  "regions_added": 1,
+  "cost_usd": 0.00798,
+  "audit": false
+ }
+}
