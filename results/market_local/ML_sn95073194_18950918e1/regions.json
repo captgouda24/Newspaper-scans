@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn95073194_18950918e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7708,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19090610-19120523:ocr:0444"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3158,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19090610-19120523:ocr:0447"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9134,
+   "ocr_real_words": 0.62,
+   "ocr_clean": 0.894,
+   "ocr_digits": 0.13,
+   "ocr_q": 0.566,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19090610-19120523:ocr:0450"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18950918_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.613,
+    0.388,
+    0.74,
+    0.541
+   ],
+   "ocr_hint": "COLUMBUS MARKETS.\nt9'Oarqa6tationeof the marketsareobtaiaed\nmesuay atternooa.and are correct aad reuabla\natthetimu\nWheat 42\nShelled Corn... 18\naB 9612\nA70 21\nFl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

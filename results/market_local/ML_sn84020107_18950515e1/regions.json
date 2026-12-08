@@ -1,0 +1,72 @@
+{
+ "issue": "ML_sn84020107_18950515e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0108"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0109"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0110"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0111"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18950515_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.422,
+    0.5,
+    0.56,
+    0.601
+   ],
+   "ocr_hint": "861; corn 501; oats 281; pork 12 95; lard\n5.95; ribs 0.07. Grain Markets. *",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18950515_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.673,
+    0.549,
+    0.816,
+    0.913
+   ],
+   "ocr_hint": "Europe at current prices. Torn ruled h avy\nnear the end and lost 4C per ba<h*l, and oat*\nlost 4<:. Provisions ruled dull and weak, pork\nlosing 25c.\nWHEAT\u2014May, 6",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
