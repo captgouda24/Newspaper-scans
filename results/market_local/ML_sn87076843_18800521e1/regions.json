@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn87076843_18800521e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2626,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_beetlebailey:KCC_19070802-19090813:ocr:0539"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3060,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87057928\\0034058451A\\1915052701\\0342"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5712,
+   "ocr_real_words": 0.972,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.003,
+   "ocr_q": 0.989,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87057928\\0034058451A\\1915052701\\0343"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2861,
+   "ocr_real_words": 0.846,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87057928\\0034058451A\\1915060301\\0346"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18800521_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.472,
+    0.839,
+    0.609,
+    0.984
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nPERRYSBURG MARKETS. CORRECTED BY KINGSBURY & WILSON.\nPERRYSBURG, O., May 21, 1880.\nWheal II 10 Krgs ..\nCora V 100 lbs 43o Flour hi-$ 71 (4 T",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.517,
+     0.697,
+     0.651,
+     0.834
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, May 15, 1880.\nF!Ot!lt-Eln.i Ohio . 5K) C4 (li 75\nYHEAT-ti WmU-rKo.2.. 1 Si \"4 1 3-':\nlAUlIN-IND. I 51 M\nIUTK Mixed WeHtern.. 45\nt'OIIK-.M",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00341,
+  "audit": false
+ }
+}
