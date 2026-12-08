@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85033781_18850312e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Image fetch failed: HTTP 404 for page 6 info.json. The params' iiif_base URLs look wrong (they point at sn86061215 1915 and other papers' batches, not sn85033781 1885), so no image could be read. The flagged region on page 6 (0.352 0.65 0.507 0.974) has OCR text 'Wheat No. 1 White, Corn, Oats White, Pork New Mess, Beeves Choice to Prime Steers, Hogs, Flour'. That looks like a city market (possibly Detroit), but I could not verify it. Needs a re-read once the image URLs are fixed."
+}

@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn2006060001_18870616e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4069,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00296023309:1887061601:0148"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 8394,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00296023309:1887061601:0149"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4326,
+   "ocr_real_words": 0.662,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.612,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00296023309:1887061601:0150"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7123,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00296023309:1887061601:0151"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2006060001_18870616_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.305,
+    0.606,
+    0.447,
+    0.866
+   ],
+   "ocr_hint": "Wheat, White I 8; 80\n44 Red 89 90\nCorn, per bu 3.) (0 40\nOats, 44 80 (c6 82\nIUrlet 1 10 ($ 1 15\nTimotht Seed 2 05 2 10\nClover Seed, per bag 3 95 (eb 4 00\nFeed, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn2006060001_18870616_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.305,
+    0.56,
+    0.442,
+    0.671
+   ],
+   "ocr_hint": "Wheat, White I 8; 80\n44 Red 89 90\nCorn, per bu 3.) (0 40\nOats, 44 80 (c6 82\nIUrlet 1 10 ($ 1 15\nTimotht Seed 2 05 2 10\nClover Seed, per bag 3 95 (eb 4 00\nFeed, ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}
