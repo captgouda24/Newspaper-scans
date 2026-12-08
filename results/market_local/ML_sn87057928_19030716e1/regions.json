@@ -1,0 +1,176 @@
+{
+ "issue": "ML_sn87057928_19030716e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5096,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4236,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5614,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5278,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4805,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6475,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.974,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6719,
+   "ocr_real_words": 0.966,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.982,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5279,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87057928_19030716_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.054,
+    0.006,
+    0.291,
+    0.181
+   ],
+   "ocr_hint": "Corrected every Thursday.\nWheat 57c\nCorn 36 Ji to 88\nOats 27\nButter 18 ' AUDUBON MARKETS. MONEY TO LOAN.\nCorrected every Thursday.\nWheat 57c\nCorn 36 Ji to 88\nOa",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87057928_19030716_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.069,
+    0.369,
+    0.207,
+    0.517
+   ],
+   "ocr_hint": "Hamlin markets on Tuesday were\neggs 11, butter- 15, chicks 11, hens 8,\nducks 8, turkeys 7, hogs $4.85 to $4.00,\ncorn 38, oats 20, wheat 57, barley 34. Hamlin ma",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   1,
+   5,
+   8,
+   10
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   5,
+   8
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01351,
+  "audit": true
+ }
+}
