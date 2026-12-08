@@ -1,0 +1,115 @@
+{
+ "issue": "ML_sn95073194_19000919e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5797,
+   "ocr_real_words": 0.785,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.092,
+   "ocr_q": 0.741,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19151104-19190725:ocr:0290"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5828,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:University_of_North_Carolina:UNC_NDNP_2012:batch_haw:HeGL_18920107-18941220:ocr:0028"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3886,
+   "ocr_real_words": 0.799,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.771,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19151104-19190725:ocr:0294"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5090,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19151104-19190725:ocr:0296"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_19000919_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.831,
+    0.252,
+    0.957,
+    0.342
+   ],
+   "ocr_hint": "fasHigbeet market prices paid foi\nHides and Tallow.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_19000919_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.012,
+    0.674,
+    0.167,
+    0.947
+   ],
+   "ocr_hint": "Wheat, bushel 58\n\" winter 54\nX\nCorn, shelled - bushel . . . 30\nOata, bushel 19\nRye bushel 35\nBarley, bushel 28\nHogs-tf cwt 4 650 4 75\nPat cattle- cwt 3 00 4 25\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

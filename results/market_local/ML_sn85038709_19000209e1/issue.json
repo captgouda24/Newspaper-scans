@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85038709_19000209e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Images could not be fetched: IIIF info.json returned HTTP 404 for pages 5 and 8 (iiif_base points to a different paper's batch path, sn85050913, so the mapping looks wrong). Nothing was read. Page 5 region OCR is a news item about Alma Produce Co. shipping hay, probably not a market report; page 8 region OCR hint 'Produce.' may be a local market and needs a re-read once the image source is fixed."
+}

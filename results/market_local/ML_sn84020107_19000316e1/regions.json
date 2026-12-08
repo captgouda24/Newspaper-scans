@@ -1,0 +1,84 @@
+{
+ "issue": "ML_sn84020107_19000316e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0504"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0505"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0506"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0507"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19000316_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.417,
+    0.452,
+    0.594,
+    0.768
+   ],
+   "ocr_hint": "steers, *4.40 95.80: poor to medium, 14.00\u00ae\ners, Stockers, *3.30 93.90; cows. *3.00@4.2o; heifers, strong,\ncalves, *4.50@7.00: Texas fed steers. *3.85@4.80;\nbut",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19000316_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.707,
+    0.848,
+    0.851,
+    0.959
+   ],
+   "ocr_hint": "May PorkMay .. 11.06-07 11 17 10.97 11.15\nJuly.. 11.06 11.10 10.95 11.07*\nJan..\nOars received at Chicago\u2014Today\u2014Wheat,\n39: corn, 388; oats, 330.\nEstimate tomorro",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}
