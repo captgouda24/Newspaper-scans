@@ -156,3 +156,14 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 | `data/national/town_rail_arrival.csv.gz` | 6.0M | `20131231934a9ac3` | Railroad arrival year bracket for every GNIS populated place (188,561 rows), D = 2 km primary + 1 km / 3 km, from Atack 1826–1911 + DH 1920; `scripts/rail/town_rail_arrival.py`; docs and validation in `output/rail_arrival/README.md` | claude/rail-arrival |
 | `data/national/wiki_us_places_rail_sentences.jsonl.gz` | 3.1M | `e64edc29c5eedaff` | Sentences mentioning a railroad and a year 1826–1925 from all 94,172 English Wikipedia articles titled "<Place>, <State>" (dump 2023-11-01, HF `wikimedia/wikipedia` 20231101.en; text CC BY-SA 4.0, attribute to the article URL in each line); `scripts/rail/wiki_dump_rail_sentences.py` | claude/rail-arrival |
 | `output/rail_arrival/*.csv` | <100K | n/a | Pilot town list, hand-read Wikipedia years (validation 64 towns, pilot 46 towns) with quotes and URLs, validation summary; see README there | claude/rail-arrival |
+
+## State railroad-rate and grain-elevator laws, 1865-1925 (branch `claude/rail-laws`, 2026-12-08)
+Hand-coded from session laws, official compilations, U.S. Reports scans (tile.loc.gov), the Cullom Committee report (1886) and Buck (1913); public-domain sources. Rebuild: `python3 scripts/rail_laws/build.py` from `scripts/rail_laws/rows/*.py`. Codebook and gaps: `data/rail_laws/README.md`.
+
+| File | Size | SHA-256 (prefix) | Source / how produced | Branch |
+|---|---|---|---|---|
+| `data/rail_laws/laws.csv` | 88K | `48a70b2fc2820ca9` | 101 state acts/schedules/decisions (IA KS NE OH MI MN ND IL WI MO), with citation, quote, source URL, verification and confidence | claude/rail-laws |
+| `data/rail_laws/federal.csv` | 12K | `16e8392026647f7f` | 25 federal acts and Supreme Court decisions 1877-1922 | claude/rail-laws |
+| `data/rail_laws/panel.csv` | 64K | `b3846004db0df9f2` | State x year 1865-1925 indicators as of July 1 | claude/rail-laws |
+| `data/rail_laws/panel_frac.csv` | 56K | `99a60057efb5839a` | Same indicators as share of year in force | claude/rail-laws |
+| `data/rail_laws/sources/*.txt` | 512K | n/a (80 files) | Source excerpts (OCR/text layer) with URL and citation headers, retrieved 2026-12-08 | claude/rail-laws |
