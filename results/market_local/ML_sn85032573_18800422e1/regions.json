@@ -1,0 +1,92 @@
+{
+ "issue": "ML_sn85032573_18800422e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10845,
+   "ocr_real_words": 0.791,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9624,
+   "ocr_real_words": 0.67,
+   "ocr_clean": 0.902,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.617,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9971,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4154,
+   "ocr_real_words": 0.754,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.696,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032573_18800422_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.346,
+    0.499,
+    0.465,
+    0.717
+   ],
+   "ocr_hint": "Wheat 1 03$1..\nCorn 3J35c.\nHogs Shipping, $1.85; packing, 5.00.\nWheat ei.2331.24.\nCorn-3G3be.\nHogs $150(3$4 5.\nThe following arc the ruling market prices\niu the",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.006,
+  "audit": false
+ }
+}
