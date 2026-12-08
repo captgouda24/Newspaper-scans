@@ -1,0 +1,156 @@
+{
+ "issue": "ML_sn84038095_18990117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4821,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3666,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3501,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.136,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3849,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2817,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3411,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3381,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.906,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3444,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84038095_18990117_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.8,
+    0.553,
+    0.964,
+    0.751
+   ],
+   "ocr_hint": "HOGS\u2014Market opened active, with prices\nstrong to 5c higher, but closed weak. Stalest\nranged at $3.10(g)3.50 for Pigs $3.45@3.70 for\nlight $3.50@3.60 for rough p",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.826,
+     0.388,
+     0.958,
+     0.487
+    ],
+    "ocr_hint": "THE MARKETS.\nGrnin, 1'rovlsloiiM, Etc.\nChicago, Jan. lt.",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
