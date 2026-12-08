@@ -81,3 +81,8 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
   the downloader runs; `work/bulk/images_log.txt` on the machine that runs it lists every shard.
 - **Location:** HF dataset `captgouda24/newspaper-ads-data` (public), `market_local/page_images/<shard>.tar` and
   `<shard>.manifest.jsonl`.
+
+## market_local claim order: scope before thickness (2026-12-08)
+- **What:** row order (and a new column `layer`) of `queue-state:tasks/sources/index_markets_local.tsv.gz`, plus a `focus` block in `markets_local.json`. Kansas, Nebraska, Iowa, Ohio and Michigan issues first, in layers: 0 screen samples, 1 one issue per paper-year (October, else April, July, January), 2 quarterly, 3 monthly, 9 not read; month fall-backs right after their month's issue; date order within a layer. All other states keep their previous order after them. Which issues are read is unchanged (paper-decade screen + monthly sample); only when.
+- **Built by:** `scripts/markets/scope_order.py --states "Kansas,Nebraska,Iowa,Ohio,Michigan"` (branch `claude/commodity-lookup`), on queue-state commit 9f02d6f6. Layer sizes: 2,246 / 8,220 / 22,373 / 59,296 / 87,115 issues (layers 1-3 include fall-backs). At push time the yearly layer had 1,421 issues in open or pending decades, 213 read.
+- **Location:** branch `queue-state`, commit 8f87cff2. Re-run the script after rebuilding the index or the monthly sample.
