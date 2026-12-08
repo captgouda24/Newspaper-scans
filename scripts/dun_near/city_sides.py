@@ -26,6 +26,7 @@ def main():
     ap.add_argument("--pop-index", nargs="*", default=[], help="more heading indexes (any years): a target town whose "
                     "heading gives a population of at least --min-pop in any of them is a city")
     ap.add_argument("--min-pop", type=int, default=2500)
+    ap.add_argument("--pad", type=int, default=1, help="extra page sides read before and after each city span")
     a = ap.parse_args()
     names = {nm(r["town"]) for f in a.names for r in csv.DictReader(open(f)) if r["state"] == a.state}
     eds = {}
@@ -64,6 +65,11 @@ def main():
             span = [s for s in order if a0 <= s <= a1]
             if len(span) > 6:          # implausible: an out-of-order heading; keep the 6 sides after the one before
                 span = span[:6]
+            # pad one side each way: big listings start before the neighbour's heading side or run on past the next one
+            # (KS 1909/1910: Coffeyville, Salina and Wichita were cut short without this)
+            if span and a.pad:
+                k = order.index(span[0]); m = order.index(span[-1])
+                span = order[max(0, k - a.pad):k] + span + order[m + 1:m + 1 + a.pad]
             for img, side in span:
                 rows.append(dict(vol=vol, city=c, image=img, side=side, before=before[0], after=after[0]))
     with open(a.out, "w", newline="") as fh:
