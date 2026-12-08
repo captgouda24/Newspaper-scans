@@ -1,0 +1,97 @@
+{
+ "issue": "ML_sn95073194_18800915e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2918,
+   "ocr_real_words": 0.335,
+   "ocr_clean": 0.876,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.3,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_18900104-18930218:ocr:0446"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3786,
+   "ocr_real_words": 0.824,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_magellan:FUL_19131114-19150122:ocr:0369"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4525,
+   "ocr_real_words": 0.763,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.746,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:RCP_19150101-19181122:ocr:0015b"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5081,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.893,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19150101-19161229:ocr:0022b"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18800915_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.838,
+    0.292,
+    0.968,
+    0.51
+   ],
+   "ocr_hint": "Our nuotatioiis of the market are ob obtained -\nand reliable at the time.\nWheat Xo. 1. test :9 lbs . ta\n\" \" 3. \" at ..\nCorn Shelled,\nOats, 25\nRve ; BO\nFlour, U ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00498,
+  "audit": false
+ }
+}
