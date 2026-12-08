@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn93061632_18790812e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3649,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nmu:batch_nmu_elk_ver01:data:sn93061632:0029602482A:1879081201:0031"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1837,
+   "ocr_real_words": 0.647,
+   "ocr_clean": 0.878,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.58,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nmu:batch_nmu_elk_ver01:data:sn93061632:0029602482A:1879081201:0033"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2548,
+   "ocr_real_words": 0.546,
+   "ocr_clean": 0.826,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.461,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nmu:batch_nmu_elk_ver01:data:sn93061632:0029602482A:1879081201:0034"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2074,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nmu:batch_nmu_elk_ver01:data:sn93061632:0029602482A:1879081201:0035"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn93061632_18790812_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.66,
+    0.38,
+    0.868,
+    0.468
+   ],
+   "ocr_hint": "Market Produce taken hi Exchange.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn93061632_18790812_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.665,
+    0.083,
+    0.899,
+    0.179
+   ],
+   "ocr_hint": "Produce &e.9 &c",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

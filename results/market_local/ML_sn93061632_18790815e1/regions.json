@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn93061632_18790815e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3570,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nmu:batch_nmu_elk_ver01:data:sn93061632:0029602482A:1879081501:0040"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1710,
+   "ocr_real_words": 0.855,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.842,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nmu:batch_nmu_elk_ver01:data:sn93061632:0029602482A:1879081501:0041"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn93061632_18790815_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.638,
+    0.386,
+    0.849,
+    0.475
+   ],
+   "ocr_hint": "Market Produce taken in Exchange.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
