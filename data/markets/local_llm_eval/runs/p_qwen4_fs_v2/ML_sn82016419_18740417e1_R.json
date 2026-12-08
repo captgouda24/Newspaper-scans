@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nN\tNo market report in this image; only local news items (e.g., a mention that Epstein & Co. paid out eleven hundred dollars for hides, with no prices listed).",
+ "usage": {
+  "prompt_tokens": 6928,
+  "completion_tokens": 108,
+  "total_tokens": 7036,
+  "cost": 0.00045456,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00045456,
+   "upstream_inference_prompt_cost": 0.00041568,
+   "upstream_inference_completions_cost": 3.888e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 65,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 4.47,
+ "cost": 0.00045456,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82016419_18740417e1_R",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

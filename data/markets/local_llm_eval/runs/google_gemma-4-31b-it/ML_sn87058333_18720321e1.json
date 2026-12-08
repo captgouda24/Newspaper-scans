@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.688 0.05 1.0 0.35\tD\tTOLEDO MARKET REPORT.\tToledo\tMarch 20, 1872\t\nR\t3\t0.688 0.36 1.0 0.55\tD\tCHICAGO MARKETS.\tChicago\tMarch 18, 1872\t\nR\t3\t0.688 0.56 1.0 0.85\tD\tST. LOUIS MARKETS.\tSt. Louis\tMarch 18, 1872",
+ "usage": {
+  "prompt_tokens": 1151,
+  "completion_tokens": 145,
+  "total_tokens": 1296,
+  "cost": 0.000154775,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000154775,
+   "upstream_inference_prompt_cost": 0.000105475,
+   "upstream_inference_completions_cost": 4.93e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 2.37,
+ "cost": 0.000154775,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn87058333_18720321e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

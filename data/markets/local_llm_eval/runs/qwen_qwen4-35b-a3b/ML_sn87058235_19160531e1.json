@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 8\nN\tPage 8 has a Decorah dealer ad (The Adams Seed Co.) headed \"WOOL Highest Prices Paid\" but prints no actual prices; page 2 \"Lot of Eggs\" article gives business totals ($18,000, $336, $55,000), not market prices. No market report with prices in this issue.",
+ "usage": {
+  "prompt_tokens": 2844,
+  "completion_tokens": 524,
+  "total_tokens": 3368,
+  "cost": 0.00035928,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00035928,
+   "upstream_inference_prompt_cost": 0.00017064,
+   "upstream_inference_completions_cost": 0.00018864
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 440,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 5.89,
+ "cost": 0.00035928,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87058235_19160531e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

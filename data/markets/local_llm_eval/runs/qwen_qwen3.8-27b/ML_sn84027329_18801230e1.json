@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "\n\nP\t2\nR\t2\t0.67 0.17 0.77 0.27\tL\tOskaloosa Markets.\tOskaloosa\tWednesday, Dec. 29, 1880.\tCorrected weekly by James McCulloch, proprietor Rock Island Elevator, Oskaloosa, Iowa.\tLive stock sub-section corrected weekly by Johnson & Hawkins; per-unit ditto marks expanded to the preceding explicit unit\n\tGrain.\tWheat\tmilling\t75\tper bu\tu\t1\n\tGrain.\tWheat\tShippers\t70@80\tper bu\tu\t1\n\tGrain.\tOats\tWhite\t25\tper bu\tu\t1\n\tGrain.\tCorn\t\t25\tper bu\tu\t1\n\tGrain.\tRye\t\t50\tper bu\tu\t1\n\tGrain.\tBarley\t\t75\tper bu\tu\t1\n\tGrain.\tTimothy seed\t\t1 65\tper bu\tu\t1\n\tGrain.\tClover seed\t\t8 50\tper bu\tu\t1\n\tProduce Vegetables and Fruit.\tEggs\t\t18@20\tper doz\tu\t1\n\tProduce Vegetables and Fruit.\tButter\t\t18@20\tper doz\tu\t1\n\tProduce Vegetables and Fruit.\tCheese\t\t12@16\tper doz\tu\t1\n\tProduce Vegetables and Fruit.\tPotatoes\t\t30@40\tper bu\tu\t1\n\tProduce Vegetables and Fruit.\tOnions\t\t1 00@1 20\tper bu\tu\t1\n\tProduce Vegetables and Fruit.\tApples\t\t30@50\tper bu\tu\t1\n\tFlour, Feed, Etc.\tFlour\tBest Kansas brands\t$5 00@8 50\tper bu\tu\t1\n\tFlour, Feed, Etc.\tFlour\tMakehaago, new wheat\t2 00@2 80\tper bu\tu\t1\n\tFlour, Feed, Etc.\tGraham flour\t\t2 00\tper bu\tu\t1\n\tFlour, Feed, Etc.\tCorn meal\t\t70@80\tbu\tu\t1\n\tFlour, Feed, Etc.\tChopped feed\t\t75@85\tbu\tu\t1\n\tLIVE STOCK.\tCattle\tSteers\t3 20@4 00\t\tu\t1\n\tLIVE STOCK.\tCattle\tCows\t2 00@2 75\t\tu\t1\n\tLIVE STOCK.\tHogs\t\t3 50@4 00\t\tu\t1\nR\t2\t0.67 0.28 0.77 0.32\tD\tChicago Markets.\tChicago\tWednesday, December 20th 1880.\t\nN\tMost of the page is non-market (public-debt article, \"THE SUN FOR 1881\" editorial). The \"Best Kansas brands\" flour price is printed with a $ sign and read as $5 00@8 50 (decimal shown as a space, as elsewhere in the table). The Chicago Markets report is a distant city market and is noted only.",
  "usage": {
   "prompt_tokens": 1798,
-  "completion_tokens": 16000,
-  "total_tokens": 17798,
-  "cost": 0.03146788,
+  "completion_tokens": 14628,
+  "total_tokens": 16426,
+  "cost": 0.0223016,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,22 +14,24 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.03146788,
-   "upstream_inference_prompt_cost": 0.00010788,
-   "upstream_inference_completions_cost": 0.03136
+   "upstream_inference_cost": 0.0223016,
+   "upstream_inference_prompt_cost": 0.0003596,
+   "upstream_inference_completions_cost": 0.021942
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16003,
+   "reasoning_tokens": 13879,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Wafer",
- "finish": "length",
- "seconds": 41.79,
- "cost": 0.03146788,
- "error": "empty reply",
+ "provider": "Reka",
+ "finish": "stop",
+ "seconds": 59.85,
+ "cost": 0.0223016,
+ "error": null,
  "model": "qwen/qwen3.8-27b",
  "id": "ML_sn84027329_18801230e1",
- "extra": {}
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
 }

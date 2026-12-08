@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.11 0.29 0.89 0.94\tL\tCELINA MARKETS\tCelina\tyesterday evening\t\t\n\t\tGRAIN\tWheat\tper bush\t92c\tu\t1\n\t\tGRAIN\tCorn\tper 100 lbs\t98c\tu\t1\n\t\tGRAIN\tOats\tper bush\t1.00\tu\t1\n\t\tGRAIN\tBarley\tper bush\t1.00\tu\t1\n\t\tGRAIN\tRye\tper bush\t89c\tu\t1\n\t\tSEED\tClover\tper bush\t$11 25\tu\t1\n\t\tSEED\tAlsike\tper bush\t9 75\tu\t1\n\t\tSEED\tTimothy\tper bush\t6 25\tu\t1\n\t\tHAY\tNo. 1 timothy\tper ton\t$16 50\tu\t1\n\t\tHAY\tNo. 1 mixed\tper ton\t15 50\tu\t1\n\t\tHAY\tNo. 1 clover\tper ton\t15 00\tu\t1\n\t\tLIVE STOCK\tCattle\tper 100 lbs\t$4 00@5 00\tu\t1\n\t\tLIVE STOCK\tVeal calves\tper 100 lbs\t5 50@7 00\tu\t1\n\t\tLIVE STOCK\tHogs\tper 100 lbs\t5 00@6 00\tu\t1\n\t\tPOULTRY\tFowls\tper lb\t7c\tu\t1\n\t\tPOULTRY\tSpring Chicks\tper lb\t7c\tu\t1\n\t\tPOULTRY\tCocks\tper lb\t3c\tu\t1\n\t\tPOULTRY\tTurkey hens\tper lb\t8c\tu\t1\n\t\tPOULTRY\tToms\tper lb\t5c\tu\t1\n\t\tPOULTRY\tDucks\tper lb\t8c\tu\t1\n\t\tPOULTRY\tGeese\tper lb\t8c\tu\t1\n\t\tPOULTRY\tNo. 1 hides\tper lb\t8c\tu\t1\n\t\tPRODUCE\tButter\tper lb\t22c\tu\t1\n\t\tPRODUCE\tEggs\tper doz\t24c\tu\t1\n\t\tPRODUCE\tLard\tper lb\t9c\tu\t1\n\t\tPRODUCE\tTallow\tper lb\t4c\tu\t1\n\t\tPRODUCE\tPotatoes, new\tper bushel\t.00c\tu\t1",
+ "usage": {
+  "prompt_tokens": 1165,
+  "completion_tokens": 590,
+  "total_tokens": 1755,
+  "cost": 0.000314225,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000314225,
+   "upstream_inference_prompt_cost": 0.000113625,
+   "upstream_inference_completions_cost": 0.0002006
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 3.11,
+ "cost": 0.000314225,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn88077067_19111027e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

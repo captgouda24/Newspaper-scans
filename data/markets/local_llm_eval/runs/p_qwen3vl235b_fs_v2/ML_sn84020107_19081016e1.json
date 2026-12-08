@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.40 0.52 0.55 0.68\tL\tLocal Markets.\t\tOct. 15\t\tUnder \"LATEST GRAIN AND LIVE STOCK MARKET\"; prices listed without per-unit or side; assumed buying as local dealer list\n\t\tWheat\t\t.87\t\tb\t1\n\t\tCorn\tMixed\t.65\t\tb\t1\n\t\tCorn\tYellow\t.66\t\tb\t1\n\t\tCorn\tWhite\t.66\t\tb\t1\n\t\tOats\tMixed\t.42\t\tb\t1\n\t\tOats\tWhite\t.44\t\tb\t1\nR\t3\t0.40 0.68 0.55 0.91\tL\tLATEST GRAIN AND LIVE STOCK MARKET\tChicago\tOct. 15\t\tHeaded \"Chicago, Oct. 15\" but contains local market price summary; transcribed as local per rule (if unsure, record as local)\n\t\tWheat\t\t1-4c lower\t\tb\t1\n\t\tCorn\t\t1-8@1-4c lower\t\tb\t1\n\t\tOats\t\t1-4c lower\t\tb\t1\nR\t3\t0.52 0.15 0.69 0.40\tD\tChicago Futures.\tChicago\t\t\t\nR\t3\t0.40 0.23 0.69 0.98\tD\tKansas City Cash Market.\tKansas City\t\t\t\nR\t3\t0.40 0.52 0.55 0.91\tD\tKansas City Live Stock Market.\tKansas City\t\t\t\nN\t\"Local Markets\" section lists prices without units or side; assumed buying. \"LATEST GRAIN AND LIVE STOCK MARKET\" section is headed \"Chicago, Oct. 15\" but describes local market conditions and prices; transcribed as local per rule. Chicago Futures and Kansas City markets are distant. Image 4 overlaps multiple sections; only distinct reports are transcribed.",
+ "usage": {
+  "prompt_tokens": 9470,
+  "completion_tokens": 453,
+  "total_tokens": 9923,
+  "cost": 0.00220172,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00220172,
+   "upstream_inference_prompt_cost": 0.00134102,
+   "upstream_inference_completions_cost": 0.0008607
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 11.23,
+ "cost": 0.00220172,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84020107_19081016e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

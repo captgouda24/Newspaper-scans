@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3 3\nR\t3\t0.54 0.33 0.68 0.44\tD\tChicago Futures.\tChicago\t\t\nR\t3\t0.54 0.44 0.68 0.54\tD\tKansas City Cash Market.\tKansas City\t\t\nR\t3\t0.54 0.54 0.68 0.60\tL\tLocal Markets.\t\t\t\tHeading \"Local Markets\"; place not printed; treated as local per rules.\n\t\tWheat\t\t87\t\tu\t1\n\t\tCorn\tMixed\t65\t\tu\t1\n\t\tCorn\tYellow\t66\t\tu\t1\n\t\tCorn\tWhite\t66\t\tu\t1\n\t\tOats\tMixed\t42\t\tu\t1\n\t\tOats\tWhite\t44\t\tu\t1\nR\t3\t0.40 0.55 0.55 0.90\tD\tLATEST GRAIN AND LIVE STOCK MARKET\tChicago\tOct. 15\t\t\nR\t3\t0.40 0.90 0.55 0.96\tD\tKansas City Live Stock Market.\tKansas City\tOct. 15\t\t\nN\tOnly the \"Local Markets\" table is local; Chicago Futures, Kansas City Cash Market, the Chicago grain/stock article and the Kansas City Live Stock Market article are big-city reports (not transcribed).",
+ "usage": {
+  "prompt_tokens": 9539,
+  "completion_tokens": 6924,
+  "total_tokens": 16463,
+  "cost": 0.00306498,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00306498,
+   "upstream_inference_prompt_cost": 0.00057234,
+   "upstream_inference_completions_cost": 0.00249264
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6600,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 50.55,
+ "cost": 0.00306498,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84020107_19081016e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

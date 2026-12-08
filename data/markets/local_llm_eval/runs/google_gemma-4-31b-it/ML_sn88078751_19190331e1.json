@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t5 8\nR\t5\t0.297 0.111 0.464 0.486\tD\tCHICAGO LIVE STOCK\tChicago\t\t\t\nR\t5\t0.297 0.111 0.464 0.486\tL\tCLEVELAND LIVE STOCK\tCleveland\t\t\t\n\t\tCattle\tChoice fat steers\t14.75@15.25\tper\tu\t1\n\t\tCattle\tchoice heifers\t11@17.50\tper\tu\t1\n\t\tCattle\tchoice butcher bulls\t11.75@12.50\tper\tu\t1\n\t\tCattle\tchoice cows\t9@10\tper\tu\t1\n\t\tCalves\t\t\t\t\tu\t1\n\t\tSheep and lambs\t\t\t\t\tu\t1\n\t\tHogs\t\t\t\t\tu\t1\nR\t5\t0.297 0.111 0.464 0.486\tL\tPITTSBURGH LIVE STOCK\tPittsburgh\t\t\t\n\t\tCattle\tcows and heifers\t7.75@17.50\tper\tu\t1\n\t\tHogs\theavies\t20@20.90\tper\tu\t1\n\t\tHogs\theavy yorkers\t20@20.90\tper\tu\t1\n\t\tHogs\tLights\t18.75@19\tper\tu\t1\n\t\tSheep and lambs\ttop sheep\t15\tper\tu\t1\n\t\tSheep and lambs\ttop lambs\t19.50\tper\tu\t1\n\t\tCalves\t\t\t\t\tu\t1\nR\t5\t0.297 0.111 0.464 0.486\tL\tLOCAL PRODUCE\t\t\t\tprices paid by H. V. Smoot\n\t\tFresh Eggs\t\t\t.36c\tper\tb\t1\n\t\tCountry Butter\tNo. 1\t.36c\tper\tb\t1\n\t\tCountry Butter\tNo. 2\t.27c\tper\tb\t1\n\t\tHens\tHeavy\t.28c\tper\tb\t1\n\t\tHens\tLight\t.26c\tper\tb\t1\n\t\tSpring Chickens\tHeavy\t.26c\tper\tb\t1\n\t\tSpring Chickens\tSmall\t.26c\tper\tb\t1\n\t\tRoosters\tOld\t.18c\tper\tb\t1\n\t\tDucks\t\t\t.26c\tper\tb\t1\n\t\tGeese\t\t\t.20c\tper\tb\t1\n\t\tTurkeys\t\t\t.28c\tper\tb\t1\nN\tPage 8 contains retail ads for a store, not market reports.",
+ "usage": {
+  "prompt_tokens": 1804,
+  "completion_tokens": 644,
+  "total_tokens": 2448,
+  "cost": 0.00041246,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00041246,
+   "upstream_inference_prompt_cost": 0.0001935,
+   "upstream_inference_completions_cost": 0.00021896
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 4.51,
+ "cost": 0.00041246,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn88078751_19190331e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

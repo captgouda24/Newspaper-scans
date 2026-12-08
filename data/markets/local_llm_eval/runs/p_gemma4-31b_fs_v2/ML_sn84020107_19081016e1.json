@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.63 0.63 0.69 0.72\tL\tLocal Markets.\t\t\n\t\tWheat\t\t.87\t\tu\t1\n\t\tMixed corn\t\t.65\t\tu\t1\n\t\tYellow corn\t\t.66\t\tu\t1\n\t\tMixed oats\t\t.42\t\tu\t1\n\t\tWhite oats\t\t.44\t\tu\t1\nR\t3\t0.40 0.33 0.69 0.68\tD\tChicago Futures.\tChicago\t\t\t\nR\t3\t0.40 0.33 0.69 0.68\tD\tKansas City Cash Market.\tKansas City\t\t\t\nR\t3\t0.40 0.23 0.69 0.98\tD\tKansas City Live Stock Market.\tKansas City\t\t\t",
+ "usage": {
+  "prompt_tokens": 6073,
+  "completion_tokens": 200,
+  "total_tokens": 6273,
+  "cost": 0.000596725,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000596725,
+   "upstream_inference_prompt_cost": 0.000528725,
+   "upstream_inference_completions_cost": 6.8e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 2.87,
+ "cost": 0.000596725,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn84020107_19081016e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

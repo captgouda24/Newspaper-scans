@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.16 0.34 0.84 0.78\tL\tMillersburg Market.\tMillersburg\tNov. 21, 1872\t\t\n\t\tFLOUR\tbbl, Retail\t8 60 9 00\t\tu\t1\n\t\tWHEAT\tWhite, bush\t1.50a1.60\t\tu\t1\n\t\tWHEAT\tRed, bush\t1.40a1.50\t\tu\t1\n\t\tCORN\tper bush (new)\t35a40\t\tu\t1\n\t\tRYE\t\t50\t\tu\t1\n\t\tBARLEY\t\t60\t\tu\t1\n\t\tOATS\tnew, bush\t28\t\tu\t1\n\t\tCLOVER SEED\tbush\t5 00\t\tu\t1\n\t\tTIMOTHY SEED\t\t3.00a3.25\t\tu\t1\n\t\tFLAX SEED\t\t1 50\t\tu\t1\n\t\tWHITE BEANS\t\t50\t\tu\t1\n\t\tPOTATOES\t\t10 00\t\tu\t1\n\t\tHAY\tton\t10 00\t\tu\t1\n\t\tEGGS\tdoz\t20\t\tu\t1\n\t\tBUTTER\tin roll, lb\t20\t\tu\t1\n\t\tCHEESE\t\t12\t\tu\t1\n\t\tLARD\t\t6\t\tu\t1\n\t\tHAMS\t\t14\t\tu\t1\n\t\tSHOULDERS\tlb\t8\t\tu\t1\n\t\tTALLOW\t\t7\t\tu\t1\n\t\tDRIED APPLES\tlb\t4\t\tu\t1\n\t\tDRIED PEACHES\tlb\t6\t\tu\t1\n\t\tPARED PEACHES\t\t15\t\tu\t1\n\t\tRAGS\tlb\t3\t\tu\t1\n\t\tFEATHERS\tlb\t8\t\tu\t1\n\t\tSALT\tbbl, retail\t2 50\t\tu\t1\n\t\tWOOL\tlb\t55@6\t\tu\t1\n\t\tWOOD\tper cord\t3 50@4 00\t\tu\t1\n\t\tDRESSED HOGS\t\t\t\tu\t1\nR\t3\t0.16 0.68 0.84 0.98\tD\tCleveland Money Market.\tCleveland\t\t\t\nR\t3\t0.16 0.68 0.84 0.98\tD\tCleveland Market.\tCleveland\t\t\t\nR\t3\t0.16 0.75 0.84 0.98\tD\tPittsburg Market.\tPittsburg\t\t\t\nR\t3\t0.16 0.82 0.84 0.98\tD\tNew York Market.\tNew York\t\t\t\nN\tMillersburg Market: \"DRESSED HOGS\" has no price printed. Cleveland and other city markets are distant.",
+ "usage": {
+  "prompt_tokens": 5770,
+  "completion_tokens": 655,
+  "total_tokens": 6425,
+  "cost": 0.00071355,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00071355,
+   "upstream_inference_prompt_cost": 0.00049085,
+   "upstream_inference_completions_cost": 0.0002227
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 4.78,
+ "cost": 0.00071355,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn84028821_18721128e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.33 0.77 0.46 0.98\tL\tABILENE MARKETS.\tAbilene\tAugust 31, 1893\t\t\n\t\tButter\tgood\t15@20\tper lb\tu\t1\n\t\tEggs\tper doz\t10\tper doz\tu\t1\n\t\tYoung chickens\tper lb\t8\tper lb\tu\t1\n\t\tTurkeys\tper lb\t9\tper lb\tu\t1\n\t\tFlour\tper 100 lbs\t1.80@2.50\tper 100 lbs\tu\t1\n\t\tHogs\tper 100 lbs\t4.25@4.50\tper 100 lbs\tu\t1\n\t\tCows\tper 100 lbs\t1.50@2.30\tper 100 lbs\tu\t1\n\t\tSteers\tper 100 lbs\t2.50@3.25\tper 100 lbs\tu\t1\n\t\tWheat\tNo. 2, soft\t46\tper bu\tu\t1\n\t\tWheat\tNo. 2, hard\t45\tper bu\tu\t1\n\t\tWheat\tNo. 3\t40\tper bu\tu\t1\n\t\tCorn\t\t25\tper bu\tu\t1\n\t\tOats\t\t30\tper bu\tu\t1\nN\tPrice list under \"ABILENE MARKETS.\" heading; all prices listed as per unit with no specified side (buying/selling), so marked 'u'.",
+ "usage": {
+  "prompt_tokens": 1227,
+  "completion_tokens": 369,
+  "total_tokens": 1596,
+  "cost": 0.00050532,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 720,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00050532,
+   "upstream_inference_prompt_cost": 0.0001806,
+   "upstream_inference_completions_cost": 0.00032472
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 22.97,
+ "cost": 0.00050532,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84029386_18930831e1_R",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

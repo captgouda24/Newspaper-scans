@@ -1,8 +1,37 @@
 {
- "ok": false,
- "error": "JSONDecodeError: Expecting value: line 9 column 1 (char 44)",
- "seconds": 14.746154308319092,
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.46 0.65 0.56 0.72\tL\tIndependence Markets.\tIndependence\t\t\tHeading names the paper's town; local produce prices.\n\t\tWheat\t\t.75@$1.00\t\tu\t1\n\t\tWheat\tSeed\t$1.10@1.15\t\tu\t1\n\t\tWheat\tMichigan White\t1.20\t\tu\t1\n\t\tCorn\t\t18@.20\t\tu\t1\n\t\tOats\t\t18@.20\t\tu\t1\n\t\tBarley\t\t.25@.45\t\tu\t1\n\t\tTimothy Seed\t\t2.50@3.00\t\tu\t1\n\t\tPotatoes\t\t.25@.30\t\tu\t1\n\t\tBeans\t\t.75@1 00\t\tu\t1\n\t\tTallow\t\t.07\t\tu\t1\n\t\tChickens\t\t.08\t\tu\t1\n\t\tButter\t\t.14@.18\t\tu\t1\n\t\tEggs\t\t.10@.11\t\tu\t1\n\t\tHides\tGreen\t.07@.08\t\tu\t1\n\t\tHides\tPelts\t.10@1.50\t\tu\t1\n\t\tHides\tFlint\t12½@.14\t\tu\t1\n\t\tHides\tSalted\t.10@.12\t\tu\t1\n\t\tHides\tDeacon Skins\t.40@.50\t\tu\t1\nR\t3\t0.46 0.72 0.56 0.82\tL\tINDEPENDENCE LUMBER MARKET.\tIndependence\t\tCORRECTED BY S. C. KENYON & CO.\tWood/lumber prices, local.\n\t\tClear Dressed\t1st\t$65 00\t\tu\t1\n\t\tClear Dressed\t2d\t53 00\t\tu\t1\n\t\tCommon\t1st\t42 00\t\tu\t1\n\t\tStock Board\t\t28 00\t\tu\t1\n\t\tCommon Boards\t2d rough\t23 00\t\tu\t1\n\t\tFencing, 16 feet\t\t23 00\t\tu\t1\n\t\tFencing, all other lengths\t\t22 00\t\tu\t1\n\t\tSheeting and Grub\t\t20 00\t\tu\t1\n\t\tTimber and Joist, 12, 14 and 16 feet\t\t22 00\t\tu\t1\n\t\tScantling, 11, 14 and 16 feet\t\t24 00\t\tu\t1\n\t\tFlooring\tNo. 1\t45 00\t\tu\t1\n\t\tFlooring\tNo. 2\t37 00\t\tu\t1\n\t\tSiding\tNo. 1\t28 00\t\tu\t1\n\t\tSiding\tNo. 2\t25 00\t\tu\t1\n\t\tCeiling\tNo. 1\t35 00\t\tu\t1\n\t\tCeiling\tNo. 2\t30 00\t\tu\t1\n\t\tStaves and Shingles\t\t5 25\t\tu\t1\n\t\tA No. 1 Shingles\t\t5 50\t\tu\t1\n\t\tPickets flat\t\t23 00\t\tu\t1\n\t\tPickets square\t\t25 00\t\tu\t1\n\t\tLath\t\t4 00\t\tu\t1\n\t\tBuilding Paper\t\t5½@6¼ cts.\tper lb\tu\t1\n\t\tWooden Eave Spouts\t\t6 cts.\tper foot\tu\t1\n\t\tDressing\t\t$3 00\tper thousand feet\tu\t1\nN\tThe Independence Markets report ends with the unpriced note \"Grubby and damaged hides two-thirds price of good.\"; the lumber list lines \"Doors and Sash at Dubque prices.\" and \"From 2 to 5 per cent. discount for cash.\" carry no price and are not transcribed as rows.",
+ "usage": {
+  "prompt_tokens": 2239,
+  "completion_tokens": 10876,
+  "total_tokens": 13115,
+  "cost": 0.00335236,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00335236,
+   "upstream_inference_prompt_cost": 8.956e-05,
+   "upstream_inference_completions_cost": 0.0032628
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9906,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 28.38,
+ "cost": 0.00335236,
+ "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_sn84027186_18730418e1_R",
- "extra": {}
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
 }

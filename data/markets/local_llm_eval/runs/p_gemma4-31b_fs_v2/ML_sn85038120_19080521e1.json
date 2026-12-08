@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.14 0.24 0.45 0.73\tL\tMARKET REPORT\tLogan\tMay 21, 1908\tPrices Paid by Logan Merchants\t\n\t\tButter\t\t16c\t\tb\t1\n\t\tPotatoes\t\t80c\t\tb\t1\n\t\tChickens\tDressed\t12c\t\tb\t1\n\t\tChickens\tLive\t9c\t\tb\t1\n\t\tEggs\t\t14c\t\tb\t1\n\t\tWheat\t\t95c\t\tb\t1\n\t\tCorn\t\t85c\t\tb\t1\n\t\tOats\t\t65c\t\tb\t1\n\t\tTimothy hay\tNo. 1\t8.00\t\tb\t1\n\t\tMixed hay\t\t7.00\t\tb\t1\n\t\tStraw\t\t5.00\t\tb\t1\n\t\tHogs\t\t4½ to 5c\t\tb\t1\n\t\tDressed hogs\t\t6½c\t\tb\t1\n\t\tSteers\t\t4½ to 5½\t\tb\t1\n\t\tHeifers\t\t4 to 5\t\tb\t1\n\t\tCows\t\t3c to 4c\t\tb\t1\n\t\tBulls\t\t3c to 4\t\tb\t1\n\t\tCalves\t\t4 to 5c\t\tb\t1\n\t\tLambs\t\t6½c\t\tb\t1\nN\tLive Chickens line uses ditto marks.",
+ "usage": {
+  "prompt_tokens": 5122,
+  "completion_tokens": 316,
+  "total_tokens": 5438,
+  "cost": 0.00054289,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00054289,
+   "upstream_inference_prompt_cost": 0.00043545,
+   "upstream_inference_completions_cost": 0.00010744
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 3.67,
+ "cost": 0.00054289,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85038120_19080521e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

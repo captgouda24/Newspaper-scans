@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5 6 7 8\nR\t1\t0.16 0.71 0.25 0.74\tD\tPEORIA GRAIN.\tPeoria\t\t\nR\t1\t0.16 0.75 0.25 0.78\tD\tST. LOUIS GRAIN.\tSt. Louis\t\t\nR\t1\t0.16 0.78 0.25 0.82\tD\tKANSAS CITY GRAIN.\tKansas City\t\t\nR\t1\t0.16 0.82 0.25 0.90\tD\tNEW YORK PRODUCE.\tNew York\t\t\nR\t1\t0.16 0.90 0.25 0.95\tD\tLIVERPOOL GRAIN.\tLiverpool\t\t\nR\t2\t0.16 0.50 0.25 0.62\tD\tCHICAGO PRODUCE.\tChicago\t\t\nR\t4\t0.16 0.35 0.25 0.42\tD\tCHICAGO LIVESTOCK.\tChicago\t\t\nR\t4\t0.30 0.39 0.40 0.43\tD\tKANSAS CITY LIVESTOCK.\tKansas City\t\t\nR\t4\t0.30 0.46 0.40 0.52\tD\tOMAHA LIVESTOCK.\tOmaha\t\t\nR\t4\t0.30 0.53 0.40 0.58\tD\tST. LOUIS LIVESTOCK.\tSt. Louis\t\t\nR\t6\t0.16 0.42 0.24 0.47\tD\tCHICAGO GRAIN.\tChicago\t\t\nN\tNo local (Marshalltown/nearby) market report in this issue; all market columns are distant-city reports (Peoria, St. Louis, Kansas City, New York, Liverpool, Chicago, Omaha) or news articles (Wheat Strong Today, Cattle Trade Good, Potato Profits). Money Market and New York Exchange (financial) and the Range of Prices stock table omitted as not farm-produce markets.",
+ "usage": {
+  "prompt_tokens": 8161,
+  "completion_tokens": 4042,
+  "total_tokens": 12203,
+  "cost": 0.00194478,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00194478,
+   "upstream_inference_prompt_cost": 0.00048966,
+   "upstream_inference_completions_cost": 0.00145512
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3549,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 18.08,
+ "cost": 0.00194478,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85049554_19051016e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

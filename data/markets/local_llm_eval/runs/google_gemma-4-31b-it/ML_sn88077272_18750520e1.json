@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.35 0.41 0.62 0.66\tL\tEATON MARKETS.\tEaton\t\t\n\t\tButter\t\t.25\tper lb\tb\t1\n\t\tPotatoes\t\t1 00 @ 1 25\tper bus\tb\t1\n\t\tEggs\t\t10\tper doz\tb\t1\n\t\tLard\t\t12\t\tb\t1\n\t\tFlour\t\t5 50\tper bbl\tb\t1\n\t\tOatons\t\t1 50\tper bus\tb\t1\n\t\tBacon, Clear Sides\t\t2 00\t\tb\t1\n\t\tShoulders\t\t9 1-2\t\tb\t1\n\t\tWheat\t\t1 15\tper bu\tb\t1\n\t\tCorn\t\t1 35\tper bu\tb\t1\n\t\tBarley\t\t.55\tper bus\tb\t1\n\t\tOats\t\t.90\tper bus\tb\t1\n\t\tRye\t\t2 00\tper bus\tb\t1\n\t\tTimothy-seed\t\t1 50\tper bus\tb\t1\n\t\tFlax-seed\t\t1 50\tper bus\tb\t1\nR\t4\t0.48 0.72 0.64 0.86\tD\tTelegraphic Market Reports.\tNew York\t\t\t\nR\t4\t0.48 0.78 0.64 0.82\tD\tTelegraphic Market Reports.\tSt. Louis\t\t\t\nR\t4\t0.48 0.82 0.64 0.85\tD\tTelegraphic Market Reports.\tMilwaukee\t\t\t\nR\t4\t0.48 0.85 0.64 0.88\tD\tTelegraphic Market Reports.\tCincinnati\t\t\t\nR\t4\t0.48 0.88 0.64 0.91\tD\tTelegraphic Market Reports.\tToledo\t\t\t\nR\t4\t0.48 0.91 0.64 0.94\tD\tTelegraphic Market Reports.\tDetroit\t\t\t\nR\t4\t0.48 0.94 0.64 0.97\tD\tTelegraphic Market Reports.\tCleveland\t\t\t\nN\tPage 4 contains a \"Weekly Review of the Chicago Market\" which is a distant report but lacks a structured table for the summary section; the \"Telegraphic Market Reports\" are listed as distant.",
+ "usage": {
+  "prompt_tokens": 3758,
+  "completion_tokens": 596,
+  "total_tokens": 4354,
+  "cost": 0.00064039,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00064039,
+   "upstream_inference_prompt_cost": 0.00043775,
+   "upstream_inference_completions_cost": 0.00020264
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 5.02,
+ "cost": 0.00064039,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn88077272_18750520e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

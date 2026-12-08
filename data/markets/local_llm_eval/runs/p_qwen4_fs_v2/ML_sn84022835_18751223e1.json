@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.25 0.67 0.39 0.83\tL\tLincoln Market.\tLincoln\tNov 12th 1875.\tFrom the State Journal\tLincoln is the state capital and a nearby Nebraska town; street quotations reprinted from the State Journal.\n\t\tWheat\t\t75 cents\t\tu\t1\n\t\tCorn\t\t15@20\t\tu\t1\n\t\tOats\t\t20@23\t\tu\t1\n\t\tBarley\tNo. 2\t45@50\t\tu\t1\n\t\tRye\t\tno offerings, prices nominal\t\tu\t1\n\t\tPotatoes\t\t10@15\t\tu\t1\n\t\tBeef cattle\t\t2@3\tper cwt.\tu\t1\n\t\tHogs\t\t5@6\tper cwt.\tu\t1\n\t\tSheep\t\t2 50@4 00\tper head\tu\t1\n\t\tTurnips\t\t10@20\tper bu.\tu\t1\n\t\tChickens\tspring\t1 75@2 25\tper doz.\tu\t1\n\t\tButter\t\t15@20\t\tu\t1\n\t\tEggs\t\t10@12½\t\tu\t1\n\t\tHides\tgreen salt\t5@6\t\tu\t1\n\t\tHides\tgreen\t4½@5\t\tu\t1\n\t\tHides\tgreen calf\t8@10\t\tu\t1\n\t\tHides\tdry\t11@12\t\tu\t1\n\t\tHay\t\t3 50@4 00\tper ton\tu\t1\nR\t4\t0.44 0.13 0.56 0.20\tD\tNEW YORK.\tNew York\t\t\nR\t4\t0.44 0.20 0.56 0.28\tD\tCHICAGO.\tChicago\t\t\nR\t4\t0.43 0.27 0.60 0.33\tD\tST. LOUIS.\tSt. Louis\t\t\nR\t4\t0.43 0.32 0.60 0.38\tD\tCINCINNATI.\tCincinnati\t\t\nR\t4\t0.43 0.38 0.60 0.44\tD\tMILWAUKEE.\tMilwaukee\t\t\nR\t4\t0.43 0.44 0.60 0.50\tD\tDES MOINES.\tDes Moines\t\t\nN\t\"Red Cloud Retail Market\" (corrected weekly by B. Baum) is a store retail price list (coffee, sugar, rice, tea, dry goods, boots, shoes) and is skipped as a store advertisement. The page-4 \"THE MARKETS.\" section lists distant city markets (New York, Chicago, St. Louis, Cincinnati, Milwaukee, Des Moines), noted only. Lincoln quotations are a reprint from the State Journal.",
+ "usage": {
+  "prompt_tokens": 10431,
+  "completion_tokens": 6920,
+  "total_tokens": 17351,
+  "cost": 0.00311706,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00311706,
+   "upstream_inference_prompt_cost": 0.00062586,
+   "upstream_inference_completions_cost": 0.0024912
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6240,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 56.37,
+ "cost": 0.00311706,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84022835_18751223e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

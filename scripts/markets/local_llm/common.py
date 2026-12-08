@@ -27,7 +27,19 @@ def b64(path):
     return base64.b64encode(open(path, "rb").read()).decode()
 
 
+FEWSHOT = ["ML_sn88078580_18750820e1", "ML_sn85038120_19080521e1"]   # dev issues; their Opus readings (checked by
+# hand against the image for the first) are the worked answers. Excluded from scoring of few-shot variants.
+
+
 def transcribe_messages(tid, variant="v1", only=None):
+    if variant.startswith("fs_"):          # few-shot: worked examples as earlier turns, then the issue
+        base = variant[3:]
+        msgs = []
+        for ex in FEWSHOT:
+            ans = json.load(open(RUNS / "claude_cli_opus" / f"{ex}.json"))["text"]
+            msgs += transcribe_messages(ex, base)
+            msgs.append({"role": "assistant", "content": clean(ans)})
+        return msgs + transcribe_messages(tid, base, only)
     """OpenAI-style messages for one issue: rules (prompts.VARIANTS[variant]), then each zoom labelled as the
     production reader prompt does. only: indices (0-based) of the zooms to include (one-zoom-per-request mode)."""
     from prompts import VARIANTS

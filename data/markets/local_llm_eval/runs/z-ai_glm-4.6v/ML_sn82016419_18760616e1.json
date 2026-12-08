@@ -1,8 +1,37 @@
 {
- "ok": false,
- "error": "ConnectionResetError: [Errno 104] Connection reset by peer",
- "seconds": 40.67262554168701,
+ "ok": true,
+ "text": "P\t1 3\nR\t3\t0.034 0.498 0.172 0.711\tL\tCorn 20 to 28cts; wheat 50 to 90; oats 15cts. only, to-day; butter 10 to 12½, and eggs the same; new potatoes plenty at 40 cents per peck; green peas 30cts per peck; strawberries nearly gone, not being sold below 25cts. per quart.\tEmporia\tJune 16, 1876\tCorn 20 to 28cts; wheat 50 to 90; oats 15cts. only, to-day; butter 10 to 12½, and eggs the same; new potatoes plenty at 40 cents per peck; green peas 30cts per peck; strawberries nearly gone, not being sold below 25cts. per quart.\tshort item with local produce prices\n\tCorn\t\t20 to 28cts\t\tu\t1\n\tWheat\t\t50 to 90\t\tu\t1\n\tOats\t\t15cts. only, to-day\t\tu\t1\n\tButter\t\t10 to 12½\t\tu\t1\n\tEggs\t\tthe same\t\tu\t1\n\tNew potatoes\t\tplenty at 40 cents\tper peck\tu\t1\n\tGreen peas\t\t30cts\tper peck\tu\t1\n\tStrawberries\t\tnearly gone, not being sold below 25cts.\tper quart\tu\t1",
+ "usage": {
+  "prompt_tokens": 5227,
+  "completion_tokens": 4885,
+  "total_tokens": 10112,
+  "cost": 0.0057841,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 722,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0057841,
+   "upstream_inference_prompt_cost": 0.0013876,
+   "upstream_inference_completions_cost": 0.0043965
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4559,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 119.76,
+ "cost": 0.0057841,
+ "error": null,
  "model": "z-ai/glm-4.6v",
  "id": "ML_sn82016419_18760616e1",
- "extra": {}
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
 }

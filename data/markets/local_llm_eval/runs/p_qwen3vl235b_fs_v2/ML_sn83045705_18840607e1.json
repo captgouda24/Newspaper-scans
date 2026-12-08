@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.58 0.35 0.73 0.71\tL\tWICHITA MARKETS.\tWichita\t\t\tHeading under \"FINANCE AND COMMERCE\"; local live stock and produce prices\n\t\tLive Stock\tShipping steers\t$5 00@$5 50\t\tb\t1\n\t\tLive Stock\tButchers' steers\t3 25@$5 00\t\tb\t1\n\t\tLive Stock\tFat cows and heifers\t3 25@$4 00\t\tb\t1\n\t\tLive Stock\tFat shipping hogs, best\t4 00@$4 40\t\tb\t1\n\t\tLive Stock\tStock and feeding hogs\t4 00@$4 40\t\tb\t1\n\t\tLive Stock\tSheep\t3 00@$3 50\t\tb\t1\n\t\tProduce\tPotatoes, per bu.\t80\tWholesale\tb\t1\n\t\tProduce\tPotatoes, new, per peck\t1 00\tRetail\tb\t1\n\t\tProduce\tButter\t12½\tWholesale\tb\t1\n\t\tProduce\tButter\t18@20\tRetail\tb\t1\n\t\tProduce\tCheese\t17\tWholesale\tb\t1\n\t\tProduce\tCheese\t20\tRetail\tb\t1\n\t\tProduce\tChickens, per lb.\t6\tWholesale\tb\t1\n\t\tProduce\tChickens, per lb.\t8\tRetail\tb\t1\n\t\tProduce\tChickens, per dozen\t3.50\tWholesale\tb\t1\n\t\tProduce\tChickens, per dozen\t16½\tRetail\tb\t1\n\t\tProduce\tS. C. Hams\t13½\tWholesale\tb\t1\n\t\tProduce\tS. C. Hams\t15\tRetail\tb\t1\n\t\tProduce\tS. C. Bk. Bacon\t12\tWholesale\tb\t1\n\t\tProduce\tS. C. Bk. Bacon\t12½\tRetail\tb\t1\n\t\tProduce\tBacon sides\t10½\tWholesale\tb\t1\n\t\tProduce\tBacon sides\t12½\tRetail\tb\t1\n\t\tProduce\tD. S. Sides\t9½\tWholesale\tb\t1\n\t\tProduce\tD. S. Sides\t12\tRetail\tb\t1\n\t\tProduce\tShoulders\t8\tWholesale\tb\t1\n\t\tProduce\tShoulders\t12½\tRetail\tb\t1\n\t\tProduce\tLard\t9½\tWholesale\tb\t1\n\t\tProduce\tLard\t12\tRetail\tb\t1\n\t\tProduce\tCorn meal\t1 00\tWholesale\tb\t1\n\t\tProduce\tCorn meal\t1 20\tRetail\tb\t1\n\t\tProduce\tFlour, high patent\t2 65@2 90\tWholesale\tb\t1\n\t\tProduce\tFlour, patent\t2 45@2 65\tWholesale\tb\t1\n\t\tProduce\tFlour, XXXX\t2 00\tWholesale\tb\t1\n\t\tProduce\tFlour, XXXX\t2 00\tRetail\tb\t1\n\t\tProduce\tChop feed\t80@1 00\tWholesale\tb\t1\n\t\tProduce\tBran\t80\tWholesale\tb\t1\n\t\tProduce\tSherts\t90\tWholesale\tb\t1\n\t\tGrain\tMilling wheat\t90@95\t\tb\t1\n\t\tGrain\tShipping wheat\t50@75\t\tb\t1\n\t\tGrain\tCorn\t31@32\t\tb\t1\n\t\tGrain\tOats\t30@31\t\tb\t1\n\t\tGrain\tCorn, pure white\t35@40\t\tb\t1\nR\t1\t0.59 0.64 0.72 0.75\tD\tKansas City Live Stock.\tKansas City\tJune 6, 1884\t\t\nR\t1\t0.59 0.71 0.72 0.82\tD\tSt. Louis Grain and Produce.\tSt. Louis\tJune 6, 1884\t\t\nR\t1\t0.59 0.78 0.72 0.89\tD\tChicago Grain and Produce.\tChicago\tJune 6, 1884\t\t\nR\t1\t0.59 0.86 0.72 0.97\tD\tChicago Live Stock.\tChicago\tJune 6, 1884\t\t\nN\tAll distant markets (Kansas City, St. Louis, Chicago) are marked as D. Wichita is local. Prices for produce include both wholesale and retail columns; transcribed as separate rows with side=b. No per_text printed for any item. Some prices use fractions (e.g., 12½, 9½) and ranges (e.g., 80@1 00).",
+ "usage": {
+  "prompt_tokens": 9885,
+  "completion_tokens": 1164,
+  "total_tokens": 11049,
+  "cost": 0.00363977,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00363977,
+   "upstream_inference_prompt_cost": 0.00142817,
+   "upstream_inference_completions_cost": 0.0022116
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 19.03,
+ "cost": 0.00363977,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn83045705_18840607e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

@@ -1,8 +1,37 @@
 {
- "ok": false,
- "error": "ConnectionResetError: [Errno 104] Connection reset by peer",
- "seconds": 58.271097898483276,
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.10 0.22 0.90 0.37\tL\tTHE MARKETS.\tWellington\t\t\tCheese quoted buying; shipments for week ending Nov. 29 (cheese 1,408 boxes 56,021 lbs; butter 509 pkgs 29,045 lbs) are quantities, not prices.\n\tCheese\tCheese\tnaked\t10c\t\tb\t1\n\tCheese\tCheese\tbilling, boxed\t11½c\t\tb\t1\nR\t3\t0.10 0.37 0.90 0.59\tL\tGrain, Flour and Feed.\tWellington\t\tCorrected weekly by H. B. Hamlin.\tTwo price columns unlabeled; recorded as separate rows, side u.\n\tGrain, Flour and Feed\tFlour\t\t$1.25 @ 2.50\tper sack (49 lbs.)\tu\t1\n\tGrain, Flour and Feed\tBuckwheat flour\t\t2.50\tper cwt.\tu\t1\n\tGrain, Flour and Feed\tGraham flour\t\t3.50\tper cwt.\tu\t1\n\tGrain, Flour and Feed\tCorn meal\t\t1.50\tper cwt.\tu\t1\n\tGrain, Flour and Feed\tChop\t\t1.50\tper cwt.\tu\t1\n\tGrain, Flour and Feed\tHickory nuts\t\t0.85\t\tu\t1\n\tGrain, Flour and Feed\tHickory nuts\t\t1.00\t\tu\t1\n\tGrain, Flour and Feed\tMiddlings\t\t1.50\tper cwt.\tu\t1\n\tGrain, Flour and Feed\tShorts\t\t1.10\tper cwt.\tu\t1\n\tGrain, Flour and Feed\tBran\t\t1.00\tper cwt.\tu\t1\n\tGrain, Flour and Feed\tOil Meal\t\t1.50\tper cwt.\tu\t1\n\tGrain, Flour and Feed\tClover Seed\t\t4.50\tper bush.\tu\t1\n\tGrain, Flour and Feed\tClover Seed\t\t5.00\tper bush.\tu\t1\n\tGrain, Flour and Feed\tTimothy Seed\t\t2.75\tper bush.\tu\t1\n\tGrain, Flour and Feed\tTimothy Seed\t\t3.00\tper bush.\tu\t1\n\tGrain, Flour and Feed\tCorn, shelled\t\t0.73\tper bush.\tu\t1\n\tGrain, Flour and Feed\tCorn, shelled\t\t0.78\tper bush.\tu\t1\n\tGrain, Flour and Feed\tCorn, in ear\t\t0.73\tper bush.\tu\t1\n\tGrain, Flour and Feed\tCorn, in ear\t\t0.78\tper bush.\tu\t1\n\tGrain, Flour and Feed\tOats\t\t0.40\tper bush.\tu\t1\n\tGrain, Flour and Feed\tOats\t\t0.45\tper bush.\tu\t1\n\tGrain, Flour and Feed\tWheat\t\t1.23\tper bush.\tu\t1\n\tGrain, Flour and Feed\tWheat\t\t1.30\tper bush.\tu\t1\n\tGrain, Flour and Feed\tHay\t\t10.00\tper ton\tu\t1\n\tGrain, Flour and Feed\tHay\t\t12.00\tper ton\tu\t1\nR\t3\t0.10 0.59 0.90 0.72\tL\tGeneral Produce.\tWellington\t\tCorrected by Baldwin, Laundon & Co.\tTwo price columns unlabeled; recorded as separate rows, side u.\n\tGeneral Produce\tButter, dairy\t\t$0.25 @ 0.27\tper lb.\tu\t1\n\tGeneral Produce\tButter, creamery\t\t0.35\tper lb.\tu\t1\n\tGeneral Produce\tButter, creamery\t\t0.37\tper lb.\tu\t1\n\tGeneral Produce\tChickens, dressed\t\t0.08\tper lb.\tu\t1\n\tGeneral Produce\tChickens, dressed\t\t0.10\tper lb.\tu\t1\n\tGeneral Produce\tEggs\t\t0.25\tper doz.\tu\t1\n\tGeneral Produce\tEggs\t\t0.27\tper doz.\tu\t1\n\tGeneral Produce\tBeef\t\t5.00\tper cwt.\tu\t1\n\tGeneral Produce\tBeef\t\t6.00\tper cwt.\tu\t1\n\tGeneral Produce\tHam, smoked\t\t0.10\tper lb.\tu\t1\n\tGeneral Produce\tPotatoes\t\t1.00\tper bush.\tu\t1\n\tGeneral Produce\tPotatoes\t\t1.20\tper bush.\tu\t1\n\tGeneral Produce\tApples, green\t\t1.00\tper bush.\tu\t1\n\tGeneral Produce\tApples, green\t\t1.25\tper bush.\tu\t1\n\tGeneral Produce\tApples, dried\t\t0.04\tper lb.\tu\t1\nN\tPaper dated Wellington, Nov. 17, 1881 (Ohio town, so markets local); market columns unlabeled, side u; cheese \"billing, boxed\" as printed.",
+ "usage": {
+  "prompt_tokens": 1578,
+  "completion_tokens": 11582,
+  "total_tokens": 13160,
+  "cost": 0.00353772,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00353772,
+   "upstream_inference_prompt_cost": 6.312e-05,
+   "upstream_inference_completions_cost": 0.0034746
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10336,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 30.97,
+ "cost": 0.00353772,
+ "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_sn84028271_18811130e1",
- "extra": {}
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
 }

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.25 0.25 0.55 0.45\tL\tPAINESVILLE MARKET.\tPainesville\tOct. 20-26 P. M.\t\t\n\t\tWheat\tXX Spring\t1.10\tper bu\ts\t1\n\t\tWheat\tXX Red Winter\t9.00\tper bu\ts\t1\n\t\tWheat\tdo\t9.00\tper bu\ts\t1\n\t\tWheat\tdo\t9.00\tper bu\ts\t1\n\t\tRye\tDurham\t1.10\tper bu\ts\t1\n\t\tBuckwheat\tper cwt\t1.50\tper cwt\tb\t1\n\t\tCorn\tper bu\t60\tper bu\tb\t1\n\t\tCorn\tper bu\t60\tper bu\ts\t1\n\t\tSalt\tper brl\t18\tper brl\tb\t1\n\t\tSalt\tper brl\t18\tper brl\ts\t1\n\t\tWool\tNo. 1 White\t6.50\tper lb\tb\t1\n\t\tWool\tNo. 1 Brown\t6.00\tper lb\tb\t1\n\t\tWool\tper lb\t45\tper lb\ts\t1\n\t\tWheat\tWhite new\t1.40@1.50\tper bu\tb\t1\n\t\tWheat\tdo\t1.40@1.50\tper bu\ts\t1\n\t\tCorn\tshelled\t75\tper bu\tb\t1\n\t\tCorn\tdo\t75\tper bu\ts\t1\n\t\tOats\tdo\t65\tper bu\tb\t1\n\t\tOats\tdo\t65\tper bu\ts\t1\n\t\tButter\tdo\t23\tper lb\tb\t1\n\t\tButter\tdo\t23\tper lb\ts\t1\n\t\tEggs\tdo\t14\tper doz\tb\t1\n\t\tEggs\tdo\t14\tper doz\ts\t1\n\t\tTallow\tdo\t15\tper lb\tb\t1\n\t\tTallow\tdo\t16\tper lb\ts\t1\n\t\tHides\tdo\t14\tper lb\tb\t1\n\t\tHides\tdo\t16\tper lb\ts\t1\n\t\tShoulders\tdo\t5.00\tper lb\tb\t1\n\t\tHogs\tdressed\t500@507\tper cwt\tb\t1\n\t\tHogs\tdo\t500@507\tper cwt\ts\t1\n\t\tHogs\tdo\t1.25@1.35\tper lb\tb\t1\n\t\tHogs\tdo\t1.25@1.35\tper lb\ts\t1\n\t\tDried Apples\tdo\t25\tper bu\tb\t1\n\t\tDried Apples\tdo\t25\tper bu\ts\t1\n\t\tHay\tdo\t1.00\tper ton\tb\t1\n\t\tHay\tdo\t1.00\tper ton\ts\t1\n\t\tQuinnes\tdo\t1.00@1.50\tper ton\tb\t1\n\t\tQuinnes\tdo\t1.00@1.50\tper ton\ts\t1\nR\t3\t0.25 0.45 0.55 0.65\tD\tCleveland\tCleveland\t\t\t\nR\t3\t0.25 0.66 0.55 0.76\tD\tCincinnati\tCincinnati\t\t\t\nR\t3\t0.25 0.77 0.55 0.86\tD\tToledo\tToledo\t\t\t",
+ "usage": {
+  "prompt_tokens": 5433,
+  "completion_tokens": 837,
+  "total_tokens": 6270,
+  "cost": 0.000758905,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000758905,
+   "upstream_inference_prompt_cost": 0.000474325,
+   "upstream_inference_completions_cost": 0.00028458
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 6.52,
+ "cost": 0.000758905,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn84028193_18711021e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

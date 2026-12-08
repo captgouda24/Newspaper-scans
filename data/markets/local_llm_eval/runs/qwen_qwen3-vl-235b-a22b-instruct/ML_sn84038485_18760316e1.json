@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.088 0.709 0.228 1.0\tD\tTHE MARKETS.\tNew York\t\t\t\nR\t1\t0.088 0.709 0.228 1.0\tD\tTHE MARKETS.\tChicago\t\t\t\nR\t2\t0.192 0.428 0.331 0.674\tD\t\tSt. Louis\t\t\t\nR\t3\t0.094 0.802 0.337 1.0\tL\tToledo Market.\tToledo\t\t\t\n\t\tCattle\t\tLive, per cwt\t3.00@4.00\tb\t1\n\t\tHogs\t\tLive, per cwt\t6.50@7.30\tb\t1\n\t\tWheat\tNo. 1\t\t75@\tb\t1\n\t\tWheat\tNo. 2\t\t70@\tb\t1\n\t\tWheat\tNo. 3\t\t55@\tb\t1\n\t\tBarley\tNo. 2\t\t40@\tb\t1\n\t\tBarley\tNo. 3\t\t30@\tb\t1\n\t\tOats\t\t10@\tb\t1\n\t\tFlax Seed\t\t1.15@\tb\t1\n\t\tNew Corn\t\t20@\tb\t1\n\t\tCorn\tShelled\t25@\tb\t1\n\t\tCorn\tIn the ear\t15@\tb\t1\n\t\tOnions\t\t75@\tb\t1\n\t\tPotatoes\t\t35@\tb\t1\n\t\tButter\tper lb\t15@\tb\t1\n\t\tLard\t\t20@\tb\t1\n\t\tEggs\tper doz\t10@1¼\tb\t1\nN\tToledo Market is transcribed as local because Toledo is named in the heading and the report appears to be a local dealer's buying list; though Toledo is a big city, the context suggests it is the paper's own market or nearby. The St. Louis report is distant because it is explicitly labeled as such in the text. The New York and Chicago reports are distant as they are major cities.",
+ "usage": {
+  "prompt_tokens": 3996,
+  "completion_tokens": 503,
+  "total_tokens": 4499,
+  "cost": 0.00171742,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00171742,
+   "upstream_inference_prompt_cost": 0.00076172,
+   "upstream_inference_completions_cost": 0.0009557
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 7.32,
+ "cost": 0.00171742,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84038485_18760316e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

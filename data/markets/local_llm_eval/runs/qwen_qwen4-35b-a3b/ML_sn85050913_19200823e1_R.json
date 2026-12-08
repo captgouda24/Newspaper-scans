@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1 2 3\t0.44 0.57 0.60 0.95\tL\tDAILY MARKETS\tWebster City\t\tFurnished by the E. W. Wagner company, Fort Dodge. H. M. Sharpe, manager. Phone 5700, Webster City exchange.\tRange-in-prices grain table, live stock receipts top, and LOCAL MARKET buying list; furnished for Webster City by a Fort Dodge house, so treated as local.\n\tCorn\tSept. Open\t1.43\t\tu\t1\n\tCorn\tSept. High\t1.43¼\t\tu\t1\n\tCorn\tSept. Low\t1.40¾\t\tu\t1\n\tCorn\tSept. Close\t1.42\t\tu\t1\n\tCorn\tDec. Open\t.20¾\t\tu\t0\n\tCorn\tDec. High\t1.21¼\t\tu\t1\n\tCorn\tDec. Low\t1.17¾\t\tu\t1\n\tCorn\tDec. Close\t1.18¾\t\tu\t1\n\tCorn\tMay Open\t1.19¼\t\tu\t1\n\tCorn\tMay High\t1.19¼\t\tu\t1\n\tCorn\tMay Low\t1.16½\t\tu\t1\n\tCorn\tMay Close\t1.17¾\t\tu\t1\n\tOats\tSept. Open\t.66¾\t\tu\t1\n\tOats\tSept. High\t.66¾\t\tu\t1\n\tOats\tSept. Low\t.65½\t\tu\t1\n\tOats\tSept. Close\t.65¾\t\tu\t1\n\tOats\tDec. Open\t.66¾\t\tu\t1\n\tOats\tDec. High\t.66¾\t\tu\t1\n\tOats\tDec. Low\t.65¾\t\tu\t1\n\tOats\tDec. Close\t.65¾\t\tu\t1\n\tOats\tMay Open\t.69\t\tu\t1\n\tOats\tMay High\t.69¼\t\tu\t1\n\tOats\tMay Low\t.68\t\tu\t1\n\tOats\tMay Close\t.68\t\tu\t1\n\tWheat\tDec. Open\t2.31½\t\tu\t1\n\tWheat\tDec. High\t2.32¼\t\tu\t1\n\tWheat\tDec. Low\t2.26\t\tu\t1\n\tWheat\tDec. Close\t2.28¼\t\tu\t1\n\tWheat\tMarch Open\t2.32\t\tu\t1\n\tWheat\tMarch High\t2.33¼\t\tu\t1\n\tWheat\tMarch Low\t2.26\t\tu\t1\n\tWheat\tMarch Close\t2.28\t\tu\t1\n\tLIVE STOCK RECEIPTS\tHogs\tTop\t$15.75\t\tu\t1\n\tLOCAL MARKET\tShelled corn\t\t$1.35\t\tu\t1\n\tLOCAL MARKET\tEar corn\t\t1.30\t\tu\t1\n\tLOCAL MARKET\tOats\t\t.60\t\tu\t1\n\tLOCAL MARKET\tWheat\t\t2.25\t\tu\t1\n\tLOCAL MARKET\tBarley\t\t.75\t\tu\t1\n\tLOCAL MARKET\tEggs\t\t.42\t\tu\t1\n\tLOCAL MARKET\tButter\t\t.45\t\tu\t1\nN\tThe DAILY MARKETS column is narrative plus a RANGE IN PRICES grain table (Open/High/Low/Close by month), a LIVE STOCK RECEIPTS line (Hogs 33,000; Cattle 2?,000; Sheep 2?,000; Top $15.75), and a LOCAL MARKET buying list. Dec. corn open printed as \".20¾\" (leading digit unclear). Cattle and sheep counts partly illegible.",
+ "usage": {
+  "prompt_tokens": 3347,
+  "completion_tokens": 7589,
+  "total_tokens": 10936,
+  "cost": 0.00293286,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00293286,
+   "upstream_inference_prompt_cost": 0.00020082,
+   "upstream_inference_completions_cost": 0.00273204
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6723,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 26.97,
+ "cost": 0.00293286,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85050913_19200823e1_R",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

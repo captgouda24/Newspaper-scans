@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.67 0.04 0.83 0.27\tD\tMARKET QUOTATIONS Live Stock\tDetroit\t\t\nR\t6\t0.67 0.24 0.83 0.49\tD\tEAST BUFFALO\tEast Buffalo\t\t\nR\t6\t0.67 0.46 0.83 0.72\tD\tGrain, Etc.\tDetroit\t\t\nR\t6\t0.67 0.68 0.83 0.98\tD\tGeneral Markets\tLouisiana, Florida, California, Illinois\t",
+ "usage": {
+  "prompt_tokens": 2471,
+  "completion_tokens": 148,
+  "total_tokens": 2619,
+  "cost": 0.00029742,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 736,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00029742,
+   "upstream_inference_prompt_cost": 0.0002471,
+   "upstream_inference_completions_cost": 5.032e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 2.15,
+ "cost": 0.00029742,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn98066406_19160525e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.33 0.35 0.68 0.57\tL\tFINDLAY MARKETS.\tFindlay\tFriday, August 23, 1873\t\t\n\t\tWheat\t\tin good demand\tat $1 25\tper bu\tb\t1\n\t\tOats\t\tUnchanged\tat 25c\t\tb\t1\n\t\tCorn\t\tDitto\tat 10 to cents\t\tb\t1\n\t\tFeathers\t\tSteady\tat 50 cents\t\tb\t1\n\t\tPotatoes\t\tDul\tat 40@65\t\tb\t1\n\t\tApples\tGreen\tbring 25c\t\tb\t1\n\t\tApples\t\tnot much doing\tand bring $2 00\t\tb\t1\n\t\tButter\t\tfirm\tat 12@14 cents\t\tb\t1\n\t\tEggs\t\tFirm\tat 14 cents\t\tb\t1\n\t\tLard\t\tbring 7 cents\t\tb\t1\n\t\tHay\t\tUnchanged\t$10 00@12 per ton\tb\t1\n\t\tBeswax\t\tGood demand\tat 25 cents\t\tb\t1\n\t\tTallow\t\tSells\tfor 7 cents\t\tb\t1\n\t\tHides\tDry\t14 cents\t\tb\t1\n\t\tHides\t\tGreen\t7 cents\t\tb\t1\n\t\tBacon\t\tHams 10 cts\tSide and Shoulder, 7e\t\tb\t1\n\t\tSalt\t\tSells\tfor $2 25 per barrel\tb\t1\n\t\tWool\t\tSteady\tat 45@51 cents\t\tb\t1\nR\t3\t0.57 0.69 0.68 0.97\tD\tLIVE STOCK MARKETS.\tBuffalo\tAugust 27\t\t\nR\t3\t0.57 0.69 0.68 0.97\tD\tLIVE STOCK MARKETS.\tChicago\tAugust 27\t\t\nN\tThe \"Corn\" price \"10 to cents\" is transcribed exactly as printed. The \"Bacon\" line contains multiple prices for different cuts. Buffalo and Chicago reports are marked as distant.",
+ "usage": {
+  "prompt_tokens": 5784,
+  "completion_tokens": 488,
+  "total_tokens": 6272,
+  "cost": 0.00065852,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00065852,
+   "upstream_inference_prompt_cost": 0.0004926,
+   "upstream_inference_completions_cost": 0.00016592
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 4.6,
+ "cost": 0.00065852,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85026034_18730829e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

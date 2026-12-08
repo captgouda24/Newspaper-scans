@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 2\nN\tNo market report found; images contain only store advertisements (groceries, agricultural implements, country produce dealer) without printed price lists.",
+ "usage": {
+  "prompt_tokens": 8306,
+  "completion_tokens": 556,
+  "total_tokens": 8862,
+  "cost": 0.00069852,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00069852,
+   "upstream_inference_prompt_cost": 0.00049836,
+   "upstream_inference_completions_cost": 0.00020016
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 520,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 8.13,
+ "cost": 0.00069852,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82016419_18750611e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

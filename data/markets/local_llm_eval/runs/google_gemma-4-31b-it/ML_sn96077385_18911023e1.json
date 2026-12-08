@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.25 0.19 0.75 0.48\tD\tTHE MARKETS.\tChicago\tOct. 20\t\nR\t6\t0.25 0.48 0.75 0.75\tD\tNew York\tNew York\tOct. 20\t\nR\t6\t0.25 0.75 0.75 0.95\tD\tDetroit\tDetroit\tOct. 20",
+ "usage": {
+  "prompt_tokens": 1165,
+  "completion_tokens": 119,
+  "total_tokens": 1284,
+  "cost": 0.000154085,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000154085,
+   "upstream_inference_prompt_cost": 0.000113625,
+   "upstream_inference_completions_cost": 4.046e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 1.68,
+ "cost": 0.000154085,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn96077385_18911023e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

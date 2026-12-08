@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.43 0.15 0.50 0.65\tL\thome markets\t\t\t \t\n\thome markets\tButter\t\t20 cents\tper pound\tu\t1\n\thome markets\teggs\t\t20 cents\tper dozen\tu\t1\n\thome markets\twheat\t\t1.10\tper bu\tu\t1\n\thome markets\tFlour\t\t6.50\tper barrel\tu\t1\n\thome markets\tFlour\t\t1.75\tper sack\tu\t1\n\thome markets\tpotatoes\t\t1\tper bushel\tu\t1\n\thome markets\tpotatoes\t\t30 cents\tper peck\tu\t1\nR\t4\t0.60 0.37 0.95 0.64\tD\tNEW YORK\tNew York\t\t\t\nR\t4\t0.66 0.37 0.95 0.64\tD\tCHICAGO\tChicago\t\t\t\nR\t4\t0.73 0.37 0.95 0.64\tD\tCINCINNATI\tCincinnati\t\t\t\nR\t4\t0.81 0.37 0.95 0.64\tD\tST. LOUIS\tSt. Louis\t\t\t\nR\t4\t0.88 0.37 0.95 0.64\tD\tMILWAUKEE\tMilwaukee",
+ "usage": {
+  "prompt_tokens": 1474,
+  "completion_tokens": 338,
+  "total_tokens": 1812,
+  "cost": 0.00026717,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00026717,
+   "upstream_inference_prompt_cost": 0.00015225,
+   "upstream_inference_completions_cost": 0.00011492
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 2.76,
+ "cost": 0.00026717,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn87075001_18710217e1_R",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

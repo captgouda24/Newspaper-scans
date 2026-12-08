@@ -1,35 +1,37 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "\n\nP\t3\nR\t3\t0.50 0.19 0.92 0.58\tL\tMcGregor Wholesale Market Report.\tMcGregor\tWednesday, May 18, 1870\tCORRECTED BY PETERSON & LARSON, DRUGGISTS AND GROCERS.\tLocal wholesale market report for McGregor (paper's own town).\n\tPRODUCE\tWheat\tNo. 1\t85\t\tu\t1\n\tPRODUCE\tWheat\tNo. 2\t75\t\tu\t1\n\tPRODUCE\tCorn\t\t80\t\tu\t1\n\tPRODUCE\tBarley\t\t45@50\t\tu\t1\n\tPRODUCE\tOats\t\t45@50\t\tu\t1\n\tPRODUCE\tFlour\t\t4@5 00\t\tu\t1\n\tPRODUCE\tPotatoes\t\t75\t\tu\t1\n\tPRODUCE\tButter\tfirkin\t15@20\t\tu\t1\n\tPRODUCE\tButter\troll\t20@22\t\tu\t1\n\tPRODUCE\tEggs\t\t10\t\tu\t1\n\tPRODUCE\tDried Apples\t\t9@12 1/2\t\tu\t1\n\tPRODUCE\tGreen Apples\t\t4 50@6 00\t\tu\t1\n\tGROCERIES\tPortland Sugar\t\t11\t\tu\t1\n\tGROCERIES\tCuba Sugar\tcom.\t12@13\t\tu\t1\n\tGROCERIES\tN. O. com. to ch'ce\t\t12@13\t\tu\t1\n\tGROCERIES\tCoffee Sugar\t\t12@14\t\tu\t1\n\tGROCERIES\tPow'd & Cr sh'd\t\t15@15 1/2\t\tu\t1\n\tGROCERIES\tSyrup\t\t65@1 10\t\tu\t1\n\tGROCERIES\tMolasses\t\t65@90\t\tu\t1\n\tGROCERIES\tCandy\t\t15@19\t\tu\t1\n\tGROCERIES\tRaisins\tlayer, New\t5 50\t\tu\t1\n\tGROCERIES\tAlcohol\t\t2 20\t\tu\t1\n\tGROCERIES\tWhiskey\t\t1 05\t\tu\t1\n\tGROCERIES\tRio Coffee\t\t21@24\t\tu\t1\n\tGROCERIES\tJava Coffee\t\t32@34\t\tu\t1\n\tGROCERIES\tCrackers\t\t7@8\t\tu\t1\n\tGROCERIES\tSalceratus\t\t9@11\t\tu\t1\n\tGROCERIES\tTobacco\tplug\t60@75\t\tu\t1\n\tGROCERIES\tTobacco\tsnoking\t25@30\t\tu\t1\n\tGROCERIES\tTobacco\tfine cut\t65@1 10\t\tu\t1\n\tGROCERIES\tSalt\tcoarse\t3 25\t\tu\t1\n\tGROCERIES\tSalt\tfine\t3 25\t\tu\t1\n\tGROCERIES\tDairy\t\t6 75\t\tu\t1\n\tGROCERIES\tKerosene Oil\t\t31\t\tu\t1\n\tFISH\tMackerel\t1/2 bbl.\t1 00\t\tu\t1\n\tFISH\tMackerel\tKitts\t3 00\t\tu\t1\n\tFISH\tTrout\t1/2 bbl.\t7 00\t\tu\t1\n\tFISH\tTrout\tKitts\t2 25\t\tu\t1\n\tFISH\tWhite\t1/2 bbl.\t3 00\t\tu\t1\n\tFISH\tWhite\tKitts\t2 25\t\tu\t1\n\tFISH\tCod\tsummercure\t9 00\t\tu\t1\n\tMISCELLANEOUS\tPlaster Paris\t\t6 00\t\tu\t1\n\tMISCELLANEOUS\tWater Lime\t\t5 50\t\tu\t1\n\tMISCELLANEOUS\tCement\tLouisville\t3\t\tu\t1\n\tMISCELLANEOUS\tHay\t\t12\t\tu\t1\nN\tWholesale market report (dealer's price list) for McGregor; fractions printed as 1/2.",
  "usage": {
-  "prompt_tokens": 1381,
-  "completion_tokens": 16000,
-  "total_tokens": 17381,
-  "cost": 0.022513482,
+  "prompt_tokens": 2268,
+  "completion_tokens": 3268,
+  "total_tokens": 5536,
+  "cost": 0.00773392,
   "is_byok": false,
   "prompt_tokens_details": {
-   "cached_tokens": 768,
+   "cached_tokens": 0,
    "cache_write_tokens": 0,
    "audio_tokens": 0,
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.022513482,
-   "upstream_inference_prompt_cost": 0.000113482,
-   "upstream_inference_completions_cost": 0.0224
+   "upstream_inference_cost": 0.00773392,
+   "upstream_inference_prompt_cost": 0.00054432,
+   "upstream_inference_completions_cost": 0.0071896
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 2294,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Tenstorrent",
- "finish": "length",
- "seconds": 93.26,
- "cost": 0.022513482,
- "error": "empty reply",
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 28.41,
+ "cost": 0.00773392,
+ "error": null,
  "model": "qwen/qwen3.8-27b",
  "id": "ML_sn84027239_18700518e1",
- "extra": {}
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
 }

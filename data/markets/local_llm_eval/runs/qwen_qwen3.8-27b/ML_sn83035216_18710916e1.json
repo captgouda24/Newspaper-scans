@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.56 0.50 0.68 0.58\tL\tAshtabula Market.\tAshtabula\tSept. 15th, 1871.\tDealers pay the following Prices,\t\n\t\tWheat\tNo. 1, White\t$1 30@1 40\t\tb\t1\n\t\tWheat\tNo. 1 Red\t1 25@1 25\t\tb\t1\n\t\tCorn\tShelled\t60\t\tb\t1\n\t\tCorn\tIn the ear\t25\t\tb\t1\n\t\tOats\t\t37½\t\tb\t1\n\t\tButter\t\t17 to 19\t\tb\t1\n\t\tCheese\t\t7 to 8½\t\tb\t1\n\t\tDried Apples\t\t6\t\tb\t1\n\t\tLard\t\t11\t\tb\t1\n\t\tEggs\t\t14\t\tb\t1\n\t\tPotatoes\t\t40\t\tb\t1\n\t\tCorn Meal\t\t28 00\tper ton\ts\t1\n\t\tChopped Feed\tCorn and oats\t28 00\t\tu\t1\nR\t3\t0.56 0.58 0.68 0.75\tD\tCleveland Wholesale Market.\tCleveland\tWEDNESDAY, Sept. 13.\t\t\nR\t3\t0.56 0.75 0.68 0.80\tD\tNew York Cattle Market.\tNew York\tNEW YORK, SEPT. 12th, 1871.\t\t\nN\tAshtabula Market is the paper's own-town dealer buying list, recorded as local. Cleveland Wholesale Market and New York Cattle Market are big-city markets, recorded as distant with no rows. Chopped Feed side left unspecified (no buying/selling word on its line; it follows the \"Selling Price\" corn-meal line but is not itself labelled).",
  "usage": {
   "prompt_tokens": 3109,
-  "completion_tokens": 16000,
-  "total_tokens": 19109,
-  "cost": 0.03154654,
+  "completion_tokens": 13266,
+  "total_tokens": 16375,
+  "cost": 0.0251639,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,22 +14,24 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.03154654,
-   "upstream_inference_prompt_cost": 0.00018654,
-   "upstream_inference_completions_cost": 0.03136
+   "upstream_inference_cost": 0.0251639,
+   "upstream_inference_prompt_cost": 0.0006218,
+   "upstream_inference_completions_cost": 0.0245421
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16002,
+   "reasoning_tokens": 12813,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Wafer",
- "finish": "length",
- "seconds": 36.32,
- "cost": 0.03154654,
- "error": "empty reply",
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 55.92,
+ "cost": 0.0251639,
+ "error": null,
  "model": "qwen/qwen3.8-27b",
  "id": "ML_sn83035216_18710916e1",
- "extra": {}
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
 }

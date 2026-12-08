@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t13\nR\t13\t0.41 0.74 0.68 0.86\tD\tThe Grain Market.\tChicago\tOct. 14\t[Gate City Leased Wire Service.]\tDistant Chicago grain article; no rows.\nR\t13\t0.54 0.85 0.68 0.90\tD\tThe Stock Market.\tNew York\tOct. 14\t\t\nR\t13\t0.66 0.77 0.83 0.93\tD\tDaily Range of Prices.\tChicago\tOct. 14\t\t\nR\t13\t0.66 0.93 0.96 1.00\tD\tSt. Louis Hay Market.\tSt. Louis\tOct. 14\t\t\nR\t13\t0.83 0.74 0.96 0.86\tD\tChicago Live Stock.\tChicago\tOct. 14\t\t\nR\t13\t0.83 0.86 0.96 0.94\tL\tLocal Grain Market.\tKeokuk\tOct. 10\t\tKeokuk is the paper's own town (Gate City), so treated as local.\n\t\tWheat\tNo. 2, red\t$.83\t\tu\t1\n\t\tWheat\tNo. 3, red\t.81\t\tu\t1\n\t\tWheat\tNo. 2, hard\t.94\t\tu\t1\n\t\tOats\tWhite\t.42\t\tu\t1\n\t\tOats\tMixed\t.40\t\tu\t1\n\t\tCorn\t\t.61\t\tu\t1\nR\t13\t0.83 0.94 0.96 1.00\tL\tLocal Live Stock.\tKeokuk\tOct. 10\tJoseph Haubert\t\"The following live stock market furnished today by Joseph Haubert.\"\n\t\tHogs\tGood butchers\t$5.75\t\tu\t1\n\t\tSheep\tButchers\t$3.50@4.00\t\tu\t1\n\t\tLambs\t\t$6 to $6.50\t\tu\t1\n\t\tCalves\t\t$5.00 to $6.00\t\tu\t1\nN\t\"THE MARKETS\" section also contains distant articles (Chicago grain, New York stock, Chicago live stock, St. Louis hay) recorded without rows. Page bottom is cut off after the Calves line; its last figure reads $6.00.",
+ "usage": {
+  "prompt_tokens": 9289,
+  "completion_tokens": 12257,
+  "total_tokens": 21546,
+  "cost": 0.00496986,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00496986,
+   "upstream_inference_prompt_cost": 0.00055734,
+   "upstream_inference_completions_cost": 0.00441252
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11679,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 86.31,
+ "cost": 0.00496986,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83025182_19111015e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

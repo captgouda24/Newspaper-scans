@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t5 8\nR\t5\t0.501 0.727 0.665 0.938\tL\tLocal Markets.\t\t\n\t\tButter good\t\t14\tper lb\tu\t1\n\t\tEggs pe. doz.\t\t15\tper doz\tu\t1\n\t\tHens\t\t8\tper doz\tu\t1\n\t\tFlour per 100 lbs.\t\t1 30 @ 1 40\tper 100 lbs\tu\t1\n\t\tHogs per 100 lbs.\t\t4 75 @ 5 10\tper 100 lbs\tu\t1\n\t\tCows per 100 lbs.\t\t2 00 @ 3 00\tper 100 lbs\tu\t1\n\t\tSteers per 100 lbs.\t\t2 00 @ 3 50\tper 100 lbs\tu\t1\n\t\tSheep on foot\t\t3 00 @ 4 00\tper head\tu\t1\n\t\tPotatoes\t\t60\tper bu\tu\t1\n\t\tWheat No. 2\t\t90 @ 92\tper bu\tu\t1\n\t\tWheat No. 3\t\t80 @ 87\tper bu\tu\t1\n\t\tWheat No. 4\t\t80 @ 75\tper bu\tu\t1\n\t\tWheat rejected\t\t82 @ 55\tper bu\tu\t1\n\t\tCorn\t\t38\tper bu\tu\t1\n\t\tOats\t\t35\tper bu\tu\t1\nR\t5\t0.485 0.908 0.661 0.971\tL\tBUTTER MARKET.\t\t\n\t\tButter\t\tKansas City\tFancy separator 19c, dairy fancy 17c\tper lb\tu\t1\n\t\tButter\t\tChicago\tCreamery 14 @ 20¼c; dairy 13 @ 17c\tper lb\tu\t1\nR\t8\t0.488 0.586 0.755 0.856\tD\tMARKETS BY TELEGRAPH.\tKansas City\tOct. 18\t\t\nR\t8\t0.496 0.821 0.67 0.89\tD\tGrain.\tChicago\tOct. 18\t\t\nR\t8\t0.496 0.88 0.67 1.0\tD\tProduce.\tKansas City\tOct. 18\t\t\nN\tNo local market report for St. Louis or Chicago; only distant markets via telegraph. The \"Local Markets\" section on page 5 appears to be for the paper's own town or nearby towns, as it lacks a city name and includes local commodities like butter, eggs, hens, flour, hogs, cows, steers, sheep, potatoes, wheat, corn, and oats with prices per local units. The Butter Market section on page 5 references Kansas City and Chicago but is transcribed as local because it is under a local heading and reports local county prices relative to distant cities.",
+ "usage": {
+  "prompt_tokens": 3833,
+  "completion_tokens": 722,
+  "total_tokens": 4555,
+  "cost": 0.00209929,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00209929,
+   "upstream_inference_prompt_cost": 0.00072749,
+   "upstream_inference_completions_cost": 0.0013718
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 14.99,
+ "cost": 0.00209929,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84029386_19041020e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.13 0.35 0.87 0.65\tL\tMARKET REPORTS. Markets.\t\t\t\n\t\tMarkets\tWheat\t\t$1 30\t\tb\t1\n\t\tMarkets\tCorn\told\t35\t\tb\t1\n\t\tMarkets\tCorn\tnew\t30\t\tb\t1\n\t\tMarkets\tClover seed\t\t4 75\t\tb\t1\n\t\tMarkets\tOats\t\t25\t\tb\t1\n\t\tMarkets\tButter\t\t17@ 16\t\tb\t1\n\t\tMarkets\tEggs\t\t24\t\tb\t1\n\t\tMarkets\tLard\t\t5\t\tb\t1\n\t\tMarkets\tPotatoes\t\t40@ 45\t\tb\t1\n\t\tMarkets\tFlour\tretail\t8 00\t\tb\t1\nR\t3\t0.13 0.67 0.87 0.88\tL\tEast Liberty Live Stock Market.\tEast Liberty, Pa.\tDec. 16\t\t\n\t\tEast Liberty Live Stock Market\tCattle\tbest\t$6.50@6.80\t\tu\t1\n\t\tEast Liberty Live Stock Market\tCattle(stockers)\t\t$3.50@4.00\t\tu\t1\n\t\tEast Liberty Live Stock Market\tSheep\tbest\t$5.50@6.00\t\tu\t1\n\t\tEast Liberty Live Stock Market\tSheep\tmedium\t$4.50@5.00\t\tu\t1\n\t\tEast Liberty Live Stock Market\tSheep\tcommon\t$3.50@4.00\t\tu\t1\n\t\tEast Liberty Live Stock Market\tHogs\tPhiladelphia\t$4.10@4.20\t\tu\t1\n\t\tEast Liberty Live Stock Market\tHogs\tYorkers\t$3.90@4.10\t\tu\t1\nR\t4\t0.13 0.23 0.87 0.97\tD\tTHE MARKETS.\tNew York; Chicago; Cincinnati; St. Louis; Milwaukee; Cleveland; Detroit; Toledo\tDec. 13, 1872\t\t\nN\tImage 1 first list is a local dealer's buying list (town not printed, treated as local); East Liberty, Pa. treated as nearby/local. Image 2 is a multi-city distant report, no rows transcribed.",
+ "usage": {
+  "prompt_tokens": 2610,
+  "completion_tokens": 3603,
+  "total_tokens": 6213,
+  "cost": 0.0011853,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0011853,
+   "upstream_inference_prompt_cost": 0.0001044,
+   "upstream_inference_completions_cost": 0.0010809
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3048,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 10.27,
+ "cost": 0.0011853,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038238_18721219e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

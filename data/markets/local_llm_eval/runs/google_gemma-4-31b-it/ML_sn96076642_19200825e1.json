@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.25 0.63 0.81 0.81\tL\tBelding Market Quotations\tBelding\t\t\n\t\tButter Fat\t\t.60\t\tu\t1\n\t\tButter\t\t.50\t\tu\t1\n\t\tEggs\t\t.40\t\tu\t1\n\t\tHogs\talive\t13 1/2-14 1/2\t\tu\t1\n\t\tHogs\tdressed\t18-19\t\tu\t1\n\t\tBeef\talive\t6-11\t\tu\t1\n\t\tVeal Calves\talive\t10-12\t\tu\t1\n\t\tLambs\talive\t12-13\t\tu\t1\n\t\tLive Hens\t\t22\t\tu\t1\n\t\tWheat\tNo. 1, Red\t2.37\t\tb\t1\n\t\tWheat\tNo. 2, White\t2.35\t\tb\t1\n\t\tRye\t\t1.70\t\tb\t1\n\t\tOats\t\t.75\t\tb\t1\n\t\tBeans\t\t5.00\t\tb\t1\n\t\tHay\t\t1.90\t\tu\t1\n\t\tStraw\t\t.90\t\tu\t1\n\t\tBran\tper cwt.\t3.75\t\tu\t1\n\t\tMiddlings\tper cwt.\t4.00\t\tu\t1\n\t\tCornmean\tper cwt.\t4.50\t\tu\t1\n\t\tCorn and oats\tper cwt.\t4.50\t\tu\t1\n\t\tGround Oats\t\t4.50\t\tu\t1",
+ "usage": {
+  "prompt_tokens": 1145,
+  "completion_tokens": 357,
+  "total_tokens": 1502,
+  "cost": 0.00023588,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 736,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00023588,
+   "upstream_inference_prompt_cost": 0.0001145,
+   "upstream_inference_completions_cost": 0.00012138
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 3.12,
+ "cost": 0.00023588,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn96076642_19200825e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

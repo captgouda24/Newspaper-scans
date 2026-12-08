@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.205 0.646 0.345 0.871\tL\tSt. Louis prices\tSt. Louis\tCorrected Wednesday\t\t\n\t\tFlour\tXXX Fall\t$5.00@5.50\tper barrel\tb\t1\n\t\tWheat\tNo. 2 Red Fall\t$1.16@1.16¼\tper bu\tb\t1\n\t\tCorn\tNo. 2 Mixed\t42@42½c\tper bu\tb\t1\n\t\tOats\tNo. 2\t34@34¼c\tper bu\tb\t1\n\t\tRye\tNo. 2\t60@61c\tper bu\tb\t1\n\t\tPork\t\t$17.00@17.50\tper barrel\tb\t1\n\t\tLard\t\t$3.50@4.25\tper barrel\tb\t1\n\t\tHogs\t\t$5.75@6.25\tper cwt\tb\t1\n\t\tCattle\t\t$3.50@4.25\tper cwt\tb\t1\nR\t2\t0.725 0.732 1.0 1.0\tD\tTHE MARKETS.\tNew York\t\t\t\nR\t2\t0.725 0.732 1.0 1.0\tD\tTHE MARKETS.\tChicago\t\t\t\nR\t2\t0.725 0.732 1.0 1.0\tD\tTHE MARKETS.\tEast Liberty\t\t\t\nN\tSt. Louis prices are transcribed as local because the paper is from Dubuque, IA, and St. Louis is a nearby major market; the report is presented as current local information. The “THE MARKETS.” section lists distant markets (New York, Chicago, East Liberty) and is marked as distant.",
+ "usage": {
+  "prompt_tokens": 5867,
+  "completion_tokens": 428,
+  "total_tokens": 6295,
+  "cost": 0.00196783,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00196783,
+   "upstream_inference_prompt_cost": 0.00115463,
+   "upstream_inference_completions_cost": 0.0008132
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 9.81,
+ "cost": 0.00196783,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84038485_18760928e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

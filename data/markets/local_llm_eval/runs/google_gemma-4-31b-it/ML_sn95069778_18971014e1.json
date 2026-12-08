@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t4\nR\t4\t0.48 0.60 0.67 1.0\tD\tMARKET QUOTATIONS\tChicago\t\t\t\nR\t4\t0.48 0.60 0.67 1.0\tD\tMARKET QUOTATIONS\tIndianapolis\t\t\t\nR\t4\t0.48 0.60 0.67 1.0\tD\tMARKET QUOTATIONS\tSt. Louis\t\t\t\nR\t4\t0.48 0.60 0.67 1.0\tD\tMARKET QUOTATIONS\tCincinnati\t\t\t\nR\t4\t0.48 0.60 0.67 1.0\tD\tMARKET QUOTATIONS\tDetroit\t\t\t\nR\t4\t0.48 0.60 0.67 1.0\tD\tMARKET QUOTATIONS\tToledo\t\t\t\nR\t4\t0.48 0.60 0.67 1.0\tD\tMARKET QUOTATIONS\tMilwaukee\t\t\t\nR\t4\t0.48 0.60 0.67 1.0\tD\tMARKET QUOTATIONS\tBuffalo\t\t\t\nR\t4\t0.48 0.60 0.67 1.0\tD\tMARKET QUOTATIONS\tNew York\t\t\t",
+ "usage": {
+  "prompt_tokens": 1145,
+  "completion_tokens": 314,
+  "total_tokens": 1459,
+  "cost": 0.000249885,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000249885,
+   "upstream_inference_prompt_cost": 0.000143125,
+   "upstream_inference_completions_cost": 0.00010676
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 2.36,
+ "cost": 0.000249885,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn95069778_18971014e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

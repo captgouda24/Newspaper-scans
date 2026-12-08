@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.856 0.0 0.995 0.346\tL\tHOME MARKETS.\t\t\tCorrected weekly by...\t\n\t\tHay\tchoice\t$7 00\tper ton\tb\t1\n\t\tBeans\t\t$2 10\tper bu\tb\t1\n\t\tRye\t\t35c\t\t1\n\t\tApples\twholesale\t2 25@2 50\tper barrel\tb\t1\n\t\tEggs\tfresh\t2c\tper pound\tb\t1\n\t\tLard\twholesale\t7c\tper pound\tb\t1\n\t\tCheese\tKansas, 10c\t\t1\n\t\tWheat\tNo. 2, 70c; No. 3, 63c; rejected, 60.\t\t1\n\t\tOats\t\t17c\t\t1\n\t\tCorn\tfrom wagons\t24c\tper bushel\tb\t1\n\t\tPotatoes\tEarly rose\t25c\tper bushel\tb\t1\n\t\tPotatoes\tPeach Blows\t25c\tper bushel\tb\t1\n\t\tFlour\tWholesale, choice Family XXXX\t$2 75\t\t1\n\t\tFlour\tGolden Eagle\t$2 35\t\t1\n\t\tFlour\tDexter\t$2 10\t\t1\n\t\tFlour\tWestern Rose\t$1 50\t\t1\n\t\tFlour\tWaldron W.\t$2 75\t\t1\n\t\tFlour\tPremium, XXXX\t$2 50\t\t1\n\t\tButter\twholesale\t12½@13\t\t1\n\t\tButter\tretail\t15@25c\t\t1\n\t\tBran\t\t$8\tper ton\tb\t1\n\t\tShip Stuff\t\t$10\tper ton\tb\t1\n\t\tOnions\tper bushel\t65@70c\t\t1\n\t\tPoultry\tChickens\t$1 50@2 00\tper dozen\tb\t1\n\t\tPoultry\tTurkeys, dressed\t$3 00\tper pound\tb\t1\n\t\tPoultry\tGoose, dressed\t$2 00\tper pound\tb\t1\n\t\tPoultry\tDucks, dressed\t25c\teach\tb\t1\n\t\tBacon\tRetail\t10c\tper lb for sides; hams, 17c per lb\tb\t1\n\t\tHoney\t\t9c\tper pound\tb\t1\n\t\tCranberries\t\t$6 00\tper bbl\tb\t1\n\t\tOranges\t\t$8 25\tper bbl\tb\t1\n\t\tBeef Cows\t\t2½@3c\tper lb\tb\t1\n\t\tBeef Steers\t\t2¼@3¼c\tper lb\tb\t1\n\t\tVeal\t\t4@4½c\tper lb\tb\t1\n\t\tMutton\t\t3@3½c\tper lb\tb\t1\n\t\tHogs\t\t$6 25\tper cwt paid by packers\tb\t1\nR\t2\t0.856 0.548 0.995 0.797\tD\tHICAGO STOCK MARKET.\tChicago\tDecember 24\t\t\nR\t2\t0.858 0.315 0.996 0.563\tD\tST. LOUIS PRODUCE MARKET\tSt. Louis\tDecember 24\t\t\nR\t2\t0.858 0.315 0.996 0.563\tD\tST. LOUIS STOCK MARKET.\tSt. Louis\tDecember 24\t\t\nR\t2\t0.858 0.315 0.996 0.563\tD\tHICAGO PRODUCE MARKET\tChicago\tDecember 24\t\t\nR\t2\t0.856 0.0 0.995 0.346\tD\tNEW YORK MONEY MARKET,\tNew York\tDecember 24\t\t\nR\t2\t0.856 0.0 0.995 0.346\tD\tNEW YORK PRODUCE MARKET\tNew York\tDecember 24\t\t\nR\t2\t0.856 0.0 0.995 0.346\tD\tK.C. PRODUCE MARKET\tKansas City, Mo.\tDecember 24\t\t\nR\t2\t0.856 0.0 0.995 0.346\tD\tK. C. STOCK MARKET.\tKansas City, Mo.\tDecember 24\t\t\nN\tAll distant markets are in big cities (Chicago, St. Louis, New York, Kansas City) per rules; only HOME MARKETS is local. The \"Markets by Telegraph\" section is a distant money market and produce market for New York, not local. The K.C. and St. Louis reports are distant per rules. The Chicago reports are distant per rules. The local market is titled \"HOME MARKETS.\" and includes prices for produce and livestock in the paper's own town or nearby towns.",
+ "usage": {
+  "prompt_tokens": 3559,
+  "completion_tokens": 1181,
+  "total_tokens": 4740,
+  "cost": 0.00299129,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00299129,
+   "upstream_inference_prompt_cost": 0.00074739,
+   "upstream_inference_completions_cost": 0.0022439
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 19.49,
+ "cost": 0.00299129,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84027691_18781226e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

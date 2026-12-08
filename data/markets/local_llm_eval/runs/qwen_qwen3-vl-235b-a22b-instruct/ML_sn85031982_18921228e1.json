@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t13\nR\t13\t0.73 0.41 0.96 0.54\tD\tTHE MARKETS.\tKansas City\tDecember 26, 1892\t\t\nN\tNo local market report found; Kansas City is a distant market per rules. The text in Image 1 discusses cattle receipts and price trends but does not list specific local prices for commodities, grades, or sides — only ranges and comparisons. Image 2 is a cropped fragment of the same distant report.",
+ "usage": {
+  "prompt_tokens": 2839,
+  "completion_tokens": 113,
+  "total_tokens": 2952,
+  "cost": 0.00073345,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00073345,
+   "upstream_inference_prompt_cost": 0.00051875,
+   "upstream_inference_completions_cost": 0.0002147
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 3.16,
+ "cost": 0.00073345,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85031982_18921228e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.65 0.36 0.85 0.80\tL\tMarket Reports.\tToledo\tAug. 28, 1872\t\t\n\t\tWheat\t\t\t00 to 80c\tper bu\tu\t1\n\t\tCorn\t\t\t20c\tper bu\tu\t1\n\t\tOats\t\t\t15c\tper bu\tu\t1\n\t\tBarley\t\t\t30 to 40c\tper bu\tu\t1\n\t\tEggs\t\t\t10c\tper doz\tu\t1\n\t\tButter\t\t\t8 to 10c\tper lb\tu\t1\n\t\tFlour\t\t\t$1 per cwt\tper cwt\tu\t1\n\t\tCorn Meal\t\t$1 per cwt\tper cwt\tu\t1\nR\t3\t0.65 0.48 0.85 0.63\tD\tChicago, Aug. 26, 1872\tChicago\t\t\t\nR\t3\t0.65 0.64 0.85 0.78\tD\tSt. Louis, Aug. 26, 1872\tSt. Louis\t\t\t",
+ "usage": {
+  "prompt_tokens": 1156,
+  "completion_tokens": 281,
+  "total_tokens": 1437,
+  "cost": 0.00021114,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 538,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00021114,
+   "upstream_inference_prompt_cost": 0.0001156,
+   "upstream_inference_completions_cost": 9.554e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "KT",
+ "finish": "stop",
+ "seconds": 3.72,
+ "cost": 0.00021114,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn87058333_18720829e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

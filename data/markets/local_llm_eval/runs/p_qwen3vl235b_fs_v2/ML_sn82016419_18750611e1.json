@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2\nN\tNo market report found. The images show store advertisements for groceries and agricultural goods in Emporia, Kansas, but no actual price list or market report with transcribable prices. “Country Produce Bought and Sold” is a general statement, not a table of prices.",
+ "usage": {
+  "prompt_tokens": 8237,
+  "completion_tokens": 60,
+  "total_tokens": 8297,
+  "cost": 0.00119609,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00119609,
+   "upstream_inference_prompt_cost": 0.00108209,
+   "upstream_inference_completions_cost": 0.000114
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 3.66,
+ "cost": 0.00119609,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn82016419_18750611e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

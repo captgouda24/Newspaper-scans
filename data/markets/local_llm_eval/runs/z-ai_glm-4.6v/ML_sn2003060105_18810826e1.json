@@ -1,8 +1,37 @@
 {
- "ok": false,
- "error": "HTTP 520: {\"error\":{\"message\":\"Provider returned error\",\"code\":520,\"metadata\":{\"raw\":\"error code: 520\\n\",\"provider_name\":\"Z.AI\",\"is_byok\":false}},\"user_id\":\"user_3B5bHB7cjpjADcyHENh7yhwjqFF\"}",
- "seconds": 0.26061558723449707,
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.412 0.0 0.568 0.216\tL\tOWOSSO CITY MARKET\tOwosso\tCorrected Weekly\t\t\n\tOWOSSO CITY MARKET\tPatent Flour\t\t$7 50\tper bbl\tu\t1\n\tOWOSSO CITY MARKET\tFlour\t\t6 50\tper bbl\tu\t1\n\tOWOSSO CITY MARKET\tMeal, fine bolted\t\t1 50\tper 100 lb\tu\t1\n\tOWOSSO CITY MARKET\tMeal, coarse\t\t1 25\t\tu\t1\n\tOWOSSO CITY MARKET\tBran\t\t75\tper 100 lb\tu\t1\n\tOWOSSO CITY MARKET\tFeed\t\t1 25\tper 100 lb\tu\t1\n\tOWOSSO CITY MARKET\tWheat No. 1\t\t1 00 to 1 09\t\tu\t1\n\tOWOSSO CITY MARKET\tCorn\t\t50\t\tu\t1\n\tOWOSSO CITY MARKET\tCorn in ear\t\t20 to 25\t\tu\t1\n\tOWOSSO CITY MARKET\tOats\t\tto 30\t\tu\t1\n\tOWOSSO CITY MARKET\tBarley\t\t1 25 to 1 40\tper 100 lb\tu\t1\n\tOWOSSO CITY MARKET\tPotatoes\t\t40\t\tu\t1\n\tOWOSSO CITY MARKET\tWhite Beans\t\t2 00\t\tu\t1\n\tOWOSSO CITY MARKET\tApples, Green\t\t1 00\tper bbl\tu\t1\n\tOWOSSO CITY MARKET\tOnions\t\t1 00\t\tu\t1\n\tOWOSSO CITY MARKET\tButter\t\t18\t\tu\t1\n\tOWOSSO CITY MARKET\tCheese, diary\t\t10\t\tu\t1\n\tOWOSSO CITY MARKET\tLard\t\t11\t\tu\t1\n\tOWOSSO CITY MARKET\tHoney\t\t14\t\tu\t1\n\tOWOSSO CITY MARKET\tEggs, fresh\t\t10\t\tu\t1\n\tOWOSSO CITY MARKET\tBees wax\t\t15\t\tu\t1\n\tOWOSSO CITY MARKET\tTallow\t\t4\t\tu\t1\n\tOWOSSO CITY MARKET\tWool\t\t30 to 35\t\tu\t1\n\tOWOSSO CITY MARKET\tHay\t\t8 00 to 10 00\tper ton\tu\t1\n\tOWOSSO CITY MARKET\tDressed Hogs\t\t6 25 to 6 75\t\tu\t1\n\tOWOSSO CITY MARKET\tHides, green\t\t5 to 6\t\tu\t1\n\tOWOSSO CITY MARKET\tHides, dry\t\t17 to 18\t\tu\t1\n\tOWOSSO CITY MARKET\tClover Seed Prime\t\t4 00 to 5 00\t\tu\t1\nR\t4\t0.311 0.661 0.464 0.967\tD\tDETROIT MARKETS\tDetroit\t\t",
+ "usage": {
+  "prompt_tokens": 3567,
+  "completion_tokens": 5134,
+  "total_tokens": 8701,
+  "cost": 0.00551045,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 721,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00551045,
+   "upstream_inference_prompt_cost": 0.00088985,
+   "upstream_inference_completions_cost": 0.0046206
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4446,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 126.27,
+ "cost": 0.00551045,
+ "error": null,
  "model": "z-ai/glm-4.6v",
  "id": "ML_sn2003060105_18810826e1",
- "extra": {}
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
 }

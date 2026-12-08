@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.84 0.565 0.98 0.665\tL\tColumbus Marktbericht.\tColumbus\t24. Dez. 1878\t\t\n\t\tMe hl\t\t$5.00—6.00\tper\t\t1\n\t\tWeizen\t\t80—83 Cts.\tper\t\t1\n\t\tKorn\t\t27—30 Cts.\tper\t\t1\n\t\tRoggen\t\t60—65\tper\t\t1\n\t\tHafer\t\t23—25\tper\t\t1\n\t\tWhisky\t\t$1.50—3.00\tper\t\t1\n\t\tSalz pr. Faß\t1.25—1.35\tper\t\t1\n\t\tKartoffeln\t\t60—70 Cts.\tper\t\t1\n\t\tEier\t\t20—22\tper\t\t1\n\t\tButter\t\t15—20\tper\t\t1\n\t\tSchinken\t\t9—10\tper\t\t1\n\t\tSchultern\t\t6—8\tper\t\t1\n\t\tSchmalz\t\t6—8\tper\t\t1\n\t\tHeu\t\t$5.00—7.00\tper\t\t1\nR\t3\t0.69 0.0 0.985 1.0\tD\tCincinnati Marketbericht.\tCincinnati\t\t\t\nN\tFirst image (page 3, top right) contains a list of prices for various goods (e.g., Gerberinde, Getreide, Zucker, etc.) but lacks a clear heading indicating it is a local market report; it appears to be a general price list or dealer's buying list. Since the paper is from Columbus and the prices are for common local commodities without a distant city name, it is transcribed as local under the assumption it reflects local market conditions. Second image (page 3, middle right) has a clear heading \"Columbus Marktbericht\" and is transcribed as local. Third image (page 3, full page) contains a \"Cincinnati Marketbericht\" which is a distant market report and is noted as such.",
+ "usage": {
+  "prompt_tokens": 3059,
+  "completion_tokens": 508,
+  "total_tokens": 3567,
+  "cost": 0.00153015,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00153015,
+   "upstream_inference_prompt_cost": 0.00056495,
+   "upstream_inference_completions_cost": 0.0009652
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 6.62,
+ "cost": 0.00153015,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85025948_18781226e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

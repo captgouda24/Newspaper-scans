@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.81 0.23 0.95 0.56\tL\tWICHITA MARKETS.\tWichita\t\t\n\t\tShipping steers\t\t85 00@65 30\t\tb\t1\n\t\tButchers' steers\t\t3 35@00 40\t\tb\t1\n\t\tFat cows and heifers\t\t3 25@00 40\t\tb\t1\n\t\tFat shipping hogs, best\t\t4 00@04 55\t\tb\t1\n\t\tStock and feeding hogs\t\t4 00@04 40\t\tb\t1\n\t\tSheep\t\t3 00@03 50\t\tb\t1\n\t\tPotatoes\tper bu.\tWholesale\t1 00\t\tb\t1\n\t\tPotatoes\tnew, per peck\tWholesale\t75\t\tb\t1\n\t\tEggs\tper doz\tWholesale\t12½\t18@20\t\tb\t1\n\t\tButter\tper lb\tWholesale\t12@16\t18@20\t\tb\t1\n\t\tCheese\tper lb\tWholesale\t10\t\tb\t1\n\t\tLard\tper lb\tWholesale\t10\t\tb\t1\n\t\tChickens\tper lb\tWholesale\t6\t\tb\t1\n\t\tChickens\tper dozen\tWholesale\t3.50\teach, 35\t\tb\t1\n\t\tBacon\tper lb\tWholesale\t8\t\tb\t1\n\t\tShoulders\tper lb\tWholesale\t10\t\tb\t1\n\t\tHams\tper lb\tWholesale\t14\t\tb\t1\n\t\tCorn meal\tper bu\tWholesale\t1 00\t1 20\t\tb\t1\n\t\tFlour\thigh patent\tWholesale\t2 60@2 60\t\tb\t1\n\t\tFlour\tpatent\tWholesale\t2 40@2 40\t\tb\t1\n\t\tFlour\tXXXX\tWholesale\t2 40@2 65\t\tb\t1\n\t\tFlour\tXXX\tWholesale\t2 00\t\tb\t1\n\t\tChop feed\tper bu\tWholesale\t80\t\tb\t1\n\t\tBran\tper bu\tWholesale\t80\t\tb\t1\n\t\tSherts\tper bu\tWholesale\t80\t\tb\t1\n\t\tWheat\tper bu\tMilling wheat\t50c@75\t\tb\t1\n\t\tWheat\tper bu\tShipping wheat\t31@32\t\tb\t1\n\t\tOats\tper bu\t\t35@40\t\tb\t1\n\t\tCorn\tpure white\tper bu\t\t35@40\t\tb\t1\nR\t1\t0.81 0.42 0.95 0.58\tD\tSt. Louis Grain and Produce\tSt. Louis\t\t\t\nR\t1\t0.81 0.54 0.95 0.62\tD\tSt. Louis Live Stock\tSt. Louis\t\t\t\nR\t1\t0.81 0.58 0.95 0.82\tD\tChicago Grain and Produce\tChicago\t\t\t\nR\t1\t0.81 0.78 0.95 0.88\tD\tChicago Live Stock\tChicago\t\t\t\nN\tWichita market prices for livestock are listed with two columns of figures; transcribed as a range. For produce, some items have two prices listed side-by-side.",
+ "usage": {
+  "prompt_tokens": 6412,
+  "completion_tokens": 795,
+  "total_tokens": 7207,
+  "cost": 0.000867,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000867,
+   "upstream_inference_prompt_cost": 0.0005967,
+   "upstream_inference_completions_cost": 0.0002703
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 6.15,
+ "cost": 0.000867,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn83045705_18840530e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

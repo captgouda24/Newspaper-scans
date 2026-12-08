@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\t0.044 0.612 0.2 0.884\tL\tMARKETS\tSt. Louis\t\n\t\tWheat\t-\t50@80\tper bu\tu\t1\n\t\tCorn\t-\t50@95\tper bu\tu\t1\n\t\tOats\t-\t25@30\tper bu\tu\t1\n\t\tBarley\t-\t65@80\tper bu\tu\t1\n\t\tPotatoes\t-\t20\t25@30\tper bu\tu\t1\n\t\tFlour\t-\t100\t2.25@3.00\tper 25\tu\t1\n\t\tBacon\t-\t18@19\tper lb\tu\t1\n\t\tHams\t-\t18@19\tper lb\tu\t1\n\t\tLard\t-\t20\t15@16\tper lb\tu\t1\n\t\tButter\t-\t25\t25@30\tper lb\tu\t1\n\t\tEggs\t-\t25\t23@28\tper doz\tu\t1\n\t\tHides, dint\t-\t2\t17\t19@20\tper lb\tu\t1\n\t\tSalt, tbl\t-\t4.50\t3.25\t2.75\tu\t1\n\t\tSugar, tbl\t-\t14@20\t15@18\t11@15\tu\t1\n\t\tCoffee\t-\t25@28\t21@25\t20@25\tu\t1\n\t\tWool, washed\t-\t35@50\t47@50\t51@53\tu\t1\n\t\tDried Apples\t-\t12@\t8@9\t6@73\tu\t1\n\t\tDried Peaches\t-\t15\t11@12\t8@9\tu\t1\n\t\tFence Wire\t-\t9\t5.25\t5.25\tu\t1\n\t\tLumber\t-\t100\t7.50\t8.00\t8.50\t9.00\tu\t1\n\t\tHogs\t-\t100 gross\t7.50\t8.00\t8.50\t9.00\tu\t1\nN\tNo notes",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1410,
+  "completion_tokens": 543
+ },
+ "finish": "stop",
+ "seconds": 91.6,
+ "ttft_s": 5.4,
+ "prefill_tok_s": 259.3,
+ "decode_tok_s": 6.29,
+ "cost": 0,
+ "model": "google/gemma-4-E2B-it",
+ "id": "ML_sn82015486_18700113e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   646,
+   1477
+  ]
+ ],
+ "rss_peak_gb": 6.77,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.4
+ }
+}

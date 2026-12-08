@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 8\nR\t2\t0.64 0.29 1.0 0.70\tD\tTHE MARKETS\tNew York\t\t\t\nR\t8\t0.04 0.0 0.22 0.23\tL\tOur Local Markets.\t\t\tPrices paid by our merchants and dealers\t\n\t\tFat cattle\ton foot\t3 to 4c\t\tb\t1\n\t\tHogs\talive\t4½c\t\tb\t1\n\t\tHogs\tdressed\t5½c\t\tb\t1\n\t\tSheep\t\t3 to 4c\t\tb\t1\n\t\tSpring Chickens\t\t7c\t\tb\t1\n\t\tButter\t\t16c\t\tb\t1\n\t\tEggs\t\t16c\t\tb\t1\n\t\tPotatoes\tnew\t30c\t\tb\t1\n\t\tWheat\twhite\t63c\t\tb\t1\n\t\tWheat\tRed\t63c\t\tb\t1\n\t\tOats\tnew\t25c\t\tb\t1\n\t\tOats\t\t35c\t\tb\t1\n\t\tCorn\t\t52c\t\tb\t1\n\t\tRye\t\t52c\t\tb\t1\n\t\tBuckwheat\t\t60c\t\tb\t1\nN\tPage 2 contains distant markets for New York, Chicago, Milwaukee, Kansas City, St. Louis, and Omaha.",
+ "usage": {
+  "prompt_tokens": 5455,
+  "completion_tokens": 301,
+  "total_tokens": 5756,
+  "cost": 0.000553815,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000553815,
+   "upstream_inference_prompt_cost": 0.000451475,
+   "upstream_inference_completions_cost": 0.00010234
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 7.48,
+ "cost": 0.000553815,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85033781_18991025e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

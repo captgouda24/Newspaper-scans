@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t13\nR\t13\t0.66 0.65 0.96 0.99\tL\tLocal Grain Market.\tKeokuk\tOct. 10.\t\t\n\t\tWheat\tNo. 2, red\t$.83\t\tb\t1\n\t\tWheat\tNo. 3, red\t.81\t\tb\t1\n\t\tWheat\tNo. 2, hard\t.94\t\tb\t1\n\t\tOats\tWhite\t.42\t\tb\t1\n\t\tOats\tMixed\t.40\t\tb\t1\n\t\tCorn\t\t.61\t\tb\t1\nR\t13\t0.66 0.84 0.96 0.99\tL\tLocal Live Stock.\tKeokuk\tOct. 10.\t\t\n\t\tHogs\tGood butchers\t$5.75\t\tb\t1\n\t\tSheep\tButchers\t$2.50 @ 4.00\t\tb\t1\n\t\tLambs\t\t$6 to $6.50\t\tb\t1\n\t\tCalves\t\t$5.00 to $6.00\t\tb\t1\nR\t13\t0.66 0.65 0.96 0.84\tD\tChicago Live Stock\tChicago\t\t\t\nR\t13\t0.66 0.65 0.96 0.84\tD\tDaily Range of Prices\tChicago\t\t\t\nR\t13\t0.66 0.65 0.96 0.84\tD\tSt. Louis Hay Market\tSt. Louis\t\t\t\nR\t13\t0.66 0.65 0.96 0.84\tD\tThe Grain Market\tChicago\t\t\t\nR\t13\t0.66 0.65 0.96 0.84\tD\tThe Stock Market\tNew York\t\t\t\nN\tAll Chicago, St. Louis, and New York reports are distant. Local reports are for Keokuk, which is the paper’s town. Prices in Local Live Stock are ranges or single values; no per-unit text printed. “Local Grain Market” and “Local Live Stock” are clearly labeled as local.",
+ "usage": {
+  "prompt_tokens": 9220,
+  "completion_tokens": 498,
+  "total_tokens": 9718,
+  "cost": 0.00223472,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00223472,
+   "upstream_inference_prompt_cost": 0.00128852,
+   "upstream_inference_completions_cost": 0.0009462
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 11.61,
+ "cost": 0.00223472,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn83025182_19111015e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.13 0.17 0.34 0.66\tD\tKansas City.\tKansas City\t\t\t\nR\t2\t0.27 0.17 0.34 0.32\tD\tChicago.\tChicago\t\t\t\nR\t2\t0.32 0.17 0.34 0.38\tD\tSt. Louis Live Stock.\tSt. Louis\t\t\t\nR\t2\t0.38 0.17 0.34 0.44\tD\tCotton.\tUplands/Gulf\t\t\t\nR\t2\t0.44 0.17 0.34 0.62\tD\tWichita Grain.\tWichita\t\t\t\nR\t2\t0.62 0.17 0.34 0.66\tD\tWichita Live Stock.\tWichita\t\t\t\nR\t2\t0.66 0.17 0.34 0.73\tD\tChicago Live Stock.\tChicago\t\t\t",
+ "usage": {
+  "prompt_tokens": 5113,
+  "completion_tokens": 253,
+  "total_tokens": 5366,
+  "cost": 0.000520345,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000520345,
+   "upstream_inference_prompt_cost": 0.000434325,
+   "upstream_inference_completions_cost": 8.602e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 4.23,
+ "cost": 0.000520345,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn84029696_19001013e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

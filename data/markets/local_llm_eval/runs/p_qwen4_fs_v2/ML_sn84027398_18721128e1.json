@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.48 0.78 0.62 0.835\tD\tTHE MARKETS.\tChicago\tCHICAGO, November 27, 1872.\t\t\nR\t2\t0.48 0.835 0.62 0.86\tL\tTHE MARKETS.\tDavenport\tDAVENPORT, November 27, 1872.\t\tNearby Iowa town (paper is Tipton, Iowa), treated as local\n\t\tWheat\tnew\t75@1,08\t\tu\t1\n\t\tCorn\t\t20@ 25\t\tu\t1\n\t\tOats\t\t19@ 24\t\tu\t1\n\t\tBarley\t\t25@ 70\t\tu\t1\n\t\tRye\t\t45\t\tu\t1\n\t\tPotatoes\t\t15@ 22\t\tu\t1\nR\t2\t0.48 0.865 0.62 0.905\tL\tTHE MARKETS.\tMuscatine\tNOV. 27, 1872.\t\tNearby Iowa town, treated as local\n\t\tWheat\tnew\t75@1 00\t\tu\t1\n\t\tCorn\t\t20 @ 25\t\tu\t1\n\t\tRye\t\t40@42\t\tu\t1\n\t\tOats\t\t15@16\t\tu\t1\n\t\tBarley\t\t40@70\t\tu\t1\n\t\tLard\t\t7\t\tu\t1\n\t\tPotatoes\tnew\t30@40\t\tu\t1\n\t\tHogs\tlive\t3 25@3,50\t\tu\t1\nR\t2 3\t0.48 0.905 0.61 0.965\tL\tTHE MARKETS.\tStanwood\tNOV. 27, 1872.\t\tNearby town; list continues from page 3 into page 3 crop\n\t\tSpring wheat\tNo. 1\t$1,15\t\tu\t1\n\t\tSpring wheat\tNo. 2\t95\t\tu\t1\n\t\tSpring wheat\tNo. 3\t85@90\t\tu\t1\n\t\tCorn\tin the car\t18 cts.\t\tu\t1\n\t\tCorn\tshelled\t20 do\t\tu\t1\n\t\tOats\tNo. 2\t16 do\t\tu\t1\n\t\tOats\tRejected\t12 do\t\tu\t1\n\t\tRye\t\t40 do\t\tu\t1\n\t\tBarley\tNo. 2\t45 do\t\tu\t1\n\t\tBarley\tNo. 3\t30 do\t\tu\t1\n\t\tPotatoes\t\t25 do\t\tu\t1\n\t\tTimothy seed\t\t$2,50\t\tu\t1\n\t\tHogs\tlive\t$3,25@4,0\t\tu\t1\nN\tImage 1 contains only meat-market store advertisements (W. Porter's, etc.), not price reports. Chicago list is distant (no rows). Davenport/Muscatine/Stanwood are nearby Iowa towns, recorded as local. Prices in Stanwood list use \"do\" (cents) after the first line; transcribed as printed.",
+ "usage": {
+  "prompt_tokens": 8929,
+  "completion_tokens": 3282,
+  "total_tokens": 12211,
+  "cost": 0.00171726,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00171726,
+   "upstream_inference_prompt_cost": 0.00053574,
+   "upstream_inference_completions_cost": 0.00118152
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2521,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 25.38,
+ "cost": 0.00171726,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027398_18721128e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.22 0.46 0.42 0.54\tD\tNEW YORK\tNew York\toctober 9, 1880\t\t\nR\t3\t0.22 0.54 0.42 0.75\tD\tST. LOUIS\tSt. Louis\toctober 9, 1880\t\t\nR\t3\t0.22 0.81 0.42 0.88\tD\tCHICAGO\tChicago\toctober 9, 1880\t\t\nR\t3\t0.22 0.88 0.42 0.92\tD\tKANSAS CITY\tKansas City\toctober 9, 1880\t\t\nR\t3\t0.22 0.92 0.42 0.98\tD\tNEW ORLEANS\tNew Orleans\toctober 9, 1880\t\t",
+ "usage": {
+  "prompt_tokens": 6409,
+  "completion_tokens": 227,
+  "total_tokens": 6636,
+  "cost": 0.000673505,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000673505,
+   "upstream_inference_prompt_cost": 0.000596325,
+   "upstream_inference_completions_cost": 7.718e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 2.72,
+ "cost": 0.000673505,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn83040340_18801015e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

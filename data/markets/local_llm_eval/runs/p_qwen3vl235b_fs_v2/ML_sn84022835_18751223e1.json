@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.25 0.64 0.39 0.90\tL\tLincoln Market.\tLincoln\tLINCOLN, Nov 12th 1875.\tFrom the State Journa.\t\n\t\tWheat\t\tactive\t.75 cents\t\tb\t1\n\t\tCorn\tinactive and dull\t15@20\t\tb\t1\n\t\tOats\tdull and heavy\t20@23\t\tb\t1\n\t\tBarley\tNo. 2\t45@50\t\tb\t1\n\t\tRye\tno offerings and prices nominal\t10@15\t\tb\t1\n\t\tBeef cattle\tper cwt.\t2@3\t\tb\t1\n\t\tHogs\tper cwt.\t5@6\t\tb\t1\n\t\tSheep\tper head\t2 50@4 00\t\tb\t1\n\t\tTurnips\tper bu.\t10@20\t\tb\t1\n\t\tChickens\tspring, per doz.\t1 75@2 25\t\tb\t1\n\t\tButter\t\t15@20\t\tb\t1\n\t\tEggs\tdull and lower\t10@12½\t\tb\t1\n\t\tHides\tgreen salt\t5@6\t\tb\t1\n\t\tHides\tgreen\t4½@5\t\tb\t1\n\t\tHides\tgreen calf\t8@10\t\tb\t1\n\t\tHides\tdry\t11@12\t\tb\t1\n\t\tHay\tper ton\t3 50@4 00\t\tb\t1\nR\t3\t0.25 0.84 0.39 0.95\tL\tRed Cloud Retail Market.\tRed Cloud\tCORRECTED WEEKLY BY L. BAUM,\t\tNote: retail prices for consumer goods, not farm produce or livestock; per rules, skip as NOT market report\nN\tRed Cloud Retail Market lists consumer goods (coffee, sugar, tea, boots, shoes) — not farm produce, livestock, or wholesale commodities; excluded per rules. Distant markets (New York, Chicago, St. Louis, Cincinnati, Milwaukee, Des Moines) are noted only; no local prices transcribed from them.",
+ "usage": {
+  "prompt_tokens": 10362,
+  "completion_tokens": 514,
+  "total_tokens": 10876,
+  "cost": 0.00250494,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00250494,
+   "upstream_inference_prompt_cost": 0.00152834,
+   "upstream_inference_completions_cost": 0.0009766
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 13.07,
+ "cost": 0.00250494,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84022835_18751223e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

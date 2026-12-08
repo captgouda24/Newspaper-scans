@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.05 0.43 0.35 0.53\tL\tTipton Market.\tTipton\tMay 26th, 1874\t\t\n\t\tWheats\t\t35 @ 40\t$100\t\tb\t1\n\t\tCorn\t\t40 @ 45\t\tb\t1\n\t\tBarley\t\t80 @ 100\t\tb\t1\n\t\tRye\t\t80\t\tb\t1\n\t\tTimothy Seed\t\t2 00 @ 2 25\t\tb\t1\n\t\tBlue Grass\t\t7 00\t\tb\t1\n\t\tCattle\t\t1 50 @ 2 00\t\tb\t1\n\t\tHogs\t\t4 00 @ 5 50\t\tb\t1\n\t\tFlour\tretail, per sack\t1 75 @ 1 80\t\tb\t1\n\t\tCorn meal\t\t15 @ 8\t\tb\t1\n\t\tButter\t\t8\t\tb\t1\n\t\tEggs\t\t8\t\tb\t1\nR\t2\t0.05 0.54 0.35 0.65\tL\tMuscatine Market.\tMuscatine\tMay 10th, 1874\t\t\n\t\tWheat, new\t\t50 @ 1 12\t\tb\t1\n\t\tCorn\t\t50 @ 55\t\tb\t1\n\t\tRye\t\t75 @ 80\t\tb\t1\n\t\tBarley\t\t47 @ 48\t\tb\t1\n\t\tOats\t\t100 @ 1 25\t\tb\t1\n\t\tLard\t\t96 11\t\tb\t1\n\t\tPotatoes, new\t\t1 @ 1 50\t\tb\t1\n\t\tHogs, live\t\t4 00 @ 5 00\t\tb\t1\nR\t2\t0.05 0.66 0.35 0.73\tL\tDavenport Market.\tDavenport\tMay 20 1874\t\t\n\t\tWheat, new\t\t50 @ 1 08\t\tb\t1\n\t\tCorn\t\t50 @ 55\t\tb\t1\n\t\tOats\t\t50 @ 52\t\tb\t1\n\t\tBitten\t\t70 @ 80\t\tb\t1\n\t\tRye\t\t70 @ 80\t\tb\t1\n\t\tPotatoes\t\t1 00 @ 1 60\t\tb\t1\nR\t2\t0.05 0.74 0.35 0.83\tD\tChicago Market.\tChicago\tMay 20, 1874\t\t\t\nN\tTipton market prices for Wheats are listed as \"35 @ 40 $100\", likely meaning 35 to 40 cents per bushel for $100 grade or similar. Corn meal price \"15 @ 8\" is transcribed as printed.",
+ "usage": {
+  "prompt_tokens": 5117,
+  "completion_tokens": 668,
+  "total_tokens": 5785,
+  "cost": 0.000649145,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4352,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000649145,
+   "upstream_inference_prompt_cost": 0.000422025,
+   "upstream_inference_completions_cost": 0.00022712
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 4.94,
+ "cost": 0.000649145,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn84027398_18740528e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "\n\nP\t2 2 4 2 2 2\nR\t2\t0.29 0.50 0.43 0.73\tL\tLancaster Retail Market.\tLancaster\t\tCorrected weekly by BUTLER, BRO. & Co., Grocers and Produce Dealers, one door West of Reber, Kutz & Ulrick's.\tRetail price list; selling prices\n\t\tFamily Flour\t\t$6.00 @\t1 bbl\ts\t1\n\t\tExtra\t\t5.50 @\t1 bbl\ts\t1\n\t\tWheat\t\t1.10\t\ts\t1\n\t\tOats\t\t45 @\t1 bushel\ts\t1\n\t\tCorn\t\t75 @ 80c\t1 bu\ts\t1\n\t\tMeal\t\t1.00\t1 bu\ts\t1\n\t\tButter\t\t15 @ 18c\t1 lb\ts\t1\n\t\tLard\t\t18c\t1 lb\ts\t1\n\t\tEggs\t\t15c\t1 doz\ts\t1\n\t\tHay\t\t8 @ 10\t1 ton\ts\t1\n\t\tCoffee\t\t22 @ 25c\t1 lb\ts\t1\n\t\tTobacco\t\t80 @ 1.00\t1 lb\ts\t1\n\t\tGreen Apples\t\t75 1.00\t\ts\t1\n\t\tOnions\t\t75 1.00\t1 bu\ts\t1\n\t\tTea\t\t1.40 1.80\t1 lb\ts\t1\n\t\tSugar\tBrown\t10 14c\t1 lb\ts\t1\n\t\tSugar\tA Coffee\t15\t1 lb\ts\t1\n\t\tSugar\tCrushed\t16 2/3\t1 lb\ts\t1\n\t\tSugar\tPowdered\t16 2/3\t1 lb\ts\t1\n\t\tSugar\tGranulated\t16 2/3\t1 lb\ts\t1\n\t\tHam\t\t18 22c\t1 lb\ts\t1\n\t\tSide\t\t15\t1 lb\ts\t1\n\t\tChickens, dressed\t\t10 12 1/2\t\ts\t1\n\t\tFeathers\t\t60 75\t\ts\t1\n\t\tWool\t\t35 @ 40c\t\ts\t1\n\t\tLouisville Cement\t\t$3 00\t\ts\t1\n\t\tLand Plaster\t\t$3 25\t\ts\t1\n\t\tCalcined Plaster\tN. Jersey\t$4 00\t\ts\t1\n\t\tCalcined Plaster\tSandusky\t$3 50\t\ts\t1\nR\t2\t0.40 0.06 0.53 0.13\tD\tBaltimore Market.\tBaltimore\tJune 27\t\t\nR\t2\t0.40 0.12 0.53 0.21\tD\tColumbus Market.\tColumbus\tJune 27\t\t\nR\t2\t0.40 0.21 0.53 0.27\tD\tCincinnati Market.\tCincinnati\tJune 27\t\t\nR\t2\t0.29 0.72 0.43 0.86\tD\tNew York Cattle Market.\tNew York\tJune 27\t\t\nR\t2\t0.29 0.86 0.43 0.96\tD\tNew York Market.\tNew York\tJune 27\t\t\nN\tPage 4 image is a dealer ad (\"Country Produce WANTED! Highest Market Price Paid\", Tallmadge Block, Main Street, Lancaster) with no price list; skipped. Columbus treated as a distant city market. In the Lancaster retail list, Family Flour, Extra and Oats show a trailing \"@\" with no second figure visible.",
  "usage": {
   "prompt_tokens": 5350,
-  "completion_tokens": 16000,
-  "total_tokens": 21350,
-  "cost": 0.031681,
+  "completion_tokens": 14835,
+  "total_tokens": 20185,
+  "cost": 0.0233225,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,22 +14,24 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.031681,
-   "upstream_inference_prompt_cost": 0.000321,
-   "upstream_inference_completions_cost": 0.03136
+   "upstream_inference_cost": 0.0233225,
+   "upstream_inference_prompt_cost": 0.00107,
+   "upstream_inference_completions_cost": 0.0222525
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16003,
+   "reasoning_tokens": 13957,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Wafer",
- "finish": "length",
- "seconds": 39.21,
- "cost": 0.031681,
- "error": "empty reply",
+ "provider": "Reka",
+ "finish": "stop",
+ "seconds": 64.4,
+ "cost": 0.0233225,
+ "error": null,
  "model": "qwen/qwen3.8-27b",
  "id": "ML_sn84024207_18700630e1",
- "extra": {}
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
 }

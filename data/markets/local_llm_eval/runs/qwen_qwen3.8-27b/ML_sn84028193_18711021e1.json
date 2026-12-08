@@ -1,0 +1,37 @@
+{
+ "ok": false,
+ "text": "",
+ "usage": {
+  "prompt_tokens": 1953,
+  "completion_tokens": 11710,
+  "total_tokens": 13663,
+  "cost": 0.0236153,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0236153,
+   "upstream_inference_prompt_cost": 0.0001953,
+   "upstream_inference_completions_cost": 0.02342
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11709,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "River",
+ "finish": "stop",
+ "seconds": 26.07,
+ "cost": 0.0236153,
+ "error": "empty reply",
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn84028193_18711021e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

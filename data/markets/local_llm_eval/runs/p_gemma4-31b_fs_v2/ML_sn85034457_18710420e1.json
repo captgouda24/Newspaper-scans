@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nN\tImage contains a general advertisement for a provision store (Hiram Shank & Son) mentioning they buy country produce, but no specific prices are listed.",
+ "usage": {
+  "prompt_tokens": 5104,
+  "completion_tokens": 36,
+  "total_tokens": 5140,
+  "cost": 0.00044544,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00044544,
+   "upstream_inference_prompt_cost": 0.0004332,
+   "upstream_inference_completions_cost": 1.224e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 1.32,
+ "cost": 0.00044544,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85034457_18710420e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

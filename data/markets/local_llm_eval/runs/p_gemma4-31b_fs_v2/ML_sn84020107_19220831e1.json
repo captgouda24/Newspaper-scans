@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.67 0.76 0.80 0.97\tL\tTHURSDAYS MARKET\tBeatrice\t\tLOCAL\t\n\t\tWheat\tNew\t82c\t\tb\t1\n\t\tWheat\told\t42c\t\tb\t1\n\t\tWheat\tscaly and White\t\t35c\t\tb\t1\n\t\tRoosters\told\t60c\t\tb\t1\n\t\tCream\t\t15c\t\tb\t1\n\t\tEggs\t\t16c\t\tb\t1\n\t\tHens\t\t15c\t\tb\t1\n\t\tDucks\t\t20c\t\tb\t1\n\t\tTurkeys\t\t25c\t\tb\t1\n\t\tDucks\thome\t10c\t\tb\t1\n\t\tTurkeys\thome\t20c\t\tb\t1\n\t\tHens\t\t15c\t\tb\t1\n\t\tBroilers\t\t15c\t\tb\t1\n\t\tHens\t\t15c\t\tb\t1\n\t\tSprings\t\t15c\t\tb\t1\n\t\tEggs\t\t19c\t\tb\t1\n\t\tCream\t\t22c\t\tb\t1\n\t\tRoosters\told\t60c\t\tb\t1\n\t\tDucks\told\t20c\t\tb\t1\n\t\tTurkeys\t\t25c\t\tb\t1\nR\t2\t0.67 0.10 0.80 0.30\tD\tKansas City Live Stock\tKansas City\t\t\t\nR\t2\t0.67 0.15 0.80 0.20\tD\tSt. Joseph, Mo.\tSt. Joseph\t\t\t\nR\t2\t0.67 0.20 0.80 0.30\tD\tChicago, Ill.\tChicago\t\t\t\nR\t2\t0.67 0.30 0.80 0.40\tD\tKansas City Cash\tKansas City\t\t\t\nR\t2\t0.67 0.45 0.80 0.60\tD\tOmaha, Nebr.\tOmaha\t\t\t\nR\t2\t0.67 0.60 0.80 0.70\tD\tOmaha Live Stock\tOmaha\t\t\t\nN\tLocal market contains lists from multiple dealers (Claussen Produce Co., Beatrice Co-op. Creamery Co., and Furnished with Swift & Co.).",
+ "usage": {
+  "prompt_tokens": 5441,
+  "completion_tokens": 540,
+  "total_tokens": 5981,
+  "cost": 0.000633325,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000633325,
+   "upstream_inference_prompt_cost": 0.000449725,
+   "upstream_inference_completions_cost": 0.0001836
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 4.39,
+ "cost": 0.000633325,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn84020107_19220831e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "\n\nP\t2 3 3\nR\t2\t0.07 0.915 0.20 0.97\tD\tChicago market reports\tChicago\tof the 26th inst.\t\nR\t3\t0.79 0.675 0.95 0.825\tL\tTHE BROWNVILLE MARKETS.\tBrownville\tBROWNVILLE, August 28, 1879.\t\tLocal: paper's own town (Brownville); dealer-corrected live-stock, grain and produce lists.\n\tLIVE STOCK\tHogs\t\t$2 50@2 75\t\tb\t1\n\tLIVE STOCK\tSteers\tfair to choice\t2 50@2 75\t\tb\t1\n\tLIVE STOCK\tCows\tfat\t2 00@2 50\t\tb\t1\n\tGRAIN MARKET\tWheat\tchoice fall\t$ 70@ 70\t\tb\t1\n\tGRAIN MARKET\tWheat\tspring\t65@ 70\t\tb\t1\n\tGRAIN MARKET\tRye\t\t@ 25\t\tb\t1\n\tGRAIN MARKET\tBarley\t\t20@ 60\t\tb\t1\n\tGRAIN MARKET\tCorn\tin the ear\t@ 21\t\tb\t1\n\tGRAIN MARKET\tCorn\tshelled\t@ 22\t\tb\t1\n\tSTREET MARKET-PRODUCE\tCorn Meal\t\t$ 80@1 00\t1/2 100\tb\t1\n\tSTREET MARKET-PRODUCE\tButter\t\t10@12 1/2\t\tb\t1\n\tSTREET MARKET-PRODUCE\tEggs\t\t@ 10\t\tb\t1\n\tSTREET MARKET-PRODUCE\tLard\t\t7@ 10\t\tb\t1\n\tSTREET MARKET-PRODUCE\tPotatoes\t\t@ 25\t\tb\t1\n\tSTREET MARKET-PRODUCE\tApples\t\t1 00@1 25\t\tb\t1\n\tSTREET MARKET-PRODUCE\tOnions\t\t50\t\tb\t1\n\tSTREET MARKET-PRODUCE\tChickens\told\t2 00@2 25\tper dozen\tb\t1\n\tSTREET MARKET-PRODUCE\tChickens\tspring\t1 50@1 75\t\tb\t1\n\tSTREET MARKET-PRODUCE\tChickens\tdressed\t@ 5\t1/2 lb\tb\t1\n\tSTREET MARKET-PRODUCE\tTurkeys\tdressed\t7@ 8\t1/2 lb\tb\t1\n\tSTREET MARKET-PRODUCE\tWood\t\t3 25@5 00\t1/2 cord\tb\t1\n\tSTREET MARKET-PRODUCE\tHay\t\t4 50@5 00\t1/2 ton\tb\t1\nN\tChicago item on page 2 is a distant big-city report (no rows transcribed). The RETAIL MARKET sub-section under THE BROWNVILLE MARKETS (flour, sugar, coffee, tea, etc.) is store retail pricing and was skipped. Images 2 and 3 are overlapping views of the same page-3 column.",
  "usage": {
-  "prompt_tokens": 2433,
-  "completion_tokens": 16000,
-  "total_tokens": 18433,
-  "cost": 0.02271629,
+  "prompt_tokens": 3818,
+  "completion_tokens": 8593,
+  "total_tokens": 12411,
+  "cost": 0.01707136,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,22 +14,24 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.02271629,
-   "upstream_inference_prompt_cost": 0.00031629,
-   "upstream_inference_completions_cost": 0.0224
+   "upstream_inference_cost": 0.01707136,
+   "upstream_inference_prompt_cost": 0.00022908,
+   "upstream_inference_completions_cost": 0.01684228
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 7895,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Tenstorrent",
- "finish": "length",
- "seconds": 89.99,
- "cost": 0.02271629,
- "error": "empty reply",
+ "provider": "Wafer",
+ "finish": "stop",
+ "seconds": 14.45,
+ "cost": 0.01707136,
+ "error": null,
  "model": "qwen/qwen3.8-27b",
  "id": "ML_sn84020109_18790828e1",
- "extra": {}
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
 }

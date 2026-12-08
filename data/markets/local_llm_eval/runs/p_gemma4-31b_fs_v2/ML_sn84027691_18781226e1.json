@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.86 0.00 0.99 0.18\tL\tHOME MARKETS.\t\t\n\t\tHay\t\tchoice\t7 00\t\tu\t1\n\t\tBeans\t\t\t\t10 per bu\t\tu\t1\n\t\tRye\t\tnone offered\t\tu\t1\n\t\tApples\t\twholesale\t2@52\t\tu\t1\n\t\tApples\t\tRetail\t1\t\tu\t1\n\t\tApples\t\twholesale\t16c\t\tu\t1\n\t\tApples\t\tfor fresh\t2c\t\tu\t1\n\t\tLard\t\t\t\t7e per pound\t\tu\t1\n\t\tCheese\t\t\t\twholesale\t\tu\t1\n\t\tWheat\t\tNo. 2, No. 5\t63c\trejected\tu\t1\n\t\tWheat\t\tretail\t16c\t\tu\t1\n\t\tCorn\t\t\t\t24 per bushel\t\tu\t1\n\t\tPotatoes\t\twholesale\tEarly\t\t\tu\t1\n\t\tPotatoes\t\tPeach Bows\t\t\t\tu\t1\n\t\tFlour\t\twholesale\tGolden Eagle\t3 25\t\tu\t1\n\t\tFlour\t\twholesale\tDexter\t10 to 12\t\tu\t1\n\t\tFlour\t\twholesale\tWaldron W.\t2 75\t\tu\t1\n\t\tFlour\t\tXXX\t2 50\t\tu\t1\n\t\tButter\t\t\t\t12 1/8\t\tu\t1\n\t\tButter\t\t\t\t15 3/4c\t\tu\t1\n\t\tBran\t\t\t\t8 per ton\t\tu\t1\n\t\tShip Stuffs\t\t\t\t10 per ton\t\tu\t1\n\t\tCorn\t\tper bushel\t63-70c\tRetail\tu\t1\n\t\tPoultry-Chickens\t\t\t\t1 00@2 00\tretail\tu\t1\n\t\tPoultry-Chickens\t\t\t\t3 per dozen\t\tu\t1\n\t\tPoultry-Turkeys\t\t\t\tdressed, retail\t10c\t\tu\t1\n\t\tPoultry-Geese\t\t\t\t10c per pound\tdressed\tu\t1\n\t\tPoultry-Ducks\t\t\t\t25c each\t\tu\t1\n\t\tBloomcorn\t\t\t\t40 to 70 per ton\t\tu\t1\n\t\tBacon\t\t\t\t10c for side\t\tu\t1\n\t\tBacon\t\tcountry hams\t15c\t\tu\t1\n\t\tHides\t\t\t\t10 per pound\t\tu\t1\n\t\tCranberries\t\t\t\t6 00 per bbl\t\tu\t1\n\t\tOranges\t\t\t\t25 per bbl\t\tu\t1\nR\t2\t0.86 0.18 0.99 0.21\tL\tStock Market.\t\t\n\t\tBeef Cows\t\t2 1/2c\t\tu\t1\n\t\tBeef Steers\t\t2 3/4@3 1/4c\t\tu\t1\n\t\tVeal\t\t40c\t\tu\t1\n\t\tMutton\t\t\t\tu\t1\n\t\tHogs\t\t3 1/4 to 3 25 per cwt\tpaid by packers\tu\t1\nR\t2\t0.86 0.32 0.99 0.56\tD\tK.C. PRODUCE MARKET\tKansas City\t\t\t\nR\t2\t0.86 0.63 0.99 0.73\tD\tK.C. STOCK MARKET\tKansas City\t\t\t\nR\t2\t0.86 0.39 0.99 0.53\tD\tST. LOUIS PRODUCE PRODUCT MARKET\tSt. Louis\t\t\t\nR\t2\t0.86 0.47 0.99 0.61\tD\tST. LOUIS STOCK MARKET\tSt. Louis\t\t\t\nR\t2\t0.86 0.54 0.99 0.79\tD\tCHICAGO PRODUCE MARKET\tChicago\t\t\t\nR\t2\t0.86 0.58 0.99 0.64\tD\tCHICAGO STOCK MARKET\tChicago\t\t\t\nN\tThe \"Home Markets\" section contains some ambiguous pricing (e.g., \"16c\" for apples wholesale) and missing prices for some items. \"Stock Market\" is listed immediately under Home Markets.",
+ "usage": {
+  "prompt_tokens": 5751,
+  "completion_tokens": 950,
+  "total_tokens": 6701,
+  "cost": 0.000811475,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000811475,
+   "upstream_inference_prompt_cost": 0.000488475,
+   "upstream_inference_completions_cost": 0.000323
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 9.63,
+ "cost": 0.000811475,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn84027691_18781226e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

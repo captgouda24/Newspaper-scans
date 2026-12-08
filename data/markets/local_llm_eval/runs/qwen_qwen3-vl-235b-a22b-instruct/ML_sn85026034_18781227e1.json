@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.702 0.416 0.837 0.735\tL\tLocal Produce Market.\tFindlay, O.\tDecember 26, 1878.\t\t\n\t\tChickens\t4 cts.\t\tper\t\t1\n\t\tDucks\t4 cts.\t\tper\t\t1\n\t\tGeese\t4 cts.\t\tper\t\t1\n\t\tTurkeys\t6 cts.\t\tper\t\t1\n\t\tBacon\t4@6 cts. per lb.\tper lb.\t\t1\n\t\tShoulders\t4@6c per lb.\tper lb.\t\t1\n\t\tHams\t6@8c\tper\t\t1\n\t\tEggs\t18 cents\tper\t\t1\n\t\tButter\t6@12 cents\tper\t\t1\n\t\tHides, green\t4@5 cents\tper\t\t1\n\t\tHides, dry\t10 cents\tper\t\t1\n\t\tCalf\t6@8 cents\tper\t\t1\n\t\tSheep Pelts\t25c@75c\tper\t\t1\n\t\tTallow\t5 cents\tper\t\t1\n\t\tLard\t5c\tper\t\t1\n\t\tFlax seed\t$1 10.\tper\t\t1\n\t\tRags\t1 cent\tper\t\t1\n\t\tBeeswax\t20 cents\tper\t\t1\n\t\tTimothy Seed\t75@$1 00 per bu.\tper bu.\t\t1\n\t\tClover Seed\t6 per lb.\tper lb.\t\t1\n\t\tOats\t20 cents\tper\t\t1\n\t\tPotatoes\t40@50 cts. per bu.\tper bu.\t\t1\n\t\tDried apples\t2 per lb.\tper lb.\t\t1\nR\t3\t0.702 0.416 0.837 0.735\tL\tTo-day's Grain Market.\tFindlay, O.\tDecember 26, 1878.\t\t\n\t\tWheat\tNew No.1\t85c\tper bu.\t\t1\n\t\tNew Ear Corn\t36c per 100 lbs.\tper 100 lbs.\t\t1\n\t\tOats\t20c per bu.\tper bu.\t\t1\nN\t\"Local Produce Market\" and \"To-day's Grain Market\" are both local to Findlay, O. as stated in headings. Prices are paid by G. W. Myers at L. E. & L. Rv. elevators per grain market note.",
+ "usage": {
+  "prompt_tokens": 1555,
+  "completion_tokens": 611,
+  "total_tokens": 2166,
+  "cost": 0.00141001,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00141001,
+   "upstream_inference_prompt_cost": 0.00024911,
+   "upstream_inference_completions_cost": 0.0011609
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 11.34,
+ "cost": 0.00141001,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85026034_18781227e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

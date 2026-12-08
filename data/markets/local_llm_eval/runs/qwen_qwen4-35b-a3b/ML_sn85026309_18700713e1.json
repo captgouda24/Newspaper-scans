@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.12 0.11 0.88 0.62\tL\tThe Markets. URBANA RETAIL MARKETS.\tUrbana\t\tCAREFULLY CORRECTED EVERY WEEK BY S. L. P. STONE, GROCER AND PROVISION DEALER, URBANA, O.\tDealer's buying list set as a table; local.\n\t\tBarley\t\t\t80@90\t\tu\t1\n\t\tOats\t\t\t40@45\t\tu\t1\n\t\tCorn\tshelled\t75@80\t\tu\t1\n\t\tCorn\tcar\t75@80\t\tu\t1\n\t\tRye\t\t\t80@90\t\tu\t1\n\t\tWheat\twhite\t\t\tu\t0\n\t\tWheat\tred\t1,15\t\tu\t1\n\t\tWool\t\t\t35@40\t\tu\t1\n\t\tPeaches (dried)\t\t\t?@?\t\tu\t0\n\t\tApples (dried)\t\t\t?@?\t\tu\t0\n\t\tBeans\t\t\t2 50@ 4 00\t\tu\t1\n\t\tOnions\t\t\t75\t\tu\t1\n\t\tButter\t\t\t17@20\t\tu\t1\n\t\tBrooms\t\t\t5,00@6,00\t\tu\t1\n\t\tBeeswax\t\t\t25\t\tu\t1\n\t\tCheese\t\t\t18@20\t\tu\t1\n\t\tEggs\t\t\t14@15\t\tu\t1\n\t\tFlour\tsuperfine\t5,00\t\tu\t1\n\t\tFlour\textra family\t6,00\t\tu\t1\n\t\tFish\tmackerel\t15@20\t\tu\t1\n\t\tFish\tlake\t8@10\t\tu\t1\n\t\tDried beef\t\t\t28@30\t\tu\t1\n\t\tFlax Seed\t\t\t1,90\tper bu\tu\t1\n\t\tTimothy\t\t\t4,00\tper bu\tu\t1\n\t\tClover\t\t\t?\tper bu\tu\t0\n\t\tWood\tper Cord\t4,00@5,00\tper cord\tu\t1\n\t\tCoal\tper bu\t20@25\tper bu\tu\t1\n\t\tSheep pelts\t\t\t25@30\t\tu\t1\n\t\tApples (green)\t\t\t00@,00\t\tu\t0\n\t\tHams\t\t\t10@12\t\tu\t0\n\t\tSides\t\t\t16@18\t\tu\t1\n\t\tShoulders\t\t\t12@14\t\tu\t1\n\t\tLard\t\t\t16@18\t\tu\t1\n\t\tHay\t\t\t8@10\t\tu\t0\n\t\tSugar (refined)\t\t\t15@16\t\tu\t1\n\t\tSugar (brown)\t\t\t?@?\t\tu\t0\n\t\tMolasses (Orleans)\t\t\t1,25\t\tu\t1\n\t\tMolasses (Sorghum)\t\t\t1,00\t\tu\t1\n\t\tMolasses (Syrup)\t\t\t80@1 00\t\tu\t1\n\t\tRio Coffee\t\t\t20@30\t\tu\t1\n\t\tJava\t\t\t25\t\tu\t1\n\t\tImperial Tea\t\t\t1 00@2 00\t\tu\t1\n\t\tY. H. Tea\t\t\t1 00@2 00\t\tu\t1\n\t\tSalt\t\t\t2 40\t\tu\t1\n\t\tBran\t\t\t1 20\t\tu\t1\n\t\tShorts\t\t\t1 50\t\tu\t1\n\t\tMiddlings\t\t\t2,00\tper 100\tu\t1\n\t\tBeef\t\t\t10@18\t\tu\t1\n\t\tTallow\t\t\t8@10\t\tu\t1\n\t\tPotatoes new\t\t\t80@1,00\t\tu\t1\n\t\tMeal\t\t\t1,10\t\tu\t1\n\t\tChickens\t\t\t3,00@4,00\t\tu\t1\n\t\tRice\t\t\t12\t\tu\t1\n\t\tCoal Oil\t\t\t50\tper gal\tu\t1\n\t\tWhisky Com\t\t\t3,00@3,25\t\tu\t1\n\t\tBourbon\t\t\t4,00@7,00\t\tu\t1\n\t\tFeathers\t\t\t50@60\tper lb\tu\t1\nN\tThe \"PRICE LIST FOR BOOK BINDING\" below the market table is not a market report and was skipped. Several prices are unclear and marked ? or legible 0.",
  "usage": {
   "prompt_tokens": 1815,
-  "completion_tokens": 16000,
-  "total_tokens": 17815,
-  "cost": 0.0058689,
+  "completion_tokens": 10285,
+  "total_tokens": 12100,
+  "cost": 0.0038115,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,22 +14,24 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0058689,
+   "upstream_inference_cost": 0.0038115,
    "upstream_inference_prompt_cost": 0.0001089,
-   "upstream_inference_completions_cost": 0.00576
+   "upstream_inference_completions_cost": 0.0037026
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 9204,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Makora",
- "finish": "length",
- "seconds": 80.8,
- "cost": 0.0058689,
- "error": "empty reply",
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 86.7,
+ "cost": 0.0038115,
+ "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_sn85026309_18700713e1",
- "extra": {}
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
 }

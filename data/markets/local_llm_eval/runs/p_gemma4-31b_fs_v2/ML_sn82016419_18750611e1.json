@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 2\nN\tNo market reports found; only store advertisements and a legal notice.",
+ "usage": {
+  "prompt_tokens": 5435,
+  "completion_tokens": 22,
+  "total_tokens": 5457,
+  "cost": 0.000686855,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000686855,
+   "upstream_inference_prompt_cost": 0.000679375,
+   "upstream_inference_completions_cost": 7.48e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 2.48,
+ "cost": 0.000686855,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn82016419_18750611e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

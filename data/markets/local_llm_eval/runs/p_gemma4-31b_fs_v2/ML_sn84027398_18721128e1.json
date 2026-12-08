@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.48 0.69 0.61 0.98\tD\tCHICAGO\tChicago\tNovember 27, 1872\t\t\nR\t3\t0.58 0.69 0.61 0.83\tL\tDAVENPORT\tDavenport\tNOVEMBER 27, 1872\t\t\n\t\tWheat\tnew\t75@1.05\t\tb\t1\n\t\tCorn\t\t80@90\t\tb\t1\n\t\tOats\t\t15@20\t\tb\t1\n\t\tBarley\t\t25@70\t\tb\t1\n\t\tRye\t\t50@60\t\tb\t1\n\t\tButter\t\t20@22\t\tb\t1\n\t\tCattle\t\t3.00@4.00\t\tb\t1\n\t\tHog\tlive\t3.85@4.00\t\tb\t1\n\t\tPotatoes\t\t15@22\t\tb\t1\nR\t3\t0.65 0.69 0.61 0.83\tL\tMUCKINEY\tMuckinley\tNov. 27, 1872\t\t\n\t\tWheat\tnew\t75@1.00\t\tb\t1\n\t\tCorn\t\t20@25\t\tb\t1\n\t\tOats\t\t13@16\t\tb\t1\n\t\tOats\t\t16@17\t\tb\t1\n\t\tBarley\t\t40@70\t\tb\t1\n\t\tLard\t\t40@70\t\tb\t1\n\t\tPotatoes\tnew\t30@40\t\tb\t1\n\t\tHogs\tlive\t\tb\t1\nR\t3\t0.74 0.69 0.61 0.98\tL\tSTANWOOD\tStanwood\tNov. 27, 1872\t\t\n\t\tSpring wheat\tNo. 1\t1.15\t\tb\t1\n\t\tSpring wheat\tNo. 2\t95\t\tb\t1\n\t\tSpring wheat\tNo. 3\t85@90\t\tb\t1\n\t\tCorn\tin the ear\t18 cts\t\tb\t1\n\t\tCorn\tShelled\t20 do\t\tb\t1\n\t\tOats\tNo. 2\t15 do\t\tb\t1\n\t\tOats\tRejected\t12 do\t\tb\t1\n\t\tRye\t\t40 do\t\tb\t1\n\t\tBarley\tNo. 2\t45 do\t\tb\t1\n\t\tBarley\tNo. 3\t20 do\t\tb\t1\n\t\tPotatoes\t\t25 do\t\tb\t1\n\t\tTimothy\tmowed\t2.50\t\tb\t1\n\t\tHogs\tlive\t3.25@4.0\t\tb\t1\nN\tMuckinley market: Hogs live price is missing/unreadable. Stanwood market: \"do\" used for cents.",
+ "usage": {
+  "prompt_tokens": 5766,
+  "completion_tokens": 670,
+  "total_tokens": 6436,
+  "cost": 0.00074375,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00074375,
+   "upstream_inference_prompt_cost": 0.00051595,
+   "upstream_inference_completions_cost": 0.0002278
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 7.55,
+ "cost": 0.00074375,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn84027398_18721128e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

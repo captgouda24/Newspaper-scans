@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 7 8\nR\t1\t0.14 0.27 0.55 0.38\tD\tChicago Grain and Provisions.\tChicago\tOct. 9\t\t\nR\t1\t0.14 0.40 0.55 0.72\tD\tChicago Live Stock.\tChicago\tOct. 9\t\t\nR\t1\t0.14 0.74 0.55 0.92\tD\tKansas City Live Stock.\tKansas City\tOct. 9\t\t\nR\t7\t0.10 0.33 0.90 0.38\tL\tMarkets\tRoss\t\t\t\n\t\tMarkets\tCorn\t31½c\t\tu\t1\n\t\tMarkets\toats\t18c\t\tu\t1\n\t\tMarkets\twheat\t61½c\t\tu\t1\n\t\tMarkets\tbarley\tup to 42c\t\tu\t1\nR\t8\t0.10 0.37 0.90 0.64\tL\tSouth Omaha Live Stock.\tSouth Omaha\tOct. 9\t\tStock-yard report for South Omaha (Omaha stockyards); treated as local.\n\t\tCattle\tnative beef steers\t\t$4.40@5.60\t\tu\t1\n\t\tCattle\twestern steers\t\t$4.00@4.75\t\tu\t1\n\t\tCattle\tTexas steers\t\t$3.0@3.75\t\tu\t1\n\t\tCattle\tcows and heifers\t\t$3.0@3.75\t\tu\t1\n\t\tCattle\tcanners\t\t$1.50@2.90\t\tu\t1\n\t\tCattle\tstockers and feeders\t\t$3.00@4.25\t\tu\t1\n\t\tCattle\tcalves\t\t$2.50@5.75\t\tu\t1\n\t\tCattle\tbulls, stags, etc.\t\t$2.25@4.00\t\tu\t1\n\t\tSheep\theavy\t\t$5.00@5.05\t\tu\t1\n\t\tSheep\tmixed\t\t$5.02½@5.05\t\tu\t1\n\t\tSheep\tlight\t\t$5.02½@5.10\t\tu\t1\n\t\tSheep\tpigs\t\t$3.75@5.00\t\tu\t1\n\t\tSheep\tbulk of sales\t\t$5.00@5.05\t\tu\t1\n\t\tSheep\twestern muttons\t\t$3.50@4.00\t\tu\t1\n\t\tSheep\tstock sheep\t\t$3.25@3.75\t\tu\t1\n\t\tSheep\tlambs\t\t$4.00@4.85\t\tu\t1\nN\tImage 1 contains only distant city market reports (Chicago, Kansas City). Image 2 'Markets' line is a brief local price note for Ross. Image 3 South Omaha Live Stock is a stock-yard report, recorded as local.",
+ "usage": {
+  "prompt_tokens": 4074,
+  "completion_tokens": 3155,
+  "total_tokens": 7229,
+  "cost": 0.00138024,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00138024,
+   "upstream_inference_prompt_cost": 0.00024444,
+   "upstream_inference_completions_cost": 0.0011358
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2443,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 14.29,
+ "cost": 0.00138024,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87057934_19001011e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

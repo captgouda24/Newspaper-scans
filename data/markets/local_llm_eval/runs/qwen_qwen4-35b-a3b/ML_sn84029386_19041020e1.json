@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t5\t0.50 0.75 0.665 0.94\tL\tLocal Markets.\t\t\t\tCrop cuts off left edge of column; commodity names reconstructed from visible suffixes.\n\t\tButter good\t\t\t14\t\tu\t1\n\t\tEggs per doz.\t\t\t15\t\tu\t1\n\t\tHens\t\t\t3\t\tu\t1\n\t\tDucks and geese\t\t\t8\t\tu\t1\n\t\tFlour per 100 lbs.\t\t\t1 30 @ 1 40\t\tu\t1\n\t\tHogs per 100 lbs\t\t\t4 75 @ 5 10\t\tu\t1\n\t\tCows per 100 lbs\t\t\t2 00 @ 3 00\t\tu\t1\n\t\tSteers per 100 lbs\t\t\t2 00 @ 3 50\t\tu\t1\n\t\tSheep on foot\t\t\t3 00 @ 4 00\t\tu\t1\n\t\tPotatoes\t\t\t60\t\tu\t1\n\t\tWheat\tNo. 2\t94\t\tu\t1\n\t\tWheat\tNo. 3\t90 @ 92\t\tu\t1\n\t\tWheat\tNo. 4\t80 @ 87\t\tu\t1\n\t\tWheat\trejected\t62 @ 75\t\tu\t1\n\t\tCorn\t\t\t?8\t\tu\t1\n\t\tRye\t\t\t55\t\tu\t1\n\t\tOats\t\t\t30\t\tu\t1\nR\t5\t0.485 0.925 0.661 0.97\tD\tBUTTER MARKET.\tKansas City; Chicago\t\t\t\tDistant-city butter prices (Kansas City, Chicago).\nR\t8\t0.49 0.60 0.67 1.00\tD\tMARKETS BY TELEGRAPH.\tKansas City; St. Louis; Chicago\t\t\t\tLive Stock, Grain and Produce dispatches from distant cities.\nN\tCrop cuts off left edge of Local Markets column; names reconstructed. Corn price digit unclear (38 or 58), given as ?8.",
  "usage": {
   "prompt_tokens": 3858,
-  "completion_tokens": 16000,
-  "total_tokens": 19858,
-  "cost": 0.00599148,
+  "completion_tokens": 12536,
+  "total_tokens": 16394,
+  "cost": 0.00474444,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,22 +14,24 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.00599148,
+   "upstream_inference_cost": 0.00474444,
    "upstream_inference_prompt_cost": 0.00023148,
-   "upstream_inference_completions_cost": 0.00576
+   "upstream_inference_completions_cost": 0.00451296
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 12032,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Makora",
- "finish": "length",
- "seconds": 67.85,
- "cost": 0.00599148,
- "error": "empty reply",
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 35.65,
+ "cost": 0.00474444,
+ "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_sn84029386_19041020e1",
- "extra": {}
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
 }

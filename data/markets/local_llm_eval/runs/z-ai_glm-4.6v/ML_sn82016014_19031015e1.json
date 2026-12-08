@@ -1,8 +1,37 @@
 {
- "ok": false,
- "error": "ConnectionResetError: [Errno 104] Connection reset by peer",
- "seconds": 128.75458693504333,
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.147 0.732 0.314 1.0\tL\tTopeka Markets.\tTopeka\tOct. 15\t[Furnished by S. E. Lux, successor to W. O. Anderson & Co., 210 Kansas ave nue.]\t\n\tHOGS\tHogs\tMIXED\t$5.15@5.55\tper cwt\tu\t1\n\tHOGS\tHogs\tHEAVY\t5.10@5.20\tper cwt\tu\t1\n\tHOGS\tHogs\tLIGHT\t5.35@5.45\tper cwt\tu\t1\n\tDRY LOT CATTLE\tCattle\tSTEERS\t$3.50@3.25\tper cwt\tu\t1\n\tDRY LOT CATTLE\tCattle\tCOWS AND HEIFERS\t3.00@3.50\tper cwt\tu\t1\n\tGRASS CATTLE\tCattle\tCOWS\t$2.50@2.75\tper cwt\tu\t1\n\tGRASS CATTLE\tCattle\tHEIFERS\t2.50@3.25\tper cwt\tu\t1\n\tCALVES\tCalves\tVEAL CALVES\t$2.50@3.25\tper cwt\tu\t1\n\tGRAIN\tWheat\tNO. 2\t65c\tper bu\tu\t1\n\tGRAIN\tWheat\tNO. 3\t62@63c\tper bu\tu\t1\n\tGRAIN\tCorn\tWHITE\t38c\tper bu\tu\t1\n\tGRAIN\tCorn\tYELLOW AND MIXED\t38c\tper bu\tu\t1\n\tGRAIN\tOats\tNO. 2\t39c\tper bu\tu\t1\n\tGRAIN\tOats\tNO. 3\t29c\tper bu\tu\t1\n\tFRUITS AND VEGETABLES\tPeaches\tColorado\t$1.10\tper box\tu\t1\n\tFRUITS AND VEGETABLES\tQuinces\tCalifornia\t1.60\tper box\tu\t1",
+ "usage": {
+  "prompt_tokens": 4779,
+  "completion_tokens": 4123,
+  "total_tokens": 8902,
+  "cost": 0.0049639,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 722,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0049639,
+   "upstream_inference_prompt_cost": 0.0012532,
+   "upstream_inference_completions_cost": 0.0037107
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3671,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 101.14,
+ "cost": 0.0049639,
+ "error": null,
  "model": "z-ai/glm-4.6v",
  "id": "ML_sn82016014_19031015e1",
- "extra": {}
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
 }

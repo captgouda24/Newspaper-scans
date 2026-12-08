@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.17 0.22 0.61 0.55\tL\tSt. Clairsville Retail Market.\tSt. Clairsville\tCorrected by Carroll & Giffin\t\t\n\t\twheat flour\t\t$8 25\tbbl\tu\t1\n\t\tBuckwheat flour\t\t4½c\t\tu\t1\n\t\tWheat\t\t$1 15\tbush.\tu\t1\n\t\tCorn\t\t70c\tbush.\tu\t1\n\t\tCorn meal\t\t80c\tbush.\tu\t1\n\t\tOats\t\t45c\tbushel\tu\t1\n\t\tClover seed\t\t$7 75\tbush.\tu\t1\n\t\tTimothy seed\t\t$6\tbus.\tu\t1\n\t\tHay\t\t$8 00\tton\tu\t1\n\t\tPotatoes\t\t$1 20\tbush.\tu\t1\n\t\tOnions\t\t$1 20\tbush.\tu\t1\n\t\tDried apples\t\t8c\t\tu\t1\n\t\tDried peaches\t\t15c\t\tu\t1\n\t\tHams\t\t15c\t\tu\t1\n\t\tSides\t\t13c\t\tu\t1\n\t\tShoulders\t\t12c\t\tu\t1\n\t\tFish—Mackerel\tNo. 2\t$8 00\thalf bbl\tu\t1\n\t\tFish—Mackerel\tNo. 2\t$6 50\thalf bbl\tu\t1\n\t\tLake Herring\t\t$4 50\thalf bbl\tu\t1\n\t\tButter\t\t28c\t\tu\t1\n\t\tEggs\t\t15c\tdoz.\tu\t1\n\t\tLard\t\t15c\t\tu\t1\n\t\tCheese\t\t20@25c\t\tu\t1\n\t\tTallow\t\t8@10cts.\t\tu\t1\n\t\tBees Wax\t\t40c\t\tu\t1\n\t\tFeathers\t\t75c\t\tu\t1\n\t\tCoffee\t\t20@23c\t\tu\t1\n\t\tSugar N. O.\t\t12½@15c\t\tu\t1\n\t\tSugar White\t\t16½@18c\t\tu\t1\n\t\tTea\t\t$1 25@1 85\t\tu\t1\n\t\tRice\t\t10c\t\tu\t1\n\t\tN. O. Molasses\t\t$1 00\tgallon\tu\t1\n\t\tSalt\t\t$2 50\tbbl\tu\t1\nR\t3\t0.17 0.56 0.61 0.75\tD\tPittsburgh Produce Market.\tPittsburgh\t\t\t\nR\t3\t0.17 0.76 0.61 0.88\tD\tBaltimore Market\tBaltimore\t\t\t\nN\tSt. Clairsville report is a retail list. Pittsburgh and Baltimore reports are distant.",
+ "usage": {
+  "prompt_tokens": 5452,
+  "completion_tokens": 689,
+  "total_tokens": 6141,
+  "cost": 0.00071096,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00071096,
+   "upstream_inference_prompt_cost": 0.0004767,
+   "upstream_inference_completions_cost": 0.00023426
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 6.59,
+ "cost": 0.00071096,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85026241_18710316e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

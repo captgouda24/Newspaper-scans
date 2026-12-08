@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.498 0.0 0.7 0.395\tL\tDenison Local Markets.\tDenison\t\t\t\n\t\tWheat\t\t55c\tper bu\tb\t1\n\t\tCorn\t\t34c\tper bu\tb\t1\n\t\tOats\t\t27c\tper bu\tb\t1\n\t\tHogs\t\t6.00\tper cwt\tb\t1\n\t\tEggs\t\t13\tper doz\tb\t1\n\t\tButter\t\t11\tper lb\tb\t1\nR\t1\t0.51 0.09 0.67 0.44\tD\tLatest Chicago Markets.\tChicago\tCHICAGO, May 15, 1903\t\t\nN\tImages 1 and 2 show the same page section; Image 2 is a zoomed crop of Image 1. The local market is for Denison, IA (paper's town). Chicago is distant.",
+ "usage": {
+  "prompt_tokens": 2411,
+  "completion_tokens": 226,
+  "total_tokens": 2637,
+  "cost": 0.00085827,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00085827,
+   "upstream_inference_prompt_cost": 0.00042887,
+   "upstream_inference_completions_cost": 0.0004294
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 4.92,
+ "cost": 0.00085827,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84038095_19030516e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

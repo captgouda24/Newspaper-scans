@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.40 0.25 0.55 0.56\tL\tIOLA MARKET.\tIola\t\tFullwoudy section; local market report for Iola, Kansas\t\n\t\tCattle and Hogs\tLive hogs\t6 25\t\tb\t1\n\t\tCattle and Hogs\tDressed hogs\t7.00\t\tb\t1\n\t\tCattle and Hogs\tMilch cows\t20 00@30 00\t\tb\t1\n\t\tCattle and Hogs\tFat cattle\t2 00@2 50\t\tb\t1\n\t\tGrain\tWheat, best\t$1 00\t\tb\t1\n\t\tGrain\tWheat, 2nd best\t75c\t\tb\t1\n\t\tGrain\tCorn\t20 c\t\tb\t1\n\t\tGrain\tOats\t20 c\t\tb\t1\n\t\tProduce\tGreen Apples\t$1.00@150\t\tb\t1\n\t\tProduce\tBeans (Dry)\t1.00@1.25\t\tb\t1\n\t\tProduce\tBeets\t50 c\t\tb\t1\n\t\tProduce\tTurnips\t15 c\t\tb\t1\n\t\tProduce\tButter, 1st quality\t12½ c\t\tb\t1\n\t\tProduce\tButter, 2d quality\t10 c\t\tb\t1\n\t\tProduce\tIrish potatoes\t20 c\t\tb\t1\n\t\tProduce\tEggs\t8 c\t\tb\t1\n\t\tProduce\tChickens, live, per dozen\t2 00\t\tb\t1\n\t\tHides\tGreen\t4 c\t\tb\t1\n\t\tHides\tDry flint\t10 c\t\tb\t1\n\t\tWood\tHickory\t3 00@3 50\t\tb\t1\n\t\tSalt\tOhio River\t2 50\t\tb\t1\n\t\tSalt\tSaginaw\t2 65\t\tb\t1\n\t\tProvisions at Retail—Flour\tIola Mills, XXXX, per 100 lbs.\t4 00\t\tb\t1\n\t\tProvisions at Retail—Flour\tIola Mills, XXX, per 100 lbs.\t3 25\t\tb\t1\n\t\tProvisions at Retail—Flour\tChoice Spring\t\t4 00\t\tb\t1\n\t\tProvisions at Retail—Flour\tGraham Flour\t\t4 00\t\tb\t1\n\t\tProvisions at Retail—Flour\tCorn meal per 100 pounds\t1 00\t\tb\t1\n\t\tProvisions at Retail—Flour\tSalt pork, per pound\t16 c\t\tb\t1\n\t\tProvisions at Retail—Flour\tSugar cured hams\t17 c\t\tb\t1\n\t\tProvisions at Retail—Flour\tChoice steak\t10 c\t\tb\t1\n\t\tCoffee\tBest Rio, per pound\t.28½ c\t\tb\t1\n\t\tCoffee\tSecond Rio per pound\t.26½ c\t\tb\t1\n\t\tTea\tImperial\t50@1 40\t\tb\t1\n\t\tTea\tGunpowder\t.1 25@1 5 .\t\tb\t1\n\t\tTea\tJapan\t1 00\t\tb\t1\n\t\tSugar\tA\t12½ c\t\tb\t1\n\t\tSugar\tEx C\t12¼ c\t\tb\t1\n\t\tSugar\tXXX\t11¼ c\t\tb\t1\n\t\tSugar\tNew Orleans\t11 c\t\tb\t1\n\t\tMolasses\tSugar house molasses\t65@80 c\t\tb\t1\n\t\tMolasses\tGolden Syrup\t1 00\t\tb\t1\n\t\tMolasses\tNew Orleans\t1 00\t\tb\t1\n\t\tMolasses\tSorghum\t50 c\t\tb\t1\n\t\tMiscellaneous\tCoal oil per gallon\t25 c\t\tb\t1\n\t\tMiscellaneous\tStone ware per gallon\t12½@15\t\tb\t1\n\t\tMiscellaneous\tFruit jars, glass, per dozen\t.1 50@3 00\t\tb\t1\nN\tAll prices are listed as paid by local dealers (implied by context). No explicit “per” unit is printed for most items except where noted. Some prices use fractions (12½, 28½) and ranges (20 00@30 00). The “Tea” line for Gunpowder has a trailing period after “1 5 .” — transcribed as printed. “Provisions at Retail—Flour” is a subheading; prices under it are for retail goods but included as they are part of the local market report.",
+ "usage": {
+  "prompt_tokens": 7706,
+  "completion_tokens": 1100,
+  "total_tokens": 8806,
+  "cost": 0.00306058,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00306058,
+   "upstream_inference_prompt_cost": 0.00097058,
+   "upstream_inference_completions_cost": 0.00209
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 18.4,
+ "cost": 0.00306058,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn83040340_18760219e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

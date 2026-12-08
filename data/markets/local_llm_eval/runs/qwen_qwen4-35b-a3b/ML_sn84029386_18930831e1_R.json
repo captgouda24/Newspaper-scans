@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.33 0.86 0.46 0.98\tL\tABILENE MARKETS.\tAbilene\tAugust 31, 1893\t\t\n\t\t?utter\tgood\t15 @ 20\t\tu\t1\n\t\t?ings\t\t10\tper doz\tu\t1\n\t\t?oung chickens\t\t8\tper\tu\t1\n\t\tturkeys\t\t9\tper lb silve\tu\t1\n\t\t?oes\t\t60\t\tu\t0\n\t\t?lour\t\t1 80 @ 2 50\tper l oa\tu\t0\n\t\t?rs\t\t4 25 @ 4 50\tper 100 lbs\tu\t0\n\t\t?tows\t\t1 5? @ 2 3?\tper 100 lbs\tu\t0\n\t\t?hers\t\t2 50 @ 3 25\tper 100 lbs\tu\t0\n\t\tWheat\tNo. 2, soft\t46\t\tu\t1\n\t\tWheat\tNo. 3, soft\t42\t\tu\t1\n\t\tWheat\tNo. 2, hard\t45\t\tu\t1\n\t\tWheat\tNo. 3\t40\t\tu\t1\n\t\tCorn\t\t25\t\tu\t1\n\t\tRye\t\t33\t\tu\t1\n\t\tOats\t\t\tu\t0\nN\tLeft edge of the crop cuts the first letters of several commodity lines (transcribed with ?); some prices partly illegible; Oats price cut off at bottom of crop.",
  "usage": {
   "prompt_tokens": 1252,
-  "completion_tokens": 16000,
-  "total_tokens": 17252,
-  "cost": 0.00583512,
+  "completion_tokens": 7874,
+  "total_tokens": 9126,
+  "cost": 0.00290976,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,22 +14,24 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.00583512,
+   "upstream_inference_cost": 0.00290976,
    "upstream_inference_prompt_cost": 7.512e-05,
-   "upstream_inference_completions_cost": 0.00576
+   "upstream_inference_completions_cost": 0.00283464
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 7499,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Featherless",
- "finish": "length",
- "seconds": 49.88,
- "cost": 0.00583512,
- "error": "empty reply",
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 46.5,
+ "cost": 0.00290976,
+ "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_sn84029386_18930831e1_R",
- "extra": {}
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
 }

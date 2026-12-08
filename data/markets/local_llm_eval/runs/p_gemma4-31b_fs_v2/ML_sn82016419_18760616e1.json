@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t3\t0.05 0.60 0.15 0.63\tL\t\tEmporia\t1876-06-16\t\tShort item listing produce prices\n\t\tCorn\t\t20 to 28cts\t\tu\t1\n\t\tWheat\t\t50 to 90\t\tu\t1\n\t\tOats\t\t15cts\t\tu\t1\n\t\tButter\t\t10 to 12½\t\tu\t1\n\t\tEggs\t\t10 to 12½\t\tu\t1\n\t\tPotatoes\tnew\t40 cents per peck\t\tu\t1\n\t\tGreen peas\t\t30cts per peck\t\tu\t1\n\t\tStrawberries\t\tbelow 25cts, per quart\t\tu\t1\nN\tPrices for wheat, butter, and eggs are listed without explicit units, though cents are implied by the surrounding context.",
+ "usage": {
+  "prompt_tokens": 5775,
+  "completion_tokens": 198,
+  "total_tokens": 5973,
+  "cost": 0.000757195,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000757195,
+   "upstream_inference_prompt_cost": 0.000689875,
+   "upstream_inference_completions_cost": 6.732e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 3.44,
+ "cost": 0.000757195,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn82016419_18760616e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

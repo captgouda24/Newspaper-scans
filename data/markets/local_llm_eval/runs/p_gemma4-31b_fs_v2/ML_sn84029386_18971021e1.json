@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 7 9\nR\t7\t0.64 0.63 0.83 0.94\tL\tABILENE MARKETS.\tAbilene\tOct. 21, 1897\t\t\n\t\tButter\t\t10 @ 15\t\tu\t1\n\t\tEggs\t\t11\tper doz\tu\t1\n\t\tHens\t\t4½\t\tu\t1\n\t\tSpring Chickens\t\t4½\t\tu\t1\n\t\tDucks and geese\t\t5\t\tu\t1\n\t\tTurkeys\t\tper lb\tu\t1\n\t\tNew Potatoes\t\t60 @ 75\tper bu\tu\t1\n\t\tFlour\t\t2 20 @ 2 40\tper 100 lbs\tu\t1\n\t\tHogs\t\t10 @ 3 20\tper 100 lbs\tu\t1\n\t\tCows\t\t2 75 @ 3 00\tper 100 lbs\tu\t1\n\t\tSteers\t\t3 50 @ 4 00\tper 100 lbs\tu\t1\n\t\tSheep\t\t2 00 @ 3 00\ton foot\tu\t1\n\t\tNew wheat\tNo. 2\t\t74\t\tu\t1\n\t\tNew wheat\tNo. 3\t\t70\t\tu\t1\n\t\tCorn\t\t20 @ 25\t\tu\t1\n\t\tRye\t\t20 @ 25\t\tu\t1\n\t\tOats\t\t15 @ 17\t\tu\t1\nR\t7\t0.83 0.63 0.85 0.85\tL\tBUTTER MARKET.\tDickinson county\tOct. 21, 1897\t\t\n\t\tButter\t\t1½ cents less than New York\tper lb\tu\t1\n\t\tButter\t\t1¼ cents less than Chicago\tper lb\tu\t1\nR\t7\t0.85 0.63 0.87 0.85\tD\tKANSAS CITY\tKansas City\t\t\t\nR\t7\t0.86 0.63 0.88 0.85\tD\tCHICAGO\tChicago\t\t\t\nR\t7\t0.87 0.63 0.89 0.85\tD\tNEW YORK\tNew York\t\t\t\nN\tTurkeys price is missing. Butter Market section describes prices relative to other markets.",
+ "usage": {
+  "prompt_tokens": 5749,
+  "completion_tokens": 546,
+  "total_tokens": 6295,
+  "cost": 0.000673865,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000673865,
+   "upstream_inference_prompt_cost": 0.000488225,
+   "upstream_inference_completions_cost": 0.00018564
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 3.98,
+ "cost": 0.000673865,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn84029386_18971021e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

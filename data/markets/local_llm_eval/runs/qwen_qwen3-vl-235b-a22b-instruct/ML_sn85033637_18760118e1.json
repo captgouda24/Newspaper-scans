@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.744 0.0 0.931 0.203\tL\tMARKETS.\tHillsdale\tJanuary 17, 1875.\t\t\n\t\tWheat\tNo. 1 Treadwell\t1 15@1 20\tper bu\tb\t1\n\t\tWheat\tNo. 2 White\t1 00@1 05\tper bu\tb\t1\n\t\tWheat\tRed\t1 10@1 12\tper bu\tb\t1\n\t\tBuckwheat\t\t50\tper bu\tb\t1\n\t\tOats\t\t20@25\tper bu\tb\t1\n\t\tCorn, Shelled\t\t40\tper bu\tb\t1\n\t\tCorn, Ears\t\t20\tper bu\tb\t1\n\t\tRye\t\t75\tper bu\tb\t1\n\t\tTimothy Seed\t\t2 00\tper bu\tb\t1\n\t\tClover Seed\t\t7 00\tper bu\tb\t1\n\t\tBeans\t\t50@1 00\tper bu\tb\t1\n\t\tPotatoes\t\t20\tper bu\tb\t1\n\t\tPork, Dressed\t7 00@7 50\tper 100 lbs\tb\t1\n\t\tPork, Live\t5 00@5 50\tper 100 lbs\tb\t1\n\t\tButter\t\t15@20\tper lb\tb\t1\n\t\tLard\t\t12\tper lb\tb\t1\n\t\tTallow\t\t8\tper lb\tb\t1\n\t\tCheese\t\t15\tper lb\tb\t1\n\t\tEggs\t\t20\tper doz\tb\t1\n\t\tCranberries, per bushel\t2 25@3 00\tper bu\tb\t1\n\t\tDried Apples\t\t7@8\tper lb\tb\t1\n\t\tDried Peaches\t\t14@16\tper lb\tb\t1\n\t\tTurkeys\t\t12\tper lb\tb\t1\n\t\tChickens\t\t10\tper lb\tb\t1\n\t\tWood, Beech and Maple\t4 00@4 50\tper cord\tb\t1\n\t\tGreen Hides\t\t6@7\tper lb\tb\t1\n\t\tCalf Hides\t\t11\tper lb\tb\t1\nR\t3\t0.75 0.19 0.87 0.26\tD\tTOLEDO MARKET.\tToledo\tJan. 15.\t\t\nR\t3\t0.75 0.26 0.87 0.33\tD\tCHICAGO MARKET.\tChicago\tJan. 17.\t\t\nN\tNew York Market section is present but not transcribed as it is a distant market report.",
+ "usage": {
+  "prompt_tokens": 3093,
+  "completion_tokens": 660,
+  "total_tokens": 3753,
+  "cost": 0.00182609,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00182609,
+   "upstream_inference_prompt_cost": 0.00057209,
+   "upstream_inference_completions_cost": 0.001254
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 11.22,
+ "cost": 0.00182609,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85033637_18760118e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

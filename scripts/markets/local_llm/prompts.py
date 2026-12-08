@@ -5,6 +5,7 @@ against the Opus gold run (score_transcribe.py --ref claude_cli_opus).
 
   v1  production reader rules + compact TSV spec (common.RULES), unchanged
   v2  v1 + a checklist aimed at the open-model failure modes seen in the first runs
+  fs_<v>  variant <v> with two worked examples (images + Opus reading) as earlier turns (common.FEWSHOT)
   v3  v2 + "read first, then write": the model first copies every line of each report verbatim (in a block the
       parser ignores), then writes the TSV from that copy
 """

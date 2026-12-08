@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.33 0.44 0.86 0.98\tD\tCincinnati Marktbiericht\tCincinnati\t13. Oktober 1879\t\t\nR\t3\t0.82 0.33 0.91 0.86\tD\tPittsburger Viehmarkt\tPittsburgh\t13. Okt.. 1879\t\t\nR\t3\t0.92 0.33 1.0 0.98\tL\tColumbus Marktthebericht\tColumbus\t14. Okt 1879\t\t\n\t\tMehl\t\t$6.00—6.50\t\tu\t1\n\t\tWeizen\t\t$1.00—$1.05\t\tu\t1\n\t\tKorn\t\t40—45 Cts.\t\tu\t1\n\t\tRoggen\t\t60—65\t\tu\t1\n\t\tHafer\t\t30—35\t\tu\t1\n\t\tWhisty\t\t$1.50—3.00\t\tu\t1\n\t\tSalzpr.Faß\t1,45—1.35\t\tu\t1\n\t\tKartoffeln\t\t60—70 Cts.\t\tu\t1\n\t\tEier\t\t15—18\t\tu\t1\n\t\tButter\t\t18—20\t\tu\t1\n\t\tSchinken\t\t10—12\t\tu\t1\n\t\tSchultern\t\t6—8\t\tu\t1\n\t\tSchmalz\t\t6—8\t\tu\t1\n\t\tHeu\t\t$12.00-14.00\t\tu\t1\nR\t3\t0.87 0.33 0.95 0.98\tD\tNew Yorker Geldmarkt\tNew York\tam 13. Okt. 1879\t\t\nN\tReports are in German. \"Cincinnati Marktbiericht\" and \"Pittsburger Viehmarkt\" are distant. \"New Yorker Geldmarkt\" is a financial market (bonds), not a produce market. \"Columbus Marktthebericht\" is treated as local based on the newspaper's likely region (Ohio).",
+ "usage": {
+  "prompt_tokens": 6414,
+  "completion_tokens": 485,
+  "total_tokens": 6899,
+  "cost": 0.00076185,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00076185,
+   "upstream_inference_prompt_cost": 0.00059695,
+   "upstream_inference_completions_cost": 0.0001649
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 4.6,
+ "cost": 0.00076185,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn85025948_18791016e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

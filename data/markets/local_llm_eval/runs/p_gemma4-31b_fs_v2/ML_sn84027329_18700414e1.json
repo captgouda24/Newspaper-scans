@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.11 0.73 0.49 0.95\tL\tOSKALOSA PRICE CURRENT.\tOskaloosa\tApril 12, 1870\tCorrected weekly by B. Moore, and Producers dealers\t\n\t\tWheat\tper bu\t\t$1.25@1.30\t\tb\t1\n\t\tWheat\tFall\t\t1.20\t\tb\t1\n\t\tWheat\tExtra Spring\t\t2.00@2.25\t\tb\t1\n\t\tWheat\tSpring\t\t2.00@2.25\t\tb\t1\n\t\tBuckwheat\tper bu\t\t1.00@1.20\t\tb\t1\n\t\tRye\t\t1.10\t\tb\t1\n\t\tCorn\tper bu\t\t80\t\tb\t1\n\t\tCorn Meal\t\t35.00\t\tb\t1\n\t\tOats\t\t40\t\tb\t1\n\t\tButter\tper lb\t\t12@14\t\tb\t1\n\t\tPotatoes\tper bushel\t\t25@30\t\tb\t1\n\t\tCandles\tper lb\t\t10\t\tb\t1\n\t\tEggs\t\t60\t\tb\t1\n\t\tStraw\tper ton\t\t1.00\t\tb\t1\n\t\tCracker\t\t10\t\tb\t1\n\t\tCoffee\tfine, per lb\t\t50\t\tb\t1\n\t\tCoffee\tcommon, per lb\t\t40\t\tb\t1\n\t\tSugar\tper lb\t\t1.50@2.00\t\tb\t1\n\t\tSugar\tdried, per bushel\t\t3.00@4.00\t\tb\t1\n\t\tSugar\tper lb\t\t1.25\t\tb\t1\n\t\tRaisins\tper lb\t\t10@12\t\tb\t1\n\t\tFish\tCod, per lb\t\t10½@12½\t\tb\t1\n\t\tFish\tMackerel, per lb\t\t12@15\t\tb\t1\n\t\tFish\tyoung pork, per doz\t\t1.25\t\tb\t1\n\t\tHams\tper lb\t\t15\t\tb\t1\n\t\tBacon\tper lb\t\t15\t\tb\t1\n\t\tLard\tper lb\t\t15\t\tb\t1\n\t\tLard\trosinless, per lb\t\t15\t\tb\t1\n\t\tLard\tgolden syrup, per lb\t\t1.00@1.50\t\tb\t1\n\t\tSugar\tper lb\t\t11½\t\tb\t1\n\t\tSugar\tsmoking, per lb\t\t12\t\tb\t1\n\t\tSoap\tper lb\t\t3.00@3.50\t\tb\t1\n\t\tSalt\tbarrel\t\t4.00@5.00\t\tb\t1\n\t\tSalt\tper lb\t\t5\t\tb\t1\n\t\tBeef\tcalve coats, per lb\t\t6\t\tb\t1\n\t\tBeef\ttimothy, per lb\t\t8\t\tb\t1\n\t\tBeef\tdecided\t\t8\t\tb\t1\n\t\tBeef\tdressed, per lb\t\t7\t\tb\t1\n\t\tBeef\tchoice, per bushel\t\t3.00@12.00\t\tb\t1\n\t\tBeef\tper lb\t\t6\t\tb\t1\n\t\tOil Carbon, per gal\t\t5.00\t\tb\t1\n\t\tOil Carbon, per lb\t\t6.00@6.25\t\tb\t1\nR\t2\t0.11 0.95 0.49 0.95\tD\tCHICAGO MARKET.\tChicago\t\t\t\nR\t2\t0.11 0.95 0.49 0.95\tD\tCHIQUGO LIVE STOCK.\tChicago\t\t\t\nN\tThe \"Chicago Market\" and \"Chiqugo Live Stock\" reports are distant. In the local report, some items like \"Sugar\" and \"Beef\" are repeated with different grades/units. \"Chiqugo\" is transcribed as printed.",
+ "usage": {
+  "prompt_tokens": 5117,
+  "completion_tokens": 871,
+  "total_tokens": 5988,
+  "cost": 0.000730965,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000730965,
+   "upstream_inference_prompt_cost": 0.000434825,
+   "upstream_inference_completions_cost": 0.00029614
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 8.24,
+ "cost": 0.000730965,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn84027329_18700414e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

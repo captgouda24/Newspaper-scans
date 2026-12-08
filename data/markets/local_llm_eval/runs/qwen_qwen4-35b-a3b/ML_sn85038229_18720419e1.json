@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.55 0.77 0.66 0.96\tL\tFREMONT RETAIL MARKET.\tFremont\t\t\n\tRetail price list for the paper's own town (Fremont); treated as local under \"<Town> Markets\". Range separators printed as \"a\" are transcribed as \"@\".\n\t\tPRODUCE\tCheese\t\t13c\t\tu\t1\n\t\tPRODUCE\tButter\t\t18c\t\tu\t1\n\t\tPRODUCE\tEggs\t\t12½c\t\tu\t1\n\t\tPRODUCE\tLard\t\t6c\tby the keg\tu\t1\n\t\tPRODUCE\tLard\tat retail\t8c\t\tu\t1\n\t\tPRODUCE\tTallow\t\t7c\tper lb\tu\t1\n\t\tPRODUCE\tTallow\tRetail\t9c\t\tu\t1\n\t\tPRODUCE\tTallow\tWholesale\t7½c\t\tu\t1\n\t\tPRODUCE\tPotatoes\t\t65c\t\tu\t1\n\t\tPRODUCE\tOnions\t\t75\tper bush\tu\t1\n\t\tPRODUCE\tGreen Apples\t\t$1.25\t\tu\t1\n\t\tPRODUCE\tDried Apples\t\t8c\tper lb\tu\t1\n\t\tPRODUCE\tDried Peaches\t\t15c\t\tu\t1\n\t\tPRODUCE\tFeathers\t\t75c\tper lb\tu\t1\n\t\tPRODUCE\tBeeswax\t\t25c\tper lb\tu\t1\n\t\tPRODUCE\tWool\t\t50@56c\tper lb\tu\t1\n\t\tGRAIN\tWheat\t\t$1.45\t\tu\t1\n\t\tGRAIN\tCorn\t\t40c\t\tu\t1\n\t\tGRAIN\tOats\t\t30@32c\t\tu\t1\n\t\tGRAIN\tBuckwheat\t\t60c\t\tu\t1\n\t\tGRAIN\tRye\t\t65c\t\tu\t1\n\t\tSEEDS and HAY\tFlax seed\t\t$1.50\tper bu\tu\t1\n\t\tSEEDS and HAY\tTimothyseed\t\t$3.00@4.00\t\tu\t1\n\t\tSEEDS and HAY\tClover seed\t\t$4.50\t\tu\t1\n\t\tSEEDS and HAY\tHay\t\t$8.00@$10.00\tper ton\tu\t1\n\t\tFLOUR and MEAL\tSpring Wheat Flour\t\t$5.20\tper bbl\tu\t1\n\t\tFLOUR and MEAL\tRed Wheat Flour\t\t$7.00\tper bbl\tu\t1\n\t\tFLOUR and MEAL\tWhite Wheat Flour\t\t$7.50\tper bbl\tu\t1\n\t\tFLOUR and MEAL\tCorn Meal\t\t$1.75\tper wt\tu\t1\n",
+ "usage": {
+  "prompt_tokens": 1625,
+  "completion_tokens": 16000,
+  "total_tokens": 17625,
+  "cost": 0.0058575,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0058575,
+   "upstream_inference_prompt_cost": 9.75e-05,
+   "upstream_inference_completions_cost": 0.00576
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 15346,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "length",
+ "seconds": 67.8,
+ "cost": 0.0058575,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038229_18720419e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

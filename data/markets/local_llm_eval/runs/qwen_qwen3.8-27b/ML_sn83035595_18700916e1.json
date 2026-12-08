@@ -5,7 +5,7 @@
   "prompt_tokens": 4781,
   "completion_tokens": 16000,
   "total_tokens": 20781,
-  "cost": 0.03699124,
+  "cost": 0.0324781,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,22 +14,24 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.03699124,
-   "upstream_inference_prompt_cost": 0.00019124,
-   "upstream_inference_completions_cost": 0.0368
+   "upstream_inference_cost": 0.0324781,
+   "upstream_inference_prompt_cost": 0.0004781,
+   "upstream_inference_completions_cost": 0.032
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 10909,
+   "reasoning_tokens": 16000,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Modal",
+ "provider": "River",
  "finish": "length",
- "seconds": 78.58,
- "cost": 0.03699124,
+ "seconds": 41.11,
+ "cost": 0.0324781,
  "error": "empty reply",
  "model": "qwen/qwen3.8-27b",
  "id": "ML_sn83035595_18700916e1",
- "extra": {}
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
 }

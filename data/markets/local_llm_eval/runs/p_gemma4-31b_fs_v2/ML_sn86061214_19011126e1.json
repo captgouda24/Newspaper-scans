@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t8\nR\t8\t0.14 0.85 0.45 0.98\tL\tOTTUMWA MARKETS.\tOttumwa\t\t\t\n\t\tHogs\tChoice hogs, over 250 lbs\t5.50\t\tb\t1\n\t\tHogs\tChoice hogs, 200 to 250 lbs\t5.35\t\tb\t1\nR\t8\t0.14 0.55 0.45 0.65\tD\tChicago Live Stock Market\tChicago\t\t\t\nR\t8\t0.14 0.66 0.45 0.75\tD\tChicago Produce Market\tChicago\t\t\t\nR\t8\t0.14 0.76 0.45 0.84\tD\tNew York Butter and Egg Market\tNew York\t\t\t\nR\t8\t0.14 0.84 0.45 0.88\tD\tPeoria Produce Market\tPeoria\t\t\t\nR\t8\t0.14 0.88 0.45 0.91\tD\tSt. Louis Produce Market\tSt. Louis\t\t\t\nR\t8\t0.14 0.91 0.45 0.94\tD\tNew York Produce Market\tNew York\t\t\t",
+ "usage": {
+  "prompt_tokens": 5114,
+  "completion_tokens": 303,
+  "total_tokens": 5417,
+  "cost": 0.00051187,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00051187,
+   "upstream_inference_prompt_cost": 0.00040885,
+   "upstream_inference_completions_cost": 0.00010302
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 3.54,
+ "cost": 0.00051187,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn86061214_19011126e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

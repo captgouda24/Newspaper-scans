@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1\nN\tOnly a store coat advertisement and a poultry ad \"Bring In Your Poultry---Highest Prices Paid\" (E. Bilharz & Son) with no prices printed; no market report.",
+ "usage": {
+  "prompt_tokens": 2800,
+  "completion_tokens": 239,
+  "total_tokens": 3039,
+  "cost": 0.00025404,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00025404,
+   "upstream_inference_prompt_cost": 0.000168,
+   "upstream_inference_completions_cost": 8.604e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 193,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.71,
+ "cost": 0.00025404,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87057928_19091014e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

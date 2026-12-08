@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.84 0.82 0.98 0.91\tL\tPittsburger Viehmarkt.\tPittsburg\t13. Okt. 1879.\t\t\n\t\tRindvieh\t\t$6.00—; besten Butcher $5.00-5.75; gutes bis mittelgutes $4.00-5.00; ordinäres bis fair $3.00.—4.00.\tBulls und Kühe $2.00—3.00.\tu\t1\n\t\tSaugälber\t\t4—5 Cts. per Pfd.\tu\t1\n\t\tSchafe\t\t3—4½ Cts. per Pfd. Frühjahrslämmer 3½—5 Cts. per Pfd.\tu\t1\n\t\tSchweine\t\t$3.75—4.25 per Centner.\tu\t1\nR\t3\t0.84 0.92 0.98 1.0\tL\tColumbus Marktbericht.\tColumbus\t14. Okt. 1879.\t\t\n\t\tMehl\t\t$6.00—6.50\tu\t1\n\t\tBeizen\t\t$1.00—$1.05\tu\t1\n\t\tKorn\t\t40—45 Cts.\tu\t1\n\t\tRoggen\t\t60—65\tu\t1\n\t\tHafer\t\t30—35\tu\t1\n\t\tWhisky\t\t$1.50—3.00\tu\t1\n\t\tSalz pr. Faß\t\t1.45—1.35\tu\t1\n\t\tKartoffeln\t\t60—70 Cts.\tu\t1\n\t\tEier\t\t15—18\tu\t1\n\t\tButter\t\t18—20\tu\t1\n\t\tSchinken\t\t10—12\tu\t1\n\t\tSchultern\t\t6—8\tu\t1\n\t\tSchmalz\t\t6—8\tu\t1\n\t\tHeu\t\t$12.00—14.00\tu\t1\nR\t3\t0.84 0.33 0.98 0.86\tD\tCincinnati Marktbericht.\tCincinnati\t18. October 1879.\t\t\nR\t3\t0.84 0.87 0.98 0.95\tD\tNew Yorker Geldmarkt.\tNew York\t13. Okt. 1879.\t\t\nN\tImages show market reports for Cincinnati, New York (distant), Pittsburg, and Columbus (local). The Pittsburg and Columbus reports are transcribed as local per rules; Cincinnati and New York are marked distant. The New York report is for government bonds, not farm produce or livestock, but is still marked distant per rule. The Columbus report includes both grain and dairy, fitting local market definition.",
+ "usage": {
+  "prompt_tokens": 4353,
+  "completion_tokens": 687,
+  "total_tokens": 5040,
+  "cost": 0.00214199,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00214199,
+   "upstream_inference_prompt_cost": 0.00083669,
+   "upstream_inference_completions_cost": 0.0013053
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 11.9,
+ "cost": 0.00214199,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85025948_18791016e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

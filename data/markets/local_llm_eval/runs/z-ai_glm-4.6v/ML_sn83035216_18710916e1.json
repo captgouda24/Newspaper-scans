@@ -1,8 +1,37 @@
 {
- "ok": false,
- "error": "ConnectionResetError: [Errno 104] Connection reset by peer",
- "seconds": 158.06009912490845,
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.06 0.70 0.18 0.84\tL\tAshtabula Market—Sept. 15th, 1871.\tAshtabula\tSept. 15th, 1871.\tDealers pay the following Prices.\n\t\tWheat\tNo1, White\t$1 30@1 40\tper bu\tb\t1\n\t\tWheat\tNo. 1 Red\t1 25@1 35\tper bu\tb\t1\n\t\tCorn\tShelled\t60\tper bu\tb\t1\n\t\tCorn\tIn the ear\t35\tper bu\tb\t1\n\t\tOats\t\t37½\tper bu\tb\t1\n\t\tButter\t\t17 to 19\tper lb\tb\t1\n\t\tCheese\t\t7 to 8½\tper lb\tb\t1\n\t\tDried Apples\t\t6\tper bu\tb\t1\n\t\tLard\t\t11\tper lb\tb\t1\n\t\tEggs\t\t14\tper doz\tb\t1\n\t\tPotatoes\t\t40\tper bu\tb\t1\n\t\tCorn Meal\tper ton\t28 00\tper ton\ts\t1\n\t\tChopped Feed\tCorn and oats\t28 00\tper ton\ts\t1\nR\t3\t0.5 0.56 0.7 0.76\tD\tCleveland Wholesale Market.\tCleveland\tWEDNESDAY, Sept. 13.\tWe quote as follows :\nR\t3\t0.55 0.72 0.7 0.82\tD\tNew York Cattle Market.\tNew York\tSept. 12th, 1871.\tThe prices of cattle in the New York market on the 12th, ranged as follows :",
+ "usage": {
+  "prompt_tokens": 3593,
+  "completion_tokens": 2983,
+  "total_tokens": 6576,
+  "cost": 0.0037616,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0037616,
+   "upstream_inference_prompt_cost": 0.0010769,
+   "upstream_inference_completions_cost": 0.0026847
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2587,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 75.45,
+ "cost": 0.0037616,
+ "error": null,
  "model": "z-ai/glm-4.6v",
  "id": "ML_sn83035216_18710916e1",
- "extra": {}
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
 }

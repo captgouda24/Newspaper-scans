@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.21 0.78 0.44 0.97\tL\tMarket Report for Today.\t\t\n\tMarket Report\tWheat\t\t.50\t\tu\t1\n\tMarket Report\tBarley\t\t.30\t\tu\t1\n\tMarket Report\tOats\t\t.32\t\tu\t1\n\tMarket Report\tCorn\t\t.42\t\tu\t1\n\tMarket Report\tRye\t\t.42\t\tu\t1\n\tMarket Report\tButter\t\t.12\t\tu\t1\n\tMarket Report\tEggs\t\t.15\t\tu\t1\n\tMarket Report\tPotatoes, per bushel\t\t1.00\tper bu\tu\t1\n\tMarket Report\tOnions, per bushel\t\t1.00\tper bu\tu\t1\n\tMarket Report\tChickens, per pound\t\t.04\tper lb\tu\t1\n\tMarket Report\tHogs\t\t$2.00 @ 2.50\t\tu\t1\n\tMarket Report\tCows\t\t$3.50 @ 4.00\t\tu\t1\n\tMarket Report\tSteers\t\t$3.50 @ 4.00\t\tu\t1\n\tMarket Report\tTurkeys, per pound\t.10\tper lb\tu\t1\n\tMarket Report\tStraw, per cwt\t\t.10\tper cwt\tu\t1\n\tMarket Report\tHay, New, per ton\t\t4.00\tper ton\tu\t1",
+ "usage": {
+  "prompt_tokens": 1472,
+  "completion_tokens": 341,
+  "total_tokens": 1813,
+  "cost": 0.00026794,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00026794,
+   "upstream_inference_prompt_cost": 0.000152,
+   "upstream_inference_completions_cost": 0.00011594
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 3.68,
+ "cost": 0.00026794,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn94055463_19011024e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

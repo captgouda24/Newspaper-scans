@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.06 0.45 0.23 0.68\tL\tLOCAL MARKET QUOTATIONS\tOgallah\tSeptember 29th\t\tThe following prices prevail on the local market today\n\t\tWheat\ttop\t$1.15\t\tb\t1\n\t\tCorn, oats and barley\t\t35c to 50c\t\tb\t1\n\t\tEggs\t\t28c\t\tb\t1\n\t\tCream\t\t34c\t\tb\t1\n\t\tHens\t\t12c to 17c\t\tb\t1\n\t\tSprings\t\t16c\t\tb\t1\n\t\tRoosters\tOld\t6c\t\tb\t1\n\t\tTurkeys\t\t32c\t\tb\t1\n\t\tBran\t\t75c\t\tb\t1\n\t\tShorts\t\t$1.00\t\tb\t1\n\t\tCoal\tdelivered, ton\t$14.50\t\tb\t1\nN\t\"Local Market Quotations\" heading is bold and underlined. The line \"Corn, oats and barley\" is a single commodity entry with a range. No per-unit text is printed for any item. The note \"All local trade, none shipped\" applies to the grain line.",
+ "usage": {
+  "prompt_tokens": 7068,
+  "completion_tokens": 290,
+  "total_tokens": 7358,
+  "cost": 0.00195784,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00195784,
+   "upstream_inference_prompt_cost": 0.00140684,
+   "upstream_inference_completions_cost": 0.000551
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 7.54,
+ "cost": 0.00195784,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn82015485_19210929e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

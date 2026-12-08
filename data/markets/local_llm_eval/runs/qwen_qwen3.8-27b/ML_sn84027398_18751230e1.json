@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t1\nN\tNo market report. The \"Meat Markets\" column header contains only a retail advertisement (William Bagley's meat market at the Old Porter Stand, Tipton) with no price list; the other columns (\"What is Life?\", \"Our New York Letter\") are articles, not market reports.",
+ "usage": {
+  "prompt_tokens": 1391,
+  "completion_tokens": 712,
+  "total_tokens": 2103,
+  "cost": 0.001111582,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.001111582,
+   "upstream_inference_prompt_cost": 0.000114782,
+   "upstream_inference_completions_cost": 0.0009968
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 643,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Tenstorrent",
+ "finish": "stop",
+ "seconds": 4.97,
+ "cost": 0.001111582,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn84027398_18751230e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

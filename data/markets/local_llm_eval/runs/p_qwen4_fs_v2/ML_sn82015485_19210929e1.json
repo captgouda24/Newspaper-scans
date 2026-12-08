@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.10 0.50 0.24 0.65\tL\tLOCAL MARKET QUOTATIONS\t\tSeptember 29th\t\t\n\t\tWheat\ttop\t$1.15\t\tu\t1\n\t\tCorn, oats and barley\t\t35c to 50c\t\tu\t1\n\t\tEggs\t\t28c\t\tu\t1\n\t\tCream\t\t34c\t\tu\t1\n\t\tHens\t\t12c to 17c\t\tu\t1\n\t\tSprings\t\t16c\t\tu\t1\n\t\tOld roosters\t\t6c\t\tu\t1\n\t\tTurkeys\t\t32c\t\tu\t1\n\t\tBran\t\t75c\t\tu\t1\n\t\tShorts\t\t$1.00\t\tu\t1\n\t\tCoal\tdelivered\t$14.50\tton\tu\t1\nN\t\"LOCAL MARKET QUOTATIONS\"; intro says prices prevail on the local market, so side is unspecified. Town not printed in the heading (paper's local market; Russell referenced in adjacent article). \"All local trade, none shipped.\" is not a price line.\nP\t1\nR\t1\t0.10 0.50 0.24 0.65\tL\tLOCAL MARKET QUOTATIONS\t\tSeptember 29th\t\t\n\t\tWheat\ttop\t$1.15\t\tu\t1\n\t\tCorn, oats and barley\t\t35c to 50c\t\tu\t1\n\t\tEggs\t\t28c\t\tu\t1\n\t\tCream\t\t34c\t\tu\t1\n\t\tHens\t\t12c to 17c\t\tu\t1\n\t\tSprings\t\t16c\t\tu\t1\n\t\tOld roosters\t\t6c\t\tu\t1\n\t\tTurkeys\t\t32c\t\tu\t1\n\t\tBran\t\t75c\t\tu\t1\n\t\tShorts\t\t$1.00\t\tu\t1\n\t\tCoal\tdelivered\t$14.50\tton\tu\t1\nN\t\"LOCAL MARKET QUOTATIONS\"; intro says prices prevail on the local market, so side is unspecified (u). Town not printed in the heading (local market of the paper's town; Russell referenced in adjacent article). \"All local trade, none shipped.\" is not a price line.",
+ "usage": {
+  "prompt_tokens": 7137,
+  "completion_tokens": 4056,
+  "total_tokens": 11193,
+  "cost": 0.00188838,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00188838,
+   "upstream_inference_prompt_cost": 0.00042822,
+   "upstream_inference_completions_cost": 0.00146016
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3508,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 23.32,
+ "cost": 0.00188838,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82015485_19210929e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}
