@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn86069023_18950830e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9414,
+   "ocr_real_words": 0.638,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.63,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_mastiff_ver02:data:sn86069023:00516997618:1895083001:0588"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5258,
+   "ocr_real_words": 0.566,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.549,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_mastiff_ver02:data:sn86069023:00516997618:1895083001:0589"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4475,
+   "ocr_real_words": 0.575,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.554,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_mastiff_ver02:data:sn86069023:00516997618:1895083001:0590"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8955,
+   "ocr_real_words": 0.662,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.651,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_mastiff_ver02:data:sn86069023:00516997618:1895083001:0591"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.715,
+     0.622,
+     0.838,
+     0.777
+    ],
+    "ocr_hint": "CINCINNATI MARKETS\nFLOW-Wts tor yatart 8 8 48\nriatar foaer 1 1\nWssxv \u2014 Na wlstsv rad h\nKalmlxrt\nOong-Nc I whits\nNalmlxrt\nDm 8 '\nHal it\nRra-MhS\nMssvs Mem Fdrk-rk",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
