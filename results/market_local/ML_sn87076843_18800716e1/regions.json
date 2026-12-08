@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn87076843_18800716e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10985,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.903,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8516,
+   "ocr_real_words": 0.759,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.733,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9082,
+   "ocr_real_words": 0.713,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.682,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10489,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.833,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18800716_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.467,
+    0.808,
+    0.612,
+    0.948
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\ncoaascTSD sr kikoi'kt a wmon md\nWhest new ie Kegs\nCora f 100 Iba JOo Flour bi t 294\ndo shelled... -STXc Out\nDressed Seef. ...SdJfcRr\nPork V ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.506,
+     0.722,
+     0.638,
+     0.919
+    ],
+    "ocr_hint": "WHEAT No. 1 Hod 8 1 OS\nCORN 4a , 45\nOATH No. 1 ' it ' ar\nCHEESE Choice Factory... 09\nnUTTER-Choio IS\nEOC1S M\nPOTATOES 6 A 50\n8EEDS Timothy 5 00\nClover 4 4 75\nCI",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
