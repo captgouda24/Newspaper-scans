@@ -1,0 +1,72 @@
+{
+ "issue": "ML_sn87076794_18751021e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18751021_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.203,
+    0.485,
+    0.316,
+    0.613
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nAen.xs, dried, per t .\nAePL-s, arewn\nBsnwaz\ndOTTBB 16(825\nOoaw HiiL, per lb. i .J 2\nboos, per aos .\nFas thbks,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.203,
+     0.661,
+     0.316,
+     0.89
+    ],
+    "ocr_hint": "TELEGRAPH MARKETS.\nTELEGRAPH MARKETS. TOLEDO, Oct. 20, '75.\nWheat Firmer : Ko 2 sMu Wabash, l:VJ\nno 1 white Mtebigau, i ; amoer jeiunigau.\nI23X : No 2 amber Mic",
+    "distant_cities": [
+     "new york",
+     "toledo"
+    ]
+   }
+  ]
+ }
+}
