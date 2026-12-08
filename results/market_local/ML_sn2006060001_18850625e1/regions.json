@@ -1,0 +1,87 @@
+{
+ "issue": "ML_sn2006060001_18850625e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4247,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1885062501:0669"
+  },
+  {
+   "page_seq": 2,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1885062501:0670"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6463,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1885062501:0671"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4075,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.755,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1885062501:0672"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2006060001_18850625_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.536,
+    0.247,
+    0.676,
+    0.411
+   ],
+   "ocr_hint": "Produce taken ia exchange for goods.\nD. DRAKE.\nJOHNNIE THE TAILOR\nlias just received a fino as assortment -\nSummer Good\nimt mi m mum,\nGive him a call when in ne",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
