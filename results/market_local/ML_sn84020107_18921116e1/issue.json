@@ -1,0 +1,18 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn84020107_18921116e1",
+ "pages_checked": [2, 4],
+ "reports": [
+  {"page_seq": 2, "bbox": [0.44, 0.065, 0.59, 0.12], "distant": true, "heading": "Chicago Live Stock.", "market_place": "Chicago", "rows": []},
+  {"page_seq": 2, "bbox": [0.44, 0.12, 0.59, 0.195], "distant": true, "heading": "Chicago Live Stock.", "market_place": "Chicago", "rows": []},
+  {"page_seq": 2, "bbox": [0.44, 0.195, 0.59, 0.40], "distant": true, "heading": "Chicago Grain and Provisions.", "market_place": "Chicago", "rows": []},
+  {"page_seq": 2, "bbox": [0.44, 0.40, 0.59, 0.445], "distant": true, "heading": "St. Louis.", "market_place": "St. Louis", "rows": []},
+  {"page_seq": 2, "bbox": [0.44, 0.445, 0.59, 0.47], "distant": true, "heading": "Sioux City Hogs.", "market_place": "Sioux City", "rows": []}
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "All market reports are under 'LATEST MARKET REPORTS' (p2), telegraphed from distant markets; Sioux City treated as distant stock-yard city (Beatrice paper). Silver Bullion (New York) item skipped. p4 region is a club programme, not a market. bboxes approximate (+-0.02)."
+}
