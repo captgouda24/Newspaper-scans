@@ -1,0 +1,84 @@
+{
+ "issue": "ML_sn84020107_18960516e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0624"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0625"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0626"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0627"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18960516_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.445,
+    0.739,
+    0.586,
+    0.941
+   ],
+   "ocr_hint": "WHEAT\u2014July. 9*4*%*. September, s^c.\nCORN\u2014July, *9% ; Sep tout ter, 8\nOATo\u2014Ju.y, \\9%y, tfepteiuber.\nPO..K\u2014July, 17.0 > 0: eptember, 17 82tf'07.86.\nLARD\u2014July. f4.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18960516_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.74,
+    0.308,
+    0.96,
+    0.406
+   ],
+   "ocr_hint": "Produce.\nKLEIN\u2019S N. Y. RACKET CO.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}
