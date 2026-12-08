@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn84020107_19000616e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0180"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0181"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0182"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0183"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19000616_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.543,
+    0.646,
+    0.684,
+    0.982
+   ],
+   "ocr_hint": "prices:\nWhkat\u2014Julv, 74c: Aug., 74%c.\nCorn\u2014July, 38%c; Aug., 39^e.\nOats\u2014July, 22$$<022%ct: Aug., 22%o.\nPork\u2014July. $11.20: Sept., $11.40.\nRibs\u2014July, $6.55; Sept.,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19000616_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.545,
+    0.286,
+    0.686,
+    0.437
+   ],
+   "ocr_hint": "The cereal markets have held the\nbulk of the advance shown last week\non the strength of bad crop re reports, -\nports, reports, bnt' again recognition of\nconditi",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.702,
+     0.606,
+     0.844,
+     0.72
+    ],
+    "ocr_hint": "July.. 11.32 11.50 11.30 11.50\nSept.. 11.50 11.87 11.45 11.87\nCars received at Chicago\u2014Today\u2014Wheat,\n73: corn, 887; oats, 228.\nEstimate tomorrow\u2014Wheat, 95; corn,",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

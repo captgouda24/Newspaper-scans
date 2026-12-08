@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn84020107_19000816e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0384"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0385"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0386"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0387"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19000816_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.305,
+    0.276,
+    0.445,
+    0.377
+   ],
+   "ocr_hint": "3*4; corn, 100: oats, 704.\nEstimate Tomorrow -Wheat. 325: corn, 145;\noats. 3*5.\nHogs\u2014Kansas City. 8.000; Chicago, 24,000 :\nSouth Omhha, 5.500.\nCattle\u2014Kansas Cit",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19000816_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.417,
+    0.819,
+    0.559,
+    0.994
+   ],
+   "ocr_hint": "two stock markets hereabouts this week.\nCattle will average about five cents and\nchoice lots a trifle higher. Hogs will go\nto f4.75 for choice lots.\nWheat remai",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.554,
+     0.619,
+     0.697,
+     0.98
+    ],
+    "ocr_hint": "Coarse Grain Takes Lead on the Chicago\nChicago, Aug. 15.\u2014Fear of a .* queeze made\ncorn the active speculative center on the\nboard of trade today. September clos",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
