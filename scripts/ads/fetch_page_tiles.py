@@ -239,8 +239,10 @@ def annotate(path, box, min_long=1200):
 CONTENT = {}  # overview path -> content box of the page (page fractions), filled by overview()
 
 
-def overview(svc, path):
-    b = get(f"{svc}/full/!{OVERVIEW_PX},{OVERVIEW_PX}/0/default.jpg")
+def overview(svc, path, b=None):
+    """Fetch the page overview (or take its JPEG bytes b, e.g. a staged page) and draw the page-fraction grid."""
+    if b is None:
+        b = get(f"{svc}/full/!{OVERVIEW_PX},{OVERVIEW_PX}/0/default.jpg")
     if b is None:
         return False
     with open(path, "wb") as f:
