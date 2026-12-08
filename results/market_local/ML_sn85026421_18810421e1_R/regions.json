@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn85026421_18810421e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6505,
+   "ocr_real_words": 0.74,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.692,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19070105-19081226:ocr:0266a"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1965,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0484b"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5184,
+   "ocr_real_words": 0.418,
+   "ocr_clean": 0.917,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.392,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0485a"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3267,
+   "ocr_real_words": 0.365,
+   "ocr_clean": 0.883,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.329,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0486a"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18810421_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.054,
+    0.512,
+    0.153,
+    0.605
+   ],
+   "ocr_hint": "READY MARKETS,\nGOOD SCHOOLS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18810421_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.482,
+    0.171,
+    0.611,
+    0.353
+   ],
+   "ocr_hint": "Beans per bush 1 o0tr2 30\nOnions\" .......... ..Kioto 200\nTurnips\" \" 23 to 80c\nRyo \" \" 45 to 55c\nTimothy \" 2 Mi to .123\nClover \" \" 5 00 to 5 60\nBuckwheat ' 43 to",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00719,
+  "audit": false
+ }
+}
