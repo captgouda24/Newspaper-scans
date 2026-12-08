@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn85030287_19000426e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2426,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6608,
+   "ocr_real_words": 0.96,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.975,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 2836,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5296,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030287_19000426_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.421,
+    0.006,
+    0.645,
+    0.291
+   ],
+   "ocr_hint": "COMPLETE MARKET REPORTS.'\nCATTLE-Common to Beary... 3 40 iir\nHOGS Choice to heavy.... 5 35 5 S\nWHEAT No. 2 red\nOORN No.\nOATS No. 8.\nRYE No.!. 53\nHAY Choice timo",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00711,
+  "audit": false
+ }
+}
