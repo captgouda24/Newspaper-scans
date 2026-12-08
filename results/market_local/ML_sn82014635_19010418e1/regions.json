@@ -1,0 +1,184 @@
+{
+ "issue": "ML_sn82014635_19010418e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7412,
+   "ocr_real_words": 0.799,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.785,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6484,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 6556,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.093,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6020,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4095,
+   "ocr_real_words": 0.793,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6660,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4749,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.743,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6428,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82014635_19010418_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.294,
+    0.465,
+    0.437,
+    0.873
+   ],
+   "ocr_hint": "ket market opened easier on liberal hog receipts\nand in sympathy with lower prlc-s at\nthe stock yards, but held steady or a\nmoderate cash demand. Th ranee was\nn",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.059,
+     0.671,
+     0.182,
+     0.839
+    ],
+    "ocr_hint": "LIVE STOCK MARKETS.\nKansas City.\nr-f'v. Am\": 17. '! Kece'pts\ni;:i;ng v, Tt-xans; vtive and\nf si- r.-' str-me; stokers and\nimng :o i\"' hieher: i. t.ve beef\n7. u6",
+    "distant_cities": [
+     "kansas city"
+    ]
+   },
+   {
+    "page_seq": 3,
+    "box": [
+     0.167,
+     0.147,
+     0.308,
+     0.337
+    ],
+    "ocr_hint": "to prime steers, $S.0ft6.00; poor to me medium, -\n(2.7592.85; cows and heifers, J2.804.75;\ncanners, J2.0O2.7O; bulls. $2.804.40;\ncalves, $4.006.00; Texas fed st",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   7
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00365,
+  "audit": false
+ }
+}
