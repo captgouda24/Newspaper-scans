@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn85033637_18780416e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1879,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19050107-19061229:ocr:0143b"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3155,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19050107-19061229:ocr:0144b"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4864,
+   "ocr_real_words": 0.415,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.402,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0134b"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3572,
+   "ocr_real_words": 0.34,
+   "ocr_clean": 0.886,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.307,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0135b"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85033637_18780416_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.662,
+    0.383,
+    0.735,
+    0.468
+   ],
+   "ocr_hint": "MARKETS.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00488,
+  "audit": false
+ }
+}
