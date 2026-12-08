@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.81 0.02 0.95 0.43\tL\tWICHITA MARKETS.\tWichita\t\t\n\t\tLive Stock.\t \t \t \t \n\t\tProduce.\t \t \t \t \n\t\tWholesale.\t \t \t \t \n\t\tGrain.\t \t \t \t \nR\t1\t0.81 0.54 0.95 0.62\tD\tSt. Louis Grain and Produce.\tSt. Louis\tMay 15\t \t \n\t\tCorn Meal\t \t 3.03\tper bushel\tu\t1\n\t\tWheat\t \t steady\tper bushel\tu\t1\nR\t1\t0.81 0.41 0.95 0.58\tD\tSt. Louis Live Stock.\tSt. Louis\tMay 15\t \t \n\t\tCattle\t \t \t \t \t \nR\t1\t0.81 0.58 0.95 0.82\tD\tChicago Grain and Produce.\tChicago\tMay 15\t \t \n\t\tWheat\t \t \t \t \t \n\t\tCorn\t \t \t \t \t \n\t\tOats\t \t \t \t \t \nR\t1\t0.81 0.78 0.95 0.88\tD\tChicago Live Stock.\tChicago\tMay 15\t \t \n\t\tHogs\t \t \t \t \t \n\t\tCattle\t \t \t \t \t \nN\tImage 1 contains Wichita markets (local) and New York/Kansas City (distant). Image 2/3/4/5 contain St. Louis and Chicago reports (distant).",
+ "usage": {
+  "prompt_tokens": 5077,
+  "completion_tokens": 425,
+  "total_tokens": 5502,
+  "cost": 0.0006352,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006352,
+   "upstream_inference_prompt_cost": 0.0005077,
+   "upstream_inference_completions_cost": 0.0001275
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 2.81,
+ "cost": 0.0006352,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn83045705_18840530e1",
+ "extra": {},
+ "input": "ocr_text"
+}

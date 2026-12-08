@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.60 0.73 0.73 0.25\tL\tEA VENN A MARKET.\tVienna\tFebruary 14th\t\tBuyers pay the following prices :\n\t\tWheat\t\t\t1.45\tper ?\tb\t1\n\t\tCorn\t\t\t.30\tper ear\tb\t1\n\t\tOats\t\t\t.85\tper ?\tb\t1\n\t\tBarley\t\t\t.70\tper ?\tb\t1\n\t\tWheat heat\t\t\t.75@.80\tper bushel\tb\t1\n\t\tFlour\t\t\t1.50@2.00\tper ?\tb\t1\n\t\tRuckwheat Flour\t\t\t.65\tper pound\tb\t1\n\t\tPotatoes\t\t\t.45\tper ?\tb\t1\n\t\tWhite Beans\t\t\t1.50@1.15\tper ?\tb\t1\n\t\tGreen Apples\t\t\t.75@1.00\tper ?\tb\t1\n\t\tDried Apples\t\t\t.7\tper ?\tb\t1\n\t\tRags\t\t\t.5\tper ?\tb\t1\n\t\tHay\t\t\t1.00@1.50\tper ton\tb\t1\n\t\tFlax Seed\t\t\t1.55@1.60\tper lm.\tb\t1\n\t\tButter\t\t\t.50\tper ?\tb\t1\n\t\tCheese\t\t\t.30\tper ?\tb\t1\n\t\tEggs\t\t\t.50\tper ?\tb\t1\n\t\tBeef\t\t\t.86\tper ?\tb\t1\n\t\tTallow\t\t\t.7\tper ?\tb\t1\n\t\tPork\t\t\t.5\tper ?\tb\t1\n\t\tDressed Hogs\t\t\t.5\tper ?\tb\t1\n\t\tHams\t\t\t.8\tper ?\tb\t1\n\t\tShoulders\t\t\t.65\tper ?\tb\t1\n\t\tSides\t\t\t.5\tper ?\tb\t1\n\t\tLard\t\t\t.10\tper ?\tb\t1\n\t\tHoney\t\t\t.16@.18\tper ?\tb\t1\n\t\tBeeswax\t\t\t.15@.30\tper ?\tb\t1\nN\tHeading \"EA VENN A MARKET\" is likely \"VIENNA MARKET\". \"Ruckwheat\" likely \"Rye wheat\". \"Wheat heat\" likely \"Wheat oat\". \"per lm.\" likely \"per lb.\". \"per ?\" used for unclear units like bushel/ton/lb.",
+ "usage": {
+  "prompt_tokens": 1730,
+  "completion_tokens": 552,
+  "total_tokens": 2282,
+  "cost": 0.00023412712,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00023412712,
+   "upstream_inference_prompt_cost": 8.685352e-05,
+   "upstream_inference_completions_cost": 0.0001472736
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 4.69,
+ "cost": 0.00023412712,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn83035083_18720222e1",
+ "extra": {},
+ "input": "ocr_text"
+}

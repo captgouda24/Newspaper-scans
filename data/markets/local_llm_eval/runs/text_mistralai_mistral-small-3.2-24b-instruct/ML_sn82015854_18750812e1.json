@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\n\nR\t2\t0.577 0.577 0.993 0.811\tL\tKnoxville Market.\tKnoxville\tCorrected weekly by R. Kafel\t\tnote: heading appears in image 2 and 3, but prices are split across images\n\t\tApples, dried\t\t11A\tper bu\t\t1\n\t\tBeans\t\t2.00@3.00\tper bu\t\t1\n\t\tBeeswax\t\t\t?\tper lb\t\t0\n\t\tButter\t\t\t16\tper lb\t\t1\n\t\tCheese\t\t\t?\tper goi\t\t0\n\t\tChickens\t\t\tM\tper doz\t\t1\n\t\tCoffee\t\t\t?\tper lb\t\t0\n\t\tCoal oil\t\t\t?\tper gal\t\t0\n\t\tCorn, white\t\t?\tper bu\t\t0\n\t\tCorn, yellow\t\t?\tper bu\t\t0\n\t\tHogs\t\t\t6\tper cwt\t\t1\n\t\tHides—Dry\t\t12\tper lb\t\t1\n\t\tHides, green\t\t?\tper lb\t\t0\n\t\tHogs, per cwt\t\t?\tper cwt\t\t0\n\t\tMackerel\t\t8@10\tper lb\t\t1\n\t\tMolasses—Sorghum\t\t50\tper gal\t\t1\n\t\tOnions\t\t?\tper bu\t\t0\n\t\tOats\t\t?\tper bu\t\t0\n\t\tPotatoes—White\t\t?\tper bu\t\t0\n\t\tRats\t\t?\tper B\t\t0\n\t\tRye\t\t?\tper lb\t\t0\n\t\tSpring Wheat\t\t?\tper cwt\t\t0\n\t\tSugar\t\t?\tper ?t\t\t0\n\t\tRail\t\t2\tper bbl\t\t1\n\t\tTea\t\t?\tper lb\t\t0\n\t\tTallow\t\t?\tper lb\t\t0\n\nR\t3\t0.629 0.629 0.839 0.874\tD\tChicago Market\tChicago\tAug. 12\t\tnote: heading appears in image 3, but no prices listed\n\nN\tPrices for Knoxville Market are split across images 2 and 3, with some prices unreadable due to OCR errors.",
+ "usage": {
+  "prompt_tokens": 3166,
+  "completion_tokens": 582,
+  "total_tokens": 3748,
+  "cost": 0.00035385,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00035385,
+   "upstream_inference_prompt_cost": 0.00023745,
+   "upstream_inference_completions_cost": 0.0001164
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 8.1,
+ "cost": 0.00035385,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn82015854_18750812e1",
+ "extra": {},
+ "input": "ocr_text"
+}

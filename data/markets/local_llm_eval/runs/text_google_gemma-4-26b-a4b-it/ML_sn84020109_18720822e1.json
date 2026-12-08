@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.82 0.26 0.95 0.54\tL\tMARKET REPORTS. Produce and Provision.\t[Not specified]\t[Not specified]\tMARKET REPORTS. Produce and Provision.\tnote: Heading is generic, but includes local livestock and produce.\n\t\tYellow Corn\t \t 1?\t per\t u\t 0\n\t\tWhite Corn\t \t 20\t cts\t u\t 0\n\t\tOats\t \t 15\t cts\t u\t 0\n\t\tRye\t \t 23\t cts\t u\t 0\n\t\tBarley\t \t 20@27\t cts\t u\t 0\n\t\tFlour\t best quality\t 55,50\t \t u\t 0\n\t\tFlour\t Spring\t 51,00\t \t u\t 0\n\t\tEggs\t \t 5\t per dozen\t u\t 0\n\t\tButter\t choice\t 12\t cts\t u\t 0\n\t\tOnion\t \t 31, CD\t \t u\t 0\n\t\tPotatoes\t \t 50\t cts\t u\t 0\n\t\tHams\t Canvassed\t 1 115\t cts\t u\t 0\n\t\tHams\t country\t \t cts\t u\t 0\n\t\tShoulders\t \t G\t cts\t u\t 0\n\t\tSides\t \t 10\t cts\t u\t 0\n\t\tLard\t \t 14\t cts\t u\t 0\n\t\tImperial Tea\t \t 1, 10\t \t u\t 0\n\t\tJapan Tea\t \t 1, 25\t \t u\t 0\n\t\tBlack Tea\t \t 75@1,20\t per k\t u\t 0\n\t\tDried Apples\t \t 12\t cts\t u\t 0\n\t\tDried Peach\t \t 16, 15\t cts\t u\t 0\n\t\tRice\t \t 12\t cts\t u\t 0\n\t\tCheese\t N.Y. Factory\t 20\t cts\t u\t 0\n\t\tNew York Salt\t \t $1.\t \t u\t 0\n\t\tOhio River Salt\t \t 3, 20\t \t u\t 0\n\t\tSyrup\t common\t 6, 75\t cts\t u\t 0\n\t\tSyrup\t golden\t 5, 00\t \t u\t 0\n\t\tSyrup\t sugar loaf\t 5, 23\t \t u\t 0\n\t\tCoal Oil\t \t 10\t cts\t u\t 0\n\t\tMackerel\t No. 1\t \t kit\t u\t 0\n\t\tWhite Fish\t No. 1\t \t kit\t u\t 0\n\t\tChili Vinegar\t \t 10\t cts\t u\t 0\n\t\tCows\t \t $15\t vis\t u\t 0\n\t\tHogs\t active\t \t per pound\t u\t 0\n\t\tSteers\t Corn fed\t \t per pound\t u\t 0\n\t\tSteers\t Grass fed\t \t per pound\t u\t 0\n\t\tSheep\t \t 1, 1/2@3, 2\t per head\t u\t 0\n\t\tSpring Wheat\t \t 75@85\t cts\t u\t 0\n\t\tChickens\t Live\t 31, 32\t per dozen\t u\t 0\n\t\tSugar\t New Orleans\t 7, 10\t \t u\t 0\n\t\tCoffee\t choice\t 1? to 1?\t \t u\t 0\nN\tOCR is very noisy; prices like \"1? et\" or \"31, CD\" are transcribed as read.",
+ "usage": {
+  "prompt_tokens": 2476,
+  "completion_tokens": 864,
+  "total_tokens": 3340,
+  "cost": 0.00035343,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00035343,
+   "upstream_inference_prompt_cost": 0.000155142,
+   "upstream_inference_completions_cost": 0.000198288
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 4.43,
+ "cost": 0.00035343,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn84020109_18720822e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.33 0.53 0.48 0.65\tL\tTopeka Markets Today\tTopeka\tAug. 31\tTopeka Markets Today\\nTopeka, Aug. 31.\\nCATTLE.\\nCOWS $3.0O3.15.\\nHEIFERS $3.003.25.\\nHOGS.\\nLIGHT $4.7054.90.\\nMEDIUM AND HEAVY $4.70 4.85.\\nGRAIN.\\nNO. 2 WHEAT 63c. '\\nNO. 2 MIXED CORN 34HC\\nNO. 2 WHITE CORN 35c\\nNO. 2 OATS 24c.\\nHAY $5. 00(55.50.\\nPRODUCE.\\nEGGS 12 cents.\\nCHICKENS 6 cents.\\nBUTTER 16 cents.\t\n\t\tCATTLE\tCOWS\t\t3.00-3.15\ts\t1\n\t\tCATTLE\tHEIFERS\t\t3.00-3.25\ts\t1\n\t\tHOGS\tLIGHT\t\t4.70-4.90\ts\t1\n\t\tHOGS\tMEDIUM AND HEAVY\t4.70-4.85\ts\t1\n\t\tGRAIN\tNO. 2 WHEAT\t\t63c\ts\t1\n\t\tGRAIN\tNO. 2 MIXED CORN\t\t34c\ts\t1\n\t\tGRAIN\tNO. 2 WHITE CORN\t\t35c\ts\t1\n\t\tGRAIN\tNO. 2 OATS\t\t24c\ts\t1\n\t\tGRAIN\tHAY\t\t5.00-5.50\ts\t1\n\t\tPRODUCE\tEGGS\t\t12 cents\ts\t1\n\t\tPRODUCE\tCHICKENS\t\t6 cents\ts\t1\n\t\tPRODUCE\tBUTTER\t\t16 cents\ts\t1\nR\t6\t0.65 0.82 0.78 0.82\tL\tTopeka Side Market.\tTopeka\tAug. 31\tTopeka Side Market.\\nTopeka, Aug. 31.\\nBased on Chicago and Boston quota\\ntions. The following are net prices paid\\nin Topeka this week:\\nGREEN SALT CURED 6c\\nNO. 1 TALLOW 3c. v\\nGREEN SALT HALF CURED 5c\t\n\t\tPRODUCE\tGREEN SALT CURED\t\t6c\ts\t1\n\t\tPRODUCE\tNO. 1 TALLOW\t\t3c\ts\t1\n\t\tPRODUCE\tGREEN SALT HALF CURED\t\t5c\ts\t1\nR\t6\t0.82 0.47 0.97 0.53\tD\tCotton Market.\tNew York\tAug. 31\t\t\t\nR\t6\t0.82 0.53 0.97 0.60\tD\tButter Market.\tNew York\tAug. 31\t\t\t\nN\tTopeka Side Market prices are for \"this week\" based on Chicago/Boston quotations.",
+ "usage": {
+  "prompt_tokens": 4867,
+  "completion_tokens": 737,
+  "total_tokens": 5604,
+  "cost": 0.0007078,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007078,
+   "upstream_inference_prompt_cost": 0.0004867,
+   "upstream_inference_completions_cost": 0.0002211
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 4.62,
+ "cost": 0.0007078,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn82016014_19000831e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.535 0.91 0.679 0.975\tL\tTopeka Markets Today\tTopeka\tAug. 31\tTopeka Markets Today. Corrected Wednesday\t\t\n\t\tWheat\tNo. 2\t63c\tper bu\tu\t1\n\t\tCorn\tMixed No. 2\t34c\tper bu\tu\t1\n\t\tCorn\tWhite No. 2\t35c\tper bu\tu\t1\n\t\tOats\tNo. 2\t24c\tper bu\tu\t1\n\t\tHay\t\t$5.00@5.50\tper ton\tu\t1\n\t\tEggs\t\t12c\tper doz\tu\t1\n\t\tChickens\t\t6c\tper doz\tu\t1\n\t\tButter\t\t16c\tper lb\tu\t1\nR\t1\t0.535 0.91 0.679 0.975\tL\tTopeka Side Market\tTopeka\tAug. 31\tTopeka Side Market. Based on Chicago and Boston quotations. The following are net prices paid in Topeka this week:\t\t\n\t\tHogs\tLight\t$4.70@4.90\tper cwt\tu\t1\n\t\tHogs\tMedium and Heavy\t$4.70@4.85\tper cwt\tu\t1\n\t\tCattle\tCows\t$3.00@3.15\tper cwt\tu\t1\n\t\tCattle\tHeifers\t$3.00@3.25\tper cwt\tu\t1\n\t\tTallow\tNo. 1\t3c\tper lb\tu\t1\n\t\tSalt\tGreen Salt Cured\t6c\tper cwt\tu\t1\n\t\tSalt\tGreen Salt Half Cured\t5c\tper cwt\tu\t1\nN\t1\tThe OCR text contains significant noise and misreadings (e.g., '87.' for '8.', '34HC' for '34c', '35c' appearing as '35c' but context suggests standard formatting, '170.000' for '170,000'). The market report is clearly local (Topeka) despite the distant hint in the box coordinates. The text includes grain, livestock, and produce prices.\nR\t2\t0.47 0.53 0.82 0.97\tD\tNew York Butter Market\tNew York\tAug. 31\tButter Market. New York, Aug. 31. BUTTER-Barely steady; creamery, 18@22c; factory, 14@17c.\t\t\nR\t3\t0.63 0.96 0.69 0.96\tL\tTopeka Side Market\tTopeka\tAug. 31\tTopeka Side Market. Based on Chicago and Boston quotations. The following are net prices paid in Topeka this week:\t\t\n\t\tTallow\tNo. 1\t3c\tper lb\tu\t1\n\t\tSalt\tGreen Salt Cured\t6c\tper cwt\tu\t1\n\t\tSalt\tGreen Salt Half Cured\t5c\tper cwt\tu\t1\nN\t2\t3\tThe OCR for image 2 is very noisy, but the butter market report is identifiable as a distant market (New York). Image 3 repeats the Topeka side market text found in image 1.",
+ "usage": {
+  "prompt_tokens": 4991,
+  "completion_tokens": 796,
+  "total_tokens": 5787,
+  "cost": 0.000523735,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000523735,
+   "upstream_inference_prompt_cost": 0.000424235,
+   "upstream_inference_completions_cost": 9.95e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 5.04,
+ "cost": 0.000523735,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn82016014_19000831e1",
+ "extra": {},
+ "input": "ocr_text"
+}

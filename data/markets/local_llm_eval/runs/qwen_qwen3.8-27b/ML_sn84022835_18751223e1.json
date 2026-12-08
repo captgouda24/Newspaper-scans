@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t3 4 4 3\nR\t3\t0.26 0.73 0.37 0.85\tL\tLincoln Market.\tLincoln\tNov 12th 1875\tFrom the State Journal.\tQuotations on the street; buying/selling side not stated\n\t\tWheat\t\t75 cents\t\tu\t1\n\t\tCorn\t\t15@20\t\tu\t1\n\t\tOats\t\t20@23\t\tu\t1\n\t\tBarley\tNo. 2\t45@50\t\tu\t1\n\t\tPotatoes\t\t10@15\t\tu\t1\n\t\tBeef cattle\t\t2@3\tper cwt.\tu\t1\n\t\tHogs\t\t5@6\tper cwt.\tu\t1\n\t\tSheep\t\t2 50@4 00\tper head\tu\t1\n\t\tTurnips\t\t10@20\tper bu.\tu\t1\n\t\tChickens\tspring\t1 75@2 25\tper doz.\tu\t1\n\t\tButter\t\t15@20\t\tu\t1\n\t\tEggs\t\t10@12½\t\tu\t1\n\t\tHides\tgreen salt\t5@6\t\tu\t1\n\t\tHides\tgreen\t4½@5\t\tu\t1\n\t\tHides\tgreen calf\t8@10\t\tu\t1\n\t\tHides\tdry\t11@12\t\tu\t1\n\t\tHay\t\t3 50@4 00\tper ton\tu\t1\nR\t4\t0.45 0.18 0.57 0.24\tD\tNEW YORK.\tNew York\t\t\t\nR\t4\t0.45 0.23 0.57 0.29\tD\tCHICAGO.\tChicago\t\t\tlist continues on next page-4 crop\nR\t4\t0.45 0.28 0.63 0.30\tD\tST. LOUIS.\tSt. Louis\t\t\tlist split across the two page-4 crops\nR\t4\t0.45 0.32 0.63 0.34\tD\tCINCINNATI.\tCincinnati\t\t\t\nR\t4\t0.45 0.35 0.63 0.37\tD\tMILWAUKEE.\tMilwaukee\t\t\t\nR\t4\t0.45 0.38 0.63 0.41\tD\tDES MOINES.\tDes Moines\t\t\t\nN\t\"THE MARKETS.\" section (New York, Chicago, St. Louis, Cincinnati, Milwaukee, Des Moines) is distant city reporting, noted only, no rows transcribed. \"Red Cloud Retail Market\" (corrected weekly by L. Baum) is a store retail list, not a market report, so skipped. Lincoln Market: Rye line had no price (\"no offerings and prices nominal\"), so no row.",
+ "usage": {
+  "prompt_tokens": 5255,
+  "completion_tokens": 11350,
+  "total_tokens": 16605,
+  "cost": 0.0225613,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0225613,
+   "upstream_inference_prompt_cost": 0.0003153,
+   "upstream_inference_completions_cost": 0.022246
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10673,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Wafer",
+ "finish": "stop",
+ "seconds": 26.45,
+ "cost": 0.0225613,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn84022835_18751223e1",
+ "extra": {}
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\tL\t\"VILLAGE CLOUD MARKET.\"\tVillage Cloud\tCorrected Wednesday\t\t\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\n\t\tWheat\tNo. 3\t?\tper bu\tb\t0\n\t\tBarley\t?\t23@30\tper bu\tb\t1\n\t\tPotatoes\t?\t?@?\tper bu\tb\t0\n\t\tFlour\t?\t44@50\tper cwt\tb\t1\n\t\tButter\t?\t13\tper lb\tb\t1\n\t\tEggs\t?\t10\tper doz\tb\t1\n\t\tHides\t?\t16\tper lb\tb\t1\n\t\tCool Mash\t?\t40\tper bu\tb\t1\n\t\tChickens\t?\t?\tper doz\tb\t0\n\t\tNails\t?\t?\tper keg\tb\t0\n\t\tLumber\t?\t19@20\tper M\tb\t1\n\t\tHogs\t?\t1.25\tper 100 lbs\tb\t1\nR\t1\tD\t\"ST. LOUIS MARKET.\"\tSt. Louis\t\t\t\nR\t1\tD\t\"CHICAGO MARKET.\"\tChicago\t\t\t\nR\t2\tD\t\"CHICAGO MARKET.\"\tChicago\t\t\t\n\t\tFlour\tExtra Spring\t?\tper bbl\tb\t0\n\t\tCorn\tNo. 3\t?\tper bu\tb\t0\n\t\tCorn\tNo. 2\t40@42\tper bu\tb\t1\n\t\tCorn\tNo. 3 White\t41@43\tper bu\tb\t1\n\t\tCorn\tWhite\t54\tper bu\tb\t1\n\t\tCorn\tMixed & Yellow\t49@50\tper bu\tb\t1\n\t\tOats\tNo. 2 Mixed\t36\tper bu\tb\t1\n\t\tMess Pork\t?\t11.75@12.00\tper bbl\tb\t1\n\t\tLard\t?\t?\tper bbl\tb\t0\n\t\tShoulders\t?\t4\tper lb\tb\t1\n\t\tRibs\t?\t5\tper lb\tb\t1\n\t\tSides\t?\t6\tper lb\tb\t1\n\t\tHogs\t?\t3.50@4.70\tper 100 lbs\tb\t1\nN\t1 2\tThe OCR text is extremely noisy and fragmented, likely due to column overlap or poor scanning. Many prices are illegible (represented as ?) or missing context. The \"Village Cloud\" section appears to be a local market report, while \"St. Louis\" and \"Chicago\" are distant markets. The text contains significant garbling of numbers and words (e.g., \"Hogs 3 WoM CO.\", \"Cattle ulet3) a CJc.\").\nR\t2\tD\t\"CHICAGO MARKET.\"\tChicago\t\t\t\n\t\tBarley\t?\t?\tper bu\tb\t0\n\t\tLard\t?\t8.30\tper bbl\tb\t1\n\t\tHams\t?\t7.50\tper bbl\tb\t1\n\t\tHams\tPlain\t?\tper bbl\tb\t0\n\t\tShoulders\t?\t4\tper lb\tb\t1\n\t\tRibs\t?\t5\tper lb\tb\t1\n\t\tSides\t?\t6\tper lb\tb\t1\n\t\tHogs\t?\t3.50@4.70\tper 100 lbs\tb\t1",
+ "usage": {
+  "prompt_tokens": 2850,
+  "completion_tokens": 789,
+  "total_tokens": 3639,
+  "cost": 0.000340875,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000340875,
+   "upstream_inference_prompt_cost": 0.00024225,
+   "upstream_inference_completions_cost": 9.8625e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.67,
+ "cost": 0.000340875,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn82015486_18720321e1",
+ "extra": {},
+ "input": "ocr_text"
+}

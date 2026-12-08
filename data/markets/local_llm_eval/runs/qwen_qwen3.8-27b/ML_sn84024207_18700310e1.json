@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "\n\nP\t3 3 4\nR\t3\t0.48 0.74 0.64 0.83\tD\tCincinnati Market.\tCincinnati\tCINCINNATI, March 7.\t\nR\t3\t0.49 0.40 0.61 0.51\tL\tLancaster Markets.\tLancaster\t\t\n\t\tFlour\t\t$6 00@6 40\tper bbl\tu\t1\n\t\tWheat\t\t95@1 00\tper bu\tu\t1\n\t\tCorn\t\t55@60\tper bu\tu\t1\n\t\tRye\t\t65@70\tper bu\tu\t1\n\t\tBarley\t\t100@110\tper bu\tu\t1\n\t\tOats\t\t40\tper bu\tu\t1\n\t\tPotatoes\tnew\t50@60\tper bu\tu\t1\n\t\tOnions\t\t60@80\tper bu\tu\t1\n\t\tButter\t\t28@30\tper lb\tu\t1\n\t\tLard\t\t16@18\tper lb\tu\t1\n\t\tHams\t\t18@20\tper lb\tu\t1\n\t\tSides\t\t16@12\tper lb\tu\t1\n\t\tShoulders\t\t15@10\tper lb\tu\t1\n\t\tTallow\t\t8½@9\tper lb\tu\t1\n\t\tEggs\t\t15\tper doz\tu\t1\n\t\tHay\t\t10\tper ton\tu\t1\n\t\tDried Apples\t\t—\tper lb\tu\t1\n\t\tPeaches\t\t10\tper lb\tu\t1\nR\t3\t0.49 0.52 0.61 0.56\tD\tNew York Cattle Market.\tNew York\tNEW YORK, March 7.\t\nN\tImage 3 (page 4) is a Tallmadge Block grocery/produce dealer ad (\"Country Produce WANTED! Highest Market Price Paid.\") with no price table; skipped as a retail/dealer ad. Cincinnati Market (image 1) and New York Cattle Market (image 2) are distant city reports, recorded with no rows.",
+ "usage": {
+  "prompt_tokens": 3391,
+  "completion_tokens": 9994,
+  "total_tokens": 13385,
+  "cost": 0.0197917,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0197917,
+   "upstream_inference_prompt_cost": 0.00020346,
+   "upstream_inference_completions_cost": 0.01958824
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9488,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Wafer",
+ "finish": "stop",
+ "seconds": 25.06,
+ "cost": 0.0197917,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn84024207_18700310e1",
+ "extra": {}
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.761 0.745 0.932 0.835\tL\tNORTH PLATTE MARKETS. SELLING PRICE. CORRECTED WEEKLY.\tNorth Platte\tCorrected weekly\t\t\n\tFEED\tCorn\t\t???\tper cwt\tu\t0\n\tFEED\tOats\t\t1.15@1.?\t\tu\t1\n\tFEED\tChopped Feed\t\t1.10\tper cwt\tu\t1\n\tFEED\tShorts\t\t???\tper cwt\tu\t0\n\tFEED\tBran\t\t???\t\tu\t0\n\tFEED\tSunbeam\t\t3.50\t\tu\t1\n\tFEED\tOther Nebraska brands\t\t2.00@2.50\t\tu\t1\n\tFEED\tMinneapolis\t\t???\t\tu\t0\n\tPRODUCE\tButter\tFair\t30\t\tu\t1\n\tPRODUCE\tCreamery\t\t???\t\tu\t0\n\tPRODUCE\tCreamery\t\t???\tper box\tu\t0\n\tPRODUCE\tEggs\t\t35\tper dozen\tu\t1\n\tPRODUCE\tPotatoes\t\t???\tper bushel\tu\t0\n\tPRODUCE\tBeans\t\t2.?\tper bushel\tu\t1\n\tPRODUCE\tPackaging\t\t03\tper lb\tu\t1\n\tPOULTRY\tSpring Chickens\t\t35@?\t\tu\t1\nN\tDistant hint was a false positive: the report is North Platte's own (paper's town), selling prices corrected weekly. OCR badly garbled several prices (corn, shorts, bran, Minneapolis, potatoes, creamery) so they are left illegible; commodity name 'Packaging' and 'Spring Chickens 35@?' are uncertain readings of the OCR. Region also carries unrelated stove and cook-stove ads and a real-estate notice, skipped.",
+ "usage": {
+  "prompt_tokens": 1775,
+  "completion_tokens": 6416,
+  "total_tokens": 8191,
+  "cost": 0.0019958,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0019958,
+   "upstream_inference_prompt_cost": 7.1e-05,
+   "upstream_inference_completions_cost": 0.0019248
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5985,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 25.57,
+ "cost": 0.0019958,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_2010270502_18851107e1",
+ "extra": {},
+ "input": "ocr_text"
+}

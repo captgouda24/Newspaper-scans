@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.761 0.68 0.932 0.80\tL\tNORTH PLATTE MARKETS.\tNorth Platte\tCorrected weekly\tSELLING PRICE. CORRECTED WEEKLY.\tHeading and price list OCR-garbled; section names and per-units inferred from layout. Bbox estimated from region box.\n\tFeed\tCorn\t\t?\tper cwt\ts\t0\n\tFeed\tOats\t\t?\tper cwt\ts\t0\n\tFeed\tChopped Feed\t\t1.10\tper cwt\ts\t1\n\tFeed\tShorts\t\t?\tper cwt\ts\t0\n\tFeed\tBran\t\t?\tper cwt\ts\t0\n\tFeed\tSunbeam\t\t3?50\t\ts\t1\n\tFeed\tOther Nebraska brands\t\t2.0?@2.5?\t\ts\t1\n\tFeed\tMinneapolis\t\t?\t\ts\t0\n\tProduce\tButter\tBetter Fair\t30\t\ts\t1\n\tProduce\tButter\tCreamery\t?\t\ts\t0\n\tProduce\tEggs\t\t35\tper dozen\ts\t1\n\tProduce\tPotatoes\t\t?\tper bushel\ts\t0\n\tProduce\tBeans\t\t2?5\tper bushel\ts\t1\n\tProduce\tLard\t\t0?3\tper lb\ts\t1\n\tPoultry\tSpring Chickens\t\t35 to 4?\t\ts\t1\nN\tSeveral price figures are badly garbled (Corn, Oats, Shorts, Bran, Potatoes, Creamery). Section headings and units are inferred from layout. Market appears in the middle of the region; exact bbox uncertain.",
+ "usage": {
+  "prompt_tokens": 2358,
+  "completion_tokens": 2777,
+  "total_tokens": 5135,
+  "cost": 0.0016243,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0016243,
+   "upstream_inference_prompt_cost": 0.0002358,
+   "upstream_inference_completions_cost": 0.0013885
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2254,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 12.71,
+ "cost": 0.0016243,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_2010270502_18851107e1",
+ "extra": {},
+ "input": "ocr_text"
+}

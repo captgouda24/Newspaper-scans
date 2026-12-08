@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t4 4 4\nR\t4\t0.49 0.17 0.68 0.52\tL\tKnoxville Market.\tKnoxville\tCorrected weekly by J. O. Bockar\t\tKnoxville list OCR is interleaved with the Corrected-weekly list; item-to-price mapping in the first list is uncertain, so those rows are marked illegible.\n\tProduce\tButter\tlb\t15\tper lb\tu\t0\n\tProduce\tEggs\tdoz\t10\tper doz\tu\t0\n\tProduce\tOats\tbu\t40\tper bu\tu\t0\n\tProduce\tCorn\tbu\t85\tper bu\tu\t0\n\tProduce\tCoal\tbu\t10\tper bu\tu\t0\n\tProduce\tCement\tbbl\t4 10\tper bbl\tu\t0\n\tProduce\tApples, green\tbu\t2 50\tper bu\tu\t1\n\tProduce\tApples, dried\tlb\t12½\tper lb\tu\t0\n\tProduce\tBeans\tbu\t1 50@3 00\tper bu\tu\t1\n\tProduce\tBuckwheat flour\t\t4 60@5 00\tper cwt\tu\t1\n\tProduce\tFeathers\tlb\t55\tper lb\tu\t1\n\tProduce\tHides, dry\t\t12\tper lb\tu\t1\n\tProduce\tHay\tton\t6 00@?\tper ton\tu\t0\n\tProduce\tHogs\tper cwt\t6 00@6 ?5\tper cwt\tu\t0\n\tProduce\tLard\tlb\t15\tper lb\tu\t1\n\tProduce\tMolasses, sorghum\tgal\t60\tper gal\tu\t1\n\tProduce\tSyrup\t\t100\tper gal\tu\t1\n\tProduce\tOnions\tbu\t1 10\tper bu\tu\t1\n\tProduce\tPotatoes, white\tbu\t60@?\tper bu\tu\t0\n\tProduce\tPotatoes, sweet\tbu\t1 05\tper bu\tu\t1\n\tProduce\tRaisins\tlb\t2?\tper lb\tu\t0\nR\t4\t0.49 0.36 0.68 0.65\tD\tChicago Market\tChicago\t\t\t\t\t\nN\tThe Knoxville and Chicago columns are interleaved in OCR; Chicago Market (April, day unclear) is distant and has no rows. Chicago's Wheat, Corn, Cattle and Hogs quotations were not transcribed.",
+ "usage": {
+  "prompt_tokens": 3584,
+  "completion_tokens": 3383,
+  "total_tokens": 6967,
+  "cost": 0.0020499,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0020499,
+   "upstream_inference_prompt_cost": 0.0003584,
+   "upstream_inference_completions_cost": 0.0016915
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2618,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 14.95,
+ "cost": 0.0020499,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn82015854_18750429e1",
+ "extra": {},
+ "input": "ocr_text"
+}

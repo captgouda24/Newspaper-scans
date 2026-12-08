@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.142 0.51 0.309 0.56\tL\tWHITE CLOUD MARKET\tWhite Cloud\t\t\tHeading OCR garbled (\"VrillTR CI.OI7D .TIABKKT.\"), read as WHITE CLOUD MARKET; no date or \"corrected\" line printed. Local as the paper's own town. Low-confidence digits marked ?.\n\t\tFall Wheat\t\t\t?\tper bu?\tb\t0\n\t\tBarley\t\t\t238?c\tper bu?\tb\t0\n\t\tPotatoes\t\t\t7?@73c\t\tb\t1\n\t\tFlour\t\t\t4?.73?5.00\tper hundred\tb\t0\n\t\tButter\t\t\t13c\t\tb\t1\n\t\tEggs\t\t\t10c\t\tb\t1\n\t\tHides (Dry Flint)\t\t\t16?c\t\tb\t0\n\t\tWool (Washed)\t\t\t40?c\t\tb\t0\n\t\tChickens\t\t\t$1.50?\tper doz\tb\t0\n\t\tNails\t\t\t?\tper keg\tu\t0\n\t\tCottonwood Lumber\t\t\t$19.00@20.00\tper M\tu\t1\n\t\tHogs\t\t\t1.25\tper 100 lbs gross\tb\t0\nR\t3\t0.142 0.565 0.309 0.65\tD\tST. LOUIS MARKET\tSt. Louis\tMarch 18\t\t\tDistant (St. Louis).\nR\t3\t0.142 0.66 0.309 0.73\tD\tCHICAGO MARKET\tChicago\tMarch 18\t\t\tDistant (Chicago). Heading is garbled OCR in image 2.\nN\tLocal White Cloud report is garbled throughout; several prices (Fall Wheat, Barley, Flour, Chickens, Nails) are only partly legible. Hogs price \"1.25\" is printed without a clear $ sign. Chicago bbox is estimated from image 2.",
+ "usage": {
+  "prompt_tokens": 3780,
+  "completion_tokens": 3936,
+  "total_tokens": 7716,
+  "cost": 0.002346,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.002346,
+   "upstream_inference_prompt_cost": 0.000378,
+   "upstream_inference_completions_cost": 0.001968
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3360,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 18.66,
+ "cost": 0.002346,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn82015486_18720321e1",
+ "extra": {},
+ "input": "ocr_text"
+}

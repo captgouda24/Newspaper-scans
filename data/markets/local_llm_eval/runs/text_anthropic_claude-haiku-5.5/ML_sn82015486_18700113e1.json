@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.044 0.612 0.2 0.884\tL\tMARKETS.\tWhite Cloud (likely)\t\t\tHeading is partly lost in OCR; the list sits in a column that may be the paper's own town market. Region box used as bbox. Commodity separators are lost in OCR, so ranges are not certain.\n\t\tWheat\t\t5080 5095 65120\t\tu\t1\n\t\tCorn\t\t35 50?0 72?81\t\tu\t0\n\t\tOats\t\t- 2530 35 473\t\tu\t0\n\t\tBarley\t\t?50 40@70 70 1.50\t\tu\t0\n\t\tPotatoes\t\t50 530 3240\t\tu\t0\n\t\tFlour\t\t100 $25 3.00 2.75 3.25 2.00 3.00\t\tu\t0\n\t\tBacon\t\t18@19 14@18\t\tu\t0\n\t\tHam\t\t20@19 2?\t\tu\t0\n\t\tLard\t\t15?6 16?18\t\tu\t0\n\t\tButter\t\t25 25@30 23@36\t\tu\t0\n\t\tEggs\tper dozen\t25 2323 3337\t\tu\t0\n\t\tHides\tflint\t15 17 19@20\t\tu\t0\n\t\tSalt\tper bbl\t40 305 $.75\t\tu\t0\n\t\tSugar\t\t?? 14@20 15@18 11@15\t\tu\t0\n\t\tCoffee\t\t25@23 21@25 20@25\t\tu\t0\n\t\tWool\twashed\t35@50 47@50 51@53\t\tu\t0\n\t\tDried Apples\t\t12 8@9 6@7\t\tu\t0\n\t\tDried Peaches\t\t15 12 8@9\t\tu\t0\n\t\tNails\tper keg\t6.00 5.25 5.?\t\tu\t0\n\t\tHogs\tper 100 lbs\t7?0 7.00 8.00 9.03\t\tu\t0\nN\tHeading is missing and the report's date is not printed. Many price digits are uncertain. The Hogs/Hops and Sugar labels are doubtful readings; the text also includes non-market items (Wolcott's Pain Paint notice, Morrill marriage notice) that are skipped.",
+ "usage": {
+  "prompt_tokens": 2370,
+  "completion_tokens": 2680,
+  "total_tokens": 5050,
+  "cost": 0.001577,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.001577,
+   "upstream_inference_prompt_cost": 0.000237,
+   "upstream_inference_completions_cost": 0.00134
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2039,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 12.71,
+ "cost": 0.001577,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn82015486_18700113e1",
+ "extra": {},
+ "input": "ocr_text"
+}

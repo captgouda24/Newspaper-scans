@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.044 0.612 0.2 0.884\tL\tLEAVENWORTH MARKETS.\tLeavenworth\t1870\tWhite Cloud Club report; prices for produce, meat, dairy, wool, hides, etc.\n\t\tButter\t\t25@30\tper lb\tb\t1\n\t\tEggs\tper doz\t25@33\tper doz\tb\t1\n\t\tHide\t\t15@20\tper lb\tb\t1\n\t\tSalt\t\t40@50\tper lb\tb\t1\n\t\tSugar\t\t14@20\tper lb\tb\t1\n\t\tCoffee\t\t25@25\tper lb\tb\t1\n\t\tWool\twashed\t35@50\tper lb\tb\t1\n\t\tDried Apple\t\t12@12\tper lb\tb\t1\n\t\tDried Peach\t\t15@12\tper lb\tb\t1\n\t\tFresh Nuts\t\t6@6\tper lb\tb\t1\n\t\tHog\tper 100\t70@70\tper 100\tb\t1\nN\tOCR is extremely noisy; many digits are split or misread (e.g., \"Sour Hoc\", \"White Olond\", \"XumWr,fll00ft\"). The list appears to be a dealer's buying list or a summary of local prices rather than a formal stock-yard report. \"Hog\" price likely refers to per 100 lbs given the context of 1870s markets, though the OCR shows \"7i0 7,008 00\"B09 03\" which is garbled. \"Fresh Nuts\" and \"Dried Apple/Peach\" prices seem unusually low or high depending on unit, but transcribed as seen. \"Salt\" and \"Sugar\" prices are also ambiguous due to OCR errors.",
+ "usage": {
+  "prompt_tokens": 1854,
+  "completion_tokens": 434,
+  "total_tokens": 2288,
+  "cost": 0.00021184,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00021184,
+   "upstream_inference_prompt_cost": 0.00015759,
+   "upstream_inference_completions_cost": 5.425e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.25,
+ "cost": 0.00021184,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn82015486_18700113e1",
+ "extra": {},
+ "input": "ocr_text"
+}

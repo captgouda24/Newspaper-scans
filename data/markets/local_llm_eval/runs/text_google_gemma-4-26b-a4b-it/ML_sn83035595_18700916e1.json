@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.543 0.196 0.682 0.545\tL\tMARKETS.\tDelaware\tCorrected weekly by DONAVIN & POTWIN\t\n\t\tFLOUR\tbest brands\t7 00\tper bbl\tb\t1\n\t\tFLOUR\textra\t? 00\tper bbl\tb\t1\n\t\tBuckwheat Flour\tcwt\t? 00\tper cwt\tb\t1\n\t\tCorn Meal\tcwt\t? 00\tper cwt\tb\t1\n\t\tHard-refined Sugar\t18\tper\tb\t1\n\t\tCoffee & Sugar\t1 6X\tper\tb\t1\n\t\tExtra C Sugar\t1 5\tper\tb\t1\n\t\tBro C Sugar\t1 21A\tper\tb\t1\n\t\tChoice Rio Coffee\t25\tper\tb\t1\n\t\tdo Fair\t22\tper\tb\t1\n\t\tJava do\t35\tper\tb\t1\n\t\tRice (Carolina!)\t1 2K\tper\tb\t1\n\t\tdo (Rangoon)\t1 0\tper\tb\t1\n\t\tSyrups & Dri ps\t1 25\tper\tb\t1\n\t\tdo tioiaen\t1 00\tper\tb\t1\n\t\tdo Best Sugar House\t1 00\tper\tb\t1\n\t\tdo Fair\t80\tper\tb\t1\n\t\tMackerel, No. 1\t8 15\tper\tb\t1\n\t\tdo No. 2\t3 00\tper\tb\t1\n\t\tWhite Fish\t8 25\tper\tkeg\tb\t1\n\t\tBeans Navy\t2 00\tper 1H bu\tb\t1\n\t\tButter\t25\tper 19 lb\tb\t1\n\t\tCheese (old)\t18\tper\tb\t1\n\t\tao (new)\t20\tper\tb\t1\n\t\tEggs\t20\tper doz\tb\t1\n\t\tLard\t25\tper ft\tb\t1\n\t\tRaisins\t25\tper lb\tb\t1\n\t\tNew Potatoes\t1 00\tper S bu\tb\t1\n\t\tSalt\t2 50\tper bbl\tb\t1\n\t\ttiaras sugar-curea\t30\tper\tb\t1\n\t\tao home-curea\t?\tper\tb\t1\nR\t3\t0.543 0.196 0.682 0.545\tD\tCincinnati Live Stock Market.\tCincinnati\t\t\t\n\t\tBEE CATTLE\tPrime\t5 00\tper cwt\tb\t1\n\t\tBEE CATTLE\tFair\t4 50\tper cwt\tb\t1\n\t\tBEE CATTLE\tCommon\t3 233\tper cwt\tb\t1\n\t\tHOGS\t?\tper cwt\tb\t1\nR\t3\t0.543 0.196 0.682 0.545\tD\tNew York Live. Stock Market.\tNew York\t\t\t\n\t\tBEEF CATTLE\tPrime\t8 50\tper lb\tb\t1\n\t\tBEEF CATTLE\tCommon\t8 7?&\tper lb\tb\t1\nR\t3\t0.543 0.196 0.682 0.545\tD\tNew York Live. Stock Market.\tNew York\t\t\t\n\t\tBEEF CATTLE\tPrime\t15Hr16u\tper lb\tb\t1\n\t\tBEEF CATTLE\tCommon\tlSV.'Slse\tper lb\tb\t1\n\t\tBEEF CATTLE\tInferior\t7(81le\tper lb\tb\t1\n\t\tBEEF CATTLE\tAverage\t13c\tper lb\tb\t1\nN\tThe text for New York markets is split across images 3 and 5.",
+ "usage": {
+  "prompt_tokens": 4878,
+  "completion_tokens": 914,
+  "total_tokens": 5792,
+  "cost": 0.000548658,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000548658,
+   "upstream_inference_prompt_cost": 0.000338895,
+   "upstream_inference_completions_cost": 0.000209763
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 4.98,
+ "cost": 0.000548658,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn83035595_18700916e1",
+ "extra": {},
+ "input": "ocr_text"
+}

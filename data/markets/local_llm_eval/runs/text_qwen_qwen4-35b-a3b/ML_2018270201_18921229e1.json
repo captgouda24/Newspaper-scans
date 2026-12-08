@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 1\nR\t1\t0.041 0.20 0.18 0.38\tL\tHARRISON MARKET.\tHarrison\tCorrected every Thursday.\t\tHarrison, Neb. produce list; OCR of the list is badly degraded, most prices only partly readable\n\t\tWheat\t\t40\tper bu\tu\t0\n\t\tButter\t\t\tper hundred\tu\t0\n\t\tTurkeys\t\t2.00\tper pair\tu\t0\n\t\tPoultry\t\t\tper dozen\tu\t0\n\t\tEggs\t\t40\tper dozen\tu\t0\n\t\tWood\t\t3.00\tper cord\tu\t0\nN\tImage 1 also carries a \"HARRISON MARKET\" list whose lines are almost unreadable (a \"per bushel\" item, a \"per hundred\" item, \"per cord 3\", \"Corrected every Thursday\"); only the rows above could be identified, all marked illegible. Image 2 contains only news matter, including the item \"Highest market prices paid for wheat. Grant Oituimh.\" with no prices printed, so no report was taken from it.",
+ "usage": {
+  "prompt_tokens": 3017,
+  "completion_tokens": 7017,
+  "total_tokens": 10034,
+  "cost": 0.00222578,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00222578,
+   "upstream_inference_prompt_cost": 0.00012068,
+   "upstream_inference_completions_cost": 0.0021051
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6764,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 33.11,
+ "cost": 0.00222578,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_2018270201_18921229e1",
+ "extra": {},
+ "input": "ocr_text"
+}

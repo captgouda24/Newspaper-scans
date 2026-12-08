@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t4\nR\t4\t0.17 0.68 0.45 0.68\tL\tKnoxville Market.\tKnoxville\t\tCORRECTED WEEKLY BY J. O. BOCKA*\t\t\n\t\tApples\tGreen\t2 50\tbu\t\t1\n\t\tApples\tDried\t1 21\tlb\t\t1\n\t\tBeans\t \t1 50@3 00\tbu\t\t1\n\t\tBuckwheat flour\t \t4 60@5 00\t \tb\t1\n\t\tFeathers\t \t55\tlb\t\t1\n\t\tHides\tDry\t12\t \t \t1\n\t\tHay\t \t6 00@6 50\tton\t\t1\n\t\tHogs\t \t6 00@6 50\tcwt\t\t1\n\t\tLard\t \t15\tlb\t\t1\n\t\tMolasses\tHogbum\t60\tgal\t\t1\n\t\tSyrup\t \t1 00\tgal\t\t1\n\t\tOnions\t \t1 10\tbu\t\t1\n\t\tPotatoes\tWhite\t60@00\tbu\t\t1\n\t\tPotatoes\tSweet\t1 05\tbu\t\t1\n\t\tRaisins\t \t2 25\tlb\t\t1\n\t\tRice\t \t1 13\tlb\t\t1\n\t\tSpring Wheat\t \t80\tbu\t\t1\n\t\tSugar\t \t10@15\tlb\t\t1\n\t\tSalt\t \t2 70\tbbl\t\t1\n\t\tTurkeys\t \t8\tlb\t\t1\n\t\tTea\t \t60@1 42\tlb\t\t1\n\t\tTallow\t \t5\tlb\t\t1\n\t\tTimothy seed\t \t2 00@2 50\tbu\t\t1\n\t\tClover seed\t \t7 00@8 00\tbu\t\t1\nR\t4\t0.49 0.17 0.68 0.45\tD\tCHICAGO Market.\tChicago\tApril 27\tCHICAGO, April 27.\t\t\n\t\tWheat\tNo. 2\t10@12\tbu\t\t1\n\t\tWheat\tNo. 3\t94\tbu\t\t1\n\t\tCorn\tNo. 2\t73@74\tbu\t\t1\nN\tThe Chicago report is a distant market.",
+ "usage": {
+  "prompt_tokens": 2834,
+  "completion_tokens": 547,
+  "total_tokens": 3381,
+  "cost": 0.0003423375,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003423375,
+   "upstream_inference_prompt_cost": 0.000216801,
+   "upstream_inference_completions_cost": 0.0001255365
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 3.32,
+ "cost": 0.0003423375,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn82015854_18750429e1",
+ "extra": {},
+ "input": "ocr_text"
+}

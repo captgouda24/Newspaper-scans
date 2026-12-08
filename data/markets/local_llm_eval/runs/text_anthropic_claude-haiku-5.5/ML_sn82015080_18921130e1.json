@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 1 1\nR\t1\t0.80 0.05 0.95 0.30\tD\tKANSAS CITY LIVE STOCK\tKansas City\tNov. 19\tKansas City Live Stock\tdistant: true; heading and bbox estimated from region box; rows omitted\nR\t2\t0.80 0.45 0.95 0.55\tD\tCHICAGO LIVE STOCK\tChicago\tNov. 19\tChicago Live Stock\tdistant: true; bbox estimated; rows omitted\nR\t2\t0.80 0.58 0.95 0.70\tD\tCHICAGO GRAIN AND PROVISIONS\tChicago\tNov. 19\tChicago Grain and Provisions\tdistant: true; bbox estimated; rows omitted\nR\t2\t0.80 0.70 0.95 0.80\tD\tKANSAS CITY GRAIN (WHEAT BY SAMPLE, CORN, OATS, HAY)\tKansas City\tNov. 19\tKansas City grain report\tdistant: true; bbox estimated; rows omitted\nR\t2\t0.80 0.80 0.95 0.86\tD\tKANSAS CITY PRODUCE (EGGS, BUTTER, POULTRY)\tKansas City\tNov. 19\tKansas City produce report\tdistant: true; bbox estimated; rows omitted\nR\t2\t0.80 0.86 0.95 0.92\tD\tST. LOUIS GRAIN\tSt. Louis\tNov. 19\tSt. Louis grain report\tdistant: true; bbox estimated; rows omitted\nN\tNo local market report is visible in these three regions. The paper's home town is not named in the text. All market reports shown are for distant cities (Kansas City, Chicago, St. Louis, New York). Images 1 and 3 overlap and repeat the same Kansas City live stock text. Bboxes are estimates from region boxes, not measured.",
+ "usage": {
+  "prompt_tokens": 8795,
+  "completion_tokens": 2468,
+  "total_tokens": 11263,
+  "cost": 0.0021135,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0021135,
+   "upstream_inference_prompt_cost": 0.0008795,
+   "upstream_inference_completions_cost": 0.001234
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1826,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 10.87,
+ "cost": 0.0021135,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn82015080_18921130e1",
+ "extra": {},
+ "input": "ocr_text"
+}

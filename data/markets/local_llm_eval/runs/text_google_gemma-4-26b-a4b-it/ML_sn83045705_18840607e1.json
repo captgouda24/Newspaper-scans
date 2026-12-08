@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.581 0.346 0.727 0.71\tL\tWKJH1TA MARKEJS.\tWKJH1TA\t\n\t\tLive Stock.\t\n\t\tFat cows and heifers\t.\t4 IKfeM\t4'J\tb\t1\n\t\tFat shipping hogs. best\t.\t3 l3 -Vt\tb\t1\n\t\tProduce.\t\n\t\tWholesale.\tRetail.\t\n\t\tChickens, ir doren\t.\t20\t\n\t\tS. (J Hams\t.\t15\t\n\t\tKaron sides\t.\t1 00\t1 20\t\n\t\tFlour, high patent.\t2 fi5ft2 W\t3 50\t\n\t\tFlour, patent\t2 45&2 05\t\n\t\tFlour, X.VXX\t2 00\t\n\t\tMilling wheat\t.\t50M75\t\n\t\tCorn\t.\t2Ni30\t\n\t\tOats\t.\t\n\t\tCorn, pure white\t.\t55i.40\t\nR\t1\t0.585 0.585 0.72 0.752\tD\tKanai City Live Stock.\tKansas City\t\nR\t1\t0.585 0.712 0.72 0.817\tD\tSt. Louis Grain and Produce.\tSt. Louis\t\nR\t1\t0.585 0.777 0.72 0.897\tD\tChicago Grain and Produce.\tChicago\t\nR\t1\t0.585 0.777 0.72 0.897\tD\tChicago Lie Stock.\tChicago\t\nN\tThe \"WKJH1TA\" heading is likely a noisy OCR of \"WEEKLY\" or a local town name.",
+ "usage": {
+  "prompt_tokens": 4575,
+  "completion_tokens": 439,
+  "total_tokens": 5014,
+  "cost": 0.0003991282,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003991282,
+   "upstream_inference_prompt_cost": 0.000282003,
+   "upstream_inference_completions_cost": 0.0001171252
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 3.17,
+ "cost": 0.0003991282,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn83045705_18840607e1",
+ "extra": {},
+ "input": "ocr_text"
+}

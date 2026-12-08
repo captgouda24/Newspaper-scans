@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.339 0.72 0.52 0.984\tL\tBest Prices\tCooper's, Baxter\t1907-08-29\tHena, per pound 07 c\\nspring cblcken,2l6a and over .09 r\\nBroilers, 1H to 2 ibo., per lb... ..09 c\\nBoosters, old, each IS c\\nBoosters, young:, each 19 c\\nSen Turkeys, per lb 07 . c\\nToang gobblers, per lb ..07 c\\nOld gobblers, per lb 07 c\\nGeese. per lb.......... 04 c\\nDocks, per lb .09 1\\nYoung docks, per lbs ....CO r\\nEggs, per doe.... 19 c\\nBatter per lb.... 14 c\\nGreen bides, per lb ...0Bc\tpoultry\tHena\t \t07\tc\tb\t1\n\t\tpoultry\tspring chicken, 2lb and over\t09\tc\tb\t1\n\t\tpoultry\tBroilers, 1lb to 2 lbs\t09\tc\tb\t1\n\t\tpoultry\tBoosters, old\t15\tc\tb\t1\n\t\tpoultry\tBoosters, young\t19\tc\tb\t1\n\t\tpoultry\tSen Turkeys\t07\tc\tb\t1\n\t\tpoultry\tYoung gobblers\t07\tc\tb\t1\n\t\tpoultry\tOld gobblers\t07\tc\tb\t1\n\t\tpoultry\tGeese\t04\tc\tb\t1\n\t\tpoultry\tDucks\t09\tc\tb\t1\n\t\tpoultry\tYoung ducks\t10\tc\tb\t1\n\t\tpoultry\tEggs\t19\tc\tb\t1\n\t\tpoultry\tButter\t14\tc\tb\t1\n\t\tpoultry\tGreen birds\t08\tc\tb\t1\nN\tOCR errors in commodity names (Hena/Hen, cblcken/chicken, ibo/lb, Sen/Hen, Toang/Young, Docks/Ducks, Batter/Butter, bides/birds). Prices are buying prices based on \"Best Prices\" and \"Prices paid for produce\" context.",
+ "usage": {
+  "prompt_tokens": 1463,
+  "completion_tokens": 537,
+  "total_tokens": 2000,
+  "cost": 0.00023345092,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00023345092,
+   "upstream_inference_prompt_cost": 9.017932e-05,
+   "upstream_inference_completions_cost": 0.0001432716
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 4.17,
+ "cost": 0.00023345092,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn83040592_19070829e1",
+ "extra": {},
+ "input": "ocr_text"
+}

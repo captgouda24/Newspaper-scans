@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.666 0.75 0.835 0.834\tL\tAshtabula Market.\tAshtabula\tAug. 30, 1873\t\t\n\t\tCorn, shelled\t \t?\tper\tu\t1\n\t\tOats, old\t \t40\tper\tu\t1\n\t\tBarley\t \t?\tper\tu\t1\n\t\tLime\t \t14 in 15\tper\tu\t1\nR\t3\t0.75 0.83 0.835 0.834\tD\tCHICAGO MARKET.\tChicago\tAug. 30, 1873\tFrom the Chicago Tribune.\t\nN\tThe Ashtabula market text is noisy OCR; prices for Corn, Oats, Barley, and Lime are transcribed as best as possible. The Chicago report is a distant market summary.",
+ "usage": {
+  "prompt_tokens": 2971,
+  "completion_tokens": 214,
+  "total_tokens": 3185,
+  "cost": 0.00022044396,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00022044396,
+   "upstream_inference_prompt_cost": 0.00016334876,
+   "upstream_inference_completions_cost": 5.70952e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 2.34,
+ "cost": 0.00022044396,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn83035216_18730830e1",
+ "extra": {},
+ "input": "ocr_text"
+}

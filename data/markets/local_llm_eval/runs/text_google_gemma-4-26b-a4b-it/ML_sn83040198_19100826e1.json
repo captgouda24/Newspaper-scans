@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.433 0.433 0.898 0.600\tL\tLocal Market Report.\tPawnee Rock\tThursday\t\t\n\t\tWheat\tNo. 2\t90\tper bushel\tu\t1\n\t\tCorn\t-\t60\tper bushel\tu\t1\n\t\tFlour\t1st grade\t2 70\tper cwt\tu\t1\n\t\tFlour\t2nd grade\t2 60\tper cwt\tu\t1\n\t\tCorn meal\t-\t1 70\tper cwt\tu\t1\n\t\tCorn chop\t-\t1 40\tper cwt\tu\t1\n\t\tBran\t-\t1 00\tper cwt\tu\t1\n\t\tShort [wheat]\t-\t1 10\tper cwt\tu\t1\n\t\tLard\t-\t15\tper pound\tu\t1\n\t\tButter\t-\t50\tper pound\tu\t1\n\t\tEggs\t-\t14\tper dozen\tu\t1\n\t\tHens\t-\t08\tper pound\tu\t1\n\t\tRoosters\t-\t15\teach\tu\t1\n\t\tHides\t-\ttf\tper pound\tu\t1\n\t\tCattle\tbutchered\t3'c\t-\tu\t1\n\t\tHogs\t-\t8c\t-\tu\t1\n\t\tSpring Chickens\t-\t10c\t-\tu\t1\nN\tHides price 'tf' is unclear; Cattle price '3'c' is unclear.",
+ "usage": {
+  "prompt_tokens": 1810,
+  "completion_tokens": 362,
+  "total_tokens": 2172,
+  "cost": 0.000223904,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000223904,
+   "upstream_inference_prompt_cost": 0.000126164,
+   "upstream_inference_completions_cost": 9.774e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.07,
+ "cost": 0.000223904,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn83040198_19100826e1",
+ "extra": {},
+ "input": "ocr_text"
+}

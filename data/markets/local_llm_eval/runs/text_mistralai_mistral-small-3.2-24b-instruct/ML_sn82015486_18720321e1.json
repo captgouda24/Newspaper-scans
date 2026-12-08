@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\n\nR\t1\t0.142 0.453 0.309 0.718\tL\tWILLIAMSBURG MARKET.\tWilliamsburg\tMarch 17\tFlour 70&72. No.211 73.\tnote: \"Corrected weekly\" not seen, but prices listed suggest local market\n\t\tFlour\tNo. 2\t70@72\tper bu\tb\t1\n\t\tFlour\tNo. 2\t73\tper bu\tb\t1\n\t\tBarley\tchoice Iowa spring\t75\tper bu\tb\t1\n\t\tPotatoes\t\t10@73\tper bu\tb\t1\n\t\tHour\t\t44.73@55.00\tper hundred\tb\t1\n\t\tButter\t\t13\tper lb\tb\t1\n\t\tEggs\t\t10\tper dozen\tb\t1\n\t\tHide-Dry\t\t16\tper lb\tb\t1\n\t\tCoal\t\t40\tper ton\tb\t1\n\t\tChickens\t\t1.50@1.75\tper dozen\tb\t1\n\t\tNails\t\t15\tper keg\tb\t1\n\t\tCottonwood Lumber\t19.00@20.00\tper M\tb\t1\n\t\tHogs\t\t1.25\tper 100 pounds, gross\tb\t1\n\t\tPork\tclear sides\t10\tper lb\tb\t1\n\t\tPork\tHams\t12\tper lb\tb\t1\n\t\tPork\tLard\t10\tper lb\tb\t1\n\t\tSugar\t\thalf\tper lb\tb\t1\n\t\tCoffee\t\t43\tper lb\tb\t1\n\t\tOranges\t\t12\tper dozen\tb\t1\n\t\tPeaches\t\t12\tper dozen\tb\t1\n\t\tWheat\tNo. 2\t39@40\tper bu\tb\t1\n\t\tWheat\tNo. 3\t33\tper bu\tb\t1\n\t\tWheat\tNo. 3\t31\tper bu\tb\t1\n\t\tCorn\tNo. 2\t40@41\tper bu\tb\t1\n\t\tCorn\tNo. 3\t49@50\tper bu\tb\t1\n\t\tCorn\twhite mixed\t49@50\tper bu\tb\t1\n\t\tCorn\tmixed and yellow\t49@50\tper bu\tb\t1\n\t\tCorn\twhite\t54\tper bu\tb\t1\n\t\tOats\tNo. 2 mixed\t30\tper bu\tb\t1\n\t\tMess Pork\t\t73@75\tper lb\tb\t1\n\t\tMess Pork\tseller April\t73\tper lb\tb\t1\n\t\tLard\t\t83@85\tper lb\tb\t1\n\t\tHams\t\t18\tper lb\tb\t1\n\t\tHams\tplain\t73\tper lb\tb\t1\n\t\tHulk Meats\t\tsteady\tper lb\tb\t1\n\t\tShoulders\t\t4\tper lb\tb\t1\n\t\tShoulders\tclear rib\t5\tper lb\tb\t1\n\t\tShoulders\tclear sides\t6\tper lb\tb\t1\n\t\tHogs\t\t50@70\tper 100 pounds, gross\tb\t1\n\nR\t1\t0.142 0.453 0.309 0.718\tD\tST. LOUIS MARKET.\tSt. Louis\tMarch 17\tFlour Slow but unchained.\tnote: \"St. Louis\" is a big city, but the report is brief and may be local; included as distant for safety\n\t\tFlour\t\tSlow but unchained\tper bu\tb\t0\n\nR\t1\t0.142 0.453 0.309 0.718\tD\tCHICAGO MARKET.\tChicago\tMarch 18\tFlour Quiet and firm: extra spring at 1, djc.\tnote: \"Chicago\" is a big city\n\t\tFlour\textra spring\t1\tper bu\tb\t0\n\t\tFlour\tseller April\t\tper bu\tb\t0\n\t\tOats\tNo. 2\t\t36@37\tper bu\tb\t0\n\t\tBarley\t\t30\tper bu\tb\t0\n\t\tLard\t\t83@85\tper lb\tb\t0\n\t\tHams\t\t18\tper lb\tb\t0\n\t\tHams\tplain\t73\tper lb\tb\t0\n\t\tHulk Meats\t\tQuiet and steady\tper lb\tb\t0\n\t\tCorn\tNo. 3\t\t39@40\tper bu\tb\t0\n\t\tMess Pork\t\t73@75\tper lb\tb\t0\n\t\tMess Pork\tseller April\t73\tper lb\tb\t0\n\t\tPork\tclear sides\t10\tper lb\tb\t0\n\t\tPork\tHams\t12\tper lb\tb\t0\n\t\tPork\tLard\t10\tper lb\tb\t0\n\t\tShoulders\t\t4\tper lb\tb\t0\n\t\tShoulders\tclear rib\t5\tper lb\tb\t0\n\t\tShoulders\tclear sides\t6\tper lb\tb\t0\n\t\tHogs\t\t50@70\tper 100 pounds, gross\tb\t0\n\nN\tThe \"WILLIAMSBURG MARKET\" report is assumed local due to the detailed commodity list and lack of a distant city name. The \"ST. LOUIS MARKET\" report is marked distant due to the city name, though it is brief. The \"CHICAGO MARKET\" report is clearly distant.",
+ "usage": {
+  "prompt_tokens": 2802,
+  "completion_tokens": 1357,
+  "total_tokens": 4159,
+  "cost": 0.00048155,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00048155,
+   "upstream_inference_prompt_cost": 0.00021015,
+   "upstream_inference_completions_cost": 0.0002714
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 19.39,
+ "cost": 0.00048155,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn82015486_18720321e1",
+ "extra": {},
+ "input": "ocr_text"
+}

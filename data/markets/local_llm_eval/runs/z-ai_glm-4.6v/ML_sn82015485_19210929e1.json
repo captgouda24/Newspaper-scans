@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.1 0.32 0.9 0.68\tL\tLOCAL MARKET QUOTATIONS\t\tSeptember 29th\tThe following prices prevail on the local market today, September 29th.\t\n\tWheat\ttop\t$1.15\tbu\tu\t1\n\tCorn, oats and barley\tfrom 35c to 50c\t35c to 50c\tnone\tu\t1\n\tEggs\t\t28c\t\tu\t1\n\tCream\t\t34c\t\tu\t1\n\tHens\t\t12c to 17c\t\tu\t1\n\tSprings\t\t16c\t\tu\t1\n\tOld roosters\t\t6c\t\tu\t1\n\tTurkeys\t\t32c\t\tu\t1\n\tBran\t\t75c\t\tu\t1\n\tShorts\t\t$1.00\t\tu\t1\n\tCoal, delivered, ton\t\t$14.50\t\tu\t1",
+ "usage": {
+  "prompt_tokens": 2215,
+  "completion_tokens": 3741,
+  "total_tokens": 5956,
+  "cost": 0.00385065,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 723,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00385065,
+   "upstream_inference_prompt_cost": 0.00048375,
+   "upstream_inference_completions_cost": 0.0033669
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3523,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 153.33,
+ "cost": 0.00385065,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn82015485_19210929e1",
+ "extra": {}
+}

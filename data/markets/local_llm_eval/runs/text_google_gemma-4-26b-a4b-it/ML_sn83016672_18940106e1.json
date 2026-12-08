@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.168 0.581 0.331 0.846\tL\tLOCAL MARKETS.\tLocal\tMay, 1894\t\t\n\t\tApples\tmixed\t30\tper bushel\tu\t1\n\t\tApples\tHand picked\t1.00\tper bushel\tu\t1\n\t\tDates\t\t10\tper bushel\tu\t1\n\t\tButter\tDairy\t18-20\tper pound\tu\t1\n\t\tFlour\t\t.00\tper bushel\tu\t0\n\t\tCorn\t\tper stalk\tu\t1\n\t\tCatawba\t\t130\tper pound\tu\t1\n\t\tHoney\tsaucy white\t140\tper pound\tu\t1\n\t\tLard\thot-house\t1.10\tper pound\tu\t1\n\t\tPotatoes\tyoung\t53-60\tper bushel\tu\t1\n\t\tPotatoes\tman\t?\tper bushel\tu\t1\n\t\tPeanuts\t\t20\tper dozen\tu\t1\n\t\tRaisins\t\t?\tper bushel\tu\t1\n\t\tRice\t\t?\tper bushel\tu\t1\n\t\tVines\t\t?\tper dozen bunches\tu\t1\n\t\tWheat\tCommon\t?\tper bushel\tu\t1\n\t\tWheat\tfair\t?\tper bushel\tu\t1\n\t\tWheat\tfancy\t?\tper bushel\tu\t1\n\t\tWheat\tNo. 1\t?\tper bushel\tu\t1\n\t\tMolasses\tCommon\t?\tper gallon\tu\t1\n\t\tMolasses\tfair\t?\tper gallon\tu\t1\n\t\tMolasses\tfancy\t?\tper gallon\tu\t1\nR\t6\t0.17 0.65 0.33 0.99\tD\tChicago Livestock\tChicago\tJan. 5\tChicago Livestock. Cattle Receipts, $8.00 common to extra...\t\nN\tImage 1 and 2 contain overlapping OCR of the same local market report and a distant Chicago market report.",
+ "usage": {
+  "prompt_tokens": 3543,
+  "completion_tokens": 473,
+  "total_tokens": 4016,
+  "cost": 0.0004962,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004962,
+   "upstream_inference_prompt_cost": 0.0003543,
+   "upstream_inference_completions_cost": 0.0001419
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 3.43,
+ "cost": 0.0004962,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn83016672_18940106e1",
+ "extra": {},
+ "input": "ocr_text"
+}

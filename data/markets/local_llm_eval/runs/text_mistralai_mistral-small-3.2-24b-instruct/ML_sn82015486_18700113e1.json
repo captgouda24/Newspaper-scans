@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\n\nR\t1\t0.044 0.612 0.2 0.884\tL\tMARKETS.\t\tCorrected Wednesday\t\tnote: \"Corrected Wednesday\" suggests local market report, but no specific town named; assuming local based on context\n\t\tWheat\t\t50@65\tper bu\tb\t1\n\t\tWheat\t\t120\tper bu\tb\t1\n\t\tCorn\t\t35@50\tper bu\tb\t1\n\t\tCorn\t\t72@81\tper bu\tb\t1\n\t\tOats\t\t25@30\tper bu\tb\t1\n\t\tOats\t\t35@47\tper bu\tb\t1\n\t\tBarley\t\t40@50\tper bu\tb\t1\n\t\tBarley\t\t70@1.50\tper bu\tb\t1\n\t\tPotatoes\t\t50@55\tper bu\tb\t1\n\t\tPotatoes\t\t32@40\tper bu\tb\t1\n\t\tFlour\t\t100\tper bu\tb\t1\n\t\tFlour\t\t253.00\tper bu\tb\t1\n\t\tFlour\t\t275@325\tper bu\tb\t1\n\t\tFlour\t\t2.00@3.00\tper bu\tb\t1\n\t\tBacon\t\t18@19\tper lb\tb\t1\n\t\tBacon\t\t14@18\tper lb\tb\t1\n\t\tHam\t\t20@21\tper lb\tb\t1\n\t\tHam\t\t18@21\tper lb\tb\t1\n\t\tButter\t\t25@30\tper lb\tb\t1\n\t\tButter\t\t23@36\tper lb\tb\t1\n\t\tEggs\t\t25@23\tper doz\tb\t1\n\t\tEggs\t\t23@37\tper doz\tb\t1\n\t\tHides\t\t15@17\tper lb\tb\t1\n\t\tHides\t\t19@20\tper lb\tb\t1\n\t\tSalt\t\t40@50\tper bbl\tb\t1\n\t\tSalt\t\t30@55\tper bbl\tb\t1\n\t\tSir\t\t14@20\tper lb\tb\t1\n\t\tSir\t\t15@18\tper lb\tb\t1\n\t\tCotton\t\t25@23\tper lb\tb\t1\n\t\tCotton\t\t21@25\tper lb\tb\t1\n\t\tCotton\t\t20@25\tper lb\tb\t1\n\t\tWool\t\t35@50\tper lb\tb\t1\n\t\tWool\t\t47@50\tper lb\tb\t1\n\t\tWool\t\t51@53\tper lb\tb\t1\n\t\tApples\t\t12@8\tper bu\tb\t1\n\t\tApples\t\t9@6\tper bu\tb\t1\n\t\tPeaches\t\t15@12\tper bu\tb\t1\n\t\tPeaches\t\t8@9\tper bu\tb\t1\n\t\tNew Nails\t\t5\tper kg\tb\t1\n\t\tNew Nails\t\t00\tper kg\tb\t1\n\t\tNew Nails\t\t50@25\tper kg\tb\t1\n\t\tNew Nails\t\t50@25\tper kg\tb\t1\n\t\tHogs\t\t100 gro\t70\tper lb\tb\t1\n\t\tHogs\t\t100 gro\t00\tper lb\tb\t1\n\t\tHogs\t\t100 gro\t80\tper lb\tb\t1\n\t\tHogs\t\t100 gro\t03\tper lb\tb\t1\n\nN\tNote: The text contains a mix of commodity prices, some of which may not be local (e.g., St. Louis prices mentioned). The \"Corrected Wednesday\" suggests a local market report, but the exact town is not specified. The prices are transcribed as-is, with unclear digits marked as ?. The \"Hogs\" entry is particularly unclear, with \"100 gro\" possibly meaning 100 gross or another unit. The \"New Nails\" entry has inconsistent pricing.",
+ "usage": {
+  "prompt_tokens": 1864,
+  "completion_tokens": 1003,
+  "total_tokens": 2867,
+  "cost": 0.0005106,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005106,
+   "upstream_inference_prompt_cost": 0.0002097,
+   "upstream_inference_completions_cost": 0.0003009
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 14.99,
+ "cost": 0.0005106,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn82015486_18700113e1",
+ "extra": {},
+ "input": "ocr_text"
+}

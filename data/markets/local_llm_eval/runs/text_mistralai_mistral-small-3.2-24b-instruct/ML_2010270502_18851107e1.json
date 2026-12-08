@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.761 0.603 0.932 0.883\tL\tNORTH PLATTE MARKETS.\tNorth Platte\tCorrected Wednesday\t\tnote: \"Corrected weekly\" implies local market\n\t\tCorn\t\t65@70\tper cwt\tb\t1\n\t\tOats\t\t115@120\tper cwt\tb\t1\n\t\tChopped Feed\t\t1.10\tper cwt\tb\t1\n\t\tShorts\t\t1.00\tper cwt\tb\t1\n\t\tBran\t\t0.80\tper cwt\tb\t1\n\t\tSunbeam\t\t2.35\tper cwt\tb\t1\n\t\tOther Nebraska brands\t\t2.00@2.50\tper cwt\tb\t1\n\t\tMinneapolis\t\t2.00\tper cwt\tb\t1\n\t\tButter\t\t30\tper lb\tb\t1\n\t\tCreamery\t\t30\tper lb\tb\t1\n\t\tCreamery\t\tper box\t0.25\tper box\tb\t1\n\t\tEggs\t\t35\tper dozen\tb\t1\n\t\tPotatoes\t\tper bushel\t0.25\tper bushel\tb\t1\n\t\tBeans\t\t2.25\tper bushel\tb\t1\n\t\tLard\t\t0.03\tper lb\tb\t1\n\t\tSpring Chickens\t\t35@40\tper lb\tb\t1\nN\tOCR noise: \"per cwt\" often misread as \"per cwt\", \"per box\" as \"perbox\", \"per bushel\" as \"per bushel\"",
+ "usage": {
+  "prompt_tokens": 1775,
+  "completion_tokens": 401,
+  "total_tokens": 2176,
+  "cost": 0.0003199875,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003199875,
+   "upstream_inference_prompt_cost": 0.0001996875,
+   "upstream_inference_completions_cost": 0.0001203
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 7.89,
+ "cost": 0.0003199875,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_2010270502_18851107e1",
+ "extra": {},
+ "input": "ocr_text"
+}

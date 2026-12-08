@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.546 0.461 0.703 0.677\tD\tCleveland Wholesale Market\tCleveland\tSept. 13\tDealers pay the following Prices, Cleveland Wholesale Market. WEDNESDAY, Sept. 13.\t\nR\t3\t0.55 0.56 0.7 0.76\tD\tNew York Cattle Market\tNew York\tSept. 12, 1871\tNew York Cattle Market. NEW YORK, SEPT. 12, 1871.\t\nR\t3\t0.55 0.72 0.7 0.82\tD\tNew York Cattle Market\tNew York\tSept. 12, 1871\tNew York Cattle Market. NEW YORK, SEPT. 12, 1871.\t\nN\tImage 1 contains an Ashtabula Market report, but Ashtabula is a smaller town/port; however, the text is heavily fragmented and mixed with Cleveland/New York data, making it unreliable for transcription.",
+ "usage": {
+  "prompt_tokens": 2775,
+  "completion_tokens": 249,
+  "total_tokens": 3024,
+  "cost": 0.0003522,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003522,
+   "upstream_inference_prompt_cost": 0.0002775,
+   "upstream_inference_completions_cost": 7.47e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 2.02,
+ "cost": 0.0003522,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn83035216_18710916e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.397 0.35 0.56 0.512\tL\tIOLA MARKET.\tIola\t\tCATTI.KA.ND HOGS.\n\t\tCATTLE AND HOGS\tLire hogs\t5\tper\tu\t1\n\t\tCATTLE AND HOGS\tDressed hogs\t7.00\tper\tu\t1\n\t\tCATTLE AND HOGS\tMilch cows\t30.00\tper\tu\t1\n\t\tCATTLE AND HOGS\tFat cattle\t30\tper\tu\t1\n\t\tGRAIN\tWheat, best\t1.00\tper\tu\t1\n\t\tGRAIN\tWheat, 2nd best\t75c\tper\tu\t1\n\t\tGRAIN\tCorn\t20c\tper\tu\t1\n\t\tGRAIN\tOats\t20c\tper\tu\t1\n\t\tPRODUCE\tGreen Apples\t.10@.50\tper\tu\t1\n\t\tPRODUCE\tBeans (Dry)\t1.00@1.25\tper\tu\t1\n\t\tPRODUCE\tBeets\t.Wc\tper\tu\t1\n\t\tPRODUCE\tTurnips\t15c\tper\tu\t1\n\t\tPRODUCE\tButter, 1st quality\t12c\tper\tu\t1\n\t\tPRODUCE\tButter, 2d quality\t10c\tper\tu\t1\n\t\tPRODUCE\tIrish potatoes\t8c\tper\tu\t1\n\t\tPRODUCE\tEggs\t8c\tper\tu\t1\n\t\tPRODUCE\tChickens, live, per dozen\t2.00\tper\tu\t1\n\t\tHIDES\tGreen\t4c\tper\tu\t1\n\t\tHIDES\tDrying\t10c\tper\tu\t1\n\t\tWOOD\tHickory\t3.00@3.50\tper\tu\t1\n\t\tSALT\tOhio River\t2.50\tper\tu\t1\n\t\tSALT\tSaginaw\t2.63\tper\tu\t1\n\t\tREVISIONS AT RETAIL PRICES\tIola Mills, XXXX, per 100lbs\t4.00\tper\tu\t1\n\t\tREVISIONS AT RETAIL PRICES\tIola Mills, XXX\t3.25\tper\tu\t1\n\t\tREVISIONS AT RETAIL PRICES\tChoice Spring wheat flour\t4.00\tper\tu\t1\n\t\tREVISIONS AT RETAIL PRICES\tCorn meal per 100 pounds\t1.00\tper\tu\t1\n\t\tREVISIONS AT RETAIL PRICES\tSalt pork, per pound\t16c\tper\tu\t1\n\t\tREVISIONS AT RETAIL PRICES\tsugar cured hams\t17c\tper\tu\t1\n\t\tREVISIONS AT RETAIL PRICES\tChoice steak\t10c\tper\tu\t1\n\t\tREVISIONS AT RETAIL PRICES\tBest Rio. tier pound\t28.5c\tper\tu\t1\n\t\tREVISIONS AT RETAIL PRICES\tSecond Rio per pound\t25c\tper\tu\t1\n\t\tT.K.\tImDerial KBI\t40\tper\tu\t1\n\t\tT.K.\tGunpowder\t12.50@15.00\tper\tu\t1\n\t\tT.K.\tJapan\t1.00\tper\tu\t1\n\t\tSUGAR\tA\t12.5c\tper\tu\t1\n\t\tSUGAR\tExC\t12c\tper\tu\t1\n\t\tSUGAR\tXXX\t11.5c\tper\tu\t1\n\t\tSUGAR\tNew Orleans\t16c\tper\tu\t1\nN\tOCR errors in prices (e.g., \"2002 30\" for cattle, \"il.00150\" for apples, \"lu e\" for butter) make some values uncertain.",
+ "usage": {
+  "prompt_tokens": 2420,
+  "completion_tokens": 905,
+  "total_tokens": 3325,
+  "cost": 0.0005135,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005135,
+   "upstream_inference_prompt_cost": 0.000242,
+   "upstream_inference_completions_cost": 0.0002715
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 6.05,
+ "cost": 0.0005135,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn83040340_18760219e1",
+ "extra": {},
+ "input": "ocr_text"
+}

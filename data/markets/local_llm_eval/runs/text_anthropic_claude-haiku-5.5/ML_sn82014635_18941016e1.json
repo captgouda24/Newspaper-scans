@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.43 0.60 0.57 0.87\tL\tWICHITA MARKETS.\tWichita\tOct. 15\t\tHog market steady; cattle market steady. Yard sales are OCR-garbled, so many prices carry ? digits.\n\t\tHogs\tNo. 7, avg 275 lb\t4.50\t \tb\t1\n\t\tHogs\tNo. 4, avg 212 lb\t4.?5\t\tb\t0\n\t\tHogs\tNo. 5, avg 224 lb\t4.?? \t\tb\t0\n\t\tHogs\tNo. 2, avg 231 lb\t4.0?\t\tb\t0\n\t\tHogs\tNo. 5, avg 240 lb\t4.?1\t\tb\t0\n\t\tHogs\tNo. 2, avg 260 lb\t4.65\t\tb\t1\n\t\tHogs\tNo. 11, avg 218 lb\t?.63\t\tb\t0\n\t\tCattle\t12 cows and heifers, avg 760 lb\t2.?5\t\tb\t0\n\t\tCattle\t19 cows and heifers, avg 787 lb\t2.05\t\tb\t1\n\t\tCattle\t7 stockers, avg 588 lb\t2.70\t\tb\t0\n\t\tCattle\t6 stockers, avg 600 lb\t2.75\t\tb\t1\n\t\tCattle\t1 cow\t1.70\t\tb\t1\n\t\tCattle\t1 bull, avg 1420 lb\t1.?0\t\tb\t0\n\t\tCattle\t1 stock steer, avg 570 lb\t2.?5\t\tb\t0\n\t\tCattle\tstock steers, avg 575 lb\t2.25\t\tb\t1\n\t\tCattle\t1 feeder, avg 1180 lb\t3.75\t\tb\t1\n\t\tCattle\t2 heifers, avg 910 lb\t2.10\t\tb\t1\nR\t3\t0.43 0.72 0.57 0.92\tL\tCAMPBELL PRODUCE CO. buying list (Butter, Eggs and Poultry)\tTopeka (Corner First and Fifth)\t\tWanted daily\tDealer's buying list set as a text table; town inferred as Topeka from the Kansas dealer ad, so the market place is uncertain.\n\t\tLive poultry\tTurkeys\tover 8 lbs: 5 to 5?\tper lb\tb\t0\n\t\tLive poultry\tHens\t4 to 4?\tper lb\tb\t0\n\t\tLive poultry\tRoosters\t?\tper lb\tb\t0\n\t\tLive poultry\tSpring chickens\t4 to 4?\tper lb\tb\t0\n\t\tLive poultry\tDucks\t4 to 4?\tper lb\tb\t0\n\t\tEggs\twithout cases\t13\tper doz\tb\t0\n\t\tButter\tfresh\t10 to 12\t\tb\t0\nR\t3\t0.292 0.44 0.45 0.70\tD\tCHICAGO GRAIN AND PROVISIONS\tChicago\t\t\t\t\t\nR\t3\t0.292 0.44 0.58 0.70\tD\tOMAHA LIVE STOCK\tOmaha\t\t\t\t\t\nR\t3\t0.42 0.0 0.58 0.22\tD\tKANSAS CITY GRAIN\tKansas City\t\t\t\t\t\nR\t3\t0.43 0.16 0.57 0.48\tD\tCHICAGO LIVE STOCK\tChicago\t\t\t\t\t\nR\t3\t0.29 0.03 0.46 0.63\tD\tNEW ORLEANS COTTON\tNew Orleans\t\t\t\t\t\nN\tMarket reports on page 3 for Chicago, Kansas City, Omaha, St. Louis and New Orleans are distant (no rows). The Hodges & Seymour grain quotations and the Wichita hog and cattle yard sales are heavily garbled. The Wichita yard report was treated as local because Wichita is a stock-yard town. The Campbell dealer list's town is inferred, not printed in the OCR.",
+ "usage": {
+  "prompt_tokens": 12848,
+  "completion_tokens": 4263,
+  "total_tokens": 17111,
+  "cost": 0.0034163,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0034163,
+   "upstream_inference_prompt_cost": 0.0012848,
+   "upstream_inference_completions_cost": 0.0021315
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3030,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 19.43,
+ "cost": 0.0034163,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn82014635_18941016e1",
+ "extra": {},
+ "input": "ocr_text"
+}
