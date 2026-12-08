@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn88059319_19090115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1030,
+   "ocr_real_words": 0.969,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622892:1909011501:0551"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6042,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622892:1909011501:0552"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3556,
+   "ocr_real_words": 0.967,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.979,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622892:1909011501:0553"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5344,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.966,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622892:1909011501:0554"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_19090115_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.312,
+    0.608,
+    0.457,
+    0.757
+   ],
+   "ocr_hint": "Wheat 90fffi\nOats 40fa42\nShelled Corn 60\nTimothy seed per cwt 2.7561/2.80\nBarley 49fti !2\nFlax seed 1.25611.40\nClover seed per cwt 9.00@\nLive hogs 5.00@5.50\nBee",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn88059319_19090115_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.727,
+    0.733,
+    0.881,
+    0.82
+   ],
+   "ocr_hint": "Highest Cash Prices Paid for Hides.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
