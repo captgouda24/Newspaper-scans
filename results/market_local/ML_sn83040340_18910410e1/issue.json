@@ -1,0 +1,20 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn83040340_18910410e1",
+ "pages_checked": [3],
+ "reports": [
+  {"page_seq": 3, "bbox": [0.55, 0.712, 0.68, 0.778], "distant": true, "heading": "THE MARKETS. GRAIN. Kansas City, April 6.", "market_place": "Kansas City", "rows": []},
+  {"page_seq": 3, "bbox": [0.55, 0.78, 0.68, 0.823], "distant": true, "heading": "St. Louis April 6.", "market_place": "St. Louis", "rows": []},
+  {"page_seq": 3, "bbox": [0.55, 0.824, 0.68, 0.855], "distant": true, "heading": "Chicago, April 6.", "market_place": "Chicago", "rows": []},
+  {"page_seq": 3, "bbox": [0.55, 0.857, 0.68, 0.882], "distant": true, "heading": "New York, April 6.", "market_place": "New York", "rows": []},
+  {"page_seq": 3, "bbox": [0.55, 0.878, 0.68, 0.903], "distant": true, "heading": "STOCK. Kansas City, April 6.", "market_place": "Kansas City", "rows": []},
+  {"page_seq": 3, "bbox": [0.55, 0.904, 0.68, 0.921], "distant": true, "heading": "St. Louis, April 6", "market_place": "St. Louis", "rows": []},
+  {"page_seq": 3, "bbox": [0.55, 0.922, 0.68, 0.937], "distant": true, "heading": "Chicago, April 6.", "market_place": "Chicago", "rows": []}
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only flagged region is 'THE MARKETS' (p3), all distant city quotations; no local Iola report seen. regions.json iiif_base values point to unrelated batches (Chelsea MI, Norfolk/Falls City NE), but the fetched zoom looks like the right paper (Kansas content, p3 layout)."
+}
