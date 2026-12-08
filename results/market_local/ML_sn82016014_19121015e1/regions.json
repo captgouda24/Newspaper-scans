@@ -1,0 +1,214 @@
+{
+ "issue": "ML_sn82016014_19121015e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5774,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 10,
+   "ocr_words": 4989,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.117,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3770,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7315,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3047,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3970,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3806,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3577,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 9,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2679,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 10,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4544,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.082,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 11,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5093,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.12,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 12,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3937,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.556,
+     0.792,
+     0.835,
+     1
+    ],
+    "ocr_hint": "Galveston, Tex., Oct. 15. COTTON\nMarket lower, 11c.\nPt-\n3,800. Market steady, steers, 6.7oSl.50;\ncows and heifers, $3.25g8.76; calves, $4-50\ns.oo.\nHOGS Receipts",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [],
+  "ocr_regions_dropped": 3,
+  "regions_added": 0,
+  "cost_usd": 0.00633,
+  "audit": false
+ }
+}
