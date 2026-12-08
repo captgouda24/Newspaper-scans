@@ -196,6 +196,7 @@ def _clear_interrupted_git():
     a rebase or merge, with summary files unmerged; every later command would then fail. Abort it: the worktree is
     reset to the branch next anyway, and the killed command's change was either pushed already or is redone."""
     g = WT / ".git"
+    found = False
     il = g / "index.lock"
     # a command killed mid-git (feeder's 600 s timeout, lanes.py stopping a reader) leaves index.lock behind and every
     # later git command fails. Holding the queue lock, no other queue command can be using it; without the lock,
@@ -203,6 +204,7 @@ def _clear_interrupted_git():
     try:
         if il.exists() and (HAVE_LOCK[0] or time.time() - il.stat().st_mtime > 120):
             il.unlink()
+            found = True
     except OSError:
         pass
     # a command killed while writing the index (or a moment of full disk) can leave it empty or cut short: every git
@@ -212,17 +214,59 @@ def _clear_interrupted_git():
     try:
         if ix.exists() and ix.stat().st_size < 32 and not il.exists():
             ix.unlink()
+            found = True
     except OSError:
         pass
     if (g / "rebase-merge").exists() or (g / "rebase-apply").exists():
         sh("git", "rebase", "--abort", check=False)
+        found = True
     if (g / "MERGE_HEAD").exists():
         sh("git", "merge", "--abort", check=False)
+        found = True
+    return found
+
+
+CLEAN_MARK_SECONDS = 600     # a clean-marker older than this is not trusted: full reset (insurance against other writers)
+
+
+def _clean_mark():
+    return WT / ".git" / "queue-clean"
+
+
+def _mark_clean():
+    """Record that the worktree is exactly HEAD (called after a successful push of every file the command wrote), so
+    the next sync() can skip `reset --hard` + `clean`, which stat and walk all ~90,000 files of the queue folder."""
+    try:
+        h = sh("git", "rev-parse", "HEAD", check=False).stdout.strip()
+        if h:
+            _clean_mark().write_text(h)
+    except OSError:
+        pass
+
+
+def _take_clean_mark():
+    """The HEAD the worktree was marked clean at, or None; the mark is used up (the command is about to write)."""
+    f = _clean_mark()
+    try:
+        h = f.read_text().strip() if time.time() - f.stat().st_mtime < CLEAN_MARK_SECONDS else None
+        f.unlink()
+        return h
+    except OSError:
+        return None
 
 
 def sync():
-    _clear_interrupted_git()
+    mark = _take_clean_mark()
+    interrupted = _clear_interrupted_git()
     sh("git", "fetch", "--quiet", "--depth", "50", "origin", BRANCH)
+    if mark and not interrupted:
+        # the last command pushed everything it wrote: only follow the branch (no full reset and clean of the folder)
+        head = sh("git", "rev-parse", "HEAD", check=False).stdout.strip()
+        if head == mark:
+            if head == sh("git", "rev-parse", f"origin/{BRANCH}", check=False).stdout.strip():
+                return
+            if sh("git", "merge", "--ff-only", "--quiet", f"origin/{BRANCH}", check=False).returncode == 0:
+                return
     sh("git", "reset", "--quiet", "--hard", f"origin/{BRANCH}")
     sh("git", "clean", "-fdq")
 
@@ -262,12 +306,21 @@ def push_change(paths, message, retries=12):
                                  text=True).stdout.split())
     paths = [x for x in paths if (WT / x).exists() or any(t == x or t.startswith(x.rstrip("/") + "/") for t in tracked)]
     sh("git", "add", "-A", *paths)
-    sh("git", "commit", "--quiet", "-m", message + TRAILER)
+    # commit with plumbing: `git commit` re-stats all ~90,000 files of the queue folder (0.6 s); the index already
+    # holds exactly what was added, so write its tree and commit that (0.15 s)
+    tree = sh("git", "write-tree").stdout.strip()
+    if tree != sh("git", "rev-parse", "HEAD^{tree}").stdout.strip():
+        c = sh("git", "commit-tree", tree, "-p", "HEAD", "-m", message + TRAILER).stdout.strip()
+        sh("git", "update-ref", "HEAD", c)
+    elif sh("git", "rev-list", "--count", f"origin/{BRANCH}..HEAD", check=False).stdout.strip() == "0":
+        _mark_clean()
+        return True       # nothing changed and nothing of ours unpushed
     for n in range(retries):
         if claim_late():
             break       # a claim past its time limit: give up cleanly (sync below) rather than be killed mid-git
         pr = sh("git", "push", "--quiet", "origin", f"HEAD:{BRANCH}", check=False)
         if pr.returncode == 0:
+            _mark_clean()
             return True
         err = (pr.stderr or pr.stdout).strip()
         if re.search(r"\b(403|401)\b|denied|not allowed|authenticat|could not read Username|permission", err, re.I):
@@ -285,6 +338,7 @@ def push_change(paths, message, retries=12):
             sync()
             return False
         if sh("git", "rev-list", "--count", f"origin/{BRANCH}..HEAD").stdout.strip() == "0":
+            _mark_clean()
             return True       # nothing of ours left to push (the change was only summary files)
     sync()
     return False
@@ -1061,18 +1115,41 @@ def activity(done, claims, states, by_type, local):
 STATUS_EVERY = float(os.environ.get("QUEUE_STATUS_EVERY", "300"))   # seconds; 0 rebuilds on every action
 
 
-def write_status(force=False):
+# done/done-many never rebuild the summaries: a rebuild reads every task, claim and done file (~95,000), took 5-20 s
+# of the machine-wide queue lock in the middle of a reader's `finish`, and summary files in every commit caused most
+# push conflicts. Instead `status` rebuilds and publishes when the copy is older than STATUS_EVERY (`status --refresh`:
+# always), and feeder.py runs `status` every minute (no lock while fresh), so the public dashboard (docs/index.html
+# reads status.json) stays within STATUS_EVERY. Claims, releases etc. still rebuild as a backstop when the copy is
+# older than ACTION_STATUS_EVERY (sessions without a feeder).
+ACTION_STATUS_EVERY = float(os.environ.get("QUEUE_ACTION_STATUS_EVERY", "360"))
+
+
+def status_age():
+    """Seconds since the summaries in the queue folder were generated (inf if unknown)."""
+    try:
+        g = json.loads((WT / "status.json").read_text()).get("generated")
+        return (now() - dt.datetime.fromisoformat(g)).total_seconds()
+    except Exception:
+        return float("inf")
+
+
+def status_head():
+    return "\n".join((WT / "STATUS.md").read_text().splitlines()[:12])
+
+
+def write_status(force=False, max_age=None):
     """STATUS.md, status.json and progress.json on queue-state: counts, people, work in progress, recent finishes.
     Rebuilt by a queue action only when the copy on the branch is more than STATUS_EVERY seconds old (or with force,
     by `status` and `check`): a rebuild reads every task, claim and done file (about 20,000 files, ~20 s on Windows),
     and rebuilding on every action made every push conflict and every busy-queue command slow."""
-    if not force and STATUS_EVERY > 0:
+    every = STATUS_EVERY if max_age is None else max_age
+    if not force and every > 0:
         try:
-            g = json.loads((WT / "status.json").read_text()).get("generated")
-            if g and (now() - dt.datetime.fromisoformat(g)).total_seconds() < STATUS_EVERY:
-                return "\n".join((WT / "STATUS.md").read_text().splitlines()[:12])
+            if status_age() < every:
+                return status_head()
         except Exception:
             pass
+    _take_clean_mark()     # the worktree is about to differ from HEAD until these files are pushed
     tasks = load_tasks()
     by_type, states = {}, {}
     for t in tasks:
@@ -1286,7 +1363,7 @@ def resume_one(a, c, t):
         restored = sum(1 for f in out.rglob("*") if f.is_file())
     c["heartbeat"] = now().isoformat(); c["resumed"] = int(c.get("resumed", 0)) + 1
     (WT / "claims" / f"{tid}.json").write_text(json.dumps(c, indent=1))
-    write_status()
+    write_status(max_age=ACTION_STATUS_EVERY)
     push_change(["claims", "STATUS.md", "status.json", "progress.json"], f"queue: {a.who} resumes {tid}")
     return {"resumed": tid, "type": t["type"], "params": params, "restored_files": restored,
             "note": ("RESUMING your unfinished task. Files you checkpointed earlier are restored in workdir/out; "
@@ -1548,7 +1625,7 @@ def claim_many(a, n):
             f.write_text(json.dumps({"task_id": tid, "type": t["type"], "who": a.who, "claimed_at": now().isoformat(),
                                      "session": session_id(), "main_commit": main_commit()}, indent=1))
             recs.append((t, tid))
-        write_status()
+        write_status(max_age=ACTION_STATUS_EVERY)
         if push_change(["claims", "tasks", "STATUS.md", "status.json", "progress.json"],
                        f"queue: {a.who} claims {len(recs)} tasks ({recs[0][1]} ...)"):
             return [{"claimed": tid, "type": t["type"], "params": _task_params_out(t, tid), "est_minutes": t.get("est_minutes"),
@@ -1614,7 +1691,7 @@ def claim_one(a, quiet_empty=False):
         rec = {"task_id": tid, "type": t["type"], "who": a.who, "claimed_at": now().isoformat(),
                "session": session_id(), "main_commit": main_commit()}
         (WT / "claims" / f"{tid}.json").write_text(json.dumps(rec, indent=1))
-        write_status()
+        write_status(max_age=ACTION_STATUS_EVERY)
         if push_change(["claims", "tasks", "STATUS.md", "status.json", "progress.json"], f"queue: {a.who} claims {tid}"):
             instr = ROOT / "work" / "types" / f"{t['type']}.md"
             params = _task_params_out(t, tid)
@@ -1637,6 +1714,37 @@ def own_claim(tid, who):
     return c
 
 
+def trial_check(tid, ttype, who):
+    """A reading by a non-Claude model of a type on trial: pick it (all of the first CHECK_ALL_FIRST, then 1 in
+    CHECK_EVERY) for a Claude re-read, which becomes a ready task at once (priority -2), for Claude only."""
+    if ttype not in ON_TRIAL or not non_claude(who) or tid.endswith("_R"):
+        return []
+    mod = model_in_who(who)
+    cd = WT / "checks"; cd.mkdir(exist_ok=True)
+    seen = sum(1 for p in cd.iterdir() if p.read_text().strip() == mod)
+    if seen < CHECK_ALL_FIRST or int(__import__("hashlib").md5(tid.encode()).hexdigest(), 16) % CHECK_EVERY == 0:
+        (cd / tid).write_text(mod + "\n")
+        out = [f"checks/{tid}"]
+        t0 = next((t for t in load_tasks() if t["task_id"] == tid), None)
+        pf0 = json.loads((t0 or {}).get("params") or "{}").get("file")
+        if pf0 and (WT / pf0).exists():
+            P = json.loads((WT / pf0).read_text())
+            P.update({"task_id": tid + "_R", "replicate_of": tid})
+            (WT / "tasks" / "virtual").mkdir(parents=True, exist_ok=True)
+            (WT / "tasks" / "params" / f"{tid}_R.json").write_text(json.dumps(P, indent=1))
+            (WT / "tasks" / "virtual" / f"{tid}_R.json").write_text(json.dumps(
+                {**t0, "task_id": tid + "_R", "priority": "-2", "status": "ready",
+                 "params": json.dumps({"file": f"tasks/params/{tid}_R.json"})}, indent=1))
+            out += [f"tasks/params/{tid}_R.json", f"tasks/virtual/{tid}_R.json"]
+        return out
+    return []
+
+
+def done_paths(tid, ttype):
+    """The files a finish writes, as exact paths: `git add -A results done ...` walks ~40,000 files (0.5 s)."""
+    return [f"results/{ttype}/{tid}", f"done/{tid}.json", f"wip/{tid}"]
+
+
 def cmd_done(a):
     ensure_worktree()
     c = own_claim(a.id, a.who)
@@ -1656,33 +1764,15 @@ def cmd_done(a):
            "limits": (other_probe(a.who) if non_claude(a.who) else None) or limits_probe()}
     (WT / "done").mkdir(exist_ok=True)
     (WT / "done" / f"{a.id}.json").write_text(json.dumps(rec, indent=1))
-    if c["type"] in ON_TRIAL and non_claude(a.who) and not a.id.endswith("_R"):
-        mod = model_in_who(a.who)
-        cd = WT / "checks"; cd.mkdir(exist_ok=True)
-        seen = sum(1 for p in cd.iterdir() if p.read_text().strip() == mod)
-        if seen < CHECK_ALL_FIRST or int(__import__("hashlib").md5(a.id.encode()).hexdigest(), 16) % CHECK_EVERY == 0:
-            (cd / a.id).write_text(mod + "\n")
-            # the Claude re-read becomes a ready task at once, ahead of all new issues (priority -2), for Claude only
-            t0 = next((t for t in load_tasks() if t["task_id"] == a.id), None)
-            pf0 = json.loads((t0 or {}).get("params") or "{}").get("file")
-            if pf0 and (WT / pf0).exists():
-                P = json.loads((WT / pf0).read_text())
-                P.update({"task_id": a.id + "_R", "replicate_of": a.id})
-                (WT / "tasks" / "virtual").mkdir(parents=True, exist_ok=True)
-                (WT / "tasks" / "params" / f"{a.id}_R.json").write_text(json.dumps(P, indent=1))
-                (WT / "tasks" / "virtual" / f"{a.id}_R.json").write_text(json.dumps(
-                    {**t0, "task_id": a.id + "_R", "priority": "-2", "status": "ready",
-                     "params": json.dumps({"file": f"tasks/params/{a.id}_R.json"})}, indent=1))
+    paths = done_paths(a.id, c["type"]) + trial_check(a.id, c["type"], a.who)
     if (WT / "wip" / a.id).exists():
         shutil.rmtree(WT / "wip" / a.id)
-    write_status()
-    if not push_change(["results", "done", "checks", "tasks", "wip", "STATUS.md", "status.json", "progress.json"], f"queue: {a.who} finished {a.id}"):
-        # conflicts can only come from STATUS.md; regenerate and retry once
+    if not push_change(paths, f"queue: {a.who} finished {a.id}"):
+        # a real conflict (or a push refused for a moment): start from the branch again and retry once
         ensure_worktree()
         shutil.copytree(src, dst, dirs_exist_ok=True)
         (WT / "done" / f"{a.id}.json").write_text(json.dumps(rec, indent=1))
-        write_status()
-        if not push_change(["results", "done", "checks", "tasks", "wip", "STATUS.md", "status.json", "progress.json"], f"queue: {a.who} finished {a.id}"):
+        if not push_change(done_paths(a.id, c["type"]), f"queue: {a.who} finished {a.id}"):
             sys.exit("Push failed twice; results are still in your local directory. Retry `done` in a minute.")
     print(f"DONE {a.id}: results pushed to branch {BRANCH} at results/{c['type']}/{a.id}")
     update_main(); owner_notice()
@@ -1690,32 +1780,53 @@ def cmd_done(a):
 
 def cmd_done_many(a):
     """Finish several of your tasks in ONE commit, with one usage reading. --file is a JSON list of
-    {"id", "results", "items", "tokens", "notes"}. Used by scripts/markets/feeder.py for issues with nothing to read."""
+    {"id", "results", "items", "tokens", "notes"}. Used by scripts/markets/feeder.py for empty issues and, batched,
+    for finished readings. Safe to retry: an id this person already finished is skipped (ALREADY). An id that cannot
+    be finished (not your claim, results missing) does not hold up the rest: the others are committed, it is printed
+    as `NOT_DONE <id>: <why>` and the exit code is 2."""
     ensure_worktree()
     entries = json.load(open(a.file))
     cc = code_changes()
     lim = (other_probe(a.who) if non_claude(a.who) else None) or limits_probe()
-    done = []
+    done, already, failed, paths = [], [], [], []
     for e in entries:
-        c = own_claim(e["id"], a.who)
+        tid = e["id"]
+        prev = read_json(WT / "done" / f"{tid}.json")
+        if prev and slug(prev.get("who", "")) == slug(a.who):
+            already.append(tid)
+            continue
+        c = read_json(WT / "claims" / f"{tid}.json")
+        if prev or not c or slug(c.get("who", "")) != slug(a.who):
+            failed.append((tid, "finished by " + prev.get("who", "?") if prev else
+                           "not claimed" if not c else "claimed by " + c.get("who", "?")))
+            continue
         src = Path(e["results"]).resolve()
-        dst = WT / "results" / c["type"] / e["id"]
+        if not src.is_dir():
+            failed.append((tid, f"results directory not found: {src}"))
+            continue
+        dst = WT / "results" / c["type"] / tid
         if dst.exists():
             shutil.rmtree(dst)
         shutil.copytree(src, dst)
-        rec = {"task_id": e["id"], "type": c["type"], "who": a.who, "claimed_at": c["claimed_at"], "done_at": now().isoformat(),
+        rec = {"task_id": tid, "type": c["type"], "who": a.who, "claimed_at": c["claimed_at"], "done_at": now().isoformat(),
                "session": session_id(), "main_commit": main_commit(), "code_changes": cc, "items": int(e.get("items", 0)),
                "tokens": int(e.get("tokens", 0)), "notes": e.get("notes", ""), "limits": lim}
         (WT / "done").mkdir(exist_ok=True)
-        (WT / "done" / f"{e['id']}.json").write_text(json.dumps(rec, indent=1))
-        if (WT / "wip" / e["id"]).exists():
-            shutil.rmtree(WT / "wip" / e["id"])
-        done.append(e["id"])
-    write_status()
-    if not push_change(["results", "done", "wip", "claims", "STATUS.md", "status.json", "progress.json"],
-                       f"queue: {a.who} finished {len(done)} tasks"):
+        (WT / "done" / f"{tid}.json").write_text(json.dumps(rec, indent=1))
+        paths += done_paths(tid, c["type"]) + trial_check(tid, c["type"], a.who)
+        if (WT / "wip" / tid).exists():
+            shutil.rmtree(WT / "wip" / tid)
+        done.append(tid)
+    if done and not push_change(paths,
+                                f"queue: {a.who} finished {len(done)} tasks"):
         sys.exit("Push failed; results are still in your local directories. Retry done-many in a minute.")
     print(f"DONE {len(done)} tasks: " + " ".join(done))
+    if already:
+        print(f"ALREADY {len(already)} tasks (finished before): " + " ".join(already))
+    for tid, why in failed:
+        print(f"NOT_DONE {tid}: {why}")
+    if failed:
+        sys.exit(2)
 
 
 def cmd_release(a):
@@ -1741,7 +1852,7 @@ def cmd_release(a):
         if len(a.id) == 1 and skipped:
             sys.exit(f"Nothing released: {skipped[0]}.")
         return
-    write_status()
+    write_status(max_age=ACTION_STATUS_EVERY)
     what = done_ids[0] if len(done_ids) == 1 else f"{len(done_ids)} issues"
     if push_change(["claims", "released", "wip", "STATUS.md", "status.json", "progress.json"], f"queue: {a.who} releases {what}"):
         for tid in done_ids:
@@ -1796,7 +1907,7 @@ def cmd_calibrate_score(a):
            "main_commit": main_commit(), "pass": bool(res.get("pass")), "summary": res}
     (WT / "calibration").mkdir(exist_ok=True)
     (WT / "calibration" / f"{slug(a.who)}__{a.type}.json").write_text(json.dumps(rec, indent=1))
-    write_status()
+    write_status(max_age=ACTION_STATUS_EVERY)
     if not push_change(["calibration", "STATUS.md", "status.json", "progress.json"], f"queue: calibration {a.type} for {a.who}: {'pass' if rec['pass'] else 'fail'}"):
         sys.exit("Could not record the calibration result; retry in a minute.")
     print("CALIBRATION PASSED: you can now claim tasks of this type." if rec["pass"] else
@@ -1810,9 +1921,28 @@ def cmd_sync(a):
 
 
 def cmd_status(a):
+    """Rebuild and publish the summaries (STATUS.md, status.json, progress.json). Without --refresh, a copy younger
+    than STATUS_EVERY is only printed (see status_fast, which needs no lock)."""
     ensure_worktree()
+    if not getattr(a, "refresh", False) and status_age() < STATUS_EVERY:
+        print(status_head())
+        return
     print(write_status(force=True))
     push_change(["STATUS.md", "status.json", "progress.json"], "queue: status refresh")
+
+
+def status_fast(a):
+    """`status` without the queue lock when the summaries in the queue folder are fresh: only reads STATUS.md (a
+    reader running `status` no longer waits for, or holds up, every claim and finish on the machine)."""
+    if getattr(a, "refresh", False) or not (WT / ".git").exists():
+        return False
+    try:
+        if status_age() < STATUS_EVERY:
+            print(status_head())
+            return True
+    except Exception:
+        pass
+    return False
 
 
 HAVE_LOCK = [False]     # set by __main__ once take_lock() holds the per-worktree queue lock
@@ -1862,6 +1992,8 @@ if __name__ == "__main__":
         q = sp.add_parser(name)
         if name not in ("status", "sync"):
             q.add_argument("--who", required=True)
+        if name == "status":
+            q.add_argument("--refresh", action="store_true", help="rebuild and publish the summaries even if fresh")
         if name in ("calibrate", "calibrate-score"):
             q.add_argument("--type", required=True)
         if name == "calibrate-score":
@@ -1895,6 +2027,8 @@ if __name__ == "__main__":
             q.add_argument("--tokens", type=int, default=0,
                            help="total tokens this task used: the sum of the token counts its subagents reported")
     a = p.parse_args()
+    if a.cmd == "status" and status_fast(a):
+        sys.exit(0)
     _lock = take_lock()     # keep a reference: the lock lasts as long as the file stays open
     HAVE_LOCK[0] = _lock is not None
     {"check": cmd_check, "claim": cmd_claim, "done": cmd_done, "done-many": cmd_done_many, "release": cmd_release, "status": cmd_status,

@@ -47,6 +47,16 @@ FILLERS = int(os.environ.get("MARKET_FILLERS", "2"))   # claim+pre-locate rounds
 # claimed and pre-located while the last one finishes, instead of readers waiting through every claim push
 # (2026-12-08: one round at a time fed 24 Claude lanes about 1 issue a minute on a busy queue)
 SOLO_CHUNK = 6          # issues claimed at a time in solo mode (keeps each `solo` call to a minute or two)
+# Finished readings are submitted by the running feeder in batches (one done-many commit), not by each reader's
+# `finish` (one commit and one wait for the machine-wide queue lock per issue: 85% of lane time, 2026-12-08).
+SUBMIT_BATCH = int(os.environ.get("MARKET_SUBMIT_BATCH", "16"))      # submit at once when this many are waiting
+SUBMIT_EVERY = float(os.environ.get("MARKET_SUBMIT_EVERY", "30"))    # else when the oldest has waited this long (s)
+# A lane waits at most this long for its next issue: readers run with the 5-minute prompt cache, and a wait past it
+# re-writes the lane's whole context (~13k tokens) on the next turn; measured on 2026-12-08, 376 of 449 turns after
+# a wait of 300 s or more missed the cache, none after a wait under 300 s. 240 s leaves room for the turn itself.
+WAIT_CAP = int(os.environ.get("MARKET_WAIT_CAP", "240"))
+T0 = time.time()         # when this command started
+STATUS_CHECK_EVERY = 60  # seconds between `queue.py status` runs (they rebuild the dashboard when it is 5 minutes old)
 
 
 def now():
@@ -176,6 +186,48 @@ def submit_empties(who, d, new=()):
             s["empties_pending"] = pending + s.get("empties_pending", [])
         save(d, s)
     return 0 if ok else len(pending)
+
+
+def submit_readings(who, d, force=False):
+    """Submit finished readings (queued by `finish` in state["submit_pending"]) in one done-many commit, when
+    SUBMIT_BATCH are waiting, the oldest has waited SUBMIT_EVERY seconds, or with force. A failed commit keeps them
+    to retry; an issue the queue refuses for good (NOT_DONE: not this person's claim any more) is logged and dropped.
+    Returns the number still waiting."""
+    with locked(d):
+        s = load(d)
+        pend = s.get("submit_pending", [])
+        if not pend:
+            return 0
+        if not force and len(pend) < SUBMIT_BATCH and time.time() - min(e.get("at", 0) for e in pend) < SUBMIT_EVERY:
+            return len(pend)
+        s["submit_pending"] = []
+        save(d, s)
+    f = d / "readings.json"
+    f.write_text(json.dumps([{k: e[k] for k in ("id", "results", "items", "tokens", "notes")} for e in pend]),
+                 encoding="utf-8")
+    r = q("done-many", "--who", who, "--file", str(f))
+    refused = dict(re.findall(r"^NOT_DONE (\S+): (.*)$", r.stdout or "", re.M))
+    ok = r.returncode == 0 or (r.returncode == 2 and refused)
+    keep = [] if ok else pend
+    if ok:
+        for tid, why in refused.items():
+            log(d, f"queue refused the reading of {tid} ({why}); its results stay in its workdir")
+    else:
+        log(d, f"done-many failed for {len(pend)} readings; keeping them to retry: {r.stdout[-300:]}{r.stderr[-300:]}")
+    with locked(d):
+        s = load(d)
+        s["submit_pending"] = keep + s.get("submit_pending", [])
+        if ok:
+            s["submitted"] = s.get("submitted", 0) + len(pend) - len(refused)
+            s.setdefault("refused", []).extend(refused)
+        save(d, s)
+        return len(s["submit_pending"])
+
+
+def _feeder_alive(s):
+    """True when a background `run` feeder is running for this state and will submit queued readings."""
+    return bool(s and s.get("pid") and not s.get("solo") and not s.get("done") and not s.get("idle_stop")
+                and pid_alive(s["pid"]))
 
 
 def release_many(who, items, notes, tries=6):
@@ -325,10 +377,20 @@ def cmd_run(a):
     no_work_since = None
     fills, pause_until = [], 0.0
     fill_ex = concurrent.futures.ThreadPoolExecutor(max(1, FILLERS))
+    status_ex, status_job, last_status = concurrent.futures.ThreadPoolExecutor(1), None, 0.0
     while True:
         s = load(d)
         if (d / "STOP").exists():
             s["stopping"] = True
+        if s.get("submit_pending"):
+            submit_readings(a.who, d, force=s["stopping"])
+            s = load(d)
+            if (d / "STOP").exists():
+                s["stopping"] = True
+        if time.time() - last_status >= STATUS_CHECK_EVERY and (status_job is None or status_job.done()):
+            # keeps the dashboard's status.json (docs/index.html) fresh now that done/done-many don't rebuild it:
+            # `status` returns at once without the queue lock while the copy is younger than 5 minutes
+            status_job, last_status = status_ex.submit(q, "status", timeout=300), time.time()
         if time.time() - last_pace >= PACE_EVERY and not s["stopping"] and not s.get("fixed"):
             lim = meter()
             with locked(d):
@@ -360,15 +422,19 @@ def cmd_run(a):
             if submit_empties(a.who, d):       # empty issues whose done-many failed: finish them before exiting
                 time.sleep(60)
                 continue
-            if not s["handed"]:
-                log(d, "all readers finished: feeder done")
-                with locked(d):
-                    s = load(d); s["done"] = True; save(d, s)
-                return
-            if not s.get("idle_stop"):
-                with locked(d):        # nothing left to release: only waiting for readers (lanes.py may stop it now)
-                    s = load(d); s["idle_stop"] = True; save(d, s)
-            time.sleep(20)
+            if submit_readings(a.who, d, force=True):     # finished readings not yet submitted
+                time.sleep(30)
+                continue
+            with locked(d):
+                s = load(d)
+                if not s["handed"] and not s.get("submit_pending"):
+                    log(d, "all readers finished: feeder done")
+                    s["done"] = True; save(d, s)
+                    return
+                if not s["handed"] and not s.get("idle_stop"):
+                    # nothing left to release or submit: only waiting for readers (lanes.py may stop it now)
+                    s["idle_stop"] = True; save(d, s)
+            time.sleep(20 if s["handed"] else 1)
             continue
         for f in [f for f in fills if f.done()]:
             fills.remove(f)
@@ -711,7 +777,8 @@ def reader_text(it, brief=False, out="json"):
 
 def cmd_next(a):
     d = sdir(a.who)
-    t_end = time.time() + max(0, getattr(a, "wait", 0))
+    # never past WAIT_CAP from the start of this command (`finish --next` included): see WAIT_CAP
+    t_end = min(time.time() + max(0, getattr(a, "wait", 0)), T0 + WAIT_CAP)
     while True:
         s = load(d)
         full = len(s["handed"]) >= s["width"] and not getattr(a, "one", False) if s else False
@@ -746,7 +813,7 @@ def cmd_next(a):
         print(f"\nSTART {it['task_id']}  ({it['regions']} regions{z})\nPROMPT: " +
               reader_text(it, getattr(a, "brief", False), "tsv" if getattr(a, "tsv", False) else "json"))
     if not give:
-        print("WAIT: nothing ready yet; run `next --wait 300`" if running < s["width"] else "FULL: wait for a worker to finish, then `finish` and `next`")
+        print(f"WAIT: nothing ready yet; run `next --wait {WAIT_CAP}`" if running < s["width"] else "FULL: wait for a worker to finish, then `finish` and `next`")
 
 
 SOLO = ("READ {tid}  ({n} regions)\n"
@@ -779,6 +846,7 @@ def cmd_solo(a):
              "ready": (s or {}).get("ready", []) + list(((s or {}).get("handed") or {}).values()), "handed": {},
              "finished": (s or {}).get("finished", []), "empty_done": (s or {}).get("empty_done", 0),
              "empties_pending": (s or {}).get("empties_pending", []),
+             "submit_pending": (s or {}).get("submit_pending", []),
              "flag_rate": 3.0, "reader_min": READER_MIN, "pace_note": "solo: one issue at a time"}
         save(d, s)
     (d / "STOP").unlink(missing_ok=True)
@@ -787,6 +855,8 @@ def cmd_solo(a):
         print("RESUME: this issue was handed out but not finished.\n" +
               solo_text(it, a.who))
         return
+    if s.get("submit_pending"):       # readings a background feeder had not submitted yet
+        submit_readings(a.who, d, force=True)
     t_end = time.time() + a.max_seconds
     pre_times = []
     while True:
@@ -844,20 +914,36 @@ def cmd_finish(a):
     rows = sum(len(r.get("rows") or []) for r in json.load(open(os.path.join(W, "out", "issue.json"), encoding="utf-8")).get("reports", [])
                if not r.get("distant"))
     took = (now() - dt.datetime.fromisoformat(it["at"])).total_seconds() / 60
-    r = q("done", "--who", a.who, "--id", a.id, "--results", os.path.join(W, "out"), "--items", str(rows),
-          "--tokens", str(a.tokens), "--notes", f"{it['regions']} regions; reader {took:.0f} min; width {s['width']}; feeder"
-          + (f"; {a.notes}" if a.notes else "") + (f"; {s['notes']}" if s.get("notes") else ""))
-    if r.returncode != 0:
-        sys.exit(f"done failed:\n{r.stdout[-500:]}{r.stderr[-500:]}")
+    notes = (f"{it['regions']} regions; reader {took:.0f} min; width {s['width']}; feeder"
+             + (f"; {a.notes}" if a.notes else "") + (f"; {s['notes']}" if s.get("notes") else ""))
+    entry = {"id": a.id, "results": os.path.join(W, "out"), "items": rows, "tokens": a.tokens, "notes": notes}
+    queued = False
     with locked(d):
         s = load(d)
-        s["handed"].pop(a.id, None)
-        s["finished"].append(a.id)
-        s["reader_min"] = round(0.7 * s.get("reader_min", READER_MIN) + 0.3 * took, 1)
-        save(d, s)
+        if _feeder_alive(s) and os.environ.get("MARKET_SYNC_FINISH") != "1":
+            # the running feeder submits it with others in one commit (submit_readings): no queue command here
+            s.setdefault("submit_pending", []).append({**entry, "at": time.time()})
+            s["handed"].pop(a.id, None)
+            s["finished"].append(a.id)
+            s["reader_min"] = round(0.7 * s.get("reader_min", READER_MIN) + 0.3 * took, 1)
+            save(d, s)
+            queued = True
+    if not queued:
+        r = q("done", "--who", a.who, "--id", a.id, "--results", entry["results"], "--items", str(rows),
+              "--tokens", str(a.tokens), "--notes", notes)
+        if r.returncode != 0:
+            sys.exit(f"done failed:\n{r.stdout[-500:]}{r.stderr[-500:]}")
+        with locked(d):
+            s = load(d)
+            s["handed"].pop(a.id, None)
+            s["finished"].append(a.id)
+            s["reader_min"] = round(0.7 * s.get("reader_min", READER_MIN) + 0.3 * took, 1)
+            save(d, s)
     if getattr(a, "next", False) and not s.get("solo"):
         print(f"DONE {a.id}: {rows} local prices. Next issue:", flush=True)
-        cmd_next(argparse.Namespace(who=a.who, wait=300, one=True, brief=a.brief, tsv=a.tsv))
+        # the wait counts from the start of this command: the whole command stays under WAIT_CAP (prompt cache)
+        cmd_next(argparse.Namespace(who=a.who, wait=WAIT_CAP, one=True,
+                                    brief=a.brief, tsv=a.tsv))
         return
     nxt = f'solo --who "{a.who}"' if s.get("solo") else "next"
     print(f"DONE {a.id}: {rows} local prices. Now run `feeder.py {nxt}`.")
@@ -916,7 +1002,8 @@ def main():
             p.add_argument("--tokens", type=int, default=0)
             p.add_argument("--notes", default="")
             p.add_argument("--next", action="store_true", help="after submitting, hand out the next issue at once "
-                           "(as `next --one --wait 300`): one command per issue for a lane")
+                           "(as `next --one --wait`, the wait capped so the whole command takes at most MARKET_WAIT_CAP s): one "
+                           "command per issue for a lane")
     a = ap.parse_args()
     {"run": cmd_run, "next": cmd_next, "finish": cmd_finish, "stop": cmd_stop, "status": cmd_status, "solo": cmd_solo}[a.cmd](a)
 
