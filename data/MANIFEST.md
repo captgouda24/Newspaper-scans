@@ -162,8 +162,8 @@ Hand-coded from session laws, official compilations, U.S. Reports scans (tile.lo
 
 | File | Size | SHA-256 (prefix) | Source / how produced | Branch |
 |---|---|---|---|---|
-| `data/rail_laws/laws.csv` | 88K | `48a70b2fc2820ca9` | 101 state acts/schedules/decisions (IA KS NE OH MI MN ND IL WI MO), with citation, quote, source URL, verification and confidence | claude/rail-laws |
-| `data/rail_laws/federal.csv` | 12K | `16e8392026647f7f` | 25 federal acts and Supreme Court decisions 1877-1922 | claude/rail-laws |
-| `data/rail_laws/panel.csv` | 64K | `b3846004db0df9f2` | State x year 1865-1925 indicators as of July 1 | claude/rail-laws |
-| `data/rail_laws/panel_frac.csv` | 56K | `99a60057efb5839a` | Same indicators as share of year in force | claude/rail-laws |
+| `data/rail_laws/laws.csv` | 89K | `5f9ff7c198b41852` | 102 state acts/schedules/decisions (IA KS NE OH MI MN ND IL WI MO), with citation, quote, source URL, verification and confidence | claude/rail-laws |
+| `data/rail_laws/federal.csv` | 9K | `16e8392026647f7f` | 25 federal acts and Supreme Court decisions 1877-1922 | claude/rail-laws |
+| `data/rail_laws/panel.csv` | 62K | `97beda5eb6494f3a` | State x year 1865-1925 indicators as of July 1 | claude/rail-laws |
+| `data/rail_laws/panel_frac.csv` | 54K | `7c24aa3de8e36783` | Same indicators as share of year in force | claude/rail-laws |
 | `data/rail_laws/sources/*.txt` | 512K | n/a (80 files) | Source excerpts (OCR/text layer) with URL and citation headers, retrieved 2026-12-08 | claude/rail-laws |

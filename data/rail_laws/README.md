@@ -16,7 +16,7 @@ States: IA, KS, NE, OH, MI (first priority), then MN, ND (with Dakota Territory 
 
 | file | content |
 |---|---|
-| `laws.csv` | One row per act, commission schedule or court decision (101 rows). |
+| `laws.csv` | One row per act, commission schedule or court decision (102 rows). |
 | `federal.csv` | Federal acts and U.S. Supreme Court decisions that bound the states (25 rows). |
 | `panel.csv` | State x year, 1865-1925, with indicators as of **July 1** of each year. |
 | `panel_frac.csv` | The same indicators as the **share of the year** in force (mean over the 1st of each month). Count columns are omitted. |

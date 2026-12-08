@@ -65,7 +65,7 @@ ROWS = [
          source_type="primary+secondary", verified_primary="partial", coding_confidence="medium",
          notes="Only sec. 7(b) read (quoted in 236 U.S. 615). Rate-setting coded because the 1909 re-enactment, 'without modification material', has an explicit rate-fixing section. Effective date not read (orders by June 1908)."),
     dict(law_id="MI-1909-300", state="MI", year_enacted=1909, date_enacted="1909", date_effective="1909-09-01",
-         date_ended="1919", end_how="Michigan Railroad Commission abolished and its powers transferred to the Michigan Public Utilities Commission (Act 419 of 1919); the act's substantive provisions remained law",
+         date_ended="", end_how="act remained in force; the Michigan Railroad Commission was abolished in 1919 and its powers under this act transferred to the Michigan Public Utilities Commission (Act 419 of 1919)",
          law_types="commission;anti_discrimination;long_short_haul;rebate_ban;tariff_publication;car_distribution;elevator_access;pass_ban;joint_rates", grain_specific="n", covers_grain="y", commission_powers="rate-setting",
          provisions="Act to regulate common carriers: on complaint (or own motion) the commission determines and by order fixes just and reasonable rates, 'which shall be the maximum to be charged in the future'; long-short-haul ban with commission relief; schedules filed and published; car furnishing and non-discriminatory distribution under commission rules and demurrage; switch connections to private side tracks on shipper's application; bans rebates, unjust discrimination and free passes.",
          numeric_details="", citation="Michigan Public Acts 1909, No. 300, secs. 6, 8, 9, 22 (MCL 462.6, 462.8, 462.9, 462.22)", source_urls=MCL,

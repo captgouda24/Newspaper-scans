@@ -43,7 +43,7 @@ ROWS = [
          source_type="secondary", verified_primary="n", coding_confidence="high",
          notes="Described in Railroad Commission of Ohio decisions (official, but not the statute text). Effective date assumed = approval date."),
     dict(law_id="OH-1906-RRCOMM", state="OH", year_enacted=1906, date_enacted="1906-04-02", date_effective="1906",
-         date_ended="1911-07-01", end_how="Railroad Commission became the Public Service Commission of Ohio on July 1, 1911 (same members; powers continued and broadened)",
+         date_ended="", end_how="act continued; the Railroad Commission became the Public Service Commission of Ohio on July 1, 1911 (same members; powers continued and broadened)",
          law_types="commission;anti_discrimination;long_short_haul;rebate_ban;tariff_publication;car_distribution;elevator_access", grain_specific="n", covers_grain="y", commission_powers="rate-setting",
          provisions="'Act to regulate railroads and other common carriers in this state' creating the Railroad Commission of Ohio (3 members): on complaint the commission determines and by order fixes just and reasonable rates and practices to be followed; prohibits undue preference and discrimination; requires railroads to furnish cars on reasonable notice and distribute them without discrimination when short, under commission rules; mileage/commutation tickets must be open to all.",
          numeric_details="", citation="Ohio act of April 2, 1906, 98 O.L. 342 (secs. 8, 10, 14, 15, 23 quoted)", source_urls=RCO,
