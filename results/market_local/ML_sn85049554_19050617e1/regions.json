@@ -1,0 +1,198 @@
+{
+ "issue": "ML_sn85049554_19050617e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6252,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5219,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4976,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4877,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6993,
+   "ocr_real_words": 0.96,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.971,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4383,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4898,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 10,
+   "ocr_words": 5308,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.158,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049554_19050617_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.37,
+    0.5,
+    0.597,
+    0.774
+   ],
+   "ocr_hint": "Spflng lambs are 50c lower. Clipped\nsheep made a beitter showing and sold\nfreely at 2.50@2.25.\nThe week's receipts: Cattle, 60, 60,200 -\n200 60,200 hogs, 139,40",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85049554_19050617_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.371,
+    0.829,
+    0.502,
+    0.997
+   ],
+   "ocr_hint": "77 light hogs 157 5.30\n73 .light hogs 170 5.40\n68 light hogs 186 5.45\nCattle\u2014Estima'ed receipts for today\n900 steady native steers, 4.25@5.75:\nsoutherns, 3.00@5",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "box": [
+     0.142,
+     0.463,
+     0.271,
+     0.622
+    ],
+    "ocr_hint": "K^ FlaxK^ i, New York Produce.\nWheat\u2014July, 93%.\nCorn\u2014July, 58%.\nButter\u2014Steady creameries, 16\n19% -dairies, 15@17.\nPoultry\u2014Easy turkeys, 14 @15\nchickens, 11% spr",
+    "distant_cities": [
+     "new york"
+    ]
+   },
+   {
+    "page_seq": 8,
+    "box": [
+     0.258,
+     0.023,
+     0.688,
+     0.267
+    ],
+    "ocr_hint": "New York Produce.\nButter\u2014Creamery. 1\" (u'20%.\nEggs\u2014Westerns, 13(frl7.\nPoultry\u2014Fowls, 10@13% springs,\n22@30 broilers, 24@26 turkeys, 12@\n17.\nWheat\u2014Quiet July, 6s",
+    "distant_cities": [
+     "chicago",
+     "new york",
+     "omaha",
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   6,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
