@@ -1,0 +1,189 @@
+{
+ "issue": "ML_sn85038158_18820719e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5928,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8120,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10814,
+   "ocr_real_words": 0.831,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4296,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7988,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.798,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8689,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8509,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.805,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5109,
+   "ocr_real_words": 0.716,
+   "ocr_clean": 0.903,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.66,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18820719_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.687,
+    0.444,
+    0.823,
+    0.537
+   ],
+   "ocr_hint": "Hillsboro Prices Current.\nU l ecled Weekly by Si i it r A lio.lll.s. Whole Wholesale -",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18820719_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.295,
+    0.356,
+    0.435,
+    0.482
+   ],
+   "ocr_hint": "Wheat, per buskel ?l 00\nCattle, per ewt 3 .r,0(,C, 00\nHogs C (KKi.l! no\nFlour .. a OOa CO\nNew Potatoes, ber bntihcl 1 00\nLive Chickenx, per iloz 2 00C\"'- B0\nEgg",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18820719_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3,
+   4,
+   5,
+   8
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3,
+   4,
+   5,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   1,
+   5,
+   8
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00928,
+  "audit": false
+ }
+}
