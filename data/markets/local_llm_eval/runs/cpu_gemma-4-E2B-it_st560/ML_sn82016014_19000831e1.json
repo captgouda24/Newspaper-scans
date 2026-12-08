@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.69 0.83 0.96\tL\tMarket Gossip\tTopoka\tAug. 31.\t\t\n\t\tWheat\t\t440,000; last week, 1,224,000; corn\tper cart\tu\t1\n\t\tcorn\t\t440,000; last week, 1,224,000; corn\tper cart\tu\t1\n\t\tWheat\t\t440,000; last week, 1,224,000; corn\tper cart\tu\t1\n\t\tcorn\t\t440,000; last week, ",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2634,
+  "completion_tokens": 160
+ },
+ "finish": "loop",
+ "seconds": 50.4,
+ "ttft_s": 24.3,
+ "prefill_tok_s": 108.6,
+ "decode_tok_s": 6.09,
+ "cost": 0,
+ "model": "google/gemma-4-E2B-it",
+ "id": "ML_sn82016014_19000831e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   861,
+   1277
+  ],
+  [
+   900,
+   422
+  ],
+  [
+   544,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 7.38,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.4
+ }
+}

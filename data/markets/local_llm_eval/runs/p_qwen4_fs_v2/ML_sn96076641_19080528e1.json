@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 2 8 2\nR\t2\t0.55 0.36 0.70 0.69\tD\tTHE MARKETS.\tDetroit; East Buffalo\t\t\nR\t8\t0.05 0.04 0.20 0.17\tL\tBELDING MARKETS\tBelding\t\tCorrected each week on Thursday morning at 10 o'clock.\t\n\t\tWheat\tred\t8 99\t\tu\t1\n\t\tWheat\twhite\t99\t\tu\t1\n\t\tCorn\t\t76\t\tu\t1\n\t\tOats\t\t55\t\tu\t1\n\t\tFlour\t\t2 50\tper cwt\tu\t1\n\t\tBeans\t\t2 50\t\tu\t1\n\t\tHay\tbaled\t14 00\tper ton\tu\t1\n\t\tPotatoes\t\t55\t\tu\t1\n\t\tButter\t\t14\t\tu\t1\n\t\tEggs\t\t14\t\tu\t1\n\t\tApples\t\t50\tper bushel\tu\t1\n\t\tChickens\tlive\t07@08\t\tu\t1\n\t\tChickens\tDressed\t10\t\tu\t1\n\t\tCattle\tlive\t2 50@4 00\t\tu\t1\n\t\tCattle\tdressed\t5 00@6 00\t\tu\t1\n\t\tHogs\talive\t4 00\t\tu\t1\n\t\tHogs\tdressed\t5 00@5 50\t\tu\t1\n\t\tHides\t\t4½\t\tu\t1\nN\tImages 1, 2, 4 are overlapping crops of the same page-2 \"THE MARKETS\" column (Detroit live stock, East Buffalo, Detroit grain) — distant, not transcribed. Belding wheat-red price printed as \"8 99\", copied as printed.",
+ "usage": {
+  "prompt_tokens": 10518,
+  "completion_tokens": 7691,
+  "total_tokens": 18209,
+  "cost": 0.00339984,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00339984,
+   "upstream_inference_prompt_cost": 0.00063108,
+   "upstream_inference_completions_cost": 0.00276876
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7257,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 50.81,
+ "cost": 0.00339984,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn96076641_19080528e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.15 0.2 0.85 0.3\tD\tCleveland Market\tCleveland\tJune 21\t\t\nR\t3\t0.15 0.3 0.85 0.4\tD\tNew York Market\tNew York\tJune 21",
+ "usage": {
+  "prompt_tokens": 2171,
+  "completion_tokens": 1825,
+  "total_tokens": 3996,
+  "cost": 0.00211255,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 725,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00211255,
+   "upstream_inference_prompt_cost": 0.00047005,
+   "upstream_inference_completions_cost": 0.0016425
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1754,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 42.87,
+ "cost": 0.00211255,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn84028490_18710622e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

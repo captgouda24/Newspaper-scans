@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t1\nN\tNo market report on this page; the article is the poor-farm annual report listing crop yields (bushels/tons raised) and financial receipts/appropriations, not market prices.",
+ "usage": {
+  "prompt_tokens": 2034,
+  "completion_tokens": 591,
+  "total_tokens": 2625,
+  "cost": 0.0012933,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0012933,
+   "upstream_inference_prompt_cost": 0.0004068,
+   "upstream_inference_completions_cost": 0.0008865
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 544,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Reka",
+ "finish": "stop",
+ "seconds": 3.67,
+ "cost": 0.0012933,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn85038709_19091021e1_R",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

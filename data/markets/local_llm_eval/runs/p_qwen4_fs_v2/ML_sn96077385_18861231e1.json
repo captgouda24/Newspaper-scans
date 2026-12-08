@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 8\nR\t1\t0.03 0.73 0.36 0.87\tD\tGENERAL MARKETS\tChicago\t\t\t\nR\t1\t0.03 0.87 0.36 0.90\tD\tGENERAL MARKETS\tNew York\t\t\t\nR\t1\t0.03 0.89 0.36 0.92\tD\tGENERAL MARKETS\tMilwaukee\t\t\t\nR\t1\t0.03 0.91 0.36 0.96\tD\tGENERAL MARKETS\tSt. Louis\t\t\t\nR\t8\t0.65 0.05 0.83 0.15\tL\tTHE MARKETS.\tOwosso\t\t\tSubtitle: \"Prices paid in Owosso on Friday Morning of This Week.\"\n\t\tWheat\t\t70@ 75\tper bushel\tb\t1\n\t\tOats\t\t30@ 31\tper bushel\tb\t1\n\t\tCorn\tshelled\t40@ 40\tper bushel\tb\t1\n\t\tCorn\tin ear\t20@ 22\tper bushel\tb\t1\n\t\tBeans\t\t60@ 1 00\tper bushel\tb\t1\n\t\tButter\t\t12@ 14\tper lb\tb\t1\n\t\tEggs\t\t16@ 18\tper dozen\tb\t1\n\t\tPotatoes\t\t20@ 39\tper bushel\tb\t1\n\t\tApples\t\t25@ 35\tper bushel\tb\t1\n\t\tDressed Hogs\t\t4 80@ 4 95\t\tb\t1\n\t\tHams\t\t8@ 9\tper lb\tb\t1\n\t\tLard\t\t7@ 8\tper lb\tb\t1\n\t\tChickens\t\t5@ 6\tper lb\tb\t1\n\t\tClover Seed\t\t4 00@ 4 20\tper bushel\tb\t1\nN\tPage 1 \"GENERAL MARKETS\" is a distant-city market letter (Chicago, New York, Milwaukee, St. Louis) — noted only, no rows. Page 8 prints a \"per\" symbol (℘) before the unit on most lines; rendered here as \"per bushel\", \"per lb\", \"per dozen\". The upper figure on the Oats line is faint.",
+ "usage": {
+  "prompt_tokens": 9103,
+  "completion_tokens": 7925,
+  "total_tokens": 17028,
+  "cost": 0.00339918,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00339918,
+   "upstream_inference_prompt_cost": 0.00054618,
+   "upstream_inference_completions_cost": 0.002853
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7382,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 52.94,
+ "cost": 0.00339918,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn96077385_18861231e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

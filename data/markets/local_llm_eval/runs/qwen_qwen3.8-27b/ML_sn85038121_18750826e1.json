@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 2 2\nR\t2\t0.72 0.10 0.85 0.30\tL\tGallipolis Prices Current.\tGallipolis\tFor the week ending Aug. 25, 1875.\tCorrected weekly by D. S. FORD.\t\n\t\tWheat\tred\t1 40@0 00\tper bush.\tb\t1\n\t\tWheat\twhite\t1 50@0 00\t\tb\t1\n\t\tCorn\t\t70@80\t\tb\t1\n\t\tRye\t\t1 30@0 00\t\tb\t1\n\t\tBarley\t\t1 15@0 00\t\tb\t1\n\t\tSugar Cane Seed\t\t25\tper bush.\tb\t1\n\t\tOats\t\t45@50\t\tb\t1\n\t\tFlaxseed\t\t1 75\t\tb\t1\n\t\tFlour\t\t3 75@4 25\tcwt\tb\t1\n\t\tBuckwheat flour\t\t\tcwt\tb\t1\n\t\tCorn Meal\t\t80\tbush\tb\t1\n\t\tPotatoes\t\t40@50\tbush\tb\t1\n\t\tWhite Beans\t\t1 50@1 75\t\tb\t1\n\t\tDried Apples\t\t1 00@1 50\tbush\tb\t1\n\t\tPeaches\tDried\t2 00@2 50\tbush\tb\t1\n\t\tFeathers\t\t50\tlb\tb\t1\n\t\tButter\t\t18 to 20\t\tb\t1\n\t\tEggs\t\t10@12 1/2\tdoz\tb\t1\n\t\tBacon\tHams\t14@00\t\tb\t1\n\t\tBacon\tSides\t14@00\t\tb\t1\n\t\tBacon\tShoulders\t12 1/2\t\tb\t1\n\t\tHay\t\t14 00@16 00\tton\tb\t1\n\t\tSorghum Molasses\t\t45@50\tgal\tb\t1\n\t\tGreen Hides\t\t5 to 6\tlb\tb\t1\nR\t2\t0.60 0.85 0.75 0.94\tD\tLive Stock Markets.\tCincinnati\tAug. 21.\t\nN\tRetail Prices (groceries) block is a store retail ad and was skipped. Ditto marks (\"do\") expanded to the commodity/per of the line above (e.g. \"do Peaches do\" = Dried Peaches, per bush; \"do Sides\"/\"do Shoulders\" = Bacon). Cincinnati live-stock report is a distant market.",
+ "usage": {
+  "prompt_tokens": 3498,
+  "completion_tokens": 9914,
+  "total_tokens": 13412,
+  "cost": 0.0201778,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0201778,
+   "upstream_inference_prompt_cost": 0.0003498,
+   "upstream_inference_completions_cost": 0.019828
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9289,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "River",
+ "finish": "stop",
+ "seconds": 26.95,
+ "cost": 0.0201778,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn85038121_18750826e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

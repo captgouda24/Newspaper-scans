@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.38 0.16 0.52 0.37\tL\tTHE MARKETS. McConnelsville Market.\tMcConnels\t\t\t\n\t\tButter\t\t20 cts\t\ts\t1\n\t\tEggs\t\t10 cts\t\ts\t1\n\t\tWheat\t\t$1¼\t\tu\t1\n\t\tOats\t\t40 cts\t\tu\t1\n\t\tFlour\tShepard & Dickey's\t$2\tper sack\ts\t1\n\t\tFlour\tMcConnel's\t$1.85\t\ts\t1\n\t\tHay\t\t$10\ta ton\tu\t1\n\t\tBeef Cattle\tbest\t$5\ta hundred\tu\t1\n\t\tBeef\tbest roast and steak\t15 cts\t\ts\t1\n\t\tBeef\tshoulders\t10 cts\t\ts\t1\n\t\tBeef\tside meat\t12½ cts\t\ts\t1\n\t\tHams\tcommon\t15 cts\t\ts\t1\n\t\tHams\tsugar-cured\t17 cts\t\ts\t1\n\t\tLard\tBest leaf\t16 cts\t\ts\t1\nR\t3\t0.39 0.37 0.52 0.49\tD\tCincinnati Live Stock Market.\tCincinnati\tEve. of Apr. 17.\t\t\nN\tMcConnelsville prices are given in prose form, not a table. No date printed for McConnelsville section. \"Groceries are continuing at the old prices\" noted but no specific price given.",
+ "usage": {
+  "prompt_tokens": 8520,
+  "completion_tokens": 11155,
+  "total_tokens": 19675,
+  "cost": 0.004527,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.004527,
+   "upstream_inference_prompt_cost": 0.0005112,
+   "upstream_inference_completions_cost": 0.0040158
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10795,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 73.62,
+ "cost": 0.004527,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87075000_18710421e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

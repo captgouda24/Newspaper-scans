@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.82 0.42 0.96 0.52\tL\tCRESCO MARKETS\tCresco\t\tCorrected each issue.\tDealer's buying list for the town of Cresco; sections GRAIN, LIVE STOCK, DAIRY, MISCELLANEOUS\n\tGRAIN\tWheat\t\t.55\t\tu\t1\n\tGRAIN\tBarley\t\t?\t\tu\t0\n\tGRAIN\tOats\t\t?\t\tu\t0\n\tGRAIN\tCorn\t\t?\t\tu\t0\n\tGRAIN\tTimothy Seed\t\t$1.20@1.30\tper bushel\tu\t1\n\tGRAIN\tFlax seed\t\t80@\t\tu\t1\n\tGRAIN\tClover\t\t7.00\tper cwt.\tu\t1\n\tLIVE STOCK\tLive Hogs\t\t3.25 @\t\tu\t1\n\tLIVE STOCK\tBeef on foot\t\t2 @ 2½\t\tu\t1\n\tLIVE STOCK\tSteers\t\t2½ @ 4\t\tu\t1\n\tDAIRY\tChoice Dairy Butter\t\t13 @\t\tu\t1\n\tDAIRY\tChoice Creamery Butter\t\t15 @\t\tu\t1\n\tDAIRY\tUnsalted Butter\t\t11 @\t\tu\t1\n\tDAIRY\tCream\tper inch\t11\t\tu\t1\n\tDAIRY\tMilk\t\t60\tper cwt.\tu\t1\n\tMISCELLANEOUS\tEggs\t\t12\tper dozen\tu\t1\n\tMISCELLANEOUS\tPotatoes\t\t15 @\t\tu\t1\n\tMISCELLANEOUS\tOnions\t\t50\t\tu\t1\n\tMISCELLANEOUS\tBeans\t\t1.00\t\tu\t1\n\tMISCELLANEOUS\tHay\ttame\t7.60\t\tu\t1\n\tMISCELLANEOUS\tHay\twild\t6.00\t\tu\t1\n\tMISCELLANEOUS\tWood\thard, dry\t4.50\t\tu\t1\n\tMISCELLANEOUS\tWood\tsoft, dry\t3.00\t\tu\t1\nN\tPrices for Barley, Oats and Corn are illegible, obscured by overlap of the adjacent column's text; Wheat \".55\" is visible but the column edge is damaged. A stain/tear crosses the \"Milk per cwt.\" line (initial M partly lost) and the Potatoes line. \"Cream per inch\" is as printed (likely a misprint). No date printed; heading says \"(Corrected each issue.)\".",
+ "usage": {
+  "prompt_tokens": 7656,
+  "completion_tokens": 5468,
+  "total_tokens": 13124,
+  "cost": 0.00242784,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00242784,
+   "upstream_inference_prompt_cost": 0.00045936,
+   "upstream_inference_completions_cost": 0.00196848
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4882,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 37.01,
+ "cost": 0.00242784,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88059319_18951018e1",
+ "extra": {},
+ "prompt": "fs_v2",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t2 3 4\nR\t2\t0.43 0.40 0.56 0.50\tL\tMARKET REPORT.\t\tCORRECTED WEEKLY BY A. R. YOST.\t\n\tPRODUCE\tBUTTER\t\t½ lb.\t$ 25\tu\t1\n\tPRODUCE\tEGGS\t\tdoz.\t22\tu\t1\n\tPRODUCE\tPOTATOES\t\tbush.\t70\tu\t1\n\tPRODUCE\tONIONS\t\tbush.\t1 00\tu\t1\n\tPRODUCE\tLARD\t\t½ lb.\t7\tu\t1\n\tPRODUCE\tFEATHERS\t\tlb.\t6½\tu\t1\n\tPRODUCE\tRAGS\t\tlb.\t5\tu\t1\n\tPRODUCE\tCOUNTRY SOAP\t\t½ lb.\t4@6\tu\t1\n\tPRODUCE\tWHITE BEANS\t\tbush.\t2 00\tu\t1\n\tPRODUCE\tBEESWAX\t\tlb.\t25\tu\t1\n\tBACON\tHOGS ROUND\t\t\t5½\tu\t1\n\tBACON\tHAMS\t\t\t6\tu\t1\n\tBACON\tSHOULDER\t\t\t6½\tu\t1\n\tBACON\tSIDES\t\t\t7\tu\t1\nR\t2\t0.43 0.50 0.56 0.56\tL\tSomerset Grain Market.\tSomerset\tCORRECTED BY ARNOLD & HELSER.\t\n\t\tOLD WHEAT\t\tbush.\t$1 25\tu\t1\n\t\tNEW WHEAT\t\tbush.\t1 25\tu\t1\n\t\tCORN\t\tbush.\t55\tu\t1\n\t\tRYE\t\tbush.\t50\tu\t1\n\t\tOATS\t\tbush.\t25\tu\t1\n\t\tTIMOTHY SEED\t\t¼c.\t$3 00\tu\t1\n\t\tFLAX SEED\t\tbush.\t$1 25\tu\t1\nR\t2\t0.43 0.56 0.56 0.75\tD\tStock Markets.\tPittsburgh\tNovember 26\t\nN\tPages 3 and 4 hold only retail/dry-goods ads (Weaver's produce store, Dast's \"highest market price paid for Country Produce\" ad, A. R. Yost dry goods, J. W. Graves boot & shoe) with no price tables, so no market reports there. The page-2 \"MARKET REPORT.\" names no town in its heading; recorded as local because it is the paper's own Somerset market (corrector A. R. Yost keeps a Somerset store). The page-2 distant hint (Pittsburgh) is a big-city stock-yard report, recorded as distant. The TIMOTHY SEED unit on page 2 is hard to read (transcribed as ¼c.).",
+ "usage": {
+  "prompt_tokens": 2478,
+  "completion_tokens": 13418,
+  "total_tokens": 15896,
+  "cost": 0.019041292,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.019041292,
+   "upstream_inference_prompt_cost": 0.000256092,
+   "upstream_inference_completions_cost": 0.0187852
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12766,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Tenstorrent",
+ "finish": "stop",
+ "seconds": 74.17,
+ "cost": 0.019041292,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn85038088_18731128e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}
