@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn85026421_18830524e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3788,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19090102-19101230:ocr:0201a"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2821,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19090102-19101230:ocr:0203a"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3012,
+   "ocr_real_words": 0.33,
+   "ocr_clean": 0.874,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.295,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0670b"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6518,
+   "ocr_real_words": 0.681,
+   "ocr_clean": 0.895,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.623,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_beulah:CMU-5702:ocr:00250"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18830524_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.494,
+    0.122,
+    0.626,
+    0.319
+   ],
+   "ocr_hint": "(Corrected, wtekly.)\nBaldwin, Mich., May 24, 1883.\nFlour per bid............ (HWrl m\nWheat per bushel fii rJ l\nPotatoes, .00 to 70i\nPork per lb II (k 12\nDressed",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18830524_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.384,
+    0.015,
+    0.488,
+    0.183
+   ],
+   "ocr_hint": "Corn 43\nFeed H 00\nOats 43\nClover Seed, V bu 7 00\nApples. V bbl 8 00\nDried Apples, fib.. 8\nreaches.- 1&\nCherries. 33\nButter, V lb 19\nEggs.- IS\nDressed Chickens 1",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18830524_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.146,
+    0.33,
+    0.275,
+    0.494
+   ],
+   "ocr_hint": "lists of market quotations, and\nwomen are as eager to learn about\nthe new shades and texture of dress\nfabrics as they are of their cost.\nFashion plays a more im",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
