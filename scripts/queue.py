@@ -342,10 +342,12 @@ def _screen_rows(src):
 _ERA_CACHE = {}
 
 
-CLOSE_AFTER = 8           # a paper-decade is skipped only after this many issues read with no local market report
-CLOSE_AFTER_DISTANT = 12  # ... or this many if any of them printed distant markets (it publishes markets at all)
+EXTRA_RUNS = 1            # a paper-decade is skipped only after its sample run AND this many more runs are empty
+EXTRA_RUNS_DISTANT = 2    # ... or this many if any read issue printed distant markets (it publishes markets at all)
 # Why (2026-12-08): of 200 opened paper-decades with 4 samples read, 80 showed a local report in only 1 of the 4;
 # a two-group fit put ~70% of reporting decades at ~25% of issues, so 4 empty samples closed ~1 in 5 real reporters.
+# A run (owner, 2026-12-08; scripts/markets/screen_runs.py): 4 consecutive issues of a weekly, every issue of 8
+# consecutive days of a daily; each extra run in another season (and year) than the runs before it.
 
 
 def _has_distant(type_, tid):
@@ -356,13 +358,15 @@ def _has_distant(type_, tid):
 def era_status(src):
     """For a source with "screen": true (market_local): each paper-era's sample issues are read first.
     Returns {era: "open" | "closed" | "extend" | "pending"}: open as soon as one read issue has a local market report;
-    pending while sample issues are unread; once the sample is read without one, "extend" until CLOSE_AFTER issues of
-    the era (CLOSE_AFTER_DISTANT if any printed distant markets) are read without one, then closed. An extended era
-    lets its next month-sample issues through (extension_ids)."""
+    pending while sample issues are unread; once the sample is read without one, "extend" until its next EXTRA_RUNS runs
+    (EXTRA_RUNS_DISTANT if any read issue printed distant markets) are read without one, then closed. An extended era
+    lets those runs' issues through (extension_ids)."""
     st, left = {}, collections.Counter()
+    _ERA_SAMPLE.clear()
     for r in _screen_rows(src):
         e = r["era"]
         tid = _source_tid(r, 1, src)
+        _ERA_SAMPLE.setdefault(e, []).append(r["date"])
         if st.get(e) == "open":
             continue
         if (WT / "done" / f"{tid}.json").exists():
@@ -371,11 +375,12 @@ def era_status(src):
             left[e] += 1
             st[e] = "pending"
     # every finished issue of the source (sample or not): a local market report opens its era; the rest are counted
-    empty, distant = collections.Counter(), set()
+    distant, done = set(), set()
     pfx = src.get("id_prefix", "AP") + "_"
     for f in (WT / "done").glob(pfx + "*.json"):
         if f.stem.endswith("_R"):
             continue
+        done.add(f.stem)
         parts = f.stem.split("_")
         if len(parts) >= 3 and parts[2][:4].isdigit():
             e = f"{parts[1]}:{int(parts[2][:4]) // 10 * 10}"
@@ -384,37 +389,50 @@ def era_status(src):
             if _has_local(src["type"], f.stem):
                 st[e] = "open"
             else:
-                empty[e] += 1
                 if e not in distant and _has_distant(src["type"], f.stem):
                     distant.add(e)
     out = {}
+    _EXT_NEED.clear()
     for e, v in st.items():
         if v == "open":
             out[e] = "open"
         elif left[e]:
             out[e] = "pending"
         else:
-            out[e] = "closed" if empty[e] >= (CLOSE_AFTER_DISTANT if e in distant else CLOSE_AFTER) else "extend"
-    _EXT_NEED.clear()
-    _EXT_NEED.update({e: (CLOSE_AFTER_DISTANT if e in distant else CLOSE_AFTER) for e, v in out.items() if v == "extend"})
+            _EXT_NEED[e] = EXTRA_RUNS_DISTANT if e in distant else EXTRA_RUNS
+            out[e] = "closed" if extension_ids(src, e) <= done else "extend"
+    for e in [e for e, v in out.items() if v != "extend"]:
+        _EXT_NEED.pop(e, None)
     return out
 
 
-_EXT_NEED = {}   # era -> issues to read before closing it (set by era_status)
+_EXT_NEED = {}     # era -> extra runs to read before closing it (set by era_status)
+_ERA_SAMPLE = {}   # era -> sample issue dates (set by era_status)
+_EXT_IDS = {}      # (era, runs) -> extension_ids
 
 
 def extension_ids(src, era):
-    """The month-sample issues an extended era reads next: non-sample month issues, one per year of the decade in
-    turn (in index order within a year), enough to reach the era's CLOSE_AFTER count."""
-    plan = _month_plan(src)
-    n_sample = plan["era_sample"].get(era, 0)
-    rest, seen = plan["era_rest"].get(era, []), collections.Counter()
-    spread = []                       # one issue per year in turn (yearly round-robin), so they cover the decade
-    for i, t in enumerate(rest):
-        y = t.split("_")[2][:4]
-        spread.append((seen[y], i, t)); seen[y] += 1
-    spread.sort()
-    return {t for _, _, t in spread[:max(0, _EXT_NEED.get(era, CLOSE_AFTER) - n_sample)]}
+    """The issues an era whose sample showed no local market reads next: its next EXTRA_RUNS runs (scripts/markets/
+    screen_runs.py: 4 consecutive issues of a weekly, every issue of 8 consecutive days of a daily), each in a season
+    and year the sample and earlier runs did not use. Any issue of the era, in the monthly sample or not."""
+    key = (era, _EXT_NEED.get(era, EXTRA_RUNS))
+    if key not in _EXT_IDS:
+        if str(ROOT / "scripts" / "markets") not in sys.path:
+            sys.path.insert(0, str(ROOT / "scripts" / "markets"))
+        import screen_runs
+        lccn, pfx = era.split(":")[0], src.get("id_prefix", "AP")
+        first = {}                                    # date -> dateed of its lowest edition
+        for de in _month_plan(src)["era_days"].get(era, ()):
+            first.setdefault(str(de)[:8], str(de))
+        days = [screen_runs.as_date(d) for d in sorted(first)]
+        used = [screen_runs.as_date(d) for d in _ERA_SAMPLE.get(era, ())]
+        ids = set()
+        for run in screen_runs.runs(days, used, key[1]):
+            for d in run:
+                de = first[d.strftime("%Y%m%d")]
+                ids.add(f"{pfx}_{lccn}_{de[:8]}e{int(de[8:])}")
+        _EXT_IDS[key] = ids
+    return _EXT_IDS[key]
 
 
 AUDIT_EVERY = 50   # read 1 in 50 issues of skipped (closed) paper-decades anyway, to measure what the screen misses
@@ -434,11 +452,14 @@ def _month_plan(src):
     if k not in _PLAN:
         tid, month = {}, collections.defaultdict(dict)
         era_rest, era_sample = collections.defaultdict(list), collections.Counter()
+        import array
+        era_days = collections.defaultdict(lambda: array.array("q"))   # era -> dateed of every issue
         for r in _source_rows(src):
+            era = r["era"].removeprefix("m:")
+            era_days[era].append(int(r["dateed"]))
             rk = r.get("month_rank")
             if rk is None:
-                break
-            era = r["era"].removeprefix("m:")
+                continue
             if r.get("screen") == "1":
                 era_sample[era] += 1
             if rk:
@@ -449,7 +470,8 @@ def _month_plan(src):
                 if rk == "0" and r.get("screen") != "1":
                     era_rest[era].append(t)
         _PLAN[k] = {"tid": tid, "month": {key: [v[i] for i in sorted(v)] for key, v in month.items()},
-                    "era_rest": era_rest, "era_sample": era_sample}
+                    "era_rest": era_rest, "era_sample": era_sample,
+                    "era_days": {e: array.array("q", sorted(v)) for e, v in era_days.items()}}
     return _PLAN[k]
 
 
@@ -475,13 +497,13 @@ def _gated(r, eras, tid, src=None):
     if r.get("screen") != "0":
         return False
     era = r.get("era") or ""
+    if src is not None and eras.get(era.removeprefix("m:")) == "extend" and tid in extension_ids(src, era.removeprefix("m:")):
+        return False                  # a closing era's next run (in the monthly sample or not): read before skipping it
     if era.startswith("m:"):          # not the month's issue (monthly sample)
         if r.get("month_rank") not in ("1", "2") or not (src and _fallback_due(src, tid)):
             return True
         era = era[2:]
     st = eras.get(era)
-    if st == "extend" and src is not None and not r.get("era", "").startswith("m:") and tid in extension_ids(src, era):
-        return False                  # a closing era's next issues: read before it is skipped (CLOSE_AFTER)
     return st != "open" and not (st == "closed" and screen_audit(tid))
 
 
@@ -508,6 +530,8 @@ def screen_blocked(tids):
                 continue
             era = f"{parts[1]}:{int(parts[2][:4]) // 10 * 10}"
             row = {"screen": "0", "era": era}
+            if eras.get(era) == "extend" and base in extension_ids(src, era):
+                continue        # a closing era's next run is read, in the monthly sample or not
             plan = _month_plan(src)
             if plan["tid"]:
                 if base not in plan["tid"]:
