@@ -1,0 +1,127 @@
+{
+ "issue": "ML_sn95073194_19020416e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8318,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.111,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:University_of_North_Carolina:UNC_NDNP_2012:batch_haw:HeGL_18920107-18941220:ocr:0242"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 4654,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:University_of_North_Carolina:UNC_NDNP_2012:batch_haw:HeGL_18920107-18941220:ocr:0243"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7892,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.083,
+   "ocr_q": 0.841,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:KHS:NDNP_2009:batch_earhart:TCC_18850312-18861028:ocr:0416"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3322,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:KHS:NDNP_2009:batch_earhart:WKW_18850321-18861030:ocr:0554"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_19020416_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.055,
+    0.722,
+    0.195,
+    0.853
+   ],
+   "ocr_hint": "most prosperoas farmers called on us\nthe other day and informed aa that he\nhad made more money last year than any\nyear he had been in the west. He has\nfive acre",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_19020416_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.506,
+    0.8,
+    0.631,
+    0.973
+   ],
+   "ocr_hint": "COLUMBUS MARKETS.\nWheat old 56\nCorn, shelled V buahel . . . 480\nOata, V bushel. 35\nRye V buahel 45\nHoga ywt 6 00 6 50\nFat steers V owt 2 50 4 00\nFateows- cwt...",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_19020416_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.617,
+    0.629,
+    0.741,
+    0.755
+   ],
+   "ocr_hint": "JuBHigheet market prices paid for\nHides and Tallow.\nTHIRTEENTH ST.,\nCOLUMBUS. NEBRASKA\nTIME TABLE,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00362,
+  "audit": false
+ }
+}
