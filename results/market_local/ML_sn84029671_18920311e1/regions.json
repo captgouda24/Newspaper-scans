@@ -1,0 +1,65 @@
+{
+ "issue": "ML_sn84029671_18920311e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1892031101:0439"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1892031101:0440"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1892031101:0441"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473273:1892031101:0442"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029671_18920311_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.5,
+    0.445,
+    0.625,
+    0.626
+   ],
+   "ocr_hint": "CATTLE Shipping steers 4 00 dt 4\nIJuU'ht'rs' steers 3 l iO H\nHOGS Paoliin 3 00 il& 4\nSHEEP Fair to choice 3 t0\nFLOUR Choice 3 M kti 4 .S3\nV HEAR No. 2rcd\nCORN S",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   4,
+   5,
+   8
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
