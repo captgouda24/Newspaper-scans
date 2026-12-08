@@ -1,0 +1,122 @@
+{
+ "issue": "ML_sn87076794_18780718e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 15206,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10684,
+   "ocr_real_words": 0.849,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11348,
+   "ocr_real_words": 0.903,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7961,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.83,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18780718_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.586,
+    0.339,
+    0.698,
+    0.468
+   ],
+   "ocr_hint": "TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nGRAIN\nWheat-Old choice KTtK)\n\" New \"\n\" No 2\n\" No 3 .... M\n- No grade\nUATH..\nCok.n Mlielled.. , Al\n\" Kara\nKT.. ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.586,
+     0.491,
+     0.698,
+     0.622
+    ],
+    "ocr_hint": "LIVE STOCK MARKETS.\nNew York, July lti. Beeves Receipt for\nyesterday and to-day have been 5,500 head ;\nmaking 11,000 bead for too week, against\nS,0 head for the",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00412,
+  "audit": false
+ }
+}
