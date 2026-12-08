@@ -1,0 +1,84 @@
+{
+ "issue": "ML_sn87076843_18821117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1882111701:0437"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1882111701:0438"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1882111701:0439"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1882111701:0440"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18821117_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.357,
+    0.626,
+    0.71,
+    0.753
+   ],
+   "ocr_hint": "PEERYSBURG MARKET.\nWbcat-... I llllcKec 21a\nCorn \"0 11)0 lbs... Bile Klour ) bbl$5 5(1 0 00\ndo abelled-.70 y 7SuOats 48o\nr)res8-'dlloef\"\"7((Je1Ure 60o\nl'ork Tlb",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.426,
+     0.713,
+     0.525,
+     0.813
+    ],
+    "ocr_hint": "THE MARKETS.\nNew York, November H. 1883.\nNo.l.Whlto 108U9 108)",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00385,
+  "audit": false
+ }
+}
