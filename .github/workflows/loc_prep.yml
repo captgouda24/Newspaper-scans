@@ -1,0 +1,96 @@
+# LoC download-and-prepare for the market_local reading run, on GitHub's runners (free for public repos), so it does
+# not depend on a cloud session staying awake. Runs scripts/markets/loc_prep.py in one-shot mode: pre-locate batches
+# (bulk OCR -> market_local/bulk_regions on Hugging Face + data/markets/bulk_regions on main) and stage their market
+# page images, batch after batch, until the time budget is used; then exits 0. See notes/loc_prep_actions.md.
+#
+# Run by hand: Actions tab -> loc_prep -> Run workflow. Stop: Actions tab -> loc_prep -> "..." -> Disable workflow.
+# Needs the repository secret HF_TOKEN (a Hugging Face token with write access to captgouda24/newspaper-ads-data).
+name: loc_prep
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"    # every 2 hours; with the concurrency group below, runs follow each other, never overlap
+  workflow_dispatch:
+    inputs:
+      max_minutes:
+        description: "Time budget in minutes (no batch is started with less than 45 left)"
+        default: "300"
+      max_batches:
+        description: "Stop after this many batches (0 = no limit)"
+        default: "0"
+      images:
+        description: "Also stage market page images (bulk_images.py)"
+        type: boolean
+        default: true
+      dry_run:
+        description: "Dry run: plan, skip and claim logic only; downloads nothing"
+        type: boolean
+        default: false
+
+concurrency:
+  group: loc-prep
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  loc_prep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}             # read by huggingface_hub; never printed
+      HF_HUB_DISABLE_PROGRESS_BARS: "1"
+      LOC_PREP_OWNER: gha:${{ github.run_id }}
+      LOC_PREP_GIT_DEPTH: "1"
+      LOC_PREP_IMAGES: ${{ (github.event_name != 'workflow_dispatch' || inputs.images) && '1' || '0' }}
+      LOC_PREP_TRAILER: "\n\nWorkflow run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        # requests (LoC, IIIF checks), Pillow wheels include OpenJPEG (jp2 -> JPEG), huggingface_hub (uploads);
+        # everything else loc_prep / bulk_prelocate / bulk_images / queue.py import is the standard library. curl and
+        # git come with the runner.
+        run: python -m pip install --quiet requests pillow huggingface_hub
+
+      - name: Check setup
+        run: |
+          if [ -z "$HF_TOKEN" ]; then
+            echo "::error::The repository secret HF_TOKEN is not set (Settings -> Secrets and variables -> Actions)."
+            exit 1
+          fi
+          python -c "from PIL import features; assert features.check('jpg_2000'), 'Pillow lacks OpenJPEG'"
+          python -c "from huggingface_hub import HfApi; print('HF user:', HfApi().whoami()['name'])"
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          df -h . | tail -1
+
+      - name: Run loc_prep (one-shot, until the time budget)
+        env:
+          MAX_MINUTES: ${{ inputs.max_minutes || '300' }}
+          MAX_BATCHES: ${{ inputs.max_batches || '0' }}
+          DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: |
+          python -I scripts/markets/loc_prep.py --one-shot --max-minutes "$MAX_MINUTES" --max-batches "$MAX_BATCHES" \
+            --min-free-gb 4 $DRY_RUN
+
+      - name: Keep the logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: loc_prep-logs-${{ github.run_id }}
+          path: |
+            work/loc_prep/chain.log
+            work/loc_prep/steps.tsv
+            work/bulk/log.txt
+            work/bulk/images_log.txt
+          if-no-files-found: ignore
+          retention-days: 14
