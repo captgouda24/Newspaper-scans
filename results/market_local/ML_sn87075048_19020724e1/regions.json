@@ -1,0 +1,103 @@
+{
+ "issue": "ML_sn87075048_19020724e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 4800,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3372,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3850,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.051,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5556,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.782,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.666,
+     0.706,
+     0.942,
+     0.98
+    ],
+    "ocr_hint": "Grain and Stock Prices For July 21.\nChicago Cattle: Talr to prime stiers,\n$7 7&&8 C5; poor to medium, U GOH7 CO,\nBtockcrs and feeder, $2 50ffi5 00, conn,\n$1 40(",
+    "distant_cities": [
+     "chicago",
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
