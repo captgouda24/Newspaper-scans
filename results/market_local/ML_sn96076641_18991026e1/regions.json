@@ -1,0 +1,201 @@
+{
+ "issue": "ML_sn96076641_18991026e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3748,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.801,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5011,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3637,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2561,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3706,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3764,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.836,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4685,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3887,
+   "ocr_real_words": 0.821,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.797,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076641_18991026_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.338,
+    0.683,
+    0.505,
+    0.875
+   ],
+   "ocr_hint": "Detroit Live Stock Market: Prime\nsteers and heifers, $4JM(aft (K): handy\nbutcher's cattle, $4 .00(7? 4 M common\n2.2.Xi.'.2.V, canner's cows, $l..r0(?2 r0;\nBlock",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn96076641_18991026_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.34,
+    0.798,
+    0.503,
+    0.889
+   ],
+   "ocr_hint": "Detroit- Hay, No. 1 timothy, III 0pTton\nNew Potatoes, aic per bu. Live Poultry\nspring chicken , 8'4c per lb: fowls. 7c: tur turkeys\", -",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn96076641_18991026_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.377,
+    0.653,
+    0.467,
+    0.746
+   ],
+   "ocr_hint": "THE MARKETS.\nLIVE KTOCK.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn96076641_18991026_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  5
+ ],
+ "page_filter": {
+  "usual_pages": [
+   5,
+   6,
+   8
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.01506,
+  "audit": true
+ }
+}
