@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:07:45.459593+00:00",
+ "generated": "2026-12-08T00:07:53.096917+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 282161,
    "held": 0,
    "pilot": 0,
-   "claimed": 149,
+   "claimed": 148,
    "stale": 0,
-   "done": 7093
+   "done": 7094
   },
   "market_tables": {
    "ready": 10,
@@ -84,9 +84,24 @@
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-08T00:07:47.031268+00:00",
+  "generated": "2026-12-08T00:07:54.749931+00:00",
   "active_min": 30,
   "people": [
+   {
+    "who": "Krutarth",
+    "status": "working",
+    "open": 37,
+    "open_by_type": {
+     "market_local": 37
+    },
+    "oldest_claim": "2026-12-07T20:14:49.661208+00:00",
+    "last": "2026-12-08T00:07:51.747722+00:00",
+    "done_1h": 81,
+    "done_24h": 434,
+    "done_7d": 437,
+    "hours_7d": 6.34,
+    "per_hour_7d": 69.0
+   },
    {
     "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
     "status": "working",
@@ -96,26 +111,11 @@
     },
     "oldest_claim": "2026-12-07T18:05:05.333056+00:00",
     "last": "2026-12-08T00:07:29.776437+00:00",
-    "done_1h": 497,
+    "done_1h": 496,
     "done_24h": 4441,
     "done_7d": 4441,
     "hours_7d": 20.63,
     "per_hour_7d": 215.2
-   },
-   {
-    "who": "Krutarth",
-    "status": "working",
-    "open": 38,
-    "open_by_type": {
-     "market_local": 38
-    },
-    "oldest_claim": "2026-12-07T20:14:49.661208+00:00",
-    "last": "2026-12-08T00:06:55.910669+00:00",
-    "done_1h": 80,
-    "done_24h": 433,
-    "done_7d": 436,
-    "hours_7d": 6.32,
-    "per_hour_7d": 69.0
    },
    {
     "who": "Ame",
@@ -127,7 +127,7 @@
     "oldest_claim": "2026-12-07T23:05:50.144443+00:00",
     "last": "2026-12-07T23:42:52.210678+00:00",
     "done_1h": 21,
-    "done_24h": 87,
+    "done_24h": 86,
     "done_7d": 138,
     "hours_7d": 19.8,
     "per_hour_7d": 7.0
@@ -593,8 +593,8 @@
    "market_local": {
     "done_1h": 598,
     "done_24h": 7036,
-    "done_7d": 7093,
-    "hours_7d": 92.01,
+    "done_7d": 7094,
+    "hours_7d": 92.03,
     "people_7d": 17,
     "items_7d": 99386,
     "tokens_7d": 14223638,
@@ -816,7 +816,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1077,7 +1077,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1141,7 +1141,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 5,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1167,7 +1167,7 @@
      "items": 399
     }
    },
-   "done_24h": 87,
+   "done_24h": 86,
    "done_7d": 138,
    "first": "2026-12-05T21:42:58.801741+00:00",
    "limits": {
@@ -1283,13 +1283,13 @@
    },
    "checked": "2026-12-07T22:31:37.011220+00:00",
    "calib": [],
-   "done": 436,
+   "done": 437,
    "items": 9442,
-   "last": "2026-12-08T00:06:55.910669+00:00",
-   "open": 38,
+   "last": "2026-12-08T00:07:51.747722+00:00",
+   "open": 37,
    "by_type": {
     "market_local": {
-     "tasks": 433,
+     "tasks": 434,
      "items": 9114
     },
     "ads_page": {
@@ -1297,8 +1297,8 @@
      "items": 328
     }
    },
-   "done_24h": 433,
-   "done_7d": 436,
+   "done_24h": 434,
+   "done_7d": 437,
    "first": "2026-12-06T05:56:31.739092+00:00",
    "limits": null
   },
@@ -1542,7 +1542,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 82,
+    "issues_complete": 80,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -2930,13 +2930,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn88077272_18760615e1_R",
-   "type": "market_local",
-   "who": "Krutarth",
-   "claimed_at": "2026-12-07T23:51:05.835204+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn98066406_18991229e1",
    "type": "market_local",
    "who": "Lorenzo Ruffino",
@@ -3183,6 +3176,17 @@
   }
  ],
  "recent_done": [
+  {
+   "task_id": "ML_sn88077272_18760615e1_R",
+   "type": "market_local",
+   "who": "Krutarth",
+   "claimed_at": "2026-12-07T23:51:05.835204+00:00",
+   "done_at": "2026-12-08T00:07:51.747722+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "3 regions; reader 0 min; width 20; feeder; lanes.py claude x20"
+  },
   {
    "task_id": "ML_sn84038485_18770329e1",
    "type": "market_local",
@@ -3721,17 +3725,6 @@
    "tokens": 0,
    "usage": "",
    "notes": "0 regions: nothing to read (feeder); lanes.py codex x25"
-  },
-  {
-   "task_id": "ML_sn84027691_18770222e1_R",
-   "type": "market_local",
-   "who": "Krutarth",
-   "claimed_at": "2026-12-07T23:48:19.842861+00:00",
-   "done_at": "2026-12-08T00:03:45.213233+00:00",
-   "items": 38,
-   "tokens": 0,
-   "usage": "",
-   "notes": "3 regions; reader 1 min; width 20; feeder; lanes.py claude x20"
   }
  ],
  "released": [
