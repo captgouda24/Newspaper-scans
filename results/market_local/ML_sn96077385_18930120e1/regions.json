@@ -1,0 +1,176 @@
+{
+ "issue": "ML_sn96077385_18930120e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4039,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6178,
+   "ocr_real_words": 0.853,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3782,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2356,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4016,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4492,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 4481,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2844,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96077385_18930120_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.511,
+    0.164,
+    0.674,
+    0.327
+   ],
+   "ocr_hint": "CORRECTED EVERY FRIDAY MORNING.\nDutter.per B I 30 to 23\nEggs, per doz. 24\nPotatoes, per bushel........... M 50 to 65\nOats, per bushel 30 to 35\nWheat 05 to 66\nDe",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn96077385_18930120_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.331,
+    0.471,
+    0.634,
+    0.85
+   ],
+   "ocr_hint": "Following were the quotations on the board\nof trade today. Wheat January, opened\n77J4c, closed, (Cjjfie: May, opened, KJjc, closed IN 0W0SS0 one day only,\nKJc; ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4,
+   5,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01387,
+  "audit": true
+ }
+}
