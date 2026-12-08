@@ -1,0 +1,91 @@
+{
+ "issue": "ML_sn84020109_18800715e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7845,
+   "ocr_real_words": 0.845,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7688,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5842,
+   "ocr_real_words": 0.907,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.899,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9313,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18800715_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.828,
+    0.66,
+    0.961,
+    0.913
+   ],
+   "ocr_hint": "Following are the quotations yesterday\nnoon, the time of going to press.\nCOBKECTED BT B. M. BAILET, STOCK DEALER\nHogs 5 253 60\nSteers, fair to choice 3 004 60\nC",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00339,
+  "audit": false
+ }
+}
