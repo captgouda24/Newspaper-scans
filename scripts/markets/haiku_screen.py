@@ -5,7 +5,8 @@ with no local report (distant markets, price-y ads). In the screen test (notes/s
 call looking at five low-resolution views of a page found 15/16 local-report pages with 0 false alarms on 224 pages,
 and all 4 local reports the OCR screen missed; OCR found 21/26 with 33 false alarms.
 
-Per page: ONE image request to the Library of Congress (IIIF, 2300 px wide), cut locally into an overview and four
+Per page: ONE image request to the Library of Congress (IIIF, 2300 px wide; none if the page is staged on Hugging
+Face, staged_images.py), cut locally into an overview and four
 overlapping quarters (as scripts/markets/screen_test/views.py), and ONE headless Haiku call with the five images
 attached, no tools, one turn: about 16,500 input tokens, $0.002 a page at API prices with prompt caching off (the call
 is never repeated, so a cache write would only cost more).
@@ -16,6 +17,8 @@ Used by scripts/markets/feeder.py (pre-locate threads): screen_issue() then merg
 """
 import base64, concurrent.futures, importlib.util, json, os, re, shutil, subprocess, sys, threading, time
 from pathlib import Path
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import staged_images  # noqa: E402  page images staged on Hugging Face (bulk_images.py), used before LoC
 
 ROOT = Path(__file__).resolve().parents[2]
 WIDTH = 2300            # page width the quarters are cut from (as tested)
@@ -80,19 +83,23 @@ def page_views(page, pages_dir):
     if all(os.path.exists(p) for p in paths):
         return paths
     os.makedirs(d, exist_ok=True)
-    F = _fetcher()
-    with _FLOCK:
-        base, _ = F.page_service(page, pages_dir)
-    if not base:
-        return None
-    b = F.get(f"{base}/full/{WIDTH},/0/default.jpg", tries=3)
-    if b is None:           # reissued batch version: resolve the service, then try once more
-        svc, _, _ = F.resolve_service(base)
-        b = F.get(f"{svc}/full/{WIDTH},/0/default.jpg", tries=3) if svc else None
-    if b is None:
-        return None
     raw = os.path.join(d, "page.jpg")
-    open(raw, "wb").write(b)
+    st = staged_images.page_image(page)     # staged on Hugging Face (75% of full size): no LoC request
+    if st is not None:
+        st.convert("L").resize((WIDTH, round(st.height * WIDTH / st.width)), Image.LANCZOS).save(raw, quality=90)
+    else:
+        F = _fetcher()
+        with _FLOCK:
+            base, _ = F.page_service(page, pages_dir)
+        if not base:
+            return None
+        b = F.get(f"{base}/full/{WIDTH},/0/default.jpg", tries=3)
+        if b is None:           # reissued batch version: resolve the service, then try once more
+            svc, _, _ = F.resolve_service(base)
+            b = F.get(f"{svc}/full/{WIDTH},/0/default.jpg", tries=3) if svc else None
+        if b is None:
+            return None
+        open(raw, "wb").write(b)
     page_im = Image.open(raw).convert("L")
     W, H = page_im.size
     ov = page_im.convert("RGB")

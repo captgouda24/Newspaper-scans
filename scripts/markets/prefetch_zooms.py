@@ -10,10 +10,11 @@ with out="tsv" (Claude lanes) for the compact WORKDIR/issue.tsv (scripts/markets
 threads) and scripts/models/market_local_test.py. If any fetch fails, prefetch() returns None and the issue is read
 the old way (the reader fetches its own zooms).
 """
-import json, os, re, shutil, subprocess, sys
+import importlib.util, io, json, os, re, shutil, subprocess, sys
 from pathlib import Path
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import compact_tsv  # noqa: E402  the compact (TSV) output Claude readers write
+import staged_images  # noqa: E402  page images staged on Hugging Face (bulk_images.py), used before LoC
 
 ROOT = Path(__file__).resolve().parents[2]
 FETCH = ROOT / "scripts" / "ads" / "fetch_page_tiles.py"
@@ -50,6 +51,46 @@ def _run(args):
     return r.stdout.strip().splitlines()[-1] if r.returncode == 0 and r.stdout.strip() else ""
 
 
+_fpt = None
+
+
+def _tiles():
+    global _fpt
+    if _fpt is None:
+        spec = importlib.util.spec_from_file_location("fetch_page_tiles", FETCH)
+        _fpt = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(_fpt)
+    return _fpt
+
+
+def _staged(page, box, pages):
+    """A zoom (box) or the overview (box None) made from the page staged on Hugging Face as fetch_page_tiles.py makes
+    it from LoC: same pixel size, ticks or grid, file name. Returns its path, or None (not staged: fetch from LoC)."""
+    im = staged_images.page_image(page)
+    if im is None:
+        return None
+    from PIL import Image
+    F = _tiles()
+    pdir = os.path.join(pages, page["page_id"])
+    os.makedirs(pdir, exist_ok=True)
+    if box is None:
+        im.thumbnail((F.OVERVIEW_PX, F.OVERVIEW_PX), Image.LANCZOS)
+        b = io.BytesIO(); im.convert("RGB").save(b, "JPEG", quality=90)
+        path = os.path.join(pdir, "overview.jpg")
+        return path if F.overview(None, path, b.getvalue()) else None
+    x0, y0, x1, y1 = box
+    crop = im.crop((round(x0 * im.width), round(y0 * im.height), round(x1 * im.width), round(y1 * im.height)))
+    # LoC sends the box at full size, capped at MAX_PX on the long side; the staged page has SCALE of full size, so
+    # below the cap this upsamples by 1/SCALE and _shrink() takes it back to the staged resolution
+    f = min(1.0, F.MAX_PX * staged_images.SCALE / max(crop.size)) / staged_images.SCALE
+    crop = crop.resize((max(1, round(crop.width * f)), max(1, round(crop.height * f))), Image.LANCZOS)
+    n = max([int(x[4:-4]) for x in os.listdir(pdir) if re.fullmatch(r"zoom\d+\.jpg", x)], default=0) + 1
+    path = os.path.join(pdir, f"zoom{n}.jpg")
+    crop.convert("RGB").save(path, quality=90)
+    F.annotate(path, box)
+    return path
+
+
 def prefetch(P, W):
     """Fetch the zooms (and overviews of pages without OCR) for one issue. Returns the list
     [{"path", "page_seq", "page_id", "box", "kind"}] (also saved to W/zooms.json), or None if a fetch failed."""
@@ -69,24 +110,29 @@ def prefetch(P, W):
     if os.path.exists(os.path.join(W, "_issues.json")) and not os.path.exists(os.path.join(pages, "_issues.json")):
         shutil.copy(os.path.join(W, "_issues.json"), pages)     # the issue lookup prelocate made: no second loc.gov call
     out = []
+    by_id = {p["page_id"]: p for p in prm["pages"]}
     for r in reg.get("regions") or []:
         x0, y0, x1, y1 = r["box"]
         box = [round(max(0.0, x0 - PAD_X), 3), round(max(0.0, y0 - PAD_Y), 3),
                round(min(1.0, x1 + PAD_X), 3), round(min(1.0, y1 + PAD_Y), 3)]
-        line = _run(["--zoom", r["page_id"], *map(str, box), str(P), pages])
-        m = re.match(r"(\S+\.jpg)\s+\(scale", line)
-        if not m or not os.path.exists(m.group(1)):
+        zp = _staged(by_id[r["page_id"]], box, pages) if r["page_id"] in by_id else None
+        if not zp:
+            line = _run(["--zoom", r["page_id"], *map(str, box), str(P), pages])
+            m = re.match(r"(\S+\.jpg)\s+\(scale", line)
+            zp = m.group(1) if m else None
+        if not zp or not os.path.exists(zp):
             return None
-        _shrink(m.group(1))
-        out.append({"path": os.path.abspath(m.group(1)), "page_seq": r["page_seq"], "page_id": r["page_id"],
+        _shrink(zp)
+        out.append({"path": os.path.abspath(zp), "page_seq": r["page_seq"], "page_id": r["page_id"],
                     "box": box, "kind": "zoom"})
     by_seq = {p["page_seq"]: p["page_id"] for p in prm["pages"]}
     for seq in reg.get("pages_without_ocr") or []:
         pid = by_seq.get(seq)
         if not pid:
             return None
-        _run(["--overview-only", "--only", pid, str(P), pages])
         ov = os.path.join(pages, pid, "overview.jpg")
+        if not (os.path.exists(ov) or _staged(by_id[pid], None, pages)):
+            _run(["--overview-only", "--only", pid, str(P), pages])
         if not os.path.exists(ov):
             return None
         _shrink(ov)
