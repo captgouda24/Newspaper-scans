@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn85038158_18810120e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9613,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.866,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10374,
+   "ocr_real_words": 0.862,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 11805,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7943,
+   "ocr_real_words": 0.84,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18810120_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.73,
+    0.363,
+    0.863,
+    0.634
+   ],
+   "ocr_hint": "Dealers are paying the following prices for the\nyarious articles namea :\nWheat, Ked, bushel,..-.,. 95\nCorn ::.-.a\nOats 3.)\nTimothy Seed, blihel ! 2Sl 2 60\nFlax ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.744,
+     0.623,
+     0.865,
+     0.923
+    ],
+    "ocr_hint": "The Markets.\nCINCINNATI. Flove Choir\", S4 MIS; extra\n(4 10 34 40; tuperiiae, SS 65; prii family. S3\n(fi5 05: choice Minnesota. \" 7o. Uye Hour, ii 8vc\nS la. Buck",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
