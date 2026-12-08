@@ -1,0 +1,81 @@
+{
+ "issue": "ML_sn84029671_18930915e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1893091501:0115"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1893091501:0116"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1893091501:0117"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1893091501:0118"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029671_18930915_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.713,
+    0.6,
+    0.954,
+    0.694
+   ],
+   "ocr_hint": "Highest Market Price Paid for Produce.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84029671_18930915_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.686,
+    0.556,
+    0.83,
+    0.854
+   ],
+   "ocr_hint": "CATTLE Hest beeves 3 73 0J, 4 S3\nHOGS Good to choice heavy.. 4 2 fb 6 SJ\nWHBAT No a red f6 (fj 684\nCORN No. 2 mixed 3lJff Zi\nOATS No. 2 mixed 21 j 22\nRYE No. 2 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}
