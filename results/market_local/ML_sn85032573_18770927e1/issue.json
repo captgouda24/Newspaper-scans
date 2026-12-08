@@ -1,0 +1,50 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85032573_18770927e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.06,
+    0.4,
+    0.13,
+    0.44
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Wichita",
+   "date_text": "on Monday and Tuesday",
+   "source_text": null,
+   "note": "Short local item in City and County News: \"The grain market seems improving a little of late\"; corn sold on the street out of wagons.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "No. 2",
+     "price_text": "87 to 98",
+     "per_text": "cents",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "25 and 26",
+     "per_text": "cents per bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only market content is a short news item in column 1 of page 3. Zoom tick coordinates disagreed with overview; bbox taken from overview/locator."
+}
