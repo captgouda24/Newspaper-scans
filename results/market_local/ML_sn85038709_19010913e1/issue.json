@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85038709_19010913e1",
+ "pages_checked": [6],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [
+   6
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "NEEDS REREAD: the flagged region on page 8 (box 0.793 0.112 0.952 0.233) could not be fetched. Both zoom and overview returned HTTP 404 because its iiif_base points to a different paper (Chelsea sn86061215, 1913). The regions.json iiif_base values for pages 1-5 and 7-8 also point to other papers/batches (Chelsea 1913, SHSM 1874). The page 8 OCR hint looks like a local produce/meat price list (Live Pork, Dressed beef, Live Beef, Mutton, Chickens, Turkeys, Ducks, Geese), probably local, so the issue likely has a local market report that could not be transcribed. Page 6 (no OCR) overview checked: a fiction page, ads and railway time tables (Alma, Mich.), no market report."
+}
