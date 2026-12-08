@@ -174,3 +174,10 @@ Hand-coded from session laws, official compilations, U.S. Reports scans (tile.lo
 | `data/rail_laws/panel.csv` | 62K | `97beda5eb6494f3a` | State x year 1865-1925 indicators as of July 1 | claude/rail-laws |
 | `data/rail_laws/panel_frac.csv` | 54K | `7c24aa3de8e36783` | Same indicators as share of year in force | claude/rail-laws |
 | `data/rail_laws/sources/*.txt` | 512K | n/a (80 files) | Source excerpts (OCR/text layer) with URL and citation headers, retrieved 2026-12-08 | claude/rail-laws |
+
+## Grain grades and state elevator laws (branch `claude/caps-downgrading`, 2026-12-08)
+
+| File | Size | SHA-256 (prefix) | Source / how produced | Branch |
+|---|---|---|---|---|
+| `data/grain_grades/terminal_grade_sources.csv` | 76K | `461126363eccb23e` | Located volumes (archive.org ids, URLs, table names, printed pages) of the Chicago Board of Trade *Annual Report of the Trade and Commerce of Chicago* ("Number of cars inspected in, by months", by grade) and Illinois Railroad and Warehouse Commission reports; Minnesota RWC not found on archive.org. Public-domain scans; built by hand/one-off query of archive.org advancedsearch 2026-12-08. No grade counts extracted (OCR is column-scrambled) | claude/caps-downgrading |
+| `output/caps_downgrading/*` (results.csv, grade_counts_*.csv, grade_multi_issue.csv, wheat_yearly_by_state.csv, town_month_grades.csv.gz, figures, README.md) | 732K | `4a7c6f6ef5666365` (results.csv) | Grade counts in local grain quotes and event studies around NE 1891 / KS 1897 / KS 1905 laws: queue-state market_local results (flattened 2026-12-08 22:15 UTC by `scripts/markets/commodities.py flatten`), paper towns from claude/dun-near-papers, DH freight from output/market_access, NBER Chicago prices, data/rail_laws; `scripts/caps_downgrading/town_grades.py` | claude/caps-downgrading |
