@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T07:11:11.525322+00:00",
+ "generated": "2026-12-08T07:11:29.237810+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 276333,
    "held": 0,
    "pilot": 0,
-   "claimed": 1123,
+   "claimed": 1110,
    "stale": 0,
-   "done": 12541
+   "done": 12554
   },
   "market_tables": {
    "ready": 0,
@@ -66,7 +66,7 @@
   "printed_pages_per_image": 2
  },
  "local_markets": {
-  "expected_left": 139180,
+  "expected_left": 139167,
   "expected_note": "sample left plus expected reads after the screen; 239 of 509 fully sampled paper-decades print local markets",
   "screen_total": 24216,
   "screen_done": 2214,
@@ -76,31 +76,61 @@
   "issues_skipped": 12926,
   "issues_total": 288419,
   "issues_quarterly": 0,
-  "issues_done": 11091,
-  "issues_with_local": 4126,
-  "price_rows": 140953,
+  "issues_done": 11104,
+  "issues_with_local": 4128,
+  "price_rows": 140966,
   "papers_total": 2872,
   "papers_seen": 269,
   "papers_with_local": 151
  },
  "activity": {
-  "generated": "2026-12-08T07:11:13.355341+00:00",
+  "generated": "2026-12-08T07:11:31.049760+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
     "status": "working",
-    "open": 51,
+    "open": 50,
     "open_by_type": {
-     "market_local": 51
+     "market_local": 50
     },
     "oldest_claim": "2026-12-07T18:05:05.333056+00:00",
-    "last": "2026-12-08T07:11:09.800407+00:00",
-    "done_1h": 217,
+    "last": "2026-12-08T07:11:27.521537+00:00",
+    "done_1h": 218,
     "done_24h": 6795,
-    "done_7d": 6856,
-    "hours_7d": 27.69,
+    "done_7d": 6857,
+    "hours_7d": 27.7,
     "per_hour_7d": 247.6
+   },
+   {
+    "who": "Lorenzo Ruffino",
+    "status": "working",
+    "open": 71,
+    "open_by_type": {
+     "market_local": 71
+    },
+    "oldest_claim": "2026-12-07T07:20:10.798111+00:00",
+    "last": "2026-12-08T07:11:08.812792+00:00",
+    "done_1h": 26,
+    "done_24h": 134,
+    "done_7d": 165,
+    "hours_7d": 7.35,
+    "per_hour_7d": 22.4
+   },
+   {
+    "who": "@a_moral_animal",
+    "status": "working",
+    "open": 34,
+    "open_by_type": {
+     "market_local": 34
+    },
+    "oldest_claim": "2026-12-08T06:57:43.682357+00:00",
+    "last": "2026-12-08T07:11:05.365004+00:00",
+    "done_1h": 114,
+    "done_24h": 114,
+    "done_7d": 114,
+    "hours_7d": 0.91,
+    "per_hour_7d": 125.0
    },
    {
     "who": "muduri",
@@ -131,36 +161,6 @@
     "per_hour_7d": 43.8
    },
    {
-    "who": "@a_moral_animal",
-    "status": "working",
-    "open": 35,
-    "open_by_type": {
-     "market_local": 35
-    },
-    "oldest_claim": "2026-12-08T06:57:43.682357+00:00",
-    "last": "2026-12-08T07:10:10.260459+00:00",
-    "done_1h": 113,
-    "done_24h": 113,
-    "done_7d": 113,
-    "hours_7d": 0.9,
-    "per_hour_7d": 126.0
-   },
-   {
-    "who": "Lorenzo Ruffino",
-    "status": "working",
-    "open": 82,
-    "open_by_type": {
-     "market_local": 82
-    },
-    "oldest_claim": "2026-12-07T07:20:10.798111+00:00",
-    "last": "2026-12-08T07:10:03.933936+00:00",
-    "done_1h": 15,
-    "done_24h": 123,
-    "done_7d": 154,
-    "hours_7d": 7.34,
-    "per_hour_7d": 21.0
-   },
-   {
     "who": "Codyz",
     "status": "working",
     "open": 74,
@@ -184,7 +184,7 @@
     },
     "oldest_claim": "2026-12-08T02:39:29.112536+00:00",
     "last": "2026-12-08T07:08:45.226339+00:00",
-    "done_1h": 177,
+    "done_1h": 175,
     "done_24h": 567,
     "done_7d": 567,
     "hours_7d": 5.07,
@@ -199,7 +199,7 @@
     },
     "oldest_claim": "2026-12-08T01:21:44.257757+00:00",
     "last": "2026-12-08T07:07:16.149586+00:00",
-    "done_1h": 100,
+    "done_1h": 95,
     "done_24h": 803,
     "done_7d": 812,
     "hours_7d": 7.17,
@@ -299,7 +299,7 @@
     "oldest_claim": "2026-12-07T04:55:51.109355+00:00",
     "last": "2026-12-07T14:44:42.742670+00:00",
     "done_1h": 0,
-    "done_24h": 312,
+    "done_24h": 311,
     "done_7d": 413,
     "hours_7d": 13.38,
     "per_hour_7d": 30.9
@@ -651,22 +651,22 @@
   ],
   "types": {
    "market_local": {
-    "done_1h": 1123,
-    "done_24h": 11799,
-    "done_7d": 12541,
-    "hours_7d": 137.86,
+    "done_1h": 1129,
+    "done_24h": 11810,
+    "done_7d": 12554,
+    "hours_7d": 137.89,
     "people_7d": 22,
-    "items_7d": 162322,
+    "items_7d": 162335,
     "tokens_7d": 17823847,
-    "week_pct": 185.0,
-    "week_pct_tasks": 8612,
+    "week_pct": 186.0,
+    "week_pct_tasks": 8624,
     "per_person_hour": 91.0,
-    "left": 139180,
+    "left": 139167,
     "left_note": "sample left plus expected reads after the screen; 239 of 509 fully sampled paper-decades print local markets",
-    "person_hours_left": 1530,
-    "week_pct_per_task": 0.021,
-    "weekly_allowances_left": 29.9,
-    "tokens_per_task": 1421
+    "person_hours_left": 1529,
+    "week_pct_per_task": 0.022,
+    "weekly_allowances_left": 30.0,
+    "tokens_per_task": 1420
    },
    "dun_refbook_pages": {
     "done_1h": 0,
@@ -760,8 +760,8 @@
    }
   },
   "working_now": 10,
-  "done_1h": 1123,
-  "done_24h": 11814,
+  "done_1h": 1129,
+  "done_24h": 11825,
   "hours_24h": 114.9
  },
  "people": [
@@ -806,7 +806,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 1,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1026,7 +1026,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 80,
+    "issues_complete": 85,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1132,18 +1132,18 @@
    },
    "checked": "2026-12-08T06:15:36.450098+00:00",
    "calib": [],
-   "done": 113,
-   "items": 1251,
-   "last": "2026-12-08T07:10:10.260459+00:00",
-   "open": 35,
+   "done": 114,
+   "items": 1257,
+   "last": "2026-12-08T07:11:05.365004+00:00",
+   "open": 34,
    "by_type": {
     "market_local": {
-     "tasks": 113,
-     "items": 1251
+     "tasks": 114,
+     "items": 1257
     }
    },
-   "done_24h": 113,
-   "done_7d": 113,
+   "done_24h": 114,
+   "done_7d": 114,
    "first": "2026-12-08T06:16:22.194787+00:00",
    "limits": null
   },
@@ -1276,7 +1276,7 @@
      "items": 3656
     }
    },
-   "done_24h": 312,
+   "done_24h": 311,
    "done_7d": 413,
    "first": "2026-12-07T00:56:03.689405+00:00",
    "limits": {
@@ -1430,25 +1430,25 @@
    },
    "checked": "2026-12-07T03:49:30.701540+00:00",
    "calib": [],
-   "done": 6856,
-   "items": 87140,
-   "last": "2026-12-08T07:11:09.800407+00:00",
-   "open": 51,
+   "done": 6857,
+   "items": 87147,
+   "last": "2026-12-08T07:11:27.521537+00:00",
+   "open": 50,
    "by_type": {
     "market_local": {
-     "tasks": 6856,
-     "items": 87140
+     "tasks": 6857,
+     "items": 87147
     }
    },
    "done_24h": 6795,
-   "done_7d": 6856,
+   "done_7d": 6857,
    "first": "2026-12-07T03:12:21.694599+00:00",
    "limits": {
-    "at": "2026-12-08T07:11:09.830372+00:00",
+    "at": "2026-12-08T07:11:27.532138+00:00",
     "source": "codex",
-    "tokens_total": 3663978,
+    "tokens_total": 479034,
     "seven_day": {
-     "used_pct": 36.0,
+     "used_pct": 37.0,
      "resets_at": "2026-12-14T02:01:41+00:00"
     }
    }
@@ -1463,7 +1463,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 37,
+    "issues_complete": 35,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1529,7 +1529,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1581,7 +1581,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 4,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1692,7 +1692,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 4,
+    "issues_complete": 5,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1781,17 +1781,17 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 154,
+   "done": 165,
    "items": 13574,
-   "last": "2026-12-08T07:10:03.933936+00:00",
-   "open": 82,
+   "last": "2026-12-08T07:11:08.812792+00:00",
+   "open": 71,
    "by_type": {
     "map_edges": {
      "tasks": 25,
      "items": 615
     },
     "market_local": {
-     "tasks": 124,
+     "tasks": 135,
      "items": 1030
     },
     "dun_refbook_pages": {
@@ -1799,11 +1799,11 @@
      "items": 11929
     }
    },
-   "done_24h": 123,
-   "done_7d": 154,
+   "done_24h": 134,
+   "done_7d": 165,
    "first": "2026-12-06T19:21:53.046870+00:00",
    "limits": {
-    "at": "2026-12-08T07:10:03.906902+00:00",
+    "at": "2026-12-08T07:11:08.789744+00:00",
     "five_hour": {
      "used_pct": 7.0,
      "resets_at": "2026-12-08T11:30:00+00:00"
@@ -2293,13 +2293,6 @@
    "type": "market_local",
    "who": "Ame",
    "claimed_at": "2026-12-08T04:52:42.686422+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84038095_19050719e1",
-   "type": "market_local",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-08T07:00:17.927094+00:00",
    "stale": false
   },
   {
@@ -3171,13 +3164,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn85032585_19060120e1",
-   "type": "market_local",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-08T07:00:17.946136+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn95073194_18860721e1",
    "type": "market_local",
    "who": "muduri",
@@ -3322,13 +3308,6 @@
    "type": "market_local",
    "who": "Nicholas Decker",
    "claimed_at": "2026-12-08T07:08:45.174057+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn82016014_19060416e1",
-   "type": "market_local",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-08T07:00:17.947674+00:00",
    "stale": false
   },
   {
@@ -3815,13 +3794,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn94055463_19040728e1",
-   "type": "market_local",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-08T07:00:17.933729+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84038306_19061017e1",
    "type": "market_local",
    "who": "Nicholas Decker",
@@ -3833,13 +3805,6 @@
    "type": "market_local",
    "who": "Digger-Rockwell (Gemini 4 Neon, medium)",
    "claimed_at": "2026-12-07T18:31:01.007705+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn87057928_19060719e1",
-   "type": "market_local",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-08T07:00:17.966000+00:00",
    "stale": false
   },
   {
@@ -5334,13 +5299,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84028490_19060417e1",
-   "type": "market_local",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-08T07:00:17.949204+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn87057934_19021016e1",
    "type": "market_local",
    "who": "Nicholas Decker",
@@ -5590,13 +5548,6 @@
    "type": "market_local",
    "who": "muduri",
    "claimed_at": "2026-12-08T04:22:22.698239+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn84020107_19060716e1",
-   "type": "market_local",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-08T07:00:17.957400+00:00",
    "stale": false
   },
   {
@@ -5884,13 +5835,6 @@
    "type": "market_local",
    "who": "Codyz",
    "claimed_at": "2026-12-08T04:01:27.252778+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn83040592_19050720e1",
-   "type": "market_local",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-08T07:00:17.938530+00:00",
    "stale": false
   },
   {
@@ -6657,13 +6601,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn85030287_19060719e1",
-   "type": "market_local",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-08T07:00:17.964603+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84022835_19040415e1",
    "type": "market_local",
    "who": "Codyz",
@@ -6993,13 +6930,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn87057928_19070418e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
-   "claimed_at": "2026-12-08T07:07:23.833448+00:00",
-   "stale": false
-  },
-  {
    "task_id": "MT_sn84026822_18701124e1",
    "type": "market_tables",
    "who": "David Gringras",
@@ -7081,13 +7011,6 @@
    "type": "market_local",
    "who": "muduri",
    "claimed_at": "2026-12-08T06:34:36.307852+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85030287_19050112e1",
-   "type": "market_local",
-   "who": "@a_moral_animal",
-   "claimed_at": "2026-12-08T07:05:09.500744+00:00",
    "stale": false
   },
   {
@@ -8047,13 +7970,6 @@
    "type": "market_local",
    "who": "Santiago (GPT-6.1 sol medium)",
    "claimed_at": "2026-12-07T04:55:51.116056+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85032585_19060421e1",
-   "type": "market_local",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-08T07:00:17.955889+00:00",
    "stale": false
   },
   {
@@ -9177,13 +9093,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn83040592_19060719e1",
-   "type": "market_local",
-   "who": "Lorenzo Ruffino",
-   "claimed_at": "2026-12-08T07:00:17.963193+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn85029856_19171018e1",
    "type": "market_local",
    "who": "Nicholas Decker",
@@ -10194,6 +10103,17 @@
  ],
  "recent_done": [
   {
+   "task_id": "ML_sn87057928_19070418e1",
+   "type": "market_local",
+   "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
+   "claimed_at": "2026-12-08T07:07:23.833448+00:00",
+   "done_at": "2026-12-08T07:11:27.521537+00:00",
+   "items": 7,
+   "tokens": 0,
+   "usage": "",
+   "notes": "2 regions; reader 0 min; width 25; feeder; lanes.py codex x25"
+  },
+  {
    "task_id": "ML_sn87076843_19070118e1",
    "type": "market_local",
    "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
@@ -10203,6 +10123,138 @@
    "tokens": 0,
    "usage": "",
    "notes": "1 regions; reader 0 min; width 25; feeder; lanes.py codex x25"
+  },
+  {
+   "task_id": "ML_sn87057928_19060719e1",
+   "type": "market_local",
+   "who": "Lorenzo Ruffino",
+   "claimed_at": "2026-12-08T07:00:17.966000+00:00",
+   "done_at": "2026-12-08T07:11:08.812792+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (3 pages screened, $0.00503): nothing to read (feeder)"
+  },
+  {
+   "task_id": "ML_sn85030287_19060719e1",
+   "type": "market_local",
+   "who": "Lorenzo Ruffino",
+   "claimed_at": "2026-12-08T07:00:17.964603+00:00",
+   "done_at": "2026-12-08T07:11:08.811240+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (1 pages screened, $0.00164): nothing to read (feeder)"
+  },
+  {
+   "task_id": "ML_sn94055463_19040728e1",
+   "type": "market_local",
+   "who": "Lorenzo Ruffino",
+   "claimed_at": "2026-12-08T07:00:17.933729+00:00",
+   "done_at": "2026-12-08T07:11:08.808097+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (8 pages screened, $0.01366): nothing to read (feeder)"
+  },
+  {
+   "task_id": "ML_sn83040592_19060719e1",
+   "type": "market_local",
+   "who": "Lorenzo Ruffino",
+   "claimed_at": "2026-12-08T07:00:17.963193+00:00",
+   "done_at": "2026-12-08T07:11:08.806507+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (2 pages screened, $0.00364): nothing to read (feeder)"
+  },
+  {
+   "task_id": "ML_sn85032585_19060421e1",
+   "type": "market_local",
+   "who": "Lorenzo Ruffino",
+   "claimed_at": "2026-12-08T07:00:17.955889+00:00",
+   "done_at": "2026-12-08T07:11:08.804898+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (2 pages screened, $0.00356): nothing to read (feeder)"
+  },
+  {
+   "task_id": "ML_sn84020107_19060716e1",
+   "type": "market_local",
+   "who": "Lorenzo Ruffino",
+   "claimed_at": "2026-12-08T07:00:17.957400+00:00",
+   "done_at": "2026-12-08T07:11:08.803200+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (4 pages screened, $0.0068): nothing to read (feeder)"
+  },
+  {
+   "task_id": "ML_sn84028490_19060417e1",
+   "type": "market_local",
+   "who": "Lorenzo Ruffino",
+   "claimed_at": "2026-12-08T07:00:17.949204+00:00",
+   "done_at": "2026-12-08T07:11:08.799716+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (6 pages screened, $0.01017): nothing to read (feeder)"
+  },
+  {
+   "task_id": "ML_sn84038095_19050719e1",
+   "type": "market_local",
+   "who": "Lorenzo Ruffino",
+   "claimed_at": "2026-12-08T07:00:17.927094+00:00",
+   "done_at": "2026-12-08T07:11:08.798026+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (5 pages screened, $0.00849): nothing to read (feeder)"
+  },
+  {
+   "task_id": "ML_sn85032585_19060120e1",
+   "type": "market_local",
+   "who": "Lorenzo Ruffino",
+   "claimed_at": "2026-12-08T07:00:17.946136+00:00",
+   "done_at": "2026-12-08T07:11:08.796332+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (2 pages screened, $0.00361): nothing to read (feeder)"
+  },
+  {
+   "task_id": "ML_sn82016014_19060416e1",
+   "type": "market_local",
+   "who": "Lorenzo Ruffino",
+   "claimed_at": "2026-12-08T07:00:17.947674+00:00",
+   "done_at": "2026-12-08T07:11:08.792559+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (5 pages screened, $0.00803): nothing to read (feeder)"
+  },
+  {
+   "task_id": "ML_sn83040592_19050720e1",
+   "type": "market_local",
+   "who": "Lorenzo Ruffino",
+   "claimed_at": "2026-12-08T07:00:17.938530+00:00",
+   "done_at": "2026-12-08T07:11:08.790247+00:00",
+   "items": 0,
+   "tokens": 0,
+   "usage": "",
+   "notes": "0 regions after the Haiku screen (3 pages screened, $0.00583): nothing to read (feeder)"
+  },
+  {
+   "task_id": "ML_sn85030287_19050112e1",
+   "type": "market_local",
+   "who": "@a_moral_animal",
+   "claimed_at": "2026-12-08T07:05:09.500744+00:00",
+   "done_at": "2026-12-08T07:11:05.365004+00:00",
+   "items": 6,
+   "tokens": 0,
+   "usage": "",
+   "notes": "1 regions; reader 0 min; width 16; feeder; lanes.py claude x16"
   },
   {
    "task_id": "ML_sn85038120_19060719e1",
@@ -10599,149 +10651,6 @@
    "tokens": 0,
    "usage": "",
    "notes": "1 regions; reader 0 min; width 25; feeder; lanes.py codex x25"
-  },
-  {
-   "task_id": "ML_sn96076641_19050427e1",
-   "type": "market_local",
-   "who": "muduri",
-   "claimed_at": "2026-12-08T07:04:33.302153+00:00",
-   "done_at": "2026-12-08T07:08:40.519210+00:00",
-   "items": 15,
-   "tokens": 0,
-   "usage": "",
-   "notes": "1 regions; reader 0 min; width 16; feeder; lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn85032585_19060721e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
-   "claimed_at": "2026-12-08T07:07:23.805553+00:00",
-   "done_at": "2026-12-08T07:08:40.303881+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "1 regions; reader 0 min; width 25; feeder; lanes.py codex x25"
-  },
-  {
-   "task_id": "ML_sn88059319_19060417e1",
-   "type": "market_local",
-   "who": "@a_moral_animal",
-   "claimed_at": "2026-12-08T06:57:43.726811+00:00",
-   "done_at": "2026-12-08T07:08:36.409684+00:00",
-   "items": 14,
-   "tokens": 0,
-   "usage": "",
-   "notes": "1 regions; reader 0 min; width 16; feeder; lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn85030287_19070117e1",
-   "type": "market_local",
-   "who": "muduri",
-   "claimed_at": "2026-12-08T07:01:44.952484+00:00",
-   "done_at": "2026-12-08T07:08:30.925889+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (1 pages screened, $0.00164): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn84038095_19070117e1",
-   "type": "market_local",
-   "who": "muduri",
-   "claimed_at": "2026-12-08T07:01:44.950005+00:00",
-   "done_at": "2026-12-08T07:08:30.923625+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (6 pages screened, $0.01048): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn87058308_19070117e1",
-   "type": "market_local",
-   "who": "muduri",
-   "claimed_at": "2026-12-08T07:01:44.964826+00:00",
-   "done_at": "2026-12-08T07:08:30.921171+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (7 pages screened, $0.01191): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn87057934_19070117e1",
-   "type": "market_local",
-   "who": "muduri",
-   "claimed_at": "2026-12-08T07:01:44.962216+00:00",
-   "done_at": "2026-12-08T07:08:30.918713+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (7 pages screened, $0.01205): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn95070058_19070118e1",
-   "type": "market_local",
-   "who": "muduri",
-   "claimed_at": "2026-12-08T07:01:44.974152+00:00",
-   "done_at": "2026-12-08T07:08:30.916546+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (3 pages screened, $0.00507): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn94055463_19070117e1",
-   "type": "market_local",
-   "who": "muduri",
-   "claimed_at": "2026-12-08T07:01:44.966801+00:00",
-   "done_at": "2026-12-08T07:08:30.914128+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (2 pages screened, $0.00345): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn84029696_19070119e1",
-   "type": "market_local",
-   "who": "muduri",
-   "claimed_at": "2026-12-08T07:01:44.976658+00:00",
-   "done_at": "2026-12-08T07:08:30.911883+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (2 pages screened, $0.00325): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn85033781_19070118e1",
-   "type": "market_local",
-   "who": "muduri",
-   "claimed_at": "2026-12-08T07:01:44.971788+00:00",
-   "done_at": "2026-12-08T07:08:30.909476+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (4 pages screened, $0.00688): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_sn85038120_19070117e1",
-   "type": "market_local",
-   "who": "muduri",
-   "claimed_at": "2026-12-08T07:01:44.955026+00:00",
-   "done_at": "2026-12-08T07:08:30.907157+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (3 pages screened, $0.00488): nothing to read (feeder); lanes.py claude x16"
-  },
-  {
-   "task_id": "ML_ca06001655_19070118e1",
-   "type": "market_local",
-   "who": "muduri",
-   "claimed_at": "2026-12-08T07:01:44.969235+00:00",
-   "done_at": "2026-12-08T07:08:30.904770+00:00",
-   "items": 0,
-   "tokens": 0,
-   "usage": "",
-   "notes": "0 regions after the Haiku screen (4 pages screened, $0.00656): nothing to read (feeder); lanes.py claude x16"
   }
  ],
  "released": [
