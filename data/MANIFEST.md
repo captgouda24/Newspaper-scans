@@ -97,3 +97,11 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
   - Page-level scores: `data/markets/screen_test_scores.csv`. Write-up: `notes/screen_test.md`. Scorer: `scripts/markets/screen_test/score.py`.
 - **Size:** 1.2 MB, our own outputs (public-domain newspapers).
 - **Location:** this repository, branch `claude/commodity-lookup`.
+
+## market_local sampling check: full re-read of 100 empty issues (2026-12-08)
+- **What:** 100 market_local issues the pipeline left with no local report, stratified (40 from never-papers, 30 open-decade issues with no screen regions, 20 open-decade issues that were read, 10 from closed decades of papers that report elsewhere). Every page was re-read by Sonnet (overview plus four quarters, 2300 px, no screen).
+  - `data/markets/sampling_check/fullread_pages.json`: verdicts per page (local report, heading, quote, distant places, ad prices, legibility).
+  - `data/markets/sampling_check/fullread_100.csv`: one row per issue, with the hand-checked verdict and the cause of the miss.
+- **Built by:** `scripts/markets/sampling_fullread.py` (about $22 at API prices, 602 pages). Write-up: `notes/sampling_check.md`.
+- **Size:** 224 KB (sha256 prefixes 5e5cae51a2f05349 and c3141b66eebe6dda). Our own outputs.
+- **Location:** this repository, branch `claude/sampling-check`.
