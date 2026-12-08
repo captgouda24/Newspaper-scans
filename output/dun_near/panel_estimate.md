@@ -16,3 +16,17 @@ Source: `output/dun_near/edition_costs.csv`. Page counts come from the LoC runni
   - One process reads a side in about 1.3 minutes.
   - With 6–8 volumes running at once, that is **about 1–2 days** of running time.
   - Then about a day for linking firms across years and for the hand checks.
+
+## Correction and the national panel (added later the same day)
+
+- **More years on LoC.** The LoC item list does have July 1890 and January 1920, 1921 and 1922. They were missed
+  because the locator failed on them: the 1920–22 volumes come in several parts, some with merged titles. Only 1867 and
+  1891–98 are truly missing from LoC.
+  - That makes 52 years for KS/NE/IA, about 6,100 sides.
+  - The reader cost becomes about $3,100 at list prices, or about $3.5–4k with the fixes.
+- **Whole United States, one edition a year (LoC volumes only).**
+  - About 41,000 single-page images before 1900 and about 40,000 two-page images from 1900, so about 120,000 sides.
+  - About $60k at list prices.
+  - That is about 50 million firm-year lines, as a rough guess.
+- **What "cost" means.** The reader calls `claude -p` on the account the session is logged in to. The dollar figures
+  are list-price equivalents from the logs, not a bill: on a subscription they use up that account's usage allowance.
