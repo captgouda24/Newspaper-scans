@@ -1,5 +1,8 @@
 """Is a paper's market report a reprint of its previous issue's? A cheap pairwise check (no transcription).
 
+WARNING (2026-12-08): NOT safe for skipping reads. On a synthetic test (two prices swapped between lines) Qwen4 called
+29% of the changed reports identical; Opus 10%. See notes/repeat_check.md, "Synthetic test".
+
 A third of local market reports are reprinted unchanged from the week before (output/cost_tests/repeat_reports.json),
 so reading every issue mostly re-reads the same prices. This tool shows a vision model the two printings side by
 side and asks only whether every price is identical, and if not, which changed. Tested 2026-12-08 on 11 report
