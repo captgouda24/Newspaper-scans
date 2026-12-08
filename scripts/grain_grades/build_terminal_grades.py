@@ -24,6 +24,7 @@ SPECIAL_RANK = {'white': 1, 'yellow': 1, 'high mixed': 2, 'new high mixed': 3, '
 
 def parse_label(label):
     l = label.lower().strip().rstrip('.').strip()
+    l = re.sub(r'\bs\.\s*g\b\.?', 'no grade', l)      # 'S. G.' = sample grade (1910s)
     for a, b in ABBR:
         l = re.sub(a, b, l)
     l = re.sub(r'\s+', ' ', l).strip()
