@@ -1,0 +1,72 @@
+{
+ "issue": "ML_sn84020107_18980316e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0652"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0653"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0654"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0655"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18980316_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.318,
+    0.55,
+    0.466,
+    0.784
+   ],
+   "ocr_hint": "Wheat\u2014May. $1.04: July. 8j>sc. m\nCorn\u2014May, July, U^^ar^c.\nOats\u2014May, 2GV6 ; July, 24V6 9'<U%o.\nPork\u2014May, *9.8): July, $9.8.3.\nLard\u2014May, $5.1*5\u00aea. *7*s; July. $5.",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_18980316_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.537,
+    0.856,
+    0.679,
+    0.974
+   ],
+   "ocr_hint": "May.... archMay.... 9.75 9.82-85 9.75 9.77\nJuly..., 9.82 9.90 9.80 9.82\nCall money closed. 2 per cent.\nOars received at Chicago\u2014Today\u2014Wheat,\nlift corn, 214; oat",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
