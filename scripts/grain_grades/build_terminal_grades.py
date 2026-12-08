@@ -19,7 +19,7 @@ ABBR = [(r"\bw\.\s*", 'white '), (r"\bh'?d\b", 'hard'), (r"\bnor\.?\b", 'norther
 SPECIAL = {'white': ('white', 'white'), 'yellow': ('yellow', 'yellow'),
            'high mixed': ('high mixed', 'high mixed'), 'new high mixed': ('new high mixed', 'new high mixed'),
            'new mixed': ('new mixed', 'new mixed'), 'mixed': ('mixed', 'mixed')}
-CLASS_NORM = {'northern': 'northern spring', 'long red': 'long red winter', 'mixed spring': 'mixed'}
+CLASS_NORM = {'northern': 'northern spring', 'long red': 'long red winter'}
 SPECIAL_RANK = {'white': 1, 'yellow': 1, 'high mixed': 2, 'new high mixed': 3, 'new mixed': 3, 'mixed': 3}
 
 def parse_label(label):
@@ -113,8 +113,11 @@ def main():
             for grain, lab, val, ov in t['rows']:
                 cls, grade = parse_label(lab)
                 cls = re.sub(r'\s+', ' ', re.sub(rf'\b{grain}\b', ' ', cls).replace('.', ' ')).strip()
+                cls = re.sub(r'^(.+?),? mixed$', r'mixed \1', cls)   # 'red winter mixed' -> 'mixed red winter'
                 cls = CLASS_NORM.get(cls, cls)
-                cls = ov.get('class', cls); grade = ov.get('grade', grade)
+                if 'class' in ov:
+                    cls = re.sub(r'^(.+?),? mixed$', r'mixed \1', ov['class'])
+                grade = ov.get('grade', grade)
                 rank = int(ov['rank']) if 'rank' in ov else grade_rank(grade)
                 out.append(dict(market=hdr['market'], year=hdr['year'], year_type=t.get('year_type', hdr.get('year_type')),
                                 table=t['table'], period=t.get('period', 'year'), unit=t['unit'], grain=grain, wheat_class=cls if grain == 'wheat' else '',
