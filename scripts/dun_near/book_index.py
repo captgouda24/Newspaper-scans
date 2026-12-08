@@ -13,11 +13,10 @@ Writes OUT_DIR/<vol>_headings.csv.gz and OUT_DIR/<vol>_pages.csv (one row per pr
 
 1900-24 volumes follow each state's towns with a list of its banks ("IOWA BANKS AND BANKERS.", its own A-Z of town
 headings); those headings get section=banks and are checked for order apart from the town list (section=towns).
-A state changes only where the town headings start again near A (`restarts`), where several running heads in a row
-name the new state, or at a city heading naming it ("CHICAGO, COOK CO., ILL."); pages.csv state_src says when a
-running head was overruled (no_restart:, restart:, city:).
+Page states come from the running heads, smoothed by a cheapest path that lets the state change freely only where the
+town headings start again near A (see main); pages.csv state_src says "path:<old>>..." where a head was overruled.
 """
-import argparse, csv, difflib, gzip, json, os, re, sys
+import argparse, collections, csv, difflib, gzip, json, os, re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "dun_geo"))
 import town_index as T  # noqa: E402
@@ -167,6 +166,7 @@ def main():
                     parts_all.append((img, side, l["band"], l["col"], l["y"]))
             n_l = sum(1 for l in lines if l["side"] == side)
             pages.append(dict(image=img, side=side, state=st.get(side, ""), state_src="head" if side in st else "",
+                              head_state=st.get(side, ""),
                               banks=("all" if bk.get(side, 1e9) < 0.12 * H else "part" if side in bk else ""),
                               n_headings=sum(1 for h in hs if h["side"] == side and h["kind"] in ("town", "wide")),
                               n_lines=n_l, ncol=len(geo[side]) - 1))
@@ -198,58 +198,70 @@ def main():
     for h in heads:
         if (h["image"], h["side"]) in bank_side:
             h["section"] = "banks"
-    # a state changes only where the town headings start again near A, or where several running heads in a row
-    # name the new state (a state may open with its big city, as Illinois opens with Chicago, before its A towns).
-    # A change with neither (a lone misread head: "GEORGIA" inside Alabama, "KANSAS" for ARKANSAS) is undone; a
-    # change a few pages after an unused restart is moved back to the restart (the pages between were filled).
+    # States by a cheapest path over the page sides (Viterbi): each running head (and each city heading naming a
+    # state, "CHICAGO, COOK CO., ILL.", worth two) votes for its state, a side costs 1 per vote it overrules, and a
+    # change of state costs CHANGE except where the town headings start again near A (`restarts`), where it is free.
+    # So a lone misread head ("GEORGIA" inside Alabama, "KANSAS" for ARKANSAS) is overruled, while a state that
+    # opens with its big city's pages (Illinois with Chicago) before its A towns still changes on its running heads.
     names = {}
     for h in heads:
         if h["kind"] == "town" and h["section"] == "towns" and h["town"] != "?":
             names.setdefault((h["image"], h["side"]), []).append(T.norm(h["town"]))
     cuts = restarts(seq, names)
-    # a city heading naming another state ("CHICAGO, COOK CO., ILL.") just before that state's pages opens it
-    city_st = {}
+    # the last page of a bank list often has no bank title: up to two sides after two bank-list sides stay in the
+    # bank list when their headings carry on its alphabet (first heading not before the previous side's last)
+    side_names = {}
     for h in heads:
-        if h["kind"] == "wide" and h["section"] == "towns":
+        if h["kind"] == "town" and h["town"] != "?":
+            side_names.setdefault((h["image"], h["side"]), []).append(T.okey(h["town"]))
+    for i in range(2, len(seq)):
+        p, q = seq[i], seq[i - 1]
+        mine, prev_n = side_names.get((p["image"], p["side"]), []), side_names.get((q["image"], q["side"]), [])
+        run = sum(1 for r in seq[max(0, i - 4):i] if r["banks"] == "all")
+        if (p["banks"] != "all" and q["banks"] == "all" and seq[i - 2]["banks"] == "all" and mine and prev_n
+                and sorted(mine)[len(mine) // 4] >= sorted(prev_n)[-max(1, len(prev_n) // 4)] and run < 4 + 2
+                and (not p["head_state"] or p["head_state"] == q["head_state"] or not q["head_state"])):
+            p["banks"] = "all"; bank_side.add((p["image"], p["side"]))
+    for h in heads:
+        if (h["image"], h["side"]) in bank_side:
+            h["section"] = "banks"
+    votes = [collections.Counter() for _ in seq]
+    for i, p in enumerate(seq):
+        if p.get("head_state"):
+            votes[i][p["head_state"]] += 1
+    pos = {(p["image"], p["side"]): i for i, p in enumerate(seq)}
+    for h in heads:
+        if h["kind"] == "wide" and h["section"] == "towns" and (h["image"], h["side"]) in pos:
             st2 = head_state(h["ocr"])
             if st2:
-                city_st.setdefault((h["image"], h["side"]), st2)
-    def run_end(i):
-        j = i
-        while j < len(seq) and seq[j]["state"] == seq[i]["state"]:
-            j += 1
-        return j
-    used, last_c = set(), 0
-    i = 1
-    while i < len(seq):
-        if seq[i]["state"] == seq[i - 1]["state"] or not seq[i]["state"]:
-            i += 1; continue
-        prev, new = seq[i - 1]["state"], seq[i]["state"]
-        j = run_end(i)
-        nxt = seq[j]["state"] if j < len(seq) else ""
-        # a restart at the change, or inside the new run (after its big city's pages)
-        near = sorted((r for r in cuts if r not in used and i - 1 <= r < j), key=lambda r: abs(r - i))
-        early = [r for r in cuts if r not in used and last_c < r < i and i - r <= 6]
-        city = [r for r in range(max(last_c + 1, i - 6), i + 1) if city_st.get((seq[r]["image"], seq[r]["side"])) == new]
-        n_head = sum(1 for p in seq[i:j] if p["state_src"] == "head")
-        n_names = sum(len(names.get((p["image"], p["side"]), [])) for p in seq[i:j])
-        def move_back(r, why):
-            for p in seq[r:i]:
-                p["state_src"] = why + ":" + p["state"] + ">" + p["state_src"]; p["state"] = new
-        if not prev:
-            last_c = i   # the first state of the volume (or of the indexed range)
-        elif near:
-            used.add(near[0]); last_c = i
-        elif early:
-            r = early[-1]; used.add(r); move_back(r, "restart"); last_c = r
-        elif city:
-            move_back(city[0], "city"); last_c = city[0]
-        elif n_head >= 1 and n_names < 8 and not (nxt == prev and j - i <= 6):
-            last_c = i   # too few headings to test (a one-page state, a city list); trust the heads
-        else:
-            for p in seq[i:j]:
-                p["state_src"] = "no_restart:" + p["state"] + ">" + p["state_src"]; p["state"] = prev
-        i = j
+                votes[pos[(h["image"], h["side"])]][st2] += 2
+    cand = sorted({s_ for v in votes for s_ in v})
+    if cand and seq:
+        CHANGE, cutset = 2.5, set(cuts)
+        INF = float("inf")
+        cost = [[sum(v.values()) - v.get(s_, 0) for s_ in cand] for v in votes]
+        best, back = [cost[0][:]], []
+        for i in range(1, len(seq)):
+            pen = 0.0 if i in cutset else CHANGE
+            prev = best[-1]
+            m = min(range(len(cand)), key=lambda k: prev[k])
+            row, bk = [], []
+            for k in range(len(cand)):
+                stay, move = prev[k], prev[m] + pen
+                if stay <= move:
+                    row.append(stay + cost[i][k]); bk.append(k)
+                else:
+                    row.append(move + cost[i][k]); bk.append(m)
+            best.append(row); back.append(bk)
+        k = min(range(len(cand)), key=lambda k: best[-1][k])
+        path = [k]
+        for bk in reversed(back):
+            k = bk[k]; path.append(k)
+        path.reverse()
+        for p, k in zip(seq, path):
+            if p["state"] != cand[k]:
+                p["state_src"] = "path:" + (p["state"] or "-") + ">" + p["state_src"]
+                p["state"] = cand[k]
     for r in cuts:
         seq[r]["restart"] = 1
     pst = {(p["image"], p["side"]): p["state"] for p in seq}
