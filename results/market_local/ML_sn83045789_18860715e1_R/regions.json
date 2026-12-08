@@ -1,0 +1,87 @@
+{
+ "issue": "ML_sn83045789_18860715e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9315,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.794,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3760,
+   "ocr_real_words": 0.848,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.827,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6710,
+   "ocr_real_words": 0.764,
+   "ocr_clean": 0.906,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.707,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7176,
+   "ocr_real_words": 0.867,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.658,
+     0.401,
+     0.777,
+     0.548
+    ],
+    "ocr_hint": "Markets by tklimrai-ii.\nChicago urain and Produce.\n'1 be feeling was easier In wheat toUy, and\nprices ruled an. elo'nl lower The eallra w ere\neatler and iaoteit",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
