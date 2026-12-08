@@ -1,0 +1,143 @@
+{
+ "issue": "ML_sn83045789_18851215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 4170,
+   "ocr_real_words": 0.628,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.1,
+   "ocr_q": 0.613,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1885121501:0539"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7172,
+   "ocr_real_words": 0.744,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.052,
+   "ocr_q": 0.718,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1885121501:0540"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3275,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1885121501:0541"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1885121501:0542"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045789_18851215_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.558,
+    0.099,
+    0.852,
+    0.353
+   ],
+   "ocr_hint": "grain in sight in the United States and Can\nada, on Saturday December IS, and the\namount of increase or decrease over the\npreceeding week:\nj Wheat, 67.981,405, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83045789_18851215_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.558,
+    0.774,
+    0.676,
+    0.94
+   ],
+   "ocr_hint": "MARKETS BY TELEGRAPH.\nTh reeling- la wheat n -ak tbrosfhoat\nsearlr th entire tea .ion, aceorofat.fi bj a it it-Clint -\nClint it-Clint la prices. The market opta",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83045789_18851215_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.557,
+    0.126,
+    0.774,
+    0.223
+   ],
+   "ocr_hint": "Newmarkets, etc.: and are now",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.661,
+     0.353,
+     0.779,
+     0.582
+    ],
+    "ocr_hint": "Kansas City Live Stock.\nCattle Itecelpts. fll; shipments. -7;\nmarket actite, ateadv; exporters 3 l'iJ 23\njrood to choice aMppln tlto-tli W; comnin to\nmedium 81 ",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
