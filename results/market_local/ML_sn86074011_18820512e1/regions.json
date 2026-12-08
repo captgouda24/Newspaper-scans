@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn86074011_18820512e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8043,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_junebug_ver01:data:sn86074011:00415661897:1882051201:0129"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5716,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_junebug_ver01:data:sn86074011:00415661897:1882051201:0130"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5737,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.781,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_junebug_ver01:data:sn86074011:00415661897:1882051201:0131"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7466,
+   "ocr_real_words": 0.83,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.812,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_junebug_ver01:data:sn86074011:00415661897:1882051201:0132"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86074011_18820512_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.725,
+    0.154,
+    0.953,
+    0.243
+   ],
+   "ocr_hint": "Country Produce Nought aiiloIl.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86074011_18820512_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.456,
+    0.686,
+    0.591,
+    0.976
+   ],
+   "ocr_hint": "Native Cows 4 11 BAD\nTexas Steers 4 00 v 8 on\nHOGS Conimoii to Select.. .. 6 00 7 7S\nSMKK1' Fair to Choice 4 40 e (I Ih\nKI,OUIt-XXX to Choice alio 48 a HO\nWHEAT",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
