@@ -1,0 +1,163 @@
+{
+ "issue": "ML_sn85050913_19200329e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3271,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1920032901:0254"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5701,
+   "ocr_real_words": 0.953,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.96,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1920032901:0255"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4864,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1920032901:0256"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3720,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1920032901:0257"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2690,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1920032901:0258"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2625,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_imogene_ver01:data:sn85050913:00295875653:1920032901:0259"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85050913_19200329_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.433,
+    0.344,
+    0.676,
+    0.512
+   ],
+   "ocr_hint": "Produce Company lias recovered from\nhis recent illness and is back at his old\nplace in his office on the. east side.\nMr. Spooner has sold liis bakery\nto Fort Do",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85050913_19200329_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.053,
+    0.758,
+    0.198,
+    0.978
+   ],
+   "ocr_hint": "LIVESTOCK RECEIPTS.\nHogs 20,000. Top 910.00.\nCattle 1.300.\nSheep 800\n,' Open High Low Close\nMIIC 1.C1 l.tKii 1.61 1.02S\nMay 1.56i-Gi 1.5t!$ l..\"ii 1.5.\"$B-!\nJul",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85050913_19200329_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.057,
+    0.451,
+    0.199,
+    0.638
+   ],
+   "ocr_hint": "DAILY MARKETS\nFurnished by The Trans-Mississippi\nGrain Company, H. II. Audley,\nManager. Phone 340.\nChicago, March 29.\u2014Corn: Owing to\nyesterday's storm, the wire",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4,
+   5,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}
