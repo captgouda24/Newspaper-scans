@@ -1,0 +1,63 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn83016925_18850701e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.54,
+    0.5,
+    0.64,
+    0.57
+   ],
+   "distant": true,
+   "heading": "Cincinnati.",
+   "market_place": "Cincinnati",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.54,
+    0.57,
+    0.64,
+    0.615
+   ],
+   "distant": true,
+   "heading": "New York.",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.54,
+    0.615,
+    0.64,
+    0.645
+   ],
+   "distant": true,
+   "heading": "New Orleans.",
+   "market_place": "New Orleans",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only distant reports (Cincinnati, New York, New Orleans) plus a stock quotation list; New Orleans report runs past the bottom of the image, not fetched since distant."
+}
