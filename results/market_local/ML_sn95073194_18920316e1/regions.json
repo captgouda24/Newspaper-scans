@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn95073194_18920316e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5707,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.826,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19020412-19050216:ocr:1186"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2448,
+   "ocr_real_words": 0.806,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.779,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19020412-19050216:ocr:1191"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6630,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_magellan:FUL_19210106-19220413:ocr:0375"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18920316_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.498,
+    0.073,
+    0.627,
+    0.244
+   ],
+   "ocr_hint": "EaOurquotationsof the markets areobtained\nTuesday afternoon, and arc correct and reliable\nat the time.\nWheat 62\nShelled Corn. 25\nEar Corn 2t\nOats\nK, $2 5063 00 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18920316_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.357,
+    0.747,
+    0.483,
+    0.909
+   ],
+   "ocr_hint": "Quotations from Whittier.\n\"Initial Studies in American Letters,\"\nchap. rV Dr. Nanman.\nCharacter Sketch Nathaniel Haw HawthorneJennie -\n\"Story of the Constitutio",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
