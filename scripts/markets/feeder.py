@@ -40,8 +40,12 @@ READER_MIN = 5.0        # typical minutes a reader takes (updated from measureme
 PACE_EVERY = 240        # seconds between usage-meter readings
 STOP_AT_PCT = 95.0      # never push the 5-hour meter past this
 WEEK_STOP_PCT = 97.0
-CLAIM_CHUNK = 10
-PRE_PARALLEL = 4        # issues pre-located at once (the shared loc.gov limiter sets the real pace)
+CLAIM_CHUNK = int(os.environ.get("MARKET_CLAIM_CHUNK", "24"))     # issues per claim: one push however many
+PRE_PARALLEL = int(os.environ.get("MARKET_PRE_PARALLEL", "12"))  # issues pre-located at once (the shared loc.gov
+# limiter, scripts/loc_rate.py, sets the real pace: more threads only stop one slow issue from holding up the rest)
+FILLERS = int(os.environ.get("MARKET_FILLERS", "2"))   # claim+pre-locate rounds running at once: the next batch is
+# claimed and pre-located while the last one finishes, instead of readers waiting through every claim push
+# (2026-12-08: one round at a time fed 24 Claude lanes about 1 issue a minute on a busy queue)
 SOLO_CHUNK = 6          # issues claimed at a time in solo mode (keeps each `solo` call to a minute or two)
 
 
@@ -319,6 +323,8 @@ def cmd_run(a):
     last_pace = time.time()
     pre_times = []
     no_work_since = None
+    fills, pause_until = [], 0.0
+    fill_ex = concurrent.futures.ThreadPoolExecutor(max(1, FILLERS))
     while True:
         s = load(d)
         if (d / "STOP").exists():
@@ -331,6 +337,9 @@ def cmd_run(a):
                 save(d, s)
             last_pace = time.time()
             log(d, s["pace_note"])
+        if s["stopping"] and any(not f.done() for f in fills):
+            time.sleep(5)       # a round still pre-locating adds its issues to `ready`: release them with the rest
+            continue
         if s["stopping"]:
             # take the unread issues out of `ready` under the lock first, so `next` cannot hand one of them to a reader
             # while it is being released (that released issues readers were working on, which were then read twice)
@@ -361,27 +370,34 @@ def cmd_run(a):
                     s = load(d); s["idle_stop"] = True; save(d, s)
             time.sleep(20)
             continue
+        for f in [f for f in fills if f.done()]:
+            fills.remove(f)
+            try:
+                got = f.result()
+            except Exception as e:
+                log(d, f"fill round failed: {e!r}"); got = -1
+            if got < 0:
+                pause_until = time.time() + 30
+            elif not got:
+                no_work_since = no_work_since or time.time()
+                if time.time() - no_work_since < NO_WORK_GRACE:
+                    log(d, "no market_local work open right now: waiting (readers keep going)")
+                    pause_until = time.time() + 60
+                else:
+                    log(d, f"no market_local work open for {NO_WORK_GRACE // 60} minutes: stopping")
+                    with locked(d):
+                        s = load(d); s["stopping"] = True; save(d, s)
+            else:
+                no_work_since = None
         lookahead = max(4, 2 * s["width"])
         if len(s["ready"]) >= lookahead:
-            if s.get("empties_pending"):
+            if s.get("empties_pending") and not fills:
                 submit_empties(a.who, d)
             time.sleep(10)
             continue
-        got = fill(a.who, a.notes, d, pre_times)
-        if got < 0:
-            time.sleep(30)
-            continue
-        if not got:
-            no_work_since = no_work_since or time.time()
-            if time.time() - no_work_since < NO_WORK_GRACE:
-                log(d, "no market_local work open right now: waiting (readers keep going)")
-                time.sleep(60)
-                continue
-            log(d, f"no market_local work open for {NO_WORK_GRACE // 60} minutes: stopping")
-            with locked(d):
-                s = load(d); s["stopping"] = True; save(d, s)
-            continue
-        no_work_since = None
+        if len(fills) < FILLERS and time.time() >= pause_until:
+            fills.append(fill_ex.submit(fill, a.who, a.notes, d, pre_times))
+        time.sleep(2)
 
 
 

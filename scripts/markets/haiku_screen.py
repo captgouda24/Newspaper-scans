@@ -23,7 +23,7 @@ OVERLAP = 0.06          # quarter overlap, as tested
 OVERVIEW_PX = 1600
 MODEL = os.environ.get("MARKET_SCREEN_MODEL", "haiku")
 CLAUDE = os.environ.get("MARKET_SCREEN_CLAUDE", "claude")
-CALLS = threading.Semaphore(int(os.environ.get("MARKET_SCREEN_CALLS", "6")))   # Haiku processes at once, machine-wide per feeder
+CALLS = threading.Semaphore(int(os.environ.get("MARKET_SCREEN_CALLS", "12")))   # Haiku processes at once, machine-wide per feeder
 QUARTERS = {"r1c1": (0, 0), "r1c2": (0, 1), "r2c1": (1, 0), "r2c2": (1, 1)}
 
 SYSTEM = "You screen scanned historical newspaper pages for market reports. Answer with one JSON line only."
