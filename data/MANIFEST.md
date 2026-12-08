@@ -181,3 +181,14 @@ Hand-coded from session laws, official compilations, U.S. Reports scans (tile.lo
 |---|---|---|---|---|
 | `data/grain_grades/terminal_grade_sources.csv` | 76K | `461126363eccb23e` | Located volumes (archive.org ids, URLs, table names, printed pages) of the Chicago Board of Trade *Annual Report of the Trade and Commerce of Chicago* ("Number of cars inspected in, by months", by grade) and Illinois Railroad and Warehouse Commission reports; Minnesota RWC not found on archive.org. Public-domain scans; built by hand/one-off query of archive.org advancedsearch 2026-12-08. No grade counts extracted (OCR is column-scrambled) | claude/caps-downgrading |
 | `output/caps_downgrading/*` (results.csv, grade_counts_*.csv, grade_multi_issue.csv, wheat_yearly_by_state.csv, town_month_grades.csv.gz, figures, README.md) | 732K | `4a7c6f6ef5666365` (results.csv) | Grade counts in local grain quotes and event studies around NE 1891 / KS 1897 / KS 1905 laws: queue-state market_local results (flattened 2026-12-08 22:15 UTC by `scripts/markets/commodities.py flatten`), paper towns from claude/dun-near-papers, DH freight from output/market_access, NBER Chicago prices, data/rail_laws; `scripts/caps_downgrading/town_grades.py` | claude/caps-downgrading |
+
+## Terminal-market grain inspection by grade (branch `claude/terminal-grades`, 2026-12-08)
+Hand-transcribed from page images of the CBOT *Annual Report of the Trade and Commerce of Chicago* (archive.org microform ids 5222970_21 ... 5222970_65 and 5222970-39 ... -48; public domain), tables furnished by the Illinois State Grain Inspection Department. Rebuild: `python3 scripts/grain_grades/build_terminal_grades.py` then `scripts/grain_grades/plot_terminal_grade_shares.py`. Codebook, grade-definition breaks and totals checks: `data/grain_grades/README.md`.
+
+| File | Size | SHA-256 (prefix) | Source / how produced | Branch |
+|---|---|---|---|---|
+| `data/grain_grades/terminal_raw/chicago_*.txt` | 220K | n/a (45 files) | Per-year transcriptions, Chicago 1878-1922: cars inspected on arrival by grain/class/grade (+ lake/canal bushels), with printed totals, report, page, leaf | claude/terminal-grades |
+| `data/grain_grades/terminal_grades.csv` | 1.4M | `0c2c5e5851ab016c` | Long format, 3,802 rows (market, year, table, grain, class, grade, grade_rank, value, source URL) | claude/terminal-grades |
+| `data/grain_grades/terminal_grades_checks.csv` | 12K | `dd6a61fafff41c58` | Rows vs printed grand/monthly/grain totals, 98 tables (87 exact) | claude/terminal-grades |
+| `data/grain_grades/terminal_grade_shares.csv` | 12K | `a5b51087c6dc132f` | Share of rail cars graded No. 2 or better by grain and year | claude/terminal-grades |
+| `output/caps_downgrading/fig_terminal_grade_shares.png` | 288K | `7960e96a0c86f5f4` | Figure of the shares with law dates | claude/terminal-grades |
