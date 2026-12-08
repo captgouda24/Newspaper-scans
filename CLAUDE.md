@@ -18,6 +18,12 @@ background subagents) and do independent things at the same time: start the slow
 docs while it runs, and launch independent tool calls and agents together in one turn. Don't sit waiting on a job
 when there is other useful work; don't poll with sleeps (you are notified when a background job ends).
 
+**This is a hard rule, not a style preference, and it survives compaction.** The owner has had to repeat it many
+times. In the conversation with the owner, anything that takes more than about 30 seconds (tests, browser checks,
+builds, downloads, regressions, analyses, multi-step coding) goes to a background subagent or a background shell
+job, so the conversation stays free and the owner never waits on you. Only quick lookups (a grep, one file) run
+inline. When a summary or compaction carries the conversation on, keep doing this.
+
 ## Disk and CPU: clean up after yourself
 
 A cloud session has a fixed disk allowance (about 30 GB; `df` overstates it), shared by the reading run and every
