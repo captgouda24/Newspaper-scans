@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn86069529_18910130e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   5,
+   6
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "No flagged regions on pages 1-4 (haiku screen found no local market pages). Pages 5 and 6 (pages_without_ocr) could not be checked: fetch_page_tiles reports the issue has only 4 pages on loc.gov, so pages 5 and 6 do not exist. Possible page-mapping oddity: page 3 iiif ends 0097 and page 4 ends 0098 while pages 1-2 end 0093-0094 (0095/0096 skipped); not investigated."
+}
