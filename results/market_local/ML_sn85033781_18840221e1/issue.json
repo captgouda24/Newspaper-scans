@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85033781_18840221e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 6 regions [0.499,0.654,0.656,0.809] and [0.499,0.856,0.651,0.989] NOT READ: zoom fetch got HTTP 404 because the page's iiif_base in regions.json points to another paper (sn86061215, 1914). Same mapping bug in ML_sn85033781_18830525e1. The OCR hint (Beeves, Hogs, Flour Superfine, 'Wheat No. 2, Chicago', No. 2 Red, Wheat No 1 White, Corn, Oats, Pork Mess, repeated in several blocks) looks like a list of city markets (Chicago/Detroit/Toledo type), so probably distant, but unverified; re-check with a correct image."
+}
