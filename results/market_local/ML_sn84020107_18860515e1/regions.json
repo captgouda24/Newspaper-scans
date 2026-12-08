@@ -1,0 +1,96 @@
+{
+ "issue": "ML_sn84020107_18860515e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0260"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0261"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0262"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0263"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18860515_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.427,
+    0.271,
+    0.572,
+    0.501
+   ],
+   "ocr_hint": "cash and May 30c; June 37c.\nOats\u2014 Steadv; good cash demand,\ncash lilk*; May 2Hic; June 283c.\nRye\u201400c. ooc\nBaulky\u2014Dull: hOc.\nCattle \u2014 Receipts 8,400. Lower.\nShip",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_18860515_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.309,
+    0.263,
+    0.437,
+    0.463
+   ],
+   "ocr_hint": "LarIj\u201410c; bucket. 121c.\nDried Beef\u20142Uc.\nHIDES, WOOL AND TALLOW.\nHides\u2014Green. 4c.\nTallow\u20144c.\nFat IIoos\u20143 15fa3 40.\nFat Cows\u20143 i$v<i375.\nSheep\u20142 5U1s3 00.\nBctche",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18860515_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.337,
+    0.078,
+    0.41,
+    0.169
+   ],
+   "ocr_hint": "CITY MARKETS\nGROCERIES.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}
