@@ -1,0 +1,91 @@
+{
+ "issue": "ML_sn84028271_18820118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8313,
+   "ocr_real_words": 0.816,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7542,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.886,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10443,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7196,
+   "ocr_real_words": 0.881,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028271_18820118_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.714,
+    0.677,
+    0.837,
+    0.897
+   ],
+   "ocr_hint": "Grain. Flour aud Feed. .\nCOBBBCTSD WBSELT BT H. B. HiMLIH.\nFlour, per sack (49 B.s)..$l. 63 2.50\nBuckwh't flour, per cwt. 5.50 .... '\nGraham flour, per cwt. . 3",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00362,
+  "audit": false
+ }
+}
