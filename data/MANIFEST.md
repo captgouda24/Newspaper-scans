@@ -108,3 +108,14 @@ All under `data/dun_near/`, made with `scripts/dun_near/` (no paid service). Inp
 | `data/dun_near/paper_titles.csv` | 364K | `b54595fa33896467` | 2,872 market_local papers: town, decades, issues read, local reports found; `paper_towns.py` |
 | `data/dun_near/paper_towns.csv` | 172K | `3095e1c4a2e519aa` | 1,308 paper towns with GNIS point (152 in the five focus states, 113 with a local report found) |
 | `data/dun_near/near_towns.csv.gz` | 3.1M | `ad0881a3b72ec898` | every GNIS populated place within 30 miles of a paper town (band 0/15/30, nearest paper town, miles) |
+
+### Added 2026-12-08 (second session): page mapping, pilot, estimate
+| File | Size | SHA-256 (prefix) | Contents |
+|---|---|---|---|
+| `data/dun_near/book_index/<vol>_headings.csv.gz`, `_pages.csv` | 7 volumes, 6.2M | – | town headings (image, side, column, state, alphabetical check, n_lines) and printed pages of Jan 1870, Jan 1880, Jul 1890, Mar 1900 p1-2, Jan 1910 p1-2; `book_index.py` |
+| `data/dun_near/town_pages.csv.gz` | 4.9M | `6a2191029b18e053` | every heading matched to GNIS, with band (0/15/30 mi), nearest paper town; `map_towns.py` |
+| `data/dun_near/town_pages_interpolated.csv.gz` | 13.2M | `a72fe2ea5be243ef` | target GNIS places with no matching heading: alphabetical search range |
+| `output/dun_near/estimate.csv` | 14K | `2a73bf3789532e07` | page sides and cost by year, state, group; `estimate.py` |
+| `output/dun_near/pilot/` | 2.8M | – | pilot transcriptions (1910 Iowa, Kansas; 1890 Iowa, Kansas): rows.csv, crop .txt, reader.json |
+| `work/gold/dun_near_1890_ia/`, `work/gold/dun_near_1890_ks/` | small | – | hand-checked answer keys (Jul 1890 Iowa image 410 cols 1-2, 242 rows; Kansas image 497 cols 3-4, 260 rows) |
+| HF `captgouda24/newspaper-ads-data`: `dun_near/loc_ocr_compact/<vol>.tar` | 7 tars, 384 MB | SHA256SUMS there | compact LoC OCR of the 7 volumes (public domain); https://huggingface.co/datasets/captgouda24/newspaper-ads-data/tree/main/dun_near/loc_ocr_compact |
