@@ -1,0 +1,172 @@
+{
+ "issue": "ML_sn85032585_19070622e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2903,
+   "ocr_real_words": 0.965,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85032585:00211664101:1907062201:0311"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2957,
+   "ocr_real_words": 0.957,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85032585:00211664101:1907062201:0314"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2543,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85032585:00211664101:1907062201:0315"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4487,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85032585:00211664101:1907062201:0318"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4183,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85032585:00211664101:1907062201:0312"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3834,
+   "ocr_real_words": 0.935,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85032585:00211664101:1907062201:0313"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3506,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.957,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85032585:00211664101:1907062201:0316"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3927,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_bouie_ver01:data:sn85032585:00211664101:1907062201:0317"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   4,
+   6
+  ],
+  "dropped": 4
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 6,
+    "box": [
+     0.139,
+     0.345,
+     0.308,
+     0.753
+    ],
+    "ocr_hint": "Kansas City Live Stock.\nKansas City. June 19, \u2014Cattle\u2014Receipts\n5.000, including IJ$9 southerns; inarkex\nst uiy to strong; native steers, $5.00\u00ae\n7.50; so at he r",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4,
+   6
+  ],
+  "failed": [],
+  "local_pages": [],
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00361,
+  "audit": false
+ }
+}
