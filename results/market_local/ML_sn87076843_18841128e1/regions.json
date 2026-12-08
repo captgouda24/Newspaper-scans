@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn87076843_18841128e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1884112801:0874"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1884112801:0875"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1884112801:0876"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1884112801:0877"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18841128_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.022,
+    0.85,
+    0.215,
+    0.988
+   ],
+   "ocr_hint": "PERRYSBURG MARKET.\nOOBRIOTIDSYI.L, XIHOBDURT\nPxBBYBnunu, O,, Nov. 28, 1884,\nWhttt 66(S80o,Iggs 20\nCorn 51100 lbs.. 40c Flour V bblt400 6i\nj V.-11..I ..it rs laJ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18841128_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.13,
+    0.356,
+    0.257,
+    0.549
+   ],
+   "ocr_hint": "Newmarkets Cloaks\nKunin -Cloaks.\nl'jlletnl Cloaks.\nDolmans Clunks.\nNkuiiausei, B1103., Toledo, O.\nTbe management of the Way Library\nmostly mt'cellniicous, which",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.531,
+     0.534,
+     0.634,
+     0.634
+    ],
+    "ocr_hint": "THE MARKETS.\nNew York, November 24.\nNo. 1 Whlto '.M",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
