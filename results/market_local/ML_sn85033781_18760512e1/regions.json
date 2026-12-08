@@ -1,0 +1,144 @@
+{
+ "issue": "ML_sn85033781_18760512e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3413,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_gaylord_ver02:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_chelsea:CMU-0011:ocr:00747"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 1786,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_gaylord_ver02:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:UNL:NDNP2:CusterCo_Republican:071_B78r-0005:ocr:0559a"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4541,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_gaylord_ver02:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_chelsea:CMU-0011:ocr:00751"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5582,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.847,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_gaylord_ver02:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:UNL:NDNP2:CusterCo_Republican:071_B78r-0005:ocr:0561b"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4430,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_gaylord_ver02:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_chelsea:CMU-0011:ocr:00754"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5386,
+   "ocr_real_words": 0.82,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.799,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_gaylord_ver02:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:UNL:NDNP2:CusterCo_Republican:071_B78r-0005:ocr:0563b"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4860,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_gaylord_ver02:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:UNL:NDNP2:CusterCo_Republican:071_B78r-0005:ocr:0564a"
+  },
+  {
+   "page_seq": 8,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [
+  8
+ ],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   5,
+   7,
+   8
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   5,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
