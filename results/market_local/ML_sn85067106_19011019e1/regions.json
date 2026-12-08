@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn85067106_19011019e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2881,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4652,
+   "ocr_real_words": 0.962,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4008,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.95,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2192,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85067106_19011019_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.375,
+    0.02,
+    0.539,
+    0.226
+   ],
+   "ocr_hint": "COMPLETE MARKET REPORTS\nCATTLE\u2014Heavy $ 4 80 4 90\nHOGS\u2014Choice to heavy 5 80 s J 5\nWHEAT\u2014No. 2 hard 65 \u00ae Wk\nCORN\u2014No. 2 Mixed 58\u2018s A 58!4\nHAY\u2014Choice timothy 13 51 ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00769,
+  "audit": true
+ }
+}
