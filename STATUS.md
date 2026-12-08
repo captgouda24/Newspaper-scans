@@ -10,7 +10,7 @@ Generated 2026-12-08 00:29 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16472 | 0 | 0 | 4 | 0 | 27 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 281978 | 0 | 0 | 164 | 0 | 7298 |
+| market_local | 281978 | 0 | 0 | 163 | 0 | 7299 |
 | market_tables | 10 | 2642177 | 0 | 6 | 0 | 109 |
 
 ## People
@@ -19,7 +19,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 31 | 4630 | 64621 | 0 min ago |  | 24% | 2026-12-14 02:01 | 0 min ago |
+| Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 30 | 4631 | 64641 | 0 min ago |  | 24% | 2026-12-14 02:01 | 0 min ago |
 | Krutarth | 2026-12-07 22:31 |  | 43 | 451 | 9708 | 2 min ago |  |  |  |  |
 | davidgringras | 2026-12-08 00:19 | dun_refbook_pages: pass | 4 | 9 | 9561 | 9 min ago |  | 99% | 2026-12-09 20:00 | 40.0 h ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 21 | 661 | 11086 | 13 min ago | 81% | 56% | 2026-12-09 17:00 | 13 min ago |
@@ -27,7 +27,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 21:49 |  | 0 | 44 | 922 | 95 min ago |  |  |  |  |
 | Lea | 2026-12-07 21:41 |  | 0 | 391 | 3453 | 97 min ago | 75% | 27% | 2026-12-12 05:00 | 97 min ago |
 | Nathan Nguyen | 2026-12-07 21:34 |  | 0 | 300 | 5662 | 3.7 h ago | 4% | 31% | 2026-12-09 18:00 | 3.7 h ago |
-| Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 7 | 29 | 819 | 3.8 h ago |  |  |  | 3.8 h ago |
+| Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 7 | 29 | 819 | 3.9 h ago |  |  |  | 3.9 h ago |
 | term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 5.8 h ago |  |  |  |  |
 | Digger-Rockwell (Claude Opus 5.5, Antigravity) | 2026-12-07 17:11 |  | 0 | 0 | 0 | 7.3 h ago |  |  |  |  |
 | Santiago (GPT-6.1 sol medium) | 2026-12-07 00:55 |  | 17 | 413 | 3656 | 9.7 h ago |  | 20% | 2026-12-12 09:58 | 9.7 h ago |
@@ -75,7 +75,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84022835_18781017e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 00:27 | 2 min |
 | ML_sn95073194_18781016e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 00:27 | 2 min |
 | ML_sn85038115_18781015e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 00:27 | 2 min |
-| ML_sn85026034_18771019e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 00:27 | 2 min |
 | ML_sn88077272_18771025e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 00:27 | 2 min |
 | ML_sn87076794_18771018e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 00:27 | 2 min |
 | ML_sn85038088_18771025e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 00:27 | 2 min |
@@ -108,10 +107,10 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn83040340_18770421e1_R | market_local | Krutarth | 2026-12-08 00:20 | 9 min |
 | ML_sn82016419_18770817e1_R | market_local | Krutarth | 2026-12-08 00:20 | 9 min |
 | ML_sn82016419_18770720e1_R | market_local | Krutarth | 2026-12-08 00:20 | 9 min |
-| ML_sn87076843_18770420e1_R | market_local | Krutarth | 2026-12-07 23:59 | 30 min |
-| ML_sn84038485_18770222e1_R | market_local | Krutarth | 2026-12-07 23:59 | 30 min |
-| ML_sn84027398_18770419e1_R | market_local | Krutarth | 2026-12-07 23:59 | 30 min |
-| ML_sn83040340_18770324e1_R | market_local | Krutarth | 2026-12-07 23:59 | 30 min |
+| ML_sn87076843_18770420e1_R | market_local | Krutarth | 2026-12-07 23:59 | 31 min |
+| ML_sn84038485_18770222e1_R | market_local | Krutarth | 2026-12-07 23:59 | 31 min |
+| ML_sn84027398_18770419e1_R | market_local | Krutarth | 2026-12-07 23:59 | 31 min |
+| ML_sn83040340_18770324e1_R | market_local | Krutarth | 2026-12-07 23:59 | 31 min |
 | ML_sn88078580_18751119e1_R | market_local | Krutarth | 2026-12-07 23:54 | 35 min |
 | ML_sn88078580_18750625e1_R | market_local | Krutarth | 2026-12-07 23:54 | 35 min |
 | ML_sn88078580_18750115e1_R | market_local | Krutarth | 2026-12-07 23:54 | 35 min |
@@ -246,6 +245,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn85026034_18771019e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 00:29 | 2 min |  | 2 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn85026421_18781017e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 00:29 | 2 min |  | 3 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn85032573_18781017e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 00:29 | 1 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn84038485_18780418e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 00:29 | 1 min |  | 2 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
@@ -270,7 +270,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn92056106_18770718e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 00:26 | 2 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn84038485_18770927e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 00:26 | 2 min |  | 2 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn84038485_18770830e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 00:26 | 1 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
-| ML_sn82016419_18770921e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 00:26 | 1 min |  | 3 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 
 ## Recently released (latest 10)
 
