@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn83040592_19001020e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4361,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_18970814-19020405:ocr:0675"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 1942,
+   "ocr_real_words": 0.955,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:UNL:NDNP_2009:Columbus_Journal:071_C72j-0005:ocr:0650"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1289,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_jones_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19190103-19231221:ocr:0418a"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040592_19001020_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.186,
+    0.327,
+    0.454,
+    0.448
+   ],
+   "ocr_hint": "tion, indigestion, chronic sick headache, sum summer - cattle, 17 hoga, farm implementa,\nmer summer complsint or sny other trou trou-hie - lot of good harness, ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040592_19001020_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.449,
+    0.705,
+    0.591,
+    0.999
+   ],
+   "ocr_hint": "CORN-No. 3 mixed S4 O\nOATB-No. 1 mixed O\nRYE No. 1 47\nFLOl'R Hard wh't patent. J 40 O I 50\nHAY TtmoUiy t 00 f10 W\nRRAN-Sarked 4\nBUTTER Extra to fancy 17 0\nniRKS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   8
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00728,
+  "audit": true
+ }
+}
