@@ -1,0 +1,92 @@
+{
+ "reader": "sonnet-5.5 single-shot + opus fix",
+ "model": "sonnet",
+ "fix_model": "opus",
+ "effort": "low",
+ "served_read": [
+  "claude-sonnet-5-5"
+ ],
+ "served_fix": [
+  "claude-opus-5-5"
+ ],
+ "key_id": "k1905",
+ "edition": "1905-01",
+ "loc_id": "jan1905v147p1",
+ "images": [
+  195,
+  196
+ ],
+ "crops_written": 60,
+ "lines": 3354,
+ "flagged": 47,
+ "fixed": 46,
+ "format_repaired": 0,
+ "kept_with_note": 1,
+ "cost_read_usd": 1.9033,
+ "cost_fix_usd": 0.6243,
+ "cost_usd": 2.5276,
+ "per_side": {
+  "0195_L": {
+   "lines": 860,
+   "flagged": 6,
+   "fixed": 6,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "capital code not in the allowed list": 2,
+    "7 fields instead of 6": 1,
+    "5 fields instead of 6": 1,
+    "credit code not in the allowed list": 2
+   }
+  },
+  "0196_L": {
+   "lines": 854,
+   "flagged": 3,
+   "fixed": 3,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "5 fields instead of 6": 3
+   }
+  },
+  "0195_R": {
+   "lines": 838,
+   "flagged": 3,
+   "fixed": 3,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "7 fields instead of 6": 1,
+    "capital code not in the allowed list": 1,
+    "capital/credit pair not allowed by this edition's key": 1
+   }
+  },
+  "0196_R": {
+   "lines": 802,
+   "flagged": 35,
+   "fixed": 34,
+   "format_repaired": 0,
+   "kept_with_note": 1,
+   "reasons": {
+    "capital/credit pair not allowed by this edition's key": 1,
+    "field shift: a rating code in the notes field": 19,
+    "5 fields instead of 6": 15
+   }
+  }
+ },
+ "confidence": {
+  "0195_L": "C|unsure|Margin symbols for cigars (/), coal/ice (I), crockery (*), and a few others only approximate the allowed list; some blurry names (e.g. Colvoll, Safford, Sanderholm) and faint credit digits could be misread.",
+  "0196_L": "C|unsure|Several margin marks not in the allowed list (cigar slash mapped to ✓, ice/coal bar mapped to ‖, queensware mark mapped to X, ▲ for the China Bazaar mark); a blotted name at Mount Olive (?ohs Wm); the Mount Olive crop start town and the first crop's starting town are inferred or unknown.",
+  "0195_R": "C|unsure|Several margin symbols are ambiguous guesses (pottery/cigar marks mapped to * and ✓). Gray J. W. Morrisonville credit read as 1 but may be 4. c1_s1 town header assumed unknown (T|?). Some tiny credit fractions were hard to read.",
+  "0196_R": "C|unsure|Schenck & Koch credit printed as 5; coal/ice symbol mapped to ‖; a few smudged codes (Stecher 1) and some symbol choices uncertain; first-crop town assumed unknown (Murphysboro likely)"
+ },
+ "missing_first_pass": {},
+ "meter": [
+  {
+   "rateLimitType": "seven_day",
+   "utilization": 0.86,
+   "status": "allowed_warning"
+  }
+ ],
+ "errors": []
+}
