@@ -1,0 +1,92 @@
+{
+ "issue": "ML_sn84027329_18820420e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11394,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9700,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12073,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8268,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18820420_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.682,
+    0.596,
+    0.791,
+    0.956
+   ],
+   "ocr_hint": "No. 1 Timothy per ton 10 50@12 00\nNo. 2 Timothy, and mixed 10-00\nNo. 1 Prairie, bright 7 00@ 8.60\nClean, well-colored clover 9 50@10 50\nFEED\u2014The supply is limit",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00494,
+  "audit": false
+ }
+}
