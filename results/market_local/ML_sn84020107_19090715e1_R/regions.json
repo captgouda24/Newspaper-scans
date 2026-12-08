@@ -1,0 +1,84 @@
+{
+ "issue": "ML_sn84020107_19090715e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:0110"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:0111"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:0112"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 4,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_finch_ver01:data:0113"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19090715_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.694,
+    0.252,
+    0.839,
+    0.432
+   ],
+   "ocr_hint": "Wheat 4; corn 218; oats 97.\nEstimate \u2014 Wheat 6; corn 211;\noats 95.\nLive Stock Receipts.\nHogs \u2014 Chicago 12,000; Kansas\nCity 5,000; Omaha 3;500.\nMarket 5c to 10c ",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.694,
+     0.313,
+     0.839,
+     0.603
+    ],
+    "ocr_hint": "Today\u2019s Kansas City Markets. -\nNo. 2 hard wheat ... ..1.20 to 1.23\nNo. 3 hard wheat.1.20 to 1.21\nNo. 4 hard wheat . . . 1.19% to 1.20\nNo. 2 white corn.71 %c\nNo.",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
