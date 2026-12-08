@@ -98,3 +98,13 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
   - Page-level scores: `data/markets/screen_test_scores.csv`. Write-up: `notes/screen_test.md`. Scorer: `scripts/markets/screen_test/score.py`.
 - **Size:** 1.2 MB, our own outputs (public-domain newspapers).
 - **Location:** this repository, branch `claude/commodity-lookup`.
+
+## Dun Reference Books near the newspaper towns (branch claude/dun-near-papers, 2026-12-08)
+All under `data/dun_near/`, made with `scripts/dun_near/` (no paid service). Inputs: queue-state `tasks/sources/index_markets_local.tsv.gz` (blob 48761b33) and `results/market_local/*/issue.json` as of 2026-12-08 08:25 UTC; `data/raw/ca_titles.csv`; `claude/maps:data/national/gazetteer_gnis_us.csv.gz` (USGS GNIS, public domain).
+
+| File | Size | SHA-256 (prefix) | Contents |
+|---|---|---|---|
+| `data/dun_near/market_found_issues.csv` | 732K | `171c58e53abbd0c5` | 13,713 read market_local issues: local report found (5,174) or distant only; `market_found.py` |
+| `data/dun_near/paper_titles.csv` | 364K | `b54595fa33896467` | 2,872 market_local papers: town, decades, issues read, local reports found; `paper_towns.py` |
+| `data/dun_near/paper_towns.csv` | 172K | `3095e1c4a2e519aa` | 1,308 paper towns with GNIS point (152 in the five focus states, 113 with a local report found) |
+| `data/dun_near/near_towns.csv.gz` | 3.1M | `ad0881a3b72ec898` | every GNIS populated place within 30 miles of a paper town (band 0/15/30, nearest paper town, miles) |
