@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn83045789_18851216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5415,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1885121601:0543"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3052,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1885121601:0544"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1653,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1885121601:0545"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3798,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.736,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn83045789:00237281937:1885121601:0546"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045789_18851216_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.531,
+    0.826,
+    0.763,
+    0.973
+   ],
+   "ocr_hint": "MARKETS BY TELEGRAPH.\nChlaaf unos ai ST.\nThere as stilts trad la wheat today, ' atf tVnfta ATtsm Wichita. K .\nwith a aerroca asd aacsrrtata feeUsfprevallltf ',\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83045789_18851216_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.556,
+    0.128,
+    0.773,
+    0.225
+   ],
+   "ocr_hint": "Newmarkets, etc.: and are now",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.655,
+     0.211,
+     0.878,
+     0.441
+    ],
+    "ocr_hint": "New Tork OrsvtB and Produce). l-5th\nWheat epot lewer. opltoas weak, lower;\nXo. 3 Chicago. fOAMS': aos-raded red. 7)9z:\nXo. 3 red. 9MX; Xo. s red. 90\"! eleva ele",
+    "distant_cities": [
+     "chicago",
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
