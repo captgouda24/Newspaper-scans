@@ -1,0 +1,147 @@
+{
+ "issue": "ML_sn83040340_18780511e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4702,
+   "ocr_real_words": 0.776,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.733,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:KHS:NDNP_2009:batch_earhart:WKW_18910502-18921231:ocr:0110"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4644,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:University_of_North_Carolina:UNC_NDNP_2012:batch_haw:ClCAU_18980106-18991221:ocr:0264"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1164,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:KHS:NDNP_2009:batch_dole:TIR_18760401-18790314:ocr:0462"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5106,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:University_of_North_Carolina:UNC_NDNP_2012:batch_haw:ClCAU_18980106-18991221:ocr:0265"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7590,
+   "ocr_real_words": 0.73,
+   "ocr_clean": 0.905,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.675,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:KHS:NDNP_2009:batch_earhart:WKW_18910502-18921231:ocr:0115"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040340_18780511_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.555,
+    0.482,
+    0.701,
+    0.773
+   ],
+   "ocr_hint": "BEEVES Native Steers.... J873 a $10.75\nSHEEP Unshorn 5 00 7.00\nHOGS Livo .... 9 ....\nCOTTON Middling... a 10.V\nKLOUIt Good to Choice.... 5.05 3 G.73\nWHEAT No. 2",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   12
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.812,
+     0.841,
+     0.955,
+     0.983
+    ],
+    "ocr_hint": "Kansas .City Market.\nWneat Xo. 3 red winter, JL06X 1-06; Xo.\n4,95X1 Sfic.\nCorn-No. S mixed, SMSOXc ; rejected. 2Cia\n27e. i\nButter Choice, 12X813c; medium, 8il0c",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

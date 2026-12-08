@@ -1,0 +1,92 @@
+{
+ "issue": "ML_sn87076843_18811118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1881111801:0221"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1881111801:0222"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1881111801:0223"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data:sn87076843:00237282747:1881111801:0224"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18811118_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.596,
+    0.409,
+    0.727,
+    0.545
+   ],
+   "ocr_hint": "PERSYSBURG MARKET.\nWheal- ..$l.tJ0$l.5O, Egg 20c\nCorny 100 lbs-.- 70c Flourt)bblJ7 75(38 00\ndo shelled. .35i(J43c Oats -f\"\nDressed Deaf O.fflfc.Ilie e\nPorkM bbl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4,
+   5,
+   7,
+   8
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.532,
+     0.716,
+     0.634,
+     0.817
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YOUK, November 15. 1831.\nNo. 1 Whlto...,,. 1 40 -4 140'",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

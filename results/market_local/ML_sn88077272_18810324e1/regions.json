@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn88077272_18810324e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11063,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881032401:0280"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7577,
+   "ocr_real_words": 0.752,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881032401:0281"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7291,
+   "ocr_real_words": 0.811,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.786,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881032401:0282"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 11334,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027248:1881032401:0283"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18810324_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.499,
+    0.896,
+    0.623,
+    1
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for Groceries Give\nme a call.\nEaton, Sept. 28, 1870.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18810324_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.597,
+    0.62,
+    0.726,
+    0.982
+   ],
+   "ocr_hint": "THE MARKETS.\nCINCnWATL FtoCB Family, S4 80(35 15;\nlancy, o zoa;o in; cooice mnnesou, to iu(go ou.\nBye flour scarce st f6 00. Buckwheat flour. S4 75(3\nS 00 per b",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}
