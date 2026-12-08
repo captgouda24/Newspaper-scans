@@ -62,6 +62,8 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 - **Source:** LoC bulk OCR archives `https://chroniclingamerica.loc.gov/data/ocr/<batch>.tar.bz2` (public domain), processed by `scripts/markets/bulk_prelocate.py` (states Kansas, Nebraska, Iowa, Ohio, Michigan first). The archives themselves are not kept.
 - **Size:** 4 batches, 0.9 MB on 2026-12-07 02:40 UTC (growing while the background run continues; `work/bulk/log.txt` lists each batch).
 - **Location:** HF dataset `captgouda24/newspaper-ads-data` (public), `market_local/bulk_regions/<batch>.jsonl.gz`. **Copy in this repository** (2026-12-08, 12 batches, 2.1 MB): `data/markets/bulk_regions/`, read first by `scripts/markets/feeder.py` so new machines need no Hugging Face CDN access; new batches: copy them there and commit.
+- **Continuous preparation (2026-12-08):** `scripts/markets/loc_prep.py`, kept running by `scripts/markets/loc_prep_start.sh` (idempotent; `--status`, `--stop`), pre-locates the remaining batches in queue claim order (batch ranked by its first open market_local task in the index: Kansas, Nebraska, Iowa, Ohio, Michigan first), uploads each to HF, commits it to `data/markets/bulk_regions/` on main and stages its rank-0 page images (market_local page images below). Progress: `work/loc_prep/steps.tsv`, `chain.log`, `heartbeat` on the machine running it; the per-batch commits on main.
+- **On GitHub Actions (2026-12-08, branch `claude/loc-prep-gha`; scheduled runs start once merged to main):** `.github/workflows/loc_prep.yml` runs the same `loc_prep.py` in one-shot mode on GitHub's runners every 2 hours (one run at a time, 300-minute budget), so the preparation no longer depends on a cloud session staying awake. Machines coordinate through claims on the branch `loc-prep-claims`. Needs the repo secret `HF_TOKEN`. How to run, watch and stop it: [`notes/loc_prep_actions.md`](../notes/loc_prep_actions.md).
 - **IIIF addresses repaired 2026-12-08:** files made before then took `iiif_base` from the ALTO `<fileName>` (usually a producer's internal path, so it 404'd). `scripts/markets/fix_bulk_iiif.py` rewrites them from the batch's bag manifest (checksum of each page's ocr.xml -> `data/<lccn>/<reel>/<dateed>/<NNNN>.xml`; issue METS for pages without OCR). It is idempotent: rerun it (with `--upload`) on any batch file that still has bad addresses.
 
 ## Monthly sample of market_local (added 2026-12-07)
@@ -161,3 +163,14 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 | `data/market_access/pair_cost_sample.csv.gz` | 383K | `5fb81b88d9a15137c1c0f46fa617d36bc55683bae101fa6f647c4537d5f766ec` | DH least-cost freight ($/ton) between every pair of the 107 price-town counties, by decade 1870–1920 (same source as above) | claude/rail-price-regs |
 | `data/market_access/town_county1890.csv` | 9K | `29d7e168878d9609d32ebb35c0a15fd620072e3651f628a0fe57c0c6027cb5af` | The 113 price towns (output/rail_price_regs/towns.csv, GNIS coordinates) placed in DH's 1890 county polygons (US_county_1890.shp, DH2015.rar) | claude/rail-price-regs |
 | `output/market_access/*` (results.csv, panel_ma.csv.gz, figures, README.md) | 1.2M | `71c67a56b74ba9c4` (results.csv) | Local prices on county market access (DH/HR): panel from output/rail_price_regs, MA from data/market_access; `scripts/market_access/ma_price_regs.py` | claude/rail-price-regs |
+
+## State railroad-rate and grain-elevator laws, 1865-1925 (branch `claude/rail-laws`, 2026-12-08)
+Hand-coded from session laws, official compilations, U.S. Reports scans (tile.loc.gov), the Cullom Committee report (1886) and Buck (1913); public-domain sources. Rebuild: `python3 scripts/rail_laws/build.py` from `scripts/rail_laws/rows/*.py`. Codebook and gaps: `data/rail_laws/README.md`.
+
+| File | Size | SHA-256 (prefix) | Source / how produced | Branch |
+|---|---|---|---|---|
+| `data/rail_laws/laws.csv` | 89K | `5f9ff7c198b41852` | 102 state acts/schedules/decisions (IA KS NE OH MI MN ND IL WI MO), with citation, quote, source URL, verification and confidence | claude/rail-laws |
+| `data/rail_laws/federal.csv` | 9K | `16e8392026647f7f` | 25 federal acts and Supreme Court decisions 1877-1922 | claude/rail-laws |
+| `data/rail_laws/panel.csv` | 62K | `97beda5eb6494f3a` | State x year 1865-1925 indicators as of July 1 | claude/rail-laws |
+| `data/rail_laws/panel_frac.csv` | 54K | `7c24aa3de8e36783` | Same indicators as share of year in force | claude/rail-laws |
+| `data/rail_laws/sources/*.txt` | 512K | n/a (80 files) | Source excerpts (OCR/text layer) with URL and citation headers, retrieved 2026-12-08 | claude/rail-laws |

@@ -1,0 +1,149 @@
+# LoC download-and-prepare for the market_local reading run, on GitHub's runners (free for public repos), so it does
+# not depend on a cloud session staying awake. Runs scripts/markets/loc_prep.py in one-shot mode. See
+# notes/loc_prep_actions.md.
+#
+#  - prelocate: a matrix of N parallel jobs (default 16; input `shards` or the repository variable LOC_PREP_SHARDS),
+#    each pre-locating batches (one bulk OCR download per batch, then CPU) until its time budget is used. The claims
+#    branch loc-prep-claims keeps them off each other's batches.
+#  - images: ONE job at a time stages market page images of already pre-located batches. LoC paces image requests per
+#    client; this job is deliberately not multiplied across runners.
+# Every hour; each shard and the images job has its own concurrency group, so a shard's next run waits for the running
+# one (runs follow each other back to back; a newer waiting run replaces an older waiting one, so nothing piles up).
+# If any job meets a LoC block it writes block.json on the claims branch and every job backs off until it expires.
+#
+# Run by hand: Actions tab -> loc_prep -> Run workflow. Stop: Actions tab -> loc_prep -> "..." -> Disable workflow.
+# Needs the repository secret HF_TOKEN (a Hugging Face token with write access to captgouda24/newspaper-ads-data).
+name: loc_prep
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      shards:
+        description: "Parallel pre-locate jobs, 1-19 (empty: repository variable LOC_PREP_SHARDS, else 16)"
+        default: ""
+      prelocate:
+        description: "Run the pre-locate matrix"
+        type: boolean
+        default: true
+      images:
+        description: "Run the (single) image-staging job"
+        type: boolean
+        default: true
+      max_minutes:
+        description: "Time budget per job in minutes (no batch is started with less than 45 left)"
+        default: "300"
+      max_batches:
+        description: "Stop each job after this many batches (0 = no limit)"
+        default: "0"
+      dry_run:
+        description: "Dry run: plan, skip and claim logic only; downloads nothing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+env:
+  HF_HUB_DISABLE_PROGRESS_BARS: "1"
+  LOC_PREP_GIT_DEPTH: "1"
+  LOC_PREP_TRAILER: "\n\nWorkflow run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+  MAX_MINUTES: ${{ inputs.max_minutes || '300' }}
+  MAX_BATCHES: ${{ inputs.max_batches || '0' }}
+  DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
+
+jobs:
+  shards:
+    name: matrix size
+    if: github.event_name != 'workflow_dispatch' || inputs.prelocate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      list: ${{ steps.m.outputs.list }}
+      n: ${{ steps.m.outputs.n }}
+    steps:
+      - id: m
+        env:
+          N: ${{ inputs.shards || vars.LOC_PREP_SHARDS || '16' }}
+        run: |
+          case "$N" in ''|*[!0-9]*) echo "::error::shards must be a number, got '$N'"; exit 1;; esac
+          # public repositories get about 20 concurrent standard runners; leave one for the images job
+          if [ "$N" -lt 1 ]; then N=1; fi
+          if [ "$N" -gt 19 ]; then echo "::warning::shards $N capped at 19"; N=19; fi
+          echo "n=$N" >> "$GITHUB_OUTPUT"
+          echo "list=[$(seq -s, 0 $((N - 1)))]" >> "$GITHUB_OUTPUT"
+          echo "pre-locate matrix: $N jobs"
+
+  prelocate:
+    name: prelocate ${{ matrix.shard }}/${{ needs.shards.outputs.n }}
+    needs: shards
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.shards.outputs.list) }}
+    concurrency:
+      group: loc-prep-prelocate-${{ matrix.shard }}
+      cancel-in-progress: false
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}             # read by huggingface_hub; never printed
+      LOC_PREP_OWNER: gha:${{ github.run_id }}:p${{ matrix.shard }}    # distinct per job: claims tell jobs apart by it
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: ./.github/actions/loc-prep-setup
+      - name: Pre-locate (one-shot, until the time budget)
+        env:
+          SHARD: ${{ matrix.shard }}/${{ needs.shards.outputs.n }}
+        run: |
+          python -I scripts/markets/loc_prep.py --one-shot --mode prelocate --shard "$SHARD" \
+            --max-minutes "$MAX_MINUTES" --max-batches "$MAX_BATCHES" --reserve-min 35 --min-free-gb 4 $DRY_RUN
+      - name: Keep the logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: loc_prep-logs-${{ github.run_id }}-p${{ matrix.shard }}
+          path: |
+            work/loc_prep/chain.log
+            work/loc_prep/steps.tsv
+            work/bulk/log.txt
+          if-no-files-found: ignore
+          retention-days: 14
+
+  images:
+    name: images (one at a time)
+    if: github.event_name != 'workflow_dispatch' || inputs.images
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    concurrency:
+      group: loc-prep-images
+      cancel-in-progress: false
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      LOC_PREP_OWNER: gha:${{ github.run_id }}:images
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: ./.github/actions/loc-prep-setup
+      - name: Stage page images (one-shot, until the time budget)
+        run: |
+          python -I scripts/markets/loc_prep.py --one-shot --mode images \
+            --max-minutes "$MAX_MINUTES" --max-batches "$MAX_BATCHES" --min-free-gb 4 $DRY_RUN
+      - name: Keep the logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: loc_prep-logs-${{ github.run_id }}-images
+          path: |
+            work/loc_prep/chain.log
+            work/loc_prep/steps.tsv
+            work/bulk/log.txt
+            work/bulk/images_log.txt
+          if-no-files-found: ignore
+          retention-days: 14

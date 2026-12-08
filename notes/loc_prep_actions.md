@@ -1,0 +1,92 @@
+# loc_prep on GitHub Actions
+
+Long jobs started in a cloud session die when the session idles and its machine is reclaimed (the LoC chain stopped
+after 2 batches that way on 2026-12-08). `.github/workflows/loc_prep.yml` runs the LoC download-and-prepare chain
+(`scripts/markets/loc_prep.py`) on GitHub's runners instead. Standard runners are free for public repositories; a
+public repository gets about 20 of them at once.
+
+## Two jobs, scaled differently
+
+- **prelocate: a matrix of parallel jobs (default 16).** Each runs `loc_prep.py --one-shot --mode prelocate --shard
+  I/N`: per batch one bulk OCR tarball download (LoC's designated bulk-download path; seconds) plus one bag manifest,
+  then 15-25 minutes of CPU parsing, upload of `market_local/bulk_regions/<batch>.jsonl.gz` to Hugging Face and a commit
+  to `data/markets/bulk_regions/` on main. Pre-locating is mostly CPU, so it scales with the number of runners.
+  `--shard I/N` makes job I start with every N-th batch of the plan from position I (then the rest), so jobs rarely
+  race for the same batch; the claims branch makes sure no batch is done twice.
+- **images: one job at a time.** `--mode images` stages the rank-0 market page images (`bulk_images.py`) of batches
+  already pre-located on HF whose `market_local/page_images/<batch>.tar` is missing, in the same open-issues order.
+  LoC paces image requests per client (the code keeps to 120 a minute); running this on several runners would
+  multiply that across addresses, which we do not do. Readers fetch any page that is not staged themselves, so images
+  lagging behind pre-locating costs little.
+
+Both start every hour (cron `17 * * * *`) and on demand. Every shard (`loc-prep-prelocate-<I>`) and the images job
+(`loc-prep-images`) has its own concurrency group with `cancel-in-progress: false`: a shard's next run waits until its
+running one ends (300-minute budget), so the runs follow each other back to back. GitHub keeps at most one waiting run
+per group and cancels the older waiting one when a newer one queues, so hourly runs never pile up; this is why most
+hourly runs show as "cancelled" in the Actions tab. That is expected.
+
+## Matrix size
+
+- Default 16. Change it permanently with the repository variable `LOC_PREP_SHARDS` (Settings -> Secrets and variables
+  -> Actions -> Variables -> New repository variable, e.g. `8`); for one manual run, the `shards` input of Run
+  workflow. Capped at 19 (one runner left for the images job). With fewer shards, the groups of the higher numbers
+  simply stop getting runs.
+- Expected rate: a shard does about 11-13 batches in a 300-minute run (no batch is started with under 35 minutes left)
+  and gets about 4.5 runs a day, so roughly 50-60 batches a shard a day, **about 800-950 batches a day with 16 shards**
+  while there is work (fewer if runner CPUs are slower than the 18-25 minutes a batch measured in cloud sessions).
+  On 2026-12-08 the plan held 1,607 batches with open market_local tasks (27,112 open tasks), none pre-located yet, so
+  a 16-wide matrix should finish them in about two days; after that the matrix jobs mostly find nothing to do and end
+  within a few minutes (new batches open up as screens finish). The
+  images job does a batch in about 3-10 minutes (rank-0 pages only), i.e. a few hundred batches a day at most; it keeps
+  working through the backlog after pre-locating is done.
+- Load on others: per batch, LoC sees one bulk tarball download, one bag manifest and 3 paced IIIF info.json checks; a
+  16-wide matrix makes about 50 such batches an hour. Hugging Face gets one commit per batch (~50 an hour), under its
+  commit rate limit for a repository; `bulk_prelocate`/`bulk_images` retry on errors. Main gets one commit per batch
+  from `github-actions[bot]` (with a `Workflow run:` link); pushes rebase onto a fresh main and retry with jitter.
+
+## Claims (no duplicate work)
+
+Before a step, a machine commits `claims/<kind>/<batch>.json` (kind `prelocate` or `images`) to the branch
+`loc-prep-claims` and pushes it. Git refuses a non-fast-forward push, so of machines claiming at once one wins; the
+others re-read the branch after a random, growing pause (up to 30 tries) and skip a step someone else holds. Tested
+with 16 concurrent pushers: exactly one won a contested batch, all won their own, the slowest needed 14 tries.
+A claim records batch, kind, owner (`gha:<run id>:p<shard>`, `gha:<run id>:images` or `host:<hostname>`), status
+(`working`, `done`, `failed`, `released`), time, fails and the run link. A `working` claim older than 6 hours
+(`LOC_PREP_CLAIM_TTL_H`) is stale; 3 fails on any machine give the step up. Claims from older code
+(`claims/<batch>.json`, the cloud chain before it reloads) still count for both kinds. After winning a claim the machine
+re-checks HF and main; right before uploading, `bulk_prelocate.py` and `bulk_images.py` check HF again and never
+overwrite an existing file.
+
+## LoC blocks
+
+If a job meets a block (403/429 on its start-up probe, twice on a bulk download, or a second 429/CAPTCHA within the
+hour in `bulk_images.py`), it writes `block.json` (`{"until", "until_utc", "by", "reason"}`) on the claims branch for 90
+minutes (`LOC_PREP_BLOCK_MIN`), releases its claim and exits 0 with `LOC BLOCKED` in the log. Every job reads
+`block.json` when it plans and before each step, and exits 0 (the cloud chain waits) until it has expired; the next
+hourly run after that tries again. If blocks keep recurring, lower the matrix size or disable the workflow and tell the
+owner. To lift a marker early, delete `block.json` from the claims branch.
+
+## Run, watch, stop
+
+- **Run now:** Actions tab -> `loc_prep` -> Run workflow (branch main). Inputs: shards, prelocate on/off, images on/off,
+  time budget, max batches per job, dry run (plan, skip and claim logic only; no downloads).
+- **Stop:** Actions tab -> `loc_prep` -> `...` -> Disable workflow, then cancel running runs from their pages (a job
+  that is cancelled leaves a `working` claim, which goes stale after 6 hours, and possibly partial images on HF under
+  `_partial/`, which the next images run resumes). Enable again the same way. To stop only the matrix, set
+  `LOC_PREP_SHARDS` to 1.
+- **Watch:** each job's log, or the artifacts `loc_prep-logs-<run id>-p<shard>` / `-images` (chain.log, steps.tsv,
+  bulk logs). Progress shows on `loc-prep-claims` (one commit per claim and release) and as `bulk_regions:` commits on
+  main.
+- **Needs:** the repository secret `HF_TOKEN` (Settings -> Secrets and variables -> Actions -> New repository secret),
+  a Hugging Face token with write access to `captgouda24/newspaper-ads-data`. Without it every job fails at "Check
+  setup" with `HF_TOKEN empty`. No other secret besides the default `GITHUB_TOKEN` (`permissions: contents: write`).
+- Scheduled workflows run only from the default branch, so changes take effect once merged to main.
+
+## Locally
+
+```bash
+python3 -I scripts/markets/loc_prep.py --one-shot --dry-run --mode prelocate --shard 0/4   # plan, skips, one claim
+python3 -I scripts/markets/loc_prep.py --one-shot --max-minutes 60 --max-batches 1          # both steps, one batch
+```
+The cloud chain (`loc_prep_start.sh`, mode `both`) uses the same claims; `touch work/loc_prep/restart` reloads it with
+new code after its current batch. Parallel processes need distinct `LOC_PREP_OWNER` values.

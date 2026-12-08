@@ -71,17 +71,65 @@ def awardee(batch):
     return batch.split("_")[0]
 
 
-def process(batch, issues):
+class LocBlocked(RuntimeError):
+    """LoC answered 403 or 429 to repeated requests: this address is probably blocked; stop asking."""
+
+
+def retry_after(headers_file):
+    """Seconds from the last Retry-After header in a curl -D dump (0 if none or not a number)."""
+    try:
+        vals = [ln.split(":", 1)[1].strip() for ln in open(headers_file, errors="replace")
+                if ln.lower().startswith("retry-after:")]
+        return int(vals[-1]) if vals and vals[-1].isdigit() else 0
+    except OSError:
+        return 0
+
+
+def download(url, dest, max_time=7200, tries=4):
+    """curl one LoC file (paced by loc_rate, honest User-Agent). True when fetched. On HTTP 403/429 the whole machine
+    pauses that service for max(Retry-After, 2 min); a second 403/429 raises LocBlocked."""
+    hdr = WORK / "curl_headers.txt"
+    blocks = 0
+    for k in range(tries):
+        loc_rate.wait(url)
+        r = subprocess.run(["curl", "-sSL", "-A", UA, "--max-time", str(int(max(60, max_time))), "-D", str(hdr),
+                            "-w", "%{http_code}", "-o", str(dest), url], capture_output=True, text=True)
+        code = (r.stdout or "").strip()[-3:]
+        if r.returncode == 0 and code == "200" and dest.exists():
+            return True
+        if code in ("403", "429"):
+            pause = max(120, retry_after(hdr))
+            loc_rate.backoff(url, pause)
+            blocks += 1
+            log(f"HTTP {code} from {url}; machine-wide pause {pause} s for that service")
+            if dest.exists():
+                dest.unlink()
+            if blocks >= 2:
+                raise LocBlocked(f"HTTP {code} twice from {url}")
+            time.sleep(pause)
+            continue
+        log(f"download of {url} failed (curl exit {r.returncode}, HTTP {code or '?'}); retry {k + 1} of {tries}")
+        time.sleep(60 * 2 ** k)
+    return False
+
+
+def on_hf(path):
+    from huggingface_hub import HfApi
+    try:
+        return HfApi().file_exists(REPO, path, repo_type="dataset")
+    except Exception as e:
+        log(f"could not check {path} on HF ({e}); assuming absent")
+        return False
+
+
+def process(batch, issues, max_time=7200):
+    """Pre-locate one batch; returns the number of our issues found in the bulk file, or None on failure.
+    Raises LocBlocked when LoC refuses the download repeatedly. Never overwrites a file already on HF."""
     WORK.mkdir(parents=True, exist_ok=True)
     tf = WORK / f"{batch}.tar.bz2"
     t0 = time.time()
-    for k in range(4):
-        loc_rate.wait(URL.format(batch))      # one request (it redirects to tile.loc.gov storage-services)
-        r = subprocess.run(["curl", "-sfL", "-A", UA, "--max-time", "7200", "-o", str(tf), URL.format(batch)])
-        if r.returncode == 0 and tf.exists():
-            break
-        time.sleep(60 * 2 ** k)
-    else:
+    # one request (it redirects to tile.loc.gov storage-services)
+    if not download(URL.format(batch), tf, max_time):
         log(f"{batch}: download failed")
         return None
     mb = tf.stat().st_size / 1e6
@@ -134,9 +182,14 @@ def process(batch, issues):
         for rec in recs:
             f.write(json.dumps(rec) + "\n")
     from huggingface_hub import HfApi
+    dest = f"market_local/bulk_regions/{batch}.jsonl.gz"
+    if on_hf(dest):      # another machine finished it while we worked: keep theirs (files are never overwritten)
+        log(f"{batch}: {dest} appeared on HF while this run worked; not overwriting it")
+        out.unlink()
+        return sum(1 for t in issues if t in pages)
     for k in range(4):
         try:
-            HfApi().upload_file(path_or_fileobj=str(out), path_in_repo=f"market_local/bulk_regions/{batch}.jsonl.gz",
+            HfApi().upload_file(path_or_fileobj=str(out), path_in_repo=dest,
                                 repo_id=REPO, repo_type="dataset", commit_message=f"bulk_regions: {batch}")
             repo_copy = Path(__file__).resolve().parents[2] / "data" / "markets" / "bulk_regions"
             repo_copy.mkdir(parents=True, exist_ok=True)     # the feeder reads this copy first: commit it to main
@@ -173,4 +226,8 @@ def main():
 
 
 if __name__ == "__main__":
+    try:
+        os.nice(19)   # background job: the reading run's queue commands are CPU-bound and must not starve (2026-12-08)
+    except (AttributeError, OSError):
+        pass
     main()

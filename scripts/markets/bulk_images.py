@@ -32,7 +32,8 @@ work/bulk/images_log.txt.
 Needs: Python 3.9+, requests, Pillow with OpenJPEG (JPEG 2000), huggingface_hub; a Hugging Face token with write
 access to the dataset (HF_TOKEN or `huggingface-cli login`); git for the default index source (falls back to GitHub
 raw); curl only for batches that still need bulk_prelocate. When every shard is done (or given up after
---max-failures failed runs), it writes the line "nothing left to do" to the log and exits 0; a --hours stop exits 0.
+--max-failures failed runs), it writes the line "nothing left to do" to the log and exits 0; a --hours stop exits 0. With LOC_BLOCK_EXIT=1 (CI
+runners), a second 429/CAPTCHA within the hour stops the run (partial work uploaded) with exit 75 instead of waiting.
 """
 import argparse, collections, csv, gzip, io, json, os, re, shutil, signal, subprocess, sys, tarfile, threading, time
 import xml.etree.ElementTree as ET
@@ -57,6 +58,7 @@ WORK = ROOT / "work" / "bulk"
 IMG = WORK / "images"
 MAX_GET_S = 300          # longest one transfer may take (a 15 MB jp2 at 50 KB/s)
 STOP = threading.Event()
+BLOCKED = threading.Event()   # set with LOC_BLOCK_EXIT=1 when LoC keeps refusing us: stop, upload partial work, exit 75
 _loglock = threading.Lock()
 
 
@@ -111,6 +113,12 @@ def get(url, binary=True, tries=6):
             if r.status_code == 429 or (r.status_code in (200, 403) and binary and "text/html" in ctype):
                 n = sum(1 for t in _fails if time.time() - t < 3600)
                 _fails.append(time.time())
+                if os.environ.get("LOC_BLOCK_EXIT") == "1" and n >= 1:   # CI runners: leave rather than wait for hours
+                    log(f"HTTP {r.status_code} ({ctype[:20]}) from {url[:90]} again within the hour: LoC appears to "
+                        f"block this machine; stopping (LOC_BLOCK_EXIT=1)")
+                    loc_rate.backoff(url, 3600)
+                    BLOCKED.set(); STOP.set()
+                    return None
                 pause = min(3600, 120 * 2 ** n)      # 2 min, doubling while blocks repeat within the hour
                 log(f"HTTP {r.status_code} ({ctype[:20]}) from {url[:90]}: machine-wide pause {pause} s")
                 loc_rate.backoff(url, pause)
@@ -397,7 +405,7 @@ def do_shard(batch, shard, issues, emit, a, deadline, partial_on_hf):
 
     stopped = False
     # JPEG 2000 decoding holds the GIL: convert in worker processes, one per core
-    with ProcessPoolExecutor(a.convert_procs or os.cpu_count() or 2, initializer=_quiet) as conv, ThreadPoolExecutor(a.workers) as ex:
+    with ProcessPoolExecutor(a.convert_procs or max(1, (os.cpu_count() or 2) // 4), initializer=_quiet) as conv, ThreadPoolExecutor(a.workers) as ex:
         futs = set()
         for tid, r, pages, _ in picked:
             need = [s for s in sorted(pages) if (tid, s) not in done]
@@ -450,6 +458,15 @@ def do_shard(batch, shard, issues, emit, a, deadline, partial_on_hf):
     if n_missing > max(5, 0.05 * sum(len(p) for _, _, p, _ in picked)):
         log(f"{shard}: {n_missing} pages failed; not uploading, kept in {d} for the next run")
         return "failed"
+    from huggingface_hub import HfApi
+    try:
+        exists = HfApi().file_exists(REPO, PREFIX + shard + ".tar", repo_type="dataset")
+    except Exception:
+        exists = False
+    if exists:     # another machine uploaded this shard while we worked: never overwrite it
+        log(f"{shard}: already on HF (uploaded elsewhere meanwhile); not overwriting it")
+        shutil.rmtree(d)
+        return "done"
     tp = WORK / f"{shard}.tar"
     man = pack(d, tp, lines)
     mp = WORK / f"{shard}.manifest.jsonl"
@@ -480,7 +497,7 @@ def main():
     ap.add_argument("--skip-no-ocr-pages", action="store_true",
                     help="do not download pages without OCR when an issue has no market region")
     ap.add_argument("--workers", type=int, default=12, help="concurrent downloads (pace is set by loc_rate)")
-    ap.add_argument("--convert-procs", type=int, default=0, help="processes converting jp2 to JPEG (default: cores)")
+    ap.add_argument("--convert-procs", type=int, default=0, help="processes converting jp2 to JPEG (default: a quarter of the cores, so a reading run on the same machine is not starved)")
     ap.add_argument("--scale", type=float, default=0.75)
     ap.add_argument("--quality", type=int, default=85)
     ap.add_argument("--index", help="market_local index (.tsv.gz); default: branch queue-state, else GitHub raw")
@@ -547,6 +564,12 @@ def main():
         print("nothing left to do", flush=True)
         with open(WORK / "images_log.txt", "a") as f:     # exact line, no timestamp: service loops look for it
             f.write("nothing left to do\n")
+    if BLOCKED.is_set():
+        sys.exit(75)
 
 if __name__ == "__main__":
+    try:
+        os.nice(19)   # background job: the reading run's queue commands are CPU-bound and must not starve (2026-12-08)
+    except (AttributeError, OSError):
+        pass
     main()
