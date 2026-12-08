@@ -1,0 +1,88 @@
+{
+ "reader": "sonnet-5.5 single-shot + opus fix",
+ "model": "sonnet",
+ "fix_model": "opus",
+ "effort": "low",
+ "served_read": [
+  "claude-sonnet-5-5"
+ ],
+ "served_fix": [
+  "claude-opus-5-5"
+ ],
+ "key_id": "k1910",
+ "edition": "1910-01",
+ "loc_id": "jan1910v167p1",
+ "images": [
+  307,
+  308
+ ],
+ "crops_written": 60,
+ "lines": 2981,
+ "flagged": 27,
+ "fixed": 25,
+ "format_repaired": 0,
+ "kept_with_note": 3,
+ "cost_read_usd": 1.8341,
+ "cost_fix_usd": 0.5207,
+ "cost_usd": 2.3548,
+ "per_side": {
+  "0308_L": {
+   "lines": 775,
+   "flagged": 8,
+   "fixed": 8,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "5 fields instead of 6": 7,
+    "credit code not in the allowed list": 1
+   }
+  },
+  "0308_R": {
+   "lines": 759,
+   "flagged": 7,
+   "fixed": 7,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "capital code not in the allowed list": 7
+   }
+  },
+  "0307_L": {
+   "lines": 767,
+   "flagged": 2,
+   "fixed": 2,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "field shift: a rating code in the notes field": 2
+   }
+  },
+  "0307_R": {
+   "lines": 680,
+   "flagged": 10,
+   "fixed": 8,
+   "format_repaired": 0,
+   "kept_with_note": 3,
+   "reasons": {
+    "field shift: a rating code in the notes field": 8,
+    "credit code not in the allowed list": 1,
+    "7 fields instead of 6": 1
+   }
+  }
+ },
+ "confidence": {
+  "0308_L": "C|unsure|Several margin symbols and fractions were small or blurred, and a few half-readable entries (e.g. Kimballton and Lake City ratings, some 3 vs 3½) may be misread.",
+  "0308_R": "C|unsure|Several margin symbols did not map cleanly to the allowed set (pencil/slash cigar-billiard mark rendered as \"/\", single-bar coal mark as \"‖\", varieties mark as \"▲\"); a few ratings were small (Dareus M., sr. at Leighton, Bay & Bay, Mav J. T.); partial cut-off lines at crop edges were skipped.",
+  "0307_L": "C|unsure|c1_s1 start town assumed unseen; several margin symbols approximated (ice/coal ‖, cigars X, furniture ⊐); doubtful readings: Sneppel, Hesseschwerdt, Shelbicky, KASSON \"Manison\", some ½ vs 3 credits; bottom-cut partial lines skipped</br>",
+  "0307_R": "C|unsure|Many margin symbols and some small credit digits (3 vs 3½) were hard to read. Several partial lines at crop edges were guessed. The Keokuk and Keosauqua town assignments around the page's column breaks are my best reading of the layout."
+ },
+ "missing_first_pass": {},
+ "meter": [
+  {
+   "rateLimitType": "seven_day",
+   "utilization": 0.86,
+   "status": "allowed_warning"
+  }
+ ],
+ "errors": []
+}
