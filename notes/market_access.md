@@ -48,3 +48,12 @@ The current output is therefore a first version. Rail market access is right at 
 - Dirt-road fallback distances are crow-fly × 1.25, not real roads.
 - Interurbans are excluded from the freight network; a passenger-access variant is planned.
 - Waterways: DH Components 0 (navigable rivers), 1 (canals) and 4 (sea/lake routes), time-invariant, at 0.49¢ per ton-mile; towns within 3 km of a waterway get a 50¢ transshipment link. Canals abandoned before 1900 are still included (DH defines the network as of 1890), which overstates water access in a few canal corridors.
+
+## Extension: local prices (2026-12-08, branch `claude/rail-price-regs`)
+`output/rail_price_regs/README.md` regresses market_local prices on the town's own rail arrival (Atack bracket, 2 km).
+Only 4–7 of 113 price towns have prices before and after arrival, so the own-depot design is badly underpowered. Market
+access fixes that: every town's MA (and its least-cost freight cost to Chicago, c_o,Chicago,t) changes when any nearby
+line opens, so the 100+ towns already on a line in 1870 also contribute within-town variation. Natural regressions:
+log(p_local/p_Chicago) on log c_o,Chicago,t for export goods (wheat, corn, oats, hogs, cattle); log p on lnMA for
+local goods (butter, eggs, hay); |Δ log p_ij| on the bilateral least cost c_ij,t for town pairs. Requires extending this
+MA back to the Atack 1868–1893 benchmarks with 1870–1890 county populations, since most price observations are 1870s–80s.
