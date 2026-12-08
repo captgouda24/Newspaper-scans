@@ -1,0 +1,156 @@
+{
+ "issue": "ML_sn96076776_19211020e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3586,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2441,
+   "ocr_real_words": 0.45,
+   "ocr_clean": 0.721,
+   "ocr_digits": 0.155,
+   "ocr_q": 0.332,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3592,
+   "ocr_real_words": 0.673,
+   "ocr_clean": 0.879,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.604,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1546,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.954,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2689,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3554,
+   "ocr_real_words": 0.622,
+   "ocr_clean": 0.804,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.511,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3351,
+   "ocr_real_words": 0.496,
+   "ocr_clean": 0.715,
+   "ocr_digits": 0.113,
+   "ocr_q": 0.363,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5060,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076776_19211020_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.169,
+    0.844,
+    0.331,
+    0.94
+   ],
+   "ocr_hint": "Baled Hay 13.00\nHogs, light 11\nCalves, No. 1, dressed 15-.16",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   1,
+   5,
+   8
+  ],
+  "dropped": 2
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   5,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00541,
+  "audit": false
+ }
+}
