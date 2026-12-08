@@ -1,0 +1,231 @@
+{
+ "issue": "ML_sn83040340_18820421e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3906,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6589,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6868,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.003,
+   "ocr_q": 0.977,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5620,
+   "ocr_real_words": 0.856,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2876,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6489,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5997,
+   "ocr_real_words": 0.832,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 788,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.918,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.579,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 9,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4721,
+   "ocr_real_words": 0.729,
+   "ocr_clean": 0.923,
+   "ocr_digits": 0.201,
+   "ocr_q": 0.688,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 10,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4072,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040340_18820421_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn83040340_18820421_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   12
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "box": [
+     0.213,
+     0.651,
+     0.376,
+     0.941
+    ],
+    "ocr_hint": "WHEAT No.2Bed 141 143\nNo. 3 Spring 131 1S5\nCOBK-No.t - 85 86\nOATS Western MUed 60 61\nPORK Standard Mess 18 00 18 25\nCOTTON-Middling...... UJ,\nBEEVES Choice SW 7",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 2,
+  "cost_usd": 0.01062,
+  "audit": false
+ }
+}
