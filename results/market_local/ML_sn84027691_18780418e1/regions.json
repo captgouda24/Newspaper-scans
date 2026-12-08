@@ -1,0 +1,161 @@
+{
+ "issue": "ML_sn84027691_18780418e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12536,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13930,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.864,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13568,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12315,
+   "ocr_real_words": 0.836,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.819,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12188,
+   "ocr_real_words": 0.734,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.676,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12278,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027691_18780418_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.247,
+    0.693,
+    0.363,
+    0.86
+   ],
+   "ocr_hint": "Markets by Telegraph.\nNEW YORK MONET MARKET\nSI uoj.\nthere was considerable sales to realize profits,\nunder which the market wentotfal ii fJ ii\npercent-, and lor",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84027691_18780418_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "box": [
+     0.35,
+     0.097,
+     0.466,
+     0.224
+    ],
+    "ocr_hint": "CHICAGO PRODUCE MARKET\"\nFiicr Komlnally unchanged.\nWheat Unsettled but generally higher;\nopened strong and higher and closed atjnslde\nprices; So. i;prlnCSl HJ.;",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   3,
+   5
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00764,
+  "audit": false
+ }
+}
