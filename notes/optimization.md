@@ -58,6 +58,24 @@ All of these apply to any model.
 - **Measured:** cuts 12–16% of regions and misses 4% of local reports. The owner accepts the misses, on the reasoning that where a report sits on the page is unrelated to its prices.
 - **Why the saving is modest:** pre-location already puts about 85% of regions on the market page.
 
+### 2f. Haiku page screen (on since 2026-12-08)
+- **Script:** `scripts/markets/haiku_screen.py`, called from `feeder.py` (`screen_filter`, after the OCR filters).
+- **What it does:** per page, one 2300-px IIIF image cut into an overview and four quarters, then one headless Haiku
+  call with those five images: no tools, one turn, prompt caching off. It returns none, local, distant or both, plus
+  the quarter the local report is in.
+  - Pages Haiku calls none or distant lose their OCR regions. An issue left with none is finished by script.
+  - A page Haiku calls local, where the OCR found nothing, gets a locator zoom of that quarter and the page overview.
+    The reader then fetches the zoom it needs.
+  - Once a paper's usual pages are known, only those are screened.
+  - 1 issue in 10 screens every page and drops nothing (audit).
+  - `MARKET_HAIKU_SCREEN=0` turns it off. It is skipped where the `claude` CLI isn't installed, so Codex-only
+    machines run as before.
+- **Test:** `notes/screen_test.md`. On 224 pages Haiku found 15 of 16 local-report pages with 0 false alarms. The OCR
+  screen found 15 with 28 false alarms on the same pages. Haiku also found all 4 local reports the OCR missed
+  elsewhere.
+- **Cost:** about $0.0018 a page, measured as 16k input tokens per call. That is about $0.012 for an average issue
+  of 6.7 pages, and about $0.003 once only usual pages are screened.
+
 ## 3. Show the model as little as possible
 
 - **Zooms of flagged regions only:** `fetch_page_tiles.py --zoom <page_id> x0 y0 x1 y1`. No page overviews, except for pages without OCR.

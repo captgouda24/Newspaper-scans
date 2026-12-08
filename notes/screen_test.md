@@ -47,3 +47,39 @@ false alarms each. LoC OCR found 40/53, with 14 false alarms.
 
 Screen every page with a single stateless low-res Haiku call. Read at full resolution only the pages Haiku marks
 local or both. In this test that would have read 15 of 224 pages (7%) without missing a real price list.
+
+## Follow-up: the 4 pages the OCR missed (2026-12-08)
+
+The OCR screen missed four local reports on four pages: Sioux County Journal 1889-08-29 p1, Nebraska Advertiser
+1873-07-17 p3, Ottumwa Courier 1872-05-23 p3 and Der Westbote 1872-05-16 p3. One Haiku run per page, with the same
+prompt and views, found all four (local or both, high confidence).
+
+## Implemented (2026-12-08): `scripts/markets/haiku_screen.py`, on in `feeder.py`
+
+The production version is not the agent run tested above, which used about 130–180k tokens an issue. Each page
+gets one headless call (`claude -p --model haiku`, five images in the message, no tools, one turn, prompt caching
+off): about 16k input tokens and $0.0018 a page.
+
+- On the Ottumwa issue, a fresh end-to-end run took 9 s and cost $0.0071 for 4 pages. All 4 verdicts matched the gold.
+- The quarter Haiku names is only a hint: on a report near the page's middle, it named a neighbouring quarter in
+  one of two runs. A quarter zoom is also too coarse to read prices from.
+- So a page that only Haiku flags gets the quarter as a LOCATOR image plus the page overview. The reader fetches a
+  zoom of the report (one extra turn). This happens only on pages the OCR missed.
+
+### Expected usage per 1,000 issues (API-equivalent dollars, so roughly the plan meter)
+
+| | now (OCR screen) | with Haiku screen |
+|---|---|---|
+| screen | $0 | $12 (all pages, 6.7 a page) → about $3 once papers' usual pages are known |
+| readers | about 700 issues × $0.08 = $56 | about 520 × $0.08 = $42, plus about $3 for audit issues and locator zooms |
+| total | about $56 | about $57 at first, falling to about $48 |
+| local reports found | about 81% of pages | about 94–100% |
+
+The reader saving may be smaller than shown. Issues the OCR flags wrongly probably cost less than an average read
+(fewer regions, nothing to transcribe): at $0.05 each, the total is about $62 at first and about $53 later. So
+usage per issue stays about the same, between +10% and −15%. The gain is in coverage: about 15–20% more local
+reports for the same spend, so the cost per report found falls by roughly that much.
+
+Throughput: each screened page adds one request to the Library of Congress image service (120 a minute,
+shared with zooms). With every page screened, that limits the feed to about 12 issues a minute on one machine,
+against about 15 now. Once usual pages are known, the difference is small.

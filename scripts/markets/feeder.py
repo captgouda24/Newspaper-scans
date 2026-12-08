@@ -30,6 +30,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import prefetch_zooms  # noqa: E402  pre-fetched zooms and the compact reader prompt
 import compact_tsv  # noqa: E402  compact (TSV) reader output, converted to issue.json by `finish`
+import haiku_screen  # noqa: E402  low-res Haiku page screen (notes/screen_test.md); MARKET_HAIKU_SCREEN=0 turns it off
 import spots  # noqa: E402  pinned spots: where a paper prints its local report (off unless MARKET_PIN_SPOTS=1)
 
 ROOT = Path(__file__).resolve().parent.parent.parent
@@ -450,6 +451,24 @@ def distant_filter(tid, reg, prm, W):
         return reg      # never lose an issue to the filter
 
 
+# ---------------------------------------------------------------- Haiku page screen (scripts/markets/haiku_screen.py)
+# Every page (or, once a paper's usual pages are known, those pages) is looked at by Haiku at low resolution: pages it
+# calls none/distant lose their OCR regions, pages it calls local but where the OCR found nothing get regions on the
+# quarters it names. Screen test (notes/screen_test.md): Haiku 15/16 local pages and 0 false alarms on 224 pages, all 4
+# OCR misses found; about $0.002 a page. 1 in USUAL_AUDIT issues screens every page and drops nothing (audit).
+# ON by default; MARKET_HAIKU_SCREEN=0 turns it off, and it is skipped where the claude CLI is not installed.
+def screen_filter(tid, reg, P, W):
+    if not haiku_screen.available():
+        return reg
+    audit = int(__import__("hashlib").md5(tid.encode()).hexdigest(), 16) % USUAL_AUDIT == 0
+    up = None if audit else usual_pages(tid.split("_")[1])
+    try:
+        prm = json.load(open(P, encoding="utf-8"))
+        return haiku_screen.merge(reg, haiku_screen.screen_issue(P, W, pages=up), prm, audit=audit)
+    except Exception:
+        return reg      # never lose an issue to the screen: the OCR regions stand
+
+
 def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
     """Claim `chunk` issues (one commit), pre-locate them from the OCR, finish the empty ones (one commit) and
     add the flagged ones to the ready list. Returns the number claimed (0: no market_local work open)."""
@@ -504,6 +523,7 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
             reg = page_filter(t["claimed"], json.load(open(os.path.join(W, "regions.json"), encoding="utf-8")))
             reg = spot_filter(t["claimed"], reg, json.load(open(P, encoding="utf-8")))
             reg = distant_filter(t["claimed"], reg, json.load(open(P, encoding="utf-8")), W)
+            reg = screen_filter(t["claimed"], reg, P, W)
             json.dump(reg, open(os.path.join(W, "regions.json"), "w", encoding="utf-8"), indent=1)
             if reg["regions"] or reg.get("pages_without_ocr"):
                 # every zoom the reader needs, fetched now at no model cost; None: the reader fetches its own
@@ -518,6 +538,7 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
     with concurrent.futures.ThreadPoolExecutor(PRE_PARALLEL) as ex:
         results = list(ex.map(pre, tasks))
     pre_times.append((time.time() - t_batch) / max(len(tasks), 1)); del pre_times[:-30]
+    scost = 0.0
     for t, pr, _, zooms in results:
         tid, P, W = t["claimed"], t["params"]["params_file"], t["params"]["workdir"]
         if pr.returncode != 0:
@@ -525,6 +546,7 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
             q("release", "--who", who, "--id", tid, "--notes", "prelocate failed")
             continue
         reg = json.load(open(os.path.join(W, "regions.json"), encoding="utf-8"))     # page_filter already applied in pre()
+        scost += (reg.get("haiku_screen") or {}).get("cost_usd") or 0.0
         if reg["regions"] or reg.get("pages_without_ocr"):
             if zooms is None:
                 log(d, f"zoom pre-fetch failed for {tid}: its reader fetches its own zooms")
@@ -541,8 +563,11 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
             v = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/markets/validate_local.py"), P, out],
                                capture_output=True, text=True, encoding="utf-8", errors="replace")
             if v.returncode == 0:
+                hs = reg.get("haiku_screen")
+                why = (f"0 regions after the Haiku screen ({len(hs['screened'])} pages screened, ${hs['cost_usd']})"
+                       if hs else "0 regions") + ": nothing to read (feeder)"
                 empties.append({"id": tid, "results": out, "items": 0, "tokens": 0,
-                                "notes": "0 regions: nothing to read (feeder)" + (f"; {notes}" if notes else "")})
+                                "notes": why + (f"; {notes}" if notes else "")})
             else:
                 log(d, f"validate failed for empty {tid}; releasing")
                 q("release", "--who", who, "--id", tid, "--notes", "validate failed")
@@ -555,6 +580,7 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
     with locked(d):
         s = load(d)
         s["empty_done"] += len(empties) if empties else 0
+        s["screen_cost_usd"] = round(s.get("screen_cost_usd", 0.0) + scost, 4)
         flagged = len(tasks) - len(empties)
         per_issue = sum(pre_times) / max(len(pre_times), 1)
         # flagged issues produced per minute by the feed (smoothed)

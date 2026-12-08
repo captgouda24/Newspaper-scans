@@ -133,8 +133,8 @@ def rules(out="json"):
 
 STEPS = """STEPS (nothing else: don't read other files, don't run other commands)
 1. Open ALL the images above in ONE turn (parallel Read calls).
-2. Only if a market report is cut off at an image's edge (or a page overview shows a market report), fetch one more \
-zoom, page fractions x0 y0 x1 y1, and Read the path it prints:
+2. Only if a market report is cut off at an image's edge, or a page overview or a LOCATOR image shows a market report, \
+fetch one more zoom, page fractions x0 y0 x1 y1, and Read the path it prints:
    python3 -I scripts/ads/fetch_page_tiles.py --zoom <page_id> <x0> <y0> <x1> <y1> {P} {W}/pages
 3. Write {OUT} with ONE Write call."""
 
@@ -151,15 +151,20 @@ def issue_block(tid, P, W, zooms, out="json"):
     except Exception:
         screen = None
     try:
-        hints = {(r["page_seq"], tuple(r["box"])): r.get("distant_hint") for r in
-                 json.load(open(os.path.join(W, "regions.json"), encoding="utf-8")).get("regions") or []}
+        regs = json.load(open(os.path.join(W, "regions.json"), encoding="utf-8")).get("regions") or []
     except Exception:
-        hints = {}
+        regs = []
+    hints = {(r["page_seq"], tuple(r["box"])): r.get("distant_hint") for r in regs}
+    # regions from the Haiku page screen (haiku_screen.py) are quarter pages: too coarse to transcribe from
+    located = [(r["page_seq"], r["box"]) for r in regs if r.get("source") == "haiku_screen"]
     lines = [f"ISSUE {tid}", "IMAGES (page_seq, page_id, page box shown):"]
     for z in zooms:
         h = " (distant hint)" if z["kind"] == "zoom" and any(v and k[0] == z["page_seq"] for k, v in hints.items()
                                                                if _inside(k[1], z["box"])) else ""
         what = "overview of a page without OCR" if z["kind"] == "overview" else f"box {z['box']}"
+        if z["kind"] == "zoom" and any(sq == z["page_seq"] and _inside(b, z["box"]) for sq, b in located):
+            what += (" (LOCATOR ONLY: a quarter page where a screen saw a local market report; too small to read "
+                     "prices from: find the report here or on the overview and fetch a zoom of it, step 2)")
         lines.append(f"- {z['path']}  page {z['page_seq']}, {z['page_id']}, {what}{h}")
     if out != "tsv":
         lines.append("SCREEN: " + json.dumps(screen))
