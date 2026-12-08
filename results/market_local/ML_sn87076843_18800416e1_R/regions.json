@@ -1,0 +1,115 @@
+{
+ "issue": "ML_sn87076843_18800416e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11844,
+   "ocr_real_words": 0.842,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8528,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.802,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8200,
+   "ocr_real_words": 0.716,
+   "ocr_clean": 0.934,
+   "ocr_digits": 0.068,
+   "ocr_q": 0.683,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11789,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.839,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18800416_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.476,
+    0.25,
+    0.611,
+    0.394
+   ],
+   "ocr_hint": "CORRECTED BY KINGSBURY & WILSON.\nPERRYSBURG, O., April 16, 1880.\nWheat ft 30 Kugs 8c\nrn$ 100 lbs 52c Flour ? bl $7 007 is\ndo shelled. 87c Data. 330\nDressed Beef",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.621,
+     0.705,
+     0.752,
+     0.836
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, April 13, 1880.\nFi.OUll-Ert.ra Ohio 5 Mil ( 7 no\nWilKAT-Ued Winter No. i.. 1 71 I 3\"\nNn. 1 While 1 SlW.t. 1\nOOltN-No. 2 tW 64\nOAT-Mixed W",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00403,
+  "audit": false
+ }
+}
