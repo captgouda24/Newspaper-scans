@@ -1,0 +1,143 @@
+{
+ "issue": "ML_sn85033781_18990816e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2957,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_gaylord_ver02:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2012:batch_alpena:CMU-4303:web:0893"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5300,
+   "ocr_real_words": 0.562,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.519,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_gaylord_ver02:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2012:batch_alpena:CMU-4303:web:0895"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2213,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_gaylord_ver02:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2012:batch_alpena:CMU-4303:web:0896"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5472,
+   "ocr_real_words": 0.829,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.829,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_gaylord_ver02:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2012:batch_alpena:CMU-4483:ocr:0243"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5025,
+   "ocr_real_words": 0.888,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_gaylord_ver02:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2012:batch_alpena:CMU-4483:ocr:0244"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5317,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_gaylord_ver02:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:SHSM:SHSM_NDNP_2010:batch_gordon:SGF_19050107-19081226:ocr:0420a"
+  },
+  {
+   "page_seq": 8,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [
+  8
+ ],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   5,
+   7,
+   8
+  ],
+  "dropped": 2
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   5,
+   7,
+   8
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

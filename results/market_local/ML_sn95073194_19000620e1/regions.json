@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn95073194_19000620e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1938,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19151104-19190725:ocr:0178"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2405,
+   "ocr_real_words": 0.949,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:KHS:NDNP_2009:batch_earhart:TCC_18850312-18861028:ocr:0170"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2542,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19151104-19190725:ocr:0186"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_19000620_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.722,
+    0.524,
+    0.848,
+    0.614
+   ],
+   "ocr_hint": "IssHighest market prices paid for\nHides and Tallow.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_19000620_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.051,
+    0.666,
+    0.177,
+    0.837
+   ],
+   "ocr_hint": "Barley, bushel 25\nHogs- cwt 4 45 4 60\nPut cattle-fPcwt 3 50 4 25\nPoUtoes- bushel 60\nButter- 1) 1215\nEggs V doren 8 COLUMBUS MARKETS.\nWheat, baBhel 58\nCorn, shel",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

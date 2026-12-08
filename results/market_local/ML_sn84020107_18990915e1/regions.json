@@ -1,0 +1,72 @@
+{
+ "issue": "ML_sn84020107_18990915e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0528"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0529"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0530"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0531"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18990915_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.55,
+    0.452,
+    0.812,
+    0.945
+   ],
+   "ocr_hint": "unchanged to 7%c lower. Closing prices:\nWheat\u2014Dec., 10^rg)70%c; May, 73%(\u00ae78%c.\nCorn\u2014Dec., 28J4@28%c; May, 29>$c.\nOats\u2014Dec., 20%c; May, 22%c.\nPoRtt\u2014Oct., $7.97%",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18990915_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.427,
+    0.756,
+    0.568,
+    0.877
+   ],
+   "ocr_hint": "Oct... 8.00 8.00 7.9\nJan...\nSept.. 7.92 7.92 7.92 7.92\nDec... 8.12 8.12 8.05 8.05\nCars received at Chicago\u2014Today\u2014Wheat,\n133: corn, 912: oats, 433.\nEstimate tomo",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
