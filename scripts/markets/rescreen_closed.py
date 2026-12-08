@@ -131,10 +131,51 @@ def plan(Q):
     return out, pages, st
 
 
+_BULK = {}
+_BULK_LOCK = threading.Lock()
+
+
+def bulk_bases(batch):
+    """{(issue, seq): iiif_base} from the repo's bulk_regions file of the batch (exact addresses), or {}."""
+    import gzip
+    with _BULK_LOCK:
+        if batch not in _BULK:
+            f = ROOT / "data" / "markets" / "bulk_regions" / f"{batch}.jsonl.gz"
+            d = {}
+            if batch and f.exists():
+                for line in gzip.open(f, "rt", encoding="utf-8"):
+                    j = json.loads(line)
+                    for pg in j.get("pages") or []:
+                        if GOOD_IIIF.search(pg.get("iiif_base") or ""):
+                            d[(j["issue"], pg["page_seq"])] = pg["iiif_base"]
+            _BULK[batch] = d
+        return _BULK[batch]
+
+
+def resolve_pages(tid, pg, pages_dir):
+    """Give every page an IIIF address before the screen: from the bulk OCR files in the repo, else one loc.gov issue
+    lookup in THIS thread (haiku_screen.page_views does it under a process-wide lock, which made the issues of all
+    threads wait for each other's lookups)."""
+    import haiku_screen
+    bb = bulk_bases(pg[0].get("batch"))
+    for p in pg:
+        if p.get("resolve") and bb.get((tid, p["page_seq"])):
+            p["iiif_base"], p["resolve"] = bb[(tid, p["page_seq"])], False
+    if any(p.get("resolve") for p in pg):
+        os.makedirs(pages_dir, exist_ok=True)
+        svc, _ = haiku_screen._fetcher().resolve_issue(pg[0], pages_dir)
+        for p in pg:
+            k = p["page_seq"] - 1
+            if svc and k < len(svc) and svc[k]:
+                p["iiif_base"], p["resolve"] = svc[k], False
+    return pg
+
+
 def screen_one(tid, pg, jobs):
     import haiku_screen
     W = WORK / tid
     W.mkdir(parents=True, exist_ok=True)
+    pg = resolve_pages(tid, pg, str(W / "pages"))
     P = W / "params.json"
     P.write_text(json.dumps({"task_id": tid, "pages": pg}, indent=1))
     t0 = time.time()
