@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn85038180_18831115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3807,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2015:batch_khi_brooks:AWR_19010103-19021225:ocr:0085a"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7147,
+   "ocr_real_words": 0.764,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.742,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_douglas:CMU-0537:ocr:00718"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3860,
+   "ocr_real_words": 0.736,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.687,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_konscak_ver01:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_douglas:CMU-0537:ocr:00719"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038180_18831115_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.494,
+    0.367,
+    0.621,
+    0.455
+   ],
+   "ocr_hint": "Country Produce Bought and",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00644,
+  "audit": true
+ }
+}
