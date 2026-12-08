@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85032575_18850220e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'",
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885022001:0259"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2505,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885022001:0260"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 10,
+   "ocr_words": 3128,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885022001:0261"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3314,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn85032575:00237281901:1885022001:0262"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85032575_18850220_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.505,
+    0.392,
+    0.612,
+    0.704
+   ],
+   "ocr_hint": "Ratter Market steady; creamery, 2SIi;\ndairy, aiiJ.\n'Eggs Market quiet; 2c.\nriaxsced Lower.\nHay Market unchanged; prairie, $3KI1;\ntimothy, 8!.'4tJ.\nBran Market q",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85032575_18850220_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.507,
+    0.028,
+    0.615,
+    0.318
+   ],
+   "ocr_hint": "UH to 14 hands, 1 to 7 years old $ soaioo\nIt to 15 hands, 4. to 7 years old ll(fjl.l)\nM?fc io io; nanus. 4 so 7 years oiu...... uufegittt\nShtMllDK SIMM IS SOU S",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  1
+ ],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.505,
+     0.737,
+     0.612,
+     0.859
+    ],
+    "ocr_hint": "Chicago Live Stock.\nHogs Receipts, lS.COnt, shipments, 6.500;\nmarket strong, rough packing, 84 ii?4 OU;\npacking and shipping, 4.!W3 3u; light, 81 SO\n4.!i3; skip",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
