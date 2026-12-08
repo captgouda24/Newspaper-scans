@@ -13,10 +13,13 @@ gold_dir, res_dir = Path(sys.argv[1]), Path(sys.argv[2])
 def norm(s): return re.sub(r"[^a-z0-9]", "", (s or "").lower())
 def nt(s): return re.sub(r"[^a-z]", "", (s or "").lower())
 gold = list(csv.DictReader(open(gold_dir / "answers" / "gold_rows.csv")))
+import json as _j
+_pf = gold_dir / "params.json"   # the gold page's image (default: the Jan 1910 Iowa calibration page, image 300)
+GOLD_IMG = str((_j.load(open(_pf)).get("images") or [300])[0] if _pf.exists() else 300)
 rf = res_dir / "rows.csv"
 if not rf.exists():
     print(json.dumps({"pass": False, "error": f"missing {rf}"})); sys.exit(1)
-res = [r for r in csv.DictReader(open(rf)) if r.get("side") == "L" and r.get("column") in ("1", "2") and str(r.get("image")).lstrip("0") == "300"]
+res = [r for r in csv.DictReader(open(rf)) if r.get("side") == "L" and r.get("column") in ("1", "2") and str(r.get("image")).lstrip("0") == GOLD_IMG]
 out = {}
 tot = dict(rows=len(gold), matched=0, name=0, trade=0, cap=0, cred=0, town=0, town_n=0)
 used = set(); extra = 0
