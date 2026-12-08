@@ -1,0 +1,196 @@
+{
+ "issue": "ML_sn82016014_19081015e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6417,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.974,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4169,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4362,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7641,
+   "ocr_real_words": 0.962,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.98,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4266,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4877,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.974,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4939,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 8,
+   "ocr_words": 6060,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.12,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 9,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6728,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.093,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 10,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5031,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016014_19081015_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.68,
+    0.551,
+    0.961,
+    0.95
+   ],
+   "ocr_hint": "markets.\nKansas Citv. Oct. 16 CATTLE Receints\nlu.iniu nead. Market slow and weak\nHOGS Receipts 15.000 head. Market\nstrong to 5e higher. Bulk of sales, $5.40\n&.u",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn82016014_19081015_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.683,
+    0.157,
+    0.831,
+    0.269
+   ],
+   "ocr_hint": "5c in live hogs here helped to bring out\nsome demand for provisions. At the start\nprices were 2o to 17V4c higher.\n. RYE Cash: 75c: December; 77c; May. 81c\nBARLE",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "box": [
+     0.681,
+     0.395,
+     0.829,
+     0.601
+    ],
+    "ocr_hint": "Kansas Citv. Mo.. : Oct. 15. CATTLE\nReceipts 10.000. Including 1.500 southerns.\nMarket steady. Native steers. J4.7oig7.50;\nsouthern steers. $2.904.4O; southern ",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ }
+}
