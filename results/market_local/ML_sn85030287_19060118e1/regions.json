@@ -1,0 +1,110 @@
+{
+ "issue": "ML_sn85030287_19060118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3226,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7976,
+   "ocr_real_words": 0.962,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.974,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7565,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4203,
+   "ocr_real_words": 0.797,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.072,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030287_19060118_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.503,
+    0.027,
+    0.631,
+    0.254
+   ],
+   "ocr_hint": "WHEAT No. Hard.. .- 81 fa 88\nNo. t Red..... . 91 at 9\nCORN No. 3 Mixed 40\nOATS No. 2 Mixed 88\nHAY Choice Timothy tt so a 12 00\nPRA1RIK 8 75 trt goo\nBUTTER '\" 24",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85030287_19060118_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.301,
+    0.181,
+    0.528,
+    0.271
+   ],
+   "ocr_hint": "Market Price for Produce",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00665,
+  "audit": true
+ }
+}
