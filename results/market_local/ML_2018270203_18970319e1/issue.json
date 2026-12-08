@@ -1,0 +1,73 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_2018270203_18970319e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 1,
+   "bbox": [
+    0.05,
+    0.92,
+    0.2,
+    0.95
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Loup City",
+   "date_text": null,
+   "source_text": null,
+   "note": "Short local news item; also says hogs worth $4.00 on the Omaha market (distant price, not recorded as a row). Scan blurry.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "$3.[5]0",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.78,
+    0.73,
+    0.97,
+    0.99
+   ],
+   "distant": true,
+   "heading": "LIVE STOCK AND PRODUCE MARKET. Quotations From New York, Chicago, St. Louis, Omaha and Elsewhere.",
+   "market_place": "Omaha; Chicago; New York; St. Louis; Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "p8 local news mentions eggs shipped and Pilger store ad \"Highest price paid for butter and eggs\" without prices; Pilger retail grocery ad skipped."
+}
