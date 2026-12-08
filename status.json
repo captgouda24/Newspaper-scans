@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T01:22:15.713357+00:00",
+ "generated": "2026-12-08T01:22:21.450749+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -37,9 +37,9 @@
    "ready": 281606,
    "held": 0,
    "pilot": 0,
-   "claimed": 159,
+   "claimed": 158,
    "stale": 0,
-   "done": 7754
+   "done": 7755
   },
   "market_tables": {
    "ready": 0,
@@ -84,23 +84,23 @@
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-08T01:22:16.758875+00:00",
+  "generated": "2026-12-08T01:22:22.541960+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "davidgringras",
     "status": "working",
-    "open": 18,
+    "open": 17,
     "open_by_type": {
-     "market_local": 18
+     "market_local": 17
     },
     "oldest_claim": "2026-12-08T01:19:49.456032+00:00",
-    "last": "2026-12-08T01:22:14.448691+00:00",
-    "done_1h": 67,
-    "done_24h": 67,
-    "done_7d": 76,
+    "last": "2026-12-08T01:22:20.172345+00:00",
+    "done_1h": 68,
+    "done_24h": 68,
+    "done_7d": 77,
     "hours_7d": 1.7,
-    "per_hour_7d": 44.7
+    "per_hour_7d": 45.3
    },
    {
     "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
@@ -111,7 +111,7 @@
     },
     "oldest_claim": "2026-12-07T18:05:05.333056+00:00",
     "last": "2026-12-08T01:22:02.247801+00:00",
-    "done_1h": 456,
+    "done_1h": 455,
     "done_24h": 5025,
     "done_7d": 5025,
     "hours_7d": 21.88,
@@ -594,11 +594,11 @@
   "types": {
    "market_local": {
     "done_1h": 521,
-    "done_24h": 7576,
-    "done_7d": 7754,
+    "done_24h": 7577,
+    "done_7d": 7755,
     "hours_7d": 95.63,
     "people_7d": 18,
-    "items_7d": 108440,
+    "items_7d": 108460,
     "tokens_7d": 14326770,
     "week_pct": 157.0,
     "week_pct_tasks": 6475,
@@ -608,7 +608,7 @@
     "person_hours_left": 1714,
     "week_pct_per_task": 0.024,
     "weekly_allowances_left": 33.7,
-    "tokens_per_task": 1848
+    "tokens_per_task": 1847
    },
    "ads_page": {
     "done_1h": 0,
@@ -703,7 +703,7 @@
   },
   "working_now": 3,
   "done_1h": 536,
-  "done_24h": 7591,
+  "done_24h": 7592,
   "hours_24h": 92.9
  },
  "people": [
@@ -781,7 +781,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 4,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -914,7 +914,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 2,
+    "issues_complete": 3,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1068,26 +1068,26 @@
    "calib": [
     "dun_refbook_pages: pass"
    ],
-   "done": 76,
-   "items": 22909,
-   "last": "2026-12-08T01:22:14.448691+00:00",
-   "open": 18,
+   "done": 77,
+   "items": 22929,
+   "last": "2026-12-08T01:22:20.172345+00:00",
+   "open": 17,
    "by_type": {
     "market_tables": {
      "tasks": 16,
      "items": 446
     },
     "market_local": {
-     "tasks": 52,
-     "items": 1009
+     "tasks": 53,
+     "items": 1029
     },
     "dun_refbook_pages": {
      "tasks": 8,
      "items": 21454
     }
    },
-   "done_24h": 67,
-   "done_7d": 76,
+   "done_24h": 68,
+   "done_7d": 77,
    "first": "2026-12-06T07:14:00.623289+00:00",
    "limits": {
     "at": "2026-12-08T01:02:09.545636+00:00",
@@ -1224,7 +1224,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 36,
+    "issues_complete": 34,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1418,7 +1418,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -1557,7 +1557,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -2541,13 +2541,6 @@
    "stale": false
   },
   {
-   "task_id": "ML_sn84029385_18851015e1_R",
-   "type": "market_local",
-   "who": "davidgringras",
-   "claimed_at": "2026-12-08T01:19:49.512426+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn85026421_18770927e1_R",
    "type": "market_local",
    "who": "Alexander",
@@ -3264,6 +3257,17 @@
  ],
  "recent_done": [
   {
+   "task_id": "ML_sn84029385_18851015e1_R",
+   "type": "market_local",
+   "who": "davidgringras",
+   "claimed_at": "2026-12-08T01:19:49.512426+00:00",
+   "done_at": "2026-12-08T01:22:20.172345+00:00",
+   "items": 20,
+   "tokens": 0,
+   "usage": "",
+   "notes": "1 regions; reader 1 min; width 20; feeder; lanes.py claude x20"
+  },
+  {
    "task_id": "ML_sn84038485_18770927e1_R",
    "type": "market_local",
    "who": "davidgringras",
@@ -3799,17 +3803,6 @@
    "done_at": "2026-12-08T01:16:46.891094+00:00",
    "items": 0,
    "tokens": 17381,
-   "usage": "",
-   "notes": "1 regions; blind re-read (_R), prelocate_batch + scan-worker (opus, medium); unattended run"
-  },
-  {
-   "task_id": "ML_sn84020109_18770621e1_R",
-   "type": "market_local",
-   "who": "Alexander",
-   "claimed_at": "2026-12-08T01:10:56.438928+00:00",
-   "done_at": "2026-12-08T01:16:33.950603+00:00",
-   "items": 37,
-   "tokens": 17627,
    "usage": "",
    "notes": "1 regions; blind re-read (_R), prelocate_batch + scan-worker (opus, medium); unattended run"
   }
