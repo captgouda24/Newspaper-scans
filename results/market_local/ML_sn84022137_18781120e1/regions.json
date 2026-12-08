@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn84022137_18781120e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 6909,
+   "ocr_real_words": 0.805,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_kauai_ver01:data:sn84022137:0027952357A:1878112001:0214"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4247,
+   "ocr_real_words": 0.525,
+   "ocr_clean": 0.856,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.459,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_kauai_ver01:data:sn84022137:0027952357A:1878112001:0215"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5209,
+   "ocr_real_words": 0.65,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.635,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_kauai_ver01:data:sn84022137:0027952357A:1878112001:0216"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6566,
+   "ocr_real_words": 0.637,
+   "ocr_clean": 0.85,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.553,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_kauai_ver01:data:sn84022137:0027952357A:1878112001:0217"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84022137_18781120_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.254,
+    0.5,
+    0.494,
+    0.76
+   ],
+   "ocr_hint": "BEBONEK & AVGKR'S brewery, at Phila @47c. Barley\u2014Dull. Oats\u2014Quiet receipts\ndelphia, containing 10,000 barrels of amber ,000 bus sales81,000 bns at for\nliquid, v",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84022137_18781120_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.725,
+    0.779,
+    0.832,
+    0.867
+   ],
+   "ocr_hint": "LEADING MARKETS",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
