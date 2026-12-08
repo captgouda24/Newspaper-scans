@@ -22,6 +22,8 @@ def tn(s):
 def main():
     sd, fd = Path(sys.argv[1]), Path(sys.argv[2])
     tg = {tn(r["town"]) for r in csv.DictReader(open(sd / "targets.csv"))}
+    if (sd / "target_names.csv").exists():      # the union of target names over editions (town_crops --names-from)
+        tg |= {tn(r["town"]) for r in csv.DictReader(open(sd / "target_names.csv"))}
     srows = list(csv.DictReader(open(sd / "rows.csv"))); frows = list(csv.DictReader(open(fd / "rows.csv")))
     keep = [r for r in srows if tn(r["town"]) in tg and r["firm_name"]]
     with open(sd / "rows_target.csv", "w", newline="") as fh:

@@ -66,7 +66,7 @@ def main():
     for r in heads:
         if r.get("section") != "banks" and r["town"] and r.get("alpha_ok", "1") == "1":
             by_state[r["state"]].append((nm(r["town"]), r))
-    n_missed = 0
+    n_missed = 0; nocap = set()     # listings read for a missed name: no length cap (they hold the missed town)
     for st, lst in by_state.items():
         lst.sort(key=lambda x: x[0]); found = {x[0] for x in lst}; keys = [x[0] for x in lst]
         import bisect
@@ -75,7 +75,14 @@ def main():
                 continue
             i = bisect.bisect_left(keys, t) - 1
             if 0 <= i < len(lst):
-                r = lst[i][1]; target.add((int(r["image"]), r["side"], int(r["column"]), int(float(r["y"])))); n_missed += 1
+                r = lst[i][1]; k_ = (int(r["image"]), r["side"], int(r["column"]), int(float(r["y"])))
+                target.add(k_); nocap.add(k_); n_missed += 1
+                # and the unnamed headings right after it in reading order (a population line whose name the OCR
+                # lost, e.g. Topeka 1909 after Tonganoxie)
+                j = heads.index(r) + 1
+                while j < len(heads) and heads[j]["kind"] == "missing_name" and j - heads.index(r) <= 2:
+                    q = heads[j]; kq = (int(q["image"]), q["side"], int(q["column"]), int(float(q["y"])))
+                    target.add(kq); nocap.add(kq); j += 1
     print(f"{n_missed} target names not found as headings here: the listing before each is read")
     lo, hi = min(a.images) - 1, max(a.images) + 1
     heads = [h for h in heads if lo <= int(h["image"]) <= hi]
@@ -144,7 +151,10 @@ def main():
                 spans[cur].append((max(top, ystart), min(below) + PAD * lh, h["town"])); break
             spans[cur].append((max(top, ystart), end + (PAD * lh if end < bot else 0), h["town"]))
             got = sum((y1_ - y0_) / lh for k_, v in spans.items() for (y0_, y1_, t_) in v[len(before.get(k_, [])):])
-            if got > max(3 * int(h["n_lines"] or 0), 60):
+            bounded = bbot < bot - 2 * lh          # inside a band with a known bottom: no cap needed
+            # a runaway (the next heading was not read): only once the listing has left its own page side
+            if not bounded and (ci, cs) != (img, side) and (img, side, int(h["column"]), y) not in nocap \
+                    and got > max(3 * int(h["n_lines"] or 0), 60):
                 break       # the next heading was not read: stop at 3x the town's OCR line count (60 lines at least)
             sides = sorted(geo[ci]); nc = len(geo[ci][cs]) - 1
             if cc < nc:
@@ -158,9 +168,16 @@ def main():
                 if not geo[ci + 1]: break        # a map or blank spread: the listing does not continue there
                 cur = (ci + 1, sorted(geo[ci + 1])[0], 1)
             # a new page side: its first band
-            btop = box[cur[0]][cur[1]][0]; ystart = btop
+            btop = box[cur[0]][cur[1]][0]; ystart = btop; hgt_ = box[cur[0]][cur[1]][1] - btop
             rl = rules.get((cur[0], cur[1]), [])
-            bbot = min([r for r in rl if r > btop + 0.05 * (box[cur[0]][cur[1]][1] - btop)] or [box[cur[0]][cur[1]][1]])
+            bbot = min([r for r in rl if r > btop + 0.05 * hgt_] or [box[cur[0]][cur[1]][1]])
+            # no rule read, but every column's first heading is far below the top: one listing (a city whose heading
+            # sits on the previous page, or was missed) fills the top band of all columns down to the first of them
+            nc_ = len(geo[cur[0]][cur[1]]) - 1
+            firsts = [min([hy for hy in colheads.get((cur[0], cur[1], c_), []) if hy > btop + lh] or [box[cur[0]][cur[1]][1]])
+                      for c_ in range(1, nc_ + 1)]
+            if nc_ > 1 and min(firsts) > btop + 0.15 * hgt_:
+                bbot = min(bbot, min(firsts))
         span_lines = sum((y1 - y0) / lh for k_, v in spans.items() for (y0, y1, t_) in v[len(before.get(k_, [])):])
         rows_t.append(dict(image=img, side=side, column=col, y=y, town=h["town"], county=h["county"], state=h["state"],
                            span_lines=round(span_lines), n_lines=h["n_lines"], next_town=nxt["town"] if nxt else ""))
@@ -201,6 +218,8 @@ def main():
                                   joins_prev=int(s > 1 and y0 <= pieces[s - 2][1] + 1))); n += 1
     for img in a.images:
         json.dump(meta.get(img, []), open(out / f"{a.vol}_{img:04d}_crops.json", "w"), indent=1)
+    with open(out.parent / "target_names.csv", "w", newline="") as fh:
+        w = csv.writer(fh); w.writerow(["state", "town"]); w.writerows(sorted(names))
     with open(out.parent / "targets.csv", "w", newline="") as fh:
         w = csv.DictWriter(fh, ["image", "side", "column", "y", "town", "county", "state", "span_lines", "n_lines", "next_town"]); w.writeheader(); w.writerows(rows_t)
     for i in a.images:
