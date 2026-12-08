@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn87076843_18780816e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3033,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_beetlebailey:KCC_19050818-19070726:web:0551"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1922,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_beetlebailey:KCC_19050818-19070726:web:0553"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3090,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87057928\\00340584508\\1914020501\\0728"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 1054,
+   "ocr_real_words": 0.98,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.994,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87057928\\00340584508\\1914020501\\0730"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18780816_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.016,
+    0.383,
+    0.155,
+    0.533
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nCORRECTED WEEKLY BY F. R. MILLER & CO.\nPERRYSBURG, August 16, 1878.\nWheat. 81,,i'J5 Kgga. 8c\nt'.irn yllll ...-all.: Flour V bl5 50(3R 03\ndo ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.724,
+     0.136,
+     0.862,
+     0.27
+    ],
+    "ocr_hint": "THE MARKETS.\nNEW YORK, Aug 13, 1878.\nFTiOCR Extra Ohio l 110 5 75\nWHEAT-No. 1 Red Winter... 1 (9 1 II\nCORN Western Mixed 47 4!l\nOATS Mixed Western 90 & 04\nKYK W",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00395,
+  "audit": false
+ }
+}
