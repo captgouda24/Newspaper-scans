@@ -1,0 +1,72 @@
+{
+ "issue": "ML_sn84020107_18960615e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0712"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0713"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0714"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0715"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18960615_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.742,
+    0.306,
+    0.96,
+    0.403
+   ],
+   "ocr_hint": "Produce.\nKLEIN\u2019S N. Y. RACKET CO.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18960615_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.194,
+    0.741,
+    0.336,
+    0.899
+   ],
+   "ocr_hint": "\u2014The local markets are glutted with\nhome grown produce. New potatoes\nare now on the markets and command\na pretty fair price. The present tig tigurea -\nurea tigu",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
