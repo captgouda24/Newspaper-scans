@@ -1,0 +1,168 @@
+{
+ "issue": "ML_sn84038306_19160216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4819,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bettendorf_ver01:data:sn84038306:00295875586:1916021601:0984"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4198,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bettendorf_ver01:data:sn84038306:00295875586:1916021601:0985"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4629,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bettendorf_ver01:data:sn84038306:00295875586:1916021601:0986"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3817,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bettendorf_ver01:data:sn84038306:00295875586:1916021601:0987"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4175,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bettendorf_ver01:data:sn84038306:00295875586:1916021601:0988"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4220,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.193,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bettendorf_ver01:data:sn84038306:00295875586:1916021601:0989"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4061,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.07,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bettendorf_ver01:data:sn84038306:00295875586:1916021601:0990"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4155,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_bettendorf_ver01:data:sn84038306:00295875586:1916021601:0991"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.572,
+     0.683,
+     0.722,
+     0.985
+    ],
+    "ocr_hint": "apolis, Minneapolis, wood or cotton, $7.30 to retail\ntrade Minneapolis and Dakota patents,\n$6.00@6.20 Jute, straight, $o.60@6.80 first\nclears. $4.70@4.90 -secon",
+    "distant_cities": [
+     "minneapolis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   4,
+   5,
+   6,
+   8
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
