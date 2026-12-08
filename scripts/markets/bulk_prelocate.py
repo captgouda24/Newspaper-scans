@@ -20,7 +20,7 @@ The ocr_* page fields (OCR quality, scripts/markets/ocr_quality.py, against the 
 data/raw/ca_titles.csv) were added 2026-12-08; files made before then lack them.
 Batches already uploaded are skipped. Progress: work/bulk/log.txt. The tar file is deleted after each batch.
 """
-import argparse, collections, csv, gzip, io, json, os, re, subprocess, sys, tarfile, time
+import argparse, collections, csv, gzip, io, json, os, re, shutil, subprocess, sys, tarfile, time
 from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -129,6 +129,10 @@ def process(batch, issues):
         try:
             HfApi().upload_file(path_or_fileobj=str(out), path_in_repo=f"market_local/bulk_regions/{batch}.jsonl.gz",
                                 repo_id=REPO, repo_type="dataset", commit_message=f"bulk_regions: {batch}")
+            repo_copy = Path(__file__).resolve().parents[2] / "data" / "markets" / "bulk_regions"
+            repo_copy.mkdir(parents=True, exist_ok=True)     # the feeder reads this copy first: commit it to main
+            shutil.copy(out, repo_copy / out.name)
+            log(f"{batch}: also copied to data/markets/bulk_regions/ (commit and push it so collaborators need no HF CDN)")
             break
         except Exception as e:
             log(f"{batch}: upload failed ({e}); retrying")

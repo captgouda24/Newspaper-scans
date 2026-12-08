@@ -27,7 +27,8 @@ PROJECT_RE = re.compile(r"captgouda24/newspaper-scans(\.git)?/?$", re.I)
 PLACEHOLDERS = {"your name", "name", "jane doe", "jane", "anon", "anonymous", "me", "test", "user", "volunteer", "who"}
 LOC_ITEM = "https://www.loc.gov/item/sn85032575/1885-11-27/ed-1/?fo=json"     # one real issue (JSON API)
 TILE = "https://tile.loc.gov/image-services/iiif/service:stb:stbdandb:jan1910v167p1:0300/info.json"
-HF = "https://huggingface.co/"
+HF = ("https://huggingface.co/datasets/captgouda24/newspaper-ads-data/resolve/main/market_local/bulk_regions/"
+      "ct_animals_ver01.jsonl.gz")   # a real file: tests the download CDN too (us.aws.cdn.hf.co)
 
 try:
     sys.stdout.reconfigure(errors="replace")     # never crash on a console that can't print a character
@@ -214,7 +215,7 @@ def probe(url):
             return (f"HTTP {e.code}: a bot-check (Cloudflare/CAPTCHA) page", "the Library of Congress is blocking this "
                     "network. Use another network (home internet rather than a VPN, cloud server or office proxy), or "
                     "your own computer instead of a cloud sandbox, and run this again.")
-        if "huggingface" in url or e.code in (404, 400, 405):
+        if e.code in (404, 400, 405):
             return None                      # the host answered: reachable
         return (f"HTTP {e.code}", "the server refused the request; wait a few minutes and run this again. If it "
                 "keeps failing, tell the project owner.")
@@ -222,8 +223,8 @@ def probe(url):
         msg = str(getattr(e, "reason", e))
         host = re.sub(r"^https?://([^/]+).*", r"\1", url)
         if re.search(r"tunnel|proxy|407|403", msg, re.I):
-            fix = (f"your network or sandbox does not allow {host}. Add www.loc.gov, tile.loc.gov and huggingface.co to "
-                   "the allowed hosts (Claude cloud: the environment's network settings; Codex: run it with network "
+            fix = (f"your network or sandbox does not allow {host}. Add www.loc.gov, tile.loc.gov, huggingface.co and "
+                   "us.aws.cdn.hf.co to the allowed hosts (Claude cloud: the environment's network settings; Codex: run it with network "
                    "access on), then run this again.")
         else:
             fix = f"check your internet connection and that {host} is reachable, then run this again."
@@ -240,6 +241,9 @@ def check_network(a):
         r = probe(url)
         if r is None:
             ok("network " + name)
+        elif url == HF:     # optional: the pre-located OCR is in the repo; HF only adds batches made since
+            note(f"network {name}: {r[0]}. Optional; reading works without it. For the newest pre-located OCR, "
+                 "allow huggingface.co and us.aws.cdn.hf.co.")
         else:
             good = False
             fail(f"network {name}: {r[0]}.", r[1])

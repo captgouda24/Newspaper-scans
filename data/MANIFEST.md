@@ -61,7 +61,7 @@ GitHub: https://github.com/captgouda24/Newspaper-scans (public since 2026-12-05)
 - **What:** for every issue in a Chronicling America OCR batch, the candidate local-market regions found offline in its ALTO OCR, plus each page's IIIF image address; the feeder uses them instead of loc.gov lookups. One `jsonl.gz` per batch.
 - **Source:** LoC bulk OCR archives `https://chroniclingamerica.loc.gov/data/ocr/<batch>.tar.bz2` (public domain), processed by `scripts/markets/bulk_prelocate.py` (states Kansas, Nebraska, Iowa, Ohio, Michigan first). The archives themselves are not kept.
 - **Size:** 4 batches, 0.9 MB on 2026-12-07 02:40 UTC (growing while the background run continues; `work/bulk/log.txt` lists each batch).
-- **Location:** HF dataset `captgouda24/newspaper-ads-data` (public), `market_local/bulk_regions/<batch>.jsonl.gz`.
+- **Location:** HF dataset `captgouda24/newspaper-ads-data` (public), `market_local/bulk_regions/<batch>.jsonl.gz`. **Copy in this repository** (2026-12-08, 12 batches, 2.1 MB): `data/markets/bulk_regions/`, read first by `scripts/markets/feeder.py` so new machines need no Hugging Face CDN access; new batches: copy them there and commit.
 
 ## Monthly sample of market_local (added 2026-12-07)
 - **What:** column `month_rank` (and `era` prefixed `m:` for issues not read) in `queue-state:tasks/sources/index_markets_local.tsv.gz`: one issue per paper per month, 288,419 of 2,046,362 issues. Built by `scripts/markets/month_sample.py`. 35 MB. **Location:** branch `queue-state`.

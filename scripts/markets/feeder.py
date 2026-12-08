@@ -420,7 +420,12 @@ def _bulk_download(batch):
     costs BULK_TIMEOUT seconds once, then the batch is marked missing for BULK_RETRY and pre() falls back to live OCR."""
     box = {}
 
-    def get():
+    local = ROOT / "data" / "markets" / "bulk_regions" / f"{batch}.jsonl.gz"   # in the repo: no network needed
+    if local.exists():
+        import gzip
+        return {j["issue"]: j for j in map(json.loads, gzip.open(local, "rt", encoding="utf-8"))}
+
+    def get():          # batches added after the repo copy was made: Hugging Face (needs its CDN host allowed)
         try:
             from huggingface_hub import hf_hub_download
             f = hf_hub_download(BULK_REPO, f"market_local/bulk_regions/{batch}.jsonl.gz", repo_type="dataset")
