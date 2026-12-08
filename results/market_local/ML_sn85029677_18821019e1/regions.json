@@ -1,0 +1,103 @@
+{
+ "issue": "ML_sn85029677_18821019e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6500,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3824,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.869,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8048,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.05,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 8325,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.859,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85029677_18821019_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.308,
+    0.573,
+    0.452,
+    0.691
+   ],
+   "ocr_hint": "J H Close blacksmishing $ 5 70\nPCS Lowe herding cattle 1 25\nC E Ostrander carpenter work 18 75\nJ F Dixon do do 12 75\nG W Young hay rake Ac 48 68\nC Bruner fruit,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85029677_18821019_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.438,
+    0.708,
+    0.636,
+    0.997
+   ],
+   "ocr_hint": "CATTLE Exports Jll 00 e$14 W\nCOTTON Middling ' ! UX\nFIX)Ult-Good to Choice 5 00 O 8 00\nWHEAT No 2 Spring..'...-...' J 06 8 107 '\nCORN No. 1 79 a PO\nOATS Western",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.0065,
+  "audit": true
+ }
+}
