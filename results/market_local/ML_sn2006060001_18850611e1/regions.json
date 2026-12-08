@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn2006060001_18850611e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4396,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:SHSM:SHSM_NDNP_2010:batch_gordon:SGF_19090102-19141226:ocr:0563b"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4840,
+   "ocr_real_words": 0.818,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.803,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:SHSM:SHSM_NDNP_2010:batch_gordon:SGF_19090102-19141226:ocr:0564"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5440,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:SHSM:SHSM_NDNP_2010:batch_gordon:SGF_19090102-19141226:ocr:0565"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4356,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.76,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2012:batch_alpena:CMU-4483:ocr:0664"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2006060001_18850611_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.572,
+    0.283,
+    0.715,
+    0.396
+   ],
+   "ocr_hint": "Reports corrected e vrjr Wednesday by O. W\nNo 1 White Wheat. 8 0\nNo Ji whitH Wheat 76\nNo i red Wheat 0\no!whita,OaiB 31\n-o 1 Uilxod Oats ; 8:\n\"arley i 05 1 10\nCl",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn2006060001_18850611_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.302,
+    0.681,
+    0.442,
+    0.935
+   ],
+   "ocr_hint": "Wheat No. 1 white $1 01 ($ 1 03\nWheat Xo. 2 red 1 01 1 04\nFour ; 5 00 ($ 5 25 J\nCorn 4S da 49\nOats.... 5 (4 8S\nBarley 1 35 (a 1 50\nRvc per 100 4 00 M 4 50\nCorn ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4,
+   5
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00698,
+  "audit": true
+ }
+}
