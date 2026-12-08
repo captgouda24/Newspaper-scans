@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn87076843_18960718e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:Perrysburg_Journal:PEJ_18940217-18970116:ocr:1025"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:Perrysburg_Journal:PEJ_18940217-18970116:ocr:1026"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:Perrysburg_Journal:PEJ_18940217-18970116:ocr:1027"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:Perrysburg_Journal:PEJ_18940217-18970116:ocr:1028"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:Perrysburg_Journal:PEJ_18940217-18970116:ocr:1029"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:Perrysburg_Journal:PEJ_18940217-18970116:ocr:1030"
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:Perrysburg_Journal:PEJ_18940217-18970116:ocr:1031"
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_foxtrot_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:Perrysburg_Journal:PEJ_18940217-18970116:ocr:1032"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18960718_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.502,
+    0.339,
+    0.695,
+    0.656
+   ],
+   "ocr_hint": "FLOUR. I 2 40 ft 4 55\nWHEAT-No. 2 red 0' & O'-'i\nCORN No. 2 S2WA 3-?S\nOATS No. 2 20Ji 201\nBEEF Extra mess 7 00 7 25 OS\nPORK Family P 75 10 50\nLARD Western 3 09 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076843_18960718_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  5
+ ],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4,
+   5,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.01403,
+  "audit": true
+ }
+}
