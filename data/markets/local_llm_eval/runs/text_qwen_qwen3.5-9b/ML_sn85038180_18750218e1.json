@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.212 0.962 0.29 0.52\tL\tJACKSON MARKETS.\tJackson\tCorrected weekly by U1ce & Colvin, Main Street, Jackson, O.\t\t\n\t\tWheat\t\t$1.00@1.15\tper bu\tb\t1\n\t\tCorn\t\t1.00@1.20\tper bu\tb\t1\n\t\tOats\t\t1.00@1.20\tper bu\tb\t1\n\t\tFlax Seed\t\t1.75@1.80\tper bu\tb\t1\n\t\tPotatoes\t\t1.00@1.20\tper bu\tb\t1\n\t\tWhite Beans\t\t1.75@2.25\tper bu\tb\t1\n\t\tApples, green\t\t1.00@1.40\tper bu\tb\t1\n\t\tCoal\t\t0.07@0.10\tper bu\tb\t1\n\t\tFire wood\t\t0.10@0.15\tper cord\tb\t1\n\t\tButter\t\t1.00@1.25\tper lb\tb\t1\n\t\tLard, Shoulders\t\t1.10@1.25\tper lb\tb\t1\n\t\tTallow\t\t1.00@1.25\tper lb\tb\t1\n\t\tWool\t\t1.00@1.25\tper lb\tb\t1\n\t\tChickens\t\t1.00@1.25\tper doz\tb\t1\n\t\tHay\t\t1.00@1.25\tper ton\tb\t1\n\t\tClover Seed\t\t1.00@1.25\tper lb\tb\t1\nR\t3\t0.212 0.962 0.29 0.52\tL\tRETAIL PRICES.\tJackson\t\t\t\n\t\tSugar, N. O.\t\t1.10@1.25\tper lb\tb\t1\n\t\tCoffee, Rio\t\t1.00@1.25\tper lb\tb\t1\n\t\tCoffee, Java\t\t1.00@1.25\tper lb\tb\t1\n\t\tTea, Imperial\t\t1.00@1.25\tper lb\tb\t1\n\t\tTea, Black\t\t1.00@1.25\tper lb\tb\t1\n\t\tCandles, Common\t\t1.00@1.25\tper lb\tb\t1\n\t\tSoap\t\t1.00@1.25\tper lb\tb\t1\n\t\tRice\t\t0.00@1.75\tper lb\tb\t1\n\t\tCheese\t\t1.00@1.25\tper lb\tb\t1\n\t\tTobacco\t\t1.00@1.25\tper lb\tb\t1\n\t\tFish, Mackerel\t\t1.00@1.25\tper lb\tb\t1\n\t\tFish, White\t\t1.00@1.25\tper lb\tb\t1\n\t\tCorn Meal\t\t1.00@1.25\tper bu\tb\t1\n\t\tFlour\t\t5.00@6.10\tper bbl\tb\t1\n\t\tSalt\t\t2.00@2.00\tper lb\tb\t1\n\t\tMolasses, N. O.\t\t1.00@1.25\tper gal\tb\t1\n\t\tGolden Syrup\t\t1.00@1.25\tper gal\tb\t1\n\t\tLard Oil\t\t1.00@1.25\tper gal\tb\t1\n\t\tCarbon Oil\t\t1.00@1.25\tper gal\tb\t1\n\t\tVinegar\t\t0.40@0.40\tper gal\tb\t1\n\t\tTimothy Seed\t\t3.75@3.75\tper lb\tb\t1\nN\tThe OCR text for the market table is extremely noisy, with many digits replaced by 'a', 'o', or '?'. Prices are transcribed as best as possible based on context (e.g., Wheat $1.00@1.15, Corn 1.00@1.20). The \"Fire there\" line is interpreted as \"Fire wood\". The \"sines\" line is interpreted as \"Lard, Shoulders\" based on the next line \"of Lard\". The \"Chickens\" line has a garbled price. The \"Retail Prices\" section has many missing or unreadable values.",
+ "usage": {
+  "prompt_tokens": 3126,
+  "completion_tokens": 1061,
+  "total_tokens": 4187,
+  "cost": 0.0003889,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003889,
+   "upstream_inference_prompt_cost": 0.000259458,
+   "upstream_inference_completions_cost": 0.000129442
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 5.03,
+ "cost": 0.0003889,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn85038180_18750218e1",
+ "extra": {},
+ "input": "ocr_text"
+}

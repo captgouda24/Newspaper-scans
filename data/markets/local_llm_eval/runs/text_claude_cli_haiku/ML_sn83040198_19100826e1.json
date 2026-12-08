@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.602 0.433 0.898 0.600\tL\tLocal Market Report.\t\tCorrected every Thursday morning.\t\tTown not printed in this region; listed as local from the heading.\n\t\tWheat\tNo. 2\t90\tper bushel\tu\t1\n\t\tCorn\t\t60\tper bushel\tu\t1\n\t\tFlour\t1st grade\t2 70\tper cwt\tu\t1\n\t\tFlour\t2nd grade\t2 60\tper cwt\tu\t1\n\t\tCorn meal\t\t1 70\tper cwt\tu\t1\n\t\tCorn chop\t\t1 40\tper cwt\tu\t1\n\t\tBran\t\t1 00\tper cwt\tu\t1\n\t\tShort\t\t1 10\tper cwt\tu\t1\n\t\tLard\t\t15\tper pound\tu\t1\n\t\tButter\t\t50\tper pound\tu\t1\n\t\tEggs\t\t14\tper dozen\tu\t1\n\t\tHens\t\t08\tper pound\tu\t1\n\t\tRoosters\t\t15\teach\tu\t1\n\t\tHides\t\ttf\tper pound\tu\t0\n\t\tCattle butchered\t\t3?c\t\tu\t0\n\t\tHogs\t\t8c\t\tu\t1\n\t\tSpring Chickens\t\t10c\t\tu\t1\nN\tFlour and meal prices lack a printed decimal point (\"2 70\" etc.); copied as printed. Hides price reads \"tf\" and cattle price \"3'c\", so both are marked illegible. Market town is not in this region's text.",
+ "usage": {
+  "prompt_tokens": 6202,
+  "completion_tokens": 2657
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 12.79,
+ "cost": 0.00211916,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn83040198_19100826e1",
+ "extra": {},
+ "input": "ocr_text"
+}

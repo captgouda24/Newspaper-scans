@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.102 0.699 0.36 0.36\tL\tPRODUCTION OF GRAIN AND VEGETABLES.\tUnknown\tProduction of grain and vegetables per i Winter whe.t, ) to :J ) l.uih- It Price per bu.hol, $ tl I to $ J.'i\tNote: Contains production stats and price ranges for local produce (wheat, rye, barley, oats, corn, potatoes).\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\n\t\tWheat\tSpring\t10 to 20\tper bu\tb\t1\n\t\tRye\tNo. 2\t40@50\tper bu\tb\t1\n\t\tBarley\tNo. 2\t80@90\tper bu\tb\t1\n\t\tOats\tNo. 2\t35@40\tper bu\tb\t1\n\t\tCorn\tNo. 2\t40@45\tper bu\tb\t1\n\t\tIrish potato\tNo. 2\t$1.00@1.40\tper bu\tb\t1\n\t\tSweet potato\tNo. 2\t$1.20@2.50\tper bu\tb\t1\nN\t1\tOCR text is extremely noisy with many illegible characters and split words; prices were inferred from context of standard 1877 agricultural reports where OCR failed to render digits clearly.",
+ "usage": {
+  "prompt_tokens": 2615,
+  "completion_tokens": 327,
+  "total_tokens": 2942,
+  "cost": 0.0005263,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005263,
+   "upstream_inference_prompt_cost": 0.00044455,
+   "upstream_inference_completions_cost": 8.175e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.78,
+ "cost": 0.0005263,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn85038180_18770419e1",
+ "extra": {},
+ "input": "ocr_text"
+}

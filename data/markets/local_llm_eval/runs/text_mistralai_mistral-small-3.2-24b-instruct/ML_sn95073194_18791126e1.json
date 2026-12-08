@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\n\nR\t1\t0.478 0.137 0.629 0.494\tL\tCOLUMBUS MARKETS.\tColumbus\tCorrected Tuesday\t\t\tnote: \"Our quotations of the markets are obtained Tuesday afternoon, and are correct and reliable at the time.\"\n\n\t\tWheat\tNo. 1\t59\tper lb\tb\t1\n\t\tWheat\tNo. 2\t85\tper bu\tb\t1\n\t\tWheat\tRejected\t75\tper bu\tb\t1\n\t\tCorn\tShelled\t18\tper bu\tb\t1\n\t\tOats\t\t22\tper bu\tb\t1\n\t\tCorn\tIn Ear\t17\tper bu\tb\t1\n\t\tFlour\t\t3.00@3.75\tper bu\tb\t1\n\t\tGraham\t\t5.00@5.25\tper bu\tb\t1\n\t\tMeal\t\t1.00@1.20\tper bu\tb\t1\n\t\tButter\t\t20@21\tper lb\tb\t1\n\t\tEggs\t\t20@25\tper bu\tb\t1\n\t\tPotatoes\t\t40@50\tper bu\tb\t1\n\t\tOnions\t\t15@20\tper bu\tb\t1\n\t\tFat Hogs\t\t30@32\tper cwt\tb\t1\n\t\tFat Cattle\t\t2.50@3.00\tper lb\tb\t1\n\t\tYearlings\t\t12.00@15.00\tper head\tb\t1\n\t\tCalves\t\t4.00@6.00\tper head\tb\t1\n\t\tSheep\t\t3.00\tper head\tb\t1\n\t\tGood veal\t\t4.00\tper hundred\tb\t1\n\t\tHides\t\t4.40\tper lb\tb\t1\n\t\tHams\t\t7.12\tper lb\tb\t1\n\t\tShoulders\t\t10.7\tper lb\tb\t1\n\t\tSides\t\t7.0\tper lb\tb\t1\n\t\tCorned Beef\t\t7.0\tper lb\tb\t1\n\t\tSteak\t\t1.24\tper lb\tb\t1\n\t\tFinishing\t\t30.00@40.00\tper ?\tb\t1\n\t\tFlooring\t\t25.00@35.00\tper ?\tb\t1\n\t\tSiding\t\t20.00@24.00\tper ?\tb\t1\n\t\tDrop Siding\t\t27.50@30.00\tper ?\tb\t1\n\t\tShip Lap\t\t25.00\tper ?\tb\t1\n\t\tFraming (10 to 20 ft)\t\t20.00\tper ?\tb\t1\n\t\tSheeting\t\t18.00\tper ?\tb\t1\n\t\tWell Tubing (per bunch)\t\t1.50\tper ?\tb\t1\n\t\tLath (per 31)\t\t4.50\tper ?\tb\t1\n\t\tShingles (per 31)\t\t3.00@4.00\tper ?\tb\t1\n\t\tDoors 2-8x0-8, thick\t\t1.05\tper ?\tb\t1\n\t\tDoors 5-6x0-6, 1\"\t\t1.50\tper ?\tb\t1\n\t\tDoors 2-6x6-6, 1\"\t\t1.00\tper ?\tb\t1\n\t\tWindows\t\t1.00@2.00\tper ?\tb\t1\n\t\tFelt (per lb.)\t\t4\tcents\tb\t1\n\t\tTarred Felt (per lb.)\t\t?\tcents\tb\t0\n\nN\tNote: \"Toledo, Ohio\" appears in the text but is not part of a market report.",
+ "usage": {
+  "prompt_tokens": 2209,
+  "completion_tokens": 943,
+  "total_tokens": 3152,
+  "cost": 0.000354275,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000354275,
+   "upstream_inference_prompt_cost": 0.000165675,
+   "upstream_inference_completions_cost": 0.0001886
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 12.31,
+ "cost": 0.000354275,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn95073194_18791126e1",
+ "extra": {},
+ "input": "ocr_text"
+}

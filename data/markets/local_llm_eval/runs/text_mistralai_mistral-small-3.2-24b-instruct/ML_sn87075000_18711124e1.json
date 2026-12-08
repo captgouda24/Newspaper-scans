@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.469 0.508 0.619 0.774\tL\tMcConnelsville Market.\tMcConnelsville\tNov 23, 1871\t\twheat, per red  .2u\n\t\tWheat\tred\t2u\tper\tunspecified\t1\n\t\tWheat\tred\t2u\tper\tunspecified\t1\n\t\tCorn\tper\t40\tper\tunspecified\t1\n\t\tOats\tper\t30\tper\tunspecified\t1\n\t\tPotatoes\tper\t40 c. to 45\tper\tunspecified\t1\n\t\tApples\tgreen\tper\t50\tper\tunspecified\t1\n\t\tApples\tdried\tper pound\t\tunspecified\t0\n\t\tApples\treache\tper\t\tunspecified\t0\n\t\tFlour\tShepard's\tper barrel\t7 50\tper\tunspecified\t1\n\t\tFlour\tMcConnel's\tper barrel\t7.00\tper\tunspecified\t1\n\t\tCornmeal\tper bushel\t6.\tper\tunspecified\t1\n\t\tButter\tper pound\t-1?\tper\tunspecified\t0\n\t\tEggs\tper dozen\t-\tper\tunspecified\t0\n\t\tApples\tgreen\tper pound, best\t1.10\tper\tunspecified\t1\n\t\tApples\tblack\tper pound\t1.00\tper\tunspecified\t1\n\t\tApples\tJapan\tper pound\t1.50\tper\tunspecified\t1\n\t\tCoffee\tper pound\t25 c. to 30\tper\tunspecified\t1\n\t\tSugar\tbrown\tper pound\t10 c. to 13\tper\tunspecified\t1\n\t\tSugar\twhite\tper pound\t14c. to 17\tper\tunspecified\t1\n\t\tMolasses\tN O.\tper gallon\t80\tper\tunspecified\t1\n\t\tSorghum\tper gallon\t50\tper\tunspecified\t1\n\t\tGolden syrup\tper gallon\t1.00\tper\tunspecified\t1\n\t\tCarbon oil\tper gallon\t3i\tper\tunspecified\t1\n\t\tOysters\tby half can\t40 c. to 60\tper\tunspecified\t1\n\t\tChickens\tlive\teach\t20\tper\tunspecified\t1\n\t\tBeef\tcut tie\tper 100 lbs.\t5Z.50 to 3.50\tper\tunspecified\t1\n\t\tBeef\troast and steak\tper lb.\t-10\tper\tunspecified\t0\n\t\tHogs\tfive\tper 100 lbs.\t3.00\tper\tunspecified\t1\n\t\tHogs\tdressed\tper\t4.10\tper\tunspecified\t1\n\t\tSausage\tper 2 lbs.\t25\tper\tunspecified\t1\n\t\tButter\tper pound\t1 c. to 10\tper\tunspecified\t1\n\t\tButter\tper pound\t8 c. to 10\tper\tunspecified\t1\nR\t2\t0.598 0.283 0.748 0.557\tD\tThe Markets.\tNew York\t\t\tnote: distant market report\nR\t3\t0.473 0.746 0.617 0.896\tL\tCincinnati Live Stock Market.\tCincinnati\tMonday Evening, Nov. 20.\t\tnote: local market report for Cincinnati, which is a big city, but included as local due to proximity to McConnelsville\n\t\tBeef Cattle\tshipping\t4 25r.4 50\tper cental, live weight\tunspecified\t1\n\t\tBeef Cattle\textra\t83 73a 4 00\tper cental, live weight\tunspecified\t1\n\t\tBeef Cattle\tmedium\tS3 253 50\tper cental, live weight\tunspecified\t1\n\t\tBeef Cattle\tcommon\t2 503 00\tper cental, live weight\tunspecified\t1\n\t\tSheep\tcommon to primo\t3 00a4 50\tper cental\tunspecified\t1\n\t\tHogs\tmedium to heavy average\t4 10:i4 25\tper crosM\tunspecified\t1\nR\t4\t0.602 0.517 0.745 0.591\tD\tThe Markets.\tBuffalo\t\t\tnote: distant market report\nR\t5\t0.602 0.571 0.745 0.631\tD\tThe Markets.\tPhiladelphia\t\t\tnote: distant market report\nN\tNote: Image 1 contains a local market report for McConnelsville, while images 2, 4, and 5 contain distant market reports for New York, Buffalo, and Philadelphia, respectively. Image 3 contains a local market report for Cincinnati, which is a big city but included as local due to proximity to McConnelsville.",
+ "usage": {
+  "prompt_tokens": 4675,
+  "completion_tokens": 1239,
+  "total_tokens": 5914,
+  "cost": 0.000598425,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000598425,
+   "upstream_inference_prompt_cost": 0.000350625,
+   "upstream_inference_completions_cost": 0.0002478
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 17.81,
+ "cost": 0.000598425,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn87075000_18711124e1",
+ "extra": {},
+ "input": "ocr_text"
+}

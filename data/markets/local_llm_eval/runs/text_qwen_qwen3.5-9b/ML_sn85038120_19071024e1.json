@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.064 0.623 0.224 0.989\tL\tLogan Market Reports\tLogan\tCorrected October 24, 1907\t\t\n\t\tButter\tregular\t23o\tper lb\tb\t1\n\t\tPotatoes\tregular\t70o\tper bu\tb\t1\n\t\tHens\t\t8o\tper doz\tb\t1\n\t\tDressed Chickens\t\t12.c\tper doz\tb\t1\n\t\tYoung Chickens\t\t10o\tper doz\tb\t1\n\t\tEggs\t\t2lo\tper doz\tb\t1\n\t\tWheat\t\t$1.00\tper bu\tb\t1\n\t\tCorn\t\t70o\tper bu\tb\t1\n\t\tNew Corn\t\t5o\tper bu\tb\t1\n\t\tOats\t\tcrie\tper bu\tb\t1\n\t\tTimothy Hay\t\t12.00\tper ton\tb\t1\n\t\tMixed Hay\t\t11.00\tper ton\tb\t1\n\t\tNew Straw\t\t50\tper ton\tb\t1\n\t\tHogs\t\t10\tper cwt\tb\t1\n\t\tDressed Hogs\t\t12\tper cwt\tb\t1\n\t\tSteers\t\t34\tper cwt\tb\t1\n\t\tHeifers\t\t35\tper cwt\tb\t1\n\t\tCows\t\t20\tper cwt\tb\t1\n\t\tBulls\t\t25\tper cwt\tb\t1\n\t\tCalves\t\t4\tper cwt\tb\t1\n\t\tLambs\t\t50\tper cwt\tb\t1\nN\tOCR text is extremely noisy with many illegible characters (e.g., 'crie' for Oats price, '12.c' for Dressed Chickens, '2lo' for Eggs, '50' for New Straw likely meaning $5.00 or 50 cents, '10' for Hogs likely 10 cents/lb or similar). Many prices appear to be in cents but formatted poorly. The source text mentions \"Logan Morolinnts\" (Logan Merchants).",
+ "usage": {
+  "prompt_tokens": 1496,
+  "completion_tokens": 496,
+  "total_tokens": 1992,
+  "cost": 0.00018468,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00018468,
+   "upstream_inference_prompt_cost": 0.000124168,
+   "upstream_inference_completions_cost": 6.0512e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.36,
+ "cost": 0.00018468,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn85038120_19071024e1",
+ "extra": {},
+ "input": "ocr_text"
+}

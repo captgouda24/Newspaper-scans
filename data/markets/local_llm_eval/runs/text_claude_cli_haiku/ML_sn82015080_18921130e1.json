@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1 1 1\nR\t1\t0.80 0.044 0.95 0.40\tD\tKansas City Live stock.\tKansas City\tNov. It\t\t\nR\t2\t0.80 0.52 0.95 0.62\tD\tChicago Live Stock.\tChicago\tNov. 19.\t\t\nR\t2\t0.80 0.62 0.95 0.68\tD\tSt. Louis Live Stock.\tSt. Louis\tNov. 19.\t\t\nR\t2\t0.80 0.68 0.95 0.78\tD\tKansas City Grain Market.\tKansas City\tNov 19\tHeading OCR: \"Kaoeae City t.raln Market.\"\t\nR\t2\t0.80 0.78 0.95 0.86\tD\tChicago Grain and Provisions.\tChicago\tNov. ia\t\t\nR\t2\t0.80 0.86 0.95 0.89\tD\tSt. Louis Grain Market.\tSt. Louis\tNov. Ii\tHeading OCR: \"St. Loots Urmtn.\"\t\nR\t2\t0.80 0.89 0.95 0.94\tD\tKansas City Produce.\tKansas City\tNov 19\tHeading OCR: \"Kansas Crrr Prodo.ee.\"\t\nN\tAll reports are distant (big-city markets), so no price rows were transcribed. Kansas City Live stock also appears in images 1 and 3 (overlapping regions); it is recorded once. Bboxes are estimates. The Kansas City Live stock date is OCR \"Nov. It\", presumably Nov. 19.",
+ "usage": {
+  "prompt_tokens": 12501,
+  "completion_tokens": 3927
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 18.35,
+ "cost": 0.0040139600000000004,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn82015080_18921130e1",
+ "extra": {},
+ "input": "ocr_text"
+}

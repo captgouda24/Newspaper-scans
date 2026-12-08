@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.38 0.137 0.527 0.428\tL\tTHE MARKETS.\tMcConnelsville\tApril 1871\t\t\n\t\tRetail\tButter\t\t20 cts\tper lb\tu\t1\n\t\tRetail\tEggs\t\t10 cts\tper dz\tu\t1\n\t\tMill\tWheat\t\t\t$? per bu\tu\t0\n\t\tMill\tOats\t\t40 cts\tper bu\tu\t1\n\t\tRetail\tFlour\tDecker's\t$2\tper sack\tu\t1\n\t\tRetail\tFlour\tMcConnell's\t$1 55\tper sack\tu\t1\n\t\tDelivered\tHay\t\t\t$10\tper ton\tu\t1\n\t\tRetail\tBeef\tCattle, best\t\t$5\tper hundredweight\tu\t1\n\t\tRetail\tBeef\tRoast and steak\t\t15 cts\tper lb\tu\t1\n\t\tRetail\tBeef\tShoulders\t\t10 cts\tper lb\tu\t1\n\t\tRetail\tBeef\tSide meat\t\t12? cts\tper lb\tu\t0\n\t\tRetail\tHams\tCommon\t\t35 cts\tper lb\tu\t1\n\t\tRetail\tHams\tSugar-cured\t\t17 cts\tper lb\tu\t1\n\t\tRetail\tLard\tBest\t\t16 cts\tper lb\tu\t1\nR\t2\t0.38 0.28 0.527 0.428\tD\tCincinnati Live Stock Market.\tCincinnati\tEve. of Apr. 17\t\t\nN\tImages 2 and 3 overlap; the Cincinnati report continues into image 3 but is recorded once. The McConnelsville wheat price is illegible in the OCR (\"SJ J\"). The \"sugar-tun d hams\" is read as \"sugar-cured hams.\"",
+ "usage": {
+  "prompt_tokens": 2878,
+  "completion_tokens": 443,
+  "total_tokens": 3321,
+  "cost": 0.00033216,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00033216,
+   "upstream_inference_prompt_cost": 0.00017268,
+   "upstream_inference_completions_cost": 0.00015948
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 2.72,
+ "cost": 0.00033216,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87075000_18710421e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

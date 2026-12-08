@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t1 2 4\t0.562 0.264 0.705 0.483\tD\tTHE MARKETS\tDetroit\t\t\t\nR\t3\t0.048 0.0 0.212 0.275\tL\tBELDING MARKETS\tBelding\tCorrected each week on Thursday morning at 10 o'clock\t\t\n\t\tWheat\tred W\t?\tper bu\tu\t0\n\t\tWheat\twhite W\t?\tper bu\tu\t0\n\t\tCorn\t?\t?\t?\tper bu\tu\t0\n\t\tOats\t?\t?\t?\tper bu\tu\t0\n\t\tFlour\t?\t?\t?\tper cwt\tu\t0\n\t\tBeans\t?\t?\t?\tper ?\tu\t0\n\t\tHay\tbaled\t?\t?\tper ton\tu\t0\n\t\tPotatoes\t?\t?\t?\tper ?\tu\t0\n\t\tButter\t?\t?\t?\tper ?\tu\t0\n\t\tEggs\t?\t?\t?\tper ?\tu\t0\n\t\tApples\t?\t?\t?\tper bushel\tu\t0\n\t\tChickens\tlive\t?\t?\tper ?\tu\t0\n\t\tDressed Chickens\t?\t?\t?\tper ?\tu\t0\n\t\tCattle\tlive\t?\t?\tper ?\tu\t0\n\t\tCattle\tdressed\t?\t?\tper ?\tu\t0\n\t\tHogs\talive\t?\t?\tper ?\tu\t0\n\t\tHogs\tdressed\t?\t?\tper ?\tu\t0\n\t\tHides\t?\t?\t?\tper ?\tu\t0\nN\tImages 1, 2 and 4 are overlapping OCR of the same Detroit market report (heading \"THE MARKETS\", sub-sections Detroit Cattle, Veal calves, Sheep and lambs, Hogs, East Buffalo Cattle/Hogs/Sheep and lambs/Calves, plus a Detroit grain section headed \"Detroit Wheat/Corn/Oats/Rye/Beans/Cloverseed/Feed/Flour\" and \"ASSIGNMENTS IN DETROIT Week Ending May 30, 1908\"); recorded once as distant. Belding Markets prices are almost entirely illegible in this OCR (digits misread or lost), so every row is marked legible 0.",
+ "usage": {
+  "prompt_tokens": 5073,
+  "completion_tokens": 541,
+  "total_tokens": 5614,
+  "cost": 0.00049914,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00049914,
+   "upstream_inference_prompt_cost": 0.00030438,
+   "upstream_inference_completions_cost": 0.00019476
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 3.59,
+ "cost": 0.00049914,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn96076641_19080528e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

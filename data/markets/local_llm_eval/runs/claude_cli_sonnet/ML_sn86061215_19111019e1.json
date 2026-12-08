@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.40 0.07 0.56 0.40\tL\tOTTUMWA WHOLESALE MARKETS REMAIN UNCHANGED EXCEPT FOR NO. 2 HIDES\tOttumwa\t\t\t\tLocal Ottumwa wholesale/retail market column (grain, hides, produce, flour and feed, groceries, fish, fruits, vegetables). Print is too small in the available images to read any price reliably, so no rows are transcribed.\nR\t1\t0.01 0.85 0.15 0.94\tD\tChicago Produce\tChicago\tOct. 18\t\t\t\nR\t2\t0.06 0.55 0.40 0.62\tD\tCHICAGO GRAIN AND PROVISIONS\tChicago\tOct. 18\t\t\t\nR\t1\t0.01 0.80 0.15 0.84\tD\tPeoria Grain\tPeoria\tOct. 18\t\t\tPeoria is not a nearby town for Ottumwa; treated as distant.\nR\t1\t0.01 0.78 0.15 0.80\tD\tLiverpool Grain Market\tLiverpool\tOct. 18\t\t\t\nN\tOnly the Ottumwa wholesale markets column is local, and it needs a higher-resolution crop of x 0.40-0.56, y 0.07-0.40 to be transcribed. The other reports on the page (Kansas City, St. Louis, New York, Minneapolis, Omaha, Chicago stock yards, Chicago live stock) are distant and are not listed individually. Galveston Cotton is also distant.",
+ "seconds": 15.58,
+ "cost": 0.03198,
+ "finish": "end_turn",
+ "usage": {
+  "prompt_tokens": 8116,
+  "completion_tokens": 1575
+ },
+ "provider": "claude-cli",
+ "error": null,
+ "model": "sonnet",
+ "id": "ML_sn86061215_19111019e1",
+ "effort": "medium"
+}

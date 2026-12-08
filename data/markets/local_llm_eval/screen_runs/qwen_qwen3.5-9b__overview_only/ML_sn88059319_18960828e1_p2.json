@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "{\"market_report\": \"none\", \"local_quarters\": [], \"confidence\": \"high\"}",
  "usage": {
-  "prompt_tokens": 2225,
-  "completion_tokens": 8000,
-  "total_tokens": 10225,
-  "cost": 0.0022225,
+  "prompt_tokens": 2227,
+  "completion_tokens": 20,
+  "total_tokens": 2247,
+  "cost": 0.000187281,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,23 +14,27 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0022225,
-   "upstream_inference_prompt_cost": 0.0002225,
-   "upstream_inference_completions_cost": 0.002
+   "upstream_inference_cost": 0.000187281,
+   "upstream_inference_prompt_cost": 0.000184841,
+   "upstream_inference_completions_cost": 2.44e-06
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 8000,
+   "reasoning_tokens": 0,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Parasail",
- "finish": "length",
- "seconds": 97.62,
- "cost": 0.0022225,
- "error": "empty reply",
- "verdict": null,
- "reasoning_tokens": 8000,
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.83,
+ "cost": 0.000187281,
+ "error": null,
+ "verdict": {
+  "market_report": "none",
+  "local_quarters": [],
+  "confidence": "high"
+ },
+ "reasoning_tokens": 0,
  "model": "qwen/qwen3.5-9b",
  "issue": "ML_sn88059319_18960828e1",
  "page_seq": 2,

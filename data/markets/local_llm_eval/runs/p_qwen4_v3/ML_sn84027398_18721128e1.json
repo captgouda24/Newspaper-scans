@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 3 3\nR\t3\t0.50 0.79 0.60 0.83\tD\tTHE MARKETS.\tChicago\tNovember 27, 1872\t\t\nR\t3\t0.50 0.83 0.60 0.87\tL\tTHE MARKETS.\tDavenport\tNovember 27, 1872\t\t\n\t\tWheat\tnew\t75@1 08\t\tu\t1\n\t\tCorn\t\t20@ 25\t\tu\t1\n\t\tOats\t\t19@ 24\t\tu\t1\n\t\tBarley\t\t25@ 70\t\tu\t1\n\t\tRye\t\t45\t\tu\t1\n\t\tPotatoes\t\t15@ 22\t\tu\t1\nR\t3\t0.50 0.86 0.60 0.90\tL\tTHE MARKETS.\tMuscatine\tNov. 27, 1872\t\t\n\t\tWheat\tnew\t75@1 00\t\tu\t1\n\t\tCorn\t\t20@ 25\t\tu\t1\n\t\tRye\t\t40@ 52\t\tu\t1\n\t\tOats\t\t15@16\t\tu\t1\n\t\tBarley\t\t40@70\t\tu\t1\n\t\tLard\t\t7\t\tu\t1\n\t\tPotatoes\tnew\t30@40\t\tu\t1\n\t\tHogs\tlive\t3 25@3,50\t\tu\t1\nR\t3\t0.48 0.90 0.61 0.97\tL\tTHE MARKETS.\tStanwood\tNov. 27, 1872\t\t\n\t\tSpring wheat\tNo. 1\t$1,15\t\tu\t1\n\t\tSpring wheat\tNo. 2\t95\t\tu\t1\n\t\tSpring wheat\tNo. 3\t85@90\t\tu\t1\n\t\tCorn\tin the car\t18 cts.\t\tu\t1\n\t\tCorn\tShelled\t20 do\t\tu\t1\n\t\tOats\tNo. 2\t16 do\t\tu\t1\n\t\tOats\tRejected\t12 do\t\tu\t1\n\t\tRye\t\t40 do\t\tu\t1\n\t\tBarley\tNo. 2\t45 do\t\tu\t1\n\t\tBarley\tNo. 3\t30 do\t\tu\t1\n\t\tPotatoes\t\t25 do\t\tu\t1\n\t\tTimothy seed\t\t$2.50\t\tu\t1\n\t\tHogs\tLive\t$3,25@4,0\t\tu\t1\nN\tPage 1 images are store advertisements (tailor shop, W. Porter's Meat Market, New Meat Market), not price reports. Column title is \"THE MARKETS.\"; Chicago is a distant city report. Davenport barley price partly unclear.",
+ "usage": {
+  "prompt_tokens": 4044,
+  "completion_tokens": 8626,
+  "total_tokens": 12670,
+  "cost": 0.003348,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.003348,
+   "upstream_inference_prompt_cost": 0.00024264,
+   "upstream_inference_completions_cost": 0.00310536
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7947,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 39.43,
+ "cost": 0.003348,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027398_18721128e1",
+ "extra": {},
+ "prompt": "v3",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.44 0.55 0.61 0.96\tL\tDAILY MARKETS\tWebster City\t\tFurnished by the E. W. Wagner company, Fort Dodge. H. M. Sharpe, manager. Phone 5700, Webster City exchange.\tLocal: no distant city named; furnished via Webster City exchange, treated as local.\n\t\tCorn\tSept.\t1.43 1.43¼ 1.40⅝ 1.42\t\tu\t1\n\t\tCorn\tDec.\t.20⅝ 1.21¼ 1.17⅞ 1.18⅝\t\tu\t1\n\t\tCorn\tMay\t1.19¼ 1.19¼ 1.16½ 1.17¼\t\tu\t1\n\t\tOats\tSept.\t.66¾ .66¾ .65½ .65¾\t\tu\t1\n\t\tOats\tDec.\t.66¾ .66¾ .65⅝ .65¾\t\tu\t1\n\t\tOats\tMay\t.69 .69¼ .68 .68\t\tu\t1\n\t\tWheat\tDec.\t2.31½ 2.32¼ 2.26 2.28¼\t\tu\t1\n\t\tWheat\tMarch\t2.32 2.33¼ 2.26 2.28\t\tu\t1\n\t\tHogs\t\tTop $15.75\t\tu\t1\n\t\tShelled corn\t\t$1.35\t\tu\t1\n\t\tEar corn\t\t1.30\t\tu\t1\n\t\tOats\t\t.60\t\tu\t1\n\t\tWheat\t\t2.25\t\tu\t1\n\t\tBarley\t\t.75\t\tu\t1\n\t\tEggs\t\t.42\t\tu\t1\n\t\tButter\t\t.45\t\tu\t1\nN\tLIVE STOCK RECEIPTS (counts, not prices): Hogs 33,000, over 2,400, top $15.75; Cattle 2?,000; Sheep 2?,000. RANGE IN PRICES table gives Open/High/Low/Close by month; delivery place not printed, treated as local.",
+ "usage": {
+  "prompt_tokens": 3668,
+  "completion_tokens": 4915,
+  "total_tokens": 8583,
+  "cost": 0.00198948,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00198948,
+   "upstream_inference_prompt_cost": 0.00022008,
+   "upstream_inference_completions_cost": 0.0017694
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4370,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 28.54,
+ "cost": 0.00198948,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85050913_19200823e1_R",
+ "extra": {},
+ "prompt": "v3",
+ "per_zoom": false
+}

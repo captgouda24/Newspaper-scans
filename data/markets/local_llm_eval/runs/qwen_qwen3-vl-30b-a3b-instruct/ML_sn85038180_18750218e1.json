@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.59 0.212 0.962 0.468\tL\tJACKSON MARKETS.\tJackson, O.\tCorrected Wednesday\t\t\n\t\tWheat, 1 bu.\t\t$ 1 10a 15\tper bu\tb\t1\n\t\tCorn,\t\t60a\t65\tper bu\tb\t1\n\t\tOats,\t\t50a\t\tper bu\tb\t1\n\t\tFlax Seed,\t\t1 75a 1 80\tper bu\tb\t1\n\t\tPotatoes,\t\t1 00a 1 20\tper bu\tb\t1\n\t\tWhite Beans,\t\t1 75a 2 25\tper bu\tb\t1\n\t\tApples, green, per bu,\t\ta\t75\tper bu\tb\t1\n\t\tCoal,\t\t07a\t08\tper bu\tb\t1\n\t\tFeathers, 1 lb\t\t60a\t65\tper lb\tb\t1\n\t\tButter,\t\ta\t25\tper lb\tb\t1\n\t\tBacon, Hams,\t\t11a 12½\t\tper lb\tb\t1\n\t\t\" Sides,\t\t11a 12½\t\tper lb\tb\t1\n\t\t\" Shoulders,\t\t10a\t\tper lb\tb\t1\n\t\tLard,\t\t1a\t15\tper lb\tb\t1\n\t\tTallow,\t\t6a\t8\tper lb\tb\t1\n\t\tWool,\t\t28a\t40\tper lb\tb\t1\n\t\tChickens, 1 doz.\t\t2 00a 2 40\tper doz\tb\t1\n\t\tEggs,\t\t20\t\tper doz\tb\t1\n\t\tHay, 1 ton,\t\t17 50a\t\tper ton\tb\t1\n\t\tClover Seed,\t\t10\t\tper lb\tb\t1\nR\t3\t0.6 0.29 0.73 0.52\tL\tJACKSON MARKETS.\tJackson, O.\tCorrected Wednesday\t\t\n\t\tWheat, 1 bu.\t\t$ 1 10a 15\tper bu\tb\t1\n\t\tCorn,\t\t60a\t65\tper bu\tb\t1\n\t\tOats,\t\t50a\t\tper bu\tb\t1\n\t\tFlax Seed,\t\t1 75a 1 80\tper bu\tb\t1\n\t\tPotatoes,\t\t1 00a 1 20\tper bu\tb\t1\n\t\tWhite Beans,\t\t1 75a 2 25\tper bu\tb\t1\n\t\tApples, green, per bu,\t\ta\t75\tper bu\tb\t1\n\t\tCoal,\t\t07a\t08\tper bu\tb\t1\n\t\tFeathers, 1 lb\t\t60a\t65\tper lb\tb\t1\n\t\tButter,\t\ta\t25\tper lb\tb\t1\n\t\tBacon, Hams,\t\t11a 12½\t\tper lb\tb\t1\n\t\t\" Sides,\t\t11a 12½\t\tper lb\tb\t1\n\t\t\" Shoulders,\t\t10a\t\tper lb\tb\t1\n\t\tLard,\t\t1a\t15\tper lb\tb\t1\n\t\tTallow,\t\t6a\t8\tper lb\tb\t1\n\t\tWool,\t\t28a\t40\tper lb\tb\t1\n\t\tChickens, 1 doz.\t\t2 00a 2 40\tper doz\tb\t1\n\t\tEggs,\t\t20\t\tper doz\tb\t1\n\t\tHay, 1 ton,\t\t17 50a\t\tper ton\tb\t1\n\t\tClover Seed,\t\t10\t\tper lb\tb\t1\nN\tNote: Image 1 and Image 3 contain the same \"JACKSON MARKETS\" section with identical content. Image 2 is an advertisement for a grocery store and does not contain market prices.",
+ "usage": {
+  "prompt_tokens": 4422,
+  "completion_tokens": 988,
+  "total_tokens": 5410,
+  "cost": 0.0012561,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0012561,
+   "upstream_inference_prompt_cost": 0.0006633,
+   "upstream_inference_completions_cost": 0.0005928
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 18.36,
+ "cost": 0.0012561,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn85038180_18750218e1",
+ "extra": {}
+}

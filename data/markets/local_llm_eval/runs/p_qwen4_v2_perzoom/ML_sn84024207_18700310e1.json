@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "seconds": 106.32,
+ "cost": 0.0055092000000000006,
+ "provider": "AkashML",
+ "usage": {
+  "prompt_tokens": 5804,
+  "completion_tokens": 14336
+ },
+ "text": "P\t3\nR\t3\t0.49 0.744 0.60 0.87\tD\tCincinnati Market.\tCincinnati\tMarch 7\t\t\nN\tThe only market report on this page is the Cincinnati (big-city) report, recorded as distant with no rows. The rest of the page is local notices and store/medical advertisements, not market reports.\nR\t2\t0.04 0.37 0.86 0.79\tL\tLancaster Markets.\tLancaster\t\t\n\t\tFlour\t\t$6 00@6 40\tbbl.\tu\t1\n\t\tWheat\t\t95@1 00\tbu.\tu\t1\n\t\tCorn\t\t55@60\tbu.\tu\t1\n\t\tRye\t\t65@70\tbu.\tu\t1\n\t\tBarley\t\t100@110\tbu.\tu\t1\n\t\tOats\t\t40\tbu.\tu\t1\n\t\tPotatoes\tnew\t50@60\tbu.\tu\t1\n\t\tOnions\t\t60@80\tbu.\tu\t1\n\t\tButter\t\t28@30\tlb.\tu\t1\n\t\tLard\t\t16@18\tlb.\tu\t1\n\t\tHams\t\t18@20\tlb.\tu\t1\n\t\tSides\t\t16@12\tlb.\tu\t1\n\t\tShoulders\t\t15@10\tlb.\tu\t1\n\t\tTallow\t\t8½@9\tlb.\tu\t1\n\t\tEggs\t\t15\tCoz.\tu\t1\n\t\tHay\t\t10\tton\tu\t1\n\t\tDried Apples\t\t—\tlb.\tu\t1\n\t\tPeaches\t\t10\tlb.\tu\t1\nR\t2\t0.04 0.80 0.86 1.00\tD\tNew York Cattle Market\tNew York\tMarch 7\t\t\nN\tDitto unit marks read as the unit of the line above; Dried Apples price printed as a dash; Sides and Shoulders ranges printed high@low as shown; New York Cattle Market is a distant report, no rows.\nN\tImage 3 is a store advertisement (\"Country Produce WANTED! Highest Market Price Paid\", Tallmadge Block, Main Street, Lancaster, Ohio) printing no prices; no local or distant market report in this issue.",
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84024207_18700310e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": true
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 8\nR\t2\t0.562 0.264 0.705 0.483\tD\tTHE MARKETS.\tDetroit\t\t\t\nR\t8\t0.048 0.0 0.212 0.275\tL\tBELDING MARKETS\tBelding\tCorrected each week on Thursday morning at 10 o'clock.\t\t\n\t\tWheat-red\t\t99\tper bu\tu\t1\n\t\tWheat-white\t\t99\tper bu\tu\t1\n\t\tCorn\t\t76\tper bu\tu\t1\n\t\tOats\t\t55\tper bu\tu\t1\n\t\tFlour\tper cwt\t2 50\tper cwt\tu\t1\n\t\tBeans\t\t2 50\tper bu\tu\t1\n\t\tHay\tbaled per ton\t14 00\tper ton\tu\t1\n\t\tPotatoes\t\t55\tper bu\tu\t1\n\t\tButter\t\t14\tper lb\tu\t1\n\t\tEggs\t\t14\tper doz\tu\t1\n\t\tApples\tper bushel\t50\tper bushel\tu\t1\n\t\tChickens-live\t\t07@08\tper lb\tu\t1\n\t\tDressed Chickens\t\t10\tper lb\tu\t1\n\t\tCattle-live\t\t2 50@4 00\tper lb\tu\t1\n\t\tCattle-dressed\t\t5 00@6 00\tper lb\tu\t1\n\t\tHogs-alive\t\t4 00\tper lb\tu\t1\n\t\tHogs-dressed\t\t5 00@5 50\tper lb\tu\t1\n\t\tHides\t\t4½\tper lb\tu\t1\nN\tImages 1 and 4 show the same Detroit market report; Image 1 also includes East Buffalo (distant) and Grain, Etc. (distant). Image 2 is a duplicate of Image 4. Only Image 8 is local (Belding).",
+ "usage": {
+  "prompt_tokens": 5554,
+  "completion_tokens": 467,
+  "total_tokens": 6021,
+  "cost": 0.00194804,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00194804,
+   "upstream_inference_prompt_cost": 0.00106074,
+   "upstream_inference_completions_cost": 0.0008873
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 16.32,
+ "cost": 0.00194804,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn96076641_19080528e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

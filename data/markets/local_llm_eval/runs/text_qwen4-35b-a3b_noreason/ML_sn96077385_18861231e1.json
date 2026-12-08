@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 8\nR\t1\t0.024 0.675 0.364 0.963\tD\tCHICAGO, NEW YORK, MILWAUKEE, ST. LOUIS\tChicago, New York, Milwaukee, St. Louis\tDec. 1886\t\t\nR\t8\t0.646 0.0 0.829 0.247\tL\tPRICES PAID FOR PRODUCE AT OVID\t\tOvid\t\t\t\n\t\tproduce\tWheat\tper bushel\t70@75\tper bu\tu\t1\n\t\tproduce\tOats\tper bushel\t?00@1.10\tper bu\tu\t0\n\t\tproduce\tCorn\tshelled\tbushel 40@40\tper bu\tu\t0\n\t\tproduce\tCorn\tin ear\tbushel 20c\tper bu\tu\t0\n\t\tproduce\t?bran\tbushel\t?00@1.00\tper bu\tu\t0\n\t\tproduce\tButter\tper lb\t12 to 14\tper lb\tu\t1\n\t\tproduce\tEggs\tper dozen\t10 to 18\tdoz\tu\t0\n\t\tproduce\tPotatoes\tper bushel\t1 20@1 30\tper bu\tu\t0\n\t\tproduce\tApples\tper bushel\t25 to 85\tper bu\tu\t0\n\t\tproduce\tDressed Hogs\t\t4 80@4 85\t\tu\t1\n\t\tproduce\tHams\tlb\t8 to 9\tlb\tu\t0\n\t\tproduce\tLard\tlb\t7 to 8\tlb\tu\t0\n\t\tproduce\tChickens\tper lb\t8 to 9\tlb\tu\t0\n\t\tproduce\tClover Seed\tper bushel\t4 00@4 20\tper bu\tu\t1\nN\tImage 1 contains distant market reports (Chicago, New York, Milwaukee, St. Louis) with grain and provision prices; these are noted as distant. Image 8 contains a local Ovid, Michigan produce price list. OCR is very noisy throughout; many prices are uncertain.",
+ "usage": {
+  "prompt_tokens": 2639,
+  "completion_tokens": 490,
+  "total_tokens": 3129,
+  "cost": 0.00033474,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00033474,
+   "upstream_inference_prompt_cost": 0.00015834,
+   "upstream_inference_completions_cost": 0.0001764
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 3.98,
+ "cost": 0.00033474,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn96077385_18861231e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.12 0.56 0.23 0.62\tD\tNEW YORK.\tNew York\t\t\t\nR\t1\t0.12 0.62 0.23 0.665\tD\tCHICAGO.\tChicago\t\t\t\nR\t1\t0.12 0.665 0.23 0.685\tD\tCINCINNATI.\tCincinnati\t\t\t\nR\t1\t0.12 0.685 0.23 0.71\tD\tST. LOUIS.\tSt. Louis\t\t\t\nR\t1\t0.12 0.71 0.23 0.725\tD\tMILWAUKEE.\tMilwaukee\t\t\t\nR\t1\t0.12 0.725 0.23 0.731\tD\tDETROIT.\tDetroit\t\t\t\nR\t1\t0.12 0.731 0.23 0.738\tD\tTOLEDO.\tToledo\t\t\t\nR\t1\t0.12 0.738 0.23 0.746\tD\tCLEVELAND.\tCleveland\t\t\t\nR\t1\t0.12 0.746 0.23 0.752\tD\tBUFFALO.\tBuffalo\t\t\t\nR\t1\t0.12 0.752 0.23 0.762\tD\tEAST LIBERTY.\tEast Liberty (Pittsburgh)\t\t\t\nN\tThe \"THE MARKETS\" column contains only big-city reports. East Liberty is the Pittsburgh stock yard and is treated as distant. The bboxes are rough estimates because the page ticks were hard to read. The rest of the image is an article (\"A Present to the Man He Robbed\") and unrelated text.",
+ "seconds": 21.12,
+ "cost": 0.03125,
+ "finish": "end_turn",
+ "usage": {
+  "prompt_tokens": 3264,
+  "completion_tokens": 2472
+ },
+ "provider": "claude-cli",
+ "error": null,
+ "model": "sonnet",
+ "id": "ML_sn84038485_18750722e1",
+ "effort": "medium"
+}

@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.645 0.025 0.79 0.975\tL\tMARKETS. Wichita, Wholesale and Retail Prices Current.\tWichita\t\t\tPrinted in two price columns (apparently wholesale and retail, not labelled in the visible crop). Only the part of the list from COFFEE to WINES AND LIQUORS was readable at detail. Later sections (spices, preserved fruits, hides, boots and shoes, oils, building material, lumber, cotton, feathers, dry goods) were too small to read and are not transcribed.\n\tCOFFEE\tRio\t\t23@25¼ | 25@28\tper lb\tu\t1\n\tCOFFEE\tJava\t\t35@— | 40@40?\tper lb\tu\t0\n\tCOFFEE\tGround Coffee\t\t25@28 | 30@35\tper lb\tu\t1\n\tSUGAR\tNew Orleans\t\t10 | 12½\tper lb\tu\t1\n\tSUGAR\tNew York C.\t\t11½ | 13½\tper lb\tu\t1\n\tSUGAR\tWhite Coffee A\t\t12½ | 14\tper lb\tu\t1\n\tSUGAR\tPowdered and Crushed\t\t16\tper lb\tu\t1\n\tSUGAR\tMaple\t\t14½ | 25½\tper lb\tu\t0\n\tFLOUR\tChoice\t\t3 25\tper cwt\tu\t1\n\tFLOUR\tXXX\t\t2 75\tper cwt\tu\t1\n\tFLOUR\tSpring\t\t@2 60\tper cwt\tu\t1\n\tFLOUR\tX\t\t@2 50\tper cwt\tu\t1\n\tFLOUR\tCorn Meal\t\t@2 50\tper cwt\tu\t1\n\tROPE\tManilla\t\t17 | 20\tper lb\tu\t1\n\tTOBACCO\tNatural Leaf\t\t1 20\tper lb\tu\t1\n\tTOBACCO\tNo. 1\t\t1 05\tper lb\tu\t1\n\tTOBACCO\tDark sweet\t\t75@95\tper lb\tu\t1\n\tTOBACCO\tSmoking\t\t40@1 70\tper lb\tu\t1\n\tCATTLE—WHOLESALE\tBeef cattle\tgross\t2 50@4 00\t\tu\t1\n\tCATTLE—WHOLESALE\tPork\tlive\t3 50@4 00\t\tu\t1\n\tCATTLE—WHOLESALE\tSheep\t\t2 00@4 00\t\tu\t1\n\tCATTLE—WHOLESALE\tVeal calf\teach\t5 00@7 00\t\tu\t1\n\tGRAIN, ETC.\tWheat\tFall\t1 50\t\tu\t1\n\tGRAIN, ETC.\tCorn\t\t80 | 85\tper bushel\tu\t1\n\tGRAIN, ETC.\tOats\t\t75 | 75\t\tu\t1\n\tGRAIN, ETC.\tHay\t\t\tper ton\tu\t1\n\tGRAIN, ETC.\tHay\t\t5 00\tper ton\tu\t1\n\tCOUNTRY PRODUCE, MEATS, FOWL, AND FRESH FISH\tApples\t\t1 50@2 00\t\tu\t1\n\tCOUNTRY PRODUCE, MEATS, FOWL, AND FRESH FISH\tButter\t\t25 | 35\t\tu\t1\n\tCOUNTRY PRODUCE, MEATS, FOWL, AND FRESH FISH\tCabbage\tper head\t12½ | 25\t\tu\t0\n\tCOUNTRY PRODUCE, MEATS, FOWL, AND FRESH FISH\tNew Potatoes\tper bushel\t1 50 | 2 00\t\tu\t1\n\tCOUNTRY PRODUCE, MEATS, FOWL, AND FRESH FISH\tSpring Chickens\tper dozen\t2 50@3 50\t\tu\t1\n\tCOUNTRY PRODUCE, MEATS, FOWL, AND FRESH FISH\tButter\tchoice\t25 | 30\tper lb\tu\t1\n\tCOUNTRY PRODUCE, MEATS, FOWL, AND FRESH FISH\tEggs\t\t20 | 30\tper dozen\tu\t1\n\tCOUNTRY PRODUCE, MEATS, FOWL, AND FRESH FISH\tOnions\t\t2 50 | 2 50\tper bushel\tu\t1\n\tCOUNTRY PRODUCE, MEATS, FOWL, AND FRESH FISH\tNavy Beans\t\t3 25 | 3 50\t\tu\t1\n\tCOUNTRY PRODUCE, MEATS, FOWL, AND FRESH FISH\tBuffalo dried\t\t10 | 12\t\tu\t1\n\tCOUNTRY PRODUCE, MEATS, FOWL, AND FRESH FISH\tLard\t\t15 | 20\t\tu\t1\n\tCOUNTRY PRODUCE, MEATS, FOWL, AND FRESH FISH\tTurkeys\tdressed\t1 60\t\tu\t0\nN\tPrinted values with two columns are given as \"first | second\" in price_text. The Hay line appears twice because I split the label and price; ignore the empty duplicate. Other sections (soap, fish, syrup, dried fruits, nuts, candles, wines) are wholesale/retail grocery prices, not farm produce, and were left out. Image 2 is too low-resolution to read the lower sections.",
+ "seconds": 18.63,
+ "cost": 0.03492,
+ "finish": "end_turn",
+ "usage": {
+  "prompt_tokens": 3910,
+  "completion_tokens": 2710
+ },
+ "provider": "claude-cli",
+ "error": null,
+ "model": "sonnet",
+ "id": "ML_sn85032573_18750311e1_R",
+ "effort": "medium"
+}

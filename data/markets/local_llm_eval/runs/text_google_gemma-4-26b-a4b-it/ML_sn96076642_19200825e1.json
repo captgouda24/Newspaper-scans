@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.541 0.745 0.708 0.850\tL\tBalding Market\tBalding\t \tQuotations (Frank O'Bryon) (J. DeVlicpcr & Son)\n\t\tButter Fat\t\t.00\t\tper\t\t1\n\t\tButter\t\t.40\t\tper\t\t1\n\t\tHogs, alive\t\t1VA-1VA\t\t1\n\t\tHogs dressed\t\t18-1'J\t\t1\n\t\tBeef, alive\t\t6-11\t\t1\n\t\tVeal Calves, alive\t\t10-12\t\t1\n\t\tLambs, alive\t\t12-13\t\t1\n\t\tLive Hens\t\t22\t\t1\n\t\tWheat, No. 1, Red\t\t2.37\t\t1\n\t\tWheat, No. 2, White\t\t2.35\t\t1\n\t\tRye\t\t1.70\t\t1\n\t\tOats\t\t.75\t\t1\n\t\tBeans\t\t5.00\t\t1\n\t\tHay\t\t1.90\t\t1\n\t\tStraw\t\t.90\t\t1\n\t\tBran\t\t3.75\tper cwt\t1\n\t\tMiddlings\t\t4.00\tper cwt\t1\n\t\tCornmean\t\t4.50\tper cwt\t1\n\t\tCorn and oats\t\t4.50\tper cwt\t1\n\t\tGround Oats\t\t4.50\t\t1\nN\tOCR \"Balding\" likely \"Belding\"; \"Cornmean\" likely \"Cornmeal\"; \"1VA-1VA\" and \"18-1'J\" are noisy price text.",
+ "usage": {
+  "prompt_tokens": 1565,
+  "completion_tokens": 364,
+  "total_tokens": 1929,
+  "cost": 0.0001689885,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001689885,
+   "upstream_inference_prompt_cost": 8.54505e-05,
+   "upstream_inference_completions_cost": 8.3538e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 1.61,
+ "cost": 0.0001689885,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn96076642_19200825e1",
+ "extra": {},
+ "input": "ocr_text"
+}

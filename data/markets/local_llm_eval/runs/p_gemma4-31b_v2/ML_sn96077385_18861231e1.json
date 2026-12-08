@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 8\nR\t1\t0.02 0.25 0.36 0.50\tD\tCHICAGO\tChicago\t\t\nR\t1\t0.02 0.25 0.36 0.50\tD\tNEW YORK\tNew York\t\t\nR\t1\t0.02 0.25 0.36 0.50\tD\tMILWAUKEE\tMilwaukee\t\t\nR\t1\t0.02 0.25 0.36 0.50\tD\tST. LOUIS\tSt. Louis\t\t\nR\t8\t0.00 0.05 0.83 0.25\tL\tTHE MARKETS.\tOwosso\tFriday Morning\t\t\n\t\tWheat\t\t\t70@75\t\tu\t1\n\t\tOats\t\t\t30@1\t\tu\t1\n\t\tCorn\tshelled\t40@11\t\tu\t1\n\t\tCorn\tin ear\t20@22\t\tu\t1\n\t\tBeans\t\t\t60@1 00\t\tu\t1\n\t\tButter\t\t\t12@14\t\tu\t1\n\t\tEggs\t\t\t16@18\t\tu\t1\n\t\tPotatoes\t\t\t20@39\t\tu\t1\n\t\tApples\t\t\t25@35\t\tu\t1\n\t\tDressed Hogs\t\t\t4 80@4 95\t\tu\t1\n\t\tHams\t\t\t8@9\t\tu\t1\n\t\tLard\t\t\t7@8\t\tu\t1\n\t\tChickens\t\t\t5@6\t\tu\t1\n\t\tClover Seed\t\t\t4 00@4 20\t\tu\t1",
+ "usage": {
+  "prompt_tokens": 1778,
+  "completion_tokens": 392,
+  "total_tokens": 2170,
+  "cost": 0.00030433,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1024,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00030433,
+   "upstream_inference_prompt_cost": 0.00017105,
+   "upstream_inference_completions_cost": 0.00013328
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 4.31,
+ "cost": 0.00030433,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn96077385_18861231e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

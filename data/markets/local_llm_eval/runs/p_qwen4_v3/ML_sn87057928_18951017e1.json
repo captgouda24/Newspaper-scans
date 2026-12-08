@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.62 0.09 0.77 0.12\tL\tMARKETS TODAY\t\t\t\tShort local market item; town not named.\n\t\tOats\t\t\t13 cts\t\tu\t1\n\t\twheat\t\t\t30 cts. to 40 cts\t\tu\t1\n\t\tbarley\t\t\t10 cts. to 18 cts\t\tu\t1",
+ "usage": {
+  "prompt_tokens": 2134,
+  "completion_tokens": 4629,
+  "total_tokens": 6763,
+  "cost": 0.00179448,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00179448,
+   "upstream_inference_prompt_cost": 0.00012804,
+   "upstream_inference_completions_cost": 0.00166644
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4528,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 44.52,
+ "cost": 0.00179448,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87057928_18951017e1",
+ "extra": {},
+ "prompt": "v3",
+ "per_zoom": false
+}

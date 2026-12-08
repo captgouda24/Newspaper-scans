@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t1\t0.11 0.81 0.20 0.86\tD\tTHE MARKETS. NEW YORK.\tNew York\t\t\t\nR\t1\t0.11 0.86 0.20 0.93\tD\tCHICAGO.\tChicago\t\t\t\nR\t1\t0.11 0.93 0.20 0.95\tD\tEAST LIBERTY.\tEast Liberty\t\t\t\nR\t1\t0.21 0.52 0.30 0.58\tD\t\tSt. Louis\t\t\tin a paragraph: \"The latest reports from St. Louis give the following as the current prices for leading staples\"\nR\t2\t0.21 0.90 0.32 0.97\tL\tToledo Market.\tToledo\t\t\tThe paper is the Toledo Chronicle of Toledo, Iowa, and the page names Toledo, Grinnell and Columbia Township. The prices are local-level (eggs 10, corn 15-25), so this is Toledo, Iowa, not Toledo, Ohio.\n\t\tCattle\t\t3.00@4.00\t\t\tu\t1\n\t\tHogs\tLive\t6.50@7.30\tper cwt\tu\t1\n\t\tWheat\tNo. 1\t75@\t\tu\t1\n\t\tWheat\tNo. 2\t70@\t\tu\t1\n\t\tWheat\tNo. 3\t55@\t\tu\t1\n\t\tWheat\tRejected\t40@\t\tu\t1\n\t\tBarley\tNo. 2\t40@\t\tu\t1\n\t\tBarley\tNo. 3\t?0@\t\tu\t1\n\t\tBarley\tRejected\t10@\t\tu\t1\n\t\tOats\t\t20@\t\tu\t1\n\t\tFlax Seed\t\t1.15@\t\tu\t1\n\t\tNew Corn\t\t20@\t\tu\t1\n\t\tCorn\tShelled\t25@\t\tu\t1\n\t\tCorn\tIn the ear\t15@\t\tu\t1\n\t\tOnions\t\t75@\t\tu\t1\n\t\tPotatoes\t\t35@\t\tu\t1\n\t\tButter\t\t15@\tper lb\tu\t1\n\t\tLard\t\t20@\tper lb\tu\t1\n\t\tEggs\t\t10@?\tDoz\tu\t1\nN\tThe Toledo Barley No. 3 price reads like \"80@\", but its first digit is unclear, so it is recorded as ?. The end of the Eggs price is unclear. The St. Louis prices sit inside a news paragraph on page 1 (image 2). Page 1 also has a paragraph on the Iowa corn crop, which is crop statistics and was skipped.",
+ "seconds": 21.49,
+ "cost": 0.06472,
+ "finish": "end_turn",
+ "usage": {
+  "prompt_tokens": 6624,
+  "completion_tokens": 1911
+ },
+ "provider": "claude-cli",
+ "error": null,
+ "model": "opus",
+ "id": "ML_sn84038485_18760316e1",
+ "effort": "medium"
+}

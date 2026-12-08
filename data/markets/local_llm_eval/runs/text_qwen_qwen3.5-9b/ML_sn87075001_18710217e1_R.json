@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.041 0.652 0.041 0.652\tL\tWe have uo change to note in the home markets.\tHome markets\tNo date\tWe have uo change to note in the home markets. Butter is retailing at 20 cents per pound; eggs at 20 en ts per dozen ; wheat is worth $1.10 at the ;mills. ' Flow $5.50 a barrel and f 1.75 a sack\"; corn is not to. be had at any price, and potatoes are retailing at f I a J bushel, or 30 cuts a peck. Groceries, Pork and Bee'' are at the old prices.\tButter\tButter\t\t20\tper pound\t\t1\n\t1\t0.041 0.652 0.041 0.652\tL\tWe have uo change to note in the home markets.\tHome markets\tNo date\tWe have uo change to note in the home markets. Butter is retailing at 20 cents per pound; eggs at 20 en ts per dozen ; wheat is worth $1.10 at the ;mills. ' Flow $5.50 a barrel and f 1.75 a sack\"; corn is not to. be had at any price, and potatoes are retailing at f I a J bushel, or 30 cuts a peck. Groceries, Pork and Bee'' are at the old prices.\tEggs\t\t20\tper dozen\t\t1\n\t1\t0.041 0.652 0.041 0.652\tL\tWe have uo change to note in the home markets.\tHome markets\tNo date\tWe have uo change to note in the home markets. Butter is retailing at 20 cents per pound; eggs at 20 en ts per dozen ; wheat is worth $1.10 at the ;mills. ' Flow $5.50 a barrel and f 1.75 a sack\"; corn is not to. be had at any price, and potatoes are retailing at f I a J bushel, or 30 cuts a peck. Groceries, Pork and Bee'' are at the old prices.\tWheat\t\t1.10\tper bu\t\t1\n\t1\t0.041 0.652 0.041 0.652\tL\tWe have uo change to note in the home markets.\tHome markets\tNo date\tWe have uo change to note in the home markets. Butter is retailing at 20 cents per pound; eggs at 20 en ts per dozen ; wheat is worth $1.10 at the ;mills. ' Flow $5.50 a barrel and f 1.75 a sack\"; corn is not to. be had at any price, and potatoes are retailing at f I a J bushel, or 30 cuts a peck. Groceries, Pork and Bee'' are at the old prices.\tCorn\t\t?\tper bu\t\t1\n\t1\t0.041 0.652 0.041 0.652\tL\tWe have uo change to note in the home markets.\tHome markets\tNo date\tWe have uo change to note in the home markets. Butter is retailing at 20 cents per pound; eggs at 20 en ts per dozen ; wheat is worth $1.10 at the ;mills. ' Flow $5.50 a barrel and f 1.75 a sack\"; corn is not to. be had at any price, and potatoes are retailing at f I a J bushel, or 30 cuts a peck. Groceries, Pork and Bee'' are at the old prices.\tPotatoes\t\t1\tper bu\t\t1\nR\t2\t0.371 0.993 0.371 0.993\tD\tMARKETS.\tChicago\t\t\t\nN\t1\tOCR text is extremely noisy and fragmented; many words are garbled (e.g., \"Thb Pittsburgh Christian Advo\", \"seeotne mighty\", \"Bfft little\"). The market section mentions \"home markets\" but provides no specific town name, only general retail prices.\nN\t2\tRegion contains distant market reports for New York, Chicago, Cincinnati, St. Louis, and Milwaukee. OCR is very noisy with many misread characters (e.g., \"Beeves\", \"Hoos\", \"Bfttkr\").",
+ "usage": {
+  "prompt_tokens": 3450,
+  "completion_tokens": 1027,
+  "total_tokens": 4477,
+  "cost": 0.000411644,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000411644,
+   "upstream_inference_prompt_cost": 0.00028635,
+   "upstream_inference_completions_cost": 0.000125294
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 8.83,
+ "cost": 0.000411644,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn87075001_18710217e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

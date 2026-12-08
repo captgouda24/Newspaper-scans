@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.041 0.359 0.187 0.652\tL\tHOME MARKETS.\t\t\t\"We have no change to note in the home markets.\"\t\n\t\tRetail\tButter\t\tno grade\t20 cents\tper pound\tu\t1\n\t\tRetail\tEggs\t\tno grade\t20 cents\tper dozen\tu\t1\n\t\tWholesale\tWheat\t\tat the mills\t$1.10\tper bu\tu\t1\n\t\tRetail\tFloor\t\tno grade\t$5.50\tper barrel\tu\t1\n\t\tRetail\tBran\t\tno grade\t$1.75\tper sack\tu\t1\n\t\tRetail\tPotatoes\t\tno grade\t$4\tper bushel\tu\t1\n\t\tRetail\tPotatoes\t\tno grade\t30 cents\tper peck\tu\t1\nR\t2\t0.371 0.638 0.522 0.993\tD\tMARKETS — NEW YORK\tNew York\t\t\t\nR\t2\t0.371 0.638 0.522 0.993\tD\tMARKETS — CHICAGO\tChicago\t\t\t\nR\t2\t0.371 0.638 0.522 0.993\tD\tMARKETS — CINCINNATI\tCincinnati\t\t\t\nR\t2\t0.371 0.638 0.522 0.993\tD\tMARKETS — ST. LOUIS\tSt. Louis\t\t\t\nR\t2\t0.371 0.638 0.522 0.993\tD\tMARKETS — MILWAUKEE\tMilwaukee\t\t\t\nN\tImage 1 is a local news item containing a short \"home markets\" paragraph with retail and mill prices; the town name is not given in this region. Corn noted as unavailable at any price; groceries, pork and beef at old prices (no figures). Image 2 contains distant city market reports for New York, Chicago, Cincinnati, St. Louis, and Milwaukee, plus various advertisements and a serialized story.",
+ "usage": {
+  "prompt_tokens": 3461,
+  "completion_tokens": 481,
+  "total_tokens": 3942,
+  "cost": 0.00038082,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00038082,
+   "upstream_inference_prompt_cost": 0.00020766,
+   "upstream_inference_completions_cost": 0.00017316
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 5.02,
+ "cost": 0.00038082,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87075001_18710217e1_R",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

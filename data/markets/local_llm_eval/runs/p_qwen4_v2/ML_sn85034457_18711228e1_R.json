@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.18 0.80 0.34 0.96\tD\tCINCINNATI MARKETS.\tCincinnati\tFrom daily Enq'r of Wednesday, Dec. 12th\t\t\nR\t3\t0.30 0.40 0.46 0.53\tL\tEATON MARKET.\tEaton\t\tRevised weekly by George Lockwood, Wholesale and Retail Dealer in Family Groceries and Fine Teas\t\n\t\tFlour\t\t6 50\tper bbl\tb\t1\n\t\tFlour\t\t6 75\tper bbl\ts\t1\n\t\tPotatoes\t\t80\tper bushel\ts\t1\n\t\tWheat\t\t1 23\t\tb\t1\n\t\tCorn\t\t85\t\tb\t1\n\t\tClover Seed\t\t6 20\t\tb\t1\n\t\tButter\t\t18\tper lb\tb\t1\n\t\tButter\t\t20\tper lb\ts\t1\n\t\tLard\t\t7\tper lb\tb\t1\n\t\tLard\t\t10\tper lb\ts\t1\n\t\tEggs\t\t25\tper doz\tb\t1\n\t\tEggs\t\t25\tper doz\ts\t1\n\t\tMolasses\t\t25\tper quart\ts\t1\n\t\tNew Orleans\t\t25\tper quart\ts\t1\n\t\tSyrup\t\t30@25\t\tb\t1\n\t\tSugar\t\t12½@16¼\tper lb\tb\t0\n\t\tCorn Meal\t\t1½\tper lb\ts\t1\n\t\tTea\t\t1 60@2 00\tper lb\tb\t1\n\t\tSalt\t\t3 00\tper bbl\ts\t1\n\t\tMackerel\tsingle\t10@16\t\tb\t1\n\t\tMackerel\tby the kit\t2 00\t\tb\t1\n\t\tWhite fish\tsingle\t12½\t\tb\t1\n\t\tHay\t\t14 00\tper ton\ts\t1\n\t\tChickens\t\t$1,75@$3,00\tpr doz\tu\t1\n\t\tTurkeys\t\t75@1,00\t\tu\t1\n\t\tDucks\t\t$3,00\tpr doz\tu\t1\nR\t4\t0.43 0.55 0.59 0.86\tD\tThe Markets.\tChicago, New York, Cincinnati, St. Louis, Milwaukee, Toledo\t\t\nN\tImages 1 and 2 are both page 3; Cincinnati and \"The Markets\" (Chicago/NY/etc.) are big-city distant reports, recorded with no rows. Eaton Market is the local report with buying/selling columns.",
+ "usage": {
+  "prompt_tokens": 3944,
+  "completion_tokens": 6507,
+  "total_tokens": 10451,
+  "cost": 0.00257916,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00257916,
+   "upstream_inference_prompt_cost": 0.00023664,
+   "upstream_inference_completions_cost": 0.00234252
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5881,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 18.85,
+ "cost": 0.00257916,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85034457_18711228e1_R",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

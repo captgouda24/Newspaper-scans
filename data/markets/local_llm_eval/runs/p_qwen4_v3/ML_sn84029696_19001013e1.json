@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.12 0.17 0.88 0.29\tD\tKansas City.\tKansas City\t\t\t\nR\t1\t0.12 0.28 0.88 0.34\tD\tChicago.\tChicago\t\t\t\nR\t1\t0.12 0.34 0.88 0.39\tD\tSt. Louis Live Stock.\tSt. Louis\t\t\t\nR\t1\t0.12 0.39 0.88 0.45\tD\tCotton.\tLiverpool, New York, Galveston\t\t\t\nR\t1\t0.12 0.45 0.88 0.58\tL\tWichita Grain.\tWichita\t\t\tWichita not in distant-city list; recorded as local per rule (town/nearby); figures faint\n\t\tWheat\tNov\t77? 77? 76?@? 76? 77?@?\t\tu\t0\n\t\tWheat\tDec\t77? 78? 77? 77? 78?@?\t\tu\t0\n\t\tCorn\tNov\t37? 37?@? 37?@? 37?@? 37?@?\t\tu\t0\n\t\tCorn\tDec\t34? 35?? 34? 35? 34?\t\tu\t0\n\t\tOats\tNov\t22? 22? 22? 2? 22?\t\tu\t0\n\t\tOats\tDec\t2? 22? 22? 2? 22?\t\tu\t0\n\t\tWheat\tDecember\t78?\t\tu\t0\n\t\tCorn\tDecember\t38?\t\tu\t0\nR\t1\t0.12 0.58 0.88 0.65\tL\tWichita Live Stock.\tWichita\t\t\t123 head sold; recorded as local per rule\n\t\tHogs\t\t4 65 @ 5 02?\t\tu\t1\n\t\tCattle\t\t@ \t\tu\t0\nR\t1\t0.12 0.65 0.88 0.73\tD\tChicago Live Stock.\tChicago\t\t\t\nN\tWichita Grain table fractions too faint to transcribe reliably (digits marked ?); locality of Wichita uncertain, recorded as local per rule. Cotton report lists distant ports (Liverpool, New York, Galveston), noted only.",
+ "usage": {
+  "prompt_tokens": 2042,
+  "completion_tokens": 8395,
+  "total_tokens": 10437,
+  "cost": 0.00628944,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00628944,
+   "upstream_inference_prompt_cost": 0.00024504,
+   "upstream_inference_completions_cost": 0.0060444
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7820,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 49.1,
+ "cost": 0.00628944,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84029696_19001013e1",
+ "extra": {},
+ "prompt": "v3",
+ "per_zoom": false
+}

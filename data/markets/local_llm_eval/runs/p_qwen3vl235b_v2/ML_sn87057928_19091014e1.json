@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t5\nN\tOnly a store ad for coats and a poultry buying ad; no market report with prices for farm produce, livestock, etc. The poultry ad says \"Highest Prices Paid\" but does not list any specific prices or grades, so it is not a market report under the rules.",
+ "usage": {
+  "prompt_tokens": 3042,
+  "completion_tokens": 62,
+  "total_tokens": 3104,
+  "cost": 0.00057368,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 992,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00057368,
+   "upstream_inference_prompt_cost": 0.00051912,
+   "upstream_inference_completions_cost": 5.456e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 6.08,
+ "cost": 0.00057368,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn87057928_19091014e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

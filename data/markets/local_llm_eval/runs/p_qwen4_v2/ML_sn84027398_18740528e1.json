@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.39 0.52 0.51 0.63\tL\tTipton Market.\tTipton\tTIPTON, May 20th, 1874.\t\t\n\t\tWheat\t\t@ $1 00\t\tu\t1\n\t\tOats\t\t35@40\t\tu\t1\n\t\tCorn\t\t40@45\t\tu\t1\n\t\tBarley\t\t80@100\t\tu\t1\n\t\tRye\t\t80\t\tu\t1\n\t\tTimothy Seed\t\t2 00@2 25\t\tu\t1\n\t\tClover\t\t@ 7 00\t\tu\t1\n\t\tBlue Grass\t\t1 75@2 00\t\tu\t1\n\t\tCattle\t\t5 00@5 50\t\tu\t1\n\t\tHogs\t\t4 00@4 50\t\tu\t1\n\t\tFlour\tat retail\t$1 75 1 80\tper sack\tu\t1\n\t\tCorn meal\t\t45\t\tu\t1\n\t\tButter\t\t15@\t\tu\t1\n\t\tEggs\t\t8@\t\tu\t1\nR\t1\t0.39 0.62 0.51 0.69\tL\tMuscatine Market.\tMuscatine\tMUSCATINE, May 10th, 1874.\t\t\n\t\tWheat\tnew\t$1 10@1 12\t\tu\t1\n\t\tCorn\t\t50@55\t\tu\t1\n\t\tRye\t\t75@80\t\tu\t1\n\t\tOats\t\t47@48\t\tu\t1\n\t\tBarley\t\t100@$125\t\tu\t1\n\t\tLard\t\t9@11\t\tu\t1\n\t\tPotatoes\tnew\t@ 1 50\t\tu\t1\n\t\tHogs\tlive\t4 75@\t\tu\t1\nR\t1\t0.39 0.68 0.51 0.73\tL\tDavenport Market.\tDavenport\tDAVENPORT, May 20 1874.\t\t\n\t\tWheat\tnew\t1 08@1 08\t\tu\t1\n\t\tCorn\t\t50@55\t\tu\t1\n\t\tOats\t\t50@52\t\tu\t1\n\t\tBarley\t\t70@80\t\tu\t1\n\t\tRye\t\t60 70\t\tu\t1\n\t\tPotatoes\t\t1 30@1 60\t\tu\t1\nR\t1\t0.39 0.73 0.51 0.78\tD\tChicago Market.\tChicago\tCHICAGO, May 20, 1874.\t\t\nN\tWeekly Market Review heading above Tipton Market; Tipton wheat printed '@ $1 00' with no low price; Clover, Butter, Eggs, Muscatine potatoes and hogs show only one price with @; Muscatine date reads May 10th, 1874; Davenport and Muscatine treated as local (nearby towns).",
+ "usage": {
+  "prompt_tokens": 2182,
+  "completion_tokens": 14390,
+  "total_tokens": 16572,
+  "cost": 0.00531132,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00531132,
+   "upstream_inference_prompt_cost": 0.00013092,
+   "upstream_inference_completions_cost": 0.0051804
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 13646,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 57.92,
+ "cost": 0.00531132,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027398_18740528e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

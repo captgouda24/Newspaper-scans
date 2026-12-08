@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.682 0.314 0.966 0.581\tL\tCRESCO MARKETS\tCresco\tCorrected each issue.\t\t\n\tGRAIN\tWheat\tNo. 2\t?\tper bu\tu\t0\n\tGRAIN\tOats\t?\t?\tper bu\tu\t0\n\tGRAIN\tCorn\t?\t?\tper bu\tu\t0\n\tLIVE STOCK\tHogs\t?\t3.20@?\tper cwt\tu\t0\n\tLIVE STOCK\tBeef on foot\tSteers\t14.00@4.40\tper cwt\tu\t0\n\tDAIRY\tChoice Dairy Butter\t?\t13@?\tper lb\tu\t0\n\tDAIRY\tChoice Creamery Butter\t?\t15@?\tper lb\tu\t0\n\tDAIRY\tUnsalted Butter\t?\t11@?\tper lb\tu\t0\n\tDAIRY\tCream\t?\t?\tper inch\tu\t0\n\tPRODUCE\tPotatoes\t?\t1.30\tper bu\tu\t0\n\tPRODUCE\tOnions\t?\t?\tper bu\tu\t0\n\tPRODUCE\tBeans\t?\t1.00\tper bu\tu\t0\n\tPRODUCE\tHay\ttame\t?@?\tper ton\tu\t0\n\tPRODUCE\tHay\twild\t?\tper ton\tu\t0\n\tPRODUCE\tWood\thard, dry\t6.00@4.60\tper cord\tu\t0\n\tPRODUCE\tWood\tsoft, dry\t?\tper cord\tu\t0\nN\tOCR is very noisy; most prices are partially or fully illegible. \"Cream per inch\" likely means \"per inch\" but may be a misread of \"per peck\" or similar. \"Beef on foot Steers\" price range 14.00@4.40 is likely $4.00@$4.40 per cwt but digits are uncertain. \"Clover per cwt\" appears in adjacent column text but is not clearly part of the market table.",
+ "usage": {
+  "prompt_tokens": 1936,
+  "completion_tokens": 470,
+  "total_tokens": 2406,
+  "cost": 0.00028536,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00028536,
+   "upstream_inference_prompt_cost": 0.00011616,
+   "upstream_inference_completions_cost": 0.0001692
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.78,
+ "cost": 0.00028536,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88059319_18951018e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

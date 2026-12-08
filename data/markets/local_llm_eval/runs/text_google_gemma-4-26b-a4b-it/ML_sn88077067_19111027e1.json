@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.78 0.63 0.94 0.87\tL\tCELINA MARKETS\tCelina\tyesterday evening\tThe following were the Quotations for grain, live stock, poultry and produce In tfie Oellina market yestorday evening.\t\n\t\tGRAIN\tWheat\tper bush\t?\tu\t0\n\t\tGRAIN\tCorn\tper 100 lbs\t?\tu\t0\n\t\tGRAIN\tOats\tper bushel\t?\tu\t0\n\t\tGRAIN\tBarley\tper bush\t?\tu\t0\n\t\tGRAIN\tRye\tper bush\t?\tu\t0\n\t\tBRED\tClover\tper bush\t?\tu\t0\n\t\tBRED\tAlfalfa\tper bush\t?\tu\t0\n\t\tBRED\tTimothy\tper bush\t?\tu\t0\n\t\tHAY\tNo. 1 timothy\tper ton\t?\tu\t0\n\t\tHAY\tNo. 1 mixed\tper ton\t?\tu\t0\n\t\tHAY\tNo. 1 clover\tper ton\t?\tu\t0\n\t\tLIVE STOCK\tCattle\tper 100 lbs\t?\tu\t0\n\t\tLIVE STOCK\tVeal calves\tper 100 lbs\t?\tu\t0\n\t\tLIVE STOCK\tHogs\tper 100 lbs\t?\tu\t0\n\t\tPOULTRY\tFowls\tper lb\t7c\tu\t1\n\t\tPOULTRY\tSpring chicks\tper lb\t?\tu\t0\n\t\tPOULTRY\tHens\tper lb\t?\tu\t0\n\t\tPOULTRY\tTurkey hens\tper lb\t8c\tu\t1\n\t\tPOULTRY\tToms\tper lb\t6c\tu\t1\n\t\tPOULTRY\tDucks\tper lb\t?\tu\t0\n\t\tPOULTRY\tGeese\tper lb\t?\tu\t0\n\t\tPOULTRY\tNo. 1 hides\tper lb\t?\tu\t0\n\t\tPRODUCE\tButter\tper lb\t?\tu\t0\n\t\tPRODUCE\tEggs\tper doz.\t?\tu\t0\n\t\tPRODUCE\tLard\tper lb\t?\tu\t0\n\t\tPRODUCE\tTallow\tper lb\t?\tu\t0\n\t\tPRODUCE\tPotatoes, new\tper bushel\t?\tu\t0\nN\tOCR is very noisy; many prices are illegible or contain non-numeric characters.",
+ "usage": {
+  "prompt_tokens": 1723,
+  "completion_tokens": 568,
+  "total_tokens": 2291,
+  "cost": 0.000271694,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000271694,
+   "upstream_inference_prompt_cost": 0.000118334,
+   "upstream_inference_completions_cost": 0.00015336
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 3.06,
+ "cost": 0.000271694,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn88077067_19111027e1",
+ "extra": {},
+ "input": "ocr_text"
+}

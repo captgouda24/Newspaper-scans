@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t5 8 8 8\nR\t8 8\t0.68 0.65 0.84 0.86\tL\tKNOXVILLE MARKETS.\tKnoxville\t\tCorrected weekly by Robert Low, grocer.\tLocal: Knoxville, Marion County, Iowa, the paper's town; OCR of the price column is badly garbled, most prices illegible.\n\t\tApples, dried\t\t?\t\tu\t0\n\t\tBeans\t\t$2 00@3 00\tper bu\tu\t1\n\t\tBeeswax\t\t?\tper lb\tu\t0\n\t\tButter\t\t?\tper lb\tu\t0\n\t\tCheese\t\t?\tper lb\tu\t0\n\t\tChickens\t\t?\t\tu\t0\n\t\tCoffee\t\t?\tper lb\tu\t0\n\t\tCoal oil\t\t?\tper gal\tu\t0\n\t\tCoal\t\t?\tper bu\tu\t0\n\t\tCement\t\t?\tper bbl\tu\t0\n\t\tFish\tCod\t10\t\tu\t1\n\t\tMackerel\t\t8@?\tper lb\tu\t0\n\t\tWhite fish\t\t?\tper lb\tu\t0\n\t\tFlour\t\t?\tper ewt\tu\t0\n\t\tFeathers\t\t?\tper lb\tu\t0\n\t\tHides\tDry\t12\tper lb\tu\t1\n\t\tHides\tGreen\t\t?\tper lb\tu\t0\n\t\tHogs\t\t?\tper ewt\tu\t0\n\t\tLard\t\t?\tper lb\tu\t0\n\t\tMolasses\tSorghum\t50\tper gal\tu\t1\n\t\tSyrup\t\t?\tper gal\tu\t0\n\t\tOnions\t\t?\tper bu\tu\t0\n\t\tOats\t\t?\tper bu\tu\t0\n\t\tPotatoes\tWhite\t\t?\tper bu\tu\t0\n\t\tRaisins\t\t?\t\tu\t0\n\t\tRice\t\t?\tper lb\tu\t0\n\t\tSpring Wheat\t\t?\t\tu\t0\n\t\tSugar\t\t?\t\tu\t0\n\t\tSalt\t\t?\tper bbl\tu\t0\n\t\tTea\t\t?\tper lb\tu\t0\n\t\tTallow\t\t?\tper lb\tu\t0\nR\t8 8\t0.68 0.84 0.85 0.94\tD\tCHICAGO MARKETS.\tChicago\tAug. 6\t\t\nN\tImage 1 (p. 5) is a Lutz & Hgre dry-goods store ad (\"Produce of all kinds wanted every day\") with no prices — skipped. In the Knoxville list the OCR lost most of the price column; only Beans, Fish (Cod), Hides (dry) and Molasses (sorghum) are readable, and even those are doubtful. Garbled fragments (\"cjoz\", \"lisy, per ton\", \"Haiff, per lb\") were not transcribed. Chicago Markets is a big-city report, noted only.",
  "usage": {
   "prompt_tokens": 3202,
-  "completion_tokens": 16000,
-  "total_tokens": 19202,
-  "cost": 0.00595212,
+  "completion_tokens": 10375,
+  "total_tokens": 13577,
+  "cost": 0.00392712,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,21 +14,21 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.00595212,
+   "upstream_inference_cost": 0.00392712,
    "upstream_inference_prompt_cost": 0.00019212,
-   "upstream_inference_completions_cost": 0.00576
+   "upstream_inference_completions_cost": 0.003735
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 9687,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Morph",
- "finish": "length",
- "seconds": 234.13,
- "cost": 0.00595212,
- "error": "empty reply",
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 63.14,
+ "cost": 0.00392712,
+ "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_sn82015854_18750812e1",
  "extra": {},

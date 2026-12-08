@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.064 0.623 0.224 0.989\tL\tMarket Reports.\t\tOctober 21st, 1907\tPrices Paid by Logan Merchants,\t\n\t\tApples\t\t50c to $1.00\t\t1\n\t\tButter\t\t23c\t\t1\n\t\tPotatoes\t\t70c\t\t1\n\t\tHens\t\t8c\t\t1\n\t\tDressed Chickens\t\t12½c\t\t1\n\t\tYoung\t\t10c\t\t1\n\t\tEggs\t\t21c\t\t1\n\t\tWheat\t\t$1.00\t\t1\n\t\tCorn\t\t70c\t\t1\n\t\tNew Corn\t\t55c\t\t1\n\t\tOats\t\t55c\t\t1\n\t\tTimothy hay\t\t12.00\t\t1\n\t\tMixed hay\t\t11.00\t\t1\n\t\tNew straw\t\t5.00\t\t1\n\t\tHogs\t\t6c to 6½\t\t1\n\t\tDressed hogs\t\t7½c to 8c\t\t1\n\t\tSteers\t\t3½c to 4½c\t\t1\n\t\tHeifers\t\t3c to 3½c\t\t1\n\t\tCows\t\t2c to 3c\t\t1\n\t\tBulls\t\t2½ to 3c\t\t1\n\t\tCalves\t\t4 to 5c\t\t1\n\t\tLambs\t\t5c\t\t1\nN\tNo distant markets; all prices are from Logan Merchants, local to the paper’s area.",
+ "usage": {
+  "prompt_tokens": 1869,
+  "completion_tokens": 397,
+  "total_tokens": 2266,
+  "cost": 0.00104119,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00104119,
+   "upstream_inference_prompt_cost": 0.00028689,
+   "upstream_inference_completions_cost": 0.0007543
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 9.92,
+ "cost": 0.00104119,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85038120_19071024e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

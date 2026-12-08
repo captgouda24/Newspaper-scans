@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.477 0.603 0.672 1.0\tD\tMARKET QUOTATIONS\tChicago\t\t3IARKET WUOTATIONS Chicago Cattle common to prime 300 to 550 hogs shipping grades 300 to 450 sheep fair to choice 200 to 423 wheat No 2 red 00c to dxc corn No 2 2Sc to 20c oate No 2 19c to 20c rye No 2 40c to 47c butter choice creamery 20c to 22c eggs fresh 13c to 14c new potatoes 38c to 50c per bushel Indianapolis Cattle shipping 300 to 525 hogs choice light 300 to 450 sheep common to choice 300 to 400 wheat No 2 91c to 93c corn No 2 white 2Sc to 30c oats No 2 white 22c to 24c St Louis Cattle 300 to 525 hogs 300 to 425 sheep 300 to 400 wheat No 2 97c to 99c corn No S yellow 2Gc to 28c oats No 2 white 21c to 23c rye No 2 42c to 44c Cincinnati Cattle 250 to 525 hogs1 300 to 450 sheep 250 to 425 wheat No 2 93c to 95e corn No 2 mixed 29c to 31c oats No 2 mixed 21c to 22c rye No 2 4Gc to 48c Detroit Cattle 250 to 525 hogs 300 to 450 sheep 250 to 400 wheat No 2 93c to 95c corn No 2 yellow 30c to 31c oats No 2 white 22c to 24c rye 47c to 49c Toledo Wheat No 2 red 95c to SMSc corn No 2 mixed 29c to 30c oats No 2 white 18c to 20c rye No 2 47c to 48c clover seed 320 to 330 Milwaukee Wheat No 2 spring S5c to 87c corn No 3 28c to 29c oats No 2 white 21c to 23c rye No 1 47c to 4Sc barley No 2 40c to 43c pork mess 775 to S25 Buffalo Cattle 300 to 550 hogs 300 to 450 sheep 300 to S475 wheat No 2 winter 95c to 9Uc corn No 2 yellow 32c to 33c oats No 2 white 25c to 2fic New York Cattle 300 to 550 hogs 350 to 500 sheep 300 to 450 wheat No 2 red 99c to 100 corn No 2 34c to 35c oats No 2 white 23c to Me butter creamery  loc to -De eggs Westrni Ulc U IS-\tnote\nN\tThe region contains multiple distant market reports (Chicago, Indianapolis, St. Louis, Cincinnati, Detroit, Toledo, Milwaukee, Buffalo, New York) under the heading \"MARKET QUOTATIONS\". No local market reports were found in this image.",
+ "usage": {
+  "prompt_tokens": 2290,
+  "completion_tokens": 893,
+  "total_tokens": 3183,
+  "cost": 0.00035035,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00035035,
+   "upstream_inference_prompt_cost": 0.00017175,
+   "upstream_inference_completions_cost": 0.0001786
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 9.5,
+ "cost": 0.00035035,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn95069778_18971014e1",
+ "extra": {},
+ "input": "ocr_text"
+}

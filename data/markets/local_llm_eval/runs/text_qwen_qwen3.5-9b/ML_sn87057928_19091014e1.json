@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.567 0.793 0.881 1.0\tL\tBRING IN YOUR POULTRY—HIGHEST PRICES PAID.\tE. Bilbarz & Son\t\t\nN\t1\tAd for coats and poultry; no specific market price table or livestock report found.\nN\t1\tOCR noise in coat prices ($22.50, $12.50, $8.75) but these are retail ads, not local market reports.",
+ "usage": {
+  "prompt_tokens": 1259,
+  "completion_tokens": 116,
+  "total_tokens": 1375,
+  "cost": 0.000118649,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000118649,
+   "upstream_inference_prompt_cost": 0.000104497,
+   "upstream_inference_completions_cost": 1.4152e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.65,
+ "cost": 0.000118649,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn87057928_19091014e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.657 0.235 0.784 0.315\tL\tOSKALOOSA MARKETS.\tOskaloosa\tWednesday, Dec. 1880\tCorrected weekly by James McCulloch, proprietor Rock Island Elevator, Oskaloosa, Iowa.\t\n\tGrain\tWheat\tmilling\t75\tper bu\tu\t1\n\tGrain\tWheat\tshippers\t70@80\tper bu\tu\t1\n\tGrain\tOats\tWhite\t25\tper bu\tu\t1\n\tGrain\tCorn\t\t25\tper bu\tu\t1\n\tGrain\t?\t\t?\t\tu\t0\n\tGrain\tBarley\t\t75\tper bu\tu\t1\n\tGrain\tTimothy Hay\t\t?\t\tu\t0\n\tGrain\tClover Seed\t\t?\t\tu\t0\n\tProduce, Vegetables and Fruit\t?\t\t?\tper doz\tu\t0\n\tProduce, Vegetables and Fruit\tBeets\t\t?\tper lb\tu\t0\n\tProduce, Vegetables and Fruit\tCheese\t\t?\tper lb\tu\t0\n\tProduce, Vegetables and Fruit\tPotatoes\t\t30@?\tper bu\tu\t0\n\tProduce, Vegetables and Fruit\tOnions\t\t?\tper bu\tu\t0\n\tProduce, Vegetables and Fruit\tApples\t\t?\tper bu\tu\t0\n\tFlour, Feed, Etc.\tFlour\tBest Kansas brands\t?\t\tu\t0\n\tFlour, Feed, Etc.\tFlour\tMahaska new wheat\t4 00@? 80\t\tu\t1\n\tFlour, Feed, Etc.\tGraham Flour\t\t?\t\tu\t0\n\tFlour, Feed, Etc.\tCorn Meal\t\t?\tper bu\tu\t0\n\tFlour, Feed, Etc.\t?\t\t?\t\tu\t0\nR\t2\t0.657 0.315 0.784 0.355\tL\tOSKALOOSA LIVE STOCK MARKET.\tOskaloosa\t\tcorrected weekly by Johnson & Hawkins\t\n\tLive Stock\tCattle\tSteers\t? 20@4 00\t\tu\t1\n\tLive Stock\tCattle\tCows\t2 00@2 75\t\tu\t1\n\tLive Stock\tHogs\t\t3 50@4 00\t\tu\t1\nR\t2\t0.657 0.355 0.784 0.40\tD\tCHICAGO MARKETS\tChicago\t\t\t\nN\tThe Oskaloosa produce, flour and feed figures are badly garbled in the OCR; only the digits I could trust are given, the rest are marked ? (legible 0). The line between Corn and Barley is unreadable in both name and price, and the last feed item (\"Chosted Peed\") has an unreadable name. Ditto marks in the per-column are rendered as the unit carried down from the line above. Steers price begins with a doubtful figure (printed \"8 20@4 00\"). The Chicago report is a big-city market, recorded as distant with no rows.",
  "usage": {
   "prompt_tokens": 2323,
-  "completion_tokens": 16000,
-  "total_tokens": 18323,
-  "cost": 0.00589938,
+  "completion_tokens": 12267,
+  "total_tokens": 14590,
+  "cost": 0.0045555,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,21 +14,21 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.00589938,
+   "upstream_inference_cost": 0.0045555,
    "upstream_inference_prompt_cost": 0.00013938,
-   "upstream_inference_completions_cost": 0.00576
+   "upstream_inference_completions_cost": 0.00441612
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 11532,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "AkashML",
- "finish": "length",
- "seconds": 34.96,
- "cost": 0.00589938,
- "error": "empty reply",
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 60.34,
+ "cost": 0.0045555,
+ "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_sn84027329_18801230e1",
  "extra": {},

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t3\t0.48 0.70 0.68 0.78\tD\tCHICAGO, November 27, 1872\tChicago\tNovember 27, 1872\tTHE MARKETS\tdistant market in big city\nR\t3\t0.48 0.78 0.68 0.88\tL\tDAVENPORT, November 27, 1872\tDavenport\tNovember 27, 1872\tTHE MARKETS\n\tDAVENPORT\tWheat\tnew\t$ .75@1.08\tper bu\tu\t1\n\tDAVENPORT\tCorn\t\t20@25\tper bu\tu\t1\n\tDAVENPORT\tOats\t\t18@24\tper bu\tu\t1\n\tDAVENPORT\tBarley\t\t25@70\tper bu\tu\t1\n\tDAVENPORT\tRye\t\t48\tper bu\tu\t1\n\tDAVENPORT\tPotatoes\tnew\t15@22\tper bu\tu\t1\nR\t3\t0.48 0.88 0.68 0.95\tL\tMUSCATINE, Nov. 27, 1872\tMuscatine\tNov. 27, 1872\tTHE MARKETS\n\tMUSCATINE\tWheat\tnew\t$ .75@1.00\tper bu\tu\t1\n\tMUSCATINE\tCorn\t\t30@25\tper bu\tu\t1\n\tMUSCATINE\tRye\t\t10@12\tper bu\tu\t1\n\tMUSCATINE\tOats\t\t10@16\tper bu\tu\t1\n\tMUSCATINE\tBarley\t\t40@70\tper bu\tu\t1\n\tMUSCATINE\tLard\t\t7\tper lb\tu\t1\n\tMUSCATINE\tPotatoes\tnew\t30@40\tper bu\tu\t1\n\tMUSCATINE\tHogs, live\t$ 3.25@3.50\tper cwt\tu\t1\nR\t3\t0.48 0.885 0.61 0.982\tL\tSTANWOOD, Nov. 27, 1872\tStanwood\tNov. 27, 1872\tTHE MARKETS\n\tSTANWOOD\tSpring wheat, No. 1\t$1.15\tper bu\tu\t1\n\tSTANWOOD\tSpring wheat, No. 2\t95\tper bu\tu\t1\n\tSTANWOOD\tSpring wheat, No. 3\t85@90\tper bu\tu\t1\n\tSTANWOOD\tCorn in the ear\t18 cts.\tper bu\tu\t1\n\tSTANWOOD\tShelled corn\t20 do\tper bu\tu\t1\n\tSTANWOOD\tOats, No. 2\t16 do\tper bu\tu\t1\n\tSTANWOOD\tRejected Oats\t12 do\tper bu\tu\t1\n\tSTANWOOD\tRye\t40 do\tper bu\tu\t1\n\tSTANWOOD\tBarley, No. 2\t45 do\tper bu\tu\t1\n\tSTANWOOD\tBarley, No. 3\t20 do\tper bu\tu\t1\n\tSTANWOOD\tPotatoes\t25 do\tper bu\tu\t1\n\tSTANWOOD\tTimothy seed\t$2.50\tper bu\tu\t1\n\tSTANWOOD\tLive hogs\t$3.25@4.0\tper cwt\tu\t1",
+ "usage": {
+  "prompt_tokens": 4545,
+  "completion_tokens": 6116,
+  "total_tokens": 10661,
+  "cost": 0.00668665,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 725,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00668665,
+   "upstream_inference_prompt_cost": 0.00118225,
+   "upstream_inference_completions_cost": 0.0055044
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5381,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 197.14,
+ "cost": 0.00668665,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn84027398_18721128e1",
+ "extra": {}
+}

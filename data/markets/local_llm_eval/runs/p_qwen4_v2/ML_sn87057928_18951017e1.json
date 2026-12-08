@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.62 0.10 0.76 0.12\tL\tMARKETS TODAY\t\t\t\t\n\t\t\t\t\n\t\tOats\t\t\t13 cts\t\tu\t1\n\t\tWheat\t\t\t30 cts. to 40 cts\t\tu\t1\n\t\tBarley\t\t\t10 cts. to 18 cts\t\tu\t1\nN\tShort local market note (\"Markets Today\"); town not printed, recorded as local. Rest of page is personal/local news items, no other market reports.",
+ "usage": {
+  "prompt_tokens": 2086,
+  "completion_tokens": 8723,
+  "total_tokens": 10809,
+  "cost": 0.00326544,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00326544,
+   "upstream_inference_prompt_cost": 0.00012516,
+   "upstream_inference_completions_cost": 0.00314028
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8598,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 72.52,
+ "cost": 0.00326544,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87057928_18951017e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

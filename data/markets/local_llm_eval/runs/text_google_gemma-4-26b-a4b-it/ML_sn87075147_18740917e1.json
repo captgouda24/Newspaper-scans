@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.65 0.18 0.78 0.45\tL\tThe following is the market report :\t\t\n\t\tsection\tcommodity_text\tgrade_text\tprice_text\tper_text\tside b/s/u\tlegible\n\t\tproduce\tFlour\tbbl.\t9 8 25\tper bbl\tu\t1\n\t\tproduce\tWheat\tbush\t1 40\tper bush\tu\t1\n\t\tproduce\tCorn\t\"\t50 55\t\"\tu\t1\n\t\tproduce\tOats\t\"\t35\t\"\tu\t1\n\t\tproduce\tPotatoes\t\"\t1 00\t\"\tu\t1\n\t\tproduce\tBran\t\"\t10\t\"\tu\t1\n\t\tproduce\tShip Stuff\t\"\t25\t\"\tu\t1\n\t\tproduce\tButter\t1Mb\t1 15\t\"\tu\t1\n\t\tproduce\tEggs\tfdo\t8\t\"\tu\t1\n\t\tproduce\tFlax Seed\tbush\t1 00\t\"\tu\t1\n\t\tproduce\tDried Apples\tbush\t1 00\t\"\tu\t1\n\t\tproduce\tTimothy Seed\tbush\t3 25\t\"\tu\t1\n\t\tproduce\tDried Peaches\tbush\t1 50\t\"\tu\t1\n\t\tproduce\tBeans\tbush\t75I 00\t\"\tu\t1\nN\tThe report does not name the town, but mentions Garnett, Kansas and local residents; assumed local.",
+ "usage": {
+  "prompt_tokens": 1566,
+  "completion_tokens": 357,
+  "total_tokens": 1923,
+  "cost": 0.0002637,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002637,
+   "upstream_inference_prompt_cost": 0.0001566,
+   "upstream_inference_completions_cost": 0.0001071
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 2.42,
+ "cost": 0.0002637,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn87075147_18740917e1",
+ "extra": {},
+ "input": "ocr_text"
+}

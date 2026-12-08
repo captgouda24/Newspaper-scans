@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.477 0.0 0.633 0.226\tL\tSt. Clairsville Retail Market.\tSt. Clairsville\tCorrected by Carroll & Giffin.\t\t\n\tWheat\tWhite wheat flour\t$6 25\tper bbl\tb\t1\n\tWheat\tBuckwheat flour\t$4¼c\tper bu\tb\t1\n\tWheat\tWheat\t$1 15\tper bush\tb\t1\n\tCorn\tCorn\t70 c\tper bush\tb\t1\n\tCorn\tCorn meal\t80c\tper bush\tb\t1\n\tOats\tOats\t45c\tper bush\tb\t1\n\tSeed\tClover seed\t$7 75\tper bush\tb\t1\n\tSeed\tTimothy seed\t$6\tper bus\tb\t1\n\tHay\tHay\t$8 00\tper ton\tb\t1\n\tPotatoes\tPotatoes\t$1 20\tper bush\tb\t1\n\tOnions\tOnions\t$1 20\tper bush\tb\t1\n\tApples\tDried apples\t8c\tper lb\tb\t1\n\tPeaches\tDried peaches\t15c\tper lb\tb\t1\n\tHams\tHams\t15c\tper lb\tb\t1\n\tSides\tSides\t13c\tper lb\tb\t1\n\tShoulders\tShoulders\t12c\tper lb\tb\t1\n\tFish\tMackerel No. 2, half bbl\t$8 00\tper half bbl\tb\t1\n\tFish\tMackerel No. 2, half bbl\t$6 50\tper half bbl\tb\t1\n\tFish\tLake Herring, half bbl\t$4 50\tper half bbl\tb\t1\n\tButter\tButter\t28c\tper lb\tb\t1\n\tEggs\tEggs\t15c\tper doz\tb\t1\n\tLard\tLard\t15c\tper lb\tb\t1\n\tCheese\tCheese\t20@25c\tper lb\tb\t1\n\tTallow\tTallow\t8@10cts.\tper lb\tb\t1\n\tBeeswax\tBees Wax\t40c\tper lb\tb\t1\n\tFeathers\tFeathers\t75c\tper lb\tb\t1\n\tCoffee\tCoffee\t20@23c\tper lb\tb\t1\n\tSugar\tSugar N. O.\t12½@15c\tper lb\tb\t1\n\tSugar\tSugar White\t16½@18c\tper lb\tb\t1\n\tTea\tTea\t$1 25@1 85\tper lb\tb\t1\n\tRice\tRice\t10c\tper lb\tb\t1\n\tMolasses\tN. O. Molass\t$1 00\tper gallon\tb\t1\n\tSalt\tSalt\t$2 50\tper bbl\tb\t1\nR\t3\t0.477 0.1 0.633 0.421\tD\tPittsburgh Produce Market.\tPittsburgh\t\t\t\nR\t3\t0.477 0.1 0.633 0.421\tD\tBaltimore Market,\tBaltimore\t\t\t\nN\t\"St. Clairsville Retail Market\" is local per rules (corrected by local dealers). \"Pittsburgh Produce Market\" and \"Baltimore Market\" are distant per rules (big city markets).",
+ "usage": {
+  "prompt_tokens": 2929,
+  "completion_tokens": 781,
+  "total_tokens": 3710,
+  "cost": 0.0011838,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 992,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0011838,
+   "upstream_inference_prompt_cost": 0.00049652,
+   "upstream_inference_completions_cost": 0.00068728
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 68.38,
+ "cost": 0.0011838,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85026241_18710316e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

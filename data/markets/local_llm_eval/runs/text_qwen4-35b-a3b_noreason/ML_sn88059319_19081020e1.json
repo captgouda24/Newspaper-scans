@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.798 0.226 0.962 0.477\tL\tCresco Market.\tCresco\tCorrected twice a week.\t\t\n\t\tShelled Corn\t\t\t80\tper bu\tu\t1\n\t\tFlaxseed\t\t\t1.05\tper bu\tu\t1\n\t\tClover seed\t\t\t8.00\tper cwt\tu\t1\n\t\tBeef on foot\t\t\t2?@3\tper cwt\tu\t1\n\t\tButter\t\t\t27?\tper lb\tu\t1\n\t\tEggs\t\t\t20\tper doz\tu\t1\n\t\tTimothy seed\t\t\t2.20@2.30\tper cwt\tu\t1\n\t\tBarley\t\t\t45@48\tper bu\tu\t1\n\t\tLive hogs\t\t\t4.00@4.75\tper cwt\tu\t1\n\t\tButter\t\t\t20@23\tper lb\tu\t1\nN\tImage 1 is an auction sale notice and a health article, not a market report. Image 2 contains the Cresco Market report; \"Butter per lb-Elgin Market....27}\" appears to be a local listing referencing Elgin market butter price, recorded as local. The \"Wheat\" and \"Oats\" fragments at the top of image 2 are too garbled to transcribe.",
+ "usage": {
+  "prompt_tokens": 2183,
+  "completion_tokens": 321,
+  "total_tokens": 2504,
+  "cost": 0.00024654,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00024654,
+   "upstream_inference_prompt_cost": 0.00013098,
+   "upstream_inference_completions_cost": 0.00011556
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 5.26,
+ "cost": 0.00024654,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88059319_19081020e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

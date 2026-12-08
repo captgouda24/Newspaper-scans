@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.297 0.111 0.464 0.486\tL\tLOCAL PRODUCE\tClinton\t1919-03-31\tThe following aro prices pa Id 'by II. V. Smoot for furm produce, delivered at his warehouses\t\n\t\tEggs\t\t30c\t\t1\n\t\tNo. 1 Country Butter\t \t30c\t\t1\n\t\tNo. 2 Country Butter\t \t27c\t\t1\n\t\tHeavy Hens\t\t25c\t\t1\n\t\tLight Hens\t\t25c\t\t1\n\t\tHeavy Spring Chickens\t \t25c\t\t1\n\t\tSmall Spring Chickens\t \t26c\t\t1\n\t\tOld Waterfowl\t\t15c\t\t1\n\t\tDucks\t\t20c\t\t1\n\t\tGeese\t\t20c\t\t1\n\t\tTurkeys\t\t25c\t\t1\nR\t1\t0.3 0.06 0.45 0.15\tD\tCLEVELAND\tCleveland\t\t\t\n\t\tfat steers\t \t1.75@15.23\tper\t\tb\t1\nR\t2\t0.029 0.0 0.302 0.227\tL\tThe Store that Saves you Money\tVernon\t1919-03-31\t\t\n\t\tCorn Meal\tDixie Brand\t7c\tper lb\tu\t1\n\t\tPotatoes\tFine home grown white stock\t35c\tper peck\tu\t1\n\t\tPotatoes\tFine home grown white stock\t$1.25\tper bushel\tu\t1\n\t\tFlour\tPride of Vernon Brand\t$1.50\tper 24 1/2 lb. sack\tu\t1\n\t\tTea\tExtra fancy basket fired Japan!\t80c\tper 1/2 lb. pkg\tu\t1\n\t\tTea\tExtra fancy basket fired Japan!\t1.50\tper 1 lb. pkg\tu\t1\n\t\tTea\tTectley's Mixed Tea\t20c\tper 1 lb. pkg\tu\t1\n\t\tVanilla Extract\tAster Brand\t25c\tper 5 oz bottle\tu\t1\n\t\tMentholatum\t25c\tper bottle\tu\t1\n\t\tOats\tSteel cut or rolled\t5c\tper lb\tu\t1\n\t\tShoe Polish\tBIXBY'S ROYAL\t18c\tper bottle\tu\t1\n\t\tTobacco\tAll varieties\t25c\tthree 10c pkgs\tu\t1\n\t\tOranges\textra fancy quality\t30c@50c\tper dozen\tu\t1\n\t\tGrape Fruit\tLarge sized ripe fruit\t10c\teach\tu\t1\n\t\tGrape Fruit\tLarge sized ripe fruit\t12c\teach\tu\t1\n\t\tOnion Sets\tFine white sets\t25c\t2 lbs.\tu\t1\n\t\tOnion Sets\tYellow sets\t25c\t3 lbs.\tu\t1\n\t\tBread\tMother's Loaf\t8c\teach\tu\t1\n\t\tBread\tMother's Loaf\t12c\teach\tu\t1\n\t\tCookies\thome made\t12c\tper dozen\tu\t1\n\t\tFrench Rolls\tHot from the oven\t15c\tper dozen\tu\t1\nN\tImage 1 and 3 contain Cleveland and Pittsburgh livestock reports which are distant markets. Image 2 is a retail advertisement for Vernon.",
+ "usage": {
+  "prompt_tokens": 2918,
+  "completion_tokens": 796,
+  "total_tokens": 3714,
+  "cost": 0.0004826,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004826,
+   "upstream_inference_prompt_cost": 0.0002438,
+   "upstream_inference_completions_cost": 0.0002388
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 5.83,
+ "cost": 0.0004826,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn88078751_19190331e1",
+ "extra": {},
+ "input": "ocr_text"
+}

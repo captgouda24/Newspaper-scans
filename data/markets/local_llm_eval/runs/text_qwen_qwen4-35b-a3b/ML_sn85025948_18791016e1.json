@@ -1,6 +1,6 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.84 0.34 0.98 0.83\tD\tCincinnati Marktbericht\tCincinnati\t13. Oktober 1879\t\t\nR\t3\t0.84 0.84 0.98 0.90\tD\tPittsburger Viehmarkt\tPittsburg\t13. Okt., 1879\t\t\nR\t3\t0.84 0.94 0.98 1.0\tL\tColumbus Marktbericht\tColumbus\t14. Okt. 1879\t\t\n\t\tMehl\t\t\t$6.00—6.50\t\tu\t1\n\t\tWeizen\t\t\t$1.00—1.05\t\tu\t1\n\t\tKorn\t\t\t40—45 Cts.\t\tu\t1\n\t\tRoggen\t\t\t60—66\t\tu\t1\n\t\tHafer\t\t\t30—35\t\tu\t1\n\t\tWhisky\t\t\t$1.50—3.00\t\tu\t1\n\t\tSalz\t\t\t1.46—1.35\tper Faß\tu\t1\n\t\tKartoffeln\t\t\t60—70 Cts.\t\tu\t1\n\t\tEier\t\t\t16—18\t\tu\t1\n\t\tButter\t\t\t18—20\t\tu\t1\n\t\tSchinken\t\t\t10—12\t\tu\t1\n\t\tSchultern\t\t\t?—8\t\tu\t1\n\t\tSchmalz\t\t\t6—8\t\tu\t1\n\t\tHeu\t\t\t$",
  "usage": {
   "prompt_tokens": 6489,
   "completion_tokens": 16000,
@@ -19,16 +19,16 @@
    "upstream_inference_completions_cost": 0.00576
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 15999,
+   "reasoning_tokens": 15627,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
  "provider": "Makora",
  "finish": "length",
- "seconds": 72.19,
+ "seconds": 43.75,
  "cost": 0.00614934,
- "error": "empty reply",
+ "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_sn85025948_18791016e1",
  "extra": {},

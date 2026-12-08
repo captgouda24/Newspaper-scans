@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t1\t0.001 0.86 0.187 0.96\tL\tMARKET REPORT.\t\t\tPaper's town not identified in this region (masthead OCR 'Nei!..'); the report is in the paper's own market column. No date, per-unit, or grade is printed; the timetable above it is not part of this report.\t\n\t\tWheat\t\t40\t\tu\t1\n\t\tRye\t\t30\t\tu\t1\n\t\tOats\t\t20\t\tu\t1\n\t\tCorn\t\t30\t\tu\t1\n\t\tBarley\t\t23&30\t\tu\t1\n\t\tPotatoes\t\t25\t\tu\t1\n\t\tOnions\t\t1.00\t\tu\t1\n\t\tButter\t\t10\t\tu\t1\n\t\tFlour\t\t2.00@?.25\t\tu\t1\n\t\tHay\t\t2.50\t\tu\t1\n\t\tGreen hides\t\t05\t\tu\t1\n\t\tDry hides\t\t08\t\tu\t1\nR\t3\t0.02 0.22 0.19 0.26\tL\tCaught-on-the-Fly.\t\t\tLocal price item in a news column; treated as local. Town not identified. Some OCR fragments were unreadable and are marked.\t\n\t\tLive\t\t25 cts\t\tu\t1\n\t\tOats\t\t1? cts\t\tu\t1\n\t\tEggs\t\t10 cts\t\tu\t1\n\t\tWheat\t\t40 cts\t\tu\t1\n\t\tFat steers\t\t$3\t\tu\t1\n\t\tHeifers\t\t?\t\tu\t0\n\t\tHogs\t\t$3.5?\t\tu\t1\n\t\tHogs\t\t3.75\t\tu\t1\n\t\tFat cows\t\t$2.50\t\tu\t1\n\t\tFat cows\t\t$2.00\t\tu\t1\nN\tPage 1 market: 'Unions' read as Onions, 'Mutter' as Butter, 'Bay' as Hay; a stray '08' line before Flour and the fragment 'pea^«' were not assigned to a commodity and were skipped. Page 1 flour price 8 is doubtful (possibly 3).\nN\tPage 3 item: 'live' is the only legible word before '25 cts' (commodity unclear). 'Halier Vi}!, cts.' is garbled; its commodity is read as Heifers with the price unreadable. Hog price '5!)' read as 3.5? with the last digit doubtful.",
+ "usage": {
+  "prompt_tokens": 6491,
+  "completion_tokens": 6392
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 31.1,
+ "cost": 0.00404446,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_2010270509_18851009e1",
+ "extra": {},
+ "input": "ocr_text"
+}

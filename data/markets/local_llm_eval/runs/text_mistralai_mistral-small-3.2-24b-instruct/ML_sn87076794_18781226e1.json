@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.573 0.155 0.71 0.423\tL\tLIVE STOCK MARKETS.\t\tDee. 21\t\tnote: \"EST LIKEHTV\" may be a distant hint, but the report is local as it mentions \"local supply\" and no big city is named.\n\t\tHogs\t\t63@65\tper 100\tl\t1\n\t\tSheep\t\t1.00\tper head\tl\t1\nR\t3\t0.577 0.0 0.708 0.252\tL\tTIFFIN MARKETS.\tCORRECTED WEEKLY BY BUSINESS MEN.\tTiffin\t\tnote: \"CORRECTED WEEKLY BY BUSINESS MEN\" is a local market indicator.\n\t\tWheat\t\t1.00\tper bu\ts\t1\n\t\tWheat\t\tNo. 2\t0.30\tper bu\ts\t1\n\t\tCorn\t\tShelled\t0.30\tper bu\ts\t1\n\t\tCorn\t\tEars\t0.30\tper bu\ts\t1\n\t\tRye\t\t0.30\tper bu\ts\t1\n\t\tOats\t\t0.20\tper bu\ts\t1\n\t\tBarley\t\t1.00\tper bu\ts\t1\n\t\tLard\t\t12\tper 100\tl\t1\n\t\tButter\t\t12\tper lb\tl\t1\n\t\tKmr\t\tper d\tti\t?\tper ?\t?\t0\n\t\tKlur\t\tper bul\ttiW'-'I'O\tper ?\t?\t0\n\t\tIlme\t\tVA i\tper ?\t?\t0\n\t\tIWswax\t\t?\tper ?\t?\t0\n\t\tPotat.n\t\tTlt4l\t1\tper ?\t?\t0\n\t\tTallow\t\t?\tper ?\t?\t0\n\t\tApples, creen\t?\tper ?\t?\t0\n\t\tApil. dritnl. tier\t?\tper ?\t?\t0\n\t\tCin Meal. p-r\t?\tper ?\t?\t0\n\t\tKi:tthf r. Ule gp-\t?\tper ?\t?\t0\n\t\tMid-limiis\t\t?\tper cwt\t?\t0\n\t\tlmrt-. -r\t\t?\tper cwt\t?\t0\n\t\tMalt, oaw ruck\t\t1.00\tper hl.L\t?\t0\n\t\talt. rimmo!i.\t\t1.00\tper bbl.\t?\t0\n\t\tS ill, fine titlile. (r wk\t\tH..l.'\tper ?\t?\t0\n\t\tslip Pelt\t\t1.00\tper eo\t?\t0\n\t\tCalf Skins\t\t1.00\tper ll\t?\t0\n\t\tHides\t\tdr- pit.i.-\t?\tper ?\t?\t0\n\t\tMules, trimmed\t\t1.00\tper fi.fr;1\t?\t0\n\t\tHides, unf rimmed\t\t?\tper ?\t?\t0\n\t\tWiiir Lime\t\t1.00\tper Pll\t?\t0\n\t\tWhite lJme\t\t?\tper bu-Uu\t?\t0\n\t\tHay\t\t?\tper ton\t?\t0\n\t\tBeef, fr.mt r\t\t?\tper ?\t?\t0\n\t\tKeel, bind qr.\t\t?\tper ?\t?\t0\n\t\tHams\t\t1.00\tper 14\t?\t0\n\t\tShoulder\t\t?\tper ?\t?\t0\n\t\tBaron\t\t?\tper ?\t?\t0\n\t\tPo.Kry.\t\t?\tper ?\t?\t0\n\t\tChieVeii.\t\t?\tper t\t?\t0\n\t\tTurkeys\t\t?\tper ft\t?\t0\n\t\t1 ieese\t\t?\tper ?\t?\t0\n\t\tKm It-.\t\t?\tper ?\t?\t0\nN\tThe \"Kmr\", \"Klur\", \"Ilme\", \"IWswax\", \"Cin Meal. p-r\", \"Ki:tthf r. Ule gp-\", \"Mid-limiis\", \"lmrt-. -r\", \"S ill, fine titlile. (r wk\", \"Wiiir Lime\", \"White lJme\", \"Beef, fr.mt r\", \"Keel, bind qr.\", \"Baron\", \"Po.Kry.\", \"ChieVeii.\", \"Turkeys\", \"1 ieese\", and \"Km It-.\" rows have unclear or unreadable prices or units.",
+ "usage": {
+  "prompt_tokens": 3550,
+  "completion_tokens": 1137,
+  "total_tokens": 4687,
+  "cost": 0.000740475,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000740475,
+   "upstream_inference_prompt_cost": 0.000399375,
+   "upstream_inference_completions_cost": 0.0003411
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 12.0,
+ "cost": 0.000740475,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn87076794_18781226e1",
+ "extra": {},
+ "input": "ocr_text"
+}

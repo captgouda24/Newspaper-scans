@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\n\nR\t3\t0.482 0.801 0.605 1.0\tL\tWHOLESALE AND RETAIL DEALER\tEaton\tNov. 81.1871\tHighest price In csh or trade, paid fnr al Counti Produce.\tnote: \"Counti\" likely \"County\"; no specific prices listed, just a general statement\nR\t3\t0.689 0.749 0.834 1.0\tL\tPRODUCE EMPORIUM.\tEaton\tJan 11. UTi-il\tR. C. HILL INVITES especial attention- to his stock of FAMILY GKOCKKIES & PRODUCE, of which ho keeps a full and complete stock at his old stand on Baron Street Eaton O.\tnote: No specific prices listed, just a general advertisement\nR\t4\t0.589 0.022 0.747 0.685\tD\tThe Markets.\tPhiladelphia\t\tnote: Distant market report for Philadelphia, New York, St. Louis, Toledo, Indianapolis, Chicago, Detroit, Cleveland, Cincinnati, East Liberty, PA, Louisville, Memphis, Buffalo, Baltimore\n\nN\tNo local market prices found in the provided OCR text. The distant market report (R line for page 4) contains prices for various commodities in multiple cities but is marked as distant. The other R lines (pages 1 and 3) are advertisements or general statements without specific price listings.",
+ "usage": {
+  "prompt_tokens": 4225,
+  "completion_tokens": 352,
+  "total_tokens": 4577,
+  "cost": 0.000387275,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000387275,
+   "upstream_inference_prompt_cost": 0.000316875,
+   "upstream_inference_completions_cost": 7.04e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 4.52,
+ "cost": 0.000387275,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn88077272_18760413e1",
+ "extra": {},
+ "input": "ocr_text"
+}

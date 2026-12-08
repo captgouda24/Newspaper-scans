@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t3\t0.331 0.088 0.51 0.361\tL\tAudubon Markets.\tAudubon\tCorrected every Thursday\t\t\n\t\tWheat\t\t66@68\tc\t\t1\n\t\tCorn\t\t\t14@15\tc\t\t1\n\t\tOats\t\t\t14@15\tc\t\t1\n\t\tBarley\t\t\t16\tc\t\t1\n\t\tTimothy Seed\t\t\t90@95\tc\t\t1\n\t\tRye\t\t\t30\tc\t\t1\n\t\tButter\t\t\t10@14\tc\t\t1\n\t\tEggs\t\t\t12\tc\t\t1\n\t\tPotatoes\t\t\t40\tc\t\t1\n\t\tHogs\t\t\t$3.40\t\t\t1\n\t\tCattle\t\t\t$4.00\t\t\t1\nN\tOCR noise: \"Cor\" read for \"Corn\", \"Esrgs\" for \"Eggs\", \"Ilogs\" for \"Hogs\", \"CUttle\" for \"Cattle\"; corn price range digits partially unclear (14 to 15c); butter range lower bound unclear (10c).",
+ "usage": {
+  "prompt_tokens": 2845,
+  "completion_tokens": 277,
+  "total_tokens": 3122,
+  "cost": 0.00027042,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00027042,
+   "upstream_inference_prompt_cost": 0.0001707,
+   "upstream_inference_completions_cost": 9.972e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 1.97,
+ "cost": 0.00027042,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87057928_18971021e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

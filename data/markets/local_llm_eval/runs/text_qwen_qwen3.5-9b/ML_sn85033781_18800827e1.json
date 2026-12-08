@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.486 0.723 0.667 0.94\tL\tOur market is about as follow: Com, 85.:; oats 2221c; wool 35cl0c.; clover seed 1.00; wheat 83SJc. ; potatoes early ros c 02jc. ; live bogs i?3.G0\"4.90 per ct.\t1880-08-27\tOur market is about as follow: Com, 85.:; oats 2221c; wool 35cl0c.; clover seed 1.00; wheat 83SJc. ; potatoes early ros c 02jc. ; live bogs i?3.G0\"4.90 per ct.\tThis is a local market report for the town of Lansing (implied by \"Lansing last Wednesday\" and \"Our market\"). The OCR is extremely noisy, but the structure \"Com, ... oats ... wool ... wheat ... potatoes ... live bogs ... per ct.\" indicates a local produce/stock list.\n\t1\tCom\t\t85.\tper bu\t\t0\n\t1\toats\t\t2221c\tper bu\t\t0\n\t1\twool\t\t35cl0c\tper lb\t\t0\n\t1\tclover seed\t\t1.00\tper bu\t\t0\n\t1\twheat\t\t83SJc\tper bu\t\t0\n\t1\tpotatoes early ros\t\t02jc\tper bu\t\t0\n\t1\tlive bogs\t\t3.60@4.90\tper ct\t\t0\nR\t2\t0.809 0.564 0.908 0.777\tD\tTHE MARKETS. NEW YOJtK.\tNew York\t\t\t\nR\t3\t0.77 0.645 0.95 0.96\tD\tTHE MARKETS. NEW YOJtK.\tNew York\t\t\t\nN\t1\tThe OCR text for image 1 is extremely garbled, likely due to poor scanning or heavy noise, making precise transcription of the market prices difficult despite the clear structure. The prices are transcribed as best as possible from the visible digits.\nN\t2 3\tImages 2 and 3 contain distant market reports (New York, Milwaukee, St. Louis, Cincinnati, Toledo, Indianapolis, Fast Liberty, PA). Per rules, distant markets are noted only with the header and no price rows. The OCR in these regions is also very noisy, with many characters misread (e.g., \"NEW YOJtK\", \"Fl.eiK\", \"Ceiws\").",
+ "usage": {
+  "prompt_tokens": 3395,
+  "completion_tokens": 615,
+  "total_tokens": 4010,
+  "cost": 0.0007309,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007309,
+   "upstream_inference_prompt_cost": 0.00057715,
+   "upstream_inference_completions_cost": 0.00015375
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 3.04,
+ "cost": 0.0007309,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn85033781_18800827e1",
+ "extra": {},
+ "input": "ocr_text"
+}

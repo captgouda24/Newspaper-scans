@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2 8\nR\t2\t0.202 0.448 0.385 0.732\tL\tWoldum Produce company egg business\tWest Union\t\tThe Woldum Produce company has informed us that the egg business this season is not up to the standard...\n\t\teggs\t(general)\t?\tper\tu\t0\nN\tImage 1 contains a report on egg business in West Union, but no specific price table or per-unit price is provided, only total business values. Image 2 is an advertisement for wool seed.",
+ "usage": {
+  "prompt_tokens": 1768,
+  "completion_tokens": 129,
+  "total_tokens": 1897,
+  "cost": 0.000157214,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000157214,
+   "upstream_inference_prompt_cost": 0.000122384,
+   "upstream_inference_completions_cost": 3.483e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 0.88,
+ "cost": 0.000157214,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn87058235_19160531e1",
+ "extra": {},
+ "input": "ocr_text"
+}

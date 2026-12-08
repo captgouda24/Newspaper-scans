@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3 3\nR\t3\t0.70 0.40 0.85 0.52\tL\t\t\tAshland\t\t\n\t\tFlour\t\t?\tper barrel\tu\t0\n\t\tWheat\t\t1,00\tper bushel\tu\t1\n\t\tCorn\t\t1 70\tper bushel\tu\t1\n\t\tOats\t\t4?\tper bushel\tu\t1\n\t\tRye\t\t175\tper bushel\tu\t1\n\t\tBarley\t\t? to 1,00\tper bushel\tu\t1\n\t\tButter\t\t?\tper pound\tu\t0\n\t\tEggs\t\t20\tper dozen\tu\t1\n\t\tCheese\t\t?\tper pound\tu\t0\n\t\tLard\t\t?\tper pound\tu\t0\n\t\tTallow\t\t7\t\tu\t1\n\t\tBeans\t\t?\t\tu\t0\n\t\tDried apples\t\t9\tper pound\tu\t1\n\t\tDried ?\t\t1 9\tper pound\tu\t1\n\t\tDried peaches (peeled)\t\t15\t\tu\t1\n\t\tClover seed\t\t?\tper bushel\tu\t0\n\t\tTimothy seed\t\t?,00\tper bushel\tu\t0\n\t\tNo. 1 white fish\t\t7,00\tper barrel\tu\t1\n\t\tNo. 1 pickerel\thalf barrel\t6,00\t\tu\t1\n\t\t?\t\t?,0\tper barrel\tu\t0\n\t\tHerring\thalf barrel\t6,00\t\tu\t1\n\t\tCoal\t\t40\tper ton\tu\t1\nR\t3\t0.70 0.535 0.85 0.62\tD\tCINCINNATI MARKET\tCincinnati\t\t\t\nR\t3\t0.70 0.65 0.90 0.73\tD\tCLEVELAND MARKET\tCleveland\t\t\t\nR\t3\t0.70 0.74 0.90 0.79\tD\tPHILADELPHIA MARKET\tPhiladelphia\t\t\t\nN\tAshland list has no heading and sits under a store name (JONAS STEVENS); the paper does not say whether it is a buying or selling list, so side is u. Cincinnati, Cleveland and Philadelphia are big-city markets: distant, no rows. Cleveland appears in both image 1 and image 4 and is recorded once. The \"2.80\" line is unattached and may belong to clover seed. Ham and bacon lines have no printed price and are skipped. Bboxes are estimated.",
+ "usage": {
+  "prompt_tokens": 10044,
+  "completion_tokens": 12373
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 53.19,
+ "cost": 0.00774556,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn83035174_18700216e1",
+ "extra": {},
+ "input": "ocr_text"
+}

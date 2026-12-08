@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\n\nR\t2\t0.356 0.356 0.761 0.761\tL\tBELLEFONTAINE MARKETS.\tBellefontaine\tCorrected by Carter Brothers\n\t\tBacon\t\t6c\tper lb\tb\t1\n\t\tBeeswax\t\t80c\tper lb\tb\t1\n\t\tButter\tchoice yellow\t14c\tper lb\tb\t1\n\t\tYoung chickens\t\tper lb\tb\t1\n\t\tEggs\t\tper dozen\t10c\tb\t1\n\t\tHoney\t\t15c\tper lb\tb\t1\n\t\tPotatoes\t\tper bu\tb\t1\n\t\tLard\tleaf\t7c\tper lb\tb\t1\n\t\tTallow\t\t3c\tper lb\tb\t1\n\t\tBeans\twhite\tper pd\t5c, 8c\tb\t1\n\t\tBrooms\t\teach\t15c, 40c\tb\t1\n\t\tCoffee\tgreen\tper lb\t10c, 25c\tb\t1\n\t\tCoffee\troasted\tper lb\t13c, 35c\tb\t1\n\t\tCorn meal\t6-ft sack, new\t10c\tper sack\tb\t1\n\t\tFlour\t\tbbl\t58c\tper bbl\tb\t1\n\t\tHominy\tper lb\t2c\tper lb\tb\t1\n\t\tMolasses\tgood\tper gal\t25c, 40c\tper gal\tb\t1\n\t\tStarch\tper lb\t5c, 10c\tper lb\tb\t1\n\t\tPeaches\tper can\t15c, 25c\tper can\tb\t1\n\nR\t2\t0.5 0.1 0.7 0.3\tD\tBUFFALO STOCK MARKETS.\tBuffalo\n\t\tCalves\tChoice to extra\t07c\tper lb\tb\t1\n\t\tLambs\tChoice to extra\t5.50c, 5.40c\tper lb\tb\t1\n\t\tSheep\tChoice to extra\t5.50c, 5.40c\tper lb\tb\t1\n\t\tHogs\tHeavy\t5.10c, 5.12c\tper lb\tb\t1\n\t\tHogs\tPigs\t5.30c, 5.30c\tper lb\tb\t1\n\nR\t2\t0.5 0.1 0.7 0.3\tD\tGRAIN MARKETS.\tNew York\n\t\tWheat\t\t78c\tper bu\tb\t1\n\t\tCorn\t\t45c\tper bu\tb\t1\n\t\tOats\t\t38c\tper bu\tb\t1\n\nR\t2\t0.5 0.1 0.7 0.3\tD\tGRAIN MARKETS.\tChicago\n\t\tWheat\t\tHK\tper bu\tb\t1\n\t\tCorn\t\tMX\tper bu\tb\t1\n\t\tOats\t\tSIS\tper bu\tb\t1\n\nR\t2\t0.5 0.1 0.7 0.3\tD\tGRAIN MARKETS.\tToledo\n\t\tWheat\t\t76c, 81c\tper bu\tb\t1\n\t\tCorn\t\tSB1\tper bu\tb\t1\n\t\tOats\t\ta\tper bu\tb\t1\n\nR\t2\t0.5 0.1 0.7 0.3\tD\tGRAIN MARKETS.\tBellefontaine\n\t\tWheat\t\t70c\tper bu\tb\t1\n\t\tCorn\t\t88c\tper bu\tb\t1\n\t\tOats\t\ta\tper bu\tb\t1\n\nN\tThe \"Young chickens\" price is missing the per lb value. The \"Potatoes\" price is missing the per bu value. The \"Oats\" prices for Toledo and Bellefontaine are unclear (marked as 'a'). The \"Wheat\" and \"Corn\" prices for Chicago are unclear (marked as 'HK', 'MX', 'SIS'). The \"Corn\" price for Toledo is unclear (marked as 'SB1').",
+ "usage": {
+  "prompt_tokens": 2921,
+  "completion_tokens": 974,
+  "total_tokens": 3895,
+  "cost": 0.000413875,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000413875,
+   "upstream_inference_prompt_cost": 0.000219075,
+   "upstream_inference_completions_cost": 0.0001948
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 14.84,
+ "cost": 0.000413875,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85038153_19001228e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.585 0.320 0.786 0.490\tL\tTHE FOLLOWING IS THE MARKET REPORT\tunknown\t\t\tMarket report embedded in a local news article; town not named in the excerpt, recorded as local because it appears in a county paper's local column\n\t\tu\tFlour\t\tbbl 9 8@25\tper bbl\tu\t1\n\t\tu\tWheat\t\tbush 1 40\tper bushel\tu\t1\n\t\tu\tCorn\t\tbush 50@55\tper bushel\tu\t1\n\t\tu\tOats\t\tbush 35\tper bushel\tu\t1\n\t\tu\tPotatoes\t\tbush 1 00\tper bushel\tu\t1\n\t\tu\tBran\t\tbush 10\tper bushel\tu\t1\n\t\tu\tShip Stuff\t\t25\t\t\tu\t1\n\t\tu\tButter\t\t15\tlb\tu\t1\n\t\tu\tEggs\t\t8\tdozen\tu\t1\n\t\tu\tFlax Seed\t\tbush 1 00\tper bushel\tu\t1\n\t\tu\tDried Apples\t\tbush 1 00\tper bushel\tu\t1\n\t\tu\tTimothy Seed\t\tbush 3 25\tper bushel\tu\t1\n\t\tu\tDried Peaches\t\tbush 1 50\tper bushel\tu\t1\n\t\tu\tBeans\t\tbush 75@1 00\tper bushel\tu\t1\nN\tThe market report has no heading or dateline beyond \"The following is the market report:\" and no town name appears in the OCR excerpt, so market_place is left blank. Prices are given without buying/selling designation. The Beans price \"75I 00\" is read as 75@1 00 (OCR artifact for @).",
+ "usage": {
+  "prompt_tokens": 1573,
+  "completion_tokens": 423,
+  "total_tokens": 1996,
+  "cost": 0.00024666,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00024666,
+   "upstream_inference_prompt_cost": 9.438e-05,
+   "upstream_inference_completions_cost": 0.00015228
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 2.97,
+ "cost": 0.00024666,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87075147_18740917e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

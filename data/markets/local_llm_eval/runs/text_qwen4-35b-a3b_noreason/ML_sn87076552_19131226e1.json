@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.705 0.82 0.827 1.0\tL\tMARKETS\t\t\t\tNo town named; likely local dealer's buying list\n\tWheat\tRed\t92\t\t\tb\t1\n\tWheat\twhite\t90\t\t\tb\t1\n\tCorn\told\t1.01\t\t\tb\t1\n\tOats\t\t37\t\t\tb\t1\n\tCracked corn\t\t1.55\t\t\tb\t1\n\tMeal\t\t1.45\t\t\tb\t1\n\tBarley\t\t40\t\t\tb\t1\n\tMiddlings\t\t1.40\t\t\tb\t1\n\tBran\t\t1-25\t\t\tb\t1\n\tRye\t\t53\t\t\tb\t1\n\tClover seed\t\t7 to 8.25\t\t\tb\t1\n\tHogs\t\t7.30\t\t\tb\t1\n\tChickens\t\t12\t\t\tb\t1\n\tFowls\t\t12\t\t\tb\t1\n\tButter\t\t30\t\t\tb\t1\n\tLard\t\t12\t\t\tb\t1\n\tEggs\t\t28\t\t\tb\t1\nN\tHeading is simply \"MARKETS\" with no town or date given; recorded as local because it appears to be a dealer's buying list. Barley price OCR shows \"I -.40\", read as 40. Bran price shown as \"1-25\".",
+ "usage": {
+  "prompt_tokens": 1408,
+  "completion_tokens": 319,
+  "total_tokens": 1727,
+  "cost": 0.00019932,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00019932,
+   "upstream_inference_prompt_cost": 8.448e-05,
+   "upstream_inference_completions_cost": 0.00011484
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 3.66,
+ "cost": 0.00019932,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87076552_19131226e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

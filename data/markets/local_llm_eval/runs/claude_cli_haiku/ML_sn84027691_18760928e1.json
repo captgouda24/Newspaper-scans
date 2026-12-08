@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3 3 3 3 3\nR\t3\t0.17 0.16 0.27 0.18\tL\t\t\t\t\tUnheaded local news item; town not named in the item\n\t\tNew corn\t\t20@25c\tper bushel\ts\t1\n\t\tCorn\told\t29c\t\tu\t1\n\t\tOats\t\t18@20c\t\tu\t1\n\t\tHay\t\t$3 50 to $4\tper ton\tu\t1\nR\t3\t0.57 0.33 0.67 0.42\tD\tSt. Louis Produce Market.\tSt. Louis\tSt. Louis, September 25.\t\tUnder \"Markets by Telegraph\" heading; spans images 2 and 3\nR\t3\t0.57 0.41 0.67 0.46\tD\tSt. Louis Live Stock Market.\tSt. Louis\tSt. Louis, September 26.\t\t\nR\t3\t0.57 0.46 0.67 0.54\tD\tNew York Produce Market.\tNew York\tNew York, September 26.\t\t\nR\t3\t0.57 0.54 0.67 0.61\tD\tChicago Produce Market.\tChicago\tCHICAGO, September 26.\t\t\nR\t3\t0.57 0.61 0.67 0.65\tD\tChicago Live Stock Market.\tChicago\tCHICAGO, September 26\t\t\nN\t\"Markets by Telegraph\" heading (image 2) covers the distant reports. New York Money Market (Sept 26) is a financial report, not a produce market, and was skipped.",
+ "seconds": 36.83,
+ "cost": 0.00489,
+ "finish": "end_turn",
+ "usage": {
+  "prompt_tokens": 10610,
+  "completion_tokens": 7662
+ },
+ "provider": "claude-cli",
+ "error": null,
+ "model": "haiku",
+ "id": "ML_sn84027691_18760928e1",
+ "effort": "medium"
+}

@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.133 0.455 0.396 0.495\tL\tWeather, Markets, &c.\tMcGregor\t\t\n\t\tWheat\t\t\tu\t0\n\t\tOats\t\t\t50\t\tu\t1\n\t\tPotatoes\t\t60@70\tby the load\tu\t1\nR\t3\t0.133 0.545 0.396 0.620\tL\tMcGregor Wholesale Market Report.\tMcGregor\tWednesday, May 1?, 1870\tCorrected by Peterson & Larson\t\n\t\tProduce\tWheat\tNo. ?\t85\t\tu\t1\n\t\tProduce\tCorn\t\t80\t\tu\t1\n\t\tProduce\tBarley\t\t60\t\tu\t1\n\t\tProduce\tOats\t\t50\t\tu\t1\n\t\tProduce\tFlour\t\t4@6 00\t\tu\t1\n\t\tProduce\tPotatoes\t\t1 75\t\tu\t1\n\t\tProduce\tButter\tfirkin\t\t\tu\t0\n\t\tProduce\tLard\t\t20@22\t\tu\t1\n\t\tProduce\tEggs\t\t10\t\tu\t1\n\t\tProduce\tDried Apples\t\t9@12½\t\tu\t1\n\t\tProduce\tGreen Apples\t\t4 00\t\tu\t1\nN\tThe same sheet carries a second McGregor item, \"Weather, Markets, &c.\": wheat price unreadable (\"Wheat $?)\", oats 50, corn \"none, would bring 70 to 80 cents if in market\" (no price recorded), potatoes by the load 60 to 70 cents depending on quality; city weigher Capt. Hoffman reports 93 teams on Tuesday.\nN\tIn the McGregor Wholesale Market Report produce table a second wheat grade line (\"No. …\") is illegible and no price could be trusted for it; the potato grade word and the butter price are also unreadable.\nN\tThe date line reads \"Wednesday, May 1?, 1870\" (second digit of the day unclear).\nN\tThe same report also prints GROCERIES (sugars, coffee, syrup, whiskey, tobacco, salt, kerosene), FISH (mackerel, trout, whitefish, cod) and MISCELLANEOUS (plaster Paris, water lime) price lists; these are not farm produce and were not transcribed.",
  "usage": {
   "prompt_tokens": 2960,
-  "completion_tokens": 16000,
-  "total_tokens": 18960,
-  "cost": 0.0049184,
+  "completion_tokens": 11720,
+  "total_tokens": 14680,
+  "cost": 0.0043968,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,21 +14,21 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0049184,
-   "upstream_inference_prompt_cost": 0.0001184,
-   "upstream_inference_completions_cost": 0.0048
+   "upstream_inference_cost": 0.0043968,
+   "upstream_inference_prompt_cost": 0.0001776,
+   "upstream_inference_completions_cost": 0.0042192
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 11152,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Venice",
- "finish": "length",
- "seconds": 41.89,
- "cost": 0.0049184,
- "error": "empty reply",
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 54.66,
+ "cost": 0.0043968,
+ "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_sn84027239_18700518e1_R",
  "extra": {},

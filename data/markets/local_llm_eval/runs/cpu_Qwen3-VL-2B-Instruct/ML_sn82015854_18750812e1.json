@@ -1,0 +1,48 @@
+{
+ "ok": true,
+ "text": "P\t5 6\nR\t5\t0.768 0.578 0.959 0.8\tL\tNorth Side Public Square. Gate City Markets. Corrected weekly by Rockafellow & Greenlee, Grocers. Knoxville Market. 1875\nR\t8\t0.67 0.577 0.993 0.811\tD\tCHICAGO MARKETS. Chicago\t\t\t\nR\t8\t0.678 0.629 0.839 0.874\tD\tCHICAGO MARKETS. Chicago\t\t\t\nR\t8\t0.678 0.837 0.85 0.943\tD\tCHICAGO MARKETS. Chicago\t\t\t\nP\t8\t0.678 0.837 0.85 0.943\tD\tCHICAGO MARKETS. Chicago\t\t\t\nR\t8\t0.678 0.837 0.85 0.943\tD\tCHICAGO MARKETS. Chicago\t\t\t\nR\t8\t0.678 0.837 0.85 0.943\tD\tCHICAGO MARKETS. Chicago\t\t\t\nR\t8\t0.678 0.83",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 4766,
+  "completion_tokens": 296
+ },
+ "finish": "loop",
+ "seconds": 241.1,
+ "ttft_s": 53.7,
+ "prefill_tok_s": 88.7,
+ "decode_tok_s": 1.57,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "id": "ML_sn82015854_18750812e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   787,
+   1396
+  ],
+  [
+   980,
+   1122
+  ],
+  [
+   623,
+   1500
+  ],
+  [
+   900,
+   876
+  ]
+ ],
+ "rss_peak_gb": 7.6,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.0
+ }
+}

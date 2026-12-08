@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.332 0.695 0.474 1.0\tL\tFREMONT RETAIL MARKET.\tFremont\tCorrected Wednesday\tCommercial Matters.\n\t\tWheat\tNo. 2\t11-30\tper bu\tu\t1\n\t\tCorn\t\t50c\tper bu\tu\t1\n\t\tOats\t\t?\tper bu\tu\t1\n\t\tBuckwheat\t\t75c\tper bu\tu\t1\n\t\tRye\t\t7\tper bu\tu\t1\n\t\tFlaxseed\t\t$1.50\tper bu\tu\t1\n\t\tClover seed\t\t$4-50 to $5.00\tper bu\tu\t1\n\t\tTimothy seed\t\t$3.004.00\tper bu\tu\t1\n\t\tHay\t\t$8.0ta$10.00\tper ton\tu\t1\n\t\tSpring Wheat Flour\t\t$5.20\tper bbl\tu\t1\n\t\tWhite Wheat Flour\t\t$7.90\tper bbl\tu\t1\n\t\tRed Wheat Flour\t\t$7.00\tper bbl\tu\t1\n\t\tCorn Meal\t\t$1.74\tper owt\tu\t1\n\t\tWhite Ash (Lumber)\t\t$18\tper M\tu\t1\n\t\tPoplar (Lumber)\t\t20\tper M\tu\t1\n\t\tBlack Walnut (Lumber)\t\t30\tper M\tu\t1\n\t\tWhite Fish\t\t$8.50\tper bbl\tu\t1\n\t\tMackerel\t\t$3.00\tper kit\tu\t1\n\t\tRice\t\t10c\tper lb\tu\t1\n\t\tTable Salt\t\t10a25c\tper sack\tu\t1\n\t\tCoarse Salt\t\t$2M\tper bbl\tu\t1\n\t\tRock Salt\t\t$2.20\tper bbl\tu\t1\n\t\tChickens\t\t8c\tper lb\tu\t1\n\t\tDressed Chickens\t\t10o\tper lb\tu\t1\n\t\tTurkeys\t\t12X\tper lb\tu\t1\n\t\tDressed Ducks\t\t12c\tper lb\tu\t1\n\t\tGeese\t\t6c\tper lb\tu\t1\n\t\tHams\t\txiz\tper lb\tu\t1\n\t\tBacon\t\t10e\tper lb\tu\t1\n\t\tCheese\t\t16al8c\tper lb\tu\t1\n\t\tPotatoes\t\t75c\tper bush\tu\t1\n\t\tSutter (Butter)\t\t18c\tper lb\tu\t1\n\t\tOnions\t\t75\tper bush\tu\t1\n\t\tGreen Apples\t\t$1.15\tper bush\tu\t1\n\t\tDried Apples\t\t10.00\tper 10\tu\t1\n\t\tDried Peaches\t\tlfo\tper lb\tu\t1\n\t\tFeathers\t\tlie\tper lb\tu\t1\n\t\tBeeswax\t\t23q\tper lb\tu\t1\n\t\tWool\t\t4Cc\tper lb\tu\t1\n\t\tBrown Sugar\t\t10alijic\tper lb\tu\t1\n\t\tWhite Sugar\t\t14al5\tper lb\tu\t1\n\t\tRio Coffee\t\t20&23\tper lb\tu\t1\n\t\tJava Coffee\t\t30c\tper lb\tu\t1\n\t\tGround Coffees\t\tMaSOc\tper lb\tu\t1\n\t\tImperial Tea\t\t$1.001.50\tper lb\tu\t1\n\t\tGunpowder Tea\t\t$1.25al.60\tper lb\tu\t1\n\t\tJapan Tea\t\t78cal.25\tper lb\tu\t1\nN\tOCR noise in price rows (e.g., \"11-30\" for wheat, \"7\" for rye, \"?\", \"owt\" for sack, \"xiz\" for hams, \"10e\" for bacon, \"10o\" for dressed chickens, \"lie\" for feathers, \"23q\" for beeswax, \"4Cc\" for wool, \"10alijic\" for brown sugar, \"MaSOc\" for ground coffee, \"10a25c\" for salt, \"2M\" for coarse salt, \"12X\" for turkeys). Many prices appear to be missing the \"c\" for cents or have garbled digits due to OCR errors on old print. The \"Fremont\" market is local.",
+ "usage": {
+  "prompt_tokens": 2349,
+  "completion_tokens": 1058,
+  "total_tokens": 3407,
+  "cost": 0.000324043,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000324043,
+   "upstream_inference_prompt_cost": 0.000194967,
+   "upstream_inference_completions_cost": 0.000129076
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 2.92,
+ "cost": 0.000324043,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn85038229_18710519e1",
+ "extra": {},
+ "input": "ocr_text"
+}

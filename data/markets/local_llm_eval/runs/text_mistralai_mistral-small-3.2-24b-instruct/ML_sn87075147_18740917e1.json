@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.585 0.188 0.786 0.509\tL\tThe following is the market report :\t\tCorrected Wednesday\tFlour bbl. 9 8 25\n\t\tFlour\t\t9 8 25\tper bbl\tb\t1\n\t\tWheat\t\t1 40\tper bu\tb\t1\n\t\tCorn\t\t50 55\tper bu\tb\t1\n\t\tOats\t\t35\tper bu\tb\t1\n\t\tPotatoes\t\t1 00\tper bu\tb\t1\n\t\tBran\t\t10\tper bu\tb\t1\n\t\tShip Stuff\t\t25\tper\t\tb\t1\n\t\tButter\t\t15\tper lb\tb\t1\n\t\tEggs\t\t8\tper do\tb\t1\n\t\tFlax Seed\t\t1 00\tper bu\tb\t1\n\t\tDried Apples\t\t1 00\tper bu\tb\t1\n\t\tTimothy Seed\t\t3 25\tper bu\tb\t1\n\t\tDried Peaches\t\t1 50\tper bu\tb\t1\n\t\tBeans\t\t75I 00\tper bu\tb\t1\nN\t\"75I 00\" likely means 75@100 (range), but transcribed as printed. \"do\" for \"dozen\" in eggs.",
+ "usage": {
+  "prompt_tokens": 1564,
+  "completion_tokens": 335,
+  "total_tokens": 1899,
+  "cost": 0.0001843,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001843,
+   "upstream_inference_prompt_cost": 0.0001173,
+   "upstream_inference_completions_cost": 6.7e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 3.44,
+ "cost": 0.0001843,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn87075147_18740917e1",
+ "extra": {},
+ "input": "ocr_text"
+}

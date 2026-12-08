@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 3\nR\t3\t0.73 0.28 0.86 0.47\tL\tPAINESVILLE MARKET.\tPainesville\tOct. 30—6 P.M.\tJOURNAL OFFICE\t\n\t\tFlour\tSpring Wheat\t6 50\t\tu\t1\n\t\tFlour\tXX Red Winter\t7 00\t\tu\t1\n\t\tFlour\tXX Amber\t8 00\t\tu\t1\n\t\tFlour\tXX White\t9 00\t\tu\t1\n\t\tRye Flour\t\t5 00\tper cwt\tu\t1\n\t\tBuckwheat Flour\t\t1 50@1 60\tper cwt\tu\t0\n\t\tCorn Meal\t\t2 50\t\tu\t0\n\t\tSalt\t\t2 40\tper bbl\tu\t0\n\t\tPickled Pork\t\t13 00\tper bbl\tu\t0\n\t\tNo. 1 Truck\t\t5 40\tper bbl\tu\t0\n\t\tPotatoes\t\t45 store\tper bbl\tu\t0\nR\t3\t0.73 0.47 0.86 0.62\tD\tCLEVELAND\tCleveland\tOct. 30\t\t\nR\t3\t0.73 0.62 0.86 0.70\tD\tCINCINNATI\tCincinnati\tOct. 30\t\t\nR\t3\t0.73 0.70 0.86 0.76\tD\tToledo\tToledo\tOct. 20\t\t\nN\tCleveland, Cincinnati and Toledo are big-city reports, noted only. Painesville table partly illegible; page 2 has no market report.",
+ "usage": {
+  "prompt_tokens": 2196,
+  "completion_tokens": 10644,
+  "total_tokens": 12840,
+  "cost": 0.0039636,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0039636,
+   "upstream_inference_prompt_cost": 0.00013176,
+   "upstream_inference_completions_cost": 0.00383184
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10244,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 46.11,
+ "cost": 0.0039636,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028193_18711021e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

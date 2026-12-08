@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 4 4\nR\t3\t0.246 0.66 0.396 0.80\tL\tFrom the State Journal. (market quotations, heading garbled)\t\t\tFrom the State Journal\tLocal by inclusion, not confirmed: the paper's town is not printed in the OCR. Heading and most figures are garbled.\n\t\tWheat\t\t70\tcents\tu\t1\n\t\tOats\t\t20@2?\t\tu\t1\n\t\tBarley\tNo. 2\t?\t\tu\t0\n\t\tPotatoes\t\t10@15\t\tu\t1\n\t\tBeef cattle\t\t?\tper cwt\tu\t0\n\t\tHogs\t\t?\tper cwt\tu\t0\n\t\tSheep\t\t2.50@4.00\tper head\tu\t1\n\t\tTurnips\t\t10@20\tper bu\tu\t1\n\t\tChickens\tspring\t?\tper doz\tu\t0\n\t\tButter\t\t1?20\t\tu\t0\n\t\tHides\tgreen salt\t?\t\tu\t0\n\t\tHides\tgreen\t?\t\tu\t0\n\t\tHides\tcured salt\t10\t\tu\t1\n\t\tHides\tdry\t?\t\tu\t0\nR\t3\t0.246 0.76 0.396 0.94\tL\tRed Cloud Retail Market.\tRed Cloud\tCorrected weekly\tcorrected weekly by r. BA?M.\tRetail grocery-style list under a \"Corrected weekly\" line, kept as local per the rules. Several rows are badly garbled.\n\t\tRice\t\t?\t\tu\t0\n\t\tTea\t\t75@$1.00\tper ?\tu\t1\n\t\thsgsptr\t\t10\tper dozen\tu\t1\nR\t4\t0.425 0.079 0.579 0.14\tD\tNEW YORK.\tNew York\t\t\t\nR\t4\t0.425 0.15 0.579 0.21\tD\tCHICAGO.\tChicago\t\t\t\nR\t4\t0.425 0.25 0.648 0.30\tD\tST. LOUIS.\tSt. Louis\t\t\t\nR\t4\t0.425 0.35 0.648 0.40\tD\tCINCINNATI.\tCincinnati\t\t\t\nR\t4\t0.425 0.42 0.648 0.46\tD\tMILWAUKEE.\tMilwaukee\t\t\t\nR\t4\t0.425 0.47 0.648 0.52\tD\tDES MOINES.\tDes Moines\tNot on the big-city list, but a city market outside the local area, so recorded as distant.\nN\tThe Red Cloud section appears in images 1 and 4, which overlap; it is recorded once. The \"hsgsptr\" commodity name is not clearly readable; \"dozen\" suggests eggs. Hides rows fall before the Red Cloud heading in reading order, so they are assigned to the State Journal section. The legal notices, the \"Wanted\" ad, and the store ads were skipped.",
+ "usage": {
+  "prompt_tokens": 9557,
+  "completion_tokens": 12226
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 53.29,
+ "cost": 0.00757466,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84022835_18751223e1",
+ "extra": {},
+ "input": "ocr_text"
+}

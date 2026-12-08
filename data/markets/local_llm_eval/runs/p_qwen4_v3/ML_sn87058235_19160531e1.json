@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 8\nN\tPage 2 contains only news articles (egg-business totals, weather clipping); page 8 shows a Decorah dealer ad \"WOOL Highest Prices Paid / The Adams Seed Co.\" with no printed prices, so no local market report was found.",
+ "usage": {
+  "prompt_tokens": 3165,
+  "completion_tokens": 1177,
+  "total_tokens": 4342,
+  "cost": 0.00061362,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00061362,
+   "upstream_inference_prompt_cost": 0.0001899,
+   "upstream_inference_completions_cost": 0.00042372
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1119,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 7.84,
+ "cost": 0.00061362,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87058235_19160531e1",
+ "extra": {},
+ "prompt": "v3",
+ "per_zoom": false
+}

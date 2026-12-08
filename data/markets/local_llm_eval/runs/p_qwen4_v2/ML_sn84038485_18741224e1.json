@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.34 0.23 0.66 0.34\tD\tTHE MARKETS.\tNew York\t\t\nR\t1\t0.34 0.35 0.66 0.48\tD\tTHE MARKETS.\tChicago\t\t\nR\t1\t0.34 0.49 0.66 0.56\tD\tTHE MARKETS.\tEast Liberty\t\t\nR\t1\t0.34 0.57 0.66 0.65\tD\tTHE MARKETS.\tCincinnati\t\t\nR\t1\t0.34 0.66 0.66 0.70\tD\tTHE MARKETS.\tSt. Louis\t\t\nR\t1\t0.34 0.70 0.66 0.75\tD\tTHE MARKETS.\tMilwaukee\t\t\nR\t1\t0.34 0.75 0.66 0.80\tD\tTHE MARKETS.\tToledo\t\t\nR\t1\t0.34 0.81 0.66 0.86\tD\tTHE MARKETS.\tCleveland\t\t\nR\t1\t0.34 0.86 0.66 0.90\tD\tTHE MARKETS.\tBuffalo\t\t\nR\t1\t0.34 0.90 0.66 0.93\tD\tTHE MARKETS.\tDetroit\t\t\nR\t2\t0.14 0.35 0.80 0.67\tL\tToledo Market.\tToledo\t\t\t\n\t\tFlour\t\t$2.30@\tper cwt\tu\t1\n\t\tHogs\tLive\t5.80@6.00\tper cwt\tu\t1\n\t\tWheat\tNo. 1\t68@\t\tu\t1\n\t\tWheat\tNo. 2\t65@\t\tu\t1\n\t\tWheat\tNo. 3\t60@\t\tu\t1\n\t\tWheat\tRejected\t57@\t\tu\t1\n\t\tBarley\tNo. 2\t1.05@\t\tu\t1\n\t\tBarley\tNo. 3\t95@\t\tu\t1\n\t\tBarley\tRejected\t85@\t\tu\t1\n\t\tOats\t\t35@40\t\tu\t1\n\t\tFlax Seed\t\t1.40@1.50\t\tu\t1\n\t\tCorn\tShelled\t45@\t\tu\t1\n\t\tCorn\tIn the ear\t42@\t\tu\t1\n\t\tOnions\t\t1.00@\t\tu\t1\n\t\tPotatoes\t\t40@50\t\tu\t1\n\t\tButter\t\t18@25\tper lb\tu\t1\n\t\tLard\t\t15@\t\tu\t1\n\t\tEggs\t\t15@\tper Doz.\tu\t1\n\t\tTurkey\tLive\t6@\t\tu\t1\n\t\tChickens\tLive\t3@\t\tu\t1\n\t\tApples\tIllinois\t3.25\t\tu\t1\n\t\tApples\tMichigan\t4.25\t\tu\t1\nN\tPage 1 \"THE MARKETS\" column lists only distant big-city markets (rows empty). Page 2 \"Toledo Market\" is a dealer/market table with retail prices, treated as the paper's own local market although Toledo also appears in the distant list; recorded local per the unsure-rule. The \"@\" symbol is printed after many single prices and is transcribed as-is.",
+ "usage": {
+  "prompt_tokens": 3512,
+  "completion_tokens": 5395,
+  "total_tokens": 8907,
+  "cost": 0.00215292,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00215292,
+   "upstream_inference_prompt_cost": 0.00021072,
+   "upstream_inference_completions_cost": 0.0019422
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4581,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 36.57,
+ "cost": 0.00215292,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84038485_18741224e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

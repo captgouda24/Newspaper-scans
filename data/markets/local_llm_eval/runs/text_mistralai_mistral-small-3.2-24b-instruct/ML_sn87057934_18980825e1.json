@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t1\t0.746 0.49 0.925 1.0\tD\tCHICAGO MARKETS.\tChicago\tAug. 24\t\tnote: distant market report\nR\t2\t0.35 0.149 0.528 0.435\tL\tMarkets\t\t\tCorn\t\t21c\tper bu\tu\t1\nR\t2\t0.35 0.149 0.528 0.435\tL\tMarkets\t\t\tOats\t\t17c\tper bu\tu\t1\nR\t2\t0.35 0.149 0.528 0.435\tL\tMarkets\t\t\tWheat\t\t45c\tper bu\tu\t1\nR\t2\t0.35 0.149 0.528 0.435\tL\tMarkets\t\t\tBarley\t\t28c\tper bu\tu\t1\nR\t2\t0.35 0.149 0.528 0.435\tL\tMarkets\t\t\tHogs\t\t3.00\tper\t\t1\nR\t4\t0.065 0.024 0.243 0.315\tL\tBrayton Wednesday's Markets\tBrayton\t\t\tOats\t\t16c\tper bu\tu\t1\nR\t4\t0.065 0.024 0.243 0.315\tL\tBrayton Wednesday's Markets\tBrayton\t\t\tWheat\t\t47c\tper bu\tu\t1\nR\t4\t0.065 0.024 0.243 0.315\tL\tBrayton Wednesday's Markets\tBrayton\t\t\tCorn\t\t21c\tper bu\tu\t1\nN\tnote: \"Jake Bauer\" mentions buying produce (butter, eggs, hides, corn, oats) but no prices are given",
+ "usage": {
+  "prompt_tokens": 4429,
+  "completion_tokens": 495,
+  "total_tokens": 4924,
+  "cost": 0.000431175,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000431175,
+   "upstream_inference_prompt_cost": 0.000332175,
+   "upstream_inference_completions_cost": 9.9e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 5.19,
+ "cost": 0.000431175,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn87057934_18980825e1",
+ "extra": {},
+ "input": "ocr_text"
+}

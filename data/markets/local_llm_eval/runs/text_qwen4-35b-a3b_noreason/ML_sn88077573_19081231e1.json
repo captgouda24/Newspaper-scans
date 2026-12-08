@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.664 0.434 0.827 0.821\tL\tLOCAL PRODUCE MARKET\t\tCorrected Daily by Chas Turner H. Co.\t\t\n\tBUYING PRICE\tButter\t\t24c\tper lb\tb\t1\n\tBUYING PRICE\tEggs\t\t25c\tper dozen\tb\t1\n\tBUYING PRICE\tLard\t\t8 1/2c\tper lb\tb\t1\n\tBUYING PRICE\tPopcorn\t\t2c\tper lb\tb\t1\n\tBUYING PRICE\tPotatoes\t\t60c\tper bu\tb\t1\n\tSELLING PRICE\tButter\t\t28c\tper lb\ts\t1\n\tSELLING PRICE\tEggs\t\t30c\tper dozen\ts\t1\n\tSELLING PRICE\tCheese\tN. Y. cream\t20c\tper lb\ts\t1\n\tSELLING PRICE\tLard\t\t12 1/2c\tper lb\ts\t1\n\tSELLING PRICE\tSyrup\t\t10c\tper gal\ts\t1\n\tSELLING PRICE\tSugar\t\t5c to 6 1/2c\tper lb\ts\t1\n\tSELLING PRICE\tTeas\t\t10c to $1.00\tper lb\ts\t1\n\tSELLING PRICE\tVinegar\t\t21c\tper gal\ts\t1\n\tSELLING PRICE\tSalt\t\t$1.25\tper bbl\ts\t1\n\tSELLING PRICE\tHand picked Navy Beans\t\t5c\tper lb\ts\t1\n\tSELLING PRICE\tCarolina Head Rice\t\t10c per lb. or 9 lbs. for 85c\t\ts\t1\n\tSELLING PRICE\tLima Beans\t\t10c\tper lb\ts\t1\n\tSELLING PRICE\tMarrowfat Beans\t\t7c per lb. or 4 lbs. for 25c\t\ts\t1\n\tSELLING PRICE\tCracked Hominy\t\t5c or 3 lbs. for 10c\t\ts\t1\n\tSELLING PRICE\tCorn Meal\t\t20c\tper sack\ts\t1\n\tSELLING PRICE\tGraham Flour\t\t20c\tper sack\ts\t1\n\tSELLING PRICE\tPrunes\t\t8 1/2 to 15c\tper lb\ts\t1\n\tSELLING PRICE\tSeed Raisins\t\t13c per lb., 2 lbs. 25c\t\ts\t1\n\tSELLING PRICE\tCleaned Currants\t\t30c\tper lb\ts\t1\n\tSELLING PRICE\tGolden Flake\t\t$1.40\tper 1/4 bbl\ts\t1\n\tSELLING PRICE\tClover Leaf\t\t$1.00\tper 1/4 bbl\ts\t1\nR\t2\t0.67 0.35 0.82 0.48\tD\tTOLEDO GRAIN\tToledo, O.\tDec. 31\t\t\nR\t1\t0.664 0.434 0.827 0.821\tD\tNEW YORK PRODUCE\tNew York\tDec. 31\t\t\nN\tChas Turner H. Co. store ad with buying and selling prices; treated as local market. OCR very noisy; some prices uncertain.",
+ "usage": {
+  "prompt_tokens": 2342,
+  "completion_tokens": 756,
+  "total_tokens": 3098,
+  "cost": 0.00041268,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00041268,
+   "upstream_inference_prompt_cost": 0.00014052,
+   "upstream_inference_completions_cost": 0.00027216
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 5.43,
+ "cost": 0.00041268,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88077573_19081231e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

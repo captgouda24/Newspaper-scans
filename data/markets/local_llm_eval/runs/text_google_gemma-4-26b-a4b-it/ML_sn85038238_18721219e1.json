@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.57 0.45 0.71 0.68\tL\tMARKET REPORTS.\t\t\n\t\tWheat\t\t1 30\t\tb\t1\n\t\tCorn, old\t\t15\t\tb\t1\n\t\tCorn, new\t\t30\t\tb\t1\n\t\tClover seed\t\t4 75\t\tb\t1\n\t\tOats\t\t25\t\tb\t1\n\t\tButter\t\t16\t\tb\t1\n\t\tEggs\t\t5\t\tb\t1\n\t\tTables\t\t4 45\t\tb\t1\n\t\tFlour, retail\t\t6 00\t\tb\t1\nR\t3\t0.6 0.6 0.7 0.7\tL\tEast Liberty Live Stock Market.\tEast Liberty\tDec. 16\t\n\t\tCattle\t\t?6 50\t\tb\t0\n\t\tCattle, stockers\t\t35 40\t\tb\t0\n\t\tSheep, best\t\t55 60\t\tb\t0\n\t\tSheep, medium\t\t55 50\t\tb\t0\n\t\tSheep, common\t\t50 40\t\tb\t0\n\t\tHogs, Philadelphia\t\t4 10 4 20\t\tb\t0\n\t\tHogs, Yorkers\t\t3 10 4 10\t\tb\t0\nR\t4\t0.6 0.1 0.7 0.4\tD\tCHICAGO\tChicago\t\t\t\n\t\tBEEF CATTLE, Choice\t\t5 50 5 75\t\tb\t1\n\t\tBEEF CATTLE, Good to Prime\t\t4 40 4 35\t\tb\t1\n\t\tBEEF CATTLE, Good\t\t4 40 3 85\t\tb\t1\n\t\tHOGS, Live\t\t8 70 8 50\t\tb\t1\n\t\tPORK, Mesa\t\t12 00 10 50\t\tb\t1\n\t\tLARD\t\t1\t\tb\t1\n\t\tOATS, No. 1\t\t1 19 1 14\t\tb\t1\n\t\tCORN, No. 1\t\t1 11 1 14\t\tb\t1\n\t\tRYE, No. 1\t\t1 10 1 15\t\tb\t1\n\t\tWHEAT, No. 1 Spring\t\t1 53 1 45\t\tb\t1\n\t\tWHEAT, No. 1 Red Winter\t\t1 78 1 83\t\tb\t1\n\t\tCORN, Mixed\t\t.40 .45\t\tb\t1\n\t\tOATS\t\t.37 .40\t\tb\t1\n\t\tRYE\t\t.70 .75\t\tb\t1\n\t\tPORK, Mesa\t\t12 00 10 50\t\tb\t1\n\t\tLARD\t\t1\t\tb\t1\nR\t4\t0.4 0.1 0.7 0.4\tD\tST. LOUIS.\tSt. Louis\t\t\t\n\t\tBEEF CATTLE, Choice\t\t5 50 5 75\t\tb\t1\n\t\tBEEF CATTLE, Good to Prime\t\t4 40 4 35\t\tb\t1\n\t\tBEEF CATTLE, Good\t\t4 40 3 85\t\tb\t1\n\t\tFLOUR, Fall XX\t\t6 00 6 50\t\tb\t1\n\t\tWHEAT, No. Red Winter\t\t1 78 1 83\t\tb\t1\n\t\tCORN, Mixed\t\t.40 .45\t\tb\t1\nR\t4\t0.4 0.1 0.7 0.4\tD\tMILWAUKEE.\tMilwaukee\t\t\t\n\t\tWHEAT, Spring, No. 1\t\t1 19 1 14\t\tb\t1\n\t\tRYE, No. 1\t\t1 10 1 15\t\tb\t1\n\t\tBARLEY, No. 1\t\t.40 .45\t\tb\t1\n\t\tFLOUR, Family, New\t\t7 50 7 75\t\tb\t1\n\t\tWHEAT, Bed\t\t1 53 1 45\t\tb\t1\n\t\tCORN\t\t.40 .45\t\tb\t1\n\t\tOATS\t\t.37 .40\t\tb\t1\n\t\tRYE\t\t.70 .75\t\tb\t1\n\t\tPORK, Mesa\t\t12 00 10 50\t\tb\t1\n\t\tLARD\t\t1\t\tb\t1\nR\t4\t0.4 0.1 0.7 0.4\tD\tCLEVELAND.\tCleveland\t\t\t\n\t\tWHEAT, No. 1 Red\t\t1 53 1 45\t\tb\t1\nR\t4\t0.4 0.1 0.7 0.4\tD\tDETROIT.\tDetroit\t\t\t\n\t\tWHEAT, No. 1 Amber\t\t1 53 1 45\t\tb\t1\nR\t4\t0.4 0.1 0.7 0.4\tD\tTOLEDO.\tToledo\t\t\t\n\t\tWHEAT, Amber Mich.\t\t1 53 1 45\t\tb\t1\n\t\tWHEAT, No. Red\t\t1 53 1 45\t\tb\t1\n\t\tCORN, Mixed\t\t.40 .45\t\tb\t1\nN\tImage 1: \"MAUKl'I REPOKTS\" is likely \"MARKET REPORTS\". Image 1: \"East Liberty Live Stock Market\" is local. Image 2: Chicago, St. Louis, Milwaukee, Cleveland, Detroit, Toledo are distant cities.",
+ "usage": {
+  "prompt_tokens": 3553,
+  "completion_tokens": 1289,
+  "total_tokens": 4842,
+  "cost": 0.00081924,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 2,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00081924,
+   "upstream_inference_prompt_cost": 0.0003552,
+   "upstream_inference_completions_cost": 0.00046404
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 17.52,
+ "cost": 0.00081924,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85038238_18721219e1",
+ "extra": {},
+ "input": "ocr_text"
+}

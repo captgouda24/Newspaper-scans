@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.325 0.0 0.508 0.279\tL\tLOCAL MARKETS\t\t\t\tHeading not captured in OCR; region is a local produce price list\n\t\tBuckwheat\t\t1 85\tper hundred\t\t1\n\t\tWheat\t\t88?\t\t\t0\n\t\tOats\t\t4f?\t\t\t0\n\t\tRye\t\t\t0\t\t1\n\t\tBarley\t\t1 25\tper cwt\t\t1\n\t\tBeans\t\t\t2\t\t\t0\n\t\tHay\t\t8 00\t\t\t1\n\t\tCorn, shelled\t\t.80\t\t\t1\n\t\tEar Corn\t\t35\t\t\t1\n\t\tPotatoes\t\t.50\t\t\t1\n\t\tPork, dressed\t\t07\t\t\t1\n\t\tVeal, dressed\t\t07\t\t\t1\n\t\tVeal, alive\t\t4 to 6\t\t\t1\n\t\tBeef, dressed\t\t6 to 8c\t\t\t1\n\t\tHens, picked\t\t\t07\t\t1\n\t\tHens, alive\t\t07\t\t\t1\n\t\tRoosters, spring\t\t07\t\t\t1\n\t\tRoosters, old\t\t07\t\t\t1\n\t\tSpring Chickens\t\t08\t\t\t1\n\t\tTurkeys, dressed\t\tIf\t\t\t0\n\t\tPork, alive\t\t5c\t\t\t1\n\t\tBeef, alive\t\t2 to 5c\t\t\t1\n\t\tButter\t\t22\t\t\t1\nN\tHeading not visible in OCR; prices are in cents unless otherwise noted. Several prices are ambiguous due to OCR noise (e.g. Wheat \"88)\", Oats \"4f)\", Turkeys \"If\"). \"Beer, dressed\" likely is \"Beef, dressed\". \"Pork, alive\" and \"Beef, alive\" may be poultry prices misread. Market town not identified from OCR.",
+ "usage": {
+  "prompt_tokens": 1325,
+  "completion_tokens": 450,
+  "total_tokens": 1775,
+  "cost": 0.0002415,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002415,
+   "upstream_inference_prompt_cost": 7.95e-05,
+   "upstream_inference_completions_cost": 0.000162
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 2.75,
+ "cost": 0.0002415,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn96076776_19080821e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

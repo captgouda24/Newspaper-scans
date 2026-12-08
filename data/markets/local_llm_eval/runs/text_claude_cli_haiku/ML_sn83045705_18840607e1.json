@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1 1 1 1 1\nR\t1\t0.581 0.346 0.727 0.575\tL\tWICHITA MARKETS.\tWichita\t\t\tHeading OCR read \"WKJH1TA MARKEJS.\" Wichita treated as local because the paper's town is not printed in this region. Kansas City is a big city, so its report is distant.\n\tLive Stock\tShipping steers\t\t?\t\tu\t0\n\tLive Stock\tButchers' steers\t\t3 25@4 ?0\t\tu\t1\n\tLive Stock\tFat cows and heifers\t\t4 ?@4 ?\t\tu\t0\n\tLive Stock\tStock and feeding hogs\t\t4 ?0@4 40\t\tu\t1\n\tProduce\tPotatoes\twholesale\t50\tbu\ts\t1\n\tProduce\tPotatoes\tretail\t1 00\tbu\ts\t1\n\tProduce\tPotatoes, new\t\t15\tpeck\tu\t1\n\tProduce\tEggs\t\t?\t\tu\t0\n\tProduce\tButter\t\t20\t\tu\t1\n\tProduce\tCheese\t\t17\t\tu\t1\n\tProduce\tChickens\t\t?\tlb\tu\t0\n\tProduce\tChickens\t\t?\tdozen\tu\t0\n\tProduce\tS.C. Hams\t\t15\t\tu\t1\n\tProduce\tS.C. Bulk Bacon\t\t12?\t\tu\t1\n\tProduce\tBacon sides\t\t12\t\tu\t1\n\tProduce\tD.S. sides\t\t10\t\tu\t1\n\tProduce\tShoulders\t\t12\t\tu\t1\n\tProduce\tLard\t\t1 20\t\tu\t1\n\tProduce\tCorn meal\t\t1 00\t\tu\t1\n\tProduce\tCorn meal\t\t3 50\t\tu\t1\n\tProduce\tFlour, high patent\t\t2 ?5@2 ?\t\tu\t1\n\tProduce\tFlour, patent\t\t2 45@2 05\t\tu\t1\n\tProduce\tFlour, XXXX\t\t2 00\t\tu\t1\n\tProduce\tChop feed\t\t80@1 00\t\tu\t1\n\tProduce\tBran\t\t?\t\tu\t0\n\tProduce\tMilling wheat\t\t50@75\t\tu\t1\n\tProduce\tShipping wheat\t\t?\t\tu\t0\n\tProduce\tCorn\t\t2?@30\t\tu\t1\n\tProduce\tCorn, pure white\t\t55?40\t\tu\t0\nR\t1\t0.585 0.660 0.720 0.735\tD\tKANSAS CITY LIVE STOCK.\tKansas City\tJune ?, 1884\t\t\tBig city, distant.\nR\t1\t0.585 0.700 0.720 0.752\tD\tST. LOUIS GRAIN AND PRODUCE.\tSt. Louis\tJune ?, 1884\t\t\tBig city, distant.\nR\t1\t0.585 0.785 0.720 0.900\tD\tCHICAGO GRAIN AND PRODUCE.\tChicago\tJune ?, 1884\t\t\tBig city, distant. Continues into image 4.\nR\t1\t0.585 0.860 0.720 0.970\tD\tCHICAGO LIVE STOCK.\tChicago\tJune ?, 1884\t\t\tBig city, distant.\nN\tWichita livestock and produce text is heavily garbled. Several prices are marked ? and legible 0. Fat shipping hogs and sheep have no legible price and were omitted. Flour XXX and Oats have no price and were omitted. For Potatoes, \"SO 1 00 75\" was read as wholesale 50 and retail 1 00; the 75 could not be placed. The Corn meal prices and the price units (per bu, per bbl) are not printed clearly, so they are left blank or unsure. The New York money market report is financial, not a market for local goods, so it was skipped.",
+ "usage": {
+  "prompt_tokens": 9649,
+  "completion_tokens": 15164
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 63.75,
+ "cost": 0.00906206,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn83045705_18840607e1",
+ "extra": {},
+ "input": "ocr_text"
+}

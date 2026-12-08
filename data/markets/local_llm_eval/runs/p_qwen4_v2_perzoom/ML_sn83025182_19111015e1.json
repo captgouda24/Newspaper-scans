@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "seconds": 67.32,
+ "cost": 0.00491064,
+ "provider": "Makora",
+ "usage": {
+  "prompt_tokens": 6526,
+  "completion_tokens": 12553
+ },
+ "text": "P\t13\nR\t13\t0.41 0.71 0.545 0.84\tD\tTHE MARKETS\tChicago\tOct. 14\tGate City Leased Wire Service\tChicago grain market narrative; text continues below image.\nN\tOnly market report on this page is a distant Chicago grain market; no local market report present.\nR\t2\t0.66 0.76 0.82 0.94\tD\tDaily Range of Prices.\tChicago\tOct. 14\t\t\nR\t2\t0.83 0.74 0.95 0.83\tD\tChicago Live Stock.\tChicago\tOct. 14\t\t\nR\t2\t0.66 0.92 0.82 0.99\tD\tSt. Louis Hay Market.\tSt. Louis\tOct. 14\t\t\nR\t2\t0.83 0.86 0.95 0.93\tL\tLocal Grain Market.\tKeokuk\tOct. 10\t\t\n\tWheat\tNo. 2 red\t.83\t\tu\t1\n\tWheat\tNo. 3 red\t.81\t\tu\t1\n\tWheat\tNo. 2 hard\t.94\t\tu\t1\n\toats\twhite\t.42\t\tu\t1\n\toats\tmixed\t.40\t\tu\t1\n\tCorn\t\t.61\t\tu\t1\nR\t2\t0.83 0.92 0.95 0.99\tL\tLocal Live Stock.\tKeokuk\tOct. 10\tJoseph Haubert\t\n\tHogs\tGood butchers\t$5.75\t\tu\t1\n\tSheep\tButchers\t$2.50@4.00\t\tu\t1\n\tLambs\t\t$6 to $6.50\t\tu\t1\n\tCalves\t\t$5.00 to $6.00\t\tu\t1\nN\tSt. Louis Hay Market text continues at top of right column (\"prairie, $10.00 to $15.00; alfalfa, $15.00 to $17.00.\"). Chicago and St. Louis reports are distant big-city markets.\nR\t3\t0.05 0.15 0.50 0.82\tD\tThe Grain Market.\tChicago\tOct. 14\tGate City Leased Wire Service.\tDistant wire report; only price movements in cents given, no price levels.\nR\t3\t0.52 0.36 0.98 1.00\tD\tThe Stock Market.\tNew York\tOct. 14\t\tDistant wire report on financial markets; no produce prices.\nN\tPage contains only distant wire-service market reports (Chicago grain, New York stock/financial); no local market prices. Masthead \"THE MARKETS\" is cut off at the top of the image.",
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83025182_19111015e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": true
+}

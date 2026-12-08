@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t7 7\nR\t7\t0.664 0.434 0.827 0.821\tL\tLOCAL PRODUCE MARKET\tClas Tunur H. Co.\tDec. 31\t\t\n\t\tbutter\t\t24c\tper lb\ts\t1\n\t\teggs\t\t25c\tper dozen\ts\t1\n\t\tLard\t1-2a\tper m.\ts\t1\n\t\tPopcorn\t2c\t\ts\t1\n\t\tPotatoes\t\tfiCo.\tper hu.\ts\t1\n\t\tbutter\t\t28c\tper in.\ts\t1\n\t\tEggs\t30c\tper doen.\ts\t1\n\t\tCream\t20c\tper iu.\ts\t1\n\t\tLard\t1-2c\tper lb\ts\t1\n\t\tSyr.up\t10c\tper gat.\ts\t1\n\t\tSugarii\t5c to 6 1-2c\tper lb.\ts\t1\n\t\tTeas\t10c to $1.00\tper lb.\ts\t1\n\t\tVinegar\t2.1c\tper gal.\ts\t1\n\t\tsalt\t$1.25\tper lb.\ts\t1\n\t\tNavy Beans\t5c\tper lb.\ts\t1\n\t\tCarolina Head Rice\t10c\tper lb.\ts\t1\n\t\tLima Beans\t10c\tper lb.\ts\t1\n\t\tMarrowfat Beans\t7c\tper lb.\ts\t1\n\t\tCrocked Hominy\t10c\tfor 1 or 3 lbs.\ts\t1\n\t\tCorn Meal\t20c\tper sack\ts\t1\n\t\tGraham Flour\t20c\tper sack\ts\t1\n\t\tPruns\t1.3 to 1.50\tper lb.\ts\t1\n\t\tSeed Raisins\t13c\tper lb.\ts\t1\n\t\tCleaned currants\t10c\tper lb.\ts\t1\n\t\tGolden Flake\t$1.40\t1-4 lb.\ts\t1\n\t\tClover Leaf\t$1.60\t1-4 lb.\ts\t1\nR\t7\t0.67 0.35 0.82 0.48\tD\tTOLEDO GRAIN\tToledo\tDec. 31\t\t\n\t\tWheat\tCash and December\t1 1-2\tper bu\ts\t1\n\t\tWheat\tCash and December\t1 1-2\tper bu\ts\t1\n\t\tWheat\tMay\t1.00\tper bu\ts\t1\n\t\tWheat\tJuly\t1.01 3-1\tper bu\ts\t1\n\t\tCorn\tCash and December\t52 1/2\tper bu\ts\t1\n\t\tCorn\tMay\t53 1/4\tper bu\ts\t1\n\t\tCorn\tJuly\t57 1-2\tper bu\ts\t1\n\t\tRye\tNo. 1\t70\tper bu\ts\t1\n\t\tRye\tNo. 2\t78 1/2\tper bu\ts\t1\n\t\tRye\tNo. 3\t70 1-2\tper bu\ts\t1\nR\t7\t0.67 0.35 0.82 0.48\tD\tNEW YORK PRODUCE\tNew York\tDec. 31\t\t\n\t\tDressed poultry\tFirm, unchanged.\t\t\ts\t1\n\t\tButter\t\t1.22\tper lb.\ts\t1\n\t\tDairy tubs\t20c to 30c\tper lb.\ts\t1\n\t\tNearby white fancy\t38 to 40\tper lb.\ts\t1\n\t\tTies! firsts\t32-33\tper lb.\ts\t1\nN\tThe \"LOCAL PRODUCE MARKET\" heading contains OCR errors \"Clas Tunur H. Co.\" and \"PAYING PUICK\" (likely PAYING PRICE).",
+ "usage": {
+  "prompt_tokens": 2357,
+  "completion_tokens": 922,
+  "total_tokens": 3279,
+  "cost": 0.00025561305,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00025561305,
+   "upstream_inference_prompt_cost": 0.00010500435,
+   "upstream_inference_completions_cost": 0.0001506087
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Darkbloom",
+ "finish": "stop",
+ "seconds": 6.11,
+ "cost": 0.00025561305,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn88077573_19081231e1",
+ "extra": {},
+ "input": "ocr_text"
+}

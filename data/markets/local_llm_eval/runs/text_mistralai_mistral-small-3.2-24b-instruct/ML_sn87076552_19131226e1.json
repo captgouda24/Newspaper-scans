@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.705 0.779 0.827 1.0\tL\tMARKETS\t\tDecember 26, 1913\tWheat Red 92\n\t\tWheat Red\t\t92\tper bu\t\tb\t1\n\t\tWheat white\t\t90\tper bu\t\tb\t1\n\t\tCorn old\t\t1.01\tper bu\t\tb\t1\n\t\tOats\t\t37\tper bu\t\tb\t1\n\t\tCracked corn\t\t1.55\tper bu\t\tb\t1\n\t\tMeal\t\t1.45\tper bu\t\tb\t1\n\t\tBarley\t\t1.40\tper bu\t\tb\t1\n\t\tMiddlings\t\t1.40\tper bu\t\tb\t1\n\t\tBran\t\t1.25\tper bu\t\tb\t1\n\t\tRye\t\t53\tper bu\t\tb\t1\n\t\tClover seed\t\t7 to 8.25\tper bu\t\tb\t1\n\t\tHogs\t\t7.30\tper cwt\t\tb\t1\n\t\tChickens\t\t12\tper lb\t\tb\t1\n\t\tFowls\t\t12\tper lb\t\tb\t1\n\t\tButter\t\t30\tper lb\t\tb\t1\n\t\tLard\t\t12\tper lb\t\tb\t1\n\t\tEggs\t\t28\tper doz\t\tb\t1\nN\tNo distant markets found. The \"MARKETS\" heading appears to be a local report, though the market_place is unspecified. The date is inferred from the issue date.",
+ "usage": {
+  "prompt_tokens": 1407,
+  "completion_tokens": 391,
+  "total_tokens": 1798,
+  "cost": 0.000183725,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000183725,
+   "upstream_inference_prompt_cost": 0.000105525,
+   "upstream_inference_completions_cost": 7.82e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 3.87,
+ "cost": 0.000183725,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn87076552_19131226e1",
+ "extra": {},
+ "input": "ocr_text"
+}

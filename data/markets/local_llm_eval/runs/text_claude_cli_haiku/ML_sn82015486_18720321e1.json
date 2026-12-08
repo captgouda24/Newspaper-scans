@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.142 0.52 0.309 0.58\tL\tWHITE CLOUD MARKET.\tWhite Cloud\t\t\tHeading OCR is garbled (\"VrillTR CI.OI7D .TIABKKT.\"). No date line printed. White Cloud is named in the same issue's death notice, so it is treated as a nearby town. Many prices are partly illegible.\n\t\tGrain\tFall Wheat\t\t?\t\tu\t0\n\t\tGrain\tBarley\t\t23?@?c\t\tu\t0\n\t\tProduce\tPotatoes\t\t70a73c\t\tu\t1\n\t\tGrain\tFlour\t\t4?.7?@5.00\tper hundred\tu\t0\n\t\tPork\tClear sides\t\t10c\t\tu\t1\n\t\tPork\tHams\t\t12c\t\tu\t1\n\t\tPork\tLard\t\t10c\t\tu\t1\n\t\tDairy\tButter\t\t13c\t\tu\t1\n\t\tDairy\tEggs\t\t10c\t\tu\t1\n\t\tHides\tHides\tdry flint\t16?c\t\tu\t1\n\t\tWool\tWool\twashed\t40a?c\t\tu\t1\n\t\tDried fruit\tDried apples\t\t12?c\t\tu\t1\n\t\tDried fruit\tDried peaches\t\t12?c\t\tu\t1\n\t\tPoultry\tChickens\t\t$1.50\tper doz\tu\t1\n\t\tLumber\tCottonwood lumber\t\t19.00a20.00\tper M\tu\t1\n\t\tLive stock\tHogs\t\t1.25\tper 100 pounds gross\tu\t1\nR\t3\t0.142 0.60 0.309 0.70\tD\tST. LOUIS MARKET.\tSt. Louis\tMarch 1?\t\tOCR \"MT. I.OCIN MARKET.\" read as St. Louis. Day numeral unclear.\nR\t3\t0.15 0.69 0.30 0.78\tD\tCHICAGO MARKET.\tChicago\tMarch 18\t\tHeading OCR \"CUiratiO .TIABKKT.\" Also partly in image 2, which overlaps image 1 on this page.\nN\tImage 2 overlaps image 1 on page 3, so the St. Louis and Chicago reports were transcribed once. Groceries (sugar, coffee, salt) and nails were skipped as not farm produce. Several White Cloud prices (fall wheat, barley) are unreadable in the OCR.",
+ "usage": {
+  "prompt_tokens": 7486,
+  "completion_tokens": 9842
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 43.81,
+ "cost": 0.00596846,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn82015486_18720321e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.75 0.84 0.95 1.0\tL\tTHE MARKETS.\tAshtabula\tAug, 16, 1875\tDealers Pay the following Prices.\t\n\t\tCorn, shelled\tno. 1, new\t15 4 80\tper bu\tb\t1\n\t\tOats, old\tSB. Ou\t?\tper bu\tb\t1\n\t\tCorn, old\tno. 1, new\t18.00\tper bu\tb\t1\n\t\tApples\t\t73\tper bu\tb\t1\n\t\tPotatoes, old, retail\t\t?\tper bu\tb\t1\n\t\tPotatoes, new, retail\t\t?\tper bu\tb\t1\n\t\tBlackberrie\t\t?\tper bu\tb\t1\n\t\tPearls Arms\t\t17\tper bu\tb\t1\n\t\tIce, per wt\t\t?\tper lb\tb\t1\nN\tOCR is very noisy; many prices and commodity names are illegible or fragmented.",
+ "usage": {
+  "prompt_tokens": 1831,
+  "completion_tokens": 248,
+  "total_tokens": 2079,
+  "cost": 0.0001627155,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001627155,
+   "upstream_inference_prompt_cost": 0.0001057995,
+   "upstream_inference_completions_cost": 5.6916e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 1.32,
+ "cost": 0.0001627155,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn88078580_18750820e1",
+ "extra": {},
+ "input": "ocr_text"
+}

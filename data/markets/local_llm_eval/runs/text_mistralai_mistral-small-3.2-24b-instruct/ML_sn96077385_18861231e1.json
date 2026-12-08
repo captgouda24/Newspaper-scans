@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\n\nR\t1\t0.675 0.70 0.963 0.963\tL\tGRAND TRAVERSE MARKETS.\tGrand Traverse\tCorrected Wednesday\t\tnote: heading inferred from \"GRAND TRAVERSE\" and \"MARKETS\" in text\n\t\tWheat\tNo. 2\t91@93@97\tper bu\tb\t1\n\t\tOats\tNo. 1\t20\tper bu\tb\t1\n\t\tOats\tNo. 3\t18\tper bu\tb\t1\n\t\tCorn\tNo. 2\t40@49\tper bu\tb\t1\n\t\tCorn\tNo. 3\t35\tper bu\tb\t1\n\t\tButter\t\t20@22\tper lb\tb\t1\n\t\tEggs\t\t18\tper doz\tb\t1\n\t\tPotatoes\t\t25@35\tper bu\tb\t1\n\t\tApples\t\t85\tper bu\tb\t1\n\t\tHogs\t\t4.80@4.85\tper 100 lb\tb\t1\n\t\tHams\t\t8.00\tper 100 lb\tb\t1\n\t\tLard\t\t7.00@8.00\tper 100 lb\tb\t1\n\t\tChickens\t\t8.00\tper 100 lb\tb\t1\n\t\tClover Seed\t\t4.00@4.20\tper bu\tb\t1\n\nR\t1\t0.675 0.70 0.963 0.963\tD\tCHICAGO GRAIN\tChicago\t\tnote: heading inferred from \"CHICAGO\" in text\nR\t1\t0.675 0.70 0.963 0.963\tD\tALLENTOWN\tAllentown\t\tnote: heading inferred from \"ALLENTOWN\" in text\nR\t1\t0.675 0.70 0.963 0.963\tD\tST. LOUIS\tSt. Louis\t\tnote: heading inferred from \"ST. LOUIS\" in text\n\nR\t2\t0.0 0.0 0.247 0.247\tL\tTHE MAUK FT. MARKET.\tMauk\tCorrected Wednesday\t\tnote: heading inferred from \"THE MAUK FT. MARKET\" in text\n\t\tWheat\t\t70@75\tper bu\tb\t1\n\t\tOats\t\t30\tper bu\tb\t1\n\t\tCorn, shelled\t40@45\tper bu\tb\t1\n\t\tCorn, in car husk\t20\tper bu\tb\t1\n\t\tRye\t\t1.00\tper bu\tb\t1\n\t\tButter\t\t22@24\tper lb\tb\t1\n\t\tEggs\t\t18\tper doz\tb\t1\n\t\tPotatoes\t\t20@25\tper bu\tb\t1\n\t\tApples\t\t25@35\tper bu\tb\t1\n\t\tHogs\t\t4.80@4.85\tper 100 lb\tb\t1\n\t\tHams\t\t8.00\tper 100 lb\tb\t1\n\t\tLard\t\t7.00@8.00\tper 100 lb\tb\t1\n\t\tChickens\t\t8.00\tper 100 lb\tb\t1\n\t\tClover Seed\t\t4.00@4.20\tper bu\tb\t1\n\nN\tNote: \"GRAND TRAVERSE MARKETS\" heading inferred from context; \"THE MAUK FT. MARKET\" heading inferred from text. Distant markets (Chicago, Allentown, St. Louis) noted but not transcribed due to lack of price details.",
+ "usage": {
+  "prompt_tokens": 2617,
+  "completion_tokens": 917,
+  "total_tokens": 3534,
+  "cost": 0.000379675,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000379675,
+   "upstream_inference_prompt_cost": 0.000196275,
+   "upstream_inference_completions_cost": 0.0001834
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 13.07,
+ "cost": 0.000379675,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn96077385_18861231e1",
+ "extra": {},
+ "input": "ocr_text"
+}

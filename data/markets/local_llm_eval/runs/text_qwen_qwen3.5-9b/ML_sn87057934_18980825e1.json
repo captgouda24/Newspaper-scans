@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t1\t0.06 0.925 0.18 0.925\tD\tCHICAGO MARKETS.\tChicago\t\t\t\nR\t1\t0.06 0.925 0.18 0.925\tD\tSOUTH OMAHA LIVE STOCK.\tSouth Omaha\t\t\t\nR\t1\t0.06 0.925 0.18 0.925\tD\tCHICAGO LIVE STOCK.\tChicago\t\t\t\nR\t1\t0.06 0.925 0.18 0.925\tD\tKANSAS CITY LIVE STOCK.\tKansas City\t\t\t\nR\t1\t0.06 0.925 0.18 0.925\tD\tST. LOUIS GRAIN.\tSt. Louis\t\t\t\nN\t1\tContains distant market reports (Chicago, South Omaha, Kansas City, St. Louis) and a distant hint in the OCR text.\nN\t2\tContains a short local market item: \"Markets—Corn 21c, oats 17'.c, wheat 45c, barley 28c, hogs §3.00.\"\nN\t3\tContains a local dealer's buying list: \"Jake Bauer... willing to take in trade anything of a cash value—butter, eggs, hides, corn, oats, produce, etc.\"\nN\t4\tContains a local market item: \"Brayton Wednesday's Markets—Oats 16£c, wheat 47c„ corn 21c.\"",
+ "usage": {
+  "prompt_tokens": 4481,
+  "completion_tokens": 357,
+  "total_tokens": 4838,
+  "cost": 0.000415477,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000415477,
+   "upstream_inference_prompt_cost": 0.000371923,
+   "upstream_inference_completions_cost": 4.3554e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 3.02,
+ "cost": 0.000415477,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn87057934_18980825e1",
+ "extra": {},
+ "input": "ocr_text"
+}

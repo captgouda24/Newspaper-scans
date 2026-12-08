@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\n\nN\tNo market reports found in the provided OCR text. The text contains a notice of incorporation for a farmers' produce company but no local or distant market price listings.",
+ "usage": {
+  "prompt_tokens": 1658,
+  "completion_tokens": 40,
+  "total_tokens": 1698,
+  "cost": 0.00013235,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00013235,
+   "upstream_inference_prompt_cost": 0.00012435,
+   "upstream_inference_completions_cost": 8e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 0.7,
+ "cost": 0.00013235,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn87057096_19200617e1",
+ "extra": {},
+ "input": "ocr_text"
+}

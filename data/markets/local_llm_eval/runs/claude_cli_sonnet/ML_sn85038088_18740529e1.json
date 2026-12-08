@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "text": "P\t2 3 4\nR\t2\t0.46 0.135 0.56 0.202\tL\tMARKET REPORT.\tSomerset\tCORRECTED WEEKLY\tA. R. Yost\t\n\t\tProduce\tButter\t\t18\tlb\tu\t1\n\t\tProduce\tEggs\t\t10\t\tu\t1\n\t\tProduce\tPotatoes\t\t90\tbush\tu\t1\n\t\tProduce\tOnions\t\t1 00\tbush\tu\t1\n\t\tProduce\tLard\t\t10\tlb\tu\t1\n\t\tProduce\tFeathers\t\t60\tlb\tu\t1\n\t\tProduce\tRags\t\t2\t\tu\t1\n\t\tProduce\tCountry Soap\t\t5@6\tlb\tu\t1\n\t\tProduce\tWhite Beans\t\t1 75\tbush\tu\t1\n\t\tProduce\tBeeswax\t\t25\tlb\tu\t1\n\t\tBacon\tHams\t\t12\t\tu\t1\n\t\tBacon\tShoulders\t\t9\t\tu\t1\n\t\tBacon\tSides\t\t9\t\tu\t1\nR\t2\t0.46 0.203 0.56 0.240\tL\tSomerset Grain Market.\tSomerset\tCORRECTED BY ARNOLD & HELSER\tArnold & Helser\t\n\t\tGrain\tWheat\t\t1 40\tbush\tu\t1\n\t\tGrain\tCorn\t\t60\tbush\tu\t1\n\t\tGrain\tRye\t\t60\tbush\tu\t1\n\t\tGrain\tOats\t\t35\tbush\tu\t1\n\t\tSeed\tTimothy Seed\t\t3.00\t\tu\t1\n\t\tSeed\tFlax Seed\t\t1.25\t\tu\t1\n\t\tSeed\tClover Seed\t\t5 00\t\tu\t1\nR\t2\t0.46 0.241 0.56 0.506\tD\tBoston Wool Market.\tBoston\t\t\t\nR\t2\t0.46 0.513 0.56 0.621\tD\tStock Markets.\tPittsburg\tMay 27\t\t\nN\tBacon line \"Hogs Round\" has no price printed (leader dots only), so no row. The \"$\" before Butter 18 is read as a leader artifact. Page 3 township assessment and page 4 Darst \"Country Produce\" ad are not market reports.",
+ "seconds": 13.45,
+ "cost": 0.03286,
+ "finish": "end_turn",
+ "usage": {
+  "prompt_tokens": 8384,
+  "completion_tokens": 1609
+ },
+ "provider": "claude-cli",
+ "error": null,
+ "model": "sonnet",
+ "id": "ML_sn85038088_18740529e1",
+ "effort": "medium"
+}

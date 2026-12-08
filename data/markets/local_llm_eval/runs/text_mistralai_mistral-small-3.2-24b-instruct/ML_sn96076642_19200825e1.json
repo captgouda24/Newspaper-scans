@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.541 0.527 0.708 0.903\tL\tBalding Market Quotations\tBalding\t\tButter Fat .......V ...... .00 (Frank O'Bryon) Butter 50 Ejrps .... .... .... .40 (Butter and eggs quotation by (J. DeVlicpcr & Son) MEATS Hogs, alive . .V. 1VA-1VA Hojrs dressed 18-1'J Beef, alive .....6-11 Veal Calves, alive ........ ..... 10-12 Lambs, alive 12-13 Live Hens ... . . . . ... ... . . . . .22 HUAIN CRICKS CAII) FARMERS Wheat, No. 1, Red ......2,37 Whwt, No. 2, .White .2.35 Rye ..... 1.70 Oats .... ..i. .... .. ........ .75 Beans .......... . ... 5.00 HAY AND STRAW Hay .... ......1.90 Straw .90 FEEDS Bran, per cwt. ......... 3.75 Middlings, per cwt. .... .......4.00 Cornmean, per cwt 4.50 Corn and oats, per cwt ....4.50 Ground Oats ....4.50\n\t\tButter Fat\t\t.00\tper lb\tb\t0\n\t\tButter\t\t50\tper lb\tb\t1\n\t\tEggs\t\t.40\tper doz\tb\t1\n\t\tHogs, alive\t\t1VA-1VA\tper cwt\tb\t0\n\t\tHogs, dressed\t\t18-1'J\tper cwt\tb\t0\n\t\tBeef, alive\t\t6-11\tper cwt\tb\t1\n\t\tVeal Calves, alive\t\t10-12\tper cwt\tb\t1\n\t\tLambs, alive\t\t12-13\tper cwt\tb\t1\n\t\tLive Hens\t\t22\tper cwt\tb\t1\n\t\tWheat, No. 1, Red\t\t2,37\tper bu\tb\t1\n\t\tWheat, No. 2, White\t\t2,35\tper bu\tb\t1\n\t\tRye\t\t1.70\tper bu\tb\t1\n\t\tOats\t\t.75\tper bu\tb\t1\n\t\tBeans\t\t5.00\tper bu\tb\t1\n\t\tHay\t\t1.90\tper ton\tb\t1\n\t\tStraw\t\t.90\tper ton\tb\t1\n\t\tBran, per cwt\t\t3.75\tper cwt\tb\t1\n\t\tMiddlings, per cwt\t\t4.00\tper cwt\tb\t1\n\t\tCornmean, per cwt\t\t4.50\tper cwt\tb\t1\n\t\tCorn and oats, per cwt\t\t4.50\tper cwt\tb\t1\n\t\tGround Oats\t\t4.50\tper cwt\tb\t1\nN\t\"HUAIN CRICKS CAII) FARMERS\" appears to be a misread heading; likely \"HUAN CRICKS FARMERS\" or similar. \"Ejrps\" likely \"Eggs\". \"Hojrs\" likely \"Hogs\". \"Whwt\" likely \"Wheat\". \"Cornmean\" likely \"Cornmeal\". \"per cwt\" repeated in some commodity names.",
+ "usage": {
+  "prompt_tokens": 1578,
+  "completion_tokens": 829,
+  "total_tokens": 2407,
+  "cost": 0.00028415,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00028415,
+   "upstream_inference_prompt_cost": 0.00011835,
+   "upstream_inference_completions_cost": 0.0001658
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 10.85,
+ "cost": 0.00028415,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn96076642_19200825e1",
+ "extra": {},
+ "input": "ocr_text"
+}

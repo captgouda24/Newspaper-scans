@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.402 0.635 0.695 0.685\tL\tLocal Markets.\t\t\tCorrected weekly by...\t\n\t\tWheat\t\t.87\tper bu\tu\t1\n\t\tMixed corn\t\t.65\tper bu\tu\t1\n\t\tYellow corn\t\t.66\tper bu\tu\t1\n\t\tWhite corn\t\t.66\tper bu\tu\t1\n\t\tMixed oats\t\t.42\tper bu\tu\t1\n\t\tWhite oats\t\t.44\tper bu\tu\t1\nR\t3\t0.4 0.52 0.55 0.91\tL\tKansas City Live Stock Market.\tKansas City\tOct. 15.\t\t\n\t\tCattle\tReceipts, 10,000, including 1,500 southern.\t$4.75@7.50\tper cwt\tu\t1\n\t\tNative steers\t\t$4.90@5.40\tper cwt\tu\t1\n\t\tCows\t$2.00@3.25\tper cwt\tu\t1\n\t\tNative cows and heifers\t$2.00@5.25\tper cwt\tu\t1\n\t\tStockers and feeders\t$2.80@4.80\tper cwt\tu\t1\n\t\tBulls\t$2.00@\tper cwt\tu\t1\nR\t3\t0.525 0.153 0.69 0.404\tL\t[This market is furnished by the Christie Grain Co., LePoidevin block, Frank T. McMahon, manager.]\t\t\t[unspecified date]\t\t\n\t\tCalves\t\t$3.50@7.00\tper cwt\tu\t1\n\t\tWestern steers\t\t$3.40@5.10\tper cwt\tu\t1\n\t\tWestern cows\t\t$2.40@3.75\tper cwt\tu\t1\n\t\tHogs\tReceipts, 13,000. Market strong to 5c higher. Bulk of sales,\t$5.50@5.90\tper cwt\tu\t1\n\t\tHogs\theavy\t$5.80@6.00\tper cwt\tu\t1\n\t\tHogs\tpackers and butchers\t$5.60@6.00\tper cwt\tu\t1\n\t\tHogs\tlights\t$5.10@5.80\tper cwt\tu\t1\n\t\tHogs\tpigs\t$4.00@5.00\tper cwt\tu\t1\nR\t3\t0.4 0.23 0.69 0.98\tD\tChicago Futures.\tChicago\t\t\t\nR\t3\t0.4 0.23 0.69 0.98\tD\tKansas City Cash Market.\tKansas City\t\t\t\nN\tChicago Futures and Kansas City Cash Market are distant reports (Chicago, Kansas City). Local Markets section is transcribed as local per rule. Kansas City Live Stock Market is transcribed as local despite city name because it is a live stock market report and the rule says to record as local if unsure; note that Kansas City is a distant city but the report is for live stock which may be local to the paper's area. The Christie Grain Co. market is transcribed as local because it is presented as a local dealer's buying list.",
+ "usage": {
+  "prompt_tokens": 4575,
+  "completion_tokens": 792,
+  "total_tokens": 5367,
+  "cost": 0.00235995,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00235995,
+   "upstream_inference_prompt_cost": 0.00085515,
+   "upstream_inference_completions_cost": 0.0015048
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 17.93,
+ "cost": 0.00235995,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84020107_19081016e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

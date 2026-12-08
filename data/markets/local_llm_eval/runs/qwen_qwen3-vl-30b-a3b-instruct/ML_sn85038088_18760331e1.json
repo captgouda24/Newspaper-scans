@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.622 0.513 0.756 0.736\tL\tCountry Produce\t\tSept. 10, 1875\t\tNote: This is a local market report for produce taken in exchange for goods at the highest market value, as stated in the heading. The date is Sept. 10, 1875, and the location is implied to be the same as the newspaper's publication town, which is not explicitly named but is likely the town where the newspaper is published. The report is local because it refers to local business activity and does not mention distant markets.\n\t\tCountry Produce\t\t22\tper lb\tb\t1\nN\tNote: The report is a local market report for produce taken in exchange for goods at the highest market value. The date is Sept. 10, 1875. The location is not explicitly named but is implied to be the town where the newspaper is published. The report is local because it refers to local business activity and does not mention distant markets.",
+ "usage": {
+  "prompt_tokens": 2693,
+  "completion_tokens": 234,
+  "total_tokens": 2927,
+  "cost": 0.00054435,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00054435,
+   "upstream_inference_prompt_cost": 0.00040395,
+   "upstream_inference_completions_cost": 0.0001404
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 4.4,
+ "cost": 0.00054435,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn85038088_18760331e1",
+ "extra": {}
+}

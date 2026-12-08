@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.246 0.477 0.399 0.733\tL\tCorrected Weekly by\t\t\tWool.  35@38\n\t\tWool\t\t35@38\tper lb\tb\t1\n\t\tHay (V tun)\t\t7 00 to 8 00\tper ton\tb\t1\n\t\tPotatoes\t\t5 c to 6 1/4 c\tper bu\tb\t1\n\t\tOnions ( bushel)\t\t@\tper bu\tb\t0\n\t\tButter\t\t20 c\tper lb\tb\t1\n\t\tEggs\t\t22\tper doz\tb\t1\n\t\tBacon\t\t15\tper lb\tb\t1\n\t\tTallow\t\t10\tper lb\tb\t1\n\t\tLard\t\t14\tper lb\tb\t1\n\t\tCheese\t\t18 a 20c\tper lb\tb\t1\n\t\tRags\t\t25\tper lb\tb\t1\n\t\tBeans\t\t1 50\tper bu\tb\t1\n\t\tSalt (V barrrel)\t\t2 50\tper bbl\tb\t1\n\t\tCarbon Oil\t\t50\tper gal\tb\t1\n\t\tOats\t\t@\tper bu\tb\t0\n\t\tWheat\t\t@\tper bu\tb\t0\n\t\tRye\t\t@\tper bu\tb\t0\n\t\tSyrup\t\t@\tper gal\tb\t0\n\t\tDried Apples\t\t40c\tper bu\tb\t1\n\t\tGreen Apples\t\t40c\tper bu\tb\t1\n\t\tMolasses\t\t81 0v\tper gal\tb\t1\nN\t\"@' in Onions, Oats, Wheat, Rye, Syrup may be OCR errors for missing prices; 'doz' inferred for Eggs; 'bbl' inferred for Salt; 'gal' inferred for Carbon Oil, Syrup, Molasses; 'bu' inferred for Dried Apples, Green Apples\"",
+ "usage": {
+  "prompt_tokens": 1693,
+  "completion_tokens": 484,
+  "total_tokens": 2177,
+  "cost": 0.000223775,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000223775,
+   "upstream_inference_prompt_cost": 0.000126975,
+   "upstream_inference_completions_cost": 9.68e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 4.23,
+ "cost": 0.000223775,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85038238_18701021e1",
+ "extra": {},
+ "input": "ocr_text"
+}

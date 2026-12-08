@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.473 0.82 0.64 0.89\tD\tCINCINNATI MARKET.\tCincinnati\tMarch 7\t\t\nR\t2\t0.485 0.375 0.617 0.445\tL\tLancaster Markets.\tLancaster\t\t\n\t\tFlour\tbbl.\t80 00?40\tbbl.\tu\t1\n\t\tWheat\tbu.\t?31 00\tbu.\tu\t0\n\t\tCorn\t\t65@?0\tbu.\tu\t1\n\t\tRye\t\t65@70\tbu.\tu\t1\n\t\tBarley\t\t1 00?1 10\tbu.\tu\t1\n\t\tOats\t\t40\tbu.\tu\t1\n\t\tPotatoes\t\t1 50?2 00\tbu.\tu\t0\n\t\tOnions\t\t60?80\tbu.\tu\t0\n\t\tButter\t\t28?30\tlb.\tu\t1\n\t\tLard\t\t16?18\tlb.\tu\t1\n\t\tHams\t\t18?20\tlb.\tu\t1\n\t\tSides\t\t16?12\tlb.\tu\t0\n\t\tShoulders\t\t15?10\tlb.\tu\t0\n\t\tTallow\t\t8?10\tlb.\tu\t0\n\t\tMess Beef\t\t15\tlb.\tu\t1\n\t\tHay\t\t10\tton\tu\t0\n\t\tDried Apples\t\t\tlb.\tu\t0\n\t\tPeaches\t\t10\tlb.\tu\t0\nR\t2\t0.485 0.445 0.617 0.515\tD\tYORK CATTLE MARKET.\tNew York\tMarch 7\t\t\nN\tImage 1 also carries a Cincinnati market report (big city) recorded as distant; its figures are too garbled to transcribe. Image 2's 'Lancaster Markets' table is the local report; the OCR of the price column is badly broken, so range separators and doubtful digits are given as '?', and rows whose price cannot be read are marked illegible. 'Pouches' read as 'Peaches' and 'Muss LOS' as 'Mess Beef' (obvious OCR corruptions); 'Hay ton 10' may be '$10 00'. Image 3 is a store advertisement ('Queensware and Glassware, Groceries &c. Country Produce WANTED! Highest Market Price Paid.') with no prices, so it is skipped.",
  "usage": {
   "prompt_tokens": 2910,
-  "completion_tokens": 16000,
-  "total_tokens": 18910,
-  "cost": 0.0059346,
+  "completion_tokens": 6772,
+  "total_tokens": 9682,
+  "cost": 0.00261252,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,21 +14,21 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0059346,
+   "upstream_inference_cost": 0.00261252,
    "upstream_inference_prompt_cost": 0.0001746,
-   "upstream_inference_completions_cost": 0.00576
+   "upstream_inference_completions_cost": 0.00243792
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 6172,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Makora",
- "finish": "length",
- "seconds": 94.26,
- "cost": 0.0059346,
- "error": "empty reply",
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 32.13,
+ "cost": 0.00261252,
+ "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_sn84024207_18700310e1",
  "extra": {},

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.477 0.48 0.625 0.887\tL\tWOODFIELD STOCK MARKET.\tWoodfield\tDec 28\t\t1885\n\t\tCattle\ta2c2½\tper pound\t\t1\n\t\tSheep\t34c\tper pound\t\t1\n\t\tHogs\t84c4c\tper pound\t\t1\nR\t1\t0.484 0.334 0.613 0.602\tL\tCOMMERCIAL GROCERY MARKET.\tWoodfield\tDec 28, 1885\t\t1885\n\t\tFlour\tper bbl, choice\t$5.00\t\t1\n\t\tPattn. f\t\" sack\t70\t\t1\n\t\tWheat\tper bushel, new\t90\t\t1\n\t\tOats\tper bushel\t25\t\t1\n\t\tCorn\t\t35a40\t\t1\n\t\tBuckwheat flour, per lb.\t24\t\t1\n\t\tCoffee, green, choice per lb\t12½\t\t1\n\t\t\" roasted, Arbuckles per lb\t15\t\t1\n\t\tSugars, granulated, standard, per lb\t10\t\t1\n\t\t\" powdered, pure,\t8\t\t1\n\t\t\" A standard\t7\t\t1\n\t\tMolasses, Sorghum\t40\t\t1\n\t\t\" Orleans\t76\t\t1\n\t\tSyrup, pure sugar, per gallon\t6½\t\t1\n\t\t\" mixed,\t35\t\t1\n\t\tRice, Carolina choice head, per lb\t10\t\t1\n\t\t\" broker,\t5\t\t1\n\t\tSalt\t\t1 40\t\t1\n\t\tPeaches finest No 3\t\t25\t\t1\n\t\t\" good No 3\t\t20\t\t1\n\t\t\" pie No 3\t\t12½\t\t1\n\t\tTomatoes—Queen No 3\t\t12½\t\t1\n\t\t\" Beefsteak No 3\t\t12½\t\t1\n\t\t\" Baker's No 3\t\t12½\t\t1\n\t\tCorn—Winslow No 2\t\t12½\t\t1\n\t\t\" Baker's No 2\t\t12½\t\t1\n\t\t\" Apples, choice No 3\t\t10\t\t1\n\t\t\" Hominy, per lb.\t24\t\t1\n\t\t\" Tea—Finest per lb.\t60\t\t1\n\t\tBacon—Hog round, per lb.\t7\t8\t\t1\n\t\tHams\t8\t10\t\t1\n\t\tSide\t8\t9\t\t1\n\t\tShoulder\t6\t7\t\t1\n\t\tButter per lb.\t12½\t12½\t\t1\n\t\tEggs per dozen\t18\t20\t\t1\n\t\tGreen Apples per tushel\t40\t60\t\t1\n\t\tBeans, navy, per lb.\t2\t3\t\t1\n\t\tDried peaches\t8\t10\t\t1\n\t\tDried apples\t3\t4\t\t1\n\t\tPotatoes per bushel\t40\t50\t\t1\n\t\tOnions per bushel\t40\t50\t\t1\nR\t1\t0.5 0.1 0.7 0.3\tD\tCHICAGO GRAIN\tChicago\t\t\t\nR\t1\t0.5 0.1 0.7 0.3\tD\tNEW YORK\tNew York\t\t\t\nR\t1\t0.5 0.1 0.7 0.3\tD\tCINCINNATI\tCincinnati\t\t\t\nR\t1\t0.5 0.1 0.7 0.3\tD\tPHILADELPHIA\tPhiladelphia\t\t\t\nR\t1\t0.5 0.1 0.7 0.3\tD\tCATTLE MARKETS.\tWheeling\tDec. 19, 1885\t\t1885\n\t\tCattle\t1,000 to 1,100 lbs stock 34 34c per lb; 800 to 900 lbs. 24 34c per lb. 700 to 800 lbs., 2a24c per lb.\t\t1\n\t\tHogs\tMarket active; 34a8.65c per lb.\t\t1\n\t\tSheep\tDull 24c per lb.\t\t1\n\t\tLambs\tGood, at 34c per lb.\t\t1\n\t\tCalves\t8 00a6 00, per head\t\t1\nN\tImages contain multiple market reports; the local market is in Woodfield, with a weekly corrected grocery market and a stock market. Distant markets are in Chicago, New York, Cincinnati, Philadelphia, and Wheeling. The report in Wheeling is labeled \"CATTLE MARKETS\" and is a local report for Wheeling. The \"COMMERCIAL GROCERY MARKET\" is a local report for Woodfield. The \"WOODFIELD STOCK MARKET\" is a local report for Woodfield. The \"CHICAGO GRAIN\" and other distant markets are not local to Woodfield. The \"NOTICE OF ELECTION\" and \"New Advertisements\" sections are not market reports.",
+ "usage": {
+  "prompt_tokens": 2275,
+  "completion_tokens": 1259,
+  "total_tokens": 3534,
+  "cost": 0.00109665,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00109665,
+   "upstream_inference_prompt_cost": 0.00034125,
+   "upstream_inference_completions_cost": 0.0007554
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 19.67,
+ "cost": 0.00109665,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn85038115_18851229e1",
+ "extra": {}
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\n\nR\t1\t0.799 0.642 1.0 1.0\tL\tTHE MARKETS.\tOMAHA\t\tOMAHA. Iv ,9\t\tnote: \"Iv ,9\" likely means \"Oct. 9\" (date format unclear)\n\t\tWheat\tNo. 2\t98 @ 98&\tper bu\tb\t1\n\t\tCorn\tNo. 2 mixed\t30 @ 30 %\tper bu\tb\t1\n\t\tOats\tNo. 2\t30 @ 30 ?\tper bu\tb\t1\n\t\tRye\t\t25 @ 25&\tper bu\tb\t1\n\t\tBarley\t\t48 @ 49\tper bu\tb\t1\n\t\tButter\t\t18 § 23\tper lb\tb\t1\n\t\tButter\tChoice country\t17 @ 19\tper lb\tb\t1\n\t\tEggs\tFresh\t18 @ 19\tper doz\tb\t1\n\t\tChickens\t\t2 00 @ 2 50\tper doz\tb\t1\n\t\tLesions\tChoice\t4 00 @ 5 00\tper box\tb\t1\n\t\tOranges\t\t7 00 (5j ( 8 00\tper box\tb\t1\n\t\tOnions\t\t30 @ 40\tper bu\tb\t1\n\t\tPotatoes\tNew\t23 @ 40\tper bu\tb\t1\n\t\tSweet Potatoes\t\t60 @ 80\tper bu\tb\t1\n\t\tTurnips\t\t25 fa ) 30\tper bu\tb\t1\n\t\tApples\t\t2 00 @ 4 00\tper bbl\tb\t1\n\t\tCarrots\t\t50 @ GO\tper bu\tb\t1\n\t\tTomatoes\t\t50 @ 6C\tper bu\tb\t1\n\t\tWool\tFine\t13 @ 20\tper lb\tb\t1\n\t\tHoney\t\t1G @ lc\tper lb\tb\t1\n\t\tChopped Feed\t\t17 ° 0 ( vl 50\tper ton\tb\t1\n\t\tHay\tBailed\t5 00 @ G Oa\tper ton\tb\t1\n\t\tFlax Seed\t\t1 15 @ 1 20\tper bu\tb\t1\n\t\tHogs\tMixed packing\t5 SO @ G 00\tper lb\tb\t1\n\t\tHogs\tFew weighta\tG DO @ G 10\tper lb\tb\t1\n\t\tBeeves\tChoice\t4 00 @ 5 00\tper lb\tb\t1\n\nR\t1\t0.799 0.642 1.0 1.0\tD\tNEW YORK.\tNew York\t\t\tnote: \"NEW YORK.\" heading present, but no price rows transcribed (distant market)\nR\t1\t0.799 0.642 1.0 1.0\tD\tCHICAGO.\tChicago\t\t\tnote: \"CHICAGO.\" heading present, but no price rows transcribed (distant market)\nR\t1\t0.799 0.642 1.0 1.0\tD\tST. LOUIS.\tSt. Louis\t\tnote: \"ST. LOUIS.\" heading present, but no price rows transcribed (distant market)\nR\t1\t0.799 0.642 1.0 1.0\tD\tKANSAS CITY.\tKansas City\t\tnote: \"KANSAS CITY.\" heading present, but no price rows transcribed (distant market)\n\nN\tNote: \"OMAHA. Iv ,9\" likely refers to Omaha, Iowa, with the date \"Oct. 9\" (format unclear). Distant markets (New York, Chicago, St. Louis, Kansas City) are noted but not transcribed.",
+ "usage": {
+  "prompt_tokens": 2231,
+  "completion_tokens": 922,
+  "total_tokens": 3153,
+  "cost": 0.000351725,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000351725,
+   "upstream_inference_prompt_cost": 0.000167325,
+   "upstream_inference_completions_cost": 0.0001844
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 14.86,
+ "cost": 0.000351725,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn94056415_18881026e1",
+ "extra": {},
+ "input": "ocr_text"
+}

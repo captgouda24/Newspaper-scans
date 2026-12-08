@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.40 0.37 0.55 0.54\tL\tIOLA MARKET.\tIola\t\t\tLocal Iola block. No date or source printed in the OCR text. Image 1 is a partial overlapping copy of the same text. Retail and grocery items are kept under their own section headings.\n\tCATTLE AND HOGS\tLive hogs\t\t5?\t\tu\t1\n\tCATTLE AND HOGS\tHogs\tdressed\t7.00\t\tu\t1\n\tCATTLE AND HOGS\tMilch cows\t\t3?.00@80.00\t\tu\t1\n\tCATTLE AND HOGS\tFat cattle\t\t2.00@2.30\t\tu\t1\n\tGRAIN\tWheat\tbest\t1.00?\t\tu\t1\n\tGRAIN\tWheat\t2nd best\t75c\t\tu\t1\n\tGRAIN\tCorn\t\t20c\t\tu\t1\n\tGRAIN\tOats\t\t20c\t\tu\t1\n\tPRODUCE\tGreen apples\t\t1.00@1.50\t\tu\t1\n\tPRODUCE\tBeans\tdry\t1.00@1.2?\t\tu\t1\n\tPRODUCE\tBeets\t\t?c\t\tu\t0\n\tPRODUCE\tTurnips\t\t15c\t\tu\t1\n\tPRODUCE\tButter\t1st quality\t12c\t\tu\t1\n\tPRODUCE\tButter\t2d quality\t1?c\t\tu\t1\n\tPRODUCE\tIrish potatoes\t\t?c\t\tu\t0\n\tPRODUCE\tEggs\t\t8c\t\tu\t1\n\tPRODUCE\tChickens, live\t\t2.00\tper dozen\tu\t1\n\tHIDES\tHides\tgreen\t4c\t\tu\t1\n\tHIDES\tHides\tdry flint\t10c\t\tu\t1\n\tWOOD\tHickory\t\t3.00@3.50\t\tu\t1\n\tSALT\tSalt\tOhio River\t2.50\t\tu\t1\n\tSALT\tSalt\tSaginaw\t2.63\t\tu\t1\n\tPROVISIONS AT RETAIL\tFlour\tIola Mills XXXX\t4.00\tper ?00 lbs\tu\t1\n\tPROVISIONS AT RETAIL\tFlour\tIola Mills XXX\t3.2?\t\tu\t1\n\tPROVISIONS AT RETAIL\tGraham flour\tChoice Spring\t4.00\t\tu\t1\n\tPROVISIONS AT RETAIL\tCorn meal\t\t1.00\tper 100 pounds\tu\t1\n\tPROVISIONS AT RETAIL\tSalt pork\t\t16c\tper pound\tu\t1\n\tPROVISIONS AT RETAIL\tSugar cured hams\t\t17c\t\tu\t1\n\tPROVISIONS AT RETAIL\tSteak\tchoice\t10c\t\tu\t1\n\tCOFFEE\tCoffee\tBest Rio\t28?c\tper pound\tu\t1\n\tCOFFEE\tCoffee\tSecond Rio\t2?c\tper pound\tu\t1\n\tTEA\tTea\tImperial\t1.40?\t\tu\t1\n\tTEA\tTea\tGunpowder\t12?@15?\t\tu\t1\n\tTEA\tTea\tJapan\t1.00\t\tu\t1\n\tSUGAR\tSugar\tA\t12?c\t\tu\t1\n\tSUGAR\tSugar\tEx C\t12c\t\tu\t1\n\tSUGAR\tSugar\tXXX\t.11?c\t\tu\t1\n\tSUGAR\tSugar\tNew Orleans\t1?c\t\tu\t1\n\tMOLASSES\tSugar house molasses\t\t6?@8?c\t\tu\t1\n\tMOLASSES\tSyrup\t\t1.00\t\tu\t1\n\tMOLASSES\tMolasses\tNew Orleans\t1.00\t\tu\t1\n\tMOLASSES\tSorghum\t\t50c\t\tu\t1\n\tMISCELLANEOUS\tCoal oil\t\t23c\tper gallon\tu\t1\n\tMISCELLANEOUS\tStone ware\t\t?\tper gallon\tu\t0\n\tMISCELLANEOUS\tFruit jars, glass\t\t1.30 to 3.00\tper dozen\tu\t1\nN\tSeveral OCR fragments were unreadable or ambiguous: the Milch cows range, the Syrup qualifier, the Hickory range, the Gunpowder fractions, and the Coal oil and Stone ware units. Those prices are marked with ? or legible 0 where needed. The \"Lire hogs\" price is read as \"5?\" because the OCR shows \"C 5\" and the \"C\" is unclear.",
+ "usage": {
+  "prompt_tokens": 6857,
+  "completion_tokens": 9221
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 41.48,
+ "cost": 0.0055321599999999995,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn83040340_18760219e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3 4 3 3\nR\t3\t0.437 0.266 0.566 0.395\tL\tDelaware Retail market.\tDelaware\tCorrected weekly\tCorrected weekly by Donavin & Potwin, wholesale and retail grocers and dealers in Country Produce\tLocal: Delaware retail list. Flour and sundries from the page-3 OCR of images 1 and 5, which overlap.\n\tFlour\tFlour\tbest brands\t6 50\tbbl\tu\t1\n\tFlour\tFlour\tExtra Family\t6\t \tu\t0\n\tFlour\tBuckwheat Flour\t\t6 50\tcwt\tu\t1\n\tFlour\tCorn Meal\t\t175\tcwt\tu\t1\n\tSundries\tHard-refined Sugar\t\t19\t\tu\t1\n\tSundries\tCoffee A Sugar\t\t10?\t\tu\t0\n\tSundries\tBro C Sugar\t\t14\t\tu\t1\n\tSundries\t?\t\t14\t\tu\t0\n\tSundries\tRio Coffee\tChoice\t28\t\tu\t1\n\tSundries\tRio Coffee\tFair\t25\t\tu\t1\n\tSundries\tCoffee\tJava\t40\t\tu\t1\n\tSundries\tRice\tCarolina\t12?\t\tu\t0\n\tSundries\tRice\tRangoon\t1\t\tu\t0\n\tSundries\tSyrups\tDrips\t1 25\t\tu\t1\n\tSundries\tSyrups\tao woiaea (unclear)\t1 00\t\tu\t1\n\tSundries\tSyrups\tBest Sugar House\t1 00\t\tu\t1\n\tSundries\tSyrups\tFair\t?0\t\tu\t0\n\tSundries\tMackerel\tNo. 1\t3 15\t\tu\t1\n\tSundries\tMackerel\tNo. 2\t3 00\t\tu\t1\n\tSundries\tWhite Fish\tkeg\t8 25\tkeg\tu\t0\n\tSundries\ttipans 1 avy (unclear)\t\t2 50\t\tu\t0\n\tSundries\tButter\t\t18\tlb\tu\t1\n\tSundries\tCheese\told\t?2\tlb\tu\t0\n\tSundries\tCheese\tnew\t20\t\tu\t1\n\tSundries\tEggs\t\t30\tdoz\tu\t1\n\tSundries\tLard\t\t25\tlb\tu\t1\n\tSundries\tRaisins\t\t25\tft\tu\t1\n\tSundries\tPotatoes\t\t?\tbu\tu\t0\n\tSundries\tSalt\t\t250\tbbl\tu\t1\n\tSundries\tHams\tsugar-cured\t25\t\tu\t1\n\tSundries\tHams\thome-cured\t20\t\tu\t1\nR\t3\t0.437 0.39 0.566 0.48\tL\tDelaware Grain Market.\tDelaware\tCorrected weekly\tCorrected weekly by Hills & Buck, Proprietors of city mills, Delaware\tLocal: Delaware grain list. Range separators are often lost in OCR.\n\tGrain\tWheat\t\t85 100\tbu\tu\t1\n\tGrain\tCorn\t\t65@75\tbu\tu\t1\n\tGrain\tOats\t\t00@40\tbu\tu\t0\n\tGrain\tRye\t\t75 80\tbu\tu\t1\n\tGrain\tClover Seed\t\t7 00@9 00\tbu\tu\t1\n\tGrain\tTimothy Seed\t\t350 400\tbu\tu\t1\n\tGrain\tFlax Seed\t\tuw 2\tbu\tu\t0\n\tGrain\tFlour\t\t4 00@6 75\tbbl\tu\t1\n\tGrain\tCorn Meal\t\t1 80@2 25\tcwt\tu\t1\n\tGrain\tSalt\t\t2 40@2 75\tbbl\tu\t1\n\tGrain\tWater Lime\t\t2 75 8 05\tbbl\tu\t0\n\tGrain\tBran\t\t7-5@1 00\tcwt\tu\t0\n\tGrain\tShorts\t\t80 125\tcwt\tu\t0\n\tGrain\tMiddlings\t\t1 75 2 25\tcwt\tu\t1\nR\t3\t0.437 0.487 0.566 0.53\tD\tCincinnati Live Stock Market.\tCincinnati\tCincinnati, Jan. 10, 1870.\t\t\tDistant: Cincinnati is a big city market.\nR\t3\t0.437 0.53 0.566 0.62\tD\tNew York Live Stock Market.\tNew York\tNew York, Jan. 10, 1870.\t\t\tDistant: New York is a big city market.\nN\tImages 1 and 5 overlap, so the Delaware retail and grain lists are each transcribed once. Image 2 repeats the retail heading only. Prices with no printed unit are left without a per_text. Several prices are garbled or missing a separator and are marked legible 0. Image 4 is store advertising and was skipped.",
+ "usage": {
+  "prompt_tokens": 10728,
+  "completion_tokens": 13182
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 55.0,
+ "cost": 0.00828686,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn83035595_18700114e1",
+ "extra": {},
+ "input": "ocr_text"
+}

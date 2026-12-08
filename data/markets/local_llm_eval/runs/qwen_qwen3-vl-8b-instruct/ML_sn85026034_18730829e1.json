@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.56 0.516 0.692 0.823\tD\tFINDLAY MARKETS.\tFindlay\tAugust 28, 1873\t\tJeffersonian Office, Findlay\nR\t3\t0.566 0.686 0.678 0.91\tD\tLIVE STOCK MARKETS.\tBuffalo\tAugust 27.\t\tBeeves\nR\t3\t0.566 0.87 0.678 0.97\tD\tLIVE STOCK MARKETS.\tChicago\tAugust 27.\t\tCattle\nN\tChicago report cut off; \"Hogs\" section incomplete.",
+ "usage": {
+  "prompt_tokens": 3125,
+  "completion_tokens": 167,
+  "total_tokens": 3292,
+  "cost": 0.00081498,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00081498,
+   "upstream_inference_prompt_cost": 0.00068973,
+   "upstream_inference_completions_cost": 0.00012525
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 4.35,
+ "cost": 0.00081498,
+ "error": null,
+ "model": "qwen/qwen3-vl-8b-instruct",
+ "id": "ML_sn85026034_18730829e1",
+ "extra": {}
+}

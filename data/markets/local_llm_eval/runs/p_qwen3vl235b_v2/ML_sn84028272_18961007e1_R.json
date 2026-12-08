@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t8\nR\t8\t0.21 0.77 0.39 1.0\tL\tTHE MARKETS.\t\t\tCorrected every Wednesday\t\t\n\t\tCheese\tOHIO STANDARD\t8\tper cts.\tu\t1\n\t\tCheese\tFAMILY FAVORITE\t8½\tper cts.\tu\t1\n\t\tButter\tDairy\t12\tper lb\tu\t1\n\t\tFlour\tper sack (49 lbs.)\t$1.\tu\t1\n\t\tCorn Meal\tper cwt.\t$.80\tu\t1\n\t\tChop\tper cwt.\t$.85\tu\t1\n\t\tMiddlings\tper cwt.\t$.65\tu\t1\n\t\tBran\tper cwt.\t.60\tu\t1\n\t\tOil Meal\tper cwt.\t($1.20)\tu\t1\n\t\tCorn\tshelled\t30\tper cts.\tu\t1\n\t\tWheat\t\t65\tper cts.\tu\t1\n\t\tOats\t\t18\tper cts.\tu\t1\n\t\tEggs\tper dozen\t14\tper cts.\tu\t1\n\t\tTallow\tper lb.\t2\tper cts.\tu\t1\n\t\tPotatoes\t\t30\tper cts.\tu\t1\nN\tNo distant markets; all prices are under \"THE MARKETS.\" heading, corrected weekly, and listed without city names — assumed local to paper's town.",
+ "usage": {
+  "prompt_tokens": 1916,
+  "completion_tokens": 339,
+  "total_tokens": 2255,
+  "cost": 0.00059224,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 992,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00059224,
+   "upstream_inference_prompt_cost": 0.00029392,
+   "upstream_inference_completions_cost": 0.00029832
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 24.5,
+ "cost": 0.00059224,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84028272_18961007e1_R",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

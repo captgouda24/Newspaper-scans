@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 7 8\nR\t1\t0.446 0.54 0.797 1.0\tD\tCHICAGO GRAIN AND PROVISIONS\tChicago\tOct. 9\t\t\nR\t1\t0.446 0.54 0.797 1.0\tD\tCHICAGO LIVE STOCK\tChicago\tOct. 9\t\t\nR\t1\t0.446 0.54 0.797 1.0\tD\tKANSAS CITY LIVE STOCK\tKansas City\tOct. 9\t\t\nR\t7\t0.47 0.0 0.651 0.28\tL\tMarkets\tRoss\t\tLatest local market notes\t\n\t\tUnspecified\tCorn\t31½c\t\tunspecified\t1\n\t\tUnspecified\tOats\t18c\t\tunspecified\t1\n\t\tUnspecified\tWheat\t61½c\t\tunspecified\t1\n\t\tUnspecified\tBarley\tup to 42c\t\tunspecified\t1\nR\t8\t0.349 0.133 0.526 0.391\tD\tSOUTH OMAHA LIVE STOCK\tSouth Omaha\tOct. 9\t\t\nN\tNo local market reports found; all market data in this issue is from distant cities (Chicago, Kansas City, South Omaha). Image 2 contains a brief local market note from Ross with grain prices.",
+ "usage": {
+  "prompt_tokens": 5061,
+  "completion_tokens": 322,
+  "total_tokens": 5383,
+  "cost": 0.00041958,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00041958,
+   "upstream_inference_prompt_cost": 0.00030366,
+   "upstream_inference_completions_cost": 0.00011592
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 2.23,
+ "cost": 0.00041958,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87057934_19001011e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

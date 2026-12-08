@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nN\tNo local or distant market reports found in the provided OCR text. The content consists of advertisements for hair renewer, stomach bitters, and a wedding notice.\nN\tOCR noise detected: \"Slclliun\" likely \"Sicilian\", \"Hulr\" likely \"Hair\", \"bse\" likely \"use\", \"GiwRNE\" likely \"George\", \"Rauklu\" likely \"Rauk\", \"Wlnfougli\" likely \"Winfough\", \"MIalr\" likely \"Hair\", \"Uledielliol\" likely \"Medicinal\", \"festlrnOTdals\" likely \"satisfactory testimonials\", \"extamt\" likely \"except\".",
+ "usage": {
+  "prompt_tokens": 1791,
+  "completion_tokens": 154,
+  "total_tokens": 1945,
+  "cost": 0.000167441,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000167441,
+   "upstream_inference_prompt_cost": 0.000148653,
+   "upstream_inference_completions_cost": 1.8788e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 0.92,
+ "cost": 0.000167441,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn85038180_18700915e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

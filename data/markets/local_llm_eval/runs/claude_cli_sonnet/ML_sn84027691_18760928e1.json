@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.154 0.063 0.291 0.276\tL\tNew corn is selling at 20@25c per bushel (local item)\tLeavenworth\t\tNew corn is selling at 20@25c per bushel, old is worth 29c. Oats, 18@20c. Hay, $3 50 to $4 per ton.\tLocal news paragraph; town inferred from Delaware street/Opera House mentions, unsure but recorded as local\n\t\tNew corn\t\t20@25c\tper bushel\tu\t1\n\t\tOld corn\t\t29c\tper bushel\tu\t1\n\t\tOats\t\t18@20c\t\tu\t1\n\t\tHay\t\t$3 50 to $4\tper ton\tu\t1\nR\t3\t0.56 0.31 0.68 0.40\tD\tSt. Louis Produce Market.\tSt. Louis\tSeptember 26\t\t\nR\t3\t0.56 0.40 0.68 0.47\tD\tSt. Louis Live Stock Market\tSt. Louis\tSeptember 26\t\t\nR\t3\t0.56 0.44 0.68 0.55\tD\tNew York Produce Market.\tNew York\tSeptember 26\t\t\nR\t3\t0.56 0.54 0.68 0.59\tD\tChicago Produce Market.\tChicago\tSeptember 26\t\t\nR\t3\t0.56 0.59 0.68 0.64\tD\tChicago Live Stock Market.\tChicago\tSeptember 26\t\t\nR\t3\t0.56 0.20 0.68 0.32\tD\tNew York Money Market\tNew York\tSeptember 26\t\t\nN\tThe \"Markets by Telegraph\" section (St. Louis, New York, Chicago) is distant. The first R line's bbox covers the local paragraph; the New York Money Market bbox is approximate and is a financial report, not a produce market.",
+ "seconds": 7.54,
+ "cost": 0.0267,
+ "finish": "end_turn",
+ "usage": {
+  "prompt_tokens": 10590,
+  "completion_tokens": 552
+ },
+ "provider": "claude-cli",
+ "error": null,
+ "model": "sonnet",
+ "id": "ML_sn84027691_18760928e1",
+ "effort": "medium"
+}

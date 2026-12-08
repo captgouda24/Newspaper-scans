@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.43 0.55 0.50 0.75\tL\tCOLUMBUS MARKETS.\tColumbus\tTuesday afternoon\t\t\n\t\tWheat\tNo. 1, 140 150 lbs\t72\tper bu\tu\t1\n\t\tWheat\tNo. 2, 140 150 lbs\t70\tper bu\tu\t1\n\t\tWheat\tNo. 3, 140 150 lbs\t53\tper bu\tu\t1\n\t\tWheat\tRejected\t45\tper bu\tu\t1\n\t\tCorn\t \t20\tper bu\tu\t1\n\t\tOats\t \t25\tper bu\tu\t1\n\t\tBarley\t \t21@25\tper bu\tu\t1\n\t\tRye\t \t20\tper bu\tu\t1\n\t\tFlour\t \t2 50@3 00\tper bu\tu\t1\n\t\tOatmeal\t \t2 50@3 00\tper bu\tu\t1\n\t\tBuckwheat Flour\t \tper 10\t05\tper 10\tu\t1\n\t\tWheat\t \t80@1 00\tper bu\tu\t1\n\t\tButter\t \t \t55\tper lb\tu\t1\n\t\tPotatoes\t \t \t1 50@2 50\tper bu\tu\t1\n\t\tBeans\t \t \t80@2 00\tper bu\tu\t1\n\t\tPeas\t \t \t1 00@1 50\tper bu\tu\t1\n\t\tOnions\t \t \t50@80\tper bu\tu\t1\n\t\tFat Hogs\t \t \t2 00@2 10\tper cwt\tu\t1\n\t\tFat Cattle\t \t \t2 50@3 00\tper cwt\tu\t1\n\t\tYearlings\t \t \t10 00@12 00\tper cwt\tu\t1\n\t\tCalves\t \t \t4 00@5 00\tper cwt\tu\t1\n\t\tSheep\t \t \t \t00\tu\t1\n\t\tGood veal\t \t \t \tper hundred\tu\t1\n\t\tHides, green salted\t \t \t3 50\tper cwt\tu\t1\n\t\tHams\t \t \t \t00@10\tu\t1\n\t\tShoulders\t \t \t40@70\tu\t1\n\t\tSides\t \t \t50@80\tu\t1\n\t\tCorned Beef\t \t \t00@70\tu\t1\n\t\tSteak\t \t \t12@20\tu\t1\nN\tOCR errors: Wheat No. 1, 2, 3 weights misread as 140/150 lbs; Flour/Oatmeal prices split; \"Rye\" misread as \"Rve\"; \"Potatoes\" price \"15025\" interpreted as 1.50@2.50; \"Beans\" price \"S0&200\" interpreted as 80@2.00; \"Peas\" price \"1 00\"il 50\" interpreted as 1.00@1.50; \"Onions\" price \"50S0\" interpreted as 50@80; \"Hams\" price \"0010\" interpreted as 00@10; \"Shoulders\" price \"407\" interpreted as 40@70; \"Sides\" price \"508\" interpreted as 50@80; \"Corned Beef\" price \"007\" interpreted as 00@70; \"Steak\" price \"SI2J\" interpreted as 12@20.",
+ "usage": {
+  "prompt_tokens": 2045,
+  "completion_tokens": 908,
+  "total_tokens": 2953,
+  "cost": 0.000392474,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000392474,
+   "upstream_inference_prompt_cost": 0.000147314,
+   "upstream_inference_completions_cost": 0.00024516
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 5.26,
+ "cost": 0.000392474,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn95073194_18790528e1",
+ "extra": {},
+ "input": "ocr_text"
+}

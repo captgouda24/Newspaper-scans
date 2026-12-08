@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.81 0.30 0.95 0.50\tL\tMARKET REPORTS.\t\t\t\tLocal: produce, provision and live stock quotations in one column. Market town not printed in the OCR text. Images 1 and 2 overlap and form one report. Grocery retail prices skipped. Live Stock heading garbled.\n\tProduce and Provision\tSpring Wheat\t\t7?5?@8?5?\tper bushel\tu\t1\n\tProduce and Provision\tYellow Corn\t\t?\t\tu\t0\n\tProduce and Provision\tWhite Corn\t\t20\t\tu\t1\n\tProduce and Provision\tOats\t\t15\t\tu\t1\n\tProduce and Provision\tRye\t\t23?\t\tu\t0\n\tProduce and Provision\tBarley\t\t20@2?7\t\tu\t1\n\tProduce and Provision\tFlour\tbest quality\t5?50\t\tu\t1\n\tProduce and Provision\tFlour\tspring\t1.00\t\tu\t1\n\tProduce and Provision\tChickens, live\t\t1?50@2\tper dozen\tu\t1\n\tProduce and Provision\t?\t\t?\tper dozen\tu\t0\n\tProduce and Provision\tButter\tchoice\t6@12\t\tu\t1\n\tProduce and Provision\t?\t\t?\t\tu\t0\n\tProduce and Provision\tPotatoes\t\t50\t\tu\t1\n\tProduce and Provision\tHams, canvassed\t\t11@15\t\tu\t1\n\tProduce and Provision\tHams, country\t\t?\t\tu\t0\n\tProduce and Provision\tShoulders\t\t6\t\tu\t1\n\tProduce and Provision\tSides\t\t10\t\tu\t1\n\tProduce and Provision\tLard\t\t14\t\tu\t1\n\tLive Stock\tCattle\tcorn fed steers\t?\tper pound\tu\t0\n\tLive Stock\tCattle\tgrassed steers\t?\t\tu\t0\n\tLive Stock\tCows\t\t?\t\tu\t0\n\tLive Stock\tHogs\t\t?\t\tu\t0\n\tLive Stock\tSheep\t\t?\tper head\tu\t0\nN\tImage 1 and image 2 both carry the same page 3 text, so the rows are taken once. The Live Stock heading and most stock prices are unreadable, so they are recorded as legible 0. The Yellow Corn, Eggs and Onions rows have garbled commodity names or prices. The town is not printed in the OCR text, so market_place is empty.",
+ "usage": {
+  "prompt_tokens": 6969,
+  "completion_tokens": 9705
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 42.63,
+ "cost": 0.00579656,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84020109_18720822e1",
+ "extra": {},
+ "input": "ocr_text"
+}

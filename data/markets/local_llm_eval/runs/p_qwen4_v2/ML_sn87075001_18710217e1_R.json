@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.15 0.45 0.87 0.50\tL\t\t\t\tHome-markets note; no heading or town name printed; corn \"not to be had at any price\" and \"groceries, pork and beef at old prices\" carry no figure.\n\t\tButter\t\t20 cents\tper pound\tu\t1\n\t\tEggs\t\t20 cents\tper dozen\tu\t1\n\t\tWheat\t\t$1.10\t\tu\t1\n\t\tFlour\t\t$6.50\ta barrel\tu\t1\n\t\tFlour\t\t$1.75\ta sack\tu\t1\n\t\tPotatoes\t\t$1\ta bushel\tu\t1\n\t\tPotatoes\t\t30 cents\ta peck\tu\t1\nR\t4\t0.38 0.68 0.52 0.78\tD\tNEW YORK.\tNew York\t\t\t\nR\t4\t0.38 0.78 0.52 0.86\tD\tCHICAGO.\tChicago\t\t\t\nR\t4\t0.38 0.86 0.52 0.91\tD\tCINCINNATI.\tCincinnati\t\t\t\nR\t4\t0.38 0.91 0.52 0.95\tD\tST. LOUIS.\tSt. Louis\t\t\t\nR\t4\t0.38 0.95 0.52 0.99\tD\tMILWAUKEE.\tMilwaukee\t\t\t\nN\tPage 4 carries a multi-city distant market table (New York, Chicago, Cincinnati, St. Louis, Milwaukee); recorded as distant with no rows. Page 3 home-markets paragraph is local but has no printed heading or town.",
+ "usage": {
+  "prompt_tokens": 2815,
+  "completion_tokens": 4280,
+  "total_tokens": 7095,
+  "cost": 0.0017097,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0017097,
+   "upstream_inference_prompt_cost": 0.0001689,
+   "upstream_inference_completions_cost": 0.0015408
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3881,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 35.46,
+ "cost": 0.0017097,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87075001_18710217e1_R",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

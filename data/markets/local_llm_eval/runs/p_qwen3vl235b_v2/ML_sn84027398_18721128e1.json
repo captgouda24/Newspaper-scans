@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t1\t0.167 0.511 0.253 0.716\tL\tMeat Markets\tTipton, Iowa\t\t\t\n\t\tFresh Meat\tBeef\t?\tper lb\tu\t0\n\t\tFresh Meat\tPork\t?\tper lb\tu\t0\n\t\tFresh Meat\tMutton\t?\tper lb\tu\t0\n\t\tFresh Meat\tVeal\t?\tper lb\tu\t0\nR\t3\t0.475 0.694 0.686 0.93\tD\tTHE MARKETS.\tChicago\tNOVEMBER 27, 1872\t\t\nR\t3\t0.48 0.885 0.61 0.982\tL\tSTANWOOD, NOV. 27, 1872.\tStanwood, Iowa\tNOV. 27, 1872\t\t\n\t\tSpring wheat\tNo. 1\t$1,15\tper bu\tu\t1\n\t\tSpring wheat\tNo. 2\t95\tper bu\tu\t1\n\t\tSpring wheat\tNo. 3\t85@90\tper bu\tu\t1\n\t\tCorn\tin the ear\t18 ots.\tper bu\tu\t1\n\t\tCorn\tShelled\t20 do\tper bu\tu\t1\n\t\tOats\tNo. 2\t16 do\tper bu\tu\t1\n\t\tOats\tRejected\t12 do\tper bu\tu\t1\n\t\tRye\t\t40 do\tper bu\tu\t1\n\t\tBarley\tNo. 2\t45 do\tper bu\tu\t1\n\t\tBarley\tNo. 3\t20 do\tper bu\tu\t1\n\t\tPotatoes\t\t25 do\tper bu\tu\t1\n\t\tTimothy seed\t\t$2,50\tper bu\tu\t1\n\t\tLive hogs\t\t$3,25@4,0\tper cwt\tu\t1\nN\t\"do\" in Stanwood prices likely means ditto from previous line; transcribed as printed. Image 1 meat prices are illegible (legible=0). Chicago market is distant per rules.",
+ "usage": {
+  "prompt_tokens": 3965,
+  "completion_tokens": 504,
+  "total_tokens": 4469,
+  "cost": 0.00168465,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00168465,
+   "upstream_inference_prompt_cost": 0.00072705,
+   "upstream_inference_completions_cost": 0.0009576
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 14.15,
+ "cost": 0.00168465,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84027398_18721128e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.412 0.04 0.568 0.13\tL\tOWOSSO CITY MARKET.\tOwosso\t\tCorrected weekly\tOwosso is the paper's own town. No date printed. Region OCR is heavily garbled.\n\t\tFlour\tPatent\t$7 50\t?\tu\t1\n\t\tFlour\t?\t?50\t?\tu\t0\n\t\tMeal\tbolted\t1 50\tper 100 lb\tu\t1\n\t\tMeal\t?\t1 ?3\t\tu\t0\n\t\tGraham\t\t73\tper 100 lb\tu\t1\n\t\tFeed\t\t1 5\tper 100 lb\tu\t1\n\t\tWheat\tNo. 1\t1 00 to 1 0?\t\tu\t1\n\t\tCorn\t\t50\t\tu\t1\n\t\tCorn\tin ear\t30 to ?\t\tu\t0\n\t\tOats\t\t?\t\tu\t0\n\t\tBarley\t\t1 to 1 40\tper 100 lb\tu\t1\n\t\tPotatoes\t\t40\t\tu\t1\n\t\tWhite Beans\t\t2 00\t\tu\t1\n\t\tApples\tGreen\t1 ?0\tper bbl\tu\t0\n\t\tOnions\t\t?00\t\tu\t0\n\t\tButter\t\t\tper ?\tu\t0\n\t\tCheese\tdairy\t10\t\tu\t1\n\t\tLard\t\t11\t\tu\t1\n\t\tHoney\t\t14\t\tu\t1\n\t\tEggs\tfresh\t?\t\tu\t0\n\t\tTallow\t\t4\t\tu\t1\n\t\tHay\t\t10 to 14\tper ton\tu\t0\n\t\tDressed Hogs\t\t?\t\tu\t0\n\t\tHides\tgreen\t6 to ?\t\tu\t0\n\t\tHides\tdry\t17 to 1?\t\tu\t1\n\t\tClover Seed\tPrime\t4 00 to 5 00\t\tu\t1\nR\t4\t0.311 0.77 0.464 0.87\tD\tDETROIT MARKETS.\tDetroit\t\t\tBig-city market (Detroit), so distant. No rows transcribed.\nN\tOwosso block: Butter has no legible price. The \"less wan\" line and the \"Dietmcd HufO\" line are unidentified or partly guessed. The Wood/Hay line is ambiguous, so the Hay and dry hides rows are low confidence. The Owosso bbox is estimated.",
+ "usage": {
+  "prompt_tokens": 7305,
+  "completion_tokens": 9300
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 40.55,
+ "cost": 0.0056612599999999996,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn2003060105_18810826e1",
+ "extra": {},
+ "input": "ocr_text"
+}

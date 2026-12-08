@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.78 0.613 0.941 0.876\tL\tCELINA IIETS\tCelina\tCorrected Wednesday\tThe following were the Quotations for grain, live stock, poultry and produce In the Oskaloosa market yestorday evening.\tnote: \"Oskaloosa\" appears in the text but the heading says \"Celina\"\n\t\tWheat\t\t60@65\tper bushel\tb\t1\n\t\tCorn\t\tWe\tper 100 lbs\t?\t0\n\t\tOats\t\t1\tper bushel\tb\t1\n\t\tBarley\t\t1.00\tper bushel\tb\t1\n\t\tRye\t\t80\tper bushel\tb\t1\n\t\tClover\t\t11 2/3\tper bushel\tb\t1\n\t\tAlfalfa\t\t?\tper bushel\t?\t0\n\t\tTimothy\t\t11\tper bushel\tb\t1\n\t\tCattle\t\t?\tper 100 lbs\t?\t0\n\t\tVeal calves\t\t5 1/2 6 1/2\tper 100 lbs\tb\t1\n\t\tHogs\t\t5 1/2 6 1/2\tper 100 lbs\tb\t1\n\t\tFowls\t\t7c\tper lb\tb\t1\n\t\tSpring chickens\t\t7 1/2c\tper lb\tb\t1\n\t\tRocks\t\t8c\tper lb\tb\t1\n\t\tTurkey hens\t\t8c\tper lb\tb\t1\n\t\tToms\t\t6c\tper lb\tb\t1\n\t\tDucks\t\t8c\tper lb\tb\t1\n\t\tGeese\t\t?\tper lb\t?\t0\n\t\tNo. 1 hides\t\t80\tper lb\tb\t1\n\t\tButter\t\t25c\tper lb\tb\t1\n\t\tEggs\t\t14c\tper dozen\tb\t1\n\t\tLard\t\t?\tper lb\t?\t0\n\t\tTallow\t\t?\tper lb\t?\t0\n\t\tPotatoes, new\t\t?\tper bushel\t?\t0\nN\tnote: \"Oskaloosa\" appears in the text but the heading says \"Celina\"; \"We\" likely means \"Weak\" for corn price; \"Rocks\" likely means \"Roosters\"",
+ "usage": {
+  "prompt_tokens": 1710,
+  "completion_tokens": 562,
+  "total_tokens": 2272,
+  "cost": 0.00024065,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00024065,
+   "upstream_inference_prompt_cost": 0.00012825,
+   "upstream_inference_completions_cost": 0.0001124
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 8.7,
+ "cost": 0.00024065,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn88077067_19111027e1",
+ "extra": {},
+ "input": "ocr_text"
+}

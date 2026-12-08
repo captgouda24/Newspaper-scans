@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.53 0.26 0.94 0.55\tD\tTOLEDO MARKET REPORT.\tToledo\tMarch 20, 1872\t\t\nR\t3\t0.53 0.56 0.94 0.80\tD\tCHICAGO MARKETS.\tChicago\tMarch 18, 1872\t\t\nR\t3\t0.53 0.81 0.94 0.97\tD\tST. LOUIS MARKETS.\tSt. Louis\tMarch 18, 1872\t\t\nN\tAll three market reports on this page are for cities on the distant list (Toledo, Chicago, St. Louis), so no local rows are transcribed; the remainder of the page is article/notice text, not market reports.",
+ "usage": {
+  "prompt_tokens": 2607,
+  "completion_tokens": 10483,
+  "total_tokens": 13090,
+  "cost": 0.0039303,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0039303,
+   "upstream_inference_prompt_cost": 0.00015642,
+   "upstream_inference_completions_cost": 0.00377388
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10290,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 30.85,
+ "cost": 0.0039303,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87058333_18720321e1",
+ "extra": {},
+ "prompt": "v3",
+ "per_zoom": false
+}

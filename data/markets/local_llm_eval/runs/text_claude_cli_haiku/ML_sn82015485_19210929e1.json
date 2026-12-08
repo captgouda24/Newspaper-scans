@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.059 0.50 0.241 0.66\tL\tLOCAL, MARKET QUOTATIONS\t\ttoday, September 2Sth\t\tLocal by heading; paper's town not in OCR text, so market_place is blank\n\t\tWheat\ttop\t$1.15\t\tu\t1\n\t\tCorn, oats and barley\t\t\t35c to 50c\t\tu\t1\n\t\tEggs\t\t\t28c\t\tu\t1\n\t\tCream\t\t\t34c\t\tu\t1\n\t\tHens\t\t\t12c to 17c\t\tu\t1\n\t\tSprings\t\t\t16c\t\tu\t1\n\t\tOld roosters\t\t\t6c\t\tu\t1\n\t\tTurkeys\t\t\t32c\t\tu\t1\n\t\tBran\t\t\t75c\t\tu\t1\n\t\tShorts\t\t\t$1.00\t\tu\t1\n\t\tCoal, delivered\t\t$14.50\tton\tu\t1\nN\tMarket place is not in the OCR text. Date reads \"2Sth\" in OCR, likely 28th. \"Springs 1 16c\" has a stray \"1\" before the price. \"Eggs c 28c\" has a stray \"c\". Coal is not farm produce but is printed in the same quotation list. No per-unit is printed for most rows, and side is unspecified.",
+ "usage": {
+  "prompt_tokens": 5754,
+  "completion_tokens": 3267
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 15.76,
+ "cost": 0.0018576599999999997,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn82015485_19210929e1",
+ "extra": {},
+ "input": "ocr_text"
+}

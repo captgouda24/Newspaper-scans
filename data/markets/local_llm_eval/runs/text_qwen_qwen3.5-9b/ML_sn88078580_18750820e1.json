@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.697 0.755 0.841 1.0\tL\tASHTABULA MARKET.\tAshtabula\tAug. 16, 1875\tDealers Pay the following Prices.\t\t\n\t\tNo. 1. Shelled Corn\t\t15@18\tper bu\t\t\n\t\tCorn, old, shelled\t\t18.00@36.00\tper bu\t\t\n\t\tCorn, new, shelled\t\t18.00@36.00\tper bu\t\t\n\t\tBeets, per ton\t\t1\tper ton\t\t\n\t\tHay, per ton at Harbor\t\t1.00\tper ton\t\t\n\t\tApples\t\t7@8\tper bu\t\t\n\t\tPotatoes, old, retail\t\t\tper bu\t\t\n\t\tPotatoes, new\t\t\tper bu\t\t\n\t\tBlackberries\t\t1@1\tper bu\t\t\n\t\tPear Apples\t\t17@1\tper bu\t\t\n\t\tBeets\t\t\tper bu\t\t\n\t\tIce, per ton\t\tto\tper ton\t\t\n\t\tVegetables, per gallon\t\t\tper gal\t\t\n\t\tBeans, white\t\t\tper bu\t\t\n\t\tBeans, red\t\t\tper bu\t\t\n\t\tSour Fries\t\t\tper bu\t\t\n\t\tBeets, dried\t\t\tper bu\t\t\n\t\tTurkey\t\t1\tper head\t\t\n\t\tDuck and Chickens\t\t10\tper head\t\t\nN\tOCR text is extremely noisy with many illegible characters and split words; prices for many items (Potatoes, Ice, Vegetables, Beans, Fries, Beets) are unreadable or missing values in the source text.",
+ "usage": {
+  "prompt_tokens": 1818,
+  "completion_tokens": 387,
+  "total_tokens": 2205,
+  "cost": 0.00040581,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00040581,
+   "upstream_inference_prompt_cost": 0.00030906,
+   "upstream_inference_completions_cost": 9.675e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.83,
+ "cost": 0.00040581,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn88078580_18750820e1",
+ "extra": {},
+ "input": "ocr_text"
+}

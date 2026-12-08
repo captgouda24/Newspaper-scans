@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nN\tImages 1 and 2 are store advertisements (John Landrigan wholesale/retail provisions dealer in Eaton, Ohio; R. C. Hill family groceries and produce emporium in Eaton) — no printed price lists. Image 3 contains a \"The Markets\" section with distant city reports only (Philadelphia wool, New York, St. Louis, Toledo, Indianapolis, Chicago, Detroit, Cleveland, Cincinnati, Philadelphia, East Liberty PA, Louisville, Memphis, Buffalo, Baltimore) plus assorted patent-medicine and small ad copy; no local market report found.",
+ "usage": {
+  "prompt_tokens": 4254,
+  "completion_tokens": 125,
+  "total_tokens": 4379,
+  "cost": 0.000202156,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000202156,
+   "upstream_inference_prompt_cost": 0.000165906,
+   "upstream_inference_completions_cost": 3.625e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Chutes",
+ "finish": "stop",
+ "seconds": 1.9,
+ "cost": 0.000202156,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88077272_18760413e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

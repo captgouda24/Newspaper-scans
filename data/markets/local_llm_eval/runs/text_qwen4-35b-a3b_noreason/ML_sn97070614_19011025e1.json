@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.042 0.425 0.22 0.819\tL\tOwosso Markets.\tOwosso\tCorrected every Friday morning\tQuoted by Bunting & Fillings, Grocers.\t\n\t\tButter\t\t15 to 17\tper lb\tu\t1\n\t\tEggs\t\t17\tper doz\tu\t1\n\t\tPotatoes\t\t50\tper bu\tu\t1\n\t\tApples\t\t70 to 80\tper bu\tu\t1\nR\t1\t0.042 0.425 0.22 0.819\tL\tOwosso Markets.\tOwosso\t\tQuoted by A. L. Nichols and City Mills.\t\n\t\tOats\t\t35 to 36\tper bushel\tu\t1\n\t\tWheat\t\t67 to 68\tper bushel\tu\t1\n\t\tRye\t\t45 to 47\tper bushel\tu\t1\n\t\tBeans\t\t1.40 to 1.60\tper bushel\tu\t1\n\t\tCorn, shelled\t\t45 to 46\tper bushel\tu\t1\n\t\tCorn, mixed\t\t45\tper bushel\tu\t1\nR\t1\t0.042 0.425 0.22 0.819\tL\tOwosso Markets.\tOwosso\t\tQuoted by Albert Todd & Co.\t\n\t\tHay, prime\t\t7.50\tper ton\tu\t1\n\t\tHay, No. 1, mixed\t\t8.50 to 9.00\tper ton\tu\t1\nR\t1\t0.042 0.425 0.22 0.819\tL\tOwosso Markets.\tOwosso\t\tQuoted by J. H. Copan & Sons.\t\n\t\tHogs, live\t\t3.25 to 5.50\tper cwt\tu\t1\n\t\tBeef, live\t\t3.75\tper cwt\tu\t0\n\t\tMutton, live\t\t2.50 to 3.50\tper cwt\tu\t1\n\t\tLambs\t\t4.25\tper cwt\tu\t1\nR\t1\t0.042 0.425 0.22 0.819\tL\tOwosso Markets.\tOwosso\t\tQuoted by the Owosso Poultry Co.\t\n\t\tDucks\t\t6 to 7\tpair\tu\t1\n\t\tFowls\t\t40 to 60\tlb\tu\t0\n\t\tChickens\t\t5 to 7\tlb\tu\t0\n\t\tYoung Turkeys\t\t7 to 9\tlb\tu\t1\n\t\tOld Turkeys\t\t6 to 7\tlb\tu\t0\nR\t1\t0.042 0.425 0.22 0.819\tD\tMichigan Central Stock Yards, Detroit.\tDetroit\tThursday, Oct. 25th\t\t\nN\tOCR is noisy; several prices uncertain (marked legible 0). \"Corn, shelled\" price \"45 to 40\" likely 45 to 46. \"Hay, No. 1, mixed\" price \"8.50 to 6 00\" likely 8.50 to 9.00. \"Hogs, live\" price \"B.2& to 5.50\" read as 3.25 to 5.50. \"Beef, live\" price \"SK\" unreadable. Poultry prices for fowls, chickens, old turkeys uncertain.",
+ "usage": {
+  "prompt_tokens": 2214,
+  "completion_tokens": 844,
+  "total_tokens": 3058,
+  "cost": 0.00034176,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00034176,
+   "upstream_inference_prompt_cost": 8.856e-05,
+   "upstream_inference_completions_cost": 0.0002532
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 2.45,
+ "cost": 0.00034176,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn97070614_19011025e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

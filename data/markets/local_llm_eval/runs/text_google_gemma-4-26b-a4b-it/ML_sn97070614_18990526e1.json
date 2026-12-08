@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t5 8\nR\t5\t0.67 0.97 0.22 0.97\tL\tOwosso Markets.\tOwosso\tCorrected Friday Morning\t\t\n\t\tButter\tclass\t10 to 13\tper lb\tu\t1\n\t\tEggs\tper doz\t25 to ?\tper doz\tu\t1\n\t\tPotatoes\t\t\tu\t1\n\t\tOats\t\t\tper bushel\tu\t1\n\t\tWheat, red\t\t\tper bushel\tu\t1\n\t\tWheat, white\t\t\tper bushel\tu\t1\n\t\tRye\t\t\tper bushel\tu\t1\n\t\tBeans\t\t\tper bushel\tu\t1\n\t\tCorn, shelled\t\t\tper bushel\tu\t1\n\t\tCorn, in ear\t\t\tper bushel\tu\t1\n\t\tHay, prime, No. 1\t \t8.00 to 9.00\tper\tu\t1\n\t\tHay, No. 3\t \t6.00 to 7.00\tper\tu\t1\n\t\tTimothy, No. 1\t\t\tu\t1\n\t\tChoice mixed hay\t \t8.00 to 9.00\tper\tu\t1\n\t\tBaled hay\t \t11.00 extra\tu\t1\n\t\tStraw\t\t\tu\t1\n\t\tHogs, live\tcwt\t8.60 to 8.75\tu\t1\n\t\tHogs, dressed\t \t4.60 to 4.86\tu\t1\n\t\tBeef, live\t \t3.00 to 4.00\tu\t1\n\t\tMutton, alive\t \t4.60 to 5.00\tu\t1\n\t\tSpring Chickens, live\t \t6c to 7c\tu\t1\n\t\tSpring Chickens, dressed\t \t8c to 9c\tu\t1\n\t\tFowls\t \t6 to 7c\tu\t1\nR\t8\t0.36 0.57 0.54 0.82\tD\tMichigan Central Stock Yards.\tDetroit\t\t\t\n\t\tCattle\tpoor\t4.75 & 5.50\tu\t1\n\t\tCattle\thandy butchers\t4.60\tu\t1\n\t\tCattle\tcommon\t4.00\tu\t1\n\t\tCattle\tfarmers' cows\t3.50 & 3.00\tu\t1\n\t\tCattle\tstackers and feeders\t4.50\tu\t1\n\t\tMilch cows\tquiet\t45.00\tu\t1\n\t\tCalves\tactive\t5.50 & 4.75\tu\t1\n\t\tSheep and lambs\tpoor\t5.50\tu\t1\n\t\tSheep and lambs\tmixed\t4.60\tu\t1\n\t\tSheep and lambs\tculls\t3.00 & 3.50\tu\t1\n\t\tHogs\tcommon\t3.85 & 3.87\tu\t1\n\t\tHogs\tYorkers\t8.50 & 8.85\tu\t1\n\t\tHogs\tslugs\t3.35 & 3.70\tu\t1\n\t\tHogs\troughs\t3.15 & 3.30\tu\t1\nN\tImage 1: Prices for Hogs dressed listed as 4.86 to 4.60; transcribed as 4.60 to 4.86.\nN\tImage 2: Distant market (Detroit stockyards).",
+ "usage": {
+  "prompt_tokens": 2457,
+  "completion_tokens": 800,
+  "total_tokens": 3257,
+  "cost": 0.0003372885,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003372885,
+   "upstream_inference_prompt_cost": 0.0001536885,
+   "upstream_inference_completions_cost": 0.0001836
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 3.29,
+ "cost": 0.0003372885,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn97070614_18990526e1",
+ "extra": {},
+ "input": "ocr_text"
+}

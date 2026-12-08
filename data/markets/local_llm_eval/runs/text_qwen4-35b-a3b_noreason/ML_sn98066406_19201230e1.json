@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t1\t0.656 0.652 0.815 0.878\tD\tDETROIT QUOTATIONS — Live Stock and Poultry\tDetroit\t\t\nR\t4\t0.655 0.528 0.820 0.887\tD\tDETROIT QUOTATIONS — Feed and Grain\tDetroit\t\t\nN\tImages 1 and 4 are overlapping OCR regions of the same page-2 column; image 4 is the fuller capture. The market report is headed \"DETROIT QUOTATIONS\" (Detroit being a major city), so it is recorded as distant with no price rows. Image 2 (page 4) is a grocery/coffee advertisement, not a market report. Image 3 (page 5) contains personal notices, a card of thanks, a poultry-buying notice from H. E. Clark of Roseburg (no prices given), and a registered bull service ad — none constitute a local market price report.",
+ "usage": {
+  "prompt_tokens": 4159,
+  "completion_tokens": 227,
+  "total_tokens": 4386,
+  "cost": 0.00033126,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00033126,
+   "upstream_inference_prompt_cost": 0.00024954,
+   "upstream_inference_completions_cost": 8.172e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.96,
+ "cost": 0.00033126,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn98066406_19201230e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

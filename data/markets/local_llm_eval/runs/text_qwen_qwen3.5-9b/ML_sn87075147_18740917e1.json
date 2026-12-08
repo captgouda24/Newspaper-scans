@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.188 0.509 0.585 0.786\tL\tFlour bbl. 9 8 25.\tWheat bush 1 40.\tCorn \" 50 55.\tOats \" 35.\tPotatoes \" 1 00.\tBran \" 10.\tShip Stuff . 25.\tButter 1Mb ...........1... . 15.\tEggs fdo...;:.;.. 8.\tFlax Seed bush . 1 00.\tDried Apples bush.. 1 00.\tTimothy Seed $bush.. 3 25.\tDried Peaches Pbusb... 1 50.\tBeans $bush 75I 00.\t1\t1\n\t\tFlour\t\t9 8 25\tper bbl\t\t1\n\t\tWheat\t\t1 40\tper bush\t\t1\n\t\tCorn\t\t50 55\tper bush\t\t1\n\t\tOats\t\t35\tper bush\t\t1\n\t\tPotatoes\t\t1 00\tper bush\t\t1\n\t\tBran\t\t10\tper bush\t\t1\n\t\tShip Stuff\t\t25\tper bush\t\t1\n\t\tButter\t\t15\tper lb\t\t1\n\t\tEggs\t\t8\tper doz\t\t1\n\t\tFlax Seed\t\t1 00\tper bush\t\t1\n\t\tDried Apples\t\t1 00\tper bush\t\t1\n\t\tTimothy Seed\t\t3 25\tper bush\t\t1\n\t\tDried Peaches\t\t1 50\tper bush\t\t1\n\t\tBeans\t\t75 00\tper bush\t\t1\nN\t1\tThe text contains a list of candidates for local office (Clerk, Sheriff, Probate Judge, etc.) and a market report for local produce. OCR noise is present in the market report (e.g., \"75I 00\" for Beans, \"1Mb\" for Butter, \"fdo\" for Eggs). The market appears to be local based on the context of the surrounding text listing local officials.",
+ "usage": {
+  "prompt_tokens": 1562,
+  "completion_tokens": 516,
+  "total_tokens": 2078,
+  "cost": 0.000192598,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000192598,
+   "upstream_inference_prompt_cost": 0.000129646,
+   "upstream_inference_completions_cost": 6.2952e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 3.6,
+ "cost": 0.000192598,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn87075147_18740917e1",
+ "extra": {},
+ "input": "ocr_text"
+}

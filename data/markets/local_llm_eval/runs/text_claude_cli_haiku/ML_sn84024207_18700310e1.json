@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 4\nR\t3\t0.485 0.35 0.617 0.53\tL\tLancaster Markets\tLancaster\t\t\tHeading and per-unit list from OCR; no date or source line printed in this region\n\tLancaster Markets\tFlour\t\t80 00C 40\tbbl\tu\t0\n\tLancaster Markets\tWheat\t\t931 00\tbu\tu\t0\n\tLancaster Markets\tCorn\t\t&5(aC0\tbu\tu\t0\n\tLancaster Markets\tRye\t\tC5(3,70\tbu\tu\t0\n\tLancaster Markets\tBarley\t\t1000110\tbu\tu\t0\n\tLancaster Markets\tOats\t\t40\tbu\tu\t1\n\tLancaster Markets\tPotatoes\t\t50G0\tbu\tu\t0\n\tLancaster Markets\tOnions\t\tCOuSO\tbu\tu\t0\n\tLancaster Markets\tButter\t\t2?30\tlb\tu\t1\n\tLancaster Markets\tLard\t\t1?18\tlb\tu\t1\n\tLancaster Markets\tHams\t\t1?20\tlb\tu\t1\n\tLancaster Markets\tSides\t\t1?12\tlb\tu\t1\n\tLancaster Markets\tShoulders\t\t1510\tlb\tu\t0\n\tLancaster Markets\tTallow\t\t8?0\tlb\tu\t0\n\tLancaster Markets\tMess\t\tLOS 15\t\tu\t0\n\tLancaster Markets\tHay\t\t10\tton\tu\t1\n\tLancaster Markets\tPouches\t\t10\t\tu\t1\nR\t3\t0.473 0.79 0.64 0.92\tD\tCincinnati Market.\tCincinnati\tCincinnati, March 7.\t\t\tDistant city market; no rows transcribed\nR\t3\t0.485 0.48 0.617 0.568\tD\tNew York Cattle Market.\tNew York\tNew York, March 7.\t\t\tDistant city market; report appears cut off at region edge; no rows transcribed\nN\tLancaster price list is OCR text with many illegible values, so most rows are marked legible 0. \"Dried Apples\" has no printed price and is omitted. \"Pouches\" may be a misreading of another commodity; per-unit unclear. Page 4 \"Country Produce WANTED! Highest Market Price Paid\" (Tallmadge Block) is a store advertisement, not a market report, so it is skipped.",
+ "usage": {
+  "prompt_tokens": 7513,
+  "completion_tokens": 7242
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 32.18,
+ "cost": 0.00467386,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84024207_18700310e1",
+ "extra": {},
+ "input": "ocr_text"
+}

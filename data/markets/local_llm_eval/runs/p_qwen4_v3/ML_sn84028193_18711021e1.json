@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 3\nR\t3\t0.06 0.05 0.95 0.36\tL\tPAINESVILLE MARKET.\tPainesville\tOct. 30\t\t\n\tFlour\tXX Spring Wheat\t6 50\t\ts\t1\n\tFlour\tXX Red Winter\t7 00\t\ts\t1\n\tFlour\tXXX Amber\t8 00\t\ts\t1\n\tFlour\tXXX White\t9 00\t\ts\t1\n\tRye Flour\t\t5 49\tper bbl\ts\t1\n\tBuckwheat Flour\t\t13 00\tper cwt\ts\t1\n\tCorn Meal\tcar\t1 50@1 60\t\ts\t1\n\tHop Feed\tcar\t1 50@1 75\t\ts\t0\n\tSalt\t\t2 60\tper bbl\ts\t1\n\tMackeral\tNo. 1\t13 00\tper ½ bbl\ts\t1\n\tWhite Fish\tNo. 1\t6 50\tper ½ bbl\ts\t1\n\tTrout\tNo. 1\t5 49\tper ½ bbl\ts\t1\n\tPotatoes\tnew\t45 store\t\ts\t1\n\tWheat\tWhite, new\t1 40@1 50\t\ts\t1\n\tWheat\tRed\t1 30@1 40\t\ts\t1\n\tCorn\tshelled\t65\t\tb\t1\n\tCorn\tshelled\t74\t\ts\t1\n\tCorn\tear\t62\t\tb\t1\n\tCorn\tear\t70\t\ts\t1\n\tOats\t\t37\t\tb\t1\n\tOats\t\t43\t\ts\t1\n\tBarley\t\t90\t\tb\t0\n\tBarley\t\t1 05\t\ts\t0\n\tLard\t\t10\t\tb\t1\n\tLard\t\t14\t\ts\t1\n\tCheese\t\t13\t\tb\t1\n\tCheese\t\t15\t\ts\t1\n\tTallow\t\t9\t\tb\t0\n\tTallow\t\t10\t\ts\t0\n\tChickens\t3 lb.\t14\t\tb\t1\n\tChickens\t3 lb.\t16\t\ts\t1\n\tHams\t\t10½\t\tb\t1\n\tHams\t\t12\t\ts\t1\n\tShoulders\t\t5½\t\tb\t0\n\tShoulders\t\t6\t\ts\t0\nR\t3\t0.06 0.37 0.95 0.60\tD\tCLEVELAND.\tCleveland\tOct. 30\t\t\nR\t3\t0.06 0.62 0.95 0.72\tD\tCincinnati.\tCincinnati\tOct. 30\t\t\nR\t3\t0.06 0.73 0.95 0.82\tD\tToledo.\tToledo\tOct. 29\t\t\nN\tPage 2 is newspaper boilerplate (column descriptions), no market report. Cleveland, Cincinnati and Toledo are big-city (distant) reports, noted only. Some Painesville table figures are faint; marked legible 0 where unclear.",
+ "usage": {
+  "prompt_tokens": 2244,
+  "completion_tokens": 10320,
+  "total_tokens": 12564,
+  "cost": 0.00384984,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00384984,
+   "upstream_inference_prompt_cost": 0.00013464,
+   "upstream_inference_completions_cost": 0.0037152
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9588,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 76.84,
+ "cost": 0.00384984,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028193_18711021e1",
+ "extra": {},
+ "prompt": "v3",
+ "per_zoom": false
+}

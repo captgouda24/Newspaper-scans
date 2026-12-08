@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.057 0.722 0.235 0.979\tL\tMarket Report for Today.\t\t\t\t\n\t\tWheat\tNo. 2\t.50\tper bu\tu\t1\n\t\tBarley\t\t.30\tper bu\tu\t1\n\t\tOats\t\t.32\tper bu\tu\t1\n\t\tCorn\t\t.42\tper bu\tu\t1\n\t\tRye\t\t\tper bu\tu\t0\n\t\tButter\t\t.12\tper lb\tu\t1\n\t\tEggs\t\t.15\tper dz\tu\t1\n\t\tPotatoes\t\t1.00\tper bushel\tu\t1\n\t\tOnions\t\t1.00\tper bushel\tu\t1\n\t\tCabbage\t\t.01\tper pound\tu\t1\n\t\tHogs\t\t5.60\tper cwt\tu\t1\n\t\tCows\t\t2.00 @ 3.50\tper head\tu\t1\n\t\t Sheep\t\t3.50 @ 4.00\tper head\tu\t1\n\t\tTurkeys\t\t.05\tper pound\tu\t1\n\t\tStraw\t\t.10\tper cwt\tu\t1\n\t\tHay\t\tNew\t.40\tper ton\tu\t1\nN\tOCR very noisy; commodity names corrected from context. Rye price unreadable. Cabbage price \".01\" per pound seems low but is what OCR shows. Sheep price OCR shows \"J3.51 © 4.00\" read as 3.50 @ 4.00. Hay price OCR shows \"4 W\" read as .40. Image 2 contains no market report.",
+ "usage": {
+  "prompt_tokens": 2101,
+  "completion_tokens": 399,
+  "total_tokens": 2500,
+  "cost": 0.00020374,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00020374,
+   "upstream_inference_prompt_cost": 8.404e-05,
+   "upstream_inference_completions_cost": 0.0001197
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 1.48,
+ "cost": 0.00020374,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn94055463_19011024e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

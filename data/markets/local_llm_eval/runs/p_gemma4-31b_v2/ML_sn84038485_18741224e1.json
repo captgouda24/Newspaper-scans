@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.41 0.43 0.61 0.85\tD\tTHE MARKETS.\tCorn-market\t\nR\t1\t0.41 0.43 0.61 0.85\tD\tTHE MARKETS.\tNew York\t\nR\t1\t0.41 0.43 0.61 0.85\tD\tTHE MARKETS.\tChicago\t\nR\t1\t0.41 0.43 0.61 0.85\tD\tTHE MARKETS.\tToledo\t\nR\t1\t0.41 0.43 0.61 0.85\tD\tTHE MARKETS.\tCleveland\t\nR\t1\t0.41 0.43 0.61 0.85\tD\tTHE MARKETS.\tBuffalo\t\nR\t2\t0.33 0.41 0.48 0.75\tL\tToledo Market.\tToledo\t\t\n\t\tFlour\t\t2.30\tper cwt\tu\t1\n\t\tHogs, Live\t\t5.80@6.00\tper cwt\tu\t1\n\t\tWheat\tNo. 1\t\t68\tper bu\tu\t1\n\t\tWheat\tNo. 2\t\t60\tper bu\tu\t1\n\t\tWheat\t\"Rejected\"\t\t57\tper bu\tu\t1\n\t\tBarley, No. 2\t\t1.05\tper bu\tu\t1\n\t\tBarley\t\"Rejected\"\t\t95\tper bu\tu\t1\n\t\tBarley\t\t85\tper bu\tu\t1\n\t\tOats\t\t35@40\tper bu\tu\t1\n\t\tFlax Seed\t\t1.40@1.50\tper bu\tu\t1\n\t\tCorn—Shelled\t\t45\tper bu\tu\t1\n\t\tCorn—In the ear\t\t42\tper bu\tu\t1\n\t\tOnions\t\t1.00\tper bu\tu\t1\n\t\tPotatoes\t\t40@50\tper bu\tu\t1\n\t\tButter\t\t18\tper lb\tu\t1\n\t\tLard\t\t15\tper lb\tu\t1\n\t\tEggs\t\t15\tper doz\tu\t1\n\t\tTurkey, Live\t\t6\tper lb\tu\t1\n\t\tChickens, Live\t\t3\tper lb\tu\t1\n\t\tApples\tIllinois\t\t3.25\tper bbl\tu\t1\n\t\tApples\tMichigan\t\t4.25\tper bbl\tu\t1",
+ "usage": {
+  "prompt_tokens": 1760,
+  "completion_tokens": 608,
+  "total_tokens": 2368,
+  "cost": 0.00037552,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1024,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00037552,
+   "upstream_inference_prompt_cost": 0.0001688,
+   "upstream_inference_completions_cost": 0.00020672
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 5.15,
+ "cost": 0.00037552,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn84038485_18741224e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

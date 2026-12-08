@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.044 0.612 0.2 0.884\tL\tMARKETS.\tWhite Cloud\t\t\tColumn assigned by position: first price column is White Cloud. Column headers read \"White Cloud. St. Joseph. St. Louis.\" \"@\" separators dropped by OCR. Dashes mean no quote.\n\t\tWheat\t\t50?80\t\tu\t1\n\t\tCorn\t\t35\t\tu\t1\n\t\tBarley\t\t?\t\tu\t0\n\t\tPotatoes\t\t?\t\tu\t0\n\t\tFlour\t\t?\t\tu\t0\n\t\tBacon\t\t?\t\tu\t0\n\t\tButter\t\t25\t\tu\t1\n\t\tEggs\t\t25\tdoz\tu\t1\n\t\tHides, flint\t\t15\t\tu\t1\n\t\tSalt\t\t40\tbbl\tu\t1\n\t\tCoffee\t\t?\t\tu\t0\n\t\tWool, washed\t\t35?50\t\tu\t1\n\t\tDried apples\t\t12\t\tu\t1\n\t\tDried peaches\t\t15\t\tu\t1\n\t\tLumber\t\t1.75\tper 1000 ft\tu\t1\n\t\tHay\t\t?\t\tu\t0\nR\t3\t0.044 0.612 0.2 0.884\tD\tMARKETS.\tSt. Louis\t\t\t\t\t\nN\tOats, ham, fence nails and fence wire show dashes or garbled values in the White Cloud column and were not transcribed. St. Joseph and St. Louis quotations were not transcribed. Only the St. Louis market gets a distant record. Dates and \"corrected\" lines are absent from this table.",
+ "usage": {
+  "prompt_tokens": 6076,
+  "completion_tokens": 5948
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 28.16,
+ "cost": 0.00373946,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn82015486_18700113e1",
+ "extra": {},
+ "input": "ocr_text"
+}

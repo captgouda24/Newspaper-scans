@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.78 0.613 0.941 0.876\tL\tCELINA MARKETS\tCelina\tyesterday evening\t\t\n\tGRAIN\tWheat\tper bush\t92c\t\tu\t1\n\tGRAIN\tCorn\tper 100 lbs\t98c\t\tu\t1\n\tGRAIN\tOats\tper bush\t1.00\t\tu\t1\n\tGRAIN\tBarley\tper bush\t1.00\t\tu\t1\n\tGRAIN\tRye\tper bush\t89c\t\tu\t1\n\tSEED\tClover\tper bush\t$11 25\t\tu\t1\n\tSEED\tAlsike\tper bush\t9 75\t\tu\t1\n\tSEED\tTimothy\tper bush\t6 25\t\tu\t1\n\tHAY\tNo. 1 timothy\tper ton\t$16 50\t\tu\t1\n\tHAY\tNo. 1 mixed\tper ton\t15 00\t\tu\t1\n\tHAY\tNo. 1 clover\tper ton\t15 00\t\tu\t1\n\tLIVE STOCK\tCattle\tper 100 lbs\t$4 00@5 00\t\tu\t1\n\tLIVE STOCK\tVeal calves\tper 100 lbs\t5 50@7 00\t\tu\t1\n\tLIVE STOCK\tHogs\tper 100 lbs\t5 00@6 00\t\tu\t1\n\tPOULTRY\tFowls\tper lb\t7c\t\tu\t1\n\tPOULTRY\tSpring Chicks\tper lb\t7c\t\tu\t1\n\tPOULTRY\tCocks\tper lb\t3c\t\tu\t1\n\tPOULTRY\tTurkey hens\tper lb\t8c\t\tu\t1\n\tPOULTRY\tToms\tper lb\t8c\t\tu\t1\n\tPOULTRY\tDucks\tper lb\t5c\t\tu\t1\n\tPOULTRY\tGeese\tper lb\t8c\t\tu\t1\n\tPOULTRY\tNo. 1 hides\t\t8c\t\tu\t1\n\tPRODUCE\tButter\tper lb\t22c\t\tu\t1\n\tPRODUCE\tEggs\tper doz\t24c\t\tu\t1\n\tPRODUCE\tLard\tper lb\t9c\t\tu\t1\n\tPRODUCE\tTallow\tper lb\t4c\t\tu\t1\n\tPRODUCE\tPotatoes\tnew, per bushel\t.00c\t\tu\t1",
+ "usage": {
+  "prompt_tokens": 1443,
+  "completion_tokens": 590,
+  "total_tokens": 2033,
+  "cost": 0.000380975,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000380975,
+   "upstream_inference_prompt_cost": 0.000180375,
+   "upstream_inference_completions_cost": 0.0002006
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 5.14,
+ "cost": 0.000380975,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn88077067_19111027e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

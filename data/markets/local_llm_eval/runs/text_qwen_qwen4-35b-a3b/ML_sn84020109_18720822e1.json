@@ -5,7 +5,7 @@
   "prompt_tokens": 2465,
   "completion_tokens": 16000,
   "total_tokens": 18465,
-  "cost": 0.0048986,
+  "cost": 0.0059079,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,9 +14,9 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0048986,
-   "upstream_inference_prompt_cost": 9.86e-05,
-   "upstream_inference_completions_cost": 0.0048
+   "upstream_inference_cost": 0.0059079,
+   "upstream_inference_prompt_cost": 0.0001479,
+   "upstream_inference_completions_cost": 0.00576
   },
   "completion_tokens_details": {
    "reasoning_tokens": 16000,
@@ -24,10 +24,10 @@
    "audio_tokens": 0
   }
  },
- "provider": "Venice",
+ "provider": "Makora",
  "finish": "length",
- "seconds": 43.73,
- "cost": 0.0048986,
+ "seconds": 41.38,
+ "cost": 0.0059079,
  "error": "empty reply",
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_sn84020109_18720822e1",

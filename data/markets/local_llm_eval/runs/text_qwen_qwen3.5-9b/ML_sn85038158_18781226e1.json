@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t1\t0.262 0.53 0.846 0.992\tL\tHillsboro Prices Current.\tHillsboro\tCorrected Wednesday, Dec. 21, 1878\t\t\n\t\tWheat\tRed\t2@\tper bu\tb\t1\n\t\tCorn\t\t9@\tper bu\tb\t1\n\t\tPotatoes\t\t@\tper bu\tb\t1\n\t\tSweet Potatoes\t\t@\tper bu\tb\t1\n\t\tWhite Beans\t\t@\tper bu\tb\t1\n\t\tDried Apples\t\t@\tper bu\tb\t1\n\t\tGreen Apples\t\t@\tper bu\tb\t1\n\t\tFeathers\t\t@\tper bu\tb\t1\n\t\tButter\t\t@\tper bu\tb\t1\n\t\tEggs\t\t@\tper doz\tb\t1\n\t\tBacon Hams\t\t@\tper lb\tb\t1\n\t\tSides\t\t@\tper lb\tb\t1\n\t\tShoulders\t\t@\tper lb\tb\t1\n\t\tHay\t\t@\tper ton\tb\t1\n\t\tSorghum Molasses\t\t@\tper gal\tb\t1\n\t\tWood\t\t@\tper cord\tb\t1\n\t\tTallow\t\t@\tper lb\tb\t1\n\t\tWool\t\t@\tper lb\tb\t1\n\t\tWool\ttub-washed and picked\t\t@\tper lb\tb\t1\n\t\tWool\tnawnshed\t\t@\tper lb\tb\t1\n\t\tLive chickens\t\t@\tper doz\tb\t1\n\t\tPoultry\tDressed\t\t@\tper doz\tb\t1\n\t\tDressed Chickens\t\t@\tper doz\tb\t1\n\t\tTurkeys\t\t@\tper doz\tb\t1\n\t\tLive Turkeys\t\t@\tper lb\tb\t1\n\t\tHoney\t\t@\tper lb\tb\t1\n\t\tBeeves\t\t@\tper cwt\tb\t1\n\t\tBeeves\tshiping\t\t@\tper cwt\tb\t1\n\t\tSheep\t\t@\tper cwt\tb\t1\n\t\tSheep\tcwt gross\t\t@\tper cwt\tb\t1\n\t\tStock Hops\t\t@\tper cwt\tb\t1\nR\t2\t0.565 0.793 0.848 0.98\tD\tCincinnati Wholesale Prices.\tCincinnati\t\t\t\nR\t3\t0.34 0.647 0.85 0.99\tL\tHillsboro Prices Current.\tHillsboro\tCorrected Wednesday, Dec. 21, 1878\t\t\nR\t4\t0.608 0.86 0.85 0.985\tD\tCincinnati Wholesale Prices.\tCincinnati\t\t\t\nN\t1 2 3 4\tThe OCR text is extremely noisy with many misread characters (e.g., '2fl' for '2@', '9s' for '9@', 'rwt' for 'cwt', 'jrrosu' for 'gross'). Many price values are illegible or represented by symbols like '?', 'a', or 't'. The \"Cincinnati Wholesale Prices\" section is identified as distant (D) despite appearing in the same column region as the local \"Hillsboro\" report in the OCR layout, as Cincinnati is a major city. The \"Hillsboro\" report is local. The text contains fragments of advertisements and other articles mixed with the market data.",
+ "usage": {
+  "prompt_tokens": 5311,
+  "completion_tokens": 789,
+  "total_tokens": 6100,
+  "cost": 0.000537071,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000537071,
+   "upstream_inference_prompt_cost": 0.000440813,
+   "upstream_inference_completions_cost": 9.6258e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 2.01,
+ "cost": 0.000537071,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn85038158_18781226e1",
+ "extra": {},
+ "input": "ocr_text"
+}

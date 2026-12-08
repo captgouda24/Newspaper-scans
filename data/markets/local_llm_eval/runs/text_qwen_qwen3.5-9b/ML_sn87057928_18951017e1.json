@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.0 0.288 0.604 0.782\tL\tMARKETS ToDAY:—\tOskaloosa\tOctober 17\tMARKETS ToDAY:— Oats, 13 cts; wheat, 30 cts. to 40 cts; barley 10 cts. to 18 cts.\tNote: Short item listing local prices for Oats, Wheat, and Barley.\n\t1\tOats\t\t13\tper ct\t\t\n\t1\tWheat\t\t30@40\tper ct\t\t\n\t1\tBarley\t\t10@18\tper ct\t\t\nN\t1\tOCR text contains significant noise and unrelated newspaper content (clothing ads, local news, naturalization records) before the market snippet. The market data is embedded in a paragraph rather than a formal table.",
+ "usage": {
+  "prompt_tokens": 1569,
+  "completion_tokens": 198,
+  "total_tokens": 1767,
+  "cost": 0.000154383,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000154383,
+   "upstream_inference_prompt_cost": 0.000130227,
+   "upstream_inference_completions_cost": 2.4156e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 2.56,
+ "cost": 0.000154383,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn87057928_18951017e1",
+ "extra": {},
+ "input": "ocr_text"
+}

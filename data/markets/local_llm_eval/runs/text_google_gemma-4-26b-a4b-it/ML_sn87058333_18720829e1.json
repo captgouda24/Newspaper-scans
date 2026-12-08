@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.75 0.85 0.93 0.93\tL\tMarket Reports.\tToledo\tAug. 28, 1872\tWheat—CO 8Cc\nCorn— :10c.\nOats—15c.\nBarley—30 to 40c.\nKggs—10c.\nbutter—8 to 10b,\nFlour—§4  per  cwt.\nCorn Meal—$1  20  per cfct.\t\n\t\tWheat\t\tCO 8Cc\tper bu\tu\t1\n\t\tCorn\t\t:10c\tper bu\tu\t1\n\t\tOats\t\t15c\tper bu\tu\t1\n\t\tBarley\t\t30 to 40c\tper bu\tu\t1\n\t\tEggs\t\t10c\tper doz\tu\t1\n\t\tButter\t\t8 to 10c\tper lb\tu\t1\n\t\tFlour\t\t$4\tper cwt\tu\t1\n\t\tCorn Meal\t\t$1.20\tper cft\tu\t1\nR\t3\t0.75 0.85 0.93 0.93\tL\tCash paid by Homedale Warner, per A. laulen, for Butter and Eggs, at their market, under the Bank, Toledo, Iowa.\t\t\t\n\t\tButter\t\t\t\n\t\tEggs\t\t\t\nR\t3\t0.75 0.85 0.93 0.93\tD\tChicago, Aug. 28, 1872.\tChicago\t\t\t\nR\t3\t0.75 0.85 0.93 0.93\tD\tSt. Louis, Aug. 26, 1872.\tSt. Louis\t\t\t\nN\tToledo report is local (Toledo, Iowa is mentioned in the Homedale Warner ad nearby). Chicago and St. Louis are distant.",
+ "usage": {
+  "prompt_tokens": 2150,
+  "completion_tokens": 449,
+  "total_tokens": 2599,
+  "cost": 0.0003017,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003017,
+   "upstream_inference_prompt_cost": 0.000167,
+   "upstream_inference_completions_cost": 0.0001347
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 2.81,
+ "cost": 0.0003017,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn87058333_18720829e1",
+ "extra": {},
+ "input": "ocr_text"
+}

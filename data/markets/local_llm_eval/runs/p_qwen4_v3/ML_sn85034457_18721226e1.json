@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 4 4\nR\t2\t0.10 0.39 0.90 0.62\tD\tCINCINNATI MARKETS.\tCincinnati\tWed., Dec. 12th\tFrom Daily Enq.; Eaton, Ohio\tCincinnati is a distant city; rows not transcribed.\nR\t4\t0.10 0.37 0.90 0.99\tD\tThe Markets.\tNew York; Chicago; St. Louis; Cincinnati; Milwaukee; Cleveland; Toledo\t\t\tMulti-city distant market list; rows not transcribed.\nN\tAll market reports in this issue are distant (Cincinnati; and a multi-city list New York/Chicago/St. Louis/Cincinnati/Milwaukee/Cleveland/Toledo); no local market report found. Images 2 and 3 are overlapping crops of the same page-4 \"The Markets\" list.",
+ "usage": {
+  "prompt_tokens": 4022,
+  "completion_tokens": 3572,
+  "total_tokens": 7594,
+  "cost": 0.00152724,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00152724,
+   "upstream_inference_prompt_cost": 0.00024132,
+   "upstream_inference_completions_cost": 0.00128592
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3376,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 19.73,
+ "cost": 0.00152724,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85034457_18721226e1",
+ "extra": {},
+ "prompt": "v3",
+ "per_zoom": false
+}

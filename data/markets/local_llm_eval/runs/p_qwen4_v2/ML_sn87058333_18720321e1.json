@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.48 0.77 0.58 0.84\tL\tTOLEDO MARKET REPORT.\tToledo\tCorrected weekly. Toledo, March 20, 1872.\t\t\n\tWheat\t\t$1.01 to $1.07\t\tu\t1\n\tOats\t\t20c\t\tu\t1\n\tCorn\t\t16 to 18c\t\tu\t1\n\tFlour\t\t$3.30\tper cwt\tu\t1\n\tGraham Flour\t\t3.30\tper cwt\tu\t1\n\tCorn Meal\t\t1.00\tper cwt\tu\t1\n\tBran\t\t60c\tper cwt\tu\t1\n\tMiddlings\t\t1.00\tper cwt\tu\t1\n\tChopped Feed\t\t1.00\tper cwt\tu\t1\n\tMill Feed\t\t50c\tper cwt\tu\t1\nR\t3\t0.48 0.85 0.58 0.91\tD\tCHICAGO MARKETS.\tChicago\tMarch 18, 1872.\t\t\nR\t3\t0.48 0.91 0.58 0.96\tD\tST. LOUIS MARKETS.\tSt. Louis\tFOR MARCH 18, 1872.\t\t\nN\tToledo is the paper's town (local); Chicago and St. Louis are big-city distant markets noted only.",
+ "usage": {
+  "prompt_tokens": 2559,
+  "completion_tokens": 3742,
+  "total_tokens": 6301,
+  "cost": 0.00150066,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00150066,
+   "upstream_inference_prompt_cost": 0.00015354,
+   "upstream_inference_completions_cost": 0.00134712
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3397,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 22.5,
+ "cost": 0.00150066,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87058333_18720321e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

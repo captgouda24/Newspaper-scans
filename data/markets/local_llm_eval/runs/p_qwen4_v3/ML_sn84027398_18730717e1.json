@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1\nN\tNo market report on this page; it contains only political resolution text (party platform paragraphs) and unrelated article fragments.",
+ "usage": {
+  "prompt_tokens": 2134,
+  "completion_tokens": 794,
+  "total_tokens": 2928,
+  "cost": 0.00041388,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00041388,
+   "upstream_inference_prompt_cost": 0.00012804,
+   "upstream_inference_completions_cost": 0.00028584
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 763,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 5.38,
+ "cost": 0.00041388,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027398_18730717e1",
+ "extra": {},
+ "prompt": "v3",
+ "per_zoom": false
+}

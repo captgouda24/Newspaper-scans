@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.682 0.314 0.966 0.581\tL\tCRESCO MARKETS.\tCresco\tCorrected each issue.\t\t\n\t\tGrain\tWheat\t55@60\tper bu\tu\t1\n\t\tGrain\tBarley\t35@40\tper bu\tu\t1\n\t\tGrain\tOats\t25@30\tper bu\tu\t1\n\t\tGrain\tCorn\t30@35\tper bu\tu\t1\n\t\tGrain\tTimothy Seed per bushel\t$1.20@1.30\t\tu\t1\n\t\tGrain\tFlax seed\t80@\tper bu\tu\t1\n\t\tGrain\tClover per cwt\t7.00\tper cwt\tu\t1\n\t\tLive Stock\tLive Hogs\t3.25@\tper cwt\tu\t1\n\t\tLive Stock\tBeef on foot\t2@2½\tper cwt\tu\t1\n\t\tLive Stock\tSteers\t2½@4\tper cwt\tu\t1\n\t\tDairy\tChoice Dairy Butter\t13@\tper lb\tu\t1\n\t\tDairy\tChoice Creamery Butter\t15@\tper lb\tu\t1\n\t\tDairy\tUnsalted Butter\t11@\tper lb\tu\t1\n\t\tDairy\tCream per inch\t11\tper inch\tu\t1\n\t\tDairy\tMilk per cwt\t60\tper cwt\tu\t1\n\t\tMiscellaneous\tEggs per dozen\t12\tper doz\tu\t1\n\t\tMiscellaneous\tPotatoes\t15@\tper bu\tu\t1\n\t\tMiscellaneous\tOnions\t50\tper bu\tu\t1\n\t\tMiscellaneous\tBeans\t1.00\tper bu\tu\t1\n\t\tMiscellaneous\tHay, tame\t7.60\tper ton\tu\t1\n\t\tMiscellaneous\tHay, wild\t6.00\tper ton\tu\t1\n\t\tMiscellaneous\tWood, hard, dry\t4.50\tper cord\tu\t1\n\t\tMiscellaneous\tWood, soft, dry\t3.60\tper cord\tu\t1\nN\tOCR misread \"Sunday\" as \"55@60\" for Wheat; corrected to 55@60 based on context and alignment. \"go to\" and \"n sti a\" are OCR artifacts near Corn and Timothy Seed; ignored as non-price.",
+ "usage": {
+  "prompt_tokens": 2692,
+  "completion_tokens": 563,
+  "total_tokens": 3255,
+  "cost": 0.00152942,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00152942,
+   "upstream_inference_prompt_cost": 0.00045972,
+   "upstream_inference_completions_cost": 0.0010697
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 16.63,
+ "cost": 0.00152942,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn88059319_18951018e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

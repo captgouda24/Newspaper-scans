@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.38 0.137 0.527 0.428\tL\tTHE MARKETS.\tMcConnelsville\t\t\n\t\tButter\t\t\t20\tcts\ts\t1\n\t\teggs\t\t\t10\tcts\ts\t1\n\t\twheat\t\t\t?\tat the mills\tu\t0\n\t\toats\t\t\t40\tcts\ts\t1\n\t\tA D'ckey's flour\t\t\t2\tper sack\ts\t1\n\t\tMcConnel's flour\t\t\t1 1/2\tper sack\ts\t1\n\t\thay\t\t\t10\ta ton delivered\ts\t1\n\t\tBeef Cattle, tho best\t\t\t55\ta hundred\ts\t1\n\t\tbest roast and steak\t\t\t15\tcts\ts\t1\n\t\tshoulders\t\t\t10\tcts\ts\t1\n\t\tside meat\t\t\t12 1/2\tcts\ts\t1\n\t\tcommon hams\t\t\t35\tcts\ts\t1\n\t\tsugar-tun d hams\t\t\t17\tcts\ts\t1\n\t\tBeslleul lard\t\t\t16\tcts\ts\t1\nR\t3\t0.38 0.31 0.52 0.49\tD\tCincinnati Live Stock Market\tCincinnati\tApr. 17\t\n\t\tBeef Cattle, common\t\t\t3.45\tper cental gross\ts\t0\n\t\tBeef Cattle, fair\t\t\t3.45\tper cental gross\ts\t0\n\t\tBeef Cattle, good\t\t\t4.45\tper cental gross\ts\t0\n\t\tBeef Cattle, prime butchers' stock\t\t\t6.00\tper cental gross\ts\t0\n\t\tBeef Cattle, shipping cattlo\t\t\t6.00@6.50\tper cental gross\ts\t0\n\t\tSheep, common to prime\t\t\t4.00\tper cental gross\ts\t0\n\t\tHogs, light to good averages\t\t\t5.50@5.75\tper cental gross\ts\t0\nN\tWheat price \"SJ J\" interpreted as \"?\". Beef Cattle \"S34l\" interpreted as \"3.45\". Hogs \"S5.jGti\" interpreted as \"5.50@5.75\".",
+ "usage": {
+  "prompt_tokens": 2860,
+  "completion_tokens": 508,
+  "total_tokens": 3368,
+  "cost": 0.0002103948,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002103948,
+   "upstream_inference_prompt_cost": 0.000127413,
+   "upstream_inference_completions_cost": 8.29818e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Darkbloom",
+ "finish": "stop",
+ "seconds": 3.35,
+ "cost": 0.0002103948,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn87075000_18710421e1",
+ "extra": {},
+ "input": "ocr_text"
+}

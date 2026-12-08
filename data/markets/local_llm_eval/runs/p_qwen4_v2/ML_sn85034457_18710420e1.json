@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nN\tImage 1 is a store advertisement (Hiram Shank & Son, Eaton, Ohio, Jan. 12 1871) offering country produce for groceries or cash; it contains no printed market prices, so no market report was transcribed.",
+ "usage": {
+  "prompt_tokens": 1868,
+  "completion_tokens": 518,
+  "total_tokens": 2386,
+  "cost": 0.00029856,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00029856,
+   "upstream_inference_prompt_cost": 0.00011208,
+   "upstream_inference_completions_cost": 0.00018648
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 459,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 2.83,
+ "cost": 0.00029856,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85034457_18710420e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

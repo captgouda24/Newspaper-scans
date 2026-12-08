@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t7\nR\t7\t0.269 0.496 0.841 0.716\tL\tLOCAL MARKETS.\tWheeling\t\tThere Is an Increase in the price of hops on the local markets today. (11 a. m., Nov. 27.)\n\t\tHogs\t120@150 lbs\t3.60\tper lb\tunspecified\t1\n\t\tHorses\t150@200 lbs\t5.00\tper lb\tunspecified\t1\n\t\tHogs\t460@500 lbs\t4.00\tper lb\tunspecified\t1\n\t\tHogs\t250@300 lbs\t4.00\tper lb\tunspecified\t1\n\t\tHogs\tover 300 lbs\t3.75\tper lb\tunspecified\t1\n\t\tSteers\t\t8.00@3.50\tper lb\tunspecified\t1\n\t\tSows\t\t8.85@3.60\tper lb\tunspecified\t1\n\t\tChoice cows\t\t2.60@3.00\tper cwt\tunspecified\t1\n\t\tGood to choice heifers\t\t3.00@4.00\tper cwt\tunspecified\t1\n\t\tLambs\t\t4.60@6.60\tper cwt\tunspecified\t1\n\t\tVeal calves\t\t4.00@4.60\tper cwt\tunspecified\t1\n\t\tButter\tNo. 1\t24\tper lb\tunspecified\t1\n\t\tButter\tNo. 2\t22\tper lb\tunspecified\t1\n\t\tHens\t\t06\tper lb\tunspecified\t1\n\t\tYoung spring chickens\t\t06\tper lb\tunspecified\t1\n\t\tCocks\t\t08@04\tper lb\tunspecified\t1\n\t\tDucks\t\tfull feathered\t10\tper lb\tunspecified\t1\n\t\tGuineas\t\t15\teach\tunspecified\t1\n\t\tNew oats\t\t38@38\tper bu\tunspecified\t1\n\t\tRye\t\t60@50\tper bu\tunspecified\t1\n\t\tCorn\t\t46@50\tper bu\tunspecified\t1\n\t\tWheat\t\t70@80\tper bu\tunspecified\t1\n\t\tHay\t\t8.00@10.00\tper ton\tunspecified\t1\n\t\tOld oats straw\t\t5.00@6.00\tper ton\tunspecified\t1\n\t\tNew corn\t\t40\tper bu\tunspecified\t1\n\t\tButter\t\t16\tper lb\tunspecified\t1\n\t\tEggs\t\tcase count\t21\tper dozen\tunspecified\t1\n\t\tHides\tNo. 1, cured\t\t06\tper lb\tunspecified\t1\n\t\tHides\tNo. 2, cured\t\t05\tper lb\tunspecified\t1\n\t\tHides\tNo. 1, green\t\t08\tper lb\tunspecified\t1\n\t\tHides\tNo. 2, green\t\t05\tper lb\tunspecified\t1\n\t\tWool\ttub washed\t\t108\tper lb\tunspecified\t1\n\t\tWool\tmedium, unwashed\t\t26@26\tper lb\tunspecified\t1\n\t\tWool\tcoarse, unwashed\t\t18@25\tper lb\tunspecified\t1\n\t\tBeeswax\t176\t\t20@?1\tper lb\tunspecified\t0\n\t\tBeeswax\tNo. 1\t\t01\tper lb\tunspecified\t1\n\t\tTallow\tNo. 1\t\t1\tper lb\tunspecified\t1\nR\t7\t0.779 0.496 1.0 0.716\tD\tCHICAGO LIVE STOCK.\tChicago\t\tChicago. Nov. 27 -Cattle-Recetpts, 18,006: steady beeves, 3.16@3.26 stockers and feeders 2.00@4.15: cows, calves, 5.00@6.7E Texans. S.00@3.80 westerners, ?.00@8.00. Hogs—Receipts, 18,000 26c higher Ought, 4.15@4.55 mixed, 4.1004.80 hea\\\"r  6.i0#4.66: rough. 4.10@4.20 pigs, ?.40@4.1P. bulk sales, 6.80® 6.60.  3 Sheep Receipts. 16,000: steady 1.75@4.80 llmbl. i.75®6.25.\nN\tThe \"LOCAL MARKETS\" heading is assumed to refer to Wheeling based on the context of the newspaper. The \"CHICAGO LIVE STOCK\" report is marked as distant. The \"RETAIL PRICES\" section is skipped as it is not a market report. The \"PACKWOOD\" and other social notes are not market reports.",
+ "usage": {
+  "prompt_tokens": 7224,
+  "completion_tokens": 1265,
+  "total_tokens": 8489,
+  "cost": 0.0007948,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007948,
+   "upstream_inference_prompt_cost": 0.0005418,
+   "upstream_inference_completions_cost": 0.000253
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 11.65,
+ "cost": 0.0007948,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn86061215_19071128e1",
+ "extra": {},
+ "input": "ocr_text"
+}

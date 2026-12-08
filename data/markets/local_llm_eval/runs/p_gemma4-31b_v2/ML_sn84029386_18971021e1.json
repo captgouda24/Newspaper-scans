@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 7 9\nR\t7\t0.64 0.33 0.83 0.65\tL\tABILENE MARKETS.\tAbilene\tOct. 21, 1897\t\t\n\t\tButter\tgood\t10 @ 15\t\tu\t1\n\t\tEggs\t\t11\tper doz\tu\t1\n\t\tHens\t\t4 1/2\t\tu\t1\n\t\tSpring Chickens\t\t4 1/2\t\tu\t1\n\t\tDucks and geese\t\t4\t\tu\t1\n\t\tTurkeys\t\t5\tper lb alive\tu\t1\n\t\tNew Potatoes\t\t60 @ 75\tper bu\tu\t1\n\t\tFlour\t\t2 20 @ 2 40\tper 100 lbs\tu\t1\n\t\tHogs\t\t3 10 @ 3 20\tper 100 lbs\tu\t1\n\t\tCows\t\t2 75 @ 3 00\tper 100 lbs\tu\t1\n\t\tSteers\t\t3 50 @ 4 00\tper 100 lbs\tu\t1\n\t\tSheep\t\t2 00 @ 3 00\ton foot\tu\t1\n\t\tNew wheat\tNo. 2\t74\t\tu\t1\n\t\tNew wheat\tNo. 3\t70\t\tu\t1\n\t\tCorn\t\t20 @ 25\t\tu\t1\n\t\tRye\t\t20 @ 25\t\tu\t1\n\t\tOats\t\t15 @ 17\t\tu\t1\nR\t7\t0.64 0.65 0.83 0.78\tD\tBUTTER MARKET.\tKansas City\t\t\t\nR\t7\t0.64 0.68 0.83 0.75\tD\tBUTTER MARKET.\tChicago\t\t\t\nR\t7\t0.64 0.72 0.83 0.77\tD\tBUTTER MARKET.\tNew York\t\t\t",
+ "usage": {
+  "prompt_tokens": 2071,
+  "completion_tokens": 463,
+  "total_tokens": 2534,
+  "cost": 0.00036452,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1024,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00036452,
+   "upstream_inference_prompt_cost": 0.0002071,
+   "upstream_inference_completions_cost": 0.00015742
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 5.26,
+ "cost": 0.00036452,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn84029386_18971021e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

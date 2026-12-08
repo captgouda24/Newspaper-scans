@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.484 0.102 0.699 0.36\tL\tProduction of grain and vegetables per acre.\t\t0.00\tProduction of grain and vegetables per acre.\tNote: This section contains local production estimates and prices per bushel for various crops, which are presented as local market prices based on the context of the article and the town-specific discussion. The prices are given in the local currency and are tied to the local agricultural economy.\n\t\tWinter wheat\t\t$1.00 to $1.25\tper bushel\t\t1\n\t\tSpring wheat\t\t80 cents to $1.10\tper bushel\t\t1\n\t\tRye\t\t40 to 50 cents\tper bushel\t\t1\n\t\tBarley\t\t25 to 30 cents\tper bushel\t\t1\n\t\tOats\t\t35 to 40 cents\tper bushel\t\t1\n\t\tCorn\t\t40 to 45 cents\tper bushel\t\t1\n\t\tIrish potatoes\t\t$1.00 to $1.40\tper bushel\t\t1\n\t\tSweet potatoes\t\t$2.00 to $2.50\tper bushel\t\t1\nN\tNote: The section titled \"Production of grain and vegetables per acre\" provides local market prices for various agricultural products, including grain, vegetables, and potatoes, based on the local context of the article. The prices are given per bushel and are specific to the region discussed. The information is presented as local market data, and the prices are clearly stated in the text.",
+ "usage": {
+  "prompt_tokens": 2353,
+  "completion_tokens": 365,
+  "total_tokens": 2718,
+  "cost": 0.00057195,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00057195,
+   "upstream_inference_prompt_cost": 0.00035295,
+   "upstream_inference_completions_cost": 0.000219
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 8.59,
+ "cost": 0.00057195,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn85038180_18770419e1",
+ "extra": {}
+}

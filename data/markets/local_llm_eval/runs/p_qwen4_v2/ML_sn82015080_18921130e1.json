@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 1 1\nR\t1\t0.81 0.13 0.95 0.36\tD\tMARKET REPORTS. Kansas City Live Stock.\tKansas City\tNov. 18\t\t\nR\t1\t0.80 0.36 0.95 0.45\tD\tChicago Live Stock.\tChicago\tNov. 19\t\t\nR\t1\t0.80 0.45 0.95 0.50\tD\tSt. Louis (Cattle).\tSt. Louis\tNov. 18\t\t\nR\t1\t0.80 0.50 0.95 0.58\tD\tKansas City grain market.\tKansas City\tNov. 19\t\t\nR\t1\t0.80 0.58 0.95 0.66\tD\tChicago Grain and Provisions.\tChicago\tNov. 19\t\t\nR\t1\t0.80 0.66 0.95 0.70\tD\tSt. Louis Grain.\tSt. Louis\tNov. 18\t\t\nR\t1\t0.80 0.70 0.95 0.80\tD\tKansas City Produce.\tKansas City\tNov. 19\t\t\nN\tThe only market reports on this page are for distant big-city markets (Kansas City, Chicago, St. Louis); no local market report is present, so no price rows are transcribed. Other page content (job-work ad, articles, obituaries) is not a market report.",
+ "usage": {
+  "prompt_tokens": 3481,
+  "completion_tokens": 6094,
+  "total_tokens": 9575,
+  "cost": 0.0024027,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0024027,
+   "upstream_inference_prompt_cost": 0.00020886,
+   "upstream_inference_completions_cost": 0.00219384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5739,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 39.23,
+ "cost": 0.0024027,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82015080_18921130e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

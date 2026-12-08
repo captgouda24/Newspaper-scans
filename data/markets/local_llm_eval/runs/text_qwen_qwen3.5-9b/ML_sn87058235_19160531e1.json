@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.202 0.448 0.385 0.732\tL\tWest Union Union Markets\tWest Union\tCorrected Wednesday\t\t\n\t\tButter\t\t23@25\tper lb\tb\t1\nR\t2\t0.508 0.791 0.664 1.0\tL\tDECORAH WOOL MARKET\tDecorah\t\t\t\nN\t1\tThe text mentions \"The Woldum Produce company\" and egg prices (\"loads of eggs worth $236 and more\"), but these are narrative descriptions of business volume, not a structured market report with specific unit prices for commodities like butter, eggs, or grain in a table format. The mention of \"June, 1810, Was Cold\" is a historical clipping, not a current market report.\nN\t2\tThe image contains a header \"Highest Prices Paid\" and \"WOOL\" for \"THE MUMS SEED CO.\" in Decorah. However, no specific price per unit (e.g., per pound) or grade details are visible in the provided OCR text, only the company name and location. Without a specific price value or unit, a data row cannot be generated per the rule \"Transcribe exactly what is printed; NEVER infer.\"",
+ "usage": {
+  "prompt_tokens": 1755,
+  "completion_tokens": 283,
+  "total_tokens": 2038,
+  "cost": 0.000180191,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000180191,
+   "upstream_inference_prompt_cost": 0.000145665,
+   "upstream_inference_completions_cost": 3.4526e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 3.23,
+ "cost": 0.000180191,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn87058235_19160531e1",
+ "extra": {},
+ "input": "ocr_text"
+}

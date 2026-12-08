@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.246 0.477 0.399 0.733\tL\tCONNECTED WEEKLY BY F. R. BASTLET.\tUpper Sandusky\tCorrected weekly by F. R. Bastlet\t\t\n\t\tFlock (Extra)\t\t$6.00\tper cwt\t\t\n\t\tWool\t\t35@37\tper cwt\t\t\n\t\tHay (per ton)\t\t7.00 to 8.00\tper ton\t\t\n\t\tPotatoes\t\t5.00 to 6.00\tper bu\t\t\n\t\tButter\t\t2.00\tper lb\t\t\n\t\tEggs\t\t22\tper doz\t\t\n\t\tBacon\t\t15\tper cwt\t\t\n\t\tTallow\t\t8.00\tper cwt\t\t\n\t\tLard\t\t14\tper cwt\t\t\n\t\tCheese\t\t18@20\tper lb\t\t\n\t\tRags\t\t2.00\tper cwt\t\t\n\t\tBeans\t\t1.50\tper bu\t\t\n\t\tSalt (per barrel)\t\t2.50\tper cwt\t\t\n\t\tCarbon Oil\t\t50\tper gal\t\t\n\t\tOats\t\t?\tper bu\t\t\n\t\tWheat\t\t?\tper bu\t\t\n\t\tRye\t\t?\tper bu\t\t\n\t\tSyrup\t\t?\tper gal\t\t\n\t\tDried Apples\t\t6@7\tper bu\t\t\n\t\tGreen Apples\t\t40\tper bu\t\t\n\t\tMolasses\t\t81@?\tper gal\t\t\nN\tOCR text is extremely noisy with many illegible characters and split words; prices are transcribed as best as possible from the visible digits, with '?' used for unreadable values. The header \"CONNECTED WEEKLY BY F. R. BASTLET\" appears to be the source attribution.",
+ "usage": {
+  "prompt_tokens": 1683,
+  "completion_tokens": 418,
+  "total_tokens": 2101,
+  "cost": 0.000190685,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000190685,
+   "upstream_inference_prompt_cost": 0.000139689,
+   "upstream_inference_completions_cost": 5.0996e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.72,
+ "cost": 0.000190685,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn85038238_18701021e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.06 0.70 0.18 0.84\tL\tCINCINNATI MARKETS.\tCincinnati\tDec. 12th\tFrom Daily Enq't of Wednesday, Dec. 12th\tNote: This is a local market report for Cincinnati, Ohio, as indicated by the heading and the mention of \"EATON, OHIO\" at the bottom.\n\t\tBUTTER\t\t20@22\tper lb\tb\t1\n\t\tCHEESE\t\t15@15\tper lb\tb\t1\n\t\tCOTTON\t\t23@24\tper lb\tb\t1\n\t\tCOAL\t\t18@22\tper ton\tb\t1\n\t\tEGGS\t\t2.00@13\tper doz\tb\t1\n\t\tFLOUR\t\t$ 5.00@7.65\tper bbl\tb\t1\n\t\tEXTRA\t\t6.50@7.80\tper bbl\tb\t1\n\t\tFAMILY\t\t3.50@7.25\tper bbl\tb\t1\n\t\tWHEAT\t\t$1.50@1.57\tper bu\tb\t1\n\t\tCORN\t\t44@45\tper bu\tb\t1\n\t\tOATS\t\t31@35\tper bu\tb\t1\n\t\tRYE\t\t65@90\tper bu\tb\t1\n\t\tSUGAR\t\t55@100\tper cwt\tb\t1\n\t\tREFIN'D.\t\t11@12\tper gal\tb\t1\n\t\tCHICKENS\t\t$3.00@4.00\tper doz\tb\t1\nR\t2\t0.422 0.583 0.587 0.999\tD\tTHE MARKETS.\tNew York\t\tFrom Daily Enq't of Wednesday, Dec. 12th\tNote: This is a distant market report for New York, as indicated by the heading and the city name.\nR\t3\t0.423 0.552 0.587 0.814\tD\tTHE MARKETS.\tNew York\t\tFrom Daily Enq't of Wednesday, Dec. 12th\tNote: This is a distant market report for New York, as indicated by the heading and the city name.\nN\tNote: The images show market reports for Cincinnati, New York, Chicago, St. Louis, Milwaukee, Cleveland, and Toledo. The report for Cincinnati is local, while the others are distant. The report for Cincinnati is on page 1, and the reports for the other cities are on pages 2 and 3. The report for Cincinnati is the only local market report in this issue.",
+ "usage": {
+  "prompt_tokens": 3676,
+  "completion_tokens": 634,
+  "total_tokens": 4310,
+  "cost": 0.0009318,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0009318,
+   "upstream_inference_prompt_cost": 0.0005514,
+   "upstream_inference_completions_cost": 0.0003804
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 11.69,
+ "cost": 0.0009318,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn85034457_18721226e1",
+ "extra": {}
+}

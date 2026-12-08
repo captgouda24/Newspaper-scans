@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "P\t6 6\nR\t6\t0.014 0.106 0.444 0.627\tL\tLIVE STOCK TRADE.\tNew York Money Market.\tChicago, Oct. 15.\tWHEAT—Receips to-day, 9,000 head. Market opened 10c higher. Market steady. No. 2 prime steers, $1.10@1.15; poor to medium, $1.00@1.05; cows, $1.40@1.50; hogs, $1.20@1.25; calves, $1.00@1.05; pigs, $1.00@1.05; sheep, $1.00@1.05; lambs, $1.00@1.05; mutton, $1.00@1.05; beef, $1.00@1.05; veal, $1.00@1.05; milk, $1.00@1.05; butter, $1.00@1.05; creamery, $1.00@1.05; dairy, $1.00@1.05; eggs, $1.00@1.05; poultry, $1.00@1.05; fish, $1.00@1.05; meat, $1.00@1.05; cheese, $1.00@1.05; bacon, $1.00@1.05; sausage, $1.00@1.05; ham, $1.00@1.05; pork, $1.00@1.05; beef, $1.00@1.05; veal, $1.00@1.05; mutton, $1.00@1.05; lamb, $1.00@1.05; milk, $1.00@1.05; butter, $1.00@1.05; creamery, $1.00@1.05; dairy,",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 3463,
+  "completion_tokens": 504
+ },
+ "finish": "loop",
+ "seconds": 141.8,
+ "ttft_s": 22.6,
+ "prefill_tok_s": 153.3,
+ "decode_tok_s": 4.22,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "id": "ML_sn82016014_19031015e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   866,
+   1270
+  ],
+  [
+   670,
+   1300
+  ],
+  [
+   395,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 7.6,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.0
+ }
+}

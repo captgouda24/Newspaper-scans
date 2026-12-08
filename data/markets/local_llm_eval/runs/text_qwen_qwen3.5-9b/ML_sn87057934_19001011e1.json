@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.0 0.95 0.0 0.95\tD\tCHICAGO GRAIN AND PROVISIONS\tChicago\t\t\t\nR\t1\t0.0 0.95 0.0 0.95\tD\tCHICAGO LIVE STOCK\tChicago\t\t\t\nR\t1\t0.0 0.95 0.0 0.95\tD\tKANSAS CITY LIVE STOCK\tKansas City\t\t\t\nR\t3\t0.0 0.95 0.0 0.95\tD\tSOUTH OMAHA LIVE STOCK\tOmaha\t\t\t\nN\t1\tContains distant market reports for Chicago Grain, Chicago Live Stock, Kansas City Live Stock, and South Omaha Live Stock. Image 1 also contains local news about Wisconsin deaths, a tornado in Biwabik, St. Louis railway telegraphers, baseball standings, and trade news.\nN\t2\tContains local market prices for Corn, oats, wheat, and barley in Ross (likely a small town near Audubon, IA). Text is noisy.\nN\t3\tContains an ad for Hall's Catarrh Cure and a distant market report for South Omaha Live Stock. Image 3 also contains a story about a drug store in Ontario, NY, and news about the Boxer Rebellion.",
+ "usage": {
+  "prompt_tokens": 5050,
+  "completion_tokens": 286,
+  "total_tokens": 5336,
+  "cost": 0.000454042,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000454042,
+   "upstream_inference_prompt_cost": 0.00041915,
+   "upstream_inference_completions_cost": 3.4892e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 2.39,
+ "cost": 0.000454042,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn87057934_19001011e1",
+ "extra": {},
+ "input": "ocr_text"
+}

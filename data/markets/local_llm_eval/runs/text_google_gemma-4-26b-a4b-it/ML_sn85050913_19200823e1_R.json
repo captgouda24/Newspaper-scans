@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t7\nR\t7\t0.435 0.555 0.615 0.917\tD\tDAILY MARKETS\tWebster City\t\tFurnished by the E. XV. Wagner company, Fort Dodge. II. M. Sliarpe, manager. Phone 5700, Webster City exchange.\t\n\t\tCorn\tSept. 18th\t1.440\t1.405\t1.42\tper bu\tu\t1\n\t\tCorn\tSept. 18th\tDec. 205\t1.214\t1.175\t1.155\tper bu\tu\t1\n\t\tCorn\tSept. 18th\tMay 1.18\t1.16\t1.174\tper bu\tu\t1\n\t\tOats\tSept. 18th\t.615\t.614\t.584\tper bu\tu\t1\n\t\tOats\tSept. 18th\tDec. .053\t.052\t.053\tper bu\tu\t1\n\t\tOats\tSept. 18th\t.09\t.08\t.08\tper bu\tu\t1\n\t\tWheat\tSept. 18th\t2.31\t2.272\t2.265\t2.281\tper bu\tu\t1\n\t\tWheat\tSept. 18th\t2.2\t2.261\t2.265\t2.28\tper bu\tu\t1\nN\tNote: The heading \"DAILY MARKETS\" and the location \"Webster City\" suggest a distant market report for a major hub or a summary of distant prices provided to the local area. The text mentions Fort Dodge and Webster City, but the commodity list (Corn, Oats, Wheat) with specific months (Sept, Dec, May) and high volumes is characteristic of a distant grain market report.",
+ "usage": {
+  "prompt_tokens": 2606,
+  "completion_tokens": 448,
+  "total_tokens": 3054,
+  "cost": 0.000302175,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000302175,
+   "upstream_inference_prompt_cost": 0.000199359,
+   "upstream_inference_completions_cost": 0.000102816
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 2.46,
+ "cost": 0.000302175,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85050913_19200823e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

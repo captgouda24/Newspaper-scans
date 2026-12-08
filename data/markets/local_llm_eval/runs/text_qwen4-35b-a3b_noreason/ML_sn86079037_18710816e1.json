@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.29 0.53 0.44 0.86\tL\tMcArthur Retail Market.\tMcArthur\tCorrected by Gilman Ward & Co.\t\t\n\t\tFlour\t\t$6.40\tper bbl\tu\t1\n\t\tButter\t\t\t15\tper lb\tu\t1\n\t\tEggs\t\t\t10\tper dz\tu\t1\n\t\tCheese\t\t\t18@20\tper lb\tu\t1\n\t\tLard\t\t\t12@14\tper lb\tu\t1\n\t\tWheat\t\t\t1.10@1.20\tper bu\tu\t1\n\t\tCorn\t\t\t65@70\tper bu\tu\t1\n\t\tRye\t\t\t85\tper bu\tu\t1\n\t\tOats\t\t\t35\tper bu\tu\t1\n\t\tWool\t\t\t45@50\tper lb\tu\t1\n\t\tHams\tcountry cured\t\t15\tper lb\tu\t1\n\t\tHams\tsugar cured\t\t18\tper lb\tu\t1\n\t\tBeef\tdried\t\t25\tper lb\tu\t1\n\t\tBacon\tside\t\t12\tper lb\tu\t1\n\t\tShoulders\t\t\t10\tper lb\tu\t1\n\t\tFeathers\t\t\t70\tper lb\tu\t1\n\t\tTallow\t\t\t06\tper lb\tu\t1\n\t\tBeans\t\t\t2.00\tper bu\tu\t1\n\t\tSalt\t\tper bbl\t$2.00\tper bbl\tu\t1\nN\tOCR is very noisy; prices for Coffee, Tea, Molasses, Candles, Crackers, Starch, Soda, Cream Tartar, Dried Peaches, Dried Apples, Pepper, Allspice, and \"Boeswnx\" are too garbled to transcribe reliably. Image 1 is a partial duplicate of the same market list from image 2.",
+ "usage": {
+  "prompt_tokens": 2237,
+  "completion_tokens": 446,
+  "total_tokens": 2683,
+  "cost": 0.00029478,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00029478,
+   "upstream_inference_prompt_cost": 0.00013422,
+   "upstream_inference_completions_cost": 0.00016056
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 2.98,
+ "cost": 0.00029478,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn86079037_18710816e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

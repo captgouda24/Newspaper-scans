@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 4\nR\t2\t0.532 0.402 0.697 0.663\tD\tCINCINNATI MARKETS.\tCincinnati\tFrom Daily Enq'r of Wednesday, Dec. 12th\t\t\nR\t4\t0.422 0.583 0.587 0.999\tD\tThe Markets.\tNew York\t\t\t\nR\t4\t0.423 0.552 0.587 0.814\tD\tThe Markets.\tNew York\t\t\t\nN\tAll market reports are for distant cities (Cincinnati, New York, Chicago, St. Louis, Milwaukee, Cleveland, Toledo); no local market report found.",
+ "usage": {
+  "prompt_tokens": 3943,
+  "completion_tokens": 166,
+  "total_tokens": 4109,
+  "cost": 0.00103783,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00103783,
+   "upstream_inference_prompt_cost": 0.00072243,
+   "upstream_inference_completions_cost": 0.0003154
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 5.02,
+ "cost": 0.00103783,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85034457_18721226e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

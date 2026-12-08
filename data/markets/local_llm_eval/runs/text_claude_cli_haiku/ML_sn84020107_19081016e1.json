@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3 3\nR\t3\t0.40 0.50 0.69 0.88\tD\tLATEST GRAIN AND LIVE STOCK MARKET\tChicago\tChicago, Oct. 15.\t\t\tDistant city market; wheat, corn and oats narrative only.\nR\t3\t0.525 0.25 0.69 0.40\tD\tChicago Futures\tChicago\t\t\t\t\tDistant city market; May/July/Dec options table.\nR\t3\t0.525 0.19 0.69 0.27\tD\tKansas City Live Stock Market.\tKansas City\tKansas City, Oct. 15.\t\t[furnished by Christie Grain Co.]\tDistant city market; cattle and hog quotations.\nR\t3\t0.40 0.82 0.69 0.92\tD\tKansas City Cash Market.\tKansas City\t\t\t\t\tDistant city market; cash grain and feed quotations.\nN\tNo local market report in this issue. Local items (Wymore, Blue Springs, Beatrice ordinances) carry no prices. Images 1-4 overlap, so each distant report is recorded once. Bboxes are estimated from region boxes.",
+ "usage": {
+  "prompt_tokens": 11371,
+  "completion_tokens": 5510
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 24.11,
+ "cost": 0.0045794600000000005,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84020107_19081016e1",
+ "extra": {},
+ "input": "ocr_text"
+}

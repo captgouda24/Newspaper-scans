@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.666 0.665 0.835 0.735\tL\tAshtabula Market.\tAshtabula\tAug. 30, ASHTABULA, 1873.\tDealers pay the following prices.\tHeading may be the \"THE MARKETS.\" header above it. Local Ashtabula report, transcribed once though it appears in both images.\n\t\tWheat\tNo. 1 White\t?\t\tb\t0\n\t\tWheat\tNo. 1 Red\t?\t\tb\t0\n\t\tCorn\tShelled\t?\t\tb\t0\n\t\tCorn\tIn the ear\t?3\t\tb\t0\n\t\tOats\told\t40\t\tb\t1\n\t\tButter?\t\t?\t\tb\t0\n\t\tCheese?\t\t?\t\tb\t0\n\t\tHams?\t\t?\t\tb\t0\n\t\tLard?\t\t?\t\tb\t0\n\t\tLake?\t\t?\t\tb\t0\n\t\tLime?\t\t14 in 15\t\tb\t1\n\t\tPotatoes\t\tSo man\t\tb\t0\n\t\tBuckwheat?\t\t?\t\tb\t0\n\t\t?\t\t?\t\tb\t0\n\t\tWool?\t\t41 to 45\t\tb\t1\nR\t3\t0.68 0.738 0.835 0.867\tD\tCHICAGO MARKET.\tChicago\t \tFrom the Chicago Tribune.\tDistant city report (Chicago Tribune); body is garbled OCR, no prices transcribed.\nN\tImages 1 and 2 overlap, so the Ashtabula list and Chicago report appear twice; each was recorded once. Many Ashtabula commodity names and prices are garbled: \"?\" marks unreadable characters, and rows with \"?\" as the price are legible 0. \"Corn in the ear\" price read as \"S3\" (possibly \"$3\" or \"33\"), so left as ?3. \"Local Notices\" skipped as not a market report.",
+ "usage": {
+  "prompt_tokens": 7634,
+  "completion_tokens": 8311
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 37.05,
+ "cost": 0.00523256,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn83035216_18730830e1",
+ "extra": {},
+ "input": "ocr_text"
+}

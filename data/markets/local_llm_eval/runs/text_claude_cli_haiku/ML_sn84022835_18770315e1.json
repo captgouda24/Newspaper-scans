@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 4 4 4 4 4\nR\t3\t0.257 0.566 0.405 0.793\tL\tRED CLOUD MARKETS?\tRed Cloud\tCorrected weekly\tCorrected weekly by ?. Gabuer\tHeading OCR is garbled (\"BED CLOVD CtmBSV? 1UBSST SE?02t\"); read as Red Cloud, a nearby town. Grocery and fruit lines below the farm produce were not transcribed. Wolbach's store ad above is not a market report.\n\t\tWheat\t\t$.80\tper bushel\tu\t1\n\t\tCorn\t\t2?\tper bushel\tu\t0\n\t\tPotatoes\t\t4?\tper bushel\tu\t0\n\t\tOats\t\t20\tper bushel\tu\t1\n\t\tEggs\t\t0?\tper dozen\tu\t0\n\t\tButter\t\t15\tper pound\tu\t1\n\t\tLard\t\t?0\tper pound\tu\t0\n\t\tOnions\t\t75\tper net bushel\tu\t1\nR\t4\t0.341 0.0 0.436 0.165\tD\tTHE MARKETS. NEW YORK.\tNew York\t\t\tHeading OCR garbled (\"MW TOBE\"); distant city market, no rows.\nR\t4\t0.315 0.07 0.458 0.164\tD\tCHICAGO\tChicago\t\t\tDistant city market, no rows.\nR\t4\t0.315 0.14 0.458 0.175\tD\tST. LOUIS\tSt. Louis\t\t\tHeading OCR garbled (\"T. LOCIB.\"); distant city market, no rows.\nR\t4\t0.315 0.182 0.458 0.244\tD\tUNREADABLE (OCR \"DBA MOUIM\")\tunidentified\t\t\tHeading unreadable; likely a wholesale city market list (flour, hay, oats). Recorded as distant because it is not a local report; no rows.\nN\tImage 1 is a Red Cloud report, inferred from the garbled heading. Barley had no price printed. Dried apples, peaches, sugar, coffee, rice, prunes, blackberries, currants, teas, muslins, ducks and prints were skipped as grocery items, not farm produce. Image 6's city could not be identified.",
+ "usage": {
+  "prompt_tokens": 7566,
+  "completion_tokens": 7211
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 33.5,
+ "cost": 0.004668960000000001,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84022835_18770315e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.42 0.653 0.59 0.889\tL\tMcArthur Market.\tMcArthur\tCorrected Wednesday\tFlour, per sac .  100\n\t\tFlour\t\t100\tper sac\tunspecified\t1\n\t\tCorn\t\t60\tper bu\tunspecified\t1\n\t\tOats\t\t45\tper bu\tunspecified\t1\n\t\tWheat\t\t30@40\tper bu\tunspecified\t1\n\t\tBeans\t\t6.00\tper bu\tunspecified\t1\n\t\tPork\t\t15\tper lb\tunspecified\t1\n\t\tDried Apples\t\t1.60\tper lb\tunspecified\t1\n\t\tDried Peaches\t\t3\tper lb\tunspecified\t1\n\t\tTimothy Seed\t\t4.00\tper bush\tunspecified\t1\n\t\tClover\t\t6-7n\tper lb\tunspecified\t1\n\t\tOnions\t\t78\tper bu\tunspecified\t1\n\t\tHams, city\t\t12.00@15.00\tper lb\tunspecified\t1\n\t\tHams, country\t\t15\tper lb\tunspecified\t1\n\t\tSugar, cared\t\t15\tper lb\tunspecified\t1\n\t\tSmoked sides\t\t10\tper lb\tunspecified\t1\n\t\tShoulders\t\t8@10\tper lb\tunspecified\t1\n\t\tPickled Pork\t\t10\tper lb\tunspecified\t1\n\t\tHams\t\t10\tper lb\tunspecified\t1\n\t\tButter\t\t15\tper lb\tunspecified\t1\n\t\tLard\t\t10\tper lb\tunspecified\t1\n\t\tTallow\t\t8\tper lb\tunspecified\t1\n\t\tHogs, live\t\t15@25\tper lb\tunspecified\t1\n\t\tHocking salt\t\t3.25\tper bbl\tunspecified\t1\n\t\tVinegar, cider\t\t40\tper gal\tunspecified\t1\n\t\tWhite Fish\t\t10\tper lb\tunspecified\t1\n\t\tMackerel\t\t10\tper lb\tunspecified\t1\n\t\tRio Coffee\t\t1.00@1.25\tper lb\tunspecified\t1\n\t\tTea\t\t1.00@1.25\tper lb\tunspecified\t1\n\t\tCoffee Sugar\t\t11\tper lb\tunspecified\t1\n\t\tYellow C\t\t11\tper lb\tunspecified\t1\n\t\tNew Orleans Molasses\t50@60\tper gal\tunspecified\t1\n\t\tAnchovies\t\t40@50\tper lb\tunspecified\t1\n\t\tSyrup\t\t7@10\tper gal\tunspecified\t1\n\t\tButter Canutes\t\t26\tper lb\tunspecified\t1\n\t\tTallow\t\t15@20\tper lb\tunspecified\t1\n\t\tPork, country\t\t6@6\tper lb\tunspecified\t1\n\t\tFeathers\t\t65@75\tper lb\tunspecified\t1\n\t\tRags\t\t20\tper lb\tunspecified\t1\n\t\tCoal\t\t11\tper bus\tunspecified\t1\nN\tThe market report is labeled \"McArthur Market\" and appears to be local, as it lists prices for various farm produce, livestock, and other commodities typical of a local market. The prices are given without specifying buying or selling sides, so they are marked as \"unspecified.\" The OCR text is noisy, but the prices and commodities are legible.",
+ "usage": {
+  "prompt_tokens": 2406,
+  "completion_tokens": 873,
+  "total_tokens": 3279,
+  "cost": 0.00035505,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00035505,
+   "upstream_inference_prompt_cost": 0.00018045,
+   "upstream_inference_completions_cost": 0.0001746
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 11.64,
+ "cost": 0.00035505,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85038222_18740528e1",
+ "extra": {},
+ "input": "ocr_text"
+}

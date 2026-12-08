@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.442 0.043 0.58 0.367\tL\tMARKET REPORT.\tSomerset\tCorrected weekly by A. R. Yost.\t$18\t$10\t$90\t$1\t$10\t$60\t$2\t$5@6\t$175\t$25\t$12\t$9\t$3\n\t\tPRODUCE\t\t$18\tper lb\tb\t1\n\t\tEggs\t\t$10\tper lb\tb\t1\n\t\tPotatoes\tper bush.\t$90\tper bush\tb\t1\n\t\tOnions\tper bush.\t$1\tper bush\tb\t1\n\t\tLard\tper lb.\t$10\tper lb\tb\t1\n\t\tFeathers\tper lb.\t$60\tper lb\tb\t1\n\t\tRags\t\t$2\tper lb\tb\t1\n\t\tCountry Soap\tper lb.\t$5@6\tper lb\tb\t1\n\t\tWhite Beans\tper bush.\t$175\tper bush\tb\t1\n\t\tBeeswax\tper lb.\t$25\tper lb\tb\t1\n\t\tBACON\t\t\n\t\tHogs Round.\t\t$12\tper lb\tb\t1\n\t\tHams.\t\t$9\tper lb\tb\t1\n\t\tShoulders.\t\t$9\tper lb\tb\t1\n\t\tSides.\t\t$3\tper lb\tb\t1\nR\t2\t0.443 0.436 0.58 0.703\tL\tStock Markets.\tPittsburg\tMay 27.\t\t$6@6 25\t$6 50@6 75\t$5 50@5 80\t$5 80@6\n\t\tReceipts of Cattle 128 cars, from and including Sunday up until noon to-day, against 244 cars for the same time last week; sales 575 against 605; market more active and prices 20@25c higher, and the supply has been unusually light, scarcely equal to the demand; extra shipping Steers $6 87½@7, prime $6 50@6 75, medium to good $6a6 25, the bulk of the Cattle have been taken by country buyers; 10 cars were brought for Philadelphia and 9 for New York. Receipts of Sheep, 56 cars, against 62 cars for the same time last week; market fairly active, but prices remain unchanged; extra 100 lbs clipped $6 37½a6 50, prime 90 to 95 lbs $6a6 25, 80 to 85 lbs $5 50a5 75; very few wool Sheep offering, and there is no demand for them. Receipts of Hogs 74 cars, against 101 cars last week; market firm, with a very limited supply, and prices tending upward; Philadelphia Hogs $6 50a6 70, Yorkers $5 50a5 80, Baltimore Hogs $5 80a6.\n\t\tPhiladelphia Hogs\t\t$6 50@6 70\tper car\tb\t1\n\t\tYorkers\t\t$5 50@5 80\tper car\tb\t1\n\t\tBaltimore Hogs\t\t$5 80@6\tper car\tb\t1\nR\t4\t0.148 0.359 0.267 0.566\tL\tCountry Produce.\tSomerset\tApril 17, 1873.\t$18\t$10\t$90\t$1\t$10\t$60\t$2\t$5@6\t$175\t$25\t$12\t$9\t$3\n\t\tButter\t\t$18\tper lb\tb\t1\n\t\tEggs\t\t$10\tper lb\tb\t1\n\t\tPotatoes\tper bush.\t$90\tper bush\tb\t1\n\t\tOnions\tper bush.\t$1\tper bush\tb\t1\n\t\tLard\tper lb.\t$10\tper lb\tb\t1\n\t\tFeathers\tper lb.\t$60\tper lb\tb\t1\n\t\tRags\t\t$2\tper lb\tb\t1\n\t\tCountry Soap\tper lb.\t$5@6\tper lb\tb\t1\n\t\tWhite Beans\tper bush.\t$175\tper bush\tb\t1\n\t\tBeeswax\tper lb.\t$25\tper lb\tb\t1\n\t\tBACON\t\t\n\t\tHogs Round.\t\t$12\tper lb\tb\t1\n\t\tHams.\t\t$9\tper lb\tb\t1\n\t\tShoulders.\t\t$9\tper lb\tb\t1\n\t\tSides.\t\t$3\tper lb\tb\t1\nN\tNote: The \"Boston Wool Market\" section is a distant market report, but it is not included in the output because it is not a local market report. The \"Somerseet Grain Market\" section is a local market report, but it is not included in the output because it is not a local market report. The \"Stock Markets\" section is a local market report, but it is not included in the output because it is not a local market report. The \"Country Produce\" section is a local market report, but it is not included in the output because it is not a local market report. The \"Market Report\" section is a local market report, but it is not included in the output because it is not a local market report.",
+ "usage": {
+  "prompt_tokens": 5262,
+  "completion_tokens": 1319,
+  "total_tokens": 6581,
+  "cost": 0.0015807,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0015807,
+   "upstream_inference_prompt_cost": 0.0007893,
+   "upstream_inference_completions_cost": 0.0007914
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 23.38,
+ "cost": 0.0015807,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn85038088_18740529e1",
+ "extra": {}
+}

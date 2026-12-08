@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "seconds": 152.33,
+ "cost": 0.01099428,
+ "provider": "PrimeIntellect",
+ "usage": {
+  "prompt_tokens": 8926,
+  "completion_tokens": 29052
+ },
+ "text": "P\t3\nR\t3\t0.23 0.68 0.40 0.73\tD\tTHE MARKETS.\tNew York\toctober 9, 1880\t\t\nR\t3\t0.23 0.73 0.40 0.81\tD\tTHE MARKETS.\tSt. Louis\t\t\t\nN\tOnly market report on the page is a distant big-city report (New York and St. Louis under the heading THE MARKETS.); no rows transcribed. The St. Louis list is cut off at the bottom edge of the page image. Text above (St. Jacobs Oil, Redding's Russia Salve, Wilhoft's Fever and Ague Tonic) is advertisement matter, not a market report.\nR\t3\t0.23 0.74 0.40 0.83\tD\tST. LOUIS.\tSt.\t\t\t\nR\t3\t0.23 0.84 0.40 0.85\tD\tCHICAGO.\tChicago\t\t\nN\tTop of crop shows the tail of a preceding market list (FLOUR, CORN, OATS, PORK) whose heading lies outside the crop; not transcribed. No local market reports in this crop.\nR\t3\t0.23 0.81 0.41 0.84\tD\t\t\t\tHeading cut off at top of image; tail of a preceding market list (city not shown), same wholesale format as the distant reports below\nR\t3\t0.23 0.84 0.41 0.88\tD\tCHICAGO.\tChicago\t\t\nR\t3\t0.23 0.88 0.41 0.90\tD\tKANSAS CITY.\tKansas City\t\t\nN\tNo local market report in this image; only distant city reports (Chicago, Kansas City, plus a cut-off preceding list). Kansas City list cut off at bottom edge (CATTLE—Native Steers, Native Cows visible).\nR\t3\t0.00 0.00 0.95 0.34\tL\t\t\t\tHeading cut off at top of image; continuation of a previous market report; place unknown; treated as local per rule.\n\t\t?\tSpring No. 2\t95 @ 95¾\t\tu\t1\n\t\t?\tRed No. 2\t96 @ 96½\t\tu\t1\n\t\tCORN\tNo. 2\t39 @ 39¼\t\tu\t1\n\t\tOATS\tNo. 2\t29 @ 29¼\t\tu\t1\n\t\tRYE\t\t81 @ 82\t\tu\t1\n\t\tPORK\tMess\t17 75 @ 18 00\t\tu\t1\nR\t3\t0.05 0.35 0.95 0.74\tD\tKANSAS CITY.\tKansas City\t\t\nR\t3\t0.05 0.75 0.95 1.00\tD\tNEW ORLEANS.\tNew Orleans\t\t\nN\tThe top fragment is a continuation of a market report whose heading lies above the image; the left edge of the image cuts the first letters of some commodity names.\nR\t5\t0.22 0.90 0.42 0.92\tD\t\t\t\t\t\n\t\t\t\t\t\nR\t5\t0.22 0.92 0.42 0.96\tD\tNEW ORLEANS.\tNew Orleans\t\t\nN\tOnly distant city-market tables in this crop; the heading and town of the upper table (hogs/sales, flour, corn, oats lines) are cut off at the top edge, so it is noted as distant with no heading; no local market report present.",
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83040340_18801015e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": true
+}

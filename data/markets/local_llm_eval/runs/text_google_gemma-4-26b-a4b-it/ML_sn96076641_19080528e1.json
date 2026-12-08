@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2 8\nR\t2\t0.56 0.26 0.70 0.48\tD\tTHE MARKETS.\tDetroit\t\t\t\nR\t8\t0.04 0.0 0.21 0.27\tL\tBELDING MARKETS\tBelding\tCorrected each week on Thursday morning at 10 o'clock.\t\t\n\t\tWheat-red W\t \t \t \t \t\n\t\tWheat-white W\t \t \t \t \t\n\t\tCorn\t \t \t \t \t\n\t\tOats\t \t \t \t \t\n\t\tFlour, per cwt\t \t \t \t \t\n\t\tBeans\t \t \t \t \t\n\t\tHay, baled per ton\t \t \t \t \t\n\t\tPotatoes, W\t \t \t \t \t\n\t\tButter\t \t \t \t \t\n\t\tEggs\t \t \t \t \t\n\t\tApples, per bushel\t \t \t \t \t\n\t\tChickens-live\t \t \t \t \t\n\t\tDressed Chickens\t \t \t \t \t\n\t\tCattle-live\t \t \t \t \t\n\t\tCattle-dressed\t \t \t \t \t\n\t\tHogs-alive\t \t \t \t \t\n\t\tHogs-dressed\t \t \t \t \t\n\t\tHides Wt\t \t \t \t \t\nN\tImage 1 and 4 contain fragments of Detroit markets and Buffalo markets; Image 2 is Detroit; Image 3 is Belding.",
+ "usage": {
+  "prompt_tokens": 5073,
+  "completion_tokens": 383,
+  "total_tokens": 5456,
+  "cost": 0.000523244,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000523244,
+   "upstream_inference_prompt_cost": 0.000419834,
+   "upstream_inference_completions_cost": 0.00010341
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.42,
+ "cost": 0.000523244,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn96076641_19080528e1",
+ "extra": {},
+ "input": "ocr_text"
+}

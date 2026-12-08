@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t1 1 1 1 1\nR\t1\t0.81 0.19 0.95 0.32\tL\tWICHITA MARKETS.\tWichita\t\t\tTable headed Wholesale / Retail; paper's own town (Wichita) market list. OCR badly garbled: most prices unreadable.\n\t\tLive Stock\tShipping steers\t?\t\tu\t0\n\t\tLive Stock\tButcher's steers\t?\t\tu\t0\n\t\tLive Stock\tFat cows and heifers\t?\t\tu\t0\n\t\tLive Stock\tFat shipping hogs\tbest\t?\t\tu\t0\n\t\tLive Stock\tSheep\t\t3.00@3.50\t\tu\t1\n\t\tProduce\tPotatoes\t\t?\tper bu\tu\t0\n\t\tProduce\tPotatoes\tnew\t?\tper peck\tu\t0\n\t\tProduce\tEggs\t\t?\t\tu\t0\n\t\tProduce\tButter\tdairy\t?\t\tu\t0\n\t\tProduce\tChickens\t\t?\tper lb\tu\t0\n\t\tProduce\tChickens\t\t?\tper dozen\tu\t0\n\t\tProduce\tBacon\t\t?\t\tu\t0\n\t\tProduce\tShoulders\t\t?\t\tu\t0\n\t\tProduce\tHam\t\t?\t\tu\t0\n\t\tProduce\tCorn meal\t\t?\t\tu\t0\n\t\tProduce\tFlour\thigh patent\t?\t\tu\t0\n\t\tProduce\tFlour\tXXXX\t?\t\tu\t0\n\t\tProduce\tFlour\tXXX\t?\t\tu\t0\n\t\tGrain\tMilling wheat\t\t?\t\tu\t0\n\t\tGrain\tShipping wheat\t\t?\t\tu\t0\n\t\tGrain\tCorn\t\t?\t\tu\t0\n\t\tGrain\tOats\t\t?\t\tu\t0\n\t\tGrain\tCorn\tpure white\t?\t\tu\t0\nR\t1\t0.81 0.32 0.95 0.40\tD\tNEW YORK MONEY MARKET.\tNew York\t\t\t\nR\t1\t0.81 0.40 0.95 0.432\tD\tKANSAS CITY LIVE STOCK.\tKansas City\t\t\t\nR\t2\t0.81 0.49 0.95 0.565\tD\tST. LOUIS GRAIN AND PRODUCE.\tSt. Louis\t\t\t\nR\t2\t0.81 0.565 0.95 0.58\tD\tST. LOUIS LIVE STOCK.\tSt. Louis\t\t\tHeading in image 2, report continues in images 3-4.\nR\t3\t0.81 0.61 0.95 0.62\tD\tCHICAGO GRAIN AND PRODUCE.\tChicago\t\t\tHeading at foot of image 3, report continues in image 4.\nR\t4\t0.81 0.805 0.95 0.82\tD\tCHICAGO LIVE STOCK.\tChicago\t\t\tHeading at foot of image 4, report continues in image 5.\nN\tWichita Markets is the only local report; it stands under the section head FINANCE AND COMMERCE and is followed by MARKETS BY TELEGRAPH (New York, Kansas City, St. Louis, Chicago), all noted as distant only.\nN\tIn the Wichita table several lines were too garbled to identify and were omitted: a line after the hogs reading \"Stock and fesJi-j...\", two produce lines between Butter and Chickens, a \"Flour, -tent\" line, \"Chopfecd\", \"uriUt\", \"Short\" and a stray \"m i\".\nN\tWholesale and Retail are both selling columns, so side is given as u throughout.",
  "usage": {
   "prompt_tokens": 5038,
-  "completion_tokens": 16000,
-  "total_tokens": 21038,
-  "cost": 0.00606228,
+  "completion_tokens": 14324,
+  "total_tokens": 19362,
+  "cost": 0.00545892,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,21 +14,21 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.00606228,
+   "upstream_inference_cost": 0.00545892,
    "upstream_inference_prompt_cost": 0.00030228,
-   "upstream_inference_completions_cost": 0.00576
+   "upstream_inference_completions_cost": 0.00515664
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 13460,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Morph",
- "finish": "length",
- "seconds": 145.6,
- "cost": 0.00606228,
- "error": "empty reply",
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 128.29,
+ "cost": 0.00545892,
+ "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_sn83045705_18840530e1",
  "extra": {},

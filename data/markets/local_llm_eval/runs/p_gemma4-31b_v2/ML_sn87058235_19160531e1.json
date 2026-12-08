@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 8",
+ "usage": {
+  "prompt_tokens": 1765,
+  "completion_tokens": 6,
+  "total_tokens": 1771,
+  "cost": 0.00017854,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 794,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00017854,
+   "upstream_inference_prompt_cost": 0.0001765,
+   "upstream_inference_completions_cost": 2.04e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "KT",
+ "finish": "stop",
+ "seconds": 4.09,
+ "cost": 0.00017854,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn87058235_19160531e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

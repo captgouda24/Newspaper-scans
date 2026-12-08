@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.29 0.53 0.44 0.86\tL\tMcArthur Retail Market.\tMcArthur\t\tCorrected by Gilman Ward & Co.\t\t\n\t\t\tSugars, Brown\tN. 0\t12\tc\ts\t1\n\t\t\tSugars, Refined\tN. 0\t15\tc\ts\t1\n\t\t\tCoffee, Rio\tN. 0\t25\tc\ts\t1\n\t\t\tCoffee, Rio prime\tN. 0\t22\tc\ts\t1\n\t\t\tCoffee, Java\tN. 0\t50\tc\ts\t1\n\t\t\tMolasses, Double Extra\tN. 0\t81,00\tper bbl\ts\t1\n\t\t\tVinegar, Cider\tN. 0\t40\tc\ts\t1\n\t\t\tRice\tN. 0\t10-12\tc\ts\t1\n\t\t\tRaisins\tN. 0\t10\tc\ts\t1\n\t\t\tTea, Imperial\tN. 0\t1,25-1,80\tc\ts\t1\n\t\t\tTea, Young Hyson\tN. 0\t1,25\tc\ts\t1\n\t\t\tTea, Black\tN. 0\t1,00-1,50\tc\ts\t1\n\t\t\tTea, Japan\tN. 0\t1,40\tc\ts\t1\n\t\t\tCandies, hard pressed\tN. 0\t20\tc\ts\t1\n\t\t\tFlour\tper bbl\t$0,40\ts\t1\n\t\t\tButter\tN. 0\t15\tc\ts\t1\n\t\t\tLard\tN. 0\t12-15\tc\ts\t1\n\t\t\tEggs\tN. 0\t10\tc\ts\t1\n\t\t\tCheese\tN. 0\t18-20\tc\ts\t1\n\t\t\tCrackers\tN. 0\t10-12\tc\ts\t1\n\t\t\tStarch\tN. 0\t10\tc\ts\t1\n\t\t\tSoda\tN. 0\t10\tc\ts\t1\n\t\t\tTartar, cream\tN. 0\t10\tc\ts\t1\n\t\t\tPeaches, dried\tN. 0\t10\tc\ts\t1\n\t\t\tApples, dried\tN. 0\t10\tc\ts\t1\n\t\t\tSuit, por bbl\tN. 0\t2,00\ts\t1\n\t\t\tBeans\tN. 0\t2,00\ts\t1\n\t\t\tPepper, grain\tN. 0\t40\tc\ts\t1\n\t\t\tAllspice\tN. 0\t40\tc\ts\t1\n\t\t\tBeef, dried\tN. 0\t25\tc\ts\t1\n\t\t\tHams, country cured\tN. 0\t15\tc\ts\t1\n\t\t\tHams, sugar cured\tN. 0\t18\tc\ts\t1\n\t\t\tShoulders\tN. 0\t10\tc\ts\t1\n\t\t\tBacon, side\tN. 0\t12\tc\ts\t1\n\t\t\tBoeswnx\tN. 0\t25\tc\ts\t1\n\t\t\tTallow\tN. 0\tFl\ts\t1\n\t\t\tFeathers\tN. 0\t70\tc\ts\t1\n\t\t\tWheat\tN. 0\t11,10-12,20\tc\ts\t1\n\t\t\tCorn\tN. 0\t5-70\tc\ts\t1\n\t\t\tRye\tN. 0\t85\tc\ts\t1\n\t\t\tOats\tN. 0\t?5\tc\ts\t1\n\t\t\tWool\tN. 0\t45-50\tc\ts\t1\nN\tOCR text is very noisy; some commodity names and prices are likely misread.",
+ "usage": {
+  "prompt_tokens": 2232,
+  "completion_tokens": 948,
+  "total_tokens": 3180,
+  "cost": 0.0002542914,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002542914,
+   "upstream_inference_prompt_cost": 9.94356e-05,
+   "upstream_inference_completions_cost": 0.0001548558
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Darkbloom",
+ "finish": "stop",
+ "seconds": 6.04,
+ "cost": 0.0002542914,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn86079037_18710816e1",
+ "extra": {},
+ "input": "ocr_text"
+}

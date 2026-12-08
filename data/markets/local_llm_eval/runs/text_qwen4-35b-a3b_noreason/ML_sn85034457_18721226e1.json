@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.532 0.402 0.697 0.663\tD\tCINCINNATI MARKETS\tCincinnati\tFrom Daily Enq'r Wednesday, Dec. 12th\t\t\nR\t2\t0.422 0.583 0.587 0.999\tD\tThe Markets\tNew York; Chicago; St. Louis; Cincinnati; Milwaukee; Cleveland; Toledo\t\t\nR\t3\t0.423 0.552 0.587 0.814\tD\tThe Markets\tNew York; Chicago; St. Louis\t\t\nN\tImages 2 and 3 are overlapping OCR regions of the same page-4 column; the market report is a single distant report. No local market report found in this issue.",
+ "usage": {
+  "prompt_tokens": 4102,
+  "completion_tokens": 186,
+  "total_tokens": 4288,
+  "cost": 0.000213918,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000213918,
+   "upstream_inference_prompt_cost": 0.000159978,
+   "upstream_inference_completions_cost": 5.394e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Chutes",
+ "finish": "stop",
+ "seconds": 39.84,
+ "cost": 0.000213918,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85034457_18721226e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

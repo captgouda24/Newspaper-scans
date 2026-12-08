@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t2 3\t0.0 0.15 1.0 0.55\tD\tMARKET QUOTATIONS — Live Stock\tDetroit\t\t\nR\t3 4\t0.0 0.46 1.0 0.72\tD\tGrain, Etc. — DETROIT\tDetroit\t\t\nR\t4 5\t0.0 0.68 1.0 1.0\tD\tGeneral Markets\tDetroit\t\t\nN\tAll market reports in this issue are from Detroit (a big city) and are therefore distant. The heading \"MARKET QUOTATIONS — Live Stock\" covers Detroit and East Buffalo sections; \"Grain, Etc.\" covers Detroit grain, hay, flour, feed; \"General Markets\" covers Detroit produce. No local market reports were found.",
+ "usage": {
+  "prompt_tokens": 5213,
+  "completion_tokens": 188,
+  "total_tokens": 5401,
+  "cost": 0.00038046,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00038046,
+   "upstream_inference_prompt_cost": 0.00031278,
+   "upstream_inference_completions_cost": 6.768e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.38,
+ "cost": 0.00038046,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn98066406_19160525e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

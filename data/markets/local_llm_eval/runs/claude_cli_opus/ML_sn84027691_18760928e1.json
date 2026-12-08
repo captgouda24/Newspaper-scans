@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.17 0.16 0.27 0.18\tL\t\t\tyesterday\t\tLocal news item in a Leavenworth paper (Delaware street, Osage and Eighth streets); no heading; old corn price has no unit printed, so per_text is left blank\n\t\tNew corn\t\t20@25c\tper bushel\tu\t1\n\t\tCorn\told\t29c\t\tu\t1\n\t\tOats\t\t18@20c\t\tu\t1\n\t\tHay\t\t$3 50 to $4\tper ton\tu\t1\nR\t3\t0.56 0.33 0.68 0.41\tD\tSt. Louis Produce Market.\tSt. Louis\tSeptember 25.\t\t\nR\t3\t0.56 0.41 0.68 0.46\tD\tSt. Louis Live Stock Market\tSt. Louis\tSeptember 26.\t\t\nR\t3\t0.56 0.46 0.68 0.54\tD\tNew York Produce Market.\tNew York\tSeptember 26.\t\t\nR\t3\t0.56 0.54 0.68 0.61\tD\tChicago Produce Market.\tChicago\tSeptember 26.\t\t\nR\t3\t0.56 0.61 0.68 0.65\tD\tChicago Live Stock Market.\tChicago\tSeptember 26\t\t\nN\t\"New York Money Market\" (gold, stocks, bonds) under \"Markets by Telegraph\" at about 0.56 0.28 0.68 0.33 was skipped because it is not a produce report. The \"dated\" field for the local item is \"yesterday\" relative to the issue context; the item itself prints no date.",
+ "seconds": 16.68,
+ "cost": 0.06656,
+ "finish": "end_turn",
+ "usage": {
+  "prompt_tokens": 10584,
+  "completion_tokens": 1211
+ },
+ "provider": "claude-cli",
+ "error": null,
+ "model": "opus",
+ "id": "ML_sn84027691_18760928e1",
+ "effort": "medium"
+}

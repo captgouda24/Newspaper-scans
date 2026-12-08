@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "P\t6 6\nR\t6\t0.679 0.535 0.975 0.91\tL\tTopeka Markets Today.\tTopeka, Aug. 31.\tNew York, Aug. 31.\tNew York, Aug. 31.\tTopeka, Aug. 31.\tTopeka, Aug. 31.\tTopeka, Aug. 31.\tTopeka, Aug. 31.\tTopeka, Aug. 31.\tTopeka, Aug. 31.\tTopeka, Aug. 31.\tTopeka, Aug. 31.\tTopeka, Aug. 3",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 3149,
+  "completion_tokens": 168
+ },
+ "finish": "loop",
+ "seconds": 94.5,
+ "ttft_s": 28.9,
+ "prefill_tok_s": 109.1,
+ "decode_tok_s": 2.55,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "id": "ML_sn82016014_19000831e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   861,
+   1277
+  ],
+  [
+   900,
+   422
+  ],
+  [
+   544,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 7.6,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.0
+ }
+}

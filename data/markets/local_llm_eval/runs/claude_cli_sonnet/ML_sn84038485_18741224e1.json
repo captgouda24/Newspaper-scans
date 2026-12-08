@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.11 0.64 0.21 0.85\tD\tTHE MARKETS\tNew York, Chicago, East Liberty, Cincinnati, St. Louis, Milwaukee, Toledo, Cleveland, Detroit, Buffalo\t\t\t\nR\t2\t0.45 0.77 0.55 0.85\tL\tToledo Market.\tToledo\t\t\tLand transfers for Tama City and West Irving appear above, so this is probably Toledo, Iowa (Tama County). Apple prices are marked Retail.\n\t\tFlour\t\t$2.30@\tper cwt\tu\t1\n\t\tHogs\tLive\t5.80@6.00\tper cwt\tu\t1\n\t\tWheat\tNo. 1\t68@\t\tu\t1\n\t\tWheat\tNo. 2\t65@\t\tu\t1\n\t\tWheat\tNo. 3\t60@\t\tu\t1\n\t\tWheat\tRejected\t57@\t\tu\t1\n\t\tBarley\tNo. 2\t1.05@\t\tu\t1\n\t\tBarley\tNo. 3\t95@\t\tu\t1\n\t\tBarley\tRejected\t85@\t\tu\t1\n\t\tOats\t\t35@40\t\tu\t1\n\t\tFlax Seed\t\t1.40@1.50\t\tu\t1\n\t\tCorn\tShelled\t45@\t\tu\t1\n\t\tCorn\tIn the ear\t42@\t\tu\t1\n\t\tOnions\t\t1.00@\t\tu\t1\n\t\tPotatoes\t\t40@50\t\tu\t1\n\t\tButter\t\t18@25\tper lb\tu\t1\n\t\tLard\t\t15@\tper lb\tu\t1\n\t\tEggs\t\t15@\tper doz\tu\t1\n\t\tTurkey\tLive\t6@\t\tu\t1\n\t\tChickens\tLive\t3@\t\tu\t1\n\t\tIllinois Apples\tRetail\t3.25\tper bbl\ts\t1\n\t\tMichigan Apples\tRetail\t4.25\tper bbl\ts\t1\nN\tPage 1 \"THE MARKETS\" is a single column of big-city reports, recorded as one distant block. The Toledo, Ohio entry in it is distant. The page 2 Toledo Market is treated as local because of the Tama County context. Many page 2 prices end in \"@\" with no upper figure printed.",
+ "seconds": 13.14,
+ "cost": 0.02618,
+ "finish": "end_turn",
+ "usage": {
+  "prompt_tokens": 5636,
+  "completion_tokens": 1491
+ },
+ "provider": "claude-cli",
+ "error": null,
+ "model": "sonnet",
+ "id": "ML_sn84038485_18741224e1",
+ "effort": "medium"
+}

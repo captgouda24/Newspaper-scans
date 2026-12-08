@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t1 2\t0.403 0.44 0.571 0.60\tD\tTHE MARKETS.\tNew York, Cleveland, Cincinnati, Buffalo, Toledo, Pittsburg\tAug. 21, 1880\t\t\nR\t3 4\t0.799 0.18 0.984 0.45\tL\tASHTABULA MARKETS.\tAshtabula, O.\tAug. 27th 1880\t\t\n\t\tButter\t\t?\tper lb\tu\t0\n\t\tBeans\t\t\tper bushel\tu\t0\n\t\tCorn, shelled\t\t\tper bushel\tu\t0\n\t\tHens\t\t?\tper dozen\tu\t0\n\t\tEggs\t\t\tper dozen\tu\t0\n\t\t?\t\t?\tper ?\tu\t0\n\t\tPotatoes\t\t\tper bushel\tu\t0\n\t\tHay\t\t\tper ton\tu\t0\n\t\tPeaches, dried\t\t.12\tper lb\tu\t1\n\t\tVinegar\t\t\tper gal\tu\t0\n\t\tPeaches\t\t\t1.00@1.11\tper bushel\tu\t0\n\t\tHickorynuts\t\t\tper bushel\tu\t0\n\t\tTurkeys\tdried, peppered\t\t.75\tper lb\tu\t0\n\t\tButter\t\t?\tper lb\tu\t0\n\t\tEggs\t\t\t?\tu\t0\n\t\tBran\t\t\tper cwt\tu\t0\n\t\tChop Feed\t\t\tper cwt\tu\t0\n\t\tCorn Meal\t\t\t1.50\tper cwt\tu\t0\n\t\tCheese\t\t\t.10@.15\tper lb\tu\t0\n\t\tHogs\t\t\tper dozen\tu\t0\n\t\tCorn\tin the ear\t\t.75\tper bushel\tu\t0\n\t\tOysters\tSultans\t\t.50\tu\t0\n\t\tFlour\tPearl\t\t?\tper sack\tu\t0\n\t\tFine wheat\t\t\t?\tu\t0\n\t\tBuckwheat\t\t\t2.10\tper sack\tu\t0\n\t\tNeptune\t\t\t?\tper sack\tu\t0\n\t\tDenver XX W.W.\t\t\t?\tper sack\tu\t0\n\t\tXXX W.W.\t\t\t?\tper sack\tu\t0\n\t\tXX\t\t\t?\tper sack\tu\t0\n\t\tRoscoe\t\t\t?\tper sack\tu\t0\n\t\tOhio Mills A, white\t\t\t?\tu\t0\n\t\tOhio Mills XX & Amber\t\t\t?\tu\t0\n\t\tOhio Mills X Amber\t\t\t?\tu\t0\n\t\tGraham\t\t\t?\tu\t0\n\t\tMidlings\t\t\t?\tper cwt\tu\t0\n\t\tPotatoes\t\t\t?\tper bushel\tu\t0\n\t\tLard\t\t\t?\tper lb\tu\t0\n\t\tPeaches, dried\t\t\t?\tper lb\tu\t0\n\t\tSalt\t\t\t?\tper bbl\tu\t0\n\t\tChickens, dressed\t\t\t?\tper pound\tu\t0\n\t\tTurkeys\t\t\t?\tu\t0\n\t\tCorn Meal\t\t\t?\tper ton\tu\t0\n\t\tChop Feed\t\t\t?\tper ton\tu\t0\n\t\tCorn\t\t(paying)\t?\tper bushel\tu\t0\n\t\tOats\t\t\t?\tper bushel\tu\t0\nN\tImages 1 and 2 overlap; the distant \"THE MARKETS\" report (New York, Cleveland, Cincinnati, Buffalo, Toledo, Pittsburg) is far too garbled in OCR to transcribe. Images 3 and 4 overlap on the Ashtabula report; most prices are illegible in the OCR.",
+ "usage": {
+  "prompt_tokens": 4450,
+  "completion_tokens": 855,
+  "total_tokens": 5305,
+  "cost": 0.0005748,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005748,
+   "upstream_inference_prompt_cost": 0.000267,
+   "upstream_inference_completions_cost": 0.0003078
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 6.84,
+ "cost": 0.0005748,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88078581_18800827e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

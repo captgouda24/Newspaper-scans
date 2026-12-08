@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 8\nR\t2\t0.66 0.38 0.86 0.70\tD\tTHE MARKETS.\t\t\tOne column of big-city quotations (New York, Chicago, Milwaukee, Kansas City, St. Louis, Omaha); distant only.\nR\t8\t0.05 0.04 0.22 0.135\tL\tOur Local Markets.\t\t\tPrices paid by merchants and dealers (buying).\n\t\tFat cattle\ton foot\t3 to 4c\t\tb\t1\n\t\tHogs\talive\t4½c\t\tb\t1\n\t\tHogs\tdressed\t5½c\t\tb\t1\n\t\tSheep\t\t3 to 4c\t\tb\t1\n\t\tSpring Chickens\t\t7c\t\tb\t1\n\t\tButter\t\t16c\t\tb\t1\n\t\tEggs\t\t16c\t\tb\t1\n\t\tPotatoes\tnew\t30c\t\tb\t1\n\t\tWheat\twhite\t63c\t\tb\t1\n\t\tWheat\tred\t63c\t\tb\t1\n\t\tOats\tnew\t25c\t\tb\t1\n\t\tCorn\t\t35c\t\tb\t1\n\t\tRye\t\t52c\t\tb\t1\n\t\tBuckwheat\t\t60c\t\tb\t1\nN\tImage 1 \"THE MARKETS.\" is a single column of distant city market reports, recorded as one D line with no rows. Image 2 \"Our Local Markets.\" is the local buying list; the Hogs and Wheat lines each print two prices, given as separate rows.",
+ "usage": {
+  "prompt_tokens": 3845,
+  "completion_tokens": 4419,
+  "total_tokens": 8264,
+  "cost": 0.00182154,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00182154,
+   "upstream_inference_prompt_cost": 0.0002307,
+   "upstream_inference_completions_cost": 0.00159084
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4054,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 33.56,
+ "cost": 0.00182154,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85033781_18991025e1",
+ "extra": {},
+ "prompt": "v3",
+ "per_zoom": false
+}

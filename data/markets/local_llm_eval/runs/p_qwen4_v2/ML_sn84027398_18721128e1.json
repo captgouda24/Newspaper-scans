@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.48 0.79 0.66 0.855\tD\tTHE MARKETS.\tChicago\tNovember 27, 1872\t\t\nR\t2\t0.48 0.855 0.66 0.895\tL\tTHE MARKETS.\tDavenport\tNovember 27, 1872\t\tNearby Iowa town; not in distant-city list, recorded as local.\n\t\tWheat\tnew\t$ 75@1,08\t\tu\t1\n\t\tCorn\t\t20@ 25\t\tu\t1\n\t\tOats\t\t19@ 24\t\tu\t1\n\t\tBarley\t\t25@ 70\t\tu\t1\n\t\tRye\t\t45\t\tu\t1\n\t\tPotatoes\t\t15@ 22\t\tu\t1\nR\t2 3\t0.48 0.895 0.66 0.925\tL\tTHE MARKETS.\tMuscatine\tNov. 27, 1872\t\tNearby Iowa town; recorded as local.\n\t\tWheat\tnew\t$ 75@1 00\t\tu\t1\n\t\tCorn\t\t20@ 25\t\tu\t1\n\t\tRye\t\t40@42\t\tu\t1\n\t\tOats\t\t15@16\t\tu\t1\n\t\tBarley\t\t40@70\t\tu\t1\n\t\tLard\t\t7\t\tu\t1\n\t\tPotatoes\tnew\t30@40\t\tu\t1\n\t\tHogs\tlive\t3 25@3,50\t\tu\t1\nR\t2 3\t0.48 0.925 0.66 0.975\tL\tTHE MARKETS.\tStanwood\tNov. 27, 1872\t\tNearby Iowa town; recorded as local.\n\t\tSpring wheat\tNo. 1\t$1,15\t\tu\t1\n\t\tSpring wheat\tNo. 2\t95\t\tu\t1\n\t\tSpring wheat\tNo. 3\t85@90\t\tu\t1\n\t\tCorn\tin the ear\t18 cts.\t\tu\t1\n\t\tCorn\tshelled\t20 do\t\tu\t1\n\t\tOats\tNo. 2\t16 do\t\tu\t1\n\t\tOats\tRejected\t12 do\t\tu\t1\n\t\tRye\t\t40 do\t\tu\t1\n\t\tBarley\tNo. 2\t45 do\t\tu\t1\n\t\tBarley\tNo. 3\t20 do\t\tu\t1\n\t\tPotatoes\t\t25 do\t\tu\t1\n\t\tTimothy seed\t\t$2,50\t\tu\t1\n\t\tHogs\tlive\t$3,25@4,0\t\tu\t1\nN\tPage 1 contains only meat-market/tailor store advertisements (W. Porter's Meat Market etc.), not market reports, so not transcribed. Image 3 is a zoomed crop of the same page-3 column as image 2 (Muscatine tail and full Stanwood list). Chicago treated as distant; Davenport, Muscatine, Stanwood treated as local nearby Iowa towns.",
+ "usage": {
+  "prompt_tokens": 3996,
+  "completion_tokens": 7511,
+  "total_tokens": 11507,
+  "cost": 0.00294372,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00294372,
+   "upstream_inference_prompt_cost": 0.00023976,
+   "upstream_inference_completions_cost": 0.00270396
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6749,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 43.57,
+ "cost": 0.00294372,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027398_18721128e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

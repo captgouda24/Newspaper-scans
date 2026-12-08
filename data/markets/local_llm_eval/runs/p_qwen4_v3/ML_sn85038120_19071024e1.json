@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.08 0.70 0.21 0.90\tL\tMarket Reports.\tLogan\tOctober 21st, 1907.\tPrices Paid by Logan Merchants\t\n\t\tApples\t\t\t50c to $1.00\t\tb\t1\n\t\tButter\t\t\t23c\t\tb\t1\n\t\tPotatoes\t\t\t70c\t\tb\t1\n\t\tHens\t\t\t8c\t\tb\t1\n\t\tDressed Chickens\t\t\t12½c\t\tb\t1\n\t\tDressed Chickens\tYoung\t10c\t\tb\t1\n\t\tEggs\t\t\t21c\t\tb\t1\n\t\tWheat\t\t\t$1.00\t\tb\t1\n\t\tCorn\t\t\t70c\t\tb\t1\n\t\tNew Corn\t\t\t55c\t\tb\t1\n\t\tOats\t\t\t55c\t\tb\t1\n\t\tTimothy hay\t\t\t12.00\t\tb\t1\n\t\tMixed hay\t\t\t11.00\t\tb\t1\n\t\tNew straw\t\t\t5.00\t\tb\t1\n\t\tHogs\t\t\t6c to 6½\t\tb\t1\n\t\tDressed hogs\t\t\t7½c to 8c\t\tb\t1\n\t\tSteers\t\t\t3½ to 4½\t\tb\t1\n\t\tHeifers\t\t\t3c to 3½\t\tb\t1\n\t\tCows\t\t\t2c to 3c\t\tb\t1\n\t\tBulls\t\t\t2½ to 3c\t\tb\t1\n\t\tCalves\t\t\t4 to 5c\t\tb\t1\n\t\tLambs\t\t\t5c\t\tb\t1\nN\t\"Prices Paid by Logan Merchants\" = buying list, side b; the line \"Young \" carries a ditto for Dressed Chickens; the \"Feed For Dairy Cows.\" article below is not a market report and was skipped.",
+ "usage": {
+  "prompt_tokens": 1948,
+  "completion_tokens": 6204,
+  "total_tokens": 8152,
+  "cost": 0.00235032,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00235032,
+   "upstream_inference_prompt_cost": 0.00011688,
+   "upstream_inference_completions_cost": 0.00223344
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5758,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 72.95,
+ "cost": 0.00235032,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038120_19071024e1",
+ "extra": {},
+ "prompt": "v3",
+ "per_zoom": false
+}

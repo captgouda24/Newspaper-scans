@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.40 0.76 0.56 0.84\tD\tPRICES STILL GOING DOWN.\tChicago\tAug. 20\t\tBig-city grain report, distant; not transcribed.\nR\t2\t0.40 0.84 0.56 0.90\tL\tSouth Omaha Live Stock.\tSouth Omaha\tAug. 20\t\tStock-yard report in a stock-yard town near the paper's area, so recorded as local. Per-cwt unit not printed. Receipts omitted.\n\tCATTLE\tCattle\tnative beef steers\t3.4?@4.25\t\tu\t1\n\tCATTLE\tCattle\twestern steers\t2.75?@3.6?\t\tu\t1\n\tCATTLE\tCattle\tTexas steers\t2.?0@2.9?\t\tu\t0\n\tCATTLE\tCattle\tcows and heifers\t2.??@3.00\t\tu\t0\n\tCATTLE\tCattle\tcanners\t1.50@2.00\t\tu\t1\n\tCATTLE\tCattle\tstockers and feeders\t2.75@3.5?\t\tu\t1\n\tCATTLE\tCattle\tcalves\t3.1?@5.25\t\tu\t1\n\tCATTLE\tCattle\tbulls, stags, etc.\t1.60@2.7?\t\tu\t1\n\tHOGS\tHogs\theavy\t2.65@2.8?\t\tu\t1\n\tHOGS\tHogs\tmixed\t2.70@2.80\t\tu\t1\n\tHOGS\tHogs\tlight\t2.8?@2.93\t\tu\t1\n\tHOGS\tHogs\tbulk of sales\t2.75@2.8?\t\tu\t1\n\tSHEEP\tSheep\tfair to choice natives\t2.63@3.25\t\tu\t1\n\tSHEEP\tSheep\tfair to choice westerns\t2.0?@3.??\t\tu\t0\n\tSHEEP\tSheep\tcommon and stock sheep\t1.00@2.65\t\tu\t1\n\tSHEEP\tSheep\tlambs\t3.00@3.50\t\tu\t1\nR\t2\t0.40 0.90 0.56 0.95\tD\tChicago Live Stock.\tChicago\tAug. 2?\t\tBig-city live stock report, distant; not transcribed. Date OCR reads \"2G\".\nN\tSouth Omaha is treated as local because it is a stock-yard town near the paper's area. The paper's home town is not named in this region; Crete, Nebraska appears in the text. Several digits are unreadable in the OCR and are marked ?. Region also contains non-market text (an article about Zanzibar and a patent-medicine ad), which was skipped.",
+ "usage": {
+  "prompt_tokens": 6793,
+  "completion_tokens": 7289
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 31.87,
+ "cost": 0.00455336,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_2010270504_18960828e1",
+ "extra": {},
+ "input": "ocr_text"
+}

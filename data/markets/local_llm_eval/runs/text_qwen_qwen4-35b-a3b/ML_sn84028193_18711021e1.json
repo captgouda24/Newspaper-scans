@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.726 0.440 0.864 0.535\tL\tPAINESVILLE MARKET.\tPainesville\tOct. 20\tJournal Office\t\t\n\t\tFlour\tXX Spring Wheat\t6 50\t\tu\t1\n\t\tFlour\tXX Red Winter\t7 00\t\tu\t1\n\t\tFlour\tXXX Amber\t8 00\t\tu\t1\n\t\tFlour\tXXX White\t9 00\t\tu\t1\n\t\tFlour\tfive\t5 00\t\tu\t1\n\t\tGraham Flour\t\t4 00\tper cwt\tu\t1\n\t\tBuckwheat Flour\t\t5 00\tper cwt\tu\t1\n\t\tCorn Meal\t\t1 60\tper cwt\tu\t1\n\t\tChop Feed\t\t1 60\tper cwt\tu\t1\n\t\tSalt\t\t2 60\tper bbl\tu\t1\n\t\tMackerel\tNo. 1\t18 00\t\tu\t1\n\t\tWhite Fish\tNo. 1\t6 50\t\tu\t1\n\t\tTrout\tNo. 1\t? 40\t\tu\t0\n\t\tPotatoes\t\t45\t\tb\t1\n\t\tPotatoes\t\t60\t\ts\t1\n\t\tWheat\twhite, new\t1 40\t\tb\t1\n\t\tWheat\twhite, new\t1 50\t\ts\t1\n\t\tWheat\tred\t1 30\t\tb\t1\n\t\tWheat\tred\t1 40\t\ts\t1\n\t\tRye\t\t\tu\t0\n\t\tCorn\tshelled\t65\t\tb\t1\n\t\tCorn\tshelled\t74\t\ts\t1\n\t\tCorn\tear\t2 70\t\tu\t1\n\t\tBuckwheat\t\t75\t\tu\t1\n\t\tOats\t\t37\t\tb\t1\n\t\tOats\t\t43\t\ts\t1\n\t\tButter\t\t22\t\tu\t1\n\t\tLard\t\t10\t\tb\t1\n\t\tLard\t\t14\t\ts\t1\n\t\tCheese\t\t13\t\tb\t1\n\t\tCheese\t\t15\t\ts\t1\n\t\tTallow\t\t6\t\tu\t1\n\t\tChickens\t\t14\tper lb\tb\t1\n\t\tChickens\t\t19\tper lb\ts\t1\n\t\tHams\t\t16\t\tu\t1\n\t\tShoulders\t\t13\t\tu\t1\n\t\tHogs\tdressed\t5 00\t\tu\t1\n\t\tBeef\t\t6@7 00\t\tu\t1\n\t\tEggs\t\t30\t\tu\t1\n\t\tBeans\t\t1 20@2 00\t\tu\t1\n\t\tBeans\t\t2 25\t\tu\t1\n\t\tDried Apples\t\t\tu\t0\n\t\tGreen Apples\t\t?\t\tu\t0\n\t\tHay\t\t12 00\t\tu\t1\n\t\tQuinces\t\t1 00@1 50\tper cwt\tu\t1\nR\t2\t0.726 0.535 0.864 0.610\tD\tCleveland.\tCleveland\tOct. 20\t\t\nR\t2\t0.726 0.610 0.864 0.635\tD\tCincinnati.\tCincinnati\tOct. 20\t\t\nR\t2\t0.726 0.635 0.864 0.650\tD\tToledo.\tToledo\tOct. 20\t\t\nN\tImage 1 is booster text about the paper's departments (mentions \"The Markets\" but gives no prices); skipped. Image 2 also holds retail ads (robes, shoes, carpets, crockery, confectionery), a currency/list-of-letters notice and a blanks-printing ad; skipped.\nN\tPainesville is the paper's own town (postoffice list \"at Painesville, Ohio\"), so its market is recorded as local; Cleveland, Cincinnati and Toledo are big-city quotations in the same COMMERCIAL column and are noted as distant only.\nN\tTable headed \"Buying. Selling.\"; rows printing two figures are given as separate buying and selling rows, single figures as unspecified.\nN\tOCR damage: date line reads \"Oct. 20 ? P. M.\" (hour illegible); \"No. 1 Mackerel\" price reads \"IS 09\" taken as 18 00; Trout price leading figure unreadable; \"Rye\" and \"Dried Apples\" prices lost in OCR; Green Apples price unreadable; \"Corn, ear 2 70\" and \"Beef 6@7 00\" partly garbled; Beans line shows a further figure 2 25; Quinces line shows \"1 00@1 50 1 25 cwt 75\".",
  "usage": {
   "prompt_tokens": 3709,
-  "completion_tokens": 16000,
-  "total_tokens": 19709,
-  "cost": 0.00598254,
+  "completion_tokens": 9113,
+  "total_tokens": 12822,
+  "cost": 0.00350322,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,21 +14,21 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.00598254,
+   "upstream_inference_cost": 0.00350322,
    "upstream_inference_prompt_cost": 0.00022254,
-   "upstream_inference_completions_cost": 0.00576
+   "upstream_inference_completions_cost": 0.00328068
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 7963,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Makora",
- "finish": "length",
- "seconds": 76.04,
- "cost": 0.00598254,
- "error": "empty reply",
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 37.58,
+ "cost": 0.00350322,
+ "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_sn84028193_18711021e1",
  "extra": {},

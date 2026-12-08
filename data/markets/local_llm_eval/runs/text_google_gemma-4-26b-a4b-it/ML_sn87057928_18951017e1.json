@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.65 0.60 0.78 0.68\tL\tMARKETS ToDAY:\tlocal\tOctober 17, 1895\tMARKETS ToDAY:— Oats, 13 cts; wheat, 30 cts. to 40 cts; barley 10 cts. to 18 cts.\t\n\t\tOats\t\t13\tcts\tu\t1\n\t\twheat\t\t30@40\tcts\tu\t1\n\t\tbarley\t\t10@18\tcts\tu\t1",
+ "usage": {
+  "prompt_tokens": 1584,
+  "completion_tokens": 133,
+  "total_tokens": 1717,
+  "cost": 0.0001503,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0001503,
+   "upstream_inference_prompt_cost": 0.0001104,
+   "upstream_inference_completions_cost": 3.99e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 1.53,
+ "cost": 0.0001503,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn87057928_18951017e1",
+ "extra": {},
+ "input": "ocr_text"
+}

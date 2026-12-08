@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t2\nN\tNo market reports found in this issue. The single image contains an article about crop prospects and a brief editorial titled \"HE NEVER STRIKES,\" plus advertising rates for display/legal notices — none are local market price listings.",
+ "usage": {
+  "prompt_tokens": 1606,
+  "completion_tokens": 51,
+  "total_tokens": 1657,
+  "cost": 7.0944e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 7.0944e-05,
+   "upstream_inference_prompt_cost": 5.2584e-05,
+   "upstream_inference_completions_cost": 1.836e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 1.21,
+ "cost": 7.0944e-05,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn89052197_19220831e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

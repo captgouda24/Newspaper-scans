@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t5 5 5 5 5 5 5\nR\t5\t0.78 0.595 0.93 0.64\tL\tCANTON GRAIN MARKET.\tCanton\t\t\n\t\tWheat\t\t\t$1.12 to $1.20\tper bush\tu\t1\n\t\tOats\t\t\t55c to 68c\t\tu\t1\n\t\tCorn\t\t\t85c to 90c\t\tb\t1\n\t\tRye\t\t\t90c\tper bush\tu\t1\nR\t5\t0.78 0.635 0.93 0.66\tL\tCANTON WOOL MARKET.\tCanton\t\t\n\t\tWool\t\t\t40c to 45c\tper lb\tu\t1\nR\t5\t0.78 0.645 0.93 0.755\tD\tPITTSBURGH LIVE STOCK MARKET.\tEast Liberty, Pa.\tJuly 14, 1875\t\t\nR\t5\t0.78 0.74 0.93 0.785\tD\tCLEVELAND.\tCleveland\tJuly 14\t\t\nR\t5\t0.78 0.795 0.93 0.835\tD\tPHILADELPHIA.\tPhiladelphia\tJuly 14\t\t\nR\t5\t0.78 0.81 0.93 0.885\tD\tNEW YORK PRODUCE MARKET.\tNew York\tJuly 14\t\t\nR\t5\t0.78 0.88 0.93 0.935\tD\tPITTSBURGH WOOL MARKET.\tPittsburgh\tJuly 14\t\t\nN\tCANTON RETAIL MARKET (retail prices to consumers, corrected by Sexauer & Stump, July 15 1875) skipped as a store retail price list. Pittsburgh and Cleveland treated as distant big-city/regional markets.",
+ "usage": {
+  "prompt_tokens": 6228,
+  "completion_tokens": 12074,
+  "total_tokens": 18302,
+  "cost": 0.00472032,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00472032,
+   "upstream_inference_prompt_cost": 0.00037368,
+   "upstream_inference_completions_cost": 0.00434664
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11623,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 58.24,
+ "cost": 0.00472032,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028490_18750715e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\n\nR\t1\t0.722 0.057 0.979 0.235\tL\tMARKET REPORT FOR TODAY\t\tCorrected Wednesday\t\tnote: \"Corrected Wednesday\" suggests local market; no town name, but context implies it's the paper's town\n\t\tWheat\t\t50\tper bu\tb\t1\n\t\tBarley\t\t30\tper bu\tb\t1\n\t\tOats\t\t32\tper bu\tb\t1\n\t\tCorn\t\t42\tper bu\tb\t1\n\t\tRye\t\t43\tper bu\tb\t1\n\t\tFlour\t\t12\tper bbl\tb\t1\n\t\tEggs\t\t15\tper doz\tb\t1\n\t\tPotatoes\t\t100\tper bshl\tb\t1\n\t\tOnions\t\t100\tper bshl\tb\t1\n\t\tCheese\t\t10\tper lb\tb\t1\n\t\tHogs\t\t560\tper lb\tb\t1\n\t\tCows\t\t200\tper lb\tb\t1\n\t\tCows\t\t250\tper lb\tb\t1\n\t\tSheep\t\t351\tper lb\tb\t1\n\t\tSheep\t\t400\tper lb\tb\t1\n\t\tTurkeys\t\t5\tper lb\tb\t1\n\t\tStraw\t\t10\tper cwt\tb\t1\n\t\tHay\t\t40\tper ton\tb\t1\n\nN\tImage 2 contains no market data; likely an article or advertisement.",
+ "usage": {
+  "prompt_tokens": 2089,
+  "completion_tokens": 373,
+  "total_tokens": 2462,
+  "cost": 0.000231275,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000231275,
+   "upstream_inference_prompt_cost": 0.000156675,
+   "upstream_inference_completions_cost": 7.46e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 4.84,
+ "cost": 0.000231275,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn94055463_19011024e1",
+ "extra": {},
+ "input": "ocr_text"
+}

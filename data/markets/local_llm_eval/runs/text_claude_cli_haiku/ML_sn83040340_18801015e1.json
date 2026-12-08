@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3 3 3\nR\t3\t0.215 0.640 0.424 0.700\tD\tTHE MARKETS.\tNew York\tOctober 9, 18S0\t\t\tDateline OCR reads \"XEW YOKK\"; date OCR reads \"18S0\". Big-city market, so distant.\nR\t3\t0.215 0.700 0.424 0.840\tD\tST. LOUIS.\tSt. Louis\t\t\tBlock runs through eggs, pork, bacon, lard and wool. No date line. Big-city market, so distant.\nR\t3\t0.22 0.835 0.42 0.905\tD\tCHICAGO.\tChicago\t\t\tBig-city market, so distant.\nR\t3\t0.22 0.895 0.42 0.94\tD\tKANSAS CITY.\tKansas City\t\t\tBig-city market, so distant.\nR\t3\t0.22 0.93 0.42 0.985\tD\tNEW ORLEANS.\tNew Orleans\t\t\tBig-city market, so distant.\nN\tAll five market reports are from big cities, so all are distant with no price rows. Regions 1 and 2 overlap, as do 3 to 5. Bboxes are estimated from the region boxes.",
+ "usage": {
+  "prompt_tokens": 7634,
+  "completion_tokens": 4662
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 21.99,
+ "cost": 0.00340806,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn83040340_18801015e1",
+ "extra": {},
+ "input": "ocr_text"
+}

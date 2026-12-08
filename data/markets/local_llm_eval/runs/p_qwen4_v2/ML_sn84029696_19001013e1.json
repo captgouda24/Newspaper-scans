@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.12 0.14 0.88 0.29\tD\tCOMPLETE MARKET REPORTS\tKansas City\t\t\t\nR\t2\t0.12 0.29 0.88 0.34\tD\tCOMPLETE MARKET REPORTS\tChicago\t\t\t\nR\t2\t0.12 0.34 0.88 0.39\tD\tCOMPLETE MARKET REPORTS\tSt. Louis\t\t\t\nR\t2\t0.12 0.39 0.88 0.46\tD\tCOMPLETE MARKET REPORTS\tLiverpool, New York, Galveston\t\tCotton market; all places distant (no local cotton market printed)\nR\t2\t0.12 0.46 0.88 0.61\tL\tCOMPLETE MARKET REPORTS\tWichita\t\tWichita is a nearby Kansas town (not on the big-city list), so recorded as local; columns Open, High, Low, Close Today, Close Y'day\n\t\tWheat\tNov\t77¼ 77¾ 76¾¾ 76¾ 77½@77¾\t\tu\t1\n\t\tWheat\tDec\t77½ 78¼ 77¼ 77¾@77¾ 78¼@78¼\t\tu\t1\n\t\tCorn\tNov\t37¼ 37¾ 37¼ 37¼ 37¼\t\tu\t1\n\t\tCorn\tDec\t34¾ 35¾ 34¾ 34¾ 34¾\t\tu\t1\n\t\tOats\tNov\t22¼ 22¼ 22¼ 22¼ 22¼\t\tu\t1\n\t\tOats\tDec\t21¾ 22¼ 22¾ 21¾ 22¼\t\tu\t1\n\t\tWheat\tDecember\t78¼\t\tu\t1\n\t\tCorn\tDecember\t38¾\t\tu\t1\nR\t2\t0.12 0.61 0.88 0.66\tL\tCOMPLETE MARKET REPORTS\tWichita\t\t\n\t\tHogs\t123 head sold\t4 65 @ 5 02½\t\tu\t1\n\t\tCattle\t\"\t4 65 @ 5 02½\t\tu\t1\nR\t2\t0.12 0.66 0.88 0.73\tD\tCOMPLETE MARKET REPORTS\tChicago\t\t\t\nN\tWichita Grain table columns are Open, High, Low, Close Today, Close Y'day; figures given in that order; some fractions faint (e.g. low Nov wheat read 76¾¾).\nN\tWichita Live Stock: CATTLE line carries ditto marks for head sold and the same price column as HOGS.\nN\tCotton report (Liverpool, New York, Galveston) treated as distant; no local cotton market printed.",
+ "usage": {
+  "prompt_tokens": 1994,
+  "completion_tokens": 11259,
+  "total_tokens": 13253,
+  "cost": 0.00345746,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00345746,
+   "upstream_inference_prompt_cost": 7.976e-05,
+   "upstream_inference_completions_cost": 0.0033777
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10591,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 27.79,
+ "cost": 0.00345746,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84029696_19001013e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

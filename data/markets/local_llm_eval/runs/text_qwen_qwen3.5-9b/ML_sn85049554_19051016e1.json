@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t8\nR\t8\t0.03 0.63 0.27 0.70\tD\tCHICAGO LIVESTOCK\tChicago\tOct. 16\t\t\n\t\tCattle\tbeeves\t3.70@6.30\tper cwt\tb\t1\n\t\tCattle\tcows and heifers\t1.25@4.50\tper cwt\tb\t1\n\t\tCattle\tstockers and feeders\t2.15@4.30\tper cwt\tb\t1\n\t\tCattle\tTexans\t3.40@4.50\tper cwt\tb\t1\n\t\tCattle\twesterners\t3.25@4.80\tper cwt\tb\t1\n\t\tHogs\tmixed and butchers\t5.00@5.55\tper cwt\tb\t1\n\t\tHogs\tgood heavy\t5.25@5.56\tper cwt\tb\t1\n\t\tHogs\trough heavy\t4.85@5.05\tper cwt\tb\t1\n\t\tHogs\tlight\t4.85@5.05\tper cwt\tb\t1\n\t\tHogs\tpigs\t5.00@5.45\tper cwt\tb\t1\n\t\tHogs\tbulk of sales\t5.05@5.45\tper cwt\tb\t1\n\t\tSheep\tsheep\t4.00@5.30\tper cwt\tb\t1\n\t\tSheep\tlambs\t4.75@8.00\tper cwt\tb\t1\nR\t8\t0.35 0.40 0.27 0.81\tD\tCHICAGO LIVESTOCK\tChicago\tOct. 16\t\t\n\t\tCattle\tbeeves\t3.70@6.30\tper cwt\tb\t1\n\t\tCattle\tcows and heifers\t1.25@4.50\tper cwt\tb\t1\n\t\tCattle\tstockers and feeders\t2.15@4.30\tper cwt\tb\t1\n\t\tCattle\tTexans\t3.40@4.50\tper cwt\tb\t1\n\t\tCattle\twesterners\t3.25@4.80\tper cwt\tb\t1\n\t\tHogs\tmixed and butchers\t5.00@5.55\tper cwt\tb\t1\n\t\tHogs\tgood heavy\t5.25@5.56\tper cwt\tb\t1\n\t\tHogs\trough heavy\t4.85@5.05\tper cwt\tb\t1\n\t\tHogs\tlight\t4.85@5.05\tper cwt\tb\t1\n\t\tHogs\tpigs\t5.00@5.45\tper cwt\tb\t1\n\t\tHogs\tbulk of sales\t5.05@5.45\tper cwt\tb\t1\n\t\tSheep\tsheep\t4.00@5.30\tper cwt\tb\t1\n\t\tSheep\tlambs\t4.75@8.00\tper cwt\tb\t1\nN\t8\tChicago Livestock report appears twice in the OCR text (images 4 and 8) with identical data; also contains representative sales tables which were not transcribed as per row rules.",
+ "usage": {
+  "prompt_tokens": 9855,
+  "completion_tokens": 765,
+  "total_tokens": 10620,
+  "cost": 0.000911295,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000911295,
+   "upstream_inference_prompt_cost": 0.000817965,
+   "upstream_inference_completions_cost": 9.333e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 2.17,
+ "cost": 0.000911295,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn85049554_19051016e1",
+ "extra": {},
+ "input": "ocr_text"
+}

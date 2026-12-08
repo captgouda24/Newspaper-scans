@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.78 0.613 0.941 0.876\tL\tCELINA HETS\tCelina, Ohio\tyesterday evening\tFurnished by various dealers\t\t\n\tGRAIN\tWheat\t\t?\tper bushel\tu\t0\n\tGRAIN\tCorn\t\t?\tper 100 lbs\tu\t0\n\tGRAIN\tOats\t\t?\tper bushel\tu\t0\n\tGRAIN\tBarley\t\t1.00\tper bushel\tu\t1\n\tGRAIN\tRye\t\t.80\tper bushel\tu\t1\n\tHAY\tClover\t\t?\tper bushel\tu\t0\n\tHAY\tAlsike\t\t?\tper bushel\tu\t0\n\tHAY\tTimothy\t\t?\tper bushel\tu\t0\n\tHAY\tNo. 1 timothy\t\t?\tper ton\tu\t0\n\tHAY\tNo. 1 mixed\t\t15.00\tper ton\tu\t1\n\tHAY\tNo. 1 clover\t\t?\tper ton\tu\t0\n\tLIVK HTOCK\tCattle\t\t?\tper 100 lbs\tu\t0\n\tLIVK HTOCK\tVeal calves\t\t?\tper 100 lbs\tu\t0\n\tLIVK HTOCK\tHogs\t\t?\tper 100 lbs\tu\t0\n\tPOULTRY\tFowls\t\t\t7\tper lb\tu\t1\n\tPOULTRY\tSpring chickens\t\t\t7?\tper lb\tu\t0\n\tPOULTRY\tRocks\t\t\t?\tper lb\tu\t0\n\tPOULTRY\tTurkey hens\t\t\t8\tper lb\tu\t1\n\tPOULTRY\tToms\t\t\t6\tper lb\tu\t1\n\tPOULTRY\tDucks\t\t\t?\tper lb\tu\t0\n\tPOULTRY\tGeese\t\t\t?\tper lb\tu\t0\n\tPRODUOB\tHides\tNo. 1\t8\tper lb\tu\t1\n\tPRODUOB\tButter\t\t\t25\tper lb\tu\t0\n\tPRODUOB\tEggs\t\t\t14\tper dozen\tu\t1\n\tPRODUOB\tLard\t\t\t?\tper lb\tu\t0\n\tPRODUOB\tTallow\t\t\t?\tper lb\tu\t0\n\tPRODUOB\tPotatoes\tnew\t60\tper bushel\tu\t0\nN\tHeading OCR'd as \"CELINA HETS\" (likely CELINA HAY or similar). Many prices illegible due to OCR noise. \"Masquerade Social at Erastus\" article fragment at bottom is not a market report.",
+ "usage": {
+  "prompt_tokens": 1719,
+  "completion_tokens": 578,
+  "total_tokens": 2297,
+  "cost": 0.00031122,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00031122,
+   "upstream_inference_prompt_cost": 0.00010314,
+   "upstream_inference_completions_cost": 0.00020808
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 3.24,
+ "cost": 0.00031122,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88077067_19111027e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

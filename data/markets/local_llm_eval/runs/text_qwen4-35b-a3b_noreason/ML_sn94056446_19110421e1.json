@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 8\nR\t1\t0.631 0.657 0.812 1.0\tD\tDAILY MARKET REPORT\tKansas City, Chicago, St. Louis\tApril 20\t\t\nR\t8\t0.487 0.759 0.812 1.0\tL\tLocal Markets\t\t\theading \"Local Markets\" with no town named; appears in a local-paper section alongside a local baseball score, so treated as local\n\t\tunspecified\tEggs\t\tc12\tlb\tu\t1\n\t\tunspecified\tHens\t\tc12\tlb\tu\t1\n\t\tunspecified\tRoosters\t\tc6\tlb\tu\t1\n\t\tunspecified\tDucks\t\tc10\tlb\tu\t1\n\t\tunspecified\tButter\t\tc20\tlb\tu\t1\n\t\tunspecified\tLard\t\tc11\tlb\tu\t1\n\t\tunspecified\tCorn\t\t40\tbu\tu\t1\n\t\tunspecified\tOats\t\t27\tbu\tu\t1\n\t\tunspecified\tWheat\t\t75\tbu\tu\t1\n\t\tunspecified\tPotatoes\t\t$1.10\tbu\tu\t1\n\t\tunspecified\tApples\t\t75c\tbu\tu\t1\nR\t8\t0.487 0.759 0.812 1.0\tD\tSt. Joseph Market\tSt. Joseph\tApril 10\t\t\nN\tSt. Joseph Market prices are badly garbled by OCR (steers \"$4.50 <0 0.25\", cows and heifers \"$3.30 <?? 0.00\", calves \"$3.50 ® 7.00\", hogs \"bulk of sales $0.05 & 0.25\") and are not transcribed.\nN\t\"Local Markets\" heading carries no town name; recorded as local because it sits in a local-paper column next to local baseball scores.",
+ "usage": {
+  "prompt_tokens": 3049,
+  "completion_tokens": 436,
+  "total_tokens": 3485,
+  "cost": 0.0003399,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003399,
+   "upstream_inference_prompt_cost": 0.00018294,
+   "upstream_inference_completions_cost": 0.00015696
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 7.77,
+ "cost": 0.0003399,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn94056446_19110421e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

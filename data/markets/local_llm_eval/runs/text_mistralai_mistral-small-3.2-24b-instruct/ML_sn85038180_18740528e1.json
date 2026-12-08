@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\n\nR\t2\t0.374 0.686 0.522 0.951\tL\tJACKSON MARKETS.\tCORRECTED WEEKLY BY KICK 4 COIVIS, MAIN STREET, JACKSOJI, O.\tJackson\tDealers are paying the following prices for the articles named ;\n\t\tWheat\t\t1.50a  1.56\tper bu\tb\t1\n\t\tCorn\t\t1.50a\tper bu\tb\t1\n\t\tOats\t\t1.40a\tper bu\tb\t1\n\t\tFlax Seed\t\t1.75a  1.80\tper bu\tb\t1\n\t\tPotatoes\t\t1.25a  1.50\tper bu\tb\t1\n\t\tWhite Beans\t\t1.75  2.25\tper bu\tb\t1\n\t\tApples, Dried\t\t2.50a  2.75\tper bu\tb\t1\n\t\tCoal\t\t0.00a\tper bu\tb\t1\n\t\tFeathers\t\t0.00a\tper ft\tb\t1\n\t\tButter\t\t0.30a  0.00\tper lb\tb\t1\n\t\tBacon, Hams\t\t0.00a\tper lb\tb\t1\n\t\tShoulders\t\t0.00a\tper lb\tb\t1\n\t\tLard\t\t0.00a\tper lb\tb\t1\n\t\tTallow\t\t0.00a\tper lb\tb\t1\n\t\tWool\t\t0.00a\tper lb\tb\t1\n\t\tChickens\t\t8.00\tper doz\tb\t1\n\t\tEggs\t\t0.00\tper doz\tb\t1\n\t\tClover Seed\t\t0.00\tper lb\tb\t1\n\t\tSugar, N. O.\t\t0.00\tper lb\tb\t1\n\t\tCoffee, Rio\t\t3.31a  3.35\tper lb\tb\t1\n\t\tCoffee, Java\t\t0.00\tper lb\tb\t1\n\t\tTea, Imperial\t\t0.00\tper lb\tb\t1\n\t\tCandles, Common\t\t0.17a\tper lb\tb\t1\n\t\tSoap\t\t0.00a\tper lb\tb\t1\n\t\tTobacco\t\t0.00a  1.60\tper lb\tb\t1\n\t\tFish, Mackerel\t\t0.00\tper lb\tb\t1\n\t\tFish, White\t\t0.00\tper lb\tb\t1\n\t\tCorn Meal\t\t0.75a\tper bu\tb\t1\n\t\tFlour, W\t\t7.50a  8.40\tper bbl\tb\t1\n\t\tSalt\t\t0.25a\tper qt\tb\t1\n\t\tMolasses, N. O.\t\t0.00\tper gal\tb\t1\n\t\tSorghum\t\t0.00\tper gal\tb\t1\n\t\tLard Oil\t\t0.00\tper gal\tb\t1\n\t\tCarbon Oil\t\t0.00\tper gal\tb\t1\n\t\tVinegar\t\t0.40a\tper gal\tb\t1\n\nN\tSome prices are unclear or missing digits (e.g., \"Butter,- o,3a  00\", \"Tallow, , .'..,.\"w\" fisn\"). The \"per\" unit is inferred from context where not explicitly stated.",
+ "usage": {
+  "prompt_tokens": 3428,
+  "completion_tokens": 852,
+  "total_tokens": 4280,
+  "cost": 0.0004275,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004275,
+   "upstream_inference_prompt_cost": 0.0002571,
+   "upstream_inference_completions_cost": 0.0001704
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 14.03,
+ "cost": 0.0004275,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85038180_18740528e1",
+ "extra": {},
+ "input": "ocr_text"
+}

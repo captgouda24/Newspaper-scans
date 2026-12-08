@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.341 0.709 0.519 1.0\tD\tMARKET QUOTATIONS\tChicago\t\t\t\nN\tOnly market content is a \"MARKET QUOTATIONS\" section with distant-city reports (Sioux City, Chicago, Kansas City, South Omaha, Minneapolis); no local market report in this issue.",
+ "usage": {
+  "prompt_tokens": 1815,
+  "completion_tokens": 82,
+  "total_tokens": 1897,
+  "cost": 0.00013842,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00013842,
+   "upstream_inference_prompt_cost": 0.0001089,
+   "upstream_inference_completions_cost": 2.952e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.43,
+ "cost": 0.00013842,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn95069778_18960528e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

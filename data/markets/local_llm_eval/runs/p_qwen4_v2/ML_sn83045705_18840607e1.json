@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.585 0.40 0.72 0.55\tL\tWICHITA MARKETS.\tWichita\t\t\n\t\tLive Stock\tShipping steers\t\t$5 00@5 50\t\tu\t1\n\t\tLive Stock\tButchers' steers\t\t3 25@4 00\t\tu\t1\n\t\tLive Stock\tFat cows and heifers\t\t3 25@4 00\t\tu\t1\n\t\tLive Stock\tFat shipping hogs\tbest\t4 00@4 40\t\tu\t1\n\t\tLive Stock\tStock and feeding hogs\t\t4 00@4 40\t\tu\t1\n\t\tLive Stock\tSheep\t\t3 00@3 50\t\tu\t1\n\t\tProduce\tPotatoes\tper bu\t80\t\tper bu\tu\t1\n\t\tProduce\tPotatoes\tper bu\t1 00\t\tper bu\tu\t1\n\t\tProduce\tPotatoes\tnew\t15\t\tper peck\tu\t1\n\t\tProduce\tEggs\t\t12½\t\tu\t1\n\t\tProduce\tEggs\t\t15\t\tu\t1\n\t\tProduce\tButter\t\t12@18\t\tu\t1\n\t\tProduce\tButter\t\t18@20\t\tu\t1\n\t\tProduce\tCheese\t\t17\t\tu\t1\n\t\tProduce\tCheese\t\t20\t\tu\t1\n\t\tProduce\tChickens\t\t6\t\tper lb\tu\t1\n\t\tProduce\tChickens\t\t8\t\tper lb\tu\t1\n\t\tProduce\tChickens\t\t3 50 each\tper dozen\tu\t1\n\t\tProduce\tChickens\t\t35\t\tper dozen\tu\t1\n\t\tProduce\tS. C. Hams\t\t15½\t\tu\t1\n\t\tProduce\tS. C. Hams\t\t16½\t\tu\t1\n\t\tProduce\tS. C. Bk. Bacon\t\t12\t\tu\t1\n\t\tProduce\tS. C. Bk. Bacon\t\t15\t\tu\t1\n\t\tProduce\tBacon sides\t\t10½\t\tu\t1\n\t\tProduce\tBacon sides\t\t12½\t\tu\t1\n\t\tProduce\tD. S. Sides\t\t9½\t\tu\t1\n\t\tProduce\tD. S. Sides\t\t12\t\tu\t1\n\t\tProduce\tShoulders\t\t8\t\tu\t1\n\t\tProduce\tShoulders\t\t10\t\tu\t1\n\t\tProduce\tLard\t\t9½\t\tu\t1\n\t\tProduce\tLard\t\t12½\t\tu\t1\n\t\tProduce\tCorn meal\t\t1 00\t\tu\t1\n\t\tProduce\tCorn meal\t\t1 20\t\tu\t1\n\t\tProduce\tFlour\thigh patent\t3 50\t\tu\t1\n\t\tProduce\tFlour\tpatent\t2 65@2 90\t\tu\t1\n\t\tProduce\tFlour\tXXXX\t2 45@2 65\t\tu\t1\n\t\tProduce\tFlour\tXXX\t2 00\t\tu\t1\n\t\tProduce\tChop feed\t\t80@1 00\t\tu\t1\n\t\tProduce\tBran\t\t?\t\tu\t0\n\t\tProduce\tSherts\t\t?\t\tu\t0\n\t\tGrain\tMilling wheat\t\t90@93\t\tu\t1\n\t\tGrain\tShipping wheat\t\t50@75\t\tu\t1\n\t\tGrain\tCorn\t\t31@32\t\tu\t1\n\t\tGrain\tOats\t\t28@30\t\tu\t1\n\t\tGrain\tCorn\tpure white\t35@40\t\tu\t1\nR\t1\t0.585 0.60 0.72 0.70\tD\tNEW YORK MONEY MARKET.\tNew York\tJune 6, 1884\t\t\nR\t1\t0.585 0.68 0.72 0.71\tD\tKANSAS CITY LIVE STOCK.\tKansas City\tJune 6, 1884\t\t\nR\t3\t0.585 0.712 0.72 0.80\tD\tST. LOUIS GRAIN AND PRODUCE.\tSt. Louis\tJune 6, 1884\t\t\nR\t4\t0.585 0.777 0.72 0.86\tD\tCHICAGO GRAIN AND PRODUCE.\tChicago\tJune 6, 1884\t\t\nR\t5\t0.585 0.857 0.72 0.95\tD\tCHICAGO LIVE STOCK.\tChicago\tJune 6, 1884\t\t\nN\tWichita Markets is the only local report; Produce table has Wholesale and Retail columns transcribed as separate rows (side unspecified). Bran and Sherts retail figures unclear.",
+ "usage": {
+  "prompt_tokens": 5021,
+  "completion_tokens": 9506,
+  "total_tokens": 14527,
+  "cost": 0.00372342,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00372342,
+   "upstream_inference_prompt_cost": 0.00030126,
+   "upstream_inference_completions_cost": 0.00342216
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8300,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 39.54,
+ "cost": 0.00372342,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83045705_18840607e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

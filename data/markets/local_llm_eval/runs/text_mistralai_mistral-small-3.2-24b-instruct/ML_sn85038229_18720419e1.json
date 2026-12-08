@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.525 0.679 0.667 1.0\tL\tFREMONT RETAIL MARKET.\tFremont\tCorrected Wednesday\t\tnote: \"Fremont\" is the paper's town, so assumed local\n\t\tCheese\t1st\t15c\tper lb\tb\t1\n\t\tPotatoes\t\t5c\tper bush\tb\t1\n\t\tOnions\t\t75c\tper bush\tb\t1\n\t\tGreen Apples\t\t41.25c\tper lb\tb\t1\n\t\tLard\t\t10c\tper keg\tb\t1\n\t\tLard\t\t8c\tat retail\tb\t1\n\t\tTallow\t\t7c\tper lb\tb\t1\n\t\tPetrol\t\t9c\tper lb\tb\t1\n\t\tWool\t\t50a56c\tper lb\tb\t1\n\t\tCorn\t\t40c\tper bu\tb\t1\n\t\tOats\t\t30a32c\tper bu\tb\t1\n\t\tFlaxseed\t\t$1.50\tper bu\tb\t1\n\t\tTimothy seed\t\t$3.00a4.00\tper bu\tb\t1\n\t\tSpring Wheat Flour\t\t$15.20\tper bbl\tb\t1\n\t\tRed Wheat Flour\t\t$17.00\tper bbl\tb\t1\n\t\tCorn Meal\t\t$1.75\tper cwt\tb\t1\n\t\tBrown Sugar\t\t10a12.5c\tper lb\tb\t1\n\t\tRio Coffee\t\t21a22c\tper lb\tb\t1\n\t\tJava Coffee\t\t23c\tper lb\tb\t1\n\t\tT. Hyson Tea\t\t75c1.00a1.25\tper lb\tb\t1\n\t\tJapan Tea\t\t75c1.25\tper lb\tb\t1\n\t\tGunpowder Tea\t\t1.25a1.50\tper lb\tb\t1\n\t\tImperial Tea\t\t1.00a1.50\tper lb\tb\t1\n\t\tOolong Tea\t\t1.00a1.25\tper lb\tb\t1\n\t\tRum\t\t10a12c\tper lb\tb\t1\n\t\tMolasses\t\t3.00\tper bbl\tb\t1\n\t\tCoarse Hams\t\t2.30\tper bbl\tb\t1\n\t\tWhite Fish\t\t5.50\tper bbl\tb\t1\n\t\tRock Salt\t\t3.20\tper bbl\tb\t1\n\t\tDressed Hogs\t\t$4.75a5.00\tper lb\tb\t1\n\t\tPork\t\t$20.00\tper bbl\tb\t1\n\t\tBeef\t\t6c8c\tper lb\tb\t1\n\t\tChickens\t\t5c\tper lb\tb\t1\n\t\tDucklings\t\t6c\tper lb\tb\t1\n\t\tTurkeys\t\t10c\tper lb\tb\t1\n\t\tGeese\t\t60c\tper lb\tb\t1\n\t\tDressed Chickens\t\t10c\tper lb\tb\t1\n\t\tDressed Ducks\t\t12c\tper lb\tb\t1\n\t\tHams\t\t12c\tper lb\tb\t1\n\t\tBacon\t\t10c\tper lb\tb\t1\n\t\tShoulders\t\t8c\tper lb\tb\t1\n\t\tDried Beef\t\t25c\tper lb\tb\t1\n\t\tWhite Ash\t\t$18\tper M\tb\t1\n\t\tCottonwood\t\t$14\tper M\tb\t1\n\t\tPoplar\t\t$20\tper M\tb\t1\n\t\tPine, clear\t\t45a55c\tper M\tb\t1\n\t\tWalnut, slack\t\t$30\tper M\tb\t1\n\t\tPine, common\t\t31c\tper M\tb\t1\nN\tThe \"Fremont Retail Market\" section lists prices for various commodities, which are assumed to be local as the paper is from Fremont. The prices are buying prices (as indicated by the \"Wholesale\" and \"at retail\" notes). The OCR text is noisy, but the prices are transcribed as legible.",
+ "usage": {
+  "prompt_tokens": 2814,
+  "completion_tokens": 1024,
+  "total_tokens": 3838,
+  "cost": 0.00041585,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00041585,
+   "upstream_inference_prompt_cost": 0.00021105,
+   "upstream_inference_completions_cost": 0.0002048
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 14.41,
+ "cost": 0.00041585,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85038229_18720419e1",
+ "extra": {},
+ "input": "ocr_text"
+}

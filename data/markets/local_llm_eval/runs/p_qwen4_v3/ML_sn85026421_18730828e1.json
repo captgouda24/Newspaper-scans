@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.47 0.63 0.60 0.79\tL\tMARKETS.\tChase, Mich.\tAug. 28th, 1873\t\t\n\t\tFlour\t\t$9 50\t\tu\t1\n\t\tWheat\t\t1 75\t\tu\t1\n\t\tCorn\t\t70\t\tu\t1\n\t\tBarley\t\t80@90\t\tu\t1\n\t\tRye\t\t80\t\tu\t1\n\t\tOats\t\t40\t\tu\t1\n\t\tPotatoes\t\t62½\t\tu\t1\n\t\tClover Seed\t\t$6@6 25\t\tu\t1\n\t\tTimothy Seed\t\t4 50\t\tu\t1\n\t\tApples\t\tGreen\t1 00\t\tu\t1\n\t\tApples\t\tDried\t10c\t\tu\t1\n\t\tPork\t\t$19\tper bbl\tu\t1\n\t\tButter\t\t20\t\tu\t1\n\t\tEggs\t\t18\t\tu\t1\n\t\tShoulders\t\t12½\t\tu\t1\n\t\tMaple Sugar\t\t12½\t\tu\t1\n\t\tLard\t\t14\t\tu\t1\n\t\tTallow\t\t10\t\tu\t1\n\t\tFeathers\t\t1 25\t\tu\t1\n\t\tFeed\t\t1 60\t\tu\t1\n\t\tHay\t\t$20\t\tu\t1\n\t\tHides\t\t5@6½\t\tu\t1\n\t\tBeans\t\t$2 75\t\tu\t1\n\t\tCranberries\t\t12½c\tper quart\tu\t1\n\t\tOnions\t\t1 50\t\tu\t1\n\t\tShingles\t\t2 25@4 00\t\tu\t1\nN\tBoth images show the same Chase, Mich. market list (page 3). Pork and Cranberries lines use a printed per-sign, transcribed as per bbl / per quart. Apples line prints two prices (Green, Dried), given as two rows.",
+ "usage": {
+  "prompt_tokens": 3555,
+  "completion_tokens": 8407,
+  "total_tokens": 11962,
+  "cost": 0.00323982,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00323982,
+   "upstream_inference_prompt_cost": 0.0002133,
+   "upstream_inference_completions_cost": 0.00302652
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7918,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 59.11,
+ "cost": 0.00323982,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85026421_18730828e1",
+ "extra": {},
+ "prompt": "v3",
+ "per_zoom": false
+}

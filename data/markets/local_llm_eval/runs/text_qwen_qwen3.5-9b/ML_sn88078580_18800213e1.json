@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2 3\nR\t3\t0.146 0.834 0.534 1.0\tL\tASHTABULA MARKETS.\tAshtabula\tJan. 1880\tTELEGRAPH OFFICE, Jan. 1880. DEALERS PAY THE FOLLOWING PRICES.\n\t\tButter\tper lb\t20 to 25\tper lb\tb\t1\n\t\tCorn\tshelled\t50\tper bu\tb\t1\n\t\tEggs\tper doz\t11@14\tper doz\tb\t1\n\t\tOats\tper bu\t35@40\tper bu\tb\t1\n\t\tPotatoes\tper bu\t35@40\tper bu\tb\t1\n\t\tApples\tdried\t10\tper lb\tb\t1\n\t\tVinegar\tper gal\t20\tper gal\tb\t1\n\t\tChickens\tdressed\t10\tper lb\tb\t1\n\t\tTurkeys\t\t12\tper lb\tb\t1\nR\t3\t0.146 0.834 0.534 1.0\tL\tASHTABULA MARKETS.\tAshtabula\tJan. 1880\tSELLING PRICES AT RETAIL.\n\t\tButter\tper lb\t20 to 25\tper lb\ts\t1\n\t\tCheese\tper lb\t15\tper lb\ts\t1\n\t\tEggs\tper doz\t11@14\tper doz\ts\t1\n\t\tCorn\tear\t60\tper bu\ts\t1\n\t\tFlour\tPeerless\t1.50\tper sack\ts\t1\n\t\tFlour\tMich. white wheat\t1.90\tper sack\ts\t1\n\t\tFlour\tSurprise\t2.40\tper sack\ts\t1\n\t\tFlour\tNeptune\t1.50\tper sack\ts\t1\n\t\tFlour\tDenver Col. W. W.\t2.50\tper sack\ts\t1\n\t\tFlour\tXXX. W. W.\t2.00\tper sack\ts\t1\n\t\tFlour\tXX.\t1.50\tper sack\ts\t1\n\t\tFlour\tBuckeye\t1.55\tper sack\ts\t1\n\t\tFlour\tOhio Mills. A. white\t1.80\tper sack\ts\t1\n\t\tFlour\tOhio Mills. X A. Amber\t1.75\tper sack\ts\t1\n\t\tFlour\tOhio Mills. A. Amber\t1.70\tper sack\ts\t1\n\t\tFlour\tOhio Mills. Graham\t.60\tper sack\ts\t1\n\t\tFlour\tNew Era. Ohio Mills\t3.00\tper sack\ts\t1\n\t\tMeal\tOhio Mills. bolted\t1.00\tper sack\ts\t1\n\t\tMiddlings\tper cwt\t1.15\tper cwt\ts\t1\n\t\tPotatoes\tper bu\t.50\tper bu\ts\t1\n\t\tLard\tper lb\t.09\tper lb\ts\t1\n\t\tPeaches\tdried\t15\tper lb\ts\t1\n\t\tSalt\tper bbl\t1.25\tper bbl\ts\t1\n\t\tVinegar\tper gal\t.20\tper gal\ts\t1\n\t\tChickens\tdressed\t.10\tper lb\ts\t1\n\t\tTurkeys\t\t.12\tper lb\ts\t1\nR\t3\t0.146 0.834 0.534 1.0\tL\tASHTABULA MARKETS.\tAshtabula\tJan. 1880\tSELLING AND PAYING PRICES AT WHOLE.\n\t\tMiddlings\tper ton\t20.00\tper ton\ts\t1\n\t\tCorn Meal\tper ton\t24.00\tper ton\ts\t1\n\t\tCorn\tper bu\t.50\tper bu\tb\t1\nN\t2\tAd for Fisk & Silliman flour mill and express rates; birth and death notices in Ashtabula; ad for J.M. Wilcox real estate.",
+ "usage": {
+  "prompt_tokens": 3013,
+  "completion_tokens": 964,
+  "total_tokens": 3977,
+  "cost": 0.000367687,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000367687,
+   "upstream_inference_prompt_cost": 0.000250079,
+   "upstream_inference_completions_cost": 0.000117608
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 6.36,
+ "cost": 0.000367687,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn88078580_18800213e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.14 0.33 0.86 0.83\tL\tMillersburg Market.\tMillersburg\tNov. 21, 1872\t\t\n\tFLOUR\tRetail\t8 60 9 00\tper bbl.\tu\t1\n\tWHEAT\tWhite\t1,50@1,60\tper bush.\tu\t1\n\tWHEAT\tRed\t1,40@1,50\tper bush.\tu\t1\n\tCORN\tnew\t35@40\tper bush\tu\t1\n\tRYE\t\t60\t\tu\t1\n\tBARLEY\t\t50\t\tu\t1\n\tOATS\tnew\t28\tper bush.\tu\t1\n\tCLOVER SEED\t\t5 00\tper bush.\tu\t1\n\tTIMOTHY SEED\t\t3,00@3,25\t\tu\t1\n\tFLAX SEED\t\t\tu\t1\n\tWHITE BEANS\t\t1 50\t\tu\t1\n\tPOTATOES\t\t50\t\tu\t1\n\tHAY\t\t10 00\tper ton\tu\t1\n\tEGGS\t\t20\tper doz.\tu\t1\n\tBUTTER\tin roll\t20\tper lb.\tu\t1\n\tCHEESE\t\t12\t\tu\t1\n\tLARD\t\t6\t\tu\t1\n\tHAMS\t\t14\t\tu\t1\n\tSHOULDERS\t\t8\tper lb.\tu\t1\n\tTALLOW\t\t7\t\tu\t1\n\tDRIED APPLES\t\t4\tper lb.\tu\t1\n\tDRIED PEACHES\t\t6\tper lb.\tu\t1\n\tPARED PEACHES\t\t15\t\tu\t1\n\tRAGS\t\t3\tper lb.\tu\t1\n\tFEATHERS\t\t85\tper lb.\tu\t1\n\tSALT\t\t2 50\tper bbl. retail\tu\t1\n\tWOOL\t\t55@6\tper lb.\tu\t1\n\tWOOD\t\t3 50@4 00\tper cord\tu\t1\n\tDRESSED HOGS\t\t\tu\t1\nR\t3\t0.08 0.22 0.93 0.90\tD\tCleveland Market.\tCleveland\tNov. 27, 1872\t\t\nR\t2\t0.13 0.30 0.87 0.52\tD\tPittsburg Market.\tPittsburg\tNov. 27, 1872\t\t\nR\t2\t0.13 0.53 0.87 0.72\tD\tNew York Market.\tNew York\tNov. 27, 1872\t\t\nN\tCleveland Money Market (gold/silver/coupons) skipped as a financial table, not produce. Cleveland and Pittsburg treated as distant big-city markets; Millersburg taken as the local town market.",
+ "usage": {
+  "prompt_tokens": 3110,
+  "completion_tokens": 7209,
+  "total_tokens": 10319,
+  "cost": 0.00278184,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00278184,
+   "upstream_inference_prompt_cost": 0.0001866,
+   "upstream_inference_completions_cost": 0.00259524
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6530,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 34.58,
+ "cost": 0.00278184,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028821_18721128e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

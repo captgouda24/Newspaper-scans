@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.295 0.294 0.462 0.54\tL\tEATON MARKET.\tEaton\tRevised weekly by George Lockwood\t\t\n\t\tFlour\tper bbl\t$ 6 50\tper bbl\tb\t1\n\t\tPotatoes\tper bushel\t1 23\tper bushel\tb\t1\n\t\tWheat\tdo\t25\tdo\tb\t1\n\t\tCorn\tdo\t6 20\tdo\tb\t1\n\t\tClover Seed\tdo\t18\tdo\tb\t1\n\t\tButter\tper lb\t20\tper lb\tb\t1\n\t\tLard\tper lb\t7\tper lb\tb\t1\n\t\tEggs\tper doz\t25\tper doz\tb\t1\n\t\tMolasses\tper quart\t25\tper quart\tb\t1\n\t\tNew Orleans\tdo\t30@25\tdo\tb\t1\n\t\tSyrup\tdo\t12½@16¼\tdo\tb\t1\n\t\tSugar\tper lb\t1¼\tper lb\tb\t1\n\t\tCorn Meal\tper lb\t1 60@2 00\tper lb\tb\t1\n\t\tTea\tper bbl\t3 00\tper bbl\tb\t1\n\t\tSalt\tper bbl\t10@16\tper bbl\tb\t1\n\t\tMackerel\tsingle\t2 00\tsingle\tb\t1\n\t\tWhite fish\tsingle\t12½\tsingle\tb\t1\n\t\tHay\tper ton\t11 00\tper ton\tb\t1\n\t\tChickens\t$ .75@$3.00 prdoz.\t$ .75@$3.00 prdoz.\tb\t1\n\t\tTurkeys\t75@ $1.00\t75@ $1.00\tb\t1\n\t\tDucks\t$3.00 pr doz.\t$3.00 pr doz.\tb\t1\nR\t3\t0.172 0.722 0.341 0.985\tD\tCINCINNATI MARKETS.\tCincinnati\tFrom Daily Enq'r of Wednesday, Dec. 12th\t\t\nR\t4\t0.426 0.473 0.591 0.899\tD\tThe Markets.\tChicago\t\t\t\nN\tNo local market reports beyond Eaton; Cincinnati and Chicago are distant markets.",
+ "usage": {
+  "prompt_tokens": 3913,
+  "completion_tokens": 565,
+  "total_tokens": 4478,
+  "cost": 0.00178963,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00178963,
+   "upstream_inference_prompt_cost": 0.00071613,
+   "upstream_inference_completions_cost": 0.0010735
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 14.16,
+ "cost": 0.00178963,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85034457_18711228e1_R",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.72 0.98 0.34 0.51\tL\tMarket Report for Today\tLoup\t19011024\t\t\n\t\tProduce\tWheat\t\t.50\t\tu\t1\n\t\tProduce\tBarley\t\t.30\t\tu\t1\n\t\tProduce\tBarley\t\t.32\t\tu\t1\n\t\tProduce\tCorn\t\t.42\t\tu\t1\n\t\tProduce\tCorn\t\t.43\t\tu\t1\n\t\tProduce\tRye\t\t.12\t\tu\t1\n\t\tProduce\tRye\t\t.15\t\tu\t1\n\t\tProduce\tPotatoes\tper bushel\t1.00\t\tu\t1\n\t\tProduce\tOnions\tper bushel\t1.00\t\tu\t1\n\t\tProduce\tCabbage\tper pound\t.01\t\tu\t1\n\t\tProduce\tHogs\t\t5.60\t\tu\t1\n\t\tProduce\tCows\t\t2.00\t\tu\t1\n\t\tProduce\tCows\t\t2.50\t\tu\t1\n\t\tProduce\tSteers\t\t3.50\t\tu\t1\n\t\tProduce\tSteers\t\t4.00\t\tu\t1\n\t\tProduce\tTurkeys\tper pound\t.05\t\tu\t1\n\t\tProduce\tStraw\tper cwt\t.10\t\tu\t1\n\t\tProduce\tHay\tNew\tper ton\t4\t\tu\t1\nN\tThe heading \"Market Report for Today\" and the mention of \"Loup\" (likely Loup City, NE) suggests a local market. Prices for corn and rye are listed with two values.",
+ "usage": {
+  "prompt_tokens": 2104,
+  "completion_tokens": 364,
+  "total_tokens": 2468,
+  "cost": 0.000244494,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000244494,
+   "upstream_inference_prompt_cost": 0.000160956,
+   "upstream_inference_completions_cost": 8.3538e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 1.69,
+ "cost": 0.000244494,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn94055463_19011024e1",
+ "extra": {},
+ "input": "ocr_text"
+}

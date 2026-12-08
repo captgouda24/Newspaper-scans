@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t10\nR\t10\t0.498 0.18 0.7 0.395\tL\tDenison Local Markets.\tDenison\t\t\t\n\tWheat\t\t55c\tper bu\tb\t1\n\tCorn\t\t34c\tper bu\tb\t1\n\tOats\t\t27c\tper bu\tb\t1\n\tHogs\t\t6.00\tper cwt\tb\t1\n\tEggs\t\t13\tper doz\tb\t1\n\tButter\t\t11\tper lb\tb\t1\nR\t10\t0.51 0.09 0.67 0.44\tD\tLatest Chicago Markets.\tChicago\tMay 15, 1903\t\t\nN\tChicago market is distant; Denison is local per rules.",
+ "usage": {
+  "prompt_tokens": 2678,
+  "completion_tokens": 187,
+  "total_tokens": 2865,
+  "cost": 0.00061088,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 992,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00061088,
+   "upstream_inference_prompt_cost": 0.00044632,
+   "upstream_inference_completions_cost": 0.00016456
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 13.87,
+ "cost": 0.00061088,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84038095_19030516e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

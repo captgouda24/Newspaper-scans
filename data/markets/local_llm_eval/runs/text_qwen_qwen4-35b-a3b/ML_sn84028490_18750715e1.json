@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t1 2 3 4 5 6 7\nR\t1 2\t0.77 0.34 0.94 0.60\tL\tCANTON RETAIL MARKET.\tCanton\tJuly 15th, 1875\t\t[CORRECTED BY SEXAUER & STUMP.] Retail prices to consumers; list badly garbled by OCR\n\tDry Goods\tLoaf Sugar\t\t14c\tlb\tu\t1\n\tDry Goods\tNew Orleans Sugar\t\t?\tlb\tu\t0\n\tDry Goods\tN.O. Molasses\t\t?\t\tu\t0\n\tVegetables and Fruits\tP",
  "usage": {
   "prompt_tokens": 5297,
   "completion_tokens": 16000,
   "total_tokens": 21297,
-  "cost": 0.00607782,
+  "cost": 0.01215564,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,21 +14,21 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.00607782,
-   "upstream_inference_prompt_cost": 0.00031782,
-   "upstream_inference_completions_cost": 0.00576
+   "upstream_inference_cost": 0.01215564,
+   "upstream_inference_prompt_cost": 0.00063564,
+   "upstream_inference_completions_cost": 0.01152
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 15852,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Makora",
+ "provider": "PrimeIntellect",
  "finish": "length",
- "seconds": 77.37,
- "cost": 0.00607782,
- "error": "empty reply",
+ "seconds": 76.16,
+ "cost": 0.01215564,
+ "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_sn84028490_18750715e1",
  "extra": {},

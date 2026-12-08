@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1 3 3\nR\t3\t0.034 0.58 0.172 0.64\tL\t\t\t\tEmporia\tUnheaded short item; 'to-day' in text; town is Emporia per the paper\t\n\t\tCorn\t\t20 to 28 cts\t\tu\t1\n\t\tWheat\t\t? to 00\t\tu\t0\n\t\tOats\t\t15 cts\t\tu\t1\n\t\tButter\t\t10 to 12? cts\t\tu\t1\n\t\tEggs\t\t10 to 12? cts\t\tu\t1\n\t\tNew potatoes\t\t40 cts\tper peck\tu\t1\n\t\tGreen peas\t\t80 cts\tper peck\tu\t1\n\t\tStrawberries\t\t? cts\tper quart\tu\t0\nN\tImage 3 is a grocery store ad, not a market report. Image 1 is an agricultural article with no prices. Egg price is printed as \"the same\" as butter. Potatoes are noted as \"plenty\" in the text. Strawberries are quoted as a floor price (\"not being sold below\"). Wheat and strawberry prices are not legible.",
+ "usage": {
+  "prompt_tokens": 7249,
+  "completion_tokens": 3328
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 17.49,
+ "cost": 0.0026640599999999998,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn82016419_18760616e1",
+ "extra": {},
+ "input": "ocr_text"
+}

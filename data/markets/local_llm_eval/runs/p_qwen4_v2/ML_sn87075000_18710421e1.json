@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.40 0.24 0.51 0.335\tL\tMcConnelsville Market.\tMcConnelsville\t\t\n\t\tButter\t\t20 cts\t\tu\t1\n\t\tEggs\t\t10 cts\t\tu\t1\n\t\tWheat\t\t$1¼\t\tu\t1\n\t\tOats\t\t40 cts\t\tu\t1\n\t\tFlour\tShepard & Dickey's\t$2\tper sack\tu\t1\n\t\tFlour\tMcConnel's\t$1.85\t\tu\t1\n\t\tHay\t\t$10\ta ton\tu\t1\n\t\tBeef Cattle\tthe best\t$5\ta hundred\tu\t1\n\t\tRoast and steak\tbest\t15 cts\t\tu\t1\n\t\tShoulders\t\t10 cts\t\tu\t1\n\t\tSide meat\t\t12½ cts\t\tu\t1\n\t\tHams\tcommon\t15 cts\t\tu\t1\n\t\tHams\tsugar-cured\t17 cts\t\tu\t1\n\t\tLard\tbest leaf\t16 cts\t\tu\t1\nR\t3\t0.40 0.335 0.51 0.46\tD\tCincinnati Live Stock Market.\tCincinnati\tEve. of Apr. 17.\t\t\nN\tImage 1 has only local items and store advertisements (no market report). McConnelsville prices are narrative retail/\"worth\" prices, side unspecified. Cincinnati is a big-city (distant) report.",
+ "usage": {
+  "prompt_tokens": 3587,
+  "completion_tokens": 4575,
+  "total_tokens": 8162,
+  "cost": 0.00186222,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00186222,
+   "upstream_inference_prompt_cost": 0.00021522,
+   "upstream_inference_completions_cost": 0.001647
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4217,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 22.03,
+ "cost": 0.00186222,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87075000_18710421e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

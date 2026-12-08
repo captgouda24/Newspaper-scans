@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.372 0.0 0.522 0.448\tL\tWOODSFIELD PRODUCE MARKET.\tWoodsfield\tNovember 25, 1871\t\t1\n\t\tWheat\tper bushel\t1.25@1.30\tper bushel\tb\t1\n\t\tFlour\tper barrel\t6.50@8.00\tper barrel\tb\t1\n\t\tFlour\tper hundred\t3.50@4.00\tper hundred\tb\t1\n\t\tCorn\tper bushel\t50\tper bushel\tb\t1\n\t\tOats\t\t45\t\tper bushel\tb\t1\n\t\tBeans\t\t1.25\t\tper bushel\tb\t1\n\t\tFlax-seed\t\t1.50\t\tper bushel\tb\t1\n\t\tBarley\t\t1.00\t\tper bushel\tb\t1\n\t\tButter\tper lb.\t15\t\tper lb.\tb\t1\n\t\tEggs\tper dozen\t15\t\tper dozen\tb\t1\n\t\tFish\tper lb.\t8a10c\t\tper lb.\tb\t1\n\t\tRags\tper lb.\t3\t\tper lb.\tb\t1\n\t\tCoffee\t\t25@30\t\tper lb.\tb\t1\n\t\tTimothy seed\t\t3.50\t\tper lb.\tb\t1\n\t\tClover seed\t\t6.00\t\tper lb.\tb\t1\n\t\tDried Apples.\t\t1.50\t\tper lb.\tb\t1\n\t\tDried Peaches.\t\t2.00\t\tper lb.\tb\t1\n\t\tApples, picked\t\t4.00\t\tper lb.\tb\t1\n\t\tSalt.\t\t3.00\t\tper lb.\tb\t1\n\t\tHay\tper ton.\t12.00\t\tper ton\tb\t1\n\t\tWood\tper cord.\t3.00\t\tper cord\tb\t1\n\t\tOnions\tper bushel\t50\t\tper bushel\tb\t1\n\t\tPotatoes\t\t40\t\tper bushel\tb\t1\n\t\tCorn meal\tper bushel\t60\t\tper bushel\tb\t1\n\t\tSorghum molasses by the bbl.\t\t60\t\tper bbl.\tb\t1\n\t\tSocks\tper pair.\t10@12\t\tper pair\tb\t1\n\t\tBacon\tper pound.\t10@12\t\tper pound\tb\t1\n\t\tBeef\tper pound.\t8@10\t\tper pound\tb\t1\n\t\tTallow\t\t10\t\tper lb.\tb\t1\n\t\tCandles\t\t20\t\tper lb.\tb\t1\n\t\tLard\t\t10\t\tper lb.\tb\t1\n\t\tCoal\t\t15\t\tper ton\tb\t1\n\t\tBeeswax.\t\t25\t\tper lb.\tb\t1\n\t\tSoap (country).\t\t6\t\tper lb.\tb\t1\n\t\tFeathers.\t\t60a75\t\tper lb.\tb\t1\n\t\tTea\t\t1.50@2.00\t\tper lb.\tb\t1\n\t\tSyrup\tper gallon.\t1.40\t\tper gallon\tb\t1\n\t\tMolasses\t\t75@1.20\t\tper gallon\tb\t1\n\t\tSugar\tper pound.\t14@20\t\tper lb.\tb\t1\n\t\tSugar (maple)\t\t16\t\tper lb.\tb\t1\n\t\tHogs, (fat on foot)\t\t3½\t\tper cwt.\tb\t1\nR\t3\t0.375 0.405 0.518 0.53\tD\tCINCINNATI LIVE STOCK MARKET.\tCincinnati\t\t1\nR\t3\t0.375 0.491 0.518 0.596\tD\tPITTSBURGH CATTLE MARKET.\tPittsburgh\t\t1\nR\t3\t0.375 0.491 0.518 0.596\tL\tPITTSBURGH CATTLE MARKET.\tPittsburgh\tNovember 20.\t\t1\n\t\tCattle\t\t4a4½c\t\tper cwt.\tb\t1\n\t\tCattle\t\t5a5½c\t\tper cwt.\tb\t1\n\t\tCattle\t\t6a6¼c\t\tper cwt.\tb\t1\n\t\tSheep\t\t3a6\t\tper head\tb\t1\n\t\tLambs\t\t2a5\t\tper head\tb\t1\n\t\tHogs\t\t4½a5\t\tper cwt.\tb\t1\nN\tNote: The \"Cincinnati Live Stock Market\" and \"Pittsburgh Cattle Market\" are distant markets as they refer to major cities. The \"Woodsfield Produce Market\" is local as it is explicitly named after the town. The \"Pittsburgh Cattle Market\" is local because it is a market report for a nearby town, and the context suggests it is a local report. The \"New York Money Market\" is not transcribed as it is not a produce or livestock market.",
+ "usage": {
+  "prompt_tokens": 2965,
+  "completion_tokens": 1237,
+  "total_tokens": 4202,
+  "cost": 0.00118695,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00118695,
+   "upstream_inference_prompt_cost": 0.00044475,
+   "upstream_inference_completions_cost": 0.0007422
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 20.55,
+ "cost": 0.00118695,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn85038115_18711128e1",
+ "extra": {}
+}

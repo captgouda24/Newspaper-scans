@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.341 0.65 0.519 0.85\tD\tMARKET QUOTATIONS\tSioux City\t\tSioux City Cattle Stockers and feeders 3 275 to 325 Hogs Prices ranging from 295 to 305 Grain Wheat 48c to 50c corn 18c to 22c oats 14c to 15c rye 20c flax75c hay 50Jto 000 but ter 10c to 15c eggs 63\n\t\tCattle\tstockers and feeders\t275 to 325\t\tb\t1\n\t\tHogs\tranging from\t295 to 305\t\tb\t1\n\t\tWheat\t\t48c to 50c\tper bu\tb\t1\n\t\tCorn\t\t18c to 22c\tper bu\tb\t1\n\t\tOats\t\t14c to 15c\tper bu\tb\t1\n\t\tRye\t\t20c\tper bu\tb\t1\n\t\tFlax\t\t75c\tper bu\tb\t1\n\t\tHay\t\t50 to 100\tper bu\tb\t1\n\t\tButter\t\t10c to 15c\tper bu\tb\t1\n\t\tEggs\t\t63c\tper doz\tb\t1\nR\t2\t0.341 0.65 0.519 0.85\tD\tMARKET QUOTATIONS\tChicago\t\tChicago Cattle Beef steers 340 to 425 stockers and feeders 300 to 390 Hogs Prices ranging from 800 to 342 Grain Wheat No 2 spring 59jc No 3 spring 59c to 60c No 2 red 61c to 64ic corn No 2 29c to 28c No 2 yellow 29c to 29c oats No 2 19Xc No 2 white 21c to 21c No 3 white 20c to 21c rye No 2 36c ilax seed No 1 88o timothy seed 325\n\t\tCattle\tBeef steers\t340 to 425\t\tb\t1\n\t\tCattle\tstockers and feeders\t300 to 390\t\tb\t1\n\t\tHogs\tranging from\t800 to 342\t\tb\t1\n\t\tWheat\tNo 2 spring\t59c\tper bu\tb\t1\n\t\tWheat\tNo 3 spring\t59c to 60c\tper bu\tb\t1\n\t\tWheat\tNo 2 red\t61c to 64c\tper bu\tb\t1\n\t\tCorn\tNo 2\t29c to 28c\tper bu\tb\t1\n\t\tCorn\tNo 2 yellow\t29c to 29c\tper bu\tb\t1\n\t\tOats\tNo 2\t19c\tper bu\tb\t1\n\t\tOats\tNo 2 white\t21c to 21c\tper bu\tb\t1\n\t\tOats\tNo 3 white\t20c to 21c\tper bu\tb\t1\n\t\tRye\tNo 2\t36c\tper bu\tb\t1\n\t\tFlax seed\tNo 1\t88c\tper bu\tb\t1\n\t\tTimothy seed\t\t325c\tper bu\tb\t1\nR\t2\t0.341 0.65 0.519 0.85\tD\tMARKET QUOTATIONS\tKansas City\t\tKansas City Cattle Beef steers 285 to 400 stockers and feeders 300 to 385 Hogs Prices ranging from 210 to 405 Sheep 200 to 400\n\t\tCattle\tBeef steers\t285 to 400\t\tb\t1\n\t\tCattle\tstockers and feeders\t300 to 385\t\tb\t1\n\t\tHogs\tranging from\t210 to 405\t\tb\t1\n\t\tSheep\t\t200 to 400\t\tb\t1\nR\t2\t0.341 0.65 0.519 0.85\tD\tMARKET QUOTATIONS\tSouth Omaha\t\tSouth Omaha Cattle Beef steers 325 to 395 stockers and feeders 300 to 400 Hogs Prices ranging from 300 to 315\n\t\tCattle\tBeef steers\t325 to 395\t\tb\t1\n\t\tCattle\tstockers and feeders\t300 to 400\t\tb\t1\n\t\tHogs\tranging from\t300 to 315\t\tb\t1\nR\t2\t0.341 0.65 0.519 0.85\tD\tMARKET QUOTATIONS\tMinneapolis\t\tMinneapolis Grain Wheat May 59c July 58c to 58c No 1 hard on track 6Dc No 1 Northern 59d\n\t\tWheat\tMay\t59c\tper bu\tb\t1\n\t\tWheat\tJuly\t58c to 58c\tper bu\tb\t1\n\t\tWheat\tNo 1 hard on track\t60c\tper bu\tb\t1\n\t\tWheat\tNo 1 Northern\t59c\tper bu\tb\t1\nN\tOCR errors in prices (e.g., 59jc, 59d, 50Jto, 88o, 63) and commodity names (Wheafc, ilax, timothy seed 325). Hogs in Chicago (800 to 342) looks like a typo in original text.",
+ "usage": {
+  "prompt_tokens": 1811,
+  "completion_tokens": 1355,
+  "total_tokens": 3166,
+  "cost": 0.00052884,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00052884,
+   "upstream_inference_prompt_cost": 0.00016299,
+   "upstream_inference_completions_cost": 0.00036585
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 8.26,
+ "cost": 0.00052884,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn95069778_18960528e1",
+ "extra": {},
+ "input": "ocr_text"
+}

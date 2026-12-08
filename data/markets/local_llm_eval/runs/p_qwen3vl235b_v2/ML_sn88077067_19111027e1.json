@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.78 0.613 0.941 0.876\tL\tCELINA MARKETS.\tCelina\tyesterday evening\t\t\n\t\tGRAIN.\t\t\t\t\n\t\tWheat\tper bush\t92c\tper bu\tb\t1\n\t\tCorn\tper 100 lbs\t98c\tper 100 lbs\tb\t1\n\t\tOats\tper bush\t44c\tper bu\tb\t1\n\t\tBarley\tper bush\t1.00\tper bu\tb\t1\n\t\tRye\tper bush\t89c\tper bu\tb\t1\n\t\tSEED.\t\t\t\t\n\t\tClover\tper bush\t$11 25\tper bu\tb\t1\n\t\tAlsike\tper bush\t9 75\tper bu\tb\t1\n\t\tTimothy\tper bush\t6 25\tper bu\tb\t1\n\t\tHAY.\t\t\t\t\n\t\tNo. 1 timothy\tper ton\t$16 50\tper ton\tb\t1\n\t\tNo. 1 mixed\tper ton\t15 50\tper ton\tb\t1\n\t\tNo. 1 clover\tper ton\t15 00\tper ton\tb\t1\n\t\tLIVE STOCK.\t\t\t\t\n\t\tCattle\tper 100 lbs\t$4 00@5 00\tper 100 lbs\tb\t1\n\t\tVeal calves\tper 100 lbs\t5 50@7 00\tper 100 lbs\tb\t1\n\t\tHogs\tper 100 lbs\t5 50@6 00\tper 100 lbs\tb\t1\n\t\tPOULTRY.\t\t\t\t\n\t\tFowls\tper lb\t7c\tper lb\tb\t1\n\t\tSpring Chicks\tper lb\t7c\tper lb\tb\t1\n\t\tCocks\tper lb\t3c\tper lb\tb\t1\n\t\tTurkey hens\tper lb\t8c\tper lb\tb\t1\n\t\tToms\tper lb\t5c\tper lb\tb\t1\n\t\tDucks\tper lb\t8c\tper lb\tb\t1\n\t\tGeese\tper lb\t8c\tper lb\tb\t1\n\t\tNo. 1 hides\t\t8c\t\tb\t1\n\t\tPRODUCE\t\t\t\t\n\t\tButter\tper lb\t22c\tper lb\tb\t1\n\t\tEggs\tper doz\t24c\tper doz\tb\t1\n\t\tLard\tper lb\t9c\tper lb\tb\t1\n\t\tTallow\tper lb\t4c\tper lb\tb\t1\n\t\tPotatoes\tnew, per bushel\t00c\tper bushel\tb\t1\nN\tAll prices are buying prices as per context; \"per bu\" and \"per lb\" are implied in some lines but transcribed only where printed. \"00c\" for potatoes is transcribed as printed.",
+ "usage": {
+  "prompt_tokens": 2016,
+  "completion_tokens": 671,
+  "total_tokens": 2687,
+  "cost": 0.00159266,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00159266,
+   "upstream_inference_prompt_cost": 0.00031776,
+   "upstream_inference_completions_cost": 0.0012749
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 22.94,
+ "cost": 0.00159266,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn88077067_19111027e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.478 0.137 0.629 0.494\tL\tCOLUMBUS MARKETS.\tColumbus\tOur quotations of the markets are obtained Tuesday afternoon, and are correct and reliable at the time.\t\t\n\tGRAIN, ETC.\tWheat\tNo. 1, test 59 lb.\t?\tper bu\tu\t0\n\tGRAIN, ETC.\tWheat\tNo. 2\t85\tper bu\tu\t1\n\tGRAIN, ETC.\tWheat\tNo. 3\t80\tper bu\tu\t1\n\tGRAIN, ETC.\tWheat\tRejected\t75\tper bu\tu\t1\n\tGRAIN, ETC.\tCorn\tShelled\t18\tper bu\tu\t1\n\tGRAIN, ETC.\tOats\t\t22\tper bu\tu\t1\n\tGRAIN, ETC.\tCorn in Ear\t\t17\tper bu\tu\t1\n\tGRAIN, ETC.\tRye\t\t?\tper bu\tu\t0\n\tGRAIN, ETC.\tFlour\t\t?3 00@3 75\tper ?\tu\t0\n\tGRAIN, ETC.\tGraham\t\t?15 00@?25 50\tper ?\tu\t0\n\tGRAIN, ETC.\tMeal\t\t1 00@1 20\tper ?\tu\t0\n\tPRODUCE\tButter\t\t20@21\tper lb\tu\t1\n\tPRODUCE\tEggs\t\t20@25\tper ?\tu\t1\n\tPRODUCE\tPotatoes\t\t40@50\tper ?\tu\t1\n\tPRODUCE\tOnions\t\t?1 50@?2 00\tper ?\tu\t0\n\tLIVE STOCK\tFat Hogs\t\t?0@?20\tper ?\tu\t0\n\tLIVE STOCK\tFat Cattle\t\t2 50@3 00\tper ?\tu\t0\n\tLIVE STOCK\tFat Cattle\tYearlings\t12 00@15 00\tper ?\tu\t0\n\tLIVE STOCK\tCalves\t\t4 00@6 00\tper ?\tu\t0\n\tLIVE STOCK\tSheep\t\t3 00\tper ?\tu\t1\n\tLIVE STOCK\tGood veal\tper hundred\t4 00\tper hundred\tu\t1\n\tLIVE STOCK\tHides\tgreen salted\t4 4\t?\tu\t0\n\tMEATS\tHams\t\t7@12\t?\tu\t0\n\tMEATS\tShoulders\t\t10@7\t?\tu\t0\n\tMEATS\tSides\t\t7@0\t?\tu\t0\n\tMEATS\tCorned Beef\t\t?7\t?\tu\t0\n\tMEATS\tSteak\t\t?12@?4\t?\tu\t0\n\tLUMBER\tFinishing\t\t$30 00@40 00\tper ?\tu\t1\n\tLUMBER\tFlooring\t\t25 00@35 00\tper ?\tu\t1\n\tLUMBER\tSiding\t\t20 00@24 00\tper ?\tu\t1\n\tLUMBER\tDrop Siding\t\t27 50@30 00\tper ?\tu\t1\n\tLUMBER\tShip Lap\t\t25 00\tper ?\tu\t1\n\tLUMBER\tFraming (10 to 20 ft)\t\t20 00\tper ?\tu\t1\n\tLUMBER\tSheeting\t\t18 00\tper ?\tu\t1\n\tLUMBER\tWell Tubing (per bunch)\t\t1 50\tper bunch\tu\t1\n\tLUMBER\tLath\t\t4 50\tper M\tu\t1\n\tLUMBER\tShingles\t\t3 00@4 00\tper M\tu\t1\n\tLUMBER\tDoors\t2-8x6-8, thick\t1 05\teach\tu\t1\n\tLUMBER\tDoors\t5-6x6-6, thick\t1 50\teach\tu\t1\n\tLUMBER\tDoors\t2-6x6-6, thick\t1 00\teach\tu\t1\n\tLUMBER\tWindows\t\t1 00@2 00\teach\tu\t1\n\tLUMBER\tFelt (per lb.)\t\t4 cents\tper lb\tu\t1\nN\tMany prices are illegible due to OCR noise; door dimensions and some commodity names corrected from context. The heading \"GRAIN, 4C.\" is likely \"GRAIN, ETC.\" and \"I'llODUCK\" is \"PRODUCE\", \"I.IVK MOCK\" is \"LIVE STOCK\", \"MEATh\" is \"MEATS\", \"I.UMBKR\" is \"LUMBER\".",
+ "usage": {
+  "prompt_tokens": 2216,
+  "completion_tokens": 1104,
+  "total_tokens": 3320,
+  "cost": 0.00041984,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00041984,
+   "upstream_inference_prompt_cost": 8.864e-05,
+   "upstream_inference_completions_cost": 0.0003312
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 3.19,
+ "cost": 0.00041984,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn95073194_18791126e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

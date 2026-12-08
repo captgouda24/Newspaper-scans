@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.68 0.68 0.75 0.78\tL\tTOLEDO MARKET REPORT.\tToledo\tMarch 20, 1872\t\n\t\tWheat\t\t1.01 to $1.07\tper bu\tu\t1\n\t\tOats\t\t20c.\tper bu\tu\t1\n\t\tCorn\t\t16 to 18c.\tper bu\tu\t1\n\t\tFlour\t\t\t8.30\tper bbl\tu\t1\n\t\tGraham Flour\t\t\t8.30\tper cwt\tu\t1\n\t\tCorn Meal\t\t\t1.00\tper cwt\tu\t1\n\t\tBran\t\t\t60c.\tper cwt\tu\t1\n\t\tMiddlings\t\t\t1.00\tper cwt\tu\t1\n\t\tChopped Feed\t\t\t1.00\tper cwt\tu\t1\n\t\tMill Feed\t\t\t50c.\tper cwt\tu\t1\nR\t3\t0.68 0.79 0.75 0.86\tD\tCHICAGO MARKETS.\tChicago\tMarch 18, 1872\t\t\nR\t3\t0.68 0.87 0.75 0.95\tD\tST. LOUIS MARKETS.\tSt. Louis\tMarch 18, 1872",
+ "usage": {
+  "prompt_tokens": 1429,
+  "completion_tokens": 338,
+  "total_tokens": 1767,
+  "cost": 0.0002864,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002864,
+   "upstream_inference_prompt_cost": 0.00017148,
+   "upstream_inference_completions_cost": 0.00011492
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.93,
+ "cost": 0.0002864,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn87058333_18720321e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

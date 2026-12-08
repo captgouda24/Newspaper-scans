@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.06 0.70 0.18 0.84\tD\tNEW YORK\tNew York\t\t\t\nR\t1\t0.06 0.70 0.18 0.84\tD\tCHICAGO\tChicago\t\t\t\nR\t1\t0.06 0.70 0.18 0.84\tD\tCINCINNATI\tCincinnati\t\t\t\nR\t1\t0.06 0.70 0.18 0.84\tD\tST. LOUIS\tSt. Louis\t\t\t\nR\t1\t0.06 0.70 0.18 0.84\tD\tMILWAUKEE\tMilwaukee\t\t\t\nR\t1\t0.06 0.70 0.18 0.84\tD\tTOLEDO\tToledo\t\t\t\nR\t1\t0.06 0.70 0.18 0.84\tD\tCLEVELAND\tCleveland\t\t\t\nR\t1\t0.06 0.70 0.18 0.84\tD\tDETROIT\tDetroit\t\t\t\nR\t2\t0.43 0.69 0.57 0.93\tL\tToledo Market.\tToledo\t\t\t\n\t\tFlour\t\t2.30@\tper cwt\t\t1\n\t\tHogs, Live\t\t5.80@6.00\tper cwt\t\t1\n\t\tWheat, No. 1\t\t68@\tper bu\t\t1\n\t\tWheat, No. 2\t\t65@\tper bu\t\t1\n\t\t\" No. 3\t\t57@\tper bu\t\t1\n\t\tBarley, No. 2\t\t1.05@\tper bu\t\t1\n\t\t\" No. 3\t\t95@\tper bu\t\t1\n\t\tRejected\t\t85@\tper bu\t\t1\n\t\tOats\t\t35@40\tper bu\t\t1\n\t\tFlax Seed\t\t1.40@1.50\tper bu\t\t1\n\t\tCorn—Shelled\t\t45@\tper bu\t\t1\n\t\tCorn—In the ear\t\t42@\tper bu\t\t1\n\t\tOnions\t\t1.00@\tper bu\t\t1\n\t\tPotatoes\t\t40@50\tper bu\t\t1\n\t\tButter, per lb\t\t18@23\tper lb\t\t1\n\t\tLard, \"\t\t15@\tper lb\t\t1\n\t\tEggs, \" Doz.\t\t15@\tper doz\t\t1\n\t\tTurkey, Live\t\t6@\tper lb\t\t1\n\t\tChickens, Live\t\t3@\tper lb\t\t1\n\t\tIllinois Apples, @ bbl. 3.25, Retail.\t\t\t1\n\t\tMichigan Apples, @ bbl. 4.25, Retail.\t\t\t1\nN\tToledo Market on page 2 is local; Toledo is listed as a distant market in the main Markets section on page 1, but the specific \"Toledo Market\" table on page 2 is a local report for that town.",
+ "usage": {
+  "prompt_tokens": 3481,
+  "completion_tokens": 757,
+  "total_tokens": 4238,
+  "cost": 0.00127308,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 992,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00127308,
+   "upstream_inference_prompt_cost": 0.00060692,
+   "upstream_inference_completions_cost": 0.00066616
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 63.78,
+ "cost": 0.00127308,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84038485_18741224e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

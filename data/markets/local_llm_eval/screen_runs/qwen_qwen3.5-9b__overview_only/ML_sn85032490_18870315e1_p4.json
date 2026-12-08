@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "```json\n{\"market_report\": \"none\", \"local_quarters\": [], \"confidence\": \"high\"}\n```",
  "usage": {
   "prompt_tokens": 2220,
-  "completion_tokens": 8000,
-  "total_tokens": 10220,
-  "cost": 0.002222,
+  "completion_tokens": 4026,
+  "total_tokens": 6246,
+  "cost": 0.0008259,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,23 +14,27 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.002222,
+   "upstream_inference_cost": 0.0008259,
    "upstream_inference_prompt_cost": 0.000222,
-   "upstream_inference_completions_cost": 0.002
+   "upstream_inference_completions_cost": 0.0006039
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 8000,
+   "reasoning_tokens": 4001,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Parasail",
- "finish": "length",
- "seconds": 118.73,
- "cost": 0.002222,
- "error": "empty reply",
- "verdict": null,
- "reasoning_tokens": 8000,
+ "provider": "SiliconFlow",
+ "finish": "stop",
+ "seconds": 94.43,
+ "cost": 0.0008259,
+ "error": null,
+ "verdict": {
+  "market_report": "none",
+  "local_quarters": [],
+  "confidence": "high"
+ },
+ "reasoning_tokens": 4001,
  "model": "qwen/qwen3.5-9b",
  "issue": "ML_sn85032490_18870315e1",
  "page_seq": 4,

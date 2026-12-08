@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nN\tNo local market report found. The text contains a financial report for the \"superintendents of the poor\" listing farm inventory (horses, hogs, crops) and crop yields, but no current market prices for produce or livestock.\nN\tOCR noise detected in image 1 text (e.g., \"roor\", \"hoard\", \"rattle\", \"bean\", \"hnehfU\", \"tor\", \"reeominenda-!\").",
+ "usage": {
+  "prompt_tokens": 1622,
+  "completion_tokens": 102,
+  "total_tokens": 1724,
+  "cost": 0.00014707,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00014707,
+   "upstream_inference_prompt_cost": 0.000134626,
+   "upstream_inference_completions_cost": 1.2444e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 0.8,
+ "cost": 0.00014707,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn85038709_19091021e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

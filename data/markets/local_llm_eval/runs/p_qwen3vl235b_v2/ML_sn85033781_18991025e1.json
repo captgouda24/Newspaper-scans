@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 8\nR\t8\t0.043 0.222 0.222 0.600\tL\tOur Local Markets.\t\t\tCorrected weekly by...\t\n\tFat cattle on foot\t\t3 to 4c\tper lb\tb\t1\n\tHogs, alive\t4½c dressed\t5½c\tper lb\tb\t1\n\tSheep\t\t3 to 4c\tper lb\tb\t1\n\tSpring Chickens\t\t7c\tper lb\tb\t1\n\tButter\t\t16c\tper lb\tb\t1\n\tEggs\t\t16c\tper doz\tb\t1\n\tPotatoes—new\t\t30c\tper bu\tb\t1\n\tWheat—white\t\t63c\tper bu\tb\t1\n\tWheat—white\tRed\t63c\tper bu\tb\t1\n\tOats—new\t\t25c\tper bu\tb\t1\n\tCorn\t\t35c\tper bu\tb\t1\n\tRye\t\t52c\tper bu\tb\t1\n\tBuckwheat\t\t60c\tper bu\tb\t1\nR\t2\t0.639 0.285 1.0 0.702\tD\tTHE MARKETS.\tNew York\t\t\t\nR\t2\t0.639 0.285 1.0 0.702\tD\tTHE MARKETS.\tChicago\t\t\t\nR\t2\t0.639 0.285 1.0 0.702\tD\tTHE MARKETS.\tMilwaukee\t\t\t\nR\t2\t0.639 0.285 1.0 0.702\tD\tTHE MARKETS.\tKansas City\t\t\t\nR\t2\t0.639 0.285 1.0 0.702\tD\tTHE MARKETS.\tSt. Louis\t\t\t\nR\t2\t0.639 0.285 1.0 0.702\tD\tTHE MARKETS.\tOmaha\t\t\t\nN\tNo local market report on page 2; only distant markets (New York, Chicago, etc.) are listed. Page 8 contains the local market report.",
+ "usage": {
+  "prompt_tokens": 3766,
+  "completion_tokens": 503,
+  "total_tokens": 4269,
+  "cost": 0.00110656,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 992,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00110656,
+   "upstream_inference_prompt_cost": 0.00066392,
+   "upstream_inference_completions_cost": 0.00044264
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 43.05,
+ "cost": 0.00110656,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85033781_18991025e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

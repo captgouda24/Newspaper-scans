@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.252 0.648 0.486 0.934\tL\tMarket Reports.\tToledo, Iowa\tAug. 28, 1872\tCorrected weekly by the Editor.\t\t\n\t\tWheat\t\t60@80\tper bu\tb\t1\n\t\tCorn\t\t30\tper bu\ts\t1\n\t\tOats\t\t15\tper bu\ts\t1\n\t\tBarley\t\t30@40\tper bu\ts\t1\n\t\tEggs\t\t10\tper doz\ts\t1\n\t\tButter\t\t8@10\tper lb\ts\t1\n\t\tFlour\t\t4\tper cwt\ts\t1\n\t\tCorn Meal\t\t1.20\tper cwt\ts\t1\nR\t1\t0.252 0.648 0.486 0.934\tL\tMarket Reports.\tChicago, Ill.\tAug. 26, 1872\tCorrected weekly by the Editor.\t\t\n\t\tWheat\t\t1.131\tper bu\ts\t1\n\t\tCorn\t\t38.5\tper bu\ts\t1\n\t\tOats\t\t?\tper bu\ts\t1\n\t\tRye\t\t54\tper bu\ts\t1\n\t\tBarley\t\t88\tper bu\ts\t1\nR\t1\t0.252 0.648 0.486 0.934\tL\tMarket Reports.\tSt. Louis, Mo.\tAug. 26, 1872\tCorrected weekly by the Editor.\t\t\n\t\tWheat\t\t1.50@1.75\tper bu\ts\t1\n\t\tCorn\t\t5\tper bu\ts\t1\n\t\tOats\t\t24.5\tper bu\ts\t1\n\t\tRye\t\t5@6.25\tper bu\ts\t1\nR\t1\t0.252 0.648 0.486 0.934\tL\tBUTTER AND EGGS!\tToledo, Iowa\tAug. 28, 1872\tCash paid by Homedale Warner, per A. Faulen, for Butter and Eggs, at their market, under the Bank, Toledo, Iowa.\t\t\n\t\tButter\t\t?\tper lb\tb\t1\n\t\tEggs\t\t?\tper doz\tb\t1\nN\t1\tThe text contains several OCR errors (e.g., \"rosire\", \"bo no\", \"1S72\", \"1^71\", \"Judgo\", \"Lais Corintl.aiea\"). The \"Market Reports\" section lists prices for Toledo, Chicago, and St. Louis. The St. Louis Rye price \"5$ to C2*\" is transcribed as \"5@6.25\" based on context, though the OCR is garbled. The Chicago Oats price \"T|c\" is transcribed as \"?\". The St. Louis Butter/Eggs section is a buying list with no specific prices listed in the text, hence marked as \"?\". The \"Poland China Hogs\" text is cut off and unreadable.",
+ "usage": {
+  "prompt_tokens": 2152,
+  "completion_tokens": 724,
+  "total_tokens": 2876,
+  "cost": 0.000266944,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000266944,
+   "upstream_inference_prompt_cost": 0.000178616,
+   "upstream_inference_completions_cost": 8.8328e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 5.21,
+ "cost": 0.000266944,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn87058333_18720829e1",
+ "extra": {},
+ "input": "ocr_text"
+}

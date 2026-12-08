@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.224 0.744 0.325 0.774\tD\tThe latest reports from St. Louis give the following as the current prices for leading staples\tSt. Louis\t\t\t\t\nR\t1\t0.844 0.830 0.943 0.874\tD\tTHE MARKETS. NEW YORK\tNew York\t\t\t\t\nR\t1\t0.844 0.872 0.943 0.941\tD\tTHE MARKETS. CHICAGO\tChicago\t\t\t\t\nR\t1\t0.844 0.940 0.943 0.963\tL\tTHE MARKETS. EAST LIBERTY\tEast Liberty\t\t\t\tUnsure whether local. East Liberty is the stock yard of Pittsburgh. Recorded as local per the unsure rule.\n\t\tCATTLE\tBest\t$5.00@5.25\t\t\tu\t1\n\t\tCATTLE\tMedium\t4.50@4.75\t\t\tu\t1\n\t\tHOGS\tYorkers\t6.25@6.50\t\t\tu\t1\n\t\tHOGS\tPhiladelphias\t6.60@6.80\t\t\tu\t1\n\t\tSHEEP\tBest\t4.75@5.00\t\t\tu\t1\n\t\tSHEEP\tMedium\t4.00@4.50\t\t\tu\t1\nN\tPage 2 images (3, 4) duplicate the same text as page 1 (images 1, 2), so I reported each report once, under page 1. The only local candidate is the East Liberty stock-yard list. The paper's own town is not stated in the visible text.",
+ "seconds": 17.21,
+ "cost": 0.03673,
+ "finish": "end_turn",
+ "usage": {
+  "prompt_tokens": 9138,
+  "completion_tokens": 1845
+ },
+ "provider": "claude-cli",
+ "error": null,
+ "model": "sonnet",
+ "id": "ML_sn84038485_18760928e1",
+ "effort": "medium"
+}

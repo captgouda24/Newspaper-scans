@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "text": "P\t3 3 4\nR\t3\t0.47 0.74 0.64 0.87\tD\tCincinnati Market.\tCincinnati\tCINCINNATI, March 7.\t\t\nR\t3\t0.50 0.41 0.60 0.52\tL\tLancaster Markets.\tLancaster\t\t\tLocal: the paper's own town (Lancaster, Ohio).\n\t\tFlour\t\t$6 00@6 40\tbbl.\tu\t1\n\t\tWheat\t\t95@1 00\tbu.\tu\t1\n\t\tCorn\t\t55@60\t\"\tu\t1\n\t\tRye\t\t65@70\t\"\tu\t1\n\t\tBarley\t\t100@110\t\"\tu\t1\n\t\tOats\t\t40\t\"\tu\t1\n\t\tPotatoes\tnew\t50@60\t\"\tu\t1\n\t\tOnions\t\t?0@80\t\"\tu\t0\n\t\tButter\t\t28@30\tlb.\tu\t1\n\t\tLard\t\t16@18\t\"\tu\t1\n\t\tHams\t\t18@20\t\"\tu\t1\n\t\tSides\t\t16@12\t\"\tu\t1\n\t\tShoulders\t\t15@10\t\"\tu\t1\n\t\tTallow\t\t8?@9\t\"\tu\t0\n\t\tEggs\t\t15\tdoz.\tu\t1\n\t\tHay\t\t10\tton\tu\t1\n\t\tDried Apples\t\t—\tlb.\tu\t1\n\t\tPeaches\t\t10\tlb.\tu\t1\nR\t3\t0.50 0.52 0.62 0.57\tD\tNew York Cattle Market.\tNew York\tNEW YORK. March 7.\t\t\nN\tImage 3 (page 4, Tallmadge Block \"Country Produce WANTED!\") is a store advertisement, not a market report; skipped. Lancaster: \"C0a80\" read as ?0@80; \"8!@9\" read as 8?@9; \"Coz.\" read as doz.; Sides price printed as \"16@12\" and transcribed as printed. Ditto marks transcribed as \". New York report is cut off at the image edge, so its bbox is approximate.",
+ "seconds": 25.26,
+ "cost": 0.00309,
+ "finish": "end_turn",
+ "usage": {
+  "prompt_tokens": 5859,
+  "completion_tokens": 5006
+ },
+ "provider": "claude-cli",
+ "error": null,
+ "model": "haiku",
+ "id": "ML_sn84024207_18700310e1",
+ "effort": "medium"
+}

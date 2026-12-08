@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t4\nR\t4\t0.80 0.23 0.96 0.47\tL\tCresco Market..\tCresco\t(Corrected twice a week.)\t\t\n\t\tShelled Corn\t\t80\t\tu\t1\n\t\tFlaxseed\t\t\t1.05@\t\tu\t1\n\t\tCloVer aeed\tper cwt\t8.00@\t\tu\t1\n\t\tBeef on foot\t\t\t2J@3\t\tu\t1\n\t\tButter\tper lb\t\t27?\t\tu\t1\n\t\tEggs\tper doc.\t20\t\tu\t1\n\t\tTimothy seed\tper cwt\t2.20@2.30\t\tu\t1\n\t\tBarley\t\t\t45@48\t\tu\t1\n\t\tLive hogs\t\t\t4.00@4.75\t\tu\t1\n\t\tButter\tper lb\t20@23\t\tu\t1\nN\t\"Butter per lb-Elgin Market\" appears to be a sub-heading or a note within the Cresco list; recorded as part of the local Cresco market. \"CloVer aeed\" is OCR error for Clover seed. \"2J@3\" for beef is likely 2 1/2 @ 3.",
+ "usage": {
+  "prompt_tokens": 2165,
+  "completion_tokens": 277,
+  "total_tokens": 2442,
+  "cost": 0.0002516,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002516,
+   "upstream_inference_prompt_cost": 0.0001685,
+   "upstream_inference_completions_cost": 8.31e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 2.12,
+ "cost": 0.0002516,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn88059319_19081020e1",
+ "extra": {},
+ "input": "ocr_text"
+}

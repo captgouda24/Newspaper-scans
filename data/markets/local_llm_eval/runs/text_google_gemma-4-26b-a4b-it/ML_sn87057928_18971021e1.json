@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 5\nR\t5\t0.331 0.088 0.51 0.361\tL\tAudubon Markets.\tAudubon\tCorrected uvery Thursday.\t\t\n\t\tWheat\t \t66 to 68c\tper bu\tu\t1\n\t\tOats\t \t14 to 15c\tper bu\tu\t1\n\t\tBarley\t \t16c\tper bu\tu\t1\n\t\tTimothy Seed\t \t90c to 95c\tper bu\tu\t1\n\t\tBye\t \t30c\tper bu\tu\t1\n\t\tButter\t \t10 to 14c\tper lb\tu\t1\n\t\tEggs\t \t12c\tper doz\tu\t1\n\t\tPotatoes\t \t40c\tper bu\tu\t1\n\t\tHogs\t \t#3.40\tper cwt\tu\t1\n\t\tCattle\t \t#4.00\tper cwt\tu\t1\nN\tOCR errors in source: \"uvery\" for \"every\", \"Cor\" for \"Oats\", \"Barlev\" for \"Barley\", \"Bye\" for \"Oats\" or \"Ry\"?, \"Esrgs\" for \"Eggs\", \"Ilogs\" for \"Hogs\".",
+ "usage": {
+  "prompt_tokens": 2838,
+  "completion_tokens": 304,
+  "total_tokens": 3142,
+  "cost": 0.000252603,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000252603,
+   "upstream_inference_prompt_cost": 0.000182835,
+   "upstream_inference_completions_cost": 6.9768e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 1.89,
+ "cost": 0.000252603,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn87057928_18971021e1",
+ "extra": {},
+ "input": "ocr_text"
+}

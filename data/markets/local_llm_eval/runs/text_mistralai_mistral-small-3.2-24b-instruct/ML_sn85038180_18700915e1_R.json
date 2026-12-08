@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\n\nN\tNo market reports found in the provided OCR text. The text appears to be an advertisement and general news content, not containing any local or distant market price listings.",
+ "usage": {
+  "prompt_tokens": 1808,
+  "completion_tokens": 40,
+  "total_tokens": 1848,
+  "cost": 0.0002154,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002154,
+   "upstream_inference_prompt_cost": 0.0002034,
+   "upstream_inference_completions_cost": 1.2e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 1.14,
+ "cost": 0.0002154,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85038180_18700915e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

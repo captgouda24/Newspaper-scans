@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.041 0.359 0.187 0.652\tL\tWe have no change to note in the home markets.\t\tWe have no change to note in the home markets.\t\t\n\t\tButter\t\t20 cents\tper lb\tu\t1\n\t\tEggs\t\t20 cents\tper doz\tu\t1\n\t\tWheat\t\t$1.10\tat the mills\tu\t1\n\t\tFlour\t\t$6.50\ta barrel\tu\t1\n\t\tFlour\t\t$1.75\ta sack\tu\t1\n\t\tCorn\t\tnot to be had\tat any price\tu\t1\n\t\tPotatoes\t\t$1\ta bushel\tu\t1\n\t\tPotatoes\t\t30 cents\ta peck\tu\t1\n\t\tGroceries, Pork and Beef\t\tat the old prices\t\tu\t1\nR\t4\t0.371 0.638 0.522 0.993\tD\tMARKETS.\tNew York\t\t\t\nR\t4\t0.371 0.638 0.522 0.993\tD\tMARKETS.\tChicago\t\t\t\nR\t4\t0.371 0.638 0.522 0.993\tD\tMARKETS.\tCincinnati\t\t\t\nR\t4\t0.371 0.638 0.522 0.993\tD\tMARKETS.\tSt. Louis\t\t\t\nR\t4\t0.371 0.638 0.522 0.993\tD\tMARKETS.\tMilwaukee\t\t\t\nN\tNo local market table; prices are in a paragraph under \"We have no change to note in the home markets.\" All distant markets are in a single column under \"MARKETS.\" heading.",
+ "usage": {
+  "prompt_tokens": 2784,
+  "completion_tokens": 428,
+  "total_tokens": 3212,
+  "cost": 0.00129224,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00129224,
+   "upstream_inference_prompt_cost": 0.00047904,
+   "upstream_inference_completions_cost": 0.0008132
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 10.92,
+ "cost": 0.00129224,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn87075001_18710217e1_R",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

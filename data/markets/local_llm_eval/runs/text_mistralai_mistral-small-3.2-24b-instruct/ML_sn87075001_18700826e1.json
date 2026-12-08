@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\n\nR\t2\t0.591 0.065 0.716 0.27\tL\tM'CONNELSVILLE MARKET.\tMcConnelsville\tAug 25, 1870\t\tnote: \"McConnelsville\" is a small town, likely local\n\t\tFLOUR\tBst family\t56 50\tper bbl\tunspecified\t1\n\t\tWHKAT\t\t1.10\tper bnhel\tunspecified\t1\n\t\tCl.KX MF.AL\t\t10.50\tper bushel\tunspecified\t1\n\t\tCORN\t\t70\tper bushel\tunspecified\t1\n\t\tOAT.S\t\t33\tper bcahel\tunspecified\t1\n\t\tHA Y\t\t10 00\tper ton\tunspecified\t1\n\t\tTIMOTHY SKKD\t\t43.50\twholesal\tunspecified\t1\n\t\tFLAX SEED\t\t1 75 to 2 00\tunspecified\t1\n\t\tBEANS\t\t1 ?0\tper uhel\tunspecified\t1\n\t\tDRIED APPLES\tSets\t\tper pnnn\tunspecified\t1\n\t\tDRIED PEACH KS\t\t2 5(\tpr bush\tunspecified\t1\n\t\tPOTATOES\t\t80 SO\tper oush\tunspecified\t1\n\t\tBUTTER\t\t25\tper ponnJ\tunspecified\t1\n\t\tEGGS\t\t12\tperdoz\tunspecified\t1\n\t\tFEATHERS\t\t75\tper lb\tunspecified\t1\n\t\tSUGAR\t\t12 to 15\tper lb\tunspecified\t1\n\t\tWHITE SUGAR\t\t14 to 17\tper lb\tunspecified\t1\n\t\tCOFFEE\t\t20 o 25\tper lb\tunspecified\t1\n\t\tTEA\t\t51 Oi) to 1 60\tper lb\tunspecified\t1\n\t\tMOLASSES\tSorg hum\t50\tper pallon\tunspecified\t1\n\t\tSI RUP\t\t1 00\tper gallon\tunspecified\t1\n\t\tLARD\t\t15 to 18\tper pound\tunspecified\t1\n\t\tSIDES\tPickfled\t15\tper lb\tunspecified\t1\n\t\tCARBON OIT\t\t35\tper gallon\tunspecified\t1\n\t\tLINSEED OIL\t\t1.35\tper pallon\tunspecified\t1\n\t\tLARD OIL\t\t2 00\tper Ration\tunspecified\t1\n\t\tCODFISH\t\t10\tper lb\tunspecified\t1\n\t\tWOOL\t\t40 to 42\tper lb\tunspecified\t1\n\t\tSOAP\tbybar\t6 'o 8\tunspecified\t1\n\t\tSAL\t\t2 00\tper bbl\tunspecified\t1\n\nR\t1\t0.472 0.051 0.618 0.346\tD\tBaltimore Live Stock Market.\tBaltimore\tAugust 18, 1870\t\tnote: Baltimore is a major city, marked as distant\nR\t3\t0.482 0.132 0.608 0.628\tD\tBaltimore Live Stock Market.\tBaltimore\tAugust 18, 1870\t\tnote: Baltimore is a major city, marked as distant\nR\t4\t0.482 0.592 0.608 0.72\tD\tNew York Market.\tNew York\tAugust 23d\t\tnote: New York is a major city, marked as distant\n\nN\tImage 1 contains fragments of non-market text (e.g., \"Gold Market\", \"COMMERCIAL\") but no local market prices. Image 3 contains distant market reports for Baltimore and New York. Image 4 contains a distant market report for New York.",
+ "usage": {
+  "prompt_tokens": 4167,
+  "completion_tokens": 966,
+  "total_tokens": 5133,
+  "cost": 0.00062643,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00062643,
+   "upstream_inference_prompt_cost": 0.00033663,
+   "upstream_inference_completions_cost": 0.0002898
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 16.33,
+ "cost": 0.00062643,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn87075001_18700826e1",
+ "extra": {},
+ "input": "ocr_text"
+}

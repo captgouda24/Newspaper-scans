@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t2\t0.591 0.065 0.716 0.27\tL\tMcCONNELSVILLE MARKET.\tMcConnelsville\tAug 25, 1870\t\t\n\t\tFLOUR\tFirst family\t$6 50\tper bbl\tu\t1\n\t\tWHEAT\tNo. ?\t$1.10\tper bushel\tu\t1\n\t\tCORN\t?\t70\tper bushel\tu\t1\n\t\tBARLEY\tSpring\t50@90\tper bushel\tu\t0\n\t\tBARLEY\tFeed\t$1.60\tper bushel\tu\t0\n\t\tOATS\t?\t33\tcents per bushel\tu\t1\n\t\tHAY\t?\t$10 00\tper ton\tu\t1\n\t\tTIMOTHY SEED\t?\t$3.50\twholesale\tu\t0\n\t\tFLAX SEED\t?\t$1 75 to 2 00\tper bushel\tu\t1\n\t\tBEANS\t?\t$1 ?0\tper bushel\tu\t0\n\t\tDRIED APPLES\t?\t?\tper pound\tu\t0\n\t\tDRIED PEACHES\t?\t$2 50\tper bushel\tu\t0\n\t\tPOTATOES\t?\t80\tper bushel\tu\t0\n\t\tBUTTER\t?\t25\tcents per pound\tu\t1\n\t\tEGGS\t?\t12\tcents per dozen\tu\t1\n\t\tFEATHERS\t?\t75\tcents per lb\tu\t1\n\t\tSUGAR\t?\t12 to 15\tcents per lb\tu\t1\n\t\tWHITE SUGAR\t?\t14 to 17\tcents per lb\tu\t1\n\t\tCOFFEE\t?\t20 @ 25\tcents per lb\tu\t1\n\t\tTEA\t?\t$1 00 to 1 60\tper lb\tu\t0\n\t\tMOLASSES\t?\t50\tcents per gallon\tu\t0\n\t\tSYRUP\t?\t$1 00\tper gallon\tu\t1\n\t\tLARD\t?\t15 to 18\tcents per pound\tu\t1\n\t\tCANDLES\t?\t20\tcents per lb\tu\t1\n\t\tSOAP\t?\t6 @ 8\tcents\tu\t0\n\t\tSALT\t?\t$2 00\tper bbl\tu\t1\n\t\tWOOL\t?\t40 to 42\tcents per lb\tu\t1\n\t\tSIDES\tPickled\t15\tcents per lb\tu\t1\n\t\tCARBON OIL\t?\t35\tcents per gallon\tu\t1\n\t\tLINSEED OIL\t?\t$1 35\tper gallon\tu\t0\n\t\tLARD OIL\t?\t$2 00\tper gallon\tu\t1\n\t\tCODFISH\t?\t10\tcents per lb\tu\t1\nR\t2\t0.472 0.051 0.618 0.346\tD\tGold Market / Baltimore Live Stock Market\tNew York; Baltimore\tAug. 24; August 18, 1870\t\t\nN\tImage 1 and image 3 overlap (same Baltimore Live Stock Market text). Image 4 is the continuation of the New York market report from image 3. McConnelsville recorded as local: a nearby town in Ohio with a weekly market price list typical of a small-town newspaper. Many prices are garbled by OCR; doubtful digits marked with ?.",
+ "usage": {
+  "prompt_tokens": 4180,
+  "completion_tokens": 825,
+  "total_tokens": 5005,
+  "cost": 0.000504024,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000504024,
+   "upstream_inference_prompt_cost": 0.000207024,
+   "upstream_inference_completions_cost": 0.000297
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 7.03,
+ "cost": 0.000504024,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87075001_18700826e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.357 0.479 0.508 0.867\tL\tCOLUMBUS MARKETS.\tColumbus\tCorrected Tuesday\t\t\n\t\tWheat\tNo. 1\t72\tper 50 lbs\tb\t1\n\t\tWheat\tNo. 2\t70\tper 50 lbs\tb\t1\n\t\tWheat\tNo. 3\t53\tper 50 lbs\tb\t1\n\t\tWheat\tRejected\t45\tper 50 lbs\tb\t1\n\t\tCorn\t\t20\tper bu\tb\t1\n\t\tOats\t\t25\tper bu\tb\t1\n\t\tBarley\t\t21@225\tper bu\tb\t1\n\t\tRye\t\t20\tper bu\tb\t1\n\t\tFlour\t\t250@300\tper 100 lbs\tb\t1\n\t\tCornmeal\t\t250@300\tper 100 lbs\tb\t1\n\t\tBuckwheat Flour\t\t5\tper 100 lbs\tb\t1\n\t\tHides\t\t50\tper 100 lbs\tb\t1\n\t\tButter\t\t58\tper lb\tb\t1\n\t\tPotatoes\t\t15@25\tper bu\tb\t1\n\t\tBeans\t\t50@200\tper bu\tb\t1\n\t\tPeas\t\t100@150\tper bu\tb\t1\n\t\tOnions\t\t50@50\tper bu\tb\t1\n\t\tFat Hogs\t\t200@210\tper 100 lbs\tb\t1\n\t\tFat Calves\t\t250@100\tper 100 lbs\tb\t1\n\t\tYearlings\t\t1000@1200\tper 100 lbs\tb\t1\n\t\tCalves\t\t400@500\tper 100 lbs\tb\t1\n\t\tSheep\t\t00\tper 100 lbs\tb\t1\n\t\tGood veal\t\t100\tper 100 lbs\tb\t1\n\t\tHams\t\t00@10\tper 100 lbs\tb\t1\n\t\tShoulders\t\t40@7\tper 100 lbs\tb\t1\n\t\tSides\t\t50@8\tper 100 lbs\tb\t1\n\t\tCorned Beef\t\t00@7\tper 100 lbs\tb\t1\n\t\tSteak\t\t12\tper 100 lbs\tb\t1\nN\t\"Fat Calves\" price range appears reversed (250@100); transcribed as printed. \"Sheep\" price is 00, likely a typo or placeholder. \"Steak\" price is unclear (SI2J), transcribed as 12.",
+ "usage": {
+  "prompt_tokens": 2035,
+  "completion_tokens": 683,
+  "total_tokens": 2718,
+  "cost": 0.0004338375,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004338375,
+   "upstream_inference_prompt_cost": 0.0002289375,
+   "upstream_inference_completions_cost": 0.0002049
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 7.34,
+ "cost": 0.0004338375,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn95073194_18790528e1",
+ "extra": {},
+ "input": "ocr_text"
+}

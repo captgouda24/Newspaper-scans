@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.29 0.467 0.454 0.807\tL\tLogan Merchants Prices Paid by Logan Merchants\tMay 21, 1908\tPrices Paid by Logan Merchants, May 21, 1908.\n\t\tButter\t\t10c\tper lb\tb\t1\n\t\tPotatoes\t\t80c\tper bu\tb\t1\n\t\tDressed Chickens\t\t12c\tper lb\tb\t1\n\t\tLive Chickens\t\t9c\tper lb\tb\t1\n\t\tEggs\t\t14c\tper doz\tb\t1\n\t\tWheat\t\t?\tper bu\tb\t1\n\t\tCorn\t\t83c\tper bu\tb\t1\n\t\tOats\t\t65c\tper bu\tb\t1\n\t\tNo. 1 Timothy hay\t\t8.00\tper ton\tb\t1\n\t\tMixed hay\t\t7.00\tper ton\tb\t1\n\t\tStraw\t\t5.00\tper ton\tb\t1\n\t\tHogs\t\t44 to 5c\tper cwt\tb\t1\n\t\tDressed hogs\t\t?\tper cwt\tb\t1\n\t\tSteers\t\t44 to 5\tper cwt\tb\t1\n\t\tHeifers\t\t4 to 5\tper cwt\tb\t1\n\t\tCows\t\t8c to 4c\tper cwt\tb\t1\n\t\tBulls\t\t8c to 4\tper cwt\tb\t1\n\t\tCalves\t\t4 to 5c\tper cwt\tb\t1\n\t\tLambs\t\t?\tper cwt\tb\t1\nN\tOCR is very noisy; many prices have missing digits (e.g., \"44 to 5c\" likely means 44 to 50 cents or similar, but transcribed as seen; \"Wheat floe\" is unreadable; \"Dressed hogs Qo\" is unreadable).",
+ "usage": {
+  "prompt_tokens": 1646,
+  "completion_tokens": 460,
+  "total_tokens": 2106,
+  "cost": 0.00039482,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00039482,
+   "upstream_inference_prompt_cost": 0.00027982,
+   "upstream_inference_completions_cost": 0.000115
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.3,
+ "cost": 0.00039482,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn85038120_19080521e1",
+ "extra": {},
+ "input": "ocr_text"
+}

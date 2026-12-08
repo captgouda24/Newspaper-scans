@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "seconds": 92.67,
+ "cost": 0.0067389,
+ "provider": "AkashML",
+ "usage": {
+  "prompt_tokens": 7861,
+  "completion_tokens": 17409
+ },
+ "text": "P\t1\nR\t1\t0.48 0.60 0.92 0.70\tL\tLocal Markets.\t\t\t\n\t\tWheat\t\t87\t\tu\t1\n\t\tMixed corn\t\t65\t\tu\t1\n\t\tYellow corn\t\t66\t\tu\t1\n\t\tWhite corn\t\t66\t\tu\t1\n\t\tMixed oats\t\t42\t\tu\t1\n\t\tWhite oats\t\t44\t\tu\t1\nR\t1\t0.48 0.02 0.92 0.31\tD\tChicago Futures.\tChicago\t\t\nR\t1\t0.48 0.32 0.92 0.57\tD\tKansas City Cash Market.\tKansas City\t\t\nN\tSkipped: Real Estate Transfers, \"Latest Grain and Live Stock Market\" article (Chicago), and Hall's Catarrh Cure ad.\nR\t2\t0.11 0.40 0.89 0.73\tL\t\t\t\t[This market is furnished by the Christie Grain Co., LePoidevin block, Frank T. McMahon, manager.]\tHeading and market place cut off above the crop; no city name visible; treated as local per rule (unsure). First visible line is a fragment continuing from a previous line.\n\t\t\t\t3.40\t\tu\t1\n\t\tCalves\t\t$3.50@7.00\t\tu\t1\n\t\tSteers\twestern\t$3.40@5.10\t\tu\t1\n\t\tCows\twestern\t$2.40@3.75\t\tu\t1\n\t\tHogs\tbulk of sales\t$5.50@5.90\t\tu\t1\n\t\tHogs\theavy\t$5.80@6.00\t\tu\t1\n\t\tHogs\tpackers and butchers\t$5.60@6.00\t\tu\t1\n\t\tHogs\tlights\t$5.10@5.80\t\tu\t1\n\t\tHogs\tpigs\t$4.00@$5.00\t\tu\t1\nR\t2\t0.11 0.74 0.89 1.00\tD\tChicago Futures.\tChicago\t\t\t\nN\tLivestock report heading not visible (crop starts mid-report); the first line fragment \"3.40\" belongs to a previous, unseen line. Chicago Futures table is cut off at the bottom (Oats row partial); distant so no rows transcribed. Left-column fragments are article text, not market reports.\nR\t3\t0.40 0.55 0.55 0.89\tD\tLATEST GRAIN AND LIVE STOCK MARKET\tChicago\tOct. 15\t\t\nR\t3\t0.40 0.89 0.55 0.91\tD\tKansas City Live Stock Market.\tKansas City\tOct. 15\t\t\nN\tImage is a page crop containing only distant city market reports (Chicago grain, Kansas City live stock); the Kansas City report is cut off at the bottom edge. No local market report present.\nR\t4\t0.72 0.55 0.99 0.63\tL\tLocal Markets.\t\t\t\t\n\t\tCorn\tMixed\t?8\t\tu\t0\n\t\tCorn\tYellow\t.66\t\tu\t1\n\t\tCorn\tWhite\t.66\t\tu\t1\n\t\tOats\tMixed\t.42\t\tu\t1\n\t\tOats\tWhite\t.44\t\tu\t1\n\t\tWheat\t\t.87\t\tu\t1\nR\t4\t0.72 0.27 0.99 0.48\tD\tChicago Markets.\tChicago\t\t\nR\t4\t0.72 0.48 0.99 0.54\tD\tKansas City Cash Market.\tKansas City\t\t\nN\tLocal town not printed under \"Local Markets.\"; mixed-corn price partly obscured. Top-right hog-receipts paragraph and left-column \"Latest Grain and Live Stock Market\" (Chicago / Kansas City) are distant/unclear and not transcribed as local.",
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84020107_19081016e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": true
+}

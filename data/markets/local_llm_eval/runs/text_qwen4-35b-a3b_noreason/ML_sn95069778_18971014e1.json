@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.477 0.603 0.672 1.0\tD\tMARKET QUOTATIONS\tChicago, Indianapolis, St. Louis, Cincinnati, Detroit, Toledo, Milwaukee, Buffalo, New York\t\t\t\nN\tOnly market content is a distant-market quotations column (Chicago, Indianapolis, St. Louis, Cincinnati, Detroit, Toledo, Milwaukee, Buffalo, New York); no local market report found.",
+ "usage": {
+  "prompt_tokens": 2275,
+  "completion_tokens": 98,
+  "total_tokens": 2373,
+  "cost": 0.00017178,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00017178,
+   "upstream_inference_prompt_cost": 0.0001365,
+   "upstream_inference_completions_cost": 3.528e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 1.95,
+ "cost": 0.00017178,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn95069778_18971014e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.29 0.467 0.454 0.807\tL\tMARKET REPORT\t\tMay 21, 1908\tPrices Paid by Logan Merchants,\t\n\t\tButter\t\t16c\t\tper lb\tb\t1\n\t\tPotatoes\t\t80c\t\tper bu\tb\t1\n\t\tDressed Chickens\t\t12c\t\tper lb\tb\t1\n\t\tLive \"\t\t9c\t\tper lb\tb\t1\n\t\tEggs\t\t14c\t\tper doz\tb\t1\n\t\tWheat\t\t95c\t\tper bu\tb\t1\n\t\tCorn\t\t85c\t\tper bu\tb\t1\n\t\tOats\t\t65c\t\tper bu\tb\t1\n\t\tNo. 1 Timothy hay\t\t8.00\t\tper ton\tb\t1\n\t\tMixed hay\t\t7.00\t\tper ton\tb\t1\n\t\tStraw\t\t5.00\t\tper ton\tb\t1\n\t\tHogs\t\t4½ to 5c\t\tper lb\tb\t1\n\t\tDressed hogs\t\t6½c\t\tper lb\tb\t1\n\t\tSteers\t\t4½ to 5½c\t\tper lb\tb\t1\n\t\tHeifers\t\t4 to 5c\t\tper lb\tb\t1\n\t\tCows\t\t3c to 4c\t\tper lb\tb\t1\n\t\tBulls\t\t3c to 4c\t\tper lb\tb\t1\n\t\tCalves\t\t4 to 5c\t\tper lb\tb\t1\n\t\tLambs\t\t6½c\t\tper lb\tb\t1\nN\tNo distant market reports. The report is local as it lists prices paid by Logan Merchants in Logan, with a date of May 21, 1908, and includes a variety of local farm produce and livestock.",
+ "usage": {
+  "prompt_tokens": 1648,
+  "completion_tokens": 449,
+  "total_tokens": 2097,
+  "cost": 0.0005166,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005166,
+   "upstream_inference_prompt_cost": 0.0002472,
+   "upstream_inference_completions_cost": 0.0002694
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 7.35,
+ "cost": 0.0005166,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn85038120_19080521e1",
+ "extra": {}
+}

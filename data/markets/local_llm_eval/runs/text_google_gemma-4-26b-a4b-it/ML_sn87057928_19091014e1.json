@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.75 0.85 0.95 0.98\tL\tBring In Your Poultry—Highest Prices Paid\t\tE. Bilbarz & Son\tlocal dealer buying poultry\nN\tRetail ad for coats and poultry buying notice.",
+ "usage": {
+  "prompt_tokens": 1282,
+  "completion_tokens": 64,
+  "total_tokens": 1346,
+  "cost": 6.75675e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 6.75675e-05,
+   "upstream_inference_prompt_cost": 5.71131e-05,
+   "upstream_inference_completions_cost": 1.04544e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Darkbloom",
+ "finish": "stop",
+ "seconds": 0.92,
+ "cost": 6.75675e-05,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn87057928_19091014e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 3\nN\tNo market reports in this issue. Page 3's distant hint is only city names (Kansas City, St. Louis) appearing in a railroad/passenger article and a dry-goods ad, not a market report.",
+ "usage": {
+  "prompt_tokens": 2955,
+  "completion_tokens": 515,
+  "total_tokens": 3470,
+  "cost": 0.0003627,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003627,
+   "upstream_inference_prompt_cost": 0.0001773,
+   "upstream_inference_completions_cost": 0.0001854
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 461,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 6.68,
+ "cost": 0.0003627,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85032573_18740423e1_R",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\n\nR\t2\t0.834 0.146 1.0 0.534\tL\tASHTABULA MARKETS.\tAshtabula\tJan. 1880\tDEALERS PAY THE FOLLOWING PRICES.\t\tnote: \"TELEGRAPH OFFICE\" may imply distant but heading suggests local\n\t\tApples, dried\t\t0.05\tper lb\tb\t1\n\t\tButter\t\t0.20\tper lb\tb\t1\n\t\tBeans\t\t0.00\tper bu\tb\t0\n\t\tCheese\t\t0.00\tper lb\tb\t0\n\t\tCorn, shelled\t\t0.00\tper bu\tb\t0\n\t\tEggs\t\t0.00\tper doz\tb\t0\n\t\tBran\t\t0.00\tper cwt\tb\t0\n\t\tOats\t\t0.00\tper bu\tb\t0\n\t\tPotatoes\t\t0.00\tper bu\tb\t0\n\t\tPeaches, dried\t\t0.00\tper lb\tb\t0\n\t\tVinegar\t\t0.00\tper gal\tb\t0\n\t\tChestnuts\t\t0.00\tper bu\tb\t0\n\t\tHickorynuts\t\t0.00\tper bu\tb\t0\n\t\tChickens, dressed\t\t0.00\tper pound\tb\t0\n\t\tTurkeys\t\t0.00\t\t0\t0\n\t\tApples, dried\t\t0.05\tper lb\ts\t1\n\t\tButter\t\t0.20 to 0.34\tper lb\ts\t1\n\t\tBeans\t\t0.00\tper bu\ts\t0\n\t\tBran\t\t0.09\tper cwt\ts\t1\n\t\tChop feed\t\t0.00\tper cwt\ts\t0\n\t\tCorn Meal\t\t0.130\tper cwt\ts\t1\n\t\tCheese\t\t0.15\tper lb\ts\t1\n\t\tEggs\t\t0.14\tper doz\ts\t1\n\t\tCorn, In the ear\t\t0.60\tper bu\ts\t1\n\t\tOysters Standards\t\t0.00\t\t0\t0\n\t\tOysters Selects\t\t0.45\t\t0\t0\n\t\tOysters Bulks\t\t0.30\t\t0\t0\n\t\tFlour, Peerless\t\t1.30\tper sack\ts\t1\n\t\tFlour, Mich, white wheat\t1.90\tper sack\ts\t1\n\t\tFlour, Surprise\t\t2.40\tper sack\ts\t1\n\t\tFlour, Denver Col.W.W\t2.30\tper sack\ts\t1\n\t\tFlour, XXX, W.W\t\t0.00\tper sack\ts\t0\n\t\tFlour, XX\t\t1.50\tper sack\ts\t1\n\t\tFlour, Buckeye\t\t1.55\tper sack\ts\t1\n\t\tFlour, Ohio Mills, A, white\t1.80\tper sack\ts\t1\n\t\tFlour, Ohio Mills, X A Amber\t1.75\tper sack\ts\t1\n\t\tFlour, Ohio Mills, A Amber\t1.70\tper sack\ts\t1\n\t\tFlour, Ohio Mills, Graham\t0.60\tper sack\ts\t1\n\t\tFlour, New Era, Ohio Mills\t0.00\tper sack\ts\t0\n\t\tMeal, Ohio Mills, bolted\t0.30\tper sack\ts\t1\n\t\tMiddlings\t\t1.15\tper cwt\ts\t1\n\t\tPotatoes\t\t0.50\tper bu\ts\t1\n\t\tLard\t\t0.09\tper lb\ts\t1\n\t\tPeaches, dried\t\t0.15\tper lb\ts\t1\n\t\tSalt\t\t1.00\tper bbl\ts\t1\n\t\tVinegar\t\t0.20\tper gal\ts\t1\n\t\tChickens, dressed\t\t0.10\tper pound\ts\t1\n\t\tTurkeys\t\t0.12\tper pound\ts\t1\n\t\tMiddlings\t\t20.00\tper ton\tw\t1\n\t\tCorn Meal\t\t24.00\tper ton\tw\t1\n\t\tCorn Meal\t\t4.00\tper ton\tw\t1\n\t\tCorn\t\t0.50\tper bushel\tw\t1\n\t\tOats\t\t0.00\tper bu\tw\t0\n\nN\tNote: \"TELEGRAPH OFFICE\" in heading may suggest distant reporting, but \"ASHTABULA MARKETS\" implies local prices. Also, some prices are unreadable (marked with 0).",
+ "usage": {
+  "prompt_tokens": 2999,
+  "completion_tokens": 1142,
+  "total_tokens": 4141,
+  "cost": 0.000453325,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000453325,
+   "upstream_inference_prompt_cost": 0.000224925,
+   "upstream_inference_completions_cost": 0.0002284
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 14.27,
+ "cost": 0.000453325,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn88078580_18800213e1",
+ "extra": {},
+ "input": "ocr_text"
+}

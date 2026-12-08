@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.581 0.346 0.727 0.71\tL\tWICHITA MARKETS.\tWichita\t\t\t\n\t\tLive Stock.\tShipping steers\t\t$5 00@$5 50\t\t1\n\t\tLive Stock.\tButchers' steers\t\t3 25@$5 00\t\t1\n\t\tLive Stock.\tFat cows and heifers\t\t3 25@$4 00\t\t1\n\t\tLive Stock.\tFat shipping hogs, best\t\t4 00@$4 40\t\t1\n\t\tLive Stock.\tStock and feeding hogs\t\t4 00@$4 40\t\t1\n\t\tLive Stock.\tSheep\t\t3 00@$3 50\t\t1\n\t\tProduce.\tPotatoes, per bu.\tWholesale\t80\tper bu\t1\n\t\tProduce.\tPotatoes, per bu.\tRetail\t1 00\tper bu\t1\n\t\tProduce.\tPotatoes, new, per peck\tWholesale\t12½\tper peck\t1\n\t\tProduce.\tPotatoes, new, per peck\tRetail\t15\tper peck\t1\n\t\tProduce.\tButter\tWholesale\t12@18\tper lb\t1\n\t\tProduce.\tButter\tRetail\t18@20\tper lb\t1\n\t\tProduce.\tCheese\tWholesale\t6\tper lb\t1\n\t\tProduce.\tCheese\tRetail\t8\tper lb\t1\n\t\tProduce.\tChickens, per lb.\t\t3 50\teach\t1\n\t\tProduce.\tChickens, per dozen\t\t13½\tper doz\t1\n\t\tProduce.\tS. C. Hams\t\t12\t\t1\n\t\tProduce.\tS. C. Hams\t\t15\t\t1\n\t\tProduce.\tS. C. Bk. Bacon\t\t10½\t\t1\n\t\tProduce.\tS. C. Bk. Bacon\t\t12½\t\t1\n\t\tProduce.\tD. S. Sides\t\t9½\t\t1\n\t\tProduce.\tD. S. Sides\t\t12\t\t1\n\t\tProduce.\tShoulders\t\t8\t\t1\n\t\tProduce.\tShoulders\t\t12½\t\t1\n\t\tProduce.\tLard\t\t9½\t\t1\n\t\tProduce.\tLard\t\t1 20\t\t1\n\t\tProduce.\tCorn meal\t\t1 00\tper cwt\t1\n\t\tProduce.\tCorn meal\t\t3 50\tper cwt\t1\n\t\tProduce.\tFlour, high patent\t\t2 65@2 90\tper bbl\t1\n\t\tProduce.\tFlour, patent\t\t2 45@2 65\tper bbl\t1\n\t\tProduce.\tFlour, XXXX\t\t2 00\tper bbl\t1\n\t\tProduce.\tFlour XXX\t\t2 00\tper bbl\t1\n\t\tProduce.\tChop feed\t\t80@1 00\tper cwt\t1\n\t\tProduce.\tBran\t\t90\tper cwt\t1\n\t\tProduce.\tShorts\t\t90\tper cwt\t1\n\t\tGrain.\tMilling wheat\t\t90@95\tper bu\t1\n\t\tGrain.\tShipping wheat\t\t50@75\tper bu\t1\n\t\tGrain.\tCorn\t\t31@32\tper bu\t1\n\t\tGrain.\tOats\t\t28@30\tper bu\t1\n\t\tGrain.\tCorn, pure white\t\t35@40\tper bu\t1\nR\t1\t0.585 0.643 0.72 0.752\tD\tKansas City Live Stock.\tKansas City\t\t\t\nR\t1\t0.585 0.712 0.72 0.817\tD\tSt. Louis Grain and Produce.\tSt. Louis\t\t\t\nR\t1\t0.585 0.777 0.72 0.897\tD\tChicago Grain and Produce.\tChicago\t\t\t\nR\t1\t0.585 0.857 0.72 0.967\tD\tChicago Live Stock.\tChicago\t\t\t\nN\tAll distant markets (Kansas City, St. Louis, Chicago) are correctly marked as distant per rules. Local Wichita Markets report is fully transcribed.",
+ "usage": {
+  "prompt_tokens": 4990,
+  "completion_tokens": 1104,
+  "total_tokens": 6094,
+  "cost": 0.0030399,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0030399,
+   "upstream_inference_prompt_cost": 0.0009423,
+   "upstream_inference_completions_cost": 0.0020976
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 34.87,
+ "cost": 0.0030399,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn83045705_18840607e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

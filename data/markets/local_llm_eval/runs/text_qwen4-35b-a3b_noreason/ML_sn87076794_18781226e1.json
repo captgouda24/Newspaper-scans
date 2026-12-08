@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t3\t0.577 0.0 0.708 0.252\tL\tTIFFIN MARKETS.\tTiffin\tCorrected weekly by business men.\t\t\n\t\tGrain and Seed\tWheat\tNo. 2\t?\tper bu\tu\t0\n\t\tGrain and Seed\tWheat\tNew\t?\tper bu\tu\t0\n\t\tGrain and Seed\tOats\t?\t20\tper bu\tu\t0\n\t\tGrain and Seed\tCorn Shell\t?\t?\tper bu\tu\t0\n\t\tGrain and Seed\tCorn\tEars\t30\tper bu\tu\t0\n\t\tGrain and Seed\tRye\t?\t?\tper bu\tu\t0\n\t\tGrain and Seed\tClover Seed\t?\t?\tper lb\tu\t0\n\t\tGrain and Seed\tTimothy Seed\t?\t?\tper lb\tu\t0\n\t\tGrain and Seed\tBarley\t?\t1 or ?\tper bu\tu\t0\n\t\tProduce and Provisions\tLard\t?\t?\tper lb\tu\t0\n\t\tProduce and Provisions\tButter\t?\t12\tper lb\tu\t0\n\t\tProduce and Provisions\tEggs\t?\t?\tper dz\tu\t0\n\t\tProduce and Provisions\tFlour\t?\t?\tper bbl\tu\t0\n\t\tProduce and Provisions\tHams\t?\t14\tper lb\tu\t0\n\t\tProduce and Provisions\tShoulders\t?\t?\tper lb\tu\t0\n\t\tProduce and Provisions\tBacon\t?\t?\tper lb\tu\t0\n\t\tProduce and Provisions\tPoultry\tChickens\t?\tper ?\tu\t0\n\t\tProduce and Provisions\tPoultry\tTurkeys\t?\tper ?\tu\t0\n\t\tProduce and Provisions\tPoultry\tGeese\t?\t?\tu\t0\nN\tSevere OCR degradation: most prices in the Tiffin Markets table are unreadable; only a few digits (20, 30, 12, 14) are legible. Image 2 repeats the same produce table and adds a Philadelphia Live Stock Market report (distant, receipts 3,017 head cattle, hogs, sheep) which is noted but not transcribed as local. Image 1 is general news with a brief New York gold quotation mention.",
+ "usage": {
+  "prompt_tokens": 3600,
+  "completion_tokens": 548,
+  "total_tokens": 4148,
+  "cost": 0.00041328,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00041328,
+   "upstream_inference_prompt_cost": 0.000216,
+   "upstream_inference_completions_cost": 0.00019728
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 6.02,
+ "cost": 0.00041328,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87076794_18781226e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

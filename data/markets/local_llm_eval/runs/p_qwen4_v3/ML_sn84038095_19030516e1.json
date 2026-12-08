@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t10 10\nR\t1\t0.50 0.07 0.70 0.13\tL\tDenison Local Markets.\tDenison\t\t\t\n\t\tWheat\t\t55c\t\t\t1\n\t\tHogs\t\t6.00\t\t\t1\n\t\tCorn\t\t34\t\t\t1\n\t\tEggs\t\t13\t\t\t1\n\t\tOats\t\t27c\t\t\t1\n\t\tButter\t\t11\t\t\t1\nR\t2\t0.51 0.13 0.67 0.42\tD\tLatest Chicago Markets.\tChicago\tMay 15, 1903\t\tFurnished by Weare Commission Co. through R. E. Grason, Mgr. Denison Office.\nN\tImage 2 repeats the same column; the local heading appears only in image 1. Chicago report is a big-city market, so its many price lines are omitted as distant.",
+ "usage": {
+  "prompt_tokens": 2757,
+  "completion_tokens": 6483,
+  "total_tokens": 9240,
+  "cost": 0.0024993,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0024993,
+   "upstream_inference_prompt_cost": 0.00016542,
+   "upstream_inference_completions_cost": 0.00233388
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6263,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 32.79,
+ "cost": 0.0024993,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84038095_19030516e1",
+ "extra": {},
+ "prompt": "v3",
+ "per_zoom": false
+}

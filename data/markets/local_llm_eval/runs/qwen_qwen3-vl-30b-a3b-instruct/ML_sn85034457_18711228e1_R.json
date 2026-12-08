@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3 4\nR\t3\t0.172 0.722 0.341 0.985\tD\tCHICAGO GRAIN\tChicago\t\t\t\nR\t3\t0.295 0.294 0.462 0.54\tL\tEATON MARKET.\tEaton\tDec. 28, 1871\t\t\n\t\tFLOUR\tper bbl\t6 50\tper bbl\tb\t1\n\t\tPotatoes\tper bushel\t1 23\tper bushel\tb\t1\n\t\tWheat\tper do\t1 23\tper do\tb\t1\n\t\tCorn\tper do\t25\tper do\tb\t1\n\t\tClover Seed\tper do\t6 20\tper do\tb\t1\n\t\tButter\tper lb\t18\tper lb\tb\t1\n\t\tLard\tper lb\t7\tper lb\tb\t1\n\t\tEggs\tper doz\t25\tper doz\tb\t1\n\t\tMolasses\tper quart\t20\tper quart\tb\t1\n\t\tNew Orleans\tper do\t25\tper do\tb\t1\n\t\tSugar\tper lb\t30@25\tper lb\tb\t1\n\t\tCorn Meal\tper lb\t1 25@16 1/4\tper lb\tb\t1\n\t\tTea\tper lb\t1 60@2 00\tper lb\tb\t1\n\t\tSalt\tper bbl\t3 00\tper bbl\tb\t1\n\t\tMackerel, single\tper do\t10@16\tper do\tb\t1\n\t\tWhite fish, single\tper do\t2 00\tper do\tb\t1\n\t\tHay\tper ton\t12 1/2\tper ton\tb\t1\n\t\tChickens\tper doz\t75@3 00\tper doz\tb\t1\n\t\tDucks\tper doz\t3 00\tper doz\tb\t1\n\t\tFLOUR\tper bbl\t6 75\tper bbl\ts\t1\n\t\tPotatoes\tper bushel\t80\tper bushel\ts\t1\n\t\tWheat\tper do\t1 23\tper do\ts\t1\n\t\tCorn\tper do\t25\tper do\ts\t1\n\t\tClover Seed\tper do\t6 20\tper do\ts\t1\n\t\tButter\tper lb\t20\tper lb\ts\t1\n\t\tLard\tper lb\t10\tper lb\ts\t1\n\t\tEggs\tper doz\t25\tper doz\ts\t1\n\t\tMolasses\tper quart\t20\tper quart\ts\t1\n\t\tNew Orleans\tper do\t25\tper do\ts\t1\n\t\tSugar\tper lb\t30@25\tper lb\ts\t1\n\t\tCorn Meal\tper lb\t1 25@16 1/4\tper lb\ts\t1\n\t\tTea\tper lb\t1 60@2 00\tper lb\ts\t1\n\t\tSalt\tper bbl\t3 00\tper bbl\ts\t1\n\t\tMackerel, single\tper do\t10@16\tper do\ts\t1\n\t\tWhite fish, single\tper do\t2 00\tper do\ts\t1\n\t\tHay\tper ton\t12 1/2\tper ton\ts\t1\n\t\tChickens\tper doz\t75@3 00\tper doz\ts\t1\n\t\tDucks\tper doz\t3 00\tper doz\ts\t1\n\t\tTurkeys\tper doz\t14 00\tper doz\ts\t1\nR\t4\t0.426 0.473 0.591 0.899\tD\tCHICAGO GRAIN\tChicago\t\t\t\nN\tImages 1 and 3 contain distant market reports for Chicago, New York, Cincinnati, St. Louis, Milwaukee, and Toledo. Image 2 contains a local market report for Eaton. The report in Image 1 is labeled \"CINCINNATI MARKETS\" but is from the Daily Enquirer of Wednesday, Dec. 12th, which is a distant report for Cincinnati. The report in Image 2 is a local market report for Eaton. The report in Image 3 is a distant report for Chicago, New York, Cincinnati, St. Louis, Milwaukee, and Toledo.",
+ "usage": {
+  "prompt_tokens": 3646,
+  "completion_tokens": 1028,
+  "total_tokens": 4674,
+  "cost": 0.0011637,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0011637,
+   "upstream_inference_prompt_cost": 0.0005469,
+   "upstream_inference_completions_cost": 0.0006168
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 19.86,
+ "cost": 0.0011637,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn85034457_18711228e1_R",
+ "extra": {}
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "\n\nP\t2 3 4\nR\t2\t0.431 0.387 0.566 0.715\tL\tMARKET REPORT. CORRECTED WEEKLY BY A. R. YOST. PRODUCE.\tSomerset\t\tButter price inferred from \"Butt tut B S 25\"\t1\n\t\tButter\t\t25\tper lb\tu\t1\n\t\tEggs\t\t22\tper doz\tu\t1\n\t\tPotatoes\t\t70\tper bush\tu\t1\n\t\tOnions\t\t100\tper bush\tu\t1\n\t\tLard\t\t7\tper lb\tu\t1\n\t\tFeathers\t\t65\tper lb\tu\t1\n\t\tRags\t\t3\tper lb\tu\t1\n\t\tCountry Soap\t\t50\tper lb\tu\t1\n\t\tWhite Beans\t\t200\tper bush\tu\t1\n\t\tBeeswax\t\t25\tper lb\tu\t1\n\t\tHogs Round\t\t8\tper cwt\tu\t1\n\t\tHams\t\t11\tper cwt\tu\t1\n\t\tShoulders\t\t6.7\tper cwt\tu\t1\n\t\tSides\t\t7\tper cwt\tu\t1\nR\t2\t0.431 0.387 0.566 0.715\tL\tSomerset Grain Market. CORRECTED BY ARNOLD A HELSER.\tSomerset\t\t\t1\n\t\tOld Wheat\t\t91.25\tper bush\tu\t1\n\t\tNew Wheat\t\t1.25\tper bush\tu\t1\n\t\tCorn\t\t35; 45\tper bush\tu\t1\n\t\tRye\t\t50\tper bush\tu\t1\n\t\tOats\t\t25\tper bush\tu\t1\n\t\tTimothy Seed\t\t3.00\tper bush\tu\t1\n\t\tFlax Seed\t\t81.25\tper bush\tu\t1\nR\t2\t0.431 0.387 0.566 0.715\tD\tStock Market.\tPittsburg\tNovember 26\t\t1\nN\tOCR text is very noisy; Somerset market inferred from context of ads and Grain Market on same page; Pittsburgh is a distant market; prices in Produce/Grain sections are transcribed as best as possible from OCR.",
+ "usage": {
+  "prompt_tokens": 2860,
+  "completion_tokens": 8491,
+  "total_tokens": 11351,
+  "cost": 0.00240875,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00240875,
+   "upstream_inference_prompt_cost": 0.000286,
+   "upstream_inference_completions_cost": 0.00212275
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7936,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 79.05,
+ "cost": 0.00240875,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn85038088_18731128e1",
+ "extra": {},
+ "input": "ocr_text"
+}

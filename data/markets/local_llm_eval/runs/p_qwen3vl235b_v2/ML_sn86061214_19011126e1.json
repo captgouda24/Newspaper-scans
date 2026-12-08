@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t8\nR\t8\t0.54 0.423 0.833 1.0\tD\tCHICAGO LIVE STOCK MARKET.\tChicago\t\t\t\nR\t8\t0.54 0.423 0.833 1.0\tD\tCHICAGO PRODUCE MARKET.\tChicago\t\t\t\nR\t8\t0.54 0.423 0.833 1.0\tD\tNEW YORK BUTTER AND EGG MARKET.\tNew York\t\t\t\nR\t8\t0.54 0.423 0.833 1.0\tD\tPEORIA PRODUCE MARKET.\tPeoria\t\t\t\nR\t8\t0.54 0.423 0.833 1.0\tD\tSt. LOUIS PRODUCE MARKET.\tSt. Louis\t\t\t\nR\t8\t0.54 0.423 0.833 1.0\tD\tNEW YORK PRODUCE MARKET.\tNew York\t\t\t\nR\t8\t0.54 0.423 0.833 1.0\tL\tOTTUMWA MARKETS.\tOttumwa\t\t\t\n\t\tLive Stock and Poultry\t\t5.50\tper cwt\tb\t1\n\t\tLive Stock and Poultry\t\t5.35\tper cwt\tb\t1\nN\tAll markets except Ottumwa are distant (Chicago, New York, Peoria, St. Louis). Ottumwa is local per rule: it's the paper's own town. Prices for live stock and poultry are listed without grade; side is buying per context.",
+ "usage": {
+  "prompt_tokens": 2012,
+  "completion_tokens": 372,
+  "total_tokens": 2384,
+  "cost": 0.00102372,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00102372,
+   "upstream_inference_prompt_cost": 0.00031692,
+   "upstream_inference_completions_cost": 0.0007068
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 11.53,
+ "cost": 0.00102372,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn86061214_19011126e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

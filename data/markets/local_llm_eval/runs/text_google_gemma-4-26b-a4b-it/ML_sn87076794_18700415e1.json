@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2 2 4\nR\t2\t0.48 0.67 0.61 0.97\tL\tTIFFIN MARKETS.\tTiffin\tApril 13, 1870\t\t\n\t\tApples, green\t \t?\tper\tu\t1\n\t\tApples, dried\t \t?\tper\tu\t1\n\t\tButter\t \t?\tper\tu\t1\n\t\tEggs, Med.\t \t?\tper\tu\t1\n\t\tFlour, flock, per barrel\t \t5\tper\tu\t1\n\t\tHay, onions, dry\t \t1.1\tper\tu\t1\n\t\tHogs, dressed\t \t?\tto\t?\tu\t1\n\t\tHogs, live\t \t?\tto\t?\tu\t1\n\t\tLakh\t \t12\tto\t11\tper\tu\t1\n\t\tOnions\t \t?\tto\t?\tu\t1\n\t\tPotatoes\t \t27\tto\t41\tper\tu\t1\n\t\tMiddlings\t \t1.41\tper\tu\t1\n\t\tSalt, coarse\t \t?\tper\tbbl\tu\t1\n\t\tHay, corn, per bid\t \t?\tper\tu\t1\n\t\tOats, fine, per sack\t \t1\tto\t2\tper\tu\t1\n\t\tSheep, lambs\t \t?\tto\t7.7\tper\tu\t1\n\t\tChickens\t \t?\tto\t?\tu\t1\n\t\tHogs, in cwt\t \t1\tper\tu\t1\n\t\tWater lime, per bbl\t \t2\tto\t3\tper\tu\t1\n\t\tWheat, fine\t \t?\tper\tu\t1\n\t\tMeats, pork, front\t \t?\tper\tu\t1\n\t\tMeats, beef, bind\t \t?\tper\tu\t1\n\t\tHams\t \t?\tto\t?\tu\t1\n\t\tChickens\t \t?\tto\t1\tper\tu\t1\n\t\tPoultry, turkeys\t \t?\tper\tu\t1\n\t\tGrain, Barley\t \t?\tper\tu\t1\n\t\tGrain, Oats\t \t?\tper\tu\t1\n\t\tGrain, Flax\t \t?\tper\tu\t1\n\t\tGrain, Timothy\t \t?\tper\tu\t1\n\t\tGrain, Wheat\t \t?\tper\tu\t1\n\t\tWool\t \t?\tper\tu\t1\nR\t2\t0.55 0.74 0.61 0.74\tL\tBELLEVUE MARKETS.\tBellevue\tCorrected Weekly by Higbee & Co.\t\t\n\t\tFlour, 1st quality\t \t44\tper\tu\t1\n\t\tFlour, 2nd quality\t \t44\tper\tu\t1\n\t\tWheat, per bus.\t \t?\tper\tbu\t1\n\t\tCorn, old\t \t?\tper\tu\t1\n\t\tCorn, new\t \t?\tper\tu\t1\n\t\tOats\t \t?\tper\tu\t1\n\t\tRye\t \t?\tper\tu\t1\n\t\tBarley\t \t?\tper\tu\t1\n\t\tMiddlings, per lon\t \t?\tper\tu\t1\n\t\tHay, corn\t \t?\tper\tu\t1\n\t\tHay, clover\t \t?\tper\tu\t1\n\t\tHay, Timothy\t \t?\tper\tu\t1\nR\t2\t0.5 0.1 0.7 0.3\tD\tN. Y. LIVE STOCK MARKET.\tNew York\tApril 13, 1870\t\t\nN\tImage 1 and 2 contain overlapping/duplicate OCR of Tiffin Markets. Image 4 is a duplicate of Image 2.",
+ "usage": {
+  "prompt_tokens": 5845,
+  "completion_tokens": 907,
+  "total_tokens": 6752,
+  "cost": 0.000734204,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000734204,
+   "upstream_inference_prompt_cost": 0.000489314,
+   "upstream_inference_completions_cost": 0.00024489
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 2.22,
+ "cost": 0.000734204,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn87076794_18700415e1",
+ "extra": {},
+ "input": "ocr_text"
+}

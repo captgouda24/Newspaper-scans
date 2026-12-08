@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 1 1\nR\t1\t0.81 0.12 0.95 0.40\tD\tKansas City Live Stock.\tKansas City\tNov. 18\t\t\nR\t1\t0.81 0.40 0.95 0.44\tD\tChicago Live Stock.\tChicago\tNov. 19\t\t\nR\t1\t0.81 0.44 0.95 0.48\tD\tKansas City grain market.\tKansas City\tNov. 19\t\t\nR\t1\t0.81 0.48 0.95 0.55\tD\tChicago Grain and Provisions.\tChicago\t\t\nR\t1\t0.81 0.55 0.95 0.58\tD\tSt. Louis Grain.\tSt. Louis\tNov. 18\t\t\nR\t1\t0.81 0.58 0.95 0.66\tD\tKansas City Produce.\tKansas City\tNov. 19\t\t\nN\tAll market reports on this page are for distant cities (Kansas City, Chicago, St. Louis); no local market report is present.",
+ "usage": {
+  "prompt_tokens": 3529,
+  "completion_tokens": 6479,
+  "total_tokens": 10008,
+  "cost": 0.00254418,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00254418,
+   "upstream_inference_prompt_cost": 0.00021174,
+   "upstream_inference_completions_cost": 0.00233244
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6208,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 31.04,
+ "cost": 0.00254418,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82015080_18921130e1",
+ "extra": {},
+ "prompt": "v3",
+ "per_zoom": false
+}

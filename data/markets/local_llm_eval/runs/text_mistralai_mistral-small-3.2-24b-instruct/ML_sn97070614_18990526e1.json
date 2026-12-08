@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\n\nR\t1\t0.039 0.672 0.224 0.975\tL\tOWOSSO MARKETS.\tCORRECTED KVKRY FRIDAY MORNINO.\tOwosso\t\tQuoted by J. H. Copas  Sons.\tnote: \"KVKRY\" likely \"CORRECTED\" with OCR error\n\t\tButter\t\t10 to 13\tper lb\tunspecified\t1\n\t\tButter\t\t11\tper lb\tunspecified\t1\n\t\tHogs\t\t25 to ?\tper lb\tunspecified\t0\n\t\tPotatoes\t\t72\tper bu\tunspecified\t1\n\t\tOats\t\t72\tper bu\tunspecified\t1\n\t\tWheat, red\t\t78\tper bu\tunspecified\t1\n\t\tWheat, white\t\t58 to 60\tper bu\tunspecified\t1\n\t\tRye\t\t80 to 80\tper bu\tunspecified\t1\n\t\tBeans\t\tJones\tper bu\tunspecified\t1\n\t\tCorn, shelled\t\tat\tper bu\tunspecified\t0\n\t\tCorn, in ear\t\ttheir\tper bu\tunspecified\t0\n\t\tHay, prime, No. 1\t\t8.00 to 9.00\tunspecified\t1\n\t\tHay, No. 3\t\t6.00 to 7.00\tunspecified\t1\n\t\tTimothy, No. 1\t\t7.00\tunspecified\t1\n\t\tChoice alstke mixed r\t\t8.00 to 8.00\tunspecified\t1\n\t\tBaled bay\t\t11.00 extra\tunspecified\t1\n\t\tStraw\t\t8.00\tunspecified\t1\n\t\tHogs, live\t\t8.60 to 8.75\tper cwt\tunspecified\t1\n\t\tHogs, dressed\t\t4.86 to 4.60\tunspecified\t0\n\t\tBeef, live\t\t3.00 to 4.00\tunspecified\t1\n\t\tMutton, alive\t\t3.60 to 5.00\tunspecified\t1\n\t\tSpring Chickens, live\t\t6c to 7c\tunspecified\t1\n\t\tSpring Chickens, dressed\t\t80 to 80\tunspecified\t1\n\t\tFowls\t\t6 to 70\tunspecified\t1\n\nR\t2\t0.361 0.573 0.539 0.824\tD\tMichigan Central Stock  Yards\tDetroit\tMay 2tli\t\tnote: \"May 2tli\" likely \"May 26th\" with OCR error\n\t\tprime steers and heifers\t\t4.75 5.5\tunspecified\t0\n\t\thandy butchers\t\t4.20 4.60\tunspecified\t0\n\t\tcommon\t\t3.00 4.00\tunspecified\t0\n\t\tcanners' cows\t\t3.50 3.00\tunspecified\t0\n\t\tstackers and feeders\t\t3.00 4.50\tunspecified\t0\n\t\tMilch cows\t\t40.00 45.00\tunspecified\t0\n\t\tcalves\t\t5.50 5.75\tunspecified\t0\n\t\tprime lambs\t\t5.00 5.50\tunspecified\t0\n\t\tmixed\t\t3.50 4.60\tunspecified\t0\n\t\tculls\t\t3.50 3.00\tunspecified\t0\n\t\tprime mediums\t\t3.85 3.87\tunspecified\t0\n\t\tYorkers\t\t3.50 3.85\tunspecified\t0\n\t\tpigs\t\t3.65 3.70\tunspecified\t0\n\t\troughs\t\t3.15 3.30\tunspecified\t0\n\t\tstags one-third off\t\tunspecified\tunspecified\t0\n\t\tcrippien\t\tunspecified\tunspecified\t0\n\nN\tnote: \"alstke\" likely \"alfalfa\" with OCR error; \"canners' cows\" may be \"canners' cows\" or similar; \"crippien\" likely \"cripples\" with OCR error",
+ "usage": {
+  "prompt_tokens": 2477,
+  "completion_tokens": 1057,
+  "total_tokens": 3534,
+  "cost": 0.000397175,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000397175,
+   "upstream_inference_prompt_cost": 0.000185775,
+   "upstream_inference_completions_cost": 0.0002114
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 18.93,
+ "cost": 0.000397175,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn97070614_18990526e1",
+ "extra": {},
+ "input": "ocr_text"
+}

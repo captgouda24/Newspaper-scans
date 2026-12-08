@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.75 0.27 0.87 0.41\tL\tMARKETS.\tHillsdale\tMarch 19, 1877.\tCorrected every Monday by E. A. Norris.\t\n\tFLOUR\twhite wheat\t$7 00@\t\tu\t1\n\tFLOUR\tred wheat\t6 50@ 7 00\t\tu\t1\n\tWHEAT\tExtra White\t1 40@ 1 50\t\tu\t1\n\tWHEAT\tNo. 1 White\t1 35@ 1 45\t\tu\t1\n\tWHEAT\tNo. 2 White\t1 35@\t\tu\t1\n\tWHEAT\tAmber\t1 30@\t\tu\t1\n\tWHEAT\tAmber No. 2\t1 20@\t\tu\t1\n\tWOOL\t\t30@ 40\t\tu\t1\n\tBUCKWHEAT\t\t@ 80\t\tu\t1\n\tBUCKWHEAT\tFlour\t@ 8 00\t\tu\t1\n\tOATS\t\t35@ 38\t\tu\t1\n\tCORN\tShelled\t50@ 54\t\tu\t1\n\tCORN\tEars\t25@ 30\t\tu\t1\n\tRYE\t\t@ 2\t\tu\t1\n\tTIMOTHY SEED\t\t@ 2\t\tu\t1\n\tCLOVER SEED\t\t8 00@ 8 25\t\tu\t1\n\tBEANS\t\t1 00@ 2 00\t\tu\t1\n\tPOTATOES\tHillsdale co.\t1 00@ 1 15\t\tu\t1\n\tPOTATOES\tfrom abroad\t85@\t\tu\t1\n\tPORK\tDressed\t5 50@ 6 00\t\tu\t1\n\tPORK\tLive\t4 00@ 5\t\tu\t1\n\tBUTTER\t\t12@ 17\t\tu\t1\n\tLARD\t\t10@ 11\t\tu\t1\n\tTALLOW\t\t7@\t\tu\t1\n\tCHEESE\t\t@ 13\t\tu\t1\n\tEGGS\t\t10@\t\tu\t1\n\tGREEN APPLES\t\t22@\t\tu\t1\n\tDRIED APPLES\t\t4@ 4½\t\tu\t1\n\tDRIED PEACHES\t\t5@ 10\t\tu\t1\n\tTURKEYS\t\t8@ 11\t\tu\t1\n\tCHICKENS\t\t8@ 10\t\tu\t1\n\tGREEN HIDES\t\t5@ 5½\t\tu\t1\n\tCALF HIDES\t\t8@ 10\t\tu\t1\nR\t3\t0.75 0.41 0.87 0.65\tD\tDETROIT, March 17, 1877.\tDetroit\tMarch 17, 1877.\t\t\nR\t2\t0.75 0.64 0.87 0.71\tD\tNEW YORK, March 17.\tNew York\tMarch 17.\t\t\nN\tImages overlap: the Detroit report also begins in image 1 and the New York report also appears in image 3; each recorded once. Hillsdale list is followed by non-price notes: \"Eggs scarce and wanted. Butter in good demand. Lard wanted. Dried apples dull. Potatoes wanted—none offered.\" Some Hillsdale prices print with a trailing \"@\" (one figure only), copied as printed.",
+ "usage": {
+  "prompt_tokens": 3859,
+  "completion_tokens": 7810,
+  "total_tokens": 11669,
+  "cost": 0.00608628,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00608628,
+   "upstream_inference_prompt_cost": 0.00046308,
+   "upstream_inference_completions_cost": 0.0056232
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6986,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 46.05,
+ "cost": 0.00608628,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85033637_18770320e1",
+ "extra": {},
+ "prompt": "v3",
+ "per_zoom": false
+}

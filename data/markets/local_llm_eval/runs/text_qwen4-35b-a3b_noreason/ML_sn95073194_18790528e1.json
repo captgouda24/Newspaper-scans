@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.357 0.479 0.508 0.867\tL\tCOLUMBUS MARKETS.\tColumbus\t\t\n\tR\t1\t0.357 0.52 0.508 0.62\tL\tCOLUMBUS MARKETS. (GRAIN, AC.)\tColumbus\t\tTuesday afternoon\t\n\t\tGrain\tWheat\tNo. 1\t72\tper 50 lbs\tu\t1\n\t\tGrain\tWheat\tNo. 2\t70\tper 50 lbs\tu\t1\n\t\tGrain\tWheat\tNo. 3\t53\tper 50 lbs\tu\t1\n\t\tGrain\tWheat\tRejected\t45\tper 50 lbs\tu\t1\n\t\tGrain\tCorn\t\t20\tper bu\tu\t1\n\t\tGrain\tOats\t\t25\tper bu\tu\t1\n\t\tGrain\tBarley\t\t21@25\tper bu\tu\t1\n\t\tGrain\tRye\t\t20\tper bu\tu\t1\n\t\tGrain\tFlour\t\t$2 25@$3 00\tper ?\tu\t0\n\t\tGrain\tCornmeal\t\t2 50@3 00\tper ?\tu\t1\n\t\tGrain\tBuckwheat Flour\t\t65\tper 100\tu\t1\n\t\tGrain\tMeal\t\t80\tper 100\tu\t1\n\tR\t1\t0.357 0.62 0.508 0.72\tL\tCOLUMBUS MARKETS. (PRODUCE)\tColumbus\t\t\t\n\t\tProduce\tButter\t\t58\tper lb\tu\t1\n\t\tProduce\tPotatoes\t\t1 00@1 25\t\t\tu\t0\n\t\tProduce\tBeans\t\t? 80@2 00\t\t\tu\t0\n\t\tProduce\tPeas\t\t1 00@1 50\t\t\tu\t1\n\t\tProduce\tOnions\t\t50@80\t\t\tu\t1\n\tR\t1\t0.357 0.72 0.508 0.82\tL\tCOLUMBUS MARKETS. (LIVE STOCK)\tColumbus\t\t\t\n\t\tLive stock\tFat Hogs\t\t2 00@2 10\tper cwt\tu\t1\n\t\tLive stock\tFat Cattle\t\t2 50@3 00\tper cwt\tu\t1\n\t\tLive stock\tYearlings\t\t10 00@12 00\tper head\tu\t1\n\t\tLive stock\tCalves\t\t4 00@6 00\tper head\tu\t1\n\t\tLive stock\tSheep\t\t60\tper head\tu\t0\n\t\tLive stock\tGood veal\t\t6 00\tper hundred\tu\t1\n\t\tLive stock\tHides\tgreen salted\t3 50\tper lb\tu\t1\n\tR\t1\t0.357 0.82 0.508 0.867\tL\tCOLUMBUS MARKETS. (MEATS)\tColumbus\t\t\t\n\t\tMeats\tHams\t\t6@10\tper lb\tu\t1\n\t\tMeats\tShoulders\t\t4@7\tper lb\tu\t1\n\t\tMeats\tSides\t\t5@8\tper lb\tu\t1\n\t\tMeats\tCorned Beef\t\t6@7\tper lb\tu\t1\n\t\tMeats\tSteak\t\t8@12\tper lb\tu\t1\nN\tOCR is very noisy; several prices and units are uncertain and marked legible 0 where unreadable. The \"COLUMBUS FINANCIAL CLASSIFIED REPORT\" section (bank exchange rates, warrants, bonds) is a financial report, not a market report, so it is skipped.",
+ "usage": {
+  "prompt_tokens": 2044,
+  "completion_tokens": 892,
+  "total_tokens": 2936,
+  "cost": 0.00044376,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00044376,
+   "upstream_inference_prompt_cost": 0.00012264,
+   "upstream_inference_completions_cost": 0.00032112
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.72,
+ "cost": 0.00044376,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn95073194_18790528e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

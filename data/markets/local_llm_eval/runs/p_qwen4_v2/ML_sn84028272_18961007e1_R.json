@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t8\nR\t8\t0.25 0.81 0.36 0.94\tL\tTHE MARKETS.\t\tCORRECTED EVERY WEDNESDAY.\t\tLocal market column; town not named; corrected weekly.\n\tCHEESE\tCheese\tOhio Standard\t8 cts.\t\tu\t1\n\tCHEESE\tCheese\tFamily Favorite\t8½ cts.\t\tu\t1\n\tBUTTER\tButter\tDairy\t12 cts.\tper lb.\tu\t1\n\tFLOUR AND FEED\tFlour\t(49 lbs.)\t$1.\tper sack\tu\t1\n\tFLOUR AND FEED\tCorn Meal\t\t$.80\tper cwt\tu\t1\n\tFLOUR AND FEED\tChop\t\t$.85\tper cwt\tu\t1\n\tFLOUR AND FEED\tMiddlings\t\t$.65 cts.\tper cwt\tu\t1\n\tFLOUR AND FEED\tBran\t\t60 cts.\tper cwt\tu\t1\n\tFLOUR AND FEED\tOil Meal\t\t($1.20)\tper cwt\tu\t1\n\tGRAIN\tCorn\tshelled\t30 cts.\t\tu\t1\n\tGRAIN\tWheat\t\t65 cts.\t\tu\t1\n\tGRAIN\tOats\t\t18 cts.\t\tu\t1\n\tGENERAL PRODUCE\tEggs\t\t14 cts.\tper dozen\tu\t1\n\tGENERAL PRODUCE\tTallow\t\t2 cts.\tper lb.\tu\t1\n\tGENERAL PRODUCE\tPotatoes\t\t30 cts.\t\tu\t1\nN\tNo town name printed with the market column; treated as local per rules (paper's own corrected weekly market list). Oil Meal price printed in parentheses as ($1.20).",
+ "usage": {
+  "prompt_tokens": 1947,
+  "completion_tokens": 7137,
+  "total_tokens": 9084,
+  "cost": 0.002145663,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.002145663,
+   "upstream_inference_prompt_cost": 7.5933e-05,
+   "upstream_inference_completions_cost": 0.00206973
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6728,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Chutes",
+ "finish": "stop",
+ "seconds": 42.08,
+ "cost": 0.002145663,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028272_18961007e1_R",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

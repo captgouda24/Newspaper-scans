@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\n\nR\t2\t0.38 0.137 0.527 0.428\tL\tMcConnelsville Market.\tMcConnelsville\tApril 21\tButter is retailing at 20 cts ; eggs at 10 cts ; wheat is worth SJ J at the mills; oats are worth 40 cts.; feuop ard A D'ckej-'s flour is retailing at the groceries a S2 per sack, McCnr. nel's a. 51 55; hay is bringing 10 a ton delivered; groceries r.ro continuing at the old prices. Beef Cattle, tho best, are worth 55 a hundred; best ro:iht and steak is retailing at 15 .Hs.; shoulders 10-cts.; side meat 12i cts.; common hams 35 cts.; sugar-tun d hams 17 cts. Beslleul lard is worth 1G cts. at ro tail.\n\t\tButter\t\t20\tcts\t\ts\t1\n\t\tEggs\t\t10\tcts\t\ts\t1\n\t\tWheat\t\tSJ J\t\tat the mills\t\ts\t0\n\t\tOats\t\t40\tcts\t\tper bu\t\ts\t1\n\t\tFlour\t\tS2\t\tper sack\t\ts\t0\n\t\tFlour\t\t51 55\t\tper sack\t\ts\t0\n\t\tHay\t\t10\t\tper ton\t\ts\t1\n\t\tBeef Cattle\t\t55\t\tper hundred\t\ts\t1\n\t\tBeef\t\t15\t\tper lb\t\ts\t0\n\t\tBeef\t\t10\t\tper lb\t\ts\t0\n\t\tBeef\t\t12i\t\tper lb\t\ts\t0\n\t\tHams\t\t35\t\tper lb\t\ts\t0\n\t\tHams\t\t17\t\tper lb\t\ts\t0\n\t\tLard\t\t1G\t\tper lb\t\ts\t0\nR\t2\t0.38 0.137 0.527 0.428\tD\tCincinnati Live Stock Market.\tCincinnati\tApril 17\tBeep Cattle Receipts were more liberal, but a better demand was experienced, and the bulk of the Hock was sold, and prices were maintained. The demand was mainly from tho butchers, though thero was some inquiry from ship pers and feeders. Wo quote com mon S34l, fair. S45; good, 55g5?, prime butchers' stock, $6; and shipping cattlo, S6(J6J, per cental gross.\nR\t2\t0.38 0.137 0.527 0.428\tD\tSheep. The supply- is hardly equal to the demand, and full pri ces were realizod. We quote com mon to prime 4go' per cental gross.\nR\t2\t0.38 0.137 0.527 0.428\tD\tHogs. The arrivals were small, and the demuiid being sufiicient to tako all offered, the market was firm, elosmg at S5.jGti- per cental gross for light to good averages.\n\nN\tThe \"SJ J\" for wheat is unclear; \"S2\" and \"51 55\" for flour may be misread. \"1G\" for lard is unclear. Distant markets are noted but not transcribed.",
+ "usage": {
+  "prompt_tokens": 2838,
+  "completion_tokens": 824,
+  "total_tokens": 3662,
+  "cost": 0.00037765,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00037765,
+   "upstream_inference_prompt_cost": 0.00021285,
+   "upstream_inference_completions_cost": 0.0001648
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 8.52,
+ "cost": 0.00037765,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn87075000_18710421e1",
+ "extra": {},
+ "input": "ocr_text"
+}

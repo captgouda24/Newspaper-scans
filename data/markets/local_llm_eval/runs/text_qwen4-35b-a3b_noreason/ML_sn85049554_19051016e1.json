@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5 6 7 8\nR\t1\t0.13 0.703 0.281 0.986\tD\tPEORIA GRAIN\tPeoria\tOct. 16\t\t\nR\t1\t0.13 0.72 0.281 0.80\tD\tST. LOUIS GRAIN\tSt. Louis\tOct. 16\t\t\nR\t1\t0.13 0.78 0.281 0.88\tD\tKANSAS CITY GRAIN\tKansas City\tOct. 16\t\t\nR\t1\t0.13 0.86 0.281 0.96\tD\tNEW YORK PRODUCE\tNew York\tOct. 16\t\t\nR\t1\t0.13 0.93 0.281 0.986\tD\tLIVERPOOL GRAIN\tLiverpool\tOct. 16\t\t\nR\t1\t0.13 0.95 0.281 0.986\tD\tTHE MONEY MARKET\tNew York\tOct. 16\t\t\nR\t1\t0.13 0.97 0.281 0.986\tD\tNEW YORK EXCHANGE\tChicago\tOct. 16\t\t\nR\t2\t0.132 0.416 0.28 0.52\tD\tCHICAGO PRODUCE\tChicago\tOct. 16\t\t\nR\t4\t0.361 0.55 0.63 0.704\tD\tCHICAGO LIVESTOCK\tChicago\tOct. 16\t\t\nR\t4\t0.361 0.60 0.63 0.66\tD\tTHE DAY BEFORE (FOR COMPARISON)\tChicago\tOct. 14\t\t\nR\t4\t0.361 0.66 0.63 0.70\tD\tREPRESENTATIVE CATTLE SALES\tChicago\tOct. 16\t\t\nR\t4\t0.361 0.82 0.63 0.90\tD\tKANSAS CITY LIVESTOCK\tKansas City\tOct. 16\t\t\nR\t4\t0.361 0.90 0.63 0.95\tD\tOMAHA LIVESTOCK\tOmaha\tOct. 16\t\t\nR\t4\t0.361 0.95 0.63 0.986\tD\tST. LOUIS LIVESTOCK\tSt. Louis\tOct. 16\t\t\nR\t6\t0.13 0.20 0.26 0.35\tD\tCHICAGO GRAIN\tChicago\tOct. 16\t\t\nR\t6\t0.13 0.35 0.26 0.42\tD\tCHICAGO PRODUCE\tChicago\tOct. 16\t\t\nR\t7\t0.35 0.20 0.61 0.30\tD\tCHICAGO LIVESTOCK (article)\tChicago\tOct. 16\t\t\nR\t7\t0.35 0.30 0.61 0.38\tD\tCALVES\tChicago\tOct. 16\t\t\nR\t7\t0.35 0.38 0.61 0.41\tD\tKANSAS CITY LIVESTOCK\tKansas City\tOct. 16\t\t\nR\t8\t0.35 0.44 0.49 0.58\tD\tCHICAGO LIVESTOCK\tChicago\tOct. 16\t\t\nR\t8\t0.35 0.58 0.49 0.68\tD\tTHE DAY BEFORE (FOR COMPARISON)\tChicago\tOct. 14\t\t\nR\t8\t0.35 0.68 0.49 0.76\tD\tREPRESENTATIVE CATTLE SALES\tChicago\tOct. 16\t\t\nR\t8\t0.35 0.76 0.49 0.81\tD\tREPRESENTATIVE HOG SALES\tChicago\tOct. 16\t\t\nN\tNo local market report found in any region. All market reports are from distant cities (Chicago, St. Louis, Kansas City, Omaha, Peoria, New York, Liverpool). Image 5 contains a Grundy Center potato article with prices (27–32 cents per bushel) but is a news article, not a market report. Image 2 contains a stock \"Range of Prices\" table (railroad stocks) which is not a farm/livestock market report.",
+ "usage": {
+  "prompt_tokens": 9866,
+  "completion_tokens": 1065,
+  "total_tokens": 10931,
+  "cost": 0.00097536,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00097536,
+   "upstream_inference_prompt_cost": 0.00059196,
+   "upstream_inference_completions_cost": 0.0003834
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 5.76,
+ "cost": 0.00097536,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85049554_19051016e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

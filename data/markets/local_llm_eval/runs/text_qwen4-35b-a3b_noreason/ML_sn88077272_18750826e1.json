@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.353 0.259 0.502 0.519\tL\tEATON MARKETS.\tEaton\t\tCorrected weekly by...\t\t\n\t\tGrain\tCorn\t50@60\tper bu\tu\t1\n\t\tGrain\tOats\t1 00\tper bu\tu\t0\n\t\tGrain\t???\t???\t???\tper bu\tu\t0\n\t\tGrain\t???\t???\t???\tper bu\tu\t0\n\t\tGrain\t???\t???\t???\tper bu\tu\t0\n\t\tGrain\tTimothy seed\t\t1 00\tper bu\tu\t0\n\t\tGrain\tFlax seed\t\t1 50\tper bu\tu\t1\nR\t2\t0.589 0.705 0.741 1.0\tD\tTELEGRAPHIC MARKET REPORTS\tNew York; St. Louis; Milwaukee; Cincinnati; Detroit; Toledo; Cleveland\t\t\t\nR\t3\t0.589 0.126 0.741 0.438\tD\tFINANCE AND TRADE. Weekly Review of the Chicago Market\tChicago\t\t\t\nR\t4\t0.589 0.64 0.741 0.876\tD\tTELEGRAPHIC MARKET REPORTS\tNew York; St. Louis; Milwaukee; Cincinnati; Toledo\t\t\t\nR\t5\t0.595 0.033 0.725 0.76\tD\tFINANCE AND TRADE. Weekly Review of the Chicago Market\tChicago\t\t\t\nN\tImage 1 Eaton Markets: most prices are illegible in the OCR; only Corn 50@60 per bu and Flax seed 1 50 per bu are readable. Timothy seed price is uncertain (OCR shows \"11\" '\"\".\"\" .T J 00\"). Images 2-5 are all Chicago market reports (distant).",
+ "usage": {
+  "prompt_tokens": 8772,
+  "completion_tokens": 449,
+  "total_tokens": 9221,
+  "cost": 0.00068796,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00068796,
+   "upstream_inference_prompt_cost": 0.00052632,
+   "upstream_inference_completions_cost": 0.00016164
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 2.0,
+ "cost": 0.00068796,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88077272_18750826e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

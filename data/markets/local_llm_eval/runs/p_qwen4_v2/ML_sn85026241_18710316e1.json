@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.50 0.05 0.61 0.19\tL\tSt. Clairsville Retail Market.\tSt. Clairsville\t\tCorrected by Carroll & Giffn.\tRetail market of a town; treated as local.\n\t\tWheat flour\t\t$8 25\t\tu\t1\n\t\tBuckwheat flour\t\t4½c\t\tu\t1\n\t\tWheat\t\t$1 15\t\tu\t1\n\t\tCorn\t\t70 c\t\tu\t1\n\t\tCorn meal\t\t80c\t\tu\t1\n\t\tOats\t\t45c\t\tu\t1\n\t\tClover seed\t\t$7 75\t\tu\t1\n\t\tTimothy seed\t\t$6\t\tu\t1\n\t\tHay\t\t$8 00\t\tu\t1\n\t\tPotatoes\t\t$1 20\t\tu\t1\n\t\tOnions\t\t$1 20\t\tu\t1\n\t\tDried apples\t\t8c\t\tu\t1\n\t\tDried peaches\t\t15c\t\tu\t1\n\t\tHams\t\t15c\t\tu\t1\n\t\tSides\t\t13c\t\tu\t1\n\t\tShoulders\t\t12c\t\tu\t1\n\t\tFish\tMackerel No. 2, half bbl\t$8 00\t\tu\t1\n\t\tFish\tMackerel No. 2, half bbl\t$6 50\t\tu\t1\n\t\tLake Herring\thalf bbl\t$4 50\t\tu\t1\n\t\tButter\t\t28c\t\tu\t1\n\t\tEggs\t\t15c\t\tu\t1\n\t\tLard\t\t15c\t\tu\t1\n\t\tCheese\t\t20@25c\t\tu\t1\n\t\tTallow\t\t8@10cts\t\tu\t1\n\t\tBees Wax\t\t40c\t\tu\t1\n\t\tFeathers\t\t75c\t\tu\t1\n\t\tCoffee\t\t20@23c\t\tu\t1\n\t\tSugar\tN. O.\t12½@15c\t\tu\t1\n\t\tSugar\tWhite\t16¼@18c\t\tu\t1\n\t\tTea\t\t$1 25@1 85\t\tu\t1\n\t\tRice\t\t10c\t\tu\t1\n\t\tMolass\tN. O.\t$1 00\t\tu\t1\n\t\tSalt\t\t$2 50\t\tu\t1\nR\t3\t0.50 0.20 0.61 0.33\tD\tPittsburgh Produce Market.\tPittsburgh\t\tFrom the Pittsburgh papers of Monday,\t\nR\t3\t0.50 0.33 0.61 0.36\tD\tBaltimore Market,\tBaltimore\tMarch 11\t\t\nN\tPittsburgh and Baltimore are big-city reports, noted as distant only. The \"per\" glyph in the St. Clairsville list is an abbreviation and was not entered in per_text.",
+ "usage": {
+  "prompt_tokens": 2960,
+  "completion_tokens": 8384,
+  "total_tokens": 11344,
+  "cost": 0.00319584,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00319584,
+   "upstream_inference_prompt_cost": 0.0001776,
+   "upstream_inference_completions_cost": 0.00301824
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7671,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 42.69,
+ "cost": 0.00319584,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85026241_18710316e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t7 7 7\nR\t7\t0.44 0.55 0.61 0.96\tL\tDAILY MARKETS\tWebster City\t\tFurnished by the E. W. Wagner company, Fort Dodge. H. M. Sharpe, manager. Phone 5700, Webster City exchange.\tLocal dealer/company report for the paper's town area; RANGE IN PRICES columns are Open High Low Close.\n\tRANGE IN PRICES\tCorn\tSept.\t1.43 1.43¼ 1.40¾ 1.42\t\tu\t1\n\tRANGE IN PRICES\tCorn\tDec.\t.20¾ 1.21¼ 1.17¾ 1.18½\t\tu\t1\n\tRANGE IN PRICES\tCorn\tMay\t1.19¼ 1.19¼ 1.16½ 1.17¾\t\tu\t1\n\tRANGE IN PRICES\tOats\tSept.\t.66¾ .66¾ .65½ .65¾\t\tu\t1\n\tRANGE IN PRICES\tOats\tDec.\t.66¾ .66¾ .65¾ .65¾\t\tu\t1\n\tRANGE IN PRICES\tOats\tMay\t.69 .69¼ .68 .68\t\tu\t1\n\tRANGE IN PRICES\tWheat\tDec.\t2.31½ 2.32¼ 2.26 2.28¼\t\tu\t1\n\tRANGE IN PRICES\tWheat\tMarch\t2.32 2.33¼ 2.26 2.28\t\tu\t1\n\tLIVE STOCK RECEIPTS\tHogs\tTop\t$15.75\t\tu\t1\n\tLOCAL MARKET\tShelled corn\t\t$1.35\t\tu\t1\n\tLOCAL MARKET\tEar corn\t\t1.30\t\tu\t1\n\tLOCAL MARKET\tOats\t\t.60\t\tu\t1\n\tLOCAL MARKET\tWheat\t\t2.25\t\tu\t1\n\tLOCAL MARKET\tBarley\t\t.75\t\tu\t1\n\tLOCAL MARKET\tEggs\t\t.42\t\tu\t1\n\tLOCAL MARKET\tButter\t\t.45\t\tu\t1\nN\tImage 1 contains only the heading and narrative (no prices). Dec. corn open reads as \".20¾\" in the print, likely a missing leading digit; transcribed as shown. Cattle and sheep receipt counts partly illegible and are not prices, so omitted.",
+ "usage": {
+  "prompt_tokens": 3620,
+  "completion_tokens": 6602,
+  "total_tokens": 10222,
+  "cost": 0.00259392,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00259392,
+   "upstream_inference_prompt_cost": 0.0002172,
+   "upstream_inference_completions_cost": 0.00237672
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6030,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 31.55,
+ "cost": 0.00259392,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85050913_19200823e1_R",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

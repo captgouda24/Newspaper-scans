@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2 3\nR\t2\t0.374 0.686 0.522 0.951\tL\tJACKSON MARKETS.\tJackson\tCorrected weekly by Kick & Co., Main Street, Jackson, O.\t\t\n\t\tWheat\tper bu.\t50@56\tper bu\tb\t1\n\t\tCorn\tper bu.\t?\tper bu\tu\t0\n\t\tOats\tper bu.\t4@?\tper bu\tu\t0\n\t\tFlax Seed\tper bu.\t75@80\tper bu\tu\t1\n\t\tPotatoes\tper bu.\t125@150\tper bu\tu\t1\n\t\tWhite Beans\tper bu.\t175@225\tper bu\tu\t1\n\t\tApples, Dried\tper bu.\t250@275\tper bu\tu\t1\n\t\tCoal\tper ton\t?\tper ton\tu\t0\n\t\tFeathers\tper lb.\t?\tper lb\tu\t0\n\t\tButter\tper lb.\t?@?\tper lb\tu\t0\n\t\tBacon, Hams\tper cwt.\t?@?\tper cwt\tu\t0\n\t\tSides\tper cwt.\t?@?\tper cwt\tu\t0\n\t\tShoulders\tper cwt.\t?@?\tper cwt\tu\t0\n\t\tLard\tper cwt.\t?@?\tper cwt\tu\t0\n\t\tTallow\tper cwt.\t?@?\tper cwt\tu\t0\n\t\tWool\tper lb.\t?@46\tper lb\tu\t1\n\t\tChickens\tper doz.\t800\tper doz\tu\t1\n\t\tEggs\tper doz.\t?\tper doz\tu\t0\n\t\tHay\tper ton\t?\tper ton\tu\t0\n\t\tClover Seed\tper lb.\t?\tper lb\tu\t0\nR\t3\t0.376 0.755 0.519 0.986\tL\tJACKSON MARKETS.\tJackson\tCorrected weekly by Kick & Co., Main Street, Jackson, O.\t\t\n\t\tWheat\tper bu.\t50@56\tper bu\tb\t1\n\t\tCorn\tper bu.\t?\tper bu\tu\t0\n\t\tOats\tper bu.\t4@?\tper bu\tu\t0\n\t\tFlax Seed\tper bu.\t75@80\tper bu\tu\t1\n\t\tPotatoes\tper bu.\t125@150\tper bu\tu\t1\n\t\tWhite Beans\tper bu.\t175@225\tper bu\tu\t1\n\t\tApples, Dried\tper bu.\t250@275\tper bu\tu\t1\n\t\tCoal\tper ton\t?\tper ton\tu\t0\n\t\tFeathers\tper lb.\t?\tper lb\tu\t0\n\t\tButter\tper lb.\t?@?\tper lb\tu\t0\n\t\tBacon, Hams\tper cwt.\t?@?\tper cwt\tu\t0\n\t\tSides\tper cwt.\t?@?\tper cwt\tu\t0\n\t\tShoulders\tper cwt.\t?@?\tper cwt\tu\t0\n\t\tLard\tper cwt.\t?@?\tper cwt\tu\t0\n\t\tTallow\tper cwt.\t?@?\tper cwt\tu\t0\n\t\tWool\tper lb.\t?@46\tper lb\tu\t1\n\t\tChickens\tper doz.\t800\tper doz\tu\t1\n\t\tEggs\tper doz.\t?\tper doz\tu\t0\n\t\tHay\tper ton\t?\tper ton\tu\t0\n\t\tClover Seed\tper lb.\t?\tper lb\tu\t0\nN\t2 3\tOCR text for the market report is extremely noisy; many prices are unreadable (?), and some commodity names are garbled (e.g., \"Efrgs\", \"llaj\"). The report appears twice on page 3 in slightly different bounding boxes but with identical content.",
+ "usage": {
+  "prompt_tokens": 3400,
+  "completion_tokens": 956,
+  "total_tokens": 4356,
+  "cost": 0.000398832,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000398832,
+   "upstream_inference_prompt_cost": 0.0002822,
+   "upstream_inference_completions_cost": 0.000116632
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 3.05,
+ "cost": 0.000398832,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn85038180_18740528e1",
+ "extra": {},
+ "input": "ocr_text"
+}

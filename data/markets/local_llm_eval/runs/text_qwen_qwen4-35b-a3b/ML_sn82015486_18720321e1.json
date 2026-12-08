@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.142 0.575 0.309 0.615\tL\tWHITE CLOUD MARKET.\tWhite Cloud\t\t\n\tNONE\tBarley\t\t23@80c\t\tu\t1\n\tNONE\tPotatoes\t\t70@7?c\t\tu\t1\n\tNONE\tFlour\t\t$4.75@$5.00\tper hundred\tu\t1\n\tNONE\tPork\tClear sides\t10c\t\tu\t1\n\tNONE\tPork\tHams\t12c\t\tu\t1\n\tNONE\tLard\t\t10c\t\tu\t1\n\tNONE\tButter\t\t13c\t\tu\t1\n\tNONE\tEggs\t\t10c\t\tu\t1\n\tNONE\tHides\tdry salt\t16½c\t\tu\t1\n\tNONE\tWool\tWashed\t40c\t\tu\t1\n\tGroceries\tSugar\t\t?\t\tu\t0\n\tGroceries\tCoffee\t\t?\t\tu\t0\n\tGroceries\tSalt\t\t$4.50\tper bb\tu\t1\n\tGroceries\tDried Apples\t\t12½c\t\tu\t1\n\tGroceries\tDried Peaches\t\t12½c\t\tu\t1\n\tNONE\tChickens\t\t$1.50\tper dozen\tu\t1\n\tNONE\tNails\t\t?\tper keg\tu\t0\n\tNONE\tCottonwood Lumber\t\t$19.00@$20.00\tper M\tu\t1\n\tNONE\tHogs\t\t$?.25\tper 100 pounds, gross\tu\t0\nR\t1\t0.142 0.615 0.309 0.665\tD\tST. LOUIS MARKET.\tSt. Louis\tMarch 1\t\nR\t1\t0.142 0.665 0.309 0.69\tD\tCHICAGO MARKET.\tChicago\tMarch 18\t\nN\tWhite Cloud taken as the paper's own town (death notice in same column reads \"At White Cloud, March 16th\"); its market list is a local dealer/market table.\nN\tTwo lines under the White Cloud heading (\"Fall Wheat $1.1X…\" and a fragment) are too garbled to transcribe; no date line printed for that market.\nN\tDoubtful digits marked ?: potato upper figure, hides fraction read as ½, hogs price leading dollar figure lost, nails price illegible, sugar and coffee prices illegible.\nN\tImage 2 repeats the tail of the St. Louis and Chicago reports (same distant markets, no new local matter); no separate record made for it.",
  "usage": {
   "prompt_tokens": 2860,
-  "completion_tokens": 16000,
-  "total_tokens": 18860,
-  "cost": 0.0059316,
+  "completion_tokens": 6608,
+  "total_tokens": 9468,
+  "cost": 0.00255048,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,21 +14,21 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0059316,
+   "upstream_inference_cost": 0.00255048,
    "upstream_inference_prompt_cost": 0.0001716,
-   "upstream_inference_completions_cost": 0.00576
+   "upstream_inference_completions_cost": 0.00237888
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 5993,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Morph",
- "finish": "length",
- "seconds": 221.88,
- "cost": 0.0059316,
- "error": "empty reply",
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 36.17,
+ "cost": 0.00255048,
+ "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_sn82015486_18720321e1",
  "extra": {},

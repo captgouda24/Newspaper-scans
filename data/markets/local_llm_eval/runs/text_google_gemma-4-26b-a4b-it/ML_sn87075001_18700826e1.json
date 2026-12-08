@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2 2 3 4\nR\t2\t0.591 0.065 0.716 0.270\tL\tM'CONNELSVILLE MARKET.\tMcConnelsville\tAug 25, 1870\t\t\n\t\tFLOUR\tBest family\t56 50\tper bbl\tu\t1\n\t\tWHEAT\tNo. 1\t1.10\tper bushel\tu\t1\n\t\tCORN\t\t1.50\tper bushel\tu\t1\n\t\tCORN\t\t70\tper bushel\tu\t1\n\t\tOATS\t\t33\tper bushel\tu\t1\n\t\tHAY\t\t8.00\tper ton\tu\t1\n\t\tTIMOTHY\tDried\t43.50\twholesale\tu\t1\n\t\tFLAX SEED\t\t1.75 to 2.00\tper bbl\tu\t1\n\t\tBEANS\t\t.70\tper bushel\tu\t1\n\t\tDRIED PEACHES\t\t2.50\tper bush\tu\t1\n\t\tPOTATOES\t\t50.50\tper bush\tu\t1\n\t\tBUTTER\t\t25\tcts. per pound\tu\t1\n\t\tEGGS\t\t12\tcts. per doz\tu\t1\n\t\tFEATHERS\t\t75\tcts. per lb\tu\t1\n\t\tSUGAR\t\t12 to 15\tcts. per lb\tu\t1\n\t\tWHITE SUGAR\t\t14 to 17\tcts. per lb\tu\t1\n\t\tCOFFEE\t\t20 to 25\tcts. per lb\tu\t1\n\t\tTEA\t\t50 to 60\tper lb\tu\t1\n\t\tMOLASSES\t\t50\tper gallon\tu\t1\n\t\tSYRUP\t\t.00\tper gallon\tu\t1\n\t\tLARD\t\t15 to 18\tcts per pound\tu\t1\n\t\tCANDLES\t\t20\tcts per lb\tu\t1\n\t\tSOAP\t\t6 to 8\tcts per lb\tu\t1\n\t\tSAL\t\t2.00\tper bbl\tu\t1\n\t\tWOOL\t\t40 to 42\tcts per lb\tu\t1\n\t\tSIDES\tPickled\t.15\tper lb\tu\t1\n\t\tCARBON OIL\t\t.35\tper gallon\tu\t1\n\t\tLINSEED OIL\t\t1.35\tper gallon\tu\t1\n\t\tLARD OIL\t\t2.00\tper Gallon\tu\t1\n\t\tCODFISH\t\t.10\tper lb\tu\t1\nR\t2\t0.482 0.132 0.608 0.628\tD\tBaltimore Live Stock Market.\tBaltimore\tAugust 18, 1870\t\t\n\t\tBEEF CATTLE\tVery best\t7.5\tper cwt\tu\t1\n\t\tBEEF CATTLE\tFirst quality\t5.5\tper cwt\tu\t1\n\t\tBEEF CATTLE\tMedium or good\t5.5\tper cwt\tu\t1\n\t\tBEEF CATTLE\tOrdinary thin\t4.5\tper cwt\tu\t1\n\t\tBEEF CATTLE\tInferior/lowest\t4.5\tper cwt\tu\t1\nR\t2\t0.482 0.592 0.608 0.720\tD\tNew York Market.\tNew York\tAugust 23d\t\t\n\t\tCOTTON\tmiddling uplands\t19.5\tper bale\tu\t1\n\t\tFLOUR\tsuperfine Western and State\t5.35 to 5.60\tper bbl\tu\t1\n\t\tFLOUR\tcommon to good extra Western and State\t5.05 to 5.40\tper bbl\tu\t1\n\t\tFLOUR\tcommon to choice white wheat Western\t5.90 to 5.70\tper bbl\tu\t1\n\t\tFLOUR\tcommon to good extra roundhoop Ohio\t5.90 to 5.40\tper bbl\tu\t1\n\t\tFLOUR\tcommon to choice extra St. Louis\t6.20 to 6.50\tper bbl\tu\t1\n\t\tRYE\t\t4.75\tper bbl\tu\t1\n\t\tFLOUR\tsuperfine Western and State\t5.70\tper bbl\tu\t1\n\t\tWHISKY\t\t93 to 94\tper bbl\tu\t1\n\t\tWHEAT\tNo. 2 spring\t1.17 to 1.22\tper bushel\tu\t1\n\t\tWHEAT\twinter red Illinois\t1.30\tper bushel\tu\t1\n\t\tWHEAT\twinter red Western\t1.33 to 1.40\tper bushel\tu\t1\nN\tThe Baltimore report is a weekly summary of livestock receipts and cattle prices. The New York report is a distant market.",
+ "usage": {
+  "prompt_tokens": 4132,
+  "completion_tokens": 1162,
+  "total_tokens": 5294,
+  "cost": 0.000582777,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000582777,
+   "upstream_inference_prompt_cost": 0.000316098,
+   "upstream_inference_completions_cost": 0.000266679
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 4.11,
+ "cost": 0.000582777,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn87075001_18700826e1",
+ "extra": {},
+ "input": "ocr_text"
+}

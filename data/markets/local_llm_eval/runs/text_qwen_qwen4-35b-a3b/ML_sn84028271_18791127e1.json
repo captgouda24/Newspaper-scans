@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.579 0.53 0.725 0.585\tD\tTHE MARKETS (CHEESE)\t\t\t\nR\t2\t0.579 0.58 0.725 0.635\tL\tWellington Produce Market.\tWellington\tCorrected weekly by Baldwin, Lackman Co.\t\t\n\t\tProduce\tApples\tdried\t4\tlb\tu\t0\n\t\tProduce\tApples\tgreen\t75\tper bu\tu\t0\n\t\tProduce\tBeans\t\t1 50\tbu\tu\t1\n\t\tProduce\tBuckwheat\t\t7?\tbu\tu\t0\n\t\tProduce\tChickens\tdressed\t7\tlb\tu\t0\n\t\tProduce\tClover seed\t\t4 75\tbu\tu\t0\n\t\tProduce\tDeacon skins\t\t40@?\t\tu\t0\n\t\tProduce\tDucks\tdressed\t10\tlb\tu\t1\n\t\tProduce\tFeathers\t\t70\tlb\tu\t0\n\t\tProduce\tGeese\tdressed\t?\tper lb\tu\t0\n\t\tProduce\tHay\t\t?\tper ton\tu\t0\n\t\tProduce\tHams\tsmoked\t8\tlb\tu\t1\n\t\tProduce\tHides\tgreen\t3\tper lb\tu\t0\n\t\tProduce\tMaple sugar\t\t?\tlb\tu\t0\n\t\tProduce\tPotatoes\t\t50\tper bu\tu\t1\n\t\tProduce\tSalt\tfine\t?\tper sack\tu\t0\n\t\tProduce\tSalt\t\t3\tper lb\tu\t0\n\t\tProduce\tSalt\tcommon\t1 40\tbbl\tu\t0\n\t\tProduce\tSalt\t\t3 00\tbbl\tu\t0\n\t\tProduce\tSheep pelts\t\t?\tper lb\tu\t0\n\t\tProduce\tTurkeys\tdressed\t8@10\tlb\tu\t0\n\t\tProduce\tTimothy seed\t\t3 00\tbu\tu\t1\n\t\tProduce\tWool\t\t?\tlb\tu\t0\nR\t2\t0.579 0.63 0.725 0.69\tL\tGrain, Flour and Feed.\tWellington\tCorrected weekly by H. B. Hamlin\t\t\n\t\tFlour\tBran\t\t80\tper cwt\tu\t1\n\t\tFlour\tBran\t\t18 00\tper ton\tu\t0\n\t\tFlour\tFlour\tBest white\t1 65\tper sack\tu\t1\n\t\tFlour\tFlour\tBest red\t1 35\tper sack\tu\t0\n\t\tFlour\tFlour\tNo. 2\t1 10\tper sack\tu\t0\n\t\tFlour\tGraham flour\t\t3 00\tper cwt\tu\t0\n\t\tFlour\tBuckwheat flour\t\t3 50\t\tu\t0\n\t\tFlour\tBolted meal\t\t1 10\tper cwt\tu\t0\n\t\tFlour\tMeal\t\t?\tper cwt\tu\t0\n\t\tFlour\tCorn meal\t\t?\tper cwt\tu\t0\n\t\tFlour\tMiddlings\t\t1 01\tper cwt\tu\t0\n\t\tFlour\tShorts\t\t85\tper cwt\tu\t0\n\t\tFlour\tOil meal\t\t1 50\tper cwt\tu\t0\n\t\tGrain\tCorn\tshelled\t50\tper bu\tu\t1\n\t\tGrain\tCorn\tin ear\t50\tper bu\tu\t0\n\t\tGrain\tOats\t\t?\tper bu\tu\t0\n\t\tGrain\tClover seed\t\t?50\tper bu\tu\t0\n\t\tGrain\tTimothy seed\t\t3 00\tbu\tu\t0\n\t\tGrain\tCorn\tshelled\t45\tper bu\tu\t1\n\t\tGrain\tCorn\tin ear\t48\tper bu\tu\t0\n\t\tGrain\tOats\t\t35\tper bu\tu\t0\n\t\tGrain\tWheat\t\t1 10\tper bu\tu\t0\n\t\tGrain\tClover seed\t\t5 00\tper bu\tu\t1\n\t\tGrain\tTimothy seed\t\t?\tbu\tu\t0\nN\tThe cheese/butter quotation ('THE MARKETS', buying naked 10?c, boxed 11@12c, weekly shipments) is a wholesale city market report, not a Wellington town market; no city name is printed in the OCR, so it is filed as distant with no market_place.\nN\tOCR of both local lists is badly degraded: several lines (butter, creamery, 'maple syrup', a 'salt' grade, and the closing lines of the feed list) are unreadable and were omitted; '?' marks a doubtful digit and legible 0 marks rows whose price could not be trusted.\nN\tIn the feed list a further sub-heading appears after the first grain column, printed only as 'PATUCO' (unreadable); the six prices following it are recorded as part of the same H. B. Hamlin report.\nN\tImage 1 (p.1) is business/professional cards and meat-market advertisements; image 3 (p.4) is book, syndicate, patent-medicine and agent advertisements — no market reports.",
  "usage": {
   "prompt_tokens": 3783,
-  "completion_tokens": 16000,
-  "total_tokens": 19783,
-  "cost": 0.00598698,
+  "completion_tokens": 13510,
+  "total_tokens": 17293,
+  "cost": 0.00509058,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,21 +14,21 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.00598698,
+   "upstream_inference_cost": 0.00509058,
    "upstream_inference_prompt_cost": 0.00022698,
-   "upstream_inference_completions_cost": 0.00576
+   "upstream_inference_completions_cost": 0.0048636
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 12272,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "AkashML",
- "finish": "length",
- "seconds": 42.45,
- "cost": 0.00598698,
- "error": "empty reply",
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 68.75,
+ "cost": 0.00509058,
+ "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_sn84028271_18791127e1",
  "extra": {},

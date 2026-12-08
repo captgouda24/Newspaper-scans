@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.86 0.04 0.99 0.17\tL\tHOME MARKETS.\t\t\t\t\n\tHAY\t\t$7 00\tper ton\tu\t1\n\tBEANS\t\t$2 10\tper bu\tu\t1\n\tRYE\t\t35c\t\tu\t1\n\tAPPLES\t\t2 25@2 50\tper barrel\tu\t1\n\tAPPLES\tretail\t$1\tper bushel\tu\t1\n\tEGGS\twholesale\t16c\t\tu\t1\n\tEGGS\tretail, fresh\t2?c\t\tu\t0\n\tLARD\twholesale\t7c\tper pound\tu\t1\n\tCHEESE\tKansas\t10c\t\tu\t1\n\tWHEAT\tNo. 2\t70c\t\tu\t1\n\tWHEAT\tNo. 3\t68c\t\tu\t1\n\tWHEAT\trejected\t60c\t\tu\t1\n\tOATS\t\t77c\t\tu\t0\n\tOATS\tretail\t20c\t\tu\t0\n\tCORN\tfrom wagons\t24c\tper bushel\tu\t1\n\tPOTATOES\tEarly Rose\t25c\tper bushel\tu\t1\n\tPOTATOES\tPeach Blows\t40c\tper bushel\tu\t1\n\tPOTATOES\tretail\t45c@50c\tper bushel\tu\t1\n\tFLOUR\tchoice Family XXXX\t$7 75\t\tu\t0\n\tFLOUR\tGolden Eagle\t$2 85\t\tu\t0\n\tFLOUR\tDexter\t$2 10\t\tu\t0\n\tFLOUR\tWestern Rose\t$1 50\t\tu\t0\n\tFLOUR\tWaidron W.\t$2 75\t\tu\t0\n\tFLOUR\tPremium, XXXX\t$2 50\t\tu\t0\n\tBUTTER\twholesale\t12½@18\t\tu\t0\n\tBUTTER\tretail\t15@25c\t\tu\t0\n\tBUTTER\tcountry\t15½c\t\tu\t0\n\tSHIP STUFF\t\t$10\tper ton\tu\t1\n\tONIONS\t\t65@70c\tper bushel\tu\t1\n\tONIONS\tretail\t$1\t\tu\t1\n\tPOULTRY\tchickens\t$1 50@$2 00\t\tu\t0\n\tPOULTRY\tchickens, retail\t$3 00\tper dozen\tu\t0\n\tPOULTRY\tturkeys, dressed, retail\t10c\tper pound\tu\t0\n\tPOULTRY\tgeese, dressed\t10c\tper pound\tu\t0\n\tPOULTRY\tducks, dressed\t25c\teach\tu\t0\n\tHONEY\t\t9c\tper pound\tu\t1\n\tCRANBERRIES\t\t$6 00\tper bbl\tu\t1\n\tORANGES\t\t$8 25\tper bbl\tu\t1\nR\t2\t0.86 0.17 0.99 0.21\tL\tStock Market.\t\tHome Markets subheading, local stock sales\t\n\tBEEF COWS\t\t2½@3½c\t\tu\t0\n\tBEEF STEERS\t\t2½@3½c\t\tu\t0\n\tVEAL\t\t1@1½c\t\tu\t0\n\tMUTTON\t\t2½@3c\t\tu\t0\n\tHOGS\t\t$4 00@$5 25\tper cwt\tb\t1\nR\t2\t0.86 0.21 0.99 0.30\tD\tNEW YORK MONEY MARKET\tNew York\tDecember 24\t\t\nR\t2\t0.86 0.30 0.99 0.346\tD\tNEW YORK PRODUCE MARKET\tNew York\tDecember 21\t\t\nR\t3\t0.86 0.40 0.99 0.485\tD\tST. LOUIS PRODUCE MARKET\tSt. Louis\tDecember 24\t\t\nR\t3\t0.86 0.485 0.99 0.535\tD\tST. LOUIS STOCK MARKET\tSt. Louis\tDecember 24\t\t\nR\t3\t0.86 0.535 0.99 0.563\tD\tCHICAGO PRODUCE MARKET\tChicago\tDecember 24\t\t\nR\t1\t0.86 0.59 0.99 0.645\tD\tCHICAGO STOCK MARKET\tChicago\tDecember 24\t\t\nR\t1\t0.86 0.645 0.99 0.705\tD\tK.C. PRODUCE MARKET\tKansas City\tDecember 24\t\t\nR\t1\t0.86 0.705 0.99 0.755\tD\tK. C. STOCK MARKET\tKansas City\tDecember 24\t\t\nN\tHome Markets and its Stock Market subheading are the paper's own town (local); Chicago, Kansas City, New York, St. Louis reports are distant. Top of image 1 continues the Chicago Produce Market from image 3. Several home-market figures unclear, marked ?.",
+ "usage": {
+  "prompt_tokens": 3905,
+  "completion_tokens": 9253,
+  "total_tokens": 13158,
+  "cost": 0.00356538,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00356538,
+   "upstream_inference_prompt_cost": 0.0002343,
+   "upstream_inference_completions_cost": 0.00333108
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8051,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 95.87,
+ "cost": 0.00356538,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84027691_18781226e1",
+ "extra": {},
+ "prompt": "v3",
+ "per_zoom": false
+}

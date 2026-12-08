@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.40 0.36 0.56 0.53\tL\tIOLA MARKET.\tIola\t\t\tDealer's local market list for Iola (Allen Co., Kan.); the same report appears in two overlapping OCR regions of page 3.\n\tCATTLE AND HOGS\tLive hogs\t\t?\t\tu\t0\n\tCATTLE AND HOGS\tDressed hogs\t\t7.00\t\tu\t1\n\tCATTLE AND HOGS\tMilch cows\t\t?\t\tu\t0\n\tCATTLE AND HOGS\tFat cattle\t\t?\t\tu\t0\n\tGRAIN\tWheat\tbest\t1 00\t\tu\t1\n\tGRAIN\tWheat\t2nd best\t75c\t\tu\t1\n\tGRAIN\tCorn\t\t20c\t\tu\t1\n\tGRAIN\tOats\t\t20c\t\tu\t1\n\tPRODUCE\tGreen apples\t\t1.00@1.50\t\tu\t1\n\tPRODUCE\tBeans\tdry\t1.00@1.25\t\tu\t1\n\tPRODUCE\tBeets\t\t?\t\tu\t0\n\tPRODUCE\tTurnips\t\t15c\t\tu\t1\n\tPRODUCE\tButter\t1st quality\t12c\t\tu\t1\n\tPRODUCE\tButter\t2d quality\t10c\t\tu\t1\n\tPRODUCE\tIrish potatoes\t\t?\t\tu\t0\n\tPRODUCE\tEggs\t\t8c\t\tu\t1\n\tPRODUCE\tChickens\tlive\t2 00\tper dozen\tu\t1\n\tHIDES\tGreen\t\t4c\t\tu\t1\n\tHIDES\tDry hide\t\t10c\t\tu\t1\n\tWOOD\tHickory\t\t3 00@3 50\t\tu\t1\n\tSALT\tSalt\tOhio River\t2 50\t\tu\t1\n\tSALT\tSalt\tSaginaw\t2 63\t\tu\t1\n\tPROVISIONS AT RETAIL PRICES\tFlour\tIola Mills, XXXX\t4 00\t\tu\t1\n\tPROVISIONS AT RETAIL PRICES\tFlour\tIola Mills, XXX\t3 25\t\tu\t1\n\tPROVISIONS AT RETAIL PRICES\tGraham flour\tChoice Spring\t4 00\t\tu\t1\n\tPROVISIONS AT RETAIL PRICES\tCorn meal\t\t1 00\tper 100 pounds\tu\t1\n\tPROVISIONS AT RETAIL PRICES\tSalt pork\t\t16c\tper pound\tu\t1\n\tPROVISIONS AT RETAIL PRICES\tHams\tsugar cured\t17c\t\tu\t1\n\tPROVISIONS AT RETAIL PRICES\tSteak\tchoice\t10c\t\tu\t1\n\tCOFFEE\tCoffee\tBest Rio\t28?c\tper pound\tu\t1\n\tCOFFEE\tCoffee\tSecond Rio\t28c\tper pound\tu\t1\n\tTEA\tTea\tImperial\t40\t\tu\t1\n\tTEA\tTea\tGunpowder\t?\t\tu\t0\n\tTEA\tTea\tJapan\t1 00\t\tu\t1\n\tSUGAR\tSugar\tA\t12?c\t\tu\t1\n\tSUGAR\tSugar\tC\t12c\t\tu\t1\n\tSUGAR\tSugar\tXXX\t11?c\t\tu\t1\n\tSUGAR\tSugar\tNew Orleans\t?\t\tu\t0\n\tMOLASSES\tSugar house molasses\t\t65?0c\t\tu\t0\n\tMOLASSES\tSyrup\t\t1.00\t\tu\t0\n\tMOLASSES\tNew Orleans\t\t1 00\t\tu\t1\n\tMOLASSES\tSorghum\t\t50c\t\tu\t1\n\tMISCELLANEOUS\tCoal oil\t\t23c\tper gallon\tu\t1\n\tMISCELLANEOUS\tStoneware\t\t14?c\tper gallon\tu\t0\n\tMISCELLANEOUS\tJars, glass\t\t1 30 to 3 00\tper dozen\tu\t1\nN\tHeading reads IOLA MARKET.; preceding local news signed \"Fullwoudy\" and the following ADMINISTRATOR'S NOTICE are not market matter and were skipped. Where the OCR ran two figures together a range is shown with @ (green apples, beans, hickory wood); doubtful digits marked ?. Illegible/garbled: live hogs, milch cows, fat cattle, beets, Irish potatoes, gunpowder tea, New Orleans sugar, sugar-house molasses, stoneware, and the first word of the \"glass jars\" line. Flour line's unit (\"per loulbs\") unreadable, left blank.",
  "usage": {
   "prompt_tokens": 2446,
-  "completion_tokens": 16000,
-  "total_tokens": 18446,
-  "cost": 0.00590676,
+  "completion_tokens": 10383,
+  "total_tokens": 12829,
+  "cost": 0.00388464,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,21 +14,21 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.00590676,
+   "upstream_inference_cost": 0.00388464,
    "upstream_inference_prompt_cost": 0.00014676,
-   "upstream_inference_completions_cost": 0.00576
+   "upstream_inference_completions_cost": 0.00373788
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 9327,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Makora",
- "finish": "length",
- "seconds": 77.42,
- "cost": 0.00590676,
- "error": "empty reply",
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 52.22,
+ "cost": 0.00388464,
+ "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_sn83040340_18760219e1",
  "extra": {},

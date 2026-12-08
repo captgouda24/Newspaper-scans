@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.70 0.76 0.84 1.00\tL\tTHE MARKETS.\tAshtabula\tAug. 16, 1875\tDealers Pay the following Prices.\theading and most prices illegible in OCR\n\t\tFruit\tNo. 1\t?\tper ?\tu\t0\n\t\tCorn\tShelled\t?\t?\t?\tu\t0\n\t\tOats\tOld\t?\t?\t?\tu\t0\n\t\tCorn Meal\t?\t?\t18.00\t?\tu\t0\n\t\tCorn Oats\t?\t?\t36.00\t?\tu\t0\n\t\tBuckwheat\t?\t?\t?\tper ton\tu\t0\n\t\tHay\t?\t?\t?\tper br. at Harbor\tu\t0\n\t\tHay\t?\t?\t?\tin sum\tu\t0\n\t\tApples\t?\t?\t75\t?\tu\t0\n\t\tPotatoes\tOld\t?\t?\t?\tretail\tu\t0\n\t\tPotatoes\tNew\t?\t?\t?\t?\tu\t0\n\t\tBlackberries\t?\t?\t?\t?\tu\t0\n\t\tPigeons\t?\t?\t17\t?\tu\t0\n\t\tHens\t?\t?\t?\t?\tu\t0\n\t\tIce\t?\t?\t?\tper wt\tu\t0\n\t\tVegetables\t?\t?\t?\tper gallon\tu\t0\n\t\tFowls\t?\t?\t?\t?\tu\t0\n\t\tDucks\t?\t?\t?\t?\tu\t0\n\t\tSoup Fowls\t?\t?\t?\t?\tu\t0\n\t\tHams\t?\t?\t?\tdried\tu\t0\n\t\tTongue\t?\t?\t?\t?\tu\t0\n\t\tDried Chickens\t?\t?\t10\t?\tu\t0\nN\tOnly one image provided; OCR is very noisy and most prices are unreadable. The market is Ashtabula, Ohio (local).",
+ "usage": {
+  "prompt_tokens": 1829,
+  "completion_tokens": 472,
+  "total_tokens": 2301,
+  "cost": 0.00027966,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00027966,
+   "upstream_inference_prompt_cost": 0.00010974,
+   "upstream_inference_completions_cost": 0.00016992
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.88,
+ "cost": 0.00027966,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88078580_18750820e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

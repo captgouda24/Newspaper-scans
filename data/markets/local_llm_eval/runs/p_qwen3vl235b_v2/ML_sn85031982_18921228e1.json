@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t13\nR\t13\t0.73 0.41 0.96 0.54\tD\tTHE MARKETS.\tKansas City\tDecember 26, 1892\t\t\nN\tMarket report for Kansas City, a distant market per rules; transcribed as distant despite being in a local paper.",
+ "usage": {
+  "prompt_tokens": 3106,
+  "completion_tokens": 76,
+  "total_tokens": 3182,
+  "cost": 0.00069106,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00069106,
+   "upstream_inference_prompt_cost": 0.00054666,
+   "upstream_inference_completions_cost": 0.0001444
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 3.4,
+ "cost": 0.00069106,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn85031982_18921228e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

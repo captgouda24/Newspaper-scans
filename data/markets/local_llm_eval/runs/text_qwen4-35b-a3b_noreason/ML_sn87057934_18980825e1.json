@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t2\t0.35 0.149 0.528 0.435\tL\tMarkets\tAudubon\t\tCorn 21c, oats 17c, wheat 45c, barley 28c, hogs $3.00.\tOne-line local market note in personal column\n\tCorn\t\t\t21c\t\tl\t1\n\tOats\t\t\t17c\t\tl\t1\n\tWheat\t\t\t45c\t\tl\t1\n\tBarley\t\t\t28c\t\tl\t1\n\tHogs\t\t\t$3.00\t\tl\t1\nR\t4\t0.065 0.024 0.243 0.315\tL\tBrayton Wednesday's Markets\tBrayton\tWednesday\tOats 16½c, wheat 47c, corn 21c.\tOne-line local market note in personal column\n\tOats\t\t\t16½c\t\tl\t1\n\tWheat\t\t\t47c\t\tl\t1\n\tCorn\t\t\t21c\t\tl\t1\nR\t1\t0.746 0.49 0.925 1.0\tD\tCHICAGO MARKETS\tChicago\tAug. 24\t\t\nR\t1\t0.746 0.49 0.925 1.0\tD\tSouth Omaha Live Stock\tSouth Omaha\tAug. 24\t\t\nR\t1\t0.746 0.49 0.925 1.0\tD\tChicago Live Stock\tChicago\tAug. 24\t\t\nR\t1\t0.746 0.49 0.925 1.0\tD\tKansas City Live Stock\tKansas City\tAug. 24\t\t\nR\t1\t0.746 0.49 0.925 1.0\tD\tSt. Louis Grain\tSt. Louis\tAug. 24\t\t\nN\tImages 2 and 4 contain brief one-line local market notes embedded in personal/news columns; image 3 has no market report.",
+ "usage": {
+  "prompt_tokens": 4492,
+  "completion_tokens": 489,
+  "total_tokens": 4981,
+  "cost": 0.00044556,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00044556,
+   "upstream_inference_prompt_cost": 0.00026952,
+   "upstream_inference_completions_cost": 0.00017604
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 2.43,
+ "cost": 0.00044556,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87057934_18980825e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

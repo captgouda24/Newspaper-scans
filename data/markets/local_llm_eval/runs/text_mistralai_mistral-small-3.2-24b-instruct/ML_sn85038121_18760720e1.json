@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\n\nR\t3\t0.713 0.0 0.865 0.533\tD\tCincinnati Market.\tCincinnati\tJuly 17\tWheat: prime to choice white $1 05 to $1 15: prime to choice red $1 00 to $1 10. Ear corn sold moderate ly at 47c. M 4C CATTLE. Market ruled dull, and closed at the following range of prices: Common, 2c. to 3c.; lair to meuium, 3&c. to 4c; and good butcher grades, iiinus. Market cioscu nrm amie ioi lowlng range of prices : Common and tail ends, $U 00 to $G 30; fair to good light, $G 35 to $G CO, and fair to good heavy. $8 45 to tG CO. btlKKf. supply fair and market quiet at 2c. to for common to good per lb. gross.\n\nR\t3\t0.713 0.0 0.865 0.533\tL\tGallipolis Prices Current.\tGallipolis\tFor the week ending July 19. 1876.\tBUYING PRICES FOR COUNTRY PRODUCE Wheat, red, per bush.,  !)00 00 \" white, J  O0Q0 00 Corn,  3540 Rye  1 3000 Barley  1 1500 Sugar Cane Seed, per bush,  25 Oats  40000 Flaxseed  1 25 Flour, cwt '  3 003 Buckwheat flour, cwt  00 Corn Meal, bush  50C0 Potatoes, J bush  2030 winte ueans  901 00 Dried Apples f bush  0 000 00 uo i'eacnes no  0 000 00 Feathers tb  3040 Butter  12K to 15 Eggs doz  S10 Bacon llanis  1300 do Sides  13(u00 do Shoulders  11 Hav TS ton  14 001G 00 Sorghum Molasses gal  3540 Ureen uiues,  G to\n\n\t\tWheat\tred\t?00 00\tper bush.\tb\t0\n\t\tWheat\twhite\t?  O0Q0 00\tper bush.\tb\t0\n\t\tCorn\t\t3540\t\tper bush.\tb\t0\n\t\tRye\t\t1 3000\t\tper bush.\tb\t0\n\t\tBarley\t\t1 1500\t\tper bush.\tb\t0\n\t\tSugar Cane Seed\t\t25\tper bush.\tb\t0\n\t\tOats\t\t40000\t\tper bush.\tb\t0\n\t\tFlaxseed\t\t1 25\t\tper bush.\tb\t0\n\t\tFlour\t\t3 003\t\tper cwt.\tb\t0\n\t\tBuckwheat flour\t\t00\tper cwt.\tb\t0\n\t\tCorn Meal\t\t50C0\t\tper bush.\tb\t0\n\t\tPotatoes\t\t2030\t\tper bush.\tb\t0\n\t\tWhite Beans\t\t901 00\t\tper bush.\tb\t0\n\t\tDried Apples\t\t0 000 00\t\tper bush.\tb\t0\n\t\tPeaches\t\t0 000 00\t\tper bush.\tb\t0\n\t\tFeathers\t\t3040\t\tper lb.\tb\t0\n\t\tButter\t\t12K to 15\t\tper lb.\tb\t0\n\t\tEggs\t\tS10\t\tper doz.\tb\t0\n\t\tBacon\t\t1300\t\tper lb.\tb\t0\n\t\tBacon Sides\t\t13(u00\t\tper lb.\tb\t0\n\t\tBacon Shoulders\t\t11\t\tper lb.\tb\t0\n\t\tHay\t\t14 001G 00\t\tper ton.\tb\t0\n\t\tSorghum Molasses\t\t3540\t\tper gal.\tb\t0\n\t\tGreen Beans\t\tG to\t\tper bush.\tb\t0\n\nN\tThe \"Cincinnati Market\" report is marked as distant (D) because it refers to Cincinnati, a major city. The \"Gallipolis Prices Current\" report is marked as local (L) because it refers to Gallipolis, a smaller town, and includes buying prices for country produce. The OCR text contains many errors, especially in prices, which are transcribed as-is with unclear digits marked as ?. The \"RETAIL PRICES\" section is not transcribed as it does not list market prices for farm produce or livestock.",
+ "usage": {
+  "prompt_tokens": 3310,
+  "completion_tokens": 1186,
+  "total_tokens": 4496,
+  "cost": 0.00048545,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00048545,
+   "upstream_inference_prompt_cost": 0.00024825,
+   "upstream_inference_completions_cost": 0.0002372
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 19.29,
+ "cost": 0.00048545,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85038121_18760720e1",
+ "extra": {},
+ "input": "ocr_text"
+}

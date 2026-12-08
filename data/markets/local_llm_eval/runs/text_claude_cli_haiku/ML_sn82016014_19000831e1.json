@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t6 6 6\nR\t6\t0.68 0.56 0.86 0.66\tL\tTopeka Markets Today\tTopeka\tAug. 31\t\tLocal: Topeka market report. Per-unit not printed. Range separators lost in OCR for cattle and hogs. Corn \"34HC\" read as 34?c.\n\t\tCATTLE\tCows\t\t$3.00?3.15\t\tu\t1\n\t\tCATTLE\tHeifers\t\t$3.00?3.25\t\tu\t1\n\t\tHOGS\tLight\t\t$4.70?4.90\t\tu\t1\n\t\tHOGS\tMedium and heavy\t\t$4.70?4.85\t\tu\t1\n\t\tGRAIN\tWheat\tNo. 2\t63c\t\tu\t1\n\t\tGRAIN\tCorn, mixed\tNo. 2\t34?c\t\tu\t1\n\t\tGRAIN\tCorn, white\tNo. 2\t35c\t\tu\t1\n\t\tGRAIN\tOats\tNo. 2\t24c\t\tu\t1\n\t\tGRAIN\tHay\t\t$5.00?5.50\t\tu\t1\n\t\tPRODUCE\tEggs\t\t12 cents\t\tu\t1\n\t\tPRODUCE\tChickens\t\t6 cents\t\tu\t1\n\t\tPRODUCE\tButter\t\t16 cents\t\tu\t1\nR\t6\t0.69 0.64 0.83 0.70\tL\tTopeka Side Market\tTopeka\tAug. 31\tBased on Chicago and Boston quotations\tLocal: net prices paid in Topeka this week. Heading cut at the region edge; same report appears in two overlapping regions, transcribed once.\n\t\tGreen salt cured\t\t6c\t\tb\t1\n\t\tNo. 1 tallow\t\t3c\t\tb\t1\n\t\tGreen salt half cured\t\t5c\t\tb\t1\nR\t6\t0.69 0.63 0.83 0.96\tD\tMarket Gossip\tChicago; Omaha; St. Joe; St. Louis; Kansas City; New York; Minneapolis; Duluth; Paris; Liverpool; London; Antwerp\tAug. 31\tFurnished by J. C. Goings, Commission Merchant, Topeka\tDistant market news column\nR\t6\t0.68 0.66 0.88 0.68\tD\tSugar and Coffee\tNew York\tAug. 31\t\t\nR\t6\t0.68 0.68 0.88 0.70\tD\tCotton\tGalveston, Texas\tAug. 31\t\t\nR\t6\t0.68 0.70 0.90 0.80\tD\tRanges of Prices on Stocks\tNew York\tAug. 31\t\t\nR\t6\t0.68 0.82 0.90 0.91\tD\tRange of Prices (grain and provisions)\tNew York; Kansas City; Chicago\tAug. 31\t\t\nR\t6\t0.82 0.48 0.97 0.50\tD\tCotton Market\tNew York\tAug. 31\t\t\nR\t6\t0.82 0.505 0.97 0.53\tD\tButter Market\tNew York\tAug. 31\t\t\nN\tPage 6 image 2 also has a fragment of bond quotations at its top edge, which is not a market report. Image 1 has stray fragments \"fancy, 16c.\" and \"EGGS Fresh, 12c.\" that could not be tied to a report, so they were not transcribed. Per-unit for local prices was not printed. Bboxes are estimates.",
+ "usage": {
+  "prompt_tokens": 9675,
+  "completion_tokens": 10328
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 44.48,
+ "cost": 0.00664926,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn82016014_19000831e1",
+ "extra": {},
+ "input": "ocr_text"
+}

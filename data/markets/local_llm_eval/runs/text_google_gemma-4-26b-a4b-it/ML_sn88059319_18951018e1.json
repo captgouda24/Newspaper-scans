@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.75 0.85 0.95 0.98\tL\tCRESCO MARKETS\tCresco\t\t(Corrected each issue.)\n\t\tGRAIN\tWheat\tNo. 2\t7.00\tper bu\tu\t1\n\t\tGRAIN\tOats\t..\t..\t..\t..\t..\t0\n\t\tGRAIN\tCorn\t..\t..\t..\t..\t..\t0\n\t\tLIVE STOCK\tHorses\t..\t3.25\t..\tu\t1\n\t\tLIVE STOCK\tBeef on foot\t..\t14.00\t..\tu\t1\n\t\tLIVE STOCK\tSteers\t..\t14.00\t..\tu\t1\n\t\tDAIRY\tChoice Dairy Butter\t..\t18@\tper doz\tu\t1\n\t\tDAIRY\tChoice Creamery Butter\t..\t15@\tper doz\tu\t1\n\t\tDAIRY\tUnsalted Butter\t..\t11@\tper doz\tu\t1\n\t\tDAIRY\tCream per luc\t..\t..\t..\t..\t..\t0\n\t\t..\tPotatoes\t..\t1.00\t..\tu\t1\n\t\t..\tOnions\t..\t1.00\t..\tu\t1\n\t\t..\tHay, tame\t..\t7.00\t..\tu\t1\n\t\t..\tHay, wild\t..\t4.60\t..\tu\t1\n\t\t..\tWood, hard, dry\t..\t6.00\t..\tu\t1\n\t\t..\tWood, soft, dry\t..\t3.00\t..\tu\t1\nN\tOCR errors in prices (e.g., \"3.23®\", \"14 »4-4\", \"1:t@\", \"15«!\", \"11©\") make exact digits difficult; used closest legible values.",
+ "usage": {
+  "prompt_tokens": 1927,
+  "completion_tokens": 426,
+  "total_tokens": 2353,
+  "cost": 0.0002725,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002725,
+   "upstream_inference_prompt_cost": 0.0001447,
+   "upstream_inference_completions_cost": 0.0001278
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 2.84,
+ "cost": 0.0002725,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn88059319_18951018e1",
+ "extra": {},
+ "input": "ocr_text"
+}

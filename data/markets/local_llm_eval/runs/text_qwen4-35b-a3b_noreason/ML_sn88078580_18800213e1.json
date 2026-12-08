@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.834 0.146 1.0 0.534\tL\tASHTABULA MARKETS.\tAshtabula\tJan. 1880\tDEALERS PAY THE FOLLOWING PRICES.\t\t\n\tApples, dried\t\t\tper lb\tu\t0\n\tButter\t\t\tper lb\tu\t0\n\tBeans\t\t\tper bu\tu\t0\n\tCheese\t\t\tper lb\tu\t0\n\tCorn, shelled\t\t\tper bu\tu\t0\n\tEggs\t\t\tper doz\tu\t0\n\tLard\t\t\tper lb\tu\t0\n\tOats\t\t\tper bu\tu\t0\n\tPotatoes\t\t\tper bu\tu\t0\n\tPeaches, dried\t\t\tper lb\tu\t0\n\tVinegar\t\t\tper gal\tu\t0\n\tChessnuts\t\t\tper bu\tu\t0\n\tHickory nuts\t\t\tper bu\tu\t0\n\tChickens, dressed\t\t\tper pound\tu\t0\n\tTurkeys\t\t\tper pound\tu\t0\nR\t2\t0.834 0.146 1.0 0.534\tL\tSELLING PRICES AT RETAIL.\tAshtabula\tJan. 1880\t\tselling prices at retail\n\tApples, dried\t\t\t?\tin\tu\t0\n\tButter\t\t\t20 to ?\tper lb\ts\t0\n\tBeans\t\t\t?\tper bu\ts\t0\n\tBran\t\t\t?\tper cwt\ts\t0\n\tChop feed\t\t\t?\tper cwt\ts\t0\n\tCorn Meal\t\t\t?\tper cwt\ts\t0\n\tCheese\t\t\t.15\tper lb\ts\t1\n\tEggs\t\t\t?\tper doz\ts\t0\n\tCorn, in the ear\t\t\t? to ?\tper bu\ts\t0\n\tOysters, Standards\t\t\t?\tper ?\ts\t0\n\tOysters, Selects\t\t\t?\tper ?\ts\t0\n\tOysters, Bulk\t\t\t.30\tper ?\ts\t0\n\tFlour, Peerless\t\t\t1.?0\tper sack\ts\t0\n\tFlour, Mich. white wheat\t\t\t1.?0\tper sack\ts\t0\n\tFlour, Surprise\t\t\t2.40\tper sack\ts\t1\n\tFlour, Neptune\t\t\t?\tper sack\ts\t0\n\tFlour, Denver Col. W.W.\t\t\t2.?0\tper sack\ts\t0\n\tFlour, XXX W.W.\t\t\t?\tper sack\ts\t0\n\tFlour, XX\t\t\t1.?0\tper sack\ts\t0\n\tFlour, Buckeye\t\t\t1.?5\tper sack\ts\t0\n\tFlour, Ohio Mills, A white\t\t\t1.?0\tper sack\ts\t0\n\tFlour, Ohio Mills, X A Amber\t\t\t1.?5\tper sack\ts\t0\n\tFlour, Ohio Mills, A Amber\t\t\t1.?0\tper sack\ts\t0\n\tFlour, Ohio Mills, Graham\t\t\t.60\tper sack\ts\t1\n\tFlour, New Era, Ohio Mills\t\t\t?\tper sack\ts\t0\n\tMeal, Ohio Mills, bolted\t\t\t?\tper sack\ts\t0\n\tMiddlings\t\t\t1.15\tper cwt\ts\t1\n\tPotatoes\t\t\t.50\tper bu\ts\t1\n\tLard\t\t\t.09\tper lb\ts\t1\n\tPeaches, dried\t\t\t.15\tper lb\ts\t1\n\tSalt\t\t\t1.?0\tper bbl\ts\t0\n\tVinegar\t\t\t.20\tper gal\ts\t1\n\tChickens, dressed\t\t\t.10\tper pound\ts\t1\n\tTurkeys\t\t\t.12\tper pound\ts\t1\nR\t2\t0.834 0.146 1.0 0.534\tL\tSELLING AND PAYING PRICES AT WHOLE.\tAshtabula\tJan. 1880\t\twholesale prices\n\tMiddlings\t\t\t20.00\tper ton\ts\t1\n\tCorn Meal\t\t\t24.00\tper ton\ts\t1\n\tCorn Meal\t\t\t?4.00\tper ton\ts\t0\n\tCorn\t\t\t.50\tper bushel (paying)\tb\t1\n\tOats\t\t\t?\tper bu\ts\t0\nN\tImage 1 contains a dealer's ad (Fisk & Silliman, Ashtabula) mentioning they pay market price for No. 1 wheat and highest market prices for oats but no specific prices are given; also an express company rate table — neither is a market report. The Ashtabula Markets section on image 2 has many prices obscured by OCR noise; only clearly legible digits are transcribed.",
+ "usage": {
+  "prompt_tokens": 3024,
+  "completion_tokens": 1084,
+  "total_tokens": 4108,
+  "cost": 0.000527904,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000527904,
+   "upstream_inference_prompt_cost": 0.000137664,
+   "upstream_inference_completions_cost": 0.00039024
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 7.41,
+ "cost": 0.000527904,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88078580_18800213e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

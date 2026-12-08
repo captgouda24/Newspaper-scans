@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.245 0.789 0.397 1.0\tL\tPERRYSBURG MARKET.\tPERRYSBURG\tJuly 21, 1870\t\t\n\tCorn\tEar Corn\t15c\tper 100 lbs.\tu\t1\n\tCorn\tShelled Corn\t?\tper bushel\tu\t1\n\tWheat\t\t1 2/4@1 3/4\tper bushel\tu\t1\n\tButter\t\t20@21c\tper lb.\tu\t1\n\tEggs\t\t18@20c\tper doz.\tu\t1\n\tLard\t\t22@25c\tper lb.\tu\t1\n\tPotato\t\t10@1 1/2\tper bushel\tu\t1\n\tSalt\t\t25\tper barrel\tu\t1\n\tWool\t30@40\tper lb.\tu\t1\n\tGreen hide\t\t75\tper\tu\t1\n\tHides and Skins\tCured, good, dry\t\t\tu\t1\nN\tThe OCR text for Corn and Wheat is highly distorted; prices for Corn and Wheat are estimated based on legible fragments.",
+ "usage": {
+  "prompt_tokens": 1679,
+  "completion_tokens": 285,
+  "total_tokens": 1964,
+  "cost": 0.00018593,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00018593,
+   "upstream_inference_prompt_cost": 0.00011753,
+   "upstream_inference_completions_cost": 6.84e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 3.0,
+ "cost": 0.00018593,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn87076843_18710721e1",
+ "extra": {},
+ "input": "ocr_text"
+}

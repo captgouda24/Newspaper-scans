@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.68 0.55 0.97 0.93\tL\tHILLSBORO MARKETS.\tHillsboro\tTuesday, Oct. 10, 1899.\tCorrected Weekly by Richards, Stevens & Co, Retail Grocers.\tLocal town market report.\n\t\tBuying Prices\tWheat\t\tbushel\t65\t\tb\t1\n\t\tBuying Prices\tCorn\tNew\t25\t\tb\t1\n\t\tBuying Prices\tOats\t\t22\t\tb\t1\n\t\tBuying Prices\tPotatoes\t\t40@45\t\tb\t1\n\t\tBuying Prices\tWhite Beans\t\tbushel\t\tb\t1\n\t\tBuying Prices\tButter\t\t12@14\t\tb\t1\n\t\tBuying Prices\tEggs\t\tdozen\t15\t\tb\t1\n\t\tBuying Prices\tYoung Chickens\t\t6½\t\tb\t1\n\t\tBuying Prices\tChickens\t\t6\tper lb\tb\t1\n\t\tBuying Prices\tTurkeys\t\t4\tper lb\tb\t1\n\t\tBuying Prices\tDucks\t\tpound\t\tb\t1\n\t\tBuying Prices\tBacon, Hams\t\t7@8\tpound\tb\t1\n\t\tBuying Prices\tBacon, Sides\t\t5½\t\tb\t1\n\t\tBuying Prices\tBacon, Shoulders\t\t\t\tb\t0\n\t\tBuying Prices\tLard\t\t6\t\tb\t1\n\t\tBuying Prices\tHay\t\t8@9 00\tton\tb\t1\n\t\tRetail Prices\tEx. C Sugar\t\t5½\t\ts\t1\n\t\tRetail Prices\tA Sugar\t\t5½\t\ts\t1\n\t\tRetail Prices\tGranulated Sugar\t\t7\t\ts\t1\n\t\tRetail Prices\tCnt Loaf and Powdered Sugar\t\t8½\t\ts\t1\n\t\tRetail Prices\tCoffee\tRio\t10@15\t\ts\t1\n\t\tRetail Prices\tTea\tImperial, Y. H. and G. P.\t25@80\t\ts\t1\n\t\tRetail Prices\tTea\tBlack\t30@40\t\ts\t1\n\t\tRetail Prices\tCheese\tfactory\t15@19\t\ts\t1\n\t\tRetail Prices\tFlour\tgood family brands\t1 80@2 00\tcwt\ts\t1\n\t\tRetail Prices\tMolasses\tN. O.\t45\tgallon\ts\t1\n\t\tRetail Prices\tSorghum\t\t25\t\ts\t1\n\t\tRetail Prices\tCoal Oil\t\t10@.15\t\ts\t1\n\t\tRetail Prices\tSalt\t\t90\t\ts\t1\n\t\tRetail Prices\tHams\tcity sugar cured\t12@13\tpound\ts\t1\n\t\tLive Stock\tReeves\t\tcwt., gross\t8 00@8 50\tcwt\tu\t1\n\t\tLive Stock\tReeves\t\tshipping\t4 00@4 50\t\tu\t1\n\t\tLive Stock\tSheep and Lambs\t\t3 00@4 00\tper cwt\tu\t1\n\t\tLive Stock\tHogs\t\tcwt., gross\t3 50@4 00\tcwt\tu\t1\n\t\tLive Stock\tStock Hogs\t\tgross\t3 40@4 00\t\tu\t1\n\t\tLive Stock\tMilch cows\twith calves\t20 00@80 00\t\tu\t1\nR\t6\t0.63 0.82 0.80 0.93\tD\tTHE MARKETS.\tCincinnati\tCincinnati Oct. 15\t\t\t\nR\t6\t0.63 0.93 0.80 0.96\tD\tCHICAGO\tChicago\t\t\t\nR\t6\t0.63 0.96 0.80 0.98\tD\tNEW YORK\tNew York\t\t\t\nR\t6\t0.63 0.97 0.80 0.99\tD\tBALTIMORE\tBaltimore\t\t\t\nR\t6\t0.63 0.98 0.80 1.0\tD\tINDIANAPOLIS\tIndianapolis\t\t\t\nN\tHillsboro is the paper's local town, so its market is transcribed as local. The \"THE MARKETS\" column lists big-city markets (Cincinnati, Chicago, New York, Baltimore, Indianapolis) noted as distant with no rows. Some buying/retail figures show a range separator printed as a small \"a\"/\"@\"; transcribed as ranges.",
+ "usage": {
+  "prompt_tokens": 2185,
+  "completion_tokens": 6822,
+  "total_tokens": 9007,
+  "cost": 0.002528652,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1024,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.002528652,
+   "upstream_inference_prompt_cost": 7.2732e-05,
+   "upstream_inference_completions_cost": 0.00245592
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5773,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 47.83,
+ "cost": 0.002528652,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038161_18991019e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

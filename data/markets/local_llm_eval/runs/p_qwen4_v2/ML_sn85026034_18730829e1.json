@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1 2\t0.57 0.60 0.68 0.70\tL\tFINDLAY MARKETS.\tFindlay\tFriday, August 28, 1873\tJEFFERSON OFFICE.\tThe market is good and fair prices have been obtained the past week, with fair prospects for this week:\n\t\tWheat\t\t$1 25@1 20\t\tu\t1\n\t\tOats\t\t25@30\t\tu\t1\n\t\tCorn\t\t40@35\t\tu\t1\n\t\tFeathers\t\t50@60\t\tu\t1\n\t\tPotatoes\t\t40@65\t\tu\t1\n\t\tApples\t\t25@30\t\tu\t1\n\t\tBeans\t\t$2 00\t\tu\t1\n\t\tButter\t\t12@14\t\tu\t1\n\t\tEggs\t\t14\t\tu\t1\n\t\tLard\t\t7\t\tu\t1\n\t\tHay\t\t$10 00@12 00\tper ton\tu\t1\n\t\tBeeswax\t\t25\t\tu\t1\n\t\tTallow\t\t7\t\tu\t1\n\t\tHides\tDry\t14\t\tu\t1\n\t\tHides\tGreen\t7\t\tu\t1\n\t\tBacon\tHams\t10\t\tu\t1\n\t\tBacon\tSide and Shoulder\t7\t\tu\t1\n\t\tSalt\t\t$2 25\t\tu\t1\n\t\tWool\t\t35@41\t\tu\t1\nR\t2\t0.57 0.71 0.68 0.86\tD\tLIVE STOCK MARKETS.\tBuffalo\tAugust 27\t\t\nR\t2 3\t0.57 0.86 0.68 0.95\tD\tLIVE STOCK MARKETS.\tChicago\tAugust 27\t\t\nN\tFindlay Markets is the local report; the Live Stock Markets reports datelined Buffalo and Chicago are distant big-city stock markets, so noted only.",
+ "usage": {
+  "prompt_tokens": 3423,
+  "completion_tokens": 5896,
+  "total_tokens": 9319,
+  "cost": 0.00232794,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00232794,
+   "upstream_inference_prompt_cost": 0.00020538,
+   "upstream_inference_completions_cost": 0.00212256
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5414,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 53.85,
+ "cost": 0.00232794,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85026034_18730829e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

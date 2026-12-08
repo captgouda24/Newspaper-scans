@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.682 0.314 0.966 0.581\tL\tCRESCO MARKETS\t\tCresco\tCorrected each issue\t\tnote: \"Corrected each issue\" suggests local market report\n\t\tWheat\t\t60@65\tper bu\tb\t1\n\t\tOats\t\t60\tper bu\tb\t1\n\t\tCorn\t\t70\tper bu\tb\t1\n\t\tRye\t\t60\tper bu\tb\t1\n\t\tHorses\t\t3.23@\tper head\tb\t1\n\t\tSteers\t\t14@14.4\tper head\tb\t1\n\t\tButter, Choice Dairy\t\t14@\tper lb\tb\t1\n\t\tButter, Choice Creamery\t\t15@\tper lb\tb\t1\n\t\tButter, Unsalted\t\t11@\tper lb\tb\t1\n\t\tCream\t\t11\tper gal\tb\t1\n\t\tEggs\t\t1.00\tper dozen\tb\t1\n\t\tPotatoes\t\t1.3\tper bu\tb\t1\n\t\tOnions\t\t1.00\tper bu\tb\t1\n\t\tHay, tame\t\t7.00\tper ton\tb\t1\n\t\tHay, wild\t\t4.60\tper ton\tb\t1\n\t\tWood, hard, dry\t\t6.00\tper cord\tb\t1\n\t\tWood, soft, dry\t\t4.60\tper cord\tb\t1\nN\tOCR text contains fragments of unrelated content (e.g., \"The Van Leuven Case\") but the market report is clearly local to Cresco.",
+ "usage": {
+  "prompt_tokens": 1946,
+  "completion_tokens": 402,
+  "total_tokens": 2348,
+  "cost": 0.00022635,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00022635,
+   "upstream_inference_prompt_cost": 0.00014595,
+   "upstream_inference_completions_cost": 8.04e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 4.45,
+ "cost": 0.00022635,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn88059319_18951018e1",
+ "extra": {},
+ "input": "ocr_text"
+}

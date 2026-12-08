@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t10\nR\t10\t0.50 0.18 0.67 0.26\tL\tDenison Local Markets.\tDenison\t\t\n\t\tWHEAT\t\t55c\t\tu\t1\n\t\tHOGS\t\t6.00\t\tu\t1\n\t\tCORN\t\t34c\t\tu\t1\n\t\tEGGS\t\t13\t\tu\t1\n\t\tOATS\t\t27c\t\tu\t1\n\t\tBUTTER\t\t11\t\tu\t1\nR\t10\t0.50 0.26 0.67 0.98\tD\tLatest Chicago Markets.\tChicago\tMay 15, 1903\tWEARE COMMISSION CO.\t",
+ "usage": {
+  "prompt_tokens": 1745,
+  "completion_tokens": 166,
+  "total_tokens": 1911,
+  "cost": 0.00023094,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1024,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00023094,
+   "upstream_inference_prompt_cost": 0.0001745,
+   "upstream_inference_completions_cost": 5.644e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 2.16,
+ "cost": 0.00023094,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn84038095_19030516e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

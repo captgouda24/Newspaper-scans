@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t2\t0.13 0.46 0.90 1.00\tD\tTHE MARKETS.\tDetroit\t\t\nR\t1\t0.10 0.36 0.90 0.62\tD\tEAST BUFFALO.\tEast Buffalo\t\t\nR\t1\t0.10 0.66 0.90 0.93\tD\tGrain, Etc.\tDetroit\t\t\nR\t3\t0.05 0.02 0.21 0.18\tL\tBELDING MARKETS\tBelding\tCorrected each week on Thursday morning at 10 o'clock.\t\n\tWheat\tred\t99\t\tu\t1\n\tWheat\twhite\t99\t\tu\t1\n\tCorn\t\t76\t\tu\t1\n\tOats\t\t55\t\tu\t1\n\tFlour\t\t2 50\tper cwt\tu\t1\n\tBeans\t\t2 50\t\tu\t1\n\tHay\tbaled\t14 00\tper ton\tu\t1\n\tPotatoes\t\t55\t\tu\t1\n\tButter\t\t14\t\tu\t1\n\tEggs\t\t14\t\tu\t1\n\tApples\t\t50\tper bushel\tu\t1\n\tChickens\tlive\t07@08\t\tu\t1\n\tChickens\tdressed\t10\t\tu\t1\n\tCattle\tlive\t250@4 00\t\tu\t1\n\tCattle\tdressed\t5 00@6 00\t\tu\t1\n\tHogs\talive\t4 00\t\tu\t1\n\tHogs\tdressed\t5 00@5 50\t\tu\t1\n\tHides\t\t4½\t\tu\t1\nN\tDetroit and East Buffalo reports are big-city markets, recorded as distant with no rows. In Belding list an extra mark precedes the 99 on Wheat-red; transcribed as 99.",
+ "usage": {
+  "prompt_tokens": 5585,
+  "completion_tokens": 4656,
+  "total_tokens": 10241,
+  "cost": 0.00201126,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00201126,
+   "upstream_inference_prompt_cost": 0.0003351,
+   "upstream_inference_completions_cost": 0.00167616
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4197,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 34.86,
+ "cost": 0.00201126,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn96076641_19080528e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

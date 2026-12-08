@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.425 0.5 0.819 0.7\tL\tOWOSSO MARKETS.\tCORRECTED EVERY FRIDAY MORNING.\tOwosso\tCorrected Friday morning\tQuoted by Bunting & Filllnge, Grocers.\tQuoted by A. Li. Nichols and City Mills.\tQuoted by Albert Todd & Co\tQuoted by J. H. Copaa & Sons.\tQuoted by the Owosso Poultry Co.\t\n\t\tButter\t\t15 to 17\tper lb\tb\t1\n\t\tEggs\t\t17\tper doz\tb\t1\n\t\tPotatoes\t\t50\tper\tunspecified\t1\n\t\tApples\t\t70 to 80\tper\tunspecified\t1\n\t\tOats\t\t5 to 6\tper bushel\tb\t1\n\t\tWheat\t\t67 to 68\tper bushel\tb\t1\n\t\tRye\t\t45 to 47\tper bushel\tb\t1\n\t\tBeans\t\t1.40 to 1.60\tper bushel\tb\t1\n\t\tCorn, shelled\t\t45 to 40\tper bushel\tb\t1\n\t\tCorn, mixed\t\t45\tper bushel\tb\t1\n\t\tHay, prime\t\t7.50\tper\tunspecified\tb\t1\n\t\tHay, No. 1, mixed\t\t8.50 to 6.00\tper\tunspecified\t1\n\t\tHogs, live\t\t5.25 to 5.50\tper cwt\tb\t1\n\t\tBeef, live\t\t5.80\tper\tunspecified\tb\t1\n\t\tMutton, alive\t\t2.50 to 5.00\tper\tunspecified\tb\t1\n\t\tLambs\t\t4.25\tper\tunspecified\tb\t1\n\t\tDucks\t\t6 to 7\tper\tunspecified\tb\t1\n\t\tFowls\t\t5 to 6\tper\tunspecified\tb\t1\n\t\tChickens\t\t5 to 7\tper\tunspecified\tb\t1\n\t\tYoung Turkeys\t\t7 to 9\tper\tunspecified\tb\t1\n\t\tOld Turkeys\t\t7\tper\tunspecified\tb\t1\nR\t1\t0.5 0.1 0.7 0.3\tD\tMichigan Central Stock Yards\tDetroit\tThursday, Oct. 25th\t\nN\tThe Detroit market report is marked as distant (D) because it refers to a major city (Detroit) and is a stock-yard report. The local market report (Owosso) includes prices for various commodities as quoted by different dealers.",
+ "usage": {
+  "prompt_tokens": 2185,
+  "completion_tokens": 644,
+  "total_tokens": 2829,
+  "cost": 0.0004390125,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004390125,
+   "upstream_inference_prompt_cost": 0.0002458125,
+   "upstream_inference_completions_cost": 0.0001932
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 11.06,
+ "cost": 0.0004390125,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn97070614_19011025e1",
+ "extra": {},
+ "input": "ocr_text"
+}

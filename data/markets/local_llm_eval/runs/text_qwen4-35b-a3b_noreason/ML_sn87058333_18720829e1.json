@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.252 0.648 0.486 0.934\tD\tMarket Reports\tToledo\tAug. 28, 1872\t\t\nR\t1\t0.252 0.648 0.486 0.934\tD\tMarket Reports\tChicago\tAug. 26, 1872\t\t\nR\t1\t0.252 0.648 0.486 0.934\tD\tMarket Reports\tSt. Louis\tAug. 26, 1872\t\t\nN\tAll market reports in this issue are for distant cities (Toledo, Chicago, St. Louis). The \"Butter and Eggs!\" item is a dealer advertisement by Homedale & Warner in Toledo, Iowa, not a printed price list.",
+ "usage": {
+  "prompt_tokens": 2163,
+  "completion_tokens": 196,
+  "total_tokens": 2359,
+  "cost": 0.00040068,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00040068,
+   "upstream_inference_prompt_cost": 0.00025956,
+   "upstream_inference_completions_cost": 0.00014112
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.91,
+ "cost": 0.00040068,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87058333_18720829e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

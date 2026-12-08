@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 3\nN\tNo market reports in these images; page 3 city names (Kansas City, St. Louis) occur in railroad and advertisement text, not a market report.",
+ "usage": {
+  "prompt_tokens": 3003,
+  "completion_tokens": 536,
+  "total_tokens": 3539,
+  "cost": 0.00037314,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00037314,
+   "upstream_inference_prompt_cost": 0.00018018,
+   "upstream_inference_completions_cost": 0.00019296
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 494,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 4.51,
+ "cost": 0.00037314,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85032573_18740423e1_R",
+ "extra": {},
+ "prompt": "v3",
+ "per_zoom": false
+}

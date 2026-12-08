@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\n\nR\t1\t0.484 0.102 0.699 0.36\tL\tWinter wheat, 10 to 15 bushels. Price per bu. $1.10 to $1.15\t\tCorrected Wednesday\tWinter wheat, 10 to 15 bushels. Price per bu. $1.10 to $1.15\tnote: local market prices embedded in letter text\n\t\tWinter wheat\t10 to 15 bushels\t$1.10 to $1.15\tper bu\tunspecified\t1\n\t\tSpring wheat\t10 to 15 bushels\t$1.50 to $1.60\tper bu\tunspecified\t1\n\t\tRye\t15 to 20 bushels\t40 to 50 cents\tper bushel\tunspecified\t1\n\t\tBarley\t10 to 30 bushels\t$1.50 to $1.75\tper bushel\tunspecified\t1\n\t\tOats\t40 to 60 bushels\t35 to 40 cents\tper bushel\tunspecified\t1\n\t\tCorn\t30 to 35 bushels\t40 to 45 cents\tper bushel\tunspecified\t1\n\t\tIrish potatoes\t100 to 175 bushels\t$1.00 to $1.40\tper bushel\tunspecified\t1\n\t\tSweet potatoes\t100 to 125 bushels\t$1.20 to $2.50\tper bushel\tunspecified\t1\n\nN\tNote: The market prices are embedded within a personal letter, not a formal market report section. The prices appear to be local based on the context of the letter describing the agricultural production in the area.",
+ "usage": {
+  "prompt_tokens": 2613,
+  "completion_tokens": 429,
+  "total_tokens": 3042,
+  "cost": 0.000281775,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000281775,
+   "upstream_inference_prompt_cost": 0.000195975,
+   "upstream_inference_completions_cost": 8.58e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 7.87,
+ "cost": 0.000281775,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85038180_18770419e1",
+ "extra": {},
+ "input": "ocr_text"
+}

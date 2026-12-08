@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 4 4\nR\t2\t0.12 0.39 0.88 0.62\tD\tCINCINNATI MARKETS.\tCincinnati\tWed., Dec. 12th\tFrom Daily Enq'\t\nR\t4\t0.12 0.66 0.88 0.99\tD\tThe Markets.\t\t\t\tNew York, Chicago, St. Louis, Cincinnati, Milwaukee, Cleveland, Toledo\nN\tNo local market report in this issue. The only market tables are distant big-city reports: \"CINCINNATI MARKETS\" on p.2 (table closes with the line \"EATON, OHIO.\") and \"The Markets.\" on p.4 covering New York, Chicago, St. Louis, Cincinnati, Milwaukee, Cleveland and Toledo. No rows transcribed for these per the distant rule.",
+ "usage": {
+  "prompt_tokens": 3974,
+  "completion_tokens": 2609,
+  "total_tokens": 6583,
+  "cost": 0.00117768,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00117768,
+   "upstream_inference_prompt_cost": 0.00023844,
+   "upstream_inference_completions_cost": 0.00093924
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2420,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 7.75,
+ "cost": 0.00117768,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85034457_18721226e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

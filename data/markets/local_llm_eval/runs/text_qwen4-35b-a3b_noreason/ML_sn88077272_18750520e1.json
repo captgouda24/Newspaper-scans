@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5 6 7 8 9\nR\t1\t0.248 0.72 0.396 0.87\tL\tEATON MARKETS.\tEaton\t\t\n\t\tPRODUCE\t\tBuying Selling\t\t\n\t\tPRODUCE\tHemp\tpounds\t1 60\tper lb\tb\t0\n\t\tPRODUCE\tHemp\ttops\t10\tper doz\tb\t0\n\t\tPRODUCE\tLard\t\t18\tper lb\tb\t0\n\t\tPRODUCE\tFlour\t\t8 50\tper bbl\tb\t0\n\t\tPRODUCE\tOnions\t\t1 50\tper tins\tb\t0\n\t\tPRODUCE\tOnions\t\t2 50\tper tins\ts\t0\n\t\tPRODUCE\tRhubarb\t\t11\tper lb\tb\t0\n\t\tGRAIN\tWheat\t\t1 15\tper bus\tu\t0\n\t\tGRAIN\tCorn\t\t?\tper bus\tu\t0\n\t\tGRAIN\tCorn\t\t55\tper bus\tu\t0\n\t\tGRAIN\tCorn\t\t?\tper bus\tu\t0\n\t\tGRAIN\tTimothy-seed\t\t2 00\tper bus\tu\t0\n\t\tGRAIN\tClover-seed\t\t2 50\tper bus\tu\t0\nR\t2\t0.801 0.828 0.929 1.0\tL\tWHOLESALE AND RETAIL DEALER IN Provisions, OYSTERS\tEaton, Ohio\t\tE. Ely, Nov. 21, 1871.\tAdvertisement: \"Highest price in cash or trade, paid for all Country Produce.\"\nR\t3\t0.48 0.029 0.64 0.685\tD\tFINANCE AND TRADE. Weekly Review of the Chicago Market\tChicago\tWeekly Review\t\t\nR\t4\t0.48 0.65 0.64 0.732\tD\tTelegraphic Market Reports. NEW YORK\tNew York\t\t\nR\t5\t0.48 0.722 0.64 0.785\tD\tTelegraphic Market Reports. ST. LOUIS / MILWAUKEE\tSt. Louis / Milwaukee\t\t\nR\t6\t0.48 0.768 0.64 0.824\tD\tTelegraphic Market Reports. CINCINNATI / TOLEDO / DETROIT\tCincinnati / Toledo / Detroit\t\t\nR\t7\t0.48 0.801 0.64 0.859\tD\tTelegraphic Market Reports. CLEVELAND\tCleveland\t\t\nN\tImages 3, 4 and 5 are overlapping OCR regions of the same page-4 column; the Chicago \"Finance and Trade\" review (breadstuffs, live stock, provisions, seeds, produce, cooperage/lumber/wood) and the telegraphic reports appear in all three, recorded once as distant.\nN\tEaton Markets table is badly garbled by OCR: the Hemp row reads \"furul-jps. 1 (JO 1 S'\" (1.60 buying / 1.85 selling?) and the Corn rows are unreadable; prices marked legible 0.\nN\tImage 2 is a dealer's advertisement rather than a printed price list; recorded as local because it is an Eaton dealer's buying notice, but no prices are printed.",
+ "usage": {
+  "prompt_tokens": 9453,
+  "completion_tokens": 769,
+  "total_tokens": 10222,
+  "cost": 0.00084402,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00084402,
+   "upstream_inference_prompt_cost": 0.00056718,
+   "upstream_inference_completions_cost": 0.00027684
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 6.96,
+ "cost": 0.00084402,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88077272_18750520e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.29 0.467 0.454 0.807\tL\tMARKET REPORT\t\tMay 21, 1908\tPrices Paid by Logan Merchants, May 21, 1908.\n\t\tButter\t\t10c\tper c\t1\t1\n\t\tPotatoes\t\t80c\tper c\t1\t1\n\t\tDressed Chickens\t\t12c\tper c\t1\t1\n\t\tLive Chickens\t\t9c\tper c\t1\t1\n\t\tEggs\t\t14c\tper c\t1\t1\n\t\tWheat\t\t60c\tper bu\t1\t1\n\t\tCorn\t\t83c\tper bu\t1\t1\n\t\tOats\t\t65c\tper bu\t1\t1\n\t\tTimothy hay\tNo. 1\t8.00\tper ton\t1\t1\n\t\tMixed hay\t\t7.00\tper ton\t1\t1\n\t\tStraw\t\t5.00\tper ton\t1\t1\n\t\tHogs\t\t44 to 5c\tper lb\t1\t1\n\t\tDressed hogs\t\t40c\tper lb\t1\t1\n\t\tSteers\t\t44 to 5c\tper lb\t1\t1\n\t\tHeifers\t\t4 to 5c\tper lb\t1\t1\n\t\tCows\t\t8c to 4c\tper lb\t1\t1\n\t\tBulls\t\t80 to 4c\tper lb\t1\t1\n\t\tCalves\t\t4 to 5c\tper lb\t1\t1\n\t\tLambs\t\t40c\tper lb\t1\t1\nN\tThe OCR text contains fragments of neighboring columns, but the market report is clearly identifiable and transcribed.",
+ "usage": {
+  "prompt_tokens": 1659,
+  "completion_tokens": 446,
+  "total_tokens": 2105,
+  "cost": 0.0003204375,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003204375,
+   "upstream_inference_prompt_cost": 0.0001866375,
+   "upstream_inference_completions_cost": 0.0001338
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 4.15,
+ "cost": 0.0003204375,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85038120_19080521e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.314 0.966 0.581 0.966\tL\tCRESCO MARKETS\tCresco\tCorrected each issue\t\t\n\t\tGrain\tWheat\tNo. 2\t7.00\tper bu\tu\t1\n\t\tLive Stock\tLive Horses\theavy\t3.23@\tper head\tu\t1\n\t\tLive Stock\tBeef on foot\tSteers\t14@14.4\tper cwt\tu\t1\n\t\tDairy\tChoice Dairy Butter\t\t13@\tper lb\tu\t1\n\t\tDairy\tChoice Creamery Butter\t\t15@\tper lb\tu\t1\n\t\tDairy\tUnsalted Butter\t\t11@\tper lb\tu\t1\n\t\tDairy\tCream per inch\t\t1\tper lb\tu\t1\n\t\tProduce\tPotatoes\t\t13\tper bu\tu\t1\n\t\tProduce\tOnions\t\t10\tper bu\tu\t1\n\t\tProduce\tHogs\t\t1.00\tper cwt\tu\t1\n\t\tProduce\tHay, tame\t\t7@10\tper ton\tu\t1\n\t\tProduce\tHay, wild\t\t\tper ton\tu\t1\n\t\tProduce\tWood, hard, dry\t\t6.00\tper cord\tu\t1\n\t\tProduce\tWood, soft, dry\t\t4.60\tper cord\tu\t1\nN\tOCR text is extremely noisy with many misread characters (e.g., 'S' for '$', 'c' for 'e', split fractions); some price values are estimated based on context or marked as ? where digits are unclear; \"Cream per inch\" likely refers to cream per pound in dairy context but transcribed as printed; \"Flux seed\" mentioned in text is not a market price.",
+ "usage": {
+  "prompt_tokens": 1925,
+  "completion_tokens": 418,
+  "total_tokens": 2343,
+  "cost": 0.000210771,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000210771,
+   "upstream_inference_prompt_cost": 0.000159775,
+   "upstream_inference_completions_cost": 5.0996e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.7,
+ "cost": 0.000210771,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn88059319_18951018e1",
+ "extra": {},
+ "input": "ocr_text"
+}

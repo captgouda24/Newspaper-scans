@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.485 0.306 0.617 0.568\tL\tLancaster Markets.\tLancaster\tMarch 7\t\t\n\t\tFlour\tbbl.\t$6 00@6 40\tper bbl\tu\t1\n\t\tWheat\tbu.\t95@1 00\tper bu\tu\t1\n\t\tCorn\t\t55@60\tper bu\tu\t1\n\t\tRye\t\t65@70\tper bu\tu\t1\n\t\tBarley\t\t100@110\tper bu\tu\t1\n\t\tOats\t\t40\tper bu\tu\t1\n\t\tPotatoes\tnew\t50@60\tper bu\tu\t1\n\t\tOnions\t\t60@80\tper bu\tu\t1\n\t\tButter\tlb.\t28@30\tper lb\tu\t1\n\t\tLard\t\t16@18\tper lb\tu\t1\n\t\tHams\t\t18@20\tper lb\tu\t1\n\t\tSides\t\t16@12\tper lb\tu\t1\n\t\tShoulders\t\t15@10\tper lb\tu\t1\n\t\tTallow\t\t8½@9\tper lb\tu\t1\n\t\tEggs\tcoz.\t15\tper doz\tu\t1\n\t\tHay\tton\t10\tper ton\tu\t1\n\t\tDried Apples\tlb.\t—\tper lb\tu\t1\n\t\t“ Peaches “\t\t10\tper lb\tu\t1\nR\t3\t0.473 0.744 0.64 1.0\tD\tCincinnati Market.\tCincinnati\tMarch 7\t\t\nR\t4\t0.267 0.31 0.412 0.52\tL\tCountry Produce WANTED !\tTallmadge Block, Main Street, Lancaster, Ohio\tOct. 14, 1869\t\tNote: This is an advertisement for produce wanted, not a market price report. It does not list prices paid for produce, only states \"Highest Market Price Paid.\" Therefore, it is not a market report under the rules.\nN\tNo local market report found on page 4; the \"Country Produce WANTED!\" is an ad, not a price list.",
+ "usage": {
+  "prompt_tokens": 3603,
+  "completion_tokens": 538,
+  "total_tokens": 4141,
+  "cost": 0.00110476,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 992,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00110476,
+   "upstream_inference_prompt_cost": 0.00063132,
+   "upstream_inference_completions_cost": 0.00047344
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 43.32,
+ "cost": 0.00110476,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn84024207_18700310e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

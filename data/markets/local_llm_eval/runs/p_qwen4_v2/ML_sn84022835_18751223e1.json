@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t1\t0.12 0.29 0.88 0.80\tL\tLincoln Market.\tLincoln\tNov 12th 1875.\tFrom the State Journal.\tLincoln is the state capital and a nearby town; not on the distant big-city list, so recorded as local.\n\t\tWheat\tactive\t75 cents\t\t\tu\t1\n\t\tCorn\tinactive and dull\t15@20\t\t\tu\t1\n\t\tOats\tdull and heavy\t20@23\t\t\tu\t1\n\t\tBarley\tactive; No. 2\t45@50\t\t\tu\t1\n\t\tPotatoes\tdull and heavy\t10@15\t\t\tu\t1\n\t\tBeef cattle\t\t2@3\tper cwt\tu\t1\n\t\tHogs\t\t5@6\tper cwt\tu\t1\n\t\tSheep\t\t2 50@4 00\tper head\tu\t1\n\t\tTurnips\t\t10@20\tper bu\tu\t1\n\t\tChickens\tspring\t1 75@2 25\tper doz\tu\t1\n\t\tButter\t\t15@20\t\t\tu\t1\n\t\tEggs\tdull and lower\t10@12½\t\t\tu\t1\n\t\tHides\tgreen salt\t5@6\t\t\tu\t1\n\t\tHides\tgreen\t4½@5\t\t\tu\t1\n\t\tHides\tgreen calf\t8@10\t\t\tu\t1\n\t\tHides\tdry\t11@12\t\t\tu\t1\n\t\tHay\t\t3 50@4 00\tper ton\tu\t1\nR\t3\t0.10 0.38 0.92 1.00\tD\tTHE MARKETS.\tNew York; Chicago; St. Louis\t\t\tDistant big-city quotations; column continues on page 4 (image 2).\nR\t2\t0.08 0.00 0.62 0.64\tD\tTHE MARKETS. (continued)\tChicago; St. Louis; Cincinnati; Milwaukee; Des Moines\t\t\tContinuation of the same distant column; Des Moines treated as a distant city market.\nN\tRed Cloud Retail Market (page 3, images 1 and 4) is a store retail price list (coffee, sugar, rice, tea, butter, eggs, flannels, prints, boots, shoes) and is skipped as a store advertisement. In the Lincoln Market the Rye line (\"no offerings and prices nominal\") carries no price, so no row.",
+ "usage": {
+  "prompt_tokens": 5498,
+  "completion_tokens": 12311,
+  "total_tokens": 17809,
+  "cost": 0.00476184,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00476184,
+   "upstream_inference_prompt_cost": 0.00032988,
+   "upstream_inference_completions_cost": 0.00443196
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11718,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 137.55,
+ "cost": 0.00476184,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84022835_18751223e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

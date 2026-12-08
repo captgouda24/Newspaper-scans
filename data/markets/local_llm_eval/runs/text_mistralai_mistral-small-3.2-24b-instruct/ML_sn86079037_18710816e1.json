@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\n\nR\t1\t0.281 0.712 0.442 0.939\tL\tMcArthur Retail Market.\tMcArthur\tCorrected by Gilman Ward & Co.\t\tnote: \"Retail Market\" suggests local prices, but some items (e.g., tea, coffee) may be wholesale; kept as local due to context\n\t\tSugars Brown, N. 0\t12\tper lb\tb\t1\n\t\tClnrined, N. 0\t15\tper lb\tb\t1\n\t\tCoffeo A Hi\t18\tper lb\tb\t1\n\t\tCoffeo, Uioclioico\t25\tper lb\tb\t1\n\t\tCoffeo, Rio prime\t20022\tper lb\tb\t0\n\t\tCoffeo, Java\t50\tper lb\tb\t1\n\t\tOrleans Molasses\t1,00\tper bbl\tb\t1\n\t\tVinegar, Cider\t40\tper gal\tb\t1\n\t\tRice\t1012\tper lb\tb\t1\n\t\tRaisins\t10\tper lb\tb\t1\n\t\tTea, Imperial\t1,251,80\tper lb\tb\t0\n\t\tTea, Young Hyson\t1,25\tper lb\tb\t1\n\t\tTea, JSIack\t1,0001,50\tper lb\tb\t0\n\t\tTea, Japan\t1,40\tper lb\tb\t1\n\t\tCundlcs, hard pressod\t20\tper lb\tb\t1\n\t\tFlour, perbbl\t40\tper bbl\tb\t1\n\t\tRutter\t15\tper lb\tb\t1\n\t\tLard\t12-1\tper lb\tb\t1\n\t\tKggs\t10\tper lb\tb\t1\n\t\tCheese\t1820\tper lb\tb\t1\n\t\tCrackers\t1012\tper lb\tb\t1\n\t\tStarch\t10\tper lb\tb\t1\n\t\tSoda\t10\tper lb\tb\t1\n\t\tTartar, cream\t60\tper lb\tb\t1\n\t\tPeaches, dried\t10\tper lb\tb\t1\n\t\tApples, dried\t10\tper lb\tb\t1\n\t\tBoans\t2,00\tper bbl\tb\t1\n\t\tPepper, grain\t40\tper lb\tb\t1\n\t\tAllspice\t40\tper lb\tb\t1\n\t\tBeef, dried\t25\tper lb\tb\t1\n\t\tHams, country curod\t15\tper lb\tb\t1\n\t\tHams, sugar curod\t18\tper lb\tb\t1\n\t\tShoulders\t10\tper lb\tb\t1\n\t\tBacon, sido\t12\tper lb\tb\t1\n\t\tBoeswnx\t25\tper lb\tb\t1\n\t\tTallow\t01\tper lb\tb\t1\n\t\tFoathors\t70\tper lb\tb\t1\n\t\tWheat\t11,101.20\tper bu\tb\t1\n\t\tCorn\t570\tper bu\tb\t1\n\t\tRyo\t85\tper bu\tb\t1\n\t\tOats\t15\tper bu\tb\t1\n\t\tWool\t4550\tper lb\tb\t1\n\nN\tNote: \"Ryo\" likely means \"Rye\"; \"Boeswnx\" likely \"Beeswax\"; \"Foathors\" likely \"Furs\"; \"sido\" likely \"salt\"; \"curod\" likely \"cured\"; \"perbbl\" likely \"per bbl\"; \"Kggs\" likely \"Eggs\"; \"Cundlcs\" likely \"Candles\"; \"Uioclioico\" likely \"Rio de Janeiro\"; \"JSIack\" likely \"Souchong\"; \"Clnrined\" likely \"Clarified\"; \"Coffeo\" likely \"Coffee\"; \"Rutter\" likely \"Butter\"; \"per\" often abbreviated in old print.",
+ "usage": {
+  "prompt_tokens": 2225,
+  "completion_tokens": 956,
+  "total_tokens": 3181,
+  "cost": 0.000358075,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000358075,
+   "upstream_inference_prompt_cost": 0.000166875,
+   "upstream_inference_completions_cost": 0.0001912
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 17.24,
+ "cost": 0.000358075,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn86079037_18710816e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.604 0.0 0.782 0.288\tL\tMARKETS TO-DAY\t\tDaily\t\t\n\t\tUnspecified\tOats\t\t13 cts\tper bu\tu\t1\n\t\tUnspecified\tWheat\t30@40 cts\t\tper bu\tu\t1\n\t\tUnspecified\tBarley\t10@18 cts\t\tper bu\tu\t1\nN\tMarket note appears in a local news column; town not named in the snippet but context (Denmark, Iowa) suggests a small Iowa town.",
+ "usage": {
+  "prompt_tokens": 1580,
+  "completion_tokens": 136,
+  "total_tokens": 1716,
+  "cost": 0.00014376,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00014376,
+   "upstream_inference_prompt_cost": 9.48e-05,
+   "upstream_inference_completions_cost": 4.896e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 1.36,
+ "cost": 0.00014376,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87057928_18951017e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

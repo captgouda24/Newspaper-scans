@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 4 4 3\nR\t1\t0.25 0.71 0.39 0.85\tL\tLincoln Market.\tLincoln\tNov 12th 1875\tFrom the State Journal\tQuotations on the street to-day; recorded local as a nearby state town (not on the distant-city list)\n\t\tWheat\tactive\t75 cents\t\tu\t1\n\t\tCorn\tinactive and dull\t15@20\t\tu\t1\n\t\tOats\tdull and heavy; quality poor and demand slight\t20@23\t\tu\t1\n\t\tBarley\tactive; No. 2\t45@50\t\tu\t1\n\t\tRye\tno offerings and prices nominal\t\t\tu\t1\n\t\tPotatoes\tdull and heavy\t10@15\t\tu\t1\n\t\tBeef cattle\t\t2@3\tper cwt.\tu\t1\n\t\tHogs\t\t5@6\tper cwt.\tu\t1\n\t\tSheep\t\t2 50@4 00\tper head\tu\t1\n\t\tTurnips\t\t10@20\tper bu.\tu\t1\n\t\tChickens\tspring\t1 75@2 25\tper doz.\tu\t1\n\t\tButter\t\t15@20\t\tu\t1\n\t\tEggs\tdull and lower\t10@12½\t\tu\t1\n\t\tHides\tgreen salt\t5@6\t\tu\t1\n\t\tHides\tgreen\t4½@5\t\tu\t1\n\t\tHides\tgreen calf\t8@10\t\tu\t1\n\t\tHides\tdry\t11@12\t\tu\t1\n\t\tHay\t\t3 50@4 00\tper ton\tu\t1\nR\t3\t0.43 0.17 0.58 0.22\tD\tTHE MARKETS. NEW YORK.\tNew York\t\t\nR\t3\t0.43 0.22 0.58 0.28\tD\tTHE MARKETS. CHICAGO.\tChicago\t\t\nR\t2\t0.43 0.28 0.58 0.32\tD\tTHE MARKETS. ST. LOUIS.\tSt. Louis\t\t\nR\t2\t0.43 0.32 0.58 0.35\tD\tTHE MARKETS. CINCINNATI.\tCincinnati\t\t\nR\t2\t0.43 0.35 0.58 0.38\tD\tTHE MARKETS. MILWAUKEE.\tMilwaukee\t\t\nR\t2\t0.43 0.38 0.58 0.42\tD\tTHE MARKETS. DES MOINES.\tDes Moines\t\t\nN\tRed Cloud Retail Market (page 3) is a store retail price list (ad) and was skipped. The page 4 \"THE MARKETS.\" column is entirely distant. The crop of image 1 cuts the initial letters of \"Potatoes\" and \"large\"; transcribed as Potatoes and large.",
+ "usage": {
+  "prompt_tokens": 5546,
+  "completion_tokens": 15427,
+  "total_tokens": 20973,
+  "cost": 0.00588648,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00588648,
+   "upstream_inference_prompt_cost": 0.00033276,
+   "upstream_inference_completions_cost": 0.00555372
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14723,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 120.17,
+ "cost": 0.00588648,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84022835_18751223e1",
+ "extra": {},
+ "prompt": "v3",
+ "per_zoom": false
+}
