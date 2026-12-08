@@ -1,0 +1,95 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn84029853_19051012e1",
+ "pages_checked": [
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.227,
+    0.074,
+    0.371,
+    0.133
+   ],
+   "distant": true,
+   "heading": "LATE MARKET REPORT. Kansas City.",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.227,
+    0.133,
+    0.371,
+    0.154
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.227,
+    0.157,
+    0.371,
+    0.176
+   ],
+   "distant": true,
+   "heading": "Chicago Cash Grain.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.227,
+    0.179,
+    0.371,
+    0.196
+   ],
+   "distant": true,
+   "heading": "St. Louis Live Stock.",
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.227,
+    0.216,
+    0.371,
+    0.228
+   ],
+   "distant": true,
+   "heading": "Chicago Futures.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 6 \"Late Market Report\" is all distant city markets (Kansas City, Chicago, St. Louis, cotton at Liverpool/New York/Galveston). Chicago Futures is cut off at the image's bottom edge, so its bbox ends at 0.228. No local market seen."
+}
