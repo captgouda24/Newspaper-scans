@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn2006060001_18841218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4191,
+   "ocr_real_words": 0.851,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.837,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:SHSM:SHSM_NDNP_2010:batch_gordon:SGF_19090102-19141226:ocr:0403a"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3166,
+   "ocr_real_words": 0.782,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.76,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:SHSM:SHSM_NDNP_2010:batch_gordon:SGF_19090102-19141226:ocr:0403b"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4509,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:SHSM:SHSM_NDNP_2010:batch_gordon:SGF_19090102-19141226:ocr:0404b"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3717,
+   "ocr_real_words": 0.749,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.723,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2012:batch_alpena:CMU-4483:ocr:0562"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn2006060001_18841218_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.568,
+    0.318,
+    0.711,
+    0.431
+   ],
+   "ocr_hint": "BROCKWAY CENi'KC MARKET.\nNo 1 White Wheat TO\nNo wliite Wheat 66\nNo a rtl Wheat W\nNo 2 whit oats W\nNo I mixed Oats , U\nBarley 1 00 1 10",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4,
+   5
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

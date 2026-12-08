@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn95073194_18850318e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5959,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19170105-19181227:ocr:0083a"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3172,
+   "ocr_real_words": 0.961,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.975,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_magellan:FUL_19160331-19170504:ocr:0514"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6555,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_magellan:FUL_19160331-19170504:ocr:0516"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18850318_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.826,
+    0.533,
+    0.951,
+    0.65
+   ],
+   "ocr_hint": "two years old or over, 9 cows, all will\ncalve before the sale, 25 hogs (most\nof tbem brood sows,) including one\npedigree Poland boar and five graded\nboars, 6 he",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18850318_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.826,
+    0.347,
+    0.953,
+    0.495
+   ],
+   "ocr_hint": "Our quotations of the markets are ob-\ntaiaed Tuesday afternoon,and are correct\naad reliable at the time.\nWheat 50\nCorn 1b ear 22\nCorn ahelled 22\nVJsSeSJ Bv W 3U",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

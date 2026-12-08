@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn83045789_18850215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 11322,
+   "ocr_real_words": 0.788,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.768,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_beetlebailey:KCC_18840104-18871229:ocr:0807"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5867,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.804,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_beetlebailey:KCC_18840104-18871229:ocr:0808"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10949,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.88,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_beetlebailey:KCC_18840104-18871229:ocr:0810"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7041,
+   "ocr_real_words": 0.786,
+   "ocr_clean": 0.942,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.756,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_beetlebailey:KCC_18840104-18871229:ocr:0812"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045789_18850215_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.65,
+    0.08,
+    0.77,
+    0.276
+   ],
+   "ocr_hint": "WICHITA MARKETS.\nWichita Live Stock Xarket.\nCeviee.1 daily by the Wichita St\"!: Yard Co\nHesvj- Draft . . . . 1:0a I-o\nDriven, trvr and In light demand .\nSouther",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.651,
+     0.609,
+     0.765,
+     0.744
+    ],
+    "ocr_hint": "St. Louis Live stock.\nr. lrtH. Fi-brairy II, letb.\nCattle KecHpts. '-o; sMpmeflis.13,1; nrkri\nSheep Itecelpts, 7W. shlprneots, KH market\nulKSgo uiam lag rru..v.",
+    "distant_cities": [
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
