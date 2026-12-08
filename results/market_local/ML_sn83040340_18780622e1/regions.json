@@ -1,0 +1,133 @@
+{
+ "issue": "ML_sn83040340_18780622e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6130,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:KHS:NDNP_2009:batch_earhart:WKW_18910502-18921231:ocr:0139"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4809,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.884,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:KHS:NDNP_2009:batch_earhart:WKW_18910502-18921231:ocr:0141"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6568,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:KHS:NDNP_2009:batch_earhart:WKW_18910502-18921231:ocr:0142"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7568,
+   "ocr_real_words": 0.696,
+   "ocr_clean": 0.904,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.643,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_dole_ver01:data::mnt:lustre01.iarchives.com:lustre01:jobq:root:projects:production:newspaper:OHS:NDNP_08:News_Herald:NEH_18921103-18941227:ocr:0086b"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040340_18780622_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.813,
+    0.825,
+    0.954,
+    0.961
+   ],
+   "ocr_hint": "Wheat No. 3 red winter, 87J8Sc; No. ,\nCorn No. S mixed, UXSSSe; rejected, EV\nfixSc\nButter Choice, X3c; medium, ..94c\nCheese Kanaaa PriMC. 607c.\nKggs 707Ke V dos",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040340_18780622_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.559,
+    0.129,
+    0.703,
+    0.313
+   ],
+   "ocr_hint": "ed corrected every k'rhlav morning at 11 o'clock.\nLive hogs 9 2 00\nMilch cows -JO 00(330 00\nFat cattle 3 Oil 3 CO\nWheat, best I 10\nWheat, 2d best 1 00\nCorn , , ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040340_18780622_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.557,
+    0.701,
+    0.703,
+    0.952
+   ],
+   "ocr_hint": "BEEVES Native btcers J&23 ttlllSO\nSHEEP Shorn 3.00 a S.62\nDOGS Lle\nCOTTON Middling\nFLOUlt Good to Choice.... 4.35 a 5.75 v\nWHEAT No. 2 Spring LOS - wig\nCOKN Ste",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   12
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}

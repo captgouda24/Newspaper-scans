@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn85026421_18801118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3414,
+   "ocr_real_words": 0.738,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.699,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:RCP_19051117-19101223:ocr:0262a"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 3293,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19070105-19081226:ocr:0202b"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1856,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19070105-19081226:ocr:0204b"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3442,
+   "ocr_real_words": 0.325,
+   "ocr_clean": 0.783,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.26,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0451b"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18801118_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.612,
+    0.556,
+    0.711,
+    0.649
+   ],
+   "ocr_hint": "HEADY MARKETS,\nGOOD SCHOOLS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18801118_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.383,
+    0.014,
+    0.617,
+    0.253
+   ],
+   "ocr_hint": "lard ducks, 60c to 60oi common\ndo. 20o to Wo t woodcock, (2.60; November Term, 1880.\nnip, fit rabbits, fl 23 1 squir squirrels. -\nHat Choice Timothy, 6Qlfl. LIQ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026421_18801118_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.272,
+    0.46,
+    0.619,
+    0.667
+   ],
+   "ocr_hint": "Flour per bbl 5o0(r0)\nWlieat per busliel 75 (, M\nPotatoes, So t j U\nPork per lb 4 to 7i\nAndes. DrUl ncr ll \" to 8c\nReims per bush 1 'J-'it.i'JOO\nOnions 1 r io i",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
