@@ -1,0 +1,130 @@
+{
+ "issue": "ML_sn95073194_18930315e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3388,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10029,
+   "ocr_real_words": 0.727,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.684,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19050223-19090603:ocr:0482"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2682,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19050223-19090603:ocr:0483"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11563,
+   "ocr_real_words": 0.784,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19050223-19090603:ocr:0488"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18930315_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.601,
+    0.87,
+    0.727,
+    1
+   ],
+   "ocr_hint": "Pork w l:':it 4j I\nLurd 12) 7l2-ii\nlhss Packer-and rnlcl J 71 fy ii '\nSteers I'nniiniiii loeMrst. . 3 4) W. 10 '\nCatts' Stockers and feeder-.. 2 .V) 4 ii j\nShee",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18930315_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.623,
+    0.675,
+    0.75,
+    0.833
+   ],
+   "ocr_hint": "Flour . f 1 0062 40\nBatter I Mi'\"\nEew\nPotatoes... 7.r,fe6.-i\nFat hogs.... fti .1067 10\nFatcowa.... f 1 5Wj2 SO\nFat sheep. v. $3 i'M\nFat steere...\nFeeders $2 75 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.733,
+     0.873,
+     0.859,
+     0.999
+    ],
+    "ocr_hint": "Geieral Produce Commissiou Mer\nchants and bliippers. -\nCottage Grove Avenue, Chicago',ln.\n3119\nrr. ll Ul.nnH ,.f l).,uTn.a VnnfM..-.rtflltar\niu ill! miivv\" \" x ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
