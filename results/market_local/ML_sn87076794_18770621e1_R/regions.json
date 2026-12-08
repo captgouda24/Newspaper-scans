@@ -1,0 +1,64 @@
+{
+ "issue": "ML_sn87076794_18770621e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076794_18770621_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.492,
+    0.125,
+    0.603,
+    0.262
+   ],
+   "ocr_hint": "COMMERCIAL. TIFFIN MARKETS.\nCORRECTED WEEKLY BY BUSINESS MEN.\nGRAIN\nWheat Old choice I5\n- New\n- No 2 lot\n\" No 3 1\n\" No grade\nCo an HhelleO.. , ao\n\" Kars , 47\nRt",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.492,
+     0.287,
+     0.603,
+     0.425
+    ],
+    "ocr_hint": "LIVE STOCK MARKETS.\nNw York, Jane IS. Beeves Tbe receipts\nto-day hare been 4,S) head ; making 12,179\nhead for the week against 9,53) head for the\nsame time last",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
