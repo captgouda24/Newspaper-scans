@@ -1,0 +1,65 @@
+{
+ "issue": "ML_sn84029671_18930512e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1893051201:0040"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1893051201:0041"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1893051201:0042"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_douglas_ver01:data:sn84029671:00212473285:1893051201:0043"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029671_18930512_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.599,
+    0.538,
+    0.945,
+    0.812
+   ],
+   "ocr_hint": "CATTLE -Best beeves 4 51 5 15\nHOGS Good to choice heavy.. 70 7 40 '\nWHEAT No. 2 red. 67 68\nCORN-No. 2 mixed 37 Z!i\nOATS No. 2 mixed \" 3) rft 3 H\nRYE No. 2. M fi",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   4,
+   5,
+   8
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
