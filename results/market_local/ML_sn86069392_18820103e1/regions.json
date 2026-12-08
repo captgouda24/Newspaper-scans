@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn86069392_18820103e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7426,
+   "ocr_real_words": 0.712,
+   "ocr_clean": 0.945,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.687,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_egret_ver01:data:sn86069392:00202195088:1882010301:0676"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5457,
+   "ocr_real_words": 0.721,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.686,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_egret_ver01:data:sn86069392:00202195088:1882010301:0677"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5667,
+   "ocr_real_words": 0.637,
+   "ocr_clean": 0.896,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.583,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_egret_ver01:data:sn86069392:00202195088:1882010301:0678"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4992,
+   "ocr_real_words": 0.645,
+   "ocr_clean": 0.901,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.594,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_egret_ver01:data:sn86069392:00202195088:1882010301:0679"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86069392_18820103_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.618,
+    0.721,
+    0.845,
+    0.816
+   ],
+   "ocr_hint": "CITY PRODUCE EXCHANGE,",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86069392_18820103_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.731,
+    0,
+    0.964,
+    0.128
+   ],
+   "ocr_hint": "PRODUCE EXCHANGE,\nNASHVILLE. TENNESSEE.\nINOORPOHVTV1D.\nHuoii Mc'JnuA, I'reaiilent and Manager. ,",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
