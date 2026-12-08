@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn88077272_18850521e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7687,
+   "ocr_real_words": 0.871,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.86,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885052101:0091"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6251,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.868,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885052101:0092"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885052101:0093"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 5614,
+   "ocr_real_words": 0.703,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.667,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1885052101:0094"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18850521_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.858,
+    0.764,
+    0.958,
+    0.864
+   ],
+   "ocr_hint": "PRODUCE\n\"W. VT. JEFFERSON",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18850521_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.276,
+    0.45,
+    0.401,
+    0.545
+   ],
+   "ocr_hint": "Cattle 1571 . 32,819\nMules and Asses ' 13 . ' 925\nSheep 1143 3,530\nHogs 8203 9,296",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18850521_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.712,
+    0.612,
+    0.837,
+    0.809
+   ],
+   "ocr_hint": "PRODUCE\ntaken in exchange for groceries. Give\nme a call, and try my prices and goods.\nEaton, Dec. 20, '83-ly\nIfVsf Jflain Street,\nWEST END GROCERY\nIs located, w",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 2
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
