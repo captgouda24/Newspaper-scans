@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85033781_18811216e1",
+ "pages_checked": [2],
+ "reports": [
+  {"page_seq": 2, "bbox": [0.82, 0.66, 0.99, 0.75], "distant": true, "heading": "THE MARKETS. NEW YORK.", "market_place": "New York", "date_text": null, "source_text": null, "note": null, "rows": []},
+  {"page_seq": 2, "bbox": [0.82, 0.75, 0.99, 0.79], "distant": true, "heading": "CHICAGO.", "market_place": "Chicago", "date_text": null, "source_text": null, "note": "continues below the zoom; bottom edge approximate", "rows": []}
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 1 region (FARMERS PRODUCE EXCHANGED FOR GOODS, a store ad per OCR) could not be checked: zoom fetch failed with HTTP 404 on the page's IIIF info.json (iiif_base looks wrong, points to sn86061215). Page 2 is a patent-inside general markets column (New York, Chicago, likely more cities below); not fetched further since distant."
+}
