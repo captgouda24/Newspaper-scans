@@ -69,3 +69,16 @@ with 4. OCR-text route done (`ocr_text_results.md`): it loses one half to two th
   behind.
 - Blind hand-check, 40 Qwen4-vs-Opus disagreements (`blind_check.md`): Opus right 17, Qwen4 right 11, formatting
   only 8, unreadable 3, both wrong 1.
+
+### "?" digits, and the blind check of production vs Opus (2026-12-08, late)
+- **Blind check, 40 production-vs-Opus disagreements** (`data/markets/local_llm_eval/blind_check_queue/`):
+  production right 21, Opus right 11, both 3, neither 2, unreadable 3. On price disagreements, production was right
+  11 times and Opus 3. The main pattern: Opus (single shot) writes "?" for a faint ½, ¼ or 0 that the print shows.
+  So Opus single shot is a cautious gold, and the production agent readers are better on prices.
+- **"?" rates:** Opus writes "?" in 7.8% of eval price rows; production readers 5.0% in the eval and 2.8% of all
+  125,091 finished rows (3,453 rows); Qwen4 5.1%, Sonnet 4.3%, Haiku 4.5%. Of the 428 Opus "?" rows, other readers
+  filled the digit in 198; where two or more filled it, they agreed in 87 cases and disagreed in 39.
+- **Scorer:** a reading that fills a gold "?" consistently now counts as a match (`wild`; `--no-wild` gives the old
+  behaviour). With it, F1 vs Opus: production 80.0, Sonnet 63.9, Haiku 63.9, Qwen4 59.9.
+- Owner (2026-12-08): we want the best guess at a digit, not "?". Proposed change in REPORT/answer; not applied to
+  main (needs the owner's go-ahead, since the queue requires main's instructions).

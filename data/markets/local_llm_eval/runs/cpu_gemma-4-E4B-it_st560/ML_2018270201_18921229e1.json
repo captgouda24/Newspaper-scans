@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.041 0.169 0.302 0.525\tL\tHARRISON MARKET.\tHarrison\tCorrected every Thursday\t\t\n\t\tWheat\tper bushel\t45@50\tper bu\tb\t1\n\t\tHogs\tper hundred\t1 00\tper hundred\tb\t1\n\t\tCorn\tper hundred\t30\tper hundred\tb\t1\n\t\tHay\tper hundred\t1 00\tper hundred\tb\t1\n\t\tFeed-chopped\tper hundred\t1 25\tper hundred\tb\t1\n\t\tPotatoes\tper bushel\t20\tper bushel\tb\t1\n\t\tButter\tper doz.\t2 40\tper doz.\tb\t1\n\t\tPoultry\tper doz.\t3\tper doz.\tb\t1\n\t\tJasons\tper lb.\t4 50\tper lb.\tb\t1\n\t\tCoal\tper ton\t3 50\tper ton\tb\t1\n\t\tFood-per cord.\t3 50\tper cord.\tb\t1\n\t\tTimber-native\tper m. ft.\t15 00\tper m. ft.\tb\t1\nN\t\"Corrected every Thursday.\"",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2014,
+  "completion_tokens": 293
+ },
+ "finish": "stop",
+ "seconds": 106.0,
+ "ttft_s": 17.5,
+ "prefill_tok_s": 115.4,
+ "decode_tok_s": 3.3,
+ "cost": 0,
+ "model": "google/gemma-4-E4B-it",
+ "id": "ML_2018270201_18921229e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   658,
+   1500
+  ],
+  [
+   581,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 11.29,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.2
+ }
+}

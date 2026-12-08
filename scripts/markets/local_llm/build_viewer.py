@@ -87,6 +87,14 @@ for tid in sorted(sample):
             for j, x in enumerate(rows):
                 if j not in used and x["c"] == g["c"] and x["p"] == g["p"]:
                     t["cells"][k] = [x["price"], x["unit"], "same"]; used.add(j); break
+        import re as _re
+        for t, g in zip(table, gold):                       # gold "?" filled in consistently
+            if k in t["cells"] or "?" not in g["p"]:
+                continue
+            pat = _re.compile("^" + _re.escape(g["p"]).replace(r"\?", "[0-9]") + "$")
+            for j, x in enumerate(rows):
+                if j not in used and x["c"] == g["c"] and pat.match(x["p"]):
+                    t["cells"][k] = [x["price"], x["unit"], "fill"]; used.add(j); break
         for t, g in zip(table, gold):                       # then same commodity, other price
             if k in t["cells"]:
                 continue

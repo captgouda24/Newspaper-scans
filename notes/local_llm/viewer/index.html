@@ -10,7 +10,7 @@
    COLOUR white ground, ink, teal for agreement with the gold, vermilion for a different price, amber for a missed row
    TYPE Libre Caslon Text (titles, like the papers' headings) + Inter
    LAYOUT laptop: picker bar on top, crops left 45%, ledger right; phone: picker, crops, ledger stacked */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1214);--ink:light-dark(#15171a,#e7e9ea);--mute:light-dark(#5b6168,#9aa3ab);--rule:light-dark(#dfe2e5,#2a3035);--panel:light-dark(#f5f6f7,#171b1e);--same:light-dark(#0b5d63,#5cc2c9);--sameb:light-dark(#e3f1f2,#123336);--diff:light-dark(#b8370f,#ff8a62);--diffb:light-dark(#fbe7df,#3a1d13);--miss:light-dark(#8a5a00,#f0b84a);--missb:light-dark(#fdf2d8,#33280f);--extra:light-dark(#4a4f8c,#a9adf0);--extrab:light-dark(#ecedf8,#22243d)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1214);--ink:light-dark(#15171a,#e7e9ea);--mute:light-dark(#5b6168,#9aa3ab);--rule:light-dark(#dfe2e5,#2a3035);--panel:light-dark(#f5f6f7,#171b1e);--same:light-dark(#0b5d63,#5cc2c9);--sameb:light-dark(#e3f1f2,#123336);--diff:light-dark(#b8370f,#ff8a62);--diffb:light-dark(#fbe7df,#3a1d13);--miss:light-dark(#8a5a00,#f0b84a);--missb:light-dark(#fdf2d8,#33280f);--fill:light-dark(#3f6212,#b5e06a);--fillb:light-dark(#eef7dc,#22301a);--extra:light-dark(#4a4f8c,#a9adf0);--extrab:light-dark(#ecedf8,#22243d)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -51,6 +51,7 @@ td.p{white-space:nowrap;font-variant-numeric:tabular-nums}
 td.p small{color:var(--mute);margin-left:4px;font-size:12px}
 td.same{background:var(--sameb);color:var(--same)}
 td.diff{background:var(--diffb);color:var(--diff);font-weight:600}
+td.fill{background:var(--fillb);color:var(--fill)}
 td.miss{background:var(--missb);color:var(--miss)}
 td.extra{background:var(--extrab);color:var(--extra)}
 td.none{color:var(--rule)}
@@ -95,7 +96,7 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 let D=null,list=[],cur=0,onlyDiff=false;
 const shown=new Set(["opus","prod","qwen4","sonnet","haiku"]);
-const label={same:"same as Opus",diff:"different price",miss:"row missing",extra:"row Opus doesn't have"};
+const label={same:"same as Opus",fill:"fills a digit Opus left as ?",diff:"different price",miss:"row missing",extra:"row Opus doesn't have"};
 
 async function load(){
   try{
@@ -133,11 +134,11 @@ function render(){
     const extra=!t.cells.opus;
     const cells=R.map(r=>{
       const c=t.cells[r.key];
-      if(c){const cls=c[2]==="gold"?"":c[2]==="same"?"same":c[2]==="diff"?"diff":"extra";return `<td class="p ${cls}" title="${esc(label[cls]||"")}">${esc(c[0])}${c[1]?`<small>${esc(c[1])}</small>`:""}</td>`}
+      if(c){const cls=c[2]==="gold"?"":c[2]==="same"?"same":c[2]==="diff"?"diff":c[2]==="fill"?"fill":"extra";return `<td class="p ${cls}" title="${esc(label[cls]||"")}">${esc(c[0])}${c[1]?`<small>${esc(c[1])}</small>`:""}</td>`}
       if(!extra&&r.key!=="opus"&&!x.missing.includes(r.key))return `<td class="p miss" title="row missing">—</td>`;
       return `<td class="p none">·</td>`;
     });
-    const dis=extra||R.some(r=>r.key!=="opus"&&(!t.cells[r.key]?!x.missing.includes(r.key):t.cells[r.key][2]!=="same"));
+    const dis=extra||R.some(r=>r.key!=="opus"&&(!t.cells[r.key]?!x.missing.includes(r.key):!["same","fill"].includes(t.cells[r.key][2])));
     return {dis,html:`<tr class="${extra?"x":""}"><td class="com">${esc(t.com)}</td><td class="g">${esc(t.grade)}</td><td class="p">${esc(t.page)}</td>${cells.join("")}</tr>`};
   });
   if(onlyDiff)rows=rows.filter(r=>r.dis);
@@ -153,7 +154,7 @@ function render(){
     <div class="main">
       <div class="crops" id="crops">${x.zooms.map((z,i)=>`<figure class="crop"><canvas data-i="${i}" width="${z.w}" height="${z.h}" aria-label="Crop ${i+1}, page ${z.page}"></canvas><figcaption>Crop ${i+1} · page ${z.page} · box ${z.box.map(v=>(+v).toFixed(2)).join(" ")}${z.kind==="extra"?" · extra zoom of a report outside the OCR regions":""} · click to enlarge</figcaption></figure>`).join("")}</div>
       <div>
-        <div class="legend"><span><i class="sw" style="background:var(--sameb);border:1px solid var(--same)"></i>same as Opus</span><span><i class="sw" style="background:var(--diffb);border:1px solid var(--diff)"></i>different price</span><span><i class="sw" style="background:var(--missb);border:1px solid var(--miss)"></i>row missing</span><span><i class="sw" style="background:var(--extrab);border:1px solid var(--extra)"></i>row Opus doesn't have (italic)</span></div>
+        <div class="legend"><span><i class="sw" style="background:var(--sameb);border:1px solid var(--same)"></i>same as Opus</span><span><i class="sw" style="background:var(--fillb);border:1px solid var(--fill)"></i>fills a digit Opus left as ?</span><span><i class="sw" style="background:var(--diffb);border:1px solid var(--diff)"></i>different price</span><span><i class="sw" style="background:var(--missb);border:1px solid var(--miss)"></i>row missing</span><span><i class="sw" style="background:var(--extrab);border:1px solid var(--extra)"></i>row Opus doesn't have (italic)</span></div>
         ${table}
         <div class="meta" style="margin-top:6px">${opusRows} Opus rows · % = row agreement with Opus (F1 on commodity + grade + price)</div>
         ${checks?`<h3>Hand-checked against the print</h3>${checks}`:""}

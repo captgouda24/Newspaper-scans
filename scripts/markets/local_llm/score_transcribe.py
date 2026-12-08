@@ -125,6 +125,7 @@ def parse_any(txt, tid):
         return None
 
 
+WILDCARD = True    # --no-wild: count a filled-in digit against a gold "?" as an error (the old behaviour)
 REF_TAG = None     # --ref RUN_TAG: score against another run's (repaired) reply, e.g. the Opus gold run
 
 
@@ -153,6 +154,19 @@ def score_issue(tid, rec):
     rk = collections.Counter((x["c"], x["p"]) for x in R)
     gk = collections.Counter((x["c"], x["p"]) for x in G)
     exact = sum((rk & gk).values())
+    # gold price with "?" (a digit the gold reader would not commit to): a reading that fills those digits and
+    # matches the rest counts as a match ("wild"), not an error; reported separately
+    wild = 0
+    if WILDCARD:
+        left_r = list((rk - gk).elements()); left_g = collections.Counter((gk - rk).elements())
+        for c, p in left_r:
+            if "?" not in p:
+                continue
+            pat = re.compile("^" + re.escape(p).replace(r"\?", "[0-9]") + "$")
+            for (c2, p2), n in left_g.items():
+                if n and c2 == c and pat.match(p2):
+                    left_g[(c2, p2)] -= 1; wild += 1; break
+        exact += wild
     joined = sum((collections.Counter((x["j"], x["p"]) for x in R) & collections.Counter((x["j"], x["p"]) for x in G)).values())
     rc = collections.Counter(x["c"] for x in R); gc = collections.Counter(x["c"] for x in G)
     cmatch = sum((rc & gc).values())
@@ -162,7 +176,7 @@ def score_issue(tid, rec):
     got_pages = {r["page_seq"] for r in (rep or {}).get("reports") or [] if not r.get("distant") and r.get("rows")}
     return {"id": tid, "ok": bool(rec and rec.get("ok")), "valid_strict": bool(strict and validate(strict, prm)),
             "valid_repaired": bool(rep and validate(rep, prm)), "parsed": rep is not None,
-            "ref_rows": len(R), "got_rows": len(G), "exact": exact, "joined": joined, "cmatch": cmatch, "unit_ok": unit_ok,
+            "ref_rows": len(R), "got_rows": len(G), "exact": exact, "wild": wild, "joined": joined, "cmatch": cmatch, "unit_ok": unit_ok,
             "ref_local": bool(ref_pages), "got_local": bool(got_pages),
             "rows_on_wrong_pages": sum(1 for x in G if x["page"] not in ref_pages),
             "distant_ref": sum(1 for r in ref.get("reports") or [] if r.get("distant")),
@@ -205,10 +219,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("tags", nargs="*"); ap.add_argument("--json"); ap.add_argument("--md")
     ap.add_argument("--common", action="store_true", help="score only issues every listed run has")
+    ap.add_argument("--no-wild", action="store_true")
     ap.add_argument("--ref", help="reference run tag (default: the queue reference ref.json)")
     a = ap.parse_args()
     global REF_TAG
     REF_TAG = a.ref
+    global WILDCARD
+    WILDCARD = not a.no_wild
     sample = {r["task_id"]: r for r in csv.DictReader(open(EVAL / "sample.csv"))}
     tags = a.tags or sorted(p.name for p in RUNS.iterdir() if p.is_dir())
     have = {t: ({p.name for p in ISSUES.iterdir()} if t == "queue_ref" else {f.stem for f in (RUNS / t).glob("*.json")})
