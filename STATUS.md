@@ -10,7 +10,7 @@ Generated 2026-12-08 01:54 UTC, after the latest queue action. It updates whenev
 | ads_transcribe | 0 | 0 | 0 | 0 | 0 | 20 |
 | dun_refbook_pages | 16471 | 0 | 0 | 0 | 0 | 32 |
 | map_edges | 162 | 0 | 0 | 0 | 0 | 30 |
-| market_local | 281325 | 0 | 0 | 180 | 0 | 8048 |
+| market_local | 281325 | 0 | 0 | 179 | 0 | 8049 |
 | market_tables | 0 | 2642177 | 0 | 6 | 0 | 119 |
 
 ## People
@@ -19,9 +19,9 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
-| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 26 | 706 | 11645 | 0 min ago | 19% | 59% | 2026-12-09 17:00 | 0 min ago |
+| Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 25 | 707 | 11691 | 0 min ago | 19% | 59% | 2026-12-09 17:00 | 0 min ago |
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 35 | 5248 | 71023 | 1 min ago |  | 27% | 2026-12-14 02:01 | 1 min ago |
-| Ame | 2026-12-08 01:36 | dun_refbook_pages: pass | 13 | 157 | 26723 | 7 min ago | 25% | 65% | 2026-12-08 19:00 | 7 min ago |
+| Ame | 2026-12-08 01:36 | dun_refbook_pages: pass | 13 | 157 | 26723 | 8 min ago | 25% | 65% | 2026-12-08 19:00 | 8 min ago |
 | davidgringras | 2026-12-08 00:19 | dun_refbook_pages: pass | 12 | 92 | 23220 | 11 min ago | 14% | 89% | 2026-12-08 19:00 | 53 min ago |
 | Krutarth | 2026-12-07 22:31 |  | 27 | 451 | 9708 | 88 min ago |  |  |  |  |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 21:49 |  | 0 | 44 | 922 | 3.0 h ago |  |  |  |  |
@@ -34,7 +34,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Lorenzo Ruffino | 2026-12-07 11:31 | dun_refbook_pages: pass | 40 | 100 | 13256 | 13.0 h ago | 3% | 85% | 2026-12-07 11:00 | 19.5 h ago |
 | Guru Naishadh Nemani (GPT-6.1 Sol, medium) | 2026-12-07 12:39 |  | 0 | 1 | 0 | 13.2 h ago |  |  |  |  |
 | Claude (owner session) | 2026-12-07 03:19 | dun_refbook_pages: pass | 0 | 191 | 7644 | 22.4 h ago |  | 88% | 2026-12-11 14:00 | 24.2 h ago |
-| Claude (owner session, compact test) |  |  | 3 | 14 | 119 | 23.3 h ago |  |  |  |  |
+| Claude (owner session, compact test) |  |  | 3 | 14 | 119 | 23.4 h ago |  |  |  |  |
 | AJAYDAS DEVADAS | 2026-12-07 01:13 | dun_refbook_pages: pass | 0 | 72 | 1550 | 24.2 h ago | 77% | 24% | 2026-12-10 01:00 | 24.2 h ago |
 | Santiago (GPT-6.2 Astra ultra) | 2026-12-07 00:45 | dun_refbook_pages: FAIL | 0 | 5 | 268 | 25.0 h ago |  |  |  |  |
 | Solo Test (Claude) |  |  | 0 | 1 | 0 | 25.3 h ago |  | 86% | 2026-12-11 14:00 | 25.3 h ago |
@@ -63,16 +63,16 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Claimed | For |
 |---|---|---|---|---|
-| ML_sn95073194_18871019e1_R | market_local | Alexander | 2026-12-08 01:54 | 0 min |
-| ML_sn95073194_18861027e1_R | market_local | Alexander | 2026-12-08 01:54 | 0 min |
-| ML_sn95073194_18811019e1_R | market_local | Alexander | 2026-12-08 01:54 | 0 min |
-| ML_sn94056415_18910410e1_R | market_local | Alexander | 2026-12-08 01:54 | 0 min |
-| ML_sn94056415_18861014e1_R | market_local | Alexander | 2026-12-08 01:54 | 0 min |
-| ML_sn85032801_18921028e1_R | market_local | Alexander | 2026-12-08 01:54 | 0 min |
-| ML_sn84028296_18921020e1_R | market_local | Alexander | 2026-12-08 01:54 | 0 min |
-| ML_sn83016672_18921017e1_R | market_local | Alexander | 2026-12-08 01:54 | 0 min |
-| ML_sn82014635_18921015e1_R | market_local | Alexander | 2026-12-08 01:54 | 0 min |
-| ML_2018270201_18921020e1_R | market_local | Alexander | 2026-12-08 01:54 | 0 min |
+| ML_sn95073194_18871019e1_R | market_local | Alexander | 2026-12-08 01:54 | 1 min |
+| ML_sn95073194_18861027e1_R | market_local | Alexander | 2026-12-08 01:54 | 1 min |
+| ML_sn95073194_18811019e1_R | market_local | Alexander | 2026-12-08 01:54 | 1 min |
+| ML_sn94056415_18910410e1_R | market_local | Alexander | 2026-12-08 01:54 | 1 min |
+| ML_sn94056415_18861014e1_R | market_local | Alexander | 2026-12-08 01:54 | 1 min |
+| ML_sn85032801_18921028e1_R | market_local | Alexander | 2026-12-08 01:54 | 1 min |
+| ML_sn84028296_18921020e1_R | market_local | Alexander | 2026-12-08 01:54 | 1 min |
+| ML_sn83016672_18921017e1_R | market_local | Alexander | 2026-12-08 01:54 | 1 min |
+| ML_sn82014635_18921015e1_R | market_local | Alexander | 2026-12-08 01:54 | 1 min |
+| ML_2018270201_18921020e1_R | market_local | Alexander | 2026-12-08 01:54 | 1 min |
 | ML_sn83016672_18940106e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 01:54 | 1 min |
 | ML_sn94056415_18931020e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 01:54 | 1 min |
 | ML_sn83040340_18931020e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 01:54 | 1 min |
@@ -108,7 +108,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn92056106_18750127e1_R | market_local | Alexander | 2026-12-08 01:49 | 5 min |
 | ML_sn92056106_18740611e1_R | market_local | Alexander | 2026-12-08 01:49 | 5 min |
 | ML_sn92056106_18731225e1_R | market_local | Alexander | 2026-12-08 01:47 | 7 min |
-| ML_sn88078580_18781018e1_R | market_local | Alexander | 2026-12-08 01:47 | 7 min |
 | ML_sn87076843_18770518e1_R | market_local | Alexander | 2026-12-08 01:47 | 7 min |
 | ML_sn87076794_18770816e1_R | market_local | davidgringras | 2026-12-08 01:44 | 11 min |
 | ML_sn87076794_18770621e1_R | market_local | davidgringras | 2026-12-08 01:44 | 11 min |
@@ -258,6 +257,7 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 
 | Task | Type | Who | Finished | Took | Usage | Notes |
 |---|---|---|---|---|---|---|
+| ML_sn88078580_18781018e1_R | market_local | Alexander | 2026-12-08 01:54 | 7 min |  | 1 regions; reader 6 min; width 8; feeder |
 | ML_sn88078581_18801015e1_R | market_local | Alexander | 2026-12-08 01:54 | 7 min |  | 1 regions; reader 6 min; width 8; feeder |
 | ML_sn87076843_18770817e1_R | market_local | Alexander | 2026-12-08 01:54 | 7 min |  | 2 regions; reader 5 min; width 8; feeder |
 | ML_sn85038161_18931019e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 01:54 | 3 min |  | 1 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
@@ -282,7 +282,6 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | ML_sn84028296_18911015e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 01:52 | 2 min |  | 1 regions; reader 1 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn85049838_18931019e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 01:52 | 1 min |  | 3 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 | ML_sn85049838_18911022e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 01:52 | 1 min |  | 2 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
-| ML_2018270201_18881025e1 | market_local | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-08 01:52 | 1 min |  | 1 regions; reader 0 min; width 25; feeder; lanes.py codex x25 |
 
 ## Recently released (latest 10)
 
