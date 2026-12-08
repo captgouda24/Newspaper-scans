@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 4 5\nR\t1\t0.442 0.043 0.58 0.367\tL\tMARKET REPORT.\tSomerset\t\tCORRECTED WEEKLY BY A. R. YOPT.\t\t\n\t\tButter\t \t1 10\tper\tu\t1\n\t\tPotatoes\t \t90\tper\tbu\t1\n\t\tOnions\t \t1 00\tper\tbu\t1\n\t\tLard\t \t8 10\tper\t \t1\n\t\tFeathers\t \t5 00\tper\t \t1\n\t\tEggs\t \t2\tper\t \t1\n\t\tCocktail Soap\t \t56\tper\t \t1\n\t\tWhite Beaks\t \t1 15\tper\t \t1\n\t\tBeeswax\t \t1 25\tper\t \t1\n\t\tHogs\tRound\t \t \tper\t \t1\n\t\tHogs\tHams\t \t12\tper\t \t1\n\t\tHogs\tShoulders\t \t9\tper\t \t1\n\t\tHogs\tSides\t \t9\tper\t \t1\nR\t1\t0.25 0.35 0.45 0.45\tL\tSmart Grain Market.\tSomerset\t\tCORRECTED BY ARNOLD A. HEL8KB.\t\t\n\t\tWheat\t \t1 40\tper\tbu\t1\n\t\tCorn\t \t0\tper\tbu\t1\n\t\tKYB DUSU\t \t50\tper\t \t1\n\t\tOats\t \t36\tper\tbu\t1\n\t\tthithov Seed\t \t8.00\tper\t \t1\n\t\tFlax Seed\t \t1.25\tper\t \t1\n\t\tClover Seed\t \t5 00\tper\t \t1\nR\t4\t0.148 0.359 0.267 0.566\tL\tThe highest market price paid for Country Produce.\tSomerset\tApril 17, 187S.\tWEST W. ST., SOMERSET, O. WILLIAM H. HARST.\t\t\nR\t2\t0.436 0.436 0.703 0.703\tD\tBtoek Market.\tPittsboro\tMay 27.\t\t\n\t\tCattle\tSteers\t \t6 87 97\tper\t \t1\n\t\tCattle\tprime\t \t6 50 75\tper\t \t1\n\t\tCattle\tmedium to good\t \t6 25\tper\t \t1\n\t\tSheep\textra 100 lbs clipped\t \t3 75 50\tper\t \t1\n\t\tSheep\tprime 90 to 95 lbs\t \t5 25 25\tper\t \t1\n\t\tSheep\t80 to 85 lbs\t \t5 00 75\tper\t \t1\n\t\tHogs\tPhiladelphia Hogs\t \t5 50 70\tper\t \t1\n\t\tHogs\tYorkers\t \t5 50 80\tper\t \t1\nN\tImage 1: \"MARKET BEPOBT\" is likely \"MARKET REPORT\". Image 1: \"KYB DUSU\" is likely a grain type. Image 2: \"Btoek Market\" is likely \"Stock Market\" or \"Stock Market\" in Pittsboro. Image 2: \"Pittsboro\" is a market town. Image 3: Contains tax valuation lists, not market reports.",
+ "usage": {
+  "prompt_tokens": 5285,
+  "completion_tokens": 846,
+  "total_tokens": 6131,
+  "cost": 0.0005514802,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005514802,
+   "upstream_inference_prompt_cost": 0.0003257674,
+   "upstream_inference_completions_cost": 0.0002257128
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 11.37,
+ "cost": 0.0005514802,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85038088_18740529e1",
+ "extra": {},
+ "input": "ocr_text"
+}

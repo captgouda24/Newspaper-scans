@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.04 0.60 0.17 0.65\tL\t\t\t\tLocal produce note with no printed heading or place; town taken from issue (Emporia, Kans.) but not stated in snippet. Commentary words (only/to-day, plenty, nearly gone) noted in N.\n\t\tCorn\t\t20 to 28cts\t\t\tu\t1\n\t\tWheat\t\t50 to 90\t\t\tu\t1\n\t\tOats\t\t15cts.\t\t\tu\t1\n\t\tButter\t\t10 to 12½\t\t\tu\t1\n\t\tEggs\t\tthe same\t\t\tu\t1\n\t\tPotatoes\tnew\t40 cents\tper peck\t\tu\t1\n\t\tPeas\tgreen\t30cts\tper peck\t\tu\t1\n\t\tStrawberries\t\tnot being sold below 25cts.\tper quart\t\tu\t1\nN\tImage 1 is a general article (railroads, Cowley county, alfalfa), not a market report. Image 3 is a store grocery/produce advertisement (Thomas & Jones; S. R. Hall), not a market report. The local note on page 3 reads verbatim: \"Corn 20 to 28cts; wheat 50 to 90; oats 15cts. only, to-day; butter 10 to 12½, and eggs the same; new potatoes plenty at 40 cents per peck; green peas 30cts per peck; strawberries nearly gone, not being sold below 25cts. per quart.\" Words \"only, to-day\", \"plenty\", \"nearly gone\" are commentary and not entered as grades.",
+ "usage": {
+  "prompt_tokens": 4583,
+  "completion_tokens": 2848,
+  "total_tokens": 7431,
+  "cost": 0.00130026,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00130026,
+   "upstream_inference_prompt_cost": 0.00027498,
+   "upstream_inference_completions_cost": 0.00102528
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2464,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 17.36,
+ "cost": 0.00130026,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82016419_18760616e1",
+ "extra": {},
+ "prompt": "v3",
+ "per_zoom": false
+}

@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1 2 3\t0.441 0.473 0.615 0.97\tL\tDAILY MARKETS\tWebster City\t\t\n\tN\tMarket furnished by E. W. Wagner company, Fort Dodge; H. M. Sharpe, manager. The grain table heading is badly garbled by OCR (likely Open/High/Low/Close). Stock receipts and local market prices appear at the bottom of the page.",
+ "usage": {
+  "prompt_tokens": 2616,
+  "completion_tokens": 107,
+  "total_tokens": 2723,
+  "cost": 0.00019548,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00019548,
+   "upstream_inference_prompt_cost": 0.00015696,
+   "upstream_inference_completions_cost": 3.852e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.55,
+ "cost": 0.00019548,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85050913_19200823e1_R",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

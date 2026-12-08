@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.6 0.755 0.756 1.0\tD\tLive Stock Markets\tCincinnati\tAug. 21\t\t\nN\tImages 2 and 3 are overlapping OCR captures of the same Gallipolis Prices Current column; transcribed once from image 2 with additional rows recovered from image 3.",
+ "usage": {
+  "prompt_tokens": 3690,
+  "completion_tokens": 84,
+  "total_tokens": 3774,
+  "cost": 0.00025164,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00025164,
+   "upstream_inference_prompt_cost": 0.0002214,
+   "upstream_inference_completions_cost": 3.024e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 0.77,
+ "cost": 0.00025164,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038121_18750826e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

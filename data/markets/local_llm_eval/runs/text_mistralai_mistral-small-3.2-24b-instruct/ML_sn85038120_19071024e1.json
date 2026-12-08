@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.064 0.623 0.224 0.989\tL\tMarket Reports.\tOskaloosa\tOctober 21, 1907\tPrices Paid by Logan Morolinnts, feed dealer, Oskaloosa, Iowa.\tnote: \"Logan Morolinnts\" likely a misspelling of \"Logan Morril\"\n\t\tApples\t\t00c to $1.00\tper lb\tb\t1\n\t\tButter\t\t23o\tper lb\tb\t1\n\t\tPotatoes\t\t70o\tper bu\tb\t1\n\t\tHens\t\t8o\tper lb\tb\t1\n\t\tDressed Chickens\t\t12.c\tper lb\tb\t1\n\t\tYoung\t\t30o\tper lb\tb\t1\n\t\tEggs\t\t2lo\tper doz\tb\t1\n\t\tWheat\t\t$1.00\tper bu\tb\t1\n\t\tCorn\t\t70o\tper bu\tb\t1\n\t\tNew Corn\t\t5o\tper bu\tb\t1\n\t\tOats\t\t\tper bu\tb\t0\n\t\tTimothy\t\t12.00\tper ton\tb\t1\n\t\tMixed hay\t\t11.00\tper ton\tb\t1\n\t\tNew straw\t\t6.00\tper ton\tb\t1\n\t\tHogs\t\t10o\tper lb\tb\t1\n\t\tDressed hogs\t\t1a to 8c\tper lb\tb\t1\n\t\tSteers\t\t3.4 to 11o\tper lb\tb\t1\n\t\tHeifers\t\t10o to 11o\tper lb\tb\t1\n\t\tCows\t\t2o to 11o\tper lb\tb\t1\n\t\tBulls\t\t2$ to 10o\tper lb\tb\t1\n\t\tCalves\t\t4 to 5o\tper lb\tb\t1\n\t\tLambs\t\t16c\tper lb\tb\t1\nN\tnote: \"Oats\" price missing; \"Dressed hogs\" price has unclear symbol 'a' (possibly 'c' for cents); \"Bulls\" price has unclear symbol '$' (possibly '2' for 20 cents); \"Lambs\" price has unclear symbol 'f' (possibly '16c')",
+ "usage": {
+  "prompt_tokens": 1521,
+  "completion_tokens": 556,
+  "total_tokens": 2077,
+  "cost": 0.000225275,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000225275,
+   "upstream_inference_prompt_cost": 0.000114075,
+   "upstream_inference_completions_cost": 0.0001112
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 5.34,
+ "cost": 0.000225275,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85038120_19071024e1",
+ "extra": {},
+ "input": "ocr_text"
+}

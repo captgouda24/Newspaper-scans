@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 4 5\nR\t3\t0.156 0.361 0.324 0.609\tL\tEATON MARKET.\tEaton\t\t\"REVISED WEEKLY BY GEORGE LOCKWOOD, WHOLESALE AND RETAIL DEALER IN FAMILY GROCERIES AND FINE TEA'S\"\tNote: This is a local market report for Eaton, Ohio, as indicated by the heading and the mention of local businesses.\n\t\tBuying\tSelling\n\t\tFlour, per bbl.\t\t$ 5 50\t$ 5 75\n\t\tPotatoes, per bushel.\t\t60\t60\n\t\tWheat, per do.\t\t1 10\t\n\t\tCorn, per do.\t\t40\t\n\t\tClover Seed, per do.\t\t6 20\t\n\t\tButter, per lb.\t\t16\t20\n\t\tLard, per lb.\t\t10\t15\n\t\tEggs, per doz.\t\t12½\t15\n\t\tMolasses, per quart.\t\t20\t20\n\t\tNew Orleans, per do.\t\t25\t25\n\t\tSugar, per lb.\t\t30@35\t30@35\n\t\tCorn Meal, per lb.\t\t12½@14½\t12½@14½\n\t\tTea, per lb.\t\t1 60@2 00\t1 60@2 00\n\t\tSalt, per bbl.\t\t2 75\t2 75\n\t\tMackerel, single\t\t10@16\t10@16\n\t\tWhite fish, single\t\t2 00\t2 00\n\t\tHay, per ton\t\t16 00\t16 00\nR\t4\t0.442 0.0 0.604 0.223\tD\tCINCINNATI MARKETS.\tCincinnati\t\t\"ALCOHOL—Prices are higher than one week ago, and the market closed steady at $1 85 for 98 per cent.\"\tNote: This is a distant market report for Cincinnati, Ohio, as indicated by the heading and the city name.\nR\t4\t0.446 0.173 0.602 0.451\tD\tCINCINNATI MARKETS.\tCincinnati\t\t\"ALCOHOL—Prices are higher than one week ago, and the market closed steady at $1 85 for 98 per cent.\"\tNote: This is a distant market report for Cincinnati, Ohio, as indicated by the heading and the city name.\nR\t5\t0.455 0.02 0.595 0.71\tD\tCINCINNATI MARKETS.\tCincinnati\t\t\"ALCOHOL—Prices are higher than one week ago, and the market closed steady at $1 85 for 98 per cent.\"\tNote: This is a distant market report for Cincinnati, Ohio, as indicated by the heading and the city name.\nN\tNote: Image 2 is an advertisement for a grocery store and livery stable in Eaton, Ohio, and does not contain market prices. Image 1 contains a local market report for Eaton, Ohio. Images 3, 4, and 5 contain distant market reports for Cincinnati, Ohio.",
+ "usage": {
+  "prompt_tokens": 5231,
+  "completion_tokens": 782,
+  "total_tokens": 6013,
+  "cost": 0.00125385,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00125385,
+   "upstream_inference_prompt_cost": 0.00078465,
+   "upstream_inference_completions_cost": 0.0004692
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 10.43,
+ "cost": 0.00125385,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn85034457_18710914e1",
+ "extra": {}
+}

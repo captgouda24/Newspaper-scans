@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.372 0.15 0.522 0.448\tL\tWOODSFIELD PRODUCE MARKET\tWoodsfield\tSaturday, November 25, 1871\t\t\n\t\tWheat\t\t\t1.25 1.30\tper bushel\tu\t1\n\t\tFlour\t\t\t6.50\tper barrel\tu\t1\n\t\tFlour\t\t\t3.50\tper hundred\tu\t1\n\t\tCorn\t\t\t.50\tper bushel\tu\t1\n\t\tOats\t\t\t.35\tper bushel\tu\t1\n\t\tBeans\t\t\t.25\tper bushel\tu\t1\n\t\tFlax-seed\t\t\t1.50\tper bushel\tu\t1\n\t\tBarley\t\t\t1.01\tper bushel\tu\t1\n\t\tButter\t\t\t.15\tper lb\tu\t1\n\t\tEggs\t\t\t.15\tper dozen\tu\t1\n\t\tFish\t\t\t.81 0\tper lb\tu\t1\n\t\tRags\t\t\t.3\tper lb\tu\t1\n\t\tCoffee\t\t\t.25 30\tper\tu\t1\n\t\tTimothy seed\t\t\t3.50\tper\tu\t1\n\t\tClover seed\t\t\t6.10\tper\tu\t1\n\t\tDried Apples\t\t\t1.50\tper\tu\t1\n\t\tDried Peaches\t\t\t2.00\tper\tu\t1\n\t\tApples, picked\t\t\t.40\tper\tu\t1\n\t\tSalt\t\t\t3.00\tper\tu\t1\n\t\tHay\t\t\t12.00\tper ton\tu\t1\n\t\tWood\t\t\t3.00\tper cord\tu\t1\n\t\tOnions\t\t\t.50\tper bushel\tu\t1\n\t\tPotatoes\t\t\t.40\tper\tu\t1\n\t\tCorn meal\t\t\t.60\tper bushel\tu\t1\n\t\tSorghum molasses\t\t\t.50\tper bbl\tu\t1\n\t\tSocks\t\t\t.40 50\tper pair\tu\t1\n\t\tBacon\t\t\t1.10 1.12\tper pound\tu\t1\n\t\tBeef\t\t\t.81 0\tper pound\tu\t1\n\t\tTallow\t\t\t.10\tper\tu\t1\n\t\tCandles\t\t\t.20\tper\tu\t1\n\t\tLard\t\t\t.10\tper\tu\t1\n\t\tCoal\t\t\t.15\tper\tu\t1\n\t\tBeeswax\t\t\t.25\tper\tu\t1\n\t\tSoap\t\t\t.06\tper\tu\t1\n\t\tFeathers\t\t\t.05 15\tper\tu\t1\n\t\tTea\t\t\t1.50 2.00\tper\tu\t1\n\t\tSyrup\t\t\t.40\tper gallon\tu\t1\n\t\tMolasses\t\t\t.75 1.20\tper\tu\t1\n\t\tSugar\t\t\t.14 20\tper pound\tu\t1\n\t\tSyrup (maple)\t\t\t.16\tper\tu\t1\n\t\tHogs, (fat on foot)\t\t\t3\tper\tu\t1\nR\t3\t0.375 0.405 0.518 0.53\tD\tBaltimore Live Stock Market\tBaltimore\tNovember 16\t\t\nR\t3\t0.375 0.405 0.518 0.53\tD\tCincinnati Live Stock Market\tCincinnati\tNovember 20\t\t\nR\t3\t0.375 0.491 0.518 0.596\tD\tPittsburgh Cattle Market\tPittsburgh\tNovember 20\t\t\nR\t3\t0.375 0.491 0.518 0.596\tD\tNew York Money Market\tNew York\tNovember 23\t\t\nN\tBaltimore and Cincinnati markets are distant cities.",
+ "usage": {
+  "prompt_tokens": 3122,
+  "completion_tokens": 886,
+  "total_tokens": 4008,
+  "cost": 0.000483464,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000483464,
+   "upstream_inference_prompt_cost": 0.000244244,
+   "upstream_inference_completions_cost": 0.00023922
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 4.18,
+ "cost": 0.000483464,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85038115_18711128e1",
+ "extra": {},
+ "input": "ocr_text"
+}

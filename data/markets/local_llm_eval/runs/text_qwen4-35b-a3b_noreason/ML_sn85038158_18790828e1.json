@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1 2\t0.835 0.44 0.995 0.75\tL\tHillsboro Prices Current.\tHillsboro\tFor the Week ending Tuesday, Aug. 15, 1879\tCorrected Weekly by Scott & Roads, Wholesale and Retail Grocers and Produce Dealers.\tHeading OCR'd \"BCY1NU PRICES FDR COtTSTKY PRODUCE\" = BUYING PRICES FOR COUNTRY PRODUCE; dealers' buying list; many prices too garbled to read\n\tBUYING\tCountry Produce\tWheat, Red\tbushel\t?\t?\tb\t0\n\tBUYING\tCountry Produce\tCorn\t\ta ?\ta ?\tb\t0\n\tBUYING\tCountry Produce\tOats\tbushel\t?\ta 24\tb\t0\n\tBUYING\tCountry Produce\t?\tMeeil, bushel\t?\ta ?\tb\t0\n\tBUYING\tCountry Produce\tFlax Seed\tbushel\t?\ta 1.00\tb\t0\n\tBUYING\tCountry Produce\tFlour\tred\t?\t2 25 a 2 75\tb\t0\n\tBUYING\tCountry Produce\tCorn Meal\tbushel\t?\ta ?\tb\t0\n\tBUYING\tCountry Produce\tPotatoes\t\t?\ta ?\tb\t0\n\tBUYING\tCountry Produce\tSweet Potatoes\tbush\t7..\ta 1 ?\tb\t0\n\tBUYING\tCountry Produce\tWhite Beans\tbushel\t?\ta ?\tb\t0\n\tBUYING\tCountry Produce\tDried Apples\tlb\t?\ta ?\tb\t0\n\tBUYING\tCountry Produce\tDried Peaches\t\t?\ta ?\tb\t0\n\tBUYING\tCountry Produce\tGreen Apples\t\t?\ta 30\tb\t0\n\tBUYING\tCountry Produce\t? (poultry)\tflj\t?\ta ?\tb\t0\n\tBUYING\tCountry Produce\tButter\t\t?\ta 14\tb\t0\n\tBUYING\tCountry Produce\tEggs\tdozen\t?\ta 7\tb\t0\n\tBUYING\tCountry Produce\tBacon Hams\tlb\t?\ta 7?\tb\t0\n\tBUYING\tCountry Produce\t?\t\t?\ta 5?\tb\t0\n\tBUYING\tCountry Produce\t?\t\t4?\ta 4\tb\t0\n\tBUYING\tCountry Produce\tLard\t\t\ta\tb\t0\n\tBUYING\tCountry Produce\tHay\tton\t6 ?\ta 7 ?\tb\t0\n\tBUYING\tCountry Produce\tSorghum Molasses\tgal\t2..\ta 1?\tb\t0\n\tBUYING\tCountry Produce\tWood\tcord\t?\t2 50 a 3 00\tb\t0\n\tBUYING\tCountry Produce\tTallow\t\t?\ta 5\tb\t0\n\tBUYING\tCountry Produce\tWool\tfleece\tlb\t3?\ta 3 ?\tb\t0\n\tBUYING\tCountry Produce\tWool\thalf-washed and picked\t\t3?\ta 3?\tb\t0\n\tBUYING\tCountry Produce\tWool\tunwashed\t\t\ta\tb\t0\n\tBUYING\tCountry Produce\tLive Chickens\tdoz\t1 ?\ta 2 ?\tb\t0\n\tBUYING\tCountry Produce\tPoultry\tdressed\t\t\ta\tb\t0\n\tBUYING\tCountry Produce\tDressed Chickens\tdoz\t\t\ta\tb\t0\n\tBUYING\tCountry Produce\tTurkeys\tlb\t\t\ta\tb\t0\n\tBUYING\tCountry Produce\tLive Turkeys\tper lb\t\t\ta\tb\t0\n\tBUYING\tLive Stock\tBeeves\trest, extra\t\t2 ?\ta 3 00\tb\t0\n\tBUYING\tLive Stock\tBeeves\t?\t\t3 50 a 4 00\tb\t0\n\tBUYING\tLive Stock\tSheep\tper head\t3 ?\ta 4 00\tb\t0\n\tBUYING\tLive Stock\tHogs\textra\t\t?\ta 3 ?\tb\t0\n\tBUYING\tLive Stock\tHogs\t\t?\t2 25 a 2 75\tb\t0\nR\t2\t0.845 0.71 0.99 0.945\tD\tCincinnati Market Prices\tCincinnati\tFor the week ending Monday evening, Aug. 25, 1879\tCarefully corrected from Two Day's City Sales.",
+ "usage": {
+  "prompt_tokens": 4572,
+  "completion_tokens": 978,
+  "total_tokens": 5550,
+  "cost": 0.0006264,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006264,
+   "upstream_inference_prompt_cost": 0.00027432,
+   "upstream_inference_completions_cost": 0.00035208
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 6.06,
+ "cost": 0.0006264,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038158_18790828e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

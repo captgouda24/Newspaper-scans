@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.627 0.464 0.979 1.0\tD\tTHE MARKETS\tCincinnati\tOct. 18\t\t\nR\t1\t0.627 0.464 0.979 1.0\tD\tTHE MARKETS\tChicago\t\t\t\nR\t1\t0.627 0.464 0.979 1.0\tD\tTHE MARKETS\tNew York\t\t\t\nR\t1\t0.627 0.464 0.979 1.0\tD\tTHE MARKETS\tBaltimore\t\t\t\nR\t1\t0.627 0.464 0.979 1.0\tD\tTHE MARKETS\tIndianapolis\t\t\t\nR\t1\t0.627 0.464 0.979 1.0\tL\tHILLSBORO MARKETS.\tHillsboro, Ohio\tTuesday, Oct. 10, 1899\tCorrected Weekly by Richards, Stevens & Co Retail Grocers.\t\n\tBuying\tWheat\tbushel\t65\tper bu\tu\t1\n\tBuying\tCorn\tNew\t25\tper bu\tu\t1\n\tBuying\tOats\t\t22\tper bu\tu\t1\n\tBuying\tPotatoes\t\t40@45\tper bu\tu\t1\n\tBuying\tWhite Beans\t\t?\tper bu\tu\t0\n\tBuying\tButter\t\t12@14\tper lb\tu\t1\n\tBuying\tEggs\t\t15\tper dozen\tu\t1\n\tBuying\tYoung Chickens\t\t6\teach\tu\t1\n\tBuying\tChickens\t\t6\tper lb\tu\t1\n\tBuying\tTurkeys\t\t6@4\tper lb\tu\t0\n\tBuying\tDucks\t\t?\tper lb\tu\t0\n\tBuying\tBacon\tHams\t7@8\tper pound\tu\t1\n\tBuying\tBacon\tSides\t5\tper pound\tu\t1\n\tBuying\tBacon\tShoulders\t?\tper pound\tu\t0\n\tBuying\tLard\t\t?\tper pound\tu\t0\n\tBuying\tHay\t\t8@9.00\tper ton\tu\t1\nRetail\tEx. C Sugar\t\t5@6\tper pound\tu\t1\nRetail\tSugar\t\t5@6\tper pound\tu\t1\nRetail\tGranulated Sugar\t\t5@6\tper pound\tu\t1\nRetail\tGood Loaf and Powdered Sugar\t\t5@8\tper pound\tu\t1\nRetail\tCoffee\tBlo\t10@16\tper pound\tu\t1\nRetail\tTea\tImperial, Y. H. and G. P.\t25@30\tper pound\tu\t1\nRetail\tTea\tBlack\t30@80\tper pound\tu\t1\nRetail\tCheese\tfactory\t15@19\tper pound\tu\t1\nRetail\tFlour\tgood family brands\t1.80@2.00\tper cwt\tu\t1\nRetail\tMolasses\tN. O.\t\tper gallon\tu\t0\nRetail\tSorghum\t\t?\tper gallon\tu\t0\nRetail\tGolden Syrup\t\t?\tper gallon\tu\t0\nRetail\tCoil Oil\t\t10@15\tper gallon\tu\t1\nRetail\tSalt\t\t?\tper unit\tu\t0\nRetail\tHams\tcity sugar cured\t12@13\tper pound\tu\t1\nLive Stock\tBeeves\t\tgross 3.00@3.60\tper cwt\tu\t1\nLive Stock\tBeeves\tshipping\t4.00@4.60\tper head\tu\t1\nLive Stock\tSheep and Lambs\t\t3.00@4.00\tper cwt\tu\t1\nLive Stock\tHogs\t\tgross 3.60@4.00\tper cwt\tu\t1\nLive Stock\tStock Hogs\t\tgross 3.40@4.00\tper head\tu\t1\nLive Stock\tMilch cows with calves\t\t20.00@30.00\tper head\tu\t1\nN\tThe Hillsboro retail section includes grocery items (sugar, coffee, tea, flour, molasses, salt, coal oil) alongside produce and livestock prices; all transcribed as part of the local market report. The Cincinnati distant report heading is \"THE MARKETS\" dated Oct. 18 (OCR reads \"IS\"). Some OCR digits are unreliable in the Hillsboro report; doubtful values marked legible 0.",
+ "usage": {
+  "prompt_tokens": 3556,
+  "completion_tokens": 1043,
+  "total_tokens": 4599,
+  "cost": 0.00058884,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00058884,
+   "upstream_inference_prompt_cost": 0.00021336,
+   "upstream_inference_completions_cost": 0.00037548
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.37,
+ "cost": 0.00058884,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038161_18991019e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

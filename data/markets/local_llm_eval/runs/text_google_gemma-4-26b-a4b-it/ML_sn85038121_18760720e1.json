@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.71 0.86 0.95 1.00\tD\tCincinnati Market.\tCincinnati\tJuly 17\t\t\n\t\tWheat\tprime to choice white\t1 05 to 1 15\tper bu\tu\t1\n\t\tWheat\tprime to choice red\t1 00 to 1 10\tper bu\tu\t1\n\t\tEar corn\t \t47c\tper bu\tu\t1\n\t\tCATTLE\tCommon\t2c. to 3c.\tper cwt\tu\t1\n\t\tCATTLE\tfair to medium\t3c. to 4c.\tper cwt\tu\t1\n\t\tCATTLE\tCommon and tail ends\t$U 00 to $G 30\tper cwt\tu\t1\n\t\tCATTLE\tfair to good light\t$G 35 to $G CO\tper cwt\tu\t1\n\t\tCATTLE\tfair to good heavy\t$8 45 to tG CO\tper cwt\tu\t1\n\t\tBEEF\tcommon to good\t2c. to 4c.\tper lb. gross\tu\t1\nR\t2\t0.71 0.86 0.95 1.00\tL\tGallipolis Prices Current.\tGallipolis\tJuly 19, 1876\t\t\n\t\tWheat\tred\t?)00 00\tper bush.\tb\t1\n\t\tWheat\twhite\tJ O0Q0 00\tper bush.\tb\t1\n\t\tCorn\t \t3540\tper bush.\tb\t1\n\t\tRye\t \t1 3000\tper bush.\tb\t1\n\t\tBarley\t \t1 1500\tper bush.\tb\t1\n\t\tSugar Cane Seed\t \t25\tper bush\tb\t1\n\t\tOats\t \t40000\tper bush.\tb\t1\n\t\tFlaxseed\t \t1 25\tper bush.\tb\t1\n\t\tFlour\t \t3 003\tper cwt\tb\t1\n\t\tBuckwheat flour\t \t00\tper cwt\tb\t1\n\t\tCorn Meal\t \t50C0\tper bush\tb\t1\n\t\tPotatoes\t \t2030\tper bush\tb\t1\n\t\twinte ueans\t \t901 00\t \tb\t1\n\t\tDried Apples\t \t0 000 00\tper bush\tb\t1\n\t\tuo i'eacnes\t \t0 000 00\t \tb\t1\n\t\tFeathers\t \t3040\tper lb\tb\t1\n\t\tButter\t \t12K to 15\t \tb\t1\n\t\tEggs\t \tS10\tper doz\tb\t1\n\t\tBacon\tllanis\t1300\t \tb\t1\n\t\tBacon\tdo Sides\t13(u00\t \tb\t1\n\t\tBacon\tdo Shoulders\t11\t \tb\t1\n\t\tHav TS\tton\t14 001G 00\t \tb\t1\n\t\tSorghum Molasses\t \t3540\tper gal\tb\t1\n\t\tGreeen uiues\t \tG to\t \tb\t1\nN\tCincinnati Market is a distant market. Gallipolis is local (nearby town/county).",
+ "usage": {
+  "prompt_tokens": 3253,
+  "completion_tokens": 810,
+  "total_tokens": 4063,
+  "cost": 0.00051147,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00051147,
+   "upstream_inference_prompt_cost": 0.00029277,
+   "upstream_inference_completions_cost": 0.0002187
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 2.12,
+ "cost": 0.00051147,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85038121_18760720e1",
+ "extra": {},
+ "input": "ocr_text"
+}

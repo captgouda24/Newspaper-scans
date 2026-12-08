@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.6 0.85 0.75 0.95\tD\tLive Stock Markets.\tCincinnati\tAug. 21\tCINNINNATI, Aug. 21.\tnote: Cincinnati is a big city.\nR\t2\t0.715 0.869 0.869 0.368\tL\tGallipolis Prices Current.\tGallipolis\tAug. 25, 1875\tCorrected weekly by D. S. FORD. For the week ending Aug. 25, 1875.\n\t\tWheat\tred\t1 40@3 00\tper bush\tb\t1\n\t\tWheat\twhite\t1 80@3 00\tper bush\tb\t1\n\t\tCorn\t70@80\tper bush\tu\t1\n\t\tCorn\tlive\t1 60\tper bush\tb\t1\n\t\tBarley\t1 13@15 00\tper bush\tb\t1\n\t\tSugar Cane Seed\t25\tper bush\tb\t1\n\t\tOats\t4 1/2 0\tper bush\tb\t1\n\t\tFlaxseed\t1 75\tper bush\tb\t1\n\t\tFlour\t3 75@4 25\tcwt\tb\t1\n\t\tCorn Meal\t80\tbush\tb\t1\n\t\tPotatoes\t40@50\tper bush\tb\t1\n\t\tWhite Beans\t1 50@1 75\tper bush\tb\t1\n\t\tDried Apples\t1 00@3 15 00\tbush\tb\t1\n\t\tDried Peaches\t2 00@4 2 50\tbush\tb\t1\n\t\tFeathers\t50\tper lb\tb\t1\n\t\tButter\t18 to 20\tper lb\tb\t1\n\t\tEggs\t10@12\tper doz\tb\t1\n\t\tBacon Hams\t14 00\tper unit\tb\t1\n\t\tBacon Sides\t14@15 00\tper unit\tb\t1\n\t\tBacon Shoulders\t12 00\tper unit\tb\t1\n\t\tHay\t1 00@1 50 00\tper ton\tb\t1\n\t\tSorghum Molasses\t4 50@5 50\tper gal\tb\t1\n\t\tGreen Hides\t6 to 8\tper lb\tb\t1\nR\t3\t0.72 0.855 0.855 0.405\tL\tGallipolis Prices Current.\tGallipolis\tAug. 25, 1875\tCorrected weekly by D. S. FORD. For the week ending Aug. 25, 1875.\n\t\tWheat\tred\t1 40@3 00\tper bush\tb\t1\n\t\tWheat\twhite\t1 80@3 00\tper bush\tb\t1\n\t\tCorn\t70@80\tper bush\tu\t1\n\t\tCorn\tlive\t1 60\tper bush\tb\t1\n\t\tBarley\t1 13@15 00\tper bush\tb\t1\n\t\tSugar Cane Seed\t25\tper bush\tb\t1\n\t\tOats\t4 1/2 0\tper bush\tb\t1\n\t\tFlaxseed\t1 75\tper bush\tb\t1\n\t\tFlour\t3 75@4 25\tcwt\tb\t1\n\t\tCorn Meal\t80\tbush\tb\t1\n\t\tPotatoes\t40@50\tper bush\tb\t1\n\t\tWhite Beans\t1 50@1 75\tper bush\tb\t1\n\t\tDried Apples\t1 00@3 15 00\tbush\tb\t1\n\t\tDried Peaches\t2 00@4 2 50\tbush\tb\t1\n\t\tFeathers\t50\tper lb\tb\t1\n\t\tButter\t18 to 20\tper lb\tb\t1\n\t\tEggs\t10@12\tper doz\tb\t1\n\t\tBacon Hams\t14 00\tper unit\tb\t1\n\t\tBacon Sides\t14@15 00\tper unit\tb\t1\n\t\tBacon Shoulders\t12 00\tper unit\tb\t1\n\t\tHay\t1 00@1 50 00\tper ton\tb\t1\n\t\tSorghum Molasses\t4 50@5 50\tper gal\tb\t1\n\t\tGreen Hides\t6 to 8\tper lb\tb\t1\n\t\tFeathers\t1 00\tper lb\tb\t1\n\t\tWhite Beans\t40\tper lb\tb\t1\n\t\tSalt\t1 50\tper bbl\tb\t1\n\t\tPotatoes\t50@60\tper bush\tb\t1\nN\tImage 1 contains a distant market for Cincinnati. Image 2 and 3 are duplicates of the same Gallipolis report.",
+ "usage": {
+  "prompt_tokens": 3672,
+  "completion_tokens": 1195,
+  "total_tokens": 4867,
+  "cost": 0.0006777,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006777,
+   "upstream_inference_prompt_cost": 0.0003192,
+   "upstream_inference_completions_cost": 0.0003585
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 7.67,
+ "cost": 0.0006777,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85038121_18750826e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.809 0.442 0.992 0.849\tL\tHILLSBORO MARKETS.\tHillsboro\tTuesday, Dec. 26, 1899\tCorrected Weekly by Richards, Stevens & Co, Retail Grocers.\t\n\tBuying price\tWheat\t\tbushel 65\tper bushel\tb\t1\n\tBuying price\tCorn\tMew a\t33\tper bushel\tb\t1\n\tBuying price\tOats\t\ta 25\tper bushel\tb\t1\n\tBuying price\tPotatoes\t\t40a 15\t\tb\t1\n\tBuying price\tWhite Beans\t\tbushel a\tper bushel\tb\t0\n\tBuying price\tButter\t\t12a 14\tper lb\tb\t1\n\tBuying price\tEggs\tdozen a 18\tper dozen\tb\t1\n\tBuying price\tYoung Chickens\t\ta 5\teach\tb\t1\n\tBuying price\tChickens\t\ta 5\tper lb\tb\t1\n\tBuying price\tTurkeys\t\tper lb 6\tper lb\tb\t1\n\tBuying price\tDucks\t\tper lb a r\tper lb\tb\t0\n\tBuying price\tBacon, Hams\t\tpound 7a 8\tper pound\tb\t1\n\tBuying price\tBacon, Sides\t\t- 5\tper lb\tb\t0\n\tBuying price\tBacon, Shoulders\t\ta\tper lb\tb\t0\n\tBuying price\tLard\t\ta 6\tper lb\tb\t1\n\tBuying price\tHay\t\tton 8a 9\tper ton\tb\t1\n\tBuying price\tBeeves\t\tcow\tgross 3 00a 3\tgross\tb\t1\n\tBuying price\tBeeves\t\tshipping\tgross 4 00a 4\tgross\tb\t1\n\tBuying price\tSheep and Lambs\t\tper cwt 3 00a 4\tper cwt\tb\t1\n\tBuying price\tHogs\t\tgross 8 25a 3\tgross\tb\t1\n\tBuying price\tStock Hogs\t\tgross 3 40a 3?S\tgross\tb\t1\n\tBuying price\tMilch cows\t\twith calves\t20 00a 35 each\teach\tb\t1\nR\t2\t0.151 0.634 0.338 0.992\tD\tTHE MARKETS\tCincinnati\tDec. 23\t\t\nR\t2\t0.151 0.634 0.338 0.992\tD\tTHE MARKETS\tChicago\t\t\t\nR\t2\t0.151 0.634 0.338 0.992\tD\tTHE MARKETS\tNew York\t\t\t\nR\t2\t0.151 0.634 0.338 0.992\tD\tTHE MARKETS\tBaltimore\t\t\t\nR\t2\t0.151 0.634 0.338 0.992\tD\tTHE MARKETS\tIndianapolis\t\t\t\nR\t2\t0.151 0.634 0.338 0.992\tD\tTHE MARKETS\tLouisville\t\t\t\nN\tImage 1: many prices are illegible due to OCR noise; \"Mew a\" for Corn likely means \"New\"; \"EKBS\" = Eggs; \"Btoon\" = Bacon; retail prices section has no legible figures. Image 2: distant market reports from Cincinnati, Chicago, New York, Baltimore, Indianapolis, Louisville under heading \"THE MARKETS.\"",
+ "usage": {
+  "prompt_tokens": 3079,
+  "completion_tokens": 851,
+  "total_tokens": 3930,
+  "cost": 0.0004911,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004911,
+   "upstream_inference_prompt_cost": 0.00018474,
+   "upstream_inference_completions_cost": 0.00030636
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 5.31,
+ "cost": 0.0004911,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038161_18991228e1_R",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

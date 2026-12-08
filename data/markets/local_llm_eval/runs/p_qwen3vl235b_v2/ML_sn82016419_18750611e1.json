@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2\nN\tNo local market price reports found; only store ads for groceries and produce buying/selling without specific prices.",
+ "usage": {
+  "prompt_tokens": 3342,
+  "completion_tokens": 28,
+  "total_tokens": 3370,
+  "cost": 0.00064942,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00064942,
+   "upstream_inference_prompt_cost": 0.00059622,
+   "upstream_inference_completions_cost": 5.32e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 2.49,
+ "cost": 0.00064942,
+ "error": null,
+ "model": "qwen/qwen3-vl-235b-a22b-instruct",
+ "id": "ML_sn82016419_18750611e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

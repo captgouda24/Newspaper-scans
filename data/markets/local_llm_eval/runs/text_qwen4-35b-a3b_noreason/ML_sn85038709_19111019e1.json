@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 7\nR\t7\t0.413 0.10 0.685 0.38\tL\tLOCAL MARKETS\tAlma\tCorrected every Thursday morning\t\t\n\tGRAIN\tWheat\tNo. 1 white\t88c\tper bu\tu\t1\n\tGRAIN\tWheat\tNo. 2 red\t?\tper bu\tu\t0\n\tGRAIN\tOats\tOld or new\t46c\tper bu\tu\t1\n\tGRAIN\tShelled corn\t\t70c\tper bu\tu\t1\n\tGRAIN\tBeans\tChoice\t$2.00\tper bu\tu\t1\n\tGRAIN\tRed Kidney Beans\t\t$3.50\tper bu\tu\t1\n\tGRAIN\tRye\t\t?2o\tper bu\tu\t0\n\tGRAIN\tBuckwheat\t\t$3.00\tper 100 lbs\tu\t1\n\tGRAIN\tBarley\t\t$1.85\tper 100 lbs\tu\t1\n\tGRAIN\tEar Corn\t\t?2o\tper bu\tu\t0\n\tHAY\tNo. 1 Timothy, baled\t\t$16.00 and up\tper ton\tu\t1\n\tHAY\tLight Mixed\t\t$13.75\tper ton\tu\t1\n\tHAY\tClover\tNo. 1\t$13.50\tper ton\tu\t1\n\tHAY\tStraw\tBaled\t$4.00\tper ton\tu\t1\n\tHAY\tMillet\t\t$1.90\tper ton\tu\t1\n\tCLOVER SEED\tJune\t\t$11.00\tper bushel\tu\t1\n\tCLOVER SEED\tAlsike\t\t$9.00\tper bushel\tu\t1\n\tCLOVER SEED\tMammoth\t\t$11.00\tper bushel\tu\t1\n\tCLOVER SEED\tNo. 1 Prime Clover\t\t9.00\tper bu\tu\t1\n\tCLOVER SEED\tTimothy\tStrictly prime\t$0.75\tper bu\tu\t1\n\tLIVE STOCK\tHogs\t\t$0.50\tper cwt\tu\t1\n\tLIVE STOCK\tBeef Cattle\t\t$3.00 $4.25\tper cwt\tu\t1\n\tLIVE STOCK\tSheep\t\t$3.00\tper cwt\tu\t1\n\tLIVE STOCK\tLambs\t\t$4.50 to $5.00\tper cwt\tu\t1\n\tLIVE STOCK\tVeal Calves\t\t$7.00\tper head\tu\t1\n\tDRESSED MEATS\tBeef\t\t6c 8c\tper pound\tu\t1\n\tDRESSED MEATS\tHogs\t\t$8.00\tper cwt\tu\t1\n\tDRESSED MEATS\tMutton\t\t5o\tper pound\tu\t1\n\tDRESSED MEATS\tVeal Calves\t\t10c\tper pound\tu\t1\n\tPOULTRY, HIDES, ETC.\tHens\t\t8c\t\teach\tu\t1\n\tPOULTRY, HIDES, ETC.\tBroilers\t\t9c\tper pound\tu\t1\n\tPOULTRY, HIDES, ETC.\tBeef Hides\t\t7o\tper pound\tu\t1\n\tPOULTRY, HIDES, ETC.\tHorse Hides\t\t$2 3.00\t\teach\tu\t0\n\tPOULTRY, HIDES, ETC.\tDeacon Skins\t\t25c\t\teach\tu\t1\n\tPOULTRY, HIDES, ETC.\tCalf Skins\t\t10c\tper pound\tu\t1\n\tPOULTRY, HIDES, ETC.\tTallow\t\t4c\tper pound\tu\t1\n\tPRODUCE\tButter\t\t27c\tper pound\tu\t1\n\tPRODUCE\tEggs\t\t24c\tper dozen\tu\t1\nN\tImage 1 is a county board report (poor farm crop valuations), not a market report. The \"VEGETABLES, FRUITS, ETC.\" heading appears in the OCR but no items are legible beneath it before the next heading. Several prices are doubtful due to OCR noise: Wheat No. 2 red price unreadable; Rye and Ear Corn prices uncertain; Timothy hay price read as $16.00 (OCR shows $16.60 but likely $16.00); Timothy seed $0.75 seems low for a bushel; Hogs at $0.50/cwt and Horse Hides $2–3.00 are uncertain.",
+ "usage": {
+  "prompt_tokens": 2814,
+  "completion_tokens": 1041,
+  "total_tokens": 3855,
+  "cost": 0.0005436,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005436,
+   "upstream_inference_prompt_cost": 0.00016884,
+   "upstream_inference_completions_cost": 0.00037476
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 5.38,
+ "cost": 0.0005436,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038709_19111019e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

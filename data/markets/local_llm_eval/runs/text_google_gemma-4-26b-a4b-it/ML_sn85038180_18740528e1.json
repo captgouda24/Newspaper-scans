@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.68 0.85 0.95 0.95\tL\tJACKSON MARKETS.\tJackson\tApril\t\tDealers are paying the following prices for the articles named ;\n\t\tsection\tcommodity_text\tgrade_text\tprice_text\tper_text\tside b/s/u\tlegible\n\t\t\tWheat\tbu.\t50a 56\tper bu\tb\t1\n\t\t\tCorn\tesa\t\t\t\tu\t1\n\t\t\tOats\t\t4a\t\t\tu\t1\n\t\t\tFlax Seed\t\t7,5a 80\t\t\tb/s\t1\n\t\t\tPotatoes\t\t25a 50\t\t\tb/s\t1\n\t\t\tWhite Beans\t\t7, 2 25\t\t\tb/s\t1\n\t\t\tApples, Dried\t\t50a 75\t\t\tb/s\t1\n\t\t\tCoal\t\t\t\t\tu\t1\n\t\t\tFeathers\t30 ft\tgja\t\t\tu\t1\n\t\t\tButter\t\t3a 00\t\t\tb/s\t1\n\t\t\tBacon, Hams,\t\tua V1Y\t\t\tb/s\t1\n\t\t\tS,l,ies\t\ta\t\t\tu\t1\n\t\t\tShoulders\t\titia\t\t\tu\t1\n\t\t\tLard\t\tJ lo\t\t\tu\t1\n\t\t\tTallow\t\tfisn\t\t\tu\t1\n\t\t\twool\t\tS? 46\t\t\tu\t1\n\t\t\tChickens\tdoz\t8 00\t\t\tu\t1\n\t\t\tEfrgs\t\tjj\t\t\tu\t1\n\t\t\tllaj\tf ton\tlq ruin\t\t\tu\t1\n\t\t\tClover Seed\tper lb.\t\t\tper lb\tu\t1\nN\tImage 3 is a duplicate of Image 2. Retail prices are not local market reports.",
+ "usage": {
+  "prompt_tokens": 3353,
+  "completion_tokens": 463,
+  "total_tokens": 3816,
+  "cost": 0.0004262,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004262,
+   "upstream_inference_prompt_cost": 0.0002873,
+   "upstream_inference_completions_cost": 0.0001389
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 3.31,
+ "cost": 0.0004262,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85038180_18740528e1",
+ "extra": {},
+ "input": "ocr_text"
+}

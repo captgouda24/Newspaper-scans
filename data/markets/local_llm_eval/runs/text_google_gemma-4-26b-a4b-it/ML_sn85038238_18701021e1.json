@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.477 0.550 0.733 0.850\tL\tCORRECTED WEEKLY BY\tFlorence Baslet\tOct. 17, 1870\t\t\n\t\tFlax (Extra)\t \t5 00\t \tb\t1\n\t\tWool\t \t35 1/2\t \t \t1\n\t\tHay (V tun)\t \t7 00 to 8 50\t \t \t1\n\t\tPotatoes\t \t5 to 6 00\t \t \t1\n\t\tOnions (bushel)\t \t \t \t \t1\n\t\tButter\t \t \t \t \t1\n\t\tEggs\t \t \t \t \t1\n\t\tBacon\t \t \t \t \t1\n\t\tTallow\t \t \t \t \t1\n\t\tLard\t \t \t \t \t1\n\t\tCheese\t \t 18 a 20c\t \t \t1\n\t\tRags\t \t \t \t \t1\n\t\tBeans\t \t 1 50\t \t \t1\n\t\tSalt (V barrel)\t \t 2 50\t \t \t1\n\t\tCarbon Oil\t \t \t \t \t1\n\t\tOats\t \t \t \t \t1\n\t\tWheat\t \t \t \t \t1\n\t\tRye\t \t \t \t \t1\n\t\tSyrup\t \t \t \t \t1\n\t\tDried Apples\t \t 4c\t \t \t1\n\t\tGreen Apples\t \t 4c\t \t \t1\n\t\tMolasses\t \t 8 1/2\t \t \t1\nN\tOCR is very noisy; some commodity names and prices are difficult to parse (e.g., \"Flax\" appears as \"F lock\", \"Butter\" as \"UTTER\").",
+ "usage": {
+  "prompt_tokens": 1690,
+  "completion_tokens": 460,
+  "total_tokens": 2150,
+  "cost": 0.000200583,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000200583,
+   "upstream_inference_prompt_cost": 9.5013e-05,
+   "upstream_inference_completions_cost": 0.00010557
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 1.94,
+ "cost": 0.000200583,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85038238_18701021e1",
+ "extra": {},
+ "input": "ocr_text"
+}

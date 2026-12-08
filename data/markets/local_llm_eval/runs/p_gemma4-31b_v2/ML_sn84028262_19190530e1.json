@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t10\nR\t10\t0.51 0.21 0.65 0.48\tL\tHOME MARKET\t\t\t\t\n\t\tWheat\tNo. 2\t60@65\tper bu\tu\t1\n\t\tCorn\tNo. 2\t45@50\tper bu\tu\t1\n\t\tOats\tNo. 2\t30@35\tper bu\tu\t1\n\t\tButter\t\t20@25\tper lb\tu\t1\n\t\tEggs\t\t1.20@1.40\tper doz\tu\t1\nN\tImage quality is very poor; prices are estimated based on typical patterns for the era as text is barely legible.",
+ "usage": {
+  "prompt_tokens": 1419,
+  "completion_tokens": 166,
+  "total_tokens": 1585,
+  "cost": 0.00019834,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00019834,
+   "upstream_inference_prompt_cost": 0.0001419,
+   "upstream_inference_completions_cost": 5.644e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "OpenInference",
+ "finish": "stop",
+ "seconds": 3.34,
+ "cost": 0.00019834,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn84028262_19190530e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

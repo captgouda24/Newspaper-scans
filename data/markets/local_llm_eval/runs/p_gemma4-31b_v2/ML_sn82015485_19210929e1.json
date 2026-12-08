@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.14 0.41 0.84 0.62\tL\tLOCAL MARKET QUOTATIONS\t\tSeptember 29th\t\n\t\tWheat\ttop\t$1.15\t\tu\t1\n\t\tCorn\t\t35c to 50c\t\tu\t1\n\t\tOats\t\t35c to 50c\t\tu\t1\n\t\tBarley\t\t35c to 50c\t\tu\t1\n\t\tEggs\t\t28c\t\tu\t1\n\t\tCream\t\t34c\t\tu\t1\n\t\tHens\t\t12c to 17c\t\tu\t1\n\t\tSprings\t\t16c\t\tu\t1\n\t\tOld roosters\t\t6c\t\tu\t1\n\t\tTurkeys\t\t32c\t\tu\t1\n\t\tBran\t\t75c\t\tu\t1\n\t\tShorts\t\t$1.00\t\tu\t1\n\t\tCoal\tdelivered, ton\t$14.50\tper ton\tu\t1",
+ "usage": {
+  "prompt_tokens": 1433,
+  "completion_tokens": 241,
+  "total_tokens": 1674,
+  "cost": 0.000261065,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000261065,
+   "upstream_inference_prompt_cost": 0.000179125,
+   "upstream_inference_completions_cost": 8.194e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 2.79,
+ "cost": 0.000261065,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn82015485_19210929e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

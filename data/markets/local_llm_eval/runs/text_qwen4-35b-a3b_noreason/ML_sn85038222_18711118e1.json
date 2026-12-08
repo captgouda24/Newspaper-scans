@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.414 0.78 0.582 0.97\tL\tMcArthur Market.\tMcArthur, Ohio\t\t\n\t\tFlour\t\t$1.75\tper sack\tu\t1\n\t\tCorn\t\t\t40\t\tu\t1\n\t\tOats\t\t\t33\t\tu\t1\n\t\tWheat\t\t\t1.25@1.30\t\tu\t1\n\t\tHams\tcountry\t\t12?\t\tu\t0\n\t\tHams\tsugar cured\t\t12?@20\t\tu\t0\n\t\tSmoked Sides\t\t\t12?\t\tu\t0\n\t\tShoulders\t\t\t8\t\tu\t1\n\t\tPickled Pork\t\t\t8@10\t\tu\t1\n\t\tLocking Salt\t\t2.60\tper bbl\tu\t1\n\t\tSacks\t\t\t15@30\t\tu\t1\n\t\tEggs\t\t\t15\t\tu\t1\n\t\tButter\t\t\t20\t\tu\t1\n\t\tLard\t\t\t10\t\tu\t1\n\t\tBeans\t\t\t1.75\t\tu\t1\n\t\tPotatoes\t\t\t60\t\tu\t1\n\t\tChickens\tlive\t\t16@20\t\tu\t1\n\t\tGreen Apples\t\t\t60\t\tu\t1\n\t\tDried Apples\t\t\t?\t\tu\t0\n\t\tDried Peaches\t\t\t2.50\t\tu\t1\n\t\tWhite Fish\t\t\t8.50\t\tu\t1\n\t\tRio Coffee\t\t\t25@30\t\tu\t1\n\t\tCoffee Sugar\t\t\t?\t\tu\t0\n\t\tDemarara\t\t\t?\t\tu\t0\n\t\tCuba\t\t\t12\t\tu\t1\n\t\tNew Orleans Molasses\t\t\t1.00\t\tu\t1\n\t\tSorghum\t\t\t40@50\t\tu\t1\n\t\tSyrup\t\t\t1.00\t\tu\t1\n\t\tStar Candles\t\t20\tper lb\tu\t1\n\t\tTallow\t\t\t15@20\t\tu\t1\n\t\tSoap\t\t6@8\tper lb\tu\t1\n\t\tCheese\t\t\t20\t\tu\t1\n\t\tChairs\tper box\t38\t\tu\t1\nN\tPrices are a retail/dealer list for McArthur, Ohio; no date or source given. OCR is very noisy: several prices are uncertain (Hams, Smoked Sides, Dried Apples, Coffee Sugar, Demarara). \"Chairs per box 38\" is ambiguous. The region also contains a furniture store ad and unrelated text, which are skipped.",
+ "usage": {
+  "prompt_tokens": 1691,
+  "completion_tokens": 610,
+  "total_tokens": 2301,
+  "cost": 0.00032106,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00032106,
+   "upstream_inference_prompt_cost": 0.00010146,
+   "upstream_inference_completions_cost": 0.0002196
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 7.12,
+ "cost": 0.00032106,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038222_18711118e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

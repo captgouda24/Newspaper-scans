@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.30 0.52 0.44 0.72\tL\tMARKET REPORT\tLogan\tMay 21, 1908\tPrices Paid by Logan Merchants\t\n\t\tButter\t\t\t10c\tlb\tu\t1\n\t\tPotatoes\t\t\t80c\tbu\tu\t1\n\t\tDressed Chickens\t\t\t12c\tlb\tu\t1\n\t\tLive Chickens\t\t\t9c\tlb\tu\t1\n\t\tEggs\t\t\t14c\tdoz\tu\t1\n\t\tWheat\t\t\tfloe\tu\t0\n\t\tCorn\t\t\t83c\tbu\tu\t1\n\t\tOats\t\t\t65c\tbu\tu\t1\n\t\tNo. 1 Timothy hay\t\t\t8.00\tton\tu\t1\n\t\tMixed hay\t\t\t7.00\tton\tu\t1\n\t\tStraw\t\t\t5.00\tton\tu\t1\n\t\tHogs\t\t\t44 to 5c\tlb\tb\t1\n\t\tDressed hogs\t\t\tQo\tlb\tu\t0\n\t\tSteers\t\t\t44 to 5\tlb\tb\t1\n\t\tHeifers\t\t\t4 to 5\tlb\tb\t1\n\t\tCows\t\t\t8c to 4c\tlb\tb\t1\n\t\tBulls\t\t\t8oto 4\tlb\tb\t0\n\t\tCalves\t\t\t4 to 5c\tlb\tb\t1\n\t\tLambs\t\t\tGo\tlb\tu\t0\nN\tOCR is very noisy in the price column: \"Wheat floe\" (likely 60c), \"Dressed hogs Qo\" (likely 6c), \"Lambs Go\" (likely 6c) are unreadable. \"Hogs 44 to 5c\" likely means 4.4 to 5c. \"Bulls 8oto 4\" is garbled. Per-unit designations (lb, bu, ton, doz) are inferred from context but not printed.",
+ "usage": {
+  "prompt_tokens": 1657,
+  "completion_tokens": 456,
+  "total_tokens": 2113,
+  "cost": 0.00026358,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00026358,
+   "upstream_inference_prompt_cost": 9.942e-05,
+   "upstream_inference_completions_cost": 0.00016416
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 2.09,
+ "cost": 0.00026358,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038120_19080521e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\n\nR\t1\t0.486 0.723 0.667 0.94\tL\tOur market is about as follow:\t\t\tCom, 85.; oats 2221c; wool 35cl0c.; clover seed 1.00; wheat 83SJc. ; potatoes early ros c 02jc. ; livo bogs i?3.G0\"4.90 per ct.\n\t\tCom\t\t85.\tper bu\tb\t1\n\t\tOats\t\t2221c\tper bu\tb\t1\n\t\tWool\t\t35cl0c\tper lb\tb\t1\n\t\tClover seed\t\t1.00\tper bu\tb\t1\n\t\tWheat\t\t83SJc\tper bu\tb\t1\n\t\tPotatoes early ros\t\t02jc\tper bu\tb\t1\n\t\tBogs\t\t?3.G0\"4.90\tper ct\tb\t1\n\nR\t2\t0.809 0.564 0.908 0.777\tD\tTHE MARKETS.\tNEW YORK\t\t\tbrrvr.  $7 00 (7? If) 00\nR\t3\t0.77 0.645 0.95 0.96\tL\tTHE MARKETS.\tMILWAUKEE\t\tWiii:at o. 1  t2  oo\n\t\tWheat\tNo. 1\t12  oo\tper bu\tb\t1\n\t\tWheat\tNo. 2\t00  a i\tper bu\tb\t1\n\t\tWheat\tNo. 2\tW\tper bu\tb\t1\n\t\tOats\tNo. 2\t24  2.1\tper bu\tb\t1\n\t\tOats\tNo. 1\tCO  70\tper bu\tb\t1\n\t\tHogs\tNo. 2\t7a  74\tper ct\tb\t1\n\t\tWheat\tNo. 2\tP.I\tper bu\tb\t1\n\t\tCorn\tMixed\t3.1  e.\tper bu\tb\t1\n\t\tOats\tNo. 2\t21  (,\tper bu\tb\t1\n\t\tHogs\t\t74\tper ct\tb\t1\n\t\tPork\tMcteu.\t15  73 (a 18 lie)\tper bu\tb\t1\n\t\tWheat\t\t89 a 9.1\tper bu\tb\t1\n\t\tOats\t\t41 W 42\tper bu\tb\t1\n\t\tOats\t\tso . 31\tper bu\tb\t1\n\t\tHogs\t\tSi (A M\tper ct\tb\t1\n\t\tPork\tP-H-H.\t1(5 00 e 16 50\tper bu\tb\t1\n\t\tWheat\tNo. 1 White\t07  0 1 00\tper bu\tb\t1\n\t\tWheat\tNo. 2 li.e.1\t07\tper bu\tb\t1\n\t\tCorn\tNo. 2\t42\tper bu\tb\t1\n\t\tOats\tNo. 2\t26  & 2\tper bu\tb\t1\n\t\tFlour\tCheMco\t5 04  (4 S 21\tper bu\tb\t1\n\t\tWheat\tNo. 1 White\tW  ti 7\tper bu\tb\t1\n\t\tOats\tNo. 1\t41  V 4 1\tper bu\tb\t1\n\t\tOats\tMixed\t3.1  (4 ' Sft\tper bu\tb\t1\n\t\tHogs\tV tl,ft- -otif i1\t1 H)\tper ct\tb\t1\n\t\tOats\t( I 50\tper bu\tb\t1\n\t\tPork\tMenu Ifl w\t118 SO\tper bu\tb\t1\n\t\tWheat\tNo. 2 Heel\tP2\tper bu\tb\t1\n\t\tWheat\t\t39  (. 40\tper bu\tb\t1\n\t\tOats\t\tM\tper bu\tb\t1\n\t\tPork\tClear !!!!..!.'lf Gil\ttrtlC 60\tper bu\tb\t1\n\t\tCattle\tP. et. 4 n  a\t5 00\tper lb\tb\t1\n\t\tCattle\tFair\t4 2.1  e 4 no\tper lb\tb\t1\n\t\tCattle\tCeinmion\t14 4 00\tper lb\tb\t1\n\t\tCattle\t\t4 0i,  e. ft 50\tper lb\tb\t1\n\t\tHogs\ttr\t9 00  Ui 4 25\tper ct\tb\t1\n\nN\tThe \"livo bogs\" in image 1 is likely a misprint for \"live hogs\". The \"ct\" unit in image 1 is likely \"cwt\" (hundredweight). The \"brrvr\" in image 2 is unclear. The \"Wiii:at\" in image 3 is likely \"Wheat\". The \"trtlC\" in image 3 is unclear. The \"P. et.\" in image 3 is unclear. The \"Ceinmion\" in image 3 is likely \"Common\". The \"tr\" in image 3 is unclear.",
+ "usage": {
+  "prompt_tokens": 3390,
+  "completion_tokens": 1281,
+  "total_tokens": 4671,
+  "cost": 0.00051045,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00051045,
+   "upstream_inference_prompt_cost": 0.00025425,
+   "upstream_inference_completions_cost": 0.0002562
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 14.26,
+ "cost": 0.00051045,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85033781_18800827e1",
+ "extra": {},
+ "input": "ocr_text"
+}

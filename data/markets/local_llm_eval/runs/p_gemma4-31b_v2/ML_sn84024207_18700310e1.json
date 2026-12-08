@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 3 4\nR\t3\t0.38 0.31 0.52 0.57\tL\tLancaster Markets.\tLancaster\t\t\n\tFlour\t\tbbI.\t6 00@40\tper bbl\tu\t1\n\tWheat\t\tbu.\t95@1 00\tper bu\tu\t1\n\tCorn\t\t\"\t55@60\tper bu\tu\t1\n\tRye\t\t\"\t65@70\tper bu\tu\t1\n\tBarley\t\t\"\t100@110\tper bu\tu\t1\n\tOats\t\t\"\t40\tper bu\tu\t1\n\tPotatoes\t\t\" new\t50@60\tper bu\tu\t1\n\tOnions\t\t\"\tC0@80\tper bu\tu\t1\n\tButter\t\tlb.\t28@30\tper lb\tu\t1\n\tLard\t\t\"\t16@18\tper lb\tu\t1\n\tHams\t\t\"\t18@20\tper lb\tu\t1\n\tSides\t\t\"\t16@12\tper lb\tu\t1\n\tShoulders\t\t\"\t15@10\tper lb\tu\t1\n\tTallow\t\t\"\t8@9\tper lb\tu\t1\n\tEggs\t\tCoz.\t10\tper doz\tu\t1\n\tHay\t\tton\t10\tper ton\tu\t1\n\tDried Apples\t\tlb.\t10\tper lb\tu\t1\n\tPeaches\t\t\"\t10\tper lb\tu\t1\nR\t3\t0.47 0.74 0.64 1.0\tD\tCincinnati Market.\tCincinnati\tMarch 7.\t\t\nR\t3\t0.50 0.31 0.55 0.57\tD\tNew York Cattle Market.\tNew York\tMarch 7.\t\t",
+ "usage": {
+  "prompt_tokens": 2068,
+  "completion_tokens": 455,
+  "total_tokens": 2523,
+  "cost": 0.0003615,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003615,
+   "upstream_inference_prompt_cost": 0.0002068,
+   "upstream_inference_completions_cost": 0.0001547
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "KT",
+ "finish": "stop",
+ "seconds": 4.14,
+ "cost": 0.0003615,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn84024207_18700310e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

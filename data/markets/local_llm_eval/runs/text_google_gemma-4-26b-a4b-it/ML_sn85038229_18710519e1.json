@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.332 0.695 0.474 1.0\tL\tFREMONT RETAIL MARKET.\tFremont\tMay 11 1871\tFREMONT JOURNAL OFFICE, RETAIL FREMONT, O. MARKET. May 11 1871.\t\n\t\tPORK\tFerbU\t22.00\tper\tu\t1\n\t\tDressed Hon\tM.Ofas.SO\t\tper\tu\t1\n\t\tBEEF\tPer lb\t6cac\tper\tu\t1\n\t\tCheese\t \t16al8c\tper\tu\t1\n\t\tPotatoes old\t \t75c\tper\tu\t1\n\t\tSutter\t \t18c\tper\tu\t1\n\t\tOnions\tper bush\t75\tper\tu\t1\n\t\tE?gs\t \t11c\tper\tu\t1\n\t\tGreenApples\t \t$1.15\tper\tu\t1\n\t\tLard\tby the keg\t8c\tper\tu\t1\n\t\tDried Apples\tper 10\t.00\tper\tu\t1\n\t\tDried Peaches\t \tlfo\tper\tu\t1\n\t\tTallow\tper lb\te\tper\tu\t1\n\t\tFeathers\tper lb\tlie\tper\tu\t1\n\t\tBeeswax\tper lb\t23q\tper\tu\t1\n\t\tWool\tper lb\t4Cc\tper\tu\t1\n\t\tWheat\t \t11-30\tper\tu\t1\n\t\tBuckwheat\t \t75c\tper\tu\t1\n\t\tCorn\t \t50c\tper\tu\t1\n\t\tRye\t \t7\tper\tu\t1\n\t\tOats\t \tc\tper\tu\t1\n\t\tFlaxseed\tperbu\t$1.50\tper\tu\t1\n\t\tClover seed\t \t4-50 to $5.00\tper\tu\t1\n\t\tTimolthyseed\t \t$3.004.00\tper\tu\t1\n\t\tHay\tper ton\t$8.0ta$10.00\tper\tu\t1\n\t\tSpring Wheat Flour\tper bbl\t$5.20\tper\tu\t1\n\t\tWhite Wheat Flour\tper bbl\tDDI $7.90\tper\tu\t1\n\t\tBed Went Flour\tper bbl\t$7.00\tper\tu\t1\n\t\tCorn Meal\tperowt\t.$1.74\tper\tu\t1\n\t\tChickens\tper lb\t8c\tper\tu\t1\n\t\tDucks\tper lb\t60\tper\tu\t1\n\t\tTurkeys\tper lb\t10c\tper\tu\t1\n\t\tGeese\toerlb\t6e\tper\tu\t1\n\t\tDressed Chickens\t \t10o\tper\tu\t1\n\t\tDressed Ducks\tper lb\t12c\tper\tu\t1\n\t\tTurkeys\t \t12X\tper\tu\t1\n\t\tGeese\tper lb\t6c\tper\tu\t1\n\t\tHams\tper lb\txiz\tper\tu\t1\n\t\tBacon\t \t1Oe\tper\tu\t1\nN\tOCR errors in prices (e.g., \"6cac\", \"M.Ofas.SO\", \"16al8c\", \"lfo\", \"lie\", \"4Cc\", \"11-30\", \"xiz\") make some values unreliable.",
+ "usage": {
+  "prompt_tokens": 2336,
+  "completion_tokens": 829,
+  "total_tokens": 3165,
+  "cost": 0.000397334,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000397334,
+   "upstream_inference_prompt_cost": 0.000173504,
+   "upstream_inference_completions_cost": 0.00022383
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.57,
+ "cost": 0.000397334,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85038229_18710519e1",
+ "extra": {},
+ "input": "ocr_text"
+}

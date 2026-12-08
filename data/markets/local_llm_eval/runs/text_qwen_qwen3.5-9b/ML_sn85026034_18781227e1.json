@@ -1,34 +1,34 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.18 0.73 0.25 0.84\tL\tLOCAL FINDLAY PRODUCE MARKET.\tFindlay\tDecember 26, 1878\t'78. Local FINDLAY, Produce O., December Market. 26, 1878.\n\t\tChickens\t\t4@5\tper doz\tu\t1\n\t\tDucks\t\t4\tper doz\tu\t1\n\t\tGeese\t\t4\tper doz\tu\t1\n\t\tTurkeys\t\t6\tper doz\tu\t1\n\t\tBacon\t\t4@6\tper lb\tu\t1\n\t\tShoulders\t\t4@6\tper lb\tu\t1\n\t\tHams\t\t6@8\tper lb\tu\t1\n\t\tEggs\t\t18\tper doz\tu\t1\n\t\tButter\t\t6@12\tper lb\tu\t1\n\t\tHides, green\t\t4@5\tper lb\tu\t1\n\t\tHides, dry\t\t10\tper lb\tu\t1\n\t\tCalf, green\t\t6@8\tper lb\tu\t1\n\t\tSheep Pelts\t\t25@75\tper pelt\tu\t1\n\t\tTallow\t\t5\tper lb\tu\t1\n\t\tLard\t\t5\tper lb\tu\t1\n\t\tFlax seed\t\t10\tper bu\tu\t1\n\t\tRags\t\t1\tper lb\tu\t1\n\t\tBeeswax\t\t20\tper lb\tu\t1\n\t\tTimothy Seed\t\t75@100\tper bu\tu\t1\n\t\tClover Seed\t\t6\tper lb\tu\t1\n\t\tOats\t\t20\tper bu\tu\t1\n\t\tPotatoes\t\t30@40\tper bu\tu\t1\n\t\tDried apples\t\t2\tper lb\tu\t1\nR\t1\t0.18 0.73 0.25 0.84\tL\tLOCAL FINDLAY GRAIN MARKET.\tFindlay\tDecember 26, 1878\t'78. Local FINDLAY, To-day's Produce O., December Grain Market. Market. 26, 1878.\n\t\tWheat, New No. 1\t\t85\tper bu\tu\t1\n\t\tCorn, New Ear\t\t36\tper 100 lbs\tu\t1\n\t\tOats\t\t20\tper bu\tu\t1\nN\t1\tThe text contains significant OCR noise (e.g., \"8L\", \"boor\", \"sine ana cnest\", \"lunzs\", \"Dk. King's Xsrw Dis covert\"). The market report section is legible but embedded in a noisy column. The \"Local Produce Market\" and \"Local Grain Market\" headers appear to be repeated or formatted as a single block in the OCR text. The \"Business O.\" section lists prices paid by O. V. HrxBS. at the L. E. A L. By. elevators.",
  "usage": {
-  "prompt_tokens": 2200,
-  "completion_tokens": 16000,
-  "total_tokens": 18200,
-  "cost": 0.00422,
+  "prompt_tokens": 2202,
+  "completion_tokens": 690,
+  "total_tokens": 2892,
+  "cost": 0.000266946,
   "is_byok": false,
   "prompt_tokens_details": {
-   "cached_tokens": 576,
+   "cached_tokens": 0,
    "cache_write_tokens": 0,
    "audio_tokens": 0,
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.00422,
-   "upstream_inference_prompt_cost": 0.00022,
-   "upstream_inference_completions_cost": 0.004
+   "upstream_inference_cost": 0.000266946,
+   "upstream_inference_prompt_cost": 0.000182766,
+   "upstream_inference_completions_cost": 8.418e-05
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 0,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Parasail",
- "finish": "length",
- "seconds": 138.16,
- "cost": 0.00422,
- "error": "empty reply",
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 2.17,
+ "cost": 0.000266946,
+ "error": null,
  "model": "qwen/qwen3.5-9b",
  "id": "ML_sn85026034_18781227e1",
  "extra": {},

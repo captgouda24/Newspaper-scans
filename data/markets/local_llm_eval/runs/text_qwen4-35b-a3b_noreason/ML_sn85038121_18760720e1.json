@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t3\t0.713 0.15 0.865 0.42\tL\tGallipolis Prices Current.\tGallipolis, Ohio\tCorrected weekly by D. S. FORD. For the week ending July 19, 1876.\t\t\n\tBuying\tWheat\tred\t?\tper bushel\tu\t1\n\tBuying\tWheat\twhite\t?\tper bushel\tu\t1\n\tBuying\tCorn\t\t\t?\tper bushel\tu\t1\n\tBuying\tRye\t\t\t?\tper bushel\tu\t1\n\tBuying\tBarley\t\t\t?\tper bushel\tu\t1\n\tBuying\tSugar Cane Seed\t\t\t?\tper bushel\tu\t1\n\tBuying\tOats\t\t\t?\tper bushel\tu\t1\n\tBuying\tFlaxseed\t\t\t?\tper bushel\tu\t1\n\tBuying\tFlour\t\t\t?\tper cwt\tu\t1\n\tBuying\tBuckwheat flour\t\t\t?\tper cwt\tu\t0\n\tBuying\tCorn Meal\t\t\t?\tper bushel\tu\t1\n\tBuying\tPotatoes\t\t\t?\tper ? bushel\tu\t1\n\tBuying\tWhite beans\t\t\t?\tper ?\tu\t0\n\tBuying\tDried Apples\t\t\t?\tper ? bushel\tu\t1\n\tBuying\tPeaches\t\t\t?\tper ? bushel\tu\t0\n\tBuying\tFeathers\t\t\t?\tper lb\tu\t1\n\tBuying\tButter\t\t\t? to ?\tper lb\tu\t1\n\tBuying\tEggs\t\t\t?\tdoz\tu\t1\n\tBuying\tBacon\tHams\t?\tper lb\tu\t1\n\tBuying\tBacon\tSides\t?\tper lb\tu\t1\n\tBuying\tBacon\tShoulders\t?\tper lb\tu\t1\n\tBuying\tHay\t\t\t? to ?\tper ton\tu\t1\n\tBuying\tSorghum Molasses\t\t\t?\tper gal\tu\t1\n\tBuying\tGreen Apples\t\t\t? to ?\tper ?\tu\t0\nR\t3\t0.713 0.42 0.865 0.533\tL\tRETAIL PRICES.\tGallipolis, Ohio\tFor the week ending July 19, 1876.\t\t\n\tRetail\tSugar\tN O\t\t\tper lb\tu\t0\n\tRetail\tCoffee\tRio\t25 to 30\tper lb\tu\t1\n\tRetail\tTeas\tImperial, Y II and G\t? to ?\tper lb\tu\t0\n\tRetail\tTeas\tBlack\t? to ?\tper lb\tu\t0\n\tRetail\tTeas\tJapan\t?\tper lb\tu\t0\n\tRetail\tCandles\tcommon\t?\tper lb\tu\t0\n\tRetail\tCandles\tstar\t?\tper lb\tu\t0\n\tRetail\tButter\t\t\t? to ?\tper lb\tu\t0\n\tRetail\tLard\t\t\t?\tper lb\tu\t0\n\tRetail\tEggs\t\t\t? doz\tper dozen\tu\t0\n\tRetail\tFlour\tgood family br'ds\t?\tper cwt\tu\t0\n\tRetail\tFlour\tgood family br'ds\t?\tper bbl\tu\t0\n\tRetail\tCorn-Meal\t\t\t?\tper bushel\tu\t0\n\tRetail\tMolasses\tN O\t?\tper gal\tu\t0\n\tRetail\tMolasses\tSorghum\t?\tper gal\tu\t0\n\tRetail\tGolden Syrup\t\t\t?\tper gal\tu\t0\n\tRetail\tLard Oil\t\t\t?\tper gal\tu\t0\n\tRetail\tCoal Oil\t\t\t?\tper gal\tu\t0\n\tRetail\tFeathers\t\t\t?\tper lb\tu\t0\n\tRetail\tWhite Beans\t\t\t?\tper gal\tu\t0\n\tRetail\tSalt\tKan. and Ohio\t?\tper bbl\tu\t0\n\tRetail\tPotatoes\t\t\t?\tper bushel\tu\t0\nR\t3\t0.713 0.0 0.865 0.15\tD\tCincinnati Market\tCincinnati\tJuly 17\t\t\t\nN\tOCR is very noisy throughout; many prices are partially illegible due to misread digits and garbled text. The Gallipolis Prices Current section includes both buying and retail price lists corrected weekly by D. S. F. Ford for Gallipolis, Ohio. A Cincinnati market report (distant) also appears in the same region.",
+ "usage": {
+  "prompt_tokens": 3308,
+  "completion_tokens": 1023,
+  "total_tokens": 4331,
+  "cost": 0.00056676,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00056676,
+   "upstream_inference_prompt_cost": 0.00019848,
+   "upstream_inference_completions_cost": 0.00036828
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.84,
+ "cost": 0.00056676,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038121_18760720e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

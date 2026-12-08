@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.379 0.427 0.615 0.787\tL\tTipton Market Review.\tTipton\tMay 26th, 1874\t\t\n\tWheat\t\t@ $100\t\tb\t1\n\tCorn\t\t35 @ 40\t\tb\t1\n\tBarley\t\t80 @ 100\t\tb\t1\n\tTimothy Seed\t\t2 00 @ 2 25\t\tb\t1\n\tBlue Grass\t\t@ 7 00\t\tb\t1\n\tCattle\t\t1 50 @ 2 00\t\tb\t1\n\tHogs\t\t4 00 @ 5 50\t\tb\t1\n\tFlour, at retail, per sack\t\t$1 75 @ 1 80\t\tb\t1\n\tCorn meal\t\t\t\tb\t1\n\tButter\t\t15 @ 8\t\tb\t1\n\tEggs\t\t\t\tb\t1\nR\t2\t0.379 0.427 0.615 0.787\tL\tMuscatine Market.\tMuscatine\tMay 10th, 1874\t\t\n\tWheat, new\t\t$1 10 @ 1 12\t\tb\t1\n\tCorn\t\t50 @ 55\t\tb\t1\n\tOats\t\t75 @ 80\t\tb\t1\n\tBarley\t\t47 @ 48\t\tb\t1\n\tLard\t\t100 @ 125\t\tb\t1\n\tPotatoes, new\t\t96 11\t\tb\t1\n\tHogs, live\t\t1 @ 1 50\t\tb\t1\nR\t2\t0.379 0.427 0.615 0.787\tL\tDavenport Market.\tDavenport\tMay 20 1874\t\t\n\tWheat, new\t\t1 00 @ 1 08\t\tb\t1\n\tCorn\t\t50 @ 55\t\tb\t1\n\tOats\t\t50 @ 52\t\tb\t1\n\tRye\t\t70 @ 80\t\tb\t1\n\tPotatoes\t\t1 50 @ 1 60\t\tb\t1\nR\t2\t0.379 0.427 0.615 0.787\tD\tChicago Market.\tChicago\t\t\t",
+ "usage": {
+  "prompt_tokens": 1433,
+  "completion_tokens": 613,
+  "total_tokens": 2046,
+  "cost": 0.000387545,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000387545,
+   "upstream_inference_prompt_cost": 0.000179125,
+   "upstream_inference_completions_cost": 0.00020842
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 4.14,
+ "cost": 0.000387545,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn84027398_18740528e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

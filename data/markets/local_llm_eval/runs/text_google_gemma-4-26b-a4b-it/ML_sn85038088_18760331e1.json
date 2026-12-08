@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.62 0.51 0.75 0.73\tL\tLOW FRUITS. All kinds of Country Produce\tSomerset\t\tProduce taken in exchange for goods at the highest market value.\t\n\t\tProduce\tAll kinds\t\t\tper\tu\t1\nN\tThe text \"Produce taken in\" in image 1 and \"LOW FRUITS. All kinds of Country Produce\" in image 2 appear to be part of a local merchant's advertisement (Gallagher) rather than a formal market report, but it describes local produce buying, so it is recorded as local.",
+ "usage": {
+  "prompt_tokens": 2165,
+  "completion_tokens": 140,
+  "total_tokens": 2305,
+  "cost": 0.00023265,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00023265,
+   "upstream_inference_prompt_cost": 0.00019485,
+   "upstream_inference_completions_cost": 3.78e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.76,
+ "cost": 0.00023265,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85038088_18760331e1",
+ "extra": {},
+ "input": "ocr_text"
+}

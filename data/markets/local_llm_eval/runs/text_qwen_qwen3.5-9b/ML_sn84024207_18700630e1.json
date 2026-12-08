@@ -1,34 +1,34 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t2 4 5 6\nR\t2\t0.473 0.687 0.287 0.434\tL\tLancaster Retail Market.\tLancaster\tCorrected weekly by HILTON, No. A Co., Grocers and Produce Dealers, onedair l-rlek's. West of Kcbcr, Rut & L\t\t\n\t\tFamily Flour\tper bbl\t10-10\t\t\n\t\tExtra Flour\tper bbl\t6.00-7.00\t\t\n\t\tWheat\tper bu\t1.10\t\t\n\t\tOats\tper bu\t\t\t\n\t\tCorn\tper bu\t75-80\t\t\n\t\tMeal\tper bu\t1.00\t\t\n\t\tButter\tper lb\t16-18\t\t\n\t\tLard\tper lb\t16\t\t\n\t\tEggs\tper doz\t1.50\t\t\n\t\tMay\tper lb\t18-20\t\t\n\t\tCoffee\tper lb\t2.50\t\t\n\t\tTobacco\tper lb\t10-15\t\t\n\t\tGreen Apples\tper bu\t1.00\t\t\n\t\tOnions\tper bu\t75-1.00\t\t\n\t\tTea\tper lb\t1.10-1.50\t\t\n\t\tSugar\tper lb\t10\t\t\n\t\tCoffee\tper lb\t15\t\t\n\t\tHam\tper lb\t15\t\t\n\t\tSide\tper lb\t15\t\t\n\t\tChickens, dressed\tper doz\t10-12\t\t\n\t\tGeese\tper doz\t10\t\t\n\t\tWool\tper lb\t10-12\t\t\n\t\tLouisville Cement\tper ton\t3.50\t\t\n\t\tPlaster\tper ton\t2.50\t\t\nR\t2\t0.032 0.275 0.393 0.538\tD\tBaltimore Market.\tBaltimore\t\t\t\nR\t2\t0.032 0.275 0.393 0.538\tD\tColumbus Market.\tColumbus\t\t\t\nR\t2\t0.032 0.275 0.393 0.538\tD\tCincinnati Market.\tCincinnati\t\t\t\nR\t2\t0.532 0.742 0.29 0.43\tL\tNew York Onltlo Market.\tNew York\t\t\t\nR\t5\t0.7 0.892 0.29 0.43\tD\tNew York Onltlo Market.\tNew York\t\t\t\nR\t6\t0.852 0.975 0.29 0.43\tD\tNew York Market.\tNew York\t\t\nN\t2\tMarket reports for distant cities (Baltimore, Columbus, Cincinnati, New York) are noted as distant. Local report for Lancaster is transcribed. OCR noise is present in many price values (e.g., \"1.1tr\" for Wheat, \"75(y580e\" for Corn).\nN\t4\tAd for Country Produce wanted in Lancaster, Ohio.\nN\t5\tContinuation of New York Onltlo Market report.\nN\t6\tContinuation of New York Market report.",
  "usage": {
-  "prompt_tokens": 5131,
-  "completion_tokens": 16000,
-  "total_tokens": 21131,
-  "cost": 0.0045131,
+  "prompt_tokens": 5133,
+  "completion_tokens": 721,
+  "total_tokens": 5854,
+  "cost": 0.00105286,
   "is_byok": false,
   "prompt_tokens_details": {
-   "cached_tokens": 576,
+   "cached_tokens": 0,
    "cache_write_tokens": 0,
    "audio_tokens": 0,
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.0045131,
-   "upstream_inference_prompt_cost": 0.0005131,
-   "upstream_inference_completions_cost": 0.004
+   "upstream_inference_cost": 0.00105286,
+   "upstream_inference_prompt_cost": 0.00087261,
+   "upstream_inference_completions_cost": 0.00018025
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 0,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Parasail",
- "finish": "length",
- "seconds": 157.23,
- "cost": 0.0045131,
- "error": "empty reply",
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 3.96,
+ "cost": 0.00105286,
+ "error": null,
  "model": "qwen/qwen3.5-9b",
  "id": "ML_sn84024207_18700630e1",
  "extra": {},

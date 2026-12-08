@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 2\nR\t2\t0.81 0.35 0.96 0.76\tL\tBELLEFONTAINE MARKETS.\tBellefontaine\t\tCorrected by Carter Brothers. RETAIL BUYING PRICKS.\n\t\tBacon\tsmoked\t6c\tper lb\tu\t1\n\t\tBeeswax\t-\t80c\t-\tu\t1\n\t\tButter\tchoice yellow\t-\t-\tu\t1\n\t\tYoung chickens\tlive\t-\tper Ac\tu\t1\n\t\tEggs\t-\t-\t-\tper dozen\tu\t1\n\t\tHoney\t-\t15c\t-\t-\tu\t1\n\t\tPotatoes\t-\t-\t-\t-\tu\t1\n\t\tLard\tleaf\t7c\t-\tu\t1\n\t\tTallow\t-\t3c\t-\t-\tu\t1\n\t\tBeans\twhite\t5c\tper pd\tu\t1\n\t\tBrooms\t-\t15-40c\teach\t-\tu\t1\n\t\tCoffee\tgreen\t10-25c\tper lb\tu\t1\n\t\tCoffee\troasted\t13-350\tper lb\tu\t1\n\t\tCorn meal\t6-lb sack, new\t10c\t-\tu\t1\n\t\tFlour\tbbl\t58c\t-\t-\tu\t1\n\t\tMolasses\tgood\t25-40c\tper gal\tu\t1\n\t\tStarch\t-\t5-10c\tper lb\tu\t1\n\t\tPeaches\t-\t15-25c\tper can\tu\t1\nR\t2\t0.75 0.85 0.95 0.95\tL\tBUFFALO STOCK MARKETS.\tBuffalo\t\t\t\n\t\tCalves\tChoice to extra\t-\t-\tu\t1\n\t\tLambs\tChoice to extra\t5.5-7.50\t-\tu\t1\n\t\tSheep\tChoice to extra\t5.5-6.50\t-\tu\t1\n\t\tHogs\tHeavy\t$5.10-5.12\t-\tu\t1\n\t\tHogs\tpigs\t5.30-5.30\t-\tu\t1\nR\t2\t0.85 0.95 0.98 0.99\tL\tGRAIN MARKETS.\tBellefontaine\t\t\t\n\t\tWheat\t-\t70\t-\tu\t1\n\t\tCorn\t-\t88\t-\tu\t1\n\t\tOats\t-\t-\t-\tu\t1\nR\t2\t0.85 0.95 0.98 0.99\tD\tGRAIN MARKETS.\tNew York, Chicago, Toledo\t-\t-\t\n\t\tWheat\t-\t78\t-\t-\tu\t1\n\t\tCorn\t-\t45\t-\t-\tu\t1\n\t\tOats\t-\t38\t-\t-\tu\t1\n\t\tWheat\t-\t68\t-\t-\tu\t1\n\t\tCorn\t-\t65\t-\t-\tu\t1\n\t\tOats\t-\t-\t-\t-\tu\t1\n\t\tWheat\t-\t76\t-\t-\tu\t1\n\t\tCorn\t-\t58\t-\t-\tu\t1\n\t\tOats\t-\t-\t-\t-\tu\t1\nN\tThe Buffalo stock report is local to the region (Bellefontaine/Buffalo area context) but the grain markets list multiple cities; I have transcribed the Bellefontaine grain as local and the others as part of the same report block. Note: OCR for Buffalo stock prices is very noisy.",
+ "usage": {
+  "prompt_tokens": 2904,
+  "completion_tokens": 848,
+  "total_tokens": 3752,
+  "cost": 0.00049032,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00049032,
+   "upstream_inference_prompt_cost": 0.00026136,
+   "upstream_inference_completions_cost": 0.00022896
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 2.9,
+ "cost": 0.00049032,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85038153_19001228e1",
+ "extra": {},
+ "input": "ocr_text"
+}

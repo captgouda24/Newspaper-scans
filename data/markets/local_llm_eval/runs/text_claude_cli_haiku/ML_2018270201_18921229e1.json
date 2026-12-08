@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1 1\nR\t1\t0.041 0.25 0.16 0.31\tL\tHARRISON MARKET.\tHarrison\t\tCorrected every Thursday.\tLocal market block (heading and \"Corrected every Thursday\"). OCR is nearly unreadable: commodity names and most prices are illegible, so rows are kept only where a unit or fragment is visible, with legible 0.\n\t\t?\t\t?\tper bushel\tu\t0\n\t\t?\t\t?\tper bushel\tu\t0\n\t\t?\t\t9?\tper hundred\tu\t0\n\t\t?\t\t20?\t?\tu\t0\n\t\t?\t\t3?\tper cord\tu\t0\nN\tImage 2 is news and ads only, with no market report. Image 1's market list was not legibly recoverable, so the commodity names are unknown and the prices are unreadable.",
+ "usage": {
+  "prompt_tokens": 7768,
+  "completion_tokens": 3771
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 18.46,
+ "cost": 0.00298936,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_2018270201_18921229e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.413 0.0 0.685 0.419\tL\tLOCAL MARKETS\tAlma\tThursday morning\t\tThe folio with market quotations are corrected every Thursday morning:\n\t\tGRAIN\tWheat\tNo. 1 white\t88c\tper bu\tu\t1\n\t\tGRAIN\tWheat\tNo. 2 red\t?c\tper bu\tu\t1\n\t\tGRAIN\tOats\told or new\t46c\tper bu\tu\t1\n\t\tGRAIN\tShelled corn\t70c\tper bu\tu\t1\n\t\tGRAIN\tBeans\tChoice\t2.00\tper bu\tu\t1\n\t\tGRAIN\tBeans\tRed Kidney Beans\t3.50\tper bu\tu\t1\n\t\tGRAIN\tRye\t2.20\tper bu\tu\t1\n\t\tGRAIN\tBuckwheat\t3.00\tper 100 lbs\tu\t1\n\t\tGRAIN\tBarley\t1.85\tper 100 lbs\tu\t1\n\t\tGRAIN\tEar Corn\t2.20\tper bu\tu\t1\n\t\tHAY\tNo. 1 Timothy\t16.60 and up\tper ton\tu\t1\n\t\tHAY\tLight Mixed\t13.75\tper ton\tu\t1\n\t\tHAY\tClover No. 1\t13.50\tper ton\tu\t1\n\t\tHAY\tStraw\t4.00\tper ton\tu\t1\n\t\tHAY\tMillet\t1.90\tper ton\tu\t1\n\t\tCLOVER SEED\tJune\t11.00\tper bushel\tu\t1\n\t\tCLOVER SEED\tAlsike\t9.00\tper bushel\tu\t1\n\t\tCLOVER SEED\tMammoth\t11.00\tper bushel\tu\t1\n\t\tCLOVER SEED\tNo. 1 Prime Clover\t9.00\tper bu\tu\t1\n\t\tCLOVER SEED\tTimothy Strictly prime\t0.75\tper bu\tu\t1\n\t\tLIVE STOCK\tHogs\t50c\tper cwt\tu\t1\n\t\tLIVE STOCK\tBeef Cattle\t3.00-4.25\tper cwt\tu\t1\n\t\tLIVE STOCK\tSheep\t3.00\tper cwt\tu\t1\n\t\tLIVE STOCK\tLambs\t4.50 to 5.00\tper cwt\tu\t1\n\t\tLIVE STOCK\tVeal Calves\t7.00\tper cwt\tu\t1\n\t\tDRESSED MEATS\tBeef\t8c\tper pound\tu\t1\n\t\tDRESSED MEATS\tHogs\t8.00\tper cwt\tu\t1\n\t\tDRESSED MEATS\tMutton\t50c\tper pound\tu\t1\n\t\tDRESSED MEATS\tVeal Calves\t10c\tper pound\tu\t1\n\t\tPOULTRY, HIDES, ETC\tHens\t8c\t\t\tu\t1\n\t\tPOULTRY, HIDES, ETC\tBroilers\t9c\tper pound\tu\t1\n\t\tPOULTRY, HIDES, ETC\tBeef Hides\t70c\tper pound\tu\t1\n\t\tPOULTRY, HIDES, ETC\tHorse Hides\t2.00-3.00\t\tu\t1\n\t\tPOULTRY, HIDES, ETC\tDeacon Skins\t25c\t\tu\t1\n\t\tPOULTRY, HIDES, ETC\tCalf Skins\t10c\tper pound\tu\t1\n\t\tPOULTRY, HIDES, ETC\tTallow\t4c\tper pound\tu\t1\n\t\tPRODUCE\tButter\t27c\tper pound\tu\t1\n\t\tPRODUCE\tEggs\t24c\tper dozen\tu\t1\nN\tWheat No. 2 red price is unreadable; Hogs/Beef/Sheep/Lambs/Veal prices are per cwt; Beef/Mutton/Veal/Hens/Broilers/Hides/Skins/Tallow/Butter/Eggs are per lb or per dozen as noted.",
+ "usage": {
+  "prompt_tokens": 2780,
+  "completion_tokens": 952,
+  "total_tokens": 3732,
+  "cost": 0.000470504,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000470504,
+   "upstream_inference_prompt_cost": 0.000213464,
+   "upstream_inference_completions_cost": 0.00025704
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.88,
+ "cost": 0.000470504,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85038709_19111019e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.81 0.356 0.965 0.761\tL\tBELLEFONTAINE MARKETS.\tBellefontaine\tCorrected by Carter Brothers.\tRETAIL BUYING PRICKS.\t\n\tBacon\tsmoked\t6c\tlb\tu\t1\n\tBeeswax\t\t80c\tlb\tu\t1\n\tButter\tchoice yellow\t14@16c\tlb\tu\t1\n\tYoung chickens\tlive\t40c\tpiece\tu\t1\n\tEggs\tper dozen\t10c\tdoz\tu\t1\n\tHoney\t\t15c\tlb\tu\t1\n\tPotatoes\t\t1c\tlb\tu\t1\n\tLard\tleaf\t7c\tlb\tu\t1\n\tTallow\t\t3c\tlb\tu\t1\n\tBeans\twhite\t5@8c\tpd\tu\t1\n\tBrooms\t\t15@40c\teach\tu\t1\n\tCoffee\tgreen\t10@25c\tlb\tu\t1\n\tCoffee\troasted\t13@35c\tlb\tu\t1\n\tCorn meal\t6-ft sack, new\t10c\tlb\tu\t1\n\tFlour\t\t58c\tbbl\tu\t1\n\tHominy\tper lb\t2c\tlb\tu\t1\n\tMolasses\tgood\t25@40c\tgal\tu\t1\n\tStarch\tper lb\t5@10c\tlb\tu\t1\n\tPeaches\tper can\t15@25c\tcan\tu\t1\nR\t2\t0.81 0.55 0.965 0.68\tL\tBUFFALO STOCK MARKETS.\tBuffalo\t\t\t\nR\t2\t0.81 0.68 0.965 0.761\tD\tGRAIN MARKETS.\tMultiple\t\t\t\nN\tButter price OCR reads \"lai4c\" — interpreted as 14@16c; Young chickens price OCR reads \"Ac\" — interpreted as 40c; Potatoes price OCR reads \"lie\" — interpreted as 1c; Buffalo stock market prices are too garbled to transcribe; Grain Markets table lists multiple cities (New York, Chicago, Toledo, Bellefontaine) with heavily garbled prices.",
+ "usage": {
+  "prompt_tokens": 2933,
+  "completion_tokens": 521,
+  "total_tokens": 3454,
+  "cost": 0.00036354,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00036354,
+   "upstream_inference_prompt_cost": 0.00017598,
+   "upstream_inference_completions_cost": 0.00018756
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 3.74,
+ "cost": 0.00036354,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038153_19001228e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t3\t0.55 0.30 0.68 0.50\tL\tDelaware Retail market.\tDelaware\tCorrected weekly\tDONAVIN & POTWIN, Wholesale and Retail Grocers and dealers in Country Produce.\tRetail grocery prices under MARKETS heading; flour, sugar, produce etc.\n\t\tFlour\tbest brands\t$7 00\tper bbl\tu\t1\n\t\tFlour\tExtra Family\t6 00\tper bbl\tu\t1\n\t\tBuckwheat Flour\t\t?\tper cwt\tu\t0\n\t\tCorn Meal\t\t2 00\tper cwt\tu\t1\n\t\tSundries\tSugar\tHard-refined\t18\t\tu\t1\n\t\tSundries\tCoffee A Sugar\t\t16⅝\t\tu\t1\n\t\tSundries\tExtra C Sugar\t\t15\t\tu\t1\n\t\tSundries\tBro C Sugar\t\t12¼\t\tu\t1\n\t\tSundries\tBro C Sugar\t\t11\t\tu\t1\n\t\tSundries\tRio Coffee\tChoice\t25\t\tu\t1\n\t\tSundries\tRio Coffee\tFair\t22\t\tu\t1\n\t\tSundries\tJava Coffee\t\t35\t\tu\t1\n\t\tSundries\tRice (Carolina)\t\t12½\t\tu\t1\n\t\tSundries\tRice (Rangoon)\t\t10\t\tu\t1\n\t\tSundries\tSyrups-Drips\tGolden\t1 00\t\tu\t1\n\t\tSundries\tSyrups\tBest Sugar House\t1 00\t\tu\t1\n\t\tSundries\tSyrups\tFair\t80\t\tu\t1\n\t\tSundries\tMackerel\tNo. 1\t3 15\t\tu\t1\n\t\tSundries\tMackerel\tNo. 2\t3 00\t\tu\t1\n\t\tSundries\tWhite Fish\tper keg\t3 25\t\tu\t0\n\t\tSundries\tBeans-Navy\tper bu.\t2 00\t\tu\t1\n\t\tSundries\tButter\tper lb.\t25\t\tu\t1\n\t\tSundries\tCheese\t(old)\t18\t\tu\t1\n\t\tSundries\tCheese\t(new)\t20\t\tu\t1\n\t\tSundries\tEggs\tper doz.\t20\t\tu\t1\n\t\tSundries\tLard\tper lb.\t25\t\tu\t1\n\t\tSundries\tRaisins\tper lb.\t25\t\tu\t1\n\t\tSundries\tNew Potatoes\tper bu.\t1 00\t\tu\t1\n\t\tSundries\tSalt\tper bbl.\t2 50\t\tu\t1\n\t\tSundries\tHams\tsugar-cured\t30\t\tu\t1\n\t\tSundries\tHams\thome-cured\t?\t\tu\t0\nR\t1\t0.15 0.19 0.23 0.23\tL\t(untitled local item)\tDelaware\t\t\t\tShort unheaded list of grain prices in local news column; unsure of place, recorded as local\n\t\tOats\t\t33\tu\t1\n\t\tRye\t\t70c.\tu\t1\n\t\tCorn\t\t70c.\tu\t1\n\t\tWheat\t\t$1 00\tu\t1\n\t\tFlour\t\t$6.00@7.00\tu\t1\nR\t3\t0.55 0.40 0.68 0.48\tD\tCincinnati Live Stock Market.\tCincinnati\tSept. 12, 1870\nR\t5\t0.55 0.49 0.67 0.62\tD\tNew York Live Stock Market.\tNew York\tSept. 12, 1870\nN\tRow fields in the Delaware Retail list are shifted: the Sundries rows list commodity in the commodity field, with grade/unit info in neighboring fields; price_text values are as printed. Image 2 is a census statistics table (not a market). Image 4 holds grocery store ads (not market reports).",
+ "seconds": 11.18,
+ "cost": 0.02722,
+ "finish": "end_turn",
+ "usage": {
+  "prompt_tokens": 7728,
+  "completion_tokens": 1176
+ },
+ "provider": "claude-cli",
+ "error": null,
+ "model": "sonnet",
+ "id": "ML_sn83035595_18700916e1",
+ "effort": "medium"
+}

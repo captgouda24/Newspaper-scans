@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.442 0.18 0.58 0.367\tL\tMARKET REPORT.\t\tCorrected weekly by A. R. Yost\t\t\n\t\tu\tBUTTER\t\t18\tlb\tu\t1\n\t\tu\tBUTTER\t\tdairy\t10\tlb\tu\t1\n\t\tu\tPOTATOES\t\t90\tbush\tu\t1\n\t\tu\tONIONS\t\t1 00\tbush\tu\t1\n\t\tu\tLARD\t\t10\tlb\tu\t1\n\t\tu\tFEATHERS\t\tK W\tlb\tu\t0\n\t\tu\tRAGS\t\t2\tlb\tu\t1\n\t\tu\tCOLORED SOAP\t\t56\tlb\tu\t1\n\t\tu\tWHITE BEANS\t\t1 50\tbush\tu\t1\n\t\tu\tBRUSWAX (BAYBERRY?)\t\tas\tlb\tu\t0\n\t\tu\tHOGS\t\tround\tlb\tu\t1\n\t\tu\tHAMS\t\t12\tlb\tu\t1\n\t\tu\tSHOULDERS\t\t9\tlb\tu\t1\n\t\tu\tSIDES\t\t9\tlb\tu\t1\nR\t1\t0.442 0.24 0.58 0.367\tL\tStreet Grain Market.\t\tCorrected by Arnold & Helsel\t\t\n\t\tu\tWHEAT\t\t1 40\tbush\tu\t1\n\t\tu\tCORN\t\t0\tbush\tu\t0\n\t\tu\tRYE (?)\t\tSO\tbush\tu\t0\n\t\tu\tOATS\t\t36\tbush\tu\t1\n\t\tu\tTIMOTHY SEED\t\t3 00\tbush\tu\t1\n\t\tu\tFLAX SEED\t\t1 25\tbush\tu\t1\n\t\tu\tCLOVER SEED\t\t5 00\tbush\tu\t1\nR\t2\t0.443 0.55 0.58 0.703\tD\tStock Market.\tPittsburg, May 27\t\t\t\nN\tImage 3 contains a township tax-valuation list (not a market report). Image 4 is an advertisement (\"The highest market price paid for Country Produce\") with no prices listed. Image 5 overlaps image 1 and adds the continuation of the wool/silk market article from a distant city (Boston), which is narrative text rather than a tabular report.",
+ "usage": {
+  "prompt_tokens": 5350,
+  "completion_tokens": 546,
+  "total_tokens": 5896,
+  "cost": 0.00051756,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00051756,
+   "upstream_inference_prompt_cost": 0.000321,
+   "upstream_inference_completions_cost": 0.00019656
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 3.0,
+ "cost": 0.00051756,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038088_18740529e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

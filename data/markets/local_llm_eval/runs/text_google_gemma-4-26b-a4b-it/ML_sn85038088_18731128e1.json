@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2 1\nR\t2\t0.431 0.387 0.566 0.715\tL\tMARKET REPORT.\tSomerset\tNovember 26\t\t\n\t\tProduce\tButter\t25\tper lb\tu\t1\n\t\tProduce\tEggs\t22\tper doz\tu\t1\n\t\tProduce\tPotatoes\t5\tper bushel\tu\t1\n\t\tProduce\tOnions\t1.00\tper bushel\tu\t1\n\t\tProduce\tLard\t7\tper lb\tu\t1\n\t\tProduce\tFeathers\t65\tper lb\tu\t1\n\t\tProduce\tRags\t3\tper lb\tu\t1\n\t\tProduce\tCountry Soap\t5\tper lb\tu\t1\n\t\tProduce\tWhite Beans\t2.00\tper bushel\tu\t1\n\t\tProduce\tBeeswax\t25\tper lb\tu\t1\n\t\tBacon\tHogs Round\t8\tper cwt\tu\t1\n\t\tBacon\tHams\t1.1\tper cwt\tu\t1\n\t\tBacon\tShoulders\t6.7\tper cwt\tu\t1\n\t\tBacon\tSides\t7\tper cwt\tu\t1\nR\t2\t0.55 0.55 0.65 0.70\tL\tSomerset Grain Market.\tSomerset\t\t\t\n\t\tWheat\tOld\t91.25\tper bushel\tu\t1\n\t\tWheat\tNew\t1.25\tper bushel\tu\t1\n\t\tCorn\tNew\t35\tper bushel\tu\t1\n\t\tCorn\tOld\t45\tper bushel\tu\t1\n\t\tRye\t50\tper bushel\tu\t1\n\t\tOats\t25\tper bushel\tu\t1\n\t\tTimothy Seed\t3.00\tper bushel\tu\t1\n\t\tFlax Seed\t1.25\tper bushel\tu\t1\nR\t2\t0.55 0.65 0.75 0.85\tL\tStock Markets.\tPittsburg\tNovember 26\t\t\n\t\tSteers\tprime\t5.6\tper cwt\tu\t1\n\t\tSteers\tfair to medium\t5.0\tper cwt\tu\t1\n\t\tSteers\tcommon\t3.5\tper cwt\tu\t1\n\t\tSteers\tinferior\t2.5\tper cwt\tu\t1\n\t\tHogs\tPhiladelphia\t4.40@4.50\tper cwt\tu\t1\n\t\tHogs\tYorkers\t4.25\tper cwt\tu\t1\n\t\tSheep\tprime\t4.60@4.75\tper cwt\tu\t1\n\t\tSheep\tfair\t3.70@3.75\tper cwt\tu\t1\n\t\tWool\textra coarse\t5.00\tper 110 lbs\tu\t1\n\t\tWool\tgood\t4.75\tper 100 lbs\tu\t1\n\t\tWool\tfair\t4.50\tper 90@90 lbs\tu\t1\nN\tThe Somerset Grain Market heading is slightly garbled in OCR but clearly refers to local grain. The Stock Markets section is for Pittsburg, which is a nearby major hub/market for the region.",
+ "usage": {
+  "prompt_tokens": 2852,
+  "completion_tokens": 754,
+  "total_tokens": 3606,
+  "cost": 0.000391221,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000391221,
+   "upstream_inference_prompt_cost": 0.000218178,
+   "upstream_inference_completions_cost": 0.000173043
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 3.44,
+ "cost": 0.000391221,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85038088_18731128e1",
+ "extra": {},
+ "input": "ocr_text"
+}

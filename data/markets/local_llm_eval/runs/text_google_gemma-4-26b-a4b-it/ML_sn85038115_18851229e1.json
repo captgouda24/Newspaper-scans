@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.477 0.48 0.625 0.887\tL\tCATTLE MARKETS.\tWhittaker\tDec 19, 1885\t\t\n\t\tCattle\t1,000 to 1,100 lbs\t34\tper cwt\tu\t1\n\t\tCattle\t800 to 900 lbs\t21\tper cwt\tu\t1\n\t\tCattle\t700 to 800 lbs\t?\tper cwt\tu\t1\n\t\tHogs\t\t34-36\tper lb\ts\t1\n\t\tSheep\t\t2-3\tper lb\ts\t1\n\t\tLambs\tGood\t3-4\tper lb\ts\t1\n\t\tCalves\t\t3 00-6 00\tper head\tu\t1\nR\t3\t0.484 0.334 0.613 0.602\tD\tCOMMERCIAL. GROCERY MARKET.\tSt. Louis\tDecember 28, 1885\t\t\n\t\tCoffee\tchoice\t9 00\tper bbl\tu\t1\n\t\tCoffee\tstandard\t? 00\tper bbl\tu\t1\n\t\tWheat\tnew\t? 0\tper bushel\tu\t1\n\t\tOats\t\t? 0\tper bushel\tu\t1\n\t\tCorn\t\t35-40\tper bushel\tu\t1\n\t\tCornmeal\tper bushel\t60\tper bushel\tu\t1\n\t\tBulkwheat flour\tper lb\t?\tper lb\tu\t1\n\t\tCoffee\tgreen, choice\t13\tper lb\tu\t1\n\t\tCoffee\tgreen, standard\t15\tper lb\tu\t1\n\t\tCoffee\troasted, Arkansas\t15\tper lb\tu\t1\n\t\tSugar\tgranulated, standard\t10\tper lb\tu\t1\n\t\tSugar\tgranulated, powdered\t11\tper lb\tu\t1\n\t\tSugar\tgranulated, standard\t8\tper lb\tu\t1\n\t\tSugar\tYellow, choice\t7\tper lb\tu\t1\n\t\tMolasses\tSorghum\t? 0\tper gallon\tu\t1\n\t\tMolasses\tOrleans\t? 0\tper gallon\tu\t1\n\t\tSyrup\tpure sugar\t60\tper gallon\tu\t1\n\t\tSyrup\tmixed\t35\tper gallon\tu\t1\n\t\tSugar\tBlue, Carolina choice\t10\tper lb\tu\t1\n\t\tSugar\tBlue, Carolina broker\t5\tper lb\tu\t1\n\t\tSalt\t\t1 40\t\tu\t1\nR\t3\t0.477 0.48 0.625 0.887\tD\tCincinnati.\tCincinnati\tDec 18\t\t\n\t\tFlour\t\t4 00-4 65\t\tu\t1\n\t\tWheat\t\t94-93\t\tu\t1\n\t\tCorn\t\t36-40\t\tu\t1\n\t\tOats\t\t31\t\tu\t1\n\t\tRye\t\t65\t\tu\t1\nR\t3\t0.477 0.48 0.625 0.887\tD\tPhiladelphia.\tPhiladelphia\tDec 13\t\t\n\t\tFlour\tdull\t\t\tu\t1\n\t\tWheat\t\t88-8?\t\tu\t1\n\t\tCorn\t\t42-43\t\tu\t1\n\t\tOats\t\t38-39\t\tu\t1\nN\tThe text contains multiple distant market reports (Cincinnati, Philadelphia, St. Louis, etc.) and a local cattle market report. The grocery market in St. Louis is treated as distant.",
+ "usage": {
+  "prompt_tokens": 3073,
+  "completion_tokens": 874,
+  "total_tokens": 3947,
+  "cost": 0.0004356675,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004356675,
+   "upstream_inference_prompt_cost": 0.0002350845,
+   "upstream_inference_completions_cost": 0.000200583
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 3.14,
+ "cost": 0.0004356675,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85038115_18851229e1",
+ "extra": {},
+ "input": "ocr_text"
+}

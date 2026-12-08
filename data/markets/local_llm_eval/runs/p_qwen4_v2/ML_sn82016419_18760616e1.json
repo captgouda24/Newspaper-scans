@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 3 3\nR\t3\t0.03 0.60 0.17 0.63\tL\t\tEmporia\t\t\tUntitled paragraph of local produce prices; no heading printed; town inferred from paper's place of publication (Emporia, Kan.).\n\t\tCorn\t\t20 to 28cts\t\tu\t1\n\t\tWheat\t\t50 to 90\t\tu\t1\n\t\tOats\t\t15cts.\t\tu\t1\n\t\tButter\t\t10 to 12½\t\tu\t1\n\t\tEggs\t\tthe same\t\tu\t1\n\t\tPotatoes\tnew\t40 cents\tper peck\tu\t1\n\t\tPeas\tgreen\t30cts\tper peck\tu\t1\n\t\tStrawberries\t\t25cts.\tper quart\tu\t1\nN\tImage 1 is an article (no market report); image 3 is a store advertisement (Thomas & Jones groceries; S. R. Hall), not a market report. Eggs \"the same\" refers to butter's price; strawberries line reads \"nearly gone, not being sold below 25cts. per quart.\"",
+ "usage": {
+  "prompt_tokens": 4535,
+  "completion_tokens": 7124,
+  "total_tokens": 11659,
+  "cost": 0.0023186,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0023186,
+   "upstream_inference_prompt_cost": 0.0001814,
+   "upstream_inference_completions_cost": 0.0021372
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6860,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 22.59,
+ "cost": 0.0023186,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn82016419_18760616e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

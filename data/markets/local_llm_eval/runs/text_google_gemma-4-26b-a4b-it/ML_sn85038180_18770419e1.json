@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.48 0.50 0.69 0.69\tL\tProduction of grain and vegetables per i\t\t\t\t\t\n\t\tWinter wheat\t\t$1.10 to $1.50\tper bushel\tu\t1\n\t\tSpring wheat\t\t10 to 20 bushels\t1.50 cents to $1.10\tper bushel\tu\t1\n\t\tRye\t\t5 to 20 bushel\t40 to 55 cents\tper bushel\tu\t1\n\t\tBarley\t\t10 to 30 bushels\t1.50 to 1.50 cents\tper bushel\tu\t1\n\t\tOats\t\t40 to 60 bushel\t35 to 40 cents\tper bushel\tu\t1\n\t\tCorn\t\t40 to 45 bushels\t\t\tper bushel\tu\t1\n\t\tIrish potato\t\t100 to 175 bushels\t$1.00\tper bushel\tu\t1\n\t\tSweet potato\t\t100 to 125 bushels\t$1.25 to $2.50\tper bushel\tu\t1\nN\tOCR text is extremely noisy; prices for corn and barley are difficult to parse.",
+ "usage": {
+  "prompt_tokens": 2651,
+  "completion_tokens": 288,
+  "total_tokens": 2939,
+  "cost": 0.00016514685,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016514685,
+   "upstream_inference_prompt_cost": 0.00011810205,
+   "upstream_inference_completions_cost": 4.70448e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Darkbloom",
+ "finish": "stop",
+ "seconds": 2.02,
+ "cost": 0.00016514685,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85038180_18770419e1",
+ "extra": {},
+ "input": "ocr_text"
+}

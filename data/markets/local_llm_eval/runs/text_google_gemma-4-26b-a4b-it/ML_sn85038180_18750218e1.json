@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.59 0.41 0.73 0.52\tL\tJACKSON MARKETS.\tJackson\tCorrected weekly by Uice & Co.\tMain Street, Jackson, O.\t\t\n\t\tWheat\t\t?@1\tper bu\tb\t1\n\t\tCorn\t\t?@?\tper bu\tb\t1\n\t\tOats\t\t?@?\tper bu\tb\t1\n\t\tFlax Seed\t1.75-1.80\tper bu\tb\t1\n\t\tPotatoes\t1.00-1.20\tper bu\tb\t1\n\t\tWhite Beans\t1.75-2.25\tper bu\tb\t1\n\t\tApples, green\t?@.40\tper bu\tb\t1\n\t\tCoal\t?@.7\tper ?\tb\t1\n\t\tFen there\t?@.10\tper lb\tb\t1\n\t\tButter\t?@.as\tper ?\tb\t1\n\t\tBacon, hams\t11a-12?4\tper ?\tb\t1\n\t\tLard, Shoulders\t?@.u?\tper ?\tb\t1\n\t\tTallow\t?@.u?\tper ?\tb\t1\n\t\tWool\t?@.1\tper ?\tb\t1\n\t\tChickens\t?@.doz\tper doz\tb\t1\n\t\tHay\t?@.ton\tper ton\tb\t1\n\t\tClover Seed\t?@.lb\tper lb\tb\t1\nN\tOCR is very noisy; prices contain many '?' due to misread digits. Wheat price 'ba' interpreted as '?@'. Corn/Oats/Flax/Potatoes/Beans/Apples/Coal/Fen/Butter/Bacon/Lard/Tallow/Wool/Chickens/Hay/Clover Seed are all transcribed from the dealer's buying list.",
+ "usage": {
+  "prompt_tokens": 3086,
+  "completion_tokens": 435,
+  "total_tokens": 3521,
+  "cost": 0.000358454,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 896,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000358454,
+   "upstream_inference_prompt_cost": 0.000241004,
+   "upstream_inference_completions_cost": 0.00011745
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 1.76,
+ "cost": 0.000358454,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85038180_18750218e1",
+ "extra": {},
+ "input": "ocr_text"
+}

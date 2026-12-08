@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.571 0.45 0.718 0.685\tL\tLOCAL MARKET REPORTS.\t\tDec. 16\tOur dealers are paying the following prices for country produce:\t\n\t\tCountry Produce\tWheat\t$1 30\t\tp\t1\n\t\tCountry Produce\tCorn\told\t.45\tp\t1\n\t\tCountry Produce\tCorn\tnew\t.30\tp\t1\n\t\tCountry Produce\tClover seed\t\t4 75\tp\t1\n\t\tCountry Produce\tOats\t\t.25\tp\t1\n\t\tCountry Produce\tButter\t\t? 16\tp\t0\n\t\tCountry Produce\tEggs\t\t.5\tp\t1\n\t\tCountry Produce\tApples\t\t.40@.45\tp\t1\n\t\tCountry Produce\tFlour\tretail\t6 00\tp\t1\nR\t1\t0.571 0.55 0.718 0.685\tL\tEAST LIBERTY LIVE STOCK MARKET.\tEast Liberty, Pa.\tDec. 16\t\t\n\t\tLive Stock\tCattle\tbest\t$6.00@6.50\tper head\tu\t1\n\t\tLive Stock\tCattle\tstockers\t$3.50@4.00\tper head\tu\t1\n\t\tLive Stock\tSheep\tbest\t$5.50@6.00\tper head\tu\t1\n\t\tLive Stock\tSheep\tmedium\t$5.00@5.50\tper head\tu\t1\n\t\tLive Stock\tSheep\tcommon\t$3.50@4.00\tper head\tu\t1\n\t\tLive Stock\tHogs\t\t$4.00@5.00\tper head\tu\t0\n\t\tLive Stock\tHogs\tPhiladelphia\t$4.10@4.20\tper head\tu\t1\n\t\tLive Stock\tHogs\tYorkers\t$3.90@4.10\tper head\tu\t1\nR\t2\t0.601 0.117 0.749 0.488\tD\tNEW YORK MARKETS\tNew York\tDec. 18\t\t\nR\t2\t0.601 0.117 0.749 0.488\tD\tCHICAGO MARKETS\tChicago\tDec. 18\t\t\nR\t2\t0.601 0.117 0.749 0.488\tD\tCINCINNATI MARKETS\tCincinnati\tDec. 18\t\t\nR\t2\t0.601 0.117 0.749 0.488\tD\tST. LOUIS MARKETS\tSt. Louis\tDec. 18\t\t\nR\t2\t0.601 0.117 0.749 0.488\tD\tMILWAUKEE MARKETS\tMilwaukee\tDec. 18\t\t\nR\t2\t0.601 0.117 0.749 0.488\tD\tCLEVELAND MARKETS\tCleveland\tDec. 18\t\t\nR\t2\t0.601 0.117 0.749 0.488\tD\tDETROIT MARKETS\tDetroit\tDec. 18\t\t\nR\t2\t0.601 0.117 0.749 0.488\tD\tTOLEDO MARKETS\tToledo\tDec. 18\t\t\nN\tImage 1 local market heading is garbled in OCR (\"MAUKl'I ItEPOKTS\"); transcribed as LOCAL MARKET REPORTS. Butter price in image 1 is illegible. Hogs price in East Liberty section is illegible. Image 2 contains distant city market reports (New York, Chicago, Cincinnati, St. Louis, Milwaukee, Cleveland, Detroit, Toledo) with no local market.",
+ "usage": {
+  "prompt_tokens": 3583,
+  "completion_tokens": 900,
+  "total_tokens": 4483,
+  "cost": 0.00053898,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00053898,
+   "upstream_inference_prompt_cost": 0.00021498,
+   "upstream_inference_completions_cost": 0.000324
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 3.69,
+ "cost": 0.00053898,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038238_18721219e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "input": "ocr_text"
+}

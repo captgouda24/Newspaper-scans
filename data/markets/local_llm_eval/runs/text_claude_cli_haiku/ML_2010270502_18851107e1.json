@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.761 0.690 0.932 0.840\tL\tNORTH PLATTE MARKETS.\tNorth Platte\t \tCorrected weekly\tLocal: North Platte, Neb. Heading OCR is garbled (\"SEIXrXG PRICE. CORRECTED WXKXT.T.\") and read here as SELLING PRICE / CORRECTED WEEKLY. Region carries a distant hint, but the report is local.\n\tFeed\tCorn\t\t?\tper cwt\ts\t0\n\tFeed\tOats\t\t?\tper cwt\ts\t0\n\tFeed\tChopped Feed\t\t1.10\tper cwt\ts\t1\n\tFeed\tShorts\t\t?\tper cwt\ts\t0\n\tFeed\tBran\t\t?\tper cwt\ts\t0\n\tFeed\tSunbeam\t\t3?50\t\ts\t1\n\tFeed\tOther Nebraska brands\t\t2.0?@2.5?\t\ts\t1\n\tFeed\tMinneapolis\t\t?\t\ts\t0\n\tProduce\tButter\tFair\t30\t\ts\t1\n\tProduce\tButter\tCreamery\t?\tper box\ts\t0\n\tProduce\tEggs\t\t35\tper dozen\ts\t1\n\tProduce\tPotatoes\t\t?\tper bushel\ts\t0\n\tProduce\tBeans\t\t2?5\tper bushel\ts\t1\n\tProduce\tLaooage\t\t03\tper lb\ts\t0\n\tPoultry\tSpring Chickens\t\t35 to 4?\t\ts\t0\nN\tSide is not printed; the section is headed SELLING PRICE, so all rows are marked s. Per-unit is blank where the OCR shows only ditto marks or nothing. Feed rows with \"per cwt\" are read from the ditto line under Corn. \"Laooage\" is unreadable and kept as printed. Minneapolis and Sunbeam look like brand or flour entries rather than market towns. A bare \"Creamery\" line with no price is skipped apart from the \"Creamery, per box\" row. Bbox is estimated from the region box.",
+ "usage": {
+  "prompt_tokens": 6064,
+  "completion_tokens": 5285
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 25.07,
+ "cost": 0.00340556,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_2010270502_18851107e1",
+ "extra": {},
+ "input": "ocr_text"
+}

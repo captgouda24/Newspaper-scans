@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t3\t0.475 0.694 0.55 0.83\tD\tCHICAGO, NOVEMBER 27, 1872\tChicago\t\nR\t3\t0.55 0.694 0.61 0.83\tL\tDAVENPORT, NOVEMBER 27, 1872\tDavenport\t\n\t\tWheat\tnew\t$.75@1.00\tper bu\tu\t1\n\t\tCorn\t\t\t25@30\tper bu\tu\t1\n\t\tOats\t\t\t15@20\tper bu\tu\t1\n\t\tBarley\t\t\t25@40\tper bu\tu\t1\n\t\tRye\t\t\t30@40\tper bu\tu\t1\n\t\tPotatoes,new\t\t\t15@22\tper bu\tu\t1\nR\t3\t0.61 0.694 0.68 0.83\tL\tMUSCATINE, Nov. 27, 1872\tMuscatine\t\n\t\tCorn, new\tRow\t$.75@1.00\tper bu\tu\t1\n\t\tWheat\t\t\t50@60\tper bu\tu\t1\n\t\tOats\t\t\t10@16\tper bu\tu\t1\n\t\tRye\t\t\t40@70\tper bu\tu\t1\n\t\tLard\t\t\t7\tper lb\tu\t1\n\t\tPotatoes,new\t\t\t30@40\tper bu\tu\t1\n\t\tHogs, live\t\t\t3.25@3.50\tper cwt\tu\t1\nR\t3\t0.68 0.885 0.98 0.98\tL\tSTANWOOD, Nov. 27, 1872\tStanwood\t\n\t\tSpring wheat\tNo. 1\t$1.15\tper bu\tu\t1\n\t\tSpring wheat\tNo. 2\t95\tper bu\tu\t1\n\t\tSpring wheat\tNo. 3\t85@90\tper bu\tu\t1\n\t\tCorn\tin the ear\t18 cts\tper bu\tu\t1\n\t\tCorn\tShelled corn\t20 do\tper bu\tu\t1\n\t\tOats\tNo. 2\t15 do\tper bu\tu\t1\n\t\tOats\tRejected Oats\t12 do\tper bu\tu\t1\n\t\tRye\t\t\t40 do\tper bu\tu\t1\n\t\tBarley\tNo. 2\t45 do\tper bu\tu\t1\n\t\tBarley\tNo. 3\t20 do\tper bu\tu\t1\n\t\tPotatoes\t\t\t25 do\tper bu\tu\t1\n\t\tTimothy\tmowed\t$2.50\tper ton\tu\t1\n\t\tLive hogs\t\t\t$3.25@4.00\tper cwt\tu\t1",
+ "usage": {
+  "prompt_tokens": 2088,
+  "completion_tokens": 677,
+  "total_tokens": 2765,
+  "cost": 0.00043898,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 736,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00043898,
+   "upstream_inference_prompt_cost": 0.0002088,
+   "upstream_inference_completions_cost": 0.00023018
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 6.93,
+ "cost": 0.00043898,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn84027398_18721128e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}

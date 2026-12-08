@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.414 0.696 0.582 1.0\tL\tMcArthur Market.\tMcArthur\tmay 18 1871\tFlour, per sacic  $1.75\n\t\tFlour\tper sacic\t1.75\tper sacic\tu\t1\n\t\tCorn\t \t40\t \tu\t1\n\t\tOats\t \t33\t \tu\t1\n\t\tWheat\t \t25@30\t \tu\t1\n\t\tWheat\tcountry\t 12@15\t \tu\t1\n\t\tSugar\tcured\t 18@20\t \tu\t1\n\t\tSides\tSmoked\t 10@12\t \tu\t1\n\t\tShoulders\t \t8\t \tu\t1\n\t\tPork\tPickled\t 8@10\t \tu\t1\n\t\tSalt\tlocking\t 2.60\tper bbl\tu\t1\n\t\tSacks\t \t15@30\t \tu\t1\n\t\tEggs\t \t15\t \tu\t1\n\t\tButter\t \t20\t \tu\t1\n\t\tLard\t \t10\t \tu\t1\n\t\tBeans\t \t1.75\t \tu\t1\n\t\tPotatoes\t \t.60\t \tu\t1\n\t\tChickens\tlive\t 16@20\t \tu\t1\n\t\tGreen Apples\t \t.60\t \tu\t1\n\t\tDried Apples\t \t.60\t \tu\t1\n\t\tDried Peaches\t \t2.50\t \tu\t1\n\t\tWhite Fish\t \t.50\t \tu\t1\n\t\tRio Coffee\t \t25@30\t \tu\t1\n\t\tCoffee Sugar\tDemarara\t \t \tu\t1\n\t\tCoffee Sugar\tCuba\t \t 12\t \tu\t1\n\t\tMolasses\tNew Orleans\t \t 1.00\t \tu\t1\n\t\tSorghum\t \t40@50\t \tu\t1\n\t\tSyrup\t \t 1.00\t \tu\t1\n\t\tStar Candles\tper lb.\t .20\t \tu\t1\n\t\tTallow\t \t .15@20\t \tu\t1\n\t\tSoap\tper lb.\t .6@8\t \tu\t1\n\t\tCheese\t \t .20\t \tu\t1\n\t\tCorn\tper bos\t .75\t \tu\t1\nN\tOCR text for \"Flour, per sacic $1.75\" and \"Corn 40\" etc. is noisy; \"sacic\" likely \"sack\"; \"Corn 40\" likely \"Corn 40c\"; \"Shoulders 8\" likely \"8c\"; \"Eggs .15\" likely \".15\"; \"Butter 20\" likely \".20\"; \"Lard 10\" likely \".10\"; \"Beans 1.75\" likely \"1.75\"; \"Potatoes .60\" likely \".60\"; \"Green Apples .60\" likely \".60\"; \"Dried Apples U0\" likely \".60\"; \"White Fish 8.50\" likely \".50\"; \"Rio Coffee 2530\" likely \"25@30\"; \"Cuba 12\" likely \"12c\"; \"Sorghum 4050\" likely \"40@50\"; \"Syrup 1.00\" likely \"1.00\"; \"Star Candles .20\" likely \".20\"; \"Tallow .15a20\" likely \".15@20\"; \"Soap .6a8\" likely \".6@8\"; \"Cheese .20\" likely \".20\"; \"Cnai. per bos ,T38\" likely \"Corn per box .75\".",
+ "usage": {
+  "prompt_tokens": 1680,
+  "completion_tokens": 911,
+  "total_tokens": 2591,
+  "cost": 0.00022365585,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00022365585,
+   "upstream_inference_prompt_cost": 7.4844e-05,
+   "upstream_inference_completions_cost": 0.00014881185
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Darkbloom",
+ "finish": "stop",
+ "seconds": 5.18,
+ "cost": 0.00022365585,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn85038222_18711118e1",
+ "extra": {},
+ "input": "ocr_text"
+}

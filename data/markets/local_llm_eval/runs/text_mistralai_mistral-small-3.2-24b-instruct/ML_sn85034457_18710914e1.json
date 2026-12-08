@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.156 0.361 0.324 0.609\tL\tEATON MARKET.\tEaton\tCorrected weekly by George Lockwood\tFlour, per bbl 51\tFlour is a local commodity, and the market report is specific to Eaton.\n\t\tFlour\t\t51\tper bbl\tb\t1\n\t\tWheat\t\t111\tper bbl\tb\t1\n\t\tCorn\t\ttil\tper bbl\tb\t0\n\t\tFlower Seed\t\t620\tper bbl\tb\t1\n\t\tButter\t\t211\tper lb\tb\t1\n\t\tEggs\t\t15\tper doz\tb\t1\n\t\tMolasses\t\t211\tper quart\tb\t1\n\t\tNew Orleans\t\t2\tper quart\tb\t1\n\t\tSyrup\t\t3nS:t\tper quart\tb\t0\n\t\tSugar\t\t\tper lb\tb\t0\n\t\tCorn Meal\t\t1\tper ts\tb\t1\n\t\tTea\t\t100\tper lb\tb\t1\n\t\tSalt\t\tK?r hlil\tper lb\tb\t0\n\t\tMackerel, single\t10111\tper lb\tb\t1\n\t\tMackerel, byilieklt\t200\tper lb\tb\t1\n\t\tWhite fish\t12\tper lb\tb\t1\n\t\tHay\t\t1600\tper ton\tb\t1\nR\t4\t0.442 0.0 0.604 0.223\tD\tCINCINNATI MARKETS.\tCincinnati\t\tALCOHOL Prices are higher than\nR\t5\t0.455 0.02 0.595 0.71\tD\tCINCINNATI MARKETS.\tCincinnati\t\tALCOHOL Prices are higher than\nN\tThe Cincinnati market reports are distant and not transcribed in detail. The Eaton market report is local and transcribed.",
+ "usage": {
+  "prompt_tokens": 6543,
+  "completion_tokens": 481,
+  "total_tokens": 7024,
+  "cost": 0.000586925,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000586925,
+   "upstream_inference_prompt_cost": 0.000490725,
+   "upstream_inference_completions_cost": 9.62e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 10.13,
+ "cost": 0.000586925,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn85034457_18710914e1",
+ "extra": {},
+ "input": "ocr_text"
+}

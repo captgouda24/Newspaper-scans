@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.42 0.72 0.55 0.84\tD\tTHE MARKETS. The Grain Market.\tChicago\tOct. 14\t\t\nR\t2\t0.06 0.74 0.48 0.99\tD\tDaily Range of Prices.\tChicago\tOct. 14\t\t\nR\t2\t0.50 0.72 0.92 0.90\tD\tChicago Live Stock.\tChicago\tOct. 14\t\t\nR\t2\t0.06 0.88 0.48 0.99\tD\tSt. Louis Hay Market.\tSt. Louis\tOct. 14\t\t\nR\t2\t0.50 0.78 0.92 0.90\tL\tLocal Grain Market.\tKeokuk\tOct. 10\t\t\n\t\tWheat\tNo. 2 red\t.83\t\tu\t1\n\t\tWheat\tNo. 3 red\t.81\t\tu\t1\n\t\tWheat\tNo. 2 hard\t.94\t\tu\t1\n\t\tWhite oats\t\t.42\t\tu\t1\n\t\tMixed oats\t\t.40\t\tu\t1\n\t\tCorn\t\t.61\t\tu\t1\nR\t2\t0.50 0.90 0.92 1.0\tL\tLocal Live Stock.\tKeokuk\tOct. 10\t\t\n\t\tHogs\tGood butchers\t$5.75\t\tu\t1\n\t\tSheep\tButchers\t$3.50@4.00\t\tu\t1\n\t\tLambs\t\t$6 to $6.50\t\tu\t1\n\t\tCalves\t\t$5.00 to $6.00\t\tu\t1\nR\t3\t0.42 0.72 0.55 0.90\tD\tThe Grain Market.\tChicago\tOct. 14\t\t\nR\t3\t0.55 0.78 0.68 0.90\tD\tThe Stock Market.\tNew York\tOct. 14\t\t\nN\tKeokuk reports treated as local (paper's home town region; Gate City/Keokuk wire service). The Chicago grain article appears on both page 1 and page 3 crops; recorded once per page crop. Chicago Daily Range table, Chicago Live Stock and St. Louis Hay Market are big-city reports (distant), no rows transcribed.",
+ "usage": {
+  "prompt_tokens": 4356,
+  "completion_tokens": 4027,
+  "total_tokens": 8383,
+  "cost": 0.00171108,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00171108,
+   "upstream_inference_prompt_cost": 0.00026136,
+   "upstream_inference_completions_cost": 0.00144972
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3453,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 17.38,
+ "cost": 0.00171108,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn83025182_19111015e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": false
+}
