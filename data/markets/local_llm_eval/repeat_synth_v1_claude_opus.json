@@ -1,0 +1,1450 @@
+[
+ {
+  "id": "ML_sn84027398_18740528e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01017
+ },
+ {
+  "id": "ML_sn84027398_18740528e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Barley: 100 @ $125 -> 75@ @ $125\", \"Hogs, live: 4 75@ -> 4 100\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Barley: 100 @ $125 -> 75@ @ $125",
+    "Hogs, live: 4 75@ -> 4 100"
+   ]
+  },
+  "cost": 0.01071
+ },
+ {
+  "id": "ML_sn85032490_18900228e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01176
+ },
+ {
+  "id": "ML_sn85032490_18900228e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": null, \"changed\": [], \"note\": \"Cannot compare: the images are two different reports, not two printings of the same one. Image A is the 'Wichita Wholesale Fruit Market' (oranges, lemons, apples, bananas, figs, dates, honey). Image B is the 'Wichita Provision Market' (sugar cured meats, side meats, sausage, lard, fresh meats/beef, pork). No item appears in both, so there are no prices to match. Please supply the later printing of the Fruit Market report, or the earlier printing of the Provision Market report.\"}",
+  "parsed": {
+   "identical_prices": null,
+   "changed": [],
+   "note": "Cannot compare: the images are two different reports, not two printings of the same one. Image A is the 'Wichita Wholesale Fruit Market' (oranges, lemons, apples, bananas, figs, dates, honey). Image B is the 'Wichita Provision Market' (sugar cured meats, side meats, sausage, lard, fresh meats/beef, pork). No item appears in both, so there are no prices to match. Please supply the later printing of the Fruit Market report, or the earlier printing of the Provision Market report."
+  },
+  "cost": 0.01837
+ },
+ {
+  "id": "ML_sn84022835_18740319e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.0122
+ },
+ {
+  "id": "ML_sn84022835_18740319e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Brown Shirting: 13@18 -> 175 18 (as printed; likely a print/scan defect for 13@18)\", \"Heavy Shoes: 2 25@2 75 -> 2 25@2 3@ (as printed; upper price illegible, likely a defect)\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Brown Shirting: 13@18 -> 175 18 (as printed; likely a print/scan defect for 13@18)",
+    "Heavy Shoes: 2 25@2 75 -> 2 25@2 3@ (as printed; upper price illegible, likely a defect)"
+   ]
+  },
+  "cost": 0.01932
+ },
+ {
+  "id": "ML_sn84022835_18760629e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01368
+ },
+ {
+  "id": "ML_sn84022835_18760629e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Rye (Des Moines, low): 17 -> 15\", \"Butter (Des Moines, high): 15 -> 17\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Rye (Des Moines, low): 17 -> 15",
+    "Butter (Des Moines, high): 15 -> 17"
+   ]
+  },
+  "cost": 0.01206
+ },
+ {
+  "id": "ML_sn85038121_18700428e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.00998
+ },
+ {
+  "id": "ML_sn85038121_18700428e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Sugar-cured Hams: 00 to 20 -> 25 to 20\", \"Butter: 25 to 30 -> 00 to 30\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Sugar-cured Hams: 00 to 20 -> 25 to 20",
+    "Butter: 25 to 30 -> 00 to 30"
+   ]
+  },
+  "cost": 0.013
+ },
+ {
+  "id": "ML_sn83045705_18840605e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01184
+ },
+ {
+  "id": "ML_sn83045705_18840605e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01184
+ },
+ {
+  "id": "ML_sn84027352_18701027e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.02688
+ },
+ {
+  "id": "ML_sn84027352_18701027e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.02116
+ },
+ {
+  "id": "ML_sn84022835_18750930e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01443
+ },
+ {
+  "id": "ML_sn84022835_18750930e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Chickens, spring, per doz.: 1 25@1 75 -> 1 15@20 75 (as printed in B, likely garbled)\", \"Butter: 15@20 -> 25@1 (B is smudged and partly illegible)\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Chickens, spring, per doz.: 1 25@1 75 -> 1 15@20 75 (as printed in B, likely garbled)",
+    "Butter: 15@20 -> 25@1 (B is smudged and partly illegible)"
+   ]
+  },
+  "cost": 0.01669
+ },
+ {
+  "id": "ML_sn84028490_19100331e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01326
+ },
+ {
+  "id": "ML_sn84028490_19100331e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01434
+ },
+ {
+  "id": "ML_sn84027398_18761228e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01192
+ },
+ {
+  "id": "ML_sn84027398_18761228e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Timothy seed: 1 15@1 50 -> 1 15@1 20\", \"Eggs: 20 -> 50\", \"Butter: 20 -> illegible in B (cannot confirm)\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Timothy seed: 1 15@1 50 -> 1 15@1 20",
+    "Eggs: 20 -> 50",
+    "Butter: 20 -> illegible in B (cannot confirm)"
+   ]
+  },
+  "cost": 0.018
+ },
+ {
+  "id": "ML_sn87076794_18700114e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Wheat: 95 -> 96\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Wheat: 95 -> 96"
+   ]
+  },
+  "cost": 0.01268
+ },
+ {
+  "id": "ML_sn87076794_18700114e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Wheat: 95 -> 10\", \"Dried Apples: 10 -> 86\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Wheat: 95 -> 10",
+    "Dried Apples: 10 -> 86"
+   ]
+  },
+  "cost": 0.01128
+ },
+ {
+  "id": "ML_sn84028194_18800619e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01699
+ },
+ {
+  "id": "ML_sn84028194_18800619e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Beans (Selling): 1 25 -> 1880\", \"Potatoes (Selling): 35 -> 38\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Beans (Selling): 1 25 -> 1880",
+    "Potatoes (Selling): 35 -> 38"
+   ]
+  },
+  "cost": 0.01501
+ },
+ {
+  "id": "ML_sn84024207_18700224e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01226
+ },
+ {
+  "id": "ML_sn84024207_18700224e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Tallow: 8\u00bd@9 -> 12@13\", \"Hay: 12@13 -> 8\u00bd@9\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Tallow: 8\u00bd@9 -> 12@13",
+    "Hay: 12@13 -> 8\u00bd@9"
+   ]
+  },
+  "cost": 0.01034
+ },
+ {
+  "id": "ML_sn84027329_18700113e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01527
+ },
+ {
+  "id": "ML_sn84027329_18700113e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Flour per cwt. Extra Spring: 2 00@2 50 -> 2 10@18 50\", \"Buckwheat Flour: 4 50@5 25 -> 4 50@5 00\", \"Fruit, peaches, dried, per lb: 10@18 -> 00@2 (B figure partly illegible)\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Flour per cwt. Extra Spring: 2 00@2 50 -> 2 10@18 50",
+    "Buckwheat Flour: 4 50@5 25 -> 4 50@5 00",
+    "Fruit, peaches, dried, per lb: 10@18 -> 00@2 (B figure partly illegible)"
+   ]
+  },
+  "cost": 0.02049
+ },
+ {
+  "id": "ML_sn85038115_18700412e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.0134
+ },
+ {
+  "id": "ML_sn85038115_18700412e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Green Apples: 50 -> 75\", \"Onions per bushel: 75 -> 50\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Green Apples: 50 -> 75",
+    "Onions per bushel: 75 -> 50"
+   ]
+  },
+  "cost": 0.0178
+ },
+ {
+  "id": "ML_sn98066392_18911229e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01007
+ },
+ {
+  "id": "ML_sn98066392_18911229e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"fox, gray: 60c and 40c -> 40c and 40c\", \"mink: $1, 75c, 40c and 25c -> $1, 75c, 60c and 25c\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "fox, gray: 60c and 40c -> 40c and 40c",
+    "mink: $1, 75c, 40c and 25c -> $1, 75c, 60c and 25c"
+   ]
+  },
+  "cost": 0.01843
+ },
+ {
+  "id": "ML_sn87075001_18700729e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01668
+ },
+ {
+  "id": "ML_sn87075001_18700729e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"FEATHERS: 75 cts. per lb. -> 12 cts. per lb.\", \"SUGAR: 12 to 15 cts. per lb. -> 75 to 15 cts. per lb.\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "FEATHERS: 75 cts. per lb. -> 12 cts. per lb.",
+    "SUGAR: 12 to 15 cts. per lb. -> 75 to 15 cts. per lb."
+   ]
+  },
+  "cost": 0.01862
+ },
+ {
+  "id": "ML_sn84027239_18700518e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01368
+ },
+ {
+  "id": "ML_sn84027239_18700518e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Barley: 45@60 -> 45@75\", \"Potatoes: 75 -> 60\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Barley: 45@60 -> 45@75",
+    "Potatoes: 75 -> 60"
+   ]
+  },
+  "cost": 0.0142
+ },
+ {
+  "id": "ML_sn85049554_18991218e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01302
+ },
+ {
+  "id": "ML_sn85049554_18991218e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Selected light hogs, 140 to 350 pounds: 3.65 -> 38.50 (likely a print defect, not a real price)\", \"Hay, wild: 8.50 -> illegible in B (smudged, possibly altered)\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Selected light hogs, 140 to 350 pounds: 3.65 -> 38.50 (likely a print defect, not a real price)",
+    "Hay, wild: 8.50 -> illegible in B (smudged, possibly altered)"
+   ]
+  },
+  "cost": 0.0167
+ },
+ {
+  "id": "ML_sn85026241_18700414e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01966
+ },
+ {
+  "id": "ML_sn85026241_18700414e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.02642
+ },
+ {
+  "id": "ML_2017270209_18891214e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.00974
+ },
+ {
+  "id": "ML_2017270209_18891214e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"HOGS\u2014Stockers: $3.00 @ $3.25 -> $3.00 @ $3.75\", \"APPLES\u2014per bbl: $1.75 @ $2.25 -> $1.25 @ $2.25\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "HOGS\u2014Stockers: $3.00 @ $3.25 -> $3.00 @ $3.75",
+    "APPLES\u2014per bbl: $1.75 @ $2.25 -> $1.25 @ $2.25"
+   ]
+  },
+  "cost": 0.0152
+ },
+ {
+  "id": "ML_sn82015486_18700414e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01956
+ },
+ {
+  "id": "ML_sn82015486_18700414e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Corn (White Cloud): 45 -> 15\", \"Lard (St. Joseph): 15 -> 45\", \"Fence Nails (White Cloud): 6.00 -> 6.03\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Corn (White Cloud): 45 -> 15",
+    "Lard (St. Joseph): 15 -> 45",
+    "Fence Nails (White Cloud): 6.00 -> 6.03"
+   ]
+  },
+  "cost": 0.01922
+ },
+ {
+  "id": "ML_2017270208_18890828e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01026
+ },
+ {
+  "id": "ML_2017270208_18890828e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"HOGS\u2014Stockers (low): 3 00 -> 3 23 (A figure is smudged and reads most likely as 3 00)\", \"OATS\u2014No. 2 (high): 23 -> 10 (B figure is smudged and could be 10 or 20)\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "HOGS\u2014Stockers (low): 3 00 -> 3 23 (A figure is smudged and reads most likely as 3 00)",
+    "OATS\u2014No. 2 (high): 23 -> 10 (B figure is smudged and could be 10 or 20)"
+   ]
+  },
+  "cost": 0.01552
+ },
+ {
+  "id": "ML_sn87075000_18711117e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01518
+ },
+ {
+  "id": "ML_sn87075000_18711117e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"flour, McConnel's, per barrel: 7.00 -> 1.50\", \"tea, Japan, per pound: 1.50 -> 7.00\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "flour, McConnel's, per barrel: 7.00 -> 1.50",
+    "tea, Japan, per pound: 1.50 -> 7.00"
+   ]
+  },
+  "cost": 0.0123
+ },
+ {
+  "id": "ML_2017270208_18891130e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01001
+ },
+ {
+  "id": "ML_2017270208_18891130e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Cattle\u2014Cows: 1 50 a 1 75 -> 1 50 a 1 12\", \"Oats\u2014No. 2: 12 a 16 -> 75 a 16 (B low figure unclear; may be 15)\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Cattle\u2014Cows: 1 50 a 1 75 -> 1 50 a 1 12",
+    "Oats\u2014No. 2: 12 a 16 -> 75 a 16 (B low figure unclear; may be 15)"
+   ]
+  },
+  "cost": 0.01631
+ },
+ {
+  "id": "ML_sn84027239_18700216e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01186
+ },
+ {
+  "id": "ML_sn84027239_18700216e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Pow'd & Crsh'd (sugar): 17 -> 20\", \"Alcohol: 2 20 -> 2 17\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Pow'd & Crsh'd (sugar): 17 -> 20",
+    "Alcohol: 2 20 -> 2 17"
+   ]
+  },
+  "cost": 0.01872
+ },
+ {
+  "id": "ML_sn88078580_18800206e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.02015
+ },
+ {
+  "id": "ML_sn88078580_18800206e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Eggs, per doz (dealers pay): .12\u00bd -> .14\u00bd\", \"Oysters, Selects: .45 -> .30\", \"Meal, Ohio Mills, bolted, sack: .30 -> .45\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Eggs, per doz (dealers pay): .12\u00bd -> .14\u00bd",
+    "Oysters, Selects: .45 -> .30",
+    "Meal, Ohio Mills, bolted, sack: .30 -> .45"
+   ]
+  },
+  "cost": 0.01515
+ },
+ {
+  "id": "ML_sn85038238_18701021e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01536
+ },
+ {
+  "id": "ML_sn85038238_18701021e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Eggs: 22c -> 15c\", \"Bacon: 15c -> 22c\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Eggs: 22c -> 15c",
+    "Bacon: 15c -> 22c"
+   ]
+  },
+  "cost": 0.01716
+ },
+ {
+  "id": "ML_sn85038238_18700429e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.0131
+ },
+ {
+  "id": "ML_sn85038238_18700429e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Cheese: 20c -> 65c\", \"Green Apples: 65c -> 20c\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Cheese: 20c -> 65c",
+    "Green Apples: 65c -> 20c"
+   ]
+  },
+  "cost": 0.0104
+ },
+ {
+  "id": "ML_sn83040340_18750529e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.02011
+ },
+ {
+  "id": "ML_sn83040340_18750529e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.02187
+ },
+ {
+  "id": "ML_sn83035595_18700114e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01216
+ },
+ {
+  "id": "ML_sn83035595_18700114e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Clover Seed \u2114 bu (high): 9 00 -> 9 75\", \"Water Lime \u2114 bbl (low): 2 75 -> 2 60\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Clover Seed \u2114 bu (high): 9 00 -> 9 75",
+    "Water Lime \u2114 bbl (low): 2 75 -> 2 60"
+   ]
+  },
+  "cost": 0.0142
+ },
+ {
+  "id": "ML_sn82016419_18700114e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.02267
+ },
+ {
+  "id": "ML_sn82016419_18700114e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "```json\n{\"identical_prices\": false, \"changed\": [\"Dried Fruits \u2013 currants: 25 -> 15\", \"Canned Goods \u2013 strawberries: 40c -> 45c\", \"Wheat \u2013 Fall: $1.25 to $1.65 -> $1.25 to $1.85\"]}\n```",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Dried Fruits \u2013 currants: 25 -> 15",
+    "Canned Goods \u2013 strawberries: 40c -> 45c",
+    "Wheat \u2013 Fall: $1.25 to $1.65 -> $1.25 to $1.85"
+   ]
+  },
+  "cost": 0.02479
+ },
+ {
+  "id": "ML_sn85038229_18700114e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.02362
+ },
+ {
+  "id": "ML_sn85038229_18700114e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Beeswax per lb: 30c -> $1.20\", \"Coarse Salt per bbl: $2.40 -> 30c\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Beeswax per lb: 30c -> $1.20",
+    "Coarse Salt per bbl: $2.40 -> 30c"
+   ]
+  },
+  "cost": 0.021
+ },
+ {
+  "id": "ML_sn85038222_18700414e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01065
+ },
+ {
+  "id": "ML_sn85038222_18700414e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Tallow: .25 -> .20\", \"Cheese: .20 -> .25\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Tallow: .25 -> .20",
+    "Cheese: .20 -> .25"
+   ]
+  },
+  "cost": 0.01227
+ },
+ {
+  "id": "ML_sn84024207_18700623e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.0156
+ },
+ {
+  "id": "ML_sn84024207_18700623e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Butter \u20b1 lb: 15@18c -> 35@40c\", \"Wool: 35@40c -> 15@18c\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Butter \u20b1 lb: 15@18c -> 35@40c",
+    "Wool: 35@40c -> 15@18c"
+   ]
+  },
+  "cost": 0.01486
+ },
+ {
+  "id": "ML_sn84028193_18720217e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01734
+ },
+ {
+  "id": "ML_sn84028193_18720217e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Corn, ear, New (buying): 55 -> 10\", \"Shoulders (selling): 10 -> 55\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Corn, ear, New (buying): 55 -> 10",
+    "Shoulders (selling): 10 -> 55"
+   ]
+  },
+  "cost": 0.02312
+ },
+ {
+  "id": "ML_sn84024207_18700113e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01216
+ },
+ {
+  "id": "ML_sn84024207_18700113e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Butter: 25@28 -> 16@20\", \"Lard: 16@20 -> 25@28\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Butter: 25@28 -> 16@20",
+    "Lard: 16@20 -> 25@28"
+   ]
+  },
+  "cost": 0.01116
+ },
+ {
+  "id": "ML_sn87076843_18800220e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.0152
+ },
+ {
+  "id": "ML_sn87076843_18800220e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Wheat: $1.24 -> $1.20 (uncertain: B's last digit is too blurred to read with confidence)\"]}\n\nAll other prices read the same in both scans.",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Wheat: $1.24 -> $1.20 (uncertain: B's last digit is too blurred to read with confidence)"
+   ]
+  },
+  "cost": 0.02252
+ },
+ {
+  "id": "ML_sn88078580_18800213e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.02255
+ },
+ {
+  "id": "ML_sn88078580_18800213e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Flour, New Era, Ohio Mills: 2.00 -> 2.15\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Flour, New Era, Ohio Mills: 2.00 -> 2.15"
+   ]
+  },
+  "cost": 0.01351
+ },
+ {
+  "id": "ML_sn88078580_18770126e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.00888
+ },
+ {
+  "id": "ML_sn88078580_18770126e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Wheat, No. 1, White (high): 1.45 -> 1.48\", \"Wheat, No. 1, Red (high): 1.45 -> 24.00\", \"Corn Meal: 24.00 -> 1.45\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Wheat, No. 1, White (high): 1.45 -> 1.48",
+    "Wheat, No. 1, Red (high): 1.45 -> 24.00",
+    "Corn Meal: 24.00 -> 1.45"
+   ]
+  },
+  "cost": 0.02138
+ },
+ {
+  "id": "ML_sn84027352_18710126e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.0122
+ },
+ {
+  "id": "ML_sn84027352_18710126e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Standard prints: 10 -> 14\", \"Ticks: 13a35 -> 12a35\", \"Coffee Rio: 28 -> 38\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Standard prints: 10 -> 14",
+    "Ticks: 13a35 -> 12a35",
+    "Coffee Rio: 28 -> 38"
+   ]
+  },
+  "cost": 0.01928
+ },
+ {
+  "id": "ML_sn86061214_18991226e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01452
+ },
+ {
+  "id": "ML_sn86061214_18991226e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Timothy seed, per bushel: 75@80 -> 20@40\", \"Lemons: 20@40 -> 75@80\", \"Butter, prime yellow, Grocers pay: 15@18 -> 13@18 (uncertain, may be a print artifact)\", \"Coffee, Rio, green, per lb: 15@20 -> 13@20 (uncertain, may be a print artifact)\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Timothy seed, per bushel: 75@80 -> 20@40",
+    "Lemons: 20@40 -> 75@80",
+    "Butter, prime yellow, Grocers pay: 15@18 -> 13@18 (uncertain, may be a print artifact)",
+    "Coffee, Rio, green, per lb: 15@20 -> 13@20 (uncertain, may be a print artifact)"
+   ]
+  },
+  "cost": 0.01994
+ },
+ {
+  "id": "ML_sn88077272_18851231e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Corn meal (per lb): 1\u00bdc -> 1\u00bec\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Corn meal (per lb): 1\u00bdc -> 1\u00bec"
+   ]
+  },
+  "cost": 0.02038
+ },
+ {
+  "id": "ML_sn88077272_18851231e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Pickled pork (per lb): 6@8c -> 85c (B print looks degraded; may be a misprint of 6@8c)\", \"Wheat (per bu.): 85c -> illegible in B (looks like '$8c' or '68c')\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Pickled pork (per lb): 6@8c -> 85c (B print looks degraded; may be a misprint of 6@8c)",
+    "Wheat (per bu.): 85c -> illegible in B (looks like '$8c' or '68c')"
+   ]
+  },
+  "cost": 0.0159
+ },
+ {
+  "id": "ML_sn83045705_18840601e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01158
+ },
+ {
+  "id": "ML_sn83045705_18840601e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"D. S. Sides (retail): 12 -> 10\", \"Shoulders (retail): 10 -> 12\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "D. S. Sides (retail): 12 -> 10",
+    "Shoulders (retail): 10 -> 12"
+   ]
+  },
+  "cost": 0.01322
+ },
+ {
+  "id": "ML_sn87075001_18700812e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01659
+ },
+ {
+  "id": "ML_sn87075001_18700812e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "Differences: Barley Spring $0.90 -> 18cts; Lard 15 to 18cts -> 15 to $0.90.\n\n{\"identical_prices\": false, \"changed\": [\"BARLEY (Spring): $0.90 -> 18cts\", \"LARD: 15 to 18cts per pound -> 15 to $0.90 per pound\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "BARLEY (Spring): $0.90 -> 18cts",
+    "LARD: 15 to 18cts per pound -> 15 to $0.90 per pound"
+   ]
+  },
+  "cost": 0.01337
+ },
+ {
+  "id": "ML_sn87076843_19200115e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01052
+ },
+ {
+  "id": "ML_sn87076843_19200115e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Hogs: .10 to .13 1-2 -> .10 to .13 .09\", \"Lambs: .09 to .12 -> 1-2 to .12\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Hogs: .10 to .13 1-2 -> .10 to .13 .09",
+    "Lambs: .09 to .12 -> 1-2 to .12"
+   ]
+  },
+  "cost": 0.013
+ },
+ {
+  "id": "ML_sn87076843_19200129e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.00994
+ },
+ {
+  "id": "ML_sn87076843_19200129e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Lambs: .09 to .12 -> .09 to .10\", \"Hides: .10 to 20 -> .12 to 20\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Lambs: .09 to .12 -> .09 to .10",
+    "Hides: .10 to 20 -> .12 to 20"
+   ]
+  },
+  "cost": 0.01842
+ },
+ {
+  "id": "ML_sn85026309_18700713e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.02072
+ },
+ {
+  "id": "ML_sn85026309_18700713e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Timothy seed: 4.00 -> 1.00\", \"Middlings (unit quantity in label, price unchanged at 2.00): per 100 -> per 4.00\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Timothy seed: 4.00 -> 1.00",
+    "Middlings (unit quantity in label, price unchanged at 2.00): per 100 -> per 4.00"
+   ]
+  },
+  "cost": 0.0216
+ },
+ {
+  "id": "ML_sn85038088_18760929e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "Both: Butter 18, Eggs 12, Potatoes 40, Onions 60, Lard 12\u00bd, Hogs Round blank, Hams 15, Shoulders 12\u00bd, Sides 14.\n\n```json\n{\"identical_prices\": true, \"changed\": []}\n```",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.0092
+ },
+ {
+  "id": "ML_sn85038088_18760929e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Butter: 18 -> 15\", \"Hams: 15 -> 18\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Butter: 18 -> 15",
+    "Hams: 15 -> 18"
+   ]
+  },
+  "cost": 0.01116
+ },
+ {
+  "id": "ML_sn84028385_18700112e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.02512
+ },
+ {
+  "id": "ML_sn84028385_18700112e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.02434
+ },
+ {
+  "id": "ML_sn84028385_18700713e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.0117
+ },
+ {
+  "id": "ML_sn84028385_18700713e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"FLOUR: $6.00 to $7.50 -> 17c. to $7.50\", \"TALLOW: (no price) -> 8c\", \"LARD: 17c -> $6.00\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "FLOUR: $6.00 to $7.50 -> 17c. to $7.50",
+    "TALLOW: (no price) -> 8c",
+    "LARD: 17c -> $6.00"
+   ]
+  },
+  "cost": 0.01546
+ },
+ {
+  "id": "ML_sn88078580_18800130e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.02038
+ },
+ {
+  "id": "ML_sn88078580_18800130e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Chop Feed, per cwt (retail): 1.30 -> 1.25\", \"Middlings, per cwt (retail): 1.15 -> 1.12\", \"Turkeys (retail): .12 -> .13\", \"Oats, per bu (wholesale): .28 -> .38\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Chop Feed, per cwt (retail): 1.30 -> 1.25",
+    "Middlings, per cwt (retail): 1.15 -> 1.12",
+    "Turkeys (retail): .12 -> .13",
+    "Oats, per bu (wholesale): .28 -> .38"
+   ]
+  },
+  "cost": 0.03142
+ },
+ {
+  "id": "ML_sn84028140_18991226e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.02884
+ },
+ {
+  "id": "ML_sn84028140_18991226e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Corn and oats, per cwt.: 80c -> $1.10\", \"Salt, per bbl, Wadsworth: $1.10 -> 80c\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Corn and oats, per cwt.: 80c -> $1.10",
+    "Salt, per bbl, Wadsworth: $1.10 -> 80c"
+   ]
+  },
+  "cost": 0.01584
+ },
+ {
+  "id": "ML_sn96076776_19070418e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01178
+ },
+ {
+  "id": "ML_sn96076776_19070418e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "Beans: $1.10 -> 2\u00bd-4c; Cattle alive: 2\u00bd-4c -> $1.10. Rest same.\n\n{\"identical_prices\": false, \"changed\": [\"Beans: $1.10 -> 2\u00bd-4c\", \"Cattle, alive: 2\u00bd-4c -> $1.10\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Beans: $1.10 -> 2\u00bd-4c",
+    "Cattle, alive: 2\u00bd-4c -> $1.10"
+   ]
+  },
+  "cost": 0.0101
+ },
+ {
+  "id": "ML_sn95069779_19000419e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01036
+ },
+ {
+  "id": "ML_sn95069779_19000419e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "Bran per cwt 70c -> 16; Corn per ton $16 00 -> $70c 00.\n\n{\"identical_prices\": false, \"changed\": [\"Bran, bulk (per cwt): 70c -> 16\", \"Corn (per ton): $16.00 -> $70c 00\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Bran, bulk (per cwt): 70c -> 16",
+    "Corn (per ton): $16.00 -> $70c 00"
+   ]
+  },
+  "cost": 0.00986
+ },
+ {
+  "id": "ML_sn85038222_18700113e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Oats: (no price printed) -> .45\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Oats: (no price printed) -> .45"
+   ]
+  },
+  "cost": 0.01124
+ },
+ {
+  "id": "ML_sn85038222_18700113e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Smoked Sides: .23 -> .70\", \"Sorghum: .70 -> 23\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Smoked Sides: .23 -> .70",
+    "Sorghum: .70 -> 23"
+   ]
+  },
+  "cost": 0.0133
+ },
+ {
+  "id": "ML_sn84028385_18700413e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.01304
+ },
+ {
+  "id": "ML_sn84028385_18700413e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"OATS: 46@48c -> 45@48c (B blurry, uncertain)\", \"FLAX SEED: 2.06 -> 1.98 (B blurry, uncertain)\", \"WOOD (Three-feet): $3.00@3.50 per cord -> $2.00@3.50 per cord (B blurry, uncertain)\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "OATS: 46@48c -> 45@48c (B blurry, uncertain)",
+    "FLAX SEED: 2.06 -> 1.98 (B blurry, uncertain)",
+    "WOOD (Three-feet): $3.00@3.50 per cord -> $2.00@3.50 per cord (B blurry, uncertain)"
+   ]
+  },
+  "cost": 0.02366
+ },
+ {
+  "id": "ML_sn84020107_18861228e1_null",
+  "kind": "null",
+  "truth": "identical",
+  "reply": "{\"identical_prices\": true, \"changed\": []}",
+  "parsed": {
+   "identical_prices": true,
+   "changed": []
+  },
+  "cost": 0.02291
+ },
+ {
+  "id": "ML_sn84020107_18861228e1_swap",
+  "kind": "swap",
+  "truth": "changed",
+  "reply": "{\"identical_prices\": false, \"changed\": [\"Coffee, Moca: 35@40c -> 15c (B reads 'Moca, Fish\u201415c', apparently swapped with the Fresh Fish line)\", \"Fresh Fish: 15c -> 35@40c\", \"Sheep: 2 50@4 00 -> 2 50@4 60 (B is blurry here, so this is uncertain)\"]}",
+  "parsed": {
+   "identical_prices": false,
+   "changed": [
+    "Coffee, Moca: 35@40c -> 15c (B reads 'Moca, Fish\u201415c', apparently swapped with the Fresh Fish line)",
+    "Fresh Fish: 15c -> 35@40c",
+    "Sheep: 2 50@4 00 -> 2 50@4 60 (B is blurry here, so this is uncertain)"
+   ]
+  },
+  "cost": 0.02091
+ }
+]

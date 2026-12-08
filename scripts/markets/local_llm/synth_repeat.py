@@ -127,10 +127,10 @@ def enc(g):
     b = io.BytesIO(); im.save(b, "JPEG", quality=88); return "data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode()
 
 
-def ask(ga, gb):
+def ask(ga, gb, model="qwen/qwen4-35b-a3b"):
     m = [{"role": "user", "content": [{"type": "text", "text": "IMAGE A (earlier):"}, {"type": "image_url", "image_url": {"url": enc(ga)}},
           {"type": "text", "text": "IMAGE B (later):"}, {"type": "image_url", "image_url": {"url": enc(gb)}}, {"type": "text", "text": Q}]}]
-    r = chat(OPENROUTER, "qwen/qwen4-35b-a3b", m, max_tokens=12000)
+    r = chat(OPENROUTER, model, m, max_tokens=12000)
     t = r.get("text") or ""
     v = None
     try:

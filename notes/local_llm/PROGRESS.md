@@ -107,3 +107,35 @@ with 4. OCR-text route done (`ocr_text_results.md`): it loses one half to two th
 - Page screen for every machine (branch claude/screen-fallback, ready to merge into main): haiku_screen.backend()
   chooses claude (Haiku), then OpenRouter Qwen4 (OPENROUTER_API_KEY), then the codex CLI. The feeder prints the
   backend or warns. OpenRouter was tested end to end; Codex only with a stand-in codex program.
+
+### Synthetic test: Qwen4 misses about 3 in 10 two-price changes; do not skip reads on its word (2026-12-08)
+Script `scripts/markets/local_llm/synth_repeat.py` (branch `claude/local-llm-markets`), results in
+`data/markets/local_llm_eval/repeat_synth*.json`, images in `repeat_synth_img/`. For each of the 58 distinct
+earlier-issue report crops of the 72 pairs:
+- **copy test:** the crop against a re-scanned copy of itself (rotated up to 0.6°, rescaled ±3%, blurred, gamma,
+  noise). Truth: identical.
+- **swap test:** the same, but two price figures on different lines are swapped first (located from LoC's ALTO OCR:
+  words with at least two digits, similar size, different text). Truth: changed.
+
+| model (same prompt) | copies called identical | swaps missed (called identical) | cost / pair |
+|---|---|---|---|
+| Qwen4-35B-A3B | 56/58 (97%) | **17/58 (29%)** | $0.0006 |
+| Qwen4, prompt that lists every price first | 53/58 | 20/58 | $0.001 |
+| Qwen3-VL-235B | 53/58 | 24/58 | $0.0002 |
+| Opus (our CLI) | 55/58 | **6/58 (10%)** | $0.017 |
+| Qwen4 and Opus must both say identical | 53/58 | 5/58 | |
+
+- Qwen4's misses include clean, legible swaps (Painesville 1872: corn 65 ↔ shoulders 10; Urbana 1870: Timothy
+  1.00 ↔ Middlings 4.00). Asking twice does not help: the misses repeat.
+- Opus's 6 misses are on figures that are nearly illegible in both prints (Wichita 1884 live stock, Ottumwa 1870
+  coffee).
+- The pixel comparison (`samecheck.py`) passes almost all swaps: it allows two mismatched words for a new date line,
+  and a two-figure swap fits within that.
+- A swap is the hardest change to see (same figures, same column, only their order changes). Real changes usually
+  alter more figures, so these rates are an upper bound on real misses. But a 29% miss rate on a two-figure change
+  is far from the target (well under 1%).
+
+**Verdict:** the 11/11 above was luck on a small sample. Do not copy rows on a Qwen4 "identical". Opus is much better
+but still misses 1 in 10 two-figure swaps and costs about a fifth of a read, so skipping reads saves little. The safe
+uses are the audit (compare two readings of a likely reprint) and flagging stale lists, not replacing a read.
+Hand grading of the 72 real pairs: https://claude.ai/artifact/VZLhkfmf6Qo6Gc1Ls5QqDs (grades are saved with the page).
