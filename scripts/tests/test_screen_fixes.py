@@ -192,6 +192,30 @@ def test_screen_issue_cache_is_incremental():
         haiku_screen.page_views, haiku_screen.classify = old
 
 
+def test_screen_issue_retries_failed_pages():
+    calls = []
+    old = (haiku_screen.page_views, haiku_screen.classify)
+    haiku_screen.page_views = lambda pg, d: ["x"]
+    fail_once = {2}
+
+    def classify(paths, pg):
+        calls.append(pg["page_seq"])
+        if pg["page_seq"] in fail_once:
+            fail_once.discard(pg["page_seq"])
+            return None
+        return {"market_report": "none", "local_quarters": [], "confidence": "high", "cost_usd": 0.001, "tokens": 5}
+    haiku_screen.classify = classify
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            P = params(tmp, "sn85026945", 3)
+            a = haiku_screen.screen_issue(P, tmp)
+            assert a["pages"]["2"] is None
+            b = haiku_screen.screen_issue(P, tmp)          # only the failed page is tried again
+            assert b["pages"]["2"] and sorted(calls) == [1, 2, 2, 3]
+    finally:
+        haiku_screen.page_views, haiku_screen.classify = old
+
+
 def test_merge_all_pages_flag():
     prm = {"pages": [{"page_seq": 1, "page_id": "a"}, {"page_seq": 2, "page_id": "b"}]}
     v = {"market_report": "none", "local_quarters": [], "confidence": "high"}
