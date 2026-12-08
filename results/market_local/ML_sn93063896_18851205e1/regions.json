@@ -1,0 +1,138 @@
+{
+ "issue": "ML_sn93063896_18851205e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5912,
+   "ocr_real_words": 0.899,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_gordon_ver01:data:sn93063896:00296020990:1885120501:0908"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3292,
+   "ocr_real_words": 0.777,
+   "ocr_clean": 0.913,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.725,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_gordon_ver01:data:sn93063896:00296020990:1885120501:0909"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4814,
+   "ocr_real_words": 0.647,
+   "ocr_clean": 0.874,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.578,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_gordon_ver01:data:sn93063896:00296020990:1885120501:0910"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6676,
+   "ocr_real_words": 0.794,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.082,
+   "ocr_q": 0.77,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:tu:batch_tu_gordon_ver01:data:sn93063896:00296020990:1885120501:0911"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn93063896_18851205_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.499,
+    0.877,
+    0.646,
+    0.968
+   ],
+   "ocr_hint": "Flour A No. I... 94 15 4 35\nGRAIN-Wheat No. 9 red & 92\nCorn m:xod 40",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn93063896_18851205_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.532,
+    0.665,
+    0.643,
+    0.759
+   ],
+   "ocr_hint": "THE MARKETS.\nCincinnati. November 80, 188S.",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn93063896_18851205_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn93063896_18851205_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  2
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 2,
+  "cost_usd": 0.00733,
+  "audit": true
+ }
+}
