@@ -1,0 +1,185 @@
+{
+ "issue": "ML_sn86061215_19151016e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4963,
+   "ocr_real_words": 0.966,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.977,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4822,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.006,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6530,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4095,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 9,
+   "ocr_words": 4930,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.164,
+   "ocr_q": 0.895,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5249,
+   "ocr_real_words": 0.963,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.972,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3450,
+   "ocr_real_words": 0.902,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3500,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn86061215_19151016_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.029,
+    0.786,
+    0.405,
+    1
+   ],
+   "ocr_hint": "ens, 13%@14c fowls, 13%@14%c tur turkeys, - !mage, in which the varsity played en-' S,\nkeys, turkeys, 18c dressed, quiet western tirely on the defensive, the la",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn86061215_19151016_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.165,
+    0.165,
+    0.579,
+    0.764
+   ],
+   "ocr_hint": "Wheat, bu 1,909,000 1,530,000\nCorn, bu 431,000 303,000\njOats, bu 1,096,000 639,000\ncorn, 7,000 oats, 1,123,000. Chicago, Oct. 15.\u2014The cash grain\nWheat\u2014No. 2 red",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 5,
+    "box": [
+     0.173,
+     0.308,
+     0.418,
+     0.575
+    ],
+    "ocr_hint": "Chicago, Oct. 15.\u2014The cash grain\nWheat\u2014No. 2 red, $1.20 No. 3 red,\nCorn\u2014No. 2 yellow, 66%@66%c No.\nOats\u2014No. 3 white 36%@37%c stand standard, -\nBarley\u201452 60c.\nCl",
+    "distant_cities": [
+     "chicago",
+     "kansas city",
+     "st louis"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5,
+   7
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00356,
+  "audit": false
+ }
+}
