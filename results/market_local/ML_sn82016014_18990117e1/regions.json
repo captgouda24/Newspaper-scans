@@ -1,0 +1,168 @@
+{
+ "issue": "ML_sn82016014_18990117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5616,
+   "ocr_real_words": 0.968,
+   "ocr_clean": 0.997,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.986,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5322,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5763,
+   "ocr_real_words": 0.971,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.987,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7373,
+   "ocr_real_words": 0.968,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.985,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5208,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7473,
+   "ocr_real_words": 0.967,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.97,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6627,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6355,
+   "ocr_real_words": 0.97,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.986,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   6,
+   7,
+   8
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 6,
+    "box": [
+     0.811,
+     0.032,
+     0.956,
+     0.35
+    ],
+    "ocr_hint": ", Chicago Livestock Market\nHOGS Estimated receipts of bogs for\ntoday, 25.000. Left over, 5.000. Market\nslow, 5f?7c lower. Light, $3.4ua3.65; mix mixed, -\ned, mi",
+    "distant_cities": [
+     "chicago",
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00634,
+  "audit": false
+ }
+}
