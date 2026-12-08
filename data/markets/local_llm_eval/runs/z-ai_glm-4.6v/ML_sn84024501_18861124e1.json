@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t8\nN\tNo market reports found on page 8.",
+ "usage": {
+  "prompt_tokens": 1977,
+  "completion_tokens": 300,
+  "total_tokens": 2277,
+  "cost": 0.00068235,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 723,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00068235,
+   "upstream_inference_prompt_cost": 0.00041235,
+   "upstream_inference_completions_cost": 0.00027
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 279,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 10.23,
+ "cost": 0.00068235,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn84024501_18861124e1",
+ "extra": {}
+}

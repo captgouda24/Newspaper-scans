@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5 6\nR\t3\t0.44 0.28 0.56 0.41\tL\tDelaware Retail Market.\tDelaware\tCorrected weekly\tDonavin & Potwin, Wholesale and Retail Grocers and dealers in Country Produce\tRetail grocer's list; marked selling because headed Retail Market; includes grocery items as printed\n\tFLOUR\tFlour\tbest brands\t$6 50\tper bbl\ts\t1\n\tFLOUR\tFlour\tExtra Family\t5 75\t\ts\t1\n\tFLOUR\tBuckwheat Flour\t\t6 50\tper cwt\ts\t1\n\tFLOUR\tCorn Meal\t\t175\tper cwt\ts\t1\n\tSUNDRIES\tHard-refined Sugar\t\t$ 19\t\ts\t1\n\tSUNDRIES\tCoffee A Sugar\t\t16?\t\ts\t1\n\tSUNDRIES\tExtra C Sugar\t\t16\t\ts\t1\n\tSUNDRIES\tBro C Sugar\t\t14\t\ts\t1\n\tSUNDRIES\tBro C Sugar\t\" \" \"\t14\t\ts\t1\n\tSUNDRIES\tRio Coffee\tChoice\t28\t\ts\t1\n\tSUNDRIES\tRio Coffee\tFair\t25\t\ts\t1\n\tSUNDRIES\tJava Coffee\t\t40\t\ts\t1\n\tSUNDRIES\tRice\tCarolina\t12½\t\ts\t1\n\tSUNDRIES\tRice\tRangoon\t11\t\ts\t1\n\tSUNDRIES\tSyrups\tDrips\t1 25\t\ts\t1\n\tSUNDRIES\tSyrups\tGolden\t1 00\t\ts\t1\n\tSUNDRIES\tSyrups\tBest Sugar House\t1 00\t\ts\t1\n\tSUNDRIES\tSyrups\tFair Sugar House\t80\t\ts\t1\n\tSUNDRIES\tMackerel\tNo. 1\t3 15\t\ts\t1\n\tSUNDRIES\tMackerel\tNo. 2\t3 00\t\ts\t1\n\tSUNDRIES\tWhite Fish\t\t8 25\tper keg\ts\t1\n\tSUNDRIES\tBeans\tNavy\t2 50\tper bu\ts\t1\n\tSUNDRIES\tButter\t\t2?@30\tper lb\ts\t1\n\tSUNDRIES\tCheese\told\t22\tper lb\ts\t1\n\tSUNDRIES\tCheese\tnew\t20\t\ts\t1\n\tSUNDRIES\tEggs\t\t30\tper doz\ts\t1\n\tSUNDRIES\tLard\t\t25\tper lb\ts\t1\n\tSUNDRIES\tRaisins\t\t25\tper lb\ts\t1\n\tSUNDRIES\tPotatoes\t\t50\tper bu\ts\t1\n\tSUNDRIES\tSalt\t\t2 50\tper bbl\ts\t1\n\tSUNDRIES\tHams\tsugar-cured\t25\t\ts\t1\n\tSUNDRIES\tHams\thome-cured\t20\t\ts\t1\nR\t3\t0.44 0.41 0.56 0.47\tL\tDelaware Grain Market.\tDelaware\tCorrected weekly\tHills & Buck, Proprietors of City Mills, East Delaware\t\n\t\tWheat\t\t$ 95@ 1 00\tper bu\tu\t1\n\t\tCorn\t\t65@ 75\tper bu\tu\t1\n\t\tOats\t\t00@ 40\tper bu\tu\t1\n\t\tRye\t\t75@ 80\tper bu\tu\t1\n\t\tClover Seed\t\t7 00@9 00\tper bu\tu\t1\n\t\tTimothy Seed\t\t3 50@ 4 00\tper bu\tu\t1\n\t\tFlax Seed\t\t000 2 25\tper bu\tu\t1\n\t\tFlour\t\t4 00@ 675\tper bbl\tu\t1\n\t\tCorn Meal\t\t1 80@ 2 25\tper cwt\tu\t1\n\t\tSalt\t\t2 40@ 2 75\tper bbl\tu\t1\n\t\tWater Lime\t\t2 75@ 3 05\tper bbl\tu\t1\n\t\tBran\t\t75@ 1 00\tper cwt\tu\t1\n\t\tShorts\t\t80 1 25\tper cwt\tu\t1\n\t\tMiddlings\t\t1 75@ 2 25\tper cwt\tu\t1\nR\t3\t0.44 0.47 0.56 0.52\tD\tCincinnati Live Stock Market.\tCincinnati\tJan. 10, 1870\t\t\nR\t3\t0.44 0.52 0.56 0.64\tD\tNew York Live Stock Market.\tNew York\tJan. 10, 1870\t\t\nN\tMoney table (gold, bonds) above the Delaware Retail Market skipped. Coffee A Sugar fraction unclear. Flax Seed and Shorts print no @ between the two figures. Grocers' ads on pages 3 and 4 offering the highest market price for country produce give no prices and are skipped.",
+ "usage": {
+  "prompt_tokens": 8200,
+  "completion_tokens": 2901,
+  "total_tokens": 11101,
+  "cost": 0.09082,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.09082,
+   "upstream_inference_prompt_cost": 0.0328,
+   "upstream_inference_completions_cost": 0.05802
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1338,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 29.66,
+ "cost": 0.09082,
+ "error": null,
+ "model": "anthropic/claude-opus-5.5",
+ "id": "ML_sn83035595_18700114e1",
+ "extra": {}
+}

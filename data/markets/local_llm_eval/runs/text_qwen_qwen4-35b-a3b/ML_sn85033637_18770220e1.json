@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.632 0.11 0.769 0.19\tL\tMARKETS\tHillsdale\t\tCorrected every Monday by J. A. Nokins\tList nearly illegible in OCR; no price figures recoverable\n\tWheat\tExtra White\t\t\tu\t0\n\tWheat\tNo. 1 white\t\t\tu\t0\n\tWheat\t\t\t\tu\t0\n\tWheat\tAmber\t\t\tu\t0\n\tWheat\t\t\t\tu\t0\n\tBuckwheat Flour\t\t\tu\t0\n\tOats\t\t\tu\t0\n\tCorn\tShelled\t\t\tu\t0\n\tRye\t\t\tu\t0\n\tClover Seed\t\t\tu\t0\n\tBeans\t\t\tu\t0\n\tPotatoes\tHillsdale Co.\t\t\tu\t0\n\tPotatoes\t\t\t\tu\t0\n\tPork\t\t\tu\t0\n\tPork\t\t\tu\t0\n\tButter\t\t\tu\t0\n\tEggs\t\t\tu\t0\n\tTallow\t\t\tu\t0\n\tDried Apples\t\t\tu\t0\n\tChickens\t\t\tu\t0\n\tCalf Hides\t\t\tu\t0\nR\t2\t0.64 0.33 0.76 0.47\tD\t\tDetroit\tFeb. 17, 1877\t\t\nR\t2 3\t0.64 0.47 0.76 0.49\tD\t\tNew York\tFeb. 17\t\t\nN\tHillsdale list: OCR has collapsed the price column to stray letters and digits (\"I 4 1 as\", \"I BA 1 tO\", \"I 00\"), so no figure is trusted; several further lines (hops/ears, a seed line, \"UTKXfi\", apples, peaches/pickles, gherkins) could not be identified at all. List closes with \"Back wheat flour scarce and wanted.\" Dateline printed as \"Hillsdale, Feb. ?, 1877\" (OCR \"BuxtaaLa. Fee. it X3V\"); the corrector's name reads \"J. A. N???kins\".\nN\tImage 3 continues the Detroit column with undated produce quotes (clover seed, butter, hogs, tallow, coffee) under no visible heading, then a \"Liverpool, Feb. 17\" quote; foreign market, not recorded separately.",
+ "usage": {
+  "prompt_tokens": 3550,
+  "completion_tokens": 10669,
+  "total_tokens": 14219,
+  "cost": 0.00405384,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00405384,
+   "upstream_inference_prompt_cost": 0.000213,
+   "upstream_inference_completions_cost": 0.00384084
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10147,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 54.76,
+ "cost": 0.00405384,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85033637_18770220e1",
+ "extra": {},
+ "input": "ocr_text"
+}

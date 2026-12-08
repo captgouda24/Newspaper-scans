@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.744 0.02 0.931 0.115\tL\t\t January 17, 1876\t\tHeading and price column illegible in the OCR; only commodity names partly legible; town not printed in this region.\n\t\tFlour\textra white wheat\t\t\tu\t0\n\t\tFlour\tred wheat\t\t\tu\t0\n\t\tWheat\textra\t\t\tu\t0\n\t\tWheat\tNo. 1\t\t\tu\t0\n\t\tWheat\tNo. 2\t\t\tu\t0\n\t\tWheat\tRed\t\t\tu\t0\n\t\tOats\t\t\t\tu\t0\n\t\tCorn\tShelled\t\t\tu\t0\n\t\tRye\t\t\t\tu\t0\n\t\tTimothy seed\t\t\t\tu\t0\n\t\tClover seed\t\t\t\tu\t0\n\t\tBran\t\t\t\tu\t0\n\t\tBeef\tdressed\t\t\tu\t0\n\t\tButter\t\t\t\tu\t0\n\t\tLard\t\t\t\tu\t0\n\t\tCranberries\t\t\tper bushel\tu\t0\n\t\tDried apples\t\t\t\tu\t0\n\t\tTurkeys\t\t\t\tu\t0\n\t\tWood\tbeech and Maple\t\t\tu\t0\n\t\tCalf skins\t\t\t\tu\t0\nR\t1 2\t0.744 0.115 0.931 0.15\tD\tNEW YORK MARKET\tNew York\tJan. 17\t\t\nR\t2\t0.75 0.225 0.87 0.25\tD\tTOLEDO MARKET\tToledo\tJan. 17\t\t\nR\t2\t0.75 0.248 0.87 0.26\tD\t\tChicago\tJan. 17\t\tHeading badly garbled in OCR (\"CHICAGO ... MARKET\"); report cut off at bottom of region, no prices legible.\nN\tMost of both regions is an Ayer's Cathartic Pills advertisement (not a market). The local list's prices are unreadable in the OCR, so no price figures are given; New York, Toledo and Chicago are big-city reports and are noted only.",
+ "usage": {
+  "prompt_tokens": 2367,
+  "completion_tokens": 7811,
+  "total_tokens": 10178,
+  "cost": 0.00295398,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00295398,
+   "upstream_inference_prompt_cost": 0.00014202,
+   "upstream_inference_completions_cost": 0.00281196
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7333,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 60.51,
+ "cost": 0.00295398,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85033637_18760118e1",
+ "extra": {},
+ "input": "ocr_text"
+}

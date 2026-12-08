@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 6\nR\t3\t0.044 0.612 0.2 0.884\tL\tMARKETS. White Cloud. St. Joseph. St. Louis.\t18700113e1\n\t\tWheat\tNo. 2\t50@80\tper bu\tb\t1\n\t\tCorn\tNo. 2\t35\tper bu\tb\t1\n\t\tOats\tNo. 2\t25@30\tper bu\tb\t1\n\t\tBalley\tNo. 2\t65@80\tper bu\tb\t1\n\t\tPotatoes\tNo. 2\t20\tper bu\tb\t1\n\t\tFLOUR\tNo. 2\t100\t2.25@3.00\t2.75@3.25\t2.00@3.00\tper bu\tb\t1\n\t\tBacon\tNo. 2\t18@19\tper bu\tb\t1\n\t\tHams\tNo. 2\t18@19\tper bu\tb\t1\n\t\tLard\tNo. 2\t20\tper bu\tb\t1\n\t\tButter\tNo. 2\t25\tper bu\tb\t1\n\t\tEggs\tNo. 2\t25\tper bu\tb\t1\n\t\tHides, flint, 2 lb\t15\tper bu\tb\t1\n\t\tSalt, 2 bbl.\t4.50\tper bu\tb\t1\n\t\tSugar, 2 b\t14@20\tper bu\tb\t1\n\t\tCoffee\t25@28\tper bu\tb\t1\n\t\tWool, washed, 2 b\t35@50\tper bu\tb\t1\n\t\tDried Apples, 2 b\t12½\tper bu\tb\t1\n\t\tDried Peaches, 2 b\t15\tper bu\tb\t1\n\t\tFence Wire, 2 b\t9½\tper bu\tb\t1\n\t\tFence Nails, 2 b\tkg. 6.00\tper bu\tb\t1\n\t\tLumber, 2 b\t100 ft. 1.75\tper bu\tb\t1\n\t\tHogs, 100 gross, 7.50@8.00\t8.50@9.00\tper bu\tb\t1\nN\tMarket in St. Louis is not local.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1768,
+  "completion_tokens": 560
+ },
+ "finish": "stop",
+ "seconds": 94.7,
+ "ttft_s": 7.4,
+ "prefill_tok_s": 240.1,
+ "decode_tok_s": 6.4,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "id": "ML_sn82015486_18700113e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   646,
+   1477
+  ]
+ ],
+ "rss_peak_gb": 7.6,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.0
+ }
+}
