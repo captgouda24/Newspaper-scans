@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn83025231_18970204e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 5456,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_laramie_ver03:data:sn83025231:00513687308:1897020401:0123"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5787,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_laramie_ver03:data:sn83025231:00513687308:1897020401:0124"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6333,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_laramie_ver03:data:sn83025231:00513687308:1897020401:0125"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5054,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:wyu:batch_wyu_laramie_ver03:data:sn83025231:00513687308:1897020401:0126"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83025231_18970204_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.292,
+    0.882,
+    0.428,
+    0.97
+   ],
+   "ocr_hint": "2% 010 c were recorded. May wheat\nclosed 75c; corn, 24c; oats, 17%c.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83025231_18970204_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.819,
+    0.337,
+    0.958,
+    0.44
+   ],
+   "ocr_hint": "irrigations, 30 to 60 bushels of oats, \u2018it\n\u2022 ) i > irishnls of wheat and barley,\nbushels of rye, 16 bushels of flax, 21\nbushels of beans, 22 bnsnels of pear\nand",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.654,
+     0.578,
+     0.792,
+     0.881
+    ],
+    "ocr_hint": "CHICAGO STOCK MARKETS.\nChicago, Feb. 3. \u2014Cattle \u2014Sales were\nat a range of $3.50Q03.75 for ordin ordinary -\nary ordinary dressed beef steers, up to $4,500\n5.20 f",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
