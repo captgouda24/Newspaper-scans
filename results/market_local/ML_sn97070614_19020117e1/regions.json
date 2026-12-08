@@ -1,0 +1,156 @@
+{
+ "issue": "ML_sn97070614_19020117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3367,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.949,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4427,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 5664,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4852,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3536,
+   "ocr_real_words": 0.891,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4040,
+   "ocr_real_words": 0.884,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.871,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4538,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3926,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn97070614_19020117_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.059,
+    0.566,
+    0.219,
+    0.86
+   ],
+   "ocr_hint": "CORRECTED EVERT FRIDAY M0RVT9O.\nOaoted by Bunting & Fllllnge. Grocers.\nButter, per S..... . 10 to 17\nEMS. oer doz.......... 4\nPotatoes . 00 to 60\nApples W to 1 ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   5,
+   7,
+   8
+  ],
+  "dropped": 2
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   5,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00534,
+  "audit": false
+ }
+}
