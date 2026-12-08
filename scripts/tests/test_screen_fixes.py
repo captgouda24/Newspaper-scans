@@ -336,6 +336,22 @@ def test_rescreen_counts_and_reopens():
         assert sample[2] in q.check_ids()                       # its hit issue is offered for a second reading
 
 
+def test_rescreen_log_append_and_budget():
+    """rescreen_closed: a line cut short by an interrupted run does not swallow the next record, and every record
+    (an issue retried for failed pages has several) counts toward the budget."""
+    spec = importlib.util.spec_from_file_location("rescreen_closed", ROOT / "scripts" / "markets" / "rescreen_closed.py")
+    R = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(R)
+    with tempfile.TemporaryDirectory() as t:
+        R.ISSUES = Path(t) / "rescreen_issues.jsonl"
+        R.ISSUES.write_text(json.dumps({"issue": "A", "failed": [3], "cost_usd": 0.5}) + "\n" + '{"issue": "B", "fai')
+        R.append_record({"issue": "A", "failed": [], "cost_usd": 0.25})
+        R.append_record({"issue": "C", "failed": [], "cost_usd": 1.0})
+        done = R.done_screened()
+        assert set(done) == {"A", "C"} and done["A"]["failed"] == []       # the latest record of A, B's stub dropped
+        assert abs(R.total_spent() - 1.75) < 1e-9
+
+
 def test_noncommercial_read_last():
     nc = Q.noncommercial_lccns()
     assert {"46032385", "sn83025186", "ca06001655"} <= nc      # The Commoner, Iowa State Bystander, Indian Leader
