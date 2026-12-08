@@ -1,0 +1,37 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85049838_18910416e1",
+ "pages_checked": [1, 3],
+ "reports": [
+  {"page_seq": 1, "bbox": [0.61, 0.80, 0.72, 0.862], "distant": true, "heading": "THE MARKETS. CHICAGO.", "market_place": "Chicago", "date_text": null, "source_text": "Corrected weekly from latest reports", "note": null, "rows": []},
+  {"page_seq": 1, "bbox": [0.61, 0.862, 0.72, 0.892], "distant": true, "heading": "NEW YORK.", "market_place": "New York", "date_text": null, "source_text": null, "note": null, "rows": []},
+  {"page_seq": 1, "bbox": [0.61, 0.891, 0.72, 0.924], "distant": true, "heading": "ST. LOUIS.", "market_place": "St. Louis", "date_text": null, "source_text": null, "note": null, "rows": []},
+  {"page_seq": 1, "bbox": [0.61, 0.923, 0.72, 0.96], "distant": false, "heading": "DES MOINES.", "market_place": "Des Moines", "date_text": null, "source_text": "Corrected weekly from latest reports", "note": "Des Moines is about 80 miles from Audubon and not on the big-city list. It is part of a city-reports block, so it may not be truly local. Recorded as local because I'm not sure. The scan is very blurry.",
+   "rows": [
+    {"section": null, "commodity_text": "WHEAT", "grade_text": null, "price_text": "85", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "CORN", "grade_text": null, "price_text": "?3", "per_text": null, "side": "unspecified", "legible": false},
+    {"section": null, "commodity_text": "OATS", "grade_text": null, "price_text": "4? @ 5?", "per_text": null, "side": "unspecified", "legible": false},
+    {"section": null, "commodity_text": "HAY", "grade_text": "Prairie", "price_text": "??00", "per_text": null, "side": "unspecified", "legible": false},
+    {"section": null, "commodity_text": "HAY", "grade_text": "Timothy", "price_text": "1000 @ ?2 5?", "per_text": null, "side": "unspecified", "legible": false},
+    {"section": null, "commodity_text": "POTATOES", "grade_text": null, "price_text": "1 0?", "per_text": null, "side": "unspecified", "legible": false},
+    {"section": null, "commodity_text": "BUTTER", "grade_text": null, "price_text": "2? @ ?3", "per_text": null, "side": "unspecified", "legible": false},
+    {"section": null, "commodity_text": "CATTLE", "grade_text": null, "price_text": "3 00 @ 3 50", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "HOGS", "grade_text": null, "price_text": "4 00 @ 4 50", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "SHEEP", "grade_text": null, "price_text": "4 ?5 @ 4 59", "per_text": null, "side": "unspecified", "legible": true}
+   ]},
+  {"page_seq": 3, "bbox": [0.845, 0.558, 0.948, 0.571], "distant": false, "heading": "MARKETS.", "market_place": null, "date_text": null, "source_text": null, "note": "A short item in a local-news column (Audubon or a correspondent's town; place not stated).",
+   "rows": [
+    {"section": null, "commodity_text": "Corn", "grade_text": null, "price_text": "55c", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "oats", "grade_text": null, "price_text": "45c", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "hogs", "grade_text": null, "price_text": "$4.50", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "hay", "grade_text": null, "price_text": "$15", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "eggs", "grade_text": null, "price_text": "11c", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "butter", "grade_text": null, "price_text": "18c", "per_text": null, "side": "unspecified", "legible": true}
+   ]}
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": []
+ },
+ "notes": "There were no pre-fetched images, so I fetched zooms myself. The Des Moines block on page 1 is blurry: I used ? for figures I couldn't read, and the Hay line ('Prairie ?00—Timothy...1000 @ ?2 5?') is hard to split into rows."
+}
