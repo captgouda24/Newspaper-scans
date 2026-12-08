@@ -1,0 +1,160 @@
+{
+ "issue": "ML_sn84027329_18850115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9098,
+   "ocr_real_words": 0.841,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.825,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 12156,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10154,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.941,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10038,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11242,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.814,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027329_18850115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.135,
+    0.472,
+    0.329,
+    0.67
+   ],
+   "ocr_hint": "At the Simpson Church Dr. Corkhill of 56ftc to 59c in 1870 to a present\nis having a good meeting, assisted by average yearly of 19c to 2uc for old crop,\nRev. Ev",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027329_18850115_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.44,
+    0.44,
+    1.0,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.587,
+     0.115,
+     0.692,
+     0.222
+    ],
+    "ocr_hint": "CATTLE\u2014Receipts. 8.000 bead; exports, fl 00\nOS 40; common to choice shlnptng. 42300.25;\nInferior to good cows. 8.5004 25; Stockers,\n8 8004 00; feeders. 4.2004 S",
+    "distant_cities": [
+     "chicago"
+    ]
+   },
+   {
+    "page_seq": 4,
+    "box": [
+     0.223,
+     0.537,
+     0.329,
+     0.659
+    ],
+    "ocr_hint": "\u00a74 50. Wheat \u2018hen at \u00a71.29*4 (Milwau (Milwaukee -\nkee (Milwaukee club) is now at 82c; extra State\nflour, which in 1872 was \u00a76 87 and\u00a77.3o,\nis now \u00a72.80 an* \u00a73.1",
+    "distant_cities": [
+     "milwaukee"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   3,
+   4
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00663,
+  "audit": false
+ }
+}
