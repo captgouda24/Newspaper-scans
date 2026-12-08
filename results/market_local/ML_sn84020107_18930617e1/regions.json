@@ -1,0 +1,84 @@
+{
+ "issue": "ML_sn84020107_18930617e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0108"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0109"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0110"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0111"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18930617_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.69,
+    0.766,
+    0.829,
+    0.882
+   ],
+   "ocr_hint": "FLOUR\u2014Quiet; no change. Patents, $3.20\nWHEAT Higher. June closed, 62%c; July*\nCOHN\u2014Higher. June closed. 31 %c; July,\nOATS -July closed* 27%c: August, 25c; Sep S",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.691,
+     0.543,
+     0.83,
+     0.675
+    ],
+    "ocr_hint": "South Omaha Live Stock.\nCATTLE\u2014Receipts, 403 head; 1300 to 1500\nHOGS\u2014Receipts. 4.800 head;\nSHEEP Muttons, $4.0Cx&5.25; lambs. $4.75",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
