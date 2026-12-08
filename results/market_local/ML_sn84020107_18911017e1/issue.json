@@ -1,0 +1,17 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn84020107_18911017e1",
+ "pages_checked": [1, 2, 3, 4],
+ "reports": [
+  {"page_seq": 1, "bbox": [0.58, 0.74, 0.71, 0.79], "distant": true, "heading": "Omaha Live Stock.", "market_place": "Omaha", "date_text": "Oct. 16.", "source_text": null, "note": null, "rows": []},
+  {"page_seq": 1, "bbox": [0.58, 0.79, 0.71, 0.84], "distant": true, "heading": "Chicago Live Stock.", "market_place": "Chicago", "date_text": "Oct. 16.", "source_text": null, "note": null, "rows": []},
+  {"page_seq": 1, "bbox": [0.58, 0.84, 0.71, 0.88], "distant": true, "heading": "Board of Trade Closing Prices.", "market_place": "Chicago", "date_text": "Oct. 16.", "source_text": null, "note": null, "rows": []},
+  {"page_seq": 1, "bbox": [0.58, 0.88, 0.71, 0.95], "distant": true, "heading": "St. Louis.", "market_place": "St. Louis", "date_text": "Oct. 16.", "source_text": null, "note": "Continues below the zoom; distant, so not fetched further.", "rows": []}
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Only flagged region is page 1 'LATEST MARKET PRICES.' telegraph column (Omaha, Chicago, St. Louis); no local Beatrice market found in flagged regions. pages_checked lists the issue's pages; only the flagged region was actually viewed."
+}
