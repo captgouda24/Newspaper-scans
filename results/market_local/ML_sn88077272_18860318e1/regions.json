@@ -1,0 +1,125 @@
+{
+ "issue": "ML_sn88077272_18860318e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6632,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.952,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886031801:0267"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5712,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.029,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886031801:0268"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4694,
+   "ocr_real_words": 0.655,
+   "ocr_clean": 0.889,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.595,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886031801:0269"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5785,
+   "ocr_real_words": 0.518,
+   "ocr_clean": 0.838,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.443,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00296027261:1886031801:0270"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18860318_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.626,
+    0.654,
+    0.75,
+    0.765
+   ],
+   "ocr_hint": "COUNTRY PRODUCE\nSTEVEN B. COOVER,\nS. VT. Corner of Main and Barron Sts",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18860318_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.491,
+    0.891,
+    0.612,
+    1
+   ],
+   "ocr_hint": "RSfCountry Produce taken in\nchaugo for groceries.\ndecl7, '85-tl Salesman.\nIAIU more money than at anything else\nTf IN taktinran agency for tlie best selling\nnut",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18860318_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.614,
+    0.642,
+    0.713,
+    0.741
+   ],
+   "ocr_hint": "PRODUCE\n\"W. W . JEFFERSON",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 2
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
