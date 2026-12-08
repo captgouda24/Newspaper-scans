@@ -43,6 +43,7 @@ READER_MIN = 5.0        # typical minutes a reader takes (updated from measureme
 PACE_EVERY = 240        # seconds between usage-meter readings
 STOP_AT_PCT = 95.0      # never push the 5-hour meter past this
 WEEK_STOP_PCT = 97.0
+CLAIM_TIMEOUT = float(os.environ.get("MARKET_CLAIM_TIMEOUT", "1200"))   # seconds; see fill()
 CLAIM_CHUNK = int(os.environ.get("MARKET_CLAIM_CHUNK", "24"))     # issues per claim: one push however many
 PRE_PARALLEL = int(os.environ.get("MARKET_PRE_PARALLEL", "12"))  # issues pre-located at once (the shared loc.gov
 # limiter, scripts/loc_rate.py, sets the real pace: more threads only stop one slow issue from holding up the rest)
@@ -661,7 +662,10 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
     add the flagged ones to the ready list. Returns the number claimed (0: no market_local work open).
     Issues of batches already pre-located from bulk OCR are claimed first (claim --prefer)."""
     pf = prefer_file(d)
-    r = q("claim", "--who", who, "--type", "market_local", "--batch", str(chunk), *(("--prefer", str(pf)) if pf else ()))
+    # timeout: a claim waits for the machine's queue lock (another fill round's claim, up to QUEUE_CLAIM_SECONDS) before
+    # its own 420 s start; killing it at 600 s cut queued claims off mid-git (2026-12-08 report)
+    r = q("claim", "--who", who, "--type", "market_local", "--batch", str(chunk), *(("--prefer", str(pf)) if pf else ()),
+          timeout=CLAIM_TIMEOUT)
     try:
         txt = r.stdout
         tasks = json.loads(txt[txt.index("{"):]).get("tasks") or []

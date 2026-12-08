@@ -256,6 +256,7 @@ def _take_clean_mark():
 
 
 def sync():
+    _DONE_STEMS.clear()   # done/ changes with the branch
     mark = _take_clean_mark()
     interrupted = _clear_interrupted_git()
     sh("git", "fetch", "--quiet", "--depth", "50", "origin", BRANCH)
@@ -541,8 +542,23 @@ def _fallback_due(src, tid):
             return False
     # any other finished issue of that paper-month (read before the monthly sample) with a local report covers it
     pfx = f"{src.get('id_prefix', 'AP')}_{key[0]}_{key[1]}"
-    return not any(_has_local(src["type"], f.stem) for f in (WT / "done").glob(pfx + "*.json")
-                   if not f.stem.endswith("_R"))
+    return not any(_has_local(src["type"], t) for t in _done_with_prefix(pfx) if not t.endswith("_R"))
+
+
+_DONE_STEMS = {}   # done folder -> sorted task ids, read once per process: a glob of done/ per candidate made claims take 10+ min
+
+
+def _done_with_prefix(pfx):
+    """Finished task ids starting with pfx (bisect in a sorted list of done/*.json, read once per process)."""
+    import bisect
+    d = WT / "done"
+    stems = _DONE_STEMS.get(str(d))
+    if stems is None:
+        stems = _DONE_STEMS[str(d)] = sorted(n[:-5] for n in os.listdir(d) if n.endswith(".json")) if d.exists() else []
+    i, out = bisect.bisect_left(stems, pfx), []
+    while i < len(stems) and stems[i].startswith(pfx):
+        out.append(stems[i]); i += 1
+    return out
 
 
 def _gated(r, eras, tid, src=None):
@@ -1571,43 +1587,58 @@ def claim_late():
     return time.time() > CLAIM_DEADLINE[0]
 
 
+def _claim_pool(a, n, wide):
+    """Every candidate a batch claim may pick from, sorted: open tasks, then each source's first `wide` candidates."""
+    tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
+    open_ = [t for t in tasks if t["status"] == "ready" and task_state(t) in ("ready", "stale")
+             and calibrated(a.who, t["type"])]
+    blocked = screen_blocked([t["task_id"] for t in open_])
+    open_ = [t for t in open_ if t["task_id"] not in blocked]
+    if non_claude(a.who):
+        open_ = [t for t in open_ if not t["task_id"].endswith("_R")]
+    open_ = [t for t in open_ if not _own_first_reading(t["task_id"], a.who)]
+    taken = {p.stem for d in ("claims", "done") for p in (WT / d).glob("*.json")} | {t["task_id"] for t in tasks}
+    done_ids = {p.stem for p in (WT / "done").glob("*.json")}
+    nc, chk = non_claude(a.who), check_ids()
+    cands, pref = [], prefer_batches(a)
+    for name, src in load_sources():
+        if src.get("status", "ready") == "ready" and (not a.type or src["type"] == a.type) and calibrated(a.who, src["type"]):
+            pc = source_candidates(src, taken, done_ids, wide, chk, not nc, a.who,
+                                   rows=_prefer_rows(src, pref)) if pref else []
+            seen = {c[0] for c in pc}
+            cands += [(name, src, c, True) for c in pc]
+            cands += [(name, src, c, False) for c in source_candidates(src, taken, done_ids, wide, chk, not nc, a.who)
+                      if c[0] not in seen]
+    pool = [((int(t.get("priority") or 9), 0, t["task_id"], 0), t, None) for t in open_]
+    # --prefer: within its priority, an issue of a preferred batch sorts before the source's own order
+    pool += [((int(src.get("priority", 5)), 1, "", i - (len(cands) if p else 0)), None, (name, src, c))
+             for i, (name, src, c, p) in enumerate(cands)]
+    pool.sort(key=lambda x: x[0])
+    return pool
+
+
 def claim_many(a, n):
     """Claim up to n tasks in ONE commit and push (claiming one at a time costs a push, about 5 s, per task).
     Returns the claimed task dicts, possibly fewer than n; [] when nothing is open."""
+    pool, wide = None, 4 * n + 40      # candidates per source and the window picked from (was n + 20 for both)
     for attempt in range(6):
         if claim_late():
             return []
         if attempt:
             time.sleep(random.uniform(0.5, 2.0))    # machines that collided keep colliding if they retry in step
-        tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
-        open_ = [t for t in tasks if t["status"] == "ready" and task_state(t) in ("ready", "stale")
-                 and calibrated(a.who, t["type"])]
-        blocked = screen_blocked([t["task_id"] for t in open_])
-        open_ = [t for t in open_ if t["task_id"] not in blocked]
-        if non_claude(a.who):
-            open_ = [t for t in open_ if not t["task_id"].endswith("_R")]
-        open_ = [t for t in open_ if not _own_first_reading(t["task_id"], a.who)]
-        taken = {p.stem for d in ("claims", "done") for p in (WT / d).glob("*.json")} | {t["task_id"] for t in tasks}
-        done_ids = {p.stem for p in (WT / "done").glob("*.json")}
-        nc, chk = non_claude(a.who), check_ids()
-        cands, pref = [], prefer_batches(a)
-        for name, src in load_sources():
-            if src.get("status", "ready") == "ready" and (not a.type or src["type"] == a.type) and calibrated(a.who, src["type"]):
-                pc = source_candidates(src, taken, done_ids, n + 20, chk, not nc, a.who,
-                                       rows=_prefer_rows(src, pref)) if pref else []
-                seen = {c[0] for c in pc}
-                cands += [(name, src, c, True) for c in pc]
-                cands += [(name, src, c, False) for c in source_candidates(src, taken, done_ids, n + 20, chk, not nc, a.who)
-                          if c[0] not in seen]
-        pool = [((int(t.get("priority") or 9), 0, t["task_id"], 0), t, None) for t in open_]
-        # --prefer: within its priority, an issue of a preferred batch sorts before the source's own order
-        pool += [((int(src.get("priority", 5)), 1, "", i - (len(cands) if p else 0)), None, (name, src, c))
-                 for i, (name, src, c, p) in enumerate(cands)]
+        if pool is not None:
+            # a collision: keep the candidates built last time and drop only those claimed or finished since (the
+            # fetched commits); a full rebuild costs a minute on a busy queue, by when the new picks are taken too
+            taken = {p.stem for d in ("claims", "done") for p in (WT / d).glob("*.json")}
+            pool = [x for x in pool if (x[1]["task_id"] if x[1] else x[2][2][0]) not in taken]
+            if len(pool) < 2 * n:
+                pool = None
+        if pool is None:
+            pool = _claim_pool(a, n, wide)
         if not pool:
             return []
-        pool.sort(key=lambda x: x[0])
         first = [x for x in pool if x[0][0] <= -2][:n]       # Claude re-reads of non-Claude readings go first
-        window = [x for x in pool if x[0][0] > -2][:n + 20]
+        window = [x for x in pool if x[0][0] > -2][:wide]   # wide: simultaneous claimers rarely pick the same issue
         pw = [x for x in window if x[0][3] < 0 and x[0][0] == window[0][0][0]]   # preferred: before the rest
         k = min(n - len(first), len(pw))
         rest = [x for x in window if x not in pw]
