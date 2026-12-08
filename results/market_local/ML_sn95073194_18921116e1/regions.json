@@ -1,0 +1,119 @@
+{
+ "issue": "ML_sn95073194_18921116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4277,
+   "ocr_real_words": 0.872,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_magellan:FUL_19210106-19220413:ocr:0588"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6679,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.967,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_magellan:FUL_19210106-19220413:ocr:0589"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6869,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.976,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_magellan:FUL_19210106-19220413:ocr:0590"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4339,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.909,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19050223-19090603:ocr:0323"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18921116_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.591,
+    0.729,
+    0.72,
+    0.905
+   ],
+   "ocr_hint": "JSfOnrfjaotations of tho markets arcobtained\nTuesday afternoon, and are correct and reliable\nat tho timo.\nwliw.t 15\nShelled Corn. 25\nEar Corn 21\nOats .3\nRye 31\n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.505,
+     0.865,
+     0.74,
+     1.0
+    ],
+    "ocr_hint": "General Produce Commission Mer Merchants -\n3U9 CoHajp Grove Arena. Chicago, 111. Ma. TsWaPWaoa aaaaS waste awaaaaataansiaur\nTo all Rhippew of Produce. Wanted: B",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
