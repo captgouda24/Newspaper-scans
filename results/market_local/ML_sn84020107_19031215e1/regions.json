@@ -1,0 +1,72 @@
+{
+ "issue": "ML_sn84020107_19031215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0080"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0081"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0082"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0083"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19031215_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.436,
+    0.483,
+    0.582,
+    0.605
+   ],
+   "ocr_hint": "Oattie 1903Oattie Calves Hog* Sheep H. & M.\n38.908 3,719 44,908 15,834 1,228\n1902 1902Cattle -\nCattle 1902Cattle Calves Hog* Sheep H. 3c M.\n53.126 3,908 47,378 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_19031215_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.31,
+    0.416,
+    0.455,
+    0.913
+   ],
+   "ocr_hint": "ing Closing prices:\nWheat-Dec., 7914c; May, 81%@81%e;\nJuly, 76%677c.\nCorn-Dec., 41%c; May, 43%@43%c; July,\n43%643y4c.\nOats\u2014Dec., 34%635c; May, 36%c; July,\n84c.\n",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
