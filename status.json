@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T02:37:38.175297+00:00",
+ "generated": "2026-12-08T02:39:22.067899+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -34,10 +34,10 @@
    "done": 30
   },
   "market_local": {
-   "ready": 280921,
+   "ready": 280922,
    "held": 0,
    "pilot": 0,
-   "claimed": 168,
+   "claimed": 167,
    "stale": 0,
    "done": 8529
   },
@@ -84,19 +84,19 @@
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-08T02:37:39.642813+00:00",
+  "generated": "2026-12-08T02:39:23.584233+00:00",
   "active_min": 30,
   "people": [
    {
     "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
     "status": "working",
-    "open": 21,
+    "open": 20,
     "open_by_type": {
-     "market_local": 21
+     "market_local": 20
     },
     "oldest_claim": "2026-12-07T18:05:05.333056+00:00",
     "last": "2026-12-08T02:37:36.717392+00:00",
-    "done_1h": 385,
+    "done_1h": 372,
     "done_24h": 5509,
     "done_7d": 5509,
     "hours_7d": 23.13,
@@ -282,7 +282,7 @@
     "oldest_claim": "",
     "last": "2026-12-07T03:33:47.329728+00:00",
     "done_1h": 0,
-    "done_24h": 45,
+    "done_24h": 37,
     "done_7d": 191,
     "hours_7d": 2.77,
     "per_hour_7d": 68.9
@@ -608,8 +608,8 @@
   ],
   "types": {
    "market_local": {
-    "done_1h": 632,
-    "done_24h": 8120,
+    "done_1h": 619,
+    "done_24h": 8112,
     "done_7d": 8529,
     "hours_7d": 100.62,
     "people_7d": 19,
@@ -717,9 +717,9 @@
    }
   },
   "working_now": 6,
-  "done_1h": 632,
-  "done_24h": 8135,
-  "hours_24h": 93.4
+  "done_1h": 619,
+  "done_24h": 8127,
+  "hours_24h": 93.3
  },
  "people": [
   {
@@ -763,7 +763,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -814,7 +814,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 0,
     "market_reports": 0,
     "quotes": 0
    },
@@ -867,7 +867,7 @@
      "items": 4761
     }
    },
-   "done_24h": 45,
+   "done_24h": 37,
    "done_7d": 191,
    "first": "2026-12-05T17:12:52.104091+00:00",
    "limits": {
@@ -983,7 +983,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 80,
+    "issues_complete": 87,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1328,7 +1328,7 @@
    "done": 5509,
    "items": 73131,
    "last": "2026-12-08T02:37:36.717392+00:00",
-   "open": 21,
+   "open": 20,
    "by_type": {
     "market_local": {
      "tasks": 5509,
@@ -1358,7 +1358,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 32,
+    "issues_complete": 28,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1445,7 +1445,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -2668,13 +2668,6 @@
    "type": "market_local",
    "who": "Ame",
    "claimed_at": "2026-12-08T02:06:17.806127+00:00",
-   "stale": false
-  },
-  {
-   "task_id": "ML_sn85030287_19001018e1",
-   "type": "market_local",
-   "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
-   "claimed_at": "2026-12-08T02:35:13.059766+00:00",
    "stale": false
   },
   {
@@ -3925,6 +3918,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-08T02:39:20.627747+00:00",
+   "task_id": "ML_sn85030287_19001018e1",
+   "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
+   "why": "scan preparation failed"
+  },
+  {
    "at": "2026-12-08T02:34:47.994376+00:00",
    "task_id": "ML_sn85030287_19001018e1",
    "who": "Nicholas Decker (GPT-6.1 Sol, medium)",
@@ -3975,12 +3974,6 @@
   {
    "at": "2026-12-08T01:43:14.370243+00:00",
    "task_id": "ML_sn87076843_18770518e1_R",
-   "who": "Alexander",
-   "why": "feeder stopped before reading"
-  },
-  {
-   "at": "2026-12-08T01:43:14.370145+00:00",
-   "task_id": "ML_sn87076794_18770816e1_R",
    "who": "Alexander",
    "why": "feeder stopped before reading"
   }
