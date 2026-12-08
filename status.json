@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:36:40.487377+00:00",
+ "generated": "2026-12-08T00:36:46.017925+00:00",
  "by_type": {
   "ads_transcribe": {
    "ready": 0,
@@ -10,10 +10,10 @@
    "done": 20
   },
   "dun_refbook_pages": {
-   "ready": 16474,
+   "ready": 16475,
    "held": 0,
    "pilot": 0,
-   "claimed": 1,
+   "claimed": 0,
    "stale": 0,
    "done": 28
   },
@@ -84,7 +84,7 @@
   "papers_with_local": 147
  },
  "activity": {
-  "generated": "2026-12-08T00:36:41.638770+00:00",
+  "generated": "2026-12-08T00:36:47.276598+00:00",
   "active_min": 30,
   "people": [
    {
@@ -105,11 +105,9 @@
    {
     "who": "davidgringras",
     "status": "working",
-    "open": 1,
-    "open_by_type": {
-     "dun_refbook_pages": 1
-    },
-    "oldest_claim": "2026-12-08T00:20:16.068682+00:00",
+    "open": 0,
+    "open_by_type": {},
+    "oldest_claim": "",
     "last": "2026-12-08T00:36:16.411163+00:00",
     "done_1h": 1,
     "done_24h": 1,
@@ -781,7 +779,7 @@
     "priced_items": 457,
     "dun_pages": 16,
     "dun_lines": 24112,
-    "issues_complete": 5,
+    "issues_complete": 1,
     "market_reports": 0,
     "quotes": 0
    },
@@ -914,7 +912,7 @@
     "priced_items": 317,
     "dun_pages": 12,
     "dun_lines": 11721,
-    "issues_complete": 3,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1071,7 +1069,7 @@
    "done": 10,
    "items": 9561,
    "last": "2026-12-08T00:36:16.411163+00:00",
-   "open": 1,
+   "open": 0,
    "by_type": {
     "market_tables": {
      "tasks": 6,
@@ -1216,7 +1214,7 @@
     "priced_items": 2744,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 28,
+    "issues_complete": 35,
     "market_reports": 69,
     "quotes": 763
    },
@@ -1251,7 +1249,7 @@
     "priced_items": 292,
     "dun_pages": 4,
     "dun_lines": 5933,
-    "issues_complete": 2,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1346,7 +1344,7 @@
     "priced_items": 547,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 1,
+    "issues_complete": 4,
     "market_reports": 0,
     "quotes": 0
    },
@@ -1410,7 +1408,7 @@
     "priced_items": 171,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 5,
+    "issues_complete": 7,
     "market_reports": 16,
     "quotes": 152
    },
@@ -1459,7 +1457,7 @@
     "priced_items": 1703,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 91,
+    "issues_complete": 80,
     "market_reports": 216,
     "quotes": 2409
    },
@@ -1549,7 +1547,7 @@
     "priced_items": 294,
     "dun_pages": 0,
     "dun_lines": 0,
-    "issues_complete": 0,
+    "issues_complete": 2,
     "market_reports": 0,
     "quotes": 0
    },
@@ -3128,13 +3126,6 @@
    "stale": false
   },
   {
-   "task_id": "Djan1905v147p1_0209",
-   "type": "dun_refbook_pages",
-   "who": "davidgringras",
-   "claimed_at": "2026-12-08T00:20:16.068682+00:00",
-   "stale": false
-  },
-  {
    "task_id": "ML_sn84029385_18870825e1_R",
    "type": "market_local",
    "who": "Lorenzo Ruffino",
@@ -3759,6 +3750,12 @@
  ],
  "released": [
   {
+   "at": "2026-12-08T00:36:44.563817+00:00",
+   "task_id": "Djan1905v147p1_0209",
+   "who": "davidgringras",
+   "why": "read_images.py stopped (exit 3): weekly usage limit hit during Opus fix pass; Sonnet reads done locally but not submitted. Released per rules."
+  },
+  {
    "at": "2026-12-08T00:36:39.275698+00:00",
    "task_id": "Djan1905v147p1_0205",
    "who": "davidgringras",
@@ -3809,12 +3806,6 @@
   {
    "at": "2026-12-08T00:31:49.121006+00:00",
    "task_id": "ML_sn84022835_18770920e1_R",
-   "who": "Krutarth",
-   "why": "feeder stopped before reading"
-  },
-  {
-   "at": "2026-12-08T00:31:49.120720+00:00",
-   "task_id": "ML_sn84022835_18770816e1_R",
    "who": "Krutarth",
    "why": "feeder stopped before reading"
   }
