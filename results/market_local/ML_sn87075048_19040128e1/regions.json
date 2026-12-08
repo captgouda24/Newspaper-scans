@@ -1,0 +1,102 @@
+{
+ "issue": "ML_sn87075048_19040128e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 9,
+   "ocr_words": 7117,
+   "ocr_real_words": 0.828,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.117,
+   "ocr_q": 0.82,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5608,
+   "ocr_real_words": 0.688,
+   "ocr_clean": 0.926,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.651,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4071,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.808,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3759,
+   "ocr_real_words": 0.69,
+   "ocr_clean": 0.929,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.655,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.438,
+     0.517,
+     0.582,
+     0.975
+    ],
+    "ocr_hint": "rl.'.g and export steers, $4 0303 40; fal,\nto good shipping s.cers, $1 2504 75\nchoice butchers, $4 !54 75; fair to goo\nshipping steers. $1 i5t 75; choice butch\n",
+    "distant_cities": [
+     "cincinnati",
+     "new york"
+    ]
+   },
+   {
+    "page_seq": 1,
+    "box": [
+     0.689,
+     0.535,
+     0.833,
+     0.97
+    ],
+    "ocr_hint": "cholco fat butcher bulls, $3 2503 60; ,\ncholco fnt cows. $3 6303 03; choice to j\nfancy milk -ows ond springers, $13 000 i\n60 00. Sheep and Lamb3 Good to cholco\n",
+    "distant_cities": [
+     "cincinnati",
+     "toledo"
+    ]
+   }
+  ]
+ }
+}
