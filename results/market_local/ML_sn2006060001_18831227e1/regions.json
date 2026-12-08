@@ -1,0 +1,89 @@
+{
+ "issue": "ML_sn2006060001_18831227e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3869,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1883122701:0351"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6970,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1883122701:0352"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5175,
+   "ocr_real_words": 0.695,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.646,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1883122701:0353"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3526,
+   "ocr_real_words": 0.687,
+   "ocr_clean": 0.883,
+   "ocr_digits": 0.092,
+   "ocr_q": 0.62,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_alpena_ver01:data:sn2006060001:00202198077:1883122701:0354"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4,
+   5
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
