@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn82016419_18780719e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12535,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.891,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 9440,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10553,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6651,
+   "ocr_real_words": 0.815,
+   "ocr_clean": 0.951,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.791,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016419_18780719_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.148,
+    0.555,
+    0.267,
+    0.691
+   ],
+   "ocr_hint": "Following are the market reports tor\ntbe present week: Corn wholesale 20 to\n21 cents; oats, old, 18, new, 15 cents;\nwheat 35 to 55 cents; rye, 20 cents; hogs,\n2",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.53,
+     0.03,
+     0.79,
+     0.369
+    ],
+    "ocr_hint": "245 wintered Texas steers 975 2 75 20 -3m\n2 \" \" heifers 707 2.20\n56 corn fed Texas steers 1,(48 8.22\n48 wintered Texas cows 753 2.1j in some demand; XX. $3.50a3",
+    "distant_cities": [
+     "kansas city",
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00524,
+  "audit": false
+ }
+}
