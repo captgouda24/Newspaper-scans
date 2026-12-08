@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn83040340_18811021e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 1
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83040340_18811021_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.832,
+    0.271,
+    0.951,
+    0.36
+   ],
+   "ocr_hint": "Country Produce",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83040340_18811021_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.087,
+    0.188,
+    0.325,
+    0.334
+   ],
+   "ocr_hint": "Markets, as well as tlie Advertised\nprices of my competitors, I have\nbeen able to give you bargains, and\nthe best quality goods at a very small\nprofit, which, b",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.346,
+     0.665,
+     0.507,
+     0.991
+    ],
+    "ocr_hint": "CATTLE Native Steers $8 25 a 12 W\nCOTTON-Middltm,'. & U2\nFLOUK Good to Choice 7 00 & 9 00\nWHEAT No. 2 Red M 149 151\nCORN-Xo.2 M 64 0 69\nOATS Western Mixed 45 0 ",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
