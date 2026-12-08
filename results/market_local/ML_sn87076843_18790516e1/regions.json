@@ -1,0 +1,86 @@
+{
+ "issue": "ML_sn87076843_18790516e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3323,
+   "ocr_real_words": 0.803,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87057928\\0034058451A\\1914090301\\0010"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2687,
+   "ocr_real_words": 0.89,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87057928\\0034058451A\\1914090301\\0012"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2488,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87057928\\0034058451A\\1914090301\\0014"
+  },
+  {
+   "page_seq": 4,
+   "ocr": false,
+   "note": "OCR unreadable: 'NoneType' object has no attribute 'group'"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18790516_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.031,
+    0.373,
+    0.17,
+    0.513
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nCORRECTED BY KINGSBURY A. WILSON.\nPERRYSBURY O. May 16. 1879.\nWhaat. loOSaga 8r\nVurn V 109 40o rinnr V bl5 60fS8 00\nd aUallad-. .J8,33uo. Oa",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

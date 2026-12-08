@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn84028194_18790215e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12870,
+   "ocr_real_words": 0.95,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_norgay:NOJ_18761104-18800626:ocr:0272"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10386,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.057,
+   "ocr_q": 0.867,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_norgay:NOJ_18761104-18800626:ocr:0273"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 11631,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_norgay:NOJ_18761104-18800626:ocr:0274"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12382,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_norgay:NOJ_18761104-18800626:ocr:0275"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18790215_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.638,
+    0.338,
+    0.754,
+    0.57
+   ],
+   "ocr_hint": "XX White Wheat 5 50\nitv 3 90\nGraham Flour per bbl 5 60\nBuckwheat Flour 5 00 6 50\nCorn Meal, per cwt 1 (Ml\nShorts per cwt 80\nChop Feed per cwt 1 00 White Wheat 9",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18790215_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.639,
+    0.758,
+    0.752,
+    0.868
+   ],
+   "ocr_hint": "Chickens.live weight 1 1\nDucks, live weight 7 7\nTurkeys, live weight 8\nGeese, each 50 60\n\" dressed 7 &\nFeathers\nGeese, first quality perlb..... 55 a 55",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

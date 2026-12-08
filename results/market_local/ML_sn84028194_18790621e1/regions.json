@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn84028194_18790621e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12055,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_norgay:NOJ_18761104-18800626:ocr:0342"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 10807,
+   "ocr_real_words": 0.885,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.074,
+   "ocr_q": 0.875,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_norgay:NOJ_18761104-18800626:ocr:0343"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 10797,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_norgay:NOJ_18761104-18800626:ocr:0344"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13014,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_norgay_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_norgay:NOJ_18761104-18800626:ocr:0345"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84028194_18790621_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.761,
+    0.385,
+    0.874,
+    0.51
+   ],
+   "ocr_hint": "Quotations.\nXX Red Winter 1. .. 4 ou\nXXX Amber ou\nXXX White Wheat 600\nWva 8 00 ....\nGraham Flour per bbl 5 Sp\nCorn Meal, per cwt ' 1 00\nShorts per cwt . 80\nChop",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84028194_18790621_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.763,
+    0.863,
+    0.88,
+    1.0
+   ],
+   "ocr_hint": "ASHTABULA MARKET\nApples, green, per bushel f 40 $ 46\nApples, a neii, pr w\nBeans white, per bushel 1 25 1 w\nButter, per lb 09 10\nCheese, per tt - 06 m 07\nCorn, p",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}

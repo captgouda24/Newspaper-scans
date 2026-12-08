@@ -1,0 +1,132 @@
+{
+ "issue": "ML_sn85026421_18790515e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6850,
+   "ocr_real_words": 0.81,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.809,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:RCP_19051117-19101223:ocr:0120b"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2539,
+   "ocr_real_words": 0.827,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:RCP_19051117-19101223:ocr:0121b"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3133,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19050107-19061229:ocr:0355a"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2752,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19050107-19061229:ocr:0356b"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18790515_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.273,
+    0.77,
+    0.399,
+    0.881
+   ],
+   "ocr_hint": "shade. Keeps 0 horses, 2 oxen, 2 cows.\n8 young cattlo, 3 hogs and poultry; and\nin 1878, raised 4 acres' wheat, I acre\ncorn, 3 acres oats, 2 acres potatoes, 1\nac",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18790515_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.273,
+    0.556,
+    0.399,
+    0.661
+   ],
+   "ocr_hint": "cow, 1 yearling, 1 hog and poultry;\nand hi 1878, raised 2 acres corn (150\nbushels ears), acres buckwheat (50\nbushels), acre potatoes (130 bushels),\n1 acre beans",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18790515_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.6,
+    0.635,
+    0.726,
+    0.874
+   ],
+   "ocr_hint": "PBomnows Pork Mesa flO $10 BOf Lard Lard-6f -\n- iW, t9 60&10. per bbC\nPotTLTar Dressed Chickens 9Ql0ota. per ft\nSum CloTer $3.00(33 65 per bushel. Tim Timothy -",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85026421_18790515_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.394,
+    0.25,
+    0.521,
+    0.398
+   ],
+   "ocr_hint": "Corn 44 bush 60 to CO\nMeal 44 cwt ....1 25 1 60\nChickens dressed 8c to 10c\nFr.4h Itf-pf nor cwt 7 007.8 1)0\nEggs per doz 10 121c\nriasierper uui i o\nButter per l",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
