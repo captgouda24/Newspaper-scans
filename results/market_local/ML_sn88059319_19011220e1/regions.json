@@ -1,0 +1,115 @@
+{
+ "issue": "ML_sn88059319_19011220e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1810,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.041,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1901122001:0655"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8264,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.876,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1901122001:0656"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7976,
+   "ocr_real_words": 0.79,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.772,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1901122001:0657"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4125,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.064,
+   "ocr_q": 0.897,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1901122001:0658"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_19011220_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.182,
+    0.139,
+    0.849,
+    0.587
+   ],
+   "ocr_hint": "Come and inquire. We have the Largest Stock in the City and will give some Very Low Prices\nWHEAT\u2014Dull early but turned strong.\nMay, 19@19%c.\nCORN\u2014Quiet hut Btro",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88059319_19011220_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.206,
+    0.463,
+    0.47,
+    0.674
+   ],
+   "ocr_hint": "late made best small, 10@10*4c.\n2S@29c western at mark, 22@2So southern\nat mark, agC7c.\ngood to prime beeves, $6.26@6.90 fair to\ngood export shipping steers, $6",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   4
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
