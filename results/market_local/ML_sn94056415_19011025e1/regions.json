@@ -1,0 +1,156 @@
+{
+ "issue": "ML_sn94056415_19011025e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4279,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4769,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.974,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5430,
+   "ocr_real_words": 0.961,
+   "ocr_clean": 0.998,
+   "ocr_digits": 0.008,
+   "ocr_q": 0.98,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3437,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3509,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.955,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3837,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.91,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2802,
+   "ocr_real_words": 0.869,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.047,
+   "ocr_q": 0.846,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3662,
+   "ocr_real_words": 0.874,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.87,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn94056415_19011025_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.199,
+    0.305,
+    0.358,
+    0.449
+   ],
+   "ocr_hint": "prices were paid\nCattle Steady choice export and butch butchers -\ners butchers steers 5805640 fair to good 485\n573 stockers and feeders 300450\nwestern fed 475G0",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "box": [
+     0.22,
+     0.019,
+     0.34,
+     0.128
+    ],
+    "ocr_hint": "THE LIVE STOCK MARKET\nnml KauHK City\nSOUTH OMAHA",
+    "distant_cities": [
+     "omaha"
+    ]
+   }
+  ]
+ }
+}
