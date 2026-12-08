@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn96076998_18840821e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4665,
+   "ocr_real_words": 0.722,
+   "ocr_clean": 0.928,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.684,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:RCP_19101230-19141225:ocr:0015b"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3374,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19110106-19121227:ocr:0022a"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2308,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19110106-19121227:ocr:0023a"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5405,
+   "ocr_real_words": 0.69,
+   "ocr_clean": 0.9,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.634,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19110106-19121227:ocr:0024a"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076998_18840821_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.815,
+    0.699,
+    0.956,
+    0.831
+   ],
+   "ocr_hint": "THE MARKETS.\nLTVn fcTOCK-Cattl'vr-. r.r In m 1 ViV '\nr-heep 4 0J (.4 6 25\nHon SO) U A 40 .\nFLOl K-!ood to choice...... a .0 ty 20\nPatents. 5 h 64 6 ;u\nWHKAT-No.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn96076998_18840821_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.053,
+    0.099,
+    0.191,
+    0.23
+   ],
+   "ocr_hint": "Corrected Weekly. 1\nOit V. hit. v-r IuikI.oI. 4'1 centa.\nMlX I OllU jvfl-hllsllfl, (fllttf.\nllav. No IliiiK.lhy. er ton, $17 00.\n8trw, ier ton. W '\"\nMram ciMtke",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3,
+   4
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}
