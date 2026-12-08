@@ -1,0 +1,145 @@
+{
+ "issue": "ML_sn85026421_18801216e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1589,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19070105-19081226:ocr:0211b"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 3732,
+   "ocr_real_words": 0.319,
+   "ocr_clean": 0.818,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.267,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0456a"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3474,
+   "ocr_real_words": 0.355,
+   "ocr_clean": 0.877,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.318,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0457a"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7355,
+   "ocr_real_words": 0.694,
+   "ocr_clean": 0.894,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.634,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:RCP_19051117-19101223:ocr:0267a"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18801216_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.05,
+    0.589,
+    0.149,
+    0.682
+   ],
+   "ocr_hint": "READY MARKETS,\n; (iOOI) SCHOOLS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18801216_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.267,
+    0.222,
+    0.392,
+    0.397
+   ],
+   "ocr_hint": "FARM PRODUCE\nTaken in\nEXCHANGE FOR GOODS;\nand the best market price paid.\nDo not fail to give mo a call,\nand\nEXAMINE GOODS AND PRICES;\nfor I am determined to pl",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.292,
+     0.171,
+     0.417,
+     0.302
+    ],
+    "ocr_hint": "DETROIT MARKETS.\nFXoca itr paatrv brandaM5 1 (cb fi 25\ntteoonds 421 4 CO\nMinnesota patents. 7 (to 8 Oi\nLkjw aradoe 8 00 (g 8 li\nUye 5 00\nBack wheat,......, & 25",
+    "distant_cities": [
+     "detroit"
+    ]
+   },
+   {
+    "page_seq": 2,
+    "box": [
+     0.294,
+     0.376,
+     0.465,
+     0.532
+    ],
+    "ocr_hint": "Wood t 76(35 per oord. 2\nDETROIT STOCK MARKETS.\nCattle The Christmas trade caused an In\ncrease of 26 c per cwt Good steers and fat oxen\nsold at $3 25 to 93 60 p",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
