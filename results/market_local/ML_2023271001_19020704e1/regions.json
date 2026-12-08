@@ -1,0 +1,174 @@
+{
+ "issue": "ML_2023271001_19020704e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1988,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4560,
+   "ocr_real_words": 0.96,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.965,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3907,
+   "ocr_real_words": 0.974,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.988,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3063,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3366,
+   "ocr_real_words": 0.939,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4529,
+   "ocr_real_words": 0.963,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3619,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2023271001_19020704_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.488,
+    0.3,
+    0.649,
+    0.471
+   ],
+   "ocr_hint": "$7.35*1 S.20: fair to koo.1, $5.0O1i7.:D; Stock Stockers -\ners Stockers and feeders, $2.70*15.50; western fed\nsteers, JTi.inyiiii.30; Texas and Indian\nsteers, $",
+   "distant_hint": false
+  },
+  {
+   "page_id": "2023271001_19020704_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.49,
+    0.015,
+    0.65,
+    0.13
+   ],
+   "ocr_hint": "THE LIVE STOCK MARKET.\nLatest Quotations from South Omaha\nand Kansas City.\nCATTLE\u2014The market was In much the\nsame condition it has teen the entire",
+   "distant_hint": true
+  },
+  {
+   "page_id": "2023271001_19020704_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.501,
+    0.73,
+    0.724,
+    0.889
+   ],
+   "ocr_hint": "live stock, the census returns of which are at hand giv giving -\ning giving details, the following table may be interesting:\nHorses. 636.995 8C3.939 22(1.944\nCa",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   5
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}
