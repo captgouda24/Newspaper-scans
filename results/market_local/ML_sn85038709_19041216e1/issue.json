@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85038709_19041216e1",
+ "pages_checked": [3],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [
+   3
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Zooms for regions on p.2 and p.6 failed (HTTP 404): their iiif_base in regions.json points to another paper's batch (sn86061215, 1914), so the page mapping looks wrong and they need a re-fetch. From the OCR hint, the p.2 region is a DETROIT grain market (distant). The p.6 hint 'Produce Co.' could be a local dealer. Page 3 (no OCR) overview checked: no market report on it."
+}
