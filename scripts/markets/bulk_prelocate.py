@@ -8,8 +8,10 @@ Why: the per-issue route needs one loc.gov JSON lookup per issue (limit 20 a min
 caps one machine at about 15 issues a minute. LoC also publishes each batch's OCR as one file
 (https://chroniclingamerica.loc.gov/data/ocr/<batch>.tar.bz2: every page's ALTO, with the page image's file name).
 One download covers thousands of issues. From the ALTO this script finds the market-like regions exactly as
-prelocate.py does, and builds each page's IIIF image address from the ALTO's <fileName>, so readers can fetch zooms
-without the JSON lookup too.
+prelocate.py does, and gives each page its IIIF image address, so readers can fetch zooms without the JSON lookup
+too: the tar names pages only by lccn/date/edition/seq, so the image file comes from the batch's bag manifest (one more
+request), matching the checksum of each ocr.xml to the batch's data/<lccn>/<reel>/<dateed>/<NNNN>.xml
+(fix_bulk_iiif.assign). The ALTO <fileName> used before 2026-12-08 was usually a producer's internal path, not the file.
 
 Output, per batch: market_local/bulk_regions/<batch>.jsonl.gz in the Hugging Face dataset captgouda24/newspaper-ads-data
 (public domain OCR-derived data), one line per issue of our index:
@@ -20,13 +22,14 @@ The ocr_* page fields (OCR quality, scripts/markets/ocr_quality.py, against the 
 data/raw/ca_titles.csv) were added 2026-12-08; files made before then lack them.
 Batches already uploaded are skipped. Progress: work/bulk/log.txt. The tar file is deleted after each batch.
 """
-import argparse, collections, csv, gzip, io, json, os, re, shutil, subprocess, sys, tarfile, time
+import argparse, collections, csv, gzip, hashlib, io, json, os, re, shutil, subprocess, sys, tarfile, time
 from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.append(os.path.dirname(HERE))   # for loc_rate; appended so scripts/queue.py cannot shadow the stdlib
 import prelocate  # noqa: E402
+import fix_bulk_iiif  # noqa: E402
 import loc_rate  # noqa: E402
 
 ROOT = Path(HERE).parents[1]
@@ -83,47 +86,53 @@ def process(batch, issues):
         return None
     mb = tf.stat().st_size / 1e6
     t_dl = time.time() - t0
+    man = fix_bulk_iiif.manifest(batch)      # page -> image file (one request); None: addresses are resolved later
+    hashes = {}
     pages = collections.defaultdict(dict)    # issue id -> {seq: (summary, regions)}
     tmp = WORK / "page.xml"
     with tarfile.open(tf, "r:bz2") as tar:
         for m in tar:
-            mm = re.match(r"(sn\w+)/(\d{4})/(\d\d)/(\d\d)/ed-(\d+)/seq-(\d+)/ocr\.xml$", m.name)
+            mm = re.match(r"(\w+)/(\d{4})/(\d\d)/(\d\d)/ed-(\d+)/seq-(\d+)/ocr\.xml$", m.name)
             if not mm:
                 continue
             lccn, y, mo, d, ed, seq = mm.groups()
             tid = f"ML_{lccn}_{y}{mo}{d}e{int(ed)}"
             if tid not in issues:
                 continue
-            tmp.write_bytes(tar.extractfile(m).read())
+            raw = tar.extractfile(m).read()
+            tmp.write_bytes(raw)
             seq = int(seq)
+            if man:
+                hashes[(tid, seq)] = hashlib.new(man[0], raw).hexdigest()
             p = {"page_id": f"{lccn}_{y}{mo}{d}_e{int(ed)}_s{seq:02d}", "page_seq": seq, "lccn": lccn}
             try:
                 pg, rs = prelocate.page_regions(str(tmp), p)
-                head = tmp.read_bytes()[:4000].decode("utf-8", "replace")
-                fn = re.search(r"<fileName>([^<]+)\.(?:tif|jp2)</fileName>", head)
-                if fn:
-                    pg["iiif_base"] = ("https://tile.loc.gov/image-services/iiif/service:ndnp:" + awardee(batch) +
-                                       ":batch_" + batch + ":data:" + fn.group(1).replace("/", ":"))
             except Exception as e:
                 pg, rs = {"page_seq": seq, "ocr": False, "note": f"OCR unreadable: {e}"}, []
             pages[tid][seq] = (pg, rs)
     tf.unlink()
     out = WORK / f"{batch}.jsonl.gz"
     n_reg = 0
+    recs = []
+    for tid, row in issues.items():
+        got = pages.get(tid, {})
+        n = int(row["n_pages"])
+        pl, regs, no = [], [], []
+        for s in range(1, n + 1):
+            if s in got:
+                pl.append(got[s][0]); regs += got[s][1]
+                if not got[s][0].get("ocr"):
+                    no.append(s)
+            else:
+                pl.append({"page_seq": s, "ocr": False, "note": "no OCR in the bulk file"}); no.append(s)
+        n_reg += len(regs)
+        recs.append({"issue": tid, "pages": pl, "regions": regs, "pages_without_ocr": no})
+    if man:
+        fixed, left, _ = fix_bulk_iiif.assign(batch, recs, hashes, man)
+        log(f"{batch}: IIIF addresses for {fixed} pages, {left} without")
     with gzip.open(out, "wt") as f:
-        for tid, row in issues.items():
-            got = pages.get(tid, {})
-            n = int(row["n_pages"])
-            pl, regs, no = [], [], []
-            for s in range(1, n + 1):
-                if s in got:
-                    pl.append(got[s][0]); regs += got[s][1]
-                    if not got[s][0].get("ocr"):
-                        no.append(s)
-                else:
-                    pl.append({"page_seq": s, "ocr": False, "note": "no OCR in the bulk file"}); no.append(s)
-            n_reg += len(regs)
-            f.write(json.dumps({"issue": tid, "pages": pl, "regions": regs, "pages_without_ocr": no}) + "\n")
+        for rec in recs:
+            f.write(json.dumps(rec) + "\n")
     from huggingface_hub import HfApi
     for k in range(4):
         try:

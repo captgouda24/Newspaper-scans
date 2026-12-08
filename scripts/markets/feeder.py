@@ -596,7 +596,8 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
         if rec:      # pre-located from the bulk OCR: no loc.gov request at all; zooms use the IIIF address directly
             # Bulk OCR files from most batches carry a producer's internal path in the ALTO <fileName>, which makes an
             # IIIF address that 404s (e.g. "...:data::mnt:...:ocr:0605"). Use only well-formed addresses; otherwise
-            # the page keeps its own address from the index and is resolved as usual.
+            # the page keeps its own address from the index and is resolved as usual. Files made that way are repaired
+            # by scripts/markets/fix_bulk_iiif.py (rerun it when new ones arrive); bulk_prelocate.py now writes good ones.
             bases = {pg["page_seq"]: pg.get("iiif_base") for pg in rec["pages"] if GOOD_IIIF.search(pg.get("iiif_base") or "")}
             for pg in prm["pages"]:
                 if bases.get(pg["page_seq"]):
