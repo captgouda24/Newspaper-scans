@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t8\nR\t8\t0.26 0.73 0.87 0.55\tL\tHogs and Cattle\t[not specified]\t\tBought and highest market prices paid\t\n\tsection\tcommodity_text\tgrade_text\tprice_text\tper_text\tside b/s/u\tlegible 1/0\nN\tThe report is a business advertisement for C. H. Walters, not a market report.",
+ "usage": {
+  "prompt_tokens": 1160,
+  "completion_tokens": 102,
+  "total_tokens": 1262,
+  "cost": 0.00010568,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00010568,
+   "upstream_inference_prompt_cost": 8.12e-05,
+   "upstream_inference_completions_cost": 2.448e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 5.43,
+ "cost": 0.00010568,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_2010270504_19150528e1_R",
+ "extra": {}
+}

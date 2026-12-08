@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.404 0.64 0.561 1.0\tD\tCHICAGO GRAIN\tChicago\t1896-08-28\tLocal News\tnote\n\t\tWheat\tNo. 2\t55@60\tper bu\tb\t1\n\t\tCorn\tNo. 2\t58@62\tper bu\tb\t1\n\t\tOats\tNo. 2\t38@41\tper bu\tb\t1\n\t\tRibs-Sept.\t$3.15\tper lb\tb\t1\n\t\tCash quotations: No. 2 red wheat, 60c; No. 2 2.20a, 10c. 2 spring, 50c; No. 3 3.2c.\nN\tThe report mentions a new low record for corn and wheat.",
+ "usage": {
+  "prompt_tokens": 1149,
+  "completion_tokens": 204,
+  "total_tokens": 1353,
+  "cost": 7.785e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 7.785e-05,
+   "upstream_inference_prompt_cost": 5.745e-05,
+   "upstream_inference_completions_cost": 2.04e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 6.14,
+ "cost": 7.785e-05,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_2010270504_18960828e1",
+ "extra": {}
+}

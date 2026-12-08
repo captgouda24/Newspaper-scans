@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.06 0.70 0.18 0.84\tL\tMARKETS.\tWhite Cloud\tNot printed\tWhite Cloud. St. Joseph. St. Louis.\tWhite Cloud column transcribed; St. Joseph and St. Louis columns not transcribed as they are not local\n\t\tWheat\t\t50@80\t\t\tu\t1\n\t\tCorn\t\t35\t\t\tu\t1\n\t\tOats\t\t25@30\t\t\tu\t1\n\t\tBarley\t\t65@80\t\t\tu\t1\n\t\tPotatoes\t\t20\t\t\tu\t1\n\t\tFlour\t\t2.25@3.00\tper ?100\t\tu\t1\n\t\tLard\t\t20\t\t\tu\t1\n\t\tButter\t\t25\t\t\tu\t1\n\t\tEggs\t\t25\tper ? doz.\t\tu\t1\n\t\tHides, flint\t\t15\tper ? lb\t\tu\t1\n\t\tSalt\t\t4.50\tper ? bbl.\t\tu\t1\n\t\tSugar\t\t14@20\tper ? lb\t\tu\t1\n\t\tCoffee\t\t25@28\t\t\tu\t1\n\t\tWool, washed\t\t35@50\t\t\tu\t1\n\t\tDried Apples\t\t12½\t\t\tu\t1\n\t\tDried Peaches\t\t15\t\t\tu\t1\n\t\tFence Wire\t\t9½\t\t\tu\t1\n\t\tFence Nails\t\t6.00\tper ? keg\t\tu\t1\n\t\tLumber\t\t1.75\tper ? 100 ft.\t\tu\t1\n\t\tHogs\t\t7.50\tper ? 100 gross\t\tu\t1\nN\tThe MARKETS table has three columns: White Cloud (local, transcribed), St. Joseph and St. Louis (not local, not transcribed). Price-per units shown as ? where the printed unit symbol is unclear. Wheat, corn, and other rows have no printed unit. Bacon and Hams have no White Cloud price printed. Table has no date line.",
+ "usage": {
+  "prompt_tokens": 2460,
+  "completion_tokens": 2850,
+  "total_tokens": 5310,
+  "cost": 0.001671,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.001671,
+   "upstream_inference_prompt_cost": 0.000246,
+   "upstream_inference_completions_cost": 0.001425
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2298,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 13.13,
+ "cost": 0.001671,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn82015486_18700113e1",
+ "extra": {}
+}

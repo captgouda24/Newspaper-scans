@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.496 0.729 0.674 0.961\tL\tHogs and Cattle\tBought and highest market prices paid\t\tDR. J. S. TWINEM, Physician and Surgeon.\t\tNote: The heading \"Hogs and Cattle\" and the phrase \"Bought and highest market prices paid\" indicate a local market report for livestock. The context of the ad and the mention of local prices suggest this is a local market report.\n\t\tHogs\t\t1.25\tper cwt\tb\t1\n\t\tCattle\t\t1.50\tper cwt\tb\t1\nN\tNote: The ad is for a local livestock market report by C. H. Walters, with prices for hogs and cattle. The prices are clearly listed as buying prices. The market is local to the town where the newspaper is published, as indicated by the local phone numbers and address.",
+ "usage": {
+  "prompt_tokens": 1653,
+  "completion_tokens": 208,
+  "total_tokens": 1861,
+  "cost": 0.00037275,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00037275,
+   "upstream_inference_prompt_cost": 0.00024795,
+   "upstream_inference_completions_cost": 0.0001248
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 4.52,
+ "cost": 0.00037275,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_2010270504_19150528e1_R",
+ "extra": {}
+}

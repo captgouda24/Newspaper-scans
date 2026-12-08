@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.06 0.58 0.33 0.85\tD\tChicago Livestock\tChicago\tJan. 5.\t\nR\t6\t0.06 0.65 0.33 0.99\tL\tLOCAL MARKETS.\t\t\n\tFARM PRODUCE\tAPPLES\t\t1.20@1.30\tper bushel\tu\t1\n\tFARM PRODUCE\tBEANS—Hand-picked\t\t1.50\tper bushel\tu\t1\n\tFARM PRODUCE\tBEETS\t\t35@40c\tper bushel\tu\t1\n\tFARM PRODUCE\tBUTTER—Dairy\t\t18@20c\tper pound\tu\t1\n\tFARM PRODUCE\tBUTTER—prime, extra creamery\t\t30c\tper bushel\tu\t1\n\tFARM PRODUCE\tCARROTS\t\t30c\tper bushel\tu\t1\n\tFARM PRODUCE\tCELERY\t\t18@20c\tper dozen stalks\tu\t1\n\tFARM PRODUCE\tCABBAGE\t\t50@75c\tper doz\tu\t1\n\tFARM PRODUCE\tCHEESE\t\t11@13c\tper pound\tu\t1\n\tFARM PRODUCE\tEGGS—Fancy white\t\t14c\tper dozen\tu\t1\n\tFARM PRODUCE\tEGGS—Honey\t\t14c\tper pound\tu\t1\n\tFARM PRODUCE\tLETTUCE—Hot-house\t\t15c\tper pound\tu\t1\n\tFARM PRODUCE\tONIONS\t\t35@50c\tper bushel\tu\t1\n\tFARM PRODUCE\tPOTATOES\t\t45@50c\tper bushel\tu\t1\n\tFARM PRODUCE\tPARSLEY\t\t20c\tper dozen\tu\t1\n\tFARM PRODUCE\tPARSNIPS\t\t50c\tper bushel\tu\t1\n\tFARM PRODUCE\tSPINACH\t\t40@50c\tper pound\tu\t1\n\tFARM PRODUCE\tSQUASHES\t\t1@20c\tper pound\tu\t1\n\tFARM PRODUCE\tVEGETABLE OYSTERS\t\t20@25c\tper dozen bunches\tu\t1\n\tFARM PRODUCE\tPLANT—10c\tper pound\tu\t1\n\tFARM PRODUCE\tMUSHROOMS\t\t50c\tper dozen\tu\t1\n\tFARM PRODUCE\tGREENS Onions\t\t18@20c\tper dozen bunches\tu\t1\nR\t6\t0.06 0.65 0.33 0.99\tD\tDetroit Grain\tDetroit\tJan. 5.\t\nN\tLocal markets are prices to retailers.",
+ "usage": {
+  "prompt_tokens": 1479,
+  "completion_tokens": 664,
+  "total_tokens": 2143,
+  "cost": 0.000410635,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000410635,
+   "upstream_inference_prompt_cost": 0.000184875,
+   "upstream_inference_completions_cost": 0.00022576
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 3.52,
+ "cost": 0.000410635,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn83016672_18940106e1",
+ "extra": {}
+}

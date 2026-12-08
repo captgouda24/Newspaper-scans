@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "```\nP\t6 6 6\n\nR\t6\t0.679 0.535 0.975 0.91\tD\tRANGES OF PRICES ON STOCKS\tChicago\tAug. 31\tFurnished by J. C. Goings, Commission Merchant\tnote: distant hint (city name visible)\nR\t6\t0.820 0.470 0.970 0.530\tL\tCOTTON MARKET\tNew York\tAug. 31\tSpot cotton closed dull; middling uplands, 9¢c; do gulf, 9¢c. Sales, 4,235 bales.\n\t\tCOTTON\t\t9¢c\t\tper bale\tb\t1\nR\t6\t0.820 0.470 0.970 0.530\tL\tBUTTER MARKET\tNew York\tAug. 31\tBarely steady; creamery, 18@22c; factory, 14@17c.\n\t\tCREAMERY BUTTER\t18-22c\tper lb\ts\t1\n\t\tFACTORY BUTTER\t14-17c\tper lb\ts\t1\n\nR\t6\t0.69 0.63 0.83 0.96\tL\tTOPEKA HIDE MARKET\tTopeka\tAug. 31\tBased on Chicago and Boston quotations\n\t\tGREEN SALT CURED\t6¢c\t\tper lb\tb\t1\n\t\tGREEN 1 TALLOW\t3¢c\t\tper lb\tb\t1\n\t\tGREEN-SALT HALF CURED\t5¢c\t\tper lb\tb\t1\n\nR\t6\t0.06 0.70 0.18 0.84\tL\tTOPEKA MARKETS\tTopeka\tAug. 31\tCorrected weekly by J. C. Goings\n\t\tCOWS\t$3.00\t\tper head\tb\t1\n\t\tHEIFERS\t$3.00@3.15\tper head\tb\t1\n\t\tHOGGS LIGHT\t$4.70\tper head\tb\t1\n\t\tHOGGS MEDIUM AND HEAVY\t$4.70@4.85\tper head\tb\t1\n\t\tNO. 2 WHEAT\t$3.00\tper bu\tb\t1\n\t\tNO. 2 MIXED CORN\t34¢c\tper bu\tb\t1\n\t\tNO. 2 WHITE CORN\t35¢c\tper bu\tb\t1\n\t\tNO. 2 OATS\t24¢c\tper bu\tb\t1\n\t\tHAY\t$5.00\tper ton\tb\t1\n\t\tEGGS\t12 cents\tper dozen\tb\t1\n\t\tCHICKENS\t6½ cents\tper dozen\tb\t1\n\t\tBUTTER\t16 cents\tper lb\tb\t1\nN\tMarket Gossip details and distant market notes are excluded as they are not local prices.\n```",
+ "usage": {
+  "prompt_tokens": 4723,
+  "completion_tokens": 733,
+  "total_tokens": 5456,
+  "cost": 0.000488,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000488,
+   "upstream_inference_prompt_cost": 0.0004147,
+   "upstream_inference_completions_cost": 7.33e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 3.92,
+ "cost": 0.000488,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn82016014_19000831e1",
+ "extra": {}
+}

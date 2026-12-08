@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t6 6 6\n\nR\t6\t0.014 0.106 0.444 0.627\tD\tHigher Cables Help the Price\t\t\tdistant: true\nR\t6\t0.147 0.732 0.314 1.000\tD\tNew York Money Market\tNew York\tOct. 15\t\t\tnote: distant hint (New York)\nR\t6\t0.150 0.040 0.450 0.980\tD\tRange of Prices on Stocks\t\t\tdistant hint (New York)\n\n---\nR\t6\t0.014 0.106 0.444 0.627\tL\tTOPEKA MARKET.\tTopeka\tOct. 15\t\tLocal: Topeka is a regional market for local produce\n\t\tHEAVY HOGS\t\t$5.15@5.55\n\t\tHEAVY HOGS\t\t5.10@5.20\n\t\tLIGHT HOGS\t\t5.35@5.45\n\t\tSTEERS\t\t$3.50@4.25\n\t\tCOWS AND HEIFERS\t3.00@3.50\n\t\tCOWS\t\t2.50@2.73\n\t\tHEIFERS\t\t2.50@3.25\n\t\tVEAL CALVES\t\t2.50@3.25\n\t\tNO. 2 WHEAT\t\t65¢\n\t\tNO. 3 WHEAT\t\t62¢@63¢\n\t\tWHITE CORN\t\t38¢\n\t\tYELLOW AND MIXED CORN\t39¢\n\t\tNO. 2 OATS\t\t29¢\n\t\tNO. 3 OATS\t\t29¢\n\t\tFRUITS AND VEGETABLES\t(California peaches, per box: $1.10; Colorado peaches, per box: $0.90)\n\nN\tFruits and vegetables prices are regional, but Topeka is local enough to be included as local market prices for nearby produce.",
+ "usage": {
+  "prompt_tokens": 5097,
+  "completion_tokens": 521,
+  "total_tokens": 5618,
+  "cost": 0.0005042,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005042,
+   "upstream_inference_prompt_cost": 0.0004521,
+   "upstream_inference_completions_cost": 5.21e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 2.84,
+ "cost": 0.0005042,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn82016014_19031015e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.404 0.64 0.561 1.00\tL\tPRICES STILL GOING DOWN.\nR\t2\t0.404 0.64 0.561 1.00\tL\tCHICAGO, Aug. 26.—WHEAT—Sept., 56¢@59¢; May, 25¢; Sept., 21¢@21½¢; May, 25¢.\n\t\tWheat\tNo grade\t56@59¢\tper bu\tb\t1\n\t\tWheat\tMay\t25¢\tper bu\tb\t1\n\t\tWheat\tSept.\t21@21.5¢\tper bu\tb\t1\nR\t2\t0.404 0.64 0.561 1.00\tL\tCORN—Sept., 16¢; May, 17¢@17½¢; Sept., 16c.\n\t\tCorn\tNo grade\t16¢\tper bu\tb\t1\n\t\tCorn\tMay\t17@17.5¢\tper bu\tb\t1\n\t\tCorn\tSept.\t16¢\tper bu\tb\t1\nR\t2\t0.404 0.64 0.561 1.00\tL\tOATS—Sept., 16c; May, 17¢@17½¢.\n\t\tOats\tNo grade\t16¢\tper bu\tb\t1\n\t\tOats\tMay\t17@17.5¢\tper bu\tb\t1\nR\t2\t0.404 0.64 0.561 1.00\tL\tPORK—Sept., $4.42½; Jan., $6.77½.\n\t\tPork\tNo grade\t4.425\tper lb\tb\t1\n\t\tPork\tJan\t6.775\tper lb\tb\t1\nR\t2\t0.404 0.64 0.561 1.00\tL\tLARD—Sept., $3.32½; Jan., $3.72½.\n\t\tLard\tNo grade\t3.325\tper lb\tb\t1\n\t\tLard\tJan\t3.725\tper lb\tb\t1\nR\t2\t0.404 0.64 0.561 1.00\tL\tRIBS—Sept., $3.15; Jan., $3.44½.\n\t\tRibs\tNo grade\t3.15\tper lb\tb\t1\n\t\tRibs\tJan\t3.445\tper lb\tb\t1\nR\t2\t0.404 0.64 0.561 1.00\tL\tSOUTH OMaha LIVE STOCK.\nR\t2\t0.404 0.64 0.561 1.00\tL\tSOUTH OMaha, Aug. 26.—CATTLE—Receipts, 1,400; strong; native beef steers, $3.44@$4.25; western steers, $2.75@$3.65; Texas steers, $2.00@$2.90; cows and heifers, $2.00@$3.00; canners, $1.50@$2.00; stockers and feeders, 1¢ higher, $2.75@$3.50; calves, $3.00@$5.25; bulls, stages, etc., $1.60@$2.75.\n\t\tCattle\tReceipts\t3.44@4.25\tper head\tb\t0\n\t\tCattle\tWestern steers\t2.75@3.65\tper head\tb\t0\n\t\tCattle\tTexas steers\t2.00@2.90\tper head\tb\t0\n\t\tCattle\tCows and heifers\t2.00@3.00\tper head\tb\t0\n\t\tCattle\tCanners\t1.50@2.00\tper head\tb\t0\n\t\tCattle\tStockers and feeders\t2.75@3.50\tper head\tb\t0\n\t\tCattle\tCalves\t3.00@5.25\tper head\tb\t0\n\t\tCattle\tBulls\t1.60@2.75\tper head\tb\t0\nR\t2\t0.404 0.64 0.561 1.00\tL\tHOGs—Receipts, 3,393; shade lower; heavy, $2.65@$2.81; mixed, $2.79@$2.89; light, $2.81@$2.95; bulk of sales, $2.75@$2.81.\n\t\tHogs\tReceipts\t2.65@2.81\tper head\tb\t0\n\t\tHogs\tMixed\t2.79@2.89\tper head\tb\t0\n\t\tHogs\tLight\t2.81@2.95\tper head\tb\t0\n\t\tHogs\tBulk of sales\t2.75@2.81\tper head\tb\t0\nR\t2\t0.404 0.64 0.561 1.00\tL\tSHEEP—Receipts none; steady; fair to choice natives, $2.40@$3.25; fair to choice westerns, $3.00@$3.65; lambs, $3.00@$5.50.\n\t\tSheep\tNatives\t2.40@3.25\tper head\tb\t0\n\t\tSheep\tWestern fair to choice\t3.00@3.65\tper head\tb\t0\n\t\tSheep\tLambs\t3.00@5.50\tper head\tb\t0\nN\tChicago prices are distant; local livestock prices are transcribed as local (South Omaha).\nN\tSome prices are ambiguous or unclear; \"Receipts\" indicates quantity but not side (buying/selling) explicitly.",
+ "usage": {
+  "prompt_tokens": 1906,
+  "completion_tokens": 1487,
+  "total_tokens": 3393,
+  "cost": 0.0003393,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003393,
+   "upstream_inference_prompt_cost": 0.0001906,
+   "upstream_inference_completions_cost": 0.0001487
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 6.15,
+ "cost": 0.0003393,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_2010270504_18960828e1",
+ "extra": {}
+}

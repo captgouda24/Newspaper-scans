@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.14 0.31 0.95 0.41\tL\tWHITE CLOUD MARKET.\tWhite Cloud\t\t\n\t\tProduce\tWheat\t \t1@51.0\tper bu\ts\t1\n\t\tProduce\tCorn\t \t20@22\tper bu\ts\t1\n\t\tProduce\tOats\t \t \tper bu\ts\t1\n\t\tProduce\tBarley\t \t25a.c.\tper bu\ts\t1\n\t\tProduce\tPotatoes\t \t70a 75c.\tper 100\ts\t1\n\t\tProduce\tFlour\t \t \tper 100\ts\t1\n\t\tProduce\tPeas\tClear sides\t \t12c.\tper bu\ts\t1\n\t\tProduce\tPeas\tHans\t \t12c.\tper bu\ts\t1\n\t\tProduce\tPeas\tLard\t \t12c.\tper bu\ts\t1\n\t\tProduce\tButter\t \t \tper bu\ts\t1\n\t\tProduce\tEggs\t \t \tper doz\ts\t1\n\t\tProduce\tHides\t \t \tper 100\ts\t1\n\t\tProduce\tWool\t \t \tper lb\ts\t1\n\t\tProduce\tGroceries\tSugar\t \t \tper 100\ts\t1\n\t\tProduce\tGroceries\tCoffee\t \t \tper bu\ts\t1\n\t\tProduce\tGroceries\tApples\t \t \tper 100\ts\t1\n\t\tProduce\tGroceries\tPeaches\t \t \tper 100\ts\t1\n\t\tProduce\tChickens\t \t \tper doz\ts\t1\n\t\tProduce\tNails\t \t \tper 100\ts\t1\n\t\tProduce\tCottonwood lumber\t \t18.00@20.00\tper M\ts\t1\n\t\tProduce\tHogs\t \t \tper 100\ts\t1\nR\t3\t0.55 0.65 0.95 0.88\tL\tST. LOUIS MARKET.\tSt. Louis, March 18.\t\t\n\t\tProduce\tFlour\t \t1@39 1@40\tper bu\ts\t1\n\t\tProduce\tWheat\t \t \tper bu\ts\t1\n\t\tProduce\tCorn\t \t \tper bu\ts\t1\n\t\tProduce\tOats\t \t \tper bu\ts\t1\n\t\tProduce\tBarley\t \t \tper bu\ts\t1\n\t\tProduce\tRye\t \t \tper bu\ts\t1\n\t\tProduce\tLard\t \t \tper 100\ts\t1\n\t\tProduce\tHams\t \t \tper 100\ts\t1\n\t\tProduce\tHams\t \t \tper 100\ts\t1\n\t\tProduce\tBulk Meats\t \t \tper 100\ts\t1\n\t\tProduce\tShoulders\t \t \tper 100\ts\t1\n\t\tProduce\tCattle\tQuiet\t \t3 1/2@6 1/2\tper cwt\ts\t1\n\t\tProduce\tHogs\t \t80@4 60\tper 100\ts\t1\nR\t3\t0.19 0.68 0.95 0.84\tD\tCHICAGO MARKET.\tChicago, March 18.\t\t\n\t\tProduce\tFlour\t \t \tper bu\ts\t1\n\t\tProduce\tWheat\t \t \tper bu\ts\t1\n\t\tProduce\tCorn\t \t \tper bu\ts\t1\n\t\tProduce\tOats\t \t \tper bu\ts\t1\n\t\tProduce\tRye\t \t \tper bu\ts\t1\n\t\tProduce\tBarley\t \t \tper bu\ts\t1\n\t\tProduce\tProvisions\t \t \tper 100\ts\t1\n\t\tProduce\tLard\t \t \tper 100\ts\t1\n\t\tProduce\tHams\t \t \tper 100\ts\t1\n\t\tProduce\tHams\t \t \tper 100\ts\t1\n\t\tProduce\tBulk Meats\t \t \tper 100\ts\t1\n\t\tProduce\tShoulders\t \t \tper 100\ts\t1\n\t\tProduce\tHogs\t \t \tper 100\ts\t1\nN\tThe White Cloud market report is local. The St. Louis market is local (nearby town/region). Chicago is distant.",
+ "usage": {
+  "prompt_tokens": 1474,
+  "completion_tokens": 1091,
+  "total_tokens": 2565,
+  "cost": 0.0003631455,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003631455,
+   "upstream_inference_prompt_cost": 0.000112761,
+   "upstream_inference_completions_cost": 0.0002503845
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 14.71,
+ "cost": 0.0003631455,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn82015486_18720321e1",
+ "extra": {}
+}

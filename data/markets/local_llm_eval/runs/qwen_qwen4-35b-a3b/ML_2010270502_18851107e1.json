@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.78 0.69 0.92 0.79\tL\tNORTH PLATTE MARKETS.\tNorth Platte\t\tSelling prices; corrected weekly. North Platte, Neb.\n\tFEED\tCorn\t\t$85@90\tper cwt\ts\t1\n\tFEED\tOats\t\t115@1.10\tper cwt\ts\t1\n\tFEED\tChopped Feed\t\t1.10\tper cwt\ts\t1\n\tFEED\tShorts\t\t1.10\tper cwt\ts\t1\n\tFEED\tBran\t\t85@1.00\tper cwt\ts\t1\n\tFLOUR\tSunbeam\t\t3.50\t\ts\t1\n\tFLOUR\tOther Nebraska brands\t\t2.00@3.50\t\ts\t1\n\tFLOUR\tMinneapolis\t\t4.00\t\ts\t1\n\tPRODUCE\tButter\tFair\t20\t\ts\t1\n\tPRODUCE\tButter\tCreamery\t25\t\ts\t1\n\tPRODUCE\tButter\tCreamery\t50\tper box\ts\t1\n\tPRODUCE\tEggs\t\t25\tper dozen\ts\t1\n\tPRODUCE\tPotatoes\t\t50\tper bushel\ts\t1\n\tPRODUCE\tBeans\t\t2.25\tper bushel\ts\t1\n\tPRODUCE\tCabbage\t\t03\tper lb\ts\t1\n\tPOULTRY\tSpring Chickens\t\t25 to 40c\t\ts\t1\nN\tOnly market report on page; local (paper's town, North Platte, Neb.). No date printed. Distant hint not applicable.",
+ "usage": {
+  "prompt_tokens": 1918,
+  "completion_tokens": 5835,
+  "total_tokens": 7753,
+  "cost": 0.00182722,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00182722,
+   "upstream_inference_prompt_cost": 7.672e-05,
+   "upstream_inference_completions_cost": 0.0017505
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5444,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 17.98,
+ "cost": 0.00182722,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_2010270502_18851107e1",
+ "extra": {}
+}

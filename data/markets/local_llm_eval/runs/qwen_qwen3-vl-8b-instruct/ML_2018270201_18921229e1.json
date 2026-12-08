@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.041 0.169 0.302 0.525\tL\tHARRISON MARKET.\tHarrison\tCorrected every Thursday.\t\n\t\tWheat-per bushel\t\t45@50\tper bu\tu\t1\n\t\tCorn-per bushel\t\t30\tper bu\tu\t1\n\t\tShorts-per hundred lb.\t\t40\tper cwt\tu\t1\n\t\tRan-per hundred lb.\t\t90\tper cwt\tu\t1\n\t\tFeed-chopped-per hundred lb.\t\t1 25\tper cwt\tu\t1\n\t\tPotatoes-per bushel\t\t50\tper bu\tu\t1\n\t\tButter-per lb.\t\t29\tper lb\tu\t1\n\t\tEggs-per doz.\t\t20\tper doz\tu\t1\n\t\tPoultry-per doz.\t\t2 40\tper doz\tu\t1\n\t\tBeans-per lb.\t\t3\tper lb\tu\t1\n\t\tFeul-per ton\t\t4 50\tper ton\tu\t1\n\t\tFeed-per cord\t\t3 50\tper cord\tu\t1\n\t\tLumber-native-per m. ft.\t\t15 00\tper m.ft\tu\t1\nN",
+ "usage": {
+  "prompt_tokens": 2752,
+  "completion_tokens": 301,
+  "total_tokens": 3053,
+  "cost": 0.00082223,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00082223,
+   "upstream_inference_prompt_cost": 0.00059648,
+   "upstream_inference_completions_cost": 0.00022575
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 5.81,
+ "cost": 0.00082223,
+ "error": null,
+ "model": "qwen/qwen3-vl-8b-instruct",
+ "id": "ML_2018270201_18921229e1",
+ "extra": {}
+}

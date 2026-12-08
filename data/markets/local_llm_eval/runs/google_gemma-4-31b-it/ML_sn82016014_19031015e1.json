@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.15 0.11 0.44 0.63\tD\tChicago Livestock Market\tChicago\tOct. 13\t\t\nR\t6\t0.40 0.11 0.45 0.63\tD\tKansas City Grain\tKansas City\tOct. 13\t\t\nR\t6\t0.55 0.11 0.60 0.63\tD\tKansas City Livestock Market\tKansas City\tOct. 13\t\t\nR\t6\t0.60 0.11 0.65 0.63\tD\tKansas City Produce Market\tKansas City\tOct. 15\t\t\nR\t6\t0.65 0.11 0.70 0.63\tD\tSt Louis Livestock Market\tSt Louis\tOct. 13\t\t\nR\t6\t0.70 0.11 0.75 0.63\tD\tChicago Produce Market\tChicago\tOct. 13\t\t\nR\t6\t0.72 0.11 0.78 0.63\tD\tSugar and Grains Market\tNew York\t\t\nR\t6\t0.78 0.15 0.83 0.73\tD\tNew York Butter Market\tNew York\tOct. 15\t\t\nR\t6\t0.80 0.15 0.85 0.73\tD\tCotton Market\tNew York\tOct. 15\t\t\nR\t6\t0.82 0.15 0.87 0.73\tD\tCotton Market\tGalveston\tOct. 15\t\t\nR\t6\t0.84 0.15 0.89 0.73\tD\tWool Market\tSt. Louis\tOct. 15\t\t\nR\t6\t0.85 0.15 0.95 0.73\tL\tTopeka Markets\tTopeka\tOct. 15\t\t\n\t\tHOGS\tMIXED\t5.15@5.65\tper cwt\tu\t1\n\t\tHOGS\tHEAVY\t5.10@5.45\tper cwt\tu\t1\n\t\tHOGS\tLIGHT\t5.35@5.45\tper cwt\tu\t1\n\t\tDRY LOT CATTLE\tSTEERS\t3.50@4.25\tper cwt\tu\t1\n\t\tDRY LOT CATTLE\tCOWS AND HEIFERS\t3.00@3.50\tper cwt\tu\t1\n\t\tGRASS CATTLE\tCOWS\t2.50@2.75\tper cwt\tu\t1\n\t\tGRASS CATTLE\tHEIFERS\t2.50@3.25\tper cwt\tu\t1\n\t\tCALVES\tVEAL CALVES\t2.50@3.25\tper cwt\tu\t1\n\t\tGRAIN\tNO. 2 WHEAT\t65c\tper bu\tu\t1\n\t\tGRAIN\tNO. 3 WHEAT\t62@63c\tper bu\tu\t1\n\t\tGRAIN\tWHITE CORN\t38c\tper bu\tu\t1\n\t\tGRAIN\tYELLOW AND MIXED CORN\t38c\tper bu\tu\t1\n\t\tGRAIN\tNO. 2 OATS\t30c\tper bu\tu\t1\n\t\tGRAIN\tNO. 3 OATS\t23c\tper bu\tu\t1\n\t\tFRUITS AND VEGETABLES\tColorado peaches\tper box\t1.14\t\tu\t1\n\t\tFRUITS AND VEGETABLES\tCalifornia quinces\tper box\t1.60\t\tu\t1",
+ "usage": {
+  "prompt_tokens": 1819,
+  "completion_tokens": 880,
+  "total_tokens": 2699,
+  "cost": 0.00051748,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00051748,
+   "upstream_inference_prompt_cost": 0.00021828,
+   "upstream_inference_completions_cost": 0.0002992
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 3.04,
+ "cost": 0.00051748,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn82016014_19031015e1",
+ "extra": {}
+}

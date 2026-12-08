@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\n\nN\tNo local market prices found in the provided images. The visible content includes non-market articles, tax/statistical data, advertisements, and distant stock market reports (Cincinnati/New York). No \"Local Markets\" or \"Home Markets\" section is present.",
+ "usage": {
+  "prompt_tokens": 6313,
+  "completion_tokens": 60,
+  "total_tokens": 6373,
+  "cost": 0.0005797,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005797,
+   "upstream_inference_prompt_cost": 0.0005737,
+   "upstream_inference_completions_cost": 6e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 1.67,
+ "cost": 0.0005797,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn83035595_18700916e1",
+ "extra": {}
+}

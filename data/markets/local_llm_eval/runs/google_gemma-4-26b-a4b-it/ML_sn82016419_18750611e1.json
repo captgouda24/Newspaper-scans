@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nN\tImages contain retail advertisements for goods (curtains, lamps, groceries, agricultural implements) and estate sale notices, but no market reports for commodities.",
+ "usage": {
+  "prompt_tokens": 1473,
+  "completion_tokens": 36,
+  "total_tokens": 1509,
+  "cost": 9.15705e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.15705e-05,
+   "upstream_inference_prompt_cost": 8.33085e-05,
+   "upstream_inference_completions_cost": 8.262e-06
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 2.06,
+ "cost": 9.15705e-05,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn82016419_18750611e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t13 13 13\n\nR\t13\t0.412 0.615 0.545 0.84\tL\tTHE MARKETS.\tThe Grain Market\tOct. 14\t\t\t[Gate City Leased Wire Service.] CHICAGO\nN\tThis is a distant market report (Chicago) but contains local grain market price details in the \"Local Grain Market\" section on the same page.\n\nL\tKEOKUK, Oct. 10.—\tLocal Grain Market\n\t\tWheat, red No. 2\t\t$0.83\tper bu\tb\t1\n\t\tWheat, red No. 3\t\t$0.81\tper bu\tb\t1\n\t\tWheat, hard No. 2\t\t$0.94\tper bu\tb\t1\n\t\tWhite oats\t\t\t$0.42\tper bu\tb\t1\n\t\tMixed oats\t\t\t$0.40\tper bu\tb\t1\n\t\tCorn\t\t\t\t\t$0.61\tper bu\tb\t1\n\nR\t13\t0.657 0.647 0.96 1.00\tD\tCHICAGO LIVE STOCK\tChicago\tOct. 14\n\t\tBeeves\t\t\t\t$4.85@$8.50\tper head\tb\t1\n\t\tTexas steers\t\t\t$4.15@$6.20\tper head\tb\t1\n\t\tWestern steers\t\t\t$4.25@$6.75\tper head\tb\t1\n\t\tStockers and feeders\t$3.25@$5.75\tper head\tb\t1\n\t\tCows and heifers\t\t$2.00@$6.75\tper head\tb\t1\n\t\tCalves\t\t\t\t$5.50@$9.50\tper head\tb\t1\n\nR\t13\t0.657 0.647 0.96 1.00\tD\tCHICAGO LIVE STOCK\tChicago\tOct. 14\n\t\tHogs, light\t\t\t$5.95@$6.70\tper head\tb\t1\n\t\tHogs, mixed\t\t\t$6.05@$6.75\tper head\tb\t1\n\t\tHogs, heavy\t\t\t$6.00@$6.75\tper head\tb\t1\n\t\tHogs, rough\t\t\t$6.00@$6.20\tper head\tb\t1\n\t\tPigs\t\t\t\t\t$3.75@$5.90\tper head\tb\t1\n\t\tBulk of sales\t\t\t$6.35@$6.65\tper head\tb\t1\n\nR\t13\t0.657 0.647 0.96 1.00\tD\tCHICAGO LIVE STOCK\tChicago\tOct. 14\n\t\tSheep, native\t\t\t$2.25@$4.00\tper head\tb\t1\n\t\tSheep, western\t\t\t$2.75@$4.00\tper head\tb\t1\n\t\tYearlings\t\t\t\t$3.75@$4.55\tper head\tb\t1\n\t\tSheep, native lambs\t$4.00@$5.90\tper head\tb\t1\n\t\tSheep, western lambs\t$4.00@$6.10\tper head\tb\t1\n\nR\t13\t0.657 0.647 0.96 1.00\tD\tST. LOUIS HAY MARKET\tSt. Louis\tOct. 14\n\t\tNew timothy\t\t\t$18.00-$23.00\tper ton\tb\t0\n\t\tMixed, new clover\t\t$17.00-$17.50\tper ton\tb\t0\n\t\tNew clover\t\t\t\t$15.00-$17.00\tper ton\tb\t0\n\nR\t13\t0.657 0.647 0.96 1.00\tD\tKEOKUK LIVE STOCK\tKeokuk\tOct. 10\n\t\tHogs (Good butchers)\t$5.75\tper head\ts\t1\n\t\tSheep (Butchers)\t\t$8.50@$4.00\tper head\ts\t1\n\t\tLambs\t\t\t\t\t$6.00-$6.50\tper head\ts\t1\n\t\tCalves\t\t\t\t\t$5.00-$6.00\tper head\ts\t1\n\nN\tThe distant Chicago and St. Louis sections contain live stock and hay market prices, while the local grain market prices are from Keokuk. The Keokuk live stock prices are also noted as local but are from a separate report.",
+ "usage": {
+  "prompt_tokens": 5227,
+  "completion_tokens": 1135,
+  "total_tokens": 6362,
+  "cost": 0.0005786,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0005786,
+   "upstream_inference_prompt_cost": 0.0004651,
+   "upstream_inference_completions_cost": 0.0001135
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 5.06,
+ "cost": 0.0005786,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn83025182_19111015e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t5\t0.768 0.578 0.959 0.8\tL\tOSKALOOSA MARKETS.\tOskaloosa\tCorrected Wednesday\t\t\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\nR\t8\t0.67 0.577 0.993 0.811\tD\tCHICAGO GRAIN\tChicago\t\t\t\nN\n",
+ "usage": {
+  "prompt_tokens": 2110,
+  "completion_tokens": 110,
+  "total_tokens": 2220,
+  "cost": 0.00017475,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00017475,
+   "upstream_inference_prompt_cost": 0.00015825,
+   "upstream_inference_completions_cost": 1.65e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 1.63,
+ "cost": 0.00017475,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_sn82015854_18750812e1",
+ "extra": {}
+}

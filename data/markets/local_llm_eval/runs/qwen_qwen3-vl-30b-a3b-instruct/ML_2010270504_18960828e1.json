@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.404 0.64 0.561 1.0\tD\tCHICAGO GRAIN\tChicago\tSept. 26, 1896\tPrices Still Going Down.\tCorn Makes a New Low Record and Wheat Drops Half a Cent.\t\nR\t1\t0.404 0.64 0.561 1.0\tD\tSOUTH OMAHA LIVE STOCK\tSouth Omaha\tAug. 26\tReceipts, 1,400; stronger, native beef steers, $3.40@4.25; western steers, $2.75@3.65; Texas steers, $2.00@2.90; cows and heifers, $2.00@3.00; canners, $1.50@2.00; stockers and feeders, 1c higher, $2.75@3.50; calves, $3.00@5.25; bulls, stags, etc., $1.60@2.75.\tHOGS—Receipts, 3,300; shade lower, heavy, $2.65@2.91; mixed, $2.70@2.80; light, $2.80@2.93; bulk of sales, $2.75@2.8.\tSHEEP—Receipts none; steady; fair to choice natives, $2.65@3.25; fair to choice westerns, $2.40@3.40; common and stock sheep, $2.00@2.65; lambs, $3.00@5.50.\t\nR\t1\t0.404 0.64 0.561 1.0\tD\tCHICAGO LIVE STOCK\tChicago\tAug. 26\tReceipts, 25,000; active, light firm, others steady to 5c lower; light, $3.25@3.60; mixed, $2.90@3.51; heavy, $2.60@3.80; rough, $2.60@2.80.\tCATTLE—Receipts, 15,000; natives steady to a shade higher, others unchanged; beeves, $3.10@4.80; cows and heifers, $1.20@3.90; Texas steers, $2.70@3.25; westerns, $2.70@3.85; stockers and feeders, $2.50@3.65.\tSHEEP—Receipts, 12,000; steady to stronger.\t\nN\tNo local market reports. All market reports are distant (Chicago, South Omaha).",
+ "usage": {
+  "prompt_tokens": 1608,
+  "completion_tokens": 652,
+  "total_tokens": 2260,
+  "cost": 0.0006324,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006324,
+   "upstream_inference_prompt_cost": 0.0002412,
+   "upstream_inference_completions_cost": 0.0003912
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 10.42,
+ "cost": 0.0006324,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_2010270504_18960828e1",
+ "extra": {}
+}

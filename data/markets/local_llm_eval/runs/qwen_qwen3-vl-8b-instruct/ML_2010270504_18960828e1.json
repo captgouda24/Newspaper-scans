@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.404 0.64 0.561 1.0\tD\tPRICES STILL GOING DOWN.\tChicago\tSept. 20\tChicago\tChicago grain market report; mentions \"Chicago Live Stock\" and \"South Omaha Live Stock\" but the main heading is for Chicago prices; \"Chicago\" is a big city; distant hint in OCR; confirmed as distant.\nN\tChicago is a big city; distant report; no local market prices transcribed.\nR\t2\t0.561 0.64 0.701 0.84\tL\tSOUTH OMAHA LIVE STOCK.\tSouth Omaha\tAug. 26\t\tSouth Omaha is a local market town; \"Live Stock\" report; local.\n\t\tWheat\tNo. 2\t60c\tper bu\tb\t1\n\t\tOats\tNo. 2\t16c\tper bu\tb\t1\n\t\tCorn\tNo. 2\t16c\tper bu\tb\t1\nR\t2\t0.701 0.64 0.84 0.84\tL\tCHICAGO LIVE STOCK.\tChicago\tAug. 26\t\tChicago is a big city; but this is a local report for Chicago; \"Chicago Live Stock\" is a local market report; local.\n\t\tHogs\theavy\t$2.60\tper cwt\tb\t1\n\t\tHogs\tlight\t$2.80\tper cwt\tb\t1\n\t\tHogs\tmixed\t$2.90\tper cwt\tb\t1\n\t\tHogs\tactive\t$3.25\tper cwt\tb\t1\n\t\tHogs\trough\t$2.60\tper cwt\tb\t1\n\t\tCattle\tnatives\t$3.10\tper cwt\tb\t1\n\t\tCattle\tcows and heifers\t$1.20\tper cwt\tb\t1\n\t\tCattle\twesterns\t$2.70\tper cwt\tb\t1\n\t\tSheep\tcommon and stock sheep\t$2.00\tper cwt\tb\t1\n\t\tSheep\tlambs\t$3.00\tper cwt\tb\t1",
+ "usage": {
+  "prompt_tokens": 1608,
+  "completion_tokens": 496,
+  "total_tokens": 2104,
+  "cost": 0.00068248,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00068248,
+   "upstream_inference_prompt_cost": 0.00031048,
+   "upstream_inference_completions_cost": 0.000372
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 8.35,
+ "cost": 0.00068248,
+ "error": null,
+ "model": "qwen/qwen3-vl-8b-instruct",
+ "id": "ML_2010270504_18960828e1",
+ "extra": {}
+}

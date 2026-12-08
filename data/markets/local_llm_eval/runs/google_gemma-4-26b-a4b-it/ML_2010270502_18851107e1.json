@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.41 0.61 0.82 0.70\tL\tNORTH PLATTE MARKETS.\tNorth Platte\t\tSELLING PRICE. CORRECTED WEEKLY.\n\t\tFEED.\tCorn, per cwt.\t\t$85@90\tper cwt\ts\t1\n\t\tFEED.\tOats,\t\t115@1.10\tper cwt\ts\t1\n\t\tFEED.\tChopped Feed, per cwt.\t\t1.10\tper cwt\ts\t1\n\t\tFEED.\tShorts, per cwt.\t\t1.10\tper cwt\ts\t1\n\t\tFEED.\tBran,\t\t.85@1.00\tper cwt\ts\t1\n\t\tFLOUR.\tSunbeam,\t\t3.50\tper unit\ts\t1\n\t\tFLOUR.\tOther Nebraska brands,\t\t2.00@3.50\tper unit\ts\t1\n\t\tFLOUR.\tMinneapolis,\t\t4.00\tper unit\ts\t1\n\t\tPRODUCE.\tBUTTER—Fair,\t\t20\tper unit\ts\t1\n\t\tPRODUCE.\tBUTTER—Creamery,\t\t30\tper unit\ts\t1\n\t\tPRODUCE.\tBUTTER—Creamery, per box,\t\t50\tper box\ts\t1\n\t\tPRODUCE.\tEggs, per dozen,\t\t25\tper dozen\ts\t1\n\t\tPRODUCE.\tPotatoes, per bushel,\t\t50\tper bushel\ts\t1\n\t\tPRODUCE.\tBeans, per bushel,\t\t2.25\tper bushel\ts\t1\n\t\tPRODUCE.\tCabbage, per lb.,\t\t.08\tper lb.\ts\t1\n\t\tPOULTRY.\tSpring Chickens,\t\t25 to 40\tper unit\ts\t1\nN\tMinneapolis is mentioned in the flour section but the market is North Platte.",
+ "usage": {
+  "prompt_tokens": 1162,
+  "completion_tokens": 451,
+  "total_tokens": 1613,
+  "cost": 0.0002515,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002515,
+   "upstream_inference_prompt_cost": 0.0001162,
+   "upstream_inference_completions_cost": 0.0001353
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 4.0,
+ "cost": 0.0002515,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_2010270502_18851107e1",
+ "extra": {}
+}

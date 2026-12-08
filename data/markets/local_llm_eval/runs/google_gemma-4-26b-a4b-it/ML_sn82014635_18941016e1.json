@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t1\t0.44 0.61 0.55 0.86\tD\tCHICAGO, Oct. 15.\tChicago\t\t\t\n\t\tWHEAT\tOct.\t51\t5 1/2\t50 1/2\t50 3/4\tu\t1\n\t\tWHEAT\tDec.\t58 1/2\t58 3/4\t52 1/2\t52 3/4\tu\t1\n\t\tWHEAT\tMay.\t49\t49\t48 3/4\t48 3/4\tu\t1\n\t\tCORN\tOct.\t49\t49\t48 3/4\t48 3/4\tu\t1\n\t\tCORN\tNov.\t48 3/4\t48 3/4\t47 1/2\t47 1/2\tu\t1\n\t\tCORN\tDec.\t47\t47\t46 1/2\t46 1/2\tu\t1\n\t\tCORN\tMay.\t49\t49\t45 1/2\t45 3/4\tu\t1\n\t\tOATS\tOct.\t27 1/2\t27 1/2\t2 1/2\t2 1/2\tu\t1\n\t\tOATS\tNov.\t28\t28\t2 3/4\t2 3/4\tu\t1\n\t\tOATS\tDec.\t27 1/2\t27 1/2\t3 1/2\t3 1/2\tu\t1\n\t\tPORK\tJan.\t12 60\t12 60\t12 50\t12 52 1/2\tu\t1\n\t\tLARD\tJan.\t7 65\t7 65\t7 65\t7 65\tu\t1\n\t\tLARD\tJan.\t7 27 1/2\t7 30\t7 25\t7 25\tu\t1\n\t\tRIBS\tOct.\t6 62 1/2\t6 67 1/2\t6 60\t6 67 1/2\tu\t1\n\t\tRIBS\tJan.\t6 32 1/2\t6 37 1/2\t6 32\t6 32\tu\t1\nR\t3\t0.11 0.25 0.58 0.40\tD\tKansas City Grain.\tKansas City\t\t\t\nR\t7\t0.43 0.60 0.57 0.76\tL\tWICHITA MARKETS\tWichita\tOct. 15.\t\n\t\tHOGS\tu\tu\tu\tu\tu\t1\n\t\tHOGS\tNo 7\t275\t4 50\t80\t287\t4 50\tu\t1\n\t\tHOGS\tNo 4\t212\t4 35\t5\t244\t4 50\tu\t1\n\t\tHOGS\tNo 6\t224\t4 45\t320\t4 60\tu\t1\n\t\tHOGS\tNo 5\t246\t4 50\t40\t166\t4 05\tu\t1\n\t\tHOGS\tNo 28\t244\t4 65\t680\t254\t4 65\tu\t1\n\t\tHOGS\tNo 10\t218\t4 60\tu\tu\tu\t1\n\t\tCATTLE\tu\tu\tu\tu\tu\t1\n\t\tCATTLE\t12 cws&hfrs.\t769\t2 05\t19 cws&hfs.\t777\t2 05\tu\t1\n\t\tCATTLE\t7 stockers\t825\t2 75\t6 stockers\t600\t2 75\tu\t1\n\t\tCATTLE\t15 stockers\t856\t2 75\t1 cow\t1130\t2 65\tu\t1\n\t\tCATTLE\t1 cow\t980\t1 70\t1 buil\t1420\t1 80\tu\t1\n\t\tCATTLE\t1 stock str.\t570\t2 60\t3 stock strs.\t575\t2 25\tu\t1\n\t\tCATTLE\t1 cow\t840\t2 75\t1 feeder\t1335\t3 75\tu\t1\n\t\tCATTLE\t2 heifers\t1140\t2 75\t2 heifers\t910\t2 10\tu\t1\nR\t8\t0.43 0.72 0.57 0.87\tL\tCAMPBELL PRODUCE CO.,\tWichita\tOct. 15.\t\n\t\tLive Poultry, per pound.\tu\tu\t5 to 5 1/2\tu\tu\t1\n\t\tTurkeys, over 8 lbs.\tu\tu\t4 to 4 1/2\tu\tu\t1\n\t\tHens\tu\tu\tu\tu\tu\t1\n\t\tChickens, roosters\tu\tu\t4 to 4 1/2\tu\tu\t1\n\t\tSpring chickens per lb.\tu\tu\t4 to 4 1/2\tu\tu\t1\n\t\tDucks\tu\tu\t4 to 4 1/2\tu\tu\t1\n\t\tEggs, without cases, per dozen.\tu\tu\t10 to 12\tu\tu\t1\n\t\tButter, fresh\tu\tu\tu\tu\tu\t1\nN\tImage 1 & 2: Chicago market is distant. Image 4: Campbell Produce is a local dealer list.",
+ "usage": {
+  "prompt_tokens": 3434,
+  "completion_tokens": 1389,
+  "total_tokens": 4823,
+  "cost": 0.00068409,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00068409,
+   "upstream_inference_prompt_cost": 0.00030906,
+   "upstream_inference_completions_cost": 0.00037503
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 4.52,
+ "cost": 0.00068409,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn82014635_18941016e1",
+ "extra": {}
+}

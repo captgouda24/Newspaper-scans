@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\t4\n\nR\t3\t0.412 0.000 0.568 0.216\tL\tOWOSSO CITY MARKET.\tOWOSSO\tCorrected weekly\n\t\tPatent Flour\tper bbl\t7 50\tper bbl\tb\t1\n\t\tFlour\tper bbl\t6 50\tper bbl\tb\t1\n\t\tMeal, fine bolted\tper 100 lb\t1 50\tper 100 lb\tb\t1\n\t\tMeal, coarse\tper 100 lb\t1 25\tper 100 lb\tb\t1\n\t\tBran\tper 100 lb\t0 75\tper 100 lb\tb\t1\n\t\tFeed\tper 100 lb\t1 25\tper 100 lb\tb\t1\n\t\tWheat No. 1\t1 00 to 1 09\tper bu\tb\t1\n\t\tCorn\t50\tper bu\tb\t1\n\t\tCorn in ear\t20 to 25\tper bu\tb\t1\n\t\tOats\t20 to 30\tper bu\tb\t1\n\t\tBarley\tper 100 lb\t1 25 to 1 40\tper 100 lb\tb\t1\n\t\tPotatoes\t40\tper bu\tb\t1\n\t\tWhite Beans\t2 00\tper bu\tb\t1\n\t\tApples, Green\tper bbl\t1 00\tper bbl\tb\t1\n\t\tOnions\t1 00\tper bu\tb\t1\n\t\tButter\t18\tper lb\tb\t1\n\t\tCheese, diary\t10\tper lb\tb\t1\n\t\tLard\t11\tper lb\tb\t1\n\t\tHoney\t14\tper lb\tb\t1\n\t\tEggs, fresh\t10\tper dozen\tb\t1\n\t\tBees wax\t15\tper lb\tb\t1\n\t\tTallow\t30 to 35\tper lb\tb\t1\n\t\tWool\t8 00 to 10 00\tper ton\tb\t1\n\t\tHay\tper ton\t8 00 to 10 00\tper ton\tb\t1\n\t\tDressed Hogs\t0 25 to 6 75\tper head\tb\t1\n\t\tHides, green\t5 to 6\tper hide\tb\t1\n\t\tHides, dry\t17 to 18\tper hide\tb\t1\n\t\tClover Seed Prime\t4 00 to 5 00\tper bu\tb\t1\n\nR\t4\t0.311 0.661 0.464 0.967\tD\tDETROIT MARKETS.\tDetroit\n\t\tApples - table varieties\t2 25\tper bu\ts\t1\n\t\tApples - peaobl\t5\tper lb\ts\t0\n\t\tPeaches - per bu\t16\t@ 11\ts\t1\n\t\tEggs - per dozen\t11\t@ 13\ts\t1\n\t\tFeed - Bran, car lots\t13 50\tper ton\ts\t1\n\t\tFeed - Coarse middlings\t14 00\t@ 14 50\tper ton\ts\t1\n\t\tFeed - Fine middlings\t13 00\t@ 14 00\tper ton\ts\t1\n\t\tFlour - White Wheat brands\t5 25\t@ 6 25\tper cwt\ts\t1\n\t\tFlour - Seconds\t4 50\t@ 4 75\tper cwt\ts\t1\n\t\tHay - Choice timothy, new crop\t12 00\t@ 14 00\tper ton\ts\t1\n\t\tHay - Clover, new crop\t10 00\t@ 12 00\tper ton\ts\t1\n\t\tHides - Green, Cured\t8\t@ 9\tper hide\ts\t1\n\t\tHops - State\t15\t@ 20\tper bu\ts\t1\n\t\tOats - White\t40\t@ 42\tper bu\ts\t1\n\t\tOnions - per bbl\t4 50\t@ 5 00\tper bbl\ts\t1\n\t\tPeaches - per bu\t3 00\t@ 5 00\tper bu\ts\t1\n\t\tPotatoes - per bu\t50\t@ 55\tper bu\ts\t1\n\t\tSalt - Onondaga\t1 50\tper ton\ts\t1\n\t\tTallow - per lb\t3 4@ 5 5\tper lb\ts\t1\n\t\tWheat - No. 1 white\t1 23\t@ 1 25\tper bu\ts\t1\n\t\tWheat - No. 2 red\t1 19\t@ 1 22\tper bu\ts\t1\n\t\tWheat - No. 2 white\t1 24\t@ 1 26\tper bu\ts\t1\n\t\tWood - per cord\t4 00\t@ 6 50\tper cord\ts\t1\n\nN\tDetroit prices are distant; Owsosso prices are local.",
+ "usage": {
+  "prompt_tokens": 3807,
+  "completion_tokens": 1244,
+  "total_tokens": 5051,
+  "cost": 0.0004475,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004475,
+   "upstream_inference_prompt_cost": 0.0003231,
+   "upstream_inference_completions_cost": 0.0001244
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 5.19,
+ "cost": 0.0004475,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn2003060105_18810826e1",
+ "extra": {}
+}

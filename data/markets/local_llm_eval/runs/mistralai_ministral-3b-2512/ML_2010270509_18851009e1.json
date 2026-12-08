@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3\n\nR\t1\t0.001 0.807 0.187 1.000\tL\tMARKET REPORT.\n\tWheat\t\t40.00\tper bu\tb\t1\nR\t1\t0.001 0.807 0.187 1.000\tL\tRye\t\t30.00\tper bu\tb\t1\nR\t1\t0.001 0.807 0.187 1.000\tL\tOats\t\t20.00\tper bu\tb\t1\nR\t1\t0.001 0.807 0.187 1.000\tL\tCorn\t\t30.00\tper bu\tb\t1\nR\t1\t0.001 0.807 0.187 1.000\tL\tBarley\t25@30\tper bu\tb\t1\nR\t1\t0.001 0.807 0.187 1.000\tL\tPotatoes\t25.00\tper bu\tb\t1\nR\t1\t0.001 0.807 0.187 1.000\tL\tOnions\t1.00\tper bu\tb\t1\nR\t1\t0.001 0.807 0.187 1.000\tL\tButter\t10.00\tper lb\tb\t1\nR\t1\t0.001 0.807 0.187 1.000\tL\tEggs\t\t08.00\tper dozen\tb\t1\nR\t1\t0.001 0.807 0.187 1.000\tL\tFlour\t2.00@8.25\tper cwt/u\tb\t1\nR\t1\t0.001 0.807 0.187 1.000\tL\tHay\t\t2.50\tper ton\tb\t1\nR\t1\t0.001 0.807 0.187 1.000\tL\tGreen hides\t05.00\tper hide\tb\t1\nR\t1\t0.001 0.807 0.187 1.000\tL\tDry hides\t08.00\tper hide\tb\t1\nR\t1\t0.001 0.807 0.187 1.000\tL\tDressed Hogs\t28.00\tper cwt\tb\t1\n\nR\t3\t0.019 0.139 0.196 0.430\tL\tCaught-on-the-Fly\tO'Neill, Neb., FRIDAY, OCT. 9, 1885\n\tRye\t\t25 cents\tper bu\ts\t1\nR\t3\t0.019 0.139 0.196 0.430\tL\tOats\t\t16 cents\tper bu\ts\t1\nR\t3\t0.019 0.139 0.196 0.430\tL\tEggs\t\t10 cents\tper dozen\ts\t1\nR\t3\t0.019 0.139 0.196 0.430\tL\tWheat\t\t40 cents\tper bu\ts\t1\nR\t3\t0.019 0.139 0.196 0.430\tL\tFat steers\t$3.00\tper head\ts\t1\nR\t3\t0.019 0.139 0.196 0.430\tL\tButter\t12½ cents\tper lb\ts\t1\nR\t3\t0.019 0.139 0.196 0.430\tL\tHogs\t\t$2.50 and $2.75\tper head/s\t1\nR\t3\t0.019 0.139 0.196 0.430\tL\tFat cows\t$2.50 and $2.60\tper head/s\t1\n\nN\tMarket report on page 1 is from Fremont, Elkhorn & Mo. Valley area; page 3's \"Caught-on-the-Fly\" prices are from O'Neill, NE, and are local.",
+ "usage": {
+  "prompt_tokens": 2857,
+  "completion_tokens": 1078,
+  "total_tokens": 3935,
+  "cost": 0.00032438,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00032438,
+   "upstream_inference_prompt_cost": 0.00021658,
+   "upstream_inference_completions_cost": 0.0001078
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 5.64,
+ "cost": 0.00032438,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_2010270509_18851009e1",
+ "extra": {}
+}

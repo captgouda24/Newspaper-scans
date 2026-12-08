@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t13\nR\t13\t0.657 0.647 0.96 1.0\tD\tDaily Range of Prices.\tChicago\tOct. 14\nR\t13\t0.75 0.647 0.85 0.80\tL\tLocal Grain Market.\tKeokuk\tOct. 10\n\t\tWheat\tNo. 2\t.83\tper bu\tu\t1\n\t\tWheat\tNo. 3\t.81\tper bu\tu\t1\n\t\tWheat\tNo. 2, hard\t.94\tper bu\tu\t1\n\t\tWhite oats\t.40\tper bu\tu\t1\n\t\tMixed oats\t.40\tper bu\tu\t1\nR\t13\t0.81 0.647 0.96 0.96\tL\tLocal Live stock\tKeokuk\tOct. 10\n\t\tHogs\tgood butchers\t5.75\tper cwt\tu\t1\n\t\tSheep\tButchers\t2.50@4.00\tper cwt\tu\t1\n\t\tLambs\t\t6 to 6.50\tper cwt\tu\t1\n\t\tCalves\t\t5.00 to 6.00\tper cwt\tu\t1\nR\t13\t0.87 0.647 0.96 1.0\tD\tSt. Louis Hay Market\tSt. Louis\tOct. 14",
+ "usage": {
+  "prompt_tokens": 1817,
+  "completion_tokens": 353,
+  "total_tokens": 2170,
+  "cost": 0.00030172,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00030172,
+   "upstream_inference_prompt_cost": 0.0001817,
+   "upstream_inference_completions_cost": 0.00012002
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "KT",
+ "finish": "stop",
+ "seconds": 6.79,
+ "cost": 0.00030172,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_sn83025182_19111015e1",
+ "extra": {}
+}

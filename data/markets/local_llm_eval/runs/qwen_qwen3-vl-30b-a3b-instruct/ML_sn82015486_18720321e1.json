@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.142 0.453 0.309 0.718\tL\tWHITE CLOUD MARKET.\tWhite Cloud\tSt. Louis, March 18\t\tNote: The heading \"St. Louis, March 18\" appears under the White Cloud Market section, but the content is clearly local to White Cloud, as it lists prices for local produce and livestock. The date and place are likely a typographical error or misplacement.\n\t\tFall Wheat\t1\t35@1.50\tper bu\tb\t1\n\t\tCorn\t20@22½c\t\tper bu\tb\t1\n\t\tOats\t25c\t\tper bu\tb\t1\n\t\tBarley\t25@50c\t\tper bu\tb\t1\n\t\tPotatoes\t70@75c\t\tper bu\tb\t1\n\t\tFlour\t$4.75@5.00\tper hundred\tb\t1\n\t\tPork\tClear sides, 10c; Hams, 12½c; Lard, 10c\t\tper lb\tb\t1\n\t\tButter\t15c\t\tper lb\tb\t1\n\t\tEggs\t10c\t\tper doz\tb\t1\n\t\tHides\tDry flint, 16½c\t\tper lb\tb\t1\n\t\tWool\tWashed, 40@80c\t\tper lb\tb\t1\n\t\tGroceries\tSugar, 12½@16½c; Coffee, 28c; Salt, per bbl., $3.50; Dried Apples, 12½c; Dried Peaches, 12½c\t\tper lb\tb\t1\n\t\tChickens\tper dozen\t$2.50\t\tper doz\tb\t1\n\t\tNails\tper keg\t$6.50\t\tper keg\tb\t1\n\t\tCottonwood Lumber\t$18.00@20.00 per M.\t\tper M.\tb\t1\n\t\tHogs\tper 100 pounds, gross\t$3.25\t\tper 100 lbs\tb\t1\nR\t3\t0.15 0.68 0.3 0.78\tD\tCHICAGO MARKET.\tChicago\tChicago, March 18\t\tNote: The heading \"Chicago, March 18\" is clearly a distant market report, as Chicago is a major city.\n\t\tFLOUR\t\tQuiescent and firm; extra spring at 6@7c\t\tper bu\tb\t1\n\t\tWHEAT\t\tUnsettled and irregular; No. 2 spring at $1.19@1.20; seller April at $1.21\t\tper bu\tb\t1\n\t\tCORN\t\tA shade firmer; No. 2 mixed at 36½@36¾ for seller April\t\tper bu\tb\t1\n\t\tOATS\t\tA shade firmer; No. 2 at 30c\t\tper bu\tb\t1\n\t\tRYE\t\tQuiet and easier at 36@70c\t\tper bu\tb\t1\n\t\tBARLEY\t\tDull and inactive at 49c\t\tper bu\tb\t1\n\t\tPROVISIONS\t\tSteadier; market for mess pork in better demand and firmer at $11.12@11.20; seller April at $11.25@11.30\t\tper cwt\tb\t1\n\t\tLARD\t\tStrong at $8.25@8.30\t\tper cwt\tb\t1\n\t\tHAMS IN PICKLE\t\tSteady at 7@8c\t\tper lb\tb\t1\n\t\tBULK MEATS\t\tQuiet and steady\t\tper lb\tb\t1\n\t\tSHOULDERS\t\tAt 4c; clear rib at 5½c; clear sides at 6c\t\tper lb\tb\t1\n\t\tHOGS\t\tMore active and steady at $4.20@4.70\t\tper cwt\tb\t1\nN\tNote: The \"St. Louis, March 18\" date under the White Cloud Market section is likely a typographical error or misplacement, as the content is clearly local to White Cloud. The Chicago Market report is correctly identified as distant.",
+ "usage": {
+  "prompt_tokens": 2504,
+  "completion_tokens": 998,
+  "total_tokens": 3502,
+  "cost": 0.0009744,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0009744,
+   "upstream_inference_prompt_cost": 0.0003756,
+   "upstream_inference_completions_cost": 0.0005988
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 11.81,
+ "cost": 0.0009744,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn82015486_18720321e1",
+ "extra": {}
+}

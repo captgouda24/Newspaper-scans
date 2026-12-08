@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\n\nR\t3\t0.142 0.453 0.309 0.718\tL\tWHITE CLOUD MARKET.\n\t\tCorn\tNo. 1\t35@42\tper bu\tb\t1\n\t\tOats\t\t25c\tper bu\tb\t1\n\t\tBarley\t25@50\tper bu\tb\t1\n\t\tPotatoes\t70@75c\tper bu\tb\t1\n\t\tFlour\t4.75@5.00\tper hundred\tb\t1\n\t\tPork\tClear sides, 10c; Hams, 12c; Lard, 10c\tb\t1\n\t\tButter\t15c\tper lb\tb\t1\n\t\tEggs\t10c\tper dozen\tb\t1\n\t\tHides\tDry flint, 16c\tper dozen\tb\t1\n\t\tWool\tWashed, 40@80c\tper lb\tb\t1\n\t\tGroceries\tSugar, 12@16c; Coffee, 28c; Salt, per bbl.\tper unit\tb\t0\n\t\tDried Apples, 35; Dried Peaches, 12c\tper lb\tb\t1\n\t\tChickens\tper dozen, $2.50\tb\t1\n\t\tNails\tper kg, $6.50\tb\t1\n\t\tCottonwood Lumber\t$18.00@20.00 per M\tb\t1\n\t\tHogs\tper 100 pounds, gross, $3.25\tb\t1\n\nR\t3\t0.15 0.68 0.3 0.78\tD\tCHICAGO MARKET.\tChicago\tMarch 18\n\t\tFlour\tQuiet and firm: extra spring at 6½@7c.\tper hundred\tb\t1\n\t\tWheat\tUnsettled and irregular; No. 2 spring at $1 19¢@1 20; seller April at 21¢.\tper bushel\tb\t1\n\t\tCorn\tShade firmer; No. 2 mixed at 36½@36¾ for seller April.\tper bushel\tb\t1\n\t\tOats\tShade firmer; No. 2 at 30c.\tper bushel\tb\t1\n\t\tRye\tQuiet and easier at 36@70c.\tper bushel\tb\t1\n\t\tBarley\tDull and inactive at 49c.\tper bushel\tb\t1\n\t\tMess Pork\tSteadier: market at $11 12@11 20, cash; seller April at $11 25@11 30.\tper unit\tb\t1\n\t\tLard\tStrong at 88 25@8 30.\tper lb\tb\t1\n\t\tHams in pickle\tSteady at 7½@8c.\tper lb\tb\t1\n\t\tHams\tNominal plain at 7@8c.\tper lb\tb\t1\n\t\tBulk Meats\tQuiet and steady.\tper unit\tb\t0\n\t\tShoulders\tAt 4c; clear rib at 5½; clear sides at 6c.\tper lb\tb\t1\n\t\tHogs\tMore active and steady at $4 20@4 70.\tper unit\tb\t1\n\nN\tNotes: Chicago market details are distant; White Cloud market is local.",
+ "usage": {
+  "prompt_tokens": 3183,
+  "completion_tokens": 829,
+  "total_tokens": 4012,
+  "cost": 0.0003436,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003436,
+   "upstream_inference_prompt_cost": 0.0002607,
+   "upstream_inference_completions_cost": 8.29e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 4.14,
+ "cost": 0.0003436,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn82015486_18720321e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.142 0.453 0.309 0.718\tL\tWHITE CLOUD MARKET.\tWhite Cloud\t\t\n\t\tCorn Wheat\t\t35@22\tper bu\tb\t1\n\t\tOats\t\t25c\tper bu\tb\t1\n\t\tBarley\t\t25@50c\tper bu\tb\t1\n\t\tPotatoes\t\t70@75c\tper bu\tb\t1\n\t\tFlour\t\t4.75@5.00\tper hundred\tb\t1\n\t\tPork\t\tClear sides\t10c\tper lb\tb\t1\n\t\tPork\t\tHams\t12c\tper lb\tb\t1\n\t\tPork\t\tLard\t10c\tper lb\tb\t1\n\t\tButter\t\t15c\tper lb\tb\t1\n\t\tEggs\t\t10c\tper dozen\tb\t1\n\t\tHides\t\tDry flint\t16c\tper lb\tb\t1\n\t\tWool\t\tWashed\t40@80c\tper lb\tb\t1\n\t\tGrocery\t\tSugar\t12@16c\tper lb\tb\t1\n\t\tCoffee\t\t28c\tper lb\tb\t1\n\t\tSalt\t\tper bbl\tb\t1\n\t\tGrocery\t\tDried Apples\t12c\tper lb\tb\t1\n\t\tGrocery\t\tDried Peaches\t12c\tper lb\tb\t1\n\t\tChickens\t\tper dozen\t2.50\tper dozen\tb\t1\n\t\tNails\t\tper keg\t6.50\tper keg\tb\t1\n\t\tCottonwood Lumber\t\t18.00@20.00\tper M\tb\t1\n\t\tHogs\t\tper 100 pounds, gross\t3.25\tper 100 lbs\tb\t1\nR\t3\t0.15 0.68 0.3 0.78\tD\tCHICAGO MARKET.\tChicago\tMarch 18\t\nN\tSt. Louis Market is not transcribed as it is a distant market report.",
+ "usage": {
+  "prompt_tokens": 3183,
+  "completion_tokens": 521,
+  "total_tokens": 3704,
+  "cost": 0.000342925,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000342925,
+   "upstream_inference_prompt_cost": 0.000238725,
+   "upstream_inference_completions_cost": 0.0001042
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 6.23,
+ "cost": 0.000342925,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn82015486_18720321e1",
+ "extra": {}
+}

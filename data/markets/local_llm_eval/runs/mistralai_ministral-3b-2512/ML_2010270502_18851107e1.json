@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\n\nR\t3\t0.761 0.603 0.932 0.883\tL\tNORTH PLATTE MARKETS\tNorth Platte\tCorrected Weekly\n\t\tFEED\tCorn\t85@90\tper cwt\tb\t1\n\t\tFEED\tOats\t1.15@1.10\tper cwt\tb\t0\n\t\tFEED\tChopped Feed\t1.10\tper cwt\tb\t1\n\t\tFEED\tShorts\t1.10\tper cwt\tb\t1\n\t\tFEED\tBran\t85@100\tper cwt\tb\t1\n\t\tFLOUR\tSunbeam\t3.50\tper unit\tb\t1\n\t\tFLOUR\tOther Nebraska brands\t2.00@3.50\tper unit\tb\t1\n\t\tFLOUR\tMinneapolis\t4.00\tper unit\tb\t0\n\t\tPRODUCE\tButter—Fair\t20\tper lb\ts\t1\n\t\tPRODUCE\tCreamery\t25\tper box\ts\t1\n\t\tPRODUCE\tCreamery, per box\t50\tper box\ts\t1\n\t\tPRODUCE\tEggs, per dozen\t25\tper dozen\ts\t1\n\t\tPRODUCE\tPotatoes, per bushel\t50\tper bushel\ts\t1\n\t\tPRODUCE\tBeans, per bushel\t2.25\tper bushel\ts\t1\n\t\tPRODUCE\tCabbage, per lb\t08\tper lb\ts\t1\n\t\tPOULTRY\tSpring Chickens\t25 to 46¢\tper unit\ts\t1\n\nN\tNo distant markets detected; all prices are local to North Platte.",
+ "usage": {
+  "prompt_tokens": 2287,
+  "completion_tokens": 417,
+  "total_tokens": 2704,
+  "cost": 0.0002128,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002128,
+   "upstream_inference_prompt_cost": 0.0001711,
+   "upstream_inference_completions_cost": 4.17e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 2.62,
+ "cost": 0.0002128,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_2010270502_18851107e1",
+ "extra": {}
+}

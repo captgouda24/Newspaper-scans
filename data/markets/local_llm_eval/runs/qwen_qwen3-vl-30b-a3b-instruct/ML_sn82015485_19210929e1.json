@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.059 0.415 0.241 0.724\tL\tLOCAL MARKET QUOTATIONS.\tOgallala\tSeptember 29th.\tLOCAL MARKET QUOTATIONS.\t\n\t\tWheat\ttop\t$1.15\tper bu\tb\t1\n\t\tCorn, oats and barley, from 35c to 50c.\tAll local trade, none shipped.\t\tper bu\tb\t1\n\t\tEggs\t\t28c\t\tper doz\tb\t1\n\t\tCream\t\t34c\t\tper gal\tb\t1\n\t\tHens\t\t12c to 17c\t\tper doz\tb\t1\n\t\tSprings\t\t16c\t\tper doz\tb\t1\n\t\tOld roosters\t\t6c\t\tper doz\tb\t1\n\t\tTurkeys\t\t32c\t\tper lb\tb\t1\n\t\tBran\t\t75c\t\tper ton\tb\t1\n\t\tShorts\t\t$1.00\t\tper cwt\tb\t1\n\t\tCoal, delivered, ton\t\t$14.50\t\tper ton\tb\t1\nN\tNo distant market reports. The \"LOCAL MARKET QUOTATIONS\" section is clearly local to Ogallala, as the text states \"on the local market today, September 29th\" and the article mentions Ogallala and Russell, both nearby towns. The market report is fully legible.",
+ "usage": {
+  "prompt_tokens": 1906,
+  "completion_tokens": 346,
+  "total_tokens": 2252,
+  "cost": 0.0004935,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0004935,
+   "upstream_inference_prompt_cost": 0.0002859,
+   "upstream_inference_completions_cost": 0.0002076
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 4.75,
+ "cost": 0.0004935,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn82015485_19210929e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\n\nR\t1\t0.059 0.415 0.241 0.724\tL\tLOCAL MARKET QUOTATIONS\tOgallah\tSeptember 29th\tThe following prices prevail on the local market today, September 29th. Wheat, top\t$1.15\tper bu\tb\t1\nR\t1\t0.059 0.415 0.241 0.724\tL\tCorn, oats and barley, from\t35c@50c\tper bu\tb\t1\nR\t1\t0.059 0.415 0.241 0.724\tL\tEggs\t28c\tper dozen\tb\t1\nR\t1\t0.059 0.415 0.241 0.724\tL\tCream\t34c\tper qt\tb\t1\nR\t1\t0.059 0.415 0.241 0.724\tL\tHens\t12c@17c\tper dozen\tb\t1\nR\t1\t0.059 0.415 0.241 0.724\tL\tOld roosters\t6c\tper dozen\tb\t1\nR\t1\t0.059 0.415 0.241 0.724\tL\tTurkeys\t32c\tper dozen\tb\t1\nR\t1\t0.059 0.415 0.241 0.724\tL\tBran\t75c\tper cwt\tb\t1\nR\t1\t0.059 0.415 0.241 0.724\tL\tShorts\t$1.00\tper bushel\tb\t1\nR\t1\t0.059 0.415 0.241 0.724\tL\tCoal, delivered, ton\t$14.50\tper ton\tb\t1\nN\tMarket prices are for Ogallah and surrounding local area; no specific town mentioned in the heading, but all commodities are local.",
+ "usage": {
+  "prompt_tokens": 2354,
+  "completion_tokens": 516,
+  "total_tokens": 2870,
+  "cost": 0.0002294,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002294,
+   "upstream_inference_prompt_cost": 0.0001778,
+   "upstream_inference_completions_cost": 5.16e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 2.89,
+ "cost": 0.0002294,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn82015485_19210929e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.044 0.612 0.2 0.884\tL\tMARKETS.\tWhite Cloud. St. Joseph. St. Louis.\t\t\t\n\t\tWheat,\t\t50@80\t\t50@95\t\t85@120\t\t\n\t\tCorn,\t\t35\t\t50@60\t\t72@81\t\t\n\t\tOats,\t\t25@30\t\t35\t\t47@48\t\t\n\t\tBarley,\t\t65@80\t\t40@70\t\t70@1.50\t\t\n\t\tPotatoes,\t\t20\t\t25@30\t\t32@40\t\t\n\t\tFloor,\t\t100 2.25@3.00\t\t275@3.25\t\t2.00@3.00\t\t\n\t\tBacon,\t\t18@19\t\t18@19\t\t14@18\t\t\n\t\tHams,\t\t18@19\t\t18@19\t\t21\t\t\n\t\tLard,\t\t20\t\t15@16\t\t16½@18\t\t\n\t\tButter,\t\t25\t\t25@30\t\t23@36\t\t\n\t\tEggs,\t\t25\t\t23@28\t\t33@37\t\t\n\t\tHides,\t\t15\t\t17\t\t19@20\t\t\n\t\tSalt,\t\t4.50\t\t3.25\t\t2.75\t\t\n\t\tSugar,\t\t14@20\t\t15@18\t\t11@15½\t\t\n\t\tCoffee,\t\t25@28\t\t21@25\t\t20@25\t\t\n\t\tWool, washed,\t\t35@50\t\t47@50\t\t51@53\t\t\n\t\tDried Apples,\t\t12½\t\t8½@9\t\t6@7¼\t\t\n\t\tDried Peaches,\t\t15\t\t11@12\t\t8@9¼\t\t\n\t\tFence Wire,\t\t9½\t\t5.25\t\t5.25\t\t\n\t\tFence Nails,\t\t6.00\t\t5.25\t\t5.25\t\t\n\t\tLumber,\t\t1.75\t\t5.25\t\t5.25\t\t\n\t\tHogs,\t\t7.50\t\t7.00@8.00\t\t8.50@9.00\t\t\nN\tNote: \"White Cloud\" is the paper's town; prices are for White Cloud, St. Joseph, and St. Louis. St. Joseph and St. Louis are distant markets, but the heading \"MARKETS\" and the list format indicate this is a local market report for White Cloud (the paper's town). The OCR shows \"White Cloud. St. Joseph. St. Louis.\" as the market_place, which is a list of towns. Since the paper is from White Cloud, and the report includes prices for White Cloud, it is local. The other towns are included for comparison, but the report is still local as it is the paper's own market report.",
+ "usage": {
+  "prompt_tokens": 1768,
+  "completion_tokens": 750,
+  "total_tokens": 2518,
+  "cost": 0.00091298,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00091298,
+   "upstream_inference_prompt_cost": 0.00035048,
+   "upstream_inference_completions_cost": 0.0005625
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 12.06,
+ "cost": 0.00091298,
+ "error": null,
+ "model": "qwen/qwen3-vl-8b-instruct",
+ "id": "ML_sn82015486_18700113e1",
+ "extra": {}
+}

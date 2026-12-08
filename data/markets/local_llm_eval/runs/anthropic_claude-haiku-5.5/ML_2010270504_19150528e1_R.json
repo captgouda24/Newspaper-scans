@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t8\nN\tImage 1 (page 8) is a dealer advertisement for C. H. Walters (\"Hogs and Cattle, bought and highest market prices paid\") with no quoted prices, so no market report is transcribed.",
+ "usage": {
+  "prompt_tokens": 2264,
+  "completion_tokens": 225,
+  "total_tokens": 2489,
+  "cost": 0.0003389,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003389,
+   "upstream_inference_prompt_cost": 0.0002264,
+   "upstream_inference_completions_cost": 0.0001125
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 149,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 2.04,
+ "cost": 0.0003389,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_2010270504_19150528e1_R",
+ "extra": {}
+}

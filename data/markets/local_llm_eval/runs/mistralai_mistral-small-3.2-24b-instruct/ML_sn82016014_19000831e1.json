@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.679 0.535 0.975 0.91\tL\tTopeka Markets Today\tTopeka\tAug. 31\n\t\tCATTLE\t\t3.00@3.15\tper lb\tb\t1\n\t\tHEIFERS\t\t3.00@3.25\tper lb\tb\t1\n\t\tHOGS\t\t4.70@4.90\tper lb\tb\t1\n\t\tWHEAT\tNO. 2\t53c\tper bu\tb\t1\n\t\tMIXED CORN\tNO. 2\t34½c\tper bu\tb\t1\n\t\tWHITE CORN\tNO. 2\t35½c\tper bu\tb\t1\n\t\tOATS\tNO. 2\t24c\tper bu\tb\t1\n\t\tHAY\t\t5.00@5.50\tper ton\tb\t1\n\t\tEGGS\t\t12 cents\tper\tu\t1\n\t\tCHICKENS\t\t6½ cents\tper\tu\t1\n\t\tBUTTER\t\t16 cents\tper\tu\t1\nR\t6\t0.82 0.47 0.97 0.53\tD\tCotton Market.\tNew York\tAug. 31\nR\t6\t0.82 0.47 0.97 0.53\tD\tButter Market.\tNew York\tAug. 31\n\t\tBUTTER\t\t18@22c\tper lb\tb\t1\n\t\tBUTTER\t\t14@17c\tper lb\tb\t1\nN\tImage 3 is Market Gossip, not a market report.",
+ "usage": {
+  "prompt_tokens": 4723,
+  "completion_tokens": 412,
+  "total_tokens": 5135,
+  "cost": 0.000436625,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000436625,
+   "upstream_inference_prompt_cost": 0.000354225,
+   "upstream_inference_completions_cost": 8.24e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 5.71,
+ "cost": 0.000436625,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn82016014_19000831e1",
+ "extra": {}
+}

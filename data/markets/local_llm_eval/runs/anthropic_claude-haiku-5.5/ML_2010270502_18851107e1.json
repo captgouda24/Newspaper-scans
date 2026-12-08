@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.79 0.695 0.91 0.80\tL\tNORTH PLATTE MARKETS.\tNorth Platte\t\tSELLING PRICE. CORRECTED WEEKLY.\tLocal: North Platte market report, in the paper's own town.\n\t\tFEED\tCorn\t\t$85@90\tper cwt\ts\t0\n\t\tFEED\tOats\t\t115@1.10\tper cwt\ts\t1\n\t\tFEED\tChopped Feed\t\t1.10\tper cwt\ts\t1\n\t\tFEED\tShorts\t\t1.10\tper cwt\ts\t1\n\t\tFEED\tBran\t\t85@1.?0\tper cwt\ts\t0\n\t\tFLOUR\tSunbeam\t\t3.50\t\ts\t1\n\t\tFLOUR\tOther Nebraska brands\t\t2.00@3.50\t\ts\t1\n\t\tFLOUR\tMinneapolis\t\t4.00\t\ts\t1\n\t\tPRODUCE\tButter\tFair\t20\t\ts\t1\n\t\tPRODUCE\tButter\tCreamery\t25\t\ts\t1\n\t\tPRODUCE\tButter\tCreamery, per box\t50\tper box\ts\t1\n\t\tPRODUCE\tEggs\t\t25\tper dozen\ts\t1\n\t\tPRODUCE\tPotatoes\t\t50\tper bushel\ts\t1\n\t\tPRODUCE\tBeans\t\t2.25\tper bushel\ts\t1\n\t\tPRODUCE\tCabbage\t\t03\tper lb\ts\t1\n\t\tPOULTRY\tSpring Chickens\t\t25 to 40c\t\ts\t1\nN\tCorn price's \"$\" and \"90\" are smudged; Bran high figure is unclear. Oats printed as \"115@1.10\" with no decimal point on the first figure, so it may read 1.15@1.10 or be a typo. Spring Chickens \"40c\" is partly overprinted. Flour and butter prices have no unit printed. Issue date not printed in this crop.",
+ "usage": {
+  "prompt_tokens": 2543,
+  "completion_tokens": 3035,
+  "total_tokens": 5578,
+  "cost": 0.0017718,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0017718,
+   "upstream_inference_prompt_cost": 0.0002543,
+   "upstream_inference_completions_cost": 0.0015175
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2432,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 14.63,
+ "cost": 0.0017718,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_2010270502_18851107e1",
+ "extra": {}
+}

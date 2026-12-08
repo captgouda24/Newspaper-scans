@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t8 8 8 8 8\n\nR\t8\t0.687 0.799 0.852 1.000\tD\tCHICAGO LIVE STOCK MARKET\tChicago\tOct. 16\tChicago Stock Market Reports\tnote: Distant market (Chicago)\nR\t8\t0.689 0.068 0.986 0.553\tD\tKANSAS CITY LIVE STOCK SALES\tKansas City\tOct. 16\tLive Stock Commission Merchants\tnote: Distant market (Kansas City)\n\nR\t8\t0.83 0.47 0.99 0.80\tL\tTOPEKA HIDE MARKET\tTopeka\tOct. 16\tQuotations furnished by James C. Smith Hide Co.\n\t\tGreen Hides, No. 1\t\t12c\t$0.12\tbu\t1\n\t\tGreen Hides, No. 2\t\t11c\t$0.11\tbu\t1\n\t\tSide Brands, No. 1\t\t10c\t$0.10\tbu\t1\n\t\tBulls and Stags, flat\t\t9½c\t$0.095\tbu\t1\n\t\tGreen Salted Glue Hides\t6½c\t$0.065\tbu\t1\n\t\tGreen Frozen Hides\t\t25@15c\t$0.25@0.15\tbu\t1\n\t\tGreen Hides, No. 1 (uncured)\t$3.00@3.50\tper lb.\tbu\t0\n\t\tGreen Hides, No. 2 (uncured)\t$2.00@2.50\tper lb.\tbu\t0\n\t\tTallow\t\t5½@4c\t$0.055@0.04\tbu\t1\n\t\tResin Swax\t\t15@25c\t$0.15@0.25\tbu\t1\n\t\tDry Hides, heavy\t\t17c\t$0.17\tbu\t1\n\t\tDry Flint, heavy\t\t160c\t$0.16\tbu\t1\n\t\tDry Salt, heavy\t\t13c\t$0.13\tbu\t1\n\t\tWool Quotations (Kansas, Nebraska, Oklahoma)\t15@13c\t$0.15@0.13\tper lb.\tbu\t0\n\t\tWool Quotations (Colorado, New Mexico, Texas)\t12@10c\t$0.12@0.10\tper lb.\tbu\t0\nN\tNote: Hides and wool prices are local Topeka market.\n\nR\t8\t0.83 0.89 0.99 0.97\tL\tTOPEKA GRAIN MARKET\tTopeka\tOct. 16\tFurnished by J. B. Billard\n\t\tKaffir Corn\t\t$1.25@1.30\tper cwt\tbu\t1\n\t\tWheat\t\t85@90c\tper bu\tbu\t1\n\t\tOats\t\t40@45c\tper bu\tbu\t1\n\t\tCorn\t\t65c\tper bu\tbu\t1\n\nN\tNote: All grain prices are local Topeka market.",
+ "usage": {
+  "prompt_tokens": 6505,
+  "completion_tokens": 798,
+  "total_tokens": 7303,
+  "cost": 0.00066118,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00066118,
+   "upstream_inference_prompt_cost": 0.00058138,
+   "upstream_inference_completions_cost": 7.98e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 5.56,
+ "cost": 0.00066118,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn82016014_19111016e1",
+ "extra": {}
+}

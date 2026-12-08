@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "```\nP\t3\nR\t3\t0.044 0.612 0.200 0.884\tL\tMARKETS.\tWhite Cloud, St. Joseph, St. Louis\tCorrected weekly by the paper\n\t\tWheat\t\t50@80\tper bu\tb\t1\n\t\tWheat\t\t50@95\tper bu\tb\t1\n\t\tWheat\t\t85@120\tper bu\tb\t1\n\t\tCorn\t\t35\tper bu\tb\t1\n\t\tCorn\t\t50@60\tper bu\tb\t1\n\t\tCorn\t\t72@81\tper bu\tb\t1\n\t\tOats\t\t25@30\tper bu\tb\t1\n\t\tOats\t\t35\tper bu\tb\t1\n\t\tOats\t\t47@48\tper bu\tb\t1\n\t\tBarley\t\t65@80\tper bu\tb\t1\n\t\tBarley\t\t40@70\tper bu\tb\t1\n\t\tBarley\t\t70@1.50\tper bu\tb\t1\n\t\tPotatoes\t20\tper lb\tb\t1\n\t\tPotatoes\t25@30\tper lb\tb\t1\n\t\tPotatoes\t32@40\tper lb\tb\t1\n\t\tFlax\t\t?100\tper qr\tb\t0\n\t\tFlax\t\t2.25@3.00\tper bu\tb\t1\n\t\tFlax\t\t2.75@3.25\tper bu\tb\t1\n\t\tFlax\t\t2.00@3.00\tper bu\tb\t1\n\t\tBacon\t\t18@19\tper lb\tb\t1\n\t\tBacon\t\t14@18\tper lb\tb\t1\n\t\tHams\t\t18@19\tper cwt\tb\t1\n\t\tHams\t\t21\tper cwt\tb\t1\n\t\tLard\t\t20\tper lb\tb\t1\n\t\tLard\t\t15@16\tper lb\tb\t1\n\t\tLard\t\t16½@18\tper lb\tb\t1\n\t\tButter\t\t25\tper lb\tb\t1\n\t\tButter\t\t25@30\tper lb\tb\t1\n\t\tButter\t\t23@36\tper lb\tb\t1\n\t\tEggs\t\t? doz.\tper doz\tb\t0\n\t\tEggs\t\t23@28\tper doz\tb\t1\n\t\tEggs\t\t33@37\tper doz\tb\t1\n\t\tHides, dint\t15\tper bbl\tb\t1\n\t\tHides, dint\t17\tper bbl\tb\t1\n\t\tHides, dint\t19@20\tper bbl\tb\t1\n\t\tSalt\t\t4.50\tper bbl\tb\t1\n\t\tSalt\t\t3.25\tper bbl\tb\t1\n\t\tSalt\t\t2.75\tper bbl\tb\t1\n\t\tSugar\t\t14@20\tper cwt\tb\t1\n\t\tSugar\t\t15@18\tper cwt\tb\t1\n\t\tSugar\t\t11@15½\tper cwt\tb\t1\n\t\tCoffee\t\t25@28\tper lb\tb\t1\n\t\tCoffee\t\t21@25\tper lb\tb\t1\n\t\tCoffee\t\t20@25\tper lb\tb\t1\n\t\tWool, washed\t35@50\tper lb\tb\t1\n\t\tWool, washed\t47@50\tper lb\tb\t1\n\t\tWool, washed\t51@53\tper lb\tb\t1\n\t\tDried Apples\t12½\tper cwt\tb\t1\n\t\tDried Apples\t8½@9\tper cwt\tb\t1\n\t\tDried Apples\t6@7.¼\tper cwt\tb\t1\n\t\tDried Peaches\t15\tper cwt\tb\t1\n\t\tDried Peaches\t11@12\tper cwt\tb\t1\n\t\tDried Peaches\t8@9½\tper cwt\tb\t1\n\t\tFence Wire\t9½\tper lb\tb\t1\n\t\tFence Nails\t? kg. 6.00\tper kg\tb\t0\n\t\tLumber\t\t? 100 ft. 1.75\tper 100 ft\tb\t0\n\t\tHogs, 100 gross\t7.50\tper cwt\tb\t1\n\t\tHogs, 100 gross\t7.00@8.00\tper cwt\tb\t1\n\t\tHogs, 100 gross\t8.50@9.00\tper cwt\tb\t1\nN\tMarket prices are for White Cloud, St. Joseph, and St. Louis, with St. Louis prices likely being the most distant (central city). The first two columns are local markets (White Cloud and St. Joseph) and the third column is distant (St. Louis).\n```",
+ "usage": {
+  "prompt_tokens": 2198,
+  "completion_tokens": 1219,
+  "total_tokens": 3417,
+  "cost": 0.00027258,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00027258,
+   "upstream_inference_prompt_cost": 0.00015068,
+   "upstream_inference_completions_cost": 0.0001219
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 4.76,
+ "cost": 0.00027258,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_sn82015486_18700113e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.041 0.169 0.302 0.525\tL\tHARRISON MARKET.\tHarrison\t\tCorrected every Thursday\t\n\tWheat\tper bushel\t45@50\tper bu\tu\t1\n\tCorn\tper bushel\t40\tper bu\tu\t1\n\tOats\tper hundred\t1 00\tper hundred\tu\t1\n\tOats\tper hundred d\t1 25\tper hundred d\tu\t1\n\tPotatoes\tper bushel\t50\tper bu\tu\t1\n\tButter\tper lb\t20\tper lb\tu\t1\n\tEggs\tper doz\t1 00\tper doz\tu\t1\n\tPoultry\tper doz\t2 40\tper doz\tu\t1\n\tHens\tper lb\t3\tper lb\tu\t1\n\tFuel\tper ton\t4 50\tper ton\tu\t1\n\tFuel\tper cord\t3 50\tper cord\tu\t1\n\tTimber\tnative-per m ft\t15 00\tper m ft\tu\t1",
+ "usage": {
+  "prompt_tokens": 1501,
+  "completion_tokens": 268,
+  "total_tokens": 1769,
+  "cost": 0.00024122,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00024122,
+   "upstream_inference_prompt_cost": 0.0001501,
+   "upstream_inference_completions_cost": 9.112e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "KT",
+ "finish": "stop",
+ "seconds": 3.38,
+ "cost": 0.00024122,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_2018270201_18921229e1",
+ "extra": {}
+}

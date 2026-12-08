@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.415 0.450 0.724 0.650\tL\tLOCAL MARKET QUOTATIONS.\t\tSeptember 29th\t\n\t\tWheat, top\t\t$1.15\tper bu\tu\t1\n\t\tCorn, oats and barley, from 35c to 50c\t\t35c to 50c\tper bu\tu\t1\n\t\tEggs\t\t28c\tper bu\tu\t1\n\t\tCream\t\t34c\tper bu/u\t1\n\t\tHens\t\t12c to 17c\tper bu/u\t1\n\t\tSprings\t\t16c\tper bu/u\t1\n\t\tOld roosters\t\t6c\tper bu/u\t1\n\t\tTurkeys\t\t32c\tper bu/u\t1\n\t\tBran\t\t75c\tper bu/u\t1\n\t\tShorts\t\t$1.00\tper bu/u\t1\n\t\tCoal, delivered, ton\t\t$14.50\tper ton/u\t1",
+ "usage": {
+  "prompt_tokens": 2354,
+  "completion_tokens": 265,
+  "total_tokens": 2619,
+  "cost": 0.00022955,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00022955,
+   "upstream_inference_prompt_cost": 0.00017655,
+   "upstream_inference_completions_cost": 5.3e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 3.74,
+ "cost": 0.00022955,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_sn82015485_19210929e1",
+ "extra": {}
+}

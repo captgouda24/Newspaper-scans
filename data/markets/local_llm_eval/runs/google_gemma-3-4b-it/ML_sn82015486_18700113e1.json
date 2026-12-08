@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.044 0.612 0.2 0.884\tL\tMARKETS.\tSt. Louis\t1870-01-13\tLocal Markets\tnote\n\t\tWheat\tNo. 2\t50@80\tper bu\tu\t1\n\t\tCorn\tNo. 2\t35\tper bu\tu\t1\n\t\tOats\tNo. 2\t50@60\tper bu\tu\t1\n\t\tPotatoes\tNo. 1\t72@81\tper bu\tu\t1\n\t\tBarley\tNo. 1\t47@48\tper bu\tu\t1\n\t\tEggs\tNo. 1\t25@30\tper doz\tu\t1\n\t\tHides, flint\tNo. 1\t23@38\tper lb\tu\t1\n\t\tSalt, pepper\tNo. 1\t15@20\tper lb\tu\t1\n\t\tSugar\tNo. 1\t2.25\tper lb\tu\t1\n\t\tWool, washed\tNo. 1\t5@15\tper lb\tu\t1\n\t\tFleece, hair\tNo. 1\t5@12\tper lb\tu\t1\n\t\tFleece, wool\tNo. 1\t6@93\tper lb\tu\t1\nN\tThe article mentions prices in St. Louis.",
+ "usage": {
+  "prompt_tokens": 1143,
+  "completion_tokens": 329,
+  "total_tokens": 1472,
+  "cost": 6.217e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 6.217e-05,
+   "upstream_inference_prompt_cost": 4.572e-05,
+   "upstream_inference_completions_cost": 1.645e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 6.38,
+ "cost": 6.217e-05,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_sn82015486_18700113e1",
+ "extra": {}
+}

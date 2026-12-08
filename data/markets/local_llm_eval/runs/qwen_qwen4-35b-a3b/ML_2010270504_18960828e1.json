@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.42 0.68 0.55 0.77\tD\tPRICES STILL GOING DOWN.\tChicago\t\t\nR\t2\t0.42 0.78 0.55 0.86\tL\tSouth Omaha Live Stock.\tSouth Omaha\tAug. 26\t\tStock-yard town report treated as local.\n\t\tCattle\tnative beef steers\t$3.40@$4.25\t\tu\t1\n\t\tCattle\twestern steers\t$2.75@$3.65\t\tu\t1\n\t\tCattle\tTexas steers\t$2.00@$2.90\t\tu\t1\n\t\tCattle\tcows and heifers\t$2.00@$3.00\t\tu\t1\n\t\tCattle\tcanners\t$1.50@$2.00\t\tu\t1\n\t\tCattle\tstorders and feeders\t$2.75@$3.50\t\tu\t1\n\t\tCattle\tcalves\t$3.00@$5.25\t\tu\t1\n\t\tCattle\tbulls, stags, etc.\t$1.60@$2.75\t\tu\t1\n\t\tHogs\theavy\t$2.65@$2.8\t\tu\t1\n\t\tHogs\tmixed\t$2.70@$2.80\t\tu\t1\n\t\tHogs\tlight\t$2.80@$2.90\t\tu\t1\n\t\tHogs\tbulk of sales\t$2.75@$2.8\t\tu\t1\n\t\tSheep\tfair to choice natives\t$2.65@$3.25\t\tu\t1\n\t\tSheep\tfair to choice westerns\t$2.40@$3.0\t\tu\t1\n\t\tSheep\tcommon and stock sheep\t$2.00@$2.65\t\tu\t1\n\t\tSheep\tlambs\t$3.00@$5.50\t\tu\t1\nR\t2\t0.42 0.87 0.55 0.94\tD\tChicago Live Stock.\tChicago\t\t\nN\tThe page's distant hint (Chicago) corresponds to the two Chicago reports (grain and live stock), recorded as distant with no rows. The \"Marvelous Results\" item is a patent-medicine advertisement and was skipped. South Omaha is a nearby stock-yard town, so its report is transcribed as local.",
+ "usage": {
+  "prompt_tokens": 1633,
+  "completion_tokens": 5595,
+  "total_tokens": 7228,
+  "cost": 0.00174382,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00174382,
+   "upstream_inference_prompt_cost": 6.532e-05,
+   "upstream_inference_completions_cost": 0.0016785
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5041,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 17.72,
+ "cost": 0.00174382,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_2010270504_18960828e1",
+ "extra": {}
+}

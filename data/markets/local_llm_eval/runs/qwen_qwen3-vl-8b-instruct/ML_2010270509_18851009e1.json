@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t1\t0.001 0.807 0.187 1.0\tL\tMARKET REPORT.\tFremont\tCorrected Wednesday\t\"MARKET REPORT\" heading; Fremont is a town; prices for farm produce; no date printed but context suggests local market.\n\t\tWheat\t\t$40\tper bu\tu\t1\n\t\tRye\t\t$30\tper bu\tu\t1\n\t\tOats\t\t$20\tper bu\tu\t1\n\t\tCorn\t\t$30\tper bu\tu\t1\n\t\tBarley\t\t25@30\tper bu\tu\t1\n\t\tPotatoes\t\t25\tper bu\tu\t1\n\t\tOnions\t\t1.00\tper bu\tu\t1\n\t\tButter\t\t10\tper bu\tu\t1\n\t\tEggs\t\t08\tper bu\tu\t1\n\t\tFLOUR\t\t2.00@3.25\tper bu\tu\t1\n\t\tHay\t\t2.50\tper bu\tu\t1\n\t\tGreen hides\t\t05\tper bu\tu\t1\n\t\tDry hides\t\t03\tper bu\tu\t1\n\t\tDressed Hogs\t\t25\tper bu\tu\t1\nR\t3\t0.019 0.139 0.196 0.43\tL\t\tOneill, Neb.\tOct. 9, 1885\t\"O'NEILL, NEB., FRIDAY, OCT. 9, 1885\" indicates local town; prices for farm produce; \"Caught-on-the-Fly\" is a section heading; not a formal market report but a dealer's buying list.\n\t\tCommodity\t\tPrice\tper\t\tb\n\t\tRye\t\t25 cts\tcts\tu\t1\n\t\tOats\t\t16 cts\tcts\tu\t1\n\t\tEggs\t\t10 cts\tcts\tu\t1\n\t\tWheat\t\t40 cts\tcts\tu\t1\n\t\tFat steers\t\t$3.00\tper\tu\t1\n\t\tButter\t\t12½ cts\tcts\tu\t1\n\t\tHogs\t\t$2.50 and 2.75\tper\tu\t1\n\t\tFat cows\t\t$2.50 and 2.60\tper\tu\t1\n\t\t'ers to ye\t\tper\tu\t1\nN\tNo distant markets.",
+ "usage": {
+  "prompt_tokens": 2222,
+  "completion_tokens": 570,
+  "total_tokens": 2792,
+  "cost": 0.00089148,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00089148,
+   "upstream_inference_prompt_cost": 0.00046398,
+   "upstream_inference_completions_cost": 0.0004275
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 9.43,
+ "cost": 0.00089148,
+ "error": null,
+ "model": "qwen/qwen3-vl-8b-instruct",
+ "id": "ML_2010270509_18851009e1",
+ "extra": {}
+}

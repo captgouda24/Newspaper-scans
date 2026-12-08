@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t1\t0.90 0.07 0.97 0.93\tL\tMARKET REPORT.\t\t\n\tMarket Report\tWheat\t\t4\tper bu\tu\t1\n\tMarket Report\tRye\t\t30\tper bu\tu\t1\n\tMarket Report\tOats\t\t20\tper bu\tu\t1\n\tMarket Report\tCorn\t\t30\tper bu\tu\t1\n\tMarket Report\tBarley\t\t25@30\tper bu\tu\t1\n\tMarket Report\tPotatoes\t\t25\tper bu\tu\t1\n\tMarket Report\tOnions\t\t1.00\tper bu\tu\t1\n\tMarket Report\tButter\t\t10\tper lb\tu\t1\n\tMarket Report\tEggs\t\t08\tper doz\tu\t1\n\tMarket Report\tFlour\t\t2.00@3.25\tper bu\tu\t1\n\tMarket Report\tHay\t\t2.50\tper ton\tu\t1\n\tMarket Report\tGreen hides\t\t05\tper lb\tu\t1\n\tMarket Report\tDry hides\t\t08\tper lb\tu\t1\n\tMarket Report\tDressed Hogs\t\t25\tper cw\tu\t1\nR\t3\t0.45 0.14 0.75 0.35\tL\tCaught-on-the-Fly.\t\t\n\tCaught-on-the-Fly\tRve\t\t25 cts.\t\tu\t1\n\tCaught-on-the-Fly\tOats\t\t16 cts.\t\tu\t1\n\tCaught-on-the-Fly\tEggs\t\t10 cts.\t\tu\t1\n\tCaught-on-the-Fly\tWheat\t\t40 cts.\t\tu\t1\n\tCaught-on-the-Fly\tFat steers\t\t$3\t\tu\t1\n\tCaught-on-the-Fly\tButter\t\t12 1/2 cts.\t\tu\t1\n\tCaught-on-the-Fly\tHogs\t\t$2.50 and 2.75\t\tu\t1\n\tCaught-on-the-Fly\tFat cows\t\t$2.50 and $2.60\t\tu\t1\n\tCaught-on-the-Fly\t'Ers to ye\t\t\t\tu\t1\nN\tPage 1: units (per bu, lb, ton, cw) inferred from standard market practice as not explicitly printed. Page 3: \"Rve\" is transcribed as printed.",
+ "usage": {
+  "prompt_tokens": 1498,
+  "completion_tokens": 574,
+  "total_tokens": 2072,
+  "cost": 0.00034496,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00034496,
+   "upstream_inference_prompt_cost": 0.0001498,
+   "upstream_inference_completions_cost": 0.00019516
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "KT",
+ "finish": "stop",
+ "seconds": 3.43,
+ "cost": 0.00034496,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_2010270509_18851009e1",
+ "extra": {}
+}

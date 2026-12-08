@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.041 0.169 0.302 0.525\tL\tHARRISON MARKETS.\tHarrison\tCorrected Wednesday\t\t\n\t\tWheat\tNo. 2\t45@50\tper bushel\tb\t1\n\t\tPotatoes\tper bush\t20\tper bush\tu\t1\n\t\tEggs\tper doz\t3\tper doz\tu\t1\n\t\tButter\tper lb\t4 1/2\tper lb\tu\t1\n\t\tSugar\tper lb\t3 1/2\tper lb\tu\t1\n\t\tFlour\tper cwt\t1.00\tper cwt\tu\t1\n\t\tLumber\tper m. ft\t15\tper m. ft\tu\t1\nN\tThe article mentions \"Highest market prices\" for Grant Guthrie.",
+ "usage": {
+  "prompt_tokens": 1473,
+  "completion_tokens": 196,
+  "total_tokens": 1669,
+  "cost": 9.325e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 9.325e-05,
+   "upstream_inference_prompt_cost": 7.365e-05,
+   "upstream_inference_completions_cost": 1.96e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 5.87,
+ "cost": 9.325e-05,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_2018270201_18921229e1",
+ "extra": {}
+}

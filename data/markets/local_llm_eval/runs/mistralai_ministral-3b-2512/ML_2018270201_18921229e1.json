@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\n\nR\t1\t0.041 0.169 0.302 0.525\tL\tHARRISON MARKET.\tHarrison\tCorrected every Thursday\n\t\tSheat-per bushel\t45@50\n\t\tTurnips-per bushel\t40\n\t\tCorn-sorts-per hundred $\t1 00\n\t\tFeed-chopped-per hundred $\t1 25\n\t\tPotatoes-per bushel\t20\n\t\tHogs-per doz.\t2 40\n\t\tPigs-per doz.\t3\n\t\tBeef-per ton\t4 30\n\t\tHay-per ton\t4 50\n\t\tRoughage-per cord\t3 50\n\t\tHides-native-per m. ft.\t15 00\n\nN\tNotes: The prices are local to Harrison and corrected weekly as indicated. The image does not show the full range of commodities or grades for each commodity, but the visible prices are transcribed as given.",
+ "usage": {
+  "prompt_tokens": 3479,
+  "completion_tokens": 234,
+  "total_tokens": 3713,
+  "cost": 0.0003137,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003137,
+   "upstream_inference_prompt_cost": 0.0002903,
+   "upstream_inference_completions_cost": 2.34e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Mistral",
+ "finish": "stop",
+ "seconds": 2.06,
+ "cost": 0.0003137,
+ "error": null,
+ "model": "mistralai/ministral-3b-2512",
+ "id": "ML_2018270201_18921229e1",
+ "extra": {}
+}

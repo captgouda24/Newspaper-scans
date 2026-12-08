@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.041 0.169 0.302 0.525\tL\tHARRISON MARKET.\tHarrison\tCorrected every Thursday\n\t\tWheat\t\t45@50\tper bushel\tb\t1\n\t\tOats\t\t70\tper bushel\tb\t1\n\t\tCorn\t\t40\tper hundred lbs\tb\t1\n\t\tHay\t\t100\tper hundred lbs\tb\t1\n\t\tChopped\t\t125\tper hundred lbs\tb\t1\n\t\tPotatoes\t\t20\tper bushel\tb\t1\n\t\tButter\t\t29\tper lb\tb\t1\n\t\tEggs\t\t20\tper doz\tb\t1\n\t\tPoultry\t\t24 40\tper doz\tb\t1\n\t\tHides\t\t4 1/2\tper lb\tb\t1\n\t\tWool\t\t4 50\tper ton\tb\t1\n\t\tWood\t\t3 50\tper cord\tb\t1\n\t\tLumber\t\t15 00\tper m. ft\tb\t1\nN\tNote: The market report is local as it mentions \"Corrected every Thursday\" and lists prices for various commodities typical of a local market.",
+ "usage": {
+  "prompt_tokens": 3479,
+  "completion_tokens": 303,
+  "total_tokens": 3782,
+  "cost": 0.000321525,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000321525,
+   "upstream_inference_prompt_cost": 0.000260925,
+   "upstream_inference_completions_cost": 6.06e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 5.49,
+ "cost": 0.000321525,
+ "error": null,
+ "model": "mistralai/mistral-small-3.2-24b-instruct",
+ "id": "ML_2018270201_18921229e1",
+ "extra": {}
+}

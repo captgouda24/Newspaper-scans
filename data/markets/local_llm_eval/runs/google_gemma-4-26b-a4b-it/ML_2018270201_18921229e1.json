@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.04 0.17 0.30 0.35\tL\tHARRISON MARKET.\tHarrison\t\tCorrected every Thursday.\n\t\tWheat\tper bushel\t45@50\tper bu\ts\t1\n\t\tOats\tper bushel\t25\tper bu\ts\t1\n\t\tCorn\tper bushel\t40\tper bu\ts\t1\n\t\tPotatoes\tper bushel\t50\tper bu\ts\t1\n\t\tButter\tper lb\t20\tper lb\ts\t1\n\t\tEggs\tper doz.\t2 40\tper doz.\ts\t1\n\t\tPoultry\tper doz.\t2\tper doz.\ts\t1\n\t\tHens\tper lb\t3\tper lb\ts\t1\n\t\tBeans\tper bushel\t4\tper bu\ts\t1\n\t\tFlour\tper ton\t4 50\tper ton\ts\t1\n\t\tFood\tper cwt.\t3 50\tper cwt.\ts\t1\n\t\tLumber\ttan-native - per m. ft.\t15 00\tper m. ft.\ts\t1\nN\tThe market report is split across Image 1 and Image 2.",
+ "usage": {
+  "prompt_tokens": 1496,
+  "completion_tokens": 286,
+  "total_tokens": 1782,
+  "cost": 0.0002354,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0002354,
+   "upstream_inference_prompt_cost": 0.0001496,
+   "upstream_inference_completions_cost": 8.58e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 2.85,
+ "cost": 0.0002354,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_2018270201_18921229e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.001 0.807 0.187 1.0\tL\tMARKET REPORT.\tFremont\t\t$40\t0.06 0.70 0.18 0.84\n\t\tWheat\t\t$40\tper bu\tb\t1\n\t\tRye\t\t30\tper bu\tb\t1\n\t\tOats\t\t20\tper bu\tb\t1\n\t\tCorn\t\t30\tper bu\tb\t1\n\t\tBarley\t\t25@30\tper bu\tb\t1\n\t\tPotatoes\t\t25\tper bu\tb\t1\n\t\tOnions\t\t1.00\tper bu\tb\t1\n\t\tButter\t\t10\tper lb\tb\t1\n\t\tEggs\t\t08\tper doz\tb\t1\n\t\tFlour\t\t2.00@3.25\tper bu\tb\t1\n\t\tHay\t\t2.50\tper ton\tb\t1\n\t\tGreen hides\t\t05\tper lb\tb\t1\n\t\tDry hides\t\t03\tper lb\tb\t1\n\t\tDressed Hogs\t\t25\tper cwt\tb\t1\nR\t2\t0.019 0.139 0.196 0.43\tL\tCaught-on-the-Fly.\tOneida\tOct. 9, 1885\t\t0.05 0.1 0.15 0.43\n\t\tRye\t\t25 cts.\tper bu\tb\t1\n\t\tOats\t\t16 cts.\tper bu\tb\t1\n\t\tEggs\t\t10 cts.\tper doz\tb\t1\n\t\tWheat\t\t40 cts.\tper bu\tb\t1\n\t\tFat steers\t\t$3.\tper cwt\tb\t1\n\t\tButter\t\t12½ cts.\tper lb\tb\t1\n\t\tHogs\t\t$2.50 and 2.75\tper cwt\tb\t1\n\t\tFat cows\t\t$2.50 and $2.60\tper cwt\tb\t1\nN\tNo distant market reports. The second image contains a list of prices under the heading \"Caught-on-the-Fly.\" which appears to be a local market report. The first image contains a \"MARKET REPORT\" section with prices for various commodities. The page numbers are 1 and 2.",
+ "usage": {
+  "prompt_tokens": 2222,
+  "completion_tokens": 575,
+  "total_tokens": 2797,
+  "cost": 0.0006783,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006783,
+   "upstream_inference_prompt_cost": 0.0003333,
+   "upstream_inference_completions_cost": 0.000345
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 9.25,
+ "cost": 0.0006783,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_2010270509_18851009e1",
+ "extra": {}
+}

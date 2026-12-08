@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t1\t0.91 0.11 0.99 0.82\tL\tMARKET REPORT.\t\tOct. 9 1885\t\t\n\t\tWheat\t\t\t40\t\tu\t1\n\t\tRye.\t\t\t20\t\tu\t1\n\t\tOats.\t\t\t20\t\tu\t1\n\t\tCorn.\t\t\t30\t\tu\t1\n\t\tBarley.\t25@30\t\tu\t1\n\t\tPotatoes.\t\t\t25\t\tu\t1\n\t\tOnions.\t\t\t1.00\t\tu\t1\n\t\tButter.\t\t\t10\t\tu\t1\n\t\tEggs.\t\t\t08\t\tu\t1\n\t\tFlour.\t2.00@3.25\t\tu\t1\n\t\tHay.\t\t\t2.50\t\tu\t1\n\t\tGreen hides.\t\t\t05\t\tu\t1\n\t\tDry hides.\t\t\t08\t\tu\t1\n\t\tDead hogs.\t\t\t25\t\tu\t1\n\t\tDressed Hogs.\t\t\t25\t\tu\t1\nR\t3\t0.50 0.49 0.85 0.75\tL\tCaught-on-the-Fly.\t\tOct. 17th\t\t\n\t\tRve\t\t\t25 cts.\t\tu\t1\n\t\tOats\t\t\t16 cts.\t\tu\t1\n\t\tEggs\t\t\t10 cts.\t\tu\t1\n\t\tWheat\t\t\t40 cts.\t\tu\t1\n\t\tFat steers\t\t\t$3.\t\tu\t1\n\t\tButter\t\t\t12 1/2 cts.\t\tu\t1\n\t\tHogs\t\t\t$2.50 and 2.75.\t\tu\t1\n\t\tFat cows\t\t\t$2.50 and $2.60.\t\tu\t1\nN\tImage 1 market report has no location or date specified in heading, but follows O'Neill, Neb. date in Image 2; treated as local. Image 2 \"Caught-on-the-Fly\" is a list of local prices/items.",
+ "usage": {
+  "prompt_tokens": 1493,
+  "completion_tokens": 457,
+  "total_tokens": 1950,
+  "cost": 0.000219096,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000219096,
+   "upstream_inference_prompt_cost": 0.0001142145,
+   "upstream_inference_completions_cost": 0.0001048815
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "NextBit",
+ "finish": "stop",
+ "seconds": 5.48,
+ "cost": 0.000219096,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_2010270509_18851009e1",
+ "extra": {}
+}

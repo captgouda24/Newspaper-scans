@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.075 0.505 0.215 0.635\tL\tLOCAL MARKET QUOTATIONS\t\tThe following prices prevail on the local market today, September 29th.\t\tTown not printed in the heading. Recorded as local because the heading reads \"Local Market Quotations.\" Wheat, grade and per-unit not printed. Coal omitted (not farm produce).\n\t\tWheat\ttop\t$1.15\t\tu\t1\n\t\tCorn, oats and barley\t\t35c to 50c\t\tu\t1\n\t\tEggs\t\t28c\t\tu\t1\n\t\tCream\t\t34c\t\tu\t1\n\t\tHens\t\t12c to 17c\t\tu\t1\n\t\tSprings\t\t16c\t\tu\t1\n\t\tOld roosters\t\t6c\t\tu\t1\n\t\tTurkeys\t\t32c\t\tu\t1\n\t\tBran\t\t75c\t\tu\t1\n\t\tShorts\t\t$1.00\t\tu\t1\nN\tCoal, delivered, ton $14.50 is printed in the same list but was not transcribed. Text adjacent to the crop, on the right, is an unrelated article and may be outside this image.",
+ "usage": {
+  "prompt_tokens": 2616,
+  "completion_tokens": 1654,
+  "total_tokens": 4270,
+  "cost": 0.0010886,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0010886,
+   "upstream_inference_prompt_cost": 0.0002616,
+   "upstream_inference_completions_cost": 0.000827
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1318,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 8.59,
+ "cost": 0.0010886,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_sn82015485_19210929e1",
+ "extra": {}
+}

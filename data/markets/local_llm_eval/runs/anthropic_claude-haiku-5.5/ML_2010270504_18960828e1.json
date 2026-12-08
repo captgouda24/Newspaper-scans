@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.42 0.68 0.54 0.77\tD\tPRICES STILL GOING DOWN. Corn Makes a New Low Record and Wheat Drops Half a Cent.\tChicago\t\tChicago Aug. 26\t\nR\t2\t0.42 0.775 0.54 0.84\tD\tSouth Omaha Live Stock.\tSouth Omaha\t\tSouth Omaha, Aug. 26\tSouth Omaha is part of Omaha, a big city, so treated as distant.\nR\t2\t0.42 0.84 0.54 0.88\tD\tChicago Live Stock.\tChicago\t\tChicago, Aug. 26\t\nN\tPage 2 has three distant market reports (Chicago grain, South Omaha livestock, Chicago livestock). No local market report on this image. The \"Marvelous Results\" item is a patent-medicine testimonial, not a market report.",
+ "usage": {
+  "prompt_tokens": 2165,
+  "completion_tokens": 1772,
+  "total_tokens": 3937,
+  "cost": 0.0011025,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0011025,
+   "upstream_inference_prompt_cost": 0.0002165,
+   "upstream_inference_completions_cost": 0.000886
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1479,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 8.92,
+ "cost": 0.0011025,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_2010270504_18960828e1",
+ "extra": {}
+}

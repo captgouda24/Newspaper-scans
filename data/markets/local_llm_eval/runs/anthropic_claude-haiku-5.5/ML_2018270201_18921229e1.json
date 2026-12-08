@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.06 0.185 0.21 0.275\tL\tHARRISON MARKET.\tHarrison\tCorrected every Thursday\t\tHeading and table read from the page 1 crop. Issue date not printed in the market block.\n\t\tWheat\t\t45@50\tper bu\tu\t1\n\t\tOats\t\t30\tper bu\tu\t1\n\t\tCorn\t\t40\tper bu\tu\t1\n\t\tShorts\t\t1 00\tper cwt\tu\t1\n\t\tBran\t\t90\tper cwt\tu\t1\n\t\tFeed (chopped)\t\t1 25\tper cwt\tu\t1\n\t\tPotatoes\t\t50\tper bu\tu\t1\n\t\tButter\t\t20\tper lb\tu\t0\n\t\tEggs\t\t20\tper doz\tu\t0\n\t\tPoultry\t\t2 40\tper doz\tu\t1\n\t\tOnions\t\t3\tper lb\tu\t1\n\t\tBeans\t\t4½\tper lb\tu\t1\n\t\tCoal\t\t4 50\tper ton\tu\t1\n\t\tWood\t\t3 50\tper cord\tu\t1\n\t\tLumber (native)\t\t15 00\tper M ft\tu\t1\nN\tButter and eggs prices are uncertain in the scan. Their values were read as 20 and may be misread. Section and commodity labels are abbreviated where the scan is blurred (\"Horts\" read as Shorts, \"Pitter\" as Butter). The Harrison Market table is the only market report in the issue; image 2 contains no market prices.",
+ "usage": {
+  "prompt_tokens": 3667,
+  "completion_tokens": 2949,
+  "total_tokens": 6616,
+  "cost": 0.0018412,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0018412,
+   "upstream_inference_prompt_cost": 0.0003667,
+   "upstream_inference_completions_cost": 0.0014745
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2493,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 14.65,
+ "cost": 0.0018412,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_2018270201_18921229e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 3 4\nR\t2\t0.68 0.72 0.88 0.75\tL\tKnoxville Market.\tKnoxville\t\tCORRECTED WEEKLY BY ROCKAFELLO...\n\t\tApples, dried\tlb.\t1?\tlb.\tu\t1\n\t\tBeans\tbu.\t$2 00@3 00\tbu.\tu\t1\n\t\tBeeswax\tlb.\t25\tlb.\tu\t1\n\t\tButter\tlb.\t15@20\tlb.\tu\t1\n\t\tCheese\tlb.\t20\tlb.\tu\t1\n\t\tChickens\tdoz.\t2 00\tdoz.\tu\t1\n\t\tCoffee\tlb.\t35\tlb.\tu\t1\n\t\tCoal oil\tgal.\t35\tgal.\tu\t1\n\t\tCorn\tbu.\t35\tbu.\tu\t1\n\t\tCoal\tbu\t10\tbu\tu\t1\n\t\tCement\tbbl.\t4 10\tbbl\tu\t1\n\t\tEggs\tdoz.\t84\tdoz\tu\t1\n\t\tFish—Cod\tlb.\t10\tlb\tu\t1\n\t\tMackerel\tlb.\t8@10\tlb\tu\t1\n\t\tWhite\tlb.\t10\tlb\tu\t1\n\t\tFlour\tcwt.\t3 00\tcwt\tu\t1\n\t\tFeathers\tlb.\t55\tlb\tu\t1\n\t\tHides—Dry\tlb.\t12\tlb\tu\t1\n\t\tGreen\tlb.\t51\tlb\tu\t1\n\t\tHay\tton.\t6 00@14 00\tton\tu\t1\n\t\tHogs\tper ewt.\t5 50@6 00\tewt\tu\t1\n\t\tLard\tper lb.\t13@14\tlb\tu\t1\n\t\tMolasses—Sorghum\tgal.\t50\tgal\tu\t1\n\t\tSyrup\tgal.\t90@1 00\tgal\tu\t1\n\t\tOnions\tbu.\t40\tbu\tu\t1\n\t\tOats\tbu\t25\tbu\tu\t1\n\t\tPotatoes—White\tbu.\t25\tbu\tu\t1\n\t\tRaisins\tper lb.\t8?10@12?\tlb\tu\t1\n\t\tRags\tper lb.\t01\tlb\tu\t1\n\t\tSpring Wheat\tper bu.\t?\tbu\tu\t1\n\t\tSugar\tper lb.\t81@12?\tlb\tu\t1\n\t\tSalt\tper bbl.\t2 60\tbbl\tu\t1\n\t\tTea\tper lb.\t60@1 40\tlb\tu\t1\n\t\tTallow\tper lb.\t5\tlb\tu\t1\nR\t4\t0.88 0.90 0.98 0.94\tD\tChicago Markets.\tChicago\tAug. 9.\t\t\t\nN\tImage 2 contains a retail ad for Lutz & Hon.",
+ "usage": {
+  "prompt_tokens": 2107,
+  "completion_tokens": 737,
+  "total_tokens": 2844,
+  "cost": 0.000395,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 736,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000395,
+   "upstream_inference_prompt_cost": 0.0001739,
+   "upstream_inference_completions_cost": 0.0002211
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "CoreWeave",
+ "finish": "stop",
+ "seconds": 6.0,
+ "cost": 0.000395,
+ "error": null,
+ "model": "google/gemma-4-26b-a4b-it",
+ "id": "ML_sn82015854_18750812e1",
+ "extra": {}
+}

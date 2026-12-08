@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.761 0.603 0.932 0.883\tD\tNORTH PLATTE MARKETS.\tNorth Platte\tCorrected Weekly\tNote: \"North Platte\" is a town in Nebraska, but the report includes \"Minneapolis\" and \"Other Nebraska brands\" with prices, suggesting it's a local market report for North Platte. However, the OCR hint is \"distant\" because it's a city name. Since the report is for North Platte and includes local brands and prices, it's local. But per RULES, if unsure, record as local and say why. So: local, because it's a market report for North Platte, a town, and includes local brands and prices. The \"distant\" hint is from the OCR seeing \"Minneapolis\", but that's a distant city, not the market place. The market place is North Platte. So it's local.\n\t\tFEED.\tCorn, per cwt.\t85@90\tper cwt.\tb\t1\n\t\tFEED.\tOats, “\t“\t115@1.10\tper cwt.\tb\t1\n\t\tFEED.\tChopped Feed, per cwt.\t1.10\tper cwt.\tb\t1\n\t\tFEED.\tShorts, per cwt.\t1.10\tper cwt.\tb\t1\n\t\tFEED.\tBran, “\t“\t85@1.00\tper cwt.\tb\t1\n\t\tFLOUR.\tSunbeam\t3.50\tper bu\tb\t1\n\t\tFLOUR.\tOther Nebraska brands\t2.00@3.50\tper bu\tb\t1\n\t\tFLOUR.\tMinneapolis\t4.00\tper bu\tb\t1\n\t\tPRODUCE.\tBUTTER—Fair\t20\tper lb\tb\t1\n\t\tPRODUCE.\tCreamery\t25\tper lb\tb\t1\n\t\tPRODUCE.\tCreamery, per box\t50\tper box\tb\t1\n\t\tPRODUCE.\tEggs, per dozen\t25\tper dozen\tb\t1\n\t\tPRODUCE.\tPotatoes, per bushel\t50\tper bushel\tb\t1\n\t\tPRODUCE.\tBeans, per bushel\t2.25\tper bushel\tb\t1\n\t\tPRODUCE.\tCabbage, per lb\t03\tper lb\tb\t1\n\t\tPOULTRY.\tSpring Chickens\t25 to 40c\tper doz\tb\t1\nN\tNo market report for other pages.",
+ "usage": {
+  "prompt_tokens": 1893,
+  "completion_tokens": 598,
+  "total_tokens": 2491,
+  "cost": 0.00083023,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00083023,
+   "upstream_inference_prompt_cost": 0.00038173,
+   "upstream_inference_completions_cost": 0.0004485
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 9.77,
+ "cost": 0.00083023,
+ "error": null,
+ "model": "qwen/qwen3-vl-8b-instruct",
+ "id": "ML_2010270502_18851107e1",
+ "extra": {}
+}

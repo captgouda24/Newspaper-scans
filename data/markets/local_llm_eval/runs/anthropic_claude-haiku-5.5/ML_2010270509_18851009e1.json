@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t1\t0.02 0.90 0.17 0.97\tL\tMARKET REPORT.\t\tUndated (Oct. 9, 1885 issue)\t\tMarket list printed in the O'Neill paper, no town named in the heading; recorded as local because it is the paper's own market list.\n\t\tWheat\t\t40\t\tu\t1\n\t\tRye\t\t30\t\tu\t1\n\t\tOats\t\t20\t\tu\t1\n\t\tCorn\t\t30\t\tu\t1\n\t\tBarley\t\t25@30\t\tu\t1\n\t\tPotatoes\t\t25\t\tu\t1\n\t\tOnions\t\t1.00\t\tu\t1\n\t\tButter\t\t10\t\tu\t1\n\t\tEggs\t\t08\t\tu\t1\n\t\tFlour\t\t2.00@3.25\t\tu\t1\n\t\tHay\t\t2.50\t\tu\t1\n\t\tGreen hides\t\t05\t\tu\t1\n\t\tDry hides\t\t08\t\tu\t1\n\t\tDe?\t\t25\t\tu\t0\nR\t3\t0.04 0.26 0.14 0.33\tL\tCAUGHT-ON-THE-FLY\tO'Neill\tOct. 9, 1885\tO'NEILL, NEB., FRIDAY, OCT. 9, 1885\tShort local price items in a column of paper notes; recorded as local under the short-item rule, town assumed to be O'Neill.\n\t\tRye\t\t25 cts\t\tu\t1\n\t\tOats\t\t16 cts\t\tu\t1\n\t\tEggs\t\t10 cts\t\tu\t1\n\t\tWheat\t\t40 cts\t\tu\t1\n\t\tFat steers\t\t$3\t\tu\t1\n\t\tButter\t\t12½ cts\t\tu\t1\n\t\tHogs\t\t$2.50\t\tu\t0\n\t\tHogs\t\t2.75\t\tu\t1\n\t\tFat cows\t\t$2.50\t\tu\t1\n\t\tFat cows\t\t$2.60\t\tu\t1\nN\tPage 1 market list: the \"Dressed Hogs\" line has no printed price, so it is omitted. The \"De?\" line (price 25) is largely illegible, so the commodity is uncertain. Caught-on-the-Fly: the first Hogs price reads as $2.50 but could be $2.59, so it is marked illegible. The Caught-on-the-Fly prices are undated and are assigned to O'Neill by assumption.",
+ "usage": {
+  "prompt_tokens": 3074,
+  "completion_tokens": 3184,
+  "total_tokens": 6258,
+  "cost": 0.0018994,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0018994,
+   "upstream_inference_prompt_cost": 0.0003074,
+   "upstream_inference_completions_cost": 0.001592
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2499,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Claude Platform on AWS",
+ "finish": "stop",
+ "seconds": 15.79,
+ "cost": 0.0018994,
+ "error": null,
+ "model": "anthropic/claude-haiku-5.5",
+ "id": "ML_2010270509_18851009e1",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t8\nR\t8\t0.496 0.279 0.674 0.561\tL\tHogs and Cattle\t\t\t\tC. H. WALTERS. dealer's buying list\n\t\tHogs\t\t\t\t\tb\t1\n\t\tCattle\t\t\t\t\tb\t1",
+ "usage": {
+  "prompt_tokens": 1160,
+  "completion_tokens": 77,
+  "total_tokens": 1237,
+  "cost": 0.00017118,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00017118,
+   "upstream_inference_prompt_cost": 0.000145,
+   "upstream_inference_completions_cost": 2.618e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 1.82,
+ "cost": 0.00017118,
+ "error": null,
+ "model": "google/gemma-4-31b-it",
+ "id": "ML_2010270504_19150528e1_R",
+ "extra": {}
+}

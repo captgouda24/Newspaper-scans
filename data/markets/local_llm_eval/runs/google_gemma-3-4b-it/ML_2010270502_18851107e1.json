@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.761 0.603 0.932 0.883\tL\tCOOK STOVES!\tNorth Platte\tCorrected Wednesday\t\t\n\t\tnotice\tNOTICE\t\n\t\tButter-Fair Produce\tButter\tFair\t25 to 40c\tu\t1\n\t\tEggs, per dozen\tEggs\tCreamery\t50\tu\t1\n\t\tPotatoes, per bushel\tPotatoes\tNo. Nos\t50\tu\t1\n\t\tCabbage, per lb\tCabbage\tSpring Chickens\t2.35\tu\t1\nN\tThe advertisement is for stoves.",
+ "usage": {
+  "prompt_tokens": 1152,
+  "completion_tokens": 147,
+  "total_tokens": 1299,
+  "cost": 7.23e-05,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 7.23e-05,
+   "upstream_inference_prompt_cost": 5.76e-05,
+   "upstream_inference_completions_cost": 1.47e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 4.79,
+ "cost": 7.23e-05,
+ "error": null,
+ "model": "google/gemma-3-4b-it",
+ "id": "ML_2010270502_18851107e1",
+ "extra": {}
+}
