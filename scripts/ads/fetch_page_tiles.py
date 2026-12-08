@@ -338,13 +338,17 @@ def main():
         pdir = os.path.join(out, pid)
         os.makedirs(pdir, exist_ok=True)
         meta_path = os.path.join(pdir, "tiles.json")
-        if os.path.exists(meta_path):
-            m = json.load(open(meta_path)); svc, dims = m["service"], tuple(m["native_size"])
+        svc_path = os.path.join(pdir, "service.json")     # this page's IIIF service and size, from its first zoom
+        if os.path.exists(meta_path) or os.path.exists(svc_path):
+            m = json.load(open(meta_path if os.path.exists(meta_path) else svc_path))
+            svc, dims = m["service"], tuple(m["native_size"])
         else:
             base, _ = page_service(page_by_id(P, pid), out)
             svc, dims, note = resolve_service(base) if base else (None, None, "")
             if not svc:
                 print("FAILED"); return
+            # a second zoom of the same page needs no second info.json request (image-service allowance)
+            json.dump({"page_id": pid, "service": svc, "native_size": list(dims), "note": note}, open(svc_path, "w"))
         n = max([int(f[4:-4]) for f in os.listdir(pdir) if re.fullmatch(r"zoom\d+\.jpg", f)], default=0) + 1
         path = os.path.join(pdir, f"zoom{n}.jpg")
         sc = fetch_region(svc, dims, box, path)

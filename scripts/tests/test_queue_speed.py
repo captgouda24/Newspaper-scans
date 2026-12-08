@@ -25,6 +25,7 @@ ROOT = Path(__file__).resolve().parents[2]
 SUMMARY = ("STATUS.md", "status.json", "progress.json")
 os.environ["QUEUE_NO_LIMITS"] = "1"
 os.environ["QUEUE_ALLOW_LOCAL_CHANGES"] = "1"
+os.environ["MARKET_BULK_HF"] = "0"           # the feeder lists prepared batches on Hugging Face: no network here
 
 
 def git(*a, cwd):
