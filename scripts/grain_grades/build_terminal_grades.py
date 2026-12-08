@@ -52,6 +52,8 @@ def parse_label(label):
     if 'extra' in rest and grade not in ('extra',):
         rest = rest.replace('extra', ' '); grade = 'extra ' + grade
     cls = re.sub(r'\s+', ' ', rest).strip()
+    if cls == 'new':   # 'New No. N' barley (1885 renumbered schedule); kept in label_printed
+        cls = ''
     return cls, grade
 
 def grade_rank(grade):
