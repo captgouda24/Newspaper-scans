@@ -172,17 +172,24 @@ def screen_issue(P, W, pages=None, jobs=4):
     (merge() then keeps its OCR regions, as before the screen)."""
     t0 = time.time()
     f = os.path.join(W, "haiku_screen.json")
+    prm = json.load(open(P, encoding="utf-8"))
+    want = {pg["page_seq"] for pg in prm["pages"] if pages is None or pg["page_seq"] in pages}
+    old = {}
     if os.path.exists(f):
         try:
-            return json.load(open(f, encoding="utf-8"))
+            old = json.load(open(f, encoding="utf-8"))
         except ValueError:
-            pass
-    prm = json.load(open(P, encoding="utf-8"))
+            old = {}
+        # a page already screened is not screened again; a wider request (every page after the usual pages showed
+        # nothing) screens only the pages not done yet and adds them to the same file
+        if want <= {int(s) for s, v in (old.get("pages") or {}).items() if v}:
+            return old
     pages_dir = os.path.join(W, "pages")
     os.makedirs(pages_dir, exist_ok=True)
     if os.path.exists(os.path.join(W, "_issues.json")) and not os.path.exists(os.path.join(pages_dir, "_issues.json")):
         shutil.copy(os.path.join(W, "_issues.json"), pages_dir)     # prelocate's issue lookup: no second loc.gov call
-    todo = [pg for pg in prm["pages"] if pages is None or pg["page_seq"] in pages]
+    have = {int(s) for s, v in (old.get("pages") or {}).items() if v}      # a failed page (None) is tried again
+    todo = [pg for pg in prm["pages"] if pg["page_seq"] in want and pg["page_seq"] not in have]
 
     def one(pg):
         try:
@@ -193,9 +200,11 @@ def screen_issue(P, W, pages=None, jobs=4):
 
     with concurrent.futures.ThreadPoolExecutor(max(1, jobs)) as ex:
         got = dict(ex.map(one, todo))
+    got.update({int(s): v for s, v in (old.get("pages") or {}).items() if v or int(s) not in got})
     out = {"model": MODEL, "pages": {str(s): v for s, v in sorted(got.items())},
            "cost_usd": round(sum((v or {}).get("cost_usd", 0) for v in got.values()), 5),
-           "tokens": sum((v or {}).get("tokens", 0) for v in got.values()), "seconds": round(time.time() - t0, 1)}
+           "tokens": sum((v or {}).get("tokens", 0) for v in got.values()),
+           "seconds": round(time.time() - t0 + (old.get("seconds") or 0), 1)}
     json.dump(out, open(f, "w", encoding="utf-8"), indent=1)
     return out
 
@@ -225,7 +234,10 @@ def merge(reg, scr, prm, audit=False):
     # the report (prefetch_zooms STEPS 2)
     nwo += [s for s in sorted(local - has) if s not in nwo]
     summary = {"model": scr.get("model"), "screened": sorted(verdict), "failed": sorted(int(s) for s, v in (scr.get("pages") or {}).items() if not v),
-               "local_pages": sorted(local), "ocr_regions_dropped": len(reg.get("regions") or []) - len(regions),
+               "local_pages": sorted(local),
+               # every page of the issue has a verdict: what era_status (scripts/queue.py) needs before a
+               # paper-decade may close as empty (HAIKU_CLOSE_MIN)
+               "all_pages": set(by_seq) <= set(verdict), "ocr_regions_dropped": len(reg.get("regions") or []) - len(regions),
                "regions_added": len(added), "cost_usd": scr.get("cost_usd"), "audit": bool(audit)}
     return {**reg, "regions": regions + added, "pages_without_ocr": nwo, "haiku_screen": summary}
 

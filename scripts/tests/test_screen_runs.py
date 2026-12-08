@@ -125,10 +125,14 @@ def load_queue(wt):
     return m
 
 
-def read(wt, tid, local=False, distant=False):
+def read(wt, tid, local=False, distant=False, haiku=True):
+    """A finished issue; haiku: Haiku-screened on every page (queue.HAIKU_CLOSE_MIN needs some before closing)."""
     (wt / "done" / f"{tid}.json").write_text(json.dumps({"task_id": tid}))
     d = wt / "results/market_local" / tid
     d.mkdir(parents=True, exist_ok=True)
+    (d / "regions.json").write_text(json.dumps({"pages": [{"page_seq": 1}], "regions": [],
+                                                "haiku_screen": {"screened": [1] if haiku else [], "failed": [],
+                                                                 "all_pages": haiku}}))
     reps = ([{"distant": False, "rows": [{"x": 1}]}] if local else []) + ([{"distant": True, "rows": []}] if distant else [])
     (d / "issue.json").write_text(json.dumps({"reports": reps}))
 

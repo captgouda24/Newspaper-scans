@@ -405,6 +405,80 @@ EXTRA_RUNS_DISTANT = 2    # ... or this many if any read issue printed distant m
 # consecutive days of a daily; each extra run in another season (and year) than the runs before it.
 
 
+# ---- Haiku-screen rule for closing a paper-decade, re-screened decades, non-commercial papers (2026-12-08) ----
+# The sampling check (notes/sampling_check.md) re-read 100 issues the pipeline called empty: 27% had a local market,
+# and none of those misses had been through the Haiku page screen. So a paper-decade may close as empty only once at
+# least HAIKU_CLOSE_MIN of its empty issues were Haiku-screened on EVERY page (regions.json "haiku_screen" with no page
+# missing or failed, or an all-page re-screen in data/markets/rescreen/rescreen_issues.jsonl). Until then it stays
+# "extend" and reads one more run (the feeder now Haiku-screens every page of an issue before calling it empty).
+HAIKU_CLOSE_MIN = 2
+HAIKU_EXTRA_RUNS = 2      # at most this many runs beyond EXTRA_RUNS(_DISTANT) to reach HAIKU_CLOSE_MIN; after that the
+# decade stays "extend" (not closed) with nothing more let through, until a re-screen (rescreen_closed.py) covers it
+RESCREEN = ROOT / "data" / "markets" / "rescreen"      # scripts/markets/rescreen_closed.py
+NONCOMMERCIAL = ROOT / "data" / "markets" / "noncommercial_papers.csv"
+_RS = {}
+
+
+def rescreen_data():
+    """{"full": issues re-screened by Haiku on every page, "reopen": {era: {"issues": [...]}}} from the repo."""
+    if not _RS:
+        full = set()
+        f = RESCREEN / "rescreen_issues.jsonl"
+        if f.exists():
+            for line in f.read_text(encoding="utf-8").splitlines():
+                try:
+                    j = json.loads(line)
+                except ValueError:
+                    continue
+                if not j.get("failed") and len(j.get("screened") or []) >= int(j.get("n_pages") or 1):
+                    full.add(j["issue"])
+        _RS.update(full=full, reopen=read_json(RESCREEN / "reopen.json") or {})
+    return _RS
+
+
+def haiku_all_pages(type_, tid):
+    """True if the issue was Haiku-screened on every page (by the feeder, or by the closed-decade re-screen)."""
+    if tid in rescreen_data()["full"]:
+        return True
+    reg = read_json(WT / "results" / type_ / tid / "regions.json") or {}
+    h = reg.get("haiku_screen") or {}
+    if not h:
+        return False
+    if "all_pages" in h:
+        return bool(h["all_pages"])
+    n = len(reg.get("pages") or [])
+    return bool(n) and not h.get("failed") and len(h.get("screened") or []) >= n
+
+
+def reopened_hits():
+    """Issues the re-screen found a local page in: offered for a second reading (<id>_R), like checks/."""
+    return {t for v in rescreen_data()["reopen"].values() for t in v.get("issues") or []}
+
+
+_NC = {}
+
+
+def noncommercial_lccns():
+    """Papers that are not ordinary commercial town papers (African-American press, Populist/labour/reform,
+    society/institutional; hand-classified in the sampling check): none had a local market in a full re-read.
+    They are not dropped, only read after every other paper (source_candidates)."""
+    if "l" not in _NC:
+        _NC["l"] = ({r["lccn"] for r in csv.DictReader(open(NONCOMMERCIAL, encoding="utf-8"))}
+                    if NONCOMMERCIAL.exists() else set())
+    return _NC["l"]
+
+
+def defer_noncommercial(rows):
+    """The rows in their order, except those of non-commercial papers, which come after all the others."""
+    nc, later = noncommercial_lccns(), []
+    for r in rows:
+        if r.get("lccn") in nc:
+            later.append(r)
+        else:
+            yield r
+    yield from later
+
+
 def _has_distant(type_, tid):
     d = read_json(WT / "results" / type_ / tid / "issue.json") or {}
     return any(r.get("distant") for r in d.get("reports", []))
@@ -430,7 +504,7 @@ def era_status(src):
             left[e] += 1
             st[e] = "pending"
     # every finished issue of the source (sample or not): a local market report opens its era; the rest are counted
-    distant, done = set(), set()
+    distant, done, haiku = set(), set(), collections.Counter()
     pfx = src.get("id_prefix", "AP") + "_"
     for f in (WT / "done").glob(pfx + "*.json"):
         if f.stem.endswith("_R"):
@@ -444,21 +518,38 @@ def era_status(src):
             if _has_local(src["type"], f.stem):
                 st[e] = "open"
             else:
+                haiku[e] += haiku_all_pages(src["type"], f.stem)
                 if e not in distant and _has_distant(src["type"], f.stem):
                     distant.add(e)
     out = {}
     _EXT_NEED.clear()
+    reopen = rescreen_data()["reopen"] if src.get("type") == "market_local" else {}
     for e, v in st.items():
-        if v == "open":
+        if v == "open" or e in reopen:      # reopen: the all-page re-screen found a local market in the decade
             out[e] = "open"
         elif left[e]:
             out[e] = "pending"
         else:
-            _EXT_NEED[e] = EXTRA_RUNS_DISTANT if e in distant else EXTRA_RUNS
-            out[e] = "closed" if extension_ids(src, e) <= done else "extend"
+            out[e] = "extend"
+            base = EXTRA_RUNS_DISTANT if e in distant else EXTRA_RUNS
+            # HAIKU_CLOSE_MIN: with every run read but too few issues Haiku-screened on every page, one more run
+            # (its issues are screened on every page by the feeder), up to HAIKU_EXTRA_RUNS more
+            for k in range(HAIKU_EXTRA_RUNS + 1):
+                _EXT_NEED[e] = base + k
+                if not extension_ids(src, e) <= done:
+                    break               # this run is still being read
+                if close_ok(haiku[e]):
+                    out[e] = "closed"
+                    break
     for e in [e for e, v in out.items() if v != "extend"]:
         _EXT_NEED.pop(e, None)
     return out
+
+
+def close_ok(n_haiku):
+    """May a paper-decade whose sample and extra runs are all read without a local market close? Only if at least
+    HAIKU_CLOSE_MIN of its empty issues were Haiku-screened on every page (haiku_all_pages)."""
+    return n_haiku >= HAIKU_CLOSE_MIN
 
 
 _EXT_NEED = {}     # era -> extra runs to read before closing it (set by era_status)
@@ -622,7 +713,8 @@ def _own_first_reading(tid, who):
 def check_ids():
     """Issues read by a non-Claude model that a Claude session must read again (<id>_R) to check the model."""
     d = WT / "checks"
-    return {p.name for p in d.iterdir()} if d.exists() else set()
+    # also the issues where the closed-decade re-screen found a local page (reopened_hits): read again (<id>_R)
+    return ({p.name for p in d.iterdir()} if d.exists() else set()) | reopened_hits()
 
 
 def source_candidates(src, taken, done_ids, k, checks=frozenset(), allow_r=True, who=None, rows=None):
@@ -632,7 +724,10 @@ def source_candidates(src, taken, done_ids, k, checks=frozenset(), allow_r=True,
     (default: the whole index)."""
     out, n, every = [], int(src.get("pages_per_task", 2)), int(src.get("replicate_every", 0))
     eras = era_status(src) if src.get("screen") else None
-    for r in (_source_rows(src) if rows is None else rows):
+    rows = _source_rows(src) if rows is None else rows
+    if src.get("type") == "market_local":
+        rows = defer_noncommercial(rows)     # non-commercial papers last (noncommercial_lccns)
+    for r in rows:
         if eras is not None and _gated(r, eras, _source_tid(r, 1, src), src):
             continue   # this paper-era's sample has not shown a local market (yet, or ever): don't read the rest
         npg = int(r["n_pages"])
