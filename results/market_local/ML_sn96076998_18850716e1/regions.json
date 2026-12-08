@@ -1,0 +1,100 @@
+{
+ "issue": "ML_sn96076998_18850716e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6993,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4364,
+   "ocr_real_words": 0.86,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.84,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4526,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.838,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 7747,
+   "ocr_real_words": 0.88,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076998_18850716_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.043,
+    0.074,
+    0.179,
+    0.25
+   ],
+   "ocr_hint": "Buckwheat Flour, per hundred pound, 3. B0\nMeat beef, per barrel, U 50.\nExtra mm pork, per barrel, 14 60.\nHeAned lard, per pound, 10 cent.\nHam, aiuar cured, per ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.31,
+     0.674,
+     0.451,
+     0.959
+    ],
+    "ocr_hint": "TtEZVKS $8.05 ( 8.7\nnoon 4.25 ( 4.75\nWheat No. l White ,V Ui L01\nCorn No. 3 .53 Vt .64\nOAT8 White .81) Ht .43\nPom New Meea. 10.73 mi.3.1\nLard ' .064-1 .07\nBeeve",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
