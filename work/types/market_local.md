@@ -44,7 +44,7 @@ If a zoom could not be pre-fetched, `next` says "no images pre-fetched" and prin
 4. For a page in `pages_without_ocr`, fetch its overview (`--overview-only --only <page_id>`); if it shows a market heading or a block of short lines ending in figures, zoom on it.
 5. **What counts as local:** prices in the paper's own town or nearby towns, for farm produce, live stock, grain, hay, wood, hides, wool, poultry, dairy: "Local Markets", "Home Markets", "<Town> Markets", "Corrected weekly by...", "Prices paid for produce", a dealer's buying list set as a table, a local stock-yard report in a stock-yard town, a short item like "Butter sold Saturday at 20 cents". If unsure whether a market is local, record it as local and say why in `note`.
    Not market reports: store retail ads (skip), tax valuation lists, prize lists, crop yields, feed-value tables.
-6. **Transcribe exactly what is printed; never infer.** An unclear character is `?` in `price_text`. A wrong number is worse than a missing one.
+6. **Transcribe exactly what is printed; never invent rows or prices.** Write your best reading of every digit. A faint, smudged or broken digit goes in square brackets with your reading: `4[0]`, `1.[0]0`, `12[½]`. Use `?` only for a digit you cannot read at all (no reasonable reading). A bracketed guess keeps the price and flags the doubt; a `?` loses the price.
 7. One row per printed price. "Wheat ... 60@65" is one row with a range; buying and selling columns are two rows. Repeat the commodity on every grade line ("Hogs — heavy", "Hogs — light").
 
 ## Output (`out/issue.json`)

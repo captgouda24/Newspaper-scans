@@ -123,7 +123,7 @@ Issue {issue}: {paper}, {date} ({weekday}), {n_pages} pages. Params: {params}. W
    dairy, poultry, hides, wool, wood, hay; buying or selling lists of local dealers). It is DISTANT if it is a big-city
    market (Chicago, New York, St. Louis, Kansas City, Omaha, Toledo, Cincinnati...) - record it, no rows. Retail store
    ads with prices are NOT market reports (note them only if they look like a dealer's produce list).
-4. Transcribe each local report exactly as printed, one row per printed price; never infer; unclear character = "?".
+4. Transcribe each local report exactly as printed, one row per printed price; never invent; best reading of every digit, a doubtful digit in [brackets] ("4[0]"), "?" only if unreadable.
 5. Work ONE PAGE AT A TIME. Images are removed from your context after a while, so as soon as you have finished a
    page (overview, every tile, zooms) and BEFORE opening the next page, append one JSON line for it to
    {wd}/out/pages.jsonl (shell `echo '...' >> file` is fine):
