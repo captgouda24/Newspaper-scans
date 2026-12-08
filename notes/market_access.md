@@ -57,3 +57,12 @@ line opens, so the 100+ towns already on a line in 1870 also contribute within-t
 log(p_local/p_Chicago) on log c_o,Chicago,t for export goods (wheat, corn, oats, hogs, cattle); log p on lnMA for
 local goods (butter, eggs, hay); |Δ log p_ij| on the bilateral least cost c_ij,t for town pairs. Requires extending this
 MA back to the Atack 1868–1893 benchmarks with 1870–1890 county populations, since most price observations are 1870s–80s.
+
+## Done: MA 1870–1920 and price regressions (2026-12-08, branch `claude/rail-price-regs`)
+County MA by decade 1870–1920 is built from the DH county-to-county cost matrices for every decade
+(`NSFtranspCost.dta`), with Haines county populations moved to 1890 borders
+(`scripts/market_access/build_county_ma.py`, output `data/market_access/`). It covers θ = 8.22 and 3.05, an
+iceberg τ = 1 + c/38.7 (HR 2024), a 1870-population network-only version, and freight to Chicago and New York.
+Price regressions and the write-up are in `output/market_access/README.md`. In short: positive but insignificant
+elasticities (0.13, SE 0.10); the arbitrage slope on freight to Chicago is about −1 across towns but imprecise within
+towns; hay is the one robust product (0.64, SE 0.13). The pooled sign does not survive product × state × year FE.
