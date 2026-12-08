@@ -1,0 +1,136 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85030687_19020116e1",
+ "pages_checked": [
+  6
+ ],
+ "reports": [
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.818,
+    0.064,
+    0.96,
+    0.1
+   ],
+   "distant": true,
+   "heading": "Kansas City.",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": "Under MARKETS CORRECTED DAILY.",
+   "rows": []
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.818,
+    0.102,
+    0.96,
+    0.119
+   ],
+   "distant": true,
+   "heading": "Chicago.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "Under MARKETS CORRECTED DAILY.",
+   "rows": []
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.818,
+    0.12,
+    0.96,
+    0.138
+   ],
+   "distant": true,
+   "heading": "St. Louis Live Stock.",
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": "Under MARKETS CORRECTED DAILY.",
+   "rows": []
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.818,
+    0.14,
+    0.96,
+    0.161
+   ],
+   "distant": true,
+   "heading": "Cotton.",
+   "market_place": "Liverpool, New York, Galveston",
+   "date_text": null,
+   "source_text": null,
+   "note": "Under MARKETS CORRECTED DAILY.",
+   "rows": []
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.818,
+    0.163,
+    0.96,
+    0.214
+   ],
+   "distant": true,
+   "heading": "Wichita Grain.",
+   "market_place": "Wichita",
+   "date_text": null,
+   "source_text": null,
+   "note": "Futures table (Open/High/Low/Close for May/July), figures match Chicago board futures; treated as distant.",
+   "rows": []
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.818,
+    0.215,
+    0.96,
+    0.226
+   ],
+   "distant": false,
+   "heading": "Wichita Live Stock.",
+   "market_place": "Wichita",
+   "date_text": "MARKETS CORRECTED DAILY.",
+   "source_text": null,
+   "note": "Wichita stock-yard report; assumed local/nearby to the paper.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "HOGS",
+     "grade_text": null,
+     "price_text": "$5 35 @ 5 90",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  },
+  {
+   "page_seq": 6,
+   "bbox": [
+    0.818,
+    0.227,
+    0.96,
+    0.252
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": "Under MARKETS CORRECTED DAILY.",
+   "rows": []
+  }
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": []
+ },
+ "notes": "\"Wichita Grain\" is an options/futures table (Open, High, Low, Close Today, Close Y'day for Wheat/Corn/Oats May/July) whose figures look like Chicago futures; recorded as distant. If the paper is a Wichita paper, it could be judged local instead."
+}
