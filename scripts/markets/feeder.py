@@ -44,7 +44,8 @@ PACE_EVERY = 240        # seconds between usage-meter readings
 STOP_AT_PCT = 95.0      # never push the 5-hour meter past this
 WEEK_STOP_PCT = 97.0
 CLAIM_TIMEOUT = float(os.environ.get("MARKET_CLAIM_TIMEOUT", "1200"))   # seconds; see fill()
-CLAIM_CHUNK = int(os.environ.get("MARKET_CLAIM_CHUNK", "24"))     # issues per claim: one push however many
+CLAIM_CHUNK = int(os.environ.get("MARKET_CLAIM_CHUNK", "48"))     # issues per claim (24 until claims picked from a
+# wide, front-weighted window, 2026-12-08: a bigger batch no longer means more collisions): one push however many
 PRE_PARALLEL = int(os.environ.get("MARKET_PRE_PARALLEL", "12"))  # issues pre-located at once (the shared loc.gov
 # limiter, scripts/loc_rate.py, sets the real pace: more threads only stop one slow issue from holding up the rest)
 FILLERS = int(os.environ.get("MARKET_FILLERS", "2"))   # claim+pre-locate rounds running at once: the next batch is
