@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn83040592_19020222e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "NOT READ - needs re-queue. regions.json is broken: both page-1 region boxes have x0 > 1 and x0 > x1 ([1.225,0.537,1,0.702], [1.252,0.527,1,0.612]). The pages' iiif_base URLs also point to scans from different batches/papers (OHS, KHS, UNL Columbus Journal), so the page-to-image mapping looks corrupted. No zooms were fetched, to avoid transcribing the wrong paper. The empty result does not mean there is no market report; regions/params need fixing first. haiku_screen also failed on pages 1, 2, 8."
+}

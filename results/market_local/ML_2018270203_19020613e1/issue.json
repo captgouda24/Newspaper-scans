@@ -1,0 +1,115 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_2018270203_19020613e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.23,
+    0.17,
+    0.37,
+    0.19
+   ],
+   "distant": false,
+   "heading": "Local News (item)",
+   "market_place": "Loup City",
+   "date_text": null,
+   "source_text": null,
+   "note": "short local item: \"Geo. Peterson sold two loads of hogs on the Loup City market for $6.75 cts. per hundred.\"",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": null,
+     "price_text": "$6.75",
+     "per_text": "per hundred",
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.23,
+    0.6,
+    0.37,
+    0.63
+   ],
+   "distant": false,
+   "heading": "Local News (item)",
+   "market_place": "Loup City",
+   "date_text": null,
+   "source_text": null,
+   "note": "short local item: editor harvested strawberries and \"marketed a nice lot of them at 15 cents per quart\"; read from page overview",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Strawberries",
+     "grade_text": null,
+     "price_text": "15 cents",
+     "per_text": "per quart",
+     "side": "selling",
+     "legible": true
+    }
+   ]
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.8,
+    0.045,
+    0.98,
+    0.37
+   ],
+   "distant": true,
+   "heading": "THE LIVE STOCK MARKET. Latest Quotations from South Omaha and Kansas City. SOUTH OMAHA.",
+   "market_place": "South Omaha",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.8,
+    0.37,
+    0.98,
+    0.47
+   ],
+   "distant": true,
+   "heading": "KANSAS CITY.",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Strawberry item read from overview only (not zoomed); bboxes of the two local items are approximate."
+}

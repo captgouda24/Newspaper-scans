@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn95070058_19020613e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [
+   6,
+   7
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "regions.json lists no flagged regions (screen says 1). Pages 6 and 7 have no OCR; overview fetch failed for both (loc.gov lists no image), so they could not be checked. Also odd: iiif_base for several pages points to unrelated batches (Democratic_Banner, KHS TIR, UNC) - possible page-mapping error."
+}

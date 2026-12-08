@@ -1,0 +1,95 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn84029696_19030919e1",
+ "pages_checked": [
+  3
+ ],
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.31,
+    0.05,
+    0.44,
+    0.1
+   ],
+   "distant": true,
+   "heading": "MARKETS CORRECTED DAILY / Kansas City.",
+   "market_place": "Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.31,
+    0.1,
+    0.44,
+    0.12
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.31,
+    0.12,
+    0.44,
+    0.14
+   ],
+   "distant": true,
+   "heading": "Chicago Grain.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.31,
+    0.14,
+    0.44,
+    0.15
+   ],
+   "distant": true,
+   "heading": "St. Louis Live Stock.",
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.31,
+    0.17,
+    0.44,
+    0.221
+   ],
+   "distant": true,
+   "heading": "Chicago Futures.",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "All markets in \"MARKETS CORRECTED DAILY\" are distant (Kansas City, Chicago, St. Louis, plus cotton Liverpool/New York/Galveston, skipped). Chicago Futures continues below image edge; not fetched since distant. No local market seen."
+}
