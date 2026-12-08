@@ -1,0 +1,108 @@
+{
+ "issue": "ML_2015270825_18761210e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3770,
+   "ocr_real_words": 0.74,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.191,
+   "ocr_q": 0.72,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_caliente_ver02:data:2015270825:00415668399:1876121001:1129"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4150,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_caliente_ver02:data:2015270825:00415668399:1876121001:1130"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4105,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.071,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_caliente_ver02:data:2015270825:00415668399:1876121001:1131"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4239,
+   "ocr_real_words": 0.77,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.759,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_caliente_ver02:data:2015270825:00415668399:1876121001:1132"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2015270825_18761210_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.764,
+    0.387,
+    0.886,
+    0.472
+   ],
+   "ocr_hint": "Utah Produce and",
+   "distant_hint": false
+  },
+  {
+   "page_id": "2015270825_18761210_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.668,
+    0.39,
+    0.794,
+    0.476
+   ],
+   "ocr_hint": "Utah Produce and",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}
