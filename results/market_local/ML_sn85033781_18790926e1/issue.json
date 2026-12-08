@@ -1,0 +1,12 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85033781_18790926e1",
+ "pages_checked": [],
+ "reports": [],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "UNREAD: zoom fetch for the only region (page 1, box 0.204 0.636 0.354 0.722, OCR hint 'Produce. 1224') failed with HTTP 404. The iiif_base in params/regions looks mismatched: pages 1 and 8 point to lccn sn86061215, pages 3-7 to a Missouri SHSM batch, not sn85033781 (True Northerner, Paw Paw). No image was examined, so absence of a local market report is NOT confirmed; issue needs a re-read once image URLs are fixed."
+}
