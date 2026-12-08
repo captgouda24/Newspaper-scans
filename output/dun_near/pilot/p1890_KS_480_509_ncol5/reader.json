@@ -1,0 +1,63 @@
+{
+ "reader": "sonnet-5.5 single-shot + opus fix",
+ "model": "sonnet",
+ "fix_model": "opus",
+ "effort": "low",
+ "served_read": [
+  "claude-sonnet-5-5"
+ ],
+ "served_fix": [
+  "claude-opus-5-5"
+ ],
+ "key_id": "k1890",
+ "edition": "1890-07",
+ "loc_id": "00078734103",
+ "images": [
+  480,
+  509
+ ],
+ "crops_written": 30,
+ "lines": 839,
+ "flagged": 15,
+ "fixed": 15,
+ "format_repaired": 0,
+ "kept_with_note": 2,
+ "cost_read_usd": 0.363,
+ "cost_fix_usd": 0.2437,
+ "cost_usd": 0.6067,
+ "per_side": {
+  "0509_L": {
+   "lines": 151,
+   "flagged": 0,
+   "fixed": 0,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {}
+  },
+  "0480_L": {
+   "lines": 688,
+   "flagged": 15,
+   "fixed": 15,
+   "format_repaired": 0,
+   "kept_with_note": 2,
+   "reasons": {
+    "7 fields instead of 6": 2,
+    "5 fields instead of 6": 12,
+    "field shift: a rating code in the notes field": 1
+   }
+  }
+ },
+ "confidence": {
+  "0509_L": "C|unsure|Column 4 s1/c5 s1 start towns assumed as YATES CENTRE; c1 s1 first line has a pen-like margin mark omitted; several margin symbols approximate; c1 s1 WINGATE note field has a stray empty-width character; c1 s2 WINKLER'S MILLS T line added at top though the crop began mid-town.",
+  "0480_L": "C|unsure|Many margin symbols are approximate; a few ratings (e.g. Elmo Curry trade, Lodge/Lyons notes) and the Elwood heading at c1_s1 bottom were hard to read."
+ },
+ "missing_first_pass": {},
+ "meter": [
+  {
+   "rateLimitType": "five_hour",
+   "utilization": null,
+   "status": "allowed"
+  }
+ ],
+ "errors": []
+}
