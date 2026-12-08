@@ -1,0 +1,73 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_2018270203_19010816e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.06,
+    0.065,
+    0.21,
+    0.145
+   ],
+   "distant": false,
+   "heading": "Local News.",
+   "market_place": "Loup City",
+   "date_text": null,
+   "source_text": null,
+   "note": "Short item in Local News column: \"Murphys are hard to get at $1 25 per bushel.\" (Murphys = potatoes)",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Murphys (potatoes)",
+     "grade_text": null,
+     "price_text": "$1 25",
+     "per_text": "per bushel",
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.81,
+    0.06,
+    0.98,
+    0.44
+   ],
+   "distant": true,
+   "heading": "THE LIVE STOCK MARKET.",
+   "market_place": "South Omaha and Kansas City",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Live stock report on page 8 covers South Omaha and Kansas City (both distant), recorded as one distant report."
+}
