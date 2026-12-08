@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn95073194_18910617e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 7468,
+   "ocr_real_words": 0.894,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19020412-19050216:ocr:0877"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2658,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19020412-19050216:ocr:0879"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3712,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19020412-19050216:ocr:0881"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5039,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.053,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19020412-19050216:ocr:0883"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18910617_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.385,
+    0.806,
+    0.509,
+    0.995
+   ],
+   "ocr_hint": "Cattle Common to prime. S 4 00 & 6.00\nHogs Shipping grades 4.35 O4.0\ncREEPt 4Ov 5.50\nWheat Cash l.oo 1.00V\nCorn Cash r.\nOAT3 .44\nRye .84 Eggs Western 14 .15\nCat",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn95073194_18910617_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.697,
+    0.567,
+    0.822,
+    0.74
+   ],
+   "ocr_hint": "Potatoes... .... 12T.150\nFat hogs... 3 0OG37.r.\nFat cows... $1MW$2U(\nFat sheep.. isoouioo\nFat steers.. S3 2564 7.1\njreeoers . . . . $250300\nHams.... ... 1254315",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
