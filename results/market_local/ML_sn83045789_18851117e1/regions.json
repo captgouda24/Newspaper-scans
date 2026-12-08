@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn83045789_18851117e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8318,
+   "ocr_real_words": 0.737,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn87057928\\00340584466\\1906121301\\0939"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3603,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.96,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_beetlebailey:KCC_18950712-18980211:ocr:0035"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4168,
+   "ocr_real_words": 0.929,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn87057928\\00340584466\\1906121301\\0941"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 2866,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn87057928\\00340584466\\1906122001\\0944"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045789_18851117_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.465,
+    0.624,
+    0.583,
+    0.769
+   ],
+   "ocr_hint": "MARKETS BY TELEGRAPH.\nChlcseo urata and Produce.\nTne local grain trals was qalet today, th\nearly market being psrtlcnlarly uninteresting\nPrevious to the opeaing",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn83045789_18851117_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.568,
+    0.137,
+    0.783,
+    0.233
+   ],
+   "ocr_hint": "Newmarkets, etc.: are now on",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
