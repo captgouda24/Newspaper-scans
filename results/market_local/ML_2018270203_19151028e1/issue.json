@@ -1,0 +1,28 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_2018270203_19151028e1",
+ "pages_checked": [1,2,3,4,5,6,7,8,9,10],
+ "reports": [
+ {"page_seq":5,"bbox":[0.19,0.25,0.32,0.8],"distant":true,"heading":"LIVE STOCK PRICES AT SOUTH OMAHA","market_place":"South Omaha","rows":[]},
+ {"page_seq":7,"bbox":[0.44,0.38,0.57,0.4],"distant":false,"heading":null,"market_place":"Loup City","date_text":"Saturday","source_text":null,"note":"Local news item reports sale of two loads of new corn.","rows":[{"section":null,"commodity_text":"corn","grade_text":"new","price_text":"40 cents","per_text":"per cwt.","side":"selling","legible":true}]},
+ {"page_seq":7,"bbox":[0.31,0.9,0.44,0.97],"distant":false,"heading":null,"market_place":"Loup City","date_text":"Saturday","source_text":null,"note":"Local news item reports Walter Reed's onions on the Loup City market.","rows":[{"section":null,"commodity_text":"onions","grade_text":null,"price_text":"a dollar","per_text":"a bushel","side":"selling","legible":true}]},
+ {"page_seq":10,"bbox":[0.44,0.75,0.56,0.87],"distant":true,"heading":"LOUP CITY GETS BOSTON MONEY.","market_place":"Boston","rows":[]}
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "All ten page overviews inspected because bulk OCR was absent. Boston butter price is classified distant: the local maker shipped butter to the Boston market and received the stated price there. County claims lists and retail advertisements skipped."
+}
