@@ -15,6 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, "..", "ads"))
 import locate, screen                      # noqa: E402
+import ocr_quality                         # noqa: E402  OCR quality score (language from data/raw/ca_titles.csv)
 from fetch_page_tiles import page_service  # noqa: E402  (loc.gov issue lookup, cached in OUTDIR/_issues.json)
 sys.path.append(os.path.join(HERE, ".."))  # appended: scripts/queue.py must not shadow Python's queue
 import loc_rate                            # noqa: E402  shared per-machine limiter (scripts/loc_rate.py)
@@ -52,8 +53,11 @@ def merge(boxes):
     return out
 
 
-def page_regions(fp, p):
-    """Market-like regions on one page from its ALTO file: (page summary, regions). Used here and by bulk_prelocate.py."""
+def page_regions(fp, p, langs=None):
+    """Market-like regions on one page from its ALTO file: (page summary, regions). Used here and by bulk_prelocate.py.
+    The summary carries the page's OCR quality (ocr_quality.summary_fields: ocr_words, ocr_real_words, ocr_clean,
+    ocr_digits, ocr_q, ocr_band, ocr_langs), checked against langs, else the page's "language", else the paper's
+    language in data/raw/ca_titles.csv (by the page's lccn), else English."""
     cs = [c for c in locate.candidates(locate.lines(fp)) if screen.market_like(c)]
     boxes = [[max(0, c["bbox"][0] - 0.01), max(0, c["bbox"][1] - 0.04), min(1, c["bbox"][2] + 0.01), min(1, c["bbox"][3] + 0.04)]
              for c in cs]
@@ -63,7 +67,13 @@ def page_regions(fp, p):
                        and c["bbox"][2] <= b[2] + 0.02 and c["bbox"][3] <= b[3] + 0.02)
         regions.append(dict(page_id=p["page_id"], page_seq=p["page_seq"], box=[round(v, 3) for v in b],
                             ocr_hint=txt[:160], distant_hint=bool(DIST.search(txt))))
-    return dict(page_seq=p["page_seq"], ocr=True, candidates=len(cs)), regions
+    lccn = p.get("lccn") or str(p.get("page_id", "")).split("_")[0]
+    langs = langs or p.get("language") or ocr_quality.title_language(lccn) or None
+    try:
+        qf = ocr_quality.summary_fields(open(fp, "rb").read(), langs)
+    except Exception as e:             # the quality score must never cost us the regions
+        qf = dict(ocr_band=None, ocr_note=f"quality score failed: {e}")
+    return dict(page_seq=p["page_seq"], ocr=True, candidates=len(cs), **qf), regions
 
 
 def main():
