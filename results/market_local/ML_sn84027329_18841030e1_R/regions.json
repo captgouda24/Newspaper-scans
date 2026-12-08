@@ -1,0 +1,51 @@
+{
+ "issue": "ML_sn84027329_18841030e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.41,
+     0.162,
+     0.601,
+     0.318
+    ],
+    "ocr_hint": "lute absolute right ot every man to purchase goods Lacal Markets.\nwhere lie could get them cheapest, whether It POTATOES 20\u00a9 n\nbe In Mexico, Canada. France, or ",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ }
+}
