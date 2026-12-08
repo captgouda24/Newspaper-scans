@@ -66,8 +66,10 @@ def fetch(vol, img, outdir, gap):
             if e.code == 429:
                 loc.loc_rate.backoff(url)
             time.sleep(5 * (k + 1))
-        except ET.ParseError:
-            miss.write_text("parse"); return "missing"
+        except ET.ParseError:           # often a truncated download: retry, and give up only after the last try
+            if k == 3:
+                miss.write_text("parse"); return "missing"
+            time.sleep(5 * (k + 1))
         except Exception:
             time.sleep(5 * (k + 1))
     return "failed"
