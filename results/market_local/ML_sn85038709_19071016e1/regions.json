@@ -1,0 +1,230 @@
+{
+ "issue": "ML_sn85038709_19071016e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5347,
+   "ocr_real_words": 0.915,
+   "ocr_clean": 0.963,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4905,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.92,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.774,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5226,
+   "ocr_real_words": 0.801,
+   "ocr_clean": 0.927,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.758,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2795,
+   "ocr_real_words": 0.847,
+   "ocr_clean": 0.936,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.81,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3490,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.788,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4833,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.914,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.731,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4857,
+   "ocr_real_words": 0.886,
+   "ocr_clean": 0.941,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 3631,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.092,
+   "ocr_q": 0.863,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038709_19071016_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.427,
+    0.553,
+    0.893,
+    0.795
+   ],
+   "ocr_hint": "Detrcit Livestock Market.\nCATTLE (iood to ch' ice butchrs\nsteers and heil'eix, r. 0 1 7\"i; lieit\nto good butcher steers iind In ifeis.\n(T? 4 73: mixed butchers'",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn85038709_19071016_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.444,
+    0.443,
+    0.546,
+    0.529
+   ],
+   "ocr_hint": "GENERAL MARKETS.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038709_19071016_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn85038709_19071016_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn85038709_19071016_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  },
+  {
+   "page_id": "sn85038709_19071016_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.0,
+    0.44,
+    0.56,
+    1.0
+   ],
+   "ocr_hint": "haiku screen: r2c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  4,
+  5
+ ],
+ "page_filter": {
+  "usual_pages": [
+   1,
+   4,
+   8
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   4,
+   5
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 4,
+  "cost_usd": 0.01408,
+  "audit": true
+ }
+}
