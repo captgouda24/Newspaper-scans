@@ -93,3 +93,11 @@ with 4. OCR-text route done (`ocr_text_results.md`): it loses one half to two th
   other finished issues. Replies go to `data/markets/local_llm_eval/rescreen/`. The LoC page images are the
   bottleneck (one catalogue lookup per issue at 15 a minute, then 1–2 MB per page). Nothing is written to the
   queue; flagged pages are kept in work/ for checking.
+- **Re-screen, first 1,815 pages (333 issues, random order):** Qwen4 flagged a local report in 111 issues. Opus (our CLI,
+  same screen question and views) confirms 103 of them, and in 95 the report is on a page the reader never saw (no
+  OCR region, no overview). **Confirmed miss rate among finished no-report issues of papers that print markets:
+  30.9% [26.0–35.9%], about 1,300 [1,100–1,500] of the 4,231 issues.** Hand-checked examples:
+  - Tipton, Iowa, 1872-04-18 p4: a full "THE MARKETS" column.
+  - Toledo, Iowa, 1872-12-19 p3: the paper's own "Market Reports, Toledo"; the name probably sent it to the
+    distant filter as Toledo, Ohio.
+- Best-guess digit rule pushed to main (a860ae5dd) at the owner's request.
