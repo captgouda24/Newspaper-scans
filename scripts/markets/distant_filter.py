@@ -6,7 +6,22 @@ a distant market report: the reader would only note it with "rows": [], so it is
 distant for a paper printed in or next to that city (NEAR below).
 
 Replay test and the variant table: scripts/experiments/distant_filter_replay.py, output/cost_tests/distant_filter.md.
-Used by feeder.py's pre-locate only with --distant-filter (off by default). Unit tests: scripts/tests/test_distant_filter.py.
+Used by feeder.py's pre-locate (on by default; MARKET_DISTANT_FILTER=0 turns it off). Unit tests:
+scripts/tests/test_distant_filter.py.
+
+LOCAL OVERRIDE AND SUB-BLOCK CROPS (2026-12-08; notes/local_override.md). Many papers print a MARKETS column with the
+telegraphed big-city tables first and the local prices below them ("Kansas City Live Stock ... Chicago Futures ...
+Local Grain Market. Furnished by the Pease Grain and Seed Co. Wheat 79c ..."; Beatrice, Neb., 1914-03-16). The local
+part is often not a pre-located candidate of its own (short, garbled), and a bulk-OCR region carries only a 160-character
+hint, so the whole column was dropped as distant and the local prices never read. Now, when a region is judged
+distant (or names a distant city in its heading), the page's ALTO column under the region is split into sub-blocks at
+its headings (local_subblocks) and each sub-block is classified on its own: LOCAL if it has a strong local cue
+(STRONG_CUE, the paper's town in a heading that names no big city, a "<Place> MARKET" heading), or a weak cue
+(WEAK_CUE: "furnished by", "corrected", "prices paid"...) and no big city in its own heading; DISTANT if its heading
+names a big city; else it belongs with the sub-block above it. A dropped region whose column has local sub-blocks is
+replaced by crops of just those (source "local_override"); a kept region that mixes distant and local sub-blocks is
+narrowed to the non-distant ones. Bulk-OCR issues have no ALTO in the work directory: apply() fetches the page's ALTO
+from tile.loc.gov (one request per page with a dropped region) when given fetch=True.
 
     keep, dropped = filter_regions(regions, place="perrysburg", state="Ohio")
 
@@ -255,6 +270,266 @@ def region_blocks(alto_path, box, _cache={}):
             and c["bbox"][2] <= b[2] + 0.02 and c["bbox"][3] <= b[3] + 0.02] or None
 
 
+# ---------------------------------------------------------------- local override and sub-block crops
+# Cue phrases mined from finished market_local reads (scripts/experiments/local_override_eval.py; notes/local_override.md).
+# Reader headings: "local ..." 1428 local / 1 distant, "home market" 144/0, "buying prices" 25/0, "retail" 604/0, but
+# "furnished by" 9/28 and "corrected" 96/65 (brokers furnish Chicago futures; "Markets corrected daily. Kansas City"):
+# those are WEAK, trusted only in a sub-block whose own heading names no big city. OCR-garbled spellings allowed.
+_L = r"[l1I|][o0c][c(e][a@][l1I|]"
+STRONG_CUE = re.compile(
+    r"\b" + _L + r"\b|\bhome\s+m\W?[a-z]?rk|\bour\s+m\W?[a-z]?rk|\bbuying\s+pric|\bpaying\s+(pric|for)|\bwe\s+(are\s+)?"
+    r"(pay|paying|buy)\b|\bwhat\s+we\s+(pay|are)|\bstreet\s+(pric|quot|m\W?rk)|\bon\s+our\s+streets?|"
+    r"\bdelivered\s+(here|at\s+the)|\bat\s+the\s+(elevator|mill)s?\b|\bfarmers'?\s*(pric|m\W?rk)|\bin\s+exchange\b",
+    re.I)
+WEAK_CUE = re.compile(
+    r"\bfurn[il1|!][s5]h(ed|e)?\b|\bcorr?ected\b|\bpric\w*\s+paid\b|\bpaid\s+for\b|\bcash\s+(poultry|produce)|"
+    r"\bbutter\s+(and|&)\s+eggs\b|^\W*(country\s+)?produce\b|\bretail\b|\bgrocer|\bselling\s+pric|\bthis\s+(market|city)\b|"
+    r"\bhere\b|\bwagon\b", re.I | re.M)
+# a line that opens a new sub-block: a short market heading, a big-city dateline ("Kansas City, Kans., March 16."), or
+# a short centred title line
+SUBHEAD = re.compile(r"m\W?[a-z]?\W?r\W?k\W?[a-z]?\W?t|quotations|board\s+of\s+trade|\bgr[a-z]{0,2}[il1]n\b|live\s*stock|"
+                     r"produce|poultry|prices|futures|provisions|cash|dairy|butter\s+and|creamery|elgin|" + _L, re.I)
+ATTRIB = re.compile(r"^\W*(furn[il1|!][s5]h|corr?ected|quotations\s+furn|by\s|\(|\[)", re.I)
+COMMOD_SUB = re.compile(r"^\W*(wheat|corn|oats|rye|barley|flour|hogs|cattle|sheep|butter|eggs|poultry|hay|potatoes|"
+                        r"lard|pork|ribs|provisions|cheese|seeds?|flax|cotton|wool|hides)\W*$", re.I)
+MONTH = r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s*\d"
+GAP = 0.035          # a vertical gap this large ends the column
+EXTEND = 0.45        # look this far below a region's box
+CROP_PAD = (0.008, 0.012)   # crop margin (x, y) in page fractions
+
+
+def _prose(t):
+    w = t.split()
+    return len(w) >= 5 and not re.search(r"\d", t)
+
+
+def column_lines(lines, box, extend=EXTEND):
+    """The ALTO lines (locate.lines rows) of the column under a region's box: line centres inside the box's x-range,
+    from the box's top down to EXTEND below its bottom, stopping at a large vertical gap or at running prose."""
+    x0, y0, x1, y1 = box
+    col = sorted((l for l in lines if x0 - 0.005 <= (l["x0"] + l["x1"]) / 2 <= x1 + 0.005
+                  and l["x1"] - l["x0"] <= (x1 - x0) + 0.04 and y0 - 0.005 <= l["y0"] <= min(1.0, y1 + extend)),
+                 key=lambda l: l["y0"])
+    out, prose = [], 0
+    for l in col:
+        if out and l["y0"] - out[-1]["y1"] > GAP and l["y0"] > y1:
+            break
+        prose = prose + 1 if _prose(l["t"]) else 0
+        out.append(l)
+        if prose >= 3 and l["y0"] > y1:
+            out = out[:-3]
+            break
+    return out
+
+
+def _is_subhead(l, cx0, cx1):
+    t = l["t"].strip()
+    w = t.split()
+    if not t or len(w) > 8 or ATTRIB.search(t) or COMMOD_SUB.search(t):
+        return False
+    digits = len(re.findall(r"\d", t))
+    if cities_in(" ".join(w[:4])) and (len(w) <= 6 or re.search(MONTH, t, re.I)) and not PRICE_ROW.search(t) \
+            and not re.search(r"\d\s*(c|cts)?\s*$", t.split(",")[0]):
+        return True                                    # "Kansas City Live Stock." / "Chicago, March 16."
+    if digits > 2:
+        return False
+    centred = l["x0"] - cx0 > 0.012 and cx1 - l["x1"] > 0.012
+    title = digits == 0 and t[:1].isupper() and len(w) <= 5 and any(len(re.sub(r"\W", "", x)) >= 4 for x in w)
+    return bool(SUBHEAD.search(t)) and (len(w) <= 6 or centred) or (centred and title)
+
+
+def split_subblocks(col):
+    """Split column lines into sub-blocks at their headings: [{"lines": [...], "head": heading line or None}]."""
+    if not col:
+        return []
+    cx0, cx1 = min(l["x0"] for l in col), max(l["x1"] for l in col)
+    out = []
+    for l in col:
+        if _is_subhead(l, cx0, cx1) or not out:
+            if out and out[-1]["head"] is not None and len(out[-1]["lines"]) == 1 and l["y0"] - out[-1]["lines"][-1]["y1"] < 0.01:
+                out[-1]["lines"].append(l)              # a two-line heading ("Local Grain" / "Market.")
+                continue
+            out.append({"head": l if _is_subhead(l, cx0, cx1) else None, "lines": [l]})
+        else:
+            out[-1]["lines"].append(l)
+    return out
+
+
+def classify_subblock(sb, place=None, state=None):
+    """"local", "distant" or None (no cue either way: it goes with the sub-block above it)."""
+    ls = [l["t"] for l in sb["lines"]]
+    head = "\n".join(l for l in ls[:3] if not PRICE_ROW.search(l))
+    first = "\n".join(ls[:5])
+    cs = cities_in(head) - home_cities(place, state)
+    if STRONG_CUE.search(first) or named_market_head(ls[0]):
+        return "local"
+    if not cs and (WEAK_CUE.search(first) or _town_fuzzy(first, place)):
+        return "local"
+    if cs:
+        return "distant"
+    return None
+
+
+def _has_prices(lines):
+    import locate      # noqa: E402  (scripts/markets)
+    return sum(locate.feat(l["t"])[1] for l in lines) >= 2
+
+
+def local_subblocks(lines, box, place=None, state=None, keep_neutral=False):
+    """Crops of the local part of the column under box: [(crop box, text, kind)], kind "local" (or, with keep_neutral,
+    "other": sub-blocks with no cue that follow no distant one), and the number of distant sub-blocks seen.
+    lines: locate.lines() of the page."""
+    col = column_lines(lines, box)
+    sbs = split_subblocks(col)
+    cls, prev = [], None
+    for sb in sbs:
+        c = classify_subblock(sb, place, state)
+        if c is None:     # no cue: a headless continuation goes with the block above; a new heading after a local
+            c = "local" if prev == "local" else "distant" if prev == "distant" and sb["head"] is None else "other"
+        cls.append(c)
+        prev = c
+    want = {"local", "other"} if keep_neutral else {"local"}
+    crops, cur = [], None
+    for sb, c in zip(sbs, cls):
+        if c in want:
+            if cur is None:
+                cur = {"lines": [], "kind": c}
+            cur["lines"] += sb["lines"]
+            if c == "local":
+                cur["kind"] = "local"
+        elif cur is not None:
+            crops.append(cur); cur = None
+    if cur is not None:
+        crops.append(cur)
+    out = []
+    for cr in crops:
+        ls = cr["lines"]
+        if not _has_prices(ls):
+            continue
+        px, py = CROP_PAD
+        b = [max(0.0, min(l["x0"] for l in ls) - px), max(0.0, ls[0]["y0"] - py),
+             min(1.0, max(l["x1"] for l in ls) + px), min(1.0, ls[-1]["y1"] + py)]
+        out.append(([round(v, 3) for v in b], "\n".join(l["t"] for l in ls), cr["kind"]))
+    return out, cls.count("distant")
+
+
+_LINES = {}
+
+
+def page_lines(alto_path):
+    """locate.lines() of an ALTO file, cached for a few pages (feeder threads share this); None if unreadable."""
+    if not alto_path or not os.path.exists(alto_path):
+        return None
+    if alto_path not in _LINES:
+        try:
+            import locate   # noqa: E402
+            ls = locate.lines(alto_path)
+        except Exception:
+            ls = None
+        if len(_LINES) > 8:
+            _LINES.clear()
+        _LINES[alto_path] = ls
+    return _LINES[alto_path]
+
+
+def alto_url(iiif_base):
+    """tile.loc.gov storage URL of a page's ALTO from its IIIF address (as prelocate.py builds it), or None."""
+    if not iiif_base or "service:" not in iiif_base or "::" in iiif_base:
+        return None
+    return "https://tile.loc.gov/storage-services/service/" + iiif_base.split("service:")[1].replace(":", "/") + ".xml"
+
+
+def _fetch_alto(url, dest):
+    try:
+        import prelocate   # noqa: E402  (its fetch() goes through the machine-wide LoC rate limiter)
+        x = prelocate.fetch(url)
+    except Exception:
+        x = None
+    if x and b"<alto" in x[:2000].lower():
+        os.makedirs(os.path.dirname(dest), exist_ok=True)
+        tmp = dest + f".{os.getpid()}.tmp"
+        open(tmp, "wb").write(x)
+        os.replace(tmp, dest)
+        return dest
+    return None
+
+
+MAX_WIDTH = 0.3      # wider regions span several columns: not split
+
+
+def override(reg, params, workdir=None, fetch=False, fetcher=None, narrow=True):
+    """Second pass after the distant filter: for each dropped region whose page ALTO is available (fetched with
+    fetch=True when missing), add crops of its column's local sub-blocks (source "local_override"); with narrow, crop a
+    kept region that mixes distant and local sub-blocks down to the non-distant ones. Returns the new regions.json."""
+    p0 = (params.get("pages") or [{}])[0]
+    place, state = p0.get("place"), p0.get("state")
+    bases = {pg.get("page_seq"): pg.get("iiif_base") for pg in (reg.get("pages") or []) + (params.get("pages") or [])
+             if pg.get("iiif_base")}
+    fetcher = fetcher or _fetch_alto
+
+    def lines_of(r, may_fetch):
+        f = os.path.join(workdir, "alto", (r.get("page_id") or "") + ".xml") if workdir else None
+        if f and not os.path.exists(f) and may_fetch:
+            u = alto_url(bases.get(r.get("page_seq")))
+            if u:
+                fetcher(u, f)
+        return page_lines(f)
+
+    df = reg.get("distant_filter") or {}
+    added, narrowed, regions = [], [], []
+    for r in reg.get("regions") or []:
+        b = r.get("box")
+        if not narrow or r.get("source") or not b or b[2] - b[0] > MAX_WIDTH:
+            regions.append(r); continue
+        hint = r.get("ocr_hint") or ""
+        if not cities_in(head_text(hint)) - home_cities(place, state):
+            regions.append(r); continue
+        ls = lines_of(r, False)
+        if not ls:
+            regions.append(r); continue
+        crops, nd = local_subblocks(ls, b, place, state, keep_neutral=True)
+        inside = [c for c in crops if c[0][1] < b[3]]
+        if not nd or not inside or sum(c[0][3] - c[0][1] for c in crops) > 0.8 * (b[3] - b[1]):
+            regions.append(r); continue
+        for cb, txt, kind in crops:
+            regions.append({**r, "box": cb, "ocr_hint": txt[:160], "distant_hint": False, "narrowed_from": b})
+        narrowed.append({"page_seq": r["page_seq"], "box": b, "crops": [c[0] for c in crops]})
+    for d in df.get("dropped") or []:
+        b = d.get("box")
+        if not b or b[2] - b[0] > MAX_WIDTH:
+            continue
+        r = {"page_seq": d.get("page_seq"), "page_id": d.get("page_id") or _page_id(params, d.get("page_seq")), "box": b}
+        ls = lines_of(r, fetch)
+        if not ls:
+            continue
+        crops, _ = local_subblocks(ls, b, place, state)
+        for cb, txt, kind in crops:
+            if any(_covers(x["box"], cb) for x in regions + added if x.get("page_seq") == r["page_seq"]):
+                continue
+            added.append({"page_id": r["page_id"], "page_seq": r["page_seq"], "box": cb, "ocr_hint": txt[:160],
+                          "distant_hint": False, "source": "local_override"})
+    if not added and not narrowed:
+        return reg
+    df = {**df, "local_override": [{k: a[k] for k in ("page_seq", "box", "ocr_hint")} for a in added]}
+    if narrowed:
+        df["narrowed"] = narrowed
+    return {**reg, "regions": regions + added, "distant_filter": df}
+
+
+def _page_id(params, seq):
+    for pg in params.get("pages") or []:
+        if pg.get("page_seq") == seq:
+            return pg.get("page_id")
+    return None
+
+
+def _covers(a, b):
+    """True if box a holds most of box b."""
+    ix = max(0.0, min(a[2], b[2]) - max(a[0], b[0])); iy = max(0.0, min(a[3], b[3]) - max(a[1], b[1]))
+    ar = (b[2] - b[0]) * (b[3] - b[1])
+    return ar > 0 and ix * iy / ar > 0.8
+
+
 def apply(reg, params, workdir=None):
     """feeder.py hook: drop distant regions from a regions.json dict, recording them in reg['distant_filter'].
     Uses each region's whole OCR text from workdir/alto/<page_id>.xml when prelocate.py cached it (bulk-OCR issues
@@ -268,6 +543,6 @@ def apply(reg, params, workdir=None):
     if not dropped:
         return reg
     return {**reg, "regions": kept,
-            "distant_filter": {"variant": DEFAULT, "dropped": [{k: r.get(k) for k in ("page_seq", "box", "ocr_hint",
-                                                                                      "distant_cities")}
+            "distant_filter": {"variant": DEFAULT, "dropped": [{k: r.get(k) for k in ("page_seq", "page_id", "box",
+                                                                                      "ocr_hint", "distant_cities")}
                                                                for r in dropped]}}
