@@ -1,0 +1,183 @@
+{
+ "issue": "ML_sn85049554_19021015e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6961,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.944,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5582,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5943,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6972,
+   "ocr_real_words": 0.958,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.969,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6049,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.934,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5749,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5479,
+   "ocr_real_words": 0.944,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4886,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.939,
+   "ocr_digits": 0.088,
+   "ocr_q": 0.877,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049554_19021015_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.606,
+    0.044,
+    0.827,
+    0.367
+   ],
+   "ocr_hint": "Geese\u20146 cents.\nEggs\u2014$4 per case.\nButter, packing stock\u201412 cents.\nSwift & Co. quote the following\nButter, Packing Stock\u201414 cents.\nEggs\u2014Fresh, 5.00per case case c",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85049554_19021015_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.611,
+    0.301,
+    0.762,
+    0.486
+   ],
+   "ocr_hint": "The Iowa Fruit and Produce Com Company -\nButter, Packing Stock\u201415 cents.\nEggs\u2014Fresh, 17 cents, case count.\nPROVISIONS.\nMarshalltown grocers quote the fol follow",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "box": [
+     0.132,
+     0.769,
+     0.344,
+     0.999
+    ],
+    "ocr_hint": "Chicago Produce. SSI\u00ae\nfrs\nPork October, 17.00 January,\n15.80.\nLard October, 10.87% January,\n9.05.\nRibs\u2014October, 11.60 January, n8.32%\nRye\u2014December, 49,\nFlax\u20141.2",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   6,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   6
+  ],
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00353,
+  "audit": false
+ }
+}
