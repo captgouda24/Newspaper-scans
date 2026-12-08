@@ -1,0 +1,29 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85049838_18890418e1",
+ "pages_checked": [1, 4],
+ "reports": [
+  {"page_seq": 1, "bbox": [0.71, 0.77, 0.82, 0.83], "distant": true, "heading": "THE MARKETS. CHICAGO.", "market_place": "Chicago", "date_text": null, "source_text": "Corrected weekly from the reports.", "note": null, "rows": []},
+  {"page_seq": 1, "bbox": [0.71, 0.83, 0.82, 0.86], "distant": true, "heading": "NEW YORK.", "market_place": "New York", "date_text": null, "source_text": null, "note": null, "rows": []},
+  {"page_seq": 1, "bbox": [0.71, 0.86, 0.82, 0.90], "distant": true, "heading": "ST. LOUIS.", "market_place": "St. Louis", "date_text": null, "source_text": null, "note": null, "rows": []},
+  {"page_seq": 1, "bbox": [0.71, 0.89, 0.82, 0.935], "distant": false, "heading": "DES MOINES.", "market_place": "Des Moines", "date_text": null, "source_text": "Corrected weekly from the reports.", "note": "Des Moines is about 80 miles from Audubon and not on the big-city list. It is part of a 'THE MARKETS' block of city reports, so it may not be truly local. Recorded as local because I'm not sure.",
+   "rows": [
+    {"section": null, "commodity_text": "WHEAT", "grade_text": null, "price_text": "90", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "CORN", "grade_text": null, "price_text": "20 @ 24", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "OATS", "grade_text": null, "price_text": "16 @ 23", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "HAY", "grade_text": "Prairie", "price_text": "5 00", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "HAY", "grade_text": "Timothy", "price_text": "7 00", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "POTATOES", "grade_text": null, "price_text": "20 @ 25", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "BUTTER", "grade_text": null, "price_text": "22 @ 26", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "CATTLE", "grade_text": null, "price_text": "3 00 @ 3 50", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "HOGS", "grade_text": null, "price_text": "4 25 @ 4 60", "per_text": null, "side": "unspecified", "legible": true},
+    {"section": null, "commodity_text": "SHEEP", "grade_text": null, "price_text": "4 00 @ 4 5?", "per_text": null, "side": "unspecified", "legible": true}
+   ]},
+  {"page_seq": 1, "bbox": [0.71, 0.93, 0.82, 0.96], "distant": true, "heading": "KANSAS CITY.", "market_place": "Kansas City", "date_text": null, "source_text": null, "note": null, "rows": []}
+ ],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": []
+ },
+ "notes": "There were no pre-fetched images, so I fetched zooms myself. The page 4 region is farm-notes prose, not a market report. Page 6 has no OCR but isn't listed in pages_without_ocr, so I didn't open it. The last figure of the Des Moines sheep price is unclear (looks like 4 59)."
+}
