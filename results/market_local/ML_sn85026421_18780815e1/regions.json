@@ -1,0 +1,98 @@
+{
+ "issue": "ML_sn85026421_18780815e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6619,
+   "ocr_real_words": 0.807,
+   "ocr_clean": 0.944,
+   "ocr_digits": 0.074,
+   "ocr_q": 0.778,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19050107-19061229:ocr:0213a"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5478,
+   "ocr_real_words": 0.38,
+   "ocr_clean": 0.866,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.336,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0210a"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3597,
+   "ocr_real_words": 0.508,
+   "ocr_clean": 0.919,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.477,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0210b"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4964,
+   "ocr_real_words": 0.508,
+   "ocr_clean": 0.91,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.472,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19030813-19091230:ocr:0211b"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18780815_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.285,
+    0.242,
+    0.412,
+    0.451
+   ],
+   "ocr_hint": "Flour per bul 5 60, 0 50\nWheat per bushel 75 (& 00\nPotatoes\" \" 00 to 80a\nPork per lb 7 80\nAnnies. Dried ner lb. . . 8c\nBeans per bush ....1 50 to 2 00\nHye 44 40",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00708,
+  "audit": false
+ }
+}
