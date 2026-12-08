@@ -21,11 +21,13 @@ CUES = {   # the alternatives of STRONG_CUE / WEAK_CUE, scored one by one
     "local (OCR-fuzzy)": r"\b" + DF._L + r"\b", "home market": r"\bhome\s+m\W?[a-z]?rk", "our market": r"\bour\s+m\W?[a-z]?rk",
     "buying prices": r"\bbuying\s+pric", "paying prices/for": r"\bpaying\s+(pric|for)", "we pay / we are paying": r"\bwe\s+(are\s+)?(pay|paying|buy)\b",
     "what we pay": r"\bwhat\s+we\s+(pay|are)", "street prices": r"\bstreet\s+(pric|quot|m\W?rk)", "on our streets": r"\bon\s+our\s+streets?",
-    "delivered here": r"\bdelivered\s+(here|at\s+the)", "at the elevator/mill": r"\bat\s+the\s+(elevator|mill)s?\b",
+    "delivered here": r"\bdelivered\s+(here|at\s+the\s+(elevator|mill|depot|station))", "at the elevator/mill": r"\bat\s+the\s+(elevator|mill)s?\b",
     "farmers' prices": r"\bfarmers'?\s*(pric|m\W?rk)", "in exchange": r"\bin\s+exchange\b",
     "furnished by": r"\bfurn[il1|!][s5]h(ed|e)?\b", "corrected": r"\bcorr?ected\b", "prices paid": r"\bpric\w*\s+paid\b",
     "paid for": r"\bpaid\s+for\b", "cash poultry/produce": r"\bcash\s+(poultry|produce)", "butter and eggs": r"\bbutter\s+(and|&)\s+eggs\b",
     "produce (heading)": r"^\W*(country\s+)?produce\b", "retail": r"\bretail\b", "grocers": r"\bgrocer", "selling prices": r"\bselling\s+pric",
+    "paid here": r"\bpaid\s+here\b",
+    # dropped after the hand check (notes/local_override.md); scored to show why
     "this market/city": r"\bthis\s+(market|city)\b", "here": r"\bhere\b", "wagon": r"\bwagon\b",
 }
 CUES = {k: re.compile(v, re.I | re.M) for k, v in CUES.items()}
@@ -112,7 +114,7 @@ def evaluate(cases, T):
                        "distant" if any(s == r["page_seq"] and inside(c, bb, 0.005) for s, c in dis) else None)
                 if not lab:
                     continue
-                first = "\n".join(l["t"] for l in L[:5])
+                first = "\n".join(l["t"] for l in L[:DF.CUE_LINES])
                 hc = bool(DF.cities_in("\n".join(l["t"] for l in L[:3] if not DF.PRICE_ROW.search(l["t"])))
                           - DF.home_cities(place, state))
                 for k, c in CUES.items():
@@ -189,7 +191,7 @@ def main():
     S, cue, fp, new, loss = evaluate(cases, titles())
     for k, v in S.items():
         print(f"{k:55s} {v}")
-    print("\ncue (first 5 lines of a sub-block)   local/distant  [no big city in heading]  [big city in heading]")
+    print("\ncue (first CUE_LINES lines of a sub-block)   local/distant  [no big city in heading]  [big city in heading]")
     for k, c in sorted(cue.items(), key=lambda kv: -sum(kv[1].values())):
         l0, d0, l1, d1 = c["local", False], c["distant", False], c["local", True], c["distant", True]
         pr = lambda l, d: f"{l / (l + d):.2f}" if l + d else "  - "

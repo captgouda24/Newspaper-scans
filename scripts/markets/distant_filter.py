@@ -279,12 +279,12 @@ _L = r"[l1I|][o0c][c(e][a@][l1I|]"
 STRONG_CUE = re.compile(
     r"\b" + _L + r"\b|\bhome\s+m\W?[a-z]?rk|\bour\s+m\W?[a-z]?rk|\bbuying\s+pric|\bpaying\s+(pric|for)|\bwe\s+(are\s+)?"
     r"(pay|paying|buy)\b|\bwhat\s+we\s+(pay|are)|\bstreet\s+(pric|quot|m\W?rk)|\bon\s+our\s+streets?|"
-    r"\bdelivered\s+(here|at\s+the)|\bat\s+the\s+(elevator|mill)s?\b|\bfarmers'?\s*(pric|m\W?rk)|\bin\s+exchange\b",
+    r"\bdelivered\s+(here|at\s+the\s+(elevator|mill|depot|station))|\bat\s+the\s+(elevator|mill)s?\b|\bfarmers'?\s*(pric|m\W?rk)|\bin\s+exchange\b",
     re.I)
 WEAK_CUE = re.compile(
     r"\bfurn[il1|!][s5]h(ed|e)?\b|\bcorr?ected\b|\bpric\w*\s+paid\b|\bpaid\s+for\b|\bcash\s+(poultry|produce)|"
-    r"\bbutter\s+(and|&)\s+eggs\b|^\W*(country\s+)?produce\b|\bretail\b|\bgrocer|\bselling\s+pric|\bthis\s+(market|city)\b|"
-    r"\bhere\b|\bwagon\b", re.I | re.M)
+    r"\bbutter\s+(and|&)\s+eggs\b|^\W*(country\s+)?produce\b|\bretail\b|\bgrocer|\bselling\s+pric|\bpaid\s+here\b",
+    re.I | re.M)
 # a line that opens a new sub-block: a short market heading, a big-city dateline ("Kansas City, Kans., March 16."), or
 # a short centred title line
 SUBHEAD = re.compile(r"m\W?[a-z]?\W?r\W?k\W?[a-z]?\W?t|quotations|board\s+of\s+trade|\bgr[a-z]{0,2}[il1]n\b|live\s*stock|"
@@ -297,6 +297,9 @@ MONTH = r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s*\d"
 GAP = 0.035          # a vertical gap this large ends the column
 EXTEND = 0.45        # look this far below a region's box
 CROP_PAD = (0.008, 0.012)   # crop margin (x, y) in page fractions
+BROKER = re.compile(r"board\s+of\s+trade|\bbroker|\bcommission\s+(co|house|merchant)|exchange\s+member", re.I)
+ABBR_CITY = re.compile(r"\bk[ae]n?s?\W{0,3}c[il1]ty\b|\bn\.\s*y\.\s*c[il1]ty|\bst\.?\s*l(ou)?\.?\s*,", re.I)  # "Kan. City"
+CUE_LINES = 3        # cues count in a sub-block's first lines only
 
 
 def _prose(t):
@@ -362,23 +365,37 @@ def split_subblocks(col):
 
 
 def classify_subblock(sb, place=None, state=None):
-    """"local", "distant" or None (no cue either way: it goes with the sub-block above it)."""
+    """"local", "distant" or None (no cue either way: it goes with the sub-block above it). Cues count only in the
+    sub-block's first CUE_LINES lines (its heading and attribution): further down they are news or ads. A weak cue or
+    the paper's town needs a market heading ("Local Grain Market.", "Cash Poultry and Produce.", "Emporia Prices") in
+    those lines and no big city in them. Hand check of 41 reopened issues (notes/local_override.md): "here", "this
+    city/market", "<anything> MARKET" headings ("Cattle Markets.", "Potato Market") and the town in a news line were
+    false positives."""
     ls = [l["t"] for l in sb["lines"]]
-    head = "\n".join(l for l in ls[:3] if not PRICE_ROW.search(l))
-    first = "\n".join(ls[:5])
+    top = ls[:CUE_LINES]
+    head = "\n".join(l for l in top if not PRICE_ROW.search(l))
     cs = cities_in(head) - home_cities(place, state)
-    if STRONG_CUE.search(first) or named_market_head(ls[0]):
-        return "local"
-    if not cs and (WEAK_CUE.search(first) or _town_fuzzy(first, place)):
+    if STRONG_CUE.search("\n".join(top)):
         return "local"
     if cs:
         return "distant"
+    near = "\n".join(l for l in ls[:CUE_LINES + 2] if not PRICE_ROW.search(l))
+    if cities_in(near) - home_cities(place, state) or BROKER.search(near) or ABBR_CITY.search(near):
+        return None            # "Furnished by A. J. Clark, broker, member Chicago board of trade": futures
+    marketish = any(SUBHEAD.search(l) and len(l.split()) <= 8 or DEALER.search(l) for l in top[:2])
+    if marketish and (WEAK_CUE.search("\n".join(top)) or _town_fuzzy("\n".join(top), place)):
+        return "local"
     return None
 
 
-def _has_prices(lines):
+def _listlike(lines):
+    """A crop worth reading: at least 2 price lines, a third of its lines carry figures, little running prose."""
     import locate      # noqa: E402  (scripts/markets)
-    return sum(locate.feat(l["t"])[1] for l in lines) >= 2
+    n = len(lines)
+    pr = sum(locate.feat(l["t"])[1] > 0 for l in lines)
+    fig = sum(bool(re.search(r"\d", l["t"])) for l in lines)
+    prose = sum(_prose(l["t"]) or len(l["t"].split()) >= 6 and not re.search(r"\d", l["t"]) for l in lines)
+    return pr >= 2 and fig >= 0.33 * n and prose <= 0.25 * n
 
 
 def local_subblocks(lines, box, place=None, state=None, keep_neutral=False):
@@ -410,7 +427,7 @@ def local_subblocks(lines, box, place=None, state=None, keep_neutral=False):
     out = []
     for cr in crops:
         ls = cr["lines"]
-        if not _has_prices(ls):
+        if not _listlike(ls):
             continue
         px, py = CROP_PAD
         b = [max(0.0, min(l["x0"] for l in ls) - px), max(0.0, ls[0]["y0"] - py),

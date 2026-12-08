@@ -8,8 +8,9 @@ found no local report. For each, the page ALTO of every dropped region is fetche
 machine-wide LoC rate limiter; cached in DIR/<task id>/alto/, rerunning reuses the cache) using the page's IIIF
 address (from regions.json, or the bulk pre-locate record in data/markets/bulk_regions/), and
 distant_filter.override() is run: an issue with a new "local_override" crop is listed. Issues whose page has no
-known address are listed as "unchecked" (their pages need a loc.gov issue lookup, 20 a minute machine-wide: left to
-the requeue step). --nonempty also checks issues whose read did find local reports, and --kept-sample N fetches the
+known IIIF address (located in a feeder work directory) are fetched through the legacy chroniclingamerica.loc.gov
+ALTO address (counted as a loc.gov JSON request: 15 a minute machine-wide); "unchecked" is left for fetch failures and
+--max-fetch. --nonempty also checks issues whose read did find local reports, and --kept-sample N fetches the
 pages of N issues whose KEPT regions name a big city (both for scripts/experiments/local_override_eval.py).
 
 Output TSV columns: task_id, status (reopen | unchecked | no_change | has_local), era (lccn:decade),
@@ -39,6 +40,15 @@ def results(ref):
 
 def has_local(iss):
     return any(not r.get("distant") and r.get("rows") for r in (iss or {}).get("reports") or [])
+
+
+def chronam_alto(tid, seq):
+    """The legacy chroniclingamerica.loc.gov address of a page's ALTO (redirects to tile.loc.gov storage): for issues
+    located in a feeder work directory, whose regions.json keeps no IIIF address. Counted as a loc.gov JSON request by
+    the rate limiter (15 a minute)."""
+    _, lccn, de = tid.removesuffix("_R").split("_")[:3]
+    return (f"https://chroniclingamerica.loc.gov/lccn/{lccn}/{de[:4]}-{de[4:6]}-{de[6:8]}/ed-{int(de.split('e')[1])}/"
+            f"seq-{int(seq)}/ocr.xml")
 
 
 def bulk_bases():
@@ -101,7 +111,7 @@ def main():
                 f = os.path.join(W, "alto", pid + ".xml")
                 if os.path.exists(f):
                     continue
-                u = DF.alto_url(bases.get(s))
+                u = DF.alto_url(bases.get(s)) or chronam_alto(tid, s)
                 if not u or fetched >= a.max_fetch:
                     ok = False
                     continue

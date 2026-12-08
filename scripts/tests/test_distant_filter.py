@@ -277,6 +277,34 @@ def test_local_cue_variants_under_city_tables():
     assert DF.WEAK_CUE.search("Furnlshed hy the Pease") and not DF.STRONG_CUE.search("Furnished by the Associated Press")
 
 
+# False positives found by hand in the first impact run (notes/local_override.md), OCR as printed: a generic
+# "<commodity> MARKETS" heading, a broker's futures "furnished by", a garbled "Kan. City" produce report, a dry-goods ad
+# with "retail", news with "here" and with the paper's town. None may come back as a local crop.
+FALSE_POSITIVES = [
+    ["CATTLE MARKETS.", "Buffalo. Cattle, good quality, $4.90.", "Hogs, fair to good 3.60@3.70; best 3.90.",
+     "East Liberty, Penn. Best cattle 4.70;", "medium to good 4.25a4.50."],
+    ["Range of Prices.", "The following range of prices are", "furnished by A. J. Clark, broker, member",
+     "member Chicago board of trade, room 8,", "Wheat\u2014May 1.12; July 1.07.", "Corn\u2014May 62; July 63."],
+    ["Produce.", "Kan.- City. Sept. 21. Eggs, 19c per", "doz.; hens, 10c; springs, 12@12 1/2c;", "turkeys 14c; butter, extra 27c."],
+    ["LOVETT & DAVIS.", "Wholesale and retail. Send for price", "list. Shoes $3.50, $4.00 and $5.00.", "Boots $2.75 to $6.00."],
+    ["Typhoid Fever.", "Clinton, Ia., Dec. 23.\u2014Congressman", "Pepper of the Second Iowa district", "is dead here. He was 52."],
+    ["Thursday in Emporia.", "Mrs. Frank Herman of Richland was", "a visitor near here Sunday and", "paid $1.50 for a hat, 25c for gloves."],
+]
+
+
+def test_hand_checked_false_positives_stay_dropped():
+    for texts in FALSE_POSITIVES:
+        rows = column(["Chicago Grain.", "Wheat\u2014May 93; July 88.", "Corn\u2014May 66 1/2; July 67."] + texts,
+                      centre={"Chicago Grain.", texts[0]})
+        crops, _ = DF.local_subblocks(as_lines(rows), [0.02, 0.09, 0.19, 0.14], "emporia", "Kansas")
+        assert not crops, (texts[0], crops)
+    # the paper's town counts only with a market heading in the sub-block's first lines
+    rows = column(["Chicago Grain.", "Wheat\u2014May 93; July 88.", "Emporia Market.", "Grain buyers are paying",
+                   "Wheat 79c; corn 45c; oats 36c", "Butter, country 20c; eggs 15c"], centre={"Chicago Grain.", "Emporia Market."})
+    crops, _ = DF.local_subblocks(as_lines(rows), [0.02, 0.09, 0.19, 0.12], "emporia", "Kansas")
+    assert len(crops) == 1 and "Butter" in crops[0][1], crops
+
+
 def test_narrow_kept_mixed_column():
     texts = ["Chicago Grain.", "Wheat\u2014May 93; July 88.", "Corn\u2014May 66 1/2; July 67.", "Oats\u2014May 39; July 39.",
              "Kansas City Live Stock.", "Cattle\u2014Receipts 4,000; steady.", "Hogs\u2014Receipts 7,000; 10c lower.",
