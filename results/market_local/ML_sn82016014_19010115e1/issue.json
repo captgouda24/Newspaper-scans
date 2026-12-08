@@ -1,0 +1,122 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn82016014_19010115e1",
+ "pages_checked": [
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.29,
+    0.79,
+    0.44,
+    0.826
+   ],
+   "distant": false,
+   "heading": "Topeka Hide Market.",
+   "market_place": "Topeka",
+   "date_text": "Topeka, Jan. 15.",
+   "source_text": null,
+   "note": "Net prices paid in Topeka this week, based on Chicago and Boston quotations.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "GREEN SALT",
+     "grade_text": "CURED",
+     "price_text": "7c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "GREEN SALT",
+     "grade_text": "HALF CURED",
+     "price_text": "6¼c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "TALLOW",
+     "grade_text": "NO. 1",
+     "price_text": "4c",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.29,
+    0.4,
+    0.44,
+    0.575
+   ],
+   "distant": true,
+   "heading": "(Chicago grain report; heading above image)",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.29,
+    0.575,
+    0.44,
+    0.673
+   ],
+   "distant": true,
+   "heading": "Chicago Live Stock Market.",
+   "market_place": "Chicago",
+   "date_text": "Chicago, Jan. 15.",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.29,
+    0.673,
+    0.44,
+    0.737
+   ],
+   "distant": true,
+   "heading": "Kansas City Live Stock.",
+   "market_place": "Kansas City",
+   "date_text": "Kansas City, Jan. 15.",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.29,
+    0.737,
+    0.44,
+    0.79
+   ],
+   "distant": true,
+   "heading": "Kansas City Produce Market.",
+   "market_place": "Kansas City",
+   "date_text": "Kansas City, Jan. 15.",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  }
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": []
+ },
+ "notes": "Chicago grain report begins above y 0.425 (heading not seen; bbox top estimated). \"Market Gossip\" below the hide market is distant wire notes, skipped. Issue.tsv was written twice (second write removed an inferred word \"hides\" from commodity_text)."
+}
