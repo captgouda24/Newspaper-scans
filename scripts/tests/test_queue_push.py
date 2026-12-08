@@ -13,6 +13,8 @@ no real queue. Under 30 seconds.
 7. A stale .git/index.lock (a command killed mid-git) is removed by sync() while the queue lock is held.
 8. write_status() skips the full rebuild while status.json is fresh, rebuilds when it is old or forced.
 9. A claim past its time limit stops pushing at once and leaves the worktree clean.
+10. claim --prefer (batches already pre-located from bulk OCR): claim_many takes their issues first, then the
+    usual order; without --prefer the order is unchanged.
 """
 import importlib.util, os, subprocess, sys, tempfile
 from pathlib import Path
@@ -207,6 +209,39 @@ def test_claim_deadline(tmp, bare):
     print("ok   claim past its time limit: gave up at once, worktree clean")
 
 
+def test_claim_prefer(tmp):
+    import gzip, json, types
+    wt = tmp / "wt10"
+    (wt / "tasks" / "sources").mkdir(parents=True)
+    Q = load_queue(wt)
+    rows = [("sn1", f"1880010{d}01", "early_ver01") for d in range(1, 8)] + [("sn2", "1880020101", "bulk_ver01"),
+                                                                            ("sn2", "1880020201", "bulk_ver01")]
+    with gzip.open(wt / "tasks" / "sources" / "idx.tsv.gz", "wt") as f:
+        f.write("date\tlccn\tedition\tn_pages\tbatch\treel\tdateed\n")
+        for lccn, de, b in rows:
+            f.write(f"{de[:4]}-{de[4:6]}-{de[6:8]}\t{lccn}\t1\t4\t{b}\tr1\t{de}\n")
+    (wt / "tasks" / "sources" / "ml.json").write_text(json.dumps(
+        {"type": "market_local", "index": "tasks/sources/idx.tsv.gz", "id_prefix": "ML", "pages_per_task": 0,
+         "priority": -1, "status": "ready"}))
+    Q.calibrated = lambda who, tp: True
+    Q.write_status = lambda *a, **k: None
+    Q.main_commit = lambda: "x"
+    Q.push_change = lambda paths, msg, retries=12: True
+    pf = tmp / "prefer.txt"
+    pf.write_text("bulk_ver01\nother_ver02\n")
+    assert Q.prefer_batches(types.SimpleNamespace(prefer=str(pf))) == {"bulk_ver01", "other_ver02"}
+    assert Q.prefer_batches(types.SimpleNamespace(prefer="a, b")) == {"a", "b"}
+    assert Q.prefer_batches(types.SimpleNamespace()) == frozenset()
+    a = types.SimpleNamespace(who="Claude test", type="market_local", prefer=str(pf))
+    got = [t["claimed"] for t in Q.claim_many(a, 2)]
+    assert sorted(got) == ["ML_sn2_18800201e1", "ML_sn2_18800202e1"], got
+    got = [t["claimed"] for t in Q.claim_many(a, 3)]     # preferred batch used up: the usual order
+    assert len(got) == 3 and all(t.startswith("ML_sn1_") for t in got), got
+    plain = [t["claimed"] for t in Q.claim_many(types.SimpleNamespace(who="Claude test", type="market_local"), 4)]
+    assert len(plain) == 4 and all(t.startswith("ML_sn1_") for t in plain), plain
+    print("ok   claim --prefer: issues of pre-located batches first, then the usual order")
+
+
 RACER = r'''
 import importlib.util, os, sys
 from pathlib import Path
@@ -257,3 +292,4 @@ if __name__ == "__main__":
         test_status_debounce(tmp, bare)
         test_empty_index(tmp, bare)
         test_claim_deadline(tmp, bare)
+        test_claim_prefer(tmp)

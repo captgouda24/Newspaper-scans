@@ -550,10 +550,26 @@ def screen_filter(tid, reg, P, W):
         return reg      # never lose an issue to the screen: the OCR regions stand
 
 
+def prefer_file(d):
+    """A file listing the LoC batches whose bulk OCR is already pre-located (in the repo, or downloaded by this
+    feeder), for `claim --prefer`: their issues pre-locate without LoC lookups or ALTO fetches, so they go first."""
+    names = {p.name.removesuffix(".jsonl.gz") for p in (ROOT / "data" / "markets" / "bulk_regions").glob("*.jsonl.gz")}
+    names |= {b for b, (_, recs) in list(_BULK.items()) if recs}
+    if not names:
+        return None
+    f = d / "prefer_batches.txt"
+    tmp = d / f"prefer_batches.{os.getpid()}.{__import__('threading').get_ident()}.tmp"
+    tmp.write_text("\n".join(sorted(names)) + "\n", encoding="utf-8")
+    tmp.replace(f)
+    return f
+
+
 def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
     """Claim `chunk` issues (one commit), pre-locate them from the OCR, finish the empty ones (one commit) and
-    add the flagged ones to the ready list. Returns the number claimed (0: no market_local work open)."""
-    r = q("claim", "--who", who, "--type", "market_local", "--batch", str(chunk))
+    add the flagged ones to the ready list. Returns the number claimed (0: no market_local work open).
+    Issues of batches already pre-located from bulk OCR are claimed first (claim --prefer)."""
+    pf = prefer_file(d)
+    r = q("claim", "--who", who, "--type", "market_local", "--batch", str(chunk), *(("--prefer", str(pf)) if pf else ()))
     try:
         txt = r.stdout
         tasks = json.loads(txt[txt.index("{"):]).get("tasks") or []

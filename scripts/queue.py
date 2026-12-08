@@ -531,13 +531,14 @@ def check_ids():
     return {p.name for p in d.iterdir()} if d.exists() else set()
 
 
-def source_candidates(src, taken, done_ids, k, checks=frozenset(), allow_r=True, who=None):
+def source_candidates(src, taken, done_ids, k, checks=frozenset(), allow_r=True, who=None, rows=None):
     """The first k tasks in the source's order that nobody has claimed or finished. A replicate (<id>_R, a second
     reading for accuracy checks) is offered for every Nth finished task, and for every issue in checks/ (read by a
-    non-Claude model and picked for checking) to Claude sessions only (allow_r)."""
+    non-Claude model and picked for checking) to Claude sessions only (allow_r). rows: only these index rows
+    (default: the whole index)."""
     out, n, every = [], int(src.get("pages_per_task", 2)), int(src.get("replicate_every", 0))
     eras = era_status(src) if src.get("screen") else None
-    for r in _source_rows(src):
+    for r in (_source_rows(src) if rows is None else rows):
         if eras is not None and _gated(r, eras, _source_tid(r, 1, src), src):
             continue   # this paper-era's sample has not shown a local market (yet, or ever): don't read the rest
         npg = int(r["n_pages"])
@@ -557,6 +558,27 @@ def source_candidates(src, taken, done_ids, k, checks=frozenset(), allow_r=True,
                 if len(out) >= k:
                     return out
     return out
+
+
+def prefer_batches(a):
+    """claim --prefer: LoC batch names (comma/space separated, or a file of them) whose issues are claimed first.
+    market_local feeders pass the batches already pre-located from bulk OCR (data/markets/bulk_regions/), which
+    pre-locate without the LoC lookups and per-page ALTO fetches."""
+    v = (getattr(a, "prefer", None) or "").strip()
+    if v and os.path.isfile(v):
+        v = Path(v).read_text(encoding="utf-8")
+    return frozenset(x for x in re.split(r"[\s,]+", v) if x)
+
+
+_PREFER_ROWS = {}
+
+
+def _prefer_rows(src, batches):
+    """The index rows of the given batches, in index order (one scan of the index per process, about 6 s)."""
+    key = (src.get("index"), batches)
+    if key not in _PREFER_ROWS:
+        _PREFER_ROWS[key] = [r for r in _source_rows(src) if r.get("batch") in batches]
+    return _PREFER_ROWS[key]
 
 
 def materialize(name, src, cand):
@@ -1467,18 +1489,29 @@ def claim_many(a, n):
         taken = {p.stem for d in ("claims", "done") for p in (WT / d).glob("*.json")} | {t["task_id"] for t in tasks}
         done_ids = {p.stem for p in (WT / "done").glob("*.json")}
         nc, chk = non_claude(a.who), check_ids()
-        cands = []
+        cands, pref = [], prefer_batches(a)
         for name, src in load_sources():
             if src.get("status", "ready") == "ready" and (not a.type or src["type"] == a.type) and calibrated(a.who, src["type"]):
-                cands += [(name, src, c) for c in source_candidates(src, taken, done_ids, n + 20, chk, not nc, a.who)]
+                pc = source_candidates(src, taken, done_ids, n + 20, chk, not nc, a.who,
+                                       rows=_prefer_rows(src, pref)) if pref else []
+                seen = {c[0] for c in pc}
+                cands += [(name, src, c, True) for c in pc]
+                cands += [(name, src, c, False) for c in source_candidates(src, taken, done_ids, n + 20, chk, not nc, a.who)
+                          if c[0] not in seen]
         pool = [((int(t.get("priority") or 9), 0, t["task_id"], 0), t, None) for t in open_]
-        pool += [((int(src.get("priority", 5)), 1, "", i), None, (name, src, c)) for i, (name, src, c) in enumerate(cands)]
+        # --prefer: within its priority, an issue of a preferred batch sorts before the source's own order
+        pool += [((int(src.get("priority", 5)), 1, "", i - (len(cands) if p else 0)), None, (name, src, c))
+                 for i, (name, src, c, p) in enumerate(cands)]
         if not pool:
             return []
         pool.sort(key=lambda x: x[0])
         first = [x for x in pool if x[0][0] <= -2][:n]       # Claude re-reads of non-Claude readings go first
         window = [x for x in pool if x[0][0] > -2][:n + 20]
-        pick = sorted(first + random.sample(window, min(n - len(first), len(window))), key=lambda x: x[0])  # spread simultaneous claimers
+        pw = [x for x in window if x[0][3] < 0 and x[0][0] == window[0][0][0]]   # preferred: before the rest
+        k = min(n - len(first), len(pw))
+        rest = [x for x in window if x not in pw]
+        pick = sorted(first + random.sample(pw, k) + random.sample(rest, min(n - len(first) - k, len(rest))),
+                      key=lambda x: x[0])  # spread simultaneous claimers
         (WT / "claims").mkdir(exist_ok=True)
         recs = []
         for _, t, cand in pick:
@@ -1816,6 +1849,9 @@ if __name__ == "__main__":
                            help="refuse to claim a new task if this person finished this many in the last 24 hours")
             q.add_argument("--batch", type=int, default=None,
                            help="claim this many tasks at once (prints {\"tasks\": [...]}) so they can be worked in parallel")
+            q.add_argument("--prefer", default=None,
+                           help="LoC batch names (comma separated, or a file of them): claim issues of these batches "
+                                "first (with --batch), then the usual order")
             q.add_argument("--unattended", action="store_true",
                            help="scheduled run: resume your own unfinished claim first; stop (exit 6) if another session of yours is active")
         if name == "done":
