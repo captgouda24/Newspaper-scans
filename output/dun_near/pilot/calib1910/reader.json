@@ -1,0 +1,51 @@
+{
+ "reader": "sonnet-5.5 single-shot + opus fix",
+ "model": "sonnet",
+ "fix_model": "opus",
+ "effort": "low",
+ "served_read": [
+  "claude-sonnet-5-5"
+ ],
+ "served_fix": [
+  "claude-opus-5-5"
+ ],
+ "key_id": "k1910",
+ "edition": "1910-01",
+ "loc_id": "jan1910v167p1",
+ "images": [
+  300
+ ],
+ "crops_written": 6,
+ "lines": 286,
+ "flagged": 8,
+ "fixed": 8,
+ "format_repaired": 0,
+ "kept_with_note": 0,
+ "cost_read_usd": 0.1235,
+ "cost_fix_usd": 0.0876,
+ "cost_usd": 0.2111,
+ "per_side": {
+  "0300_L": {
+   "lines": 286,
+   "flagged": 8,
+   "fixed": 8,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "5 fields instead of 6": 8
+   }
+  }
+ },
+ "confidence": {
+  "0300_L": "C|unsure|Davenport heading not visible in crops, so Davenport columns use T|? continuation; some margin symbols and a few faint ratings (e.g. Hadaway, Harrison, Dick) uncertain; the Davenport Fish Co. entry repeats across the c2 s2/s3 overlap."
+ },
+ "missing_first_pass": {},
+ "meter": [
+  {
+   "rateLimitType": "five_hour",
+   "utilization": null,
+   "status": "allowed"
+  }
+ ],
+ "errors": []
+}

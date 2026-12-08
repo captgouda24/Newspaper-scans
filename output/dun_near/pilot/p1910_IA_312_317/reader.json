@@ -1,0 +1,94 @@
+{
+ "reader": "sonnet-5.5 single-shot + opus fix",
+ "model": "sonnet",
+ "fix_model": "opus",
+ "effort": "low",
+ "served_read": [
+  "claude-sonnet-5-5"
+ ],
+ "served_fix": [
+  "claude-opus-5-5"
+ ],
+ "key_id": "k1910",
+ "edition": "1910-01",
+ "loc_id": "jan1910v167p1",
+ "images": [
+  312,
+  317
+ ],
+ "crops_written": 60,
+ "lines": 3196,
+ "flagged": 59,
+ "fixed": 57,
+ "format_repaired": 0,
+ "kept_with_note": 3,
+ "cost_read_usd": 1.2779,
+ "cost_fix_usd": 0.7667,
+ "cost_usd": 2.0446,
+ "per_side": {
+  "0312_L": {
+   "lines": 767,
+   "flagged": 14,
+   "fixed": 14,
+   "format_repaired": 0,
+   "kept_with_note": 1,
+   "reasons": {
+    "capital code not in the allowed list": 1,
+    "credit code not in the allowed list": 11,
+    "5 fields instead of 6": 1,
+    "field shift: a rating code in the notes field": 1
+   }
+  },
+  "0312_R": {
+   "lines": 805,
+   "flagged": 7,
+   "fixed": 6,
+   "format_repaired": 0,
+   "kept_with_note": 1,
+   "reasons": {
+    "5 fields instead of 6": 5,
+    "field shift: a rating code in the notes field": 1,
+    "capital/credit pair not allowed by this edition's key": 1
+   }
+  },
+  "0317_R": {
+   "lines": 800,
+   "flagged": 37,
+   "fixed": 36,
+   "format_repaired": 0,
+   "kept_with_note": 1,
+   "reasons": {
+    "5 fields instead of 6": 6,
+    "capital code not in the allowed list": 26,
+    "capital/credit pair not allowed by this edition's key": 1,
+    "field shift: a rating code in the notes field": 3,
+    "7 fields instead of 6": 1
+   }
+  },
+  "0317_L": {
+   "lines": 824,
+   "flagged": 1,
+   "fixed": 1,
+   "format_repaired": 0,
+   "kept_with_note": 0,
+   "reasons": {
+    "field shift: a rating code in the notes field": 1
+   }
+  }
+ },
+ "confidence": {
+  "0312_L": "C|unsure|Column 1 segment 1 begins with no town heading visible (assumed New Hampton, Chickasaw). Many small credit fractions and margin symbols were hard to read. Several names were partly illegible: Uncapher, Seeberger, Anderson. Credit 3½ vs 3¾ uncertain in places.",
+  "0312_R": "C|unsure|Some margin symbols and several faint ratings (e.g. ½ vs. 1½/3½) were hard to read; the Oelwein heading in c2_s1 and the Osage heading repetition in c4_s1 were assumed from context.",
+  "0317_R": "C|unsure|Some margin symbols and codes (e.g. 3 vs 8, 3½ vs 3½ blurred) are hard to read; Thurman Orr F. L. etc.; Truesdale county printed as \"Buenavista\" and spelled out by me; column 3 start town assumed unknown.",
+  "0317_L": "C|unsure|Some margin symbols and fractions (3½ vs 3¼) were hard to distinguish; the Stuart/Struble heading continuation at c5_s1 top was inferred as Struble from the previous column's end; Stanhope/Stanley telephone entries and some capital codes may be misread."
+ },
+ "missing_first_pass": {},
+ "meter": [
+  {
+   "rateLimitType": "five_hour",
+   "utilization": null,
+   "status": "allowed"
+  }
+ ],
+ "errors": []
+}
