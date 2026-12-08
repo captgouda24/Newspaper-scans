@@ -1,0 +1,76 @@
+{
+ "issue": "ML_sn85026421_18890912e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1642,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1889091201:0950"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3989,
+   "ocr_real_words": 0.917,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:mimtptc:batch_mimtptc_beulah_ver01:data:sn85026421:00415669227:1889091201:0951"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.621,
+     0.646,
+     0.754,
+     0.845
+    ],
+    "ocr_hint": "Hew York Oram Markets.\nWheat 83 Q . 88W\nCorn M 42(4 44\nOats. 28 0 82\nChicago Grain Market.\nWheat 7CXO 78\nCorn..,. M 83 ( 88V\nOats............. 20 (J 0f\nTvUtlo U",
+    "distant_cities": [
+     "chicago",
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2
+  ],
+  "failed": [],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00333,
+  "audit": false
+ }
+}
