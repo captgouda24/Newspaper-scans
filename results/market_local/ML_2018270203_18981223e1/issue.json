@@ -1,0 +1,73 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_2018270203_18981223e1",
+ "pages_checked": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.78,
+    0.7,
+    0.99,
+    0.98
+   ],
+   "distant": true,
+   "heading": "LIVE STOCK AND PRODUCE",
+   "market_place": "Omaha, Chicago and New York",
+   "date_text": "Omaha, Chicago and New York Market Quotations.",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 8,
+   "bbox": [
+    0.21,
+    0.24,
+    0.35,
+    0.27
+   ],
+   "distant": false,
+   "heading": null,
+   "market_place": "Loup City",
+   "date_text": null,
+   "source_text": null,
+   "note": "Local news item: Loup City creamery churns about 400 pounds of butter per week.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "20 cents",
+     "per_text": "per pound",
+     "side": "selling",
+     "legible": true
+    }
+   ]
+  }
+ ],
+ "screen": {
+  "regions": 0,
+  "pages_without_ocr": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 2 distant block read from overview only (Omaha, Chicago, New York, Kansas City sections; headings approximate). Butter item side taken as selling (creamery's butter \"finds a ready market\"). Page 1 Pilger store grocery ad (retail) skipped."
+}
