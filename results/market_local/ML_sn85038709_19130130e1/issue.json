@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85038709_19130130e1",
+ "pages_checked": [5],
+ "reports": [],
+ "screen": {
+  "regions": 2,
+  "pages_without_ocr": [
+   5
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Zooms for regions on pages 1 and 4 FAILED (HTTP 404): their iiif_base in regions.json points to other papers/batches (sn86061216, SHSM, CMU), so pages 1 and 4 were NOT checked. Page 4 region OCR hint 'Grain and Hay market quotations' may be a market report; needs re-read with correct image URLs. Page 5 (no OCR) overview: ads and local news, no market report."
+}
