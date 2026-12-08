@@ -1,0 +1,116 @@
+{
+ "issue": "ML_sn88077272_18771213e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6057,
+   "ocr_real_words": 0.372,
+   "ocr_clean": 0.815,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.31,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877121301:0576"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6084,
+   "ocr_real_words": 0.555,
+   "ocr_clean": 0.873,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.495,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877121301:0577"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9075,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.913,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877121301:0578"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 7081,
+   "ocr_real_words": 0.876,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.861,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_arnarson_ver01:data:sn88077272:00280774844:1877121301:0579"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077272_18771213_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.81,
+    0.8,
+    0.937,
+    0.953
+   ],
+   "ocr_hint": "PRODUCE! EMPORIUM.-\nIf. C HILL\nINVITES especial attentibn to hi'\nnock of FA1UIY GKOCEB1ES&\nI'BOPl'CE,- of which he keeps fulp\naud-complete stock at his old stau",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88077272_18771213_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.503,
+    0.662,
+    0.64,
+    0.932
+   ],
+   "ocr_hint": "The Market.\nCmcmNATT. Flour Fancy. 6 25(87\nsprint, 15 25,36; pMent, 7 60igg 50 ; iamliy, SJ\nmo v; BUDerone. si boos io; low araaea, m\nRye flour, 13 503a 85. Buc",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00678,
+  "audit": true
+ }
+}
