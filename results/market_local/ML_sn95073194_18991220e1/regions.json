@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn95073194_18991220e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2235,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.942,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:University_of_North_Carolina:UNC_NDNP_2012:batch_haw:ClCAU_18840313-18911231:ocr:0591"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 1668,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19120530-19151028:ocr:1162"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3039,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19120530-19151028:ocr:1163"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4495,
+   "ocr_real_words": 0.969,
+   "ocr_clean": 0.996,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.986,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:lustre01.iarchives.com:lustre01:root:projects:production:newspaper:KHS:NDNP_2009:batch_earhart:WKW_18850321-18861030:ocr:0224"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18991220_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.852,
+    0.647,
+    0.959,
+    0.763
+   ],
+   "ocr_hint": "HiiriiOBt market prices paid f6i\nTHIRTEENTH ST.,\n2.r.prtf",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18991220_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.277,
+    0.213,
+    0.404,
+    0.363
+   ],
+   "ocr_hint": "Wheat, old bushel 52\nCorn, shelled V bushel... 20$\nCorn, ear & bushel 20K\nOata, f? bushel 18\nRye bushel 35\nBarley, bushel 25\nHogs-y cwt 3 45 3 60\nPat cattle- cw",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

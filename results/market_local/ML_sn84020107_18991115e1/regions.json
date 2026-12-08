@@ -1,0 +1,72 @@
+{
+ "issue": "ML_sn84020107_18991115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0100"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0101"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0102"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0103"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18991115_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.537,
+    0.622,
+    0.677,
+    0.956
+   ],
+   "ocr_hint": "Closing prices:\nWheat\u2014Dec., 67%c; May, 71^@71%0. i*\nCorn\u2014Dec., 3%-g#l\u00a34c; May, &%o.\nOats\u2014Dec., 22^\u00a3c; May, 23% i.\nPork\u2014Dec.. $8.02%; Jan., $9.47}$. \u201e '\nRibs\u2014Deo",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18991115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.673,
+    0.758,
+    0.815,
+    0.876
+   ],
+   "ocr_hint": "May .i..,. 9.56 9 57 9.55 9.57\nDec. 8.10 8.10 8.05 8.05\n' Jan. 8.50 8.50 8.47 8.47\nCars received at Chicago\u2014Today\u2014Wheat,\n58: corn, 213: oats, 103.\nEstimate tomo",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

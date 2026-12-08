@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn85038709_18980916e1",
+ "pages_checked": [3],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [
+   3
+  ],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 1 region (box 0.044 0.128 0.205 0.231) looks like a local market list per OCR hint (Potatoes, Buckwheat, Beans, Apples, Clover Seed, Butter) but the zoom fetch failed: HTTP 404 on its iiif_base, which points to a different paper (sn85050913), so page 1 was NOT read and nothing transcribed. Needs re-read with a correct image URL. Page 3 overview (no OCR) shows no market report."
+}
