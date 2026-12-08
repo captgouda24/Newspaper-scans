@@ -1,0 +1,103 @@
+{
+ "issue": "ML_sn88078580_18790718e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11649,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5782,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.995,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.956,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 9774,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8329,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88078580_18790718_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.147,
+    0.506,
+    0.27,
+    0.623
+   ],
+   "ocr_hint": "Wheat, 11,735 220,464\nRye, 862 5.200\nBuckwheat, 414 4,358\nOatf, 20,640 674,944\nBarley, . '66 192\nCorn, 15,215 607,053\nFlax, 74 643\nPotatoes, 3,120 191,045\nTobac",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88078580_18790718_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.686,
+    0.299,
+    0.818,
+    0.549
+   ],
+   "ocr_hint": "DEALERS PAY THE FOLLOWING PRICES:\nApples, dried, per B t .03\nButter, per lb .oii\nBeans, per bu t.SO to 1.60\nCheese, per t US to .OtiJ\nCorn, shelled, per bu 45 t",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00385,
+  "audit": false
+ }
+}
