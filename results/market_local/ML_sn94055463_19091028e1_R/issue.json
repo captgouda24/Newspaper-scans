@@ -1,0 +1,14 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn94055463_19091028e1_R",
+ "pages_checked": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+ "reports": [],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": [
+   12,
+   13
+  ]
+ },
+ "notes": "regions.json lists no flagged regions (page filter dropped 1 candidate on page 11). Pages 12 and 13 in pages_without_ocr do not exist on loc.gov (issue has 11 pages), so no overview could be fetched. No local market report found."
+}
