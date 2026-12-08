@@ -1,0 +1,98 @@
+{
+ "issue": "ML_sn85038153_19010716e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6205,
+   "ocr_real_words": 0.932,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6345,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5301,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4905,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038153_19010716_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.601,
+    0.719,
+    0.728,
+    0.957
+   ],
+   "ocr_hint": "East Buffalo. July 15. Receipts Cattle 219\ncars, sheep und lambs 41 cars, hogs 74 cars.\n. Shipments Cattle 110 ' cars, sheep and\nlamos 2 cars, nogs 3 cars.\" ' -",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00312,
+  "audit": false
+ }
+}
