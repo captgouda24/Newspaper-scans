@@ -1,0 +1,154 @@
+{
+ "issue": "ML_sn84029385_18860121e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2363,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.916,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8620,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.926,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4187,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.93,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3411,
+   "ocr_real_words": 0.916,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 6034,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.929,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8902,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.004,
+   "ocr_q": 0.958,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 8386,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.94,
+   "ocr_digits": 0.058,
+   "ocr_q": 0.834,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4036,
+   "ocr_real_words": 0.775,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.19,
+   "ocr_q": 0.747,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84029385_18860121_e1_s05",
+   "page_seq": 5,
+   "box": [
+    0.835,
+    0.051,
+    0.979,
+    0.252
+   ],
+   "ocr_hint": "Wheat Xo.5 (soft,)\nWheat No. 3 (hard) (3 30 75\nWheat N\"o. 3\nWheat Xo. -J JO\nReject ed Wheat... 20SS\nCorn,... SO\nHoes ner 10OE.... . 3.1&a3.30\nSteers per 100 8 .",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   4,
+   5
+  ],
+  "dropped": 2
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4,
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   5
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00341,
+  "audit": false
+ }
+}
