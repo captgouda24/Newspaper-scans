@@ -1,0 +1,107 @@
+{
+ "issue": "ML_sn88059319_19000918e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4090,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1900091801:0095"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5109,
+   "ocr_real_words": 0.882,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.109,
+   "ocr_q": 0.85,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1900091801:0096"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5106,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.919,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1900091801:0097"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6484,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.113,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622867:1900091801:0098"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_19000918_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.814,
+    0.673,
+    0.956,
+    0.858
+   ],
+   "ocr_hint": "CRESCO MARKETS\nWheat 55-262\nBarley si 40\nOats 16 318\nShelled Corn 28\u00ae\nTimothy Seed per buihel 31,60\nFlax aeed 1422\nClover per owt 8.00 QT.00\nLive Hoes 4.10 170\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88059319_19000918_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.455,
+    0.503,
+    0.682,
+    0.631
+   ],
+   "ocr_hint": "and 4 calves nc ist 5.00\nherd beef bred 2d 10.00\nher progeuy ist 4-oo\nherd of 3 or more cows\nwith 5 of hep progeny jst 5.00\nHerold, cow with 2 of\nher progeny 2d",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
