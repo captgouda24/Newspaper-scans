@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nN\tNo market report found.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1697,
+  "completion_tokens": 12
+ },
+ "finish": "stop",
+ "seconds": 14.1,
+ "ttft_s": 11.2,
+ "prefill_tok_s": 151.2,
+ "decode_tok_s": 3.78,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-4B-Instruct",
+ "id": "ML_sn82016419_18740417e1_R",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   584,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 11.38,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 1.9
+ }
+}
