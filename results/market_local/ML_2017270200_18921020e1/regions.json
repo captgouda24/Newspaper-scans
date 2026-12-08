@@ -1,0 +1,132 @@
+{
+ "issue": "ML_2017270200_18921020e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6055,
+   "ocr_real_words": 0.722,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.717,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8122,
+   "ocr_real_words": 0.635,
+   "ocr_clean": 0.931,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.622,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8775,
+   "ocr_real_words": 0.751,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.751,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11852,
+   "ocr_real_words": 0.772,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.78,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9049,
+   "ocr_real_words": 0.633,
+   "ocr_clean": 0.922,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.614,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7747,
+   "ocr_real_words": 0.526,
+   "ocr_clean": 0.881,
+   "ocr_digits": 0.079,
+   "ocr_q": 0.488,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "de",
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "2017270200_18921020_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  6
+ ],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "failed": [],
+  "local_pages": [
+   6
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.0102,
+  "audit": true
+ }
+}
