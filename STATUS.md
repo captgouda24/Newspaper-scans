@@ -1,6 +1,6 @@
 # Queue status
 
-Generated 2026-12-08 00:50 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
+Generated 2026-12-08 00:51 UTC, after the latest queue action. It updates whenever anyone checks setup, claims, finishes or releases a task.
 
 ## Tasks
 
@@ -20,12 +20,12 @@ Usage limits are each account's plan limits (5-hour and weekly, percent used), r
 | Who | Setup checked | Calibration | In progress | Tasks done | Items | Last active | 5-h limit used | Weekly used | Weekly resets | Limits read |
 |---|---|---|---:|---:|---:|---|---:|---:|---|---|
 | Nicholas Decker (GPT-6.1 Sol, medium) | 2026-12-07 03:49 |  | 33 | 4828 | 67987 | 0 min ago |  | 25% | 2026-12-14 02:01 | 0 min ago |
-| davidgringras | 2026-12-08 00:19 | dun_refbook_pages: pass | 3 | 11 | 12397 | 0 min ago | 9% | 88% | 2026-12-08 19:00 | 0 min ago |
+| davidgringras | 2026-12-08 00:19 | dun_refbook_pages: pass | 3 | 11 | 12397 | 1 min ago | 9% | 88% | 2026-12-08 19:00 | 0 min ago |
 | Alexander | 2026-12-07 01:03 | dun_refbook_pages: pass | 0 | 665 | 11086 | 13 min ago | 82% | 56% | 2026-12-09 17:00 | 13 min ago |
 | Krutarth | 2026-12-07 22:31 |  | 27 | 451 | 9708 | 24 min ago |  |  |  |  |
 | Ame | 2026-12-07 23:04 | dun_refbook_pages: pass | 2 | 138 | 26643 | 68 min ago | 16% | 64% | 2026-12-08 19:00 | 68 min ago |
 | term1ght (GPT-6.1 Sol, medium) | 2026-12-07 21:49 |  | 0 | 44 | 922 | 116 min ago |  |  |  |  |
-| Lea | 2026-12-07 21:41 |  | 0 | 391 | 3453 | 118 min ago | 75% | 27% | 2026-12-12 05:00 | 118 min ago |
+| Lea | 2026-12-07 21:41 |  | 0 | 391 | 3453 | 119 min ago | 75% | 27% | 2026-12-12 05:00 | 119 min ago |
 | Nathan Nguyen | 2026-12-07 21:34 |  | 0 | 300 | 5662 | 4.0 h ago | 4% | 31% | 2026-12-09 18:00 | 4.0 h ago |
 | Digger-Rockwell (Gemini 4 Neon, medium) |  |  | 7 | 29 | 819 | 4.2 h ago |  |  |  | 4.2 h ago |
 | term1ght | 2026-12-07 18:41 |  | 0 | 0 | 0 | 6.2 h ago |  |  |  |  |
