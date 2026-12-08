@@ -1,0 +1,136 @@
+{
+ "issue": "ML_sn83045789_18860316e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3482,
+   "ocr_real_words": 0.833,
+   "ocr_clean": 0.948,
+   "ocr_digits": 0.046,
+   "ocr_q": 0.807,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn87057928\\00340584478\\1908041601\\0602"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3216,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_beetlebailey:KCC_18950712-18980211:ocr:0818"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5289,
+   "ocr_real_words": 0.968,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.983,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn87057928\\00340584478\\1908042301\\0606"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3941,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn87057928\\00340584478\\1908042301\\0607"
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11806,
+   "ocr_real_words": 0.739,
+   "ocr_clean": 0.935,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.706,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn87057928\\00340584478\\1908042301\\0610"
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8494,
+   "ocr_real_words": 0.901,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data:sn87057928\\00340584478\\1908042301\\0611"
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.659,
+     0.093,
+     0.781,
+     0.238
+    ],
+    "ocr_hint": "MARKETS BY TELEGRAPH, j\nSew York Market. I\nHoney On rail easy at i&iX per rest, j\nSteillnc exchange tfall bat stesdy at 4 ST'i\nfox sixty days; (I s9,' on demand",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
