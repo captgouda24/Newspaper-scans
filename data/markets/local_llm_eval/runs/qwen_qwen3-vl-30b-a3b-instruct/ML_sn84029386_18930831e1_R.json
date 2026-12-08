@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.333 0.766 0.464 0.98\tL\tABILENE MARKETS.\tAbilene\tAugust 31, 1893\t\tAbilene Markets, Abilene, August 31, 1893.\t\n\t\tButter good\t\t15 @ 20\tper doz\tb\t1\n\t\tEggs per doz.\t\t10\t\tper doz\tb\t1\n\t\tYoung chickens per doz.\t\t8\t\tper doz\tb\t1\n\t\tTurkeys per lb\t\t9\t\tper lb\tb\t1\n\t\tFlour per 100 lbs\t\t1.80 @ 2.50\t\tper 100 lbs\tb\t1\n\t\tEggs per 100 lbs\t\t4.25 @ 4.50\t\tper 100 lbs\tb\t1\n\t\tBeef per 100 lbs\t\t1.50 @ 2.30\t\tper 100 lbs\tb\t1\n\t\tWheat, No. 2, soft\t\t46\t\tper bu\tb\t1\n\t\tWheat, No. 2, hard\t\t45\t\tper bu\tb\t1\n\t\tWheat, No. 3, soft\t\t42\t\tper bu\tb\t1\n\t\tWheat, No. 3, hard\t\t40\t\tper bu\tb\t1\n\t\tCorn\t\t25\t\tper bu\tb\t1\n\t\tOats\t\t30\t\tper bu\tb\t1\nN\tNo distant market reports. No other market-related content.",
+ "usage": {
+  "prompt_tokens": 1227,
+  "completion_tokens": 389,
+  "total_tokens": 1616,
+  "cost": 0.00041745,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00041745,
+   "upstream_inference_prompt_cost": 0.00018405,
+   "upstream_inference_completions_cost": 0.0002334
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 17.37,
+ "cost": 0.00041745,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn84029386_18930831e1_R",
+ "extra": {}
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t1\t0.205 0.770 0.345 0.820\tD\tTHE LATEST REPORTS FROM ST. LOUIS\tSt. Louis\t\t\nR\t2\t0.725 0.870 1.000 1.000\tD\tTHE MARKETS\tNew York; Chicago; East Liberty\t\t\nR\t3\t0.211 0.770 0.351 0.820\tD\tTHE LATEST REPORTS FROM ST. LOUIS\tSt. Louis\t\t\nR\t4\t0.729 0.880 0.948 1.000\tD\tTHE MARKETS\tNew York; Chicago; East Liberty\t\t\nN\tNo local (home-town) market report appears in these regions; the only price lists are the St. Louis paragraph (images 1 and 3, duplicate OCR of the same page text) and the \"THE MARKETS\" column of New York, Chicago and East Liberty prices (images 2 and 4), all distant cities, so no rows are transcribed. Remaining text in the regions is a shooting narrative, a story about the Dubuque water system, a Bulgaria-atrocities dispatch, a flood story, and misc. fragments.",
+ "usage": {
+  "prompt_tokens": 5393,
+  "completion_tokens": 1549,
+  "total_tokens": 6942,
+  "cost": 0.00088122,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00088122,
+   "upstream_inference_prompt_cost": 0.00032358,
+   "upstream_inference_completions_cost": 0.00055764
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1254,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 16.33,
+ "cost": 0.00088122,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84038485_18760928e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t1 7 9\nR\t7\t0.64 0.634 0.827 0.938\tL\tABILENE MARKETS.\tAbilene, Kas.\tOct. 21, 1897.\t\tNote: This is a local market report for Abilene, Kansas, as indicated by the heading and the mention of \"Abilene Weekly Reflector\" in the source text.\n\t\tButter good\t\t10 @ 15\tper lb\tb\t1\n\t\tEggs, per doz.\t\t11\t\tper doz\tb\t1\n\t\tHens\t\t4½\t\tper doz\tb\t1\n\t\tSpring Chickens\t\t4½\t\tper doz\tb\t1\n\t\tDucks and geese\t\t4\t\tper doz\tb\t1\n\t\tTurkeys per lb alive\t\t5\t\tper lb\tb\t1\n\t\tNew Potatoes per bu.\t\t60 @ 75\t\tper bu\tb\t1\n\t\tFlour per 100 lbs.\t\t2 20 @ 2 40\t\tper 100 lbs\tb\t1\n\t\tHogs per 100 lbs.\t\t3 10 @ 3 20\t\tper 100 lbs\tb\t1\n\t\tCows per 100 lbs.\t\t2 75 @ 3 00\t\tper 100 lbs\tb\t1\n\t\tSteers per 100 lbs.\t\t3 50 @ 4 00\t\tper 100 lbs\tb\t1\n\t\tSheep on foot\t\t2 00 @ 3 00\t\tper 100 lbs\tb\t1\n\t\tNew wheat No. 2\t\t74\t\tper bu\tb\t1\n\t\tNew wheat No. 3\t\t70\t\tper bu\tb\t1\n\t\tCorn\t\t20 @ 18\t\tper bu\tb\t1\n\t\tRye\t\t20 @ 25\t\tper bu\tb\t1\n\t\tOats\t\t15 @ 17\t\tper bu\tb\t1\nR\t7\t0.64 0.634 0.827 0.938\tD\tBUTTER MARKET.\tChicago\t\t[First published in the Abilene Weekly Reflector, October 21, 1897.]\t\tNote: This is a distant market report for Chicago, as indicated by the heading and the mention of \"Chicago\" in the source text.\n\t\tButter\t\t22c, dairy fancy separator\t\tper lb\ts\t1\n\t\tButter\t\t19c, dairy choice\t\tper lb\ts\t1\n\t\tButter\t\t14 @ 23c, dairy steady, creamery\t\tper lb\ts\t1\n\t\tButter\t\t14 @ 22c, Western creamery\t\tper lb\ts\t1\n\t\tButter\t\t23c, factory 9 to 13c, Elgin\t\tper lb\ts\t1\nN\tNote: Image 1 contains no market report. Image 3 contains a market report for corn, but it is not a local market report for Abilene, Kansas, and is therefore not included.",
+ "usage": {
+  "prompt_tokens": 2668,
+  "completion_tokens": 757,
+  "total_tokens": 3425,
+  "cost": 0.0008544,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0008544,
+   "upstream_inference_prompt_cost": 0.0004002,
+   "upstream_inference_completions_cost": 0.0004542
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "DeepInfra",
+ "finish": "stop",
+ "seconds": 36.08,
+ "cost": 0.0008544,
+ "error": null,
+ "model": "qwen/qwen3-vl-30b-a3b-instruct",
+ "id": "ML_sn84029386_18971021e1",
+ "extra": {}
+}

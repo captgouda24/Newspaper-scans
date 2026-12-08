@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "{\"market_report\": \"local|both\", \"local_quarters\": [\"r1c1\", \"r2c1\"]}",
+ "text": "{\"market_report\": \"local|both\", \"local_quarters\": [\"r2c1\", \"r2c2\"]}",
  "usage": {
   "prompt_tokens": 1718,
   "completion_tokens": 28,
   "total_tokens": 1746,
-  "cost": 0.00013305,
+  "cost": 8.87e-05,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,9 +14,9 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.00013305,
-   "upstream_inference_prompt_cost": 0.00012885,
-   "upstream_inference_completions_cost": 4.2e-06
+   "upstream_inference_cost": 8.87e-05,
+   "upstream_inference_prompt_cost": 8.59e-05,
+   "upstream_inference_completions_cost": 2.8e-06
   },
   "completion_tokens_details": {
    "reasoning_tokens": 0,
@@ -26,8 +26,8 @@
  },
  "provider": "DeepInfra",
  "finish": "stop",
- "seconds": 1.38,
- "cost": 0.00013305,
+ "seconds": 3.16,
+ "cost": 8.87e-05,
  "error": "reply not understood",
  "verdict": null,
  "reasoning_tokens": 0,

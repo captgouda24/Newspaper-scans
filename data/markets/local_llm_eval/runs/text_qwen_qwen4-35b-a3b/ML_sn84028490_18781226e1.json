@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.355 0.40 0.545 0.52\tL\tCANTON RETAIL MARKET.\tCanton, Ohio\tDec. 26, 1878.\tDEMOCRAT OFFICE.\tRetail price list to consumers of Canton; paper printed at the Democrat office, Canton, so taken as local.\n\tButter\tApple Butter\t\t45\tper gal\tu\t1\n\tButter\tCheese\t\t1 lb\tper lb\tu\t0\n\tButter\tButter\t\t\tper lb\tu\t0\n\tButter\tEggs\t\t\tper dozen\tu\t0\n\tButter\tLard\t\t\tper lb\tu\t0\n\tVegetables and Fruits\tOnions\t\t60\tper bush\tu\t1\n\tVegetables and Fruits\tCherries, dried\t\t6\tper lb\tu\t1\n\tVegetables and Fruits\tOranges\t\t\tper dozen\tu\t0\n\tVegetables and Fruits\tFrench Currants\t\t\tu\t0\n\tVegetables and Fruits\tCabbage\t\t\tper head\tu\t0\n\tVegetables and Fruits\tCranberries\t\t10\tper qt\tu\t1\n\tVegetables and Fruits\tPotatoes\tnew\t75\tper bush\tu\t1\n\tVegetables and Fruits\tRaisins\t\t8\tper lb\tu\t1\n\tVegetables and Fruits\tTurnips\t\t20\tper bush\tu\t1\n\tVegetables and Fruits\tPrunes\tTurkish\t9\tper lb\tu\t1\n\tVegetables and Fruits\tApples\tdried\t5\tper lb\tu\t1\n\tVegetables and Fruits\tFrench\t\t2\t\tu\t1\n\tVegetables and Fruits\tPeaches\tdried, pared\t\tper lb\tu\t0\n\tVegetables and Fruits\tSoup beans\t\t8\tper qt\tu\t1\n\tFlour and Meal\tFlour\t\t$1 20\tper sack\tu\t1\n\tFlour and Meal\tCorn Meal\t\t2\tper lb\tu\t1\n\tFlour and Meal\tGraham Flour\t\t2?\tper lb\tu\t1\n\tFlour and Meal\tHominy\t\t4\tper lb\tu\t1\n\tFish\tPickerel\tFull Weight, No. 1\t$4.00\tper bbl\tu\t1\n\tFish\tPickerel\tFull Weight, No. 2\t\tper bbl\tu\t0\n\tPoultry\tChickens\talive\t\tper lb\tu\t0\n\tPoultry\tTurkeys\tlive\t\tper lb\tu\t0\n\tPoultry\tTurkeys\tdressed\t\tper lb\tu\t0\n\tSyrups\tSilver Drip\t\t5?\tper 1/2 gal\tu\t1\n\tSyrups\tGood Drip\t\t55\tper 1/2 gal\tu\t1\n\tSyrups\tCommon Drip\t\t50\tper 1/2 gal\tu\t1\n\tSyrups\tN. O. Molasses\t\t55\t\tu\t1\n\tDry Groceries\tSugar\tcut loaf\t11\tper lb\tu\t1\n\tDry Groceries\tSugar\tcrushed\t11\tper lb\tu\t1\n\tFresh and Pickled Meats\tPork\tfresh shoulders\t7\tper lb\tu\t1\n\tFresh and Pickled Meats\tBeef Steaks\t\t10 to 14\tper lb\tu\t1\n\tFresh and Pickled Meats\tBreakfast Bacon\t\t6\tper lb\tu\t1\n\tFresh and Pickled Meats\tHams\tsugar cured\t10\tper lb\tu\t1\n\tFresh and Pickled Meats\tVeal\t\t\tper lb\tu\t0\n\tFresh and Pickled Meats\tBeef\t\t\tper lb\tu\t0\nN\tOCR of this region is badly garbled: the fish, dry-grocery and meat sections are largely unreadable, so many rows carry a commodity but no price (legible 0). \"French ... 2\" is a ditto line whose commodity word is cut off in the OCR. Section heading over the fish/poultry list is illegible in the OCR. Also in the region but not market reports: a chromo advertisement (\"A GIFT FOR THE HOLIDAYS\") and several \"Appraised Sale\" sheriff's-sale notices.",
+ "usage": {
+  "prompt_tokens": 2439,
+  "completion_tokens": 12960,
+  "total_tokens": 15399,
+  "cost": 0.00481194,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00481194,
+   "upstream_inference_prompt_cost": 0.00014634,
+   "upstream_inference_completions_cost": 0.0046656
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11988,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 124.2,
+ "cost": 0.00481194,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84028490_18781226e1",
+ "extra": {},
+ "input": "ocr_text"
+}

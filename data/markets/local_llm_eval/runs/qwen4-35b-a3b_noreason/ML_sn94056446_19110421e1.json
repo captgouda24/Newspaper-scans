@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.20 0.25 0.95 0.52\tD\tDAILY MARKET REPORT.\tKansas City, Chicago, St. Louis\tApril 20\t\t\nR\t2\t0.05 0.40 0.49 0.84\tL\tLocal Markets\t\t\tHeading \"Local Markets\"\n\t\tLocal\tEggs\t\tcash . . . . . . .12c\t\tper doz\tu\t1\n\t\tLocal\tHens\t\tper lb. . . . . . . .12c\t\tper lb\tu\t1\n\t\tLocal\tRoosters\t\tper lb. . . . . . . .6c\t\tper lb\tu\t1\n\t\tLocal\tDucks\t\tper lb. . . . . . . .10c\t\tper lb\tu\t1\n\t\tLocal\tButter\t\tper lb. . . . . . . .20c\t\tper lb\tu\t1\n\t\tLocal\tLard\t\tper lb. . . . . . . .11c\t\tper lb\tu\t1\n\t\tLocal\tCorn\t\tper bushel . . . . . . .40c\t\tper bushel\tu\t1\n\t\tLocal\tOats\t\tper bushel. . . . . . . .27c\t\tper bushel\tu\t1\n\t\tLocal\tWheat\t\tper bushel. . . . . . . .75c\t\tper bushel\tu\t1\n\t\tLocal\tPotatoes\t\tper bushel. . . . .$1.10\t\tper bushel\tu\t1\n\t\tLocal\tApples\t\tper bushel. . . . . . . .75c\t\tper bushel\tu\t1\nR\t2\t0.50 0.45 0.95 0.84\tL\tSt. Joseph Market\tSt. Joseph\tApril 19\t\t\n\t\tLocal\tCattle\t\tSteers, $4.50 @ 6.25\t\tper head\tu\t1\n\t\tLocal\tCattle\t\tCows and heifers, $3.50 @ 6.00\t\tper head\tu\t1\n\t\tLocal\tCattle\t\tCalves, $3.50 @ 7.00\t\tper head\tu\t1\n\t\tLocal\tHogs\t\t$6.05 @ 6.25\t\tper head\tu\t1\n\t\tLocal\tSheep and lamb\t\tLambs, $4.50 @ 6.00\t\tper head\tu\t1\nN\tSt. Joseph Market is recorded as local because St. Joseph is a stock-yard town and the report is a local stock-yard report.",
+ "usage": {
+  "prompt_tokens": 3346,
+  "completion_tokens": 601,
+  "total_tokens": 3947,
+  "cost": 0.00041712,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00041712,
+   "upstream_inference_prompt_cost": 0.00020076,
+   "upstream_inference_completions_cost": 0.00021636
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 3.43,
+ "cost": 0.00041712,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn94056446_19110421e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

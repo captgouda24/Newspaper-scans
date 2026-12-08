@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.497 0.09 0.635 0.24\tL\tMANCERSTER MARKETS.\tManchester\t\t\n\t\tButter\t\t\tlb?\tu\t0\n\t\tEggs\t\t\tu\t0\n\t\tOats\t\t\tu\t0\n\t\tPotatoes\t\t\tu\t0\n\t\tCorn\t\t\tu\t0\n\t\tTame Hay\tloose\t\tu\t0\n\t\tTame Hay\tbaled\t\tu\t0\n\t\tWild Hay\tloose\t\tu\t0\n\t\tWild Hay\tbaled\t\tu\t0\n\t\tSpring Chickens\t\t\tu\t0\n\t\tHens\t\t\tu\t0\n\t\tTurkeys\t\t\tu\t0\n\t\tDucks\t\t\tu\t0\n\t\tRoosters\t\t\tu\t0\n\t\tVeal Calves\t\t\tu\t0\n\t\tHogs\t\t\tu\t0\n\t\tWheat\tNo. 1, Spring\t\tu\t0\n\t\tWheat\tNo. 2, Spring\t\tu\t0\n\t\tWheat\tNo. 1, Winter\t\tu\t0\n\t\tWheat\tNo. 2, Winter\t\tu\t0\nN\tHeading printed as \"MANCHESTER MARKETS.\" (OCR read the M's oddly); Manchester is the paper's own town, so recorded as local. The OCR of this column lost every price figure (only stray dots, a lone \"$\" after Butter, and a stray \"014\" before Roosters), so all rows are transcribed with commodity names only and legible 0; per-unit and buying/selling columns are not legible either. Same region also holds church announcements and a political article (\"WHAT REPUBLICAN PROSPERITY IS\"), not market matter.",
+ "usage": {
+  "prompt_tokens": 1447,
+  "completion_tokens": 1704,
+  "total_tokens": 3151,
+  "cost": 0.00070026,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00070026,
+   "upstream_inference_prompt_cost": 8.682e-05,
+   "upstream_inference_completions_cost": 0.00061344
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1327,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 7.18,
+ "cost": 0.00070026,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84038306_19121023e1",
+ "extra": {},
+ "input": "ocr_text"
+}

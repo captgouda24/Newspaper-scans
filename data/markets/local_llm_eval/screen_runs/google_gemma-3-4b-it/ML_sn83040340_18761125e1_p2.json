@@ -1,11 +1,11 @@
 {
  "ok": true,
- "text": "{\"market_report\": \"local|local\", \"local_quarters\": [\"r1c1\", \"r2c1\", \"r1c2\", \"r2c2\"], \"confidence\": \"high\"}",
+ "text": "{\"market_report\": \"local\", \"local_quarters\": [\"r1c1\", \"r1c2\", \"r2c1\", \"r2c2\"], \"confidence\": \"high\"}",
  "usage": {
   "prompt_tokens": 1720,
-  "completion_tokens": 46,
-  "total_tokens": 1766,
-  "cost": 9.06e-05,
+  "completion_tokens": 44,
+  "total_tokens": 1764,
+  "cost": 9.04e-05,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,9 +14,9 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 9.06e-05,
+   "upstream_inference_cost": 9.04e-05,
    "upstream_inference_prompt_cost": 8.6e-05,
-   "upstream_inference_completions_cost": 4.6e-06
+   "upstream_inference_completions_cost": 4.4e-06
   },
   "completion_tokens_details": {
    "reasoning_tokens": 0,
@@ -26,10 +26,19 @@
  },
  "provider": "DeepInfra",
  "finish": "stop",
- "seconds": 3.21,
- "cost": 9.06e-05,
- "error": "reply not understood",
- "verdict": null,
+ "seconds": 1.71,
+ "cost": 9.04e-05,
+ "error": null,
+ "verdict": {
+  "market_report": "local",
+  "local_quarters": [
+   "r1c1",
+   "r1c2",
+   "r2c1",
+   "r2c2"
+  ],
+  "confidence": "high"
+ },
  "reasoning_tokens": 0,
  "model": "google/gemma-3-4b-it",
  "issue": "ML_sn83040340_18761125e1",

@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.12 0.24 0.88 0.73\tL\tBelding Market Quotations\tBelding\t\t\t\n\t\tButter Fat\t\t\t.60\t\tu\t1\n\t\tButter\t\t\t.50\t\tu\t1\n\t\tEggs\t\t\t.40\t\tu\t1\n\t\tHogs\talive\t13½-14½\t\tlb\tu\t1\n\t\tHogs\tdressed\t18-19\t\tlb\tu\t1\n\t\tBeef\talive\t6-11\t\tlb\tu\t1\n\t\tVeal Calves\talive\t10-12\t\tlb\tu\t1\n\t\tLambs\talive\t12-13\t\tlb\tu\t1\n\t\tLive Hens\t\t\t.22\t\tu\t1\n\t\tWheat\tNo. 1, Red\t2.37\tbu\tb\t1\n\t\tWheat\tNo. 2, White\t2.35\tbu\tb\t1\n\t\tRye\t\t\t1.70\tbu\tb\t1\n\t\tOats\t\t\t.75\tbu\tb\t1\n\t\tBeans\t\t\t5.00\tbu\tb\t1\n\t\tHay\t\t\t1.90\t\tu\t1\n\t\tStraw\t\t\t.90\t\tu\t1\n\t\tBran\t\t3.75\tcwt\tu\t1\n\t\tMiddlings\t\t4.00\tcwt\tu\t1\n\t\tCornmeal\t\t4.50\tcwt\tu\t1\n\t\tCorn and oats\t\t4.50\tcwt\tu\t1\n\t\tGround Oats\t\t4.50\tcwt\tu\t1\nN\tButter Fat and Butter/eggs quoted by Frank O'Bryon; butter and eggs by J. DeVlieger & Son. Grain section headed \"PRICES PAID FARMERS\" (buying). Per-unit (lb/bu/cwt) inferred from context for the meat, grain and feed rows; not printed. Rye price partly obscured by a tick mark.",
+ "usage": {
+  "prompt_tokens": 1675,
+  "completion_tokens": 469,
+  "total_tokens": 2144,
+  "cost": 0.00026934,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00026934,
+   "upstream_inference_prompt_cost": 0.0001005,
+   "upstream_inference_completions_cost": 0.00016884
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 2.52,
+ "cost": 0.00026934,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn96076642_19200825e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

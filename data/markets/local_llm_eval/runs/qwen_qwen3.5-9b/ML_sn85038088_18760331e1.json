@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.131 0.316 0.265 0.594\tL\tProduce taken in\tSomerset\t\t\nR\t3\t0.622 0.513 0.756 0.736\tL\tCountry Produce\tSomerset\tSept. 10, 1875.\t\t\nN\t3 3\tNo actual prices are listed in the provided images. The text describes business moves and a general offer to buy \"Country Produce\" at the \"highest market value,\" but no specific prices for farm produce, livestock, grain, hay, wood, hides, wool, poultry, or dairy are transcribed.",
+ "usage": {
+  "prompt_tokens": 2708,
+  "completion_tokens": 158,
+  "total_tokens": 2866,
+  "cost": 0.00049986,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00049986,
+   "upstream_inference_prompt_cost": 0.00046036,
+   "upstream_inference_completions_cost": 3.95e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.29,
+ "cost": 0.00049986,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn85038088_18760331e1",
+ "extra": {}
+}

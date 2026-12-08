@@ -1,22 +1,22 @@
 {
  "ok": true,
- "text": "{\"market_report\": \"local|both\", \"local_quarters\": [\"r1c1\", \"r1c2\", \"r2c1\", \"r2c2\"], \"confidence\": \"high\"}",
+ "text": "{\"market_report\": \"local|both\", \"local_quarters\": [\"r1c1\", \"r2c1\"]}",
  "usage": {
   "prompt_tokens": 1717,
-  "completion_tokens": 46,
-  "total_tokens": 1763,
-  "cost": 7.066e-05,
+  "completion_tokens": 28,
+  "total_tokens": 1745,
+  "cost": 8.865e-05,
   "is_byok": false,
   "prompt_tokens_details": {
-   "cached_tokens": 16,
+   "cached_tokens": 0,
    "cache_write_tokens": 0,
    "audio_tokens": 0,
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 7.066e-05,
-   "upstream_inference_prompt_cost": 6.836e-05,
-   "upstream_inference_completions_cost": 2.3e-06
+   "upstream_inference_cost": 8.865e-05,
+   "upstream_inference_prompt_cost": 8.585e-05,
+   "upstream_inference_completions_cost": 2.8e-06
   },
   "completion_tokens_details": {
    "reasoning_tokens": 0,
@@ -24,10 +24,10 @@
    "audio_tokens": 0
   }
  },
- "provider": "Parasail",
+ "provider": "DeepInfra",
  "finish": "stop",
- "seconds": 3.45,
- "cost": 7.066e-05,
+ "seconds": 3.04,
+ "cost": 8.865e-05,
  "error": "reply not understood",
  "verdict": null,
  "reasoning_tokens": 0,

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t8\nR\t8\t0.212 0.768 0.388 1.0\tL\tTHE MARKETS.\t<town not specified>\tCorrected every Wednesday\tPrices paid for produce; no town name given, but \"Corrected every Wednesday\" and \"Ohio Standard\" suggest local market report for Ohio region.\n\t\tcheese\t\t8cts.\tper lb.\t\tu\t1\n\t\tbutter\tdairy\t\t12cts.\tper lb.\t\tu\t1\n\t\tflour and feed\tflour\t\t$1.\tper sack (49 lbs.)\t\tu\t1\n\t\tflour and feed\tcorn meal\t\t$.80\tper cwt.\t\tu\t1\n\t\tflour and feed\tchop\t\t$.85\tper cwt.\t\tu\t1\n\t\tflour and feed\tmiddlings\t\t$.65cts.\tper cwt.\t\tu\t1\n\t\tflour and feed\t bran\t\t.60cts.\tper cwt.\t\tu\t1\n\t\tflour and feed\toil meal\t\t$1.20\tper cwt.\t\tu\t1\n\t\tgrain\tcorn shelled\t\t30cts.\t\t\tu\t1\n\t\tgrain\twheat\t\t65cts.\t\t\tu\t1\n\t\tgrain\toats\t\t18cts.\t\t\tu\t1\n\t\tgeneral produce\teggs\t\t14cts.\tper dozen\t\tu\t1\n\t\tgeneral produce\ttallc w\t\t2cts.\tper lb.\t\tu\t1\n\t\tgeneral produce\tpotatoes\t\t30cts.\t\t\tu\t1\nN\tNo town name specified in heading; assumed local based on \"Corrected every Wednesday\" and \"Ohio Standard\" context.",
+ "usage": {
+  "prompt_tokens": 1649,
+  "completion_tokens": 408,
+  "total_tokens": 2057,
+  "cost": 0.00062673,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00062673,
+   "upstream_inference_prompt_cost": 0.00032073,
+   "upstream_inference_completions_cost": 0.000306
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 8.87,
+ "cost": 0.00062673,
+ "error": null,
+ "model": "qwen/qwen3-vl-8b-instruct",
+ "id": "ML_sn84028272_18961007e1_R",
+ "extra": {}
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.48 0.34 0.61 0.55\tL\tCOMMERCIAL. GROCERY MARKET.\t\tMonday, December 28, 1885.\tCorrected weekly by F. Schumacher. Jr & Bro\tDealer's weekly list; only the PRODUCE buying/selling table transcribed, grocery and canned-goods lines are store retail.\n\t\tFlour\tchoice\t5 00\tper bbl\tu\t1\n\t\tWheat\tnew\t90\tper bushel\tu\t1\n\t\tOats\t\t25\tper bushel\tu\t1\n\t\tCorn\t\t35@40\tper bushel\tu\t1\n\t\tCornmeal\t\t50\tper bushel\tu\t1\n\t\tBacon\tHog round\t7\tper lb\tb\t1\n\t\tBacon\tHog round\t8\tper lb\ts\t1\n\t\tHams\t\t8\tper lb\tb\t1\n\t\tHams\t\t10\tper lb\ts\t1\n\t\tSide\t\t8\tper lb\tb\t1\n\t\tSide\t\t9\tper lb\ts\t1\n\t\tShoulder\t\t6\tper lb\tb\t1\n\t\tShoulder\t\t7\tper lb\ts\t1\n\t\tButter\t\t12@15\tper lb\tu\t1\n\t\tEggs\t\t18\tper dozen\tb\t1\n\t\tEggs\t\t20\tper dozen\ts\t1\n\t\tGreen Apples\t\t40\tper bushel\tb\t1\n\t\tGreen Apples\t\t50\tper bushel\ts\t1\n\t\tBeans\tnavy\t2\tper lb\tb\t1\n\t\tBeans\tnavy\t3\tper lb\ts\t1\n\t\tDried peaches\t\t8\tper lb\tb\t1\n\t\tDried peaches\t\t10\tper lb\ts\t1\n\t\tDried apples\t\t3\tper lb\tb\t1\n\t\tDried apples\t\t4\tper lb\ts\t1\n\t\tPotatoes\t\t40\tper bushel\tb\t1\n\t\tPotatoes\t\t50\tper bushel\ts\t1\n\t\tOnions\t\t40\tper bushel\tb\t1\n\t\tOnions\t\t50\tper bushel\ts\t1\nR\t3\t0.48 0.55 0.62 0.60\tL\tWoodfield Stock Market.\tWoodfield\tDec 28\t\t\n\t\tCattle\t\t2@2c\tper pound\tu\t0\n\t\tSheep\t\t3@4c\tper pound\tu\t1\n\t\tHogs\t\t3@4c\tper pound gross\tu\t1\nR\t3\t0.48 0.60 0.62 0.64\tD\tChicago.\tChicago\tDec. 18\t\t\nR\t3\t0.48 0.64 0.62 0.68\tD\tNew York.\tNew York\tDec 18\t\t\nR\t3\t0.48 0.68 0.62 0.72\tD\tCincinnati.\tCincinnati\tDec 18\t\t\nR\t3\t0.48 0.72 0.62 0.76\tD\tPhiladelphia.\tPhiladelphia\tDec 19\t\t\nR\t3\t0.48 0.77 0.62 0.90\tL\tCATTLE MARKETS. Wheeling Live Stock Market.\tWheeling\tWheeling, Dec. 19, 1885.\t\tStock-yard report; Wheeling not in distant-city list, recorded as local.\n\t\tCattle\t1,000 to 1,100 lbs stock\t3@3c\tper lb\tu\t0\n\t\tCattle\t800 to 900 lbs\t2@3c\tper lb\tu\t0\n\t\tCattle\t700 to 800 lbs\t2@2c\tper lb\tu\t0\n\t\tHogs\t\t3@3.65c\tper lb\tu\t0\n\t\tSheep\tDull\t2@3c\tper lb\tu\t1\n\t\tLambs\tGood\t3@4c\tper lb\tu\t1\n\t\tCalves\t\t8 00@6 00\tper head\tu\t1\nN\tGROCERY MARKET list also prints grocery/canned-goods retail prices (coffee, sugars, tea, salt, canned fruit etc.) which were skipped as store retail; only grain and produce rows transcribed. Several cent fractions in Woodfield and Wheeling reports are partly illegible (?).",
+ "usage": {
+  "prompt_tokens": 2300,
+  "completion_tokens": 9004,
+  "total_tokens": 11304,
+  "cost": 0.00337944,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00337944,
+   "upstream_inference_prompt_cost": 0.000138,
+   "upstream_inference_completions_cost": 0.00324144
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7954,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 84.42,
+ "cost": 0.00337944,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038115_18851229e1",
+ "extra": {}
+}

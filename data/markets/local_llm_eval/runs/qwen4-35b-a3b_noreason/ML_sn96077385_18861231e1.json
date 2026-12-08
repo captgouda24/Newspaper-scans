@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "text": "P\t1 8\nR\t1\t0.06 0.17 0.48 0.96\tD\tGENERAL MARKETS.\tChicago, New York, Milwaukee, St. Louis\t\t\nR\t8\t0.10 0.22 0.89 0.60\tL\tTHE MARKETS.\tOwosso\tPrices paid in Owosso on Friday Morning of This Week.\t\t\n\t\tWheat\t\t70@75\tper bushel\tb\t1\n\t\tOats\t\t30@31\tper bushel\tb\t1\n\t\tCorn, shelled\t\t40@40\tper bushel\tb\t1\n\t\tCorn, in ear\t\t20@22\tper bushel\tb\t1\n\t\tBeans\t\t60@1.00\tper bushel\tb\t1\n\t\tButter\t\t12@14\tper lb\tb\t1\n\t\tEggs\t\t16@18\tper dozen\tb\t1\n\t\tPotatoes\t\t20@39\tper bushel\tb\t1\n\t\tApples\t\t25@35\tper bushel\tb\t1\n\t\tDressed Hogs\t\t4.80@4.95\t\tb\t1\n\t\tHams\t\t8@9\tper lb\tb\t1\n\t\tLard\t\t7@8\tper lb\tb\t1\n\t\tChickens\t\t5@6\tper lb\tb\t1\n\t\tClover Seed\t\t4.00@4.20\tper bushel\tb\t1",
+ "usage": {
+  "prompt_tokens": 3898,
+  "completion_tokens": 357,
+  "total_tokens": 4255,
+  "cost": 0.0003624,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0003624,
+   "upstream_inference_prompt_cost": 0.00023388,
+   "upstream_inference_completions_cost": 0.00012852
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 3.71,
+ "cost": 0.0003624,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn96077385_18861231e1",
+ "extra": {
+  "reasoning": {
+   "enabled": false
+  }
+ }
+}

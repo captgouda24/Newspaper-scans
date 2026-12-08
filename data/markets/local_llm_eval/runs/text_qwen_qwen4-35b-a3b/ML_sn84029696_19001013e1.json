@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.794 0.139 0.956 0.176\tD\tCOMPLETE MARKET REPORTS — KANSAS CITY\tKansas City\t\t\t\nR\t2\t0.794 0.176 0.956 0.189\tD\tCHICAGO\tChicago\t\t\t\nR\t2\t0.794 0.189 0.956 0.202\tD\tST. LOUIS LIVE STOCK\tSt. Louis\t\t\t\nR\t2\t0.794 0.202 0.956 0.219\tD\tCOTTON (Liverpool, New York, Galveston)\tLiverpool; New York; Galveston\t\t\t\nR\t2\t0.794 0.219 0.956 0.261\tD\tWICHITA GRAIN\tWichita\t\t\t\nR\t2\t0.794 0.261 0.956 0.271\tD\tWICHITA LIVE STOCK\tWichita\t\t\t\nR\t2\t0.794 0.271 0.956 0.290\tD\tCHICAGO LIVE STOCK\tChicago\t\t\t\nN\tOnly one region was supplied (page 2, right-hand column). It carries a \"COMPLETE MARKET REPORTS\" block made up entirely of big-city / shipping-point reports (Kansas City, Chicago, St. Louis, cotton at Liverpool–New York–Galveston, Wichita grain and live stock, Chicago live stock); no report for the paper's own town or nearby towns appears, so no local rows are given. Wichita is treated as distant (Kansas stock-shipping city, not the paper's town).\nN\tOCR of this region is badly degraded (prices largely unreadable: \"5 1 i\", \"4 0 4 5\", \"41 a 41V\", \"S74 3TVJ.'\"), so no figures were transcribed even where a heading is legible.\nN\tTop of the region holds fragments of the neighbouring column's article (words such as \"Mitchell\", \"infantry\", \"insur\"); bottom holds a paid-style note \"Notes from the Paris Exposition\" about the Singer Manufacturing Co. — neither is a market report.",
+ "usage": {
+  "prompt_tokens": 1787,
+  "completion_tokens": 3781,
+  "total_tokens": 5568,
+  "cost": 0.00146838,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00146838,
+   "upstream_inference_prompt_cost": 0.00010722,
+   "upstream_inference_completions_cost": 0.00136116
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3269,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 11.35,
+ "cost": 0.00146838,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn84029696_19001013e1",
+ "extra": {},
+ "input": "ocr_text"
+}
