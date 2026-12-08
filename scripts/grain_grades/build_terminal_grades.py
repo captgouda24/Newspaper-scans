@@ -30,6 +30,8 @@ def parse_label(label):
     m = re.search(r'\bno\.?\s*(\d)\b', l)
     if m:
         grade = m.group(1); rest = l[:m.start()] + ' ' + l[m.end():]
+    elif re.search(r'\bnot graded\b', l):
+        grade = 'no grade'; rest = l.replace('not graded', ' ')
     elif re.search(r'\bno grade\b', l):
         grade = 'no grade'; rest = l.replace('no grade', ' ')
     elif re.search(r'\brejected\b', l):
@@ -107,7 +109,7 @@ def main():
                 cls = ov.get('class', cls); grade = ov.get('grade', grade)
                 rank = int(ov['rank']) if 'rank' in ov else grade_rank(grade)
                 out.append(dict(market=hdr['market'], year=hdr['year'], year_type=t.get('year_type', hdr.get('year_type')),
-                                table=t['table'], unit=t['unit'], grain=grain, wheat_class=cls if grain == 'wheat' else '',
+                                table=t['table'], period=t.get('period', 'year'), unit=t['unit'], grain=grain, wheat_class=cls if grain == 'wheat' else '',
                                 grain_class=cls, grade=grade, grade_rank=rank, label_printed=lab, value=val,
                                 report=t.get('report', hdr.get('report')), printed_page=t.get('printed_page', hdr.get('printed_page')),
                                 archive_id=aid, leaf=leaf, url=url, note=t.get('note', '')))
@@ -122,7 +124,7 @@ def main():
             for g, n in t['grain_totals'].items():
                 gs = sum(r[2] for r in t['rows'] if r[0] == g)
                 status.append(f'{g}=printed' if gs == n else f'{g}:rows-printed={gs-n}')
-            checks.append(dict(market=hdr['market'], year=hdr['year'], table=t['table'], unit=t['unit'], n_rows=len(t['rows']),
+            checks.append(dict(market=hdr['market'], year=hdr['year'], table=t['table'], period=t.get('period', 'year'), unit=t['unit'], n_rows=len(t['rows']),
                                sum_rows=s, printed_total=pt or '', sum_monthly_totals=msum if msum is not None else '',
                                status=';'.join(status) or 'no printed total', file=os.path.basename(path)))
     fn = os.path.join(ROOT, 'data/grain_grades/terminal_grades.csv')
