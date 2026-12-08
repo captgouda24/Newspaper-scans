@@ -1,0 +1,72 @@
+{
+ "issue": "ML_sn84020107_18991016e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0632"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0633"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0634"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0635"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18991016_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.802,
+    0.567,
+    0.945,
+    0.679
+   ],
+   "ocr_hint": "Dec.. 8.05 8.06 7.87 9.07\nOars received at Chicago\u2014Today\u2014Wheat.\n243; corn, 900: oats, 4T5.\nEstimate tomorrow\u2014Wheat, 1.35; corn, 000;\noats. 025.\nHogs\u2014Kansas City",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00679,
+  "audit": true
+ }
+}
