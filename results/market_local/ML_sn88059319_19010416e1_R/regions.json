@@ -1,0 +1,104 @@
+{
+ "issue": "ML_sn88059319_19010416e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 3420,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.077,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5413,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6338,
+   "ocr_real_words": 0.898,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.887,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4891,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.957,
+   "ocr_digits": 0.073,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_19010416_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.318,
+    0.726,
+    0.458,
+    0.86
+   ],
+   "ocr_hint": "Wheat S8Q60\nBarley 35 48\nOats 20O*\nShelled Uom 33\u00ae\nTimothy Seed per buthel \u00a91,60\nFlax seed 1.434\nClover per cwt S.00 \u00a910.00\nLive HOE* 6 SO 8.40\nBeef \u00a93\nSteen SQ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn88059319_19010416_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.804,
+    0.65,
+    0.942,
+    0.75
+   ],
+   "ocr_hint": "Flax seed, $1.65 per bushel Timothy\nseed, $1.80 Seed corn (yellow) 85c.\nMillet seed, 75c Seed wheat, 65c.\nBuckwheat seed 80c. per bushel.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   1
+  ],
+  "ocr_regions_dropped": 1,
+  "regions_added": 0,
+  "cost_usd": 0.00514,
+  "audit": false
+ }
+}
