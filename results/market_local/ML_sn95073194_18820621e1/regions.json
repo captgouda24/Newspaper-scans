@@ -1,0 +1,95 @@
+{
+ "issue": "ML_sn95073194_18820621e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4847,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_magellan:FUL_19150129-19160324:ocr:0255"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4863,
+   "ocr_real_words": 0.912,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.04,
+   "ocr_q": 0.921,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:OCV_19100106-19170719:ocr:0641b"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2320,
+   "ocr_real_words": 0.892,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.896,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_18930225-18970807:ocr:0014"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5272,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.005,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19150101-19161229:ocr:0198b"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18820621_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.605,
+    0.353,
+    0.732,
+    0.576
+   ],
+   "ocr_hint": "Wheat No $100\nWheat No. o 90\nCom, f5\nOats new,. 30\nFlax, 80 !5\nRye .'()\nFlour C 00(34 75\nButter,... 13 Hi\nEggs, ll.\"i\nPotatoes,. 130\nHams, 1416\nShoulders,.\nSide",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
