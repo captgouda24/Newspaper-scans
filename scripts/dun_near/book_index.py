@@ -59,15 +59,24 @@ def head_state(text):
 
 def page_state(d, geo):
     """State named in each printed page's running head (top 6% of the image)."""
-    out = {}
+    # The running head is the top text row of each printed page. On the 1900-24 microfilm it sits lower than on the
+    # book scans (film border above it: e.g. y=489 of 7232), so look in the top 12% and keep, per side, only lines
+    # within ~3 text-line heights of that side's first text line.
+    out, cand = {}, {}
     for x, y, w, h, ws in d["lines"]:
-        if y > 0.07 * d["H"]:
+        t = " ".join(c[4] for c in ws).strip()
+        if y > 0.12 * d["H"] or not t:
             continue
-        t = " ".join(c[4] for c in ws)
-        st = head_state(t)
-        if st:
-            side, _ = T.locate(x + w / 2, geo)
-            out.setdefault(side, st)
+        side, _ = T.locate(x + w / 2, geo)
+        cand.setdefault(side, []).append((y, h, t))
+    for side, ls in cand.items():
+        y0 = min(l[0] for l in ls); lh = sorted(l[1] for l in ls)[len(ls) // 2] or 30
+        for y, h, t in sorted(ls):
+            if y > y0 + 3.5 * lh:
+                break
+            st = head_state(t)
+            if st:
+                out[side] = st; break
     return out
 
 
