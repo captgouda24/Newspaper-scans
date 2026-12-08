@@ -1,0 +1,80 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn86061215_19111216e1",
+ "pages_checked": [
+  5,
+  7
+ ],
+ "reports": [
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.02,
+    0.76,
+    0.15,
+    0.89
+   ],
+   "distant": true,
+   "heading": "CHICAGO GRAIN AND PROVISIONS",
+   "market_place": "Chicago",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.02,
+    0.89,
+    0.15,
+    0.92
+   ],
+   "distant": true,
+   "heading": "New York Poultry.",
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.02,
+    0.92,
+    0.15,
+    0.95
+   ],
+   "distant": true,
+   "heading": "New York Poultry.",
+   "market_place": "New York",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 7,
+   "bbox": [
+    0.15,
+    0.92,
+    0.26,
+    0.96
+   ],
+   "distant": true,
+   "heading": "St. Louis Grain",
+   "market_place": "St. Louis",
+   "date_text": null,
+   "source_text": null,
+   "note": null,
+   "rows": []
+  }
+ ],
+ "screen": {
+  "regions": 3,
+  "pages_without_ocr": [],
+  "source": "bulk OCR"
+ },
+ "notes": "Page 5 region is a state crop value table (crop statistics), skipped. Page 7: second item headed \"New York Poultry.\" is actually datelined St. Louis. St. Louis Grain cut off at right edge; bbox estimated. No local market found."
+}
