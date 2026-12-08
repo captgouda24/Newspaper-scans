@@ -1,0 +1,95 @@
+{
+ "issue": "ML_sn88059319_19070716e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4238,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622880:1907071601:0928"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5682,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.923,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data:sn88059319:00415622880:1907071601:0929"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5659,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.905,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_garfield:MWL_19071226-19121226:ocr:0496b"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5573,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_frawley_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_garfield:MWL_19071226-19121226:ocr:0497a"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88059319_19070716_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.812,
+    0.513,
+    0.972,
+    0.657
+   ],
+   "ocr_hint": "(Corrected twice a week.) -\"J 'lil\nWheat go\nShelled Corn 55\nTimothy seed per cwt 3.25@\nBarley 45@50\nFlaxseed 1.00@\nClover seed per cwt 9.00@12.00 sil\nLive hogs ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
