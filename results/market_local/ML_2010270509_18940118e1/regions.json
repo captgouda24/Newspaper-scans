@@ -1,0 +1,155 @@
+{
+ "issue": "ML_2010270509_18940118e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4642,
+   "ocr_real_words": 0.908,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7569,
+   "ocr_real_words": 0.946,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5846,
+   "ocr_real_words": 0.952,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2891,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.924,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3287,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.037,
+   "ocr_q": 0.892,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5410,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4744,
+   "ocr_real_words": 0.904,
+   "ocr_clean": 0.964,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.89,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6983,
+   "ocr_real_words": 0.919,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.917,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   1,
+   3,
+   5,
+   8
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.779,
+     0.677,
+     0.951,
+     0.988
+    ],
+    "ocr_hint": "LIVE STOCK AND PRODUCE MARKETS\nQuotation* from New York, Chicago, Stt\nLouis, Omaha and Elsew bora.\nButter\u2014Creamery print. 20 O S3\nButter\u2014Fair to good country.. ",
+    "distant_cities": [
+     "chicago",
+     "new york",
+     "omaha",
+     "st louis"
+    ]
+   }
+  ]
+ }
+}
