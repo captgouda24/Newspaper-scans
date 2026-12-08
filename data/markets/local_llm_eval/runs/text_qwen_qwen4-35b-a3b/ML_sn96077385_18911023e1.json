@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.193 0.637 0.374 0.755\tD\tTHE MARKETS.\tChicago\tOct. 20\t\t\nR\t1\t0.193 0.755 0.374 0.802\tD\tTHE MARKETS.\tNew York\tOct. 20\t\t\nR\t1\t0.193 0.802 0.374 0.816\tD\tTHE MARKETS.\tDetroit\tOct. 20\t\t\nN\tNo local market report in this issue: the only market matter is the \"THE MARKETS.\" column of big-city quotations (Chicago, New York, Detroit), recorded as distant with no rows. The same region also holds a steamer/wave narrative and stray column fragments, not market matter. OCR of the prices is badly garbled, another reason not to transcribe them.",
+ "usage": {
+  "prompt_tokens": 2757,
+  "completion_tokens": 2899,
+  "total_tokens": 5656,
+  "cost": 0.00120906,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00120906,
+   "upstream_inference_prompt_cost": 0.00016542,
+   "upstream_inference_completions_cost": 0.00104364
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2688,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 7.22,
+ "cost": 0.00120906,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn96077385_18911023e1",
+ "extra": {},
+ "input": "ocr_text"
+}

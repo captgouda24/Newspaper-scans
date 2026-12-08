@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t2 2 2\nR\t2\t0.863 0.47 1.0 0.53\tD\tCHICAGO MARKET.\tChicago\tApril 16\t\t\tGrain report (wheat, corn, oats, rye, barley, pork, lard, whisky); distant\nR\t2\t0.863 0.53 1.0 0.575\tD\tCHICAGO LIVE STOCK MARKET\tChicago\tApril 16\t\t\tHogs and cattle; distant\nR\t2\t0.863 0.575 1.0 0.61\tD\tSheep Market.\tChicago\tApril 15\tInter-Ocean, April 15\tHeading OCR \"SkMp Market\"; placed as Chicago sheep market from context; distant\nR\t2\t0.863 0.61 1.0 0.66\tD\tST. LOUIS MARKET.\tSt. Louis\tApril 16\t\tHeading OCR \"«S LOCTS*M«KCT\"; distant\nR\t2\t0.863 0.66 1.0 0.69\tD\tST. LOUIS SHEEP MARKET\tSt. Louis\tApril 16\tGlobe, of 15th\tHeading OCR \"SI. issli Hliec| Market\"; sheep/mutton context; distant\nR\t2\t0.863 0.69 1.0 0.74\tD\tST. LOUIS HORSE AND MULE MARKET\tSt. Louis\t \tFurnished by J. C. Edwards & Co., of the Planters Stables\tHeading OCR-garbled; distant\nR\t2\t0.868 0.74 1.0 0.78\tD\tNEW YORK MARKET.\tNew York\tApril 16\t\t\tFlour, wheat, corn, oats, pork, lard, whisky; distant\nR\t2\t0.865 0.79 1.0 0.87\tL\tOTTUMWA\tOttumwa\tApril 17\tCorrected by J. W. Tomo & Co.\tHeading and source OCR-garbled; grocery items (tea, coffee, sugar, etc.) not transcribed as non-produce\n\tFLOUR\t\t1.5?@2?\tper sack\tu\t0\n\tCLOVER\tcommon red\t?\t\tu\t0\n\tCLOVER\tmammoth\t6\t\tu\t1\n\tBEESWAX\t\t?\t\tu\t0\n\tBUTTER\t\t28\t\tu\t1\n\tTALLOW\t\t?\t\tu\t0\n\tEGGS\tcountry\t?\t\tu\t0\nR\t2\t0.87 0.87 1.0 0.99\tL\tPRODUCE MARKET. GRAIN AND GENERAL MARKET.\tOttumwa, Iowa\tApril 17, 187?\tCorrected by Oiay Smith, Produce Dealer; subject to daily fluctuations\tSource name OCR \"Oiay\"; year OCR \"187*\"; grain/produce rows mostly illegible\n\tRYE\tblack\t?\t\tu\t0\n\tBARLEY\twhite\t?\t\tu\t0\n\tTIMOTHY SEED\t\t?\t\tu\t0\n\tWOOL\ttub washed\t4?\t\tu\t0\n\tWOOL\tunwashed\t?\t\tu\t0\n\tHIDES\tdry\t?\t\tu\t0\n\tBEANS\tfancy\t1?\t\tu\t0\n\tPOTATOES\t\t?\t\tu\t0\nN\tOttumwa grain and produce prices are mostly illegible in the OCR; prices shown with ? are printed but unreadable. Rows without any printed price (wheat, corn, oats, lard, cheese, feathers, chickens, and others) were skipped. Ottumwa grocery items (tea, coffee, sugar) were skipped as not farm produce. Chicago, St. Louis and New York reports are distant and carry no rows.",
+ "usage": {
+  "prompt_tokens": 8072,
+  "completion_tokens": 18915
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 81.0,
+ "cost": 0.00970465,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn92056106_18730417e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2 1\nR\t2\t0.404 0.64 0.561 1.0\tD\tCHICAGO GRAIN\tChicago\t\t\t\nR\t2\t0.404 0.64 0.561 1.0\tD\tCHICAGO GRAIN\tChicago\t\t\t\nR\t2\t0.404 0.64 0.561 1.0\tD\tCHICAGO GRAIN\tChicago\t\t\t\nR\t2\t0.404 0.64 0.561",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1608,
+  "completion_tokens": 128
+ },
+ "finish": "loop",
+ "seconds": 22.8,
+ "ttft_s": 5.6,
+ "prefill_tok_s": 289.5,
+ "decode_tok_s": 7.36,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "id": "ML_2010270504_18960828e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   503,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 6.5,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 1.5
+ }
+}

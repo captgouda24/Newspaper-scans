@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t8\nR\t8\t0.212 0.88 0.388 1.0\tL\tTHE MARKETS.\t \tCorrected every Wednesday\tCORRECTED EVERY WEDNESDAY.\tLocal assumed: the heading names no town, and this is a produce and dairy list. market_place not printed.\n\tCheese\tOhio Standard\t8\t\tu\t1\n\tCheese\tFamily Favorite\t8\t\tu\t1\n\tButter\tDairy\t12\tper lb\tu\t1\n\tFlour and Feed\tFlour\t(49\tper sack\tu\t0\n\tFlour and Feed\tCorn Meal\t$.?0\tper cwt\tu\t0\n\tFlour and Feed\tChop\t?\tper cwt\tu\t0\n\tFlour and Feed\tMiddlings\t?\tper cwt\tu\t0\n\tFlour and Feed\tBran\t?\tper cwt\tu\t0\n\tFlour and Feed\tOil Meal\t?\tper cwt\tu\t0\n\tGrain\tCorn\t\t30\t\tu\t1\n\tGrain\tWheat\t\t6?\t\tu\t0\n\tGrain\tOats\t\t1?\t\tu\t0\n\tGeneral Produce\tEggs\t\t14\tper doz\tu\t1\n\tGeneral Produce\tTallow\t\t?\t?\tu\t0\n\tGeneral Produce\tPotatoes\t\t?\t\tu\t0\nN\tHeading and section labels are garbled OCR. Several prices are unreadable (?) and recorded as legible 0. Excursion-fare ads above the markets block were skipped.",
+ "usage": {
+  "prompt_tokens": 5884,
+  "completion_tokens": 5919
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 26.81,
+ "cost": 0.00368656,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84028272_18961007e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

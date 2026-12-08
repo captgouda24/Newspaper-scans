@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t1 2 4\t0.546 0.34 0.706 0.68\tD\tTHE MARKETS.\tDetroit\t\tDetroit cattle, East Buffalo live stock, and Detroit grain, beans, cloverseed, feed and flour quotations; all figures garbled in the OCR, so no rows taken.\nR\t3\t0.048 0.0 0.212 0.12\tL\tBELDING MARKETS.\tBelding\tCorrected each week on Thursday morning at 10 o'clock.\t\tBelding taken as the paper's own town (weekly \"corrected\" town list); the price column is almost wholly lost in the OCR, so only commodity names and grades are legible.\n\t\tWheat\tred\t\t\tu\t0\n\t\tWheat\twhite\t\t\tu\t0\n\t\tCorn\t\t\tu\t0\n\t\tOats\t\t\tu\t0\n\t\tFlour\t\t\tper cwt\tu\t0\n\t\tBeans\t\t\tu\t0\n\t\tHay\tbaled\t\t\tper ton\tu\t0\n\t\tPotatoes\t\t\tu\t0\n\t\tButter\t\t\tu\t0\n\t\tEggs\t\t\tu\t0\n\t\tApples\t\t\tper bushel\tu\t0\n\t\tChickens\tlive\t\t\tu\t0\n\t\tDressed Chickens\t\t\tu\t0\n\t\tCattle\tlive\t\t\tu\t0\n\t\tCattle\tdressed\t\t\tu\t0\n\t\tHogs\talive\t\t\tu\t0\n\t\tHogs\tdressed\t\t\tu\t0\n\t\tHides\twt\t\t\tu\t0\nN\tImages 1, 2 and 4 are overlapping OCR regions of the same page-2 column carrying the same \"THE MARKETS.\" report; one distant record given for the union of the three boxes.\nN\tPage 2 also shows a heading fragment \"MARKETS IN DETROIT / Week Ending May 30, 1908\" with no price lines legible after it; nothing transcribed.\nN\tRemaining text in all four regions is news/advertising matter (divorce suit, electrocution at Flint, laxative ad), not market reports.",
+ "usage": {
+  "prompt_tokens": 5072,
+  "completion_tokens": 10589,
+  "total_tokens": 15661,
+  "cost": 0.00411636,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00411636,
+   "upstream_inference_prompt_cost": 0.00030432,
+   "upstream_inference_completions_cost": 0.00381204
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10107,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 62.14,
+ "cost": 0.00411636,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn96076641_19080528e1",
+ "extra": {},
+ "input": "ocr_text"
+}

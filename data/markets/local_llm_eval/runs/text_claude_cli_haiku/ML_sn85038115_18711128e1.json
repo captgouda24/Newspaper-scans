@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.38 0.10 0.51 0.30\tL\tWOODSFIELD PRODUCE MARKET\tWoodsfield\tSaturday. November 25; 1871.\tCorrected Weekly\tHeading names Woodsfield, an Ohio town; treated as local.\n\t\tWheat\t\t1 251 30\tper bushel\tu\t1\n\t\tFlour\t\t?.508,0\tper barrel\tu\t1\n\t\tFlour\t\t3,504 OK\tper hundred\tu\t1\n\t\tCorn\t\t50\tper bushel\tu\t1\n\t\tOats\t\t3 5\tper bushel\tu\t1\n\t\tBeans\t\t?.25\tper bushel\tu\t0\n\t\tFlax-seed\t\t1.50\tper bushel\tu\t1\n\t\tBarley\t\t?,01\tper bushel\tu\t0\n\t\tButter\t\t15\tper lb\tu\t1\n\t\tEggs\t\t15\tper dozen\tu\t1\n\t\tFish\t\t8a10c\tper lb\tu\t1\n\t\tRags\t\t3\tper lb\tu\t1\n\t\tCoffee\t\t2530\t\tu\t1\n\t\tTimothy seed\t\t3.50\t\tu\t1\n\t\tClover seed\t\t?,?0\t\tu\t0\n\t\tDried Apples\t\t1,50\t\tu\t1\n\t\tDried Peaches\t\t2 00\t\tu\t1\n\t\tApples, picked\t\t40\t\tu\t1\n\t\tSalt\t\t3.00\t\tu\t1\n\t\tHay\t\t12,00\tper ton\tu\t1\n\t\tWood\t\t3,0?\tper cord\tu\t1\n\t\tOnions\t\t50\tper bushel\tu\t1\n\t\tPotatoes\t\t40\t\tu\t1\n\t\tCorn meal\t\t60\tper bushel\tu\t1\n\t\tSorghum molasses\t\tCO\tby the bbl\tu\t0\n\t\tSocks\t\t4050\tper pair\tu\t1\n\t\tBacon\t\tl(i12\tper pound\tu\t0\n\t\tBeef\t\t8 1 0\tper pound\tu\t1\n\t\tTallow\t\t10\tper pound\tu\t1\n\t\tCandles\t\t20\tper pound\tu\t1\n\t\tLard\t\t.10\tper pound\tu\t1\n\t\tCoal\t\t15\t\tu\t1\n\t\tBeeswax\t\t25\t\tu\t1\n\t\tSoap (country)\t\t6\t\tu\t1\n\t\tFeathers\t\t60a?5\t\tu\t1\n\t\tTea\t\tS1,502,?0\t\tu\t1\n\t\tSyrup\t\t?,40\tper gallon\tu\t1\n\t\tMolasses\t\t75?,20\tper gallon\tu\t1\n\t\tSugar\t\t1420\tper pound\tu\t1\n\t\tSugar (maple)\t\t16\t\tu\t1\n\t\tHogs (fat on foot)\t\t3 ?\t\tu\t0\nR\t3\t0.38 0.31 0.51 0.40\tD\tBaltimore Live Stock Market.\tBaltimore\tNovember 16.\t\t\tLarge city; distant report, no rows.\nR\t3\t0.38 0.42 0.51 0.51\tD\tCincinnati Live Stock Market.\tCincinnati\tNovember 20.\t\t\tLarge city; distant report, no rows.\nR\t3\t0.38 0.50 0.51 0.58\tD\tPittsburgh Cattle Market.\tPittsburgh\tNovember 20.\t\t\tDistant report, no rows.\nN\tCincinnati and Pittsburgh text falls in overlapping regions; each is listed once. The New York Money Market item is financial, not a produce market, so it is skipped. Several Woodsfield price rows lost their '@' or decimal points in OCR; they are copied as printed.",
+ "usage": {
+  "prompt_tokens": 7674,
+  "completion_tokens": 9451
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 41.02,
+ "cost": 0.005810559999999999,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85038115_18711128e1",
+ "extra": {},
+ "input": "ocr_text"
+}

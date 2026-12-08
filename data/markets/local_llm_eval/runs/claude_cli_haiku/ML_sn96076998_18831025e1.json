@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.31 0.695 0.44 0.745\tD\tTHE MARKET. NEW YORK\tNew York\t\t\t\nR\t3\t0.31 0.744 0.44 0.80\tD\tCHICAGO.\tChicago\t\t\t\nR\t3\t0.31 0.795 0.44 0.83\tD\tMILWAUKEE.\tMilwaukee\t\t\t\nR\t3\t0.31 0.83 0.44 0.855\tD\tST. LOUIS.\tSt. Louis\t\t\t\nR\t3\t0.31 0.855 0.44 0.878\tD\tCINCINNATI.\tCincinnati\t\t\t\nR\t3\t0.31 0.878 0.44 0.894\tD\tTOLEDO.\tToledo\t\t\t\nR\t3\t0.31 0.894 0.44 0.912\tD\tDETROIT.\tDetroit\t\t\t\nR\t3\t0.31 0.914 0.44 0.928\tD\tINDIANAPOLIS.\tIndianapolis\t\tLarge city not in the listed examples; recorded as distant.\t\nR\t3\t0.31 0.928 0.44 0.948\tL\tEAST LIBERTY, PA.\tEast Liberty, PA\t\tStock-yard report in a stock-yard town; the paper's own town is not identified in this crop, so recorded as local per the rule. Verify.\t\n\t\tCattle\tBest\t5.80@6.20\t\tu\t1\n\t\tCattle\tFair\t4.75@5.00\t\tu\t1\n\t\tCattle\tCommon\t4.?5@4.50\t\tu\t1\n\t\tHogs\t\t\t4.75@5.00\t\tu\t1\n\t\tSheep\t\t\t3.50@4.50\t\tu\t1\nN\tPage 3 crop: the NEW YORK heading and the Chicago block overlap between images 1 and 2. The Common cattle price is partly illegible (\"4. 5\" in print). Bboxes are approximate, read from the tick marks.",
+ "seconds": 25.55,
+ "cost": 0.00294,
+ "finish": "end_turn",
+ "usage": {
+  "prompt_tokens": 4675,
+  "completion_tokens": 4949
+ },
+ "provider": "claude-cli",
+ "error": null,
+ "model": "haiku",
+ "id": "ML_sn96076998_18831025e1",
+ "effort": "medium"
+}

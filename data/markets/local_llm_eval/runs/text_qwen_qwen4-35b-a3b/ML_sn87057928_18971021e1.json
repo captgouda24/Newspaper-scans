@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t3\t0.335 0.14 0.50 0.235\tL\tAudubon Markets.\tAudubon\tCorrected every Thursday.\t\tLocal town market list (Audubon, the paper's town); heading and prices in one column of the region.\n\t\tWheat\t\t66 to 68c\t\tu\t1\n\t\tCorn\t\tto 14?c\t\tu\t0\n\t\tOats\t\t14½c\t\tu\t1\n\t\tBarley\t\t16c\t\tu\t1\n\t\tTimothy Seed\t\t90c to 95c\t\tu\t1\n\t\tRye\t\t30c\t\tu\t1\n\t\tButter\t\t10 to 14c\t\tu\t1\n\t\tEggs\t\t12c\t\tu\t1\n\t\tPotatoes\t\t40c\t\tu\t1\n\t\tHogs\t\t$3.40\t\tu\t1\n\t\tCattle\t\t$4.00\t\tu\t1\nN\tOCR of the list is noisy: the Corn line reads \"Cor to 14‘sc\" (first figure of the range unreadable, and the \"14\" doubtful), Butter reads \"to to 14c\" (taken as 10 to 14c), Oats \"14H«\" taken as 14½c; no units (per bu / per lb / per cwt) are printed, so per_text left blank. Images 1 and 2 are a poultry-housing article, \"LIVE STOCK POINTERS\" and the article \"BETTER TIMES AHEAD\" — no price lists, skipped.",
+ "usage": {
+  "prompt_tokens": 2844,
+  "completion_tokens": 4666,
+  "total_tokens": 7510,
+  "cost": 0.0018504,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0018504,
+   "upstream_inference_prompt_cost": 0.00017064,
+   "upstream_inference_completions_cost": 0.00167976
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4281,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 11.46,
+ "cost": 0.0018504,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87057928_18971021e1",
+ "extra": {},
+ "input": "ocr_text"
+}

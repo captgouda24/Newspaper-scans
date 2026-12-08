@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "text": "P\t1 8\nR\t1\t0.04 0.72 0.19 0.87\tD\tGENERAL MARKETS.\tChicago\t\t\t\nR\t1\t0.04 0.87 0.19 0.89\tD\tNEW YORK\tNew York\t\t\t\nR\t1\t0.04 0.895 0.19 0.915\tD\tMILWAUKEE\tMilwaukee\t\t\t\nR\t1\t0.04 0.92 0.19 0.95\tD\tST. LOUIS\tSt. Louis\t\t\t\nR\t8\t0.65 0.055 0.83 0.15\tL\tTHE MARKETS.\tOwosso\tFriday Morning of This Week\tPrices paid in Owosso\t\n\t\tWheat\t\t70@75\tper bushel\tb\t1\n\t\tOats\t\t30@?1\tper bushel\tb\t1\n\t\tCorn, shelled\t\t40@40\tper bushel\tb\t1\n\t\tCorn, in ear\t\t20@22\tper bushel\tb\t1\n\t\tBeans\t\t60@1 00\tper bushel\tb\t1\n\t\tButter\t\t12@14\tper lb\tb\t1\n\t\tEggs\t\t16@18\tper dozen\tb\t1\n\t\tPotatoes\t\t20@39\tper bushel\tb\t1\n\t\tApples\t\t25@35\tper bushel\tb\t1\n\t\tDressed Hogs\t\t4 80@4 95\t\tb\t1\n\t\tHams\t\t8@9\tper lb\tb\t1\n\t\tLard\t\t7@8\tper lb\tb\t1\n\t\tChickens\t\t5@6\tper lb\tb\t1\n\t\tClover Seed\t\t4 00@4 20\tper bushel\tb\t1\nN\tOwosso table: the per-unit symbol is printed as a glyph resembling ₱ and is read here as \"per\". The first digit of the Oats price is cut off in the scan (\"30@ .1\"), so it is transcribed as 30@?1. Dressed Hogs prints no unit. The Owosso table is a local buying list with no explicit side, so side is marked b (prices paid). The Chicago, New York, Milwaukee and St. Louis reports are distant, with no rows transcribed.",
+ "seconds": 26.04,
+ "cost": 0.00325,
+ "finish": "end_turn",
+ "usage": {
+  "prompt_tokens": 6574,
+  "completion_tokens": 5192
+ },
+ "provider": "claude-cli",
+ "error": null,
+ "model": "haiku",
+ "id": "ML_sn96077385_18861231e1",
+ "effort": "medium"
+}

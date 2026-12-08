@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nN\tImage 1 (page 4) is a legal notice (\"Notice of Incorporation\" for The Farmers Produce Co., Davis City, Decatur County, Iowa) plus stray article fragments; no market prices printed.",
+ "usage": {
+  "prompt_tokens": 1660,
+  "completion_tokens": 77,
+  "total_tokens": 1737,
+  "cost": 0.00012732,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00012732,
+   "upstream_inference_prompt_cost": 9.96e-05,
+   "upstream_inference_completions_cost": 2.772e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 27,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 1.32,
+ "cost": 0.00012732,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87057096_19200617e1",
+ "extra": {},
+ "input": "ocr_text"
+}

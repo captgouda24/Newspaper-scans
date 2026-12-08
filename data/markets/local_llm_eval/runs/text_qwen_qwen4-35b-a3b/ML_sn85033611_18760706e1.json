@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.535 0.835 0.688 0.94\tL\tDOWAGIAC PRICES CURRENT.\tDowagiac\tWednesday Morning, June 28, '76\tCORRECTED WEEKLY BY COOPER & ?\tLocal town price-current: \"Current price paid by dealers and shippers for the articles named when brought to market in good order.\"\n\tWheat\tWhite\t1 15@1 23\tper bushel\tb\t1\n\tWheat\tRed\t1 10@1 15\tper bushel\tb\t1\n\t\tOats\t\t28@31\tper bushel\tb\t1\n\t\tBeans\t\t50@75\tper bushel\tb\t1\n\t\tCorn\tShelled\t35\tper bushel\tb\t1\n\t\tPotatoes\tnew\t15\tper basket\tb\t1\n\t\tClover Seed\t\t8 00@8 50\tper bushel\tb\t1\n\t\tTimothy Seed\t\t1 76@2 00\tper bushel\tb\t1\n\t\tHides\t\t04\tper pound\tb\t1\n\t\tHides\tDry\t10@12?\tper pound\tb\t1\n\t\tSheep Pelts\t\t60@1 50\teach\tb\t1\n\t\tApples\tDried\t06\tper pound\tb\t1\n\t\tApples\tGreen\t50\tper bushel\tb\t1\n\t\tButter\t\t12@14\tper pound\tb\t1\n\t\tLard\t\t12½\tper pound\tb\t1\n\t\tTallow\t\t07\tper pound\tb\t1\n\t\tHams\t\t12\tper pound\tb\t1\n\t\tShoulders\t\t09\tper pound\tb\t1\n\t\tEggs\t\t10\tper dozen\tb\t1\n\t\tWood\t\t50\tper cord\tb\t1\n\t\tHay\tExtra\t8 00@10 00\tper ton\tb\t1\n\t\tCattle\t\t2 50@3 50\tper hundred lbs\tb\t1\n\t\tLive Hogs\t\t5 ?@50\tper hundred\tb\t1\n\t\t\t7 60@9 00\t\tb\t1\nN\tRegion 1 also contains unrelated millinery/boots ads and fragments of neighbouring columns; only the Dowagiac price-current transcribed. OCR garbles noted: grade word on first Hides line printed as \"tire cn\" (illegible, left blank); \"Live Hogs, per hundred 5 poj 50\" middle figure unreadable; final list line \"i. ! hnpfred 7 60a9 00\" has an illegible commodity name (price kept); \"Hay Extra ... tSalO 00\" read as 8 00@10 00; \"Wood, per cord . 50\" may be incomplete; fraction in \"Hides Dry\" and \"Lard\" uncertain; firm name after \"COOPER &\" illegible; dollar signs not reproduced.",
  "usage": {
-  "prompt_tokens": 1286,
-  "completion_tokens": 4930,
-  "total_tokens": 6216,
-  "cost": 0,
+  "prompt_tokens": 1667,
+  "completion_tokens": 10598,
+  "total_tokens": 12265,
+  "cost": 0.00324608,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,21 +14,21 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.00185196,
-   "upstream_inference_prompt_cost": 7.716e-05,
-   "upstream_inference_completions_cost": 0.0017748
+   "upstream_inference_cost": 0.00324608,
+   "upstream_inference_prompt_cost": 6.668e-05,
+   "upstream_inference_completions_cost": 0.0031794
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 4930,
+   "reasoning_tokens": 9897,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "AkashML",
- "finish": "error",
- "seconds": 34.14,
- "cost": 0,
- "error": "empty reply",
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 27.83,
+ "cost": 0.00324608,
+ "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_sn85033611_18760706e1",
  "extra": {},

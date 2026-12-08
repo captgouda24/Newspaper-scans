@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.193 0.655 0.374 0.80\tD\tTHE MARKETS. Chicago.\tChicago\tChicago, Oct. 20.\tFollowing were the quotations on the board of trade today\tChicago board of trade and Union Stock Yards report, distant city market\nR\t6\t0.193 0.80 0.374 0.86\tD\tNew York.\tNew York\tNew York, Oct. 20.\t\tNew York market report, distant city market\nR\t6\t0.193 0.86 0.374 0.885\tD\tDetroit.\tDetroit\tDetroit, Oct. 20.\t\tDetroit market report, distant city market\nN\tImage 1 holds only distant city reports (Chicago, New York, Detroit). Bboxes are estimated from line position within the region. No local market report is visible in this region, so no price rows were transcribed. The Chicago, New York and Detroit reports carry OCR errors in some prices, which were not transcribed because the reports are distant.",
+ "usage": {
+  "prompt_tokens": 7229,
+  "completion_tokens": 2600
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 13.13,
+ "cost": 0.00229606,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn96077385_18911023e1",
+ "extra": {},
+ "input": "ocr_text"
+}

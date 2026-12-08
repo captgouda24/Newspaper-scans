@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.357 0.690 0.508 0.795\tL\tCOLUMBUS MARKETS.\tColumbus\tTuesday afternoon\t\tQuotations \"obtained Tuesday afternoon, and are correct and reliable at the time\"; several prices in PRODUCE and MEATS are garbled in the OCR.\n\tGRAIN, &C.\tWheat\tNo. 1\t72\tper 50 lbs\tu\t1\n\tGRAIN, &C.\tWheat\tNo. 2\t70\tper 50 lbs\tu\t1\n\tGRAIN, &C.\tWheat\tNo. 3\t53\tper 50 lbs\tu\t1\n\tGRAIN, &C.\tWheat\tRejected\t45\tper 50 lbs\tu\t1\n\tGRAIN, &C.\tCorn\t\t20\t\tu\t1\n\tGRAIN, &C.\tOats\t\t25\t\tu\t1\n\tGRAIN, &C.\tBarley\t\t21@25\t\tu\t0\n\tGRAIN, &C.\tRye\t\t20\t\tu\t1\n\tGRAIN, &C.\tFlour\t\t$2 25@$3 00\t\tu\t1\n\tGRAIN, &C.\tCornmeal\t\t2 50@3 00\t\tu\t1\n\tGRAIN, &C.\tBuckwheat Flour\t\t05\tper\tu\t0\n\tGRAIN, &C.\tMeal\t\t$1 00\t\tu\t0\n\tPRODUCE\tButter\t\t\tu\t0\n\tPRODUCE\tPotatoes\t\t1 50@2 50\t\tu\t0\n\tPRODUCE\tBeans\tMedium\t80@2 00\t\tu\t0\n\tPRODUCE\tPeas\t\t1 00@1 50\t\tu\t1\n\tPRODUCE\tOnions\t\t50@80\t\tu\t0\n\tLIVE STOCK\tFat Hogs\t\t$2 00@$2 10\t\tu\t1\n\tLIVE STOCK\tFat Cattle\t\t2 50@3 00\t\tu\t0\n\tLIVE STOCK\tYearlings\t\t$10 00@$12 00\t\tu\t1\n\tLIVE STOCK\tCalves\t\t$4 00@$5 00\t\tu\t1\n\tLIVE STOCK\tSheep\t\t\tu\t0\n\tLIVE STOCK\tGood veal\tper hundred\t\tu\t0\n\tLIVE STOCK\tHides\tgreen salted\t3 50\t\tu\t1\n\tMEATS\tHams\t\t\tu\t0\n\tMEATS\tShoulders\t\t4@7\t\tu\t0\n\tMEATS\tSides\t\t5@8\t\tu\t0\n\tMEATS\tCorned Beef\t\t\tu\t0\n\tMEATS\tSteak\t\t\tu\t0\nN\tSame region also carries \"COLUMBUS FINANCIAL CLASSIFIED REPORT\" (gold, warrants, exchange, silver, Mexican dollars) and a \"FARM PROPERTY FOR SALE\" ad — not market reports, skipped. In PRODUCE one line reads only \"l--n . ...\" (probably Eggs) with no readable price. Barley price printed as \"21(225\" in OCR (range uncertain); Buckwheat Flour line reads \"per\" plus an unclear unit; Meal, Fat Cattle, Potatoes, Beans, Onions, Hams, Shoulders, Sides, Corned Beef and Steak prices are doubtful in the OCR and are marked illegible rather than guessed.",
+ "usage": {
+  "prompt_tokens": 2043,
+  "completion_tokens": 15089,
+  "total_tokens": 17132,
+  "cost": 0.00555462,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00555462,
+   "upstream_inference_prompt_cost": 0.00012258,
+   "upstream_inference_completions_cost": 0.00543204
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14300,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 146.04,
+ "cost": 0.00555462,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn95073194_18790528e1",
+ "extra": {},
+ "input": "ocr_text"
+}

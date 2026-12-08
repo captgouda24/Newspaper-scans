@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.549 0.0 0.703 0.17\tL\tCANFIELD MARKET REPORT\t\tAUGUST 27 1920\t\tDistant hint wrong: Canfield, Ohio is local (the bond notice names Mahoning County)\t\n\tPaying Prices\tEggs\t\t52c\t\tb\t1\n\tPaying Prices\tButter\t\t55c\t\tb\t1\n\tSelling Prices\tEggs\t\t60c\t\ts\t1\n\tSelling Prices\tButter\t\t65c\t\ts\t1\n\tSelling Prices\tButter\tElgin creamery\t75c\t\ts\t1\n\tSelling Prices\tOleo\t\t38c\t\ts\t1\n\tSelling Prices\tOleo\t\t48c\t\ts\t1\n\tSelling Prices\tLemons\t\t40c\tdozen\ts\t1\n\tSelling Prices\tOranges\t\t50\tdozen\ts\t1\n\tSelling Prices\tOranges\t\t80c\tdozen\ts\t1\n\tSelling Prices\tBananas\t\t15c\tlb\ts\t1\n\tSelling Prices\tGrapefruit\t\t15c\t\ts\t1\n\tSelling Prices\tLard\t\t27c\tlb\ts\t1\n\tSelling Prices\tHam\t\t45c\t\ts\t1\n\tSelling Prices\tBacon\t\t48c\t\ts\t1\n\tSelling Prices\tCheese\tSwiss\t53c\t\ts\t1\n\tSelling Prices\tCheese\tcream\t45c\t\ts\t1\n\tSelling Prices\tEnglish walnuts\t\t50c\tlb\ts\t1\n\tSelling Prices\tHoney\t\t35c\tbox\ts\t1\n\tSelling Prices\tHoney\t\t40c\tbox\ts\t1\n\tSelling Prices\tNavy beans\t\t13c\t\ts\t1\n\tSelling Prices\tChipped dried beef\t\t80c\tlb\ts\t1\n\tSelling Prices\tCabbage\t\t2c\tlb\ts\t1\n\tSelling Prices\tHoney extracted\t\t25c\tlb\ts\t1\n\tSelling Prices\tPotatoes\t\t50c\tpeck\ts\t1\n\tSelling Prices\tPotatoes\t\t65c\tpeck\ts\t1\n\tSelling Prices\tCantaloupes\t\t25c\t4 for\ts\t1\n\tSelling Prices\tTomatoes\t\t7c\tlb\ts\t1\n\tSelling Prices\tWax beans\t\t15c\tlb\ts\t1\n\tSelling Prices\tPeas\tgreen\t15c\tlb\ts\t1\n\tSelling Prices\tApples\t\t10c\tlb\ts\t1\n\tSelling Prices\tPeaches\t\t7c\tlb\ts\t1\n\tSelling Prices\tCelery\t\t10c\t3 bunches for\ts\t1\n\tSelling Prices\tOnion\t\t10c\tlb\ts\t1\n\tSelling Prices\tSweet corn\t\t25c\tdoz\ts\t1\nN\tOnly the heading \"Selling Prices\" is printed; the rows after it have no sub-heading, so I took them as selling prices. \"Chipped dried beet\" is corrected to \"beef\". Retail-style items are included because they sit in this market report. Bbox is estimated from the region box.",
+ "usage": {
+  "prompt_tokens": 5870,
+  "completion_tokens": 4532
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 19.68,
+ "cost": 0.00299026,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84028473_19200827e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

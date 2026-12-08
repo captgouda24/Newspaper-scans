@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.639 0.40 1.0 0.70\tD\tTHE MARKETS.\tNew York, Chicago, Milwaukee, Kansas City, St. Louis, Omaha\tOct. 23\t\t\nR\t2\t0.043 0.0 0.222 0.125\tL\tOur Local Markets.\t\t\tFollowing are the prices paid by our merchants and dealers for the products named:\tbuying list of prices paid by local merchants and dealers\n\t\tFat Cattle\ton foot\t3 to 4c\t\tb\t1\n\t\tHogs\talive\t4c\t\tb\t1\n\t\tHogs\tdressed\t5c\t\tb\t1\n\t\tSheep\t\t3 to 4c\t\tb\t1\n\t\tSpring Chickens\t\t7c\t\tb\t1\n\t\tButter\t\t10c\t\tb\t1\n\t\tEggs\t\t10c\t\tb\t1\n\t\tPotatoes\tnew\t\t\tb\t0\n\t\tWheat\twhite\t?3c\t\tb\t0\n\t\tOats\tnew\t2?c\t\tb\t0\n\t\tCorn\t\t3?c\t\tb\t0\n\t\tRye\t\t52c\t\tb\t1\nN\tImage 1 is a big-city (New York/Chicago/Milwaukee/Kansas City/St. Louis/Omaha) market report, recorded as distant with no rows. In image 2 the last listed commodity \"Buckwheat\" has no price legible (line cut off at the region edge) so no row was made; prices for Potatoes, Wheat, Oats and Corn are unreadable in the OCR and are given as ? or left blank.",
+ "usage": {
+  "prompt_tokens": 3018,
+  "completion_tokens": 3440,
+  "total_tokens": 6458,
+  "cost": 0.00141948,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00141948,
+   "upstream_inference_prompt_cost": 0.00018108,
+   "upstream_inference_completions_cost": 0.0012384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3059,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 31.38,
+ "cost": 0.00141948,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85033781_18991025e1",
+ "extra": {},
+ "input": "ocr_text"
+}

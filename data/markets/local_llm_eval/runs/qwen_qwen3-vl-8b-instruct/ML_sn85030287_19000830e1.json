@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.419 0.0 0.582 0.348\tD\tCOMPLETE MARKET REPORTS.\tKansas City\t\t\t\nR\t2\t0.419 0.0 0.582 0.348\tD\tCOMPLETE MARKET REPORTS.\tChicago\t\t\t\nR\t2\t0.419 0.0 0.582 0.348\tD\tCOMPLETE MARKET REPORTS.\tSt. Louis Live Stock\t\t\t\nR\t2\t0.419 0.0 0.582 0.348\tD\tCOMPLETE MARKET REPORTS.\tCotton. Uplands. Gulf\t\t\t\nR\t2\t0.419 0.0 0.582 0.348\tD\tCOMPLETE MARKET REPORTS.\tWichita Grain\t\t\t\nR\t2\t0.419 0.0 0.582 0.348\tD\tCOMPLETE MARKET REPORTS.\tWichita Live Stock\t\t\t\nR\t2\t0.419 0.0 0.582 0.348\tD\tCOMPLETE MARKET REPORTS.\tChicago Live Stock\t\t\t\nN\tAll market reports are distant (cities listed). No local markets found.",
+ "usage": {
+  "prompt_tokens": 1647,
+  "completion_tokens": 298,
+  "total_tokens": 1945,
+  "cost": 0.00054373,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00054373,
+   "upstream_inference_prompt_cost": 0.00032023,
+   "upstream_inference_completions_cost": 0.0002235
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 9.79,
+ "cost": 0.00054373,
+ "error": null,
+ "model": "qwen/qwen3-vl-8b-instruct",
+ "id": "ML_sn85030287_19000830e1",
+ "extra": {}
+}

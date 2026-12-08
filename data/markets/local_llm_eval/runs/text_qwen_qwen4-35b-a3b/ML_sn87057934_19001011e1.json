@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.446 0.68 0.66 0.74\tD\tLATEST NEWS OF TRADE.—Chicago Grain and Provisions\tChicago\t\t\tDistant city market report (Chicago grain and provisions); no local prices in it.\nR\t1\t0.446 0.73 0.66 0.79\tD\tChicago Live Stock\tChicago\tOct. 9\t\tDistant city live-stock report; no local prices.\nR\t1\t0.446 0.78 0.66 0.82\tD\tKansas City Live Stock\tKansas City\tOct. 9\t\tDistant city live-stock report; no local prices.\nR\t2\t0.47 0.15 0.651 0.19\tL\tMarkets\t\t\t\tShort local grain-price item; the town is not named in the region (the column is local news mentioning Ross and Audubon), so recorded as local.\n\tCorn\t\t\t31?c\t\tu\t1\n\tOats\t\t\t18c\t\tu\t1\n\tWheat\t\t\t61?c\t\tu\t1\n\tBarley\t\t\tup to 42c\t\tu\t1\nR\t3\t0.349 0.24 0.526 0.28\tD\tSouth Omaha Live Stock\tSouth Omaha\tOct. 9\t\tDistant stock-yard report (Omaha stockyards), not the paper's own town.\nN\tImage 2 prices are printed as \"Corn, 31Jc oats, 18c wheat, 61 Jc barley up to 42c\"; the fraction after 31 and 61 is illegible in the OCR, so the digit is given as ?. Image 1 also contains a national league baseball standing table and news items (not markets); image 3 contains a patent-medicine advertisement and a drug-store testimonial article (not markets).",
+ "usage": {
+  "prompt_tokens": 5060,
+  "completion_tokens": 8699,
+  "total_tokens": 13759,
+  "cost": 0.00343524,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00343524,
+   "upstream_inference_prompt_cost": 0.0003036,
+   "upstream_inference_completions_cost": 0.00313164
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8259,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 49.69,
+ "cost": 0.00343524,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87057934_19001011e1",
+ "extra": {},
+ "input": "ocr_text"
+}

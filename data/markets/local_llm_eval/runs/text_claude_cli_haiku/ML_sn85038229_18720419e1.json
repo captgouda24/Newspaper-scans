@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.525 0.715 0.667 0.85\tL\tFREMONT RETAIL MARKET\tFremont\t\t\tRetail prices, no date printed. Lumber, groceries and lime/shingle lists skipped as not farm produce.\n\tPRODUCE\tCheese\t\t1?c\t\tu\t0\n\tPRODUCE\tPotatoes\t\t05c\t\tu\t0\n\tPRODUCE\tButter\t1st\t?\t\tu\t0\n\tPRODUCE\tOnions\t\t75\tper bush\tu\t1\n\tPRODUCE\tEggs\t\t12\t\t\tu\t0\n\tPRODUCE\tGreen Apples\t\t?1.25\t\tu\t1\n\tPRODUCE\tLard\tby the keg\t1?c\t\tu\t0\n\tPRODUCE\tLard\tat retail\t8c\t\tu\t1\n\tPRODUCE\tDried Apples\t\t8c\tper lb\tu\t1\n\tPRODUCE\tDried Peaches\t\t15c\t\tu\t1\n\tPRODUCE\tTallow\t\t7c\tper lb\tu\t1\n\tPRODUCE\tFeathers\t\t75c\tper lb\tu\t1\n\tPRODUCE\t?\t\t9c\t\tu\t0\n\tPRODUCE\tBeeswax\t\t25c\tper lb\tu\t1\n\tPRODUCE\tWool\t\t50@56c\tper lb\tu\t1\n\tGRAIN\t(name not printed)\t\t$1.45\t\tu\t1\n\tGRAIN\tRye\t\t05c\t\tu\t0\n\tGRAIN\tCorn\t\t40c\t\tu\t1\n\tGRAIN\tOats\t\t30@32c\t\tu\t1\n\tSEEDS and HAY\tFlaxseed\t\t$1.50\tper bu\tu\t1\n\tSEEDS and HAY\tClover seed\t\t\t\tu\t0\n\tSEEDS and HAY\tTimothy seed\t\t$3.00@4.00\t\tu\t1\n\tSEEDS and HAY\tHay\t\t?8.?a?.0?\tper ton\tu\t0\n\tFLOUR and MEAL\tSpring Wheat Flour\t\t15.20\tper bbl\tu\t1\n\tFLOUR and MEAL\tRed Wheat Flour\t\t17.00\tper bbl\tu\t1\n\tFLOUR and MEAL\tWhite flour\t\t17.50\tper bbl\tu\t1\n\tFLOUR and MEAL\tCorn Meal\t\t$1.75\tper cwt\tu\t1\n\tMEATS\tDressed Hogs\t\t$4.75@5.00\t\tu\t1\n\tMEATS\tPork\t\t$20.00\tper bbl\tu\t1\n\tMEATS\tBeef\t\t6c@8c\tper lb\tu\t1\n\tFOWLS\tChickens\t\t?c\tper lb\tu\t0\n\tFOWLS\tDucks\t\t6c\tper lb\tu\t1\n\tFOWLS\tTurkeys\t\t10c\tper lb\tu\t1\n\tFOWLS\tGeese\t\t60\tper lb\tu\t1\n\tFOWLS\tDressed Chickens\t\t1?c\t\tu\t0\n\tFOWLS\tDressed Ducks\t\t12c\tper lb\tu\t1\n\tSMOKED MEATS\tHams\t\t12c\tper lb\tu\t1\n\tSMOKED MEATS\tBacon\t\t10c\t\tu\t1\n\tSMOKED MEATS\tShoulders\t\t8c\t\tu\t1\n\tSMOKED MEATS\tDried Beef\t\t25c\t\tu\t1\nN\tSeveral OCR fragments unresolved: unnamed grain price $1.45, unreadable \"fietnil\" item at 9c, and a stray \"12\" line. Potatoes, Rye and Cheese prices are doubtful. Flour prices (15.20, 17.00, 17.50) may be missing a leading digit. Market heading and bbox are estimates.",
+ "usage": {
+  "prompt_tokens": 7294,
+  "completion_tokens": 9579
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 42.25,
+ "cost": 0.00579856,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85038229_18720419e1",
+ "extra": {},
+ "input": "ocr_text"
+}

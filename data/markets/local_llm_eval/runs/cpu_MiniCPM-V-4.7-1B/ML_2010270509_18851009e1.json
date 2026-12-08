@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\t40\tD\tMARKET REPORT\t$40\tDa\tO’\t30\tRye\t30\tlegible 1/0\nP\t1\t40\tD\tPotatoes\t25\t20\tlegible 1/0\nP\t1\t40\tD-Onions\t100\t10\tlegible 1/0\nP\t1\t40\tD-Butter\t09\t05\tlegible 1/0\nP\t1\t40\tD-Egg\t05\t09\tlegible 1/0\nP\t1\t40\tD-Flour\t2.00@3.25\tlegible 1/0\nP\t1\t40\tD-Hay\t3.50\t03\tlegible 1/0\nP\t1\t40\tD-Green hides\t08\t06\tlegible 1/0\nP\t1\t40\tD-Dry sides\t06\t03\tlegible 1/0\nP\t1\t40\tD-Debonnet\t35\t35\tlegible 1/0\nP\t1\t40\tD-Dressed Hogs\t35\t35\tlegible 1/0\nR\t1\t0.40\tOSKALOOSA MARKETS.\tOskaloosa\tCorrected weekly by...\tPrices paid for produce\nR\t1\t0.40\tOSKALOOSA MARKETS.\tOskaloosa\tLocal Markets\tHome Markets\n\t\tWheat\tNo. 2\t40@50\tper bu\tb\t1\nR\t1\t0.40\tOSKALOOSA MARKETS.\tOskaloosa\tLocal Markets\tHome Markets\n\t\tRye\tNo. 3\t30@40\tper bu\tb\t1\nR\t1\t0.40\tOSKALOOSA MARKETS.\tOskaloosa\tLocal Markets\tHome Markets\n\t\tCorn\tNo. 4\t30@40\tper bu\tb\t1\nR\t1\t0.40\tOSKALOOSA MARKETS.\tOskaloosa\tLocal Markets\tHome Markets\n\t\tBarley\t25@30\tper bu\tb\t1\nR\t1\t0.40\tOSKALOOSA MARKETS.\tOskaloosa\tLocal Markets\tHome Markets\n\t\tPotatoes\t25\t20\tlegible 1/0\nR\t1\t0.40\tOSKALOOSA MARKETS.\tOskaloosa\tLocal Markets\tHome Markets\n\t-Onions\t100\t10\tlegible 1/0\nR\t1\t0.40\tOSKALOOSA MARKETS.\tOskaloosa\tLocal Markets\tHome Markets\n\t\tButter\t09\t05\tlegible 1/0\nR\t1\t0.40\tOSKALOOSA MARKETS.\tOskaloosa\tLocal Markets\tHome Markets\n\t\tEgg\t05\t09\tlegible 1/0\nR\t1\t0.40\tOSKALOOSA MARKETS.\tOskaloosa\tLocal Markets\tHome Markets\n\t\tFlour\t2.00@3.25\tlegible 1/0\nR\t1\t0.40\tOSKALOOSA MARKETS.\tOskaloosa\tLocal Markets\tHome Markets\n\t\tHay\t3.50\t03\tlegible 1/0\nR\t1\t0.40\tOSKALOOSA MARKETS.\tOskaloosa\tLocal Markets\tHome Markets\n\t\tGreen hides\t08\t06\tlegible 1/0\nR\t1\t0.40\tOSKALOOSA MARKETS.\tOskaloosa\tLocal Markets\tHome Markets\n\t\tDry sides\t06\t03\tlegible 1/0\nR\t1\t0.40\tOSKALOOSA MARKETS.\tOskaloosa\tLocal Markets\tHome Markets\n\t\tDebonnet\t08\t06\tlegible 1/0\nR\t1\t0.40\tOSKALOOSA MARKETS.\tOskaloosa\tLocal Markets\tHome Markets\n\t\tDressed Hogs\t35\t35\tlegible 1/0",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1577,
+  "completion_tokens": 958
+ },
+ "finish": "stop",
+ "seconds": 89.7,
+ "ttft_s": 6.9,
+ "prefill_tok_s": 227.2,
+ "decode_tok_s": 11.57,
+ "cost": 0,
+ "model": "openbmb/MiniCPM-V-4.7-1B",
+ "id": "ML_2010270509_18851009e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   620,
+   911
+  ],
+  [
+   591,
+   1362
+  ]
+ ],
+ "rss_peak_gb": 4.14,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.4
+ }
+}

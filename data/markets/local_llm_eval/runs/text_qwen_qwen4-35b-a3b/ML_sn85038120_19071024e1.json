@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.064 0.70 0.165 0.91\tL\tPrices Paid by Logan Morolinnts\tLogan\tOctober 21st, 1907\t\tDealer's buying list (prices paid); heading and price column badly garbled by OCR, many digits uncertain\n\t\tApples\t\t?0c to $1.00\t\tb\t1\n\t\tButter\t\t23c\t\tb\t1\n\t\tPotatoes\t\t70c\t\tb\t1\n\t\tHens\t\t8c\t\tb\t1\n\t\tDressed Chickens\t\t12c\t\tb\t1\n\t\tYoung \"\t\t?0c\t\tb\t1\n\t\tEggs\t\t2?c\t\tb\t1\n\t\tWheat\t\t$1.00\t\tb\t1\n\t\tCorn\t\t70c\t\tb\t1\n\t\tNew Corn\t\t?5c\t\tb\t1\n\t\tOats\t\t\tb\t0\n\t\tTimothy hay\t\t12.00\t\tb\t1\n\t\tMixed hay\t\t11.00\t\tb\t1\n\t\tNew straw\t\t?5.00\t\tb\t1\n\t\tHogs\t\t\tb\t0\n\t\tDressed hogs\t\t?c to 8c\t\tb\t1\n\t\tSteers\t\t3.40 to ?\t\tb\t1\n\t\tHeifers\t\t?0 to ?\t\tb\t0\n\t\tCows\t\t2c to ?c\t\tb\t1\n\t\tBulls\t\t2? to ?\t\tb\t0\n\t\tCalves\t\t4 to ?c\t\tb\t1\n\t\tLambs\t\t?c\t\tb\t0\nN\tRegion also contains fragments of the neighbouring column (\"Market Reports.\", \"Feed For Dairy Cows.\" and stray words), which were not transcribed; the price column of the Logan list is heavily corrupted in the OCR, so doubtful digits are given as ?.",
+ "usage": {
+  "prompt_tokens": 1506,
+  "completion_tokens": 10809,
+  "total_tokens": 12315,
+  "cost": 0.0039816,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0039816,
+   "upstream_inference_prompt_cost": 9.036e-05,
+   "upstream_inference_completions_cost": 0.00389124
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10362,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 30.06,
+ "cost": 0.0039816,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038120_19071024e1",
+ "extra": {},
+ "input": "ocr_text"
+}

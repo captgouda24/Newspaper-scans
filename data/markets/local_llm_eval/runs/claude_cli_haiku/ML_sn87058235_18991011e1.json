@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "text": "P\t6 7\nR\t7\t0.36 0.60 0.49 0.78\tD\tChicago Grain and Produce.\tChicago\tChicago, Oct. 7.\t\t\nR\t7\t0.36 0.77 0.49 0.86\tD\tChicago Live Stock.\tChicago\t\t\t\nR\t7\t0.36 0.86 0.49 0.88\tD\tMilwaukee Grain.\tMilwaukee\t\t\t\nR\t7\t0.36 0.89 0.49 0.91\tD\tDetroit Grain.\tDetroit\t\t\t\nN\tImage 6 is an article, not a market report. Image 7's \"The Markets\" section contains only distant reports (Chicago, Milwaukee, Detroit), so no local rows. Bboxes are approximate.",
+ "seconds": 23.31,
+ "cost": 0.0029,
+ "finish": "end_turn",
+ "usage": {
+  "prompt_tokens": 4744,
+  "completion_tokens": 4858
+ },
+ "provider": "claude-cli",
+ "error": null,
+ "model": "haiku",
+ "id": "ML_sn87058235_18991011e1",
+ "effort": "medium"
+}

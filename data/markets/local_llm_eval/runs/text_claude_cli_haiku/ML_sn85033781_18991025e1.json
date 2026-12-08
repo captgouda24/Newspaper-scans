@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t2 8\nR\t2\t0.639 0.50 1.0 0.56\tD\tTHE MARKETS.\tNew York\tOct. 23.\t\tdistant city market\nR\t2\t0.639 0.56 1.0 0.61\tD\tCHICAGO.\tChicago\t\t\tdistant city market\nR\t2\t0.639 0.61 1.0 0.63\tD\tMILWAUKEE.\tMilwaukee\t\t\tdistant city market\nR\t2\t0.639 0.63 1.0 0.65\tD\tKANSAS CITY.\tKansas City\t\t\tdistant city market\nR\t2\t0.639 0.65 1.0 0.67\tD\tST. LOUIS.\tSt. Louis\t\t\tdistant city market\nR\t2\t0.639 0.67 1.0 0.69\tD\tOMAHA.\tOmaha\t\t\tdistant city market\nR\t8\t0.043 0.02 0.222 0.21\tL\tOur Local Markets.\t\t\tFollowing are the prices paid by our merchants and dealers for the products named:\tmarket_place not printed in this region; local by heading\n\t\tOur Local Markets\tFat cattle\ton foot\t3 to 4c\t\tb\t1\n\t\tOur Local Markets\tHogs\talive\t4c\t\tb\t1\n\t\tOur Local Markets\tHogs\tdressed\t5c\t\tb\t1\n\t\tOur Local Markets\tSheep\t\t3 to 4c\t\tb\t1\n\t\tOur Local Markets\tSpring Chickens\t\t7c\t\tb\t1\n\t\tOur Local Markets\tButter\t\t10c\t\tb\t1\n\t\tOur Local Markets\tEggs\t\t10c\t\tb\t1\n\t\tOur Local Markets\tPotatoes\tnew\t?\t\tb\t0\n\t\tOur Local Markets\tWheat\twhite\t?? to ?3c\t\tb\t0\n\t\tOur Local Markets\tOats\tnew\t2?\t\tb\t0\n\t\tOur Local Markets\tCorn\t\t3?c\t\tb\t1\n\t\tOur Local Markets\tRye\t\t52c\t\tb\t1\nN\tBuckwheat is listed with no price printed, so no row. Distant report boxes are estimated within the region box. The paper's own town is not printed in this region. Potatoes, wheat and oats prices are garbled OCR and marked illegible.",
+ "usage": {
+  "prompt_tokens": 7769,
+  "completion_tokens": 7533
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 33.11,
+ "cost": 0.00487056,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85033781_18991025e1",
+ "extra": {},
+ "input": "ocr_text"
+}

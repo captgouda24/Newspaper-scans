@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.419 0.00 0.582 0.10\tL\tCOMPLETE MARKET REPORTS.\t\t \t\tNo market place is printed; recorded as local because it is unclear (could be a non-local market). Commodity names corrected from OCR.\n\t\tCattle\tHeavy\t4 90 ?\t\tu\t1\n\t\tHogs\tChoice to heavy\t??\t\tu\t0\n\t\tWheat\tNo. 2 hard\t?5 6?\t\tu\t0\n\t\tCorn\tNo. ?\t?\t\tu\t0\n\t\tOats\tNo. ?\t2?\t\tu\t0\n\t\tHay\tChoice timothy\t9 50\t\tu\t1\n\t\tHay\tChoice prairie\t? 6 50\t\tu\t0\n\t\tButter\t\t1? 18?\t\tu\t0\n\t\tEggs\t\t13 ?\t\tu\t1\nR\t2\t0.419 0.10 0.582 0.12\tD\tChicago\tChicago\t\t\t\nR\t2\t0.419 0.12 0.582 0.15\tD\tSt. Louis Live Stock.\tSt. Louis\t\t\t\nR\t2\t0.419 0.16 0.582 0.25\tL\tWichita Grain.\tWichita\t\t\tTable of close, high, low, today and yesterday quotes is too garbled to transcribe reliably; no rows recorded.\nR\t2\t0.419 0.25 0.582 0.28\tL\tWichita Live Stock.\tWichita\t\t\tRecorded as local (Wichita). Cattle line has no legible price.\n\t\tHogs\t\t4 53 5 90\t\tu\t1\nR\t2\t0.419 0.28 0.582 0.33\tD\tChicago Live Stock.\tChicago\t\t\t\nN\tCotton quotations (Liverpool, New York, Galveston) skipped as not local. Wheat and corn \"Calls, Puts\" futures line skipped. Page OCR is very noisy; the first report has no heading place name.",
+ "usage": {
+  "prompt_tokens": 6175,
+  "completion_tokens": 7510
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 34.1,
+ "cost": 0.00454026,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85030287_19000830e1",
+ "extra": {},
+ "input": "ocr_text"
+}

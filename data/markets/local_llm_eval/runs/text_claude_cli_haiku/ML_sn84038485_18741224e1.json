@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.431 0.75 0.571 0.91\tL\tToledo Market*\tToledo\t\t\tToledo, Iowa (Tama County, near Traer and Tama; inferred from the deed list on this page). Heading OCR-garbled. No date or \"corrected\" line printed. Most prices are garbled.\n\t\tHogs\tLive\t?\tper cwt\tu\t0\n\t\tWheat\tNo. 2\t?\tper bu\tu\t0\n\t\tWheat\tNo. 3\t?\tper bu\tu\t0\n\t\tWheat\tRejected\t?\tper bu\tu\t0\n\t\tBarley\tNo. ?\t1.0?5\t\tu\t0\n\t\tFlax Seed\t\t1.40@1.50\t\tu\t1\n\t\tCorn\tShelled\t4?\t\tu\t0\n\t\tCorn\tIn the ear\t42?\t\tu\t0\n\t\tOaione\t\t1.00\t?\tu\t1\n\t\tPotatoes\t\t40@50\t\tu\t1\n\t\tButter\t\t?\t?\tu\t0\n\t\tLard\t\t?\t\tu\t0\n\t\tEggs\t\t15?\t?\tu\t0\n\t\tApples\t\t3.25\tper bbl\tu\t1\n\t\tMichigan Apples\t\t4.25\tper bbl\tu\t1\nR\t1\t0.0 0.60 0.334 0.67\tD\tNEW YORK.\tNew York\t\t\tUnder \"THE MARKETS.\"; cotton, live stock, breadstuffs, provisions, wool\nR\t1\t0.0 0.67 0.334 0.76\tD\tCHICAGO.\tChicago\t\t\tLive stock, breadstuffs, provisions, wool\nR\t1\t0.0 0.76 0.334 0.80\tD\tEAST LIBERTY.\tEast Liberty\t\t\tLive stock (Pittsburgh stock-yards district)\nR\t1\t0.0 0.80 0.334 0.84\tD\tCINCINNATI.\tCincinnati\t\t\tBreadstuffs and provisions\nR\t1\t0.0 0.84 0.334 0.86\tD\tST. LOUIS.\tSt. Louis\t\t\tLive stock and breadstuffs\nR\t1\t0.0 0.86 0.334 0.89\tD\tMILWAUKEE.\tMilwaukee\t\t\tBreadstuffs\nR\t1\t0.0 0.89 0.334 0.915\tD\tTOLEDO.\tToledo, Ohio\t\t\tBreadstuffs. Ohio city, not the local Toledo, Iowa report on page 2\nR\t1\t0.0 0.915 0.334 0.94\tD\tCLEVELAND.\tCleveland\t\t\tBreadstuffs\nR\t1\t0.0 0.94 0.334 0.955\tD\tDETROIT.\tDetroit\t\t\tBreadstuffs\nR\t1\t0.0 0.955 0.334 0.989\tD\tBUFFALO.\tBuffalo\t\t \tHeading OCR-garbled (\"BUKKAJ O.\"); no prices legible\nN\tPage 1 market reports are all distant (eastern and midwestern cities). Page 1 Toledo is Toledo, Ohio. Page 2 Toledo is local. Page 1 bboxes are rough estimates from reading order. The local Toledo table is very noisy: several prices are ? and are not guessed. \"Oaione\" (line after \"Oats\") is uncertain and may be Onions; its per field is unreadable. Butter's \"85\" is visible but its position is uncertain, so it is recorded as ?. Apples \"Retail\" is noted in the OCR and not recorded as a grade. No issue date was printed in the OCR for either market.",
+ "usage": {
+  "prompt_tokens": 11141,
+  "completion_tokens": 9999
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 43.89,
+ "cost": 0.0067779599999999995,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84038485_18741224e1",
+ "extra": {},
+ "input": "ocr_text"
+}

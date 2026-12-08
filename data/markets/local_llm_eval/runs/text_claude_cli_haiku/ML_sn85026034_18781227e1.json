@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.702 0.416 0.837 0.62\tL\t'78. Local Produce Market.\tFindlay\tDecember 26, 1878\t\t\tLocal produce list; OCR overlaps the heading with the grain heading\n\t\tChickens\t\t4\tcts\tu\t1\n\t\tDucks\t\t4\tcts\tu\t1\n\t\tGeese\t\t4\tcts\tu\t1\n\t\tTurkeys\t\t6\tcts\tu\t1\n\t\tBacon\t\t4?6\tcts. per lb\tu\t1\n\t\tShoulders\t\t4?6\tc per lb\tu\t1\n\t\tHams\t\t6?8\tc\tu\t1\n\t\tEggs\t\t18\tcents\tu\t1\n\t\tButter\t\t6?12\tcents\tu\t1\n\t\tHides\tgreen\t4?5\tcents\tu\t1\n\t\tHides\tdry\t10\tcents\tu\t1\n\t\tCalf\tgreen\t6?3\tcents\tu\t1\n\t\tSheep Pelts\t\t25?75\tc\tu\t1\n\t\tTallow\t\t5\tcents\tu\t1\n\t\tLard\t\t5?\tc\tu\t1\n\t\tFlax seed\t\tfl 10\t\tu\t1\n\t\tRags\t\t1\tcent\tu\t1\n\t\tBeeswax\t\t20\tcents\tu\t1\n\t\tTimothy Seed\t\t75?1 00\tper bu\tu\t1\n\t\tClover Seed\t\t6\tper ?\tu\t0\n\t\tOats\t\t20\tcents\tu\t1\n\t\tPotatoes\t\t40?30\tcts. per bu\tu\t1\n\t\tDried apples\t\t2\tper lb\tu\t1\nR\t3\t0.702 0.62 0.837 0.735\tL\tTo-day's Grain Market.\tFindlay\tDecember 26, 1878\t\t\tPrices paid by a local dealer at the railroad elevators; OCR interleaves the Business Notices heading\n\t\tWheat\tNew No. 1\t85\tc\tb\t1\n\t\tEar Corn\tNew\t36\tc per 100 lbs\tb\t1\n\t\tOats\t\t20\tc per bu\tb\t1\nN\tRange separators (@) were lost in OCR, so ranges are shown as \"?\" and should be checked against the image. \"fl 10\" for flax seed is presumably $1.10. The per-unit for clover seed is unreadable.",
+ "usage": {
+  "prompt_tokens": 6625,
+  "completion_tokens": 7004
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 31.85,
+ "cost": 0.00437726,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85026034_18781227e1",
+ "extra": {},
+ "input": "ocr_text"
+}

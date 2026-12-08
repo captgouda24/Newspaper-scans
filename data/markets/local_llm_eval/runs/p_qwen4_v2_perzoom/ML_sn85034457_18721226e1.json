@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "seconds": 60.41,
+ "cost": 0.00416232,
+ "provider": "Makora",
+ "usage": {
+  "prompt_tokens": 6144,
+  "completion_tokens": 10538
+ },
+ "text": "P\t2\nR\t2\t0.55 0.50 0.68 0.55\tD\tCINCINNATI MARKETS.\tCincinnati\tWednesday, Dec. 12th\tDaily Enquirer\tDistant big-city market (Cincinnati); reprinted from the Daily Enquirer; \"EATON, OHIO.\" printed at foot.\nR\t2\t0.44 0.62 0.56 0.98\tD\tThe Markets.\tNew York, Chicago, St. Louis, Cincinnati, Milwaukee, Cleveland, Toledo\t\t\nN\tThis image contains only big-city (distant) market reports under the title \"The Markets.\"; no local market report is present, so no prices are transcribed.\nR\t3\t0.12 0.38 0.87 0.59\tD\tThe Markets.\tNew York\t\t\nR\t3\t0.12 0.60 0.87 0.90\tD\tThe Markets.\tChicago\t\t\nR\t3\t0.12 0.91 0.87 1.00\tD\tThe Markets.\tSt. Louis\t\t\nN\tThe only market report on the page is \"The Markets.\" for distant cities (New York, Chicago, St. Louis); no local market prices. The St. Louis list is cut off at the bottom of the page. The rest of the page is advertisements.",
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85034457_18721226e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": true
+}

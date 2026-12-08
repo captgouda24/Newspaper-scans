@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.26 0.868 0.48 0.898\tD\tMarket Reports.\tToledo\tAug. 28, 1872\t\t\nR\t3\t0.26 0.896 0.48 0.910\tD\tMarket Reports.\tChicago\tAug. 26, 1872\t\t\nR\t3\t0.26 0.908 0.48 0.920\tD\tMarket Reports.\tSt. Louis\tAug. 26, 1872\t\t\nR\t3\t0.26 0.918 0.48 0.934\tL\tButter and Eggs!\tToledo, Iowa\t\t\tCash paid by Homedale Warner, per A. Maulen, for Butter and Eggs, at their market, under the Bank, Toledo, Iowa. Local dealer's buying notice; no prices printed.\nN\tRest of the region is not market matter: city council proceedings (tax levy, Tama county), correspondence about Judge Clark, a periodical subscription notice, and a \"Poland China Hogs\" advertisement fragment. Distant reports (Toledo, Chicago, St. Louis) are city market quotations under the single heading \"Market Reports.\"; their prices are not transcribed per the rules.",
+ "usage": {
+  "prompt_tokens": 2162,
+  "completion_tokens": 4124,
+  "total_tokens": 6286,
+  "cost": 0.00161436,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00161436,
+   "upstream_inference_prompt_cost": 0.00012972,
+   "upstream_inference_completions_cost": 0.00148464
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3820,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 18.78,
+ "cost": 0.00161436,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87058333_18720829e1",
+ "extra": {},
+ "input": "ocr_text"
+}

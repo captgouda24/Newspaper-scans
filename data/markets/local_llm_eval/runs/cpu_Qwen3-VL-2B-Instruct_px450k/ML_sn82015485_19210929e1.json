@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 1\nR\t1\t0.059 0.415 0.241 0.724\tL\tLOCAL MARKET QUOTATIONS.\tOskaloosa\tCorrected Wednesday\t\t\n\t\tWheat\tNo. 2\t$1.15\tper bu\tb\t1\n\t\tCorn, oats and barley, from 35c\t35c@35c\tper bu\tb\t1\n\t\tEggs\t28c\tper bu\tb\t1\n\t\tCream\t34c\tper bu\tb\t1\n\t\tHens\t12c to 17c\tper bu\tb\t1\n\t\tSprings\t16c\tper bu\tb\t1\n\t\tOld roosters\t6c\tper bu\tb\t1\n\t\tTurkeys\t32c\tper bu\tb\t1\n\t\tBran\t75c\tper bu\tb\t1\n\t\tShorts\t$1.00\tper ton\tb\t1\n\t\tCoal, delivered, ton\t$14.50\tper ton\tb\t1\nN\tNo market report in this issue.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1270,
+  "completion_tokens": 257
+ },
+ "finish": "stop",
+ "seconds": 35.5,
+ "ttft_s": 3.2,
+ "prefill_tok_s": 394.8,
+ "decode_tok_s": 7.92,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "id": "ML_sn82015485_19210929e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   496,
+   905
+  ]
+ ],
+ "rss_peak_gb": 6.5,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 450000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 1.6
+ }
+}

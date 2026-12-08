@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\t0.05 0.15 0.25 0.40\tL\tMARKETS.\tWhite Opelst. St. Joseph. St. Louis.\t50@80\t50@95\t85@120\n\t\tWheat\tNo. 1\t50@80\t50@95\t85@120\n\t\tCorn\tNo. 2\t35@50\t50@75\t72@81\n\t\tOsa\tNo. 3\t25@30\t35\t47@48\n\t Barley\tNo. 4\t65@80\t40@70\t70@1.50\n\t Potatoes\tNo. 5\t20@25\t25@30\t32@40\n\t Flour\tNo. 6\t210\t2.25@3.00\t2.75@3.25\t2.00@3.00\n\t Bacon\tNo. 7\t18@19\t14@18\t14@18\n\t Hams\tNo. 8\t18@19\t21\t21\n\t Lard\tNo. 9\t25@15\t16@18\t16@18\n\t Butter\tNo. 10\t25@20\t25@23\t33@37\n\t Egg, doz.\tNo. 11\t23@28\t33@37\n\t Hides, pint.\tNo. 12\t15\t17\t19@20\n\t Salt, blbl.\tNo. 13\t4.50\t3.25\t2.75\n\t Sugar, lb.\tNo. 14\t14@95\t15@13\t11@15\n\t Coffee, lb.\tNo. 15\t25@28\t21@25\t20@25\n\t Wool, washed, lb.\tNo. 16\t35@50\t47@51\t51@53\n\t Dried Apples, lb.\tNo. 17\t121\t8%@9\t6%@7\n\t Dried Peaches, lb.\tNo. 18\t15\t11@12\t8%@9\n\t Fence Wire, lb.\tNo. 19\t91\t5.25\t5.25\n\t Fence Nails, kg.\tNo. 20\t6.0\t\t-\n\t Lumber, ft.\tNo. 21\t100 ft.\t1.75\t5.25\n\t Hoge, gross, lb.\tNo. 22\t100 gross, 7.50\t7.00@8.00\t8.50@9.00",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1303,
+  "completion_tokens": 690
+ },
+ "finish": "stop",
+ "seconds": 64.3,
+ "ttft_s": 5.2,
+ "prefill_tok_s": 251.9,
+ "decode_tok_s": 11.66,
+ "cost": 0,
+ "model": "openbmb/MiniCPM-V-4.7-1B",
+ "id": "ML_sn82015486_18700113e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   646,
+   1477
+  ]
+ ],
+ "rss_peak_gb": 5.19,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.4
+ }
+}

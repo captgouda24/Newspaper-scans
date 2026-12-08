@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.25 0.55 0.40 0.72\tL\tCORRECTED WEEKLY BY FITZ? BASTLEY\t\t\t\n\t\tFlour\tExtra\t$?.00\t\t?\t0\n\t\tWool\t\t\t35?\t\tlb\t0\n\t\tHay\t\t7.00 to ?\tper ton\tu\t0\n\t\tPotatoes\t\t?c to ?c\t\tbu\t0\n\t\tOnions\t\tbushel\t\t\tu\t0\n\t\tButter\t\t\t2?\t\tlb\t0\n\t\tEggs\t\t\t22\t\tdoz\tu\t1\n\t\tBacon\t\t\t15\t\tlb\tu\t1\n\t\tTallow\t\t\t$?\t\tlb\t0\n\t\tLard\t\t\t14\t\tlb\tu\t1\n\t\tCheese\t\t\t18@20c\t\tlb\tu\t1\n\t\tRags\t\t\t2?\t\tlb\t0\n\t\tBeans\t\t\t15c\t\tbu\t0\n\t\tSalt\t\t2.50\tper barrel\tu\t0\n\t\tCarbon Oil\t\t\t50\t\tgal\tu\t1\n\t\tOats\t\t\t\tbu\tu\t0\n\t\tWheat\t\t\t\tbu\tu\t0\n\t\tRye\t\t\t\tbu\tu\t0\n\t\tSyrup\t\t\t\tgal\tu\t0\n\t\tDried Apples\t\t\t?4c\t\tlb\tu\t0\n\t\tGreen Apples\t\t\t40c\t\tlb\tu\t1\n\t\tMolasses\t\t\t$?\t\tgal\t0\nN\tHeading reads \"CORRECTED WEEKLY BY FITRVIANCE BASTLET\" (OCR of a dealer's name); town not printed in the region, so market_place left blank. Region is a single narrow column; the price list occupies the lower two-thirds of the region box. OCR is badly garbled in the price column (e.g. \"F lock (Extra), $ C 0(\", \"Wool. 35:l-ir\", \"Oats :i-\", \"Wheat nm\", \"Rye r.o\", \"Syrcp s.-\", \"Molasses .81 0v\"); only digits that could be trusted are given, the rest are marked ? or left blank. Upper part of the region is a story about the Erie Railway and a birth notice, not market matter.",
+ "usage": {
+  "prompt_tokens": 1693,
+  "completion_tokens": 1487,
+  "total_tokens": 3180,
+  "cost": 0.0006369,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006369,
+   "upstream_inference_prompt_cost": 0.00010158,
+   "upstream_inference_completions_cost": 0.00053532
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 960,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 11.74,
+ "cost": 0.0006369,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038238_18701021e1",
+ "extra": {},
+ "input": "ocr_text"
+}

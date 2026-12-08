@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t13 13 13\nR\t13\t0.73 0.41 0.96 0.54\tD\tTHE MARKETS.\tKansas City\tDecember 20, 1892\t\t\tDistant city market; heading OCR'd as \"Hansaa City.\"\nN\tImages 2 and 3 are overlapping OCR of the same Kansas City report, so it is recorded once. Image 1 is editorial text about cattle receipts and market outlook, not a price report, so it is skipped.",
+ "usage": {
+  "prompt_tokens": 6112,
+  "completion_tokens": 1070
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 5.91,
+ "cost": 0.00130766,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85031982_18921228e1",
+ "extra": {},
+ "input": "ocr_text"
+}

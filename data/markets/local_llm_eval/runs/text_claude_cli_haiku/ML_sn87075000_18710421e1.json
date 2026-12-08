@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.38 0.24 0.527 0.34\tL\tMcConnelsville Market.\tMcConnelsville\t\t\tLocal town report under \"THE MARKETS.\" Retail and produce prices are mixed in one paragraph. Wheat, flour, and some per-units are unreadable.\n\t\tButter\t\t20 cts\t\ts\t1\n\t\tEggs\t\t10 cts\t\ts\t1\n\t\tWheat\t\t?\t\tu\t0\n\t\tOats\t\t40 cts\t\tu\t1\n\t\tFlour\tDickey's\t2\tsack\ts\t1\n\t\tFlour\tMcConnelsville's\t?\t\ts\t0\n\t\tHay\t\t10\tton\tu\t1\n\t\tBeef cattle\tbest\t55\thundred\tu\t1\n\t\tBeef roast and steak\tbest\t15\t?\ts\t1\n\t\tShoulders\t\t10 cts\t\ts\t1\n\t\tSide meat\t\t12? cts\t\ts\t0\n\t\tCommon hams\t\t35 cts\t\ts\t1\n\t\tSugar-cured hams\t\t17 cts\t\ts\t1\n\t\tRendered lard\t\t16 cts\t\ts\t1\nR\t3\t0.38 0.34 0.527 0.43\tD\tCincinnati Live Stock Market.\tCincinnati\tCincinnati, Eve. of Apr. 17.\t\tDistant city market; no rows transcribed.\nN\tPage 3 images 1 and 3 are not market reports (image 3 repeats the Cincinnati text from image 2). Beef cattle \"55\" has no visible decimal point. Roast/steak per-unit OCR reads \".Hs.\", and side meat \"12i\" is probably 12½. Wheat and McConnelsville flour prices are garbled and marked illegible.",
+ "usage": {
+  "prompt_tokens": 7463,
+  "completion_tokens": 4912
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 23.61,
+ "cost": 0.00349886,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn87075000_18710421e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t8\nR\t8\t0.496 0.729 0.674 0.961\tL\tHogs and Cattle\t0.496 0.729 0.674 0.961\tL\tOSKALOOSA MARKETS.\tOskaloosa\tCorrected Wednesday\t\t\n\t\tHogs\theavy\t100@105\tper c\t1\nR\t8\t0.496 0.729 0.674 0.961\tL\tHogs and Cattle\t0.496 0.729 0.674 ",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1653,
+  "completion_tokens": 152
+ },
+ "finish": "loop",
+ "seconds": 27.0,
+ "ttft_s": 5.7,
+ "prefill_tok_s": 288.3,
+ "decode_tok_s": 7.1,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "id": "ML_2010270504_19150528e1_R",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   674,
+   1204
+  ]
+ ],
+ "rss_peak_gb": 6.5,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 1.5
+ }
+}

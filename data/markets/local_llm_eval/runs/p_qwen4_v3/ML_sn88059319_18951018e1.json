@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.52 0.38 0.97 0.81\tL\tCRESCO MARKETS\tCresco\t\t(Corrected each issue.)\n\t\tGRAIN\tWheat\t\t55\t\tu\t1\n\t\tGRAIN\tBarley\t\t?\t\tu\t0\n\t\tGRAIN\tOats\t\t?\t\tu\t0\n\t\tGRAIN\tCorn\t\t?\t\tu\t0\n\t\tGRAIN\tTimothy Seed\t\t$1.20@1.30\tper bushel\tu\t1\n\t\tGRAIN\tFlax seed\t\t80@\t\tu\t1\n\t\tGRAIN\tClover\t\t7.00\tper cwt\tu\t1\n\t\tLIVE STOCK\tLive Hogs\t\t3.25@\t\tu\t1\n\t\tLIVE STOCK\tBeef on foot\t\t2@2½\t\tu\t1\n\t\tLIVE STOCK\tSteers\t\t2½@4\t\tu\t1\n\t\tDAIRY\tChoice Dairy Butter\t\t13@\t\tu\t1\n\t\tDAIRY\tChoice Creamery Butter\t\t15@\t\tu\t1\n\t\tDAIRY\tUnsalted Butter\t\t11@\t\tu\t1\n\t\tDAIRY\tCream\tper inch\t11\t\tu\t1\n\t\tDAIRY\tMilk\tper cwt\t60\t\tu\t1\n\t\tMISCELLANEOUS\tEggs\tper dozen\t12\t\tu\t1\n\t\tMISCELLANEOUS\tPotatoes\t\t15@\t\tu\t1\n\t\tMISCELLANEOUS\tOnions\t\t50\t\tu\t1\n\t\tMISCELLANEOUS\tBeans\t\t1.00\t\tu\t1\n\t\tMISCELLANEOUS\tHay\ttame\t7.50\t\tu\t1\n\t\tMISCELLANEOUS\tHay\twild\t6.00\t\tu\t1\n\t\tMISCELLANEOUS\tWood\thard, dry\t4.50\t\tu\t1\n\t\tMISCELLANEOUS\tWood\tsoft, dry\t3.50\t\tu\t1\nN\tPrices for Barley, Oats and Corn are obscured by text overlapping from the adjacent column; recorded as ? with legible 0. A stain partially covers the \"Milk per cwt\" line. \"Hay, tame\" transcribed as printed.",
+ "usage": {
+  "prompt_tokens": 2771,
+  "completion_tokens": 8840,
+  "total_tokens": 11611,
+  "cost": 0.00334866,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00334866,
+   "upstream_inference_prompt_cost": 0.00016626,
+   "upstream_inference_completions_cost": 0.0031824
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8302,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 26.32,
+ "cost": 0.00334866,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88059319_18951018e1",
+ "extra": {},
+ "prompt": "v3",
+ "per_zoom": false
+}

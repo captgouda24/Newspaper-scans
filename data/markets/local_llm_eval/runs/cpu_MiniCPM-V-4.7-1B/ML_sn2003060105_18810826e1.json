@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\t0.05 0.50 0.75 0.50\tL\tOWOSSO CITY MARKET.\tCorrected Weekly\t—\n\tFlour per bbl.\t$7\t50\t6 50\t—\n\tMeal, the bolted, per 100 lb.\t1 50\t1 25\t—\n\tMeal, coarse\t1 25\t—\t—\n\tBran per 100 lb.\t75\t75\t—\n\tFeed per 100 lb.\t1 25\t—\t—\n\tWheat No. 1.\t100 to 100\t1 25\t—\n\tCorn.\t50\t—\t20 to 25\n\tCorn in ear.\t20 to 25\t—\t—\n\tOats.\t30\t—\t125 to 40\n\tBarley per 100 lb.\t40\t—\t—\n\tPotatoes,\t—\t—\t—\n\tWhite Beans.\t200\t—\t—\n\tApples, Green, per bbl.\t1 00\t—\t—\n\tOnions.\t100\t—\t—\n\tButter.\t18\t—\t—\n\tCheese, diary.\t10\t—\t—\n\tLard.\t11\t—\t—\n\tHoney.\t14\t—\t—\n\tEggs, fresh.\t19\t—\t—\n\tBees wax.\t15\t—\t—\n\tTallow.\t4\t—\t—\n\tWool.\t30 to 35\t—\t—\n\tHay per ton.\t8 00 to 10 40\t30 to 35\t—\n\tDressed Hogs.\t6 25 to 6 75\t—\t—\n\tHides, green.\t5 to 6\t—\t—\n\tHidden, dry.\t17 to 18\t—\t—\n\tClover Seed Prime.\t4 00 to 5 00\t—\t—\nN\tnotes (none)",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1762,
+  "completion_tokens": 492
+ },
+ "finish": "stop",
+ "seconds": 47.9,
+ "ttft_s": 8.1,
+ "prefill_tok_s": 218.6,
+ "decode_tok_s": 12.33,
+ "cost": 0,
+ "model": "openbmb/MiniCPM-V-4.7-1B",
+ "id": "ML_sn2003060105_18810826e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   781,
+   1408
+  ],
+  [
+   562,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 4.38,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.4
+ }
+}

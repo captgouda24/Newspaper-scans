@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1 2 2\nR\t1\t0.486 0.83 0.667 0.89\tL\t\t\t\t\tInline item in the paper's own market; no heading or town printed. Prices are noisy OCR.\n\t\tCorn\t\t85\t\tu\t1\n\t\tOats\t\t22?1c\t\tu\t0\n\t\tWool\t\t35?40c\t\tu\t0\n\t\tClover seed\t\t1.00\t\tu\t1\n\t\tWheat\t\t83?c\t\tu\t0\n\t\tPotatoes\tearly rose\t?2?c\t\tu\t0\n\t\tLive hogs\t\t?3.60@4.90\tper ct\tu\t1\nR\t2\t0.77 0.645 0.95 0.96\tD\tNEW YORK.\tNew York\t\t\tDistant (big city); no rows transcribed. Box is the region box.\nR\t2\t0.77 0.645 0.95 0.96\tD\tMILWAUKEE.\tMilwaukee\t\t\tDistant (big city); no rows transcribed. Box is the region box.\nR\t2\t0.77 0.645 0.95 0.96\tD\tST. LOUIS.\tSt. Louis\t\t\tDistant (big city); no rows transcribed. Box is the region box.\nR\t2\t0.77 0.645 0.95 0.96\tD\tCINCINNATI.\tCincinnati\t\t\tDistant (big city); no rows transcribed. Box is the region box.\nR\t2\t0.77 0.645 0.95 0.96\tD\tTOLEDO.\tToledo\t\t\tDistant (big city); no rows transcribed. Box is the region box.\nR\t2\t0.77 0.645 0.95 0.96\tD\tINDIANAPOLIS.\tIndianapolis\t\t\tDistant (big city); no rows transcribed. Box is the region box.\nR\t2\t0.77 0.645 0.95 0.96\tL\tEAST LIBERTY, PA.\tEast Liberty, Pa.\t\t\tRecorded as local: a stock-yard report in a stock-yard town, and the paper's town is unknown. OCR is heavily garbled; grades and some prices are uncertain.\n\t\tCattle\tP. et.\t4?@5.00\t\tu\t1\n\t\tCattle\tFair\t4.2?@4.00\t\tu\t1\n\t\tCattle\tCommon\t??@4.00\t\tu\t0\n\t\tCattle\t?\t4.0?@4.50\t\tu\t0\n\t\t?\t?\t?.00@4.25\t\tu\t0\nN\tImages 2 and 3 overlap the same markets column; image 3 has the full text, so its box was used. Image 2 holds only the New York block. Markets boxes are approximate, using the region box. The first image's market lines are an inline item and are recorded as local.",
+ "usage": {
+  "prompt_tokens": 7977,
+  "completion_tokens": 14606
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 65.82,
+ "cost": 0.00844866,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85033781_18800827e1",
+ "extra": {},
+ "input": "ocr_text"
+}

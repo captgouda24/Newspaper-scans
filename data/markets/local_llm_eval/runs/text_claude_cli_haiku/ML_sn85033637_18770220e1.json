@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.632 0.13 0.769 0.27\tL\tMARKETS.\t\tFeb. ??, 1877\tCorrected every Monday br J- A..NoKaia\tMarket town name is garbled (\"Buxtaaa\") and the date is mostly illegible. Likely the local paper's town, but unconfirmed. Most price digits are illegible, so rows are marked legible 0.\n\t\tWheat\tExtra White\t1.4?\t\tu\t0\n\t\tWheat\tNo. 1 white\t1.??-1.?0\t\tu\t0\n\t\tPotatoes\tHillsdale Co\t?.00\t\tu\t0\n\t\tButter\t\t1?\t\tu\t0\n\t\tDried Apples\t\t?\t\tu\t0\n\t\tCalf Hides\t\t?\t\tu\t0\nR\t3\t0.64 0.22 0.76 0.5\tD\tDstuoit, Feb. 17, 1577\tDetroit\tFeb. 17, 1577\t\tDistant (Detroit). OCR reads \"Dstuoit\" and year \"1577\" (likely 1877). Commercial review with no local prices.\nR\t3\t0.64 0.46 0.76 0.55\tD\tNtw Yoaa Fb. 17\tNew York\tFeb. 17\t\tDistant (New York). Liverpool report, dated Feb. 17, also appears in this region. No local prices.\nN\tImage 2 and image 3 overlap on the same page 3 text (New York and Liverpool reports). Image 1 is the only local market report; most of its prices are garbled, so this transcription is low-confidence.",
+ "usage": {
+  "prompt_tokens": 8369,
+  "completion_tokens": 6420
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 30.47,
+ "cost": 0.00443406,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85033637_18770220e1",
+ "extra": {},
+ "input": "ocr_text"
+}

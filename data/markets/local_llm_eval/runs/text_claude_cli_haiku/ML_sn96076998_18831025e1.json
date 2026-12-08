@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.30 0.69 0.45 0.76\tD\tNEW YORK.\tNew York\t\t\tHeading seen in image 2; image 1 holds its tail. Distant.\nR\t3\t0.293 0.75 0.456 0.83\tD\tCHICAGO.\tChicago\t\t\tDistant.\nR\t3\t0.293 0.83 0.456 0.865\tD\tMILWAUKEE.\tMilwaukee\t\t\tDistant.\nR\t3\t0.293 0.865 0.456 0.895\tD\tST. LOUIS\tSt. Louis\t\t\tOCR \"HT. LOL'ISw\". Distant.\nR\t3\t0.293 0.895 0.456 0.925\tD\tCINCINNATI\tCincinnati\t\t\tOCR \"CINC1NNATL\". Distant.\nR\t3\t0.293 0.925 0.456 0.945\tD\tTOLEDO.\tToledo\t\t\tDistant.\nR\t3\t0.293 0.945 0.456 0.965\tD\tDETROIT.\tDetroit\t\t\tDistant.\nR\t3\t0.293 0.965 0.456 0.98\tD\tINDIANAPOLIS.\tIndianapolis\t\t\tCity market, distant.\nR\t3\t0.293 0.98 0.456 1.0\tL\tLiberty, Pa.\tLiberty, Pa.\t\t\tStock-yard town listed in the market column. Paper's own town not in the text, so recorded as local per the stock-yard rule; uncertain.\n\t\tCattle\tBfrt\t?.50 to 6.20\t\t\tu\t1\n\t\tCattle\tFair\t4.7? to ?.10\t\t\tu\t1\n\t\tCattle\tCommon\t4.?? to 4.?\t\t\tu\t0\n\t\tHogs\t\t4.71 to 5.?0\t\t\tu\t1\n\t\tSheep\t\t?.?0 to 4.50\t\t\tu\t0\nN\tImage 1 opens with article fragments, which were skipped. Grade \"Bfrt\" is kept as printed (OCR may be \"Best\"). Grade and price ranges are uncertain where marked \"?\".",
+ "usage": {
+  "prompt_tokens": 6772,
+  "completion_tokens": 7096
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 31.57,
+ "cost": 0.00445266,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn96076998_18831025e1",
+ "extra": {},
+ "input": "ocr_text"
+}

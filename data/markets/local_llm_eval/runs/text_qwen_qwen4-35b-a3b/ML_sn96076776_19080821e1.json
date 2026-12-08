@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.325 0.00 0.508 0.24\tL\t\t\tNo heading, town, or date printed in the region; an undated produce/livestock price list in the paper's own local columns, so recorded as local.\n\t\tBuckwheat\t\t1 85\tper hundred\tu\t1\n\t\tWheat\t\t88\t\tu\t1\n\t\tOats\t\t4?\t\tu\t1\n\t\tRye\t\t?\t\tu\t0\n\t\tBarley\t\t1 25\tper cwt\tu\t1\n\t\tHay\t\t8 00\t\tu\t1\n\t\tCorn, shelled\t\t80\t\tu\t1\n\t\tEar Corn\t\t35\t\tu\t1\n\t\tPotatoes\t\t50\t\tu\t1\n\t\tPork, dressed\t\t07\t\tu\t1\n\t\tVeal, dressed\t\t07\t\tu\t1\n\t\tVeal, alive\t\t4 to 6\t\tu\t1\n\t\tBeef, dressed\t\t6 to 8c\t\tu\t1\n\t\tHens, alive\t\t07\t\tu\t1\n\t\tRoosters, spring\t\t07\t\tu\t1\n\t\tRoosters, old\t\t07\t\tu\t1\n\t\tSpring Chickens\t\t08\t\tu\t1\n\t\tTurkeys, dressed\t\t?\t\tu\t0\n\t\tPork, alive\t\t5c\t\tu\t1\n\t\tBeef, alive\t\t2 to 5c\t\tu\t1\n\t\tButter\t\t22\t\tu\t1\nN\tOCR is very noisy: several prices read as two-digit figures such as \"07\"/\"08\" (pork dressed, veal dressed, hens, roosters, spring chickens) which are probably cents-per-pound figures with a lost or misread leading mark; copied as printed. \"Buckwheat, per hundred l 85\" and \"Barley, per cwt 1 25\" read as $1.85 and $1.25. Lines \"..... 2\", \"Beana .........\" (Beans) and \"Hens, picked\" carry no legible price and were omitted. \"Beer, dressed\" corrected to \"Beef, dressed\". Region also contains unrelated local news items (Miss Gladys McKee, Floyd Goodrich).",
+ "usage": {
+  "prompt_tokens": 1324,
+  "completion_tokens": 3951,
+  "total_tokens": 5275,
+  "cost": 0.00123826,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00123826,
+   "upstream_inference_prompt_cost": 5.296e-05,
+   "upstream_inference_completions_cost": 0.0011853
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3408,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 10.81,
+ "cost": 0.00123826,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn96076776_19080821e1",
+ "extra": {},
+ "input": "ocr_text"
+}

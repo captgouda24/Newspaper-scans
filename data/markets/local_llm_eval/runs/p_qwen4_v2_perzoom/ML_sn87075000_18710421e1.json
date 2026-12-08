@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "seconds": 57.62,
+ "cost": 0.005920379999999999,
+ "provider": "Makora",
+ "usage": {
+  "prompt_tokens": 5757,
+  "completion_tokens": 15486
+ },
+ "text": "P\t3\nN\tNo market report on this page; only local news items (Malta items, store notices). The phrase \"New York markets\" appears in a store notice but is not a market report.\nR\t2\t0.13 0.35 0.88 0.67\tL\tTHE MARKETS. McConnelsville Market.\tMcConnelsville\t\t\tPrices printed as a running paragraph; transcribed line by line. \"Retailing\" printed as such.\n\t\tButter\t\t\t20 cts\t\ts\t1\n\t\tEggs\t\t\t10 cts\t\ts\t1\n\t\tWheat\t\t\t$1¼\t\tu\t1\n\t\tOats\t\t\t40 cts\t\tu\t1\n\t\tFlour\tShepard & Dickey's\t$2\tper sack\ts\t1\n\t\tFlour\tMcConnel's\t$1.85\t\ts\t1\n\t\tHay\t\t\t$10\ta ton delivered\ts\t1\n\t\tBeef Cattle\tthe best\t$5\ta hundred\tu\t1\n\t\tBeef\tbest roast and steak\t15 cts\t\ts\t1\n\t\tBeef\tshoulders\t10 cts\t\ts\t1\n\t\tBeef\tside meat\t12½ cts\t\ts\t1\n\t\tHams\tcommon\t15 cts\t\ts\t1\n\t\tHams\tsugar-cured\t17 cts\t\ts\t1\n\t\tLard\tbest leaf\t16 cts\t\ts\t1\nR\t2\t0.12 0.68 0.90 1.00\tD\tCincinnati Live Stock Market.\tCincinnati\tEve. of Apr. 17.\t\t\nN\tGroceries \"continuing at the old prices\" carries no figure and is omitted. Cincinnati report is a big-city market, noted only.\nR\t3\t0.40 0.34 0.51 0.46\tD\tCincinnati Live Stock Market.\tCincinnati\t\t\nN\tThe only market report on this page is a distant Cincinnati live-stock market (Cincinnati is a big city), so no price rows are transcribed. The rest of the image is a store advertisement (Carrie Brooks) and unrelated column text, skipped.",
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87075000_18710421e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": true
+}

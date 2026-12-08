@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.31 0.468 0.44 0.539\tL\tOttumwa Live Stock Market\tOttumwa\tOttumwa, March 15.\t\tCattle prices; the unit reads \"o\" in OCR (likely cents). Hogs: no operations, no price.\n\t\tBullocks\t\t5\tc\tb\t1\n\t\tCows and heifers\t\t4\tc\tb\t1\nR\t3\t0.305 0.58 0.533 0.70\tL\tPROVISIONS, GROCERIES, GRAIN, HIDES, &c.\tOttumwa\tMarch 16, 1870\tOffice of Ottumwa Courier, March 16, 1870\tDry goods retail list above it is not a market report. Flax and Corn have no price in OCR. \"By 46\" label unclear, printed above the CORN heading.\n\t\tFlour\t\t??,?0@4,50\t\tu\t1\n\t\tBuckwheat Flour\t\t15,00\t\tu\t1\n\t\tWheat\tWinter\t1.00@?.10\t\tu\t1\n\t\tWheat\tNew Spring\t20@60\t\tu\t1\n\t\tWheat\tFall\t20@00\t\tu\t1\n\t\tBy\t\t46\t\tu\t1\n\t\tOats\t\t?3.00@3.?0\t\tu\t0\n\tSeeds\tTimothy\t\t?10.60@12.50\t\tu\t1\n\tSeeds\tClover\t\t1.25@2.?0\t\tu\t1\n\tSeeds\tBroom-Corn Seed\t\t?\t\tu\t0\n\tHides\tDry Flint Hides\t\t1?\t\tu\t1\n\tHides\tDry Salted Hides\t\t14\t\tu\t1\n\tHides\tGreen Kip\t\t?@12\t\tu\t1\n\tHides\tPelts\t\t19?100\t\tu\t1\n\t\tBeeswax\t\t40\t\tu\t1\n\t\tButter\t\t15\t\tu\t1\n\t\tEggs\t\t26\t\tu\t1\n\t\tTallow\t\t10\t\tu\t1\n\t\tFeathers\t\t\t\tu\t0\n\t\tSugar cured Hams\t\t26\t\tu\t1\n\t\tCountry cured\t\t30\t\tu\t1\n\t\tCorn Meal\t\t\t\tu\t0\n\t\tSugar Browns\t\t1??\t\tu\t0\n\t\tLight\t\t1?\t\tu\t0\n\t\tCoffee A\t\t15\t\tu\t1\n\t\tCoffee C\t\t50\t\tu\t1\n\t\tCoffee Java\t\t40\t\tu\t1\n\t\tRio\t\t35?38\t\tu\t1\n\t\tLaguira\t\t30\t\tu\t1\n\t\tYoung Hyson\t\t\t\tu\t0\n\t\tGunpowder\t\t\t\tu\t0\n\tSyrups\tSilver Drip\t\t\t\tu\t0\n\tSyrups\tSugar House Sorghum\t\t\t\tu\t0\n\tSyrups\tCrackers\t\t1?@50\t\tu\t1\n\t\tCoal Oil\t\t50\t\tu\t1\nR\t3\t0.31 0.72 0.44 0.795\tD\tNew York Markets.\tNew York\tNew York, March 12.\t\tSTOCK MARKET block with cattle quotes precedes this heading; treated as a New York (distant) report.\nN\tImages 1 and 3 overlap and repeat the Ottumwa Courier provisions list; transcribed once. \"»*,«0\" in Flour, \"Rgn\" read as Eggs, \"Buoswboot\" as Buckwheat, and \"Craokeis\" as Crackers. The 10 after Sugar cured Hams and the 26 after Pelts are not attributed to any row. Oats and Timothy prices are heavily garbled.",
+ "usage": {
+  "prompt_tokens": 7650,
+  "completion_tokens": 18770
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 81.61,
+ "cost": 0.01046526,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84027352_18700317e1",
+ "extra": {},
+ "input": "ocr_text"
+}

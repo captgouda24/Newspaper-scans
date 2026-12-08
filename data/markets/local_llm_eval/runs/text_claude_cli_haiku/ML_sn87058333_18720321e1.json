@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.35 0.76 0.60 0.83\tD\tTOLEDO MARKET REPORT.\tToledo\tToledo, S??ek tO, l?7t\tWEEKLY\tToledo is a big-city market in the distant list\nR\t3\t0.35 0.83 0.60 0.91\tD\tCHICAGO MARKETS\tChicago\tMarch 1?, 1872\tWe give below as late reports of the Chicago markets, before going to press\tChicago is a big-city market\nR\t3\t0.35 0.92 0.60 0.96\tD\tST. LOUIS MARKETS\tSt. Louis\tMarch 18, 1872\t\tSt. Louis is a big-city market\nN\tThree distant big-city reports (Toledo, Chicago, St. Louis) with no local market rows. Toledo date is partly illegible. Bboxes are estimated from the region box. The rest of the region is non-market text.",
+ "usage": {
+  "prompt_tokens": 6976,
+  "completion_tokens": 2743
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 14.48,
+ "cost": 0.00231696,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn87058333_18720321e1",
+ "extra": {},
+ "input": "ocr_text"
+}

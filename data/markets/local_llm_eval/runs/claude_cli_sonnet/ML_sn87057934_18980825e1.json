@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t1\t0.75 0.58 0.92 0.97\tD\tCHICAGO MARKETS.\tChicago\tAug. 24\t\t\nR\t1\t0.75 0.80 0.92 0.87\tD\tSouth Omaha Live Stock.\tSouth Omaha\tAug. 24\t\t\nR\t1\t0.75 0.83 0.92 0.86\tD\tChicago Live Stock.\tChicago\tAug. 24\t\t\nR\t1\t0.75 0.87 0.92 0.92\tD\tKansas City Live Stock.\tKansas City\tAug. 24\t\t\nR\t1\t0.75 0.93 0.92 0.97\tD\tSt. Louis Grain.\tSt. Louis\tAug. 24\t\t\nR\t2\t0.36 0.28 0.51 0.31\tL\tMarkets\tAudubon\t\tMarkets—Corn 21c, oats 17½c, wheat 45c, barley 28c, hogs $3.60.\tShort news item; town inferred as Audubon from page context, unsure\n\t\tCorn\t\t21c\t\tu\t1\n\t\tOats\t\t17½c\t\tu\t1\n\t\tWheat\t\t45c\t\tu\t1\n\t\tBarley\t\t28c\t\tu\t1\n\t\tHogs\t\t$3.60\t\tu\t1\nR\t4\t0.07 0.12 0.24 0.14\tL\tBrayton Wednesday's Markets\tBrayton\tWednesday\tBrayton Wednesday's Markets—Oats 16½c, wheat 47c, corn 21c.\t\n\t\tOats\t\t16½c\t\tu\t1\n\t\tWheat\t\t47c\t\tu\t1\n\t\tCorn\t\t21c\t\tu\t1\nN\tChicago section on page 1 contains several sub-reports (Chicago grain, South Omaha, Chicago, Kansas City, St. Louis), all distant; bboxes approximate. Page 7 item about Jake Bauer taking trade goods has no prices, skipped.",
+ "seconds": 7.06,
+ "cost": 0.02092,
+ "finish": "end_turn",
+ "usage": {
+  "prompt_tokens": 7362,
+  "completion_tokens": 620
+ },
+ "provider": "claude-cli",
+ "error": null,
+ "model": "sonnet",
+ "id": "ML_sn87057934_18980825e1",
+ "effort": "medium"
+}

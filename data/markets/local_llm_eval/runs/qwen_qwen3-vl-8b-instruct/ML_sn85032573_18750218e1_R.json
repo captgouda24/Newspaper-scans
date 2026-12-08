@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.524 0.105 0.66 0.331\tL\tCATTLE—WHOLESALS.\t\tNot specified\tNot specified\tNot local market report; commodity section heading.\n\t\tBeef cattle gross\t\t2 50@4 00\tper cwt\t\tb\t1\n\t\tPork, live\t\t3 50@4 00\tper cwt\t\tb\t1\n\t\tSheep\t\t3 50@4 00\tper cwt\t\tb\t1\n\t\tVeal calf, each\t\t5 00@7 00\tper cwt\t\tb\t1\nR\t2\t0.52 0.04 0.665 0.98\tL\tGRAIN, ETC.\t\tNot specified\tNot specified\tNot local market report; commodity section heading.\n\t\tWheat, Fall\t\t1 00\tper bu\t\tb\t1\n\t\tCorn, per bushel\t\t1 15 1 25\tper bu\t\tb\t1\n\t\tOats\t\t75 75\tper bu\t\tb\t1\n\t\tHay, per ton\t\t4 80\tper ton\t\tb\t1\nR\t2\t0.52 0.04 0.665 0.98\tL\tCOUNTRY PRODUCE, MEATS, FOWL, AND FRESH FISH.\t\tNot specified\tNot specified\tNot local market report; commodity section heading.\n\t\tApples.\t\t1 50@2 00\tper bu\t\tb\t1\n\t\tTapsu.\t\t75 1 05\tper bu\t\tb\t1\n\t\tBinter.\t\t40 06\tper bu\t\tb\t1\n\t\tCabbage, 1 head.\t\t12 1/4 25\tper bu\t\tb\t1\n\t\tNew Potatoes, 1 bushel.\t\t1 05\tper bu\t\tb\t1\n\t\tSpring Chickens, 1 dozen.\t\t1 50@2 00\tper doz\t\tb\t1\nN\tNo local market report headings found. All transcribed sections are commodity listings, not market reports.",
+ "usage": {
+  "prompt_tokens": 2226,
+  "completion_tokens": 516,
+  "total_tokens": 2742,
+  "cost": 0.00085198,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00085198,
+   "upstream_inference_prompt_cost": 0.00046498,
+   "upstream_inference_completions_cost": 0.000387
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 13.83,
+ "cost": 0.00085198,
+ "error": null,
+ "model": "qwen/qwen3-vl-8b-instruct",
+ "id": "ML_sn85032573_18750218e1_R",
+ "extra": {}
+}

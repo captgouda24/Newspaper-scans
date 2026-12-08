@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.585 0.28 0.786 0.40\tL\tThe following is the market report\t\t\n\t\tFlour\t\t9 8 25\tper bbl\tu\t1\n\t\tWheat\t\t1 40\tper bush\tu\t1\n\t\tCorn\t\t50 55\tper bush\tu\t1\n\t\tOats\t\t35\tper bush\tu\t1\n\t\tPotatoes\t\t1 00\tper bush\tu\t1\n\t\tBran\t\t10\tper bush\tu\t1\n\t\tShip Stuff\t\t25\tper bush\tu\t1\n\t\tButter\t\t15\tper lb\tu\t1\n\t\tEggs\t\t8\tper doz\tu\t1\n\t\tFlax Seed\t\t1 00\tper bush\tu\t1\n\t\tDried Apples\t\t1 00\tper bush\tu\t1\n\t\tTimothy Seed\t\t3 25\tper bush\tu\t1\n\t\tDried Peaches\t\t1 50\tper bush\tu\t1\n\t\tBeans\t\t75?1 00\tper bush\tu\t1\nN\tMarket report is the paper's own-town list (heading \"The following is the market report\"); the town name is not printed in the OCR region, so market_place left blank. Nearby places named in the article are Garnett and Portsmouth, Kansas.\nN\tOCR is noisy: Flour price reads \"9 8 25\"; Corn \"50 55\" and Beans \"75I 00\" are probably ranges with a lost '@' (Beans' middle character illegible, marked ?).",
+ "usage": {
+  "prompt_tokens": 1572,
+  "completion_tokens": 1734,
+  "total_tokens": 3306,
+  "cost": 0.00071856,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00071856,
+   "upstream_inference_prompt_cost": 9.432e-05,
+   "upstream_inference_completions_cost": 0.00062424
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1355,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 16.64,
+ "cost": 0.00071856,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87075147_18740917e1",
+ "extra": {},
+ "input": "ocr_text"
+}

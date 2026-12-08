@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.353 0.370 0.502 0.440\tL\tEATON MARKETS.\tGrain.\t\t\t\n\tCorn\t\t50@60\tper bushel\tu\t1\n\tTimothy seed\t\t?\tper bushel\tu\t0\n\tFlax seed\t\t1.50\tper bushel\tu\t1\nR\t5\t0.595 0.185 0.725 0.727\tD\tFINANCE AND TRADE. Weekly Review of the Chicago Market.\tChicago\t\t\nR\t2\t0.589 0.729 0.741 0.772\tD\tTelegraphic Market Reports\tNew York\t\t\nR\t2\t0.589 0.772 0.741 0.799\tD\tTelegraphic Market Reports\tSt. Louis\t\t\nR\t2\t0.589 0.799 0.741 0.823\tD\tTelegraphic Market Reports\tMilwaukee\t\t\nR\t2\t0.589 0.823 0.741 0.847\tD\tTelegraphic Market Reports\tCincinnati\t\t\nR\t2\t0.589 0.847 0.741 0.867\tD\tTelegraphic Market Reports\tToledo\t\t\nR\t2\t0.589 0.867 0.741 0.888\tD\tTelegraphic Market Reports\tCleveland\t\t\nN\tEaton (Preble Co.) is the paper's town, so its market list is taken as local; the grain list is badly garbled in the OCR — only Corn, Timothy seed and Flax seed lines are legible enough to transcribe, and three or four further grain lines (apparently Oats, Rye, Barley, and a \"Wheat No. 2\" line) are unreadable and were omitted rather than guessed.\nN\tImages 2, 4 and 5 are overlapping OCR regions of the same page-4 column; the Chicago \"Finance and Trade\" review and the \"Telegraphic Market Reports\" tables appear in all three, so bboxes were estimated from the overlapping boxes (line pitch ~0.0034 of page height).\nN\t\"DETROIT.\" appears as a heading in the telegraphic tables with no prices printed under it; only TOLEDO and CLEVELAND follow.\nN\tOther page-3 matter (obituaries, marriage notice, October election letters, Sturm hat advertisement) is not market matter.",
+ "usage": {
+  "prompt_tokens": 8771,
+  "completion_tokens": 15993,
+  "total_tokens": 24764,
+  "cost": 0.00628374,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00628374,
+   "upstream_inference_prompt_cost": 0.00052626,
+   "upstream_inference_completions_cost": 0.00575748
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 15401,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 98.39,
+ "cost": 0.00628374,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88077272_18750826e1",
+ "extra": {},
+ "input": "ocr_text"
+}

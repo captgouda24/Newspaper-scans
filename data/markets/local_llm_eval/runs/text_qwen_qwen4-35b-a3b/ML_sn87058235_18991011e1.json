@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.317 0.746 0.497 0.868\tD\tTHE MARKETS. Chicago Grain and Produce.\tChicago\tOct. 7.\t\nR\t2\t0.317 0.871 0.497 0.952\tD\tChicago Live Stock.\tChicago\t\t\nR\t2\t0.317 0.955 0.497 0.972\tD\tMilwaukee Grain.\tMilwaukee\t\t\nR\t2\t0.317 0.975 0.497 0.988\tD\tDetroit Grain.\tDetroit\t\t\nN\tNo local market report in this issue. Image 1 is an article on Iowa tax assessments of farm stock (not a market report). All market matter is big-city quotations (Chicago grain/produce and live stock, Milwaukee grain, Detroit grain), so no rows transcribed. Bboxes estimated from the region box; the region's lower/edge lines are fragments of neighbouring columns (football scores above, medicine ad below).",
+ "usage": {
+  "prompt_tokens": 3444,
+  "completion_tokens": 3403,
+  "total_tokens": 6847,
+  "cost": 0.001387944,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.001387944,
+   "upstream_inference_prompt_cost": 0.000162864,
+   "upstream_inference_completions_cost": 0.00122508
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3154,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 23.68,
+ "cost": 0.001387944,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87058235_18991011e1",
+ "extra": {},
+ "input": "ocr_text"
+}

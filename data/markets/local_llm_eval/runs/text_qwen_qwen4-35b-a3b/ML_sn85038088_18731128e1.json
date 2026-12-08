@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.431 0.52 0.566 0.575\tL\tMARKET REPORT.\tSomerset\t\tCORRECTED WEEKLY BY A. R. YOST.\tBuying list of a local dealer; town taken from the paper's own advertisements (Somerset, O.)\n\tPRODUCE\tButter\t\t25\tlb\tu\t1\n\tPRODUCE\tEggs\t\t22\t\tu\t1\n\tPRODUCE\tPotatoes\t\t70\tbush\tu\t1\n\tPRODUCE\tOnions\t\t1 00\tbush\tu\t1\n\tPRODUCE\tLard\t\t7\tlb\tu\t1\n\tPRODUCE\tFeathers\t\t65\tlb\tu\t1\n\tPRODUCE\tRags\t\t3\t\tu\t1\n\tPRODUCE\tCountry Soap\t\t?\tlb\tu\t0\n\tPRODUCE\tWhite Beans\t\t2 00\tbush\tu\t1\n\tPRODUCE\tBeeswax\t\t25\t\tu\t1\n\tBACON\tHogs\tRound\t8\t\tu\t1\n\tBACON\tHams\t\t1.1\t\tu\t1\n\tBACON\tShoulders\t\t6@7\t\tu\t1\n\tBACON\tSides\t\t7\t\tu\t1\nR\t1\t0.431 0.575 0.566 0.605\tL\tSomerset Grain Market.\tSomerset\t\tCORRECTED BY ARNOLD A HELSER.\t\n\tWheat\tOld\t1 25\tbush\tu\t1\n\tWheat\tNew\t1 25\tbush\tu\t1\n\tCorn\tNew\t35\tbush\tu\t1\n\tCorn\tOld\t45\tbush\tu\t1\n\tRtk Tii\t\t50\tbush\tu\t0\n\tOats\t\t25\tbush\tu\t1\n\tTimothy Seed\t\t3.00\t\tu\t1\n\tFlax Seed\t\t1.25\t\tu\t1\nR\t1\t0.431 0.605 0.566 0.66\tD\tStock Markets.\tPittsburg\tNovember 26\t\t\nN\tImage 1 also carries a distant stock-yard report (Pittsburg, Nov. 26) noted only; images 2 and 3 are store/dry-goods and boot-and-shoe advertisements, not market reports. In the Yost list the OCR is garbled: \"Butt tut B S 25\" read as Butter lb 25; \"Potatoks 5p bush 70\" leaves an unread fragment before \"bush\"; \"Country Soap B 5G\" price unreadable; \"Hahs 1.1\" and \"Hogs Round - 8\" copied as printed; in the grain list \"Old .Wheat bush 91 25\" read as $1 25 and \"Rtk Tii bush. 50\" has an illegible commodity name (possibly Rye).",
+ "usage": {
+  "prompt_tokens": 2872,
+  "completion_tokens": 6353,
+  "total_tokens": 9225,
+  "cost": 0.0024594,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0024594,
+   "upstream_inference_prompt_cost": 0.00017232,
+   "upstream_inference_completions_cost": 0.00228708
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5671,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 38.77,
+ "cost": 0.0024594,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038088_18731128e1",
+ "extra": {},
+ "input": "ocr_text"
+}

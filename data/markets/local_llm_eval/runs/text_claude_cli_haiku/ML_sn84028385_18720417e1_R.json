@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.651 0.020 0.888 0.120\tL\tTHE MARKET REPORT.\tWarren\tApril K\t\tWarren, Ohio paper's own town; OCR heavily garbled, source line unreadable\n\t\tBeans\t\t2.?0\tper bushel\tu\t1\n\t\tFlour\t\t?\t\tu\t0\n\t\tHay\t\t?\t\tu\t0\n\t\tOats\t\t40c\t\tu\t1\n\t\tCorn\told ear\t?5c\t\tu\t1\n\t\tCorn\tshelled\t63c\t\tu\t1\n\t\tApples\t\t?\t\tu\t0\n\t\tButter\tfresh roll\t22\t\tu\t1\n\t\tTallow\t\t?\t\tu\t0\n\t\tCheese\tfactory\t12c\t\tu\t1\n\t\tHams\tcountry cured\t?\t\tu\t0\n\t\tLard\tcountry rendered\t?\t\tu\t0\n\t\tPork\t\t?\tper cwt\tu\t0\n\t\tPotatoes\t\t?\t\tu\t0\n\t\tFlax seed\t\t?\t\tu\t0\n\tPoultry\tTurkeys\tlive\t10c\t\tu\t1\n\tPoultry\tTurkeys\tdressed\t15c\t\tu\t1\n\tPoultry\tChickens\tlive\t7c\t\tu\t1\n\tPoultry\tChickens\tdressed\t10\t\tu\t1\n\tHides\tHides\tGreen\t?7c\t\tu\t1\n\tHides\tHides\tCalfskins\t12?5\t\tu\t0\n\tHides\tHides\tPelts\t?\t\tu\t0\nR\t3\t0.651 0.110 0.888 0.205\tL\tWARREN RETAIL MARKET\tWarren\t\t\tRetail grocery list; only farm-produce items transcribed, OCR heavily garbled\n\t\tButter\t\t23\tper lb\tu\t1\n\t\tBeef\tdried\t17\t\tu\t1\n\t\tFlour\twhite\t?\tper barrel\tu\t0\n\t\tFlour\tamber winter\t?\t\tu\t0\n\t\tFlour\tspring wheat\t?\t\tu\t0\n\t\tPotatoes\t\t?\tper bushel\tu\t0\nR\t3\t0.651 0.225 0.888 0.323\tL\tCAMP, RANDALL & CO. Retail Price Current. Corrected Weekly\tWarren\tApril IS, 1872\t\tLocal dealer price list, Warren Ohio; OCR heavily garbled\n\t\tWheat\twhite\t?\t\tu\t0\n\t\tWheat\tamber\t?\t\tu\t0\n\t\tWheat\tNo. 1 red\t?\t\tu\t0\n\t\tWheat\tNo. 2 red\t?\t\tu\t0\n\t\tRye\tNo. 1\t?\t\tu\t0\n\t\tCorn\tshelled\t?\t\tu\t0\n\t\tCorn\tNo. 2\t?\t\tu\t0\n\t\tOats\t\t40\t\tu\t1\n\t\tCorn\told shelled\t45\tper bushel\tu\t1\nR\t3\t0.645 0.215 0.755 0.535\tD\tCleveland Wholesale Market.\tCleveland\tMONDAY EVENING, April 15, 1872\t\tdistant: big city (Cleveland)\nR\t3\t0.649 0.600 0.790 0.640\tD\tButter and Cheese Market.\tNew York\tApril 15\t\tdistant: New York\nR\t3\t0.649 0.640 0.790 0.675\tD\tButter and Cheese Market.\tPittsburgh\tApril 8\t\tdistant: Pittsburgh\nR\t3\t0.649 0.675 0.790 0.715\tD\tEast Liberty Live Stock Market\tEast Liberty, Pa.\tApril 15\t\tdistant: stock yards near Pittsburgh, not local\nR\t3\t0.649 0.715 0.790 0.740\tD\tPhiladelphia Live Stock Market\tPhiladelphia\tApril 15\t\tdistant: big city\nR\t3\t0.649 0.740 0.790 0.775\tD\tNew York Live Stock Market\tNew York\tApril 15\t\tdistant: big city; report runs past region edge\nN\tHeavy OCR damage throughout the Warren price lists, so many prices are ? with legible 0. Skipped as non-produce: lime, salt, plaster, feathers, sugar, fish, candles, oil, molasses, and the milled-feed/flour brand list. Ads and store notices are not market reports.",
+ "usage": {
+  "prompt_tokens": 10156,
+  "completion_tokens": 18336
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 78.15,
+ "cost": 0.010749460000000002,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84028385_18720417e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

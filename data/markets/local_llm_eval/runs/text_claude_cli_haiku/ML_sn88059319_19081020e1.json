@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t4 4\nR\t4\t0.798 0.226 0.962 0.477\tL\tCresco Market\tCresco\tCorrected twice a week\t\tElgin butter quote and interleaved lines are in note; Furs ad interleaved in OCR; Cresco is the town of the paper's auction; \"}\" after 27 read as ?\n\t\tShelled Corn\t\t80\t\tu\t1\n\t\tFlaxseed\t\t1.05@?\t\tu\t1\n\t\tClover seed\t\t8.00@?\tper cwt\tu\t1\n\t\tBeef on foot\t\t2?@3\t\tu\t1\n\t\tButter\tElgin Market\t27?\tper lb\tu\t1\n\t\tEggs\t\t20\tper doz\tu\t1\n\t\tTimothy seed\t\t2.20@2.30\tper cwt\tu\t1\n\t\tBarley\t\t45@48\t\tu\t1\n\t\tLive hogs\t\t4.00@4.75\t\tu\t1\n\t\tButter\t\t20@23\tper lb\tu\t1\nN\tImage 1 (page 4, auction sale ads) is not a market report, so it has no R line. In image 2 the \"Wheat..\" and \"Oats\" fragments have no prices and were skipped. Flaxseed and Clover seed second prices were lost in OCR. The Butter 27? note is the printed \"27}\" which may be a fraction. The Timothy, Barley, Live hogs and Butter 20@23 lines are interleaved with the Furs ad and were assumed to belong to the Cresco Market box.",
+ "usage": {
+  "prompt_tokens": 6628,
+  "completion_tokens": 4520
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 21.3,
+ "cost": 0.00313586,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn88059319_19081020e1",
+ "extra": {},
+ "input": "ocr_text"
+}

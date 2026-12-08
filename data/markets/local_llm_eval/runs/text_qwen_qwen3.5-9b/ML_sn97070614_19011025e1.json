@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.042 0.425 0.22 0.819\tL\tOWOSSO MARKETS.\tOwosso\tCorrected Every Friday Morning\tQuoted by Bunting & Fillinge, Grocers.\n\t\tButter\tper lb\t15 to 17\tper lb\tu\t1\n\t\tEggs\tper doz\t17\tper doz\tu\t1\n\t\tPotatoes\tper unit\t50\tper unit\tu\t1\n\t\tApples\tper unit\t70 to 80\tper unit\tu\t1\n\t\tOats\tper bushel\t5 to 6\tper bushel\tu\t1\n\t\tWheat\tper bushel\t67 to 68\tper bushel\tu\t1\n\t\tRye\tper bushel\t45 to 47\tper bushel\tu\t1\n\t\tBeans\tper bushel\t1.40 to 1.60\tper bushel\tu\t1\n\t\tCorn\tshelled\tper bushel\t45 to 40\tper bushel\tu\t1\n\t\tCorn\tmixed\tper bushel\t45\tper bushel\tu\t1\n\t\tHay\tprime\tper ton\t7.50\tper ton\tu\t1\n\t\tHay\tper ton\t8.50 to 6.00\tper ton\tu\t1\n\t\tHay\tNo. 1\tmixed\tper ton\t\tper ton\tu\t0\n\t\tHogs\tlive\tper cwt\t5.25 to 5.50\tper cwt\tu\t1\n\t\tBeef\tlive\tper unit\t5.00\tper unit\tu\t1\n\t\tMutton\tlive\tper unit\t2.50 to 5.00\tper unit\tu\t1\n\t\tLambs\tper unit\t4.25\tper unit\tu\t1\n\t\tDucks\tper unit\t6 to 7\tper unit\tu\t1\n\t\tFowls\tper unit\t5 to 6\tper unit\tu\t1\n\t\tChickens\tper unit\t5 to 7\tper unit\tu\t1\n\t\tYoung Turkeys\tper unit\t7 to 9\tper unit\tu\t1\n\t\tOld Turkeys\tper unit\t5 to 7\tper unit\tu\t1\nR\t1\t0.042 0.425 0.22 0.819\tD\tMichigan Central Stock Yards, Detroit.\tDetroit\t\t\t\nN\t1\tThe Detroit report is a distant market report included in the local Owosso section. OCR noise present in prices (e.g., \"S5 to 86\" for Oats, \"B.2& to 5.50\" for Hogs, \"SK\" for Beef, \"flto7\" for Chickens). Some lines are fragmented or unreadable (e.g., \"HaV s 8.50 to 6 00\", \"Old \" U7\").",
+ "usage": {
+  "prompt_tokens": 2203,
+  "completion_tokens": 671,
+  "total_tokens": 2874,
+  "cost": 0.00027113,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00027113,
+   "upstream_inference_prompt_cost": 0.000187255,
+   "upstream_inference_completions_cost": 8.3875e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 3.53,
+ "cost": 0.00027113,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn97070614_19011025e1",
+ "extra": {},
+ "input": "ocr_text"
+}

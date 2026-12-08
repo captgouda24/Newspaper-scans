@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.412 0.80 0.57 0.93\tL\tDowagiac Price Current\tDowagiac\tWednesday Morning, July 2, 1?79\tCorrected weekly by F. J. Mosher & Co.\tLocal: Dowagiac, Michigan, the paper's own town. Current prices paid by dealers and shippers.\n\t\tWheat\tWhite\t?1.00@1.02\tper bushel\tb\t1\n\t\tWheat\tRed\t4?@9?\tper bushel\tb\t0\n\t\tOats\t\t?2@25\tper bushel\tb\t0\n\t\tBeans\t\t50@120\tper bushel\tb\t1\n\t\tCorn\tShelled\t33\tper bushel\tb\t1\n\t\tPotatoes\tnew\t75@?0\tper bushel\tb\t1\n\t\tClover Seed\t\t1.00@3.50\tper bushel\tb\t1\n\t\tTimothy Seed\t\t1.00@1.25\tper bushel\tb\t1\n\t\tHides\tgreen\t.05\tper pound\tb\t1\n\t\tHides\tdry\t?@10\tper pound\tb\t1\n\t\tSheep Pelts\t\t20@100\teach\tb\t1\n\t\tApples\tdried\t?\tper pound\tb\t0\n\t\tApples\tgreen\t25@30\tper bushel\tb\t1\n\t\tButter\t\t6\tper pound\tb\t1\n\t\tLard\t\t4.15\tper pound\tb\t1\n\t\tTallow\t\t5\tper pound\tb\t1\n\t\tHams\t\t07\tper pound\tb\t1\n\t\tShoulders\t\t5\tper pound\tb\t1\n\t\tEggs\t\t8\tper dozen\tb\t1\n\t\tp rd\t\t?0@?00\t\tb\t0\n\t\tCattle\t\t?50@3.00\tper hundred lbs\tb\t1\nN\tThe report heading reads \"Dowagiac Pries Current\" in the OCR. The date digit reads \"1379\"; I have shown the year as 1?79 because the weekday matches 1879. Decimal points are often lost in the OCR (Beans, Corn, Clover, Timothy), so some prices may be missing a point. The \"p rd\" line is unreadable and is left illegible. The funeral notice and advertisements in the same region were ignored.",
+ "usage": {
+  "prompt_tokens": 6267,
+  "completion_tokens": 6502
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 29.21,
+ "cost": 0.00405466,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85033611_18790702e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "seconds": 34.2,
+ "cost": 0.0036144000000000003,
+ "provider": "Venice",
+ "usage": {
+  "prompt_tokens": 5307,
+  "completion_tokens": 9452
+ },
+ "text": "P\t1\nN\tImage 1 is a news article on the local live-stock market (receipts for week ending Dec 24: cattle 26,050; hogs 53,368; sheep 6,499) describing price changes (25c to 50c higher, drop of 40c) but printing no actual price list; treated as an article, not a market report, and skipped.\nR\t2\t0.784 0.42 0.911 0.51\tD\tTHE MARKETS.\tKansas City\t\t\tCrop cuts left edge; date line reads \"er 26, 1892.\"\nN\tThe article above the market report (feeding cattle) is not a market report; the Kansas City report is distant so no price rows are transcribed.\nR\t3\t0.74 0.43 0.95 0.51\tD\tTHE MARKETS.\tKansas City\tDecember 26, 1892.\t\t\nN\tThe only market report in this image is a distant one (Kansas City); no local prices to transcribe.",
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85031982_18921228e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": true
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 6\nR\t3\t0.761 0.603 0.932 0.883\tL\tNORTH PLATTE MARKETS.\tNorth Platte\tCorrected weekly by...\tNote: The market is in North Platte, but the OCR did not clearly identify the town name in the heading. The heading is \"NORTH PLATTE MARKETS.\" and the price list is for local produce, so it is likely local. However, the OCR did not clearly read the town name in the heading, so the note is added.\nR\t3\t0.761 0.603 0.932 0.883\tL\tNORTH PLATTE MARKETS.\tNorth Platte\tCorrected weekly by...\tNote: The market",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1293,
+  "completion_tokens": 176
+ },
+ "finish": "loop",
+ "seconds": 26.3,
+ "ttft_s": 3.9,
+ "prefill_tok_s": 330.7,
+ "decode_tok_s": 7.81,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "id": "ML_2010270502_18851107e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   457,
+   983
+  ]
+ ],
+ "rss_peak_gb": 5.47,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 450000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 1.6
+ }
+}

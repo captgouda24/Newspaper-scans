@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t13\nR\t13\t0.73 0.41 0.96 0.54\tD\tTHE MARKETS.\tKansas City\tDecember 26, 1892\tMarket cattle were 10 and 15 cents higher, feeders stagnant; steers $3.00@3.00; cows, $1.50@4.00; stockers and feeders, $2.00@3.75, Hogs—Receipts, 900. Shipments, 700. Market 5 and 10 cents higher. All grades $5.80@6.45; bulk, $6.25@6.35.\tSHEEP—Receipts, none. Shipments, 300. Market dull.\n\t\tsection\tcommodity_text\tgrade_text\tprice_text\tper_text\tside b/s/u\tlegible\n\t\tCATTLE\tsteers\t$3.00@3.00\tper head\tb\t1\n\t\tCATTLE\tcows\t$1.50@4.00\tper head\tb\t1\n\t\tCATTLE\tstockers and feeders\t$2.00@3.75\tper head\tb\t1\n\t\tHOGS\tAll grades\t$5.80@6.45\tper head\tb\t1\n\t\tHOGS\tbulk\t$6.25@6.35\tper head\tb\t1\n\t\tSHEEP\t\t$0\tper head\tb\t0\nN\tNote: \"Kansas City\" is a distant market. The text mentions \"Chicago\" as a distant market influencing prices, but the report is for Kansas City.",
+ "usage": {
+  "prompt_tokens": 2839,
+  "completion_tokens": 380,
+  "total_tokens": 3219,
+  "cost": 0.00090323,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00090323,
+   "upstream_inference_prompt_cost": 0.00061823,
+   "upstream_inference_completions_cost": 0.000285
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 12.61,
+ "cost": 0.00090323,
+ "error": null,
+ "model": "qwen/qwen3-vl-8b-instruct",
+ "id": "ML_sn85031982_18921228e1",
+ "extra": {}
+}

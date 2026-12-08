@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t2 3 4\nR\t2\t0.431 0.520 0.566 0.600\tL\tMARKET REPORT.\tSomerset\t\tCorrected weekly by A. R. Yost\tProduce table, produce and bacon sections; no date printed; OCR-corrected headings and names, prices verified against the printed digits\n\t\tPRODUCE\tButter\t\t25\tlb\tu\t1\n\t\tPRODUCE\tEggs\t\t22\t\tu\t1\n\t\tPRODUCE\tPotatoes\t\t70\tbush\tu\t1\n\t\tPRODUCE\tOnions\t\t1 00\tbush\tu\t1\n\t\tPRODUCE\tLard\t\t7\tlb\tu\t1\n\t\tPRODUCE\tFeathers\t\t65\tlb\tu\t1\n\t\tPRODUCE\tRags\t\t3\t\tu\t1\n\t\tPRODUCE\tCountry Soap\t\t5?\tlb\tu\t1\n\t\tPRODUCE\tWhite Beans\t\t2 ?0\tbush\tu\t0\n\t\tPRODUCE\tBeeswax\t\t25\tlb\tu\t1\n\t\tBACON\tHogs\tRound\t8\t\tu\t1\n\t\tBACON\tHams\t\t1.1\t\tu\t1\n\t\tBACON\tShoulders\t\t6?7\t\tu\t1\n\t\tBACON\tSides\t\t7\t\tu\t1\nR\t2\t0.431 0.600 0.566 0.635\tL\tSomerset Grain Market\tSomerset\t\tCorrected by Arnold A. Helser\tGrain prices\n\t\tGRAIN\tWheat\tOld\t?1 25\tbush\tu\t1\n\t\tGRAIN\tWheat\tNew\t1 25\tbush\tu\t1\n\t\tGRAIN\tCorn\tnew\t35\tbush\tu\t1\n\t\tGRAIN\tCorn\told\t45\tbush\tu\t1\n\t\tGRAIN\tRye\t\t50\tbush\tu\t1\n\t\tGRAIN\tOats\t\t25\tbush\tu\t1\n\t\tGRAIN\tTimothy Seed\t\t?3.00\t\t\t1\n\t\tGRAIN\tFlax Seed\t\t?1.25\t\t\t1\nR\t2\t0.431 0.635 0.566 0.715\tD\tStock Markets\tPittsburg\tNovember 2?\tPittsburg stock market report (cattle, hogs, sheep)\tBig-city market, distant; no rows\nN\tMarket report on page 2 has \"Butter\" price 25 with unit OCR'd as \"B\"; Country Soap unit \"B\" and Beeswax unit \"i R\" read as lb. Old Wheat leading character \"91\" and Flax \"81.25\" have a doubtful leading digit, marked ?. Pages 3 and 4 regions are advertisements (produce store, dry goods, boot and shoe) and were skipped.",
+ "usage": {
+  "prompt_tokens": 7492,
+  "completion_tokens": 9720
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 43.57,
+ "cost": 0.00590866,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85038088_18731128e1",
+ "extra": {},
+ "input": "ocr_text"
+}

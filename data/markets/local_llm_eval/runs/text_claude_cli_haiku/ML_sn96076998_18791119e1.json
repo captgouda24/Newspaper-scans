@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.403 0.72 0.686 0.78\tD\tTHE MARKETS. NEW YORK.\tNew York\t\t\t\nR\t3\t0.403 0.76 0.686 0.80\tD\tMILWAUKEE.\tMilwaukee\t\t\t\nR\t3\t0.403 0.80 0.686 0.835\tD\tMr. uruis.\t(unidentified)\t\t\tHeading garbled; city not confirmed. Wheat, corn, oats, rye, pork and lard lines follow.\nR\t3\t0.41 0.845 0.55 0.88\tD\tCINCINNATI.\tCincinnati\t\t\tAppears in both image 1 and image 2; one report.\nR\t3\t0.41 0.89 0.55 0.93\tD\tTOLEDO.\tToledo\t\t\tHeading OCR \"lol.lDO.\"; wheat Amber Michigan line.\nR\t3\t0.41 0.93 0.55 0.953\tD\tDETROIT.\tDetroit\t\t\tHeading OCR \"HErnoir.\"; flour, wheat, corn, oats, barley, pork lines.\nR\t3\t0.41 0.885 0.55 0.953\tL\tEAST LIBERTY, PA.\tEast Liberty, Pa.\t\t\tHeading OCR \"KAHf LIBERTY, PA.\" corrected. Local as a stock-yard town; cattle report. Prices unreadable.\n\t\tCattle\t\t?\t\tu\t0\n\t\tCattle\tFair\t?\t\tu\t0\n\t\tCattle\tCommon\t?\t\tu\t0\nN\tHeading for the Mr. uruis report is unreadable, so its city is unconfirmed. East Liberty prices are mostly unreadable; the line beginning \"nv\" was not identified and is omitted. The image 1 and image 2 regions overlap, so Cincinnati and Toledo appear in both.",
+ "usage": {
+  "prompt_tokens": 8330,
+  "completion_tokens": 5813
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 26.76,
+ "cost": 0.00412276,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn96076998_18791119e1",
+ "extra": {},
+ "input": "ocr_text"
+}

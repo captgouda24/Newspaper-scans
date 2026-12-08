@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 5\nR\t5\t0.331 0.19 0.51 0.25\tL\tAudubon Markets.\tAudubon\t\tCorrected every Thursday.\t\n\t\tWheat\t\t66 to 68c\t\tu\t1\n\t\tCorn\t\t?? to 14?c\t\tu\t0\n\t\tOats\t\t14?\t\tu\t0\n\t\tBarley\t\t16c\t\tu\t1\n\t\tTimothy Seed\t\t90c to 95c\t\tu\t1\n\t\tRye\t\t30c\t\tu\t1\n\t\tButter\t\t?? to 14c\t\tu\t0\n\t\tEggs\t\t12c\t\tu\t1\n\t\tPotatoes\t\t40c\t\tu\t1\n\t\tHogs\t\t3.40\t\tu\t1\n\t\tCattle\t\t4.00\t\tu\t1\nN\tPage 3 regions are a livestock article and a farm-stock article, not market reports. Page 5 holds time tables and the Audubon market list. The corn, oats and butter prices are unreadable in places, and the per-unit for the prices is not printed.",
+ "usage": {
+  "prompt_tokens": 7420,
+  "completion_tokens": 3072
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 15.63,
+ "cost": 0.00257026,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn87057928_18971021e1",
+ "extra": {},
+ "input": "ocr_text"
+}

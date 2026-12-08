@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\nN\tImage 1 (page 2) is a settler's letter describing soil, crop yields and prices per bushel for grain/vegetables and a livestock valuation schedule in a distant new settlement; it is not a market report of the paper's town or a big-city market report, so no rows transcribed.",
+ "usage": {
+  "prompt_tokens": 2625,
+  "completion_tokens": 278,
+  "total_tokens": 2903,
+  "cost": 0.00025758,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00025758,
+   "upstream_inference_prompt_cost": 0.0001575,
+   "upstream_inference_completions_cost": 0.00010008
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 208,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 2.09,
+ "cost": 0.00025758,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038180_18770419e1",
+ "extra": {},
+ "input": "ocr_text"
+}

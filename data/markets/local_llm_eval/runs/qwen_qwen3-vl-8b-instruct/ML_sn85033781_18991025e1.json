@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 8\nR\t2\t0.639 0.285 1.0 0.702\tD\tNEW YORK GRAIN\tNew York\tOct. 23\tCHICAGO.\tNote: \"New York\" is a distant city; market is not local.\nR\t2\t0.639 0.285 1.0 0.702\tD\tCHICAGO GRAIN\tChicago\tOct. 23\tMILWAUKEE.\tNote: \"Chicago\" is a distant city; market is not local.\nR\t2\t0.639 0.285 1.0 0.702\tD\tMILWAUKEE GRAIN\tMilwaukee\tOct. 23\tKANSAS CITY.\tNote: \"Milwaukee\" is a distant city; market is not local.\nR\t2\t0.639 0.285 1.0 0.702\tD\tKANSAS CITY GRAIN\tKansas City\tOct. 23\tST. LOUIS.\tNote: \"Kansas City\" is a distant city; market is not local.\nR\t2\t0.639 0.285 1.0 0.702\tD\tST. LOUIS GRAIN\tSt. Louis\tOct. 23\tOMAHA.\tNote: \"St. Louis\" is a distant city; market is not local.\nR\t2\t0.639 0.285 1.0 0.702\tD\tOMAHA GRAIN\tOmaha\tOct. 23\t\tNote: \"Omaha\" is a distant city; market is not local.\nR\t8\t0.043 0.0 0.222 0.229\tL\tOur Local Markets.\t\t\tPrices paid by our merchants and dealers for the products named:\t\tNote: \"Our Local Markets\" heading indicates local market report.\n\t\tsection\t\tcommodity_text\t\tgrade_text\t\tprice_text\t\tper_text\t\tside b/s/u\t\tlegible\n\t\tOur Local Markets.\tFat cattle on foot\t\t3 to 4c\t\tper\t\tu\t1\n\t\tOur Local Markets.\tHogs, alive\t\t4½c dressed\t\t5½c\t\tper\t\tu\t1\n\t\tOur Local Markets.\tSheep\t\t3 to 4c\t\tper\t\tu\t1\n\t\tOur Local Markets.\tSpring Chickens\t\t7c\t\tper\t\tu\t1\n\t\tOur Local Markets.\tButter\t\t16c\t\tper\t\tu\t1\n\t\tOur Local Markets.\tEggs\t\t16c\t\tper\t\tu\t1\n\t\tOur Local Markets.\tPotatoes—new\t\t30c\t\tper\t\tu\t1\n\t\tOur Local Markets.\tWheat—white\t\t63c\t\tper\t\tu\t1\n\t\tOur Local Markets.\tWheat—Red\t\t63c\t\tper\t\tu\t1\n\t\tOur Local Markets.\tOats—new\t\t25c\t\tper\t\tu\t1\n\t\tOur Local Markets.\tCorn\t\t35c\t\tper\t\tu\t1\n\t\tOur Local Markets.\tRye\t\t52c\t\tper\t\tu\t1\n\t\tOur Local Markets.\tBuckwheat\t\t60c\t\tper\t\tu\t1\nN\tNo local market report for page 1 or 3; only page 2 and 8 have market content.",
+ "usage": {
+  "prompt_tokens": 3499,
+  "completion_tokens": 800,
+  "total_tokens": 4299,
+  "cost": 0.00138323,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00138323,
+   "upstream_inference_prompt_cost": 0.00078323,
+   "upstream_inference_completions_cost": 0.0006
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 18.33,
+ "cost": 0.00138323,
+ "error": null,
+ "model": "qwen/qwen3-vl-8b-instruct",
+ "id": "ML_sn85033781_18991025e1",
+ "extra": {}
+}

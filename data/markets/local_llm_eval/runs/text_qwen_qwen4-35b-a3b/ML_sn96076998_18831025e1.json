@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.30 0.70 0.45 0.733\tD\tTHE MARKET\tNew York\t\t\nR\t3\t0.293 0.735 0.456 0.812\tD\tTHE MARKET\tChicago\t\t\nR\t3\t0.293 0.812 0.456 0.848\tD\tTHE MARKET\tMilwaukee\t\t\nR\t3\t0.293 0.848 0.456 0.879\tD\tTHE MARKET\tSt. Louis\t\t\nR\t3\t0.293 0.879 0.456 0.910\tD\tTHE MARKET\tCincinnati\t\t\nR\t3\t0.293 0.910 0.456 0.928\tD\tTHE MARKET\tToledo\t\t\nR\t3\t0.293 0.928 0.456 0.955\tD\tTHE MARKET\tDetroit\t\t\nR\t3\t0.293 0.955 0.456 0.973\tD\tTHE MARKET\tIndianapolis\t\t\nR\t3\t0.293 0.973 0.456 1.0\tL\t\tLiberty, Pa.\t\t\n\t\tCattle\tBest\t?5.00@6.20\t\tu\t0\n\t\tCattle\tFair\t4.7?@?5.10\t\tu\t0\n\t\tCattle\tCommon\t4.??@4.??\t\tu\t0\n\t\tHogs\t\t4.7?@5.00\t\tu\t0\n\t\tSheep\t\t?3.00@4.50\t\tu\t0\nN\tBoth images are overlapping OCR regions of one page-3 column headed \"THE MARKET\", containing only big-city reports (New York, Chicago, Milwaukee, St. Louis, Cincinnati, Toledo, Detroit, Indianapolis); these are noted, not transcribed. Chicago appears in both regions (its New York tail rows — Oats, Pork, Lard — also bleed into the top of image 1). No report from the paper's own town appears in the OCR. The last item, headed \"Liberty, Pa.\", is a small-town stock report (cattle, hogs, sheep) rather than a big-city market, so it is recorded as local although the paper's own town cannot be confirmed from the text; its figures are badly garbled by OCR, so doubtful digits are marked ? and the rows are marked illegible.",
+ "usage": {
+  "prompt_tokens": 2381,
+  "completion_tokens": 11075,
+  "total_tokens": 13456,
+  "cost": 0.00412986,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00412986,
+   "upstream_inference_prompt_cost": 0.00014286,
+   "upstream_inference_completions_cost": 0.003987
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10489,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 28.19,
+ "cost": 0.00412986,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn96076998_18831025e1",
+ "extra": {},
+ "input": "ocr_text"
+}

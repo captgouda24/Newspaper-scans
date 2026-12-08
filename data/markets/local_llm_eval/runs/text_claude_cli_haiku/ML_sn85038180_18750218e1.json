@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 4 3\nR\t3\t0.59 0.33 0.90 0.47\tL\tJACKSON MARKETS.\tJackson\tCorrected weekly\tCorrected weekly by [name illegible] & Co., Main Street, Jackson, O.\tLocal: Jackson, Ohio. Dealer buying list, so side b. Two overlapping image regions cover the same report; transcribed once. Retail price list below it skipped.\n\t\tWheat\t\t?a 1 15\t\tb\t0\n\t\tCorn\t\t?a ?\t \tb\t0\n\t\tOats\t\t?a?\t\tb\t0\n\t\tFlax Seed\t\t1 75-1 80\t\tb\t1\n\t\tPotatoes\t\t1 00a 1 20\t\tb\t1\n\t\tWhite Beans\t\t1 75a 2 25\t\tb\t1\n\t\tApples, green\t\t?a 40\tper bu\tb\t0\n\t\tCoal\t\t07a\t\tb\t0\n\t\tFeathers\t\t?0a\tper lb\tb\t0\n\t\tButter\t\t?a ?\t\tb\t0\n\t\tBacon, hams\t\t11a 12 1/4\t\tb\t1\n\t\tShoulders\t\t?\t\tb\t0\n\t\tSides\t\t?\t\tb\t0\n\t\tLard\t\t?\t\tb\t0\n\t\tTallow\t\t?\t\tb\t0\n\t\tWool\t\t?\t\tb\t0\n\t\tChickens\t\t?\tper doz\tb\t0\n\t\tHay\t\t?\tper ton\tb\t0\n\t\tClover Seed\t\t?\tper lb\tb\t0\nN\tImage 1 and image 3 both show the Jackson Markets report (image 3 is a narrower crop). Corrected-by firm name is illegible in OCR. Wheat, corn, oats, and apples price digits are garbled. Price column for the lower items (shoulders through clover seed) is lost in OCR, so those rows are unreadable. \"Coal\" and \"Feathers\" are doubtful commodity names. Retail price list (sugar, coffee, timothy, etc.) and letter list skipped as not farm-produce market prices.",
+ "usage": {
+  "prompt_tokens": 8020,
+  "completion_tokens": 7130
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 33.21,
+ "cost": 0.00471926,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85038180_18750218e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.571 0.50 0.718 0.60\tL\tMARKET REPORTS.\t\t\tDealers' buying list for country produce. Town not printed on the list; treated as local per the dealers' list. Dealers' prices table is local (paper's own dealers).\n\t\tCountry produce\tWheat\t\t$1 30\t\tb\t1\n\t\tCountry produce\tCorn\told\t15\t\tb\t1\n\t\tCountry produce\tCorn\tnew\t30\t\tb\t1\n\t\tCountry produce\tClover seed\t\t4 75\t\tb\t1\n\t\tCountry produce\tOats\t\t25\t\tb\t1\n\t\tCountry produce\tButter\t\t16\t\tb\t1\n\t\tCountry produce\t?\t\t5\t\tb\t0\n\t\tCountry produce\t?\t\t4?45\t\tb\t0\n\t\tCountry produce\tFlour\tretail\t6 00\t\tu\t1\nR\t3\t0.571 0.61 0.718 0.685\tL\tEast Liberty Live Stock Market.\tEast Liberty\tDec. 16\tEast Libkrty. Pit, Dec. 16.\tStock-yard report; local by rule (stock-yard town; relation to the paper's town not printed). Market status words not transcribed.\n\t\tLive stock\tCattle\tbest\t$6.?0@6.50\tper\tu\t0\n\t\tLive stock\tCattle\tstockers\t$3.?5@4.00\t\tu\t0\n\t\tLive stock\tSheep\tbest\t$5.50@6.00\t\tu\t1\n\t\tLive stock\tSheep\tmedium\t$5.?0\t\tu\t0\n\t\tLive stock\tSheep\tcommon\t$3.50@4.00\t\tu\t1\n\t\tLive stock\tHogs\tPhiladelphia\t$4.1?@4.20\t\tu\t0\n\t\tLive stock\tHogs\tYorkers\t$3.?0@4.?0\t\tu\t0\nR\t4\t0.601 0.12 0.749 0.23\tD\tNEW YORK\tNew York\tDec. 18, 187?\t\t\nR\t4\t0.601 0.23 0.749 0.33\tD\tCHICAGO\tChicago\t\t\t\nR\t4\t0.601 0.36 0.749 0.40\tD\tCINCINNATI\tCincinnati\t\t\t\nR\t4\t0.601 0.40 0.749 0.45\tD\tST. LOUIS\tSt. Louis\t\t\t\nR\t4\t0.601 0.45 0.749 0.47\tD\tMILWAUKEE\tMilwaukee\t\t\t\nR\t4\t0.601 0.45 0.749 0.47\tD\tCLEVELAND\tCleveland\t\t\t\nR\t4\t0.601 0.46 0.749 0.48\tD\tDETROIT\tDetroit\t\t\t\nR\t4\t0.601 0.46 0.749 0.48\tD\tTOLEDO\tToledo\t\t\t\nN\tHog rows use \"Philadelphia\" and \"Yorkers\", which are market names printed in the hog line, not grades; kept as grade text. East Liberty and dealers' table OCR is heavily garbled, so doubtful digits are ? and several rows are marked illegible. The dealers' eggs and potatoes rows have unreadable commodity names. Distant-market bboxes are estimated from the region box, and the page 4 date reads \"187?\" in OCR.",
+ "usage": {
+  "prompt_tokens": 8292,
+  "completion_tokens": 10077
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 45.71,
+ "cost": 0.006247159999999999,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85038238_18721219e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t10\nR\t10\t0.488 0.30 0.668 0.54\tL\tMEDINA MARKETS\tMedina\t \tMarket prices are corrected every Thursday noon\tLocal by heading; Medina is the paper's nearby town\n\t\tCattle\tprime\t14.00\t\tu\t1\n\t\tCattle\tcows\t8.00 to 9.00\t\tu\t1\n\t\tCattle\tbulls\t6.00 to 9.00\t\tu\t1\n\t\tVeal Calves\t\t14.00\t\tu\t1\n\t\tHogs\theavy\t19.00\t\tu\t1\n\t\tHogs\theavy 1 oncers\t1?.00\t\tu\t0\n\t\tPigs\t\t18.00\t\tu\t1\n\t\tSheep\tchoice ewes\t10.00\t\tu\t1\n\t\tLambs\t\t12.00 to 14.00\t\tu\t1\n\t\tCattle\tspringers\t32\t\tu\t1\n\t\tFowls\t\t32\t\tu\t1\n\t\tGENERAL PRODUCE\tButter\t\t30c to 45c\t\tb\t1\n\t\tGENERAL PRODUCE\tEggs\t\t45c\t\tb\t1\n\t\tGENERAL PRODUCE\tPotatoes\t\t$1.25\t\tb\t1\n\t\tGENERAL PRODUCE\tBeans\t\t26.00\tbushel\tb\t1\n\t\tGENERAL PRODUCE\tLard\tbest\t35c\tper pound\tb\t1\n\t\tGRAIN, FLOUR and SEEDS\tWheat\t\t$2.50\t\tb\t1\n\t\tGRAIN, FLOUR and SEEDS\tTimothy seed\t\t$5.50\t\ts\t1\n\t\tGRAIN, FLOUR and SEEDS\tFlour\t\t$13.60\tper barrel\ts\t1\n\t\tGRAIN, FLOUR and SEEDS\tFlour\t\t?\t1-4 barrel\ts\t0\n\t\tGRAIN, FLOUR and SEEDS\tBran\t\t$2.65\tcwt\ts\t1\n\t\tGRAIN, FLOUR and SEEDS\tMiddlings\t\t$2.80-$3.20\tcwt\ts\t1\n\t\tGRAIN, FLOUR and SEEDS\tChop\t\t$3.40\t\ts\t1\n\t\tGRAIN, FLOUR and SEEDS\tScratch Grains\t\t$4.50\t\ts\t1\n\t\tGRAIN, FLOUR and SEEDS\tChick Feed\t\t$5.50\tcwt\ts\t1\n\t\tGRAIN, FLOUR and SEEDS\tBeef Scrap\t\t$6.00\tcwt\ts\t1\n\t\tGRAIN, FLOUR and SEEDS\tCorn meal\t\t50c\tper 10 pounds\ts\t1\n\t\tGRAIN, FLOUR and SEEDS\tGraham\t\t.75\tper 10 pounds\ts\t1\n\t\tGRAIN, FLOUR and SEEDS\tCorn\t\t$2.00 to $2.10\tbushel\ts\t1\nN\tLivestock lines have no printed section heading, so section is blank. \"Hogs heavy 1 oncers\" grade and price are OCR-garbled (price 1?.00). Springers and Fowls prices print without a $ sign. Wheat \"82.50\" read as $2.50 (the 8 is the $). Flour \"mended\" grade and the 1-4 barrel price (\".SUM\") are unreadable, so the flour price is recorded as ?. Beans \"26.00\" may be misread. Per-unit for wheat and butter is not printed. The \"Give us your next order\" ad and the Geo. McKee ad were skipped.",
+ "usage": {
+  "prompt_tokens": 6064,
+  "completion_tokens": 6855
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 30.48,
+ "cost": 0.00419056,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84028262_19190530e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.001 0.807 0.187 1.0\tL\tMARKET REPORT.\t\tFremont, Elkhorn & Mo. Valley Time Table.\t\t2010270509_18851009_e1_s01\nR\t3\t0.019 0.139 0.196 0.43\tD\tCHICAGO GRAIN\tChicago\t\t\t\n\t\tWheat\tNo. 2\t40@45\tper bu\tb\t1\n\t\tRye\tNo. 2\t30@35\tper bu\tb\t1\n\t\tCorn\tNo. 2\t30@35\tper bu\tb\t1\n\t\tBarley\tNo. 2\t25@30\tper bu\tb\t1\n\t\tPotatoes\tNo. 2\t25@30\tper bu\tb\t1\n\t\tOnions\tNo. 2\t1.00@1.00\tper bu\tb\t1\n\t\tEggs\tNo. 2\t0.8@1.00\tper bu\tb\t1\n\t\tFLOUR\tNo. 2\t0.8@3.25\tper bu\tb\t1\n\t\tHay\tNo. 2\t2.50@3.00\tper bu\tb\t1\n\t\tGreen hides\tNo. 2\t0.50@0.50\tper bu\tb\t1\n\t\tDry hides\tNo. 2\t0.80@0.80\tper bu\tb\t1\n\t\tDressed Hogs\tNo. 2\t25@30\tper bu\tb\t1\nN\tNo market report in this issue.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1744,
+  "completion_tokens": 406
+ },
+ "finish": "stop",
+ "seconds": 59.9,
+ "ttft_s": 5.9,
+ "prefill_tok_s": 296.2,
+ "decode_tok_s": 7.5,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "id": "ML_2010270509_18851009e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   553,
+   813
+  ],
+  [
+   441,
+   1018
+  ]
+ ],
+ "rss_peak_gb": 5.71,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 450000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 1.6
+ }
+}

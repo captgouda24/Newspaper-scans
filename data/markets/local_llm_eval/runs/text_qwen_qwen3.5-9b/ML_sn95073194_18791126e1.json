@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.137 0.494 0.478 0.629\tL\tCOLUMBUS MARKETS.\tColumbus\tCorrected Tuesday\t\t\n\t\tWheat\tNo. 1\t85\tper bu\tb\t1\n\t\tWheat\tNo. 2\t80\tper bu\tb\t1\n\t\tWheat\tRejected\t75\tper bu\tb\t1\n\t\tCorn\tShelled\t18\tper bu\tb\t1\n\t\tOats\t22\tper bu\tb\t1\n\t\tCorn\tCorn in Ear\t17\tper bu\tb\t1\n\t\tRye\t?\tper bu\tb\t0\n\t\tFlour\t?3\tper cwt\tb\t0\n\t\tGraham\t150\tper cwt\tb\t0\n\t\tMeal\t1\tper cwt\tb\t0\n\t\tButter\t202\tper lb\tb\t0\n\t\tEggs\t2025\tper doz\tb\t0\n\t\tPotatoes\t400\tper bu\tb\t0\n\t\tOnions\t150\tper bu\tb\t0\n\t\tHogs\tFat Hogs\t320\tper cwt\tb\t0\n\t\tCattle\tFat Cattle\t2\tper cwt\tb\t0\n\t\tCattle\tYearlings\t12\tper cwt\tb\t0\n\t\tCattle\tCalves\t4\tper cwt\tb\t0\n\t\tSheep\t3\tper cwt\tb\t0\n\t\tVeal\tGood veal\t4\tper cwt\tb\t0\n\t\tHides\tHide green salted\t4\tper cwt\tb\t0\n\t\tMeat\tHams\t712\tper cwt\tb\t0\n\t\tMeat\tShoulders\t107\tper cwt\tb\t0\n\t\tMeat\tSides\t70\tper cwt\tb\t0\n\t\tMeat\tCorned Beef\t67\tper cwt\tb\t0\n\t\tMeat\tSteak\t812\tper cwt\tb\t0\n\t\tWood\tFinishing\t30\tper M\tb\t0\n\t\tWood\tFlooring\t25\tper M\tb\t0\n\t\tWood\tSiding\t20\tper M\tb\t0\n\t\tWood\tDrop Siding\t27\tper M\tb\t0\n\t\tWood\tShip Lap\t25\tper M\tb\t0\n\t\tWood\tFraming\t20\tper M\tb\t0\n\t\tWood\tSheeting\t18\tper M\tb\t0\n\t\tWood\tWell Tubing\t1\tper bunch\tb\t0\n\t\tWood\tLath\t4\tper M\tb\t0\n\t\tWood\tShingles\t3\tper M\tb\t0\n\t\tWood\tDoors\t1\tper each\tb\t0\n\t\tWood\tWindows\t1\tper each\tb\t0\n\t\tWood\tFelt\t4\tper lb\tb\t0\nN\tOCR is very noisy in the lower half of the page; many prices are split across lines or contain obvious character errors (e.g., 'Rve' for Rye, 'I'llODUCK' for LIVESTOCK, 'Fat Hoes' for Fat Hogs, 'Hum-' for Hams, 'Tubfn?' for Tubing). The 'Flour' and 'Graham' prices appear to be missing the cents digit entirely in the OCR. The 'Wheat' prices are listed as single values rather than ranges, likely due to missing the lower bound in the OCR or the original print.",
+ "usage": {
+  "prompt_tokens": 2205,
+  "completion_tokens": 792,
+  "total_tokens": 2997,
+  "cost": 0.00057285,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00057285,
+   "upstream_inference_prompt_cost": 0.00037485,
+   "upstream_inference_completions_cost": 0.000198
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 3.41,
+ "cost": 0.00057285,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn95073194_18791126e1",
+ "extra": {},
+ "input": "ocr_text"
+}

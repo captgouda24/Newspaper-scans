@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.55 0.06 0.68 0.27\tL\tMcArthur Retail Market.\tMcArthur\t\tCorrected by Gilman Ward & Co., Dealers in Dry Goods, &c., and Manufacturers of Flour, &c.\tRetail dealer price list of the paper's own town; same list appears twice (images 1 and 2 are overlapping regions of the same column)\n\t\tSugar\tBrown, N. O.\t12\t\tu\t1\n\t\tSugar\tClarified, N. O.\t15\t\tu\t1\n\t\tCoffee\t\t16\t\tu\t1\n\t\tCrushed\tAgra\t18\t\tu\t1\n\t\tCoffee\tRio choice\t30\t\tu\t1\n\t\tCoffee\tRio prime\t22@25\t\tu\t1\n\t\tCoffee\tJava\t33\t\tu\t1\n\t\tMolasses\tOrleans\t80@90\t\tu\t1\n\t\tDouble Extra\t\t\tu\t0\n\t\tVinegar\tCider\t40\t\tu\t1\n\t\tHied\t\t10@12\t\tu\t1\n\t\tRaisins\t\t25\t\tu\t1\n\t\tTea\tImperial\t$1.25@1.80\t\tu\t1\n\t\tTea\tYoung Hyson\t$1.25@1.80\t\tu\t1\n\t\tTea\tBlack\t$1.00@1.50\t\tu\t1\n\t\tTea\tJapan\t$1.40\t\tu\t1\n\t\tCandles\thard pressed\t20\t\tu\t1\n\t\tCandles\tstar\t20\t\tu\t1\n\t\tFlour\t\t$7.60\tper bbl\tu\t1\n\t\tButter\t\t?5\t\tu\t0\n\t\tLard\t\t?\t\tu\t0\n\t\tEggs\t\t10\t\tu\t1\n\t\tCheese\t\t20\t\tu\t1\n\t\tCrackers\t\t10@12\t\tu\t1\n\t\tStarch\t\t10\t\tu\t1\n\t\tSoda\t\t10\t\tu\t1\n\t\tTartar\tcream\t60\t\tu\t1\n\t\tSalt\t\t$2.50\tper bbl\tu\t1\n\t\tPepper\tgrain\t40\t\tu\t1\n\t\tAllspice\t\t40\t\tu\t1\n\t\tPotatoes\t\t75\t\tu\t1\n\t\tBeef\tdried\t25\t\tu\t1\n\t\tHams\tcountry cured\t12?\t\tu\t1\n\t\tHams\tsugar cured\t15\t\tu\t1\n\t\tShoulders\t\t8\t\tu\t1\n\t\tBacon\tsides\t10\t\tu\t1\n\t\tBeeswax\t\t25\t\tu\t1\n\t\tTallow\t\t60\t\tu\t1\n\t\tFeathers\t\t?5\t\tu\t0\n\t\tWheat\t\t$1.10@?\t\tu\t0\n\t\tCorn\t\t45@50\t\tu\t1\n\t\tRye\t\t80\t\tu\t1\n\t\tOats\t\t35\t\tu\t1\n\t\tWool\t\t45@50\t\tu\t1\nN\tHeading and list run on from a neighbouring news item ('Deaths from small-pox in Philadelphia...'); the list itself begins with 'Sugars Brown, N. O.' and ends with 'Wool'.\nN\tGarbled lines left as printed: 'Crush' villi. Agrnn' (taken as Crushed / Agra), 'Double Extra Dripi .81,fi0' (commodity and price unreadable), 'Hied . . 1012J' (commodity name illegible).\nN\tPrices are the dealer's own quoted figures; no buying/selling side stated, so side given as u. Units not printed except 'per bbl' for flour and salt.",
+ "usage": {
+  "prompt_tokens": 2750,
+  "completion_tokens": 8529,
+  "total_tokens": 11279,
+  "cost": 0.00323544,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00323544,
+   "upstream_inference_prompt_cost": 0.000165,
+   "upstream_inference_completions_cost": 0.00307044
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7627,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 78.32,
+ "cost": 0.00323544,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn86079037_18720221e1",
+ "extra": {},
+ "input": "ocr_text"
+}

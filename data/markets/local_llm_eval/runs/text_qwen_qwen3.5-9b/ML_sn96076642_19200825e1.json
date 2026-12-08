@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.541 0.527 0.708 0.903\tL\tBalding Market Quotations.\tBalding\t\t\n\t\tButter Fat\t\t.00\tper lb\tu\t0\n\t\tButter\t\t50\tper lb\tu\t0\n\t\tEggs\t\t.40\tper doz\tu\t0\n\t\tHogs, alive\t\t1VA-1VA\tper cwt\tu\t0\n\t\tHogs dressed\t\t18-19\tper cwt\tu\t0\n\t\tBeef, alive\t\t6-11\tper cwt\tu\t0\n\t\tVeal Calves, alive\t\t10-12\tper cwt\tu\t0\n\t\tLambs, alive\t\t12-13\tper cwt\tu\t0\n\t\tLive Hens\t\t.22\tper doz\tu\t0\n\t\tWheat, No. 1, Red\t\t2.37\tper bu\tu\t0\n\t\tWheat, No. 2, White\t\t2.35\tper bu\tu\t0\n\t\tRye\t\t1.70\tper bu\tu\t0\n\t\tOats\t\t.75\tper bu\tu\t0\n\t\tBeans\t\t5.00\tper bu\tu\t0\n\t\tHay\t\t1.90\tper ton\tu\t0\n\t\tStraw\t\t.90\tper ton\tu\t0\n\t\tBran, per cwt\t\t3.75\tper cwt\tu\t0\n\t\tMiddlings, per cwt\t\t4.00\tper cwt\tu\t0\n\t\tCornmeal, per cwt\t\t4.50\tper cwt\tu\t0\n\t\tCorn and oats, per cwt\t\t4.50\tper cwt\tu\t0\n\t\tGround Oats\t\t4.50\tper cwt\tu\t0\nN\tOCR errors noted: \"Blood Puirfier\" (Purifier), \"Nerve Tonic\", \"Black Capsules\", \"directions\", \"j\" (likely part of guarantee text), \"P.O\" (likely 10 or 100), \"tape worms\", \"Bel-ding\" (Balding), \"oiiice\" (office), \"Med'cinc\" (Medicine), \"B'lding\" (Balding), \"HUAIN CRICKS\" (likely HAY CRICKS or similar header fragment), \"Whwt\" (Wheat), \"i.\" (likely .), \"up-to date\", \"Bus\" (Business). Prices like \"1VA-1VA\" and \"18-19\" are transcribed as seen due to OCR noise, likely representing ranges like 1.75-1.75 or 18-19 cents. \"Butter Fat .00\" suggests missing data or zero value in OCR. \"Live Hens .22\" likely 22 cents.",
+ "usage": {
+  "prompt_tokens": 1554,
+  "completion_tokens": 671,
+  "total_tokens": 2225,
+  "cost": 0.000215965,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000215965,
+   "upstream_inference_prompt_cost": 0.00013209,
+   "upstream_inference_completions_cost": 8.3875e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.13,
+ "cost": 0.000215965,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn96076642_19200825e1",
+ "extra": {},
+ "input": "ocr_text"
+}

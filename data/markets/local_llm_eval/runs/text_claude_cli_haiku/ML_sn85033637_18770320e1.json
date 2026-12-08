@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.743 0.30 0.88 0.486\tL\tMARKETS.\tHillsdale\tVirch 19, 1977\tCorrected every Monday by E. A. Nurkis.\tLocal Hillsdale report. OCR date reads \"1977\", which is probably 1877 given the issue date. Bbox estimated.\n\t\tFLOUR\twhite wheat\t7??\t\tu\t0\n\t\tWHEAT\tExtra White\t1 40@1 ?\t\tu\t1\n\t\tWHEAT\tNo. 1 White\t1 5?@1 45\t\tu\t1\n\t\tWHEAT\tNo. 2 White\t1 5?\t\tu\t0\n\t\tWHEAT\tAmber\t1 5?0\t\tu\t0\n\t\tWHEAT\tAmber No. 2\t1 14\t\tu\t1\n\t\tWOOL\t\t?0@40\t\tu\t1\n\t\tBUCKWHEAT\t\t?\t\tu\t0\n\t\tBUCKWHEAT FLOUR\t\t0?@5 00\t\tu\t0\n\t\tOATS\t\t?\t\tu\t0\n\t\tCORN\tShelled\t?0@4?\t\tu\t0\n\t\tCORN\tEar\t50@?\t\tu\t0\n\t\tRYE\t\t\t?\t\tu\t0\n\t\tTIMOTHY SEED\t\t4?\t\tu\t0\n\t\tCLOVER SEED\t\t5 00@5 ?\t\tu\t1\n\t\tBEANS\t\t1 00@1 10\t\tu\t1\n\t\tPOTATOES\t\t1 00@1 1?\t\tu\t1\n\t\tPOTATOES\tfrom abroad\t?\t\tu\t0\n\t\tPORK\tinspected\t?.40@?.00\t\tu\t0\n\t\tPORK\tlive\t00@?\t\tu\t0\n\t\tBUTTER\t\t14@17\t\tu\t1\n\t\tLARD\t\t1?4@11\t\tu\t1\n\t\tTALLOW\t\t?\t\tu\t0\n\t\tCUKES B.\t\t?\t\tu\t0\n\t\tEGGS\t\t14\t\tu\t1\n\t\tGREEN APPLES\t\t\tempty\t\tu\t0\n\t\tDRIED APPLES\t\t?\t\tu\t0\n\t\tDRIED PEACHES\t\t8?\t\tu\t0\n\t\tTURKEY\t\t?@11\t\tu\t0\n\t\tCHICKENS\t\t?10\t\tu\t0\n\t\tGREEN HIDES\t\t?@6?\t\tu\t0\n\t\tCALF HIDES\t\t?\t\tu\t0\nR\t3\t0.75 0.45 0.87 0.66\tD\tDetroit, March 17. 1S77.\tDetroit\t\t\tBig-city report (Detroit), not transcribed. Grain and live stock list also appears in image 1 and image 2.\nR\t3\t0.744 0.62 0.881 0.72\tD\tNew York, March 17.\tNew York\t\t\tBig-city report (New York, OCR \"Nsw Toss\"), not transcribed.\nN\tMany Hillsdale prices are too garbled to read reliably and are marked legible 0 with ? digits. Commodity \"CUKES B.\" and \"TIMOTHY SEED\" are uncertain OCR readings. The Detroit commentary appears in both image 1 and image 3. Per-unit labels are not printed in the local list.",
+ "usage": {
+  "prompt_tokens": 9632,
+  "completion_tokens": 12126
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 53.66,
+ "cost": 0.007539659999999999,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85033637_18770320e1",
+ "extra": {},
+ "input": "ocr_text"
+}

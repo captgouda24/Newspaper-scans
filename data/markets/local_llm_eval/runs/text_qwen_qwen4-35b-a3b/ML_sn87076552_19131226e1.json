@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.705 0.88 0.827 1.0\tL\tMARKETS\t\t\tListed under local notices; town not named in the region (neighbouring items mention Elmira and Wauseon), so recorded as local.\n\t\tWheat\tRed\t92\t\tu\t1\n\t\tWheat\twhite\t90\t\tu\t1\n\t\tCorn\told\t1.01\t\tu\t1\n\t\tOats\t\t37\t\tu\t1\n\t\tCracked corn\t\t1.55\t\tu\t1\n\t\tMeal\t\t1.45\t\tu\t1\n\t\tBarley\t\t? .40\t\tu\t0\n\t\tMiddlings\t\t1.40\t\tu\t1\n\t\tBran\t\t1.25\t\tu\t1\n\t\tRye\t\t53\t\tu\t1\n\t\tClover seed\t\t7 to 8.25\t\tu\t1\n\t\tHogs\t\t7.30\t\tu\t1\n\t\tChickens\t\t12\t\tu\t1\n\t\tFowls\t\t12\t\tu\t1\n\t\tButter\t\t30\t\tu\t1\n\t\tLard\t\t12\t\tu\t1\n\t\tEggs\t\t28\t\tu\t1\nN\tNo units or buying/selling side printed for any row; per_text left blank rather than inferred.\nN\tOCR noise: \"Barley I -.40\" price digit unreadable (legible 0); \"Bran '. 1-25\" read as 1.25; \"Clover seed 7 to 8.25\" copied exactly as printed; stray trailing characters after Chickens/Butter lines ignored.",
+ "usage": {
+  "prompt_tokens": 1407,
+  "completion_tokens": 1746,
+  "total_tokens": 3153,
+  "cost": 0.00071298,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00071298,
+   "upstream_inference_prompt_cost": 8.442e-05,
+   "upstream_inference_completions_cost": 0.00062856
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1351,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 12.99,
+ "cost": 0.00071298,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87076552_19131226e1",
+ "extra": {},
+ "input": "ocr_text"
+}

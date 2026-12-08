@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.40 0.62 0.65 0.72\tD\tTHE MARKETS.\tChicago\t\t\t\nR\t2\t0.40 0.71 0.65 0.76\tD\tTHE MARKETS.\tMilwaukee\t\t\t\nR\t2\t0.40 0.75 0.65 0.79\tD\tTHE MARKETS.\tDetroit\t\t\t\nR\t2\t0.40 0.78 0.65 0.81\tD\tTHE MARKETS.\tToledo\t\t\t\nR\t2\t0.40 0.80 0.65 0.85\tD\tTHE MARKETS.\tNew York\t\t\t\nR\t2\t0.40 0.84 0.65 0.89\tD\tTHE MARKETS.\tSt. Louis\t\t\t\nR\t2\t0.40 0.88 0.65 0.91\tD\tTHE MARKETS.\tIndianapolis\t\t\t\nR\t2\t0.40 0.90 0.65 0.94\tD\tTHE MARKETS.\tCincinnati\t\t\t\nR\t2\t0.40 0.93 0.65 0.97\tD\tTHE MARKETS.\tKansas City\t\t\t\nN\tImage 1 is a retail advertisement headed \"THE EASTERN MARKETS\" (goods, boots and shoes) — not a market report. Image 2's \"THE MARKETS.\" section is entirely big-city quotations (Chicago, Milwaukee, Detroit, Toledo, New York, St. Louis, Indianapolis, Cincinnati, Kansas City), so no rows transcribed; the same image also holds news items and 1884 electoral/popular vote statistics, which are not market reports. No local market report appears in this issue.",
+ "usage": {
+  "prompt_tokens": 4046,
+  "completion_tokens": 2867,
+  "total_tokens": 6913,
+  "cost": 0.00102194,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00102194,
+   "upstream_inference_prompt_cost": 0.00016184,
+   "upstream_inference_completions_cost": 0.0008601
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2457,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 8.37,
+ "cost": 0.00102194,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85033781_18881017e1",
+ "extra": {},
+ "input": "ocr_text"
+}

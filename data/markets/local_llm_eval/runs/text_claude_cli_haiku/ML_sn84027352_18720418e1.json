@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t2 2 2\nR\t2\t0.846 0.40 0.99 0.52\tD\tST. LOUIS, April 17.\tSt. Louis\tApril 17\t\tdistant city market\nR\t2\t0.846 0.52 0.99 0.60\tD\tNEW YORK, April 17.\tNew York\tApril 17\t\tdistant city market\nR\t2\t0.846 0.60 0.99 0.66\tD\tCHICAGO, April 17.\tChicago\tApril 17\t\tdistant city market\nR\t2\t0.846 0.66 0.99 0.70\tD\tCHICAGO, April 17.\tChicago\tApril 17\t\tdistant city market (cattle and hogs)\nR\t2\t0.854 0.79 0.978 0.99\tL\tOrrvMWA April is. 1871\tOttumwa\tApril is. 1871\tCorrected bp 1, R. YOCBO A Co., Grooen\tLocal: Iowa town, inferred as Ottumwa from the garbled heading and the Iowa context in image 1. Heading and date OCR-garbled; \"1871\" conflicts with issue ID 1872. Most rows have no legible price.\n\t\tBuckwheat\t\t?\tbushel\tu\t0\n\t\tFlour\t\t?\thundred\tu\t0\n\t\tClover seed\tcommon\t5,80\t\t\tu\t1\n\t\tClover seed\tmammoth\t?\t\t\tu\t0\n\t\tHides\tdry flint\t1?\t\t\tu\t0\n\t\tHides\t?\t?\t\t\tu\t0\n\t\tHides\tunsalted\t4?\t\t\tu\t0\n\t\tHides\tsalted\t10?\t\t\tu\t0\n\t\tCalf skins\tgreen\t?\t\t\tu\t0\n\t\tBeeswax\t\t?\t\t\tu\t0\n\t\tTurkeys\t\t?\t\t\tu\t0\n\t\tFurs\tNo. 1 mink\t?\t\t\tu\t0\nN\tImage 2 (New York stock quotations) and the Denver and Springfield items are not market reports and were skipped. The grocery list (sugar, coffee, tea, syrups, etc.) was omitted because it is not farm produce. The Ottumwa list's \"Wheat—Winter\", \"Corn\", \"Oats\", \"Rye\", \"Barley\", \"Potatoes\", \"Butter\", \"Lard\", \"Tallow\", and \"Hogs\" lines have no price text in the OCR, so no rows were recorded for them. Distant reports have no price rows by design.",
+ "usage": {
+  "prompt_tokens": 7533,
+  "completion_tokens": 9431
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 42.52,
+ "cost": 0.00577236,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84027352_18720418e1",
+ "extra": {},
+ "input": "ocr_text"
+}

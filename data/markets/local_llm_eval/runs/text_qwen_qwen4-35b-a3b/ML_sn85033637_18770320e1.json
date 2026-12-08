@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.745 0.350 0.878 0.424\tL\tMARKETS.\tHillsdale\tMarch 19, 1877.\tCorrected every Monday by E. A. Curtis.\t\n\t\tFLOUR\tWhite wheat\t\tu\t0\n\t\tWHEAT\tExtra White\t1 40@1 ?\tu\t1\n\t\tWHEAT\tNo. 1 White\t1 38@1 45\tu\t1\n\t\tWHEAT\tNo. 2 White\t1 3?@?\tu\t0\n\t\tWHEAT\tAmber\t1 30@?\tu\t1\n\t\tWHEAT\tAmber No. 2\t1 14\tu\t1\n\t\tWOOL\t\t?0@40\tu\t1\n\t\tBUCKWHEAT\t\t4 0\tu\t0\n\t\tBUCKWHEAT FLOUR\t\t$5 00\tu\t0\n\t\tOATS\t\t\tu\t0\n\t\tCORN\tShelled\t60@?\tu\t0\n\t\tCORN\tEar\t50@?\tu\t0\n\t\tRYE\t\t\tu\t0\n\t\tTIMOTHY SEED\t\t\tu\t0\n\t\tCLOVER SEED\t\t$5 00@?\tu\t0\n\t\tBEANS\t\t1 00@1 10\tu\t0\n\t\tPOTATOES\t\t1 00@1 19\tu\t0\n\t\tPOTATOES\tfrom abroad\t\t\tu\t0\n\t\tPORK\t\t\tu\t0\n\t\tPORK\tLive\t\t\tu\t0\n\t\tBUTTER\t\t11@17\tu\t0\n\t\tLARD\t\t1?@11\tu\t0\n\t\tTALLOW\t\t\tu\t0\n\t\tCHEESE\t\t\tu\t0\n\t\tEGGS\t\t14\tu\t0\n\t\tGREEN APPLES\t\t\tu\t0\n\t\tDRIED APPLES\t\t\tu\t0\n\t\tDRIED PEACHES\t\t\tu\t0\n\t\tTURKEY\t\t\tu\t0\n\t\tCHICKENS\t\t?@10\tu\t0\n\t\tGREEN HIDES\t\t?@60\tu\t0\n\t\tCALF SKINS\t\t\tu\t0\nR\t1 3\t0.75 0.47 0.87 0.51\tD\t\tDetroit\tMarch 17, 1877\t\t\nR\t2 3\t0.744 0.655 0.881 0.70\tD\t\tChicago\tMarch 17\t\t\nR\t2 3\t0.744 0.70 0.881 0.732\tD\t\tNew York\tMarch 17\t\t\nN\tLocal list is the paper's own town (dateline HILLSDALE, March 19, 1877; corrected weekly by E. A. Curtis); most of its figures are badly garbled in the OCR, so prices are given only where digits can be trusted. List closes with the remark: \"Egg scarce and wanted. Butter in good demand. Lard wanted. Dried apples dull. Potatoes wanted - none offered.\" Distant reports (Detroit, Chicago, New York) show no legible heading in the OCR; places taken from their datelines. Images 2 and 3 overlap the same column.",
  "usage": {
   "prompt_tokens": 4550,
-  "completion_tokens": 16000,
-  "total_tokens": 20550,
-  "cost": 0.006033,
+  "completion_tokens": 14347,
+  "total_tokens": 18897,
+  "cost": 0.00543792,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,21 +14,21 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.006033,
+   "upstream_inference_cost": 0.00543792,
    "upstream_inference_prompt_cost": 0.000273,
-   "upstream_inference_completions_cost": 0.00576
+   "upstream_inference_completions_cost": 0.00516492
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 13579,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Makora",
- "finish": "length",
- "seconds": 60.07,
- "cost": 0.006033,
- "error": "empty reply",
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 87.2,
+ "cost": 0.00543792,
+ "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_sn85033637_18770320e1",
  "extra": {},

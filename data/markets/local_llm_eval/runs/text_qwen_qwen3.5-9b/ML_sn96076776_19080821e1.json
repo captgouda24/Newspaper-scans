@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.0 0.279 0.325 0.508\tL\tLOCAL MARKET PRICES.\t\t\tNote: OCR noise in prices (e.g., 'l' for 1, 'f' for 5, 'I' for 1). Prices appear to be per unit (bu, cwt, lb) based on context, though units are often missing or garbled.\n\t1\tBeana\t\t?\tper cwt\t?\t0\n\t1\tBuckwheat\t\t?\tper cwt\t?\t0\n\t1\tCorn, shelled\t\t?\tper bu\t?\t0\n\t1\tEar Corn\t\t?\tper bu\t?\t0\n\t1\tHay\t\t?\tper ton\t?\t0\n\t1\tOats\t\t?\tper bu\t?\t0\n\t1\tPork, alive\t\t?\tper cwt\t?\t0\n\t1\tPork, dressed\t\t?\tper cwt\t?\t0\n\t1\tPotatoes\t\t?\tper bu\t?\t0\n\t1\tRye\t\t?\tper bu\t?\t0\n\t1\tBarley, per cwt\t\t?\tper cwt\t?\t0\n\t1\tBeef, alive\t\t?\tper cwt\t?\t0\n\t1\tBeer, dressed\t\t?\tper cwt\t?\t0\n\t1\tHens, alive\t\t?\tper cwt\t?\t0\n\t1\tHens, picked\t\t?\tper cwt\t?\t0\n\t1\tRoosters, old\t\t?\tper cwt\t?\t0\n\t1\tRoosters, spring\t\t?\tper cwt\t?\t0\n\t1\tSpring Chickens\t\t?\tper cwt\t?\t0\n\t1\tTurkeys, dressed\t\t?\tper cwt\t?\t0\n\t1\tVeal, alive\t\t?\tper cwt\t?\t0\n\t1\tVeal, dressed\t\t?\tper cwt\t?\t0\n\t1\tWheat\t\t?\tper bu\t?\t0\n\t1\tButter\t\t?\tper lb\t?\t0\nN\t1\tOCR is extremely noisy; many prices are single digits or garbled characters (e.g., 'l' for 1, 'f' for 5, 'I' for 1). Units are often missing or misread. \"Beana\" likely refers to Beans. \"Beer\" likely refers to Beef. Prices like \"4f)\" likely mean 45 cents or similar. \"07\" likely means 7 cents. \"22\" likely means 22 cents. \"5c\" and \"07\" are explicit. \"4 to 6\" and \"6 to 8c\" are ranges. \"2 to 5c\" is a range.",
+ "usage": {
+  "prompt_tokens": 1314,
+  "completion_tokens": 648,
+  "total_tokens": 1962,
+  "cost": 0.00019269,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00019269,
+   "upstream_inference_prompt_cost": 0.00011169,
+   "upstream_inference_completions_cost": 8.1e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 4.18,
+ "cost": 0.00019269,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn96076776_19080821e1",
+ "extra": {},
+ "input": "ocr_text"
+}

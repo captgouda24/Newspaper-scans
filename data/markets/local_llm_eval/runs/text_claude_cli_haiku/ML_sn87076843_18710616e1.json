@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 4 4\nR\t3\t0.467 0.28 0.619 0.37\tL\tPERRYSBURG MARKET.\tPerrysburg\tJune 15, 1871\tCorrected weekly by Gilbert Beach and James P. Averill\tLocal: Perrysburg is the paper's own town\n\t\tWheat\t\t30@38\tper bu\tu\t0\n\t\tFlour\t\t6.00@7.60\tper bbl\tu\t1\n\t\tCorn\t\t65c\tper 100 lbs\tu\t1\n\t\tCorn\tshelled\t60@5?0\t\tu\t0\n\t\tBuckwheat flour\t\t6.00\t\tu\t1\n\t\tPork\t\t20@22\tper bbl\tu\t1\n\t\tHogs\t\t?.00@7.00\t\tu\t0\n\t\tPotatoes\t\t70@76\t\tu\t1\n\t\tDried apples\t\t7c\t\tu\t1\n\t\tButter\t\t12@?0\t\tu\t0\n\t\tEggs\t\t12?\t\tu\t0\n\t\tBeeswax\t\t25@30c\t\tu\t1\n\t\tChickens\t\t10c\tper lb\tu\t1\n\t\tTurkeys\t\t12\tper lb\tu\t1\n\t\tBeans\tnavy\t3.60\t\tu\t1\n\t\tBeans\tcommon\t1.60\t\tu\t1\n\t\tLard\t\t1?c\t\tu\t0\n\t\tFeathers\t\t60c\t\tu\t1\n\tHides and skins\tHides\tgreen\t7@8\t\tu\t0\n\tHides and skins\tCalf skins\tgreen\t14c\t\tu\t0\n\tHides and skins\tCalf skins\tsalted cured\t14@15c\t\tu\t0\nR\t3\t0.467 0.37 0.619 0.42\tD\tTOLEDO MARKET.\tToledo\tJune 15, 1871\t\t\tToledo is a big city on the distant list; no rows\nR\t4\t0.465 0.70 0.618 0.74\tD\tTHE MARKETS.\tNew York\tJune 10, 1871\t\t\tNew York block; estimated bbox\nR\t4\t0.465 0.74 0.618 0.77\tD\tCHICAGO.\tChicago\t\t\t\t\tDistant; estimated bbox\nR\t4\t0.465 0.77 0.618 0.80\tD\tCINCINNATI.\tCincinnati\t\t\t\t\tDistant; estimated bbox\nR\t4\t0.465 0.80 0.618 0.85\tD\tST. LOUIS.\tSt. Louis\t\t\t\t\tDistant; also partly in image 3\nR\t4\t0.48 0.90 0.61 0.92\tD\tMILWAUKEE.\tMilwaukee\t\t\t\t\tDistant; from image 3\nR\t4\t0.48 0.92 0.61 0.94\tD\tCLEVELAND.\tCleveland\t\t\t\t\tNot on the city list but a city market; treated as distant\nN\tAds and patent-medicine text skipped. Perrysburg OCR is badly garbled; the leading digits of several prices are uncertain, and the leading 8 on pork was read as a dollar sign. Images 2 and 3 overlap on the St. Louis report. Bboxes are estimated from region boxes.",
+ "usage": {
+  "prompt_tokens": 9340,
+  "completion_tokens": 11114
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 48.26,
+ "cost": 0.0069752600000000005,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn87076843_18710616e1",
+ "extra": {},
+ "input": "ocr_text"
+}

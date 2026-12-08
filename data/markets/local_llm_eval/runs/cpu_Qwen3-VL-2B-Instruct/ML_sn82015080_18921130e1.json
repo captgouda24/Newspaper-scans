@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "P\t1 1\nR\t1\t0.8 0.044 0.948 0.295\tL\tKANSAS CITY LIVE STOCK.\tKansas City\t1892-11-18\tMarket Reports\nR\t2\t0.801 0.214 0.95 0.924\tD\tCHICAGO GRAIN\tChicago\t\t\t\nR\t3\t0.81 0.12 0.95 0.42\tL\tKANSAS CITY LIVE STOCK.\tKansas City\t1892-11-18\tMarket Reports\nR\t3\t0.8 0.044 0.948 0.295\tL\tKANSAS CITY LIVE STOCK.\tKansas City\t1892-11-18\tMarket Reports\nR\t3\t0.801 0.214 0.95 0.924\tD\tCHICAGO GRAIN\tChicago\t\t\t\nR\t3\t0.81 0.12 0.95 ",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 3183,
+  "completion_tokens": 248
+ },
+ "finish": "loop",
+ "seconds": 54.8,
+ "ttft_s": 13.3,
+ "prefill_tok_s": 239.9,
+ "decode_tok_s": 5.94,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "id": "ML_sn82015080_18921130e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   697,
+   1500
+  ],
+  [
+   248,
+   1500
+  ],
+  [
+   551,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 6.5,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 1.5
+ }
+}

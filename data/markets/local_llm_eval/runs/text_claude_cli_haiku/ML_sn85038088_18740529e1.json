@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t2 2 3 4 2\nR\t2\t0.442 0.20 0.58 0.31\tL\tMARKET REPORT.\t\tCorrected weekly\tCORRECTED WEEKLY BY A. R. YOPT.\tProduce list. Town not named in OCR; paper's town (Somerset, O.) assumed local. Section header OCR \"paoorcE.\" read as PRODUCE.\n\tPRODUCE\tButter\t\t18\ttt\tu\t1\n\tPRODUCE\t?\t\t10\t\tu\t0\n\tPRODUCE\tPotatoes\t\t90\tbush\tu\t1\n\tPRODUCE\tOnions\t\t1 00\tbush\tu\t1\n\tPRODUCE\tLard\t\t10\tB.\tu\t1\n\tPRODUCE\tFeathers\t\t?\t\tu\t0\n\tPRODUCE\tRags\t\t2\t\tu\t1\n\tPRODUCE\tCocktbt Soap\t\t56\ttt\tu\t1\n\tPRODUCE\tWhite Beans\t\t1 ?5\tbush\tu\t1\n\tPRODUCE\tBeeswax\t\t?\ttt\tu\t0\n\tBACON\tHams\t\t12\t\tu\t1\n\tBACON\tShoulders\t\t9\t\tu\t1\n\tBACON\tSides\t\t9\t\tu\t1\nR\t2\t0.442 0.28 0.58 0.36\tL\tSmraet Grain Market.\t\t\tCORRECTED BY ARNOLD & HEL8KB\tLocal by context; town not named. First word of heading unclear in OCR.\n\t\tWheat\t\t1 40\tbush\tu\t1\n\t\tCorn\t\t?\tbush\tu\t0\n\t\tRye\t\t?\tbush\tu\t0\n\t\tOats\t\t36\tbush\tu\t1\n\t\tTimothy Seed\t\t?.00\t\tu\t1\n\t\tFlax Seed\t\t1.25\t\tu\t1\n\t\tClover Seed\t\t5 00\t\tu\t1\nR\t2\t0.442 0.33 0.58 0.50\tD\tWool Market.\t\t\tThe total receipts of Wool at this port\tPort wool report; city not named in OCR. Distant, no rows.\nR\t2\t0.44 0.52 0.58 0.66\tD\tStock Market.\tPittsburgh\tMay 27\t\tPittsburgh is a large city; distant, no rows.\nN\tHogs Round line under BACON has no price, so it is omitted. Image 4 is a store ad for country produce, not a report. Images 1, 2 and 5 overlap; the grain report is recorded once. Many prices are OCR-garbled and marked ? (unreadable).",
+ "usage": {
+  "prompt_tokens": 10263,
+  "completion_tokens": 11655
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 51.08,
+ "cost": 0.00743036,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85038088_18740529e1",
+ "extra": {},
+ "input": "ocr_text"
+}

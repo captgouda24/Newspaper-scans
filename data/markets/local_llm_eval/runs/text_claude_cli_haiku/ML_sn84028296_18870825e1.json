@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t2 4 5 5\nR\t5\t0.345 0.53 0.53 0.70\tL\tTHE MARKETS.\tNapoleon\tAug. 24, 1887\tCorrected weekly by A. Bradley\tProvision Market; dateline OCR-garbled (\"Si0L10, O.\") and read as Napoleon from the later dateline. Same block also appears in image 4 (overlap), transcribed once.\n\tProvision Market\tApples, green\t\t40?0\tper bbl\tu\t1\n\tProvision Market\tButter\t\t14@17\t\tu\t1\n\tProvision Market\tOnions, new\t\t7?@?00\tper bu\tu\t0\nR\t5\t0.345 0.66 0.53 0.78\tL\tTHE MARKETS.\tNapoleon\tAug. 24, 1887\tCorrected weekly by John Diemer\tMeat Market; same block also in image 4 (overlap), transcribed once. Several prices garbled.\n\tMeat Market\tHogs, live\t\t45?\t\tu\t0\n\tMeat Market\tTurkeys, live\t\t6?7\t\tu\t0\n\tMeat Market\tDucks\t\t50@60\t\tu\t1\n\tMeat Market\tGeese, each\t\t8.50?8.00\t\tu\t0\n\tMeat Market\tVeal calves\t\t??3.00\t\tu\t0\n\tMeat Market\tSpring lambs\tper head\t1.50@3.00\tper head\tu\t1\n\tMeat Market\tSheep pelt\t\t0?0\t\tu\t0\nN\tImages 1 and 2 are not market reports. The grain, flour, and feed lists (J. Koller and H. B. Tuckett Bro.) in image 4 have their price numbers separated from their labels in the OCR, so I did not transcribe them. Smoked meats, beef, hides, eggs, honey, lard, and apples (dried) have no legible prices. Potatoes' price line could not be matched to a label, so it was omitted.",
+ "usage": {
+  "prompt_tokens": 8385,
+  "completion_tokens": 10937
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 48.13,
+ "cost": 0.00669576,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84028296_18870825e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.10 0.81 0.21 0.86\tD\tTHE MARKETS.\tNew York\t\t\t\nR\t1\t0.10 0.86 0.21 0.93\tD\tCHICAGO.\tChicago\t\t\t\nR\t1\t0.10 0.93 0.21 0.95\tD\tEAST LIBERTY.\tEast Liberty\t\t\t\nR\t1\t0.21 0.50 0.32 0.55\tD\t\t\tSt. Louis\t\tUnheaded paragraph: \"The latest reports from St. Louis\"\nR\t2\t0.21 0.90 0.32 0.97\tD\tToledo Market.\tToledo\t\t\t\nN\tPaper appears to be from Monticello, Iowa. All market reports are distant (New York, Chicago, East Liberty, St. Louis, Toledo). No local prices. Bboxes for the St. Louis paragraph and the Toledo table are estimates.",
+ "seconds": 30.91,
+ "cost": 0.00369,
+ "finish": "end_turn",
+ "usage": {
+  "prompt_tokens": 6650,
+  "completion_tokens": 6056
+ },
+ "provider": "claude-cli",
+ "error": null,
+ "model": "haiku",
+ "id": "ML_sn84038485_18760316e1",
+ "effort": "medium"
+}

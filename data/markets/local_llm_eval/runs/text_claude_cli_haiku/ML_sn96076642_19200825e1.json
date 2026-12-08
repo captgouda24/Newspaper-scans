@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.54 0.63 0.71 0.85\tL\tBalding Market Quotations\tBalding\t\t\tFrank O'Bryon (butter fat); J. DeVlicpcr & Son (butter and eggs)\tLocal: market headed \"Balding Market Quotations\" and the ads in this region name Balding, Michigan. No date printed. Butter fat leading digit lost in OCR.\n\t\n\tButter Fat\t \t?00\t\tu\t0\n\tButter\t\t50\t\tu\t1\n\tEggs\t\t40\t\tu\t1\n\tMEATS\tHogs\talive\t1?-1?\t\tu\t0\n\tMEATS\tHogs\tdressed\t18-1?\t\tu\t1\n\tMEATS\tBeef\talive\t6-11\t\tu\t1\n\tMEATS\tVeal Calves\talive\t10-12\t\tu\t1\n\tMEATS\tLambs\talive\t12-13\t\tu\t1\n\tMEATS\tLive Hens\t\t22\t\tu\t1\n\tGRAIN PAID FARMERS\tWheat\tNo. 1, Red\t2,37\t\tu\t1\n\tGRAIN PAID FARMERS\tWheat\tNo. 2, White\t2.35\t\tu\t1\n\tGRAIN PAID FARMERS\tRye\t\t1.70\t\tu\t1\n\tGRAIN PAID FARMERS\tOats\t\t75\t\tu\t1\n\tGRAIN PAID FARMERS\tBeans\t\t5.00\t\tu\t1\n\tHAY AND STRAW\tHay\t\t1.90\t\tu\t1\n\tHAY AND STRAW\tStraw\t\t90\t\tu\t1\n\tFEEDS\tBran\t\t3.75\tper cwt\tu\t1\n\tFEEDS\tMiddlings\t\t4.00\tper cwt\tu\t1\n\tFEEDS\tCornmeal\t\t4.50\tper cwt\tu\t1\n\tFEEDS\tCorn and oats\t\t4.50\tper cwt\tu\t1\n\tFEEDS\tGround Oats\t\t4.50\t\tu\t1\nN\tSection heading \"HUAIN CRICKS CAII) FARMERS\" read as \"Grain paid farmers\". \"Whwt\" corrected to Wheat and \"Cornmean\" to Cornmeal. Hogs alive price is garbled (\"1VA-1VA\") and not guessed. The feed prices are dealer quotations inside the market list, so I kept them as local.",
+ "usage": {
+  "prompt_tokens": 5820,
+  "completion_tokens": 5235
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 23.85,
+ "cost": 0.0033317600000000005,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn96076642_19200825e1",
+ "extra": {},
+ "input": "ocr_text"
+}

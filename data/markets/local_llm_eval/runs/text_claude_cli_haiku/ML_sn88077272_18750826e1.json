@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 4 4 4 4\nR\t3\t0.353 0.30 0.502 0.42\tL\tEATON MARKETS.\tEaton\t\t\tHeading and GRAIN subhead read from noisy OCR. No date printed in the region. The first grain line and several price lines are largely unreadable.\n\t\tGRAIN\tCorn\t\t?50 60\tper bus\tu\t1\n\t\tGRAIN\tRye\t\t?\tper bus\tu\t0\n\t\tGRAIN\t?\t\t?\tper bus\tu\t0\n\t\tGRAIN\t?\t\t?\tper bus\tu\t0\n\t\tGRAIN\tTimothy-seed\t?\t?00\tper bus\tu\t1\n\t\tGRAIN\tFlax-seed\t\t1 50\tper bus\tu\t1\n\t\tGRAIN\t?\t\t?\t?\tu\t0\nR\t4\t0.589 0.74 0.741 0.78\tD\tTelegraphic Market Reports. NEW YORK.\tNew York\t\t\tEstimated bbox. Duplicated in image 2 and image 4 OCR.\nR\t4\t0.589 0.78 0.741 0.82\tD\tST. LOUIS.\tSt. Louis\t\t\tEstimated bbox. Duplicated in image 2 and image 4 OCR.\nR\t4\t0.589 0.82 0.741 0.85\tD\tMILWAUKEE.\tMilwaukee\t\t\tEstimated bbox. Duplicated in image 2 and image 4 OCR.\nR\t4\t0.589 0.85 0.741 0.88\tD\tCINCINNATI.\tCincinnati\t\t\tEstimated bbox. Duplicated in image 2 and image 4 OCR.\nR\t4\t0.589 0.88 0.741 0.92\tD\tDETROIT. TOLEDO. TOLEDO.\tDetroit / Toledo\t\t\tEstimated bbox. Heading is OCR'd as two blocks, and Toledo is listed twice. Duplicated in image 2 and image 4 OCR.\nR\t4\t0.589 0.92 0.741 0.95\tD\tCLEVELAND\tCleveland\t\t\tEstimated bbox. Duplicated in image 2 OCR.\nR\t4\t0.595 0.033 0.725 0.76\tD\tFINANCE AND TRADE. Weekly Review of the Chicago Market.\tChicago\t\t\tChicago weekly review (grain, produce, provisions, wood). Big-city market, so not transcribed. Its text appears in images 2, 3, and 5.\nN\tImage 2 and image 4 overlap on the telegraphic market lines, and image 5 overlaps image 3 on the Chicago review. The telegraphic and Chicago report bboxes are estimates. The Eaton grain list is heavily degraded, so several commodity names and prices are unknown and marked legible 0.",
+ "usage": {
+  "prompt_tokens": 14579,
+  "completion_tokens": 7257
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 32.85,
+ "cost": 0.006094560000000001,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn88077272_18750826e1",
+ "extra": {},
+ "input": "ocr_text"
+}

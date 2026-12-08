@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 5 5\nR\t3\t0.405 0.50 0.570 0.56\tD\tTHE MARKETS.\tNew York\tAug. 21. 1880\t\t\tdistant: big-city market\nR\t3\t0.405 0.56 0.570 0.60\tD\tCLEVELAND.\tCleveland\t\t\t\tdistant: big-city market\nR\t3\t0.405 0.60 0.570 0.625\tD\tCINCINNATI.\tCincinnati\t\t\t\tdistant: big-city market\nR\t3\t0.405 0.625 0.570 0.68\tD\tBUFFALO.\tBuffalo\t\t\t\tdistant: big-city market; OCR text appears in both page-3 regions\nR\t3\t0.405 0.68 0.570 0.705\tD\tTOLEDO.\tToledo\t\t\t\tdistant: big-city market\nR\t3\t0.405 0.705 0.570 0.745\tD\tPITTSBURG.\tPittsburg\t\t\t\tdistant: big-city market\nR\t5\t0.80 0.22 0.97 0.34\tL\tASHTABULA MARKETS.\tAshtabula\tAug. 27th 1880\tTelegraph Office\tLocal town market; two overlapping page-5 regions; OCR very garbled, so most prices are marked illegible\n\t\tPeaches, dried\t\t.12\tper lb\tb\t1\n\t\tChestnuts\t\t1.?\tper bu\tb\t0\n\t\tChestnuts\t\t.11\tper bu\tb\t0\n\t\tTurkeys\tdressed\t.7?5\tper pound\tb\t0\n\t\tEggs\t\t?\tper doz\tb\t0\n\t\tCorn Meal\t\t1.5?\tper cwt\ts\t0\n\t\tCheese\t\t.10 to .1?\tper lb\ts\t0\n\t\tCorn in the ear\t\t.11\tper bu\ts\t1\n\t\tOysters, standards\t\t?\t\ts\t0\n\t\tFlour, Peerless\t\t?\tper sack\ts\t0\n\t\tFlour\tHurtirlse\t2.10\tper sack\ts\t1\n\t\tFlour\tBuckeye\t?\tper sack\ts\t0\n\t\tFlour\tOhio Mills, x A Amber\t?\t\ts\t0\n\t\tFlour\tOhio Mills, A Amber\t?\t\ts\t0\n\t\tMiddlings\t\t?\tper cwt\ts\t0\n\t\tChickens, dressed\t\t?\tper pound\ts\t0\n\t\tCorn Meal\t\t?\tper ton\ts\t0\n\t\tChop Feed\t\t?\tper ton\ts\t0\n\t\tOats\t\t?\tper bu\ts\t0\nN\tRetail list and paying list headers are garbled, so the paying/retail split is inferred from layout. Items printed with no legible price (Butter, Beans, Lard, Potatoes, Salt, etc.) are omitted. Big-city reports from page 3 are recorded as distant with no rows.",
+ "usage": {
+  "prompt_tokens": 9495,
+  "completion_tokens": 14812
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 62.98,
+ "cost": 0.00766738,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn88078581_18800827e1",
+ "extra": {},
+ "input": "ocr_text"
+}

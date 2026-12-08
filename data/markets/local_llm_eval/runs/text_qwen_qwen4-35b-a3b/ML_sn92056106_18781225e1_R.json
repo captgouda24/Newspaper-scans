@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t2\t0.755 0.261 0.867 0.322\tD\tCHICAGO MARKET\tChicago\tDec. 24\t[By Telegraph.]\t\nR\t2\t0.755 0.428 0.853 0.450\tD\t\t\tDec. 24\t[By Telegraph.]\tHeading and dateline place garbled in OCR (\"Omoaoo\"); hogs/cattle dispatch from a stock market, treated as distant\nR\t2\t0.755 0.449 0.853 0.472\tD\tST. LOUIS MARKET\tSt. Louis\tDec. 24\t[By Telegraph.]\t\nR\t2\t0.755 0.472 0.853 0.487\tD\tLIVE STOCK MARKET\tSt. Louis\tDec. 24\t[By Telegraph.]\t\nR\t2\t0.755 0.487 0.853 0.515\tD\tNEW YORK MARKET\tNew York\tDec. 24\t[By Telegraph.]\t\nR\t2\t0.755 0.514 0.853 0.519\tD\tMILWAUKEE MARKET\tMilwaukee\t\t\t\nR\t3 4\t0.755 0.550 0.867 0.760\tL\tOTTUMWA MARKETS.\tOttumwa\t\t\tOttumwa taken as the paper's own town/nearby; weekly grocery and produce price lists introduced by \"The markets during the week last past...\"\n\tGrocery\tFlour\tSpring\t?\tper sack\tu\t0\n\tGrocery\tCorn meal\t\t\tu\t0\n\tGrocery\tTea\t\t\t?\tu\t0\n\tGrocery\tSugar\tpowdered\t\tu\t0\n\tGrocery\tCoffee\t\t\tu\t0\n\tGrocery\tLard\t\t\tper lb\tu\t0\n\tGrocery\tTallow\t\t\tper lb\tu\t0\n\tGrocery\tCandles\t\t\tu\t0\n\tGrocery\tSalt\t\t\tu\t0\n\tProduce\tApples\t\t\tu\t0\n\tProduce\tTimothy seed\t\t\tu\t0\n\tProduce\tChickens\tdressed\t6@?\tper lb\tu\t0\n\tProduce\tTurkeys\t\t\t?\tu\t0\n\tProduce\tEggs\t\t\tper dozen\tu\t0\n\tProduce\tPotatoes\t\t\tper bushel\tu\t0\n\tProduce\tButter\t\t\tper lb\tu\t0\n\tProduce\tHides\t\t\tper lb\tu\t0\n\tProduce\tSheep pelts\t\t\t?\tu\t0\n\tProduce\tFeathers\t\t\tper lb\tu\t0\nN\tThe Ottumwa grocery and produce price lists are almost wholly illegible in the OCR: commodity names recovered, prices not, so nearly every row is marked illegible with no trustworthy figure.\nN\tImage 3 top carries the tail of an unnamed grain market (corn, oats, rye, barley) whose heading falls outside the region; not recorded.\nN\tPage 1 is editorial and news matter (Blaine's speech, nine-month foreign trade figures, Secretary Sherman's communication); no market reports.",
+ "usage": {
+  "prompt_tokens": 5908,
+  "completion_tokens": 15853,
+  "total_tokens": 21761,
+  "cost": 0.00606156,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00606156,
+   "upstream_inference_prompt_cost": 0.00035448,
+   "upstream_inference_completions_cost": 0.00570708
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 15110,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 80.54,
+ "cost": 0.00606156,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn92056106_18781225e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

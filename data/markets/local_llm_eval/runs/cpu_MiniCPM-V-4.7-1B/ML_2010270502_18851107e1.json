@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\t0.65\t0.65\tCOOK STOVES!\t0.65\tOSKALOOSA MARKETS.\tOSKALOOSA\tCorrected Wednesday\t\t\n\t\tScrader, Fischer & Bohne...\t0.65\tOSKALOOSA Markets.\tOSKALOOSA\tEstablished agency in North Platte for their cook stoves. Their stoves are plain, large and heavy. The expense which the Albany and Troy stove makers put in nickle plated ornaments to hide thin castings is put into heavier fire backs, lids and cross pieces by S. F. & B.\t0.70\t\nR\t6\t0.70\t0.70\tNORTH PLATTE MARKETS.\t0.70\tNORTH PLATTE MARKETS.\tCorrected weekly. SELLING PRICE.\t0.70\t\n\t\tCorn, per cwt.\t85@90\tper cwt\tb\t115@110\t\n\t\tOats, ...\t110\tper cwt\tb\t110\t\n\t\tChopped Feed, per cwt\t1.10\tper cwt\tb\t1.10\t\n\t\tShorts, per cwt.\t1.70\tper cwt\tb\t1.30\t\n\t\tBran, ...\t85@130\tflour.\tper b\t130\t\n\t\tSunbeam.\t3.50\tother Nebraska brands.\t2.00\t3.50\t\n\t\tMinneapolis.\t4.00\tMinneapolis.\t4.00\t\nR\t7.25\t0.75\tBUTTER—Fair.\t20\tper produc.\t0.75\t\n\t\tCreamery.\t25\tCreamery, per box.\t25\t\n\t\tEggs, per dozen.\t25\tper bus shell.\t50\t\n\t\tPotatoes, per bus shell.\t50\tbeans, per bushel.\t2.95\t\n\t\tCabbage, per lb.\t03\tSpring Chickens.\t25 to 40c\t\n\t\tAll items.\t0.80\t25 to 40c\t\nN\t0.85\tNOTICE.\tNOTICE.\tOwner of the following described real estate, to-wit: Lots No. one and two (1 and 3) in block ten (10 Miller’s Addition to the City of North Plate, Neb. Lot No. 1 (one), section 13, twp. 13, range 29. NE qr sq qr and SE qr NW qr section 30, twp. 9, range 2%. Lotf 1 and 2, NE qr NE section 38, twp. 12, range 26. SW qr section 11 township 14, range $1. Lot 1, section 11, twp. 14, range 31. Lots 4 and 5, section 34, township 14, range 31. Lots 2 and 3, section 7, township 13, range 20.\t0.85",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1374,
+  "completion_tokens": 713
+ },
+ "finish": "stop",
+ "seconds": 66.8,
+ "ttft_s": 7.4,
+ "prefill_tok_s": 186.5,
+ "decode_tok_s": 11.97,
+ "cost": 0,
+ "model": "openbmb/MiniCPM-V-4.7-1B",
+ "id": "ML_2010270502_18851107e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   698,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 3.83,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.4
+ }
+}

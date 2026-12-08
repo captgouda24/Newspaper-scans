@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.80 0.82 1.00 0.91\tD\tTHE MARKETS. OMAHA.\tOmaha\t\t\nR\t1\t0.80 0.90 1.00 0.93\tD\tTHE MARKETS. NEW YORK.\tNew York\t\t\nR\t1\t0.80 0.92 1.00 0.96\tD\tTHE MARKETS. CHICAGO.\tChicago\t\t\nR\t1\t0.80 0.95 1.00 0.98\tD\tTHE MARKETS. ST. LOUIS.\tSt. Louis\t\t\nR\t1\t0.80 0.97 1.00 1.00\tD\tTHE MARKETS. KANSAS CITY.\tKansas City\t\t\nN\tOnly market matter in this issue is the general \"THE MARKETS\" column of big-city quotations (Omaha, New York, Chicago, St. Louis, Kansas City); no local or nearby-town market report appears. Region is a narrow right-hand column of page 2, so bboxes are estimated from the region box [0.799,0.642,1.0,1.0]; the market block begins about halfway down the region. OCR of the quotations is badly garbled (e.g. \"Whkat\", \"Cokn\", \"Huttek\", \"Bctteu\", \"Oiii.NGES\", \"Hogs Fsavw weighta\"), and no prices were transcribed since all five reports are distant.",
+ "usage": {
+  "prompt_tokens": 2230,
+  "completion_tokens": 3559,
+  "total_tokens": 5789,
+  "cost": 0.00141504,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00141504,
+   "upstream_inference_prompt_cost": 0.0001338,
+   "upstream_inference_completions_cost": 0.00128124
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3209,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 14.89,
+ "cost": 0.00141504,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn94056415_18881026e1",
+ "extra": {},
+ "input": "ocr_text"
+}

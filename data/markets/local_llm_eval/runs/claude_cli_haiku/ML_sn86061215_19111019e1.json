@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "text": "P\t7 7 7\nR\t7\t0.41 0.09 0.60 0.47\tL\tOTTUMWA WHOLESALE MARKETS REMAIN UNCHANGED EXCEPT FOR NO. 2 HIDES.\tOttumwa\t\t\tLocal Ottumwa report, the paper's own town. Price figures are too small and blurred in these images to read reliably, so no price rows are recorded.\nR\t7\t0.05 0.78 0.15 0.81\tD\tLiverpool Grain Market\tLiverpool\tOct. 18\t\tOverseas market, not local.\nR\t7\t0.05 0.81 0.15 0.85\tD\tPeoria Grain\tPeoria, Ill.\tOct. 18\t\tPeoria is not a nearby town; treated as distant.\nR\t7\t0.05 0.85 0.15 0.94\tD\tChicago Produce\tChicago\tOct. 18\t\t\nR\t7\t0.05 0.94 0.15 0.96\tD\tGalveston Cotton\tGalveston, Tex.\tOct. 18\t\t\nR\t7\t0.15 0.82 0.27 0.94\tD\tCHICAGO GRAIN AND PROVISIONS\tChicago\tOct. 18\t\t\nR\t7\t0.14 0.37 0.27 0.46\tD\tChicago Cash Grain\tChicago\t\t\tApproximate bbox from overview.\nN\tImage 2 contains further distant reports (Kansas City, St. Louis, Omaha, Minneapolis, New York, and others) that are not all listed. The RETAIL MARKETS box in image 2 is a store retail list, and its text is too small to read, so it was skipped. Several bboxes are approximate, and the Ottumwa issue date is not printed.",
+ "seconds": 40.23,
+ "cost": 0.00497,
+ "finish": "end_turn",
+ "usage": {
+  "prompt_tokens": 8136,
+  "completion_tokens": 8309
+ },
+ "provider": "claude-cli",
+ "error": null,
+ "model": "haiku",
+ "id": "ML_sn86061215_19111019e1",
+ "effort": "medium"
+}

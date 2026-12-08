@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t6 7\nR\t7\t0.317 0.64 0.497 0.84\tD\tChicago Grain and Produce.\tChicago\tOct. 7\tChicago Board of Trade\tdistant: Chicago big-city market\nR\t7\t0.317 0.84 0.497 0.93\tD\tChicago Live Stock.\tChicago\t\t\tdistant: Chicago big-city market\nR\t7\t0.317 0.93 0.497 0.97\tD\tMilwaukee Grain.\tMilwaukee\t\t\tdistant: Milwaukee big-city market\nR\t7\t0.317 0.97 0.497 1.0\tD\tDetroit Grain.\tDetroit\t\t\tdistant: Detroit big-city market; section cut off at region edge\nN\tPage 6 region is an assessment article, not a market report. No local market report found in this issue. The Detroit Grain section ends at the region edge and its rye line is truncated (\"Ry*— 62&\").",
+ "usage": {
+  "prompt_tokens": 7846,
+  "completion_tokens": 1879
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 9.79,
+ "cost": 0.0020589600000000003,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn87058235_18991011e1",
+ "extra": {},
+ "input": "ocr_text"
+}

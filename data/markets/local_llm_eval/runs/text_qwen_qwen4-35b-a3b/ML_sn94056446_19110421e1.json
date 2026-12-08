@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 8\nR\t1\t0.631 0.80 0.812 0.96\tD\tDAILY MARKET REPORT\tKansas City; Chicago; St. Louis\tApril 20\t\t\nR\t8\t0.487 0.80 0.812 0.87\tL\tLocal Markets\t\t\t\n\tEggs\t\t\t12c\t\tu\t1\n\tHens\t\t\t12c\tper lb.\tu\t1\n\tRoosters\t\t\t6c\tper lb.\tu\t1\n\tDucks\t\t\t10c\tper lb.\tu\t1\n\tButter\t\t\t20c\tper lb.\tu\t1\n\tLard\t\t\t11c\tper lb.\tu\t1\n\tCorn\t\t\t40c\tper bushel\tu\t1\n\tOats\t\t\t27c\tper bushel\tu\t1\n\tWheat\t\t\t75c\tper bushel\tu\t1\n\tPotatoes\t\t\t$1.10\tper bushel\tu\t1\n\tApples\t\t\t75c\tper bushel\tu\t1\nR\t8\t0.487 0.92 0.812 0.97\tL\tSt. Joseph Market\tSt. Joseph, Mo.\tApril 10\t\t\n\tCattle\tSteers\t$4.50@?.25\t\tu\t1\n\tCattle\tCows and heifers\t$3.30@?.00\t\tu\t1\n\tCalves\t\t$3.50@7.00\t\tu\t1\n\tHogs\tTop\t$6.33\t\tu\t1\n\tHogs\tBulk of sales\t$?.05@?.25\t\tu\t1\n\tSheep and lambs\tLambs\t$4.50@6.00\t\tu\t1\nN\tImage 1 (p.1) is mostly ball club standings and an entertainment programme; its only market matter is the \"DAILY MARKET REPORT\" of distant yards (Kansas City, Chicago, St. Louis: cattle, hogs, sheep, grain, produce), noted only, no rows.\nN\t\"Local Markets\" (p.8) printed \"Eggs, cash.12c\" — the word \"cash\" is not a grade and is left out; no unit given for eggs.\nN\tSt. Joseph taken as local: it is a nearby stock-shipping town whose weekly yard quotations this paper prints, not one of the big terminal markets.\nN\tSt. Joseph figures badly garbled in OCR (\"<0 0.25\", \"<?? 0.00\", \"$0.05 & 0.25\"); doubtful digits marked ?, receipt counts ($2,000 head, 8,000 head, 1000 head) and \"market weak, 10c lower\" are not prices and were not entered.",
+ "usage": {
+  "prompt_tokens": 3048,
+  "completion_tokens": 4333,
+  "total_tokens": 7381,
+  "cost": 0.00174276,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00174276,
+   "upstream_inference_prompt_cost": 0.00018288,
+   "upstream_inference_completions_cost": 0.00155988
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3688,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 23.74,
+ "cost": 0.00174276,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn94056446_19110421e1",
+ "extra": {},
+ "input": "ocr_text"
+}

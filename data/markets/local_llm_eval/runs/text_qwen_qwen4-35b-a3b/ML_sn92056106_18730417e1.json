@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.863 0.56 1.0 0.60\tD\tCHICAGO MARKET\tChicago\tApril 16\t\t\nR\t1\t0.863 0.60 1.0 0.63\tD\tCHICAGO LIVE STOCK MARKET\tChicago\tApril 16\t\t\nR\t1\t0.863 0.63 1.0 0.66\tD\tST. LOUIS GRAIN MARKET\tSt. Louis\tApril 16\t\t\nR\t1 2\t0.863 0.66 1.0 0.685\tD\tST. LOUIS SHEEP MARKET\tSt. Louis\tApril 15\tInter-Ocean, April 15\t\nR\t1 2\t0.863 0.685 1.0 0.715\tD\tST. LOUIS HORSE AND MULE MARKET\tSt. Louis\t\tSt. Louis Globe Apr. 1\tquotations furnished by Messrs J. C. Edwards & Co., of the Planters Stables\nR\t2\t0.868 0.71 1.0 0.75\tD\tNEW YORK MARKET\tNew York\tApril 16\t\t\nR\t2\t0.868 0.75 1.0 0.859\tL\tOTTUMWA MARKETS.\tOttumwa\tApril 17\tCorrected by J. W. Tompkins & Co.\tlocal dealer's list; heading and all prices blurred in the OCR\n\tFLOUR\t\t\tu\t0\n\tCLOVER SEED\tcommon red\t\tu\t0\n\tCLOVER SEED\tmammoth\t\tu\t0\n\tBEESWAX\t\t\tu\t0\n\tBUTTER\t\t\tu\t0\n\tLARD\t\t\tu\t0\n\tTALLOW\t\t\tu\t0\n\tSMOKED MEETS\tCountry\t\tu\t0\n\tCHEESE\t\t\tu\t0\nR\t3\t0.87 0.885 1.0 1.0\tL\tPRODUCE MARKET. GRAIN AND GENERAL MARKET.\tOttumwa, Iowa\tApril 17, 1873\tCorrected by Gray Smith, Produce Dealer\tSubject to daily fluctuations; prices illegible in the OCR\n\tGRAIN AND GENERAL MARKET\tWheat\tWinter\t\tu\t0\n\tGRAIN AND GENERAL MARKET\tWheat\tSpring\t\tu\t0\n\tGRAIN AND GENERAL MARKET\tCorn\tYellow\t\tu\t0\n\tGRAIN AND GENERAL MARKET\tCorn\tWhite\t\tu\t0\n\tGRAIN AND GENERAL MARKET\tOats\t\t\tu\t0\n\tGRAIN AND GENERAL MARKET\tRye\tBlack\t\tu\t0\n\tGRAIN AND GENERAL MARKET\tBarley\tWhite\t\tu\t0\n\tGRAIN AND GENERAL MARKET\tHay\tTimothy\t\tu\t0\n\tGRAIN AND GENERAL MARKET\tHay\tPrairie\t\tu\t0\n\tGRAIN AND GENERAL MARKET\tWool\t\t\tu\t0\n\tGRAIN AND GENERAL MARKET\tFeathers\t\t\tu\t0\n\tGRAIN AND GENERAL MARKET\tHides\tgreen salted\t\tu\t0\n\tGRAIN AND GENERAL MARKET\tHides\tgrubby\t\tu\t0\n\tGRAIN AND GENERAL MARKET\tChickens\t\t\tper dozen\tu\t0\n\tGRAIN AND GENERAL MARKET\tPotatoes\t\t\tu\t0\nN\tOnly two local reports in this issue, both Ottumwa, Iowa (the paper's town); the rest of the column is distant city correspondence (Chicago, St. Louis, New York) plus a Cincinnati murder item, which is not a market report.\nN\tIn both local lists the commodity names survive but nearly every figure is destroyed by the OCR, so no prices are given rather than guessed; the Ottumwa list also runs on into grocery lines (tea, coffee, sugar, powder) whose prices are equally unreadable and which are not produce.\nN\tA few lines of the Ottumwa produce market (something reading 'Shoulders', 'Hams', a beef/pork heading, and a line before Potatoes) are too garbled to identify and are omitted.",
+ "usage": {
+  "prompt_tokens": 3366,
+  "completion_tokens": 12864,
+  "total_tokens": 16230,
+  "cost": 0.004833,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.004833,
+   "upstream_inference_prompt_cost": 0.00020196,
+   "upstream_inference_completions_cost": 0.00463104
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11974,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 72.08,
+ "cost": 0.004833,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn92056106_18730417e1",
+ "extra": {},
+ "input": "ocr_text"
+}

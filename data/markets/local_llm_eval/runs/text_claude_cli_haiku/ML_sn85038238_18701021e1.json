@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.246 0.59 0.399 0.72\tL\tCORRECTED WEEKLY BY\t\t\tFITRVIANCE BASTLET\tLocal: a \"Corrected weekly by\" list with no town printed. Treated as local (the same issue carries a local birth notice from Upper Sandusky, O). Heading and source name are OCR-damaged. Region also holds a story and a birth notice, which were not transcribed. Many prices are unreadable.\n\t\tFlour (Extra)\t\t$?\t\tu\t0\n\t\tWool\t\t35?\t\tu\t0\n\t\tHay\t\t7 00 to ?\tper ton\tu\t1\n\t\tPotatoes\t\t5c to ?\t\tu\t1\n\t\tOnions\t\t?\tbushel\tu\t0\n\t\tButter\t\t2?\t\tu\t0\n\t\tEggs\t\t22\t\tu\t1\n\t\tBacon\t\t15\t\tu\t1\n\t\tTallow\t\t?\t\tu\t0\n\t\tLard\t\t14\t\tu\t1\n\t\tCheese\t\t18 a 20c\t\tu\t1\n\t\tRags\t\t2?\t\tu\t0\n\t\tBeans\t\t1 5?\t\tu\t0\n\t\tSalt\t\t2 5?\tbarrel\tu\t0\n\t\tCarbon Oil\t\t50\t\tu\t1\n\t\tOats\t\t?\t\tu\t0\n\t\tWheat\t\t?\t\tu\t0\n\t\tRye\t\t?\t\tu\t0\n\t\tSyrup\t\t?\t\tu\t0\n\t\tDried Apples\t\t04c\tlb\tu\t1\n\t\tGreen Apples\t\t40c\t\tu\t1\n\t\tMolasses\t\t?\t\tu\t0\nN\tMarket town is not printed in this region, so market_place is blank. Commodity names corrected: \"Flock\" to Flour, \"1 UTTER\" to Butter, \"Syrcp\" to Syrup. \"(V tun)\" read as per ton. A fragment \"4).\" was skipped. Heading \"CORRECTED WEEKLY BY\" is the printed line; the bbox is estimated.",
+ "usage": {
+  "prompt_tokens": 5962,
+  "completion_tokens": 6016
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 27.66,
+ "cost": 0.00375066,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85038238_18701021e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.585 0.28 0.786 0.37\tL\tThe following is the market report :\t\t\t\tLocal assumed: a printed list of prices under the lead-in, with no market place or date in this region. The paper's own town is not named here.\n\t\tFlour\tbbl.\t?8 25\tper bbl\tu\t0\n\t\tWheat\t\t1 40\tper bush\tu\t1\n\t\tCorn\t\t50 55\tper bush\tu\t1\n\t\tOats\t\t35\tper bush\tu\t1\n\t\tPotatoes\t\t1 00\tper bush\tu\t1\n\t\tBran\t\t10\t\tu\t1\n\t\tShip Stuff\t\t25\t\tu\t1\n\t\tButter\t\t15\tper lb\tu\t1\n\t\tEggs\t\t8\tper doz\tu\t1\n\t\tFlax Seed\t\t1 00\tper bush\tu\t1\n\t\tDried Apples\t\t1 00\tper bush\tu\t1\n\t\tTimothy Seed\t\t3 25\tper bush\tu\t1\n\t\tDried Peaches\t\t1 50\tper bush\tu\t1\n\t\tBeans\t\t75?1 00\tper bush\tu\t1\nN\tFlour price OCR \"9 8 25\" is unclear; the leading digit is read as ? and the price is marked legible 0 for that row. Ditto marks (\" and fdo) were resolved to the unit printed above: \"bush\", \"lb\", and \"doz\" for eggs. Decimal points were lost in OCR and spaces are kept as printed. Corn and Beans ranges are shown as printed without a separator. Bran and Ship Stuff have no unit printed. The rest of the region is candidate announcements and is not a market report.",
+ "usage": {
+  "prompt_tokens": 5863,
+  "completion_tokens": 3390
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 16.97,
+ "cost": 0.00241786,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn87075147_18740917e1",
+ "extra": {},
+ "input": "ocr_text"
+}

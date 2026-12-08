@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.341 0.855 0.519 0.915\tL\tMARKET QUOTATIONS\tSioux City\t\tSioux City Cattle Stockers and feeders ... eggs\tSioux City is the first market listed in the paper's own MARKET QUOTATIONS column; treated as a nearby (local) market.\n\t\tCattle\tStockers and feeders\t2 75 to 3 25\t\tu\t1\n\t\tHogs\t\t295 to 305\t\tu\t1\n\t\tWheat\t\t48c to 50c\t\tu\t1\n\t\tCorn\t\t18c to 22c\t\tu\t1\n\t\tOats\t\t14c to 15c\t\tu\t1\n\t\tRye\t\t20c\t\tu\t1\n\t\tFlax\t\t75c\t\tu\t1\n\t\tHay\t\t50c to 60c\t\tu\t1\n\t\tButter\t\t10c to 15c\t\tu\t1\n\t\tEggs\t\t63\t\tu\t1\nR\t1\t0.341 0.915 0.519 0.960\tD\tMARKET QUOTATIONS\tChicago\t\t\nR\t1\t0.341 0.960 0.519 0.978\tD\tMARKET QUOTATIONS\tKansas City\t\t\nR\t1\t0.341 0.978 0.519 0.990\tD\tMARKET QUOTATIONS\tSouth Omaha\t\t\nR\t1\t0.341 0.990 0.519 1.0\tD\tMARKET QUOTATIONS\tMinneapolis\t\t\nN\tRegion also holds non-market matter (local items, 'Mississippi Rising Rapidly' flood news) and stray fragments of a neighbouring column; skipped. Sioux City cattle figure is garbled in the OCR ('3 275 to 325'), read as $2.75 to $3.25; hay second figure printed as '000', read as 60c; eggs figure ends the line ('eggs 63'), unit not printed.",
+ "usage": {
+  "prompt_tokens": 1814,
+  "completion_tokens": 6575,
+  "total_tokens": 8389,
+  "cost": 0.00204506,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00204506,
+   "upstream_inference_prompt_cost": 7.256e-05,
+   "upstream_inference_completions_cost": 0.0019725
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6063,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 19.34,
+ "cost": 0.00204506,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn95069778_18960528e1",
+ "extra": {},
+ "input": "ocr_text"
+}

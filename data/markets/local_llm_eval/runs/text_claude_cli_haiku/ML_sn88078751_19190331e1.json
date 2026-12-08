@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t5 8 5\nR\t5\t0.3 0.06 0.45 0.11\tD\tCHICAGO LIVE STOCK\tChicago\t\t\t\nR\t5\t0.3 0.115 0.464 0.26\tD\tCLEVELAND LIVE STOCK\tCleveland\t\t\t\nR\t5\t0.297 0.26 0.464 0.3\tD\tPITTSBURGH LIVE STOCK\tPittsburgh\t\t\t\nR\t5\t0.297 0.29 0.464 0.35\tL\tLOCAL PRODUCE\t\tThe following are prices paid by H. V. Smoot for farm produce, delivered at his warehouses\t\tLocal: prices paid for farm produce; town not printed in this OCR text\n\t\tEggs\tFresh\t3?c\t\tb\t1\n\t\tButter\tNo. 1 Country\t3?c\t\tb\t1\n\t\tButter\tNo. 2 Country\t27c\t\tb\t1\n\t\tHens\tHeavy\t2?c\t\tb\t1\n\t\tHens\tLight\t2?c\t\tb\t1\n\t\tChickens\tHeavy spring\t2?c\t\tb\t1\n\t\tChickens\tSmall spring\t26c\t\tb\t1\n\t\tRoosters\tOld\t1?c\t\tb\t1\n\t\tDucks\t\t2?c\t\tb\t1\n\t\tGeese\t\t20c\t\tb\t1\n\t\tTurkeys\t\t2?c\t\tb\t1\nN\tPage 8 (image 2) is a store retail ad, not a market report, so it was skipped. Chicago and Cleveland headings are garbled OCR; the Chicago and Cleveland readings are inferred from the surrounding text. Cleveland and Pittsburgh are not in the example city list but are major cities, so they are marked distant. Produce prices with ? have unreadable digits. The per-unit is not printed for any produce row.",
+ "usage": {
+  "prompt_tokens": 7507,
+  "completion_tokens": 10874
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 46.29,
+ "cost": 0.0056784999999999995,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn88078751_19190331e1",
+ "extra": {},
+ "input": "ocr_text"
+}

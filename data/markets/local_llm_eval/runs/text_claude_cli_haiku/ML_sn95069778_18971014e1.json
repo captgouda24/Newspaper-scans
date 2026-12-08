@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.477 0.64 0.672 0.70\tD\tMARKET QUOTATIONS\tChicago\t\t\t\nR\t1\t0.477 0.70 0.672 0.73\tD\tMARKET QUOTATIONS\tIndianapolis\t\t\tIndianapolis is not in the distant-city list but is a large market city outside the paper's area\nR\t1\t0.477 0.73 0.672 0.77\tD\tMARKET QUOTATIONS\tSt Louis\t\t\t\nR\t1\t0.477 0.77 0.672 0.81\tD\tMARKET QUOTATIONS\tCincinnati\t\t\t\nR\t1\t0.477 0.81 0.672 0.85\tD\tMARKET QUOTATIONS\tDetroit\t\t\t\nR\t1\t0.477 0.85 0.672 0.89\tD\tMARKET QUOTATIONS\tToledo\t\t\t\nR\t1\t0.477 0.89 0.672 0.93\tD\tMARKET QUOTATIONS\tMilwaukee\t\t\t\nR\t1\t0.477 0.93 0.672 0.96\tD\tMARKET QUOTATIONS\tBuffalo\t\t\t\nR\t1\t0.477 0.96 0.672 1.0\tD\tMARKET QUOTATIONS\tNew York\t\t\t\nN\tOnly one region (page 4) was supplied. It contains a wire-style list of big-city quotations with no local market. The bboxes are estimated. The text is not in a clear layout, so the bboxes for the city blocks are approximate. Other OCR fragments in the region are not market reports and were skipped.",
+ "usage": {
+  "prompt_tokens": 6546,
+  "completion_tokens": 2056
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 9.96,
+ "cost": 0.00188746,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn95069778_18971014e1",
+ "extra": {},
+ "input": "ocr_text"
+}

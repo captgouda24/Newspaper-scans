@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.104 0.428 0.245 0.895\tD\tTHE MARKETS.\tNew York\t\t\tNational market list: distant city, no rows transcribed\nR\t1\t0.104 0.428 0.245 0.895\tD\tCHICAGO.\tChicago\nR\t1\t0.104 0.428 0.245 0.895\tD\tCINCINNATI.\tCincinnati\nR\t1\t0.104 0.428 0.245 0.895\tD\tST. LOUIS.\tSt. Louis\nR\t1\t0.104 0.428 0.245 0.895\tD\tMILWAUKEE.\tMilwaukee\nR\t1\t0.104 0.428 0.245 0.895\tD\tDETROIT.\tDetroit\nR\t1\t0.104 0.428 0.245 0.895\tD\tTOLEDO.\tToledo\nR\t1\t0.104 0.428 0.245 0.895\tD\tCLEVELAND.\tCleveland\nR\t1\t0.104 0.428 0.245 0.895\tD\tBUFFALO.\tBuffalo\nR\t1\t0.104 0.428 0.245 0.895\tD\tEAST LIBERTY.\tEast Liberty\t\t\tPittsburgh-area stock yards; treated as distant because this region's paper town is not identified\nN\tEvery market report on this page is a distant city market, so no local rows were transcribed. The OCR for the market columns is very noisy, and the bboxes are estimates from the region box, not measured positions.",
+ "usage": {
+  "prompt_tokens": 8289,
+  "completion_tokens": 2242
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 10.93,
+ "cost": 0.00232906,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84038485_18750722e1",
+ "extra": {},
+ "input": "ocr_text"
+}

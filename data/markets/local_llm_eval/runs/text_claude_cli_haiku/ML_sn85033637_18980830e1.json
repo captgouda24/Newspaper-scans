@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t4 5\nR\t4\t0.548 0.63 0.712 0.957\tL\tHILLSDALE MARKETS.\tHillsdale\tCorrected every Monday\tCorrected every Monday by FrUbleAc Klnyon\tHeading names Hillsdale; wagon prices paid plus a retail section in the same report\n\tPrices paid for produce from wagons\tButter\t\t14@15\tper lb\tb\t1\n\tPrices paid for produce from wagons\tPotatoes\t\t?@80\tper bush\tb\t1\n\tPrices paid for produce from wagons\tEggs\t\t11\tper doz\tb\t1\n\tPrices paid for produce from wagons\tHoney\t\t10?\tper lb\tb\t1\n\tPrices paid for produce from wagons\tBeans\t\t80\tper bush\tb\t1\n\tPrices paid for produce from wagons\tCheese\t\t?\tper lb\tb\t0\n\tPrices paid for produce from wagons\tLard\t\t\tper lb\tb\t0\n\tDried fruit\tApples\tEvaporated\t8?\tper lb\tb\t1\n\tDried fruit\tApples\tQuartered\t8\tper lb\tb\t1\n\tDried fruit\tCherries\t\t?\tper lb\tb\t0\n\tDried fruit\tPeaches\t\t?\tper lb\tb\t0\n\tDried fruit\tGreen apples\t\t7?\tper bbl\tb\t1\n\tGrain\tCorn\tEar\t?\tper bush\tb\t0\n\tGrain\tCorn\tShelled\t35?\tper bush\tb\t1\n\tGrain\tOats\t\t?\tper bush\tb\t0\n\tGrain\tRye\t\t?\tper bush\tb\t0\n\tGrain\tWheat\tWhite, 58 lb test\t?\tper bush\tb\t0\n\tGrain\tWheat\tRed, 59 lb test\t\t\tb\t0\n\tHay\tHay\t\t?\tper ton\tb\t0\n\tSeed\tClover seed\t\t?\tper bush\tb\t0\n\tSeed\tTimothy seed\tselling\t1 60\tper bush\ts\t1\n\tRetail prices\tFlour\tFamily\t4 40?\tper bbl\tu\t1\n\tRetail prices\tFlour\tPatent\t4 ?\tper bbl\tu\t0\n\tRetail prices\tCorn meal\t\t100\tper cwt\tu\t1\nN\tImage 2 (page 5) is local news and ads, not a market report. Several prices are garbled in the OCR; decimal points are missing throughout the source text. \"Q\" after a price was read as \"@\" and \"Sfla\" as a doubtful \"?@\". The Lard row has a commodity but no price. Hay and Clover seed prices are too damaged to read. Corn meal \"100\" may have lost a decimal point.",
+ "usage": {
+  "prompt_tokens": 6950,
+  "completion_tokens": 6855
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 30.69,
+ "cost": 0.00436776,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85033637_18980830e1",
+ "extra": {},
+ "input": "ocr_text"
+}

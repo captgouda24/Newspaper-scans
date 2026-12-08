@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.80 0.27 0.941 0.31\tL\tCheese.\tWellington\t\tQuotation paragraph; no town named, treated as local (paper's own town). \"billing\" is OCR text; price \"lljc\" read as 11?c; side s assumed from \"billing\" vs \"buying\".\n\t\tCheese\tnaked\t10c\tc\tb\t1\n\t\tCheese\tboxed\t11?\tc\ts\t1\nR\t3\t0.80 0.33 0.941 0.43\tL\tGrain, Flour and Feed.\tWellington\t\tCorrected Weekly by H. B. Hagan\tOCR \"Cobrbctid Wibsxt bt H. B. Ha.an.tN\"; bbox estimated.\n\t\tGrain, Flour and Feed\tFlour\t1.25 2.50\tper sack (49 lbs)\tu\t1\n\t\tGrain, Flour and Feed\tBuckwheat flour\t2.5?\tper cwt\tu\t1\n\t\tGrain, Flour and Feed\tGraham flour\t3.50\tper cwt\tu\t1\n\t\tGrain, Flour and Feed\tCorn meal\t1.50\tper cwt\tu\t1\n\t\tGrain, Flour and Feed\tChop\t1.50\tper cwt\tu\t1\n\t\tGrain, Flour and Feed\tHickory nuts\t0.85 1.00\t\tu\t1\n\t\tGrain, Flour and Feed\tMiddlings\t1.50\tper cwt\tu\t1\n\t\tGrain, Flour and Feed\tShorts\t1.10\tper cwt\tu\t1\n\t\tGrain, Flour and Feed\tBran\t1.00\tper cwt\tu\t1\n\t\tGrain, Flour and Feed\tOil Meal\t1.50\tper cwt\tu\t1\n\t\tGrain, Flour and Feed\tClover Seed\t4.50 5.00\tper bush\tu\t1\n\t\tGrain, Flour and Feed\tTimothy Seed\t2.75 3.00\tper bush\tu\t1\n\t\tGrain, Flour and Feed\tCorn, shelled\t0.73 0.78\tper bush\tu\t1\n\t\tGrain, Flour and Feed\tCorn, in ear\t0.73 0.78\tper bush\tu\t1\n\t\tGrain, Flour and Feed\tOats\t0.40 0.45\tper bush\tu\t1\n\t\tGrain, Flour and Feed\tWheat\t1.22 1.30\tper bush\tu\t1\n\t\tGrain, Flour and Feed\tHay\t10.00 12.00\tper ton\tu\t1\nR\t3\t0.80 0.44 0.941 0.50\tL\tGeneral Produce.\tWellington\t\tBALDWIN. LiONPOn & Co.\tProduce prices; side not stated, so unspecified. bbox estimated.\n\t\tGeneral Produce\tButter, dairy\t0.25 0.27\tper lb\tu\t1\n\t\tGeneral Produce\tButter, creamery\t0.35 0.37\tper lb\tu\t1\n\t\tGeneral Produce\tChickens, dressed\t0.08 0.10\tper lb\tu\t1\n\t\tGeneral Produce\tEggs\t0.25 0.27\tper doz\tu\t1\n\t\tGeneral Produce\tBeef\t5.00 6.00\tper cwt\tu\t1\n\t\tGeneral Produce\tHam, smoked\t0.10\t\tu\t1\n\t\tGeneral Produce\tPotatoes\t1.00 1.20\tper bush\tu\t1\n\t\tGeneral Produce\tApples, green\t1.00 1.25\tper bush\tu\t1\n\t\tGeneral Produce\tApples, dried\t0.04\t\tu\t1\nN\tHay appears as \"nay\" and Apples \"per bnsb\" in the OCR; corrected to Hay and per bush. The \"Hickory nuts\" row is unusual in a grain list and is transcribed as printed. The Wellington ad and receipts table (cheese/butter, week ending Nov. 29) are not price reports and were skipped.",
+ "usage": {
+  "prompt_tokens": 6688,
+  "completion_tokens": 7124
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 32.86,
+ "cost": 0.00444986,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84028271_18811130e1",
+ "extra": {},
+ "input": "ocr_text"
+}

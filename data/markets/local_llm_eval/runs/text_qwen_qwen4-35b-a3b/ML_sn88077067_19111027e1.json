@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.78 0.746 0.941 0.870\tL\tCELINA MARKETS\tCelina, Ohio\t\tFurnished by Palmer & Miller (grain), The Model Milling Co. (hay), Frank Fischer (live stock), The J. A. Look Co. (poultry), Lauchlan & Mesarvey (produce)\tQuotations for the Celina market \"yesterday evening\"; OCR badly garbled, most prices illegible\n\tGrain\tWheat\t\t?\tper bushel\tu\t0\n\tGrain\tCorn\t\t?\tper 100 lbs\tu\t0\n\tGrain\tOats\t\t?\tper bushel\tu\t0\n\tGrain\tBarley\t\t1.00\tper bushel\tu\t0\n\tGrain\tRye\t\t8?\tper bushel\tu\t0\n\tSeed\tClover\t\t?\tper bushel\tu\t0\n\tSeed\tAlsike\t\t?\tper bushel\tu\t0\n\tSeed\tTimothy\t\t?\tper bushel\tu\t0\n\tHay\tNo. 1 timothy\t\t?\tper ton\tu\t0\n\tHay\tNo. 1 mixed\t\t15?\tper ton\tu\t0\n\tHay\tNo. 1 clover\t\t18?\tper ton\tu\t0\n\tLive stock\tCattle\t\t?\tper 100 lbs\tu\t0\n\tLive stock\tVeal calves\t\t?\tper 100 lbs\tu\t0\n\tLive stock\tHogs\t\t?\tper 100 lbs\tu\t0\n\tPoultry\tFowls\t\t7c\tper lb\tu\t1\n\tPoultry\tSpring chickens\t\t7½c\tper lb\tu\t1\n\tPoultry\tCocks\t\t?c\tper lb\tu\t0\n\tPoultry\tTurkey hens\t\t8c\tper lb\tu\t1\n\tPoultry\tToms\t\t6c\tper lb\tu\t1\n\tPoultry\tDucks\t\t?c\tper lb\tu\t0\n\tPoultry\tGeese\t\t?c\tper lb\tu\t0\n\tPoultry\tHides\tNo. 1\t8c\t\tu\t1\n\tProduce\tButter\t\t2?c\tper lb\tu\t0\n\tProduce\tEggs\t\t?4c\tper dozen\tu\t0\n\tProduce\tLard\t\t?c\tper lb\tu\t0\n\tProduce\tTallow\t\t?c\tper lb\tu\t0\n\tProduce\tPotatoes\tnew\t?c\tper bushel\tu\t0\nN\tHeading printed as \"CELINA MARKETS\" (OCR \"CELINA IIETS\"); sub-headings GRAIN, SEED, HAY, LIVE STOCK, POULTRY, PRODUCE. The line \"No. 1 hides 8c\" is printed inside the poultry list. Region also contains a \"MAN WITH TEAM AND WAGON WANTED\" help ad and probate notices (not market matter).",
+ "usage": {
+  "prompt_tokens": 1718,
+  "completion_tokens": 8636,
+  "total_tokens": 10354,
+  "cost": 0.00321204,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00321204,
+   "upstream_inference_prompt_cost": 0.00010308,
+   "upstream_inference_completions_cost": 0.00310896
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7969,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 36.67,
+ "cost": 0.00321204,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88077067_19111027e1",
+ "extra": {},
+ "input": "ocr_text"
+}

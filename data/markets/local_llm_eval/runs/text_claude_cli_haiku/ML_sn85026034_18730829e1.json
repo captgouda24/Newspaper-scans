@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.56 0.62 0.69 0.73\tL\tFINDLAY MARKETS.\tFindlay\tAugust 28, 1873\tJeffersonian Office\tFindlay is the paper's own town. Prices obtained the past week, prospects fair for this week.\n\t\tWheat\t\t?\t\tu\t0\n\t\tOats\t\t?\tcents\tu\t0\n\t\tfoitx\t\t?\tcents\tu\t0\n\t\tFutii eas\t\t?\tcents\tu\t0\n\t\tPotatoes\t\t40@?6\t\tu\t1\n\t\tApples\t\t?\tcents\tu\t0\n\t\tBeans\t\t?\t\tu\t0\n\t\tButter\t\t?\t\tu\t0\n\t\tEggs\t\t14\tcents\tu\t1\n\t\tLard\t\t7\tcents\tu\t1\n\t\tHay\t\t$12 00\tper ton\tu\t1\n\t\tBeeswax\t\t25\tcents\tu\t1\n\t\tTallow\t\t7\tcents\tu\t1\n\t\tHides\tgreen\t7\tcents\tu\t1\n\t\tBacon\tHams\t10\tcents\tu\t1\n\t\tBacon\tShoulders\t7\tcents\tu\t1\n\t\tSalt\t\t?\tbarrel\tu\t0\n\t\tWool\t\t?\t\tu\t0\nR\t3\t0.56 0.73 0.69 0.88\tD\tLIVE STOCK MARKETS.\tBuffalo\tAugust 27\t\t\nR\t3\t0.56 0.87 0.69 0.96\tD\t\tChicago\tAugust 27\t\t\nN\tFindlay list is heavily garbled. The wheat, oats, \"foitx\", \"Futii eas\", apple, bean, butter, salt and wool prices could not be read, so they are legible 0. \"Eggs\" is read from the OCR \"K;oa\", and \"Potatoes\" from \"INjTatoim\", by context. Shoulders per is cut off in the OCR (\"7 e\"), so I read it as cents. Image 2 and image 3 overlap image 1 and repeat the Buffalo and Chicago text. The Buffalo and Chicago live stock reports are distant and not transcribed. Ads on the page are skipped.",
+ "usage": {
+  "prompt_tokens": 8551,
+  "completion_tokens": 10656
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 46.55,
+ "cost": 0.00658846,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85026034_18730829e1",
+ "extra": {},
+ "input": "ocr_text"
+}

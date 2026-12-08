@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.341 0.73 0.519 0.84\tL\tMARKET QUOTATIONS\tSioux City\t\t\tSioux City treated as local: a stock-yard town and no distance cue, so unsure. Decimal points are lost in OCR, so prices are copied as printed digits.\n\tCattle\tCattle\tStockers and feeders\t3 275 to 325\t\t\t0\n\tHogs\tHogs\t\t295 to 305\t\t\t1\n\tGrain\tWheat\t\t48c to 50c\t\t\t1\n\tGrain\tCorn\t\t18c to 22c\t\t\t1\n\tGrain\tOats\t\t14c to 15c\t\t\t1\n\tGrain\tRye\t\t20c\t\t\t1\n\tGrain\tFlax\t\t75c\t\t\t1\n\tGrain\tHay\t\t50?to 000\t\t\t0\n\tDairy\tButter\t\t10c to 15c\t\t\t1\n\tDairy\tEggs\t\t63\t\t\t1\nR\t2\t0.341 0.82 0.519 0.90\tD\tChicago\tChicago\t\t\t\nR\t2\t0.341 0.90 0.519 0.93\tD\tKansas City\tKansas City\t\t\t\nR\t2\t0.341 0.93 0.519 0.96\tD\tSouth Omaha\tSouth Omaha\t\t\t\nR\t2\t0.341 0.96 0.519 1.0\tD\tMinneapolis\tMinneapolis\t\t\t\nN\tOCR fragments from the neighbouring Mississippi River article appear in the region and were skipped. The Sioux City row for cattle is unclear: the leading digit and decimal point are doubtful. The hay price is unreadable. No dates are printed in the market block.",
+ "usage": {
+  "prompt_tokens": 6046,
+  "completion_tokens": 4136
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 19.2,
+ "cost": 0.00282746,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn95069778_18960528e1",
+ "extra": {},
+ "input": "ocr_text"
+}

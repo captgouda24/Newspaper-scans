@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.545 0.64 0.705 0.875\tL\tBelding Market Quotations\tBelding\t\tFrank O'Bryon; butter and eggs by J. DeVlicper & Son\tHeading reads \"Balding Market Quotations\" in the OCR; the adjacent ad gives the town as Belding, Michigan, so recorded as local.\n\t\tButter Fat\t\t?00\t\tu\t0\n\t\tButter\t\t50\t\tu\t1\n\t\tEggs\t\t.40\t\tu\t1\n\t\tMeats\tHogs\talive\t1?-1?\t\tu\t0\n\t\tMeats\tHogs\tdressed\t18-19\t\tu\t1\n\t\tMeats\tBeef\talive\t6-11\t\tu\t1\n\t\tMeats\tVeal Calves\talive\t10-12\t\tu\t1\n\t\tMeats\tLambs\talive\t12-13\t\tu\t1\n\t\tMeats\tLive Hens\t\t22\t\tu\t1\n\t\tGrain Prices Paid Farmers\tWheat\tNo. 1 Red\t2.37\t\tu\t1\n\t\tGrain Prices Paid Farmers\tWheat\tNo. 2 White\t2.35\t\tu\t1\n\t\tGrain Prices Paid Farmers\tRye\t\t1.70\t\tu\t1\n\t\tGrain Prices Paid Farmers\tOats\t\t.75\t\tu\t1\n\t\tGrain Prices Paid Farmers\tBeans\t\t5.00\t\tu\t1\n\t\tHay and Straw\tHay\t\t1.90\t\tu\t1\n\t\tHay and Straw\tStraw\t\t.90\t\tu\t1\n\t\tFeeds\tBran\t\t3.75\tper cwt\tu\t1\n\t\tFeeds\tMiddlings\t\t4.00\tper cwt\tu\t1\n\t\tFeeds\tCornmeal\t\t4.50\tper cwt\tu\t1\n\t\tFeeds\tCorn and oats\t\t4.50\tper cwt\tu\t1\n\t\tFeeds\tGround Oats\t\t4.50\t\tu\t1\nN\tRegion also contains a patent-medicine ad (Camp's Blood Purifier) above and a business-school ad below; neither is a market report.\nN\tButter Fat price is illegible in the OCR (only \".00\" survives) and the \"Hogs, alive\" price is garbled (\"1VA-1VA\"); both left unread rather than guessed.\nN\tSection heading OCR'd as \"HUAIN CRICKS CAII) FARMERS\", read as \"GRAIN PRICES PAID FARMERS\"; \"Cornmean\" read as Cornmeal; \"Ejrps\" as Eggs; \"Ilojrs dressed\" as Hogs dressed.",
+ "usage": {
+  "prompt_tokens": 1564,
+  "completion_tokens": 5388,
+  "total_tokens": 6952,
+  "cost": 0.00167896,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00167896,
+   "upstream_inference_prompt_cost": 6.256e-05,
+   "upstream_inference_completions_cost": 0.0016164
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4756,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 14.53,
+ "cost": 0.00167896,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn96076642_19200825e1",
+ "extra": {},
+ "input": "ocr_text"
+}

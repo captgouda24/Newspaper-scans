@@ -1,0 +1,48 @@
+{
+ "ok": true,
+ "text": "P\t2 6\nR\t2\t0.349 0.483 0.483 0.178\tL\tEMPORIA MARKETS.\tEMPORIA, August 28, 1879.\tNote: The market is in Emporia, Kansas, which is a local market.\nR\t2\t0.349 0.342 0.582 0.803\tD\tCHICAGO GRAIN\tChicago\t\t\t\nR\t2\t0.546 0.013 0.68 0.222\tD\tCHICAGO GRAIN\tChicago\t\t\t\nR\t2\t0.35 0.038 0.483 0.457\tL\tEMPORIA MARKETS.\tEMPORIA, August 28, 1879.\tNote: The market is in Emporia, Kansas, which is a local market.\nR\t2\t0.35 0.038 0.483 0.457\tL\tEMPORIA MARKETS.\tEMPORIA, August 28, 1879.\tNote: The",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 4507,
+  "completion_tokens": 264
+ },
+ "finish": "loop",
+ "seconds": 77.4,
+ "ttft_s": 24.7,
+ "prefill_tok_s": 182.8,
+ "decode_tok_s": 4.98,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "id": "ML_sn82016419_18790829e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   763,
+   1208
+  ],
+  [
+   636,
+   1500
+  ],
+  [
+   763,
+   1418
+  ],
+  [
+   399,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 6.5,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 1.5
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1 1\nR\t1\t0.057 0.845 0.235 0.975\tL\tMarket Report for Today.\t\t\tHeading names no town; OCR text is the paper's local price list, assumed local (Broken Bow area). Market place not printed.\t\n\tWheat\t\t$.50\t\tu\t1\n\tBarley\t\t30\t\tu\t1\n\tOats\t\t32\t\tu\t1\n\tCorn\t\t.42\t\tu\t1\n\tButter\t\t12\t\tu\t1\n\tEggs\t\t15\t\tu\t1\n\tPotatoes\t\t1.00\tper bushel\tu\t1\n\tOnions\t\t1.00\tper bushel\tu\t1\n\tChickens\t\t.01\tper pound\tu\t0\n\tHogs\t\t5.60\t\tu\t1\n\tCows\t\t2.00 to ?.50\t\tu\t1\n\tSteers\t\t3.51 @ 4.00\t\tu\t1\n\tTurkeys\t\t?5\tper pound\tu\t0\n\tStraw\t\t.10\tper cwt\tu\t1\n\tHay\tNew\t4.?\tper ton\tu\t0\nN\tRye has no printed price. \"llnMer\" and \"EKBB\" read as Butter and Eggs. Cows, Turkeys and Hay prices have unclear digits. Image 2 is an article and an ad, not a market report.",
+ "usage": {
+  "prompt_tokens": 6441,
+  "completion_tokens": 3490
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 17.32,
+ "cost": 0.00258346,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn94055463_19011024e1",
+ "extra": {},
+ "input": "ocr_text"
+}

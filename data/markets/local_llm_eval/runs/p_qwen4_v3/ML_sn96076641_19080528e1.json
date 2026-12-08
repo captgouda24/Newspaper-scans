@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 2 8 2\nR\t8\t0.05 0.04 0.20 0.17\tL\tBELDING MARKETS\tBelding\tCorrected each week on Thursday morning at 10 o'clock.\t\t\n\t\tWheat-red\t\t99\t\tu\t1\n\t\tWheat-white\t\t99\t\tu\t1\n\t\tCorn\t\t76\t\tu\t1\n\t\tOats\t\t55\t\tu\t1\n\t\tFlour\t\t2 50\tper cwt\tu\t1\n\t\tBeans\t\t2 50\t\tu\t1\n\t\tHay\tbaled\t14 00\tper ton\tu\t1\n\t\tPotatoes\t\t55\t\tu\t1\n\t\tButter\t\t14\t\tu\t1\n\t\tEggs\t\t14\t\tu\t1\n\t\tApples\t\t50\tper bushel\tu\t1\n\t\tChickens-live\t\t07@08\t\tu\t1\n\t\tDressed Chickens\t\t10\t\tu\t1\n\t\tCattle-live\t\t2 50@4 00\t\tu\t1\n\t\tCattle-dressed\t\t5 00@6 00\t\tu\t1\n\t\tHogs-alive\t\t4 00\t\tu\t1\n\t\tHogs-dressed\t\t5 00@5 50\t\tu\t1\n\t\tHides\t\t4½\t\tu\t1\nR\t2\t0.55 0.32 0.70 0.53\tD\tTHE MARKETS.\tDetroit\t\t\t\nR\t2\t0.546 0.388 0.706 0.56\tD\tEast Buffalo.\tEast Buffalo\t\t\t\nR\t2\t0.546 0.56 0.706 0.737\tD\tGrain, Etc.\tDetroit\t\t\t\nN\tThe \"THE MARKETS\" column (images 1,2,4) reports Detroit cattle and grain and East Buffalo live stock, i.e. big-city/distant markets, so rows omitted; only the Belding (paper's town) table is local.",
+ "usage": {
+  "prompt_tokens": 5633,
+  "completion_tokens": 4634,
+  "total_tokens": 10267,
+  "cost": 0.00200622,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00200622,
+   "upstream_inference_prompt_cost": 0.00033798,
+   "upstream_inference_completions_cost": 0.00166824
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4139,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 28.66,
+ "cost": 0.00200622,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn96076641_19080528e1",
+ "extra": {},
+ "prompt": "v3",
+ "per_zoom": false
+}

@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.29 0.53 0.454 0.64\tL\tMARKET REPORT\tLogan\tMay 21, 1908\tPrices Paid by Logan Merchants,\tLocal: Logan is the paper's own town. Ditto mark on \"Live\" read as Chickens. Units not printed.\n\t\tButter\t\t10c\t\tb\t1\n\t\tPotatoes\t\t80c\t\tb\t1\n\t\tDressed Chickens\t\t12c\t\tb\t1\n\t\tLive Chickens\t\t9c\t\tb\t1\n\t\tEggs\t\t14c\t\tb\t1\n\t\tWheat flour\t\t\t \tb\t0\n\t\tCorn\t\t83c\t\tb\t1\n\t\tOats\t\t65c\t\tb\t1\n\t\tTimothy hay\tNo. 1\t8.00\t\tb\t1\n\t\tMixed hay\t\t7.00\t\tb\t1\n\t\tStraw\t\t5.00\t\tb\t1\n\t\tHogs\t\t4? to 5c\t\tb\t1\n\t\tDressed hogs\t\t?\t\tb\t0\n\t\tSteers\t\t4? to 5\t\tb\t1\n\t\tHeifers\t\t4 to 5\t\tb\t1\n\t\tCows\t\t?c to 4c\t\tb\t1\n\t\tBulls\t\t?? to 4\t\tb\t0\n\t\tCalves\t\t4 to 5c\t\tb\t1\n\t\tLambs\t\t?\t\tb\t0\nN\tWheat flour has no price printed. Several prices are garbled in OCR (\"44\" likely 4 with a fraction, \"8c\" for Cows, \"8oto 4\" for Bulls, \"Qo\" and \"Go\" for Dressed hogs and Lambs). No per-unit is printed for any row.",
+ "usage": {
+  "prompt_tokens": 5910,
+  "completion_tokens": 3389
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 15.89,
+ "cost": 0.00242676,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85038120_19080521e1",
+ "extra": {},
+ "input": "ocr_text"
+}

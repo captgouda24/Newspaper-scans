@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t2\t0.67 0.13 0.83 0.27\tD\tMARKET QUOTATIONS — LIVE STOCK — DETROIT\tDetroit\t\tMarket Quotations\tDistant big-city live-stock report (receipts and prices); no rows transcribed.\nR\t3\t0.67 0.27 0.83 0.49\tD\tMARKET QUOTATIONS — LIVE STOCK — EAST BUFFALO\tBuffalo\t\tMarket Quotations\tDistant big-city live-stock report; no rows transcribed.\nR\t4\t0.67 0.50 0.83 0.68\tD\tMARKET QUOTATIONS — GRAIN, ETC. — DETROIT\tDetroit\t\tMarket Quotations\tDistant big-city grain, hay, flour and feed report; no rows transcribed.\nR\t4 5\t0.67 0.68 0.83 0.95\tD\tMARKET QUOTATIONS — GENERAL MARKETS\tDetroit\t\tMarket Quotations\tProduce list (strawberries, pineapples, oranges, etc.) under the same Detroit quotations; city not named in the region, taken as the same distant market.\nN\tNo local (home-town) market report appears in any of the supplied regions; the only market matter is the \"MARKET QUOTATIONS\" column of Detroit and East Buffalo reports, all recorded as distant.\nN\tImages 1 and 5 repeat the same \"General Markets\" produce list already covered by image 4 (overlapping region boxes); no separate report.\nN\tSkipped as non-market: story text fragments and patent-medicine ads (Adsorbine, Daisy Fly Killer) interleaved in the OCR of images 1-5.",
+ "usage": {
+  "prompt_tokens": 5212,
+  "completion_tokens": 2135,
+  "total_tokens": 7347,
+  "cost": 0.00084898,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00084898,
+   "upstream_inference_prompt_cost": 0.00020848,
+   "upstream_inference_completions_cost": 0.0006405
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1731,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 7.31,
+ "cost": 0.00084898,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn98066406_19160525e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,64 @@
+{
+ "ok": true,
+ "text": "P\t3 6\nR\t3\t0.292 0.441 0.579 0.703\tL\tCHICAGO MARKET.\tChicago\tOct. 15.\tChicago Market\nR\t3\t0.292 0.611 0.453 0.861\tL\tCHICAGO MARKET.\tChicago\tOct. 15.\tChicago Market\nR\t3\t0.42 0.0 0.58 0.22\tD\tKANSAS CITY GRAIN.\tKansas City\tOct. 15.\tKansas City Grain\nR\t3\t0.447 0.752 0.55 0.956\tL\tWICHITA MARKETS.\tWichita\tOct. 15.\tWichita Markets\nR\t3\t0.29 0.03 0.46 0.63\tL\tCHICAGO MARKET.\tChicago\tOct. 15.\tChicago Market\nR\t3\t0.43 0.16 0.57 0.48\tL\tCHICAGO MARKET.\tChicago\tOct. 15.\tChicago Market\nR\t3\t0.43 0.6 0.57 0.76\tL\tWICHITA MARKETS.\tWichita\tOct. 15.\tWichita Markets\nR\t3\t0.43 0.72 0.57 0.87\tL\tCAMPBELL PRODUCE CO.\tCampbell Produce Co.\tOct. 15.\tCampbell Produce Co.\nR\t3\t0.43 0.75 0.57 0.87\tL\tCAMPBELL PRODUCE CO.\tCampbell Produce Co.\tOct. 15.\tCampbell Produce Co.\nR\t3\t0.43 ",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 4633,
+  "completion_tokens": 440
+ },
+ "finish": "loop",
+ "seconds": 103.0,
+ "ttft_s": 24.7,
+ "prefill_tok_s": 187.8,
+ "decode_tok_s": 5.6,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "id": "ML_sn82014635_18941016e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   609,
+   737
+  ],
+  [
+   467,
+   962
+  ],
+  [
+   496,
+   905
+  ],
+  [
+   414,
+   1086
+  ],
+  [
+   309,
+   1452
+  ],
+  [
+   384,
+   1168
+  ],
+  [
+   544,
+   826
+  ],
+  [
+   562,
+   800
+  ]
+ ],
+ "rss_peak_gb": 6.5,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 450000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 1.6
+ }
+}

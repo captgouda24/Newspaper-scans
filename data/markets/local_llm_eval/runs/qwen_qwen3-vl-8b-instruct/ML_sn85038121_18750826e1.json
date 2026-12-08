@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.715 0.017 0.869 0.368\tD\tCHICAGO GRAIN\tChicago\t\t\t\nR\t2\t0.72 0.098 0.855 0.405\tD\tCHICAGO GRAIN\tChicago\t\t\t\nR\t2\t0.6 0.755 0.756 1.0\tD\tCINNINNATI GRAIN\tCincinnati\tAug. 21.\t\t\n\t\tCATTLE\t\t2 1/4c to 3 1/4c\tper lb\ts\t1\n\t\tHOGS\t\t10c per hundred\tper hundred\ts\t1\n\t\tSHEEP\t\t3c to 4 1/2c\tper lb\ts\t1\n\t\tLAMBS\t\t4c to 5 1/2c\tper lb\ts\t1\nN\tNo local market reports found.",
+ "usage": {
+  "prompt_tokens": 3443,
+  "completion_tokens": 219,
+  "total_tokens": 3662,
+  "cost": 0.00093348,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00093348,
+   "upstream_inference_prompt_cost": 0.00076923,
+   "upstream_inference_completions_cost": 0.00016425
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 6.53,
+ "cost": 0.00093348,
+ "error": null,
+ "model": "qwen/qwen3-vl-8b-instruct",
+ "id": "ML_sn85038121_18750826e1",
+ "extra": {}
+}

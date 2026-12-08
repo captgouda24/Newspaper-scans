@@ -1,11 +1,11 @@
 {
- "ok": false,
- "text": "",
+ "ok": true,
+ "text": "P\t2 4\nR\t2\t0.18 0.40 0.35 0.68\tL\tTHE MARKETS.\tNapoleon, Ohio\tMay 30, 1888\tCorrected weekly by A. Bradtel; meats by John Dlamant; flour, feed and grain by J. Koller; second list by R. H. Vocki Bros.\tLocal town market list; OCR badly garbled, many prices unreadable\n\tProvision Market\tApples\tgreen\t1 00\t\tu\t1\n\tProvision Market\tApples\tdried\t18\tper lb\tu\t1\n\tProvision Market\tEggs\tbest\t12\tper dozen\tu\t1\n\tProvision Market\tOnions\tnew\t75\tper bushel\tu\t1\n\tProvision Market\tBeans\t\t?\tper bu\tu\t0\n\tMeat Market\tSmoked Bacon\t\t10\t\tu\t1\n\tMeat Market\tChickens\tlive\t?\t\tu\t0\n\tMeat Market\tChickens\tdressed\t?\t\tu\t0\n\tMeat Market\tSpring Lambs\t\t?\tper head\tu\t0\n\tFlour, Feed and Grain\tWheat\tNo. 2 red\t84\t\tu\t1\n\tFlour, Feed and Grain\tRye\t\t?\t\tu\t0\n\tFlour, Feed and Grain\tCorn\tnew\t30 75\tper cwt\tu\t0\n\tFlour, Feed and Grain\tFlour\tRoller's No. 1\t?\tper sack\tu\t0\n\tFlour, Feed and Grain\tFlour\tRoller's No. 2\t1 00\tper sack\tu\t0\n\tFlour, Feed and Grain\tFlour\tRoller's No. 3\t75\tper sack\tu\t0\n\tFlour, Feed and Grain\tCorn and Oats Chop\t\t1 10\tper cwt\tu\t1\n\tFlour, Feed and Grain\tSalt\t\t90\tper bbl\tu\t1\n\tFlour, Feed and Grain\tWater Lime\t\t1 35\t\tu\t1\n\tFlour, Feed and Grain\tKalsene Plaster\t\t2 50\t\tu\t1\n\tFlour, Feed and Grain\tPlaster Hair\t\t? 30\tper bu\tu\t0\n\tFlour, Feed and Grain\tWheat\tNo. 2\t?\t\tu\t0\n\tFlour, Feed and Grain\tRye and Oats\t\t60 30\t\tu\t0\n\tFlour, Feed and Grain\tFlour\tNapoleon Mills, Gem\t? 80\t\tu\t0\n\tFlour, Feed and Grain\tMeal\tNapoleon Mills, Gem\t? 20\tper sack\tu\t0\n\tFlour, Feed and Grain\tBolted Meal\t\t40\tper sack\tu\t1\n\tFlour, Feed and Grain\tOats and Corn Chop\t\t1 10\tper cwt\tu\t1\n\tFlour, Feed and Grain\tMichigan Salt\t\t90\tper bbl\tu\t1\n\tFlour, Feed and Grain\tCement\t\t1 85\tper bbl\tu\t1\n\tFlour, Feed and Grain\tPlaster\t\t2 70\t\tu\t1\nN\tReport spans images 2 and 4 (overlapping regions of page 5); rows from the overlap counted once. Four correctors named in one report: provisions (A. Bradtel), meats (John Dlamant), flour/feed/grain (J. Koller), and a second list by R. H. Vocki Bros. Corn line reads \"30 75\" in OCR - possibly two separate prices, marked illegible. Lines with no readable price (Beeswax, Butter, Hay?, Salt coarse per lb, Flour extra/Table, Hides green, Sheep pelts, Corn beef, Clover Seed, Blacksmith per cwt, Screenings chopper, Buckwheat, Buckwheat bran, Buckwheat flour, Genoa lime, Hair per bu) omitted. Image 1 (p. 3) is a grocer's/brickmaker's ad saying \"Paid for Country Produce\" but lists no prices. Image 3 (p. 10) is a tariff article citing New York wheat/corn prices, not a market report.",
  "usage": {
   "prompt_tokens": 3466,
-  "completion_tokens": 16000,
-  "total_tokens": 19466,
-  "cost": 0.00596796,
+  "completion_tokens": 15008,
+  "total_tokens": 18474,
+  "cost": 0.00561084,
   "is_byok": false,
   "prompt_tokens_details": {
    "cached_tokens": 0,
@@ -14,21 +14,21 @@
    "video_tokens": 0
   },
   "cost_details": {
-   "upstream_inference_cost": 0.00596796,
+   "upstream_inference_cost": 0.00561084,
    "upstream_inference_prompt_cost": 0.00020796,
-   "upstream_inference_completions_cost": 0.00576
+   "upstream_inference_completions_cost": 0.00540288
   },
   "completion_tokens_details": {
-   "reasoning_tokens": 16000,
+   "reasoning_tokens": 14048,
    "image_tokens": 0,
    "audio_tokens": 0
   }
  },
- "provider": "Makora",
- "finish": "length",
- "seconds": 61.44,
- "cost": 0.00596796,
- "error": "empty reply",
+ "provider": "Morph",
+ "finish": "stop",
+ "seconds": 132.42,
+ "cost": 0.00561084,
+ "error": null,
  "model": "qwen/qwen4-35b-a3b",
  "id": "ML_sn84028296_18880531e1",
  "extra": {},

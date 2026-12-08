@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 4 3\nR\t3\t0.126 0.72 0.26 0.97\tL\tINDEPENDENCE MARKETS,\tIndependence\t\t\tHeading and sub-sections OCR'd from two overlapping regions on page 3, merged into one report. Bbox estimated. No date or \"corrected\" line printed.\n\t\tWheat\t\t90\t\tu\t1\n\t\tCorn\t\t50\tper 70lbs\tu\t1\n\t\tOats\t\t.50\t\tu\t1\n\t\tBarley\t\t50@.75\t\tu\t1\n\t\tRye\t\t55\t\tu\t1\n\t\tTimothy seed\t\t2.00\t\tu\t1\n\t\tClover seed\t\t?.00@7.50\t\tu\t1\n\t\tWool\tFleece washed\t.30@.40\t\tu\t1\n\t\tWool\tUnwashed\t25\t\tu\t1\n\t\tLive cattle\t\t4.50@5.00\t\tu\t1\n\t\tLive hogs\t\t5.75@?.00\t\tu\t0\n\t\tHides\tPelts\t0?\t\tu\t0\n\t\tHides\tFlint\t12?-.1?\t\tu\t0\n\t\tHides\tSalted\t07?\t\tu\t0\n\t\tHides\tDeacon skins\t30@.50\t\tu\t1\n\t\tPotatoes\t\t.40\t\tu\t1\nN\tPage 3 (regions 1 and 3) holds the Independence market report. Rows are under the sub-section headings GRAIN AND SEEDS, WOOL, LIVE STOCK, AND HIDES, and PROVISIONS. Corn \"SO\" was read as 50 (S for 5, O for 0). Wheat \"90\" is followed by a truncated \"®\" with no second value. Oats \".SO\" was read as .50. Clover \"«.00f.7.50\" is doubtful at its start. Live hogs and the three hide rows (Pelts, Flint, Salted) have garbled price digits, so they are marked illegible. Green hides has no legible price and is omitted. The FLOUR AND FEED section has labels only, with no legible prices, so it has no rows. Most PROVISIONS items (beans, tallow, lard, chickens, butter, eggs) have no legible prices. The LUMBER MARKET list has a price column in the OCR (for example \"$60 00\", \"45 00\", \"38 00\", \"17 00\"), but it is interleaved with the neighbouring Osgood and Woods ads and with item names, so no price can be assigned to an item with confidence. None are transcribed. Page 4 (grocery ad, railroad notice, horse sale) is not a market report.",
+ "usage": {
+  "prompt_tokens": 8936,
+  "completion_tokens": 8493
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 38.66,
+ "cost": 0.00558396,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84027186_18750820e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.42 0.15 0.68 0.32\tL\tLOCAL MARKETS\tAlma\t\tThe following market quotations are corrected every Thursday morning\t\n\tGRAIN\tWheat\tNo. 1 white\t88c\tper bu\tu\t1\n\tGRAIN\tWheat\tNo. 2 red\t\t\tu\t0\n\tGRAIN\tOats\told or new\t46c\t\tu\t1\n\tGRAIN\tShelled corn\t\t70c\t\tu\t1\n\tGRAIN\tBeans\tChoice\t$2.00\tper bu\tu\t1\n\tGRAIN\tRed Kidney Beans\t\t$3.50\t\tu\t1\n\tGRAIN\tRye\t\t92c\t\tu\t1\n\tGRAIN\tBuckwheat\t\t$3.00\tper 100 lbs\tu\t1\n\tGRAIN\tBarley\t\t$1.85\tper 100 lbs\tu\t1\n\tGRAIN\tEar corn\t\t82c\tper bu\tu\t1\n\tHAY\tHay\tNo. 1 Timothy, baled\t$16.60 and up\t\tu\t1\n\tHAY\tHay\tLight mixed\t$13.75\t\tu\t1\n\tHAY\tHay\tClover No. 1\t$13.50\tper ton\tu\t1\n\tHAY\tStraw\tbaled\t$4.00\t\tu\t1\n\tHAY\tMillet\t\t$1.90\t\tu\t1\n\tCLOVER SEED\tClover seed\tJune\t$11.00\tper bushel\tu\t1\n\tCLOVER SEED\tClover seed\tAlsike\t$9.00\tper bushel\tu\t1\n\tCLOVER SEED\tClover seed\tMammoth\t$11.00\tper bushel\tu\t1\n\tCLOVER SEED\tClover seed\tNo. 1 prime\t9.00\tper bu\tu\t1\n\tCLOVER SEED\tTimothy seed\tstrictly prime\t$0.75\t\tu\t1\n\tLIVE STOCK\tHogs\t\t$0.50\tper cwt\tu\t1\n\tLIVE STOCK\tBeef cattle\t\t$3.00 $4.25\tper cwt\tu\t1\n\tLIVE STOCK\tSheep\t\t$3.00\tper cwt\tu\t1\n\tLIVE STOCK\tLambs\t\t$4.50 to $5.00\tper cwt\tu\t1\n\tLIVE STOCK\tVeal calves\t\t$7.00\t\tu\t1\n\tDRESSED MEATS\tBeef\t\t6c 8c\tper pound\tu\t1\n\tDRESSED MEATS\tHogs\t\t$8.00\tper cwt\tu\t1\n\tDRESSED MEATS\tMutton\t\t5c\tper pound\tu\t1\n\tDRESSED MEATS\tVeal calves\t\t10c\tper pound\tu\t1\n\tPOULTRY, HIDES, ETC.\tHens\t\t8c\t\tu\t1\n\tPOULTRY, HIDES, ETC.\tBroilers\t\t9c\tper pound\tu\t1\n\tPOULTRY, HIDES, ETC.\tBeef hides\t\t7c\tper pound\tu\t1\n\tPOULTRY, HIDES, ETC.\tHorse hides\t\t$2 $3.00\t\tu\t1\n\tPOULTRY, HIDES, ETC.\tDeacon skins\t\t25c\t\tu\t1\n\tPOULTRY, HIDES, ETC.\tCalf skins\t\t10c\tper pound\tu\t1\n\tPOULTRY, HIDES, ETC.\tTallow\t\t4c\tper pound\tu\t1\n\tPRODUCE\tButter\t\t27c\tper pound\tu\t1\n\tPRODUCE\tEggs\t\t24c\tper dozen\tu\t1\nN\tImage 1 is a county board / poor-farm report (appropriations, crop values of the poor farm) - not a market report, skipped. Market list is headed 'THE ALMA RECORD / LOCAL MARKETS', corrected weekly by the paper in Alma. OCR doubts: wheat 'No. 2 red' price lost in OCR (row kept, legible 0); 'Rye D2o' read as 92c; 'Ear Oorn S2o' read as 82c; 'Hogs $0.50 per cwt' and 'No. 1 Timothy $16.60 and up' copied as printed though they look like misreads; 'Beef Gc 8c per pound' and 'Horse Hides $2 3.00' printed as ranges without a visible @.",
+ "usage": {
+  "prompt_tokens": 2813,
+  "completion_tokens": 6592,
+  "total_tokens": 9405,
+  "cost": 0.0025419,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0025419,
+   "upstream_inference_prompt_cost": 0.00016878,
+   "upstream_inference_completions_cost": 0.00237312
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5545,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 27.79,
+ "cost": 0.0025419,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038709_19111019e1",
+ "extra": {},
+ "input": "ocr_text"
+}

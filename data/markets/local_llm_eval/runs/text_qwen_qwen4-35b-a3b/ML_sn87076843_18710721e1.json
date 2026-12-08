@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.245 0.90 0.397 1.0\tL\tPERRYSBURG MARKET.\tPerrysburg\tJuly 21, 1870.\t[CORRECTED PERRYSBURG WEEKLY BY F. R. MARKET. MILLER & CO.]\tPerrysburg is the paper's own town; a dealer's weekly produce list; OCR of the list is badly garbled.\n\t\t?\t\t?\tper barrel\tu\t0\n\t\tCorn in Ear\t\t1 15@ 1 00\tlbs\tu\t1\n\t\tOats\t\t66\t\tu\t1\n\t\tRye\tgood\t81\t\tu\t0\n\t\tWheat\t\t1 24@ 1 36\tper bushel\tu\t1\n\t\tShelled Corn\t\t80@?\t\tu\t0\n\t\tButter\t\t20@25\tper lb\tu\t1\n\t\tEggs\t\t18@20\tper do.\tu\t1\n\t\t?\t\t22@25\tper lb\tu\t0\n\t\tPotatoes\t\t?\tper bushel\tu\t0\n\t\tSalt\t\t2 50\tper barrel\tu\t1\n\t\tWool\t\t30@40\tper lb\tu\t1\n\t\tHides and skins\tGreen hide\t\t?\t\tu\t0\n\t\tHides and skins\tCalf\t\t?\tdo\tu\t0\n\t\tHides and skins\tSalted cured\t\t?\tdo\tu\t0\nN\tThe region also holds a convention report, an obituary (David Davenport) and fragments of a knit-goods advertisement; these are not market matter and were skipped. The first list line (\"rmn- ouut'i au n oerrel\") and the lines for the ? commodity, potatoes, shelled corn and hides are almost illegible in the OCR, so their prices are given as ? with legible 0; no figures were guessed.",
+ "usage": {
+  "prompt_tokens": 1673,
+  "completion_tokens": 15231,
+  "total_tokens": 16904,
+  "cost": 0.00558354,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00558354,
+   "upstream_inference_prompt_cost": 0.00010038,
+   "upstream_inference_completions_cost": 0.00548316
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14782,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 45.54,
+ "cost": 0.00558354,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87076843_18710721e1",
+ "extra": {},
+ "input": "ocr_text"
+}

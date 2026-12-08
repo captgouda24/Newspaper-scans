@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t1\t0.132 0.719 0.269 0.928\tL\tOSKALOOSA MARKETS.\tOskaloosa\tCorrected Wednesday\t\t\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\nR\t2\t0.034 0.498 0.172 0.711\tD\tCHICAGO GRAIN\tChicago\t\t\t\nAn issue with no market report: only the P line (and N if useful).",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 4144,
+  "completion_tokens": 129
+ },
+ "finish": "stop",
+ "seconds": 50.7,
+ "ttft_s": 27.1,
+ "prefill_tok_s": 152.8,
+ "decode_tok_s": 5.42,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "id": "ML_sn82016419_18760616e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   776,
+   1417
+  ],
+  [
+   773,
+   1422
+  ],
+  [
+   774,
+   1418
+  ]
+ ],
+ "rss_peak_gb": 6.32,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 1.5
+ }
+}

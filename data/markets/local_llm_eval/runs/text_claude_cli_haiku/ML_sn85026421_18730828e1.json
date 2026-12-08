@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3\t0.47 0.67 0.608 0.80\tL\tMARKETS.\tChase, Mich.\tAug. 28th, 1873\tChase, Micn.Aug. 28ih, 1873.\tSame report appears in images 1 and 2; transcribed once. Chase, Mich. is a small Michigan town, so local. Heading and place name are OCR-corrected.\n\t\tFlour\t\t$9 50\t\tu\t1\n\t\tWheat\t\t1 75\t\tu\t1\n\t\tCorn\t\t70\t\tu\t1\n\t\tBarley\t\t8090\t\tu\t1\t\n\t\tRye\t\t80\t\tu\t1\n\t\tOats\t\t40\t\tu\t1\n\t\tPotatoes\t\t?2?\t\tu\t0\n\t\tClover Seed\t\t$?6 25\t\tu\t1\n\t\tTimothy Seed\t\t4 50\t\tu\t1\n\t\tApples\tGreen\t?1 00\t\tu\t1\n\t\tApples\tDried\t10c\t\tu\t1\n\t\tPork\t\t$19\tLbl\tu\t1\n\t\tButter\t\t20\t\tu\t1\n\t\tEggs\t\t18\t\tu\t1\n\t\tShoulders\t\t12\t\tu\t1\n\t\tMaple Sugar\t\t12\t\tu\t1\n\t\tLard\t\t14\t\tu\t1\n\t\tTallow\t\t10\t\tu\t1\n\t\tFeathers\t\t1 25\t\tu\t1\n\t\tPeed\t\trco\t\tu\t0\n\t\tHay\t\t$20\t\tu\t1\n\t\tHides\t\t5C\t\tu\t1\n\t\tBeans\t\t$2 75\t\tu\t1\n\t\tCranberries\t\t12\tquart\tu\t1\n\t\tOnions\t\t1 50\t\tu\t1\n\t\tSheep\t\t2 254 00\t\tu\t1\nN\tSeveral OCR errors: \"Barley\" 8090 has no separator (likely 80@90). \"Peed\" commodity and its price \"rco\" are unreadable. \"Sheep\" row is a guess from \"Shmcsi\" and its price \"2 254 00\" appears to be two prices with the separator lost. Cranberries \"12)o\" is read as 12 with the stray characters dropped. Pork unit \"Lbl\" is printed as such. Potatoes and Apples prices have doubtful digits marked ?.",
+ "usage": {
+  "prompt_tokens": 6299,
+  "completion_tokens": 6749
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 30.03,
+ "cost": 0.00418456,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85026421_18730828e1",
+ "extra": {},
+ "input": "ocr_text"
+}

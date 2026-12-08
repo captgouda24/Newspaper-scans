@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1 2 7 8\nR\t1\t0.746 0.56 0.925 0.70\tD\tCHICAGO MARKETS.\tChicago\tAug. 24\t\tGrain market, distant city\nR\t1\t0.746 0.71 0.925 0.79\tL\tSouth Omaha Live Stock.\tSouth Omaha\tAug. 24\t\tStock-yard report from South Omaha, a stock-yard town near the paper's area, so treated as local. Heading OCR read as \"Souf'i Omaha Live Stoek\"\n\t\tCattle\tnative beef steers\t$4.50@5.?0\t\ts\t1\n\t\tCattle\twestern steers\t$3.90@4.70\t\ts\t1\n\t\tCattle\tTexas steers\t$?.?0@4.?0\t\ts\t0\n\t\tCattle\tcows and heifers\t$?.30@4.60\t\ts\t1\n\t\tCattle\tcanners\t$2.00@?.00\t\ts\t1\n\t\tCattle\tstockers and feeders\t$3.?0@4.70\t\ts\t1\n\t\tCattle\tcalves\t$4.00@6.00\t\ts\t1\n\t\tCattle\tbulls, stags, etc.\t$2.2?@?.?\t\ts\t0\n\t\tHogs\theavy, mixed\t$3.75@3.?0\t\ts\t1\n\t\tHogs\tlight\t$?.70@?.?0\t\ts\t0\n\t\tHogs\tbulk of sales\t$3.75@3.?5\t\ts\t1\n\t\tSheep\tnatives\t$?.?@?.?\t\ts\t0\n\t\tSheep\tWesterns\t$3.?0@4.30\t\ts\t1\n\t\tSheep\tcommon and stock sheep\t$3.00@4.00\t\ts\t1\n\t\tSheep\tlambs\t$4.00@6.?5\t\ts\t1\nR\t1\t0.746 0.80 0.925 0.84\tD\tCHICAGO LIVE STOCK.\tChicago\tAug. 24\t\tLive stock market, distant city\nR\t1\t0.746 0.85 0.925 0.91\tD\tKANSAS CITY LIVE STOCK.\tKansas City\tAug. 24\t\tLive stock market, distant city\nR\t1\t0.746 0.92 0.925 0.98\tD\tST. LOUIS GRAIN.\tSt. Louis\tAug. 24\t\tGrain market, distant city\nR\t2\t0.35 0.23 0.528 0.27\tL\tMarkets\t \t\tCorn, oats, wheat, barley and hogs in a short item in the local column. No town is printed, so recorded as local\n\t\tCorn\t\t21c\t\t\tu\t1\n\t\tOats\t\t17?c\t\t\tu\t0\n\t\tWheat\t\t45c\t\t\tu\t1\n\t\tBarley\t\t28c\t\t\tu\t1\n\t\tHogs\t\t$3.00\t\t\tu\t1\nR\t8\t0.065 0.07 0.243 0.11\tL\tBrayton Wednesday's Markets\tBrayton\tWednesday\t\tBrayton is a nearby town in the Oakfield column\n\t\tOats\t\t16?c\t\t\tu\t0\n\t\tWheat\t\t47c\t\t\tu\t1\n\t\tCorn\t\t21c\t\t\tu\t1\nN\tPage 7 (image 3) has no market report. Its text is news items and a meat-market notice with no prices. Several price digits in the South Omaha and sheep rows are unreadable OCR and are marked ?. The Chicago reports on page 1 are distant and have no rows.",
+ "usage": {
+  "prompt_tokens": 9561,
+  "completion_tokens": 15058
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 63.53,
+ "cost": 0.00899146,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn87057934_18980825e1",
+ "extra": {},
+ "input": "ocr_text"
+}

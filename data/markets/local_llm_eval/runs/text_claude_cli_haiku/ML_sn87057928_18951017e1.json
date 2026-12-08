@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.604 0.08 0.782 0.13\tL\tMARKETS TODAY\t \t\tMARKETS ToDAY:—\tShort item without a named town; recorded as local (short markets item). Bbox estimated from region text order.\n\t\tOats\t\t13\tcts\tu\t1\n\t\tWheat\t\t30 to 40\tcts\tu\t1\n\t\tBarley\t\t10 to 18\tcts\tu\t1\nN\tPrices are printed in cents with no per-unit stated. The town of the paper is not named in this text, so market_place and date_text are empty.",
+ "usage": {
+  "prompt_tokens": 5862,
+  "completion_tokens": 1742
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 9.29,
+ "cost": 0.0015936600000000002,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn87057928_18951017e1",
+ "extra": {},
+ "input": "ocr_text"
+}

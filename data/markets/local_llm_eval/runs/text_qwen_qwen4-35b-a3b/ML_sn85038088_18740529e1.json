@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5\nR\t1\t0.442 0.155 0.58 0.200\tL\tMARKET REPORT.\tSomerset\t\tCORRECTED WEEKLY BY A. R. YOST.\tProduce and bacon list; no place named in the report, taken as the paper's own town (Somerset, O.); several lines badly garbled by OCR.\n\tProduce\tButter\t\t18\t\tu\t1\n\tProduce\t?\t\t10\t\tu\t0\n\tProduce\tPotatoes\t\t90\tper bush\tu\t1\n\tProduce\tOnions\t\t1.00\tper bush\tu\t1\n\tProduce\tLard\t\t10\t\tu\t1\n\tProduce\tFeathers\t\t?\t\tu\t0\n\tProduce\tRags\t\t2\t\tu\t1\n\tProduce\tCoarse Soap\t\t56\t\tu\t1\n\tProduce\tWhite Beans\t\t1 ?5\tper bush\tu\t1\n\tProduce\tBeeswax\t\t?\t\tu\t0\n\tBacon\tHogs\tRound\t\t\tu\t0\n\tBacon\tHams\t\t12\t\tu\t1\n\tBacon\tShoulders\t\t9\t\tu\t1\n\tBacon\tSides\t\t9\t\tu\t1\nR\t1\t0.442 0.193 0.58 0.215\tL\tSWEET GRAIN MARKET.\tSomerset\t\tCORRECTED BY ARNOLD & HELSHER.\tHeading and several lines garbled by OCR; local grain/seed list.\n\tGrain\tWheat\t\t1.40\tper bush\tu\t1\n\tGrain\tCorn\t\t?\tper bush\tu\t0\n\tGrain\tRye\t\t50\tper bush\tu\t1\n\tGrain\tOats\t\t36\tper bush\tu\t1\n\tGrain\tTimothy Seed\t\t3.00\t\tu\t1\n\tGrain\tFlax Seed\t\t1.25\t\tu\t1\n\tGrain\tClover Seed\t\t5.00\t\tu\t1\nR\t1 2 5\t0.442 0.208 0.58 0.270\tD\tBOSTON WOOL MARKET.\tBoston\t\t\tHeading reads 'flootM Wl Market' in the OCR; narrative report of wool receipts and sales at 'this port'; continues in images 2 and 5; prices in the text not transcribed (distant city).\nR\t2\t0.443 0.585 0.58 0.655\tD\tSTOCK MARKET.\tPittsburg\tMay 27\t\t\tWeekly stock-yard report (cattle, sheep, hogs) from Pittsburg, a large city far from the paper's town; prices in the text not transcribed.\nN\tImage 3 is a township tax-valuation list, not a market report. Image 4 is a Somerset, O. store advertisement ('The highest market price paid for Country Produce', W. H. Harst) with no prices printed. Image 5 duplicates parts of images 1 and 2.",
+ "usage": {
+  "prompt_tokens": 5349,
+  "completion_tokens": 13022,
+  "total_tokens": 18371,
+  "cost": 0.00412056,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00412056,
+   "upstream_inference_prompt_cost": 0.00021396,
+   "upstream_inference_completions_cost": 0.0039066
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12302,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 32.43,
+ "cost": 0.00412056,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038088_18740529e1",
+ "extra": {},
+ "input": "ocr_text"
+}

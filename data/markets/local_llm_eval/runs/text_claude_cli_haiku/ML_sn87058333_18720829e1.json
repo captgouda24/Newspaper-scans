@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.252 0.884 0.486 0.906\tL\tMarket Reports.\tToledo\tAug. 28, 1872\tTolsdo, Amg.28,1872\tLocal: Toledo, Iowa is the county seat of Tama county, where this paper is printed (its text names Toledo, Iowa).\n\t\tWheat\t\t60@?\tc\tu\t1\n\t\tCorn\t\t?10\tc\tu\t1\n\t\tOats\t\t15\tc\tu\t1\n\t\tBarley\t\t30 to 40\tc\tu\t1\n\t\tEggs\t\t10\tc\tu\t1\n\t\tButter\t\t8 to 10\t?\tu\t1\n\t\tFlour\t\t4\tcwt\tu\t1\n\t\tCorn Meal\t\t1 20\tcwt\tu\t1\nR\t3\t0.252 0.905 0.486 0.914\tD\tMarket Reports.\tChicago\tAug. ?6, 1872\tChicago, A«g. SG, 1872.\t\t\nR\t3\t0.252 0.914 0.486 0.922\tD\tMarket Reports.\tSt. Louis\tAug. ?6, 1872\tSt. Loe\"s, Aug. $6,1872.\t\t\nN\tWheat at Toledo was read as \"CO 8Cc\"; I took 60 as the first price, and the second part is unclear, so it is \"60@?\". Corn \"?10\" has an unclear first character (\":\"). The butter per-unit is printed as \"10b,\" and I recorded \"?\" because \"b\" may be a misread \"c\". The flour and corn meal decimal points and the \"$\" are not reliably printed, so the values are as OCR gave them. The Butter and Eggs and Poland China items are not market reports.",
+ "usage": {
+  "prompt_tokens": 6598,
+  "completion_tokens": 6746
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 32.3,
+ "cost": 0.00424286,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn87058333_18720829e1",
+ "extra": {},
+ "input": "ocr_text"
+}

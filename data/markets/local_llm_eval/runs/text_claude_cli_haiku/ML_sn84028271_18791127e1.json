@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1 3 4\nR\t3\t0.579 0.42 0.725 0.56\tL\tTHE MARKETS. CHEESE.\t\t\tMarket town not printed; treated as local because it sits in the paper's own markets column. \"billing\" read as selling. Naked buying price OCR \"10llc\" read as 10?11.\n\t\tCheese\tnaked\t\t10?11\tcents\tb\t1\n\t\tCheese\tboxed\t\t11?12\tcents\ts\t1\nR\t3\t0.579 0.57 0.725 0.67\tL\tWELLINGTON PRODUCE MARKET.\tWellington\tCorrected weekly\tCORRECTED WEEKLY BY BALDWIN, LACKEY & CO.\tTurkey price \"8 10\" read as printed, possibly a range. Several rows illegible in OCR.\n\t\tApples\tdried\t4\tlb\tu\t1\n\t\tApples\tgreen\t7?\tbu\tu\t0\n\t\tBeans\t\t1.50\tbu\tu\t1\n\t\tBuckwheat\t\t7?\tbu\tu\t0\n\t\tBeeswax\t\t2?\tlb\tu\t0\n\t\tChickens\tdressed\t?7\tlb\tu\t0\n\t\tClover seed\t\t4.75\tbu\tu\t1\n\t\tDeacon skins\t\t40?50\t\tu\t0\n\t\tDucks\tdressed\t10\tlb\tu\t1\n\t\tButter\t\t10?\tlb\tu\t0\n\t\tFeathers\t\t7?\tlb\tu\t0\n\t\tGeese\tdressed\t08?\tlb\tu\t0\n\t\tHams\tsmoked\t8\tlb\tu\t1\n\t\tHides\tgreen\t3\tlb\tu\t1\n\t\tMaple sugar\t\t?\tlb\tu\t0\n\t\tPotatoes\t\t50\tbu\tu\t1\n\t\tSalt\ttruck\t1.00?\t\tu\t0\n\t\tSalt\tAshton\t3\tlb\tu\t1\n\t\tSalt\tcommon\t1.40\tbbl\tu\t1\n\t\tSalt\tsour\t3.00\tbbl\tu\t1\n\t\tSheep pelts\t\t?\tlb\tu\t0\n\t\tTurkeys\tdressed\t8 10\tlb\tu\t1\n\t\tTimothy seed\t\t3.00\tbu\tu\t1\n\t\tWool\t\t?\tlb\tu\t0\nR\t3\t0.579 0.67 0.725 0.77\tL\tGRAIN, FLOUR AND FEED.\tWellington\tCorrected weekly\tCORRECTED WEEKLY BY H. B. HAMLIN.\tMarket town not printed; placed here as part of the same paper's Wellington markets. Many grain prices illegible in OCR.\n\t\tBran\t\t80\tcwt\tu\t1\n\t\tBran\t\t15.00\tton\tu\t1\n\t\tFlour\tbest white\t1.65\tsack\tu\t1\n\t\tFlour\tbest red\t1.?5\tsack\tu\t0\n\t\tFlour\tNo. 2\t1.?0\tsack\tu\t0\n\t\tGraham\t\t3.0?\tcwt\tu\t0\n\t\tBuckwheat flour\t\t3.50\tcwt\tu\t1\n\t\tBolted meal\t\t1.10\tcwt\tu\t1\n\t\tMeal\t\t1.1?\tcwt\tu\t0\n\t\tChop\t\t1.?\tcwt\tu\t0\n\t\tMiddlings\t\t1.?1\tcwt\tu\t0\n\t\tShorts\t\t8?\tcwt\tu\t0\n\t\tOil meal\t\t1.50\tcwt\tu\t1\n\t\tCorn\tshelled\t50?\tbu\tu\t0\n\t\tCorn\tin ear\t50?\tbu\tu\t0\n\t\tClover seed\t\t5.50\tbu\tu\t1\n\t\tTimothy seed\t\t3.?0\tbu\tu\t0\n\t\tCorn\tshelled\t45\tbu\tu\t0\n\t\tCorn\tin ear\t45?\tbu\tu\t0\n\t\tOats\t\t5?\tbu\tu\t0\n\t\tWheat\t\t1.10\tbu\tu\t1\n\t\tClover seed\t\t5.00\tbu\tu\t1\n\t\tTimothy seed\t\t3.00?\tbu\tu\t0\nN\tPages 1 and 4 are advertisements, not market reports. The Cleveland Voice real-estate item on page 3 is not a market. Unread items: a heading \"CJ.If ttlni\" in the produce table, \"T.TgUV\" (probably eggs), and a stray \"PATUCO\" heading in the grain table. The cheese report's town is not printed.",
+ "usage": {
+  "prompt_tokens": 8795,
+  "completion_tokens": 18147
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 74.84,
+ "cost": 0.010382760000000001,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84028271_18791127e1",
+ "extra": {},
+ "input": "ocr_text"
+}

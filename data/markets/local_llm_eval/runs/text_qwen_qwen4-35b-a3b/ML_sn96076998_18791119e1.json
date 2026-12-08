@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.41 0.71 0.55 0.80\tD\tTHE MARKETS\tNew York\t\t\nR\t3\t0.41 0.80 0.55 0.845\tD\tTHE MARKETS\tMilwaukee\t\t\nR\t3\t0.41 0.845 0.55 0.875\tD\tTHE MARKETS\tSt. Louis\t\tHeading badly garbled in OCR (\"Mr. uruis.\"); read as St. Louis, prices not legible.\nR\t3",
+ "usage": {
+  "prompt_tokens": 3536,
+  "completion_tokens": 16000,
+  "total_tokens": 19536,
+  "cost": 0.00597216,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00597216,
+   "upstream_inference_prompt_cost": 0.00021216,
+   "upstream_inference_completions_cost": 0.00576
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 15863,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "length",
+ "seconds": 73.53,
+ "cost": 0.00597216,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn96076998_18791119e1",
+ "extra": {},
+ "input": "ocr_text"
+}

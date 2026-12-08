@@ -14,8 +14,8 @@ from common import EVAL, RUNS  # noqa: E402
 from score_transcribe import score_issue, agg  # noqa: E402
 
 MODELS = ["qwen_qwen3.5-9b", "qwen_qwen4-35b-a3b", "google_gemma-4-26b-a4b-it",
-          "mistralai_mistral-small-3.2-24b-instruct", "anthropic_claude-haiku-5.5",
-          "text_qwen4-35b-a3b_noreason=qwen4-35b-a3b_noreason"]
+          "mistralai_mistral-small-3.2-24b-instruct",
+          "text_qwen4-35b-a3b_noreason=qwen4-35b-a3b_noreason", "text_claude_cli_haiku=claude_cli_haiku"]
 
 
 def load(tag, ids):

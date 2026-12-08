@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.06 0.80 0.23 0.90\tL\tMarket Report for Today\t\t\t\tHeading names no town; small-town paper (Broken Bow area, Neb.) — recorded as local.\n\t\tWheat\t\t$.50\t\tu\t1\n\t\tBarley\t\t30\t\tu\t1\n\t\tOats\t\t32\t\tu\t1\n\t\tCorn\t\t.42\t\tu\t1\n\t\tRye\t\t\t\tu\t0\n\t\tButter\t\t12\t\tu\t1\n\t\tEggs\t\t15\t\tu\t1\n\t\tPotatoes\t\t1.00\tper bushel\tu\t1\n\t\tOnions\t\t1.00\tper bushel\tu\t1\n\t\tCabbage\t\t?01\tper pound\tu\t0\n\t\tHogs\t\t5.60\t\tu\t1\n\t\tCows\t\t2.00@?.50\t\tu\t1\n\t\tSheep\t\t$3.5?@4.00\t\tu\t1\n\t\tTurkeys\t\t?5\tper pound\tu\t0\n\t\tStraw\t\t.10\tper cwt\tu\t1\n\t\tHay\t\tNew\t??\tper ton\tu\t0\nN\tHeading gives no date and no town name; treated as local because it is the paper's own one-column \"Market Report for Today\". OCR is very noisy: wheat price may have lost a leading digit (\"S .50\" read as $.50); cabbage price \", ,01\", turkeys \"C5\", cows \"2.00 ft U.50\", sheep \"J3.51 © 4.00\" and hay \"4 W\" are only partly legible; Rye is printed with no readable price. Image 2 (same page) contains only ads, a poem and church notice — no market report.",
+ "usage": {
+  "prompt_tokens": 2100,
+  "completion_tokens": 8101,
+  "total_tokens": 10201,
+  "cost": 0.00304236,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00304236,
+   "upstream_inference_prompt_cost": 0.000126,
+   "upstream_inference_completions_cost": 0.00291636
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7672,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 29.64,
+ "cost": 0.00304236,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn94055463_19011024e1",
+ "extra": {},
+ "input": "ocr_text"
+}

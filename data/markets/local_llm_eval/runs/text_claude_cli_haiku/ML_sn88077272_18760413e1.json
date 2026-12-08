@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 4\nR\t4\t0.589 0.30 0.747 0.37\tD\tPHILADELPHIA WOOL MARKET.\tPhiladelphia\t\t\tDistant city wool report\nR\t4\t0.589 0.37 0.747 0.40\tD\tNEW YORK.\tNew York\t\t\tDistant city report\nR\t4\t0.589 0.40 0.747 0.44\tD\tST. LOUIS.\tSt. Louis\t\t\tDistant city report\nR\t4\t0.589 0.44 0.747 0.46\tD\tTOLEDO.\tToledo\t\t\tDistant city report\nR\t4\t0.589 0.46 0.747 0.50\tD\tINDIANAPOLIS.\tIndianapolis\t\t\tDistant city report\nR\t4\t0.589 0.50 0.747 0.53\tD\tCHICAGO.\tChicago\t\t\tDistant city report\nR\t4\t0.589 0.53 0.747 0.55\tD\tDETROIT.\tDetroit\t\t\tDistant city report\nR\t4\t0.589 0.55 0.747 0.57\tD\tCLEVELAND.\tCleveland\t\t\tDistant city report\nR\t4\t0.589 0.57 0.747 0.61\tD\tCINCINNATI.\tCincinnati\t\t\tDistant city report\nR\t4\t0.589 0.61 0.747 0.62\tD\tPHILADELPHIA.\tPhiladelphia\t\t\tHeading is a bare OCR line inside the Cincinnati table; distant\nR\t4\t0.589 0.62 0.747 0.63\tD\tEAST LIBERTY, PA.\tEast Liberty, PA\t\t\tDistant stock-yard report\nR\t4\t0.589 0.63 0.747 0.66\tD\tLOUISVILLE.\tLouisville\t\t\tDistant city report\nR\t4\t0.589 0.66 0.747 0.67\tD\tMEMPHIS.\tMemphis\t\t\tDistant city report\nR\t4\t0.589 0.67 0.747 0.68\tD\tBUFFALO.\tBuffalo\t\t\tDistant city report\nR\t4\t0.589 0.68 0.747 0.685\tD\tBALTIMORE.\tBaltimore\t\t\tDistant city report\nN\tPage 3 images (John Lander and R. C. Hill) are retail ads, not market reports. No local market report is in this issue. Bboxes are estimated from the region box, since the page 4 markets are only partly located.",
+ "usage": {
+  "prompt_tokens": 8993,
+  "completion_tokens": 5632
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 24.88,
+ "cost": 0.00416486,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn88077272_18760413e1",
+ "extra": {},
+ "input": "ocr_text"
+}

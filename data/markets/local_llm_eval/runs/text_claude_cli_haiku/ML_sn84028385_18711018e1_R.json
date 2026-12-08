@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.64 0.531 0.788 0.66\tD\tCattle, sheep and hog market (heading lost in OCR)\tunnamed large-city market\t \t \tHeading and place not printed in the OCR text. Hog receipts of 315,000 for the week suggest a large-city market.\nR\t3\t0.64 0.66 0.788 0.73\tD\tPittsburgh Live Stock Market.\tPittsburgh\tSATURDAY EVENING, October 13, 1871.\t\tDistant: Pittsburgh is a big city.\nR\t3\t0.64 0.73 0.788 0.798\tD\tButter and Cheese Market.\tNew York; Cincinnati; Pittsburgh\tNew York Oct. 18?; Cincinnati Oct. 19; Pittsburgh Oct. 14\t\tDistant: New York, Cincinnati and Pittsburgh are big cities. Dates partly garbled.\nR\t3\t0.646 0.0 0.787 0.14\tL\tTHE MARKET REPORTS.\tWarren\tOct. 17, 1871\tOffice Western Reserve Chronicle, Warren, Ohio\tLocal produce prices for Warren. The 'Warren Retail Market' grocery list in the same region is store retail, so it is skipped.\n\n\t \tBeans\t\t2.00\tper bushel\tu\t1\n\t \tFlour\t\t?.00 to 8?.??\t\tu\t0\n\t \tHay\t\t?\t\tu\t0\n\t \tOats\t\t10c\t\tu\t1\n\t \tCorn\tear\t?5c\t\tu\t0\n\t \tCorn\tshelled\t?\t\tu\t0\n\t \tDried apples\t\t? to 6c\t\tu\t0\n\t \tButter\tFresh Roll\t18 to 20c\t\tu\t1\n\t \tTallow\t\t7 to 8?\t\tu\t0\n\t \tCheese\tFactory\t12c\t\tu\t1\n\t \tEggs\t\t??\t\tu\t0\n\t \tLard\tCountry rendered\t10 to 12?c\t\tu\t1\n\t \tPotatoes\t\t?\t\tu\t0\n\t \tWool\t\t42c\t\tu\t1\n\t \tFlax seed\t\t1.?\t\tu\t0\n\t \tHides\tGreen\t8?c\t\tu\t0\n\t \tHides\tCalf skins\t10 to 13c\t\tu\t1\n\t \tHides\tPelts\t60?70c\t\tu\t0\n\t \tWood\tstove length\t?\tper cord\tu\t0\nR\t3\t0.646 0.14 0.787 0.266\tD\tCleveland Wholesale Markets.\tCleveland\tMONDAY EVENING, Oct. 16, 1871\t\tDistant: Cleveland is a big city.\nR\t3\t0.76 0.01 0.87 0.23\tL\tCAMP RANDALL & CO. Retail Price Current. Corrected Weekly.\tWarren, Ohio\tOct. 17, 1871\tCamp Randall & Co.\tDealer buying and selling list. OCR is heavily garbled, so only some prices are recorded.\n\n\tBUYING\tWheat\tgrade label lost\t1,40\t\tb\t0\n\tBUYING\tRye\tNo. 1\t?.7\t\tb\t0\n\tBUYING\tCorn\tshelled, No. 1\t?\t\tb\t0\n\tBUYING\tCorn\tgrade unclear\t?80\t\tb\t0\n\tBUYING\tCorn\tgrade unclear\t65\t\tb\t0\n\tSELLING\tFlour\tD. W. Camp's Snow Flake\t?0.00\tper barrel\ts\t0\n\tSELLING\tFlour\tMaypolia\t9.?\tper barrel\ts\t0\n\tSELLING\tFlour\tWestern Reserve Mills, pure Amber\t8,00\tper barrel\ts\t1\n\tSELLING\tChop feed\tC. & C. pure\t1,75\t\ts\t0\n\tSELLING\tShorts\t\t1.10\tper cwt\ts\t0\nN\tStore retail grocery prices (Warren Retail Market, sugar, coffee, butter, hams and similar) are skipped. Cleveland and Pittsburgh reports are distant. The New York and Cincinnati butter dates are partly garbled. Many prices in the Warren lists are unreadable and are marked legible 0 rather than guessed.",
+ "usage": {
+  "prompt_tokens": 8913,
+  "completion_tokens": 14997
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 64.72,
+ "cost": 0.00883136,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84028385_18711018e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

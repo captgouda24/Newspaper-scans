@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.82 0.545 0.965 0.632\tL\tBELLEFONTAINE MARKETS.\tBellefontaine\t\tCorrected by Carter Brothers.\tSub-heading \"RETAIL BUYING PRICES\" (OCR \"RETAIL BUYING PRICKS\"); dealer's buying list, so side b\n\tBELLEFONTAINE MARKETS\tBacon\tsmoked\t6c\t\tb\t1\n\tBELLEFONTAINE MARKETS\tBeeswax\t\t80c\t\tb\t1\n\tBELLEFONTAINE MARKETS\tButter\tchoice yellow\t?4c\t\tb\t1\n\tBELLEFONTAINE MARKETS\tYoung chickens\tlive\t?c\t\tb\t0\n\tBELLEFONTAINE MARKETS\tEggs\t\t10c\tper dozen\tb\t1\n\tBELLEFONTAINE MARKETS\tHoney\t\t15c\t\tb\t1\n\tBELLEFONTAINE MARKETS\tPotatoes\t\t1?c\t\tb\t1\n\tBELLEFONTAINE MARKETS\tLard\tleaf\t7c\t\tb\t1\n\tBELLEFONTAINE MARKETS\tTallow\t\t3c\t\tb\t1\n\tBELLEFONTAINE MARKETS\tBeans\twhite\t5c\tper pd\tb\t1\n\tBELLEFONTAINE MARKETS\tBrooms\t\t15@40c\teach\tb\t1\n\tBELLEFONTAINE MARKETS\tCoffee\tgreen\t10@25c\tper lb\tb\t1\n\tBELLEFONTAINE MARKETS\tCoffee\troasted\t13@35c\tper lb\tb\t1\n\tBELLEFONTAINE MARKETS\tCorn meal\t6-lb sack, new\t10c\t\tb\t1\n\tBELLEFONTAINE MARKETS\tFlour\tbbl\t58c\t\tb\t1\n\tBELLEFONTAINE MARKETS\tHominy\t\t?c\tper pd\tb\t0\n\tBELLEFONTAINE MARKETS\tMolasses\tgood\t25@40c\tper gal\tb\t1\n\tBELLEFONTAINE MARKETS\tStarch\t\t5@10c\tper lb\tb\t1\n\tBELLEFONTAINE MARKETS\tPeaches\t\t15@25c\tper can\tb\t1\nR\t2\t0.82 0.628 0.965 0.668\tD\tBUFFALO STOCK MARKETS.\tBuffalo\t\t\nR\t2\t0.82 0.664 0.965 0.691\tD\tGRAIN MARKETS.\tNew York; Chicago; Toledo; Bellefontaine\t\t\nN\tImage 1 (page 3) is an institute program and patent-medicine ads, no market report.\nN\tBellefontaine list: OCR is badly garbled in places — \"Butter, choice yellow lai4c\" (digits doubtful), \"Young chickens, live, per , Ac.\" (price and unit unreadable), \"Potatoes, lie\" (1?c), \"nominy, per id, zc\" (Hominy, price unreadable), \"Beans, white, per pd 5c, 8HC\" (trailing figures illegible, not transcribed), \"Coffee, green, per I), 1025c\" read as 10@25c, \"Starch, per B, 510c\" as 5@10c, \"Peaches, per can, I525c\" as 15@25c, \"Brooms, each, 1540c\" as 15@40c.\nN\tThe GRAIN MARKETS table is a multi-city quotation table (New York, Chicago, Toledo) so it is recorded as distant; it does contain a Bellefontaine row printed \"70 88\" with the oats figure illegible.\nN\tFree want ads and store retail fragments (ginghams, calico, percale) at the region edges are not market reports and were skipped.",
+ "usage": {
+  "prompt_tokens": 2932,
+  "completion_tokens": 7640,
+  "total_tokens": 10572,
+  "cost": 0.002882544,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.002882544,
+   "upstream_inference_prompt_cost": 0.000132144,
+   "upstream_inference_completions_cost": 0.0027504
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6733,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 52.06,
+ "cost": 0.002882544,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038153_19001228e1",
+ "extra": {},
+ "input": "ocr_text"
+}

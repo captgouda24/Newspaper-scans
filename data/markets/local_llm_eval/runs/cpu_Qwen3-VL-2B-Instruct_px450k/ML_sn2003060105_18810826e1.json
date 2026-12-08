@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t3 6\nR\t3\t0.412 0.0 0.568 0.216\tL\tOwosso City Markets.\tOwosso\tCorrected weekly by...\t\n\t\tFlour per bbl.\t$ 7 50\n\t\tMeal, fine bolted, per 100 lb.\t1 50\n\t\tBran per 100 lb.\t75\n\t\tWheat No. 1.\t1 09\n\t\tCorn in ear.\t50\n\t\tCorn, coarse.\t20 to 25\n\t\tPotatoes.\t1 25 to 30\n\t\tWhite Beans.\t2 00\n\t\tButter.\t18\n\t\tButter, diary.\t10\n\t\tLard.\t11\n\t\tHoney.\t14\n\t\tEggs, fresh.\t19\n\t\tBees wax.\t15\n\t\tWool.\t30 to 35\n\t\tHay per ton.\t8 00 to 10 00\n\t\tDressed Hogs.\t6 25 to 6 75\n\t\tHides, green.\t5 to 18\n\t\tHides, dry.\t4 00 to 5 00\n\t\tClover Seed Prime.\t4 00 to 5 00\nR\t4\t0.311 0.661 0.464 0.967\tD\tDETROIT MARKETS.\tDetroit\t\t\t\n\t\tAPPLES- per ob.\t$ 2 00\n\t\tBEANS- Good unsorted, per bu.\t2 50 @ 3 00\n\t\tBEESWAX- per lb.\t20 @ 22\n\t\tCOAL- Stove and nut.\t6 25\n\t\tCORN- per lb.\t5 00\n\t\tDRIED FRUIT- Apples, per ev.\t10 @ 11\n\t\tEGGS- per lb.\t13 00\n\t\tFEED- Bran, car lots.\t14 00 @ 14 00\n\t\tFEED- Coarse middlings.\t13 00 @ 14 00\n\t\tFEED- White Wheat brands.\t5 75 @ 6 00\n\t\tHAY- Choice Timothy, new crop.\t12 00 @ 14 00\n\t\tCLOVER- new crop.\t10 00 @ 12 00\n\t\tHIDE- Green.\t16 00 @ 18 00\n\t\tHOPS- Cured.\t8 00 @ 9 00\n\t\tOAITS- White.\t4 00 @ 5 00\n\t\tPETACOS- per bu.\t3 00 @ 5 00\n\t\tPETACOS- per bu.\t5 00 @ 5 50\n\t\tSALT- Onondaga.\t1 00 @ 1 25\n\t\tWHEAT- No. 1 white.\t2 25 @ 2 50\n\t\tWHEAT- No. 2 red.\t1 25 @ 1 25\n\t\tWOOD- per cord.\t4 00 @ 6 50\nN\tNo market report in this issue.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1750,
+  "completion_tokens": 791
+ },
+ "finish": "stop",
+ "seconds": 122.2,
+ "ttft_s": 5.8,
+ "prefill_tok_s": 303.7,
+ "decode_tok_s": 6.79,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "id": "ML_sn2003060105_18810826e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   499,
+   900
+  ],
+  [
+   410,
+   1095
+  ]
+ ],
+ "rss_peak_gb": 5.76,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 450000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 1.6
+ }
+}

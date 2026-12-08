@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.478 0.24 0.629 0.44\tL\tCOLUMBUS MARKETS.\tColumbus\t \tOur quotations of the markets are obtained Tuesday afternoon\tLocal: Columbus, the paper's own town per the Platte County notice. Bbox estimated from the region box.\n\t\tGRAIN\tWheat\tNo. 1, test 59 lb.\t?\t\tu\t0\n\t\tGRAIN\tWheat\tNo. 2, test ?\t85\t\tu\t1\n\t\tGRAIN\tWheat\tNo. ?\t80\t\tu\t1\n\t\tGRAIN\tWheat\tRejected\t75\t\tu\t1\n\t\tGRAIN\tCorn\tShelled\t18\t\tu\t1\n\t\tGRAIN\tOats\t\t22\t\tu\t1\n\t\tGRAIN\tCorn\tin Ear\t17\t\tu\t1\n\t\tGRAIN\tRye\t\t?\t\tu\t0\n\t\tGRAIN\tFlour\t\t3 00@3 75\t\tu\t1\n\t\tGRAIN\tGraham\t\t?\t\tu\t0\n\t\tGRAIN\tMeal\t\t1 00@1 20\t\tu\t1\n\t\tPRODUCE\tButter\t\t20@21\t\tu\t1\n\t\tPRODUCE\tEggs\t\t20@25\t\tu\t1\n\t\tPRODUCE\tPotatoes\t\t40@50\t\tu\t1\n\t\tPRODUCE\tOnions\t\t?\tper bu\tu\t0\n\t\tLIVE STOCK\tFat Hogs\t\t?@3 20\t\tu\t0\n\t\tLIVE STOCK\tFat Cattle\t\t2 50@3 00\t\tu\t1\n\t\tLIVE STOCK\tYearlings\t\t12 00@15 00\t\tu\t1\n\t\tLIVE STOCK\tCalves\t\t4 00@?00\t\tu\t1\n\t\tLIVE STOCK\tSheep\t\t3 00\t\tu\t1\n\t\tLIVE STOCK\tGood veal\t\t4 00\t\tu\t1\n\t\tLIVE STOCK\tHides\tgreen salted\t4 4\tc\tu\t1\n\t\tMEATS\tHams\t\t7 1?2\t\tu\t0\n\t\tMEATS\tShoulders\t\t107\t\tu\t1\n\t\tMEATS\tSides\t\t70\t\tu\t1\n\t\tMEATS\tCorned Beef\t\t?7\t\tu\t0\n\t\tMEATS\tSteak\t\t8?124\t\tu\t0\n\t\tLUMBER\tFinishing\t\t30 00@40 00\t\tu\t1\n\t\tLUMBER\tFlooring\t\t25 00@35 00\t\tu\t1\n\t\tLUMBER\tSiding\t\t20 00@24 00\t\tu\t1\n\t\tLUMBER\tDrop Siding\t\t27 50@30 00\t\tu\t1\n\t\tLUMBER\tShip Lap\t\t25 00\t\tu\t1\n\t\tLUMBER\tFraming\t10 to 20 ft\t20 00\t\tu\t1\n\t\tLUMBER\tSheeting\t\t18 00\t\tu\t1\n\t\tLUMBER\tWell Tubing\t\t1 50\tper bunch\tu\t1\n\t\tLUMBER\tLath\t\t4 50\tper M\tu\t1\n\t\tLUMBER\tShingles\t\t3 00@4 00\tper M\tu\t1\n\t\tLUMBER\tDoors\t2-8x0-8, thick\t1 05\t\tu\t1\n\t\tLUMBER\tDoors\ts-GxO-O, i\t1 50\t\tu\t1\n\t\tLUMBER\tDoors\t2'6x6-6, 1\t1 00\t\tu\t1\n\t\tLUMBER\tWindows\t\t1 00 2 00\t\tu\t1\n\t\tLUMBER\tFelt\t\t4 cents\tper lb\tu\t1\n\t\tLUMBER\tTarred Felt\t\tu\tper lb\tu\t0\nN\tColumbus market block read as local. Lumber is treated as local wood. Wheat No. 1 price, rye, graham, onions, and fat hogs are not legible. \"Rejected\" is the wheat grade as printed. Separators (@) for ranges and the \"$\" signs are not printed, so they are inferred from the layout. The \"GRAIN, 4C.\" heading is probably \"GRAIN, ETC.\" Hides, meats, and lumber rows run together in the OCR and may be misaligned.",
+ "usage": {
+  "prompt_tokens": 6443,
+  "completion_tokens": 13028
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 57.13,
+ "cost": 0.007352859999999999,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn95073194_18791126e1",
+ "extra": {},
+ "input": "ocr_text"
+}

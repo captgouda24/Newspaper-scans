@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t2\t0.38 0.84 0.52 0.99\tL\tJACKSON MARKETS.\tJackson\t\tCORRECTED WEEKLY BY RICK & COONS, MAIN STREET, JACKSON, O.\t\"Dealers are paying the following prices for the articles named\"; same report appears in two overlapping OCR regions of page 3 (images 2 and 3); most prices illegible in the OCR\n\t\tWheat\t\t1 50@1 56\tper bu\tb\t1\n\t\tCorn\t\t\tb\t0\n\t\tOats\t\t\tb\t0\n\t\tFlax Seed\t\t1 75@1 80\t\tb\t1\n\t\tPotatoes\t\t1 25@1 50\t\tb\t1\n\t\tWhite Beans\t\t1 75@2 25\t\tb\t1\n\t\tApples\tDried\t2 50@2 75\t\tb\t1\n\t\tCoal\t\t\tb\t0\n\t\tFeathers\t\t\tb\t0\n\t\tButter\t\t\tb\t0\n\t\tBacon\tHams\t\tb\t0\n\t\tPork\tSides\t\tb\t0\n\t\tPork\tShoulders\t\tb\t0\n\t\tLard\t\t\tb\t0\n\t\tTallow\t\t\tb\t0\n\t\tWool\t\t\tb\t0\n\t\tChickens\t\t8 00\tper doz\tb\t1\n\t\tEggs\t\t\tb\t0\n\t\tHay\t\t\tper ton\tb\t0\n\t\tClover Seed\t\t\tper lb\tb\t0\n\tRETAIL PRICES\tSugar\tN. O.\t\tper lb\ts\t0\n\tRETAIL PRICES\tSugar\tRefined, Crushed & Powdered\t\ts\t0\n\tRETAIL PRICES\tCoffee\tRio\t31@35\t\ts\t1\n\tRETAIL PRICES\tCoffee\tJava\t\ts\t0\n\tRETAIL PRICES\tTea\tImperial\t\ts\t0\n\tRETAIL PRICES\tCandles\tCommon\t\ts\t0\n\tRETAIL PRICES\tFlour\t\ts\t0\n\tRETAIL PRICES\tSoap\t\ts\t0\n\tRETAIL PRICES\tTobacco\t\ts\t0\n\tRETAIL PRICES\tFish\tMackerel\t\ts\t0\n\tRETAIL PRICES\tFish\tWhite\t\ts\t0\n\tRETAIL PRICES\tCorn Meal\t\ts\t0\n\tRETAIL PRICES\tFlour\t\t7 50@? 40\tper bbl\ts\t1\n\tRETAIL PRICES\tSalt\t\ts\t0\n\tRETAIL PRICES\tMolasses\tN. O.\t\tper gal\ts\t0\n\tRETAIL PRICES\tSorghum\t\ts\t0\n\tRETAIL PRICES\tGolden Rule\t\ts\t0\n\tRETAIL PRICES\tLard Oil\t\ts\t0\n\tRETAIL PRICES\tCarbon Oil\t\ts\t0\n\tRETAIL PRICES\tVinegar\t\ts\t0\n\tRETAIL PRICES\tKerosene\t\ts\t0\nN\tImage 1 is legal/provision-store advertising (no market report). The Jackson Markets list is split across images 2 and 3: image 2 ends at \"Sorghum\", image 3 continues to \"Kerosene\". Two retail lines between \"Tea, Imperial\" and \"Candles, Common\" and two short lines after \"Soap\" are too garbled to identify and were omitted.",
+ "usage": {
+  "prompt_tokens": 3410,
+  "completion_tokens": 8454,
+  "total_tokens": 11864,
+  "cost": 0.00324804,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00324804,
+   "upstream_inference_prompt_cost": 0.0002046,
+   "upstream_inference_completions_cost": 0.00304344
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7714,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 35.83,
+ "cost": 0.00324804,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038180_18740528e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t2 4\nR\t2\t0.402 0.663 0.532 0.663\tD\tCINCINNATI MARKETS.\tCincinnati\tDec. 12th\tFrom daily enq't of Wednesday, Dec. 12th\tnote: \"Cincinnati\" is a big city; OCR hint only; confirmed distant\nR\t4\t0.583 0.999 0.422 0.999\tD\tThe Markets.\tNew York\t\tCHICAGO.\tnote: \"New York\" is a big city; OCR hint only; confirmed distant\nR\t4\t0.552 0.814 0.423 0.814\tD\tThe Markets.\tNew York\t\tCHICAGO.\tnote: \"New York\" is a big city; OCR hint only; confirmed distant\nN\tNo local market reports found.",
+ "usage": {
+  "prompt_tokens": 3676,
+  "completion_tokens": 213,
+  "total_tokens": 3889,
+  "cost": 0.00098723,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00098723,
+   "upstream_inference_prompt_cost": 0.00082748,
+   "upstream_inference_completions_cost": 0.00015975
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 5.71,
+ "cost": 0.00098723,
+ "error": null,
+ "model": "qwen/qwen3-vl-8b-instruct",
+ "id": "ML_sn85034457_18721226e1",
+ "extra": {}
+}

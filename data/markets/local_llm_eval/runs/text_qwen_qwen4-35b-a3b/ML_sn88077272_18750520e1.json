@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5 6 7 8 9\nR\t1\t0.248 0.755 0.396 0.815\tL\tEATON MARKETS.\tEaton\t\t\tPaper's own town (Eaton, Ohio). Table headed PRODUCE and GRAIN, columns \"Buying\" and \"Selling\"; OCR badly garbled.\n\tPRODUCE\t?\t\t1.00\tper lb\tb\t0\n\tPRODUCE\t?\t\t1.8?\tper lb\ts\t0\n\tPRODUCE\t?\t\t10@1?\tper doz\tu\t0\n\tPRODUCE\t?\t\t?\tper lb\tu\t0\n\tPRODUCE\t?\t\t?.50\tper bbl\tu\t0\n\tPRODUCE\tOnions\t\t1.50\tper tins\tb\t1\n\tPRODUCE\tOnions\t\t2.00\tper tins\ts\t1\n\tPRODUCE\t?\t\t1.1?\tper bu\tu\t0\n\tGRAIN\tWheat\t\t1.15\tper bu\tu\t0\n\tGRAIN\tCorn\t\t?\tper bu\tu\t0\n\tGRAIN\t?\t\t?\t\tu\t0\n\tGRAIN\t?\t\t?\tper bu\tu\t0\n\tGRAIN\tTimothy-seed\t\t2.00\tper bu\tu\t1\n\tGRAIN\t?seed\t\t?.50\tper bu\tu\t0\nR\t5\t0.48 0.15 0.64 0.66\tD\tFINANCE AND TRADE. Weekly Review of the Chicago Market.\tChicago\t\t\t\nR\t6\t0.48 0.70 0.64 0.732\tD\tTELEGRAPHIC MARKET REPORTS. NEW YORK\tNew York\t\t\t\nR\t6\t0.48 0.715 0.64 0.755\tD\tTELEGRAPHIC MARKET REPORTS. ST. LOUIS\tSt. Louis\t\t\t\nR\t7\t0.48 0.755 0.64 0.785\tD\tTELEGRAPHIC MARKET REPORTS. MILWAUKEE\tMilwaukee\t\t\t\nR\t7\t0.48 0.78 0.64 0.81\tD\tTELEGRAPHIC MARKET REPORTS. CINCINNATI\tCincinnati\t\t\t\nR\t8\t0.48 0.80 0.64 0.824\tD\tTELEGRAPHIC MARKET REPORTS. TOLEDO\tToledo\t\t\t\nR\t8\t0.48 0.815 0.64 0.84\tD\tTELEGRAPHIC MARKET REPORTS. DETROIT\tDetroit\t\t\t\nR\t9\t0.48 0.83 0.64 0.859\tD\tTELEGRAPHIC MARKET REPORTS. CLEVELAND\tCleveland\t\t\t\nN\tImage 2 is a dealer's advertisement (\"Highest price in cash or trade, paid for all Country Produce\", Eaton, Ohio) listing no prices.\nN\tEaton Markets table is heavily garbled in the OCR: most commodity names and figures unreadable; doubtful digits marked ?, rows marked legible 0. Two stray fragments under GRAIN (\"..1 X,\" and \".. 55\") could not be assigned to a commodity and were omitted.\nN\tImages 3-9 contain the Chicago \"Finance and Trade\" weekly review (financial, breadstuffs, live stock, provisions, seeds and highwines, produce, cooperage/lumber/wood) and the telegraphic reports for New York, St. Louis, Milwaukee, Cincinnati, Toledo, Detroit and Cleveland - all distant markets, noted only.",
+ "usage": {
+  "prompt_tokens": 9452,
+  "completion_tokens": 11467,
+  "total_tokens": 20919,
+  "cost": 0.00469524,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00469524,
+   "upstream_inference_prompt_cost": 0.00056712,
+   "upstream_inference_completions_cost": 0.00412812
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10639,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 82.19,
+ "cost": 0.00469524,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88077272_18750520e1",
+ "extra": {},
+ "input": "ocr_text"
+}

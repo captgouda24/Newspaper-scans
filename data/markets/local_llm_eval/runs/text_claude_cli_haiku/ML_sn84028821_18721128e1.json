@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.532 0.05 0.677 0.14\tL\tMillersburg Market.\tMillersburg\tNov. 21, 1872\t\tOCR heading scrambled (\"Nov. Millersburg 21. Market. 1872.\"); local town; no source line printed\n\tRetail\tFLOUR\t\t?\tbbl\tu\t0\n\t\tWHEAT\tWhite\t?\tbush\tu\t0\n\t\tWHEAT\tRed\t?\tbush\tu\t0\n\t\tCORN\t\tnew\t35a?\tbush\tu\t1\n\t\tOATS\t\t\t50\t\tu\t1\n\t\tCLOVER SEED\t\t\t5\tbush\tu\t1\n\t\tTIMOTHY SEED\t\t\t?.00a?\t\tu\t1\n\t\tWHITE FLAX SEED\t\t\t1\t\tu\t1\n\t\tHAY\t\t\t10?\tton\tu\t1\n\t\tPARED PEACHES\t\t\t15\t\tu\t1\n\tRetail\tSALT\t\t\t2.00\tbbl\tu\t1\n\t\tWOOL\t\t\t10?\tlb\tu\t0\n\t\tWOOD\t\t\t?\tcord\tu\t0\nR\t3\t0.532 0.44 0.677 0.50\tD\tCleveland Market.\tCleveland\tCLEVELAND, Nov. 27, 1872.\t\tLarge city; heading taken from duplicate in image 3\nR\t3\t0.532 0.50 0.677 0.54\tD\tPittsburg Market.\tPittsburg\tPITTSBURG, Nov. 27, 1872.\t\tLarge city\nR\t3\t0.532 0.54 0.677 0.575\tD\tNew York Market.\tNew York\tNEW YORK, Nov. 27, 1872.\t\tLarge city\nN\tImage 3 repeats the Cleveland Market report from image 2; recorded once.\nN\tMillersburg RYE/BARLEY prices are garbled (\"- 00\") and were omitted. Millersburg rows with no printed price (beans, potatoes, eggs, butter, etc.) were omitted.\nN\tCleveland Money Market and the securities quotations in images 1 and 3 are not produce markets and were skipped.",
+ "usage": {
+  "prompt_tokens": 8608,
+  "completion_tokens": 9263
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 40.56,
+ "cost": 0.00590336,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84028821_18721128e1",
+ "extra": {},
+ "input": "ocr_text"
+}

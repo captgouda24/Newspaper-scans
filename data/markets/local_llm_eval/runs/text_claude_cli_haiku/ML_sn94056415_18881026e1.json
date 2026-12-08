@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.80 0.74 1.00 0.88\tD\tTHE MARKETS.\tOmaha\tIv ,9\t\tOmaha is a big city, so distant\nR\t2\t0.80 0.88 1.00 0.91\tD\tNEW YORK.\tNew York\t\t\tNew York is a big city, so distant\nR\t2\t0.80 0.91 1.00 0.94\tD\tCHICAGO.\tChicago\t\t\tChicago is a big city, so distant\nR\t2\t0.80 0.94 1.00 0.97\tD\tST. LOUIS.\tSt. Louis\t\t\tSt. Louis is a big city, so distant\nR\t2\t0.80 0.97 1.00 1.00\tD\tKANSAS CITY.\tKansas City\t\t\tKansas City is a big city, so distant\nN\tNo local market report in this region. All five market reports are distant city markets. Omaha date text is unclear OCR (\"Iv ,9\"). Bboxes are estimated.",
+ "usage": {
+  "prompt_tokens": 6644,
+  "completion_tokens": 2105
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 10.93,
+ "cost": 0.0019315600000000001,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn94056415_18881026e1",
+ "extra": {},
+ "input": "ocr_text"
+}

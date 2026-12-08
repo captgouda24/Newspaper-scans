@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1 7 8\nR\t1\t0.446 0.62 0.797 0.72\tD\tChicago Grain and Provisions\tChicago\t\t\tDistant city; under \"Latest News of Trade\". Date not printed in this section.\nR\t1\t0.446 0.72 0.797 0.81\tD\tChicago Live Stock.\tChicago\tOct. 9\t\tDistant city. Bbox estimated.\nR\t1\t0.446 0.84 0.797 0.92\tD\tKansas City Live Stock.\tKansas City\tOct. 9\t\tDistant city. Bbox estimated.\nR\t7\t0.47 0.0 0.651 0.28\tL\tMarkets:\tRoss\t\t\tROSS correspondent column\tLocal town item, not a table. Fraction glyphs in corn and wheat read as \"J\"; recorded as ?. No per-unit printed.\n\t\tMarkets\tCorn\t\t31?c\t\tu\t1\n\t\tMarkets\tOats\t\t18c\t\tu\t1\n\t\tMarkets\tWheat\t\t61?c\t\tu\t1\n\t\tMarkets\tBarley\tup to\t42c\t\tu\t1\nR\t8\t0.349 0.2 0.526 0.27\tD\tSouth Omaha Live Stock\tSouth Omaha\tOct. 9\t\tDistant city (Omaha stockyards). Bbox estimated.\nN\tPage 7 Ross item has no date. Barley is printed as \"up to 42c\", recorded as the price with the qualifier in grade_text. Chicago Grain date is not printed in its section.",
+ "usage": {
+  "prompt_tokens": 10226,
+  "completion_tokens": 4998
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 24.41,
+ "cost": 0.00409446,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn87057934_19001011e1",
+ "extra": {},
+ "input": "ocr_text"
+}

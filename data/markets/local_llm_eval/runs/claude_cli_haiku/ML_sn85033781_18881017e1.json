@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.35 0.690 0.46 0.728\tD\tCHICAGO.\tChicago\t\t\t\nR\t2\t0.35 0.746 0.46 0.766\tD\tMILWAUKEE.\tMilwaukee\t\t\t\nR\t2\t0.35 0.773 0.46 0.794\tD\tDETROIT.\tDetroit\t\t\t\nR\t2\t0.35 0.791 0.46 0.808\tD\tTOLEDO.\tToledo\t\t\t\nR\t2\t0.35 0.812 0.46 0.841\tD\tNEW YORK.\tNew York\t\t\t\nR\t2\t0.35 0.842 0.46 0.861\tD\tST. LOUIS.\tSt. Louis\t\t\t\nR\t2\t0.35 0.867 0.46 0.881\tD\tINDIANAPOLIS.\tIndianapolis\t\t\t\nR\t2\t0.35 0.888 0.46 0.910\tD\tCINCINN'TI\tCincinnati\t\t\t\nR\t2\t0.35 0.912 0.46 0.932\tD\tKANSAS CITY\tKansas City\t\t\t\nN\tImage 1 has no market report. Image 2 has \"THE MARKETS.\" with nine city reports, all recorded as distant. Indianapolis is not in the big-city list but is a large city, so it is treated as distant. Bboxes are approximate to about 0.01. The paper's own town is not identified on this page.",
+ "seconds": 19.61,
+ "cost": 0.00247,
+ "finish": "end_turn",
+ "usage": {
+  "prompt_tokens": 5764,
+  "completion_tokens": 3783
+ },
+ "provider": "claude-cli",
+ "error": null,
+ "model": "haiku",
+ "id": "ML_sn85033781_18881017e1",
+ "effort": "medium"
+}

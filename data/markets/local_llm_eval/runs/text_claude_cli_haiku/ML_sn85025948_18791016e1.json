@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3 3 3\nR\t3\t0.80 0.43 0.98 0.80\tD\tCincinnati Marktbericht.\tCincinnati\tCincinnati, 13. Oktober 1879.\t\tDistant: large city (Cincinnati); no rows.\nR\t3\t0.84 0.84 0.98 0.90\tD\tPittsburger Viehmarkt.\tPittsburg\t13. Okt. 1879\t\tDistant: Pittsburgh is a large city, not in the distant list but treated as distant; no rows.\nR\t3\t0.84 0.93 0.98 1.0\tL\tColumbus Marktbericht.\tColumbus\tColumbus, 14. Okt. 1879\t\tColumbus is not in the distant list and is treated as local (likely the paper's own town). Heading OCR \"Eslvntbus\" corrected.\n\t\tMehl\t\t$6.00—6.50\t\tu\t1\n\t\tWeizen\t\t$1.00—$1.05\t\tu\t1\n\t\tKorn\t\t40—45\tCts.\tu\t1\n\t\tRoggen\t\t60—66\t\tu\t1\n\t\tHafer\t\t30—35\tCts.\tu\t1\n\t\tWhisky\t\t$1.50—3.00\t\tu\t1\n\t\tSalz\t\t1.46—1.35\tFaß\tu\t1\n\t\tKartoffeln\t\t60—70\tCts.\tu\t1\n\t\tEier\t\t16—18\t\tu\t1\n\t\tButter\t\t18—20\t\tu\t1\n\t\tSchinken\t\t10—12\t\tu\t1\n\t\tSchultern\t\t?—8\t\tu\t0\n\t\tSchmalz\t\t6—8\t\tu\t1\n\t\tHeu\t\t$12.0?—14\t\tu\t1\nN\tThe Cincinnati report spans images 1 and 2 (overlapping text), the Pittsburgh report spans images 2 to 4, and the Columbus report starts at the end of image 4 and continues in image 5. The New York bond quotations in image 4 are not produce or stock prices and were skipped. Columbus \"Salz\" price is printed as 1.46—1.35 (range appears reversed), so verify. Columbus unit labels are sparse in the OCR, so per_text is left blank where none is printed.",
+ "usage": {
+  "prompt_tokens": 12110,
+  "completion_tokens": 10014
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 44.7,
+ "cost": 0.00697926,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85025948_18791016e1",
+ "extra": {},
+ "input": "ocr_text"
+}

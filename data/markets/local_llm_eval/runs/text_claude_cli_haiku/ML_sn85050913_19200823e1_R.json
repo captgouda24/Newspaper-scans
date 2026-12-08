@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t7 7 7\nR\t7\t0.435 0.66 0.615 0.80\tD\tRANGE IN PRICES.\t\t\tGrain quotations (Open/High/Low/Close for Sept, Dec, May). No city is printed in the OCR; treated as distant (likely Chicago quotations).\nR\t7\t0.435 0.80 0.615 0.87\tD\tSTOCK RECEIPTS.\t\t\tHogs 33,000 received, top $15.75. No city is printed; treated as distant on receipt volume.\nR\t7\t0.445 0.85 0.615 0.97\tL\tLOCAL MARKET.\tWebster City\t\t\tOCR reads \".,CAL MARKET.\" Market place assumed to be the paper's own town (Webster City exchange); not printed as such. Prices are unspecified buying or selling.\n\t\tShelled corn\t\t$1.??\t\tu\t0\n\t\tOats\t\t?\t\tu\t0\n\t\tWheat\t\t2.2?\t\tu\t1\n\t\tBarley\t\t$.7?\t\tu\t1\n\t\tEggs\t\t.42\t\tu\t1\n\t\tHUUMC\t\t.45\t\tu\t0\nN\tDaily Markets narrative on page 7 (eggs, butter, poultry) gives no prices and was skipped. Shelled corn price is partly garbled. Oats price is missing from the OCR. Wheat and Barley grade text is garbled (\"I'aab\"), so no grade was recorded. The row \"HUUMC\" (.45) is unreadable and may be butter; recorded as not legible. \"Piioiu- K: gs\" is read as Eggs. Per-unit not printed.",
+ "usage": {
+  "prompt_tokens": 7087,
+  "completion_tokens": 7780
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 35.02,
+ "cost": 0.00485766,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85050913_19200823e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

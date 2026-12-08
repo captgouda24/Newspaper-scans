@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.039 0.224 0.672 0.975\tL\tOwosso Markets.\tOwosso\tCorrected Every Friday Morning\t\t\n\t\tButter\tper lb\t10 to 13\tper lb\tunspecified\t1\n\t\tEggs\tper doz\t25 to ?\tper doz\tunspecified\t1\n\t\tPotatoes\ta\t?\tper cwt\tunspecified\t1\n\t\tOats\tper bushel\t?\tper bushel\tunspecified\t1\n\t\tWheat\tred\t78\tper bushel\tunspecified\t1\n\t\tWheat\twhite\tHi to 60\tper bushel\tunspecified\t1\n\t\tRye\tper bushel\t80 to W)\tper bushel\tunspecified\t1\n\t\tBeans\tper bushel\t?\tper bushel\tunspecified\t1\n\t\tCorn\tshelled\t?\tper bushel\tunspecified\t1\n\t\tCorn\tin ear\t?\tper bushel\tunspecified\t1\n\t\tHay\tprime No. 1\t8.00 to 9.00\tper ton\tunspecified\t1\n\t\tHay\t?\t6.00 to 7.00\tper ton\tunspecified\t1\n\t\tTimothy\tNo. 1\t7.00\tper ton\tunspecified\t1\n\t\tChoice alstke\tmixed r.\t8 00 to .00\tper ton\tunspecified\t1\n\t\tBaled bay\t?\t11.00 extra\tper ton\tunspecified\t1\n\t\tStraw\t?\t8.00\tper ton\tunspecified\t1\n\t\tHogs\tlive\tcwt\t8.60 to 8.75\tper cwt\tunspecified\t1\n\t\tHogs\tdressed\t?\t4.86 to 4.60\tper cwt\tunspecified\t1\n\t\tBeef\tlive\t?\t3.00 to 4.00\tper cwt\tunspecified\t1\n\t\tMutton\talive\t?\tJ.60 to 5.00\tper cwt\tunspecified\t1\n\t\tSpring Chickens\tlive\t?\t6c to 7c\tper lb\tunspecified\t1\n\t\tSpring Chlckena\tdressed\t?\t80 to Bo\tper lb\tunspecified\t1\n\t\tFowls\t?\t6 to 70\tper lb\tunspecified\t1\nR\t2\t0.361 0.573 0.539 0.824\tD\tMichigan Central Stock Yards, Detroit.\tDetroit\t\t\t\nN\t1\tThe OCR text for \"Owosso Markets\" is extremely noisy, with many characters misread (e.g., \"KVKRY\" for \"EVERY\", \"MORNINO\" for \"MORNING\", \"KggH\" for \"Eggs\", \"Hi\" for \"75\" or similar, \"alstke\" for \"alder\" or \"all\", \"J.60\" for \"4.60\"). Prices like \"80 to W)\" and \"8.00 to .00\" are likely corrupted. The \"Owosso Savings Bunk\" is likely \"Owosso Savings Bank\".\nN\t2\tThe OCR for the Detroit market is also very noisy, with \"83\" likely being \"$3\" or similar, and \"85.00 5.50\" likely being \"$5.00-$5.50\". \"crippien\" is likely \"cripples\".",
+ "usage": {
+  "prompt_tokens": 2473,
+  "completion_tokens": 794,
+  "total_tokens": 3267,
+  "cost": 0.000309455,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000309455,
+   "upstream_inference_prompt_cost": 0.000210205,
+   "upstream_inference_completions_cost": 9.925e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 5.45,
+ "cost": 0.000309455,
+ "error": null,
+ "model": "qwen/qwen3.5-9b",
+ "id": "ML_sn97070614_18990526e1",
+ "extra": {},
+ "input": "ocr_text"
+}

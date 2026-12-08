@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t2 2 2\nR\t2\t0.856 0.08 0.995 0.24\tL\tHOME MARKETS.\t\t\tNo town printed in this region; treated as local because it is a \"Home Markets\" heading\n\t\tHay\tchoice\t7.00\tper ton\tu\t1\n\t\tblLvSs\t\t10\tper no.\tu\t0\n\t\tApples\twholesale\t2?@2.30\tper barrel\tu\t1\n\t\tApples\tretail\t1\tper bushel\tu\t1\n\t\tEggs\twholesale\t16c\t\tu\t1\n\t\tEggs\tretail\t2?\t\tu\t0\n\t\tLard\twholesale\t?\tper iud1.\tu\t0\n\t\tCllr.ivsl-\tKansas\t?\t\tu\t0\n\t\tWheat\tNo. 2\t7?\t\tu\t0\n\t\tWheat\tNo. 3\t?\t\tu\t0\n\t\tWheat\trejected\t60\t\tu\t1\n\t\tCorn\tfrom wagons\t21\tper bushel\tu\t1\n\t\tPotatoes\tEarly Rose\t?\t\tu\t0\n\t\tPotatoes\tPeach Blows\t?\t\tu\t0\n\t\tPotatoes\tretail\t?\tper bushel\tu\t0\n\t\tFlour\tchoice family XXXX\t7?\t\tu\t0\n\t\tFlour\tGolden Cattle\t?\t\tu\t0\n\t\tFlour\tDexter\t?\t\tu\t0\n\t\tFlour\tWestern Rose\t11?50\t\tu\t0\n\t\tFlour\tWaldron W.\t?7\t\tu\t0\n\t\tFlour\tPremium XXXX\t13.50\t\tu\t1\n\t\tButter\twholesale\t?\t\tu\t0\n\t\tButter\tretail\t?\t\tu\t0\n\t\tBran\t\t?\tper ton\tu\t0\n\t\tShip stuff\t\t?\tper ton\tu\t0\n\t\tOnions\twholesale\t5?0c\tper bushel\tu\t0\n\t\tOnions\tretail\t1\t\tu\t0\n\t\tChickens\twholesale\t?00\t\tu\t0\n\t\tChickens\tretail\t3?00\tper dozen\tu\t0\n\t\tTurkeys\tdressed, retail\t10\tper pound\tu\t1\n\t\tGeese\tdressed\t10\tper pound\tu\t1\n\t\tDucks\tdressed\t?\teach\tu\t0\n\t\tBacon\tretail, sides\t10c\t\tu\t1\n\t\tBacon\tcountry hams\t17?\t\tu\t0\n\t\tHoney\t\t?\tper pound\tu\t0\n\t\tCranberries\t\t?\tper bbl\tu\t0\n\t\tOlSAMilis\t\t15?25\tper bbl\tu\t0\n\tStock Market\tBeef cows\t\t2?@3c\t\tu\t0\n\tStock Market\tMutton\t\t?\t\tu\t0\n\tStock Market\tHogs\t\t?25\tper cwt\tb\t0\nR\t2\t0.856 0.25 0.995 0.28\tD\tNEW YORK MONEY MARKET\tNew York\tNew Yobx. December ?(.\t\tDistant city market\nR\t2\t0.856 0.28 0.995 0.345\tD\tNEW YORK PRODUCE MARKET\tNew York\tNew York. December SI.\t\tDistant city market\nR\t2\t0.858 0.36 0.996 0.43\tD\tST. LOUIS PRODUCE MARKET\tSt. Louis\tHr. Locis, IHs-ember \"4.\t\tDistant city market\nR\t2\t0.858 0.43 0.996 0.48\tD\tST. LOUIS STOCK MARKET\tSt. Louis\tHT. Niels, December!!.\t\tDistant city market\nR\t2\t0.858 0.48 0.996 0.56\tD\tCHICAGO PRODUCE MARKET\tChicago\tChicago. December SI.\t\tDistant city market; text continues into image 1\nR\t2\t0.856 0.58 0.995 0.66\tD\tCHICAGO STOCK MARKET\tChicago\tChicago, December Si.\t\tDistant city market\nR\t2\t0.856 0.66 0.995 0.72\tD\tKANSAS CITY PRODUCE MARKET\tKansas City, Mo.\tDecember 2 1.\t\tDistant city market\nR\t2\t0.856 0.72 0.995 0.78\tD\tKANSAS CITY STOCK MARKET\tKansas City, Mo.\tDee mtr:\t\tDistant city market\nN\tHome markets: town not printed, so the L classification is inferred. Digits are uncertain in several rows (hay \"57 00\" read as 7.00, \"IS 25\", \"lloos J ivS 1 25\"). \"Few o tiered\" read as \"Few offered\". The \"tteveipU goodot medium\" fragment is unclear and skipped. Chicago produce text appears in both images 1 and 3 and is listed once.",
+ "usage": {
+  "prompt_tokens": 10276,
+  "completion_tokens": 22870
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 96.89,
+ "cost": 0.013040460000000002,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84027691_18781226e1",
+ "extra": {},
+ "input": "ocr_text"
+}

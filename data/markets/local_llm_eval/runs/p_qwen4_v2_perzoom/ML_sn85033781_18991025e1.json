@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "seconds": 60.86,
+ "cost": 0.0031218,
+ "provider": "Morph",
+ "usage": {
+  "prompt_tokens": 4882,
+  "completion_tokens": 7858
+ },
+ "text": "P\t2\nR\t2\t0.05 0.31 0.55 0.47\tD\tTHE MARKETS.\tNew York\tOct. 23\t\t\nR\t2\t0.05 0.47 0.55 0.60\tD\tTHE MARKETS.\tChicago\t\t\nR\t2\t0.05 0.585 0.55 0.635\tD\tTHE MARKETS.\tMilwaukee\t\t\nR\t2\t0.05 0.635 0.55 0.685\tD\tTHE MARKETS.\tKansas City\t\t\nR\t2\t0.05 0.685 0.55 0.735\tD\tTHE MARKETS.\tSt. Louis\t\t\nR\t2\t0.05 0.735 0.55 0.775\tD\tTHE MARKETS.\tOmaha\t\t\nN\tThe only market column on the page is \"THE MARKETS.\" comprising big-city reports (New York, Chicago, Milwaukee, Kansas City, St. Louis, Omaha); all are distant, so no price rows are transcribed. No local market report present.\nR\t2\t0.06 0.04 0.21 0.14\tL\tOur Local Markets.\t\t\tPrices paid by our merchants and dealers (buying).\n\t\tFat cattle\ton foot\t3 to 4c\t\tb\t1\n\t\tHogs\talive\t4½c\t\tb\t1\n\t\tHogs\tdressed\t5½c\t\tb\t1\n\t\tShear\t\t3 to 4c\t\tb\t1\n\t\tChickens\tSpring\t7c\t\tb\t1\n\t\tButter\t\t16c\t\tb\t1\n\t\tEggs\t\t16c\t\tb\t1\n\t\tPotatoes\tnew\t30c\t\tb\t1\n\t\tWheat\twhite\t63c\t\tb\t1\n\t\tWheat\tRed\t63c\t\tb\t1\n\t\tOats\tnew\t25c\t\tb\t1\n\t\tCorn\t\t35c\t\tb\t1\n\t\tRye\t\t52c\t\tb\t1\n\t\tBuckwheat\t\t60c\t\tb\t1\nN\tPage also has an \"Additional Local\" section of news notes (not market prices); skipped.",
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85033781_18991025e1",
+ "extra": {},
+ "prompt": "v2",
+ "per_zoom": true
+}

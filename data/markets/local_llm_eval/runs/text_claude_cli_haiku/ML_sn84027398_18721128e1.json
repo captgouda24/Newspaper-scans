@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1 3 3\nR\t3\t0.475 0.78 0.686 0.83\tD\tCHICAGO\tChicago\tNovember 17\t\tDistant; OCR 'CHICAOO'. No rows.\nR\t3\t0.475 0.84 0.686 0.88\tL\ttAVE*ron, srovaaaaa tf, lira.\tDavenport?\tsrovaaaaa tf, lira.\t\tOCR 'tAVE*ron' read as Davenport. Not on the big-city list, so treated as a nearby town. Date unreadable.\n\t\tCorn\t\t?&2\t\tu\t0\n\t\tPotatoes\t\t?22\t\tu\t0\nR\t3\t0.475 0.895 0.686 0.925\tL\tMpacATura. Kov. S7,1I7S.\tMuscatine\tKov. S7,1I7S.\t\tOCR 'MpacATura' read as Muscatine. Year unclear.\n\t\tWheat\tnew\t??\t\tu\t0\n\t\tBarley\t\t40@70\t\tu\t1\n\t\tPotatoes\tnew\t?\t\tu\t0\n\t\tHogs\tlive\t?\t\tu\t0\nR\t3\t0.475 0.925 0.686 0.965\tL\tffrAWWeon, JTbv. S7, 1S7S.\t?\tJTbv. S7, 1S7S.\t\tMarket place unreadable; included as local on an unverified nearby-town judgment.\n\t\tWheat\tSpring No. 1\t?1,18\t\tu\t1\n\t\tWheat\tdo do\t86@90\t\tu\t1\n\t\tCorn\tin the ear\t18\tcts\tu\t1\n\t\tCorn\tshelled\t90\tdo\tu\t1\n\t\tOats\tNo. 2\t14\tdo\tu\t1\n\t\tOats\tRejected\t1?\t\tu\t1\nN\tImage 1 is store advertisements (piano, tailor, meat-shop ads), not market reports. Image 3 repeats the lower part of image 2 on page 3 and was transcribed once. A lone \"-v 16\" line in the Muscatine block has no commodity and was skipped. OCR 'ots' read as 'cts'. Hogs grade 'lin' read as 'live'. Davenport and Muscatine headings and dates are partly unreadable.",
+ "usage": {
+  "prompt_tokens": 7295,
+  "completion_tokens": 14184
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 61.12,
+ "cost": 0.008101259999999999,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84027398_18721128e1",
+ "extra": {},
+ "input": "ocr_text"
+}

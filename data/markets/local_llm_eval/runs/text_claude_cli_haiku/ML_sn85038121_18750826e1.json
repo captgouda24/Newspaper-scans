@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.6 0.755 0.756 1.0\tD\tLive Stock Markets.\tCincinnati\tAug. 21.\t\t\tDistant: Cincinnati is a big city. Heading and date only; no rows transcribed.\nR\t3\t0.72 0.098 0.855 0.405\tL\tGallipolis Prices Current.\tGallipolis\tFor the week ending Aug. 25, 1875.\tCorrected weekly by D. S. FORD.\tLocal buying list for country produce. Retail price list omitted (store prices, not market report). Same report also appears in image 2.\n\t\tBuying prices for country produce\tWheat\tred\t1 40@? 00\tbush\tb\t0\n\t\tBuying prices for country produce\tWheat\twhite\t1 ?0@? 00\tbush\tb\t0\n\t\tBuying prices for country produce\tCorn\t\t70@80\t\tb\t1\n\t\tBuying prices for country produce\tRye\t\t1 ?00\t\tb\t0\n\t\tBuying prices for country produce\tBarley\t\t1 13@?00\t\tb\t0\n\t\tBuying prices for country produce\tSugar Cane Seed\t\t25\tbush\tb\t1\n\t\tBuying prices for country produce\tOats\t\t4?@?0\t\tb\t0\n\t\tBuying prices for country produce\tFlaxseed\t\t1 75\t\tb\t1\n\t\tBuying prices for country produce\tFlour\t\t3 75@? 25\tcwt\tb\t0\n\t\tBuying prices for country produce\tCorn Meal\t\t80\tbush\tb\t1\n\t\tBuying prices for country produce\tPotatoes\t\t40@?50\tbush\tb\t0\n\t\tBuying prices for country produce\tWhite Beans\t\t1 50@1 75\t\tb\t1\n\t\tBuying prices for country produce\tDried Apples\t\t1 00@?50\tbush\tb\t0\n\t\tBuying prices for country produce\tDried Peaches\t\t2 00@?2 50\tbush\tb\t0\n\t\tBuying prices for country produce\tFeathers\t\t50\t\tb\t1\n\t\tBuying prices for country produce\tButter\t\t18 to 20\t\tb\t1\n\t\tBuying prices for country produce\tEggs\t\t10@12\tdoz\tb\t1\n\t\tBuying prices for country produce\tBacon\tHams\t1400\t\tb\t0\n\t\tBuying prices for country produce\tBacon\tSides\t14@?00\t\tb\t0\n\t\tBuying prices for country produce\tBacon\tShoulders\t12@?\t\tb\t0\n\t\tBuying prices for country produce\tHay\t\t14 00@16 00\tton\tb\t1\n\t\tBuying prices for country produce\tSorghum Molasses\t\t45@50\tgal\tb\t1\n\t\tBuying prices for country produce\tGreen Hides\t\t6 to ?\tlb\tb\t0\nN\tImage 2 duplicates the Gallipolis report in image 3, so it is recorded once. Several prices are garbled in the OCR (e.g. wheat, rye, barley, oats, flour, hides) and are marked legible 0 or partly ?. Buckwheat flour has no printed price and is omitted. Commodity \"live\" was read as Rye.",
+ "usage": {
+  "prompt_tokens": 8421,
+  "completion_tokens": 8554
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 37.07,
+ "cost": 0.00551146,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85038121_18750826e1",
+ "extra": {},
+ "input": "ocr_text"
+}

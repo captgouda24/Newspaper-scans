@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 4 4 4\nR\t3\t0.156 0.47 0.324 0.58\tL\tEATON MARKET.\tEaton\t\t\tLocal: the paper's own town. Bbox estimated from region. Grocery items (molasses, sugar, tea, salt, mackerel, fish, syrup) not transcribed.\n\t\tFlour\t\t51\tper bbl\tu\t0\n\t\tWheat\t\t1??\tdo\tu\t0\n\t\tCorn\t\t?\tdo\tu\t0\n\t\tClover Seed\t\t6 20\tdo\tu\t1\n\t\tButter\t\t1?@2?\tper lb\tu\t0\n\t\tEggs\t\t?\tper doz\tu\t0\n\t\tHay\t\t16 00\tper ton\tu\t1\nR\t4\t0.44 0.00 0.61 0.72\tD\tCINCINNATI MARKETS.\tCincinnati\t\t\tDistant city. Text spans images 3, 4 and 5. No rows transcribed.\nN\tImage 2 (page 3) is a store advertisement, not a market report. Eaton prices are noisy OCR: the flour value has no decimal point, and the wheat, corn, butter and eggs values are partly unreadable. No dates for the Eaton report appear in the OCR text.",
+ "usage": {
+  "prompt_tokens": 12097,
+  "completion_tokens": 7277
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 35.05,
+ "cost": 0.00560816,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85034457_18710914e1",
+ "extra": {},
+ "input": "ocr_text"
+}

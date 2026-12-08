@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2 4 5 2\nR\t2\t0.66 0.58 0.82 0.885\tD\tDETROIT QUOTATIONS\tDetroit\t\t\nImages 1 and 4 are the same page-2 market column; Detroit is a big-city report, so noted only, no rows. Above the heading the same column gives butter closings \"New York 65 l-2c; Chicago 62 l-2c; Philadelphia 66c; Boston 53 l-2c\" (distant cities).\nN\tImage 2 is a grocery/coffee store advertisement (no market prices). Image 3 is notices and cards of thanks, including a \"POULTRY WANTED\" notice by H. E. Clark, Roseburg, which promises the highest market price but prints no prices, so nothing transcribed.",
+ "usage": {
+  "prompt_tokens": 4158,
+  "completion_tokens": 1362,
+  "total_tokens": 5520,
+  "cost": 0.0007398,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0007398,
+   "upstream_inference_prompt_cost": 0.00024948,
+   "upstream_inference_completions_cost": 0.00049032
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1173,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 5.51,
+ "cost": 0.0007398,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn98066406_19201230e1",
+ "extra": {},
+ "input": "ocr_text"
+}

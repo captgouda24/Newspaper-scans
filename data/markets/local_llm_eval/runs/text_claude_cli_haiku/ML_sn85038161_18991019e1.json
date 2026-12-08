@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.627 0.70 0.979 0.74\tD\tTHE MARKETS.\tCincinnati\tOct. ?\t \tbig-city market; no rows\nR\t6\t0.627 0.74 0.979 0.76\tD\tCHICAGO.\tChicago\t\t\tbig-city market; no rows\nR\t6\t0.627 0.76 0.979 0.78\tD\tNEW YORK.\tNew York\t\t\tbig-city market; no rows\nR\t6\t0.627 0.78 0.979 0.80\tD\tBALTIMORE.\tBaltimore\t\t\tbig-city market; no rows\nR\t6\t0.627 0.80 0.979 0.82\tD\tINDIANAPOLIS.\tIndianapolis\t\t\tbig-city market; no rows\nR\t6\t0.627 0.85 0.979 0.94\tL\tHILLSBORO MARKETS.\tHillsboro\tTuesday, Oct. 10, 1899\tCorrected Weekly by Richards, Stevens & Co., Retail Grocers\tlocal town grocers' buying, retail and live stock lists\n\tBUYING PRICES\tWheat\t\t65\tbushel\tb\t1\n\tBUYING PRICES\tCorn\tNew\t25\t\tb\t1\n\tBUYING PRICES\tOats\t\t22\t\tb\t1\n\tBUYING PRICES\tPotatoes\t\t40@15?\t\tb\t1\n\tBUYING PRICES\tWhite Beans\t\t?\tbushel\tb\t0\n\tBUYING PRICES\tButter\t\t12@14\t\tb\t1\n\tBUYING PRICES\tEggs\t\t15\tdozen\tb\t1\n\tBUYING PRICES\tYoung Chickens\t\t6\t\tb\t1\n\tBUYING PRICES\tChickens\t\t?\tlb\tb\t0\n\tBUYING PRICES\tTurkeys\t\t6@4?\tlb\tb\t1\n\tBUYING PRICES\tDucks\t\t?\tlb\tb\t0\n\tBUYING PRICES\tBacon, Hams\t\t7@8\tpound\tb\t1\n\tBUYING PRICES\tBacon, Sides\t\t5\t\tb\t1\n\tBUYING PRICES\tBacon, Shoulders\t\t?\t\tb\t0\n\tBUYING PRICES\tLard\t\t6\t\tb\t1\n\tBUYING PRICES\tHay\t\t8@900\tton\tb\t1\n\tRETAIL PRICES\tEx. C Sugar\t\t6?\t\ts\t1\n\tRETAIL PRICES\t& Sugar\t\t6\t\ts\t1\n\tRETAIL PRICES\tGranulated Sugar\t\t6\t\ts\t1\n\tRETAIL PRICES\tCut Loaf and Powdered Sugar\t\t8?\t\ts\t1\n\tRETAIL PRICES\tCoffee\tRio\t10@16\t\ts\t1\n\tRETAIL PRICES\tTea\tImperial, Y. H. and G. P.\t25@80\t\ts\t1\n\tRETAIL PRICES\tTea\tBlack\t?@80\t\ts\t1\n\tRETAIL PRICES\tCheese\tfactory\t15@19\t\ts\t1\n\tRETAIL PRICES\tFlour\tgood family brands\t1 80@2 00\tcwt\ts\t1\n\tRETAIL PRICES\tMolasses\tN. O.\t45\tgallon\ts\t1\n\tRETAIL PRICES\tGolden Syrup\t\t25\t\ts\t1\n\tRETAIL PRICES\tCoal Oil\t\t10@15\t\ts\t1\n\tRETAIL PRICES\tSalt\t\t90\t\ts\t1\n\tRETAIL PRICES\tHams\tcity sugar cured\t12@13\tpound\ts\t1\n\tLIVE STOCK\tBeeves\tgross\t8 00@3 60\tcwt\tu\t1\n\tLIVE STOCK\tBeeves\tshipping\t4 00@4 60\tcwt\tu\t1\n\tLIVE STOCK\tSheep and Lambs\t\t3 00@4 00\tcwt\tu\t1\n\tLIVE STOCK\tHogs\tgross\t3 60@4 00\tcwt\tu\t1\n\tLIVE STOCK\tStock Hogs\tgross\t3 40@4 00\t\tu\t1\n\tLIVE STOCK\tMilch cows\twith calves\t20 00@80 00\t\tu\t1\nN\tHillsboro report is dated Oct. 10 1899 as printed, though this issue is dated Oct. 19. Cincinnati date reads \"IS\" in OCR and was not resolved. Price rows with OCR-doubtful digits are marked ? or noted: Potatoes \"40a 15\" (range looks inverted), Tea Black first figure, Beeves \"8 00\" (leading figure may be $), Milch cows \"80 00\", Hay \"900\" (decimal point not printed in OCR), Flour \"1 80\" and \"2 00\" (decimal points not printed in OCR). Corn \"a 25\" has no per unit printed. Blank entries for Flour per barrel and Sorghum were skipped. Live stock section side is not stated, so marked unspecified. Bounding boxes are estimates from the region box. Sheriff's sale and patent advertisement were skipped.",
+ "usage": {
+  "prompt_tokens": 8363,
+  "completion_tokens": 12565
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 53.82,
+ "cost": 0.00750536,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85038161_18991019e1",
+ "extra": {},
+ "input": "ocr_text"
+}

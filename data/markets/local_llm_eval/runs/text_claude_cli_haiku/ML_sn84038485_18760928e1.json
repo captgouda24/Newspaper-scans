@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1 1 2 2\nR\t1\t0.205 0.74 0.345 0.80\tD\t\tSt. Louis\t\t\tNo heading printed; paragraph beginning \"THE latest reports from St. Louis.\" Big-city market, not transcribed.\nR\t1\t0.725 0.78 1.0 0.87\tD\tTHE MARKETS. NEW YORK.\tNew York\t\t\tBig-city market, not transcribed.\nR\t1\t0.725 0.87 1.0 0.94\tD\tCHICAGO.\tChicago\t\t\tBig-city market, not transcribed.\nR\t1\t0.725 0.94 1.0 1.0\tD\tEAST LIBERTY.\tEast Liberty\t\t\tStock-yard market in the Pittsburgh area, far from this paper's town, so treated as distant. Not transcribed.\nR\t2\t0.211 0.74 0.351 0.79\tD\t\tSt. Louis\t\t\tNo heading printed; same St. Louis paragraph as page 1. Not transcribed.\nR\t2\t0.729 0.79 0.948 0.86\tD\tTHE MARKETS. NEW YORK.\tNew York\t\t\tBig-city market, not transcribed.\nR\t2\t0.729 0.86 0.948 0.94\tD\tCHICAGO.\tChicago\t\t\tBig-city market, not transcribed.\nR\t2\t0.729 0.94 0.948 1.0\tD\tEAST LIBERTY.\tEast Liberty\t\t\tStock-yard market in the Pittsburgh area, treated as distant. Not transcribed.\nN\tPages 1 and 2 carry the same market and St. Louis text, so these are duplicate OCR reports. No local market report appears in this issue.",
+ "usage": {
+  "prompt_tokens": 10618,
+  "completion_tokens": 5038
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 23.45,
+ "cost": 0.0041928600000000005,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84038485_18760928e1",
+ "extra": {},
+ "input": "ocr_text"
+}

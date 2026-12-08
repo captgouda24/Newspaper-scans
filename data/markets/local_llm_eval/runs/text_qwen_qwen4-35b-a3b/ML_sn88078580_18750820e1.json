@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.70 0.85 0.84 0.95\tL\tTHE MARKETS. ASHTABULA MARKET.\tAshtabula\tAug. 16, 1875\tDealers Pay the following Prices.\tLocal town market list; OCR of this region is badly degraded, almost every figure unreadable.\n\tCorn\tshelled\t?\t\tu\t0\n\tOats\told\t?\t\tu\t0\n\tCorn Meal\t\t?\t\tu\t0\n\tBran\t\t?\tper ton\tu\t0\n\tSalt\t\t?\tper bbl. at Harbor\tu\t0\n\tApples\t\t?\t\tu\t0\n\tPotatoes\told, retail\t?\t\tu\t0\n\tPotatoes\tnew\t?\t\tu\t0\n\tBlackberries\t\t?\t\tu\t0\n\tVinegar\t\t?\tper gallon\tu\t0\n\tBeans\tdried\t?\t\tu\t0\nN\tSeveral further lines in the list (a line reading \"18.00 36.00\", and items possibly eggs, cheese, peas, hay and dressed poultry) were too garbled to identify either the commodity or the price, so they are omitted rather than guessed.",
+ "usage": {
+  "prompt_tokens": 1828,
+  "completion_tokens": 3894,
+  "total_tokens": 5722,
+  "cost": 0.00151152,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00151152,
+   "upstream_inference_prompt_cost": 0.00010968,
+   "upstream_inference_completions_cost": 0.00140184
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3619,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 29.76,
+ "cost": 0.00151152,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88078580_18750820e1",
+ "extra": {},
+ "input": "ocr_text"
+}

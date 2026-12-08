@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.041 0.169 0.302 0.525\tL\tHARRISON MARKET.\tHarrison\t11/15/18\tHome Markets\nR\t2\t0.171 0.475 0.359 0.765\tL\tGRANT GUTHRIE.\tGrant Guthrie\t11/15/18\tHome Markets\nN\tNo market report in image 1.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1751,
+  "completion_tokens": 119
+ },
+ "finish": "stop",
+ "seconds": 21.1,
+ "ttft_s": 6.0,
+ "prefill_tok_s": 289.6,
+ "decode_tok_s": 7.82,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "id": "ML_2018270201_18921229e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   444,
+   1012
+  ],
+  [
+   417,
+   1077
+  ]
+ ],
+ "rss_peak_gb": 5.76,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 450000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 1.6
+ }
+}

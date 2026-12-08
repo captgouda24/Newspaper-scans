@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3\nR\t1\t0.30 0.215 0.464 0.262\tD\tCLEVELAND LIVE STOCK\tCleveland\t\t\nR\t1\t0.30 0.262 0.464 0.300\tD\tPITTSBURGH LIVE STOCK\tPittsburgh\t\t\nR\t1\t0.30 0.298 0.464 0.350\tL\tLOCAL PRODUCE\t\t\tThe following are prices paid by H. V. Smoot for farm produce, delivered at his warehouses\tTown not legible in the region; dealer's buying list, so recorded as local\n\tLOCAL PRODUCE\tFresh Eggs\t\t3?c\t\tb\t1\n\tLOCAL PRODUCE\tCountry Butter\tNo. 1\t3?c\t\tb\t1\n\tLOCAL PRODUCE\tCountry Butter\tNo. 2\t27c\t\tb\t1\n\tLOCAL PRODUCE\tHeavy Hens\t\t28c\t\tb\t1\n\tLOCAL PRODUCE\tLight Hens\t\t2?c\t\tb\t1\n\tLOCAL PRODUCE\tHeavy Spring Chickens\t\t2?c\t\tb\t1\n\tLOCAL PRODUCE\tSmall Spring Chickens\t\t26c\t\tb\t1\n\tLOCAL PRODUCE\tOld Roosters\t\t18c\t\tb\t1\n\tLOCAL PRODUCE\tDucks\t\t2?c\t\tb\t1\n\tLOCAL PRODUCE\tGeese\t\t20c\t\tb\t1\n\tLOCAL PRODUCE\tTurkeys\t\t28c\t\tb\t1\nN\tImage 3 is an overlapping upper part of the same page 5 region: it repeats the Cleveland heading and shows the tail of the stock report above it (hogs receipts 11,000, market active; cattle receipts 15,000, steady, cows and heifers 7.75@7.50; sheep receipts 1,500, market strong) whose heading and city name fall above the region, so it is not recorded. Image 2 is a grocery store retail price advertisement (corn meal, potatoes, flour, tea, etc.), not a market report. In the LOCAL PRODUCE list several cents figures are blurred in the OCR (printed as 3Cc, 3Go, 2Cc, 2Co), so the doubtful digit is given as ?.",
+ "usage": {
+  "prompt_tokens": 2908,
+  "completion_tokens": 8222,
+  "total_tokens": 11130,
+  "cost": 0.0031344,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0031344,
+   "upstream_inference_prompt_cost": 0.00017448,
+   "upstream_inference_completions_cost": 0.00295992
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7684,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 36.25,
+ "cost": 0.0031344,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88078751_19190331e1",
+ "extra": {},
+ "input": "ocr_text"
+}

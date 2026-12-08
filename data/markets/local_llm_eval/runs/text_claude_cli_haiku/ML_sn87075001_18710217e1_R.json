@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.041 0.43 0.187 0.47\tL\t\t\t\t\t\n\thome markets\tButter\t\t20\tper pound\tu\t1\n\thome markets\tEggs\t\t20\tper dozen\tu\t1\n\thome markets\tWheat\t\t1.10\t\tu\t1\n\thome markets\tFlour\t\t5.50\tper barrel\tu\t1\n\thome markets\tFlour\t\t1.75\tper sack\tu\t1\n\thome markets\tPotatoes\t\t1?\tper bushel\tu\t0\n\thome markets\tPotatoes\t\t30\tper peck\tu\t1\nR\t4\t0.371 0.70 0.522 0.75\tD\tMARKETS. NEW YORK.\tNew York\t\t\t\nR\t4\t0.371 0.75 0.522 0.84\tD\tCHICAGO\tChicago\t\t\t\nR\t4\t0.371 0.84 0.522 0.89\tD\tCINCINNATI\tCincinnati\t\t\t\nR\t4\t0.371 0.89 0.522 0.93\tD\tST. LOUIS\tSt. Louis\t\t\t\nR\t4\t0.371 0.93 0.522 0.99\tD\tMILWAUKEE\tMilwaukee\t\t\t\nN\tLocal report has no printed heading, date, or town name; treated as local because it refers to \"the home markets.\" Corn is \"not to be had at any price\" (no figure), and groceries, pork and beef are \"at the old prices\" (no figures), so none are recorded. Potatoes \"f I a J bushel\" is unclear: the bushel price is recorded as 1? with legible 0. Wheat has no per-unit printed. Sides are unspecified because the paragraph says \"retailing\" without stating buying or selling. Distant city reports are from the page 4 MARKETS block and have no rows.",
+ "usage": {
+  "prompt_tokens": 8309,
+  "completion_tokens": 4988
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 23.59,
+ "cost": 0.0037060600000000006,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn87075001_18710217e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

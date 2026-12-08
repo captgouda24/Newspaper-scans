@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nN\tOnly a retail clothing advertisement (ladies' and misses' coats). Its closing line \"Bring In Your Poultry—Highest Prices Paid / E. Bilbarz & Son\" is a dealer's advertisement with no prices printed, so no market report is transcribed.",
+ "usage": {
+  "prompt_tokens": 1269,
+  "completion_tokens": 233,
+  "total_tokens": 1502,
+  "cost": 0.00016002,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00016002,
+   "upstream_inference_prompt_cost": 7.614e-05,
+   "upstream_inference_completions_cost": 8.388e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 171,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Io Net",
+ "finish": "stop",
+ "seconds": 2.98,
+ "cost": 0.00016002,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87057928_19091014e1",
+ "extra": {},
+ "input": "ocr_text"
+}

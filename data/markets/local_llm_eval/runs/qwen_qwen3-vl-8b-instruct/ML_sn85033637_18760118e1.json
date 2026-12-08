@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.06 0.70 0.18 0.84\tL\tOSKALOOSA MARKETS.\tOskaloosa\tCorrected Wednesday\t\t\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\nR\t3\t0.75 0.19 0.87 0.26\tD\tNEW YORK MARKET.\tNew York\tJan. 17.\t\t\n\t\tWheat\trejected\t$1 00\tper bu\ts\t1\n\t\tWheat\tNo 3 Milwaukee\t$1.25\tper bu\ts\t1\n\t\tWheat\tNo 1\t$1.35\tper bu\ts\t1\n\t\tWheat\tprime amber in store\t$1.46\tper bu\ts\t1\n\t\tCorn\tnew mixed\t65c\tper bu\ts\t1\n\t\tCorn\tno grade\t57c\tper bu\ts\t1\n\t\tOats\t47@47½c\tper bu\ts\t1\n\t\tDressed hogs\tfrom $8.50 to $9\tper head\ts\t1\n\t\tGold\t113¼\tper oz\ts\t1\nR\t3\t0.5 0.1 0.7 0.3\tD\tCHICAGO GRAIN\tChicago\t\t\t\nR\t3\t0.75 0.19 0.87 0.26\tD\tTOLEDO MARKET.\tToledo\tJan. 15.\t\t\n\t\tWheat\tamber\t$1 25\tper bu\ts\t1\n\t\tWheat\tamber\t$1 27\tper bu\ts\t1\n\t\tWheat\tFebruary\t$1 29½\tper bu\ts\t1\n\t\tWheat\tApril\t$1 32\tper bu\ts\t1\n\t\tWheat\tNo. 1 white Michigan\t$1 28\tper bu\ts\t1\n\t\tWheat\textra\t$1 39\tper bu\ts\t1\n\t\tCorn\t46½c\tper bu\ts\t1\n\t\tDressed hogs\t$8 15@8 20\tper head\ts\t1\n\t\tClover seed\t$7 50\tper bu\tb\t1\nN\tNote: \"HILLSDALE, January 17, 1875\" is printed under \"MARKETS.\" heading, so the local market is Hillsdale, not Oskaloosa.",
+ "usage": {
+  "prompt_tokens": 3093,
+  "completion_tokens": 560,
+  "total_tokens": 3653,
+  "cost": 0.00110173,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00110173,
+   "upstream_inference_prompt_cost": 0.00068173,
+   "upstream_inference_completions_cost": 0.00042
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 15.04,
+ "cost": 0.00110173,
+ "error": null,
+ "model": "qwen/qwen3-vl-8b-instruct",
+ "id": "ML_sn85033637_18760118e1",
+ "extra": {}
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1 2\t0.44 0.76 0.60 0.90\tL\tMcArthur Market\tMcArthur\t\t\t\n\t\tFlour\t\t100\tper sac\tu\t1\n\t\tCorn meal\t\t?\tper ton\tu\t0\n\t\tCorn\t\t.60\t\tu\t1\n\t\tOats\t\t.45\t\tu\t1\n\t\tWheat\t",
+ "usage": {
+  "prompt_tokens": 2398,
+  "completion_tokens": 16000,
+  "total_tokens": 18398,
+  "cost": 0.00590388,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00590388,
+   "upstream_inference_prompt_cost": 0.00014388,
+   "upstream_inference_completions_cost": 0.00576
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 15899,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "length",
+ "seconds": 42.61,
+ "cost": 0.00590388,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038222_18740528e1",
+ "extra": {},
+ "input": "ocr_text"
+}

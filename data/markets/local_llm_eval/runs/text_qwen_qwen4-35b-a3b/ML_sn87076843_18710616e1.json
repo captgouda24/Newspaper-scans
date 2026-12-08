@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 4 4\nR\t3\t0.467 0.30 0.619 0.355\tL\tPERRYSBURG MARKET.\tPerrysburg\tJune 15, 1871.\tCorrected weekly by Gilbert Beach and James P. Averill.\t\n\t\tWheat\t\t30@38\tper bu\tu\t1\n\t\tFlour\t\t6.00@7.60\tper bbl\tu\t1\n\t\tCorn\t\t65c\tper 100 lbs\tu\t1\n\t\tOats\t\t48@60c\t\tu\t1\n\t\tCorn\tshelled\t60@52c\t\tu\t1\n\t\tRye\t\t70c\t\tu\t1\n\t\tBuckwheat Flour\t\t6.00\t\tu\t1\n\t\tPork\t\t$20@$22\tper bbl\tu\t1\n\t\tChickens\t\t10c\t\tu\t1\n\t\tHogs\t\t?@7.00\t\tu\t0\n\t\tTurkeys\t\t12c\tper lb\tu\t1\n\t\tPotatoes\t\t70@75c\t\tu\t1\n\t\tBeans\tNavy\t3.60\t\tu\t1\n\t\tDried Apples\t\t7c\t\tu\t1\n\t\tBeans\tcommon\t1.60\t\tu\t1\n\t\tButter\t\t12?c\t\tu\t0\n\t\tLard\t\t1?c\t\tu\t0\n\t\tEggs\t\t12c\t\tu\t1\n\t\tFeathers\t\t60c\t\tu\t1\n\t\tBeeswax\t\t25@30c\t\tu\t1\n\t\tHides and Skins\tgreen hides\t7@8c\t\tu\t0\n\t\tHides and Skins\tdo dry\t14c\t\tu\t1\n\t\tHides and Skins\tsalted cured\t14@15c\t\tu\t1\nR\t3\t0.467 0.353 0.619 0.378\tD\tTOLEDO MARKET.\tToledo\tJune 15, 1871.\t\t\nR\t4\t0.465 0.75 0.618 0.785\tD\tTHE MARKETS.\tNew York\tJune 10, 1871.\t\t\nR\t4\t0.465 0.785 0.618 0.835\tD\tTHE MARKETS.\tChicago\t\t\nR\t4\t0.465 0.835 0.618 0.857\tD\tTHE MARKETS.\tCincinnati\t\t\nR\t4\t0.465 0.857 0.618 0.873\tD\tTHE MARKETS.\tSt. Louis\t\t\nR\t4\t0.48 0.891 0.61 0.917\tD\tTHE MARKETS.\tMilwaukee\t\t\nR\t4\t0.48 0.917 0.61 0.94\tD\tTHE MARKETS.\tCleveland\t\t\nN\tPerrysburg is the paper's own town, so its market is local; Toledo is treated as distant per the city list. In the Perrysburg table \"Clover Seed\" and \"Flax Seed\" are listed with no price legible, so no rows were made for them. Hogs price, Butter and Lard prices, and the green-hide price are partly illegible in the OCR (marked legible 0). Image 3 repeats the St. Louis rows continued from image 2 (overlapping regions); no separate row made for the duplicate.",
+ "usage": {
+  "prompt_tokens": 4365,
+  "completion_tokens": 15138,
+  "total_tokens": 19503,
+  "cost": 0.00571158,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00571158,
+   "upstream_inference_prompt_cost": 0.0002619,
+   "upstream_inference_completions_cost": 0.00544968
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14291,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 82.83,
+ "cost": 0.00571158,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87076843_18710616e1",
+ "extra": {},
+ "input": "ocr_text"
+}

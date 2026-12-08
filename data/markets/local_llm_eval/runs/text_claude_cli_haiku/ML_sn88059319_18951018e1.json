@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.682 0.314 0.966 0.581\tL\tCRESCO MARKETS (Corrected each issue.)\tCresco\t\tCorrected each issue.\tRegion box used for bbox; heading and rows are not separately measurable. Local by heading.\n\t\tGRAIN\tWheat\t\t?\t\tu\t0\n\t\tGRAIN\tOats\t\t?\t\tu\t0\n\t\tGRAIN\tTimothy seed\t\t7.00\t\tu\t1\n\t\tLIVE STOCK\tLive Hogs\t\t3.23@?\t\tu\t1\n\t\tLIVE STOCK\tBeef on foot\tSteers\t?\t\tu\t0\n\t\tDAIRY\tButter\tChoice Dairy\t1?@?\t\tu\t0\n\t\tDAIRY\tButter\tChoice Creamery\t15?\t\tu\t1\n\t\tDAIRY\tButter\tUnsalted\t11?\t\tu\t1\n\t\tDAIRY\tCream\t\t?\tper lucli\tu\t0\n\t\tDAIRY\tEggs\t\t?\tper dozen\tu\t0\n\t\tPotatoes\t\t13?\t\tu\t1\n\t\tOnions\t\t?\t\tu\t0\n\t\t?\t\t1.00\t\tu\t1\n\t\tHay, tame\t\t7?.00\t\tu\t0\n\t\tWood, hard, dry\t\t6.00\t\tu\t1\n\t\tWood, hard, dry\t\t4.60\t\tu\t1\n\t\tWood, soft, dry\t\t?\t\tu\t0\nN\tHurley (barley), Corn and Hay (wild) appear with no printed price, so no rows. \"Clover par cwt\" at the edge of the article column has no price and is outside the table. The Oats, Wheat, Beef, Eggs and Cream prices are garbled in OCR. The unlabelled \"iloaas\" line is unidentified. The Wood, hard, dry line shows two prices with no side or unit, so both are unspecified.",
+ "usage": {
+  "prompt_tokens": 6317,
+  "completion_tokens": 6345
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 29.37,
+ "cost": 0.00398616,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn88059319_18951018e1",
+ "extra": {},
+ "input": "ocr_text"
+}

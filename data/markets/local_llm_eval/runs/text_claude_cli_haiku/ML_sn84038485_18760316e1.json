@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1 1 2\nR\t1\t0.088 0.80 0.228 0.85\tD\tTHE MARKETS. NEW YORK.\tNew York\t\t\t\nR\t1\t0.088 0.85 0.228 0.92\tD\tCHICAGO.\tChicago\t\t\t\nR\t1\t0.088 0.92 0.228 0.96\tD\tEAST LIBERTY.\tEast Liberty\t\t\t\nR\t1\t0.192 0.54 0.331 0.63\tD\t(untitled: 'The latest reports from St. Louis')\tSt. Louis\t\t\t\nR\t2\t0.094 0.88 0.337 0.98\tL\tToledo Market.\tToledo\t\t\tToledo taken as local: a small Iowa town near Monticello, not Toledo, Ohio (same column mentions Mr. Will Clark, of Toledo). Dealer-style country list. Most price cells lost in OCR; those rows kept with legible 0.\n\t\tCattle\t\t3.00@4.?\t\tu\t1\n\t\tHogs\tlive\t?.50@7.80\tper cwt\tu\t1\n\t\tWheat\tNo.\t\t\tu\t0\n\t\tWheat\tNo.\t\t\tu\t0\n\t\tWheat\tRejected\t\t\tu\t0\n\t\tBarley\tNo. 2\t\t\tu\t0\n\t\tBarley\tRejected\t\t\tu\t0\n\t\tOats\t\t\t\tu\t0\n\t\tFlax Seed\t\t\t\tu\t0\n\t\tNew Corn\t\t\t\tu\t0\n\t\tCorn—Shelled\t\t\t\tu\t0\n\t\tCorn—in the ear\t\t\t\tu\t0\n\t\tOnions\t\t\t\tu\t0\n\t\tPotatoes\t\t\t\tu\t0\n\t\tButter\t\t\tper lb\tu\t0\n\t\tLard\t\t\t\tu\t0\n\t\tEggs\t\t\t\tu\t0\nN\tPage 1 is Congress and legislative text and a St. Louis report. Page 2 includes a school column and a patent medicine ad, skipped. Toledo: the Hogs price's first digit and Cattle's last digit are doubtful; Wheat grade numbers are lost in OCR.",
+ "usage": {
+  "prompt_tokens": 10023,
+  "completion_tokens": 7648
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 33.95,
+ "cost": 0.005378860000000001,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84038485_18760316e1",
+ "extra": {},
+ "input": "ocr_text"
+}

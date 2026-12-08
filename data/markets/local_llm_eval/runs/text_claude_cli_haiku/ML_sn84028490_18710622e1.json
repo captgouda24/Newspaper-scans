@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.436 0.0 0.579 0.254\tD\tCleveland Market.\tCleveland\tJune 21\t\tDateline OCR reads \"CununL\", which may be Cincinnati; both are distant. Box is the region box.\nR\t3\t0.436 0.0 0.579 0.254\tD\tNew York Market.\tNew York\tJune ?\t\tDateline OCR reads \"June it\"; day unclear. Box is the region box.\nN\tPage 3 region: the real-estate, clothing and other ads were skipped. No local market report appears; the two distant reports are noted only.",
+ "usage": {
+  "prompt_tokens": 6645,
+  "completion_tokens": 2315
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 11.58,
+ "cost": 0.00203676,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84028490_18710622e1",
+ "extra": {},
+ "input": "ocr_text"
+}

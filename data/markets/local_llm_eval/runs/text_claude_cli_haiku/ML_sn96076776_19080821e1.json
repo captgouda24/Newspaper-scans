@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.325 0.0 0.508 0.279\tL\t\t\t\tUnheaded produce and livestock price list; local because it sits beside local news items mentioning Flint and gives no market place\n\t\tBuckwheat\t\t1?85\tper hundred\tu\t1\n\t\tWheat\t\t88\t\tu\t1\n\t\tOats\t\t4?\t\tu\t0\n\t\tRye\t\t?\t\tu\t0\n\t\tBarley\t\t1 25\tper cwt\tu\t1\n\t\tHay\t\t8 00\t\tu\t1\n\t\tCorn, shelled\t\t.80\t\tu\t1\n\t\tEar Corn\t\t35\t\tu\t1\n\t\tPotatoes\t\t.50\t\tu\t1\n\t\tPork, dressed\t\t07\t\tu\t1\n\t\tVeal, dressed\t\t07\t\tu\t1\n\t\tVeal, alive\t\t4 to 6\t\tu\t1\n\t\tBeef, dressed\t\t6 to 8\tc\tu\t1\n\t\tHens, alive\t\t07\t\tu\t1\n\t\tRoosters, spring\t\t07\t\tu\t1\n\t\tRoosters, old\t\t07\t\tu\t1\n\t\tSpring Chickens\t\t08\t\tu\t1\n\t\tTurkeys, dressed\t\t?\t \tu\t0\n\t\tPork, alive\t\t5\tc\tu\t1\n\t\tBeef, alive\t\t?2 to 5\tc\tu\t1\n\t\tButter\t\t22\t\tu\t1\nN\tUnlabeled line \"..... 2\" and \"Beans\" with no price, and \"Hens picked\" with no price, were not recorded. The \"Wheat\" and \"Barley\" rows show OCR noise (\")'\" and missing decimal points), so those digits are marked uncertain.",
+ "usage": {
+  "prompt_tokens": 5475,
+  "completion_tokens": 3631
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 17.24,
+ "cost": 0.00246076,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn96076776_19080821e1",
+ "extra": {},
+ "input": "ocr_text"
+}

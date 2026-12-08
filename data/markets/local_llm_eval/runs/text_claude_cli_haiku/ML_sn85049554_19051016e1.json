@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t8 8 8 8 8 8 8 8\nR\t8\t0.24 0.26 0.37 0.36\tL\tPOTATO PROFITS\tGrundy Center\tOct. 16\tSpecial to Times-Republican\tLocal by nearby-town dateline; feature article, not a price table. \"per\" is missing in OCR, so per_text is \"bushel\" from \"cents bushel\".\n\t\tPotatoes\t\t27 to 32 cents\tbushel\tu\t1\nR\t8\t0.13 0.76 0.281 0.78\tD\tPeoria Grain\tPeoria\tOct. 16\t\t\t\nR\t8\t0.13 0.78 0.281 0.80\tD\tSt. Louis Grain\tSt. Louis\tOct. 16\t\t\t\nR\t8\t0.13 0.80 0.281 0.83\tD\tKansas City Grain\tKansas City\tOct. 16\t\t\t\nR\t8\t0.13 0.83 0.281 0.87\tD\tNew York Produce\tNew York\tOct. 16\t\t\t\nR\t8\t0.13 0.87 0.281 0.90\tD\tLiverpool Grain\tLiverpool\tOct. 16\t\t\t\nR\t8\t0.13 0.22 0.26 0.36\tD\tChicago Grain\tChicago\tOct. 16\t\t\t\nR\t8\t0.132 0.44 0.28 0.53\tD\tChicago Produce\tChicago\tOct. 16\t\t\t\nR\t8\t0.35 0.20 0.61 0.30\tD\tCalves\tChicago\tOct. 16\t\t\t\nR\t8\t0.36 0.42 0.63 0.50\tD\tChicago Livestock\tChicago\tOct. 16\t\t\t\nR\t8\t0.36 0.50 0.63 0.55\tD\tThe Day Before (Chicago Livestock)\tChicago\tOct. 14\t\t\t\nR\t8\t0.36 0.62 0.63 0.66\tD\tKansas City Livestock\tKansas City\tOct. 16\t\t\t\nR\t8\t0.36 0.66 0.63 0.68\tD\tOmaha Livestock\tOmaha\tOct. 16\t\t\t\nR\t8\t0.36 0.68 0.63 0.70\tD\tSt. Louis Livestock\tSt. Louis\tOct. 16\t\t\t\nN\tNo local grain, produce or livestock table appears in these regions. The only local item is the Grundy Center potato article; it is a feature with no table. Distant reports are listed with no rows. Several regions repeat the same Chicago reports, so each is recorded once. Bounding boxes are estimates. Jewell News Notes and the representative sales tables were not transcribed.",
+ "usage": {
+  "prompt_tokens": 15470,
+  "completion_tokens": 10197
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 45.11,
+ "cost": 0.00774276,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85049554_19051016e1",
+ "extra": {},
+ "input": "ocr_text"
+}

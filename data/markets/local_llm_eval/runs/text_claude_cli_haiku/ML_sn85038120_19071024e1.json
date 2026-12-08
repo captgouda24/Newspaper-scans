@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.064 0.623 0.224 0.989\tL\tMarket Reports.\tLogan\tOctober 2?nt, 1907\tPrices Paid by Logan Merchants\tLocal dealer buying list; date partly garbled (\"2lnt\"). Adjacent \"Feed For Dairy Cows\" text is not a market report.\n\t\tApples\t\t?0c to $1.00\t\tb\t1\n\t\tButter\t\t23c\t\tb\t1\n\t\tPotatoes\t\t70c\t\tb\t1\n\t\tHens\t\t8c\t\tb\t1\n\t\tDressed chickens\t\t12c\t\tb\t1\n\t\tYoung chickens\t\t?0c\t\tb\t1\n\t\tEggs\t\t21c\t\tb\t1\n\t\tWheat\t\t$1.00\t\tb\t1\n\t\tCorn\t\t70c\t\tb\t1\n\t\tNew corn\t\t?5c\t\tb\t1\n\t\tOats\t\t?\t\tb\t0\n\t\tTimothy hay\t\t12.00\t\tb\t1\n\t\tMixed hay\t\t11.00\t\tb\t1\n\t\tNew straw\t\t?6.00\t\tb\t1\n\t\tHogs\t\t?\t\tb\t0\n\t\tDressed hogs\t\t?? to 8c\t\tb\t1\n\t\tSteers\t\t3?4 to ?io\t\tb\t0\n\t\tHeifers\t\t? to ?\t\tb\t0\n\t\tCows\t\t2? to ?\t\tb\t0\n\t\tBulls\t\t2? to ?\t\tb\t0\n\t\tCalves\t\t4 to 5?\t\tb\t1\n\t\tLambs\t\t?c\t\tb\t0\nN\tDollar sign missing on the hay prices as printed. Several prices are garbled in OCR (Oats, Hogs, Steers, Heifers, Cows, Bulls, Lambs), so those are marked illegible or partly doubtful. Units per price were not printed and are left blank. Date is a best reading only.",
+ "usage": {
+  "prompt_tokens": 5721,
+  "completion_tokens": 5683
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 24.92,
+ "cost": 0.00353596,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85038120_19071024e1",
+ "extra": {},
+ "input": "ocr_text"
+}

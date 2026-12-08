@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t2 2 2 2\nR\t2\t0.472 0.15 0.618 0.22\tD\tGold Market.\tNew York\tAug 24\tNEW YORK, 24.\tDistant: New York gold market, not a local report.\nR\t2\t0.482 0.132 0.608 0.628\tD\tBaltimore Live Stock Market.\tBaltimore\tBALTIMORE, August 18, 1870.\t\tDistant: Baltimore city market.\nR\t2\t0.482 0.592 0.608 0.72\tD\tNew York Market.\tNew York\tNew York, August 23d.\t\tDistant: New York city market.\nR\t2\t0.591 0.065 0.716 0.27\tL\tM'CONNELSVILLE MARKET.\tMcConnelsville\tAug 25, 1870\tMcCONNELSVILLE MARKET\tLocal: McConnelsville, Ohio, a nearby town to Marietta. Dated Aug 25, the day before the issue date.\n\t\tFlour\tBest family\t?6 50\t\tu\t1\n\t\tWheat\t\t$1.10\tper bushel\tu\t1\n\t\tCorn meal\t\t?0.?0\tper bushel\tu\t0\n\t\tCorn\twholesale\t70\tper bushel\tu\t1\n\t\tBarley\tSpring\t?0.90\t\tu\t1\n\t\tBarley\tFall\t81.fi.1\t\tu\t0\n\t\tOats\twholesale\t33 cents\tper bushel\tu\t1\n\t\tHay\t\t$10 00\tper ton\tu\t1\n\t\tTimothy seed\twholesale\t43,50\t\tu\t1\n\t\tFlax seed\t\t$1.75 to 2.00\t\tu\t1\n\t\tBeans\t\t$1 ?0\tper bushel\tu\t1\n\t\tDried apples\t\t?\tper ?\tu\t0\n\t\tDried peaches\t\t$2 5?\tper bushel\tu\t1\n\t\tPotatoes\twholesale\t80 ?0\tper bushel\tu\t1\n\t\tButter\t\t25\tper pound\tu\t1\n\t\tEggs\t\t12\tper dozen\tu\t1\n\t\tFeathers\t\t75\tper lb\tu\t1\n\t\tSugar\t\t12 to 15\tper lb\tu\t1\n\t\tWhite sugar\t\t14 to 17\tper lb\tu\t1\n\t\tCoffee\t\t20 to 25\tper lb\tu\t1\n\t\tTea\t\t$1 0? to 1 60\tper lb\tu\t1\n\t\tMolasses\tSorghum\t50\tper gallon\tu\t1\n\t\tSyrup\t\t$1 00\tper gallon\tu\t1\n\t\tLard\twholesale\t15 to 18\tper pound\tu\t1\n\t\tCandles\t\t20\tper lb\tu\t1\n\t\tSoap\tby bar\t6 to 8\t\tu\t1\n\t\tSalt\t\t$2 00\tper bbl\tu\t1\n\t\tWool\t\t40 to 42\tper lb\tu\t1\n\t\tSides\tPickled\t?5\tper lb\tu\t1\n\t\tCarbon oil\t\t35\tper gallon\tu\t1\n\t\tLinseed oil\t\t1,35\tper gallon\tu\t1\n\t\tLard oil\t\t$2 00\tper gallon\tu\t1\n\t\tCodfish\t\t10\tper lb\tu\t1\nN\tDried apples price is unreadable (\"Sets, per pnnn.I.\"). Corn meal, barley fall, and dried apples rows are marked illegible or partly so. Baltimore and New York reports are distant and carry no rows. The Gold Market is a New York financial quote, not farm produce, so it is distant and has no rows.",
+ "usage": {
+  "prompt_tokens": 9052,
+  "completion_tokens": 11307
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 48.32,
+ "cost": 0.007014159999999999,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn87075001_18700826e1",
+ "extra": {},
+ "input": "ocr_text"
+}

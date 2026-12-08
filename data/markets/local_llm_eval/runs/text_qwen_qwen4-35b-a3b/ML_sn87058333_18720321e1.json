@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.42 0.895 0.55 0.945\tD\tTOLEDO MARKET REPORT\tToledo\tweekly\t\t\nR\t3\t0.42 0.945 0.55 0.975\tD\tCHICAGO MARKETS\tChicago\tMarch 18, 1872\t\nR\t3\t0.42 0.975 0.55 1.0\tD\tST. LOUIS MARKETS\tSt. Louis\tMarch 18, 1872\t\nN\tNo local market report in this issue. The only market matter is three distant-city reports (Toledo, Chicago, St. Louis) printed together in the lower part of the region; the rest of the region is an \"Index\" subscription advertisement and a school-district tax notice. OCR of the price lines is badly garbled, but no rows are transcribed since all three markets are distant.",
+ "usage": {
+  "prompt_tokens": 2437,
+  "completion_tokens": 4638,
+  "total_tokens": 7075,
+  "cost": 0.0018159,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0018159,
+   "upstream_inference_prompt_cost": 0.00014622,
+   "upstream_inference_completions_cost": 0.00166968
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4421,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 22.11,
+ "cost": 0.0018159,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87058333_18720321e1",
+ "extra": {},
+ "input": "ocr_text"
+}

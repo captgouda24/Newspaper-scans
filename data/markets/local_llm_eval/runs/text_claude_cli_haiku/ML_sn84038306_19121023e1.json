@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t8\nR\t8\t0.497 0.145 0.635 0.255\tL\tMANCHESTER MARKETS.\tManchester\t\t\tLocal: the paper's own town (church notices refer to North Manchester). Price digits are absent from the OCR text, so every price is blank with legible 0.\n\tButter\t\t\tu\t0\n\tEggs\t\t\tu\t0\n\tOats\t\t\tu\t0\n\tPotatoes\t\t\tu\t0\n\tCorn\t\t\tu\t0\n\tTame Hay\tloose\t\tu\t0\n\tTame Hay\tbaled\t\tu\t0\n\tWild Hay\tloose\t\tu\t0\n\tWild Hay\tbaled\t\tu\t0\n\tSpring Chickens\t\t\tu\t0\n\tHens\t\t\tu\t0\n\tTurkeys\t\t\tu\t0\n\tDucks\t\t\tu\t0\n\tRoosters\t\t\tu\t0\n\tVeal Calves\t\t\tu\t0\n\tHogs\t\t\tu\t0\n\tWheat\tNo. 1, Spring Wheat\t\tu\t0\n\tWheat\tNo. 2, Spring Wheat\t\tu\t0\n\tWheat\tNo. 1, Winter Wheat\t\tu\t0\n\tWheat\tNo. 2, Winter Wheat\t\tu\t0\nN\tThe Manchester Markets column lists commodity names with dot leaders but no price values. Only a \"$\" survives after Butter, so the price column appears to be lost in OCR. Prices are not guessed. \"Mo. 1\" was read as \"No. 1\" and \"Com.\" as \"Corn\". The bbox is estimated from the region box. Date and source are not printed in this region.",
+ "usage": {
+  "prompt_tokens": 5732,
+  "completion_tokens": 2725
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 13.5,
+ "cost": 0.00205916,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84038306_19121023e1",
+ "extra": {},
+ "input": "ocr_text"
+}

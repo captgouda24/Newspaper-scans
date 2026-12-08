@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.045 0.47 0.215 0.57\tL\tOWOSSO MARKETS.\tOwosso\tCORRECTED EVERY FRIDAY MORNING.\tQuoted by Bunting & Fillinger, Grocers; A. L. Nichols and City Mills; Albert Todd & Co.; J. H. Copas & Sons; the Owosso Poultry Co.\t\n\t\tButter\t\t15 to 17\tper lb\tu\t1\n\t\tEggs\t\t17\tper doz\tu\t1\n\t\tPotatoes\t\t? to 50\t\tu\t1\n\t\tApples\t\t70 to 80\t\tu\t1\n\t\tOats\t\t55 to 86\tper bushel\tu\t1\n\t\tWheat\t\t67 to 68\tper bushel\tu\t1\n\t\tRye\t\t45 to 47\tper bushel\tu\t1\n\t\tBeans\t\t1.40 to 1.60\tper bushel\tu\t1\n\t\tCorn\tshelled\t45 to 40\tper bushel\tu\t1\n\t\tCorn\tmixed\t45\tper bushel\tu\t1\n\t\tHay\tprime\t7.50\t\tu\t1\n\t\tHay\tNo. 1, mixed\t8.50 to 6.00\t\tu\t0\n\t\tHogs\tlive\t8.25 to 5.50\tcwt\tu\t0\n\t\tBeef\tlive\t\t\tu\t0\n\t\tMutton\tlive\t2.50 to ?\t\tu\t0\n\t\tLambs\t\t4.25\t\tu\t1\n\t\tDucks\t\t6 to 7\t\tu\t1\n\t\tFowls\t\t? to 6?\t\tu\t0\n\t\tChickens\t\t? to 7\t\tu\t0\n\t\tYoung Turkeys\t\t7 to 9\t\tu\t1\n\t\tTurkeys\tOld\t?7\t\tu\t0\nR\t1\t0.045 0.56 0.215 0.625\tD\tMICHIGAN CENTRAL STOCK YARDS, DETROIT.\tDetroit\tThursday, Oct. 25th\t\t\nN\tOwosso Markets is a single local list quoted by five dealers (quoters printed as separate sub-headings, not as sections). OCR is badly garbled in places: Butter \"IS to IT\" read as 15 to 17; Potatoes line has its first figure lost; Oats \"S5 to 86\", Corn shelled \"45 to 40\" (order as printed), Hay No. 1 mixed \"8.50 to 6 00\", Hogs \"B.2& to 5.50\", Beef price unreadable, Mutton \"2.50toS.M\", Fowls \"Wt to 6tf\", Chickens \"flto7\", Old turkeys \"U7\" — doubtful digits marked ? and rows marked illegible where the price could not be trusted. \"Old\" is a ditto for Old Turkeys. The Detroit Live Stock Market report (Michigan Central Stock Yards) is a distant city market, noted only.",
+ "usage": {
+  "prompt_tokens": 2213,
+  "completion_tokens": 9939,
+  "total_tokens": 12152,
+  "cost": 0.00371082,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00371082,
+   "upstream_inference_prompt_cost": 0.00013278,
+   "upstream_inference_completions_cost": 0.00357804
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9213,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 24.22,
+ "cost": 0.00371082,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn97070614_19011025e1",
+ "extra": {},
+ "input": "ocr_text"
+}

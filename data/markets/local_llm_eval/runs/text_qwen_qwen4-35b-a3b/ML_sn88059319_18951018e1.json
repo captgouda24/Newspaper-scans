@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.69 0.46 0.96 0.55\tL\tCRESCO MARKETS\tCresco\tCorrected each issue.\t\tOCR of this block is badly garbled; most prices unreadable and left blank rather than guessed.\n\t\tGRAIN\tWheat\t\tper bu\tu\t0\n\t\tGRAIN\tOats\t\t\tu\t0\n\t\tGRAIN\tCorn\t\t\tu\t0\n\t\tGRAIN\tTimothy seed\t\t7.00\t\tu\t0\n\t\tLIVE STOCK\tLive Hogs\t\t3.23@?\t\tu\t0\n\t\tLIVE STOCK\tBeef on foot\t\t\tu\t0\n\t\tLIVE STOCK\tSteers\t\t\tu\t0\n\t\tDAIRY\tChoice Dairy Butter\t\t\tu\t0\n\t\tDAIRY\tChoice Creamery Butter\t\t15@?\t\tu\t0\n\t\tDAIRY\tUnsalted Butter\t\t11@?\t\tu\t0\n\t\tDAIRY\tCream\t\tdozen\t\tu\t0\n\t\tPotatoes\t\t1.3?\t\tu\t0\n\t\tOnions\t\t\tu\t0\n\t\tBeans\t\t1.00\t\tu\t1\n\t\tHay, tame\t\t\tu\t0\n\t\tHay wild\t\t\tu\t0\n\t\tWood, hard, dry\t\t6.00 4.60\t\tu\t1\n\t\tWood soft, dry\t\t\tu\t0\nN\tRegion also holds non-market matter (Van Leuven case article, Leavening/Baking Powder and flax-seed ads, a 'Marriage Anniversary' item) which was skipped. A stray 'Clover par cwt' fragment inside the article text and a stray 'Hurley' line inside the market block could not be assigned to any row. The line after 'Unsalted Butter' (possibly an egg price, '... per dozen') is too garbled to transcribe. 'Wood, hard, dry' line carries two figures, 6.00 and 4.60, kept on one row.",
+ "usage": {
+  "prompt_tokens": 1935,
+  "completion_tokens": 5795,
+  "total_tokens": 7730,
+  "cost": 0.0022023,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0022023,
+   "upstream_inference_prompt_cost": 0.0001161,
+   "upstream_inference_completions_cost": 0.0020862
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5338,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "AkashML",
+ "finish": "stop",
+ "seconds": 35.61,
+ "cost": 0.0022023,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88059319_18951018e1",
+ "extra": {},
+ "input": "ocr_text"
+}

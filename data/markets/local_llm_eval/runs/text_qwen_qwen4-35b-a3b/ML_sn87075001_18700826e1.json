@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.591 0.11 0.716 0.26\tL\tM'CONNELSVILLE MARKET.\tMcConnelsville\tAug 25, 1870.\t\t\n\tCOMMODITIES\tFLOUR\tbest family\t6.50\t\tu\t1\n\tCOMMODITIES\tWHEAT\t\t1.10\tper bushel\tu\t1\n\tCOMMODITIES\tCORN MEAL\t\t0.80\tper bushel\tu\t1\n\tCOMMODITIES\tCORN\t\t70\tper bushel, wholesale\tu\t1\n\tCOMMODITIES\tBARLEY\tSpring\t0.90\t\tu\t1\n\tCOMMODITIES\tBARLEY\tFall\t1.?\t\tu\t0\n\tCOMMODITIES\tOATS\t\t33 cts\tper bushel, wholesale\tu\t1\n\tCOMMODITIES\tHAY\t\t10.00\tper ton\tu\t1\n\tCOMMODITIES\tTIMOTHY SEED\t\t3.50\twholesale\tu\t1\n\tCOMMODITIES\tFLAX SEED\t\t1.75 to 2.00\t\tu\t1\n\tCOMMODITIES\tBEANS\t\t1?0\tper bushel\tu\t0\n\tCOMMODITIES\tDRIED APPLES\t\t?\tper pound\tu\t0\n\tCOMMODITIES\tDRIED PEACHES\t\t2.50\tper bushel\tu\t1\n\tCOMMODITIES\tPOTATOES\t\t0.80\tper bushel, wholesale\tu\t1\n\tCOMMODITIES\tBUTTER\t\t25 cts\tper pound\tu\t1\n\tCOMMODITIES\tEGGS\t\t12 cts\tper dozen\tu\t1\n\tCOMMODITIES\tFEATHERS\t\t75 cts\tper lb\tu\t1\n\tCOMMODITIES\tSUGAR\t\t12 to 15 cts\tper lb\tu\t1\n\tCOMMODITIES\tWHITE SUGAR\t\t14 to 17 cts\tper lb\tu\t1\n\tCOMMODITIES\tCOFFEE\t\t20 to 25 cts\tper lb\tu\t1\n\tCOMMODITIES\tTEA\t\t1.00 to 1.60\tper lb\tu\t1\n\tCOMMODITIES\tSORGHUM (molasses)\t\t50 cts\tper gallon\tu\t1\n\tCOMMODITIES\tSYRUP\t\t1.00\tper gallon\tu\t1\n\tCOMMODITIES\tLARD\t\t15 to 18 cts\tper pound, wholesale\tu\t1\n\tCOMMODITIES\tCANDLES\t\t20 cts\tper lb\tu\t1\n\tCOMMODITIES\tSOAP\tby barrel\t6 to 8 cts\t\tu\t1\n\tCOMMODITIES\tSALT\t\t2.00\tper bbl\tu\t1\n\tCOMMODITIES\tWOOL\t\t40 to 42 cts\tper lb\tu\t1\n\tCOMMODITIES\tSIDES\tpickled\t15 cts\tper lb\tu\t1\n\tCOMMODITIES\tCARBON OIL\t\t35 cts\tper gallon\tu\t1\n\tCOMMODITIES\tLINSEED OIL\t\t1.35\tper gallon\tu\t1\n\tCOMMODITIES\tLARD OIL\t\t2.00\tper gallon\tu\t1\n\tCOMMODITIES\tCOD FISH\t\t10 cts\tper lb\tu\t1\nR\t2\t0.472 0.19 0.618 0.20\tD\tGOLD MARKET\tNew York\tAug. 24\t\t\nR\t2\t0.472 0.20 0.618 0.35\tD\tBALTIMORE LIVE STOCK MARKET\tBaltimore\tAugust 18, 1870\t\t\nR\t2\t0.482 0.65 0.608 0.72\tD\tNEW YORK MARKET\tNew York\tAugust 23d\t\t\nN\tLocal report is the paper's own town (McConnelsville, Ohio); the Baltimore live-stock report and the New York gold/cotton-flour-grain reports are big-city markets and are noted only as distant. OCR damage: BARLEY Fall price illegible ('81.fi.1'); BEANS price partly lost ('SI ?0'); DRIED APPLES price unreadable ('Sets,'); CORN price printed without a visible unit ('70'); 'MOLASSES Sorg hum' read as sorghum molasses at 50 cts per gallon.",
+ "usage": {
+  "prompt_tokens": 4179,
+  "completion_tokens": 9525,
+  "total_tokens": 13704,
+  "cost": 0.00367974,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00367974,
+   "upstream_inference_prompt_cost": 0.00025074,
+   "upstream_inference_completions_cost": 0.003429
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8503,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 67.12,
+ "cost": 0.00367974,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87075001_18700826e1",
+ "extra": {},
+ "input": "ocr_text"
+}

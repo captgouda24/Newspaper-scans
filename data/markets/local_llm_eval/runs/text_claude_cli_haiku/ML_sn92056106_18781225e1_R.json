@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1 2 2 2 2\nR\t2\t0.655 0.296 0.853 0.519\tD\tLive Stock Market\tChicago\tDec. 24\tBy Telegraph\tHeading garbled in OCR (\"OMse|f llw nwfc lirktl\"); Chicago live stock report\nR\t2\t0.655 0.296 0.853 0.519\tD\tMilwaukee Market\tMilwaukee\t\tBy Telegraph\tOnly a wheat quotation is legible\nR\t2\t0.655 0.296 0.853 0.519\tD\tSt. Louis Market\tSt. Louis\tDec. ?\t\tDate partly garbled; St. Louis grain report\nR\t2\t0.655 0.296 0.853 0.519\tD\tLive Stock Market\tSt. Louis\tDec. 11\tBy Telegraph\tSt. Louis live stock report\nR\t2\t0.655 0.296 0.853 0.519\tD\tNew York Market\tNew York\tDec. 24\tBy Telegraph\tNew York grain report\nR\t2\t0.755 0.261 0.867 0.322\tD\tChicago Market\tChicago\tDec. 24\tBy Telegraph\tHeading garbled (\"Omoaoo, De& H.\"); Chicago grain report, also partly repeated in the image 2 region\nR\t2\t0.755 0.65 0.867 0.81\tL\tOttumwa Produce Market\tOttumwa\t\t\tHeading garbled (\"Ott wa Predate larket\"); most prices unreadable, recorded as legible 0\n\t\tChickens\tdressed\t6@?\t\tu\t0\n\t\tTurkeys\t\t\t1?@?\t\tu\t0\n\t\tMuskrat\t\t\t?@?\t\tu\t0\n\t\tWolf, gray\t\t\t3?@?\t\tu\t0\n\t\tSheep pelts\t\t\t9?@1?\t\tu\t0\n\t\tBeeswax\t\t\t?\t\tu\t0\nN\tImage 1 is news, not a market report. Image 2 carries news plus several distant city reports (Chicago, Milwaukee, St. Louis, New York); the Chicago grain text appears in both images 2 and 5 and is recorded once. The \"Ottumwa Markets\" section in image 3 is a wholesale grocery list (flour, sugar, salt, lard and similar), not farm produce, so it was not transcribed; its top fragment (Corn, Oats, Rye, Barley) belongs to the preceding distant report. Produce items with no printed price (eggs, potatoes, hay, feathers, hides, calfskins) were skipped. The produce prices are almost entirely illegible and are recorded with ? and legible 0.",
+ "usage": {
+  "prompt_tokens": 11004,
+  "completion_tokens": 13780
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 59.48,
+ "cost": 0.008641059999999999,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn92056106_18781225e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

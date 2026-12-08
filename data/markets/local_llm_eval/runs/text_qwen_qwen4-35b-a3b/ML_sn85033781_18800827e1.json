@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.49 0.79 0.665 0.82\tL\t\t\tOur market is about as follow (town letter; town not named in this region)\tLocally printed market item; OCR badly garbled, prices partly illegible\n\tCorn\t\t85?\t\tu\t1\n\tOats\t\t22?1c\t\tu\t1\n\tWool\t\t35@?0c\t\tu\t1\n\tClover seed\t\t1.00\t\tu\t1\n\tWheat\t\t83?c\t\tu\t1\n\tPotatoes\tearly\t?0@?2c\t\tu\t0\n\tLive hogs\t\t$3.60@4.90\tper ct.\tu\t1\nR\t2\t0.77 0.76 0.95 0.84\tD\tTHE MARKETS\tNew York\t\t\nR\t2\t0.77 0.84 0.95 0.86\tD\tTHE MARKETS\tMilwaukee\t\t\nR\t2\t0.77 0.86 0.95 0.88\tD\tTHE MARKETS\tSt. Louis\t\t\nR\t2\t0.77 0.88 0.95 0.90\tD\tTHE MARKETS\tCincinnati\t\t\nR\t2\t0.77 0.90 0.95 0.91\tD\tTHE MARKETS\tToledo\t\t\nR\t2\t0.77 0.91 0.95 0.93\tD\tTHE MARKETS\tLouisville\t\t\nR\t2\t0.77 0.93 0.95 0.94\tD\tTHE MARKETS\tIndianapolis\t\t\nR\t2\t0.77 0.94 0.95 0.96\tD\tTHE MARKETS\tEast Liberty, Pa.\t\t\nN\tImage 1 is a town-letter column; the market sentence \"Our market is about as follow\" gives no town name (Lansing is mentioned only as the place a body came from), so it is recorded as local with market_place left blank. Its prices are heavily garbled by OCR: corn \"85.:;\", oats \"2221c\", wool \"35cl0c.\", wheat \"83SJc.\", potatoes \"ros c 02jc.\", hogs \"i?3.G0\"4.90 per ct.\" — doubtful digits marked ?. Images 2 and 3 are overlapping crops of the same page-2 \"THE MARKETS\" section (image 2 shows only the New York portion); the distant city reports are noted without rows and their bboxes are rough estimates.",
+ "usage": {
+  "prompt_tokens": 3405,
+  "completion_tokens": 12424,
+  "total_tokens": 15829,
+  "cost": 0.00467694,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00467694,
+   "upstream_inference_prompt_cost": 0.0002043,
+   "upstream_inference_completions_cost": 0.00447264
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11820,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Featherless",
+ "finish": "stop",
+ "seconds": 48.09,
+ "cost": 0.00467694,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85033781_18800827e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.80 0.30 0.96 0.47\tL\tCresco Market.\tCresco\t\t\tCorrected twice a week; two-column list interleaved by OCR; prices for Wheat and Oats lost in OCR.\n\t\tWheat\t\t\tu\t0\n\t\tOats\t\t\tu\t0\n\t\tShelled Corn\t\t\t80\t\tu\t1\n\t\tFlaxseed\t\t\t1.05@\t\tu\t1\n\t\tClover seed\t\t\t8.00@\tper cwt\tu\t1\n\t\tBeef on foot\t\t\t2?@3\t\tu\t1\n\t\tButter\tElgin Market\t27?\tper lb\tu\t1\n\t\tButter\t\t\t20@23\tper lb\tu\t1\n\t\tTimothy seed\t\t\t2.20@2.30\tper cwt\tu\t1\n\t\tBarley\t\t\t45@48\t\tu\t1\n\t\tLive hogs\t\t\t4.00@4.75\t\tu\t1\n\t\tEggs\t\t\t20\tper doz.\tu\t1\nN\tImage 1 is an auction-sale notice (Willis Jones farm sale near Cresco) and a drug-store ad, not a market report. The region's distant hint is only the phrase 'Elgin Market' used as a butter grade inside the local Cresco list; no separate city market report appears. OCR shows '2J@3' and '27}' for the fraction, so the fraction digit is given as ?; '1.05@' and '8.00@' have their upper range figures lost.",
+ "usage": {
+  "prompt_tokens": 2182,
+  "completion_tokens": 3552,
+  "total_tokens": 5734,
+  "cost": 0.00115288,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00115288,
+   "upstream_inference_prompt_cost": 8.728e-05,
+   "upstream_inference_completions_cost": 0.0010656
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3178,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 12.76,
+ "cost": 0.00115288,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88059319_19081020e1",
+ "extra": {},
+ "input": "ocr_text"
+}

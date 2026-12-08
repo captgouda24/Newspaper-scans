@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\t0.55 0.60 0.65 0.70\tL\tLOCAL MARKET QUOTATIONS.\tClay Center Times\t0.65 notes\nR\t1\t0.55 0.60 0.65 0.70\tL\tWheat top\t$1.15\tCorn oats barley 35c to 50c\tnone shipped.\nR\t1\t0.55 0.60 0.65 0.70\tL\tEggs\t28c\tCream 34c\tHens 12c to 17c\tSprings 16c\tOld roosters 6c\nR\t1\t0.55 0.60 0.65 0.70\tL\tTurkeys\t32c\tBran 75c\tShorts $1.00\tCoil delivered $14.50\nN\tnotes",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1329,
+  "completion_tokens": 216
+ },
+ "finish": "stop",
+ "seconds": 22.9,
+ "ttft_s": 5.4,
+ "prefill_tok_s": 247.8,
+ "decode_tok_s": 12.27,
+ "cost": 0,
+ "model": "openbmb/MiniCPM-V-4.7-1B",
+ "id": "ML_sn82015485_19210929e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   771,
+   1405
+  ]
+ ],
+ "rss_peak_gb": 5.19,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.4
+ }
+}

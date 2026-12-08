@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.38 0.32 0.527 0.365\tL\tTHE MARKETS. McConnelsville Market.\tMcConnelsville\t\t\n\t\tButter\t\t\t20 cts\t\ts\t1\n\t\tEggs\t\t\t10 cts\t\ts\t1\n\t\tWheat\t\t\t?\t\tu\t0\n\t\tOats\t\t\t40 cts\t\tu\t1\n\t\tFlour\tSeneca and Decker's\t$2\tper sack\ts\t1\n\t\tFlour\tMcConnell's\t$1 55\tper sack\ts\t1\n\t\tHay\t\t\t10\ta ton delivered\tu\t1\n\t\tBeef Cattle\tbest\t55\ta hundred\tu\t1\n\t\tBeef\tbest rib and steak\t\t15 cts\t\ts\t1\n\t\tBeef\tshoulders\t\t10 cts\t\ts\t1\n\t\tBeef\tside meat\t\t12½ cts\t\ts\t1\n\t\tHams\tcommon\t\t35 cts\t\ts\t1\n\t\tHams\tsugar-cured\t\t17 cts\t\ts\t1\n\t\tLard\tbest\t\t16 cts\t\ts\t1\nR\t3\t0.39 0.36 0.52 0.46\tD\tCincinnati Live Stock Market\tCincinnati\tEve. of Apr. 17\t\t\nN\tImage 1 (same page) is obituary/local items and store ads, no market report. McConnelsville is the paper's own town (Morgan county seat), so its market is local; prices are given as retailing/what produce is worth, sides marked s only where \"retailing\" is printed. Wheat price at the mills unreadable in OCR (\"SJ J\"). Flour brand name garbled in OCR (\"feuop ard A D'ckej-'s\"), read as Seneca and Decker's. Cincinnati report is a big-city market: cattle $3@4 common, $4.45 fair, $5.50@5.75 good, $6 prime butchers', shipping $6@6.5 per cental gross; sheep 4@5 per cental gross; hogs $5.50@6 per cental gross (no rows transcribed).",
+ "usage": {
+  "prompt_tokens": 2877,
+  "completion_tokens": 5925,
+  "total_tokens": 8802,
+  "cost": 0.00230562,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00230562,
+   "upstream_inference_prompt_cost": 0.00017262,
+   "upstream_inference_completions_cost": 0.002133
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5411,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 15.63,
+ "cost": 0.00230562,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87075000_18710421e1",
+ "extra": {},
+ "input": "ocr_text"
+}

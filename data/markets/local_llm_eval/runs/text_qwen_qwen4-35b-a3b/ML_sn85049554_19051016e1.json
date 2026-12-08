@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5 6 7 8\nR\t5\t0.24 0.22 0.37 0.385\tL\tPOTATO PROFITS\tGrundy Center\tOct. 16\t\t\n\tPotatoes\tPotatoes\t27 to 32\tcents per bushel\ts\t1\nR\t6 2\t0.13 0.30 0.26 0.46\tD\tCHICAGO GRAIN\tChicago\tOct. 16\t\t\nR\t2\t0.132 0.52 0.28 0.585\tD\tCHICAGO PRODUCE\tChicago\tOct. 16\t\t\nR\t4 8\t0.36 0.55 0.49 0.61\tD\tCHICAGO LIVESTOCK\tChicago\tOct. 16\t\t\nR\t4 8\t0.36 0.61 0.49 0.68\tD\tCHICAGO LIVESTOCK (THE DAY BEFORE)\tChicago\tOct. 14\t\t\nR\t4 8\t0.36 0.68 0.49 0.735\tD\tREPRESENTATIVE CATTLE SALES\tChicago\tOct. 16\t\t\nR\t8\t0.36 0.735 0.49 0.80\tD\tREPRESENTATIVE HOG SALES\tChicago\tOct. 16\t\t\nR\t7\t0.35 0.26 0.61 0.32\tD\tCALVES\tChicago\tOct. 16\t\t\nR\t4\t0.49 0.58 0.63 0.61\tD\tKANSAS CITY LIVESTOCK\tKansas City\tOct. 16\t\t\nR\t4\t0.49 0.605 0.63 0.63\tD\tOMAHA LIVESTOCK\tOmaha\tOct. 16\t\t\nR\t4\t0.49 0.625 0.63 0.65\tD\tST. LOUIS LIVESTOCK\tSt. Louis\tOct. 16\t\t\nR\t1\t0.13 0.83 0.28 0.85\tD\tPEORIA GRAIN\tPeoria\tOct. 16\t\t\nR\t1\t0.13 0.85 0.28 0.88\tD\tST. LOUIS GRAIN\tSt. Louis\tOct. 16\t\t\nR\t1\t0.13 0.87 0.28 0.90\tD\tKANSAS CITY GRAIN\tKansas City\tOct. 16\t\t\nR\t1\t0.13 0.89 0.28 0.94\tD\tNEW YORK PRODUCE\tNew York\tOct. 16\t\t\nR\t1\t0.13 0.93 0.28 0.96\tD\tLIVERPOOL GRAIN\tLiverpool\tOct. 16\t\t\nN\tPaper is the Marshalltown (Iowa) Times-Republican, Oct. 16, 1905; no Marshalltown market table appears in the regions supplied. The only local price found is in the news article \"POTATO PROFITS\" (Grundy Center, a nearby town), which reports what farmers received for spuds; recorded as local because it gives a nearby-town farm-produce price, though it is an article rather than a market table. Skipped as non-market: image 1's railroad timetable and \"The Money Market\"/\"New York Exchange\"; image 2's \"Range of Prices\" (railroad stock list furnished by A. J. Clark, broker); the Chicago grain/livestock narrative articles and \"Stockyards Notes\"; \"Jewell News Notes\" (local news, no prices). Chicago Grain (images 6 and 2) and the Chicago livestock reports (images 4 and 8) run across two regions each; bboxes are estimates from the given region boxes.",
+ "usage": {
+  "prompt_tokens": 9865,
+  "completion_tokens": 13572,
+  "total_tokens": 23437,
+  "cost": 0.00547782,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00547782,
+   "upstream_inference_prompt_cost": 0.0005919,
+   "upstream_inference_completions_cost": 0.00488592
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12662,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 31.81,
+ "cost": 0.00547782,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85049554_19051016e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t5 8 5 8 8\nR\t5\t0.485 0.727 0.665 0.971\tL\tLocal Markets\t\tCorrected weekly\t\t\n\tButter\tgood\t?\t\tu\t0\n\tFlour\t\t?\tper 100 lbs\tu\t0\n\tHogs\t\t?\tper 100 lbs\tu\t0\n\tCows\t\t?\tper 100 lbs\tu\t0\n\tSteers\t\t?\tper 100 lbs\tu\t0\n\tSheep\t\t?\ton foot\tu\t0\n\tPotatoes\t\t?\t\tu\t0\n\tWheat\tNo. 2\t?\t\tu\t0\n\tWheat\tNo. 1\t?\t\tu\t0\n\tWheat\tNo. 4\t?\t\tu\t0\n\tWheat\trejected\t?\t\tu\t0\nR\t8\t0.488 0.586 0.755 0.64\tD\tLive Stock\tKansas City\tOct. ?\t\t\t\nR\t8\t0.488 0.64 0.755 0.69\tD\tLive Stock\tSt. Louis\tOct. ?\t\t\t\nR\t8\t0.488 0.69 0.755 0.73\tD\tLive Stock\tChicago\tOct. ?\t\t\t\nR\t8\t0.488 0.73 0.755 0.80\tD\tGrain\tKansas City\tOct. ?\t\t\t\nR\t8\t0.496 0.821 0.67 0.86\tD\tGrain\tChicago\tOct. ?\t\t\t\nR\t8\t0.496 0.86 0.67 0.89\tD\tGrain\tSt. Louis\tOct. ?\t\t\t\nR\t8\t0.496 0.88 0.67 1.0\tD\tProduce\tKansas City\tOct. ?\t\t\t\nN\tLocal report: the commodity names are legible but the prices are almost entirely garbled, so every price is ? with legible 0. The market town and date are not printed in the OCR (I did not infer a town). Image 3 is the continuation of the same local block (Corn, Oats, \"Hre :\", the creamery-butter note), and I did not transcribe it as separate rows. Eggs, Hens, Ducks and geese, Corn and Oats have no readable price digits, so they have no rows. Page 8 distant reports are estimated from the OCR text and contain no price rows.",
+ "usage": {
+  "prompt_tokens": 8099,
+  "completion_tokens": 7330
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 32.43,
+ "cost": 0.00483506,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84029386_19041020e1",
+ "extra": {},
+ "input": "ocr_text"
+}

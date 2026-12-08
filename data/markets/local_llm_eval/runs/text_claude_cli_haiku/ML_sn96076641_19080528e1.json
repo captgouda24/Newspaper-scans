@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t2 2 8 2\nR\t2\t0.546 0.36 0.706 0.55\tD\tTHE MARKETS.\tDetroit\t\t\t\nR\t2\t0.546 0.55 0.706 0.74\tD\tEast Buffalo. Cattle\tEast Buffalo\t\t\t\nR\t8\t0.048 0.0 0.212 0.15\tL\tBELDING MARKETS.\tBelding\t\tCorrected each week on Thursday morning at 10 o'clock.\tBelding is a small Michigan town; treated as local. OCR reads \"BELDING .MARKETS\".\n\t\tWheat\tred\t?\t\tu\t0\n\t\tWheat\twhite\t?\t\tu\t0\n\t\tCorn\t\t?\t\tu\t0\n\t\tOats\t\t?5\t\tu\t0\n\t\tFlour\t\t2?0\tper cwt\tu\t0\n\t\tHay\tbaled\t11 00\tper ton\tu\t1\n\t\tPotatoes\t\t?\t\tu\t0\n\t\tButter\t\t14\t\tu\t1\n\t\tEggs\t\t?\t\tu\t0\n\t\tApples\t\t60\tper bushel\tu\t1\n\t\tChickens\tlive\t07 (.a 08\t\tu\t1\n\t\tChickens\tdressed\t10\t\tu\t1\n\t\tCattle\tlive\t2?4 00\t\tu\t0\n\t\tCattle\tdressed\t5 ?? 00\t\tu\t0\n\t\tHogs\talive\t4 00\t\tu\t1\n\t\tHogs\tdressed\t5 00?T0\t\tu\t0\n\t\tHides\t\t?\t\tu\t0\nN\tDetroit and East Buffalo text appears in images 1, 2 and 4 (overlapping crops of the same markets column); transcribed once each. Detroit and Buffalo are distant, so no rows. Belding \"Beans\" has no price printed and was skipped. The Belding OCR is heavily damaged, so most prices are marked illegible. Section and side were not printed, so they are blank or unspecified.",
+ "usage": {
+  "prompt_tokens": 10058,
+  "completion_tokens": 7008
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 32.48,
+ "cost": 0.00506586,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn96076641_19080528e1",
+ "extra": {},
+ "input": "ocr_text"
+}

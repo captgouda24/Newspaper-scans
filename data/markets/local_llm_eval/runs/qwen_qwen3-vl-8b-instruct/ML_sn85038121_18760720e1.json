@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.713 0.0 0.865 0.533\tD\tCincinnati Market\tCincinnati\t\t\"Corrected weekly by D. S. Ford.\"\tNote: \"Cincinnati\" is a distant city; no local market report found.\nN\tNo local market reports found; only distant market report transcribed.",
+ "usage": {
+  "prompt_tokens": 3191,
+  "completion_tokens": 82,
+  "total_tokens": 3273,
+  "cost": 0.00076773,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 704,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00076773,
+   "upstream_inference_prompt_cost": 0.00070623,
+   "upstream_inference_completions_cost": 6.15e-05
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Parasail",
+ "finish": "stop",
+ "seconds": 3.0,
+ "cost": 0.00076773,
+ "error": null,
+ "model": "qwen/qwen3-vl-8b-instruct",
+ "id": "ML_sn85038121_18760720e1",
+ "extra": {}
+}

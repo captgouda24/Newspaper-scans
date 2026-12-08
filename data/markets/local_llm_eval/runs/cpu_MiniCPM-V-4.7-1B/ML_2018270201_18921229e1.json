@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\t2018270201_18921229_e1_s01\tOSKALOOSA Markets.\tHome Markets\tCorrected weekly by...\tPrices paid for produce\nR\t1\t0.30 0.20 0.15 0.25\tL\tHARRISON MARKET.\tOskaloosa\tCorrected every Thursday\n\t\tWheat\tNo. 2\t60@65\tper bu\tb\t1\n\t\tSawmill\tNo. 3\t45@50\tper bu\tb\t2\n\t\tSawmill\tNo. 4\t40@45\tper bu\tb\t3\n\t\tSawmill\tNo. 5\t35@30\tper bu\tb\t4\nN\tnotes",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1695,
+  "completion_tokens": 181
+ },
+ "finish": "stop",
+ "seconds": 22.1,
+ "ttft_s": 7.5,
+ "prefill_tok_s": 225.8,
+ "decode_tok_s": 12.35,
+ "cost": 0,
+ "model": "openbmb/MiniCPM-V-4.7-1B",
+ "id": "ML_2018270201_18921229e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   658,
+   1500
+  ],
+  [
+   581,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 4.3,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 2.4
+ }
+}

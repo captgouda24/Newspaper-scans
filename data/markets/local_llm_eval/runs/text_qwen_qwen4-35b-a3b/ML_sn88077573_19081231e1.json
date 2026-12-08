@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.664 0.61 0.827 0.73\tL\tLOCAL PRODUCE MARKET\t\t\tCorrected Daily by Chas Turner H. Co.\tTown not named in the excerpt; dealer's own buying and selling list, treated as local\n\tPaying Price\tButter\t\t24c\tper lb\tb\t1\n\tPaying Price\tEggs\t\t25c\tper dozen\tb\t1\n\tPaying Price\tLard\t\t8 1-2c\tper lb\tb\t1\n\tPaying Price\tPopcorn\t\t2c\t\t\tb\t1\n\tPaying Price\tPotatoes\t\t60c\tper bu\tb\t1\n\tSelling Price\tButter\t\t28c\tper lb\ts\t1\n\tSelling Price\tEggs\t\t30c\tper dozen\ts\t1\n\tSelling Price\tCheese\tN. Y. cream\t20c\tper lb\ts\t1\n\tSelling Price\tLard\t\t12 1-2c\tper lb\ts\t1\n\tSelling Price\tSyrup\t\t10c\tper gal\ts\t1\n\tSelling Price\tSugar\t\t5c to 6 1-2c\tper lb\ts\t1\n\tSelling Price\tTeas\t\t10c to $1.00\tper lb\ts\t1\n\tSelling Price\tVinegar\t\t2?c\tper gal\ts\t1\n\tSelling Price\tSalt\t\t$1.25\tper bbl\ts\t1\n\tSelling Price\tHand picked Navy Beans\t\t5c\tper lb\ts\t1\n\tSelling Price\tCarolina Head Rice\t\t10c\tper lb. or 3 lbs. for 25c\ts\t1\n\tSelling Price\tLima Beans\t\t10c\tper lb\ts\t1\n\tSelling Price\tMarrowfat Beans\t\t7c\tper lb. or 4 lbs. for 25c\ts\t1\n\tSelling Price\tCracked Hominy\t\t1 or 3 lbs. for 10c\t\t\ts\t1\n\tSelling Price\tCorn Meal\t\t20c\tper sack\ts\t1\n\tSelling Price\tGraham Flour\t\t20c\tper sack\ts\t1\n\tSelling Price\tPrunes\t\t8 1-2 to 15c\tper lb\ts\t1\n\tSelling Price\tSeed Raisins\t\t13c\tper lb.; 2 lbs. 25c\ts\t1\n\tSelling Price\tCleaned Currants\t\t10c\tper lb\ts\t1\n\tSelling Price\tGolden Flake\t(1-4 bbl.)\t$1.40\t\t\ts\t1\n\tSelling Price\tClover Leaf\t(1-4 bbl.)\t$1.00\t\t\ts\t1\nR\t2\t0.67 0.373 0.82 0.457\tD\tTOLEDO GRAIN\tToledo, O.\t\t\t\nR\t1 2\t0.67 0.457 0.82 0.48\tD\tNEW YORK PRODUCE\tNew York\t\t\t\nN\tTop of image 1 holds the tail of a distant live-stock/grain report (12,000 sheep, pigs, western hay 5.00, March 5.07 1-2, October 5.32 1-2, prime 8.80, prime timothy 1.75) with no heading in the excerpt; not transcribed.\nN\tHeading printed as \"PAYING PUICK\" (Paying Price) and \"rfKLLINO PRICB\" (Selling Price); OCR badly garbled several lines.\nN\tVinegar price digit doubtful (\"2.1c\" in OCR); Carolina Head Rice bulk price read as 25c from \"85c\"; Cracked Hominy line reads \"1 or 3 lbs. for 10c\" in the OCR.\nN\tDistant reports' bboxes estimated from image 2's box; the New York report also continues at the top of image 1.",
+ "usage": {
+  "prompt_tokens": 2341,
+  "completion_tokens": 7725,
+  "total_tokens": 10066,
+  "cost": 0.00241114,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00241114,
+   "upstream_inference_prompt_cost": 9.364e-05,
+   "upstream_inference_completions_cost": 0.0023175
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6809,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Venice",
+ "finish": "stop",
+ "seconds": 21.17,
+ "cost": 0.00241114,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn88077573_19081231e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t2 4 4\nR\t2\t0.532 0.545 0.697 0.610\tD\tCINCINNATI MARKETS.\tCincinnati\tFROM DAILY ENQ'R WEDNESDAY, DEC. 12TH.\t\tDistant city report; the price table itself is almost wholly garbled in the OCR.\nR\t4\t0.422 0.700 0.587 0.948\tD\tThe Markets.\tNew York; Chicago; St. Louis; Cincinnati; Milwaukee; Cleveland; Toledo\t\t\tDistant-city market summary only; no local town report in this region.\nR\t4\t0.423 0.630 0.587 0.770\tD\tThe Markets.\tNew York; Chicago; St. Louis; Cincinnati; Milwaukee; Cleveland; Toledo\t\t\tSame \"The Markets\" column seen again in an overlapping region of page 4 (this copy breaks off after St. Louis).\nN\tNo local (home-town) market report appears in any of the three supplied regions: the only market matter is the Cincinnati daily-market table (image 1) and the general \"The Markets\" cable summary for New York, Chicago, St. Louis, Cincinnati, Milwaukee, Cleveland and Toledo (images 2 and 3), all recorded as distant. Images 2 and 3 are overlapping crops of the same page-4 region, hence the duplicated report. Other material in these regions is news, patent-medicine advertising (Allen's Lung Balsam), a retail grocery ad (Eaton, Ohio), and a prize/lottery scheme advertisement — not market reports.",
+ "usage": {
+  "prompt_tokens": 4101,
+  "completion_tokens": 1929,
+  "total_tokens": 6030,
+  "cost": 0.0009405,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0009405,
+   "upstream_inference_prompt_cost": 0.00024606,
+   "upstream_inference_completions_cost": 0.00069444
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1565,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 12.29,
+ "cost": 0.0009405,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85034457_18721226e1",
+ "extra": {},
+ "input": "ocr_text"
+}

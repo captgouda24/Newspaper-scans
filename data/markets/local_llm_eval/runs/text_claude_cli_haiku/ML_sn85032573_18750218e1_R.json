@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t2 2\nR\t2\t0.52 0.36 0.665 0.72\tL\tWichita Wholesale and Retail Price Current\tWichita\t\t\n\tCATTLE WHOLESALE\tBeef cattle\t\t\t?\t\t0\n\tCATTLE WHOLESALE\tPork\tlive\t3?50@4?00\t\tu\t0\n\tCATTLE WHOLESALE\tSheep\t\t\t?\t\t0\n\tCATTLE WHOLESALE\tVeal calf\t\t5 00&7 00\teach\tu\t1\n\tGRAIN, ETC.\tWheat\tFall\t1 00\t\tu\t1\n\tGRAIN, ETC.\tCorn\t\t?\tper bushel\tu\t0\n\tGRAIN, ETC.\tOats\t\t75 75\t\tu\t0\n\tGRAIN, ETC.\tHay\t\t9?\tper ton\tu\t0\n\tCOUNTRY PRODUCE\tApples\t\t1?02 ?0\t\tu\t0\n\tCOUNTRY PRODUCE\tTajisu\t\t7?5 1?\t\tu\t0\n\tCOUNTRY PRODUCE\tWinter\t\t4?\t\tu\t0\n\tCOUNTRY PRODUCE\tCabbage\t\t?\tper head\tu\t0\n\tCOUNTRY PRODUCE\tNew Potatoes\t\t1 05\tbushel\tu\t1\n\tCOUNTRY PRODUCE\tChickens\t\t1?50@?00\tper dozen\tu\t0\n\tCOUNTRY PRODUCE\tButter\tchoice\t?20\tlb\tu\t0\n\tCOUNTRY PRODUCE\tEggs\t\t?0 ?0\tdozen\tu\t0\n\tCOUNTRY PRODUCE\tOnions\t\t2?\tbushel\tu\t0\n\tCOUNTRY PRODUCE\tNavy beans\t\t4?\t\tu\t0\n\tCOUNTRY PRODUCE\tBuffalo dried\t\t1?\t\tu\t0\n\tCOUNTRY PRODUCE\tLard\t\t?0\t\tu\t0\n\tCOUNTRY PRODUCE\tTurkey\tdressed\t1?0\t\tu\t0\n\tHIDES, PELTS, ETC.\tGreen hides\t\t\t?\t\t0\n\tHIDES, PELTS, ETC.\tSalt hides\t\t\t?\t\t0\n\tHIDES, PELTS, ETC.\tDry flint hides\t\t10\t\tu\t1\n\tHIDES, PELTS, ETC.\tDry salt\t\t13\t\tu\t1\n\tHIDES, PELTS, ETC.\tDamaged\t\t\t?\t\t0\n\tHIDES, PELTS, ETC.\tDeer skins\ttall and winter\t50?1 00\teach\tu\t0\n\tHIDES, PELTS, ETC.\tSheep pelts\tgreen and city slaughter\t?\t\tu\t0\n\tHIDES, PELTS, ETC.\tSheep pelts\tdry\t23?5\t\tu\t0\n\tHIDES, PELTS, ETC.\tBeeswax\t\t02\t\tu\t0\nN\tHeading OCR is garbled (\"Wiifeha IThoIcMle and Ketail Price\"); read as Wichita Wholesale and Retail Price Current. Wichita is not on the distant list, so recorded as local, but it is far from a Kansas town and should be checked. Image 1 overlaps image 2 and both show the same report. Omitted as out of scope: tea, coffee, sugar, flour, rope, tobacco, soap, fish, syrup, dried fruits, nuts, candles, spices, liquors, oils, building materials, lumber, boots and shoes, and fresh fish (rows at the foot of the country-produce section). Tallow has no price. Feathers and live geese are too garbled to read. Date and source line not printed in the region. Bbox estimated from the region text position; not measured.",
+ "usage": {
+  "prompt_tokens": 13181,
+  "completion_tokens": 14490
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 62.59,
+ "cost": 0.00943146,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85032573_18750218e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

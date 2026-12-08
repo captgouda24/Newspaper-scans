@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t2 3\nR\t3\t0.726 0.43 0.864 0.57\tL\tPAINESVILLE MARKET\tPainesville\tOct. 20\tJournal Office, Oct. 20; reports made up to Saturday morning\t\tLocal market: Painesville, Ohio (Journal Office town). Buying and selling header present; values not assigned to columns, so side is unspecified.\n\tFlour\tXX Spring Wheat\t6 50\t\tu\t1\n\tFlour\tXX Red Winter\t7 00\t\tu\t1\n\tFlour\tXXX Amber\t8 0?\t\tu\t1\n\tFlour\tXXX White\t9 00\t\tu\t1\n\tFlour\tfive do\t5 00\t\tu\t1\n\tGraham Flour\t\t4 00\tper cwt\tu\t1\n\tBuckwheat Flour\t\t5 00\tper cwt\tu\t1\n\tCorn Meal\tcar\t1 60\tper cwt\tu\t1\n\tChop Feed\tcar\t1 60\tper cwt\tu\t1\n\tSalt\t\t2 60\tper bbl\tu\t1\n\tMackerel\tNo. 1\t1? 0?\tper bbl\tu\t1\n\tWhite Fish\tNo. 1\t6 50\tper bbl\tu\t1\n\tTrout\tNo. 1\t?40\tper n?t\tu\t0\n\tPotatoes\tcar\t45\t\tu\t1\n\tPotatoes\tstore\t60\t\tu\t1\n\tWheat\tWhite, new\t1 40@1 50\t\tu\t1\n\tWheat\tRed\t1 30@1 40\t\tu\t1\n\tCorn\tshelled\t65 74\t\tu\t1\n\tCorn\tear\t2 70\t\tu\t1\n\tBuckwheat\t\t7?\t\tu\t1\n\tOats\t\t37 43\t\tu\t1\n\tButter\t\t22\t\tu\t1\n\tLard\t\t10 14\t\tu\t1\n\tCheese\t\t13 15\t\tu\t1\n\tTallow\t\t6\t\tu\t1\n\tChickens\t\t14 19\tper lb\tu\t1\n\tHams\t\t16\t\tu\t1\n\tShoulders\t\t13\t\tu\t1\n\tDressed Hogs\t\t5 00\t\tu\t1\n\tBeef\t\t6 00@7 00\t\tu\t1\n\tEggs\t\t20\t\tu\t1\n\tBeans\t\t1 20@2 00\t\tu\t1\n\tBeans\t\t2 25\t\tu\t1\n\tGreen Apples\t\t5?@60\t\tu\t1\n\tGreen Apples\t\t75\t\tu\t1\n\tHay\t\t12 00\t\tu\t1\n\tQuinces\t\t1 00@1 50\t\tu\t1\n\tQuinces\t\t1 25\t\tu\t1\n\tQuinces\t\t75\t\tu\t1\nR\t3\t0.726 0.57 0.864 0.67\tD\tCLEVELAND\tCleveland\tOct. 20\t\t\t\nR\t3\t0.726 0.67 0.864 0.70\tD\tCINCINNATI\tCincinnati\tOct. 20\t\t\t\nR\t3\t0.726 0.70 0.864 0.73\tD\tTOLEDO\tToledo\tOct. 20\t\t\t\nN\tPainesville rows: several OCR fragments (e.g. \"IS 09\", \"& 40\", \"ner cwt\", \"1 fiO\") are uncertain and marked with ?. Corn Meal and Chop Feed each print two figures; only the trailing price was kept. Financial quotations (Five-Twenties, Ten-Forties), the letter list, and the \"The Markets\" editorial on page 2 were skipped as not market reports.",
+ "usage": {
+  "prompt_tokens": 8459,
+  "completion_tokens": 8999
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 39.04,
+ "cost": 0.00574156,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84028193_18711021e1",
+ "extra": {},
+ "input": "ocr_text"
+}

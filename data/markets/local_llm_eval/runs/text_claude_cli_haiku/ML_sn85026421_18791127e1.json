@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t2 4 4 2\nR\t2\t0.61 0.344 0.756 0.69\tD\tDETROIT MARKETS\tDetroit\t\t\t\t\t\nR\t4\t0.38 0.035 0.51 0.23\tL\tMarkef. (Corrected. weekly.)\t?\tNov. 27, 1870\tCorrected weekly\tTown name unreadable in OCR (\"UuKlwIn\"); year printed as 1870 though the issue is dated 1879-11-27. Many prices garbled; those marked legible 0 are not guessed. Blank per fields are ditto marks that OCR did not preserve.\n\t\tFlour\t\t\t?\tbbl\tu\t0\n\t\tWheat\t\t\t?\tbu\tu\t0\n\t\tPotatoes\t\t\t40 to ?c\tbu\tu\t1\n\t\tPork\t\t\t? to ?\tlb\tu\t0\n\t\tDried apples\t\t\t? to ?c\tlb\tu\t0\n\t\t?\t\t\t?\tbu\tu\t0\n\t\tOnions\t\t\t? to 1\t\tu\t0\n\t\tTurnips\t\t\t25 to ?c\t\tu\t1\n\t\tTimothy\t\t\t2 50 to ?\t\tu\t0\n\t\tClover\t\t\t6 00\t\tu\t1\n\t\tBuckwheat\t\t\t60 to ?0c\t\tu\t1\n\t\tShingles\t\t\t1 00 to 2 00\tM\tu\t1\n\t\tLumber\tcommon\t\t?\tM\tu\t0\n\t\tCorn\t\t\t60 to 70\tbush\tu\t1\n\t\t?\t\t\t1 40 to ?\tcwt\tu\t0\n\t\tChickens\tdressed\t\t8c to 10c\t\tu\t1\n\t\tBeef\tfresh\t\t7 00 to 8 00\tcwt\tu\t1\n\t\tEggs\t\t\t? to ?c\tdoz\tu\t0\n\t\tPlaster\t\t\t1 ?\tbbl\tu\t0\n\t\tButter\t\t\t18 to 22\tlb\tu\t1\n\t\tCheese\t\t\t? to ?\t\tu\t0\n\t\tWood\tstove length\t\t75 to ?\tcord\tu\t0\n\t\tFeed\t\t\t1 25 to 1 50\tcwt\tu\t1\n\t\tBrick\t\t\t?\tM\tu\t0\n\t\tLime\t\t\t?\tbbl\tu\t0\n\t\tOats\t\t\t?\tbush\tu\t0\n\t\tHay\t\t\t?00 to 20 00\tton\tu\t0\n\t\tSalt\t\t\t1 00\tbbl\tu\t1\n\t\tOatmeal\t\t\t6c\tlb\tu\t1\nN\tPage 4 image 2 is a Michigan land advertisement, not a market report. Images 1 and 4 both contain the same Detroit report on page 2 and were merged into one distant record. The Detroit report has no local prices.",
+ "usage": {
+  "prompt_tokens": 9560,
+  "completion_tokens": 8870
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 38.56,
+ "cost": 0.00589726,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85026421_18791127e1",
+ "extra": {},
+ "input": "ocr_text"
+}

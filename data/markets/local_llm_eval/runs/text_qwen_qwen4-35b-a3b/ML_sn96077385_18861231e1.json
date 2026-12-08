@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 8\nR\t1\t0.024 0.70 0.364 0.82\tD\tMARKETS\tChicago; New York; Milwaukee; St. Louis\t\t\nR\t8\t0.646 0.05 0.829 0.13\tL\tTHE MARKET.\tOwosso\t\t\n\t\tWheat\t\t70@75\tper bushel\tb\t1\n\t\tOats\t\t?@?\tper bushel\tb\t0\n\t\tCorn, shelled\t\t40@40\tper bushel\tb\t1\n\t\tCorn, in ear\t\t20\tper bushel\tb\t1\n\t\tBeans\t\t?@1 00\tper bushel\tb\t1\n\t\tButter\t\t?2@14\tper lb\tb\t1\n\t\tEggs\t\t1?@18\tper dozen\tb\t1\n\t\tPotatoes\t\t1 20@2 39\tper bushel\tb\t0\n\t\tApples\t\t25@85\tper bushel\tb\t0\n\t\tDressed Hogs\t\t4 80@4 85\t\t\tb\t1\n\t\tHams\t\t8@?\tper lb\tb\t0\n\t\tLard\t\t7@?\tper lb\tb\t0\n\t\tChickens\t\t?@?\tper lb\tb\t0\n\t\tClover Seed\t\t4 00@4 20\tper bushel\tb\t1\nN\tImage 1 is one distant market summary (heading's first word illegible in OCR, then 'MARKETS.') covering Chicago, New York, Milwaukee and St. Louis; noted only, no rows. Image 2 is a local report headed 'THE MARKET.' with the line 'Prices paid for produce at the ... market' (town name partly illegible in OCR; taken as the paper's town, Owosso) — side marked buying because the heading says prices paid. Many figures in image 2 are garbled by OCR: doubtful digits given as ?, and Oats, Potatoes, Apples, Hams, Lard, Chickens marked illegible or partly so. Image 1 also contains a real-estate 'For Sale' ad and a store/produce-dealer ad fragment; image 2 a Michigan Farmer subscription ad — not market reports.",
+ "usage": {
+  "prompt_tokens": 2638,
+  "completion_tokens": 14067,
+  "total_tokens": 16705,
+  "cost": 0.0052224,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0052224,
+   "upstream_inference_prompt_cost": 0.00015828,
+   "upstream_inference_completions_cost": 0.00506412
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 13548,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 35.5,
+ "cost": 0.0052224,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn96077385_18861231e1",
+ "extra": {},
+ "input": "ocr_text"
+}

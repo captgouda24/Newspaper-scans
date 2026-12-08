@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.05 0.44 0.185 0.50\tL\t\t\t\tHome markets paragraph; no heading or town printed; retail prices.\n\t\tButter\t\t20 cents\tper pound\ts\t1\n\t\tEggs\t\t20 cents\tper dozen\ts\t1\n\t\tWheat\t\t$1.10\t\t\tu\t1\n\t\tFlour\t\t$6.50\ta barrel\tu\t1\n\t\tFlour\t\t$1.75\ta sack\tu\t1\n\t\tPotatoes\t\t$1\ta bushel\ts\t1\n\t\tPotatoes\t\t30 cents\ta peck\ts\t1\nR\t4\t0.375 0.705 0.52 0.785\tD\tNEW YORK.\tNew York\t\t\t\nR\t4\t0.375 0.79 0.52 0.855\tD\tCHICAGO.\tChicago\t\t\t\nR\t4\t0.375 0.86 0.52 0.90\tD\tCINCINNATI.\tCincinnati\t\t\t\nR\t4\t0.375 0.905 0.52 0.955\tD\tST. LOUIS.\tSt. Louis\t\t\t\nR\t4\t0.375 0.96 0.52 0.99\tD\tMILWAUKEE.\tMilwaukee\t\t\t\nN\tPage 3 home-markets item has no printed heading or town; corn \"not to be had at any price\"; groceries, pork and beef \"at the old prices\" (no figures). Page 4 tables are distant city markets, noted only.",
+ "usage": {
+  "prompt_tokens": 2863,
+  "completion_tokens": 7246,
+  "total_tokens": 10109,
+  "cost": 0.002721972,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1024,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.002721972,
+   "upstream_inference_prompt_cost": 0.000113412,
+   "upstream_inference_completions_cost": 0.00260856
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6858,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Alibaba",
+ "finish": "stop",
+ "seconds": 53.42,
+ "cost": 0.002721972,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87075001_18710217e1_R",
+ "extra": {},
+ "prompt": "v3",
+ "per_zoom": false
+}

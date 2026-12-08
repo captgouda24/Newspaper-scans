@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.133 0.44 0.396 0.50\tL\tWeather, Markets, &c.\tMcGregor\t\t\tLocal item from the Weather, Markets column. Wheat price garbled; no unit printed for Oats; \"would bring\" is an estimated value.\n\t\tPRODUCE\tWheat\t\t?\t\tu\t0\n\t\tPRODUCE\tOats\t\t50\t\tu\t1\n\t\tPRODUCE\tCorn\t\t70 to 80\tcents\tu\t1\n\t\tPRODUCE\tPotatoes\t\t?0 to 70\tload\tu\t1\nR\t3\t0.133 0.54 0.396 0.63\tL\tMcGregor Wholesale Market Report.\tMcGregor\tWednesday, May 1*. l-70\tCorrected by Peterson & Larson, Dealers and Grocers\tDay digit in date garbled; year 1870 per issue ID. Grocery, fish and miscellaneous sections omitted as not farm produce.\n\t\tPRODUCE\tWheat\tNo.\t85\t\tu\t1\n\t\tPRODUCE\tWheat\tNo.\t66\t\tu\t1\n\t\tPRODUCE\tCorn\t\t?0\t\tu\t1\n\t\tPRODUCE\tBarley\t\t60\t\tu\t1\n\t\tPRODUCE\tOats\t\t50\t\tu\t1\n\t\tPRODUCE\tFlour\t\t4@6 00\t\t\tu\t1\n\t\tPRODUCE\tPotatoes\t\t1 75\tbag?\tu\t1\n\t\tPRODUCE\tButter\t\t?@?\tfirkin\tu\t0\n\t\tPRODUCE\tButter\troll\t20?22\t\tu\t1\n\t\tPRODUCE\tEggs\t\t10\t\tu\t1\n\t\tPRODUCE\tDried Apples\t\t9@12?\t\tu\t1\n\t\tPRODUCE\tGreen Apples\t\t4 00\t\tu\t1\nN\tWheat grade digits lost (printed \"No.\" only). Decimal points lost in flour and apple prices. The \"Gold\" quotation line is garbled and was not transcribed.",
+ "usage": {
+  "prompt_tokens": 7655,
+  "completion_tokens": 9994
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 44.2,
+ "cost": 0.006078259999999999,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84027239_18700518e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3 3 3 3 3\nR\t3\t0.154 0.125 0.291 0.150\tL\t\t\t\"New corn ... selling at 2025c per bushel\" short item, no heading or date\tShort local item in the town column; no market heading printed. Separator in \"20@25c\" lost in OCR; written as 20?25. Hay \"$300\" may have lost its decimal point; copied as printed.\n\t\tCorn\tnew\t20?25c\tper bushel\ts\t1\n\t\tCorn\told\t29c\t\tu\t1\n\t\tOats\t\t18?20c\t\tu\t1\n\t\tHay\t\t$300 to $4\tper ton\tu\t1\nR\t3\t0.56 0.27 0.68 0.41\tD\tSt. Louis Produce Market.\tSt. Louis\tSeptember 21\tMarkets by Telegraph\t\nR\t3\t0.56 0.41 0.68 0.47\tD\tSt. Louis Live Stock Market.\tSt. Louis\tSeptember 20\tMarkets by Telegraph\t\nR\t3\t0.56 0.47 0.68 0.52\tD\tNew York Produce Market.\tNew York\tSeptember 16\tMarkets by Telegraph\t\nR\t3\t0.56 0.53 0.68 0.60\tD\tChicago Produce Market.\tChicago\tSeptember 18\tMarkets by Telegraph\tDate OCR reads \"IS\".\nR\t3\t0.56 0.60 0.68 0.67\tD\tChicago Live Stock Market.\tChicago\tSeptember ?\tMarkets by Telegraph\tDate digits unreadable.\nN\tThe New York money market and St. Louis commission-merchant ads on page 3 were skipped as not local produce reports. The short local item has no printed town name. Distant reports carry no rows.",
+ "usage": {
+  "prompt_tokens": 12706,
+  "completion_tokens": 8388
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 37.97,
+ "cost": 0.00628546,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn84027691_18760928e1",
+ "extra": {},
+ "input": "ocr_text"
+}

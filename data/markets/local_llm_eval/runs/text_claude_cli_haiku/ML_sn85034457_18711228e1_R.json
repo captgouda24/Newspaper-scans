@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 4\nR\t3\t0.172 0.77 0.341 0.87\tD\tCINCINNATI MARKETS.\tCincinnati\t\tFROM DAILY ENQ'R OF WEDNESDAY, DEC. 12TH\tbig-city market, no rows\nR\t3\t0.295 0.335 0.462 0.395\tL\tEATON MARKET.\tEaton\t\tREVISED WEEKLY BY GEORGE LOCKWOOD\tlocal grocer's buying/selling list; Eaton is the paper's own town\n\t\tFlour\t\t6 50\tper bbl\tb\t1\n\t\tFlour\t\t$3 1?\tper bbl\ts\t0\n\t\tPotatoes\t\t50?\tper uusnta\tu\t0\n\t\tWheat\t\t11\tdo\tu\t0\n\t\tCorn\t\t5\tdo\tu\t0\n\t\tClover Seed\t\t6 20\tdo\tu\t1\n\t\tButter\t\t18\tiit ff\tu\t1\n\t\tEggs\t\t25\tper doz\tu\t1\n\t\tSalt\t\t3110\tper bill\tu\t0\n\t\tMackerel\tsingle\t10?\t\tu\t0\n\t\tMackerel\tby the kit\t1?0?\t\tu\t0\n\t\tWhite fish\tsingle\t12?\t\tu\t0\n\t\tHay\t\t11?0\tper ton\tu\t0\n\t\tChickens\t\t?\tprdox\tu\t0\n\t\tTurkeys\t\t75?1?00\t\tu\t0\n\t\tDucks\t\t?1.00\tpr doz\tu\t0\n\t\tCorn Meal\t\t?\tper lb\tu\t0\n\t\tTea\t\t1?0a2?0\tper lb\tu\t0\nR\t4\t0.426 0.579 0.591 0.605\tD\tCHICAGO\tChicago\t\tThe Markets.\tbig-city market, no rows\nR\t4\t0.426 0.605 0.591 0.626\tD\tNEW YORK\tNew York\t\tThe Markets.\tbig-city market, no rows\nR\t4\t0.426 0.626 0.591 0.648\tD\tCINCINNATI\tCincinnati\t\tThe Markets.\tbig-city market, no rows; second Cincinnati report in this issue\nR\t4\t0.426 0.648 0.591 0.678\tD\tST. LOUIS\tSt. Louis\t\tThe Markets.\tbig-city market, no rows\nR\t4\t0.426 0.678 0.591 0.695\tD\tMILWAUKEE\tMilwaukee\t\tThe Markets.\tbig-city market, no rows\nR\t4\t0.426 0.695 0.591 0.72\tD\tTOLEDO\tToledo\t\tThe Markets.\tbig-city market, no rows\nN\tEaton market text is heavily garbled: decimal points and units are often lost, so most prices are legible 0 and the column for single-figure entries is unspecified. Eaton bbox and all distant-report bboxes are estimates from region boxes, not measured.",
+ "usage": {
+  "prompt_tokens": 9525,
+  "completion_tokens": 9986
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 44.8,
+ "cost": 0.00644826,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85034457_18711228e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}

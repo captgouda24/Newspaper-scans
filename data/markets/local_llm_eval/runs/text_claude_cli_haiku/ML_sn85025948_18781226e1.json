@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.84 0.565 0.98 0.60\tD\tNew Yorker Geldmarkt.\tNew York\t23. Dezember 1878\t\tGovernment bond quotations, not produce; distant.\nR\t3\t0.831 0.076 0.982 0.38\tD\tCincinnatter Marktbericht.\tCincinnati\t23. De 1878\t\tHeading is in image 3; body text is in image 1, so bbox uses the image 1 box.\nR\t3\t0.69 0.70 0.985 0.80\tD\tPittsburger Biehmarkt.\tPittsburg\t23. Dez. 1878\t\tbbox estimated from image 3 text position.\nR\t3\t0.84 0.600 0.98 0.645\tL\tColumbus Marktbericht.\tColumbus\tColumbus, 24. Dez. 1878\t\tLocal: the paper's own town. Heading OCR \"Colvmbvs\" corrected.\n\t\tMehl\t\t$5.00-6.00\t\tu\t1\n\t\tWeizen\t\t80-83\tCts.\tu\t1\n\t\tKorn\t\t27-30\tCts.\tu\t1\n\t\tRoggen\t\t60-65\t\tu\t1\n\t\tHafer\t\t23-25\t\tu\t1\n\t\tWhisky\t\t$1.50-3.00\t\tu\t1\n\t\tSalzpr. Faß\t\t1.25-1.35\t\tu\t1\n\t\tHeu\t\t$5.00-7?6\t\tu\t1\n\t\tKartoffeln\t\t60-70\t\tu\t1\n\t\tEier\t\t20-22\t\tu\t1\n\t\tButter\t\t15-20\t\tu\t1\n\t\tSchinken\t\t9-10\t\tu\t1\n\t\tSchultern\t\t6-8\t\tu\t1\n\t\tSchmalz\t\t6-8\t\tu\t1\nN\tStray marks (\"$\" after Kartoffeln, \"„\" in Butter, \"v\" after Schmalz) were left out. Heu \"746\" is doubtful and recorded as 7?6. The Cincinnati and Pittsburgh reports are distant, so they have no price rows. The New York entry is bond quotations, not produce.",
+ "usage": {
+  "prompt_tokens": 18577,
+  "completion_tokens": 9858
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 42.23,
+ "cost": 0.00819466,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85025948_18781226e1",
+ "extra": {},
+ "input": "ocr_text"
+}

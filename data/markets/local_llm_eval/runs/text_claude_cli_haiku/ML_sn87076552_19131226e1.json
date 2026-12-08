@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.705 0.87 0.827 1.0\tL\tMARKETS.\t\t\tMarket list is not labeled with a town. Treated as local because the list is headed \"MARKETS\" and sits beside local ads (Elmira, Wauseon). No date printed.\n\t\tWheat\tRed\t92\t\tu\t1\n\t\tWheat\twhite\t90\t\tu\t1\n\t\tCorn\told\t1.01\t\tu\t1\n\t\tOats\t\t37\t\tu\t1\n\t\tCracked corn\t\t1.55\t\tu\t1\n\t\tMeal\t\t1.45\t\tu\t1\n\t\tBarley\t\t?.40\t\tu\t1\n\t\tMiddlings\t\t1.40\t\tu\t1\n\t\tBran\t\t1.25\t\tu\t1\n\t\tRye\t\t53\t\tu\t1\n\t\tClover seed\t\t7 to 8.25\t\tu\t1\n\t\tHogs\t\t7.30\t\tu\t1\n\t\tChickens\t\t12\t\tu\t1\n\t\tFowls\t\t12\t\tu\t1\n\t\tButter\t\t30\t\tu\t1\n\t\tLard\t\t12\t\tu\t1\n\t\tEggs\t\t28\t\tu\t1\nN\tBarley price OCR reads \"I -.40\"; the leading digit is doubtful, so it is \"?.40\". Bran OCR reads \"1-25\"; the hyphen is taken as a decimal point. Clover seed \"7 to 8.25\" kept as printed. No unit (per) is printed for any row. Bounding box is estimated from the region box, not measured.",
+ "usage": {
+  "prompt_tokens": 5572,
+  "completion_tokens": 2281
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 12.04,
+ "cost": 0.0018051599999999999,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn87076552_19131226e1",
+ "extra": {},
+ "input": "ocr_text"
+}

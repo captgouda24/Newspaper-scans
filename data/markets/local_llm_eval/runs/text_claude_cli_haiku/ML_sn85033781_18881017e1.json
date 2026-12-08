@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t2\t0.334 0.760 0.653 0.800\tD\tCHICAGO.\tChicago\t\t\tBig-city market (Chicago); the paper's own town is not identified in the OCR\nR\t2\t0.334 0.800 0.653 0.820\tD\tMILWAUKEE.\tMilwaukee\t\t\tBig-city market (Milwaukee)\nR\t2\t0.334 0.820 0.653 0.840\tD\tDETROIT.\tDetroit\t\t\tBig-city market (Detroit)\nR\t2\t0.334 0.840 0.653 0.852\tD\tTOLEDO.\tToledo\t\t\tBig-city market (Toledo)\nR\t2\t0.334 0.852 0.653 0.880\tD\tNEW YORK.\tNew York\t\t\tBig-city market (New York)\nR\t2\t0.334 0.880 0.653 0.910\tD\tST. LOUIS.\tSt. Louis\t\t\tBig-city market (St. Louis)\nR\t2\t0.334 0.910 0.653 0.930\tD\tINDIANAPOLIS.\tIndianapolis\t\t\tMarket city not on the big-city list, but not identified as local to the paper\nR\t2\t0.334 0.930 0.653 0.950\tD\tCINCINNATI.\tCincinnati\t\t\tBig-city market (Cincinnati)\nR\t2\t0.334 0.950 0.653 0.970\tD\tKANSAS CITY.\tKansas City\t\t\tBig-city market (Kansas City)\nN\tPage 1 is the masthead with no market report. The paper's town is not named in the OCR, so no market could be confirmed as local. Bboxes for the page 2 reports are estimates from the region box, not measured.",
+ "usage": {
+  "prompt_tokens": 8807,
+  "completion_tokens": 3263
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 16.9,
+ "cost": 0.0029431600000000002,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn85033781_18881017e1",
+ "extra": {},
+ "input": "ocr_text"
+}

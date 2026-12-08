@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "text": "P\t3 3 4 4 4 4 4 4 4\nR\t3\t0.248 0.78 0.396 0.88\tL\tEATON MARKETS.\tEaton\t\t\tLocal report on page 3; OCR badly garbled. Sections PRODUCE and GRAIN. No date printed.\n\tPRODUCE\tlliuipr\t\t?\tper ?\tu\t0\n\tPRODUCE\tfurul-jps\t\t1?0\tper lb\tb\t0\n\tPRODUCE\tfurul-jps\t\t1?5\tper lb\ts\t0\n\tPRODUCE\tK'u\t\t10\tper doz\tb\t1\n\tPRODUCE\tK'u\t\t1?\tper doz\ts\t0\n\tPRODUCE\tLard\t\t1?\tper lb\tb\t0\n\tPRODUCE\tLard\t\t1?\tper lb\ts\t0\n\tPRODUCE\tFlour\t\t?.50\tper bbl\tu\t0\n\tPRODUCE\tOnions\t\t1?0\tper ?\tb\t0\n\tPRODUCE\tOnions\t\t2?0\tper ?\ts\t0\n\tPRODUCE\tIt.if.ui ri.inr siiloa\t\t1?\tper ?\tu\t0\n\tGRAIN\tWheat\t\t1 15\tper bu\tu\t1\n\tGRAIN\tCorn\t\t?\tper bus\tu\t0\n\tGRAIN\t?\t\t1?\tper ?\tu\t0\n\tGRAIN\t?\t\t55\t\tu\t1\n\tGRAIN\tTimothy-seed\t\t2 00\tper bu\tu\t1\n\tGRAIN\tFlax-seed\t\t?50\tper bu\tu\t0\nR\t4\t0.48 0.03 0.64 0.55\tD\tFINANCE AND TRADE. Weekly Review of the Chicago Market.\tChicago\t\t\tDistant (Chicago); not transcribed.\nR\t4\t0.48 0.66 0.64 0.70\tD\tTelegraphic Market Reports.\tNew York\t\t\tDistant; not transcribed.\nR\t4\t0.48 0.69 0.64 0.73\tD\tTelegraphic Market Reports.\tSt. Louis\t\t\tDistant; not transcribed.\nR\t4\t0.48 0.72 0.64 0.74\tD\tTelegraphic Market Reports.\tMilwaukee\t\t\tDistant; not transcribed.\nR\t4\t0.48 0.74 0.64 0.78\tD\tTelegraphic Market Reports.\tCincinnati\t\t\tDistant; not transcribed.\nR\t4\t0.48 0.77 0.64 0.80\tD\tTelegraphic Market Reports.\tToledo\t\t\tDistant; not transcribed.\nR\t4\t0.48 0.78 0.64 0.82\tD\tTelegraphic Market Reports.\tDetroit\t\t\tDistant; not transcribed.\nR\t4\t0.48 0.80 0.64 0.83\tD\tTelegraphic Market Reports.\tCleveland\t\t\tDistant; not transcribed.\nN\tImage 2 is a Commercial Clock (Eaton) store ad, not a market report. Chicago Weekly Review text is duplicated across images 3, 4, 5. Eaton 'live, per hns' line (probably Rye) has no printed price and was skipped. Fragment 'a 1-3 n' skipped. Several Eaton commodity names and prices are unreadable, so many rows are marked legible 0. Bboxes are estimates.",
+ "usage": {
+  "prompt_tokens": 15356,
+  "completion_tokens": 11480
+ },
+ "provider": "claude-cli",
+ "finish": "end_turn",
+ "seconds": 50.6,
+ "cost": 0.008361460000000001,
+ "error": null,
+ "model": "claude-cli:haiku",
+ "id": "ML_sn88077272_18750520e1",
+ "extra": {},
+ "input": "ocr_text"
+}

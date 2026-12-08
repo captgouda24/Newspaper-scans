@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4\nR\t1\t0.746 0.72 0.925 0.84\tD\tCHICAGO MARKETS\tChicago\tAug. 24\t\t\nR\t1\t0.746 0.84 0.925 0.892\tD\tSOUTH OMAHA LIVE STOCK\tSouth Omaha\tAug. 24\t\t\nR\t1\t0.746 0.893 0.925 0.932\tD\tCHICAGO LIVE STOCK\tChicago\tAug. 24\t\t\nR\t1\t0.746 0.933 0.925 0.978\tD\tKANSAS CITY LIVE STOCK\tKansas City\tAug. 24\t\t\nR\t1\t0.746 0.979 0.925 1.0\tD\tST. LOUIS GRAIN\tSt. Louis\tAug. 24\t\t\nR\t2\t0.35 0.20 0.528 0.212\tL\tMarkets\t\t\t\tShort unheaded market item among the town notes of the paper's own town (Audubon vicinity); town not named in the region\n\t\tCorn\t\t21c\t\t\tu\t1\n\t\tOats\t\t17?c\t\t\tu\t1\n\t\tWheat\t\t45c\t\t\tu\t1\n\t\tBarley\t\t28c\t\t\tu\t1\n\t\tHogs\t\t$3.00\t\t\tu\t1\nR\t4\t0.065 0.05 0.243 0.062\tL\tBRAYTON WEDNESDAY'S MARKETS\tBrayton\tWednesday\t\tBrayton is a nearby town (same neighbourhood as the paper's town)\n\t\tOats\t\t16¼c\t\t\tu\t1\n\t\tWheat\t\t47c\t\t\tu\t1\n\t\tCorn\t\t21c\t\t\tu\t1\nN\tImage 1 is a distant-market column (Chicago, South Omaha, Kansas City, St. Louis); recorded as distant reports with no rows.\nN\tImage 2: OCR reads \"oats 17'.c\" - the figure after 17 is illegible (possibly a fraction), given as ?; other figures clear.\nN\tImage 3 (page 7) only mentions a meat dealer willing to take butter, eggs, hides, corn, oats in trade - no prices, so not transcribed.",
+ "usage": {
+  "prompt_tokens": 4491,
+  "completion_tokens": 6190,
+  "total_tokens": 10681,
+  "cost": 0.00499572,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00499572,
+   "upstream_inference_prompt_cost": 0.00053892,
+   "upstream_inference_completions_cost": 0.0044568
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5624,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "stop",
+ "seconds": 19.9,
+ "cost": 0.00499572,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87057934_18980825e1",
+ "extra": {},
+ "input": "ocr_text"
+}

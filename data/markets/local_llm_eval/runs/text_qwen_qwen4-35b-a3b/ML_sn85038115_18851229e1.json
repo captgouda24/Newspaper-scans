@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 3\nR\t3 3\t0.48 0.44 0.62 0.63\tL\tCOMMERCIAL. GROCERIES MARKET.\t\tDecember 28, 1885\t\t\n\tGROCERIES\tFlour\tchoice\t9 00\tper bbl\tu\t1\n\tGROCERIES\tFlour\tpatent\t?\tper bbl\tu\t0\n\tGROCERIES\tWheat\tnew\t?\tper bushel\tu\t0\n\tGROCERIES\tOats\t\t?\tper bushel\tu\t0\n\tGROCERIES\tCorn\t\t35@40\tper bushel\tu\t1\n\tGROCERIES\tCornmeal\t\t60\tper bushel\tu\t1\n\tGROCERIES\tBuckwheat flour\t\t?\tper lb\tu\t0\n\tGROCERIES\tCoffee\tgreen, choice\t13\tper lb\tu\t1\n\tGROCERIES\tCoffee\troasted, Arbuckles\t15\tper lb\tu\t1\n\tGROCERIES\tSugar\tgranulated, standard\t10\tper lb\tu\t1\n\tGROCERIES\tSugar\tpowdered, pure\t11\tper lb\tu\t1\n\tGROCERIES\tSugar\tpowdered, standard\t8\tper lb\tu\t1\n\tGROCERIES\tSugar\tyellow, choice\t7\tper lb\tu\t0\n\tGROCERIES\tMolasses\tSorghum\t50\t\tu\t1\n\tGROCERIES\tMolasses\tOrleans\t?\t\tu\t0\n\tGROCERIES\tSyrup\tpure sugar\t60\tper gallon\tu\t1\n\tGROCERIES\tSyrup\tmixed\t35\tper gallon\tu\t1\n\tGROCERIES\tSalt\t\t1 40\t\tu\t1\n\tCASH GOODS\tHominy\t\t2\tper lb\tu\t1\n\tCASH GOODS\tTea\tfinest\t1 00\tper lb\tu\t1\n\tCASH GOODS\tTea\tchoice\t60\tper lb\tu\t1\n\tPRODUCE\tBacon\thog round\t7@8\tper lb\tu\t0\n\tPRODUCE\tButter\t\t12@15\tper lb\tu\t0\n\tPRODUCE\tEggs\t\t18@20\tper dozen\tu\t1\n\tPRODUCE\tGreen apples\t\t40@80\tper bushel\tu\t1\n\tPRODUCE\tBeans\tnavy\t2@3\tper lb\tu\t0\n\tPRODUCE\tDried peaches\t\t8@10\t\tu\t1\n\tPRODUCE\tDried apples\t\t3@4\t\tu\t1\n\tPRODUCE\tPotatoes\t\t40@50\tper bushel\tu\t1\n\tPRODUCE\tOnions\t\t40@50\tper bushel\tu\t1\nR\t3\t0.477 0.655 0.625 0.685\tL\tWOODSFIELD.\tWoodsfield\tDec 28\t\tNearby town, taken as local; heading and figures badly garbled in OCR.\n\tCattle\t\t?\tper pound gross\tu\t0\n\tSheep\t\t3@4\tper pound\tu\t1\n\tHogs\t\t?\tper pound gross\tu\t0\nR\t3\t0.477 0.67 0.625 0.69\tD\tCHICAGO.\tChicago\tDec 18\t\t\nR\t3\t0.477 0.68 0.625 0.70\tD\tNEW YORK.\tNew York\tDec 18\t\t\nR\t3\t0.477 0.69 0.625 0.71\tD\tCINCINNATI.\tCincinnati\tDec 18\t\t\nR\t3\t0.477 0.70 0.625 0.72\tD\tPHILADELPHIA.\tPhiladelphia\tDec 13\t\t\nR\t3\t0.477 0.71 0.625 0.77\tL\tCATTLE MARKETS.\tWheeling\tDec 19, 1885\t\tQuotations furnished by Hudson & Bayba; Wheeling, W. Va. is not among the listed big cities, so recorded as local.\n\tCattle\t1,000 to 1,100 lbs\t?\tper lb\tu\t0\n\tCattle\t800 to 900 lbs\t?\tper lb\tu\t0\n\tCattle\t700 to 800 lbs\t?\tper lb\tu\t0\n\tHogs\tmarket active",
+ "usage": {
+  "prompt_tokens": 3090,
+  "completion_tokens": 16000,
+  "total_tokens": 19090,
+  "cost": 0.0059454,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0059454,
+   "upstream_inference_prompt_cost": 0.0001854,
+   "upstream_inference_completions_cost": 0.00576
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14951,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "PrimeIntellect",
+ "finish": "length",
+ "seconds": 108.94,
+ "cost": 0.0059454,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn85038115_18851229e1",
+ "extra": {},
+ "input": "ocr_text"
+}

@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t7\nR\t7\t0.621 0.436 0.806 0.725\tD\tCHICAGO GRAIN\tChicago\t\t\t\nN\tNo market report in this issue.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1676,
+  "completion_tokens": 51
+ },
+ "finish": "stop",
+ "seconds": 12.7,
+ "ttft_s": 6.1,
+ "prefill_tok_s": 275.5,
+ "decode_tok_s": 7.52,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "id": "ML_2023271001_19001019e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   602,
+   1376
+  ]
+ ],
+ "rss_peak_gb": 6.5,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 1.5
+ }
+}

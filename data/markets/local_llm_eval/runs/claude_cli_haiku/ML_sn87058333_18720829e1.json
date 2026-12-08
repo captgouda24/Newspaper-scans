@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.39 0.75 0.49 0.81\tL\tMarket Reports.\tToledo\tAug. 28, 1872\t\t\t\n\t\tWheat\t\t60 to 80c\t\tu\t1\n\t\tCorn\t\t20c\t\tu\t1\n\t\tOats\t\t15c\t\tu\t1\n\t\tBarley\t\t30 to 40c\t\tu\t1\n\t\tEggs\t\t10c\t\tu\t1\n\t\tButter\t\t8 to 10c\t\tu\t1\n\t\tFlour\t\t$4\tper cwt\tu\t1\n\t\tCorn Meal\t\t$1 20\tper cwt\tu\t1\nR\t3\t0.39 0.81 0.49 0.84\tD\tMarket Reports.\tChicago\tAug. 26, 1872\t\t\t\nR\t3\t0.39 0.85 0.49 0.87\tD\tMarket Reports.\tSt. Louis\tAug. 26, 1872\t\t\t\nN\tToledo is treated as local: the paper is from Tama County, Iowa, so the Toledo report is presumed to be Toledo, Iowa, not Toledo, Ohio. Grain per-unit is not printed, so per_text is blank. Chicago and St. Louis are big-city reports and are noted only.",
+ "seconds": 16.05,
+ "cost": 0.00199,
+ "finish": "end_turn",
+ "usage": {
+  "prompt_tokens": 4472,
+  "completion_tokens": 3076
+ },
+ "provider": "claude-cli",
+ "error": null,
+ "model": "haiku",
+ "id": "ML_sn87058333_18720829e1",
+ "effort": "medium"
+}

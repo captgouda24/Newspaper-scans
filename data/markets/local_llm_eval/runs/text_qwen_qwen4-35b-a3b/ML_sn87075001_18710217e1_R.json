@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.041 0.44 0.187 0.50\tL\tHOME MARKETS\t\t\tWe have no change to note in the home markets.\tShort local market note inside a news column; no heading printed, town not named in the region. Corn \"not to be had at any price\" (no price given); groceries, pork and beef \"at the old prices\".\n\t\tButter\t\t20\tper pound\ts\t1\n\t\tEggs\t\t20\tper dozen\ts\t1\n\t\tWheat\t\t$1.10\t\tu\t1\n\t\tFlour\t\t$5.50\ta barrel\tu\t1\n\t\tFlour\t\t$1.75\ta sack\tu\t1\n\t\tPotatoes\t\t$1\ta bushel\ts\t1\n\t\tPotatoes\t\t30\tcents a peck\ts\t1\nR\t4\t0.371 0.770 0.522 0.800\tD\tMARKETS. NEW YORK.\tNew York\t\t\t\nR\t4\t0.371 0.789 0.522 0.818\tD\tCHICAGO.\tChicago\t\t\t\nR\t4\t0.371 0.818 0.522 0.835\tD\tCINCINNATI.\tCincinnati\t\t\t\nR\t4\t0.371 0.835 0.522 0.853\tD\tST. LOUIS.\tSt. Louis\t\t\t\nR\t4\t0.371 0.853 0.522 0.885\tD\tMILWAUKEE.\tMilwaukee\t\t\t\nN\tImage 1: the potato price per bushel is badly garbled in the OCR (\"f I a bushel\"); read as $1, consistent with \"30 cents a peck\". Image 2 is a single distant-markets column (New York, Chicago, Cincinnati, St. Louis, Milwaukee) recorded without rows; the rest of both regions is news, ads and notices.",
+ "usage": {
+  "prompt_tokens": 3460,
+  "completion_tokens": 5431,
+  "total_tokens": 8891,
+  "cost": 0.00216276,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00216276,
+   "upstream_inference_prompt_cost": 0.0002076,
+   "upstream_inference_completions_cost": 0.00195516
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4954,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Makora",
+ "finish": "stop",
+ "seconds": 16.83,
+ "cost": 0.00216276,
+ "error": null,
+ "model": "qwen/qwen4-35b-a3b",
+ "id": "ML_sn87075001_18710217e1_R",
+ "extra": {},
+ "input": "ocr_text"
+}
