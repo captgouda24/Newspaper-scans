@@ -1,0 +1,72 @@
+{
+ "issue": "ML_sn84020107_18931115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0615"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0616"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0617"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0618"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18931115_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.559,
+    0.666,
+    0.702,
+    0.851
+   ],
+   "ocr_hint": "No. 3* Ard wheat.......... 57\nNo. 2corn... \u201937)4\nNo. 3 corn.... 3614\nNo. 2 yellow corn..... 38\nNo. 3 yellow corn.*.,.,.. 37\nNo. 2 cash oat*... 68)4\nNo 3 oats. 3",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84020107_18931115_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.429,
+    0.605,
+    0.572,
+    0.924
+   ],
+   "ocr_hint": "CORN--fault, 3794c; Decemlwr ;s7t4337$4c;\nMay, 419sfldlWe.\nOATS- Easier, cash. 2<k>; December. 2894c;\nMay. 419*SMlHc.\nFORK - Firm: January, 114.10.\nLARD-Firm: J",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "issue": "ML_sn95073194_18940321e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7959,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.972,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.862,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:University_of_North_Carolina:UNC_NDNP_2012:batch_haw:HeGL_18820608-18881220:ocr:0037"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 7139,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.9,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:University_of_North_Carolina:UNC_NDNP_2012:batch_haw:HeGL_18820608-18881220:ocr:0038"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6879,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_19050223-19090603:ocr:0973"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 0,
+   "ocr_real_words": 0.0,
+   "ocr_clean": 0.0,
+   "ocr_digits": 0.0,
+   "ocr_q": 0.0,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18940321_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.275,
+    0.65,
+    0.402,
+    0.776
+   ],
+   "ocr_hint": "neighbor farmer of luVput eight acres in\nbeets which netted him $327; the same\nneighbor had 29 acres to corn, 20 bushels\nto the acre, at 20 cts. a bushel; 17 ac",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18940321_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.816,
+    0.74,
+    0.946,
+    0.887
+   ],
+   "ocr_hint": "COLUMBUS MARKETS.\nZjSTOu rtrfctat ions of the markets areobtained\nTuesday afternoon, anil arc correct and reliable\natcUCTime.\nW!it 10\nShelh-d Corn...\nEar Corn i",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

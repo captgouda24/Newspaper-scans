@@ -1,0 +1,72 @@
+{
+ "issue": "ML_sn84020107_18940515e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0440"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0441"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0442"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_crane_ver01:data:0443"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_18940515_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.411,
+    0.716,
+    0.551,
+    0.924
+   ],
+   "ocr_hint": "HOGS\u2014The hog market was *^away off.**\nHie first sales of the morning showed a re*\niuction of 10c and further along there was an\nidditlonfcl decline of 5c. From ",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_18940515_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.453,
+    0.543,
+    0.595,
+    0.706
+   ],
+   "ocr_hint": "Livs Stock Markets.\nChicago, May 15.\u2014[Special telegram\nto The Express]\u2014Hogs\u2014Receipts,\n14.000. I*cft over 4,000. Market active,\nto steady higher.\nCattle, receipt",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
