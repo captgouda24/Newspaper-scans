@@ -1,0 +1,124 @@
+{
+ "issue": "ML_sn85038158_18810127e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 9357,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11746,
+   "ocr_real_words": 0.85,
+   "ocr_clean": 0.946,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 11261,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.92,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8476,
+   "ocr_real_words": 0.868,
+   "ocr_clean": 0.962,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85038158_18810127_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.546,
+    0.308,
+    0.664,
+    0.448
+   ],
+   "ocr_hint": "Chinese markets. The creat trepang fishers\nare the Malays. The expertuess with which\nthey capture these creatures is marvelous.\nBy long experience they can see ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18810127_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.64,
+    0.714,
+    0.756,
+    0.809
+   ],
+   "ocr_hint": "from 80c. to $1 per bushel; wheat is from\nCoto75cts.com; 30cts ; hogs $3.50 to $4\ngross; potatoes 80cts. to$l and other things",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85038158_18810127_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.841,
+    0.472,
+    0.957,
+    0.675
+   ],
+   "ocr_hint": "Dealers are paying tiie following prices for th,\nvarious arricies named :\nWheat, Red, bushel,, - ....... So a s\nCjrn,. Itia -l' 1\nTimothy Seed, busuei . .2 25a ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 3,
+    "box": [
+     0.84,
+     0.714,
+     0.979,
+     0.974
+    ],
+    "ocr_hint": "Wheal No 2 winttr red, 51 lti. corn \"icllow\nWestern, Mc. Data-So. 1 while, 40 .'jC Ne.\nmens pork, $11 50. Lard, y21\"V..4\"e.\nBALTIMORE. FloMT Western family, ;\"i",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ }
+}
