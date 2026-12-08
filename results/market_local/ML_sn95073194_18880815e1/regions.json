@@ -1,0 +1,115 @@
+{
+ "issue": "ML_sn95073194_18880815e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6578,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.023,
+   "ocr_q": 0.952,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:OHS:OHS_NDNP_2012:batch_magellan:FUL_19180802-19191107:ocr:0348"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3650,
+   "ocr_real_words": 0.819,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_18970814-19020405:ocr:0750"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6223,
+   "ocr_real_words": 0.893,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.894,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_18970814-19020405:ocr:0752"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4763,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.032,
+   "ocr_q": 0.821,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_18970814-19020405:ocr:0753"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18880815_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.363,
+    0.805,
+    0.49,
+    0.96
+   ],
+   "ocr_hint": "produce; John Wurdemann, apples and\nsamples of oak timber; O. E. Wells, oats\nand potatoes; T. H. Bauer, alfalfa;\nSchroeder Bros., flour and meal of all\ngrades; ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn95073194_18880815_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.809,
+    0.055,
+    0.936,
+    0.185
+   ],
+   "ocr_hint": "Flax 100\nliuttor .- iuy 15\nEggs 12\nrotatoro 106.60\nIlllll!l,i(,aal,la,IM((,ll((ii\nShoulders 8615\nFat hogs $.13g575\nFat cows -iOOtt\"i50\nFat sheep t OUtuSSO\nFat s",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
