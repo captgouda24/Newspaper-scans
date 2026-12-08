@@ -616,11 +616,16 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
 
     # several issues at once: the shared limiter (scripts/loc_rate.py) keeps the whole machine under loc.gov's limits
     t_batch = time.time()
-    with concurrent.futures.ThreadPoolExecutor(PRE_PARALLEL) as ex:
-        results = list(ex.map(pre, tasks))
-    pre_times.append((time.time() - t_batch) / max(len(tasks), 1)); del pre_times[:-30]
+    # each issue goes to "ready" the moment its own pre-locate ends: one slow issue (Haiku p90 ~390 s) no longer holds
+    # back the whole claim chunk while readers sit idle
     scost = 0.0
-    for t, pr, _, zooms in results:
+    ex = concurrent.futures.ThreadPoolExecutor(PRE_PARALLEL)
+    for fut in concurrent.futures.as_completed([ex.submit(pre, t) for t in tasks]):
+        try:
+            t, pr, _, zooms = fut.result()
+        except Exception as e:
+            log(d, f"pre-locate crashed ({type(e).__name__}: {e}); its issue stays claimed until the claim expires")
+            continue
         tid, P, W = t["claimed"], t["params"]["params_file"], t["params"]["workdir"]
         if pr.returncode != 0:
             log(d, f"prelocate failed for {tid}; releasing: {pr.stderr.strip()[-300:]}")
@@ -652,6 +657,8 @@ def fill(who, notes, d, pre_times, chunk=CLAIM_CHUNK):
             else:
                 log(d, f"validate failed for empty {tid}; releasing")
                 q("release", "--who", who, "--id", tid, "--notes", "validate failed")
+    ex.shutdown()
+    pre_times.append((time.time() - t_batch) / max(len(tasks), 1)); del pre_times[:-30]
     submit_empties(who, d, empties)
     with locked(d):
         s = load(d)
