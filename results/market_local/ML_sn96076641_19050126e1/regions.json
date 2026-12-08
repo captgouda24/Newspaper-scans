@@ -1,0 +1,177 @@
+{
+ "issue": "ML_sn96076641_19050126e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3145,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6233,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3928,
+   "ocr_real_words": 0.837,
+   "ocr_clean": 0.955,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.817,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4171,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.98,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3924,
+   "ocr_real_words": 0.92,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.016,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4875,
+   "ocr_real_words": 0.835,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.813,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 4708,
+   "ocr_real_words": 0.792,
+   "ocr_clean": 0.93,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.752,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5323,
+   "ocr_real_words": 0.918,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.015,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn96076641_19050126_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.44,
+    0.0,
+    1.0,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c2",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  4
+ ],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.565,
+     0.131,
+     0.707,
+     0.287
+    ],
+    "ocr_hint": "at Detroit Live Stock Market; prime\nsteers and belters, ( k.io; uanuy\nbuthera' cattle 13.75 (cb 4.20: common,\n$2.503.50; canners' cows, SI 00 (a 2.00\nstockers a",
+    "distant_cities": [
+     "detroit"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "ocr_regions_dropped": 2,
+  "regions_added": 1,
+  "cost_usd": 0.00819,
+  "audit": false
+ }
+}
