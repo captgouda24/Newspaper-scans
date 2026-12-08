@@ -50,6 +50,7 @@ def main():
     heads = [h for h in heads if lo <= int(h["image"]) <= hi]
     order = lambda h: (int(h["image"]), h["side"], int(h.get("band") or 0), int(h["column"]), int(float(h["y"])))
     heads.sort(key=order)
+    colheads = defaultdict(list)    # (img, side, col) -> heading heights, filled as pages are loaded
 
     geo, box, scale, dims = {}, {}, {}, {}
     def page(img):
@@ -60,6 +61,11 @@ def main():
         box[img] = {s: text_box(d, e) for s, e in g.items()}
         inf = json.load(open(loc.get(loc.IIIF.format(id=a.vol, img=img) + "/info.json", out / f"{a.vol}_{img:04d}_info.json")))
         scale[img] = inf["width"] / d["W"]; dims[img] = (inf["width"], inf["height"])
+        nc = {sd: len(e) - 1 for sd, e in g.items()}
+        for hh in heads:
+            if int(hh["image"]) == img and nc.get(hh["side"], 0) >= 1:
+                c_ = min(max(int(hh["column"]), 1), nc[hh["side"]])
+                colheads[(img, hh["side"], c_)].append(int(float(hh["y"])))
         hs = sorted(w[3] for ln in d["lines"] for w in ln[4] if w[4].strip())
         box[img]["lh"] = hs[len(hs) // 2] if hs else 25
 
@@ -76,23 +82,33 @@ def main():
         if ncol < 1:
             continue
         col = min(max(col, 1), ncol)     # headings just outside the text box are indexed as column 0 or ncol+1
-        cur = (img, side, col); ystart = y - PAD * lh
+        cur = (img, side, col); ystart = y - PAD * lh; n0 = sum(len(v) for v in spans.values()); before = {k: list(v) for k, v in spans.items()}
         while True:
             ci, cs, cc = cur
             page(ci)
             top, bot = box[ci].get(cs, (0, 0))
-            if nxt and (int(nxt["image"]), nxt["side"], int(nxt["column"])) == cur:
-                spans[cur].append((max(top, ystart), int(float(nxt["y"])) + PAD * lh, h["town"])); break
+            # end at the first heading physically below in this column, whatever its name (sort order can differ:
+            # city bands, bank lists, misread headings)
+            below = [hy for hy in colheads.get(cur, []) if hy > ystart + PAD * lh + 1]
+            if below:
+                spans[cur].append((max(top, ystart), min(below) + PAD * lh, h["town"])); break
             spans[cur].append((max(top, ystart), bot, h["town"]))
+            got = sum((y1_ - y0_) / lh for k_, v in spans.items() for (y0_, y1_, t_) in v[len(before.get(k_, [])):])
+            if got > max(3 * int(h["n_lines"] or 0), 60):
+                break       # the next heading was not read: stop at 3x the town's OCR line count (60 lines at least)
             # continue at the top of the next column / side / image
             sides = sorted(geo[ci]); nc = len(geo[ci][cs]) - 1
             if cc < nc: cur = (ci, cs, cc + 1)
             elif sides.index(cs) + 1 < len(sides): cur = (ci, sides[sides.index(cs) + 1], 1)
             else:
                 if ci + 1 not in a.images: break
-                cur = (ci + 1, "L", 1); page(ci + 1)
+                page(ci + 1)
+                if not geo[ci + 1]: break        # a map or blank spread: the listing does not continue there
+                cur = (ci + 1, sorted(geo[ci + 1])[0], 1)
             ystart = box[cur[0]].get(cur[1], (0, 0))[0]
-        rows_t.append(dict(image=img, side=side, column=col, y=y, town=h["town"], county=h["county"], state=h["state"]))
+        span_lines = sum((y1 - y0) / lh for k_, v in spans.items() for (y0, y1, t_) in v[len(before.get(k_, [])):])
+        rows_t.append(dict(image=img, side=side, column=col, y=y, town=h["town"], county=h["county"], state=h["state"],
+                           span_lines=round(span_lines), n_lines=h["n_lines"], next_town=nxt["town"] if nxt else ""))
 
     meta = defaultdict(list); n = 0; area = [0]
     for (img, side, col), ss in sorted(spans.items()):
@@ -124,7 +140,7 @@ def main():
     for img in a.images:
         json.dump(meta.get(img, []), open(out / f"{a.vol}_{img:04d}_crops.json", "w"), indent=1)
     with open(out.parent / "targets.csv", "w", newline="") as fh:
-        w = csv.DictWriter(fh, ["image", "side", "column", "y", "town", "county", "state"]); w.writeheader(); w.writerows(rows_t)
+        w = csv.DictWriter(fh, ["image", "side", "column", "y", "town", "county", "state", "span_lines", "n_lines", "next_town"]); w.writeheader(); w.writerows(rows_t)
     for i in a.images:
         page(i)
     full = sum(len(geo[i][s]) - 1 for i in a.images if i in geo for s in geo[i]) * 3
