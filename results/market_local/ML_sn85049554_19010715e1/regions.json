@@ -1,0 +1,192 @@
+{
+ "issue": "ML_sn85049554_19010715e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6183,
+   "ocr_real_words": 0.937,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.935,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4944,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.959,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5357,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6206,
+   "ocr_real_words": 0.873,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6192,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4947,
+   "ocr_real_words": 0.895,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.878,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3260,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 4871,
+   "ocr_real_words": 0.844,
+   "ocr_clean": 0.888,
+   "ocr_digits": 0.062,
+   "ocr_q": 0.765,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049554_19010715_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.174,
+    0.351,
+    0.419,
+    0.51
+   ],
+   "ocr_hint": "A RS HALLTCWN MARKETS.\nTht: foUimsnj prices quoted are a?\nnearly correct as it is possible to ob obtain -\ntain obtain tr.um Mai:ia u,\\vn dealers. Th ThilUut.itt",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   6,
+   8,
+   10
+  ],
+  "dropped": 1
+ },
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "box": [
+     0.05,
+     0.736,
+     0.293,
+     0.898
+    ],
+    "ocr_hint": "i.85^4,!)tr, cows. 2.35^7.4.40 Tt-xans. i.201? Tlie following otservaiiona\n4.50: stockers and te.'df-rK. 2-00^14.^\",. taken at 7 a. central time:\nHors\u2014\"Estimate",
+    "distant_cities": [
+     "kansas city"
+    ]
+   },
+   {
+    "page_seq": 8,
+    "box": [
+     0.214,
+     0.023,
+     0.314,
+     0.136
+    ],
+    "ocr_hint": "Peoria Produce.\nPeoria, July ir.\nLiverpool Grain,\nLiverpool, July 15.",
+    "distant_cities": [
+     "liverpool"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   6,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   8
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00397,
+  "audit": false
+ }
+}
