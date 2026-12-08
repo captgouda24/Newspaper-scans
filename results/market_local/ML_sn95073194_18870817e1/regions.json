@@ -1,0 +1,94 @@
+{
+ "issue": "ML_sn95073194_18870817e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2234,
+   "ocr_real_words": 0.951,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.009,
+   "ocr_q": 0.962,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:KHS:NDNP_2011:batch_jones:BAX_18970814-19020405:ocr:0446"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2201,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.936,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19190103-19231221:ocr:0201a"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 6800,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2171,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.03,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_abbott_ver01:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_linus:TLB_19190103-19231221:ocr:0204a"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn95073194_18870817_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.823,
+    0.048,
+    0.952,
+    0.186
+   ],
+   "ocr_hint": "Rye 27\nFlour $2403 00\nBuckwheat 35S40\nButter 1012\nEggs 10\nx OUliOOo W\nHams 15\nShoulders -. ?'?\n91lIto . lsM\nFat hogs $450",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}

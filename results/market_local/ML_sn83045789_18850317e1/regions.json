@@ -1,0 +1,117 @@
+{
+ "issue": "ML_sn83045789_18850317e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 8715,
+   "ocr_real_words": 0.783,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_douglas:CMU-0023:ocr:00609"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 95,
+   "ocr_real_words": 0.703,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.126,
+   "ocr_q": 0.064,
+   "ocr_band": "no_ocr",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_douglas:CMU-0023:ocr:00611"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5772,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.95,
+   "ocr_digits": 0.033,
+   "ocr_q": 0.828,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_douglas:CMU-0023:ocr:00615"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11617,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.967,
+   "ocr_digits": 0.038,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_brockovich_ver02:data::mnt:ra.iarchives.com:data01:jobq:root:projects:production:newspaper:CMU:NDNP_2014:batch_mimtptc_douglas:CMU-0023:ocr:00618"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn83045789_18850317_e1_s01",
+   "page_seq": 1,
+   "box": [
+    0.651,
+    0.421,
+    0.768,
+    0.546
+   ],
+   "ocr_hint": "Kansas City Oraia ea Produce.\nKoui Crrr. March l.iart\nFloar Market doll; notations In car 1..1S.\nXX.'; XXX. arVsiSl.tt; hmlli. l,15l tli\nchoice, SI .3.V4I.U; la",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn83045789_18850317_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.028,
+    0.712,
+    0.147,
+    0.855
+   ],
+   "ocr_hint": "Markets. II L Hill d.-.C if\nFOB REVT Three ro 01, fnrnlthed or un unfurnished -\nhouses 3iS south Emporia aveuue, outside\nentrance dS7-t\nFOBIEKT Two nicely furni",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "page_filter": {
+  "usual_pages": [
+   1,
+   2,
+   4
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": true
+ }
+}
