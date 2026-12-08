@@ -1,0 +1,115 @@
+{
+ "issue": "ML_sn84020109_18800115e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7239,
+   "ocr_real_words": 0.878,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.849,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6641,
+   "ocr_real_words": 0.839,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.818,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 6778,
+   "ocr_real_words": 0.889,
+   "ocr_clean": 0.975,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.885,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7775,
+   "ocr_real_words": 0.825,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.795,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020109_18800115_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.818,
+    0.605,
+    0.947,
+    0.867
+   ],
+   "ocr_hint": "CORRECTED BY I?. 3t. BAII.KY. STOCK DHAI.Ktt\nHojr ..SS .r)0i8 7i\nSteers, fair to choice ..... - S Wl KG\nCows, fat 2 0ft2 SO\nGRAIX MA UKET.\"\nCORRECTED BY D. K. T",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.052,
+     0.284,
+     0.179,
+     0.449
+    ],
+    "ocr_hint": "Chicago quotations, Jan. 13, Hoes,\nmixed packing and light. $4.40S4. $4.40S4.-05 -\n05 $4.40S4.-05 ; heavy $4 70$4.95. Cattle $3.70\nJ5.20.' Corn, 40c cash. Wheat",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00341,
+  "audit": false
+ }
+}
