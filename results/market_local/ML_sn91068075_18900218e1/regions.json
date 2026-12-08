@@ -1,0 +1,108 @@
+{
+ "issue": "ML_sn91068075_18900218e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6157,
+   "ocr_real_words": 0.823,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.815,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_cane_ver01:data:sn91068075:00296022883:1890021801:0167"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5235,
+   "ocr_real_words": 0.753,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.711,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_cane_ver01:data:sn91068075:00296022883:1890021801:0168"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 5124,
+   "ocr_real_words": 0.768,
+   "ocr_clean": 0.956,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.75,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_cane_ver01:data:sn91068075:00296022883:1890021801:0169"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4145,
+   "ocr_real_words": 0.864,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.027,
+   "ocr_q": 0.852,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ncu:batch_ncu_cane_ver01:data:sn91068075:00296022883:1890021801:0170"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn91068075_18900218_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.37,
+    0,
+    0.498,
+    0.096
+   ],
+   "ocr_hint": "MARKETS I1Y TELKGRAPH.\nand Produce.",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn91068075_18900218_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.398,
+    0.883,
+    0.541,
+    0.979
+   ],
+   "ocr_hint": "Continuous quotations, actual delivery\nguaranteed, Rooms S ad 4, No. 11 Pattoa\nAvenue. 'aald",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
