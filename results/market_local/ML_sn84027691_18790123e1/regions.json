@@ -1,0 +1,157 @@
+{
+ "issue": "ML_sn84027691_18790123e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13169,
+   "ocr_real_words": 0.942,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 4,
+   "ocr_words": 13521,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.901,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12361,
+   "ocr_real_words": 0.822,
+   "ocr_clean": 0.943,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.792,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9613,
+   "ocr_real_words": 0.812,
+   "ocr_clean": 0.937,
+   "ocr_digits": 0.039,
+   "ocr_q": 0.777,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 13191,
+   "ocr_real_words": 0.87,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.026,
+   "ocr_q": 0.858,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12808,
+   "ocr_real_words": 0.905,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84027691_18790123_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.74,
+    0.38,
+    0.856,
+    0.656
+   ],
+   "ocr_hint": "HOME MARKETS.\nEUUS Wholesale 23c; retail 20c; a fur further -\nther further advance anttciMled.\nHU ITEK Wholesale, 15 ; choke 17J4; retail\nljo'-Tc plenty\nCOllN F",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn84027691_18790123_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.837,
+    0.017,
+    0.953,
+    0.146
+   ],
+   "ocr_hint": "K. C. PRODUCE KASIXT\nThe \"Price Current\" reports;\nWueat ItccelDts. 15.KS: shlmnents. ?.-\n733. firm : So. 2, sue ; No. 3, ;5c ; No. 4. 7J,c.\nCorn ltecvlpiis 13,7",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 2,
+    "box": [
+     0.74,
+     0.843,
+     0.857,
+     0.971
+    ],
+    "ocr_hint": "CHICAGO PRODUCE\nFiyOCR Nominally unchanged.\nWheat Kxcltetl and higher; No. 2. red\nwmur, e7oM r; No. 2 spring. sJSi, ea-h ; sSTie,\nbid February ; 87Jic, Mrcti;aa",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00693,
+  "audit": false
+ }
+}
