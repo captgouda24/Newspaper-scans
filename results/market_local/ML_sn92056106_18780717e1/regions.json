@@ -1,0 +1,128 @@
+{
+ "issue": "ML_sn92056106_18780717e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12785,
+   "ocr_real_words": 0.945,
+   "ocr_clean": 0.985,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 13496,
+   "ocr_real_words": 0.923,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 9107,
+   "ocr_real_words": 0.859,
+   "ocr_clean": 0.947,
+   "ocr_digits": 0.034,
+   "ocr_q": 0.831,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 10629,
+   "ocr_real_words": 0.865,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.843,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 8982,
+   "ocr_real_words": 0.922,
+   "ocr_clean": 0.99,
+   "ocr_digits": 0.01,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn92056106_18780717_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.759,
+    0.603,
+    0.867,
+    0.741
+   ],
+   "ocr_hint": "Oats\u2014weak, lower, cash, 22^\nAug.\nRye\u201450.\nBarley\u201448,4.\nPork\u2014strong, higher, |9 45 cash,\nt) 47'i Aug 9 60 962^ Sept.\nLard\u2014firm, higher, $01)7'^ cash,\n7 00 Aug., 7",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn92056106_18780717_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.0,
+    0.0,
+    0.56,
+    0.56
+   ],
+   "ocr_hint": "haiku screen: r1c1",
+   "distant_hint": false,
+   "source": "haiku_screen"
+  }
+ ],
+ "pages_without_ocr": [
+  3
+ ],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3
+  ],
+  "failed": [],
+  "local_pages": [
+   2,
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 1,
+  "cost_usd": 0.00364,
+  "audit": false
+ }
+}
