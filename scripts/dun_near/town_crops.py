@@ -57,7 +57,15 @@ def main():
         if img in geo:
             return
         d = json.load(gzip.open(Path(a.lines) / a.vol / f"{img:04d}.json.gz", "rt"))
-        g = T.compact_geometry(d); geo[img] = g
+        g = T.compact_geometry(d)
+        import numpy as np
+        for sd, e in g.items():     # the outer columns' credit codes can fall outside the OCR runs: stretch to the furthest words
+            xs = [(w[0], w[0] + w[2]) for ln in d["lines"] for w in ln[4]
+                  if w[4].strip() and d["H"] * .06 < w[1] < d["H"] * .97 and e[0] - 0.5 * (e[1] - e[0]) < w[0] < e[-1] + 0.5 * (e[1] - e[0])]
+            if xs:
+                e[0] = min(e[0], float(np.percentile([x[0] for x in xs], 0.5)))
+                e[-1] = max(e[-1], float(np.percentile([x[1] for x in xs], 99.5)))
+        geo[img] = g
         box[img] = {s: text_box(d, e) for s, e in g.items()}
         inf = json.load(open(loc.get(loc.IIIF.format(id=a.vol, img=img) + "/info.json", out / f"{a.vol}_{img:04d}_info.json")))
         scale[img] = inf["width"] / d["W"]; dims[img] = (inf["width"], inf["height"])
@@ -82,6 +90,8 @@ def main():
         if ncol < 1:
             continue
         col = min(max(col, 1), ncol)     # headings just outside the text box are indexed as column 0 or ncol+1
+        if h["kind"] == "wide":
+            col = 1                       # a full-width city heading: its listing fills every column of the band below
         cur = (img, side, col); ystart = y - PAD * lh; n0 = sum(len(v) for v in spans.values()); before = {k: list(v) for k, v in spans.items()}
         while True:
             ci, cs, cc = cur
@@ -125,7 +135,7 @@ def main():
             sys.exit(f"{img} {side} c{col}: {len(pieces)} pieces (>9)")
         e = geo[img][side]; k = scale[img]; W, H = dims[img]
         cw = e[col] - e[col - 1]
-        x0, x1 = max(0, int((e[col - 1] - 0.06 * cw) * k)), min(W, int((e[col] + 0.06 * cw) * k))
+        x0, x1 = max(0, int((e[col - 1] - 0.08 * cw) * k)), min(W, int((e[col] + 0.10 * cw) * k))
         for s, (y0, y1) in enumerate(pieces, 1):
             Y0, Y1 = max(0, int(y0 * k)), min(H, int(y1 * k))
             name = f"{a.vol}_{img:04d}_{side}_c{col}_s{s}.jpg"
