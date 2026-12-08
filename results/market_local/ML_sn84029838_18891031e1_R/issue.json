@@ -1,0 +1,15 @@
+{
+ "schema": "market_local/v1",
+ "issue": "ML_sn84029838_18891031e1_R",
+ "pages_checked": [6],
+ "reports": [
+  {"page_seq": 6, "bbox": [0.50, 0.795, 0.625, 0.875], "distant": true, "heading": "GENERAL MARKETS. Kansas City, October 29.", "market_place": "Kansas City", "rows": []},
+  {"page_seq": 6, "bbox": [0.50, 0.874, 0.625, 0.918], "distant": true, "heading": "CHICAGO.", "market_place": "Chicago", "rows": []},
+  {"page_seq": 6, "bbox": [0.50, 0.917, 0.625, 0.966], "distant": true, "heading": "ST. LOUIS.", "market_place": "St. Louis", "rows": []}
+ ],
+ "screen": {
+  "regions": 1,
+  "pages_without_ocr": []
+ },
+ "notes": "Only flagged region is a 'General Markets' block of Kansas City, Chicago and St. Louis quotations; no local Dodge City market found. Page 4 has ocr_band no_ocr (258 words) but was not listed in pages_without_ocr, so not checked."
+}
