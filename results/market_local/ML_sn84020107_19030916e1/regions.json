@@ -1,0 +1,72 @@
+{
+ "issue": "ML_sn84020107_19030916e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0406"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0407"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 3,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0408"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 1,
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_dove_ver01:data:0409"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn84020107_19030916_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.302,
+    0.41,
+    0.447,
+    0.994
+   ],
+   "ocr_hint": "closing unchanged to 15c lower. Closing\nprices:\nWheat-Sept., 80%c; Dec., 8214; May, 84ys.\nCorn\u2014Sept., 3114c; Dec., 6114c; May, 5114.\nOats\u2014Sept 37c; Dec., 8814c;",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn84020107_19030916_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.41,
+    0.445,
+    0.556,
+    0.611
+   ],
+   "ocr_hint": "Oats... 90\nCorn.; .\nHogs.20,000\nEstimated Car Loads Tomorrow.\nWheat.. 90\nOorn.... 505\nLiverpool Closing Cables.\nWheat\u201494 lower\nCom\u2014 94 lower\nChicago\u2014Hogs. 8,000",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
