@@ -1,0 +1,182 @@
+{
+ "issue": "ML_sn85049554_19050715e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6394,
+   "ocr_real_words": 0.933,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4746,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.976,
+   "ocr_digits": 0.045,
+   "ocr_q": 0.933,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4891,
+   "ocr_real_words": 0.896,
+   "ocr_clean": 0.961,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.879,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4230,
+   "ocr_real_words": 0.943,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.022,
+   "ocr_q": 0.946,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3929,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.049,
+   "ocr_q": 0.927,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3770,
+   "ocr_real_words": 0.926,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.928,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3992,
+   "ocr_real_words": 0.906,
+   "ocr_clean": 0.977,
+   "ocr_digits": 0.063,
+   "ocr_q": 0.904,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 7,
+   "ocr_words": 5069,
+   "ocr_real_words": 0.941,
+   "ocr_clean": 0.949,
+   "ocr_digits": 0.104,
+   "ocr_q": 0.912,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85049554_19050715_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.368,
+    0.107,
+    0.663,
+    0.827
+   ],
+   "ocr_hint": "500 60.500 hogs, 121,000 sheep, 77,000. Last\nweek\u2014Cattle, 54,300 hogs, 108,400\nsheep, 72.000. 500 market steady good to prime\nsteers, 5.50@6.00 poor to medium,i",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 8,
+    "box": [
+     0.14,
+     0.796,
+     0.27,
+     0.959
+    ],
+    "ocr_hint": "Corn\u2014September 53\n,3? Kansas City Grain.\nWheat\u2014July 77% September 75ft\n@75%.\nCorn\u2014July 50% September 47%.^\nO at N 2 it 3 3 3 4\nWheat\u2014September 88%.\nCorn\u2014Septemb",
+    "distant_cities": [
+     "kansas city"
+    ]
+   },
+   {
+    "page_seq": 8,
+    "box": [
+     0.14,
+     0.433,
+     0.271,
+     0.653
+    ],
+    "ocr_hint": "Jwi'\"-1..-\".!\u2022\u2022 Chicago Produce.\nPork\u2014July, 12.80 September, 12.95.\nLard\u2014July, 7.12% September, 7.25\n@7.27%.\nRibs\u2014July, 7.72% @7.75 September,\n7.92%. 1\nBarley\u2014C",
+    "distant_cities": [
+     "chicago"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [],
+  "failed": [
+   6,
+   8
+  ],
+  "local_pages": [],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0,
+  "audit": false
+ }
+}
