@@ -1,0 +1,174 @@
+{
+ "issue": "ML_sn87058308_19020116e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5629,
+   "ocr_real_words": 0.934,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.945,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4850,
+   "ocr_real_words": 0.931,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.94,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4702,
+   "ocr_real_words": 0.924,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.931,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5030,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.991,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 4988,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.036,
+   "ocr_q": 0.932,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5247,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.953,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5487,
+   "ocr_real_words": 0.921,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 5,
+   "ocr_words": 6164,
+   "ocr_real_words": 0.961,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.968,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87058308_19020116_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.796,
+    0.525,
+    1,
+    0.879
+   ],
+   "ocr_hint": "Beeves l3 99(3)7 40\nStockers and feeders *2.35(3)4 E 0 [ \u2018 1\nTexas steers *4.00(3)5 25\nCows and heifers II 25(3)4.75 M,\nSheep\u2014\nTo-day\u2019s receipts, 17,000. Sheep\n",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87058308_19020116_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.796,
+    0.387,
+    0.937,
+    0.535
+   ],
+   "ocr_hint": "July 117.17 117.20 116 95 116 95\nMay 17 25 17.25 17.05 17.07\nLabd\u2014\nJuly 9.90 9.97 9.72 9 75\nMay 9.95 9.90 9.65 9.70\nRibs\u2014\nJu1y.....\nMa/ 8.17 8.80 8 60 8.62\nKans",
+   "distant_hint": true
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   3,
+   4,
+   6,
+   7,
+   8
+  ],
+  "dropped": 1
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   2,
+   3,
+   4,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   8
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01053,
+  "audit": false
+ }
+}
