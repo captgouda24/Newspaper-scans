@@ -1,0 +1,174 @@
+{
+ "issue": "ML_sn87076839_19020716e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2648,
+   "ocr_real_words": 0.875,
+   "ocr_clean": 0.954,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.853,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4920,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.911,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4279,
+   "ocr_real_words": 0.928,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2776,
+   "ocr_real_words": 0.877,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.865,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3380,
+   "ocr_real_words": 0.852,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.059,
+   "ocr_q": 0.845,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 6014,
+   "ocr_real_words": 0.954,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.054,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5280,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.982,
+   "ocr_digits": 0.007,
+   "ocr_q": 0.951,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2850,
+   "ocr_real_words": 0.887,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.882,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076839_19020716_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.52,
+    0.287,
+    0.683,
+    0.537
+   ],
+   "ocr_hint": "Rapids Elevators. Cash for grain.\nCorn, yellow ear ____J .87\nCorn, shelled_ 61\nNo. 3 white oats. .30\nNo. 3 mixed oats. .26\nNo. 2 red wheat.69\nNo. 3 red wheat..6",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn87076839_19020716_e1_s06",
+   "page_seq": 6,
+   "box": [
+    0.797,
+    0.499,
+    0.966,
+    0.98
+   ],
+   "ocr_hint": "The cattle market was nominally un unchanged, -\nchanged, unchanged, about two-thirds of the arrivals\nthe closing day of the week being Texans\nbilled direct to p",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   4,
+   5,
+   8
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   4
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01418,
+  "audit": true
+ }
+}
