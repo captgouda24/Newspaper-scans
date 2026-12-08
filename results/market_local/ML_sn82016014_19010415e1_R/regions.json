@@ -1,0 +1,187 @@
+{
+ "issue": "ML_sn82016014_19010415e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 7219,
+   "ocr_real_words": 0.956,
+   "ocr_clean": 0.987,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.964,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 6897,
+   "ocr_real_words": 0.938,
+   "ocr_clean": 0.984,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.943,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4688,
+   "ocr_real_words": 0.927,
+   "ocr_clean": 0.974,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.922,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3235,
+   "ocr_real_words": 0.936,
+   "ocr_clean": 0.968,
+   "ocr_digits": 0.06,
+   "ocr_q": 0.925,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4571,
+   "ocr_real_words": 0.911,
+   "ocr_clean": 0.969,
+   "ocr_digits": 0.035,
+   "ocr_q": 0.902,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3586,
+   "ocr_real_words": 0.913,
+   "ocr_clean": 0.981,
+   "ocr_digits": 0.044,
+   "ocr_q": 0.915,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 6,
+   "ocr_words": 6701,
+   "ocr_real_words": 0.897,
+   "ocr_clean": 0.932,
+   "ocr_digits": 0.098,
+   "ocr_q": 0.854,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3946,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.067,
+   "ocr_q": 0.948,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn82016014_19010415_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.43,
+    0.632,
+    0.574,
+    0.795
+   ],
+   "ocr_hint": "Kansas City receipts: Wheat. C3 cars:\ncorn, U2; oats, 10. Last year: Wheat, lo3;\ncorn. 52: oats. 2n.\nLiverpool closing- cables: Wheat, to lid\nlower: corn, uncha",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn82016014_19010415_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.431,
+    0.049,
+    0.576,
+    0.347
+   ],
+   "ocr_hint": "RYE April. sic: May. 4&Tic; July, 49c.\nB VRLET-Cwfc. .SS5j3c.\nTIMOTHY April. ;.a0.\nChicago Live Stock Market\nChicago. April 15. CATTLE Receipts,\n21. t m . j, ab",
+   "distant_hint": true
+  },
+  {
+   "page_id": "sn82016014_19010415_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.436,
+    0.447,
+    0.56,
+    0.591
+   ],
+   "ocr_hint": "COWS $2. 75-f! 3.75. ,.\nH El FER3-t3.0Miii4.2S.\nSTEERS t4.00rrj 4.50.\nHEAVY $3.y?3-5-.\nLIGHT (Under 200 lbs) Ht3-Jft.\nLIGHT $5.R5a5.80. .\nHEAVY AND MEDIUM $5.55",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "page_filter": {
+  "usual_pages": [
+   2,
+   6,
+   7,
+   8
+  ],
+  "dropped": 0,
+  "audit": true
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   7
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01346,
+  "audit": true
+ }
+}
