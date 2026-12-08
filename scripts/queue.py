@@ -1827,6 +1827,14 @@ def claim_late():
     return time.time() > CLAIM_DEADLINE[0]
 
 
+LATER_PRIORITY = 1000   # deprioritised tasks (screen_state "later") sort after every open task of every priority
+
+
+def _later_key(key, later):
+    """A pool sort key; a deprioritised task's goes after all open work: (LATER_PRIORITY + priority, 2, ...)."""
+    return (LATER_PRIORITY + key[0], 2, key[2], max(key[3], 0)) if later else key
+
+
 def _claim_pool(a, n, wide):
     """Every candidate a batch claim may pick from, sorted: open tasks, then each source's first `wide` candidates."""
     tasks = [t for t in load_tasks() if (not a.type or t["type"] == a.type)]
@@ -1861,14 +1869,6 @@ def _claim_pool(a, n, wide):
     if sum(1 for x in pool if x[0][0] < LATER_PRIORITY - 100) >= n:
         pool = [x for x in pool if x[0][0] < LATER_PRIORITY - 100]
     return pool
-
-
-LATER_PRIORITY = 1000   # deprioritised tasks (screen_state "later") sort after every open task of every priority
-
-
-def _later_key(key, later):
-    """A pool sort key; a deprioritised task's goes after all open work: (LATER_PRIORITY + priority, 2, ...)."""
-    return (LATER_PRIORITY + key[0], 2, key[2], max(key[3], 0)) if later else key
 
 
 def claim_many(a, n):
