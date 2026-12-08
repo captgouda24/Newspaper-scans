@@ -1,0 +1,93 @@
+{
+ "issue": "ML_sn85030221_18821019e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 11856,
+   "ocr_real_words": 0.9,
+   "ocr_clean": 0.988,
+   "ocr_digits": 0.019,
+   "ocr_q": 0.908,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 11112,
+   "ocr_real_words": 0.914,
+   "ocr_clean": 0.979,
+   "ocr_digits": 0.031,
+   "ocr_q": 0.914,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 12884,
+   "ocr_real_words": 0.883,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.028,
+   "ocr_q": 0.889,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 10431,
+   "ocr_real_words": 0.858,
+   "ocr_clean": 0.971,
+   "ocr_digits": 0.048,
+   "ocr_q": 0.851,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85030221_18821019_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.759,
+    0.804,
+    0.864,
+    0.909
+   ],
+   "ocr_hint": "Chickens, per doe. J MfjA 00, retail. tS)\nPotatoes, per peek 15\nsutler, per iu .... as&so\nEggs, per dozen 18\nCbobse, per lb u&i\nApples, per bushel T3&1 00\nFat n",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   2
+  ],
+  "ocr_regions_dropped": 2,
+  "regions_added": 0,
+  "cost_usd": 0.00691,
+  "audit": false
+ }
+}
