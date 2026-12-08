@@ -1,0 +1,177 @@
+{
+ "issue": "ML_sn94056446_19110421e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 3616,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.97,
+   "ocr_digits": 0.066,
+   "ocr_q": 0.938,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2078,
+   "ocr_real_words": 0.968,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.014,
+   "ocr_q": 0.982,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2563,
+   "ocr_real_words": 0.909,
+   "ocr_clean": 0.989,
+   "ocr_digits": 0.013,
+   "ocr_q": 0.918,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3714,
+   "ocr_real_words": 0.925,
+   "ocr_clean": 0.994,
+   "ocr_digits": 0.018,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3237,
+   "ocr_real_words": 0.947,
+   "ocr_clean": 0.992,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.959,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 2861,
+   "ocr_real_words": 0.93,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.937,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 1184,
+   "ocr_real_words": 0.959,
+   "ocr_clean": 0.983,
+   "ocr_digits": 0.024,
+   "ocr_q": 0.963,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 2324,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.978,
+   "ocr_digits": 0.043,
+   "ocr_q": 0.939,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn94056446_19110421_e1_s08",
+   "page_seq": 8,
+   "box": [
+    0.497,
+    0.819,
+    0.802,
+    1.0
+   ],
+   "ocr_hint": "Eggs, cash.12c\nHens, per lb.12c\nRoosters, per lb.6c\nDucks, per lb.10c\nButter per lb.20c\nLard per lb.11c\nCorn, per bushel.40c\nOats, per bushel..27c\nwheat, per bu",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.641,
+     0.717,
+     0.802,
+     0.982
+    ],
+    "ocr_hint": "Kansas City, April 20.\u2014Cattle\u2014Com 20.\u2014Cattle\u2014Common -\nmon 20.\u2014Cattle\u2014Common steers, $5,2506.10; heifers, $4,260)\n6 26; stockers on peers, $4.6506.00.\nHogs\u2014Bulk ",
+    "distant_cities": [
+     "kansas city"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "failed": [],
+  "local_pages": [
+   8
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.01432,
+  "audit": false
+ }
+}
