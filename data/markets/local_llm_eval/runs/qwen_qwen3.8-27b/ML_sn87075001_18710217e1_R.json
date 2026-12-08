@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t3 4\nR\t3\t0.04 0.42 0.19 0.50\tL\t\t\t\n\t\tButter\t\t20 cents\tper pound\ts\t1\n\t\tEggs\t\t20 cents\tper dozen\ts\t1\n\t\tWheat\t\t$1.10\ta barrel\tu\t1\n\t\tFlour\t\t$6.50\ta barrel\tu\t1\n\t\tFlour\t\t$1.75\ta sack\tu\t1\n\t\tPotatoes\t\t$1\ta bushel\ts\t1\n\t\tPotatoes\t\t30 cents\ta peck\ts\t1\nR\t4\t0.38 0.69 0.48 0.75\tD\tNEW YORK.\tNew York\t\t\nR\t4\t0.38 0.75 0.48 0.80\tD\tCHICAGO.\tChicago\t\t\nR\t4\t0.38 0.80 0.48 0.85\tD\tCINCINNATI.\tCincinnati\t\t\nR\t4\t0.38 0.85 0.48 0.90\tD\tST. LOUIS.\tSt. Louis\t\t\nR\t4\t0.38 0.90 0.48 0.96\tD\tMILWAUKEE.\tMilwaukee\t\t\nN\tPage 3 \"home markets\" paragraph has no heading or town name; \"retailing at\" read as selling (s), \"at the mills\" and the flour prices as unspecified (u). Corn \"not to be had at any price\" and \"Groceries, Pork and Beef ... old prices\" give no figures, so omitted. Page 4 \"MARKETS.\" block lists only distant big-city markets (New York, Chicago, Cincinnati, St. Louis, Milwaukee), each recorded as D with no rows.",
+ "usage": {
+  "prompt_tokens": 2572,
+  "completion_tokens": 11179,
+  "total_tokens": 13751,
+  "cost": 0.02206516,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02206516,
+   "upstream_inference_prompt_cost": 0.00015432,
+   "upstream_inference_completions_cost": 0.02191084
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10762,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Wafer",
+ "finish": "stop",
+ "seconds": 22.54,
+ "cost": 0.02206516,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn87075001_18710217e1_R",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

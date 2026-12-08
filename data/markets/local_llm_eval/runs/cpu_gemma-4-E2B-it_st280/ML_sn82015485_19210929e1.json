@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.415 0.724 0.18 0.84\tL\tLOCAL MARKET QUOTATIONS\tLocal Markets\t\n\t\tWheat\ttop\t$1.15\tper bu\tunspecified\t1\n\t\tCorn, cats and barley\tfrom 35c to 50c\tper shipped\tunspecified\tunspecified\t1\n\t\tEggs\t28c\tper\tunspecified\tunspecified\t1\n\t\tCream\t34c\tper\tunspecified\tunspecified\t1\n\t\tHens\t12c to 17c\tper\tunspecified\tunspecified\t1\n\t\tSprings\t16c\tper\tunspecified\tunspecified\t1\n\t\tOld roosters\t6c\tper\tunspecified\tunspecified\t1\n\t\tTurkeys\t32c\tper\tunspecified\tunspecified\t1\n\t\tBran\t75c\tper\tunspecified\tunspecified\t1\n\t\tShorts\t$1.00\tper\tunspecified\tunspecified\t1\n\t\tCoal, delivered, ton\t$14.50\tper\tunspecified\tunspecified\t1\nN\t",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1151,
+  "completion_tokens": 265
+ },
+ "finish": "stop",
+ "seconds": 42.7,
+ "ttft_s": 2.7,
+ "prefill_tok_s": 422.3,
+ "decode_tok_s": 6.6,
+ "cost": 0,
+ "model": "google/gemma-4-E2B-it",
+ "id": "ML_sn82015485_19210929e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   771,
+   1405
+  ]
+ ],
+ "rss_peak_gb": 7.1,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 280,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.2
+ }
+}

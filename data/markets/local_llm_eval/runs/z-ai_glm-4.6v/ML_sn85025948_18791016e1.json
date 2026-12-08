@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.84 0.33 0.98 0.86\tD\tCincinnatier Marktbericht\tCincinnati\t13. October 1879\t\t\nR\t3\t0.84 0.82 0.98 0.91\tD\tPittsbürger Biehmartt\tPittsburgh\t13. October 1879\t\t\nR\t3\t0.84 0.87 0.98 0.95\tD\tNew Yorter Geldmartt\tNew York\t13. October 1879\t\t\nR\t3\t0.84 0.92 0.98 1.0\tD\tColumbus Marktbericht\tColumbus\t14. October 1879",
+ "usage": {
+  "prompt_tokens": 5249,
+  "completion_tokens": 2428,
+  "total_tokens": 7677,
+  "cost": 0.00357815,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 727,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00357815,
+   "upstream_inference_prompt_cost": 0.00139295,
+   "upstream_inference_completions_cost": 0.0021852
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2270,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 56.22,
+ "cost": 0.00357815,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn85025948_18791016e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

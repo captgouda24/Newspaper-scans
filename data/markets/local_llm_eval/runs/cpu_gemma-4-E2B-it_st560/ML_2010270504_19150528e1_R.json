@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nN\tno market report found",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1419,
+  "completion_tokens": 11
+ },
+ "finish": "stop",
+ "seconds": 7.0,
+ "ttft_s": 5.5,
+ "prefill_tok_s": 255.8,
+ "decode_tok_s": 6.69,
+ "cost": 0,
+ "model": "google/gemma-4-E2B-it",
+ "id": "ML_2010270504_19150528e1_R",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   674,
+   1204
+  ]
+ ],
+ "rss_peak_gb": 7.56,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.4
+ }
+}

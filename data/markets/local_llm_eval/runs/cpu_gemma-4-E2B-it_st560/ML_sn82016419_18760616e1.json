@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.034 0.711 0.172 0.711\tL\tEMPORIA, KANSAS.\t\n\t\tCorn\t\t20 to 28cts\tper peck\tu\t\n\t\tWheat\t\t50 to 90\toats\tper peck\tu\t\n\t\tButter\t\t10 to 12½\tcents\tper peck\tu\n\t\tEggs\t\tnew potatoes\tplenty at 40\tcents per peck\tu\n\t\tGreen peas\t\t30cts\tper peck\tu\n\t\tStrawberries\t\tnearly gone\tnot being sold\tbelow 25cts\tper quart\nN\t",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2632,
+  "completion_tokens": 158
+ },
+ "finish": "stop",
+ "seconds": 43.7,
+ "ttft_s": 19.0,
+ "prefill_tok_s": 138.7,
+ "decode_tok_s": 6.36,
+ "cost": 0,
+ "model": "google/gemma-4-E2B-it",
+ "id": "ML_sn82016419_18760616e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   776,
+   1417
+  ],
+  [
+   773,
+   1422
+  ],
+  [
+   774,
+   1418
+  ]
+ ],
+ "rss_peak_gb": 7.56,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.4
+ }
+}

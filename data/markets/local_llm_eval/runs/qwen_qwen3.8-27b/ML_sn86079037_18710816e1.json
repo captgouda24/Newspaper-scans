@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t3 3\nR\t3\t0.29 0.55 0.44 0.83\tL\tMcArthur Retail Market.\tMcArthur\t\tCorrected by Gilman Ward & Co., Dealers in Dry Goods, &c., and Manufacturers of Flour, &c.\tDealer's retail list set as a table in the paper's own town (McArthur); treated as local.\n\t\tSugars\tBrown, N. O.\t12½\t\tu\t1\n\t\tSugars\tClarified, N. O.\t15\t\tu\t1\n\t\tSugars\tCoffee A.\t16\t\tu\t1\n\t\tSugars\tCrush pul. & gran.\t18\t\tu\t1\n\t\tSugars\tExtra coffee.\t14\t\tu\t1\n\t\tCoffee\tRio choice.\t25\t\tu\t1\n\t\tCoffee\tRio primo.\t20@22\t\tu\t1\n\t\tCoffee\tJava.\t30\t\tu\t1\n\t\tOrleans Molasses\t\t80@90\t\tu\t1\n\t\tDouble Extra Drips\t\t81@90\t\tu\t1\n\t\tVinegar, Cider.\t\t40\t\tu\t1\n\t\tRice\t\t10@12½\t\tu\t1\n\t\tRaisins\t\t30\t\tu\t1\n\t\tTea\tImperial\t$1.25@1.80\t\tu\t1\n\t\tTea\tYoung Hyson\t1.25@1.80\t\tu\t1\n\t\tTea\tBlack\t1.00@1.50\t\tu\t1\n\t\tTea\tJapan\t$1.40\t\tu\t1\n\t\tCandles\thard pressed\t20\t\tu\t1\n\t\tCandles\tstar\t25\t\tu\t1\n\t\tFlour, per bbl.\t\t$6.40\t\tu\t1\n\t\tButter\t\t15\t\tu\t1\n\t\tLard\t\t12½\t\tu\t1\n\t\tEggs\t\t10\t\tu\t1\n\t\tCheese\t\t18@20\t\tu\t1\n\t\tCrackers\t\t10@12½\t\tu\t1\n\t\tStarch\t\t10\t\tu\t1\n\t\tSoda\t\t10\t\tu\t1\n\t\tTartar, cream.\t\t60\t\tu\t1\n\t\tPeaches, dried.\t\t10\t\tu\t1\n\t\tApples, dried.\t\t10\t\tu\t1\n\t\tSalt, per bbl.\t\t$2.00\t\tu\t1\n\t\tBeans\t\t2.00\t\tu\t1\n\t\tPepper, grain.\t\t40\t\tu\t1\n\t\tAllspice.\t\t40\t\tu\t1\n\t\tBeef, dried.\t\t25\t\tu\t1\n\t\tHams\tcountry cured.\t15\t\tu\t1\n\t\tHams\tsugar cured.\t18\t\tu\t1\n\t\tShoulders\t\t10\t\tu\t1\n\t\tBacon, side.\t\t12\t\tu\t1\n\t\tBeeswax\t\t25\t\tu\t1\n\t\tTallow\t\t09\t\tu\t1\n\t\tFeathers\t\t70\t\tu\t1\n\t\tWheat\t\t$1.10@1.20\t\tu\t1\n\t\tCorn.\t\t65@70\t\tu\t1\n\t\tRye\t\t85\t\tu\t1\n\t\tOats\t\t35\t\tu\t1\n\t\tWool\t\t45@50\t\tu\t1\nN\tTwo images are overlapping crops of the same single \"McArthur Retail Market.\" list (image 2 holds the full list incl. heading; image 1 is a zoom of its lower half plus the DRUGS ad); transcribed once. No buying/selling column header is printed, so side left unspecified (u). The \"DRUGS AND PAINTS!\" block below the list is an advertisement, not a market report, and is skipped.",
+ "usage": {
+  "prompt_tokens": 1897,
+  "completion_tokens": 9032,
+  "total_tokens": 10929,
+  "cost": 0.01289141,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01289141,
+   "upstream_inference_prompt_cost": 0.00024661,
+   "upstream_inference_completions_cost": 0.0126448
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8096,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Tenstorrent",
+ "finish": "stop",
+ "seconds": 64.47,
+ "cost": 0.01289141,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn86079037_18710816e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

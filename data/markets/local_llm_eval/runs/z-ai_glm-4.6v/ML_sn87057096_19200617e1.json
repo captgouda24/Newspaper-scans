@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t4",
+ "usage": {
+  "prompt_tokens": 2061,
+  "completion_tokens": 241,
+  "total_tokens": 2302,
+  "cost": 0.0006547,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 722,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0006547,
+   "upstream_inference_prompt_cost": 0.0004378,
+   "upstream_inference_completions_cost": 0.0002169
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 232,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 7.48,
+ "cost": 0.0006547,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn87057096_19200617e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

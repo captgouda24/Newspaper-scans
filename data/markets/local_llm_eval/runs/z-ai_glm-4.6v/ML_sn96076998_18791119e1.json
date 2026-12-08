@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.41 0.55 0.68 0.65\tD\tNEW YORK\tNew York\t\t\t\nR\t3\t0.41 0.65 0.68 0.75\tD\tCHICAGO\tChicago\t\t\t\nR\t3\t0.41 0.75 0.68 0.85\tD\tMILWAUKEE\tMilwaukee\t\t\t\nR\t3\t0.41 0.85 0.68 0.95\tD\tST. LOUIS\tSt. Louis\t\t\t\nR\t3\t0.41 0.843 0.55 0.907\tD\tCINCINNATI\tCincinnati\t\t\t\nR\t3\t0.41 0.885 0.55 0.953\tD\tTOLEDO\tToledo\t\t\t\nR\t3\t0.41 0.885 0.55 0.953\tD\tDETROIT\tDetroit\t\t\t\nR\t3\t0.41 0.885 0.55 0.953\tL\tEAST LIBERTY, PA.\tEast Liberty, PA\t\t\t\n\t\tEAST LIBERTY, PA.\tCATTLE\tBest\t4 75 @ 5 00\tper head\tb/s\t1\n\t\tEAST LIBERTY, PA.\tCATTLE\tFair\t3 75 @ 4 25\tper head\tb/s\t1\n\t\tEAST LIBERTY, PA.\tCATTLE\tCommon\t3 00 @ 3 50\tper head\tb/s\t1\nN\tHogs line cut off in East Liberty, PA section.",
+ "usage": {
+  "prompt_tokens": 4119,
+  "completion_tokens": 6314,
+  "total_tokens": 10433,
+  "cost": 0.0067373,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 724,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0067373,
+   "upstream_inference_prompt_cost": 0.0010547,
+   "upstream_inference_completions_cost": 0.0056826
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5963,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 164.3,
+ "cost": 0.0067373,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn96076998_18791119e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

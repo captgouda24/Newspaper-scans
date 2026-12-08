@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 3 3\nR\t3\t0.38 0.21 0.52 0.34\tL\tMcConnelsville Market.\tMcConnelsville\t\tProse retail/valuation list under \"THE MARKETS.\"; \"retailing\"/\"at retail\" rows marked selling, \"worth\" rows marked unspecified.\n\t\tButter\t\t20 cts\t\ts\t1\n\t\teggs\t\t10 cts\t\ts\t1\n\t\twheat\t\t$1 1/4\t\tu\t1\n\t\toats\t\t40 cts\t\tu\t1\n\t\tShepard & Dickey's flour\t\t$2\tper sack\ts\t1\n\t\tMcConnel's\t\t$1.50\t\ts\t1\n\t\thay\t\t$10\ta ton\ts\t1\n\t\tBeef Cattle\tthe best\t$5\ta hundred\tu\t1\n\t\troast and steak\tbest\t15 cts\t\ts\t1\n\t\tshoulders\t\t10 cts\t\ts\t1\n\t\tside meat\t\t1 1/2 cts\t\ts\t1\n\t\thams\tcommon\t15 cts\t\ts\t1\n\t\thams\tsugar-cured\t17 cts\t\ts\t1\n\t\tBest leaf lard\t\t16 cts\t\ts\t1\nR\t3\t0.38 0.34 0.52 0.47\tD\tCincinnati Live Stock Market.\tCincinnati\tEve. of Apr. 17.\t\t\nN\tImage 1 (Malta items, store notices) has no market report. Images 2 and 3 overlap (top of image 3 repeats the end of the McConnelsville paragraph). Cincinnati Live Stock Market is a distant (big-city) report, recorded with no rows. Hay price is \"delivered\".",
+ "usage": {
+  "prompt_tokens": 3344,
+  "completion_tokens": 14945,
+  "total_tokens": 18289,
+  "cost": 0.02823257,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02823257,
+   "upstream_inference_prompt_cost": 0.00058432,
+   "upstream_inference_completions_cost": 0.02764825
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14531,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 58.49,
+ "cost": 0.02823257,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn87075000_18710421e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

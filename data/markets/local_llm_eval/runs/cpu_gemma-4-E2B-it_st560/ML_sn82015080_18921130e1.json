@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.81 0.12 0.95 0.42\tL\tKANSAS CITY LIVE STOCK.\tKANSAS CITY Nov. 18\t\t\n\t\tCattle-Receipts, 4,453; calves, 127; shipped yesterday, 3,433; calves, 248. The market was strong. The following are representative sales:\t\n\t\t40 Col....\t1,387\t85.00\t18\t1,270\t84.30\t\n\t\t19....\t1,258\t4.28\t36\t1,443\t4.15\t\n\t\t18....\t1,201\t4.10\t18\t1,116\t4.0J\t\n\t\t18....\t1,219\t4.00\t10\t1,322\t3.90\t\n\t\t22....\t1,194\t3.7J\t81\t1,184\t3.50\t\n\t\t11....\t1,132\t3.00\t---\t936\t3.00\t\n\t\tCows and Heifers\t1,012\t82.50\t9\t935\t42.40\t\n\t\t21....\t1,028\t2.45\t11\t1,000\t2.35\t\n\t\t10....\t1,028\t2.30\t6\t1,208\t2.30\t\n\t\t13....\t98J\t2.28\t20\t933\t2.25\t\n\t\t12....\t958\t2.30\t14\t924\t2.20\t\n\t\t8....\t848\t1.15\t10\t606\t2.00\t\n\t\t5....\t975\t1.70\t6\t641\t1.60\t\n\t\t59....\t1,55\t1.50\t5\t952\t1.50\t\n\t\t885\t1.50\t6\t970\t1.45\t\n\t\t820\t1.45\t6\t810\t1.25\n\t\tTEXAS AND INDIAN STEERS\t1,077\t22.30\t19\t877\t2.10\t\n\t\t25 culls\t790\t19\t25\t1,125\t2.95\n\t\tTEXAS AND INDIAN COWS\t1,035\t1.75\t17\t716\t1.73\n\t\tSTOCKERS AND FEEDERS\t1,113\t83.50\t12\t1,134\t83.25\n\t\t4J....\t845\t2.60\t21\t941\t2.35\nN\tNo notes",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2626,
+  "completion_tokens": 708
+ },
+ "finish": "stop",
+ "seconds": 130.3,
+ "ttft_s": 19.8,
+ "prefill_tok_s": 132.5,
+ "decode_tok_s": 6.4,
+ "cost": 0,
+ "model": "google/gemma-4-E2B-it",
+ "id": "ML_sn82015080_18921130e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   697,
+   1500
+  ],
+  [
+   248,
+   1500
+  ],
+  [
+   551,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 7.56,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.4
+ }
+}

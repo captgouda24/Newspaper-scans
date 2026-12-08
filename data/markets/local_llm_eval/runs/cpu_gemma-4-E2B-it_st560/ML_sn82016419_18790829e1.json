@@ -1,0 +1,48 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.35 0.038 0.483 0.457\tL\tEMPORIA MARKETS.\tEmporia, August 28, 1879\t\t\n\t\tGrain\tNo. 3\t75\twholesale\tb\t1\n\t\tWheat, No. 4.\t70\twholesale\tb\t1\n\t\tWheat, rejected.\t50to65\twholesale\tb\t1\n\t\tCorn, white\t25\twholesale\tb\t1\n\t\tCorn, yellow\t28to30\twholesale\tb\t1\n\t\tOats\t18to22\twholesale\tb\t1\n\t\tCastor beans\t30to35\twholesale\tb\t1\n\t\tFlax seed\t80\twholesale\tb\t1\n\t\tStock Feed, per 100 lbs.\t85\twholesale\tb\t1\n\t\tGround corn and oats\t75\twholesale\tb\t1\n\t\tCracked corn\t60\twholesale\tb\t1\n\t\tShip stuff\t75\twholesale\tb\t1\n\t\tBran\t60\twholesale\tb\t1\n\t\tFlour & Meal, per 100 lbs.\t4\tretail\tb\t1\n\t\tHarvest Queen (Col.)\t3\tretail\tb\t1\n\t\tWichita White Rose\t3\tretail\tb\t1\n\t\tGolden Grain\t2\tretail\tb\t1\n\t\tSoden's Eagle\t2\tretail\tb\t1\n\t\t4-X\t2\tretail\tb\t1\n\t\t5-X\t2\tretail\tb\t1\n\t\tSnow Flake.\t2\tretail\tb\t1\n\t\tLittle Beauty\t2\tretail\tb\t1\nN\t",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 3224,
+  "completion_tokens": 396
+ },
+ "finish": "stop",
+ "seconds": 87.8,
+ "ttft_s": 24.9,
+ "prefill_tok_s": 129.5,
+ "decode_tok_s": 6.28,
+ "cost": 0,
+ "model": "google/gemma-4-E2B-it",
+ "id": "ML_sn82016419_18790829e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   763,
+   1208
+  ],
+  [
+   636,
+   1500
+  ],
+  [
+   763,
+   1418
+  ],
+  [
+   399,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 7.56,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.4
+ }
+}

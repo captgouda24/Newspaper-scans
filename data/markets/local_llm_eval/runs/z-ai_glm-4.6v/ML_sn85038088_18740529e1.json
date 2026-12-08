@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 2 3 4 2\nR\t2\t0.442 0.043 0.58 0.367\tL\tMARKET REPORT.\t\tCORRECTED WEEKLY BY A. R. YOST.\t\n\tPRODUCE\tButter\tlb.\t$ 18\tlb.\tb\t1\n\tPRODUCE\tEggs\tdoz.\t$ 10\tdoz.\tb\t1\n\tPRODUCE\tPotatoes\tbush.\t$ 90\tbush.\tb\t1\n\tPRODUCE\tOnions\tbush.\t$ 1 00\tbush.\tb\t1\n\tPRODUCE\tLARD\tlb.\t$ 60\tlb.\tb\t1\n\tPRODUCE\tFEATHERS\tlb.\t$ 2\tlb.\tb\t1\n\tPRODUCE\tCOUNTRY SOAP\tlb.\t5@6\tlb.\tb\t1\n\tPRODUCE\tWHITE BEANS\tbush.\t1 75\tbush.\tb\t1\n\tPRODUCE\tBEESWAX\tlb.\t25\tlb.\tb\t1\n\tPRODUCE\tBACON\t\t\tu\t1\n\tPRODUCE\tHOGS\tROUND\t12\t\tu\t1\n\tPRODUCE\tHOGS\tHAMS\t9\t\tu\t1\n\tPRODUCE\tHOGS\tSHOULDERS\t3\t\tu\t1\n\tPRODUCE\tHOGS\tSIDES\t3\t\tu\t1\nR\t2\t0.442 0.436 0.58 0.703\tL\tSomerset Grain Market.\tSomerset\tCORRECTED BY ARNOLD & HELSER.\t\n\tGrain\tWheat\tbush.\t1 40\tbush.\tu\t1\n\tGrain\tCorn\tbush.\t60\tbush.\tu\t1\n\tGrain\tRye\tbush.\t60\tbush.\tu\t1\n\tGrain\tOats\tbush.\t35\tbush.\tu\t1\n\tGrain\tTimothy Seed\t\t3.00\t\tu\t1\n\tGrain\tFlax Seed\t\t1.25\t\tu\t1\n\tGrain\tClover Seed\t\t5 00\t\tu\t1\nR\t5\t0.438 0.215 0.582 0.498\tD\tBoston Wool Market.\tBoston\t\t\nR\t2\t0.443 0.436 0.58 0.703\tD\tStock Markets.\tPittsburgh\tMay 27.\t",
+ "usage": {
+  "prompt_tokens": 6498,
+  "completion_tokens": 7359,
+  "total_tokens": 13857,
+  "cost": 0.008391,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 726,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.008391,
+   "upstream_inference_prompt_cost": 0.0017679,
+   "upstream_inference_completions_cost": 0.0066231
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6796,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 168.01,
+ "cost": 0.008391,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn85038088_18740529e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

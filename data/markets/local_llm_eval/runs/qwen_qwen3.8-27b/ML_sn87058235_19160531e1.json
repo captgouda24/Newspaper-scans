@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 8\nN\tNo local market price tables found. Page 8 holds only a \"WOOL / Highest Prices Paid\" advertisement for The Adams Seed Co., J. J. Marsh Bldg., Decorah, Iowa, with no actual prices or buying-list table printed. Page 2 contains P.N.G./P.G. convention notices, a \"Lot of Eggs\" item reporting the Woldum Produce company's egg business volume (no prices), and a \"June, 1816, Was Cold\" historical article.",
+ "usage": {
+  "prompt_tokens": 2874,
+  "completion_tokens": 665,
+  "total_tokens": 3539,
+  "cost": 0.00172057,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00172057,
+   "upstream_inference_prompt_cost": 0.00049032,
+   "upstream_inference_completions_cost": 0.00123025
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 551,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "ModelRun",
+ "finish": "stop",
+ "seconds": 5.27,
+ "cost": 0.00172057,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn87058235_19160531e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t5\nR\t5\t0.545 0.585 0.705 0.82\tL\tBelding Market Quotations\tBelding\t\t\n\t\tButter Fat\t\t.60\t\tu\t1\n\t\tButter\t\t.50\t\tu\t1\n\t\tEggs\t\t.40\t\tu\t1\n\t\tMEATS\tHogs\talive\t13½-14½\t\tu\t1\n\t\tMEATS\tHogs\tdressed\t18-19\t\tu\t1\n\t\tMEATS\tBeef\talive\t6-11\t\tu\t1\n\t\tMEATS\tVeal Calves\talive\t10-12\t\tu\t1\n\t\tMEATS\tLambs\talive\t12-13\t\tu\t1\n\t\tMEATS\tLive Hens\t\t22\t\tu\t1\n\t\tGRAIN—PRICES PAID FARMERS\tWheat\tNo. 1, Red\t2.37\t\tu\t1\n\t\tGRAIN—PRICES PAID FARMERS\tWheat\tNo. 2, White\t2.35\t\tu\t1\n\t\tGRAIN—PRICES PAID FARMERS\tRye\t\t1.70\t\tu\t1\n\t\tGRAIN—PRICES PAID FARMERS\tOats\t\t.75\t\tu\t1\n\t\tGRAIN—PRICES PAID FARMERS\tBeans\t\t5.00\t\tu\t1\n\t\tHAY AND STRAW\tHay\t\t1.90\t\tu\t1\n\t\tHAY AND STRAW\tStraw\t\t.90\t\tu\t1\n\t\tFEEDS\tBran\t\t3.75\tper cwt.\tu\t1\n\t\tFEEDS\tMiddlings\t\t4.00\tper cwt.\tu\t1\n\t\tFEEDS\tCormean\t\t4.50\tper cwt.\tu\t1\n\t\tFEEDS\tCorn and oats\t\t4.50\tper cwt.\tu\t1\n\t\tFEEDS\tGround Oats\t\t4.50\t\tu\t1\nN\tButter and eggs quotation by J. DeVlieger & Son (printed under Eggs); grain prices headed \"PRICES PAID FARMERS\"; no buying/selling side printed, so side left unspecified.",
+ "usage": {
+  "prompt_tokens": 1386,
+  "completion_tokens": 6032,
+  "total_tokens": 7418,
+  "cost": 0.008558932,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.008558932,
+   "upstream_inference_prompt_cost": 0.000114132,
+   "upstream_inference_completions_cost": 0.0084448
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5501,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Tenstorrent",
+ "finish": "stop",
+ "seconds": 36.39,
+ "cost": 0.008558932,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn96076642_19200825e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

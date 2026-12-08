@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 7 8\nR\t1\t0.446 0.54 0.797 1.0\tD\tChicago Grain and Provisions\tChicago\tOct. 9.\tChicago Grain and Provisions\tdistant: big city market\nR\t7\t0.47 0.0 0.651 0.28\tL\tMarkets\tRoss\t\tMarkets:—Corn, 31½c; oats, 18c; wheat, 61½c; barley up to 42c.\n\tCorn\t\t31½c\t\tu\t1\n\toats\t\t18c\t\tu\t1\n\twheat\t\t61½c\t\tu\t1\n\tbarley\t\tup to 42c\t\tu\t1\nR\t8\t0.349 0.133 0.526 0.391\tD\tOmaha Live Stock\tOmaha\tOct. 9.\tOmaha Live Stock\tdistant: big city market",
+ "usage": {
+  "prompt_tokens": 4935,
+  "completion_tokens": 1382,
+  "total_tokens": 6317,
+  "cost": 0.00254255,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 727,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00254255,
+   "upstream_inference_prompt_cost": 0.00129875,
+   "upstream_inference_completions_cost": 0.0012438
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1164,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 33.5,
+ "cost": 0.00254255,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn87057934_19001011e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

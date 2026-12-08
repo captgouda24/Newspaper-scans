@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t4\nR\t4\t0.798 0.226 0.962 0.477\tL\tCresco Market.\tCresco\t(Corrected twice a week.)\tCresco Market.\n\t\tWheat\t\t90@\t\tu\t1\n\t\tOats\t\t40@41\t\tu\t1\n\t\tShelled Corn\t.80\t\tu\t1\n\t\tTimothy seed\tper cwt\t2.20@2.30\tu\t1\n\t\tBarley\t\t.45@48\tu\t1\n\t\tFlax seed\t\t1.05@\tu\t1\n\t\tClover seed\tper cwt\t8.00@\tu\t1\n\t\tLive hogs\t\t4.00@4.75\tu\t1\n\t\tBeef on foot\t\t2½@3\tu\t1\n\t\tButter\t\tper lb—Elgin Market\t.27½\tu\t1\n\t\tButter\t\tper lb\t.20@23\tu\t1\n\t\tEggs\t\tper doz\t.20\tu\t1\nN\tAuction sale in Image 1 is not a market report (skipped).",
+ "usage": {
+  "prompt_tokens": 3227,
+  "completion_tokens": 3839,
+  "total_tokens": 7066,
+  "cost": 0.00424145,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 727,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00424145,
+   "upstream_inference_prompt_cost": 0.00078635,
+   "upstream_inference_completions_cost": 0.0034551
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3578,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 90.84,
+ "cost": 0.00424145,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn88059319_19081020e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nN\tNo local market reports; contains a retail market ad (\"FREMONT RETAIL MARKET\") which is not a market report.",
+ "usage": {
+  "prompt_tokens": 1786,
+  "completion_tokens": 648,
+  "total_tokens": 2434,
+  "cost": 0.00093725,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 727,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00093725,
+   "upstream_inference_prompt_cost": 0.00035405,
+   "upstream_inference_completions_cost": 0.0005832
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 610,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 17.17,
+ "cost": 0.00093725,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn85038229_18720419e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

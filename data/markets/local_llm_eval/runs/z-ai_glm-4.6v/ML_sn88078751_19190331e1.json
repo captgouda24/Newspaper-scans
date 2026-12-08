@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t5 8\nR\t5\t0.297 0.111 0.464 0.486\tL\tLOCAL PRODUCE\t\t\tCorrected Wednesday\tThe following are prices paid by H. V. Smoot for farm produce, delivered at his warehouse:\t\n\tLOCAL PRODUCE\tFresh Eggs\t\t36c\t\tb\t1\n\tLOCAL PRODUCE\tNo. 1 Country Butter\t\t36c\t\tb\t1\n\tLOCAL PRODUCE\tNo. 2 Country Butter\t\t27c\t\tb\t1\n\tLOCAL PRODUCE\tHeavy Hens\t\t28c\t\tb\t1\n\tLOCAL PRODUCE\tLight Hens\t\t26c\t\tb\t1\n\tLOCAL PRODUCE\tHeavy Spring Chickens\t\t26c\t\tb\t1\n\tLOCAL PRODUCE\tSmall Spring Chickens\t\t26c\t\tb\t1\n\tLOCAL PRODUCE\tOld Roosters\t\t18c\t\tb\t1\n\tLOCAL PRODUCE\tDucks\t\t26c\t\tb\t1\n\tLOCAL PRODUCE\tGeese\t\t20c\t\tb\t1\n\tLOCAL PRODUCE\tTurkeys\t\t28c\t\tb\t1\nR\t5\t0.3 0.06 0.45 0.15\tD\tCHICAGO LIVE STOCK\tChicago\t\t\tdistant market\nR\t5\t0.3 0.06 0.45 0.15\tD\tCLEVELAND LIVE STOCK\tCleveland\t\t\tdistant market",
+ "usage": {
+  "prompt_tokens": 4193,
+  "completion_tokens": 4301,
+  "total_tokens": 8494,
+  "cost": 0.0051278,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0051278,
+   "upstream_inference_prompt_cost": 0.0012569,
+   "upstream_inference_completions_cost": 0.0038709
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3965,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 131.94,
+ "cost": 0.0051278,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn88078751_19190331e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

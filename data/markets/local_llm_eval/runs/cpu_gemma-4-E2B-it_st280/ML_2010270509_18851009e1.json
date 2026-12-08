@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.09 0.43 0.19 0.43\tL\tMARKET REPORT\tMARKET REPORT\n\t\tWheat\t\t40\tper\t\n\t\tRye\t\t30\tper\t\n\t\tOats\t\t20\tper\t\n\t\tCorn\t\t25@30\tper\t\n\t\tBarley\t\t25@30\tper\t\n\t\tPotatoes\t\t1.00\tper\t\n\t\tOnions\t\t25\tper\t\n\t\tButter\t\t10\tper\t\n\t\tEggs\t\t08\tper\t\n\t\tFlour\t\t2.00@3.25\tper\t\n\t\tHay\t\t2.50\tper\t\n\t\tGreen hides\t\t2.50\tper\t\n\t\tDry hides\t\t05\tper\t\n\t\tDressed Hogs\t\t25\tper\nN\t",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1489,
+  "completion_tokens": 210
+ },
+ "finish": "stop",
+ "seconds": 37.9,
+ "ttft_s": 5.3,
+ "prefill_tok_s": 281.6,
+ "decode_tok_s": 6.41,
+ "cost": 0,
+ "model": "google/gemma-4-E2B-it",
+ "id": "ML_2010270509_18851009e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   620,
+   911
+  ],
+  [
+   591,
+   1362
+  ]
+ ],
+ "rss_peak_gb": 6.38,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 280,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.2
+ }
+}

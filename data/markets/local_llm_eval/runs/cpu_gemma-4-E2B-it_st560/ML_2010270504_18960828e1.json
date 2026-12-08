@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.404 0.64 0.561 1.0\tD\tPRICES STILL GOING DOWN.\t18960828\n\t\tCorn\t\tMakes a New Low Record and Wheat Drops Half a Cent.\t\n\t\tWheat\t56@59¢; Dec. 50¢.\t\n\t\tCorn\t53@50¢.\t\n\t\tOats\t16@17¼¢.\t\n\t\tPork\tSept., 45@24¢.\t\n\t\tLard-Sept., 33@32¢.\t\n\t\tRibs-Sept., 31@34¢.\t\n\t\tCash quotations. No. 2 red wheat, 6c; No. 1 red, No. 2 oats, 16c.\t\n\t\tSouth Omaha Live Stock.\t\n\t\tCATTLE-Receipts, 25,000;\t\n\t\tHOGS-Receipts, 3,300; shade lower; heavy,\t\n\t\tSHEEP-Receipts, 12,000; steady to stronger.\t\n\t\tChicago Live Stock.\t\n\t\tHOGS-Receipts, 25,000;\t\n\t\tCATTLE-Receipts, 15,000; natives steady to a shade higher, others unchanged; beasts 10\t\n\t\tSHEEP-Receipts, 12,000; steady to stronger.\t\nN\t",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1411,
+  "completion_tokens": 341
+ },
+ "finish": "stop",
+ "seconds": 58.1,
+ "ttft_s": 5.6,
+ "prefill_tok_s": 253.7,
+ "decode_tok_s": 6.47,
+ "cost": 0,
+ "model": "google/gemma-4-E2B-it",
+ "id": "ML_2010270504_18960828e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   503,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 7.56,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.4
+ }
+}

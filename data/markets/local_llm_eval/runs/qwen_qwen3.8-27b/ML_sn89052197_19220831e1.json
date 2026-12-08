@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t2\nN\tPage 2 contains only an article on crop prospects/yields (wheat, corn, oats, hay, fruit), a piece on Secretary Wallace (\"HE NEVER STRIKES\"), and advertising rate notices; no local or distant market price report.",
+ "usage": {
+  "prompt_tokens": 1433,
+  "completion_tokens": 384,
+  "total_tokens": 1817,
+  "cost": 0.00083862,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00083862,
+   "upstream_inference_prompt_cost": 8.598e-05,
+   "upstream_inference_completions_cost": 0.00075264
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 328,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Wafer",
+ "finish": "stop",
+ "seconds": 1.5,
+ "cost": 0.00083862,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn89052197_19220831e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

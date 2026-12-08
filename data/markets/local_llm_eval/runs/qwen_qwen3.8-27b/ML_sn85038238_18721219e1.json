@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t3 4\nR\t3\t0.57 0.50 0.70 0.58\tL\tMarkets.\tRochester\t\t\tLocal dealer's buying list for country produce (\"Our dealers are paying\"); town taken from masthead address (Rochester, N.Y.).\n\t\tWheat\t\t$1 30\t\tb\t1\n\t\tCorn\told\t35\t\tb\t1\n\t\tCorn\tnew\t30\t\tb\t1\n\t\tClover seed\t\t4 75\t\tb\t1\n\t\tOats\t\t25\t\tb\t1\n\t\tButter\t\t17@ 16\t\tb\t1\n\t\tEggs\t\t24\t\tb\t1\n\t\tLard\t\t5\t\tb\t1\n\t\tPotatoes\t\t40@ 45\t\tb\t1\n\t\tFlour\tretail\t8 00\t\tb\t1\nR\t3\t0.57 0.60 0.70 0.65\tL\tEast Liberty Live Stock Market.\tEast Liberty\tDec. 16\t\tLocal stock-yard report in East Liberty, Pa.\n\t\tCattle\tbest\t$6.50@6.80\t\tu\t1\n\t\tCattle\tstockers\t$3.50@4.00\t\tu\t1\n\t\tSheep\tbest\t$5.50@6.00\t\tu\t1\n\t\tSheep\tmedium\t$4.50@5.00\t\tu\t1\n\t\tSheep\tcommon\t$3.50@4.00\t\tu\t1\n\t\tHogs\tPhiladelphia\t$4.10@4.20\t\tu\t1\n\t\tHogs\tYorkers\t$3.90@4.10\t\tu\t1\nR\t4\t0.60 0.19 0.74 0.27\tD\tNEW YORK.\tNew York\t\t\t\nR\t4\t0.60 0.27 0.74 0.33\tD\tCHICAGO.\tChicago\t\t\t\nR\t4\t0.60 0.33 0.74 0.38\tD\tCINCINNATI.\tCincinnati\t\t\t\nR\t4\t0.60 0.38 0.74 0.42\tD\tST. LOUIS.\tSt. Louis\t\t\t\nR\t4\t0.60 0.42 0.74 0.45\tD\tMILWAUKEE.\tMilwaukee\t\t\t\nR\t4\t0.60 0.45 0.74 0.47\tD\tCLEVELAND.\tCleveland\t\t\t\nR\t4\t0.60 0.47 0.74 0.49\tD\tDETROIT.\tDetroit\t\t\t\nR\t4\t0.60 0.49 0.74 0.51\tD\tTOLEDO.\tToledo\t\t\t\nN\tPage 4 \"THE MARKETS.\" table is a composite of distant big-city markets (New York, Chicago, Cincinnati, St. Louis, Milwaukee, Cleveland, Detroit, Toledo); noted only, not transcribed. No local market on page 4.",
+ "usage": {
+  "prompt_tokens": 1900,
+  "completion_tokens": 12791,
+  "total_tokens": 14691,
+  "cost": 0.018088352,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.018088352,
+   "upstream_inference_prompt_cost": 0.000180952,
+   "upstream_inference_completions_cost": 0.0179074
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12065,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Tenstorrent",
+ "finish": "stop",
+ "seconds": 78.37,
+ "cost": 0.018088352,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn85038238_18721219e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

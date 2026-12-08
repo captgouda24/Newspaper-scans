@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.412 0.0 0.568 0.216\tL\tOWOSO CITY MARKET.\tCorrected Weekly\t\t\n\t\tPatent Flour per bbl,\t$ 7 50\n\t\tFLOUR per bbl,\t6 50\n\t\tMeal, fine bolted, per 100 lb,\t1 50\n\t\tMeal, coarse,\t1 25\n\t\tBran per 100 lb,\t75\n\t\tFeed per 100 lb,\t1 25\n\t\tWheat No. 1,\t1 00 to 1 09\n\t\tCorn,\t50\n\t\tCorn in ear,\t20 to 25\n\t\tOats,\t10 to 30\n\t\tBarley per 100 lb,\t1 25 to 1 40\n\t\tPotatoes,\t40\n\t\tWhite Beans,\t2 00\n\t\tApples, Green, per bbl,\t1 00\n\t\tOnions,\t1 00\n\t\tButter,\t18\n\t\tCheese, diary,\t10\n\t\tLard,\t11\n\t\tHoney,\t14\n\t\tEggs, fresh,\t10\n\t\tBees wax\t15\n\t\tTallow,\t4\n\t\tWool,\t30 to 35\n\t\tHay per ton,\t8 00 to 10 00\n\t\tDressed Hogs,\t6 25 to 6 75\n\t\tHides, green.\t5 to 6\n\t\tHides, dry,\t17 to 18\n\t\tClover Seed Prime.\t4 00 to 5 00\nR\t4\t0.311 0.661 0.464 0.967\tD\tDETROIT MARKETS.\tDetroit\t\t\t\n\t\tAPPLES—pe obl.\t$2 00\t$2 25\n\t\tBEANS—Good table varieties, per bu.\t2 50\t3 00\n\t\tBEEWAX—per lb.\t20\t22\n\t\tBUTTER—Best grades.\t17\t19\n\t\tCHEESE—Ohio and Michigan, per lb.\t14\t10\n\t\tCOAL—Stove and nut\t6 25\n\t\tCORN—per bu.\t60\t55\n\t\tDRYED FRUIT—Apples, per lb.\t5\t6\n\t\t—Peaches.\t16\t11\n\t\tEGGS—per doz.\t11\t13\n\t\tFEED—Bran, car lots, per ton.\t13 50\t14 50\n\t\t—Coarse middlings.\t14 00\t14 50\n\t\tFLOUR—White Wheat brands.\t5 75\t6 25\n\t\t—Seconds\t4 50\t4 75\n\t\tHAY—Choice timothy, new crop.\t12 30\t14 00\n\t\t—Clover, new crop.\t10 00\t12 00\n\t\t—Baled, choice timothy.\t16 00\t16 50\n\t\tHIDES—Green.\t6\t7\n\t\t—Cured.\t8\t9\n\t\tHOPS—State.\t15\t20\n\t\tOATS—White.\t40\t42\n\t\t—Mixed.\t36\t40\n\t\tONIONS—per bbl.\t4 50\t5 00\n\t\tPeaches—per bu.\t3 00\t5 00\n\t\tPOTATOES—per bu.\t50\t55\n\t\tSALT—Onondaga.\t1 30\n\t\tTALLOW—per lb.\t1 25\n\t\tWHEAT—No. 1 white.\t1 23\t1 25\n\t\t—No. 2 white.\t1 19\t1 22\n\t\t—No. 2 red.\t1 24\t1 26\n\t\tWOOD—per cord.\t4 00\t6 50\nN\tNote: Image 2 has distant hint (Detroit) but is not a local market report; it is a distant market report. Image 1 is local.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2824,
+  "completion_tokens": 1033
+ },
+ "finish": "stop",
+ "seconds": 330.6,
+ "ttft_s": 21.2,
+ "prefill_tok_s": 133.5,
+ "decode_tok_s": 3.33,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-4B-Instruct",
+ "id": "ML_sn2003060105_18810826e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   781,
+   1408
+  ],
+  [
+   562,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 10.69,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.1
+ }
+}

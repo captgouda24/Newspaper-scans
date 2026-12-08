@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 1\nR\t1\t0.07 0.733 0.20 0.875\tL\tMarket Report for Today.\t\t\tNo town named in heading; recorded as local per rules (daily produce/livestock report). \"Hay, New, per ton\" line printed with no price.\n\t\tWheat\t\t$ .50\t\tu\t1\n\t\tBarley\t\t.30\t\tu\t1\n\t\tOats\t\t.32\t\tu\t1\n\t\tCorn\t\t.42\t\tu\t1\n\t\tRye\t\t.42\t\tu\t1\n\t\tButter\t\t12\t\tu\t1\n\t\tEggs\t\t.15\t\tu\t1\n\t\tPotatoes\t\t1.00\tper bushel\tu\t1\n\t\tOnions\t\t1.00\tper bushel\tu\t1\n\t\tChickens\t\t.04\tper pound\tu\t1\n\t\tHogs\t\t$2.00 @ 2.50\t\tu\t1\n\t\tCows\t\t$3.50 @ 4.00\t\tu\t1\n\t\tSteers\t\t.05\t\tu\t1\n\t\tTurkeys\t\t.10\tper pound\tu\t1\n\t\tStraw\t\t4.00\tper cwt\tu\t1\n\t\tHay\tNew\t\tper ton\tu\t1\nN\tImage 2 contains no market report (McKinley book offer, Herbine ad, Halloween verse, church social). Right-hand column of image 1 is too truncated to read as a market.",
+ "usage": {
+  "prompt_tokens": 2793,
+  "completion_tokens": 10657,
+  "total_tokens": 13450,
+  "cost": 0.0215933,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0215933,
+   "upstream_inference_prompt_cost": 0.0002793,
+   "upstream_inference_completions_cost": 0.021314
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10289,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "River",
+ "finish": "stop",
+ "seconds": 48.31,
+ "cost": 0.0215933,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn94055463_19011024e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

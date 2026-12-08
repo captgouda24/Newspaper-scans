@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.059 0.415 0.241 0.724\tL\tLOCAL MARKET QUOTATIONS.\t?\tSeptember 29th.\t?\t\n\t\tWheat, top\t?\t$1.15\tper bu\tb\t1\n\t\tCorn, oats and barley, from 35c to 50c.\t?\t?\tper bu\tb\t0\n\t\tEggs\t?\t28c\tper doz\tb\t1\n\t\tCream\t?\t34c\tper qt\tb\t1\n\t\tHens\t?\t12c to 17c\tper doz\tb\t0\n\t\tSprings\t?\t16c\tper doz\tb\t1\n\t\tOld roosters\t?\t6c\tper doz\tb\t1\n\t\tTurkeys\t?\t32c\tper doz\tb\t1\n\t\tBran\t?\t75c\tper bu\tb\t1\n\t\tShorts\t?\t$1.00\tper doz\tb\t1\n\t\tCoal, delivered, ton\t?\t$14.50\tper ton\tb\t1\nN\tNo distant markets reported. No retail ads or articles in this section.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1906,
+  "completion_tokens": 290
+ },
+ "finish": "stop",
+ "seconds": 94.0,
+ "ttft_s": 15.2,
+ "prefill_tok_s": 125.2,
+ "decode_tok_s": 3.67,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-4B-Instruct",
+ "id": "ML_sn82015485_19210929e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   771,
+   1405
+  ]
+ ],
+ "rss_peak_gb": 12.15,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.1
+ }
+}

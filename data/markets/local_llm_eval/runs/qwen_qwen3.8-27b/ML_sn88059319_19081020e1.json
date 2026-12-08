@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t4 4\nR\t4\t0.81 0.30 0.93 0.37\tL\tCresco Market.\tCresco\t\t(Corrected twice a week.)\tLocal market list for Cresco; the \"Butter per lb—Elgin Market\" line names a nearby town but is printed within the Cresco Market list, so kept as local.\n\t\tWheat\t\t90@\t\tu\t1\n\t\tOats\t\t40@41\t\tu\t1\n\t\tShelled Corn\t\t80\t\tu\t1\n\t\tTimothy seed\t\t2.20@2.30\tper cwt\tu\t1\n\t\tBarley\t\t45@48\t\tu\t1\n\t\tFlax seed\t\t1.05@\t\tu\t1\n\t\tClover seed\t\t8.00@\tper cwt\tu\t1\n\t\tLive hogs\t\t4.00@4.75\t\tu\t1\n\t\tBeef on foot\t\t2½@3\t\tu\t1\n\t\tButter\tElgin Market\t27½\tper lb\tu\t1\n\t\tButter\t\t20@23\tper lb\tu\t1\n\t\tEggs\t\t20\tper doz\tu\t1\nN\tImage 1 (p.4) is an auction sale notice for the Willis Jones farm (horses, cattle, hogs, machinery, hay) listing quantities only with no prices; not a market report, skipped.",
+ "usage": {
+  "prompt_tokens": 2779,
+  "completion_tokens": 4337,
+  "total_tokens": 7116,
+  "cost": 0.00866726,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00866726,
+   "upstream_inference_prompt_cost": 0.00016674,
+   "upstream_inference_completions_cost": 0.00850052
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3997,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Wafer",
+ "finish": "stop",
+ "seconds": 9.19,
+ "cost": 0.00866726,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn88059319_19081020e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

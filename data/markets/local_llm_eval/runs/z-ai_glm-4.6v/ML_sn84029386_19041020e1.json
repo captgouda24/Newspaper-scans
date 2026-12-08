@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t5 8 5 8 8\nR\t5\t0.501 0.727 0.665 0.938\tL\tLocal Markets.\t\t\tCorrected Wednesday\n\tButter\tgood\t14\t\tu\t1\n\tEggs\t\t15\tpe. doz\tu\t1\n\tGeese\t\t3\t\tu\t1\n\tFlour\t\t1 30 @ 1 40\tper 100 lbs\tu\t1\n\tHogs\t\t4 75 @ 5 10\tper 100 lbs\tu\t1\n\tCows\t\t2 00 @ 3 00\tper 100 lbs\tu\t1\n\tSheep\t\t2 00 @ 3 50\tper foot\tu\t1\n\tPotatoes\t\t00 @ 4 00\t\tu\t1\n\tWheat\tNo. 2\t90 @ 92\t\tu\t1\n\tWheat\tNo. 3\t80 @ 87\t\tu\t1\n\tWheat\trejected\t02 @ 75\t\tu\t1\n\tRye\t\t55\t\tu\t1\n\tOats\t\t30\t\tu\t1\nR\t8\t0.488 0.586 0.755 0.856\tD\tMARKETS BY TELEGRAPH.\tKansas City, St. Louis, Chicago\tOct. 18.\tMARKETS BY TELEGRAPH.\tdistant markets in Kansas City, St. Louis, Chicago\nR\t5\t0.485 0.908 0.661 0.971\tD\tBUTTER MARKET.\tKansas City, Chicago\t\t\tBUTTER MARKET.\tdistant butter market in Kansas City and Chicago\nR\t8\t0.496 0.821 0.67 0.89\tD\tMARKETS BY TELEGRAPH\tChicago, St. Louis\tOct. 18.\tGrain section\tdistant grain market in Chicago and St. Louis\nR\t8\t0.496 0.88 0.67 1.0\tD\tProduce.\tKansas City\tOct. 18.\tProduce.\tdistant produce market in Kansas City",
+ "usage": {
+  "prompt_tokens": 4553,
+  "completion_tokens": 5357,
+  "total_tokens": 9910,
+  "cost": 0.00600545,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 727,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00600545,
+   "upstream_inference_prompt_cost": 0.00118415,
+   "upstream_inference_completions_cost": 0.0048213
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4880,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 118.16,
+ "cost": 0.00600545,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn84029386_19041020e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

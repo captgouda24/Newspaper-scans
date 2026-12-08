@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t5\nR\t5\t0.62 0.09 0.78 0.12\tL\tMARKETS TODAY\t\t\tShort local item in the paper's own town news column; recorded as local.\n\t\tOats\t\t13 cts\t\tu\t1\n\t\tWheat\t\t30 cts. to 40 cts\t\tu\t1\n\t\tBarley\t\t10 cts. to 18 cts\t\tu\t1",
+ "usage": {
+  "prompt_tokens": 1843,
+  "completion_tokens": 1999,
+  "total_tokens": 3842,
+  "cost": 0.0033671,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0033671,
+   "upstream_inference_prompt_cost": 0.0003686,
+   "upstream_inference_completions_cost": 0.0029985
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1889,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Reka",
+ "finish": "stop",
+ "seconds": 11.84,
+ "cost": 0.0033671,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn87057928_18951017e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

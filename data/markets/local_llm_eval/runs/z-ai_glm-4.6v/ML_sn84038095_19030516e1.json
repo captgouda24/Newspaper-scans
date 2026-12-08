@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t10\nR\t10\t0.06 0.70 0.18 0.84\tL\tDenison Local Markets\tDenison\t\t\n\t\tLocal\tWheat\t\t55c\tper\tb\t1\n\t\tLocal\tCorn\t\t34c\tper\tb\t1\n\t\tLocal\tOats\t\t27c\tper\tb\t1\n\t\tLocal\tHogs\t\t6.00\tper\tb\t1\n\t\tLocal\tEggs\t\t13\tper\tb\t1\n\t\tLocal\tButter\t\t11\tper\tb\t1\nR\t10\t0.06 0.84 0.18 0.99\tD\tLatest Chicago Markets\tChicago\tMay 15, 1903\tFurnished by WEARE COMMISSION CO., Through R. E. GRASON, Mgr. Denison Office.",
+ "usage": {
+  "prompt_tokens": 2802,
+  "completion_tokens": 3617,
+  "total_tokens": 6419,
+  "cost": 0.00391515,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 723,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00391515,
+   "upstream_inference_prompt_cost": 0.00065985,
+   "upstream_inference_completions_cost": 0.0032553
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3435,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 78.26,
+ "cost": 0.00391515,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn84038095_19030516e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

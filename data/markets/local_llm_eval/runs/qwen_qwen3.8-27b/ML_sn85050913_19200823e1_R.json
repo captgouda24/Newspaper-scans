@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t7 7 7\nR\t7\t0.45 0.57 0.58 0.90\tL\tDAILY MARKETS\tWebster City\t\tFurnished by the E. W. Wagner company, Fort Dodge. H. M. Sharpe, manager. Phone 5700, Webster City exchange.\tLocal daily markets; the \"RANGE IN PRICES\" table is treated as local (Webster City exchange source). Narrative on eggs/butter/poultry/feeding plants has no printed prices, so no rows.\n\t\tRANGE IN PRICES.\tCorn\tSept\t1.43 1.431 1.403 1.42\t\tu\t1\n\t\tRANGE IN PRICES.\tCorn\tDec\t.205 1.211 1.175 1.185\t\tu\t1\n\t\tRANGE IN PRICES.\tCorn\tMay\t1.191 1.191 1.163 1.174\t\tu\t1\n\t\tRANGE IN PRICES.\tOats\tSept\t.063 .665 .653 .653\t\tu\t1\n\t\tRANGE IN PRICES.\tOats\tDec\t.663 .063 .653 .653\t\tu\t1\n\t\tRANGE IN PRICES.\tOats\tMay\t.69 .691 .68 .68\t\tu\t1\n\t\tRANGE IN PRICES.\tWheat\tDec\t2.313 2.324 2.26 2.284\t\tu\t1\n\t\tRANGE IN PRICES.\tWheat\tMarch\t2.32 2.334 2.26 2.28\t\tu\t1\nR\t7\t0.45 0.88 0.58 0.91\tL\tSTOCK RECEIPTS.\tWebster City\t\t\tLocal stock-yard report; market place assumed Webster City (same column/exchange).\n\t\tHogs\t\t$15.75\t\tu\t1\nR\t7\t0.45 0.92 0.58 0.97\tL\tLOCAL MARKET.\tWebster City\t\t\tLocal market prices; market place assumed Webster City.\n\t\tShelled corn\t\t$1.35\t\tu\t1\n\t\tEar corn\t\t1.30\t\tu\t1\n\t\tOats\t\t.60\t\tu\t1\n\t\tWheat\t\t2.25\t\tu\t1\n\t\tBarley\t\t$.75\t\tu\t1\n\t\tEggs\t\t.42\t\tu\t1\n\t\tButter\t\t.45\t\tu\t1\nN\tRANGE IN PRICES table has Open/High/Low/Close columns; each contract-month line is transcribed as one row with the four values in order (no per-unit printed). Oats shows \".063\" in two different cells (Sept Open and Dec High) as printed - possible misprint, transcribed exactly. STOCK RECEIPTS lists receipt counts (Hogs 33,000; over 2,400; Cattle 27,000; Sheep 25,000) which are not prices; only the Hogs \"Top $15.75\" is recorded as a price row (Cattle/Sheep have no price). market_place set to Webster City from the \"Webster City exchange\" source line; Fort Dodge is the furnishing company. Right-edge tick labels in the images were inconsistent with the left/top ticks and were ignored for bbox reading.",
+ "usage": {
+  "prompt_tokens": 2430,
+  "completion_tokens": 15801,
+  "total_tokens": 18231,
+  "cost": 0.022371252,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.022371252,
+   "upstream_inference_prompt_cost": 0.000249852,
+   "upstream_inference_completions_cost": 0.0221214
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14980,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Tenstorrent",
+ "finish": "stop",
+ "seconds": 124.3,
+ "cost": 0.022371252,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn85050913_19200823e1_R",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

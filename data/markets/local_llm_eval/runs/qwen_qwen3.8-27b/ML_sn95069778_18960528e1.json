@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t2\nR\t2\t0.345 0.82 0.515 0.85\tL\tSioux City\tSioux City\t\tFirst market listed under MARKET QUOTATIONS; not in the explicit distant big-city list and the paper's home town cannot be identified from this fragment, so recorded as local per the unsure rule.\n\t\tCattle\tStokers and feeders\t$2.75 to $3.25\t\tu\t1\n\t\tHogs\t\t$2.95 to $3.05\t\tu\t1\n\t\tWheat\t\t48c to 50c\t\tu\t1\n\t\tcorn\t\t18c to 22c\t\tu\t1\n\t\toats\t\t14c to 15c\t\tu\t1\n\t\trye\t\t20c\t\tu\t1\n\t\tflax\t\t75c\t\tu\t1\n\t\thay\t\t$5.00 to $6.00\t\tu\t1\n\t\tbutter\t\t10c to 15c\t\tu\t1\n\t\teggs\t\t6c\t\tu\t1\nR\t2\t0.345 0.85 0.515 0.91\tD\tChicago\tChicago\nR\t2\t0.345 0.91 0.515 0.94\tD\tKansas City\tKansas City\nR\t2\t0.345 0.94 0.515 0.96\tD\tSouth Omaha\tSouth Omaha\nR\t2\t0.345 0.96 0.515 0.99\tD\tMinneapolis\tMinneapolis\nN\tMARKET QUOTATIONS is a compilation of out-of-town markets. Chicago, Kansas City, South Omaha and Minneapolis are in the distant big-city list, so they are noted only with no rows. Sioux City is not in that list and the home town is unknown, so it was transcribed as local. No per-unit or buying/selling side is printed for any line.",
+ "usage": {
+  "prompt_tokens": 1848,
+  "completion_tokens": 12329,
+  "total_tokens": 14177,
+  "cost": 0.0248428,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0248428,
+   "upstream_inference_prompt_cost": 0.0001848,
+   "upstream_inference_completions_cost": 0.024658
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11857,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Pearl Research",
+ "finish": "stop",
+ "seconds": 67.99,
+ "cost": 0.0248428,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn95069778_18960528e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

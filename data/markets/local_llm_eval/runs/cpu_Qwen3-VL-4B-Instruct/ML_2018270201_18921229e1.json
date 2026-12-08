@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.041 0.169 0.302 0.525\tL\tHARRISON MARKET.\tHarrison\tCorrected every Thursday.\t\n\t\tWheat-per bushel.\t45 50\tper bu\tb\t1\n\t\tOats-per bushel.\t30\tper bu\tb\t1\n\t\tHay-per hundred lb.\t40\tper hundred lb\tb\t1\n\t\tBarley-per hundred lb.\t1 00\tper hundred lb\tb\t1\n\t\tBeef-chopped-per hundred lb.\t1 25\tper hundred lb\tb\t1\n\t\tPotatoes-per bushel.\t50\tper bushel\tb\t1\n\t\tMatter-per lb.\t20\tper lb\tb\t1\n\t\tForgery-per doz.\t2 40\tper doz\tb\t1\n\t\tAsparagus-per lb.\t3\tper lb\tb\t1\n\t\tPears-per lb.\t4 50\tper lb\tb\t1\n\t\tFeet-per ton.\t3 50\tper ton\tb\t1\n\t\tGrain-per cord.\t15 00\tper cord\tb\t1\nN\tNo distant markets or other non-market content found.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2752,
+  "completion_tokens": 288
+ },
+ "finish": "stop",
+ "seconds": 100.9,
+ "ttft_s": 20.2,
+ "prefill_tok_s": 136.3,
+ "decode_tok_s": 3.56,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-4B-Instruct",
+ "id": "ML_2018270201_18921229e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   658,
+   1500
+  ],
+  [
+   581,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 10.59,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.1
+ }
+}

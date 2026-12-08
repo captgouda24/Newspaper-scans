@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 7 8\nR\t1\t0.50 0.58 0.63 0.66\tD\tChicago Grain and Provisions.\tChicago\t\t\nR\t1\t0.50 0.66 0.63 0.80\tD\tChicago Live Stock.\tChicago\t\t\nR\t1\t0.50 0.80 0.63 1.0\tD\tKansas City Live Stock.\tKansas City\t\t\nR\t7\t0.50 0.095 0.64 0.125\tL\tMarkets\tRoss\t\t\tOne-line grain buying list printed under the ROSS local column; prices in cents, no per-unit printed\n\t\tCorn\t\t31½c\t\tu\t1\n\t\toats\t\t18c\t\tu\t1\n\t\twheat\t\t61½c\t\tu\t1\n\t\tbarley\t\tup to 42c\t\tu\t1\nR\t8\t0.37 0.235 0.51 0.315\tD\tSouth Omaha Live Stock.\tSouth Omaha\t\t\nN\tPages 1 and 8 contain only distant markets (Chicago grain & live stock, Kansas City live stock, South Omaha live stock), so no local rows there. Skipped as non-market: catarrh ad (F. J. Cheney & Co., Toledo) and \"It Happened In A Drug Store\" article on p.8; news columns on p.1.",
+ "usage": {
+  "prompt_tokens": 4104,
+  "completion_tokens": 10554,
+  "total_tokens": 14658,
+  "cost": 0.0215184,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0215184,
+   "upstream_inference_prompt_cost": 0.0004104,
+   "upstream_inference_completions_cost": 0.021108
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10217,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "River",
+ "finish": "stop",
+ "seconds": 29.46,
+ "cost": 0.0215184,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn87057934_19001011e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

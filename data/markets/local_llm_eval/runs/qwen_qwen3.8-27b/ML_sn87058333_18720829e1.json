@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.55 0.40 1.0 0.58\tD\tToledo, Aug. 28, 1872.\tToledo\tAug. 28, 1872\t\t\nR\t3\t0.55 0.59 1.0 0.71\tD\tChicago, Aug. 26, 1872.\tChicago\tAug. 26, 1872\t\t\nR\t3\t0.55 0.73 1.0 0.84\tD\tSt. Louis, Aug. 26, 1872.\tSt. Louis\tAug. 26, 1872\t\t\nN\tAll three entries under \"Market Reports.\" (Toledo, Chicago, St. Louis) are big-city/distant markets, so no local price rows are transcribed. A \"Butter and Eggs!\" dealer ad (Toledo, Iowa) and a \"Poland China Hogs.\" ad appear at the bottom of the column, but their price lines are cut off at the page edge / not printed, so no rows were taken from them.",
+ "usage": {
+  "prompt_tokens": 2315,
+  "completion_tokens": 9394,
+  "total_tokens": 11709,
+  "cost": 0.0190195,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0190195,
+   "upstream_inference_prompt_cost": 0.0002315,
+   "upstream_inference_completions_cost": 0.018788
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9130,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "River",
+ "finish": "stop",
+ "seconds": 27.02,
+ "cost": 0.0190195,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn87058333_18720829e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

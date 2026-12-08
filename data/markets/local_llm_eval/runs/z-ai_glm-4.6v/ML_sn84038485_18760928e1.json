@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.205 0.646 0.345 0.871\tD\tThe latest reports from St. Louis give the following as the current prices for leading staples\tSt. Louis\t\tdistant\nR\t1\t0.725 0.732 1.0 1.0\tD\tTHE MARKETS\tNew York\t\tdistant\nR\t1\t0.725 0.732 1.0 1.0\tD\tTHE MARKETS\tChicago\t\tdistant\nR\t1\t0.725 0.732 1.0 1.0\tL\tTHE MARKETS\tEast Liberty\t\t\n\t\tEAST LIBERTY\tCATTLE\tBest\t$5.00 @ 5.25\t\tb/s\t1\n\t\tEAST LIBERTY\tCATTLE\tMedium\t4.50 @ 4.75\t\tb/s\t1\n\t\tEAST LIBERTY\tHOGS\tYorkers\t6.60 @ 6.80\t\tb/s\t1\n\t\tEAST LIBERTY\tHOGS\tPhiladelphias\t6.25 @ 5.00\t\tb/s\t1\n\t\tEAST LIBERTY\tSHEEP\tBest\t4.75 @ 5.00\t\tb/s\t1\n\t\tEAST LIBERTY\tSHEEP\tMedium\t4.00 @ 4.50\t\tb/s\t1\nR\t2\t0.211 0.649 0.351 0.873\tD\tThe latest reports from St. Louis give the following as the current prices for leading staples\tSt. Louis\t\tdistant\nR\t2\t0.729 0.745 0.948 1.0\tD\tTHE MARKETS\tNew York\t\tdistant\nR\t2\t0.729 0.745 0.948 1.0\tD\tTHE MARKETS\tChicago\t\tdistant\nR\t2\t0.729 0.745 0.948 1.0\tL\tTHE MARKETS\tEast Liberty\t\t\n\t\tEAST LIBERTY\tCATTLE\tBest\t$5.00 @ 5.25\t\tb/s\t1\n\t\tEAST LIBERTY\tCATTLE\tMedium\t4.50 @ 4.75\t\tb/s\t1\n\t\tEAST LIBERTY\tHOGS\tYorkers\t6.60 @ 6.80\t\tb/s\t1\n\t\tEAST LIBERTY\tHOGS\tPhiladelphias\t6.25 @ 5.00\t\tb/s\t1\n\t\tEAST LIBERTY\tSHEEP\tBest\t4.75 @ 5.00\t\tb/s\t1\n\t\tEAST LIBERTY\tSHEEP\tMedium\t4.00 @ 4.50\t\tb/s\t1",
+ "usage": {
+  "prompt_tokens": 7338,
+  "completion_tokens": 5734,
+  "total_tokens": 13072,
+  "cost": 0.00717975,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 729,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00717975,
+   "upstream_inference_prompt_cost": 0.00201915,
+   "upstream_inference_completions_cost": 0.0051606
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5116,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 128.26,
+ "cost": 0.00717975,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn84038485_18760928e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

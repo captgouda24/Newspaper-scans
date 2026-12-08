@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.10 0.30 0.90 0.40\tL\tMARKETS TODAY\t<TAB>\t<TAB>TODAY\t<TAB>MARKETS TODAY:— Oats, 13 cts; wheat, 30 cts. to 40 cts; barley 10 cts. to 18 cts.\t<TAB>\n\t<TAB>\t<TAB>Oats\t<TAB>\t<TAB>13 cts\t<TAB>\t<TAB>u\t<TAB>1\n\t<TAB>\t<TAB>wheat\t<TAB>\t<TAB>30 cts. to 40 cts\t<TAB>\t<TAB>u\t<TAB>1\n\t<TAB>\t<TAB>barley\t<TAB>\t<TAB>10 cts. to 18 cts\t<TAB>\t<TAB>u\t<TAB>1",
+ "usage": {
+  "prompt_tokens": 2060,
+  "completion_tokens": 2756,
+  "total_tokens": 4816,
+  "cost": 0.00291765,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 723,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00291765,
+   "upstream_inference_prompt_cost": 0.00043725,
+   "upstream_inference_completions_cost": 0.0024804
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2549,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 63.94,
+ "cost": 0.00291765,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn87057928_18951017e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

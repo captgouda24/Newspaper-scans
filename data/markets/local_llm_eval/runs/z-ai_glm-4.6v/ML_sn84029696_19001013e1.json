@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.20 0.45 0.35 0.60\tL\tWichita Grain\tWichita\t1900-10-13\t\t\n\t\tWheat\tNov\t77½ 77½ 76¾ 76¾ 77½½\t\tu\t1\n\t\tWheat\tDec\t77½ 77½ 77½ 77½ 78½½\t\tu\t1\n\t\tCorn\tNov\t87½ 87½ 87½ 87½ 87½½\t\tu\t1\n\t\tCorn\tDec\t87½ 87½ 87½ 87½ 87½½\t\tu\t1\n\t\tOats\tNov\t22½ 22½ 22½ 22½ 22½\t\tu\t1\n\t\tOats\tDec\t24½ 24½ 24½ 24½ 24½\t\tu\t1\n\t\tWheat\tDecember\t78½\t\tu\t1\n\t\tCorn\tDecember\t38½\t\tu\t1\nR\t2\t0.62 0.62 0.35 0.80\tL\tWichita Live Stock\tWichita\t1900-10-13\t\t\n\t\tHogs\t123 head sold\t4.65 @ 5.02½\t\tu\t1\n\t\tCattle\t\t4.65 @ 5.02½\t\tu\t1\n\t\tBeeves\t\t4.59 @ 5.95\t\tu\t1\n\t\tCows and Heifers\t\t2.93 @ 4.65\t\tu\t1\n\t\tStockers & Feeders\t\t2.51 @ 4.50\t\tu\t1\n\t\tTexas Fed Beeves\t\t4.10 @ 4.50\t\tu\t1\n\t\tHogs\t\t5.10 @ 5.50\t\tu\t1\nR\t2\t0.15 0.15 0.35 0.35\tD\tKansas City\tKansas City\t1900-10-13\tdistant: true\n\t\tCattle\tHeavy\t4.09 3.60\t\tu\t1\n\t\tHogs\tChoice to heavy\t5.15 3.72\t\tu\t1\n\t\tWheat\tNo. 2 hard\t60@65\tper bu\tu\t1\n\t\tCorn\tNo. 2 Mixed\t38 38\tper bu\tu\t1\n\t\tOats\tNo. 2\t25½ 26\tper bu\tu\t1\n\t\tHay\tChoice timothy\t8.00 7.50\tper ton\tu\t1\n\t\tButter\tChoice prairie\t18 17\tper lb\tu\t1\n\t\tEggs\t\t14½ 13\tper doz\tu\t1\nR\t2\t0.35 0.35 0.35 0.45\tD\tChicago\tChicago\t1900-10-13\tdistant: true\n\t\tWheat\tNo. 2 hard\t75 @ 75\tper bu\tu\t1\n\t\tCorn\tNo. 2\t41 @ 41½\tper bu\tu\t1\n\t\tOats\tNo. 2\t22½ @ 22½\tper bu\tu\t1\nR\t2\t0.45 0.45 0.35 0.55\tD\tSt. Louis Live Stock\tSt. Louis\t1900-10-13\tdistant: true\n\t\tBeeves\t\t4.09 5.80\t\tu\t1\n\t\tStockers & Feeders\t\t2.40 4.75\t\tu\t1\n\t\tSouthern Steers\t\t2.40 4.75\t\tu\t1\nR\t2\t0.55 0.55 0.35 0.65\tD\tCotton\tUplands, Gulf\t1900-10-13\tdistant: true\n\t\tLiverpool\t\t6 11-32½\tper lb\tu\t1\n\t\tNew York\t\t11½ 11½\tper lb\tu\t1\n\t\tGalveston\t\t100\tper bale\tu\t1",
+ "usage": {
+  "prompt_tokens": 1951,
+  "completion_tokens": 7562,
+  "total_tokens": 9513,
+  "cost": 0.00720985,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 725,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00720985,
+   "upstream_inference_prompt_cost": 0.00040405,
+   "upstream_inference_completions_cost": 0.0068058
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6672,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 165.09,
+ "cost": 0.00720985,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn84029696_19001013e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

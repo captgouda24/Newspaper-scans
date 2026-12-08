@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t2\nR\t2\t0.82 0.71 0.99 0.83\tD\tOMAHA.\t Omaha\nR\t2\t0.82 0.83 0.99 0.86\tD\tNEW YORK.\tNew York\nR\t2\t0.82 0.87 0.99 0.90\tD\tCHICAGO.\tChicago\nR\t2\t0.82 0.91 0.99 0.94\tD\tST. LOUIS.\tSt. Louis\nR\t2\t0.82 0.94 0.99 0.96\tD\tKANSAS CITY.\tKansas City\nN\tUnder the single heading \"THE MARKETS.\" all five sub-headings (Omaha, New York, Chicago, St. Louis, Kansas City) are big-city markets, hence recorded as distant; no local/home market report appears in this issue.",
+ "usage": {
+  "prompt_tokens": 1794,
+  "completion_tokens": 5139,
+  "total_tokens": 6933,
+  "cost": 0.00700941,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00700941,
+   "upstream_inference_prompt_cost": 7.176e-05,
+   "upstream_inference_completions_cost": 0.00693765
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4918,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Near AI",
+ "finish": "stop",
+ "seconds": 24.3,
+ "cost": 0.00700941,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn94056415_18881026e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

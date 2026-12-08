@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.311 0.661 0.464 0.967\tL\tOWOSSO CITY MARKET.\tCorrected Weekly\n\t\tPatent Flour per bbl.\t$ 7 50\tper bbl.\tu\t\n\t\tFlour per bbl.\t6 50\tper bbl.\tu\t\n\t\tMeal, fine bolted, per 100 lb.\t1 50\tper 100 lb.\tu\t\n\t\tMeal, coarse,\t1 25\tper lb.\tu\t\n\t\tBran per 100 lb.\t75\tper 100 lb.\tu\t\n\t\tFeed per 100 lb.\t1 00\tper 100 lb.\tu\t\n\t\tWheat No. 1,\t1 00\tper ton\tu\n\t\tCorn,\t50\tper ton\tu\n\t\tCorn in ear,\t20 to 25\tper ton\tu\n\t\tOats,\t1 25 to 1 40\tper ton\tu\n\t\tBarley per 100 lb.,\t1 25 to 1 40\tper 100 lb.\tu\n\t\tPotatoes,\t2 00\tper ton\tu\n\t\tWhite Beans,\t1 00\tper ton\tu\n\t\tApples, green, per bbl.,\t1 00\tper bbl.\tu\n\t\tOnions,\t1 00\tper bbl.\tu\n\t\tButter,\t10\tper lb.\tu\n\t\tCheese, dairy,\t10\tper lb.\tu\n\t\tLard,\t14\tper lb.\tu\n\t\tHoney,\t14\tper lb.\tu\n\t\tEggs, fresh,\t15\tper dozen\tu\n\t\tBees wax,\t15\tper lb.\tu\n\t\tTallow,\t30 to 35\tper ton\tu\n\t\tWool,\t8 00 to 10 00\tper ton\tu\nN\tNo\nP\t2\nR\t2\t0.311 0.661 0.464 0.967\tD\tDETROIT MARKETS.\t\n\t\tAPPLES-peel\t$2 01\tper bu\t\n\t\tfine table varieties., per bu.\t2 50\tper bu\t\n\t\tGOOD unsorted, per bu.\t1 75\tper bu\t\n\t\tBUTTER-best grades., per bu.\t2 20\tper bu\t\n\t\tCHEESE-whole and Michigan, per bu\t6 25\tper bu\t\n\t\tClover-seed Prime.\t6 25\tper bu\t\nN\tNo",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1494,
+  "completion_tokens": 639
+ },
+ "finish": "stop",
+ "seconds": 103.2,
+ "ttft_s": 4.9,
+ "prefill_tok_s": 307.9,
+ "decode_tok_s": 6.49,
+ "cost": 0,
+ "model": "google/gemma-4-E2B-it",
+ "id": "ML_sn2003060105_18810826e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   781,
+   1408
+  ],
+  [
+   562,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 6.54,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 280,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.2
+ }
+}

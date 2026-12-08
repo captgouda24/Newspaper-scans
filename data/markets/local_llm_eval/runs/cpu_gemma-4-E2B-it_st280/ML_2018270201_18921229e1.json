@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.171 0.475 0.359 0.765\tL\tHARRISON MARKET.\tHarrison\t\nN\tmost images",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1492,
+  "completion_tokens": 48
+ },
+ "finish": "stop",
+ "seconds": 12.1,
+ "ttft_s": 4.8,
+ "prefill_tok_s": 312.9,
+ "decode_tok_s": 6.38,
+ "cost": 0,
+ "model": "google/gemma-4-E2B-it",
+ "id": "ML_2018270201_18921229e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   658,
+   1500
+  ],
+  [
+   581,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 6.44,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 280,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.2
+ }
+}

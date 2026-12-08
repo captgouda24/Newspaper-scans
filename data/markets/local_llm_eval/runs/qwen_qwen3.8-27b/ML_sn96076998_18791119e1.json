@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t3 3 3\nR\t3\t0.41 0.55 0.55 0.62\tD\tNEW YORK.\tNew York\t\t\nR\t3\t0.41 0.62 0.55 0.72\tD\tCHICAGO.\tChicago\t\t\nR\t3\t0.41 0.72 0.55 0.78\tD\tMILWAUKEE.\tMilwaukee\t\t\nR\t3\t0.41 0.78 0.55 0.85\tD\tST. LOUIS.\tSt. Louis\t\t\nR\t3\t0.41 0.85 0.55 0.90\tD\tCINCINNATI.\tCincinnati\t\t\nR\t3\t0.41 0.90 0.55 0.93\tD\tTOLEDO.\tToledo\t\t\nR\t3\t0.41 0.93 0.55 0.96\tD\tDETROIT.\tDetroit\t\t\nR\t3\t0.41 0.96 0.55 1.00\tD\tEAST LIBERTY, PA.\tEast Liberty, Pa.\t\t\nN\tThe \"THE MARKETS.\" column is a roundup of named big-city markets (New York, Chicago, Milwaukee, St. Louis, Cincinnati, Toledo, Detroit) plus a stock-yard report for East Liberty, Pa.; none is headed as the paper's own town or \"Local/Home Markets\", so all are recorded as distant with no rows.",
+ "usage": {
+  "prompt_tokens": 3464,
+  "completion_tokens": 9609,
+  "total_tokens": 13073,
+  "cost": 0.02223926,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02223926,
+   "upstream_inference_prompt_cost": 0.00013856,
+   "upstream_inference_completions_cost": 0.0221007
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5961,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Modal",
+ "finish": "stop",
+ "seconds": 42.34,
+ "cost": 0.02223926,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn96076998_18791119e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

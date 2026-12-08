@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t3\nR\t3\t0.49 0.79 0.59 0.88\tD\tTOLEDO MARKET REPORT.\tToledo\t\t\t\nR\t3\t0.49 0.88 0.59 0.95\tD\tCHICAGO MARKETS.\tChicago\t\t\t\nR\t3\t0.49 0.95 0.59 0.99\tD\tST. LOUIS MARKETS.\tSt. Louis\t\t\t\nN\tOnly distant big-city market reports appear on this page (Toledo, Chicago, St. Louis), so all are recorded as distant with no rows; no local market report present. The \"TOLEDO MARKET REPORT. CORRECTED WEEKLY.\" block is treated as distant because Toledo is a listed big city (the \"corrected weekly\" note is a frequency line, not a local dealer's \"corrected weekly by...\" report).",
+ "usage": {
+  "prompt_tokens": 2316,
+  "completion_tokens": 13805,
+  "total_tokens": 16121,
+  "cost": 0.02719676,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02719676,
+   "upstream_inference_prompt_cost": 0.00013896,
+   "upstream_inference_completions_cost": 0.0270578
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 13604,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Wafer",
+ "finish": "stop",
+ "seconds": 26.8,
+ "cost": 0.02719676,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn87058333_18720321e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

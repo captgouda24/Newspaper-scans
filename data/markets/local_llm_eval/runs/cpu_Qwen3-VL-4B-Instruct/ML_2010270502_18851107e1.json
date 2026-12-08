@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.761 0.603 0.932 0.883\tD\tNORTH PLATTE MARKETS.\tNorth Platte\tCorrected Weekly\t\t\n\t\tFEED.\t\t\n\t\tCorn, per cwt.\t85@90\t?\t?\t?\t1\n\t\tOats, “\t115@1.10\t?\t?\t?\t1\n\t\tChopped Feed, per cwt.\t1.10\t?\t?\t?\t1\n\t\tBrans, “\t85@1.00\t?\t?\t?\t1\n\t\tFLOUR.\t\t\n\t\tSunbeam\t3.50\t?\t?\t?\t1\n\t\tOther Nebraska brands\t2.00@3.50\t?\t?\t?\t1\n\t\tMinneapolis\t4.00\t?\t?\t?\t1\n\t\tPRODUCE.\t\t\n\t\tBUTTER—Fair\t20\t?\t?\t?\t1\n\t\tCreamery\t25\t?\t?\t?\t1\n\t\tCreamery, per box\t50\t?\t?\t?\t1\n\t\tEggs, per dozen\t25\t?\t?\t?\t1\n\t\tPotatoes, per bushel\t50\t?\t?\t?\t1\n\t\tBeans, per bushel\t2.25\t?\t?\t?\t1\n\t\tCabbage, per lb.\t03\t?\t?\t?\t1\n\t\tPOULTRY.\t\t\n\t\tSpring Chickens\t25 to 40c\t?\t?\t?\t1\nN\tNote: \"North Platte\" is a city in Nebraska, not a local market town; OCR detected city name as distant hint. No local market report found.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1893,
+  "completion_tokens": 417
+ },
+ "finish": "stop",
+ "seconds": 185.0,
+ "ttft_s": 69.5,
+ "prefill_tok_s": 27.3,
+ "decode_tok_s": 3.6,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-4B-Instruct",
+ "id": "ML_2010270502_18851107e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   698,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 9.3,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.1
+ }
+}

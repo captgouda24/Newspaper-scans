@@ -1,0 +1,64 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.29 0.44 0.57 0.70\tL\tCHICAGO MARKET.\tChicago, Oct. 15.\t\t\n\t\tWHEAT\tNo. 51\t51¢\tper bu\tu\t1\n\t\tWHEAT\tNo. 51\t51¢\tper bu\tu\t1\n\t\tWHEAT\tNo. 51\t51¢\tper bu\tu\t1\n\t\tWHEAT\tNo. 51\t51¢\tper bu\tu\t1\n\t\tWHEAT\tNo. 51\t51¢\tper bu\tu\t1\n\t\tWHEAT\tNo. 51\t5",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 3430,
+  "completion_tokens": 160
+ },
+ "finish": "loop",
+ "seconds": 47.8,
+ "ttft_s": 22.8,
+ "prefill_tok_s": 150.3,
+ "decode_tok_s": 6.37,
+ "cost": 0,
+ "model": "google/gemma-4-E2B-it",
+ "id": "ML_sn82014635_18941016e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   953,
+   1153
+  ],
+  [
+   728,
+   1500
+  ],
+  [
+   776,
+   1416
+  ],
+  [
+   523,
+   1373
+  ],
+  [
+   320,
+   1500
+  ],
+  [
+   494,
+   1500
+  ],
+  [
+   710,
+   1077
+  ],
+  [
+   710,
+   1010
+  ]
+ ],
+ "rss_peak_gb": 7.1,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 280,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.2
+ }
+}

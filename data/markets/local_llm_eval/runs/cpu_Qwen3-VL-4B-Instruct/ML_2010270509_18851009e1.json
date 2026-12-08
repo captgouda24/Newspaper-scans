@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "text": "P\t1 3\nR\t1\t0.001 0.807 0.187 1.0\tL\tMARKET REPORT.\tFremont, Elkhorn & Mo. Valley\tOct. 9, 1885\t\tNote: Heading \"MARKET REPORT\" with \"Fremont, Elkhorn & Mo. Valley\" implies local markets in these towns.\n\t\tWheat\t\t$ 40\tper bu\tu\t1\n\t\tRye\t\t30\tper bu\tu\t1\n\t\tOats\t\t20\tper bu\tu\t1\n\t\tCorn\t\t30\tper bu\tu\t1\n\t\tBarley\t\t25@30\tper bu\tu\t1\n\t\tPotatoes\t\t25\tper bu\tu\t1\n\t\tOnions\t\t1.00\tper bu\tu\t1\n\t\tButter\t\t10\tper bu\tu\t1\n\t\tEggs\t\t08\tper bu\tu\t1\n\t\tFLOUR\t\t2.00@3.25\tper bu\tu\t1\n\t\tHay\t\t2.50\tper bu\tu\t1\n\t\tGreen hides\t\t03\tper bu\tu\t1\n\t\tDry hides\t\t08\tper bu\tu\t1\n\t\tPeanuts\t\t25\tper bu\tu\t1\n\t\tDressed Hogs\t\t25\tper bu\tu\t1\nR\t3\t0.019 0.139 0.196 0.43\tL\tTWO PAPERS FOR THE PRICE OF ONE.\tO'Neill\tOct. 9, 1885\t\tNote: \"O'Neill\" is a town in Nebraska, likely local.\n\t\tRye\t\t25 cts.\tper lb\tu\t1\n\t\tOats\t\t16 cts.\tper lb\tu\t1\n\t\tEggs\t\t10 cts.\tper lb\tu\t1\n\t\tWheat\t\t40 cts.\tper lb\tu\t1\n\t\tFat steers\t\t$3.00\tper head\tu\t1\n\t\tButter\t\t12 1/2 cts.\tper lb\tu\t1\n\t\tHogs\t\t$2.50 and $2.75\tper head\tu\t1\n\t\tFat cows\t\t$2.50 and $2.60\tper head\tu\t1\n\t\t'Errs to ye.\t\tper head\tu\t1\nN\tNo distant markets reported.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 2222,
+  "completion_tokens": 570
+ },
+ "finish": "stop",
+ "seconds": 166.0,
+ "ttft_s": 15.3,
+ "prefill_tok_s": 145.1,
+ "decode_tok_s": 3.78,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-4B-Instruct",
+ "id": "ML_2010270509_18851009e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   620,
+   911
+  ],
+  [
+   591,
+   1362
+  ]
+ ],
+ "rss_peak_gb": 10.38,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.1
+ }
+}

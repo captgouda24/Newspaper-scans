@@ -1,0 +1,52 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.689 0.068 0.986 0.553\tD\tCHICAGO LIVE STOCK MARKET\tChicago\tOct. 16.\t\n\t\tCATTLE\t\t$4.80@8.40\tper steer\tb\t1\n\t\tsteers\t\t$4.25@6.75\tper steer\tb\t1\n\t\tstockers\t\t$3.20@5.75\tper cow\tb\t1\n\t\tcows\t\t$5.50@9.50\tper cow\tb\t1\n\t\theifers\t\t$2.20@6.20\tper heifer\tb\t1\n\t\tHOGS\tLight\t$5.95@6.70\tper mixed\tb\t1\n\t\tHOGS\theavy\t$6.00@6.75\tper mixed\tb\t1\n\t\trough\t$6.00@6.20\tper mixed\tb\t1\n\t\tgod to choice heavy\t$6.20@6.75\tper pigs\tb\t1\n\t\tpigs\t\t$3.75@6.00\tper bulk\tb\t1\n\t\tsales\t\t$6.35@6.70\tper pigs\tb\t1\n\t\tSHEEP\testimated\t$2.20@4.00\twestern\tb\t1\n\t\tyearlings\t\t$3.70@4.50\tnative\tb\t1\n\t\tlambs\t\t$4.00@6.00\twestern lambs\tb\t1\n\t\t$4.00@\tper lambs\tb\t1\nN\t\nP\t1\nR\t1\t0.83 0.47 0.99 0.8\tD\tTOPEKA GRAIN MARKET\tTopoka\tOct. 16.\t\n\t\tKAFFIR CORN\t-Per cwt., $1.25@1.30\tper cwt\tb\t1\n\t\tWHEAT\t-85@90c\tper cwt\tb\t1\n\t\tOATS\t-40@45c\tper cwt\tb\t1\n\t\tCORN\t-65c\tper cwt\tb\t1\nN",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 3856,
+  "completion_tokens": 527
+ },
+ "finish": "stop",
+ "seconds": 119.9,
+ "ttft_s": 35.9,
+ "prefill_tok_s": 107.3,
+ "decode_tok_s": 6.26,
+ "cost": 0,
+ "model": "google/gemma-4-E2B-it",
+ "id": "ML_sn82016014_19111016e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   685,
+   965
+  ],
+  [
+   762,
+   1442
+  ],
+  [
+   628,
+   1500
+  ],
+  [
+   731,
+   900
+  ],
+  [
+   900,
+   522
+  ]
+ ],
+ "rss_peak_gb": 7.56,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 560,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.4
+ }
+}

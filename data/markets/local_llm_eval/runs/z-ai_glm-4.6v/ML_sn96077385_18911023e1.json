@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t6\nR\t6\t0.193 0.481 0.374 0.7\tD\tTHE MARKETS.\tChicago\tOct. 30.\t\tChicago is a big city (distant market)\nR\t6\t0.193 0.7 0.374 0.85\tD\tNew York.\tNew York\tOct. 30.\t\tNew York is a big city (distant market)\nR\t6\t0.193 0.85 0.374 1.0\tD\tDetroit.\tDetroit\tOct. 30.\t\tDetroit is a big city (distant market)",
+ "usage": {
+  "prompt_tokens": 1523,
+  "completion_tokens": 2789,
+  "total_tokens": 4312,
+  "cost": 0.00278525,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 727,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00278525,
+   "upstream_inference_prompt_cost": 0.00027515,
+   "upstream_inference_completions_cost": 0.0025101
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2638,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 69.04,
+ "cost": 0.00278525,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn96077385_18911023e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

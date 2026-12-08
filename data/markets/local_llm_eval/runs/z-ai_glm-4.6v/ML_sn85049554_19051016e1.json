@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2 3 4 5 6 7 8\nR\t1\t0.13 0.703 0.281 0.986\tD\tPeoria Grain, St. Louis Grain, Kansas City Grain, New York Produce, Liverpool Grain, The Money Market, New York Exchange\tPeoria, St. Louis, Kansas City, New York, Liverpool\tOct. 16\t\t\nR\t2\t0.132 0.416 0.28 0.65\tD\tChicago Produce\tChicago\tOct. 16\t\t\nR\t4\t0.361 0.271 0.63 0.704\tD\tKansas City Livestock, Chicago Livestock, Omaha Livestock, St. Louis Livestock\tKansas City, Chicago, Omaha, St. Louis\tOct. 16\t\t\nR\t6\t0.13 0.03 0.26 0.47\tD\tChicago Grain, Chicago Produce\tChicago\tOct. 16\t\t\nR\t8\t0.35 0.4 0.49 0.81\tD\tChicago Livestock\tChicago\tOct. 16",
+ "usage": {
+  "prompt_tokens": 10197,
+  "completion_tokens": 2572,
+  "total_tokens": 12769,
+  "cost": 0.0053729,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0053729,
+   "upstream_inference_prompt_cost": 0.0030581,
+   "upstream_inference_completions_cost": 0.0023148
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2315,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 42.55,
+ "cost": 0.0053729,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn85049554_19051016e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

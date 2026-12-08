@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 2\nN\tImages show store retail/wholesale price lists (coffee, sugar, flour, etc.), not local or distant market reports.",
+ "usage": {
+  "prompt_tokens": 2055,
+  "completion_tokens": 575,
+  "total_tokens": 2630,
+  "cost": 0.000952,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 728,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000952,
+   "upstream_inference_prompt_cost": 0.0004345,
+   "upstream_inference_completions_cost": 0.0005175
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 536,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 13.3,
+ "cost": 0.000952,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn85032573_18750311e1_R",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

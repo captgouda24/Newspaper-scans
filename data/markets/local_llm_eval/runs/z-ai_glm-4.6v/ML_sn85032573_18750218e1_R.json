@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.52 0.04 0.665 0.98\tL\tGRAIN, ETC.\t\theading does not include town name, but appears to be a dealer's buying list for grain\n\tWheat\tFall\t1 00\tper bu\tu\t1\n\tCorn\tper bushel\t1 15\tper bu\tu\t1\n\tOats\t\t75\tper bu\tu\t1\n\tHay\tper ton\t4 80\tper ton\tu\t1\nR\t2\t0.52 0.04 0.665 0.98\tL\tCATTLE—WHOLESALS.\t\theading does not include town name, but appears to be a dealer's buying list for cattle\n\tBeef cattle\tgross\t2 50@4 00\tper head\tu\t1\n\tPork\tlive\t3 50@4 00\tper head\tu\t1\n\tSheep\t\t2 00@4 00\tper head\tu\t1\n\tVeal calf\teach\t5 00@7 00\tper head\tu\t1\nR\t2\t0.52 0.04 0.665 0.98\tL\tCOUNTRY PRODUCE, MEATS, FOWL, AND FRESH FISH.\t\theading does not include town name, but appears to be a dealer's buying list for country produce\n\tApples\t\t1 50@2 00\tper bu\tu\t1\n\tTapsu\t\t75 1 05\tper bu\tu\t1\n\tButter\t\t40 65\tper lb\tu\t1\n\tCabbage\tper head\t12½\tper head\tu\t1\n\tNew Potatoes\tper bushel\t1 05\tper bu\tu\t1\n\tSpring Chickens\tper dozen\t1 50@2 05\tper dozen\tu\t1\nN\theadings for market reports do not include town names; assumed local as dealer's buying lists",
+ "usage": {
+  "prompt_tokens": 2537,
+  "completion_tokens": 7465,
+  "total_tokens": 10002,
+  "cost": 0.00729785,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 727,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00729785,
+   "upstream_inference_prompt_cost": 0.00057935,
+   "upstream_inference_completions_cost": 0.0067185
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7033,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 164.76,
+ "cost": 0.00729785,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn85032573_18750218e1_R",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

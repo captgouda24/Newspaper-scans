@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t3 3 4 4 4 4 4 4 4\nR\t3\t0.25 0.69 0.39 0.75\tL\tEATON MARKETS.\tEaton\t\t\n\t\tPRODUCE\tButter\t\t25\tper lb\tb\t1\n\t\tPRODUCE\tButter\t\t30\tper lb\ts\t1\n\t\tPRODUCE\tPotatoes\t\t1 00\tper bus\tb\t1\n\t\tPRODUCE\tPotatoes\t\t1 25\tper bus\ts\t1\n\t\tPRODUCE\tEggs\t\t10\tper doz\tb\t1\n\t\tPRODUCE\tEggs\t\t12\tper doz\ts\t1\n\t\tPRODUCE\tLard\t\t14\tper lb\tb\t1\n\t\tPRODUCE\tLard\t\t16\tper lb\ts\t1\n\t\tPRODUCE\tFlour\t\t5 50\tper bbl\ts\t1\n\t\tPRODUCE\tOnions\t\t1 50\tper bus\tb\t1\n\t\tPRODUCE\tOnions\t\t2 00\tper bus\ts\t1\n\t\tPRODUCE\tBacon, Clear Sides.\t\t11\t\tb\t1\n\t\tPRODUCE\tBacon, Clear Sides.\t\t12\t\ts\t1\n\t\tPRODUCE\tShoulders.\t\t9 1-2\t\tb\t1\n\t\tPRODUCE\tShoulders.\t\t11\t\ts\t1\n\t\tGRAIN\tWheat\t\t1 15\tper bus\tu\t1\n\t\tGRAIN\tCorn\t\t65\tper bus\tu\t1\n\t\tGRAIN\tBarley\t\t1 35\tper bus\tu\t1\n\t\tGRAIN\tOats\t\t55\tper bus\tu\t1\n\t\tGRAIN\tRye\t\t90\tper bus\tu\t1\n\t\tGRAIN\tTimothy-seed\t\t2 00\tper bus\tu\t1\n\t\tGRAIN\tFlax-seed\t\t1 50\tper bus\tu\t1\nR\t4\t0.48 0.03 0.64 0.65\tD\tFINANCE AND TRADE. Weekly Review of the Chicago Market.\tChicago\t\t\nR\t4\t0.48 0.655 0.64 0.725\tD\tNEW YORK.\tNew York\t\t\nR\t4\t0.48 0.72 0.64 0.775\tD\tST. LOUIS.\tSt. Louis\t\t\nR\t4\t0.48 0.76 0.64 0.80\tD\tMILWAUKEE.\tMilwaukee\t\t\nR\t4\t0.48 0.79 0.64 0.82\tD\tCINCINNATI.\tCincinnati\t\t\nR\t4\t0.48 0.80 0.64 0.825\tD\tTOLEDO.\tToledo\t\t\nR\t4\t0.48 0.82 0.64 0.85\tD\tDETROIT.\tDetroit\t\t\nR\t4\t0.48 0.84 0.64 0.86\tD\tCLEVELAND.\tCleveland\t\t\nN\tImage 2 is a grocery store advertisement (John Lander, Eaton) stating the highest price in cash or trade is paid for country produce but listing no actual prices; not a market report, skipped. The \"Finance and Trade\" weekly review and the \"Telegraphic Market Reports\" (New York, St. Louis, Milwaukee, Cincinnati, Toledo, Detroit, Cleveland) are big-city distant markets, recorded note-only. Eaton Markets is the paper's own town market and is transcribed as local.",
+ "usage": {
+  "prompt_tokens": 6515,
+  "completion_tokens": 9644,
+  "total_tokens": 16159,
+  "cost": 0.01929314,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01929314,
+   "upstream_inference_prompt_cost": 0.0003909,
+   "upstream_inference_completions_cost": 0.01890224
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8805,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Wafer",
+ "finish": "stop",
+ "seconds": 19.54,
+ "cost": 0.01929314,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn88077272_18750520e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

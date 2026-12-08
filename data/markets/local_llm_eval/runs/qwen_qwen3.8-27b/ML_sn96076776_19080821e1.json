@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t5\nR\t5\t0.33 0.04 0.50 0.19\tL\tClio Market Report.\tClio\t\t\n\tBuckwheat\t\t1 85\tper hundred\tu\t1\n\tWheat\t\t88\t\tu\t1\n\tOats\t\t45\t\tu\t1\n\tRye\t\t70\t\tu\t1\n\tBarley\t\t1 25\tper cwt\tu\t1\n\tBeans\t\t2 00\t\tu\t1\n\tHay\t\t8 00\t\tu\t1\n\tCorn, shelled\t\t80\t\tu\t1\n\tEar Corn\t\t35\t\tu\t1\n\tPotatoes\t\t.50\t\tu\t1\n\tPork, dressed\t\t07\t\tu\t1\n\tVeal, dressed\t\t07\t\tu\t1\n\tVeal, alive\t\t4 to 6\t\tu\t1\n\tBeef, dressed\t\t6 to 8c\t\tu\t1\n\tHens, alive\t\t07\t\tu\t1\n\tRoosters, spring\t\t07\t\tu\t1\n\tRoosters, old\t\t07\t\tu\t1\n\tSpring Chickens\t\t08\t\tu\t1\n\tTurkeys, dressed\t\t15\t\tu\t1\n\tPork, alive\t\t5c\t\tu\t1\n\tBeef, alive\t\t2½ to 5c\t\tu\t1\n\tButter\t\t22\t\tu\t1\n\tEggs\t\t18\t\tu\t1\nN\tLine \"Hens, picked\" printed with no price, so omitted.\n\n",
+ "usage": {
+  "prompt_tokens": 1937,
+  "completion_tokens": 2659,
+  "total_tokens": 4596,
+  "cost": 0.0055117,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0055117,
+   "upstream_inference_prompt_cost": 0.0001937,
+   "upstream_inference_completions_cost": 0.005318
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2286,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "River",
+ "finish": "stop",
+ "seconds": 13.77,
+ "cost": 0.0055117,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn96076776_19080821e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

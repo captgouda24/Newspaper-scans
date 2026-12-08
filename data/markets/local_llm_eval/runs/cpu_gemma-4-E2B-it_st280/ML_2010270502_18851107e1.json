@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "text": "P\t1\nR\t1\t0.761 0.603 0.932 0.883\tD\tCOOK STOVES!\tN\n\tOats\t\t85@90\tper cwt\tu\t1\n\tChopped Feed\t\t115@1.10\tper cwt\tu\t1\n\tShorts\t\t1.10\tper cwt\tu\t1\n\tBran\t\t85@100\tper cwt\tu\t1\n\tButter\t\t20\tper box\tu\t1\n\tCreamery\t\t25\tper box\tu\t1\n\tEggs\t\t50\tper dozen\tu\t1\n\tPotatoes\t\t35\tper box\tu\t1\n\tBeans\t\t2.35\tper bushel\tu\t1\n\tCabbage\t\t08\tper lb\tu\t1\n\tSpring Chickens\t\t25 to 40c\t\tu\t1\n\tN\tNo local market reports found.",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 1158,
+  "completion_tokens": 239
+ },
+ "finish": "stop",
+ "seconds": 39.7,
+ "ttft_s": 3.2,
+ "prefill_tok_s": 358.7,
+ "decode_tok_s": 6.53,
+ "cost": 0,
+ "model": "google/gemma-4-E2B-it",
+ "id": "ML_2010270502_18851107e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   698,
+   1500
+  ]
+ ],
+ "rss_peak_gb": 6.22,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": 280,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.2
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t1 8\nR\t1\t0.65 0.74 0.76 0.91\tD\tDAILY MARKET REPORT.\tKansas City, Chicago, St. Louis\t\t\nR\t8\t0.50 0.85 0.65 0.96\tL\tLocal Markets\t\t\t\n\t\tLocal Markets\tEggs\tcash\t12c\t\tu\t1\n\t\tLocal Markets\tHens\t\t12c\tper lb\tu\t1\n\t\tLocal Markets\tRoosters\t\t6c\tper lb\tu\t1\n\t\tLocal Markets\tDucks\t\t10c\tper lb\tu\t1\n\t\tLocal Markets\tButter\t\t20c\tper lb\tu\t1\n\t\tLocal Markets\tLard\t\t11c\tper lb\tu\t1\n\t\tLocal Markets\tCorn\t\t40c\tper bushel\tu\t1\n\t\tLocal Markets\tOats\t\t27c\tper bushel\tu\t1\n\t\tLocal Markets\tWheat\t\t75c\tper bushel\tu\t1\n\t\tLocal Markets\tPotatoes\t\t$1.10\tper bushel\tu\t1\n\t\tLocal Markets\tApples\t\t75c\tper bushel\tu\t1\nR\t8\t0.65 0.87 0.80 0.96\tL\tSt. Joseph Market\tSt. Joseph\tApril 19\t\t\n\t\tSt. Joseph Market\tCattle\tsteers\t$4.50 @ 6.25\t\tu\t1\n\t\tSt. Joseph Market\tCattle\tcows and heifers\t$3.50 @ 6.00\t\tu\t1\n\t\tSt. Joseph Market\tCattle\tcalves\t$3.50 @ 7.00\t\tu\t1\n\t\tSt. Joseph Market\tHogs\ttop\t$6.35\t\tu\t1\n\t\tSt. Joseph Market\tHogs\tbulk of sales\t$6.05 @ 6.25\t\tu\t1\n\t\tSt. Joseph Market\tSheep and lamb\tlambs\t$4.50 @ 6.00\t\tu\t1\nN\tPage 1 \"DAILY MARKET REPORT.\" covers only big cities (Kansas City, Chicago, St. Louis) so it is recorded as distant with no rows. Page 8 \"Local Markets\" has no printed date or place; treated as the paper's own town. \"St. Joseph Market\" recorded as local because it is a stock-yard report (cattle/hogs/sheep receipts) for St. Joseph, a stock-yard town in the paper's region. Baseball score tables (page 1) and the spring-chorus program / ball score (page 8) are not market reports and were skipped.",
+ "usage": {
+  "prompt_tokens": 3375,
+  "completion_tokens": 11498,
+  "total_tokens": 14873,
+  "cost": 0.017922,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.017922,
+   "upstream_inference_prompt_cost": 0.000675,
+   "upstream_inference_completions_cost": 0.017247
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10894,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Reka",
+ "finish": "stop",
+ "seconds": 52.44,
+ "cost": 0.017922,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn94056446_19110421e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

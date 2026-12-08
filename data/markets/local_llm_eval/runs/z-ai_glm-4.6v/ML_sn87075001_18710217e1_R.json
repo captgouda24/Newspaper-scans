@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3 4\nR\t3\t0.041 0.359 0.187 0.652\tL\thome markets\t\t\tCorrected Wednesday\tWe have no change to note in the home markets. Butter is retailing at 20 cents per pound; eggs at 20 cents per dozen; wheat is worth $1.10 at the mills. Flour $6.50 a barrel and $1.75 a sack; corn is not to be had at any price, and potatoes are retailing at $1 a bushel, or 30 cents a peck. Groceries, Pork and Beef are at the old prices.\n\tButter\t\t20 cents\tper pound\tu\t1\n\tEggs\t\t20 cents\tper dozen\tu\t1\n\tWheat\t\t$1.10\tat the mills\tu\t1\n\tFlour\t\t$6.50 a barrel and $1.75 a sack\t\tu\t1\n\tCorn\t\tnot at any price\t\tu\t1\n\tPotatoes\t$1 a bushel, or 30 cents a peck\t\tu\t1\nR\t4\t0.371 0.638 0.522 0.7\tD\tNEW YORK\tNew York\t\t\tdistant: true\nR\t4\t0.371 0.7 0.522 0.8\tD\tCHICAGO\tChicago\t\t\tdistant: true\nR\t4\t0.371 0.8 0.522 0.9\tD\tCINCINNATI\tCincinnati\t\t\tdistant: true\nR\t4\t0.371 0.9 0.522 0.95\tD\tST. LOUIS\tSt. Louis\t\t\tdistant: true\nR\t4\t0.371 0.95 0.522 0.993\tD\tMILWAUKEE\tMilwaukee\t\t\tdistant: true",
+ "usage": {
+  "prompt_tokens": 2975,
+  "completion_tokens": 6108,
+  "total_tokens": 9083,
+  "cost": 0.00620795,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 727,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00620795,
+   "upstream_inference_prompt_cost": 0.00071075,
+   "upstream_inference_completions_cost": 0.0054972
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5688,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 144.62,
+ "cost": 0.00620795,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn87075001_18710217e1_R",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

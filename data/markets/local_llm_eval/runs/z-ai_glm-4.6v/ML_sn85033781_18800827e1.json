@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t1 2\nR\t1\t0.486 0.723 0.667 0.94\tL\tOur market is about as follows\t\t\tLocal market as \"Our market\" in the paper's town\n\tCorn\t\t85c\tper\tu\t1\n\toats\t\t22@24c.\tper\tu\t1\n\twool\t\t35@40c.\tper\tu\t1\n\tclover seed\t\t$4.00\tper\tu\t1\n\twheat\t\t85@88c.\tper\tu\t1\n\tpotatoes—early rose\t\t20@25c.\tper\tu\t1\n\tlive hogs\t\t$3.60@4.90 per cwt.\tper cwt.\tu\t1\nR\t2\t0.809 0.564 0.908 0.777\tD\tTHE MARKETS. NEW YORK.\tNew York\t\tdistant market (New York)\nR\t2\t0.77 0.645 0.95 0.96\tD\tTHE MARKETS.\tNew York, Chicago, Milwaukee, St. Louis, Cincinnati, Toledo, Detroit, Indianapolis, East Liberty, PA.\t\tdistant market (multiple cities)\nN\tLocal market heading is \"Our market is about as follows\" with no town name specified; distant markets include New York, Chicago, Milwaukee, St. Louis, Cincinnati, Toledo, Detroit, Indianapolis, East Liberty, PA.",
+ "usage": {
+  "prompt_tokens": 4747,
+  "completion_tokens": 4302,
+  "total_tokens": 9049,
+  "cost": 0.0051154,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 722,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0051154,
+   "upstream_inference_prompt_cost": 0.0012436,
+   "upstream_inference_completions_cost": 0.0038718
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3978,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 98.71,
+ "cost": 0.0051154,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn85033781_18800827e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

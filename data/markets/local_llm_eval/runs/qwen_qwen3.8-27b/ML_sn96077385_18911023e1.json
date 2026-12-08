@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t6\nR\t6\t0.02 0.33 0.34 0.55\tD\tChicago.\tChicago\t\t\nR\t6\t0.02 0.56 0.34 0.78\tD\tNew York, Oct. 20.\tNew York\tOct. 20.\t\nR\t6\t0.02 0.79 0.34 0.95\tD\tDetroit, Oct. 20.\tDetroit\tOct. 20.\t\nN\tPage 6 holds only distant big-city market reports (Chicago, New York, Detroit); no local market report appears on this page. The top of the page is a steamship-accident article, not a market.",
+ "usage": {
+  "prompt_tokens": 1358,
+  "completion_tokens": 14808,
+  "total_tokens": 16166,
+  "cost": 0.020841692,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.020841692,
+   "upstream_inference_prompt_cost": 0.000110492,
+   "upstream_inference_completions_cost": 0.0207312
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 14637,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Tenstorrent",
+ "finish": "stop",
+ "seconds": 91.52,
+ "cost": 0.020841692,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn96077385_18911023e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

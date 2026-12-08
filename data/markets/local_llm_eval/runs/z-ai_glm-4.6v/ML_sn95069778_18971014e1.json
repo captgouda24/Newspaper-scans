@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t4\nR\t4\t0.477 0.603 0.672 1.0\tD\tMARKET QUOTATIONS\tMultiple Cities\t\t\tdistant: true (multiple big cities listed: Chicago, Indianapolis, St. Louis, etc.)",
+ "usage": {
+  "prompt_tokens": 1849,
+  "completion_tokens": 1869,
+  "total_tokens": 3718,
+  "cost": 0.0020548,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 728,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0020548,
+   "upstream_inference_prompt_cost": 0.0003727,
+   "upstream_inference_completions_cost": 0.0016821
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1806,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 48.59,
+ "cost": 0.0020548,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn95069778_18971014e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2 8\nR\t2\t0.546 0.388 0.706 0.737\tD\tTHE MARKETS.\tDetroit\t\t\tdistant: Detroit is a big city\nR\t2\t0.562 0.264 0.705 0.483\tD\tTHE MARKETS.\tDetroit\t\t\tdistant: Detroit is a big city\nR\t2\t0.55 0.32 0.7 0.53\tD\tTHE MARKETS.\tDetroit\t\t\tdistant: Detroit is a big city\nR\t8\t0.048 0.0 0.212 0.275\tL\tBELDING MARKETS\tBelding\tCorrected each week on Thursday morning at 10 o'clock.\t\n\t\tWheat-red\t\t\t$ 99\t\t\t\tu\t1\n\t\tWheat-white\t\t\t99\t\t\t\tu\t1\n\t\tCorn\t\t\t76\t\t\t\tu\t1\n\t\tOats\t\t\t55\t\t\t\tu\t1\n\t\tFlour\tper cwt\t2 50\tper cwt\tu\t1\n\t\tBeans\t\t\t2 50\t\t\t\tu\t1\n\t\tHay\tbaled per ton\t14 00\tper ton\tu\t1\n\t\tPotatoes\t\t\t55\t\t\t\tu\t1\n\t\tButter\t\t\t14\t\t\t\tu\t1\n\t\tEggs\t\t\t14\t\t\t\tu\t1\n\t\tApples\tper bushel\t50\tper bushel\tu\t1\n\t\tChickens-live\t\t\t07@ 08\t\t\t\tu\t1\n\t\tDressed Chickens\t\t\t10\t\t\t\tu\t1\n\t\tCattle-live\t\t\t2 50@4 00\t\t\t\tu\t1\n\t\tCattle-dressed\t\t\t5 00@6 00\t\t\t\tu\t1\n\t\tHogs-alive\t\t\t4 00\t\t\t\tu\t1\n\t\tHogs-dressed\t\t\t5 00@5 50\t\t\t\tu\t1\n\t\tHides\t\t\t4½\t\t\t\tu\t1",
+ "usage": {
+  "prompt_tokens": 6609,
+  "completion_tokens": 6526,
+  "total_tokens": 13135,
+  "cost": 0.0076756,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 722,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0076756,
+   "upstream_inference_prompt_cost": 0.0018022,
+   "upstream_inference_completions_cost": 0.0058734
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6086,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 169.07,
+ "cost": 0.0076756,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn96076641_19080528e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

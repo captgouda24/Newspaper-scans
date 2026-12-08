@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "\n\nP\t1\nR\t1\t0.10 0.62 0.90 0.85\tL\tCELINA MARKETS\tCelina\tyesterday evening\t\n\tGRAIN\tWheat\t\t82c\tper bush\tu\t1\n\tGRAIN\tCorn\t\t18c\tper 100 lbs\tu\t1\n\tGRAIN\tOats\t\t44c\tper bush\tu\t1\n\tGRAIN\tBarley\t\t1.00\tper bush\tu\t1\n\tGRAIN\tRye\t\t.80c\tper bush\tu\t1\n\tSEED\tClover\t\t$11 25\tper bush\tu\t1\n\tSEED\tAlsike\t\t9 75\tper bush\tu\t1\n\tSEED\tTimothy\t\t6 25\tper bush\tu\t1\n\tHAY\ttimothy\tNo. 1\t$16 50\tper ton\tu\t1\n\tHAY\tmixed\tNo. 1\t15 50\tper ton\tu\t1\n\tHAY\tclover\tNo. 1\t15 00\tper ton\tu\t1\n\tLIVE STOCK\tCattle\t\t$4 00@5 00\tper 100 lbs\tu\t1\n\tLIVE STOCK\tVeal calves\t\t5 50@7 00\tper 100 lbs\tu\t1\n\tLIVE STOCK\tHogs\t\t5 50@6 00\tper 100 lbs\tu\t1\n\tPOULTRY\tFowls\t\t7c\tper lb\tu\t1\n\tPOULTRY\tSpring Chicks\t\t7c\tper lb\tu\t1\n\tPOULTRY\tCocks\t\t8c\tper lb\tu\t1\n\tPOULTRY\tTurkey hens\t\t8c\tper lb\tu\t1\n\tPOULTRY\tToms\t\t8c\tper lb\tu\t1\n\tPOULTRY\tDucks\t\t8c\tper lb\tu\t1\n\tPOULTRY\tGeese\t\t8c\tper lb\tu\t1\n\tPOULTRY\thides\tNo. 1\t8c\tper lb\tu\t1\n\tPRODUCE\tButter\t\t22c\tper lb\tu\t1\n\tPRODUCE\tEggs\t\t24c\tper doz\tu\t1\n\tPRODUCE\tLard\t\t9c\tper lb\tu\t1\n\tPRODUCE\tTallow\t\t4c\tper lb\tu\t1\n\tPRODUCE\tPotatoes\tnew\t40c\tper bushel\tu\t1\nN\tQuotations for the Celina market (local). Printed \"Oorn\" read as Corn; printed \"Cooks\" read as Cocks (poultry list). No buying/selling side printed, so all rows side=u. \"No. 1\" (hay, hides) and \"new\" (potatoes) placed in grade.",
+ "usage": {
+  "prompt_tokens": 1366,
+  "completion_tokens": 8231,
+  "total_tokens": 9597,
+  "cost": 0.011634932,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.011634932,
+   "upstream_inference_prompt_cost": 0.000111532,
+   "upstream_inference_completions_cost": 0.0115234
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7587,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Tenstorrent",
+ "finish": "stop",
+ "seconds": 51.09,
+ "cost": 0.011634932,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn88077067_19111027e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

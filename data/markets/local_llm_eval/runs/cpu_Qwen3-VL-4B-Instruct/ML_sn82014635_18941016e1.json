@@ -1,0 +1,64 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.292 0.441 0.579 0.703\tL\tCHICAGO MARKETS.\tChicago\tOct. 15.\tChicago Market.\t\t\n\t\tWheat\tOct.\t51\tper bu\tb\t1\n\t\tWheat\tDec.\t53\tper bu\tb\t1\n\t\tWheat\tMay\t58½\tper bu\tb\t1\n\t\tCorn\tOct.\t49\tper bu\tb\t1\n\t\tCorn\tNov.\t48½\tper bu\tb\t1\n\t\tCorn\tDec.\t47½\tper bu\tb\t1\n\t\tCorn\tMay\t47\tper bu\tb\t1\n\t\tOats\tOct.\t27½\tper bu\tb\t1\n\t\tOats\tNov.\t28½\tper bu\tb\t1\n\t\tOats\tMay\t32½\tper bu\tb\t1\n\t\tPork\tJan.\t12 60\tper lb\tb\t1\n\t\tLard\tOct.\t7 65\tper lb\tb\t1\n\t\tLard\tJan.\t7 27½\tper lb\tb\t1\n\t\tRibs\tOct.\t6 62½\tper lb\tb\t1\n\t\tRibs\tJan.\t6 32½\tper lb\tb\t1\nR\t3\t0.292 0.611 0.453 0.861\tL\tWICHITA MARKETS.\tWichita\tOct. 15.\tWichita Markets.\t\t\n\t\tHOGS\tNo Dock Ave\t275\t4 50\tper hd\tb\t1\n\t\tHOGS\tNo Dock Ave\t212\t4 35\tper hd\tb\t1\n\t\tHOGS\tNo Dock Ave\t224\t4 45\tper hd\tb\t1\n\t\tHOGS\tNo Dock Ave\t245\t4 50\tper hd\tb\t1\n\t\tHOGS\tNo Dock Ave\t244\t4 65\tper hd\tb\t1\n\t\tHOGS\tNo Dock Ave\t218\t4 60\tper hd\tb\t1\n\t\tCATTLE\t12 cws&hfrs.\t760\t$2 05\tper hfr\tb\t1\n\t\tCATTLE\t15 stockers\t896\t$2 75\tper hfr\tb\t1\n\t\tCATTLE\t1 stock str.\t570\t$2 60\tper hfr\tb\t1\n\t\tCATTLE\t1 cow\t840\t$2 85\tper hfr\tb\t1\n\t\tCATTLE\t2 heifers\t1140\t$2 75\tper hfr\tb\t1\nR\t3\t0.42 0.0 0.58 0.22\tD\tKANSAS CITY GRAIN.\tKansas City\tOct. 15.\tKansas City, Mo., Oct. 15.\t\t\nR\t3\t0.447 0.752 0.55 0.956\tL\tWICHITA MARKETS.\tWichita\tOct. 15.\tWichita Markets.\t\t\n\t\tHOGS\tNo Dock Ave\t275\t4 50\tper hd\tb\t1\n\t\tHOGS\t",
+ "error": null,
+ "usage": {
+  "prompt_tokens": 7722,
+  "completion_tokens": 768
+ },
+ "finish": "loop",
+ "seconds": 424.0,
+ "ttft_s": 94.1,
+ "prefill_tok_s": 82.1,
+ "decode_tok_s": 2.32,
+ "cost": 0,
+ "model": "Qwen/Qwen3-VL-4B-Instruct",
+ "id": "ML_sn82014635_18941016e1",
+ "provider": "cpu-transformers",
+ "image_sizes": [
+  [
+   953,
+   1153
+  ],
+  [
+   728,
+   1500
+  ],
+  [
+   776,
+   1416
+  ],
+  [
+   523,
+   1373
+  ],
+  [
+   320,
+   1500
+  ],
+  [
+   494,
+   1500
+  ],
+  [
+   710,
+   1077
+  ],
+  [
+   710,
+   1010
+  ]
+ ],
+ "rss_peak_gb": 12.15,
+ "settings": {
+  "dtype": "bf16",
+  "threads": 4,
+  "max_pixels": 1100000,
+  "max_new_tokens": 2000,
+  "gemma_budget": null,
+  "cache": "dynamic",
+  "decoding": "greedy",
+  "torch": "2.15.0+cu132",
+  "load_s": 4.1
+ }
+}

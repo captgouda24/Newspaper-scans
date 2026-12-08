@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t2\nR\t2\t0.10 0.15 0.50 0.25\tD\tKansas City\tKansas City\t\tKansas City (distant city)\nR\t2\t0.10 0.25 0.50 0.30\tD\tChicago\tChicago\t\tChicago (distant city)\nR\t2\t0.10 0.30 0.50 0.35\tD\tSt. Louis Live Stock\tSt. Louis\t\tSt. Louis (distant city)\nR\t2\t0.10 0.35 0.50 0.40\tD\tCotton\tCotton\t\tCotton (distant markets: Liverpool, New York, Galveston)\nR\t2\t0.10 0.45 0.50 0.60\tL\tWichita Grain\tWichita\t\tWichita Grain (local, paper's town)\n\t\tWheat\tAugust\t74% 74% 73% 73% 73% 74%\t\tu\t1\n\t\tWheat\tSept\t73% 73% 73% 73% 73% 73%\t\tu\t1\n\t\tCorn\tAugust\t38% 39 38% 39% 38% 39%\t\tu\t1\n\t\tCorn\tSept\t38% 38% 38% 38% 38% 38%\t\tu\t1\n\t\tOats\tAugust\t21% 21% 21% 21% 21% 21%\t\tu\t1\n\t\tOats\tSept\t21% 21% 21% 21% 21% 21%\t\tu\t1\nR\t2\t0.10 0.60 0.50 0.80\tL\tWichita Live Stock\tWichita\t\tWichita Live Stock (local, paper's town)\n\t\tHogs\t47 head sold\t4 50 @ 5 90\t\tu\t1\n\t\tCattle\t\t4 50 @ 5 90\t\tu\t1\n\t\tBeeves\t\t4 60 @ 6 00\t\tu\t1\n\t\tCows and Heifers\t\t2 65 @ 5 00\t\tu\t1\n\t\tStockers & Feeders\t\t3 25 @ 4 75\t\tu\t1\n\t\tTexas Fed Beeves\t\t4 15 @ 5 00\t\tu\t1\n\t\tHogs\t\t5 15 @ 5 37½\t\tu\t1\nR\t2\t0.10 0.80 0.50 0.85\tD\tChicago Live Stock\tChicago\t\tChicago (distant city)",
+ "usage": {
+  "prompt_tokens": 1842,
+  "completion_tokens": 5815,
+  "total_tokens": 7657,
+  "cost": 0.0056056,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 722,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0056056,
+   "upstream_inference_prompt_cost": 0.0003721,
+   "upstream_inference_completions_cost": 0.0052335
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5235,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "Z.AI",
+ "finish": "stop",
+ "seconds": 129.84,
+ "cost": 0.0056056,
+ "error": null,
+ "model": "z-ai/glm-4.6v",
+ "id": "ML_sn85030287_19000830e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

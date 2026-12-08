@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "text": "P\t3\nR\t3\t0.26 0.88 0.38 0.94\tL\tPERRYSBURG MARKET.\tPerrysburg\tJuly 21, 1870.\tCorrected weekly by P. R. Miller & Co.\t\n\t\tFlour\t\t6 50@7 50\tper barrel\tu\t1\n\t\tEar Corn\t\t115c\tper 100 lbs.\tu\t1\n\t\tOats\t\t50@55c\tper bushel\tu\t1\n\t\tRye\t\t80\tper bushel\tu\t1\n\t\tWheat\t\t1 20@1 35\tper bushel\tu\t1\n\t\tShelled Corn\t\t80@85c\tper bushel\tu\t1\n\t\tButter\t\t20@25c\tper lb.\tu\t1\n\t\tEggs\t\t18@20c\tper doz.\tu\t1\n\t\tLard\t\t22@25c\tper lb.\tu\t1\n\t\tPotatoes\t\t100@0c\tper bushel\tu\t1\n\t\tSalt\t\t2 50\tper barrel\tu\t1\n\t\tWool\t\t30@40c\tper lb.\tu\t1\n\t\tHides\tgreen\t7@8c\t\tu\t1\n\t\tHides\tcalf\t14c\t\tu\t1\n\t\tHides\tsalted cured\t14@15c\t\tu\t1\n\t\tHides\tdry\t20@25c\t\tu\t1\nN\tGrain line prints \"per bushel\" once after Wheat; applied here to Oats, Rye and Shelled Corn. \"Hides and Skins\" items use \"do\" (ditto) for hides, expanded to commodity Hides. Potatoes price printed as 100@0c (possibly 100@100c).",
+ "usage": {
+  "prompt_tokens": 1739,
+  "completion_tokens": 9172,
+  "total_tokens": 10911,
+  "cost": 0.0185179,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0185179,
+   "upstream_inference_prompt_cost": 0.0001739,
+   "upstream_inference_completions_cost": 0.018344
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8728,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "provider": "River",
+ "finish": "stop",
+ "seconds": 26.9,
+ "cost": 0.0185179,
+ "error": null,
+ "model": "qwen/qwen3.8-27b",
+ "id": "ML_sn87076843_18710721e1",
+ "extra": {},
+ "prompt": "v1",
+ "per_zoom": false
+}

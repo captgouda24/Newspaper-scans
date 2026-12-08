@@ -154,3 +154,18 @@ container has no GPU):
 - Some open models have fewer than 210 issues (runs stopped by the budget or rate limits); their CIs are wide.
 - llama.cpp could not be built in this container (refused by the session's permission policy), so CPU numbers use
   PyTorch, which is slower than llama.cpp would be.
+
+## Whole-project cost implied (about 280k market_local issues remaining of 288k; ~6.7 pages per issue)
+
+| setup | F1 vs Opus | cost for the rest | time |
+|---|---|---|---|
+| current production (Haiku screen + agent readers) | 77 | ~$16k–27k API-equivalent | current pace |
+| Qwen4 screen + agent readers | 77 | ~$13k–24k | same |
+| Qwen4 both stages, OpenRouter | 58 | ~$1.9k | days, depending on rate limits |
+| Qwen4 + Haiku for the invalid third | ~62 | ~$2.0k | same |
+| Qwen4 + Sonnet for the invalid third | ~63 | ~$3.2k | same |
+| Qwen4 on own RTX 4090 | 58 | ~$100 electricity (+ $0.6–1.3k for the Claude fallback) | ~1,400 GPU-hours |
+| Qwen4 on rented H100s | 58 | ~$1,000 (+ fallback) | ~330 GPU-hours |
+
+A fine-tuning trial (Opus labels for 2–5k issues plus a few H100-hours) would cost about $100–200. This study
+spent about $21 on OpenRouter and about $20 (list price) on Claude through the CLI.
