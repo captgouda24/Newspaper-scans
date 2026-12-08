@@ -1,0 +1,61 @@
+{
+ "issue": "ML_sn83045789_18860415e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0
+  }
+ ],
+ "regions": [],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 1,
+    "box": [
+     0.66,
+     0.133,
+     0.779,
+     0.272
+    ],
+    "ocr_hint": "MARKETS BY TELEGRAPH.\nNew Yoik Xarket.\nMoney Oa call eay at I.S'eJrer cent cent-prime -\nprime cent-prime memcule rair at Ig5\nMerlin? rxehanyu dull, steady, ?\" f",
+    "distant_cities": [
+     "new york"
+    ]
+   }
+  ]
+ }
+}
