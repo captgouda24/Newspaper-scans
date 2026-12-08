@@ -1,0 +1,89 @@
+{
+ "issue": "ML_sn85026421_18760921e1_R",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 1
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 6
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn85026421_18760921_e1_s02",
+   "page_seq": 2,
+   "box": [
+    0.496,
+    0.606,
+    0.624,
+    0.741
+   ],
+   "ocr_hint": "Corn 44 bush 1 00\nMeal 44 ou t 2 00 to 2 25\nChickens dressed 12e\nFresh Beef per cwt .7 00 fa) 8 (0\nKgs per do 15 to 1 No\nPlaster per bbl 1 50\nllutter per lb 20 ",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18760921_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.496,
+    0.112,
+    0.623,
+    0.254
+   ],
+   "ocr_hint": "The produce would therefore be seven\nhundred pounds of wool, the productiof\nof which would cost the wool-grower at\na fraction less than fourteen cents per\npound",
+   "distant_hint": false
+  },
+  {
+   "page_id": "sn85026421_18760921_e1_s04",
+   "page_seq": 4,
+   "box": [
+    0.611,
+    0.778,
+    0.737,
+    0.89
+   ],
+   "ocr_hint": "Cherokee cattle at 99c per lb., and fifty cars of\nchoice native steers at 0(llc Sales were made at 9\n(ilOJpf per lb. bheep and Lambs State were slow at\n4fd6c pe",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.61,
+     0.461,
+     0.821,
+     0.798
+    ],
+    "ocr_hint": "CINCINNATI Flour Quotations ranee sa foi\nlows: Patent, f 7fl48; fancy, S3 65(47 ; family, 85\nmo 10 : spring, 90(0,0 to; exirn, 9(3 w. supernu\nf 33 60. Rye flour",
+    "distant_cities": [
+     "cincinnati",
+     "toledo"
+    ]
+   }
+  ]
+ }
+}
