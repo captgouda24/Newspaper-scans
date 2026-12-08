@@ -1,0 +1,120 @@
+{
+ "issue": "ML_sn87076843_18780517e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5002,
+   "ocr_real_words": 0.948,
+   "ocr_clean": 0.993,
+   "ocr_digits": 0.012,
+   "ocr_q": 0.961,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_beetlebailey:KCC_19050818-19070726:web:0403"
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4543,
+   "ocr_real_words": 0.854,
+   "ocr_clean": 0.973,
+   "ocr_digits": 0.02,
+   "ocr_q": 0.848,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_beetlebailey:KCC_19050818-19070726:web:0406"
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 1,
+   "ocr_words": 600,
+   "ocr_real_words": 0.91,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.157,
+   "ocr_q": 0.535,
+   "ocr_band": "poor",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data::mnt:192.168.101.196:data01:jobq:root:projects:production:newspaper:SHSM:SHSM_NDNP_2012:batch_beetlebailey:KCC_19050818-19070726:web:0409"
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 2,
+   "ocr_words": 2277,
+   "ocr_real_words": 0.94,
+   "ocr_clean": 0.986,
+   "ocr_digits": 0.056,
+   "ocr_q": 0.947,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ],
+   "iiif_base": "https://tile.loc.gov/image-services/iiif/service:ndnp:ohi:batch_ohi_cobweb_ver04:data:sn87057928\\00340584508\\1913120401\\0637"
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn87076843_18780517_e1_s03",
+   "page_seq": 3,
+   "box": [
+    0.015,
+    0.392,
+    0.152,
+    0.54
+   ],
+   "ocr_hint": "PERRYSBURG MARKETS.\nCORRECTED WEEKLY BY F. R. MILLER & CO.\nCORRECTED WEEKLY BY F. R. MILLER & CO. PERRYSBURG, May 10. 1878.\nVI,.at..i ..t! 1031 2S Riga Te\nCorn ",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 4,
+    "box": [
+     0.498,
+     0.719,
+     0.634,
+     0.967
+    ],
+    "ocr_hint": "OATS-Nu. 2 27 A 27',\nCINCINNATI.\nFamily\nWHEAT Red 1 12 1 IS\nCORN 42 43\nOATS 27 80\nRYE 60 62 THE MARKETS.\nNEW YORK, May. 14, 1878.\nFI.OIJR Extra Ohio ti xo us o ",
+    "distant_cities": [
+     "cincinnati"
+    ]
+   }
+  ]
+ },
+ "haiku_screen": {
+  "model": "haiku",
+  "screened": [
+   3,
+   4
+  ],
+  "failed": [],
+  "local_pages": [
+   3
+  ],
+  "ocr_regions_dropped": 0,
+  "regions_added": 0,
+  "cost_usd": 0.00353,
+  "audit": false
+ }
+}
