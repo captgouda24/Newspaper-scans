@@ -205,6 +205,15 @@ def _clear_interrupted_git():
             il.unlink()
     except OSError:
         pass
+    # a command killed while writing the index (or a moment of full disk) can leave it empty or cut short: every git
+    # command then fails with "index file smaller than expected" (a run stalled an hour on this, 2026-12-08). The
+    # index holds nothing the next reset --hard does not rebuild, so drop it.
+    ix = g / "index"
+    try:
+        if ix.exists() and ix.stat().st_size < 32 and not il.exists():
+            ix.unlink()
+    except OSError:
+        pass
     if (g / "rebase-merge").exists() or (g / "rebase-apply").exists():
         sh("git", "rebase", "--abort", check=False)
     if (g / "MERGE_HEAD").exists():

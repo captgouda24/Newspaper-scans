@@ -157,6 +157,16 @@ def test_stale_index_lock(tmp, bare):
     print("ok   stale index.lock removed under the queue lock, a fresh one left alone without it")
 
 
+def test_empty_index(tmp, bare):
+    wt = clone(bare, tmp / "wt_ix")
+    Q = load_queue(wt)
+    (wt / ".git" / "index").write_bytes(b"")     # what a killed write or a full disk left behind on 2026-12-08
+    Q.sync()
+    r = subprocess.run(["git", "status", "--porcelain"], cwd=wt, capture_output=True, text=True)
+    assert r.returncode == 0 and (wt / ".git" / "index").stat().st_size > 32, r.stderr
+    print("ok   empty .git/index dropped and rebuilt by sync")
+
+
 def test_status_debounce(tmp, bare):
     import datetime as dt, json, time
     wt = clone(bare, tmp / "wt8")
@@ -245,4 +255,5 @@ if __name__ == "__main__":
         test_git_editor_false(tmp, bare)
         test_stale_index_lock(tmp, bare)
         test_status_debounce(tmp, bare)
+        test_empty_index(tmp, bare)
         test_claim_deadline(tmp, bare)
