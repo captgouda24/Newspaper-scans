@@ -1,0 +1,202 @@
+{
+ "issue": "ML_sn83035083_18860826e1",
+ "page_seq": 3,
+ "page_id": "sn83035083_18860826_e1_s03",
+ "quarters": [
+  "r2c1",
+  "r2c2"
+ ],
+ "cost": 0.00688854,
+ "steps": [
+  {
+   "step": "locate",
+   "ok": true,
+   "text": "P\t1 2\nR\t1 2\t0.44 0.60 0.56 0.64\tL\tRavenna Market.\tRavenna\t\t\n\t\tWheat\t\t75@78\tcts\tu\t1\n\t\tOats\t\t30@35\tcts\tu\t1\n\t\tButter\t\t12\tcts\tu\t1\n\t\tEggs\t\t10\tcts\tu\t1\nR\t2\t0.82 0.45 0.97 0.56\tL\tFEED LIST.\t\tAug. 3, 1886.\t\tDealer's feed list; ditto marks under price = per Ton; final two lines are buying prices.\n\t\tOat Shorts\t\t$17.00\tper Ton\tu\t1\n\t\tOat Dust\t\t8.00\t\tu\t1\n\t\tOat Bran\t\t5.00\t\tu\t1\n\t\tNo. 1 Chop\t\t16.00\t\tu\t1\n\t\tCorn Feed Meal\tYellow\t16.00\t\tu\t1\n\t\tCorn Feed Meal\tWhite\t16.00\t\tu\t1\n\t\tWheat Middlings\t\t15.00\t\tu\t1\n\t\tBarley Meal\t\t16.00\t\tu\t1\n\t\tRye Shorts\t\t13.00\t\tu\t1\n\t\tOats\t\t35\tc\tb\t1\n\t\tWheat\t\t75@78\tc\tb\t1\nN\tRavenna Market block appears split across the two image columns (right edge of image 1, left column of image 2); transcribed once. Feed list is a dealer's table (selling feed, buying grain) so treated as local."
+  },
+  {
+   "step": "read",
+   "ok": true,
+   "text": "P\t3\nR\t3\t0.44 0.60 0.57 0.64\tL\tRavenna Market.\tRavenna\t\t\tRavenna is the paper's town or a nearby town; short local produce list, recorded as local.\n\t\tWheat\t\t75 @ 75\tcts.\tu\t1\n\t\tOats\t\t30 @ 35\tcts.\tu\t1\n\t\tButter\t\t12\tcts.\tu\t1\n\t\tEggs\t\t10\tcts.\tu\t1\nR\t3\t0.71 0.03 0.90 0.50\tL\tQuaker Mill Co's FEED LIST.\t\t\tAug. 3, 1886.\t\tDealer's price list set as a table (feed selling prices plus buying prices for oats and wheat); recorded as local.\n\t\tFeed\tOat Shorts\t$17.00\tper Ton\ts\t1\n\t\tFeed\tOat Dust\t8.00\t\"\ts\t1\n\t\tFeed\tOat Bran\t5.00\t\"\ts\t1\n\t\tFeed\tNo. 1 Chop\t16.00\t\"\ts\t1\n\t\tFeed\tCorn Feed Meal Yellow\t16.00\t\"\ts\t1\n\t\tFeed\tCorn Feed Meal White\t16.00\t\"\ts\t1\n\t\tFeed\tWheat Middlings\t15.00\t\"\ts\t1\n\t\tFeed\tBarley Meal\t16.00\t\"\ts\t1\n\t\tFeed\tRye Shorts\t15.00\t\"\ts\t1\n\t\tGrain\tOats\t\t35c\t\tb\t1\n\t\tGrain\tWheat\t\t75c to 78c\t\tb\t1\nN\tThe Quaker Mill Co's feed list is a dealer's table including a buying line (\"We pay 35c for Oats, 75c to 78c for Wheat\"), so it is recorded as local; ditto marks printed as \" for per Ton. The rest of the page is ads (closing-out sale, clothing, excursion notices) and is not a market report."
+  }
+ ],
+ "zooms": [
+  [
+   0.39,
+   0.41,
+   1,
+   0.68
+  ]
+ ],
+ "reader": "qwen4",
+ "reports": [
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.44,
+    0.6,
+    0.57,
+    0.64
+   ],
+   "distant": false,
+   "heading": "Ravenna Market.",
+   "market_place": "Ravenna",
+   "date_text": null,
+   "source_text": null,
+   "note": "Ravenna is the paper's town or a nearby town; short local produce list, recorded as local.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "75 @ 75",
+     "per_text": "cts.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "30 @ 35",
+     "per_text": "cts.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "12",
+     "per_text": "cts.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "10",
+     "per_text": "cts.",
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  },
+  {
+   "page_seq": 3,
+   "bbox": [
+    0.71,
+    0.03,
+    0.9,
+    0.5
+   ],
+   "distant": false,
+   "heading": "Quaker Mill Co's FEED LIST.",
+   "market_place": null,
+   "date_text": null,
+   "source_text": "Aug. 3, 1886.",
+   "note": "Dealer's price list set as a table (feed selling prices plus buying prices for oats and wheat); recorded as local.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Feed",
+     "grade_text": "Oat Shorts",
+     "price_text": "$17.00",
+     "per_text": "per Ton",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Feed",
+     "grade_text": "Oat Dust",
+     "price_text": "8.00",
+     "per_text": "\"",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Feed",
+     "grade_text": "Oat Bran",
+     "price_text": "5.00",
+     "per_text": "\"",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Feed",
+     "grade_text": "No. 1 Chop",
+     "price_text": "16.00",
+     "per_text": "\"",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Feed",
+     "grade_text": "Corn Feed Meal Yellow",
+     "price_text": "16.00",
+     "per_text": "\"",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Feed",
+     "grade_text": "Corn Feed Meal White",
+     "price_text": "16.00",
+     "per_text": "\"",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Feed",
+     "grade_text": "Wheat Middlings",
+     "price_text": "15.00",
+     "per_text": "\"",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Feed",
+     "grade_text": "Barley Meal",
+     "price_text": "16.00",
+     "per_text": "\"",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Feed",
+     "grade_text": "Rye Shorts",
+     "price_text": "15.00",
+     "per_text": "\"",
+     "side": "selling",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "35c",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    },
+    {
+     "section": "Grain",
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "75c to 78c",
+     "per_text": null,
+     "side": "buying",
+     "legible": true
+    }
+   ]
+  }
+ ]
+}

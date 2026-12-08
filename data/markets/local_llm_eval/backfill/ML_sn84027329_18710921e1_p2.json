@@ -1,0 +1,121 @@
+{
+ "issue": "ML_sn84027329_18710921e1",
+ "page_seq": 2,
+ "page_id": "sn84027329_18710921_e1_s02",
+ "quarters": [
+  "r1c2"
+ ],
+ "cost": 0.0035693,
+ "steps": [
+  {
+   "step": "locate",
+   "ok": true,
+   "text": "P\t2\nR\t2\t0.78 0.26 0.95 0.33\tL\tOSKALOOSA PRODUCE MARKET.\tOskaloosa\tWednesday, 3 p. m. August 1[6]\t\tPrice column too faint to read in image.\n\t\tWheat\t\t\t?\tu\t0\n\t\tCorn\t\t\t?\tu\t0\n\t\tOats\t\t\t?\tu\t0\n\t\tRye\t\t\t?\tu\t0\n\t\tBarley\t\t\t?\tu\t0\n\t\tBeans\t\t\t?\tu\t0\n\t\tBuckwheat\t\t\t?\tu\t0\n\t\tTimothy\t\t\t?\tu\t0\n\t\tClover\t\t\t?\tu\t0\n\t\tBlue grass seed\t\t\t?\tu\t0\n\t\tOrchard grass seed\t\t\t?\tu\t0\n\t\tClover seed\t\t\t?\tu\t0\n\t\tTimothy seed\t\t\t?\tu\t0\n\t\tRaw hide, green hide\t\t\t?\tu\t0\n\t\tTallow\t\t\t?\tu\t0\n\t\tWool\tunwashed\t\t?\tu\t0"
+  },
+  {
+   "step": "haiku fallback",
+   "ok": true,
+   "text": "P\t1\nR\t1\t0.845 0.135 0.94 0.19\tL\tOSKALOOSA PRODUCE MARKET.\tOskaloosa\tWEDNESDAY, 3 p.m., August\tOskaloosa Produce Market\t\t\tLocal produce list; heading and price column hard to read at this resolution\n\t\tWheat\t\t\t?\t\tu\t0\n\t\tCorn\t\t\t?\t\tu\t0\n\t\tOats\t\t\t?\t\tu\t0\n\t\tBarley\t\t\t?\t\tu\t0\n\t\tButter\t\t\t?\t\tu\t0\n\t\tEggs\t\t\t?\t\tu\t0\n\t\tPotatoes\t\t\t?\t\tu\t0\n\t\tWool, unwashed\t\t\t?\t\tu\t0\nN\tProduce list labels are blurred and low confidence; prices are not legible in this image, so price fields are \"?\" with legible 0. Day and date in heading are uncertain. Remaining page items are not market reports."
+  }
+ ],
+ "zooms": [
+  [
+   0.44,
+   0.0,
+   1.0,
+   0.56
+  ]
+ ],
+ "reader": "haiku fallback",
+ "reports": [
+  {
+   "page_seq": 2,
+   "bbox": [
+    0.845,
+    0.135,
+    0.94,
+    0.19
+   ],
+   "distant": false,
+   "heading": "OSKALOOSA PRODUCE MARKET.",
+   "market_place": "Oskaloosa",
+   "date_text": "WEDNESDAY, 3 p.m., August",
+   "source_text": "Oskaloosa Produce Market",
+   "note": "Local produce list; heading and price column hard to read at this resolution",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Butter",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Eggs",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    },
+    {
+     "section": null,
+     "commodity_text": "Wool, unwashed",
+     "grade_text": null,
+     "price_text": "?",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,342 @@
+{
+ "issue": "ML_sn84027398_18720418e1",
+ "page_seq": 4,
+ "page_id": "sn84027398_18720418_e1_s04",
+ "quarters": [
+  "r1c2"
+ ],
+ "cost": 0.00593268,
+ "steps": [
+  {
+   "step": "locate",
+   "ok": true,
+   "text": "P\t4\nR\t4\t0.24 0.08 0.39 0.21\tD\tTHE MARKETS.\tChicago\tApril 17, 1872.\t\t\nR\t4\t0.24 0.21 0.39 0.30\tL\tDAVENPORT\tDavenport\tApril 17, 1872.\t\t\n\t\tWheat\tnew\t$1 25@1 30\t\tb\t1\n\t\tCorn\t\t26@28\t\tb\t1\n\t\tOats\t\t26@28\t\tb\t1\n\t\tBarley\t\t50@60\t\tb\t1\n\t\tRye\t\t66@1 00\t\tb\t1\n\t\tPotatoes\t\t66@1 00\t\tb\t1\nR\t4\t0.24 0.31 0.39 0.40\tL\tMUSCATINE\tMuscatine\tApril 16, 1872.\t\t\n\t\tWheat\tnew\t$1 15@1 25\t\tb\t1\n\t\tCorn\t\t21@25\t\tb\t1\n\t\tRye\t\t60\t\tb\t1\n\t\tOats\t\t25@27\t\tb\t1\n\t\tBarley\t\t40@47\t\tb\t1\n\t\tLard\t\t7@8\t\tb\t1\n\t\tPotatoes\t\t50@60\t\tb\t1\n\t\tHogs, live\t\t3 00@3 75\t\tb\t1\nR\t4\t0.24 0.41 0.39 0.55\tL\tSTANWOOD\tStanwood\tApril 17, 1872.\t\t\n\t\tSpring wheat\tNo. 1\t$1.05\t\tb\t1\n\t\tSpring wheat\tNo. 2\t1.0\t\tb\t1\n\t\tSpring wheat\tNo. 3\t90 cts\t\tb\t1\n\t\tCorn in the ear\t\t25\tdo\tb\t1\n\t\tShelled corn\t\t22\tdo\tb\t1\n\t\tOats\tNo. 2\t22\tdo\tb\t1\n\t\tRejected Oats\t\t20\tdo\tb\t1\n\t\tRye\t\t50\tdo\tb\t1\n\t\tBarley\tNo. 2\t40\tdo\tb\t1\n\t\tBarley\tNo. 3\t35\tdo\tb\t1\n\t\tPotatoes\t\t60\tdo\tb\t1\n\t\tTimothy seed\t\t$2.00@2.25\t\tb\t1\n\t\tLive hogs\t\t$3,50@$4,75\t\tb\t1\nN\tChicago report is a distant big-city market (rows not transcribed). Davenport, Muscatine and Stanwood treated as local (nearby Iowa towns / paper's town). Several price figures are faint or smudged in the scan; readings are best-effort."
+  },
+  {
+   "step": "read",
+   "ok": true,
+   "text": "P\t1\nR\t1\t0.19 0.10 0.74 0.25\tD\tTHE MARKETS. CHICAGO\tChicago\tApril 17, 1872\t\t\nR\t1\t0.19 0.26 0.74 0.38\tL\tTHE MARKETS. DAVENPORT\tDavenport\tApril 17, 1872\t\tIowa river town, not a big-city distant market; recorded local per rule.\n\tWheat\tnew\t$1 20@1 30\t\tu\t1\n\tCorn\t\t26@28\t\tu\t1\n\tOats\t\t30@32\t\tu\t1\n\tBarley\t\t50@60\t\tu\t1\n\tRye\t\t68\t\tu\t1\n\tPotatoes\t\t68@1 00\t\tu\t1\nR\t1\t0.19 0.39 0.74 0.53\tL\tTHE MARKETS. MUSCATINE\tMuscatine\tApril 16, 1872\t\tIowa river town, not a big-city distant market; recorded local per rule.\n\tWheat\tnew\t$1 15@1 25\t\tu\t1\n\tCorn\t\t21@25\t\tu\t1\n\tRye\t\t60\t\tu\t1\n\tOats\t\t25@27\t\tu\t1\n\tBarley\t\t40@47\t\tu\t1\n\tLard\t\t7@8\t\tu\t1\n\tPotatoes\t\t50@60\t\tu\t1\n\tHogs\tlive\t3 00@3 75\t\tu\t1\nR\t1\t0.19 0.54 0.74 0.76\tL\tTHE MARKETS. STANWOOD\tStanwood\tApril 17, 1872\t\tIowa town, not a big-city distant market; recorded local per rule.\n\tSpring wheat\tNo. 1\t$1.05\t\tu\t1\n\tSpring wheat\tNo. 2\t1.0[0]\t\tu\t1\n\tSpring wheat\tNo. 3\t90\tcts.\tu\t1\n\tCorn\tin the ear\t22\tdo\tu\t1\n\tShelled corn\t\t22\tdo\tu\t1\n\tOats\tNo. 2\t22\tdo\tu\t1\n\tRejected Oats\t\t20\tdo\tu\t1\n\tRye\t\t50\tdo\tu\t1\n\tBarley\tNo. 2\t40\tdo\tu\t1\n\tBarley\tNo. 3\t35\tdo\tu\t1\n\tPotatoes\t\t50\tdo\tu\t1\n\tTimothy seed\t\t$2.00 2.25\t\tu\t1\n\tLive hogs\t\t$3.50@3.75\t\tu\t1\nN\tChicago report is a big-city market (distant), rows omitted. Davenport, Muscatine and Stanwood are Iowa interior/river towns, not on the distant big-city list, so recorded as local."
+  }
+ ],
+ "zooms": [
+  [
+   0.524,
+   0.078,
+   0.708,
+   0.348
+  ]
+ ],
+ "reader": "qwen4",
+ "reports": [
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.19,
+    0.1,
+    0.74,
+    0.25
+   ],
+   "distant": true,
+   "heading": "THE MARKETS. CHICAGO",
+   "market_place": "Chicago",
+   "date_text": "April 17, 1872",
+   "source_text": null,
+   "note": null,
+   "rows": []
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.19,
+    0.26,
+    0.74,
+    0.38
+   ],
+   "distant": false,
+   "heading": "THE MARKETS. DAVENPORT",
+   "market_place": "Davenport",
+   "date_text": "April 17, 1872",
+   "source_text": null,
+   "note": "Iowa river town, not a big-city distant market; recorded local per rule.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "new",
+     "price_text": "$1 20@1 30",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "26@28",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "30@32",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": null,
+     "price_text": "50@60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "68",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "68@1 00",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.19,
+    0.39,
+    0.74,
+    0.53
+   ],
+   "distant": false,
+   "heading": "THE MARKETS. MUSCATINE",
+   "market_place": "Muscatine",
+   "date_text": "April 16, 1872",
+   "source_text": null,
+   "note": "Iowa river town, not a big-city distant market; recorded local per rule.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Wheat",
+     "grade_text": "new",
+     "price_text": "$1 15@1 25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": null,
+     "price_text": "21@25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": null,
+     "price_text": "25@27",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": null,
+     "price_text": "40@47",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Lard",
+     "grade_text": null,
+     "price_text": "7@8",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "50@60",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Hogs",
+     "grade_text": "live",
+     "price_text": "3 00@3 75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  },
+  {
+   "page_seq": 4,
+   "bbox": [
+    0.19,
+    0.54,
+    0.74,
+    0.76
+   ],
+   "distant": false,
+   "heading": "THE MARKETS. STANWOOD",
+   "market_place": "Stanwood",
+   "date_text": "April 17, 1872",
+   "source_text": null,
+   "note": "Iowa town, not a big-city distant market; recorded local per rule.",
+   "rows": [
+    {
+     "section": null,
+     "commodity_text": "Spring wheat",
+     "grade_text": "No. 1",
+     "price_text": "$1.05",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Spring wheat",
+     "grade_text": "No. 2",
+     "price_text": "1.0[0]",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Spring wheat",
+     "grade_text": "No. 3",
+     "price_text": "90",
+     "per_text": "cts.",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Corn",
+     "grade_text": "in the ear",
+     "price_text": "22",
+     "per_text": "do",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Shelled corn",
+     "grade_text": null,
+     "price_text": "22",
+     "per_text": "do",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Oats",
+     "grade_text": "No. 2",
+     "price_text": "22",
+     "per_text": "do",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rejected Oats",
+     "grade_text": null,
+     "price_text": "20",
+     "per_text": "do",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Rye",
+     "grade_text": null,
+     "price_text": "50",
+     "per_text": "do",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": "No. 2",
+     "price_text": "40",
+     "per_text": "do",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Barley",
+     "grade_text": "No. 3",
+     "price_text": "35",
+     "per_text": "do",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Potatoes",
+     "grade_text": null,
+     "price_text": "50",
+     "per_text": "do",
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Timothy seed",
+     "grade_text": null,
+     "price_text": "$2.00 2.25",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    },
+    {
+     "section": null,
+     "commodity_text": "Live hogs",
+     "grade_text": null,
+     "price_text": "$3.50@3.75",
+     "per_text": null,
+     "side": "unspecified",
+     "legible": true
+    }
+   ]
+  }
+ ]
+}
