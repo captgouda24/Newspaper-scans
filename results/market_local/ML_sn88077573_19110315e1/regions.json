@@ -1,0 +1,157 @@
+{
+ "issue": "ML_sn88077573_19110315e1",
+ "pages": [
+  {
+   "page_seq": 1,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 5049,
+   "ocr_real_words": 0.777,
+   "ocr_clean": 0.965,
+   "ocr_digits": 0.011,
+   "ocr_q": 0.766,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 2,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4620,
+   "ocr_real_words": 0.764,
+   "ocr_clean": 0.953,
+   "ocr_digits": 0.042,
+   "ocr_q": 0.743,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 3,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3430,
+   "ocr_real_words": 0.68,
+   "ocr_clean": 0.924,
+   "ocr_digits": 0.055,
+   "ocr_q": 0.642,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 4,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 4152,
+   "ocr_real_words": 0.71,
+   "ocr_clean": 0.915,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.663,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 5,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3340,
+   "ocr_real_words": 0.798,
+   "ocr_clean": 0.958,
+   "ocr_digits": 0.017,
+   "ocr_q": 0.781,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 6,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3741,
+   "ocr_real_words": 0.707,
+   "ocr_clean": 0.933,
+   "ocr_digits": 0.025,
+   "ocr_q": 0.674,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 7,
+   "ocr": true,
+   "candidates": 3,
+   "ocr_words": 5229,
+   "ocr_real_words": 0.733,
+   "ocr_clean": 0.938,
+   "ocr_digits": 0.081,
+   "ocr_q": 0.703,
+   "ocr_band": "fair",
+   "ocr_langs": [
+    "en"
+   ]
+  },
+  {
+   "page_seq": 8,
+   "ocr": true,
+   "candidates": 0,
+   "ocr_words": 3324,
+   "ocr_real_words": 0.834,
+   "ocr_clean": 0.966,
+   "ocr_digits": 0.021,
+   "ocr_q": 0.823,
+   "ocr_band": "good",
+   "ocr_langs": [
+    "en"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "page_id": "sn88077573_19110315_e1_s07",
+   "page_seq": 7,
+   "box": [
+    0.571,
+    0.467,
+    0.714,
+    0.882
+   ],
+   "ocr_hint": "Wheat 'May. open 91. close 91 1-8;\nJuly, opui 811 1-4, oloco 89 1-1.\nCorn iXlay, opon 49 3-8, close\n49 1-4; July, open 50 1-1, close, 50\n1-8.\nOats May. open 31.",
+   "distant_hint": false
+  }
+ ],
+ "pages_without_ocr": [],
+ "source": "bulk OCR",
+ "distant_filter": {
+  "variant": {
+   "scope": "head",
+   "cue": true,
+   "fuzzy": true,
+   "cities": "core",
+   "named": true
+  },
+  "dropped": [
+   {
+    "page_seq": 7,
+    "box": [
+     0.572,
+     0.37,
+     0.714,
+     0.528
+    ],
+    "ocr_hint": "THE MARKETS.\n1\" n n n t l l 1 1\nTOLEDO GRAIN.\nToledo. O., Jhui.-li 15. Wheat\nCash ill 1-2; May as 1-2; July trl;\nSeptember 90 1-S.\nCom Cash IS 1-2. May 50 5-S;\n",
+    "distant_cities": [
+     "toledo"
+    ]
+   }
+  ]
+ }
+}
